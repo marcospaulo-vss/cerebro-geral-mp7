@@ -17,7 +17,7 @@ Este arquivo é o mapa. Leia só o que a tarefa pede, nunca a pasta inteira.
 
 ## Repositórios
 
-São três repos separados: a raiz (este mapa e as skills), `pessoal/` e `empresa/`. Ao
+São três repos separados: o cérebro geral MP7 (esta pasta: o mapa e as skills, repo `cerebro-geral-mp7`), `pessoal/` e `empresa/`. Ao
 salvar algo, faça o commit no repo da pasta onde gravou, nunca no da outra.
 
 ## Habilidades
