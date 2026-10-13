@@ -1,0 +1,14 @@
+# cada área tem o próprio repositório
+empresa/
+pessoal/
+
+.obsidian/
+.DS_Store
+Thumbs.db
+
+# segredos nunca sobem
+.env
+.env.*
+!.env.exemplo
+*.pem
+*.key
