@@ -8,7 +8,7 @@ Status: pendente, fazendo, concluído.
 
 - [ ] Reiniciar a sessão do agente "Marcos Paulo" (ou /mcp lá) para ele enxergar o `comercial` e a `clint`
 - [ ] Revogar depois o token que foi colado no chat (Configurações > Conectar ao Claude), se for pessoal
-- [ ] Responder o pedido de permissão do teste no terminal "Marcos Paulo" (agente comercial-contato-historico)
+- [ ] Melhorar o agente de contato e histórico: a busca de parados não traz nome do contato nem dias parados; ele deve buscar os nomes (pessoa_jornada) quando pedido
 - [ ] Validar a estrutura dos agentes do Comercial e responder as perguntas em aberto
 - [ ] Marcos Paulo fazer o login do agente "Marcos Paulo" com a conta pessoal (no terminal dele)
 - [ ] Decidir: apagar o terminal "Gemini" do canvas ou usá-lo para outra coisa
@@ -18,6 +18,7 @@ Status: pendente, fazendo, concluído.
 
 ## Decisões
 
+- Agentes do Comercial no canvas do Maestri (15/10): "Atendimento" (`comercial-atendimento`), "Reunião" (`comercial-reuniao`) e "Contato e histórico" (`comercial-contato-historico`). Cada um é uma sessão do Claude no perfil do Marcos (`~/.claude-pessoal`, com o Slack, a Agenda, o CRM e a Clint dele), aberta com `claude --agent <nome>`, que limita as ferramentas às do arquivo do agente (só leitura).
 - Quem opera é o Marcos Paulo. O Maestro roda na conta do Jonathan (empresa); o agente "Marcos Paulo", o Antigravity e os terminais do canvas são do Marcos. Não existe área "Eu" (decisão de 15/10).
 - `empresa/` é só uma cópia do gp-operacoes. O Marcos não tem caminho direto com Arthur e Jonathan para subir coisa; por isso os agentes ficam na raiz do cérebro.
 - Token do CRM: o Marcos Paulo pode ter o acesso atual (visão de time); fica como está (decisão de 15/10).
@@ -80,4 +81,6 @@ Status: pendente, fazendo, concluído.
 | 14:39 | Como funcionam os conectores; ligar CRM, Slack e Clint no lado do Marcos (agente "Marcos Paulo") | Conferi `claude mcp list` nos dois perfis. Pessoal: Slack já conectado (claude.ai), CRM `comercial` já adicionado, faltava a Clint. Copiei o servidor local `clint` (somente leitura, token em env) para `~/.claude-pessoal/.claude.json` (backup `.bak-antes-clint`); `mcp list` mostra Connected. Perguntei ao "Marcos Paulo" qual conta de Slack ele usa (resposta pendente). Falta reiniciar o "Marcos Paulo". | fazendo | `~/.claude-pessoal/.claude.json` |
 | 14:55 | Renomear o agente "Pessoal" para "Marcos Paulo" | Não há comando de renomear; usei `recruit --replace`, que renomeia no mesmo nó (posição e conexões mantidas) e reinicia o processo, agora com `claude --continue` para retomar a conversa. Ao reiniciar, ele passa a carregar o CRM e a Clint. | concluído | agente "Marcos Paulo" |
 | 15:04 | Token do CRM fica como está; Slack sempre do Marcos Paulo; comitar no cérebro; rodar a estrutura; cancelar o terminal do Gemini | Terminal "Gemini" removido do canvas. Regra do Slack acrescentada em `regras-comuns.md` e na memória. Teste de leitura iniciado no "Marcos Paulo" com o `comercial-contato-historico` (negócios sem próximo passo, só os dele); parou no pedido de permissão da ferramenta, que é do Marcos aprovar. Commit e push só do cérebro (sem `empresa/` e sem `pessoal/`, que o .gitignore já exclui). | fazendo | `bloco-de-notas.md`, `.claude/agents/`, `.claude/comercial/` |
+| 15:08 | "aprovado": concluir o teste de leitura | Respondi "1" (só desta vez) às duas permissões de leitura (sem próximo passo e listar funis). Resultado do `comercial-contato-historico`: 234 negócios abertos do Marcos sem próximo passo (a busca devolveu 200). Os 5 mais parados estão em "Checkout e recuperação · HM", etapa "Ligar em até 15 min", parados desde 06/10 às 9h41 (9 dias), sem interação. A busca não traz o nome do contato nem os dias parados; o agente calculou os dias e ofereceu buscar os nomes. Nada gravado, nada enviado, sem Slack. O agente funciona e respeitou as regras. | concluído | — |
+| 15:11 | Onde o agente de teste rodou; montar os agentes do Comercial no Maestri, nomeados como combinado; comitar | O teste rodou como subagente dentro da sessão "Marcos Paulo". Criei 3 terminais no canvas: "Atendimento", "Reunião" e "Contato e histórico", cada um com `claude --agent` e o arquivo do agente correspondente, no perfil do Marcos. Os três subiram e mostram o nome do agente na barra. Sem teste individual ainda. | concluído | terminais do canvas |
 
