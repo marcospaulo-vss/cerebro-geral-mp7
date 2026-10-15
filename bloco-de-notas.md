@@ -6,6 +6,7 @@ Status: pendente, fazendo, concluído.
 
 ## Pendências
 
+- [ ] Visual: o Marcos quer tudo do Comercial no topo do canvas. O Maestri não tem comando de posição; ele arrasta à mão, ou crio um workspace "Comercial". Aguardando decisão (e ele ainda vai pedir outra coisa)
 - [ ] Reiniciar a sessão do agente "Marcos Paulo" (ou /mcp lá) para ele enxergar o `comercial` e a `clint`
 - [ ] Revogar depois o token que foi colado no chat (Configurações > Conectar ao Claude), se for pessoal
 - [ ] Melhorar o agente de contato e histórico: a busca de parados não traz nome do contato nem dias parados; ele deve buscar os nomes (pessoa_jornada) quando pedido
@@ -18,6 +19,8 @@ Status: pendente, fazendo, concluído.
 
 ## Decisões
 
+- Frentes na raiz do cérebro: `comercial/` e `mensageria/`, separadas, cada uma com `CONTEXT.md` e `diario.md`. Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de lá). O `CLAUDE.md` da raiz aponta para as duas.
+- Quem opera: opção A (15/10). Os 3 agentes do Comercial ficam só de leitura; o "Marcos Paulo" e o Maestro gravam e enviam depois do ok, item por item.
 - Agentes do Comercial no canvas do Maestri (15/10): "Atendimento" (`comercial-atendimento`), "Reunião" (`comercial-reuniao`) e "Contato e histórico" (`comercial-contato-historico`). Cada um é uma sessão do Claude no perfil do Marcos (`~/.claude-pessoal`, com o Slack, a Agenda, o CRM e a Clint dele), aberta com `claude --agent <nome>`, que limita as ferramentas às do arquivo do agente (só leitura).
 - Quem opera é o Marcos Paulo. O Maestro roda na conta do Jonathan (empresa); o agente "Marcos Paulo", o Antigravity e os terminais do canvas são do Marcos. Não existe área "Eu" (decisão de 15/10).
 - `empresa/` é só uma cópia do gp-operacoes. O Marcos não tem caminho direto com Arthur e Jonathan para subir coisa; por isso os agentes ficam na raiz do cérebro.
@@ -83,4 +86,7 @@ Status: pendente, fazendo, concluído.
 | 15:04 | Token do CRM fica como está; Slack sempre do Marcos Paulo; comitar no cérebro; rodar a estrutura; cancelar o terminal do Gemini | Terminal "Gemini" removido do canvas. Regra do Slack acrescentada em `regras-comuns.md` e na memória. Teste de leitura iniciado no "Marcos Paulo" com o `comercial-contato-historico` (negócios sem próximo passo, só os dele); parou no pedido de permissão da ferramenta, que é do Marcos aprovar. Commit e push só do cérebro (sem `empresa/` e sem `pessoal/`, que o .gitignore já exclui). | fazendo | `bloco-de-notas.md`, `.claude/agents/`, `.claude/comercial/` |
 | 15:08 | "aprovado": concluir o teste de leitura | Respondi "1" (só desta vez) às duas permissões de leitura (sem próximo passo e listar funis). Resultado do `comercial-contato-historico`: 234 negócios abertos do Marcos sem próximo passo (a busca devolveu 200). Os 5 mais parados estão em "Checkout e recuperação · HM", etapa "Ligar em até 15 min", parados desde 06/10 às 9h41 (9 dias), sem interação. A busca não traz o nome do contato nem os dias parados; o agente calculou os dias e ofereceu buscar os nomes. Nada gravado, nada enviado, sem Slack. O agente funciona e respeitou as regras. | concluído | — |
 | 15:11 | Onde o agente de teste rodou; montar os agentes do Comercial no Maestri, nomeados como combinado; comitar | O teste rodou como subagente dentro da sessão "Marcos Paulo". Criei 3 terminais no canvas: "Atendimento", "Reunião" e "Contato e histórico", cada um com `claude --agent` e o arquivo do agente correspondente, no perfil do Marcos. Os três subiram e mostram o nome do agente na barra. Sem teste individual ainda. | concluído | terminais do canvas |
+| 15:15 | Qual o limite? Posso operar (Slack, ClickUp, CRM, WhatsApp)? | Respondido no chat: sim, com confirmação; Slack e ClickUp do Marcos só pelo agente "Marcos Paulo" (o Maestro tem os do Jonathan); CRM por qualquer sessão (token único). Não testei nenhuma escrita ainda. Pendente: decidir se algum agente ganha ferramentas de escrita. | concluído | — |
+| 15:18 | Opção A para operar; quer tudo do Comercial no topo do canvas | Decisão A registrada. Conferi o `maestri help`: não há comando para mover ou posicionar nós no canvas; só `workspace create` e `floor create` organizam. Nada alterado. | fazendo | — |
+| 15:26 | Organizar Comercial e Mensageria como estruturas separadas, com bloco amarelo só do Comercial, no GitHub e no PC | Criadas as pastas `comercial/` (CONTEXT, regras-comuns movida, agentes, diario) e `mensageria/` (CONTEXT, diario; só esqueleto, com ponteiros para o `empresa/`). `CLAUDE.md` da raiz atualizado. Nota "Comercial" criada no canvas com o diário. Terminais dos 3 agentes reiniciados (caminho das regras mudou). Instrução do `comercial-contato-historico` melhorada (nomes e dias parados). Commit e push no cérebro; `empresa/` intocado. | concluído | `comercial/`, `mensageria/`, `CLAUDE.md`, `.claude/agents/` |
 

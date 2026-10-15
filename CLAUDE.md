@@ -13,7 +13,19 @@ Este arquivo é o mapa. Leia só o que a tarefa pede, nunca a pasta inteira.
 
 - Algo que a casa faz e se repete: `empresa/`, seguindo as regras de lá.
 - Pessoa, negócio, ideia, marca ou conteúdo meu: `pessoal/`.
+- Algo do Comercial ou da Mensageria: `comercial/` ou `mensageria/`, na raiz.
 - Dúvida sobre onde salvar: pergunte antes de gravar.
+
+## Frentes de trabalho
+
+Duas frentes que o Marcos Paulo opera, na raiz, cada uma com a sua porta. Elas são ligadas, mas ficam separadas: leia só a da tarefa e nunca as duas ao mesmo tempo.
+
+| Pasta | O que é | Leia |
+| ----- | ------- | ---- |
+| `comercial/` | Vendas no CRM Participa, Slack e agentes do Comercial | `comercial/CONTEXT.md` |
+| `mensageria/` | Disparo por API, réguas e números de envio | `mensageria/CONTEXT.md` |
+
+Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de lá), com nome que começa por `comercial-`. Dado de lead (nome, telefone, e-mail, conversa) nunca é gravado nestas pastas: fica no CRM.
 
 ## Repositórios
 
