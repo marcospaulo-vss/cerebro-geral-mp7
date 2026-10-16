@@ -6,17 +6,15 @@ Status: pendente, fazendo, concluído.
 
 ## Pendências
 
-- [ ] Acesso do luis@advmais.com ao CRM Participa: precisa ser liberado pelo gestor (Jonathan ou Arthur) no sistema; o MCP não tem ferramenta de usuários. Confirmar o papel (vendedor, gestor ou leitor)
-- [ ] Visual: o Marcos quer tudo do Comercial no topo do canvas. O Maestri não tem comando de posição; ele arrasta à mão, ou crio um workspace "Comercial". Aguardando decisão (e ele ainda vai pedir outra coisa)
-- [ ] Reiniciar a sessão do agente "Marcos Paulo" (ou /mcp lá) para ele enxergar o `comercial` e a `clint`
-- [ ] Revogar depois o token que foi colado no chat (Configurações > Conectar ao Claude), se for pessoal
-- [ ] Melhorar o agente de contato e histórico: a busca de parados não traz nome do contato nem dias parados; ele deve buscar os nomes (pessoa_jornada) quando pedido
-- [ ] Validar a estrutura dos agentes do Comercial e responder as perguntas em aberto
-- [ ] Marcos Paulo fazer o login do agente "Marcos Paulo" com a conta pessoal (no terminal dele)
-- [ ] Decidir: apagar o terminal "Gemini" do canvas ou usá-lo para outra coisa
-- [ ] Definir o que é o status "áudio-tivo" (ver Dúvidas)
-- [ ] Copiar o bloco para o Obsidian (falta o caminho do vault)
-- [ ] Commit do dia no repo cerebro-geral-mp7 (fim do dia)
+- [ ] Testar os agentes `comercial-atendimento` e `comercial-reuniao`, só leitura
+- [ ] Tratar os 234 negócios sem próximo passo (os 5 mais parados estão em "Checkout e recuperação · HM"): o agente propõe, o Marcos aprova
+- [ ] Acesso do luis@advmais.com ao CRM Participa: o Jonathan ou o Arthur liberam no sistema; decidir o papel (vendedor, gestor ou leitor)
+- [ ] Revogar o token do CRM que foi colado no chat (Configurações > Conectar ao Claude), se for pessoal
+- [ ] Decidir sobre a conta do Maestro (Jonathan hoje; marcospassmill se reiniciar)
+- [ ] Organizar o Comercial no topo do canvas (o Maestri não tem comando de posição; o Marcos arrasta)
+- [ ] Conferir o Home e o gráfico no Obsidian
+- [ ] Esvaziar o `inbox.md` uma vez por semana
+- [ ] Mensageria: decidir mais para frente se ganha nota no canvas e agentes
 
 ## Decisões
 
@@ -40,11 +38,8 @@ Status: pendente, fazendo, concluído.
 
 ## Dúvidas em aberto
 
-- Conta do Maestro: `claude auth status` mostra marcospassmill@gmail.com nos dois perfis, mas os conectores do Maestro (Slack, Sheets, Microsoft 365, CLINT) são os do Jonathan. O e-mail do `auth status` pode estar desatualizado; o que vale é o Slack da sessão (Jonathan Mendes).
-- Agentes do Comercial: ficam na raiz (funcionam já) com as regras apontando para o `empresa/`, ou vão para o `empresa/`? Recomendação do Claude: dividir (ver registro das 14:20).
-- Apagar o terminal "Gemini" do canvas?
-- Status "áudio-tivo": pelo áudio/ditado entendi "pendente, fazendo, concluído". É isso?
-- Obsidian "por top": é "por tópico"? E qual é o caminho do vault?
+- Conta do Maestro: `claude auth status` mostra marcospassmill@gmail.com, mas os conectores da sessão (Slack, Sheets, Microsoft 365, CLINT) são os do Jonathan. O que vale é o Slack da sessão (Jonathan Mendes).
+- Status das linhas do registro: usar pendente, fazendo e concluído. O "áudio-tivo" do ditado foi descartado.
 
 ## Registro
 
@@ -98,4 +93,5 @@ Status: pendente, fazendo, concluído.
 | 13:24 | Perguntou se a desconexão geral de ontem (do aplicativo) também atingiu aqui | Conferi login e conectores dos dois perfis: tudo conectado (CRM, Clint, Slack, Gmail, Agenda, ClickUp, Drive; Wispr Flow voltou a conectar). Só o Microsoft 365 do Maestro pede autenticação, como antes. Nenhuma desconexão geral visível aqui. | concluído | — |
 | 14:33 | Destrinchar o conceito de segundo cérebro a partir de `Downloads/Segundo_Cerebro_com_IA_C_L-001.zip.001` | O arquivo é um zip (volume .001, 1,3 MB, 61 arquivos: descrições em .docx das aulas de um curso de Obsidian, sem os vídeos). Li o texto no scratchpad, sem extrair nada para o cérebro. Análise entregue no chat, com o mapa do conceito contra o cérebro MP7. Nada salvo no cérebro ainda. | concluído | scratchpad (fora do repo) |
 | 14:45 | Executar a versão enxuta do segundo cérebro | Criados `Home.md`, `inbox.md` e `comercial/aprendizados.md`. Acrescentadas propriedades (tipo, dominio, dono, status, atualizado) e links `[[ ]]` nas portas e arquivos de `comercial/` e `mensageria/`. `CLAUDE.md` aponta para Home, inbox e aprendizados. Sem propriedades nos três arquivos espelhados nas notas do canvas (bloco-de-notas e os dois diarios), para não aparecer YAML nas notas. Links conferidos: nenhum quebrado. | concluído | `Home.md`, `inbox.md`, `comercial/`, `mensageria/`, `CLAUDE.md` |
+| 14:48 | Quais são as próximas etapas? | Limpei as Pendências e as Dúvidas (muitas já estavam resolvidas: Gemini removido, vault do Obsidian identificado, login e commit feitos) e listei as próximas etapas no chat. Nada executado. | concluído | `bloco-de-notas.md` |
 
