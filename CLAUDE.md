@@ -25,6 +25,8 @@ Duas frentes que o Marcos Paulo opera, na raiz, cada uma com a sua porta. Elas s
 | `comercial/` | Vendas no CRM Participa, Slack e agentes do Comercial | `comercial/CONTEXT.md` |
 | `mensageria/` | Disparo por API, réguas e números de envio | `mensageria/CONTEXT.md` |
 
+Entrada no Obsidian: `Home.md`. Captura rápida: `inbox.md`, uma linha por item, esvaziada toda semana. Aprendizados do Comercial: `comercial/aprendizados.md`.
+
 Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de lá), com nome que começa por `comercial-`. Dado de lead (nome, telefone, e-mail, conversa) nunca é gravado nestas pastas: fica no CRM.
 
 ## Repositórios

@@ -1,4 +1,14 @@
+---
+tipo: indice
+dominio: comercial
+dono: Marcos Paulo
+status: ativo
+atualizado: 2026-10-16
+---
+
 # Comercial
+
+Volta para [[Home]].
 
 A frente de vendas do Marcos Paulo no Grupo Participa. Ele é vendedor e dono da Prospecção. O trabalho acontece no CRM Participa, com o Slack dele e a Clint só para o que já estava aberto lá.
 
@@ -16,11 +26,12 @@ A frente de vendas do Marcos Paulo no Grupo Participa. Ele é vendedor e dono da
 
 | Se a tarefa é | Leia | Pule |
 |---|---|---|
-| Atender, buscar histórico ou preparar reunião | `agentes.md` e `regras-comuns.md` | O diário |
-| Saber o que foi pedido e feito no Comercial | `diario.md` | O resto |
-| Saber o que um agente pode e não pode fazer | `agentes.md` | O diário |
-| Regra de marca, dono do lead, WhatsApp, LGPD | `regras-comuns.md` | O resto |
-| Como o Comercial da casa funciona (playbook oficial) | `empresa/departamentos/comercial/CONTEXT.md`, só leitura | Os outros departamentos |
+| Atender, buscar histórico ou preparar reunião | [[comercial/agentes]] e [[comercial/regras-comuns]] | O diário |
+| Saber o que foi pedido e feito no Comercial | [[comercial/diario]] | O resto |
+| Saber o que um agente pode e não pode fazer | [[comercial/agentes]] | O diário |
+| Lembrar o que já foi descoberto no Comercial | [[comercial/aprendizados]] | O diário |
+| Regra de marca, dono do lead, WhatsApp, LGPD | [[comercial/regras-comuns]] | O resto |
+| Como o Comercial da casa funciona (playbook oficial) | [[empresa/departamentos/comercial/CONTEXT]], só leitura | Os outros departamentos |
 
 ## Fontes, em ordem
 
@@ -30,12 +41,13 @@ A frente de vendas do Marcos Paulo no Grupo Participa. Ele é vendedor e dono da
 
 ## Fronteira com a Mensageria
 
-Disparo por API, régua e número de envio são da frente `mensageria/`. O Comercial usa o disparo pela ficha da Mensageria. Aqui só ficam ponteiros, sem cópia.
+Disparo por API, régua e número de envio são da frente [[mensageria/CONTEXT]]. O Comercial usa o disparo pela ficha da Mensageria. Aqui só ficam ponteiros, sem cópia.
 
 ## Arquivos desta pasta
 
 | Arquivo | O que tem |
 |---|---|
-| `regras-comuns.md` | As regras que todo agente do Comercial segue |
-| `agentes.md` | Os três agentes: nome, arquivo, ferramentas e como abrir |
-| `diario.md` | O registro do que foi pedido e feito no Comercial. É o mesmo texto da nota "Comercial" do canvas |
+| [[comercial/regras-comuns]] | As regras que todo agente do Comercial segue |
+| [[comercial/agentes]] | Os três agentes: nome, arquivo, ferramentas e como abrir |
+| [[comercial/aprendizados]] | O que já foi descoberto, em frases curtas, com link para o registro de origem |
+| [[comercial/diario]] | O registro do que foi pedido e feito no Comercial. É o mesmo texto da nota "Comercial" do canvas |

@@ -6,6 +6,7 @@ Status: pendente, fazendo, concluído.
 
 ## Pendências
 
+- [ ] Acesso do luis@advmais.com ao CRM Participa: precisa ser liberado pelo gestor (Jonathan ou Arthur) no sistema; o MCP não tem ferramenta de usuários. Confirmar o papel (vendedor, gestor ou leitor)
 - [ ] Visual: o Marcos quer tudo do Comercial no topo do canvas. O Maestri não tem comando de posição; ele arrasta à mão, ou crio um workspace "Comercial". Aguardando decisão (e ele ainda vai pedir outra coisa)
 - [ ] Reiniciar a sessão do agente "Marcos Paulo" (ou /mcp lá) para ele enxergar o `comercial` e a `clint`
 - [ ] Revogar depois o token que foi colado no chat (Configurações > Conectar ao Claude), se for pessoal
@@ -19,6 +20,7 @@ Status: pendente, fazendo, concluído.
 
 ## Decisões
 
+- Segundo cérebro, versão enxuta (16/10): capturar em `inbox.md`, organizar por frente, destilar em aprendizados curtos, usar nos agentes e scripts. Entrada no Obsidian: `Home.md`. Notas Lego/Tetris, Dataview, Canvas e PARA completo ficam de fora por enquanto.
 - Frentes na raiz do cérebro: `comercial/` e `mensageria/`, separadas, cada uma com `CONTEXT.md` e `diario.md`. Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de lá). O `CLAUDE.md` da raiz aponta para as duas.
 - Quem opera: opção A (15/10). Os 3 agentes do Comercial ficam só de leitura; o "Marcos Paulo" e o Maestro gravam e enviam depois do ok, item por item.
 - Agentes do Comercial no canvas do Maestri (15/10): "Atendimento" (`comercial-atendimento`), "Reunião" (`comercial-reuniao`) e "Contato e histórico" (`comercial-contato-historico`). Cada um é uma sessão do Claude no perfil do Marcos (`~/.claude-pessoal`, com o Slack, a Agenda, o CRM e a Clint dele), aberta com `claude --agent <nome>`, que limita as ferramentas às do arquivo do agente (só leitura).
@@ -38,6 +40,7 @@ Status: pendente, fazendo, concluído.
 
 ## Dúvidas em aberto
 
+- Conta do Maestro: `claude auth status` mostra marcospassmill@gmail.com nos dois perfis, mas os conectores do Maestro (Slack, Sheets, Microsoft 365, CLINT) são os do Jonathan. O e-mail do `auth status` pode estar desatualizado; o que vale é o Slack da sessão (Jonathan Mendes).
 - Agentes do Comercial: ficam na raiz (funcionam já) com as regras apontando para o `empresa/`, ou vão para o `empresa/`? Recomendação do Claude: dividir (ver registro das 14:20).
 - Apagar o terminal "Gemini" do canvas?
 - Status "áudio-tivo": pelo áudio/ditado entendi "pendente, fazendo, concluído". É isso?
@@ -89,4 +92,10 @@ Status: pendente, fazendo, concluído.
 | 15:15 | Qual o limite? Posso operar (Slack, ClickUp, CRM, WhatsApp)? | Respondido no chat: sim, com confirmação; Slack e ClickUp do Marcos só pelo agente "Marcos Paulo" (o Maestro tem os do Jonathan); CRM por qualquer sessão (token único). Não testei nenhuma escrita ainda. Pendente: decidir se algum agente ganha ferramentas de escrita. | concluído | — |
 | 15:18 | Opção A para operar; quer tudo do Comercial no topo do canvas | Decisão A registrada. Conferi o `maestri help`: não há comando para mover ou posicionar nós no canvas; só `workspace create` e `floor create` organizam. Nada alterado. | fazendo | — |
 | 15:26 | Organizar Comercial e Mensageria como estruturas separadas, com bloco amarelo só do Comercial, no GitHub e no PC | Criadas as pastas `comercial/` (CONTEXT, regras-comuns movida, agentes, diario) e `mensageria/` (CONTEXT, diario; só esqueleto, com ponteiros para o `empresa/`). `CLAUDE.md` da raiz atualizado. Nota "Comercial" criada no canvas com o diário. Terminais dos 3 agentes reiniciados (caminho das regras mudou). Instrução do `comercial-contato-historico` melhorada (nomes e dias parados). Commit e push no cérebro; `empresa/` intocado. | concluído | `comercial/`, `mensageria/`, `CLAUDE.md`, `.claude/agents/` |
+| 15:34 | Qual conta do GitHub recebe os commits? E está no Obsidian? | GitHub: conta `marcospaulo-vss`, repo privado `cerebro-geral-mp7` (https://github.com/marcospaulo-vss/cerebro-geral-mp7), commits com autor Marcos Paulo (mark7thebest@gmail.com). Obsidian: a própria pasta do cérebro já é um vault aberto (`~/Documents/cerebro-geral-mp7`), então `comercial/` e `mensageria/` já aparecem lá. Existem outros dois vaults (`Desktop/IA/Ob - marcos` e `Documents/cerebro`). Nada alterado. | concluído | — |
+| 10:13 | Liberar o acesso do luis@advmais.com ao Comercial do Grupo Participa | Não consigo: o MCP `comercial` não tem ferramenta de criar ou liberar usuário, e o playbook diz que a lista de gestores e vendedores fica no banco (hoje: Jonathan e Arthur gestores; Marcos Paulo e Jusy vendedores). Nada alterado. Orientei quem libera e o que decidir antes. | concluído | — |
+| 13:23 | Qual conta é essa que o Maestri está conectado? | Duas respostas diferentes: `claude auth status` (login salvo em `~/.claude`) mostra marcospassmill@gmail.com, plano Max; o Slack da sessão viva mostra Jonathan Mendes (jonathan@advmais.com). Provável: o login foi trocado depois de a sessão abrir. Nada alterado. | concluído | — |
+| 13:24 | Perguntou se a desconexão geral de ontem (do aplicativo) também atingiu aqui | Conferi login e conectores dos dois perfis: tudo conectado (CRM, Clint, Slack, Gmail, Agenda, ClickUp, Drive; Wispr Flow voltou a conectar). Só o Microsoft 365 do Maestro pede autenticação, como antes. Nenhuma desconexão geral visível aqui. | concluído | — |
+| 14:33 | Destrinchar o conceito de segundo cérebro a partir de `Downloads/Segundo_Cerebro_com_IA_C_L-001.zip.001` | O arquivo é um zip (volume .001, 1,3 MB, 61 arquivos: descrições em .docx das aulas de um curso de Obsidian, sem os vídeos). Li o texto no scratchpad, sem extrair nada para o cérebro. Análise entregue no chat, com o mapa do conceito contra o cérebro MP7. Nada salvo no cérebro ainda. | concluído | scratchpad (fora do repo) |
+| 14:45 | Executar a versão enxuta do segundo cérebro | Criados `Home.md`, `inbox.md` e `comercial/aprendizados.md`. Acrescentadas propriedades (tipo, dominio, dono, status, atualizado) e links `[[ ]]` nas portas e arquivos de `comercial/` e `mensageria/`. `CLAUDE.md` aponta para Home, inbox e aprendizados. Sem propriedades nos três arquivos espelhados nas notas do canvas (bloco-de-notas e os dois diarios), para não aparecer YAML nas notas. Links conferidos: nenhum quebrado. | concluído | `Home.md`, `inbox.md`, `comercial/`, `mensageria/`, `CLAUDE.md` |
 

@@ -1,4 +1,14 @@
+---
+tipo: regras
+dominio: comercial
+dono: Marcos Paulo
+status: ativo
+atualizado: 2026-10-16
+---
+
 # Regras comuns dos agentes do Comercial
+
+Porta: [[comercial/CONTEXT]]. Os agentes: [[comercial/agentes]].
 
 Todo agente do Comercial lê este arquivo antes de agir. Cada regra mora aqui uma vez só.
 
