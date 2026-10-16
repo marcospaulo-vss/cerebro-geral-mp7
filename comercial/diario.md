@@ -6,13 +6,12 @@ Status: pendente, fazendo, concluído.
 
 ## Pendências
 
-- [ ] Testar os agentes `comercial-atendimento` e `comercial-reuniao`, só leitura
-- [ ] Melhorar o `comercial-contato-historico`: buscar os nomes dos parados (a busca não traz nome nem dias parados)
 - [ ] Revogar depois o token que foi colado no chat (CRM, Configurações > Conectar ao Claude), se for pessoal
 - [ ] Organizar o Comercial no topo do canvas (o Maestri não tem comando de posição; o Marcos arrasta)
 
 ## Decisões
 
+- Encerrados a pedido do Marcos em 16/10/2026: tratar os negócios sem próximo passo, testar os agentes de Atendimento e de Reunião e liberar o Luis no CRM.
 - Fonte da verdade: o CRM Participa. A Clint só termina o que já estava aberto. O playbook do `empresa/` (versão 1) ainda trata a Clint como CRM.
 - Três agentes só de leitura (opção A). Quem grava no CRM, envia WhatsApp ou posta no Slack é o agente "Marcos Paulo" ou o Maestro, depois do ok, item por item.
 - Slack sempre o do Marcos Paulo (marcospaulo@advmais.com, PARTICIPA). Nunca o do Jonathan.

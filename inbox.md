@@ -18,10 +18,9 @@ Nunca coloque aqui nome, telefone, e-mail ou conversa de lead. Isso fica no CRM.
 
 - [ ] 2026-10-16 · Decidir se a Mensageria ganha nota amarela e agentes no canvas · #mensageria
 - [ ] 2026-10-16 · Revogar o token do CRM colado no chat, se for pessoal · #comercial
-- [ ] 2026-10-16 · Testar os agentes comercial-atendimento e comercial-reuniao · #comercial
 
 ## Processados
 
-Nada ainda.
+- 2026-10-16 · Testar os agentes comercial-atendimento e comercial-reuniao · encerrado a pedido do Marcos
 
 Volta para [[Home]].

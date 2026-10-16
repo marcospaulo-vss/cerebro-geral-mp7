@@ -6,10 +6,7 @@ Status: pendente, fazendo, concluído.
 
 ## Pendências
 
-- [ ] Aplicar o curso Agentic Builder (ordem proposta): 1) travas fixas no settings.json (deny/ask nas ferramentas de escrita do CRM, hooks, sandbox); 2) bloco "Limites", "nunca invente" e formato de saída fixo nos 3 agentes, com `model` por agente; 3) skills: voz do Comercial, preparar ligação, resumo do dia e uma de criar skill; 4) rotinas locais só de leitura (briefing diário e destilação semanal em modo proposta); 5) README de governança em `.claude/`
-- [ ] Testar os agentes `comercial-atendimento` e `comercial-reuniao`, só leitura
-- [ ] Tratar os 234 negócios sem próximo passo (os 5 mais parados estão em "Checkout e recuperação · HM"): o agente propõe, o Marcos aprova
-- [ ] Acesso do luis@advmais.com ao CRM Participa: o Jonathan ou o Arthur liberam no sistema; decidir o papel (vendedor, gestor ou leitor)
+- [ ] Aplicar o curso Agentic Builder: plano de 5 passos guardado (travas no settings.json, limites e formato nos agentes, skills, rotinas locais só de leitura, README de governança). Marcos disse que agora não é prioridade; retomar quando ele pedir
 - [ ] Revogar o token do CRM que foi colado no chat (Configurações > Conectar ao Claude), se for pessoal
 - [ ] Decidir sobre a conta do Maestro (Jonathan hoje; marcospassmill se reiniciar)
 - [ ] Organizar o Comercial no topo do canvas (o Maestri não tem comando de posição; o Marcos arrasta)
@@ -19,6 +16,8 @@ Status: pendente, fazendo, concluído.
 
 ## Decisões
 
+- Encerrados a pedido do Marcos (16/10): tratar os 234 negócios sem próximo passo, testar os agentes de Atendimento e de Reunião e liberar o Luis (luis@advmais.com) no CRM. Não retomar sem ele pedir.
+- Cursos ficam em `pessoal/cursos/` (repo `cerebro-pessoal`): ficha, notas e material bruto. O material bruto só no Mac, fora do git.
 - Segundo cérebro, versão enxuta (16/10): capturar em `inbox.md`, organizar por frente, destilar em aprendizados curtos, usar nos agentes e scripts. Entrada no Obsidian: `Home.md`. Notas Lego/Tetris, Dataview, Canvas e PARA completo ficam de fora por enquanto.
 - Frentes na raiz do cérebro: `comercial/` e `mensageria/`, separadas, cada uma com `CONTEXT.md` e `diario.md`. Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de lá). O `CLAUDE.md` da raiz aponta para as duas.
 - Quem opera: opção A (15/10). Os 3 agentes do Comercial ficam só de leitura; o "Marcos Paulo" e o Maestro gravam e enviam depois do ok, item por item.
@@ -98,4 +97,7 @@ Status: pendente, fazendo, concluído.
 | 14:59 | Prosseguir com o conhecimento de `Downloads/Formacao_Agentic_Builder_NoCode_StartUp-001.zip.001` | Zip de 90 MB (volume .001, 169 arquivos: páginas HTML das aulas, 10 PDFs, 4 PPTX e 5 DOCX; sem os vídeos). Li o texto das aulas HTML no scratchpad (Cowork: skills, plugins, schedule, dispatch, segurança e governança; Claude Code: sub agents e routines; OpenClaw: arquivos do agente e memória). Não li PDFs, PPTX e DOCX. Nada extraído para o cérebro. Análise e proposta (A: ciclo semanal de destilação; B: briefing diário só leitura; C: skill de voz; D: README de governança) entregues no chat; aguardando escolha. | concluído | scratchpad (fora do repo) |
 | 15:14 | Ler TODO o material do curso Agentic Builder, não só o que serve | Preparei o material no scratchpad: texto de 144 aulas HTML/MD, de 5 DOCX, 4 PPTX, 1 XLSX e 1 CSV; PDFs separados (10 arquivos, 7 únicos; 006/007/008 e 011/014 são cópias). Divisão em 4 grupos (G1 início e Claude Chat; G2 Cowork; G3 Claude Code; G4 SaaS e OpenClaw) e 4 agentes leitores em paralelo, cada um escrevendo um resumo completo em `scratchpad/zip-agentic/digest/`. Depois eu consolido. Nada entrou no cérebro. | fazendo | scratchpad (fora do repo) |
 | 15:21 | Ler TODO o material do curso Agentic Builder para aplicar (resultado) | Lido por 4 leitores em paralelo mais eu: 144 textos HTML/MD, 5 DOCX, 4 PPTX, 1 XLSX, 1 CSV e os 7 PDFs únicos (texto convertido com PDFKit; vi como imagem 006 p.11-17, 003 p.120/147/153/158/165 e 011 p.1). Não vi as imagens da maior parte dos 191 slides do 003. Sem vídeos e sem o conteúdo em Notion. Resumos em `scratchpad/zip-agentic/digest/` (fora do repo). Entregue no chat o mapa completo, os achados e o plano de aplicação. Nada instalado e nada gravado no cérebro além deste registro. | concluído | scratchpad (fora do repo) |
+| 16:48 | Explicar as travas (passo 1 do plano do curso) na prática | Explicado no chat: permissões (liberar, perguntar, bloquear), hooks (script que barra antes de agir, ex.: telefone, e-mail ou token indo para arquivo) e sandbox, mais o modo de permissão dos terminais. Nada criado nem alterado. | concluído | — |
+| 16:53 | Marcos: as travas não são importantes agora | Plano das travas adiado e mantido nas pendências. Nada criado. | concluído | — |
+| 16:58 | Encerrar tratar negócios, testar agentes e liberar o Luis; criar pasta de cursos em `pessoal/` e estruturar | Os três itens encerrados e tirados das pendências. Criado `pessoal/cursos/` com porta (`CONTEXT.md`), índice, modelo de ficha, e as fichas e notas dos dois cursos já lidos (Agentic Builder com 4 notas; Segundo Cérebro com 1 ficha). `material/` de cada curso fica fora do git (`.gitignore` do `pessoal/` + zips). `pessoal/CLAUDE.md` aponta para a pasta. Os zips originais continuam em `~/Downloads`. | concluído | `pessoal/cursos/`, `pessoal/CLAUDE.md`, `pessoal/.gitignore` |
 
