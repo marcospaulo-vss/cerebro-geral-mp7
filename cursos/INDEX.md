@@ -14,3 +14,15 @@ Voltar para [[cursos/CONTEXT]].
 | Formação Agentic Builder (NoCode StartUp) | lido, aplicação adiada | 2026-10-16 | [[cursos/formacao-agentic-builder/CURSO]] |
 | Segundo Cérebro com IA (Obsidian) | lido, aplicado em parte | 2026-10-16 | [[cursos/segundo-cerebro-obsidian/CURSO]] |
 | Claude Code na prática (Asimov Academy) | extraido; sem conteúdo de aula (só estrutura, sem os vídeos) | 2026-10-16 | [[cursos/claude-code-na-pratica-asimov/CURSO]] |
+| Claude Code Architect (Bruno Bracaioli) | lido em parte; aplicado (travas) | 2026-10-17 | [[cursos/claude-code-architect-bracaioli/CURSO]] |
+| ELITE DA IA - Claude (Nathan Lopes) | lido (só resumos de aula) | 2026-10-17 | [[cursos/elite-da-ia-claude-nathan-lopes/CURSO]] |
+| MBA Engenharia de Software com IA (Full Cycle) | lido; quase sem conteúdo | 2026-10-17 | [[cursos/mba-engenharia-software-ia-full-cycle/CURSO]] |
+| Engenharia de Prompts (André Lacono) | extraido; sem conteúdo de aula | 2026-10-17 | [[cursos/engenharia-de-prompts-lacono/CURSO]] |
+| Scalers Academy (Dan Van) | lido em parte (copy de VSL) | 2026-10-17 | [[cursos/scalers-academy-dan-van/CURSO]] |
+| Landing Page Expert | lido em parte (copy de página) | 2026-10-17 | [[cursos/landing-page-expert/CURSO]] |
+| Vendedor Automático | extraido; pouco conteúdo | 2026-10-17 | [[cursos/vendedor-automatico/CURSO]] |
+| Mestres do Lovable 3.0 (Leo Pereira) | extraido; só links | 2026-10-17 | [[cursos/mestres-do-lovable/CURSO]] |
+| ClaudePRO (Rafa Voss) | extraido; só links | 2026-10-17 | [[cursos/claudepro-rafa-voss/CURSO]] |
+| Projeto Copiloto (Lucas Rosa) | extraido; sem conteúdo | 2026-10-17 | [[cursos/projeto-copiloto-lucas-rosa/CURSO]] |
+
+Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
