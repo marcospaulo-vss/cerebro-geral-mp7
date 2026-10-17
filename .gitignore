@@ -1,6 +1,5 @@
-# cada área tem o próprio repositório
+# a empresa tem o próprio repositório (gp-operacoes)
 empresa/
-pessoal/
 
 .obsidian/
 .DS_Store
@@ -12,3 +11,10 @@ Thumbs.db
 !.env.exemplo
 *.pem
 *.key
+
+# material bruto de curso: pesado, de terceiros e acima do limite do GitHub (100 MB por arquivo)
+cursos/*/material/
+*.zip
+*.zip.0*
+*.7z
+*.rar
