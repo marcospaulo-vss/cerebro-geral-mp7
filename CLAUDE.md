@@ -43,6 +43,11 @@ Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de
 
 Dois repos: este (`cerebro-geral-mp7`) e `empresa/`. Ao salvar algo, faça o commit no repo da pasta onde gravou, nunca no da outra. O antigo `cerebro-pessoal` foi incorporado aqui e não recebe mais nada.
 
+## Material enviado
+
+- Sempre que eu mandar arquivo, pasta ou compactado (zip, rar, partes `.001`), abra e leia tudo: liste o conteúdo, extraia numa pasta própria fora do git e leia cada arquivo (HTML, PDF, DOCX, planilha, imagem). Nunca responda só pelos nomes.
+- Diga o que não conseguiu abrir ou ler (PDF escaneado, arquivo corrompido, parte faltando). Ler é obrigatório; executar continua proibido (veja Segurança).
+
 ## Segurança
 
 - Nunca grave credencial, token ou senha em arquivo desta pasta. Elas ficam em `.env` (ignorado pelo git) ou nos conectores.

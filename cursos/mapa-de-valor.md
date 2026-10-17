@@ -21,10 +21,13 @@ O que cada área aproveita dos cursos de [[cursos/INDEX]]. A origem de cada item
 
 Fora: roteiros de emagrecimento com promessa falsa, lista de palavras negativas (esconder reclamação).
 
+Do VTSD (Leandro Ladeira): estrutura de VSL de valor, ganchos por fase do funil, sequências de e-mail de isca (12) e de carrinho aberto (7), regra "um e-mail, um objetivo". Origem: [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]]. Valor: Alto.
+
 ## Comercial
 
 | Material | Onde está | Valor |
 |---|---|---|
+| SPIN em conversa, fechamento direto, prazo para o "vou pensar" e playbook de SDR e closer (cadência até 20 dias) | [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]] | Alto |
 | Demonstração imediata como resposta à objeção de eficácia; taxa de implementação mais mensalidade; módulos pequenos; 5 indicações por cliente; vender resultado e não hora | [[cursos/claude-code-architect-bracaioli/CURSO]] | Alto |
 | Skill de proposta comercial a partir do resumo de call (rascunho, sempre aprovado antes de enviar) | [[cursos/formacao-agentic-builder/CURSO]] | Alto |
 | Plugin de vendas da Anthropic (36 skills) | [[cursos/github-dos-cursos]] | Alto |
@@ -33,6 +36,7 @@ Fora: roteiros de emagrecimento com promessa falsa, lista de palavras negativas 
 
 | Material | Onde está | Valor |
 |---|---|---|
+| Pré-checkout, recuperação de venda a partir de 15 minutos, funil de WhatsApp, pico de vendas (convite, aquecimento, carrinho aberto) | [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]] | Alto |
 | Risco de banimento com API não oficial; utilidade contra marketing | [[cursos/claude-code-architect-bracaioli/CURSO]] | Alto |
 | Fluxo brainstorming, plano e revisão para construir agente | [[cursos/elite-da-ia-claude-nathan-lopes/CURSO]] | Médio |
 | Whisper local para transcrever áudio e vídeo | [[cursos/CONTEXT]] | Alto |

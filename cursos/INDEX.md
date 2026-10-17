@@ -24,5 +24,6 @@ Voltar para [[cursos/CONTEXT]].
 | Mestres do Lovable 3.0 (Leo Pereira) | extraido; só links | 2026-10-17 | [[cursos/mestres-do-lovable/CURSO]] |
 | ClaudePRO (Rafa Voss) | extraido; só links | 2026-10-17 | [[cursos/claudepro-rafa-voss/CURSO]] |
 | Projeto Copiloto (Lucas Rosa) | extraido; sem conteúdo | 2026-10-17 | [[cursos/projeto-copiloto-lucas-rosa/CURSO]] |
+| Venda Todo Santo Dia 2026 (Leandro Ladeira) | lido (102 PDFs e 107 páginas de links); sem vídeos | 2026-10-17 | [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
