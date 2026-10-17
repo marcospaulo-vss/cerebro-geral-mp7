@@ -1,3 +1,11 @@
+---
+tipo: referencia
+dominio: mensageria
+dono: Marcos Paulo
+status: ativo
+atualizado: 2026-10-17
+---
+
 # Dossiê WhatsApp: API oficial da Meta, preços, regras, API não oficial e Unnichat (atualizado em 17/10/2026)
 
 Para captação de leads de seminários, lives e lançamentos de um escritório de advocacia, o caminho seguro e sustentável é a API oficial (Cloud API) operada pela Unnichat, que se apresenta como Meta Business Partner e só trabalha com conexão oficial. Há três fatos de outubro de 2026 que você precisa considerar. Primeiro, cada template de marketing entregue no Brasil custa R$ 0,3217 (US$ 0,0625). Segundo, desde 1º/10/2026 a Meta também cobra as mensagens de serviço e os templates de utilidade enviados dentro da janela de 24h. Terceiro, o limite de envio e a qualidade são medidos no nível do portfólio de negócios, ou seja, uma campanha ruim afeta todos os números do portfólio.

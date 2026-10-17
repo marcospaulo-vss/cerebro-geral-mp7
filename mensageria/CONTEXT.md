@@ -3,7 +3,7 @@ tipo: indice
 dominio: mensageria
 dono: Marcos Paulo
 status: ativo
-atualizado: 2026-10-16
+atualizado: 2026-10-17
 ---
 
 # Mensageria
@@ -12,13 +12,13 @@ Volta para [[Home]].
 
 A frente de mensageria do Marcos Paulo: disparo por API, organização de réguas e números de envio. Ela é ligada ao [[comercial/CONTEXT|Comercial]], mas fica separada: cada uma se lê sem a outra.
 
-**Estado:** só o esqueleto. Ainda não há agentes, regras próprias nem diário com conteúdo.
+**Estado:** esqueleto com o diário e o dossiê de referência do WhatsApp (Meta e Unnichat). Ainda não há agentes nem regras próprias.
 
 ## Contrato desta pasta
 
 | | |
 |---|---|
-| **Guarda** | O mapa da Mensageria e o diário da frente. Regras e processos da casa ficam no `empresa/`, e aqui só há ponteiros |
+| **Guarda** | O mapa da Mensageria, o diário da frente e o dossiê de referência do WhatsApp (Meta e Unnichat). Regras e processos da casa ficam no `empresa/`, e aqui só há ponteiros |
 | **Leia primeiro** | Este arquivo. Depois só o arquivo da tarefa |
 | **Não carregue** | A pasta `comercial/`, nem o `empresa/` inteiro |
 | **Quem escreve** | O Marcos Paulo, com o Claude |
@@ -34,6 +34,7 @@ A frente de mensageria do Marcos Paulo: disparo por API, organização de régua
 | Montar régua de lançamento | `empresa/.../mensageria/processos/montar-regua-de-lancamento.md` |
 | Número de envio e limites | O `playbook.md` da Mensageria, seção 5.6, e a seção `canais` do playbook do CRM |
 | Ficha, aprovação e agenda de disparos no CRM | A seção `modulo-disparos` e a `disparo-api` do playbook do CRM (`comercial_playbook_ler`) |
+| Regra, preço, limite, termo de uso ou erro da API oficial da Meta; API não oficial; plano e política da Unnichat | [[mensageria/dossie-whatsapp-meta-unnichat]] (conferir a data no cabeçalho e confirmar preço na Meta antes de usar) |
 | Saber o que foi pedido e feito na Mensageria | [[mensageria/diario]] |
 
 Os caminhos com `...` completam em `empresa/departamentos/marketing/areas/mensageria/`. O `empresa/` é só leitura.
@@ -48,3 +49,4 @@ O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro s
 |---|---|
 | `CONTEXT.md` | Este mapa |
 | [[mensageria/diario]] | O registro do que foi pedido e feito na Mensageria |
+| [[mensageria/dossie-whatsapp-meta-unnichat]] | Dossiê de 17/10/2026: API oficial e não oficial, custos no Brasil, regras e termos da Meta, e a Unnichat (planos, política de uso, suporte) |
