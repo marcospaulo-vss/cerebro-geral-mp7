@@ -72,6 +72,8 @@ Acesso às áreas de trabalho e execução:
 - **Repositório do Motor Universal:** `mp7-engine/` (ou [GitHub mp7-engine](https://github.com/marcospaulovss/mp7-engine))
 - **Script Transcritor YouTube:** `transcritor_youtube.py` (0 tokens de IA, legendas instantâneas + fallback Whisper)
 - **Status do Pipeline Telegram (VTSD 2026):** Executando em segundo plano (`progresso.json`)
+- **Motor Hotmart & Áreas de Membros:** `mp7-engine/hotmart_userscript.user.js` (Botão 1 clique no Chrome) + `hotmart_chat_transcriber.py` (via Chat)
+- **Novo Curso Transcrito (Hotmart):** [[cursos/black-friday-infinita/CURSO|Big Black Friday Infinita - Lançamento Relâmpago]]
 - **Histórico Ouro da Sessão:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7|Registro Histórico Completo]]
 
 ---
