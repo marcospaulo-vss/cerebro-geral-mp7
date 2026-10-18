@@ -50,7 +50,11 @@ transcritor-universal/temp/
 
 # Repositórios filhos independentes
 transcritor-universal/
+mp7-engine/
 
 # Scratch / rascunhos
 scratch/
+
+# Permitir pacotes leves curados de conhecimento
+!cerebros_referencias/**/*.zip
 

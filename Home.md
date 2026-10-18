@@ -8,6 +8,8 @@ atualizado: 2026-10-16
 
 # Home
 
+> 🚀 **Novo Painel Geral do Cérebro:** Acesse o [[00_DASHBOARD_MP7|Dashboard Geral MP7]] para o Hub de Célebres (Leandro Ladeira, Raian Santos, Obsidian), MOCs temáticos e esteiras de automação.
+
 A entrada do cérebro do Marcos Paulo no Obsidian. Comece por aqui, vá à frente da tarefa e leia só a porta dela.
 
 ## Frentes

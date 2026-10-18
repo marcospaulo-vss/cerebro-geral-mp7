@@ -39,15 +39,24 @@ Completed At: 2026-10-17T21:10:06-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\.gemini
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
-d-----        17/10/2026     21:08                antigravity                                                     
-d-----        17/10/2026     21:10                antigravity-cli                                                 
+
+
+
+
+    Diretório: C:\Users\marco\.gemini
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
+d-----        17/10/2026     21:08                antigravity                                                     
+
+d-----        17/10/2026     21:10                antigravity-cli                                                 
+
 d-----        17/10/2026     20:55                config
 
 ---
@@ -59,52 +68,98 @@ Completed At: 2026-10-17T21:10:12-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\.gemini\antigravity
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
-d-----        17/10/2026     21:08                annotations                                                     
-d-----        17/10/2026     20:59                bin                                                             
-d-----        17/10/2026     20:57                brain                                                           
-d-----        17/10/2026     20:55                builtin                                                         
-d-----        17/10/2026     21:08                conversations                                                   
-d-----        17/10/2026     20:55                crashes                                                         
-d-----        17/10/2026     20:57                presence                                                        
-d-----        17/10/2026     20:57                scratch                                                         
--a----        17/10/2026     21:08            320 agyhub_summaries_proto.pb                                       
--a----        17/10/2026     20:57            838 antigravity_state.pbtxt                                         
--a----        17/10/2026     21:09         176128 conversation_summaries.db                                       
--a----        17/10/2026     20:55             36 installation_id                                                 
-
-
-    Diretório: C:\Users\marco\.gemini\antigravity-cli
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
-d-----        17/10/2026     21:09                annotations                                                     
-d-----        17/10/2026     21:09                bin                                                             
-d-----        17/10/2026     21:09                brain                                                           
-d-----        17/10/2026     21:08                builtin                                                         
-d-----        17/10/2026     21:09                cache                                                           
-d-----        17/10/2026     21:09                conversations                                                   
-d-----        17/10/2026     21:08                crashes                                                         
-d-----        17/10/2026     21:09                implicit                                                        
-d-----        17/10/2026     21:08                log                                                             
-d-----        17/10/2026     21:09                presence                                                        
-d-----        17/10/2026     21:09                updater                                                         
--a----        17/10/2026     21:08              0 cli.log                                                         
--a----        17/10/2026     21:09          20480 conversation_summaries.db                                       
--a----        17/10/2026     21:09          32768 conversation_summaries.db-shm                                   
--a----        17/10/2026     21:09             32 conversation_summaries.db-wal                                   
--a----        17/10/2026     21:09            158 history.jsonl                                                   
--a----        17/10/2026     21:08             36 installation_id                                                 
--a----        17/10/2026     21:10           2059 jetbox_summaries_proto.pb                                       
--a----        17/10/2026     21:08            518 jetski_state.pbtxt                                              
--a----        17/10/2026     21:08              0 last_check.timestamp                                            
+
+
+
+
+    Diretório: C:\Users\marco\.gemini\antigravity
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
+d-----        17/10/2026     21:08                annotations                                                     
+
+d-----        17/10/2026     20:59                bin                                                             
+
+d-----        17/10/2026     20:57                brain                                                           
+
+d-----        17/10/2026     20:55                builtin                                                         
+
+d-----        17/10/2026     21:08                conversations                                                   
+
+d-----        17/10/2026     20:55                crashes                                                         
+
+d-----        17/10/2026     20:57                presence                                                        
+
+d-----        17/10/2026     20:57                scratch                                                         
+
+-a----        17/10/2026     21:08            320 agyhub_summaries_proto.pb                                       
+
+-a----        17/10/2026     20:57            838 antigravity_state.pbtxt                                         
+
+-a----        17/10/2026     21:09         176128 conversation_summaries.db                                       
+
+-a----        17/10/2026     20:55             36 installation_id                                                 
+
+
+
+
+
+    Diretório: C:\Users\marco\.gemini\antigravity-cli
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
+d-----        17/10/2026     21:09                annotations                                                     
+
+d-----        17/10/2026     21:09                bin                                                             
+
+d-----        17/10/2026     21:09                brain                                                           
+
+d-----        17/10/2026     21:08                builtin                                                         
+
+d-----        17/10/2026     21:09                cache                                                           
+
+d-----        17/10/2026     21:09                conversations                                                   
+
+d-----        17/10/2026     21:08                crashes                                                         
+
+d-----        17/10/2026     21:09                implicit                                                        
+
+d-----        17/10/2026     21:08                log                                                             
+
+d-----        17/10/2026     21:09                presence                                                        
+
+d-----        17/10/2026     21:09                updater                                                         
+
+-a----        17/10/2026     21:08              0 cli.log                                                         
+
+-a----        17/10/2026     21:09          20480 conversation_summaries.db                                       
+
+-a----        17/10/2026     21:09          32768 conversation_summaries.db-shm                                   
+
+-a----        17/10/2026     21:09             32 conversation_summaries.db-wal                                   
+
+-a----        17/10/2026     21:09            158 history.jsonl                                                   
+
+-a----        17/10/2026     21:08             36 installation_id                                                 
+
+-a----        17/10/2026     21:10           2059 jetbox_summaries_proto.pb                                       
+
+-a----        17/10/2026     21:08            518 jetski_state.pbtxt                                              
+
+-a----        17/10/2026     21:08              0 last_check.timestamp                                            
+
 -a----        17/10/2026     21:09            132 settings.json
 
 ---
@@ -215,13 +270,20 @@ Completed At: 2026-10-17T21:15:20-03:00
 
 The command exited with code 1.
 Output:
-yt-dlp : O termo 'yt-dlp' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
-novamente.
-No linha:1 caractere:1
-+ yt-dlp --version 2>&1
-+ ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (yt-dlp:String) [], CommandNotFoundException
+yt-dlp : O termo 'yt-dlp' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
+
+novamente.
+
+No linha:1 caractere:1
+
++ yt-dlp --version 2>&1
+
++ ~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (yt-dlp:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -269,13 +331,20 @@ Completed At: 2026-10-17T21:17:03-03:00
 
 The command exited with code 1.
 Output:
-pip : O termo 'pip' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
-novamente.
-No linha:1 caractere:1
-+ pip install yt-dlp 2>&1
-+ ~~~
-    + CategoryInfo          : ObjectNotFound: (pip:String) [], CommandNotFoundException
+pip : O termo 'pip' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
+
+novamente.
+
+No linha:1 caractere:1
+
++ pip install yt-dlp 2>&1
+
++ ~~~
+
+    + CategoryInfo          : ObjectNotFound: (pip:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -303,17 +372,28 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-24
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-24.log
 Log output:
-Found yt-dlp [yt-dlp.yt-dlp] Version 2026.08.19
-This application is licensed to you by its owner.
-Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-This package requires the following dependencies:
-  - Packages
-      DenoLand.Deno
-      yt-dlp.FFmpeg
-(1/2) Found Deno [DenoLand.Deno] Version 2.9.7
-This application is licensed to you by its owner.
-Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-Downloading https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip
+Found yt-dlp [yt-dlp.yt-dlp] Version 2026.08.19
+
+This application is licensed to you by its owner.
+
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+
+This package requires the following dependencies:
+
+  - Packages
+
+      DenoLand.Deno
+
+      yt-dlp.FFmpeg
+
+(1/2) Found Deno [DenoLand.Deno] Version 2.9.7
+
+This application is licensed to you by its owner.
+
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+
+Downloading https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip
+
 
 Last progress: 3s ago
 
@@ -354,25 +434,44 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-24.log
 Log output:
 <truncated 7 lines>
-  yt-dlp.FFmpeg
-(1/2) Found Deno [DenoLand.Deno] Version 2.9.7
-This application is licensed to you by its owner.
-Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-Downloading https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip
-Successfully verified installer hash
-Extracting archive...
-Successfully extracted archive
-Starting package install...
-Path environment variable modified; restart your shell to use the new value.
-Command line alias added: "deno"
-Successfully installed
-
-(2/2) Found FFmpeg for yt-dlp [yt-dlp.FFmpeg] Version N-126374-g089a48eb36-20260831
-This application is licensed to you by its owner.
-Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-Downloading https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-08-31-20-15/ffmpeg-N-126374-g089a48eb36-win64-gpl.zip
-Successfully verified installer hash
-Extracting archive...
+  yt-dlp.FFmpeg
+
+(1/2) Found Deno [DenoLand.Deno] Version 2.9.7
+
+This application is licensed to you by its owner.
+
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+
+Downloading https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip
+
+Successfully verified installer hash
+
+Extracting archive...
+
+Successfully extracted archive
+
+Starting package install...
+
+Path environment variable modified; restart your shell to use the new value.
+
+Command line alias added: "deno"
+
+Successfully installed
+
+
+
+(2/2) Found FFmpeg for yt-dlp [yt-dlp.FFmpeg] Version N-126374-g089a48eb36-20260831
+
+This application is licensed to you by its owner.
+
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+
+Downloading https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-08-31-20-15/ffmpeg-N-126374-g089a48eb36-win64-gpl.zip
+
+Successfully verified installer hash
+
+Extracting archive...
+
 
 Last progress: 3s ago
 
@@ -412,13 +511,20 @@ Completed At: 2026-10-17T21:19:25-03:00
 
 The command exited with code 1.
 Output:
-yt-dlp : O termo 'yt-dlp' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
-novamente.
-No linha:1 caractere:1
-+ yt-dlp --version 2>&1
-+ ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (yt-dlp:String) [], CommandNotFoundException
+yt-dlp : O termo 'yt-dlp' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
+
+novamente.
+
+No linha:1 caractere:1
+
++ yt-dlp --version 2>&1
+
++ ~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (yt-dlp:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -1729,12 +1835,18 @@ Completed At: 2026-10-17T21:30:14-03:00
 
 The command exited with code 1.
 Output:
-python : Python was not found; run without arguments to install from the Microsoft Store, or disable this 
-shortcut from Settings > Apps > Advanced app settings > App execution aliases.
-No linha:1 caractere:1
-+ python --version 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Python was not ...cution aliases.:String) [], RemoteException
+python : Python was not found; run without arguments to install from the Microsoft Store, or disable this 
+
+shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+
+No linha:1 caractere:1
+
++ python --version 2>&1
+
++ ~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : NotSpecified: (Python was not ...cution aliases.:String) [], RemoteException
+
     + FullyQualifiedErrorId : NativeCommandError
 
 ---
@@ -1782,7 +1894,8 @@ Completed At: 2026-10-17T21:36:17-03:00
 
 The command exited with code 0.
 Output:
-Transcript Size: 93.01 KB
+Transcript Size: 93.01 KB
+
 Total Steps/Lines: 97
 
 ---
@@ -1794,7 +1907,8 @@ Completed At: 2026-10-17T21:36:56-03:00
 
 The command exited with code 0.
 Output:
-Full Transcript Size: 124.18 KB
+Full Transcript Size: 124.18 KB
+
 Summaries DB Size: 20 KB
 
 ---
@@ -1855,12 +1969,18 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-106
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-106.log
 Log output:
-Found Python 3.12 [Python.Python.3.12] Version 3.12.10
-This application is licensed to you by its owner.
-Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-Downloading https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
-Successfully verified installer hash
-Starting package install...
+Found Python 3.12 [Python.Python.3.12] Version 3.12.10
+
+This application is licensed to you by its owner.
+
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+
+Downloading https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+
+Successfully verified installer hash
+
+Starting package install...
+
 
 Last progress: 1s ago
 
@@ -1893,12 +2013,18 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-106
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-106.log
 Log output:
-Found Python 3.12 [Python.Python.3.12] Version 3.12.10
-This application is licensed to you by its owner.
-Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-Downloading https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
-Successfully verified installer hash
-Starting package install...
+Found Python 3.12 [Python.Python.3.12] Version 3.12.10
+
+This application is licensed to you by its owner.
+
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+
+Downloading https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+
+Successfully verified installer hash
+
+Starting package install...
+
 
 Last progress: 39s ago
 
@@ -1940,17 +2066,28 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-120
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-120.log
 Log output:
-Requirement already satisfied: pip in c:\users\marco\appdata\local\programs\python\python312\lib\site-packages (25.0.1)
-Collecting pip
-  Downloading pip-26.2.1-py3-none-any.whl.metadata (4.6 kB)
-Downloading pip-26.2.1-py3-none-any.whl (1.8 MB)
-   ---------------------------------------- 1.8/1.8 MB 3.4 MB/s eta 0:00:00
-Installing collected packages: pip
-  Attempting uninstall: pip
-    Found existing installation: pip 25.0.1
-    Uninstalling pip-25.0.1:
-      Successfully uninstalled pip-25.0.1
-Successfully installed pip-26.2.1
+Requirement already satisfied: pip in c:\users\marco\appdata\local\programs\python\python312\lib\site-packages (25.0.1)
+
+Collecting pip
+
+  Downloading pip-26.2.1-py3-none-any.whl.metadata (4.6 kB)
+
+Downloading pip-26.2.1-py3-none-any.whl (1.8 MB)
+
+   ---------------------------------------- 1.8/1.8 MB 3.4 MB/s eta 0:00:00
+
+Installing collected packages: pip
+
+  Attempting uninstall: pip
+
+    Found existing installation: pip 25.0.1
+
+    Uninstalling pip-25.0.1:
+
+      Successfully uninstalled pip-25.0.1
+
+Successfully installed pip-26.2.1
+
 
 Last progress: 2s ago
 
@@ -2218,13 +2355,20 @@ Completed At: 2026-10-17T21:54:11-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
+
+
+
+
+    Diretório: C:\Users\marco
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
 -a----        17/10/2026     21:53          28672 telegram_session.session
 
 ---
@@ -2257,27 +2401,48 @@ Completed At: 2026-10-17T21:54:52-03:00
 
 The command exited with code 1.
 Output:
-Buscando chats e canais recentes...
-
-[Canal] Nome: Claude Code Architect - Bruno Bracaioli | ID: -1004498020476
-[Canal] Nome: Forma�o Agentic Builder - NoCode StartUp | ID: -1004350284542
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\listar_chats.py", line 18, in <module>
-    asyncio.run(main())
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
-    return runner.run(main)
-           ^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
-    return self._loop.run_until_complete(task)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
-    return future.result()
-           ^^^^^^^^^^^^^^^
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\listar_chats.py", line 15, in main
-    print(f"[{tipo}] Nome: {d.name} | ID: {d.id}")
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Buscando chats e canais recentes...
+
+
+
+[Canal] Nome: Claude Code Architect - Bruno Bracaioli | ID: -1004498020476
+
+[Canal] Nome: Forma�o Agentic Builder - NoCode StartUp | ID: -1004350284542
+
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\listar_chats.py", line 18, in <module>
+
+    asyncio.run(main())
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+
+    return runner.run(main)
+
+           ^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+
+    return self._loop.run_until_complete(task)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+
+    return future.result()
+
+           ^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\listar_chats.py", line 15, in main
+
+    print(f"[{tipo}] Nome: {d.name} | ID: {d.id}")
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f44c' in position 31: character maps to <undefined>
 
 ---
@@ -2299,115 +2464,224 @@ Completed At: 2026-10-17T21:55:17-03:00
 The command exited with code 0.
 Output:
 <truncated 127 lines>
-[Canal] #A03 🧠 Cabeça de um Milionário - Icaro de Carvalho  -->  ID: -1002509719429
-[Canal] #A03 🧠 Mestre do Networking - Raiam Santos  -->  ID: -1002536184423
-[Canal] #A03 🧠 Rotinas Milionárias - Rodrigo Barbi  -->  ID: -1002605347418
-[Canal] #A03 Automações Inteligentes - Vitor Albuquerque  -->  ID: -1002473592851
-[Canal] #A03 IA Revolution Academy 2  -->  ID: -1002660664445
-[Canal] #A03 COMUNIDADE ELEVAR 369 - DANIEL (CRXZY 244)  -->  ID: -1002436704675
-[Canal] #A03 Formação Em Copywriting 2024 - TURMA 3 - Icaro de Carvalho  -->  ID: -1002257943587
-[Canal] Primeira Classe 2.0 – Lucas Rosa  -->  ID: -1002579583378
-[Canal] #A03 Mestres do Make - Luciana Papini  -->  ID: -1002526231447
-[Canal] #A03 Estudo Alta Performance pMetodo 4  -->  ID: -1002522655070
-[Canal] Ludmila - LINKS💖  -->  ID: -1002693519959
-[Canal] #A01 CorelDRAW Fácil e Profissional - Roberto Gazola [2019]  -->  ID: -1002516693197
-[Canal] #A03 Aprenda a Aprender - Autodidatismo de A a Z - Guilherme Queiroz Schünemann [2021]  -->  ID: -1002524159461
-[Canal] Monstros do Digital !  -->  ID: -1002459563776
-[Canal] UpInside Agencia de Valor-Robson Leite-2024  -->  ID: -1002084795087
-[Canal] Tecnica com Brutalidade 2.0 - Fabricio Pacholok  -->  ID: -1001870688804
-[Canal] Jogador Caro Zerando o jogo social versão 2021 - Fê Alves  -->  ID: -1001894660729
-[Canal] CIENTISTA DO MARKETING DIGITAL - ATUALIZADO 30-01-2024  -->  ID: -1002029596237
-[Canal] Aulas de Violão do Zero  -->  ID: -1002129568209
-[Canal] Academia do Importador (ATUALIZADO)  -->  ID: -1002104553712
-[Canal] Assunto infinito  -->  ID: -1002066868351
-[Canal] #n5 Formação Mestres da Automação - Luciana Papini  -->  ID: -1002313275212
-[Canal] #n5 TREINAMENTO GESTOR DE AUTOMAÇÃO  -->  ID: -1002298290314
-[Canal] #n5 GPS Minhas Jornadas - Elton Euler  -->  ID: -1002337110268
-[Canal] #A1 A Nova Automação - Kaique Grigoletto  -->  ID: -1002313112410
-[Canal] Gestor de Performance - Diego Santana  -->  ID: -1002304410993
-[Canal] Keep Nomade - Freeigor  -->  ID: -1002167250340
-[Canal] Mecânica, Elétrica e Injeção de Motos - Elton Pinheiro  -->  ID: -1002328028702
-[Canal] #n3 Piano Bliss Premium Vitalício - WA Music Life [2022]  -->  ID: -1002305466798
-[Canal] Mentoria Predestinado ao Milhão - Lucas Barbosa  -->  ID: -1002149857413
-[Canal] RCI - Pablo Marçal  -->  ID: -1002212495712
-[Canal] Escola da Automação - Thales  -->  ID: -1002153965019
-[Canal] Viver de Mentoria - Jonas Kaz  -->  ID: -1002204665266
-[Canal] Hiper Persuasão - El Professor  -->  ID: -1002294814358
-[Canal] #n1 A Ciência da Riqueza - Pablo Marçal  -->  ID: -1002203472155
-[Canal] Criadores do Futuro - Hanna  -->  ID: -1002177955643
-[Canal] Funil Contagioso - Weriques Guga (Close Friends)  -->  ID: -1002438249457
-[Canal] #n3 Piano Adoração - Andre Sorio [2021]  -->  ID: -1002224524147
-[Canal] Formação Novos Milionarios  -->  ID: -1002190926629
-[Canal] Método Renda de Rua - Felipe  -->  ID: -1002397557274
-[Canal] Fórmula Riqueza Digital - Kayky Janiszewski  -->  ID: -1002447449308
-[Canal] #n1 Networking Pro  -->  ID: -1002152086173
-[Canal] A Ordem-Felipe Alves-2024  -->  ID: -1002162017633
-[Canal] ELEMENTAR ACADEMY 2  -->  ID: -1002332325913
-[Canal] #n1 Como estudar e como ler livros 2  -->  ID: -1002198355094
-[Canal] Corpo Forte Com Calistenia  -->  ID: -1002243922402
-[Canal] Vender Nicho Black - Fabio Riccota  -->  ID: -1002391549274
-[Canal] Jornada Caps 2  -->  ID: -1002405937876
-[Canal] CURSO VIOLAO PARA O REINO  -->  ID: -1002420651666
-[Canal] Mapeamento aéreo e Topografia com drones  -->  ID: -1002264566998
-[Canal] Modo Caverna - Iuri Meira 2024  -->  ID: -1002346783830
-[Canal] Arrancada Digital-Pablo Marcal-2022 - Copy  -->  ID: -1002223478946
-[Canal] weverton lima cardapio online com whatsapp  -->  ID: -1002432707449
-[Canal] Treinamento Bitcoin Black Pill - Renato Amoedo e Alan Schramm - (Completo e Organizado)  -->  ID: -1002371292038
-[Canal] Manual do Macho Moderno - Raiam  -->  ID: -1002186409410
-[Canal] M S E Maquina de Seguidores Engajados-Willian Binder-2024  -->  ID: -1002243156201
-[Canal] #n3 Mentoria Mecanismo Dólar - Daiane  -->  ID: -1002391492040
-[Canal] FUNNEL BUILDER  -->  ID: -1002469041681
-[Canal] #n4 O Próximo Milionário - Tiago Relogio  -->  ID: -1002379426879
-[Canal] #n4 Treinamentos Caio Martins  -->  ID: -1002162589457
-[Canal] #A1 SmartDev Academy - Automações Inteligentes  -->  ID: -1002347133565
-[Canal] #n3 Curso de Violão - Teoria Musical Cifra Club  -->  ID: -1002262462131
-[Canal] #n4 Automação Sem Limites 2024 - Maicon Ramos  -->  ID: -1002401671940
-[Canal] #n5 Palestra e Oratória - Pablo Marçal  -->  ID: -1002294153686
-[Canal] [PACK] Hashtag Treinamentos (Novembro2023) - 2  -->  ID: -1002033181525
-[Canal] Comunidade Sobral de Tráfego - Parte 1  -->  ID: -1001942684779
-[Canal] Máquina da Prospecção - Giovanni Saraiva  -->  ID: -1002132467790
-[Canal] [iAzazelOfc] - metodocve  -->  ID: -1002085841177
-[Canal] Manual do Nômade  -->  ID: -1001981165969
-[Canal] CF Jeff Ecomm  -->  ID: -1001913699500
-[Canal] [PACK] Hashtag Treinamentos (Novembro2023)  -->  ID: -1002083564348
-[Canal] Zerando o Drop - Thiago Hora - Copia  -->  ID: -1001827675878
-[Canal] O Script - Rodrigo  -->  ID: -1002140583603
-[Canal] #A2 Método LTV Automações Magnéticas (Pack) - Mateus Dias  -->  ID: -1002393012642
-[Canal] #A1 Pense Academy Black Automação - Pedro Emanuel  -->  ID: -1002357715323
-[Canal] #A1 Seca Abdômen - Daniel Fabri Gutierrez  -->  ID: -1002462434314
-[Canal] Marketing de Geolocalização - Derik David  -->  ID: -1001891553239
-[Canal] #A2 🧠 A Ordem dos Estrategistas- Nero Freitas  -->  ID: -1002300874504
-[Canal] JHONE STORE AVISOS  -->  ID: -1001572615197
-[Canal] DZA: Digitalz Academy – Rafael Jovem Empreendedor  -->  ID: -1002424138177
-[Canal] Alcance de Milhões - Filipe Penoni  -->  ID: -1002473690998
-[Grupo] DL tips 95%+  -->  ID: -4579698298
-[Canal] #A2 Como Estudar de Verdade MPETE-Instituto Charles Peterson-2020  -->  ID: -1002493870607
-[Canal] Rastracking100 WPP 2.0: Rastreio e Tracking de campanhas diretas WhatsApp – Dericson Calari  -->  ID: -1002361141197
-[Canal] Ecommerce de Moda Masculina – Matheus Almeida  -->  ID: -1002448223841
-[Canal] #A2 Growth Advisor - Lucas Felix  -->  ID: -1002183825047
-[Canal] Hot Vazados 🇧🇷 - (Convite Black)  -->  ID: -1002078024504
-[Canal] A Ordem-Felipe Alves-2024  -->  ID: -1002210320514
-[Canal] O Pior Ano da Sua Vida 2022 Pablo Marcal  -->  ID: -1002194697630
-[Canal] A base de tudo - Pablo Marçal  -->  ID: -1002091599825
-[Canal] Contingência Extrema – Mavo Castro  -->  ID: -1002024145172
-[Canal] Código Viral - Oney Araujo  -->  ID: -1002029537480
-[Canal] Assunto Infinito 3.0 – Nerd Sedutor  -->  ID: -1001634110333
-[Canal] Mentoria Ads [Encapsulados] - Patrick Silva Ads  -->  ID: -1002020409513
-[Canal] Aprenda VFX – Lucas Sena  -->  ID: -1002066068182
-[Canal] Sistema Vendas SaaS Loja de Roupas-Hugo Cursos-2022  -->  ID: -1002060616310
-[Canal] Jogador Caro - Fe Alves  -->  ID: -1002135208246
-[Canal] Lives de Sucesso Curso de Transmissao Ao Vivo-Aureo Souza-2022  -->  ID: -1002048528470
-[Canal] Violao-Marcos Kaiser-2023  -->  ID: -1001931890116
-[Canal] Photoshop e Social Media – Diego Brandão  -->  ID: -1001900201716
-[Canal] Projeto Maple – Vinicius Gambeta  -->  ID: -1001731470437
-[Canal] Maquina de Vendas Online  -->  ID: -1001940829321
-[Canal] Alcance de Milhoes-Filipe Penoni-2022  -->  ID: -1001835121713
-[Canal] Curso de Violão Método Tríade - Heitor Castro (Mais que Música) - COMPLETO  -->  ID: -1001943595931
-[Grupo] LUKASS ASSINATURAS  -->  ID: -900902454
-[Canal] Mentoria Formação Novos Milionários  -->  ID: -1001361460919
-[Canal] Alcance de milhões - PENONI gb  -->  ID: -1001817046400
-[Canal] Reprograme seu cérebro 3.0-Andre Buric  -->  ID: -1001891590717
-[Canal] Mentoria de Drones-Mastercod-2022  -->  ID: -1001819391979
+[Canal] #A03 🧠 Cabeça de um Milionário - Icaro de Carvalho  -->  ID: -1002509719429
+
+[Canal] #A03 🧠 Mestre do Networking - Raiam Santos  -->  ID: -1002536184423
+
+[Canal] #A03 🧠 Rotinas Milionárias - Rodrigo Barbi  -->  ID: -1002605347418
+
+[Canal] #A03 Automações Inteligentes - Vitor Albuquerque  -->  ID: -1002473592851
+
+[Canal] #A03 IA Revolution Academy 2  -->  ID: -1002660664445
+
+[Canal] #A03 COMUNIDADE ELEVAR 369 - DANIEL (CRXZY 244)  -->  ID: -1002436704675
+
+[Canal] #A03 Formação Em Copywriting 2024 - TURMA 3 - Icaro de Carvalho  -->  ID: -1002257943587
+
+[Canal] Primeira Classe 2.0 – Lucas Rosa  -->  ID: -1002579583378
+
+[Canal] #A03 Mestres do Make - Luciana Papini  -->  ID: -1002526231447
+
+[Canal] #A03 Estudo Alta Performance pMetodo 4  -->  ID: -1002522655070
+
+[Canal] Ludmila - LINKS💖  -->  ID: -1002693519959
+
+[Canal] #A01 CorelDRAW Fácil e Profissional - Roberto Gazola [2019]  -->  ID: -1002516693197
+
+[Canal] #A03 Aprenda a Aprender - Autodidatismo de A a Z - Guilherme Queiroz Schünemann [2021]  -->  ID: -1002524159461
+
+[Canal] Monstros do Digital !  -->  ID: -1002459563776
+
+[Canal] UpInside Agencia de Valor-Robson Leite-2024  -->  ID: -1002084795087
+
+[Canal] Tecnica com Brutalidade 2.0 - Fabricio Pacholok  -->  ID: -1001870688804
+
+[Canal] Jogador Caro Zerando o jogo social versão 2021 - Fê Alves  -->  ID: -1001894660729
+
+[Canal] CIENTISTA DO MARKETING DIGITAL - ATUALIZADO 30-01-2024  -->  ID: -1002029596237
+
+[Canal] Aulas de Violão do Zero  -->  ID: -1002129568209
+
+[Canal] Academia do Importador (ATUALIZADO)  -->  ID: -1002104553712
+
+[Canal] Assunto infinito  -->  ID: -1002066868351
+
+[Canal] #n5 Formação Mestres da Automação - Luciana Papini  -->  ID: -1002313275212
+
+[Canal] #n5 TREINAMENTO GESTOR DE AUTOMAÇÃO  -->  ID: -1002298290314
+
+[Canal] #n5 GPS Minhas Jornadas - Elton Euler  -->  ID: -1002337110268
+
+[Canal] #A1 A Nova Automação - Kaique Grigoletto  -->  ID: -1002313112410
+
+[Canal] Gestor de Performance - Diego Santana  -->  ID: -1002304410993
+
+[Canal] Keep Nomade - Freeigor  -->  ID: -1002167250340
+
+[Canal] Mecânica, Elétrica e Injeção de Motos - Elton Pinheiro  -->  ID: -1002328028702
+
+[Canal] #n3 Piano Bliss Premium Vitalício - WA Music Life [2022]  -->  ID: -1002305466798
+
+[Canal] Mentoria Predestinado ao Milhão - Lucas Barbosa  -->  ID: -1002149857413
+
+[Canal] RCI - Pablo Marçal  -->  ID: -1002212495712
+
+[Canal] Escola da Automação - Thales  -->  ID: -1002153965019
+
+[Canal] Viver de Mentoria - Jonas Kaz  -->  ID: -1002204665266
+
+[Canal] Hiper Persuasão - El Professor  -->  ID: -1002294814358
+
+[Canal] #n1 A Ciência da Riqueza - Pablo Marçal  -->  ID: -1002203472155
+
+[Canal] Criadores do Futuro - Hanna  -->  ID: -1002177955643
+
+[Canal] Funil Contagioso - Weriques Guga (Close Friends)  -->  ID: -1002438249457
+
+[Canal] #n3 Piano Adoração - Andre Sorio [2021]  -->  ID: -1002224524147
+
+[Canal] Formação Novos Milionarios  -->  ID: -1002190926629
+
+[Canal] Método Renda de Rua - Felipe  -->  ID: -1002397557274
+
+[Canal] Fórmula Riqueza Digital - Kayky Janiszewski  -->  ID: -1002447449308
+
+[Canal] #n1 Networking Pro  -->  ID: -1002152086173
+
+[Canal] A Ordem-Felipe Alves-2024  -->  ID: -1002162017633
+
+[Canal] ELEMENTAR ACADEMY 2  -->  ID: -1002332325913
+
+[Canal] #n1 Como estudar e como ler livros 2  -->  ID: -1002198355094
+
+[Canal] Corpo Forte Com Calistenia  -->  ID: -1002243922402
+
+[Canal] Vender Nicho Black - Fabio Riccota  -->  ID: -1002391549274
+
+[Canal] Jornada Caps 2  -->  ID: -1002405937876
+
+[Canal] CURSO VIOLAO PARA O REINO  -->  ID: -1002420651666
+
+[Canal] Mapeamento aéreo e Topografia com drones  -->  ID: -1002264566998
+
+[Canal] Modo Caverna - Iuri Meira 2024  -->  ID: -1002346783830
+
+[Canal] Arrancada Digital-Pablo Marcal-2022 - Copy  -->  ID: -1002223478946
+
+[Canal] weverton lima cardapio online com whatsapp  -->  ID: -1002432707449
+
+[Canal] Treinamento Bitcoin Black Pill - Renato Amoedo e Alan Schramm - (Completo e Organizado)  -->  ID: -1002371292038
+
+[Canal] Manual do Macho Moderno - Raiam  -->  ID: -1002186409410
+
+[Canal] M S E Maquina de Seguidores Engajados-Willian Binder-2024  -->  ID: -1002243156201
+
+[Canal] #n3 Mentoria Mecanismo Dólar - Daiane  -->  ID: -1002391492040
+
+[Canal] FUNNEL BUILDER  -->  ID: -1002469041681
+
+[Canal] #n4 O Próximo Milionário - Tiago Relogio  -->  ID: -1002379426879
+
+[Canal] #n4 Treinamentos Caio Martins  -->  ID: -1002162589457
+
+[Canal] #A1 SmartDev Academy - Automações Inteligentes  -->  ID: -1002347133565
+
+[Canal] #n3 Curso de Violão - Teoria Musical Cifra Club  -->  ID: -1002262462131
+
+[Canal] #n4 Automação Sem Limites 2024 - Maicon Ramos  -->  ID: -1002401671940
+
+[Canal] #n5 Palestra e Oratória - Pablo Marçal  -->  ID: -1002294153686
+
+[Canal] [PACK] Hashtag Treinamentos (Novembro2023) - 2  -->  ID: -1002033181525
+
+[Canal] Comunidade Sobral de Tráfego - Parte 1  -->  ID: -1001942684779
+
+[Canal] Máquina da Prospecção - Giovanni Saraiva  -->  ID: -1002132467790
+
+[Canal] [iAzazelOfc] - metodocve  -->  ID: -1002085841177
+
+[Canal] Manual do Nômade  -->  ID: -1001981165969
+
+[Canal] CF Jeff Ecomm  -->  ID: -1001913699500
+
+[Canal] [PACK] Hashtag Treinamentos (Novembro2023)  -->  ID: -1002083564348
+
+[Canal] Zerando o Drop - Thiago Hora - Copia  -->  ID: -1001827675878
+
+[Canal] O Script - Rodrigo  -->  ID: -1002140583603
+
+[Canal] #A2 Método LTV Automações Magnéticas (Pack) - Mateus Dias  -->  ID: -1002393012642
+
+[Canal] #A1 Pense Academy Black Automação - Pedro Emanuel  -->  ID: -1002357715323
+
+[Canal] #A1 Seca Abdômen - Daniel Fabri Gutierrez  -->  ID: -1002462434314
+
+[Canal] Marketing de Geolocalização - Derik David  -->  ID: -1001891553239
+
+[Canal] #A2 🧠 A Ordem dos Estrategistas- Nero Freitas  -->  ID: -1002300874504
+
+[Canal] JHONE STORE AVISOS  -->  ID: -1001572615197
+
+[Canal] DZA: Digitalz Academy – Rafael Jovem Empreendedor  -->  ID: -1002424138177
+
+[Canal] Alcance de Milhões - Filipe Penoni  -->  ID: -1002473690998
+
+[Grupo] DL tips 95%+  -->  ID: -4579698298
+
+[Canal] #A2 Como Estudar de Verdade MPETE-Instituto Charles Peterson-2020  -->  ID: -1002493870607
+
+[Canal] Rastracking100 WPP 2.0: Rastreio e Tracking de campanhas diretas WhatsApp – Dericson Calari  -->  ID: -1002361141197
+
+[Canal] Ecommerce de Moda Masculina – Matheus Almeida  -->  ID: -1002448223841
+
+[Canal] #A2 Growth Advisor - Lucas Felix  -->  ID: -1002183825047
+
+[Canal] Hot Vazados 🇧🇷 - (Convite Black)  -->  ID: -1002078024504
+
+[Canal] A Ordem-Felipe Alves-2024  -->  ID: -1002210320514
+
+[Canal] O Pior Ano da Sua Vida 2022 Pablo Marcal  -->  ID: -1002194697630
+
+[Canal] A base de tudo - Pablo Marçal  -->  ID: -1002091599825
+
+[Canal] Contingência Extrema – Mavo Castro  -->  ID: -1002024145172
+
+[Canal] Código Viral - Oney Araujo  -->  ID: -1002029537480
+
+[Canal] Assunto Infinito 3.0 – Nerd Sedutor  -->  ID: -1001634110333
+
+[Canal] Mentoria Ads [Encapsulados] - Patrick Silva Ads  -->  ID: -1002020409513
+
+[Canal] Aprenda VFX – Lucas Sena  -->  ID: -1002066068182
+
+[Canal] Sistema Vendas SaaS Loja de Roupas-Hugo Cursos-2022  -->  ID: -1002060616310
+
+[Canal] Jogador Caro - Fe Alves  -->  ID: -1002135208246
+
+[Canal] Lives de Sucesso Curso de Transmissao Ao Vivo-Aureo Souza-2022  -->  ID: -1002048528470
+
+[Canal] Violao-Marcos Kaiser-2023  -->  ID: -1001931890116
+
+[Canal] Photoshop e Social Media – Diego Brandão  -->  ID: -1001900201716
+
+[Canal] Projeto Maple – Vinicius Gambeta  -->  ID: -1001731470437
+
+[Canal] Maquina de Vendas Online  -->  ID: -1001940829321
+
+[Canal] Alcance de Milhoes-Filipe Penoni-2022  -->  ID: -1001835121713
+
+[Canal] Curso de Violão Método Tríade - Heitor Castro (Mais que Música) - COMPLETO  -->  ID: -1001943595931
+
+[Grupo] LUKASS ASSINATURAS  -->  ID: -900902454
+
+[Canal] Mentoria Formação Novos Milionários  -->  ID: -1001361460919
+
+[Canal] Alcance de milhões - PENONI gb  -->  ID: -1001817046400
+
+[Canal] Reprograme seu cérebro 3.0-Andre Buric  -->  ID: -1001891590717
+
+[Canal] Mentoria de Drones-Mastercod-2022  -->  ID: -1001819391979
+
 [Canal] Programa Acelerando Faturamento de Loja-Dino Gueno-2022  -->  ID: -1001865203788
 
 ---
@@ -2608,8 +2882,10 @@ Completed At: 2026-10-17T22:12:39-03:00
 
 The command exited with code 0.
 Output:
-Procurando o canal do Leandro Ladeira / Venda Todo Santo Dia...
-
+Procurando o canal do Leandro Ladeira / Venda Todo Santo Dia...
+
+
+
 ENCONTRADO: #10 Venda Todo Santo Dia 2026 - Leandro Ladeira | ID: -1003844246747 | Tipo: Canal
 
 ---
@@ -2630,13 +2906,20 @@ Completed At: 2026-10-17T22:13:09-03:00
 
 The command exited with code 0.
 Output:
-Iniciando varredura em: #10 Venda Todo Santo Dia 2026 - Leandro Ladeira (ID: -1003844246747)
-
-==================================================
-VARREDURA CONCLUÍDA COM SUCESSO!
-Total de Aulas/Vídeos Encontrados: 157
-Tamanho total dos Vídeos: 33.73 GB
-Duração total do curso: 55.05 horas
+Iniciando varredura em: #10 Venda Todo Santo Dia 2026 - Leandro Ladeira (ID: -1003844246747)
+
+
+
+==================================================
+
+VARREDURA CONCLUÍDA COM SUCESSO!
+
+Total de Aulas/Vídeos Encontrados: 157
+
+Tamanho total dos Vídeos: 33.73 GB
+
+Duração total do curso: 55.05 horas
+
 ==================================================
 
 ---
@@ -2648,9 +2931,12 @@ Completed At: 2026-10-17T22:13:19-03:00
 
 The command exited with code 0.
 Output:
-
-Name FreeGB UsedGB
----- ------ ------
+
+
+Name FreeGB UsedGB
+
+---- ------ ------
+
 C    336,99 138,86
 
 ---
@@ -2662,15 +2948,24 @@ Completed At: 2026-10-17T22:13:28-03:00
 
 The command exited with code 1.
 Output:
-No linha:7 caractere:46
-+     print(f\"ID {a['msg_id']}: [{mins} min | {a['size_mb']} MB] -> {a ...
-+                                              ~~~~~~~~~~~~~~
-Expressões são permitidas apenas como o primeiro elemento de um pipeline.
-No linha:7 caractere:61
-+ ...   print(f\"ID {a['msg_id']}: [{mins} min | {a['size_mb']} MB] -> {a[' ...
-+                                                               ~~~
-Token 'MB]' inesperado na expressão ou instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:7 caractere:46
+
++     print(f\"ID {a['msg_id']}: [{mins} min | {a['size_mb']} MB] -> {a ...
+
++                                              ~~~~~~~~~~~~~~
+
+Expressões são permitidas apenas como o primeiro elemento de um pipeline.
+
+No linha:7 caractere:61
+
++ ...   print(f\"ID {a['msg_id']}: [{mins} min | {a['size_mb']} MB] -> {a[' ...
+
++                                                               ~~~
+
+Token 'MB]' inesperado na expressão ou instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : ExpressionsMustBeFirstInPipeline
 
 ---
@@ -2682,50 +2977,94 @@ Completed At: 2026-10-17T22:13:36-03:00
 
 The command exited with code 0.
 Output:
-{
-  "canal": "#10 Venda Todo Santo Dia 2026 - Leandro Ladeira",
-  "total_aulas": 157,
-  "tamanho_total_gb": 33.73,
-  "duracao_total_horas": 55.05,
-  "aulas": [
-    {
-      "msg_id": 5,
-      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
-      "titulo": "#F001 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
-      "duration_sec": 71.894,
-      "size_mb": 9.91,
-      "mime": "video/mp4"
-    },
-    {
-      "msg_id": 6,
-      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
-      "titulo": "#F002 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
-      "duration_sec": 129.0,
-      "size_mb": 13.25,
-      "mime": "video/mp4"
-    },
-    {
-      "msg_id": 7,
-      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
-      "titulo": "#F003 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
-      "duration_sec": 136.0,
-      "size_mb": 12.97,
-      "mime": "video/mp4"
-    },
-    {
-      "msg_id": 8,
-      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
-      "titulo": "#F004 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
-      "duration_sec": 429.0,
-      "size_mb": 125.23,
-      "mime": "video/mp4"
-    },
-    {
-      "msg_id": 9,
-      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
-      "titulo": "#F005 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
-      "duration_sec": 1015.0,
-      "size_mb": 151.51,
+{
+
+  "canal": "#10 Venda Todo Santo Dia 2026 - Leandro Ladeira",
+
+  "total_aulas": 157,
+
+  "tamanho_total_gb": 33.73,
+
+  "duracao_total_horas": 55.05,
+
+  "aulas": [
+
+    {
+
+      "msg_id": 5,
+
+      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
+
+      "titulo": "#F001 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
+
+      "duration_sec": 71.894,
+
+      "size_mb": 9.91,
+
+      "mime": "video/mp4"
+
+    },
+
+    {
+
+      "msg_id": 6,
+
+      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
+
+      "titulo": "#F002 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
+
+      "duration_sec": 129.0,
+
+      "size_mb": 13.25,
+
+      "mime": "video/mp4"
+
+    },
+
+    {
+
+      "msg_id": 7,
+
+      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
+
+      "titulo": "#F003 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
+
+      "duration_sec": 136.0,
+
+      "size_mb": 12.97,
+
+      "mime": "video/mp4"
+
+    },
+
+    {
+
+      "msg_id": 8,
+
+      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
+
+      "titulo": "#F004 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
+
+      "duration_sec": 429.0,
+
+      "size_mb": 125.23,
+
+      "mime": "video/mp4"
+
+    },
+
+    {
+
+      "msg_id": 9,
+
+      "file_name": "01. aula - By @xEistibus â¤ï¸â€ðŸ”¥.mp4",
+
+      "titulo": "#F005 01. aula - By @xEistibus â¤ï¸â€ðŸ”¥",
+
+      "duration_sec": 1015.0,
+
+      "size_mb": 151.51,
+
       "mime": "video/mp4"
 
 ---
@@ -2808,9 +3147,12 @@ Completed At: 2026-10-17T22:16:23-03:00
 
 The command exited with code 0.
 Output:
-
-Name                    AdapterRAM DriverVersion
-----                    ---------- -------------
+
+
+Name                    AdapterRAM DriverVersion
+
+----                    ---------- -------------
+
 AMD Radeon(TM) Graphics  536870912 32.0.21030.31
 
 ---
@@ -2835,20 +3177,34 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-180.log
 Log output:
 <truncated 38 lines>
-ng anyio-4.15.1-py3-none-any.whl.metadata (4.7 kB)
-Collecting httpcore2==2.13.1 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
-  Downloading httpcore2-2.13.1-py3-none-any.whl.metadata (26 kB)
-Collecting idna>=3.18 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
-  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
-Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
-  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
-Collecting h11>=0.16 (from httpcore2==2.13.1->httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
-  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
-Collecting colorama (from tqdm->faster-whisper)
-  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
-Downloading faster_whisper-1.2.1-py3-none-any.whl (1.1 MB)
-   ---------------------------------------- 1.1/1.1 MB 1.6 MB/s  0:00:00
-Downloading ctranslate2-4.8.3-cp312-cp312-win_amd64.whl (19.2 MB)
+ng anyio-4.15.1-py3-none-any.whl.metadata (4.7 kB)
+
+Collecting httpcore2==2.13.1 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
+
+  Downloading httpcore2-2.13.1-py3-none-any.whl.metadata (26 kB)
+
+Collecting idna>=3.18 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
+
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
+
+  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+
+Collecting h11>=0.16 (from httpcore2==2.13.1->httpx2<3,>=2.0.0->huggingface-hub>=0.21->faster-whisper)
+
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+
+Collecting colorama (from tqdm->faster-whisper)
+
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+
+Downloading faster_whisper-1.2.1-py3-none-any.whl (1.1 MB)
+
+   ---------------------------------------- 1.1/1.1 MB 1.6 MB/s  0:00:00
+
+Downloading ctranslate2-4.8.3-cp312-cp312-win_amd64.whl (19.2 MB)
+
 
 Last progress: 4s ago
 
@@ -2884,20 +3240,34 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-180.log
 Log output:
 <truncated 68 lines>
-4.2.1-py3-none-any.whl (162 kB)
-Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
-Downloading h11-0.16.0-py3-none-any.whl (37 kB)
-Downloading idna-3.20-py3-none-any.whl (69 kB)
-Downloading numpy-2.5.4-cp312-cp312-win_amd64.whl (12.6 MB)
-   ---------------------------------------- 12.6/12.6 MB 2.6 MB/s  0:00:04
-Downloading packaging-26.3-py3-none-any.whl (129 kB)
-Downloading protobuf-7.36.2-cp310-abi3-win_amd64.whl (456 kB)
-Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
-Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
-Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
-Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
-Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
-Installing collected packages: flatbuffers, typing-extensions, truststore, pyyaml, protobuf, packaging, numpy, idna, hf-xet, h11, fsspec, filelock, colorama, click, av, tqdm, onnxruntime, httpcore2, ctranslate2, anyio, httpx2, huggingface-hub, tokenizers, faster-whisper
+4.2.1-py3-none-any.whl (162 kB)
+
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+
+Downloading numpy-2.5.4-cp312-cp312-win_amd64.whl (12.6 MB)
+
+   ---------------------------------------- 12.6/12.6 MB 2.6 MB/s  0:00:04
+
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+
+Downloading protobuf-7.36.2-cp310-abi3-win_amd64.whl (456 kB)
+
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+
+Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+
+Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+
+Installing collected packages: flatbuffers, typing-extensions, truststore, pyyaml, protobuf, packaging, numpy, idna, hf-xet, h11, fsspec, filelock, colorama, click, av, tqdm, onnxruntime, httpcore2, ctranslate2, anyio, httpx2, huggingface-hub, tokenizers, faster-whisper
+
 
 Last progress: 13s ago
 
@@ -2939,7 +3309,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-194
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-194.log
 Log output:
-Faster-Whisper OK!
+Faster-Whisper OK!
+
 
 Last progress: 3s ago
 
@@ -2974,10 +3345,14 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-201.log
 Log output:
 <truncated 4 lines>
-HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
-To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
-  warnings.warn(message)
+HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+
+  warnings.warn(message)
+
 
 Last progress: 3s ago
 
@@ -3019,10 +3394,14 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-201.log
 Log output:
 <truncated 4 lines>
-HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
-To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
-  warnings.warn(message)
+HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+
+  warnings.warn(message)
+
 
 Last progress: 52s ago
 
@@ -3047,13 +3426,20 @@ Completed At: 2026-10-17T22:19:56-03:00
 
 The command exited with code 0.
 Output:
-
-
-Count    : 8
-Average  : 
-Sum      : 2666572
-Maximum  : 
-Minimum  : 
+
+
+
+
+Count    : 8
+
+Average  : 
+
+Sum      : 2666572
+
+Maximum  : 
+
+Minimum  : 
+
 Property : Length
 
 ---
@@ -3086,10 +3472,14 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-201.log
 Log output:
 <truncated 4 lines>
-HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
-To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
-  warnings.warn(message)
+HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+
+  warnings.warn(message)
+
 
 Last progress: 2m2s ago
 
@@ -3102,13 +3492,20 @@ Completed At: 2026-10-17T22:21:04-03:00
 
 The command exited with code 0.
 Output:
-
-
-Count    : 8
-Average  : 
-Sum      : 2666572
-Maximum  : 
-Minimum  : 
+
+
+
+
+Count    : 8
+
+Average  : 
+
+Sum      : 2666572
+
+Maximum  : 
+
+Minimum  : 
+
 Property : Length
 
 ---
@@ -3140,7 +3537,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-225
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-225.log
 Log output:
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
 
 Last progress: 23s ago
 
@@ -3269,16 +3667,26 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-249
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-249.log
 Log output:
-Collecting av<14.0.0
-  Downloading av-13.1.0-cp312-cp312-win_amd64.whl.metadata (4.6 kB)
-Downloading av-13.1.0-cp312-cp312-win_amd64.whl (25.8 MB)
-   ---------------------------------------- 25.8/25.8 MB 3.1 MB/s  0:00:08
-Installing collected packages: av
-  Attempting uninstall: av
-    Found existing installation: av 19.0.1
-    Uninstalling av-19.0.1:
-      Successfully uninstalled av-19.0.1
-Successfully installed av-13.1.0
+Collecting av<14.0.0
+
+  Downloading av-13.1.0-cp312-cp312-win_amd64.whl.metadata (4.6 kB)
+
+Downloading av-13.1.0-cp312-cp312-win_amd64.whl (25.8 MB)
+
+   ---------------------------------------- 25.8/25.8 MB 3.1 MB/s  0:00:08
+
+Installing collected packages: av
+
+  Attempting uninstall: av
+
+    Found existing installation: av 19.0.1
+
+    Uninstalling av-19.0.1:
+
+      Successfully uninstalled av-19.0.1
+
+Successfully installed av-13.1.0
+
 
 Last progress: 5s ago
 
@@ -3353,13 +3761,20 @@ Completed At: 2026-10-17T22:25:34-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
 -a---l        17/10/2026     22:25         432260 temp_5.mp3
 
 ---
@@ -3390,14 +3805,22 @@ Completed At: 2026-10-17T22:26:22-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: 
-    C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
+
+
+
+
+    Diretório: 
+
+    C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
 -a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md
 
 ---
@@ -3411,38 +3834,70 @@ Total Lines: 33
 Total Bytes: 2476
 Showing lines 1 to 33
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # #F001 01. aula - By @xEistibus ❤️‍🔥
-2: 
-3: - **ID da Mensagem:** `5`
-4: - **Duração Estimada:** `1.2 minutos`
-5: - **Arquivo Original:** `01. aula - By @xEistibus ❤️‍🔥.mp4`
-6: 
-7: ---
-8: 
-9: ## 📝 Transcrição com Marcadores de Tempo
-10: 
-11: [00:00 - 00:11] Seja bem-vindo a mais um tutorial da Red Eagle, hoje vamos aprender como fazer o download
-12: [00:11 - 00:13] do material de apoio.
-13: [00:13 - 00:20] Na sua área de membros, acesse o curso que seja do seu interesse para baixar o material
-14: [00:20 - 00:21] de apoio.
-15: [00:21 - 00:29] Acesse o módulo e a aula da qual você deseja baixar o material.
-16: [00:29 - 00:33] Abaixo do preço de vídeo, existem duas áreas que dedicamos a deixar os conteúdos adicionais
-17: [00:33 - 00:34] do curso.
-18: [00:34 - 00:38] Você vai encontrar o material de apoio na aba Materiais.
-19: [00:38 - 00:44] Confira se o material de apoio é equivalente à aula que você está a assistir e clique no botão
-20: [00:44 - 00:45] da um lote.
-21: [00:45 - 00:50] Salve-se material na sua área de trabalho ou em alguma pasta dedicada dentro do seu computador.
-22: [00:50 - 00:55] Assim que o material tivesse sido concluído da um lote, você pode clicar pra abrir e terá
-23: [00:55 - 01:00] acesso a todo o material de apoio que preparamos para contribuir com os seus estudos da área.
-24: [01:00 - 01:03] Esperamos que esse tutorial tenha te ajudado ou até uma experiência melhor com o curso
-25: [01:03 - 01:05] da Red Eagle.
-26: [01:05 - 01:05] Até outro dia.
-27: 
-28: ---
-29: 
-30: ## 📄 Texto Corrido Completo
-31: 
-32: Seja bem-vindo a mais um tutorial da Red Eagle, hoje vamos aprender como fazer o download do material de apoio. Na sua área de membros, acesse o curso que seja do seu interesse para baixar o material de apoio. Acesse o módulo e a aula da qual você deseja baixar o material. Abaixo do preço de vídeo, existem duas áreas que dedicamos a deixar os conteúdos adicionais do curso. Você vai encontrar o material de apoio na aba Materiais. Confira se o material de apoio é equivalente à aula que você está a assistir e clique no botão da um lote. Salve-se material na sua área de trabalho ou em alguma pasta dedicada dentro do seu computador. Assim que o material tivesse sido concluído da um lote, você pode clicar pra abrir e terá acesso a todo o material de apoio que preparamos para contribuir com os seus estudos da área. Esperamos que esse tutorial tenha te ajudado ou até uma experiência melhor com o curso da Red Eagle. Até outro dia.
+1: # #F001 01. aula - By @xEistibus ❤️‍🔥
+
+2: 
+
+3: - **ID da Mensagem:** `5`
+
+4: - **Duração Estimada:** `1.2 minutos`
+
+5: - **Arquivo Original:** `01. aula - By @xEistibus ❤️‍🔥.mp4`
+
+6: 
+
+7: ---
+
+8: 
+
+9: ## 📝 Transcrição com Marcadores de Tempo
+
+10: 
+
+11: [00:00 - 00:11] Seja bem-vindo a mais um tutorial da Red Eagle, hoje vamos aprender como fazer o download
+
+12: [00:11 - 00:13] do material de apoio.
+
+13: [00:13 - 00:20] Na sua área de membros, acesse o curso que seja do seu interesse para baixar o material
+
+14: [00:20 - 00:21] de apoio.
+
+15: [00:21 - 00:29] Acesse o módulo e a aula da qual você deseja baixar o material.
+
+16: [00:29 - 00:33] Abaixo do preço de vídeo, existem duas áreas que dedicamos a deixar os conteúdos adicionais
+
+17: [00:33 - 00:34] do curso.
+
+18: [00:34 - 00:38] Você vai encontrar o material de apoio na aba Materiais.
+
+19: [00:38 - 00:44] Confira se o material de apoio é equivalente à aula que você está a assistir e clique no botão
+
+20: [00:44 - 00:45] da um lote.
+
+21: [00:45 - 00:50] Salve-se material na sua área de trabalho ou em alguma pasta dedicada dentro do seu computador.
+
+22: [00:50 - 00:55] Assim que o material tivesse sido concluído da um lote, você pode clicar pra abrir e terá
+
+23: [00:55 - 01:00] acesso a todo o material de apoio que preparamos para contribuir com os seus estudos da área.
+
+24: [01:00 - 01:03] Esperamos que esse tutorial tenha te ajudado ou até uma experiência melhor com o curso
+
+25: [01:03 - 01:05] da Red Eagle.
+
+26: [01:05 - 01:05] Até outro dia.
+
+27: 
+
+28: ---
+
+29: 
+
+30: ## 📄 Texto Corrido Completo
+
+31: 
+
+32: Seja bem-vindo a mais um tutorial da Red Eagle, hoje vamos aprender como fazer o download do material de apoio. Na sua área de membros, acesse o curso que seja do seu interesse para baixar o material de apoio. Acesse o módulo e a aula da qual você deseja baixar o material. Abaixo do preço de vídeo, existem duas áreas que dedicamos a deixar os conteúdos adicionais do curso. Você vai encontrar o material de apoio na aba Materiais. Confira se o material de apoio é equivalente à aula que você está a assistir e clique no botão da um lote. Salve-se material na sua área de trabalho ou em alguma pasta dedicada dentro do seu computador. Assim que o material tivesse sido concluído da um lote, você pode clicar pra abrir e terá acesso a todo o material de apoio que preparamos para contribuir com os seus estudos da área. Esperamos que esse tutorial tenha te ajudado ou até uma experiência melhor com o curso da Red Eagle. Até outro dia.
+
 33: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -3455,13 +3910,20 @@ Completed At: 2026-10-17T22:26:35-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
 -a----        17/10/2026     22:26       11010048 temp_6.mp4
 
 ---
@@ -3498,15 +3960,24 @@ Completed At: 2026-10-17T22:28:00-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: 
-    C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
--a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                           
+
+
+
+
+    Diretório: 
+
+    C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
+-a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                           
+
 -a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md
 
 ---
@@ -3530,16 +4001,26 @@ Completed At: 2026-10-17T22:29:50-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: 
-    C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
-
-
-Mode                 LastWriteTime         Length Name                                                            
-----                 -------------         ------ ----                                                            
--a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                           
--a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md                           
+
+
+
+
+    Diretório: 
+
+    C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                            
+
+----                 -------------         ------ ----                                                            
+
+-a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                           
+
+-a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md                           
+
 -a---l        17/10/2026     22:28           3853 Aula_7_F003_01_aula_-_By_xEistibus.md
 
 ---
@@ -3553,45 +4034,84 @@ Total Lines: 40
 Total Bytes: 3937
 Showing lines 1 to 40
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # #F002 01. aula - By @xEistibus ❤️‍🔥
-2: 
-3: - **ID da Mensagem:** `6`
-4: - **Duração Estimada:** `2.1 minutos`
-5: - **Arquivo Original:** `01. aula - By @xEistibus ❤️‍🔥.mp4`
-6: 
-7: ---
-8: 
-9: ## 📝 Transcrição com Marcadores de Tempo
-10: 
-11: [00:00 - 00:10] Seja bem-vinda ao tutorial da Ready To Go, hoje vamos aprender como o baixar documentos
-12: [00:10 - 00:13] e planejas e adaptá-los a sua realidade.
-13: [00:13 - 00:18] Dentro da sua área de menos, acesse o curso desejado e encontre a aula que deseja
-14: [00:18 - 00:25] baixar algum documento ou planídea disponibilizada por nosso time.
-15: [00:25 - 00:31] Abaixo do PR de vídeo na aba de descrição e disponibilizamos uns links para que você
-16: [00:31 - 00:34] consiga acessar estes materiais.
-17: [00:34 - 00:39] Para baixar uma aula planídea ou documento, encontre ela na aba de descrição e clique
-18: [00:39 - 00:47] com o botão direito, abre uma nova guia, na nova guia atente-se as aba de instruções
-19: [00:47 - 00:51] para poder utilizar para sua realidade.
-20: [00:51 - 00:56] Na aba de projeção, você verificará que não é possível alterar os números ou qualquer
-21: [00:56 - 01:00] informação já dispostam nesta planídeo.
-22: [01:00 - 01:07] Isso precipitará-te de um modelo disponibilizado para todos os alunos e alterar as informações
-23: [01:07 - 01:11] pejo de cario aprendizado de outros alunos.
-24: [01:11 - 01:16] Para personalizar a planídea a seu gosto, não peste as solicitações para editar a
-25: [01:16 - 01:23] planídea, siga as instruções e faça uma cópia para o seu próprio drive.
-26: [01:23 - 01:32] Clique em arquivo e fazer uma cópia, escolha a parte do seu drive e faça uma cópia.
-27: [01:32 - 01:36] Uma cópia será criada para dentro do seu próprio Google Drive.
-28: [01:36 - 01:43] Clique na aba de projeção e agora você pode conferir que as informações estão liberadas
-29: [01:43 - 01:48] para alteração e personalização da sua realidade de negócio.
-30: [01:48 - 01:55] Você também pode baixar planilhas e outros documentos, ao clicar em arquivo, baixar e escolher
-31: [01:55 - 01:57] qual formato de documento desejo.
-32: [01:57 - 02:02] Espero que esse tutorial tenha ajudado você até uma melhor experiência com os cursos
-33: [02:02 - 02:03] da Rally to Go, até outro dia.
-34: 
-35: ---
-36: 
-37: ## 📄 Texto Corrido Completo
-38: 
-39: Seja bem-vinda ao tutorial da Ready To Go, hoje vamos aprender como o baixar documentos e planejas e adaptá-los a sua realidade. Dentro da sua área de menos, acesse o curso desejado e encontre a aula que deseja baixar algum documento ou planídea disponibilizada por nosso time. Abaixo do PR de vídeo na aba de descrição e disponibilizamos uns links para que você consiga acessar estes materiais. Para baixar uma aula planídea ou documento, encontre ela na aba de descrição e clique com o botão direito, abre uma nova guia, na nova guia atente-se as aba de instruções para poder utilizar para sua realidade. Na aba de projeção, você verificará que não é possível alterar os números ou qualquer informação já dispostam nesta planídeo. Isso precipitará-te de um modelo disponibilizado para todos os alunos e alterar as informações pejo de cario aprendizado de outros alunos. Para personalizar a planídea a seu gosto, não peste as solicitações para editar a planídea, siga as instruções e faça uma cópia para o seu próprio drive. Clique em arquivo e fazer uma cópia, escolha a parte do seu drive e faça uma cópia. Uma cópia será criada para dentro do seu próprio Google Drive. Clique na aba de projeção e agora você pode conferir que as informações estão liberadas para alteração e personalização da sua realidade de negócio. Você também pode baixar planilhas e outros documentos, ao clicar em arquivo, baixar e escolher qual formato de documento desejo. Espero que esse tutorial tenha ajudado você até uma melhor experiência com os cursos da Rally to Go, até outro dia.
+1: # #F002 01. aula - By @xEistibus ❤️‍🔥
+
+2: 
+
+3: - **ID da Mensagem:** `6`
+
+4: - **Duração Estimada:** `2.1 minutos`
+
+5: - **Arquivo Original:** `01. aula - By @xEistibus ❤️‍🔥.mp4`
+
+6: 
+
+7: ---
+
+8: 
+
+9: ## 📝 Transcrição com Marcadores de Tempo
+
+10: 
+
+11: [00:00 - 00:10] Seja bem-vinda ao tutorial da Ready To Go, hoje vamos aprender como o baixar documentos
+
+12: [00:10 - 00:13] e planejas e adaptá-los a sua realidade.
+
+13: [00:13 - 00:18] Dentro da sua área de menos, acesse o curso desejado e encontre a aula que deseja
+
+14: [00:18 - 00:25] baixar algum documento ou planídea disponibilizada por nosso time.
+
+15: [00:25 - 00:31] Abaixo do PR de vídeo na aba de descrição e disponibilizamos uns links para que você
+
+16: [00:31 - 00:34] consiga acessar estes materiais.
+
+17: [00:34 - 00:39] Para baixar uma aula planídea ou documento, encontre ela na aba de descrição e clique
+
+18: [00:39 - 00:47] com o botão direito, abre uma nova guia, na nova guia atente-se as aba de instruções
+
+19: [00:47 - 00:51] para poder utilizar para sua realidade.
+
+20: [00:51 - 00:56] Na aba de projeção, você verificará que não é possível alterar os números ou qualquer
+
+21: [00:56 - 01:00] informação já dispostam nesta planídeo.
+
+22: [01:00 - 01:07] Isso precipitará-te de um modelo disponibilizado para todos os alunos e alterar as informações
+
+23: [01:07 - 01:11] pejo de cario aprendizado de outros alunos.
+
+24: [01:11 - 01:16] Para personalizar a planídea a seu gosto, não peste as solicitações para editar a
+
+25: [01:16 - 01:23] planídea, siga as instruções e faça uma cópia para o seu próprio drive.
+
+26: [01:23 - 01:32] Clique em arquivo e fazer uma cópia, escolha a parte do seu drive e faça uma cópia.
+
+27: [01:32 - 01:36] Uma cópia será criada para dentro do seu próprio Google Drive.
+
+28: [01:36 - 01:43] Clique na aba de projeção e agora você pode conferir que as informações estão liberadas
+
+29: [01:43 - 01:48] para alteração e personalização da sua realidade de negócio.
+
+30: [01:48 - 01:55] Você também pode baixar planilhas e outros documentos, ao clicar em arquivo, baixar e escolher
+
+31: [01:55 - 01:57] qual formato de documento desejo.
+
+32: [01:57 - 02:02] Espero que esse tutorial tenha ajudado você até uma melhor experiência com os cursos
+
+33: [02:02 - 02:03] da Rally to Go, até outro dia.
+
+34: 
+
+35: ---
+
+36: 
+
+37: ## 📄 Texto Corrido Completo
+
+38: 
+
+39: Seja bem-vinda ao tutorial da Ready To Go, hoje vamos aprender como o baixar documentos e planejas e adaptá-los a sua realidade. Dentro da sua área de menos, acesse o curso desejado e encontre a aula que deseja baixar algum documento ou planídea disponibilizada por nosso time. Abaixo do PR de vídeo na aba de descrição e disponibilizamos uns links para que você consiga acessar estes materiais. Para baixar uma aula planídea ou documento, encontre ela na aba de descrição e clique com o botão direito, abre uma nova guia, na nova guia atente-se as aba de instruções para poder utilizar para sua realidade. Na aba de projeção, você verificará que não é possível alterar os números ou qualquer informação já dispostam nesta planídeo. Isso precipitará-te de um modelo disponibilizado para todos os alunos e alterar as informações pejo de cario aprendizado de outros alunos. Para personalizar a planídea a seu gosto, não peste as solicitações para editar a planídea, siga as instruções e faça uma cópia para o seu próprio drive. Clique em arquivo e fazer uma cópia, escolha a parte do seu drive e faça uma cópia. Uma cópia será criada para dentro do seu próprio Google Drive. Clique na aba de projeção e agora você pode conferir que as informações estão liberadas para alteração e personalização da sua realidade de negócio. Você também pode baixar planilhas e outros documentos, ao clicar em arquivo, baixar e escolher qual formato de documento desejo. Espero que esse tutorial tenha ajudado você até uma melhor experiência com os cursos da Rally to Go, até outro dia.
+
 40: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -3794,13 +4314,20 @@ Completed At: 2026-10-17T22:38:17-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
 d-----        17/10/2026     22:38                transcritor-universal
 
 ---
@@ -3916,15 +4443,24 @@ Completed At: 2026-10-17T22:39:53-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
--a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                                           
--a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md                                           
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
+-a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                                           
+
+-a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md                                           
+
 -a---l        17/10/2026     22:28           3853 Aula_7_F003_01_aula_-_By_xEistibus.md
 
 ---
@@ -4313,8 +4849,10 @@ Completed At: 2026-10-17T22:55:31-03:00
 
 The command exited with code 1.
 Output:
-Traceback (most recent call last):
-  File "<string>", line 2, in <module>
+Traceback (most recent call last):
+
+  File "<string>", line 2, in <module>
+
 ModuleNotFoundError: No module named 'yt_dlp'
 
 ---
@@ -4365,7 +4903,20 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-356.log
 Log output:
 <truncated 11 lines>
-~  48.58KiB at    712.76B/s ETA 00:34 (frag 82/163)[download]  50.6% of ~  48.93KiB at    712.76B/s ETA 00:34 (frag 83/163)[download]  51.5% of ~  48.35KiB at    693.77B/s ETA 00:34 (frag 83/163)[download]  51.2% of ~  48.70KiB at    693.77B/s ETA 00:34 (frag 84/163)[download]  52.1% of ~  48.37KiB at    675.55B/s ETA 00:34 (frag 84/163)[download]  51.5% of ~  48.95KiB at    675.55B/s ETA 00:34 (frag 85/163)[download]  52.8% of ~  48.14KiB at    654.87B/s ETA 00:35 (frag 85/163)[download]  52.4% of ~  48.49KiB at    654.87B/s ETA 00:35 (frag 86/163)[download]  53.4% of ~  48.34KiB at    627.14B/s ETA 00:35 (frag 86/163)[download]  52.6% of ~  49.10KiB at    627.14B/s ETA 00:35 (frag 87/163)[download]  54.0% of ~  48.35KiB at    621.02B/s ETA 00:35 (frag 87/163)[download]  53.4% of ~  48.91KiB at    621.02B/s ETA 00:35 (frag 88/163)[download]  54.6% of ~  48.34KiB at    613.41B/s ETA 00:36 (frag 88/163)[download]  54.0% of ~  48.86KiB at    613.41B/s ETA 00:36 (frag 89/163)
+~  48.58KiB at    712.76B/s ETA 00:34 (frag 82/163)
+[download]  50.6% of ~  48.93KiB at    712.76B/s ETA 00:34 (frag 83/163)
+[download]  51.5% of ~  48.35KiB at    693.77B/s ETA 00:34 (frag 83/163)
+[download]  51.2% of ~  48.70KiB at    693.77B/s ETA 00:34 (frag 84/163)
+[download]  52.1% of ~  48.37KiB at    675.55B/s ETA 00:34 (frag 84/163)
+[download]  51.5% of ~  48.95KiB at    675.55B/s ETA 00:34 (frag 85/163)
+[download]  52.8% of ~  48.14KiB at    654.87B/s ETA 00:35 (frag 85/163)
+[download]  52.4% of ~  48.49KiB at    654.87B/s ETA 00:35 (frag 86/163)
+[download]  53.4% of ~  48.34KiB at    627.14B/s ETA 00:35 (frag 86/163)
+[download]  52.6% of ~  49.10KiB at    627.14B/s ETA 00:35 (frag 87/163)
+[download]  54.0% of ~  48.35KiB at    621.02B/s ETA 00:35 (frag 87/163)
+[download]  53.4% of ~  48.91KiB at    621.02B/s ETA 00:35 (frag 88/163)
+[download]  54.6% of ~  48.34KiB at    613.41B/s ETA 00:36 (frag 88/163)
+[download]  54.0% of ~  48.86KiB at    613.41B/s ETA 00:36 (frag 89/163)
 Last progress: 0s ago
 
 ---
@@ -4394,13 +4945,20 @@ Completed At: 2026-10-17T22:57:35-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_web
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_web
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
 -a---l        17/10/2026     22:57          22463 Aula_Lancamento_Relampago.pt_br.vtt
 
 ---
@@ -4436,66 +4994,126 @@ Total Lines: 224
 Total Bytes: 29768
 Showing lines 1 to 60
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # Aula: Lançamento Relâmpago (Introdução / Elementos)
-2: 
-3: - **Plataforma:** Hotmart Club
-4: - **Duração da Aula:** ~16 minutos
-5: - **Tipo de Extração:** Legenda Oficial VTT Hotmart (100% fiel ao áudio)
-6: 
-7: ---
-8: 
-9: ## ⏱️ Transcrição com Marcadores de Tempo
-10: 
-11: [00:00:05] Lançamento relâmpago, vamos entender o que é esse lançamento e como a gente
-12: [00:00:09] executa ele.
-13: [00:00:10] Então, vamos lá, começando pelo começo.
-14: [00:00:13] O que é o lançamento relâmpago?
-15: [00:00:14] O lançamento relâmpago é um lançamento
-16: [00:00:31] onde você vai fazer uma oferta exclusiva por tempo limitado, você vai fazer uma
-17: [00:00:37] oferta exclusiva por um tempo limitado, simples assim, lançamento relâmpago, como
-18: [00:00:41] você vai ver, é um lançamento super simples, não tem muito para onde inventar
-19: [00:00:47] a moda aqui não.
-20: [00:00:48] E, ao mesmo tempo, ele é bem efetivo para
-21: [00:00:52] o que ele se propõe.
-22: [00:00:53] Então, ele é uma oferta exclusiva por um
-23: [00:00:55] tempo limitado.
-24: [00:00:56] Qual é a estrutura?
-25: [00:00:57] Você vai fazer essa oferta, basicamente, com quatro e -mails que você vai mandar
-26: [00:01:06] ao longo de quatro dias seguidos.
-27: [00:01:09] Então, tem gente que até usa uma
-28: [00:01:12] antecipação, manda um e -mail na semana anterior para avisar que na semana
-29: [00:01:17] seguinte vai fazer uma oferta exclusiva, mas a gente viu que essa antecipação é
-30: [00:01:24] puramente opcional.
-31: [00:01:27] A gente já fez vários lançamentos
-32: [00:01:30] relâmpagos sem avisar na semana anterior e funciona muito bem, porque pela
-33: [00:01:36] estrutura do lançamento, são quatro e meia durante quatro dias seguidos.
-34: [00:01:42] No dia um, do dia um até o último dia do lançamento, já é tempo bastante para a
-35: [00:01:48] pessoa se ligar do que está acontecendo e se preparar para poder comprar.
-36: [00:01:54] Então, mandar um e -mail de antecipação em uma semana anterior, a gente viu que
-37: [00:01:58] não é uma coisa que ajuda tanto, no entanto, tem gente que gosta de fazer, na
-38: [00:02:03] semana seguinte eu vou fazer uma oferta exclusiva e vai seguir toda a ideia que
-39: [00:02:09] você vai ver quando você está escrevendo o e -mail, vai dar uma razão, vai contar
-40: [00:02:13] uma história, mas a gente viu que isso é meramente opcional, por isso que a gente
-41: [00:02:19] nem coloca mais a gente dentro da ignição, nem faz mais quando a gente faz
-42: [00:02:24] lançamento relâmpago, a gente nem usa antecipação não, mas enfim, existe
-43: [00:02:30] também, mas basicamente o cerne da coisa são quatro e -mails que você vai mandar
-44: [00:02:37] durante quatro dias seguidos, só quatro e -mails, está bom?
-45: [00:02:40] Esse é um lançamento que serve para gerar uma injeção de caixa rápida.
-46: [00:02:59] Isso aqui pode gerar uma injeção de ânimo, às vezes você tem um sócio, acabou
-47: [00:03:03] de entrar na fórmula de lançamento, você tem um sócio que não comprou muito bem a
-48: [00:03:07] ideia do lançamento e tudo mais, às vezes você pode pegar, se você já tem um
-49: [00:03:10] produto ou um serviço, que a gente vai ver que tem pré -requisitos, se você já
-50: [00:03:14] tem um produto ou serviço, você pode usar esse lançamento para gerar uma injeção de
-51: [00:03:17] caixa e inclusive dar um ânimo para o seu sócio, você pode usar esse lançamento
-52: [00:03:22] para gerar uma injeção de caixa rápido para poder, sei lá, se capitalizar, para
-53: [00:03:27] poder começar sua jornada 6 em 7.
-54: [00:03:29] Isso aqui não é um lançamento que vai te
-55: [00:03:31] fazer fazer 6 em 7, que vai te levar para a faixa preta.
-56: [00:03:35] eu já aviso isso logo de cara, conheço vários inúmeros, eu diria que a maioria
-57: [00:03:42] dos faixas pretas que eu conheço chegaram na faixa preta, ou seja, faturam R $2
-58: [00:03:47] milhões por ano com lançamentos sem fazer esse tipo de lançamento.
-59: [00:03:51] Isso aqui é meramente opcional, é meramente se você realmente precisa de
-60: [00:03:56] fazer uma injeção de caixa rápido, se você está havendo uma oportunidade de
+1: # Aula: Lançamento Relâmpago (Introdução / Elementos)
+
+2: 
+
+3: - **Plataforma:** Hotmart Club
+
+4: - **Duração da Aula:** ~16 minutos
+
+5: - **Tipo de Extração:** Legenda Oficial VTT Hotmart (100% fiel ao áudio)
+
+6: 
+
+7: ---
+
+8: 
+
+9: ## ⏱️ Transcrição com Marcadores de Tempo
+
+10: 
+
+11: [00:00:05] Lançamento relâmpago, vamos entender o que é esse lançamento e como a gente
+
+12: [00:00:09] executa ele.
+
+13: [00:00:10] Então, vamos lá, começando pelo começo.
+
+14: [00:00:13] O que é o lançamento relâmpago?
+
+15: [00:00:14] O lançamento relâmpago é um lançamento
+
+16: [00:00:31] onde você vai fazer uma oferta exclusiva por tempo limitado, você vai fazer uma
+
+17: [00:00:37] oferta exclusiva por um tempo limitado, simples assim, lançamento relâmpago, como
+
+18: [00:00:41] você vai ver, é um lançamento super simples, não tem muito para onde inventar
+
+19: [00:00:47] a moda aqui não.
+
+20: [00:00:48] E, ao mesmo tempo, ele é bem efetivo para
+
+21: [00:00:52] o que ele se propõe.
+
+22: [00:00:53] Então, ele é uma oferta exclusiva por um
+
+23: [00:00:55] tempo limitado.
+
+24: [00:00:56] Qual é a estrutura?
+
+25: [00:00:57] Você vai fazer essa oferta, basicamente, com quatro e -mails que você vai mandar
+
+26: [00:01:06] ao longo de quatro dias seguidos.
+
+27: [00:01:09] Então, tem gente que até usa uma
+
+28: [00:01:12] antecipação, manda um e -mail na semana anterior para avisar que na semana
+
+29: [00:01:17] seguinte vai fazer uma oferta exclusiva, mas a gente viu que essa antecipação é
+
+30: [00:01:24] puramente opcional.
+
+31: [00:01:27] A gente já fez vários lançamentos
+
+32: [00:01:30] relâmpagos sem avisar na semana anterior e funciona muito bem, porque pela
+
+33: [00:01:36] estrutura do lançamento, são quatro e meia durante quatro dias seguidos.
+
+34: [00:01:42] No dia um, do dia um até o último dia do lançamento, já é tempo bastante para a
+
+35: [00:01:48] pessoa se ligar do que está acontecendo e se preparar para poder comprar.
+
+36: [00:01:54] Então, mandar um e -mail de antecipação em uma semana anterior, a gente viu que
+
+37: [00:01:58] não é uma coisa que ajuda tanto, no entanto, tem gente que gosta de fazer, na
+
+38: [00:02:03] semana seguinte eu vou fazer uma oferta exclusiva e vai seguir toda a ideia que
+
+39: [00:02:09] você vai ver quando você está escrevendo o e -mail, vai dar uma razão, vai contar
+
+40: [00:02:13] uma história, mas a gente viu que isso é meramente opcional, por isso que a gente
+
+41: [00:02:19] nem coloca mais a gente dentro da ignição, nem faz mais quando a gente faz
+
+42: [00:02:24] lançamento relâmpago, a gente nem usa antecipação não, mas enfim, existe
+
+43: [00:02:30] também, mas basicamente o cerne da coisa são quatro e -mails que você vai mandar
+
+44: [00:02:37] durante quatro dias seguidos, só quatro e -mails, está bom?
+
+45: [00:02:40] Esse é um lançamento que serve para gerar uma injeção de caixa rápida.
+
+46: [00:02:59] Isso aqui pode gerar uma injeção de ânimo, às vezes você tem um sócio, acabou
+
+47: [00:03:03] de entrar na fórmula de lançamento, você tem um sócio que não comprou muito bem a
+
+48: [00:03:07] ideia do lançamento e tudo mais, às vezes você pode pegar, se você já tem um
+
+49: [00:03:10] produto ou um serviço, que a gente vai ver que tem pré -requisitos, se você já
+
+50: [00:03:14] tem um produto ou serviço, você pode usar esse lançamento para gerar uma injeção de
+
+51: [00:03:17] caixa e inclusive dar um ânimo para o seu sócio, você pode usar esse lançamento
+
+52: [00:03:22] para gerar uma injeção de caixa rápido para poder, sei lá, se capitalizar, para
+
+53: [00:03:27] poder começar sua jornada 6 em 7.
+
+54: [00:03:29] Isso aqui não é um lançamento que vai te
+
+55: [00:03:31] fazer fazer 6 em 7, que vai te levar para a faixa preta.
+
+56: [00:03:35] eu já aviso isso logo de cara, conheço vários inúmeros, eu diria que a maioria
+
+57: [00:03:42] dos faixas pretas que eu conheço chegaram na faixa preta, ou seja, faturam R $2
+
+58: [00:03:47] milhões por ano com lançamentos sem fazer esse tipo de lançamento.
+
+59: [00:03:51] Isso aqui é meramente opcional, é meramente se você realmente precisa de
+
+60: [00:03:56] fazer uma injeção de caixa rápido, se você está havendo uma oportunidade de
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -4570,13 +5188,20 @@ Completed At: 2026-10-17T23:13:45-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\.gemini\config\skills
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
+
+
+
+
+    Diretório: C:\Users\marco\.gemini\config\skills
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
 d-----        17/10/2026     23:13                transcritor-omnichannel
 
 ---
@@ -4609,17 +5234,28 @@ Completed At: 2026-10-17T23:14:23-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
--a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                                           
--a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md                                           
--a---l        17/10/2026     22:28           3853 Aula_7_F003_01_aula_-_By_xEistibus.md                                           
--a---l        17/10/2026     22:45          16151 Aula_8_F004_01_aula_-_By_xEistibus.md                                           
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\transcricoes
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
+-a---l        17/10/2026     22:25           2476 Aula_5_F001_01_aula_-_By_xEistibus.md                                           
+
+-a---l        17/10/2026     22:27           3937 Aula_6_F002_01_aula_-_By_xEistibus.md                                           
+
+-a---l        17/10/2026     22:28           3853 Aula_7_F003_01_aula_-_By_xEistibus.md                                           
+
+-a---l        17/10/2026     22:45          16151 Aula_8_F004_01_aula_-_By_xEistibus.md                                           
+
 -a---l        17/10/2026     23:02          36327 Aula_9_F005_01_aula_-_By_xEistibus.md
 
 ---
@@ -4719,8 +5355,10 @@ Completed At: 2026-10-17T23:23:49-03:00
 
 The command exited with code 0.
 Output:
-CONCLUIDAS: 5
-TOTAL: 157
+CONCLUIDAS: 5
+
+TOTAL: 157
+
 PERCENTUAL: 3.18 %
 
 ---
@@ -4732,13 +5370,20 @@ Completed At: 2026-10-17T23:24:05-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
 -a----        17/10/2026     23:23      282591232 temp_10.mp4
 
 ---
@@ -4960,19 +5605,32 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-397.log
 Log output:
 <truncated 63 lines>
------------------ 3.8/3.8 MB 4.1 MB/s  0:00:00
-Downloading cffi-2.1.1-cp312-cp312-win_amd64.whl (185 kB)
-Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
-Downloading pywin32-312-cp312-cp312-win_amd64.whl (6.9 MB)
-   ---------------------------------------- 6.9/6.9 MB 3.8 MB/s  0:00:01
-Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
-Downloading rpds_py-2026.9.1-cp312-cp312-win_amd64.whl (222 kB)
-Downloading sse_starlette-3.5.0-py3-none-any.whl (17 kB)
-Downloading starlette-1.8.0-py3-none-any.whl (79 kB)
-Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
-Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
-Downloading pycparser-3.11-py3-none-any.whl (51 kB)
-Installing collected packages: uvicorn, typing-inspection, rpds-py, pywin32, python-multipart, pyjwt, pydantic-core, pycparser, opentelemetry-api, attrs, annotated-types, starlette, referencing, pydantic, cffi, sse-starlette, mcp-types, jsonschema-specifications, cryptography, jsonschema, mcp
+----------------- 3.8/3.8 MB 4.1 MB/s  0:00:00
+
+Downloading cffi-2.1.1-cp312-cp312-win_amd64.whl (185 kB)
+
+Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
+
+Downloading pywin32-312-cp312-cp312-win_amd64.whl (6.9 MB)
+
+   ---------------------------------------- 6.9/6.9 MB 3.8 MB/s  0:00:01
+
+Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+
+Downloading rpds_py-2026.9.1-cp312-cp312-win_amd64.whl (222 kB)
+
+Downloading sse_starlette-3.5.0-py3-none-any.whl (17 kB)
+
+Downloading starlette-1.8.0-py3-none-any.whl (79 kB)
+
+Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
+
+Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+
+Downloading pycparser-3.11-py3-none-any.whl (51 kB)
+
+Installing collected packages: uvicorn, typing-inspection, rpds-py, pywin32, python-multipart, pyjwt, pydantic-core, pycparser, opentelemetry-api, attrs, annotated-types, starlette, referencing, pydantic, cffi, sse-starlette, mcp-types, jsonschema-specifications, cryptography, jsonschema, mcp
+
 
 Last progress: 2s ago
 
@@ -5163,128 +5821,250 @@ Completed At: 2026-10-17T23:46:53-03:00
 
 The command exited with code 0.
 Output:
-{
-  "coworkUserFilesPath": "C:\\Users\\marco\\Claude",
-  "preferences": {
-    "legacyQuickEntryEnabled": false,
-    "coworkBrowserToolsEnabled": true,
-    "coworkPreferredBrowser": "chrome",
-    "launchPreviewPersistedWorkspaces": [
-      "cowork-shared"
-    ],
-    "launchPreviewSessionScopedSessions": [],
-    "localAgentModeTrustedFolders": [
-      "C:\\Users\\marco\\OneDrive\\Desktop\\CBMU - CLAUDE"
-    ],
-    "coworkLegacyRootGrantsPruned": true,
-    "coworkScheduledTasksEnabled": true,
-    "coworkHipaaRestricted": false,
-    "orgWorkAcrossAppsDisabled": false,
-    "ccdScheduledTasksEnabled": true,
-    "windowsAppJobLatched": true,
-    "httpCacheZstdLatched": true,
-    "userDataOutsidePackageAnswer": false,
-    "sidebarMode": "chat",
-    "bypassPermissionsGateByAccount": {
-      "9cda843d-0490-4efe-af11-5352879580c2": false
-    },
-    "coworkWebSearchEnabled": true,
-    "coworkModelAutoFallbackByAccount": {
-      "9cda843d-0490-4efe-af11-5352879580c2": true
-    },
-    "remoteToolsDeviceName": "desktop-30oribh",
-    "epitaxyPrefs": {
-      "starred-local-code-sessions": [],
-      "starred-cowork-spaces": [],
-      "starred-session-groups": [],
-      "dframe-local-slice": {
-        "pinnedOrder": [],
-        "homeProjectsPinnedOrder": []
-      },
-      "ccd-sessions-filter": {
-        "state": {
-          "selectedProjects": []
-        },
-        "version": 0
-      },
-      "desktop-frame.paneStore.v1": {
-        "state": {
-          "extraPanesByMode": {},
-          "colWeightsByMode": {},
-          "rowSplit": 0.5,
-          "draftNonce": 0,
-          "lastPrimaryCodeSession": null
-        },
-        "version": 4
-      },
-      "dframe-group-scopes": {},
-      "dframe-code-sections": {
-        "9cda843d-0490-4efe-af11-5352879580c2/040a64f8-fcb9-48bd-8518-ed622cae9aaa": {
-          "sections": [
-            {
-              "id": "pinned",
-              "kind": "pinned",
-              "v": 2,
-              "name": "",
-              "order": 0,
-              "sortBy": "recency",
-              "ascending": false,
-              "show": {
-                "metadata": false,
-                "emptyGroups": false,
-                "sideChats": false
-              },
-              "collapsed": false,
-              "shown": true
-            },
-            {
-              "id": "routines",
-              "kind": "routines",
-              "v": 2,
-              "name": "",
-              "order": 1,
-              "sortBy": "recency",
-              "ascending": false,
-              "show": {
-                "metadata": false,
-                "emptyGroups": false,
-                "sideChats": false
-              },
-              "collapsed": true,
-              "shown": false
-            },
-            {
-              "id": "sessions",
-              "kind": "sessions",
-              "v": 2,
-              "name": "",
-              "order": 2,
-              "groupBy": "none",
-              "sortBy": "alpha",
-              "ascending": false,
-              "show": {
-                "metadata": false,
-                "emptyGroups": false,
-                "sideChats": false
-              },
-              "collapsed": false,
-              "shown": true
-            }
-          ],
-          "migratedFrom": 1,
-          "prefsSeeded": true
-        }
-      },
-      "starred-local-routines": [],
-      "epitaxy-auto-default-notice-seen.9cda843d-0490-4efe-af11-5352879580c2": true,
-      "epitaxy-serene-whistle-decided": {
-        "local_546cf6e1-7681-487e-a37e-23c091158e81": {
-          "base": "claude-sonnet-5-5",
-          "kept": true
-        }
-      }
-    }
-  }
+{
+
+  "coworkUserFilesPath": "C:\\Users\\marco\\Claude",
+
+  "preferences": {
+
+    "legacyQuickEntryEnabled": false,
+
+    "coworkBrowserToolsEnabled": true,
+
+    "coworkPreferredBrowser": "chrome",
+
+    "launchPreviewPersistedWorkspaces": [
+
+      "cowork-shared"
+
+    ],
+
+    "launchPreviewSessionScopedSessions": [],
+
+    "localAgentModeTrustedFolders": [
+
+      "C:\\Users\\marco\\OneDrive\\Desktop\\CBMU - CLAUDE"
+
+    ],
+
+    "coworkLegacyRootGrantsPruned": true,
+
+    "coworkScheduledTasksEnabled": true,
+
+    "coworkHipaaRestricted": false,
+
+    "orgWorkAcrossAppsDisabled": false,
+
+    "ccdScheduledTasksEnabled": true,
+
+    "windowsAppJobLatched": true,
+
+    "httpCacheZstdLatched": true,
+
+    "userDataOutsidePackageAnswer": false,
+
+    "sidebarMode": "chat",
+
+    "bypassPermissionsGateByAccount": {
+
+      "9cda843d-0490-4efe-af11-5352879580c2": false
+
+    },
+
+    "coworkWebSearchEnabled": true,
+
+    "coworkModelAutoFallbackByAccount": {
+
+      "9cda843d-0490-4efe-af11-5352879580c2": true
+
+    },
+
+    "remoteToolsDeviceName": "desktop-30oribh",
+
+    "epitaxyPrefs": {
+
+      "starred-local-code-sessions": [],
+
+      "starred-cowork-spaces": [],
+
+      "starred-session-groups": [],
+
+      "dframe-local-slice": {
+
+        "pinnedOrder": [],
+
+        "homeProjectsPinnedOrder": []
+
+      },
+
+      "ccd-sessions-filter": {
+
+        "state": {
+
+          "selectedProjects": []
+
+        },
+
+        "version": 0
+
+      },
+
+      "desktop-frame.paneStore.v1": {
+
+        "state": {
+
+          "extraPanesByMode": {},
+
+          "colWeightsByMode": {},
+
+          "rowSplit": 0.5,
+
+          "draftNonce": 0,
+
+          "lastPrimaryCodeSession": null
+
+        },
+
+        "version": 4
+
+      },
+
+      "dframe-group-scopes": {},
+
+      "dframe-code-sections": {
+
+        "9cda843d-0490-4efe-af11-5352879580c2/040a64f8-fcb9-48bd-8518-ed622cae9aaa": {
+
+          "sections": [
+
+            {
+
+              "id": "pinned",
+
+              "kind": "pinned",
+
+              "v": 2,
+
+              "name": "",
+
+              "order": 0,
+
+              "sortBy": "recency",
+
+              "ascending": false,
+
+              "show": {
+
+                "metadata": false,
+
+                "emptyGroups": false,
+
+                "sideChats": false
+
+              },
+
+              "collapsed": false,
+
+              "shown": true
+
+            },
+
+            {
+
+              "id": "routines",
+
+              "kind": "routines",
+
+              "v": 2,
+
+              "name": "",
+
+              "order": 1,
+
+              "sortBy": "recency",
+
+              "ascending": false,
+
+              "show": {
+
+                "metadata": false,
+
+                "emptyGroups": false,
+
+                "sideChats": false
+
+              },
+
+              "collapsed": true,
+
+              "shown": false
+
+            },
+
+            {
+
+              "id": "sessions",
+
+              "kind": "sessions",
+
+              "v": 2,
+
+              "name": "",
+
+              "order": 2,
+
+              "groupBy": "none",
+
+              "sortBy": "alpha",
+
+              "ascending": false,
+
+              "show": {
+
+                "metadata": false,
+
+                "emptyGroups": false,
+
+                "sideChats": false
+
+              },
+
+              "collapsed": false,
+
+              "shown": true
+
+            }
+
+          ],
+
+          "migratedFrom": 1,
+
+          "prefsSeeded": true
+
+        }
+
+      },
+
+      "starred-local-routines": [],
+
+      "epitaxy-auto-default-notice-seen.9cda843d-0490-4efe-af11-5352879580c2": true,
+
+      "epitaxy-serene-whistle-decided": {
+
+        "local_546cf6e1-7681-487e-a37e-23c091158e81": {
+
+          "base": "claude-sonnet-5-5",
+
+          "kept": true
+
+        }
+
+      }
+
+    }
+
+  }
+
 }
 
 ---
@@ -5308,99 +6088,192 @@ Completed At: 2026-10-17T23:47:18-03:00
 The command exited with code 0.
 Output:
 <truncated 1 lines>
-                                               "order":  1,
-                                                                                                                                  
-                                               "sortBy":  "recency",
-                                                                                                                                  
-                                               "ascending":  false,
-                                                                                                                                  
-                                               "show":  {
-                                                                                                                                  
-                                                            "metadata":  false,
-                                                                                                                                  
-                                                            "emptyGroups":  false,
-                                                                                                                                  
-                                                            "sideChats":  false
-                                                                                                                                  
-                                                        },
-                                                                                                                                  
-                                               "collapsed":  true,
-                                                                                                                                  
-                                               "shown":  false
-                                                                                                                                  
-                                           },
-                                                                                                                                  
-                                           {
-                                                                                                                                  
-                                               "id":  "sessions",
-                                                                                                                                  
-                                               "kind":  "sessions",
-                                                                                                                                  
-                                               "v":  2,
-                                                                                                                                  
-                                               "name":  "",
-                                                                                                                                  
-                                               "order":  2,
-                                                                                                                                  
-                                               "groupBy":  "none",
-                                                                                                                                  
-                                               "sortBy":  "alpha",
-                                                                                                                                  
-                                               "ascending":  false,
-                                                                                                                                  
-                                               "show":  {
-                                                                                                                                  
-                                                            "metadata":  false,
-                                                                                                                                  
-                                                            "emptyGroups":  false,
-                                                                                                                                  
-                                                            "sideChats":  false
-                                                                                                                                  
-                                                        },
-                                                                                                                                  
-                                               "collapsed":  false,
-                                                                                                                                  
-                                               "shown":  true
-                                                                                                                                  
-                                           }
-                                                                                                                                  
-                                       ],
-                                                                                                                                  
-                          "migratedFrom":  1,
-                                                                                                                                  
-                          "prefsSeeded":  true
-                                                                                                                                  
-                      }
-                                                                      },
-                                             "starred-local-routines":  [
-
-                                                                        ],
-                                             "epitaxy-auto-default-notice-seen.9cda843d-0490-4efe-af11-5352879580c2":  true,
-                                             "epitaxy-serene-whistle-decided":  {
-                                                                                    "local_546cf6e1-7681-487e-a37e-23c091158e81": 
- {
-                                                                                                                                  
-     "base":  "claude-sonnet-5-5",
-                                                                                                                                  
-     "kept":  true
-                                                                                                                                  
- }
-                                                                                }
-                                         }
-                    },
-    "mcpServers":  {
-                       "transcritor-omnichannel":  {
-                                                       "command":  
-"C:\\\\Users\\\\marco\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe",
-                                                       "args":  [
-                                                                    
-"C:\\\\Users\\\\marco\\\\OneDrive\\\\Desktop\\\\Ia\\\\cerebro-geral-mp7\\\\Maestro\\\\transcritor-universal\\\\mcp_server.py"
-                                                                ],
-                                                       "env":  {
-                                                                   "PYTHONIOENCODING":  "utf-8"
-                                                               }
-                                                   }
-                   }
+                                               "order":  1,
+
+                                                                                                                                  
+
+                                               "sortBy":  "recency",
+
+                                                                                                                                  
+
+                                               "ascending":  false,
+
+                                                                                                                                  
+
+                                               "show":  {
+
+                                                                                                                                  
+
+                                                            "metadata":  false,
+
+                                                                                                                                  
+
+                                                            "emptyGroups":  false,
+
+                                                                                                                                  
+
+                                                            "sideChats":  false
+
+                                                                                                                                  
+
+                                                        },
+
+                                                                                                                                  
+
+                                               "collapsed":  true,
+
+                                                                                                                                  
+
+                                               "shown":  false
+
+                                                                                                                                  
+
+                                           },
+
+                                                                                                                                  
+
+                                           {
+
+                                                                                                                                  
+
+                                               "id":  "sessions",
+
+                                                                                                                                  
+
+                                               "kind":  "sessions",
+
+                                                                                                                                  
+
+                                               "v":  2,
+
+                                                                                                                                  
+
+                                               "name":  "",
+
+                                                                                                                                  
+
+                                               "order":  2,
+
+                                                                                                                                  
+
+                                               "groupBy":  "none",
+
+                                                                                                                                  
+
+                                               "sortBy":  "alpha",
+
+                                                                                                                                  
+
+                                               "ascending":  false,
+
+                                                                                                                                  
+
+                                               "show":  {
+
+                                                                                                                                  
+
+                                                            "metadata":  false,
+
+                                                                                                                                  
+
+                                                            "emptyGroups":  false,
+
+                                                                                                                                  
+
+                                                            "sideChats":  false
+
+                                                                                                                                  
+
+                                                        },
+
+                                                                                                                                  
+
+                                               "collapsed":  false,
+
+                                                                                                                                  
+
+                                               "shown":  true
+
+                                                                                                                                  
+
+                                           }
+
+                                                                                                                                  
+
+                                       ],
+
+                                                                                                                                  
+
+                          "migratedFrom":  1,
+
+                                                                                                                                  
+
+                          "prefsSeeded":  true
+
+                                                                                                                                  
+
+                      }
+
+                                                                      },
+
+                                             "starred-local-routines":  [
+
+
+
+                                                                        ],
+
+                                             "epitaxy-auto-default-notice-seen.9cda843d-0490-4efe-af11-5352879580c2":  true,
+
+                                             "epitaxy-serene-whistle-decided":  {
+
+                                                                                    "local_546cf6e1-7681-487e-a37e-23c091158e81": 
+
+ {
+
+                                                                                                                                  
+
+     "base":  "claude-sonnet-5-5",
+
+                                                                                                                                  
+
+     "kept":  true
+
+                                                                                                                                  
+
+ }
+
+                                                                                }
+
+                                         }
+
+                    },
+
+    "mcpServers":  {
+
+                       "transcritor-omnichannel":  {
+
+                                                       "command":  
+
+"C:\\\\Users\\\\marco\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe",
+
+                                                       "args":  [
+
+                                                                    
+
+"C:\\\\Users\\\\marco\\\\OneDrive\\\\Desktop\\\\Ia\\\\cerebro-geral-mp7\\\\Maestro\\\\transcritor-universal\\\\mcp_server.py"
+
+                                                                ],
+
+                                                       "env":  {
+
+                                                                   "PYTHONIOENCODING":  "utf-8"
+
+                                                               }
+
+                                                   }
+
+                   }
+
 }
 
 ---
@@ -5474,67 +6347,128 @@ Completed At: 2026-10-17T23:54:06-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\AppData\Roaming\Claude
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
-d-----        17/10/2026     23:52                blob_storage                                                                    
-d-----        17/10/2026     13:22                Cache                                                                           
-d-----        17/10/2026     11:30                claude-code                                                                     
-d-----        22/08/2026     12:00                claude-code-sessions                                                            
-d-----        17/10/2026     11:30                claude-code-vm                                                                  
-d-----        13/06/2026     18:35                Code Cache                                                                      
-d-----        17/10/2026     18:56                Crashpad                                                                        
-d-----        17/05/2026     11:57                DawnGraphiteCache                                                               
-d-----        17/05/2026     11:57                DawnWebGPUCache                                                                 
-d-----        01/08/2026     17:35                document-baselines                                                              
-d-----        11/07/2026     22:22                File System                                                                     
-d-----        17/10/2026     11:30                git-shadow                                                                      
-d-----        17/05/2026     11:57                GPUCache                                                                        
-d-----        17/10/2026     11:30                GPUPersistentCache                                                              
-d-----        17/10/2026     19:28                GrShaderCache                                                                   
-d-----        17/05/2026     11:58                IndexedDB                                                                       
-d-----        17/05/2026     11:57                Local Storage                                                                   
-d-----        17/05/2026     11:58                local-agent-mode-sessions                                                       
-d-----        17/05/2026     17:53                logs                                                                            
-d-----        17/10/2026     23:52                Network                                                                         
-d-----        17/10/2026     19:24                Partitions                                                                      
-d-----        14/06/2026     15:46                pending-uploads                                                                 
-d-----        17/10/2026     11:30                rpm                                                                             
-d-----        17/10/2026     11:00                scratch-workspaces                                                              
-d-----        17/10/2026     23:52                sentry                                                                          
-d-----        17/10/2026     19:43                Session Storage                                                                 
-d-----        17/10/2026     11:30                ShaderCache                                                                     
-d-----        17/05/2026     11:57                Shared Dictionary                                                               
-d-----        21/09/2026     20:44                spaces-present                                                                  
-d-----        12/06/2026     13:13                vm_bundles                                                                      
-d-----        29/08/2026     17:11                WebStorage                                                                      
--a----        17/10/2026     18:45            148 ant-device-registry.json                                                        
--a----        17/05/2026     11:57             48 ant-did                                                                         
--a----        17/10/2026     16:37             67 buddy-tokens.json                                                               
--a----        17/10/2026     11:30            134 ccd-session-presets.json                                                        
--a----        17/10/2026     23:47          17745 claude_desktop_config.json                                                      
--a----        17/10/2026     23:28           9075 config.json                                                                     
--a----        29/08/2026     17:10             61 cowork-enabled-cli-ops.json                                                     
--a----        21/09/2026     20:44          32768 declarative_performance_observer.db                                             
--a----        21/09/2026     20:44              0 declarative_performance_observer.db-journal                                     
--a----        11/07/2026     22:28            139 design                                                                          
--a----        25/07/2026     10:11          36864 DIPS                                                                            
--a----        17/10/2026     11:19        4120032 DIPS-wal                                                                        
--a----        17/10/2026     11:09            551 extensions-blocklist.json                                                       
--a----        17/10/2026     23:01          40892 fcache                                                                          
--a----        17/10/2026     23:34            302 git-worktrees.json                                                              
--a----        17/05/2026     11:57            490 Local State                                                                     
--a----        17/10/2026     13:22              0 lockfile                                                                        
--a----        17/10/2026     18:44            108 mcp-user-tool-toggles.json                                                      
--a----        17/10/2026     13:22           1209 plan-usage-history.json                                                         
--a----        17/10/2026     23:53            233 Preferences                                                                     
--a----        17/10/2026     10:42             97 remote-control-state.json                                                       
--a----        17/05/2026     11:59           4096 SharedStorage                                                                   
--a----        17/05/2026     11:59              0 SharedStorage-wal                                                               
+
+
+
+
+    Diretório: C:\Users\marco\AppData\Roaming\Claude
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
+d-----        17/10/2026     23:52                blob_storage                                                                    
+
+d-----        17/10/2026     13:22                Cache                                                                           
+
+d-----        17/10/2026     11:30                claude-code                                                                     
+
+d-----        22/08/2026     12:00                claude-code-sessions                                                            
+
+d-----        17/10/2026     11:30                claude-code-vm                                                                  
+
+d-----        13/06/2026     18:35                Code Cache                                                                      
+
+d-----        17/10/2026     18:56                Crashpad                                                                        
+
+d-----        17/05/2026     11:57                DawnGraphiteCache                                                               
+
+d-----        17/05/2026     11:57                DawnWebGPUCache                                                                 
+
+d-----        01/08/2026     17:35                document-baselines                                                              
+
+d-----        11/07/2026     22:22                File System                                                                     
+
+d-----        17/10/2026     11:30                git-shadow                                                                      
+
+d-----        17/05/2026     11:57                GPUCache                                                                        
+
+d-----        17/10/2026     11:30                GPUPersistentCache                                                              
+
+d-----        17/10/2026     19:28                GrShaderCache                                                                   
+
+d-----        17/05/2026     11:58                IndexedDB                                                                       
+
+d-----        17/05/2026     11:57                Local Storage                                                                   
+
+d-----        17/05/2026     11:58                local-agent-mode-sessions                                                       
+
+d-----        17/05/2026     17:53                logs                                                                            
+
+d-----        17/10/2026     23:52                Network                                                                         
+
+d-----        17/10/2026     19:24                Partitions                                                                      
+
+d-----        14/06/2026     15:46                pending-uploads                                                                 
+
+d-----        17/10/2026     11:30                rpm                                                                             
+
+d-----        17/10/2026     11:00                scratch-workspaces                                                              
+
+d-----        17/10/2026     23:52                sentry                                                                          
+
+d-----        17/10/2026     19:43                Session Storage                                                                 
+
+d-----        17/10/2026     11:30                ShaderCache                                                                     
+
+d-----        17/05/2026     11:57                Shared Dictionary                                                               
+
+d-----        21/09/2026     20:44                spaces-present                                                                  
+
+d-----        12/06/2026     13:13                vm_bundles                                                                      
+
+d-----        29/08/2026     17:11                WebStorage                                                                      
+
+-a----        17/10/2026     18:45            148 ant-device-registry.json                                                        
+
+-a----        17/05/2026     11:57             48 ant-did                                                                         
+
+-a----        17/10/2026     16:37             67 buddy-tokens.json                                                               
+
+-a----        17/10/2026     11:30            134 ccd-session-presets.json                                                        
+
+-a----        17/10/2026     23:47          17745 claude_desktop_config.json                                                      
+
+-a----        17/10/2026     23:28           9075 config.json                                                                     
+
+-a----        29/08/2026     17:10             61 cowork-enabled-cli-ops.json                                                     
+
+-a----        21/09/2026     20:44          32768 declarative_performance_observer.db                                             
+
+-a----        21/09/2026     20:44              0 declarative_performance_observer.db-journal                                     
+
+-a----        11/07/2026     22:28            139 design                                                                          
+
+-a----        25/07/2026     10:11          36864 DIPS                                                                            
+
+-a----        17/10/2026     11:19        4120032 DIPS-wal                                                                        
+
+-a----        17/10/2026     11:09            551 extensions-blocklist.json                                                       
+
+-a----        17/10/2026     23:01          40892 fcache                                                                          
+
+-a----        17/10/2026     23:34            302 git-worktrees.json                                                              
+
+-a----        17/05/2026     11:57            490 Local State                                                                     
+
+-a----        17/10/2026     13:22              0 lockfile                                                                        
+
+-a----        17/10/2026     18:44            108 mcp-user-tool-toggles.json                                                      
+
+-a----        17/10/2026     13:22           1209 plan-usage-history.json                                                         
+
+-a----        17/10/2026     23:53            233 Preferences                                                                     
+
+-a----        17/10/2026     10:42             97 remote-control-state.json                                                       
+
+-a----        17/05/2026     11:59           4096 SharedStorage                                                                   
+
+-a----        17/05/2026     11:59              0 SharedStorage-wal                                                               
+
 -a----        17/10/2026     18:40            194 window-state.json
 
 ---
@@ -5546,16 +6480,26 @@ Completed At: 2026-10-17T23:54:21-03:00
 
 The command exited with code 0.
 Output:
-{
-    "transcritor-omnichannel":  {
-                                    "command":  "C:\\Users\\marco\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
-                                    "args":  [
-                                                 "C:\\Users\\marco\\OneDrive\\Desktop\\Ia\\cerebro-geral-mp7\\Maestro\\transcritor-universal\\mcp_server.py"
-                                             ],
-                                    "env":  {
-                                                "PYTHONIOENCODING":  "utf-8"
-                                            }
-                                }
+{
+
+    "transcritor-omnichannel":  {
+
+                                    "command":  "C:\\Users\\marco\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+
+                                    "args":  [
+
+                                                 "C:\\Users\\marco\\OneDrive\\Desktop\\Ia\\cerebro-geral-mp7\\Maestro\\transcritor-universal\\mcp_server.py"
+
+                                             ],
+
+                                    "env":  {
+
+                                                "PYTHONIOENCODING":  "utf-8"
+
+                                            }
+
+                                }
+
 }
 
 ---
@@ -5567,22 +6511,38 @@ Completed At: 2026-10-17T23:54:38-03:00
 
 The command exited with code 0.
 Output:
-
-Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                             
--------  ------    -----      -----     ------     --  -- -----------                                                             
-    225      11     9336        640       0,28   3524   1 claude                                                                  
-   1080      28    34536       3396       2,88   8476   1 claude                                                                  
-    274      22   627936     135956     629,47  13708   1 claude                                                                  
-    373      28    39516       2656       3,13  15176   1 claude                                                                  
-    255      14    10308       5604       4,47  17192   1 claude                                                                  
-   1718      79   226812      71824     914,16  17592   1 claude                                                                  
-    353      28    72660       8712       7,08  18072   1 claude                                                                  
-   1400      35   183516      22624     254,69  18444   1 claude                                                                  
-    478      28    22900      21492      42,31  18464   1 claude                                                                  
-    290      21    35664       5340       3,33  18712   1 claude                                                                  
-    538      76   860976     143080     793,66  18936   1 claude                                                                  
-    328      22    27432       2916       2,84  19124   1 claude                                                                  
-    357      25    62140       2504       3,23  19348   1 claude                                                                  
+
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                             
+
+-------  ------    -----      -----     ------     --  -- -----------                                                             
+
+    225      11     9336        640       0,28   3524   1 claude                                                                  
+
+   1080      28    34536       3396       2,88   8476   1 claude                                                                  
+
+    274      22   627936     135956     629,47  13708   1 claude                                                                  
+
+    373      28    39516       2656       3,13  15176   1 claude                                                                  
+
+    255      14    10308       5604       4,47  17192   1 claude                                                                  
+
+   1718      79   226812      71824     914,16  17592   1 claude                                                                  
+
+    353      28    72660       8712       7,08  18072   1 claude                                                                  
+
+   1400      35   183516      22624     254,69  18444   1 claude                                                                  
+
+    478      28    22900      21492      42,31  18464   1 claude                                                                  
+
+    290      21    35664       5340       3,33  18712   1 claude                                                                  
+
+    538      76   860976     143080     793,66  18936   1 claude                                                                  
+
+    328      22    27432       2916       2,84  19124   1 claude                                                                  
+
+    357      25    62140       2504       3,23  19348   1 claude                                                                  
+
     254      15   589672     126588     389,92  21944   1 claude
 
 ---
@@ -5594,11 +6554,16 @@ Completed At: 2026-10-17T23:54:52-03:00
 
 The command exited with code 0.
 Output:
-
-Name               LastWriteTime      
-----               -------------      
-main.log           22/08/2026 12:14:50
-cowork_vm_node.log 22/08/2026 12:04:25
+
+
+Name               LastWriteTime      
+
+----               -------------      
+
+main.log           22/08/2026 12:14:50
+
+cowork_vm_node.log 22/08/2026 12:04:25
+
 unknown-window.log 22/08/2026 12:00:59
 
 ---
@@ -6083,9 +7048,12 @@ Completed At: 2026-10-17T23:59:57-03:00
 
 The command exited with code 1.
 Output:
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\mcp_server.py", line 6, in <module>
-    from dotenv import load_dotenv
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\mcp_server.py", line 6, in <module>
+
+    from dotenv import load_dotenv
+
 ModuleNotFoundError: No module named 'dotenv'
 
 ---
@@ -6097,12 +7065,18 @@ Completed At: 2026-10-18T00:00:19-03:00
 
 The command exited with code 0.
 Output:
-Collecting python-dotenv
-  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
-Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
-Installing collected packages: python-dotenv
-  WARNING: The script dotenv.exe is installed in 'C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
-  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Collecting python-dotenv
+
+  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+
+Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+
+Installing collected packages: python-dotenv
+
+  WARNING: The script dotenv.exe is installed in 'C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
+
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
 Successfully installed python-dotenv-1.2.4
 
 ---
@@ -6126,7 +7100,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-463
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-463.log
 Log output:
-TUDO OK!
+TUDO OK!
+
 
 Last progress: 11s ago
 
@@ -6319,20 +7294,34 @@ Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-472.log
 Log output:
 <truncated 40 lines>
-y.whl (9.0 kB)
-Downloading pydantic_settings-2.16.0-py3-none-any.whl (80 kB)
-Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
-Installing collected packages: httpx-sse, certifi, httpcore, pydantic-settings, httpx, mcp
-  WARNING: The script httpx.exe is installed in 'C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
-  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
-  Attempting uninstall: mcp
-    Found existing installation: mcp 2.3.0
-    Uninstalling mcp-2.3.0:
-      Successfully uninstalled mcp-2.3.0
-  WARNING: The script mcp.exe is installed in 'C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
-  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
-
-Successfully installed certifi-2026.7.22 httpcore-1.0.9 httpx-0.28.1 httpx-sse-0.4.3 mcp-1.30.0 pydantic-settings-2.16.0
+y.whl (9.0 kB)
+
+Downloading pydantic_settings-2.16.0-py3-none-any.whl (80 kB)
+
+Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+
+Installing collected packages: httpx-sse, certifi, httpcore, pydantic-settings, httpx, mcp
+
+  WARNING: The script httpx.exe is installed in 'C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
+
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
+  Attempting uninstall: mcp
+
+    Found existing installation: mcp 2.3.0
+
+    Uninstalling mcp-2.3.0:
+
+      Successfully uninstalled mcp-2.3.0
+
+  WARNING: The script mcp.exe is installed in 'C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
+
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
+
+
+Successfully installed certifi-2026.7.22 httpcore-1.0.9 httpx-0.28.1 httpx-sse-0.4.3 mcp-1.30.0 pydantic-settings-2.16.0
+
 
 Last progress: 17s ago
 
@@ -6408,12 +7397,18 @@ Completed At: 2026-10-18T00:06:50-03:00
 
 The command exited with code 1.
 Output:
-Get-ChildItem : Não é possível localizar o caminho 
-'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube' porque ele não existe.
-No linha:1 caractere:1
-+ Get-ChildItem -Path "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...cricoes_youtube:String) [Get-ChildItem], ItemNotFoundException
+Get-ChildItem : Não é possível localizar o caminho 
+
+'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube' porque ele não existe.
+
+No linha:1 caractere:1
+
++ Get-ChildItem -Path "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral ...
+
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...cricoes_youtube:String) [Get-ChildItem], ItemNotFoundException
+
     + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
 
 ---
@@ -6515,8 +7510,10 @@ Completed At: 2026-10-18T00:09:04-03:00
 
 The command exited with code 0.
 Output:
-AULAS CONCLUIDAS: 6
-TOTAL DE AULAS: 157
+AULAS CONCLUIDAS: 6
+
+TOTAL DE AULAS: 157
+
 PERCENTUAL: 3.82 %
 
 ---
@@ -6528,11 +7525,16 @@ Completed At: 2026-10-18T00:09:23-03:00
 
 The command exited with code 0.
 Output:
-
-Name                                  Length LastWriteTime      
-----                                  ------ -------------      
-Aula_7_F003_01_aula_-_By_xEistibus.md   3853 17/10/2026 22:28:39
-Aula_8_F004_01_aula_-_By_xEistibus.md  16151 17/10/2026 22:45:06
+
+
+Name                                  Length LastWriteTime      
+
+----                                  ------ -------------      
+
+Aula_7_F003_01_aula_-_By_xEistibus.md   3853 17/10/2026 22:28:39
+
+Aula_8_F004_01_aula_-_By_xEistibus.md  16151 17/10/2026 22:45:06
+
 Aula_9_F005_01_aula_-_By_xEistibus.md  36327 17/10/2026 23:02:24
 
 ---
@@ -6544,13 +7546,20 @@ Completed At: 2026-10-18T00:09:53-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
 -a----        18/10/2026     00:08      277610496 temp_11.mp4
 
 ---
@@ -6564,51 +7573,96 @@ Total Lines: 185
 Total Bytes: 36327
 Showing lines 1 to 45
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # #F005 01. aula - By @xEistibus ❤️‍🔥
-2: 
-3: - **ID da Mensagem:** `9`
-4: - **Duração Estimada:** `16.9 minutos`
-5: - **Arquivo Original:** `01. aula - By @xEistibus ❤️‍🔥.mp4`
-6: 
-7: ---
-8: 
-9: ## 📝 Transcrição com Marcadores de Tempo
-10: 
-11: [00:00 - 00:11] Olá, nessa aula, eu vou te ensinar como usar a gente GPD do VTSD.
-12: [00:11 - 00:19] Então, já estou contando aqui que você assistiu ao anterior, já fez sua conta, já está com tudo preparado para a gente começar a usar.
-13: [00:19 - 00:25] E nós temos duas opções de fluxo de trabalho para ter um bom resultado com um chat GPD.
-14: [00:26 - 00:31] A gente tem a opção 1, que é usar cada gente em uma conversa separada.
-15: [00:31 - 00:37] Ou a gente tem uma opção que a gente consegue conversar em uma só conversa, vou mostrar como fazer isso para vocês.
-16: [00:37 - 00:47] Então, vou mostrar a opção 1 primeiro, que é usar uma gente em conversa separada, vou fazer o agente de quadro, depois de furadeira, depois de decorados, por exemplo.
-17: [00:47 - 00:51] Então, como que nós vamos seguir nessa primeira opção?
-18: [00:51 - 01:00] A gente vai salvar tudo num doc, beleza? Então, eu vou abrir um doc com vocês, então, abrir aqui o Google Docs.
-19: [01:00 - 01:09] E aí, eu já vou deixar salvo, pode ser informações do meu projeto, vocês podem colocar já o nome do projeto de vocês.
-20: [01:09 - 01:16] E aí, tudo todo o resultado de todos os agentes eu vou colocar aqui, vou copiar e vou colar, que é para salvar tudo em umberdeinado.
-21: [01:16 - 01:20] Eu coloquei exemplos de alguns agentes aqui para a gente já testar.
-22: [01:20 - 01:27] Então, eu vou vir aqui no gerador de ideias de produto, apertei aqui no link dele, vocês vão ter esse link na área de membro.
-23: [01:27 - 01:33] Só apertar no link, ele já vai abrir se você já tiver feito sua conta, gratuita ou paga no chat GPD.
-24: [01:33 - 01:39] Você vai clicar em começar, e aí, sempre vai ter esse mesmo fluxo do início, tá bom? Você vai clicar em começar alguns agentes,
-25: [01:39 - 01:46] vão pedir a chave secreta para você. Aqui, ele não pediu, então, ele já vai seguir qual é a sua especialidade que você insina,
-26: [01:46 - 01:50] assim, posso gerar ideias de produtos digitais, alinhados da sua público alvo.
-27: [01:50 - 01:54] E aí, eu só vou seguir a conversa com o chat GPD, assim, como todos os outros agentes.
-28: [01:54 - 02:05] Eu vou colocar aqui que eu sou manicure, e eu ensino a ganhar bem como manicure, vamos colocar assim.
-29: [02:05 - 02:12] E aí, ele vai me gerar ideias de produto, o que eu posso fazer, então, no digital, com a minha especialidade com o que eu ensino.
-30: [02:12 - 02:21] Ele vai entregar, né, se a gente já resposta aqui em tabela para mim, contiso do produto, subniche, qualquer diferencial, formato do produto,
-31: [02:21 - 02:31] os prós, deu escolher esse produto. Então, ele deu aqui uma opção de agenda lotada em 30 dias, e eu, para ser um curto, um curso online curto.
-32: [02:31 - 02:39] Então, focado ali mais da captação de clientes, deu clube de cliente VIP, para a sua comunidade, unhas que venden histórias,
-33: [02:39 - 02:49] eu mini curso prático, kit de biosegurança, vai ser um ebook. Então, eu vou escolher um desses produtos, para a gente continuar trabalhando aqui.
-34: [02:49 - 02:57] Eu vou escolher que o meu produto vai ser esse primeiro mês, vai ser agenda lotada em 30 dias.
-35: [02:58 - 03:06] Então, esse aqui é o meu produto, eu vou digitar aqui, que o produto é agenda lotada em 30 dias, e eu vou salvar essas informações dele,
-36: [03:06 - 03:15] que ele me deu aqui, que vai ser um método de prospecção, um live pra manicuris, um gatilho de gatilhos, psicológicos femininos,
-37: [03:15 - 03:21] vou salvar aqui o formato que ele me deu, vai ser um curso online curto, aqui na frente.
-38: [03:22 - 03:30] Podemos salvar também ou o resultado rápido, gência, os processos que ele me deu, para deixar tudo documentado.
-39: [03:30 - 03:40] Então, salve aqui os pros dele, e aí a gente vai seguir, já estou com o meu produto definido, o que eu tenho que fazer depois, eu vou definir o meu quadro,
-40: [03:40 - 03:49] e aí a gente for seguir nessa opção 1 de fluxos de trabalho, eu só clico no próximo link de quadro, que vai estar ali na área de membro de vocês.
-41: [03:49 - 03:58] Cliquei em começar, aí ele pediu a chave secreta, minha chave secreta é mentoria fluxo nesse momento, e aí ele já está conversando que comigo me pedindo alguns informações.
-42: [03:58 - 04:04] Oi, eu vou te ajudar a criar um quadro para o seu perpeto, me conta com aço e sensalidade, e que você ensina.
-43: [04:04 - 04:10] Nesse caso é a mesma requisição do que a gente anterior, mas nos outros vai mudar, beleza?
-44: [04:10 - 04:23] Então, eu sou uma manicure, e ensino, agora já vou colocar aqui mais específico do meu produto, a ter agenda lotada em 30 dias, vamos dizer agora.
-45: [04:23 - 04:34] Aí ele vai me perguntar mais coisas para chegar mais perto do meu quadro, então vários agentes vão fazer isso com você também, ou continuar a conversa com você, e a só responder as perguntas dele, da melhor forma possível.
+1: # #F005 01. aula - By @xEistibus ❤️‍🔥
+
+2: 
+
+3: - **ID da Mensagem:** `9`
+
+4: - **Duração Estimada:** `16.9 minutos`
+
+5: - **Arquivo Original:** `01. aula - By @xEistibus ❤️‍🔥.mp4`
+
+6: 
+
+7: ---
+
+8: 
+
+9: ## 📝 Transcrição com Marcadores de Tempo
+
+10: 
+
+11: [00:00 - 00:11] Olá, nessa aula, eu vou te ensinar como usar a gente GPD do VTSD.
+
+12: [00:11 - 00:19] Então, já estou contando aqui que você assistiu ao anterior, já fez sua conta, já está com tudo preparado para a gente começar a usar.
+
+13: [00:19 - 00:25] E nós temos duas opções de fluxo de trabalho para ter um bom resultado com um chat GPD.
+
+14: [00:26 - 00:31] A gente tem a opção 1, que é usar cada gente em uma conversa separada.
+
+15: [00:31 - 00:37] Ou a gente tem uma opção que a gente consegue conversar em uma só conversa, vou mostrar como fazer isso para vocês.
+
+16: [00:37 - 00:47] Então, vou mostrar a opção 1 primeiro, que é usar uma gente em conversa separada, vou fazer o agente de quadro, depois de furadeira, depois de decorados, por exemplo.
+
+17: [00:47 - 00:51] Então, como que nós vamos seguir nessa primeira opção?
+
+18: [00:51 - 01:00] A gente vai salvar tudo num doc, beleza? Então, eu vou abrir um doc com vocês, então, abrir aqui o Google Docs.
+
+19: [01:00 - 01:09] E aí, eu já vou deixar salvo, pode ser informações do meu projeto, vocês podem colocar já o nome do projeto de vocês.
+
+20: [01:09 - 01:16] E aí, tudo todo o resultado de todos os agentes eu vou colocar aqui, vou copiar e vou colar, que é para salvar tudo em umberdeinado.
+
+21: [01:16 - 01:20] Eu coloquei exemplos de alguns agentes aqui para a gente já testar.
+
+22: [01:20 - 01:27] Então, eu vou vir aqui no gerador de ideias de produto, apertei aqui no link dele, vocês vão ter esse link na área de membro.
+
+23: [01:27 - 01:33] Só apertar no link, ele já vai abrir se você já tiver feito sua conta, gratuita ou paga no chat GPD.
+
+24: [01:33 - 01:39] Você vai clicar em começar, e aí, sempre vai ter esse mesmo fluxo do início, tá bom? Você vai clicar em começar alguns agentes,
+
+25: [01:39 - 01:46] vão pedir a chave secreta para você. Aqui, ele não pediu, então, ele já vai seguir qual é a sua especialidade que você insina,
+
+26: [01:46 - 01:50] assim, posso gerar ideias de produtos digitais, alinhados da sua público alvo.
+
+27: [01:50 - 01:54] E aí, eu só vou seguir a conversa com o chat GPD, assim, como todos os outros agentes.
+
+28: [01:54 - 02:05] Eu vou colocar aqui que eu sou manicure, e eu ensino a ganhar bem como manicure, vamos colocar assim.
+
+29: [02:05 - 02:12] E aí, ele vai me gerar ideias de produto, o que eu posso fazer, então, no digital, com a minha especialidade com o que eu ensino.
+
+30: [02:12 - 02:21] Ele vai entregar, né, se a gente já resposta aqui em tabela para mim, contiso do produto, subniche, qualquer diferencial, formato do produto,
+
+31: [02:21 - 02:31] os prós, deu escolher esse produto. Então, ele deu aqui uma opção de agenda lotada em 30 dias, e eu, para ser um curto, um curso online curto.
+
+32: [02:31 - 02:39] Então, focado ali mais da captação de clientes, deu clube de cliente VIP, para a sua comunidade, unhas que venden histórias,
+
+33: [02:39 - 02:49] eu mini curso prático, kit de biosegurança, vai ser um ebook. Então, eu vou escolher um desses produtos, para a gente continuar trabalhando aqui.
+
+34: [02:49 - 02:57] Eu vou escolher que o meu produto vai ser esse primeiro mês, vai ser agenda lotada em 30 dias.
+
+35: [02:58 - 03:06] Então, esse aqui é o meu produto, eu vou digitar aqui, que o produto é agenda lotada em 30 dias, e eu vou salvar essas informações dele,
+
+36: [03:06 - 03:15] que ele me deu aqui, que vai ser um método de prospecção, um live pra manicuris, um gatilho de gatilhos, psicológicos femininos,
+
+37: [03:15 - 03:21] vou salvar aqui o formato que ele me deu, vai ser um curso online curto, aqui na frente.
+
+38: [03:22 - 03:30] Podemos salvar também ou o resultado rápido, gência, os processos que ele me deu, para deixar tudo documentado.
+
+39: [03:30 - 03:40] Então, salve aqui os pros dele, e aí a gente vai seguir, já estou com o meu produto definido, o que eu tenho que fazer depois, eu vou definir o meu quadro,
+
+40: [03:40 - 03:49] e aí a gente for seguir nessa opção 1 de fluxos de trabalho, eu só clico no próximo link de quadro, que vai estar ali na área de membro de vocês.
+
+41: [03:49 - 03:58] Cliquei em começar, aí ele pediu a chave secreta, minha chave secreta é mentoria fluxo nesse momento, e aí ele já está conversando que comigo me pedindo alguns informações.
+
+42: [03:58 - 04:04] Oi, eu vou te ajudar a criar um quadro para o seu perpeto, me conta com aço e sensalidade, e que você ensina.
+
+43: [04:04 - 04:10] Nesse caso é a mesma requisição do que a gente anterior, mas nos outros vai mudar, beleza?
+
+44: [04:10 - 04:23] Então, eu sou uma manicure, e ensino, agora já vou colocar aqui mais específico do meu produto, a ter agenda lotada em 30 dias, vamos dizer agora.
+
+45: [04:23 - 04:34] Aí ele vai me perguntar mais coisas para chegar mais perto do meu quadro, então vários agentes vão fazer isso com você também, ou continuar a conversa com você, e a só responder as perguntas dele, da melhor forma possível.
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -6734,16 +7788,26 @@ Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36
 Log output:
 <truncated 13 lines>
 . See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-Traceback (most recent call last):
-  File "<string>", line 9, in <module>
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\youtube_transcriber.py", line 27, in processar_youtube
-    subprocess.run([
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['yt-dlp', '-x', '--audio-format', 'mp3', '-o', 'temp\\Video_Youtube.mp3', '--no-playlist', 'https://www.youtube.com/watch?v=37IWoKFC6t4']' returned non-zero exit status 1.
-
-▶️ Processando YouTube: https://www.youtube.com/watch?v=37IWoKFC6t4
-📥 Baixando apenas o áudio com yt-dlp: Video_Youtube...
+Traceback (most recent call last):
+
+  File "<string>", line 9, in <module>
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\youtube_transcriber.py", line 27, in processar_youtube
+
+    subprocess.run([
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+
+    raise CalledProcessError(retcode, process.args,
+
+subprocess.CalledProcessError: Command '['yt-dlp', '-x', '--audio-format', 'mp3', '-o', 'temp\\Video_Youtube.mp3', '--no-playlist', 'https://www.youtube.com/watch?v=37IWoKFC6t4']' returned non-zero exit status 1.
+
+
+
+▶️ Processando YouTube: https://www.youtube.com/watch?v=37IWoKFC6t4
+
+📥 Baixando apenas o áudio com yt-dlp: Video_Youtube...
+
 
 Last progress: 5s ago
 
@@ -6782,7 +7846,24 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-508.log
 Log output:
 <truncated 13 lines>
-iB/s ETA 02:26[download]   8.2% of  366.30MiB at    2.75MiB/s ETA 02:02[download]   8.5% of  366.30MiB at    2.98MiB/s ETA 01:52[download]   9.0% of  366.30MiB at    2.91MiB/s ETA 01:54[download]   9.8% of  366.30MiB at    2.49MiB/s ETA 02:12[download]  10.4% of  366.30MiB at    2.68MiB/s ETA 02:02[download]  10.6% of  366.30MiB at    2.72MiB/s ETA 02:00[download]  10.6% of  366.30MiB at  250.09KiB/s ETA 22:20[download]  10.6% of  366.30MiB at  599.47KiB/s ETA 09:19[download]  10.6% of  366.30MiB at    1.37MiB/s ETA 03:59[download]  10.6% of  366.30MiB at    2.44MiB/s ETA 02:14[download]  10.6% of  366.30MiB at    2.42MiB/s ETA 02:15[download]  10.6% of  366.30MiB at    2.04MiB/s ETA 02:40[download]  10.7% of  366.30MiB at    1.60MiB/s ETA 03:24[download]  10.7% of  366.30MiB at    1.88MiB/s ETA 02:54[download]  10.8% of  366.30MiB at    2.20MiB/s ETA 02:28[download]  10.9% of  366.30MiB at    2.48MiB/s ETA 02:11[download]  11.2% of  366.30MiB at    2.90MiB/s ETA 01:52
+iB/s ETA 02:26
+[download]   8.2% of  366.30MiB at    2.75MiB/s ETA 02:02
+[download]   8.5% of  366.30MiB at    2.98MiB/s ETA 01:52
+[download]   9.0% of  366.30MiB at    2.91MiB/s ETA 01:54
+[download]   9.8% of  366.30MiB at    2.49MiB/s ETA 02:12
+[download]  10.4% of  366.30MiB at    2.68MiB/s ETA 02:02
+[download]  10.6% of  366.30MiB at    2.72MiB/s ETA 02:00
+[download]  10.6% of  366.30MiB at  250.09KiB/s ETA 22:20
+[download]  10.6% of  366.30MiB at  599.47KiB/s ETA 09:19
+[download]  10.6% of  366.30MiB at    1.37MiB/s ETA 03:59
+[download]  10.6% of  366.30MiB at    2.44MiB/s ETA 02:14
+[download]  10.6% of  366.30MiB at    2.42MiB/s ETA 02:15
+[download]  10.6% of  366.30MiB at    2.04MiB/s ETA 02:40
+[download]  10.7% of  366.30MiB at    1.60MiB/s ETA 03:24
+[download]  10.7% of  366.30MiB at    1.88MiB/s ETA 02:54
+[download]  10.8% of  366.30MiB at    2.20MiB/s ETA 02:28
+[download]  10.9% of  366.30MiB at    2.48MiB/s ETA 02:11
+[download]  11.2% of  366.30MiB at    2.90MiB/s ETA 01:52
 Last progress: 0s ago
 
 ---
@@ -6815,7 +7896,24 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-508.log
 Log output:
 <truncated 13 lines>
-iB/s ETA 00:27[download]  72.5% of  366.30MiB at    3.74MiB/s ETA 00:26[download]  72.8% of  366.30MiB at    2.77MiB/s ETA 00:36[download]  73.3% of  366.30MiB at    2.73MiB/s ETA 00:35[download]  74.0% of  366.30MiB at    3.03MiB/s ETA 00:31[download]  74.9% of  366.30MiB at    2.95MiB/s ETA 00:31[download]  74.9% of  366.30MiB at  316.93KiB/s ETA 04:57[download]  74.9% of  366.30MiB at  721.66KiB/s ETA 02:10[download]  74.9% of  366.30MiB at    1.64MiB/s ETA 00:55[download]  74.9% of  366.30MiB at    3.05MiB/s ETA 00:30[download]  74.9% of  366.30MiB at    3.14MiB/s ETA 00:29[download]  74.9% of  366.30MiB at    2.09MiB/s ETA 00:43[download]  74.9% of  366.30MiB at    2.92MiB/s ETA 00:31[download]  75.0% of  366.30MiB at    2.91MiB/s ETA 00:31[download]  75.0% of  366.30MiB at    2.81MiB/s ETA 00:32[download]  75.2% of  366.30MiB at    3.23MiB/s ETA 00:28[download]  75.4% of  366.30MiB at    3.20MiB/s ETA 00:28[download]  76.0% of  366.30MiB at    3.32MiB/s ETA 00:26
+iB/s ETA 00:27
+[download]  72.5% of  366.30MiB at    3.74MiB/s ETA 00:26
+[download]  72.8% of  366.30MiB at    2.77MiB/s ETA 00:36
+[download]  73.3% of  366.30MiB at    2.73MiB/s ETA 00:35
+[download]  74.0% of  366.30MiB at    3.03MiB/s ETA 00:31
+[download]  74.9% of  366.30MiB at    2.95MiB/s ETA 00:31
+[download]  74.9% of  366.30MiB at  316.93KiB/s ETA 04:57
+[download]  74.9% of  366.30MiB at  721.66KiB/s ETA 02:10
+[download]  74.9% of  366.30MiB at    1.64MiB/s ETA 00:55
+[download]  74.9% of  366.30MiB at    3.05MiB/s ETA 00:30
+[download]  74.9% of  366.30MiB at    3.14MiB/s ETA 00:29
+[download]  74.9% of  366.30MiB at    2.09MiB/s ETA 00:43
+[download]  74.9% of  366.30MiB at    2.92MiB/s ETA 00:31
+[download]  75.0% of  366.30MiB at    2.91MiB/s ETA 00:31
+[download]  75.0% of  366.30MiB at    2.81MiB/s ETA 00:32
+[download]  75.2% of  366.30MiB at    3.23MiB/s ETA 00:28
+[download]  75.4% of  366.30MiB at    3.20MiB/s ETA 00:28
+[download]  76.0% of  366.30MiB at    3.32MiB/s ETA 00:26
 Last progress: 0s ago
 
 ---
@@ -6846,7 +7944,21 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-508.log
 Log output:
 <truncated 13 lines>
-wnload]  98.7% of  366.30MiB at    3.09MiB/s ETA 00:01[download]  98.7% of  366.30MiB at  324.89KiB/s ETA 00:15[download]  98.7% of  366.30MiB at  765.66KiB/s ETA 00:06[download]  98.7% of  366.30MiB at    1.74MiB/s ETA 00:02[download]  98.7% of  366.30MiB at    3.31MiB/s ETA 00:01[download]  98.7% of  366.30MiB at    2.90MiB/s ETA 00:01[download]  98.7% of  366.30MiB at    3.21MiB/s ETA 00:01[download]  98.7% of  366.30MiB at    2.98MiB/s ETA 00:01[download]  98.7% of  366.30MiB at    3.18MiB/s ETA 00:01[download]  98.8% of  366.30MiB at    2.86MiB/s ETA 00:01[download]  98.9% of  366.30MiB at    3.03MiB/s ETA 00:01[download]  99.2% of  366.30MiB at    3.33MiB/s ETA 00:00[download]  99.8% of  366.30MiB at    2.87MiB/s ETA 00:00[download] 100.0% of  366.30MiB at    2.85MiB/s ETA 00:00[download] 100% of  366.30MiB in 00:02:14 at 2.73MiB/s   
+wnload]  98.7% of  366.30MiB at    3.09MiB/s ETA 00:01
+[download]  98.7% of  366.30MiB at  324.89KiB/s ETA 00:15
+[download]  98.7% of  366.30MiB at  765.66KiB/s ETA 00:06
+[download]  98.7% of  366.30MiB at    1.74MiB/s ETA 00:02
+[download]  98.7% of  366.30MiB at    3.31MiB/s ETA 00:01
+[download]  98.7% of  366.30MiB at    2.90MiB/s ETA 00:01
+[download]  98.7% of  366.30MiB at    3.21MiB/s ETA 00:01
+[download]  98.7% of  366.30MiB at    2.98MiB/s ETA 00:01
+[download]  98.7% of  366.30MiB at    3.18MiB/s ETA 00:01
+[download]  98.8% of  366.30MiB at    2.86MiB/s ETA 00:01
+[download]  98.9% of  366.30MiB at    3.03MiB/s ETA 00:01
+[download]  99.2% of  366.30MiB at    3.33MiB/s ETA 00:00
+[download]  99.8% of  366.30MiB at    2.87MiB/s ETA 00:00
+[download] 100.0% of  366.30MiB at    2.85MiB/s ETA 00:00
+[download] 100% of  366.30MiB in 00:02:14 at 2.73MiB/s   
 [ExtractAudio] Destination: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\pablo_marcal.mp3
 
 Last progress: 38s ago
@@ -6948,41 +8060,78 @@ Completed At: 2026-10-18T00:20:08-03:00
 
 The command exited with code 0.
 Output:
-ffmpeg version N-126374-g089a48eb36-20260831 Copyright (c) 2000-2026 the FFmpeg developers
-  built with gcc 15.2.0 (crosstool-NG 1.28.0.23_185f348)
-  configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-gpl --enable-version3 --disable-debug --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-vulkan --enable-libvorbis --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --enable-libaribb24 --enable-avisynth --enable-chromaprint --enable-libdav1d --enable-libdavs2 --enable-libdvdread --enable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --enable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --enable-librav1e --enable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --enable-libvidstab --enable-libvvenc --disable-whisper --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxvid --enable-libzimg --enable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20260831
-  libavutil      61.  6.100 / 61.  6.100
-  libavcodec     63.  9.100 / 63.  9.100
-  libavformat    63.  6.100 / 63.  6.100
-  libavdevice    63.  2.100 / 63.  2.100
-  libavfilter    12.  4.100 / 12.  4.100
-  libswscale     10.  2.100 / 10.  2.100
-  libswresample   7.  2.100 /  7.  2.100
-Input #0, mp3, from 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\pablo_marcal.mp3':
-  Metadata:
-    encoder         : Lavf63.6.100
-  Duration: 01:49:58.88, start: 0.025057, bitrate: 70 kb/s
-  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 70 kb/s, start 0.025057
-    Metadata:
-      encoder         : Lavc63.9.
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_000.mp3' for writing
-Output #0, segment, to 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_%03d.mp3':
-  Metadata:
-    encoder         : Lavf63.6.100
-  Stream #0:0: Audio: mp3, 44100 Hz, stereo, fltp, 70 kb/s
-    Metadata:
-      encoder         : Lavc63.9.
-Press [q] to stop, [?] for help
-[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_001.mp3' for writing
-[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_002.mp3' for writing
-size=N/A time=00:44:17.80 bitrate=N/A speed=5.06e+03x elapsed=0:00:00.52    [segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_003.mp3' for writing
-[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_004.mp3' for writing
-[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_005.mp3' for writing
-size=N/A time=01:29:21.39 bitrate=N/A speed=5.16e+03x elapsed=0:00:01.03    [segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_006.mp3' for writing
-[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_007.mp3' for writing
-[out#0/segment @ 000001e826c82280] video:0KiB audio:56648KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+ffmpeg version N-126374-g089a48eb36-20260831 Copyright (c) 2000-2026 the FFmpeg developers
+
+  built with gcc 15.2.0 (crosstool-NG 1.28.0.23_185f348)
+
+  configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-gpl --enable-version3 --disable-debug --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-vulkan --enable-libvorbis --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --enable-libaribb24 --enable-avisynth --enable-chromaprint --enable-libdav1d --enable-libdavs2 --enable-libdvdread --enable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --enable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --enable-librav1e --enable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --enable-libvidstab --enable-libvvenc --disable-whisper --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxvid --enable-libzimg --enable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20260831
+
+  libavutil      61.  6.100 / 61.  6.100
+
+  libavcodec     63.  9.100 / 63.  9.100
+
+  libavformat    63.  6.100 / 63.  6.100
+
+  libavdevice    63.  2.100 / 63.  2.100
+
+  libavfilter    12.  4.100 / 12.  4.100
+
+  libswscale     10.  2.100 / 10.  2.100
+
+  libswresample   7.  2.100 /  7.  2.100
+
+Input #0, mp3, from 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\pablo_marcal.mp3':
+
+  Metadata:
+
+    encoder         : Lavf63.6.100
+
+  Duration: 01:49:58.88, start: 0.025057, bitrate: 70 kb/s
+
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 70 kb/s, start 0.025057
+
+    Metadata:
+
+      encoder         : Lavc63.9.
+
+Stream mapping:
+
+  Stream #0:0 -> #0:0 (copy)
+
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_000.mp3' for writing
+
+Output #0, segment, to 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_%03d.mp3':
+
+  Metadata:
+
+    encoder         : Lavf63.6.100
+
+  Stream #0:0: Audio: mp3, 44100 Hz, stereo, fltp, 70 kb/s
+
+    Metadata:
+
+      encoder         : Lavc63.9.
+
+Press [q] to stop, [?] for help
+
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_001.mp3' for writing
+
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_002.mp3' for writing
+
+size=N/A time=00:44:17.80 bitrate=N/A speed=5.06e+03x elapsed=0:00:00.52    
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_003.mp3' for writing
+
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_004.mp3' for writing
+
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_005.mp3' for writing
+
+size=N/A time=01:29:21.39 bitrate=N/A speed=5.16e+03x elapsed=0:00:01.03    
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_006.mp3' for writing
+
+[segment @ 000001e826cc6b80] Opening 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp\chunk_007.mp3' for writing
+
+[out#0/segment @ 000001e826c82280] video:0KiB audio:56648KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+
 size=N/A time=01:49:58.89 bitrate=N/A speed=5.12e+03x elapsed=0:00:01.28
 
 ---
@@ -7025,20 +8174,34 @@ Completed At: 2026-10-18T00:21:18-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
--a---l        18/10/2026     00:20        7991682 chunk_000.mp3                                                                   
--a---l        18/10/2026     00:20        7966854 chunk_001.mp3                                                                   
--a---l        18/10/2026     00:20        7834473 chunk_002.mp3                                                                   
--a---l        18/10/2026     00:20        7687611 chunk_003.mp3                                                                   
--a---l        18/10/2026     00:20        7761210 chunk_004.mp3                                                                   
--a---l        18/10/2026     00:20        7805981 chunk_005.mp3                                                                   
--a---l        18/10/2026     00:20        8226252 chunk_006.mp3                                                                   
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
+-a---l        18/10/2026     00:20        7991682 chunk_000.mp3                                                                   
+
+-a---l        18/10/2026     00:20        7966854 chunk_001.mp3                                                                   
+
+-a---l        18/10/2026     00:20        7834473 chunk_002.mp3                                                                   
+
+-a---l        18/10/2026     00:20        7687611 chunk_003.mp3                                                                   
+
+-a---l        18/10/2026     00:20        7761210 chunk_004.mp3                                                                   
+
+-a---l        18/10/2026     00:20        7805981 chunk_005.mp3                                                                   
+
+-a---l        18/10/2026     00:20        8226252 chunk_006.mp3                                                                   
+
 -a---l        18/10/2026     00:20        2735011 chunk_007.mp3
 
 ---
@@ -7181,11 +8344,16 @@ Completed At: 2026-10-18T00:27:04-03:00
 
 The command exited with code 1.
 Output:
-No linha:18 caractere:103
-+ ... ('name', {}).get('simpleText')} | baseUrl: {c.get('baseUrl')[:60]}... ...
-+                                                                  ~
-Expressão de índice de matriz ausente ou inválida.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:18 caractere:103
+
++ ... ('name', {}).get('simpleText')} | baseUrl: {c.get('baseUrl')[:60]}... ...
+
++                                                                  ~
+
+Expressão de índice de matriz ausente ou inválida.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : MissingArrayIndexExpression
 
 ---
@@ -7197,25 +8365,44 @@ Completed At: 2026-10-18T00:27:27-03:00
 
 The command exited with code 0.
 Output:
-Collecting youtube-transcript-api
-  Downloading youtube_transcript_api-1.2.4-py3-none-any.whl.metadata (24 kB)
-Collecting defusedxml<0.8.0,>=0.7.1 (from youtube-transcript-api)
-  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
-Collecting requests (from youtube-transcript-api)
-  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
-Collecting charset_normalizer<4,>=2 (from requests->youtube-transcript-api)
-  Downloading charset_normalizer-3.5.2-cp312-cp312-win_amd64.whl.metadata (47 kB)
-Requirement already satisfied: idna<4,>=2.5 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests->youtube-transcript-api) (3.20)
-Collecting urllib3<3,>=1.26 (from requests->youtube-transcript-api)
-  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
-Requirement already satisfied: certifi>=2023.5.7 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests->youtube-transcript-api) (2026.7.22)
-Downloading youtube_transcript_api-1.2.4-py3-none-any.whl (485 kB)
-Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
-Downloading requests-2.34.2-py3-none-any.whl (73 kB)
-Downloading charset_normalizer-3.5.2-cp312-cp312-win_amd64.whl (207 kB)
-Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
-Installing collected packages: urllib3, defusedxml, charset_normalizer, requests, youtube-transcript-api
-
+Collecting youtube-transcript-api
+
+  Downloading youtube_transcript_api-1.2.4-py3-none-any.whl.metadata (24 kB)
+
+Collecting defusedxml<0.8.0,>=0.7.1 (from youtube-transcript-api)
+
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+
+Collecting requests (from youtube-transcript-api)
+
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+
+Collecting charset_normalizer<4,>=2 (from requests->youtube-transcript-api)
+
+  Downloading charset_normalizer-3.5.2-cp312-cp312-win_amd64.whl.metadata (47 kB)
+
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests->youtube-transcript-api) (3.20)
+
+Collecting urllib3<3,>=1.26 (from requests->youtube-transcript-api)
+
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests->youtube-transcript-api) (2026.7.22)
+
+Downloading youtube_transcript_api-1.2.4-py3-none-any.whl (485 kB)
+
+Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+
+Downloading charset_normalizer-3.5.2-cp312-cp312-win_amd64.whl (207 kB)
+
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+
+Installing collected packages: urllib3, defusedxml, charset_normalizer, requests, youtube-transcript-api
+
+
+
 Successfully installed charset_normalizer-3.5.2 defusedxml-0.7.1 requests-2.34.2 urllib3-2.8.0 youtube-transcript-api-1.2.4
 
 ---
@@ -7227,11 +8414,16 @@ Completed At: 2026-10-18T00:27:42-03:00
 
 The command exited with code 1.
 Output:
-python.exe : ScriptBlock só deve ser especificado como valor para o parâmetro Command.
-No linha:1 caractere:180
-+ ... tem.Environment]::GetEnvironmentVariable("PATH", "User"); python -c "
-+                                                               ~~~~~~~~~~~
-    + CategoryInfo          : InvalidArgument: (:) [], ParameterBindingException
+python.exe : ScriptBlock só deve ser especificado como valor para o parâmetro Command.
+
+No linha:1 caractere:180
+
++ ... tem.Environment]::GetEnvironmentVariable("PATH", "User"); python -c "
+
++                                                               ~~~~~~~~~~~
+
+    + CategoryInfo          : InvalidArgument: (:) [], ParameterBindingException
+
     + FullyQualifiedErrorId : IncorrectValueForCommandParameter
 
 ---
@@ -7283,16 +8475,26 @@ Completed At: 2026-10-18T00:30:19-03:00
 
 The command exited with code 0.
 Output:
-Erro: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=37IWoKFC6t4! This is most likely caused by:
-
-YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-- You have done too many requests and your IP has been blocked by YouTube
-- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
-
-Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-
-
+Erro: 
+
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=37IWoKFC6t4! This is most likely caused by:
+
+
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+
+- You have done too many requests and your IP has been blocked by YouTube
+
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+
+
+
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 
 ---
@@ -7306,66 +8508,126 @@ Total Lines: 124
 Total Bytes: 7299
 Showing lines 1 to 60
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: ---
-2: name: maestri-portal
-3: description: Use a browser portal on the Maestri canvas to navigate the web, interact with pages, fill forms, and inspect content. Use when the user asks to browse a URL, test a web UI, or interact with a website.
-4: user-invocable: true
-5: ---
-6: 
-7: # Maestri Portal Browser Automation
-8: 
-9: You're running inside Maestri, a spatial development workspace that connects AI agents, terminals, notes, and browser portals on a visual canvas.
-10: The `maestri` CLI is a command-line executable pre-installed and available on PATH. If `maestri` is not found, use `"$MAESTRI_CLI"` instead; this environment variable always points to the full binary path.
-11: 
-12: Portals are embedded browser nodes on the Maestri canvas. You can automate them to navigate pages, click elements, fill forms, take screenshots, and inspect the DOM — all without requiring window focus.
-13: 
-14: Portal name is always required. Run `maestri list` to see connected portal names.
-15: 
-16: ## Creating a portal
-17: 
-18: `maestri portal create URL ["Name"] [--size WxH]` — create a new portal on the canvas, open it at the given URL, and automatically connect it to your terminal. The portal appears to the right of your terminal. An optional name can be provided; if omitted it defaults to "Portal". Pass `--size WxH` to open at a specific viewport (handy for responsive QA, e.g. `--size 390x844`); otherwise it opens at a desktop size.
-19: 
-20: ```
-21: maestri portal create http://localhost:3000
-22: maestri portal create https://example.com "Docs"
-23: maestri portal create http://localhost:3000 "Mobile" --size 390x844
-24: ```
-25: 
-26: After creating, run `maestri list` to confirm the portal name, then use it with all other portal commands.
-27: 
-28: ## Editing a portal
-29: 
-30: `maestri portal edit "Portal" --url URL` — point a connected portal at a new URL.
-31: 
-32: ```
-33: maestri portal edit "Preview" --url http://localhost:5173
-34: ```
-35: 
-36: ## Closing a portal
-37: 
-38: `maestri portal close "Portal"` — remove a connected portal from the canvas.
-39: 
-40: **Destructive. Only run when the user explicitly asks you to close the portal.** Never close a portal on your own initiative, even to clean up after finishing a task.
-41: 
-42: ```
-43: maestri portal close "Preview"
-44: ```
-45: 
-46: ## Snapshot & Selectors
-47: 
-48: The **snapshot** command is the most important — it returns an accessibility tree with **refs** (`@e1`, `@e2`...) that you can use as selectors for all other commands:
-49: 
-50: ```
-51: maestri portal snapshot "Portal"
-52: ```
-53: 
-54: Returns something like:
-55: ```
-56: viewport: 780x520  url: https://example.com  title: Example
-57: @e1 a "Home" [10,5 60x20]
-58: @e2 input type=text "Search" [200,50 300x32] *focused*
-59: @e3 button "Submit" [510,50 80x32]
-60: @e4 a "Sign In" href=https://example.com/login [700,5 60x20]
+1: ---
+
+2: name: maestri-portal
+
+3: description: Use a browser portal on the Maestri canvas to navigate the web, interact with pages, fill forms, and inspect content. Use when the user asks to browse a URL, test a web UI, or interact with a website.
+
+4: user-invocable: true
+
+5: ---
+
+6: 
+
+7: # Maestri Portal Browser Automation
+
+8: 
+
+9: You're running inside Maestri, a spatial development workspace that connects AI agents, terminals, notes, and browser portals on a visual canvas.
+
+10: The `maestri` CLI is a command-line executable pre-installed and available on PATH. If `maestri` is not found, use `"$MAESTRI_CLI"` instead; this environment variable always points to the full binary path.
+
+11: 
+
+12: Portals are embedded browser nodes on the Maestri canvas. You can automate them to navigate pages, click elements, fill forms, take screenshots, and inspect the DOM — all without requiring window focus.
+
+13: 
+
+14: Portal name is always required. Run `maestri list` to see connected portal names.
+
+15: 
+
+16: ## Creating a portal
+
+17: 
+
+18: `maestri portal create URL ["Name"] [--size WxH]` — create a new portal on the canvas, open it at the given URL, and automatically connect it to your terminal. The portal appears to the right of your terminal. An optional name can be provided; if omitted it defaults to "Portal". Pass `--size WxH` to open at a specific viewport (handy for responsive QA, e.g. `--size 390x844`); otherwise it opens at a desktop size.
+
+19: 
+
+20: ```
+
+21: maestri portal create http://localhost:3000
+
+22: maestri portal create https://example.com "Docs"
+
+23: maestri portal create http://localhost:3000 "Mobile" --size 390x844
+
+24: ```
+
+25: 
+
+26: After creating, run `maestri list` to confirm the portal name, then use it with all other portal commands.
+
+27: 
+
+28: ## Editing a portal
+
+29: 
+
+30: `maestri portal edit "Portal" --url URL` — point a connected portal at a new URL.
+
+31: 
+
+32: ```
+
+33: maestri portal edit "Preview" --url http://localhost:5173
+
+34: ```
+
+35: 
+
+36: ## Closing a portal
+
+37: 
+
+38: `maestri portal close "Portal"` — remove a connected portal from the canvas.
+
+39: 
+
+40: **Destructive. Only run when the user explicitly asks you to close the portal.** Never close a portal on your own initiative, even to clean up after finishing a task.
+
+41: 
+
+42: ```
+
+43: maestri portal close "Preview"
+
+44: ```
+
+45: 
+
+46: ## Snapshot & Selectors
+
+47: 
+
+48: The **snapshot** command is the most important — it returns an accessibility tree with **refs** (`@e1`, `@e2`...) that you can use as selectors for all other commands:
+
+49: 
+
+50: ```
+
+51: maestri portal snapshot "Portal"
+
+52: ```
+
+53: 
+
+54: Returns something like:
+
+55: ```
+
+56: viewport: 780x520  url: https://example.com  title: Example
+
+57: @e1 a "Home" [10,5 60x20]
+
+58: @e2 input type=text "Search" [200,50 300x32] *focused*
+
+59: @e3 button "Submit" [510,50 80x32]
+
+60: @e4 a "Sign In" href=https://example.com/login [700,5 60x20]
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -7508,9 +8770,12 @@ Completed At: 2026-10-18T00:35:31-03:00
 
 The command exited with code 1.
 Output:
-  File "<string>", line 15
-    m = re.search(r'" captionTracks\:(\[.*?\])',
-                 ^
+  File "<string>", line 15
+
+    m = re.search(r'" captionTracks\:(\[.*?\])',
+
+                 ^
+
 SyntaxError: '(' was never closed
 
 ---
@@ -7542,11 +8807,16 @@ Completed At: 2026-10-18T00:37:12-03:00
 
 The command exited with code 0.
 Output:
-Tentando: https://pipedapi.kavin.rocks/streams/37IWoKFC6t4
-Falha: HTTP Error 526: <none>
-Tentando: https://api.piped.privacydev.net/streams/37IWoKFC6t4
-Falha: <urlopen error [Errno 11001] getaddrinfo failed>
-Tentando: https://invidious.nerdvpn.de/api/v1/captions/37IWoKFC6t4?label=Portuguese
+Tentando: https://pipedapi.kavin.rocks/streams/37IWoKFC6t4
+
+Falha: HTTP Error 526: <none>
+
+Tentando: https://api.piped.privacydev.net/streams/37IWoKFC6t4
+
+Falha: <urlopen error [Errno 11001] getaddrinfo failed>
+
+Tentando: https://invidious.nerdvpn.de/api/v1/captions/37IWoKFC6t4?label=Portuguese
+
 Falha: Remote end closed connection without response
 
 ---
@@ -7558,12 +8828,18 @@ Completed At: 2026-10-18T00:37:29-03:00
 
 The command exited with code 1.
 Output:
-maestri : O termo 'maestri' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
-grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:1
-+ maestri portal create "https://www.youtube.com/watch?v=37IWoKFC6t4" " ...
-+ ~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (maestri:String) [], CommandNotFoundException
+maestri : O termo 'maestri' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:1
+
++ maestri portal create "https://www.youtube.com/watch?v=37IWoKFC6t4" " ...
+
++ ~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (maestri:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -7587,20 +8863,34 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-593
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-593.log
 Log output:
-Collecting playwright
-  Downloading playwright-1.64.0-py3-none-win_amd64.whl.metadata (3.3 kB)
-Collecting pyee<15,>=13 (from playwright)
-  Downloading pyee-14.0.0-py3-none-any.whl.metadata (1.8 kB)
-Collecting greenlet<4.0.0,>=3.1.1 (from playwright)
-  Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl.metadata (3.9 kB)
-Requirement already satisfied: typing-extensions in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyee<15,>=13->playwright) (4.16.0)
-Downloading playwright-1.64.0-py3-none-win_amd64.whl (38.7 MB)
-   ---------------------------------------- 38.7/38.7 MB 2.8 MB/s  0:00:13
-Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl (324 kB)
-Downloading pyee-14.0.0-py3-none-any.whl (15 kB)
-Installing collected packages: pyee, greenlet, playwright
-
-Successfully installed greenlet-3.5.6 playwright-1.64.0 pyee-14.0.0
+Collecting playwright
+
+  Downloading playwright-1.64.0-py3-none-win_amd64.whl.metadata (3.3 kB)
+
+Collecting pyee<15,>=13 (from playwright)
+
+  Downloading pyee-14.0.0-py3-none-any.whl.metadata (1.8 kB)
+
+Collecting greenlet<4.0.0,>=3.1.1 (from playwright)
+
+  Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl.metadata (3.9 kB)
+
+Requirement already satisfied: typing-extensions in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyee<15,>=13->playwright) (4.16.0)
+
+Downloading playwright-1.64.0-py3-none-win_amd64.whl (38.7 MB)
+
+   ---------------------------------------- 38.7/38.7 MB 2.8 MB/s  0:00:13
+
+Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl (324 kB)
+
+Downloading pyee-14.0.0-py3-none-any.whl (15 kB)
+
+Installing collected packages: pyee, greenlet, playwright
+
+
+
+Successfully installed greenlet-3.5.6 playwright-1.64.0 pyee-14.0.0
+
 
 Last progress: 1s ago
 
@@ -7730,11 +9020,16 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-615
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-615.log
 Log output:
-🌐 Abrindo navegador invisível para: https://www.youtube.com/watch?v=37IWoKFC6t4...
-📄 Página carregada. Aguardando renderização do player...
-🔍 Lendo segmentos da aba de transcrição na tela...
-Encontrados 0 blocos de transcrição!
-Não conseguiu abrir a gaveta de transcrição nesta execução.
+🌐 Abrindo navegador invisível para: https://www.youtube.com/watch?v=37IWoKFC6t4...
+
+📄 Página carregada. Aguardando renderização do player...
+
+🔍 Lendo segmentos da aba de transcrição na tela...
+
+Encontrados 0 blocos de transcrição!
+
+Não conseguiu abrir a gaveta de transcrição nesta execução.
+
 
 Last progress: 12s ago
 
@@ -7749,15 +9044,24 @@ The command exited with code 0.
 Output:
 WARNING: [youtube] 37IWoKFC6t4: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
 WARNING: [youtube] 37IWoKFC6t4: Some android client https formats have been skipped as they are missing a URL. YouTube may have enabled the SABR-only streaming experiment for the current session. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
-Legendas Manuais: ['live_chat']
-Legendas Automaticas: ['en', 'pt-orig', 'pt']
-ENCONTRADA LEGENDA EM PT NO ANDROID!
-Ext: json3 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
-Ext: srv1 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
-Ext: srv2 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
-Ext: srv3 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
-Ext: ttml | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
-Ext: srt | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+Legendas Manuais: ['live_chat']
+
+Legendas Automaticas: ['en', 'pt-orig', 'pt']
+
+ENCONTRADA LEGENDA EM PT NO ANDROID!
+
+Ext: json3 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+
+Ext: srv1 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+
+Ext: srv2 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+
+Ext: srv3 | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+
+Ext: ttml | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+
+Ext: srt | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
+
 Ext: vtt | URL: https://www.youtube.com/api/timedtext?v=37IWoKFC6t4&ei=9z_UaqiMDfaeobIP7cfL2AI&c
 
 ---
@@ -7779,10 +9083,28 @@ WARNING: [youtube] 37IWoKFC6t4: Some android client https formats have been skip
 [info] 37IWoKFC6t4: Downloading 1 format(s): 18
 [info] Writing video subtitles to: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube\pablo_marcal.pt.vtt
 [download] Destination: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube\pablo_marcal.pt.vtt
-[download]    1.00KiB at  Unknown B/s (00:00:00)[download]    3.00KiB at    1.76MiB/s (00:00:00)[download]    7.00KiB at    2.10MiB/s (00:00:00)[download]   15.00KiB at    3.64MiB/s (00:00:00)[download]   31.00KiB at    3.55MiB/s (00:00:00)[download]   63.00KiB at    2.67MiB/s (00:00:00)[download]  127.00KiB at    2.50MiB/s (00:00:00)[download]  187.75KiB at    2.94MiB/s (00:00:00)[download] 100% of  187.75KiB in 00:00:00 at 639.88KiB/s
+
+[download]    1.00KiB at  Unknown B/s (00:00:00)
+[download]    3.00KiB at    1.76MiB/s (00:00:00)
+[download]    7.00KiB at    2.10MiB/s (00:00:00)
+[download]   15.00KiB at    3.64MiB/s (00:00:00)
+[download]   31.00KiB at    3.55MiB/s (00:00:00)
+[download]   63.00KiB at    2.67MiB/s (00:00:00)
+[download]  127.00KiB at    2.50MiB/s (00:00:00)
+[download]  187.75KiB at    2.94MiB/s (00:00:00)
+[download] 100% of  187.75KiB in 00:00:00 at 639.88KiB/s
 [info] Writing video subtitles to: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube\pablo_marcal.pt-orig.vtt
 [download] Destination: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube\pablo_marcal.pt-orig.vtt
-[download]    1.00KiB at  Unknown B/s (00:00:00)[download]    3.00KiB at    1.20MiB/s (00:00:00)[download]    7.00KiB at    2.28MiB/s (00:00:00)[download]   15.00KiB at    2.86MiB/s (00:00:00)[download]   31.00KiB at    2.63MiB/s (00:00:00)[download]   63.00KiB at    1.10MiB/s (00:00:00)[download]  127.00KiB at    1.65MiB/s (00:00:00)[download]  187.75KiB at    1.47MiB/s (00:00:00)[download] 100% of  187.75KiB in 00:00:00 at 188.01KiB/s
+
+[download]    1.00KiB at  Unknown B/s (00:00:00)
+[download]    3.00KiB at    1.20MiB/s (00:00:00)
+[download]    7.00KiB at    2.28MiB/s (00:00:00)
+[download]   15.00KiB at    2.86MiB/s (00:00:00)
+[download]   31.00KiB at    2.63MiB/s (00:00:00)
+[download]   63.00KiB at    1.10MiB/s (00:00:00)
+[download]  127.00KiB at    1.65MiB/s (00:00:00)
+[download]  187.75KiB at    1.47MiB/s (00:00:00)
+[download] 100% of  187.75KiB in 00:00:00 at 188.01KiB/s
 
 ---
 
@@ -7806,56 +9128,106 @@ Total Lines: 1527
 Total Bytes: 233876
 Showing lines 1 to 50
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # Palestra Completa - Pablo Marçal
-2: 
-3: - **URL:** https://www.youtube.com/watch?v=37IWoKFC6t4
-4: - **Duração Total:** ~1h 50min
-5: - **Origem:** Legenda Oficial do YouTube (Extração Direta em 3 Segundos!)
-6: - **Total de Falas:** 1509
-7: 
-8: ---
-9: 
-10: ## ⏱️ Transcrição com Marcadores de Tempo
-11: 
-12: [00:00:00] E aê? Bom, beleza. Fala, gente. Tudo bem com vocês ou não?
-13: [00:00:08] &gt;&gt; Sim ou não? &gt;&gt; Sim.
-14: [00:00:09] &gt;&gt; Mas vocês estão vivos. &gt;&gt; Vamos lá para mais uma. Coloca aqui que
-15: [00:00:14] eu tô sem nada aqui, ó. Só os comentários que eu quero.
-16: [00:00:18] Façam todos um excepcional dia, que o dia, não sei se você sabe, tá no dia
-17: [00:00:23] infinito. Então você não precisa preocupar achando se é de manhã, de
-18: [00:00:26] tarde, de noite ou de madrugada. Você tá sempre no mesmo dia. Fala assim, ó. Só
-19: [00:00:30] existe um dia. &gt;&gt; Só existe um dia.
-20: [00:00:32] &gt;&gt; Um único dia. &gt;&gt; O único dia.
-21: [00:00:34] &gt;&gt; E ele é infinito. &gt;&gt; Ele é infinito.
-22: [00:00:36] &gt;&gt; Ah, como assim? [risadas] É a primeira coisa tem que entender que
-23: [00:00:39] Deus fez tudo em quantos dias? &gt;&gt; Seis.
-24: [00:00:44] O sétimo dia a gente ainda não cumpriu. Sétimo dia é viver um certo período em
-25: [00:00:52] desfrute. Não alcançamos isso ainda. E é interessante, você vai perguntar para
-26: [00:00:56] qualquer pessoa com dinheiro ou não, eu não consigo ver ninguém desfrutando com
-27: [00:01:01] ou sem o dinheiro. Eu acho isso absurdo. Tem gente que tá com sonho e sem sonho,
-28: [00:01:07] continua não conseguindo o desfrute. Tem gente que é muito rica e não tem
-29: [00:01:13] tempo. Tem gente que tem tempo e tá sonhando com coisa que depois vai tirar
-30: [00:01:17] o tempo dele e aí ele vai ficar infeliz dos dois jeitos.
-31: [00:01:21] É um negócio muito doido. Quem tem propriedade para falar já foi pobre. E
-32: [00:01:25] eu pensava: "Nossa, quando eu ganhar R$ 10.000 eu vou ser o cara mais realizado
-33: [00:01:29] do mundo." Eu pensei isso. Meu Deus. Hoje eu fui dar uma palestra
-34: [00:01:33] em São Paulo. 10.000 não pagava nemum transporte que eu fui voando. E na minha
-35: [00:01:37] cabeça, num certo ciclo da minha vida, eu achava que o 10.000 por mês iria me
-36: [00:01:43] fazer o cara mais realizado. Então eu ia só ia e não voltava no helicóptero hoje
-37: [00:01:48] se eu locasse, né? Porque para manter um bicho desse é outro patamar. Isso que eu
-38: [00:01:53] quero que você entenda. Ciclo é uma quantidade de energia que você fica
-39: [00:01:57] rotacionando. E algumas pessoas aqui têm sonhos
-40: [00:02:02] grandiosos. Eu posso falar, é muito pequeno perto daquilo que Deus chamou.
-41: [00:02:06] &gt;&gt; É pequeno. Só que quando você tá rotacionando num ciclo e você olha um
-42: [00:02:10] pouco para cima, você acha assim a coisa mais difícil do mundo. O problema é que
-43: [00:02:14] você não entendeu que se uma água fica pingando numa rocha por 10 anos e ela
-44: [00:02:19] perfura uma rocha, você imagina você persistente. Aí você fala: "Não, eu sou
-45: [00:02:24] diferente da água. 70% do seu corpo é água. 90% do seu cérebro é água.
-46: [00:02:30] Então, a sua parte mais frágil perfura a rocha, se for insistente, a parte mais
-47: [00:02:37] frágil do corpo. Agora, se essa mesma água frágil
-48: [00:02:42] anafórmica, por que anafórmica? A água não tem uma forma dela mesmo, ela
-49: [00:02:47] depende do ambiente. Olha que doideira, ela depende do ambiente e ela, por
-50: [00:02:52] exemplo, se ela ouvir música clássica, ela produz cristais líquidos
+1: # Palestra Completa - Pablo Marçal
+
+2: 
+
+3: - **URL:** https://www.youtube.com/watch?v=37IWoKFC6t4
+
+4: - **Duração Total:** ~1h 50min
+
+5: - **Origem:** Legenda Oficial do YouTube (Extração Direta em 3 Segundos!)
+
+6: - **Total de Falas:** 1509
+
+7: 
+
+8: ---
+
+9: 
+
+10: ## ⏱️ Transcrição com Marcadores de Tempo
+
+11: 
+
+12: [00:00:00] E aê? Bom, beleza. Fala, gente. Tudo bem com vocês ou não?
+
+13: [00:00:08] &gt;&gt; Sim ou não? &gt;&gt; Sim.
+
+14: [00:00:09] &gt;&gt; Mas vocês estão vivos. &gt;&gt; Vamos lá para mais uma. Coloca aqui que
+
+15: [00:00:14] eu tô sem nada aqui, ó. Só os comentários que eu quero.
+
+16: [00:00:18] Façam todos um excepcional dia, que o dia, não sei se você sabe, tá no dia
+
+17: [00:00:23] infinito. Então você não precisa preocupar achando se é de manhã, de
+
+18: [00:00:26] tarde, de noite ou de madrugada. Você tá sempre no mesmo dia. Fala assim, ó. Só
+
+19: [00:00:30] existe um dia. &gt;&gt; Só existe um dia.
+
+20: [00:00:32] &gt;&gt; Um único dia. &gt;&gt; O único dia.
+
+21: [00:00:34] &gt;&gt; E ele é infinito. &gt;&gt; Ele é infinito.
+
+22: [00:00:36] &gt;&gt; Ah, como assim? [risadas] É a primeira coisa tem que entender que
+
+23: [00:00:39] Deus fez tudo em quantos dias? &gt;&gt; Seis.
+
+24: [00:00:44] O sétimo dia a gente ainda não cumpriu. Sétimo dia é viver um certo período em
+
+25: [00:00:52] desfrute. Não alcançamos isso ainda. E é interessante, você vai perguntar para
+
+26: [00:00:56] qualquer pessoa com dinheiro ou não, eu não consigo ver ninguém desfrutando com
+
+27: [00:01:01] ou sem o dinheiro. Eu acho isso absurdo. Tem gente que tá com sonho e sem sonho,
+
+28: [00:01:07] continua não conseguindo o desfrute. Tem gente que é muito rica e não tem
+
+29: [00:01:13] tempo. Tem gente que tem tempo e tá sonhando com coisa que depois vai tirar
+
+30: [00:01:17] o tempo dele e aí ele vai ficar infeliz dos dois jeitos.
+
+31: [00:01:21] É um negócio muito doido. Quem tem propriedade para falar já foi pobre. E
+
+32: [00:01:25] eu pensava: "Nossa, quando eu ganhar R$ 10.000 eu vou ser o cara mais realizado
+
+33: [00:01:29] do mundo." Eu pensei isso. Meu Deus. Hoje eu fui dar uma palestra
+
+34: [00:01:33] em São Paulo. 10.000 não pagava nemum transporte que eu fui voando. E na minha
+
+35: [00:01:37] cabeça, num certo ciclo da minha vida, eu achava que o 10.000 por mês iria me
+
+36: [00:01:43] fazer o cara mais realizado. Então eu ia só ia e não voltava no helicóptero hoje
+
+37: [00:01:48] se eu locasse, né? Porque para manter um bicho desse é outro patamar. Isso que eu
+
+38: [00:01:53] quero que você entenda. Ciclo é uma quantidade de energia que você fica
+
+39: [00:01:57] rotacionando. E algumas pessoas aqui têm sonhos
+
+40: [00:02:02] grandiosos. Eu posso falar, é muito pequeno perto daquilo que Deus chamou.
+
+41: [00:02:06] &gt;&gt; É pequeno. Só que quando você tá rotacionando num ciclo e você olha um
+
+42: [00:02:10] pouco para cima, você acha assim a coisa mais difícil do mundo. O problema é que
+
+43: [00:02:14] você não entendeu que se uma água fica pingando numa rocha por 10 anos e ela
+
+44: [00:02:19] perfura uma rocha, você imagina você persistente. Aí você fala: "Não, eu sou
+
+45: [00:02:24] diferente da água. 70% do seu corpo é água. 90% do seu cérebro é água.
+
+46: [00:02:30] Então, a sua parte mais frágil perfura a rocha, se for insistente, a parte mais
+
+47: [00:02:37] frágil do corpo. Agora, se essa mesma água frágil
+
+48: [00:02:42] anafórmica, por que anafórmica? A água não tem uma forma dela mesmo, ela
+
+49: [00:02:47] depende do ambiente. Olha que doideira, ela depende do ambiente e ela, por
+
+50: [00:02:52] exemplo, se ela ouvir música clássica, ela produz cristais líquidos
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -8129,15 +9501,24 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-295.log
 Log output:
 <truncated 4 lines>
-ile unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
-Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+ile unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
+Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+
 
 Last progress: 1h18m25s ago
 
@@ -8158,7 +9539,8 @@ Completed At: 2026-10-18T00:51:44-03:00
 
 The command exited with code 0.
 Output:
-<string>:7: SyntaxWarning: invalid escape sequence '\M'
+<string>:7: SyntaxWarning: invalid escape sequence '\M'
+
 Conectado como: mp7
 
 ---
@@ -8170,7 +9552,8 @@ Completed At: 2026-10-18T00:52:02-03:00
 
 The command exited with code 1.
 Output:
-ERROR: Could not find a version that satisfies the requirement fast-telethon (from versions: none)
+ERROR: Could not find a version that satisfies the requirement fast-telethon (from versions: none)
+
 ERROR: No matching distribution found for fast-telethon
 
 ---
@@ -8182,7 +9565,8 @@ Completed At: 2026-10-18T00:52:25-03:00
 
 The command exited with code 1.
 Output:
-ERROR: Could not find a version that satisfies the requirement telethon-downloader (from versions: none)
+ERROR: Could not find a version that satisfies the requirement telethon-downloader (from versions: none)
+
 ERROR: No matching distribution found for telethon-downloader
 
 ---
@@ -8330,14 +9714,22 @@ Completed At: 2026-10-18T00:58:29-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                            
-----                 -------------         ------ ----                                                                            
--a---l        18/10/2026     00:50       12890708 temp_11.mp3                                                                     
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+
+----                 -------------         ------ ----                                                                            
+
+-a---l        18/10/2026     00:50       12890708 temp_11.mp3                                                                     
+
 -a----        18/10/2026     00:58       12845056 temp_11.mp4
 
 ---
@@ -8386,12 +9778,18 @@ Completed At: 2026-10-18T01:00:16-03:00
 
 The command exited with code 1.
 Output:
-No linha:24 caractere:31
-+         $aulaAtual = "Aula ID $id: " + $aulaObj.titulo.Substring(0, [ ...
-+                               ~~~~
-Referência de variável inválida. ':' não era seguido de um caractere de nome de variável válido. Considere usar ${} para 
-delimitar o nome.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:24 caractere:31
+
++         $aulaAtual = "Aula ID $id: " + $aulaObj.titulo.Substring(0, [ ...
+
++                               ~~~~
+
+Referência de variável inválida. ':' não era seguido de um caractere de nome de variável válido. Considere usar ${} para 
+
+delimitar o nome.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : InvalidVariableReferenceWithDrive
 
 ---
@@ -8403,7 +9801,8 @@ Completed At: 2026-10-18T01:00:48-03:00
 
 The command exited with code 0.
 Output:
-BARRA: [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3.8%
+BARRA: [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3.8%
+
 CONCLUIDAS: 6 / 157 aulas
 
 ---
@@ -8573,9 +9972,12 @@ Completed At: 2026-10-18T01:04:53-03:00
 
 The command exited with code 0.
 Output:
-
-   Id ProcessName Path                                                                                                             
-   -- ----------- ----                                                                                                             
+
+
+   Id ProcessName Path                                                                                                             
+
+   -- ----------- ----                                                                                                             
+
 16856 agy         C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8...
 
 ---
@@ -8688,14 +10090,22 @@ Completed At: 2026-10-18T01:07:44-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Documentos
-
-
-Mode                 LastWriteTime         Length Name                                                                             
-----                 -------------         ------ ----                                                                             
-d-----        18/10/2026     01:07                WindowsPowerShell                                                                
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Documentos
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                             
+
+----                 -------------         ------ ----                                                                             
+
+d-----        18/10/2026     01:07                WindowsPowerShell                                                                
+
 ALONGAMENTO / ATALHOS CONFIGURADOS COM SUCESSO!
 
 ---
@@ -8745,15 +10155,24 @@ Completed At: 2026-10-18T01:09:16-03:00
 
 The command exited with code 0.
 Output:
-. : O arquivo C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 não pode ser carregado porque 
-a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte about_Execution_Policies em 
-https://go.microsoft.com/fwlink/?LinkID=135170.
-No linha:1 caractere:3
-+ . 'C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.Pow ...
-+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ErrodeSegurança: (:) [], PSSecurityException
-    + FullyQualifiedErrorId : UnauthorizedAccess
-BARRA: [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3.8%
+. : O arquivo C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 não pode ser carregado porque 
+
+a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte about_Execution_Policies em 
+
+https://go.microsoft.com/fwlink/?LinkID=135170.
+
+No linha:1 caractere:3
+
++ . 'C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.Pow ...
+
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ErrodeSegurança: (:) [], PSSecurityException
+
+    + FullyQualifiedErrorId : UnauthorizedAccess
+
+BARRA: [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3.8%
+
 CONCLUIDAS: 6 / 157 aulas
 
 ---
@@ -8765,13 +10184,20 @@ Completed At: 2026-10-18T01:09:35-03:00
 
 The command exited with code 0.
 Output:
-. : O arquivo C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 não pode ser carregado porque 
-a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte about_Execution_Policies em 
-https://go.microsoft.com/fwlink/?LinkID=135170.
-No linha:1 caractere:3
-+ . 'C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.Pow ...
-+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ErrodeSegurança: (:) [], PSSecurityException
+. : O arquivo C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 não pode ser carregado porque 
+
+a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte about_Execution_Policies em 
+
+https://go.microsoft.com/fwlink/?LinkID=135170.
+
+No linha:1 caractere:3
+
++ . 'C:\Users\marco\OneDrive\Documentos\WindowsPowerShell\Microsoft.Pow ...
+
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ErrodeSegurança: (:) [], PSSecurityException
+
     + FullyQualifiedErrorId : UnauthorizedAccess
 
 ---
@@ -8855,14 +10281,22 @@ Completed At: 2026-10-18T01:12:44-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                             
-----                 -------------         ------ ----                                                                             
--a---l        18/10/2026     00:50       12890708 temp_11.mp3                                                                      
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                             
+
+----                 -------------         ------ ----                                                                             
+
+-a---l        18/10/2026     00:50       12890708 temp_11.mp3                                                                      
+
 -a----        18/10/2026     01:11      168820736 temp_11.mp4
 
 ---
@@ -8874,11 +10308,16 @@ Completed At: 2026-10-18T01:13:00-03:00
 
 The command exited with code 0.
 Output:
-
-   Id ProcessName     CPU WorkingSet64
-   -- -----------     --- ------------
- 6452 python      2,34375        20480
-25188 python       540,25     21270528
+
+
+   Id ProcessName     CPU WorkingSet64
+
+   -- -----------     --- ------------
+
+ 6452 python      2,34375        20480
+
+25188 python       540,25     21270528
+
 28188 python         2,25        20480
 
 ---
@@ -8890,9 +10329,12 @@ Completed At: 2026-10-18T01:13:17-03:00
 
 The command exited with code 0.
 Output:
-
-   Length LastWriteTime      
-   ------ -------------      
+
+
+   Length LastWriteTime      
+
+   ------ -------------      
+
 188219392 18/10/2026 01:13:16
 
 ---
@@ -9284,14 +10726,22 @@ Completed At: 2026-10-18T01:21:11-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                             
-----                 -------------         ------ ----                                                                             
--a---l        18/10/2026     00:50       12890708 temp_11.mp3                                                                      
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                             
+
+----                 -------------         ------ ----                                                                             
+
+-a---l        18/10/2026     00:50       12890708 temp_11.mp3                                                                      
+
 -a----        18/10/2026     01:20      267649024 temp_11.mp4
 
 ---
@@ -9303,33 +10753,60 @@ Completed At: 2026-10-18T01:21:57-03:00
 
 The command exited with code 0.
 Output:
-
-
-Count    : 6
-Average  : 
-Sum      : 
-Maximum  : 
-Minimum  : 
-Property : 
-
-Name          : Aula_10_F006_01_aula_-_By_xEistibus.md
-Length        : 60380
-LastWriteTime : 17/10/2026 23:32:42
-
-Name          : Aula_9_F005_01_aula_-_By_xEistibus.md
-Length        : 36327
-LastWriteTime : 17/10/2026 23:02:24
-
-Name          : Aula_8_F004_01_aula_-_By_xEistibus.md
-Length        : 16151
-LastWriteTime : 17/10/2026 22:45:06
-
-Name          : Aula_7_F003_01_aula_-_By_xEistibus.md
-Length        : 3853
-LastWriteTime : 17/10/2026 22:28:39
-
-Name          : Aula_6_F002_01_aula_-_By_xEistibus.md
-Length        : 3937
+
+
+
+
+Count    : 6
+
+Average  : 
+
+Sum      : 
+
+Maximum  : 
+
+Minimum  : 
+
+Property : 
+
+
+
+Name          : Aula_10_F006_01_aula_-_By_xEistibus.md
+
+Length        : 60380
+
+LastWriteTime : 17/10/2026 23:32:42
+
+
+
+Name          : Aula_9_F005_01_aula_-_By_xEistibus.md
+
+Length        : 36327
+
+LastWriteTime : 17/10/2026 23:02:24
+
+
+
+Name          : Aula_8_F004_01_aula_-_By_xEistibus.md
+
+Length        : 16151
+
+LastWriteTime : 17/10/2026 22:45:06
+
+
+
+Name          : Aula_7_F003_01_aula_-_By_xEistibus.md
+
+Length        : 3853
+
+LastWriteTime : 17/10/2026 22:28:39
+
+
+
+Name          : Aula_6_F002_01_aula_-_By_xEistibus.md
+
+Length        : 3937
+
 LastWriteTime : 17/10/2026 22:27:11
 
 ---
@@ -9341,10 +10818,14 @@ Completed At: 2026-10-18T01:22:04-03:00
 
 The command exited with code 0.
 Output:
-
-Name           Length LastWriteTime      
-----           ------ -------------      
-temp_11.mp3  12890708 18/10/2026 00:50:34
+
+
+Name           Length LastWriteTime      
+
+----           ------ -------------      
+
+temp_11.mp3  12890708 18/10/2026 00:50:34
+
 temp_11.mp4 267649024 18/10/2026 01:20:28
 
 ---
@@ -9381,11 +10862,16 @@ Completed At: 2026-10-18T01:22:17-03:00
 
 The command exited with code 0.
 Output:
-
-Handles NPM(K)  PM(K) WS(K) CPU(s)    Id SI ProcessName
-------- ------  ----- ----- ------    -- -- -----------
-    195     22  43264     8   2,34  6452  1 python     
-    436     56 427968 16900 832,86 25188  1 python     
+
+
+Handles NPM(K)  PM(K) WS(K) CPU(s)    Id SI ProcessName
+
+------- ------  ----- ----- ------    -- -- -----------
+
+    195     22  43264     8   2,34  6452  1 python     
+
+    436     56 427968 16900 832,86 25188  1 python     
+
     199     22  43264     8   2,25 28188  1 python
 
 ---
@@ -9397,8 +10883,10 @@ Completed At: 2026-10-18T01:22:21-03:00
 
 The command exited with code 1.
 Output:
-A cadeia de caracteres não tem o terminador: ".
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+A cadeia de caracteres não tem o terminador: ".
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString
 
 ---
@@ -9423,22 +10911,38 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-748.log
 Log output:
 <truncated 2209 lines>
-pt ou programa operável. Verifique a grafia 
-do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:48
-+ Get-CimInstance Win32_Process | Where-Object { .Name -eq 'python.exe' ...
-+                                                ~~~~~
-    + CategoryInfo          : ObjectNotFound: (.Name:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-.Name : O termo '.Name' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia 
-do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:48
-+ Get-CimInstance Win32_Process | Where-Object { .Name -eq 'python.exe' ...
-+                                                ~~~~~
-    + CategoryInfo          : ObjectNotFound: (.Name:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
+pt ou programa operável. Verifique a grafia 
+
+do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:48
+
++ Get-CimInstance Win32_Process | Where-Object { .Name -eq 'python.exe' ...
+
++                                                ~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.Name:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+.Name : O termo '.Name' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia 
+
+do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:48
+
++ Get-CimInstance Win32_Process | Where-Object { .Name -eq 'python.exe' ...
+
++                                                ~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.Name:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
 
 Last progress: 0s ago
 
@@ -9459,7 +10963,8 @@ Completed At: 2026-10-18T01:22:45-03:00
 
 The command exited with code 1.
 Output:
-'wmic' não é reconhecido como um comando interno
+'wmic' não é reconhecido como um comando interno
+
 ou externo, um programa operável ou um arquivo em lotes.
 
 ---
@@ -9471,10 +10976,14 @@ Completed At: 2026-10-18T01:22:51-03:00
 
 The command exited with code 0.
 Output:
-
-Name           Length LastWriteTime      
-----           ------ -------------      
-temp_11.mp3  12890708 18/10/2026 00:50:34
+
+
+Name           Length LastWriteTime      
+
+----           ------ -------------      
+
+temp_11.mp3  12890708 18/10/2026 00:50:34
+
 temp_11.mp4 292290560 18/10/2026 01:22:50
 
 ---
@@ -9593,7 +11102,8 @@ The following code has been modified to include a line number before every line,
 29:         Write-Host "==========================================================" -ForegroundColor Cyan
 30:     }
 31:     Start-Sleep -Seconds 3
-32: }
+32: }
+
 33: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -9618,28 +11128,50 @@ Completed At: 2026-10-18T01:24:58-03:00
 
 The command exited with code 0.
 Output:
-.MainWindowTitle : O termo '.MainWindowTitle' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
-operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:41
-+ Get-Process powershell | Where-Object { .MainWindowTitle -ne '' } | S ...
-+                                         ~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (.MainWindowTitle:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-.MainWindowTitle : O termo '.MainWindowTitle' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
-operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:41
-+ Get-Process powershell | Where-Object { .MainWindowTitle -ne '' } | S ...
-+                                         ~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (.MainWindowTitle:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-.MainWindowTitle : O termo '.MainWindowTitle' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
-operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:41
-+ Get-Process powershell | Where-Object { .MainWindowTitle -ne '' } | S ...
-+                                         ~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (.MainWindowTitle:String) [], CommandNotFoundException
+.MainWindowTitle : O termo '.MainWindowTitle' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
+
+operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:41
+
++ Get-Process powershell | Where-Object { .MainWindowTitle -ne '' } | S ...
+
++                                         ~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.MainWindowTitle:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+.MainWindowTitle : O termo '.MainWindowTitle' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
+
+operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:41
+
++ Get-Process powershell | Where-Object { .MainWindowTitle -ne '' } | S ...
+
++                                         ~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.MainWindowTitle:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+.MainWindowTitle : O termo '.MainWindowTitle' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
+
+operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:41
+
++ Get-Process powershell | Where-Object { .MainWindowTitle -ne '' } | S ...
+
++                                         ~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.MainWindowTitle:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -9651,34 +11183,62 @@ Completed At: 2026-10-18T01:25:12-03:00
 
 The command exited with code 0.
 Output:
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
-ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:60
-+ [Console]::OutputEncoding = [System.Text.Encoding]::UTF8;  = Get-Cont ...
-+                                                            ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
-ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:206
-+ ... da_Todo_Santo_Dia_2026\progresso.json' | ConvertFrom-Json;  = Get-Con ...
-+                                                                 ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-.concluidos.Count : O termo '.concluidos.Count' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
-operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:358
-+ ... tFrom-Json; [PSCustomObject]@{ Concluidas = .concluidos.Count; Total  ...
-+                                                 ~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (.concluidos.Count:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-
-Name           Length
-----           ------
-temp_11.mp3  12890708
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
+
+ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:60
+
++ [Console]::OutputEncoding = [System.Text.Encoding]::UTF8;  = Get-Cont ...
+
++                                                            ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
+
+ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:206
+
++ ... da_Todo_Santo_Dia_2026\progresso.json' | ConvertFrom-Json;  = Get-Con ...
+
++                                                                 ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+.concluidos.Count : O termo '.concluidos.Count' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
+
+operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:358
+
++ ... tFrom-Json; [PSCustomObject]@{ Concluidas = .concluidos.Count; Total  ...
+
++                                                 ~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.concluidos.Count:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+
+
+Name           Length
+
+----           ------
+
+temp_11.mp3  12890708
+
 temp_11.mp4 316145664
 
 ---
@@ -9905,27 +11465,48 @@ Completed At: 2026-10-18T01:28:11-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:73
-+ ... -Command "python -c \"import torch; print('CUDA disponível:', torch.c ...
-+                                                                  ~
-Expressão ausente após ','.
-No linha:1 caractere:74
-+ ... import torch; print('CUDA disponível:', torch.cuda.is_available())\""
-+                                             ~~~~~~~~~~~~~~~~~~~~~~~
-Token 'torch.cuda.is_available' inesperado na expressão ou instrução.
-No linha:1 caractere:73
-+ ... -Command "python -c \"import torch; print('CUDA disponível:', torch.c ...
-+                                                                  ~
-')' de fechamento ausente na expressão.
-No linha:1 caractere:98
-+ ... import torch; print('CUDA disponível:', torch.cuda.is_available())\""
-+                                                                     ~
-Uma expressão era esperada após '('.
-No linha:1 caractere:99
-+ ... import torch; print('CUDA disponível:', torch.cuda.is_available())\""
-+                                                                      ~
-Token ')' inesperado na expressão ou instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:73
+
++ ... -Command "python -c \"import torch; print('CUDA disponível:', torch.c ...
+
++                                                                  ~
+
+Expressão ausente após ','.
+
+No linha:1 caractere:74
+
++ ... import torch; print('CUDA disponível:', torch.cuda.is_available())\""
+
++                                             ~~~~~~~~~~~~~~~~~~~~~~~
+
+Token 'torch.cuda.is_available' inesperado na expressão ou instrução.
+
+No linha:1 caractere:73
+
++ ... -Command "python -c \"import torch; print('CUDA disponível:', torch.c ...
+
++                                                                  ~
+
+')' de fechamento ausente na expressão.
+
+No linha:1 caractere:98
+
++ ... import torch; print('CUDA disponível:', torch.cuda.is_available())\""
+
++                                                                     ~
+
+Uma expressão era esperada após '('.
+
+No linha:1 caractere:99
+
++ ... import torch; print('CUDA disponível:', torch.cuda.is_available())\""
+
++                                                                      ~
+
+Token ')' inesperado na expressão ou instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : MissingExpressionAfterToken
 
 ---
@@ -9948,8 +11529,10 @@ Completed At: 2026-10-18T01:28:30-03:00
 
 The command exited with code 1.
 Output:
-Traceback (most recent call last):
-  File "<string>", line 1, in <module>
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+
 ModuleNotFoundError: No module named 'torch'
 
 ---
@@ -9961,9 +11544,12 @@ Completed At: 2026-10-18T01:28:37-03:00
 
 The command exited with code 0.
 Output:
-
-Name                    AdapterRAM
-----                    ----------
+
+
+Name                    AdapterRAM
+
+----                    ----------
+
 AMD Radeon(TM) Graphics  536870912
 
 ---
@@ -9977,66 +11563,126 @@ Total Lines: 1264
 Total Bytes: 40008
 Showing lines 1 to 60
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: {
-2:   "canal": "#10 Venda Todo Santo Dia 2026 - Leandro Ladeira",
-3:   "total_aulas": 157,
-4:   "tamanho_total_gb": 33.73,
-5:   "duracao_total_horas": 55.05,
-6:   "aulas": [
-7:     {
-8:       "msg_id": 5,
-9:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-10:       "titulo": "#F001 01. aula - By @xEistibus ❤️‍🔥",
-11:       "duration_sec": 71.894,
-12:       "size_mb": 9.91,
-13:       "mime": "video/mp4"
-14:     },
-15:     {
-16:       "msg_id": 6,
-17:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-18:       "titulo": "#F002 01. aula - By @xEistibus ❤️‍🔥",
-19:       "duration_sec": 129.0,
-20:       "size_mb": 13.25,
-21:       "mime": "video/mp4"
-22:     },
-23:     {
-24:       "msg_id": 7,
-25:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-26:       "titulo": "#F003 01. aula - By @xEistibus ❤️‍🔥",
-27:       "duration_sec": 136.0,
-28:       "size_mb": 12.97,
-29:       "mime": "video/mp4"
-30:     },
-31:     {
-32:       "msg_id": 8,
-33:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-34:       "titulo": "#F004 01. aula - By @xEistibus ❤️‍🔥",
-35:       "duration_sec": 429.0,
-36:       "size_mb": 125.23,
-37:       "mime": "video/mp4"
-38:     },
-39:     {
-40:       "msg_id": 9,
-41:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-42:       "titulo": "#F005 01. aula - By @xEistibus ❤️‍🔥",
-43:       "duration_sec": 1015.0,
-44:       "size_mb": 151.51,
-45:       "mime": "video/mp4"
-46:     },
-47:     {
-48:       "msg_id": 10,
-49:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-50:       "titulo": "#F006 01. aula - By @xEistibus ❤️‍🔥",
-51:       "duration_sec": 1663.0,
-52:       "size_mb": 321.72,
-53:       "mime": "video/mp4"
-54:     },
-55:     {
-56:       "msg_id": 11,
-57:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-58:       "titulo": "#F007 01. aula - By @xEistibus ❤️‍🔥",
-59:       "duration_sec": 2148.0,
-60:       "size_mb": 559.38,
+1: {
+
+2:   "canal": "#10 Venda Todo Santo Dia 2026 - Leandro Ladeira",
+
+3:   "total_aulas": 157,
+
+4:   "tamanho_total_gb": 33.73,
+
+5:   "duracao_total_horas": 55.05,
+
+6:   "aulas": [
+
+7:     {
+
+8:       "msg_id": 5,
+
+9:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+10:       "titulo": "#F001 01. aula - By @xEistibus ❤️‍🔥",
+
+11:       "duration_sec": 71.894,
+
+12:       "size_mb": 9.91,
+
+13:       "mime": "video/mp4"
+
+14:     },
+
+15:     {
+
+16:       "msg_id": 6,
+
+17:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+18:       "titulo": "#F002 01. aula - By @xEistibus ❤️‍🔥",
+
+19:       "duration_sec": 129.0,
+
+20:       "size_mb": 13.25,
+
+21:       "mime": "video/mp4"
+
+22:     },
+
+23:     {
+
+24:       "msg_id": 7,
+
+25:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+26:       "titulo": "#F003 01. aula - By @xEistibus ❤️‍🔥",
+
+27:       "duration_sec": 136.0,
+
+28:       "size_mb": 12.97,
+
+29:       "mime": "video/mp4"
+
+30:     },
+
+31:     {
+
+32:       "msg_id": 8,
+
+33:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+34:       "titulo": "#F004 01. aula - By @xEistibus ❤️‍🔥",
+
+35:       "duration_sec": 429.0,
+
+36:       "size_mb": 125.23,
+
+37:       "mime": "video/mp4"
+
+38:     },
+
+39:     {
+
+40:       "msg_id": 9,
+
+41:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+42:       "titulo": "#F005 01. aula - By @xEistibus ❤️‍🔥",
+
+43:       "duration_sec": 1015.0,
+
+44:       "size_mb": 151.51,
+
+45:       "mime": "video/mp4"
+
+46:     },
+
+47:     {
+
+48:       "msg_id": 10,
+
+49:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+50:       "titulo": "#F006 01. aula - By @xEistibus ❤️‍🔥",
+
+51:       "duration_sec": 1663.0,
+
+52:       "size_mb": 321.72,
+
+53:       "mime": "video/mp4"
+
+54:     },
+
+55:     {
+
+56:       "msg_id": 11,
+
+57:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+58:       "titulo": "#F007 01. aula - By @xEistibus ❤️‍🔥",
+
+59:       "duration_sec": 2148.0,
+
+60:       "size_mb": 559.38,
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -10116,7 +11762,8 @@ Completed At: 2026-10-18T01:31:08-03:00
 
 The command exited with code 1.
 Output:
-ERROR: Could not find a version that satisfies the requirement fast-telethon (from versions: none)
+ERROR: Could not find a version that satisfies the requirement fast-telethon (from versions: none)
+
 ERROR: No matching distribution found for fast-telethon
 
 ---
@@ -10225,26 +11872,46 @@ Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-798.log
 Log output:
 <truncated 53 lines>
-init__.py -> build\lib.win-amd64-cpython-312\tests\cbc
-  creating build\lib.win-amd64-cpython-312\tests\ctr
-  copying tests\ctr\test_ctr.py -> build\lib.win-amd64-cpython-312\tests\ctr
-  copying tests\ctr\__init__.py -> build\lib.win-amd64-cpython-312\tests\ctr
-  creating build\lib.win-amd64-cpython-312\tests\ige
-  copying tests\ige\test_ige.py -> build\lib.win-amd64-cpython-312\tests\ige
-  copying tests\ige\__init__.py -> build\lib.win-amd64-cpython-312\tests\ige
-  running build_ext
-  building 'tgcrypto' extension
-  error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
-  [end of output]
-  
-  note: This error originates from a subprocess, and is likely not a problem with pip.
-  ERROR: Failed building wheel for tgcrypto
-Failed to build tgcrypto
-error: failed-wheel-build-for-install
-
-Failed to build installable wheels for some pyproject.toml based projects
-
-tgcrypto
+init__.py -> build\lib.win-amd64-cpython-312\tests\cbc
+
+  creating build\lib.win-amd64-cpython-312\tests\ctr
+
+  copying tests\ctr\test_ctr.py -> build\lib.win-amd64-cpython-312\tests\ctr
+
+  copying tests\ctr\__init__.py -> build\lib.win-amd64-cpython-312\tests\ctr
+
+  creating build\lib.win-amd64-cpython-312\tests\ige
+
+  copying tests\ige\test_ige.py -> build\lib.win-amd64-cpython-312\tests\ige
+
+  copying tests\ige\__init__.py -> build\lib.win-amd64-cpython-312\tests\ige
+
+  running build_ext
+
+  building 'tgcrypto' extension
+
+  error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+  [end of output]
+
+  
+
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+  ERROR: Failed building wheel for tgcrypto
+
+Failed to build tgcrypto
+
+error: failed-wheel-build-for-install
+
+
+
+Failed to build installable wheels for some pyproject.toml based projects
+
+
+
+tgcrypto
+
 
 Last progress: 5s ago
 
@@ -10257,10 +11924,14 @@ Completed At: 2026-10-18T01:31:52-03:00
 
 The command exited with code 0.
 Output:
-Collecting cryptg
-  Using cached cryptg-0.6.0-cp312-cp312-win_amd64.whl.metadata (1.6 kB)
-Using cached cryptg-0.6.0-cp312-cp312-win_amd64.whl (108 kB)
-Installing collected packages: cryptg
+Collecting cryptg
+
+  Using cached cryptg-0.6.0-cp312-cp312-win_amd64.whl.metadata (1.6 kB)
+
+Using cached cryptg-0.6.0-cp312-cp312-win_amd64.whl (108 kB)
+
+Installing collected packages: cryptg
+
 Successfully installed cryptg-0.6.0
 
 ---
@@ -10272,10 +11943,14 @@ Completed At: 2026-10-18T01:32:00-03:00
 
 The command exited with code 0.
 Output:
-Collecting FastTelethonhelper
-  Using cached FastTelethonhelper-1.0.7-py3-none-any.whl.metadata (2.7 kB)
-Using cached FastTelethonhelper-1.0.7-py3-none-any.whl (7.2 kB)
-Installing collected packages: FastTelethonhelper
+Collecting FastTelethonhelper
+
+  Using cached FastTelethonhelper-1.0.7-py3-none-any.whl.metadata (2.7 kB)
+
+Using cached FastTelethonhelper-1.0.7-py3-none-any.whl (7.2 kB)
+
+Installing collected packages: FastTelethonhelper
+
 Successfully installed FastTelethonhelper-1.0.7
 
 ---
@@ -10287,9 +11962,12 @@ Completed At: 2026-10-18T01:32:07-03:00
 
 The command exited with code 1.
 Output:
-  File "<string>", line 1
-    import cryptg; from FastTelethonhelper import fast_download; print(
-                                                                      ^
+  File "<string>", line 1
+
+    import cryptg; from FastTelethonhelper import fast_download; print(
+
+                                                                      ^
+
 SyntaxError: '(' was never closed
 
 ---
@@ -10321,31 +11999,56 @@ Completed At: 2026-10-18T01:32:50-03:00
 
 The command exited with code 1.
 Output:
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
-ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:2
-+  = 'utf-8'; & 'C:\Users\marco\AppData\Local\Programs\Python\Python312 ...
-+  ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_benchmark_download.py", line 56, in <module>
-    asyncio.run(testar_velocidades())
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
-    return runner.run(main)
-           ^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
-    return self._loop.run_until_complete(task)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
-    return future.result()
-           ^^^^^^^^^^^^^^^
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_benchmark_download.py", line 25, in testar_velocidades
-    print(f"\U0001f4c1 Arquivo de teste: {msg.file.name} - Tamanho: {tamanho_mb} MB")
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
+
+ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:2
+
++  = 'utf-8'; & 'C:\Users\marco\AppData\Local\Programs\Python\Python312 ...
+
++  ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_benchmark_download.py", line 56, in <module>
+
+    asyncio.run(testar_velocidades())
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+
+    return runner.run(main)
+
+           ^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+
+    return self._loop.run_until_complete(task)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+
+    return future.result()
+
+           ^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_benchmark_download.py", line 25, in testar_velocidades
+
+    print(f"\U0001f4c1 Arquivo de teste: {msg.file.name} - Tamanho: {tamanho_mb} MB")
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c1' in position 0: character maps to <undefined>
 
 ---
@@ -10404,9 +12107,12 @@ Completed At: 2026-10-18T01:33:29-03:00
 
 The command exited with code 0.
 Output:
-
-Name               Length
-----               ------
+
+
+Name               Length
+
+----               ------
+
 teste_normal.mp4 20185088
 
 ---
@@ -10446,9 +12152,12 @@ Completed At: 2026-10-18T01:34:05-03:00
 
 The command exited with code 0.
 Output:
-
-Name               Length
-----               ------
+
+
+Name               Length
+
+----               ------
+
 teste_normal.mp4 56360960
 
 ---
@@ -10462,22 +12171,38 @@ Total Lines: 1264
 Total Bytes: 40008
 Showing lines 60 to 75
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-60:       "size_mb": 559.38,
-61:       "mime": "video/mp4"
-62:     },
-63:     {
-64:       "msg_id": 12,
-65:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-66:       "titulo": "#F008 01. aula - By @xEistibus ❤️‍🔥",
-67:       "duration_sec": 1737.0,
-68:       "size_mb": 470.13,
-69:       "mime": "video/mp4"
-70:     },
-71:     {
-72:       "msg_id": 13,
-73:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-74:       "titulo": "#F009 01. aula - By @xEistibus ❤️‍🔥",
-75:       "duration_sec": 1540.0,
+60:       "size_mb": 559.38,
+
+61:       "mime": "video/mp4"
+
+62:     },
+
+63:     {
+
+64:       "msg_id": 12,
+
+65:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+66:       "titulo": "#F008 01. aula - By @xEistibus ❤️‍🔥",
+
+67:       "duration_sec": 1737.0,
+
+68:       "size_mb": 470.13,
+
+69:       "mime": "video/mp4"
+
+70:     },
+
+71:     {
+
+72:       "msg_id": 13,
+
+73:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+74:       "titulo": "#F009 01. aula - By @xEistibus ❤️‍🔥",
+
+75:       "duration_sec": 1540.0,
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -10540,9 +12265,12 @@ Completed At: 2026-10-18T01:35:16-03:00
 
 The command exited with code 0.
 Output:
-
-Name             Length
-----             ------
+
+
+Name             Length
+
+----             ------
+
 teste_normal.mp4      0
 
 ---
@@ -10642,23 +12370,40 @@ Completed At: 2026-10-18T01:36:39-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:128
-+ ... Maestro\telegram_worker.session'; Write-Output ('Tamanho: ' + .Length ...
-+                                                                  ~
-É necessário fornecer uma expressão de valor após o operador '+'.
-No linha:1 caractere:129
-+ ... telegram_worker.session'; Write-Output ('Tamanho: ' + .Length + ' Dat ...
-+                                                           ~~~~~~~
-Token '.Length' inesperado na expressão ou instrução.
-No linha:1 caractere:128
-+ ... Maestro\telegram_worker.session'; Write-Output ('Tamanho: ' + .Length ...
-+                                                                  ~
-')' de fechamento ausente na expressão.
-No linha:1 caractere:165
-+ ... n'; Write-Output ('Tamanho: ' + .Length + ' Data: ' + .LastWriteTime)
-+                                                                         ~
-Token ')' inesperado na expressão ou instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:128
+
++ ... Maestro\telegram_worker.session'; Write-Output ('Tamanho: ' + .Length ...
+
++                                                                  ~
+
+É necessário fornecer uma expressão de valor após o operador '+'.
+
+No linha:1 caractere:129
+
++ ... telegram_worker.session'; Write-Output ('Tamanho: ' + .Length + ' Dat ...
+
++                                                           ~~~~~~~
+
+Token '.Length' inesperado na expressão ou instrução.
+
+No linha:1 caractere:128
+
++ ... Maestro\telegram_worker.session'; Write-Output ('Tamanho: ' + .Length ...
+
++                                                                  ~
+
+')' de fechamento ausente na expressão.
+
+No linha:1 caractere:165
+
++ ... n'; Write-Output ('Tamanho: ' + .Length + ' Data: ' + .LastWriteTime)
+
++                                                                         ~
+
+Token ')' inesperado na expressão ou instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : ExpectedValueExpression
 
 ---
@@ -10670,14 +12415,22 @@ Completed At: 2026-10-18T01:36:46-03:00
 
 The command exited with code 0.
 Output:
- O volume na unidade C não tem nome.
- O Número de Série do Volume é A0B3-F6EC
-
- Pasta de C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
-
-18/10/2026  00:51            65.536 telegram_session.session
-18/10/2026  01:36            65.536 telegram_worker.session
-               2 arquivo(s)        131.072 bytes
+ O volume na unidade C não tem nome.
+
+ O Número de Série do Volume é A0B3-F6EC
+
+
+
+ Pasta de C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
+
+
+
+18/10/2026  00:51            65.536 telegram_session.session
+
+18/10/2026  01:36            65.536 telegram_worker.session
+
+               2 arquivo(s)        131.072 bytes
+
                0 pasta(s)   360.074.096.640 bytes disponíveis
 
 ---
@@ -10698,7 +12451,8 @@ Completed At: 2026-10-18T01:37:04-03:00
 
 The command exited with code 0.
 Output:
-Conectando ao Telegram...
+Conectando ao Telegram...
+
 Autorizado com sucesso como: mp7 (5521967011203)
 
 ---
@@ -10732,7 +12486,33 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-874.log
 Log output:
 <truncated 5 lines>
-1.25 MB de 9.91 MB)Progresso: 13.9% (1.38 MB de 9.91 MB)Progresso: 15.1% (1.5 MB de 9.91 MB)Progresso: 16.4% (1.62 MB de 9.91 MB)Progresso: 17.7% (1.75 MB de 9.91 MB)Progresso: 18.9% (1.88 MB de 9.91 MB)Progresso: 20.2% (2.0 MB de 9.91 MB)Progresso: 21.5% (2.12 MB de 9.91 MB)Progresso: 22.7% (2.25 MB de 9.91 MB)Progresso: 24.0% (2.38 MB de 9.91 MB)Progresso: 25.2% (2.5 MB de 9.91 MB)Progresso: 26.5% (2.62 MB de 9.91 MB)Progresso: 27.8% (2.75 MB de 9.91 MB)Progresso: 29.0% (2.88 MB de 9.91 MB)Progresso: 30.3% (3.0 MB de 9.91 MB)Progresso: 31.5% (3.12 MB de 9.91 MB)Progresso: 32.8% (3.25 MB de 9.91 MB)Progresso: 34.1% (3.38 MB de 9.91 MB)Progresso: 35.3% (3.5 MB de 9.91 MB)Progresso: 36.6% (3.62 MB de 9.91 MB)Progresso: 37.9% (3.75 MB de 9.91 MB)Progresso: 39.1% (3.88 MB de 9.91 MB)Progresso: 40.4% (4.0 MB de 9.91 MB)Progresso: 41.6% (4.12 MB de 9.91 MB)Progresso: 42.9% (4.25 MB de 9.91 MB)Progresso: 44.2% (4.38 MB de 9.91 MB)Progresso: 45.4% (4.5 MB de 9.91 MB)
+1.25 MB de 9.91 MB)
+Progresso: 13.9% (1.38 MB de 9.91 MB)
+Progresso: 15.1% (1.5 MB de 9.91 MB)
+Progresso: 16.4% (1.62 MB de 9.91 MB)
+Progresso: 17.7% (1.75 MB de 9.91 MB)
+Progresso: 18.9% (1.88 MB de 9.91 MB)
+Progresso: 20.2% (2.0 MB de 9.91 MB)
+Progresso: 21.5% (2.12 MB de 9.91 MB)
+Progresso: 22.7% (2.25 MB de 9.91 MB)
+Progresso: 24.0% (2.38 MB de 9.91 MB)
+Progresso: 25.2% (2.5 MB de 9.91 MB)
+Progresso: 26.5% (2.62 MB de 9.91 MB)
+Progresso: 27.8% (2.75 MB de 9.91 MB)
+Progresso: 29.0% (2.88 MB de 9.91 MB)
+Progresso: 30.3% (3.0 MB de 9.91 MB)
+Progresso: 31.5% (3.12 MB de 9.91 MB)
+Progresso: 32.8% (3.25 MB de 9.91 MB)
+Progresso: 34.1% (3.38 MB de 9.91 MB)
+Progresso: 35.3% (3.5 MB de 9.91 MB)
+Progresso: 36.6% (3.62 MB de 9.91 MB)
+Progresso: 37.9% (3.75 MB de 9.91 MB)
+Progresso: 39.1% (3.88 MB de 9.91 MB)
+Progresso: 40.4% (4.0 MB de 9.91 MB)
+Progresso: 41.6% (4.12 MB de 9.91 MB)
+Progresso: 42.9% (4.25 MB de 9.91 MB)
+Progresso: 44.2% (4.38 MB de 9.91 MB)
+Progresso: 45.4% (4.5 MB de 9.91 MB)
 Last progress: 0s ago
 
 ---
@@ -10899,17 +12679,28 @@ Completed At: 2026-10-18T01:38:17-03:00
 
 The command exited with code 1.
 Output:
-A cadeia de caracteres não tem o terminador: ".
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
-    + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString
- 
-FastTelethonhelper.fast_download : O termo 'FastTelethonhelper.fast_download' não é reconhecido como nome de cmdlet, função, 
-arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está 
-correto e tente novamente.
-No linha:1 caractere:94
-+ ... nspect; print(inspect.getsource(FastTelethonhelper.fast_download))\""
-+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (FastTelethonhelper.fast_download:String) [], CommandNotFoundException
+A cadeia de caracteres não tem o terminador: ".
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
+    + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString
+
+ 
+
+FastTelethonhelper.fast_download : O termo 'FastTelethonhelper.fast_download' não é reconhecido como nome de cmdlet, função, 
+
+arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está 
+
+correto e tente novamente.
+
+No linha:1 caractere:94
+
++ ... nspect; print(inspect.getsource(FastTelethonhelper.fast_download))\""
+
++                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (FastTelethonhelper.fast_download:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -10934,106 +12725,206 @@ Total Lines: 106
 Total Bytes: 3222
 Showing lines 1 to 100
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: import sys
-2: import os
-3: import pathlib
-4: import time
-5: import datetime as dt
-6: 
-7: sys.path.insert(0, f"{pathlib.Path(__file__).parent.resolve()}")
-8: 
-9: from FastTelethon import upload_file, download_file
-10: 
-11: 
-12: class Timer:
-13:     def __init__(self, time_between=5):
-14:         self.start_time = time.time()
-15:         self.time_between = time_between
-16: 
-17:     def can_send(self):
-18:         if time.time() > (self.start_time + self.time_between):
-19:             self.start_time = time.time()
-20:             return True
-21:         return False
-22: 
-23: def progress_bar_str(done, total):
-24:     percent = round(done/total*100, 2)
-25:     strin = "░░░░░░░░░░"
-26:     strin = list(strin)
-27:     for i in range(round(percent)//10):
-28:         strin[i] = "█"
-29:     strin = "".join(strin)
-30:     final = f"Percent: {percent}%\n{human_readable_size(done)}/{human_readable_size(total)}\n{strin}"
-31:     return final 
-32: 
-33: def human_readable_size(size, decimal_places=2):
-34:     for unit in ['B', 'KB', 'MB', 'GB', 'TB', 'PB']:
-35:         if size < 1024.0 or unit == 'PB':
-36:             break
-37:         size /= 1024.0
-38:     return f"{size:.{decimal_places}f} {unit}"
-39: 
-40: async def fast_download(client, msg, reply = None, download_folder = None, progress_bar_function = progress_bar_str):
-41:     timer = Timer()
-42: 
-43:     async def progress_bar(downloaded_bytes, total_bytes):
-44:         if timer.can_send():
-45:             data = progress_bar_function(downloaded_bytes, total_bytes)
-46:             await reply.edit(f"Downloading...\n{data}")
-47: 
-48:     file = msg.document
-49:     filename = msg.file.name
-50:     dir = "downloads/"
-51: 
-52:     try:
-53:         os.mkdir("downloads/")
-54:     except:
-55:         pass
-56: 
-57:     if not filename:
-58:         filename = "video.mp4"
-59:                     
-60:     if download_folder == None:
-61:         download_location = dir + filename
-62:     else:
-63:         download_location = download_folder + filename 
-64: 
-65:     with open(download_location, "wb") as f:
-66:         if reply != None:
-67:             await download_file(
-68:                 client=client, 
-69:                 location=file, 
-70:                 out=f,
-71:                 progress_callback=progress_bar
-72:             )
-73:         else:
-74:             await download_file(
-75:                 client=client, 
-76:                 location=file, 
-77:                 out=f,
-78:             )
-79:     return download_location
-80: 
-81: async def fast_upload(client, file_location, reply=None, name=None, progress_bar_function = progress_bar_str):
-82:     timer = Timer()
-83:     if name == None:
-84:         name = file_location.split("/")[-1]
-85:     async def progress_bar(downloaded_bytes, total_bytes):
-86:         if timer.can_send():
-87:             data = progress_bar_function(downloaded_bytes, total_bytes)
-88:             await reply.edit(f"Uploading...\n{data}")
-89:     if reply != None:
-90:         with open(file_location, "rb") as f:
-91:             the_file = await upload_file(
-92:                 client=client,
-93:                 file=f,
-94:                 name=name,
-95:                 progress_callback=progress_bar
-96:             )
-97:     else:
-98:         with open(file_location, "rb") as f:
-99:             the_file = await upload_file(
-100:                 client=client,
+1: import sys
+
+2: import os
+
+3: import pathlib
+
+4: import time
+
+5: import datetime as dt
+
+6: 
+
+7: sys.path.insert(0, f"{pathlib.Path(__file__).parent.resolve()}")
+
+8: 
+
+9: from FastTelethon import upload_file, download_file
+
+10: 
+
+11: 
+
+12: class Timer:
+
+13:     def __init__(self, time_between=5):
+
+14:         self.start_time = time.time()
+
+15:         self.time_between = time_between
+
+16: 
+
+17:     def can_send(self):
+
+18:         if time.time() > (self.start_time + self.time_between):
+
+19:             self.start_time = time.time()
+
+20:             return True
+
+21:         return False
+
+22: 
+
+23: def progress_bar_str(done, total):
+
+24:     percent = round(done/total*100, 2)
+
+25:     strin = "░░░░░░░░░░"
+
+26:     strin = list(strin)
+
+27:     for i in range(round(percent)//10):
+
+28:         strin[i] = "█"
+
+29:     strin = "".join(strin)
+
+30:     final = f"Percent: {percent}%\n{human_readable_size(done)}/{human_readable_size(total)}\n{strin}"
+
+31:     return final 
+
+32: 
+
+33: def human_readable_size(size, decimal_places=2):
+
+34:     for unit in ['B', 'KB', 'MB', 'GB', 'TB', 'PB']:
+
+35:         if size < 1024.0 or unit == 'PB':
+
+36:             break
+
+37:         size /= 1024.0
+
+38:     return f"{size:.{decimal_places}f} {unit}"
+
+39: 
+
+40: async def fast_download(client, msg, reply = None, download_folder = None, progress_bar_function = progress_bar_str):
+
+41:     timer = Timer()
+
+42: 
+
+43:     async def progress_bar(downloaded_bytes, total_bytes):
+
+44:         if timer.can_send():
+
+45:             data = progress_bar_function(downloaded_bytes, total_bytes)
+
+46:             await reply.edit(f"Downloading...\n{data}")
+
+47: 
+
+48:     file = msg.document
+
+49:     filename = msg.file.name
+
+50:     dir = "downloads/"
+
+51: 
+
+52:     try:
+
+53:         os.mkdir("downloads/")
+
+54:     except:
+
+55:         pass
+
+56: 
+
+57:     if not filename:
+
+58:         filename = "video.mp4"
+
+59:                     
+
+60:     if download_folder == None:
+
+61:         download_location = dir + filename
+
+62:     else:
+
+63:         download_location = download_folder + filename 
+
+64: 
+
+65:     with open(download_location, "wb") as f:
+
+66:         if reply != None:
+
+67:             await download_file(
+
+68:                 client=client, 
+
+69:                 location=file, 
+
+70:                 out=f,
+
+71:                 progress_callback=progress_bar
+
+72:             )
+
+73:         else:
+
+74:             await download_file(
+
+75:                 client=client, 
+
+76:                 location=file, 
+
+77:                 out=f,
+
+78:             )
+
+79:     return download_location
+
+80: 
+
+81: async def fast_upload(client, file_location, reply=None, name=None, progress_bar_function = progress_bar_str):
+
+82:     timer = Timer()
+
+83:     if name == None:
+
+84:         name = file_location.split("/")[-1]
+
+85:     async def progress_bar(downloaded_bytes, total_bytes):
+
+86:         if timer.can_send():
+
+87:             data = progress_bar_function(downloaded_bytes, total_bytes)
+
+88:             await reply.edit(f"Uploading...\n{data}")
+
+89:     if reply != None:
+
+90:         with open(file_location, "rb") as f:
+
+91:             the_file = await upload_file(
+
+92:                 client=client,
+
+93:                 file=f,
+
+94:                 name=name,
+
+95:                 progress_callback=progress_bar
+
+96:             )
+
+97:     else:
+
+98:         with open(file_location, "rb") as f:
+
+99:             the_file = await upload_file(
+
+100:                 client=client,
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -11047,106 +12938,206 @@ Total Lines: 403
 Total Bytes: 12772
 Showing lines 1 to 100
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: """
-2: > Based on parallel_file_transfer.py from mautrix-telegram, with permission to distribute under the MIT license
-3: > Copyright (C) 2019 Tulir Asokan - https://github.com/tulir/mautrix-telegram
-4: """
-5: import asyncio
-6: import hashlib
-7: import inspect
-8: import logging
-9: import math
-10: import os
-11: from collections import defaultdict
-12: from typing import (
-13:     AsyncGenerator,
-14:     Awaitable,
-15:     BinaryIO,
-16:     DefaultDict,
-17:     List,
-18:     Optional,
-19:     Tuple,
-20:     Union,
-21: )
-22: 
-23: from telethon import TelegramClient, helpers, utils
-24: from telethon.crypto import AuthKey
-25: from telethon.network import MTProtoSender
-26: from telethon.tl.alltlobjects import LAYER
-27: from telethon.tl.functions import InvokeWithLayerRequest
-28: from telethon.tl.functions.auth import (
-29:     ExportAuthorizationRequest,
-30:     ImportAuthorizationRequest,
-31: )
-32: from telethon.tl.functions.upload import (
-33:     GetFileRequest,
-34:     SaveBigFilePartRequest,
-35:     SaveFilePartRequest,
-36: )
-37: from telethon.tl.types import (
-38:     Document,
-39:     InputDocumentFileLocation,
-40:     InputFile,
-41:     InputFileBig,
-42:     InputFileLocation,
-43:     InputPeerPhotoFileLocation,
-44:     InputPhotoFileLocation,
-45:     TypeInputFile,
-46: )
-47: 
-48: filename = ""
-49: 
-50: log: logging.Logger = logging.getLogger("FastTelethon")
-51: 
-52: TypeLocation = Union[
-53:     Document,
-54:     InputDocumentFileLocation,
-55:     InputPeerPhotoFileLocation,
-56:     InputFileLocation,
-57:     InputPhotoFileLocation,
-58: ]
-59: 
-60: 
-61: class DownloadSender:
-62:     client: TelegramClient
-63:     sender: MTProtoSender
-64:     request: GetFileRequest
-65:     remaining: int
-66:     stride: int
-67: 
-68:     def __init__(
-69:         self,
-70:         client: TelegramClient,
-71:         sender: MTProtoSender,
-72:         file: TypeLocation,
-73:         offset: int,
-74:         limit: int,
-75:         stride: int,
-76:         count: int,
-77:     ) -> None:
-78:         self.sender = sender
-79:         self.client = client
-80:         self.request = GetFileRequest(file, offset=offset, limit=limit)
-81:         self.stride = stride
-82:         self.remaining = count
-83: 
-84:     async def next(self) -> Optional[bytes]:
-85:         if not self.remaining:
-86:             return None
-87:         result = await self.client._call(self.sender, self.request)
-88:         self.remaining -= 1
-89:         self.request.offset += self.stride
-90:         return result.bytes
-91: 
-92:     def disconnect(self) -> Awaitable[None]:
-93:         return self.sender.disconnect()
-94: 
-95: 
-96: class UploadSender:
-97:     client: TelegramClient
-98:     sender: MTProtoSender
-99:     request: Union[SaveFilePartRequest, SaveBigFilePartRequest]
-100:     part_count: int
+1: """
+
+2: > Based on parallel_file_transfer.py from mautrix-telegram, with permission to distribute under the MIT license
+
+3: > Copyright (C) 2019 Tulir Asokan - https://github.com/tulir/mautrix-telegram
+
+4: """
+
+5: import asyncio
+
+6: import hashlib
+
+7: import inspect
+
+8: import logging
+
+9: import math
+
+10: import os
+
+11: from collections import defaultdict
+
+12: from typing import (
+
+13:     AsyncGenerator,
+
+14:     Awaitable,
+
+15:     BinaryIO,
+
+16:     DefaultDict,
+
+17:     List,
+
+18:     Optional,
+
+19:     Tuple,
+
+20:     Union,
+
+21: )
+
+22: 
+
+23: from telethon import TelegramClient, helpers, utils
+
+24: from telethon.crypto import AuthKey
+
+25: from telethon.network import MTProtoSender
+
+26: from telethon.tl.alltlobjects import LAYER
+
+27: from telethon.tl.functions import InvokeWithLayerRequest
+
+28: from telethon.tl.functions.auth import (
+
+29:     ExportAuthorizationRequest,
+
+30:     ImportAuthorizationRequest,
+
+31: )
+
+32: from telethon.tl.functions.upload import (
+
+33:     GetFileRequest,
+
+34:     SaveBigFilePartRequest,
+
+35:     SaveFilePartRequest,
+
+36: )
+
+37: from telethon.tl.types import (
+
+38:     Document,
+
+39:     InputDocumentFileLocation,
+
+40:     InputFile,
+
+41:     InputFileBig,
+
+42:     InputFileLocation,
+
+43:     InputPeerPhotoFileLocation,
+
+44:     InputPhotoFileLocation,
+
+45:     TypeInputFile,
+
+46: )
+
+47: 
+
+48: filename = ""
+
+49: 
+
+50: log: logging.Logger = logging.getLogger("FastTelethon")
+
+51: 
+
+52: TypeLocation = Union[
+
+53:     Document,
+
+54:     InputDocumentFileLocation,
+
+55:     InputPeerPhotoFileLocation,
+
+56:     InputFileLocation,
+
+57:     InputPhotoFileLocation,
+
+58: ]
+
+59: 
+
+60: 
+
+61: class DownloadSender:
+
+62:     client: TelegramClient
+
+63:     sender: MTProtoSender
+
+64:     request: GetFileRequest
+
+65:     remaining: int
+
+66:     stride: int
+
+67: 
+
+68:     def __init__(
+
+69:         self,
+
+70:         client: TelegramClient,
+
+71:         sender: MTProtoSender,
+
+72:         file: TypeLocation,
+
+73:         offset: int,
+
+74:         limit: int,
+
+75:         stride: int,
+
+76:         count: int,
+
+77:     ) -> None:
+
+78:         self.sender = sender
+
+79:         self.client = client
+
+80:         self.request = GetFileRequest(file, offset=offset, limit=limit)
+
+81:         self.stride = stride
+
+82:         self.remaining = count
+
+83: 
+
+84:     async def next(self) -> Optional[bytes]:
+
+85:         if not self.remaining:
+
+86:             return None
+
+87:         result = await self.client._call(self.sender, self.request)
+
+88:         self.remaining -= 1
+
+89:         self.request.offset += self.stride
+
+90:         return result.bytes
+
+91: 
+
+92:     def disconnect(self) -> Awaitable[None]:
+
+93:         return self.sender.disconnect()
+
+94: 
+
+95: 
+
+96: class UploadSender:
+
+97:     client: TelegramClient
+
+98:     sender: MTProtoSender
+
+99:     request: Union[SaveFilePartRequest, SaveBigFilePartRequest]
+
+100:     part_count: int
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -11160,77 +13151,148 @@ Total Lines: 403
 Total Bytes: 12772
 Showing lines 190 to 260
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-190:             await self._create_download_sender(
-191:                 file, 0, part_size, connections * part_size, get_part_count()
-192:             ),
-193:             *await asyncio.gather(
-194:                 *[
-195:                     self._create_download_sender(
-196:                         file, i, part_size, connections * part_size, get_part_count()
-197:                     )
-198:                     for i in range(1, connections)
-199:                 ]
-200:             ),
-201:         ]
-202: 
-203:     async def _create_download_sender(
-204:         self,
-205:         file: TypeLocation,
-206:         index: int,
-207:         part_size: int,
-208:         stride: int,
-209:         part_count: int,
-210:     ) -> DownloadSender:
-211:         return DownloadSender(
-212:             self.client,
-213:             await self._create_sender(),
-214:             file,
-215:             index * part_size,
-216:             part_size,
-217:             stride,
-218:             part_count,
-219:         )
-220: 
-221:     async def _init_upload(
-222:         self, connections: int, file_id: int, part_count: int, big: bool
-223:     ) -> None:
-224:         self.senders = [
-225:             await self._create_upload_sender(file_id, part_count, big, 0, connections),
-226:             *await asyncio.gather(
-227:                 *[
-228:                     self._create_upload_sender(file_id, part_count, big, i, connections)
-229:                     for i in range(1, connections)
-230:                 ]
-231:             ),
-232:         ]
-233: 
-234:     async def _create_upload_sender(
-235:         self, file_id: int, part_count: int, big: bool, index: int, stride: int
-236:     ) -> UploadSender:
-237:         return UploadSender(
-238:             self.client,
-239:             await self._create_sender(),
-240:             file_id,
-241:             part_count,
-242:             big,
-243:             index,
-244:             stride,
-245:             loop=self.loop,
-246:         )
-247: 
-248:     async def _create_sender(self) -> MTProtoSender:
-249:         dc = await self.client._get_dc(self.dc_id)
-250:         sender = MTProtoSender(self.auth_key, loggers=self.client._log)
-251:         await sender.connect(
-252:             self.client._connection(
-253:                 dc.ip_address,
-254:                 dc.port,
-255:                 dc.id,
-256:                 loggers=self.client._log,
-257:                 proxy=self.client._proxy,
-258:             )
-259:         )
-260:         if not self.auth_key:
+190:             await self._create_download_sender(
+
+191:                 file, 0, part_size, connections * part_size, get_part_count()
+
+192:             ),
+
+193:             *await asyncio.gather(
+
+194:                 *[
+
+195:                     self._create_download_sender(
+
+196:                         file, i, part_size, connections * part_size, get_part_count()
+
+197:                     )
+
+198:                     for i in range(1, connections)
+
+199:                 ]
+
+200:             ),
+
+201:         ]
+
+202: 
+
+203:     async def _create_download_sender(
+
+204:         self,
+
+205:         file: TypeLocation,
+
+206:         index: int,
+
+207:         part_size: int,
+
+208:         stride: int,
+
+209:         part_count: int,
+
+210:     ) -> DownloadSender:
+
+211:         return DownloadSender(
+
+212:             self.client,
+
+213:             await self._create_sender(),
+
+214:             file,
+
+215:             index * part_size,
+
+216:             part_size,
+
+217:             stride,
+
+218:             part_count,
+
+219:         )
+
+220: 
+
+221:     async def _init_upload(
+
+222:         self, connections: int, file_id: int, part_count: int, big: bool
+
+223:     ) -> None:
+
+224:         self.senders = [
+
+225:             await self._create_upload_sender(file_id, part_count, big, 0, connections),
+
+226:             *await asyncio.gather(
+
+227:                 *[
+
+228:                     self._create_upload_sender(file_id, part_count, big, i, connections)
+
+229:                     for i in range(1, connections)
+
+230:                 ]
+
+231:             ),
+
+232:         ]
+
+233: 
+
+234:     async def _create_upload_sender(
+
+235:         self, file_id: int, part_count: int, big: bool, index: int, stride: int
+
+236:     ) -> UploadSender:
+
+237:         return UploadSender(
+
+238:             self.client,
+
+239:             await self._create_sender(),
+
+240:             file_id,
+
+241:             part_count,
+
+242:             big,
+
+243:             index,
+
+244:             stride,
+
+245:             loop=self.loop,
+
+246:         )
+
+247: 
+
+248:     async def _create_sender(self) -> MTProtoSender:
+
+249:         dc = await self.client._get_dc(self.dc_id)
+
+250:         sender = MTProtoSender(self.auth_key, loggers=self.client._log)
+
+251:         await sender.connect(
+
+252:             self.client._connection(
+
+253:                 dc.ip_address,
+
+254:                 dc.port,
+
+255:                 dc.id,
+
+256:                 loggers=self.client._log,
+
+257:                 proxy=self.client._proxy,
+
+258:             )
+
+259:         )
+
+260:         if not self.auth_key:
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -11244,52 +13306,98 @@ Total Lines: 403
 Total Bytes: 12772
 Showing lines 255 to 300
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-255:                 dc.id,
-256:                 loggers=self.client._log,
-257:                 proxy=self.client._proxy,
-258:             )
-259:         )
-260:         if not self.auth_key:
-261:             auth = await self.client(ExportAuthorizationRequest(self.dc_id))
-262:             self.client._init_request.query = ImportAuthorizationRequest(
-263:                 id=auth.id, bytes=auth.bytes
-264:             )
-265:             req = InvokeWithLayerRequest(LAYER, self.client._init_request)
-266:             await sender.send(req)
-267:             self.auth_key = sender.auth_key
-268:         return sender
-269: 
-270:     async def init_upload(
-271:         self,
-272:         file_id: int,
-273:         file_size: int,
-274:         part_size_kb: Optional[float] = None,
-275:         connection_count: Optional[int] = None,
-276:     ) -> Tuple[int, int, bool]:
-277:         connection_count = connection_count or self._get_connection_count(file_size)
-278:         part_size = (part_size_kb or utils.get_appropriated_part_size(file_size)) * 1024
-279:         part_count = (file_size + part_size - 1) // part_size
-280:         is_large = file_size > 10 * 1024 * 1024
-281:         await self._init_upload(connection_count, file_id, part_count, is_large)
-282:         return part_size, part_count, is_large
-283: 
-284:     async def upload(self, part: bytes) -> None:
-285:         await self.senders[self.upload_ticker].next(part)
-286:         self.upload_ticker = (self.upload_ticker + 1) % len(self.senders)
-287: 
-288:     async def finish_upload(self) -> None:
-289:         await self._cleanup()
-290: 
-291:     async def download(
-292:         self,
-293:         file: TypeLocation,
-294:         file_size: int,
-295:         part_size_kb: Optional[float] = None,
-296:         connection_count: Optional[int] = None,
-297:     ) -> AsyncGenerator[bytes, None]:
-298:         connection_count = connection_count or self._get_connection_count(file_size)
-299:         part_size = (part_size_kb or utils.get_appropriated_part_size(file_size)) * 1024
-300:         part_count = math.ceil(file_size / part_size)
+255:                 dc.id,
+
+256:                 loggers=self.client._log,
+
+257:                 proxy=self.client._proxy,
+
+258:             )
+
+259:         )
+
+260:         if not self.auth_key:
+
+261:             auth = await self.client(ExportAuthorizationRequest(self.dc_id))
+
+262:             self.client._init_request.query = ImportAuthorizationRequest(
+
+263:                 id=auth.id, bytes=auth.bytes
+
+264:             )
+
+265:             req = InvokeWithLayerRequest(LAYER, self.client._init_request)
+
+266:             await sender.send(req)
+
+267:             self.auth_key = sender.auth_key
+
+268:         return sender
+
+269: 
+
+270:     async def init_upload(
+
+271:         self,
+
+272:         file_id: int,
+
+273:         file_size: int,
+
+274:         part_size_kb: Optional[float] = None,
+
+275:         connection_count: Optional[int] = None,
+
+276:     ) -> Tuple[int, int, bool]:
+
+277:         connection_count = connection_count or self._get_connection_count(file_size)
+
+278:         part_size = (part_size_kb or utils.get_appropriated_part_size(file_size)) * 1024
+
+279:         part_count = (file_size + part_size - 1) // part_size
+
+280:         is_large = file_size > 10 * 1024 * 1024
+
+281:         await self._init_upload(connection_count, file_id, part_count, is_large)
+
+282:         return part_size, part_count, is_large
+
+283: 
+
+284:     async def upload(self, part: bytes) -> None:
+
+285:         await self.senders[self.upload_ticker].next(part)
+
+286:         self.upload_ticker = (self.upload_ticker + 1) % len(self.senders)
+
+287: 
+
+288:     async def finish_upload(self) -> None:
+
+289:         await self._cleanup()
+
+290: 
+
+291:     async def download(
+
+292:         self,
+
+293:         file: TypeLocation,
+
+294:         file_size: int,
+
+295:         part_size_kb: Optional[float] = None,
+
+296:         connection_count: Optional[int] = None,
+
+297:     ) -> AsyncGenerator[bytes, None]:
+
+298:         connection_count = connection_count or self._get_connection_count(file_size)
+
+299:         part_size = (part_size_kb or utils.get_appropriated_part_size(file_size)) * 1024
+
+300:         part_count = math.ceil(file_size / part_size)
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -11301,16 +13409,26 @@ Completed At: 2026-10-18T01:38:50-03:00
 
 The command exited with code 1.
 Output:
-A cadeia de caracteres não tem o terminador: ".
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
-    + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString
- 
-telethon.__version__ : O termo 'telethon.__version__' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
-operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:57
-+ ... -Command "python -c \"import telethon; print(telethon.__version__)\""
-+                                                  ~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (telethon.__version__:String) [], CommandNotFoundException
+A cadeia de caracteres não tem o terminador: ".
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
+    + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString
+
+ 
+
+telethon.__version__ : O termo 'telethon.__version__' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
+
+operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:57
+
++ ... -Command "python -c \"import telethon; print(telethon.__version__)\""
+
++                                                  ~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (telethon.__version__:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -11322,16 +13440,26 @@ Completed At: 2026-10-18T01:39:04-03:00
 
 The command exited with code 1.
 Output:
-  File "<string>", line 1
-    \
-     ^
-SyntaxError: unexpected EOF while parsing
-telethon.__version__ : O termo 'telethon.__version__' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
-operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:103
-+ ... on312\python.exe -c \"import telethon; print(telethon.__version__)\""
-+                                                  ~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (telethon.__version__:String) [], CommandNotFoundException
+  File "<string>", line 1
+
+    \
+
+     ^
+
+SyntaxError: unexpected EOF while parsing
+
+telethon.__version__ : O termo 'telethon.__version__' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa 
+
+operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:103
+
++ ... on312\python.exe -c \"import telethon; print(telethon.__version__)\""
+
++                                                  ~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (telethon.__version__:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -11363,23 +13491,40 @@ Completed At: 2026-10-18T01:39:42-03:00
 
 The command exited with code 1.
 Output:
-=== BENCHMARK DE MODELOS WHISPER (Áudio de 60s) ===
-
-[1/2] Testando Modelo: BASE...
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_whisper_benchmark.py", line 21, in <module>
-    segments, _ = model_base.transcribe(test_audio, language="pt", beam_size=1)
-                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\transcribe.py", line 876, in transcribe
-    audio = decode_audio(audio, sampling_rate=sampling_rate)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\audio.py", line 46, in decode_audio
-    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "av\\container\\core.pyx", line 420, in av.container.core.open
-  File "av\\container\\core.pyx", line 266, in av.container.core.Container.__cinit__
-  File "av\\container\\core.pyx", line 286, in av.container.core.Container.err_check
-  File "av\\error.pyx", line 326, in av.error.err_check
+=== BENCHMARK DE MODELOS WHISPER (Áudio de 60s) ===
+
+
+
+[1/2] Testando Modelo: BASE...
+
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_whisper_benchmark.py", line 21, in <module>
+
+    segments, _ = model_base.transcribe(test_audio, language="pt", beam_size=1)
+
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\transcribe.py", line 876, in transcribe
+
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\audio.py", line 46, in decode_audio
+
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "av\\container\\core.pyx", line 420, in av.container.core.open
+
+  File "av\\container\\core.pyx", line 266, in av.container.core.Container.__cinit__
+
+  File "av\\container\\core.pyx", line 286, in av.container.core.Container.err_check
+
+  File "av\\error.pyx", line 326, in av.error.err_check
+
 av.error.FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/teste_whisper.wav'
 
 ---
@@ -11391,12 +13536,18 @@ Completed At: 2026-10-18T01:39:49-03:00
 
 The command exited with code 1.
 Output:
-ffmpeg : O termo 'ffmpeg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
-grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:1
-+ ffmpeg -version
-+ ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (ffmpeg:String) [], CommandNotFoundException
+ffmpeg : O termo 'ffmpeg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:1
+
++ ffmpeg -version
+
++ ~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (ffmpeg:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -11454,11 +13605,16 @@ Completed At: 2026-10-18T01:40:37-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:166
-+ ... ia_2026\temp\temp_11.mp3' -ErrorAction SilentlyContinue; if () { Writ ...
-+                                                                  ~
-Condição ausente na instrução if após 'if ('.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:166
+
++ ... ia_2026\temp\temp_11.mp3' -ErrorAction SilentlyContinue; if () { Writ ...
+
++                                                                  ~
+
+Condição ausente na instrução if após 'if ('.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : IfStatementMissingCondition
 
 ---
@@ -11470,16 +13626,26 @@ Completed At: 2026-10-18T01:40:44-03:00
 
 The command exited with code 0.
 Output:
- O volume na unidade C não tem nome.
- O Número de Série do Volume é A0B3-F6EC
-
- Pasta de C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-18/10/2026  00:57    <DIR>          .
-18/10/2026  01:36    <DIR>          ..
-18/10/2026  00:50        12.890.708 temp_11.mp3
-18/10/2026  01:30       371.458.048 temp_11.mp4
-               2 arquivo(s)    384.348.756 bytes
+ O volume na unidade C não tem nome.
+
+ O Número de Série do Volume é A0B3-F6EC
+
+
+
+ Pasta de C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+18/10/2026  00:57    <DIR>          .
+
+18/10/2026  01:36    <DIR>          ..
+
+18/10/2026  00:50        12.890.708 temp_11.mp3
+
+18/10/2026  01:30       371.458.048 temp_11.mp4
+
+               2 arquivo(s)    384.348.756 bytes
+
                2 pasta(s)   360.067.268.608 bytes disponíveis
 
 ---
@@ -11513,10 +13679,14 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-925.log
 Log output:
 <truncated 4 lines>
- HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-tiny. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
-To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
-  warnings.warn(message)
+ HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-tiny. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+
+  warnings.warn(message)
+
 
 Last progress: 22s ago
 
@@ -11548,18 +13718,30 @@ Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-925.log
 Log output:
 <truncated 13 lines>
-ro habilidades. E essa aula vai aparecer com o que falarem, meu Deus do seu comprenso de mar que te aladeira vai me ensinar com o que eles vão também. Não sei se é sessar, eu não sou com o que, mas eu vou dar uma aula com algumas coisas que os contes falam, inclusive não tenho nenhum preconceito em contes, pessoal.
-
-[2/2] Testando Modelo BASE (int8, 4 threads)...
-Base concluido: 10.88s (10 segmentos transcritos)
-Trecho Base:  Vamos para a nossa primeira aula, nós vamos fazer um pequeno alinhamento de expectativas e vamos falar sobre as quatro habilidades que você vai ter que desenvolver para ter sucesso no venda todo Santo Dio. Não só no venda todo Santo Dio, mas nessa brincadeira que nós chamamos de empreendedorismo.
-
-=======================================================
-🏆 RESULTADO COMPARATIVO DE VELOCIDADE:
-- Modelo Base: 10.88s
-- Modelo Tiny: 20.0s
-- Ganho de Velocidade: Tiny é 0.54x MAIS RÁPIDO!
-=======================================================
+ro habilidades. E essa aula vai aparecer com o que falarem, meu Deus do seu comprenso de mar que te aladeira vai me ensinar com o que eles vão também. Não sei se é sessar, eu não sou com o que, mas eu vou dar uma aula com algumas coisas que os contes falam, inclusive não tenho nenhum preconceito em contes, pessoal.
+
+
+
+[2/2] Testando Modelo BASE (int8, 4 threads)...
+
+Base concluido: 10.88s (10 segmentos transcritos)
+
+Trecho Base:  Vamos para a nossa primeira aula, nós vamos fazer um pequeno alinhamento de expectativas e vamos falar sobre as quatro habilidades que você vai ter que desenvolver para ter sucesso no venda todo Santo Dio. Não só no venda todo Santo Dio, mas nessa brincadeira que nós chamamos de empreendedorismo.
+
+
+
+=======================================================
+
+🏆 RESULTADO COMPARATIVO DE VELOCIDADE:
+
+- Modelo Base: 10.88s
+
+- Modelo Tiny: 20.0s
+
+- Ganho de Velocidade: Tiny é 0.54x MAIS RÁPIDO!
+
+=======================================================
+
 
 Last progress: 5s ago
 
@@ -11700,22 +13882,38 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-940
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-940.log
 Log output:
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
-ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:2
-+  = 'utf-8';  = '1'; & 'C:\Users\marco\AppData\Local\Programs\Python\P ...
-+  ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
-ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:14
-+  = 'utf-8';  = '1'; & 'C:\Users\marco\AppData\Local\Programs\Python\P ...
-+              ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
+
+ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:2
+
++  = 'utf-8';  = '1'; & 'C:\Users\marco\AppData\Local\Programs\Python\P ...
+
++  ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
+
+ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:14
+
++  = 'utf-8';  = '1'; & 'C:\Users\marco\AppData\Local\Programs\Python\P ...
+
++              ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
 
 Last progress: 5s ago
 
@@ -11772,10 +13970,14 @@ Completed At: 2026-10-18T01:43:42-03:00
 
 The command exited with code 0.
 Output:
-
-Name          Length LastWriteTime      
-----          ------ -------------      
-temp_11.mp3 12890708 18/10/2026 00:50:34
+
+
+Name          Length LastWriteTime      
+
+----          ------ -------------      
+
+temp_11.mp3 12890708 18/10/2026 00:50:34
+
 temp_11.mp4 23330816 18/10/2026 01:43:42
 
 ---
@@ -11847,10 +14049,14 @@ Completed At: 2026-10-18T01:48:55-03:00
 
 The command exited with code 0.
 Output:
-
-Name           Length LastWriteTime      
-----           ------ -------------      
-temp_11.mp3  12890708 18/10/2026 00:50:34
+
+
+Name           Length LastWriteTime      
+
+----           ------ -------------      
+
+temp_11.mp3  12890708 18/10/2026 00:50:34
+
 temp_11.mp4 362807296 18/10/2026 01:48:54
 
 ---
@@ -11862,20 +14068,34 @@ Completed At: 2026-10-18T01:49:03-03:00
 
 The command exited with code 1.
 Output:
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
-ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:2
-+  = Get-Content 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\ ...
-+  ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-.aulas : O termo '.aulas' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
-grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:122
-+ ... p7\Maestro\varredura_ladeira.json' | ConvertFrom-Json; .aulas | Where ...
-+                                                            ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (.aulas:String) [], CommandNotFoundException
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome 
+
+ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:2
+
++  = Get-Content 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\ ...
+
++  ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+.aulas : O termo '.aulas' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:122
+
++ ... p7\Maestro\varredura_ladeira.json' | ConvertFrom-Json; .aulas | Where ...
+
++                                                            ~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.aulas:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -11887,18 +14107,30 @@ Completed At: 2026-10-18T01:49:13-03:00
 
 The command exited with code 0.
 Output:
-
-msg_id size_mb duration_sec
------- ------- ------------
-     5    9,91       71,894
-     6   13,25        129,0
-     7   12,97        136,0
-     8  125,23        429,0
-     9  151,51       1015,0
-    10  321,72       1663,0
-    11  559,38       2148,0
-    12  470,13       1737,0
-    13  394,08       1540,0
+
+
+msg_id size_mb duration_sec
+
+------ ------- ------------
+
+     5    9,91       71,894
+
+     6   13,25        129,0
+
+     7   12,97        136,0
+
+     8  125,23        429,0
+
+     9  151,51       1015,0
+
+    10  321,72       1663,0
+
+    11  559,38       2148,0
+
+    12  470,13       1737,0
+
+    13  394,08       1540,0
+
     14   204,2       1297,0
 
 ---
@@ -12001,7 +14233,8 @@ The following code has been modified to include a line number before every line,
 29:         Write-Host "==========================================================" -ForegroundColor Cyan
 30:     }
 31:     Start-Sleep -Seconds 3
-32: }
+32: }
+
 33: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -12726,12 +14959,18 @@ Completed At: 2026-10-18T02:14:57-03:00
 
 The command exited with code 1.
 Output:
-yt-dlp : O termo 'yt-dlp' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
-grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:1
-+ yt-dlp --version
-+ ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (yt-dlp:String) [], CommandNotFoundException
+yt-dlp : O termo 'yt-dlp' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:1
+
++ yt-dlp --version
+
++ ~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (yt-dlp:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -12754,15 +14993,24 @@ Completed At: 2026-10-18T02:15:10-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:69
-+ ... \marco\AppData\Local\Programs\Python\Python312\python.exe" -m pip ins ...
-+                                                                ~~
-Token '-m' inesperado na expressão ou instrução.
-No linha:1 caractere:72
-+ ... co\AppData\Local\Programs\Python\Python312\python.exe" -m pip install ...
-+                                                               ~~~
-Token 'pip' inesperado na expressão ou instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:69
+
++ ... \marco\AppData\Local\Programs\Python\Python312\python.exe" -m pip ins ...
+
++                                                                ~~
+
+Token '-m' inesperado na expressão ou instrução.
+
+No linha:1 caractere:72
+
++ ... co\AppData\Local\Programs\Python\Python312\python.exe" -m pip install ...
+
++                                                               ~~~
+
+Token 'pip' inesperado na expressão ou instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : UnexpectedToken
 
 ---
@@ -12784,11 +15032,16 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1013
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1013.log
 Log output:
-Collecting yt-dlp
-  Downloading yt_dlp-2026.8.19-py3-none-any.whl.metadata (183 kB)
-Downloading yt_dlp-2026.8.19-py3-none-any.whl (3.2 MB)
-   ---------------------------------------- 3.2/3.2 MB 3.1 MB/s  0:00:00
-Installing collected packages: yt-dlp
+Collecting yt-dlp
+
+  Downloading yt_dlp-2026.8.19-py3-none-any.whl.metadata (183 kB)
+
+Downloading yt_dlp-2026.8.19-py3-none-any.whl (3.2 MB)
+
+   ---------------------------------------- 3.2/3.2 MB 3.1 MB/s  0:00:00
+
+Installing collected packages: yt-dlp
+
 
 Last progress: 1s ago
 
@@ -12810,12 +15063,18 @@ Completed At: 2026-10-18T02:15:56-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:69
-+ ... python.exe" "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Mae ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Token '"C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py"' inesperado na expressão ou 
-instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:69
+
++ ... python.exe" "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Mae ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Token '"C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py"' inesperado na expressão ou 
+
+instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : UnexpectedToken
 
 ---
@@ -12828,115 +15087,224 @@ Completed At: 2026-10-18T02:16:10-03:00
 The command exited with code 1.
 Output:
 <truncated 118 lines>
-correto e tente novamente.
-No linha:1 caractere:429
-+ ... System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Prog ...
-+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\System32\OpenSSH\:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:458
-+ ... ndowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\G ...
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:483
-+ ... WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\G ...
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:512
-+ ... Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\Program Files\n ...
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Microsoft\WindowsApps : O termo 'C:\Users\marco\AppData\Local\Microsoft\WindowsApps' não é 
-reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
-tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:537
-+ ... les\nodejs\;C:\Users\marco\AppData\Local\Microsoft\WindowsApps;C:\Use ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...oft\WindowsApps:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Programs\Microsoft : O termo 'C:\Users\marco\AppData\Local\Programs\Microsoft' não é reconhecido 
-como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido 
-incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:588
-+ ... t\WindowsApps;C:\Users\marco\AppData\Local\Programs\Microsoft VS Code ...
-+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...grams\Microsoft:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\.local\bin : O termo 'C:\Users\marco\.local\bin' não é reconhecido como nome de cmdlet, função, arquivo de 
-script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto 
-e tente novamente.
-No linha:1 caractere:648
-+ ... ocal\Programs\Microsoft VS Code\bin;C:\Users\marco\.local\bin;C:\User ...
-+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\.local\bin:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Roaming\npm : O termo 'C:\Users\marco\AppData\Roaming\npm' não é reconhecido como nome de cmdlet, 
-função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o 
-caminho está correto e tente novamente.
-No linha:1 caractere:674
-+ ... ;C:\Users\marco\.local\bin;C:\Users\marco\AppData\Roaming\npm;C:\User ...
-+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\AppData\Roaming\npm:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Programs\orca\resources\bin : O termo 'C:\Users\marco\AppData\Local\Programs\orca\resources\bin' 
-não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um 
-caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:709
-+ ... Roaming\npm;C:\Users\marco\AppData\Local\Programs\orca\resources\bin; ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...a\resources\bin:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
-arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
-ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
-reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
-tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:766
-+ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-
-Processing 9bZkp7q19f0: Gangnam Style (exemplo com legendas em PT)
-Audio downloaded in 0.04s (0.00 MB)
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py", line 95, in <module>
-    main()
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py", line 86, in main
-    trans_time, txt_path = transcribe(audio_path)
-                           ^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py", line 58, in transcribe
-    segments, _ = model.transcribe(str(audio_path), language="pt", beam_size=1)
-                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\transcribe.py", line 876, in transcribe
-    audio = decode_audio(audio, sampling_rate=sampling_rate)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\audio.py", line 46, in decode_audio
-    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "av\\container\\core.pyx", line 420, in av.container.core.open
-  File "av\\container\\core.pyx", line 266, in av.container.core.Container.__cinit__
-  File "av\\container\\core.pyx", line 286, in av.container.core.Container.err_check
-  File "av\\error.pyx", line 326, in av.error.err_check
+correto e tente novamente.
+
+No linha:1 caractere:429
+
++ ... System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Prog ...
+
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\System32\OpenSSH\:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:458
+
++ ... ndowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\G ...
+
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:483
+
++ ... WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\G ...
+
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:512
+
++ ... Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\Program Files\n ...
+
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Microsoft\WindowsApps : O termo 'C:\Users\marco\AppData\Local\Microsoft\WindowsApps' não é 
+
+reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
+
+tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:537
+
++ ... les\nodejs\;C:\Users\marco\AppData\Local\Microsoft\WindowsApps;C:\Use ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...oft\WindowsApps:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Programs\Microsoft : O termo 'C:\Users\marco\AppData\Local\Programs\Microsoft' não é reconhecido 
+
+como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido 
+
+incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:588
+
++ ... t\WindowsApps;C:\Users\marco\AppData\Local\Programs\Microsoft VS Code ...
+
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...grams\Microsoft:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\.local\bin : O termo 'C:\Users\marco\.local\bin' não é reconhecido como nome de cmdlet, função, arquivo de 
+
+script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto 
+
+e tente novamente.
+
+No linha:1 caractere:648
+
++ ... ocal\Programs\Microsoft VS Code\bin;C:\Users\marco\.local\bin;C:\User ...
+
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\.local\bin:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Roaming\npm : O termo 'C:\Users\marco\AppData\Roaming\npm' não é reconhecido como nome de cmdlet, 
+
+função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o 
+
+caminho está correto e tente novamente.
+
+No linha:1 caractere:674
+
++ ... ;C:\Users\marco\.local\bin;C:\Users\marco\AppData\Roaming\npm;C:\User ...
+
++                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\AppData\Roaming\npm:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Programs\orca\resources\bin : O termo 'C:\Users\marco\AppData\Local\Programs\orca\resources\bin' 
+
+não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um 
+
+caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:709
+
++ ... Roaming\npm;C:\Users\marco\AppData\Local\Programs\orca\resources\bin; ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...a\resources\bin:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
+
+arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
+
+ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
+
+reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
+
+tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:766
+
++ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+
+
+Processing 9bZkp7q19f0: Gangnam Style (exemplo com legendas em PT)
+
+Audio downloaded in 0.04s (0.00 MB)
+
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py", line 95, in <module>
+
+    main()
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py", line 86, in main
+
+    trans_time, txt_path = transcribe(audio_path)
+
+                           ^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py", line 58, in transcribe
+
+    segments, _ = model.transcribe(str(audio_path), language="pt", beam_size=1)
+
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\transcribe.py", line 876, in transcribe
+
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\audio.py", line 46, in decode_audio
+
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "av\\container\\core.pyx", line 420, in av.container.core.open
+
+  File "av\\container\\core.pyx", line 266, in av.container.core.Container.__cinit__
+
+  File "av\\container\\core.pyx", line 286, in av.container.core.Container.err_check
+
+  File "av\\error.pyx", line 326, in av.error.err_check
+
 av.error.FileNotFoundError: [Errno 2] No such file or directory: 'None'
 
 ---
@@ -13066,19 +15434,32 @@ Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1036.log
 Log output:
 <truncated 199 lines>
-eja se o caminho está correto e tente novamente.
-No linha:1 caractere:766
-+ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube.py:21: SyntaxWarning: invalid escape sequence '\/'
-  cmd = f"\"{YT_DLP}\" --write-sub --skip-download --sub-lang pt -o \"{TEMP_DIR}\/%(id)s.%(ext)s\" {url}"
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube.py:30: SyntaxWarning: invalid escape sequence '\/'
-  cmd = f"\"{YT_DLP}\" -f \"bestaudio[ext=m4a]/bestaudio\" -o \"{TEMP_DIR}\/%(id)s.%(ext)s\" {url}"
-Processing video ID 37IWoKFC6t4 (https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s)
-Failed to download audio.
+eja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:766
+
++ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube.py:21: SyntaxWarning: invalid escape sequence '\/'
+
+  cmd = f"\"{YT_DLP}\" --write-sub --skip-download --sub-lang pt -o \"{TEMP_DIR}\/%(id)s.%(ext)s\" {url}"
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube.py:30: SyntaxWarning: invalid escape sequence '\/'
+
+  cmd = f"\"{YT_DLP}\" -f \"bestaudio[ext=m4a]/bestaudio\" -o \"{TEMP_DIR}\/%(id)s.%(ext)s\" {url}"
+
+Processing video ID 37IWoKFC6t4 (https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s)
+
+Failed to download audio.
+
 
 Last progress: 1s ago
 
@@ -13091,19 +15472,32 @@ Completed At: 2026-10-18T02:21:12-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:101
-+ ... thon\Python312\Scripts\yt-dlp.exe" -f "bestaudio[ext=m4a]" -o "temp_y ...
-+                                                                ~~
-Token '-o' inesperado na expressão ou instrução.
-No linha:1 caractere:104
-+ ... exe" -f "bestaudio[ext=m4a]" -o "temp_youtube/%(id)s.%(ext)s" "https: ...
-+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Token '"temp_youtube/%(id)s.%(ext)s"' inesperado na expressão ou instrução.
-No linha:1 caractere:134
-+ ... /%(id)s.%(ext)s" "https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s"
-+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Token '"https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s"' inesperado na expressão ou instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:101
+
++ ... thon\Python312\Scripts\yt-dlp.exe" -f "bestaudio[ext=m4a]" -o "temp_y ...
+
++                                                                ~~
+
+Token '-o' inesperado na expressão ou instrução.
+
+No linha:1 caractere:104
+
++ ... exe" -f "bestaudio[ext=m4a]" -o "temp_youtube/%(id)s.%(ext)s" "https: ...
+
++                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Token '"temp_youtube/%(id)s.%(ext)s"' inesperado na expressão ou instrução.
+
+No linha:1 caractere:134
+
++ ... /%(id)s.%(ext)s" "https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s"
+
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Token '"https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s"' inesperado na expressão ou instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : UnexpectedToken
 
 ---
@@ -13115,12 +15509,18 @@ Completed At: 2026-10-18T02:21:18-03:00
 
 The command exited with code 1.
 Output:
-id : O termo 'id' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do 
-nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:148
-+ ... yt-dlp.exe\" -f \"bestaudio[ext=m4a]\" -o \"temp_youtube/%(id)s.%(ext ...
-+                                                                ~~
-    + CategoryInfo          : ObjectNotFound: (id:String) [], CommandNotFoundException
+id : O termo 'id' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do 
+
+nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:148
+
++ ... yt-dlp.exe\" -f \"bestaudio[ext=m4a]\" -o \"temp_youtube/%(id)s.%(ext ...
+
++                                                                ~~
+
+    + CategoryInfo          : ObjectNotFound: (id:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -13290,19 +15690,32 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1053.log
 Log output:
 <truncated 193 lines>
-ualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
-arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
-ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
-reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
-tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:766
-+ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
+ualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
+
+arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
+
+ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
+
+reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
+
+tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:766
+
++ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
 
 Last progress: 1s ago
 
@@ -13423,19 +15836,32 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1061.log
 Log output:
 <truncated 193 lines>
-ualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
-arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
-ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
-reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
-tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:766
-+ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
+ualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
+
+arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
+
+ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
+
+reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
+
+tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:766
+
++ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
 
 Last progress: 2s ago
 
@@ -13579,115 +16005,224 @@ Completed At: 2026-10-18T02:28:58-03:00
 The command exited with code 0.
 Output:
 <truncated 1 lines>
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\WINDOWS\System32\Wbem : O termo 'C:\WINDOWS\System32\Wbem' não é reconhecido como nome de cmdlet, função, arquivo de script 
-ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
-novamente.
-No linha:1 caractere:360
-+ ... n\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WIND ...
-+                                          ~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\System32\Wbem:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\WINDOWS\System32\WindowsPowerShell\v1.0\ : O termo 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\' não é reconhecido como 
-nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido 
-incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:385
-+ ... OWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WIND ...
-+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\Syst...owerShell\v1.0\:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\WINDOWS\System32\OpenSSH\ : O termo 'C:\WINDOWS\System32\OpenSSH\' não é reconhecido como nome de cmdlet, função, arquivo 
-de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está 
-correto e tente novamente.
-No linha:1 caractere:429
-+ ... System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Prog ...
-+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\System32\OpenSSH\:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:458
-+ ... ndowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\G ...
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:483
-+ ... WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\G ...
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
-Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:512
-+ ... Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\Program Files\n ...
-+                                                        ~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Microsoft\WindowsApps : O termo 'C:\Users\marco\AppData\Local\Microsoft\WindowsApps' não é 
-reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
-tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:537
-+ ... les\nodejs\;C:\Users\marco\AppData\Local\Microsoft\WindowsApps;C:\Use ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...oft\WindowsApps:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Programs\Microsoft : O termo 'C:\Users\marco\AppData\Local\Programs\Microsoft' não é reconhecido 
-como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido 
-incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:588
-+ ... t\WindowsApps;C:\Users\marco\AppData\Local\Programs\Microsoft VS Code ...
-+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...grams\Microsoft:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\.local\bin : O termo 'C:\Users\marco\.local\bin' não é reconhecido como nome de cmdlet, função, arquivo de 
-script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto 
-e tente novamente.
-No linha:1 caractere:648
-+ ... ocal\Programs\Microsoft VS Code\bin;C:\Users\marco\.local\bin;C:\User ...
-+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\.local\bin:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Roaming\npm : O termo 'C:\Users\marco\AppData\Roaming\npm' não é reconhecido como nome de cmdlet, 
-função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o 
-caminho está correto e tente novamente.
-No linha:1 caractere:674
-+ ... ;C:\Users\marco\.local\bin;C:\Users\marco\AppData\Roaming\npm;C:\User ...
-+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\AppData\Roaming\npm:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Programs\orca\resources\bin : O termo 'C:\Users\marco\AppData\Local\Programs\orca\resources\bin' 
-não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um 
-caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:709
-+ ... Roaming\npm;C:\Users\marco\AppData\Local\Programs\orca\resources\bin; ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...a\resources\bin:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
-arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
-ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
-reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
-tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:766
-+ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\WINDOWS\System32\Wbem : O termo 'C:\WINDOWS\System32\Wbem' não é reconhecido como nome de cmdlet, função, arquivo de script 
+
+ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente 
+
+novamente.
+
+No linha:1 caractere:360
+
++ ... n\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WIND ...
+
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\System32\Wbem:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\WINDOWS\System32\WindowsPowerShell\v1.0\ : O termo 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\' não é reconhecido como 
+
+nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido 
+
+incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:385
+
++ ... OWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WIND ...
+
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\Syst...owerShell\v1.0\:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\WINDOWS\System32\OpenSSH\ : O termo 'C:\WINDOWS\System32\OpenSSH\' não é reconhecido como nome de cmdlet, função, arquivo 
+
+de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está 
+
+correto e tente novamente.
+
+No linha:1 caractere:429
+
++ ... System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Prog ...
+
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\System32\OpenSSH\:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:458
+
++ ... ndowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\G ...
+
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:483
+
++ ... WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\G ...
+
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Program : O termo 'C:\Program' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. 
+
+Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:512
+
++ ... Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\Program Files\n ...
+
++                                                        ~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Program:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Microsoft\WindowsApps : O termo 'C:\Users\marco\AppData\Local\Microsoft\WindowsApps' não é 
+
+reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
+
+tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:537
+
++ ... les\nodejs\;C:\Users\marco\AppData\Local\Microsoft\WindowsApps;C:\Use ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...oft\WindowsApps:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Programs\Microsoft : O termo 'C:\Users\marco\AppData\Local\Programs\Microsoft' não é reconhecido 
+
+como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido 
+
+incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:588
+
++ ... t\WindowsApps;C:\Users\marco\AppData\Local\Programs\Microsoft VS Code ...
+
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...grams\Microsoft:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\.local\bin : O termo 'C:\Users\marco\.local\bin' não é reconhecido como nome de cmdlet, função, arquivo de 
+
+script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto 
+
+e tente novamente.
+
+No linha:1 caractere:648
+
++ ... ocal\Programs\Microsoft VS Code\bin;C:\Users\marco\.local\bin;C:\User ...
+
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\.local\bin:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Roaming\npm : O termo 'C:\Users\marco\AppData\Roaming\npm' não é reconhecido como nome de cmdlet, 
+
+função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho tiver sido incluído, veja se o 
+
+caminho está correto e tente novamente.
+
+No linha:1 caractere:674
+
++ ... ;C:\Users\marco\.local\bin;C:\Users\marco\AppData\Roaming\npm;C:\User ...
+
++                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\AppData\Roaming\npm:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Programs\orca\resources\bin : O termo 'C:\Users\marco\AppData\Local\Programs\orca\resources\bin' 
+
+não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um 
+
+caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:709
+
++ ... Roaming\npm;C:\Users\marco\AppData\Local\Programs\orca\resources\bin; ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...a\resources\bin:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\m
+
+arco\AppData\Local\Programs\Python\Python312\Scripts : O termo 'C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Google.A
+
+ntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe+=;C:\Users\marco\AppData\Local\Programs\Python\Python312\Scripts' não é 
+
+reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do nome ou, se um caminho 
+
+tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:766
+
++ ... sources\bin;C:\Users\marco\AppData\Local\Microsoft\WinGet\Packages\Go ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (C:\Users\marco\...thon312\Scripts:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -13968,12 +16503,18 @@ Completed At: 2026-10-18T02:30:53-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:69
-+ ... python.exe" "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Mae ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Token '"C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube2.py"' inesperado na expressão ou 
-instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:69
+
++ ... python.exe" "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Mae ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Token '"C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube2.py"' inesperado na expressão ou 
+
+instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : UnexpectedToken
 
 ---
@@ -14255,12 +16796,18 @@ Completed At: 2026-10-18T07:50:55-03:00
 
 The command exited with code 1.
 Output:
-dir : O fragmento do segundo caminho não deve ser uma unidade ou um nome UNC.
-Nome do parâmetro: path2
-No linha:1 caractere:1
-+ dir "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cur ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : InvalidArgument: (C:\Users\marco\..._Santo_Dia_2026:String) [Get-ChildItem], ArgumentException
+dir : O fragmento do segundo caminho não deve ser uma unidade ou um nome UNC.
+
+Nome do parâmetro: path2
+
+No linha:1 caractere:1
+
++ dir "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cur ...
+
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : InvalidArgument: (C:\Users\marco\..._Santo_Dia_2026:String) [Get-ChildItem], ArgumentException
+
     + FullyQualifiedErrorId : DirArgumentError,Microsoft.PowerShell.Commands.GetChildItemCommand
 
 ---
@@ -14766,12 +17313,18 @@ Completed At: 2026-10-18T07:57:19-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:69
-+ ... python.exe" "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Mae ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Token '"C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\processar_transcricoes_turbo.py"' inesperado na expressão 
-ou instrução.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:69
+
++ ... python.exe" "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Mae ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Token '"C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\processar_transcricoes_turbo.py"' inesperado na expressão 
+
+ou instrução.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : UnexpectedToken
 
 ---
@@ -14840,8 +17393,10 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1139
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1139.log
 Log output:
-🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-📊 Restam 140 aulas de 157.
+🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+📊 Restam 140 aulas de 157.
+
 Please enter your phone (or bot token): 
 Last progress: 51s ago
 
@@ -14883,8 +17438,10 @@ Total Lines: 3
 Total Bytes: 159
 Showing lines 1 to 3
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
 3: Please enter your phone (or bot token): 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -14942,8 +17499,10 @@ Total Lines: 3
 Total Bytes: 159
 Showing lines 1 to 3
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
 3: Please enter your phone (or bot token): 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -14972,26 +17531,46 @@ Total Lines: 21
 Total Bytes: 175
 Showing lines 1 to 21
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: {
-2:   "concluidos": [
-3:     5,
-4:     6,
-5:     7,
-6:     8,
-7:     9,
-8:     10,
-9:     11,
-10:     12,
-11:     13,
-12:     14,
-13:     15,
-14:     16,
-15:     17,
-16:     18,
-17:     19,
-18:     20,
-19:     21
-20:   ]
+1: {
+
+2:   "concluidos": [
+
+3:     5,
+
+4:     6,
+
+5:     7,
+
+6:     8,
+
+7:     9,
+
+8:     10,
+
+9:     11,
+
+10:     12,
+
+11:     13,
+
+12:     14,
+
+13:     15,
+
+14:     16,
+
+15:     17,
+
+16:     18,
+
+17:     19,
+
+18:     20,
+
+19:     21
+
+20:   ]
+
 21: }
 The above content shows the entire, complete file contents of the requested file.
 
@@ -15034,7 +17613,8 @@ Total Lines: 2
 Total Bytes: 70
 Showing lines 1 to 2
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: CODIGO_ENVIADO: C�digo solicitado com sucesso para +5521967011203.
+1: CODIGO_ENVIADO: C�digo solicitado com sucesso para +5521967011203.
+
 2: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -15071,18 +17651,30 @@ Completed At: 2026-10-18T08:01:44-03:00
 
 The command exited with code 0.
 Output:
-
-Name                                   Length LastWriteTime      
-----                                   ------ -------------      
-Aula_21_F017_01_aula_-_By_xEistibus.md  38139 18/10/2026 02:43:00
-Aula_20_F016_01_aula_-_By_xEistibus.md  13167 18/10/2026 02:38:43
-Aula_19_F015_01_aula_-_By_xEistibus.md  20398 18/10/2026 02:37:48
-Aula_18_F014_01_aula_-_By_xEistibus.md  79981 18/10/2026 02:36:38
-Aula_17_F013_01_aula_-_By_xEistibus.md  40987 18/10/2026 02:30:32
-Aula_16_F012_01_aula_-_By_xEistibus.md  46830 18/10/2026 02:28:58
-Aula_15_F011_01_aula_-_By_xEistibus.md  62664 18/10/2026 02:26:49
-Aula_14_F010_01_aula_-_By_xEistibus.md  45185 18/10/2026 02:14:30
-Aula_13_F009_01_aula_-_By_xEistibus.md  59610 18/10/2026 02:11:26
+
+
+Name                                   Length LastWriteTime      
+
+----                                   ------ -------------      
+
+Aula_21_F017_01_aula_-_By_xEistibus.md  38139 18/10/2026 02:43:00
+
+Aula_20_F016_01_aula_-_By_xEistibus.md  13167 18/10/2026 02:38:43
+
+Aula_19_F015_01_aula_-_By_xEistibus.md  20398 18/10/2026 02:37:48
+
+Aula_18_F014_01_aula_-_By_xEistibus.md  79981 18/10/2026 02:36:38
+
+Aula_17_F013_01_aula_-_By_xEistibus.md  40987 18/10/2026 02:30:32
+
+Aula_16_F012_01_aula_-_By_xEistibus.md  46830 18/10/2026 02:28:58
+
+Aula_15_F011_01_aula_-_By_xEistibus.md  62664 18/10/2026 02:26:49
+
+Aula_14_F010_01_aula_-_By_xEistibus.md  45185 18/10/2026 02:14:30
+
+Aula_13_F009_01_aula_-_By_xEistibus.md  59610 18/10/2026 02:11:26
+
 Aula_12_F008_01_aula_-_By_xEistibus.md  69146 18/10/2026 02:04:54
 
 ---
@@ -15094,13 +17686,20 @@ Completed At: 2026-10-18T08:01:51-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a---l        18/10/2026     02:47      352845824 temp_22.mp4
 
 ---
@@ -15112,20 +17711,34 @@ Completed At: 2026-10-18T08:01:59-03:00
 
 The command exited with code 1.
 Output:
-= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do 
-nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:2
-+  = Get-Content 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\ ...
-+  ~
-    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-.aulas : O termo '.aulas' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
-grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
-No linha:1 caractere:127
-+ ... estro\varredura_ladeira.json' -Raw | ConvertFrom-Json; .aulas | Where ...
-+                                                            ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (.aulas:String) [], CommandNotFoundException
+= : O termo '=' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a grafia do 
+
+nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:2
+
++  = Get-Content 'C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\ ...
+
++  ~
+
+    + CategoryInfo          : ObjectNotFound: (=:String) [], CommandNotFoundException
+
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+ 
+
+.aulas : O termo '.aulas' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+
+No linha:1 caractere:127
+
++ ... estro\varredura_ladeira.json' -Raw | ConvertFrom-Json; .aulas | Where ...
+
++                                                            ~~~~~~
+
+    + CategoryInfo          : ObjectNotFound: (.aulas:String) [], CommandNotFoundException
+
     + FullyQualifiedErrorId : CommandNotFoundException
 
 ---
@@ -15147,57 +17760,108 @@ Total Lines: 1264
 Total Bytes: 40008
 Showing lines 110 to 160
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-110:     },
-111:     {
-112:       "msg_id": 18,
-113:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-114:       "titulo": "#F014 01. aula - By @xEistibus ❤️‍🔥",
-115:       "duration_sec": 2034.0,
-116:       "size_mb": 299.63,
-117:       "mime": "video/mp4"
-118:     },
-119:     {
-120:       "msg_id": 19,
-121:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-122:       "titulo": "#F015 01. aula - By @xEistibus ❤️‍🔥",
-123:       "duration_sec": 513.0,
-124:       "size_mb": 79.54,
-125:       "mime": "video/mp4"
-126:     },
-127:     {
-128:       "msg_id": 20,
-129:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-130:       "titulo": "#F016 01. aula - By @xEistibus ❤️‍🔥",
-131:       "duration_sec": 417.0,
-132:       "size_mb": 45.83,
-133:       "mime": "video/mp4"
-134:     },
-135:     {
-136:       "msg_id": 21,
-137:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-138:       "titulo": "#F017 01. aula - By @xEistibus ❤️‍🔥",
-139:       "duration_sec": 929.0,
-140:       "size_mb": 202.07,
-141:       "mime": "video/mp4"
-142:     },
-143:     {
-144:       "msg_id": 22,
-145:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-146:       "titulo": "#F018 01. aula - By @xEistibus ❤️‍🔥",
-147:       "duration_sec": 2213.0,
-148:       "size_mb": 484.57,
-149:       "mime": "video/mp4"
-150:     },
-151:     {
-152:       "msg_id": 23,
-153:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
-154:       "titulo": "#F019 01. aula - By @xEistibus ❤️‍🔥",
-155:       "duration_sec": 969.0,
-156:       "size_mb": 179.66,
-157:       "mime": "video/mp4"
-158:     },
-159:     {
-160:       "msg_id": 24,
+110:     },
+
+111:     {
+
+112:       "msg_id": 18,
+
+113:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+114:       "titulo": "#F014 01. aula - By @xEistibus ❤️‍🔥",
+
+115:       "duration_sec": 2034.0,
+
+116:       "size_mb": 299.63,
+
+117:       "mime": "video/mp4"
+
+118:     },
+
+119:     {
+
+120:       "msg_id": 19,
+
+121:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+122:       "titulo": "#F015 01. aula - By @xEistibus ❤️‍🔥",
+
+123:       "duration_sec": 513.0,
+
+124:       "size_mb": 79.54,
+
+125:       "mime": "video/mp4"
+
+126:     },
+
+127:     {
+
+128:       "msg_id": 20,
+
+129:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+130:       "titulo": "#F016 01. aula - By @xEistibus ❤️‍🔥",
+
+131:       "duration_sec": 417.0,
+
+132:       "size_mb": 45.83,
+
+133:       "mime": "video/mp4"
+
+134:     },
+
+135:     {
+
+136:       "msg_id": 21,
+
+137:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+138:       "titulo": "#F017 01. aula - By @xEistibus ❤️‍🔥",
+
+139:       "duration_sec": 929.0,
+
+140:       "size_mb": 202.07,
+
+141:       "mime": "video/mp4"
+
+142:     },
+
+143:     {
+
+144:       "msg_id": 22,
+
+145:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+146:       "titulo": "#F018 01. aula - By @xEistibus ❤️‍🔥",
+
+147:       "duration_sec": 2213.0,
+
+148:       "size_mb": 484.57,
+
+149:       "mime": "video/mp4"
+
+150:     },
+
+151:     {
+
+152:       "msg_id": 23,
+
+153:       "file_name": "01. aula - By @xEistibus ❤️‍🔥.mp4",
+
+154:       "titulo": "#F019 01. aula - By @xEistibus ❤️‍🔥",
+
+155:       "duration_sec": 969.0,
+
+156:       "size_mb": 179.66,
+
+157:       "mime": "video/mp4"
+
+158:     },
+
+159:     {
+
+160:       "msg_id": 24,
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -15223,13 +17887,20 @@ Completed At: 2026-10-18T08:02:26-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a---l        18/10/2026     08:00          28672 telegram_worker.session
 
 ---
@@ -15279,7 +17950,8 @@ Completed At: 2026-10-18T08:03:07-03:00
 
 The command exited with code 0.
 Output:
-Conectando ao Telegram...
+Conectando ao Telegram...
+
 Sessão não autorizada!
 
 ---
@@ -15464,7 +18136,8 @@ Completed At: 2026-10-18T08:05:57-03:00
 
 The command exited with code 0.
 Output:
-Conectando ao Telegram...
+Conectando ao Telegram...
+
 Autorizado com sucesso como: mp7 (5521967011203)
 
 ---
@@ -16015,11 +18688,16 @@ Total Lines: 6
 Total Bytes: 272
 Showing lines 1 to 6
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
 6: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -16032,13 +18710,20 @@ Completed At: 2026-10-18T08:07:48-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a----        18/10/2026     08:07         524288 temp_22.mp4
 
 ---
@@ -16052,13 +18737,20 @@ Total Lines: 8
 Total Bytes: 356
 Showing lines 1 to 8
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
 8: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -16071,13 +18763,20 @@ Completed At: 2026-10-18T08:07:57-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a----        18/10/2026     08:07        5505024 temp_22.mp4
 
 ---
@@ -16149,13 +18848,20 @@ Total Lines: 8
 Total Bytes: 356
 Showing lines 1 to 8
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
 8: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -16168,13 +18874,20 @@ Completed At: 2026-10-18T08:11:57-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a----        18/10/2026     08:11      199229440 temp_22.mp4
 
 ---
@@ -16212,13 +18925,20 @@ Total Lines: 8
 Total Bytes: 356
 Showing lines 1 to 8
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
 8: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -16231,13 +18951,20 @@ Completed At: 2026-10-18T08:15:08-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a----        18/10/2026     08:14      351535104 temp_22.mp4
 
 ---
@@ -16276,14 +19003,22 @@ Completed At: 2026-10-18T08:18:36-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
--a---l        18/10/2026     08:18       13283180 temp_22.mp3                                                                  
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+-a---l        18/10/2026     08:18       13283180 temp_22.mp3                                                                  
+
 -a----        18/10/2026     08:18        8126464 temp_23.mp4
 
 ---
@@ -16297,19 +19032,32 @@ Total Lines: 14
 Total Bytes: 655
 Showing lines 1 to 14
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
-8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
-9: 
-10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
-11: 
-12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
-13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
+8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
+
+9: 
+
+10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
+
+11: 
+
+12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
+
+13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
+
 14: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -16322,14 +19070,22 @@ Completed At: 2026-10-18T08:18:51-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
--a---l        18/10/2026     08:18       13283180 temp_22.mp3                                                                  
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+-a---l        18/10/2026     08:18       13283180 temp_22.mp3                                                                  
+
 -a----        18/10/2026     08:18       20709376 temp_23.mp4
 
 ---
@@ -16373,19 +19129,32 @@ Total Lines: 14
 Total Bytes: 655
 Showing lines 1 to 14
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
-8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
-9: 
-10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
-11: 
-12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
-13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
+8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
+
+9: 
+
+10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
+
+11: 
+
+12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
+
+13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
+
 14: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -16398,14 +19167,22 @@ Completed At: 2026-10-18T08:20:11-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
--a---l        18/10/2026     08:18       13283180 temp_22.mp3                                                                  
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+-a---l        18/10/2026     08:18       13283180 temp_22.mp3                                                                  
+
 -a----        18/10/2026     08:20       90701824 temp_23.mp4
 
 ---
@@ -16417,11 +19194,16 @@ Completed At: 2026-10-18T08:22:57-03:00
 
 The command exited with code 0.
 Output:
-
-Name                                   Length LastWriteTime      
-----                                   ------ -------------      
-Aula_22_F018_01_aula_-_By_xEistibus.md  97746 18/10/2026 08:21:52
-Aula_21_F017_01_aula_-_By_xEistibus.md  38139 18/10/2026 02:43:00
+
+
+Name                                   Length LastWriteTime      
+
+----                                   ------ -------------      
+
+Aula_22_F018_01_aula_-_By_xEistibus.md  97746 18/10/2026 08:21:52
+
+Aula_21_F017_01_aula_-_By_xEistibus.md  38139 18/10/2026 02:43:00
+
 Aula_20_F016_01_aula_-_By_xEistibus.md  13167 18/10/2026 02:38:43
 
 ---
@@ -16435,13 +19217,20 @@ Total Lines: 22
 Total Bytes: 184
 Showing lines 15 to 22
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-15:     17,
-16:     18,
-17:     19,
-18:     20,
-19:     21,
-20:     22
-21:   ]
+15:     17,
+
+16:     18,
+
+17:     19,
+
+18:     20,
+
+19:     21,
+
+20:     22
+
+21:   ]
+
 22: }
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
@@ -16454,14 +19243,22 @@ Completed At: 2026-10-18T08:23:08-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
--a---l        18/10/2026     08:22        5820596 temp_23.mp3                                                                  
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+-a---l        18/10/2026     08:22        5820596 temp_23.mp3                                                                  
+
 -a----        18/10/2026     08:23       39321600 temp_24.mp4
 
 ---
@@ -16500,11 +19297,16 @@ Completed At: 2026-10-18T08:25:07-03:00
 
 The command exited with code 0.
 Output:
-
-Name                                   Length LastWriteTime      
-----                                   ------ -------------      
-Aula_24_F020_01_aula_-_By_xEistibus.md  14809 18/10/2026 08:24:44
-Aula_23_F019_01_aula_-_By_xEistibus.md  43709 18/10/2026 08:24:11
+
+
+Name                                   Length LastWriteTime      
+
+----                                   ------ -------------      
+
+Aula_24_F020_01_aula_-_By_xEistibus.md  14809 18/10/2026 08:24:44
+
+Aula_23_F019_01_aula_-_By_xEistibus.md  43709 18/10/2026 08:24:11
+
 Aula_22_F018_01_aula_-_By_xEistibus.md  97746 18/10/2026 08:21:52
 
 ---
@@ -16516,13 +19318,20 @@ Completed At: 2026-10-18T08:25:13-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\Cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a----        18/10/2026     08:24       73924608 temp_25.mp4
 
 ---
@@ -16536,15 +19345,24 @@ Total Lines: 24
 Total Bytes: 202
 Showing lines 15 to 24
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-15:     17,
-16:     18,
-17:     19,
-18:     20,
-19:     21,
-20:     22,
-21:     23,
-22:     24
-23:   ]
+15:     17,
+
+16:     18,
+
+17:     19,
+
+18:     20,
+
+19:     21,
+
+20:     22,
+
+21:     23,
+
+22:     24
+
+23:   ]
+
 24: }
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
@@ -16788,47 +19606,88 @@ Total Lines: 42
 Total Bytes: 2545
 Showing lines 1 to 42
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
-8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
-9: 
-10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
-11: 
-12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
-13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
-14:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_22_F018_01_aula_-_By_xEistibus.md
-15:    🎵 Áudio extraído para Aula 23! Enviando para fila de transcrição.
-16: 
-17: [DOWNLOAD] 📥 Baixando Aula ID 24: #F020 01. aula - By @xEistibus ❤️‍🔥 (46.5 MB)...
-18: 
-19: [WHISPER] ✍️ Transcrevendo Aula ID 23 em paralelo...
-20:    📥 [Tentativa 1/3] Baixando 46.5 MB (timeout=300s)...
-21:    🎵 Áudio extraído para Aula 24! Enviando para fila de transcrição.
-22: 
-23: [DOWNLOAD] 📥 Baixando Aula ID 25: #F021 01. aula - By @xEistibus ❤️‍🔥 (161.36 MB)...
-24:    📥 [Tentativa 1/3] Baixando 161.36 MB (timeout=403s)...
-25:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_23_F019_01_aula_-_By_xEistibus.md
-26: 
-27: [WHISPER] ✍️ Transcrevendo Aula ID 24 em paralelo...
-28:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_24_F020_01_aula_-_By_xEistibus.md
-29:    🎵 Áudio extraído para Aula 25! Enviando para fila de transcrição.
-30: 
-31: [DOWNLOAD] 📥 Baixando Aula ID 26: #F022 01. aula - By @xEistibus ❤️‍🔥 (96.78 MB)...
-32: 
-33: [WHISPER] ✍️ Transcrevendo Aula ID 25 em paralelo...
-34:    📥 [Tentativa 1/3] Baixando 96.78 MB (timeout=300s)...
-35:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_25_F021_01_aula_-_By_xEistibus.md
-36:    🎵 Áudio extraído para Aula 26! Enviando para fila de transcrição.
-37: 
-38: [DOWNLOAD] 📥 Baixando Aula ID 27: #F023 01. aula - By @xEistibus ❤️‍🔥 (197.62 MB)...
-39: 
-40: [WHISPER] ✍️ Transcrevendo Aula ID 26 em paralelo...
-41:    📥 [Tentativa 1/3] Baixando 197.62 MB (timeout=494s)...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
+8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
+
+9: 
+
+10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
+
+11: 
+
+12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
+
+13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
+
+14:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_22_F018_01_aula_-_By_xEistibus.md
+
+15:    🎵 Áudio extraído para Aula 23! Enviando para fila de transcrição.
+
+16: 
+
+17: [DOWNLOAD] 📥 Baixando Aula ID 24: #F020 01. aula - By @xEistibus ❤️‍🔥 (46.5 MB)...
+
+18: 
+
+19: [WHISPER] ✍️ Transcrevendo Aula ID 23 em paralelo...
+
+20:    📥 [Tentativa 1/3] Baixando 46.5 MB (timeout=300s)...
+
+21:    🎵 Áudio extraído para Aula 24! Enviando para fila de transcrição.
+
+22: 
+
+23: [DOWNLOAD] 📥 Baixando Aula ID 25: #F021 01. aula - By @xEistibus ❤️‍🔥 (161.36 MB)...
+
+24:    📥 [Tentativa 1/3] Baixando 161.36 MB (timeout=403s)...
+
+25:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_23_F019_01_aula_-_By_xEistibus.md
+
+26: 
+
+27: [WHISPER] ✍️ Transcrevendo Aula ID 24 em paralelo...
+
+28:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_24_F020_01_aula_-_By_xEistibus.md
+
+29:    🎵 Áudio extraído para Aula 25! Enviando para fila de transcrição.
+
+30: 
+
+31: [DOWNLOAD] 📥 Baixando Aula ID 26: #F022 01. aula - By @xEistibus ❤️‍🔥 (96.78 MB)...
+
+32: 
+
+33: [WHISPER] ✍️ Transcrevendo Aula ID 25 em paralelo...
+
+34:    📥 [Tentativa 1/3] Baixando 96.78 MB (timeout=300s)...
+
+35:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_25_F021_01_aula_-_By_xEistibus.md
+
+36:    🎵 Áudio extraído para Aula 26! Enviando para fila de transcrição.
+
+37: 
+
+38: [DOWNLOAD] 📥 Baixando Aula ID 27: #F023 01. aula - By @xEistibus ❤️‍🔥 (197.62 MB)...
+
+39: 
+
+40: [WHISPER] ✍️ Transcrevendo Aula ID 26 em paralelo...
+
+41:    📥 [Tentativa 1/3] Baixando 197.62 MB (timeout=494s)...
+
 42: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -17073,50 +19932,94 @@ Completed At: 2026-10-18T08:40:25-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
-dar--l        17/10/2026     17:43                .claude                                                                      
-dar--l        17/10/2026     14:21                comercial                                                                    
-dar--l        17/10/2026     16:45                conteudo                                                                     
-dar--l        17/10/2026     22:18                cursos                                                                       
-dar--l        18/10/2026     01:36                downloads                                                                    
-dar--l        17/10/2026     16:45                marca                                                                        
-dar--l        17/10/2026     21:34                mensageria                                                                   
-dar--l        17/10/2026     16:45                negocios                                                                     
-dar--l        17/10/2026     16:45                notas                                                                        
-dar--l        17/10/2026     16:45                pessoas                                                                      
-dar--l        18/10/2026     02:16                temp_youtube                                                                 
-dar--l        18/10/2026     02:16                transcricoes_youtube                                                         
-dar--l        18/10/2026     00:40                transcritor-universal                                                        
--a---l        17/10/2026     16:45            301 .gitignore                                                                   
--a---l        17/10/2026     22:12           1213 achar_canal.py                                                               
--a---l        18/10/2026     08:03           2494 auth_telegram.py                                                             
--a---l        18/10/2026     02:15           3575 benchmark_youtube.py                                                         
--a---l        17/10/2026     17:57          30208 bloco-de-notas.md                                                            
--a---l        17/10/2026     18:52           3595 CLAUDE.md                                                                    
--a---l        17/10/2026     22:12           3271 escanear_ladeira.py                                                          
--a---l        17/10/2026     14:21           1295 Home.md                                                                      
--a---l        17/10/2026     14:21            774 inbox.md                                                                     
--a---l        17/10/2026     21:55            769 listar_chats.py                                                              
--a---l        17/10/2026     21:49            539 login_telegram.py                                                            
--a---l        18/10/2026     01:56           5346 monitor.ps1                                                                  
--a---l        18/10/2026     00:35           3004 pegar_legenda_direta.py                                                      
--a---l        17/10/2026     22:34           5644 processar_transcricoes.py                                                    
--a---l        18/10/2026     08:07           8345 processar_transcricoes_turbo.py                                              
--a---l        18/10/2026     08:39          28672 telegram_worker.session                                                      
--a---l        18/10/2026     01:34           2568 teste_benchmark_download.py                                                  
--a---l        18/10/2026     01:36            719 teste_conexao.py                                                             
--a---l        18/10/2026     01:37           1663 teste_dl_progresso.py                                                        
--a---l        18/10/2026     01:40           1985 teste_whisper_benchmark.py                                                   
--a---l        18/10/2026     00:29            506 teste_youtube_instantaneo.py                                                 
--a---l        18/10/2026     02:24           4335 test_single_youtube.py                                                       
--a---l        18/10/2026     07:47           5930 test_single_youtube2.py                                                      
--a---l        17/10/2026     22:13          40008 varredura_ladeira.json                                                       
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+dar--l        17/10/2026     17:43                .claude                                                                      
+
+dar--l        17/10/2026     14:21                comercial                                                                    
+
+dar--l        17/10/2026     16:45                conteudo                                                                     
+
+dar--l        17/10/2026     22:18                cursos                                                                       
+
+dar--l        18/10/2026     01:36                downloads                                                                    
+
+dar--l        17/10/2026     16:45                marca                                                                        
+
+dar--l        17/10/2026     21:34                mensageria                                                                   
+
+dar--l        17/10/2026     16:45                negocios                                                                     
+
+dar--l        17/10/2026     16:45                notas                                                                        
+
+dar--l        17/10/2026     16:45                pessoas                                                                      
+
+dar--l        18/10/2026     02:16                temp_youtube                                                                 
+
+dar--l        18/10/2026     02:16                transcricoes_youtube                                                         
+
+dar--l        18/10/2026     00:40                transcritor-universal                                                        
+
+-a---l        17/10/2026     16:45            301 .gitignore                                                                   
+
+-a---l        17/10/2026     22:12           1213 achar_canal.py                                                               
+
+-a---l        18/10/2026     08:03           2494 auth_telegram.py                                                             
+
+-a---l        18/10/2026     02:15           3575 benchmark_youtube.py                                                         
+
+-a---l        17/10/2026     17:57          30208 bloco-de-notas.md                                                            
+
+-a---l        17/10/2026     18:52           3595 CLAUDE.md                                                                    
+
+-a---l        17/10/2026     22:12           3271 escanear_ladeira.py                                                          
+
+-a---l        17/10/2026     14:21           1295 Home.md                                                                      
+
+-a---l        17/10/2026     14:21            774 inbox.md                                                                     
+
+-a---l        17/10/2026     21:55            769 listar_chats.py                                                              
+
+-a---l        17/10/2026     21:49            539 login_telegram.py                                                            
+
+-a---l        18/10/2026     01:56           5346 monitor.ps1                                                                  
+
+-a---l        18/10/2026     00:35           3004 pegar_legenda_direta.py                                                      
+
+-a---l        17/10/2026     22:34           5644 processar_transcricoes.py                                                    
+
+-a---l        18/10/2026     08:07           8345 processar_transcricoes_turbo.py                                              
+
+-a---l        18/10/2026     08:39          28672 telegram_worker.session                                                      
+
+-a---l        18/10/2026     01:34           2568 teste_benchmark_download.py                                                  
+
+-a---l        18/10/2026     01:36            719 teste_conexao.py                                                             
+
+-a---l        18/10/2026     01:37           1663 teste_dl_progresso.py                                                        
+
+-a---l        18/10/2026     01:40           1985 teste_whisper_benchmark.py                                                   
+
+-a---l        18/10/2026     00:29            506 teste_youtube_instantaneo.py                                                 
+
+-a---l        18/10/2026     02:24           4335 test_single_youtube.py                                                       
+
+-a---l        18/10/2026     07:47           5930 test_single_youtube2.py                                                      
+
+-a---l        17/10/2026     22:13          40008 varredura_ladeira.json                                                       
+
 -a---l        18/10/2026     02:14            296 youtube_links.json
 
 ---
@@ -17489,12 +20392,18 @@ Completed At: 2026-10-18T08:47:25-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:201
-+ ... _youtube2.py --url https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s
-+                                                                   ~
-O caráter de E comercial (&) não é permitido. O operador & está reservado para uso futuro; coloque um E comercial entre aspas 
-duplas ("&") para transmiti-lo como parte de uma cadeia de caracteres.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:201
+
++ ... _youtube2.py --url https://www.youtube.com/watch?v=37IWoKFC6t4&t=305s
+
++                                                                   ~
+
+O caráter de E comercial (&) não é permitido. O operador & está reservado para uso futuro; coloque um E comercial entre aspas 
+
+duplas ("&") para transmiti-lo como parte de uma cadeia de caracteres.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : AmpersandNotAllowed
 
 ---
@@ -17525,10 +20434,14 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1356
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1356.log
 Log output:
-Requirement already satisfied: youtube-transcript-api>=1.2.4 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r requirements.txt (line 1)) (1.2.4)
-Collecting googletrans==4.0.0-rc1 (from -r requirements.txt (line 2))
-  Downloading googletrans-4.0.0rc1.tar.gz (20 kB)
-  Installing build dependencies: started
+Requirement already satisfied: youtube-transcript-api>=1.2.4 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r requirements.txt (line 1)) (1.2.4)
+
+Collecting googletrans==4.0.0-rc1 (from -r requirements.txt (line 2))
+
+  Downloading googletrans-4.0.0rc1.tar.gz (20 kB)
+
+  Installing build dependencies: started
+
 
 Last progress: 0s ago
 
@@ -17541,9 +20454,12 @@ Completed At: 2026-10-18T08:47:45-03:00
 
 The command exited with code 1.
 Output:
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube2.py", line 86, in <module>
-    from googletrans import Translator
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube2.py", line 86, in <module>
+
+    from googletrans import Translator
+
 ModuleNotFoundError: No module named 'googletrans'
 
 ---
@@ -17556,17 +20472,28 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1356
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1356.log
 Log output:
-Requirement already satisfied: youtube-transcript-api>=1.2.4 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r requirements.txt (line 1)) (1.2.4)
-Collecting googletrans==4.0.0-rc1 (from -r requirements.txt (line 2))
-  Downloading googletrans-4.0.0rc1.tar.gz (20 kB)
-  Installing build dependencies: started
-  Installing build dependencies: finished with status 'done'
-  Getting requirements to build wheel: started
-  Getting requirements to build wheel: finished with status 'done'
-  Preparing metadata (pyproject.toml): started
-  Preparing metadata (pyproject.toml): finished with status 'done'
-Collecting httpx==0.13.3 (from googletrans==4.0.0-rc1->-r requirements.txt (line 2))
-  Downloading httpx-0.13.3-py3-none-any.whl.metadata (25 kB)
+Requirement already satisfied: youtube-transcript-api>=1.2.4 in C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r requirements.txt (line 1)) (1.2.4)
+
+Collecting googletrans==4.0.0-rc1 (from -r requirements.txt (line 2))
+
+  Downloading googletrans-4.0.0rc1.tar.gz (20 kB)
+
+  Installing build dependencies: started
+
+  Installing build dependencies: finished with status 'done'
+
+  Getting requirements to build wheel: started
+
+  Getting requirements to build wheel: finished with status 'done'
+
+  Preparing metadata (pyproject.toml): started
+
+  Preparing metadata (pyproject.toml): finished with status 'done'
+
+Collecting httpx==0.13.3 (from googletrans==4.0.0-rc1->-r requirements.txt (line 2))
+
+  Downloading httpx-0.13.3-py3-none-any.whl.metadata (25 kB)
+
 
 Last progress: 0s ago
 
@@ -17598,22 +20525,38 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1356.log
 Log output:
 <truncated 64 lines>
-a-3.20:
-      Successfully uninstalled idna-3.20
-  Attempting uninstall: httpcore
-    Found existing installation: httpcore 1.0.9
-    Uninstalling httpcore-1.0.9:
-      Successfully uninstalled httpcore-1.0.9
-  Attempting uninstall: httpx
-    Found existing installation: httpx 0.28.1
-    Uninstalling httpx-0.28.1:
-      Successfully uninstalled httpx-0.28.1
-
-ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
-httpcore2 2.13.1 requires h11>=0.16, but you have h11 0.9.0 which is incompatible.
-httpx2 2.13.1 requires idna>=3.18, but you have idna 2.10 which is incompatible.
-mcp 1.30.0 requires httpx<1.0.0,>=0.27.1, but you have httpx 0.13.3 which is incompatible.
-Successfully installed chardet-3.0.4 googletrans-4.0.0rc1 h11-0.9.0 h2-3.2.0 hpack-3.0.0 hstspreload-2025.1.1 httpcore-0.9.1 httpx-0.13.3 hyperframe-5.2.0 idna-2.10 rfc3986-1.5.0 sniffio-1.3.1
+a-3.20:
+
+      Successfully uninstalled idna-3.20
+
+  Attempting uninstall: httpcore
+
+    Found existing installation: httpcore 1.0.9
+
+    Uninstalling httpcore-1.0.9:
+
+      Successfully uninstalled httpcore-1.0.9
+
+  Attempting uninstall: httpx
+
+    Found existing installation: httpx 0.28.1
+
+    Uninstalling httpx-0.28.1:
+
+      Successfully uninstalled httpx-0.28.1
+
+
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+
+httpcore2 2.13.1 requires h11>=0.16, but you have h11 0.9.0 which is incompatible.
+
+httpx2 2.13.1 requires idna>=3.18, but you have idna 2.10 which is incompatible.
+
+mcp 1.30.0 requires httpx<1.0.0,>=0.27.1, but you have httpx 0.13.3 which is incompatible.
+
+Successfully installed chardet-3.0.4 googletrans-4.0.0rc1 h11-0.9.0 h2-3.2.0 hpack-3.0.0 hstspreload-2025.1.1 httpcore-0.9.1 httpx-0.13.3 hyperframe-5.2.0 idna-2.10 rfc3986-1.5.0 sniffio-1.3.1
+
 
 Last progress: 0s ago
 
@@ -17675,7 +20618,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1372
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1372.log
 Log output:
-Processing video 9bZkp7q19f0 (https://www.youtube.com/watch?v=9bZkp7q19f0)
+Processing video 9bZkp7q19f0 (https://www.youtube.com/watch?v=9bZkp7q19f0)
+
 
 Last progress: 1s ago
 
@@ -18483,7 +21427,8 @@ Total Lines: 2
 Total Bytes: 76
 Showing lines 1 to 2
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9bZkp7q19f0 (https://www.youtube.com/watch?v=9bZkp7q19f0)
+1: Processing video 9bZkp7q19f0 (https://www.youtube.com/watch?v=9bZkp7q19f0)
+
 2: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -19547,20 +22492,34 @@ Total Lines: 15
 Total Bytes: 1299
 Showing lines 1 to 15
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Testing list_transcripts...
-2: list_transcripts error: type object 'YouTubeTranscriptApi' has no attribute 'list_transcripts'
-3: Testing instance list...
-4: instance list error: 
-5: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=dQw4w9WgXcQ! This is most likely caused by:
-6: 
-7: YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-8: - You have done too many requests and your IP has been blocked by YouTube
-9: - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
-10: 
-11: Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-12: 
-13: 
-14: If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+1: Testing list_transcripts...
+
+2: list_transcripts error: type object 'YouTubeTranscriptApi' has no attribute 'list_transcripts'
+
+3: Testing instance list...
+
+4: instance list error: 
+
+5: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=dQw4w9WgXcQ! This is most likely caused by:
+
+6: 
+
+7: YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+
+8: - You have done too many requests and your IP has been blocked by YouTube
+
+9: - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+10: 
+
+11: Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+12: 
+
+13: 
+
+14: If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+
 15: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -19900,7 +22859,8 @@ Total Lines: 2
 Total Bytes: 76
 Showing lines 1 to 2
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9bZkp7q19f0 (https://www.youtube.com/watch?v=9bZkp7q19f0)
+1: Processing video 9bZkp7q19f0 (https://www.youtube.com/watch?v=9bZkp7q19f0)
+
 2: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -20886,12 +23846,18 @@ Total Lines: 7
 Total Bytes: 314
 Showing lines 1 to 7
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
-2: [API fallback] indisponível no ambiente atual
-3: [Audio] falha ao baixar áudio.
-4: Processing video r6X301OYHUo (https://www.youtube.com/watch?v=r6X301OYHUo)
-5: [API fallback] indisponível no ambiente atual
-6: [Audio] falha ao baixar áudio.
+1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
+2: [API fallback] indisponível no ambiente atual
+
+3: [Audio] falha ao baixar áudio.
+
+4: Processing video r6X301OYHUo (https://www.youtube.com/watch?v=r6X301OYHUo)
+
+5: [API fallback] indisponível no ambiente atual
+
+6: [Audio] falha ao baixar áudio.
+
 7: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -20984,11 +23950,16 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1596
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1596.log
 Log output:
-Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
-[API fallback] indisponível no ambiente atual
-[Audio] falha ao baixar áudio.
-Processing video r6X301OYHUo (https://www.youtube.com/watch?v=r6X301OYHUo)
-[API fallback] indisponível no ambiente atual
+Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
+[API fallback] indisponível no ambiente atual
+
+[Audio] falha ao baixar áudio.
+
+Processing video r6X301OYHUo (https://www.youtube.com/watch?v=r6X301OYHUo)
+
+[API fallback] indisponível no ambiente atual
+
 
 Last progress: 3s ago
 
@@ -21247,12 +24218,18 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1613
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1613.log
 Log output:
-Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
-[API fallback] indisponível no ambiente atual
-[Audio] falha ao baixar áudio.
-Processing video r6X301OYHUo (https://www.youtube.com/watch?v=r6X301OYHUo)
-[API fallback] indisponível no ambiente atual
-[Audio] falha ao baixar áudio.
+Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
+[API fallback] indisponível no ambiente atual
+
+[Audio] falha ao baixar áudio.
+
+Processing video r6X301OYHUo (https://www.youtube.com/watch?v=r6X301OYHUo)
+
+[API fallback] indisponível no ambiente atual
+
+[Audio] falha ao baixar áudio.
+
 
 Last progress: 1s ago
 
@@ -22264,7 +25241,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1654
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1654.log
 Log output:
-Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
 
 Last progress: 3s ago
 
@@ -23517,7 +26495,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1699
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1699.log
 Log output:
-[Sucesso] 2 v�deos escritos em C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\youtube_links.json
+[Sucesso] 2 v�deos escritos em C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\youtube_links.json
+
 
 Last progress: 0s ago
 
@@ -23540,7 +26519,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1705
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1705.log
 Log output:
-Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
 
 Last progress: 0s ago
 
@@ -23554,7 +26534,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1705
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1705.log
 Log output:
-Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
 
 Last progress: 2s ago
 
@@ -23569,7 +26550,8 @@ Total Lines: 2
 Total Bytes: 76
 Showing lines 1 to 2
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
 2: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -23625,7 +26607,8 @@ Total Lines: 2
 Total Bytes: 76
 Showing lines 1 to 2
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
 2: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -23735,7 +26718,8 @@ Total Lines: 2
 Total Bytes: 76
 Showing lines 1 to 2
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
 2: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -24184,8 +27168,10 @@ Total Lines: 3
 Total Bytes: 124
 Showing lines 1 to 3
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
-2: [API fallback] indisponível no ambiente atual
+1: Processing video 9VEJ_UqOH1Q (https://www.youtube.com/watch?v=9VEJ_UqOH1Q)
+
+2: [API fallback] indisponível no ambiente atual
+
 3: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -24396,12 +27382,18 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-1778
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1778.log
 Log output:
-
-    Sum
-    ---
-4090451
-
-
+
+
+    Sum
+
+    ---
+
+4090451
+
+
+
+
+
 
 Last progress: 1s ago
 
@@ -28022,21 +31014,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 249 lines>
- [Tentativa 1/3] Baixando 89.85 MB (timeout=300s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_55_F051_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 56! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 57: #F053 01. aula - By @xEistibus ❤️‍🔥 (77.24 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 56 em paralelo...
-   📥 [Tentativa 1/3] Baixando 77.24 MB (timeout=300s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_56_F052_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 57! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 58: #F054 01. aula - By @xEistibus ❤️‍🔥 (96.97 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 57 em paralelo...
-   📥 [Tentativa 1/3] Baixando 96.97 MB (timeout=300s)...
+ [Tentativa 1/3] Baixando 89.85 MB (timeout=300s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_55_F051_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 56! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 57: #F053 01. aula - By @xEistibus ❤️‍🔥 (77.24 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 56 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 77.24 MB (timeout=300s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_56_F052_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 57! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 58: #F054 01. aula - By @xEistibus ❤️‍🔥 (96.97 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 57 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 96.97 MB (timeout=300s)...
+
 
 Last progress: 43s ago
 
@@ -28051,206 +31058,406 @@ Total Lines: 264
 Total Bytes: 17597
 Showing lines 1 to 200
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
-2: 📊 Restam 140 aulas de 157.
-3: 
-4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
-5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
-6: ✅ Whisper pronto!
-7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
-8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
-9: 
-10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
-11: 
-12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
-13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
-14:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_22_F018_01_aula_-_By_xEistibus.md
-15:    🎵 Áudio extraído para Aula 23! Enviando para fila de transcrição.
-16: 
-17: [DOWNLOAD] 📥 Baixando Aula ID 24: #F020 01. aula - By @xEistibus ❤️‍🔥 (46.5 MB)...
-18: 
-19: [WHISPER] ✍️ Transcrevendo Aula ID 23 em paralelo...
-20:    📥 [Tentativa 1/3] Baixando 46.5 MB (timeout=300s)...
-21:    🎵 Áudio extraído para Aula 24! Enviando para fila de transcrição.
-22: 
-23: [DOWNLOAD] 📥 Baixando Aula ID 25: #F021 01. aula - By @xEistibus ❤️‍🔥 (161.36 MB)...
-24:    📥 [Tentativa 1/3] Baixando 161.36 MB (timeout=403s)...
-25:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_23_F019_01_aula_-_By_xEistibus.md
-26: 
-27: [WHISPER] ✍️ Transcrevendo Aula ID 24 em paralelo...
-28:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_24_F020_01_aula_-_By_xEistibus.md
-29:    🎵 Áudio extraído para Aula 25! Enviando para fila de transcrição.
-30: 
-31: [DOWNLOAD] 📥 Baixando Aula ID 26: #F022 01. aula - By @xEistibus ❤️‍🔥 (96.78 MB)...
-32: 
-33: [WHISPER] ✍️ Transcrevendo Aula ID 25 em paralelo...
-34:    📥 [Tentativa 1/3] Baixando 96.78 MB (timeout=300s)...
-35:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_25_F021_01_aula_-_By_xEistibus.md
-36:    🎵 Áudio extraído para Aula 26! Enviando para fila de transcrição.
-37: 
-38: [DOWNLOAD] 📥 Baixando Aula ID 27: #F023 01. aula - By @xEistibus ❤️‍🔥 (197.62 MB)...
-39: 
-40: [WHISPER] ✍️ Transcrevendo Aula ID 26 em paralelo...
-41:    📥 [Tentativa 1/3] Baixando 197.62 MB (timeout=494s)...
-42:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_26_F022_01_aula_-_By_xEistibus.md
-43:    🎵 Áudio extraído para Aula 27! Enviando para fila de transcrição.
-44: 
-45: [DOWNLOAD] 📥 Baixando Aula ID 28: #F024 01. aula - By @xEistibus ❤️‍🔥 (392.73 MB)...
-46: 
-47: [WHISPER] ✍️ Transcrevendo Aula ID 27 em paralelo...
-48:    📥 [Tentativa 1/3] Baixando 392.73 MB (timeout=981s)...
-49:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_27_F023_01_aula_-_By_xEistibus.md
-50:    🎵 Áudio extraído para Aula 28! Enviando para fila de transcrição.
-51: 
-52: [DOWNLOAD] 📥 Baixando Aula ID 29: #F025 01. aula - By @xEistibus ❤️‍🔥 (587.53 MB)...
-53: 
-54: [WHISPER] ✍️ Transcrevendo Aula ID 28 em paralelo...
-55:    📥 [Tentativa 1/3] Baixando 587.53 MB (timeout=1468s)...
-56:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_28_F024_01_aula_-_By_xEistibus.md
-57:    🎵 Áudio extraído para Aula 29! Enviando para fila de transcrição.
-58: 
-59: [DOWNLOAD] 📥 Baixando Aula ID 30: #F026 01. aula - By @xEistibus ❤️‍🔥 (293.4 MB)...
-60: 
-61: [WHISPER] ✍️ Transcrevendo Aula ID 29 em paralelo...
-62:    📥 [Tentativa 1/3] Baixando 293.4 MB (timeout=733s)...
-63:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_29_F025_01_aula_-_By_xEistibus.md
-64:    🎵 Áudio extraído para Aula 30! Enviando para fila de transcrição.
-65: 
-66: [DOWNLOAD] 📥 Baixando Aula ID 31: #F027 01. aula - By @xEistibus ❤️‍🔥 (347.38 MB)...
-67: 
-68: [WHISPER] ✍️ Transcrevendo Aula ID 30 em paralelo...
-69:    📥 [Tentativa 1/3] Baixando 347.38 MB (timeout=868s)...
-70:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_30_F026_01_aula_-_By_xEistibus.md
-71:    🎵 Áudio extraído para Aula 31! Enviando para fila de transcrição.
-72: 
-73: [DOWNLOAD] 📥 Baixando Aula ID 32: #F028 01. aula - By @xEistibus ❤️‍🔥 (118.44 MB)...
-74: 
-75: [WHISPER] ✍️ Transcrevendo Aula ID 31 em paralelo...
-76:    📥 [Tentativa 1/3] Baixando 118.44 MB (timeout=300s)...
-77:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_31_F027_01_aula_-_By_xEistibus.md
-78:    🎵 Áudio extraído para Aula 32! Enviando para fila de transcrição.
-79: 
-80: [DOWNLOAD] 📥 Baixando Aula ID 33: #F029 01. aula - By @xEistibus ❤️‍🔥 (34.99 MB)...
-81: 
-82: [WHISPER] ✍️ Transcrevendo Aula ID 32 em paralelo...
-83:    📥 [Tentativa 1/3] Baixando 34.99 MB (timeout=300s)...
-84:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_32_F028_01_aula_-_By_xEistibus.md
-85:    🎵 Áudio extraído para Aula 33! Enviando para fila de transcrição.
-86: 
-87: [DOWNLOAD] 📥 Baixando Aula ID 34: #F030 01. aula - By @xEistibus ❤️‍🔥 (245.08 MB)...
-88: 
-89: [WHISPER] ✍️ Transcrevendo Aula ID 33 em paralelo...
-90:    📥 [Tentativa 1/3] Baixando 245.08 MB (timeout=612s)...
-91:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_33_F029_01_aula_-_By_xEistibus.md
-92:    🎵 Áudio extraído para Aula 34! Enviando para fila de transcrição.
-93: 
-94: [DOWNLOAD] 📥 Baixando Aula ID 35: #F031 01. aula - By @xEistibus ❤️‍🔥 (141.61 MB)...
-95: 
-96: [WHISPER] ✍️ Transcrevendo Aula ID 34 em paralelo...
-97:    📥 [Tentativa 1/3] Baixando 141.61 MB (timeout=354s)...
-98:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_34_F030_01_aula_-_By_xEistibus.md
-99:    ⚠️ Timeout de 354s atingido no download da aula 35. Retentando...
-100:    📥 [Tentativa 2/3] Baixando 141.61 MB (timeout=354s)...
-101:    🎵 Áudio extraído para Aula 35! Enviando para fila de transcrição.
-102: 
-103: [DOWNLOAD] 📥 Baixando Aula ID 36: #F032 01. aula - By @xEistibus ❤️‍🔥 (389.37 MB)...
-104: 
-105: [WHISPER] ✍️ Transcrevendo Aula ID 35 em paralelo...
-106:    📥 [Tentativa 1/3] Baixando 389.37 MB (timeout=973s)...
-107:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_35_F031_01_aula_-_By_xEistibus.md
-108:    🎵 Áudio extraído para Aula 36! Enviando para fila de transcrição.
-109: 
-110: [DOWNLOAD] 📥 Baixando Aula ID 37: #F033 01. aula - By @xEistibus ❤️‍🔥 (78.9 MB)...
-111: 
-112: [WHISPER] ✍️ Transcrevendo Aula ID 36 em paralelo...
-113:    📥 [Tentativa 1/3] Baixando 78.9 MB (timeout=300s)...
-114:    🎵 Áudio extraído para Aula 37! Enviando para fila de transcrição.
-115: 
-116: [DOWNLOAD] 📥 Baixando Aula ID 38: #F034 01. aula - By @xEistibus ❤️‍🔥 (406.28 MB)...
-117:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_36_F032_01_aula_-_By_xEistibus.md
-118: 
-119: [WHISPER] ✍️ Transcrevendo Aula ID 37 em paralelo...
-120:    📥 [Tentativa 1/3] Baixando 406.28 MB (timeout=1015s)...
-121:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_37_F033_01_aula_-_By_xEistibus.md
-122:    🎵 Áudio extraído para Aula 38! Enviando para fila de transcrição.
-123: 
-124: [DOWNLOAD] 📥 Baixando Aula ID 39: #F035 01. aula - By @xEistibus ❤️‍🔥 (161.99 MB)...
-125: 
-126: [WHISPER] ✍️ Transcrevendo Aula ID 38 em paralelo...
-127:    📥 [Tentativa 1/3] Baixando 161.99 MB (timeout=404s)...
-128:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_38_F034_01_aula_-_By_xEistibus.md
-129:    🎵 Áudio extraído para Aula 39! Enviando para fila de transcrição.
-130: 
-131: [DOWNLOAD] 📥 Baixando Aula ID 40: #F036 01. aula - By @xEistibus ❤️‍🔥 (223.15 MB)...
-132: 
-133: [WHISPER] ✍️ Transcrevendo Aula ID 39 em paralelo...
-134:    📥 [Tentativa 1/3] Baixando 223.15 MB (timeout=557s)...
-135:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_39_F035_01_aula_-_By_xEistibus.md
-136:    🎵 Áudio extraído para Aula 40! Enviando para fila de transcrição.
-137: 
-138: [DOWNLOAD] 📥 Baixando Aula ID 41: #F037 01. aula - By @xEistibus ❤️‍🔥 (255.99 MB)...
-139: 
-140: [WHISPER] ✍️ Transcrevendo Aula ID 40 em paralelo...
-141:    📥 [Tentativa 1/3] Baixando 255.99 MB (timeout=639s)...
-142:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_40_F036_01_aula_-_By_xEistibus.md
-143:    🎵 Áudio extraído para Aula 41! Enviando para fila de transcrição.
-144: 
-145: [DOWNLOAD] 📥 Baixando Aula ID 42: #F038 01. aula - By @xEistibus ❤️‍🔥 (129.0 MB)...
-146: 
-147: [WHISPER] ✍️ Transcrevendo Aula ID 41 em paralelo...
-148:    📥 [Tentativa 1/3] Baixando 129.0 MB (timeout=322s)...
-149:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_41_F037_01_aula_-_By_xEistibus.md
-150:    🎵 Áudio extraído para Aula 42! Enviando para fila de transcrição.
-151: 
-152: [DOWNLOAD] 📥 Baixando Aula ID 43: #F039 01. aula - By @xEistibus ❤️‍🔥 (116.17 MB)...
-153: 
-154: [WHISPER] ✍️ Transcrevendo Aula ID 42 em paralelo...
-155:    📥 [Tentativa 1/3] Baixando 116.17 MB (timeout=300s)...
-156:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_42_F038_01_aula_-_By_xEistibus.md
-157:    🎵 Áudio extraído para Aula 43! Enviando para fila de transcrição.
-158: 
-159: [DOWNLOAD] 📥 Baixando Aula ID 44: #F040 01. aula - By @xEistibus ❤️‍🔥 (150.49 MB)...
-160: 
-161: [WHISPER] ✍️ Transcrevendo Aula ID 43 em paralelo...
-162:    📥 [Tentativa 1/3] Baixando 150.49 MB (timeout=376s)...
-163:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_43_F039_01_aula_-_By_xEistibus.md
-164:    🎵 Áudio extraído para Aula 44! Enviando para fila de transcrição.
-165: 
-166: [DOWNLOAD] 📥 Baixando Aula ID 45: #F041 01. aula - By @xEistibus ❤️‍🔥 (57.48 MB)...
-167: 
-168: [WHISPER] ✍️ Transcrevendo Aula ID 44 em paralelo...
-169:    📥 [Tentativa 1/3] Baixando 57.48 MB (timeout=300s)...
-170: Server closed the connection: [WinError 10054] Foi for�ado o cancelamento de uma conex�o existente pelo host remoto
-171:    ⚠️ Timeout de 300s atingido no download da aula 45. Retentando...
-172:    📥 [Tentativa 2/3] Baixando 57.48 MB (timeout=300s)...
-173:    🎵 Áudio extraído para Aula 45! Enviando para fila de transcrição.
-174: 
-175: [DOWNLOAD] 📥 Baixando Aula ID 46: #F042 01. aula - By @xEistibus ❤️‍🔥 (82.06 MB)...
-176:    📥 [Tentativa 1/3] Baixando 82.06 MB (timeout=300s)...
-177:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_44_F040_01_aula_-_By_xEistibus.md
-178: 
-179: [WHISPER] ✍️ Transcrevendo Aula ID 45 em paralelo...
-180:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_45_F041_01_aula_-_By_xEistibus.md
-181:    🎵 Áudio extraído para Aula 46! Enviando para fila de transcrição.
-182: 
-183: [DOWNLOAD] 📥 Baixando Aula ID 47: #F043 01. aula - By @xEistibus ❤️‍🔥 (50.52 MB)...
-184: 
-185: [WHISPER] ✍️ Transcrevendo Aula ID 46 em paralelo...
-186:    📥 [Tentativa 1/3] Baixando 50.52 MB (timeout=300s)...
-187:    🎵 Áudio extraído para Aula 47! Enviando para fila de transcrição.
-188: 
-189: [DOWNLOAD] 📥 Baixando Aula ID 48: #F044 01. aula - By @xEistibus ❤️‍🔥 (31.51 MB)...
-190:    📥 [Tentativa 1/3] Baixando 31.51 MB (timeout=300s)...
-191:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_46_F042_01_aula_-_By_xEistibus.md
-192: 
-193: [WHISPER] ✍️ Transcrevendo Aula ID 47 em paralelo...
-194:    🎵 Áudio extraído para Aula 48! Enviando para fila de transcrição.
-195: 
-196: [DOWNLOAD] 📥 Baixando Aula ID 49: #F045 01. aula - By @xEistibus ❤️‍🔥 (94.9 MB)...
-197:    📥 [Tentativa 1/3] Baixando 94.9 MB (timeout=300s)...
-198:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_47_F043_01_aula_-_By_xEistibus.md
-199: 
-200: [WHISPER] ✍️ Transcrevendo Aula ID 48 em paralelo...
+1: 🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...
+
+2: 📊 Restam 140 aulas de 157.
+
+3: 
+
+4: [DOWNLOAD] 📥 Baixando Aula ID 22: #F018 01. aula - By @xEistibus ❤️‍🔥 (484.57 MB)...
+
+5: 🧠 Inicializando Whisper BASE Int8 (4 threads)...
+
+6: ✅ Whisper pronto!
+
+7:    📥 [Tentativa 1/3] Baixando 484.57 MB (timeout=1211s)...
+
+8:    🎵 Áudio extraído para Aula 22! Enviando para fila de transcrição.
+
+9: 
+
+10: [DOWNLOAD] 📥 Baixando Aula ID 23: #F019 01. aula - By @xEistibus ❤️‍🔥 (179.66 MB)...
+
+11: 
+
+12: [WHISPER] ✍️ Transcrevendo Aula ID 22 em paralelo...
+
+13:    📥 [Tentativa 1/3] Baixando 179.66 MB (timeout=449s)...
+
+14:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_22_F018_01_aula_-_By_xEistibus.md
+
+15:    🎵 Áudio extraído para Aula 23! Enviando para fila de transcrição.
+
+16: 
+
+17: [DOWNLOAD] 📥 Baixando Aula ID 24: #F020 01. aula - By @xEistibus ❤️‍🔥 (46.5 MB)...
+
+18: 
+
+19: [WHISPER] ✍️ Transcrevendo Aula ID 23 em paralelo...
+
+20:    📥 [Tentativa 1/3] Baixando 46.5 MB (timeout=300s)...
+
+21:    🎵 Áudio extraído para Aula 24! Enviando para fila de transcrição.
+
+22: 
+
+23: [DOWNLOAD] 📥 Baixando Aula ID 25: #F021 01. aula - By @xEistibus ❤️‍🔥 (161.36 MB)...
+
+24:    📥 [Tentativa 1/3] Baixando 161.36 MB (timeout=403s)...
+
+25:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_23_F019_01_aula_-_By_xEistibus.md
+
+26: 
+
+27: [WHISPER] ✍️ Transcrevendo Aula ID 24 em paralelo...
+
+28:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_24_F020_01_aula_-_By_xEistibus.md
+
+29:    🎵 Áudio extraído para Aula 25! Enviando para fila de transcrição.
+
+30: 
+
+31: [DOWNLOAD] 📥 Baixando Aula ID 26: #F022 01. aula - By @xEistibus ❤️‍🔥 (96.78 MB)...
+
+32: 
+
+33: [WHISPER] ✍️ Transcrevendo Aula ID 25 em paralelo...
+
+34:    📥 [Tentativa 1/3] Baixando 96.78 MB (timeout=300s)...
+
+35:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_25_F021_01_aula_-_By_xEistibus.md
+
+36:    🎵 Áudio extraído para Aula 26! Enviando para fila de transcrição.
+
+37: 
+
+38: [DOWNLOAD] 📥 Baixando Aula ID 27: #F023 01. aula - By @xEistibus ❤️‍🔥 (197.62 MB)...
+
+39: 
+
+40: [WHISPER] ✍️ Transcrevendo Aula ID 26 em paralelo...
+
+41:    📥 [Tentativa 1/3] Baixando 197.62 MB (timeout=494s)...
+
+42:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_26_F022_01_aula_-_By_xEistibus.md
+
+43:    🎵 Áudio extraído para Aula 27! Enviando para fila de transcrição.
+
+44: 
+
+45: [DOWNLOAD] 📥 Baixando Aula ID 28: #F024 01. aula - By @xEistibus ❤️‍🔥 (392.73 MB)...
+
+46: 
+
+47: [WHISPER] ✍️ Transcrevendo Aula ID 27 em paralelo...
+
+48:    📥 [Tentativa 1/3] Baixando 392.73 MB (timeout=981s)...
+
+49:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_27_F023_01_aula_-_By_xEistibus.md
+
+50:    🎵 Áudio extraído para Aula 28! Enviando para fila de transcrição.
+
+51: 
+
+52: [DOWNLOAD] 📥 Baixando Aula ID 29: #F025 01. aula - By @xEistibus ❤️‍🔥 (587.53 MB)...
+
+53: 
+
+54: [WHISPER] ✍️ Transcrevendo Aula ID 28 em paralelo...
+
+55:    📥 [Tentativa 1/3] Baixando 587.53 MB (timeout=1468s)...
+
+56:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_28_F024_01_aula_-_By_xEistibus.md
+
+57:    🎵 Áudio extraído para Aula 29! Enviando para fila de transcrição.
+
+58: 
+
+59: [DOWNLOAD] 📥 Baixando Aula ID 30: #F026 01. aula - By @xEistibus ❤️‍🔥 (293.4 MB)...
+
+60: 
+
+61: [WHISPER] ✍️ Transcrevendo Aula ID 29 em paralelo...
+
+62:    📥 [Tentativa 1/3] Baixando 293.4 MB (timeout=733s)...
+
+63:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_29_F025_01_aula_-_By_xEistibus.md
+
+64:    🎵 Áudio extraído para Aula 30! Enviando para fila de transcrição.
+
+65: 
+
+66: [DOWNLOAD] 📥 Baixando Aula ID 31: #F027 01. aula - By @xEistibus ❤️‍🔥 (347.38 MB)...
+
+67: 
+
+68: [WHISPER] ✍️ Transcrevendo Aula ID 30 em paralelo...
+
+69:    📥 [Tentativa 1/3] Baixando 347.38 MB (timeout=868s)...
+
+70:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_30_F026_01_aula_-_By_xEistibus.md
+
+71:    🎵 Áudio extraído para Aula 31! Enviando para fila de transcrição.
+
+72: 
+
+73: [DOWNLOAD] 📥 Baixando Aula ID 32: #F028 01. aula - By @xEistibus ❤️‍🔥 (118.44 MB)...
+
+74: 
+
+75: [WHISPER] ✍️ Transcrevendo Aula ID 31 em paralelo...
+
+76:    📥 [Tentativa 1/3] Baixando 118.44 MB (timeout=300s)...
+
+77:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_31_F027_01_aula_-_By_xEistibus.md
+
+78:    🎵 Áudio extraído para Aula 32! Enviando para fila de transcrição.
+
+79: 
+
+80: [DOWNLOAD] 📥 Baixando Aula ID 33: #F029 01. aula - By @xEistibus ❤️‍🔥 (34.99 MB)...
+
+81: 
+
+82: [WHISPER] ✍️ Transcrevendo Aula ID 32 em paralelo...
+
+83:    📥 [Tentativa 1/3] Baixando 34.99 MB (timeout=300s)...
+
+84:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_32_F028_01_aula_-_By_xEistibus.md
+
+85:    🎵 Áudio extraído para Aula 33! Enviando para fila de transcrição.
+
+86: 
+
+87: [DOWNLOAD] 📥 Baixando Aula ID 34: #F030 01. aula - By @xEistibus ❤️‍🔥 (245.08 MB)...
+
+88: 
+
+89: [WHISPER] ✍️ Transcrevendo Aula ID 33 em paralelo...
+
+90:    📥 [Tentativa 1/3] Baixando 245.08 MB (timeout=612s)...
+
+91:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_33_F029_01_aula_-_By_xEistibus.md
+
+92:    🎵 Áudio extraído para Aula 34! Enviando para fila de transcrição.
+
+93: 
+
+94: [DOWNLOAD] 📥 Baixando Aula ID 35: #F031 01. aula - By @xEistibus ❤️‍🔥 (141.61 MB)...
+
+95: 
+
+96: [WHISPER] ✍️ Transcrevendo Aula ID 34 em paralelo...
+
+97:    📥 [Tentativa 1/3] Baixando 141.61 MB (timeout=354s)...
+
+98:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_34_F030_01_aula_-_By_xEistibus.md
+
+99:    ⚠️ Timeout de 354s atingido no download da aula 35. Retentando...
+
+100:    📥 [Tentativa 2/3] Baixando 141.61 MB (timeout=354s)...
+
+101:    🎵 Áudio extraído para Aula 35! Enviando para fila de transcrição.
+
+102: 
+
+103: [DOWNLOAD] 📥 Baixando Aula ID 36: #F032 01. aula - By @xEistibus ❤️‍🔥 (389.37 MB)...
+
+104: 
+
+105: [WHISPER] ✍️ Transcrevendo Aula ID 35 em paralelo...
+
+106:    📥 [Tentativa 1/3] Baixando 389.37 MB (timeout=973s)...
+
+107:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_35_F031_01_aula_-_By_xEistibus.md
+
+108:    🎵 Áudio extraído para Aula 36! Enviando para fila de transcrição.
+
+109: 
+
+110: [DOWNLOAD] 📥 Baixando Aula ID 37: #F033 01. aula - By @xEistibus ❤️‍🔥 (78.9 MB)...
+
+111: 
+
+112: [WHISPER] ✍️ Transcrevendo Aula ID 36 em paralelo...
+
+113:    📥 [Tentativa 1/3] Baixando 78.9 MB (timeout=300s)...
+
+114:    🎵 Áudio extraído para Aula 37! Enviando para fila de transcrição.
+
+115: 
+
+116: [DOWNLOAD] 📥 Baixando Aula ID 38: #F034 01. aula - By @xEistibus ❤️‍🔥 (406.28 MB)...
+
+117:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_36_F032_01_aula_-_By_xEistibus.md
+
+118: 
+
+119: [WHISPER] ✍️ Transcrevendo Aula ID 37 em paralelo...
+
+120:    📥 [Tentativa 1/3] Baixando 406.28 MB (timeout=1015s)...
+
+121:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_37_F033_01_aula_-_By_xEistibus.md
+
+122:    🎵 Áudio extraído para Aula 38! Enviando para fila de transcrição.
+
+123: 
+
+124: [DOWNLOAD] 📥 Baixando Aula ID 39: #F035 01. aula - By @xEistibus ❤️‍🔥 (161.99 MB)...
+
+125: 
+
+126: [WHISPER] ✍️ Transcrevendo Aula ID 38 em paralelo...
+
+127:    📥 [Tentativa 1/3] Baixando 161.99 MB (timeout=404s)...
+
+128:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_38_F034_01_aula_-_By_xEistibus.md
+
+129:    🎵 Áudio extraído para Aula 39! Enviando para fila de transcrição.
+
+130: 
+
+131: [DOWNLOAD] 📥 Baixando Aula ID 40: #F036 01. aula - By @xEistibus ❤️‍🔥 (223.15 MB)...
+
+132: 
+
+133: [WHISPER] ✍️ Transcrevendo Aula ID 39 em paralelo...
+
+134:    📥 [Tentativa 1/3] Baixando 223.15 MB (timeout=557s)...
+
+135:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_39_F035_01_aula_-_By_xEistibus.md
+
+136:    🎵 Áudio extraído para Aula 40! Enviando para fila de transcrição.
+
+137: 
+
+138: [DOWNLOAD] 📥 Baixando Aula ID 41: #F037 01. aula - By @xEistibus ❤️‍🔥 (255.99 MB)...
+
+139: 
+
+140: [WHISPER] ✍️ Transcrevendo Aula ID 40 em paralelo...
+
+141:    📥 [Tentativa 1/3] Baixando 255.99 MB (timeout=639s)...
+
+142:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_40_F036_01_aula_-_By_xEistibus.md
+
+143:    🎵 Áudio extraído para Aula 41! Enviando para fila de transcrição.
+
+144: 
+
+145: [DOWNLOAD] 📥 Baixando Aula ID 42: #F038 01. aula - By @xEistibus ❤️‍🔥 (129.0 MB)...
+
+146: 
+
+147: [WHISPER] ✍️ Transcrevendo Aula ID 41 em paralelo...
+
+148:    📥 [Tentativa 1/3] Baixando 129.0 MB (timeout=322s)...
+
+149:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_41_F037_01_aula_-_By_xEistibus.md
+
+150:    🎵 Áudio extraído para Aula 42! Enviando para fila de transcrição.
+
+151: 
+
+152: [DOWNLOAD] 📥 Baixando Aula ID 43: #F039 01. aula - By @xEistibus ❤️‍🔥 (116.17 MB)...
+
+153: 
+
+154: [WHISPER] ✍️ Transcrevendo Aula ID 42 em paralelo...
+
+155:    📥 [Tentativa 1/3] Baixando 116.17 MB (timeout=300s)...
+
+156:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_42_F038_01_aula_-_By_xEistibus.md
+
+157:    🎵 Áudio extraído para Aula 43! Enviando para fila de transcrição.
+
+158: 
+
+159: [DOWNLOAD] 📥 Baixando Aula ID 44: #F040 01. aula - By @xEistibus ❤️‍🔥 (150.49 MB)...
+
+160: 
+
+161: [WHISPER] ✍️ Transcrevendo Aula ID 43 em paralelo...
+
+162:    📥 [Tentativa 1/3] Baixando 150.49 MB (timeout=376s)...
+
+163:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_43_F039_01_aula_-_By_xEistibus.md
+
+164:    🎵 Áudio extraído para Aula 44! Enviando para fila de transcrição.
+
+165: 
+
+166: [DOWNLOAD] 📥 Baixando Aula ID 45: #F041 01. aula - By @xEistibus ❤️‍🔥 (57.48 MB)...
+
+167: 
+
+168: [WHISPER] ✍️ Transcrevendo Aula ID 44 em paralelo...
+
+169:    📥 [Tentativa 1/3] Baixando 57.48 MB (timeout=300s)...
+
+170: Server closed the connection: [WinError 10054] Foi for�ado o cancelamento de uma conex�o existente pelo host remoto
+
+171:    ⚠️ Timeout de 300s atingido no download da aula 45. Retentando...
+
+172:    📥 [Tentativa 2/3] Baixando 57.48 MB (timeout=300s)...
+
+173:    🎵 Áudio extraído para Aula 45! Enviando para fila de transcrição.
+
+174: 
+
+175: [DOWNLOAD] 📥 Baixando Aula ID 46: #F042 01. aula - By @xEistibus ❤️‍🔥 (82.06 MB)...
+
+176:    📥 [Tentativa 1/3] Baixando 82.06 MB (timeout=300s)...
+
+177:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_44_F040_01_aula_-_By_xEistibus.md
+
+178: 
+
+179: [WHISPER] ✍️ Transcrevendo Aula ID 45 em paralelo...
+
+180:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_45_F041_01_aula_-_By_xEistibus.md
+
+181:    🎵 Áudio extraído para Aula 46! Enviando para fila de transcrição.
+
+182: 
+
+183: [DOWNLOAD] 📥 Baixando Aula ID 47: #F043 01. aula - By @xEistibus ❤️‍🔥 (50.52 MB)...
+
+184: 
+
+185: [WHISPER] ✍️ Transcrevendo Aula ID 46 em paralelo...
+
+186:    📥 [Tentativa 1/3] Baixando 50.52 MB (timeout=300s)...
+
+187:    🎵 Áudio extraído para Aula 47! Enviando para fila de transcrição.
+
+188: 
+
+189: [DOWNLOAD] 📥 Baixando Aula ID 48: #F044 01. aula - By @xEistibus ❤️‍🔥 (31.51 MB)...
+
+190:    📥 [Tentativa 1/3] Baixando 31.51 MB (timeout=300s)...
+
+191:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_46_F042_01_aula_-_By_xEistibus.md
+
+192: 
+
+193: [WHISPER] ✍️ Transcrevendo Aula ID 47 em paralelo...
+
+194:    🎵 Áudio extraído para Aula 48! Enviando para fila de transcrição.
+
+195: 
+
+196: [DOWNLOAD] 📥 Baixando Aula ID 49: #F045 01. aula - By @xEistibus ❤️‍🔥 (94.9 MB)...
+
+197:    📥 [Tentativa 1/3] Baixando 94.9 MB (timeout=300s)...
+
+198:    🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_47_F043_01_aula_-_By_xEistibus.md
+
+199: 
+
+200: [WHISPER] ✍️ Transcrevendo Aula ID 48 em paralelo...
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -29797,48 +33004,90 @@ Completed At: 2026-10-18T10:58:57-03:00
 
 The command exited with code 1.
 Output:
-No linha:1 caractere:70
-+ ... ers\marco\AppData\Local\Programs\Python\Python312\python.exe - <<'PY'
-+                                                                     ~
-Especificação de arquivo ausente após o operador de redirecionamento.
-No linha:1 caractere:69
-+ ... ers\marco\AppData\Local\Programs\Python\Python312\python.exe - <<'PY'
-+                                                                    ~
-Operador '<' reservado para uso futuro.
-No linha:1 caractere:70
-+ ... ers\marco\AppData\Local\Programs\Python\Python312\python.exe - <<'PY'
-+                                                                     ~
-Operador '<' reservado para uso futuro.
-No linha:3 caractere:4
-+ for vid in ['9VEJ_UqOH1Q', 'r6X301OYHUo']:
-+    ~
-'(' de abertura ausente após a palavra-chave 'for'.
-No linha:6 caractere:7
-+     if not vtt_path.exists():
-+       ~
-'(' ausente após 'if' na instrução if.
-No linha:6 caractere:28
-+     if not vtt_path.exists():
-+                            ~
-Uma expressão era esperada após '('.
-No linha:7 caractere:43
-+         print(f'VTT not found: {vtt_path}', file=sys.stderr)
-+                                           ~
-Argumento ausente na lista de parâmetros.
-No linha:10 caractere:8
-+     for line in vtt_path.read_text(encoding='utf-8').splitlines():
-+        ~
-'(' de abertura ausente após a palavra-chave 'for'.
-No linha:11 caractere:11
-+         if '-->' in line or line.startswith('WEBVTT') or line.startsw ...
-+           ~
-'(' ausente após 'if' na instrução if.
-No linha:11 caractere:18
-+         if '-->' in line or line.startswith('WEBVTT') or line.startsw ...
-+                  ~~
-Token 'in' inesperado na expressão ou instrução.
-Nem todos os erros de análise foram indicados.  Corrija os erros indicados e tente de novo.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+No linha:1 caractere:70
+
++ ... ers\marco\AppData\Local\Programs\Python\Python312\python.exe - <<'PY'
+
++                                                                     ~
+
+Especificação de arquivo ausente após o operador de redirecionamento.
+
+No linha:1 caractere:69
+
++ ... ers\marco\AppData\Local\Programs\Python\Python312\python.exe - <<'PY'
+
++                                                                    ~
+
+Operador '<' reservado para uso futuro.
+
+No linha:1 caractere:70
+
++ ... ers\marco\AppData\Local\Programs\Python\Python312\python.exe - <<'PY'
+
++                                                                     ~
+
+Operador '<' reservado para uso futuro.
+
+No linha:3 caractere:4
+
++ for vid in ['9VEJ_UqOH1Q', 'r6X301OYHUo']:
+
++    ~
+
+'(' de abertura ausente após a palavra-chave 'for'.
+
+No linha:6 caractere:7
+
++     if not vtt_path.exists():
+
++       ~
+
+'(' ausente após 'if' na instrução if.
+
+No linha:6 caractere:28
+
++     if not vtt_path.exists():
+
++                            ~
+
+Uma expressão era esperada após '('.
+
+No linha:7 caractere:43
+
++         print(f'VTT not found: {vtt_path}', file=sys.stderr)
+
++                                           ~
+
+Argumento ausente na lista de parâmetros.
+
+No linha:10 caractere:8
+
++     for line in vtt_path.read_text(encoding='utf-8').splitlines():
+
++        ~
+
+'(' de abertura ausente após a palavra-chave 'for'.
+
+No linha:11 caractere:11
+
++         if '-->' in line or line.startswith('WEBVTT') or line.startsw ...
+
++           ~
+
+'(' ausente após 'if' na instrução if.
+
+No linha:11 caractere:18
+
++         if '-->' in line or line.startswith('WEBVTT') or line.startsw ...
+
++                  ~~
+
+Token 'in' inesperado na expressão ou instrução.
+
+Nem todos os erros de análise foram indicados.  Corrija os erros indicados e tente de novo.
+
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+
     + FullyQualifiedErrorId : MissingFileSpecification
 
 ---
@@ -30013,12 +33262,18 @@ Completed At: 2026-10-18T11:02:45-03:00
 
 The command exited with code 1.
 Output:
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\convert_vtt_to_md.py", line 60, in <module>
-    print(f"\u2705 Criado: {md_path} ({len(words)} palavras)")
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\convert_vtt_to_md.py", line 60, in <module>
+
+    print(f"\u2705 Criado: {md_path} ({len(words)} palavras)")
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
 
 ---
@@ -30051,7 +33306,8 @@ Completed At: 2026-10-18T11:03:11-03:00
 
 The command exited with code 0.
 Output:
-✅ Criado: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube\9VEJ_UqOH1Q.pt.md (2543 palavras)
+✅ Criado: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube\9VEJ_UqOH1Q.pt.md (2543 palavras)
+
 ✅ Criado: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube\r6X301OYHUo.pt.md (3006 palavras)
 
 ---
@@ -30071,71 +33327,136 @@ Total Lines: 66
 Total Bytes: 13400
 Showing lines 1 to 66
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # Transcrição – 9VEJ_UqOH1Q
-2: 
-3: salve rapaziada aqui é o Raian Santos direto de um quarto de hotel em Hollywood na Califórnia e no dia de hoje eu quero ã compartilhar com vocês algo que ã em anos passados Eu apenas compartilharia mediante a um pagamento de R 500 sei lá R 1000 através do clube do livro Como eu dei saída fiscal do Brasil eu não faturo mais serviço no Brasil não tenho mais empresa no Brasil eu não tenho como te cobrar esse
-4: 
-5: dinheiro e e eu estou numa fase de de entrega de energias boas ao mundo então eu vou compartilhar com você os Quantos foram C e 103 livros que eu li barra ouvi no ano de 2024 Ok e vou passar a lista para você a maioria dos livros foi em inglês eu leio inglês eu escuto livro em inglês alguns deles TM versão em português eh e eu vou parando a lista para tipo falar assim ó ó Opa
-6: 
-7: esse aqui é [__] esse aqui eu recomendo por causa disso Disso disso beleza bom quero lembrar você que a maneira mais barata para ficar rico é lendo livros Ok primeiro de tudo ninguém lê se você lê você está à frente dos seus competidores OK e eu como um exímio vendedor de curso um dos ma vendedores de curso da história do Brasil eu digo para você que comprar livro ele te traz um custo benefício 10 vezes maior
-8: 
-9: do que comprar curso porque nada mais nada menos que o curso é o livro de quem é preguiçoso o curso é o livro de quem não tem paciência de quem não lê por exemplo cara uns anos atrás o Érico Rocha vendia a sua fórmula de lançamento por R 7000 sendo que se a pessoa comprasse o livro product launch formula do Jeff Walker em inglês por5 e aprender a mesma coisa com as mesmas lições Qual a diferença
-10: 
-11: entre um e o outro um é inteligente Porque fala inglês e o outro só fala português burro dois um ã preferiu pagar 7000 e o outro pagou 20 ok então cara toda vez que alguém chegar aqui pro Raian e perguntar assim Raian Qual é o conselho que você daria para um jovem de 17 anos Leia livros eu falo assim leia meus 11 Livros mas cara eu sei que muita gente aí e não quer dar o braço
-12: 
-13: a torcer pela genialidade deste negro que vos fala e não não não quero quero ler livro seu não recomenda outros livros aí então ao invés de eu falar assim leia os 11 livros do Ryan cara Leia livros vamos passar hã vamos passar aqui a lista um accidental super Power que Já começamos aqui com pé na porta um dos melhores livros de geopolítica já escritos dental super Power acho que é Peter Zan É sobre o porque os
-14: 
-15: Estados Unidos é tão [__] e a o principal argumento dele é a natureza é o relevo ah são os dois oceanos é o tamanho são as planices é o rio Mississippi é o clima então se você gosta de geopolítica e gosta de Estados Unidos Leia accidental superp dois i hate the Ivy League de Malcom gladow que é um excelente livro que fala sobre elitismo e eu me eu me identifiquei muito porque eu boto o pau na
-16: 
-17: mesa dizendo ó eu sou [__] eu fui pra League só que ao mesmo tempo eu chuto a League Porque pelos mesmos argumentos que o malc gladwell fala no livro Lembrando que o malc gladwell é o cara que escreveu outliers Forest de série que é um senhor livro excelente um dos melhores que ela já li na minha vida três manual do Guerreiro da Luz Ah eu quero avisar aqui que olha só eh tem livros que eu li
-18: 
-19: duas vezes no ano eu conto como dois livros Ah mas não é [__] tipo eh vamos dizer que o Gabi Gol fez dois gols de pênalti não conta como um gol Só conta como dois gols bom manual do Guerreiro da Luz Paulo Coelho cara esse livro aqui eu li umas 80 vezes na minha vida desde 2014 e é impressionante como toda vez que eu leio eu vejo eu entendo algo novo quatro Pai Rico Pai Pobre cinco
-20: 
-21: ah lei e 22 leis imutáveis do marketing que é um outro livraço de 6 Men search for meaning de Victor Frank 7 curso prático de umbanda eu tava eu tava querendo aprender sobre or [__] baixei um audiolivro sobre umbanda o The four agreements Breaking Twitter de Ben nck cara eu li alguns livros sobre a tomada do Twitter pelo el musk 10 o dom Supremo 11 Atlas of Happiness 12 buying Disney World livraço muito bom muito muito
-22: 
-23: bom tanto storytelling quanto conteúdo e a segunda metade do livro é uma aula de rede social de marketing digital posicionamento engajamento é cara é uma obra prima esse livro do DB zeran estamos no 13 14 surviving to drive que é o livro do gunter Steiner da que aparece na série da da Fórmula 1 Esse ano também Li alguns livros sobre Fórmula 1 tá 15 1808 Laurentino Gomes obra prima 1822 a Laurentino Gomes Não é tão bom
-24: 
-25: quanto 1808 Ok 17 outro livraço você aguenta ser feliz de Zang guanis e um doutor psiquiatra lá dele esqueci o nome do psiquiatra 18 Magical Faith do Joseph Murphy ponto e vírgula cara no ano de 2015 para 16 eu decidi que eu ia ficar rico então eu consumia áudios e livros do Joseph Murphy todo santo dia tem uma porrada eh média fe foi um que eu peguei para reler 19 sete leis espirituais sucesso de de Pac
-26: 
-27: show PR 20 bumerangue de Michael Lewis Michael Lewis é o cara que que escreveu o roteiro do filme lá do Brad Pit do Beisebol e também do Big short que é a grande aposta e também do daquele negão do futebol americano com a Sandra Bullock Sonho Possível e esse esse livro bumerangue é o que me inspirou lá em 2012 que ele escreveu esse livro 2013 a escrever os meus livros de viagem tipo ousadia negro na Rússia
-28: 
-29: hã classe econômica Europa comunista E por aí vai 21 eu botei aqui Nelson Mota mas eu esqueci o nome da autobiografia do Nelson Mota esqueci o nome dessa [__] que é um outro livraço 22 Family re de Billy Bush que é sobre a história da família da Budweiser hauser Bush que agora é 23 Bad Mormon 24 political tribes da ua 25 a friendly beginner gu to stoicism livro de stoicismo 26 positioning de 27 O Alquimista mesma
-30: 
-31: coisa do Guerreiro da luz já li 100 vezes toda vez que eu leio vem algo novo 28 f de a cara a é o meu escritor Favorito de marketing tá Eu já eu já falei sobre ele no 26 positioning no 28 e no 5 as 22 leis imutáveis do marketing 29 the PR Daniel outro livraço na verdade para você que gosta de petróleo geopolítica leia os livros de Daniel yer sabe muito sobre Oriente Médio 30 o
-32: 
-33: Arqueiro de Paulo Coelho 31 Skin the game de ncolas taleb 32 escravidão parte Laurentino Gomes 33889 de Laurentino Gomes 34 escravidão parte 2 Laurentino Gomes 35 escravidão parte 3 de Laurentino Gomes meu escritor brasileiro favorito daid da atualidade é Um empate triplo entre Paulo Coelho Laurentino Gomes e Nelson mon Paramos no 36 kur Wagner livro sobre o Twitter a tomada do Twitter pelo Elon musk ã 37 the new map Daniel yergin petróleo 38 Eclesiastes E aí
-34: 
-35: cara eu posso até tá roubando Ok mas eu interpreto a Bíblia como um livro cada livro então se você leu a Bíblia inteira esse ano você leu 73 livros pode ser roubalheira ou não mas cara a contagem é minha então [__] Lembrando que se você ler ã todos os livros do Harry Potter você leu sei lá oito livros você não leu um só que é Harry Potter é igual a Bíblia os livros são independentes tá e
-36: 
-37: eu faço questão de pegar um por um com com as os rodapés de um por um tipo é até em livros separados fisicamente livros separados até recomendo para você se você tem uma dificuldade aí de ler a Bíblia você compra livro por livro separado aí vai ser livro dessa grossura você vai matando um por um bom 38 Eclesiastes 39 li pela segunda vez the setup 40 profano feminino de nessan alita e 41 é o segundo livro
-38: 
-39: de nessan alita que eu esqueci de escrever aqui eu só botei nessan alita 42 1 milhão de Raian Santos ó e aí ó 42 foi em março tá em março quando eu lancei o 1 Milhão no meu aniversário eu já tava no meu 42º livro Por que isso porque antes de eu escrever livro eu passo numa maratona de ler ler ler ler até que eu fico assim tipo esgotado assim de ler coisa dos outr que eu
-40: 
-41: preciso botar para fora a minha arte então é uma técnica que eu faço tá antes de qualquer livro que eu tô escrevendo eu faço uma maratona de ler livro dos outros tipo um por dia talvez 1 e meio por dia vamos voltar aqui 43 cara aqui já veio uma descoberta muito boa do meu ano que foi a descoberta de Aaron clar é um escritor meio redp e E aí 43 a World Without Man cara livro machista
-42: 
-43: para [__] excelente esse livro 44 the Curse of que o o a maldição de ter que alto 45 Tim Maya vale tudo dos melhores livros que eu já li na minha vida essa deve ser a quarta vez que eu leio ele Tim vale tudo é escrito pelo Nelson Mota 46 Law of numbers de Aaron clary mais um do Aaron clar 47 Slow productivity de C Newport que era um dos meus escritores favoritos quando era pobre 2014
-44: 
-45: 2015 foi ele que fez work 48 mais uma vez the new map de Daniel yergin 49 Black Men's guide out of poverty de Aaron clar 50 enjoy the the cline de Aaron clar 51 a história dos Estados Unidos de Leandro carnal 52 o dom Supremo Paulo coelho 53 de absent super Power de Peter Zan essa aí é a é a continuação do do livro Um lá accidental super Power 54 Coronado High 55 Club King 56 Price
-46: 
-47: in Beauty de Ashley mirs já falei aqui no canal algumas vezes é um livro sobre a indústria de modelagem basicamente ela escreveu uma tese de doutorado que virou um livro de 200 páginas explicando que modelo é [__] e ela era modelo antes de virar acadêmica interessante socióloga ela 57 mais uma vez de cu pra lua Esse é o livro que eu tinha colocado aqui como Nelson Mota de de cu pra lua 58 Down with the system
-48: 
-49: de Serge tunken que é o biografia do System avad Down 61 não 60 nessan alita como lidar com com mulheres não 60 59 é esse 60 out LGE Malcon gladwell 61 My Body Emily rakowski 62 What went wrong with capitalism de rir charma 63 professional Idiot idiota profissional de stevel dos melhores livros da minha vida 64 How not to Become a Millenium 65 propaganda de Edward bern 66 I am Zlatan de Zlatan Ibrahimovic 67 the formula
-50: 
-51: sobre sobre a a evolução da Fórmula 1 livraço também 68 the collapse of yugoslavia de elister 69 a Brief History of Portugal 70 Million Weekend de Noah kagan que o que o ã até gravei um vídeo sobre esse livro que pro pessoal que tá começando no marketing digital em qualquer coisa digital Leia esse livro 71 trillion doar Coach 72 Steve Car que é a biografia do técnico Steve Car do do Golden State Warriors que ganhou Cinco
-52: 
-53: Anéis com Chicago Bulls e mais dois com Santo Antonio Spurs e o pai dele foi assassinado no Líbano porque ele era o presidente da da a Universidade americana de Beirut durante a a revolução lá mataram o pai dele 73 Revenge the tipping Point de Marcon gladwell 74 livraço remember the time sobre os últimos dias de Michael Jackson escritos pelos seguranças dele 75 crud World sobre petróleo interessante o livro também aí aqui ó do 76 a 81
-54: 
-55: foi só a Bíblia ó Gênesis Êxodo Levítico números deuteron Josué tá seis livros diferentes naquela técnica lá que eu que eu te ensinei compra um por um não compra a Bíblia grossona não que que aquilo vai te assustar 82 o negócio de Jair de Juliana dalpiva 83 na raça excelente livro do CEO da XP Guilherme benchimol muito bom livro 84 Red notice também livraço sobre o primeiro investidor ocidental a colocar dinheiro na Rússia depois da queda
-56: 
-57: da União Soviética Bill brother 85 foi o livro da continuação que já não é tão bom Freezing Order de Bill brother 86 learn Germany in your 87 não posso falar o nome desse livro porque é de um cara que tem um bigode ele veio da Áustria e ele foi expulso da academia lá de de pintores para quem é bom entendedor minha palavra baixa L esse livro sim 88 dem menio mais um livro de Aaron clar 89
-58: 
-59: o que vi dos presidentes Cristiana Lobo 90 livraço o futebol explica o Brasil Marcos gutterman 91 why not de Raquel landin que é sobre os escândalos da JBS freeb 92 Love d neighbor de Peter mass 93 a mais breve história da Europa 94 de novo manual do Guerreiro da luz e aí 95 a 97 são os livros de Wallace Wats que o principal deles é a ciência de ficar rico que é outro livro que na época
-60: 
-61: eu era pobre eu lia praticamente todo dia assim como Joseph Murphy e eu recomendo para todo mundo que quer ficar rico também os dois outros de Wallace Wats não são tão bons Science of Health Science of Being great 98 the nines ch closer Man 99 Heads in beds que é tipo é escrito por um ministra de hotel falando do submundo dos hotéis e eu cara praticamente vivo em hotel eu me identifiquei muito com esse com esse
-62: 
-63: livro cara número 100 é um livraço saudi Inc que conta a história do país Arábia Saudita do ponto de vista colonizador que foi americano do petróleo e a sal de aranco que é a principal petroleira do mundo nada mais é que uma filha das grandes petroleiras dos Estados Unidos Standard Oil of California Standard Oil of pennsylvania que é basicamente tchaco Texaco chevron exon 102 livro do house sers 101 Elon musk de Walter Zon e 103 Green
-64: 
-65: Light de Matthew mccon bom preciso de uma aguinha aqui para [__] eu tô H 20 minutos falando sem pausa então tá aí ah os livros que eu li no ano de 2024 e excepcionalmente agora eu vou deixar os comentários abertos por quê Porque eu estou aceitando recomendações de livr de vocês Feliz Ano Novo estamos junto é só o começo n
+1: # Transcrição – 9VEJ_UqOH1Q
+
+2: 
+
+3: salve rapaziada aqui é o Raian Santos direto de um quarto de hotel em Hollywood na Califórnia e no dia de hoje eu quero ã compartilhar com vocês algo que ã em anos passados Eu apenas compartilharia mediante a um pagamento de R 500 sei lá R 1000 através do clube do livro Como eu dei saída fiscal do Brasil eu não faturo mais serviço no Brasil não tenho mais empresa no Brasil eu não tenho como te cobrar esse
+
+4: 
+
+5: dinheiro e e eu estou numa fase de de entrega de energias boas ao mundo então eu vou compartilhar com você os Quantos foram C e 103 livros que eu li barra ouvi no ano de 2024 Ok e vou passar a lista para você a maioria dos livros foi em inglês eu leio inglês eu escuto livro em inglês alguns deles TM versão em português eh e eu vou parando a lista para tipo falar assim ó ó Opa
+
+6: 
+
+7: esse aqui é [__] esse aqui eu recomendo por causa disso Disso disso beleza bom quero lembrar você que a maneira mais barata para ficar rico é lendo livros Ok primeiro de tudo ninguém lê se você lê você está à frente dos seus competidores OK e eu como um exímio vendedor de curso um dos ma vendedores de curso da história do Brasil eu digo para você que comprar livro ele te traz um custo benefício 10 vezes maior
+
+8: 
+
+9: do que comprar curso porque nada mais nada menos que o curso é o livro de quem é preguiçoso o curso é o livro de quem não tem paciência de quem não lê por exemplo cara uns anos atrás o Érico Rocha vendia a sua fórmula de lançamento por R 7000 sendo que se a pessoa comprasse o livro product launch formula do Jeff Walker em inglês por5 e aprender a mesma coisa com as mesmas lições Qual a diferença
+
+10: 
+
+11: entre um e o outro um é inteligente Porque fala inglês e o outro só fala português burro dois um ã preferiu pagar 7000 e o outro pagou 20 ok então cara toda vez que alguém chegar aqui pro Raian e perguntar assim Raian Qual é o conselho que você daria para um jovem de 17 anos Leia livros eu falo assim leia meus 11 Livros mas cara eu sei que muita gente aí e não quer dar o braço
+
+12: 
+
+13: a torcer pela genialidade deste negro que vos fala e não não não quero quero ler livro seu não recomenda outros livros aí então ao invés de eu falar assim leia os 11 livros do Ryan cara Leia livros vamos passar hã vamos passar aqui a lista um accidental super Power que Já começamos aqui com pé na porta um dos melhores livros de geopolítica já escritos dental super Power acho que é Peter Zan É sobre o porque os
+
+14: 
+
+15: Estados Unidos é tão [__] e a o principal argumento dele é a natureza é o relevo ah são os dois oceanos é o tamanho são as planices é o rio Mississippi é o clima então se você gosta de geopolítica e gosta de Estados Unidos Leia accidental superp dois i hate the Ivy League de Malcom gladow que é um excelente livro que fala sobre elitismo e eu me eu me identifiquei muito porque eu boto o pau na
+
+16: 
+
+17: mesa dizendo ó eu sou [__] eu fui pra League só que ao mesmo tempo eu chuto a League Porque pelos mesmos argumentos que o malc gladwell fala no livro Lembrando que o malc gladwell é o cara que escreveu outliers Forest de série que é um senhor livro excelente um dos melhores que ela já li na minha vida três manual do Guerreiro da Luz Ah eu quero avisar aqui que olha só eh tem livros que eu li
+
+18: 
+
+19: duas vezes no ano eu conto como dois livros Ah mas não é [__] tipo eh vamos dizer que o Gabi Gol fez dois gols de pênalti não conta como um gol Só conta como dois gols bom manual do Guerreiro da Luz Paulo Coelho cara esse livro aqui eu li umas 80 vezes na minha vida desde 2014 e é impressionante como toda vez que eu leio eu vejo eu entendo algo novo quatro Pai Rico Pai Pobre cinco
+
+20: 
+
+21: ah lei e 22 leis imutáveis do marketing que é um outro livraço de 6 Men search for meaning de Victor Frank 7 curso prático de umbanda eu tava eu tava querendo aprender sobre or [__] baixei um audiolivro sobre umbanda o The four agreements Breaking Twitter de Ben nck cara eu li alguns livros sobre a tomada do Twitter pelo el musk 10 o dom Supremo 11 Atlas of Happiness 12 buying Disney World livraço muito bom muito muito
+
+22: 
+
+23: bom tanto storytelling quanto conteúdo e a segunda metade do livro é uma aula de rede social de marketing digital posicionamento engajamento é cara é uma obra prima esse livro do DB zeran estamos no 13 14 surviving to drive que é o livro do gunter Steiner da que aparece na série da da Fórmula 1 Esse ano também Li alguns livros sobre Fórmula 1 tá 15 1808 Laurentino Gomes obra prima 1822 a Laurentino Gomes Não é tão bom
+
+24: 
+
+25: quanto 1808 Ok 17 outro livraço você aguenta ser feliz de Zang guanis e um doutor psiquiatra lá dele esqueci o nome do psiquiatra 18 Magical Faith do Joseph Murphy ponto e vírgula cara no ano de 2015 para 16 eu decidi que eu ia ficar rico então eu consumia áudios e livros do Joseph Murphy todo santo dia tem uma porrada eh média fe foi um que eu peguei para reler 19 sete leis espirituais sucesso de de Pac
+
+26: 
+
+27: show PR 20 bumerangue de Michael Lewis Michael Lewis é o cara que que escreveu o roteiro do filme lá do Brad Pit do Beisebol e também do Big short que é a grande aposta e também do daquele negão do futebol americano com a Sandra Bullock Sonho Possível e esse esse livro bumerangue é o que me inspirou lá em 2012 que ele escreveu esse livro 2013 a escrever os meus livros de viagem tipo ousadia negro na Rússia
+
+28: 
+
+29: hã classe econômica Europa comunista E por aí vai 21 eu botei aqui Nelson Mota mas eu esqueci o nome da autobiografia do Nelson Mota esqueci o nome dessa [__] que é um outro livraço 22 Family re de Billy Bush que é sobre a história da família da Budweiser hauser Bush que agora é 23 Bad Mormon 24 political tribes da ua 25 a friendly beginner gu to stoicism livro de stoicismo 26 positioning de 27 O Alquimista mesma
+
+30: 
+
+31: coisa do Guerreiro da luz já li 100 vezes toda vez que eu leio vem algo novo 28 f de a cara a é o meu escritor Favorito de marketing tá Eu já eu já falei sobre ele no 26 positioning no 28 e no 5 as 22 leis imutáveis do marketing 29 the PR Daniel outro livraço na verdade para você que gosta de petróleo geopolítica leia os livros de Daniel yer sabe muito sobre Oriente Médio 30 o
+
+32: 
+
+33: Arqueiro de Paulo Coelho 31 Skin the game de ncolas taleb 32 escravidão parte Laurentino Gomes 33889 de Laurentino Gomes 34 escravidão parte 2 Laurentino Gomes 35 escravidão parte 3 de Laurentino Gomes meu escritor brasileiro favorito daid da atualidade é Um empate triplo entre Paulo Coelho Laurentino Gomes e Nelson mon Paramos no 36 kur Wagner livro sobre o Twitter a tomada do Twitter pelo Elon musk ã 37 the new map Daniel yergin petróleo 38 Eclesiastes E aí
+
+34: 
+
+35: cara eu posso até tá roubando Ok mas eu interpreto a Bíblia como um livro cada livro então se você leu a Bíblia inteira esse ano você leu 73 livros pode ser roubalheira ou não mas cara a contagem é minha então [__] Lembrando que se você ler ã todos os livros do Harry Potter você leu sei lá oito livros você não leu um só que é Harry Potter é igual a Bíblia os livros são independentes tá e
+
+36: 
+
+37: eu faço questão de pegar um por um com com as os rodapés de um por um tipo é até em livros separados fisicamente livros separados até recomendo para você se você tem uma dificuldade aí de ler a Bíblia você compra livro por livro separado aí vai ser livro dessa grossura você vai matando um por um bom 38 Eclesiastes 39 li pela segunda vez the setup 40 profano feminino de nessan alita e 41 é o segundo livro
+
+38: 
+
+39: de nessan alita que eu esqueci de escrever aqui eu só botei nessan alita 42 1 milhão de Raian Santos ó e aí ó 42 foi em março tá em março quando eu lancei o 1 Milhão no meu aniversário eu já tava no meu 42º livro Por que isso porque antes de eu escrever livro eu passo numa maratona de ler ler ler ler até que eu fico assim tipo esgotado assim de ler coisa dos outr que eu
+
+40: 
+
+41: preciso botar para fora a minha arte então é uma técnica que eu faço tá antes de qualquer livro que eu tô escrevendo eu faço uma maratona de ler livro dos outros tipo um por dia talvez 1 e meio por dia vamos voltar aqui 43 cara aqui já veio uma descoberta muito boa do meu ano que foi a descoberta de Aaron clar é um escritor meio redp e E aí 43 a World Without Man cara livro machista
+
+42: 
+
+43: para [__] excelente esse livro 44 the Curse of que o o a maldição de ter que alto 45 Tim Maya vale tudo dos melhores livros que eu já li na minha vida essa deve ser a quarta vez que eu leio ele Tim vale tudo é escrito pelo Nelson Mota 46 Law of numbers de Aaron clary mais um do Aaron clar 47 Slow productivity de C Newport que era um dos meus escritores favoritos quando era pobre 2014
+
+44: 
+
+45: 2015 foi ele que fez work 48 mais uma vez the new map de Daniel yergin 49 Black Men's guide out of poverty de Aaron clar 50 enjoy the the cline de Aaron clar 51 a história dos Estados Unidos de Leandro carnal 52 o dom Supremo Paulo coelho 53 de absent super Power de Peter Zan essa aí é a é a continuação do do livro Um lá accidental super Power 54 Coronado High 55 Club King 56 Price
+
+46: 
+
+47: in Beauty de Ashley mirs já falei aqui no canal algumas vezes é um livro sobre a indústria de modelagem basicamente ela escreveu uma tese de doutorado que virou um livro de 200 páginas explicando que modelo é [__] e ela era modelo antes de virar acadêmica interessante socióloga ela 57 mais uma vez de cu pra lua Esse é o livro que eu tinha colocado aqui como Nelson Mota de de cu pra lua 58 Down with the system
+
+48: 
+
+49: de Serge tunken que é o biografia do System avad Down 61 não 60 nessan alita como lidar com com mulheres não 60 59 é esse 60 out LGE Malcon gladwell 61 My Body Emily rakowski 62 What went wrong with capitalism de rir charma 63 professional Idiot idiota profissional de stevel dos melhores livros da minha vida 64 How not to Become a Millenium 65 propaganda de Edward bern 66 I am Zlatan de Zlatan Ibrahimovic 67 the formula
+
+50: 
+
+51: sobre sobre a a evolução da Fórmula 1 livraço também 68 the collapse of yugoslavia de elister 69 a Brief History of Portugal 70 Million Weekend de Noah kagan que o que o ã até gravei um vídeo sobre esse livro que pro pessoal que tá começando no marketing digital em qualquer coisa digital Leia esse livro 71 trillion doar Coach 72 Steve Car que é a biografia do técnico Steve Car do do Golden State Warriors que ganhou Cinco
+
+52: 
+
+53: Anéis com Chicago Bulls e mais dois com Santo Antonio Spurs e o pai dele foi assassinado no Líbano porque ele era o presidente da da a Universidade americana de Beirut durante a a revolução lá mataram o pai dele 73 Revenge the tipping Point de Marcon gladwell 74 livraço remember the time sobre os últimos dias de Michael Jackson escritos pelos seguranças dele 75 crud World sobre petróleo interessante o livro também aí aqui ó do 76 a 81
+
+54: 
+
+55: foi só a Bíblia ó Gênesis Êxodo Levítico números deuteron Josué tá seis livros diferentes naquela técnica lá que eu que eu te ensinei compra um por um não compra a Bíblia grossona não que que aquilo vai te assustar 82 o negócio de Jair de Juliana dalpiva 83 na raça excelente livro do CEO da XP Guilherme benchimol muito bom livro 84 Red notice também livraço sobre o primeiro investidor ocidental a colocar dinheiro na Rússia depois da queda
+
+56: 
+
+57: da União Soviética Bill brother 85 foi o livro da continuação que já não é tão bom Freezing Order de Bill brother 86 learn Germany in your 87 não posso falar o nome desse livro porque é de um cara que tem um bigode ele veio da Áustria e ele foi expulso da academia lá de de pintores para quem é bom entendedor minha palavra baixa L esse livro sim 88 dem menio mais um livro de Aaron clar 89
+
+58: 
+
+59: o que vi dos presidentes Cristiana Lobo 90 livraço o futebol explica o Brasil Marcos gutterman 91 why not de Raquel landin que é sobre os escândalos da JBS freeb 92 Love d neighbor de Peter mass 93 a mais breve história da Europa 94 de novo manual do Guerreiro da luz e aí 95 a 97 são os livros de Wallace Wats que o principal deles é a ciência de ficar rico que é outro livro que na época
+
+60: 
+
+61: eu era pobre eu lia praticamente todo dia assim como Joseph Murphy e eu recomendo para todo mundo que quer ficar rico também os dois outros de Wallace Wats não são tão bons Science of Health Science of Being great 98 the nines ch closer Man 99 Heads in beds que é tipo é escrito por um ministra de hotel falando do submundo dos hotéis e eu cara praticamente vivo em hotel eu me identifiquei muito com esse com esse
+
+62: 
+
+63: livro cara número 100 é um livraço saudi Inc que conta a história do país Arábia Saudita do ponto de vista colonizador que foi americano do petróleo e a sal de aranco que é a principal petroleira do mundo nada mais é que uma filha das grandes petroleiras dos Estados Unidos Standard Oil of California Standard Oil of pennsylvania que é basicamente tchaco Texaco chevron exon 102 livro do house sers 101 Elon musk de Walter Zon e 103 Green
+
+64: 
+
+65: Light de Matthew mccon bom preciso de uma aguinha aqui para [__] eu tô H 20 minutos falando sem pausa então tá aí ah os livros que eu li no ano de 2024 e excepcionalmente agora eu vou deixar os comentários abertos por quê Porque eu estou aceitando recomendações de livr de vocês Feliz Ano Novo estamos junto é só o começo n
+
 66: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -30150,83 +33471,160 @@ Total Lines: 78
 Total Bytes: 15981
 Showing lines 1 to 78
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # Transcrição – r6X301OYHUo
-2: 
-3: salve rapaziada eu sou o Raian Santos direto da minha casa de praia em Portugal e hoje eu vou compartilhar com vocês e os cinco livros que eu mais me amarrei em ler e escutar nesse ano de 2024 Lembrando que minha meta do ano são 100 livros eu estou em 81 não tem uma uma lâmpada aqui não dá vai dá para ver a claridade aqui da da minha lista tá e eu estou no meu 81º livro do
-4: 
-5: ano antes que os racistas invejosos comecem a falar que é mentira que é mentira e eu quero passar para você o porqu que eu leio barra escuto tanto os livros e a a razão é muito simples rapaziada aqui embaixo eu deixei o link para os audiolivros do Primeiro Milhão E do 10 milhão então se você não escutou esses livros que você Clique nesse link e comece a escutar esse merinho que eu acabei de fazer é a
-6: 
-7: principal razão pela qual eu leio tantos livros rapaziada existem pessoas que estudaram para ser médicos existem pessoas que estudaram para ser advogados existem pessoas que não estudaram e dirigem Uber existe pessoas que estudaram e viraram pilotos de avião a minha profissão é ser escritor e o que faz um escritor ele escreve livros só que para escrever livros ele tem que ler pelo menos 10 vezes mais do que ele escreve Tá então é isso aí foi uma
-8: 
-9: lição que eu aprendi num livro de Steven King era Steven King ou Hawking calma aí nome do livro é on riding que eu li em 2014 que é basicamente stepen King on writing é esse aqui ó Capa Preta esse aqui ó é basicamente um escritor a mem of the Craft tipo memórias é tipo arte um artesão basicamente ele escreve sobre as técnicas dele de escrever livro O que que ele faz quando ele tá com bloqueio criativo
-10: 
-11: Por que ele virou escritor blá blá blá blá blá então e eu li tanto li barra escutei tantos livros nesse ano de 2024 simplesmente porque Esse é meu trabalho eu passo de TRS a 5 horas do meu dia só lendo lendo com os olhos ou lendo com os ouvidos lendo livros ou lendo artigos de Psicologia tipo ou ah relatórios 10q 10k de empresa aberta em bolsa e isso aí foi um outro hábito que eu puxei esse
-12: 
-13: primeiro eu puxei do Steven King que para mim era uma referência como escritor e esse ábito de ler para um [__] coisas diferentes por 5 horas por dia veio de Warren Buffett que é um cara que estudou na mesma Universidade que eu então eu olhava para cima assim tipo eu quero ter o dinheiro desse [__] um dia e aí eu fui replicando o hábito dessas pessoas Ok eu espero que você tenha lido aí pelo menos um
-14: 
-15: ou três dos meus 11 livros se você não leu lembre-se daquele fantasma que vem de noite na sua casa bom vamos aqui pra lista e eu vou do quinto para o primeiro ok número 5 é um livro chamado remember the time vou mostrar aqui para você a capa dele aqui ó remember the Time protecting Michael Jackson his final Days eh cara tem tantos livros contando a biografia do Michael Jackson ele era pequeno foi [__] abusado pelo
-16: 
-17: pai e aí fechou com a motão e tal só que esse livro ele é escrito pelos três seguranças dele nos últimos dia barra anos de vida quando o Michael Jackson estava quebrado Tipo ele não tinha dinheiro para pagar e a diária do hotel que ele morava não tinha dinheiro para pagar o salário dos seguranças e nem a gasolina do carro é e mostra um pouco da negligência do Michael Jackson de lidar com dinheiro e com pessoas
-18: 
-19: e dizer não às pessoas é porque durante a vida dele inteira ele teve dinheiro infinito então é um cara que nunca precisou fazer conta e nessa nesse relato aqui dos seguranças dele Mostra aí um lado mais humano do Michael Jackson e querendo ou não ele meio que deixa entender que a morte do Michael Jackson foi hã como é que fala staged que Michael Jackson tá vivo e que ele não queria não tinha saúde nem vontade de
-20: 
-21: fazer aquela bateria inteira de shows em Londres e na verdade ele só assinou aquele contrato ali para fazer o tanto de shows eh porque ele tava realmente quebrado e tinha processos para pagar e dívidas para pagar então ele falou assim [__] é É como se eu no marketing digital tivesse quebrado vou falar assim op vou fazer um último lançamento entendeu que querem ou não é o dinheiro fácil Tipo se eu quiser fazer um dinheiro fácil eu
-22: 
-23: sento um dia um uma semana no hotel roteirizou um curso de Noma digital e lanço entendeu é mesma coisa dessa do Michael Jackson só que o que o livro deixa entender é que ele forjou a morte dele para fugir dessa responsabilidade um e para viver uma vida normal uma vida de ser humano normal e no livro fala que cara é o sonho do Michael Jackson é chegar num bar à beira de estrada e pedir uma cerveja
-24: 
-25: e sentar no balcão que é uma coisa que ele nunca pode fazer na vida entendeu então e e e querendo ou não a morte do Michael Jackson gerou um dinheiro absurdo talvez mais para a família dele do que fazer 50 shows em Londres entendeu então esse livro aqui que não foi tão hypado mostra um ângulo diferente interessante aí dos últimos dias de Michael Jackson e mostra um lado [__] mais humano do cara e ele fala assim
-26: 
-27: ó eu estou falando com o Mr são três pessoas né Michael Mr Jackson e king of pop tipo as pessoas são bipolares ele era tripolar bom esse aqui foi o número cinco do ano e eu quero lembrar você que eu prefiro livros que ninguém leu por uma simples um simples motivo eh se eu estou se eu leio livros que todo mundo leu eu vou pensar igual a todo mundo então esses livros aí que [__] o afegão
-28: 
-29: médio começa lendo segredos da mente milionária o homem mais rico da Babilônia mais esperto que o diabo cara livros de livraria mesmo livro meia bomba e cara são importantes para quem tá começando sim mas para um cara cascudo como eu não faz sentido eu ler livros que todo mundo leu beleza bom número quatro número quatro m de Daniel cara Daniel Jin tem um livro dessa grossura assim sobre petróleo que é o é tipo a Bíblia de
-30: 
-31: quem de quem quer entender sobre petróleo The Quest esse amarelo aqui ó esse terceiro Amarelo aí o segundo é the priz que é mais curtinho e esse map o pessoal que fica me perguntando aí livros sobre geopolítica geopolítica Eu acho que é o mais atual de todos na verdade eu recomendaria accidental super Power de Peter Zan mas accidental super Power foi escrito sei lá 10 15 anos atrás e só fala da geopolítica dos Estados Unidos que
-32: 
-33: querendo não é o rei do mundo é o país mais poderoso do mundo mas esse the new map ele mostra que o petróleo está por trás de todas as decisões do mundo tudo o que acontece no mundo tem petróleo por trás então para você entender o mundo entender geopolítica você tem que saber de petróleo eh Então esse livro aqui é muito interessante para quem gosta de geopolítica na verdade para quem quer entender sobre petróleo [__] pega
-34: 
-35: aí os livros aí do do Daniel yergin mas para quem quer entender sobre a geopolítica atual é esse aqui ó vermelho the new map Energy climate and The Clash of nations energia clima e a o conflito entre nações número três número três vou pegar aqui a foto para você o nome do livro é the formula How roges geniuses and Speed freaks reengineering Sport e como gênios como doidões eh re engineer é tipo reconstruíram a Fórmula 1
-36: 
-37: no esporte mais crescente do mundo e esse livro Ele pega a fórmula 1 desde os primórdios e mostra o tipo a fórmula 1 lá nos anos 50 60 era tipo Wing Suit hoje em dia tipo um esporte que tipo é de quatro pessoas que praticam uma vai morrer é é esporte de maluco naquela época lá e ele conta que naquela época era um era um uma questão de governo o governo da Itália não deixava Ferrari ter
-38: 
-39: piloto italiano era um bagulho desse por quê Porque morria e e e e [__] ao longo dos anos a Ferrari virou Talvez o melhor marketing geopolítico o melhor marketing diplomático da Itália como país e esse livro ele foca fala de Airton Sena mas ele foca muito mais nesse finalzinho de Fórmula 1 quando os americanos chegaram botaram o pau na mesa e meteram a colher e dizendo ó a fórmula 1 agora é um produto de entretenimento [__]
-40: 
-41: a competição vai ser vai ser jogado sobre as minhas leis minhas regras e eu vou vender as corridas para quem tiver disposto a comprar e aonde tá o dinheiro do mundo Oriente Médio aí botaram corrida no Baré ah Abu Dhabi aí duas na Arábia Saudita eh no Qatar aonde tem dinheiro [__] Estados Unidos tem dinheiro para um [__] pô 5 anos atrás não tinha corrido nos Estados Unidos hoje tem Miami auston Las Vegas e vai ter
-42: 
-43: outra acho que vai ter em Nova York agora mas é isso um monte de corrida basicamente mostrando como os americanos entraram no bagulho e monetizar a fundo a fórmula 1 e o livro termina com aquela treta lá entre o Hamilton e o verstapen que querendo ou não prova isso daí tipo não era legal pra fórmula 1 que o Hamilton ganhasse mais uma vez Tipo pra competitividade para a qualidade do produto cara era melhor ter um campeão
-44: 
-45: Jovem Geração Z que era streamer também e puxava público jovem entendeu E então cara esse livro aqui esse livro aqui é interessante para um [__] quem assistiu a série Drive to Survive cara pega esse livro para ler que vai ser bom para [__] o dois e o um são livros em português é livros em português Vou botar aqui ó número dois nome do livro parece cara o nome do livro parece livro de autoajuda barata mas chama
-46: 
-47: você aguenta ser feliz como cuidar da saúde mental e física para ter qualidade de vida cara totalmente tees totalmente [__] tem a foto do Artur Guerra e do nizan guanás na capa título meia bomba subtítulo meia bomba mas assim eu peguei esse livro para ler por quê Porque o nizan guanis cara nizan guanais é um dos maiores publicitários do Brasil ele vendeu a empresa dele botou algumas centenas de milhões no bolso e meio que entrou em
-48: 
-49: depressão profunda mais ou menos o que aconteceu comigo só que o nisan vendeu a empresa dele com 60 e [__] anos eu vendi com 31 32 31 eu tinha 31 ainda e eu senti a mesma coisa que que ele sentiu então é esse livro aqui de 81 livros está no número dois porque eu consegui me conectar com as dores do autor e me conectando com as dores do autor eu Ah aquele conteúdo foi muito mais fácil
-50: 
-51: de absorver e colocar em jogo colocar para jogo ah e esse o o o outro cara é um médico eu não sei qual Public deixa eu ver psiquiatra Artur Guerra é o psiquiatra do do do nizan e querendo ou não cara que que o psiquiatra faz o psiquiatra ele é um traficante de drogas Ah tu fala para ele lá ô tô com depressão tô com ansiedade toma aqui essa droga aqui e aí te deixa viciado naquela
-52: 
-53: droga ali e você vai encher o bolso tanto dele quanto da da Indústria Farmacêutica por trás e o Artur Guerra ele tem um approach diferente na Psiquiatria e e querendo ou não o Pilar fundamental é o cardio exercício físico eh e eu achei muito interessante esse livro pela nossa história em comum e assim quando eu era quando eu não era ninguém eu conheci o niisan guanas no evento da Brasil foundation em Nova York Patrícia lobaccaro era
-54: 
-55: era CEO e o nizan guanás estava sendo homenageado e tinha um monte de gente que cagava cheiroso lá tipo um monte de celebridade uma modelo celebridade Global Luciano hul pret Gil cara político e eu era era meu primeiro ano em Nova York eu tinha 21 20 para 21 anos nesse gala de Brasil foundation cara o nisan me tratou como um ser humano eu nunca vou esquecer isso então eu cliquei e comprei por ser o nisan só
-56: 
-57: que o que ele escreveu nesse livro é absurdo e se você não tem paciência para ler um livro do nisan cara o nizan guanis ele tinha um texto ele teve um texto acho que foi na amarelas da Veja aqui ó texto de 7 de outubro de 2022 bota assim no no Google nizan n i z a n ã veja ou páginas amarelas é um texto aqui ó publicitário conta como se reinventou para não sucubir ao próprio
-58: 
-59: ego o o que incluiu luta contra a depressão e tratamento para perder mais de 40 Kg eu acho que é esse livro Veio desse artigo aqui na veja que foi sensacional ele tinha 140 Kg sensacional esse artigo então se você não tem paciência para ler o livro você vai pegar esse artigo e vai ler do início ao fim eu vou pedir pro meu estagiário botar esse artigo ah na descrição do vídeo ele nunca bota mas tá
-60: 
-61: aí e o melhor livro que eu li no ano de 2021 é não é pelo pelo pelo conteúdo do livro do livro em si Mas pelo autor o nome do livro é de cu pra lua dramas comédias e mistérios de um rapaz de sorte rapaziada Nelson Mota para mim é o escritor 01 do Brasil eu coloco ali no top C Nelson Mota Laurentino gones Paulo Coelho Rodrigo Constantino e eu eu eu sou [__] Vamos lá por
-62: 
-63: que que o Nelson Mota está na frente do Laurentino do Paulo coel do Rodrigo sua morta conta história em primeira pessoa tá e se você parar a pensar os meus livros são histórias em primeira pessoa Esse é o meu estilo não adianta eu escrever que nem um Jornalista porque eu não sou essa pessoa eu gosto de escrever histórias em primeira pessoa e esse livro de cu pra lua eu peguei em audiolivro e é narrado Ah não
-64: 
-65: é narrado pelo próprio Nelson Mota não mas o outro livro que foi que tá no top 10 da minha vida chama team mayia vale tudo escrito pelo Motta narrado pelo Leon Motta que faz também a voz do timia vamos fumar um bauret no livro e vocês que gostam de pirataria aí que vocês nunca vão ficar rico tá porque pirataria é crime muito mais que um crime jurídico pirataria é um crime espiritual e cósmico se você consome
-66: 
-67: coisa pirata eh fica um registro no universo dizendo ó essa pessoa não merece Progresso não merece ficar rica na vida é isso Você tá falando com um grande pirateados de Playstation 2 pirava pornô da brasileirinhas música no casar piratea até livro tá só que a partir do momento que eu entendi que a minha vida só ia pra frente quando as pessoas valorizassem o meu trabalho e as pessoas só iam valorizar o meu trabalho quando eu valorizasse
-68: 
-69: dos outros eu nunca mais comprei nada absolutamente nada fake tá E e esse livro de cu pra lua é autobiografia de um cara chamado Nelsinho que é ele mesmo mas no livro não fala eu é Nelsinho e assim ele é um cara que nasceu em beço de ouro e conta ano a ano as histórias de sua infância adolescência ele foi pro exílio e tal só que dentro das histórias pessoa dele a gente vê a evolução do
-70: 
-71: Brasil da cultura brasileira da mídia brasileira dos costumes brasileiros de [__] 1947 o ano que ele nasceu lá até 2014 eh e eu achei um livro muito interessante Porque além do escritor ser um cara muito [__] escrevendo ele Entre todos os autores é o cara que tem uma Vibe tipo a minha de escrever histórias pessoais em primeir em primeira pessoa e salpicar lições de vida e e e o cenário macro de como estava o país e
-72: 
-73: o mundo naquela época então resumindo aqui remember The Time The formula the new map ã você aguenta ser feliz e decu pra lua foram os os cinco livros dos 81 que eu li esse ano na verdade eu já li 10000 na vida e você não vai acreditar também porque você é racista Mas além de eu manter essa média aí de 100 livros por ano já H algum tempo e a minha mãe me obrigava a ler um
-74: 
-75: livro por semana quando eu era criança dos quatro até os até eu sair de casa com 15 não no ensino no ginásio ensino lá paraa quinta série já não já não tinha mais essa obrigação porque a escola começou a pegar então dos quatro até os 10 anos eu tinha que ler um livro por semana então desses 10000 Sei lá deve ter uns 200 livro infantil com uma frase por página mas livro é livro eh e eu
-76: 
-77: convido a você a escutaram meus livros Primeiro Milhão e 10 milhão tão aqui na descrição na verdade se você não leu o 10mo milhão cara começa pelo Primeiro Milhão que você vai você vai entender melhor H é isso estamos junto é só o começo
+1: # Transcrição – r6X301OYHUo
+
+2: 
+
+3: salve rapaziada eu sou o Raian Santos direto da minha casa de praia em Portugal e hoje eu vou compartilhar com vocês e os cinco livros que eu mais me amarrei em ler e escutar nesse ano de 2024 Lembrando que minha meta do ano são 100 livros eu estou em 81 não tem uma uma lâmpada aqui não dá vai dá para ver a claridade aqui da da minha lista tá e eu estou no meu 81º livro do
+
+4: 
+
+5: ano antes que os racistas invejosos comecem a falar que é mentira que é mentira e eu quero passar para você o porqu que eu leio barra escuto tanto os livros e a a razão é muito simples rapaziada aqui embaixo eu deixei o link para os audiolivros do Primeiro Milhão E do 10 milhão então se você não escutou esses livros que você Clique nesse link e comece a escutar esse merinho que eu acabei de fazer é a
+
+6: 
+
+7: principal razão pela qual eu leio tantos livros rapaziada existem pessoas que estudaram para ser médicos existem pessoas que estudaram para ser advogados existem pessoas que não estudaram e dirigem Uber existe pessoas que estudaram e viraram pilotos de avião a minha profissão é ser escritor e o que faz um escritor ele escreve livros só que para escrever livros ele tem que ler pelo menos 10 vezes mais do que ele escreve Tá então é isso aí foi uma
+
+8: 
+
+9: lição que eu aprendi num livro de Steven King era Steven King ou Hawking calma aí nome do livro é on riding que eu li em 2014 que é basicamente stepen King on writing é esse aqui ó Capa Preta esse aqui ó é basicamente um escritor a mem of the Craft tipo memórias é tipo arte um artesão basicamente ele escreve sobre as técnicas dele de escrever livro O que que ele faz quando ele tá com bloqueio criativo
+
+10: 
+
+11: Por que ele virou escritor blá blá blá blá blá então e eu li tanto li barra escutei tantos livros nesse ano de 2024 simplesmente porque Esse é meu trabalho eu passo de TRS a 5 horas do meu dia só lendo lendo com os olhos ou lendo com os ouvidos lendo livros ou lendo artigos de Psicologia tipo ou ah relatórios 10q 10k de empresa aberta em bolsa e isso aí foi um outro hábito que eu puxei esse
+
+12: 
+
+13: primeiro eu puxei do Steven King que para mim era uma referência como escritor e esse ábito de ler para um [__] coisas diferentes por 5 horas por dia veio de Warren Buffett que é um cara que estudou na mesma Universidade que eu então eu olhava para cima assim tipo eu quero ter o dinheiro desse [__] um dia e aí eu fui replicando o hábito dessas pessoas Ok eu espero que você tenha lido aí pelo menos um
+
+14: 
+
+15: ou três dos meus 11 livros se você não leu lembre-se daquele fantasma que vem de noite na sua casa bom vamos aqui pra lista e eu vou do quinto para o primeiro ok número 5 é um livro chamado remember the time vou mostrar aqui para você a capa dele aqui ó remember the Time protecting Michael Jackson his final Days eh cara tem tantos livros contando a biografia do Michael Jackson ele era pequeno foi [__] abusado pelo
+
+16: 
+
+17: pai e aí fechou com a motão e tal só que esse livro ele é escrito pelos três seguranças dele nos últimos dia barra anos de vida quando o Michael Jackson estava quebrado Tipo ele não tinha dinheiro para pagar e a diária do hotel que ele morava não tinha dinheiro para pagar o salário dos seguranças e nem a gasolina do carro é e mostra um pouco da negligência do Michael Jackson de lidar com dinheiro e com pessoas
+
+18: 
+
+19: e dizer não às pessoas é porque durante a vida dele inteira ele teve dinheiro infinito então é um cara que nunca precisou fazer conta e nessa nesse relato aqui dos seguranças dele Mostra aí um lado mais humano do Michael Jackson e querendo ou não ele meio que deixa entender que a morte do Michael Jackson foi hã como é que fala staged que Michael Jackson tá vivo e que ele não queria não tinha saúde nem vontade de
+
+20: 
+
+21: fazer aquela bateria inteira de shows em Londres e na verdade ele só assinou aquele contrato ali para fazer o tanto de shows eh porque ele tava realmente quebrado e tinha processos para pagar e dívidas para pagar então ele falou assim [__] é É como se eu no marketing digital tivesse quebrado vou falar assim op vou fazer um último lançamento entendeu que querem ou não é o dinheiro fácil Tipo se eu quiser fazer um dinheiro fácil eu
+
+22: 
+
+23: sento um dia um uma semana no hotel roteirizou um curso de Noma digital e lanço entendeu é mesma coisa dessa do Michael Jackson só que o que o livro deixa entender é que ele forjou a morte dele para fugir dessa responsabilidade um e para viver uma vida normal uma vida de ser humano normal e no livro fala que cara é o sonho do Michael Jackson é chegar num bar à beira de estrada e pedir uma cerveja
+
+24: 
+
+25: e sentar no balcão que é uma coisa que ele nunca pode fazer na vida entendeu então e e e querendo ou não a morte do Michael Jackson gerou um dinheiro absurdo talvez mais para a família dele do que fazer 50 shows em Londres entendeu então esse livro aqui que não foi tão hypado mostra um ângulo diferente interessante aí dos últimos dias de Michael Jackson e mostra um lado [__] mais humano do cara e ele fala assim
+
+26: 
+
+27: ó eu estou falando com o Mr são três pessoas né Michael Mr Jackson e king of pop tipo as pessoas são bipolares ele era tripolar bom esse aqui foi o número cinco do ano e eu quero lembrar você que eu prefiro livros que ninguém leu por uma simples um simples motivo eh se eu estou se eu leio livros que todo mundo leu eu vou pensar igual a todo mundo então esses livros aí que [__] o afegão
+
+28: 
+
+29: médio começa lendo segredos da mente milionária o homem mais rico da Babilônia mais esperto que o diabo cara livros de livraria mesmo livro meia bomba e cara são importantes para quem tá começando sim mas para um cara cascudo como eu não faz sentido eu ler livros que todo mundo leu beleza bom número quatro número quatro m de Daniel cara Daniel Jin tem um livro dessa grossura assim sobre petróleo que é o é tipo a Bíblia de
+
+30: 
+
+31: quem de quem quer entender sobre petróleo The Quest esse amarelo aqui ó esse terceiro Amarelo aí o segundo é the priz que é mais curtinho e esse map o pessoal que fica me perguntando aí livros sobre geopolítica geopolítica Eu acho que é o mais atual de todos na verdade eu recomendaria accidental super Power de Peter Zan mas accidental super Power foi escrito sei lá 10 15 anos atrás e só fala da geopolítica dos Estados Unidos que
+
+32: 
+
+33: querendo não é o rei do mundo é o país mais poderoso do mundo mas esse the new map ele mostra que o petróleo está por trás de todas as decisões do mundo tudo o que acontece no mundo tem petróleo por trás então para você entender o mundo entender geopolítica você tem que saber de petróleo eh Então esse livro aqui é muito interessante para quem gosta de geopolítica na verdade para quem quer entender sobre petróleo [__] pega
+
+34: 
+
+35: aí os livros aí do do Daniel yergin mas para quem quer entender sobre a geopolítica atual é esse aqui ó vermelho the new map Energy climate and The Clash of nations energia clima e a o conflito entre nações número três número três vou pegar aqui a foto para você o nome do livro é the formula How roges geniuses and Speed freaks reengineering Sport e como gênios como doidões eh re engineer é tipo reconstruíram a Fórmula 1
+
+36: 
+
+37: no esporte mais crescente do mundo e esse livro Ele pega a fórmula 1 desde os primórdios e mostra o tipo a fórmula 1 lá nos anos 50 60 era tipo Wing Suit hoje em dia tipo um esporte que tipo é de quatro pessoas que praticam uma vai morrer é é esporte de maluco naquela época lá e ele conta que naquela época era um era um uma questão de governo o governo da Itália não deixava Ferrari ter
+
+38: 
+
+39: piloto italiano era um bagulho desse por quê Porque morria e e e e [__] ao longo dos anos a Ferrari virou Talvez o melhor marketing geopolítico o melhor marketing diplomático da Itália como país e esse livro ele foca fala de Airton Sena mas ele foca muito mais nesse finalzinho de Fórmula 1 quando os americanos chegaram botaram o pau na mesa e meteram a colher e dizendo ó a fórmula 1 agora é um produto de entretenimento [__]
+
+40: 
+
+41: a competição vai ser vai ser jogado sobre as minhas leis minhas regras e eu vou vender as corridas para quem tiver disposto a comprar e aonde tá o dinheiro do mundo Oriente Médio aí botaram corrida no Baré ah Abu Dhabi aí duas na Arábia Saudita eh no Qatar aonde tem dinheiro [__] Estados Unidos tem dinheiro para um [__] pô 5 anos atrás não tinha corrido nos Estados Unidos hoje tem Miami auston Las Vegas e vai ter
+
+42: 
+
+43: outra acho que vai ter em Nova York agora mas é isso um monte de corrida basicamente mostrando como os americanos entraram no bagulho e monetizar a fundo a fórmula 1 e o livro termina com aquela treta lá entre o Hamilton e o verstapen que querendo ou não prova isso daí tipo não era legal pra fórmula 1 que o Hamilton ganhasse mais uma vez Tipo pra competitividade para a qualidade do produto cara era melhor ter um campeão
+
+44: 
+
+45: Jovem Geração Z que era streamer também e puxava público jovem entendeu E então cara esse livro aqui esse livro aqui é interessante para um [__] quem assistiu a série Drive to Survive cara pega esse livro para ler que vai ser bom para [__] o dois e o um são livros em português é livros em português Vou botar aqui ó número dois nome do livro parece cara o nome do livro parece livro de autoajuda barata mas chama
+
+46: 
+
+47: você aguenta ser feliz como cuidar da saúde mental e física para ter qualidade de vida cara totalmente tees totalmente [__] tem a foto do Artur Guerra e do nizan guanás na capa título meia bomba subtítulo meia bomba mas assim eu peguei esse livro para ler por quê Porque o nizan guanis cara nizan guanais é um dos maiores publicitários do Brasil ele vendeu a empresa dele botou algumas centenas de milhões no bolso e meio que entrou em
+
+48: 
+
+49: depressão profunda mais ou menos o que aconteceu comigo só que o nisan vendeu a empresa dele com 60 e [__] anos eu vendi com 31 32 31 eu tinha 31 ainda e eu senti a mesma coisa que que ele sentiu então é esse livro aqui de 81 livros está no número dois porque eu consegui me conectar com as dores do autor e me conectando com as dores do autor eu Ah aquele conteúdo foi muito mais fácil
+
+50: 
+
+51: de absorver e colocar em jogo colocar para jogo ah e esse o o o outro cara é um médico eu não sei qual Public deixa eu ver psiquiatra Artur Guerra é o psiquiatra do do do nizan e querendo ou não cara que que o psiquiatra faz o psiquiatra ele é um traficante de drogas Ah tu fala para ele lá ô tô com depressão tô com ansiedade toma aqui essa droga aqui e aí te deixa viciado naquela
+
+52: 
+
+53: droga ali e você vai encher o bolso tanto dele quanto da da Indústria Farmacêutica por trás e o Artur Guerra ele tem um approach diferente na Psiquiatria e e querendo ou não o Pilar fundamental é o cardio exercício físico eh e eu achei muito interessante esse livro pela nossa história em comum e assim quando eu era quando eu não era ninguém eu conheci o niisan guanas no evento da Brasil foundation em Nova York Patrícia lobaccaro era
+
+54: 
+
+55: era CEO e o nizan guanás estava sendo homenageado e tinha um monte de gente que cagava cheiroso lá tipo um monte de celebridade uma modelo celebridade Global Luciano hul pret Gil cara político e eu era era meu primeiro ano em Nova York eu tinha 21 20 para 21 anos nesse gala de Brasil foundation cara o nisan me tratou como um ser humano eu nunca vou esquecer isso então eu cliquei e comprei por ser o nisan só
+
+56: 
+
+57: que o que ele escreveu nesse livro é absurdo e se você não tem paciência para ler um livro do nisan cara o nizan guanis ele tinha um texto ele teve um texto acho que foi na amarelas da Veja aqui ó texto de 7 de outubro de 2022 bota assim no no Google nizan n i z a n ã veja ou páginas amarelas é um texto aqui ó publicitário conta como se reinventou para não sucubir ao próprio
+
+58: 
+
+59: ego o o que incluiu luta contra a depressão e tratamento para perder mais de 40 Kg eu acho que é esse livro Veio desse artigo aqui na veja que foi sensacional ele tinha 140 Kg sensacional esse artigo então se você não tem paciência para ler o livro você vai pegar esse artigo e vai ler do início ao fim eu vou pedir pro meu estagiário botar esse artigo ah na descrição do vídeo ele nunca bota mas tá
+
+60: 
+
+61: aí e o melhor livro que eu li no ano de 2021 é não é pelo pelo pelo conteúdo do livro do livro em si Mas pelo autor o nome do livro é de cu pra lua dramas comédias e mistérios de um rapaz de sorte rapaziada Nelson Mota para mim é o escritor 01 do Brasil eu coloco ali no top C Nelson Mota Laurentino gones Paulo Coelho Rodrigo Constantino e eu eu eu sou [__] Vamos lá por
+
+62: 
+
+63: que que o Nelson Mota está na frente do Laurentino do Paulo coel do Rodrigo sua morta conta história em primeira pessoa tá e se você parar a pensar os meus livros são histórias em primeira pessoa Esse é o meu estilo não adianta eu escrever que nem um Jornalista porque eu não sou essa pessoa eu gosto de escrever histórias em primeira pessoa e esse livro de cu pra lua eu peguei em audiolivro e é narrado Ah não
+
+64: 
+
+65: é narrado pelo próprio Nelson Mota não mas o outro livro que foi que tá no top 10 da minha vida chama team mayia vale tudo escrito pelo Motta narrado pelo Leon Motta que faz também a voz do timia vamos fumar um bauret no livro e vocês que gostam de pirataria aí que vocês nunca vão ficar rico tá porque pirataria é crime muito mais que um crime jurídico pirataria é um crime espiritual e cósmico se você consome
+
+66: 
+
+67: coisa pirata eh fica um registro no universo dizendo ó essa pessoa não merece Progresso não merece ficar rica na vida é isso Você tá falando com um grande pirateados de Playstation 2 pirava pornô da brasileirinhas música no casar piratea até livro tá só que a partir do momento que eu entendi que a minha vida só ia pra frente quando as pessoas valorizassem o meu trabalho e as pessoas só iam valorizar o meu trabalho quando eu valorizasse
+
+68: 
+
+69: dos outros eu nunca mais comprei nada absolutamente nada fake tá E e esse livro de cu pra lua é autobiografia de um cara chamado Nelsinho que é ele mesmo mas no livro não fala eu é Nelsinho e assim ele é um cara que nasceu em beço de ouro e conta ano a ano as histórias de sua infância adolescência ele foi pro exílio e tal só que dentro das histórias pessoa dele a gente vê a evolução do
+
+70: 
+
+71: Brasil da cultura brasileira da mídia brasileira dos costumes brasileiros de [__] 1947 o ano que ele nasceu lá até 2014 eh e eu achei um livro muito interessante Porque além do escritor ser um cara muito [__] escrevendo ele Entre todos os autores é o cara que tem uma Vibe tipo a minha de escrever histórias pessoais em primeir em primeira pessoa e salpicar lições de vida e e e o cenário macro de como estava o país e
+
+72: 
+
+73: o mundo naquela época então resumindo aqui remember The Time The formula the new map ã você aguenta ser feliz e decu pra lua foram os os cinco livros dos 81 que eu li esse ano na verdade eu já li 10000 na vida e você não vai acreditar também porque você é racista Mas além de eu manter essa média aí de 100 livros por ano já H algum tempo e a minha mãe me obrigava a ler um
+
+74: 
+
+75: livro por semana quando eu era criança dos quatro até os até eu sair de casa com 15 não no ensino no ginásio ensino lá paraa quinta série já não já não tinha mais essa obrigação porque a escola começou a pegar então dos quatro até os 10 anos eu tinha que ler um livro por semana então desses 10000 Sei lá deve ter uns 200 livro infantil com uma frase por página mas livro é livro eh e eu
+
+76: 
+
+77: convido a você a escutaram meus livros Primeiro Milhão e 10 milhão tão aqui na descrição na verdade se você não leu o 10mo milhão cara começa pelo Primeiro Milhão que você vai você vai entender melhor H é isso estamos junto é só o começo
+
 78: 
 The above content shows the entire, complete file contents of the requested file.
 
@@ -30281,21 +33679,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 313 lines>
-\transcricoes\Aula_64_F060_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 65! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 66: #F062 01. aula - By @xEistibus ❤️‍🔥 (98.51 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 65 em paralelo...
-   📥 [Tentativa 1/3] Baixando 98.51 MB (timeout=300s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
-   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+\transcricoes\Aula_64_F060_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 65! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 66: #F062 01. aula - By @xEistibus ❤️‍🔥 (98.51 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 65 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 98.51 MB (timeout=300s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
 
 Last progress: 1m29s ago
 
@@ -30333,19 +33746,32 @@ Completed At: 2026-10-18T11:11:30-03:00
 
 The command exited with code 0.
 Output:
-
-FullName                                                                                                                       
---------                                                                                                                       
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\temp_youtube                                                      
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube                                              
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py                                              
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_youtube_instantaneo.py                                      
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube.py                                            
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube2.py                                           
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\youtube_links.json                                                
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube                        
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\youtube_playlist_transcriber.py             
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\youtube_transcriber.py                      
+
+
+FullName                                                                                                                       
+
+--------                                                                                                                       
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\temp_youtube                                                      
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube                                              
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\benchmark_youtube.py                                              
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\teste_youtube_instantaneo.py                                      
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube.py                                            
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\test_single_youtube2.py                                           
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\youtube_links.json                                                
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\transcricoes_youtube                        
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\youtube_playlist_transcriber.py             
+
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\youtube_transcriber.py                      
+
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal\__pycache__\youtube_transcriber.cpython-3...
 
 ---
@@ -30566,28 +33992,50 @@ Completed At: 2026-10-18T11:13:13-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
-dar--l        18/10/2026     00:23                temp                                                                         
-dar--l        17/10/2026     22:58                transcricoes_web                                                             
-dar--l        18/10/2026     00:42                transcricoes_youtube                                                         
-dar--l        18/10/2026     00:14                __pycache__                                                                  
--a---l        17/10/2026     22:38            304 .env.example                                                                 
--a---l        18/10/2026     00:45            416 .gitignore                                                                   
--a---l        18/10/2026     00:40           5070 extrair_via_browser.py                                                       
--a---l        17/10/2026     23:40           3757 mcp_server.py                                                                
--a---l        17/10/2026     22:48           2921 README.md                                                                    
--a---l        17/10/2026     23:40            120 requirements.txt                                                             
--a---l        17/10/2026     22:39           4738 telegram_transcriber.py                                                      
--a---l        18/10/2026     00:20           1989 transcrever_chunks.py                                                        
--a---l        17/10/2026     22:38           2202 transcritor.py                                                               
--a---l        17/10/2026     22:47           2207 web_stream_transcriber.py                                                    
--a---l        18/10/2026     00:45           4478 youtube_playlist_transcriber.py                                              
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcritor-universal
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+dar--l        18/10/2026     00:23                temp                                                                         
+
+dar--l        17/10/2026     22:58                transcricoes_web                                                             
+
+dar--l        18/10/2026     00:42                transcricoes_youtube                                                         
+
+dar--l        18/10/2026     00:14                __pycache__                                                                  
+
+-a---l        17/10/2026     22:38            304 .env.example                                                                 
+
+-a---l        18/10/2026     00:45            416 .gitignore                                                                   
+
+-a---l        18/10/2026     00:40           5070 extrair_via_browser.py                                                       
+
+-a---l        17/10/2026     23:40           3757 mcp_server.py                                                                
+
+-a---l        17/10/2026     22:48           2921 README.md                                                                    
+
+-a---l        17/10/2026     23:40            120 requirements.txt                                                             
+
+-a---l        17/10/2026     22:39           4738 telegram_transcriber.py                                                      
+
+-a---l        18/10/2026     00:20           1989 transcrever_chunks.py                                                        
+
+-a---l        17/10/2026     22:38           2202 transcritor.py                                                               
+
+-a---l        17/10/2026     22:47           2207 web_stream_transcriber.py                                                    
+
+-a---l        18/10/2026     00:45           4478 youtube_playlist_transcriber.py                                              
+
 -a---l        17/10/2026     22:39           1842 youtube_transcriber.py
 
 ---
@@ -30599,14 +34047,22 @@ Completed At: 2026-10-18T11:13:33-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
--a---l        18/10/2026     11:03          13400 9VEJ_UqOH1Q.pt.md                                                            
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+-a---l        18/10/2026     11:03          13400 9VEJ_UqOH1Q.pt.md                                                            
+
 -a---l        18/10/2026     11:03          15981 r6X301OYHUo.pt.md
 
 ---
@@ -30618,17 +34074,28 @@ Completed At: 2026-10-18T11:13:42-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cursos\Venda_Todo_Santo_Dia_2026
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
-dar--l        18/10/2026     11:08                temp                                                                         
-dar--l        18/10/2026     01:37                temp_test                                                                    
-dar--l        18/10/2026     11:08                transcricoes                                                                 
--a---l        18/10/2026     11:08            580 progresso.json                                                               
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cursos\Venda_Todo_Santo_Dia_2026
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
+dar--l        18/10/2026     11:08                temp                                                                         
+
+dar--l        18/10/2026     01:37                temp_test                                                                    
+
+dar--l        18/10/2026     11:08                transcricoes                                                                 
+
+-a---l        18/10/2026     11:08            580 progresso.json                                                               
+
 -a---l        18/10/2026     01:36        4456448 temp_test01. aula - By @xEistibus ❤️‍🔥.mp4
 
 ---
@@ -30899,7 +34366,8 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-2010
 Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2010.log
 Log output:
-True
+True
+
 
 Last progress: 2s ago
 
@@ -31097,21 +34565,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 319 lines>
-tativa 1/3] Baixando 98.51 MB (timeout=300s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
-   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+tativa 1/3] Baixando 98.51 MB (timeout=300s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
 
 Last progress: 1m5s ago
 
@@ -31133,21 +34616,36 @@ Completed At: 2026-10-18T11:16:03-03:00
 
 The command exited with code 0.
 Output:
-usage: transcritor_youtube.py [-h] [--url URL] [--playlist]
-                              [--cookies-file COOKIES_FILE]
-                              [--browser BROWSER] [--batch-file BATCH_FILE]
-
-Transcritor Universal de YouTube (Windows, Mac, Linux)
-
-options:
-  -h, --help            show this help message and exit
-  --url URL             URL de um vídeo único ou de uma Playlist
-  --playlist            Força modo playlist
-  --cookies-file COOKIES_FILE
-                        Caminho do arquivo cookies.txt do navegador
-  --browser BROWSER     Usar cookies do navegador aberto: chrome, edge,
-                        safari, brave, firefox
-  --batch-file BATCH_FILE
+usage: transcritor_youtube.py [-h] [--url URL] [--playlist]
+
+                              [--cookies-file COOKIES_FILE]
+
+                              [--browser BROWSER] [--batch-file BATCH_FILE]
+
+
+
+Transcritor Universal de YouTube (Windows, Mac, Linux)
+
+
+
+options:
+
+  -h, --help            show this help message and exit
+
+  --url URL             URL de um vídeo único ou de uma Playlist
+
+  --playlist            Força modo playlist
+
+  --cookies-file COOKIES_FILE
+
+                        Caminho do arquivo cookies.txt do navegador
+
+  --browser BROWSER     Usar cookies do navegador aberto: chrome, edge,
+
+                        safari, brave, firefox
+
+  --batch-file BATCH_FILE
+
                         Arquivo com lista de URLs (um por linha ou JSON)
 
 ---
@@ -31159,19 +34657,32 @@ Completed At: 2026-10-18T11:16:56-03:00
 
 The command exited with code 0.
 Output:
-
-🚀 Iniciando processamento de 1 vídeo(s)...
-
---- [1/1] ---
-
-▶️ Processando: https://www.youtube.com/watch?v=r6X301OYHUo
-   📌 Título: OS 5 MELHORES LIVROS QUE EU LI EM 2024 (ID: r6X301OYHUo)
-   ⚡ SUCESSO INSTANTÂNEO em 4.27s! Salvo em:
-      OS_5_MELHORES_LIVROS_QUE_EU_LI_EM_2024_r6X301OYHUo.md
-
-=======================================================
-🏁 Finalizado! 1/1 transcrições concluídas.
-📁 Arquivos salvos em: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube
+
+
+🚀 Iniciando processamento de 1 vídeo(s)...
+
+
+
+--- [1/1] ---
+
+
+
+▶️ Processando: https://www.youtube.com/watch?v=r6X301OYHUo
+
+   📌 Título: OS 5 MELHORES LIVROS QUE EU LI EM 2024 (ID: r6X301OYHUo)
+
+   ⚡ SUCESSO INSTANTÂNEO em 4.27s! Salvo em:
+
+      OS_5_MELHORES_LIVROS_QUE_EU_LI_EM_2024_r6X301OYHUo.md
+
+
+
+=======================================================
+
+🏁 Finalizado! 1/1 transcrições concluídas.
+
+📁 Arquivos salvos em: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube
+
 =======================================================
 
 ---
@@ -31185,66 +34696,126 @@ Total Lines: 87
 Total Bytes: 16353
 Showing lines 1 to 60
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # OS 5 MELHORES LIVROS QUE EU LI EM 2024
-2: 
-3: - **URL:** https://www.youtube.com/watch?v=r6X301OYHUo
-4: - **ID do Vídeo:** `r6X301OYHUo`
-5: - **Método de Extração:** Legenda Instantânea YouTube (0 tokens)
-6: - **Data:** 2026-10-18 11:16:56
-7: 
-8: ---
-9: 
-10: ## 📝 Transcrição Completa
-11: 
-12: salve rapaziada eu sou o Raian Santos direto da minha casa de praia em Portugal e hoje eu vou compartilhar com vocês e os cinco livros que eu mais me amarrei em ler e escutar nesse ano de 2024 Lembrando que minha meta do ano são 100 livros eu estou em 81 não tem uma uma lâmpada aqui não dá vai dá para ver a claridade aqui da da minha lista tá e eu estou no meu 81º livro do
-13: 
-14: ano antes que os racistas invejosos comecem a falar que é mentira que é mentira e eu quero passar para você o porqu que eu leio barra escuto tanto os livros e a a razão é muito simples rapaziada aqui embaixo eu deixei o link para os audiolivros do Primeiro Milhão E do 10 milhão então se você não escutou esses livros que você Clique nesse link e comece a escutar esse merinho que eu acabei de fazer é a
-15: 
-16: principal razão pela qual eu leio tantos livros rapaziada existem pessoas que estudaram para ser médicos existem pessoas que estudaram para ser advogados existem pessoas que não estudaram e dirigem Uber existe pessoas que estudaram e viraram pilotos de avião a minha profissão é ser escritor e o que faz um escritor ele escreve livros só que para escrever livros ele tem que ler pelo menos 10 vezes mais do que ele escreve Tá então é isso aí foi uma
-17: 
-18: lição que eu aprendi num livro de Steven King era Steven King ou Hawking calma aí nome do livro é on riding que eu li em 2014 que é basicamente stepen King on writing é esse aqui ó Capa Preta esse aqui ó é basicamente um escritor a mem of the Craft tipo memórias é tipo arte um artesão basicamente ele escreve sobre as técnicas dele de escrever livro O que que ele faz quando ele tá com bloqueio criativo
-19: 
-20: Por que ele virou escritor blá blá blá blá blá então e eu li tanto li barra escutei tantos livros nesse ano de 2024 simplesmente porque Esse é meu trabalho eu passo de TRS a 5 horas do meu dia só lendo lendo com os olhos ou lendo com os ouvidos lendo livros ou lendo artigos de Psicologia tipo ou ah relatórios 10q 10k de empresa aberta em bolsa e isso aí foi um outro hábito que eu puxei esse
-21: 
-22: primeiro eu puxei do Steven King que para mim era uma referência como escritor e esse ábito de ler para um [censurado] coisas diferentes por 5 horas por dia veio de Warren Buffett que é um cara que estudou na mesma Universidade que eu então eu olhava para cima assim tipo eu quero ter o dinheiro desse [censurado] um dia e aí eu fui replicando o hábito dessas pessoas Ok eu espero que você tenha lido aí pelo menos um
-23: 
-24: ou três dos meus 11 livros se você não leu lembre-se daquele fantasma que vem de noite na sua casa bom vamos aqui pra lista e eu vou do quinto para o primeiro ok número 5 é um livro chamado remember the time vou mostrar aqui para você a capa dele aqui ó remember the Time protecting Michael Jackson his final Days eh cara tem tantos livros contando a biografia do Michael Jackson ele era pequeno foi [censurado] abusado pelo
-25: 
-26: pai e aí fechou com a motão e tal só que esse livro ele é escrito pelos três seguranças dele nos últimos dia barra anos de vida quando o Michael Jackson estava quebrado Tipo ele não tinha dinheiro para pagar e a diária do hotel que ele morava não tinha dinheiro para pagar o salário dos seguranças e nem a gasolina do carro é e mostra um pouco da negligência do Michael Jackson de lidar com dinheiro e com pessoas
-27: 
-28: e dizer não às pessoas é porque durante a vida dele inteira ele teve dinheiro infinito então é um cara que nunca precisou fazer conta e nessa nesse relato aqui dos seguranças dele Mostra aí um lado mais humano do Michael Jackson e querendo ou não ele meio que deixa entender que a morte do Michael Jackson foi hã como é que fala staged que Michael Jackson tá vivo e que ele não queria não tinha saúde nem vontade de
-29: 
-30: fazer aquela bateria inteira de shows em Londres e na verdade ele só assinou aquele contrato ali para fazer o tanto de shows eh porque ele tava realmente quebrado e tinha processos para pagar e dívidas para pagar então ele falou assim [censurado] é É como se eu no marketing digital tivesse quebrado vou falar assim op vou fazer um último lançamento entendeu que querem ou não é o dinheiro fácil Tipo se eu quiser fazer um dinheiro fácil eu
-31: 
-32: sento um dia um uma semana no hotel roteirizou um curso de Noma digital e lanço entendeu é mesma coisa dessa do Michael Jackson só que o que o livro deixa entender é que ele forjou a morte dele para fugir dessa responsabilidade um e para viver uma vida normal uma vida de ser humano normal e no livro fala que cara é o sonho do Michael Jackson é chegar num bar à beira de estrada e pedir uma cerveja
-33: 
-34: e sentar no balcão que é uma coisa que ele nunca pode fazer na vida entendeu então e e e querendo ou não a morte do Michael Jackson gerou um dinheiro absurdo talvez mais para a família dele do que fazer 50 shows em Londres entendeu então esse livro aqui que não foi tão hypado mostra um ângulo diferente interessante aí dos últimos dias de Michael Jackson e mostra um lado [censurado] mais humano do cara e ele fala assim
-35: 
-36: ó eu estou falando com o Mr são três pessoas né Michael Mr Jackson e king of pop tipo as pessoas são bipolares ele era tripolar bom esse aqui foi o número cinco do ano e eu quero lembrar você que eu prefiro livros que ninguém leu por uma simples um simples motivo eh se eu estou se eu leio livros que todo mundo leu eu vou pensar igual a todo mundo então esses livros aí que [censurado] o afegão
-37: 
-38: médio começa lendo segredos da mente milionária o homem mais rico da Babilônia mais esperto que o diabo cara livros de livraria mesmo livro meia bomba e cara são importantes para quem tá começando sim mas para um cara cascudo como eu não faz sentido eu ler livros que todo mundo leu beleza bom número quatro número quatro m de Daniel cara Daniel Jin tem um livro dessa grossura assim sobre petróleo que é o é tipo a Bíblia de
-39: 
-40: quem de quem quer entender sobre petróleo The Quest esse amarelo aqui ó esse terceiro Amarelo aí o segundo é the priz que é mais curtinho e esse map o pessoal que fica me perguntando aí livros sobre geopolítica geopolítica Eu acho que é o mais atual de todos na verdade eu recomendaria accidental super Power de Peter Zan mas accidental super Power foi escrito sei lá 10 15 anos atrás e só fala da geopolítica dos Estados Unidos que
-41: 
-42: querendo não é o rei do mundo é o país mais poderoso do mundo mas esse the new map ele mostra que o petróleo está por trás de todas as decisões do mundo tudo o que acontece no mundo tem petróleo por trás então para você entender o mundo entender geopolítica você tem que saber de petróleo eh Então esse livro aqui é muito interessante para quem gosta de geopolítica na verdade para quem quer entender sobre petróleo [censurado] pega
-43: 
-44: aí os livros aí do do Daniel yergin mas para quem quer entender sobre a geopolítica atual é esse aqui ó vermelho the new map Energy climate and The Clash of nations energia clima e a o conflito entre nações número três número três vou pegar aqui a foto para você o nome do livro é the formula How roges geniuses and Speed freaks reengineering Sport e como gênios como doidões eh re engineer é tipo reconstruíram a Fórmula 1
-45: 
-46: no esporte mais crescente do mundo e esse livro Ele pega a fórmula 1 desde os primórdios e mostra o tipo a fórmula 1 lá nos anos 50 60 era tipo Wing Suit hoje em dia tipo um esporte que tipo é de quatro pessoas que praticam uma vai morrer é é esporte de maluco naquela época lá e ele conta que naquela época era um era um uma questão de governo o governo da Itália não deixava Ferrari ter
-47: 
-48: piloto italiano era um bagulho desse por quê Porque morria e e e e [censurado] ao longo dos anos a Ferrari virou Talvez o melhor marketing geopolítico o melhor marketing diplomático da Itália como país e esse livro ele foca fala de Airton Sena mas ele foca muito mais nesse finalzinho de Fórmula 1 quando os americanos chegaram botaram o pau na mesa e meteram a colher e dizendo ó a fórmula 1 agora é um produto de entretenimento [censurado]
-49: 
-50: a competição vai ser vai ser jogado sobre as minhas leis minhas regras e eu vou vender as corridas para quem tiver disposto a comprar e aonde tá o dinheiro do mundo Oriente Médio aí botaram corrida no Baré ah Abu Dhabi aí duas na Arábia Saudita eh no Qatar aonde tem dinheiro [censurado] Estados Unidos tem dinheiro para um [censurado] pô 5 anos atrás não tinha corrido nos Estados Unidos hoje tem Miami auston Las Vegas e vai ter
-51: 
-52: outra acho que vai ter em Nova York agora mas é isso um monte de corrida basicamente mostrando como os americanos entraram no bagulho e monetizar a fundo a fórmula 1 e o livro termina com aquela treta lá entre o Hamilton e o verstapen que querendo ou não prova isso daí tipo não era legal pra fórmula 1 que o Hamilton ganhasse mais uma vez Tipo pra competitividade para a qualidade do produto cara era melhor ter um campeão
-53: 
-54: Jovem Geração Z que era streamer também e puxava público jovem entendeu E então cara esse livro aqui esse livro aqui é interessante para um [censurado] quem assistiu a série Drive to Survive cara pega esse livro para ler que vai ser bom para [censurado] o dois e o um são livros em português é livros em português Vou botar aqui ó número dois nome do livro parece cara o nome do livro parece livro de autoajuda barata mas chama
-55: 
-56: você aguenta ser feliz como cuidar da saúde mental e física para ter qualidade de vida cara totalmente tees totalmente [censurado] tem a foto do Artur Guerra e do nizan guanás na capa título meia bomba subtítulo meia bomba mas assim eu peguei esse livro para ler por quê Porque o nizan guanis cara nizan guanais é um dos maiores publicitários do Brasil ele vendeu a empresa dele botou algumas centenas de milhões no bolso e meio que entrou em
-57: 
-58: depressão profunda mais ou menos o que aconteceu comigo só que o nisan vendeu a empresa dele com 60 e [censurado] anos eu vendi com 31 32 31 eu tinha 31 ainda e eu senti a mesma coisa que que ele sentiu então é esse livro aqui de 81 livros está no número dois porque eu consegui me conectar com as dores do autor e me conectando com as dores do autor eu Ah aquele conteúdo foi muito mais fácil
-59: 
-60: de absorver e colocar em jogo colocar para jogo ah e esse o o o outro cara é um médico eu não sei qual Public deixa eu ver psiquiatra Artur Guerra é o psiquiatra do do do nizan e querendo ou não cara que que o psiquiatra faz o psiquiatra ele é um traficante de drogas Ah tu fala para ele lá ô tô com depressão tô com ansiedade toma aqui essa droga aqui e aí te deixa viciado naquela
+1: # OS 5 MELHORES LIVROS QUE EU LI EM 2024
+
+2: 
+
+3: - **URL:** https://www.youtube.com/watch?v=r6X301OYHUo
+
+4: - **ID do Vídeo:** `r6X301OYHUo`
+
+5: - **Método de Extração:** Legenda Instantânea YouTube (0 tokens)
+
+6: - **Data:** 2026-10-18 11:16:56
+
+7: 
+
+8: ---
+
+9: 
+
+10: ## 📝 Transcrição Completa
+
+11: 
+
+12: salve rapaziada eu sou o Raian Santos direto da minha casa de praia em Portugal e hoje eu vou compartilhar com vocês e os cinco livros que eu mais me amarrei em ler e escutar nesse ano de 2024 Lembrando que minha meta do ano são 100 livros eu estou em 81 não tem uma uma lâmpada aqui não dá vai dá para ver a claridade aqui da da minha lista tá e eu estou no meu 81º livro do
+
+13: 
+
+14: ano antes que os racistas invejosos comecem a falar que é mentira que é mentira e eu quero passar para você o porqu que eu leio barra escuto tanto os livros e a a razão é muito simples rapaziada aqui embaixo eu deixei o link para os audiolivros do Primeiro Milhão E do 10 milhão então se você não escutou esses livros que você Clique nesse link e comece a escutar esse merinho que eu acabei de fazer é a
+
+15: 
+
+16: principal razão pela qual eu leio tantos livros rapaziada existem pessoas que estudaram para ser médicos existem pessoas que estudaram para ser advogados existem pessoas que não estudaram e dirigem Uber existe pessoas que estudaram e viraram pilotos de avião a minha profissão é ser escritor e o que faz um escritor ele escreve livros só que para escrever livros ele tem que ler pelo menos 10 vezes mais do que ele escreve Tá então é isso aí foi uma
+
+17: 
+
+18: lição que eu aprendi num livro de Steven King era Steven King ou Hawking calma aí nome do livro é on riding que eu li em 2014 que é basicamente stepen King on writing é esse aqui ó Capa Preta esse aqui ó é basicamente um escritor a mem of the Craft tipo memórias é tipo arte um artesão basicamente ele escreve sobre as técnicas dele de escrever livro O que que ele faz quando ele tá com bloqueio criativo
+
+19: 
+
+20: Por que ele virou escritor blá blá blá blá blá então e eu li tanto li barra escutei tantos livros nesse ano de 2024 simplesmente porque Esse é meu trabalho eu passo de TRS a 5 horas do meu dia só lendo lendo com os olhos ou lendo com os ouvidos lendo livros ou lendo artigos de Psicologia tipo ou ah relatórios 10q 10k de empresa aberta em bolsa e isso aí foi um outro hábito que eu puxei esse
+
+21: 
+
+22: primeiro eu puxei do Steven King que para mim era uma referência como escritor e esse ábito de ler para um [censurado] coisas diferentes por 5 horas por dia veio de Warren Buffett que é um cara que estudou na mesma Universidade que eu então eu olhava para cima assim tipo eu quero ter o dinheiro desse [censurado] um dia e aí eu fui replicando o hábito dessas pessoas Ok eu espero que você tenha lido aí pelo menos um
+
+23: 
+
+24: ou três dos meus 11 livros se você não leu lembre-se daquele fantasma que vem de noite na sua casa bom vamos aqui pra lista e eu vou do quinto para o primeiro ok número 5 é um livro chamado remember the time vou mostrar aqui para você a capa dele aqui ó remember the Time protecting Michael Jackson his final Days eh cara tem tantos livros contando a biografia do Michael Jackson ele era pequeno foi [censurado] abusado pelo
+
+25: 
+
+26: pai e aí fechou com a motão e tal só que esse livro ele é escrito pelos três seguranças dele nos últimos dia barra anos de vida quando o Michael Jackson estava quebrado Tipo ele não tinha dinheiro para pagar e a diária do hotel que ele morava não tinha dinheiro para pagar o salário dos seguranças e nem a gasolina do carro é e mostra um pouco da negligência do Michael Jackson de lidar com dinheiro e com pessoas
+
+27: 
+
+28: e dizer não às pessoas é porque durante a vida dele inteira ele teve dinheiro infinito então é um cara que nunca precisou fazer conta e nessa nesse relato aqui dos seguranças dele Mostra aí um lado mais humano do Michael Jackson e querendo ou não ele meio que deixa entender que a morte do Michael Jackson foi hã como é que fala staged que Michael Jackson tá vivo e que ele não queria não tinha saúde nem vontade de
+
+29: 
+
+30: fazer aquela bateria inteira de shows em Londres e na verdade ele só assinou aquele contrato ali para fazer o tanto de shows eh porque ele tava realmente quebrado e tinha processos para pagar e dívidas para pagar então ele falou assim [censurado] é É como se eu no marketing digital tivesse quebrado vou falar assim op vou fazer um último lançamento entendeu que querem ou não é o dinheiro fácil Tipo se eu quiser fazer um dinheiro fácil eu
+
+31: 
+
+32: sento um dia um uma semana no hotel roteirizou um curso de Noma digital e lanço entendeu é mesma coisa dessa do Michael Jackson só que o que o livro deixa entender é que ele forjou a morte dele para fugir dessa responsabilidade um e para viver uma vida normal uma vida de ser humano normal e no livro fala que cara é o sonho do Michael Jackson é chegar num bar à beira de estrada e pedir uma cerveja
+
+33: 
+
+34: e sentar no balcão que é uma coisa que ele nunca pode fazer na vida entendeu então e e e querendo ou não a morte do Michael Jackson gerou um dinheiro absurdo talvez mais para a família dele do que fazer 50 shows em Londres entendeu então esse livro aqui que não foi tão hypado mostra um ângulo diferente interessante aí dos últimos dias de Michael Jackson e mostra um lado [censurado] mais humano do cara e ele fala assim
+
+35: 
+
+36: ó eu estou falando com o Mr são três pessoas né Michael Mr Jackson e king of pop tipo as pessoas são bipolares ele era tripolar bom esse aqui foi o número cinco do ano e eu quero lembrar você que eu prefiro livros que ninguém leu por uma simples um simples motivo eh se eu estou se eu leio livros que todo mundo leu eu vou pensar igual a todo mundo então esses livros aí que [censurado] o afegão
+
+37: 
+
+38: médio começa lendo segredos da mente milionária o homem mais rico da Babilônia mais esperto que o diabo cara livros de livraria mesmo livro meia bomba e cara são importantes para quem tá começando sim mas para um cara cascudo como eu não faz sentido eu ler livros que todo mundo leu beleza bom número quatro número quatro m de Daniel cara Daniel Jin tem um livro dessa grossura assim sobre petróleo que é o é tipo a Bíblia de
+
+39: 
+
+40: quem de quem quer entender sobre petróleo The Quest esse amarelo aqui ó esse terceiro Amarelo aí o segundo é the priz que é mais curtinho e esse map o pessoal que fica me perguntando aí livros sobre geopolítica geopolítica Eu acho que é o mais atual de todos na verdade eu recomendaria accidental super Power de Peter Zan mas accidental super Power foi escrito sei lá 10 15 anos atrás e só fala da geopolítica dos Estados Unidos que
+
+41: 
+
+42: querendo não é o rei do mundo é o país mais poderoso do mundo mas esse the new map ele mostra que o petróleo está por trás de todas as decisões do mundo tudo o que acontece no mundo tem petróleo por trás então para você entender o mundo entender geopolítica você tem que saber de petróleo eh Então esse livro aqui é muito interessante para quem gosta de geopolítica na verdade para quem quer entender sobre petróleo [censurado] pega
+
+43: 
+
+44: aí os livros aí do do Daniel yergin mas para quem quer entender sobre a geopolítica atual é esse aqui ó vermelho the new map Energy climate and The Clash of nations energia clima e a o conflito entre nações número três número três vou pegar aqui a foto para você o nome do livro é the formula How roges geniuses and Speed freaks reengineering Sport e como gênios como doidões eh re engineer é tipo reconstruíram a Fórmula 1
+
+45: 
+
+46: no esporte mais crescente do mundo e esse livro Ele pega a fórmula 1 desde os primórdios e mostra o tipo a fórmula 1 lá nos anos 50 60 era tipo Wing Suit hoje em dia tipo um esporte que tipo é de quatro pessoas que praticam uma vai morrer é é esporte de maluco naquela época lá e ele conta que naquela época era um era um uma questão de governo o governo da Itália não deixava Ferrari ter
+
+47: 
+
+48: piloto italiano era um bagulho desse por quê Porque morria e e e e [censurado] ao longo dos anos a Ferrari virou Talvez o melhor marketing geopolítico o melhor marketing diplomático da Itália como país e esse livro ele foca fala de Airton Sena mas ele foca muito mais nesse finalzinho de Fórmula 1 quando os americanos chegaram botaram o pau na mesa e meteram a colher e dizendo ó a fórmula 1 agora é um produto de entretenimento [censurado]
+
+49: 
+
+50: a competição vai ser vai ser jogado sobre as minhas leis minhas regras e eu vou vender as corridas para quem tiver disposto a comprar e aonde tá o dinheiro do mundo Oriente Médio aí botaram corrida no Baré ah Abu Dhabi aí duas na Arábia Saudita eh no Qatar aonde tem dinheiro [censurado] Estados Unidos tem dinheiro para um [censurado] pô 5 anos atrás não tinha corrido nos Estados Unidos hoje tem Miami auston Las Vegas e vai ter
+
+51: 
+
+52: outra acho que vai ter em Nova York agora mas é isso um monte de corrida basicamente mostrando como os americanos entraram no bagulho e monetizar a fundo a fórmula 1 e o livro termina com aquela treta lá entre o Hamilton e o verstapen que querendo ou não prova isso daí tipo não era legal pra fórmula 1 que o Hamilton ganhasse mais uma vez Tipo pra competitividade para a qualidade do produto cara era melhor ter um campeão
+
+53: 
+
+54: Jovem Geração Z que era streamer também e puxava público jovem entendeu E então cara esse livro aqui esse livro aqui é interessante para um [censurado] quem assistiu a série Drive to Survive cara pega esse livro para ler que vai ser bom para [censurado] o dois e o um são livros em português é livros em português Vou botar aqui ó número dois nome do livro parece cara o nome do livro parece livro de autoajuda barata mas chama
+
+55: 
+
+56: você aguenta ser feliz como cuidar da saúde mental e física para ter qualidade de vida cara totalmente tees totalmente [censurado] tem a foto do Artur Guerra e do nizan guanás na capa título meia bomba subtítulo meia bomba mas assim eu peguei esse livro para ler por quê Porque o nizan guanis cara nizan guanais é um dos maiores publicitários do Brasil ele vendeu a empresa dele botou algumas centenas de milhões no bolso e meio que entrou em
+
+57: 
+
+58: depressão profunda mais ou menos o que aconteceu comigo só que o nisan vendeu a empresa dele com 60 e [censurado] anos eu vendi com 31 32 31 eu tinha 31 ainda e eu senti a mesma coisa que que ele sentiu então é esse livro aqui de 81 livros está no número dois porque eu consegui me conectar com as dores do autor e me conectando com as dores do autor eu Ah aquele conteúdo foi muito mais fácil
+
+59: 
+
+60: de absorver e colocar em jogo colocar para jogo ah e esse o o o outro cara é um médico eu não sei qual Public deixa eu ver psiquiatra Artur Guerra é o psiquiatra do do do nizan e querendo ou não cara que que o psiquiatra faz o psiquiatra ele é um traficante de drogas Ah tu fala para ele lá ô tô com depressão tô com ansiedade toma aqui essa droga aqui e aí te deixa viciado naquela
+
 The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
 
 ---
@@ -31256,19 +34827,32 @@ Completed At: 2026-10-18T11:17:20-03:00
 
 The command exited with code 0.
 Output:
-
-🚀 Iniciando processamento de 1 vídeo(s)...
-
---- [1/1] ---
-
-▶️ Processando: https://www.youtube.com/watch?v=9VEJ_UqOH1Q
-   📌 Título: OS 103 LIVROS QUE EU LI EM 2024 (ID: 9VEJ_UqOH1Q)
-   ⚡ SUCESSO INSTANTÂNEO em 4.07s! Salvo em:
-      OS_103_LIVROS_QUE_EU_LI_EM_2024_9VEJ_UqOH1Q.md
-
-=======================================================
-🏁 Finalizado! 1/1 transcrições concluídas.
-📁 Arquivos salvos em: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube
+
+
+🚀 Iniciando processamento de 1 vídeo(s)...
+
+
+
+--- [1/1] ---
+
+
+
+▶️ Processando: https://www.youtube.com/watch?v=9VEJ_UqOH1Q
+
+   📌 Título: OS 103 LIVROS QUE EU LI EM 2024 (ID: 9VEJ_UqOH1Q)
+
+   ⚡ SUCESSO INSTANTÂNEO em 4.07s! Salvo em:
+
+      OS_103_LIVROS_QUE_EU_LI_EM_2024_9VEJ_UqOH1Q.md
+
+
+
+=======================================================
+
+🏁 Finalizado! 1/1 transcrições concluídas.
+
+📁 Arquivos salvos em: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\transcricoes_youtube
+
 =======================================================
 
 ---
@@ -31737,21 +35321,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 320 lines>
-scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
-   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
 
 Last progress: 2m41s ago
 
@@ -31859,21 +35458,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 320 lines>
-scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
-   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
 
 Last progress: 3m27s ago
 
@@ -32079,21 +35693,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 320 lines>
-scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
-   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
 
 Last progress: 7m51s ago
 
@@ -32139,21 +35768,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 320 lines>
-scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
-   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+scricoes\Aula_65_F061_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 66! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 67: #F063 01. aula - By @xEistibus ❤️‍🔥 (298.98 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 66 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
 
 Last progress: 8m27s ago
 
@@ -32166,13 +35810,20 @@ Completed At: 2026-10-18T11:25:17-03:00
 
 The command exited with code 0.
 Output:
-
-
-    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cursos\Venda_Todo_Santo_Dia_2026\temp
-
-
-Mode                 LastWriteTime         Length Name                                                                         
-----                 -------------         ------ ----                                                                         
+
+
+
+
+    Diretório: C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cursos\Venda_Todo_Santo_Dia_2026\temp
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                         
+
+----                 -------------         ------ ----                                                                         
+
 -a----        18/10/2026     11:25      640679936 temp_68.mp4
 
 ---
@@ -32257,11 +35908,23 @@ Status: DONE
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2101.log
 Log output:
 <truncated 15 lines>
-(00:00:02)[download]  127.00KiB at    2.73MiB/s (00:00:02)[download]  197.58KiB at    3.13MiB/s (00:00:02)[download] 100% of  197.58KiB in 00:00:02 at 75.61KiB/s
+(00:00:02)
+[download]  127.00KiB at    2.73MiB/s (00:00:02)
+[download]  197.58KiB at    3.13MiB/s (00:00:02)
+[download] 100% of  197.58KiB in 00:00:02 at 75.61KiB/s
 [info] Writing video subtitles to: temp_youtube\test_sub.pt-BR-orig.vtt
 WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
 [download] Destination: temp_youtube\test_sub.pt-BR-orig.vtt
-[download]    1.00KiB at  Unknown B/s (00:00:00)[download]    3.00KiB at    1.46MiB/s (00:00:00)[download]    7.00KiB at    1.89MiB/s (00:00:00)[download]   15.00KiB at    3.51MiB/s (00:00:00)[download]   31.00KiB at    5.28MiB/s (00:00:00)[download]   63.00KiB at    4.16MiB/s (00:00:00)[download]  127.00KiB at    2.16MiB/s (00:00:00)[download]  180.80KiB at    2.50MiB/s (00:00:00)[download] 100% of  180.80KiB in 00:00:00 at 979.31KiB/s
+
+[download]    1.00KiB at  Unknown B/s (00:00:00)
+[download]    3.00KiB at    1.46MiB/s (00:00:00)
+[download]    7.00KiB at    1.89MiB/s (00:00:00)
+[download]   15.00KiB at    3.51MiB/s (00:00:00)
+[download]   31.00KiB at    5.28MiB/s (00:00:00)
+[download]   63.00KiB at    4.16MiB/s (00:00:00)
+[download]  127.00KiB at    2.16MiB/s (00:00:00)
+[download]  180.80KiB at    2.50MiB/s (00:00:00)
+[download] 100% of  180.80KiB in 00:00:00 at 979.31KiB/s
 
 Last progress: 0s ago
 
@@ -32347,9 +36010,12 @@ Completed At: 2026-10-18T11:32:53-03:00
 
 The command exited with code 1.
 Output:
-  File "<string>", line 10
-    print(f'{i:02d}: {e.get(" title\)}
-                            ^
+  File "<string>", line 10
+
+    print(f'{i:02d}: {e.get(" title\)}
+
+                            ^
+
 SyntaxError: unterminated string literal (detected at line 10)
 
 ---
@@ -32363,21 +36029,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 326 lines>
-va 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
-   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
+va 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
+
 
 Last progress: 2m31s ago
 
@@ -32411,12 +36092,18 @@ Task: 0531bc27-2c19-4300-b36f-1b4a82f27c94/task-2115
 Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2115.log
 Log output:
-🔍 Obtendo lista de vídeos da playlist...
-📋 Encontrados 31 vídeos na playlist: Mastering Obsidian
-
-🚀 Iniciando prova de fogo com 31 vídeos!
-
-[01/31] ⚡ Puxando Vídeo 1: Why you NEED to learn Obsidian // EP1 Mastering Obsidian (ctetnQfSdfM)...
+🔍 Obtendo lista de vídeos da playlist...
+
+📋 Encontrados 31 vídeos na playlist: Mastering Obsidian
+
+
+
+🚀 Iniciando prova de fogo com 31 vídeos!
+
+
+
+[01/31] ⚡ Puxando Vídeo 1: Why you NEED to learn Obsidian // EP1 Mastering Obsidian (ctetnQfSdfM)...
+
 
 Last progress: 4s ago
 
@@ -32466,17 +36153,28 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2115.log
 Log output:
 <truncated 13 lines>
-Vault__EP_4.md
-[05/31] ⚡ Puxando Vídeo 5: How I Use Maps Of Content (MOCs) //  EP 5 Mastering Obsidian (AwRSTH72MYw)...
-   ✅ Sucesso em 5.10s! Salvo: Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia.md
-[06/31] ⚡ Puxando Vídeo 6: Top 5 Best Obsidian Themes // EP 6 Mastering Obsidian (EgA6Qmgp5CM)...
-   ✅ Sucesso em 8.49s! Salvo: Video_06_Top_5_Best_Obsidian_Themes__EP_6_Mastering_Obsidian.md
-[07/31] ⚡ Puxando Vídeo 7: How I Use Tags in Obsidian // EP 7 Mastering Obsidian (JBLzH4Lr2FM)...
-   ✅ Sucesso em 5.28s! Salvo: Video_07_How_I_Use_Tags_in_Obsidian__EP_7_Mastering_Obsidian.md
-[08/31] ⚡ Puxando Vídeo 8: Obsidian Templates And How I Use Them // EP 8 Mastering Obsidian (n22GOk5fKAg)...
-   ✅ Sucesso em 4.72s! Salvo: Video_08_Obsidian_Templates_And_How_I_Use_Them__EP_8_Mastering_O.md
-[09/31] ⚡ Puxando Vídeo 9: How I Use The Obsidian Graph View (Z8WIALfgaA4)...
-   ✅ Sucesso em 18.89s! Salvo: Video_09_How_I_Use_The_Obsidian_Graph_View.md
+Vault__EP_4.md
+
+[05/31] ⚡ Puxando Vídeo 5: How I Use Maps Of Content (MOCs) //  EP 5 Mastering Obsidian (AwRSTH72MYw)...
+
+   ✅ Sucesso em 5.10s! Salvo: Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia.md
+
+[06/31] ⚡ Puxando Vídeo 6: Top 5 Best Obsidian Themes // EP 6 Mastering Obsidian (EgA6Qmgp5CM)...
+
+   ✅ Sucesso em 8.49s! Salvo: Video_06_Top_5_Best_Obsidian_Themes__EP_6_Mastering_Obsidian.md
+
+[07/31] ⚡ Puxando Vídeo 7: How I Use Tags in Obsidian // EP 7 Mastering Obsidian (JBLzH4Lr2FM)...
+
+   ✅ Sucesso em 5.28s! Salvo: Video_07_How_I_Use_Tags_in_Obsidian__EP_7_Mastering_Obsidian.md
+
+[08/31] ⚡ Puxando Vídeo 8: Obsidian Templates And How I Use Them // EP 8 Mastering Obsidian (n22GOk5fKAg)...
+
+   ✅ Sucesso em 4.72s! Salvo: Video_08_Obsidian_Templates_And_How_I_Use_Them__EP_8_Mastering_O.md
+
+[09/31] ⚡ Puxando Vídeo 9: How I Use The Obsidian Graph View (Z8WIALfgaA4)...
+
+   ✅ Sucesso em 18.89s! Salvo: Video_09_How_I_Use_The_Obsidian_Graph_View.md
+
 
 Last progress: 0s ago
 
@@ -32502,21 +36200,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 326 lines>
-va 1/3] Baixando 298.98 MB (timeout=747s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
-   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
+va 1/3] Baixando 298.98 MB (timeout=747s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
+
 
 Last progress: 4m33s ago
 
@@ -32551,18 +36264,30 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2115.log
 Log output:
 <truncated 44 lines>
-yj2zxu_E)...
-   ⚠️ Legenda PT direta não encontrada para dR-yj2zxu_E, tentando fallback...
-[21/31] ⚡ Puxando Vídeo 21: Building a USEFUL Dashboard in Obsidian (AatZl1Z_n-g)...
-   ⚠️ Legenda PT direta não encontrada para AatZl1Z_n-g, tentando fallback...
-[22/31] ⚡ Puxando Vídeo 22: Building a USEFUL Habit Tracker in Obsidian (W_leEJHBZW4)...
-   ⚠️ Legenda PT direta não encontrada para W_leEJHBZW4, tentando fallback...
-[23/31] ⚡ Puxando Vídeo 23: PRODUCTIVELY Learning New Things Using Obsidian (DwSNZEW6jCU)...
-   ✅ Sucesso em 5.11s! Salvo: Video_23_PRODUCTIVELY_Learning_New_Things_Using_Obsidian.md
-[24/31] ⚡ Puxando Vídeo 24: Obsidian For Content Creators (ft. Projects Plugin) (jovUqLbqS1Y)...
-   ⚠️ Legenda PT direta não encontrada para jovUqLbqS1Y, tentando fallback...
-[25/31] ⚡ Puxando Vídeo 25: Most USEFUL Obsidian Plugins I Actually Use (cBm95iCcX2E)...
-   ⚠️ Legenda PT direta não encontrada para cBm95iCcX2E, tentando fallback...
+yj2zxu_E)...
+
+   ⚠️ Legenda PT direta não encontrada para dR-yj2zxu_E, tentando fallback...
+
+[21/31] ⚡ Puxando Vídeo 21: Building a USEFUL Dashboard in Obsidian (AatZl1Z_n-g)...
+
+   ⚠️ Legenda PT direta não encontrada para AatZl1Z_n-g, tentando fallback...
+
+[22/31] ⚡ Puxando Vídeo 22: Building a USEFUL Habit Tracker in Obsidian (W_leEJHBZW4)...
+
+   ⚠️ Legenda PT direta não encontrada para W_leEJHBZW4, tentando fallback...
+
+[23/31] ⚡ Puxando Vídeo 23: PRODUCTIVELY Learning New Things Using Obsidian (DwSNZEW6jCU)...
+
+   ✅ Sucesso em 5.11s! Salvo: Video_23_PRODUCTIVELY_Learning_New_Things_Using_Obsidian.md
+
+[24/31] ⚡ Puxando Vídeo 24: Obsidian For Content Creators (ft. Projects Plugin) (jovUqLbqS1Y)...
+
+   ⚠️ Legenda PT direta não encontrada para jovUqLbqS1Y, tentando fallback...
+
+[25/31] ⚡ Puxando Vídeo 25: Most USEFUL Obsidian Plugins I Actually Use (cBm95iCcX2E)...
+
+   ⚠️ Legenda PT direta não encontrada para cBm95iCcX2E, tentando fallback...
+
 
 Last progress: 0s ago
 
@@ -32812,7 +36537,15 @@ WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is 
 [info] Writing video subtitles to: temp_youtube\test_14_retry.pt.vtt
 WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
 [download] Destination: temp_youtube\test_14_retry.pt.vtt
-[download]    1.00KiB at  993.68KiB/s (00:00:00)[download]    3.00KiB at    1.01MiB/s (00:00:00)[download]    7.00KiB at    2.09MiB/s (00:00:00)[download]   15.00KiB at    3.31MiB/s (00:00:00)[download]   31.00KiB at    2.81MiB/s (00:00:00)[download]   63.00KiB at    3.77MiB/s (00:00:00)[download]   98.74KiB at    3.41MiB/s (00:00:00)[download] 100% of   98.74KiB in 00:00:00 at 220.28KiB/s
+
+[download]    1.00KiB at  993.68KiB/s (00:00:00)
+[download]    3.00KiB at    1.01MiB/s (00:00:00)
+[download]    7.00KiB at    2.09MiB/s (00:00:00)
+[download]   15.00KiB at    3.31MiB/s (00:00:00)
+[download]   31.00KiB at    2.81MiB/s (00:00:00)
+[download]   63.00KiB at    3.77MiB/s (00:00:00)
+[download]   98.74KiB at    3.41MiB/s (00:00:00)
+[download] 100% of   98.74KiB in 00:00:00 at 220.28KiB/s
 
 ---
 
@@ -32836,21 +36569,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 327 lines>
-es\Aula_66_F062_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
-   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
-   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_68_F064_01_aula_-_By_xEistibus__2.md
+es\Aula_66_F062_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 67! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 68: #F064 01. aula - By @xEistibus ❤️‍🔥_2 (901.16 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 67 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_68_F064_01_aula_-_By_xEistibus__2.md
+
 
 Last progress: 4m54s ago
 
@@ -32885,18 +36633,30 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2160.log
 Log output:
 <truncated 9 lines>
-ito com sucesso: The BEST Way To Add Media To Your Obsidi...
-[05/31] ⏩ Já transcrito com sucesso: How I Use Maps Of Content (MOCs) //  EP ...
-[06/31] ⏩ Já transcrito com sucesso: Top 5 Best Obsidian Themes // EP 6 Maste...
-[07/31] ⏩ Já transcrito com sucesso: How I Use Tags in Obsidian // EP 7 Maste...
-[08/31] ⏩ Já transcrito com sucesso: Obsidian Templates And How I Use Them //...
-[09/31] ⏩ Já transcrito com sucesso: How I Use The Obsidian Graph View...
-[10/31] ⏩ Já transcrito com sucesso: 1 vs 2 Obsidian Vaults - How Many Should...
-[11/31] ⏩ Já transcrito com sucesso: Every USEFUL Markdown Syntax That I Use ...
-[12/31] ⏩ Já transcrito com sucesso: YAML in Obsidian - A Prerequisite For Da...
-[13/31] ⏩ Já transcrito com sucesso: Automate Your Vault With Dataview - How ...
-[14/31] ⚡ Puxando Vídeo 14: How To Create a Movie Database in Obsidian (t-hKCgGhQuk)...
-   ✅ Sucesso em 4.02s! Salvo: Video_14_How_To_Create_a_Movie_Database_in_Obsidian.md
+ito com sucesso: The BEST Way To Add Media To Your Obsidi...
+
+[05/31] ⏩ Já transcrito com sucesso: How I Use Maps Of Content (MOCs) //  EP ...
+
+[06/31] ⏩ Já transcrito com sucesso: Top 5 Best Obsidian Themes // EP 6 Maste...
+
+[07/31] ⏩ Já transcrito com sucesso: How I Use Tags in Obsidian // EP 7 Maste...
+
+[08/31] ⏩ Já transcrito com sucesso: Obsidian Templates And How I Use Them //...
+
+[09/31] ⏩ Já transcrito com sucesso: How I Use The Obsidian Graph View...
+
+[10/31] ⏩ Já transcrito com sucesso: 1 vs 2 Obsidian Vaults - How Many Should...
+
+[11/31] ⏩ Já transcrito com sucesso: Every USEFUL Markdown Syntax That I Use ...
+
+[12/31] ⏩ Já transcrito com sucesso: YAML in Obsidian - A Prerequisite For Da...
+
+[13/31] ⏩ Já transcrito com sucesso: Automate Your Vault With Dataview - How ...
+
+[14/31] ⚡ Puxando Vídeo 14: How To Create a Movie Database in Obsidian (t-hKCgGhQuk)...
+
+   ✅ Sucesso em 4.02s! Salvo: Video_14_How_To_Create_a_Movie_Database_in_Obsidian.md
+
 
 Last progress: 2s ago
 
@@ -32932,17 +36692,28 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2160.log
 Log output:
 <truncated 28 lines>
-Safety_and_Future_Proofness_of_Obsidian_Community_Plugi.md
-[19/31] ⚡ Puxando Vídeo 19: Notion Databases In Obsidian - It's FINALLY Here! (9oaEOFPxT9g)...
-   ✅ Sucesso em 3.78s! Salvo: Video_19_Notion_Databases_In_Obsidian_-_Its_FINALLY_Here.md
-[20/31] ⚡ Puxando Vídeo 20: How I Listen AND Take Notes on Podcasts INSIDE Obsidian (dR-yj2zxu_E)...
-   ✅ Sucesso em 5.58s! Salvo: Video_20_How_I_Listen_AND_Take_Notes_on_Podcasts_INSIDE_Obsidian.md
-[21/31] ⚡ Puxando Vídeo 21: Building a USEFUL Dashboard in Obsidian (AatZl1Z_n-g)...
-   ✅ Sucesso em 4.94s! Salvo: Video_21_Building_a_USEFUL_Dashboard_in_Obsidian.md
-[22/31] ⚡ Puxando Vídeo 22: Building a USEFUL Habit Tracker in Obsidian (W_leEJHBZW4)...
-   ✅ Sucesso em 6.91s! Salvo: Video_22_Building_a_USEFUL_Habit_Tracker_in_Obsidian.md
-[23/31] ⏩ Já transcrito com sucesso: PRODUCTIVELY Learning New Things Using O...
-[24/31] ⚡ Puxando Vídeo 24: Obsidian For Content Creators (ft. Projects Plugin) (jovUqLbqS1Y)...
+Safety_and_Future_Proofness_of_Obsidian_Community_Plugi.md
+
+[19/31] ⚡ Puxando Vídeo 19: Notion Databases In Obsidian - It's FINALLY Here! (9oaEOFPxT9g)...
+
+   ✅ Sucesso em 3.78s! Salvo: Video_19_Notion_Databases_In_Obsidian_-_Its_FINALLY_Here.md
+
+[20/31] ⚡ Puxando Vídeo 20: How I Listen AND Take Notes on Podcasts INSIDE Obsidian (dR-yj2zxu_E)...
+
+   ✅ Sucesso em 5.58s! Salvo: Video_20_How_I_Listen_AND_Take_Notes_on_Podcasts_INSIDE_Obsidian.md
+
+[21/31] ⚡ Puxando Vídeo 21: Building a USEFUL Dashboard in Obsidian (AatZl1Z_n-g)...
+
+   ✅ Sucesso em 4.94s! Salvo: Video_21_Building_a_USEFUL_Dashboard_in_Obsidian.md
+
+[22/31] ⚡ Puxando Vídeo 22: Building a USEFUL Habit Tracker in Obsidian (W_leEJHBZW4)...
+
+   ✅ Sucesso em 6.91s! Salvo: Video_22_Building_a_USEFUL_Habit_Tracker_in_Obsidian.md
+
+[23/31] ⏩ Já transcrito com sucesso: PRODUCTIVELY Learning New Things Using O...
+
+[24/31] ⚡ Puxando Vídeo 24: Obsidian For Content Creators (ft. Projects Plugin) (jovUqLbqS1Y)...
+
 
 Last progress: 2s ago
 
@@ -32968,21 +36739,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 333 lines>
-a 1/3] Baixando 901.16 MB (timeout=2252s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
-   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
-   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_68_F064_01_aula_-_By_xEistibus__2.md
-   🎵 Áudio extraído para Aula 69! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 70: #F066 01. aula - By @xEistibus ❤️‍🔥 (272.27 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 69 em paralelo...
-   📥 [Tentativa 1/3] Baixando 272.27 MB (timeout=680s)...
+a 1/3] Baixando 901.16 MB (timeout=2252s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_67_F063_01_aula_-_By_xEistibus.md
+
+   🎵 Áudio extraído para Aula 68! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 69: #F065 01. aula - By @xEistibus ❤️‍🔥_2 (481.86 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 68 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 481.86 MB (timeout=1204s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_68_F064_01_aula_-_By_xEistibus__2.md
+
+   🎵 Áudio extraído para Aula 69! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 70: #F066 01. aula - By @xEistibus ❤️‍🔥 (272.27 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 69 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 272.27 MB (timeout=680s)...
+
 
 Last progress: 23s ago
 
@@ -33005,19 +36791,32 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2160.log
 Log output:
 <truncated 36 lines>
-racker_in_Obsidian.md
-[23/31] ⏩ Já transcrito com sucesso: PRODUCTIVELY Learning New Things Using O...
-[24/31] ⚡ Puxando Vídeo 24: Obsidian For Content Creators (ft. Projects Plugin) (jovUqLbqS1Y)...
-   ✅ Sucesso em 7.35s! Salvo: Video_24_Obsidian_For_Content_Creators_ft_Projects_Plugin.md
-[25/31] ⚡ Puxando Vídeo 25: Most USEFUL Obsidian Plugins I Actually Use (cBm95iCcX2E)...
-   ✅ Sucesso em 10.08s! Salvo: Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md
-[26/31] ⚡ Puxando Vídeo 26: Planning For 2023 Using Obsidian (pLQBZ1uYDac)...
-   ✅ Sucesso em 6.96s! Salvo: Video_26_Planning_For_2023_Using_Obsidian.md
-[27/31] ⏩ Já transcrito com sucesso: How I’m ACTUALLY Using The Obsidian Canv...
-[28/31] ⚡ Puxando Vídeo 28: How I'm Using AI *WITH* My Obsidian Vault (tNAsLbGdM6A)...
-      [429 detectado] Aguardando 5s antes de retentar...
-      [429 detectado] Aguardando 10s antes de retentar...
-      [429 detectado] Aguardando 15s antes de retentar...
+racker_in_Obsidian.md
+
+[23/31] ⏩ Já transcrito com sucesso: PRODUCTIVELY Learning New Things Using O...
+
+[24/31] ⚡ Puxando Vídeo 24: Obsidian For Content Creators (ft. Projects Plugin) (jovUqLbqS1Y)...
+
+   ✅ Sucesso em 7.35s! Salvo: Video_24_Obsidian_For_Content_Creators_ft_Projects_Plugin.md
+
+[25/31] ⚡ Puxando Vídeo 25: Most USEFUL Obsidian Plugins I Actually Use (cBm95iCcX2E)...
+
+   ✅ Sucesso em 10.08s! Salvo: Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md
+
+[26/31] ⚡ Puxando Vídeo 26: Planning For 2023 Using Obsidian (pLQBZ1uYDac)...
+
+   ✅ Sucesso em 6.96s! Salvo: Video_26_Planning_For_2023_Using_Obsidian.md
+
+[27/31] ⏩ Já transcrito com sucesso: How I’m ACTUALLY Using The Obsidian Canv...
+
+[28/31] ⚡ Puxando Vídeo 28: How I'm Using AI *WITH* My Obsidian Vault (tNAsLbGdM6A)...
+
+      [429 detectado] Aguardando 5s antes de retentar...
+
+      [429 detectado] Aguardando 10s antes de retentar...
+
+      [429 detectado] Aguardando 15s antes de retentar...
+
 
 Last progress: 0s ago
 
@@ -33051,20 +36850,34 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-2160.log
 Log output:
 <truncated 40 lines>
-eo 25: Most USEFUL Obsidian Plugins I Actually Use (cBm95iCcX2E)...
-   ✅ Sucesso em 10.08s! Salvo: Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md
-[26/31] ⚡ Puxando Vídeo 26: Planning For 2023 Using Obsidian (pLQBZ1uYDac)...
-   ✅ Sucesso em 6.96s! Salvo: Video_26_Planning_For_2023_Using_Obsidian.md
-[27/31] ⏩ Já transcrito com sucesso: How I’m ACTUALLY Using The Obsidian Canv...
-[28/31] ⚡ Puxando Vídeo 28: How I'm Using AI *WITH* My Obsidian Vault (tNAsLbGdM6A)...
-      [429 detectado] Aguardando 5s antes de retentar...
-      [429 detectado] Aguardando 10s antes de retentar...
-      [429 detectado] Aguardando 15s antes de retentar...
-   ⚠️ Legenda PT não obtida para tNAsLbGdM6A.
-[29/31] ⚡ Puxando Vídeo 29: The Obsidian Feature You Didn’t Know You NEEDED (EEZ12ZDBtpw)...
-      [429 detectado] Aguardando 5s antes de retentar...
-      [429 detectado] Aguardando 10s antes de retentar...
-      [429 detectado] Aguardando 15s antes de retentar...
+eo 25: Most USEFUL Obsidian Plugins I Actually Use (cBm95iCcX2E)...
+
+   ✅ Sucesso em 10.08s! Salvo: Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md
+
+[26/31] ⚡ Puxando Vídeo 26: Planning For 2023 Using Obsidian (pLQBZ1uYDac)...
+
+   ✅ Sucesso em 6.96s! Salvo: Video_26_Planning_For_2023_Using_Obsidian.md
+
+[27/31] ⏩ Já transcrito com sucesso: How I’m ACTUALLY Using The Obsidian Canv...
+
+[28/31] ⚡ Puxando Vídeo 28: How I'm Using AI *WITH* My Obsidian Vault (tNAsLbGdM6A)...
+
+      [429 detectado] Aguardando 5s antes de retentar...
+
+      [429 detectado] Aguardando 10s antes de retentar...
+
+      [429 detectado] Aguardando 15s antes de retentar...
+
+   ⚠️ Legenda PT não obtida para tNAsLbGdM6A.
+
+[29/31] ⚡ Puxando Vídeo 29: The Obsidian Feature You Didn’t Know You NEEDED (EEZ12ZDBtpw)...
+
+      [429 detectado] Aguardando 5s antes de retentar...
+
+      [429 detectado] Aguardando 10s antes de retentar...
+
+      [429 detectado] Aguardando 15s antes de retentar...
+
 
 Last progress: 8s ago
 
@@ -33114,7 +36927,16 @@ sionos player API JSON
 [info] Writing video subtitles to: temp_youtube\tNAsLbGdM6A.pt.vtt
 WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
 [download] Destination: temp_youtube\tNAsLbGdM6A.pt.vtt
-[download]    1.00KiB at  960.45KiB/s (00:00:02)[download]    3.00KiB at 1016.39KiB/s (00:00:02)[download]    7.00KiB at    1.94MiB/s (00:00:02)[download]   15.00KiB at    3.13MiB/s (00:00:02)[download]   31.00KiB at    5.08MiB/s (00:00:02)[download]   63.00KiB at    5.38MiB/s (00:00:02)[download]  127.00KiB at    2.27MiB/s (00:00:02)[download]  130.19KiB at    2.24MiB/s (00:00:02)[download] 100% of  130.19KiB in 00:00:02 at 57.57KiB/s
+
+[download]    1.00KiB at  960.45KiB/s (00:00:02)
+[download]    3.00KiB at 1016.39KiB/s (00:00:02)
+[download]    7.00KiB at    1.94MiB/s (00:00:02)
+[download]   15.00KiB at    3.13MiB/s (00:00:02)
+[download]   31.00KiB at    5.08MiB/s (00:00:02)
+[download]   63.00KiB at    5.38MiB/s (00:00:02)
+[download]  127.00KiB at    2.27MiB/s (00:00:02)
+[download]  130.19KiB at    2.24MiB/s (00:00:02)
+[download] 100% of  130.19KiB in 00:00:02 at 57.57KiB/s
 
 Last progress: 1s ago
 
@@ -33147,7 +36969,16 @@ visionos player API JSON
 [info] Writing video subtitles to: temp_youtube\EEZ12ZDBtpw.pt.vtt
 WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
 [download] Destination: temp_youtube\EEZ12ZDBtpw.pt.vtt
-[download]    1.00KiB at  375.09KiB/s (00:00:01)[download]    3.00KiB at  366.03KiB/s (00:00:01)[download]    7.00KiB at  695.54KiB/s (00:00:01)[download]   15.00KiB at    1.26MiB/s (00:00:01)[download]   31.00KiB at    2.28MiB/s (00:00:01)[download]   63.00KiB at  293.46KiB/s (00:00:02)[download]  127.00KiB at  423.70KiB/s (00:00:02)[download]  151.99KiB at  492.26KiB/s (00:00:02)[download] 100% of  151.99KiB in 00:00:02 at 67.86KiB/s
+
+[download]    1.00KiB at  375.09KiB/s (00:00:01)
+[download]    3.00KiB at  366.03KiB/s (00:00:01)
+[download]    7.00KiB at  695.54KiB/s (00:00:01)
+[download]   15.00KiB at    1.26MiB/s (00:00:01)
+[download]   31.00KiB at    2.28MiB/s (00:00:01)
+[download]   63.00KiB at  293.46KiB/s (00:00:02)
+[download]  127.00KiB at  423.70KiB/s (00:00:02)
+[download]  151.99KiB at  492.26KiB/s (00:00:02)
+[download] 100% of  151.99KiB in 00:00:02 at 67.86KiB/s
 
 Last progress: 2s ago
 
@@ -33160,7 +36991,8 @@ Completed At: 2026-10-18T11:46:19-03:00
 
 The command exited with code 0.
 Output:
-Updated 28
+Updated 28
+
 Updated 29
 
 ---
@@ -33172,7 +37004,8 @@ Completed At: 2026-10-18T11:46:27-03:00
 
 The command exited with code 0.
 Output:
-Total de v�deos encontrados: 31
+Total de v�deos encontrados: 31
+
 Total 100% Completos: 31/31
 
 ---
@@ -33197,44 +37030,82 @@ Total Lines: 39
 Total Bytes: 7468
 Showing lines 1 to 39
 The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
-1: # 📚 Índice da Playlist: Mastering Obsidian (31 de 31 Concluídos)
-2: 
-3: - **Total de Vídeos:** 31
-4: - **Playlist URL:** https://www.youtube.com/playlist?list=PL7oLu8NfQd84_gsyqBVSVgUmCCgcvSZMx
-5: - **Idioma das Transcrições:** Português (pt-BR / pt)
-6: 
-7: | # | Posição | Título do Vídeo | Arquivo Markdown | Status |
-8: |---|---------|-----------------|------------------|--------|
-9: | 01 | Vídeo 01 de 31 | Why you NEED to learn Obsidian // EP1 Mastering Obsidian | [Video_01_Why_you_NEED_to_learn_Obsidian__EP1_Mastering_Obsidian.md](Video_01_Why_you_NEED_to_learn_Obsidian__EP1_Mastering_Obsidian.md) | ✅ 100% Transcrito |
-10: | 02 | Vídeo 02 de 31 | The 5 BEST Obsidian Plugins I Use // EP 2 Mastering Obsidian | [Video_02_The_5_BEST_Obsidian_Plugins_I_Use__EP_2_Mastering_Obsid.md](Video_02_The_5_BEST_Obsidian_Plugins_I_Use__EP_2_Mastering_Obsid.md) | ✅ 100% Transcrito |
-11: | 03 | Vídeo 03 de 31 | How To Backup Obsidian - Best Options  // EP3 Mastering Obsidian | [Video_03_How_To_Backup_Obsidian_-_Best_Options___EP3_Mastering_O.md](Video_03_How_To_Backup_Obsidian_-_Best_Options___EP3_Mastering_O.md) | ✅ 100% Transcrito |
-12: | 04 | Vídeo 04 de 31 | The BEST Way To Add Media To Your Obsidian Vault // EP 4 | [Video_04_The_BEST_Way_To_Add_Media_To_Your_Obsidian_Vault__EP_4.md](Video_04_The_BEST_Way_To_Add_Media_To_Your_Obsidian_Vault__EP_4.md) | ✅ 100% Transcrito |
-13: | 05 | Vídeo 05 de 31 | How I Use Maps Of Content (MOCs) //  EP 5 Mastering Obsidian | [Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia.md](Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia.md) | ✅ 100% Transcrito |
-14: | 06 | Vídeo 06 de 31 | Top 5 Best Obsidian Themes // EP 6 Mastering Obsidian | [Video_06_Top_5_Best_Obsidian_Themes__EP_6_Mastering_Obsidian.md](Video_06_Top_5_Best_Obsidian_Themes__EP_6_Mastering_Obsidian.md) | ✅ 100% Transcrito |
-15: | 07 | Vídeo 07 de 31 | How I Use Tags in Obsidian // EP 7 Mastering Obsidian | [Video_07_How_I_Use_Tags_in_Obsidian__EP_7_Mastering_Obsidian.md](Video_07_How_I_Use_Tags_in_Obsidian__EP_7_Mastering_Obsidian.md) | ✅ 100% Transcrito |
-16: | 08 | Vídeo 08 de 31 | Obsidian Templates And How I Use Them // EP 8 Mastering Obsidian | [Video_08_Obsidian_Templates_And_How_I_Use_Them__EP_8_Mastering_O.md](Video_08_Obsidian_Templates_And_How_I_Use_Them__EP_8_Mastering_O.md) | ✅ 100% Transcrito |
-17: | 09 | Vídeo 09 de 31 | How I Use The Obsidian Graph View | [Video_09_How_I_Use_The_Obsidian_Graph_View.md](Video_09_How_I_Use_The_Obsidian_Graph_View.md) | ✅ 100% Transcrito |
-18: | 10 | Vídeo 10 de 31 | 1 vs 2 Obsidian Vaults - How Many Should You Have? | [Video_10_1_vs_2_Obsidian_Vaults_-_How_Many_Should_You_Have.md](Video_10_1_vs_2_Obsidian_Vaults_-_How_Many_Should_You_Have.md) | ✅ 100% Transcrito |
-19: | 11 | Vídeo 11 de 31 | Every USEFUL Markdown Syntax That I Use in Obsidian | [Video_11_Every_USEFUL_Markdown_Syntax_That_I_Use_in_Obsidian.md](Video_11_Every_USEFUL_Markdown_Syntax_That_I_Use_in_Obsidian.md) | ✅ 100% Transcrito |
-20: | 12 | Vídeo 12 de 31 | YAML in Obsidian - A Prerequisite For Dataview | [Video_12_YAML_in_Obsidian_-_A_Prerequisite_For_Dataview.md](Video_12_YAML_in_Obsidian_-_A_Prerequisite_For_Dataview.md) | ✅ 100% Transcrito |
-21: | 13 | Vídeo 13 de 31 | Automate Your Vault With Dataview - How To Use Dataview in Obsidian | [Video_13_Automate_Your_Vault_With_Dataview_-_How_To_Use_Dataview.md](Video_13_Automate_Your_Vault_With_Dataview_-_How_To_Use_Dataview.md) | ✅ 100% Transcrito |
-22: | 14 | Vídeo 14 de 31 | How To Create a Movie Database in Obsidian | [Video_14_How_To_Create_a_Movie_Database_in_Obsidian.md](Video_14_How_To_Create_a_Movie_Database_in_Obsidian.md) | ✅ 100% Transcrito |
-23: | 15 | Vídeo 15 de 31 | Building A Book Library In Obsidian | [Video_15_Building_A_Book_Library_In_Obsidian.md](Video_15_Building_A_Book_Library_In_Obsidian.md) | ✅ 100% Transcrito |
-24: | 16 | Vídeo 16 de 31 | Journaling - How I Track My Long Term Quality Of Life In Obsidian | [Video_16_Journaling_-_How_I_Track_My_Long_Term_Quality_Of_Life_I.md](Video_16_Journaling_-_How_I_Track_My_Long_Term_Quality_Of_Life_I.md) | ✅ 100% Transcrito |
-25: | 17 | Vídeo 17 de 31 | Automate Your Vault With Templater - How to Use Templater in Obsidian | [Video_17_Automate_Your_Vault_With_Templater_-_How_to_Use_Templat.md](Video_17_Automate_Your_Vault_With_Templater_-_How_to_Use_Templat.md) | ✅ 100% Transcrito |
-26: | 18 | Vídeo 18 de 31 | Safety and Future Proofness of Obsidian Community Plugins | [Video_18_Safety_and_Future_Proofness_of_Obsidian_Community_Plugi.md](Video_18_Safety_and_Future_Proofness_of_Obsidian_Community_Plugi.md) | ✅ 100% Transcrito |
-27: | 19 | Vídeo 19 de 31 | Notion Databases In Obsidian - It's FINALLY Here! | [Video_19_Notion_Databases_In_Obsidian_-_Its_FINALLY_Here.md](Video_19_Notion_Databases_In_Obsidian_-_Its_FINALLY_Here.md) | ✅ 100% Transcrito |
-28: | 20 | Vídeo 20 de 31 | How I Listen AND Take Notes on Podcasts INSIDE Obsidian | [Video_20_How_I_Listen_AND_Take_Notes_on_Podcasts_INSIDE_Obsidian.md](Video_20_How_I_Listen_AND_Take_Notes_on_Podcasts_INSIDE_Obsidian.md) | ✅ 100% Transcrito |
-29: | 21 | Vídeo 21 de 31 | Building a USEFUL Dashboard in Obsidian | [Video_21_Building_a_USEFUL_Dashboard_in_Obsidian.md](Video_21_Building_a_USEFUL_Dashboard_in_Obsidian.md) | ✅ 100% Transcrito |
-30: | 22 | Vídeo 22 de 31 | Building a USEFUL Habit Tracker in Obsidian | [Video_22_Building_a_USEFUL_Habit_Tracker_in_Obsidian.md](Video_22_Building_a_USEFUL_Habit_Tracker_in_Obsidian.md) | ✅ 100% Transcrito |
-31: | 23 | Vídeo 23 de 31 | PRODUCTIVELY Learning New Things Using Obsidian | [Video_23_PRODUCTIVELY_Learning_New_Things_Using_Obsidian.md](Video_23_PRODUCTIVELY_Learning_New_Things_Using_Obsidian.md) | ✅ 100% Transcrito |
-32: | 24 | Vídeo 24 de 31 | Obsidian For Content Creators (ft. Projects Plugin) | [Video_24_Obsidian_For_Content_Creators_ft_Projects_Plugin.md](Video_24_Obsidian_For_Content_Creators_ft_Projects_Plugin.md) | ✅ 100% Transcrito |
-33: | 25 | Vídeo 25 de 31 | Most USEFUL Obsidian Plugins I Actually Use | [Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md](Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md) | ✅ 100% Transcrito |
-34: | 26 | Vídeo 26 de 31 | Planning For 2023 Using Obsidian | [Video_26_Planning_For_2023_Using_Obsidian.md](Video_26_Planning_For_2023_Using_Obsidian.md) | ✅ 100% Transcrito |
-35: | 27 | Vídeo 27 de 31 | How I’m ACTUALLY Using The Obsidian Canvas | [Video_27_How_Im_ACTUALLY_Using_The_Obsidian_Canvas.md](Video_27_How_Im_ACTUALLY_Using_The_Obsidian_Canvas.md) | ✅ 100% Transcrito |
-36: | 28 | Vídeo 28 de 31 | How I'm Using AI *WITH* My Obsidian Vault | [Video_28_How_Im_Using_AI_WITH_My_Obsidian_Vault.md](Video_28_How_Im_Using_AI_WITH_My_Obsidian_Vault.md) | ✅ 100% Transcrito |
-37: | 29 | Vídeo 29 de 31 | The Obsidian Feature You Didn’t Know You NEEDED | [Video_29_The_Obsidian_Feature_You_Didnt_Know_You_NEEDED.md](Video_29_The_Obsidian_Feature_You_Didnt_Know_You_NEEDED.md) | ✅ 100% Transcrito |
-38: | 30 | Vídeo 30 de 31 | How I Capture & PROCESS using Readwise & Obsidian | [Video_30_How_I_Capture__PROCESS_using_Readwise__Obsidian.md](Video_30_How_I_Capture__PROCESS_using_Readwise__Obsidian.md) | ✅ 100% Transcrito |
+1: # 📚 Índice da Playlist: Mastering Obsidian (31 de 31 Concluídos)
+
+2: 
+
+3: - **Total de Vídeos:** 31
+
+4: - **Playlist URL:** https://www.youtube.com/playlist?list=PL7oLu8NfQd84_gsyqBVSVgUmCCgcvSZMx
+
+5: - **Idioma das Transcrições:** Português (pt-BR / pt)
+
+6: 
+
+7: | # | Posição | Título do Vídeo | Arquivo Markdown | Status |
+
+8: |---|---------|-----------------|------------------|--------|
+
+9: | 01 | Vídeo 01 de 31 | Why you NEED to learn Obsidian // EP1 Mastering Obsidian | [Video_01_Why_you_NEED_to_learn_Obsidian__EP1_Mastering_Obsidian.md](Video_01_Why_you_NEED_to_learn_Obsidian__EP1_Mastering_Obsidian.md) | ✅ 100% Transcrito |
+
+10: | 02 | Vídeo 02 de 31 | The 5 BEST Obsidian Plugins I Use // EP 2 Mastering Obsidian | [Video_02_The_5_BEST_Obsidian_Plugins_I_Use__EP_2_Mastering_Obsid.md](Video_02_The_5_BEST_Obsidian_Plugins_I_Use__EP_2_Mastering_Obsid.md) | ✅ 100% Transcrito |
+
+11: | 03 | Vídeo 03 de 31 | How To Backup Obsidian - Best Options  // EP3 Mastering Obsidian | [Video_03_How_To_Backup_Obsidian_-_Best_Options___EP3_Mastering_O.md](Video_03_How_To_Backup_Obsidian_-_Best_Options___EP3_Mastering_O.md) | ✅ 100% Transcrito |
+
+12: | 04 | Vídeo 04 de 31 | The BEST Way To Add Media To Your Obsidian Vault // EP 4 | [Video_04_The_BEST_Way_To_Add_Media_To_Your_Obsidian_Vault__EP_4.md](Video_04_The_BEST_Way_To_Add_Media_To_Your_Obsidian_Vault__EP_4.md) | ✅ 100% Transcrito |
+
+13: | 05 | Vídeo 05 de 31 | How I Use Maps Of Content (MOCs) //  EP 5 Mastering Obsidian | [Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia.md](Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia.md) | ✅ 100% Transcrito |
+
+14: | 06 | Vídeo 06 de 31 | Top 5 Best Obsidian Themes // EP 6 Mastering Obsidian | [Video_06_Top_5_Best_Obsidian_Themes__EP_6_Mastering_Obsidian.md](Video_06_Top_5_Best_Obsidian_Themes__EP_6_Mastering_Obsidian.md) | ✅ 100% Transcrito |
+
+15: | 07 | Vídeo 07 de 31 | How I Use Tags in Obsidian // EP 7 Mastering Obsidian | [Video_07_How_I_Use_Tags_in_Obsidian__EP_7_Mastering_Obsidian.md](Video_07_How_I_Use_Tags_in_Obsidian__EP_7_Mastering_Obsidian.md) | ✅ 100% Transcrito |
+
+16: | 08 | Vídeo 08 de 31 | Obsidian Templates And How I Use Them // EP 8 Mastering Obsidian | [Video_08_Obsidian_Templates_And_How_I_Use_Them__EP_8_Mastering_O.md](Video_08_Obsidian_Templates_And_How_I_Use_Them__EP_8_Mastering_O.md) | ✅ 100% Transcrito |
+
+17: | 09 | Vídeo 09 de 31 | How I Use The Obsidian Graph View | [Video_09_How_I_Use_The_Obsidian_Graph_View.md](Video_09_How_I_Use_The_Obsidian_Graph_View.md) | ✅ 100% Transcrito |
+
+18: | 10 | Vídeo 10 de 31 | 1 vs 2 Obsidian Vaults - How Many Should You Have? | [Video_10_1_vs_2_Obsidian_Vaults_-_How_Many_Should_You_Have.md](Video_10_1_vs_2_Obsidian_Vaults_-_How_Many_Should_You_Have.md) | ✅ 100% Transcrito |
+
+19: | 11 | Vídeo 11 de 31 | Every USEFUL Markdown Syntax That I Use in Obsidian | [Video_11_Every_USEFUL_Markdown_Syntax_That_I_Use_in_Obsidian.md](Video_11_Every_USEFUL_Markdown_Syntax_That_I_Use_in_Obsidian.md) | ✅ 100% Transcrito |
+
+20: | 12 | Vídeo 12 de 31 | YAML in Obsidian - A Prerequisite For Dataview | [Video_12_YAML_in_Obsidian_-_A_Prerequisite_For_Dataview.md](Video_12_YAML_in_Obsidian_-_A_Prerequisite_For_Dataview.md) | ✅ 100% Transcrito |
+
+21: | 13 | Vídeo 13 de 31 | Automate Your Vault With Dataview - How To Use Dataview in Obsidian | [Video_13_Automate_Your_Vault_With_Dataview_-_How_To_Use_Dataview.md](Video_13_Automate_Your_Vault_With_Dataview_-_How_To_Use_Dataview.md) | ✅ 100% Transcrito |
+
+22: | 14 | Vídeo 14 de 31 | How To Create a Movie Database in Obsidian | [Video_14_How_To_Create_a_Movie_Database_in_Obsidian.md](Video_14_How_To_Create_a_Movie_Database_in_Obsidian.md) | ✅ 100% Transcrito |
+
+23: | 15 | Vídeo 15 de 31 | Building A Book Library In Obsidian | [Video_15_Building_A_Book_Library_In_Obsidian.md](Video_15_Building_A_Book_Library_In_Obsidian.md) | ✅ 100% Transcrito |
+
+24: | 16 | Vídeo 16 de 31 | Journaling - How I Track My Long Term Quality Of Life In Obsidian | [Video_16_Journaling_-_How_I_Track_My_Long_Term_Quality_Of_Life_I.md](Video_16_Journaling_-_How_I_Track_My_Long_Term_Quality_Of_Life_I.md) | ✅ 100% Transcrito |
+
+25: | 17 | Vídeo 17 de 31 | Automate Your Vault With Templater - How to Use Templater in Obsidian | [Video_17_Automate_Your_Vault_With_Templater_-_How_to_Use_Templat.md](Video_17_Automate_Your_Vault_With_Templater_-_How_to_Use_Templat.md) | ✅ 100% Transcrito |
+
+26: | 18 | Vídeo 18 de 31 | Safety and Future Proofness of Obsidian Community Plugins | [Video_18_Safety_and_Future_Proofness_of_Obsidian_Community_Plugi.md](Video_18_Safety_and_Future_Proofness_of_Obsidian_Community_Plugi.md) | ✅ 100% Transcrito |
+
+27: | 19 | Vídeo 19 de 31 | Notion Databases In Obsidian - It's FINALLY Here! | [Video_19_Notion_Databases_In_Obsidian_-_Its_FINALLY_Here.md](Video_19_Notion_Databases_In_Obsidian_-_Its_FINALLY_Here.md) | ✅ 100% Transcrito |
+
+28: | 20 | Vídeo 20 de 31 | How I Listen AND Take Notes on Podcasts INSIDE Obsidian | [Video_20_How_I_Listen_AND_Take_Notes_on_Podcasts_INSIDE_Obsidian.md](Video_20_How_I_Listen_AND_Take_Notes_on_Podcasts_INSIDE_Obsidian.md) | ✅ 100% Transcrito |
+
+29: | 21 | Vídeo 21 de 31 | Building a USEFUL Dashboard in Obsidian | [Video_21_Building_a_USEFUL_Dashboard_in_Obsidian.md](Video_21_Building_a_USEFUL_Dashboard_in_Obsidian.md) | ✅ 100% Transcrito |
+
+30: | 22 | Vídeo 22 de 31 | Building a USEFUL Habit Tracker in Obsidian | [Video_22_Building_a_USEFUL_Habit_Tracker_in_Obsidian.md](Video_22_Building_a_USEFUL_Habit_Tracker_in_Obsidian.md) | ✅ 100% Transcrito |
+
+31: | 23 | Vídeo 23 de 31 | PRODUCTIVELY Learning New Things Using Obsidian | [Video_23_PRODUCTIVELY_Learning_New_Things_Using_Obsidian.md](Video_23_PRODUCTIVELY_Learning_New_Things_Using_Obsidian.md) | ✅ 100% Transcrito |
+
+32: | 24 | Vídeo 24 de 31 | Obsidian For Content Creators (ft. Projects Plugin) | [Video_24_Obsidian_For_Content_Creators_ft_Projects_Plugin.md](Video_24_Obsidian_For_Content_Creators_ft_Projects_Plugin.md) | ✅ 100% Transcrito |
+
+33: | 25 | Vídeo 25 de 31 | Most USEFUL Obsidian Plugins I Actually Use | [Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md](Video_25_Most_USEFUL_Obsidian_Plugins_I_Actually_Use.md) | ✅ 100% Transcrito |
+
+34: | 26 | Vídeo 26 de 31 | Planning For 2023 Using Obsidian | [Video_26_Planning_For_2023_Using_Obsidian.md](Video_26_Planning_For_2023_Using_Obsidian.md) | ✅ 100% Transcrito |
+
+35: | 27 | Vídeo 27 de 31 | How I’m ACTUALLY Using The Obsidian Canvas | [Video_27_How_Im_ACTUALLY_Using_The_Obsidian_Canvas.md](Video_27_How_Im_ACTUALLY_Using_The_Obsidian_Canvas.md) | ✅ 100% Transcrito |
+
+36: | 28 | Vídeo 28 de 31 | How I'm Using AI *WITH* My Obsidian Vault | [Video_28_How_Im_Using_AI_WITH_My_Obsidian_Vault.md](Video_28_How_Im_Using_AI_WITH_My_Obsidian_Vault.md) | ✅ 100% Transcrito |
+
+37: | 29 | Vídeo 29 de 31 | The Obsidian Feature You Didn’t Know You NEEDED | [Video_29_The_Obsidian_Feature_You_Didnt_Know_You_NEEDED.md](Video_29_The_Obsidian_Feature_You_Didnt_Know_You_NEEDED.md) | ✅ 100% Transcrito |
+
+38: | 30 | Vídeo 30 de 31 | How I Capture & PROCESS using Readwise & Obsidian | [Video_30_How_I_Capture__PROCESS_using_Readwise__Obsidian.md](Video_30_How_I_Capture__PROCESS_using_Readwise__Obsidian.md) | ✅ 100% Transcrito |
+
 39: | 31 | Vídeo 31 de 31 | My FULL Obsidian Zettelkasten Workflow in 10 minutes | [Video_31_My_FULL_Obsidian_Zettelkasten_Workflow_in_10_minutes.md](Video_31_My_FULL_Obsidian_Zettelkasten_Workflow_in_10_minutes.md) | ✅ 100% Transcrito |
 The above content shows the entire, complete file contents of the requested file.
 
@@ -33381,21 +37252,36 @@ Status: RUNNING
 Log: file:///C:/Users/marco/.gemini/antigravity-cli/brain/0531bc27-2c19-4300-b36f-1b4a82f27c94/.system_generated/tasks/task-1225.log
 Log output:
 <truncated 340 lines>
-iva 1/3] Baixando 481.86 MB (timeout=1204s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_68_F064_01_aula_-_By_xEistibus__2.md
-   🎵 Áudio extraído para Aula 69! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 70: #F066 01. aula - By @xEistibus ❤️‍🔥 (272.27 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 69 em paralelo...
-   📥 [Tentativa 1/3] Baixando 272.27 MB (timeout=680s)...
-   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_69_F065_01_aula_-_By_xEistibus__2.md
-   🎵 Áudio extraído para Aula 70! Enviando para fila de transcrição.
-
-[DOWNLOAD] 📥 Baixando Aula ID 71: #F067 01. aula - By @xEistibus ❤️‍🔥 (86.06 MB)...
-
-[WHISPER] ✍️ Transcrevendo Aula ID 70 em paralelo...
-   📥 [Tentativa 1/3] Baixando 86.06 MB (timeout=300s)...
+iva 1/3] Baixando 481.86 MB (timeout=1204s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_68_F064_01_aula_-_By_xEistibus__2.md
+
+   🎵 Áudio extraído para Aula 69! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 70: #F066 01. aula - By @xEistibus ❤️‍🔥 (272.27 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 69 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 272.27 MB (timeout=680s)...
+
+   🎉 Concluído e salvo: C:/Users/marco/OneDrive/Desktop/Ia/cerebro-geral-mp7/Maestro/Cursos/Venda_Todo_Santo_Dia_2026\transcricoes\Aula_69_F065_01_aula_-_By_xEistibus__2.md
+
+   🎵 Áudio extraído para Aula 70! Enviando para fila de transcrição.
+
+
+
+[DOWNLOAD] 📥 Baixando Aula ID 71: #F067 01. aula - By @xEistibus ❤️‍🔥 (86.06 MB)...
+
+
+
+[WHISPER] ✍️ Transcrevendo Aula ID 70 em paralelo...
+
+   📥 [Tentativa 1/3] Baixando 86.06 MB (timeout=300s)...
+
 
 Last progress: 1m35s ago
 
@@ -33501,7 +37387,8 @@ Completed At: 2026-10-18T11:51:54-03:00
 
 The command exited with code 0.
 Output:
-True
+True
+
 True
 
 ---
@@ -33513,10 +37400,14 @@ Completed At: 2026-10-18T11:52:04-03:00
 
 The command exited with code 0.
 Output:
-
- Length LastWriteTime      
- ------ -------------      
-3441498 18/10/2026 11:52:00
+
+
+ Length LastWriteTime      
+
+ ------ -------------      
+
+3441498 18/10/2026 11:52:00
+
 2917617 18/10/2026 11:52:00
 
 ---
@@ -33537,12 +37428,18 @@ Completed At: 2026-10-18T11:52:26-03:00
 
 The command exited with code 1.
 Output:
-Traceback (most recent call last):
-  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\salvar_historico_sessao.py", line 72, in <module>
-    print(f"\u2705 Hist�rico em Markdown formatado gerado com {total_msgs} mensagens em:\n   {out_md}")
-  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+
+  File "C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\salvar_historico_sessao.py", line 72, in <module>
+
+    print(f"\u2705 Hist�rico em Markdown formatado gerado com {total_msgs} mensagens em:\n   {out_md}")
+
+  File "C:\Users\marco\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
 
 ---

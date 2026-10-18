@@ -1,0 +1,81 @@
+---
+tipo: dashboard
+dominio: segundo-cerebro-mp7
+dono: Marcos Paulo
+status: ativo
+atualizado: 2026-10-18
+tags:
+  - dashboard
+  - segundo-cerebro
+  - mp7
+  - moc
+---
+
+# 🧠 Segundo Cérebro MP7 — Dashboard Geral
+
+> **Bem-vindo ao seu QG Central de Inteligência e Operações.**  
+> Este cofre conecta suas personas de mercado (*Célebres*), esteiras de negócio (Comercial/Mensageria) e motores de automação de conhecimento de alta performance.
+
+---
+
+## 🏛️ Hub dos Célebres & Especialistas de Referência
+Acesse o conhecimento destilado e frameworks prontos para consulta rápida e injeção em agentes:
+
+| Especialista / Célebre | Especialidade Principal | Acesso Direto | Acervo Atual |
+| :--- | :--- | :--- | :--- |
+| **Leandro Ladeira** | Copywriting, Vendas Perpétuo, Ganchos, VSL | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 10 Frameworks de Copy + 8 Guias Estruturais + Curso VTSD |
+| **Raian Santos** | Leitura Dinâmica, Curadoria, Mentalidade de Alta Performance | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Abrir Perfil & Análises]] | 103 Livros Recomendados 2024 + Top 5 Livros Essenciais |
+| **Especialistas Obsidian** | Arquitetura de Segundo Cérebro, PKM, Links & Automação | [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN\|Guia Mestre de Obsidian]] | [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|Índice 31 Aulas (100% PT)]] + Pacote Zip Curado |
+
+*(Novos especialistas como Érico Rocha, Flávio Augusto, Pablo Marçal entrarão aqui conforme forem sendo transcritos e destilados)*.
+
+---
+
+## 🧭 Mapas de Conteúdo (MOCs) por Tema
+
+### 🎯 1. Copywriting & Persuasão
+- **Fundamentos & Visão:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao|Visão e Persuasão no Perpétuo]]
+- **Ganchos & Criativos:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos|Anúncios e Ganchos]]
+- **VSL & Pitch de Alta Conversão:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas|VSL e Aula de Vendas]]
+- **E-mails & Réguas:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email|Frameworks de E-mail]]
+- **WhatsApp & Pré-Checkout:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout|WhatsApp e Recuperação]]
+- **Storytelling:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias|Conteúdo, Hooks e Histórias]]
+
+### 💼 2. Vendas, Ofertas & Escala
+- **Vendas 1 a 1 & SDR:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr|SPIN e Qualificação SDR]]
+- **Ofertas Irresistíveis:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell|Order Bump, Upsell e Downsell]]
+- **Pico & Webinário:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho|Webinários e Abertura de Carrinho]]
+- **Concepção de Produto:** [[cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto|Concepção e Posicionamento]]
+- **Fluxos de Venda:** [[cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda|Estruturação de Funis]]
+
+### ⚡ 3. Gestão de Conhecimento (Obsidian Mastery)
+- **Primeiros Passos:** [[cerebros_referencias/Especialistas_Obsidian/Video_01_Why_you_NEED_to_use_Obsidian_NOW_as_a_Student_Beginner|Por que usar o Obsidian]]
+- **Melhores Plugins:** [[cerebros_referencias/Especialistas_Obsidian/Video_02_The_5_BEST_Obsidian_Plugins_for_Productivity|Top 5 Plugins de Produtividade]]
+- **Backup & Sincronização:** [[cerebros_referencias/Especialistas_Obsidian/Video_03_How_To_Backup_And_Sync_Obsidian_For_FREE_Without_Obsidian_Sync|Sync Gratuito e Seguro]]
+- **Metodologia Zettelkasten:** [[cerebros_referencias/Especialistas_Obsidian/Video_05_How_I_Use_Obsidian_to_Manage_my_Life_Full_Walkthrough|Walkthrough Completo de Gestão]]
+- **Índice Completo de 31 Aulas:** [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST|Ver Grade Completa com Links]]
+
+---
+
+## 🏢 Frentes Operacionais da Empresa
+Acesso às áreas de trabalho e execução:
+
+- 📊 **Comercial (CRM Participa, Slack, Agentes):** [[comercial/CONTEXT]]
+- 📨 **Mensageria (APIs, Disparos, Réguas):** [[mensageria/CONTEXT]]
+- 📥 **Captura Rápida (Inbox):** [[inbox]]
+- 📝 **Bloco de Notas & Registros:** [[bloco-de-notas]]
+- 🏠 **Home Clássica:** [[Home]]
+
+---
+
+## ⚙️ Motores de Transcrição & Automação MP7
+- **Repositório do Motor Universal:** `mp7-engine/` (ou [GitHub mp7-engine](https://github.com/marcospaulovss/mp7-engine))
+- **Script Transcritor YouTube:** `transcritor_youtube.py` (0 tokens de IA, legendas instantâneas + fallback Whisper)
+- **Status do Pipeline Telegram (VTSD 2026):** Executando em segundo plano (`progresso.json`)
+- **Histórico Ouro da Sessão:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7|Registro Histórico Completo]]
+
+---
+
+## 🔄 Sincronização Multi-Máquina (Casa / Trabalho)
+Consulte o guia passo a passo para Windows e Mac:
+👉 **[[GUIA_ATIVACAO_OBSIDIAN_CASA_E_TRABALHO|Como abrir e sincronizar o Obsidian em qualquer máquina]]**
