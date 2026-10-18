@@ -18,3 +18,39 @@ cursos/*/material/
 *.zip.0*
 *.7z
 *.rar
+
+# Telegram session files (contém token de autenticação)
+*.session
+*.session-journal
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporários de download (áudio/vídeo pesado — re-gerados pelo script)
+temp_youtube/
+temp/
+temp_test/
+cursos/*/temp/
+cursos/*/temp_test/
+cursos/*/temp_download/
+transcritor-universal/temp/
+
+# Arquivos de mídia pesados (áudio e vídeo brutos)
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.mkv
+*.vtt
+
+# Cookies e tokens sensíveis
+*cookies*.txt
+
+# Repositórios filhos independentes
+transcritor-universal/
+
+# Scratch / rascunhos
+scratch/
+
