@@ -1,113 +1,137 @@
-# 🎙️ Transcritor Universal do YouTube (Windows, Mac & Linux)
+# 🎙️ Transcritor Universal (YouTube, Telegram & Áreas de Membros Web)
 
-Este motor permite extrair **transcrições completas, limpas e formatadas em Markdown** de qualquer vídeo ou playlist do YouTube.
-
----
-
-## ⚡ Como Funciona (A "Mágica" por Trás)
-
-1. **Extração Instantânea (2 a 5 segundos por vídeo):**
-   - O script acessa a API interna de legendas do YouTube (oficiais ou auto-geradas por IA do próprio YouTube em PT/PT-BR).
-   - Baixa o fluxo em formato VTT em frações de segundo.
-   - **Custo:** R$ 0,00 (Zero tokens de IA gastos, sem depender de OpenAI ou Whisper).
-   - Não sobrecarrega seu computador nem sua GPU.
-
-2. **Higienização e Formatação Automática:**
-   - O script remove automaticamente marcadores de tempo duplicados (`00:00:01 --> 00:00:03`).
-   - Remove tags HTML internas do YouTube como `<c>`, `</c>` e marcações de alinhamento.
-   - Corrige quebras de linha e agrupa o texto em parágrafos legíveis prontos para serem lidos ou entregues para uma IA (Claude, GPT, Gemini).
-
-3. **Fallback Automático via Faster-Whisper (Local):**
-   - Se um vídeo for antigo ou não tiver nenhuma legenda automática do YouTube, o script automaticamente baixa o áudio compacto (`.m4a`) e roda o **Faster-Whisper** na sua própria máquina (CPU ou GPU), gerando a transcrição de qualquer jeito.
+> **Extraia transcrições completas e limpas em Markdown de qualquer vídeo ou playlist em 3 a 5 segundos — com R$ 0,00 de custo e zero tokens de IA gastos.**  
+> Compatível com **Windows**, **macOS** (Intel e Apple Silicon M1/M2/M3/M4) e **Linux**.
 
 ---
 
-## 🍎 Como Rodar no Mac (Passo a Passo para o Trabalho)
+## ⚡ Por que essa ferramenta é tão surreal?
 
-Se você tem um Mac (Apple Silicon M1/M2/M3/M4 ou Intel), o processo é incrivelmente simples e rápido:
+A maioria dos serviços de transcrição gasta uma fortuna em APIs pagas (OpenAI Whisper API, AssemblyAI) ou leva 20 minutos por vídeo baixando gigabytes de mídia e esquentando a máquina.
 
-### 1. Instalar o Homebrew (se ainda não tiver)
-Abra o **Terminal** do Mac e rode:
+Este motor opera com **engenharia reversa inteligente de duas etapas**:
+
+1. **⚡ Extração Instantânea (3 a 5 segundos por vídeo):**
+   - O motor busca diretamente o fluxo de legendas oficiais ou automáticas geradas pela própria IA do YouTube em português (`pt`, `pt-BR`, `pt-orig`).
+   - Não baixa o vídeo nem o áudio pesado.
+   - Faz a **higienização automática do texto**: remove marcações repetidas de tempo (`00:00:01 --> 00:00:03`), limpa tags HTML internas (`<c>`, `</c>`) e organiza o conteúdo em parágrafos coesos.
+   - **Resultado:** Um vídeo de 1 hora vira um arquivo `.md` legível em menos de 5 segundos.
+
+2. **🧠 Fallback Local via Faster-Whisper:**
+   - Se o vídeo for antigo, privado ou não tiver nenhuma legenda no YouTube, o script não falha: ele baixa apenas o áudio compacto (`.m4a`) e roda o **Faster-Whisper** localmente no seu computador (sem enviar dados para ninguém e sem custo).
+
+---
+
+## 🍎 Guia de Instalação e Uso no Mac (macOS)
+
+Se você tem um Mac (especialmente os com chip M1, M2, M3 ou M4), a velocidade é brutal.
+
+### Passo 1: Abrir o Terminal
+Pressione `Command + Espaço`, digite `Terminal` e aperte `Enter`.
+
+### Passo 2: Instalar o Homebrew (Gerenciador de Pacotes do Mac)
+Se você ainda não tem o Homebrew instalado, cole o comando abaixo e aperte `Enter`:
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-### 2. Instalar FFmpeg e Python
+### Passo 3: Instalar Python, FFmpeg e yt-dlp
 ```bash
-brew install ffmpeg python yt-dlp
+brew install python ffmpeg yt-dlp git
 ```
 
-### 3. Instalar as Dependências Python
-```bash
-pip3 install yt-dlp faster-whisper
-```
-
-### 4. Clonar o Repositório no Mac
+### Passo 4: Clonar este repositório
 ```bash
 git clone https://github.com/marcospaulo-vss/cerebro-geral-mp7.git
 cd cerebro-geral-mp7/Maestro
 ```
+*(ou se preferir apenas o repositório leve: `git clone https://github.com/marcospaulovss/transcritor-universal.git`)*
 
-### 5. Como lidar com Cookies no Mac
-O YouTube às vezes exige verificação de bot se você baixar muitas playlists. No Mac, você tem duas opções super fáceis:
-
-**Opção A (Mais fácil - usando o navegador aberto):**
-Se você usa o Google Chrome, Brave ou Safari logado na sua conta:
+### Passo 5: Instalar as dependências do projeto
 ```bash
-python3 transcritor_youtube.py --url "URL_DO_VIDEO" --browser chrome
-```
-*(Ele lê a sessão direto do Chrome sem você precisar exportar nada).*
-
-**Opção B (Arquivo cookies.txt):**
-Instale a extensão **"Get cookies.txt LOCALLY"** no Chrome do Mac, exporte o arquivo `youtube_cookies.txt` e rode:
-```bash
-python3 transcritor_youtube.py --url "URL_DO_VIDEO" --cookies-file ~/Downloads/youtube_cookies.txt
+pip3 install -r requirements.txt
 ```
 
----
+### Passo 6: Executar a Transcrição no Mac
 
-## 🪟 Como Rodar no Windows
+- **Transcrever um vídeo avulso (usando os cookies do seu Chrome logado):**
+  ```bash
+  python3 transcritor_youtube.py --url "https://www.youtube.com/watch?v=SEU_VIDEO_ID" --browser chrome
+  ```
+  *(Se você usa Safari no Mac, basta trocar `--browser chrome` por `--browser safari`).*
 
-### Pré-requisitos:
-- Python 3.10+
-- Dependências:
-  ```powershell
-  pip install yt-dlp faster-whisper
+- **Transcrever uma Playlist inteira:**
+  ```bash
+  python3 transcritor_youtube.py --url "https://www.youtube.com/playlist?list=ID_DA_PLAYLIST" --playlist --browser chrome
   ```
 
-### Exemplos de Comandos:
-
-#### 1. Transcrever um único vídeo:
-```powershell
-python transcritor_youtube.py --url "https://www.youtube.com/watch?v=9VEJ_UqOH1Q" --cookies-file "C:/temp/youtube_cookies.txt"
-```
-
-#### 2. Transcrever uma Playlist Inteira (automático):
-```powershell
-python transcritor_youtube.py --url "https://www.youtube.com/playlist?list=PLB0upy7k-yTMb9zKTrBg0RKZIf9GHj2lF" --playlist --cookies-file "C:/temp/youtube_cookies.txt"
-```
-
-#### 3. Usar com o Navegador Aberto (sem arquivo de cookies):
-```powershell
-python transcritor_youtube.py --url "https://www.youtube.com/watch?v=9VEJ_UqOH1Q" --browser edge
-```
+- **Usando arquivo de cookies exportado:**
+  ```bash
+  python3 transcritor_youtube.py --url "URL_DO_VIDEO" --cookies-file ~/Downloads/youtube_cookies.txt
+  ```
 
 ---
 
-## 📂 Onde os Arquivos São Salvos?
+## 🪟 Guia de Instalação e Uso no Windows
+
+### Passo 1: Instalar o Python
+1. Baixe e instale o [Python 3.11 ou 3.12](https://www.python.org/downloads/).
+2. ⚠️ **MUITO IMPORTANTE:** Na primeira tela do instalador, marque a caixinha **"Add Python to PATH"** antes de clicar em Install.
+
+### Passo 2: Instalar o Git (se não tiver)
+Baixe e instale o [Git para Windows](https://git-scm.com/download/win).
+
+### Passo 3: Clonar o repositório
+Abra o **PowerShell** ou **Prompt de Comando** e digite:
+```powershell
+git clone https://github.com/marcospaulo-vss/cerebro-geral-mp7.git
+cd cerebro-geral-mp7/Maestro
+```
+
+### Passo 4: Instalar as dependências
+```powershell
+pip install -r requirements.txt
+```
+
+### Passo 5: Executar a Transcrição no Windows
+
+- **Transcrever um vídeo único:**
+  ```powershell
+  python transcritor_youtube.py --url "https://www.youtube.com/watch?v=SEU_VIDEO_ID" --browser edge
+  ```
+  *(ou `--browser chrome` se o seu YouTube estiver logado no Chrome).*
+
+- **Transcrever uma Playlist Completa:**
+  ```powershell
+  python transcritor_youtube.py --url "https://www.youtube.com/playlist?list=ID_DA_PLAYLIST" --playlist --browser edge
+  ```
+
+- **Usando arquivo de cookies (recomendado para maior estabilidade contra bloqueios de bot):**
+  ```powershell
+  python transcritor_youtube.py --url "URL_DO_VIDEO" --cookies-file "C:/temp/youtube_cookies.txt"
+  ```
+
+---
+
+## 🍪 Como Obter o Arquivo de Cookies (Se o YouTube pedir login)
+
+O YouTube pode pedir login para vídeos com restrição de idade ou ao fazer downloads massivos de playlists.
+
+### Método Mais Fácil (Extensão do Navegador):
+1. Instale no Chrome ou Edge a extensão gratuita: **[Get cookies.txt LOCALLY](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc)**.
+2. Abra o [YouTube](https://www.youtube.com) e garanta que está logado na sua conta.
+3. Clique no ícone da extensão e clique em **Export**.
+4. Salve o arquivo como `youtube_cookies.txt`.
+5. Passe o caminho desse arquivo no parâmetro `--cookies-file caminho/youtube_cookies.txt`.
+
+---
+
+## 📁 Onde ficam os arquivos salvos?
 
 Todas as transcrições são salvas automaticamente na pasta:
-`Maestro/transcricoes_youtube/`
-
-Cada arquivo é salvo como Markdown (`.md`) com o título real do vídeo:
+```
+transcricoes_youtube/
+```
+Cada arquivo é salvo como um `.md` limpo e formatado, com o título do vídeo, URL de referência e o texto dividido em parágrafos para leitura humana ou para alimentar IAs (Claude, ChatGPT, NotebookLM, etc.):
 - `OS_103_LIVROS_QUE_EU_LI_EM_2024_9VEJ_UqOH1Q.md`
 - `OS_5_MELHORES_LIVROS_QUE_EU_LI_EM_2024_r6X301OYHUo.md`
-
----
-
-## 🚀 Como Compartilhar com Outras Pessoas
-
-1. Passe o link do repositório no GitHub:
-   `https://github.com/marcospaulo-vss/cerebro-geral-mp7`
-2. A pessoa só precisa baixar o script `transcritor_youtube.py` e o arquivo `requirements.txt`.
-3. Em 1 minuto qualquer pessoa consegue transcrever canais e playlists inteiras.
