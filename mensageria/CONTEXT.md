@@ -3,7 +3,7 @@ tipo: indice
 dominio: mensageria
 dono: Marcos Paulo
 status: ativo
-atualizado: 2026-10-16
+atualizado: 2026-10-17
 ---
 
 # Mensageria
@@ -35,6 +35,7 @@ A frente de mensageria do Marcos Paulo: disparo por API, organização de régua
 | Número de envio e limites | O `playbook.md` da Mensageria, seção 5.6, e a seção `canais` do playbook do CRM |
 | Ficha, aprovação e agenda de disparos no CRM | A seção `modulo-disparos` e a `disparo-api` do playbook do CRM (`comercial_playbook_ler`) |
 | Saber o que foi pedido e feito na Mensageria | [[mensageria/diario]] |
+| Escrever ou revisar o texto de uma mensagem ou régua | [[mensageria/copy-ladeira-aplicada]] |
 
 Os caminhos com `...` completam em `empresa/departamentos/marketing/areas/mensageria/`. O `empresa/` é só leitura.
 
@@ -48,3 +49,4 @@ O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro s
 |---|---|
 | `CONTEXT.md` | Este mapa |
 | [[mensageria/diario]] | O registro do que foi pedido e feito na Mensageria |
+| [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |

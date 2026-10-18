@@ -36,6 +36,8 @@ Método de Leandro Ladeira, com Vitor Albuquerque e Ruy Guimarães, para criar e
 | 11 Administrativo e Financeiro (8) | Tipo de empresa, PF x PJ, nota fiscal, fundamentos financeiros, DRE, organização, reinvestimento, distribuição de lucro | Médio (conferir tudo com contador) |
 | 13 e 15 Bônus | SaaS (repetido) e palestras (só o anúncio da mentoria) | Baixo |
 
+Cérebro de copy por tema: [[cursos/cerebro-ladeira-copy/CONTEXT]]. Uso na Mensageria: [[mensageria/copy-ladeira-aplicada]].
+
 Notas por módulo (o que foi lido, aula por aula): [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/03-introducao]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/04-concepcao-de-produto]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/05-criacao-do-produto]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/06-fluxos-de-venda]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/07-redacao-publicitaria]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/09-conteudo]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/10-mercado-digital]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/11-administrativo-financeiro]].
 
 ## A ideia central do método

@@ -21,7 +21,7 @@ O que cada área aproveita dos cursos de [[cursos/INDEX]]. A origem de cada item
 
 Fora: roteiros de emagrecimento com promessa falsa, lista de palavras negativas (esconder reclamação).
 
-Do VTSD (Leandro Ladeira): estrutura de VSL de valor, ganchos por fase do funil, sequências de e-mail de isca (12) e de carrinho aberto (7), regra "um e-mail, um objetivo". Origem: [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]]. Valor: Alto.
+Cérebro completo de copy do Ladeira: [[cursos/cerebro-ladeira-copy/CONTEXT]]. Do VTSD (Leandro Ladeira): estrutura de VSL de valor, ganchos por fase do funil, sequências de e-mail de isca (12) e de carrinho aberto (7), regra "um e-mail, um objetivo". Origem: [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]]. Valor: Alto.
 
 ## Comercial
 
