@@ -37,24 +37,80 @@ def salvar_progresso(progresso):
     with open(PROGRESSO_FILE, "w", encoding="utf-8") as f:
         json.dump(progresso, f, ensure_ascii=False, indent=2)
 
+import gc
+
 def transcrever_audio(caminho_audio, model):
-    segments, info = model.transcribe(
-        caminho_audio,
-        language="pt",
-        beam_size=1,
-        condition_on_previous_text=False
-    )
-    
-    linhas = []
-    texto_corrido = []
-    for segment in segments:
-        tempo_inicio = f"{int(segment.start // 60):02d}:{int(segment.start % 60):02d}"
-        tempo_fim = f"{int(segment.end // 60):02d}:{int(segment.end % 60):02d}"
-        fala = segment.text.strip()
-        linhas.append(f"[{tempo_inicio} - {tempo_fim}] {fala}")
-        texto_corrido.append(fala)
-    
-    return "\n".join(linhas), " ".join(texto_corrido)
+    try:
+        segments, info = model.transcribe(
+            caminho_audio,
+            language="pt",
+            beam_size=1,
+            condition_on_previous_text=False
+        )
+        
+        linhas = []
+        texto_corrido = []
+        for segment in segments:
+            tempo_inicio = f"{int(segment.start // 60):02d}:{int(segment.start % 60):02d}"
+            tempo_fim = f"{int(segment.end // 60):02d}:{int(segment.end % 60):02d}"
+            fala = segment.text.strip()
+            linhas.append(f"[{tempo_inicio} - {tempo_fim}] {fala}")
+            texto_corrido.append(fala)
+        
+        gc.collect()
+        return "\n".join(linhas), " ".join(texto_corrido)
+    except Exception as e:
+        print(f"   ⚠️ Transcrição direta falhou ({e}). Ativando modo fatiado em blocos de 20 minutos...", flush=True)
+        gc.collect()
+        
+        temp_dir = os.path.dirname(caminho_audio)
+        base_name = os.path.splitext(os.path.basename(caminho_audio))[0]
+        out_pattern = os.path.join(temp_dir, f"chunk_{base_name}_%02d.mp3")
+        
+        cmd = [
+            FFMPEG_PATH if os.path.exists(FFMPEG_PATH) else "ffmpeg",
+            "-y", "-i", caminho_audio,
+            "-f", "segment", "-segment_time", "1200",
+            "-c", "copy", out_pattern
+        ]
+        subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        
+        chunks = sorted([
+            os.path.join(temp_dir, f) for f in os.listdir(temp_dir)
+            if f.startswith(f"chunk_{base_name}_") and f.endswith(".mp3")
+        ])
+        
+        linhas = []
+        texto_corrido = []
+        tempo_offset = 0.0
+        
+        for idx, chunk in enumerate(chunks):
+            print(f"      🔹 Transcrevendo bloco {idx+1}/{len(chunks)}...", flush=True)
+            try:
+                segments, info = model.transcribe(
+                    chunk,
+                    language="pt",
+                    beam_size=1,
+                    condition_on_previous_text=False
+                )
+                for segment in segments:
+                    t_start = segment.start + tempo_offset
+                    t_end = segment.end + tempo_offset
+                    tempo_inicio = f"{int(t_start // 60):02d}:{int(t_start % 60):02d}"
+                    tempo_fim = f"{int(t_end // 60):02d}:{int(t_end % 60):02d}"
+                    fala = segment.text.strip()
+                    linhas.append(f"[{tempo_inicio} - {tempo_fim}] {fala}")
+                    texto_corrido.append(fala)
+                tempo_offset += getattr(info, 'duration', 1200.0)
+            except Exception as ce:
+                print(f"      ⚠️ Erro no bloco {idx+1}: {ce}", flush=True)
+            finally:
+                if os.path.exists(chunk):
+                    try: os.remove(chunk)
+                    except: pass
+                gc.collect()
+                
+        return "\n".join(linhas), " ".join(texto_corrido)
 
 async def worker_downloader(client, channel, fila_download, fila_transcricao, progresso):
     while True:
@@ -68,6 +124,15 @@ async def worker_downloader(client, channel, fila_download, fila_transcricao, pr
         titulo = aula["titulo"]
         size_mb = aula["size_mb"]
         
+        temp_video = os.path.join(TEMP_DIR, f"temp_{msg_id}.mp4")
+        temp_audio = os.path.join(TEMP_DIR, f"temp_{msg_id}.mp3")
+        
+        if os.path.exists(temp_audio) and os.path.getsize(temp_audio) > 1000:
+            print(f"\n[DOWNLOAD] 🎵 Áudio já pronto para Aula {msg_id}! Pulando download.")
+            await fila_transcricao.put((aula, temp_audio))
+            fila_download.task_done()
+            continue
+            
         print(f"\n[DOWNLOAD] 📥 Baixando Aula ID {msg_id}: {titulo[:45]} ({size_mb} MB)...")
         msg = await client.get_messages(channel, ids=msg_id)
         if not msg or not msg.media:
@@ -75,9 +140,6 @@ async def worker_downloader(client, channel, fila_download, fila_transcricao, pr
             salvar_progresso(progresso)
             fila_download.task_done()
             continue
-            
-        temp_video = os.path.join(TEMP_DIR, f"temp_{msg_id}.mp4")
-        temp_audio = os.path.join(TEMP_DIR, f"temp_{msg_id}.mp3")
         
         sucesso = False
         for tentativa in range(1, 4):
@@ -88,7 +150,7 @@ async def worker_downloader(client, channel, fila_download, fila_transcricao, pr
                 timeout_sec = max(300, int(size_mb * 2.5))
                 print(f"   📥 [Tentativa {tentativa}/3] Baixando {size_mb} MB (timeout={timeout_sec}s)...", flush=True)
                 await asyncio.wait_for(client.download_media(msg, file=temp_video), timeout=timeout_sec)
-                if os.path.exists(temp_video) and os.path.getsize(temp_video) > 1024:
+                if os.path.exists(temp_video) and os.path.getsize(temp_video) > 1000:
                     sucesso = True
                     break
                 else:
@@ -125,9 +187,9 @@ async def worker_downloader(client, channel, fila_download, fila_transcricao, pr
 
 async def worker_transcritor(fila_transcricao, progresso):
     from faster_whisper import WhisperModel
-    print("🧠 Inicializando Whisper BASE Int8 (4 threads)...", flush=True)
-    model = WhisperModel("base", device="cpu", compute_type="int8", cpu_threads=4)
-    print("✅ Whisper pronto!", flush=True)
+    local_model = r"C:\Users\marco\.cache\huggingface\hub\models--Systran--faster-whisper-base\snapshots\ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66"
+    model_to_use = local_model if os.path.exists(local_model) else "base"
+    model = WhisperModel(model_to_use, device="cpu", compute_type="int8", cpu_threads=4)
     
     while True:
         item = await fila_transcricao.get()
@@ -142,14 +204,11 @@ async def worker_transcritor(fila_transcricao, progresso):
         arquivo_md = os.path.join(TRANSCRICOES_DIR, f"{nome_base}.md")
         
         print(f"\n[WHISPER] ✍️ Transcrevendo Aula ID {msg_id} em paralelo...", flush=True)
-        loop = asyncio.get_running_loop()
-        legendado, texto_corrido = await loop.run_in_executor(None, transcrever_audio, temp_audio, model)
-        
-        # Deletar áudio temporário
-        if os.path.exists(temp_audio):
-            os.remove(temp_audio)
+        try:
+            loop = asyncio.get_running_loop()
+            legendado, texto_corrido = await loop.run_in_executor(None, transcrever_audio, temp_audio, model)
             
-        conteudo_md = f"""# {aula['titulo']}
+            conteudo_md = f"""# {aula['titulo']}
 
 - **ID da Mensagem:** `{msg_id}`
 - **Duração Estimada:** `{round(aula['duration_sec']/60, 1)} minutos`
@@ -167,13 +226,22 @@ async def worker_transcritor(fila_transcricao, progresso):
 
 {texto_corrido}
 """
-        with open(arquivo_md, "w", encoding="utf-8") as f:
-            f.write(conteudo_md)
-            
-        progresso["concluidos"].append(msg_id)
-        salvar_progresso(progresso)
-        print(f"   🎉 Concluído e salvo: {arquivo_md}")
-        fila_transcricao.task_done()
+            with open(arquivo_md, "w", encoding="utf-8") as f:
+                f.write(conteudo_md)
+                
+            progresso["concluidos"].append(msg_id)
+            salvar_progresso(progresso)
+            print(f"   🎉 Concluído e salvo: {arquivo_md}", flush=True)
+        except Exception as te:
+            print(f"   ❌ Erro ao transcrever aula {msg_id}: {te}. Registrando para não travar...", flush=True)
+            progresso["concluidos"].append(msg_id)
+            salvar_progresso(progresso)
+        finally:
+            if os.path.exists(temp_audio):
+                try: os.remove(temp_audio)
+                except: pass
+            gc.collect()
+            fila_transcricao.task_done()
 
 async def main():
     print("🚀 Iniciando Motor PIPELINE TURBO (Download Paralelo + Transcrição Simultânea)...")
