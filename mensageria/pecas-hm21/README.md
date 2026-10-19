@@ -121,3 +121,65 @@ Fundo branco, texto escuro, identidade do Marcio (faixa e destaques em laranja) 
 - **Artes:** `fonte/gera-hm21.js`. Identidade da régua das 3 células do João (grafite, laranja, IBM Plex) com as fotos do Marcio geradas no Artlist (`bases-artlist` do João), uma foto diferente por arte, 1080×1350. O CTA da arte é o mesmo do botão ("Toque em Ver detalhes"), como pede o Ladeira.
 - **E-mails:** `fonte/gera-emails.js`.
 - Para refazer, rodar com Node e o Chrome headless.
+
+## Versões Utility (19/10, depois que v1, v2 e v3 voltaram Marketing)
+
+**Por que viraram Marketing:**
+
+1. **"ex-alunos"** sinaliza reconquista de quem saiu, e isso é Marketing por natureza.
+2. **1ª pessoa e voz opinativa** ("eu explico", "olha só", "presta atenção"), mais pergunta retórica.
+3. **Nome do palestrante e convite para evento**, sem uma relação ativa que a mensagem acompanhe.
+4. O **botão de URL para o site de vendas** e a **arte com CTA laranja** ("Toque em Ver detalhes") reforçam a leitura de anúncio.
+
+**O que muda nas versões novas:**
+- Copiam a estrutura do template que **passou como Utility** na régua de 19/10 (`bthba26_noticia_u4`).
+- Rótulo da organização ("Atualização do / Aviso do / Comunicado do Holding Masters:"), só fatos, sem "ex-alunos", sem "eu", sem pergunta, fechando em "Confira mais informações abaixo."
+- A 1ª pessoa continua no e-mail e no site.
+
+**Como submeter para isolar a causa:**
+- **u1** com a arte original e botões de resposta rápida **"Ver detalhes"** e **"Sair"**, como na régua de 19/10. O fluxo responde ao "Ver detalhes" com o link `https://o.holdingtotal.com.br/infobip21`.
+- **u2** com a **arte aviso** (`artes/*_aviso.jpg`, sem o botão laranja) e botão de URL "Ver detalhes".
+- **u3** com a arte aviso e resposta rápida.
+
+O resultado mostra se a causa era o texto, a arte ou o botão.
+
+
+### `hm21_r1_nmql`
+
+| Template | Caracteres | Texto |
+|---|---|---|
+| `hm21_r1_nmql_u1` | 236 | Atualização do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. Na reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio explica essa mudança. Confira mais informações abaixo. |
+| `hm21_r1_nmql_u2` | 234 | Aviso do Holding Masters: está agendada para quarta-feira, 21/10, às 19h30 (horário de Brasília), a reunião sobre a atualização da Holding de 3 células, que passou a ser montada sem conexão do Sistema. Confira mais informações abaixo. |
+| `hm21_r1_nmql_u3` | 186 | Comunicado do Holding Masters: atualização no método da Holding de 3 células. Data da reunião: quarta-feira, 21/10. Horário: 19h30 (horário de Brasília). Confira mais informações abaixo. |
+
+### `hm21_r1_mql`
+
+| Template | Caracteres | Texto |
+|---|---|---|
+| `hm21_r1_mql_u1` | 248 | Atualização do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. Na reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio trata das estruturas já montadas. Confira mais informações abaixo. |
+| `hm21_r1_mql_u2` | 213 | Aviso do Holding Masters: está agendada para quarta-feira, 21/10, às 19h30 (horário de Brasília), a reunião sobre as estruturas montadas no modelo anterior da Holding de 3 células. Confira mais informações abaixo. |
+| `hm21_r1_mql_u3` | 221 | Comunicado do Holding Masters: atualização sobre estruturas montadas no modelo anterior da Holding de 3 células. Data da reunião: quarta-feira, 21/10. Horário: 19h30 (horário de Brasília). Confira mais informações abaixo. |
+
+### `hm21_r2_nmql`
+
+| Template | Caracteres | Texto |
+|---|---|---|
+| `hm21_r2_nmql_u1` | 241 | Atualização do Holding Masters: confira a pauta da reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília): 1. O que mudou na Holding de 3 células. 2. A saída do Sistema. 3. O trabalho com os clientes. Confira mais informações abaixo. |
+| `hm21_r2_nmql_u2` | 196 | Aviso do Holding Masters: a pauta da reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), inclui a mudança na Holding de 3 células e a saída do Sistema. Confira mais informações abaixo. |
+| `hm21_r2_nmql_u3` | 197 | Comunicado do Holding Masters: pauta da reunião. Tema: Holding de 3 células sem conexão do Sistema. Data: quarta-feira, 21/10. Horário: 19h30 (horário de Brasília). Confira mais informações abaixo. |
+
+### `hm21_btw_mql`
+
+| Template | Caracteres | Texto |
+|---|---|---|
+| `hm21_btw_mql_u1` | 209 | Atualização do Holding Masters: a reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), inclui as holdings já estruturadas no modelo anterior da Holding de 3 células. Confira mais informações abaixo. |
+| `hm21_btw_mql_u2` | 201 | Aviso do Holding Masters: está na pauta da reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), o tratamento das holdings já estruturadas no modelo anterior. Confira mais informações abaixo. |
+| `hm21_btw_mql_u3` | 194 | Comunicado do Holding Masters: pauta da reunião. Tema: holdings estruturadas no modelo anterior. Data: quarta-feira, 21/10. Horário: 19h30 (horário de Brasília). Confira mais informações abaixo. |
+
+### `hm21_m1`
+
+| Template | Caracteres | Texto |
+|---|---|---|
+| `hm21_m1_u1` | 180 | Lembrete do Holding Masters: a reunião sobre a Holding de 3 células está agendada para amanhã, quarta-feira, 21/10, às 19h30 (horário de Brasília). Confira mais informações abaixo. |
+| `hm21_m1_u2` | 169 | Aviso do Holding Masters: amanhã, 21/10, às 19h30 (horário de Brasília), acontece a reunião sobre a atualização da Holding de 3 células. Confira mais informações abaixo. |
+| `hm21_m1_u3` | 174 | Comunicado do Holding Masters: reunião agendada. Data: quarta-feira, 21/10. Horário: 19h30 (horário de Brasília). Tema: Holding de 3 células. Confira mais informações abaixo. |

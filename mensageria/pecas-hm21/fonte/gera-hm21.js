@@ -2,7 +2,8 @@
 // Identidade: régua THB das 3 células do João (grafite, laranja, IBM Plex) + foto do Marcio (modelo Pedro Sobral).
 // Uso: node gera-hm21.js <pasta-de-fotos> <pasta-de-saida>
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
-const [fotos, saida] = process.argv.slice(2);
+const [fotos, saida, modo] = process.argv.slice(2);
+const aviso = modo === 'aviso';
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 fs.mkdirSync(saida, { recursive: true });
 
@@ -44,21 +45,24 @@ h1 em{display:block;font-style:normal;color:#F08A2C}
 .cta{position:absolute;left:84px;right:84px;bottom:80px;display:flex;align-items:center;justify-content:space-between;background:#E8700A;border-radius:16px;padding:30px 36px}
 .cta .t{font-weight:700;font-size:36px;color:#fff}
 .cta .s{font-size:22px;color:#FFE3C7;margin-top:4px;font-weight:500}
+.info{position:absolute;left:84px;right:84px;bottom:80px;border-left:6px solid #E8700A;padding:6px 0 6px 28px;background:rgba(27,30,35,.85)}
+.info .a{font-weight:600;font-size:20px;letter-spacing:3px;color:#F08A2C;margin-bottom:8px}
+.info .b{font-size:31px;line-height:1.35;font-weight:500}
 .cta .seta{font-size:62px;color:#fff;font-weight:700;line-height:1}
 </style></head><body>
 <div class="foto"></div><div class="fade"></div><div class="top"></div>
-<div class="head"><div class="quem">Prof. Marcio Carvalho de Sá<span>AOS EX-ALUNOS DO HOLDING MASTERS</span></div><div class="tag">${p.tag}</div></div>
+<div class="head"><div class="quem">Prof. Marcio Carvalho de Sá<span>${aviso ? 'COMUNICADO DO HOLDING MASTERS' : 'AOS EX-ALUNOS DO HOLDING MASTERS'}</span></div><div class="tag">${p.tag}</div></div>
 <div class="bloco"><div class="label">REUNIÃO AO VIVO · QUA 21/10 · 19H30</div>
-<h1>${p.h1}<em>${p.em}</em></h1><div class="apoio">${p.apoio}</div></div>
+<h1>${p.h1}<em>${p.em}</em></h1><div class="apoio">${aviso ? 'Reunião sobre a atualização do método da Holding de 3 células.' : p.apoio}</div></div>
 <div class="quando"><div><b>DIA</b><span>Quarta, 21/10</span></div><div><b>HORÁRIO</b><span>19h30</span></div><div><b>FUSO</b><span>Brasília</span></div></div>
-<div class="cta"><div><div class="t">Toque em "Ver detalhes"</div><div class="s">e confira tudo sobre a reunião</div></div><div class="seta">↓</div></div>
+${aviso ? `<div class="info"><div class="a">COMO PARTICIPAR</div><div class="b">Confira as informações da reunião na mensagem abaixo.</div></div>` : `<div class="cta"><div><div class="t">Toque em "Ver detalhes"</div><div class="s">e confira tudo sobre a reunião</div></div><div class="seta">↓</div></div>`}
 </body></html>`;
 
 for (const p of pecas) {
   fs.copyFileSync(path.join(fotos, p.foto), path.join(saida, p.foto));
-  const f = path.join(saida, p.id + '.html');
+  const f = path.join(saida, p.id + (aviso ? '_aviso' : '') + '.html');
   fs.writeFileSync(f, html(p));
-  const out = path.join(saida, p.id + '.png');
+  const out = path.join(saida, p.id + (aviso ? '_aviso' : '') + '.png');
   execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350',
     '--virtual-time-budget=10000', '--screenshot=' + out, 'file://' + f], { stdio: 'ignore' });
   console.log(path.basename(out), fs.statSync(out).size);
