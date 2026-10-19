@@ -7,6 +7,7 @@
 > **Mentor:** Gabriel Morais
 > **Origem:** Telegram (@xEistibus / InfluLab)
 > **Cérebro de Referência:** [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS|Dossiê Célebre InfluLab]]
+> **Mapa com títulos reais, notas por módulo e frameworks:** [[cerebros_referencias/InfluLab_Influencers_IA/notas_curso/00-mapa-das-aulas]]
 > **Ficha do Curso:** [[cursos/Laboratorio_de_Influencers_IA_InfluLab/CURSO|Ficha Geral do Curso]]
 
 ---
