@@ -7,9 +7,9 @@ total_aulas: 50
 tamanho_total: 41.54 GB
 duracao_total: 47h 41min
 inicio_global: "2026-10-19 11:17:31"
-progresso_atual: "34.0%"
-concluidas: 17
-previsao_termino: "2026-10-19 14:16"
+progresso_atual: "46.0%"
+concluidas: 23
+previsao_termino: "2026-10-19 18:27"
 atualizado: 2026-10-19
 status: em_processamento
 ---
@@ -25,10 +25,10 @@ status: em_processamento
 
 | Indicador | Registro / Previsão | Detalhes |
 | :--- | :--- | :--- |
-| 🚀 **Tempo que Iniciou:** | `19/10/2026 às 11:17:31` | Disparo inicial do pipeline stream |
-| ⏳ **Tempo Decorrido:** | `1 hora e 3 minutos` | Processamento ininterrupto no Mac |
-| 🎯 **Progresso Global:** | **`34.0%`** | **17 de 50 aulas concluídas** e no GitHub |
-| 🏁 **Previsão de Término (ETA):** | **`19/10/2026 às ~14:16`** | Restam ~1h 55m (Média: 3.6 min/aula) |
+| 🚀 **Tempo que Iniciou:** | **`19/10/2026 às 11:17:31`** | Disparo inicial do pipeline stream no Mac |
+| ⏳ **Tempo Decorrido:** | **`3 horas e 18 minutos`** | Processamento contínuo em background |
+| 🎯 **Progresso Global:** | **`46.0%`** | **23 de 50 aulas concluídas** e salvas no GitHub |
+| 🏁 **Previsão de Término (ETA):** | **`19/10/2026 às ~18:27`** | Restam 27 aulas (aulas longas de live em andamento) |
 | 🤖 **Custo de IA:** | `0 tokens` | Whisper Large-v3-Turbo local (Apple Silicon Metal) |
 
 ---
@@ -37,9 +37,9 @@ status: em_processamento
 
 ```mermaid
 pie title Distribuição do Acervo de 50 Aulas (19/10/2026)
-    "Concluídas" : 17
+    "Concluídas" : 23
     "Em Transcrição" : 1
-    "Na Fila" : 32
+    "Na Fila" : 26
 ```
 
 ---
@@ -49,8 +49,8 @@ pie title Distribuição do Acervo de 50 Aulas (19/10/2026)
 ```mermaid
 flowchart LR
     A["Etapa 1: Varredura<br><b>100% Concluído</b>"] --> B["Etapa 2: Frameworks<br><b>100% Concluído</b>"]
-    B --> C["Etapa 3: Transcrição Stream<br><b>34.0% (17/50)</b>"]
-    C --> D["Etapa 4: Git Sync<br><b>17 Commits no GitHub</b>"]
+    B --> C["Etapa 3: Transcrição Stream<br><b>46.0% (23/50)</b>"]
+    C --> D["Etapa 4: Git Sync<br><b>23 Commits no GitHub</b>"]
     style A fill:#059669,stroke:#10b981,color:#fff
     style B fill:#059669,stroke:#10b981,color:#fff
     style C fill:#2563eb,stroke:#3b82f6,color:#fff
@@ -67,9 +67,9 @@ flowchart LR
 | **06. Módulo 2 - Configurações** | 4 de 4 | `[████████████████████]` | **100%** | ✅ Concluído |
 | **07. Módulo 3 - Escala** | 4 de 4 | `[████████████████████]` | **100%** | ✅ Concluído |
 | **08. Módulo 4 - Arquitetura & Projetos** | 4 de 4 | `[████████████████████]` | **100%** | ✅ Concluído |
-| **09. Módulo 5 - Projetos Reais** | 0 de 3 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | 🔄 Próximo da fila |
-| **10. Módulo 6 - Meta Team Agents** | 0 de 1 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
-| **02. Gravações de Calls e Lives** | 0 de 5 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
+| **09. Módulo 5 - Projetos Reais** | 3 de 3 | `[████████████████████]` | **100%** | ✅ Concluído |
+| **10. Módulo 6 - Meta Team Agents** | 1 de 1 | `[████████████████████]` | **100%** | ✅ Concluído |
+| **02. Gravações de Calls e Lives** | 2 de 5 | `[████████░░░░░░░░░░░░]` | **40%** | 🔄 Transcrevendo F03 |
 | **03. Imersão AgêncIA** | 0 de 23 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 | **04. Desafio MVP15** | 0 de 1 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 
@@ -96,6 +96,12 @@ flowchart LR
 | 15 | `#F44` | 02. Os 5 Projetos Que Vamos Desenvolver | 12:08:13 | 12:11:28 | `3m 15s` | ✅ Concluído |
 | 16 | `#F45` | 03AS3F~1 (As 3 Fases do Desenvolvimento Ágil) | 12:11:28 | 12:16:25 | `4m 57s` | ✅ Concluído |
 | 17 | `#F46` | 04. Hooks Controle Determinístico do Claude Code | 12:16:25 | 12:19:55 | `3m 30s` | ✅ Concluído |
+| 18 | `#F47` | 01. Preparando o Ambiente VS Code, WSL e Claude Code | 12:19:55 | 12:25:41 | `5m 46s` | ✅ Concluído |
+| 19 | `#F48` | 02. Principais Comandos do Claude Code | 12:25:41 | 12:38:43 | `13m 02s` | ✅ Concluído |
+| 20 | `#F49` | 03. Criando 5 Projetos Simultaneamente com Multi-Agent | 12:38:43 | 13:07:15 | `28m 32s` | ✅ Concluído |
+| 21 | `#F50` | 01CONS~1 (Meta Team Agents) | 13:07:15 | 13:34:20 | `27m 05s` | ✅ Concluído |
+| 22 | `#F01` | 01. CCA Live Abertura - Parte 1 | 13:34:20 | 14:02:02 | `27m 42s` | ✅ Concluído |
+| 23 | `#F02` | 01. CCA Live Abertura - Parte 2 | 14:02:02 | 14:34:10 | `32m 08s` | ✅ Concluído |
 
 ---
 
