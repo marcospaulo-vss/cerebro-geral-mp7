@@ -4,7 +4,9 @@
   "total_aulas": 50,
   "total_gb": 41.54,
   "total_horas": 47.69,
-  "concluidos": [],
+  "concluidos": [
+    32
+  ],
   "em_andamento": null,
   "atualizado": "2026-10-19 11:08:00"
 }
