@@ -14,6 +14,7 @@ Tudo que é do Marcos Paulo mora neste repositório (`cerebro-geral-mp7`), na ra
 | `pessoas/` | Uma ficha por pessoa: quem é, contatos, o que faz, histórico | Quando eu citar um nome (modelo: `pessoas/_modelo.md`) |
 | `negocios/` | Serviços, preços, propostas, clientes | Proposta, orçamento, fechamento |
 | `conteudo/` | Ideias, roteiros, o que performou bem ou mal | Criar conteúdo |
+| `cerebros_referencias/` | Cérebros de especialistas (Ladeira, InfluLab, Bruno, Érico, Raian, Obsidian): frameworks e notas de módulo para consultar, não para estudar | `cerebros_referencias/mapa-por-area.md` (acha por área: mensageria, comercial, copy, conteúdo, IA) |
 | `marca/` | Cores, fontes, tom de voz, regras de comunicação | Criar peça visual ou texto |
 | `notas/` | O resto: estudos, reuniões consolidadas, ideias soltas | Quando nada acima servir |
 | `empresa/` | Clone do gp-operacoes (Grupo Participa), repo à parte | `empresa/CLAUDE.md`. Cite o arquivo de onde veio, nunca responda de memória |
