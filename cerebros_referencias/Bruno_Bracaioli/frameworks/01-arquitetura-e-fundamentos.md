@@ -1,34 +1,113 @@
 ---
-tipo: framework
-especialista: Bruno Bracaioli
-tema: arquitetura-e-fundamentos
+tipo: nota
+curso: claude-code-architect
+tema: papel de arquiteto, ecossistema Anthropic, escolha de modelo, arquitetura alinhada ao negócio
 atualizado: 2026-10-19
 ---
 
-# Framework 01: Arquitetura e Ecossistema Anthropic
+# 01. Arquitetura e fundamentos
 
-## 1. Princípio Fundamental: Pense como Arquiteto
+A base do curso: você deixa de digitar código ou prompt e passa a decidir, planejar e revisar, enquanto o Claude executa por etapas. Aqui ficam o papel de arquiteto, o mapa do ecossistema, a escolha de modelo e o critério para escolher stack. Onde está o resto:
 
-O usuário comum usa IA para gerar texto ou snippets soltos de código. O **Arquiteto de Software com IA** constrói sistemas duráveis, onde o modelo atua como um motor de raciocínio dentro de um arcabouço estruturado de limites, contexto e validação.
+- Como o plano vira spec, ADR e documentação: [[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development]].
+- `opusplan`, `/effort`, uma tarefa por sessão e custo de contexto: [[cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo]].
+- Diferença entre skill e conector: [[cerebros_referencias/Bruno_Bracaioli/frameworks/03-skills-superpoderes]].
+- Agente autônomo, VM e limite de gasto: [[cerebros_referencias/Bruno_Bracaioli/frameworks/09-seguranca-e-limites]].
 
-### Regras de Ouro:
-1. **O Modelo Não Lê Mentes:** Toda ambiguidade no prompt resulta em variância probabilística indesejada.
-2. **Contexto É Recurso Escasso:** Quanto maior o payload enviado desnecessariamente, menor é a acurácia do modelo nos detalhes finos.
-3. **Divisão de Responsabilidades:** Separe o que é raciocínio de alto nível (orquestrador) do que é execução atômica (ferramenta/script).
+Regra de leitura: comando, chave e versão vêm da fala do autor, transcrita pelo Whisper. Tudo que estiver em bloco é reconstruído da fala e precisa ser conferido na documentação atual. Números do autor vêm marcados "(duvidoso)".
 
----
+## O que é
 
-## 2. A Tríade de Modelos Anthropic
+- **Humano como arquiteto, IA como executora.** "Você não escreve prompt, você cria agentes": o agente é uma persona configurada, e o resultado depende da qualidade dessa configuração. O humano dá a diretriz, revisa o plano e contesta (F32, F01).
+- **Não precisa saber programar, precisa de lógica.** Saber o que é um laço ou uma condição basta para contestar a IA quando ela diz que algo "não é possível". "O bom planejador sabe como é executado" (F01).
+- **Fluxo antigo x fluxo novo.** Antes: codar, iterar, documentar depois (ou nunca). Agora: documentar e planejar, executar por etapas e supervisionar. Frase-síntese do slide: "seu trabalho é capturar a intenção em arquivos que o agente possa ler, não digitar mais rápido" (F32).
+- **Dois princípios que atravessam o curso:** DevSecOps (segurança e operação desde a base) e Docs as Code (documentar antes de desenvolver) (F30).
+- **Modelo pronto, contexto próprio.** Não treinar modelo: "é tudo ChatGPT, Claude ou Gemini embarcado na solução, com um prompt diferente". O valor está no problema que você conhece e no contexto que você dá (F01). LLM local só compensa quando o dado não pode sair da empresa (compliance), e sem grande investimento roda só modelo pequeno (F01).
+- **"As melhores soluções são criadas por quem conhece o problema"** no dia a dia (F02).
 
-| Modelo | Perfil de Trabalho | Latência | Custo de Tokens | Quando Usar |
-| :--- | :--- | :--- | :--- | :--- |
-| **Claude Opus** | Raciocínio profundo, arquitetura pesada, refatorações complexas | Alta | Alto | Planejamento inicial de sistema, resolução de bugs obscuros |
-| **Claude Sonnet** | Equilíbrio perfeito entre código refinado, velocidade e raciocínio | Média | Moderado | Dia a dia de desenvolvimento, criação de features, pair-programming |
-| **Claude Haiku** | Ultra-rápido, conciso e eficiente | Baixa | Muito Baixo | Triagem, classificação de mensagens, resumos rápidos, extração |
+## Passo a passo: pensar como arquiteto
 
----
+1. **Contexto e restrições.** Momento do negócio (MVP, meta de clientes, preço), prazo, quem vai manter, que dado é sensível.
+2. **Se não souber a arquitetura, pergunte ao Claude** quais padrões servem a esse momento, e decida você.
+3. **Spec antes de executar** (detalhe em 06).
+4. **Delegar por etapas**, nunca "numa tacada só". Pedido gigante esbarra na janela de tokens: o modelo trunca, resume ou adia partes sem avisar e a qualidade cai no fim (F32).
+5. **Revisar, validar e só então mesclar.**
 
-## 3. Gestão Inteligente de Contexto
+## Ecossistema Anthropic (o mapa que ele dá)
 
-- **Prompt Caching:** A Anthropic permite cachear prefixos de contexto estáticos (como especificações de sistema, esquemas de banco e `CLAUDE.md`). Isso reduz o custo de leitura em até 90% e acelera o tempo até o primeiro token.
-- **Isolamento de Memória:** Não misture documentos de áreas não relacionadas na mesma sessão. Um repositório bem organizado possui arquivos de contexto modulares (`CONTEXT.md`).
+| Produto | Para que serve, segundo a aula | Aula |
+|---|---|---|
+| Claude Chat (web e app) | Conversa, Web Search (menos de 1 min) e Research (5 a 50+ min, cruza fontes) | F33 |
+| Projects (no Chat) | Pasta de conversas com instruções compartilhadas, para não repetir contexto. Team compartilha; Enterprise acrescenta governança | F33 |
+| Artifacts | "Cápsulas" isoladas (doc, site, PDF) que não se propagam para outros projetos | F33 |
+| Cowork (app desktop) | "Colega" que roda tarefa agendada via MCP, por exemplo resumir os e-mails toda manhã | F33, F02 |
+| Claude Code | Desenvolvimento: acessa o projeto, as pastas e a máquina, em vez de você explicar a estrutura | F33 |
+| Onde roda o Code | Terminal (CLI, o mais completo), VS Code (no Windows via WSL), app desktop (o mais fácil, menos comandos) e web (ele não recomenda para projeto local) | F33, F45, F48 |
+| Outros citados | Claude Design, Claude for Chrome (preenche formulário e até compra), Slack, Excel, PowerPoint, Word e um produto de segurança "do scan ao fix" só no Enterprise (nome mal transcrito) | F33 |
+
+Data de corte: o modelo não sabe o que veio depois do treinamento; a busca na web cobre a lacuna (F33).
+
+## Escolha de modelo
+
+Três eixos: velocidade, raciocínio e preço. Um modelo não é "degrau" do outro (F31, F34).
+
+| Modelo | Usar para | Evitar |
+|---|---|---|
+| Opus | Planejar e escrever spec, tarefa com muitos sub-passos, arquitetura, análise de bug, decisão, segurança | Tarefa simples e repetitiva (caro e mais lento; esgota a cota) |
+| Sonnet | Executar: escrever, revisar e refatorar código, testes, migração de API. "Comece por aqui" | Planejamento grande (perde para o Opus) |
+| Haiku | Chat com instrução direta (atendimento em volume), subagente de pesquisa, hook, geração em lote | Raciocínio delicado (objeção sensível, negociação) |
+
+**Regra prática dele (F34):** comece com Sonnet; planeje com Opus e execute com Sonnet (`opusplan`, ver 08); suba para Opus quando travar, depurar ou a mesma tarefa se repetir sem sair do lugar.
+
+Janelas de contexto citadas por ele ("Opus 1 milhão, se não me engano"; menores com 64 mil a 200 mil) e nomes de versão ("4.5", "4.6", "4.7") envelhecem rápido (duvidoso). Conferir na documentação atual.
+
+## Arquitetura alinhada ao negócio (F43, F41)
+
+- A pergunta não é "qual a melhor stack", e sim "qual a melhor stack para o momento da empresa".
+- Critérios: tempo para desenvolver, familiaridade da equipe, peso da manutenção (dev solo não aguenta infraestrutura pesada) e compliance (caso dele: usuários europeus exigiram dado na Europa).
+- Trocar de sistema sem motivo gera curva de aprendizado e erro. Mudança se justifica por crescimento súbito.
+- Tipos: SaaS (terceiriza pagamento, auth, banco), PaaS (Vercel, Cloud Run, Fly.io), IaaS (controle total, mais trabalho). Na prática, mistura.
+- Terceirize o que não é núcleo (autenticação, por exemplo). "Monolítico first", sem over-engineering.
+
+**Stacks citadas (reconstruído da fala, conferir na documentação atual; planos gratuitos mudam):**
+
+```text
+MVP:        Vercel (front, API, cron) + Supabase (Postgres, auth) + Upstash (cache) + Fly.io (VM, workers)
+            Monólito com domínios e vertical slices, para virar microsserviço depois.
+Enterprise: GCP Cloud Run (escala a zero) + Cloud SQL + Cloud Tasks + Pub/Sub + Cloud Scheduler
+            Na AWS: S3, EC2, Lightsail.
+Sempre:     Terraform (infra replicável) e observabilidade (logs; ele fala em guardar 1 ano, duvidoso como regra)
+Conceitos:  banco = "HD"; cache = "RAM" (dado que expira); RAG = busca de trechos em banco vetorial (pgvector)
+```
+
+Projeto "replicável" (versionado e documentado) permite relançar depois de um erro (F01).
+
+## Quando usar
+
+- Antes de criar qualquer agente, skill ou automação: definir o papel humano (o que você decide) e o do agente (o que ele executa).
+- Ao escolher modelo para um agente ou uma sessão.
+- Ao avaliar ferramenta, curso ou fornecedor: o filtro dele é "já lidou com produção" (bug, mudança de API, ataque), não "tem demo bonita" (F01).
+
+## Erros comuns
+
+- Pedir tudo numa mensagem só e aceitar o resultado truncado.
+- Copiar prompt pronto de outra pessoa: prompt é pessoal e contextual; itere com critério próprio (F01).
+- Opus em tudo: esgota a cota semanal sem ganho em tarefa simples.
+- Treinar ou hospedar modelo próprio sem necessidade de compliance.
+- Guardar ranking de modelo como fato: muda a cada lançamento.
+
+## Uso no cérebro do Marcos / Comercial
+
+- O cérebro já segue o modelo arquiteto x executor: o `CLAUDE.md` dá a diretriz, os agentes `comercial-*` executam só leitura e o Marcos revisa e aprova cada escrita ([[comercial/agentes]]). Manter.
+- Não vale treinar nada: vale melhorar o contexto (playbook do CRM, campos do negócio, [[comercial/regras-comuns]]).
+- Modelo por agente: hoje nenhum dos três `.claude/agents/comercial-*.md` define `model:`, então herdam o da sessão. Proposta de escolha em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]].
+- Project no claude.ai com instruções do Comercial (tom, regras, sem dado de lead e sem credencial) serve para uso no celular, fora do Claude Code.
+- Critério "familiaridade da equipe" vale para o CRM e as réguas: antes de mudar fluxo, pesar a curva de aprendizado do time.
+
+## Origem por aula
+
+- F01, F02 (live de abertura, papel de arquiteto, modelo pronto, LLM local, caso do app de imagem): [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives]]
+- F30 a F34 (introdução, mapa do curso, pense como arquiteto, ecossistema, modelos): [[cerebros_referencias/Bruno_Bracaioli/notas_curso/01-fundamentos]]
+- F41 (stack do projeto, conceitos de banco, cache e RAG): [[cerebros_referencias/Bruno_Bracaioli/notas_curso/03-escala]]
+- F43, F45 (arquitetura de software, Claude Desktop): [[cerebros_referencias/Bruno_Bracaioli/notas_curso/04-arquitetura-e-projetos]]
+- F48 (CLI x VS Code x Desktop): [[cerebros_referencias/Bruno_Bracaioli/notas_curso/05-projetos-reais]]
