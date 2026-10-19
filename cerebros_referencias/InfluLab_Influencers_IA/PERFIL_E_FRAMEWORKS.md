@@ -68,7 +68,8 @@ Quando você solicitar a criação de roteiros, esteiras de conteúdo, prompts d
 ---
 
 ## 📚 Materiais e Transcrições Integrais
-- Todas as 69 aulas do curso estão organizadas em:
-  👉 `cursos/Laboratorio_de_Influencers_IA_InfluLab/transcricoes/`
+- As **69 aulas** transcritas (18,57 horas de conteúdo, 100% concluídas) ficam centralizadas em:
+  👉 [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB|Índice Mestre de 69 Aulas (100% Concluído)]]
+  👉 Pasta física: `cursos/Laboratorio_de_Influencers_IA_InfluLab/transcricoes/`
 - Arquivos de materiais complementares e prompts:
   👉 `cursos/Laboratorio_de_Influencers_IA_InfluLab/materiais/`

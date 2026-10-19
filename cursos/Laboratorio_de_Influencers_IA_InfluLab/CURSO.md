@@ -3,8 +3,8 @@ tipo: curso
 nome: Laboratório de Influencers IA (InfluLab)
 origem: Telegram (@xEistibus / InfluLab)
 recebido: 2026-10-18
-estado: em transcrição
-atualizado: 2026-10-18
+estado: concluído (100% - 69 aulas transcritas)
+atualizado: 2026-10-19
 ---
 
 # Laboratório de Influencers IA - InfluLab
@@ -44,6 +44,7 @@ Metodologia prática e completa de criação, animação, clonagem de voz e esca
 - **08 - Seja Meu Sócio & Mentorias:** Estratégias avançadas de criação de vídeo, mentorias gravadas de alinhamento e análise de cases reais.
 
 ## Onde estão os arquivos
+- **Índice Completo de 69 Aulas:** [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB|00_INDICE_INFLULAB (100% Concluído)]]
 - **Transcrições das Aulas:** `cursos/Laboratorio_de_Influencers_IA_InfluLab/transcricoes/`
 - **Materiais e Prompts:** `cursos/Laboratorio_de_Influencers_IA_InfluLab/materiais/`
 - **Cérebro de Referência (Persona):** `cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS.md`
