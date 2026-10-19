@@ -50,4 +50,4 @@ Resultado de 18/10 (base semanal): 21.636 envios, 10 entradas no grupo e R$ 1.58
 
 ## Para decidir (⚖️ em aberto nas fontes)
 
-Chave do cruzamento de público (telefone ou e-mail), "jamais Marketing" ou "Marketing na última mensagem do dia", botão de resposta rápida no template, tom de voz de template e de grupo, agendamento pela API da Infobip, onde mora o log central e a base de cobrança da Infobip.
+Chave do cruzamento de público (telefone ou e-mail), "jamais Marketing" ou "Marketing na última mensagem do dia", botão de resposta rápida no Unnichat, tom de voz de template e de grupo, onde mora o log central e a base de cobrança da Infobip. (Agendamento pela API da Infobip e botão na Infobip já foram esclarecidos em 19/10.)

@@ -39,7 +39,7 @@ Regra de 18/10/2026, depois de um formulário quebrado por 2 dias (58 leads perd
 3. Contador do público bate com a lista da fase 1.
 4. Lista sem quem clicou Sair, sem blocklist e sem quem já entrou no grupo.
 5. Arte única, imagem final e copy sem a campanha interna.
-6. **Horário de envio provado.** A API da Infobip já ignorou o horário agendado: 383 mensagens saíram 28 minutos antes (16/10). Provar o agendamento com 1 destinatário real, uns 10 minutos à frente, e conferir que ficou pendente. ⚖️ Um README do mesmo time diz que `/whatsapp/1/message/template` não agenda e manda usar timer do n8n. Em aberto.
+6. **Horário de envio provado.** A API da Infobip já ignorou o horário agendado: 383 mensagens saíram 28 minutos antes (16/10). Provar o agendamento com 1 destinatário real, uns 10 minutos à frente, e conferir que ficou pendente. O time do João confirmou em 19/10 que `/whatsapp/1/message/template` **ignora o `sendAt`**, ou seja, não agenda. O agendamento é feito pelo n8n ou por script. Envio em lotes de 100, com `bulkId` para medir depois.
 7. Linha planejada no registro **antes** do envio.
 8. Destino testado de ponta a ponta no dia.
 

@@ -29,7 +29,7 @@ Volta para [[mensageria/CONTEXT]]. Preço, termo e política da Meta: [[mensager
 |---|---|---|
 | API da Infobip | Criar, listar, ler status e enviar (ver [[mensageria/infobip-operacao]]) | Já funciona com a chave do Marcos Paulo |
 | Painel da Meta ou do Unnichat | Criar, duplicar e excluir | O formulário abre em Marketing: marcar Utility e conferir antes de salvar |
-| Graph API da Meta | Status do template, qualidade do número, analytics e custo real | Exige token de usuário de sistema da WABA. **Não temos.** O admin da conta cria um token só de leitura. Não forçar login do painel: novo dispositivo bloqueia por mais de uma hora |
+| Graph API da Meta | Criar template (`POST /v21.0/<WABA_ID>/message_templates`), status, qualidade do número, analytics e custo real | Exige token de **usuário do sistema** da WABA. **Não temos.** Quem é admin do portfólio gera em Configurações do Negócio, Usuários do sistema. O time do João roda isso por um fluxo auxiliar do n8n que guarda o token numa credencial e só repassa método, caminho e corpo. Não forçar login do painel: novo dispositivo bloqueia por mais de uma hora |
 
 ## Decidir a categoria antes de escrever
 
@@ -49,8 +49,20 @@ Volta para [[mensageria/CONTEXT]]. Preço, termo e política da Meta: [[mensager
 - Nome em minúsculas: `sigla_disparo_versao` (ex.: `bf26_convite_u2`). Ver a trava de sigla em [[mensageria/fluxo-de-disparo]].
 - A **arte é lida junto** do template: escassez visual derruba o Utility.
 - Botão de URL com variável `{{1}}` é recusado pela Infobip. Usar URL fixa.
-- ⚖️ Botão de resposta rápida: já passou e já virou Marketing em contas diferentes. Pode variar por conta. Testar.
+- **Botões:** na Infobip, a receita do time (mensagem do João, 19/10) usa **URL fixa "Entrar no grupo" + resposta rápida "Sair"** e passou como Utility. No Unnichat o botão já derrubou a categoria em testes. Varia por conta: testar.
 - Link da live só no "é amanhã" e no dia. Disparo em massa sem link de live.
+
+## Receita confirmada pelo time do João (mensagem de 19/10/2026)
+
+**Pela Infobip:** `POST /whatsapp/2/senders/<número>/templates` com `name`, `language: pt_BR`, `category: UTILITY` e `structure` com header (IMAGE ou VIDEO, com URL pública da mídia), body, footer "Para parar de receber mensagens, aperte Sair." e os botões acima, `type: MEDIA`.
+Método: submeter **4 a 6 versões** do mesmo recado em paralelo (u1, u2, u3…) e consultar o status a cada 30 s. A Meta aprova ou reclassifica em **1 a 10 minutos**. Usa-se só a que voltar `APPROVED` + `UTILITY`. A que virar Marketing se apaga, se não estiver em uso.
+
+**Direto na Meta:** o que mais passa é partir de um **modelo da biblioteca da Meta** (`library_template_name`, como o de lembrete de compromisso) ou de um texto no mesmo formato: cabeçalho "Você tem um compromisso próximo", corpo com variáveis (nome, data, hora) e `example.body_text`, rodapé Sair e botões de resposta rápida "Mais detalhes" e "Sair".
+
+**Passa:** abrir com "Comunicado oficial", "Aviso de agenda", "Lembrete" ou "Recado oficial do <time>", data e hora, tema em tom neutro, "o link será enviado no grupo oficial", botão de acesso.
+**Vira Marketing:** opinião ou ênfase ("reforça a importância", "imperdível"), "cronograma semanal", promessa de benefício, oferta, urgência de venda.
+
+**Uma versão por lote:** cada template de base fria foi pausado pela Meta (`FIRST_PAUSED`) depois de cerca de 7 mil envios.
 
 ## Custo medido (referência, conferir no painel da Meta)
 

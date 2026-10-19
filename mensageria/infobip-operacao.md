@@ -37,7 +37,8 @@ Criar template (v2): `{name, language:"pt_BR", category:"UTILITY"|"MARKETING", s
 
 ## Armadilhas
 
-- O horário de envio da API já foi **ignorado** (383 mensagens adiantadas em 16/10). Provar antes de volume.
+- O envio por `/whatsapp/1/message/template` **ignora o `sendAt`**: não agenda (confirmado pelo time em 19/10; 383 mensagens saíram adiantadas em 16/10). Agendar pelo n8n ou por script.
+- O time usa a base `https://api.infobip.com` e uma chave própria. A nossa usa o host regional da conta do Marcos Paulo. As chaves do time **não** foram usadas nem gravadas aqui.
 - "Enviado" não é "chegou": conferir o relatório. `REJECTED_DESTINATION_BLOCKLISTED` quer dizer que o número está na blocklist.
 - Ler log em páginas de 100 deixou um disparo lento. ⚖️ Uma lição diz que `limit=1000` dá erro 500, outra diz que funciona. Testar.
 - Templates entram em **pausa depois de cerca de 7 mil envios** (em 18/10 os lotes 4 a 6 não saíram por isso).
