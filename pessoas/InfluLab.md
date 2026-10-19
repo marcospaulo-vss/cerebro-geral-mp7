@@ -19,6 +19,7 @@ atualizado: 2026-10-18
 
 ## Ligações
 
+- [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB|Índice Mestre de 69 Aulas (100% Concluído)]]
 - [[cursos/Laboratorio_de_Influencers_IA_InfluLab/CURSO|Ficha do Curso InfluLab]]
 - [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS|Cérebro de Referência InfluLab]]
 - [[cursos/INDEX|Índice Geral de Cursos]]
