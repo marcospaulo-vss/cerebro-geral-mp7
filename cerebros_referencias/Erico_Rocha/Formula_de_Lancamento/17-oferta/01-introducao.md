@@ -1,0 +1,23 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Oferta"
+aula: "Introdução"
+duracao: 05:46
+fonte: legenda Hotmart (pt_br)
+---
+
+# Introdução
+
+[00:05] Bom, então agora vamos entender como é que você constrói uma oferta. Então o que é a oferta? A oferta, como o próprio nome diz, é o que você vai oferecer para a pessoa em troca do dinheiro dela, e até quanto você vai cobrar por isso. Tudo isso faz parte da oferta. Isso é uma coisa que as pessoas confundem muito, às vezes você pergunta assim, ah, estou fazendo lançamento, fazendo lançamento, qual é a sua oferta? A pessoa fala, a minha oferta é um curso online de aprender a treinar cachorro. Isso não é uma oferta. Então, a oferta é muito mais do que simplesmente falar que é um curso online. Então, a oferta tem seis partes. A primeira parte dela é, primeiro, o nome daquilo que você vai oferecer é um curso
+
+[01:00] online que se chama fórmula de lançamento, por exemplo, se a gente fosse colocar a fórmula de lançamento como oferta. então, primeira coisa, você tem que definir qual é o nome daquilo que você vai oferecer, não é um curso, qual é o nome do seu curso. E aí, a segunda parte é qual é a transformação que aquilo vai causar na pessoa? Em outras palavras, uma palavra que a gente usa muito aqui, qual é a Roma que a pessoa vai chegar quando ela comprar isso daqui, comprar e aplicar o que ela está comprando. Então, normalmente, você está oferecendo um veículo para a pessoa, um veículo, mas você tem que dizer, o veículo para quê? Ah, Hugo, mas eu já falei isso no meu lançamento, nos meus conteúdos, mas quando você está definindo a sua oferta, é importante você ter isso claro.
+
+[02:02] Então, a fórmula de lançamento é um curso, um treinamento, para a pessoa chegar no seis em sete, que te ensina como é que se chega no seis em sete, como se aprende a fazer um seis em sete. Essa é a transformação, então quando você está fazendo, definindoindo a sua oferta não é só um curso online de marketing digital, não, é a fórmula de lançamento que ensina a pessoa a fazer o 6 em 7, tá bom? Terceira coisa, quais são as entregáveis do que você está oferecendo? E aqui você vai definir duas coisas, primeiro o que você vai entregar, então é um curso com tantos módulos, no primeiro módulo vou te ensinar a fazer isso, no segundo vou te ensinar a fazer isso e tudo mais, a gente vai entender depois, mergulhar em como você descreve as entregáveis, mas aqui você basicamente
+
+[03:00] vai descrever o que você vai entregar e como você vai entregar. Vou entregar isso aqui de forma gravada? Não. Eu vou entregar isso aqui ao vivo, em uma aula ao vivo. E a primeira aula começa no dia tal, enfim, tudo isso daqui, antes mesmo de você pensar em fazer lançamento, fazer script, você tem que definir. Então, você vai definir as suas entregáveis, depois você vai definir quais vão ser e se vai ter os seus bônus. Então, bônus tem situações em que oferecer bônus é uma coisa muito estratégica. Então, a gente vai entender como é que se oferece os bônus e em que situação é interessante oferecer bônus. Não necessariamente por isso que o nome chama bônus, não é uma obrigação, não existe uma obrigação clara de você oferecer bônus, mas você tem que entender
+
+[04:01] em que situação ajuda se você for oferecer bônus. Depois, você vai definir o seu preço. Quanto é que você vai cobrar por aquilo que você está querendo oferecer? Vai custar X, é o valor que eu pretendo cobrar. E por fim, mas não menos importante, qual é a garantia que você vai oferecer, que tipo de garantia você vai oferecer? Você vai oferecer uma garantia incondicional, uma garantia condicional, quanto tempo vai durar sua garantia? Então, quando alguém, a partir de hoje, quando, sei lá, se você tiver a chance de interagir comigo, com o Érico, com alguém da equipe, quando a pessoa, quando a gente pergunta uma oferta para a pessoa, qual é a sua oferta? É isso aqui que é uma oferta, um curso de marketing digital não é uma oferta, um
+
+[05:00] curso de aprender a treinar cachorro não é uma oferta, o curso faça xixi e cocô no lugar certo que eu te ensino em cinco minutos por dia, você brincando com o seu cachorro, ele nunca mais vai fazer xixi e cocô no lugar errado. Ele tem cinco módulos, sendo que no primeiro módulo eu ensino isso, isso, e vai ter bônus ou não, vai custar R $500 e ela tem uma garantia muito forte que se em 30 dias você assistir o curso e não gostar, você pode pedir e ganhar seu dinheiro de volta. Isso é uma oferta, isso é a descrição de uma oferta, tá bom? Então agora a gente vai aprender, mergulhar, entender como é que a gente descreve cada uma das seis partes da oferta.

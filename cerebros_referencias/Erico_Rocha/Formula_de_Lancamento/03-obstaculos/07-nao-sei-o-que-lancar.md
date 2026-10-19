@@ -1,0 +1,21 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Obstáculos"
+aula: "Não sei o que lançar"
+duracao: 04:50
+fonte: legenda Hotmart (pt_br)
+---
+
+# Não sei o que lançar
+
+[00:05] Érico, eu não sei o que lançar. Você não pode deixar isso te paralisar, porque N pessoas, sem saber o que lançar, fizeram 6 em 7. Então, o que você faz se você não sabe o que lançar? P Passo um, você aprende a fórmula. A gente já falou sobre isso, você vê tudo, você revisa, você resume, revisa, vê, resume sete vezes. Aprender a lançar é um dos componentes que você precisa saber para fazer o seis em set, então essa parte você precisa tirar, e você não precisa saber o que lançar para aprender a lançar. Basicamente, você não precisa, você pode aprender a lançar sem saber o que lançar. É simplesmente isso, sete vezes, resumindo, aprendendo, revisando e fazendo e acontecendo. E depois você vai ter sempre duas opções. Quando você está nesse processo de sete vezes de você aprender, resumir, você vai começar a ver coisas que você não via antes. À medida que a gente aprende, o conhecimento é muito louco, ele passa a
+
+[01:01] ver coisas, se eu sei de alguma coisa, eu vejo mais coisas. Se eu sou um engenheiro, por exemplo, e eu vejo uma casa, eu vejo muito mais do que uma casa, eu vejo as nuances que um olho nu de uma pessoa que não sabe engenharia não sabe. Se eu sei dançar, se eu sou um profissional da dança e eu vejo um espetáculo, eu vejo muito mais nuances daquela pessoa que não vê o espetáculo ou que não sabe dançar. Se eu sou um produtor de vídeo, quando eu olho um vídeo desse, eu vejo muito mais coisas do que uma pessoa que não sabe do vídeo. Eu vejo onde será que ele botou a luz, quantos metros quadrados ele tinha, qual a profundidade, qual lente que ele está usando. Eu sei muito mais, é normal. Então o conhecimento traz visão, abre os olhos. Então quando você estuda a fórmula e sabe, você vai começar a ver coisas que você não via antes e dali vão surgir duas opções sempre. A primeira opção é você ver alguma coisa dentro de você que você pode ensinar. E a segunda, isso é, você se tornar o experto.
+
+[02:01] E a segunda opção é você lançar outras pessoas, você vê produtos de potencial para fazer o 6 em 7 mais rápido, que eu ia lançar, só que nesse mesmo tempo, foi que o meu marido começou a pedalar, fazer mountain bike para emagrecer e eu comecei a estudar a nutrição esportiva para ajudar o meu marido e foi tudo ao mesmo tempo, as coisas aconteceram de forma simultânea mesmo. Quando comecei a estudar tudo, a nutrição esportiva, comecei a aplicar tudo que aprendi com meu marido, ao mesmo tempo comecei a estudar o fórmula. E aí eu entendi que poderia criar um
+
+[03:02] produto digital com tudo o que tinha aprendido e aplicado para o meu marido, ciclistas de motobike. E foi assim que eu já estava imensa no próprio fórmula, foi que me veio a ideia do que realmente lançar. E foi que eu investi mais ou menos R $21K e fiz o 6 em 7. Logo, se o seu obstáculo é não ser o que lançar, você sabe o que fazer. O que é não ser o que lançar? O que eu tenho que fazer? Aprender a fórmula sete vezes, estudar sete vezes, resumir, N mais vezes revisar, até tornar natural para você, como o português é natural para você, como andar. Agora você anda, nem pensa em andar. Você sabe andar. Não foi sempre assim, não. Foi sempre assim, não, só olhar o menino para aprender a andar ou nadar, se você sabe nadar. Agora é natural nadar, mas não era natural. Você boia um braço, faz um... Não era natural. Você aprendeu essa parada e lançar tem que ser natural para você e você só vai
+
+[04:02] conseguir isso aprendendo, revisando, resumindo, aprendendo, resumindo, revisando, aprendendo, resumindo, revisando, aprendendo, resumindo, revisando, pelo menos sete vezes para começar a querer dominar essa arte. E aí, ao ao fazer isso a sua mente vai começar a abrir, você vai começar assim como acontece na fotografia, como acontece na dança, como acontece até no idioma, até na tecnologia, você começa a ver coisas que você não via antes, e aí sempre você vai ter dois caminhos nessas coisas. Ou vai ser sobre mim, ou eu vou ver alguma coisa que eu não via sobre mim, ou eu vou ver alguma coisa sobre alguma expertise que vale a pena ser colocada no mundo para tornar esse mundo melhor, para as pessoas resolverem problemas.

@@ -1,0 +1,21 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Lançamento"
+aula: "Preparação - Script Vídeo de Vendas - Promessa"
+duracao: 04:09
+fonte: legenda Hotmart (pt_br)
+---
+
+# Preparação - Script Vídeo de Vendas - Promessa
+
+[00:05] Agora a gente vai chegar na hora da promessa do vídeo de vendas. E o que você tem que escreptar aqui? E eu vou mostrar uns trechos de um vídeo de vendas que eu já usei, dependendo de quando você está vendo esse vídeo, não é exatamente esse vídeo de vendas que eu usei, relaxa, mas é um dos vídeos de vendas que está bem clássico em relação a como fazer um vídeo de vendas, então eu vou começar aqui, como é que eu começo? Opa, aqui é o Érico e nesse vídeo eu vou te explicar tudo, absolutamente tudo, detalhe por detalhe do que você precisa saber para entrar nessa próxima turma da fórmula de lançamento. Comecei, cara, vou te vender. Eu não vou falar, vou te vender, eu não vou falar, mas eu vou falar, a intenção desse vídeo não é conteúdo, a intenção desse vídeo é te mostrar tudo o que você precisa saber para fazer uma decisão, qual é a decisão? Comprar o meu produto, e isso vai, a partir do meu produto, comprar a fórmula de lançamento.
+
+[01:01] E pode ser que a pessoa caiu aqui não entendendo nada da fórmula de lançamento, não sabe nem o que é a fórmula de lançamento, porque vai que ela não assistiu o primeiro CPL, vai que ela não assistiu o segundo CPL, vai que ela não assistiu o terceiro CPL, ela não tem noção e por isso logo aqui nessa promessa eu falo tudo o que você precisa saber para entrar no meu curso, para comprar o meu curso, para comprar a minha metodologia, para comprar o meu serviço, para comprar o que é que você esteja vendendo. E aqui em um parágrafo mais ou menos eu vou explicar o que é esse produto que eu quero vender, produto ou serviço que eu quero vender. E aqui eu falo o seguinte, como é que eu faço isso? Mas Zéé, o que é essa fórmula de lançamento? Exatamente. É o seguinte, fórmula de lançamento é uma metodologia, é um passo a passo detalhado, é uma receita que pessoas comuns, assim como você, usaram para aprender a chegar ao seu primeiro 6 em 7. Mas o que é 6 em 7? 6 em 7 é uma gíria do marketing digital que quer dizer 6 dígitos de faturamento em 7 dias, isso é R $100 mil de
+
+[02:02] faturamento em sete dias, mas não são quaisquer sete dias, são sete dias consecutivos no sentido literal, simples. Expliquei. Metodologia, no caso do meu é uma metodologia, para quê falo? Para chegar aos seis em sete. Explico de leve o que é seis em sete, porque eu não posso assumir que a pessoa viu os outros três vídeos. Na maioria das vezes ela viu, mas tem gente que cai no vídeo de vendas e não viu as seis em sete, então eu vou explicar jargões, eu não vou tender a usar jargões, simplesmente assumindo que ela viu o meu material anterior, então basicamente essa promessa direta, no meu caso, a promessa durou 57 segundos, porque essa é a característica do meu produto, é uma metodologia, eu consegui explicar em 57 segundos, pode ser que demore um pouquinho a mais, pode ser que demore um pouquinho a menos, isso não é o problema. Mas a grande sacada da promessa é que a
+
+[03:03] gente vai fazer o gancho, na verdade eu estou fazendo o gancho, para colocar a prova, porque assim como toda promessa extraordinária, requer prova extraordinária. Se eu não achar que isso é muito bom demais para ser verdade, o que eu estou prometendo, quer dizer que eu não estou prometendo alguma coisa que é realmente atrativa para ela. Então aqui eu começo com um gancho para prova, e o gancho é mais ou menos assim. Eu sei que isso pode parecer muito bom demais para ser verdade. Você não precisa falar com essas exatas palavras, essa coisa, mas você pode falar com diferentes palavras. Você pode falar, por exemplo, eu sei que para muita gente que escuta isso fica reticente, ou as pessoas não acreditam isso de cara, então fala do seu jeito essa coisa, você não precisa usar minhas palavras, mas você pode fazer um gancho, por que você quer mostrar a prova? Por quê? Porque você quer entrar nessa prova? Porque você quer começar a enfraquecer o Santo Tomé dentro dele, coisa que a gente já faz antes nos CPLs, já fez antes.
+
+[04:02] Então, aqui a gente faz um gancho para a seção de prova.

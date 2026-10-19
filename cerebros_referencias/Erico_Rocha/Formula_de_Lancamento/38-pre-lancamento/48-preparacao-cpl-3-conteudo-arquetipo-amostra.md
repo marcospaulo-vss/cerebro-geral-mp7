@@ -1,0 +1,21 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Pré-Lançamento"
+aula: "Preparação - CPL 3 - Conteúdo Arquétipo - Amostra"
+duracao: 04:30
+fonte: legenda Hotmart (pt_br)
+---
+
+# Preparação - CPL 3 - Conteúdo Arquétipo - Amostra
+
+[00:05] Um outro arquétipo do CPL3, diferente daqueles que eu já expliquei, é o arquétipo da amostra. Aqui você vai dar uma amostra do seu expert, ou de você se você for lançador e expert, uma amostra do seu experto ou de você, se você for lançador e experto, uma amostra do seu produto, da sua aula. Um outro jeito de chamar esse arquétipo é comumente chamado de aula exemplo. Veja bem, ele saiu do CPL 1 e do CPL 2 dizendo, meu Deus, existe uma oportunidade, existe um jeito certo, existe um jeito errado e agora você vai demonstrar que você é a pessoa que consegue ensinar. Então você pode dar uma super aula para a pessoa. A ideia é ela ter uma amostra do seu produto mais do ponto de vista técnico mesmo, de você como professor, de você menos como lançador, olha que interessante, para que ela fique doida
+
+[01:03] para comprar o produto como um todo. Então aqui você vai dar uma amostra dessa aula, algumas pessoas adoram, para algumas pessoas essa é uma parte também muito fácil, agora eu vou dar uma aula geral do meu produto, vou mostrar a minha habilidade como professor. Ah, Érico, mas no primeiro conteúdo você não ensinou alguma coisa? Ensinou, mas assim, de um ponto de vista mais de lançador, um pouco mais descriptado, um pouco mais estruturado. Então, nesse arquétipo você vai dar uma aula. E assim como no arquétipo do índice do mapa, é importante que não só você dê uma aula que gere esse interesse brutal da pessoa, meu Deus, se eu já aprendi tudo isso aqui, eu quero o resto de tudo, é importante isso, mas é importante você também ter uma seção dedicada à jornada a qualquer ponto, do ponto A ao ponto B tem obstáculos.
+
+[02:00] Em outras palavras, esse também, assim como no outro arquétipo, esses obstáculos são, na verdade, então aqui você vai usar essa deixa para você ter a licença, uma razão óbvia para você matar matar objeções. Então, quais são os obstáculos que levam a pessoa de A para B? Opa, esses obstáculos que levam a pessoa de A sendo que o ponto está B, Roma, geralmente são objeções de comprar o produto como um todo. Então então aqui você vai ter uma deixa para você também resolver essas objeções. É uma aula um pouco mais complicada de escriptar do que o arquétipo de perguntas e respostas, eu não sei se é mais ou menos, algumas pessoas acham um pouco mais fácil, um pouco mais difícil, do que o arquétipo de índice e mapa, e depende muito da pessoa. Eu gosto bastante do arquétipo índice e mapa, mas enfim, tem sido o arquétipo que eu particularmente tenho escolhido, mas em dias de regra tem muita gente que quer dar essa aula exemplo, e acontece e funciona muito bem.
+
+[03:00] A vantagem desse arquétipo mediante, é o arquétipo mais fácil de escritar, que é simplesmente perguntas e respostas, é que ela tende a atrair mais atenção, assim como o arquétipo de índice e mapa, porque a pessoa vê um pouco mais de valor para ela. Então, o perguntas e respostas atraem mais comprometidos, essa ainda traz um mix de comprometidos e curiosos com a intenção de que você converta alguns curiosos a comprometidos com o que? Com a sua amostra. Mas o mais importante é você ter a noção de que essa aula deve ter uma sessão dedicada a responder obstáculos, a fazer ele contornar esses obstáculos e esses obstáculos é a parte mais fácil, porque já foram listados na árvore de objeções e não só listados, mas quase que scriptados de como resolver. Então, essa parte fica bem mais fácil, devido ao trabalho prévio de preparação que você já fez para chegar a escolher esse arquétipo. Tende a ser um arquétipo mais utilizado em lançamentos posteriores ao primeiro
+
+[04:05] lançamento devido ao tempo ou não, mas algumas pessoas fazem questão de fazer essa aula mestra, essa aula exemplo para as pessoas, essa aula introdutória, e por isso algumas pessoas até usam esse arquétipo logo de primeira, apesar de não ser necessariamente mandatório, mas isso faz muitas pessoas se satisfazerem muito com esse arquétipo nessa hora. Então, esse é o arquétipo da nota.

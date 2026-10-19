@@ -1,0 +1,19 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Etapa 3 do Lançamento - Remarketing"
+aula: "Remarketing de CPLs para Lançamento Gravado - Planejamento de investimento de Remarketing para Lançamento Gravado"
+duracao: 03:40
+fonte: legenda Hotmart (pt_br)
+---
+
+# Remarketing de CPLs para Lançamento Gravado - Planejamento de investimento de Remarketing para Lançamento Gravado
+
+[00:05] Oi, tudo bem? Aqui é o Renan da equipe de tráfego do Érico e nessa aula hoje eu quero te falar sobre como você deve planejar o investimento do seu remarketing, do seu lançamento gravado. Então? Então, pessoal, antes de mais nada, é importante que você saiba que existem dois tipos de remarketing para lançamento. Existe tanto o remarketing para o CPL quando ele é gravado, quanto para o CPL quando ele é ao vivo. Nesse caso, nessa aula, eu vou te falar com você sobre CPL gravado. Se você quer fazer CPL ao vivo, é outra aula a planilha de investimento. Então, antes de mais nada, a gente preparou uma planilha para vocês. Nessa planilha, basta que você entre com o valor total da verba que você tem para o remarketing e a própria planilha fará a distribuição orçamentária entre as campanhas que devem existir para você conseguir realizar o seu planejamento financeiro do seu lançamento gravado, do
+
+[01:00] remarketing dele. Vou compartilhar aqui a tela com vocês. Então, você vai ter acesso a sua planilha, em algum lugar da sua tela vai ter um botão que você clica e tem acesso a ela, então, basicamente, nessa planilha em orçamento total, você coloca o valor total que você tem disponível para investir no seu remarketing de lançamento gravado, automaticamente, ao colocar os valores, a própria planilha vai te falar exatamente quanto deve ser investido em cada um dos dias. Logo aqui abaixo tem algumas abas. Então aqui, CPL e Facebook são as campanhas do Facebook, literalmente, até a hierarquia de públicos que você deve subir já está aqui. A estrutura da campanha e os orçamentos que você deve colocar dentro de cada conjunto já estão definidos por um cálculo matemático que colocamos para essa planilha fazer para vocês, que é a mesma lógica de cálculo que utilizamos aqui no tráfego do Echo. Tem também a aba do Google com as
+
+[02:00] campanhas do Google, de carrinho aberto no Facebook e carrinho aberto no Google. O objetivo dessa planilha é simplificar bastante o trabalho de pegar um grande valor de lançamento em remarketing, e distribuí -lo entre as campanhas que precisam existir para o seu lançamento gravado funcionar. De maneira geral, essa planilha você deve fazer uma cópia dela, então você deve clicar em arquivo e fazer uma cópia para que você tenha a sua própria versão dela. Se depois você quiser explorar, mudar os percentuais, não quiser seguir exatamente o que a gente recomenda, eu sugiro que você só faça isso depois que você testar pelo menos uma vez nas proporções que a gente está sugerindo aqui na planilha. Todos os campos amarelos da planilha são editáveis, ou seja, principalmente relacionado às proporções de investimento em cada tipo de campanha ou público. Mas de maneira geral, para essa planilha funcionar, basta você entrar com o valor total do seu orçamento em remarketing, que ela mesmo vai fazer toda a divisão
+
+[03:01] para você e vai ter os valores já separados pelas campanhas que você precisa subir e os conjuntos de anúncios que devem ter dentro dessas campanhas nas abas do lado. O objetivo aqui é mais conceitual mesmo, de explicar e introduzir o funcionamento dessa planilha, e você vai utilizá -la para começar a subir suas campanhas de remarketing. Com esse planejamento em mãos, você vai para a próxima aula de subir as campanhas de remarketing e lançamento gravado, em posse dessa planilha, que vai ser muito mais fácil tendo a visão dos públicos, dos orçamentos de cada um dos conjuntos, subir essas campan beleza? Então é isso, te vejo na próxima aula.

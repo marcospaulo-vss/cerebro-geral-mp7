@@ -16,7 +16,7 @@ Metodologia de execução de Lançamentos Relâmpago para injeção rápida de c
 
 | Veio | Não veio |
 |---|---|
-| Transcrição de todo o curso (Fórmula de Lançamento, 64 módulos): 412 aulas, 182 h, pela legenda da própria Hotmart. Índice: [[cursos/black-friday-infinita/transcricoes/INDICE]] | Vídeos brutos. 7 aulas sem legenda (5 de "Principais Dúvidas de Tráfego" e 2 Plantões de Tráfego). Na aula "Aulão Prático FL: Edição de Vídeo pelo CapCut" (93 min), a legenda acaba aos 34 s |
+| Transcrição de todo o curso (Fórmula de Lançamento, 64 módulos): 412 aulas, 182 h, pela legenda da própria Hotmart. Índice: [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento]] | Vídeos brutos. 7 aulas sem legenda (5 de "Principais Dúvidas de Tráfego" e 2 Plantões de Tráfego). Na aula "Aulão Prático FL: Edição de Vídeo pelo CapCut" (93 min), a legenda acaba aos 34 s |
 
 ## Mapa
 
@@ -34,5 +34,5 @@ Metodologia de execução de Lançamentos Relâmpago para injeção rápida de c
 
 ## Onde estão os arquivos
 - Notas: `cursos/black-friday-infinita/notas/`
-- Transcrições: `cursos/black-friday-infinita/transcricoes/`, uma pasta por módulo. Ficam só no computador: estão no `.gitignore` por serem de terceiros
+- Transcrições: `cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/`, uma pasta por módulo (sobem para o GitHub, decisão do Marcos em 19/10/2026)
 - Motor de Extração: `mp7-engine/`

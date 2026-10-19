@@ -1,0 +1,23 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Visão Geral"
+aula: "Introdução ao Módulo"
+duracao: 05:35
+fonte: legenda Hotmart (pt_br)
+---
+
+# Introdução ao Módulo
+
+[00:05] Então, a gente chegou no módulo de elementos fundamentais do seu negócio. Então, como o próprio módulo diz, o que você vai aprender aqui não é o lançamento propriamente dito ainda, mas são elementos que são fundamentais para você executar qualquer lançamento que seja, seja semente, seja lançamento clássico, enfim, são elementos que não importa se você está começando do zero, se você já fez um seis em sete, se você está no caminho para fazer um seis em sete, já fez um lançamento de R $30 mil, por exemplo, esses são elementos que são fundamentais para a sua jornada. E assim, você vai ver, são elementos que você vai ter que definir, obviamente, agora, uma coisa que é importante para você saber desse módulo, esses elementos que você vai definir aqui, não são
+
+[01:00] elementos que você vai defin você ao longo de toda a sua jornada, até a faixa preta, quarto grau, esses elementos vão acompanhar você. São elementos que você vai não só acompanhar, eles não só vão acompanhar você, mas são elementos que você vai, por exemplo, revisitar o tempo inteiro, seja porque você pensou, por exemplo, seu avatar, avatar é um caso clássico, às vezes a pessoa faz o avatar uma vez e nunca mais revisita. E às vezes o avatar não é bem, você achava que ia atender um avatar, e isso acontece muito. Às vezes, alunos mudam o avatar no meio da jornada, seja porque ele achava que um determinado avatar era o avatar que ele vai para o seis em sete e ele descobre no caminho que não é, então revisitar o
+
+[02:02] avatar é sempre muito importante e às vezes o avatar muda. Até a gente aqui dentro da fórmula de lançamento, a gente lançou a fórmula de lançamento em 2013, de lá para cá o nosso avatar mudou, seja porque o mercado mudou, seja porque apareceram objeções novas, que lá em 2013 não existiam. 2013, gente, não tinha um Instagram direito. Hoje em dia tem. Então, objeções surgem, avatares novos surgem, então você precisa revisitar. Avatar é um exemplo, se a gente vai ver, nesse módulo não é só avatar, Roma, oferta, enfim, são elementos que são, um, fundamentais para o seu negócio, literalmente, eles são a fundação. Se o Avatar está errado, muito provavelmente você pode ser o melhor copywriter do mundo, você vai escrever um
+
+[03:01] lançamento errado, você vai estar falando com a pessoa errada. Se a pessoa é vegetariana, se você está tentando vender carne para o povo vegetariano, você pode ser o melhor, usar os melhores gatinhos mentais do mundo, não adianta, é o avatar errado. Então, primeiro, eles são a fundação, eles são fundamentais, desses elementos vai derivar um monte de coisa para o seu negócio, vai derivar toda a jornada para o seu 6 em 7. E eles não são elementos que uma vez que você definiu, aquilo fica escrito em pedra. Eles mudam. Então, eles são elementos que você vai ter que revisitar o tempo inteiro. Provavelmente, toda vez que você fizer um lançamento, então você vai definir esses elementos, você vai executar um lançamento, toda vez que você executar um lançamento, você precisa revisitar. Hugo, mas o meu avatar eu já sei quem é.
+
+[04:02] É, mas quando você faz um lançamento, pode ser que surja uma objeção que você não sabia que ela existia. Ou que ela não existia lá em 2013, mas que hoje ela existe. Então, até a gente aqui que lança desde 2013, a gente revisita esses elementos toda vez que a gente executa um lançamento. Então, é importante você saber disso nesse módulo, são coisas importantíssimas, você vai ter que colocar uma energia, toda a sua energia, todo o seu aprendizado em definir da melhor maneira possível, mas saiba que não existe o avatar perfeito, não existe a Roma perfeita, não existe a oferta perfeita. Essas são coisas, são elementos, esses elementos são elementos que evoluem o tempo inteiro e que, portanto, precisam ser revisitados o tempo inteiro.
+
+[05:00] É importante você ter isso em mente. Você vai defini -los agora e saiba que você vai revisitá -los o tempo inteiro, pelo menos toda vez que você fizer um lançamento durante a sua jornada. E você vai fazer muitos lançamentos durante a sua jornada, porque eu sei que você está aqui para fazer o 6 em 7, e que saia chegar na faixa preta. Para fazer isso, você vai ter que fazer muito lançamento, então pelo menos cada vez que você fizer um lançamento, você vai ter que revisitar e, quizá, até mais vezes. Então, vamos entender como é que a gente define quais são esses elementos e como é que a gente define cada um deles.

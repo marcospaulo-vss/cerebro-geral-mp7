@@ -67,7 +67,7 @@ Validado em 19/10/2026 com o curso inteiro do Black Friday Infinita: 419 vídeos
 
 1. O Marcos cola o link de uma aula e diz o alcance: a aula, o módulo, alguns módulos ou o curso inteiro.
 2. O Claude abre a aula no Chrome do Marcos (Claude in Chrome, já logado) e segue `mp7-engine/hotmart_lote.js`: lê a árvore de módulos pela API do Club, vai para a página do player e coleta as legendas, gravando aula por aula no navegador.
-3. No fim, baixa **um único** `.json` para `Downloads` (o Chrome bloqueia, sem avisar, vários downloads seguidos) e roda `mp7-engine/hotmart_separar_lote.py`, que grava uma nota por aula em `cursos/<curso>/transcricoes/<modulo>/` e um `INDICE.md`.
-4. A pasta `transcricoes/` do curso entra no `.gitignore`, porque transcrição de terceiros não sobe.
+3. No fim, baixa **um único** `.json` para `Downloads` (o Chrome bloqueia, sem avisar, vários downloads seguidos) e roda `mp7-engine/hotmart_separar_lote.py <json> <pasta> <slug> [nota-indice] [titulo]`, que grava uma nota por aula em `<pasta>/<modulo>/` e a nota de índice.
+4. Destino: por padrão `cursos/<curso>/transcricoes/`, fora do git. Se o Marcos pedir para guardar no cérebro do especialista, vai para `cerebros_referencias/<Especialista>/<Curso>/` e sobe (caso da Fórmula de Lançamento, em `cerebros_referencias/Erico_Rocha/`).
 
 Limites: aula sem legenda fica listada no `INDICE.md` e não é transcrita, porque o vídeo é criptografado. Curso grande leva tempo: o de 182 h levou cerca de 1 hora.

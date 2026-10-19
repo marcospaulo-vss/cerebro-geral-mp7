@@ -1,0 +1,21 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Tutorial Ferramentas"
+aula: "Como criar e integrar um formulário de captura"
+duracao: 04:14
+fonte: legenda Hotmart (pt_br)
+---
+
+# Como criar e integrar um formulário de captura
+
+[00:00] Sabe quando você encontra um conteúdo gratuito e interessante na internet, mas na hora que você clica para baixar aparece um formulário na tela pedindo seus dados? Pois é, dá uma olhada nos outros cursos, nos outros tutoriais aqui dentro da plataforma que você vai achar muita coisa interessante. E para conseguir criar esse formulário, você vai precisar de três passos principais. O primeiro é criar uma tag, que é uma etiqueta que você coloca no contato, ou seja, todos os contatos que chegarem na sua base vão estar etiquetados como referentes a essa página de captura. Depois, o segundo passo é criar o formulário com as perguntas. Geralmente, o mais padrão é colocar e -mail e primeiro nome para você capturar do seu lead. E o terceiro passo é incorporar esse formulário dentro da sua página, que pode ser feito de uma maneira muito simples. Vem comigo que eu vou te mostrar tudo isso aqui na prática.
+
+[01:00] Para começar, você vai precisar abrir o seu ambiente do e -mail marketing da nossa plataforma. Você vai no canto esquerdo e vai clicar em tags para criar sua tag, como eu expliquei anteriormente. Você vai clicar aqui no canto superior direito em nova tag e vai criar sua tag. Você vai colocar um nome para ela, aqui eu vou colocar formulário de captura V1, se ela um acento aqui, que é importante, salvar alterações e pronto. Agora você já tem uma tag, ela já aparece aqui no seu menu de tags. O próximo passo é a criação do formulário. Para isso você vai no canto esquerdo em Formulários, no canto superior direito em Novo Formulário. Aqui no primeiro campo você vai definir o nome do formulário, que é um nome apenas interno, que eu vou deixar como Novo Formulário mesmo, você vai selecionar a tag, que é como os usuários que se cadastrarem nesse formulário vão ser classificados aqui dentro da plataforma. E aqui você pode marcar o tipo de confirmação, confirmação simples é aquela
+
+[02:02] que o usuário só apenas marca que concorda em receber comunicação. Confirmação dupla é quando o usuário precisa receber um e -mail e confirmar via e -mail também que ele quer receber aquela comunicação. Você precisa também aceitar os termos da plataforma e aqui é uma parte onde você pode definir se você quer ou não colocar sua própria página de obrigado. Caso você não tenha uma página de obrigado ainda, a gente tem uma página mais genérica que pode servir para vários formulários. O próximo passo é definir os campos do formulário. Aqui é recomendado que utilize em poucos campos, porque se você colocar muitos, pode afetar sua taxa de conversão. Aqui você pode habilitar o Capture e salvar suas alterações para fechar seu formulário. Com o formulário salvo, o próximo passo é incorporar ele na sua página de captura. Aqui, como exemplo, eu vou utilizar a página que a gente aprendeu a criar no nosso tutorial. Caso você tenha perdido essa aula, é só voltar na nossa seção de tutoriais. Para colocar o formulário na página, você vai aqui nesse mais no canto esquerdo,
+
+[03:03] onde você adiciona novas estruturas e vai adicionar um formulário. Eu vou colocar ele aqui debaixo, de onde está escrito para baixar gratuitamente, e você pode clicar para configurá -lo o formulário. Você vai marcar formulário do Clicksand e vai selecionar o formulário, o nome do formulário lá é novo formulário, ele apareceu aqui. Já apareceu os campos que a gente determinou, e -mail e nome. E aqui você pode customizar, por exemplo, eu quero mudar aqui para quero baixar agora. Outra alteração interessante é alinhar o formulário com seu texto, para isso, vamos clicar no formulário, definir o tamanho dele na largura, acho que 600 vai ficar um tamanho legal e vamos alinhar a margem para que ela fique alinhada com o texto. Aqui a gente vai mudar para, por exemplo, 40. Ficou um pouquinho curto ainda, 60. Pronto, seu formulário está alinhado e aqui está a sua página de captura.
+
+[04:01] Então, agora é só clicar em Publicar e pronto, sua página de captura já está no

@@ -1,0 +1,21 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Mão na Massa"
+aula: "Introdução"
+duracao: 04:57
+fonte: legenda Hotmart (pt_br)
+---
+
+# Introdução
+
+[00:05] Então agora a gente vai começar um módulo muito importante na fórmula de lançamento, que é o módulo mão na massa e o nome já é bem explicativo, esse é o módulo que vai te mostrar como é que você coloca a mão na massa, então você até aqui já viu muitas aulas da fórmula, então você já entendeu, você tem o conceito, a teoria da coisa, você sabe como ele funciona, se você assistiu a fórmula direitinho, se você resumiu a parte que tinha que resumir, se você fez os exercícios, você entende como a fórmula funciona, só que agora é o momento de você colocar a mão na massa e esse é o módulo que vai te mostrar como é que você faz isso, como é que você vai implementar o que você aprendeu, transformar aquilo que você aprendeu, em uma coisa concreta mesmo, por exemplo, como é que você vai fazer um raiz, de onde vêm as ideias de temas para fazer o
+
+[01:03] raiz, então esse é um módulo que você vai ver os faixas preta aqui da ignição te mostrando como fazer isso, então essas pessoas que vão te mostrar como é que se faz isso nesse módulo são faixas preta, são pessoas que faturaram pelo menos R $2 milhões por ano, são pessoas que entendem como é que funciona esse mundo de lançamento, não só entendem como funciona, mas como já implementaram e já ajudaram várias pessoas, então você vai ver aulas de faixas preta aqui mostrando para você como é que se implementa cada parte do processo, dependendo da aula que você vai ver, então assista essa aula com muita atenção e mais importante que assistir, quando você for começar a assistir uma aula, traz, cara, liga seu computador, traz seu caderno que ali vai ter o momento de você assistir e vai ter
+
+[02:01] o momento de você implementar, então lá no meio de uma aula, quando aparecer para você pausar e implementar, pausa e vai fazer, esse é o momento de fazer, você vai ver, você vai rever conceitos nessas aulas, eles vão rever conceitos com você, mas aqui não é o momento de você aprender conceito, o conceito você já teve a forma inteira para aprender e você vai ter para revisitar, esse é o momento de fazer, então vai preparado para essa aula, leva o que você precisar levar para poder implementar, vai ter hora de você anotar, leva o que você precisar anotar e mais importante, aloque tempo para fazer, saiba que aquela aula, cada aula que você está vendo aqui, não é uma aula para você aprender, é uma aula para você fazer, então, se você está vendo que a aula tem uma hora, que a aula tem duas horas, aloca duas horas na sua agenda para efetivamente estar 100 % presente na aula
+
+[03:05] e para fazer o que precisa ser feito lá dentro, vai ter uma hora que ele vai mandar, agora é a sua vez fazer, aproveita que você já está ali, esse é o momento de fazer, isso é a coisa mais importante desse módulo, é a coisa mais importante que você precisa saber sobre esse módulo para você poder aproveitar ele da melhor maneira possível, esse é um módulo de fazer, então vá preparado para fazer, esse não é um módulo que você vai assistir a aula no carro dirigindo ou enquanto você está esperando em uma fila, as outras aulas, aulas de conceito, você pode até fazer isso, você pode até, enfim, se você está revendo, mas essa é uma aula de fazer, então vai preparado para fazer e mais importante, o tempo da aula aloca isso na agenda, aloca até mais um pouco de tempo, por quê? Vai ter uma hora que eles vão falar, agora é a sua vez fazer, quando for a sua
+
+[04:02] vez fazer, senta e faz o que eles estão falando para você fazer, não é à toa que esse módulo existe, ele é para te mostrar como fazer e ele é meio que um espaço para você fazer o que tem que ser feito, então aproveita cada aula desse módulo, aproveita cada minuto, coloque esse tempo, aproveita cada minuto para fazer o que tem que ser feito, é bem provável que a primeira vez não vai ser perfeito, mas o ato de você fazer é o que vai fazer com que você ande na jornada de seis em sete, esse é o momento de fazer, então usa esse módulo e usa esse momento para fazer, para dar seus primeiros passos ou para dar os seus centésimos passos, se for o seu caso, mas usa esse momento para fazer, então vai preparado e me manda ver.

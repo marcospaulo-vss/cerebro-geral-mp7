@@ -1,0 +1,21 @@
+---
+tipo: transcricao
+atualizado: 2026-10-19
+curso: formula-de-lancamento
+modulo: "Visão geral"
+aula: "Como são divididos os lançamentos"
+duracao: 04:52
+fonte: legenda Hotmart (pt_br)
+---
+
+# Como são divididos os lançamentos
+
+[00:05] Eu particularmente gosto de fazer analogia de lançamento com eventos, eventos que acontecem na vida da gente, por exemplo, ou eventos que a gente organiza, um evento clássico que eu gosto de comparar lançamentos com casamento. Acho que casamento tem uma similaridade. Mas, assim, se eu fosse explicar a alguém, como eu acredito que lançamento tem muito de evento, inclusive dentro dos lançamentos, às vezes, tem micro -eventosos dentro de um evento maior, tipo um casamento. Às vezes o casamento tem um grande evento, que é o casamento na igreja, por exemplo, mas aí tem um outro evento que é a festa, aí tem um pré -evento que é o aquecimento da festa, de repente alguns casamentos têm de aquecer, e tem outro micro -evento, que é o jantar, pode ser que tenha um jantar no dia seguinte ou no dia anterior. Enfim, o casamento pode ser uma coleção de evento, em si ele é um evento, então lançamentos é um pouco disso. Eu queria mostrar para você aqui que
+
+[01:00] estrutura a gente quer colocar para ensinar como você vai orquestrar esse evento, que é o lançamento. E o jeito que eu gosto de ensinar isso, eu falo que evento tem elementos, algumas composições, no caso de um casamento, alguns elementos do evento, algumas partes, em inglês chama building blocks, alguns tijolos, uma casa tem tijolo, tem cano, cano são elementos da casa basicamente, do casamento seria o quê? O padre é um elemento dele, tem as flores, as flores é um elemento, tem a banda de música ou o DJ, se você estiver usando, tem o lugar que você faz, são vários elementos, então eu gosto de explicar os eventos, primeiro falando todos os principais elementos daquele evento que você vai organizar, vou explicando o que é, eu não falo exatamente como você coloca junto, mas enfim. Depois disso, a gente vai para as fases do orquestramento desse evento. Eu costumo dividir essas fases de orquestramento em três fases.
+
+[02:02] Primeiro, o planejamento, por exemplo, você vai descobrir, para quantas pessoas eu quero orquestrar esse casamento, eu quero fazer esse casamento. É importante fazer umas decisões estratégicas. Então, você planeja várias coisas. No planejamento, por exemplo, você vai descobrir qual é a data, é uma decisão que você faz no planejamento, você não precisa necessariamente fazer na... Quando é que eu vou casar? Mais ou menos, qual vai ser o jeitão do casamento? Vou casar na igreja ou não vou casar na igreja? Por exemplo, é uma decisão que você pode fazer no planejamento. Então, é a primeira coisa que você faz, uma vez que você sabe mais ou menos os exemplos, os elementos que você pode ou não usar, você vai ir para o planejamento. Depois que você planejou, você vai para a preparação, vai preparar o casamento,. Tem algumas coisas que você não vai fazer na hora do casamento.
+
+[03:01] Por exemplo, o bolo. O bolo provavelmente você vai fazer no dia anterior. O local, as flores, a comida. Você vai preparar o que for preparar. Já pensou? Na hora de casar, agora eu vou começar a fazer comida. Não funciona, porque não dá tempo. Então tem muita coisa que é feita antes, que é preparar. A gente tenta fazer o máximo possível antes, mas aí chegou o dia do casamento e no dia do casamento, você executa o casamento. O que é importante na dia da execução? Qual são as de como você pode fazer isso, que as pessoas tendem a deixar, enfim, posso delimitar esse erro comum. Na preparação podem ter erros comuns ou na execução podem ter erros comuns
+
+[04:13] E o lançamento é a mesma coisa, daqui para frente você vai ver que o lançamento também é uma espécie de evento, que tem micro -eventos, então às vezes se tiver um micro -evento dentro do lançamento, como se fosse o jantar ou o jantar de boas -vindas, você vai ter elementos, qual é o jantar, a comida, o local, enfim, a hora, enfim, aqui nas fases, aí você vai planejar o jantar, vai preparar o jantar, vai executar o jantar. Então, eu vou usar essa estrutura para explicar como fazer os lançamentos. Eu queria explicar só o jeitão de como eu vou explicar para você se preparar e entender como eu estou fazendo isso para que isso aterrisse mais confortávelmente para você.
