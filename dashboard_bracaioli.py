@@ -2,14 +2,131 @@ import os
 import json
 import subprocess
 import re
+import glob
+import time
 from datetime import datetime, timedelta
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 PORT = 8877
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-PROGRESS_PATH = os.path.join(BASE_DIR, "cursos", "claude-code-architect-bracaioli", "progresso.json")
+CURSO_DIR = os.path.join(BASE_DIR, "cursos", "claude-code-architect-bracaioli")
+TEMP_DIR = os.path.join(CURSO_DIR, "temp")
+PROGRESS_PATH = os.path.join(CURSO_DIR, "progresso.json")
 SCAN_PATH = os.path.join(BASE_DIR, "varredura_bracaioli.json")
 START_TIME_GLOBAL = datetime.strptime("2026-10-19 11:17:31", "%Y-%m-%d %H:%M:%S")
+
+_telemetry_state = {
+    "last_check": time.time(),
+    "last_bytes": 0,
+    "last_file": None,
+    "speed_mb_s": 0.0,
+    "speed_history": []
+}
+
+def get_live_telemetry(em_andamento):
+    """Calcula telemetria em tempo real do download/transcrição da aula ativa"""
+    global _telemetry_state
+    now = time.time()
+    dt = max(0.1, now - _telemetry_state["last_check"])
+    
+    active_mp4 = glob.glob(os.path.join(TEMP_DIR, "temp_*.mp4"))
+    active_wav = glob.glob(os.path.join(TEMP_DIR, "temp_*.wav"))
+
+    telemetry = {
+        "status": "idle",
+        "file_name": None,
+        "operacao": "Aguardando próxima etapa",
+        "current_mb": 0.0,
+        "total_mb": 0.0,
+        "progress_pct": 0.0,
+        "speed_mb_s": 0.0,
+        "eta_aula_str": "--",
+        "whisper_active": False,
+        "whisper_elapsed_str": "--"
+    }
+
+    if not em_andamento:
+        return telemetry
+
+    total_mb = float(em_andamento.get("size_mb", 0.0))
+    total_bytes = total_mb * 1024 * 1024
+
+    if active_mp4:
+        mp4_path = active_mp4[0]
+        try:
+            current_bytes = os.path.getsize(mp4_path)
+            current_mb = current_bytes / (1024 * 1024)
+            pct = min(99.9, (current_bytes / total_bytes * 100)) if total_bytes > 0 else 0
+
+            # Velocidade em MB/s
+            if _telemetry_state["last_file"] == mp4_path and current_bytes >= _telemetry_state["last_bytes"]:
+                delta_bytes = current_bytes - _telemetry_state["last_bytes"]
+                instant_speed = (delta_bytes / (1024 * 1024)) / dt
+                _telemetry_state["speed_history"].append(instant_speed)
+                if len(_telemetry_state["speed_history"]) > 5:
+                    _telemetry_state["speed_history"].pop(0)
+                speed = sum(_telemetry_state["speed_history"]) / len(_telemetry_state["speed_history"])
+            else:
+                speed = _telemetry_state["speed_mb_s"] or 4.5
+                _telemetry_state["speed_history"] = []
+
+            _telemetry_state["speed_mb_s"] = speed
+            _telemetry_state["last_bytes"] = current_bytes
+            _telemetry_state["last_file"] = mp4_path
+            _telemetry_state["last_check"] = now
+
+            # ETA de download
+            restam_bytes = max(0, total_bytes - current_bytes)
+            restam_sec = int(restam_bytes / (speed * 1024 * 1024)) if speed > 0.1 else 60
+            eta_str = f"{restam_sec // 60}m {restam_sec % 60}s" if restam_sec >= 60 else f"{restam_sec}s"
+
+            telemetry.update({
+                "status": "downloading",
+                "file_name": os.path.basename(mp4_path),
+                "operacao": "⬇️ BAIXANDO VÍDEO DO TELEGRAM",
+                "current_mb": round(current_mb, 1),
+                "total_mb": round(total_mb, 1),
+                "progress_pct": round(pct, 1),
+                "speed_mb_s": round(speed, 2),
+                "eta_aula_str": eta_str
+            })
+            return telemetry
+        except Exception:
+            pass
+
+    elif active_wav:
+        wav_path = active_wav[0]
+        try:
+            wav_bytes = os.path.getsize(wav_path)
+            wav_mb = wav_bytes / (1024 * 1024)
+            mtime = os.path.getmtime(wav_path)
+            elapsed_sec = int(time.time() - mtime)
+            elapsed_str = f"{elapsed_sec // 60}m {elapsed_sec % 60}s" if elapsed_sec >= 60 else f"{elapsed_sec}s"
+            
+            # Estimativa de tempo no Whisper: M1 faz ~2.5x a 3x tempo real
+            dur_audio_min = float(em_andamento.get("duration_min", 30))
+            est_total_proc_sec = int((dur_audio_min * 60) / 2.6)
+            whisper_pct = min(99.0, (elapsed_sec / max(1, est_total_proc_sec)) * 100)
+            restam_whisper = max(1, est_total_proc_sec - elapsed_sec)
+            eta_whisper_str = f"{restam_whisper // 60}m {restam_whisper % 60}s" if restam_whisper >= 60 else f"{restam_whisper}s"
+
+            telemetry.update({
+                "status": "transcribing",
+                "file_name": os.path.basename(wav_path),
+                "operacao": "🧠 TRANSCREVENDO COM WHISPER METAL (Apple Silicon M1)",
+                "current_mb": round(wav_mb, 1),
+                "total_mb": round(total_mb, 1),
+                "progress_pct": round(whisper_pct, 1),
+                "speed_mb_s": 0.0,
+                "eta_aula_str": f"~{eta_whisper_str} restantes",
+                "whisper_active": True,
+                "whisper_elapsed_str": elapsed_str
+            })
+            return telemetry
+        except Exception:
+            pass
+
+    return telemetry
 
 def get_commit_timings():
     """Lê do git log os horários exatos de conclusão de cada aula"""
@@ -103,9 +220,12 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 else:
                     em_andamento["inicio_aula"] = "11:17:31"
 
+            telemetria = get_live_telemetry(em_andamento)
+
             payload = {
                 "progresso": prog,
                 "scan": scan,
+                "telemetria": telemetria,
                 "cronometria": {
                     "inicio_global": START_TIME_GLOBAL.strftime("%d/%m/%Y às %H:%M:%S"),
                     "inicio_hora": START_TIME_GLOBAL.strftime("%H:%M:%S"),
@@ -131,39 +251,157 @@ class DashboardHandler(BaseHTTPRequestHandler):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard do Processo — Claude Code Architect (Bruno Bracaioli)</title>
+  <title>COCKPIT TEMPO REAL — Claude Code Architect (Bruno Bracaioli)</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     :root {
-      --bg: #090d13;
-      --card-bg: #121820;
-      --card-hover: #17202c;
-      --border: #222d3d;
-      --text: #c5d1de;
+      --bg: #070b11;
+      --card-bg: #0f151f;
+      --card-hover: #151e2c;
+      --border: #1d2737;
+      --border-glow: #38bdf8;
+      --text: #c0cedf;
       --text-bright: #ffffff;
       --accent: #38bdf8;
-      --accent-glow: rgba(56, 189, 248, 0.25);
+      --accent-glow: rgba(56, 189, 248, 0.35);
       --success: #10b981;
-      --success-glow: rgba(16, 185, 129, 0.25);
+      --success-glow: rgba(16, 185, 129, 0.35);
       --warning: #f59e0b;
       --purple: #a855f7;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif; }
-    body { background-color: var(--bg); color: var(--text); padding: 28px 20px; line-height: 1.5; }
-    .container { max-width: 1320px; margin: 0 auto; }
-    
+    body { background-color: var(--bg); color: var(--text); padding-bottom: 50px; line-height: 1.5; }
+    .container { max-width: 1340px; margin: 0 auto; padding: 0 20px; }
+
+    /* =========================================================================
+       TOP LIVE COCKPIT (BARRA FIXA EM TEMPO REAL COM DOWNLOAD & WHISPER)
+       ========================================================================= */
+    .live-cockpit-bar {
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+      background: rgba(11, 17, 26, 0.95);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 2px solid #29384d;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      padding: 14px 24px;
+      margin-bottom: 28px;
+    }
+    .cockpit-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cockpit-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .cockpit-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .live-dot-pulse {
+      width: 12px;
+      height: 12px;
+      background-color: #10b981;
+      border-radius: 50%;
+      box-shadow: 0 0 12px #10b981;
+      animation: cockpitPulse 1.2s infinite;
+    }
+    @keyframes cockpitPulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.8); }
+      70% { transform: scale(1.15); box-shadow: 0 0 0 12px rgba(16, 185, 129, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+    .cockpit-action-badge {
+      background: linear-gradient(90deg, #0284c7, #2563eb);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    }
+    .cockpit-aula-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-bright);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 550px;
+    }
+    .cockpit-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 13px;
+    }
+    .cockpit-pill {
+      background: #17212f;
+      border: 1px solid #2a3b50;
+      padding: 4px 12px;
+      border-radius: 8px;
+      color: #cbd5e1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    /* Live Progress Bar */
+    .cockpit-bar-wrapper {
+      position: relative;
+      background: #16202c;
+      height: 16px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #233246;
+    }
+    .cockpit-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #34d399);
+      background-size: 30px 30px;
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+      animation: barAnimation 1s linear infinite;
+      border-radius: 8px;
+      transition: width 0.4s ease;
+      width: 0%;
+    }
+    @keyframes barAnimation {
+      0% { background-position: 0 0; }
+      100% { background-position: 30px 0; }
+    }
+    .cockpit-bar-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    /* Header */
     header { 
       display: flex; 
       justify-content: space-between; 
       align-items: center; 
       border-bottom: 1px solid var(--border); 
-      padding-bottom: 24px; 
+      padding-bottom: 20px; 
       margin-bottom: 24px; 
       flex-wrap: wrap;
       gap: 16px;
     }
     .title-group h1 { 
-      font-size: 28px; 
+      font-size: 26px; 
       color: var(--text-bright); 
       display: flex; 
       align-items: center; 
@@ -182,36 +420,10 @@ class DashboardHandler(BaseHTTPRequestHandler):
     }
     .subtitle { color: #8194a8; font-size: 14px; margin-top: 6px; }
 
-    .live-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.3);
-      color: #34d399;
-      padding: 6px 14px;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 600;
-    }
-    .pulse-dot { 
-      width: 10px; 
-      height: 10px; 
-      background-color: #10b981; 
-      border-radius: 50%; 
-      display: inline-block; 
-      animation: pulse 1.6s infinite; 
-    }
-    @keyframes pulse { 
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); } 
-      70% { transform: scale(1.15); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); } 
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); } 
-    }
-
     /* Timing Master Banner */
     .timing-banner {
-      background: linear-gradient(135deg, #131d2a 0%, #171c26 100%);
-      border: 1px solid #2d3d52;
+      background: linear-gradient(135deg, #101723 0%, #151d2c 100%);
+      border: 1px solid #27364b;
       border-radius: 16px;
       padding: 22px 28px;
       margin-bottom: 24px;
@@ -227,10 +439,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
       .timing-banner { grid-template-columns: 1fr; }
     }
 
-    .time-item {
-      display: flex;
-      flex-direction: column;
-    }
+    .time-item { display: flex; flex-direction: column; }
     .time-label {
       font-size: 12px;
       text-transform: uppercase;
@@ -242,17 +451,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
       gap: 6px;
       margin-bottom: 6px;
     }
-    .time-val {
-      font-size: 24px;
-      font-weight: 800;
-      color: var(--text-bright);
-      letter-spacing: -0.5px;
-    }
-    .time-sub {
-      font-size: 12px;
-      color: #94a3b8;
-      margin-top: 4px;
-    }
+    .time-val { font-size: 24px; font-weight: 800; color: var(--text-bright); letter-spacing: -0.5px; }
+    .time-sub { font-size: 12px; color: #94a3b8; margin-top: 4px; }
 
     /* Showcase */
     .showcase-grid {
@@ -276,21 +476,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
       justify-content: center;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
     }
-    .gauge-wrapper {
-      position: relative;
-      width: 200px;
-      height: 200px;
-    }
-    .gauge-svg {
-      transform: rotate(-90deg);
-      width: 200px;
-      height: 200px;
-    }
-    .gauge-bg {
-      fill: none;
-      stroke: #1f2a38;
-      stroke-width: 16;
-    }
+    .gauge-wrapper { position: relative; width: 200px; height: 200px; }
+    .gauge-svg { transform: rotate(-90deg); width: 200px; height: 200px; }
+    .gauge-bg { fill: none; stroke: #1f2a38; stroke-width: 16; }
     .gauge-fill {
       fill: none;
       stroke: url(#gaugeGradient);
@@ -300,26 +488,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
       stroke-dashoffset: 565.48;
       transition: stroke-dashoffset 0.8s cubic-bezier(0.4, 0, 0.2, 1);
     }
-    .gauge-center-text {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      text-align: center;
-    }
-    .gauge-pct {
-      font-size: 44px;
-      font-weight: 800;
-      color: var(--text-bright);
-      line-height: 1;
-      letter-spacing: -1px;
-    }
-    .gauge-sub {
-      font-size: 13px;
-      color: #8194a8;
-      margin-top: 6px;
-      font-weight: 500;
-    }
+    .gauge-center-text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
+    .gauge-pct { font-size: 44px; font-weight: 800; color: var(--text-bright); line-height: 1; letter-spacing: -1px; }
+    .gauge-sub { font-size: 13px; color: #8194a8; margin-top: 6px; font-weight: 500; }
 
     .chart-panel-card {
       background: var(--card-bg);
@@ -338,60 +509,13 @@ class DashboardHandler(BaseHTTPRequestHandler):
       border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       padding-bottom: 10px;
     }
-    .panel-header h3 {
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--text-bright);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .chart-container {
-      position: relative;
-      flex: 1;
-      min-height: 180px;
-    }
+    .panel-header h3 { font-size: 15px; font-weight: 600; color: var(--text-bright); display: flex; align-items: center; gap: 8px; }
+    .chart-container { position: relative; flex: 1; min-height: 180px; }
 
     .metric-row { margin-bottom: 16px; }
     .metric-header { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
     .metric-bar-outer { background: #1e293b; height: 12px; border-radius: 6px; overflow: hidden; position: relative; }
     .metric-bar-inner { height: 100%; border-radius: 6px; transition: width 0.6s ease; }
-
-    /* Active Task Card */
-    .active-task-banner {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(168, 85, 247, 0.12));
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 16px;
-      padding: 22px 28px;
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .task-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .task-meta { font-size: 14px; color: #94a3b8; margin-top: 6px; }
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 18px;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .badge-running { background: rgba(56, 189, 248, 0.2); border: 1px solid #38bdf8; color: #38bdf8; }
-    .badge-done { background: rgba(16, 185, 129, 0.2); border: 1px solid #10b981; color: #34d399; }
 
     /* Modules Grid */
     .modules-section { margin-bottom: 28px; }
@@ -421,6 +545,42 @@ class DashboardHandler(BaseHTTPRequestHandler):
   </style>
 </head>
 <body>
+
+  <!-- =========================================================================
+       STICKY TOP COCKPIT (BARRA FIXA EM TEMPO REAL COM DOWNLOAD & TRANSCRIÇÃO)
+       ========================================================================= -->
+  <div class="live-cockpit-bar">
+    <div class="cockpit-inner">
+      <div class="cockpit-top-row">
+        <div class="cockpit-left">
+          <div class="live-dot-pulse"></div>
+          <span class="cockpit-action-badge" id="cockpitBadge">⬇️ BAIXANDO DO TELEGRAM</span>
+          <span class="cockpit-aula-title" id="cockpitTitle">[Carregando telemetria ao vivo...]</span>
+        </div>
+        <div class="cockpit-right">
+          <div class="cockpit-pill" id="cockpitSpeedPill">
+            <span>⚡ Velocidade:</span> <strong id="cockpitSpeed" style="color:#38bdf8;">-- MB/s</strong>
+          </div>
+          <div class="cockpit-pill" id="cockpitEtaPill">
+            <span>⏱️ Término da Aula:</span> <strong id="cockpitEta" style="color:#a855f7;">--</strong>
+          </div>
+          <div class="cockpit-pill">
+            <span>📡 Atualização:</span> <strong style="color:#10b981;">1.2s</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="cockpit-bar-wrapper">
+        <div class="cockpit-bar-fill" id="cockpitProgressFill"></div>
+      </div>
+
+      <div class="cockpit-bar-info">
+        <span id="cockpitBytesText">0.0 MB / 0.0 MB</span>
+        <span id="cockpitPctText" style="color:#38bdf8; font-weight:800;">0.0% da aula concluído</span>
+      </div>
+    </div>
+  </div>
+
   <div class="container">
     <header>
       <div class="title-group">
@@ -428,8 +588,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
         <div class="subtitle">Curso: <strong>Claude Code Architect — Bruno Bracaioli</strong> • Motor Local Whisper Metal • Git Sync Ativo</div>
       </div>
       <div>
-        <div class="live-pill">
-          <span class="pulse-dot"></span> Transcrição Ativa no Mac
+        <div class="cockpit-pill" style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3);">
+          <span class="live-dot-pulse"></span> <strong style="color:#34d399;">Pipeline Ativo no Mac</strong>
         </div>
       </div>
     </header>
@@ -533,21 +693,6 @@ class DashboardHandler(BaseHTTPRequestHandler):
       </div>
     </div>
 
-    <!-- Active Task Banner with Timing -->
-    <div class="active-task-banner" id="activeTaskBanner">
-      <div>
-        <div class="task-title" id="activeTitle">
-          <span class="pulse-dot"></span> Pipeline Ativo: Processando Transcrição
-        </div>
-        <div class="task-meta" id="activeMeta">
-          Aguardando próximo bloco de execução...
-        </div>
-      </div>
-      <div>
-        <span class="status-badge badge-running" id="activeBadge">EM ANDAMENTO</span>
-      </div>
-    </div>
-
     <!-- Visual % Por Módulo -->
     <div class="modules-section">
       <div class="section-title">
@@ -562,7 +707,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
     <div class="table-card">
       <div class="table-top">
         <strong style="color:var(--text-bright); font-size:16px;">📑 Cronograma Detalhado das 50 Aulas (Início • Término • Duração)</strong>
-        <span style="color:#8194a8; font-size:13px;">Atualizado a cada 3s</span>
+        <span style="color:#8194a8; font-size:13px;">Atualizado a cada 1.2s</span>
       </div>
       <table>
         <thead>
@@ -631,8 +776,42 @@ class DashboardHandler(BaseHTTPRequestHandler):
         const total = aulas.length || 50;
         const cron = data.cronometria || {};
         const timings = cron.aulas_timings || {};
+        const tele = data.telemetria || {};
 
-        // 1. Banner Master de Cronometria
+        // 1. TOP LIVE COCKPIT EM TEMPO REAL
+        if (emAndamento) {
+          const aulaTag = emAndamento.tag || '';
+          const aulaTit = emAndamento.titulo || 'Processando aula';
+          document.getElementById('cockpitTitle').innerText = `[${aulaTag}] ${aulaTit}`;
+          document.getElementById('cockpitBadge').innerText = tele.operacao || 'PROCESSANDO';
+          
+          if (tele.status === 'downloading') {
+            document.getElementById('cockpitSpeed').innerText = `${tele.speed_mb_s || 0} MB/s`;
+            document.getElementById('cockpitEta').innerText = tele.eta_aula_str || '--';
+            document.getElementById('cockpitProgressFill').style.width = `${tele.progress_pct || 0}%`;
+            document.getElementById('cockpitBytesText').innerText = `Baixando: ${tele.current_mb || 0} MB de ${tele.total_mb || 0} MB`;
+            document.getElementById('cockpitPctText').innerText = `${tele.progress_pct || 0}% do download concluído`;
+          } else if (tele.status === 'transcribing') {
+            document.getElementById('cockpitSpeed').innerText = 'Metal GPU';
+            document.getElementById('cockpitEta').innerText = tele.eta_aula_str || '--';
+            document.getElementById('cockpitProgressFill').style.width = `${tele.progress_pct || 0}%`;
+            document.getElementById('cockpitBytesText').innerText = `Áudio extraído: ${tele.current_mb || 0} MB • Tempo Whisper: ${tele.whisper_elapsed_str || '--'}`;
+            document.getElementById('cockpitPctText').innerText = `~${tele.progress_pct || 0}% da transcrição processada`;
+          } else {
+            document.getElementById('cockpitBytesText').innerText = `Aula: ${emAndamento.size_mb || 0} MB • ${emAndamento.duration_min || 0} min`;
+            document.getElementById('cockpitProgressFill').style.width = '100%';
+            document.getElementById('cockpitPctText').innerText = emAndamento.etapa || 'Em andamento';
+          }
+        } else if (concluidos.length === total && total > 0) {
+          document.getElementById('cockpitTitle').innerText = '🎉 100% DO CURSO CONCLUÍDO E SINCRONIZADO NO GITHUB!';
+          document.getElementById('cockpitBadge').innerText = 'CONCLUÍDO';
+          document.getElementById('cockpitBadge').style.background = '#10b981';
+          document.getElementById('cockpitProgressFill').style.width = '100%';
+          document.getElementById('cockpitBytesText').innerText = '50 de 50 aulas salvas com sucesso';
+          document.getElementById('cockpitPctText').innerText = '100.0% Finalizado';
+        }
+
+        // 2. Banner Master de Cronometria
         document.getElementById('timeStart').innerText = cron.inicio_hora || '11:17:31';
         document.getElementById('timeElapsed').innerText = cron.tempo_decorrido_str || '--';
         document.getElementById('timeProgressPct').innerText = `${cron.progresso_pct || 0}%`;
@@ -641,7 +820,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
         document.getElementById('timeEtaSub').innerText = `Restam ~${cron.tempo_restante_estimado || '--'} (${cron.media_proc_min || '--'} min/aula)`;
         document.getElementById('avgSpeedText').innerText = `${cron.media_proc_min || '--'} min/aula`;
 
-        // 2. Porcentagem Geral
+        // 3. Porcentagem Geral Radial
         const pctGeral = cron.progresso_pct || ((concluidos.length / total) * 100).toFixed(1);
         document.getElementById('gaugePct').innerText = `${pctGeral}%`;
         document.getElementById('gaugeFraction').innerText = `${concluidos.length} de ${total} aulas`;
@@ -650,7 +829,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
         const offset = circumference - (pctGeral / 100) * circumference;
         document.getElementById('radialCircle').style.strokeDashoffset = offset;
 
-        // 3. Horas e Dados %
+        // 4. Horas e Dados %
         let secConcluidos = 0;
         let bytesConcluidos = 0;
         let totalSec = 0;
@@ -692,26 +871,12 @@ class DashboardHandler(BaseHTTPRequestHandler):
         document.getElementById('dataBar').style.width = `${pctDados}%`;
         document.getElementById('dataTranscribedText').innerText = `${(bytesConcluidos / (1024*1024*1024)).toFixed(2)} GB processados`;
 
-        // 4. Donut Chart
+        // 5. Donut Chart
         if (donutChartInstance) {
           const numActive = emAndamento ? 1 : 0;
           const numPending = Math.max(0, total - concluidos.length - numActive);
           donutChartInstance.data.datasets[0].data = [concluidos.length, numActive, numPending];
           donutChartInstance.update();
-        }
-
-        // 5. Active Task
-        if (emAndamento) {
-          const iniAula = emAndamento.inicio_aula ? `Iniciou às ${emAndamento.inicio_aula}` : 'Iniciou recentemente';
-          document.getElementById('activeTitle').innerHTML = `<span class="pulse-dot"></span> [${emAndamento.tag || 'Aula'}] ${emAndamento.titulo}`;
-          document.getElementById('activeMeta').innerHTML = `<strong>${iniAula}</strong> • Módulo: ${emAndamento.modulo || 'Geral'} • Etapa: <span style="color:#38bdf8; font-weight:700;">${emAndamento.etapa || 'Processando'}</span> • ${emAndamento.size_mb || 0} MB • Duração áudio: ${emAndamento.duration_min || 0} min`;
-          document.getElementById('activeBadge').className = 'status-badge badge-running';
-          document.getElementById('activeBadge').innerText = (emAndamento.etapa || 'EM ANDAMENTO').toUpperCase();
-        } else if (concluidos.length === total && total > 0) {
-          document.getElementById('activeTitle').innerText = '🎉 Acervo Completo! 100% das 50 Aulas Transcritas';
-          document.getElementById('activeMeta').innerText = `Processo concluído com sucesso. Início: ${cron.inicio_global} • Duração total: ${cron.tempo_decorrido_str}`;
-          document.getElementById('activeBadge').className = 'status-badge badge-done';
-          document.getElementById('activeBadge').innerText = 'CONCLUÍDO (100%)';
         }
 
         // 6. Módulos
@@ -805,7 +970,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
     window.addEventListener('DOMContentLoaded', () => {
       initDonutChart();
       updateDashboard();
-      setInterval(updateDashboard, 3000);
+      setInterval(updateDashboard, 1200); // ATUALIZAÇÃO ULTRA RÁPIDA (1.2s)
     });
   </script>
 </body>
@@ -815,7 +980,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
 def run_server():
     server = HTTPServer(("0.0.0.0", PORT), DashboardHandler)
-    print(f"🚀 Painel do Processo ativo em: http://localhost:{PORT}")
+    print(f"🚀 Cockpit em Tempo Real ativo em: http://localhost:{PORT}")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
