@@ -1,86 +1,84 @@
 ---
 tipo: perfil
-especialista: Bruno Bracaioli
-dominio: arquitetura-agentes-ia
-curso_origem: Claude Code Architect
 atualizado: 2026-10-19
-tags:
-  - celebre
-  - cerebro-referencia
-  - claude-code
-  - arquitetura-ia
-  - mcp
-  - multi-agents
 ---
 
-# Bruno Bracaioli (Cérebro de Referência — Arquitetura Claude Code)
+# Bruno Bracaioli (Cérebro de Referência)
 
-> **Especialidade:** Arquitetura de Software com IA, Claude Code avançado, Governança de Agentes (`CLAUDE.md`, Settings, Hooks), Model Context Protocol (MCP), Spec-Driven Development e Orquestração Multi-Agentes.
-> **Base de Conhecimento:** Curso *Claude Code Architect* (50 gravações, 41.54 GB, 47h 41min + 24 apostilas e repositórios de MCP).
+> **Especialidade:** uso do Claude Code como arquiteto de software: configuração do projeto (`CLAUDE.md`, settings, skills, hooks), spec antes do código, agentes em paralelo, MCP, higiene de sessão e segurança desde a base (DevSecOps), aplicados a projetos reais como dossiê de empresa, scanner de repositório, carrossel e agência de tráfego com Meta Ads.
+> **Base de conhecimento:** curso Claude Code Architect (50 gravações, cerca de 47 h), das quais 23 estão transcritas e lidas em 19/10/2026 (F01, F02 e F30 a F50). As outras 27 (lives, Imersão AgêncIA e Desafio MVP15) ainda estão em transcrição. Credenciais e números do autor (parceria com a Anthropic, faturamento, casos) são autodeclarados (duvidoso).
 
 ---
 
-## 🧭 Visão e Tese Central
+## Visão e tese central
 
-1. **Desenvolvimento Guiado por Especificação (Spec-Driven Development):**
-   - Não se codifica sem especificação clara. A maior causa de alucinação de modelos de linguagem é a falta de fronteiras contratuais prévias. O ciclo obrigatório é: `Specify` -> `Plan` -> `Tasks` -> `Implement`.
+- **Você é o arquiteto, o agente é o executor:** "você não escreve prompt, você cria agentes". O humano decide, planeja e revisa; o Claude executa por etapas, nunca "numa tacada só".
+- **Documentar antes de desenvolver (Docs as Code):** spec, plano, execução e verificação. A alucinação, para ele, nasce da falta de spec e de atualização do plano.
+- **Configuração é fundação:** as quatro peças (`CLAUDE.md`, settings, skills, hooks) alinhadas, começando restritivo e abrindo aos poucos. O que precisa acontecer sempre vira hook.
+- **Contexto é custo:** uma tarefa por sessão, `CLAUDE.md` enxuto, só as skills e MCPs necessários, `/context` para medir.
+- **Modelo pronto, contexto próprio:** não treinar modelo; o valor está no problema que você conhece. Opus planeja, Sonnet executa, Haiku responde em volume.
+- **Segurança desde a base (DevSecOps):** segredo fora da conversa, menor privilégio, trava em ação com efeito real, agente autônomo isolado da máquina pessoal.
+- **Contradição a vigiar:** ao vivo ele afrouxa as próprias travas "para o fluxo funcionar" (libera `.env`, tira o gate financeiro, libera push). O que ele diz vale mais do que o que ele faz na gravação.
 
-2. **Governança Determinística em Camadas:**
-   - LLMs são probabilísticos; a engenharia ao redor deles deve ser determinística.
-   - O `CLAUDE.md` define a constituição perene do repositório.
-   - Os `settings.json` definem os limites de segurança e hierarquia de permissões (`deny` > `ask` > `allow`).
-   - Os `hooks` (`PreToolUse`, `PostToolUse`) fiscalizam o agente em tempo real antes de qualquer comando de sistema.
-   - As `skills` injetam especialidades sob demanda sem poluir a janela de contexto.
-
-3. **Arquitetura MCP (Model Context Protocol):**
-   - O agente não deve ter regras de negócio acopladas no prompt; ele deve consumir ferramentas padronizadas via servidores MCP locais e remotos, desacoplando a camada de inteligência da camada de dados.
-
-4. **Multi-Agentes Pragmáticos:**
-   - Priorizar subagentes especializados e de escopo fechado (que reportam resultados e são finalizados) em vez de enxames abertos com loop de mensagens infinito, economizando de 70% a 80% do consumo de tokens.
+Diferença em uma linha para os outros cérebros de referência: Érico e Ladeira ensinam a vender; Bruno ensina a montar a máquina que ajuda a vender, e as regras para ela não fazer estrago.
 
 ---
 
-## 🚀 Por Onde Começar
+## Por onde começar
 
-| Objetivo | O que abrir |
-| :--- | :--- |
-| **Visão Geral e Metadados do Curso** | [[cursos/claude-code-architect-bracaioli/CURSO\|Dossiê do Claude Code Architect]] |
-| **Grade Completa de 50 Aulas e Transcrições** | [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT\|Índice das 50 Aulas]] |
-| **Painel de Processamento & Download ao Vivo** | [[00_STATUS_PROCESSO_BRACAIOLI\|Monitor de Transcrição em Tempo Real]] |
-| **Frameworks Arquiteturais Prontos** | `frameworks/` (lista abaixo) |
-| **Resumos Estruturados dos Módulos** | `notas_curso/` (lista abaixo) |
+| Quero | Abra |
+| ----- | ---- |
+| Saber o que usar no cérebro e no Comercial, por prioridade | [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]] |
+| Achar uma aula pelo tema ou pelo módulo | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/00-mapa-das-aulas]] |
+| Uma técnica pronta (como fazer, comandos, quando usar) | `frameworks/` (lista abaixo) |
+| O resumo de um módulo, aula por aula | `notas_curso/` (lista abaixo) |
+| De onde veio o material e o estado da transcrição | [[cerebros_referencias/Bruno_Bracaioli/Bruno_Bracaioli]] |
+| As travas que o cérebro já tem | `.claude/README.md` (só leitura) |
 
----
+## Frameworks (a técnica, por tema)
 
-## 🛠️ Frameworks Prontos para Uso (A Engenharia na Prática)
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/01-arquitetura-e-fundamentos]]: papel de arquiteto, ecossistema Anthropic, escolha de modelo e arquitetura alinhada ao negócio.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/02-configuracoes-e-settings]]: as quatro peças, hierarquia do `CLAUDE.md`, settings, memória, `/init`, `/config`.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/03-skills-superpoderes]]: skill x conector, estrutura do `SKILL.md`, descrição que aciona, skill que vira comando.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/04-hooks-e-automacoes]]: PreToolUse e PostToolUse, script de hook, lembrete de documentação, hook x `CLAUDE.md`.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/05-multi-agents-e-mcp]]: subagentes, Agent Teams, especialistas em paralelo, workflow x agente, MCP client e server.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development]]: Spec, Plan, Build, Verify; conversa antes do `/plan`; sub-spec; ADR; roteiro de manutenção.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/07-meta-team-agents-trafego]]: agência de tráfego com Meta Ads MCP, campanha em pausa, gate financeiro, cron e sessão.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo]]: uma tarefa por sessão, `/clear`, `/compact`, `/context`, `/rewind`, `opusplan`, `@arquivo`.
+- [[cerebros_referencias/Bruno_Bracaioli/frameworks/09-seguranca-e-limites]]: `.env`, deny, ask e allow, menor privilégio, limite de gasto, VM e container, conselhos a não adotar.
 
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/01-arquitetura-e-fundamentos|01. Arquitetura e Ecossistema Anthropic]]:** Papéis de Opus, Sonnet e Haiku, contexto de janela, precificação de tokens e mentalidade de arquiteto de software.
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/02-configuracoes-e-settings|02. Governança via CLAUDE.md e Settings]]:** Estrutura constitucional do repositório, flags de CLI, configurações em 5 níveis e matriz de permissões.
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/03-skills-superpoderes|03. Engenharia de Skills Modulares]]:** Especificação técnica de `SKILL.md`, gatilhos semânticos, limites de tamanho (<500 linhas) e isolamento de scripts de suporte.
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/04-hooks-e-automacoes|04. Hooks e Controle Determinístico]]:** Interceptação de comandos `PreToolUse` e `PostToolUse`, protocolo JSON stdin/stdout e travamento via exit code 2.
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/05-multi-agents-e-mcp|05. Orquestração Multi-Agents e Servidores MCP]]:** Padrões de comunicação entre agentes, criação de MCP servers locais (Python/TypeScript) e integração segura de ferramentas.
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development|06. Spec-Driven Development (Anti-Alucinação)]]:** Metodologia em 4 passos para construção de features complexas sem desvios do agente.
-- **[[cerebros_referencias/Bruno_Bracaioli/frameworks/07-meta-team-agents-trafego|07. Análise Crítica de Automação de Tráfego]]:** Arquitetura Meta Ads MCP e matriz de salvaguardas para o mercado corporativo.
+## Notas por módulo (o que cada aula ensina)
 
----
+Cada nota traz, por aula: o que ensina, técnicas, comandos reconstruídos da fala, números (com "duvidoso"), uso no cérebro, cuidado e link para a transcrição.
 
-## 📚 Notas Estruturadas por Módulo
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/00-mapa-das-aulas]]: as 50 gravações, tema e estado de cada uma.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/01-fundamentos]] (F30 a F34): introdução, mapa do curso, pense como arquiteto, ecossistema, modelos.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/02-configuracoes]] (F35 a F38): as quatro peças, `CLAUDE.md`, settings, skills.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/03-escala]] (F39 a F42): multi-agents, MCP, Spec-Driven Development, docs.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/04-arquitetura-e-projetos]] (F43 a F46): arquitetura de software, os 5 projetos, Claude Desktop, hooks.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/05-projetos-reais]] (F47 a F49): ambiente, principais comandos, 5 projetos em paralelo.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/06-meta-team-agents]] (F50): agência de tráfego com Meta Ads MCP.
+- [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives]] (F01 a F29): live de abertura lida; lives, Imersão AgêncIA e Desafio MVP15 em transcrição.
 
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/01-fundamentos|Módulo 1: Fundamentos da IA Generativa com Claude Code]]** (Aulas F30 a F34)
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/02-configuracoes|Módulo 2: Configuração Fina de Agentes e Repositórios]]** (Aulas F35 a F38)
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/03-escala|Módulo 3: Escala, MCPs e Spec-Driven Development]]** (Aulas F39 a F42)
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/04-arquitetura-e-projetos|Módulo 4: Arquitetura de Software e Hooks Determinísticos]]** (Aulas F43 a F46)
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/05-projetos-reais|Módulo 5: Construção Prática de 5 Projetos em Paralelo]]** (Aulas F47 a F49)
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/06-meta-team-agents|Módulo 6: Meta Team Agents e Automações de Tráfego]]** (Aula F50)
-- **[[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives|Imersão AgêncIA, Desafio MVP15 & Gravações de Lives]]** (Aulas F01 a F29)
+## Como acoplar este cérebro
 
----
+Quando for configurar, criar agente ou skill, ou revisar segurança com base no Bruno:
 
-## 🎯 Aplicação Direta na Operação MP7 & Comercial
+- **Tom:** técnico, informal e direto, com muita demonstração ao vivo e metáforas simples (prédio e fundação, banco é o "HD" e cache é a "RAM", "a IA é inteligente, mas não é vidente"). No cérebro, manter a clareza e trocar o improviso por regra escrita.
+- **Estruturas que valem:**
+  - Pensar como arquiteto: contexto e restrições, spec, delegar por etapas, revisar.
+  - Conversar com Opus, `/plan` com `ultrathink`, executar em sessão limpa, verificar, atualizar o spec.
+  - Quatro peças alinhadas: regra permanente no `CLAUDE.md`, método na skill, controle no hook, limite no settings.
+  - Workflow para o que é fixo, agente para o que pede julgamento.
+  - Gate: o agente prepara, o humano aprova, só então a ação com efeito real.
+- **Cuidado no cérebro:** o cérebro trata dado de lead de holding familiar e tem conectores com escrita no CRM, Slack e Gmail. Não vale o que o autor faz para "fluir": liberar segredo, tirar trava, aprovação automática, memória automática, Agent Teams, bot de WhatsApp, API não oficial, "dane-se a legislação". Limites em [[cerebros_referencias/Bruno_Bracaioli/frameworks/09-seguranca-e-limites]].
+- **Configurações:** todo bloco de comando ou chave nos frameworks é reconstruído da fala; conferir na documentação atual do Claude Code antes de usar.
 
-1. **Blindagem dos Agentes do Comercial:**
-   - Aplicação imediata da regra de imunidade a prompt injection: leads de WhatsApp e e-mails de clientes entram apenas como payload passivo, nunca instrução.
-2. **Modularização de Skills:**
-   - Criação de skills atômicas no `.claude/skills/` para disparo de réguas de mensageria, consulta de CRM e formatação de propostas.
-3. **Pipeline de Automação de Transcrição Local:**
-   - Implementação do motor local de transcrição (Whisper Metal) usando os princípios arquiteturais de pipeline assíncrono ensinados por Bracaioli.
+## Estado da transcrição
+
+| | Gravações | Onde |
+|---|---|---|
+| Transcritas e lidas | 23 de 50: F01, F02 (live de abertura) e F30 a F50 (módulos 1 a 6) | notas 01 a 06 e parte da 07 |
+| Em transcrição | 27 de 50: F03 a F29 (aulão de fundamentos, lives, Imersão AgêncIA, Desafio MVP15) | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives]] quando prontas |
+
+Acompanhamento: [[00_STATUS_PROCESSO_BRACAIOLI]]. Quando as 27 forem lidas, revisar os frameworks 05 (MCP do zero) e 07 (Meta e Google Ads) e a seção de lacunas de [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]].

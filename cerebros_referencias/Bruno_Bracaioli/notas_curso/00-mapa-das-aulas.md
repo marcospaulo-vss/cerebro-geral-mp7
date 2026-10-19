@@ -14,7 +14,7 @@ Estado em 2026-10-19: 23 gravações lidas (F01, F02, F30 a F50) e 27 com transc
 
 - **Títulos corrigidos.** F02 não é outra aula: é a 2a metade da live de abertura (F01 corta no meio da frase e F02 continua dali). F43, F45 e F50 vieram truncados no nome do arquivo ("01ARQU~1", "03AS3F~1", "01CONS~1"); o título abaixo foi tirado do conteúdo. Os sufixos de arquivo (" -004", " -012" etc.) foram retirados.
 - **Títulos repetidos no índice** (F03-F04, F10-F11, F12-F13, F16-F17, F18 a F22, F23 a F25, F26 a F28): parecem partes do mesmo vídeo longo, como F01-F02, mas isso só se confirma quando a transcrição sair. Marcados "parte, a confirmar".
-- **Link para transcrição.** O nome do arquivo tem `#` (ex.: `Aula_#F30_32.md`) e, no Obsidian, `#` dentro de `[[ ]]` é lido como cabeçalho, então o link wiki quebraria. Por isso as transcrições são apontadas por link Markdown com o `#` escapado (`%23`) e caminho relativo. Funciona no GitHub e em visualizadores Markdown; se o Obsidian não abrir, use o índice do curso ou a pasta `cursos/claude-code-architect-bracaioli/transcricoes/`. O índice do curso aponta nomes antigos (`Aula_01_#F01_3`) que não existem mais na pasta.
+- **Link para transcrição.** O nome do arquivo tem `#` (ex.: `Aula_#F30_32.md`) e, no Obsidian, `#` dentro de link wiki é lido como cabeçalho, então o link wiki quebraria. Por isso as transcrições são apontadas por link Markdown com o `#` escapado (`%23`) e caminho relativo. Funciona no GitHub e em visualizadores Markdown; se o Obsidian não abrir, use o índice do curso ou a pasta `cursos/claude-code-architect-bracaioli/transcricoes/`. O índice do curso aponta nomes antigos (`Aula_01_#F01_3`) que não existem mais na pasta.
 
 ## Tabela
 
@@ -22,7 +22,7 @@ Estado em 2026-10-19: 23 gravações lidas (F01, F02, F30 a F50) e 27 com transc
 |---|---|---|---:|---|---|---|
 | F01 | 02 Lives | CCA Live Abertura 09/05 (1a metade) | 67 | lida | [F01](../../../cursos/claude-code-architect-bracaioli/transcricoes/Aula_%23F01_3.md) | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
 | F02 | 02 Lives | CCA Live Abertura 09/05 (2a metade) | 67 | lida | [F02](../../../cursos/claude-code-architect-bracaioli/transcricoes/Aula_%23F02_4.md) | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
-| F03 | 02 Lives | Aulão Claude Code Foundations (parte, a confirmar) | 79 | transcrição em andamento | - | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
+| F03 | 02 Lives | Aulão Claude Code Foundations (parte, a confirmar) | 79 | transcrita, ainda não lida | [F03](../../../cursos/claude-code-architect-bracaioli/transcricoes/Aula_%23F03_5.md) | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
 | F04 | 02 Lives | Aulão Claude Code Foundations (parte, a confirmar) | 79 | transcrição em andamento | - | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
 | F05 | 02 Lives | Live 27/06: Projetos para gerar grana no curto prazo | 98 | transcrição em andamento | - | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
 | F06 | 03 Imersão AgêncIA | MCP, Habilidades, Agentes, Ganchos e mais | 53 | transcrição em andamento | - | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives\|07]] |
