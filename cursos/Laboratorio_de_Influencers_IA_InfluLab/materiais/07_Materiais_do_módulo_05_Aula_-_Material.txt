@@ -1,0 +1,9 @@
+https://ssstik.io/pt
+https://app.weavy.ai/
+https://www.freepik.com/
+
+Link do prompt https://docs.google.com/document/d/1mVW1IAxMUojyblSWtwDq9yFEKV5FGJ9tq7tIo7IIDUw/edit?usp=sharing
+Prompt:
+Edit the character in the main image to maintain the exact same face, facial features, hair, art style, and visual identity as the original character. Apply the pose and body language from the reference image. The pose should be identical to the reference, including the position of the arms, legs, torso, and body tilt. Maintain natural proportions, correct anatomy, and a consistent appearance. Do not alter the art style of the original image. The lighting, shadows, and quality should be realistic and harmonized with the scene. Use a neutral background or one similar to the original image. High quality and high level of detail.
+Do not add any text to the image.
+Remove any text from the image.

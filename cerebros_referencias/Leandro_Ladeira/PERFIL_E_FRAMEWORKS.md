@@ -28,8 +28,9 @@
 - `frameworks_copy/10-checklists-e-limites.md`
 
 ### 2. Transcrições Integrais do Curso (VTSD 2026)
-- As 80+ aulas transcritas do Telegram ficam centralizadas em:
-  👉 `cursos/Venda_Todo_Santo_Dia_2026/transcricoes/`
+- As **157 aulas** transcritas (55 horas de conteúdo) ficam centralizadas em:
+  👉 [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026|Índice Mestre de 157 Aulas]]
+  👉 Pasta física: `cursos/Venda_Todo_Santo_Dia_2026/transcricoes/`
 
 ---
 

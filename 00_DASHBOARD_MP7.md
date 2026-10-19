@@ -23,9 +23,10 @@ Acesse o conhecimento destilado e frameworks prontos para consulta rápida e inj
 
 | Especialista / Célebre | Especialidade Principal | Acesso Direto | Acervo Atual |
 | :--- | :--- | :--- | :--- |
-| **Leandro Ladeira** | Copywriting, Vendas Perpétuo, Ganchos, VSL | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 10 Frameworks de Copy + 8 Guias Estruturais + Curso VTSD |
+| **Leandro Ladeira** | Copywriting, Vendas Perpétuo, Ganchos, VSL | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 10 Frameworks de Copy + 8 Guias Estruturais + [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026\|VTSD 2026 (157 Aulas - 100%)]] |
 | **Raian Santos** | Leitura Dinâmica, Curadoria, Mentalidade de Alta Performance | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Abrir Perfil & Análises]] | 103 Livros Recomendados 2024 + Top 5 Livros Essenciais |
 | **Especialistas Obsidian** | Arquitetura de Segundo Cérebro, PKM, Links & Automação | [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN\|Guia Mestre de Obsidian]] | [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|Índice 31 Aulas (100% PT)]] + Pacote Zip Curado |
+| **Gabriel Morais (InfluLab)** | Influencers IA Hiper-realistas, TikTok Shop, Shopee, B2B | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | Prompts Fotorrealismo 9:16 + [[cursos/Laboratorio_de_Influencers_IA_InfluLab/CURSO\|Curso Completo (69 Aulas)]] |
 
 *(Novos especialistas como Érico Rocha, Flávio Augusto, Pablo Marçal entrarão aqui conforme forem sendo transcritos e destilados)*.
 
@@ -71,7 +72,7 @@ Acesso às áreas de trabalho e execução:
 ## ⚙️ Motores de Transcrição & Automação MP7
 - **Repositório do Motor Universal:** `mp7-engine/` (ou [GitHub mp7-engine](https://github.com/marcospaulovss/mp7-engine))
 - **Script Transcritor YouTube:** `transcritor_youtube.py` (0 tokens de IA, legendas instantâneas + fallback Whisper)
-- **Status do Pipeline Telegram (VTSD 2026):** Executando em segundo plano (`progresso.json`)
+- **Status do Pipeline Telegram (VTSD 2026):** ✅ **100% Concluído** (157/157 aulas transcritas, 55h de áudio, 0 tokens) — [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026|Ver Índice Completo]]
 - **Motor Hotmart & Áreas de Membros:** `mp7-engine/hotmart_userscript.user.js` (Botão 1 clique no Chrome) + `hotmart_chat_transcriber.py` (via Chat)
 - **Novo Curso Transcrito (Hotmart):** [[cursos/black-friday-infinita/CURSO|Big Black Friday Infinita - Lançamento Relâmpago]]
 - **Histórico Ouro da Sessão:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7|Registro Histórico Completo]]

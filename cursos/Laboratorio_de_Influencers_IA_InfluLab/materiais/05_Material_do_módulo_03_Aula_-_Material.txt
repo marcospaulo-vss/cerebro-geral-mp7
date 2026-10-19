@@ -1,0 +1,50 @@
+https://labs.google/fx/pt/tools/flow
+
+Prompt: https://docs.google.com/document/d/1CSxHL46UE1JOSGG_YSM-6RC5hsSCJVvLtB8X8p9Qjmc/edit?usp=sharing
+
+
+
+🎥 UNIVERSAL POV VIDEO PROMPT — VEO 3 STYLE
+Create a highly realistic 9:16 vertical POV video, as if recorded naturally by a real person using a phone.
+The camera represents the viewer’s eyes (POV) at all times.
+Preserve product accuracy, environment, lighting direction, and scale, allowing only natural human motion.
+⸻
+POV CAMERA & MOTION
+ • First-person point of view only.
+ • Natural handheld movement with subtle micro-shakes and breathing rhythm.
+ • Small adjustments in framing, like a real person repositioning the phone or hands.
+ • No cinematic moves, no dramatic angles, no artificial stabilization.
+⸻
+REALISM & VISUAL QUALITY
+ • Natural lighting with realistic shadows and reflections.
+ • Accurate textures: skin, hands, fabric, materials, surfaces.
+ • Correct product proportions, weight, and interaction physics.
+ • Clean image, realistic depth of field, no filters, no cinematic effects.
+⸻
+HANDS & INTERACTION
+ • Real human hands visible when interacting with the product.
+ • Movements feel intentional but casual: picking up, adjusting, testing, showing.
+ • Grip pressure, speed, and motion adapt naturally to the product type.
+ • No exaggerated gestures, no perfect choreography.
+⸻
+BEHAVIOR & FEELING
+ • The scene feels like a real moment, not a presentation.
+ • Calm, confident, slightly curious energy.
+ • Small pauses, minor imperfections, natural timing.
+ • Interaction adapts automatically to the product (testing, using, observing, comparing).
+⸻
+OPTIONAL SPEECH (Portuguese only, if used)
+ • Casual, spontaneous, conversational.
+ • Sounds like someone talking to themselves or to a close friend.
+ • Natural pauses, soft reactions, light enthusiasm.
+ • Never scripted, never salesy.
+Example:
+“Cara… olha isso aqui. Não é do jeito que eu imaginava não. Vou testar melhor depois, mas já curti.”
+⸻
+GENERAL RULES
+ • POV only. Never show the person’s face.
+ • No acting. No influencer behavior.
+ • No ad feeling.
+ • No distortion, no product alteration.
+ • Everything should feel human, imperfect, real, and natural.
+The final result must feel like a real person casually recording a real product in a real moment.

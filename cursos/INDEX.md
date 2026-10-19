@@ -26,6 +26,7 @@ Voltar para [[cursos/CONTEXT]].
 | Projeto Copiloto (Lucas Rosa) | extraido; sem conteúdo | 2026-10-17 | [[cursos/projeto-copiloto-lucas-rosa/CURSO]] |
 | Venda Todo Santo Dia 2026 (Leandro Ladeira) | lido (102 PDFs e 107 páginas de links); sem vídeos | 2026-10-17 | [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]] |
 | Big Black Friday Infinita (Lançamento Relâmpago) | aplicado (transcrição Hotmart HLS) | 2026-10-18 | [[cursos/black-friday-infinita/CURSO]] |
+| Laboratório de Influencers IA - InfluLab (Gabriel Morais) | aplicado (transcrição Telegram Fast-Whisper) | 2026-10-18 | [[cursos/Laboratorio_de_Influencers_IA_InfluLab/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cursos/cerebro-ladeira-copy/CONTEXT]].

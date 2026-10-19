@@ -1,0 +1,12 @@
+GERADOR UNIVERSAL PARA O CREATE:
+Create a realistic video from the reference image, preserving identity, product, lighting, environment and composition.
+CAMERA:
+Soft handheld motion, slow push-in, subtle parallax, smooth framing changes.
+INFLUENCER:
+Natural behavior, relaxed posture, blinking, micro-expressions, casual gestures, no exaggerated acting.
+SPEECH (PT-BR):
+“Coloque aqui a fala da influenciadora, o tamanho da fala deve ser basicamente do mesmo tamanho desse texto aqui, para ficar natural.”
+PRODUCT:
+Realistic interaction, grip, proportions and movement. No distortion.
+RESULT:
+Human, modern, believable, non-commercial feel.
