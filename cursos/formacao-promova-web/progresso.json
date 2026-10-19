@@ -51,6 +51,14 @@
     45,
     46
   ],
-  "em_andamento": null,
+  "em_andamento": {
+    "msg_id": 47,
+    "tag": "#F045",
+    "titulo": "06. Definição da Imagem do Container",
+    "modulo": "02. Setup das Aplicações",
+    "submodulo": "1 Estrutura do Stack do Swarm",
+    "size_mb": 309.81,
+    "etapa": "⏸️ Pausado pelo Usuário"
+  },
   "atualizado": "2026-10-19"
 }
