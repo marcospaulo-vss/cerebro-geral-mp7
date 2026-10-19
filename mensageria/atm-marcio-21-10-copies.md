@@ -2,84 +2,96 @@
 tipo: copy
 dominio: mensageria
 dono: Marcos Paulo
-status: rascunho para revisão (Isabela revisa, Arthur aprova)
+status: rascunho v2 para revisão
 atualizado: 2026-10-19
-fonte: mensageria/atm-marcio-21-10-plano.md; docs "[THB ATIVOS] API / E-MAIL / GRUPOS · LIVE 19-10"; cerebros_referencias/Leandro_Ladeira/frameworks/04-email.md
+fonte: mensageria/atm-marcio-21-10-plano.md; cerebros_referencias/Leandro_Ladeira/frameworks/04-email.md; mensageria/template-utility.md
 ---
 
-# ATM do Marcio · 21/10 · copies de API e e-mail
+# Ex-alunos do Holding Masters · live de 21/10 · copies
 
-Volta para [[mensageria/atm-marcio-21-10-plano]]. Regras de copy na seção 6 do plano.
+Volta para [[mensageria/atm-marcio-21-10-plano]]. Regras de copy na seção 5 do plano.
 
-**Eixo:** o modelo mudou. A Holding de 3 células passou a ser montada sem conexão do Sistema. Na quarta, 21/10, às 19h30, o Prof. Marcio reúne os ex-alunos ao vivo para explicar o que mudou e o que isso significa para quem já estruturou holding pelo modelo antigo.
+**Eixo:** o modelo mudou. A Holding de 3 células passou a ser montada sem conexão do Sistema. Na quarta, 21/10, às 19h30, o Prof. Marcio explica ao vivo o que mudou e o que isso significa para quem já estruturou holding pelo modelo antigo.
 
-**Linha que protege a live:** a régua diz *que* mudou e *para quem* importa. *Como* fazer fica para a live.
+**Linha que protege a live:** a régua diz *que* mudou e *para quem* importa. O *como* fica para a live.
 
-**Marcadores:** `[LINK DE CONFIRMAÇÃO]` (destino do "confirmar presença" no e-mail), `[LINK DA SALA]`, `[CASO REAL]` (pedir ao Marcio; não inventar). Antes de subir, conferir o tamanho de cada texto de API: a meta é de 194 a 236 caracteres.
+**Marcadores:**
+- `[LINK DO GRUPO]` e `[LINK DA SALA]`.
+- `[CASO REAL]`: pedir ao Marcio, não inventar.
 
----
-
-## API (WhatsApp · Infobip)
-
-Rodapé de todas: "Para parar de receber mensagens, aperte Sair."
-
-**Botões:**
-- **W1, W2 e W3:** respostas rápidas "Confirmar presença" e "Sair".
-- **W4 e W5:** botão de URL "Entrar na sala", que leva ao `[LINK DA SALA]` com URL fixa, mais "Sair".
-
-**Fluxo dos botões:**
-- **Confirmar presença:** grava a tag `atm21_confirmado` e responde: "Presença confirmada. O link da sala chega aqui na quarta, 21/10, às 18h30 (horário de Brasília)."
-- **Sair:** grava o opt-out, responde "Pronto, você não vai mais receber estas mensagens." e tira a pessoa dos próximos disparos.
-
-A V1 é a versão mais trabalhada e a V5 é aviso puro. Sobe a V1; se a Meta classificar como Marketing, sobe a seguinte, até a V5. As versões V2 a V4 se escrevem degrau a degrau, na hora de submeter.
-
-### W1 · terça 20/10, 09h · `atm21_noticia`
-
-**V1**
-> Comunicado aos ex-alunos do Time Holding Brasil: o modelo da Holding de 3 células mudou e agora é montado sem conexão do Sistema. Na quarta, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio explica ao vivo. Confirme abaixo.
-
-**V5**
-> Atualização do Time Holding Brasil: reunião ao vivo com o Prof. Marcio na quarta-feira, 21/10, às 19h30 (horário de Brasília), sobre a mudança no modelo da Holding de 3 células. Para confirmar presença, use o botão abaixo.
-
-### W2 · terça 20/10, 17h · `atm21_amanha` (só para quem não confirmou)
-
-**V1**
-> Atualização do Time Holding Brasil: é amanhã, quarta, 21/10, às 19h30 (horário de Brasília). O Prof. Marcio mostra aos ex-alunos o que mudou na Holding de 3 células, que saiu do Sistema. Confirme sua presença abaixo.
-
-**V5**
-> Lembrete do Time Holding Brasil: a reunião ao vivo com o Prof. Marcio acontece amanhã, 21/10, às 19h30 (horário de Brasília). O link de acesso será enviado por aqui. Para confirmar presença, use o botão abaixo.
-
-### W3 · quarta 21/10, 08h · `atm21_hoje`
-
-**V1**
-> Atualização do Time Holding Brasil: é hoje, às 19h30 (horário de Brasília). O Prof. Marcio explica aos ex-alunos o que muda com a Holding de 3 células sem conexão do Sistema. O link chega por aqui às 18h30. Confirme abaixo.
-
-**V5**
-> Lembrete do Time Holding Brasil: a reunião ao vivo com o Prof. Marcio acontece hoje, 21/10, às 19h30 (horário de Brasília). O link de acesso será enviado por aqui às 18h30. Para confirmar presença, use o botão abaixo.
-
-### W4 · quarta 21/10, 18h30 · `atm21_1hora`
-
-**V1**
-> Atualização do Time Holding Brasil: em uma hora, às 19h30 (horário de Brasília), o Prof. Marcio começa a reunião ao vivo sobre o novo modelo da Holding de 3 células. O link da sala já está no botão abaixo.
-
-**V5**
-> Lembrete do Time Holding Brasil: a reunião ao vivo com o Prof. Marcio começa hoje, às 19h30 (horário de Brasília). O link de acesso à sala está no botão abaixo.
-
-### W5 · quarta 21/10, 19h30 · `atm21_aovivo`
-
-**V1**
-> Atualização do Time Holding Brasil: a reunião com o Prof. Marcio sobre o novo modelo da Holding de 3 células já começou, ao vivo. Toque no botão abaixo para entrar na sala.
-
-**V5**
-> Lembrete do Time Holding Brasil: a reunião ao vivo com o Prof. Marcio está acontecendo agora (19h30, horário de Brasília). O link de acesso à sala está no botão abaixo.
+Antes de subir, conferir o tamanho de cada API: a meta é de 194 a 236 caracteres.
 
 ---
 
-## E-mail (ActiveCampaign · modelo Ladeira)
+## API (WhatsApp · Utilidade)
 
-Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um botão por e-mail.
+Todas as APIs seguem o mesmo padrão:
+- **Rodapé:** "Para parar de receber mensagens, aperte Sair."
+- **Botões:** URL "Entrar no grupo", que leva ao `[LINK DO GRUPO]` (URL fixa, com UTM), mais a resposta rápida "Sair".
+- **Fluxo do Sair:** grava o opt-out, responde "Pronto, você não vai mais receber estas mensagens." e tira a pessoa dos próximos lotes.
+- **Lotes:** um template por público (`_mql` e `_nmql`). Se a Meta classificar como Marketing, sobe a **reserva** (aviso puro), que vale para os dois públicos.
 
-### E1 · terça 20/10, 08h · a notícia (pede resposta)
+### API 1 · segunda 19/10, 20h30 · convite
+
+**`hm21_convite_nmql`**
+> Comunicado aos ex-alunos do Holding Masters: o modelo da Holding de 3 células mudou e agora é montado sem conexão do Sistema. Na quarta, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio explica ao vivo. Detalhes no grupo abaixo.
+
+**`hm21_convite_mql`**
+> Comunicado aos ex-alunos do Holding Masters: o modelo da Holding de 3 células mudou. Quem já estruturou holding pelo modelo antigo precisa entender o que muda. Quarta, 21/10, às 19h30 (horário de Brasília), ao vivo. Grupo abaixo.
+
+**Reserva**
+> Atualização aos ex-alunos do Holding Masters: reunião ao vivo com o Prof. Marcio na quarta-feira, 21/10, às 19h30 (horário de Brasília), sobre o novo modelo da Holding de 3 células. O link sai no grupo abaixo.
+
+### API 2 · terça 20/10, 09h · a notícia em detalhe
+
+**`hm21_noticia_nmql`**
+> Comunicado aos ex-alunos do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. Na quarta, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio explica o que muda. O link sai só no grupo abaixo.
+
+**`hm21_noticia_mql`**
+> Comunicado aos ex-alunos do Holding Masters: as holdings estruturadas pelo modelo antigo estão na pauta. O Prof. Marcio trata disso ao vivo na quarta, 21/10, às 19h30 (horário de Brasília). O link sai só no grupo abaixo.
+
+**Reserva**
+> Atualização aos ex-alunos do Holding Masters: a Holding de 3 células não tem mais conexão com o Sistema. Reunião ao vivo na quarta, 21/10, às 19h30 (horário de Brasília). O link sai no grupo abaixo.
+
+### API 3 · terça 20/10, 17h · pauta
+
+**`hm21_pauta_nmql`**
+> Comunicado aos ex-alunos do Holding Masters: pauta de quarta, 21/10, às 19h30 (horário de Brasília). 1. O que mudou na Holding de 3 células. 2. O que muda nas estruturas já montadas. 3. O trabalho em 2027. Grupo abaixo.
+
+**`hm21_pauta_mql`**
+> Comunicado aos ex-alunos do Holding Masters: pauta de quarta, 21/10, às 19h30 (horário de Brasília). 1. As estruturas já montadas pelo modelo antigo. 2. O novo modelo da Holding de 3 células. 3. O trabalho em 2027. Grupo abaixo.
+
+**Reserva**
+> Atualização aos ex-alunos do Holding Masters: a pauta da reunião ao vivo de quarta, 21/10, às 19h30 (horário de Brasília), está no grupo. Toque abaixo para entrar no grupo.
+
+### API 4 · quarta 21/10, 08h · é hoje
+
+**`hm21_hoje_nmql`**
+> Lembrete aos ex-alunos do Holding Masters: é hoje, às 19h30 (horário de Brasília), a reunião ao vivo com o Prof. Marcio sobre o novo modelo da Holding de 3 células. O link da sala sai às 19h20, só no grupo abaixo.
+
+**`hm21_hoje_mql`**
+> Lembrete aos ex-alunos do Holding Masters: é hoje, às 19h30 (horário de Brasília), a reunião ao vivo com o Prof. Marcio sobre as holdings já estruturadas pelo modelo antigo. O link da sala sai às 19h20, só no grupo abaixo.
+
+**Reserva**
+> Lembrete aos ex-alunos do Holding Masters: a reunião ao vivo com o Prof. Marcio acontece hoje, 21/10, às 19h30 (horário de Brasília). O link de acesso será enviado no grupo. Entre pelo botão abaixo.
+
+### API 5 · quarta 21/10, 18h30 · última chamada para o grupo
+
+**`hm21_ultima_nmql` / `hm21_ultima_mql`** (o mesmo texto nos dois, para medir cada público)
+> Lembrete aos ex-alunos do Holding Masters: a reunião com o Prof. Marcio começa às 19h30 (horário de Brasília). O link da sala será enviado somente no grupo, às 19h20. Toque abaixo para entrar no grupo agora.
+
+### API 6 · quarta 21/10, 19h30 · estamos ao vivo
+
+**`hm21_aovivo_nmql` / `hm21_aovivo_mql`**
+> Lembrete aos ex-alunos do Holding Masters: a reunião ao vivo com o Prof. Marcio começou agora, às 19h30 (horário de Brasília). O link da sala está no grupo. Toque no botão abaixo para entrar e acompanhar.
+
+---
+
+## E-mail (modelo Ladeira)
+
+Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um botão por e-mail, sempre para o `[LINK DO GRUPO]`, com UTM. Duas campanhas por e-mail (MQL e não MQL) com o mesmo texto, para medir.
+
+### E1 · segunda 19/10, 20h30 · convite (pede resposta)
 
 - **Assunto A:** O modelo mudou: quarta, 21/10, às 19h30
 - **Assunto B:** %FIRSTNAME%, preciso te contar uma coisa
@@ -88,24 +100,24 @@ Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um 
 
 > %FIRSTNAME%,
 >
-> Você já fez parte do Time Holding Brasil, e por isso eu quero que você saiba por mim.
+> Você passou pelo Holding Masters, e por isso eu quero que você saiba por mim.
 >
 > O modelo mudou. A Holding de 3 células passou a ser montada sem conexão do Sistema.
 >
-> Isso muda a forma de estruturar e muda o que você entrega para o seu cliente em 2027.
+> Isso muda a forma de estruturar e o que você entrega para o seu cliente em 2027.
 >
-> Na quarta-feira, 21/10, às 19h30 (horário de Brasília), eu vou reunir os ex-alunos ao vivo para explicar o que mudou e por quê.
+> Na quarta-feira, 21/10, às 19h30 (horário de Brasília), eu vou reunir os ex-alunos ao vivo para explicar o que mudou e por quê. O link sai no grupo.
 >
-> Clique no botão abaixo para confirmar a sua presença:
+> Clique abaixo para entrar no grupo:
 >
-> **[CONFIRMAR PRESENÇA]** → `[LINK DE CONFIRMAÇÃO]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > E me responda este e-mail com uma linha: você já estruturou holding para algum cliente pelo modelo antigo? Eu leio as respostas.
 >
 > Forte abraço,
 > Prof. Marcio
 
-### E2 · terça 20/10, 14h · errado x certo
+### E2 · terça 20/10, 09h · errado x certo
 
 - **Assunto A:** Quarta, 19h30: o que muda em 2027
 - **Assunto B:** Um passo atrás
@@ -120,20 +132,20 @@ Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um 
 >
 > O segundo é entender o que mudou antes que o cliente pergunte.
 >
-> `[CASO REAL]` *(história curta, de 3 a 4 linhas, contada pelo Marcio: um profissional que seguiu no modelo antigo e o que isso custou. Sem nome de cliente e sem número de patrimônio.)*
+> `[CASO REAL]` *(história de 3 a 4 linhas contada pelo Marcio: alguém que seguiu no modelo antigo e o que isso custou. Sem nome de cliente e sem número de patrimônio. Se não vier, este parágrafo sai.)*
 >
 > Holding familiar é método, não é improviso. E o método mudou.
 >
-> Na quarta-feira, 21/10, às 19h30 (horário de Brasília), eu mostro ao vivo o que mudou na Holding de 3 células.
+> Na quarta-feira, 21/10, às 19h30 (horário de Brasília), eu mostro ao vivo o que mudou.
 >
-> Clique abaixo para confirmar a sua presença:
+> Clique abaixo para entrar no grupo, onde sai o link:
 >
-> **[CONFIRMAR PRESENÇA]** → `[LINK DE CONFIRMAÇÃO]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > Forte abraço,
 > Prof. Marcio
 
-### E3 · terça 20/10, 17h · "e as holdings que eu já montei?"
+### E3 · terça 20/10, 17h · pauta
 
 - **Assunto A:** A pauta de quarta: três pontos, uma hora
 - **Assunto B:** E as holdings que você já montou?
@@ -152,9 +164,9 @@ Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um 
 >
 > Quarta-feira, 21/10, às 19h30 (horário de Brasília), ao vivo.
 >
-> Clique abaixo para confirmar a sua presença:
+> Clique abaixo para entrar no grupo:
 >
-> **[CONFIRMAR PRESENÇA]** → `[LINK DE CONFIRMAÇÃO]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > Forte abraço,
 > Prof. Marcio
@@ -164,17 +176,15 @@ Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um 
 - **Assunto A:** É hoje, às 19h30
 - **Assunto B:** %FIRSTNAME%, hoje à noite
 - **Assunto C:** Hoje eu explico o que mudou
-- **Pré-cabeçalho:** O link da sala chega às 18h30
+- **Pré-cabeçalho:** O link da sala sai no grupo às 19h20
 
 > %FIRSTNAME%,
 >
 > É hoje. Às 19h30 (horário de Brasília) eu explico ao vivo o que mudou na Holding de 3 células.
 >
-> Às 18h30 eu te mando o link da sala, por aqui e pelo WhatsApp.
+> O link da sala sai no grupo, às 19h20. Se ainda não entrou, clique abaixo:
 >
-> Se ainda não confirmou, clique abaixo:
->
-> **[CONFIRMAR PRESENÇA]** → `[LINK DE CONFIRMAÇÃO]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > Forte abraço,
 > Prof. Marcio
@@ -190,29 +200,27 @@ Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um 
 >
 > Se eu estivesse no seu lugar, faria uma coisa hoje: separaria uma hora, das 19h30 às 20h30, sem interrupção.
 >
-> Porque o cliente que estruturou holding com você vai ouvir falar dessa mudança. É melhor que ele ouça de você, e que você já saiba responder.
+> O cliente que estruturou holding com você vai ouvir falar dessa mudança. É melhor que ouça de você, e que você já saiba responder.
 >
-> Clique abaixo para confirmar a sua presença:
+> Clique abaixo para entrar no grupo, onde sai o link:
 >
-> **[CONFIRMAR PRESENÇA]** → `[LINK DE CONFIRMAÇÃO]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > Forte abraço,
 > Prof. Marcio
 
-### E6 · quarta 21/10, 18h30 · começa em uma hora
+### E6 · quarta 21/10, 18h30 · última chamada para o grupo
 
-- **Assunto A:** Começa em uma hora: o link da sala
-- **Assunto B:** Seu link para as 19h30
-- **Assunto C:** Já pode guardar o link
+- **Assunto A:** Última chamada: o link sai às 19h20
+- **Assunto B:** Falta uma hora
+- **Assunto C:** Quem não estiver no grupo não recebe o link
 - **Pré-cabeçalho:** 19h30, horário de Brasília
 
 > %FIRSTNAME%,
 >
-> Em uma hora, às 19h30 (horário de Brasília), eu começo.
+> Em uma hora eu começo. O link da sala sai só no grupo, às 19h20.
 >
-> Clique abaixo para entrar na sala:
->
-> **[ENTRAR NA SALA]** → `[LINK DA SALA]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > Forte abraço,
 > Prof. Marcio
@@ -222,23 +230,52 @@ Remetente: Prof. Marcio Carvalho de Sá. Arte única no topo de cada e-mail. Um 
 - **Assunto A:** Estamos ao vivo
 - **Assunto B:** Começou agora
 - **Assunto C:** %FIRSTNAME%, já estou na sala
-- **Pré-cabeçalho:** Clique e entre
+- **Pré-cabeçalho:** O link está no grupo
 
 > %FIRSTNAME%,
 >
-> Começou. Estou ao vivo agora.
+> Começou. Estou ao vivo agora. O link da sala está no grupo:
 >
-> **[ENTRAR NA SALA]** → `[LINK DA SALA]`
+> **[ENTRAR NO GRUPO]** → `[LINK DO GRUPO]`
 >
 > Forte abraço,
 > Prof. Marcio
 
 ---
 
+## Grupo
+
+**Boas-vindas (automática, ao entrar)**
+> Seja bem-vindo. Este é o grupo da reunião ao vivo do Prof. Marcio com os ex-alunos do Holding Masters, na quarta, 21/10, às 19h30 (horário de Brasília). O link da sala sai aqui às 19h20. Deixe as notificações ligadas.
+
+**G1 · terça 20/10 (uma mensagem só, de preferência áudio do Marcio)**
+Roteiro do áudio, até 1 minuto:
+1. Quem fala.
+2. O modelo mudou: a Holding de 3 células saiu do Sistema.
+3. Na quarta ele explica o que isso significa para quem já montou holding.
+4. Pedido: trazer a dúvida para a reunião.
+
+Não revelar o como.
+
+**G2 · quarta 21/10, 08h**
+> Bom dia. É hoje, às 19h30 (horário de Brasília). O link da sala sai aqui às 19h20.
+
+**G3 · quarta 21/10, 18h30**
+> Começamos em uma hora. Às 19h20 o link da sala chega aqui.
+
+**G4 · quarta 21/10, 19h20** (pode marcar todos)
+> A sala está aberta: `[LINK DA SALA]`
+> Começamos às 19h30. Já pode entrar.
+
+**G5 · quarta 21/10, 19h30** (pode marcar todos)
+> Estamos ao vivo. Entre agora: `[LINK DA SALA]`
+
+---
+
 ## Conferência antes de aprovar
 
-- [ ] Nenhuma peça cita oferta, preço, Implementação, Holding Masters como produto, Black Friday, acesso, vencimento, renovação ou replay
-- [ ] "Marcio" sem acento; "Time Holding Brasil" por extenso; sem travessão; sem emoji
-- [ ] Um botão por e-mail; nenhum ângulo repetido
-- [ ] `[CASO REAL]` preenchido pelo Marcio ou o parágrafo retirado
-- [ ] Textos de API dentro de 194 a 236 caracteres, depois de trocar marcadores
+- [ ] Nenhuma peça cita Time Holding Brasil, oferta, preço, Implementação, Black Friday, acesso, vencimento, renovação ou replay
+- [ ] "Marcio" sem acento; sem travessão; sem emoji
+- [ ] Toda API com o botão para o grupo; um botão por e-mail
+- [ ] `[CASO REAL]` preenchido pelo Marcio ou retirado
+- [ ] APIs dentro de 194 a 236 caracteres
