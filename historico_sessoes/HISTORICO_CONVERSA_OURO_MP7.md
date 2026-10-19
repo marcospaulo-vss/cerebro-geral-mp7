@@ -35127,7 +35127,7 @@ Output:
 
 Mode                 LastWriteTime         Length Name                                                                         
 ----                 -------------         ------ ----                                                                         
-d-----        18/10/2026     13:21                frameworks_copy                                                              
+d-----        18/10/2026     13:21                frameworks                                                              
 d-----        18/10/2026     13:21                notas_curso
 
 ---
@@ -35423,20 +35423,20 @@ C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencia
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Especialistas_Obsidian\Video_29_The_Obsidi...
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Especialistas_Obsidian\Video_30_How_I_Capt...
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Especialistas_Obsidian\Video_31_My_FULL_Ob...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy              
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks              
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\notas_curso                  
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\PERFIL_E_FRAMEWORKS.md       
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\01-visao-e...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\02-anuncio...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\03-vsl-e-a...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\04-email.md  
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\05-whatsap...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\06-vendas-...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\07-pico-we...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\08-ofertas...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\09-conteud...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\10-checkli...
-C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks_copy\CONTEXT.md   
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\01-visao-e...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\02-anuncio...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\03-vsl-e-a...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\04-email.md  
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\05-whatsap...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\06-vendas-...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\07-pico-we...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\08-ofertas...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\09-conteud...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\10-checkli...
+C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\frameworks\CONTEXT.md   
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\notas_curso\03-introducao.md 
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\notas_curso\04-concepcao-d...
 C:\Users\marco\OneDrive\Desktop\Ia\cerebro-geral-mp7\Maestro\cerebros_referencias\Leandro_Ladeira\notas_curso\05-criacao-do-...
@@ -35933,17 +35933,17 @@ warning: in the working copy of '00_DASHBOARD_MP7.md', LF will be replaced by CR
 warning: in the working copy of 'GUIA_ATIVACAO_OBSIDIAN_CASA_E_TRABALHO.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks_copy/CONTEXT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/04-email.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/notas_curso/03-introducao.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'cerebros_referencias/Leandro_Ladeira/notas_curso/05-criacao-do-produto.md', LF will be replaced by CRLF the next time Git touches it
@@ -35995,17 +35995,17 @@ A  cerebros_referencias/Especialistas_Obsidian/Video_29_The_Obsidian_Feature_You
 A  cerebros_referencias/Especialistas_Obsidian/Video_30_How_I_Capture__PROCESS_using_Readwise__Obsidian.md
 A  cerebros_referencias/Especialistas_Obsidian/Video_31_My_FULL_Obsidian_Zettelkasten_Workflow_in_10_minutes.md
 A  cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS.md
-R  cursos/cerebro-ladeira-copy/01-visao-e-persuasao.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao.md
-R  cursos/cerebro-ladeira-copy/02-anuncios-e-ganchos.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos.md
-R  cursos/cerebro-ladeira-copy/03-vsl-e-aula-de-vendas.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas.md
-R  cursos/cerebro-ladeira-copy/04-email.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email.md
-R  cursos/cerebro-ladeira-copy/05-whatsapp-e-pre-checkout.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout.md
-R  cursos/cerebro-ladeira-copy/06-vendas-1a1-spin-e-sdr.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr.md
-R  cursos/cerebro-ladeira-copy/07-pico-webinario-carrinho.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho.md
-R  cursos/cerebro-ladeira-copy/08-ofertas-bump-upsell-downsell.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell.md
-R  cursos/cerebro-ladeira-copy/09-conteudo-hooks-historias.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias.md
-R  cursos/cerebro-ladeira-copy/10-checklists-e-limites.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites.md
-R  cursos/cerebro-ladeira-copy/CONTEXT.md -> cerebros_referencias/Leandro_Ladeira/frameworks_copy/CONTEXT.md
+R  cursos/cerebro-ladeira-copy/01-visao-e-persuasao.md -> cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao.md
+R  cursos/cerebro-ladeira-copy/02-anuncios-e-ganchos.md -> cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos.md
+R  cursos/cerebro-ladeira-copy/03-vsl-e-aula-de-vendas.md -> cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas.md
+R  cursos/cerebro-ladeira-copy/04-email.md -> cerebros_referencias/Leandro_Ladeira/frameworks/04-email.md
+R  cursos/cerebro-ladeira-copy/05-whatsapp-e-pre-checkout.md -> cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout.md
+R  cursos/cerebro-ladeira-copy/06-vendas-1a1-spin-e-sdr.md -> cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr.md
+R  cursos/cerebro-ladeira-copy/07-pico-webinario-carrinho.md -> cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho.md
+R  cursos/cerebro-ladeira-copy/08-ofertas-bump-upsell-downsell.md -> cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell.md
+R  cursos/cerebro-ladeira-copy/09-conteudo-hooks-historias.md -> cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias.md
+R  cursos/cerebro-ladeira-copy/10-checklists-e-limites.md -> cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites.md
+R  cursos/cerebro-ladeira-copy/CONTEXT.md -> cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT.md
 R  cursos/venda-todo-santo-dia-leandro-ladeira/notas/03-introducao.md -> cerebros_referencias/Leandro_Ladeira/notas_curso/03-introducao.md
 R  cursos/venda-todo-santo-dia-leandro-ladeira/notas/04-concepcao-de-produto.md -> cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto.md
 R  cursos/venda-todo-santo-dia-leandro-ladeira/notas/05-criacao-do-produto.md -> cerebros_referencias/Leandro_Ladeira/notas_curso/05-criacao-do-produto.md
@@ -36084,17 +36084,17 @@ Output:
  create mode 100644 cerebros_referencias/Especialistas_Obsidian/Video_30_How_I_Capture__PROCESS_using_Readwise__Obsidian.md
  create mode 100644 cerebros_referencias/Especialistas_Obsidian/Video_31_My_FULL_Obsidian_Zettelkasten_Workflow_in_10_minutes.md
  create mode 100644 cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS.md
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/01-visao-e-persuasao.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/02-anuncios-e-ganchos.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/03-vsl-e-aula-de-vendas.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/04-email.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/05-whatsapp-e-pre-checkout.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/06-vendas-1a1-spin-e-sdr.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/07-pico-webinario-carrinho.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/08-ofertas-bump-upsell-downsell.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/09-conteudo-hooks-historias.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/10-checklists-e-limites.md (100%)
- rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks_copy}/CONTEXT.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/01-visao-e-persuasao.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/02-anuncios-e-ganchos.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/03-vsl-e-aula-de-vendas.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/04-email.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/05-whatsapp-e-pre-checkout.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/06-vendas-1a1-spin-e-sdr.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/07-pico-webinario-carrinho.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/08-ofertas-bump-upsell-downsell.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/09-conteudo-hooks-historias.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/10-checklists-e-limites.md (100%)
+ rename {cursos/cerebro-ladeira-copy => cerebros_referencias/Leandro_Ladeira/frameworks}/CONTEXT.md (100%)
  rename {cursos/venda-todo-santo-dia-leandro-ladeira/notas => cerebros_referencias/Leandro_Ladeira/notas_curso}/03-introducao.md (100%)
  rename {cursos/venda-todo-santo-dia-leandro-ladeira/notas => cerebros_referencias/Leandro_Ladeira/notas_curso}/04-concepcao-de-produto.md (100%)
  rename {cursos/venda-todo-santo-dia-leandro-ladeira/notas => cerebros_referencias/Leandro_Ladeira/notas_curso}/05-criacao-do-produto.md (100%)
@@ -36272,7 +36272,7 @@ A pasta [`cerebros_referencias/`](file:///C:/Users/marco/OneDrive/Desktop/Ia/cer
 cerebros_referencias/
 ├── Leandro_Ladeira/
 │   ├── PERFIL_E_FRAMEWORKS.md           <- Dossiê de estilo, tom e regras de ouro
-│   ├── frameworks_copy/                 <- 10 frameworks práticos (VSL, Ganchos, E-mails, etc.)
+│   ├── frameworks/                 <- 10 frameworks práticos (VSL, Ganchos, E-mails, etc.)
 │   └── notas_curso/                     <- 8 guias estruturais de funil e produto
 │
 ├── Raian_Santos/
@@ -37575,16 +37575,16 @@ The following code has been modified to include a line number before every line,
 16: ## 📂 Arquivos e Frameworks no Cérebro
 17: 
 18: ### 1. Frameworks de Copy e Vendas
-19: - `frameworks_copy/01-visao-e-persuasao.md`
-20: - `frameworks_copy/02-anuncios-e-ganchos.md`
-21: - `frameworks_copy/03-vsl-e-aula-de-vendas.md`
-22: - `frameworks_copy/04-email.md`
-23: - `frameworks_copy/05-whatsapp-e-pre-checkout.md`
-24: - `frameworks_copy/06-vendas-1a1-spin-e-sdr.md`
-25: - `frameworks_copy/07-pico-webinario-carrinho.md`
-26: - `frameworks_copy/08-ofertas-bump-upsell-downsell.md`
-27: - `frameworks_copy/09-conteudo-hooks-historias.md`
-28: - `frameworks_copy/10-checklists-e-limites.md`
+19: - `frameworks/01-visao-e-persuasao.md`
+20: - `frameworks/02-anuncios-e-ganchos.md`
+21: - `frameworks/03-vsl-e-aula-de-vendas.md`
+22: - `frameworks/04-email.md`
+23: - `frameworks/05-whatsapp-e-pre-checkout.md`
+24: - `frameworks/06-vendas-1a1-spin-e-sdr.md`
+25: - `frameworks/07-pico-webinario-carrinho.md`
+26: - `frameworks/08-ofertas-bump-upsell-downsell.md`
+27: - `frameworks/09-conteudo-hooks-historias.md`
+28: - `frameworks/10-checklists-e-limites.md`
 29: 
 30: ### 2. Transcrições Integrais do Curso (VTSD 2026)
 31: - As 80+ aulas transcritas do Telegram ficam centralizadas em:

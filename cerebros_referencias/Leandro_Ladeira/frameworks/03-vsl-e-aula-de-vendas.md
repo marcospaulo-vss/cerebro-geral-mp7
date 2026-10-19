@@ -24,8 +24,8 @@ Origem: apostilas e aulas em vídeo (números entre parênteses são as aulas). 
 
 Criado a partir dos lançamentos e usado no perpétuo: educa enquanto vende, de modo que quem não compra sai sentindo que aprendeu. Taxas citadas (autodeclaradas, duvidoso): bons casos entre 1,3 e 6% em ticket alto, 0,7 a 1% em baixo. Otimização de detalhe raramente muda esse piso; acertar a estrutura é o que importa (aula 72).
 
-1. **Promessa (a do QFD, ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao]]):** promete o que a pessoa vai aprender no próprio vídeo, não só o que ganha comprando. Abertura-modelo: "Nesse vídeo você vai aprender como [resultado] com [eficiência]. Para quem quer [X], eu vou para a próxima etapa."
-2. **Para quem é:** a primeira frase já filtra ("para você que é psicóloga…", "para você que está acima do peso…"). Filtra também o tráfego pago. Ver filtro de copy em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]].
+1. **Promessa (a do QFD, ver [[cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao]]):** promete o que a pessoa vai aprender no próprio vídeo, não só o que ganha comprando. Abertura-modelo: "Nesse vídeo você vai aprender como [resultado] com [eficiência]. Para quem quer [X], eu vou para a próxima etapa."
+2. **Para quem é:** a primeira frase já filtra ("para você que é psicóloga…", "para você que está acima do peso…"). Filtra também o tráfego pago. Ver filtro de copy em [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]].
 3. **Prova:** evidência concreta (print de resultado, foto de transformação, documento, mudança visível), de resultado e não de elogio ("minha vida mudou" não conta). Pode ser de quem usou a metodologia sem comprar o produto. Sem prova ainda: faça um projeto-piloto gratuito e documente. Escreva do jeito "Fulano vendeu R$ X mil, Ciclano emagreceu 10 kg".
 4. **História:** jornada do herói e procedência do método: começo humilde, crescimento, crise, descoberta, transformação, estado atual. Escreva duas versões: **sumária** (linha do tempo) e **cênica** (diálogo, emoção, cena); a cênica é a que vai ao vídeo. Roteiro alternativo de 8 elementos para a história de vendas: ambientação, declínio, fundo do poço, decisão, reconstrução, auge, final com frase de impacto (aula 145).
 5. **Conteúdo, jeito errado x jeito certo:** o errado é o comum que a pessoa já tentou ou repete achando certo; o certo é o mecanismo único, contraintuitivo (a "furadeira"). Exemplo: "correr uma hora não emagrece; o intervalado queima caloria por 48 horas; gordo é percentual de gordura, não peso". Inclua um exercício prático curto. Técnica **"sempre que… então"**: gatilho de lembrança, "sempre que [situação do dia a dia], lembre-se de [verdade do método]".
@@ -34,7 +34,7 @@ Criado a partir dos lançamentos e usado no perpétuo: educa enquanto vende, de 
 
 **Razão e emoção:** apresente o mesmo argumento nos dois registros (a história e a conta; "se triplicar o salário em 10 anos…" x o digital).
 
-**Duração (aula 72):** baixo ticket e alta consciência, 6 a 25 min; mais comum 25 a 40 min; alto ticket e baixa consciência, 1 a 2 h (webinar ao vivo pode passar de 2 h). Mais curta com público consciente ou autoridade alta. Testar sempre: "quem tem o problema tem tempo". Faixa de ticket: R$ 300 a R$ 2.500 com vídeo de vendas; acima de R$ 2.500 o mesmo conteúdo vira apresentação ao vivo, reunião ou call (ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]]).
+**Duração (aula 72):** baixo ticket e alta consciência, 6 a 25 min; mais comum 25 a 40 min; alto ticket e baixa consciência, 1 a 2 h (webinar ao vivo pode passar de 2 h). Mais curta com público consciente ou autoridade alta. Testar sempre: "quem tem o problema tem tempo". Faixa de ticket: R$ 300 a R$ 2.500 com vídeo de vendas; acima de R$ 2.500 o mesmo conteúdo vira apresentação ao vivo, reunião ou call (ver [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]]).
 
 ## O que cortar
 
@@ -56,7 +56,7 @@ Webinar é a aula introdutória com objetivo de venda. A estrutura é a mesma da
 - **Automático x ao vivo:** o automático vende dormindo; o ao vivo converte mais, mas exige 2 a 3 h por semana. "Ao vivo falso" (gravado apresentado como live): ele considera aceitável se não afirmar que é ao vivo, mas deixa a critério. A oferta no evergreen só aparece depois de 10 a 15 min.
 - **Título e promessa com 3 a 6 bullets:** "Descubra como [resultado] de forma [simples]. Assista e aprenda 3 coisas: (1) como identificar e eliminar [X]; (2) como [método] para [resultado]; (3) o passo a passo sem [dor]".
 
-Funil, calendário, aquecimento, carrinho aberto e pitch de evento: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]].
+Funil, calendário, aquecimento, carrinho aberto e pitch de evento: [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]].
 
 ## Página de vendas (aulas 70, 71)
 
@@ -67,7 +67,7 @@ Funil, calendário, aquecimento, carrinho aberto e pitch de evento: [[cerebros_r
 **Cabeçalho (a seção mais importante, com a de demonstração):**
 - Ticket acima de ~R$ 500: apresentar uma aula ou apresentação gratuita, com bullets de curiosidade do que a pessoa vai aprender, vídeo e botão. O botão de venda pode nem existir antes de a pessoa ver a aula. Perto do botão, 3 itens que quebram as maiores objeções (suporte, garantia ou entregáveis, comunidade).
 - Low ticket (R$ 37 a R$ 199): pode ser mais vendedor e mostrar o preço.
-- Ticket mais alto: omitir o preço na página; só aparece depois da aula ou do pré-checkout (ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]]).
+- Ticket mais alto: omitir o preço na página; só aparece depois da aula ou do pré-checkout (ver [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]]).
 - Bullets com especificidade e curiosidade, não promessa de faturamento: "assista e aprenda 3 coisas: (1) como começar sem perder tempo; (2) uma rotina pensada para o seu pior cenário de tempo; (3) analise comigo 2 casos reais". O termo técnico do nicho funciona como filtro.
 
 **Ordem de seções do exemplo:** cabeçalho, autoridade, depoimentos (com provocação criativa), explicação do método, CTA. Outras seções: para quem é, dores e desejos e como o produto resolve, explicação do método (o KFD), oferta e entregáveis, garantia, provas, objeções, FAQ, suporte, argumentação (estudo, notícia, lógica, pesquisa), comparação com outras soluções, sobre o autor. Adapte à sua matéria-prima: muito depoimento, várias seções; sem autoridade, nada de seção gigante de autoridade; produto visual, mais foto e demonstração.
@@ -92,7 +92,7 @@ Curso de escrita terapêutica: promessa de papel e caneta; público definido por
 
 ## Regra de estrutura para outros formatos
 
-Promessa, para quem é, prova, história, conteúdo, oferta, CTA emocional vale para aula ao vivo, reunião de apresentação, pitch de evento e call de vendas (aulas 72, 78 a 80). Ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]] e [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]].
+Promessa, para quem é, prova, história, conteúdo, oferta, CTA emocional vale para aula ao vivo, reunião de apresentação, pitch de evento e call de vendas (aulas 72, 78 a 80). Ver [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]] e [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]].
 
 ## Cuidados na Participa
 
@@ -102,4 +102,4 @@ Promessa, para quem é, prova, história, conteúdo, oferta, CTA emocional vale 
 - **História:** use casos anonimizados ou a história do método do Dr. Márcio. Tema sensível (morte, herança, briga familiar): tom sóbrio, sem cena de choque.
 - **Webinar:** transparência sobre o formato (gravado não é ao vivo) e sobre a intenção de oferta no fim; a oferta é diagnóstico, não contrato imediato.
 - **Página:** o preço fica fora da página (venda consultiva); formulário só com os campos necessários, com consentimento (LGPD).
-- **Advertorial ou "matéria":** só artigo real, assinado e identificado como publicidade; nunca imitar veículo de imprensa (ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]]).
+- **Advertorial ou "matéria":** só artigo real, assinado e identificado como publicidade; nunca imitar veículo de imprensa (ver [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]]).

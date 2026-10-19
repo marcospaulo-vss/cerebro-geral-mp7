@@ -7,7 +7,7 @@ atualizado: 2026-10-19
 
 # Vendas 1 a 1: SPIN, DEF, SDR e closer
 
-Tudo que acontece depois que o lead levantou a mão: formulário, confirmação, conversa, reunião, objeção, follow-up. Preço alto pede confiança, e confiança vem de conversa (aula 54). Quem chega por pré-checkout ou recuperação de carrinho: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]]. Riscos de pressão, LGPD e promessa: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]].
+Tudo que acontece depois que o lead levantou a mão: formulário, confirmação, conversa, reunião, objeção, follow-up. Preço alto pede confiança, e confiança vem de conversa (aula 54). Quem chega por pré-checkout ou recuperação de carrinho: [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]]. Riscos de pressão, LGPD e promessa: [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## Mapa do processo de ticket alto
 
@@ -16,7 +16,7 @@ Tudo que acontece depois que o lead levantou a mão: formulário, confirmação,
 3. SDR confirma, esquenta e lembra (abaixo).
 4. Closer faz a reunião (DEF, SPIN ou 8 pontos).
 5. Fechamento no fim ou follow-up com data combinada.
-6. Pós-venda e upsell consultivo (ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]]).
+6. Pós-venda e upsell consultivo (ver [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]]).
 
 Decisão de transparência (aula 66): avisar na captura que haverá oferta traz menos leads e mais conversão; esconder a venda traz mais volume e menos conversão. Regra de volume (aula 78): quanto mais lead, mais filtro; com pouco lead, aceite o curioso com um diagnóstico gratuito. Quem está começando: o dono faz as primeiras reuniões, grava, descobre dores e objeções e só depois escreve o roteiro e treina vendedores; para começar bastam 1 SDR e 1 closer (aulas 160, 142).
 
@@ -177,7 +177,7 @@ Estrutura de resposta por objeção: contestado (estudo ou fato), lógica, analo
 - "Não sei se consigo": é insegurança; use casos de pessoas parecidas.
 - Objeção secundária (aula 74): resolva com ferramenta gratuita ("não sei o que vender") e só então volte ao dinheiro ("como você levantaria o valor? quem pode te apoiar?").
 
-Onde reaproveitar as respostas: página de vendas, conteúdo ("principais perguntas sobre X"), live com pós-pitch só de perguntas, e-mail, remarketing, WhatsApp. Banco de ideias de objeção em formato de Reels: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]].
+Onde reaproveitar as respostas: página de vendas, conteúdo ("principais perguntas sobre X"), live com pós-pitch só de perguntas, e-mail, remarketing, WhatsApp. Banco de ideias de objeção em formato de Reels: [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias]].
 
 ## Follow-up
 
@@ -188,7 +188,7 @@ Onde reaproveitar as respostas: página de vendas, conteúdo ("principais pergun
 - Recuperação de quem abandonou o formulário ou foi desqualificado (aula 142): ligar e mandar mensagem ("você preencheu o formulário para uma sessão estratégica; antes de seguirmos, gostaria de entender melhor a sua realidade"); acima do corte, agendar; abaixo, perguntar se consegue investir o mínimo; se não, despedida educada e material gratuito.
 - Lista antiga via API oficial (aula 142): em um teste, 1.000 disparos geraram 44 respostas, 17 reuniões e 4 vendas, a cerca de R$ 90 por venda (autodeclarado, duvidoso).
 - Checagem humana antes de qualquer disparo em massa: link, template, número e lista (aula 123).
-- Depois da recusa explícita, e só depois do follow-up do closer, entra o downsell ([[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]]).
+- Depois da recusa explícita, e só depois do follow-up do closer, entra o downsell ([[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]]).
 
 ## Social selling (rotina de 5 passos, aula 142)
 
@@ -197,7 +197,7 @@ Onde reaproveitar as respostas: página de vendas, conteúdo ("principais pergun
 3. Visita sincera: escolher perfis com potencial e comentar um post ou story específico.
 4. Stories 3 vezes por semana com enquete e depoimento; quem vota é abordado ("vi que você votou X, me conta sua maior dificuldade").
 5. Closer e social seller trocam informação de leads quentes.
-Cuidado: deixe claro quem está falando; a ambiguidade citada na aula é arriscada em serviço regulado. Para o CTA por palavra-chave no direct, ver Stories em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]].
+Cuidado: deixe claro quem está falando; a ambiguidade citada na aula é arriscada em serviço regulado. Para o CTA por palavra-chave no direct, ver Stories em [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias]].
 
 ## Estrutura do time
 
@@ -243,5 +243,5 @@ Mensagem genérica de template não funciona. Personalize com algo real; use pon
 - Misturar MQL e SQL.
 - Falar o preço e continuar falando.
 - Script só racional.
-- Ultimato e "só hoje" quando não é verdade (ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]]).
+- Ultimato e "só hoje" quando não é verdade (ver [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]]).
 - Otimizar por agendamento em vez de por venda.

@@ -25,22 +25,22 @@ atualizado: 2026-10-19
 | ----- | ---- |
 | Saber o que dá para usar na venda de holding | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa]] |
 | Achar uma aula pelo tema | [[cerebros_referencias/Leandro_Ladeira/notas_curso/00-mapa-das-aulas]] |
-| Uma técnica pronta (como fazer, modelo, quando usar) | `frameworks_copy/` (lista abaixo) |
+| Uma técnica pronta (como fazer, modelo, quando usar) | `frameworks/` (lista abaixo) |
 | O resumo de um módulo, aula por aula | `notas_curso/` (lista abaixo) |
 | A fala integral de uma aula | [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026]] |
 
 ## Frameworks (a técnica, por tema)
 
-- `frameworks_copy/01-visao-e-persuasao.md`: persuasão, Blair Warren, gatilhos, mecanismo único, KFD, avatar, quebra de objeção.
-- `frameworks_copy/02-anuncios-e-ganchos.md`: funil de 4 anúncios, mandala, filtro de copy, remarketing.
-- `frameworks_copy/03-vsl-e-aula-de-vendas.md`: VSL, webinar, página de vendas e de captura.
-- `frameworks_copy/04-email.md`: e-mail, sequência de isca digital, e-mails de pico.
-- `frameworks_copy/05-whatsapp-e-pre-checkout.md`: anúncio para conversa, SPIN no chat, pré-checkout, recuperação.
-- `frameworks_copy/06-vendas-1a1-spin-e-sdr.md`: SDR e closer, método DEF, reunião de 8 pontos, follow-up, métricas.
-- `frameworks_copy/07-pico-webinario-carrinho.md`: picos de venda, webinário, eventos, carrinho.
-- `frameworks_copy/08-ofertas-bump-upsell-downsell.md`: bump, upsell, downsell, esteira, recorrência, garantia, pós-venda.
-- `frameworks_copy/09-conteudo-hooks-historias.md`: Instagram, YouTube, TikTok, ganchos, histórias.
-- `frameworks_copy/10-checklists-e-limites.md`: checklists e limites éticos e legais (o que não usar).
+- `frameworks/01-visao-e-persuasao.md`: persuasão, Blair Warren, gatilhos, mecanismo único, KFD, avatar, quebra de objeção.
+- `frameworks/02-anuncios-e-ganchos.md`: funil de 4 anúncios, mandala, filtro de copy, remarketing.
+- `frameworks/03-vsl-e-aula-de-vendas.md`: VSL, webinar, página de vendas e de captura.
+- `frameworks/04-email.md`: e-mail, sequência de isca digital, e-mails de pico.
+- `frameworks/05-whatsapp-e-pre-checkout.md`: anúncio para conversa, SPIN no chat, pré-checkout, recuperação.
+- `frameworks/06-vendas-1a1-spin-e-sdr.md`: SDR e closer, método DEF, reunião de 8 pontos, follow-up, métricas.
+- `frameworks/07-pico-webinario-carrinho.md`: picos de venda, webinário, eventos, carrinho.
+- `frameworks/08-ofertas-bump-upsell-downsell.md`: bump, upsell, downsell, esteira, recorrência, garantia, pós-venda.
+- `frameworks/09-conteudo-hooks-historias.md`: Instagram, YouTube, TikTok, ganchos, histórias.
+- `frameworks/10-checklists-e-limites.md`: checklists e limites éticos e legais (o que não usar).
 
 ## Notas por módulo (o que cada aula ensina)
 
@@ -57,5 +57,5 @@ Quando for redigir ou estruturar com base no Ladeira:
 
 - **Tom de voz:** informal, honesto até doer, quebra de objeção frontal, histórias de fracasso real antes do sucesso.
 - **Estruturas:** VSLs curtas, anúncios nativos que parecem stories comuns e scripts de WhatsApp de alta conversão.
-- **Cuidado na Participa:** holding é serviço jurídico e contábil, de ticket alto e consultivo. Não vale o que é de infoproduto (escassez falsa, advertorial que imita notícia, medo, promessa de economia). Os limites estão em `frameworks_copy/10-checklists-e-limites.md`.
+- **Cuidado na Participa:** holding é serviço jurídico e contábil, de ticket alto e consultivo. Não vale o que é de infoproduto (escassez falsa, advertorial que imita notícia, medo, promessa de economia). Os limites estão em `frameworks/10-checklists-e-limites.md`.
 - Já aplicado em mensagens: [[mensageria/copy-ladeira-aplicada]].

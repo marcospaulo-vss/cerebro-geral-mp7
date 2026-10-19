@@ -60,7 +60,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
   - Cerca de 6 h depois: "Ainda não consegui seu retorno. Se não for possível, sem problema, só me avise para eu reagendar. Se não houver confirmação, vou liberar o horário."
   - Dia da reunião, pela manhã e 1 h antes: link, duração, quem participa, e o que separar (matrículas ou lista de bens, se for o caso).
 - **Cuidado.** O ultimato "reunião cancelada, valor só para hoje" do curso é pressão; usar só a parte de liberar o horário. Cada toque é um por vez, com template aprovado fora da janela de 24 h.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]], [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/12-palestras-e-bonus]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]], [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/12-palestras-e-bonus]].
 - **Métrica de piso do curso (duvidoso como referência):** comparecimento acima de 85%, cancelamento por falta de confirmação até 15% (aula 142). Medir a própria base antes de usar como meta.
 
 ### 2.2 Recuo estratégico, perguntas e pergunta de ouro (DEF, aula 148)
@@ -72,7 +72,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
   - Motivação: "O que fez você procurar isso agora?"
   - Impeditivos: "Quem decide junto com você? Já conversou com advogado ou contador?"
 - **Pergunta de ouro.** "O que precisa acontecer para você, lá na frente, achar que foi uma ótima decisão ter organizado isso?"
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]]. Conferir no playbook do CRM (`comercial_playbook_buscar`) antes de virar roteiro oficial; o playbook é a fonte.
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]]. Conferir no playbook do CRM (`comercial_playbook_buscar`) antes de virar roteiro oficial; o playbook é a fonte.
 - **Aula.** 148.
 
 ### 2.3 SPIN no WhatsApp e na reunião (aulas 75, 78, 142, 54)
@@ -92,7 +92,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Modelo de pergunta reflexiva.** "Entendo, é uma decisão importante. Dos pontos que conversamos, qual deles te deixa mais inseguro a ponto de precisar pensar mais?"
 - **Objeção "preciso falar com cônjuge ou sócio".** Deveria ter aparecido na descoberta ("quem decide junto?"). Se aparecer no fim, propor nova reunião com os dois antes de falar de investimento.
 - **Preço.** Distinguir "está caro" (valor percebido) de "não tenho como investir" (orçamento). No segundo, perguntar quanto o lead imaginava e trabalhar a diferença: condição de pagamento antes de qualquer abatimento, e só com autorização da casa.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda]].
 
 ### 2.5 Funil de sessão estratégica com formulário qualificador (aulas 66, 142, 160)
 - **O que é.** O anúncio vende uma conversa de diagnóstico, não o contrato. Formulário com uma pergunta por tela. Quem não tem o perfil recebe material e fica na nutrição. Agenda curta (o curso mostra só 2 dias à frente).
@@ -108,7 +108,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Ponto central.** Alinhar logo no início: "vamos entender seu caso, mostrar o que faz sentido e, no final, se couber, apresento a proposta." O lead não é surpreendido.
 - **Ferramenta de diagnóstico.** 10 perguntas em que o próprio cliente se dá nota de 0 a 10 (clareza do patrimônio, imóveis no CPF, regime de bens, empresas, testamento ou doação, conflito familiar etc.). Quem percebe a lacuna é o cliente, não o vendedor. O curso diz que isso elevou a conversão em cerca de 50% (duvidoso).
 - **Cuidado.** O resultado do diagnóstico não é parecer jurídico; sem responsável técnico, é só mapa de perguntas.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]].
 
 ### 2.7 MQL x SQL, primeiro toque rápido e cadência de 6 a 12 (aulas 50, 148, 142, 160)
 - **O que é.** Só lead com intenção declarada (SQL) entra na cadência do SDR e do closer; base fria (MQL) fica na régua. Primeiro toque até 10 a 15 min depois do pedido. Depois, 6 a 12 toques por canal, cada um com ângulo diferente.
@@ -116,7 +116,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Primeira mensagem (só abre conversa).** "Oi, [nome], aqui é [vendedor], da Participa. Vi que você pediu informações sobre holding familiar, foi isso mesmo?"
 - **Ângulos da cadência.** Dúvida mais comum; caso anonimizado; objeção de custo; explicação do processo em etapas; convite à conversa; conteúdo; check-in aberto (ver seção 3.2, pós-venda).
 - **Cuidado.** Teto de toques e opt-out seguem as regras da casa em [[mensageria/CONTEXT]]; 6 a 12 é referência do curso, não meta. Comprador ou quem pediu para parar sai da cadência por tag.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]].
 
 ### 2.8 Lista de objeções e as 6 formas de quebrar (aula 74)
 - **O que é.** Levantar as objeções reais e responder cada uma com um tipo de argumento: reforçar o desejo, lógica, prova, história, analogia, exemplo com consequência.
@@ -124,7 +124,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Objeções típicas de holding (para montar a tabela).** "É só para quem é muito rico", "meu contador disse que não precisa", "vou esperar", "minha família não vai aceitar", "tenho medo de perder o controle", "já tenho testamento", "custa caro".
 - **Modelo de resposta com analogia (sem prometer resultado).** "Seguro a gente contrata antes do imprevisto, não depois. Planejar sucessão segue a mesma lógica: depois que acontece, as opções diminuem."
 - **Cuidado.** Pergunta incisiva ("você quer mesmo?") funciona com certos perfis e soa agressiva em tema familiar; usar a versão suave.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/notas_curso/07-redacao-publicitaria]], [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/notas_curso/07-redacao-publicitaria]], [[cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao]].
 
 ### 2.9 Filtro de copy (aulas 159, 69, 71)
 - **O que é.** Abrir a peça com algo que só o público certo entende: ambiente, objetos, palavras, frases e som. Evita clique de curioso, que custa dinheiro e não compra.
@@ -134,7 +134,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
   - Parceiro: "Contador e advogado: se seu cliente tem patrimônio e ainda não ouviu falar em holding, isto pode ajudar."
 - **Objetos e palavras que sinalizam o público.** Matrícula, escritura, certidão, planilha de aluguéis, contrato social; ITCMD, usufruto, inventário, integralização.
 - **Cuidado.** Jargão filtra advogado e contador, mas afasta leigo. Para o cliente final, usar a linguagem dele.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]].
 
 ### 2.10 Urgências ocultas (aulas 32, 22)
 - **O que é.** Dúvidas, dores, desejos e assuntos vizinhos que a pessoa procura antes de pensar na solução. Prioridade por duas colunas: volume de busca e conversão. Tema com pouca busca e dor grande costuma converter mais.
@@ -144,7 +144,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
   - Assuntos vizinhos: doação em vida, usufruto, testamento, cláusulas de incomunicabilidade, reforma tributária.
 - **Uso.** Um anúncio por urgência, um Reel, um vídeo, uma abertura de WhatsApp, uma pauta de live. Mostrar o problema antes da solução (aula 22).
 - **Cuidado.** Dica jurídica ou tributária só publicada depois de revisão do especialista.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias]].
 
 ### 2.11 Mandala de anúncios e sprint de ideias (aulas 51, 69, 139, 140, 153 a 158)
 - **O que é.** Quatro camadas rodando ao mesmo tempo, cada uma gerando público para a seguinte: descoberta (frio, vídeo de valor sem venda), relacionamento (aula e caso, quem viu parte do vídeo), conversão (oferta da conversa) e remarketing (quem visitou e não agendou). Cada peça é de oportunidade, urgência oculta ou prontidão.
@@ -152,7 +152,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Regra de proporção.** Poucas ideias de oportunidade (muito público, converte pouco), mais de urgência oculta e de prontidão. Em descoberta não se faz peça de prontidão. Divisão de verba citada: 70% conversão, 15% descoberta, 10% relacionamento, 5% remarketing, não fixa (aula 150; duvidoso).
 - **Formato da planilha de peças.** Ideia interna, título, descrição, bullets do discurso (não script palavra por palavra), formato (1, 2 ou 5 min, carrossel), canal, objetivo (visualização de 70%, seguidor, clique, lead).
 - **Cuidado.** Anúncio de holding passa por revisão de publicidade profissional antes de subir.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/08-trafego-pago]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/08-trafego-pago]].
 
 ### 2.12 Mecanismo único: Quadro, Furadeira, Decorado (aulas 28, 29)
 - **O que é.** O cliente compra a combinação de três coisas: o resultado desejado (Quadro), o método que o torna plausível (Furadeira) e o benefício emocional (Decorado). O que diferencia em mercado saturado é o método nomeado, com 4 a 7 etapas, e uma eficiência dominante (mais seguro, mais rápido, menos burocrático).
@@ -163,14 +163,14 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Seis maneiras de estruturar o método (aula 29) úteis aqui.** Enquadramento (3 a 4 perfis de família com nome e questionário), lógica condicional ("se patrimônio concentrado em imóveis, então..."), lista ("os N pontos de uma holding bem feita"), fases, imprevistos (cada objeção vira bônus ou módulo) e dinâmica de entrega (ritual de acompanhamento anual).
 - **Mensagem curta em 3 camadas.** "Quem tem imóveis e quer [resultado] costuma resolver com [método em 1 frase]. O que muda na prática é [sentimento]."
 - **Cuidado.** Não prometer ganho nem economia; "não criar método baseado em mentira" é aviso do próprio curso (aula 29).
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto]], [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto]], [[cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao]].
 
 ### 2.13 Palavra-chave no direct e Reels de pergunta e resposta (aulas 116, 113, 114)
 - **O que é.** CTA que pede uma palavra ("comente HOLDING") dispara conversa que o SDR conduz com perguntas de qualificação. Reel diário respondendo uma pergunta real da audiência, ou diálogo entre dúvida e resposta que quebra uma objeção.
 - **Modelo de CTA.** "Se quiser entender se faz sentido para a sua família, comente HOLDING que eu te chamo."
 - **Modelo de Reel (30 a 45 s).** Pergunta lida; resposta em linguagem simples; ressalva "cada caso é um caso"; convite.
 - **Cuidado.** Resposta pública não é consultoria individual. Respostas jurídicas ou tributárias são revisadas. Origem do lead gravada na tag ou campo de origem do CRM.
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/09-conteudo]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/09-conteudo]].
 
 ### 2.14 Verificador de número oficial anti-golpe (aulas 42, 44, 136, 138)
 - **O que é.** Página simples em que a pessoa digita o número que a contatou e vê se pertence a um consultor oficial. Nasceu como defesa contra golpe com número clonado.
@@ -429,15 +429,15 @@ Ordem sugerida: 1, 2, 3 e 4 primeiro (custo zero); depois 5, 6, 7 e 12; depois 8
 
 | Preciso de | Ler |
 |---|---|
-| Passo a passo de venda 1 a 1 | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]] |
-| WhatsApp, pré-checkout, recuperação | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]] |
-| Anúncios e ganchos | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]] |
-| Visão e persuasão | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao]] |
-| VSL e aula de vendas | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas]] |
-| E-mail | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email]] |
-| Pico, webinário, carrinho | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]] |
-| Oferta, bump, upsell, downsell | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]] |
-| Conteúdo, hooks, histórias | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]] |
-| Checklists e limites | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]] |
+| Passo a passo de venda 1 a 1 | [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]] |
+| WhatsApp, pré-checkout, recuperação | [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]] |
+| Anúncios e ganchos | [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]] |
+| Visão e persuasão | [[cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao]] |
+| VSL e aula de vendas | [[cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas]] |
+| E-mail | [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email]] |
+| Pico, webinário, carrinho | [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]] |
+| Oferta, bump, upsell, downsell | [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]] |
+| Conteúdo, hooks, histórias | [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias]] |
+| Checklists e limites | [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]] |
 | Resumo de módulo | `notas_curso/03-introducao` a `12-palestras-e-bonus`, na mesma pasta |
 | Mapa de todas as aulas | [[cerebros_referencias/Leandro_Ladeira/notas_curso/00-mapa-das-aulas]] |

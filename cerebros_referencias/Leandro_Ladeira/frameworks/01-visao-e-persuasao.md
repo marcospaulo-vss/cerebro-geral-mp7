@@ -37,7 +37,7 @@ As pessoas fazem muito por quem: (1) as encoraja a sonhar, (2) as ajuda a justif
 | Confirmar suspeitas | o leitor já desconfia de X e a copy valida | só com fato verificado |
 | Atacar inimigos | inimigo comum: inflação, burocracia, "o sistema", mídia, conformismo | só inimigo abstrato |
 
-Os exemplos analisados na aula (um relatório alarmista sobre o futuro do país e uma carta clássica de jornal financeiro) usam medo, teoria conspiratória e inimigo concreto. Servem para entender a mecânica, não para imitar. Ver "Cuidados na Participa" abaixo e [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]].
+Os exemplos analisados na aula (um relatório alarmista sobre o futuro do país e uma carta clássica de jornal financeiro) usam medo, teoria conspiratória e inimigo concreto. Servem para entender a mecânica, não para imitar. Ver "Cuidados na Participa" abaixo e [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## Gatilhos mentais citados
 
@@ -98,7 +98,7 @@ Base: "apaixone-se pelo problema, não pela solução". Eficácia é cumprir a p
 
 Nomeação: acrônimo, sigla, nome do autor ou nome de benefício; "no início todo nome parece ruim, não paralise". Desenhe o método (diagrama "jeito normal x jeito do método"). Escada: dado, informação, conhecimento, insight, sabedoria (curso comum entrega conhecimento; método, insight; mentoria, sabedoria).
 
-Vantagens do método nomeado: descomoditiza, gera autoralidade (as pessoas citam o nome), memorabilidade, sensação de progresso, replicabilidade, aplicabilidade e ângulo único. Quebra objeção "com elegância": o método já explica por que funciona. Aviso final do próprio autor: não crie método baseado em mentira. Uso em vídeo de vendas: ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas]].
+Vantagens do método nomeado: descomoditiza, gera autoralidade (as pessoas citam o nome), memorabilidade, sensação de progresso, replicabilidade, aplicabilidade e ângulo único. Quebra objeção "com elegância": o método já explica por que funciona. Aviso final do próprio autor: não crie método baseado em mentira. Uso em vídeo de vendas: ver [[cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas]].
 
 ## Para quem escrever (aulas 22, 27)
 
@@ -108,7 +108,7 @@ Vantagens do método nomeado: descomoditiza, gera autoralidade (as pessoas citam
 - **Teoria dos baldes:** categorias de comprador, cada uma com comunicação própria; abra e feche baldes por fase.
 - **Para quem NÃO é:** dizer também filtra e comunica. Evite "para quem quer viver bem" (vazio).
 - **B2B x B2C:** deixe claro no primeiro olhar se fala com o profissional ou com o consumidor final.
-- **Grau de consciência:** alta (a demanda existe, venda rápida, concorrência por preço) x baixa (pouca concorrência, mas exige educar). Em baixa consciência, "mostre o problema antes da solução" e anuncie pela dor que a pessoa já pesquisa. Ver "urgência oculta" em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]].
+- **Grau de consciência:** alta (a demanda existe, venda rápida, concorrência por preço) x baixa (pouca concorrência, mas exige educar). Em baixa consciência, "mostre o problema antes da solução" e anuncie pela dor que a pessoa já pesquisa. Ver "urgência oculta" em [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]].
 
 ## Quebra de objeção (aula 74)
 
@@ -125,11 +125,11 @@ Objeção é uma crença que impede a compra; quebrar é mudar o sistema de cren
 5. **Analogia ou metáfora:** "quando quer emagrecer, primeiro emagrece e depois procura o personal?"; "com vazamento em casa, você diz que não tem tempo?".
 6. **Exemplificação e consequência:** caso real e custo de não agir.
 
-Estrutura de resposta por objeção: contestado (fato), lógica, analogia, exemplo real, valor ou custo de não agir, consequência. Objeções comuns: sem tempo, sem dinheiro, "não funciona para o meu caso", "já tentei", medo de perder dinheiro, "vou esperar". Cada uma vira um conteúdo próprio (vídeo, post, resposta de WhatsApp). Reuse as respostas numa aula "principais perguntas sobre X". No 1 a 1, ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]].
+Estrutura de resposta por objeção: contestado (fato), lógica, analogia, exemplo real, valor ou custo de não agir, consequência. Objeções comuns: sem tempo, sem dinheiro, "não funciona para o meu caso", "já tentei", medo de perder dinheiro, "vou esperar". Cada uma vira um conteúdo próprio (vídeo, post, resposta de WhatsApp). Reuse as respostas numa aula "principais perguntas sobre X". No 1 a 1, ver [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]].
 
 ## Preço dentro da copy
 
-Preço é posicionamento: entre dois cursos, o de preço mais alto tende a parecer melhor. Ancoragem ("de R$ X por R$ Y", "menos de R$ 1 por dia") e divisão de valor entram na argumentação. Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]].
+Preço é posicionamento: entre dois cursos, o de preço mais alto tende a parecer melhor. Ancoragem ("de R$ X por R$ Y", "menos de R$ 1 por dia") e divisão de valor entram na argumentação. Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]].
 
 ## Cuidados na Participa
 

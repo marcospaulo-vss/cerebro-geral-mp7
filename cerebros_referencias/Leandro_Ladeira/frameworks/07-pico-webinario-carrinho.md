@@ -7,7 +7,7 @@ atualizado: 2026-10-19
 
 # Pico de vendas, webinário, eventos e carrinho aberto
 
-O pico é a forma síncrona de vender: todos recebem ao mesmo tempo, com data de início e fim. Estrutura do roteiro da aula/VSL: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas]]. E-mails: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email]]. Configuração de campanhas e públicos do pico: `notas_curso/08-trafego-pago`. Limites de urgência e escassez: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]].
+O pico é a forma síncrona de vender: todos recebem ao mesmo tempo, com data de início e fim. Estrutura do roteiro da aula/VSL: [[cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas]]. E-mails: [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email]]. Configuração de campanhas e públicos do pico: `notas_curso/08-trafego-pago`. Limites de urgência e escassez: [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## O que é e por que usar
 
@@ -62,7 +62,7 @@ Tema de cada live do fechado (aula 59): 1 abrir a oportunidade, 2 amplificar (po
 5. Apresentação da oferta completa.
 6. Antecipação de objeções.
 7. Ancoragem de preço.
-8. Garantia (ver política em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]]).
+8. Garantia (ver política em [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]]).
 9. Bônus com prazo (consultoria, curso complementar, acompanhamento, grupo VIP, material exclusivo, em geral por 7 dias).
 10. Urgência e CTA emocional.
 
@@ -122,7 +122,7 @@ Vários webinários em paralelo (temas e horários diferentes, mesmo produto) se
 
 ## Lives de venda e aulas recorrentes
 
-Live recorrente (por tema, entrevista, consultoria) é relacionamento que alimenta o pico: ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]]. Antes de um pico, o autor faz 4 sábados de lives por tema. Pós-pitch em live: continue respondendo enquanto houver gente; duas horas só de perguntas podem ser duas horas de compra (aula 74).
+Live recorrente (por tema, entrevista, consultoria) é relacionamento que alimenta o pico: ver [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias]]. Antes de um pico, o autor faz 4 sábados de lives por tema. Pós-pitch em live: continue respondendo enquanto houver gente; duas horas só de perguntas podem ser duas horas de compra (aula 74).
 
 ## Eventos de venda (aulas 40, 79, 80, 81, 145)
 

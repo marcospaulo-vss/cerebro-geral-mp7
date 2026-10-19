@@ -7,7 +7,7 @@ atualizado: 2026-10-19
 
 # Conteúdo orgânico, ganchos e histórias
 
-Conteúdo reduz o CAC no longo prazo, mas só depois de ter produto, funil e tráfego prontos; sem algo à venda e sem funil, não faz sentido (aulas 104, 114, 117). Anúncios, filtro de copy e mandala de criativos: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]]. Riscos de depoimento, caso real e publicidade regulada: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]].
+Conteúdo reduz o CAC no longo prazo, mas só depois de ter produto, funil e tráfego prontos; sem algo à venda e sem funil, não faz sentido (aulas 104, 114, 117). Anúncios, filtro de copy e mandala de criativos: [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos]]. Riscos de depoimento, caso real e publicidade regulada: [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## Função de cada formato (aula 104)
 
@@ -136,7 +136,7 @@ Funil de baixo custo: reaproveite o vídeo do Instagram. Seguidores quase não c
 
 ## Newsletter (aula 145)
 
-Trate como produto, não como canal de marketing. Uma vez por semana, três elementos: uma dor semanal do público (peça a um agente de urgência oculta as 50 maiores dores), uma história (sua ou de cliente) e um CTA único. Meta: 10 leads qualificados por edição. O relato de assunto de uma palavra ("oi") vencer até e-mail sem assunto é de um caso só (duvidoso): teste antes e cuide da confiança em ticket alto. Mais: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email]].
+Trate como produto, não como canal de marketing. Uma vez por semana, três elementos: uma dor semanal do público (peça a um agente de urgência oculta as 50 maiores dores), uma história (sua ou de cliente) e um CTA único. Meta: 10 leads qualificados por edição. O relato de assunto de uma palavra ("oi") vencer até e-mail sem assunto é de um caso só (duvidoso): teste antes e cuide da confiança em ticket alto. Mais: [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email]].
 
 ## Pautas: urgências ocultas, dúvidas e pesquisa
 

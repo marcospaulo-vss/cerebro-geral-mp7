@@ -23,7 +23,7 @@ Entrega ao que se enviou, sem algoritmo; segmentação por comportamento; a list
 | Temas | possível mais de um, com moderação | foco único |
 | Tom | estruturado | direto e objetivo |
 
-Decisão rápida dele: conteúdo longo, vários temas ou formatação rica vai por e-mail; comunicação direta e objetiva vai por WhatsApp. Se o WhatsApp precisar ser longo, mande curto mais link para uma página. Mensagem automática no WhatsApp deve avisar que não é para responder (aula 76). Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]].
+Decisão rápida dele: conteúdo longo, vários temas ou formatação rica vai por e-mail; comunicação direta e objetiva vai por WhatsApp. Se o WhatsApp precisar ser longo, mande curto mais link para uma página. Mensagem automática no WhatsApp deve avisar que não é para responder (aula 76). Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]].
 
 ## Regras de escrita
 
@@ -70,11 +70,11 @@ O primeiro e-mail pede resposta (opinião) para melhorar a entrega. Quem não co
 
 ### Sequência padrão de 7 e-mails (fluxo assíncrono, 14 dias)
 
-Dia 0 boas-vindas e entrega; dia 2 conteúdo sobre o problema; dia 4 caso ou história; dia 6 objeções; dia 8 apresentação suave do produto; dia 10 urgência ou escassez; dia 14 última chance e redirecionamento para produto menor (downsell, ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]]).
+Dia 0 boas-vindas e entrega; dia 2 conteúdo sobre o problema; dia 4 caso ou história; dia 6 objeções; dia 8 apresentação suave do produto; dia 10 urgência ou escassez; dia 14 última chance e redirecionamento para produto menor (downsell, ver [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]]).
 
 ### Pico de vendas (evento gratuito mais carrinho) (aula 76)
 
-Calendário e estratégia em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]]. Os e-mails:
+Calendário e estratégia em [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]]. Os e-mails:
 
 1. **Convite (broadcast):** até ~5 para a lista toda; mais que isso soa spam.
 2. **Confirmação (automação):** urgência crescente. "Detectamos que você se inscreveu mas ainda não confirmou sua presença. Se não confirmar, não receberá o link das aulas no grupo." Reforço 24 h depois, com abordagem emocional ("seria uma pena perder isso por causa de um clique").
@@ -97,7 +97,7 @@ Semanal, com três elementos: uma **dor** do público (use as maiores dores leva
 
 ### Recuperação de venda por e-mail
 
-Linha do tempo em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]]. Dica da aula 125: follow-up que repete o mesmo texto não funciona; cada contato traz algo novo (caso, número, conteúdo, PDF).
+Linha do tempo em [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]]. Dica da aula 125: follow-up que repete o mesmo texto não funciona; cada contato traz algo novo (caso, número, conteúdo, PDF).
 
 ## Métricas que ele mede
 

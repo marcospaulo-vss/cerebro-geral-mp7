@@ -7,7 +7,7 @@ atualizado: 2026-10-19
 
 # Oferta, bump, upsell, downsell, esteira e pós-venda
 
-Venda para quem já comprou custa menos que adquirir cliente novo, mas não é de graça: também se anuncia, manda e-mail, WhatsApp e remarketing (aula 61). Regra de ordem: sem produto principal vendendo não há o que ampliar ("zero vezes zero é zero", aula 84). Implemente um projeto por semana e uma coisa de cada vez (aulas 61, 64). Limites de desconto, escassez e garantia: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]].
+Venda para quem já comprou custa menos que adquirir cliente novo, mas não é de graça: também se anuncia, manda e-mail, WhatsApp e remarketing (aula 61). Regra de ordem: sem produto principal vendendo não há o que ampliar ("zero vezes zero é zero", aula 84). Implemente um projeto por semana e uma coisa de cada vez (aulas 61, 64). Limites de desconto, escassez e garantia: [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## Os três momentos
 

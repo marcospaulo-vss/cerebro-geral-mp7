@@ -30,4 +30,4 @@ Voltar para [[cursos/CONTEXT]].
 | Formação - Promova Web (Luiz Eduardo Fonseca) | em processamento (462 aulas em vídeo, 49.57 GB, 91.4h); 6 frameworks e notas aplicados no cérebro de referência | 2026-10-19 | [[cursos/formacao-promova-web/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
-Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].
+Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].

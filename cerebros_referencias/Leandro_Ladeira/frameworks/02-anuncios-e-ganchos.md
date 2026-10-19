@@ -17,7 +17,7 @@ Nos três pilares de um bom anúncio de conversão, a pessoa precisa de **famili
 
 ## Funil de 4 tipos de anúncio (e 5 fases)
 
-A aula 93 acrescenta uma quinta fase, a recuperação (quem tentou comprar e abandonou), que é feita por telefone, atendente ou IA, não por anúncio. Ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]].
+A aula 93 acrescenta uma quinta fase, a recuperação (quem tentou comprar e abandonou), que é feita por telefone, atendente ou IA, não por anúncio. Ver [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout]].
 
 | Fase | Objetivo | Público | Otimização | CTA |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@ Detalhe de tela muda; o que persiste (aulas 92, 94 a 100, 139, 140, 150):
 
 - **Públicos por temperatura:** super quente (visitou a página de vendas, cadastrou na live), quente (isca, lista de e-mail, vídeo 75%), morno (engajou no Instagram e Facebook), frio (lookalike 1%, 3%, interesses, aberto). Cada nível exclui os anteriores e sempre exclui clientes. Prefira públicos pequenos e quentes.
 - **Combos de vídeo:** "combo de descoberta" (quem viu 50% a 75% dos vídeos da etapa, até 365 dias) alimenta o relacionamento; o combo de relacionamento alimenta a conversão. Exclua quem viu 25% do próprio criativo para o vídeo seguinte entrar.
-- **Perpétuo x pico:** no perpétuo, uma campanha com conjuntos por temperatura; no pico, uma campanha por temperatura (prazo e orçamento). Captação de lead para pico mira a conversão personalizada da página de obrigado e exclui quem já se cadastrou (aula 98). Cascata por aula: cada campanha anuncia a quem cumpriu a etapa anterior e exclui quem já viu (aula 99). Ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]].
+- **Perpétuo x pico:** no perpétuo, uma campanha com conjuntos por temperatura; no pico, uma campanha por temperatura (prazo e orçamento). Captação de lead para pico mira a conversão personalizada da página de obrigado e exclui quem já se cadastrou (aula 98). Cascata por aula: cada campanha anuncia a quem cumpriu a etapa anterior e exclui quem já viu (aula 99). Ver [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]].
 - **Nomenclatura:** campanha, conjunto e anúncio com padrão fixo e ID do criativo igual na planilha e no gerenciador. Use a publicação existente nos conjuntos para concentrar prova social.
 - **Estrutura enxuta:** 1 campanha, 2 a 3 conjuntos, 3 criativos cada; não diluir verba. Orçamento a partir de ~R$ 15 a 30/dia por conjunto (referência de infoproduto, duvidoso para ticket alto).
 - **Regras de otimização:** CPA aceitável até ~50% do preço do produto (regra dele, duvidoso fora de infoproduto); campanha que vende no CPA não se mexe; antes de mudar, gaste ao menos o CPA ideal; ajuste de +20 a 30% quando bom e -20 a 30% quando ruim, no máximo uma ou duas vezes por semana; desligue criativo muito ruim; escale com validação de 5 a 7 dias.

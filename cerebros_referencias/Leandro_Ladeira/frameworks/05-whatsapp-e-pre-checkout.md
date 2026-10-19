@@ -7,7 +7,7 @@ atualizado: 2026-10-19
 
 # WhatsApp, pré-checkout e recuperação
 
-Origem: apostilas e aulas em vídeo (números entre parênteses são as aulas). Número de resultado do autor sem fonte vai marcado "(duvidoso)". A reunião de vendas, o closer, o SDR e o DEF estão em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]]; aqui fica o texto de WhatsApp.
+Origem: apostilas e aulas em vídeo (números entre parênteses são as aulas). Número de resultado do autor sem fonte vai marcado "(duvidoso)". A reunião de vendas, o closer, o SDR e o DEF estão em [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]]; aqui fica o texto de WhatsApp.
 
 ## Regras de texto no WhatsApp
 
@@ -53,15 +53,15 @@ Quanto mais o cliente fala, mais percebe que precisa comprar. Objeção pontual:
 
 Formulário antes do checkout com nome, e-mail e WhatsApp (interesse opcional). Por quê: guarda o contato de quem não comprou para recuperar, qualifica lead quente e abre contato direto. Recomendado acima de R$ 97 e útil até em low ticket; serve para tudo, talvez exceto produto de R$ 37 (aula 67). Tag de cliente no CRM e no público do Facebook (exclusão) para quem compra.
 
-- Para produtos acima de R$ 300, o curso esconde o preço na página; o preço só aparece depois do formulário, o que garante o contato. Avaliar com cuidado (ver [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]]).
-- Formulário qualificador de venda consultiva: uma pergunta por tela (telefone logo na segunda, para recuperar quem abandonar), pergunta desqualificatória, pergunta de faixa, "tem sócio?" (antecipa "preciso falar com meu sócio"). Detalhe do roteamento em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]].
+- Para produtos acima de R$ 300, o curso esconde o preço na página; o preço só aparece depois do formulário, o que garante o contato. Avaliar com cuidado (ver [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]]).
+- Formulário qualificador de venda consultiva: uma pergunta por tela (telefone logo na segunda, para recuperar quem abandonar), pergunta desqualificatória, pergunta de faixa, "tem sócio?" (antecipa "preciso falar com meu sócio"). Detalhe do roteamento em [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]].
 - Pop-up de checkout também captura quem abandona no celular (aula 148).
 - Taxa de referência do curso (autodeclarada): visita para checkout ≥ 15% sem pré-checkout, ~10% com (aula 150).
 
 ## Recuperação de venda (aulas 50, 148)
 
 - Início do follow-up cerca de 15 minutos após o cadastro; primeira mensagem curta só para abrir a sessão pela API oficial ("Oi [nome], aqui é [vendedor], da [empresa]. Vi que você acabou de acessar o nosso site, foi isso mesmo?") até 10 minutos depois; 6 a 12 tentativas por WhatsApp e 6 a 12 por e-mail (o fluxo de pop-up usa 4 a 6 mensagens).
-- Linha do tempo de e-mails do curso: 1 lembrete imediato (15 min), 2 benefícios (2 h), 3 depoimentos (24 h), 4 escassez (48 h), 5 objeções (72 h), 6 a 10 variações. Texto de e-mail em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email]].
+- Linha do tempo de e-mails do curso: 1 lembrete imediato (15 min), 2 benefícios (2 h), 3 depoimentos (24 h), 4 escassez (48 h), 5 objeções (72 h), 6 a 10 variações. Texto de e-mail em [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email]].
 - Mensagens de WhatsApp (10): apresentação pessoal, confirmação de interesse, benefícios resumidos, urgência, última oportunidade, variações de fechamento. Cada toque com ângulo novo (dúvida mais comum, caso, objeção de preço, convite), nunca "viu minha mensagem?" repetido (aula 125).
 - Ordem de implantação: pré-checkout, 10 e-mails, 10 mensagens, método de atendimento, configurar WhatsApp, configurar e-mail; um fluxo por vez.
 - **MQL x SQL:** MQL entrou na lista ou baixou isca; SQL demonstrou intenção (abandonou carrinho, pediu atendimento, preencheu formulário). O time comercial trabalha só SQL (aula 148).
@@ -100,11 +100,11 @@ A mensagem de confirmação é a mais importante: pede à pessoa para dizer se v
 | 5 e 6 | escassez e bônus por tempo limitado |
 | 7 | último dia, encerramento definitivo às 23h59 |
 
-Como a conversa é ao vivo, dá para tirar dúvida no grupo, mandar histórias de transformação e encaminhar direto ao checkout, sem página de vendas. Estratégia do pico em [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]].
+Como a conversa é ao vivo, dá para tirar dúvida no grupo, mandar histórias de transformação e encaminhar direto ao checkout, sem página de vendas. Estratégia do pico em [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]].
 
 ## Pós-compra: check-in (aula 149)
 
-Régua de 3 mensagens depois da compra: (1) boas-vindas imediata com o acesso; (2) dia 3, "você sabia que tem uma aula de presente para você?", com vídeo do produto principal; (3) dia 8, check-in: "Oi, [nome], tudo bem? Já faz uns dias que você comprou o [produto]. Me conta, o que você está achando? Como está sendo para você?". Respostas viram depoimento. Aprendizados do caso: nome claro do produto para não gerar expectativa errada, liberar tudo no primeiro dia, não gastar a aula de boas-vindas explicando cancelamento. Oferta de upsell logo após a compra: [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]].
+Régua de 3 mensagens depois da compra: (1) boas-vindas imediata com o acesso; (2) dia 3, "você sabia que tem uma aula de presente para você?", com vídeo do produto principal; (3) dia 8, check-in: "Oi, [nome], tudo bem? Já faz uns dias que você comprou o [produto]. Me conta, o que você está achando? Como está sendo para você?". Respostas viram depoimento. Aprendizados do caso: nome claro do produto para não gerar expectativa errada, liberar tudo no primeiro dia, não gastar a aula de boas-vindas explicando cancelamento. Oferta de upsell logo após a compra: [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell]].
 
 ## Confiança: "este número é da empresa?" (aulas 42, 136, 138)
 
