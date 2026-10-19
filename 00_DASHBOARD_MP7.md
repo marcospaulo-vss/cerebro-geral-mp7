@@ -26,6 +26,7 @@ Acesse o conhecimento destilado e frameworks prontos para consulta rápida e inj
 | **Leandro Ladeira** | Copywriting, Vendas Perpétuo, Ganchos, VSL | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 10 Frameworks de Copy + 8 Guias Estruturais + [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026\|VTSD 2026 (157 Aulas - 100%)]] |
 | **Raian Santos** | Leitura Dinâmica, Curadoria, Mentalidade de Alta Performance | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Abrir Perfil & Análises]] | 103 Livros Recomendados 2024 + Top 5 Livros Essenciais |
 | **Especialistas Obsidian** | Arquitetura de Segundo Cérebro, PKM, Links & Automação | [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN\|Guia Mestre de Obsidian]] | [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|Índice 31 Aulas (100% PT)]] + Pacote Zip Curado |
+| **Bruno Bracaioli** | Arquitetura Claude Code, MCP, Multi-Agents, Governança | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 7 Frameworks Arquiteturais + [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT\|CCA (50 Aulas - 47.7h)]] + [[00_STATUS_PROCESSO_BRACAIOLI\|Monitor ao Vivo]] |
 | **Gabriel Morais (InfluLab)** | Influencers IA Hiper-realistas, TikTok Shop, Shopee, B2B | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | Prompts Fotorrealismo 9:16 + [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB\|InfluLab (69 Aulas - 100% Concluído)]] |
 
 *(Novos especialistas como Érico Rocha, Flávio Augusto, Pablo Marçal entrarão aqui conforme forem sendo transcritos e destilados)*.
@@ -74,6 +75,7 @@ Acesso às áreas de trabalho e execução:
 - **Script Transcritor YouTube:** `transcritor_youtube.py` (0 tokens de IA, legendas instantâneas + fallback Whisper)
 - **Status do Pipeline Telegram (VTSD 2026):** ✅ **100% Concluído** (157/157 aulas transcritas, 55h de áudio, 0 tokens) — [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026|Ver Índice Completo]]
 - **Status do Pipeline Telegram (InfluLab 2026):** ✅ **100% Concluído** (69/69 aulas transcritas, 18.57h de áudio, 0 tokens) — [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB|Ver Índice Completo]]
+- **Status do Pipeline Telegram (Claude Code Architect):** 🔄 **Em Processamento Ativo** (50 aulas, 41.54 GB, 47.7h) — [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_BRACAIOLI|Abrir Painel ao Vivo]]
 - **Motor Hotmart & Áreas de Membros:** `mp7-engine/hotmart_userscript.user.js` (Botão 1 clique no Chrome) + `hotmart_chat_transcriber.py` (via Chat)
 - **Novo Curso Transcrito (Hotmart):** [[cursos/black-friday-infinita/CURSO|Big Black Friday Infinita - Lançamento Relâmpago]]
 - **Histórico Ouro da Sessão:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7|Registro Histórico Completo]]

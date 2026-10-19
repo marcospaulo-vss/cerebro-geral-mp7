@@ -1,0 +1,537 @@
+{
+  "canal_titulo": "Claude Code Architect - Bruno Bracaioli",
+  "canal_id": 4498020476,
+  "total_aulas": 50,
+  "total_tamanho_gb": 41.54,
+  "duracao_total_horas": 47.69,
+  "aulas": [
+    {
+      "msg_id": 3,
+      "caption": "#F01 01. CCA Live Abertura - 090526 -004 - By @xEistibus ❤️‍🔥\n\n02. Gravações de Calls e Lives",
+      "file_name": "split_01_CCA_Live_Abertura_090526_004_By_@xEistibus_❤️‍🔥_d86cb_001.mp4",
+      "size_bytes": 1725968243,
+      "size_mb": 1646.01,
+      "duration_seconds": 4039.0,
+      "duration_min": 67.3,
+      "is_video": true
+    },
+    {
+      "msg_id": 4,
+      "caption": "#F02 01. CCA Live Abertura - 090526 -004 - By @xEistibus ❤️‍🔥\n\n02. Gravações de Calls e Lives",
+      "file_name": "split_01_CCA_Live_Abertura_090526_004_By_@xEistibus_❤️‍🔥_d86cb_002.mp4",
+      "size_bytes": 1904633171,
+      "size_mb": 1816.4,
+      "duration_seconds": 4040.0,
+      "duration_min": 67.3,
+      "is_video": true
+    },
+    {
+      "msg_id": 5,
+      "caption": "#F03 02. Aulão Claude Code Foundations  - By @xEistibus ❤️‍🔥\n\n02. Gravações de Calls e Lives",
+      "file_name": "split_02_Aulão_Claude_Code_Foundations_By_@xEistibus_❤️‍🔥_d86cb.mp4",
+      "size_bytes": 374267695,
+      "size_mb": 356.93,
+      "duration_seconds": 4711.0,
+      "duration_min": 78.5,
+      "is_video": true
+    },
+    {
+      "msg_id": 6,
+      "caption": "#F04 02. Aulão Claude Code Foundations  - By @xEistibus ❤️‍🔥\n\n02. Gravações de Calls e Lives",
+      "file_name": "split_02_Aulão_Claude_Code_Foundations_By_@xEistibus_❤️‍🔥_d86cb.mp4",
+      "size_bytes": 1038643887,
+      "size_mb": 990.53,
+      "duration_seconds": 4712.0,
+      "duration_min": 78.5,
+      "is_video": true
+    },
+    {
+      "msg_id": 7,
+      "caption": "#F05 03. Live 27 06 26 Tema Projetos para gerar grana no curto prazo  - By @xEistibus ❤️‍🔥\n\n02. Gravações de Calls e Lives",
+      "file_name": "03_Live_27_06_26_Tema_Projetos_para_gerar_grana_no_curto_prazo_By.mp4",
+      "size_bytes": 949419910,
+      "size_mb": 905.44,
+      "duration_seconds": 5889.0,
+      "duration_min": 98.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 8,
+      "caption": "#F06 01. 06 2026 MCP, Habilidades, Agentes, Ganchos e mais!  - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "01_06_2026_MCP,_Habilidades,_Agentes,_Ganchos_e_mais!_By_@xEistibus.mp4",
+      "size_bytes": 2144426039,
+      "size_mb": 2045.08,
+      "duration_seconds": 3187.0,
+      "duration_min": 53.1,
+      "is_video": true
+    },
+    {
+      "msg_id": 9,
+      "caption": "#F07 02. Live 08 06 A agência que trabalha sozinha + Fundamentos de Claude Code  - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "02_Live_08_06_A_agência_que_trabalha_sozinha_+_Fundamentos_de_Claude.mp4",
+      "size_bytes": 476616477,
+      "size_mb": 454.54,
+      "duration_seconds": 3755.0,
+      "duration_min": 62.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 10,
+      "caption": "#F08 03. 06 26 Criando um MCP Personalizado do Zero!  - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "03_06_26_Criando_um_MCP_Personalizado_do_Zero!_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 1442533998,
+      "size_mb": 1375.71,
+      "duration_seconds": 3962.0,
+      "duration_min": 66.0,
+      "is_video": true
+    },
+    {
+      "msg_id": 11,
+      "caption": "#F09 04. 06 26 Claude + Meta Ads MCP - Aquecimento Imersão Agênc[IA]  - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "04_06_26_Claude_+_Meta_Ads_MCP_Aquecimento_Imersão_AgêncIA_By_@xEistibus.mp4",
+      "size_bytes": 989806419,
+      "size_mb": 943.95,
+      "duration_seconds": 6150.0,
+      "duration_min": 102.5,
+      "is_video": true
+    },
+    {
+      "msg_id": 12,
+      "caption": "#F10 05. 06 26 Criando um MCP do Zero - Aquecimento Imersão Agênc[IA] -012 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_05_06_26_Criando_um_MCP_do_Zero_Aquecimento_Imersão_AgêncIA.mp4",
+      "size_bytes": 1588851837,
+      "size_mb": 1515.25,
+      "duration_seconds": 5580.0,
+      "duration_min": 93.0,
+      "is_video": true
+    },
+    {
+      "msg_id": 13,
+      "caption": "#F11 05. 06 26 Criando um MCP do Zero - Aquecimento Imersão Agênc[IA] -012 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_05_06_26_Criando_um_MCP_do_Zero_Aquecimento_Imersão_AgêncIA.mp4",
+      "size_bytes": 1032275544,
+      "size_mb": 984.45,
+      "duration_seconds": 5581.0,
+      "duration_min": 93.0,
+      "is_video": true
+    },
+    {
+      "msg_id": 14,
+      "caption": "#F12 06. 06 26 Claude + Multi Agents - Aquecimento Imersão Agênc[IA] -013 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_06_06_26_Claude_+_Multi_Agents_Aquecimento_Imersão_AgêncIA.mp4",
+      "size_bytes": 1502084371,
+      "size_mb": 1432.5,
+      "duration_seconds": 4810.0,
+      "duration_min": 80.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 15,
+      "caption": "#F13 06. 06 26 Claude + Multi Agents - Aquecimento Imersão Agênc[IA] -013 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_06_06_26_Claude_+_Multi_Agents_Aquecimento_Imersão_AgêncIA.mp4",
+      "size_bytes": 3969862640,
+      "size_mb": 3785.96,
+      "duration_seconds": 4810.0,
+      "duration_min": 80.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 16,
+      "caption": "#F14 07. 06 26 Claude + Meta Ads MCP - Aquecimento Imersão Agênc[IA]  - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "07_06_26_Claude_+_Meta_Ads_MCP_Aquecimento_Imersão_AgêncIA_By_@xEistibus.mp4",
+      "size_bytes": 1108538257,
+      "size_mb": 1057.18,
+      "duration_seconds": 4372.0,
+      "duration_min": 72.9,
+      "is_video": true
+    },
+    {
+      "msg_id": 17,
+      "caption": "#F15 08. 06 Claude Gestor de Tráfego MCPs Meta Google Ads - Aquecimento Imersão Agênc[IA] -009 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "08_06_Claude_Gestor_de_Tráfego_MCPs_Meta_Google_Ads_Aquecimento.mp4",
+      "size_bytes": 2474827024,
+      "size_mb": 2360.18,
+      "duration_seconds": 7067.0,
+      "duration_min": 117.8,
+      "is_video": true
+    },
+    {
+      "msg_id": 18,
+      "caption": "#F16 09. 0618 06 Claude Code + MCPs da Meta, Google Ads, Cloudflare e Insta - Aquecimento Imersão Agênc[IA] -010 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_09_0618_06_Claude_Code_+_MCPs_da_Meta,_Google_Ads,_Cloudflare.mp4",
+      "size_bytes": 2018223861,
+      "size_mb": 1924.73,
+      "duration_seconds": 7006.0,
+      "duration_min": 116.8,
+      "is_video": true
+    },
+    {
+      "msg_id": 19,
+      "caption": "#F17 09. 0618 06 Claude Code + MCPs da Meta, Google Ads, Cloudflare e Insta - Aquecimento Imersão Agênc[IA] -010 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_09_0618_06_Claude_Code_+_MCPs_da_Meta,_Google_Ads,_Cloudflare.mp4",
+      "size_bytes": 2045841250,
+      "size_mb": 1951.07,
+      "duration_seconds": 7006.0,
+      "duration_min": 116.8,
+      "is_video": true
+    },
+    {
+      "msg_id": 20,
+      "caption": "#F18 10. 06 26 Imersão AgêncIA Parte 1 -008 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_10_06_26_Imersão_AgêncIA_Parte_1_008_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1026734027,
+      "size_mb": 979.17,
+      "duration_seconds": 5769.0,
+      "duration_min": 96.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 21,
+      "caption": "#F19 10. 06 26 Imersão AgêncIA Parte 1 -008 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_10_06_26_Imersão_AgêncIA_Parte_1_008_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1072051451,
+      "size_mb": 1022.39,
+      "duration_seconds": 5769.0,
+      "duration_min": 96.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 22,
+      "caption": "#F20 10. 06 26 Imersão AgêncIA Parte 1 -008 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_10_06_26_Imersão_AgêncIA_Parte_1_008_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1262808393,
+      "size_mb": 1204.31,
+      "duration_seconds": 5769.0,
+      "duration_min": 96.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 23,
+      "caption": "#F21 10. 06 26 Imersão AgêncIA Parte 1 -008 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_10_06_26_Imersão_AgêncIA_Parte_1_008_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1581389105,
+      "size_mb": 1508.13,
+      "duration_seconds": 5768.0,
+      "duration_min": 96.1,
+      "is_video": true
+    },
+    {
+      "msg_id": 24,
+      "caption": "#F22 10. 06 26 Imersão AgêncIA Parte 1 -008 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_10_06_26_Imersão_AgêncIA_Parte_1_008_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 412703743,
+      "size_mb": 393.58,
+      "duration_seconds": 5770.0,
+      "duration_min": 96.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 25,
+      "caption": "#F23 11. 06 26 Imersão Agência Parte 2 -006 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_11_06_26_Imersão_Agência_Parte_2_006_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 979721329,
+      "size_mb": 934.34,
+      "duration_seconds": 5078.0,
+      "duration_min": 84.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 26,
+      "caption": "#F24 11. 06 26 Imersão Agência Parte 2 -006 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_11_06_26_Imersão_Agência_Parte_2_006_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1128297173,
+      "size_mb": 1076.03,
+      "duration_seconds": 5078.0,
+      "duration_min": 84.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 27,
+      "caption": "#F25 11. 06 26 Imersão Agência Parte 2 -006 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_11_06_26_Imersão_Agência_Parte_2_006_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1131290831,
+      "size_mb": 1078.88,
+      "duration_seconds": 5080.0,
+      "duration_min": 84.7,
+      "is_video": true
+    },
+    {
+      "msg_id": 28,
+      "caption": "#F26 12. 06 26 Imersão Agência Parte 3 -007 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_12_06_26_Imersão_Agência_Parte_3_007_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 986051028,
+      "size_mb": 940.37,
+      "duration_seconds": 5301.0,
+      "duration_min": 88.3,
+      "is_video": true
+    },
+    {
+      "msg_id": 29,
+      "caption": "#F27 12. 06 26 Imersão Agência Parte 3 -007 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_12_06_26_Imersão_Agência_Parte_3_007_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1091704774,
+      "size_mb": 1041.13,
+      "duration_seconds": 5300.0,
+      "duration_min": 88.3,
+      "is_video": true
+    },
+    {
+      "msg_id": 30,
+      "caption": "#F28 12. 06 26 Imersão Agência Parte 3 -007 - By @xEistibus ❤️‍🔥\n\n03. Imersão AgêncIA - Gravações",
+      "file_name": "split_12_06_26_Imersão_Agência_Parte_3_007_By_@xEistibus_❤️‍🔥_24d4e.mp4",
+      "size_bytes": 1041113260,
+      "size_mb": 992.88,
+      "duration_seconds": 5301.0,
+      "duration_min": 88.3,
+      "is_video": true
+    },
+    {
+      "msg_id": 31,
+      "caption": "#F29 02. Live-MVP15-160526  - By @xEistibus ❤️‍🔥\n\n04. Desafio MVP15",
+      "file_name": "02. Live-MVP15-160526  - By @xEistibus ❤️‍🔥.mp4",
+      "size_bytes": 1524383225,
+      "size_mb": 1453.77,
+      "duration_seconds": 4918.0,
+      "duration_min": 82.0,
+      "is_video": true
+    },
+    {
+      "msg_id": 32,
+      "caption": "#F30 01. Introdução e Avisos (Importante Assistir)  - By @xEistibus ❤️‍🔥\n\n05. Módulo 1 - Fundamentos",
+      "file_name": "01_Introdução_e_Avisos_Importante_Assistir_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 177324584,
+      "size_mb": 169.11,
+      "duration_seconds": 814.0,
+      "duration_min": 13.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 33,
+      "caption": "#F31 02. O Que Você Vai Aprender  - By @xEistibus ❤️‍🔥\n\n05. Módulo 1 - Fundamentos",
+      "file_name": "02. O Que Você Vai Aprender  - By @xEistibus ❤️‍🔥.mp4",
+      "size_bytes": 44666428,
+      "size_mb": 42.6,
+      "duration_seconds": 217.0,
+      "duration_min": 3.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 34,
+      "caption": "#F32 03. Pense Como Arquiteto  - By @xEistibus ❤️‍🔥\n\n05. Módulo 1 - Fundamentos",
+      "file_name": "03. Pense Como Arquiteto  - By @xEistibus ❤️‍🔥.mp4",
+      "size_bytes": 163046640,
+      "size_mb": 155.49,
+      "duration_seconds": 746.0,
+      "duration_min": 12.4,
+      "is_video": true
+    },
+    {
+      "msg_id": 35,
+      "caption": "#F33 04. Ecossistema Anthropic Claude Chat & Claude Code  - By @xEistibus ❤️‍🔥\n\n05. Módulo 1 - Fundamentos",
+      "file_name": "04_Ecossistema_Anthropic_Claude_Chat_&_Claude_Code_By_@xEistibus.mp4",
+      "size_bytes": 230870036,
+      "size_mb": 220.17,
+      "duration_seconds": 1083.0,
+      "duration_min": 18.1,
+      "is_video": true
+    },
+    {
+      "msg_id": 36,
+      "caption": "#F34 05. Modelos Claude Opus, Sonnet e Haiku — Quando Usar Cada Um  - By @xEistibus ❤️‍🔥\n\n05. Módulo 1 - Fundamentos",
+      "file_name": "05_Modelos_Claude_Opus,_Sonnet_e_Haiku_—_Quando_Usar_Cada_Um_By.mp4",
+      "size_bytes": 62455463,
+      "size_mb": 59.56,
+      "duration_seconds": 337.0,
+      "duration_min": 5.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 37,
+      "caption": "#F35 01. Os Arquivos Que Ensinam os Agentes  - By @xEistibus ❤️‍🔥\n\n06. Módulo 2 - Configurações",
+      "file_name": "01_Os_Arquivos_Que_Ensinam_os_Agentes_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 33700512,
+      "size_mb": 32.14,
+      "duration_seconds": 134.0,
+      "duration_min": 2.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 38,
+      "caption": "#F36 02. CLAUDE.md O Coração da Configuração  - By @xEistibus ❤️‍🔥\n\n06. Módulo 2 - Configurações",
+      "file_name": "02_CLAUDE_md_O_Coração_da_Configuração_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 112881468,
+      "size_mb": 107.65,
+      "duration_seconds": 552.0,
+      "duration_min": 9.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 39,
+      "caption": "#F37 03. Settings O Painel de Controle do Claude Code  - By @xEistibus ❤️‍🔥\n\n06. Módulo 2 - Configurações",
+      "file_name": "03_Settings_O_Painel_de_Controle_do_Claude_Code_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 33900441,
+      "size_mb": 32.33,
+      "duration_seconds": 172.0,
+      "duration_min": 2.9,
+      "is_video": true
+    },
+    {
+      "msg_id": 40,
+      "caption": "#F38 04. Skills Os Superpoderes do Claude  - By @xEistibus ❤️‍🔥\n\n06. Módulo 2 - Configurações",
+      "file_name": "04_Skills_Os_Superpoderes_do_Claude_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 35557496,
+      "size_mb": 33.91,
+      "duration_seconds": 148.0,
+      "duration_min": 2.5,
+      "is_video": true
+    },
+    {
+      "msg_id": 41,
+      "caption": "#F39 01. Multi-Agents Times de IA Trabalhando em Paralelo  - By @xEistibus ❤️‍🔥\n\n07. Módulo 3 - Escala",
+      "file_name": "01_Multi_Agents_Times_de_IA_Trabalhando_em_Paralelo_By_@xEistibus.mp4",
+      "size_bytes": 31825011,
+      "size_mb": 30.35,
+      "duration_seconds": 153.0,
+      "duration_min": 2.5,
+      "is_video": true
+    },
+    {
+      "msg_id": 42,
+      "caption": "#F40 02. MCP Model Context Protocol  - By @xEistibus ❤️‍🔥\n\n07. Módulo 3 - Escala",
+      "file_name": "02_MCP_Model_Context_Protocol_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 62625953,
+      "size_mb": 59.72,
+      "duration_seconds": 279.0,
+      "duration_min": 4.7,
+      "is_video": true
+    },
+    {
+      "msg_id": 43,
+      "caption": "#F41 03. Spec-Driven Development A Metodologia Que Resolve Alucinação  - By @xEistibus ❤️‍🔥\n\n07. Módulo 3 - Escala",
+      "file_name": "03_Spec_Driven_Development_A_Metodologia_Que_Resolve_Alucinação.mp4",
+      "size_bytes": 121077480,
+      "size_mb": 115.47,
+      "duration_seconds": 555.0,
+      "duration_min": 9.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 44,
+      "caption": "#F42 04. Docs A Documentação Como Memória Viva do Projeto  - By @xEistibus ❤️‍🔥\n\n07. Módulo 3 - Escala",
+      "file_name": "04_Docs_A_Documentação_Como_Memória_Viva_do_Projeto_By_@xEistibus.mp4",
+      "size_bytes": 28069175,
+      "size_mb": 26.77,
+      "duration_seconds": 120.0,
+      "duration_min": 2.0,
+      "is_video": true
+    },
+    {
+      "msg_id": 45,
+      "caption": "#F43 01ARQU~1 - By @xEistibus ❤️‍🔥\n\n08. Módulo 4 - Arquitetura de Software, Stacks e Projetos que iremos construir",
+      "file_name": "01ARQU~1 - By @xEistibus ❤️‍🔥.MP4",
+      "size_bytes": 291131904,
+      "size_mb": 277.65,
+      "duration_seconds": 1211.0,
+      "duration_min": 20.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 46,
+      "caption": "#F44 02. Os 5 Projetos Que Vamos Desenvolver  - By @xEistibus ❤️‍🔥\n\n08. Módulo 4 - Arquitetura de Software, Stacks e Projetos que iremos construir",
+      "file_name": "02_Os_5_Projetos_Que_Vamos_Desenvolver_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 115440401,
+      "size_mb": 110.09,
+      "duration_seconds": 429.0,
+      "duration_min": 7.2,
+      "is_video": true
+    },
+    {
+      "msg_id": 47,
+      "caption": "#F45 03AS3F~1 - By @xEistibus ❤️‍🔥\n\n08. Módulo 4 - Arquitetura de Software, Stacks e Projetos que iremos construir",
+      "file_name": "03AS3F~1 - By @xEistibus ❤️‍🔥.MP4",
+      "size_bytes": 193354431,
+      "size_mb": 184.4,
+      "duration_seconds": 603.0,
+      "duration_min": 10.1,
+      "is_video": true
+    },
+    {
+      "msg_id": 48,
+      "caption": "#F46 04. Hooks Controle Determinístico do Claude Code  - By @xEistibus ❤️‍🔥\n\n08. Módulo 4 - Arquitetura de Software, Stacks e Projetos que iremos construir",
+      "file_name": "04_Hooks_Controle_Determinístico_do_Claude_Code_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 26302073,
+      "size_mb": 25.08,
+      "duration_seconds": 145.0,
+      "duration_min": 2.4,
+      "is_video": true
+    },
+    {
+      "msg_id": 49,
+      "caption": "#F47 01. Preparando o Ambiente VS Code, WSL e Claude Code  - By @xEistibus ❤️‍🔥\n\n09. Módulo 5 - Construindo Projetos Reais com Claude Code",
+      "file_name": "01_Preparando_o_Ambiente_VS_Code,_WSL_e_Claude_Code_By_@xEistibus.mp4",
+      "size_bytes": 319153459,
+      "size_mb": 304.37,
+      "duration_seconds": 1113.0,
+      "duration_min": 18.6,
+      "is_video": true
+    },
+    {
+      "msg_id": 50,
+      "caption": "#F48 02. Principais Comandos do Claude Code  - By @xEistibus ❤️‍🔥\n\n09. Módulo 5 - Construindo Projetos Reais com Claude Code",
+      "file_name": "02_Principais_Comandos_do_Claude_Code_By_@xEistibus_❤️‍🔥.mp4",
+      "size_bytes": 462198082,
+      "size_mb": 440.79,
+      "duration_seconds": 2005.0,
+      "duration_min": 33.4,
+      "is_video": true
+    },
+    {
+      "msg_id": 51,
+      "caption": "#F49 03. Criando 5 Projetos Simultaneamente com Multi-Agent Teams  - By @xEistibus ❤️‍🔥\n\n09. Módulo 5 - Construindo Projetos Reais com Claude Code",
+      "file_name": "03_Criando_5_Projetos_Simultaneamente_com_Multi_Agent_Teams_By_@xEistibus.mp4",
+      "size_bytes": 962155966,
+      "size_mb": 917.58,
+      "duration_seconds": 4606.0,
+      "duration_min": 76.8,
+      "is_video": true
+    },
+    {
+      "msg_id": 52,
+      "caption": "#F50 01CONS~1 - By @xEistibus ❤️‍🔥\n\n10. Módulo 6 - Meta Team Agents (Agência de Tráfego Pago 100_ Automática com Multi Team Agents e Meta Ad",
+      "file_name": "01CONS~1 - By @xEistibus ❤️‍🔥.MP4",
+      "size_bytes": 1074970034,
+      "size_mb": 1025.17,
+      "duration_seconds": 4668.0,
+      "duration_min": 77.8,
+      "is_video": true
+    }
+  ],
+  "outros": [
+    {
+      "id": 1,
+      "text": null,
+      "tipo": "texto"
+    },
+    {
+      "msg_id": 2,
+      "caption": "#Doc001\n\nClaude_Code_Architect_Bruno_Bracaioli-001.zip.001",
+      "file_name": "Claude_Code_Architect_Bruno_Bracaioli-001.zip.001",
+      "size_bytes": 31166103,
+      "size_mb": 29.72,
+      "duration_seconds": 0,
+      "duration_min": 0.0,
+      "is_video": false,
+      "tipo": "documento"
+    },
+    {
+      "id": 53,
+      "text": "🏆 **GUIA DE NAVEGAÇÃO**\n\n❤️‍🔥 **Seja bem-vindo(a). Use os links abaixo para navegar entre os módulos e aulas:**\n\n\n\nDocuments\n#Doc001\n\n= 02. Gravações de Calls e Lives\n#F01 #F02 #F03 #F04 #F05\n\n= 03. Imersão AgêncIA - Gravações\n#F06 #F07 #F08 #F09 #F10 #F11 #F12 #F13 #F14 #F15 #F16 #F17 #F18 #F19 #F20 #F21 #F22 #F23 #F24 #F25 #F26 #F27 #F28\n\n= 04. Desafio MVP15\n#F29\n\n= 05. Módulo 1 - Fundamentos\n#F30 #F31 #F32 #F33 #F34\n\n= 06. Módulo 2 - Configurações\n#F35 #F36 #F37 #F38\n\n= 07. Módulo 3 - Escala\n#F39 #F40 #F41 #F42\n\n= 08. Módulo 4 - Arquitetura de Software, Stacks e Projetos que iremos construir\n#F43 #F44 #F45 #F46\n\n= 09. Módulo 5 - Construindo Projetos Reais com Claude Code\n#F47 #F48 #F49\n\n= 10. Módulo 6 - Meta Team Agents (Agência de Tráfego Pago 100_ Automática com Multi Team Agents e Meta Ad\n#F50\n\n\n**👏**[ ](https://t.me/+ztDIS_LzT7Q5ODdi)**Bons**[** **](https://t.me/+_a17WEvdW_EwZGM6)**estudos! \n****👋**** Veio**[ ](https://t.me/+ztDIS_LzT7Q5ODdi)**por encurtador ou pagou? **[**Foi enganado!**](https://t.me/xEistibus/4)**\n\n**🔥 **__By __****__@xEistibus__**** |** [**__Ofertas!__**](https://t.me/tcsspyservices/9) **🪙**",
+      "tipo": "texto"
+    },
+    {
+      "id": 54,
+      "text": null,
+      "tipo": "texto"
+    }
+  ]
+}

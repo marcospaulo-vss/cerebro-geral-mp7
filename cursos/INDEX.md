@@ -14,7 +14,7 @@ Voltar para [[cursos/CONTEXT]].
 | Formação Agentic Builder (NoCode StartUp) | lido, aplicação adiada | 2026-10-16 | [[cursos/formacao-agentic-builder/CURSO]] |
 | Segundo Cérebro com IA (Obsidian) | lido, aplicado em parte | 2026-10-16 | [[cursos/segundo-cerebro-obsidian/CURSO]] |
 | Claude Code na prática (Asimov Academy) | extraido; sem conteúdo de aula (só estrutura, sem os vídeos) | 2026-10-16 | [[cursos/claude-code-na-pratica-asimov/CURSO]] |
-| Claude Code Architect (Bruno Bracaioli) | lido em parte; aplicado (travas) | 2026-10-17 | [[cursos/claude-code-architect-bracaioli/CURSO]] |
+| Claude Code Architect (Bruno Bracaioli) | em processamento (50 aulas em vídeo, 41.54 GB, 47.7h); 7 frameworks e notas aplicados no cérebro de referência | 2026-10-19 | [[cursos/claude-code-architect-bracaioli/CURSO]] |
 | ELITE DA IA - Claude (Nathan Lopes) | lido (só resumos de aula) | 2026-10-17 | [[cursos/elite-da-ia-claude-nathan-lopes/CURSO]] |
 | MBA Engenharia de Software com IA (Full Cycle) | lido; quase sem conteúdo | 2026-10-17 | [[cursos/mba-engenharia-software-ia-full-cycle/CURSO]] |
 | Engenharia de Prompts (André Lacono) | extraido; sem conteúdo de aula | 2026-10-17 | [[cursos/engenharia-de-prompts-lacono/CURSO]] |
