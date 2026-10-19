@@ -50,5 +50,6 @@ O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro s
 |---|---|
 | `CONTEXT.md` | Este mapa |
 | [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |
+| [[mensageria/meteorico]] | Meteórico: conceito, caso da Imersão de setembro, régua da live THB de 19/10 e o que levar para o próximo lançamento. Rascunho de 19/10/2026 |
 | [[mensageria/dossie-whatsapp-meta-unnichat]] | Dossiê de 17/10/2026: API oficial e não oficial, custos no Brasil, regras e termos da Meta, e a Unnichat (planos, política de uso, suporte) |
 
