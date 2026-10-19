@@ -14,3 +14,9 @@ Registro do que o Marcos Paulo pediu e do que foi feito na frente de Mensageria.
 | ---- | ------ | --------------- | ------ |
 | 18:57 | Subir na pasta de mensageria o dossiê de WhatsApp (Meta e Unnichat), sem alterar o texto | Arquivo [[mensageria/dossie-whatsapp-meta-unnichat]] enviado como veio da pesquisa | concluído |
 | 19:02 | Colocar o dossiê como manda a regra do cérebro e seguir assim em todo upload | Cabeçalho com `tipo` e `atualizado` no dossiê, linha no roteamento e na lista de arquivos do `CONTEXT.md`, e este registro. Texto do dossiê intacto | concluído |
+
+## 2026-10-19
+
+| Hora | Pedido | O que foi feito | Status |
+| ---- | ------ | --------------- | ------ |
+| 16:20 | Trazer para a mensageria as regras do repositório do João Pedro: Infobip, template, fluxo de disparo, n8n, custo, segurança, telefone BR e formato | Sete notas novas (template-utility, telefone-e-publico, fluxo-de-disparo, infobip-operacao, n8n-mensageria, saude-do-numero-e-custo, licoes-e-incidentes), linhas no roteamento e na lista do `CONTEXT.md`. Chaves da Infobip e do n8n ficaram em `~/.config/`, fora do git. Rascunho: falta conferir com o playbook em `empresa/`, que não está clonado neste Mac | concluído |

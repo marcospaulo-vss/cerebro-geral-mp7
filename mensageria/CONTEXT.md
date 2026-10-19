@@ -3,7 +3,7 @@ tipo: indice
 dominio: mensageria
 dono: Marcos Paulo
 status: ativo
-atualizado: 2026-10-17
+atualizado: 2026-10-19
 ---
 
 # Mensageria
@@ -12,7 +12,9 @@ Volta para [[Home]].
 
 A frente de mensageria do Marcos Paulo: disparo por API, organização de réguas e números de envio. Ela é ligada ao [[comercial/CONTEXT|Comercial]], mas fica separada: cada uma se lê sem a outra.
 
-**Estado:** esqueleto com o diário e o dossiê de referência do WhatsApp (Meta e Unnichat). Ainda não há agentes nem regras próprias.
+**Estado:** diário, dossiê de referência do WhatsApp (Meta e Unnichat) e, desde 19/10/2026, sete notas de regras e operação trazidas do repositório do João Pedro (`jotacraq/segundo-cerebro-ias`). Essas notas são **rascunho**: vêm da prática de outro operador, com amostra pequena, e ainda não foram conferidas com o playbook da casa em `empresa/` (não clonado neste Mac). Ainda não há agentes próprios.
+
+**Formato das regras:** cada linha traz a regra, a prova (o número ou o incidente) e a origem. ✅ acerto validado, ❌ erro que virou regra, 🔁 reincidente, ⚖️ as fontes se contradizem e falta decidir. Regra nova entra na nota do assunto, com a prova.
 
 ## Contrato desta pasta
 
@@ -35,6 +37,13 @@ A frente de mensageria do Marcos Paulo: disparo por API, organização de régua
 | Número de envio e limites | O `playbook.md` da Mensageria, seção 5.6, e a seção `canais` do playbook do CRM |
 | Ficha, aprovação e agenda de disparos no CRM | A seção `modulo-disparos` e a `disparo-api` do playbook do CRM (`comercial_playbook_ler`) |
 | Regra, preço, limite, termo de uso ou erro da API oficial da Meta; API não oficial; plano e política da Unnichat | [[mensageria/dossie-whatsapp-meta-unnichat]] (conferir a data no cabeçalho e confirmar preço na Meta antes de usar) |
+| Criar, aprovar ou reescrever template de WhatsApp (Utility × Marketing) | [[mensageria/template-utility]] |
+| Telefone brasileiro, base e limpeza do público | [[mensageria/telefone-e-publico]] |
+| Montar e disparar uma campanha (fases, teste, trava, relatório) | [[mensageria/fluxo-de-disparo]] |
+| Operar a Infobip (números, rotas, o que a conta alcança) | [[mensageria/infobip-operacao]] |
+| Fluxo ou webhook no n8n | [[mensageria/n8n-mensageria]] |
+| Qualidade do número, custo, benchmarks e registro | [[mensageria/saude-do-numero-e-custo]] |
+| Incidente, lição ou segurança da mensageria | [[mensageria/licoes-e-incidentes]] |
 | Saber o que foi pedido e feito na Mensageria | [[mensageria/diario]] |
 | Escrever ou revisar o texto de uma mensagem ou régua | [[mensageria/copy-ladeira-aplicada]] |
 
@@ -52,4 +61,11 @@ O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro s
 | [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |
 | [[mensageria/meteorico]] | Meteórico: conceito, caso da Imersão de setembro, régua da live THB de 19/10 e o que levar para o próximo lançamento. Rascunho de 19/10/2026 |
 | [[mensageria/dossie-whatsapp-meta-unnichat]] | Dossiê de 17/10/2026: API oficial e não oficial, custos no Brasil, regras e termos da Meta, e a Unnichat (planos, política de uso, suporte) |
+| [[mensageria/template-utility]] | Utility × Marketing, quem aprova, como encurtar o gargalo, fórmula, custo e processo de submissão. Rascunho de 19/10/2026 |
+| [[mensageria/telefone-e-publico]] | As 5 regras de telefone BR, origem da base, limpeza e opt-out. Rascunho de 19/10/2026 |
+| [[mensageria/fluxo-de-disparo]] | As 8 fases, teste de ponta a ponta, checklist da trava, sigla do projeto e paradas obrigatórias. Rascunho de 19/10/2026 |
+| [[mensageria/infobip-operacao]] | Rotas, números e o que a conta do Marcos Paulo alcança (medido em 19/10/2026). Rascunho |
+| [[mensageria/n8n-mensageria]] | Padrões e armadilhas do n8n e o acesso do Marcos Paulo. Rascunho de 19/10/2026 |
+| [[mensageria/saude-do-numero-e-custo]] | Qualidade do número, aquecimento, custo, benchmarks e registro. Rascunho de 19/10/2026 |
+| [[mensageria/licoes-e-incidentes]] | Incidentes que custaram caro, regras que se repetem, segurança e o que está em aberto. Rascunho de 19/10/2026 |
 

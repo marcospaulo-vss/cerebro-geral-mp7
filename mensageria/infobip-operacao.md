@@ -1,0 +1,46 @@
+---
+tipo: referencia
+dominio: mensageria
+dono: Marcos Paulo
+status: rascunho
+atualizado: 2026-10-19
+---
+
+# Infobip: como operar e o que a conta do Marcos Paulo alcança
+
+Volta para [[mensageria/CONTEXT]]. Regras de template: [[mensageria/template-utility]]. Fluxo de envio: [[mensageria/fluxo-de-disparo]].
+
+**Credencial nunca entra aqui.** A chave e a URL base ficam em `~/.config/infobip/api_key` e nas variáveis `INFOBIP_API_KEY` e `INFOBIP_BASE_URL`, carregadas pelo terminal. O comando é `infobip-api <rota>`. A chave passou pelo chat em 19/10/2026: rotacionar quando terminar a configuração e recriar só com os escopos usados.
+
+## O que existe na conta (medido em 19/10/2026, só leitura)
+
+- **4 números de envio**, todos conectados, nenhum de teste. Pelo final: **7946** HIGH (limite de 10 mil conversas por dia), **2976** HIGH (100 mil), **1864** HIGH (100 mil) e **5211** LOW (100 mil).
+- O time do João Pedro registra o 5211 como do Marcio, marcado FLAGGED, e como o canal do CRM Comercial. A regra deles: **nunca usar número FLAGGED ou LOW para envio em massa**. O 2976 estava MEDIUM em 16/10 e hoje está HIGH. O 7946 é o mais validado do time.
+- **Uma conta do WhatsApp (WABA) compartilhada.** Os 4 números listam os mesmos templates: 700 em cada, dos quais 692 aprovados, 6 em `FIRST_PAUSED` e 2 reprovados. 432 são Marketing e 268 Utility. O número 700 pode ser o teto de uma página.
+- WhatsApp flows: 0. SMS, e-mail e voz: sem nenhum envio. 2FA: 0 aplicações. People: 100 tags.
+- A chave **não** acessa as rotas de saldo e de conta que testei (404). Conversations, Moments, Answers, Viber e RCS também deram 404. Pode ser produto não contratado ou caminho diferente.
+- Os escopos liberados na chave são amplos (WhatsApp `manage` e `send`, SMS, voz com exclusão de gravação, entre outros). **Ela só lê por padrão.** Envio, criação e exclusão só com ok.
+
+## Rotas que o time usa
+
+| Para quê | Rota |
+|---|---|
+| Listar números | `GET /whatsapp/1/senders` |
+| Criar e listar templates | `POST` e `GET /whatsapp/2/senders/{n}/templates` (a busca por nome não funciona: paginar) |
+| Enviar template | `POST /whatsapp/1/message/template` |
+| Relatório de entrega | `/messages-api/1/reports?bulkId=` (é **consumido na leitura**: ler uma vez e somar) |
+| Log | `/messages-api/1/logs?channel=WHATSAPP`. A rota `/whatsapp/1/logs` não existe |
+| Botões (resposta recebida) | Assinatura de eventos `INBOUND_MESSAGE` do número, apontando para um webhook do n8n |
+| Blocklist | `DELETE /platform/1/blocklists` remove contatos |
+
+Criar template (v2): `{name, language:"pt_BR", category:"UTILITY"|"MARKETING", structure:{header, body, footer, buttons, type:"MEDIA"}}`. Volta `PENDING`.
+
+## Armadilhas
+
+- O horário de envio da API já foi **ignorado** (383 mensagens adiantadas em 16/10). Provar antes de volume.
+- "Enviado" não é "chegou": conferir o relatório. `REJECTED_DESTINATION_BLOCKLISTED` quer dizer que o número está na blocklist.
+- Ler log em páginas de 100 deixou um disparo lento. ⚖️ Uma lição diz que `limit=1000` dá erro 500, outra diz que funciona. Testar.
+- Templates entram em **pausa depois de cerca de 7 mil envios** (em 18/10 os lotes 4 a 6 não saíram por isso).
+- A Infobip reprova número pela faixa da Anatel, não pelo formato.
+- Imagem do cabeçalho precisa de URL pública. A hospedagem usada pelo time é o Content Manager do ActiveCampaign.
+- Sem saldo aprovado, o time desviou um disparo para o Unnichat. Conferir o saldo antes de volume.
