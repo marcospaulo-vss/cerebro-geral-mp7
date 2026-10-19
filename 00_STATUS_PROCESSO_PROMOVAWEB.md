@@ -7,12 +7,12 @@ total_aulas: 462
 tamanho_total: 49.57 GB
 duracao_total: 91h 25min
 atualizado: 2026-10-19
-status: pausado
+status: em_processamento
 ---
 
 # 📊 Painel Gráfico de Processamento & Transcrição — Formação Promova Web
 
-> **Etapa Atual do Processo:** ⏸️ **Processamento Pausado a Pedido do Usuário (44 de 462 aulas salvas e sincronizadas)**  
+> **Etapa Atual do Processo:** 🔄 **Pipeline Ativo: Download & Transcrição Stream (Whisper Metal)**  
 > **Acesso Rápido:** [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Índice das 462 Aulas]] | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|Cérebro de Referência Luiz Eduardo]] | [[cursos/formacao-promova-web/CURSO|Ficha do Curso]] | [[00_DASHBOARD_MP7|Dashboard Geral MP7]]
 
 ---
@@ -21,8 +21,8 @@ status: pausado
 
 ```mermaid
 pie title Distribuição do Acervo de 462 Aulas
-    "Concluídas" : 44
-    "Em Transcrição" : 1
+    "Concluídas" : 45
+    "Em Transcrição" : 0
     "Na Fila" : 417
 ```
 
@@ -46,10 +46,10 @@ flowchart LR
 ## 📊 Indicadores Gráficos Principais
 
 ### Progresso Global do Curso:
-`[██░░░░░░░░░░░░░░░░░░] 9.5%` *(44 de 462 aulas concluídas)*
+`[██░░░░░░░░░░░░░░░░░░] 9.7%` *(45 de 462 aulas concluídas)*
 
 ### Volume de Dados Processado:
-`[█░░░░░░░░░░░░░░░░░░░] 6.6%` *(3.28 GB de 49.57 GB em stream)*
+`[█░░░░░░░░░░░░░░░░░░░] 7.2%` *(3.58 GB de 49.57 GB em stream)*
 
 ### Custo de Inteligência Artificial:
 `0 tokens` *(Execução 100% local com Whisper Large-v3-Turbo quantizado acelerado por Metal no Apple Silicon M1)*
@@ -61,7 +61,7 @@ flowchart LR
 | Módulo | Aulas Concluídas | Barra de Progresso Visual | % Conclusão | Status |
 | :--- | :---: | :--- | :---: | :---: |
 | **01. Configuração da VPS** | 39 de 39 | `[████████████████████]` | **100%** | ✅ Concluído |
-| **02. Setup das Aplicações** | 5 de 114 | `[█░░░░░░░░░░░░░░░░░░░]` | **4%** | 🔄 Em Andamento |
+| **02. Setup das Aplicações** | 6 de 114 | `[█░░░░░░░░░░░░░░░░░░░]` | **5%** | 🔄 Em Andamento |
 | **03. Integração N8N** | 0 de 225 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 | **04. Automação WhatsApp** | 0 de 26 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 | **05. Automação de Marketing** | 0 de 34 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
