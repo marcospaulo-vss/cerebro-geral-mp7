@@ -5,6 +5,8 @@ atualizado: 2026-10-19
 
 # InfluLab, Influencers IA (Cérebro de Referência)
 
+Mapa mental: [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL]] · visual: [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.canvas|Canvas]] · ficha: [[pessoas/InfluLab]]
+
 > **Especialidade:** influencers hiper-realistas com IA, vídeo vertical 9:16 de aparência orgânica, venda por afiliado no TikTok Shop e na Shopee, e serviço B2B de vídeo com IA para empresas.
 > **Base de conhecimento:** curso Laboratório de Influencers IA (InfluLab), de Gabriel Morais. As 69 aulas (cerca de 18,5 h) e os 26 materiais de apoio foram lidos e resumidos em 19/10/2026. Ferramentas, preços e créditos são "como dito na gravação" e mudam.
 

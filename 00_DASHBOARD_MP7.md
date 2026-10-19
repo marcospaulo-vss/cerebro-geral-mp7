@@ -21,16 +21,19 @@ tags:
 ## 🏛️ Hub dos Célebres & Especialistas de Referência
 Acesse o conhecimento destilado e frameworks prontos para consulta rápida e injeção em agentes:
 
-| Especialista / Célebre | Especialidade Principal | Acesso Direto | Acervo Atual |
-| :--- | :--- | :--- | :--- |
-| **Leandro Ladeira** | Copywriting, Vendas Perpétuo, Ganchos, VSL | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 10 Frameworks de Copy + 8 Guias Estruturais + [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026\|VTSD 2026 (157 Aulas - 100%)]] |
-| **Raian Santos** | Leitura Dinâmica, Curadoria, Mentalidade de Alta Performance | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Abrir Perfil & Análises]] | 103 Livros Recomendados 2024 + Top 5 Livros Essenciais |
-| **Especialistas Obsidian** | Arquitetura de Segundo Cérebro, PKM, Links & Automação | [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN\|Guia Mestre de Obsidian]] | [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|Índice 31 Aulas (100% PT)]] + Pacote Zip Curado |
-| **Bruno Bracaioli** | Arquitetura Claude Code, MCP, Multi-Agents, Governança | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 7 Frameworks Arquiteturais + [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT\|CCA (50 Aulas - 47.7h)]] + [[00_STATUS_PROCESSO_BRACAIOLI\|Monitor ao Vivo]] |
-| **Gabriel Morais (InfluLab)** | Influencers IA Hiper-realistas, TikTok Shop, Shopee, B2B | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | Prompts Fotorrealismo 9:16 + [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB\|InfluLab (69 Aulas - 100% Concluído)]] |
-| **Luiz Eduardo Fonseca (Promovaweb)** | Infraestrutura VPS, Docker Swarm, MarTech, n8n Avançado, Mautic | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | 6 Frameworks DevOps/MarTech + 7 Notas de Módulo + [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|Promova Web (462 Aulas - 91.4h)]] + [[00_STATUS_PROCESSO_PROMOVAWEB\|Monitor ao Vivo]] |
+| Especialista / Célebre | Especialidade Principal | Acesso Direto | Mapa Mental | Acervo Atual |
+| :--- | :--- | :--- | :--- | :--- |
+| **Leandro Ladeira** | Copywriting, Vendas Perpétuo, Ganchos, VSL | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL\|Mapa]] · [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL.canvas\|Canvas]] | 10 Frameworks de Copy + 8 Guias Estruturais + [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026\|VTSD 2026 (157 Aulas - 100%)]] |
+| **Érico Rocha** | Fórmula de Lançamento, Picos de Venda, Gatilhos, Script de Vendas, Oferta | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL\|Mapa]] · [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL.canvas\|Canvas]] | 11 Frameworks + 12 Notas de Módulo + [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Aplicação na Participa]] + [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|Fórmula de Lançamento (412 Aulas - 182h)]] |
+| **Raian Santos** | Leitura Dinâmica, Curadoria, Mentalidade de Alta Performance | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Abrir Perfil & Análises]] | — | 103 Livros Recomendados 2024 + Top 5 Livros Essenciais |
+| **Especialistas Obsidian** | Arquitetura de Segundo Cérebro, PKM, Links & Automação | [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN\|Guia Mestre de Obsidian]] | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL\|Mapa]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas\|Canvas]] | [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|Índice 31 Aulas (100% PT)]] + Pacote Zip Curado |
+| **Bruno Bracaioli** | Arquitetura Claude Code, MCP, Multi-Agents, Governança | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL\|Mapa]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas\|Canvas]] | 7 Frameworks Arquiteturais + [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT\|CCA (50 Aulas - 47.7h)]] + [[00_STATUS_PROCESSO_BRACAIOLI\|Monitor ao Vivo]] |
+| **Gabriel Morais (InfluLab)** | Influencers IA Hiper-realistas, TikTok Shop, Shopee, B2B | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL\|Mapa]] · [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.canvas\|Canvas]] | Prompts Fotorrealismo 9:16 + [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB\|InfluLab (69 Aulas - 100% Concluído)]] |
+| **Luiz Eduardo Fonseca (Promovaweb)** | Infraestrutura VPS, Docker Swarm, MarTech, n8n Avançado, Mautic | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|Abrir Dossiê & Frameworks]] | — | 6 Frameworks DevOps/MarTech + 7 Notas de Módulo + [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|Promova Web (462 Aulas - 91.4h)]] + [[00_STATUS_PROCESSO_PROMOVAWEB\|Monitor ao Vivo]] |
 
-*(Novos especialistas como Érico Rocha, Flávio Augusto, Pablo Marçal entrarão aqui conforme forem sendo transcritos e destilados)*.
+🗺️ **Mapa mental geral (todos os célebres juntos):** [[cerebros_referencias/MAPA_MENTAL_GERAL|Abrir Mapa Geral]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]] · Consulta por área: [[cerebros_referencias/mapa-por-area|Mapa por Área]]
+
+*(Novos especialistas como Flávio Augusto e Pablo Marçal entrarão aqui conforme forem sendo transcritos e destilados)*.
 
 ---
 
@@ -52,10 +55,12 @@ Acesse o conhecimento destilado e frameworks prontos para consulta rápida e inj
 - **Fluxos de Venda:** [[cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda|Estruturação de Funis]]
 
 ### ⚡ 3. Gestão de Conhecimento (Obsidian Mastery)
-- **Primeiros Passos:** [[cerebros_referencias/Especialistas_Obsidian/Video_01_Why_you_NEED_to_use_Obsidian_NOW_as_a_Student_Beginner|Por que usar o Obsidian]]
-- **Melhores Plugins:** [[cerebros_referencias/Especialistas_Obsidian/Video_02_The_5_BEST_Obsidian_Plugins_for_Productivity|Top 5 Plugins de Produtividade]]
-- **Backup & Sincronização:** [[cerebros_referencias/Especialistas_Obsidian/Video_03_How_To_Backup_And_Sync_Obsidian_For_FREE_Without_Obsidian_Sync|Sync Gratuito e Seguro]]
-- **Metodologia Zettelkasten:** [[cerebros_referencias/Especialistas_Obsidian/Video_05_How_I_Use_Obsidian_to_Manage_my_Life_Full_Walkthrough|Walkthrough Completo de Gestão]]
+- **Primeiros Passos:** [[cerebros_referencias/Especialistas_Obsidian/Video_01_Why_you_NEED_to_learn_Obsidian__EP1_Mastering_Obsidian|Por que usar o Obsidian]]
+- **Melhores Plugins:** [[cerebros_referencias/Especialistas_Obsidian/Video_02_The_5_BEST_Obsidian_Plugins_I_Use__EP_2_Mastering_Obsid|Top 5 Plugins]]
+- **Backup:** [[cerebros_referencias/Especialistas_Obsidian/Video_03_How_To_Backup_Obsidian_-_Best_Options___EP3_Mastering_O|Melhores Opções de Backup]]
+- **Mapas de Conteúdo (MOCs):** [[cerebros_referencias/Especialistas_Obsidian/Video_05_How_I_Use_Maps_Of_Content_MOCs___EP_5_Mastering_Obsidia|Como Usar MOCs]]
+- **Metodologia Zettelkasten:** [[cerebros_referencias/Especialistas_Obsidian/Video_31_My_FULL_Obsidian_Zettelkasten_Workflow_in_10_minutes|Fluxo Zettelkasten Completo]]
+- **Perfil e Mapa Mental:** [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS|Dossiê & Frameworks]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL|Mapa Mental]]
 - **Índice Completo de 31 Aulas:** [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST|Ver Grade Completa com Links]]
 
 ---

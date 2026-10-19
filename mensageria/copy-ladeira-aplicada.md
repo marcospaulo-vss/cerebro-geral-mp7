@@ -1,18 +1,18 @@
 ---
 tipo: guia
 dominio: mensageria
-fonte: cursos/cerebro-ladeira-copy (curso Venda Todo Santo Dia, Leandro Ladeira)
+fonte: cerebros_referencias/Leandro_Ladeira/frameworks (curso Venda Todo Santo Dia, Leandro Ladeira)
 status: rascunho para revisão do Marcos Paulo
 atualizado: 2026-10-17
 ---
 
 # Copy do Ladeira aplicada à Mensageria
 
-Guia de uso da copy do curso na frente de Mensageria. O saber completo mora em [[cursos/cerebro-ladeira-copy/CONTEXT]]; aqui só há o que muda a mensagem que sai. Regras de disparo, ficha, supressões, número de envio e aprovação continuam no `playbook.md` da Mensageria e no do CRM (ver [[mensageria/CONTEXT]]). Não copie essas regras para cá.
+Guia de uso da copy do curso na frente de Mensageria. O saber completo mora em [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]; aqui só há o que muda a mensagem que sai. Regras de disparo, ficha, supressões, número de envio e aprovação continuam no `playbook.md` da Mensageria e no do CRM (ver [[mensageria/CONTEXT]]). Não copie essas regras para cá.
 
 ## 1. Cinco ideias do Ladeira que mudam a mensagem
 
-1. **Um objetivo por mensagem.** Cada e-mail ou WhatsApp pede uma ação só, com um link só. Detalhe em [[cursos/cerebro-ladeira-copy/04-email]].
+1. **Um objetivo por mensagem.** Cada e-mail ou WhatsApp pede uma ação só, com um link só. Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email]].
 2. **Promessa específica e filtro de público na primeira linha.** A pessoa decide em segundos se é para ela.
 3. **CTA muda com a fase.** Quem acabou de entrar não recebe "compre"; quem viu a oferta e sumiu recebe pedido direto com prazo.
 4. **Compromisso antes da live.** Pedir confirmação de presença eleva comparecimento.
@@ -49,7 +49,7 @@ Esta régua conversa com as skills `fluxo-de-captacao` e `fluxo-api-captacao`. A
 
 ### 3.2 Carrinho aberto (7 dias)
 
-1 replay e abertura; 2 história de caso; 3 argumento lógico; 4 depoimentos e resultados; 5 objeções; 6 reflexão sobre o investimento; 7 última chance. WhatsApp reforça nos dias 1, 3, 5 e 7 com mensagem curta e link. Detalhe em [[cursos/cerebro-ladeira-copy/07-pico-webinario-carrinho]].
+1 replay e abertura; 2 história de caso; 3 argumento lógico; 4 depoimentos e resultados; 5 objeções; 6 reflexão sobre o investimento; 7 última chance. WhatsApp reforça nos dias 1, 3, 5 e 7 com mensagem curta e link. Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho]].
 
 ### 3.3 Recuperação de venda (pré-checkout)
 
@@ -66,7 +66,7 @@ Comprador sai da régua por tag. Limite de frequência e supressões seguem as r
 
 ### 3.4 Isca digital (12 e-mails)
 
-Dia 0 entrega; dia 1 pergunta de contexto; dias 2 a 5 educação; dias 6 a 8 história e aplicação; dias 9 a 11 oferta. Primeiro e-mail com link para a oferta já visível. Detalhe em [[cursos/cerebro-ladeira-copy/04-email]].
+Dia 0 entrega; dia 1 pergunta de contexto; dias 2 a 5 educação; dias 6 a 8 história e aplicação; dias 9 a 11 oferta. Primeiro e-mail com link para a oferta já visível. Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email]].
 
 ## 4. Esqueleto de mensagem (para preencher)
 
@@ -85,7 +85,7 @@ Dia 0 entrega; dia 1 pergunta de contexto; dias 2 a 5 educação; dias 6 a 8 his
 5. Chamada final com a decisão que a pessoa tem.
 
 **Resposta de lead que escreveu (comercial)**
-Reconhecer o que ela disse, perguntar uma coisa (situação ou problema), só depois apresentar. Se pedir para pensar, combinar dia e hora. Ver [[cursos/cerebro-ladeira-copy/06-vendas-1a1-spin-e-sdr]].
+Reconhecer o que ela disse, perguntar uma coisa (situação ou problema), só depois apresentar. Se pedir para pensar, combinar dia e hora. Ver [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr]].
 
 ## 5. Checklist antes de aprovar uma mensagem
 
@@ -99,7 +99,7 @@ Reconhecer o que ela disse, perguntar uma coisa (situação ou problema), só de
 - Tem como a pessoa sair?
 - Passou pelas supressões e pela ficha de 7 itens do disparo?
 
-Checklist completo em [[cursos/cerebro-ladeira-copy/10-checklists-e-limites]].
+Checklist completo em [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## 6. O que testar (e medir sem prometer)
 
@@ -107,7 +107,7 @@ Variar uma coisa por vez: gancho direto contra indireto, assunto específico con
 
 ## 7. O que não aplicar
 
-Preço escondido para forçar cadastro, urgência inventada, texto que explora medo ou desconfiança, repetição agressiva, e qualquer lista de contato guardada fora do CRM. Detalhe em [[cursos/cerebro-ladeira-copy/10-checklists-e-limites]].
+Preço escondido para forçar cadastro, urgência inventada, texto que explora medo ou desconfiança, repetição agressiva, e qualquer lista de contato guardada fora do CRM. Detalhe em [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites]].
 
 ## 8. Pendências para o Marcos Paulo decidir
 

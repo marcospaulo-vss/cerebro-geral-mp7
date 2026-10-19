@@ -5,6 +5,8 @@ atualizado: 2026-10-19
 
 # Leandro Ladeira (Cérebro de Referência)
 
+Mapa mental: [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL]] · visual: [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL.canvas|Canvas]] · ficha: [[pessoas/leandro-ladeira]]
+
 > **Especialidade:** Copywriting anti-clichê, vendas no perpétuo (VTSD), narrativas cômicas e quebra de objeções invisíveis.
 > **Base de conhecimento:** curso Venda Todo Santo Dia 2026. PDFs e páginas de links lidos em 17/10/2026; as 157 aulas em vídeo (55 h) transcritas e estudadas em 19/10/2026.
 
@@ -59,3 +61,4 @@ Quando for redigir ou estruturar com base no Ladeira:
 - **Estruturas:** VSLs curtas, anúncios nativos que parecem stories comuns e scripts de WhatsApp de alta conversão.
 - **Cuidado na Participa:** holding é serviço jurídico e contábil, de ticket alto e consultivo. Não vale o que é de infoproduto (escassez falsa, advertorial que imita notícia, medo, promessa de economia). Os limites estão em `frameworks/10-checklists-e-limites.md`.
 - Já aplicado em mensagens: [[mensageria/copy-ladeira-aplicada]].
+- Comparar com o Érico Rocha (vende em picos de evento; Ladeira vende todo dia e no 1 a 1): [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS]]

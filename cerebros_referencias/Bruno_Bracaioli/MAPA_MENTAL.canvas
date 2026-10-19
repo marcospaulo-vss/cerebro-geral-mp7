@@ -1,0 +1,317 @@
+{
+ "nodes": [
+  {
+   "id": "centro",
+   "type": "text",
+   "x": -220,
+   "y": -90,
+   "width": 440,
+   "height": 180,
+   "text": "# Bruno Bracaioli\n\no humano é o arquiteto que decide, escreve a spec e aprova; o Claude executa por etapas, dentro de uma configuração restritiva, com sessão limpa e trava em toda ação com efeito real.",
+   "color": "6"
+  },
+  {
+   "id": "g0",
+   "type": "group",
+   "x": -170,
+   "y": -885,
+   "width": 340,
+   "height": 420,
+   "label": "Arquiteto e modelo",
+   "color": "1"
+  },
+  {
+   "id": "g0n0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/01-arquitetura-e-fundamentos.md",
+   "x": -150,
+   "y": -835,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development.md",
+   "x": -150,
+   "y": -745,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n2",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/01-fundamentos.md",
+   "x": -150,
+   "y": -655,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n3",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/04-arquitetura-e-projetos.md",
+   "x": -150,
+   "y": -565,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1",
+   "type": "group",
+   "x": 609,
+   "y": -547,
+   "width": 340,
+   "height": 420,
+   "label": "Configuração",
+   "color": "2"
+  },
+  {
+   "id": "g1n0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/02-configuracoes-e-settings.md",
+   "x": 629,
+   "y": -497,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/03-skills-superpoderes.md",
+   "x": 629,
+   "y": -407,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n2",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/04-hooks-e-automacoes.md",
+   "x": 629,
+   "y": -317,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n3",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/02-configuracoes.md",
+   "x": 629,
+   "y": -227,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2",
+   "type": "group",
+   "x": 609,
+   "y": 172,
+   "width": 340,
+   "height": 330,
+   "label": "Escala",
+   "color": "3"
+  },
+  {
+   "id": "g2n0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/05-multi-agents-e-mcp.md",
+   "x": 629,
+   "y": 222,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/03-escala.md",
+   "x": 629,
+   "y": 312,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n2",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/05-projetos-reais.md",
+   "x": 629,
+   "y": 402,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3",
+   "type": "group",
+   "x": -170,
+   "y": 465,
+   "width": 340,
+   "height": 420,
+   "label": "Aplicação",
+   "color": "4"
+  },
+  {
+   "id": "g3n0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/aplicacao-participa.md",
+   "x": -150,
+   "y": 515,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/07-meta-team-agents-trafego.md",
+   "x": -150,
+   "y": 605,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n2",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/06-meta-team-agents.md",
+   "x": -150,
+   "y": 695,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n3",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/00-mapa-das-aulas.md",
+   "x": -150,
+   "y": 785,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4",
+   "type": "group",
+   "x": -949,
+   "y": 217,
+   "width": 340,
+   "height": 240,
+   "label": "Operação de sessão",
+   "color": "5"
+  },
+  {
+   "id": "g4n0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo.md",
+   "x": -929,
+   "y": 267,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4n1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/05-projetos-reais.md",
+   "x": -929,
+   "y": 357,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g5",
+   "type": "group",
+   "x": -949,
+   "y": -457,
+   "width": 340,
+   "height": 240,
+   "label": "Segurança",
+   "color": "6"
+  },
+  {
+   "id": "g5n0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/frameworks/09-seguranca-e-limites.md",
+   "x": -929,
+   "y": -407,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g5n1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/notas_curso/07-imersao-agencia-e-lives.md",
+   "x": -929,
+   "y": -317,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "s0",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md",
+   "subpath": "#Decisões",
+   "x": -350,
+   "y": 1050,
+   "width": 700,
+   "height": 400,
+   "color": "4"
+  },
+  {
+   "id": "s1",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md",
+   "subpath": "#Ligações com outros cérebros",
+   "x": -350,
+   "y": -1450,
+   "width": 700,
+   "height": 400,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "centro",
+   "toNode": "g0",
+   "label": "Arquiteto e modelo"
+  },
+  {
+   "id": "e1",
+   "fromNode": "centro",
+   "toNode": "g1",
+   "label": "Configuração"
+  },
+  {
+   "id": "e2",
+   "fromNode": "centro",
+   "toNode": "g2",
+   "label": "Escala"
+  },
+  {
+   "id": "e3",
+   "fromNode": "centro",
+   "toNode": "g3",
+   "label": "Aplicação"
+  },
+  {
+   "id": "e4",
+   "fromNode": "centro",
+   "toNode": "g4",
+   "label": "Operação de sessão"
+  },
+  {
+   "id": "e5",
+   "fromNode": "centro",
+   "toNode": "g5",
+   "label": "Segurança"
+  },
+  {
+   "id": "es0",
+   "fromNode": "centro",
+   "toNode": "s0",
+   "label": "se X, faça Y"
+  },
+  {
+   "id": "es1",
+   "fromNode": "centro",
+   "toNode": "s1",
+   "label": "pontes"
+  }
+ ]
+}

@@ -5,6 +5,8 @@ atualizado: 2026-10-19
 
 # Érico Rocha (Cérebro de Referência)
 
+Mapa mental: [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL]] · visual: [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL.canvas|Canvas]] · ficha: [[pessoas/erico-rocha]]
+
 > **Especialidade:** lançamento de produto em picos de venda (o "6 em 7"), sequência de gatilhos mentais, promessa pelo destino ("Roma"), script de vendas em aula ao vivo e operação de evento online (captação, aquecimento, CPLs, carrinho, debriefing).
 > **Base de conhecimento:** curso Fórmula de Lançamento (64 módulos, 412 aulas, cerca de 182 h), lido pela legenda da Hotmart em 19/10/2026 e resumido aula por aula em `notas_curso/`. Boa parte das aulas é dada pela equipe dele, não por ele; os números de faturamento são autodeclarados (duvidoso).
 

@@ -1,0 +1,344 @@
+{
+ "nodes": [
+  {
+   "id": "centro",
+   "type": "text",
+   "x": -220,
+   "y": -90,
+   "width": 440,
+   "height": 180,
+   "text": "# Leandro Ladeira\n\nvender todo santo dia com fluxos perpétuos que têm várias setas apontando para cada produto, usar picos de venda só para acelerar, e escrever copy honesta que quebra a objeção antes de o cliente pensar nela.",
+   "color": "6"
+  },
+  {
+   "id": "g0",
+   "type": "group",
+   "x": -170,
+   "y": -930,
+   "width": 340,
+   "height": 510,
+   "label": "Copy e Persuasão",
+   "color": "1"
+  },
+  {
+   "id": "g0n0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao.md",
+   "x": -150,
+   "y": -880,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites.md",
+   "x": -150,
+   "y": -790,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n2",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/07-redacao-publicitaria.md",
+   "x": -150,
+   "y": -700,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n3",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/03-introducao.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n4",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/00-mapa-das-aulas.md",
+   "x": -150,
+   "y": -520,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1",
+   "type": "group",
+   "x": 609,
+   "y": -547,
+   "width": 340,
+   "height": 420,
+   "label": "Anúncios e Conteúdo",
+   "color": "2"
+  },
+  {
+   "id": "g1n0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos.md",
+   "x": 629,
+   "y": -497,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias.md",
+   "x": 629,
+   "y": -407,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n2",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/08-trafego-pago.md",
+   "x": 629,
+   "y": -317,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n3",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/09-conteudo.md",
+   "x": 629,
+   "y": -227,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2",
+   "type": "group",
+   "x": 609,
+   "y": 82,
+   "width": 340,
+   "height": 510,
+   "label": "Fluxos de Venda",
+   "color": "3"
+  },
+  {
+   "id": "g2n0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda.md",
+   "x": 629,
+   "y": 132,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas.md",
+   "x": 629,
+   "y": 222,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n2",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/04-email.md",
+   "x": 629,
+   "y": 312,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n3",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto.md",
+   "x": 629,
+   "y": 402,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n4",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/05-criacao-do-produto.md",
+   "x": 629,
+   "y": 492,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3",
+   "type": "group",
+   "x": -170,
+   "y": 510,
+   "width": 340,
+   "height": 330,
+   "label": "Venda 1 a 1",
+   "color": "4"
+  },
+  {
+   "id": "g3n0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout.md",
+   "x": -150,
+   "y": 560,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr.md",
+   "x": -150,
+   "y": 650,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n2",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/12-palestras-e-bonus.md",
+   "x": -150,
+   "y": 740,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4",
+   "type": "group",
+   "x": -949,
+   "y": 217,
+   "width": 340,
+   "height": 240,
+   "label": "Pico de Vendas",
+   "color": "5"
+  },
+  {
+   "id": "g4n0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho.md",
+   "x": -929,
+   "y": 267,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4n1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda.md",
+   "x": -929,
+   "y": 357,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g5",
+   "type": "group",
+   "x": -949,
+   "y": -502,
+   "width": 340,
+   "height": 330,
+   "label": "Oferta e Esteira",
+   "color": "6"
+  },
+  {
+   "id": "g5n0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell.md",
+   "x": -929,
+   "y": -452,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g5n1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/10-mercado-digital.md",
+   "x": -929,
+   "y": -362,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g5n2",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/notas_curso/11-administrativo-financeiro.md",
+   "x": -929,
+   "y": -272,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "s0",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL.md",
+   "subpath": "#Decisões",
+   "x": -350,
+   "y": 1050,
+   "width": 700,
+   "height": 400,
+   "color": "4"
+  },
+  {
+   "id": "s1",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL.md",
+   "subpath": "#Ligações com outros cérebros",
+   "x": -350,
+   "y": -1450,
+   "width": 700,
+   "height": 400,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "centro",
+   "toNode": "g0",
+   "label": "Copy e Persuasão"
+  },
+  {
+   "id": "e1",
+   "fromNode": "centro",
+   "toNode": "g1",
+   "label": "Anúncios e Conteúdo"
+  },
+  {
+   "id": "e2",
+   "fromNode": "centro",
+   "toNode": "g2",
+   "label": "Fluxos de Venda"
+  },
+  {
+   "id": "e3",
+   "fromNode": "centro",
+   "toNode": "g3",
+   "label": "Venda 1 a 1"
+  },
+  {
+   "id": "e4",
+   "fromNode": "centro",
+   "toNode": "g4",
+   "label": "Pico de Vendas"
+  },
+  {
+   "id": "e5",
+   "fromNode": "centro",
+   "toNode": "g5",
+   "label": "Oferta e Esteira"
+  },
+  {
+   "id": "es0",
+   "fromNode": "centro",
+   "toNode": "s0",
+   "label": "se X, faça Y"
+  },
+  {
+   "id": "es1",
+   "fromNode": "centro",
+   "toNode": "s1",
+   "label": "pontes"
+  }
+ ]
+}

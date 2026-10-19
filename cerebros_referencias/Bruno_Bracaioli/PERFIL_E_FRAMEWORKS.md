@@ -5,6 +5,8 @@ atualizado: 2026-10-19
 
 # Bruno Bracaioli (Cérebro de Referência)
 
+Mapa mental: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]] · visual: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas|Canvas]] · ficha: [[pessoas/bruno-bracaioli]]
+
 > **Especialidade:** uso do Claude Code como arquiteto de software: configuração do projeto (`CLAUDE.md`, settings, skills, hooks), spec antes do código, agentes em paralelo, MCP, higiene de sessão e segurança desde a base (DevSecOps), aplicados a projetos reais como dossiê de empresa, scanner de repositório, carrossel e agência de tráfego com Meta Ads.
 > **Base de conhecimento:** curso Claude Code Architect (50 gravações, cerca de 47 h), das quais 23 estão transcritas e lidas em 19/10/2026 (F01, F02 e F30 a F50). As outras 27 (lives, Imersão AgêncIA e Desafio MVP15) ainda estão em transcrição. Credenciais e números do autor (parceria com a Anthropic, faturamento, casos) são autodeclarados (duvidoso).
 

@@ -5,6 +5,8 @@ atualizado: 2026-10-19
 
 # Especialistas Obsidian (Cérebro de Referência)
 
+Mapa mental: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · visual: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]] · ficha: [[pessoas/especialistas-obsidian]]
+
 > **Especialidade:** organizar um segundo cérebro no Obsidian: cofre local em Markdown, links no lugar de pastas, MOCs, tags e YAML, modelos com Templates e Templater, consultas com Dataview, captura e processamento (inbox, Readwise, Zettelkasten), backup, segurança de plugins e IA sobre as notas.
 > **Base de conhecimento:** playlist Mastering Obsidian, 31 vídeos do canal de Sergio (2022 e 2023), transcritos e traduzidos para o português (cerca de 78 mil palavras). Os 31 vídeos, o índice e o guia foram lidos e resumidos em 19/10/2026. O `.zip` da pasta não foi aberto. Telas, plugins e preços são "como dito na gravação" e mudaram desde então.
 

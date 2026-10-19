@@ -25,6 +25,7 @@ Todo cérebro [P] segue a mesma ordem de leitura, do mais curto ao mais longo:
 | Peça | Para que serve | Quem tem |
 | --- | --- | --- |
 | `PERFIL_E_FRAMEWORKS.md` | Porta de entrada: tese, por onde começar, lista de frameworks e notas, cuidados | Todos |
+| `MAPA_MENTAL.md` (e `MAPA_MENTAL.canvas`) | Visão do cérebro numa página: temas, frameworks e ligações, em texto e no Canvas | Ladeira, Érico, InfluLab, Bruno, Obsidian |
 | `aplicacao-participa.md` | Resposta direta: o que serve na venda de holding, top técnicas, por área, o que não serve | Ladeira e Érico |
 | `notas_curso/00-mapa-das-aulas.md` | Achar uma aula ou vídeo pelo tema; aponta a nota do módulo e a transcrição | Ladeira, InfluLab, Érico, Obsidian |
 | `notas_curso/NN-...` | Resumo aula por aula de um bloco de módulos | Todos os [P] |
@@ -42,6 +43,15 @@ Onde fica a transcrição bruta de cada um:
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
+
+## Mapas mentais
+
+- Leandro Ladeira: [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL]] · [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL.canvas|Canvas]]
+- Érico Rocha: [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL]] · [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL.canvas|Canvas]]
+- InfluLab: [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL]] · [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.canvas|Canvas]]
+- Bruno Bracaioli: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas|Canvas]]
+- Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
+- Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
 ## 3. Os cérebros
 

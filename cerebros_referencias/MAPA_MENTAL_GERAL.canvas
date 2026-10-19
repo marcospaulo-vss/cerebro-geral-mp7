@@ -1,0 +1,172 @@
+{
+ "nodes": [
+  {
+   "id": "centro",
+   "type": "file",
+   "file": "cerebros_referencias/MAPA_MENTAL_GERAL.md",
+   "x": 300,
+   "y": -150,
+   "width": 1200,
+   "height": 500,
+   "color": "6"
+  },
+  {
+   "id": "g_lad",
+   "type": "group",
+   "label": "Vender todo dia e no 1 a 1",
+   "x": -1320,
+   "y": -750,
+   "width": 1240,
+   "height": 1020,
+   "color": "1"
+  },
+  {
+   "id": "lad",
+   "type": "file",
+   "file": "cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL.md",
+   "x": -1300,
+   "y": -700,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "g_eri",
+   "type": "group",
+   "label": "Vender em picos de evento",
+   "x": 280,
+   "y": -750,
+   "width": 1240,
+   "height": 1020,
+   "color": "2"
+  },
+  {
+   "id": "eri",
+   "type": "file",
+   "file": "cerebros_referencias/Erico_Rocha/MAPA_MENTAL.md",
+   "x": 300,
+   "y": -700,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "g_inf",
+   "type": "group",
+   "label": "Conteúdo em vídeo com IA",
+   "x": -1320,
+   "y": 450,
+   "width": 1240,
+   "height": 1020,
+   "color": "3"
+  },
+  {
+   "id": "inf",
+   "type": "file",
+   "file": "cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.md",
+   "x": -1300,
+   "y": 500,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "g_bru",
+   "type": "group",
+   "label": "Montar a máquina",
+   "x": 280,
+   "y": 450,
+   "width": 1240,
+   "height": 1020,
+   "color": "4"
+  },
+  {
+   "id": "bru",
+   "type": "file",
+   "file": "cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md",
+   "x": 300,
+   "y": 500,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "g_obs",
+   "type": "group",
+   "label": "Organizar o cofre",
+   "x": 1880,
+   "y": 450,
+   "width": 1240,
+   "height": 1020,
+   "color": "5"
+  },
+  {
+   "id": "obs",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.md",
+   "x": 1900,
+   "y": 500,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "g_rai",
+   "type": "group",
+   "label": "Tom e leitura",
+   "x": 1880,
+   "y": -750,
+   "width": 1240,
+   "height": 1020,
+   "color": "6"
+  },
+  {
+   "id": "rai",
+   "type": "file",
+   "file": "cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS.md",
+   "x": 1900,
+   "y": -700,
+   "width": 1200,
+   "height": 950
+  }
+ ],
+ "edges": [
+  {
+   "id": "p0",
+   "fromNode": "lad",
+   "toNode": "eri",
+   "label": "script, objeções, garantia, réguas"
+  },
+  {
+   "id": "p1",
+   "fromNode": "lad",
+   "toNode": "inf",
+   "label": "roteiro e gancho do vídeo"
+  },
+  {
+   "id": "p2",
+   "fromNode": "eri",
+   "toNode": "inf",
+   "label": "conteúdo de aquecimento"
+  },
+  {
+   "id": "p3",
+   "fromNode": "lad",
+   "toNode": "bru",
+   "label": "réguas e qualificação viram skill ou agente"
+  },
+  {
+   "id": "p4",
+   "fromNode": "eri",
+   "toNode": "bru",
+   "label": "automação do evento"
+  },
+  {
+   "id": "p5",
+   "fromNode": "bru",
+   "toNode": "obs",
+   "label": "Claude lendo o cofre"
+  },
+  {
+   "id": "p6",
+   "fromNode": "rai",
+   "toNode": "lad",
+   "label": "tom provocativo na copy"
+  }
+ ]
+}

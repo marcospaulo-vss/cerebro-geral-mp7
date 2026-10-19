@@ -1,0 +1,265 @@
+{
+ "nodes": [
+  {
+   "id": "centro",
+   "type": "text",
+   "x": -220,
+   "y": -90,
+   "width": 440,
+   "height": 180,
+   "text": "# Especialistas Obsidian\n\nvocê não decide onde guardar a nota, decide como vai encontrá-la; link antes de pasta, modelo para o que se repete, metadado que a máquina lê e processamento no lugar de arquivo morto.",
+   "color": "6"
+  },
+  {
+   "id": "g0",
+   "type": "group",
+   "x": -170,
+   "y": -885,
+   "width": 340,
+   "height": 420,
+   "label": "Estrutura",
+   "color": "1"
+  },
+  {
+   "id": "g0n0",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/frameworks/01-estrutura-do-vault-e-mocs.md",
+   "x": -150,
+   "y": -835,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n1",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/01-fundamentos-e-configuracao.md",
+   "x": -150,
+   "y": -745,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n2",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/02-organizacao-links-tags-mocs.md",
+   "x": -150,
+   "y": -655,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g0n3",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/00-mapa-das-aulas.md",
+   "x": -150,
+   "y": -565,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1",
+   "type": "group",
+   "x": 685,
+   "y": -328,
+   "width": 340,
+   "height": 240,
+   "label": "Ligação",
+   "color": "2"
+  },
+  {
+   "id": "g1n0",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/frameworks/02-links-tags-e-yaml.md",
+   "x": 705,
+   "y": -278,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g1n1",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/02-organizacao-links-tags-mocs.md",
+   "x": 705,
+   "y": -188,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2",
+   "type": "group",
+   "x": 359,
+   "y": 381,
+   "width": 340,
+   "height": 330,
+   "label": "Automação",
+   "color": "3"
+  },
+  {
+   "id": "g2n0",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/frameworks/03-templates-e-templater.md",
+   "x": 379,
+   "y": 431,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n1",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/frameworks/04-dataview-consultas-prontas.md",
+   "x": 379,
+   "y": 521,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g2n2",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/03-automacao-templates-dataview-templater.md",
+   "x": 379,
+   "y": 611,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3",
+   "type": "group",
+   "x": -699,
+   "y": 381,
+   "width": 340,
+   "height": 330,
+   "label": "Fluxo de conhecimento",
+   "color": "4"
+  },
+  {
+   "id": "g3n0",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/frameworks/05-fluxo-de-captura-e-processamento.md",
+   "x": -679,
+   "y": 431,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n1",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/04-fluxos-de-uso-conteudo-diario-ia.md",
+   "x": -679,
+   "y": 521,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g3n2",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN.md",
+   "x": -679,
+   "y": 611,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4",
+   "type": "group",
+   "x": -1025,
+   "y": -373,
+   "width": 340,
+   "height": 330,
+   "label": "Proteção",
+   "color": "5"
+  },
+  {
+   "id": "g4n0",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/frameworks/06-backup-plugins-e-ia.md",
+   "x": -1005,
+   "y": -323,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4n1",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/01-fundamentos-e-configuracao.md",
+   "x": -1005,
+   "y": -233,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "g4n2",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/notas_curso/04-fluxos-de-uso-conteudo-diario-ia.md",
+   "x": -1005,
+   "y": -143,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "s0",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.md",
+   "subpath": "#Decisões",
+   "x": -350,
+   "y": 1050,
+   "width": 700,
+   "height": 400,
+   "color": "4"
+  },
+  {
+   "id": "s1",
+   "type": "file",
+   "file": "cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.md",
+   "subpath": "#Ligações com outros cérebros",
+   "x": -350,
+   "y": -1450,
+   "width": 700,
+   "height": 400,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "centro",
+   "toNode": "g0",
+   "label": "Estrutura"
+  },
+  {
+   "id": "e1",
+   "fromNode": "centro",
+   "toNode": "g1",
+   "label": "Ligação"
+  },
+  {
+   "id": "e2",
+   "fromNode": "centro",
+   "toNode": "g2",
+   "label": "Automação"
+  },
+  {
+   "id": "e3",
+   "fromNode": "centro",
+   "toNode": "g3",
+   "label": "Fluxo de conhecimento"
+  },
+  {
+   "id": "e4",
+   "fromNode": "centro",
+   "toNode": "g4",
+   "label": "Proteção"
+  },
+  {
+   "id": "es0",
+   "fromNode": "centro",
+   "toNode": "s0",
+   "label": "se X, faça Y"
+  },
+  {
+   "id": "es1",
+   "fromNode": "centro",
+   "toNode": "s1",
+   "label": "pontes"
+  }
+ ]
+}
