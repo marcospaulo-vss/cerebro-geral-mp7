@@ -2,7 +2,7 @@
 tipo: plano
 dominio: mensageria
 dono: Marcos Paulo
-status: em execução (v5)
+status: em execução (v6)
 atualizado: 2026-10-19
 fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utility, arte-mensageria, live-mensageria e email-activecampaign; notas "Marcio - preferencia de copy em 1a pessoa humanizada", "Marcio - a copy convence pelo reconhecimento", "CNHF - o avatar tem SEDE de tecnica", "feedback-venda-por-mensagem"); cerebros_referencias/Leandro_Ladeira/frameworks (04-email, 05-whatsapp-e-pre-checkout, 07-pico); planilha da régua THB de 19/10; mensageria/meteorico.md
 ---
@@ -10,6 +10,8 @@ fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utili
 # Live de 21/10, 19h30 · ex-alunos do Holding Masters
 
 Volta para [[mensageria/CONTEXT]]. Método de origem: [[mensageria/meteorico]].
+
+> **Peças prontas de hoje e amanhã** (artes, 3 templates por imagem e e-mails em HTML): [[mensageria/pecas-hm21/README]]. **Mudança da v6:** o WhatsApp sai pela Unnichat; o botão "Ver detalhes" é de URL e leva ao `[LINK DO SITE]` (não ao grupo), mais "Sair". Por isso a resposta ao "Ver detalhes" (seção 5) deixa de valer até segunda ordem.
 
 ## Como vai funcionar
 
@@ -268,3 +270,4 @@ Sem custo e sem regra da Meta: aqui cabe o tom mais quente. Tudo em 1ª pessoa.
 | v3 | Copy com as regras do João e do Ladeira; fases do ATM com tags; um arquivo só |
 | v4 | API com imagem e duas camadas; confirmação de presença; tag `hm21_sql` |
 | **v5** | "Como vai funcionar" e índice no topo; tudo em 1ª pessoa (com reserva impessoal na API); ficha de copy de cada imagem (título, apoio, CTA e pose) para a skill `arte-mensageria` |
+| **v6** | Unnichat no lugar da Infobip; botão "Ver detalhes" com link do site; 5 artes, 15 templates (3 por imagem) e 3 e-mails HTML de hoje e amanhã em `mensageria/pecas-hm21/` |
