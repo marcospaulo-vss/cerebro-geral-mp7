@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-10-16
+atualizado: 2026-10-19
 ---
 
 # Cursos
@@ -60,3 +60,14 @@ whisper-cli -m ~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin -l pt -f aula
 - Resultado: `aula.txt` e `aula.srt` (com os tempos). Guardar em `notas/` só o texto revisado, não o bruto.
 - Teste de 16/10/2026: em frases com voz sintética, a transcrição saiu quase certa, com alguns erros de palavra, a cerca de 2,6 vezes a velocidade do áudio (um curso de 2h42 leva cerca de 1h). Teste com voz humana (áudio de WhatsApp de 40 s, mp3): transcreveu em 6,8 s, cerca de 6 vezes a velocidade do áudio (um curso de 2h42 leva cerca de 30 minutos), com um trecho duvidoso. O `whisper-cli` lê `.mp3`, `.wav` e `.flac` direto. **Áudio de WhatsApp em `.ogg` (codec Opus) ele não lê**: converta antes com `afconvert -f WAVE -d LEI16@16000 -c 1 audio.ogg audio.wav`, que funcionou. Áudio de 99 s levou 12 s para transcrever.
 - Transcrição de vídeo gravado de terceiros é para estudo pessoal e não sobe para o GitHub.
+
+## Como transcrever um curso da Hotmart
+
+Validado em 19/10/2026 com o curso inteiro do Black Friday Infinita: 419 vídeos, 412 com legenda, 0 erros. Pega a legenda que a própria Hotmart gera, então não precisa de Whisper nem de dar play.
+
+1. O Marcos cola o link de uma aula e diz o alcance: a aula, o módulo, alguns módulos ou o curso inteiro.
+2. O Claude abre a aula no Chrome do Marcos (Claude in Chrome, já logado) e segue `mp7-engine/hotmart_lote.js`: lê a árvore de módulos pela API do Club, vai para a página do player e coleta as legendas, gravando aula por aula no navegador.
+3. No fim, baixa **um único** `.json` para `Downloads` (o Chrome bloqueia, sem avisar, vários downloads seguidos) e roda `mp7-engine/hotmart_separar_lote.py`, que grava uma nota por aula em `cursos/<curso>/transcricoes/<modulo>/` e um `INDICE.md`.
+4. A pasta `transcricoes/` do curso entra no `.gitignore`, porque transcrição de terceiros não sobe.
+
+Limites: aula sem legenda fica listada no `INDICE.md` e não é transcrita, porque o vídeo é criptografado. Curso grande leva tempo: o de 182 h levou cerca de 1 hora.

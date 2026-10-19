@@ -58,3 +58,6 @@ scratch/
 # Permitir pacotes leves curados de conhecimento
 !cerebros_referencias/**/*.zip
 
+
+# transcricao de curso de terceiros: estudo pessoal, nao sobe (cursos/CONTEXT.md)
+cursos/black-friday-infinita/transcricoes/

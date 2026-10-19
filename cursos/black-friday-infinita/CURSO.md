@@ -4,7 +4,7 @@ nome: Big Black Friday Infinita (Lançamento Relâmpago)
 origem: Hotmart Club
 recebido: 2026-10-18
 estado: aplicado
-atualizado: 2026-10-18
+atualizado: 2026-10-19
 ---
 
 # Big Black Friday Infinita
@@ -16,7 +16,7 @@ Metodologia de execução de Lançamentos Relâmpago para injeção rápida de c
 
 | Veio | Não veio |
 |---|---|
-| Transcrição oficial extraída diretamente do Hotmart Club via motor HLS MP7 | Vídeos brutos (não sobem para o GitHub) |
+| Transcrição de todo o curso (Fórmula de Lançamento, 64 módulos): 412 aulas, 182 h, pela legenda da própria Hotmart. Índice: [[cursos/black-friday-infinita/transcricoes/INDICE]] | Vídeos brutos. 7 aulas sem legenda (5 de "Principais Dúvidas de Tráfego" e 2 Plantões de Tráfego). Na aula "Aulão Prático FL: Edição de Vídeo pelo CapCut" (93 min), a legenda acaba aos 34 s |
 
 ## Mapa
 
@@ -34,4 +34,5 @@ Metodologia de execução de Lançamentos Relâmpago para injeção rápida de c
 
 ## Onde estão os arquivos
 - Notas: `cursos/black-friday-infinita/notas/`
+- Transcrições: `cursos/black-friday-infinita/transcricoes/`, uma pasta por módulo. Ficam só no computador: estão no `.gitignore` por serem de terceiros
 - Motor de Extração: `mp7-engine/`
