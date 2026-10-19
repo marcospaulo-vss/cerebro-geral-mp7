@@ -1,6 +1,7 @@
 // Artes da régua HM21 (live de 21/10, 19h30, ex-alunos do Holding Masters).
 // Identidade: régua THB das 3 células do João (grafite, laranja, IBM Plex) + foto do Marcio (modelo Pedro Sobral).
-// Uso: node gera-hm21.js <pasta-de-fotos> <pasta-de-saida>
+// Uso: node gera-hm21.js <pasta-de-fotos> <pasta-de-saida> [aviso]
+// Público único (sem MQL) desde a v7 de 19/10.
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const [fotos, saida, modo] = process.argv.slice(2);
 const aviso = modo === 'aviso';
@@ -8,14 +9,10 @@ const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 fs.mkdirSync(saida, { recursive: true });
 
 const pecas = [
-  { id: 'hm21_r1_nmql', dia: 'seg 19/10 20h30', foto: 'hoje_a.jpg', pos: '58% 20%', tag: 'O QUE MUDOU',
+  { id: 'hm21_r1', dia: 'seg 19/10 20h30', foto: 'hoje_a.jpg', pos: '58% 20%', tag: 'O QUE MUDOU',
     h1: 'A Holding de 3 células', em: 'saiu do Sistema.', apoio: 'Na quarta, eu explico ao vivo o que mudou e por quê.' },
-  { id: 'hm21_r1_mql', dia: 'seg 19/10 20h30', foto: 'B1.jpg', pos: '55% 20%', tag: 'PARA QUEM JÁ ESTRUTUROU',
-    h1: 'Você já montou holding', em: 'no modelo anterior?', apoio: 'Na quarta, eu mostro o que muda para essas estruturas.' },
-  { id: 'hm21_r2_nmql', dia: 'ter 20/10 09h', foto: 'pilar3_foto1.jpg', pos: '30% 30%', tag: 'A PERGUNTA',
+  { id: 'hm21_r2', dia: 'ter 20/10 09h', foto: 'pilar3_foto1.jpg', pos: '30% 30%', tag: 'A PERGUNTA',
     h1: 'Segue igual', em: 'ou muda tudo?', apoio: 'Eu não vou responder aqui. Na quarta, ao vivo, você vai ver.' },
-  { id: 'hm21_btw_mql', dia: 'ter 20/10 09h', foto: 'A1.jpg', pos: '55% 20%', tag: 'NA MINHA PAUTA',
-    h1: 'E as holdings que', em: 'você já entregou?', apoio: 'Está na minha pauta de quarta. Traga o seu caso.' },
   { id: 'hm21_m1', dia: 'ter 20/10 17h', foto: 'C1.jpg', pos: '60% 20%', tag: 'VÉSPERA',
     h1: 'Amanhã,', em: '19h30.', apoio: 'Preparei essa reunião para quem passou pelo Holding Masters.' },
 ];
