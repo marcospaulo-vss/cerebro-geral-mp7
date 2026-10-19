@@ -5,7 +5,7 @@ atualizado: 2026-10-19
 
 # Mapa por área dos cérebros de referência
 
-Consulta, não estudo: você chega com uma tarefa, acha a linha e clica. Fora do escopo: Luiz Eduardo (Promovaweb), ainda em processamento.
+Consulta, não estudo: você chega com uma tarefa, acha a linha e clica.
 
 ## 1. Como usar
 
@@ -23,6 +23,7 @@ Consulta, não estudo: você chega com uma tarefa, acha a linha e clica. Fora do
 | Leandro Ladeira | Copy, vendas 1 a 1, WhatsApp, e-mail, anúncios, oferta, pico de vendas | [P] | 157 aulas (55 h), 10 frameworks, 9 notas de módulo | [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS|Ladeira: perfil]]; [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa|Ladeira: aplicacao-participa]] | Holding e serviço jurídico em si; metade é infoproduto que não serve (ver aplicacao-participa, seção 5) |
 | InfluLab (Gabriel Morais) | Vídeo vertical com IA, persona, prompts, TikTok Shop, agência de vídeo IA | [P] | 69 aulas (18,5 h), 26 materiais, 6 frameworks | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS|InfluLab: perfil]] | Copy de venda consultiva; parte do curso é pitch de afiliado e promessa de renda |
 | Bruno Bracaioli | Claude Code, CLAUDE.md, skills, hooks, MCP, multi-agentes, tráfego com agentes | [P] | 50 gravações (47 h), 7 frameworks, 7 notas | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS|Bruno: perfil]] | Copy e vendas; o módulo de tráfego é análise crítica, não manual de mídia |
+| Luiz Eduardo (Promovaweb) | Infraestrutura VPS (Hetzner, DO), Docker Swarm, Traefik, n8n avançado, Mautic, Typebot, Evolution API v2, DevOps | [P] | 462 aulas (91,4 h), 6 frameworks, 7 notas | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|Promovaweb: perfil]]; [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Promovaweb: índice]] | Métodos de copy ou persuasão comercial; o foco é 100% arquitetura técnica, engenharia e código |
 | Érico Rocha | Fórmula de Lançamento: lançamento semente, clássico e relâmpago, oferta, tráfego, webinário | [B] | 64 módulos, 412 aulas (182 h) | [[cerebros_referencias/Erico_Rocha/Erico_Rocha|Erico: ficha]]; [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento|Erico: indice das 412 aulas]] | Resumos e frameworks; 7 aulas sem legenda; nada de mensagem 1 a 1 nem venda consultiva |
 | Raian Santos | Posicionamento, mentalidade, leitura, livros como ativo | [L] | 2 vídeos (103 livros; top 5) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS|Raian: perfil]] | Método ou framework de venda, copy ou mensageria |
 | Especialistas Obsidian | Obsidian: MOCs, templates, Dataview, Templater, Zettelkasten, IA no vault | [P]/[B] | 31 vídeos em português | [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST|Obsidian: indice]]; [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN|Obsidian: guia]] | Nada de negócio; só método de organizar nota. Vídeos em transcrição, o guia é curto |
