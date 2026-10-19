@@ -37,17 +37,17 @@ Acesse o conhecimento destilado e frameworks prontos para consulta rápida e inj
 ## 🧭 Mapas de Conteúdo (MOCs) por Tema
 
 ### 🎯 1. Copywriting & Persuasão
-- **Fundamentos & Visão:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao|Visão e Persuasão no Perpétuo]]
-- **Ganchos & Criativos:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos|Anúncios e Ganchos]]
-- **VSL & Pitch de Alta Conversão:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas|VSL e Aula de Vendas]]
-- **E-mails & Réguas:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email|Frameworks de E-mail]]
-- **WhatsApp & Pré-Checkout:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout|WhatsApp e Recuperação]]
-- **Storytelling:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias|Conteúdo, Hooks e Histórias]]
+- **Fundamentos & Visão:** [[cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao|Visão e Persuasão no Perpétuo]]
+- **Ganchos & Criativos:** [[cerebros_referencias/Leandro_Ladeira/frameworks/02-anuncios-e-ganchos|Anúncios e Ganchos]]
+- **VSL & Pitch de Alta Conversão:** [[cerebros_referencias/Leandro_Ladeira/frameworks/03-vsl-e-aula-de-vendas|VSL e Aula de Vendas]]
+- **E-mails & Réguas:** [[cerebros_referencias/Leandro_Ladeira/frameworks/04-email|Frameworks de E-mail]]
+- **WhatsApp & Pré-Checkout:** [[cerebros_referencias/Leandro_Ladeira/frameworks/05-whatsapp-e-pre-checkout|WhatsApp e Recuperação]]
+- **Storytelling:** [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias|Conteúdo, Hooks e Histórias]]
 
 ### 💼 2. Vendas, Ofertas & Escala
-- **Vendas 1 a 1 & SDR:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr|SPIN e Qualificação SDR]]
-- **Ofertas Irresistíveis:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell|Order Bump, Upsell e Downsell]]
-- **Pico & Webinário:** [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho|Webinários e Abertura de Carrinho]]
+- **Vendas 1 a 1 & SDR:** [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr|SPIN e Qualificação SDR]]
+- **Ofertas Irresistíveis:** [[cerebros_referencias/Leandro_Ladeira/frameworks/08-ofertas-bump-upsell-downsell|Order Bump, Upsell e Downsell]]
+- **Pico & Webinário:** [[cerebros_referencias/Leandro_Ladeira/frameworks/07-pico-webinario-carrinho|Webinários e Abertura de Carrinho]]
 - **Concepção de Produto:** [[cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto|Concepção e Posicionamento]]
 - **Fluxos de Venda:** [[cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda|Estruturação de Funis]]
 
@@ -76,8 +76,8 @@ Acesso às áreas de trabalho e execução:
 - **Script Transcritor YouTube:** `transcritor_youtube.py` (0 tokens de IA, legendas instantâneas + fallback Whisper)
 - **Status do Pipeline Telegram (VTSD 2026):** ✅ **100% Concluído** (157/157 aulas transcritas, 55h de áudio, 0 tokens) — [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026|Ver Índice Completo]]
 - **Status do Pipeline Telegram (InfluLab 2026):** ✅ **100% Concluído** (69/69 aulas transcritas, 18.57h de áudio, 0 tokens) — [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB|Ver Índice Completo]]
-- **Status do Pipeline Telegram (Claude Code Architect):** 🔄 **Em Processamento Ativo** (50 aulas, 41.54 GB, 47.7h) — [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_BRACAIOLI|Abrir Painel ao Vivo]]
-- **Status do Pipeline Telegram (Formação Promova Web):** 🔄 **Em Processamento Ativo** (462 aulas, 49.57 GB, 91.4h) — [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_PROMOVAWEB|Abrir Painel ao Vivo]]
+- **Status do Pipeline Telegram (Claude Code Architect):** 🔄 **Em Processamento Ativo** (50 aulas, 41.54 GB, 47.7h) — [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_BRACAIOLI|Painel Markdown]] | [Painel Web ao Vivo](http://localhost:8877)
+- **Status do Pipeline Telegram (Formação Promova Web):** 🔄 **Em Processamento Ativo** (462 aulas, 49.57 GB, 91.4h) — [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_PROMOVAWEB|Painel Markdown]] | [Painel Web ao Vivo](http://localhost:8879)
 - **Motor Hotmart & Áreas de Membros:** `mp7-engine/hotmart_userscript.user.js` (Botão 1 clique no Chrome) + `hotmart_chat_transcriber.py` (via Chat)
 - **Novo Curso Transcrito (Hotmart):** [[cursos/black-friday-infinita/CURSO|Big Black Friday Infinita - Lançamento Relâmpago]]
 - **Histórico Ouro da Sessão:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7|Registro Histórico Completo]]
