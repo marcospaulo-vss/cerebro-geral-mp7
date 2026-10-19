@@ -77,6 +77,7 @@ Acesso às áreas de trabalho e execução:
 - **Status do Pipeline Telegram (VTSD 2026):** ✅ **100% Concluído** (157/157 aulas transcritas, 55h de áudio, 0 tokens) — [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026|Ver Índice Completo]]
 - **Status do Pipeline Telegram (InfluLab 2026):** ✅ **100% Concluído** (69/69 aulas transcritas, 18.57h de áudio, 0 tokens) — [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB|Ver Índice Completo]]
 - **Status do Pipeline Telegram (Claude Code Architect):** 🔄 **Em Processamento Ativo** (50 aulas, 41.54 GB, 47.7h) — [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_BRACAIOLI|Abrir Painel ao Vivo]]
+- **Status do Pipeline Telegram (Formação Promova Web):** 🔄 **Em Processamento Ativo** (462 aulas, 49.57 GB, 91.4h) — [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Ver Índice das Aulas]] | [[00_STATUS_PROCESSO_PROMOVAWEB|Abrir Painel ao Vivo]]
 - **Motor Hotmart & Áreas de Membros:** `mp7-engine/hotmart_userscript.user.js` (Botão 1 clique no Chrome) + `hotmart_chat_transcriber.py` (via Chat)
 - **Novo Curso Transcrito (Hotmart):** [[cursos/black-friday-infinita/CURSO|Big Black Friday Infinita - Lançamento Relâmpago]]
 - **Histórico Ouro da Sessão:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7|Registro Histórico Completo]]
