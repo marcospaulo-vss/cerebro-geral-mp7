@@ -1,40 +1,61 @@
-# 🎯 Célebre: Leandro Ladeira (Cérebro de Referência)
+---
+tipo: perfil
+atualizado: 2026-10-19
+---
 
-> **Especialidade:** Copywriting Anti-Clichê, Vendas no Perpétuo (VTSD), Narrativas Cômicas e Quebra de Objeções Invisíveis.
+# Leandro Ladeira (Cérebro de Referência)
+
+> **Especialidade:** Copywriting anti-clichê, vendas no perpétuo (VTSD), narrativas cômicas e quebra de objeções invisíveis.
+> **Base de conhecimento:** curso Venda Todo Santo Dia 2026. PDFs e páginas de links lidos em 17/10/2026; as 157 aulas em vídeo (55 h) transcritas e estudadas em 19/10/2026.
 
 ---
 
-## 📌 Visão e Tese Central
+## Visão e tese central
 
-- **Vender Todo Santo Dia:** Em vez de depender exclusivamente de picos estressantes de lançamentos a cada 3 meses, constrói-se uma máquina de vendas diária com tráfego contínuo e automação.
-- **Copy sem "Papo Furado":** Rejeição ao tom formal e robótico. A copy do Ladeira parece uma conversa de boteco: humana, direta, autocrítica e com humor.
-- **Garantia Incondicional como Arma:** Redução máxima de risco para o cliente. Se o produto for bom, a garantia vende mais do que a promessa.
-- **Quebra Preventiva de Objeção:** Falar o defeito do produto antes que o cliente pense nele. Isso gera confiança imediata.
-
----
-
-## 📂 Arquivos e Frameworks no Cérebro
-
-### 1. Frameworks de Copy e Vendas
-- `frameworks_copy/01-visao-e-persuasao.md`
-- `frameworks_copy/02-anuncios-e-ganchos.md`
-- `frameworks_copy/03-vsl-e-aula-de-vendas.md`
-- `frameworks_copy/04-email.md`
-- `frameworks_copy/05-whatsapp-e-pre-checkout.md`
-- `frameworks_copy/06-vendas-1a1-spin-e-sdr.md`
-- `frameworks_copy/07-pico-webinario-carrinho.md`
-- `frameworks_copy/08-ofertas-bump-upsell-downsell.md`
-- `frameworks_copy/09-conteudo-hooks-historias.md`
-- `frameworks_copy/10-checklists-e-limites.md`
-
-### 2. Transcrições Integrais do Curso (VTSD 2026)
-- As **157 aulas** transcritas (55 horas de conteúdo) ficam centralizadas em:
-  👉 [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026|Índice Mestre de 157 Aulas]]
-  👉 Pasta física: `cursos/Venda_Todo_Santo_Dia_2026/transcricoes/`
+- **Vender todo santo dia:** em vez de depender de picos de lançamento a cada 3 meses, constrói-se uma máquina de vendas diária com tráfego contínuo e automação, e usam-se picos de venda para acelerar.
+- **Copy sem papo furado:** tom humano, direto, autocrítico e com humor, em vez do tom formal e robótico.
+- **Garantia como arma:** reduzir o risco do cliente; se o produto é bom, a garantia vende mais do que a promessa.
+- **Quebra preventiva de objeção:** falar o defeito do produto antes que o cliente pense nele gera confiança.
 
 ---
 
-## 🎙️ Como o Maestro Acopla este Cérebro
-Quando você quiser redigir ou estruturar com base no Ladeira:
-- **Tom de voz:** Informal, honesto até doer, quebra de objeção frontal, histórias de fracassos reais antes do sucesso.
+## Por onde começar
+
+| Quero | Abra |
+| ----- | ---- |
+| Saber o que dá para usar na venda de holding | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa]] |
+| Achar uma aula pelo tema | [[cerebros_referencias/Leandro_Ladeira/notas_curso/00-mapa-das-aulas]] |
+| Uma técnica pronta (como fazer, modelo, quando usar) | `frameworks_copy/` (lista abaixo) |
+| O resumo de um módulo, aula por aula | `notas_curso/` (lista abaixo) |
+| A fala integral de uma aula | [[cursos/Venda_Todo_Santo_Dia_2026/00_INDICE_VTSD_2026]] |
+
+## Frameworks (a técnica, por tema)
+
+- `frameworks_copy/01-visao-e-persuasao.md`: persuasão, Blair Warren, gatilhos, mecanismo único, KFD, avatar, quebra de objeção.
+- `frameworks_copy/02-anuncios-e-ganchos.md`: funil de 4 anúncios, mandala, filtro de copy, remarketing.
+- `frameworks_copy/03-vsl-e-aula-de-vendas.md`: VSL, webinar, página de vendas e de captura.
+- `frameworks_copy/04-email.md`: e-mail, sequência de isca digital, e-mails de pico.
+- `frameworks_copy/05-whatsapp-e-pre-checkout.md`: anúncio para conversa, SPIN no chat, pré-checkout, recuperação.
+- `frameworks_copy/06-vendas-1a1-spin-e-sdr.md`: SDR e closer, método DEF, reunião de 8 pontos, follow-up, métricas.
+- `frameworks_copy/07-pico-webinario-carrinho.md`: picos de venda, webinário, eventos, carrinho.
+- `frameworks_copy/08-ofertas-bump-upsell-downsell.md`: bump, upsell, downsell, esteira, recorrência, garantia, pós-venda.
+- `frameworks_copy/09-conteudo-hooks-historias.md`: Instagram, YouTube, TikTok, ganchos, histórias.
+- `frameworks_copy/10-checklists-e-limites.md`: checklists e limites éticos e legais (o que não usar).
+
+## Notas por módulo (o que cada aula ensina)
+
+Cada nota tem o conteúdo dos PDFs e, no fim, a seção "O que as aulas em vídeo acrescentam", uma subseção por aula.
+
+- `notas_curso/03-introducao.md` (aulas 5 a 20), `04-concepcao-de-produto.md` (21 a 32), `05-criacao-do-produto.md` (33 a 45).
+- `notas_curso/06-fluxos-de-venda.md` (46 a 67), `07-redacao-publicitaria.md` (68 a 84), `08-trafego-pago.md` (85 a 103).
+- `notas_curso/09-conteudo.md` (104 a 121), `10-mercado-digital.md` (122 a 127), `11-administrativo-financeiro.md` (128 a 135).
+- `notas_curso/12-palestras-e-bonus.md` (136 a 161): time comercial, método DEF, operação high ticket, agentes de IA, mandala.
+
+## Como o Maestro acopla este cérebro
+
+Quando for redigir ou estruturar com base no Ladeira:
+
+- **Tom de voz:** informal, honesto até doer, quebra de objeção frontal, histórias de fracasso real antes do sucesso.
 - **Estruturas:** VSLs curtas, anúncios nativos que parecem stories comuns e scripts de WhatsApp de alta conversão.
+- **Cuidado na Participa:** holding é serviço jurídico e contábil, de ticket alto e consultivo. Não vale o que é de infoproduto (escassez falsa, advertorial que imita notícia, medo, promessa de economia). Os limites estão em `frameworks_copy/10-checklists-e-limites.md`.
+- Já aplicado em mensagens: [[mensageria/copy-ladeira-aplicada]].

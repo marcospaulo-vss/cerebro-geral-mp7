@@ -49,3 +49,60 @@ Fonte: PDFs das aulas. Todo o conteúdo tributário é genérico e de 2025; conf
 - Bônus "melhores palestras do Fluxo" (14 palestras): só vieram páginas HTML que repetem o anúncio da Mentoria Fluxo. O conteúdo das palestras não veio (eram vídeos).
 - Página de captura, confirma e confirmado (pasta 07, aula 06): duas imagens-modelo, "50% concluída" e "inscrição confirmada", com pesquisa de idade e botão para o grupo de WhatsApp.
 - Lista completa de agentes GPT do VTSD: 39 links de GPTs agrupados por produto (ver ficha).
+
+## O que as aulas em vídeo acrescentam
+
+Aulas 128 a 135 (transcrição). Conteúdo genérico de gestão de infoproduto; limites e alíquotas podem estar desatualizados (reforma tributária): confirme com contador. Números do instrutor sem fonte estão marcados "(duvidoso)".
+
+### Aula 128: Tipos de empresa e regimes tributários
+- Consultar sempre contador. Vender no CPF só para validar; depois abrir CNPJ, porque gateways travam saque, o imposto na PF é maior e é preciso emitir nota.
+- Escada por faturamento: PF (validar), MEI (limite de R$ 81 mil/ano, CNAEs limitados, cerca de R$ 80/mês), Simples Nacional (até R$ 4,8 milhões/ano, alíquota progressiva de 5% a 15% ou mais, guia única DAS, exige contador), lucro presumido (até R$ 78 milhões/ano, Fisco presume margem, serviços cerca de 32%, guias separadas), lucro real (acima de R$ 78 milhões, tributa o lucro efetivo, útil com margem baixa). Contabilidade online especializada em infoproduto; CNAE correto.
+- Uso na Participa: pauta de conteúdo e FAQ (holding no presumido x Simples), nunca base de proposta.
+- Cuidado: valores desatualizados e específicos de infoproduto; não orientar cliente de holding por esta aula.
+- Fonte: transcrição, aula 128.
+
+### Aula 129: Não misturar PF com PJ
+- Erro grave: operar pelo CPF (conta, anúncio no cartão pessoal, recebimento na conta física) ou pagar despesa pessoal com dinheiro da empresa. Boas práticas: conta PJ separada, cartão corporativo (ou reembolso pontual), política de pró-labore e de distribuição de lucro, despesas pessoais controladas à parte.
+- Uso na Participa: é o argumento central da holding. Vira pergunta de qualificação ("seus imóveis estão no CPF?", "você paga despesa pessoal pela empresa?") e resposta à objeção "já tenho empresa".
+- Cuidado: separar PF e PJ não é blindagem jurídica garantida.
+- Fonte: transcrição, aula 129.
+
+### Aula 130: Nota fiscal para infoprodutor
+- Quem vende no CPF não emite nota. NF-e (produto), NFS-e (serviço, municipal: curso, mentoria, consultoria), NFC-e (varejo). Requisitos: CNPJ ativo, cadastro na prefeitura, certificado digital A1, emissor integrado ao gateway (o gratuito da prefeitura costuma falhar).
+- Emitir na aprovação do pagamento (não no boleto gerado), no mesmo período da venda; cancelar a nota em reembolso para não pagar imposto indevido; CNAE correto; guardar pelo prazo do contador.
+- Uso na Participa: baixo; serve para entender o fluxo de nota do Grupo (emissão após pagamento aprovado, cancelamento em reembolso).
+- Fonte: transcrição, aula 130.
+
+### Aula 131: Finanças básicas: faturamento x lucro, fluxo de caixa, competência
+- Faturamento não é lucro (100 mil faturados e 85 mil gastos = margem de 15%; margens de 40 a 60% no digital, segundo ele, duvidoso). Fluxo de caixa: venda de R$ 1.000 em 24x (cerca de R$ 41/mês) com anúncio de R$ 500 pago à vista deixa o caixa negativo no mês 1 (aprox. -R$ 459) e positivo (+R$ 500) no fim.
+- Regime de competência: reconhecer receita e despesa no dia em que ocorrem; olhar períodos maiores para custos sem rateio diário. Planejar caixa antes de investir em mídia (reserva para o pico de gasto e para o imposto do mês seguinte).
+- Uso na Participa: entender CAC e prazo de retorno, pois anúncio e comissão são pagos antes de o dinheiro da holding entrar; reconhecer a venda na competência ao simular comissão.
+- Cuidado: conceitual; não usar como calculadora.
+- Fonte: transcrição, aula 131.
+
+### Aula 132: DRE gerencial, custo fixo x variável, onde a empresa gasta
+- DRE em 8 linhas: receita, deduções (reembolso, taxas, impostos), receita líquida, custo, despesas de vendas (tráfego), administrativas, resultado financeiro e não operacional, lucro antes da distribuição; margem = lucro / receita. Exemplo: receita 100 mil, reembolso 2 mil, impostos 10 mil, custos 5 mil, tráfego 15 mil, administrativas 10 mil; a margem de 58% dita não bate com a conta (ilustração).
+- Fixo (equipe, ferramentas, pró-labore) é difícil de reduzir; variável (tráfego, impostos, taxas) é controlável. Referências de empresa madura: tráfego 20 a 30% do faturamento, equipe 10 a 20%, impostos 5 a 20% (duvidoso). Renegociar taxas de plataforma com volume.
+- Uso na Participa: custo de aquisição por holding fechada = (tráfego + comissão + equipe + ferramentas) / nº de fechamentos; margem por funil; payback do anúncio.
+- Cuidado: percentuais são de infoproduto, não de serviço jurídico/consultivo.
+- Fonte: transcrição, aula 132.
+
+### Aula 133: Organização financeira básica: PF x PJ, pró-labore, fluxo de caixa, plano de contas
+- Quatro pontos: separar PF e PJ; política fixa de remuneração do dono (pró-labore ou reinvestir tudo) em vez de valores diferentes a cada mês; registrar toda entrada e saída (planilha, depois sistema financeiro barato); plano de contas com categorias e subcategorias.
+- Fluxo de caixa diário: data, valor, natureza, categoria. Fatura de cartão corporativo: não lançar "fatura", detalhar cada gasto com a data. Gasto da empresa no cartão pessoal: lançar como "reembolso ao sócio".
+- Plano de contas modelo: impostos; custo de venda (evento, brinde, diárias, mídia); despesa administrativa (tecnologia, ocupação, pessoal com pró-labore, gerais). Análise por categoria: se pessoal consome 50% do faturamento, subir faturamento ou rever o quadro. Sem categorizar, "você vive numa cegueira financeira".
+- Uso na Participa: plano de contas do Comercial separando custo de aquisição (mídia, disparo de mensageria, CRM, número de WhatsApp, comissões) de custo fixo, para medir custo por reunião e por fechamento.
+- Fonte: transcrição, aula 133.
+
+### Aula 134: Reinvestimento do lucro (simulação com ChatGPT)
+- Três destinos do lucro: reinvestir, aplicar/deixar parado, distribuir/gastar. Escada de reinvestimento: iniciante (tráfego, ferramentas de recuperação de venda, designer de página, qualidade de entrega); intermediário com 10 a 100 mil/mês de lucro (tráfego, equipe/suporte/edição, automações, upsell, produto); avançado (time estratégico, tecnologia própria, branding de autoridade, assessoria de imprensa, livro, profissionalização).
+- Simulação no GPT: duas empresas com mesmo faturamento semestral e margem, uma reinvestindo 50% do lucro em mídia com ROAS 3 caindo 5% por semestre, outra 0%, comparadas em 10 semestres. Prompt-modelo (parafraseado): "A reinveste 50% do lucro semestralmente, B 0%; as duas faturam R$ 500 mil por semestre com margem de 40%; ROAS 3 no primeiro semestre caindo 5% por semestre; como estarão após 5 anos?". Resultado "astronômico" (A com cerca de R$ 42 milhões no 10º semestre), com premissa de ROAS constante que ele mesmo admite (duvidoso).
+- Uso na Participa: só reinvestir em mídia com CAC conhecido por lead e por reunião; a simulação serve de exercício rápido de verba x receita.
+- Cuidado: simulação não é previsão; o ROAS é premissa inventada.
+- Fonte: transcrição, aula 134.
+
+### Aula 135: Política de distribuição de lucro e colchão financeiro
+- Fórmula: distribuível = caixa - passivos iminentes (rescisões, 13º, férias, mídia a pagar, impostos) - (custo fixo mensal x meses de colchão) - investimentos provisionados.
+- Exemplo: caixa de R$ 1 milhão; passivos de 50 mil (trabalhista), 55 mil (mídia) e 30 mil (imposto); custo fixo de R$ 80 mil/mês; investimento previsto de R$ 10 mil. Com 1 mês de colchão sobram cerca de R$ 685 mil; com 6 meses (R$ 480 mil), cerca de R$ 285 mil (valores aproximados da fala). A empresa dele usa 16 a 18 meses de colchão (autodeclarado). Escolher o colchão pelo perfil (12 meses conservador).
+- Uso na Participa: referência ao financeiro do Grupo; para o Comercial, só se gerir caixa de mídia, tratando comissão a pagar como passivo iminente.
+- Fonte: transcrição, aula 135.

@@ -5,7 +5,7 @@ atualizado: 2026-10-17
 
 # Cérebro do Ladeira: copy
 
-Tudo o que o curso Venda Todo Santo Dia ensina sobre texto que vende, reorganizado por tema (não por aula). Fonte única: [[cursos/venda-todo-santo-dia-leandro-ladeira/CURSO]]. O registro aula por aula está em `cursos/venda-todo-santo-dia-leandro-ladeira/notas/`. Aqui está o que serve para escrever.
+Tudo o que o curso Venda Todo Santo Dia ensina sobre texto que vende, reorganizado por tema (não por aula). Fonte única: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]]. O registro aula por aula está em `cerebros_referencias/Leandro_Ladeira/notas_curso/`. Aqui está o que serve para escrever.
 
 Uso aplicado à Mensageria: [[mensageria/copy-ladeira-aplicada]].
 
@@ -15,16 +15,16 @@ Leia só a nota da tarefa. Este cérebro vem de apostilas em PDF: tem estrutura 
 
 | Se a tarefa é | Leia |
 |---|---|
-| Entender a visão de copy dele, emoção, gatilhos | [[cursos/cerebro-ladeira-copy/01-visao-e-persuasao]] |
-| Anúncio, gancho, criativo por fase | [[cursos/cerebro-ladeira-copy/02-anuncios-e-ganchos]] |
-| Vídeo de vendas, aula de vendas, história | [[cursos/cerebro-ladeira-copy/03-vsl-e-aula-de-vendas]] |
-| E-mail | [[cursos/cerebro-ladeira-copy/04-email]] |
-| WhatsApp, pré-checkout, recuperação | [[cursos/cerebro-ladeira-copy/05-whatsapp-e-pre-checkout]] |
-| Conversa 1 a 1, SPIN, SDR e closer, follow-up | [[cursos/cerebro-ladeira-copy/06-vendas-1a1-spin-e-sdr]] |
-| Pico de vendas, webinário, carrinho aberto | [[cursos/cerebro-ladeira-copy/07-pico-webinario-carrinho]] |
-| Oferta, order bump, upsell, downsell | [[cursos/cerebro-ladeira-copy/08-ofertas-bump-upsell-downsell]] |
-| Conteúdo orgânico, hooks, histórias, Stories, YouTube | [[cursos/cerebro-ladeira-copy/09-conteudo-hooks-historias]] |
-| Revisar um texto antes de enviar, limites e cuidados | [[cursos/cerebro-ladeira-copy/10-checklists-e-limites]] |
+| Entender a visão de copy dele, emoção, gatilhos | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/01-visao-e-persuasao]] |
+| Anúncio, gancho, criativo por fase | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/02-anuncios-e-ganchos]] |
+| Vídeo de vendas, aula de vendas, história | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/03-vsl-e-aula-de-vendas]] |
+| E-mail | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/04-email]] |
+| WhatsApp, pré-checkout, recuperação | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/05-whatsapp-e-pre-checkout]] |
+| Conversa 1 a 1, SPIN, SDR e closer, follow-up | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/06-vendas-1a1-spin-e-sdr]] |
+| Pico de vendas, webinário, carrinho aberto | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/07-pico-webinario-carrinho]] |
+| Oferta, order bump, upsell, downsell | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/08-ofertas-bump-upsell-downsell]] |
+| Conteúdo orgânico, hooks, histórias, Stories, YouTube | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/09-conteudo-hooks-historias]] |
+| Revisar um texto antes de enviar, limites e cuidados | [[cerebros_referencias/Leandro_Ladeira/frameworks_copy/10-checklists-e-limites]] |
 
 ## Regras deste cérebro
 
