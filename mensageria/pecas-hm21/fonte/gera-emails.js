@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const saida = process.argv[2];
 fs.mkdirSync(saida, { recursive: true });
 
-const SITE = '[LINK DO SITE]';
+const SITE = 'https://o.holdingtotal.com.br/infobip21';
 const emails = [
   { id: 'hm21_e1_seg-20h30', pre: 'Eu explico ao vivo, só para quem passou pelo Holding Masters', kicker: 'O QUE MUDOU',
     titulo: 'A Holding de 3 células <span>saiu do Sistema.</span>', botao: 'QUERO ENTENDER O QUE MUDOU',

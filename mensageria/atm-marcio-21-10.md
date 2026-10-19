@@ -11,7 +11,7 @@ fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utili
 
 Volta para [[mensageria/CONTEXT]]. Método de origem: [[mensageria/meteorico]].
 
-> **Peças prontas de hoje e amanhã** (artes, 3 templates por imagem e e-mails em HTML): [[mensageria/pecas-hm21/README]]. **Mudança da v6:** o WhatsApp sai pela Unnichat; o botão "Ver detalhes" é de URL e leva ao `[LINK DO SITE]` (não ao grupo), mais "Sair". Por isso a resposta ao "Ver detalhes" (seção 5) deixa de valer até segunda ordem.
+> **Peças prontas de hoje e amanhã** (artes, 3 templates por imagem e e-mails em HTML): [[mensageria/pecas-hm21/README]]. **Mudança da v6:** o WhatsApp sai pela Unnichat; o botão "Ver detalhes" é de URL e leva ao `https://o.holdingtotal.com.br/infobip21` (não ao grupo), mais "Sair". Por isso a resposta ao "Ver detalhes" (seção 5) deixa de valer até segunda ordem.
 
 ## Como vai funcionar
 

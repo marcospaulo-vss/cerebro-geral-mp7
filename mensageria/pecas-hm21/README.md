@@ -18,10 +18,10 @@ Volta para [[mensageria/atm-marcio-21-10]].
    - **v2** é a 1ª pessoa com rótulo de aviso.
    - **v3** é aviso puro, a mais provável de passar.
 2. **Botões de todos os templates:**
-   - Botão de URL **"Ver detalhes"**, que leva ao `[LINK DO SITE]`.
+   - Botão de URL **"Ver detalhes"**, que leva ao `https://o.holdingtotal.com.br/infobip21`.
    - Resposta rápida **"Sair"**.
    - Rodapé: "Para parar de receber mensagens, aperte Sair."
-3. **E-mail (ActiveCampaign):** colar o HTML no editor de código, trocar `[LINK DO SITE]` e usar o assunto A. B e C ficam para teste.
+3. **E-mail (ActiveCampaign):** colar o HTML no editor de código, trocar `https://o.holdingtotal.com.br/infobip21` e usar o assunto A. B e C ficam para teste.
    - Remetente: Prof. Marcio Carvalho de Sá.
    - O ActiveCampaign agenda no fuso de Chicago: 20h30 em Brasília = **18h30** no ActiveCampaign.
 4. **Nomes:** os `hm21_*` são provisórios e trocam pela tag padrão quando ela chegar.
@@ -104,7 +104,7 @@ Imagem: `artes/hm21_m1.jpg`
 
 ## E-mails
 
-Fundo branco, texto escuro, identidade do Marcio (faixa e destaques em laranja) e um botão laranja grande para o `[LINK DO SITE]`. Cada e-mail tem um link só.
+Fundo branco, texto escuro, identidade do Marcio (faixa e destaques em laranja) e um botão laranja grande para o `https://o.holdingtotal.com.br/infobip21`. Cada e-mail tem um link só.
 
 | E-mail | Quando | Assunto A | Assunto B | Assunto C | Botão |
 |---|---|---|---|---|---|
