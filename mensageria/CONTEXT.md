@@ -60,8 +60,7 @@ O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro s
 | `CONTEXT.md` | Este mapa |
 | [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |
 | [[mensageria/meteorico]] | Meteórico: conceito, caso da Imersão de setembro, régua da live THB de 19/10 e o que levar para o próximo lançamento. Rascunho de 19/10/2026 |
-| [[mensageria/atm-marcio-21-10-plano]] | Plano v2 da reativação dos ex-alunos do Holding Masters (MQL e não MQL) para a live de 21/10, 19h30: API Utilidade sempre com o link do grupo, e-mail e grupo; checklist por dia e métricas. Em execução |
-| [[mensageria/atm-marcio-21-10-copies]] | Copies v2 da live de 21/10: 6 APIs (MQL, não MQL e reserva), 7 e-mails no modelo Ladeira e 5 mensagens de grupo. Para revisão |
+| [[mensageria/atm-marcio-21-10]] | Live de 21/10, 19h30, para ex-alunos do Holding Masters (MQL e não MQL): fases do ATM com motor de Meteórico, regras de copy do João e do Ladeira, e as copies de API, e-mail e grupo. v3, em execução |
 | [[mensageria/dossie-whatsapp-meta-unnichat]] | Dossiê de 17/10/2026: API oficial e não oficial, custos no Brasil, regras e termos da Meta, e a Unnichat (planos, política de uso, suporte) |
 | [[mensageria/template-utility]] | Utility × Marketing, quem aprova, como encurtar o gargalo, fórmula, custo e processo de submissão. Rascunho de 19/10/2026 |
 | [[mensageria/telefone-e-publico]] | As 5 regras de telefone BR, origem da base, limpeza e opt-out. Rascunho de 19/10/2026 |
