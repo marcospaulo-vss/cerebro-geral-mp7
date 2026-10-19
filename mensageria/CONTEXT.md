@@ -60,6 +60,8 @@ O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro s
 | `CONTEXT.md` | Este mapa |
 | [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |
 | [[mensageria/meteorico]] | Meteórico: conceito, caso da Imersão de setembro, régua da live THB de 19/10 e o que levar para o próximo lançamento. Rascunho de 19/10/2026 |
+| [[mensageria/atm-marcio-21-10-plano]] | Plano de comunicação do ATM do Marcio de 21/10, 19h30, para ex-alunos: Meteórico mais ATM, riscos, checklist de envios por dia e métricas. Rascunho em execução |
+| [[mensageria/atm-marcio-21-10-copies]] | Copies do ATM de 21/10: 5 APIs (V1 e V5) e 7 e-mails no modelo Ladeira, com assuntos A, B e C. Para revisão |
 | [[mensageria/dossie-whatsapp-meta-unnichat]] | Dossiê de 17/10/2026: API oficial e não oficial, custos no Brasil, regras e termos da Meta, e a Unnichat (planos, política de uso, suporte) |
 | [[mensageria/template-utility]] | Utility × Marketing, quem aprova, como encurtar o gargalo, fórmula, custo e processo de submissão. Rascunho de 19/10/2026 |
 | [[mensageria/telefone-e-publico]] | As 5 regras de telefone BR, origem da base, limpeza e opt-out. Rascunho de 19/10/2026 |
