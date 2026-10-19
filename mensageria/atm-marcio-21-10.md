@@ -2,9 +2,9 @@
 tipo: plano
 dominio: mensageria
 dono: Marcos Paulo
-status: em execução (v3, foco em copy)
+status: em execução (v4)
 atualizado: 2026-10-19
-fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utility, live-mensageria e email-activecampaign; notas "Marcio - preferencia de copy em 1a pessoa humanizada", "Marcio - a copy convence pelo reconhecimento", "CNHF - o avatar tem SEDE de tecnica", "feedback-venda-por-mensagem"); cerebros_referencias/Leandro_Ladeira/frameworks (04-email, 07-pico); planilha da régua THB de 19/10; mensageria/meteorico.md
+fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utility, arte-mensageria, live-mensageria e email-activecampaign; notas "Marcio - preferencia de copy em 1a pessoa humanizada", "Marcio - a copy convence pelo reconhecimento", "CNHF - o avatar tem SEDE de tecnica", "feedback-venda-por-mensagem"); cerebros_referencias/Leandro_Ladeira/frameworks (04-email, 05-whatsapp-e-pre-checkout, 07-pico); planilha da régua THB de 19/10; mensageria/meteorico.md
 ---
 
 # Live de 21/10, 19h30 · ex-alunos do Holding Masters · plano e copies
@@ -53,7 +53,7 @@ Medição na terça às 12h: entregues, cliques, entradas no grupo e Sair, por p
 10. **Texto verdadeiro para todos que recebem.** Nunca "você se inscreveu" nem "você não entrou no grupo".
 11. **Receita mais rápida:** aprovado o "é hoje", **duplicar e trocar só o nome e a imagem** para "falta 1 hora" e "ao vivo". Mudar a frase costuma virar Marketing.
 12. A arte é lida junto com o template: escassez na imagem derruba o Utility. Uma arte por disparo.
-13. Botão de URL fixa "Entrar no grupo" e "Sair". Rodapé com a saída. Texto de 194 a 236 caracteres.
+13. Imagem no cabeçalho em todo disparo (modelo Pedro Sobral). Botão de URL fixa "Entrar no grupo", "Ver detalhes" (que abre a camada 2) e "Sair". Rodapé com a saída. Texto de 194 a 236 caracteres.
 14. Nada que o público vê cita a campanha interna (Black Friday, ATM).
 
 ### Do e-mail (Ladeira e skill de e-mail do João)
@@ -66,22 +66,32 @@ Medição na terça às 12h: entregues, cliques, entradas no grupo e Sair, por p
 
 **Fora de qualquer peça:** Time Holding Brasil, oferta, preço, Implementação, Black Friday, ATM, acesso, vencimento, renovação, replay, "blindagem", travessão e emoji. "Marcio" sem acento.
 
-## 4. API (camada 1, Utilidade)
+## 4. API com imagem: duas camadas (modelo do João, copy do Ladeira)
 
-Todas com botão URL "Entrar no grupo", que leva ao `[LINK DO GRUPO]`, mais "Sair". Rodapé: "Para parar de receber mensagens, aperte Sair."
+**Como funciona.** Cada disparo de API tem três partes:
 
-| Peça | Quando | Template | Texto |
-|---|---|---|---|
-| **R1** | seg 20h30 · não MQL | `hm21_r1_nmql` | Atualização aos ex-alunos do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. O Prof. Marcio explica a mudança ao vivo na quarta-feira, 21/10, às 19h30 (horário de Brasília). Detalhes no grupo abaixo. |
-| **R1** | seg 20h30 · MQL | `hm21_r1_mql` | Atualização aos ex-alunos do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. Na quarta-feira, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio trata das estruturas já montadas. Grupo abaixo. |
-| **R2** | ter 09h · não MQL | `hm21_r2_nmql` | Atualização aos ex-alunos do Holding Masters: pauta da reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília): o que mudou na Holding de 3 células e por que ela saiu do Sistema. Link da sala somente no grupo abaixo. |
-| **B1** | ter 09h · MQL | `hm21_btw_mql` | Atualização aos ex-alunos do Holding Masters: a reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), inclui o que fazer com holdings já estruturadas no modelo anterior. Link da sala somente no grupo abaixo. |
-| **M1** | ter 17h · ambos | `hm21_m1_nmql` / `_mql` | Lembrete aos ex-alunos do Holding Masters: a reunião ao vivo com o Prof. Marcio sobre a Holding de 3 células é amanhã, quarta-feira, 21/10, às 19h30 (horário de Brasília). Link da sala somente no grupo abaixo. |
-| **M2** | qua 08h · ambos | `hm21_hoje_nmql` / `_mql` | Lembrete aos ex-alunos do Holding Masters: a reunião ao vivo com o Prof. Marcio sobre a Holding de 3 células acontece hoje, 21/10, às 19h30 (horário de Brasília). Link da sala somente no grupo abaixo. |
-| **L1** | qua 18h30 · ambos | `hm21_1h_*` | **Duplicata do M2**, só com arte e nome novos (arte "falta 1 hora") |
-| **L2** | qua 19h30 · ambos | `hm21_aovivo_*` | **Duplicata do M2**, só com arte e nome novos (arte "ao vivo agora") |
+1. **Imagem no cabeçalho.** É ela que faz o gancho do Ladeira (a promessa ou a pergunta em letra grande). O João usa esse modelo, o Pedro Sobral, e ele passou como Utility. A imagem leva o Marcio em foto nova a cada disparo e o título. Sem escassez visual ("últimas vagas", "corre"), que derruba o Utility.
+2. **Camada 1, o texto do template.** Utility, curto e factual. Botões: URL **"Entrar no grupo"**, resposta rápida **"Ver detalhes"** e **"Sair"**.
+3. **Camada 2, a resposta ao "Ver detalhes".** Mensagem livre dentro da janela de 24 h, sem template e sem custo de Marketing. Aqui entram a **voz do Marcio e o Ladeira no WhatsApp**: convite pessoal, uma ideia só, o link do grupo e **final aberto com pergunta**. Quem responde a pergunta mostrou intenção: vira **SQL** (critério do Ladeira) e ganha a tag `hm21_sql` para o comercial.
 
-Submeter hoje até 18h, de 5 a 6 versões de cada família, e ficar com a que voltar Utility. Se R1 ou B1 voltar Marketing, sobe a versão com rótulo "Aviso:" e sem a segunda oração.
+> ⚠️ Testar: a Meta aceita botão de URL junto com resposta rápida, mas a combinação pode mudar a categoria. Se reclassificar, subir só com "Ver detalhes" e "Sair", com o link do grupo dentro da camada 2.
+
+**Ladeira no WhatsApp (05-whatsapp):** curto e com um foco; tom de consultor, não de vendedor; convite pessoal ("você já passou por X e acho que vai gostar"); final aberto que convida a responder; confirmação de presença no dia ("quem não confirma, em geral, não vem").
+
+| Peça | Quando | Imagem (título · foto do Marcio) | Camada 1 (template) | Camada 2 (resposta ao "Ver detalhes") |
+|---|---|---|---|---|
+| **R1** `hm21_r1_nmql` | seg 20h30 | "A 3 CÉLULAS **SAIU DO SISTEMA**" · quarta 21/10, 19h30 · Marcio sério, 3/4 | Atualização aos ex-alunos do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. O Prof. Marcio explica a mudança ao vivo na quarta-feira, 21/10, às 19h30 (horário de Brasília). Detalhes no grupo abaixo. | Olha só: como você passou pelo Holding Masters, eu quis te chamar pessoalmente. Na quarta eu mostro o que mudou e por quê. O link da sala sai no grupo: `[LINK DO GRUPO]`. Me conta: você ainda estrutura holding hoje? |
+| **R1** `hm21_r1_mql` | seg 20h30 | igual, outra foto | Atualização aos ex-alunos do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. Na quarta-feira, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio trata das estruturas já montadas. Grupo abaixo. | Você estruturou holding com método, eu sei. Por isso quero que você esteja na quarta: vou falar das estruturas que já foram entregues. Link no grupo: `[LINK DO GRUPO]`. Quantas você já montou no modelo anterior? |
+| **R2** `hm21_r2_nmql` | ter 09h | "SEGUE IGUAL **OU MUDA TUDO?**" · Marcio pensativo | Atualização aos ex-alunos do Holding Masters: pauta da reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília): o que mudou na Holding de 3 células e por que ela saiu do Sistema. Link da sala somente no grupo abaixo. | Presta atenção: se a 3 células não se conecta mais ao Sistema, o que acontece com o que você já entregou? Eu não vou responder aqui. Quarta, 19h30, você vai ver. `[LINK DO GRUPO]` |
+| **B1** `hm21_btw_mql` | ter 09h | "E AS HOLDINGS QUE **VOCÊ JÁ MONTOU?**" · Marcio de frente | Atualização aos ex-alunos do Holding Masters: a reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), inclui o que fazer com holdings já estruturadas no modelo anterior. Link da sala somente no grupo abaixo. | Essa é a pergunta que mais vou ouvir na quarta, e ela está na pauta. Traz um caso seu para a reunião. `[LINK DO GRUPO]`. Qual é a sua maior dúvida sobre essas estruturas? |
+| **M1** `hm21_m1_*` | ter 17h | "**AMANHÃ** 19H30" · Marcio sereno | Lembrete aos ex-alunos do Holding Masters: a reunião ao vivo com o Prof. Marcio sobre a Holding de 3 células é amanhã, quarta-feira, 21/10, às 19h30 (horário de Brasília). Link da sala somente no grupo abaixo. | É amanhã. Planejei essa reunião para quem passou pelo Holding Masters. Se não puder ir, tudo bem, mas me avisa respondendo aqui. Grupo: `[LINK DO GRUPO]` |
+| **M2** `hm21_hoje_*` | qua 08h | "**HOJE** 19H30" · Marcio firme | Lembrete aos ex-alunos do Holding Masters: a reunião ao vivo com o Prof. Marcio sobre a Holding de 3 células acontece hoje, 21/10, às 19h30 (horário de Brasília). Link da sala somente no grupo abaixo. | Hoje às 19h30. Preciso que você confirme: responda **"eu vou"** e eu sei que posso contar com você. O link da sala sai no grupo às 19h20: `[LINK DO GRUPO]` |
+| **L1** `hm21_1h_*` | qua 18h30 | "**FALTA 1 HORA**" · Marcio olhando o relógio | **Duplicata do M2**: só o nome e a imagem mudam | Falta uma hora. O link sai no grupo às 19h20: `[LINK DO GRUPO]` |
+| **L2** `hm21_aovivo_*` | qua 19h30 | "**ESTAMOS AO VIVO**" · Marcio falando, mão aberta | **Duplicata do M2**: só o nome e a imagem mudam | Começou. Entra pelo grupo, o link da sala está lá: `[LINK DO GRUPO]` |
+
+**Artes:** 8 imagens no formato 4:5 (1080×1350), cada uma com uma foto diferente do Marcio, nunca repetida. O texto vai fixo em HTML, nunca gerado pela IA. Na base de cada arte: "Ex-alunos do Holding Masters". Antes de subir, ler a imagem final: texto cortado, rosto livre, nada de campanha interna. A receita (fotos do Marcio geradas no Artlist mais composição em HTML) é a skill `arte-mensageria` do João.
+
+**Submissão:** hoje, até 18h, de 5 a 6 versões das famílias R1, R2, B1, M1 e M2; ficar com a que voltar Utility. L1 e L2 nascem como duplicatas do M2 aprovado. Se R1 ou B1 voltar Marketing, subir a versão com "Aviso:" e sem a segunda oração.
 
 ## 5. E-mails (camada 2: aqui mora a voz do Marcio)
 
@@ -179,7 +189,7 @@ Assuntos: A "Estamos ao vivo" · B "Começou agora" · C "%FIRSTNAME%, já come�
 |---|---|---|
 | Boas-vindas | ao entrar | Seja muito bem-vindo. Este é o grupo da reunião ao vivo do Prof. Marcio com os ex-alunos do Holding Masters: quarta, 21/10, às 19h30 (horário de Brasília). O link da sala sai aqui às 19h20. Deixe as notificações ligadas. |
 | **G1** | ter, uma mensagem só | **Áudio do Marcio**, até 1 minuto: "Olha só… a 3 células saiu do Sistema. Isso muda a sua estrutura ou não muda? Eu não vou responder agora. Quarta, 19h30, você vai ver. Traz a sua dúvida." |
-| **G2** | qua 08h | Bom dia. É hoje, às 19h30. O link da sala sai aqui às 19h20. |
+| **G2** | qua 08h | Bom dia. É hoje, às 19h30. Quem vai estar, responde aqui com um "eu vou": preciso saber para me programar. O link da sala sai aqui às 19h20. |
 | **G3** | qua 18h30 | Falta uma hora. Às 19h20 o link chega aqui. |
 | **G4** | qua 19h20 (pode marcar todos) | A sala está aberta: `[LINK DA SALA]`. Começamos às 19h30. |
 | **G5** | qua 19h30 (pode marcar todos) | Estamos ao vivo. Entre agora: `[LINK DA SALA]` |
@@ -189,7 +199,9 @@ Assuntos: A "Estamos ao vivo" · B "Começou agora" · C "%FIRSTNAME%, já come�
 
 - [ ] Listas de ex-alunos do Holding Masters em MQL e não MQL, sem Sair, blocklist, bounce e equipe
 - [ ] Grupo criado, com antifraude, boas-vindas e dois grupos de folga; `[LINK DO GRUPO]` com UTM
-- [ ] Templates R1, R2, B1, M1 e M2 submetidos (5 a 6 versões); categoria final conferida
+- [ ] 8 artes 4:5 com foto nova do Marcio em cada uma, lidas antes de subir
+- [ ] Templates R1, R2, B1, M1 e M2 submetidos com imagem (5 a 6 versões); categoria final conferida
+- [ ] Fluxo do "Ver detalhes" montado com as respostas da camada 2 e a tag `hm21_sql` para quem responde à pergunta
 - [ ] Campanhas no ActiveCampaign com remetente trocado para Prof. Marcio, 3 assuntos e horário em Chicago
 - [ ] Pauta e caso real pedidos ao Marcio (trava do E2 e do E3)
 - [ ] Teste no número do Marcos Paulo pelo mesmo caminho e com o mesmo agendamento, até a entrada no grupo
@@ -201,4 +213,5 @@ Assuntos: A "Estamos ao vivo" · B "Começou agora" · C "%FIRSTNAME%, já come�
 |---|---|
 | 19/10 | v1: ATM para ex-alunos, sem grupo |
 | 19/10 | v2: ex-alunos do Holding Masters, MQL e não MQL, API com o link do grupo |
-| 19/10 | **v3:** copy reescrita com as regras do João (voz real do Marcio, sede de técnica, Utility) e do Ladeira; fases do ATM com tags; plano e copies num arquivo só |
+| 19/10 | v3: copy reescrita com as regras do João (voz real do Marcio, sede de técnica, Utility) e do Ladeira; fases do ATM com tags; plano e copies num arquivo só |
+| 19/10 | **v4:** API com imagem e duas camadas (template Utility + resposta livre ao "Ver detalhes" com a voz do Marcio e o Ladeira no WhatsApp); confirmação de presença no dia; tag `hm21_sql` |
