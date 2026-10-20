@@ -114,6 +114,20 @@ Assunto: **A Holding de 3 células mudou** · Pré-cabeçalho: Na quarta, 21/10,
 > E me responda com uma linha: você já estruturou alguma holding? Eu leio as respostas.
 > Forte abraço, Prof. Marcio
 
+## Resultado da aprovação (17h25) e o que saiu de fato
+
+| Template | Categoria | Uso |
+|---|---|---|
+| hm21_m1l_u1 / u3 | Utility | M1 ex-alunos, saiu 17h27 com o u1 |
+| atm_ace_c1_u1 / u2 | **Marketing** | não usar |
+| atm_pre_c1_u1 / u2 | **Marketing** | não usar |
+| atm_ace_c2_u1 | Utility | convite 1 do Acelera, saiu ≈17h30 com a imagem atm_ace_c1 |
+| atm_pre_c2_u1 | Utility | convite 1 do pré-checkout, saiu ≈17h30: metade A com atm_pre_c1_a, metade B com atm_pre_c1_b |
+| atm_ace_c2_u2, atm_pre_c2_u2 | Marketing | não usar |
+| atm_ace_c3_u1, atm_pre_c3_u1 | Utility (cópia do c2_u1, aprovada na hora) | convite 2 das 20h30, com as imagens atm_ace_c2 e atm_pre_c2_a / _b |
+
+Leitura: nas bases novas, o texto de notícia ("passou a ser montada sem conexão do Sistema") virou Marketing; o de lembrete com data ("está agendada para amanhã") passou como Utility. Duplicar um template aprovado só trocando o nome passou de primeira.
+
 ## Por que as imagens das bases novas são assim (dados)
 
 - R1 (arte neutra) e R2 (arte com laranja chamando) renderam o mesmo ritmo, cerca de 40 inscritos por hora nas 2 primeiras horas: o botão desenhado não mudou nada, então saiu.
