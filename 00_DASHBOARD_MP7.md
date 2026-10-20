@@ -14,7 +14,7 @@ tags:
 # 🧠 Segundo Cérebro MP7 — Dashboard Geral
 
 > **Bem-vindo ao seu QG Central de Inteligência e Operações.**  
-> Este cofre conecta suas personas de mercado (*Célebres*), esteiras de negócio (Comercial/Mensageria) e motores de automação de conhecimento de alta performance.
+> Este cofre conecta suas personas de mercado (*Célebres*), frentes de trabalho (Automação e IA, Mensageria) e motores de automação de conhecimento de alta performance.
 
 ---
 
@@ -68,7 +68,7 @@ Acesse o conhecimento destilado e frameworks prontos para consulta rápida e inj
 ## 🏢 Frentes Operacionais da Empresa
 Acesso às áreas de trabalho e execução:
 
-- 📊 **Comercial (CRM Participa, Slack, Agentes):** [[comercial/CONTEXT]]
+- 🤖 **Automação e IA (agentes, skills, hooks, MCPs):** [[automacao/CONTEXT]]
 - 📨 **Mensageria (APIs, Disparos, Réguas):** [[mensageria/CONTEXT]]
 - 📥 **Captura Rápida (Inbox):** [[inbox]]
 - 📝 **Bloco de Notas & Registros:** [[bloco-de-notas]]
