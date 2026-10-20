@@ -8,7 +8,7 @@ atualizado: 2026-10-19
 Mapa mental: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]] · visual: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas|Canvas]] · ficha: [[pessoas/bruno-bracaioli]]
 
 > **Especialidade:** uso do Claude Code como arquiteto de software: configuração do projeto (`CLAUDE.md`, settings, skills, hooks), spec antes do código, agentes em paralelo, MCP, higiene de sessão e segurança desde a base (DevSecOps), aplicados a projetos reais como dossiê de empresa, scanner de repositório, carrossel e agência de tráfego com Meta Ads.
-> **Base de conhecimento:** curso Claude Code Architect (50 gravações, cerca de 47 h), das quais 23 estão transcritas e lidas em 19/10/2026 (F01, F02 e F30 a F50). As outras 27 (lives, Imersão AgêncIA e Desafio MVP15) ainda estão em transcrição. Credenciais e números do autor (parceria com a Anthropic, faturamento, casos) são autodeclarados (duvidoso).
+> **Base de conhecimento:** curso Claude Code Architect integral (50 gravações, 47h 41min), **100% transcrito, catalogado e comitado em 20/10/2026** (todas as 50 aulas dos Módulos 1 a 6, Imersão AgêncIA e Desafio MVP15). Credenciais e números do autor (parceria com a Anthropic, faturamento, casos) são autodeclarados (duvidoso).
 
 ---
 
@@ -30,6 +30,8 @@ Diferença em uma linha para os outros cérebros de referência: Érico e Ladeir
 
 | Quero | Abra |
 | ----- | ---- |
+| Ver insights, automações, repositórios e MCPs minerados | [[cerebros_referencias/Bruno_Bracaioli/INSIGHTS_E_OPORTUNIDADES_AUTOMACOES\|Dossiê de Insights & Repositórios]] |
+| Usar as skills do Bracaioli no Claude Code | Skills `.claude/skills/arquiteto-claude-*` |
 | Saber o que usar no cérebro e no Comercial, por prioridade | [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]] |
 | Achar uma aula pelo tema ou pelo módulo | [[cerebros_referencias/Bruno_Bracaioli/notas_curso/00-mapa-das-aulas]] |
 | Uma técnica pronta (como fazer, comandos, quando usar) | `frameworks/` (lista abaixo) |
