@@ -41,6 +41,25 @@ Entrada no Obsidian: `Home.md`. Captura rápida: `inbox.md`, uma linha por item,
 
 Os agentes ficam em `.claude/agents/` (o Claude Code só carrega de lá) e as skills em `.claude/skills/`; o inventário e o método estão em `automacao/CONTEXT.md`. Se faço algo três vezes, vira skill. Skill nova também é instalada em `~/.claude/skills/` como atalho para a pasta do repositório.
 
+## Cursos, Transcrições e Dashboard em Tempo Real
+
+Sempre que o usuário pedir para gerar, baixar, transcrever ou catalogar um curso, playlist, canal ou transição (seja do Telegram, YouTube ou diretório local):
+1. **Pipeline Autônomo a Custo Zero:** Execute via Whisper Large-v3-Turbo local acelerado por Metal M1 ou extração instantânea do YouTube (zero tokens pagos).
+2. **Dashboard no Terminal Obrigatório:** Todo processamento deve ativar imediatamente o monitor no terminal (`terminal_dashboard.py` ou `monitor_<curso>.py`), atualizando em tempo real a cada 2 segundos com checkpoints a cada 12 segundos.
+3. **Métricas Obrigatórias no Painel:**
+   - Horário de início da coleta e tempo decorrido
+   - Progresso global em % e barra visual
+   - Previsão de término (ETA) com contagem regressiva e percentual
+   - Total de aulas (concluídas, na fila e total)
+   - Carga horária concluída vs total (hh:mm)
+   - Volume de dados processados vs total (GB)
+   - Atividade em tempo real (aula ativa, etapa exata: download, extração, whisper, git)
+   - Gráficos de ritmo em tempo real (tempo por aula e sparkline de velocidade)
+   - Progresso gráfico por módulo (% e barras individuais)
+   - Cronograma detalhado das últimas aulas sincronizadas no Git
+4. **Git Sync Atômico:** Cada aula concluída gera um commit e push com `git pull --rebase --autostash && git push`.
+5. **Skill Padrão:** Referência completa em `.claude/skills/transcritor-e-monitor-de-cursos/SKILL.md`.
+
 ## Repositórios
 
 Dois repos: este (`cerebro-geral-mp7`) e `empresa/`. Ao salvar algo, faça o commit no repo da pasta onde gravou, nunca no da outra. O antigo `cerebro-pessoal` foi incorporado aqui e não recebe mais nada.

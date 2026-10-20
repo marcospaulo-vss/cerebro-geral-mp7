@@ -40,6 +40,7 @@ O foco atual do Marcos Paulo: montar e manter agentes, skills, hooks, conexões 
 |---|---|---|
 | Skills de mensageria | `~/.claude/skills/` | `whatsapp-template-utility`, `arte-mensageria`, `email-activecampaign`; no repositório, `registro-disparo-api` |
 | Skills de estratégia | `.claude/skills/` | `estrategia-ladeira`, `estrategia-erico`, `conselho-de-especialistas` |
+| Skills de processamento e cursos | `.claude/skills/` | `transcritor-e-monitor-de-cursos` (Telegram, YouTube, local com dashboard no terminal em tempo real) |
 | Skills de construção | `.claude/skills/` | `arquiteto-claude-spec`, `-hooks`, `-mcp` (revisar: ver Pendências) |
 | Skill do cérebro | `.claude/skills/` | `registrar-pessoa` |
 | Agentes | `.claude/agents/` | nenhum ativo (os do Comercial foram arquivados) |
