@@ -1,0 +1,22 @@
+#!/bin/bash
+# Atualiza o quadro do Maestro (maestro/quadro.json). Uso:
+#   q add <agente> "<titulo>" [pendente|fazendo]   -> imprime o id
+#   q set <id> <pendente|fazendo|aguardando|concluido|falhou> ["resultado"]
+#   q limpar                                        -> tira os concluidos
+#   q ver
+D="$(cd "$(dirname "$0")" && pwd)"; F="$D/quadro.json"; T="$F.tmp.$$"
+[ -f "$F" ] || echo '{"tarefas":[]}' > "$F"
+agora=$(date +%s)
+case "$1" in
+  add)
+    jq --arg a "$2" --arg t "$3" --arg s "${4:-pendente}" --argjson n "$agora" \
+      '(([.tarefas[].id]|max // 0)+1) as $id | .tarefas += [{id:$id,agente:$a,titulo:$t,status:$s,criado:$n,atualizado:$n,resultado:""}] | .ultimo=$id' "$F" > "$T" && mv "$T" "$F"
+    jq -r '.ultimo' "$F" ;;
+  set)
+    case "$3" in pendente|fazendo|aguardando|concluido|falhou) ;; *) echo "status invalido: $3" >&2; exit 1;; esac
+    jq --argjson i "$2" --arg s "$3" --arg r "${4:-}" --argjson n "$agora" \
+      '.tarefas |= map(if .id==$i then .status=$s | .atualizado=$n | (if $r!="" then .resultado=$r else . end) else . end)' "$F" > "$T" && mv "$T" "$F" ;;
+  limpar) jq '.tarefas |= map(select(.status!="concluido"))' "$F" > "$T" && mv "$T" "$F" ;;
+  ver) jq -r '.tarefas[] | "#\(.id) [\(.status)] \(.agente): \(.titulo)"' "$F" ;;
+  *) sed -n '2,6p' "$0"; exit 1;;
+esac

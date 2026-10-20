@@ -14,9 +14,10 @@ Volta para [[mensageria/CONTEXT]]. Regras de template: [[mensageria/template-uti
 
 ## O que existe na conta (medido em 19/10/2026, só leitura)
 
-- **4 números de envio**, todos conectados, nenhum de teste. Pelo final: **7946** HIGH (limite de 10 mil conversas por dia), **2976** HIGH (100 mil), **1864** HIGH (100 mil) e **5211** LOW (100 mil).
+- **4 números de envio**, nenhum de teste. Pelo final, em 20/10: **7946** HIGH e conectado (limite de 10 mil conversas por dia), **2976** HIGH e conectado (100 mil), **1864** HIGH mas `FLAGGED` (100 mil) e **5211** LOW e `FLAGGED` (100 mil). Em 19/10 o 1864 constava como conectado.
 - O time do João Pedro registra o 5211 como do Marcio, marcado FLAGGED, e como o canal do CRM Comercial. A regra deles: **nunca usar número FLAGGED ou LOW para envio em massa**. O 2976 estava MEDIUM em 16/10 e hoje está HIGH. O 7946 é o mais validado do time.
-- **Uma conta do WhatsApp (WABA) compartilhada.** Os 4 números listam os mesmos templates: 700 em cada, dos quais 692 aprovados, 6 em `FIRST_PAUSED` e 2 reprovados. 432 são Marketing e 268 Utility. O número 700 pode ser o teto de uma página.
+- **Uma conta do WhatsApp (WABA) compartilhada.** Os 4 números listam os mesmos templates. Em 20/10: **742**, dos quais 738 aprovados, 2 em `FIRST_PAUSED` (`hm21_r1_u2`, `hm21_r2_u1`) e 2 reprovados (`ht_atm_19_09_t5_2`, `semset_rec_grupo_v1`). Em 19/10 eram 700 (692, 6 e 2): o time cria e limpa template todo dia. A listagem vem inteira numa página só (`?page=2` repete a mesma lista).
+- **Prova do fluxo de criação:** o template de teste criado pela API em 19/10 (`mp7_teste_aviso_agenda_u1_20261019`) voltou `APPROVED` + `UTILITY`. Ele ficou na conta e serve de base para duplicar.
 - WhatsApp flows: 0. SMS, e-mail e voz: sem nenhum envio. 2FA: 0 aplicações. People: 100 tags.
 - A chave **não** acessa as rotas de saldo e de conta que testei (404). Conversations, Moments, Answers, Viber e RCS também deram 404. Pode ser produto não contratado ou caminho diferente.
 - Os escopos liberados na chave são amplos (WhatsApp `manage` e `send`, SMS, voz com exclusão de gravação, entre outros). **Ela só lê por padrão.** Envio, criação e exclusão só com ok.

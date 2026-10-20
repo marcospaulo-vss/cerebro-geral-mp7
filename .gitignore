@@ -59,3 +59,7 @@ scratch/
 !cerebros_referencias/**/*.zip
 
 
+
+# Estado ao vivo do Maestro (muda a cada tarefa)
+maestro/quadro.json
+maestro/quadro.json.tmp.*
