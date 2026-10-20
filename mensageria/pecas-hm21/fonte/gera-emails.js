@@ -1,12 +1,15 @@
 // E-mails HTML da régua HM21 para colar no ActiveCampaign (editor de código).
-// Fundo branco, texto escuro, botão laranja grande para o site. Uso: node gera-emails.js <pasta-de-saida>
+// Fundo branco, texto escuro, botão laranja grande para o site. Uso: node gera-emails.js <pasta-de-saida> [url-da-pagina]
+// O botão leva direto à página com utm de e-mail e o id do e-mail em utm_campaign.
 const fs = require('fs'), path = require('path');
 const saida = process.argv[2];
 fs.mkdirSync(saida, { recursive: true });
 
-const SITE = 'https://o.holdingtotal.com.br/infobip21';
+const PAGINA = process.argv[3] || 'https://atm.holdingtotal.com.br/';
+const link = id => PAGINA + (PAGINA.includes('?') ? '&' : '?') + 'utm_source=activecampaign&utm_medium=email&utm_campaign=' + id.split('_').slice(0, 2).join('_');
+const JA = 'Se você já se inscreveu, está tudo certo: o link chega para você no grupo.';
 const emails = [
-  { id: 'hm21_e1_seg-20h30', pre: 'Eu explico ao vivo, só para quem passou pelo Holding Masters', kicker: 'O QUE MUDOU',
+  { id: 'hm21_e1r_ter-13h', pre: 'Quarta, 21/10, às 19h30, eu explico ao vivo.', kicker: 'O QUE MUDOU',
     titulo: 'A Holding de 3 células <span>saiu do Sistema.</span>', botao: 'QUERO ENTENDER O QUE MUDOU',
     corpo: [
       '%FIRSTNAME%, olha só.',
@@ -16,7 +19,7 @@ const emails = [
       'Clique no botão abaixo e veja os detalhes da reunião:',
     ],
     ps: 'E me responda este e-mail com uma linha: quantas holdings você já estruturou no modelo anterior? Eu leio as respostas.' },
-  { id: 'hm21_e2_ter-09h', pre: 'Eu não vou responder aqui', kicker: 'A PERGUNTA',
+  { id: 'hm21_e2_ter-16h', pre: 'Eu respondo na quarta, às 19h30, ao vivo.', kicker: 'A PERGUNTA',
     titulo: 'Segue igual <span>ou muda tudo?</span>', botao: 'VER OS DETALHES DA REUNIÃO',
     corpo: [
       '%FIRSTNAME%, presta atenção nesta pergunta.',
@@ -24,15 +27,17 @@ const emails = [
       'Tem quem vá dizer que nada muda. Tem quem vá querer refazer tudo.',
       'Eu não vou responder aqui. Você vai ver na quarta-feira, 21/10, às 19h30 (horário de Brasília).',
       'A base que você construiu continua valendo, por mais que o modelo tenha evoluído. É sobre isso que eu quero conversar com você.',
-    ] },
-  { id: 'hm21_e3_ter-17h', pre: 'Uma história curta, e o meu convite de amanhã', kicker: 'AMANHÃ, 19H30',
+      'Clique no botão abaixo e veja os detalhes da reunião:',
+    ],
+    ps: JA },
+  { id: 'hm21_e3_ter-20h', pre: 'Quarta, 21/10, às 19h30 (horário de Brasília).', kicker: 'AMANHÃ, 19H30',
     titulo: 'Antes que o seu cliente <span>pergunte.</span>', botao: 'GARANTIR MEU LUGAR AMANHÃ',
     corpo: [
       '%FIRSTNAME%,',
-      '[CASO REAL: 3 a 4 linhas contadas pelo Marcio. Se não vier, apagar esta linha e manter a de baixo.]',
       'O seu cliente vai ouvir falar dessa mudança. É melhor que ouça de você, e que você já saiba responder.',
       'Amanhã, quarta-feira, 21/10, às 19h30 (horário de Brasília), eu mostro o que mudou na Holding de 3 células. Vem comigo.',
-    ] },
+    ],
+    ps: JA },
 ];
 
 const p = t => `<tr><td style="padding:0 0 18px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;color:#1B1E23">${t}</td></tr>`;
@@ -67,7 +72,7 @@ ${e.corpo.map(p).join('\n')}
 <tr><td align="center" style="padding:26px 32px 10px 32px">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr><td align="center" bgcolor="#E8700A" style="border-radius:12px;background:#E8700A;box-shadow:0 6px 0 #B5560A">
-    <a href="${SITE}" target="_blank" style="display:block;padding:22px 20px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;letter-spacing:1px;color:#FFFFFF;text-decoration:none">${e.botao} &rarr;</a>
+    <a href="${link(e.id)}" target="_blank" style="display:block;padding:22px 20px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;letter-spacing:1px;color:#FFFFFF;text-decoration:none">${e.botao} &rarr;</a>
   </td></tr></table>
 </td></tr>
 ${e.ps ? `<tr><td style="padding:22px 32px 0 32px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${p(e.ps)}</table></td></tr>` : ''}
