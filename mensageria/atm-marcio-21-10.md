@@ -9,7 +9,7 @@ fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utili
 
 # Live de 21/10, 19h30 · ex-alunos do Holding Masters
 
-Volta para [[mensageria/CONTEXT]]. Método de origem: [[mensageria/meteorico]]. **Peças prontas** (artes, templates e e-mails HTML): [[mensageria/pecas-hm21/README]]. **Projeção e custo dos disparos:** [[mensageria/atm-marcio-projecao-disparos]].
+Volta para [[mensageria/CONTEXT]]. Método de origem: [[mensageria/meteorico]]. **Peças prontas** (artes, templates e e-mails HTML): [[mensageria/pecas-hm21/README]]. **Projeção e custo dos disparos:** [[mensageria/atm-marcio-projecao-disparos]]. **Comunicação de 20/10 (três bases):** [[mensageria/atm-marcio-comunicacao-20-10]].
 
 ## Como vai funcionar
 

@@ -5,8 +5,10 @@ const fs = require('fs'), path = require('path');
 const saida = process.argv[2];
 fs.mkdirSync(saida, { recursive: true });
 
-const PAGINA = process.argv[3] || 'https://atm.holdingtotal.com.br/';
-const link = id => PAGINA + (PAGINA.includes('?') ? '&' : '?') + 'utm_source=activecampaign&utm_medium=email&utm_campaign=' + id.split('_').slice(0, 2).join('_');
+// Links curtos por público, da planilha "Links e UTM's" (aba ATM Marcio). E1R e E2 já saíram com o link direto e utm própria.
+const LINK = { ex: 'https://o.holdingtotal.com.br/atm-marcio-4', acelera: 'https://o.holdingtotal.com.br/atm-marcio-5', pre: 'https://o.holdingtotal.com.br/atm-marcio-6' };
+const DIRETO = id => 'https://atm.holdingtotal.com.br/?utm_source=activecampaign&utm_medium=email&utm_campaign=' + id.split('_').slice(0, 2).join('_');
+const link = e => e.link || DIRETO(e.id);
 const JA = 'Se você já se inscreveu, está tudo certo: o link chega para você no grupo.';
 const emails = [
   { id: 'hm21_e1r_ter-13h', pre: 'Quarta, 21/10, às 19h30, eu explico ao vivo.', kicker: 'O QUE MUDOU',
@@ -30,7 +32,7 @@ const emails = [
       'Clique no botão abaixo e veja os detalhes da reunião:',
     ],
     ps: JA },
-  { id: 'hm21_e3_ter-20h', pre: 'Quarta, 21/10, às 19h30 (horário de Brasília).', kicker: 'AMANHÃ, 19H30',
+  { id: 'hm21_e3_ter-20h', link: LINK.ex, pre: 'Quarta, 21/10, às 19h30 (horário de Brasília).', kicker: 'AMANHÃ, 19H30',
     titulo: 'Antes que o seu cliente <span>pergunte.</span>', botao: 'GARANTIR MEU LUGAR AMANHÃ',
     corpo: [
       '%FIRSTNAME%,',
@@ -38,6 +40,29 @@ const emails = [
       'Amanhã, quarta-feira, 21/10, às 19h30 (horário de Brasília), eu mostro o que mudou na Holding de 3 células. Vem comigo.',
     ],
     ps: JA },
+  // Bases novas (20/10): mesma notícia, outra forma de falar. Assunto com a notícia: no E1R, 17% de quem abriu clicou.
+  { id: 'atm_ace_e1_ter-18h30', link: LINK.acelera, sub: 'AOS PARTICIPANTES DO ACELERA HOLDING', rodape: 'participou do Acelera Holding',
+    pre: 'Na quarta, 21/10, às 19h30, eu mostro ao vivo.', kicker: 'O QUE MUDOU',
+    titulo: 'A Holding de 3 células <span>mudou.</span>', botao: 'QUERO ENTENDER O QUE MUDOU',
+    corpo: [
+      '%FIRSTNAME%, olha só.',
+      'Você entrou no Acelera para estruturar holding do jeito que a gente faz no escritório. Então quero que você saiba por mim: a Holding de 3 células passou a ser montada sem conexão do Sistema.',
+      'Isso muda a forma de estruturar as próximas. Por quê? Não vou responder por e-mail.',
+      'Na quarta-feira, 21/10, às 19h30 (horário de Brasília), eu explico ao vivo.',
+      'Clique no botão abaixo e veja os detalhes da reunião:',
+    ],
+    ps: 'E me responda este e-mail com uma linha: quantas holdings você já estruturou até hoje? Eu leio as respostas.' },
+  { id: 'atm_pre_e1_ter-18h30', link: LINK.pre, sub: 'PARA QUEM CONHECEU O HOLDING MASTERS', rodape: 'se cadastrou no Holding Masters',
+    pre: 'Na quarta, 21/10, às 19h30, eu mostro ao vivo.', kicker: 'O QUE MUDOU',
+    titulo: 'A Holding de 3 células <span>mudou.</span>', botao: 'QUERO VER O QUE MUDOU',
+    corpo: [
+      '%FIRSTNAME%, olha só.',
+      'Você chegou a olhar o Holding Masters de perto. Por isso quero que você saiba antes: a Holding de 3 células, o método que eu ensino, passou a ser montada sem conexão do Sistema.',
+      'Quem estrutura holding pelo modelo antigo vai precisar entender essa mudança. Por quê? Não vou responder por e-mail.',
+      'Na quarta-feira, 21/10, às 19h30 (horário de Brasília), eu mostro ao vivo o que mudou.',
+      'Clique no botão abaixo e veja os detalhes da reunião:',
+    ],
+    ps: 'E me responda com uma linha: você já estruturou alguma holding? Eu leio as respostas.' },
 ];
 
 const p = t => `<tr><td style="padding:0 0 18px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;color:#1B1E23">${t}</td></tr>`;
@@ -53,7 +78,7 @@ const html = e => `<!doctype html>
 <tr><td style="height:6px;background:#E8700A;font-size:0;line-height:0">&nbsp;</td></tr>
 <tr><td style="padding:32px 32px 8px 32px;font-family:Arial,Helvetica,sans-serif">
   <div style="font-size:15px;font-weight:bold;color:#1B1E23">Prof. Marcio Carvalho de Sá</div>
-  <div style="font-size:12px;letter-spacing:2px;color:#6B7079;margin-top:4px">AOS EX-ALUNOS DO HOLDING MASTERS</div>
+  <div style="font-size:12px;letter-spacing:2px;color:#6B7079;margin-top:4px">${e.sub || 'AOS EX-ALUNOS DO HOLDING MASTERS'}</div>
 </td></tr>
 <tr><td style="padding:24px 32px 0 32px;font-family:Arial,Helvetica,sans-serif">
   <div style="font-size:13px;font-weight:bold;letter-spacing:3px;color:#E8700A">${e.kicker}</div>
@@ -72,13 +97,13 @@ ${e.corpo.map(p).join('\n')}
 <tr><td align="center" style="padding:26px 32px 10px 32px">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr><td align="center" bgcolor="#E8700A" style="border-radius:12px;background:#E8700A;box-shadow:0 6px 0 #B5560A">
-    <a href="${link(e.id)}" target="_blank" style="display:block;padding:22px 20px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;letter-spacing:1px;color:#FFFFFF;text-decoration:none">${e.botao} &rarr;</a>
+    <a href="${link(e)}" target="_blank" style="display:block;padding:22px 20px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;letter-spacing:1px;color:#FFFFFF;text-decoration:none">${e.botao} &rarr;</a>
   </td></tr></table>
 </td></tr>
 ${e.ps ? `<tr><td style="padding:22px 32px 0 32px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${p(e.ps)}</table></td></tr>` : ''}
 <tr><td style="padding:14px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;color:#1B1E23">Forte abraço,<br><b>Prof. Marcio</b></td></tr>
 <tr><td style="padding:36px 32px 32px 32px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#9A9EA6;border-top:1px solid #EEEBE6">
-  Você recebe este e-mail porque passou pelo Holding Masters. <a href="%UNSUBSCRIBELINK%" style="color:#9A9EA6">Não quero mais receber</a>.
+  Você recebe este e-mail porque ${e.rodape || 'passou pelo Holding Masters'}. <a href="%UNSUBSCRIBELINK%" style="color:#9A9EA6">Não quero mais receber</a>.
 </td></tr>
 </table></td></tr></table>
 </body></html>
