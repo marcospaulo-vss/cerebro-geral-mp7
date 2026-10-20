@@ -3,8 +3,8 @@ tipo: curso
 nome: Claude Code Architect (Bruno Bracaioli)
 origem: Telegram @xEistibus (Canal ID -1004498020476), 50 aulas em vídeo (41.54 GB, 47h 41min) + Doc001 (apostilas e materiais)
 recebido: 2026-10-19
-estado: em processamento / aplicado
-atualizado: 2026-10-19
+estado: concluído 100% / aplicado
+atualizado: 2026-10-20
 ---
 
 # Claude Code Architect — Bruno Bracaioli
