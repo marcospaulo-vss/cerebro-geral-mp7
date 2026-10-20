@@ -1,18 +1,18 @@
 ---
 name: registrar-pessoa
-description: Registra ou atualiza a ficha de uma pessoa no cérebro pessoal. Use quando o Marcos Paulo citar alguém novo ou trouxer informação nova sobre uma pessoa, por exemplo "fechei negócio com o João", "o telefone da Ana é...", "conheci o Pedro no evento".
+description: Registra ou atualiza a ficha de uma pessoa em pessoas/. Use quando o Marcos Paulo citar alguém novo ou trouxer informação nova sobre uma pessoa, por exemplo "fechei negócio com o João", "o telefone da Ana é...", "conheci o Pedro no evento".
 ---
 
 # Registrar pessoa
 
-Mantém `pessoal/pessoas/` como a fonte única sobre cada pessoa.
+Mantém `pessoas/` (na raiz do repositório) como a fonte única sobre cada pessoa.
 
 ## Passos
 
-1. Procure em `pessoal/pessoas/` por uma ficha com esse nome (e variações).
+1. Procure em `pessoas/` por uma ficha com esse nome (e variações).
 2. **Não existe:** pergunte em uma mensagem curta quem é a pessoa (o que faz, contato,
-   como se conheceram). Depois crie `pessoal/pessoas/nome-sobrenome.md` a partir de
-   `_modelo.md`, em minúsculo e sem acento.
+   como se conheceram). Depois crie `pessoas/nome-sobrenome.md` a partir de
+   `pessoas/_modelo.md`, em minúsculo e sem acento.
 3. **Existe:** acrescente a informação nova na ficha, sem duplicar o que já está lá, e
    adicione uma linha datada em "Histórico".
 4. Atualize `atualizado` com a data de hoje.

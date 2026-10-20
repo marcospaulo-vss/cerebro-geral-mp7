@@ -7,6 +7,8 @@ description: Mistura as estratégias dos especialistas de referência (Ladeira, 
 
 Cada especialista tem um mapa mental com a seção **Decisões** (regras "se X, faça Y"). O índice está em `cerebros_referencias/MAPA_MENTAL_GERAL.md` e o cruzamento por área em `cerebros_referencias/mapa-por-area.md`. Esta skill não copia os métodos: consulta as regras de cada um e compara.
 
+Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cerebro-geral-mp7`; fora dele, use o caminho completo.
+
 ## Quem fala sobre o quê
 
 | Tema do cenário | Consulte |

@@ -81,6 +81,13 @@ if (tool === 'Bash') {
   if (interpretador.test(comando) || direto.test(comando)) {
     bloquear('não se executa nada que veio dentro de um curso (cursos/*/material/). Leia o arquivo primeiro e rode só o que você conferiu.');
   }
+
+  // 4. Bash: .env não se lê pelo terminal (o Read já é negado no settings.json).
+  const arquivoEnv = /(^|[\s"'\/=<])\.env(\.(?!exemplo\b|example\b)[A-Za-z0-9_-]+)?(?=$|[\s"';|&)<>])/;
+  const leitura = /(^|[;&|(]\s*|\s)(cat|head|tail|less|more|bat|grep|egrep|fgrep|rg|ag|awk|gawk|sed|cut|sort|uniq|strings|xxd|od|hexdump|base64|tr|nl|cp|mv|scp|rsync|curl|wget|tar|zip|source|\.|vi|vim|nano|open|pbcopy|python3?|node|ruby|perl|jq|diff|cmp|tee|dd)\s/;
+  if (arquivoEnv.test(comando) && (leitura.test(comando) || /<\s*\S*\.env/.test(comando))) {
+    bloquear('.env guarda credencial e não se lê pelo terminal. Use a variável pelo programa que precisa dela, sem mostrar o valor.');
+  }
 }
 
 process.exit(0);
