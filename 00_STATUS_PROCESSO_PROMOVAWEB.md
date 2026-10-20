@@ -21,9 +21,9 @@ status: em_processamento
 
 ```mermaid
 pie title Distribuição do Acervo de 462 Aulas
-    "Concluídas" : 110
+    "Concluídas" : 111
     "Em Transcrição" : 0
-    "Na Fila" : 352
+    "Na Fila" : 351
 ```
 
 ---
@@ -46,10 +46,10 @@ flowchart LR
 ## 📊 Indicadores Gráficos Principais
 
 ### Progresso Global do Curso:
-`[█████░░░░░░░░░░░░░░░] 23.8%` *(110 de 462 aulas concluídas)*
+`[█████░░░░░░░░░░░░░░░] 24.0%` *(111 de 462 aulas concluídas)*
 
 ### Volume de Dados Processado:
-`[████░░░░░░░░░░░░░░░░] 19.8%` *(9.82 GB de 49.57 GB em stream)*
+`[████░░░░░░░░░░░░░░░░] 19.9%` *(9.87 GB de 49.57 GB em stream)*
 
 ### Custo de Inteligência Artificial:
 `0 tokens` *(Execução 100% local com Whisper Large-v3-Turbo quantizado acelerado por Metal no Apple Silicon M1)*
@@ -61,7 +61,7 @@ flowchart LR
 | Módulo | Aulas Concluídas | Barra de Progresso Visual | % Conclusão | Status |
 | :--- | :---: | :--- | :---: | :---: |
 | **01. Configuração da VPS** | 39 de 39 | `[████████████████████]` | **100%** | ✅ Concluído |
-| **02. Setup das Aplicações** | 71 de 114 | `[████████████░░░░░░░░]` | **62%** | 🔄 Em Andamento |
+| **02. Setup das Aplicações** | 72 de 114 | `[█████████████░░░░░░░]` | **63%** | 🔄 Em Andamento |
 | **03. Integração N8N** | 0 de 225 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 | **04. Automação WhatsApp** | 0 de 26 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 | **05. Automação de Marketing** | 0 de 34 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
