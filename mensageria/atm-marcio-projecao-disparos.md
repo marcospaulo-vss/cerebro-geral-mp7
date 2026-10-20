@@ -35,3 +35,22 @@ Volta para [[mensageria/atm-marcio-21-10]]. Preço por envio na Infobip: Utility
 | R$ 5.000 | 1 |
 
 Com 500 inscritos, isso é de 0,2% a 1% de conversão. Se vier menos que isso, a API não se pagou.
+
+## Segunda base · 3.355 leads (pré-checkout HM + compradores do Acelera que não são HM)
+
+Começa hoje, no mesmo horário dos disparos da base principal, com copy própria (não são ex-alunos do Holding Masters).
+
+| Quando | Disparo | Para quem | Qtd. | Custo |
+|---|---|---|---|---|
+| Hoje 17h | convite | base | 3.355 | R$ 268 |
+| Amanhã manhã | é hoje | não inscritos | 3.300 | R$ 264 |
+| Amanhã tarde | hoje, 19h30 | não inscritos | 3.280 | R$ 262 |
+| Amanhã | 1h antes + ao vivo | inscritos | 2 × 150 | R$ 24 |
+| Amanhã | pitch (Marketing) | inscritos | 150 | R$ 74 |
+| Repitch | tarde + 1h antes + ao vivo + pitch | inscritos | 160 | R$ 117 |
+| Tripitch | tarde + 1h antes + ao vivo + pitch | inscritos | 160 | R$ 117 |
+| **Total** | | | | **~R$ 1.130** |
+
+- **Inscritos:** 100 a 200 (cerca de 150), contando 3 convites com resposta de 2,5%, 1,5% e 1% dos entregues. Custo de cerca de R$ 7,50 por inscrito.
+- **Vendas para empatar:** 2 a R$ 1.000; 1 a R$ 2.000 ou mais.
+- Pré-checkout já mostrou intenção de compra: se converter melhor que a base fria, é aqui que a API se paga mais rápido.
