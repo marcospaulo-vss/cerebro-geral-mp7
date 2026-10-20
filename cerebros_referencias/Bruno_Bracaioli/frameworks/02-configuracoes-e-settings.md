@@ -161,9 +161,9 @@ No Desktop há menos comandos; o ajuste de auto-compact, por exemplo, não apare
 - **Já existe:** `CLAUDE.md` da raiz como mapa que aponta para `comercial/CONTEXT.md` e outros; `.claude/settings.json` com `deny` para `.env`, `.pem`, `.key`, force push e `curl | bash`, e `ask` para toda escrita no CRM, Slack, Gmail e ferramentas de disparo; dois hooks em `.claude/hooks/`. O mapa das travas está em `.claude/README.md`.
 - **Proposta (não aplicada):** `comercial/CLAUDE.md` com as regras que só valem lá, tirando peso da raiz; `CLAUDE.local.md` para preferência pessoal, no `.gitignore`. Detalhe e prioridade em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]].
 - **Alternativa a pesar (F07, F23):** `.claude/rules/` por área (LGPD e dado de lead; WhatsApp só com confirmação e janela de 24 h; commit no repo certo), se o `CLAUDE.md` da raiz começar a crescer. Conferir antes na documentação como `rules` é carregado.
-- **Seção "o que não fazer" (F23):** o cérebro já tem regras no `CLAUDE.md`; os erros que se repetem podem virar linhas curtas ali, com link para [[comercial/aprendizados]], sem duplicar o fato.
+- **Seção "o que não fazer" (F23):** o cérebro já tem regras no `CLAUDE.md`; os erros que se repetem podem virar linhas curtas ali, com link para [[arquivo/comercial/aprendizados]], sem duplicar o fato.
 - **Não fazer:** `/init` no cérebro (reescreveria o `CLAUDE.md` curado). No máximo pedir sugestão e comparar.
-- **Memória automática:** não ligar. Pode gravar trecho de conversa de lead fora do CRM. A regra manual atual ([[comercial/aprendizados]], revisado pelo Marcos) é melhor.
+- **Memória automática:** não ligar. Pode gravar trecho de conversa de lead fora do CRM. A regra manual atual ([[arquivo/comercial/aprendizados]], revisado pelo Marcos) é melhor.
 - **Conferir:** os terminais dos agentes abrem em outro perfil (`~/.claude-pessoal`); o `.claude/README.md` avisa que lá valem as configurações daquele perfil.
 
 ## Origem por aula

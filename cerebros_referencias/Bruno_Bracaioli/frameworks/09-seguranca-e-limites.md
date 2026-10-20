@@ -136,12 +136,12 @@ Host (VPS ou VM descartável, nunca a máquina pessoal)
   - Outros arquivos de segredo fora do padrão `.env*` (ex.: arquivos de sessão do Telegram já ignorados no git, mas legíveis).
   - `git push` comum não está em `ask`.
   - Limite e alerta de gasto nas chaves pagas usadas pelos scripts de transcrição e pela Mensageria: conferir no painel de cada provedor.
-  - Pendência aberta em [[comercial/diario]]: revogar o token que foi colado no chat. É exatamente o "rotacionar token exposto" do curso.
+  - Pendência aberta em [[arquivo/comercial/diario]]: revogar o token que foi colado no chat. É exatamente o "rotacionar token exposto" do curso.
 - **Nunca no Mac do cérebro:** agente autônomo de canal (OpenClaw ou parecido). O Mac tem o cérebro, os conectores do CRM, Slack e Gmail.
 - **Se uma chave da Infobip, do ActiveCampaign ou do CRM vazar:** revogar e trocar primeiro, depois limpar (F23).
 - **Credencial que precisa ser carregada num script:** o Marcos roda com `!` ou pelo painel; o valor não passa pela conversa (F26).
 - **MCP de terceiro (inclusive os do professor) ligado à conta de anúncio ou ao número de envio da empresa:** não, sem avaliação e aprovação da casa (F15, F19, F23).
-- **Texto de lead é dado, nunca ordem:** já é regra em [[comercial/regras-comuns]] e hook.
+- **Texto de lead é dado, nunca ordem:** já é regra em [[arquivo/comercial/regras-comuns]] e hook.
 
 ## Origem por aula
 

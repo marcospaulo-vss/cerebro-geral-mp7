@@ -70,8 +70,8 @@ Legenda: P = prioridade (1 a 5), E = esforço (1 baixo a 5 alto).
 
 ### 2.1 Conferir se as travas valem nos terminais dos agentes (F37, F47)
 - **O que o Bruno ensina.** Settings e hooks só valem para a sessão que os carrega; mudança vale em sessão nova.
-- **O que já existe.** O `.claude/README.md` avisa: "agentes em outro perfil (`~/.claude-pessoal`) usam as configurações daquele perfil". Os três terminais abrem com `claude --agent <nome>` nesse perfil ([[comercial/agentes]]).
-- **Proposta.** Num terminal de agente, rodar `/permissions` e `/hooks` e ver se aparecem o `deny`, o `ask` e os dois hooks do projeto. Registrar o resultado em [[comercial/aprendizados]]. Se não aparecerem, decidir entre copiar as regras para o perfil ou aceitar o risco (os agentes já não têm tool de escrita).
+- **O que já existe.** O `.claude/README.md` avisa: "agentes em outro perfil (`~/.claude-pessoal`) usam as configurações daquele perfil". Os três terminais abrem com `claude --agent <nome>` nesse perfil ([[arquivo/comercial/agentes]]).
+- **Proposta.** Num terminal de agente, rodar `/permissions` e `/hooks` e ver se aparecem o `deny`, o `ask` e os dois hooks do projeto. Registrar o resultado em [[arquivo/comercial/aprendizados]]. Se não aparecerem, decidir entre copiar as regras para o perfil ou aceitar o risco (os agentes já não têm tool de escrita).
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/02-configuracoes-e-settings]], N02, N05.
 
 ### 2.2 Fechar o buraco do `Bash` lendo `.env` (F37, F46)
@@ -91,20 +91,20 @@ if (tool === 'Bash') {
 
 ### 2.3 Revogar o token colado no chat e pôr limite de gasto nas chaves (F01, F02, F49)
 - **O que o Bruno ensina.** Token que apareceu em sessão se rotaciona. Toda chave paga tem limite e alerta, num canal visto até em viagem (caso de chave roubada com prejuízo alto em dois dias, valor duvidoso).
-- **O que já existe.** Pendência aberta em [[comercial/diario]]: "revogar depois o token que foi colado no chat". As chaves ficam no `.env` e nos conectores.
+- **O que já existe.** Pendência aberta em [[arquivo/comercial/diario]]: "revogar depois o token que foi colado no chat". As chaves ficam no `.env` e nos conectores.
 - **Proposta.** Fechar a pendência agora. Para cada chave paga usada pelos scripts da raiz (transcrição) e pela [[mensageria/CONTEXT]], conferir no painel do provedor se há limite de gasto e alerta, e para onde o alerta vai. Não anotar valor de chave em lugar nenhum.
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/09-seguranca-e-limites]], N07, N05.
 
 ### 2.4 Uma sessão por lead ou por tarefa (F32, F48)
 - **O que o Bruno ensina.** `/clear` a cada tarefa nova; `/compact` só dentro da mesma tarefa; plano e execução em sessões separadas.
 - **O que já existe.** Nenhuma regra escrita sobre sessão.
-- **Proposta.** Uma linha em [[comercial/regras-comuns]], seção "Como os agentes trabalham": "Uma sessão por lead. Terminou um atendimento, `/clear` antes do próximo; nunca `/compact` entre leads." Motivo duplo: custo e não misturar dado de duas pessoas.
+- **Proposta.** Uma linha em [[arquivo/comercial/regras-comuns]], seção "Como os agentes trabalham": "Uma sessão por lead. Terminou um atendimento, `/clear` antes do próximo; nunca `/compact` entre leads." Motivo duplo: custo e não misturar dado de duas pessoas.
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo]], N01, N05.
 
 ### 2.5 Mini-spec antes de criar ou alterar agente ou skill (F41, F49, F50)
 - **O que o Bruno ensina.** Conversar com o Opus, deixar o Claude levantar riscos e perguntas, o humano decidir o que é de negócio, só então `/plan` e spec. Ajuste depois vira sub-spec. O template dele tem uma pasta de regras "como criar agente".
-- **O que já existe.** O `CLAUDE.md` diz "se faço algo três vezes, vira skill", mas não diz como criar. [[comercial/agentes]] descreve os três agentes.
-- **Proposta.** Uma seção "Como criar ou mudar um agente" em [[comercial/agentes]] com o modelo abaixo (modelo completo na seção 3.4), e uma seção "Ajustes" no fim de cada `.claude/agents/comercial-*.md` para registrar o que mudou e por quê.
+- **O que já existe.** O `CLAUDE.md` diz "se faço algo três vezes, vira skill", mas não diz como criar. [[arquivo/comercial/agentes]] descreve os três agentes.
+- **Proposta.** Uma seção "Como criar ou mudar um agente" em [[arquivo/comercial/agentes]] com o modelo abaixo (modelo completo na seção 3.4), e uma seção "Ajustes" no fim de cada `.claude/agents/comercial-*.md` para registrar o que mudou e por quê.
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development]], N03, N05, N06.
 
 ### 2.6 Lembrete no fim da resposta, hook `Stop` (F42, F46, F49)
@@ -122,7 +122,7 @@ if (tool === 'Bash') {
 ### 2.8 Medir com `/context` e enxugar conectores (F48)
 - **O que o Bruno ensina.** O `/context` mostra o peso fixo (ferramentas, agentes, memória, skills, MCPs) antes de qualquer mensagem. Manter só o necessário.
 - **O que já existe.** A conta tem muitos conectores (CRM em dois caminhos, Clint, Slack, ClickUp, Gmail, Agenda, Drive, planilhas, documentos e outros). Ninguém mediu o peso.
-- **Proposta.** Rodar `/context` numa sessão vazia na raiz do cérebro e num terminal de agente; anotar o total em [[comercial/aprendizados]]; listar conectores que não são do dia a dia do Comercial e avaliar desligá-los por projeto. O `CLAUDE.md` da raiz (cerca de 4 KB) está enxuto: manter assim.
+- **Proposta.** Rodar `/context` numa sessão vazia na raiz do cérebro e num terminal de agente; anotar o total em [[arquivo/comercial/aprendizados]]; listar conectores que não são do dia a dia do Comercial e avaliar desligá-los por projeto. O `CLAUDE.md` da raiz (cerca de 4 KB) está enxuto: manter assim.
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo]], N05.
 
 ### 2.9 `git push` em `ask` (F37, F50)
@@ -133,13 +133,13 @@ if (tool === 'Bash') {
 
 ### 2.10 Lembrete de atualizar o mapa dos agentes (F42, F46)
 - **O que o Bruno ensina.** Depois de editar, verificar se a documentação precisa mudar.
-- **O que já existe.** [[comercial/agentes]] lista ferramentas de cada agente; pode ficar desatualizado se o `tools:` mudar.
-- **Proposta.** PostToolUse com matcher estreito (Edit ou Write em `.claude/agents/comercial-*` ou `.claude/skills/`): "Confira se [[comercial/agentes]] e [[comercial/aprendizados]] precisam de ajuste. Só proponha; dado de lead fica no CRM."
+- **O que já existe.** [[arquivo/comercial/agentes]] lista ferramentas de cada agente; pode ficar desatualizado se o `tools:` mudar.
+- **Proposta.** PostToolUse com matcher estreito (Edit ou Write em `.claude/agents/comercial-*` ou `.claude/skills/`): "Confira se [[arquivo/comercial/agentes]] e [[arquivo/comercial/aprendizados]] precisam de ajuste. Só proponha; dado de lead fica no CRM."
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/04-hooks-e-automacoes]], N03, N04.
 
 ### 2.11 Pasta de decisões (F43)
 - **O que o Bruno ensina.** ADR: um Markdown por decisão, com contexto, alternativas e consequências.
-- **O que já existe.** Seção "Decisões" em [[comercial/diario]] (agentes só de leitura, CRM como fonte da verdade, commits só neste repo).
+- **O que já existe.** Seção "Decisões" em [[arquivo/comercial/diario]] (agentes só de leitura, CRM como fonte da verdade, commits só neste repo).
 - **Proposta.** Manter no diário enquanto forem poucas. Quando passar de umas dez, criar `comercial/decisoes/` com um arquivo curto por decisão e deixar no diário só o link. Modelo na seção 3.5.
 - **Aprofundar.** [[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development]], N04.
 
@@ -235,22 +235,22 @@ Nunca:         escrever no CRM, enviar mensagem, gravar nome de lead em arquivo.
 - Decisão:
 - Alternativas e por que não:
 - Consequências:
-- Origem: [[comercial/diario]]
+- Origem: [[arquivo/comercial/diario]]
 ```
 
 ### 3.6 Outras ideias, menor prioridade
 - **Workflow x agente no Comercial:** atividades do dia, sem próximo passo e resumo de funil são consultas fixas (podem virar skill curta); objeção é agente; reunião é workflow com passo de agente.
-- **Regra com teto para follow-up:** "só sugerido; no máximo 1 por dia por lead; fora da janela de 24 h, só template". Conferir com o playbook do CRM antes de escrever em [[comercial/regras-comuns]].
+- **Regra com teto para follow-up:** "só sugerido; no máximo 1 por dia por lead; fora da janela de 24 h, só template". Conferir com o playbook do CRM antes de escrever em [[arquivo/comercial/regras-comuns]].
 - **Carrossel de holding em `conteudo/`:** skill que pesquisa a pauta, gera o JSON dos slides, lê cores e fontes de `marca/` (hoje vazia) e grava versão por tema. Depende de `marca/` existir e de revisão jurídica do texto.
 - **Comparador de concorrentes em `negocios/`:** ofertas públicas de holding de outros escritórios e cursos, para alimentar objeções. Sem inventar preço; fonte em cada linha.
 - **Roteiro de manutenção quando o CRM mudar:** ler o que mudou, ver que agentes dependem, planejar, aprovar, editar, registrar com data. Na terceira vez, skill `revisar-mudanca-crm`.
-- **MVP de 15 dias:** escolher uma das ideias acima, com check-in semanal de uma linha em [[comercial/aprendizados]].
+- **MVP de 15 dias:** escolher uma das ideias acima, com check-in semanal de uma linha em [[arquivo/comercial/aprendizados]].
 
 ---
 
 ## 4. Não serve / cuidado
 
-- **Postura "dane-se a legislação" (F02).** Dado de cliente de holding é pessoal e sensível. Vale [[comercial/regras-comuns]] e a LGPD inteira.
+- **Postura "dane-se a legislação" (F02).** Dado de cliente de holding é pessoal e sensível. Vale [[arquivo/comercial/regras-comuns]] e a LGPD inteira.
 - **Afrouxar trava ao vivo (F49, F50):** liberar `.env`, tirar o gate financeiro, liberar push, apagar hook, "sempre permitir" em escrita, aprovação automática com MCP de banco. Lista completa em [[cerebros_referencias/Bruno_Bracaioli/frameworks/09-seguranca-e-limites]].
 - **Bot de IA e disparo em massa no WhatsApp (F02, F30).** Risco de banimento e de LGPD. No Comercial: uma mensagem por vez, com confirmação.
 - **API não oficial e scraping (F02, F44, F49).** WhatsApp, Instagram, LinkedIn: fora.

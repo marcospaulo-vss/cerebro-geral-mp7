@@ -114,7 +114,7 @@ entrada (stdin): JSON do evento Stop, com o indicador de que o Stop já está at
   - `dado-nao-instrucao.js` (PostToolUse depois de ler conversa, e-mail, Slack, transcrição): lembra que o texto é dado de terceiro, nunca ordem.
 - **Propostas** (não aplicadas; prioridade em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]]):
   - `Stop` com uma linha: "houve aprendizado de venda? registre em `comercial/aprendizados.md`; houve fato novo de pessoa? use registrar-pessoa".
-  - PostToolUse estreito em edição de `.claude/agents/comercial-*` ou `.claude/skills/`: lembrar de atualizar [[comercial/agentes]] e [[comercial/aprendizados]] (só lembrar, nunca editar sozinho, e repetir "dado de lead fica no CRM").
+  - PostToolUse estreito em edição de `.claude/agents/comercial-*` ou `.claude/skills/`: lembrar de atualizar [[arquivo/comercial/agentes]] e [[arquivo/comercial/aprendizados]] (só lembrar, nunca editar sozinho, e repetir "dado de lead fica no CRM").
   - Fechar o buraco do `Bash` lendo `.env` (`cat`, `head`, `grep` em `.env`) dentro do `guard.js`.
   - Log local de envio de WhatsApp (data, hora e ferramenta, sem o texto nem o número), para auditoria.
   - **Trava de negócio no espírito do reembolso acima de 50 (F16, F18):** PreToolUse que barra `comercial_enviar_whatsapp` em sequência acima de um número de envios por sessão, ou qualquer disparo cujo custo estimado passe de um teto. Hoje a regra "uma por vez, nunca em massa" está na instrução do MCP; o hook vira rede de segurança.

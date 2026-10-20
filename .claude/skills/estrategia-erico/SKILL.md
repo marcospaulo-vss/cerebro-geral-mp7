@@ -20,7 +20,7 @@ Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cereb
    - prazo e o que já existe (lista, provas, depoimentos, time).
 2. **Decisão.** Leia as seções Decisões e Modos do mapa. Escolha o tipo de lançamento (ou "não lançar") e o fechamento (direto ou indireto) pelas regras, e diga quais regras usou e por quê. Se nenhuma casa, diga isso e marque a incerteza.
 3. **Fonte.** Abra só os frameworks e seções que as regras escolhidas apontam. Para modelo adaptado à holding, consulte `cerebros_referencias/Erico_Rocha/aplicacao-participa.md` só nas seções pertinentes, buscando pelo título (o arquivo é grande; nunca abra inteiro).
-4. **Casa.** Confira a estratégia da casa para o tema: a skill `cerebro-do-marcio`, se estiver disponível, e o playbook do CRM só em leitura (`comercial_playbook_buscar`). Se não der para consultar, escreva "estratégia da casa não conferida" e deixe `[X]` no que depender dela.
+4. **Casa.** Confira a estratégia da casa para o tema: a skill `cerebro-do-marcio`, se estiver disponível, e as regras da mensageria em `mensageria/CONTEXT.md` quando o tema for disparo. Se não der para consultar, escreva "estratégia da casa não conferida" e deixe `[X]` no que depender dela.
 5. **Plano.** Entregue:
    - tipo de lançamento ou caminho escolhido e o porquê;
    - calendário em fases (captação, aquecimento, evento, carrinho ou reuniões, pós);

@@ -1,0 +1,18 @@
+---
+tipo: diario
+dominio: automacao
+atualizado: 2026-10-20
+---
+
+# Diário da automação
+
+Voltar: [[automacao/CONTEXT]]
+
+Uma linha por decisão ou entrega, a mais nova em cima.
+
+| Data | O quê | Onde |
+|---|---|---|
+| 2026-10-20 | Comercial deixado: pasta e agentes `comercial-*` movidos para `arquivo/comercial/`; foco passa a ser IA e automação | [[arquivo/comercial/README]] |
+| 2026-10-20 | Trava: `guard.js` bloqueia ler o `.env` pelo terminal | `.claude/README.md` |
+| 2026-10-20 | Cérebro do Bruno completo (50 gravações) e modelo comparado com o cérebro | [[cerebros_referencias/Bruno_Bracaioli/modelo-bruno-x-cerebro-mp7]] |
+| 2026-10-19 | Skills de estratégia: `estrategia-ladeira`, `estrategia-erico`, `conselho-de-especialistas` | `.claude/skills/` |

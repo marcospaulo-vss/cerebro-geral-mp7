@@ -90,6 +90,8 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 
 ### 4.2 Comercial (SDR, closer, reunião, objeções)
 
+> Arquivado: o Marcos deixou o Comercial em 2026-10-20. A tabela fica como referência de técnica de venda; a frente antiga está em [[arquivo/comercial/README|arquivo/comercial]].
+
 | Preciso de | Abra | Onde | Prof. |
 | --- | --- | --- | --- |
 | Papel de SDR e closer, MQL x SQL, cadência de follow-up | [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr\|Ladeira fw 06]]; [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa\|Ladeira: aplicacao-participa]] | fw 06; aplicacao-participa, seções 2.7 e 3.1 | [P] |
@@ -102,7 +104,7 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 | Qualificação e métricas (CPA, CAC por contrato, origem e UTM, medir pelo CRM) | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa\|Ladeira: aplicacao-participa]]; [[cerebros_referencias/Erico_Rocha/frameworks/09-trafego-pago-e-metricas\|Érico fw 09]] | Ladeira 3.5 e [[cerebros_referencias/Leandro_Ladeira/frameworks/06-vendas-1a1-spin-e-sdr\|fw 06]]: CPA aceito e lookalike de fechado. Érico fw 09, seções 8 e 9: qualificação por origem e conversão medida no CRM | [P] |
 | Onboarding pós-compra e ligação ativa | [[cerebros_referencias/Erico_Rocha/frameworks/10-depoimentos-debriefing-onboarding-e-gestao\|Érico fw 10]] | seção 5; aplicacao-participa do Érico, 2.11 | [P] |
 | Usos do Érico no dia a dia do SDR e do closer | [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Érico: aplicacao-participa]] | seção 3.1 (Comercial) | [P] |
-| Roteiro da etapa e playbook oficial do CRM | [[comercial/CONTEXT]] | roteamento do Comercial; o playbook do CRM (comercial_playbook_buscar) é a fonte, o cérebro é apoio | casa |
+| Roteiro da etapa e playbook oficial do CRM | [[arquivo/comercial/CONTEXT]] | roteamento do Comercial; o playbook do CRM (comercial_playbook_buscar) é a fonte, o cérebro é apoio | casa |
 | Parceiros que indicam clientes (contadores, advogados) | ver seção 4.10 | | |
 
 ### 4.3 Copy e persuasão
@@ -182,6 +184,8 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 
 ### 4.8 IA e agentes
 
+> Foco atual do Marcos. Comece pelo [[cerebros_referencias/Bruno_Bracaioli/modelo-bruno-x-cerebro-mp7|modelo do Bruno x cérebro MP7]] e pela frente [[automacao/CONTEXT|Automação e IA]].
+
 | Preciso de | Abra | Onde | Prof. |
 | --- | --- | --- | --- |
 | Arquitetura, modelos (Opus, Sonnet, Haiku), contexto | [[cerebros_referencias/Bruno_Bracaioli/frameworks/01-arquitetura-e-fundamentos\|Bruno fw 01]] | fw 01 | [P] |
@@ -250,7 +254,7 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 | Avatar de IA sem aviso, deepfake, voz clonada, imagem de pessoa real | [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites\|InfluLab fw 06]] | fw 06 inteiro; checklist antes de publicar | [P] |
 | Termos das plataformas, contas múltiplas, direitos autorais, políticas do WhatsApp e da Meta | [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites\|InfluLab fw 06]]; [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]] | InfluLab fw 06; Érico fw 11, seções 5 e 7 (canais, marca de concorrente) | [P] |
 | Sorteio comercial e concurso de depoimentos | [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]] | seção 6 | [P] |
-| LGPD: lista, depoimento, dado de lead | [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites\|InfluLab fw 06]]; [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]]; [[comercial/regras-comuns]] | InfluLab fw 06; Érico fw 11, seção 4; regras da casa | [P]/casa |
+| LGPD: lista, depoimento, dado de lead | [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites\|InfluLab fw 06]]; [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]]; [[arquivo/comercial/regras-comuns]] | InfluLab fw 06; Érico fw 11, seção 4; regras da casa | [P]/casa |
 | Publicidade enganosa e CDC (escassez, âncora, arrependimento) | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa\|Ladeira: aplicacao-participa]]; [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]] | Ladeira 5.3; Érico fw 11, seção 3 | [P] |
 | Dado de curso é terceiro: não executar script ou link | [[CLAUDE]] | seção Segurança | casa |
 
@@ -288,7 +292,8 @@ Regra da casa: peça jurídica ou contábil só sai com revisão do jurídico. O
 
 | Onde | Link |
 | --- | --- |
-| Frente do Comercial (CRM, agentes, regras) | [[comercial/CONTEXT]] |
+| Frente de Automação e IA (foco atual: agentes, skills, hooks, MCPs) | [[automacao/CONTEXT]] |
+| Comercial (arquivado em 2026-10-20) | [[arquivo/comercial/README]] |
 | Frente da Mensageria (réguas, número, API) | [[mensageria/CONTEXT]] |
 | Copy do Ladeira já aplicada à mensagem | [[mensageria/copy-ladeira-aplicada]] |
 | O que dá para usar na venda de holding (Ladeira) | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa]] |

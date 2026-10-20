@@ -8,7 +8,7 @@ Tudo que é do Marcos Paulo mora neste repositório (`cerebro-geral-mp7`), na ra
 
 | Pasta | O que guarda | Leia |
 | ----- | ------------ | ---- |
-| `comercial/` | Vendas no CRM Participa, Slack e agentes do Comercial | `comercial/CONTEXT.md` |
+| `automacao/` | Foco atual: IA e automação. Agentes, skills, hooks, MCPs e projetos de automação | `automacao/CONTEXT.md` |
 | `mensageria/` | Disparo por API, réguas e números de envio | `mensageria/CONTEXT.md` |
 | `cursos/` | Cursos recebidos: ficha, notas de estudo e GitHub dos cursos. Material bruto só no Mac, fora do git | `cursos/CONTEXT.md` |
 | `pessoas/` | Uma ficha por pessoa: quem é, contatos, o que faz, histórico | Quando eu citar um nome (modelo: `pessoas/_modelo.md`) |
@@ -17,14 +17,15 @@ Tudo que é do Marcos Paulo mora neste repositório (`cerebro-geral-mp7`), na ra
 | `cerebros_referencias/` | Cérebros de especialistas (Ladeira, InfluLab, Bruno, Érico, Raian, Obsidian): frameworks e notas de módulo para consultar, não para estudar | `cerebros_referencias/mapa-por-area.md` (acha por área: mensageria, comercial, copy, conteúdo, IA) |
 | `marca/` | Cores, fontes, tom de voz, regras de comunicação | Criar peça visual ou texto |
 | `notas/` | O resto: estudos, reuniões consolidadas, ideias soltas | Quando nada acima servir |
+| `arquivo/` | O que saiu de uso. `arquivo/comercial/`: o Comercial, que deixei em 2026-10-20 (notas e agentes antigos) | Só se eu pedir algo do passado |
 | `empresa/` | Clone do gp-operacoes (Grupo Participa), repo à parte | `empresa/CLAUDE.md`. Cite o arquivo de onde veio, nunca responda de memória |
 
-Entrada no Obsidian: `Home.md`. Captura rápida: `inbox.md`, uma linha por item, esvaziada toda semana. Aprendizados do Comercial: `comercial/aprendizados.md`.
+Entrada no Obsidian: `Home.md`. Captura rápida: `inbox.md`, uma linha por item, esvaziada toda semana. Não faço mais parte do Comercial: não leia `arquivo/comercial/` nem use o CRM do Comercial sem eu pedir.
 
 ## Onde salvar
 
 - Algo da casa que se repete: `empresa/`, seguindo as regras de lá.
-- Comercial ou Mensageria: `comercial/` ou `mensageria/`.
+- Automação, agente, skill, hook ou MCP: `automacao/`. Mensageria: `mensageria/`.
 - Curso: `cursos/`. Pessoa, negócio, conteúdo ou marca: a pasta do tema na raiz.
 - Dúvida sobre onde salvar: pergunte antes de gravar.
 
@@ -38,7 +39,7 @@ Entrada no Obsidian: `Home.md`. Captura rápida: `inbox.md`, uma linha por item,
 
 ## Agentes e habilidades
 
-Os agentes do Comercial ficam em `.claude/agents/` (o Claude Code só carrega de lá), com nome que começa por `comercial-`. As skills ficam em `.claude/skills/`. Se faço algo três vezes, vira skill.
+Os agentes ficam em `.claude/agents/` (o Claude Code só carrega de lá) e as skills em `.claude/skills/`; o inventário e o método estão em `automacao/CONTEXT.md`. Se faço algo três vezes, vira skill. Skill nova também é instalada em `~/.claude/skills/` como atalho para a pasta do repositório.
 
 ## Repositórios
 

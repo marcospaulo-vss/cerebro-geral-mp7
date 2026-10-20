@@ -119,5 +119,5 @@ git pull origin main
 - **Célebre Leandro Ladeira:** [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS|Dossiê Ladeira]]
 - **Célebre Raian Santos:** [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS|Dossiê Raian]]
 - **Curso e Metodologia Obsidian:** [[cerebros_referencias/Especialistas_Obsidian/GUIA_METODOLOGIA_OBSIDIAN|Guia Obsidian]] & [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST|Índice 31 Aulas]]
-- **Operação da Empresa:** [[comercial/CONTEXT]] & [[mensageria/CONTEXT]]
+- **Frentes:** [[automacao/CONTEXT]] & [[mensageria/CONTEXT]]
 - **Histórico Completo da Criação:** [[historico_sessoes/HISTORICO_CONVERSA_OURO_MP7]]

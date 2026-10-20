@@ -43,7 +43,7 @@ Modelo de bloco da Home:
 ```text
 ## Trabalho
 ### Ativos
-- [[comercial/CONTEXT|Comercial]]
+- [[arquivo/comercial/CONTEXT|Comercial]]
 - [[mensageria/CONTEXT|Mensageria]]
 ### Inativos
 - (tema parado desce para cá)

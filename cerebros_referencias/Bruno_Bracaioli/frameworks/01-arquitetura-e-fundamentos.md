@@ -121,8 +121,8 @@ Projeto "replicável" (versionado e documentado) permite relançar depois de um 
 
 ## Uso no cérebro do Marcos / Comercial
 
-- O cérebro já segue o modelo arquiteto x executor: o `CLAUDE.md` dá a diretriz, os agentes `comercial-*` executam só leitura e o Marcos revisa e aprova cada escrita ([[comercial/agentes]]). Manter.
-- Não vale treinar nada: vale melhorar o contexto (playbook do CRM, campos do negócio, [[comercial/regras-comuns]]).
+- O cérebro já segue o modelo arquiteto x executor: o `CLAUDE.md` dá a diretriz, os agentes `comercial-*` executam só leitura e o Marcos revisa e aprova cada escrita ([[arquivo/comercial/agentes]]). Manter.
+- Não vale treinar nada: vale melhorar o contexto (playbook do CRM, campos do negócio, [[arquivo/comercial/regras-comuns]]).
 - Modelo por agente: hoje nenhum dos três `.claude/agents/comercial-*.md` define `model:`, então herdam o da sessão. Proposta de escolha em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]].
 - Project no claude.ai com instruções do Comercial (tom, regras, sem dado de lead e sem credencial) serve para uso no celular, fora do Claude Code.
 - Critério "familiaridade da equipe" vale para o CRM e as réguas: antes de mudar fluxo, pesar a curva de aprendizado do time.

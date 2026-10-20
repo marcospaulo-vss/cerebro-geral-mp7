@@ -33,5 +33,5 @@ Cérebro de referência de Luiz Eduardo Oliveira Fonseca, fundador da Promovaweb
 ## 🔗 Conexões Estratégicas no Ecossistema MP7
 
 - 📨 **Mensageria MP7:** [[mensageria/CONTEXT|Arquitetura de Mensageria]] — Aplicação direta do padrão n8n + RabbitMQ + Evolution API para disparos escaláveis com risco zero de bloqueio de filas.
-- 📊 **Comercial MP7:** [[comercial/CONTEXT|Operação Comercial]] — Integração de Typebot e Chatwoot com funis de qualificação e distribuição de leads.
+- 📊 **Comercial MP7:** [[arquivo/comercial/CONTEXT|Operação Comercial]] — Integração de Typebot e Chatwoot com funis de qualificação e distribuição de leads.
 - ⚡ **Engenharia de Automação:** Orquestração de webhooks, enriquecimento de contatos e sincronização de dados via n8n.

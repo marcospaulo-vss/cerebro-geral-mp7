@@ -83,7 +83,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
   - P: "Já passou por inventário na família? Como foi?"
   - I: "Se algo acontecesse hoje, quanto tempo e custo você imagina para a família liberar os bens?"
   - N: "Como seria ter tudo organizado e com regras claras para todos? O que isso mudaria para você?"
-- **Gravar no CRM.** Respostas nos campos do negócio (perfil advogado ou contador, se já atua com holding, produto, objeção). Ver [[comercial/CONTEXT]].
+- **Gravar no CRM.** Respostas nos campos do negócio (perfil advogado ou contador, se já atua com holding, produto, objeção). Ver [[arquivo/comercial/CONTEXT]].
 - **Cuidado.** Implicação sobre morte e herança é tema sensível: tom sóbrio, sem dramatizar. Não mandar link de pagamento antes de qualificar; o "link" aqui é o da agenda ou do contrato, no momento certo (aula 75 manda o link na hora; em ticket alto o equivalente é a proposta).
 
 ### 2.4 "Vou pensar" com data e hora, e objeção em três camadas (aulas 66, 75, 148)
@@ -184,7 +184,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
 - **Base de conhecimento.** Playbook comercial, FAQ de holding, lista das perguntas reais dos leads. Instrução fixa: "se não souber, diga que não sabe e encaminhe a um especialista; nunca invente".
 - **Escopo seguro.** Coletar dados de qualificação e agendar. Não dar parecer jurídico ou tributário ao público. Escalar para humano.
 - **Cuidado.** Dado de lead não sobe para ferramenta de terceiro sem controle de acesso; follow-up em volume exige API oficial e template aprovado. Os agentes do Comercial em `.claude/agents/` já seguem a lógica de escopo estreito (aula 8).
-- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/notas_curso/12-palestras-e-bonus]], [[comercial/agentes]].
+- **Aprofundar.** [[cerebros_referencias/Leandro_Ladeira/notas_curso/12-palestras-e-bonus]], [[arquivo/comercial/agentes]].
 
 ---
 

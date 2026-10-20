@@ -8,7 +8,7 @@ atualizado: 2026-10-16
 
 # Regras comuns dos agentes do Comercial
 
-Porta: [[comercial/CONTEXT]]. Os agentes: [[comercial/agentes]].
+Porta: [[arquivo/comercial/CONTEXT]]. Os agentes: [[arquivo/comercial/agentes]].
 
 Todo agente do Comercial lê este arquivo antes de agir. Cada regra mora aqui uma vez só.
 

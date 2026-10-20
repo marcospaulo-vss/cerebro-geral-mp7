@@ -21,7 +21,7 @@ Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cereb
 | Evento ou programa para parceiros | Érico (semente, parcerias) e Ladeira (prospecção 1 a 1) |
 | Organizar conhecimento no cofre | `cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.md` |
 | Tom de voz provocativo na copy | `cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS.md` (só tom, sem método) |
-| Estratégia da casa | skill `cerebro-do-marcio`, se disponível, e playbook do CRM em leitura (ver Regras) |
+| Estratégia da casa | skill `cerebro-do-marcio`, se disponível, e `mensageria/CONTEXT.md` quando o tema for disparo (ver Regras) |
 
 ## Passos
 
@@ -42,8 +42,8 @@ Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cereb
 ## Regras
 
 - Só propõe. Nunca envia mensagem, nunca grava no CRM, nunca cria arquivo sem o Marcos pedir.
-- **Estratégia da casa tem a palavra final.** Consulte a skill `cerebro-do-marcio`, se estiver disponível, e o playbook do CRM só em leitura (`comercial_playbook_buscar`); o que vier dali entra como coluna "Casa" e prevalece sobre os especialistas. Quando o cérebro do Márcio do Marcos estiver no repositório, ele passa a ser a fonte. Se nada puder ser consultado, avise no fim: "a estratégia da casa ainda não foi consultada".
-- Dados reais do CRM (segmentos, opt-in) só com ferramentas de leitura e só se o Marcos pedir; nenhum dado de lead vai para a resposta.
+- **Estratégia da casa tem a palavra final.** Consulte a skill `cerebro-do-marcio`, se estiver disponível, e as regras da mensageria em `mensageria/CONTEXT.md` quando o tema for disparo; o que vier dali entra como coluna "Casa" e prevalece sobre os especialistas. Quando o cérebro do Márcio do Marcos estiver no repositório, ele passa a ser a fonte. Se nada puder ser consultado, avise no fim: "a estratégia da casa ainda não foi consultada".
+- O Marcos não faz mais parte do Comercial: não consulte o CRM do Comercial. Nenhum dado de lead vai para a resposta.
 - Arquivos `aplicacao-participa.md` são grandes: abra só as seções pertinentes, buscando pelo título.
 - Holding é serviço jurídico e contábil: nada de promessa ou garantia de resultado, escassez falsa, preço inventado nem dado de lead em exemplo.
 - Número de curso entra marcado "(duvidoso)", nunca como meta.

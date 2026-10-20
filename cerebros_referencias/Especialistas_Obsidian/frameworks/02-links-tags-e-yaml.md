@@ -26,8 +26,8 @@ Configurações > Arquivos e links > "Atualizar links internos automaticamente":
 
 | Quero | Sintaxe |
 |---|---|
-| Ligar a uma nota | `[[comercial/CONTEXT]]` |
-| Mostrar outro texto | `[[comercial/CONTEXT\|Comercial]]` (em tabela, a barra leva contrabarra antes) |
+| Ligar a uma nota | `[[arquivo/comercial/CONTEXT]]` |
+| Mostrar outro texto | `[[arquivo/comercial/CONTEXT\|Comercial]]` (em tabela, a barra leva contrabarra antes) |
 | Ir a uma seção | `[[arquivo#Cabeçalho]]` |
 | Ir a um parágrafo | `[[arquivo#^id-do-bloco]]` (digitar `^` depois do `#` lista os blocos) |
 | Mostrar o trecho sem copiar | `![[arquivo#Cabeçalho]]` |

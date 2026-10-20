@@ -20,7 +20,7 @@ Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cereb
    - o que já existe (régua, roteiro, página, time).
 2. **Decisão.** Leia a seção Decisões do mapa. Escolha as regras que casam com o cenário e diga quais são e por quê. Se nenhuma casa, diga isso e use a regra mais próxima, marcando a incerteza.
 3. **Fonte.** Abra só os frameworks e seções que as regras escolhidas apontam (o link vem na própria regra). Não leia o curso inteiro. Se precisar de modelo pronto para holding, consulte `cerebros_referencias/Leandro_Ladeira/aplicacao-participa.md` (só as seções pertinentes, buscando pelo título; o arquivo é grande) e `mensageria/copy-ladeira-aplicada.md`.
-4. **Casa.** Confira a estratégia da casa para o tema: a skill `cerebro-do-marcio`, se estiver disponível, e o playbook do CRM só em leitura (`comercial_playbook_buscar`). Se não der para consultar, escreva "estratégia da casa não conferida" e deixe `[X]` no que depender dela.
+4. **Casa.** Confira a estratégia da casa para o tema: a skill `cerebro-do-marcio`, se estiver disponível, e as regras da mensageria em `mensageria/CONTEXT.md` quando o tema for disparo. Se não der para consultar, escreva "estratégia da casa não conferida" e deixe `[X]` no que depender dela.
 5. **Plano.** Entregue:
    - estratégia escolhida e o porquê, em 3 a 5 linhas;
    - passos na ordem, com prazo quando houver;

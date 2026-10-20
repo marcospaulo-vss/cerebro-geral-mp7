@@ -215,7 +215,7 @@ Legenda: I = impacto, F = facilidade, de 1 a 5. Modelos usam `[X]` onde o valor 
   - Visão geral: datas, avatar, promessa, inscritos, presentes, reuniões, propostas, contratos, investimento, custo por reunião e por contrato.
   - Áreas: (1) avatar e objeções novas; (2) oferta e condição; (3) conteúdo publicado; (4) roteiro da live seguido?; (5) evento (nome, horário, falhas); (6) recuperação (proposta parada, contrato não assinado, sinal não pago); (7) equipe SDR e closer; (8) onboarding; (9) tempo de resposta no WhatsApp; (10) provas; (11) tráfego; (12) disparos (leitura e clique por template).
   - Pergunta da oferta: "Se nada pudesse me parar, o que eu faria para deixar esta oferta três vezes mais atraente?"
-- **Cuidado.** Só números agregados; dado de lead fica no CRM. Aprendizados vão para [[comercial/aprendizados]].
+- **Cuidado.** Só números agregados; dado de lead fica no CRM. Aprendizados vão para [[arquivo/comercial/aprendizados]].
 - **Aprofundar.** [[cerebros_referencias/Erico_Rocha/frameworks/10-depoimentos-debriefing-onboarding-e-gestao]], [[cerebros_referencias/Erico_Rocha/notas_curso/08-dominio-metodo-leoa-contratos-produto-gestao|N08]], [[cerebros_referencias/Erico_Rocha/notas_curso/10-mao-na-massa-webinario-e-plantao|N10]].
 
 ### 2.14 Campanha relâmpago de 4 dias com bônus de serviço (41/01 a 41/06)
@@ -438,7 +438,7 @@ Cada uma com o próximo passo. Nenhuma foi executada.
 9. **Recuperação 1 a 1 pós-evento.** Roteiro de pesquisa ("o que te impediu?") para quem se inscreveu e não agendou; motivo gravado no CRM. Próximo passo: listar no CRM os negócios sem próximo passo (`comercial_sem_proximo_passo`) e testar o roteiro em 10 conversas.
 10. **Kit de onboarding da holding.** Mensagem de boas-vindas, quadro de atividades (cliente x Participa), aceite por escrito e gatilho "pagou e não enviou documentos em [X] dias" para ligação. Próximo passo: desenhar o quadro com quem entrega e ver se cabe como atividade automática no CRM.
 11. **Processo de depoimento.** Convite, entrevista guiada sem dado patrimonial, termo escrito, um corte por objeção. Próximo passo: levar o formato e o termo ao jurídico antes de convidar o primeiro cliente.
-12. **Debriefão do Comercial.** Planilha com visão geral, 12 áreas e histórico mensal; candidato a skill. Próximo passo: preencher a primeira com o último mês e registrar em [[comercial/aprendizados]].
+12. **Debriefão do Comercial.** Planilha com visão geral, 12 áreas e histórico mensal; candidato a skill. Próximo passo: preencher a primeira com o último mês e registrar em [[arquivo/comercial/aprendizados]].
 13. **Pauta de parceiros pelo LEOA.** Lista de 28 advogados e contadores com score, um contato por dia por 4 semanas. Próximo passo: definir o score e a mensagem; formato de relação passa pelo jurídico antes do primeiro contato.
 14. **Banco de perguntas e respostas da holding.** Perguntas reais (WhatsApp, lives, CRM) com resposta aprovada pelo especialista, base do SDR e dos agentes `comercial-*`. Próximo passo: juntar as 30 primeiras perguntas e combinar a revisão quinzenal com o especialista.
 

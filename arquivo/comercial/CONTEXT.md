@@ -26,11 +26,11 @@ A frente de vendas do Marcos Paulo no Grupo Participa. Ele é vendedor e dono da
 
 | Se a tarefa é | Leia | Pule |
 |---|---|---|
-| Atender, buscar histórico ou preparar reunião | [[comercial/agentes]] e [[comercial/regras-comuns]] | O diário |
-| Saber o que foi pedido e feito no Comercial | [[comercial/diario]] | O resto |
-| Saber o que um agente pode e não pode fazer | [[comercial/agentes]] | O diário |
-| Lembrar o que já foi descoberto no Comercial | [[comercial/aprendizados]] | O diário |
-| Regra de marca, dono do lead, WhatsApp, LGPD | [[comercial/regras-comuns]] | O resto |
+| Atender, buscar histórico ou preparar reunião | [[arquivo/comercial/agentes]] e [[arquivo/comercial/regras-comuns]] | O diário |
+| Saber o que foi pedido e feito no Comercial | [[arquivo/comercial/diario]] | O resto |
+| Saber o que um agente pode e não pode fazer | [[arquivo/comercial/agentes]] | O diário |
+| Lembrar o que já foi descoberto no Comercial | [[arquivo/comercial/aprendizados]] | O diário |
+| Regra de marca, dono do lead, WhatsApp, LGPD | [[arquivo/comercial/regras-comuns]] | O resto |
 | Como o Comercial da casa funciona (playbook oficial) | [[empresa/departamentos/comercial/CONTEXT]], só leitura | Os outros departamentos |
 
 ## Fontes, em ordem
@@ -47,7 +47,7 @@ Disparo por API, régua e número de envio são da frente [[mensageria/CONTEXT]]
 
 | Arquivo | O que tem |
 |---|---|
-| [[comercial/regras-comuns]] | As regras que todo agente do Comercial segue |
-| [[comercial/agentes]] | Os três agentes: nome, arquivo, ferramentas e como abrir |
-| [[comercial/aprendizados]] | O que já foi descoberto, em frases curtas, com link para o registro de origem |
-| [[comercial/diario]] | O registro do que foi pedido e feito no Comercial. É o mesmo texto da nota "Comercial" do canvas |
+| [[arquivo/comercial/regras-comuns]] | As regras que todo agente do Comercial segue |
+| [[arquivo/comercial/agentes]] | Os três agentes: nome, arquivo, ferramentas e como abrir |
+| [[arquivo/comercial/aprendizados]] | O que já foi descoberto, em frases curtas, com link para o registro de origem |
+| [[arquivo/comercial/diario]] | O registro do que foi pedido e feito no Comercial. É o mesmo texto da nota "Comercial" do canvas |

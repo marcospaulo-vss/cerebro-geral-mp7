@@ -141,8 +141,8 @@ notes.md       na raiz: achados, decisões, status, próximo passo (versionado)
 ## Uso no cérebro do Marcos / Comercial
 
 - **Mini-spec antes de criar ou alterar agente `comercial-*` ou skill** (proposta): intenção; comportamentos (lê X, propõe Y, nunca grava sem o sim); contrato (quais tools MCP pode usar); casos de uso (frases do Marcos que o acionam); como verificar sem tocar em lead real. Cinco linhas bastam.
-- **Decisões do Comercial:** hoje moram na seção "Decisões" de [[comercial/diario]] (por exemplo, agentes só de leitura). Proposta: quando crescerem, uma pasta `comercial/decisoes/` com um ADR curto por decisão, e o diário apontando para ela (um fato num lugar só).
-- **Roteiro de manutenção** quando mudar o CRM, os campos do negócio ou o playbook: ler o que mudou, ver que agentes e skills dependem disso, planejar, o Marcos aprovar, editar, registrar em [[comercial/aprendizados]] com data.
+- **Decisões do Comercial:** hoje moram na seção "Decisões" de [[arquivo/comercial/diario]] (por exemplo, agentes só de leitura). Proposta: quando crescerem, uma pasta `comercial/decisoes/` com um ADR curto por decisão, e o diário apontando para ela (um fato num lugar só).
+- **Roteiro de manutenção** quando mudar o CRM, os campos do negócio ou o playbook: ler o que mudou, ver que agentes e skills dependem disso, planejar, o Marcos aprovar, editar, registrar em [[arquivo/comercial/aprendizados]] com data.
 - **Sub-spec de ajuste** para corrigir um agente sem reescrever: uma seção "Ajustes" no próprio `.md` do agente, com o que mudou e por quê.
 - **MVP do Comercial** em 15 dias sobre uma dor real (triagem de negócios sem próximo passo, resumo pós-reunião), só leitura e proposta. Ideias em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]].
 - **Ondas em trabalho longo do cérebro** (reorganização de pastas, migração de notas, processamento de curso): roadmap curto, uma onda por sessão, `notes.md` de passagem fora do git quando tiver dado sensível, e critério de aceite de cada onda escrito antes.

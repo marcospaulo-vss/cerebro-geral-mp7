@@ -145,7 +145,7 @@ Como dividir o trabalho entre agentes e como ligar o Claude a sistemas de fora. 
 
 ## Uso no cérebro do Marcos / Comercial
 
-- **Já existe:** três subagentes definidos, `comercial-atendimento`, `comercial-contato-historico` e `comercial-reuniao`, todos só de leitura, com `tools:` restrito no frontmatter ([[comercial/agentes]]). MCP `comercial` (CRM Participa, leitura e escrita com `ask`), `clint` (só leitura), Slack, Agenda e outros conectores da conta.
+- **Já existe:** três subagentes definidos, `comercial-atendimento`, `comercial-contato-historico` e `comercial-reuniao`, todos só de leitura, com `tools:` restrito no frontmatter ([[arquivo/comercial/agentes]]). MCP `comercial` (CRM Participa, leitura e escrita com `ask`), `clint` (só leitura), Slack, Agenda e outros conectores da conta.
 - **Classificação workflow x agente (proposta):** atividades do dia, negócios sem próximo passo e resumo de funil são workflow (consulta fixa); sugerir resposta a objeção é agente; o `comercial-reuniao` é workflow (briefing, roteiro, agenda) com passo de agente.
 - **Se um agente usa mal uma tool:** melhorar primeiro a descrição da tool ou a instrução do servidor MCP, depois o prompt do agente (F02).
 - **Agent Teams:** não ligar no cérebro por enquanto (proposta de não adotar em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa]]).

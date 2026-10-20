@@ -10,7 +10,7 @@ atualizado: 2026-10-19
 
 Volta para [[Home]].
 
-A frente de mensageria do Marcos Paulo: disparo por API, organização de réguas e números de envio. Ela é ligada ao [[comercial/CONTEXT|Comercial]], mas fica separada: cada uma se lê sem a outra.
+A frente de mensageria do Marcos Paulo: disparo por API, organização de réguas e números de envio. As automações que a servem (skills, agentes, travas) são montadas em [[automacao/CONTEXT|Automação e IA]]. O Marcos deixou o Comercial em 2026-10-20 ([[arquivo/comercial/README|arquivo]]).
 
 **Estado:** diário, dossiê de referência do WhatsApp (Meta e Unnichat) e, desde 19/10/2026, sete notas de regras e operação trazidas do repositório do João Pedro (`jotacraq/segundo-cerebro-ias`). Essas notas são **rascunho**: vêm da prática de outro operador, com amostra pequena, e ainda não foram conferidas com o playbook da casa em `empresa/` (não clonado neste Mac). Ainda não há agentes próprios.
 
@@ -22,7 +22,7 @@ A frente de mensageria do Marcos Paulo: disparo por API, organização de régua
 |---|---|
 | **Guarda** | O mapa da Mensageria, o diário da frente e o dossiê de referência do WhatsApp (Meta e Unnichat). Regras e processos da casa ficam no `empresa/`, e aqui só há ponteiros |
 | **Leia primeiro** | Este arquivo. Depois só o arquivo da tarefa |
-| **Não carregue** | A pasta `comercial/`, nem o `empresa/` inteiro |
+| **Não carregue** | A pasta `arquivo/`, nem o `empresa/` inteiro |
 | **Quem escreve** | O Marcos Paulo, com o Claude |
 | **Para onde vai o produto** | Fluxo, régua, copy e planilha de links vão para o Drive do projeto. Tarefa vai para o ClickUp. O disparo que saiu vai para o log central. Lista de contatos nunca fica aqui |
 
@@ -51,7 +51,7 @@ Os caminhos com `...` completam em `empresa/departamentos/marketing/areas/mensag
 
 ## Fronteira com o Comercial
 
-O disparo do [[comercial/CONTEXT|Comercial]] usa uma ficha de 7 itens e quatro supressões obrigatórias, que moram no playbook do Comercial (seção 7) e no processo da Mensageria. Não copie essas regras para cá.
+O Comercial da casa é outra equipe. Quando ele pede um disparo, vale a ficha de 7 itens e as quatro supressões obrigatórias do playbook do Comercial (seção 7) e do processo da Mensageria. Não copie essas regras para cá. As notas antigas do Marcos sobre o Comercial estão em [[arquivo/comercial/README|arquivo]].
 
 ## Arquivos desta pasta
 

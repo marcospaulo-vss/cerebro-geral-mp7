@@ -62,7 +62,7 @@ O curso não tem aula de mensageria, mas o assunto aparece nas lives e na Imers�
 - **Propostas (não aplicadas):**
   - Acrescentar à skill whatsapp-template-utility a leitura da falha por frequência (reenviar no dia seguinte) e a conferência do DDI antes do lote.
   - Separar, no registro de disparo, "falha por frequência" de "falha técnica".
-  - Registrar em [[comercial/aprendizados]] que etiqueta do WhatsApp não vale como qualificação: tag, etapa e campos do negócio no CRM.
+  - Registrar em [[arquivo/comercial/aprendizados]] que etiqueta do WhatsApp não vale como qualificação: tag, etapa e campos do negócio no CRM.
   - Lote pequeno de teste antes de régua grande, sempre.
 
 ## Não adotar

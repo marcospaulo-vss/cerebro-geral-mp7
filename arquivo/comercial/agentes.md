@@ -8,7 +8,7 @@ atualizado: 2026-10-16
 
 # Agentes do Comercial
 
-Porta: [[comercial/CONTEXT]]. Regras que todos seguem: [[comercial/regras-comuns]].
+Porta: [[arquivo/comercial/CONTEXT]]. Regras que todos seguem: [[arquivo/comercial/regras-comuns]].
 
 Três agentes, todos só de leitura. Eles preparam; quem grava no CRM, envia WhatsApp ou posta no Slack é o agente "Marcos Paulo" ou o Maestro, depois do ok do Marcos Paulo, item por item.
 

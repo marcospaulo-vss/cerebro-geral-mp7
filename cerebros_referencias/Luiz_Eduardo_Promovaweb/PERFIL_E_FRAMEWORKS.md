@@ -94,7 +94,7 @@ tags:
 1. **Blindagem da [[mensageria/CONTEXT|Mensageria MP7]]:**
    - Substituição de scripts avulsos pelo pipeline desacoplado n8n + Redis + RabbitMQ + Evolution API.
    - Proteção contra rate-limits das operadoras e do Meta com controle determinístico de cadência.
-2. **Integração com o [[comercial/CONTEXT|Comercial MP7]]:**
+2. **Integração com o [[arquivo/comercial/CONTEXT|Comercial MP7]]:**
    - Inserção de leads qualificados do Typebot diretamente nas esteiras do CRM Participa e Slack.
 3. **Redução de Custo de Ferramentas:**
    - Centralização das aplicações na VPS MP7, eliminando assinaturas desnecessárias.

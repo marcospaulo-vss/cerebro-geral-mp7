@@ -19,7 +19,7 @@ A regra de bolso que ele repete do aulão (F03) às imersões (F16, F18, F26):
 | CLAUDE.md | O que precisa estar presente sempre | Mapa curto, até 200 linhas, aponta onde está a informação | `CLAUDE.md` raiz (mapa de pastas) |
 | `.claude/rules/` | Regra de uma área, carrega só quando mexe nela | Quando o CLAUDE.md começa a crescer | Não existe |
 | Skill | Método que se usa quando a tarefa pede | "Deu certo uma vez, vira skill"; testar em sessão nova | 11 skills (projeto + usuário) |
-| Subagente | Tarefa com começo e fim e contexto isolado | Pesquisa, varredura, revisão; separado por risco | 3 agentes `comercial-*` só de leitura |
+| Subagente | Tarefa com começo e fim e contexto isolado | Pesquisa, varredura, revisão; separado por risco | Nenhum ativo (os `comercial-*` foram arquivados) |
 | Hook | O que tem de acontecer sempre, sem depender da memória do modelo | Segredo, trava de negócio, lembrete no fim | `guard.js` e `dado-nao-instrucao.js` |
 | MCP | Acesso a sistema de fora | Oficial primeiro; próprio só quando o oficial não traz o dado | CRM `comercial`, `clint`, Slack, Gmail, Agenda, Drive, ClickUp, ActiveCampaign |
 
@@ -46,7 +46,7 @@ Detalhe de cada peça: [[cerebros_referencias/Bruno_Bracaioli/frameworks/02-conf
 
 - **Bate:** CLAUDE.md como mapa, agentes que só preparam, escrita no CRM em `ask`, hook de segredo. O seu cérebro já está no desenho dele.
 - **Você é mais seguro que ele:** deny e trava do `.env` (ele tira ao vivo, F10, F23, F26), `ask` em toda escrita do CRM, Slack, Gmail e ActiveCampaign (ele usa "sempre permitir"), trava de CPF e celular, trava de `empresa/` e o `dado-nao-instrucao.js` contra instrução escondida em conversa lida, que ele não tem.
-- **Não serve agora:** a agência que roda sozinha (Ultron, runner com `claude -p`, agentes 24 h na VM). O Comercial de holding tem gate humano por natureza (OAB, LGPD, janela de 24 h do WhatsApp); o que serve dali é só o gate: prévia, confirmação, nasce pausado.
+- **Não serve agora:** a agência que roda sozinha (Ultron, runner com `claude -p`, agentes 24 h na VM). A mensageria tem gate humano por natureza (LGPD, política da Meta, revisão antes da Infobip); o que serve dali é o gate (prévia, confirmação, nasce pausado) e a ideia de interface que só enfileira, para quando houver automação agendada só de leitura.
 - **Falta:** continuidade (notas e hook Stop), revisor limpo, "não use" nas descrições, modelo declarado em cada agente, teste de descoberta das skills e do MCP do CRM.
 
 ## 4. Comparação peça por peça
@@ -59,10 +59,10 @@ Detalhe de cada peça: [[cerebros_referencias/Bruno_Bracaioli/frameworks/02-conf
 | `deny` do `.env` (que ele tira) | `deny` + `guard.js` também no terminal | mais seguro | Manter |
 | Segredo fora do `.env` | Chave do ActiveCampaign em `~/.config/activecampaign` | falta | Proteger esse caminho no `deny` e no `guard.js` |
 | `git push` com revisão (diz) | `git push` comum passa sem pergunta | falta | `ask` para push (diff abaixo, você cola) |
-| Modelo por agente; `opusplan` (F09, F34) | Agentes sem `model:` | falta | Declarar `model: sonnet` nos três `comercial-*` |
-| Ferramenta mínima (F07) | Os três `comercial-*` têm `Bash` | parcial | Tirar `Bash` ou escrever por que precisa |
+| Modelo por agente; `opusplan` (F09, F34) | Nenhum agente ativo | falta | Todo agente novo declara `model:` |
+| Ferramenta mínima (F07) | Os antigos `comercial-*` tinham `Bash` | regra | Agente novo sem terminal, salvo justificativa escrita |
 | Descrição com "não use" (F06, F16) | Só "Use quando" | parcial | "Não use para X (use Y)" nos pares que competem |
-| Revisor de contexto limpo (F04, F09) | Não há | falta | Agente `comercial-revisor` (abaixo) |
+| Revisor de contexto limpo (F04, F09) | Não há | falta | Agente `revisor-de-disparo` (abaixo) |
 | Hook Stop de continuidade (F24) | Não há | falta | Versão para `comercial/` e `mensageria/` |
 | Notas antes do `/compact` (F20, F24) | `00_STATUS_PROCESSO_*.md` só nas transcrições | parcial | Ritual de sessão (abaixo) |
 | Teste de descoberta (F08) | Não há | falta | Rodar uma vez por skill e por agente |
@@ -85,13 +85,12 @@ Detalhe de cada peça: [[cerebros_referencias/Bruno_Bracaioli/frameworks/02-conf
 
 ### 5.2 Agentes
 
+Os três `comercial-*` foram arquivados em 2026-10-20, quando o Marcos deixou o Comercial ([[arquivo/comercial/README|arquivo]]). Proposta para o foco novo (automação e mensageria):
+
 | Agente | Papel | Ferramentas | Modelo |
 |---|---|---|---|
-| `comercial-contato-historico` | Lê pessoa, funil, atividades | Leitura do CRM | sonnet |
-| `comercial-atendimento` | Prepara resposta e objeção | Leitura do CRM, playbook | sonnet |
-| `comercial-reuniao` | Briefing e fechamento de reunião | Leitura do CRM, agenda | sonnet |
-| `comercial-revisor` (novo) | Revisa copy, template e régua **antes** do disparo, com contexto limpo: categoria Utilidade x Marketing, limite por dia, promessa, OAB, LGPD, CDC | Só `Read` | opus |
-| `comercial-dossie` (proposto em [[cerebros_referencias/Bruno_Bracaioli/aplicacao-participa\|aplicação 3.1]]) | Dossiê de escritório parceiro | Leitura | sonnet |
+| `revisor-de-disparo` (novo) | Revisa copy, template e régua **antes** do disparo, com contexto limpo: categoria Utilidade x Marketing, limite por dia, promessa, LGPD, CDC | Só `Read` | opus |
+| `pesquisador` (novo, opcional) | Pesquisa de documentação, ferramenta ou API antes de uma spec, devolvendo só o resumo com fontes | `Read`, `WebSearch`, `WebFetch` | sonnet |
 
 ### 5.3 Hooks e travas
 

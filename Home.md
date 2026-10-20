@@ -16,7 +16,7 @@ A entrada do cérebro do Marcos Paulo no Obsidian. Comece por aqui, vá à frent
 
 | Frente | Porta | O que é |
 |---|---|---|
-| Comercial | [[comercial/CONTEXT]] | Vendas no CRM Participa, Slack e os agentes do Comercial |
+| Automação e IA | [[automacao/CONTEXT]] | Foco atual: agentes, skills, hooks, conexões e automações |
 | Mensageria | [[mensageria/CONTEXT]] | Disparo por API, réguas e números de envio. Só o esqueleto por enquanto |
 
 ## Áreas
@@ -30,8 +30,8 @@ A entrada do cérebro do Marcos Paulo no Obsidian. Comece por aqui, vá à frent
 
 - [[inbox]]: onde cai qualquer ideia, tarefa ou lembrete antes de ter casa.
 - [[bloco-de-notas]]: o registro de tudo que foi pedido e feito.
-- [[comercial/diario]] e [[mensageria/diario]]: o registro de cada frente.
-- [[comercial/aprendizados]]: o que o Comercial já ensinou, em frases curtas.
+- [[automacao/diario]] e [[mensageria/diario]]: o registro de cada frente.
+- [[arquivo/comercial/README|Arquivo do Comercial]]: o que ficou da frente que deixei em 2026-10-20.
 
 ## O ciclo
 
