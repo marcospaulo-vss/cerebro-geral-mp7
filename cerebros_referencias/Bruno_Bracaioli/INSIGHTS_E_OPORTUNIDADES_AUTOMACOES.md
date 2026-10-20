@@ -41,7 +41,7 @@ origem: 50 aulas em vídeo transcritas + pacote oficial Doc001
 ### 1.4. Arquitetura de 3 Planos Desacoplada (Agência de IA 24/7)
 Para colocar agentes operando em produção sem supervisão humana contínua:
 1. **Plano de Apresentação (Dashboard Next.js 15 na Vercel):** Onde o operador supervisiona e fala com a IA (**Nexus**). Não executa tarefas pesadas; apenas enfileira jobs em `agent_jobs`.
-2. **Plano de Execução (Runner Headless no Fly.io / Mac Local):** Máquina com `supercronic` (cron) que roda `poll-agent-jobs.sh` e executa skills via `claude -p --dangerously-skip-permissions`.
+2. **Plano de Execução (Runner Headless no Fly.io / Mac Local):** Máquina com `supercronic` (cron) que roda `poll-agent-jobs.sh` e executa skills via `claude -p`. **Não adotar:** o material escrito da imersão (SPEC-000, não as gravações) roda o runner sem permissões; no cérebro, nada roda sozinho com MCP que escreve ou envia (ver [[cerebros_referencias/Bruno_Bracaioli/frameworks/11-operacao-autonoma-e-gate-humano|11 Operação autônoma]]).
 3. **Plano de Persistência (Supabase Postgres 16 com RLS):** Única fonte da verdade. **Sem webhooks públicos abertos**; a comunicação entre planos ocorre estritamente por polling e transações atômicas com `FOR UPDATE SKIP LOCKED`.
 
 ---
@@ -70,7 +70,9 @@ Para colocar agentes operando em produção sem supervisão humana contínua:
 - **MCP Filesystem:** `@modelcontextprotocol/server-filesystem`
 - **MCP GitHub:** `@modelcontextprotocol/server-github` (gestão de repositórios, PRs e issues)
 - **MCP Brave Search:** `@modelcontextprotocol/server-brave-search` (pesquisa web rápida)
-- **MCP Meta Ads:** `mcp-meta-ads` (conector oficial da Anthropic para Meta Marketing API)
+- **MCP Meta Ads:** conector oficial **da Meta** para a Marketing API, ligado pela central de ajuda do Facebook Business (F09, F18, F21)
+
+> Cuidado com este inventário: pacotes e servidores de comunidade só entram depois de conferir autoria, manutenção e permissões, sem `npx @latest` (ver `.claude/README.md`). Itens como Nexus, supercronic, `daily_budget_cap_cents` e "Onda 11" vêm do SPEC-000 do material escrito, não das falas.
 
 ### 3.2. Infraestrutura Recomendada da Stack Bracaioli
 - **Banco & Persistência:** [Supabase](https://supabase.com/) (Postgres 16, RLS deny-by-default, Storage buckets `creatives`, `ad-ingest`, `nexus-review`)

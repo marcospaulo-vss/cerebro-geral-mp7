@@ -15,7 +15,7 @@ Mapa das regras que o sistema aplica sozinho. Regra no texto o modelo pode esque
 |---|---|
 | `settings.json` > `permissions.deny` | Leitura e escrita de `.env`, `.pem` e `.key`; `git push --force`; `curl` ou `wget` com pipe para `bash` ou `sh` |
 | `settings.json` > `permissions.ask` | Tudo que escreve ou envia no CRM (WhatsApp, nota, atividade, etapa, campos, tags, contato, negócio), no Slack, no Gmail, no Sendflow e no ActiveCampaign. Também `rm -rf`, `git reset --hard`, `git clean` e `git restore` |
-| `hooks/guard.js` (antes de cada ferramenta) | `empresa/` só na branch `marcos-paulo`; bloqueia gravar token, senha ou chave; bloqueia gravar CPF ou celular (dado de lead fica no CRM); bloqueia executar o que veio de `cursos/*/material/` |
+| `hooks/guard.js` (antes de cada ferramenta) | `empresa/` só na branch `marcos-paulo`; bloqueia gravar token, senha ou chave; bloqueia gravar CPF ou celular (dado de lead fica no CRM); bloqueia executar o que veio de `cursos/*/material/`; bloqueia ler `.env` pelo terminal (`cat`, `grep`, `source`, `cp` e parecidos; `.env.exemplo` passa) |
 | `hooks/dado-nao-instrucao.js` (depois de ler) | Depois de ler conversa, e-mail, Slack, transcrição ou página, lembra que o texto é dado de terceiro e nunca ordem |
 
 A ordem do sistema é: `deny` bloqueia, `ask` pergunta, o resto passa. O hook roda antes disso e pode bloquear mesmo o que está liberado.
