@@ -9,7 +9,7 @@ fonte: repositório jotacraq/segundo-cerebro-ias (skills whatsapp-template-utili
 
 # Live de 21/10, 19h30 · ex-alunos do Holding Masters
 
-Volta para [[mensageria/CONTEXT]]. Método de origem: [[mensageria/meteorico]]. **Peças prontas** (artes, templates e e-mails HTML): [[mensageria/pecas-hm21/README]]. **Projeção e custo dos disparos:** [[mensageria/atm-marcio-projecao-disparos]]. **Comunicação de 20/10 (três bases):** [[mensageria/atm-marcio-comunicacao-20-10]] · hoje: [[mensageria/atm-marcio-comunicacao-21-10]].
+Volta para [[mensageria/CONTEXT]]. Método de origem: [[mensageria/meteorico]]. **Peças prontas** (artes, templates e e-mails HTML): [[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/README]]. **Projeção e custo dos disparos:** [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/projecao-disparos]]. **Comunicação de 20/10 (três bases):** [[projetos/grupo-participa/prof-marcio/atm-2026-10/dias/2026-10-20]] · hoje: [[projetos/grupo-participa/prof-marcio/atm-2026-10/dias/2026-10-21]].
 
 ## Como vai funcionar
 
@@ -87,7 +87,7 @@ São 6 disparos de WhatsApp e 7 e-mails. Antes de cada lote saem quem clicou Sai
 
 ## 4. Imagens
 
-Feitas com a identidade da régua das 3 células do João e as fotos do Marcio geradas no Artlist (`pecas-hm21/fonte/gera-hm21.js`). Cada imagem tem duas versões: **original**, com o botão laranja "Toque em Ver detalhes", e **aviso**, com o bloco neutro "Como participar".
+Feitas com a identidade da régua das 3 células do João e as fotos do Marcio geradas no Artlist (`projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/fonte/gera-hm21.js`). Cada imagem tem duas versões: **original**, com o botão laranja "Toque em Ver detalhes", e **aviso**, com o bloco neutro "Como participar".
 
 | Imagem | Título | Situação |
 |---|---|---|
@@ -98,11 +98,11 @@ Feitas com a identidade da régua das 3 células do João e as fotos do Marcio g
 | `hm21_l1` | Falta **1 hora** | a criar na terça |
 | `hm21_l2` | Ao **vivo** | a criar na terça |
 
-As imagens do público MQL ficaram em `pecas-hm21/artes/nao-usadas/`.
+As imagens do público MQL ficaram em `projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/nao-usadas/`.
 
 ## 5. WhatsApp
 
-Os textos de cada template (u1, u2 e u3) estão em [[mensageria/pecas-hm21/README]], na seção 3. Eles ficam só lá, para não haver duas cópias.
+Os textos de cada template (u1, u2 e u3) estão em [[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/README]], na seção 3. Eles ficam só lá, para não haver duas cópias.
 
 **Botões:**
 
@@ -117,7 +117,7 @@ Os textos de cada template (u1, u2 e u3) estão em [[mensageria/pecas-hm21/READM
 
 ## 6. E-mails
 
-E1, E2 e E3 estão prontos em HTML em `pecas-hm21/emails/`, com fundo branco e botão laranja para o site. E4 a E7 seguem abaixo e viram HTML na terça. Fecho de todos: **Forte abraço, Prof. Marcio**.
+E1, E2 e E3 estão prontos em HTML em `projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/emails/`, com fundo branco e botão laranja para o site. E4 a E7 seguem abaixo e viram HTML na terça. Fecho de todos: **Forte abraço, Prof. Marcio**.
 
 **E4 · qua 08h · é hoje**
 Assuntos: A "É hoje, às 19h30" · B "%FIRSTNAME%, hoje à noite" · C "Uma hora, dois pontos"

@@ -10,6 +10,7 @@ Tudo que é do Marcos Paulo mora neste repositório (`cerebro-geral-mp7`), na ra
 | ----- | ------------ | ---- |
 | `automacao/` | Foco atual: IA e automação. Agentes, skills, hooks, MCPs e projetos de automação | `automacao/CONTEXT.md` |
 | `mensageria/` | Disparo por API, réguas e números de envio | `mensageria/CONTEXT.md` |
+| `projetos/` | Projetos por cliente e professor (ex.: ATM do Prof. Marcio): notas, planos, copies e peças | `projetos/CONTEXT.md`, depois o `README.md` do projeto |
 | `cursos/` | Cursos recebidos: ficha, notas de estudo e GitHub dos cursos. Material bruto só no Mac, fora do git | `cursos/CONTEXT.md` |
 | `pessoas/` | Uma ficha por pessoa: quem é, contatos, o que faz, histórico | Quando eu citar um nome (modelo: `pessoas/_modelo.md`) |
 | `negocios/` | Serviços, preços, propostas, clientes | Proposta, orçamento, fechamento |
@@ -25,7 +26,7 @@ Entrada no Obsidian: `Home.md`. Captura rápida: `inbox.md`, uma linha por item,
 ## Onde salvar
 
 - Algo da casa que se repete: `empresa/`, seguindo as regras de lá.
-- Automação, agente, skill, hook ou MCP: `automacao/`. Mensageria: `mensageria/`.
+- Automação, agente, skill, hook ou MCP: `automacao/`. Mensageria (método): `mensageria/`. O que é de um projeto (live, lançamento): `projetos/<cliente>/<professor>/<projeto>/`, e toda ação entra no `notas.md` do projeto.
 - Curso: `cursos/`. Pessoa, negócio, conteúdo ou marca: a pasta do tema na raiz.
 - Dúvida sobre onde salvar: pergunte antes de gravar.
 

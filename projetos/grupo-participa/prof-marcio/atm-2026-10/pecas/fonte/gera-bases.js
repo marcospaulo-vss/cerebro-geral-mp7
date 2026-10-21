@@ -53,6 +53,10 @@ const pecas = [
     h1: 'Às 19h30,', em: 'ao vivo.', apoio: 'Sua inscrição está confirmada. O link da sala chega às 19h20.' },
   { id: 'atm_l2', estilo: 'rosto', tema: 'laranja', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'AO VIVO AGORA',
     h1: 'Estamos', em: 'ao vivo.', apoio: 'A reunião começou. Entre na sala pelo botão abaixo.' },
+  // 21/10 recuperação: inscritos que não entraram no grupo
+  { id: 'atm_grupo', estilo: 'rosto', tema: 'laranja', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'IMPORTANTE · HOJE',
+    h1: 'Entre no', em: 'grupo.', apoio: 'Sua inscrição está feita, mas o link da sala só chega no grupo, às 19h20.',
+    infoA: 'FALTA 1 PASSO', infoB: 'Toque em "Entrar no grupo", na mensagem abaixo.' },
 ];
 
 const base = `<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">`;
@@ -93,7 +97,7 @@ ${p.tema === 'laranja' ? laranja : ''}
 <div class="head"><div class="quem">Prof. Marcio Carvalho de Sá<span>${p.sub || 'COMUNICADO DO ' + p.quem}</span></div><div class="tag">${p.tag}</div></div>
 <div class="bloco"><div class="label">REUNIÃO AO VIVO · QUA 21/10 · 19H30</div><h1>${p.h1}<em>${p.em}</em></h1><div class="apoio">${p.apoio}</div></div>
 ${quando}
-<div class="info"><div class="a">COMO PARTICIPAR</div><div class="b">Confira as informações da reunião na mensagem abaixo.</div></div>
+<div class="info"><div class="a">${p.infoA || 'COMO PARTICIPAR'}</div><div class="b">${p.infoB || 'Confira as informações da reunião na mensagem abaixo.'}</div></div>
 </body></html>`;
 
 const comunicado = p => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${base}<style>
@@ -118,7 +122,7 @@ h1 em{display:block;font-style:normal;color:#E8700A}
 <div class="rod">Reunião com o Prof. Marcio Carvalho de Sá. Confira as informações na mensagem abaixo.</div></div>
 </body></html>`;
 
-for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live')) {
+for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo')) {
   if (p.foto) fs.copyFileSync(path.join(fotos, p.foto), path.join(saida, p.foto));
   const f = path.join(saida, p.id + '.html');
   fs.writeFileSync(f, p.estilo === 'rosto' ? rosto(p) : comunicado(p));

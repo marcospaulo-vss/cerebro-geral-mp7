@@ -16,6 +16,8 @@ A frente de mensageria do Marcos Paulo: disparo por API, organização de régua
 
 **Formato das regras:** cada linha traz a regra, a prova (o número ou o incidente) e a origem. ✅ acerto validado, ❌ erro que virou regra, 🔁 reincidente, ⚖️ as fontes se contradizem e falta decidir. Regra nova entra na nota do assunto, com a prova.
 
+Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projetos/CONTEXT|Projetos]]; o ATM do Prof. Marcio está em [[projetos/grupo-participa/prof-marcio/atm-2026-10/README]].
+
 ## Contrato desta pasta
 
 | | |
@@ -60,7 +62,7 @@ O Comercial da casa é outra equipe. Quando ele pede um disparo, vale a ficha de
 | `CONTEXT.md` | Este mapa |
 | [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |
 | [[mensageria/meteorico]] | Meteórico: conceito, caso da Imersão de setembro, régua da live THB de 19/10 e o que levar para o próximo lançamento. Rascunho de 19/10/2026 |
-| [[mensageria/atm-marcio-21-10]] | Live de 21/10, 19h30, para todos os ex-alunos do Holding Masters (público único): fases do ATM com motor de Meteórico, regras de copy do João e do Ladeira, e as copies de API, e-mail e grupo. v3, em execução |
+| [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10]] | Live de 21/10, 19h30, para todos os ex-alunos do Holding Masters (público único): fases do ATM com motor de Meteórico, regras de copy do João e do Ladeira, e as copies de API, e-mail e grupo. v3, em execução |
 | [[mensageria/dossie-whatsapp-meta-unnichat]] | Dossiê de 17/10/2026: API oficial e não oficial, custos no Brasil, regras e termos da Meta, e a Unnichat (planos, política de uso, suporte) |
 | [[mensageria/template-utility]] | Utility × Marketing, quem aprova, como encurtar o gargalo, fórmula, custo e processo de submissão. Rascunho de 19/10/2026 |
 | [[mensageria/telefone-e-publico]] | As 5 regras de telefone BR, origem da base, limpeza e opt-out. Rascunho de 19/10/2026 |

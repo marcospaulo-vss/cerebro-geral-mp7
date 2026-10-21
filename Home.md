@@ -18,6 +18,7 @@ A entrada do cérebro do Marcos Paulo no Obsidian. Comece por aqui, vá à frent
 |---|---|---|
 | Automação e IA | [[automacao/CONTEXT]] | Foco atual: agentes, skills, hooks, conexões e automações |
 | Mensageria | [[mensageria/CONTEXT]] | Disparo por API, réguas e números de envio. Só o esqueleto por enquanto |
+| Projetos | [[projetos/CONTEXT]] | Ações por cliente e professor. Ativo: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README\|ATM Marcio out/2026]] ([[projetos/grupo-participa/prof-marcio/atm-2026-10/notas\|bloco de notas]]) |
 
 ## Áreas
 

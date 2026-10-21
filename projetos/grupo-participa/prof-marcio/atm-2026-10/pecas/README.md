@@ -4,14 +4,14 @@ dominio: mensageria
 dono: Marcos Paulo
 status: v7, público único (sem MQL), para aprovar como Utilidade na Unnichat
 atualizado: 2026-10-19
-fonte: [[mensageria/atm-marcio-21-10]]; skills arte-mensageria, whatsapp-template-utility e email-activecampaign do repositório do João; template bthba26_noticia_u4 (Utility, régua THB de 19/10); cerebros_referencias/Leandro_Ladeira/frameworks (04-email, 05-whatsapp)
+fonte: [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10]]; skills arte-mensageria, whatsapp-template-utility e email-activecampaign do repositório do João; template bthba26_noticia_u4 (Utility, régua THB de 19/10); cerebros_referencias/Leandro_Ladeira/frameworks (04-email, 05-whatsapp)
 ---
 
 # Peças de hoje e amanhã · live de 21/10, 19h30 · Holding Masters
 
 > **Público único:** uma comunicação só, para todos os ex-alunos do Holding Masters. Não há divisão em MQL e não MQL (decisão de 19/10). Se a Unnichat já aprovou algum template com o nome antigo (`hm21_r1_nmql_u*`), use esse mesmo: o texto é igual e não precisa submeter de novo.
 
-Volta para [[mensageria/atm-marcio-21-10]].
+Volta para [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10]].
 
 ## 1. Antes de aprovar (Unnichat)
 
@@ -41,7 +41,7 @@ Volta para [[mensageria/atm-marcio-21-10]].
 | **Ter 20/10, 17h** | Meteórico | `hm21_m1`: amanhã | E3, agendar **15h** |
 | qua 21/10, 08h | Meteórico | `hm21_m2`: é hoje (arte sai amanhã) | E4 (a escrever) |
 
-Os disparos de quarta à tarde (falta 1 hora e ao vivo) são duplicatas do `hm21_m2` aprovado, trocando só a imagem. Detalhes em [[mensageria/atm-marcio-21-10]].
+Os disparos de quarta à tarde (falta 1 hora e ao vivo) são duplicatas do `hm21_m2` aprovado, trocando só a imagem. Detalhes em [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10]].
 
 ## 3. WhatsApp: templates para aprovar
 
@@ -50,7 +50,7 @@ Os disparos de quarta à tarde (falta 1 hora e ao vivo) são duplicatas do `hm21
 | Arte original (u1) | Arte aviso (u2, u3) |
 |---|---|
 | `artes/hm21_r1.jpg` | `artes/hm21_r1_aviso.jpg` |
-| ![[mensageria/pecas-hm21/artes/hm21_r1.jpg\|300]] | ![[mensageria/pecas-hm21/artes/hm21_r1_aviso.jpg\|300]] |
+| ![[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/hm21_r1.jpg\|300]] | ![[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/hm21_r1_aviso.jpg\|300]] |
 
 **`hm21_r1_u1`** (236 caracteres)
 > Atualização do Holding Masters: a Holding de 3 células passou a ser montada sem conexão do Sistema. Na reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília), o Prof. Marcio explica essa mudança. Confira mais informações abaixo.
@@ -66,7 +66,7 @@ Os disparos de quarta à tarde (falta 1 hora e ao vivo) são duplicatas do `hm21
 | Arte original (u1) | Arte aviso (u2, u3) |
 |---|---|
 | `artes/hm21_r2.jpg` | `artes/hm21_r2_aviso.jpg` |
-| ![[mensageria/pecas-hm21/artes/hm21_r2.jpg\|300]] | ![[mensageria/pecas-hm21/artes/hm21_r2_aviso.jpg\|300]] |
+| ![[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/hm21_r2.jpg\|300]] | ![[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/hm21_r2_aviso.jpg\|300]] |
 
 **`hm21_r2_u1`** (236 caracteres)
 > Atualização do Holding Masters: confira a pauta da reunião de quarta-feira, 21/10, às 19h30 (horário de Brasília): 1. O que mudou na Holding de 3 células. 2. As estruturas já montadas no modelo anterior. Confira mais informações abaixo.
@@ -82,7 +82,7 @@ Os disparos de quarta à tarde (falta 1 hora e ao vivo) são duplicatas do `hm21
 | Arte original (u1) | Arte aviso (u2, u3) |
 |---|---|
 | `artes/hm21_m1.jpg` | `artes/hm21_m1_aviso.jpg` |
-| ![[mensageria/pecas-hm21/artes/hm21_m1.jpg\|300]] | ![[mensageria/pecas-hm21/artes/hm21_m1_aviso.jpg\|300]] |
+| ![[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/hm21_m1.jpg\|300]] | ![[projetos/grupo-participa/prof-marcio/atm-2026-10/pecas/artes/hm21_m1_aviso.jpg\|300]] |
 
 **`hm21_m1_u1`** (180 caracteres)
 > Lembrete do Holding Masters: a reunião sobre a Holding de 3 células está agendada para amanhã, quarta-feira, 21/10, às 19h30 (horário de Brasília). Confira mais informações abaixo.

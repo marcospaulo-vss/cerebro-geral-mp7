@@ -5,7 +5,7 @@ atualizado: 2026-10-20
 
 # Projeção de API · live 21/10, repitch e tripitch
 
-Volta para [[mensageria/atm-marcio-21-10]]. Preço por envio na Infobip: Utility R$ 0,08, Marketing R$ 0,49. Pitch vai como Marketing.
+Volta para [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10]]. Preço por envio na Infobip: Utility R$ 0,08, Marketing R$ 0,49. Pitch vai como Marketing.
 
 ## Quanto vamos gastar
 
@@ -36,4 +36,4 @@ Volta para [[mensageria/atm-marcio-21-10]]. Preço por envio na Infobip: Utility
 
 Com 500 inscritos, isso é de 0,2% a 1% de conversão. Se vier menos que isso, a API não se pagou.
 
-Segunda base (pré-checkout HM + Acelera, 3.355): [[mensageria/atm-marcio-projecao-base-precheckout]].
+Segunda base (pré-checkout HM + Acelera, 3.355): [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/projecao-base-precheckout]].
