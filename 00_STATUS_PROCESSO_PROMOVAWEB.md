@@ -21,9 +21,9 @@ status: em_processamento
 
 ```mermaid
 pie title Distribuição do Acervo de 462 Aulas
-    "Concluídas" : 426
+    "Concluídas" : 427
     "Em Transcrição" : 0
-    "Na Fila" : 36
+    "Na Fila" : 35
 ```
 
 ---
@@ -46,10 +46,10 @@ flowchart LR
 ## 📊 Indicadores Gráficos Principais
 
 ### Progresso Global do Curso:
-`[██████████████████░░] 92.2%` *(426 de 462 aulas concluídas)*
+`[██████████████████░░] 92.4%` *(427 de 462 aulas concluídas)*
 
 ### Volume de Dados Processado:
-`[████████████████░░░░] 80.8%` *(40.04 GB de 49.57 GB em stream)*
+`[████████████████░░░░] 81.1%` *(40.2 GB de 49.57 GB em stream)*
 
 ### Custo de Inteligência Artificial:
 `0 tokens` *(Execução 100% local com Whisper Large-v3-Turbo quantizado acelerado por Metal no Apple Silicon M1)*
@@ -64,7 +64,7 @@ flowchart LR
 | **02. Setup das Aplicações** | 114 de 114 | `[████████████████████]` | **100%** | ✅ Concluído |
 | **03. Integração N8N** | 225 de 225 | `[████████████████████]` | **100%** | ✅ Concluído |
 | **04. Automação WhatsApp** | 26 de 26 | `[████████████████████]` | **100%** | ✅ Concluído |
-| **05. Automação de Marketing** | 22 de 34 | `[█████████████░░░░░░░]` | **65%** | 🔄 Em Andamento |
+| **05. Automação de Marketing** | 23 de 34 | `[██████████████░░░░░░]` | **68%** | 🔄 Em Andamento |
 | **06. Produtividade** | 0 de 22 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 | **07. Empreendedorismo e Marketing** | 0 de 2 | `[░░░░░░░░░░░░░░░░░░░░]` | **0%** | ⏳ Na Fila |
 
