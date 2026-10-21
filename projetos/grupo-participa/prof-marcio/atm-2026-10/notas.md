@@ -79,6 +79,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 19h30 | API | L2 ao vivo, só inscritos, com o Zoom | 419 enviados (5211: 341 · 7946: 78) | ALTA |
 | 19h37 | API | Recuperação do grupo 3 (`*_grupo3_u1/u2`, "a reunião já começou", link do grupo no texto) à Meta, para 155 fora do grupo (aba Recuperação às 19h31; 5211: 133 · 7946: 22) | teste no 1203 quando aprovar; envio só com o ok dele | ALTA |
 | 19h20 | Sendflow | MCP conectado como atendente: conexão aguarda aprovação do dono da conta | grupo de 19h40 em diante não agendado por aqui | ALTA |
+| 19h49 | Pitch | Links do checkout (renov-out26) com sck por canal: chat, zoom, infobip (API), activecampaign (e-mail); sck = source\|medium\|campaign\|\| | página lê o sck da URL e leva para a Hotmart | ALTA |
 
 ### Agendados
 
