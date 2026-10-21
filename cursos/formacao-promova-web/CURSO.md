@@ -4,7 +4,7 @@ nome: Formação - Promova Web (Luiz Eduardo Oliveira Fonseca)
 origem: Telegram @xEistibus (Canal ID -1002628646207), 462 aulas em vídeo (49.57 GB, 91h 25min) + Doc001 (pacote zip com instalador e scripts)
 recebido: 2026-10-19
 estado: em processamento / aplicado
-atualizado: 2026-10-19
+atualizado: 2026-10-21
 ---
 
 # Formação - Promova Web — Luiz Eduardo Oliveira Fonseca
@@ -83,4 +83,5 @@ Formação técnica e arquitetural de referência em MarTech, DevOps e automaç�
 - **Índice Oficial das Aulas:** [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|00_INDICE_FORMACAO_PROMOVA_WEB.md]]
 - **Dashboard de Transcrição:** [[00_STATUS_PROCESSO_PROMOVAWEB|00_STATUS_PROCESSO_PROMOVAWEB.md]]
 - **Cérebro de Referência & Frameworks:** [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|Dossiê Luiz Eduardo Fonseca (Promovaweb)]]
+- **Dossiê de automações (n8n + WhatsApp):** [[cursos/formacao-promova-web/notas/dossie-automacoes-n8n-whatsapp]], com 10 notas por faixa de aulas em `notas/` (21/10/2026)
 - **Transcrições Integrais:** `cursos/formacao-promova-web/transcricoes/` (Markdown com timestamps e texto corrido)
