@@ -15,9 +15,8 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | Desde | O quê | Espera | Importância |
 |---|---|---|---|
 | 21/10 13h54 | Recuperação do grupo (u1) para os 112 inscritos fora do grupo, ~R$ 9 | ok do Marcos Paulo | ALTA |
-| 21/10 13h33 | L1 "falta 1 hora" (18h30) para inscritos | link curto do grupo no Switchy → Sendflow | ALTA |
-| 21/10 13h33 | L2 "ao vivo" (19h30) para inscritos | link curto da sala | ALTA |
-| 21/10 13h45 | "Falta 1 hora" e "ao vivo" para NÃO inscritos (base pequena) | link + comando do Marcos Paulo | MÉDIA |
+| 21/10 17h40 | L2 "ao vivo": ele pediu 19h00, está agendado 19h30 (o texto diz "começou agora, às 19h30") | confirmar o horário | ALTA |
+| 21/10 17h45 | E-mails de 18h30 e 19h30 ainda levam à página (atm-marcio-4 a 6) e dizem "o link chega no grupo"; trocar o botão pelo Zoom? | ok do Marcos Paulo | MÉDIA |
 | 21/10 | Pitch (Marketing, R$ 0,49) | oferta, valor e link do checkout | ALTA |
 | 21/10 15h50 | Plano do grupo v2 (fixada + G1 a G9, nomes e descrições) | aprovação, quem opera e link da sala | ALTA |
 | 21/10 | Transferir a propriedade da planilha para o Victor Hugo | à mão, pela conta jonathan | BAIXA |
@@ -67,6 +66,9 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 15h50 | Grupo | Copy do grupo refeita com Érico (comunidade do evento, estrutura do aviso, notificação com lógica) e Ladeira (confirmação de presença, D-0, papel e caneta): grupo fechado, só o admin, 1ª pessoa, confirmação por reação | [[projetos/grupo-participa/prof-marcio/atm-2026-10/copy/grupo/grupo\|grupo.md]] | A APROVAR | ALTA |
 | 16h15 | Grupo | 15 artes do grupo (uma por copy + sequência de 10 em 10 min, 18h00 a 19h50) e roteiro mensagem a mensagem | copy/grupo/grupo.md · pecas/artes/grupo/ | A APROVAR | ALTA |
 | 16h30 | Grupo | Roteiro do grupo v2: poucas mensagens antes; de 10 em 10 min só depois das 19h30 (19h30 a 21h00), falando do tema e pedindo reação | copy/grupo/grupo.md · 15 artes refeitas | A APROVAR | ALTA |
+| 17h40 | API | 12 templates de sala com o link do Zoom no botão (`hm21_sala_l1/l2_u1-u3` no 5211, `atm_sala_l1/l2_u1-u3` no 7946); arte nova atm_sala_l1 (sem "sua inscrição"); L2 reaproveita atm_l2 | enviados à Meta como Utility | FEITO | ALTA |
+| 17h42 | API | L1 18h30 e L2 19h30 agendados para todos: 5211 = ex-alunos + inscritos (6.977), 7946 = Acelera + pré-checkout (2.609); só sai se o template estiver APPROVED/UTILITY | ~9.586 por envio, ~R$ 700 cada | AGENDADO | ALTA |
+| 17h45 | Organização | Controle de mensageria por lista: [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api\|API]] e [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email\|E-mail]] (imagem, copy embaixo, link), gerado por `pecas/fonte/gera-controle.py` | padrão para todo projeto | FEITO | MÉDIA |
 | 18h30 | E-mail | "Daqui a 1 hora eu entro ao vivo" (3594, 3598, 3602) | — | AGENDADO | MÉDIA |
 | 19h30 | E-mail | "Começou. Ainda dá tempo" (3595, 3599, 3603) | — | AGENDADO | MÉDIA |
 

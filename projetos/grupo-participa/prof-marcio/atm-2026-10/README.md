@@ -17,6 +17,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/CONTEXT|Prof. Marcio]]. A porta d
 | Preciso de | Abra |
 |---|---|
 | **O que foi feito, o que está pendente** | [[projetos/grupo-participa/prof-marcio/atm-2026-10/notas\|Bloco de notas]] (espelho da aba NOTAS da planilha) |
+| **O que cada lista recebeu (imagem, copy, link)** | [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api\|Controle · API]] · [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email\|Controle · E-mail]] (gerados por `pecas/fonte/gera-controle.py`) |
 | O plano geral da ação | [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10\|Plano]] |
 | Projeção de custo e inscritos | [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/projecao-disparos\|Base principal]] · [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/projecao-base-precheckout\|Bases novas]] |
 | A operação de um dia | [[projetos/grupo-participa/prof-marcio/atm-2026-10/dias/2026-10-20\|20/10]] · [[projetos/grupo-participa/prof-marcio/atm-2026-10/dias/2026-10-21\|21/10]] |
