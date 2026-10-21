@@ -71,6 +71,10 @@ const pecas = [
   { id: 'atm_impl', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'PARA INSCRITOS',
     h1: 'O próximo', em: 'passo.', apoio: 'Você se inscreveu na reunião. Agora, a Implementação Assistida com o Prof. Marcio.',
     infoA: 'SÓ PARA INSCRITOS', infoB: 'Toque em "Ver detalhes", na mensagem abaixo.' },
+  // 21/10 20h20, pitch mudou: duas opções (Implementação Assistida ou ingresso no Time Holding Brasil com Holding Masters)
+  { id: 'atm_impl2', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'PARA INSCRITOS',
+    h1: 'Escolha o seu', em: 'caminho.', apoio: 'Você se inscreveu na reunião. As duas opções que o Prof. Marcio apresentou estão abertas.',
+    infoA: 'DUAS OPÇÕES', infoB: 'Toque em "Ver opções", na mensagem abaixo.' },
 ];
 
 const base = `<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">`;
@@ -149,5 +153,5 @@ function render(p, fotos, saida) {
 module.exports = { render };
 
 if (require.main === module)
-  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina' || p.id === 'atm_grupo2g' && filtro === 'grupo2' || p.id === 'atm_impl' && filtro === 'impl'))
+  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina' || p.id === 'atm_grupo2g' && filtro === 'grupo2' || p.id === filtro))
     render(p, fotos, saida);

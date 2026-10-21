@@ -84,6 +84,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 19h57 | API | Oferta: 6 templates `*_impl_u1-u3` (Utility pedida), arte atm_impl, botão "Ver detalhes" → hm.nivelouro.com.br/ap_implementacao | teste no 1203 quando aprovar; envio só com o ok dele; hm21_impl_u1 já virou Marketing | ALTA |
 | 19h58 | E-mail | Oferta para inscritos (lista 628): campanha 3620 em RASCUNHO, botão → hm.nivelouro.com.br/email_implementacao | sai quando ele mandar | ALTA |
 | 20h00 | Grupo | Copy da oferta (G8) com o link do chat (e.timeholdingbrasil.com.br/c_zoom) | ele envia pelo painel | ALTA |
+| 20h20 | Oferta | Pitch mudou: duas opções (Implementação Assistida ou Time Holding Brasil com Holding Masters), a pedido dele; nomes liberados na oferta | API: `*_impl2_u1/u2` + arte atm_impl2, botão "Ver opções"; e-mail 3620 reescrito (rascunho); G8 do grupo reescrita | ALTA |
 
 ### Agendados
 

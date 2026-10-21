@@ -241,16 +241,16 @@ Se o pitch começar antes das 21h00, as mensagens ao vivo param e entra a G8.
 > 
 > Ainda dá tempo: [LINK DA SALA]
 
-### No pitch · G8 · PRONTA
+### No pitch · G8 · PRONTA (pitch novo, 20h20: duas opções)
 
-![atm_impl](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/atm_impl.jpg)
+![atm_impl2](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/atm_impl2.jpg)
 
-> Acabei de abrir na sala a Implementação Assistida.
+> Acabei de abrir na sala duas opções para você seguir comigo.
 >
-> É para quem quer aplicar o que eu mostrei hoje com o meu acompanhamento e entregar a próxima holding já no desenho atualizado. Holding familiar é método, não é improviso.
+> A Implementação Assistida, para aplicar o que eu mostrei hoje com o meu acompanhamento. Ou o ingresso no Time Holding Brasil, com acesso ao Holding Masters. Holding familiar é método, não é improviso.
 >
-> Os detalhes estão aqui: https://e.timeholdingbrasil.com.br/c_zoom
-> Se você já viu, reage com 🔥.
+> Escolha a sua aqui: https://e.timeholdingbrasil.com.br/c_zoom
+> Se você já escolheu, reage com 🔥.
 
 ### Fim da live · G9 · PENDENTE
 
