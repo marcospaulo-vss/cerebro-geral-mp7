@@ -41,11 +41,25 @@ const pecas = [
     apoio: 'Faltam poucas horas. O acesso à apresentação está na página abaixo.' },
   { id: 'atm_pre_t1_b', estilo: 'comunicado', quem: PRE, tag: 'ACESSO À APRESENTAÇÃO', ...HOJE,
     apoio: 'Faltam poucas horas. O acesso está na página indicada abaixo.' },
+  // 21/10 tarde, v2: sem "Holding Masters", Marcio em todas, nada de fundo branco
+  { id: 'hm21_t2', estilo: 'rosto', foto: 'C1.jpg', pos: '60% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'ACESSO À REUNIÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
+  { id: 'atm_pre_t2_a', estilo: 'rosto', foto: 'hoje_a.jpg', pos: '58% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'ACESSO À REUNIÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
+  { id: 'atm_pre_t2_b', estilo: 'rosto', tema: 'laranja', foto: 'hoje_b.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'ACESSO À REUNIÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
 ];
 
 const base = `<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">`;
 const quando = `<div class="quando"><div><b>DIA</b><span>Quarta, 21/10</span></div><div><b>HORÁRIO</b><span>19h30</span></div><div><b>FUSO</b><span>Brasília</span></div></div>`;
 
+// Tema laranja: mesmo layout (Marcio à direita, mensagem à esquerda), sem fundo branco.
+const laranja = `
+html,body{background:#C95F08}
+.fade{background:linear-gradient(90deg,#C95F08 0%,rgba(201,95,8,.75) 22%,rgba(201,95,8,0) 55%),linear-gradient(0deg,#C95F08 0%,rgba(201,95,8,0) 35%)}
+.top{background:#1B1E23}.quem span,.label,.quando b{color:#FFE2C4}.tag{color:#fff;background:rgba(27,30,35,.55)}
+h1 em{color:#1B1E23}.quando{background:rgba(27,30,35,.35);border-color:rgba(255,255,255,.35)}.quando div{border-color:rgba(255,255,255,.35)}
+.info{background:rgba(27,30,35,.35);border-left-color:#1B1E23}.info .a{color:#FFE2C4}`;
 const rosto = p => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${base}<style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden;background:#1B1E23;font-family:'IBM Plex Sans',sans-serif;color:#F5F3EF}
@@ -68,9 +82,10 @@ h1 em{display:block;font-style:normal;color:#F08A2C}
 .info{position:absolute;left:84px;right:84px;bottom:80px;border-left:6px solid #E8700A;padding:6px 0 6px 28px;background:rgba(27,30,35,.85)}
 .info .a{font-weight:600;font-size:20px;letter-spacing:3px;color:#F08A2C;margin-bottom:8px}
 .info .b{font-size:31px;line-height:1.35;font-weight:500}
+${p.tema === 'laranja' ? laranja : ''}
 </style></head><body>
 <div class="foto"></div><div class="fade"></div><div class="top"></div>
-<div class="head"><div class="quem">Prof. Marcio Carvalho de Sá<span>COMUNICADO DO ${p.quem}</span></div><div class="tag">${p.tag}</div></div>
+<div class="head"><div class="quem">Prof. Marcio Carvalho de Sá<span>${p.sub || 'COMUNICADO DO ' + p.quem}</span></div><div class="tag">${p.tag}</div></div>
 <div class="bloco"><div class="label">REUNIÃO AO VIVO · QUA 21/10 · 19H30</div><h1>${p.h1}<em>${p.em}</em></h1><div class="apoio">${p.apoio}</div></div>
 ${quando}
 <div class="info"><div class="a">COMO PARTICIPAR</div><div class="b">Confira as informações da reunião na mensagem abaixo.</div></div>
@@ -98,7 +113,7 @@ h1 em{display:block;font-style:normal;color:#E8700A}
 <div class="rod">Reunião com o Prof. Marcio Carvalho de Sá. Confira as informações na mensagem abaixo.</div></div>
 </body></html>`;
 
-for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje')) {
+for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2')) {
   if (p.foto) fs.copyFileSync(path.join(fotos, p.foto), path.join(saida, p.foto));
   const f = path.join(saida, p.id + '.html');
   fs.writeFileSync(f, p.estilo === 'rosto' ? rosto(p) : comunicado(p));

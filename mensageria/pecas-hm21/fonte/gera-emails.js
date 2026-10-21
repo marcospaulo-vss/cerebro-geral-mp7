@@ -64,9 +64,10 @@ const emails = [
     ],
     ps: 'E me responda com uma linha: você já estruturou alguma holding? Eu leio as respostas.' },
   // 21/10: o dia da live, as 3 bases, cada uma com o seu link. Sem a palavra "lembrete".
-  ...[['hm21', 'e4', LINK.ex, {}, 'Você passou pelo Holding Masters e estruturou holding com método.'],
+  // Desde 13h de 21/10: nada de "Holding Masters" nas peças (pedido do Marcos Paulo).
+  ...[['hm21', 'e4', LINK.ex, { sub: 'REUNIÃO AO VIVO · HOLDING DE 3 CÉLULAS', rodape: 'já estudou holding com o Prof. Marcio' }, 'Você já estruturou holding com método.'],
       ['atm_ace', 'e2', LINK.acelera, { sub: 'AOS PARTICIPANTES DO ACELERA HOLDING', rodape: 'participou do Acelera Holding' }, 'Você entrou no Acelera para estruturar holding do jeito que a gente faz no escritório.'],
-      ['atm_pre', 'e2', LINK.pre, { sub: 'PARA QUEM CONHECEU O HOLDING MASTERS', rodape: 'se cadastrou no Holding Masters' }, 'Você chegou a olhar o Holding Masters de perto.'],
+      ['atm_pre', 'e2', LINK.pre, { sub: 'REUNIÃO AO VIVO · HOLDING DE 3 CÉLULAS', rodape: 'se cadastrou para estudar holding com o Prof. Marcio' }, 'Você chegou a olhar de perto o método da Holding de 3 células.'],
   ].flatMap(([b, n, l, extra, quem]) => {
     const k = +n.slice(1);
     return [
