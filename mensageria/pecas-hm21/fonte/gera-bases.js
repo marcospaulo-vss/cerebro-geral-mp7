@@ -48,6 +48,11 @@ const pecas = [
     apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
   { id: 'atm_pre_t2_b', estilo: 'rosto', tema: 'laranja', foto: 'hoje_b.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'ACESSO À REUNIÃO', ...HOJE,
     apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
+  // 21/10 inscritos: falta 1 hora (L1) e ao vivo (L2), as 3 bases
+  { id: 'atm_l1', estilo: 'rosto', foto: 'pilar3_foto1.jpg', pos: '30% 30%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'FALTA 1 HORA',
+    h1: 'Às 19h30,', em: 'ao vivo.', apoio: 'Sua inscrição está confirmada. O link da sala chega às 19h20.' },
+  { id: 'atm_l2', estilo: 'rosto', tema: 'laranja', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'AO VIVO AGORA',
+    h1: 'Estamos', em: 'ao vivo.', apoio: 'A reunião começou. Entre na sala pelo botão abaixo.' },
 ];
 
 const base = `<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">`;
@@ -113,7 +118,7 @@ h1 em{display:block;font-style:normal;color:#E8700A}
 <div class="rod">Reunião com o Prof. Marcio Carvalho de Sá. Confira as informações na mensagem abaixo.</div></div>
 </body></html>`;
 
-for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2')) {
+for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live')) {
   if (p.foto) fs.copyFileSync(path.join(fotos, p.foto), path.join(saida, p.foto));
   const f = path.join(saida, p.id + '.html');
   fs.writeFileSync(f, p.estilo === 'rosto' ? rosto(p) : comunicado(p));

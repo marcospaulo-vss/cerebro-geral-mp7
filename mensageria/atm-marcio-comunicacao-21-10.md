@@ -35,14 +35,14 @@ Links completos: `https://o.holdingtotal.com.br/atm-marcio-N`.
 | 13h06 | API | 9 templates novos da tarde (t2) na Meta + teste no seu número | — | A APROVAR (seção 2) |
 | 14h00 | API | ~~T1~~ (tinha "Holding Masters") | — | SUSPENSO |
 | 14h00 | E-mail | "Hoje, 19h30: o acesso está aqui" | 3 listas | AGENDADO |
-| após seu ok | API | **T2 "acesso na página"** (u1) | 3 bases, sem inscritos | A APROVAR |
+| 14h00 | API | **T2 "acesso na página"** (u1) | 3 bases, sem inscritos | PROGRAMADO · aprovado Utility 13h24 |
 | 15h00 | Grupo | G2 | grupo | A APROVAR (seção 5) |
 | 18h30 | E-mail | "Daqui a 1 hora eu entro ao vivo" | 3 listas | AGENDADO |
-| 18h30 | API | L1 "falta 1 hora" | inscritos | PENDENTE · falta o link |
+| 18h30 | API | L1 "falta 1 hora" | inscritos | APROVADO · falta o link do grupo |
 | 18h30 | Grupo | Nome "FALTA 1 HORA" + G3 | grupo | A APROVAR |
 | 19h20 | Grupo | Descrição com link + G4 "sala aberta" | grupo | PENDENTE · link da sala |
 | 19h30 | E-mail | "Começou. Ainda dá tempo" | 3 listas | AGENDADO |
-| 19h30 | API | L2 "estamos ao vivo" | inscritos | PENDENTE · falta o link |
+| 19h30 | API | L2 "estamos ao vivo" | inscritos | APROVADO · falta o link da sala |
 | 19h30 | Grupo | Nome "AO VIVO AGORA" + G5 | grupo | A APROVAR |
 | 19h45 | Grupo | G6 | grupo | A APROVAR |
 | no pitch | API + grupo | Oferta (Marketing, R$ 0,49) | inscritos | PENDENTE · oferta e checkout |
@@ -106,9 +106,9 @@ Todas com o Marcio à direita e a mensagem à esquerda. Cabeçalho: "Prof. Marci
 ### Textos · Acelera (`atm_ace_t2_*`, 7946)
 Os mesmos três, com o filtro de público na primeira linha: "Aos participantes do Acelera Holding: a reunião ao vivo sobre a Holding de 3 células é hoje…" (u1), "Aos participantes do Acelera Holding: atualização da agenda…" (u2), "Aos participantes do Acelera Holding: faltam poucas horas…" (u3).
 
-## 3. API · inscritos · L1 e L2 · PENDENTE (falta o link)
+## 3. API · inscritos · L1 e L2 · APROVADOS (13h33), falta o link
 
-Mesmo padrão de 3 parágrafos. Sobem para a Meta assim que você mandar o link (grupo para L1, sala para L2); precisam subir até ~17h30.
+Mesmo padrão de 3 parágrafos. Nomes finais: `hm21_insc_l1_u1/u2`, `hm21_insc_l2_u1/u2` (5211) e `atm_insc_l1_u1/u2`, `atm_insc_l2_u1/u2` (7946), todos Utility. O botão é variável: `https://o.holdingtotal.com.br/{slug}`, então o link do grupo e o da sala entram na hora do envio (ex.: `atm-marcio-grupo`, `atm-marcio-sala`). Artes: [atm_l1](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/atm_l1.jpg) (falta 1 hora) e [atm_l2](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/atm_l2.jpg) (ao vivo). Teste no número do Marcos Paulo às 13h33.
 
 | Nome | Texto | Botão |
 |---|---|---|
@@ -125,9 +125,10 @@ Imagem: a mesma do T2 de cada base, até sair a arte "falta 1 hora" / "ao vivo".
 
 | Template | Número | Categoria | Uso |
 |---|---|---|---|
-| `hm21_t2_u1/u2/u3` | 5211 | em análise (Utility pedido) | tarde, após seu ok |
-| `atm_ace_t2_u1/u2/u3` | 7946 | em análise | tarde |
-| `atm_pre_t2_u1/u2/u3` | 7946 | em análise | tarde (artes A e B) |
+| `hm21_t2_u1/u2/u3` | 5211 | Utility aprovado 13h24 | tarde, u1 às 14h |
+| `atm_ace_t2_u1/u2/u3` | 7946 | Utility aprovado 13h24 | tarde, u1 às 14h |
+| `atm_pre_t2_u1/u2/u3` | 7946 | Utility aprovado 13h24 | tarde, u1 às 14h (artes A e B) |
+| `hm21_insc_l1/l2_u1/u2`, `atm_insc_l1/l2_u1/u2` | 5211 / 7946 | Utility aprovado 13h33 | inscritos 18h30 e 19h30 (botão variável) |
 | `atm_ace_h1_*`, `atm_ace_t1_*` | 7946 | Utility aprovado | sem "Holding Masters"; t1 é reserva do Acelera |
 | `hm21_h1_*`, `hm21_t1_*`, `atm_pre_h1_*`, `atm_pre_t1_*` | 5211 / 7946 | Utility aprovado | **NÃO USAR** (têm "Holding Masters") |
 | `hm21_m1l_*`, `atm_*_c2_u1`, `atm_*_c3_u1` | — | Utility | não usar (falam "amanhã"; os de ex/pré têm "Holding Masters") |
