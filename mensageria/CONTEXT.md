@@ -44,6 +44,7 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Montar e disparar uma campanha (fases, teste, trava, relatório) | [[mensageria/fluxo-de-disparo]] |
 | Operar a Infobip (números, rotas, o que a conta alcança) | [[mensageria/infobip-operacao]] |
 | Fluxo ou webhook no n8n | [[mensageria/n8n-mensageria]] |
+| Onboarding de inscrito pelo WhatsApp no n8n (botões, janela de 24h, coleta de dados) | [[mensageria/onboarding-whatsapp-n8n]] |
 | Qualidade do número, custo, benchmarks e registro | [[mensageria/saude-do-numero-e-custo]] |
 | Incidente, lição ou segurança da mensageria | [[mensageria/licoes-e-incidentes]] |
 | Saber o que foi pedido e feito na Mensageria | [[mensageria/diario]] |
@@ -69,6 +70,7 @@ O Comercial da casa é outra equipe. Quando ele pede um disparo, vale a ficha de
 | [[mensageria/fluxo-de-disparo]] | As 8 fases, teste de ponta a ponta, checklist da trava, sigla do projeto e paradas obrigatórias. Rascunho de 19/10/2026 |
 | [[mensageria/infobip-operacao]] | Rotas, números e o que a conta do Marcos Paulo alcança (medido em 19/10/2026). Rascunho |
 | [[mensageria/n8n-mensageria]] | Padrões e armadilhas do n8n e o acesso do Marcos Paulo. Rascunho de 19/10/2026 |
+| [[mensageria/onboarding-whatsapp-n8n]] | Desenho do onboarding de inscrito todo no n8n: jornada por clique, 5 fluxos, coleta de dados, Infobip ou Meta direta. Rascunho de 21/10/2026 |
 | [[mensageria/saude-do-numero-e-custo]] | Qualidade do número, aquecimento, custo, benchmarks e registro. Rascunho de 19/10/2026 |
 | [[mensageria/licoes-e-incidentes]] | Incidentes que custaram caro, regras que se repetem, segurança e o que está em aberto. Rascunho de 19/10/2026 |
 
