@@ -75,6 +75,10 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 18h31 | API | Correção do link do grupo (`*_grupo2_u2`, arte grafite) para os 160 + teste | saldo 17.595,98 → 16.260,66 (−R$ 1.335,32 com o L1): acima do estimado, investigar | ALTA |
 | 18h27 | E-mail | Decisão dele: e-mail igual para todos. 18h30 (3594, 3598, 3602) com o botão trocado para o Zoom; 19h30 (3595, 3599, 3603) reativado com o Zoom | HTML conferido | ALTA |
 | 18h00 | E-mail | Campanhas de inscritos criadas na lista 628 (3618 e 3619, botão Zoom); 19h30 dos não inscritos (3595, 3599, 3603) voltou a rascunho | ao vivo só para inscritos | ALTA |
+| 19h15 | API | Teste do L2 ao vivo (`hm21_sala_l2_u1` / `atm_sala_l2_u1`) no número de teste final 1203 | enviado; regra nova: teste de 15 a 10 min antes de todo disparo | ALTA |
+| 19h30 | API | L2 ao vivo, só inscritos, com o Zoom | 419 enviados (5211: 341 · 7946: 78) | ALTA |
+| 19h37 | API | Recuperação do grupo 3 (`*_grupo3_u1/u2`, "a reunião já começou", link do grupo no texto) à Meta, para 155 fora do grupo (aba Recuperação às 19h31; 5211: 133 · 7946: 22) | teste no 1203 quando aprovar; envio só com o ok dele | ALTA |
+| 19h20 | Sendflow | MCP conectado como atendente: conexão aguarda aprovação do dono da conta | grupo de 19h40 em diante não agendado por aqui | ALTA |
 
 ### Agendados
 
