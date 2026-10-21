@@ -63,6 +63,36 @@ const emails = [
       'Clique no botão abaixo e veja os detalhes da reunião:',
     ],
     ps: 'E me responda com uma linha: você já estruturou alguma holding? Eu leio as respostas.' },
+  // 21/10: o dia da live, as 3 bases, cada uma com o seu link. Sem a palavra "lembrete".
+  ...[['hm21', 'e4', LINK.ex, {}, 'Você passou pelo Holding Masters e estruturou holding com método.'],
+      ['atm_ace', 'e2', LINK.acelera, { sub: 'AOS PARTICIPANTES DO ACELERA HOLDING', rodape: 'participou do Acelera Holding' }, 'Você entrou no Acelera para estruturar holding do jeito que a gente faz no escritório.'],
+      ['atm_pre', 'e2', LINK.pre, { sub: 'PARA QUEM CONHECEU O HOLDING MASTERS', rodape: 'se cadastrou no Holding Masters' }, 'Você chegou a olhar o Holding Masters de perto.'],
+  ].flatMap(([b, n, l, extra, quem]) => {
+    const k = +n.slice(1);
+    return [
+      { id: `${b}_e${k}_qua-10h`, link: l, ...extra, pre: 'Hoje, 21/10, às 19h30 (horário de Brasília).', kicker: 'É HOJE, 19H30',
+        titulo: 'É hoje. <span>19h30, ao vivo.</span>', botao: 'GARANTIR MEU LUGAR HOJE',
+        corpo: ['%FIRSTNAME%,', quem,
+          'Hoje, quarta-feira, 21/10, às 19h30 (horário de Brasília), eu mostro ao vivo o que mudou na Holding de 3 células e o que isso muda na forma de estruturar as próximas.',
+          'Clique no botão abaixo e garanta o seu lugar:'], ps: JA },
+      { id: `${b}_e${k + 1}_qua-14h`, link: l, ...extra, pre: 'Hoje, às 19h30. O acesso está na página.', kicker: 'HOJE, 19H30',
+        titulo: 'Faltam poucas horas <span>para a reunião.</span>', botao: 'VER O ACESSO À REUNIÃO',
+        corpo: ['%FIRSTNAME%,',
+          'A reunião sobre a Holding de 3 células começa hoje, às 19h30 (horário de Brasília).',
+          'Eu vou mostrar o que mudou, por que mudou e como fica o trabalho com os seus clientes daqui para frente.',
+          'O acesso está na página do botão abaixo:'], ps: JA },
+      { id: `${b}_e${k + 2}_qua-18h30`, link: l, ...extra, pre: 'Às 19h30 eu entro ao vivo.', kicker: 'FALTA 1 HORA',
+        titulo: 'Daqui a 1 hora <span>eu entro ao vivo.</span>', botao: 'QUERO PARTICIPAR',
+        corpo: ['%FIRSTNAME%,',
+          'Às 19h30 (horário de Brasília) começa a reunião sobre a atualização da Holding de 3 células.',
+          'Separe esse horário. Clique no botão abaixo para participar:'], ps: JA },
+      { id: `${b}_e${k + 3}_qua-19h30`, link: l, ...extra, pre: 'Começou agora. Ainda dá tempo de entrar.', kicker: 'AO VIVO AGORA',
+        titulo: 'Começou. <span>Ainda dá tempo.</span>', botao: 'ENTRAR AGORA',
+        corpo: ['%FIRSTNAME%,',
+          'A reunião sobre a Holding de 3 células começou agora.',
+          'Clique no botão abaixo e entre:'], ps: '' },
+    ];
+  }),
 ];
 
 const p = t => `<tr><td style="padding:0 0 18px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;color:#1B1E23">${t}</td></tr>`;

@@ -1,13 +1,15 @@
 // Artes das bases novas do ATM Marcio (Acelera e pré-checkout HM), live de 21/10, 19h30.
 // Dois estilos para o teste do pré-checkout: "rosto" (foto do Marcio) e "comunicado" (sem foto, só fatos).
 // Os dois sem botão desenhado: no R1 e no R2 a arte com ou sem laranja rendeu o mesmo ritmo de inscrição.
-// Uso: node gera-bases.js <pasta-de-fotos> <pasta-de-saida>
+// Desde 21/10 também gera as artes do dia para as 3 bases (h = manhã, t = tarde), sem a palavra "lembrete".
+// Uso: node gera-bases.js <pasta-de-fotos> <pasta-de-saida> [prefixo-do-id]
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
-const [fotos, saida] = process.argv.slice(2);
+const [fotos, saida, filtro] = process.argv.slice(2);
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 fs.mkdirSync(saida, { recursive: true });
 
 const ACE = 'ACELERA HOLDING', PRE = 'HOLDING MASTERS';
+const HOJE = { h1: 'Hoje,', em: '19h30.' };
 const pecas = [
   { id: 'atm_ace_c1', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', quem: ACE, tag: 'ATUALIZAÇÃO',
     h1: 'A Holding de 3 células', em: 'mudou.', apoio: 'Na quarta, o Prof. Marcio mostra ao vivo o que muda na prática.' },
@@ -21,6 +23,24 @@ const pecas = [
     h1: 'Amanhã,', em: '19h30.', apoio: 'A reunião sobre a atualização da Holding de 3 células.' },
   { id: 'atm_pre_c2_b', estilo: 'comunicado', quem: PRE, tag: 'REUNIÃO AGENDADA',
     h1: 'Amanhã,', em: '19h30.', apoio: 'Reunião sobre a atualização do método da Holding de 3 células.' },
+  // 21/10 manhã: é hoje
+  { id: 'hm21_h1', estilo: 'rosto', foto: 'hoje_a.jpg', pos: '58% 20%', quem: PRE, tag: 'É HOJE', ...HOJE,
+    apoio: 'A reunião sobre a atualização da Holding de 3 células.' },
+  { id: 'atm_ace_h1', estilo: 'rosto', foto: 'hoje_b.jpg', pos: '55% 20%', quem: ACE, tag: 'É HOJE', ...HOJE,
+    apoio: 'A reunião sobre a atualização da Holding de 3 células.' },
+  { id: 'atm_pre_h1_a', estilo: 'rosto', foto: 'B1.jpg', pos: '55% 20%', quem: PRE, tag: 'É HOJE', ...HOJE,
+    apoio: 'A apresentação sobre a atualização da Holding de 3 células.' },
+  { id: 'atm_pre_h1_b', estilo: 'comunicado', quem: PRE, tag: 'REUNIÃO DE HOJE', ...HOJE,
+    apoio: 'Apresentação da atualização do método da Holding de 3 células.' },
+  // 21/10 tarde: o acesso está na página
+  { id: 'hm21_t1', estilo: 'rosto', foto: 'C1.jpg', pos: '60% 20%', quem: PRE, tag: 'ACESSO À REUNIÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
+  { id: 'atm_ace_t1', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', quem: ACE, tag: 'ACESSO À REUNIÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso à reunião está na página abaixo.' },
+  { id: 'atm_pre_t1_a', estilo: 'rosto', foto: 'hoje_a.jpg', pos: '58% 20%', quem: PRE, tag: 'ACESSO À REUNIÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso à apresentação está na página abaixo.' },
+  { id: 'atm_pre_t1_b', estilo: 'comunicado', quem: PRE, tag: 'ACESSO À APRESENTAÇÃO', ...HOJE,
+    apoio: 'Faltam poucas horas. O acesso está na página indicada abaixo.' },
 ];
 
 const base = `<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">`;
@@ -78,7 +98,7 @@ h1 em{display:block;font-style:normal;color:#E8700A}
 <div class="rod">Reunião com o Prof. Marcio Carvalho de Sá. Confira as informações na mensagem abaixo.</div></div>
 </body></html>`;
 
-for (const p of pecas) {
+for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje')) {
   if (p.foto) fs.copyFileSync(path.join(fotos, p.foto), path.join(saida, p.foto));
   const f = path.join(saida, p.id + '.html');
   fs.writeFileSync(f, p.estilo === 'rosto' ? rosto(p) : comunicado(p));
