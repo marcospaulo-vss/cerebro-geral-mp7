@@ -57,6 +57,9 @@ tags:
 
 | Objetivo | O que abrir |
 | :--- | :--- |
+| **Mapa Mental Interligado (Mermaid)** | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|Mapa Mental do Ecossistema Promovaweb]] |
+| **Ficha no Cadastro de Pessoas** | [[pessoas/luiz-eduardo-fonseca\|Ficha Luiz Eduardo Fonseca]] |
+| **Método Integrado N8N x WhatsApp** | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp\|Framework 07: N8N + WhatsApp + Chatwoot]] |
 | **Visão Geral e Metadados do Curso** | [[cursos/formacao-promova-web/CURSO\|Dossiê da Formação Promova Web]] |
 | **Grade Completa das 462 Aulas** | [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|Índice das 462 Aulas]] |
 | **Painel de Processamento & Download ao Vivo** | [[00_STATUS_PROCESSO_PROMOVAWEB\|Monitor de Transcrição em Tempo Real]] |
@@ -74,6 +77,7 @@ tags:
 - **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/04-whatsapp-evolution-typebot-chatwoot|04. Ecossistema WhatsApp e Atendimento Omnichannel]]:** Conexão Evolution API v2, funis interativos com Typebot, transbordo para agentes humanos no Chatwoot e boas práticas anti-ban.
 - **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/05-mautic-automacao-de-marketing|05. Mautic e Automação de Marketing Profunda]]:** Gestão de contatos, segmentação dinâmica, lead scoring, construtor de campanhas, formulários, SMTP/Amazon SES e alta entregabilidade.
 - **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/06-segundo-cerebro-produtividade-e-pkm|06. Produtividade do Construtor]]:** Princípios de Segundo Cérebro (captura, processamento e destilação), Time Blocking e gestão de tarefas.
+- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|07. Método Integrado N8N x WhatsApp (Guia Prático)]]:** Arquitetura orientada a eventos unindo N8N, Evolution API 2.0, Typebot, Chatwoot, MongoDB, scripts JavaScript, tratamento de webhooks e regras de anti-bloqueio.
 
 ---
 

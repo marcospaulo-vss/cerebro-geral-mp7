@@ -19,6 +19,8 @@ mindmap
       InfluLab
     Montar a máquina
       Bruno Bracaioli
+    Infraestrutura e automações
+      Luiz Eduardo Promovaweb
     Organizar
       Especialistas Obsidian
     Tom e leitura
@@ -33,6 +35,7 @@ mindmap
 | Vender em picos de evento | Érico Rocha | [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/erico-rocha\|ficha]] |
 | Conteúdo em vídeo com IA | InfluLab | [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/InfluLab\|ficha]] |
 | Montar a máquina | Bruno Bracaioli | [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/bruno-bracaioli\|ficha]] |
+| Infraestrutura e automação N8N/WhatsApp | Luiz Eduardo Fonseca | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/luiz-eduardo-fonseca\|ficha]] |
 | Organizar o cofre | Especialistas Obsidian | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/especialistas-obsidian\|ficha]] |
 | Tom e leitura | Raian Santos | sem mapa (só livros) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/raian-santos\|ficha]] |
 

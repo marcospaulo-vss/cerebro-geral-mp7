@@ -13,6 +13,9 @@ Cérebro de referência de Luiz Eduardo Oliveira Fonseca, fundador da Promovaweb
 
 ## 📌 Acesso Principal
 
+- 🗺️ **Mapa Mental Interligado (Mermaid):** [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL|Abrir Mapa Mental do Ecossistema]]
+- 👤 **Ficha no Cadastro de Pessoas:** [[pessoas/luiz-eduardo-fonseca|Ficha Luiz Eduardo Fonseca]]
+- ⚡ **Método Integrado N8N x WhatsApp:** [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|Guia N8N + Evolution API + Chatwoot]]
 - 🚀 **Perfil Completo & Frameworks Destilados:** [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|Abrir Dossiê & Frameworks]]
 - 📚 **Ficha do Curso & Dossiê Técnico:** [[cursos/formacao-promova-web/CURSO|Formação - Promova Web]]
 - 📑 **Índice Completo das 462 Aulas:** [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Acessar Grade]]

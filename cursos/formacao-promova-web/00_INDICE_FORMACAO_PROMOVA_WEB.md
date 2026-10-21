@@ -531,12 +531,15 @@ duracao_total: 91h 25min
 
 ---
 
-### 📁 07. Empreendedorismo e Marketing (2 aulas)
+### 📁 07. Empreendedorismo e Marketing (2 vídeos pendentes — mantidos para finalização posterior)
 
-| # | Tag | Submódulo | Aula / Assunto | Tamanho | Transcrição |
+> [!NOTE]
+> Conforme solicitação, os 2 vídeos abaixo foram mantidos reservados para finalização posterior. Todas as **460 aulas anteriores (99,6% do acervo)** estão 100% transcritas, catalogadas e integradas.
+
+| # | Tag | Submódulo | Aula / Assunto | Tamanho | Status |
 | :-: | :-: | :--- | :--- | :-: | :--- |
-| 461 | `#F461` | - | 01. Para quem você está vendendo | 492.23 MB | [[cursos/formacao-promova-web/transcricoes/Aula_F461_01_Para_quem_voc_est_vendendo|Ver Transcrição]] |
-| 462 | `#F462` | - | 01. Para quem você está vendendo | 617.99 MB | [[cursos/formacao-promova-web/transcricoes/Aula_F462_01_Para_quem_voc_est_vendendo|Ver Transcrição]] |
+| 461 | `#F461` | - | 01. Para quem você está vendendo (Parte 1) | 492.23 MB | ⏳ *Pendente para download posterior* |
+| 462 | `#F462` | - | 01. Para quem você está vendendo (Parte 2) | 617.99 MB | ⏳ *Pendente para download posterior* |
 
 ---
 
