@@ -7,12 +7,12 @@ total_aulas: 462
 tamanho_total: 49.57 GB
 duracao_total: 91h 25min
 atualizado: 2026-10-19
-status: em_processamento
+status: pausado
 ---
 
 # 📊 Painel Gráfico de Processamento & Transcrição — Formação Promova Web
 
-> **Etapa Atual do Processo:** 🔄 **Pipeline Ativo: Download & Transcrição Stream (Whisper Metal)**  
+> **Etapa Atual do Processo:** ⏸️ **Processamento Pausado pelo Usuário na Reta Final (460 de 462 aulas salvas e sincronizadas — 99.6%)**  
 > **Acesso Rápido:** [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB|Índice das 462 Aulas]] | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|Cérebro de Referência Luiz Eduardo]] | [[cursos/formacao-promova-web/CURSO|Ficha do Curso]] | [[00_DASHBOARD_MP7|Dashboard Geral MP7]]
 
 ---
@@ -22,8 +22,8 @@ status: em_processamento
 ```mermaid
 pie title Distribuição do Acervo de 462 Aulas
     "Concluídas" : 460
-    "Em Transcrição" : 0
-    "Na Fila" : 2
+    "Em Transcrição" : 1
+    "Na Fila" : 1
 ```
 
 ---

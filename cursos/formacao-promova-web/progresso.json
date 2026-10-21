@@ -467,6 +467,14 @@
     461,
     462
   ],
-  "em_andamento": null,
+  "em_andamento": {
+    "msg_id": 463,
+    "tag": "#F461",
+    "titulo": "01. Para quem você está vendendo",
+    "modulo": "07. Empreendedorismo e Marketing",
+    "submodulo": "",
+    "size_mb": 492.23,
+    "etapa": "⏸️ Pausado pelo Usuário"
+  },
   "atualizado": "2026-10-19"
 }
