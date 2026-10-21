@@ -67,6 +67,10 @@ const pecas = [
   { id: 'atm_grupo2g', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'LINK CORRIGIDO',
     h1: 'Entre no', em: 'grupo.', apoio: 'O link anterior apresentou um problema. O link certo está na mensagem abaixo.',
     infoA: 'FALTA 1 PASSO', infoB: 'Toque no link do grupo, na mensagem abaixo.' },
+  // 21/10 pitch: inscritos recebem a Implementação Assistida (link da oferta no botão "Ver detalhes")
+  { id: 'atm_impl', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'PARA INSCRITOS',
+    h1: 'O próximo', em: 'passo.', apoio: 'Você se inscreveu na reunião. Agora, a Implementação Assistida com o Prof. Marcio.',
+    infoA: 'SÓ PARA INSCRITOS', infoB: 'Toque em "Ver detalhes", na mensagem abaixo.' },
 ];
 
 const base = `<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">`;
@@ -145,5 +149,5 @@ function render(p, fotos, saida) {
 module.exports = { render };
 
 if (require.main === module)
-  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina' || p.id === 'atm_grupo2g' && filtro === 'grupo2'))
+  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina' || p.id === 'atm_grupo2g' && filtro === 'grupo2' || p.id === 'atm_impl' && filtro === 'impl'))
     render(p, fotos, saida);

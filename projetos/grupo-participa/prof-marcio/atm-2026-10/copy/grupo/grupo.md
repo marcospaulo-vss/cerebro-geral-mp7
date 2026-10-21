@@ -241,9 +241,16 @@ Se o pitch começar antes das 21h00, as mensagens ao vivo param e entra a G8.
 > 
 > Ainda dá tempo: [LINK DA SALA]
 
-### No pitch · G8 · PENDENTE
+### No pitch · G8 · PRONTA
 
-A oferta da live, segundo a concepção no GP Operações, é a **Implementação Assistida**; falta o texto aprovado, o valor e o link do checkout. Formato: o que eu acabei de abrir · o que está incluído · link. Garantia sempre como adicional ao direito de arrependimento (art. 49 do CDC). Arte a fazer quando a oferta chegar.
+![atm_impl](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/atm_impl.jpg)
+
+> Acabei de abrir na sala a Implementação Assistida.
+>
+> É para quem quer aplicar o que eu mostrei hoje com o meu acompanhamento e entregar a próxima holding já no desenho atualizado. Holding familiar é método, não é improviso.
+>
+> Os detalhes estão aqui: https://e.timeholdingbrasil.com.br/c_zoom
+> Se você já viu, reage com 🔥.
 
 ### Fim da live · G9 · PENDENTE
 

@@ -80,6 +80,10 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 19h37 | API | Recuperação do grupo 3 (`*_grupo3_u1/u2`, "a reunião já começou", link do grupo no texto) à Meta, para 155 fora do grupo (aba Recuperação às 19h31; 5211: 133 · 7946: 22) | testes no 1203 (19h36 e 19h48); liberado por ele: 19h45 5211 (133) e 19h48 7946 (22) · 155 enviados · R$ 12,00 | ALTA |
 | 19h20 | Sendflow | MCP conectado como atendente: conexão aguarda aprovação do dono da conta | grupo de 19h40 em diante não agendado por aqui | ALTA |
 | 19h49 | Pitch | Links do checkout (renov-out26) com sck por canal: chat, zoom, infobip (API), activecampaign (e-mail); sck = source\|medium\|campaign\|\| | página lê o sck da URL e leva para a Hotmart | ALTA |
+| 19h54 | API | "Estamos ao vivo" de novo (`*_sala_l2_u3`, Zoom) para todos os inscritos; teste no 1203 antes | 439 enviados (5211: 355 · 7946: 84) · R$ 34,16 | ALTA |
+| 19h57 | API | Oferta: 6 templates `*_impl_u1-u3` (Utility pedida), arte atm_impl, botão "Ver detalhes" → hm.nivelouro.com.br/ap_implementacao | teste no 1203 quando aprovar; envio só com o ok dele; hm21_impl_u1 já virou Marketing | ALTA |
+| 19h58 | E-mail | Oferta para inscritos (lista 628): campanha 3620 em RASCUNHO, botão → hm.nivelouro.com.br/email_implementacao | sai quando ele mandar | ALTA |
+| 20h00 | Grupo | Copy da oferta (G8) com o link do chat (e.timeholdingbrasil.com.br/c_zoom) | ele envia pelo painel | ALTA |
 
 ### Agendados
 
