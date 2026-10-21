@@ -15,7 +15,6 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | Desde | O quê | Espera | Importância |
 |---|---|---|---|
 | 21/10 18h00 | E-mails de 18h30 para não inscritos (3594, 3598, 3602) vão para as listas 633/636/637 inteiras: os inscritos que estão nelas também recebem a página | ok para tirar os inscritos (segmento) | MÉDIA |
-| 21/10 13h54 | Recuperação do grupo (u1) para os 112 inscritos fora do grupo, ~R$ 9 | ok do Marcos Paulo | ALTA |
 | 21/10 | Pitch (Marketing, R$ 0,49) | oferta, valor e link do checkout | ALTA |
 | 21/10 15h50 | Plano do grupo v2 (fixada + G1 a G9, nomes e descrições) | aprovação e quem opera | ALTA |
 | 21/10 | Transferir a propriedade da planilha para o Victor Hugo | à mão, pela conta jonathan | BAIXA |
@@ -69,6 +68,8 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 17h40 | API | 12 templates de sala com o Zoom no botão (`hm21_sala_l1/l2_u1-u3`, `atm_sala_l1/l2_u1-u3`); arte atm_sala_l1 | u1 aprovados Utility 17h48–17h54; teste no número dele | ALTA |
 | 17h45 | Organização | Controle por lista: [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api\|API]] e [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email\|E-mail]] (feitos, agendados, pendentes; imagem, copy, link) | gerado por `pecas/fonte/gera-controle.py` | MÉDIA |
 | 17h57 | API | Agendamento refeito separando os públicos (o de 17h42 para todos foi cancelado); arte atm_pagina_l1 para não inscritos; teste no número dele | ver Agendados | ALTA |
+| 18h12 | API | Recuperação do grupo: teste no número dele (link do Sendflow conferido: abre o grupo) | ok | ALTA |
+| 18h13 | API | Recuperação do grupo (`hm21_grupo_u1` / `atm_grupo_u1`) para 160 inscritos fora do grupo (5211: 136 · 7946: 24) | 160 enviados · saldo −R$ 12,56 | ALTA |
 | 18h00 | E-mail | Campanhas de inscritos criadas na lista 628 (3618 e 3619, botão Zoom); 19h30 dos não inscritos (3595, 3599, 3603) voltou a rascunho | ao vivo só para inscritos | ALTA |
 
 ### Agendados
@@ -81,6 +82,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 18h30 | API | Não inscritos: pré-checkout (7946) | `atm_insc_l1_u2`, arte atm_pagina_l1 | atm-marcio-3 | 2.326 |
 | 18h30 | E-mail | Inscritos (lista 628) | 3618 "Daqui a 1 hora eu entro ao vivo: o link da sala" | Zoom | ~416 |
 | 18h30 | E-mail | Não inscritos (listas 633, 636, 637) | 3594, 3598, 3602 "Daqui a 1 hora eu entro ao vivo" | página (atm-marcio-4/5/6) | ~8.600 |
+| 18h30 | API | Inscritos fora do grupo (2ª rodada) | `hm21_grupo_u2` / `atm_grupo_u2`, arte atm_grupo | grupo (Sendflow) | 160 |
 | 19h30 | API | Só inscritos | `hm21_sala_l2_u1` / `atm_sala_l2_u1`, arte atm_l2 | Zoom | 419 |
 | 19h30 | E-mail | Só inscritos (lista 628) | 3619 "Começou. Entre na sala" | Zoom | ~416 |
 

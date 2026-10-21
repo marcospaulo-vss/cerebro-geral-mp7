@@ -30,6 +30,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 | Pré-checkout (não inscritos) | H1 · B | 21/10 | 12h00 | `atm_pre_h1_u1` | atm-marcio-3 | 1.172 | FEITO |
 | Pré-checkout (não inscritos) | T2 · A | 21/10 | 14h00 | `atm_pre_t2_u1` | atm-marcio-3 | 1.171 | FEITO |
 | Pré-checkout (não inscritos) | T2 · B | 21/10 | 14h00 | `atm_pre_t2_u1` | atm-marcio-3 | 1.169 | FEITO |
+| Inscritos fora do grupo (recuperação) | Entre no grupo | 21/10 | 18h13 | `hm21_grupo_u1 / atm_grupo_u1` | https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX | 160 · R$ 12,56 | FEITO |
 
 ## AGENDADO
 
@@ -40,12 +41,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 | Pré-checkout (não inscritos) | L1 · falta 1 hora · página de inscrição | 21/10 | 18h30 | `atm_insc_l1_u2` | atm-marcio-3 | 2.326 | AGENDADO |
 | Inscritos (lista 628 do ActiveCampaign + planilha de leads) | L1 · falta 1 hora · link da sala | 21/10 | 18h30 | `hm21_sala_l1_u1 / atm_sala_l1_u1` | Zoom | 419 | AGENDADO |
 | Inscritos (lista 628 do ActiveCampaign + planilha de leads) | L2 · ao vivo · link da sala (só inscritos) | 21/10 | 19h30 | `hm21_sala_l2_u1 / atm_sala_l2_u1` | Zoom | 419 | AGENDADO |
-
-## PENDENTE
-
-| Lista | Envio | Data | Hora | Template | Link | Enviados | Status |
-|---|---|---|---|---|---|---|---|
-| Inscritos fora do grupo (recuperação) | Entre no grupo | 21/10 | — | `hm21_grupo_u1` | https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX | 112 | PENDENTE (ok do Marcos Paulo) |
+| Inscritos fora do grupo (recuperação) | Entre no grupo · 2ª rodada | 21/10 | 18h30 | `hm21_grupo_u2 / atm_grupo_u2` | https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX | 160 | AGENDADO |
 
 # Peça a peça, por lista
 
@@ -323,9 +319,9 @@ Origem: recebem sempre o link da sala; ex-alunos pelo 5211 (341), Acelera e pré
 
 ## Inscritos fora do grupo (recuperação)
 
-Origem: aba Recuperação da planilha de leads · 112 telefones (5211 e 7946).
+Origem: aba Recuperação da planilha de leads, lida às 18h12 · 160 telefones (5211: 136 · 7946: 24).
 
-### 21/10 · — · Entre no grupo · PENDENTE (ok do Marcos Paulo)
+### 21/10 · 18h13 · Entre no grupo · FEITO
 
 ![atm_grupo.jpg](../pecas/artes/atm_grupo.jpg)
 
@@ -337,4 +333,18 @@ Origem: aba Recuperação da planilha de leads · 112 telefones (5211 e 7946).
 
 - **Template:** `hm21_grupo_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar no grupo · Sair
 - **Link:** https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX
-- **Enviados:** 112
+- **Enviados:** 160 · R$ 12,56
+
+### 21/10 · 18h30 · Entre no grupo · 2ª rodada · AGENDADO
+
+![atm_grupo.jpg](../pecas/artes/atm_grupo.jpg)
+
+> Atenção: falta uma etapa da sua inscrição na reunião de hoje, 21/10, às 19h30 (horário de Brasília).
+>
+> Você ainda não entrou no grupo, que é onde o link da sala será enviado às 19h20.
+>
+> Para garantir o seu acesso, entre no grupo pelo botão abaixo.
+
+- **Template:** `hm21_grupo_u2` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar no grupo · Sair
+- **Link:** https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX
+- **Enviados:** 160

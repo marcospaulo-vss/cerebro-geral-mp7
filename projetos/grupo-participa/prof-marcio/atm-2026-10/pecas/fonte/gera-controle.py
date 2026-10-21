@@ -40,8 +40,9 @@ API = [
         ('21/10', '18h30', 'L1 · falta 1 hora · link da sala', 'hm21_sala_l1_u1 / atm_sala_l1_u1', 'atm_sala_l1.jpg', ZOOM, '419', 'AGENDADO'),
         ('21/10', '19h30', 'L2 · ao vivo · link da sala (só inscritos)', 'hm21_sala_l2_u1 / atm_sala_l2_u1', 'atm_l2.jpg', ZOOM, '419', 'AGENDADO'),
     ]),
-    ('Inscritos fora do grupo (recuperação)', 'aba Recuperação da planilha de leads · 112 telefones (5211 e 7946)', [
-        ('21/10', '—', 'Entre no grupo', 'hm21_grupo_u1', 'atm_grupo.jpg', 'https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX', '112', 'PENDENTE (ok do Marcos Paulo)'),
+    ('Inscritos fora do grupo (recuperação)', 'aba Recuperação da planilha de leads, lida às 18h12 · 160 telefones (5211: 136 · 7946: 24)', [
+        ('21/10', '18h13', 'Entre no grupo', 'hm21_grupo_u1 / atm_grupo_u1', 'atm_grupo.jpg', 'https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX', '160 · R$ 12,56', 'FEITO'),
+        ('21/10', '18h30', 'Entre no grupo · 2ª rodada', 'hm21_grupo_u2 / atm_grupo_u2', 'atm_grupo.jpg', 'https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX', '160', 'AGENDADO'),
     ]),
 ]
 
