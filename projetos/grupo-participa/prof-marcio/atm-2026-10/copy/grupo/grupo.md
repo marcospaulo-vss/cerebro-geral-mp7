@@ -12,7 +12,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]]. 
 
 ## De onde vem cada escolha
 
-| Escolha | Referência |
+| Escolha (estratégia) | Referência |
 |---|---|
 | Mensagem fixada com regras, agenda e links; descrição e foto trocadas a cada fase | Érico, comunidade do evento: "estatuto de regras", "mensagem fixada com regras, agenda e links", "descrição e foto trocadas a cada fase" ([[cerebros_referencias/Erico_Rocha/frameworks/05-captacao-cli-pesquisa-e-aquecimento\|Érico 05, §8]]) |
 | Boas-vindas dizendo que o grupo é fechado; nunca escrever "não precisa silenciar" | Érico 05, §8: "Este é um grupo exclusivo e fechado; só os administradores enviam mensagens" ("não precisa silenciar" induz a silenciar) |
@@ -27,6 +27,21 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]]. 
 
 Cuidados (Érico 11, Ladeira 10): nada de escassez ou condição "só ao vivo" que não seja real; nunca "Holding Masters", "Time Holding Brasil" ou "lembrete".
 
+## A voz do Marcio (fonte: GP Operações)
+
+A estratégia é a do Érico; o jeito de falar é o do Marcio. Fontes no `gp-operacoes`: `mentores/marcio-carvalho-de-sa.md` (tom de voz, a partir das transcrições "jeito dele falar"), `marcas-e-publicos/holding-total-marcio.md` (regras da base) e `projetos/2026-09-imersao-holding-total/script-video-2-marcio.md` (fala literal).
+
+| Traço | Como aparece nas mensagens |
+|---|---|
+| Direto e caloroso, 1ª pessoa, frase curta | "Olha só", "presta atenção", "a verdade é que…" |
+| Anti-juridiquês; analogia do cotidiano | a holding no modelo antigo como casa feita com a planta antiga |
+| Dor → solução → convite | o que mudou → o que eu mostro → entra / reage |
+| Antecipa a objeção na voz do aluno | "Ah, Marcio, mas isso muda a estrutura que eu já entreguei?" |
+| Bordão | "Holding familiar é método, não é improviso." |
+| Assinatura para advogado e contador | "Forte abraço, Prof. Marcio" |
+
+Regras da base do Marcio que valem aqui: "Marcio" sem acento; nunca prometer gravação nem replay; nunca "blindagem" ou "blindar"; nunca chamar de aula, evento, encontro ou treinamento (aqui é "reunião"); nunca prometer faturamento. Copy na voz do Marcio, pelo fluxo da casa: Isabela Teixeira revisa, Jéssica Ferreira sobe, Arthur Galvão aprova (decisão de 14/10/2026).
+
 ## Nome, descrição e mensagem fixada ao longo do dia
 
 | Quando | Nome do grupo | Descrição |
@@ -39,25 +54,28 @@ Cuidados (Érico 11, Ladeira 10): nada de escassez ou condição "só ao vivo" q
 
 **Mensagem fixada (agora, 16h):**
 
-> Seja bem-vindo. Este é o grupo da reunião de hoje, quarta-feira, 21/10, às 19h30 (horário de Brasília). Ele é fechado: só eu envio mensagens, para você não perder nada no meio de conversa.
+> Olha só, seja bem-vindo. Este é o grupo da nossa reunião de hoje, quarta-feira, 21/10, às 19h30 (horário de Brasília). É um grupo fechado: só eu escrevo aqui, para nada importante se perder no meio da conversa.
 >
-> Às 19h20 eu solto aqui o link da sala. Às 19h30 em ponto eu começo e mostro o que mudou na Holding de 3 células e como ficam as estruturas que você já montou.
+> Às 19h20 eu solto aqui o link da sala. Às 19h30 em ponto eu começo e te mostro o que mudou na Holding de 3 células e o que acontece com as estruturas que você já entregou.
 >
-> Um cuidado: eu só falo com você por este grupo e pelos canais oficiais. Se alguém te chamar no privado oferecendo qualquer coisa em meu nome, não clique.
+> Um cuidado: eu só falo com você por este grupo e pelos canais oficiais. Se alguém te chamar no privado em meu nome oferecendo qualquer coisa, não clique.
+>
+> Forte abraço,
+> Prof. Marcio
 
-## Mensagens (1ª pessoa do Marcio, 3 parágrafos)
+## Mensagens (voz do Marcio, 1ª pessoa, 3 parágrafos)
 
-| Peça | Quando | Função | Texto |
+| Peça | Quando | Função (Érico / Ladeira) | Texto |
 |---|---|---|---|
-| **G1** | agora (16h) | Confirmar presença (Ladeira) | É hoje, às 19h30 (horário de Brasília).<br><br>Eu preparei essa reunião pensando em quem já estrutura holding: vou mostrar o que mudou na Holding de 3 células e o que isso muda no trabalho com os seus clientes.<br><br>Preciso saber quem vai estar comigo para me programar. Se você vai, reage com 👍 nesta mensagem. |
-| **G2** | 17h | O que a pessoa leva (benefício, Érico 08) + compromisso (Ladeira 07) | Daqui a pouco mais de duas horas, às 19h30, eu começo.<br><br>Você vai sair sabendo três coisas: o que mudou na Holding de 3 células, por que mudou, e o que fazer com as estruturas que você já entregou.<br><br>Separa papel e caneta e um lugar sem interrupção. Vale a pena ver do começo. |
-| **G3 áudio** (opcional) | 18h | Proximidade | Áudio meu, até 1 minuto: "Olha só… a 3 células saiu do Sistema. Isso muda a sua estrutura ou não muda? Eu não vou responder agora. Hoje, 19h30, você vai ver. Traz a sua dúvida." |
-| **G4** | 18h30 (troca o nome) | Falta 1 hora | Falta 1 hora. Às 19h30 (horário de Brasília) eu entro ao vivo.<br><br>Vou direto ao ponto: o que mudou, por que mudou e como fica daqui para frente.<br><br>Às 19h20 o link da sala chega aqui neste grupo. |
-| **G5** | 19h20 (troca nome e descrição; marcar todos) | Sala aberta | A sala está aberta. Começo às 19h30 em ponto.<br><br>Entra agora para pegar desde o primeiro minuto.<br><br>[LINK DA SALA] |
-| **G6** | 19h30 (troca o nome; marcar todos) | Notificação com lógica (Érico 08) | Comecei agora, ao vivo.<br><br>Hoje eu mostro o que mudou na Holding de 3 células, mas isso só faz sentido para quem estiver aqui comigo agora.<br><br>Entra: [LINK DA SALA] |
-| **G7** | 19h45 | Quem não chegou | Já estou mostrando o que mudou na estrutura.<br><br>A parte principal, sobre as holdings que você já montou, ainda vem.<br><br>Ainda dá tempo: [LINK DA SALA] |
-| **G8** | no pitch | Oferta com link (Ladeira 07) | PENDENTE: oferta, valor e link do checkout. Formato: 1) o que eu acabei de abrir, 2) o que está incluído, 3) link. Condição "só ao vivo" só se for real. |
-| **G9** | fim da live | Fechar o dia e abrir o próximo passo | PENDENTE: agradecimento + o que acontece agora (link de novo, prazo real, repitch). |
+| **G1** | agora (16h) | Confirmar presença | Hoje, 21/10, às 19h30 (horário de Brasília), eu entro ao vivo com você.<br><br>A verdade é que a Holding de 3 células mudou, e quem estrutura holding precisa entender isso antes que o cliente pergunte. Eu preparei essa reunião pensando em você.<br><br>Preciso saber quem vai estar comigo para me programar. Se você vai, reage com 👍 nesta mensagem. |
+| **G2** | 17h | Benefício + compromisso | Faltam duas horas e meia. Às 19h30 eu começo.<br><br>Olha só: holding montada no modelo antigo é como casa feita com a planta antiga. Continua de pé, mas você precisa saber o que mudou antes de construir a próxima. Hoje eu te mostro o que mudou, por que mudou e o que fazer com as estruturas que você já entregou.<br><br>Separa papel, caneta e um lugar sem interrupção. Holding familiar é método, não é improviso. |
+| **G3 áudio** (opcional) | 18h | Proximidade + objeção antecipada | Áudio do Marcio, até 1 minuto: "Olha só… a 3 células saiu do Sistema. 'Ah, Marcio, mas isso muda a estrutura que eu já entreguei?' A verdade é que eu não vou responder agora. Hoje, 19h30, você vai ver. Traz a sua dúvida. Forte abraço." |
+| **G4** | 18h30 (troca o nome) | Falta 1 hora | Falta 1 hora. Às 19h30 (horário de Brasília) eu entro ao vivo.<br><br>Vou direto ao ponto, sem juridiquês: o que mudou, por que mudou e como fica o seu trabalho daqui para frente.<br><br>Às 19h20 o link da sala chega aqui neste grupo. Fica de olho. |
+| **G5** | 19h20 (troca nome e descrição; marcar todos) | Sala aberta | A sala está aberta. Começo às 19h30 em ponto.<br><br>Entra agora para pegar desde o primeiro minuto, porque o começo explica todo o resto.<br><br>[LINK DA SALA] |
+| **G6** | 19h30 (troca o nome; marcar todos) | Notificação com lógica | Comecei. Estou ao vivo agora.<br><br>O que eu vou mostrar hoje só faz sentido para quem está aqui comigo. Ao vivo, eu respondo a sua dúvida na hora.<br><br>Entra: [LINK DA SALA] |
+| **G7** | 19h45 | Quem não chegou | Já estou mostrando o que mudou na Holding de 3 células.<br><br>A parte que mais importa para quem já entregou estrutura para cliente ainda vem. Não deixa para depois: depois vira nunca.<br><br>Ainda dá tempo: [LINK DA SALA] |
+| **G8** | no pitch | Oferta com link | PENDENTE. A oferta da live, segundo a concepção no GP Operações, é a **Implementação Assistida**; falta o texto aprovado, o valor e o link do checkout. Formato: o que eu acabei de abrir · o que está incluído · link. Garantia sempre como adicional ao direito de arrependimento (art. 49 do CDC). |
+| **G9** | fim da live | Fechar o dia | PENDENTE: agradecimento + próximo passo, assinado "Forte abraço, Prof. Marcio". Sem prometer gravação ou replay. A concepção no GP prevê novas lives em 22/10 às 19h30 e 23/10 às 17h (a confirmar). |
 
 ## Antes de soltar
 
