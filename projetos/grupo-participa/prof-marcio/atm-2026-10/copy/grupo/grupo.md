@@ -50,30 +50,33 @@ Regras da base do Marcio que valem aqui: "Marcio" sem acento; nunca prometer gra
 | 18h30 | ⏰ FALTA 1 HORA · Holding de 3 células | (mantém) |
 | 19h20 | 🟢 SALA ABERTA · começa 19h30 | A sala já está aberta: [LINK DA SALA]. Começo às 19h30 em ponto. |
 | 19h30 | 🔴 AO VIVO AGORA · Holding de 3 células | Estou ao vivo agora: [LINK DA SALA] |
+| 21h00 (ou no pitch) | 🔴 AO VIVO · últimos minutos | (mantém o link da sala) |
 | fim da live | Holding de 3 células · reunião 21/10 | A definir com a data do repitch. |
 
 ## Roteiro do grupo, mensagem a mensagem
 
-Cada mensagem vai **com a imagem** (CTA para a live na faixa de baixo). Das 18h00 às 19h50, **uma a cada 10 minutos**. Todas na 1ª pessoa do Marcio, 3 parágrafos. Folha com todas as artes: `pecas/artes/grupo/` (gerador `pecas/fonte/gera-grupo.js`).
+Antes da live, **poucas mensagens** (fixada, G1, G2, áudio, falta 1 hora, sala aberta). **A partir das 19h30, uma mensagem a cada 10 minutos** até as 21h00, cada uma falando de um pedaço do tema e puxando quem ainda não entrou. Toda mensagem vai **com a imagem** (CTA para a live na faixa de baixo), na 1ª pessoa do Marcio, em 3 parágrafos. A dinâmica do Érico continua: **pedir uma reação** (🔥 ✅ ✋ 🙋 💯), que funciona no grupo fechado e mostra quem está ao vivo. Artes em `pecas/artes/grupo/` (gerador `pecas/fonte/gera-grupo.js`).
+
+Se o pitch começar antes das 21h00, as mensagens ao vivo param e entra a G8.
 
 | Hora | Peça | Função | Imagem |
 |---|---|---|---|
-| 16h00 | Fixada | Mensagem fixada (Érico: regras e agenda) | [grp_fixada](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_fixada.jpg) |
-| 16h05 | G1 | Confirmar presença (Ladeira) | [grp_g1](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g1.jpg) |
-| 17h00 | G2 | Benefício + compromisso | [grp_g2](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g2.jpg) |
-| 17h30 | G3 (áudio, opcional) | Proximidade | áudio |
-| 18h00 | 10 em 10 · 1 | A notícia | [grp_1800](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1800.jpg) |
-| 18h10 | 10 em 10 · 2 | A pergunta | [grp_1810](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1810.jpg) |
-| 18h20 | 10 em 10 · 3 | O risco do modelo pronto (bordão do Marcio) | [grp_1820](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1820.jpg) |
-| 18h30 | 10 em 10 · 4 (G4, troca o nome) | Falta 1 hora | [grp_1830](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1830.jpg) |
-| 18h40 | 10 em 10 · 5 | O cliente vai perguntar | [grp_1840](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1840.jpg) |
-| 18h50 | 10 em 10 · 6 | Técnica e venda (bordão do Marcio) | [grp_1850](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1850.jpg) |
-| 19h00 | 10 em 10 · 7 | Compromisso (Ladeira) | [grp_1900](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1900.jpg) |
-| 19h10 | 10 em 10 · 8 | Método (bordão) | [grp_1910](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1910.jpg) |
-| 19h20 | 10 em 10 · 9 (G5, troca nome e descrição, marcar todos) | Sala aberta | [grp_1920](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1920.jpg) |
-| 19h30 | 10 em 10 · 10 (G6, troca o nome, marcar todos) | Notificação com lógica (Érico) | [grp_1930](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1930.jpg) |
-| 19h40 | 10 em 10 · 11 (G7) | Quem não chegou | [grp_1940](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1940.jpg) |
-| 19h50 | 10 em 10 · 12 | Cadê você (Érico) | [grp_1950](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1950.jpg) |
+| 16h00 | Fixada | Regras e agenda (Érico) | [grp_fixada](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_fixada.jpg) |
+| 16h05 | G1 | Confirmar presença com 👍 (Ladeira + Érico) | [grp_g1](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g1.jpg) |
+| 17h00 | G2 | O tema + compromisso | [grp_g2](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g2.jpg) |
+| 17h30 | G3 (áudio, opcional) | Proximidade + objeção antecipada | áudio |
+| 18h30 | G4 (troca o nome) | Falta 1 hora | [grp_1830](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1830.jpg) |
+| 19h20 | G5 (troca nome e descrição, marcar todos) | Sala aberta | [grp_1920](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1920.jpg) |
+| 19h30 | Ao vivo 1 (troca o nome, marcar todos) | Comecei (notificação com lógica, Érico) | [grp_1930](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1930.jpg) |
+| 19h40 | Ao vivo 2 | Cadê você | [grp_1940](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1940.jpg) |
+| 19h50 | Ao vivo 3 | O tema: saiu do Sistema | [grp_1950](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1950.jpg) |
+| 20h00 | Ao vivo 4 | O tema: as que você já entregou | [grp_2000](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2000.jpg) |
+| 20h10 | Ao vivo 5 | O tema: o risco do modelo pronto | [grp_2010](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2010.jpg) |
+| 20h20 | Ao vivo 6 | O tema: o cliente vai perguntar | [grp_2020](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2020.jpg) |
+| 20h30 | Ao vivo 7 | O tema: técnica e venda | [grp_2030](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2030.jpg) |
+| 20h40 | Ao vivo 8 | Método | [grp_2040](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2040.jpg) |
+| 20h50 | Ao vivo 9 | Quem chegou atrasado | [grp_2050](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2050.jpg) |
+| 21h00 | Ao vivo 10 | Ficar até o fim | [grp_2100](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2100.jpg) |
 
 ### 16h00 · Fixada
 
@@ -112,37 +115,7 @@ Cada mensagem vai **com a imagem** (CTA para a live na faixa de baixo). Das 18h0
 
 > Áudio do Marcio, até 1 minuto: "Olha só… a 3 células saiu do Sistema. 'Ah, Marcio, mas isso muda a estrutura que eu já entreguei?' A verdade é que eu não vou responder agora. Hoje, 19h30, você vai ver. Traz a sua dúvida. Forte abraço."
 
-### 18h00 · 10 em 10 · 1
-
-![grp_1800](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1800.jpg)
-
-> Olha só: a Holding de 3 células passou a ser montada sem conexão do Sistema.
-> 
-> Isso não é detalhe técnico. Muda a forma de estruturar as próximas, e quem não souber vai continuar entregando o desenho antigo.
-> 
-> Às 19h30 eu explico ao vivo. O link chega aqui às 19h20.
-
-### 18h10 · 10 em 10 · 2
-
-![grp_1810](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1810.jpg)
-
-> Presta atenção nesta pergunta: e as holdings que você já entregou no modelo anterior?
-> 
-> Tem quem vá dizer que nada muda. Tem quem vá querer refazer tudo. A verdade é que nenhum dos dois caminhos serve sem método.
-> 
-> Hoje, às 19h30, eu te mostro o que fazer com cada uma.
-
-### 18h20 · 10 em 10 · 3
-
-![grp_1820](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1820.jpg)
-
-> Modelo pronto da internet é entregar uma bomba com CNPJ para o seu cliente.
-> 
-> O cliente confia em você para proteger o patrimônio da família. Ele não sabe se o desenho está atualizado. Quem precisa saber é você.
-> 
-> Às 19h30 eu mostro, ao vivo, o que mudou no desenho.
-
-### 18h30 · 10 em 10 · 4 (G4, troca o nome)
+### 18h30 · G4 (troca o nome)
 
 ![grp_1830](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1830.jpg)
 
@@ -152,47 +125,7 @@ Cada mensagem vai **com a imagem** (CTA para a live na faixa de baixo). Das 18h0
 > 
 > Às 19h20 o link da sala chega aqui neste grupo. Fica de olho.
 
-### 18h40 · 10 em 10 · 5
-
-![grp_1840](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1840.jpg)
-
-> O seu cliente vai ouvir falar dessa mudança. É melhor que ouça de você.
-> 
-> E que você já saiba responder: o que mudou, por que mudou e o que acontece com a estrutura dele.
-> 
-> Daqui a 50 minutos eu te dou essa resposta. O link chega aqui às 19h20.
-
-### 18h50 · 10 em 10 · 6
-
-![grp_1850](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1850.jpg)
-
-> A proposta pode estar tecnicamente certa, mas comercialmente morta.
-> 
-> Não adianta saber a técnica nova se você não sabe explicar para a família, sem juridiquês. Hoje eu falo das duas coisas.
-> 
-> Faltam 40 minutos. Fica de olho aqui no grupo.
-
-### 19h00 · 10 em 10 · 7
-
-![grp_1900](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1900.jpg)
-
-> Faltam 30 minutos.
-> 
-> Separa papel e caneta. Eu vou passar pelo que mudou passo a passo, e você vai querer anotar para aplicar no próximo cliente.
-> 
-> Às 19h20 o link da sala chega aqui.
-
-### 19h10 · 10 em 10 · 8
-
-![grp_1910](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1910.jpg)
-
-> Holding familiar é método, não é improviso.
-> 
-> E método se atualiza. Quem parou no modelo anterior está improvisando sem perceber. Hoje eu te mostro onde.
-> 
-> Daqui a 10 minutos a sala abre. Fica aqui.
-
-### 19h20 · 10 em 10 · 9 (G5, troca nome e descrição, marcar todos)
+### 19h20 · G5 (troca nome e descrição, marcar todos)
 
 ![grp_1920](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1920.jpg)
 
@@ -202,7 +135,7 @@ Cada mensagem vai **com a imagem** (CTA para a live na faixa de baixo). Das 18h0
 > 
 > [LINK DA SALA]
 
-### 19h30 · 10 em 10 · 10 (G6, troca o nome, marcar todos)
+### 19h30 · Ao vivo 1 (troca o nome, marcar todos)
 
 ![grp_1930](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1930.jpg)
 
@@ -211,26 +144,102 @@ Cada mensagem vai **com a imagem** (CTA para a live na faixa de baixo). Das 18h0
 > O que eu vou mostrar hoje só faz sentido para quem está aqui comigo. Ao vivo, eu respondo a sua dúvida na hora.
 > 
 > Entra: [LINK DA SALA]
+> Se você já está na sala, reage com 🔥 aqui.
 
-### 19h40 · 10 em 10 · 11 (G7)
+### 19h40 · Ao vivo 2
 
 ![grp_1940](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1940.jpg)
 
-> Já estou mostrando o que mudou na Holding de 3 células.
+> Cadê você? Já estou ao vivo há 10 minutos.
 > 
-> A parte que mais importa para quem já entregou estrutura para cliente ainda vem. Não deixa para depois: depois vira nunca.
+> Hoje eu te mostro o que mudou na Holding de 3 células e o que fazer com as estruturas que você já entregou. É conversa de quem trabalha com holding, sem juridiquês.
 > 
-> Ainda dá tempo: [LINK DA SALA]
+> Entra: [LINK DA SALA]
+> Quem já está comigo, reage com ✅.
 
-### 19h50 · 10 em 10 · 12
+### 19h50 · Ao vivo 3
 
 ![grp_1950](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1950.jpg)
 
-> Cadê você? Já estou ao vivo há 20 minutos.
+> Olha só: a Holding de 3 células passou a ser montada sem conexão do Sistema.
 > 
-> Agora eu entro na parte das estruturas que você já entregou. É a parte que mais importa para o seu trabalho com os clientes.
+> Isso não é detalhe técnico. Muda a forma de estruturar as próximas, e quem não souber vai continuar entregando o desenho antigo. É disso que eu falo nesta reunião.
+> 
+> Ainda dá tempo de entrar: [LINK DA SALA]
+> Se você já está na sala, reage com 🔥.
+
+### 20h00 · Ao vivo 4
+
+![grp_2000](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2000.jpg)
+
+> Presta atenção nesta pergunta: e as holdings que você já entregou no modelo anterior?
+> 
+> Tem quem vá dizer que nada muda. Tem quem vá querer refazer tudo. A verdade é que nenhum dos dois caminhos serve sem método, e eu respondo isso hoje, ao vivo.
 > 
 > Entra: [LINK DA SALA]
+> Quem já entregou holding no modelo anterior, reage com ✋.
+
+### 20h10 · Ao vivo 5
+
+![grp_2010](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2010.jpg)
+
+> Modelo pronto da internet é entregar uma bomba com CNPJ para o seu cliente.
+> 
+> O cliente confia em você para proteger o patrimônio da família. Ele não sabe se o desenho está atualizado. Quem precisa saber é você.
+> 
+> Estou ao vivo agora: [LINK DA SALA]
+
+### 20h20 · Ao vivo 6
+
+![grp_2020](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2020.jpg)
+
+> O seu cliente vai ouvir falar dessa mudança. É melhor que ouça de você.
+> 
+> E que você já saiba responder: o que mudou, por que mudou e o que acontece com a estrutura dele.
+> 
+> Entra: [LINK DA SALA]
+> Se um cliente já te perguntou sobre isso, reage com 🙋.
+
+### 20h30 · Ao vivo 7
+
+![grp_2030](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2030.jpg)
+
+> A proposta pode estar tecnicamente certa, mas comercialmente morta.
+> 
+> Não adianta saber a técnica nova se você não sabe explicar para a família, sem juridiquês. Nesta reunião eu falo das duas coisas.
+> 
+> Ainda estou ao vivo: [LINK DA SALA]
+
+### 20h40 · Ao vivo 8
+
+![grp_2040](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2040.jpg)
+
+> Holding familiar é método, não é improviso.
+> 
+> E método se atualiza. Quem parou no modelo anterior está improvisando sem perceber.
+> 
+> Entra agora: [LINK DA SALA]
+> Se você concorda, reage com 💯.
+
+### 20h50 · Ao vivo 9
+
+![grp_2050](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2050.jpg)
+
+> Ainda estou ao vivo.
+> 
+> Se você chegou agora, entra assim mesmo: cada minuto aqui vale para o seu próximo cliente.
+> 
+> [LINK DA SALA]
+
+### 21h00 · Ao vivo 10
+
+![grp_2100](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_2100.jpg)
+
+> Quem está comigo, fica até o fim.
+> 
+> No final eu te mostro o próximo passo para quem quer aplicar o que eu mostrei hoje.
+> 
+> Ainda dá tempo: [LINK DA SALA]
 
 ### No pitch · G8 · PENDENTE
 
