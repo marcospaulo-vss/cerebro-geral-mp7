@@ -6,7 +6,7 @@
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const [fotos, saida, filtro] = process.argv.slice(2);
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-fs.mkdirSync(saida, { recursive: true });
+if (require.main === module) fs.mkdirSync(saida, { recursive: true });
 
 const ACE = 'ACELERA HOLDING', PRE = 'HOLDING MASTERS';
 const HOJE = { h1: 'Hoje,', em: '19h30.' };
@@ -81,7 +81,7 @@ html,body{width:1080px;height:1350px;overflow:hidden;background:#1B1E23;font-fam
 .tag{font-weight:600;font-size:19px;letter-spacing:3px;color:#F08A2C;text-align:right;max-width:280px;line-height:1.45;background:rgba(27,30,35,.7);padding:4px 0 4px 10px}
 .bloco{position:absolute;left:84px;top:330px;width:560px}
 .label{font-weight:600;font-size:21px;letter-spacing:4px;color:#a9aeb6}
-h1{margin-top:22px;font-family:'IBM Plex Serif',serif;font-weight:700;font-size:${p.h1.length < 10 ? 112 : 80}px;line-height:1.05;letter-spacing:-1px;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+h1{margin-top:22px;font-family:'IBM Plex Serif',serif;font-weight:700;font-size:${p.size || (p.h1.length < 10 ? 112 : 80)}px;line-height:1.05;letter-spacing:-1px;text-shadow:0 2px 18px rgba(0,0,0,.45)}
 h1 em{display:block;font-style:normal;color:#F08A2C}
 .apoio{margin-top:34px;font-size:34px;line-height:1.38;max-width:540px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
 .quando{position:absolute;left:84px;bottom:262px;display:flex;border:2px solid #3a3f47;border-radius:14px;overflow:hidden;background:rgba(27,30,35,.85)}
@@ -122,7 +122,8 @@ h1 em{display:block;font-style:normal;color:#E8700A}
 <div class="rod">Reunião com o Prof. Marcio Carvalho de Sá. Confira as informações na mensagem abaixo.</div></div>
 </body></html>`;
 
-for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo')) {
+// Renderiza uma peça (HTML → PNG) na pasta de saída; usado também por gera-grupo.js.
+function render(p, fotos, saida) {
   if (p.foto) fs.copyFileSync(path.join(fotos, p.foto), path.join(saida, p.foto));
   const f = path.join(saida, p.id + '.html');
   fs.writeFileSync(f, p.estilo === 'rosto' ? rosto(p) : comunicado(p));
@@ -131,3 +132,8 @@ for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/
     '--virtual-time-budget=10000', '--screenshot=' + out, 'file://' + f], { stdio: 'ignore' });
   console.log(path.basename(out), fs.statSync(out).size);
 }
+module.exports = { render };
+
+if (require.main === module)
+  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo'))
+    render(p, fotos, saida);

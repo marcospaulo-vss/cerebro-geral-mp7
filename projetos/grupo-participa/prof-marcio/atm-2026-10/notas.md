@@ -65,6 +65,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 14h00 | E-mail | "Hoje, 19h30: o acesso está aqui" (3593, 3597, 3601) | 8.610 enviados | FEITO | MÉDIA |
 | 14h20 | Organização | Aba NOTAS na planilha; projeto movido para `projetos/grupo-participa/prof-marcio/atm-2026-10/` | catálogos de copy gerados da Infobip e do AC | FEITO | MÉDIA |
 | 15h50 | Grupo | Copy do grupo refeita com Érico (comunidade do evento, estrutura do aviso, notificação com lógica) e Ladeira (confirmação de presença, D-0, papel e caneta): grupo fechado, só o admin, 1ª pessoa, confirmação por reação | [[projetos/grupo-participa/prof-marcio/atm-2026-10/copy/grupo/grupo\|grupo.md]] | A APROVAR | ALTA |
+| 16h15 | Grupo | 15 artes do grupo (uma por copy + sequência de 10 em 10 min, 18h00 a 19h50) e roteiro mensagem a mensagem | copy/grupo/grupo.md · pecas/artes/grupo/ | A APROVAR | ALTA |
 | 18h30 | E-mail | "Daqui a 1 hora eu entro ao vivo" (3594, 3598, 3602) | — | AGENDADO | MÉDIA |
 | 19h30 | E-mail | "Começou. Ainda dá tempo" (3595, 3599, 3603) | — | AGENDADO | MÉDIA |
 

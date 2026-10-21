@@ -52,30 +52,193 @@ Regras da base do Marcio que valem aqui: "Marcio" sem acento; nunca prometer gra
 | 19h30 | 🔴 AO VIVO AGORA · Holding de 3 células | Estou ao vivo agora: [LINK DA SALA] |
 | fim da live | Holding de 3 células · reunião 21/10 | A definir com a data do repitch. |
 
-**Mensagem fixada (agora, 16h):**
+## Roteiro do grupo, mensagem a mensagem
+
+Cada mensagem vai **com a imagem** (CTA para a live na faixa de baixo). Das 18h00 às 19h50, **uma a cada 10 minutos**. Todas na 1ª pessoa do Marcio, 3 parágrafos. Folha com todas as artes: `pecas/artes/grupo/` (gerador `pecas/fonte/gera-grupo.js`).
+
+| Hora | Peça | Função | Imagem |
+|---|---|---|---|
+| 16h00 | Fixada | Mensagem fixada (Érico: regras e agenda) | [grp_fixada](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_fixada.jpg) |
+| 16h05 | G1 | Confirmar presença (Ladeira) | [grp_g1](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g1.jpg) |
+| 17h00 | G2 | Benefício + compromisso | [grp_g2](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g2.jpg) |
+| 17h30 | G3 (áudio, opcional) | Proximidade | áudio |
+| 18h00 | 10 em 10 · 1 | A notícia | [grp_1800](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1800.jpg) |
+| 18h10 | 10 em 10 · 2 | A pergunta | [grp_1810](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1810.jpg) |
+| 18h20 | 10 em 10 · 3 | O risco do modelo pronto (bordão do Marcio) | [grp_1820](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1820.jpg) |
+| 18h30 | 10 em 10 · 4 (G4, troca o nome) | Falta 1 hora | [grp_1830](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1830.jpg) |
+| 18h40 | 10 em 10 · 5 | O cliente vai perguntar | [grp_1840](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1840.jpg) |
+| 18h50 | 10 em 10 · 6 | Técnica e venda (bordão do Marcio) | [grp_1850](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1850.jpg) |
+| 19h00 | 10 em 10 · 7 | Compromisso (Ladeira) | [grp_1900](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1900.jpg) |
+| 19h10 | 10 em 10 · 8 | Método (bordão) | [grp_1910](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1910.jpg) |
+| 19h20 | 10 em 10 · 9 (G5, troca nome e descrição, marcar todos) | Sala aberta | [grp_1920](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1920.jpg) |
+| 19h30 | 10 em 10 · 10 (G6, troca o nome, marcar todos) | Notificação com lógica (Érico) | [grp_1930](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1930.jpg) |
+| 19h40 | 10 em 10 · 11 (G7) | Quem não chegou | [grp_1940](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1940.jpg) |
+| 19h50 | 10 em 10 · 12 | Cadê você (Érico) | [grp_1950](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1950.jpg) |
+
+### 16h00 · Fixada
+
+![grp_fixada](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_fixada.jpg)
 
 > Olha só, seja bem-vindo. Este é o grupo da nossa reunião de hoje, quarta-feira, 21/10, às 19h30 (horário de Brasília). É um grupo fechado: só eu escrevo aqui, para nada importante se perder no meio da conversa.
->
+> 
 > Às 19h20 eu solto aqui o link da sala. Às 19h30 em ponto eu começo e te mostro o que mudou na Holding de 3 células e o que acontece com as estruturas que você já entregou.
->
+> 
 > Um cuidado: eu só falo com você por este grupo e pelos canais oficiais. Se alguém te chamar no privado em meu nome oferecendo qualquer coisa, não clique.
->
+> 
 > Forte abraço,
 > Prof. Marcio
 
-## Mensagens (voz do Marcio, 1ª pessoa, 3 parágrafos)
+### 16h05 · G1
 
-| Peça | Quando | Função (Érico / Ladeira) | Texto |
-|---|---|---|---|
-| **G1** | agora (16h) | Confirmar presença | Hoje, 21/10, às 19h30 (horário de Brasília), eu entro ao vivo com você.<br><br>A verdade é que a Holding de 3 células mudou, e quem estrutura holding precisa entender isso antes que o cliente pergunte. Eu preparei essa reunião pensando em você.<br><br>Preciso saber quem vai estar comigo para me programar. Se você vai, reage com 👍 nesta mensagem. |
-| **G2** | 17h | Benefício + compromisso | Faltam duas horas e meia. Às 19h30 eu começo.<br><br>Olha só: holding montada no modelo antigo é como casa feita com a planta antiga. Continua de pé, mas você precisa saber o que mudou antes de construir a próxima. Hoje eu te mostro o que mudou, por que mudou e o que fazer com as estruturas que você já entregou.<br><br>Separa papel, caneta e um lugar sem interrupção. Holding familiar é método, não é improviso. |
-| **G3 áudio** (opcional) | 18h | Proximidade + objeção antecipada | Áudio do Marcio, até 1 minuto: "Olha só… a 3 células saiu do Sistema. 'Ah, Marcio, mas isso muda a estrutura que eu já entreguei?' A verdade é que eu não vou responder agora. Hoje, 19h30, você vai ver. Traz a sua dúvida. Forte abraço." |
-| **G4** | 18h30 (troca o nome) | Falta 1 hora | Falta 1 hora. Às 19h30 (horário de Brasília) eu entro ao vivo.<br><br>Vou direto ao ponto, sem juridiquês: o que mudou, por que mudou e como fica o seu trabalho daqui para frente.<br><br>Às 19h20 o link da sala chega aqui neste grupo. Fica de olho. |
-| **G5** | 19h20 (troca nome e descrição; marcar todos) | Sala aberta | A sala está aberta. Começo às 19h30 em ponto.<br><br>Entra agora para pegar desde o primeiro minuto, porque o começo explica todo o resto.<br><br>[LINK DA SALA] |
-| **G6** | 19h30 (troca o nome; marcar todos) | Notificação com lógica | Comecei. Estou ao vivo agora.<br><br>O que eu vou mostrar hoje só faz sentido para quem está aqui comigo. Ao vivo, eu respondo a sua dúvida na hora.<br><br>Entra: [LINK DA SALA] |
-| **G7** | 19h45 | Quem não chegou | Já estou mostrando o que mudou na Holding de 3 células.<br><br>A parte que mais importa para quem já entregou estrutura para cliente ainda vem. Não deixa para depois: depois vira nunca.<br><br>Ainda dá tempo: [LINK DA SALA] |
-| **G8** | no pitch | Oferta com link | PENDENTE. A oferta da live, segundo a concepção no GP Operações, é a **Implementação Assistida**; falta o texto aprovado, o valor e o link do checkout. Formato: o que eu acabei de abrir · o que está incluído · link. Garantia sempre como adicional ao direito de arrependimento (art. 49 do CDC). |
-| **G9** | fim da live | Fechar o dia | PENDENTE: agradecimento + próximo passo, assinado "Forte abraço, Prof. Marcio". Sem prometer gravação ou replay. A concepção no GP prevê novas lives em 22/10 às 19h30 e 23/10 às 17h (a confirmar). |
+![grp_g1](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g1.jpg)
+
+> Hoje, 21/10, às 19h30 (horário de Brasília), eu entro ao vivo com você.
+> 
+> A verdade é que a Holding de 3 células mudou, e quem estrutura holding precisa entender isso antes que o cliente pergunte. Eu preparei essa reunião pensando em você.
+> 
+> Preciso saber quem vai estar comigo para me programar. Se você vai, reage com 👍 nesta mensagem.
+
+### 17h00 · G2
+
+![grp_g2](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_g2.jpg)
+
+> Faltam duas horas e meia. Às 19h30 eu começo.
+> 
+> Olha só: holding montada no modelo antigo é como casa feita com a planta antiga. Continua de pé, mas você precisa saber o que mudou antes de construir a próxima. Hoje eu te mostro o que mudou, por que mudou e o que fazer com as estruturas que você já entregou.
+> 
+> Separa papel, caneta e um lugar sem interrupção. Holding familiar é método, não é improviso.
+
+### 17h30 · G3 (áudio, opcional)
+
+> Áudio do Marcio, até 1 minuto: "Olha só… a 3 células saiu do Sistema. 'Ah, Marcio, mas isso muda a estrutura que eu já entreguei?' A verdade é que eu não vou responder agora. Hoje, 19h30, você vai ver. Traz a sua dúvida. Forte abraço."
+
+### 18h00 · 10 em 10 · 1
+
+![grp_1800](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1800.jpg)
+
+> Olha só: a Holding de 3 células passou a ser montada sem conexão do Sistema.
+> 
+> Isso não é detalhe técnico. Muda a forma de estruturar as próximas, e quem não souber vai continuar entregando o desenho antigo.
+> 
+> Às 19h30 eu explico ao vivo. O link chega aqui às 19h20.
+
+### 18h10 · 10 em 10 · 2
+
+![grp_1810](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1810.jpg)
+
+> Presta atenção nesta pergunta: e as holdings que você já entregou no modelo anterior?
+> 
+> Tem quem vá dizer que nada muda. Tem quem vá querer refazer tudo. A verdade é que nenhum dos dois caminhos serve sem método.
+> 
+> Hoje, às 19h30, eu te mostro o que fazer com cada uma.
+
+### 18h20 · 10 em 10 · 3
+
+![grp_1820](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1820.jpg)
+
+> Modelo pronto da internet é entregar uma bomba com CNPJ para o seu cliente.
+> 
+> O cliente confia em você para proteger o patrimônio da família. Ele não sabe se o desenho está atualizado. Quem precisa saber é você.
+> 
+> Às 19h30 eu mostro, ao vivo, o que mudou no desenho.
+
+### 18h30 · 10 em 10 · 4 (G4, troca o nome)
+
+![grp_1830](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1830.jpg)
+
+> Falta 1 hora. Às 19h30 (horário de Brasília) eu entro ao vivo.
+> 
+> Vou direto ao ponto, sem juridiquês: o que mudou, por que mudou e como fica o seu trabalho daqui para frente.
+> 
+> Às 19h20 o link da sala chega aqui neste grupo. Fica de olho.
+
+### 18h40 · 10 em 10 · 5
+
+![grp_1840](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1840.jpg)
+
+> O seu cliente vai ouvir falar dessa mudança. É melhor que ouça de você.
+> 
+> E que você já saiba responder: o que mudou, por que mudou e o que acontece com a estrutura dele.
+> 
+> Daqui a 50 minutos eu te dou essa resposta. O link chega aqui às 19h20.
+
+### 18h50 · 10 em 10 · 6
+
+![grp_1850](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1850.jpg)
+
+> A proposta pode estar tecnicamente certa, mas comercialmente morta.
+> 
+> Não adianta saber a técnica nova se você não sabe explicar para a família, sem juridiquês. Hoje eu falo das duas coisas.
+> 
+> Faltam 40 minutos. Fica de olho aqui no grupo.
+
+### 19h00 · 10 em 10 · 7
+
+![grp_1900](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1900.jpg)
+
+> Faltam 30 minutos.
+> 
+> Separa papel e caneta. Eu vou passar pelo que mudou passo a passo, e você vai querer anotar para aplicar no próximo cliente.
+> 
+> Às 19h20 o link da sala chega aqui.
+
+### 19h10 · 10 em 10 · 8
+
+![grp_1910](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1910.jpg)
+
+> Holding familiar é método, não é improviso.
+> 
+> E método se atualiza. Quem parou no modelo anterior está improvisando sem perceber. Hoje eu te mostro onde.
+> 
+> Daqui a 10 minutos a sala abre. Fica aqui.
+
+### 19h20 · 10 em 10 · 9 (G5, troca nome e descrição, marcar todos)
+
+![grp_1920](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1920.jpg)
+
+> A sala está aberta. Começo às 19h30 em ponto.
+> 
+> Entra agora para pegar desde o primeiro minuto, porque o começo explica todo o resto.
+> 
+> [LINK DA SALA]
+
+### 19h30 · 10 em 10 · 10 (G6, troca o nome, marcar todos)
+
+![grp_1930](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1930.jpg)
+
+> Comecei. Estou ao vivo agora.
+> 
+> O que eu vou mostrar hoje só faz sentido para quem está aqui comigo. Ao vivo, eu respondo a sua dúvida na hora.
+> 
+> Entra: [LINK DA SALA]
+
+### 19h40 · 10 em 10 · 11 (G7)
+
+![grp_1940](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1940.jpg)
+
+> Já estou mostrando o que mudou na Holding de 3 células.
+> 
+> A parte que mais importa para quem já entregou estrutura para cliente ainda vem. Não deixa para depois: depois vira nunca.
+> 
+> Ainda dá tempo: [LINK DA SALA]
+
+### 19h50 · 10 em 10 · 12
+
+![grp_1950](https://gist.githubusercontent.com/marcospaulo-vss/7825241ec740ef3f1ca4a2026f15e5d7/raw/grp_1950.jpg)
+
+> Cadê você? Já estou ao vivo há 20 minutos.
+> 
+> Agora eu entro na parte das estruturas que você já entregou. É a parte que mais importa para o seu trabalho com os clientes.
+> 
+> Entra: [LINK DA SALA]
+
+### No pitch · G8 · PENDENTE
+
+A oferta da live, segundo a concepção no GP Operações, é a **Implementação Assistida**; falta o texto aprovado, o valor e o link do checkout. Formato: o que eu acabei de abrir · o que está incluído · link. Garantia sempre como adicional ao direito de arrependimento (art. 49 do CDC). Arte a fazer quando a oferta chegar.
+
+### Fim da live · G9 · PENDENTE
+
+Agradecimento + próximo passo, assinado "Forte abraço, Prof. Marcio". Sem prometer gravação ou replay. A concepção no GP prevê novas lives em 22/10 às 19h30 e 23/10 às 17h (a confirmar).
 
 ## Antes de soltar
 
