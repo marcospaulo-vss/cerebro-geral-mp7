@@ -7,7 +7,9 @@ atualizado: 2026-10-21
 
 Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] · outra aba: [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api|API]]. Por lista: imagem do e-mail, assunto e copy embaixo, e o link. Remetente "Prof. Marcio Carvalho de Sá". Gerado por `pecas/fonte/gera-controle.py`.
 
-## Resumo por lista
+**Regra:** quem se inscreveu recebe sempre o link da sala (Zoom); quem não se inscreveu recebe sempre a página de inscrição. O "falta 1 hora" vai para todos (cada público com o seu link); o "ao vivo" vai só para os inscritos.
+
+## FEITO
 
 | Lista | Campanha | Envio | Assunto | Enviados | Status |
 |---|---|---|---|---|---|
@@ -17,20 +19,34 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 | Ex-alunos | 3579 | 20/10 20h30 · E3 véspera | Amanhã, a esta hora, eu já comecei | 5.786 | FEITO |
 | Ex-alunos | 3592 | 21/10 12h03 · é hoje | É hoje, às 19h30 | 5.773 | FEITO |
 | Ex-alunos | 3593 | 21/10 14h00 · acesso na página | Hoje, 19h30: o acesso está aqui | 5.768 | FEITO |
-| Ex-alunos | 3594 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo | — | AGENDADO |
-| Ex-alunos | 3595 | 21/10 19h30 · começou | Começou. Ainda dá tempo | — | AGENDADO |
 | Compradores Acelera | 3576 | 20/10 18h30 · E1 | A Holding de 3 células mudou | 264 | FEITO |
 | Compradores Acelera | 3596 | 21/10 12h03 · é hoje | É hoje, às 19h30 | 264 | FEITO |
 | Compradores Acelera | 3597 | 21/10 14h00 · acesso na página | Hoje, 19h30: o acesso está aqui | 264 | FEITO |
-| Compradores Acelera | 3598 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo | — | AGENDADO |
-| Compradores Acelera | 3599 | 21/10 19h30 · começou | Começou. Ainda dá tempo | — | AGENDADO |
 | Pré-checkout | 3577 | 20/10 18h30 · E1 | A Holding de 3 células mudou | 2.582 | FEITO |
 | Pré-checkout | 3600 | 21/10 12h03 · é hoje | É hoje, às 19h30 | 2.580 | FEITO |
 | Pré-checkout | 3601 | 21/10 14h00 · acesso na página | Hoje, 19h30: o acesso está aqui | 2.578 | FEITO |
-| Pré-checkout | 3602 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo | — | AGENDADO |
-| Pré-checkout | 3603 | 21/10 19h30 · começou | Começou. Ainda dá tempo | — | AGENDADO |
 
-## Ex-alunos · lista 633 (link atm-marcio-4)
+## AGENDADO
+
+| Lista | Campanha | Envio | Assunto | Enviados | Status |
+|---|---|---|---|---|---|
+| Ex-alunos | 3594 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo | — | AGENDADO |
+| Compradores Acelera | 3598 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo | — | AGENDADO |
+| Pré-checkout | 3602 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo | — | AGENDADO |
+| Inscritos | 3618 | 21/10 18h30 · falta 1 hora | Daqui a 1 hora eu entro ao vivo: o link da sala | ~416 | AGENDADO |
+| Inscritos | 3619 | 21/10 19h30 · começou | Começou. Entre na sala | ~416 | AGENDADO |
+
+## SUSPENSO
+
+| Lista | Campanha | Envio | Assunto | Enviados | Status |
+|---|---|---|---|---|---|
+| Ex-alunos | 3595 | 21/10 19h30 · começou | Começou. Ainda dá tempo | — | SUSPENSO (ao vivo só para inscritos) |
+| Compradores Acelera | 3599 | 21/10 19h30 · começou | Começou. Ainda dá tempo | — | SUSPENSO (ao vivo só para inscritos) |
+| Pré-checkout | 3603 | 21/10 19h30 · começou | Começou. Ainda dá tempo | — | SUSPENSO (ao vivo só para inscritos) |
+
+# Peça a peça, por lista
+
+## Ex-alunos · lista 633 (não inscritos: link da página atm-marcio-4)
 
 ### 19/10 20h30 · E1 · campanha 3553 · FEITO
 
@@ -330,7 +346,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 - **Enviados:** —
 - **HTML:** `pecas/emails/hm21_e6_qua-18h30.html`
 
-### 21/10 19h30 · começou · campanha 3595 · AGENDADO
+### 21/10 19h30 · começou · campanha 3595 · SUSPENSO (ao vivo só para inscritos)
 
 **Assunto:** Começou. Ainda dá tempo
 
@@ -368,7 +384,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 - **Enviados:** —
 - **HTML:** `pecas/emails/hm21_e7_qua-19h30.html`
 
-## Compradores Acelera · lista 636 (link atm-marcio-5)
+## Compradores Acelera · lista 636 (não inscritos: página atm-marcio-5)
 
 ### 20/10 18h30 · E1 · campanha 3576 · FEITO
 
@@ -538,7 +554,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 - **Enviados:** —
 - **HTML:** `pecas/emails/atm_ace_e4_qua-18h30.html`
 
-### 21/10 19h30 · começou · campanha 3599 · AGENDADO
+### 21/10 19h30 · começou · campanha 3599 · SUSPENSO (ao vivo só para inscritos)
 
 **Assunto:** Começou. Ainda dá tempo
 
@@ -576,7 +592,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 - **Enviados:** —
 - **HTML:** `pecas/emails/atm_ace_e5_qua-19h30.html`
 
-## Pré-checkout · lista 637 (link atm-marcio-6)
+## Pré-checkout · lista 637 (não inscritos: página atm-marcio-6)
 
 ### 20/10 18h30 · E1 · campanha 3577 · FEITO
 
@@ -746,7 +762,7 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 - **Enviados:** —
 - **HTML:** `pecas/emails/atm_pre_e4_qua-18h30.html`
 
-### 21/10 19h30 · começou · campanha 3603 · AGENDADO
+### 21/10 19h30 · começou · campanha 3603 · SUSPENSO (ao vivo só para inscritos)
 
 **Assunto:** Começou. Ainda dá tempo
 
@@ -783,3 +799,81 @@ Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] �
 - **Link:** https://o.holdingtotal.com.br/atm-marcio-6
 - **Enviados:** —
 - **HTML:** `pecas/emails/atm_pre_e5_qua-19h30.html`
+
+## Inscritos · lista 628 [atm-marcio-2026-10] LEADS (link da sala)
+
+### 21/10 18h30 · falta 1 hora · campanha 3618 · AGENDADO
+
+**Assunto:** Daqui a 1 hora eu entro ao vivo: o link da sala
+
+![atm_insc_e1_qua-18h30](../pecas/emails/prints/atm_insc_e1_qua-18h30.jpg)
+
+> Às 19h30 eu entro ao vivo.
+>
+> Prof. Marcio Carvalho de Sá
+>
+> REUNIÃO AO VIVO · HOLDING DE 3 CÉLULAS
+>
+> FALTA 1 HORA
+>
+> Daqui a 1 hora eu entro ao vivo.
+>
+> %FIRSTNAME%,
+>
+> Às 19h30 (horário de Brasília) começa a reunião sobre a atualização da Holding de 3 células.
+>
+> Sua inscrição está confirmada. O link da sala está no botão abaixo:
+>
+> QUANDO
+>
+> Quarta, 21/10 · 19h30 · horário de Brasília
+>
+> ENTRAR NA SALA →
+>
+> Forte abraço,
+>
+> Prof. Marcio
+>
+> Você recebe este e-mail porque se inscreveu na reunião com o Prof. Marcio. Não quero mais receber.
+
+- **Link:** https://us02web.zoom.us/[link-da-sala]
+- **Enviados:** ~416
+- **HTML:** `pecas/emails/atm_insc_e1_qua-18h30.html`
+
+### 21/10 19h30 · começou · campanha 3619 · AGENDADO
+
+**Assunto:** Começou. Entre na sala
+
+![atm_insc_e2_qua-19h30](../pecas/emails/prints/atm_insc_e2_qua-19h30.jpg)
+
+> Começou agora. Ainda dá tempo de entrar.
+>
+> Prof. Marcio Carvalho de Sá
+>
+> REUNIÃO AO VIVO · HOLDING DE 3 CÉLULAS
+>
+> AO VIVO AGORA
+>
+> Começou. Ainda dá tempo.
+>
+> %FIRSTNAME%,
+>
+> A reunião sobre a Holding de 3 células começou agora.
+>
+> Clique no botão abaixo e entre:
+>
+> QUANDO
+>
+> Quarta, 21/10 · 19h30 · horário de Brasília
+>
+> ENTRAR NA SALA →
+>
+> Forte abraço,
+>
+> Prof. Marcio
+>
+> Você recebe este e-mail porque se inscreveu na reunião com o Prof. Marcio. Não quero mais receber.
+
+- **Link:** https://us02web.zoom.us/[link-da-sala]
+- **Enviados:** ~416
+- **HTML:** `pecas/emails/atm_insc_e2_qua-19h30.html`

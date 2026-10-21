@@ -14,11 +14,10 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 
 | Desde | O quê | Espera | Importância |
 |---|---|---|---|
+| 21/10 18h00 | E-mails de 18h30 para não inscritos (3594, 3598, 3602) vão para as listas 633/636/637 inteiras: os inscritos que estão nelas também recebem a página | ok para tirar os inscritos (segmento) | MÉDIA |
 | 21/10 13h54 | Recuperação do grupo (u1) para os 112 inscritos fora do grupo, ~R$ 9 | ok do Marcos Paulo | ALTA |
-| 21/10 17h40 | L2 "ao vivo": ele pediu 19h00, está agendado 19h30 (o texto diz "começou agora, às 19h30") | confirmar o horário | ALTA |
-| 21/10 17h45 | E-mails de 18h30 e 19h30 ainda levam à página (atm-marcio-4 a 6) e dizem "o link chega no grupo"; trocar o botão pelo Zoom? | ok do Marcos Paulo | MÉDIA |
 | 21/10 | Pitch (Marketing, R$ 0,49) | oferta, valor e link do checkout | ALTA |
-| 21/10 15h50 | Plano do grupo v2 (fixada + G1 a G9, nomes e descrições) | aprovação, quem opera e link da sala | ALTA |
+| 21/10 15h50 | Plano do grupo v2 (fixada + G1 a G9, nomes e descrições) | aprovação e quem opera | ALTA |
 | 21/10 | Transferir a propriedade da planilha para o Victor Hugo | à mão, pela conta jonathan | BAIXA |
 | 20/10 | Página atm.holdingtotal.com.br cita "Time Holding Brasil" | quem edita a página | MÉDIA |
 
@@ -48,28 +47,48 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 
 ## 21/10/2026 (qua) · dia da live, 19h30
 
-| Hora | Canal | Ação | Resultado | Status | Imp. |
+**Regra do dia da live:** quem se inscreveu recebe sempre o link da sala (Zoom); quem não se inscreveu recebe sempre a página de inscrição. O "falta 1 hora" vai para todos, cada público com o seu link; o "ao vivo" vai só para os inscritos. Inscritos = lista 628 do ActiveCampaign + planilha de leads (419 telefones).
+
+### Feitos
+
+| Hora | Canal | Ação | Resultado | Imp. |
+|---|---|---|---|---|
+| 09h28 | API | 18 templates do dia (h1/t1) à Meta | aprovados Utility 09h47; teste R$ 1,60 | MÉDIA |
+| 12h00 | API | H1 "é hoje" (u1), 3 bases, sem inscritos | 9.266 enviados · saldo −R$ 671,64 · **saiu com "Holding Masters"** (ex e pré) | ALTA |
+| 12h03 | E-mail | "É hoje, às 19h30" (3592, 3596, 3600) | 8.617 enviados · **cabeçalho com "Holding Masters"** (ex e pré) | MÉDIA |
+| 13h00 | Regra | Nunca "Holding Masters"; API em 3 parágrafos; Marcio sempre na imagem; sem fundo branco; sem "lembrete" | pedido do Marcos Paulo | ALTA |
+| 13h03 | E-mail | HTML dos e-mails de 14h, 18h30 e 19h30 (ex e pré) corrigido | conferido pela API | ALTA |
+| 13h06 | API | T1 suspenso; 9 templates T2 (3 parágrafos) | aprovados Utility 13h24 | ALTA |
+| 13h14 | API | 8 templates de inscritos (L1/L2), botão variável | aprovados Utility 13h33 | ALTA |
+| 13h37 | API | 4 templates de recuperação do grupo | aprovados Utility 13h54 | ALTA |
+| 13h40 | Drive | Planilha movida para "ATM - Black Friday"; Victor Hugo com edição | propriedade ainda da conta jonathan | BAIXA |
+| 14h00 | API | T2 "acesso na página" (u1), 3 bases, sem 365 inscritos | 9.233 enviados · saldo −R$ 667,96 | ALTA |
+| 14h00 | E-mail | "Hoje, 19h30: o acesso está aqui" (3593, 3597, 3601) | 8.610 enviados | MÉDIA |
+| 14h20 | Organização | Aba NOTAS; projeto em `projetos/grupo-participa/prof-marcio/atm-2026-10/` | catálogos de copy gerados | MÉDIA |
+| 15h50–16h30 | Grupo | Copy e 15 artes do grupo, roteiro v2 (10 em 10 min só depois das 19h30) | [[projetos/grupo-participa/prof-marcio/atm-2026-10/copy/grupo/grupo\|grupo.md]] · a aprovar | ALTA |
+| 17h40 | API | 12 templates de sala com o Zoom no botão (`hm21_sala_l1/l2_u1-u3`, `atm_sala_l1/l2_u1-u3`); arte atm_sala_l1 | u1 aprovados Utility 17h48–17h54; teste no número dele | ALTA |
+| 17h45 | Organização | Controle por lista: [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api\|API]] e [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email\|E-mail]] (feitos, agendados, pendentes; imagem, copy, link) | gerado por `pecas/fonte/gera-controle.py` | MÉDIA |
+| 17h57 | API | Agendamento refeito separando os públicos (o de 17h42 para todos foi cancelado); arte atm_pagina_l1 para não inscritos; teste no número dele | ver Agendados | ALTA |
+| 18h00 | E-mail | Campanhas de inscritos criadas na lista 628 (3618 e 3619, botão Zoom); 19h30 dos não inscritos (3595, 3599, 3603) voltou a rascunho | ao vivo só para inscritos | ALTA |
+
+### Agendados
+
+| Hora | Canal | Público | Peça | Link | Volume |
 |---|---|---|---|---|---|
-| 09h28 | API | 18 templates do dia (h1/t1) à Meta | aprovados Utility 09h47 | FEITO | MÉDIA |
-| 09h48 | API | Teste dos 18 no número do Marcos Paulo | R$ 1,60 | FEITO | BAIXA |
-| 12h00 | API | H1 "é hoje" (u1), 3 bases | 9.266 enviados · saldo −R$ 671,64 · **saiu com "Holding Masters"** (ex e pré) | FEITO | ALTA |
-| 12h03 | E-mail | "É hoje, às 19h30" (3592, 3596, 3600) | 8.617 enviados · **cabeçalho com "Holding Masters"** (ex e pré) | FEITO | MÉDIA |
-| 13h00 | Regra | Nunca "Holding Masters"; API em 3 parágrafos (Ladeira); Marcio sempre na imagem; sem fundo branco; sem "lembrete" | pedido do Marcos Paulo | FEITO | ALTA |
-| 13h03 | E-mail | HTML dos e-mails de 14h, 18h30 e 19h30 (ex e pré) corrigido | conferido pela API | FEITO | ALTA |
-| 13h06 | API | T1 suspenso; 9 templates T2 (3 parágrafos) à Meta | aprovados Utility 13h24; teste no número dele | FEITO | ALTA |
-| 13h14 | API | 8 templates de inscritos (L1/L2), botão variável | aprovados Utility 13h33 | FEITO | ALTA |
-| 13h37 | API | 4 templates de recuperação do grupo | aprovados Utility 13h54; teste no número dele | FEITO | ALTA |
-| 13h40 | Drive | Planilha movida para "ATM - Black Friday"; Victor Hugo com edição | propriedade ainda da conta jonathan | FEITO | BAIXA |
-| 14h00 | API | T2 "acesso na página" (u1), 3 bases, sem 365 inscritos | 9.233 enviados · 6.334 entregues às 14h06 · saldo −R$ 667,96 | FEITO | ALTA |
-| 14h00 | E-mail | "Hoje, 19h30: o acesso está aqui" (3593, 3597, 3601) | 8.610 enviados | FEITO | MÉDIA |
-| 14h20 | Organização | Aba NOTAS na planilha; projeto movido para `projetos/grupo-participa/prof-marcio/atm-2026-10/` | catálogos de copy gerados da Infobip e do AC | FEITO | MÉDIA |
-| 15h50 | Grupo | Copy do grupo refeita com Érico (comunidade do evento, estrutura do aviso, notificação com lógica) e Ladeira (confirmação de presença, D-0, papel e caneta): grupo fechado, só o admin, 1ª pessoa, confirmação por reação | [[projetos/grupo-participa/prof-marcio/atm-2026-10/copy/grupo/grupo\|grupo.md]] | A APROVAR | ALTA |
-| 16h15 | Grupo | 15 artes do grupo (uma por copy + sequência de 10 em 10 min, 18h00 a 19h50) e roteiro mensagem a mensagem | copy/grupo/grupo.md · pecas/artes/grupo/ | A APROVAR | ALTA |
-| 16h30 | Grupo | Roteiro do grupo v2: poucas mensagens antes; de 10 em 10 min só depois das 19h30 (19h30 a 21h00), falando do tema e pedindo reação | copy/grupo/grupo.md · 15 artes refeitas | A APROVAR | ALTA |
-| 17h40 | API | 12 templates de sala com o link do Zoom no botão (`hm21_sala_l1/l2_u1-u3` no 5211, `atm_sala_l1/l2_u1-u3` no 7946); arte nova atm_sala_l1 (sem "sua inscrição"); L2 reaproveita atm_l2 | enviados à Meta como Utility | FEITO | ALTA |
-| 17h42 | API | L1 18h30 e L2 19h30 agendados para todos: 5211 = ex-alunos + inscritos (6.977), 7946 = Acelera + pré-checkout (2.609); só sai se o template estiver APPROVED/UTILITY | ~9.586 por envio, ~R$ 700 cada | AGENDADO | ALTA |
-| 17h45 | Organização | Controle de mensageria por lista: [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api\|API]] e [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email\|E-mail]] (imagem, copy embaixo, link), gerado por `pecas/fonte/gera-controle.py` | padrão para todo projeto | FEITO | MÉDIA |
-| 18h30 | E-mail | "Daqui a 1 hora eu entro ao vivo" (3594, 3598, 3602) | — | AGENDADO | MÉDIA |
-| 19h30 | E-mail | "Começou. Ainda dá tempo" (3595, 3599, 3603) | — | AGENDADO | MÉDIA |
+| 18h30 | API | Inscritos (5211: 341 · 7946: 78) | `hm21_sala_l1_u1` / `atm_sala_l1_u1`, arte atm_sala_l1 | Zoom | 419 |
+| 18h30 | API | Não inscritos: ex-alunos (5211) | `hm21_insc_l1_u2`, arte atm_pagina_l1 | atm-marcio-1 | 6.621 |
+| 18h30 | API | Não inscritos: Acelera (7946) | `atm_insc_l1_u2`, arte atm_pagina_l1 | atm-marcio-2 | 242 |
+| 18h30 | API | Não inscritos: pré-checkout (7946) | `atm_insc_l1_u2`, arte atm_pagina_l1 | atm-marcio-3 | 2.326 |
+| 18h30 | E-mail | Inscritos (lista 628) | 3618 "Daqui a 1 hora eu entro ao vivo: o link da sala" | Zoom | ~416 |
+| 18h30 | E-mail | Não inscritos (listas 633, 636, 637) | 3594, 3598, 3602 "Daqui a 1 hora eu entro ao vivo" | página (atm-marcio-4/5/6) | ~8.600 |
+| 19h30 | API | Só inscritos | `hm21_sala_l2_u1` / `atm_sala_l2_u1`, arte atm_l2 | Zoom | 419 |
+| 19h30 | E-mail | Só inscritos (lista 628) | 3619 "Começou. Entre na sala" | Zoom | ~416 |
+
+### Suspensos
+
+| Hora | Canal | O quê | Por quê |
+|---|---|---|---|
+| 13h06 | API | T1 (tinha "Holding Masters") | trocado pelo T2 |
+| 18h00 | E-mail | 19h30 para não inscritos (3595, 3599, 3603), em rascunho | ao vivo só para inscritos |
 
 **Resumo do dia:** (preencher no fim do dia)

@@ -56,6 +56,9 @@ const pecas = [
   // 21/10 sala (link do Zoom no botão): falta 1 hora para todos, inscritos ou não (o L2 reaproveita atm_l2)
   { id: 'atm_sala_l1', estilo: 'rosto', foto: 'pilar3_foto1.jpg', pos: '30% 30%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'FALTA 1 HORA',
     h1: 'Às 19h30,', em: 'ao vivo.', apoio: 'O link da sala já está no botão abaixo.' },
+  // 21/10 18h30, quem NÃO se inscreveu: falta 1 hora com o botão para a página de inscrição
+  { id: 'atm_pagina_l1', estilo: 'rosto', tema: 'laranja', foto: 'C1.jpg', pos: '60% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'FALTA 1 HORA',
+    h1: 'Falta', em: '1 hora.', apoio: 'Faça sua inscrição na página abaixo e receba o link da sala.' },
   // 21/10 recuperação: inscritos que não entraram no grupo
   { id: 'atm_grupo', estilo: 'rosto', tema: 'laranja', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'IMPORTANTE · HOJE',
     h1: 'Entre no', em: 'grupo.', apoio: 'Sua inscrição está feita, mas o link da sala só chega no grupo, às 19h20.',
@@ -138,5 +141,5 @@ function render(p, fotos, saida) {
 module.exports = { render };
 
 if (require.main === module)
-  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id === 'atm_sala_l1' && filtro === 'sala'))
+  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina'))
     render(p, fotos, saida);

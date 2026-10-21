@@ -7,38 +7,51 @@ atualizado: 2026-10-21
 
 Voltar: [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] · outra aba: [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email|E-mail]]. Por lista: o que cada uma recebeu, na ordem. Imagem, copy embaixo e o link. Gerado por `pecas/fonte/gera-controle.py` (texto puxado da Infobip).
 
-## Resumo por lista
+**Regra:** quem se inscreveu recebe sempre o link da sala (Zoom); quem não se inscreveu recebe sempre a página de inscrição. O "falta 1 hora" vai para todos (cada público com o seu link); o "ao vivo" vai só para os inscritos.
 
-| Lista | Envio | Data | Hora | Template | Enviados | Status |
-|---|---|---|---|---|---|---|
-| Ex-alunos | R1 · a notícia | 19/10 | 20h10 | `hm21_r1_u2` | 6.545 | FEITO |
-| Ex-alunos | R2 · a pauta | 20/10 | 10h46 | `hm21_r2_u1` | 6.774 | FEITO |
-| Ex-alunos | M1 · amanhã, 19h30 | 20/10 | 17h27 | `hm21_m1l_u1` | 6.698 | FEITO |
-| Ex-alunos | H1 · é hoje | 21/10 | 12h00 | `hm21_h1_u1` | 6.667 | FEITO |
-| Ex-alunos | T2 · acesso na página | 21/10 | 14h00 | `hm21_t2_u1` | 6.648 | FEITO |
-| Ex-alunos | L1 · falta 1 hora (todos) | 21/10 | 18h30 | `hm21_sala_l1_u1` | 6.977 | AGENDADO |
-| Ex-alunos | L2 · ao vivo (todos) | 21/10 | 19h30 | `hm21_sala_l2_u1` | 6.977 | AGENDADO |
-| Compradores Acelera | Convite 1 | 20/10 | 17h27 | `atm_ace_c2_u1` | 276 | FEITO |
-| Compradores Acelera | Convite 2 | 20/10 | 20h21 | `atm_ace_c3_u1` | 264 | FEITO |
-| Compradores Acelera | H1 · é hoje | 21/10 | 12h00 | `atm_ace_h1_u1` | 253 | FEITO |
-| Compradores Acelera | T2 · acesso na página | 21/10 | 14h00 | `atm_ace_t2_u1` | 245 | FEITO |
-| Compradores Acelera | L1 · falta 1 hora (todos) | 21/10 | 18h30 | `atm_sala_l1_u1` | 2.609 com o pré-checkout | AGENDADO |
-| Compradores Acelera | L2 · ao vivo (todos) | 21/10 | 19h30 | `atm_sala_l2_u1` | 2.609 com o pré-checkout | AGENDADO |
-| Pré-checkout | Convite 1 · A | 20/10 | 17h27 | `atm_pre_c2_u1` | 1.539 | FEITO |
-| Pré-checkout | Convite 1 · B | 20/10 | 17h29 | `atm_pre_c2_u1` | 1.540 | FEITO |
-| Pré-checkout | Convite 2 · A | 20/10 | 20h21 | `atm_pre_c3_u1` | 1.181 | FEITO |
-| Pré-checkout | Convite 2 · B | 20/10 | 20h23 | `atm_pre_c3_u1` | 1.185 | FEITO |
-| Pré-checkout | H1 · A | 21/10 | 12h00 | `atm_pre_h1_u1` | 1.174 | FEITO |
-| Pré-checkout | H1 · B | 21/10 | 12h00 | `atm_pre_h1_u1` | 1.172 | FEITO |
-| Pré-checkout | T2 · A | 21/10 | 14h00 | `atm_pre_t2_u1` | 1.171 | FEITO |
-| Pré-checkout | T2 · B | 21/10 | 14h00 | `atm_pre_t2_u1` | 1.169 | FEITO |
-| Pré-checkout | L1 · falta 1 hora (todos) | 21/10 | 18h30 | `atm_sala_l1_u1` | 2.609 com o Acelera | AGENDADO |
-| Pré-checkout | L2 · ao vivo (todos) | 21/10 | 19h30 | `atm_sala_l2_u1` | 2.609 com o Acelera | AGENDADO |
-| Inscritos fora do grupo (recuperação) | Entre no grupo | 21/10 | — | `hm21_grupo_u1` | 112 | PENDENTE (ok do Marcos Paulo) |
+## FEITO
 
-## Ex-alunos
+| Lista | Envio | Data | Hora | Template | Link | Enviados | Status |
+|---|---|---|---|---|---|---|---|
+| Ex-alunos (não inscritos) | R1 · a notícia | 19/10 | 20h10 | `hm21_r1_u2` | infobip21 | 6.545 | FEITO |
+| Ex-alunos (não inscritos) | R2 · a pauta | 20/10 | 10h46 | `hm21_r2_u1` | infobip21 | 6.774 | FEITO |
+| Ex-alunos (não inscritos) | M1 · amanhã, 19h30 | 20/10 | 17h27 | `hm21_m1l_u1` | atm-marcio-1 | 6.698 | FEITO |
+| Ex-alunos (não inscritos) | H1 · é hoje | 21/10 | 12h00 | `hm21_h1_u1` | atm-marcio-1 | 6.667 | FEITO |
+| Ex-alunos (não inscritos) | T2 · acesso na página | 21/10 | 14h00 | `hm21_t2_u1` | atm-marcio-1 | 6.648 | FEITO |
+| Compradores Acelera (não inscritos) | Convite 1 | 20/10 | 17h27 | `atm_ace_c2_u1` | atm-marcio-2 | 276 | FEITO |
+| Compradores Acelera (não inscritos) | Convite 2 | 20/10 | 20h21 | `atm_ace_c3_u1` | atm-marcio-2 | 264 | FEITO |
+| Compradores Acelera (não inscritos) | H1 · é hoje | 21/10 | 12h00 | `atm_ace_h1_u1` | atm-marcio-2 | 253 | FEITO |
+| Compradores Acelera (não inscritos) | T2 · acesso na página | 21/10 | 14h00 | `atm_ace_t2_u1` | atm-marcio-2 | 245 | FEITO |
+| Pré-checkout (não inscritos) | Convite 1 · A | 20/10 | 17h27 | `atm_pre_c2_u1` | atm-marcio-3 | 1.539 | FEITO |
+| Pré-checkout (não inscritos) | Convite 1 · B | 20/10 | 17h29 | `atm_pre_c2_u1` | atm-marcio-3 | 1.540 | FEITO |
+| Pré-checkout (não inscritos) | Convite 2 · A | 20/10 | 20h21 | `atm_pre_c3_u1` | atm-marcio-3 | 1.181 | FEITO |
+| Pré-checkout (não inscritos) | Convite 2 · B | 20/10 | 20h23 | `atm_pre_c3_u1` | atm-marcio-3 | 1.185 | FEITO |
+| Pré-checkout (não inscritos) | H1 · A | 21/10 | 12h00 | `atm_pre_h1_u1` | atm-marcio-3 | 1.174 | FEITO |
+| Pré-checkout (não inscritos) | H1 · B | 21/10 | 12h00 | `atm_pre_h1_u1` | atm-marcio-3 | 1.172 | FEITO |
+| Pré-checkout (não inscritos) | T2 · A | 21/10 | 14h00 | `atm_pre_t2_u1` | atm-marcio-3 | 1.171 | FEITO |
+| Pré-checkout (não inscritos) | T2 · B | 21/10 | 14h00 | `atm_pre_t2_u1` | atm-marcio-3 | 1.169 | FEITO |
 
-Origem: Infobip final 5211 · tag HT ATM - 19.10 - DISPAROS (+ inscritos nas peças de sala).
+## AGENDADO
+
+| Lista | Envio | Data | Hora | Template | Link | Enviados | Status |
+|---|---|---|---|---|---|---|---|
+| Ex-alunos (não inscritos) | L1 · falta 1 hora · página de inscrição | 21/10 | 18h30 | `hm21_insc_l1_u2` | atm-marcio-1 | 6.621 | AGENDADO |
+| Compradores Acelera (não inscritos) | L1 · falta 1 hora · página de inscrição | 21/10 | 18h30 | `atm_insc_l1_u2` | atm-marcio-2 | 242 | AGENDADO |
+| Pré-checkout (não inscritos) | L1 · falta 1 hora · página de inscrição | 21/10 | 18h30 | `atm_insc_l1_u2` | atm-marcio-3 | 2.326 | AGENDADO |
+| Inscritos (lista 628 do ActiveCampaign + planilha de leads) | L1 · falta 1 hora · link da sala | 21/10 | 18h30 | `hm21_sala_l1_u1 / atm_sala_l1_u1` | Zoom | 419 | AGENDADO |
+| Inscritos (lista 628 do ActiveCampaign + planilha de leads) | L2 · ao vivo · link da sala (só inscritos) | 21/10 | 19h30 | `hm21_sala_l2_u1 / atm_sala_l2_u1` | Zoom | 419 | AGENDADO |
+
+## PENDENTE
+
+| Lista | Envio | Data | Hora | Template | Link | Enviados | Status |
+|---|---|---|---|---|---|---|---|
+| Inscritos fora do grupo (recuperação) | Entre no grupo | 21/10 | — | `hm21_grupo_u1` | https://sndflw.com/i/9NLbrUkpDQ1gTdcne7tX | 112 | PENDENTE (ok do Marcos Paulo) |
+
+# Peça a peça, por lista
+
+## Ex-alunos (não inscritos)
+
+Origem: Infobip final 5211 · tag HT ATM - 19.10 - DISPAROS, sem os inscritos.
 
 ### 19/10 · 20h10 · R1 · a notícia · FEITO
 
@@ -94,35 +107,21 @@ Origem: Infobip final 5211 · tag HT ATM - 19.10 - DISPAROS (+ inscritos nas pe�
 - **Link:** https://o.holdingtotal.com.br/atm-marcio-1
 - **Enviados:** 6.648
 
-### 21/10 · 18h30 · L1 · falta 1 hora (todos) · AGENDADO
+### 21/10 · 18h30 · L1 · falta 1 hora · página de inscrição · AGENDADO
 
-![atm_sala_l1.jpg](../pecas/artes/atm_sala_l1.jpg)
+![atm_pagina_l1.jpg](../pecas/artes/atm_pagina_l1.jpg)
 
-> Falta 1 hora: a reunião ao vivo sobre a Holding de 3 células começa hoje, 21/10, às 19h30 (horário de Brasília).
+> Falta 1 hora para a reunião de hoje, 21/10, às 19h30 (horário de Brasília).
 >
-> O Prof. Marcio Carvalho de Sá vai mostrar o que mudou no método e como fica a estruturação das próximas holdings.
+> Tema: a atualização da Holding de 3 células, com o Prof. Marcio Carvalho de Sá.
 >
-> O link da sala já está no botão abaixo.
+> Confira o acesso pelo botão abaixo.
 
-- **Template:** `hm21_sala_l1_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
-- **Link:** sala no Zoom (link completo, com senha, no botão "Entrar na sala"; fica na aba API da planilha)
-- **Enviados:** 6.977
+- **Template:** `hm21_insc_l1_u2` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Ver detalhes · Sair
+- **Link:** https://o.holdingtotal.com.br/atm-marcio-1
+- **Enviados:** 6.621
 
-### 21/10 · 19h30 · L2 · ao vivo (todos) · AGENDADO
-
-![atm_l2.jpg](../pecas/artes/atm_l2.jpg)
-
-> A reunião sobre a Holding de 3 células começou agora, às 19h30 (horário de Brasília).
->
-> O Prof. Marcio Carvalho de Sá já está ao vivo na sala.
->
-> Acesse pelo botão abaixo.
-
-- **Template:** `hm21_sala_l2_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
-- **Link:** sala no Zoom (link completo, com senha, no botão "Entrar na sala"; fica na aba API da planilha)
-- **Enviados:** 6.977
-
-## Compradores Acelera
+## Compradores Acelera (não inscritos)
 
 Origem: Infobip final 7946 · tag ATM MARCIO - 10.26 - COMPRADORES ACELERA_v2.
 
@@ -170,35 +169,21 @@ Origem: Infobip final 7946 · tag ATM MARCIO - 10.26 - COMPRADORES ACELERA_v2.
 - **Link:** https://o.holdingtotal.com.br/atm-marcio-2
 - **Enviados:** 245
 
-### 21/10 · 18h30 · L1 · falta 1 hora (todos) · AGENDADO
+### 21/10 · 18h30 · L1 · falta 1 hora · página de inscrição · AGENDADO
 
-![atm_sala_l1.jpg](../pecas/artes/atm_sala_l1.jpg)
+![atm_pagina_l1.jpg](../pecas/artes/atm_pagina_l1.jpg)
 
-> Falta 1 hora: a reunião ao vivo sobre a Holding de 3 células começa hoje, 21/10, às 19h30 (horário de Brasília).
+> Falta 1 hora para a reunião de hoje, 21/10, às 19h30 (horário de Brasília).
 >
-> O Prof. Marcio Carvalho de Sá vai mostrar o que mudou no método e como fica a estruturação das próximas holdings.
+> Tema: a atualização da Holding de 3 células, com o Prof. Marcio Carvalho de Sá.
 >
-> O link da sala já está no botão abaixo.
+> Confira o acesso pelo botão abaixo.
 
-- **Template:** `atm_sala_l1_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
-- **Link:** sala no Zoom (link completo, com senha, no botão "Entrar na sala"; fica na aba API da planilha)
-- **Enviados:** 2.609 com o pré-checkout
+- **Template:** `atm_insc_l1_u2` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Ver detalhes · Sair
+- **Link:** https://o.holdingtotal.com.br/atm-marcio-2
+- **Enviados:** 242
 
-### 21/10 · 19h30 · L2 · ao vivo (todos) · AGENDADO
-
-![atm_l2.jpg](../pecas/artes/atm_l2.jpg)
-
-> A reunião sobre a Holding de 3 células começou agora, às 19h30 (horário de Brasília).
->
-> O Prof. Marcio Carvalho de Sá já está ao vivo na sala.
->
-> Acesse pelo botão abaixo.
-
-- **Template:** `atm_sala_l2_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
-- **Link:** sala no Zoom (link completo, com senha, no botão "Entrar na sala"; fica na aba API da planilha)
-- **Enviados:** 2.609 com o pré-checkout
-
-## Pré-checkout
+## Pré-checkout (não inscritos)
 
 Origem: Infobip final 7946 · tag ATM MARCIO - 10.26 - PRE-CHECKOUT HM_v2 (metades A e B: teste de arte).
 
@@ -290,7 +275,25 @@ Origem: Infobip final 7946 · tag ATM MARCIO - 10.26 - PRE-CHECKOUT HM_v2 (metad
 - **Link:** https://o.holdingtotal.com.br/atm-marcio-3
 - **Enviados:** 1.169
 
-### 21/10 · 18h30 · L1 · falta 1 hora (todos) · AGENDADO
+### 21/10 · 18h30 · L1 · falta 1 hora · página de inscrição · AGENDADO
+
+![atm_pagina_l1.jpg](../pecas/artes/atm_pagina_l1.jpg)
+
+> Falta 1 hora para a reunião de hoje, 21/10, às 19h30 (horário de Brasília).
+>
+> Tema: a atualização da Holding de 3 células, com o Prof. Marcio Carvalho de Sá.
+>
+> Confira o acesso pelo botão abaixo.
+
+- **Template:** `atm_insc_l1_u2` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Ver detalhes · Sair
+- **Link:** https://o.holdingtotal.com.br/atm-marcio-3
+- **Enviados:** 2.326
+
+## Inscritos (lista 628 do ActiveCampaign + planilha de leads)
+
+Origem: recebem sempre o link da sala; ex-alunos pelo 5211 (341), Acelera e pré-checkout pelo 7946 (78).
+
+### 21/10 · 18h30 · L1 · falta 1 hora · link da sala · AGENDADO
 
 ![atm_sala_l1.jpg](../pecas/artes/atm_sala_l1.jpg)
 
@@ -300,11 +303,11 @@ Origem: Infobip final 7946 · tag ATM MARCIO - 10.26 - PRE-CHECKOUT HM_v2 (metad
 >
 > O link da sala já está no botão abaixo.
 
-- **Template:** `atm_sala_l1_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
+- **Template:** `hm21_sala_l1_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
 - **Link:** sala no Zoom (link completo, com senha, no botão "Entrar na sala"; fica na aba API da planilha)
-- **Enviados:** 2.609 com o Acelera
+- **Enviados:** 419
 
-### 21/10 · 19h30 · L2 · ao vivo (todos) · AGENDADO
+### 21/10 · 19h30 · L2 · ao vivo · link da sala (só inscritos) · AGENDADO
 
 ![atm_l2.jpg](../pecas/artes/atm_l2.jpg)
 
@@ -314,9 +317,9 @@ Origem: Infobip final 7946 · tag ATM MARCIO - 10.26 - PRE-CHECKOUT HM_v2 (metad
 >
 > Acesse pelo botão abaixo.
 
-- **Template:** `atm_sala_l2_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
+- **Template:** `hm21_sala_l2_u1` (UTILITY) · rodapé "Para parar de receber mensagens, aperte Sair." · botões: Entrar na sala · Sair
 - **Link:** sala no Zoom (link completo, com senha, no botão "Entrar na sala"; fica na aba API da planilha)
-- **Enviados:** 2.609 com o Acelera
+- **Enviados:** 419
 
 ## Inscritos fora do grupo (recuperação)
 
