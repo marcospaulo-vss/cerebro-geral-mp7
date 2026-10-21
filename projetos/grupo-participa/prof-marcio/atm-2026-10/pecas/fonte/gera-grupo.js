@@ -1,5 +1,5 @@
 // Artes do grupo de WhatsApp do ATM Marcio (live 21/10, 19h30): poucas antes da live e, depois das 19h30, uma a cada 10 minutos.
-// Mesmo layout das artes de API (Marcio à direita, mensagem à esquerda), alternando grafite e laranja; sem fundo branco.
+// Mesmo layout das artes de API (Marcio à direita, mensagem à esquerda), todas em grafite como as de API (o laranja foi reprovado em 21/10); sem fundo branco.
 // Cada arte tem CTA para a live na faixa de baixo. Copies em copy/grupo/grupo.md.
 // Uso: node gera-grupo.js <pasta-de-fotos> <pasta-de-saida>
 const fs = require('fs');
@@ -30,6 +30,6 @@ const pecas = [
   { id: 'grp_2040', tag: 'AO VIVO AGORA', h1: 'Método,', em: 'não improviso.', apoio: 'E método se atualiza.', ...AGORA },
   { id: 'grp_2050', tag: 'AINDA AO VIVO', h1: 'Ainda dá', em: 'tempo.', apoio: 'Se você chegou agora, entra assim mesmo.', ...AGORA },
   { id: 'grp_2100', tag: 'AINDA AO VIVO', h1: 'Fica até', em: 'o fim.', apoio: 'No final eu te mostro o próximo passo.', ...AGORA },
-].map((p, i) => ({ estilo: 'rosto', sub: SUB, tema: i % 2 ? 'laranja' : undefined, foto: FOTOS[i % FOTOS.length][0], pos: FOTOS[i % FOTOS.length][1], ...p }));
+].map((p, i) => ({ estilo: 'rosto', sub: SUB, foto: FOTOS[i % FOTOS.length][0], pos: FOTOS[i % FOTOS.length][1], ...p }));
 
 for (const p of pecas) render(p, fotos, saida);

@@ -64,7 +64,7 @@ const pecas = [
     h1: 'Entre no', em: 'grupo.', apoio: 'Sua inscrição está feita, mas o link da sala só chega no grupo, às 19h20.',
     infoA: 'FALTA 1 PASSO', infoB: 'Toque em "Entrar no grupo", na mensagem abaixo.' },
   // 21/10 18h20, correção do link do grupo: o link vai no texto (a Meta não aceita link do WhatsApp em botão)
-  { id: 'atm_grupo2', estilo: 'rosto', tema: 'laranja', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'LINK CORRIGIDO',
+  { id: 'atm_grupo2g', estilo: 'rosto', foto: 'A1.jpg', pos: '55% 20%', sub: 'HOLDING DE 3 CÉLULAS', tag: 'LINK CORRIGIDO',
     h1: 'Entre no', em: 'grupo.', apoio: 'O link anterior apresentou um problema. O link certo está na mensagem abaixo.',
     infoA: 'FALTA 1 PASSO', infoB: 'Toque no link do grupo, na mensagem abaixo.' },
 ];
@@ -145,5 +145,5 @@ function render(p, fotos, saida) {
 module.exports = { render };
 
 if (require.main === module)
-  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina' || p.id === 'atm_grupo2' && filtro === 'grupo2'))
+  for (const p of pecas.filter(p => !filtro || p.id.startsWith(filtro) || /_[ht]1/.test(p.id) && filtro === 'hoje' || /_t2/.test(p.id) && filtro === 't2' || /^atm_l[12]$/.test(p.id) && filtro === 'live' || p.id === 'atm_grupo' && filtro === 'grupo' || p.id.startsWith('atm_sala_l1') && filtro === 'sala' || p.id === 'atm_pagina_l1' && filtro === 'pagina' || p.id === 'atm_grupo2g' && filtro === 'grupo2'))
     render(p, fotos, saida);

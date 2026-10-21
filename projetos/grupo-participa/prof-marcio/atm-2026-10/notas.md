@@ -71,6 +71,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 18h12 | API | Recuperação do grupo: teste no número dele (link do Sendflow conferido: abre o grupo) | ok | ALTA |
 | 18h13 | API | Recuperação do grupo (`hm21_grupo_u1` / `atm_grupo_u1`) para 160 inscritos fora do grupo (5211: 136 · 7946: 24) | 160 enviados · saldo −R$ 12,56 · **link do Sendflow estava com problema** | ALTA |
 | 18h18 | API | Link do grupo do Sendflow com problema (avisado pelo Marcos Paulo): 2ª rodada das 18h30 cancelada; 4 templates de correção com o link novo no texto (a Meta não aceita link do WhatsApp em botão) | as 160 mensagens das 18h13 não podem ser apagadas | ALTA |
+| 18h25 | Grupo | Artes do grupo (15 `grp_*`) e a da correção refeitas em grafite, no modelo das artes de API: laranja reprovado | gist e `pecas/artes/` atualizados | MÉDIA |
 | 18h00 | E-mail | Campanhas de inscritos criadas na lista 628 (3618 e 3619, botão Zoom); 19h30 dos não inscritos (3595, 3599, 3603) voltou a rascunho | ao vivo só para inscritos | ALTA |
 
 ### Agendados
@@ -83,7 +84,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 18h30 | API | Não inscritos: pré-checkout (7946) | `atm_insc_l1_u2`, arte atm_pagina_l1 | atm-marcio-3 | 2.326 |
 | 18h30 | E-mail | Inscritos (lista 628) | 3618 "Daqui a 1 hora eu entro ao vivo: o link da sala" | Zoom | ~416 |
 | 18h30 | E-mail | Não inscritos (listas 633, 636, 637) | 3594, 3598, 3602 "Daqui a 1 hora eu entro ao vivo" | página (atm-marcio-4/5/6) | ~8.600 |
-| ~18h30 | API | Inscritos fora do grupo: correção do link (assim que a Meta aprovar) | `hm21_grupo2_u*` / `atm_grupo2_u*`, arte atm_grupo2, link do grupo no texto | grupo #5 (chat.whatsapp.com) | 160 |
+| ~18h30 | API | Inscritos fora do grupo: correção do link (assim que a Meta aprovar) | `hm21_grupo2_u*` / `atm_grupo2_u*`, arte atm_grupo2g (grafite), link do grupo no texto | grupo #5 (chat.whatsapp.com) | 160 |
 | 19h30 | API | Só inscritos | `hm21_sala_l2_u1` / `atm_sala_l2_u1`, arte atm_l2 | Zoom | 419 |
 | 19h30 | E-mail | Só inscritos (lista 628) | 3619 "Começou. Entre na sala" | Zoom | ~416 |
 
