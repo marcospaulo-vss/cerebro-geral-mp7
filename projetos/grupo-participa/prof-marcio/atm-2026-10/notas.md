@@ -19,7 +19,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 21/10 13h33 | L2 "ao vivo" (19h30) para inscritos | link curto da sala | ALTA |
 | 21/10 13h45 | "Falta 1 hora" e "ao vivo" para NÃO inscritos (base pequena) | link + comando do Marcos Paulo | MÉDIA |
 | 21/10 | Pitch (Marketing, R$ 0,49) | oferta, valor e link do checkout | ALTA |
-| 21/10 | Plano do grupo (nome, descrição, G1 a G6) | aprovação e quem opera | ALTA |
+| 21/10 15h50 | Plano do grupo v2 (fixada + G1 a G9, nomes e descrições) | aprovação, quem opera e link da sala | ALTA |
 | 21/10 | Transferir a propriedade da planilha para o Victor Hugo | à mão, pela conta jonathan | BAIXA |
 | 20/10 | Página atm.holdingtotal.com.br cita "Time Holding Brasil" | quem edita a página | MÉDIA |
 
@@ -64,6 +64,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 14h00 | API | T2 "acesso na página" (u1), 3 bases, sem 365 inscritos | 9.233 enviados · 6.334 entregues às 14h06 · saldo −R$ 667,96 | FEITO | ALTA |
 | 14h00 | E-mail | "Hoje, 19h30: o acesso está aqui" (3593, 3597, 3601) | 8.610 enviados | FEITO | MÉDIA |
 | 14h20 | Organização | Aba NOTAS na planilha; projeto movido para `projetos/grupo-participa/prof-marcio/atm-2026-10/` | catálogos de copy gerados da Infobip e do AC | FEITO | MÉDIA |
+| 15h50 | Grupo | Copy do grupo refeita com Érico (comunidade do evento, estrutura do aviso, notificação com lógica) e Ladeira (confirmação de presença, D-0, papel e caneta): grupo fechado, só o admin, 1ª pessoa, confirmação por reação | [[projetos/grupo-participa/prof-marcio/atm-2026-10/copy/grupo/grupo\|grupo.md]] | A APROVAR | ALTA |
 | 18h30 | E-mail | "Daqui a 1 hora eu entro ao vivo" (3594, 3598, 3602) | — | AGENDADO | MÉDIA |
 | 19h30 | E-mail | "Começou. Ainda dá tempo" (3595, 3599, 3603) | — | AGENDADO | MÉDIA |
 
