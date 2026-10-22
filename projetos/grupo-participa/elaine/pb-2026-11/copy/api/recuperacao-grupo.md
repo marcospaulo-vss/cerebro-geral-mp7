@@ -16,6 +16,9 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 | Template (versão 2, mais neutra) | `pb_2026_11_rec_grupo_mql_u2` |
 | Tag na Infobip | `[pb-2026-11] REC GRUPO MQL` |
 | bulkId | `pb-2026-11-rec-grupo-mql` |
+| Base geral: templates | `pb_2026_11_rec_grupo_geral_u1` · `pb_2026_11_rec_grupo_geral_u2` (mesmo texto, link `sndflw.com/i/leLpKuo5JJnax63biG07`) |
+| Base geral: tag e bulkId | `[pb-2026-11] REC GRUPO GERAL` · `pb-2026-11-rec-grupo-geral` |
+| Base geral: arte | `imagens/pb_rec_grupo_geral.jpg` ("grupo oficial") |
 
 Infobip 2976, Utilidade, imagem no cabeçalho. Botões: **Entrar no grupo** (link https://sndflw.com/i/patrimonio-brasil) e **Parar mensagens** (resposta rápida com payload `SAIR`: o fluxo do 2976 confirma e guarda o telefone na lista de quem saiu). Sai a versão 1 se voltar Utilidade; se não, a versão 2.
 

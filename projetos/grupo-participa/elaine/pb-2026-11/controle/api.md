@@ -13,7 +13,25 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 | Lista | Envios | Enviados | Custo |
 |---|---|---|---|
 | `[pb-2026-11] REC GRUPO MQL` (MQL da BL2 que não entrou no grupo VIP ou saiu dele) | 1 | 844 | R$ 59,12 |
-| **Total do projeto no 2976** | | **844** | **R$ 59,12** |
+| `[pb-2026-11] REC GRUPO GERAL` (base geral que não entrou no grupo geral ou saiu dele) | 1 | 1.879 | R$ 135,20 |
+| **Total do projeto no 2976** | | **2.723** | **R$ 194,32** |
+
+## 22/10/2026 · 16h35 · Recuperação de grupo · base geral · ENVIADO
+
+![[projetos/grupo-participa/elaine/pb-2026-11/copy/api/imagens/pb_rec_grupo_geral.jpg]]
+
+Copy: [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo|versão 2]] (a Meta aprovou a versão 2 antes da 1)
+
+| | |
+|---|---|
+| Template | `pb_2026_11_rec_grupo_geral_u2` (Utilidade) |
+| bulkId | `pb-2026-11-rec-grupo-geral` |
+| Botões | Entrar no grupo → https://sndflw.com/i/leLpKuo5JJnax63biG07 · Parar mensagens (payload `SAIR`) |
+| Público | planilha `[PATRIMÔNIO BRASIL] LEADS - Recuperação Grupo Geral` (2.381 linhas: 2.240 nunca entraram e 141 saíram). Ficaram de fora 489 telefones inválidos e 5 que já tinham recebido a do VIP: **1.879** |
+| Teste | 1203, antes do envio |
+| Aceitos pela Infobip | 1.879, nenhum recusado |
+| Status às 16h40 | 1.534 entregues (82%) · 156 pendentes · 180 não entregáveis · 9 na blocklist |
+| **Custo** | **R$ 135,20** pelo saldo da Infobip (R$ 14.714,02 antes e R$ 14.578,82 depois), cerca de R$ 0,07 por envio |
 
 ## 22/10/2026 · 16h07 · Recuperação de grupo · ENVIADO
 

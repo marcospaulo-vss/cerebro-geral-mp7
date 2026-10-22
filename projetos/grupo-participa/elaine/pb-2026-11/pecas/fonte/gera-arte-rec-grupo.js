@@ -2,12 +2,13 @@
 // Identidade da página patrimoniobrasil.com.br: fundo creme, linhas e brilho laranja, Archivo,
 // etiqueta de nome com borda laranja, logo refeito em SVG + texto para sair nítido no render 2x.
 // Foto: recorte da Dra. Elaine (referencias/fotos/recortes). Vertical 4:5 (1080x1350).
-// Uso: node gera-arte-rec-grupo.js <pasta-de-saida>
+// Uso: node gera-arte-rec-grupo.js <pasta-de-saida> [vip|geral]
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
-const [saida] = process.argv.slice(2);
+const [saida, base = 'vip'] = process.argv.slice(2);
 const foto = path.resolve(__dirname, '../../../referencias/fotos/recortes/elaine_estudio_sorriso_3.png');
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const id = 'pb_rec_grupo_mql';
+const id = base === 'geral' ? 'pb_rec_grupo_geral' : 'pb_rec_grupo_mql';
+const grupo = base === 'geral' ? 'oficial' : 'VIP';
 
 const simbolo = `<svg viewBox="19.5 11.58 81 96.42" width="54" height="64"><defs><linearGradient id="g" x1="4" y1="60" x2="116" y2="60" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#BC3709"/><stop offset=".29" stop-color="#D65B04"/><stop offset=".75" stop-color="#EC7900"/><stop offset="1" stop-color="#EF7D00"/></linearGradient></defs>
@@ -53,7 +54,7 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:'Archivo',sans-
 <div class="marca">${simbolo}<div><div class="t1">PATRIMÔNIO</div><div class="t2">BRASIL</div></div></div>
 <div class="k">SUA INSCRIÇÃO ESTÁ 98% CONCLUÍDA</div>
 <div class="barra"><i></i></div>
-<div class="h1">Falta só<br>1 passo: <em>entre<br>no grupo VIP</em></div>
+<div class="h1">Falta só<br>1 passo: <em>entre<br>no grupo ${grupo}</em></div>
 <div class="lista">
   <div><span class="c">✓</span><span>É no grupo que eu envio o <b>link das 3 aulas</b></span></div>
   <div><span class="c">✓</span><span>Os <b>materiais</b> de cada dia</span></div>
