@@ -27,8 +27,8 @@ Vence a versão com mais cliques por envio (relatório da campanha de cada camin
 
 ## Estrutura (bem chamativo)
 
-1. Faixa laranja e **arte do topo clicável**: foto dela no escritório, "Falta só 1 passo." e o botão "ENTRAR NO GRUPO" desenhado.
-2. Título: "A sua inscrição está confirmada. *Falta só um passo.*"
+1. Cabeçalho escuro com o nome dela e a **foto pequena num canto** (sem foto grande, pedido de 22/10).
+2. Barra de progresso **"Sua inscrição está 98% concluída"** (Érico) e o título "Falta só 1 passo: *entre no grupo.*"
 3. Texto na voz dela, lembrando quem ela é (a base é antiga):
 
 > Olá, %FIRSTNAME%,
@@ -45,7 +45,7 @@ Vence a versão com mais cliques por envio (relatório da campanha de cada camin
 >
 > Só eu e a minha equipe falamos por lá. Não é grupo de conversa, é o seu canal de acesso ao encontro.
 
-4. Cartão escuro **"Quem vai estar com você"**, com a foto redonda: advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do Carvalho de Sá & Montenegro e apresentadora do Seminário. Frase dela: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
+4. Cartão escuro **"Quem vai estar com você"** (só texto): advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do Carvalho de Sá & Montenegro e apresentadora do Seminário. Frase dela: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
 5. Fecho com o **botão de novo**:
 
 > Lembra do que eu sempre digo? Amar não é só sentir, é agir. É uma noite só, e vale muito você estar comigo ao vivo.

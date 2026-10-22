@@ -47,4 +47,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 08:15 | API | Copy da API com a biografia: nome dela nos templates v1 e v2; biografia completa e a frase dela na Mensagem 1 | FEITO | ALTA |
 | 08:18 | E-mail | E-mail de onboarding v2 em HTML (identidade, foto, voz e biografia dela), em 3 versões de botão A, B e C com `utm_content` por versão | FEITO | ALTA |
 | 08:18 | E-mail | Dividir a automação 630 em 3 caminhos (A, B, C) e subir o HTML novo: não feito, o ActiveCampaign ficou fora do ar (erro 522) das 08h18 às 08h25 | PENDENTE | ALTA |
+| 08:45 | API | Artes v3 clean: inscrição = "Quem é a Dra. Elaine" (foto à direita, biografia à esquerda); grupo = barra 98% + "Falta só 1 passo: entre no grupo" + "Toque no botão Entrar no grupo" (Érico + Ladeira). Mensagem 2 alinhada | FEITO | ALTA |
+| 08:50 | E-mail | E-mail v3: sem foto grande, a Dra. Elaine num canto do cabeçalho, barra 98%, botão A/B/C mantido | FEITO | ALTA |
+| 08:50 | E-mail | Subir no AC: ainda fora do ar (erro 522 desde 08h18) | PENDENTE | ALTA |
 

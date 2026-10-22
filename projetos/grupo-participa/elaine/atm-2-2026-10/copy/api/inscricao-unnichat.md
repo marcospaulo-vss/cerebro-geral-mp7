@@ -16,7 +16,7 @@ Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. R
 
 > **Hora:** 19h30 (confirmada pelo Marcos Paulo em 22/10). A página de captura ainda diz 19h: precisa ser corrigida.
 
-**Artes:** cabeçalho do template `pecas/artes/sem_atm_27_insc.jpg`; Mensagem 2 `pecas/artes/sem_atm_27_grupo.jpg` (geradas por `pecas/fonte/gera-artes.js`, com a foto da Dra. Elaine e a mini biografia na arte; fotos em `elaine/referencias/fotos/`).
+**Artes (v3 clean, 22/10):** cabeçalho do template `pecas/artes/sem_atm_27_insc.jpg` = "Quem é a Dra. Elaine" (foto à direita, biografia à esquerda); Mensagem 2 `pecas/artes/sem_atm_27_grupo.jpg` = "Sua inscrição está 98% concluída. Falta só 1 passo: entre no grupo" (Érico) com um pedido só, "Toque no botão Entrar no grupo" (Ladeira). Gerador `pecas/fonte/gera-artes.js`; fotos em `elaine/referencias/fotos/`.
 
 ## Como o fluxo anda
 
@@ -74,22 +74,18 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 
 ## Passo 3 · Mensagem 2 (grupo + informações)
 
-**Imagem:** foto da Dra. Elaine com o CTA grande no meio: **ENTRAR NO GRUPO**. Arte: `pecas/artes/sem_atm_27_grupo.jpg` (foto + mini biografia).
+**Imagem:** `pecas/artes/sem_atm_27_grupo.jpg` (barra 98% + "Toque no botão Entrar no grupo").
 **Botão de link:** "Entrar no grupo" → `https://sndflw.com/i/sematmout2` (o mesmo da página de obrigado do ATM 2).
 
-> Último passo: entre no grupo oficial da reunião.
+> Sua inscrição está 98% concluída. ✅
+>
+> *Falta só 1 passo: entre no grupo oficial da reunião.*
 >
 > 👉 https://sndflw.com/i/sematmout2
 >
-> *Reunião com os Guardiões do Legado*
-> 📅 Terça-feira, 27/10
-> ⏰ 19h30 (horário de Brasília)
-> 📍 Zoom, com a Dra. Elaine Montenegro
+> O link da Reunião com os Guardiões do Legado (terça-feira, 27/10, às 19h30, horário de Brasília, pelo Zoom) é enviado *somente no grupo*. Quem não entra, não recebe.
 >
-> *Por que entrar no grupo:*
-> • O link do Zoom é enviado somente no grupo, pouco antes de começar. Quem não está no grupo não recebe.
-> • Só a Dra. Elaine e a equipe falam por lá. Não é grupo de conversa.
-> • É no grupo que saem os avisos e os materiais de preparação para a reunião.
+> Só a Dra. Elaine e a equipe falam por lá. Não é grupo de conversa.
 >
 > Toque no botão abaixo para entrar. Leva menos de 30 segundos.
 

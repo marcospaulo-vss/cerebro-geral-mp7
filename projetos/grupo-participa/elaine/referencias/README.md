@@ -13,12 +13,15 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Fotos mandadas pelo 
 | `fotos/elaine_estudio_sorriso_1.jpg` | Estúdio, fundo cinza, blazer preto, sorrindo | Arte vertical com texto à esquerda (template de inscrição) |
 | `fotos/elaine_estudio_sorriso_2.jpg` | Estúdio, blazer preto e blusa rendada, sorrindo | Avatar redondo da biografia |
 | `fotos/elaine_estudio_sorriso_3.jpg` | Estúdio, blazer preto e blusa de cetim, sorrindo | Arte "entre no grupo" |
-| `fotos/elaine_escritorio_escuro.jpg` | Escritório escuro, mão no queixo, séria | Topo de e-mail, peças mais institucionais |
+| `fotos/elaine_escritorio_escuro.jpg` | Escritório escuro, mão no queixo, séria | Peças mais institucionais (ainda não usada) |
 | `fotos/elaine_sala_blazer_azul.jpg` | Sala clara, blazer azul-marinho, séria | Peças de fundo claro (ainda não usada) |
 
 As fotos do escritório e da sala foram geradas por IA (Nano Banana) a partir das de estúdio.
 
 ## Identidade usada nas artes
+
+**v3 clean (22/10, pedido do Marcos Paulo):** poucos elementos e uma ideia por arte. Template de inscrição = "Quem é a Dra. Elaine" (foto à direita, biografia à esquerda). Grupo = "Sua inscrição está 98% concluída. Falta só 1 passo: entre no grupo" (Érico) + um pedido só (Ladeira), sem foto. E-mail sem foto grande: ela só num canto do cabeçalho.
+
 
 - **Molde:** as artes "rosto" do ATM Marcio (`prof-marcio/atm-2026-10/pecas/fonte/gera-bases.js`): foto à direita, mensagem à esquerda, sem fundo branco.
 - **No tom dela:** grafite quente `#221F22` (o fundo do estúdio), laranja `#F07A1A` (a página Guardiões do Legado), creme `#F6EFE6`. Títulos em serifa (IBM Plex Serif, com o itálico laranja), texto em DM Sans.

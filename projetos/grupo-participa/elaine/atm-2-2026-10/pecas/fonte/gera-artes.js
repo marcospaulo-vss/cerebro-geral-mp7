@@ -1,98 +1,80 @@
 // Artes da mensageria do ATM 2 da Dra. Elaine (Reunião com os Guardiões do Legado, ter 27/10/2026, 19h30).
-// Molde: as artes "rosto" do ATM Marcio (foto à direita, mensagem à esquerda, fundo escuro com laranja),
-// no tom dela: mais acolhedor, grafite quente do estúdio, laranja da página Guardiões do Legado.
-// A base é antiga: toda arte leva uma mini biografia para a pessoa lembrar quem é a Dra. Elaine.
-// Bio só com o que está validado (README §3): ~20 anos, OAB Barra, sócia, apresentadora do Seminário.
-// Regras da base: sem holding, blindagem, aula, replay, travessão; sempre dia, hora e onde.
+// v3 (22/10, pedido do Marcos Paulo): clean. Poucos elementos, muito respiro, uma ideia por arte.
+// - insc: "quem é a Dra. Elaine". Foto à direita, biografia à esquerda. A base é antiga e precisa lembrar dela.
+// - grupo: Érico ("Sua inscrição está 98% concluída", falta 1 passo) + Ladeira (um pedido só, instrução explícita
+//   para um público de 50+ que não infere: "toque no botão Entrar no grupo").
+// Bio só com o que está validado (README §3). Sem holding, blindagem, aula, replay, travessão.
 // Uso: node gera-artes.js <pasta-de-saida> [id]   (fotos em ../../../referencias/fotos)
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const [saida, filtro] = process.argv.slice(2);
 const fotos = path.resolve(__dirname, '../../../referencias/fotos');
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
-const BIO = 'Advogada há quase 20 anos, especialista em estruturação patrimonial da família. ' +
-  'Vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra e apresentadora do ' +
-  '<b>Seminário de Estruturação Patrimonial da Família</b>.';
-
 const pecas = [
-  // Cabeçalho do template de inscrição (Unnichat): os botões "Confirmar participação" e "Sair" vêm abaixo da imagem
-  { id: 'sem_atm_27_insc', w: 1080, h: 1350, foto: 'elaine_estudio_sorriso_1.jpg', pos: '50% 8%', tag: 'INSCRIÇÃO REGISTRADA',
-    h1: 'Terça, 27/10,', em: 'às 19h30.', size: 80, apoio: 'O link de acesso à reunião sai <b>somente no grupo oficial</b> do WhatsApp.',
-    cta: 'CONFIRME SUA PARTICIPAÇÃO', ctaSub: 'Toque em "Confirmar participação", na mensagem abaixo' },
-  // Mensagem 2 do fluxo: leva para o grupo
-  { id: 'sem_atm_27_grupo', w: 1080, h: 1350, foto: 'elaine_estudio_sorriso_3.jpg', pos: '50% 8%', tag: 'ÚLTIMO PASSO',
-    h1: 'O link sai', em: 'só no grupo.', apoio: 'Quem não está no grupo <b>não recebe o link</b> da reunião. Leva menos de 30 segundos.',
-    cta: 'ENTRAR NO GRUPO', ctaSub: 'Toque em "Entrar no grupo", na mensagem abaixo' },
-  // Topo do e-mail de onboarding (paisagem, clicável)
-  { id: 'sem_atm_27_email_topo', w: 1200, h: 760, tipo: 'email', foto: 'elaine_escritorio_escuro.jpg', pos: '50% 22%', tag: 'INSCRIÇÃO CONFIRMADA',
-    h1: 'Falta só', em: '1 passo.', apoio: 'O link da reunião de terça, 27/10, às 19h30, sai <b>só no grupo</b> do WhatsApp.',
-    cta: 'ENTRAR NO GRUPO →' },
+  { id: 'sem_atm_27_insc', layout: 'bio', foto: 'elaine_estudio_sorriso_1.jpg' },
+  { id: 'sem_atm_27_grupo', layout: 'passo' },
 ];
 
 const fontes = `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Serif:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">`;
-const cores = `--fundo:#221F22;--fundo2:#2E2A2D;--laranja:#F07A1A;--creme:#F6EFE6;--cinza:#B9B1A8`;
+const base = `*{box-sizing:border-box;margin:0;padding:0}
+:root{--fundo:#262326;--laranja:#F07A1A;--creme:#F6EFE6;--cinza:#ADA59D;--linha:#3D383B}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--fundo);font-family:'DM Sans',sans-serif;color:var(--creme)}
+.top{position:absolute;left:0;top:0;width:100%;height:10px;background:var(--laranja)}`;
 
-const vertical = p => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${fontes}<style>
-*{box-sizing:border-box;margin:0;padding:0}:root{${cores}}
-html,body{width:${p.w}px;height:${p.h}px;overflow:hidden;background:var(--fundo);font-family:'DM Sans',sans-serif;color:var(--creme)}
-.foto{position:absolute;right:-40px;top:0;width:640px;height:980px;background:url('${p.foto}') ${p.pos}/cover no-repeat}
-.fade{position:absolute;right:-40px;top:0;width:640px;height:980px;background:linear-gradient(90deg,var(--fundo) 0%,rgba(34,31,34,.6) 24%,rgba(34,31,34,0) 52%),linear-gradient(0deg,var(--fundo) 0%,rgba(34,31,34,0) 34%)}
-.top{position:absolute;left:0;top:0;width:100%;height:12px;background:var(--laranja)}
-.head{position:absolute;left:72px;right:72px;top:54px;display:flex;justify-content:space-between;align-items:flex-start}
-.quem{font-weight:700;font-size:28px;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-.quem span{display:block;font-weight:500;font-size:16px;letter-spacing:3px;color:var(--cinza);margin-top:6px}
-.tag{font-weight:700;font-size:18px;letter-spacing:3px;color:var(--fundo);background:var(--laranja);padding:8px 14px;border-radius:4px}
-.bloco{position:absolute;left:72px;top:250px;width:520px}
-.label{font-weight:700;font-size:18px;letter-spacing:3px;color:var(--laranja);line-height:1.5}
-h1{margin-top:16px;font-family:'IBM Plex Serif',serif;font-weight:700;font-size:${p.size || 96}px;white-space:nowrap;line-height:1.02;letter-spacing:-1px;text-shadow:0 2px 18px rgba(0,0,0,.5)}
+// Quem é a Dra. Elaine: foto à direita sobre o cinza do estúdio, biografia à esquerda
+const bio = p => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${fontes}<style>${base}
+body{background:linear-gradient(90deg,#262326 0%,#262326 42%,#2E2B2E 100%)}
+.foto{position:absolute;right:-120px;top:60px;width:760px;height:1290px;background:url('${p.foto}') 50% 0/cover no-repeat}
+.fade{position:absolute;right:-120px;top:60px;width:760px;height:1290px;background:linear-gradient(90deg,#262326 0%,rgba(38,35,38,0) 38%),linear-gradient(0deg,#262326 0%,rgba(38,35,38,0) 22%),linear-gradient(180deg,#2E2B2E 0%,rgba(46,43,46,0) 18%)}
+.bloco{position:absolute;left:80px;top:150px;width:470px}
+.k{font-weight:700;font-size:20px;letter-spacing:4px;color:var(--laranja)}
+h1{margin-top:22px;font-family:'IBM Plex Serif',serif;font-weight:700;font-size:74px;line-height:1.02;letter-spacing:-1px}
 h1 em{display:block;font-style:italic;color:var(--laranja)}
-.apoio{margin-top:28px;font-size:31px;line-height:1.38;color:#E9E1D6;text-shadow:0 2px 12px rgba(0,0,0,.6)}.apoio b{color:#fff}
-.cta{position:absolute;left:72px;right:72px;top:770px;padding:28px 0 24px;border-radius:18px;background:var(--laranja);color:var(--fundo);text-align:center;box-shadow:0 16px 44px rgba(240,122,26,.35)}
-.cta b{display:block;font-size:${p.cta.length > 18 ? 46 : 58}px;letter-spacing:2px}
-.cta small{display:block;margin-top:6px;font-size:22px;font-weight:500}
-.bio{position:absolute;left:72px;right:72px;top:960px;display:flex;gap:26px;align-items:center;padding:24px 28px;border-radius:16px;background:var(--fundo2);border:1px solid #423C3F}
-.bio .av{flex:0 0 120px;height:120px;border-radius:50%;background:url('elaine_estudio_sorriso_2.jpg') 50% 12%/cover;border:3px solid var(--laranja)}
-.bio .t{font-size:23px;line-height:1.42;color:#E2DAD0}.bio .t i{display:block;font-style:normal;font-weight:700;font-size:16px;letter-spacing:3px;color:var(--laranja);margin-bottom:6px}
-.bio .t b{color:#fff;font-weight:700}
-.quando{position:absolute;left:72px;right:72px;bottom:56px;display:flex;border:2px solid #423C3F;border-radius:14px;overflow:hidden}
-.quando div{flex:1;padding:14px 18px;border-right:2px solid #423C3F;text-align:center}.quando div:last-child{border-right:0}
-.quando b{display:block;font-size:15px;letter-spacing:3px;color:var(--cinza);font-weight:700}
-.quando span{display:block;margin-top:2px;font-family:'IBM Plex Serif',serif;font-size:28px;font-weight:700;white-space:nowrap}
-</style></head><body>
-<div class="foto"></div><div class="fade"></div><div class="top"></div>
-<div class="head"><div class="quem">Dra. Elaine Montenegro<span>GUARDIÕES DO LEGADO</span></div><div class="tag">${p.tag}</div></div>
-<div class="bloco"><div class="label">REUNIÃO COM OS<br>GUARDIÕES DO LEGADO</div><h1>${p.h1}<em>${p.em}</em></h1><div class="apoio">${p.apoio}</div></div>
-<div class="cta"><b>${p.cta}</b><small>${p.ctaSub}</small></div>
-<div class="bio"><div class="av"></div><div class="t"><i>QUEM É A DRA. ELAINE</i>${BIO}</div></div>
-<div class="quando"><div style="flex:1.4"><b>DIA</b><span>Terça, 27/10</span></div><div><b>HORÁRIO</b><span>19h30</span></div><div><b>FUSO</b><span>Brasília</span></div><div><b>ONDE</b><span>Zoom</span></div></div>
+.fio{width:64px;height:4px;background:var(--laranja);margin:40px 0 36px}
+ul{list-style:none}li{font-size:27px;line-height:1.38;color:#E6DED4;padding:0 0 22px 28px;position:relative}
+li:before{content:'';position:absolute;left:0;top:14px;width:10px;height:10px;border-radius:50%;background:var(--laranja)}
+li b{color:#fff}
+.rod{position:absolute;left:80px;bottom:80px;width:470px;padding-top:26px;border-top:2px solid var(--linha);font-size:23px;line-height:1.5;color:var(--cinza)}
+.rod b{display:block;color:var(--creme);font-size:25px}
+</style></head><body><div class="foto"></div><div class="fade"></div><div class="top"></div>
+<div class="bloco"><div class="k">QUEM É</div><h1>Dra. Elaine<em>Montenegro</em></h1><div class="fio"></div>
+<ul><li>Advogada há <b>quase 20 anos</b>, especialista em estruturação patrimonial da família</li>
+<li><b>Vice-presidente</b> da Comissão de Estruturação de Ativos e Negócios da <b>OAB Barra</b></li>
+<li>Apresentadora do <b>Seminário de Estruturação Patrimonial da Família</b></li></ul></div>
+<div class="rod"><b>Reunião com os Guardiões do Legado</b>Terça, 27/10 · 19h30 (Brasília) · Zoom</div>
 </body></html>`;
 
-const email = p => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${fontes}<style>
-*{box-sizing:border-box;margin:0;padding:0}:root{${cores}}
-html,body{width:${p.w}px;height:${p.h}px;overflow:hidden;background:var(--fundo);font-family:'DM Sans',sans-serif;color:var(--creme)}
-.foto{position:absolute;right:0;top:0;width:640px;height:${p.h}px;background:url('${p.foto}') ${p.pos}/cover no-repeat}
-.fade{position:absolute;right:0;top:0;width:640px;height:${p.h}px;background:linear-gradient(90deg,var(--fundo) 0%,rgba(34,31,34,.55) 28%,rgba(34,31,34,0) 60%)}
-.top{position:absolute;left:0;top:0;width:100%;height:12px;background:var(--laranja)}
-.bloco{position:absolute;left:72px;top:70px;width:600px}
-.tag{display:inline-block;font-weight:700;font-size:18px;letter-spacing:3px;color:var(--fundo);background:var(--laranja);padding:8px 14px;border-radius:4px}
-.quem{margin-top:26px;font-weight:700;font-size:24px;letter-spacing:1px;color:var(--cinza)}
-h1{margin-top:10px;font-family:'IBM Plex Serif',serif;font-weight:700;font-size:104px;line-height:1;letter-spacing:-1px}
+// Falta 1 passo: barra de progresso em 98% e um pedido só
+const passo = () => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">${fontes}<style>${base}
+.c{position:absolute;left:90px;right:90px;top:150px;text-align:center}
+.k{font-weight:700;font-size:21px;letter-spacing:4px;color:var(--cinza)}
+.barra{margin:34px auto 0;height:30px;border-radius:15px;background:#3A3538;overflow:hidden}
+.barra div{width:98%;height:100%;background:var(--laranja);border-radius:15px}
+.pct{margin-top:16px;font-size:26px;color:var(--cinza)}.pct b{color:var(--laranja)}
+h1{margin-top:90px;font-family:'IBM Plex Serif',serif;font-weight:700;font-size:96px;line-height:1.05;letter-spacing:-1px}
 h1 em{display:block;font-style:italic;color:var(--laranja)}
-.apoio{margin-top:24px;font-size:28px;line-height:1.4;color:#E9E1D6}.apoio b{color:#fff}
-.cta{position:absolute;left:72px;bottom:64px;padding:26px 48px;border-radius:16px;background:var(--laranja);color:var(--fundo);font-weight:700;font-size:40px;letter-spacing:2px;box-shadow:0 16px 44px rgba(240,122,26,.4)}
-</style></head><body>
-<div class="foto"></div><div class="fade"></div><div class="top"></div>
-<div class="bloco"><div class="tag">${p.tag}</div><div class="quem">DRA. ELAINE MONTENEGRO</div><h1>${p.h1}<em>${p.em}</em></h1><div class="apoio">${p.apoio}</div></div>
-<div class="cta">${p.cta}</div>
+.apoio{margin:40px auto 0;max-width:820px;font-size:33px;line-height:1.45;color:#E6DED4}.apoio b{color:#fff}
+.seta{position:absolute;left:0;right:0;bottom:120px;text-align:center}
+.seta .t{display:inline-block;padding:26px 54px;border:3px solid var(--laranja);border-radius:60px;font-weight:700;font-size:34px;letter-spacing:1px;color:var(--creme)}
+.seta .t b{color:var(--laranja)}
+.seta .s{margin-top:22px;font-size:64px;line-height:1;color:var(--laranja)}
+.ass{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:20px;letter-spacing:3px;color:var(--cinza);font-weight:700}
+</style></head><body><div class="top"></div>
+<div class="c"><div class="k">REUNIÃO COM OS GUARDIÕES DO LEGADO</div>
+<div class="barra"><div></div></div><div class="pct">Sua inscrição está <b>98% concluída</b></div>
+<h1>Falta só 1 passo:<em>entre no grupo.</em></h1>
+<div class="apoio">O link da reunião de terça, 27/10, às 19h30, é enviado <b>somente no grupo</b>. Quem não entra, não recebe.</div></div>
+<div class="seta"><div class="t">Toque no botão <b>"Entrar no grupo"</b></div><div class="s">↓</div></div>
+<div class="ass">DRA. ELAINE MONTENEGRO</div>
 </body></html>`;
 
 fs.mkdirSync(saida, { recursive: true });
 for (const f of fs.readdirSync(fotos)) fs.copyFileSync(path.join(fotos, f), path.join(saida, f));
 for (const p of pecas.filter(p => !filtro || p.id === filtro)) {
   const f = path.join(saida, p.id + '.html');
-  fs.writeFileSync(f, p.tipo === 'email' ? email(p) : vertical(p));
+  fs.writeFileSync(f, p.layout === 'bio' ? bio(p) : passo(p));
   const out = path.join(saida, p.id + '.png');
-  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--window-size=${p.w},${p.h}`,
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350',
     '--virtual-time-budget=10000', '--screenshot=' + out, 'file://' + f], { stdio: 'ignore' });
   console.log(path.basename(out), fs.statSync(out).size);
 }
