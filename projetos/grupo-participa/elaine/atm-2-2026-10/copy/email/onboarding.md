@@ -2,7 +2,7 @@
 tipo: copy
 canal: e-mail (ActiveCampaign)
 projeto: sem-atm-27-2026-10
-status: rascunho, aguardando aprovação do Marcos Paulo
+status: aprovado pelo Marcos Paulo em 22/10/2026
 atualizado: 2026-10-22
 ---
 
@@ -10,17 +10,17 @@ atualizado: 2026-10-22
 
 Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. Modelo: o e-mail do ATM 1 (automação 622, mensagem 6654: 474 envios, 97 aberturas, 10 cliques).
 
-**Automação:** `[sem-atm-27-2026-10] ONBOARDING`. Gatilho: entrou na lista 640 `[sem-atm-27-2026-10] LEADS`. Ações: tag `[sem-atm-27-2026-10] LEAD` (912) e envio imediato deste e-mail. Fica **inativa** até o teste no seu e-mail e o seu ok.
+**Automação:** `[sem-atm-27-2026-10] ONBOARDING`. Gatilho: entrou na lista 640 `[sem-atm-27-2026-10] LEADS`. Ações: tag `[sem-atm-27-2026-10] LEAD` (912) e envio imediato deste e-mail. **Criada em 22/10: automação 630, campanha 3622, mensagem 6842** (HTML em `pecas/emails/onboarding_v1.html`). Teste enviado para o Marcos Paulo. **Inativa: a API não ativa, falta ligar no construtor** (https://drmarciosa79109.activehosted.com/app/builder/630).
 **Remetente:** Elaine Montenegro · apoio@advmais.com (o mesmo do ATM 1).
 **Campanha:** `[sem-atm-27-2026-10] E-MAIL · ONBOARDING · LEADS · v1`.
 
-> **Hora:** com 19h, como está na página. Ver a nota do README.
+> **Hora:** 19h30 (confirmada pelo Marcos Paulo em 22/10). A página de captura ainda diz 19h: precisa ser corrigida.
 
 ## Assuntos (A, B e C) e pré-cabeçalho
 
 | | Assunto |
 |---|---|
-| A (direto) | Inscrição confirmada: terça, 27/10, às 19h |
+| A (direto) | Inscrição confirmada: terça, 27/10, às 19h30 |
 | B (nome) | %FIRSTNAME%, falta só um passo para terça |
 | C (curiosidade) | O link da reunião de terça sai só no grupo |
 
@@ -36,7 +36,7 @@ O teste A/B/C no ActiveCampaign divide a lista em partes. Na automação vai um 
 >
 > A sua inscrição na Reunião com os Guardiões do Legado está registrada. Falta só um passo, e ele é o mais importante.
 >
-> O encontro ao vivo é na **terça-feira, 27/10, às 19h (horário de Brasília)**, pelo Zoom.
+> O encontro ao vivo é na **terça-feira, 27/10, às 19h30 (horário de Brasília)**, pelo Zoom.
 >
 > Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.
 >

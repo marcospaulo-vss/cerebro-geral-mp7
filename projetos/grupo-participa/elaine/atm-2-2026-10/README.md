@@ -17,9 +17,12 @@ Fonte de tudo abaixo: `empresa/` (gp-operacoes), lido em 22/10/2026 na `origin/h
 ## 0. Padrão do evento (22/10)
 
 - **Tag padrão:** `sem-atm-27-2026-10`, na frente de todo template, disparo de API, campanha de e-mail, lista e automação. Depois vem o nome do disparo. Processo: [[mensageria/setup-de-evento]].
-- **ActiveCampaign:** lista 640 `[sem-atm-27-2026-10] LEADS`, tag 912 `[sem-atm-27-2026-10] LEAD`, automação `[sem-atm-27-2026-10] ONBOARDING` (a criar).
+- **ActiveCampaign:** lista 640 `[sem-atm-27-2026-10] LEADS`, tag 912 `[sem-atm-27-2026-10] LEAD`, automação **630** `[sem-atm-27-2026-10] ONBOARDING` (entrou na 640 → tag 912 → e-mail 3622), criada em 22/10 e inativa até ser ligada no construtor.
+- **Hora: 19h30** (confirmada em 22/10). A página de captura ainda diz 19h.
+- **Grupo:** `https://sndflw.com/i/sematmout2` (vem da página de obrigado do ATM 2).
+- **Artes:** `pecas/artes/` (gerador `pecas/fonte/gera-artes.js`), sem foto da Dra. Elaine até chegar o banco de fotos.
 - **Números:** Unnichat (WABA do Marcio, final 7957) para o fluxo de inscrição; Infobip, remetentes dedicados finais 2976 (Elaine Montenegro) e 1864. Números completos na aba CONFIG da planilha.
-- **Página:** `atm.guardioesdolegado.com.br/ak1`, "Reunião com os Guardiões do Legado", terça 27/10 **às 19h** pelo Zoom; o link sai só no grupo.
+- **Página:** `atm.guardioesdolegado.com.br/ak1`, "Reunião com os Guardiões do Legado", terça 27/10 pelo Zoom (a página diz 19h, corrigir para 19h30); o link sai só no grupo.
 - **Peças:** sempre foto da Dra. Elaine com CTA grande no meio + copy embaixo.
 - **Listas de disparo** (Victor Hugo, 21/10; pasta do Drive "Seminário ATM 2 - Outubro (27/10)" > 01.4 - DISPAROS). Números conferidos no Resumo de cada planilha depois do corte CSM de 21/10:
 

@@ -16,12 +16,12 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 |---|---|---|---|
 | 22/10 | Concepção, cronograma e tarefas do ATM 2 | Arthur | ALTA |
 | 22/10 | Hora da live, do replay e do treplay | Arthur | ALTA |
-| 22/10 | Importar L1 no AC e L2/L3 na Infobip com os nomes padrão | Marcos Paulo (ok) | ALTA |
 | 22/10 | Revisor da copy na voz da Dra. Elaine (números já definidos: aba CONFIG) | Jéssica / Arthur | ALTA |
-| 22/10 | Hora: a página diz 19h, o README diz 19h30 | Marcos Paulo | ALTA |
-| 22/10 | Aprovar copies do fluxo Unnichat (3 templates + 2 mensagens) e do e-mail de onboarding | Marcos Paulo | ALTA |
+| 22/10 | Corrigir a página de captura de 19h para 19h30 | Quem cuida da página | ALTA |
+| 22/10 | Subir os 3 templates e o fluxo no Unnichat (sem Chrome conectado e sem API do Unnichat aqui) | Marcos Paulo (conectar o Chrome ou subir) | ALTA |
+| 22/10 | Ativar a automação 630 no construtor do AC (a API não ativa) | Marcos Paulo | ALTA |
+| 22/10 | CSV das listas no Mac para importar (L1 no AC; L2 e L3 na Infobip) | Marcos Paulo / Victor Hugo | ALTA |
 | 22/10 | Banco de fotos da Dra. Elaine (não achei no repositório nem no Drive) | Marcos Paulo | ALTA |
-| 22/10 | Link do grupo (Sendflow não conectado) | Marcos Paulo | ALTA |
 | 22/10 | Compartilhar a planilha com todos (o conector só compartilha por e-mail) | Marcos Paulo | MÉDIA |
 
 ## 22/10/2026
@@ -36,3 +36,9 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 02:52 | API | Copies do fluxo Unnichat ([[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/inscricao-unnichat\|3 templates + 2 mensagens]]) e do [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/onboarding\|e-mail de onboarding]] mandadas no chat | PENDENTE | ALTA |
 | 02:52 | API | Automação `[sem-atm-27-2026-10] ONBOARDING` no AC: só depois do ok da copy, inativa até o teste | PENDENTE | ALTA |
 | 03:05 | API | Listas recebidas do Victor Hugo e conferidas no Resumo: L1 94.344 (e-mail), L2 1.469 (API), L3 1.757 (API). Os números da mensagem (128.973, 2.120, 2.055) eram de antes do corte CSM de 21/10. Registradas no README e na aba CONFIG | FEITO | ALTA |
+| 03:20 | API | Ok do Marcos Paulo: hora 19h30, copies aprovadas, seguir com tudo. Copies trocadas para 19h30 | FEITO | ALTA |
+| 03:25 | API | Artes `sem_atm_27_insc` (cabeçalho do template) e `sem_atm_27_grupo` (Mensagem 2 e topo do e-mail) no padrão CTA no meio + copy embaixo, sem foto (nenhuma foto da Dra. Elaine no disco, Drive, Slack ou Infobip). Links no gist secreto | FEITO | ALTA |
+| 03:30 | API | Link do grupo achado na página de obrigado: `sndflw.com/i/sematmout2` (redireciona para o WhatsApp) | FEITO | ALTA |
+| 03:40 | API | Automação 630 `[sem-atm-27-2026-10] ONBOARDING` criada no AC (lista 640 → tag 912 → e-mail 3622/6842 com o HTML aprovado). Teste enviado ao Marcos Paulo. Inativa: a API não ativa | FEITO | ALTA |
+| 03:45 | API | Unnichat: não subiu (Chrome desconectado, sem chave de API do Unnichat) | PENDENTE | ALTA |
+| 03:45 | API | Importação das listas: não feita. Os conectores do Google só leem para dentro da conversa (94 mil linhas não cabem e redigitar 3 mil leads é arriscado). Precisa do CSV no Mac | PENDENTE | ALTA |

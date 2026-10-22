@@ -2,7 +2,7 @@
 tipo: copy
 canal: api (Unnichat)
 projeto: sem-atm-27-2026-10
-status: rascunho, aguardando aprovação do Marcos Paulo
+status: aprovado pelo Marcos Paulo em 22/10/2026
 atualizado: 2026-10-22
 ---
 
@@ -14,7 +14,9 @@ Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. R
 **Disparo:** automático, quando o lead se inscreve na página `atm.guardioesdolegado.com.br/ak1`.
 **Nome padrão:** `sem_atm_27_2026_10_insc_<variante>` (o Unnichat só aceita minúsculas e underscore).
 
-> **Hora:** a página diz **19h** e o README diz 19h30 (a confirmar). As copies estão com 19h porque é o que o lead viu na página. Se mudar, troca nos três templates antes de submeter.
+> **Hora:** 19h30 (confirmada pelo Marcos Paulo em 22/10). A página de captura ainda diz 19h: precisa ser corrigida.
+
+**Artes:** cabeçalho do template `pecas/artes/sem_atm_27_insc.jpg`; Mensagem 2 `pecas/artes/sem_atm_27_grupo.jpg` (geradas por `pecas/fonte/gera-artes.js`, sem foto até chegar o banco de fotos).
 
 ## Como o fluxo anda
 
@@ -31,7 +33,7 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 
 ### v1 · `sem_atm_27_2026_10_insc_v1` (foto no cabeçalho, molde "Aviso" que passou em 14 e 15/10)
 
-> Aviso: a sua inscrição na Reunião com os Guardiões do Legado está registrada para terça-feira, 27/10, às 19h (horário de Brasília), pelo Zoom.
+> Aviso: a sua inscrição na Reunião com os Guardiões do Legado está registrada para terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
 >
 > O link de acesso será enviado somente no grupo oficial do WhatsApp.
 >
@@ -42,14 +44,14 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 > Olá! Este é um aviso referente à sua inscrição na Reunião com os Guardiões do Legado.
 >
 > 📅 Terça-feira, 27/10
-> ⏰ 19h (horário de Brasília)
+> ⏰ 19h30 (horário de Brasília)
 > 📍 Zoom, com o link enviado no grupo oficial do WhatsApp
 >
 > Toque em Confirmar participação para receber o link do grupo.
 
 ### v3 · `sem_atm_27_2026_10_insc_v3` (sem foto, a reserva mais segura)
 
-> Inscrição registrada: Reunião com os Guardiões do Legado, terça-feira, 27/10, às 19h (horário de Brasília), pelo Zoom.
+> Inscrição registrada: Reunião com os Guardiões do Legado, terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
 >
 > Confira mais informações abaixo.
 
@@ -60,7 +62,7 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 > Presença confirmada. ✅
 >
 > Anote na sua agenda:
-> *Terça-feira, 27 de outubro, às 19h (horário de Brasília), pelo Zoom.*
+> *Terça-feira, 27 de outubro, às 19h30 (horário de Brasília), pelo Zoom.*
 >
 > Nessa reunião fechada, a Dra. Elaine Montenegro vai mostrar uma nova oportunidade para proteger o patrimônio da sua família, para que os seus filhos não passem por anos de inventário e desentendimento.
 >
@@ -68,16 +70,16 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 
 ## Passo 3 · Mensagem 2 (grupo + informações)
 
-**Imagem:** foto da Dra. Elaine com o CTA grande no meio: **ENTRAR NO GRUPO**. Pendente: o banco de fotos dela (não achei no repositório).
-**Botão de link:** "Entrar no grupo" → link do grupo (pendente: Sendflow).
+**Imagem:** foto da Dra. Elaine com o CTA grande no meio: **ENTRAR NO GRUPO**. Arte: `pecas/artes/sem_atm_27_grupo.jpg` (sem foto até chegar o banco de fotos).
+**Botão de link:** "Entrar no grupo" → `https://sndflw.com/i/sematmout2` (o mesmo da página de obrigado do ATM 2).
 
 > Último passo: entre no grupo oficial da reunião.
 >
-> 👉 [link do grupo]
+> 👉 https://sndflw.com/i/sematmout2
 >
 > *Reunião com os Guardiões do Legado*
 > 📅 Terça-feira, 27/10
-> ⏰ 19h (horário de Brasília)
+> ⏰ 19h30 (horário de Brasília)
 > 📍 Zoom, com a Dra. Elaine Montenegro
 >
 > *Por que entrar no grupo:*
