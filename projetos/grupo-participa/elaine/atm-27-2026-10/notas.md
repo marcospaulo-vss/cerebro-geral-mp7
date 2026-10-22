@@ -1,0 +1,62 @@
+---
+tipo: bloco-de-notas
+projeto: atm-elaine-2-2026-10
+atualizado: 2026-10-22
+---
+
+# Bloco de notas · ATM 2 da Dra. Elaine (out/2026)
+
+Voltar: [[projetos/grupo-participa/elaine/atm-27-2026-10/README|ATM 2 Elaine]]. Toda ação entra aqui na hora, com dia, hora, status e importância; no fim do dia entra o **resumo do dia**. Cada terminal (chat, API, e-mail, grupo) escreve as ações da sua frente.
+
+Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância: ALTA · MÉDIA · BAIXA.
+
+## Pendências abertas (o que está esperando)
+
+| Desde | O quê | Espera | Importância |
+|---|---|---|---|
+| 22/10 | Concepção, cronograma e tarefas do ATM 2 | Arthur | ALTA |
+| 22/10 | Hora da live, do replay e do treplay | Arthur | ALTA |
+| 22/10 | Revisor da copy na voz da Dra. Elaine (números já definidos: aba CONFIG) | Jéssica / Arthur | ALTA |
+| 22/10 | Corrigir a página de captura de 19h para 19h30 | Quem cuida da página | ALTA |
+| 22/10 | Subir os 3 templates e o fluxo no Unnichat (sem Chrome conectado e sem API do Unnichat aqui) | Marcos Paulo (conectar o Chrome ou subir) | ALTA |
+| 22/10 | Ativar a automação 630 no construtor do AC (a API não ativa) | Marcos Paulo | ALTA |
+| 22/10 | CSV das listas no Mac para importar (L1 no AC; L2 e L3 na Infobip) | Marcos Paulo / Victor Hugo | ALTA |
+| 22/10 | Banco de fotos da Dra. Elaine (não achei no repositório nem no Drive) | Marcos Paulo | ALTA |
+| 22/10 | Compartilhar a planilha com todos (o conector só compartilha por e-mail) | Marcos Paulo | MÉDIA |
+
+## 22/10/2026
+
+| Hora | Frente | O quê | Status | Importância |
+|---|---|---|---|---|
+| 22/10 | Chat | Levantamento dos ATMs da Dra. Elaine no gp-operacoes; README do projeto criado | FEITO | ALTA |
+| 22/10 | Chat | Terminais abertos: API, E-mail e Grupo | FEITO | MÉDIA |
+| 02:52 | API | Padrão do evento: tag `sem-atm-27-2026-10` na frente de todo template, disparo, campanha, lista e automação. Processo em [[mensageria/setup-de-evento]] | FEITO | ALTA |
+| 02:52 | API | ActiveCampaign: a lista 640 `[sem-atm-27-2026-10] LEADS` e a tag 912 `[sem-atm-27-2026-10] LEAD` já existiam (criadas em 21/10, 3 contatos). Nada duplicado | FEITO | MÉDIA |
+| 02:52 | API | Planilha de mensageria criada: [sem-atm-27-2026-10] MENSAGERIA (abas CONFIG, NOTAS, API, E-MAIL, GRUPO e as duas de confirmação), a partir do modelo do ATM Marcio | FEITO | ALTA |
+| 02:52 | API | Copies do fluxo Unnichat ([[projetos/grupo-participa/elaine/atm-27-2026-10/onboarding\|3 templates + 2 mensagens]]) e do [[projetos/grupo-participa/elaine/atm-27-2026-10/onboarding\|e-mail de onboarding]] mandadas no chat | PENDENTE | ALTA |
+| 02:52 | API | Automação `[sem-atm-27-2026-10] ONBOARDING` no AC: só depois do ok da copy, inativa até o teste | PENDENTE | ALTA |
+| 03:05 | API | Listas recebidas do Victor Hugo e conferidas no Resumo: L1 94.344 (e-mail), L2 1.469 (API), L3 1.757 (API). Os números da mensagem (128.973, 2.120, 2.055) eram de antes do corte CSM de 21/10. Registradas no README e na aba CONFIG | FEITO | ALTA |
+| 03:20 | API | Ok do Marcos Paulo: hora 19h30, copies aprovadas, seguir com tudo. Copies trocadas para 19h30 | FEITO | ALTA |
+| 03:25 | API | Artes `sem_atm_27_insc` (cabeçalho do template) e `sem_atm_27_grupo` (Mensagem 2 e topo do e-mail) no padrão CTA no meio + copy embaixo, sem foto (nenhuma foto da Dra. Elaine no disco, Drive, Slack ou Infobip). Links no gist secreto | FEITO | ALTA |
+| 03:30 | API | Link do grupo achado na página de obrigado: `sndflw.com/i/sematmout2` (redireciona para o WhatsApp) | FEITO | ALTA |
+| 03:40 | API | Automação 630 `[sem-atm-27-2026-10] ONBOARDING` criada no AC (lista 640 → tag 912 → e-mail 3622/6842 com o HTML aprovado). Teste enviado ao Marcos Paulo. Inativa: a API não ativa | FEITO | ALTA |
+| 03:45 | API | Unnichat: não subiu (Chrome desconectado, sem chave de API do Unnichat) | PENDENTE | ALTA |
+| 03:45 | API | Importação das listas: não feita. Os conectores do Google só leem para dentro da conversa (94 mil linhas não cabem e redigitar 3 mil leads é arriscado). Precisa do CSV no Mac | PENDENTE | ALTA |
+| 08:10 | API | Fotos de referência da Dra. Elaine guardadas em [[projetos/grupo-participa/elaine/referencias/README\|elaine/referencias]] (5 fotos + identidade) | FEITO | ALTA |
+| 08:15 | API | Artes refeitas com foto e mini biografia no molde do ATM Marcio, no tom dela: `sem_atm_27_insc`, `sem_atm_27_grupo` e o topo do e-mail | FEITO | ALTA |
+| 08:15 | API | Copy da API com a biografia: nome dela nos templates v1 e v2; biografia completa e a frase dela na Mensagem 1 | FEITO | ALTA |
+| 08:18 | E-mail | E-mail de onboarding v2 em HTML (identidade, foto, voz e biografia dela), em 3 versões de botão A, B e C com `utm_content` por versão | FEITO | ALTA |
+| 08:18 | E-mail | Dividir a automação 630 em 3 caminhos (A, B, C) e subir o HTML novo: não feito, o ActiveCampaign ficou fora do ar (erro 522) das 08h18 às 08h25 | PENDENTE | ALTA |
+| 08:45 | API | Artes v3 clean: inscrição = "Quem é a Dra. Elaine" (foto à direita, biografia à esquerda); grupo = barra 98% + "Falta só 1 passo: entre no grupo" + "Toque no botão Entrar no grupo" (Érico + Ladeira). Mensagem 2 alinhada | FEITO | ALTA |
+| 08:50 | E-mail | E-mail v3: sem foto grande, a Dra. Elaine num canto do cabeçalho, barra 98%, botão A/B/C mantido | FEITO | ALTA |
+| 08:50 | E-mail | Subir no AC: ainda fora do ar (erro 522 desde 08h18) | PENDENTE | ALTA |
+| 09:00 | Chat | `onboarding.md`: API, e-mail e a boas-vindas fixada do grupo (com a descrição do grupo) num arquivo só; as copies antigas de `copy/api` e `copy/email` saíram | FEITO | ALTA |
+| 09:00 | Grupo | Boas-vindas fixada do grupo escrita: falta aprovar e a frente Grupo enviar e fixar | PENDENTE | ALTA |
+| 09:15 | Chat | Copies do onboarding (API, e-mail, grupo, biografia na arte) passadas para a primeira pessoa da Dra. Elaine; tabela "Nomes para copiar" com a tag no topo do onboarding.md | FEITO | ALTA |
+| 09:40 | API + E-mail | Estratégia de reativação: plano (substituído às 11h por planos/api.md e planos/email.md) (história do Rafael em 4 capítulos; 5 disparos de API para L2+L3, 4 para inscritos, 7 e-mails), 9 artes clean e linhas nas abas API e E-MAIL da planilha | PENDENTE (revisão) | ALTA |
+| 10:40 | API | Listas subidas na Infobip (People): tag `[sem-atm-27-2026-10] L2 BASE QUENTE` (id 624) com 1.469 e tag `[sem-atm-27-2026-10] L3 MQL` (id 626) com 1.757. Todos já eram contatos da Infobip: só ganharam a tag. Amostra de 8 por lista conferida. CSVs do Victor em Downloads (dado de lead não entra no repo) | FEITO | ALTA |
+| 11:00 | API + E-mail | Estratégia separada em [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/api\|API]] (L2 e L3, Infobip, 7 peças de 22 a 27/10, teste de formato por dia) e [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/email\|e-mail]] (L1, ActiveCampaign, 7 e-mails). Sem "falta 1 hora" e "ao vivo" (ficam com o Marcos Paulo na hora da live). Fases do ATM 1: reativação, by the way (L2), 3 ao cubo. Links encurtados da aba Seminário ATM | PENDENTE (revisão) | ALTA |
+| 11:00 | API | Artes refeitas na identidade da capa do grupo (fundo claro para preto, círculo e telhado laranja, texto com brilho, Elaine recortada): insc, grupo, c1 a c6, btw, em 4 formatos | FEITO | ALTA |
+| 11:20 | API | Estratégia de API v2: 2 envios por dia (manhã = capítulo Marketing, noite = lembrete Utilidade), 12 envios de 22 a 27/10 com horários diferentes; custo recomendado ~R$ 11.030 (tudo Mkt ~R$ 18.970, tudo Util ~R$ 3.100). Artes v5 refeitas com recorte em alta e render 2x (13 peças, 4 formatos) | PENDENTE (aprovação) | ALTA |
+| 11:40 | Chat | Copies organizadas em `copy/`: `copy/onboarding/` (api.md, email.md, grupo.md, html/ e imagens/), `copy/api/reativacao.md` (13 peças com a arte) e `copy/email/reativacao.md` (7 e-mails). Os planos ficaram só com estratégia, horário e custo. `onboarding.md` da raiz e `pecas/artes/` saíram | FEITO | ALTA |
+| 12:05 | API | Todos os templates de API refeitos como **Utilidade** (molde hm21_r1_u2: imagem + aviso + "Ver detalhes" + "Sair") e **criados na Infobip** (número 2976) com a imagem: sem_atm_27_2026_10_{m1,n1,m2,btw,n2,m3,n3,m4,n4,m5,n5,m6,n6}_u1, todos PENDING/UTILITY. Artes com a ação "Toque em Ver detalhes". Custo da reativação por API: ~R$ 3.100. Pasta do projeto renomeada para atm-27-2026-10 e links atualizados | FEITO | ALTA |

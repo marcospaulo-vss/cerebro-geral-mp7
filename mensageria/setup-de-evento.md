@@ -8,7 +8,7 @@ atualizado: 2026-10-22
 
 # Setup de mensageria de um evento (live, ATM, lançamento)
 
-Volta para [[mensageria/CONTEXT]]. O que montar antes do primeiro disparo de qualquer evento. Primeira aplicação: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 da Dra. Elaine]].
+Volta para [[mensageria/CONTEXT]]. O que montar antes do primeiro disparo de qualquer evento. Primeira aplicação: [[projetos/grupo-participa/elaine/atm-27-2026-10/README|ATM 2 da Dra. Elaine]].
 
 ## 1. A tag padrão manda em tudo
 

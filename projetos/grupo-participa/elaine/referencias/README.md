@@ -29,4 +29,4 @@ As fotos do escritório e da sala foram geradas por IA (Nano Banana) a partir da
 - **No tom dela:** grafite quente `#221F22` (o fundo do estúdio), laranja `#F07A1A` (a página Guardiões do Legado), creme `#F6EFE6`. Títulos em serifa (IBM Plex Serif, com o itálico laranja), texto em DM Sans.
 - **Sempre a mini biografia**, porque a base é antiga e precisa lembrar quem ela é. Só fatos validados (`empresa/marcas-e-publicos/seminario-elaine.md` e `empresa/mentores/elaine-montenegro.md`): advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do Carvalho de Sá & Montenegro, apresentadora do Seminário de Estruturação Patrimonial da Família. Nada de número de famílias atendidas ou de patrimônio protegido.
 - **Frase dela** que cabe em peça: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
-- Gerador: `atm-2-2026-10/pecas/fonte/gera-artes.js` (artes) e `gera-email.js` (e-mail A/B/C).
+- Gerador: `atm-27-2026-10/pecas/fonte/gera-artes.js` (artes) e `gera-email.js` (e-mail A/B/C).
