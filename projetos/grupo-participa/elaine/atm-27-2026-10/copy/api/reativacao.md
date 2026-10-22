@@ -14,6 +14,66 @@ Voltar: [[projetos/grupo-participa/elaine/atm-27-2026-10/README|ATM 2 Elaine]]. 
 
 Antes de cada envio, tirar os inscritos. Link completo: `https://o.guardioesdolegado.com.br/<link>`. A Meta pode reclassificar algum para Marketing ("amanhã" e "é hoje" costumam ser): conferir a categoria final antes de enviar.
 
+## v7 (22/10, 15h) · copy nova por envio, história do Rafael em capítulos
+
+Pedido do Marcos Paulo depois do M1: cada envio com copy diferente (Ladeira e Érico), falando do Rafael e de assunto novo, e a arte na identidade branca da foto de perfil (`referencias/perfil_27-10.png`, gerador `pecas/fonte/gera-artes-v7.js`). As copies v1 abaixo ficam como histórico. Templates submetidos como Utilidade; se a Meta devolver Marketing, só saem com ordem dele.
+
+### R1 · Capítulo 1 · O caso do Rafael
+
+Template `sem_atm_27_2026_10_r1_u1` · arte `copy/api/imagens/sem_atm_27_r1.jpg` · título da arte: "O apartamento estava quitado. A conta do inventário, não." · Ladeira: começar no meio do conflito; Érico: loop aberto ("eu conto como terminou")
+
+![[projetos/grupo-participa/elaine/atm-27-2026-10/copy/api/imagens/sem_atm_27_r1.jpg]]
+
+> Olá! Aqui é a Dra. Elaine Montenegro.
+>
+> Lembra do Rafael, do caso que eu contei no Seminário? Os pais deixaram para ele um apartamento quitado na Barra. Quando o inventário começou, veio a conta: imposto, cartório e certidões. E a família não tinha esse dinheiro.
+>
+> Na terça-feira, 27/10, às 19h30 (horário de Brasília), na minha Reunião com os Guardiões do Legado, pelo Zoom, eu conto como essa história terminou.
+>
+> Confira mais informações abaixo.
+
+### R2 · Assunto novo
+
+Template `sem_atm_27_2026_10_r2_u1` · arte `copy/api/imagens/sem_atm_27_r2.jpg` · título da arte: "Um assunto que eu nunca abri no Seminário." · Érico: novidade e antecipação; o Rafael como prova de que não é coisa de rico
+
+![[projetos/grupo-participa/elaine/atm-27-2026-10/copy/api/imagens/sem_atm_27_r2.jpg]]
+
+> Olá! Aqui é a Dra. Elaine Montenegro.
+>
+> Tem um assunto que eu nunca abri no Seminário e que eu vou abrir pela primeira vez na terça: o que as famílias que não passam por inventário fazem ainda em vida. E não é coisa de quem tem muito. O Rafael tinha um apartamento só.
+>
+> Reunião com os Guardiões do Legado: terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
+>
+> Confira mais informações abaixo.
+
+### R3 · Capítulo 2 · O caso do Rafael
+
+Template `sem_atm_27_2026_10_r3_u1` · arte `copy/api/imagens/sem_atm_27_r3.jpg` · título da arte: "Quase metade. Foi o que ficou no inventário." · Ladeira: número concreto e a moral do nicho ("falta de organização")
+
+![[projetos/grupo-participa/elaine/atm-27-2026-10/copy/api/imagens/sem_atm_27_r3.jpg]]
+
+> Olá! Aqui é a Dra. Elaine Montenegro.
+>
+> Muita gente me perguntou quanto o Rafael perdeu no inventário. A resposta é: quase metade do que os pais levaram a vida inteira para construir. Não foi briga e não foi erro dele. Foi falta de organização.
+>
+> Na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom, eu mostro na minha Reunião com os Guardiões do Legado o que dá para fazer antes.
+>
+> Confira mais informações abaixo.
+
+### R4 · O que mudou com a reforma
+
+Template `sem_atm_27_2026_10_r4_u1` · arte `copy/api/imagens/sem_atm_27_r4.jpg` · título da arte: "Esperar ficou mais caro." · Érico: por que agora (urgência real, ITCMD até 21%)
+
+![[projetos/grupo-participa/elaine/atm-27-2026-10/copy/api/imagens/sem_atm_27_r4.jpg]]
+
+> Olá! Aqui é a Dra. Elaine Montenegro.
+>
+> Se o caso do Rafael acontecesse hoje, a conta seria ainda maior. Com a reforma tributária, o imposto sobre herança (ITCMD) pode chegar a 21% em alguns estados.
+>
+> Na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom, eu explico na minha Reunião com os Guardiões do Legado o que muda e o que dá para fazer ainda em vida.
+>
+> Confira mais informações abaixo.
+
 ## M1 · qui 22, 14h00 · Lembra de mim?
 
 | Template | ID Infobip | Fase | Público | Formato | Link |
