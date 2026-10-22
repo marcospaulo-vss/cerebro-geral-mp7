@@ -42,3 +42,9 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 03:40 | API | Automação 630 `[sem-atm-27-2026-10] ONBOARDING` criada no AC (lista 640 → tag 912 → e-mail 3622/6842 com o HTML aprovado). Teste enviado ao Marcos Paulo. Inativa: a API não ativa | FEITO | ALTA |
 | 03:45 | API | Unnichat: não subiu (Chrome desconectado, sem chave de API do Unnichat) | PENDENTE | ALTA |
 | 03:45 | API | Importação das listas: não feita. Os conectores do Google só leem para dentro da conversa (94 mil linhas não cabem e redigitar 3 mil leads é arriscado). Precisa do CSV no Mac | PENDENTE | ALTA |
+| 08:10 | API | Fotos de referência da Dra. Elaine guardadas em [[projetos/grupo-participa/elaine/referencias/README\|elaine/referencias]] (5 fotos + identidade) | FEITO | ALTA |
+| 08:15 | API | Artes refeitas com foto e mini biografia no molde do ATM Marcio, no tom dela: `sem_atm_27_insc`, `sem_atm_27_grupo` e o topo do e-mail | FEITO | ALTA |
+| 08:15 | API | Copy da API com a biografia: nome dela nos templates v1 e v2; biografia completa e a frase dela na Mensagem 1 | FEITO | ALTA |
+| 08:18 | E-mail | E-mail de onboarding v2 em HTML (identidade, foto, voz e biografia dela), em 3 versões de botão A, B e C com `utm_content` por versão | FEITO | ALTA |
+| 08:18 | E-mail | Dividir a automação 630 em 3 caminhos (A, B, C) e subir o HTML novo: não feito, o ActiveCampaign ficou fora do ar (erro 522) das 08h18 às 08h25 | PENDENTE | ALTA |
+
