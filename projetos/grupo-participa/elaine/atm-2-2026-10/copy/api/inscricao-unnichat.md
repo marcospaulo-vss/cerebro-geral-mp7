@@ -16,7 +16,7 @@ Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. R
 
 > **Hora:** 19h30 (confirmada pelo Marcos Paulo em 22/10). A página de captura ainda diz 19h: precisa ser corrigida.
 
-**Artes:** cabeçalho do template `pecas/artes/sem_atm_27_insc.jpg`; Mensagem 2 `pecas/artes/sem_atm_27_grupo.jpg` (geradas por `pecas/fonte/gera-artes.js`, sem foto até chegar o banco de fotos).
+**Artes:** cabeçalho do template `pecas/artes/sem_atm_27_insc.jpg`; Mensagem 2 `pecas/artes/sem_atm_27_grupo.jpg` (geradas por `pecas/fonte/gera-artes.js`, com a foto da Dra. Elaine e a mini biografia na arte; fotos em `elaine/referencias/fotos/`).
 
 ## Como o fluxo anda
 
@@ -33,7 +33,7 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 
 ### v1 · `sem_atm_27_2026_10_insc_v1` (foto no cabeçalho, molde "Aviso" que passou em 14 e 15/10)
 
-> Aviso: a sua inscrição na Reunião com os Guardiões do Legado está registrada para terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
+> Aviso: a sua inscrição na Reunião com os Guardiões do Legado, com a Dra. Elaine Montenegro, está registrada para terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
 >
 > O link de acesso será enviado somente no grupo oficial do WhatsApp.
 >
@@ -41,7 +41,7 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 
 ### v2 · `sem_atm_27_2026_10_insc_v2` (foto no cabeçalho, molde "Olá! Este é um aviso")
 
-> Olá! Este é um aviso referente à sua inscrição na Reunião com os Guardiões do Legado.
+> Olá! Este é um aviso referente à sua inscrição na Reunião com os Guardiões do Legado, com a Dra. Elaine Montenegro, do Seminário de Estruturação Patrimonial da Família.
 >
 > 📅 Terça-feira, 27/10
 > ⏰ 19h30 (horário de Brasília)
@@ -55,6 +55,8 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 >
 > Confira mais informações abaixo.
 
+**Biografia (22/10):** a base é antiga, então a arte de cada template leva a mini biografia dela. No texto do template entra só o nome ("com a Dra. Elaine Montenegro"), porque autoridade e currículo no corpo puxam a Meta para Marketing. A biografia completa vai na Mensagem 1, que é livre (dentro da janela de 24h).
+
 **Por que três:** a foto no cabeçalho aumenta o risco de virar Marketing (skill `whatsapp-template-utility`). A v1 e a v2 levam a foto, que é o padrão do ATM. A v3 fica de reserva caso as duas caiam em Marketing.
 
 ## Passo 2 · Mensagem 1 (pré-agendamento)
@@ -66,11 +68,13 @@ Todos: categoria **Utilidade** (o formulário abre em Marketing: conferir), roda
 >
 > Nessa reunião fechada, a Dra. Elaine Montenegro vai mostrar uma nova oportunidade para proteger o patrimônio da sua família, para que os seus filhos não passem por anos de inventário e desentendimento.
 >
+> *Quem é a Dra. Elaine:* advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do escritório Carvalho de Sá & Montenegro e apresentadora do Seminário de Estruturação Patrimonial da Família. É ela quem diz: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
+>
 > Falta um passo para você receber o link de acesso. Vou te mandar agora.
 
 ## Passo 3 · Mensagem 2 (grupo + informações)
 
-**Imagem:** foto da Dra. Elaine com o CTA grande no meio: **ENTRAR NO GRUPO**. Arte: `pecas/artes/sem_atm_27_grupo.jpg` (sem foto até chegar o banco de fotos).
+**Imagem:** foto da Dra. Elaine com o CTA grande no meio: **ENTRAR NO GRUPO**. Arte: `pecas/artes/sem_atm_27_grupo.jpg` (foto + mini biografia).
 **Botão de link:** "Entrar no grupo" → `https://sndflw.com/i/sematmout2` (o mesmo da página de obrigado do ATM 2).
 
 > Último passo: entre no grupo oficial da reunião.

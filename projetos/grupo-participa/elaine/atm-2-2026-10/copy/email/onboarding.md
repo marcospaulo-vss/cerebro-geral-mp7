@@ -2,61 +2,59 @@
 tipo: copy
 canal: e-mail (ActiveCampaign)
 projeto: sem-atm-27-2026-10
-status: aprovado pelo Marcos Paulo em 22/10/2026
+status: v2 (22/10/2026): foto, identidade e biografia da Dra. Elaine; botão em teste A, B e C
 atualizado: 2026-10-22
 ---
 
 # E-mail de onboarding · ATM 2 da Dra. Elaine
 
-Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. Modelo: o e-mail do ATM 1 (automação 622, mensagem 6654: 474 envios, 97 aberturas, 10 cliques).
+Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. HTML: `pecas/emails/onboarding_a.html`, `_b.html`, `_c.html` (gerados por `pecas/fonte/gera-email.js`); prévia em `pecas/emails/prints/onboarding_a.jpg`. Identidade e fotos: [[projetos/grupo-participa/elaine/referencias/README|referências da Dra. Elaine]].
 
-**Automação:** `[sem-atm-27-2026-10] ONBOARDING`. Gatilho: entrou na lista 640 `[sem-atm-27-2026-10] LEADS`. Ações: tag `[sem-atm-27-2026-10] LEAD` (912) e envio imediato deste e-mail. **Criada em 22/10: automação 630, campanha 3622, mensagem 6842** (HTML em `pecas/emails/onboarding_v1.html`). Teste enviado para o Marcos Paulo. **Inativa: a API não ativa, falta ligar no construtor** (https://drmarciosa79109.activehosted.com/app/builder/630).
-**Remetente:** Elaine Montenegro · apoio@advmais.com (o mesmo do ATM 1).
-**Campanha:** `[sem-atm-27-2026-10] E-MAIL · ONBOARDING · LEADS · v1`.
+**Automação:** 630 `[sem-atm-27-2026-10] ONBOARDING`. Gatilho: entrou na lista 640 → tag 912 → teste dividido em 3 caminhos iguais, um e-mail por versão do botão. Inativa até ser ligada no construtor (a API não ativa).
+**Remetente:** Elaine Montenegro · apoio@advmais.com.
+**Assunto:** Inscrição confirmada: terça, 27/10, às 19h30.
+**Pré-cabeçalho:** Sou eu, a Dra. Elaine, do Seminário de Estruturação Patrimonial da Família. Falta um passo para terça, 27/10.
 
-> **Hora:** 19h30 (confirmada pelo Marcos Paulo em 22/10). A página de captura ainda diz 19h: precisa ser corrigida.
+## Teste A, B e C (só muda o botão)
 
-## Assuntos (A, B e C) e pré-cabeçalho
+| Versão | Botão | Hipótese | Medida |
+|---|---|---|---|
+| A | QUERO ENTRAR NO GRUPO AGORA → | Ação direta | `utm_content=botao_a` |
+| B | RECEBER O LINK DA REUNIÃO → | O benefício (o link) | `utm_content=botao_b` |
+| C | SIM, QUERO PROTEGER MEU LEGADO → | Identidade de guardião do legado | `utm_content=botao_c` |
 
-| | Assunto |
-|---|---|
-| A (direto) | Inscrição confirmada: terça, 27/10, às 19h30 |
-| B (nome) | %FIRSTNAME%, falta só um passo para terça |
-| C (curiosidade) | O link da reunião de terça sai só no grupo |
+Vence a versão com mais cliques por envio (relatório da campanha de cada caminho) e mais entradas no grupo pelo `utm_content`.
 
-**Pré-cabeçalho:** Entre agora no grupo oficial. É de lá que eu libero o acesso ao encontro de terça, 27/10.
+## Estrutura (bem chamativo)
 
-O teste A/B/C no ActiveCampaign divide a lista em partes. Na automação vai um assunto só: proponho o **A**, e o B e o C ficam para os próximos e-mails.
+1. Faixa laranja e **arte do topo clicável**: foto dela no escritório, "Falta só 1 passo." e o botão "ENTRAR NO GRUPO" desenhado.
+2. Título: "A sua inscrição está confirmada. *Falta só um passo.*"
+3. Texto na voz dela, lembrando quem ela é (a base é antiga):
 
-## Corpo
-
-> **A sua inscrição está confirmada**
->
 > Olá, %FIRSTNAME%,
 >
-> A sua inscrição na Reunião com os Guardiões do Legado está registrada. Falta só um passo, e ele é o mais importante.
+> Aqui é a Dra. Elaine Montenegro. Talvez você se lembre de mim do **Seminário de Estruturação Patrimonial da Família**, quando eu abri a caixa preta do inventário e mostrei por que tantas famílias perdem parte do que construíram a vida inteira.
 >
-> O encontro ao vivo é na **terça-feira, 27/10, às 19h30 (horário de Brasília)**, pelo Zoom.
+> A sua inscrição na Reunião com os Guardiões do Legado está registrada. Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.
 >
-> Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.
+> [DIA Terça, 27/10 · HORÁRIO 19h30 de Brasília · ONDE Zoom]
 >
-> O link de acesso sai pelo grupo oficial no WhatsApp, um pouco antes de começarmos. É lá, e só lá, que eu libero a entrada. Quem não está no grupo não recebe o link e acaba perdendo.
+> **O link de acesso sai pelo grupo oficial no WhatsApp**, um pouco antes de começarmos. É lá, e só lá, que eu libero a entrada. Quem não está no grupo não recebe o link e acaba perdendo.
 >
-> **[ ENTRAR NO GRUPO ]**
+> **[BOTÃO A, B ou C]**
 >
 > Só eu e a minha equipe falamos por lá. Não é grupo de conversa, é o seu canal de acesso ao encontro.
+
+4. Cartão escuro **"Quem vai estar com você"**, com a foto redonda: advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do Carvalho de Sá & Montenegro e apresentadora do Seminário. Frase dela: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
+5. Fecho com o **botão de novo**:
+
+> Lembra do que eu sempre digo? Amar não é só sentir, é agir. É uma noite só, e vale muito você estar comigo ao vivo.
 >
-> É uma noite só, e vale muito você estar comigo ao vivo.
+> **[BOTÃO]**
 >
 > Um beijo no coração de cada um de vocês. Fiquem com Deus.
->
 > Dra. Elaine Montenegro
-> CSM Estruturação Patrimonial da Família
 
-**Imagem do topo:** foto da Dra. Elaine com o CTA "ENTRAR NO GRUPO" (a mesma da Mensagem 2 do WhatsApp). **Botão:** link do grupo com UTM `utm_source=activecampaign&utm_medium=email&utm_campaign=sem-atm-27-2026-10_onboarding`.
+Regras conferidas (README §3): sem holding, blindagem, aula, replay ou travessão; dia, hora e onde; biografia só com fatos validados.
 
-## O que mudou em relação ao ATM 1
-
-- Data, hora e o tema da página ("nova oportunidade para proteger o patrimônio da sua família").
-- Saiu "vou abrir uma janela lá dentro que não fica aberta depois": era uma escassez que só se cumpre se houver oferta com prazo. Se for para manter a pré-venda, essa frase volta.
-- O encerramento passou a ser o dela ("Um beijo no coração...").
+**Imagens:** hospedadas no gist secreto do Marcos Paulo (temporário). Antes de reaproveitar em outro evento, subir no Content Manager do ActiveCampaign.
