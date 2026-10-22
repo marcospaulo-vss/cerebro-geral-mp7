@@ -1,0 +1,21 @@
+---
+tipo: projeto
+professor: elaine
+atualizado: 2026-10-22
+---
+
+# Patrimônio Brasil · mensageria pelo número da Dra. Elaine
+
+Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto dos Diamantes Vermelhos (marca Patrimônio Brasil). A fonte do projeto é o gp-operacoes: `empresa/projetos/2026-11-seminario-conjunto/` (`concepcao.md`, seções 1, 6, 12 e 13). Aqui fica só a mensageria que sai pelo número da Dra. Elaine.
+
+| | |
+|---|---|
+| Tag | `pb-2026-11` (template `pb_2026_11_…`, Infobip `[pb-2026-11] …`, bulkId `pb-2026-11-…`) |
+| Datas | CPLs 09, 10 e 11/11 às 19h30 · replay 12/11 · treplay 13/11 · carrinho fecha 15/11 |
+| Remetente | Infobip 2976 (Dra. Elaine) |
+| Grupo VIP (Sendflow) | https://sndflw.com/i/patrimonio-brasil |
+| Identidade | a da página patrimoniobrasil.com.br: creme `#FBF8F3`, laranja `#EF7D00` / `#BC3709`, grafite `#1D1D1B`, Archivo, etiqueta de nome com borda laranja |
+| Copy | [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo\|recuperação de grupo]] |
+| Ações | [[projetos/grupo-participa/elaine/pb-2026-11/notas\|notas]] |
+
+Toda peça da marca passa pela Ana Vieira (gp-operacoes, `marcas-e-publicos/patrimonio-brasil.md`).

@@ -11,5 +11,6 @@ Voltar: [[projetos/grupo-participa/CONTEXT|Grupo Participa]]. Dra. Elaine Monten
 | Projeto | Porta | Status |
 |---|---|---|
 | ATM 2 · live 27/10/2026 | [[projetos/grupo-participa/elaine/atm-27-2026-10/README]] | ativo |
+| Patrimônio Brasil · CPLs 09 a 11/11/2026 (seminário conjunto) | [[projetos/grupo-participa/elaine/pb-2026-11/README]] | ativo |
 
 Novo projeto: copiar a forma de [[projetos/grupo-participa/prof-marcio/atm-2026-10/README|ATM Marcio]] (README, notas, planos, dias, copy/api, copy/email, copy/grupo, pecas).
