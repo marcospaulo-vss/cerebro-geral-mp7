@@ -16,6 +16,7 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto 
 | Grupo VIP (Sendflow) | https://sndflw.com/i/patrimonio-brasil |
 | Identidade | a da página patrimoniobrasil.com.br: creme `#FBF8F3`, laranja `#EF7D00` / `#BC3709`, grafite `#1D1D1B`, Archivo, etiqueta de nome com borda laranja |
 | Copy | [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo\|recuperação de grupo]] |
+| Planilha de mensageria | [seminario-conjunto-2026-11 - MENSAGERIA](https://docs.google.com/spreadsheets/d/1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M/edit), aba API (todo disparo entra aqui com o custo) |
 | Disparos e custo | [[projetos/grupo-participa/elaine/pb-2026-11/controle/api\|controle/api]] |
 | Ações | [[projetos/grupo-participa/elaine/pb-2026-11/notas\|notas]] |
 
