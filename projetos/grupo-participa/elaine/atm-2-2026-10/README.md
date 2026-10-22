@@ -20,7 +20,7 @@ Fonte de tudo abaixo: `empresa/` (gp-operacoes), lido em 22/10/2026 na `origin/h
 - **ActiveCampaign:** lista 640 `[sem-atm-27-2026-10] LEADS`, tag 912 `[sem-atm-27-2026-10] LEAD`, automação **630** `[sem-atm-27-2026-10] ONBOARDING` (entrou na 640 → tag 912 → e-mail 3622), criada em 22/10 e inativa até ser ligada no construtor.
 - **Hora: 19h30** (confirmada em 22/10). A página de captura ainda diz 19h.
 - **Grupo:** `https://sndflw.com/i/sematmout2` (vem da página de obrigado do ATM 2).
-- **Artes:** `pecas/artes/` (gerador `pecas/fonte/gera-artes.js`), sem foto da Dra. Elaine até chegar o banco de fotos.
+- **Copies e imagens:** sempre em `copy/` (ver abaixo). Geradores em `pecas/fonte/`.
 - **Números:** Unnichat (WABA do Marcio, final 7957) para o fluxo de inscrição; Infobip, remetentes dedicados finais 2976 (Elaine Montenegro) e 1864. Números completos na aba CONFIG da planilha.
 - **Página:** `atm.guardioesdolegado.com.br/ak1`, "Reunião com os Guardiões do Legado", terça 27/10 pelo Zoom (a página diz 19h, corrigir para 19h30); o link sai só no grupo.
 - **Peças:** sempre foto da Dra. Elaine com CTA grande no meio + copy embaixo.
@@ -133,7 +133,9 @@ Fonte: `departamentos/marketing/areas/mensageria/processos/abrir-grupos.md` e `p
 | **Planilha de mensageria** (CONFIG com números, tags e listas; NOTAS; API; E-MAIL; GRUPO) | https://docs.google.com/spreadsheets/d/1-Hiw6t2EFk1b8lU8_dtQGztFcTlTTgse3VWAqYtda9U |
 | **Estratégia de API** (Infobip, L2 e L3, 22 a 27/10, teste de formato, custo) | [[projetos/grupo-participa/elaine/atm-2-2026-10/planos/api]] |
 | **Estratégia de e-mail** (ActiveCampaign, L1, 22 a 27/10) | [[projetos/grupo-participa/elaine/atm-2-2026-10/planos/email]] |
-| **Onboarding do inscrito** (API, e-mail e boas-vindas fixada do grupo, com as artes) | [[projetos/grupo-participa/elaine/atm-2-2026-10/onboarding]] |
+| **Copies de onboarding** (API Unnichat, e-mail com HTML A/B/C, boas-vindas fixada do grupo), com as imagens | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/onboarding/README]] (`copy/onboarding/`) |
+| **Copies de reativação por API** (13 peças, cada uma com a arte) | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/reativacao]] (`copy/api/`) |
+| **Copies de reativação por e-mail** (7 e-mails) | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/reativacao]] (`copy/email/`) |
 | Fotos e identidade da Dra. Elaine | [[projetos/grupo-participa/elaine/referencias/README]] |
 | O que foi feito e o que está pendente | [[projetos/grupo-participa/elaine/atm-2-2026-10/notas\|Bloco de notas]] |
 | Concepção do ATM 1 (o modelo) | `empresa/projetos/2026-10-atm-elaine-1/concepcao.md` |

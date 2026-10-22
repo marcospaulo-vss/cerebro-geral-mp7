@@ -48,42 +48,9 @@ Links completos: `https://o.guardioesdolegado.com.br/<slug>`. Teste no final 120
 
 **Agendamento:** a Infobip ignora o horário agendado pela API (`sendAt`). Os envios saem na hora certa por script, depois do teste no 1203.
 
-## 3. Os textos
+## 3. Os textos e as artes
 
-Template: cabeçalho de **imagem** (a arte do envio), botão de URL **"Quero participar"** (no BTW, **"Fazer inscrição"**) e resposta rápida **"Parar mensagens"**. Sempre na primeira pessoa da Dra. Elaine.
-
-### Manhã (capítulos, Marketing)
-
-| Peça | Template | Texto |
-|---|---|---|
-| **M1** · qui 14h | `sem_atm_27_2026_10_m1_mkt` | Lembra de mim? Aqui é a Dra. Elaine Montenegro, do Seminário de Estruturação Patrimonial da Família. Foi lá que eu contei a história do Rafael, que herdou o apartamento dos pais na Barra e perdeu quase metade dele no inventário. / Na terça-feira, 27/10, às 19h30 (horário de Brasília), eu faço uma reunião fechada pelo Zoom para mostrar uma nova oportunidade de proteger o patrimônio da sua família, antes que essa história se repita na sua casa. / Toque em Quero participar e faça a sua inscrição. É gratuita. |
-| **M2** · sex 9h (L3) | `sem_atm_27_2026_10_m2_mkt` | Tem uma coisa que eu não contei no Seminário. Muitas das famílias mais ricas do Brasil nunca passaram por um inventário. Não foi sorte: elas organizaram tudo em vida. E isso não é privilégio de quem tem muito. / Na terça-feira, 27/10, às 19h30 (horário de Brasília), eu mostro como, numa reunião fechada pelo Zoom. / Toque em Quero participar e faça a sua inscrição. |
-| **BTW** · sex 9h (L2) | `sem_atm_27_2026_10_btw_mkt` | Olá, aqui é a Dra. Elaine Montenegro. / Gravei um caso real que eu preciso que você veja: um jovem, filho único, que deveria herdar sozinho o apartamento dos pais e mesmo assim perdeu quase metade do valor só para ficar com o que já era dele. Não por falta de patrimônio, mas por falta de estrutura. / Assista, são poucos minutos 👇 https://s.guardioesdolegado.com.br/youtube / Na terça-feira, 27/10, às 19h30 (horário de Brasília), eu mostro ao vivo, pelo Zoom, como impedir que isso aconteça com a sua família. Toque em Fazer inscrição. |
-| **M3** · sáb 10h | `sem_atm_27_2026_10_m3_mkt` | A reforma tributária mudou a regra do imposto sobre a herança: o ITCMD vai ficar progressivo e pode chegar a 21%. A briga da família desperta, mas é o imposto que marca a hora. / Na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom, eu mostro o que dá para fazer agora, enquanto a regra antiga ainda vale. / Toque em Quero participar e faça a sua inscrição. |
-| **M4** · dom 11h | `sem_atm_27_2026_10_m4_mkt` | Em todos esses anos eu conheci três tipos de família: as que ignoram, as que adiam ("depois eu vejo") e as que resolvem. O grupo que mais me preocupa é o das que adiam, porque o tempo e o imposto não esperam. / Na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom, eu mostro o caminho de quem resolve. / Você vai só saber o que precisa ser feito, ou vai fazer? Toque em Quero participar. |
-| **M5** · seg 8h | `sem_atm_27_2026_10_m5_mkt` | Amanhã, às 19h30 (horário de Brasília), eu faço a minha reunião fechada pelo Zoom com os Guardiões do Legado. / É uma noite só, sem juridiquês, para eu te mostrar uma nova oportunidade de proteger o patrimônio da sua família. / Toque em Quero participar. O link chega só para quem se inscreve. |
-| **M6** · ter 9h | `sem_atm_27_2026_10_m6_mkt` | É hoje, às 19h30 (horário de Brasília), pelo Zoom: a minha Reunião com os Guardiões do Legado. / Você faria uma cirurgia sem diagnóstico? Então não organize o patrimônio da sua família sem antes entender o que está em jogo. É isso que eu te mostro hoje. / Toque em Quero participar e receba o link. |
-
-### Noite (lembretes curtos, aviso para tentar Utilidade)
-
-O molde é o do ATM 1, que passou como Utilidade ("Olá! Aqui é a Dra. Elaine Montenegro. Passando para avisar..."). A frase de efeito fica na **arte**; o texto é só o aviso.
-
-| Peça | Template | Texto |
-|---|---|---|
-| **N1** · qui 20h | `sem_atm_27_2026_10_n1_u1` | Olá! Aqui é a Dra. Elaine Montenegro, do Seminário de Estruturação Patrimonial da Família. Passando para avisar que a minha Reunião com os Guardiões do Legado é na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. Confira mais informações abaixo. |
-| **N2** · sex 19h30 | `sem_atm_27_2026_10_n2_u1` | Olá! Aqui é a Dra. Elaine Montenegro. Passando para lembrar que a minha Reunião com os Guardiões do Legado é na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. Confira mais informações abaixo. |
-| **N3** · sáb 18h | `sem_atm_27_2026_10_n3_u1` | Olá! Aqui é a Dra. Elaine Montenegro. Passando para avisar: faltam 3 dias para a minha Reunião com os Guardiões do Legado, terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. Confira mais informações abaixo. |
-| **N4** · dom 20h30 | `sem_atm_27_2026_10_n4_u1` | Olá! Aqui é a Dra. Elaine Montenegro. Passando para lembrar que a minha Reunião com os Guardiões do Legado é nesta terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. Confira mais informações abaixo. |
-| **N5** · seg 19h | `sem_atm_27_2026_10_n5_u1` | Olá! Aqui é a Dra. Elaine Montenegro. Passando para avisar que a minha Reunião com os Guardiões do Legado é amanhã, terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. Confira mais informações abaixo. |
-| **N6** · ter 13h | `sem_atm_27_2026_10_n6_u1` | Olá! Aqui é a Dra. Elaine Montenegro. Passando para avisar que a minha Reunião com os Guardiões do Legado é hoje, às 19h30 (horário de Brasília), pelo Zoom. Confira mais informações abaixo. |
-
-Se a Meta mandar algum `_u1` para Marketing, ele sai como Marketing (com a sua ordem) ou é cortado.
-
-**Nome do disparo (bulk) na Infobip:** `[sem-atm-27-2026-10] API · <peça> · <lista> · v1` (ex.: `[sem-atm-27-2026-10] API · M1 · L2+L3 · v1`).
-
-## 4. As artes
-
-Na identidade da capa do grupo: fundo claro que vira preto, círculo e telhado laranja, a Dra. Elaine recortada em alta resolução, frase branca com brilho, a ação ("Toque em Quero participar") e a data pequena embaixo. Arquivos em `pecas/artes/sem_atm_27_<peça>.jpg`, gerador `pecas/fonte/gera-artes.js`.
+Todos em [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/reativacao|copy/api/reativacao]], cada peça com a sua arte, o template, o horário e o link. As imagens ficam em `copy/api/imagens/`.
 
 | Formato | Peças |
 |---|---|
@@ -92,9 +59,7 @@ Na identidade da capa do grupo: fundo claro que vira preto, círculo e telhado l
 | Vertical 4:5, foto grande | M2 e BTW (sex 9h) · N4 (dom 20h30) · M6 (ter 9h) |
 | Vertical 4:5, texto grande | N2 (sex 19h30) · M4 (dom 11h) |
 
-![[projetos/grupo-participa/elaine/atm-2-2026-10/pecas/artes/sem_atm_27_m1.jpg]]
-
-## 5. Custo
+## 4. Custo
 
 A Infobip cobra **por envio**: Marketing ~R$ 0,49, Utilidade ~R$ 0,08 (preço medido no ATM Marcio, conferido pelo saldo antes e depois). São **12 envios × 3.226 = ~38.700 mensagens** (o número cai à medida que a base se inscreve).
 
@@ -113,13 +78,13 @@ A Infobip cobra **por envio**: Marketing ~R$ 0,49, Utilidade ~R$ 0,08 (preço me
 
 **O que esperar (estimativa):** 6% a 10% da base inscrita em 12 toques dá **~190 a 320 inscritos pela API**. Isso sai a **~R$ 35 a R$ 58 por inscrito** no cenário recomendado. O ATM Marcio saiu a ~R$ 7,50, mas com base de 6 mil e menos toques. A base aqui é pequena e o número de toques é alto: o custo por inscrito sobe.
 
-## 6. Freios (para não queimar dinheiro nem o número)
+## 5. Freios (para não queimar dinheiro nem o número)
 
 - **Corte por resultado:** depois de cada envio, medir as inscrições com `utm_source=infobip` nas 3 horas seguintes. Se um horário de noite trouxer menos de 0,3% dos entregues, a noite do dia seguinte vira Utilidade ou é cortada.
 - **Saúde do número 2976:** 12 mensagens em 6 dias é muito para uma base antiga. Se o "Parar mensagens" passar de 2% num envio, ou se a qualidade do número cair de HIGH, pausar a noite e avisar.
 - **Fim de semana:** o ATM de julho ensinou a não disparar de sexta a domingo. Está na régua por pedido seu, e o resultado de sábado e domingo decide se a gente mantém.
 
-## 7. Antes de cada envio
+## 6. Antes de cada envio
 
 1. Tirar inscritos, quem parou mensagens e a blocklist.
 2. Template aprovado e categoria conferida; arte e link certos; número 2976.
