@@ -62,6 +62,8 @@ Todos em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/api/reativacao|co
 
 ## 4. Custo
 
+> **Orçamento em três versões (alta ~R$ 2.950, média ~R$ 2.100, baixa ~R$ 970), somando os inscritos:** [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/api-orcamento|api-orcamento]]. O teto de qualquer evento é R$ 2.500 a R$ 3.000. A programação abaixo, com 12 envios, passa do teto se somar os inscritos: vale a versão escolhida.
+
 Tudo Utilidade: **~R$ 0,08 por envio** (preço medido no ATM Marcio, conferido pelo saldo antes e depois).
 
 | | Conta | Total |
