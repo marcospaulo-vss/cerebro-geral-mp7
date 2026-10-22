@@ -49,4 +49,4 @@ Gerador: `pecas/fonte/gera-arte-rec-grupo.js`. Link da imagem: https://gist.gith
 
 ## Público
 
-Planilha `[PATRIMÔNIO BRASIL] LEADS - Recuperação Grupo VIP` (22/10, só no Mac; dado de lead não entra no repositório): 1.105 MQL da BL2. 1.023 nunca entraram no grupo e 82 entraram e saíram. Esta onda manda só para os que **nunca entraram**: 763 celulares válidos e únicos. 259 telefones vieram fora do formato de celular brasileiro, a maioria começando com 55 55, o que parece ser o DDI duplicado, e ficaram de fora.
+Planilha `[PATRIMÔNIO BRASIL] LEADS - Recuperação Grupo VIP` (22/10, só no Mac; dado de lead não entra no repositório): 1.105 MQL da BL2. 1.023 nunca entraram no grupo e 82 entraram e saíram. Enviado em 22/10, 16h07, para a base toda: 844 celulares válidos e únicos (763 que nunca entraram + 81 que saíram). 259 telefones vieram fora do formato de celular brasileiro, a maioria começando com 55 55, o que parece ser o DDI duplicado, e ficaram de fora.
