@@ -131,6 +131,7 @@ Fonte: `departamentos/marketing/areas/mensageria/processos/abrir-grupos.md` e `p
 | Preciso de | Abra |
 |---|---|
 | **Planilha de mensageria** (CONFIG com números, tags e listas; NOTAS; API; E-MAIL; GRUPO) | https://docs.google.com/spreadsheets/d/1-Hiw6t2EFk1b8lU8_dtQGztFcTlTTgse3VWAqYtda9U |
+| **Reativação até a live** (história em 4 capítulos, API e e-mail, custo) | [[projetos/grupo-participa/elaine/atm-2-2026-10/planos/reativacao]] |
 | **Onboarding do inscrito** (API, e-mail e boas-vindas fixada do grupo, com as artes) | [[projetos/grupo-participa/elaine/atm-2-2026-10/onboarding]] |
 | Fotos e identidade da Dra. Elaine | [[projetos/grupo-participa/elaine/referencias/README]] |
 | O que foi feito e o que está pendente | [[projetos/grupo-participa/elaine/atm-2-2026-10/notas\|Bloco de notas]] |

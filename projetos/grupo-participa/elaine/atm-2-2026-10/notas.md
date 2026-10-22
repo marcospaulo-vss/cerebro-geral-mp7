@@ -53,3 +53,4 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 09:00 | Chat | `onboarding.md`: API, e-mail e a boas-vindas fixada do grupo (com a descrição do grupo) num arquivo só; as copies antigas de `copy/api` e `copy/email` saíram | FEITO | ALTA |
 | 09:00 | Grupo | Boas-vindas fixada do grupo escrita: falta aprovar e a frente Grupo enviar e fixar | PENDENTE | ALTA |
 | 09:15 | Chat | Copies do onboarding (API, e-mail, grupo, biografia na arte) passadas para a primeira pessoa da Dra. Elaine; tabela "Nomes para copiar" com a tag no topo do onboarding.md | FEITO | ALTA |
+| 09:40 | API + E-mail | Estratégia de reativação: [[projetos/grupo-participa/elaine/atm-2-2026-10/planos/reativacao\|plano]] (história do Rafael em 4 capítulos; 5 disparos de API para L2+L3, 4 para inscritos, 7 e-mails), 9 artes clean e linhas nas abas API e E-MAIL da planilha | PENDENTE (revisão) | ALTA |
