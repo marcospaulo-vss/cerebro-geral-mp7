@@ -68,3 +68,4 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 12:45 | API | Credencial `Infobip` criada no n8n com a permissão do Marcos Paulo (Header Auth, restrita ao domínio da Infobip), ligada nos 3 nós de envio e fluxo **publicado** (ativo). Webhook respondeu 200 a um teste vazio, sem envio | FEITO | ALTA |
 | 12:45 | API | Teste ponta a ponta: do 1203, mandar "Entrar no grupo" para o 2976 e conferir as 2 mensagens; depois "Sair" | PENDENTE | ALTA |
 | 12:35 | API | Falta o gatilho de envio do template na inscrição (AC → n8n → template com payload `QUERO_GRUPO` e `SAIR` nos botões) | PENDENTE | ALTA |
+| 12:50 | API | Meta aprovou os dois como **UTILIDADE** (APPROVED/UTILITY): usar o `sem_atm_27_2026_10_insc_u1`; o `_u2` fica de reserva. Custo de referência do Marcos Paulo: R$ 0,05 por toque (template e cada mensagem dentro da janela) | FEITO | ALTA |
