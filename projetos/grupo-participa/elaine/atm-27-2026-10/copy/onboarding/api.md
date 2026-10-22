@@ -12,6 +12,21 @@ Voltar: [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/README|
 
 **Número:** WABA do Unnichat, final 7957 (completo na aba CONFIG da planilha). **Nome dos templates:** `sem_atm_27_2026_10_insc_v1`, `_v2`, `_v3`.
 
+## Versão Infobip + n8n (22/10, 12h30)
+
+Pedido do Marcos Paulo: o onboarding sai pelo **número da Dra. Elaine na Infobip (final 2976)**, com o clique tratado no n8n.
+
+1. **Template** `sem_atm_27_2026_10_insc_u1` (reserva `_u2`), Utilidade, arte `sem_atm_27_insc.jpg` no cabeçalho, botões de resposta **Entrar no grupo** (payload `QUERO_GRUPO`) e **Sair** (payload `SAIR`).
+   > Olá! Aqui é a Dra. Elaine Montenegro.
+   >
+   > Aviso: a sua inscrição na minha Reunião com os Guardiões do Legado está registrada para terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
+   >
+   > O link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.
+2. **Clique em Entrar no grupo** abre a janela de 24h e o n8n manda a Mensagem 1 (abre com "Inscrição confirmada. ✅" no lugar de "Presença confirmada") e a Mensagem 2 como imagem (`sem_atm_27_grupo.jpg`) com o texto na legenda, que termina em "Toque no link acima para entrar".
+3. **Sair**: a mensagem do botão Sair abaixo.
+
+Fluxo: `[sem-atm-27-2026-10] ONBOARDING API · Infobip 2976` no n8n. O andamento está no [[projetos/grupo-participa/elaine/atm-27-2026-10/notas|bloco de notas]].
+
 ### Arte do template: "Prazer, eu sou a Dra. Elaine"
 
 ![[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/imagens/sem_atm_27_insc.jpg]]
