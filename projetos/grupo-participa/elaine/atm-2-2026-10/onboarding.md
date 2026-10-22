@@ -18,11 +18,30 @@ Voltar: [[projetos/grupo-participa/elaine/atm-2-2026-10/README|ATM 2 Elaine]]. T
 
 | Quando | Canal | O que sai | Objetivo |
 |---|---|---|---|
-| Na hora da inscrição | API (Unnichat) | Template "Quem é a Dra. Elaine" com os botões **Confirmar participação** e **Sair** | Lembrar quem ela é e abrir a conversa |
+| Na hora da inscrição | API (Unnichat) | Template "Prazer, eu sou a Dra. Elaine" com os botões **Confirmar participação** e **Sair** | Lembrar quem ela é e abrir a conversa |
 | Clicou em Confirmar | API | Mensagem 1: presença confirmada + agenda + biografia | Pré-agendamento |
 | Logo depois | API | Mensagem 2: "98% concluída, falta 1 passo" + botão do grupo | Levar para o grupo |
 | Na hora da inscrição | E-mail (ActiveCampaign) | E-mail "Falta só 1 passo: entre no grupo", botão em teste A, B e C | Levar para o grupo |
 | Entrou no grupo | Grupo | Mensagem de boas-vindas **fixada** | Regras, data e hora, segurança |
+
+## Nomes para copiar (sempre com a tag `sem-atm-27-2026-10`)
+
+O Unnichat e a Meta só aceitam letras minúsculas, números e underscore no nome do template: a tag entra como `sem_atm_27_2026_10`.
+
+| Onde | O quê | Nome |
+|---|---|---|
+| Unnichat | Template de inscrição v1 (com a arte) | `sem_atm_27_2026_10_insc_v1` |
+| Unnichat | Template de inscrição v2 (com a arte) | `sem_atm_27_2026_10_insc_v2` |
+| Unnichat | Template de inscrição v3 (sem arte, reserva) | `sem_atm_27_2026_10_insc_v3` |
+| Unnichat | Fluxo do onboarding | `[sem-atm-27-2026-10] ONBOARDING API` |
+| ActiveCampaign | Automação | `[sem-atm-27-2026-10] ONBOARDING` (id 630) |
+| ActiveCampaign | E-mail A | `[sem-atm-27-2026-10] E-MAIL · ONBOARDING · A` |
+| ActiveCampaign | E-mail B | `[sem-atm-27-2026-10] E-MAIL · ONBOARDING · B` |
+| ActiveCampaign | E-mail C | `[sem-atm-27-2026-10] E-MAIL · ONBOARDING · C` |
+| ActiveCampaign | Lista e tag | `[sem-atm-27-2026-10] LEADS` (640) · `[sem-atm-27-2026-10] LEAD` (912) |
+| Artes | Template / Mensagem 2 | `sem_atm_27_insc.jpg` · `sem_atm_27_grupo.jpg` |
+
+**Voz:** tudo na **primeira pessoa da Dra. Elaine** ("eu", "minha reunião", "eu envio o link"), pedido do Marcos Paulo em 22/10. Atenção: no ATM Marcio a 1ª pessoa foi um dos motivos de template virar Marketing (`prof-marcio/atm-2026-10/pecas/README.md`). Por isso a v3 continua a mais neutra.
 
 Regras de todas as peças (README §3): sem holding, blindagem, aula, professor, aluno, replay e travessão; sempre dia, hora e onde; biografia só com fatos validados; o vocativo é "guardião e guardiã do legado".
 
@@ -32,41 +51,45 @@ Regras de todas as peças (README §3): sem holding, blindagem, aula, professor,
 
 **Número:** WABA do Unnichat, final 7957 (completo na aba CONFIG da planilha). **Nome dos templates:** `sem_atm_27_2026_10_insc_v1`, `_v2`, `_v3`.
 
-### Arte do template: "Quem é a Dra. Elaine"
+### Arte do template: "Prazer, eu sou a Dra. Elaine"
 
 ![[projetos/grupo-participa/elaine/atm-2-2026-10/pecas/artes/sem_atm_27_insc.jpg]]
 
-Foto à direita, biografia à esquerda (quase 20 anos de advocacia, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, apresentadora do Seminário de Estruturação Patrimonial da Família). Arquivo: `pecas/artes/sem_atm_27_insc.jpg`.
+Foto à direita, biografia à esquerda na primeira pessoa ("Sou advogada há quase 20 anos...", "Sou vice-presidente... da OAB Barra", "Apresento o Seminário de Estruturação Patrimonial da Família"). Arquivo: `pecas/artes/sem_atm_27_insc.jpg`.
 
 ### Template de inscrição (submeter os três, usar o primeiro que voltar Utilidade)
 
 Todos: categoria **Utilidade** (o formulário do Unnichat abre em Marketing: conferir), rodapé `Para parar de receber mensagens, toque em Sair.`, botões de resposta rápida **Confirmar participação** e **Sair**.
 
-**v1 (com a arte, molde "Aviso" que passou em 14 e 15/10)**
+**v1 · `sem_atm_27_2026_10_insc_v1`** (com a arte, molde "Aviso" que passou em 14 e 15/10)
 
-> Aviso: a sua inscrição na Reunião com os Guardiões do Legado, com a Dra. Elaine Montenegro, está registrada para terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
+> Aviso: a sua inscrição na minha Reunião com os Guardiões do Legado está registrada para terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
 >
-> O link de acesso será enviado somente no grupo oficial do WhatsApp.
+> Eu envio o link de acesso somente no grupo oficial do WhatsApp.
 >
 > Toque em Confirmar participação para receber o link do grupo.
+>
+> Dra. Elaine Montenegro
 
-**v2 (com a arte, molde "Olá! Este é um aviso")**
+**v2 · `sem_atm_27_2026_10_insc_v2`** (com a arte, molde "Olá! Este é um aviso")
 
-> Olá! Este é um aviso referente à sua inscrição na Reunião com os Guardiões do Legado, com a Dra. Elaine Montenegro, do Seminário de Estruturação Patrimonial da Família.
+> Olá! Aqui é a Dra. Elaine Montenegro, do Seminário de Estruturação Patrimonial da Família. Este é um aviso referente à sua inscrição na minha Reunião com os Guardiões do Legado.
 >
 > 📅 Terça-feira, 27/10
 > ⏰ 19h30 (horário de Brasília)
-> 📍 Zoom, com o link enviado no grupo oficial do WhatsApp
+> 📍 Zoom, com o link que eu envio no grupo oficial do WhatsApp
 >
 > Toque em Confirmar participação para receber o link do grupo.
 
-**v3 (sem arte, a reserva mais segura)**
+**v3 · `sem_atm_27_2026_10_insc_v3`** (sem arte, a reserva mais segura)
 
-> Inscrição registrada: Reunião com os Guardiões do Legado, terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
+> Inscrição registrada na minha Reunião com os Guardiões do Legado: terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
 >
 > Confira mais informações abaixo.
+>
+> Dra. Elaine Montenegro
 
-No texto do template entra só o nome dela: currículo no corpo puxa a Meta para Marketing (~4x mais caro). A biografia completa está na arte e na Mensagem 1, que é livre.
+No texto do template entra só o nome dela, sem currículo: currículo no corpo puxa a Meta para Marketing (~4x mais caro). A biografia completa está na arte e na Mensagem 1, que é livre.
 
 ### Mensagem 1 (depois do "Confirmar participação")
 
@@ -75,11 +98,13 @@ No texto do template entra só o nome dela: currículo no corpo puxa a Meta para
 > Anote na sua agenda:
 > *Terça-feira, 27 de outubro, às 19h30 (horário de Brasília), pelo Zoom.*
 >
-> Nessa reunião fechada, a Dra. Elaine Montenegro vai mostrar uma nova oportunidade para proteger o patrimônio da sua família, para que os seus filhos não passem por anos de inventário e desentendimento.
+> Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família, para que os seus filhos não passem por anos de inventário e desentendimento.
 >
-> *Quem é a Dra. Elaine:* advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do escritório Carvalho de Sá & Montenegro e apresentadora do Seminário de Estruturação Patrimonial da Família. É ela quem diz: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
+> Se você não se lembra de mim: sou advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do escritório Carvalho de Sá & Montenegro e apresento o Seminário de Estruturação Patrimonial da Família. E eu sempre digo: o patrimônio não destrói as famílias. O que destrói é a falta de organização.
 >
 > Falta um passo para você receber o link de acesso. Vou te mandar agora.
+>
+> Dra. Elaine Montenegro
 
 ### Mensagem 2 (logo depois, com a arte e o botão do grupo)
 
@@ -89,19 +114,19 @@ No texto do template entra só o nome dela: currículo no corpo puxa a Meta para
 
 > Sua inscrição está 98% concluída. ✅
 >
-> *Falta só 1 passo: entre no grupo oficial da reunião.*
+> *Falta só 1 passo: entre no grupo oficial da minha reunião.*
 >
 > 👉 https://sndflw.com/i/sematmout2
 >
-> O link da Reunião com os Guardiões do Legado (terça-feira, 27/10, às 19h30, horário de Brasília, pelo Zoom) é enviado *somente no grupo*. Quem não entra, não recebe.
+> O link da Reunião com os Guardiões do Legado (terça-feira, 27/10, às 19h30, horário de Brasília, pelo Zoom) eu envio *somente no grupo*. Quem não entra, não recebe.
 >
-> Só a Dra. Elaine e a equipe falam por lá. Não é grupo de conversa.
+> Só eu e a minha equipe falamos por lá. Não é grupo de conversa.
 >
 > Toque no botão abaixo para entrar. Leva menos de 30 segundos.
 
 ### Botão Sair
 
-> Pronto, você não vai mais receber mensagens sobre este encontro.
+> Pronto. Você não vai mais receber as minhas mensagens sobre este encontro.
 
 ---
 
@@ -135,7 +160,7 @@ Vence a versão com mais cliques por envio e mais entradas no grupo pelo `utm_co
 >
 > Aqui é a Dra. Elaine Montenegro. Talvez você se lembre de mim do **Seminário de Estruturação Patrimonial da Família**, quando eu abri a caixa preta do inventário e mostrei por que tantas famílias perdem parte do que construíram a vida inteira.
 >
-> A sua inscrição na Reunião com os Guardiões do Legado está registrada. Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.
+> A sua inscrição na minha Reunião com os Guardiões do Legado está registrada. Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.
 >
 > [DIA Terça, 27/10 · HORÁRIO 19h30 de Brasília · ONDE Zoom]
 >
@@ -145,7 +170,7 @@ Vence a versão com mais cliques por envio e mais entradas no grupo pelo `utm_co
 >
 > Só eu e a minha equipe falamos por lá. Não é grupo de conversa, é o seu canal de acesso ao encontro.
 
-4. Cartão escuro **"Quem vai estar com você"**: advogada há quase 20 anos, especialista em estruturação patrimonial da família, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do Carvalho de Sá & Montenegro e apresentadora do Seminário. Frase: "O patrimônio não destrói as famílias. O que destrói é a falta de organização."
+4. Cartão escuro **"Prazer, eu sou a" Dra. Elaine Montenegro**: "Sou advogada há quase 20 anos, especialista em estruturação patrimonial da família. Sou vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do escritório Carvalho de Sá & Montenegro e apresento o Seminário de Estruturação Patrimonial da Família. E eu sempre digo: o patrimônio não destrói as famílias. O que destrói é a falta de organização."
 5. Fecho:
 
 > Lembra do que eu sempre digo? Amar não é só sentir, é agir. É uma noite só, e vale muito você estar comigo ao vivo.
@@ -161,7 +186,7 @@ As imagens do e-mail estão no gist secreto do Marcos Paulo (temporário). Antes
 
 ## 3. Grupo (WhatsApp): boas-vindas fixada
 
-Enviada pela equipe assim que o grupo abre e **fixada no topo** (Fixar mensagem > 30 dias). Vai com a arte "Quem é a Dra. Elaine" (`pecas/artes/sem_atm_27_insc.jpg`), para quem chega pelo grupo também lembrar quem ela é. Grupo só de administradores, com a antifraude ligada antes do primeiro convite (README §7). Sem `@all`.
+Enviada pela equipe assim que o grupo abre e **fixada no topo** (Fixar mensagem > 30 dias). Vai com a arte "Prazer, eu sou a Dra. Elaine" (`pecas/artes/sem_atm_27_insc.jpg`), para quem chega pelo grupo também lembrar quem ela é. Grupo só de administradores, com a antifraude ligada antes do primeiro convite (README §7). Sem `@all`.
 
 ### Mensagem fixada
 
@@ -190,7 +215,7 @@ Enviada pela equipe assim que o grupo abre e **fixada no topo** (Fixar mensagem 
 
 ### Descrição do grupo (campo "Descrição")
 
-> Grupo oficial da Reunião com os Guardiões do Legado, com a Dra. Elaine Montenegro. Terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. O link da reunião é enviado somente aqui. Só administradores enviam mensagens. Nunca pedimos senha, código, pagamento ou dados no privado.
+> Aqui é a Dra. Elaine Montenegro. Este é o grupo oficial da minha Reunião com os Guardiões do Legado: terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. Eu envio o link da reunião somente aqui. Só eu e a minha equipe enviamos mensagens. Nunca pedimos senha, código, pagamento ou dados no privado.
 
 ### Por que assim
 

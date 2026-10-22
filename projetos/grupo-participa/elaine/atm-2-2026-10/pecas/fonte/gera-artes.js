@@ -1,6 +1,7 @@
 // Artes da mensageria do ATM 2 da Dra. Elaine (Reunião com os Guardiões do Legado, ter 27/10/2026, 19h30).
 // v3 (22/10, pedido do Marcos Paulo): clean. Poucos elementos, muito respiro, uma ideia por arte.
-// - insc: "quem é a Dra. Elaine". Foto à direita, biografia à esquerda. A base é antiga e precisa lembrar dela.
+// Sempre na primeira pessoa da Dra. Elaine (pedido de 22/10).
+// - insc: "Prazer, eu sou a Dra. Elaine". Foto à direita, biografia à esquerda. A base é antiga e precisa lembrar dela.
 // - grupo: Érico ("Sua inscrição está 98% concluída", falta 1 passo) + Ladeira (um pedido só, instrução explícita
 //   para um público de 50+ que não infere: "toque no botão Entrar no grupo").
 // Bio só com o que está validado (README §3). Sem holding, blindagem, aula, replay, travessão.
@@ -37,10 +38,10 @@ li b{color:#fff}
 .rod{position:absolute;left:80px;bottom:80px;width:470px;padding-top:26px;border-top:2px solid var(--linha);font-size:23px;line-height:1.5;color:var(--cinza)}
 .rod b{display:block;color:var(--creme);font-size:25px}
 </style></head><body><div class="foto"></div><div class="fade"></div><div class="top"></div>
-<div class="bloco"><div class="k">QUEM É</div><h1>Dra. Elaine<em>Montenegro</em></h1><div class="fio"></div>
-<ul><li>Advogada há <b>quase 20 anos</b>, especialista em estruturação patrimonial da família</li>
-<li><b>Vice-presidente</b> da Comissão de Estruturação de Ativos e Negócios da <b>OAB Barra</b></li>
-<li>Apresentadora do <b>Seminário de Estruturação Patrimonial da Família</b></li></ul></div>
+<div class="bloco"><div class="k">PRAZER, EU SOU A</div><h1>Dra. Elaine<em>Montenegro</em></h1><div class="fio"></div>
+<ul><li>Sou advogada há <b>quase 20 anos</b>, especialista em estruturação patrimonial da família</li>
+<li>Sou <b>vice-presidente</b> da Comissão de Estruturação de Ativos e Negócios da <b>OAB Barra</b></li>
+<li>Apresento o <b>Seminário de Estruturação Patrimonial da Família</b></li></ul></div>
 <div class="rod"><b>Reunião com os Guardiões do Legado</b>Terça, 27/10 · 19h30 (Brasília) · Zoom</div>
 </body></html>`;
 

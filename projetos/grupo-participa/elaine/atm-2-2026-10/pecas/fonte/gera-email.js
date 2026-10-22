@@ -49,7 +49,7 @@ const html = (v, rotulo) => `<!DOCTYPE html>
 <h1 style="margin:0 0 24px 0;color:#221F22;font-size:34px;line-height:1.2;font-weight:700;${S}">Falta só 1 passo:<br><span style="color:#F07A1A;font-style:italic;">entre no grupo.</span></h1>
 ${p('Olá, %FIRSTNAME%,')}
 ${p('Aqui é a Dra. Elaine Montenegro. Talvez você se lembre de mim do <strong>Seminário de Estruturação Patrimonial da Família</strong>, quando eu abri a caixa preta do inventário e mostrei por que tantas famílias perdem parte do que construíram a vida inteira.')}
-${p('A sua inscrição na Reunião com os Guardiões do Legado está registrada. Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.')}
+${p('A sua inscrição na minha Reunião com os Guardiões do Legado está registrada. Nessa reunião fechada, eu vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.')}
 
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 24px 0;border:2px solid #E7DDD1;border-radius:12px;"><tr>
 <td width="40%" style="padding:14px 16px;border-right:2px solid #E7DDD1;"><span style="display:block;color:#8C8279;font-size:11px;font-weight:700;letter-spacing:2px;${F}">DIA</span><span style="display:block;color:#221F22;font-size:19px;font-weight:700;${S}">Terça, 27/10</span></td>
@@ -66,10 +66,10 @@ ${p('Só eu e a minha equipe falamos por lá. Não é grupo de conversa, é o se
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#221F22;border-radius:14px;"><tr>
 
 <td valign="top" style="padding:22px 26px;">
-<p style="margin:0 0 6px 0;color:#F07A1A;font-size:12px;font-weight:700;letter-spacing:3px;${F}">QUEM VAI ESTAR COM VOCÊ</p>
+<p style="margin:0 0 6px 0;color:#F07A1A;font-size:12px;font-weight:700;letter-spacing:3px;${F}">PRAZER, EU SOU A</p>
 <p style="margin:0 0 8px 0;color:#FFFFFF;font-size:20px;font-weight:700;${S}">Dra. Elaine Montenegro</p>
-<p style="margin:0 0 12px 0;color:#E2DAD0;font-size:15px;line-height:1.6;${F}">Advogada há quase 20 anos, especialista em estruturação patrimonial da família. Vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do escritório Carvalho de Sá &amp; Montenegro e apresentadora do Seminário de Estruturação Patrimonial da Família.</p>
-<p style="margin:0;color:#F6EFE6;font-size:15px;line-height:1.55;font-style:italic;${S}">"O patrimônio não destrói as famílias. O que destrói é a falta de organização."</p>
+<p style="margin:0 0 12px 0;color:#E2DAD0;font-size:15px;line-height:1.6;${F}">Sou advogada há quase 20 anos, especialista em estruturação patrimonial da família. Sou vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra, sócia do escritório Carvalho de Sá &amp; Montenegro e apresento o Seminário de Estruturação Patrimonial da Família.</p>
+<p style="margin:0;color:#F6EFE6;font-size:15px;line-height:1.55;font-style:italic;${S}">E eu sempre digo: "o patrimônio não destrói as famílias. O que destrói é a falta de organização."</p>
 </td></tr></table>
 </td></tr>
 
@@ -83,7 +83,7 @@ ${botao(v, rotulo)}
 <tr><td align="center" style="padding:18px 40px 28px 40px;border-top:1px solid #EFE8DF;">
 <p style="margin:0 0 6px 0;color:#8C8279;font-size:12px;line-height:1.6;${F}">CSM Estruturação Patrimonial da Família</p>
 <p style="margin:0 0 6px 0;color:#8C8279;font-size:12px;line-height:1.6;${F}">%SENDER-INFO-SINGLELINE%</p>
-<p style="margin:0;color:#8C8279;font-size:12px;line-height:1.6;${F}">Você recebe este e-mail porque se inscreveu na Reunião com os Guardiões do Legado. <a href="%UNSUBSCRIBELINK%" style="color:#8C8279;text-decoration:underline;">Não quero mais receber</a>.</p>
+<p style="margin:0;color:#8C8279;font-size:12px;line-height:1.6;${F}">Você recebe este e-mail porque se inscreveu na minha Reunião com os Guardiões do Legado. <a href="%UNSUBSCRIBELINK%" style="color:#8C8279;text-decoration:underline;">Não quero mais receber</a>.</p>
 </td></tr>
 
 </table></td></tr></table>

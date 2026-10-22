@@ -52,3 +52,4 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 08:50 | E-mail | Subir no AC: ainda fora do ar (erro 522 desde 08h18) | PENDENTE | ALTA |
 | 09:00 | Chat | `onboarding.md`: API, e-mail e a boas-vindas fixada do grupo (com a descrição do grupo) num arquivo só; as copies antigas de `copy/api` e `copy/email` saíram | FEITO | ALTA |
 | 09:00 | Grupo | Boas-vindas fixada do grupo escrita: falta aprovar e a frente Grupo enviar e fixar | PENDENTE | ALTA |
+| 09:15 | Chat | Copies do onboarding (API, e-mail, grupo, biografia na arte) passadas para a primeira pessoa da Dra. Elaine; tabela "Nomes para copiar" com a tag no topo do onboarding.md | FEITO | ALTA |
