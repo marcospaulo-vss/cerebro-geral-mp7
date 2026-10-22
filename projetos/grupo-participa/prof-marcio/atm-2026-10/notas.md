@@ -106,3 +106,11 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 18h18 | API | Recuperação 2ª rodada (`*_grupo_u2`) | link do Sendflow com problema |
 
 **Resumo do dia:** (preencher no fim do dia)
+
+## 22/10/2026 (qui)
+
+| Hora | Canal | Ação | Resultado | Imp. |
+|---|---|---|---|---|
+| 02h | Planilha | Abas API e EMAIIL reescritas: um disparo por linha, em ordem, nome `Lista · Etapa · Código · Peça`, copy completa, métricas da Infobip e do ActiveCampaign; backups ocultos "(cópia 21-10)" | API: 27 disparos · 55.881 enviados · 45.188 entregues. E-mail: 21 campanhas · 61.405 enviados · 4.816 aberturas únicas · 178 cliques | ALTA |
+| 02h | Drive | Pasta "Mensageria ATM 19 a 21-10" (em ATM - Black Friday) com API, E-mail, Grupo e LEIA PRIMEIRO (padrão e fontes) | padrão em [[mensageria/padrao-registro-disparos]] | ALTA |
+| 02h | E-mail | Divergência: 3594/3598/3602 (18h30) e 3595/3599/3603 (19h30) saíram com o botão para a página de inscrição, não para o Zoom | registrado na planilha e no Drive | MÉDIA |

@@ -33,6 +33,7 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Se a tarefa é | Leia |
 |---|---|
 | Entender a área da casa | [[empresa/departamentos/marketing/areas/mensageria/CONTEXT]] e o `playbook.md` dela, seções 1 e 4 |
+| Registrar e nomear disparos (histórico) | [[mensageria/padrao-registro-disparos]] |
 | Disparar por API | [[empresa/departamentos/marketing/areas/mensageria/processos/disparar-por-api]] e o `playbook.md`, seções 5.6 e 7 |
 | Disparo pedido pelo Comercial | O `playbook.md` da Mensageria, seção 5.8, e o processo de disparo |
 | Montar régua de lançamento | `empresa/.../mensageria/processos/montar-regua-de-lancamento.md` |
