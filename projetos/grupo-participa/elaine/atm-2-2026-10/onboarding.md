@@ -55,7 +55,7 @@ Regras de todas as peças (README §3): sem holding, blindagem, aula, professor,
 
 ![[projetos/grupo-participa/elaine/atm-2-2026-10/pecas/artes/sem_atm_27_insc.jpg]]
 
-Foto à direita, biografia à esquerda na primeira pessoa ("Sou advogada há quase 20 anos...", "Sou vice-presidente... da OAB Barra", "Apresento o Seminário de Estruturação Patrimonial da Família"). Arquivo: `pecas/artes/sem_atm_27_insc.jpg`.
+Na identidade da capa do grupo (v4, 22/10): ela no círculo laranja, "Prazer, eu sou a Dra. Elaine Montenegro" e a biografia embaixo, na primeira pessoa ("Sou advogada há quase 20 anos...", "Sou vice-presidente... da OAB Barra", "Apresento o Seminário de Estruturação Patrimonial da Família"). Arquivo: `pecas/artes/sem_atm_27_insc.jpg`.
 
 ### Template de inscrição (submeter os três, usar o primeiro que voltar Utilidade)
 
@@ -110,7 +110,7 @@ No texto do template entra só o nome dela, sem currículo: currículo no corpo 
 
 ![[projetos/grupo-participa/elaine/atm-2-2026-10/pecas/artes/sem_atm_27_grupo.jpg]]
 
-Érico ("Sua inscrição está 98% concluída", falta 1 passo) + Ladeira (um pedido só, instrução explícita para o público de 50+). Arquivo: `pecas/artes/sem_atm_27_grupo.jpg`. **Botão de link:** "Entrar no grupo" → `https://sndflw.com/i/sematmout2`.
+Na identidade da capa do grupo: barra "98% concluída" (Érico), "Falta só 1 passo: entre no grupo" e um pedido só, "Toque em Entrar no grupo" (Ladeira). Arquivo: `pecas/artes/sem_atm_27_grupo.jpg`. **Botão de link:** "Entrar no grupo" → `https://sndflw.com/i/sematmout2`.
 
 > Sua inscrição está 98% concluída. ✅
 >

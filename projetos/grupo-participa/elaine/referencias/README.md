@@ -18,6 +18,8 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Fotos mandadas pelo 
 
 As fotos do escritório e da sala foram geradas por IA (Nano Banana) a partir das de estúdio.
 
+**Recortes sem fundo** (`fotos/recortes/`, macOS Vision, 22/10) e a **capa do grupo** (`capa_grupo_27-10.png`): a identidade v4 das artes (fundo claro que vira preto, círculo e telhado laranja, texto branco com brilho) vem dela.
+
 ## Identidade usada nas artes
 
 **v3 clean (22/10, pedido do Marcos Paulo):** poucos elementos e uma ideia por arte. Template de inscrição = "Quem é a Dra. Elaine" (foto à direita, biografia à esquerda). Grupo = "Sua inscrição está 98% concluída. Falta só 1 passo: entre no grupo" (Érico) + um pedido só (Ladeira), sem foto. E-mail sem foto grande: ela só num canto do cabeçalho.
