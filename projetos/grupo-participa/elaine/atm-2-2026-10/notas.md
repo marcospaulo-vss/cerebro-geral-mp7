@@ -17,7 +17,12 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 22/10 | Concepção, cronograma e tarefas do ATM 2 | Arthur | ALTA |
 | 22/10 | Hora da live, do replay e do treplay | Arthur | ALTA |
 | 22/10 | Listas do ATM 2 e do by the way | Victor Hugo | ALTA |
-| 22/10 | Remetente, números da API e revisor da copy na voz da Dra. Elaine | Jéssica / Arthur | ALTA |
+| 22/10 | Revisor da copy na voz da Dra. Elaine (números já definidos: aba CONFIG) | Jéssica / Arthur | ALTA |
+| 22/10 | Hora: a página diz 19h, o README diz 19h30 | Marcos Paulo | ALTA |
+| 22/10 | Aprovar copies do fluxo Unnichat (3 templates + 2 mensagens) e do e-mail de onboarding | Marcos Paulo | ALTA |
+| 22/10 | Banco de fotos da Dra. Elaine (não achei no repositório nem no Drive) | Marcos Paulo | ALTA |
+| 22/10 | Link do grupo (Sendflow não conectado) | Marcos Paulo | ALTA |
+| 22/10 | Compartilhar a planilha com todos (o conector só compartilha por e-mail) | Marcos Paulo | MÉDIA |
 
 ## 22/10/2026
 
@@ -25,3 +30,8 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 |---|---|---|---|---|
 | 22/10 | Chat | Levantamento dos ATMs da Dra. Elaine no gp-operacoes; README do projeto criado | FEITO | ALTA |
 | 22/10 | Chat | Terminais abertos: API, E-mail e Grupo | FEITO | MÉDIA |
+| 02:52 | API | Padrão do evento: tag `sem-atm-27-2026-10` na frente de todo template, disparo, campanha, lista e automação. Processo em [[mensageria/setup-de-evento]] | FEITO | ALTA |
+| 02:52 | API | ActiveCampaign: a lista 640 `[sem-atm-27-2026-10] LEADS` e a tag 912 `[sem-atm-27-2026-10] LEAD` já existiam (criadas em 21/10, 3 contatos). Nada duplicado | FEITO | MÉDIA |
+| 02:52 | API | Planilha de mensageria criada: [sem-atm-27-2026-10] MENSAGERIA (abas CONFIG, NOTAS, API, E-MAIL, GRUPO e as duas de confirmação), a partir do modelo do ATM Marcio | FEITO | ALTA |
+| 02:52 | API | Copies do fluxo Unnichat ([[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/inscricao-unnichat\|3 templates + 2 mensagens]]) e do [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/onboarding\|e-mail de onboarding]] mandadas no chat | PENDENTE | ALTA |
+| 02:52 | API | Automação `[sem-atm-27-2026-10] ONBOARDING` no AC: só depois do ok da copy, inativa até o teste | PENDENTE | ALTA |

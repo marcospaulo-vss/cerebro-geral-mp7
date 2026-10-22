@@ -46,6 +46,7 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Operar a Infobip (números, rotas, o que a conta alcança) | [[mensageria/infobip-operacao]] |
 | Fluxo ou webhook no n8n | [[mensageria/n8n-mensageria]] |
 | Onboarding de inscrito pelo WhatsApp no n8n (botões, janela de 24h, coleta de dados) | [[mensageria/onboarding-whatsapp-n8n]] |
+| Montar a mensageria de um evento novo (tag padrão, AC, Unnichat, planilha) | [[mensageria/setup-de-evento]] |
 | Qualidade do número, custo, benchmarks e registro | [[mensageria/saude-do-numero-e-custo]] |
 | Incidente, lição ou segurança da mensageria | [[mensageria/licoes-e-incidentes]] |
 | Saber o que foi pedido e feito na Mensageria | [[mensageria/diario]] |

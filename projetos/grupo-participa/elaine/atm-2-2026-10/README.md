@@ -14,6 +14,14 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. A porta do projeto: 
 
 Fonte de tudo abaixo: `empresa/` (gp-operacoes), lido em 22/10/2026 na `origin/homologacao` (a cópia local da branch `marcos-paulo` está atrás do remoto). O caminho de cada fato vai entre crases.
 
+## 0. Padrão do evento (22/10)
+
+- **Tag padrão:** `sem-atm-27-2026-10`, na frente de todo template, disparo de API, campanha de e-mail, lista e automação. Depois vem o nome do disparo. Processo: [[mensageria/setup-de-evento]].
+- **ActiveCampaign:** lista 640 `[sem-atm-27-2026-10] LEADS`, tag 912 `[sem-atm-27-2026-10] LEAD`, automação `[sem-atm-27-2026-10] ONBOARDING` (a criar).
+- **Números:** Unnichat (WABA do Marcio, final 7957) para o fluxo de inscrição; Infobip, remetentes dedicados finais 2976 (Elaine Montenegro) e 1864. Números completos na aba CONFIG da planilha.
+- **Página:** `atm.guardioesdolegado.com.br/ak1`, "Reunião com os Guardiões do Legado", terça 27/10 **às 19h** pelo Zoom; o link sai só no grupo.
+- **Peças:** sempre foto da Dra. Elaine com CTA grande no meio + copy embaixo.
+
 ## 1. Os ATMs da Dra. Elaine até aqui
 
 | Edição | Live | Público | Resultado | Fonte |
@@ -110,6 +118,9 @@ Fonte: `departamentos/marketing/areas/mensageria/processos/abrir-grupos.md` e `p
 
 | Preciso de | Abra |
 |---|---|
+| **Planilha de mensageria** (CONFIG com números, tags e listas; NOTAS; API; E-MAIL; GRUPO) | https://docs.google.com/spreadsheets/d/1-Hiw6t2EFk1b8lU8_dtQGztFcTlTTgse3VWAqYtda9U |
+| Fluxo de inscrição no Unnichat (copies) | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/inscricao-unnichat]] |
+| E-mail de onboarding (copy) | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/onboarding]] |
 | O que foi feito e o que está pendente | [[projetos/grupo-participa/elaine/atm-2-2026-10/notas\|Bloco de notas]] |
 | Concepção do ATM 1 (o modelo) | `empresa/projetos/2026-10-atm-elaine-1/concepcao.md` |
 | Regras da marca | `empresa/marcas-e-publicos/seminario-elaine.md` |
