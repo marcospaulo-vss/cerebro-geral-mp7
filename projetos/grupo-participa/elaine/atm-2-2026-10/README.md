@@ -131,8 +131,8 @@ Fonte: `departamentos/marketing/areas/mensageria/processos/abrir-grupos.md` e `p
 | Preciso de | Abra |
 |---|---|
 | **Planilha de mensageria** (CONFIG com números, tags e listas; NOTAS; API; E-MAIL; GRUPO) | https://docs.google.com/spreadsheets/d/1-Hiw6t2EFk1b8lU8_dtQGztFcTlTTgse3VWAqYtda9U |
-| Fluxo de inscrição no Unnichat (copies) | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/inscricao-unnichat]] |
-| E-mail de onboarding (copy) | [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/onboarding]] |
+| **Onboarding do inscrito** (API, e-mail e boas-vindas fixada do grupo, com as artes) | [[projetos/grupo-participa/elaine/atm-2-2026-10/onboarding]] |
+| Fotos e identidade da Dra. Elaine | [[projetos/grupo-participa/elaine/referencias/README]] |
 | O que foi feito e o que está pendente | [[projetos/grupo-participa/elaine/atm-2-2026-10/notas\|Bloco de notas]] |
 | Concepção do ATM 1 (o modelo) | `empresa/projetos/2026-10-atm-elaine-1/concepcao.md` |
 | Regras da marca | `empresa/marcas-e-publicos/seminario-elaine.md` |

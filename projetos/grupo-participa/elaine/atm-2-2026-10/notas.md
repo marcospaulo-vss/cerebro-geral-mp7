@@ -33,7 +33,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 02:52 | API | Padrão do evento: tag `sem-atm-27-2026-10` na frente de todo template, disparo, campanha, lista e automação. Processo em [[mensageria/setup-de-evento]] | FEITO | ALTA |
 | 02:52 | API | ActiveCampaign: a lista 640 `[sem-atm-27-2026-10] LEADS` e a tag 912 `[sem-atm-27-2026-10] LEAD` já existiam (criadas em 21/10, 3 contatos). Nada duplicado | FEITO | MÉDIA |
 | 02:52 | API | Planilha de mensageria criada: [sem-atm-27-2026-10] MENSAGERIA (abas CONFIG, NOTAS, API, E-MAIL, GRUPO e as duas de confirmação), a partir do modelo do ATM Marcio | FEITO | ALTA |
-| 02:52 | API | Copies do fluxo Unnichat ([[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/inscricao-unnichat\|3 templates + 2 mensagens]]) e do [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/onboarding\|e-mail de onboarding]] mandadas no chat | PENDENTE | ALTA |
+| 02:52 | API | Copies do fluxo Unnichat ([[projetos/grupo-participa/elaine/atm-2-2026-10/onboarding\|3 templates + 2 mensagens]]) e do [[projetos/grupo-participa/elaine/atm-2-2026-10/onboarding\|e-mail de onboarding]] mandadas no chat | PENDENTE | ALTA |
 | 02:52 | API | Automação `[sem-atm-27-2026-10] ONBOARDING` no AC: só depois do ok da copy, inativa até o teste | PENDENTE | ALTA |
 | 03:05 | API | Listas recebidas do Victor Hugo e conferidas no Resumo: L1 94.344 (e-mail), L2 1.469 (API), L3 1.757 (API). Os números da mensagem (128.973, 2.120, 2.055) eram de antes do corte CSM de 21/10. Registradas no README e na aba CONFIG | FEITO | ALTA |
 | 03:20 | API | Ok do Marcos Paulo: hora 19h30, copies aprovadas, seguir com tudo. Copies trocadas para 19h30 | FEITO | ALTA |
@@ -50,4 +50,5 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 08:45 | API | Artes v3 clean: inscrição = "Quem é a Dra. Elaine" (foto à direita, biografia à esquerda); grupo = barra 98% + "Falta só 1 passo: entre no grupo" + "Toque no botão Entrar no grupo" (Érico + Ladeira). Mensagem 2 alinhada | FEITO | ALTA |
 | 08:50 | E-mail | E-mail v3: sem foto grande, a Dra. Elaine num canto do cabeçalho, barra 98%, botão A/B/C mantido | FEITO | ALTA |
 | 08:50 | E-mail | Subir no AC: ainda fora do ar (erro 522 desde 08h18) | PENDENTE | ALTA |
-
+| 09:00 | Chat | `onboarding.md`: API, e-mail e a boas-vindas fixada do grupo (com a descrição do grupo) num arquivo só; as copies antigas de `copy/api` e `copy/email` saíram | FEITO | ALTA |
+| 09:00 | Grupo | Boas-vindas fixada do grupo escrita: falta aprovar e a frente Grupo enviar e fixar | PENDENTE | ALTA |
