@@ -21,6 +21,15 @@ Fonte de tudo abaixo: `empresa/` (gp-operacoes), lido em 22/10/2026 na `origin/h
 - **Números:** Unnichat (WABA do Marcio, final 7957) para o fluxo de inscrição; Infobip, remetentes dedicados finais 2976 (Elaine Montenegro) e 1864. Números completos na aba CONFIG da planilha.
 - **Página:** `atm.guardioesdolegado.com.br/ak1`, "Reunião com os Guardiões do Legado", terça 27/10 **às 19h** pelo Zoom; o link sai só no grupo.
 - **Peças:** sempre foto da Dra. Elaine com CTA grande no meio + copy embaixo.
+- **Listas de disparo** (Victor Hugo, 21/10; pasta do Drive "Seminário ATM 2 - Outubro (27/10)" > 01.4 - DISPAROS). Números conferidos no Resumo de cada planilha depois do corte CSM de 21/10:
+
+| Lista | Canal | Aba de disparo | Contatos | Planilha |
+|---|---|---|---|---|
+| L1 · Base fria | só e-mail | Contatos | 94.344 | `1x0OIXeWzD76VFYqlUoUewtYFxabs-rUtZQSueeCPCx4` |
+| L2 · Base quente (by the way) | API | Telefone válido (API) | 1.469 | `1C5Foti0alZKQhxh0YivPYag6WOqpemcmowcAgAuql_U` |
+| L3 · MQL (patrimônio a partir de R$ 800 mil) | API | Telefone válido (API) | 1.757 (1.751 com e-mail) | `14Y48re8zwv-GsAji-rYcgah4ydwKPavehtmegL1tY-o` |
+
+  Já estão fora: o ATM de 13/10 (lead, grupo, pré-checkout, compra), compradores de SV, Croqui e Holding, Turma Especial, Central de Alunos, ex-THB e as bases da Black (CSM). Dado de lead nunca entra no repositório.
 
 ## 1. Os ATMs da Dra. Elaine até aqui
 

@@ -16,7 +16,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 |---|---|---|---|
 | 22/10 | Concepção, cronograma e tarefas do ATM 2 | Arthur | ALTA |
 | 22/10 | Hora da live, do replay e do treplay | Arthur | ALTA |
-| 22/10 | Listas do ATM 2 e do by the way | Victor Hugo | ALTA |
+| 22/10 | Importar L1 no AC e L2/L3 na Infobip com os nomes padrão | Marcos Paulo (ok) | ALTA |
 | 22/10 | Revisor da copy na voz da Dra. Elaine (números já definidos: aba CONFIG) | Jéssica / Arthur | ALTA |
 | 22/10 | Hora: a página diz 19h, o README diz 19h30 | Marcos Paulo | ALTA |
 | 22/10 | Aprovar copies do fluxo Unnichat (3 templates + 2 mensagens) e do e-mail de onboarding | Marcos Paulo | ALTA |
@@ -35,3 +35,4 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 02:52 | API | Planilha de mensageria criada: [sem-atm-27-2026-10] MENSAGERIA (abas CONFIG, NOTAS, API, E-MAIL, GRUPO e as duas de confirmação), a partir do modelo do ATM Marcio | FEITO | ALTA |
 | 02:52 | API | Copies do fluxo Unnichat ([[projetos/grupo-participa/elaine/atm-2-2026-10/copy/api/inscricao-unnichat\|3 templates + 2 mensagens]]) e do [[projetos/grupo-participa/elaine/atm-2-2026-10/copy/email/onboarding\|e-mail de onboarding]] mandadas no chat | PENDENTE | ALTA |
 | 02:52 | API | Automação `[sem-atm-27-2026-10] ONBOARDING` no AC: só depois do ok da copy, inativa até o teste | PENDENTE | ALTA |
+| 03:05 | API | Listas recebidas do Victor Hugo e conferidas no Resumo: L1 94.344 (e-mail), L2 1.469 (API), L3 1.757 (API). Os números da mensagem (128.973, 2.120, 2.055) eram de antes do corte CSM de 21/10. Registradas no README e na aba CONFIG | FEITO | ALTA |
