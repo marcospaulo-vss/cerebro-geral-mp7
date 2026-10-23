@@ -7,8 +7,8 @@ total_aulas: 67
 tamanho_total: 6.24 GB
 duracao_total: 9h 12min
 inicio_global: "2026-10-23 18:52:10"
-progresso_atual: "4.5%"
-concluidas: 3
+progresso_atual: "6.0%"
+concluidas: 4
 atualizado: 2026-10-23
 status: em_processamento
 ---
@@ -25,7 +25,7 @@ status: em_processamento
 | Indicador | Registro Oficial | Detalhes |
 | :--- | :--- | :--- |
 | 🚀 **Tempo que Iniciou:** | **`23/10/2026 às 18:52:10`** | Início do pipeline autônomo local no Mac M1 |
-| 🎯 **Progresso Global:** | **`4.5%`** | **3 de 67 aulas concluídas** |
+| 🎯 **Progresso Global:** | **`6.0%`** | **4 de 67 aulas concluídas** |
 | ⚡ **Atividade Atual:** | **`Aguardando próxima aula`** | Processamento streaming com descarte de mídia |
 | 📦 **Volume de Mídia:** | **`6.24 GB`** | 100% do acervo audiovisual do curso |
 | 🕒 **Carga Horária Total:** | **`9 horas e 12 minutos`** | Duração total das 67 aulas |
@@ -39,8 +39,8 @@ status: em_processamento
 ```mermaid
 flowchart LR
     A["Etapa 1: Varredura<br><b>100% Concluído (67 Aulas)</b>"] --> B["Etapa 2: Frameworks & Dossiê<br><b>100% Concluído</b>"]
-    B --> C["Etapa 3: Transcrição Whisper Metal<br><b>3/67 Aulas (4.5%)</b>"]
-    C --> D["Etapa 4: Git Sync Atômico<br><b>3 Commits no GitHub</b>"]
+    B --> C["Etapa 3: Transcrição Whisper Metal<br><b>4/67 Aulas (6.0%)</b>"]
+    C --> D["Etapa 4: Git Sync Atômico<br><b>4 Commits no GitHub</b>"]
     style A fill:#059669,stroke:#10b981,color:#fff
     style B fill:#059669,stroke:#10b981,color:#fff
     style C fill:#2563eb,stroke:#3b82f6,color:#fff
