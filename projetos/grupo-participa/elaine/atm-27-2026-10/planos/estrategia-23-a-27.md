@@ -429,10 +429,23 @@ Rascunho. Sai quando o Marcos Paulo mandar, com o link do checkout do Arthur.
 
 # Parte 4 · Grupo
 
-Frente Grupo (Sendflow). Sem `@all`, áudio no máximo 5 encaminhamentos por vez. A boas-vindas fixada está em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/grupo|copy/onboarding/grupo]].
+Frente Grupo (SendFlow), disparada pelo Marcos Paulo. **A régua completa, com todas as copies, está em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/grupo/regua|copy/grupo/regua]] e na aba GRUPO da planilha** (atualizada em 23/10, 17h40: G1 a G11, com enquete no domingo e o texto G2-T de reserva do áudio). Sem `@all`, áudio no máximo 5 encaminhamentos por vez.
 
-| Peça | Quando | Texto |
+| Peça | Quando | O quê |
 |---|---|---|
+| G1 | sex 23, 19h30 | Boas-vindas fixada |
+| G2 / G2-T | sáb 24, 10h | Áudio da Dra. Elaine (ou texto de reserva) |
+| G3 | dom 25, 18h | Enquete: a família saberia o que fazer? |
+| G4 | dom 25, 20h15 | O relógio (ITCMD) |
+| G5 | seg 26, 17h | É amanhã |
+| G6 | ter 27, 8h | É hoje + nome do grupo |
+| G7 | ter 27, 18h30 | Falta 1 hora + nome do grupo |
+| G8 | ter 27, 19h20 | Sala aberta (link da sala) |
+| G9 | ter 27, 19h30 | Ao vivo (link da sala) |
+| G10 | ter 27, 19h45 | Cadê você? (link da sala) |
+| G11 | no pitch | Oferta (link do checkout) |
+
+---|---|---|
 | G1 | sex 23, 19h30 | Boas-vindas fixada (onboarding) |
 | G2 | sáb 24, 10h | Áudio da Dra. Elaine (até 1 min): quem ela é, o caso do Rafael em 3 frases, "terça eu te mostro o que dá para fazer antes". **Gravar com ela** |
 | G3 | seg 26, 17h | "Guardiões, é amanhã! Terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala sai aqui no grupo amanhã, às 19h20. Separe uma hora sem interrupção." |
