@@ -8,14 +8,15 @@
     5,
     7,
     9,
-    11
+    11,
+    12
   ],
   "em_andamento": {
-    "msg_id": 11,
-    "tag": "#J11",
-    "titulo": "JEV é hype?",
+    "msg_id": 12,
+    "tag": "#J12",
+    "titulo": "Por que o lançamento do Jev é maior do que parece",
     "modulo": "Análise e comparativos",
-    "submodulo": "Vini Lana",
+    "submodulo": "Rafael Quintanilha (QuantBrasil)",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
