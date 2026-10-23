@@ -9,10 +9,10 @@ local M = {}
 _G.ditadoWhisper = M
 M.debug = false
 
--- Tecla do ditado: "optdireito" (padrão, não briga com o Wispr Flow) ou "fn"
-local TECLA = "optdireito"
-local CODIGOS = { optdireito = 61, fn = 63 }
-local FLAGS = { optdireito = "alt", fn = "fn" }
+-- Tecla do ditado: "optesquerdo" (padrão, escolha do Marcos), "optdireito" ou "fn" (briga com o Wispr Flow)
+local TECLA = "optesquerdo"
+local CODIGOS = { optesquerdo = 58, optdireito = 61, fn = 63 }
+local FLAGS = { optesquerdo = "alt", optdireito = "alt", fn = "fn" }
 local SEGURAR_MIN = 0.3      -- segundos: acima disso é "segurar"; abaixo é toque
 local JANELA_DUPLO = 0.35    -- segundos entre dois toques para virar mãos livres
 
@@ -27,6 +27,16 @@ local VOCABULARIO = "Claude, Claude Code, Infobip, ActiveCampaign, SendFlow, n8n
   "holding, Grupo Participa, Patrimônio Brasil, WhatsApp, template, disparo, mensageria."
 -- Frases que o Whisper inventa quando o áudio é silêncio
 local ALUCINACOES = { "legendas pela comunidade", "amara.org", "obrigado por assistir" }
+
+local LOG = (os.getenv("TMPDIR") or "/tmp/") .. "ditado-whisper.log"
+local function log(...)
+  local f = io.open(LOG, "a")
+  if not f then return end
+  local partes = {}
+  for _, v in ipairs({ ... }) do table.insert(partes, tostring(v)) end
+  f:write(os.date("%H:%M:%S "), table.concat(partes, " "), "\n")
+  f:close()
+end
 
 local gravacao = nil
 local descartar = false
@@ -50,6 +60,8 @@ end
 
 local function limpar(saida)
   local texto = (saida or ""):gsub("%[[^%]]*%]", ""):gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
+  -- só pontuação (ex.: ".") é o Whisper ouvindo silêncio
+  if not texto:find("%w") then return "" end
   local minusculo = texto:lower()
   for _, frase in ipairs(ALUCINACOES) do
     if minusculo:find(frase, 1, true) then return "" end
@@ -68,8 +80,13 @@ end
 
 local function transcrever()
   avisar("✍️ Transcrevendo…")
+  local f = io.open(AUDIO, "rb")
+  local tamanho = f and f:seek("end") or 0
+  if f then f:close() end
+  log("transcrever: audio bytes", tamanho)
   hs.task.new(WHISPER, function(codigo, saida, erro)
     fecharAviso()
+    log("whisper codigo", codigo, "saida:", saida, "erro:", (erro or ""):sub(-300))
     if codigo ~= 0 then
       hs.alert.show("Whisper falhou: " .. (erro or ""):sub(1, 120), 4)
       return
@@ -79,6 +96,8 @@ local function transcrever()
       hs.alert.show("Não entendi nada", 1.5)
       return
     end
+    local app = hs.application.frontmostApplication()
+    log("colando em", app and app:name() or "?", ":", texto)
     colar(texto)
   end, { "-m", MODELO, "-l", IDIOMA, "-nt", "-np", "-t", "6",
          "--prompt", VOCABULARIO, "-f", AUDIO }):start()
@@ -88,7 +107,9 @@ local function gravar()
   if gravacao then return end
   os.remove(AUDIO)
   descartar = false
-  gravacao = hs.task.new(REC, function()
+  log("gravar: inicio")
+  gravacao = hs.task.new(REC, function(codigo, _, erro)
+    log("ffmpeg terminou codigo", codigo, "descartar", descartar, "erro:", erro)
     gravacao = nil
     if descartar then
       fecharAviso()
@@ -101,10 +122,12 @@ local function gravar()
 end
 
 local function parar()
+  log("parar")
   if gravacao then gravacao:interrupt() end
 end
 
 local function cancelar()
+  log("cancelar")
   descartar = true
   if gravacao then gravacao:interrupt() else fecharAviso() end
 end
@@ -183,6 +206,6 @@ M.vigia = hs.timer.doEvery(5, function()
   if not M.outrasTap:isEnabled() then M.outrasTap:start() end
 end)
 
-hs.alert.show("Ditado Whisper pronto: segure ⌥ direito, ou dois toques para mãos livres", 3)
+hs.alert.show("Ditado Whisper pronto: segure ⌥ esquerdo, ou dois toques para mãos livres", 3)
 
 return M

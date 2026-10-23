@@ -5,7 +5,7 @@ atualizado: 2026-10-23
 
 # Ditado local com Whisper
 
-Uma tecla só, a **⌥ (Option) da direita**, no jeito do Wispr Flow. O texto é colado onde o cursor está, em qualquer app. Roda todo no Mac, sem custo e sem nuvem.
+Uma tecla só, a **⌥ (Option) da esquerda**, no jeito do Wispr Flow. O texto é colado onde o cursor está, em qualquer app. Roda todo no Mac, sem custo e sem nuvem.
 
 | Gesto | O que faz |
 |---|---|
@@ -15,7 +15,7 @@ Uma tecla só, a **⌥ (Option) da direita**, no jeito do Wispr Flow. O texto é
 | Esc | Cancela a gravação sem colar |
 | Outra tecla junto | Cancela (era atalho, não ditado) |
 
-A tecla é a ⌥ direita porque o Wispr Flow usa a Fn; para trocar, mude `TECLA = "fn"` no topo do `ditado.lua`.
+A tecla é a ⌥ esquerda (escolha do Marcos; o Wispr Flow usa a Fn). Atalhos com ⌥ continuam funcionando: apertar outra tecla junto cancela o ditado. Para trocar, mude `TECLA` no topo do `ditado.lua` (`"optdireito"` ou `"fn"`).
 
 ## Como funciona
 
