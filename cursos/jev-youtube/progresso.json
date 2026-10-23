@@ -25,14 +25,6 @@
     18,
     20
   ],
-  "em_andamento": {
-    "msg_id": 20,
-    "tag": "#J20",
-    "titulo": "JEV: onde vejo dinheiro de verdade com IA",
-    "modulo": "Negócio",
-    "submodulo": "Kelvin Cleto",
-    "size_mb": 0,
-    "etapa": "🚀 Sincronizando Git"
-  },
+  "em_andamento": null,
   "falhas": []
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Worker: baixa legendas do YouTube (pt), limpa o VTT e salva em Markdown, um commit por vídeo."""
-import json, re, subprocess, tempfile, datetime
+import json, re, subprocess, tempfile, datetime, time
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -44,19 +44,28 @@ def vtt_para_texto(vtt):
 
 
 def baixar_legenda(url, tmp):
-    for flag in ("--write-subs", "--write-auto-subs"):
-        subprocess.run(["yt-dlp", "--skip-download", flag, "--sub-langs", "pt.*,pt-BR,pt-orig,pt",
-                        "--sub-format", "vtt", "-o", f"{tmp}/%(id)s.%(ext)s", url],
-                       capture_output=True, text=True, timeout=180)
-        vtts = sorted(Path(tmp).glob("*.vtt"))
-        if vtts:
-            return vtts[0].read_text(encoding="utf-8", errors="ignore")
+    # uma língua por pedido: pedir várias de uma vez gera 429 no YouTube
+    if SCAN.get("idioma") == "en":
+        tentativas = [("--write-subs", "en"), ("--write-subs", "en-US"),
+                      ("--write-auto-subs", "en-orig"), ("--write-auto-subs", "en")]
+    else:
+        tentativas = [("--write-subs", "pt-BR"), ("--write-subs", "pt"),
+                      ("--write-auto-subs", "pt-orig"), ("--write-auto-subs", "pt")]
+    for rodada in range(3):
+        for flag, lang in tentativas:
+            subprocess.run(["yt-dlp", "--skip-download", flag, "--sub-langs", lang, "--sleep-requests", "1",
+                            "--sub-format", "vtt", "-o", f"{tmp}/%(id)s.%(ext)s", url],
+                           capture_output=True, text=True, timeout=180)
+            vtts = sorted(Path(tmp).glob("*.vtt"))
+            if vtts:
+                return vtts[0].read_text(encoding="utf-8", errors="ignore")
+        time.sleep(15 * (rodada + 1))
     return None
 
 
 def git_sync(arquivo, aula):
     subprocess.run(["git", "add", str(arquivo), str(PROG_FILE)], cwd=REPO)
-    msg = f"feat(cursos): transcrição {aula['tag']} {aula['titulo']} (Jev)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    msg = f"feat(cursos): transcrição {aula['tag']} {aula['titulo']} ({SCAN.get('rotulo', 'Jev')})\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
     subprocess.run(["git", "commit", "-q", "-m", msg], cwd=REPO)
     subprocess.run("git pull -q --rebase --autostash && git push -q", shell=True, cwd=REPO,
                    capture_output=True)
@@ -65,7 +74,7 @@ def git_sync(arquivo, aula):
 def main():
     OUT.mkdir(exist_ok=True)
     prog = json.loads(PROG_FILE.read_text(encoding="utf-8"))
-    falhas = prog.setdefault("falhas", [])
+    falhas = prog["falhas"] = []
     for aula in SCAN["aulas"]:
         if aula["id"] in prog["concluidos"]:
             continue
