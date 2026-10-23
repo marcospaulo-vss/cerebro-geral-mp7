@@ -1,10 +1,11 @@
 -- Ditado local com Whisper (Hammerspoon)
 -- Segure ⌥+Espaço, fale, solte: o texto é colado onde o cursor está.
--- Tudo roda no Mac: sox grava, whisper-cli (large-v3-turbo, Metal) transcreve.
+-- Tudo roda no Mac: ffmpeg grava, whisper-cli (large-v3-turbo, Metal) transcreve.
 
 local M = {}
 
-local REC = "/opt/homebrew/bin/rec"
+-- ffmpeg abre o microfone em ~0,5 s; o rec do sox levava ~2,5 s e cortava o começo da fala
+local REC = "/opt/homebrew/bin/ffmpeg"
 local WHISPER = "/opt/homebrew/bin/whisper-cli"
 local MODELO = os.getenv("HOME") .. "/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin"
 local AUDIO = (os.getenv("TMPDIR") or "/tmp/") .. "ditado-whisper.wav"
@@ -76,7 +77,8 @@ function M.comecar()
       return
     end
     transcrever()
-  end, { "-q", "-c", "1", "-r", "16000", "-b", "16", AUDIO })
+  end, { "-loglevel", "error", "-y", "-f", "avfoundation", "-i", ":default",
+         "-ar", "16000", "-ac", "1", AUDIO })
   gravacao:start()
   avisar("🎙️ Gravando… solte para transcrever")
 end
