@@ -8,14 +8,15 @@
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "em_andamento": {
-    "msg_id": 5,
-    "tag": "#G05",
-    "titulo": "How Jev turns AI into software that gets things done",
+    "msg_id": 6,
+    "tag": "#G06",
+    "titulo": "Jev: ChatGPT co-creator's answer to RLHF",
     "modulo": "Criador e tese",
-    "submodulo": "a16z",
+    "submodulo": "AI Council",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
