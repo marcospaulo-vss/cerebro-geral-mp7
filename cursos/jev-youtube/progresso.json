@@ -6,14 +6,15 @@
   "concluidos": [
     3,
     5,
-    7
+    7,
+    9
   ],
   "em_andamento": {
-    "msg_id": 7,
-    "tag": "#J07",
-    "titulo": "Jev: o que é e para que serve",
-    "modulo": "Fundamentos",
-    "submodulo": "Educa Prática",
+    "msg_id": 9,
+    "tag": "#J09",
+    "titulo": "Jeev: o novo hype de IA para devs",
+    "modulo": "Análise e comparativos",
+    "submodulo": "Código Fonte TV",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
@@ -21,6 +22,7 @@
     1,
     2,
     4,
-    6
+    6,
+    8
   ]
 }
