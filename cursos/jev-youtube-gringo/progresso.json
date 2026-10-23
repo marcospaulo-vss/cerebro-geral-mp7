@@ -6,14 +6,15 @@
   "concluidos": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "em_andamento": {
-    "msg_id": 3,
-    "tag": "#G03",
-    "titulo": "Asking Jev's creator the hard questions",
+    "msg_id": 4,
+    "tag": "#G04",
+    "titulo": "Jev's creator: we could have had AGI last year",
     "modulo": "Criador e tese",
-    "submodulo": "TWIML AI Podcast",
+    "submodulo": "The MAD Podcast",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
