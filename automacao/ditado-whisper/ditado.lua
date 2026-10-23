@@ -1,8 +1,17 @@
--- Ditado local com Whisper (Hammerspoon)
--- Segure ⌥+Espaço, fale, solte: o texto é colado onde o cursor está.
+-- Ditado local com Whisper (Hammerspoon), no jeito do Wispr Flow, com uma tecla só:
+--   segurar      → grava enquanto segura; soltou, transcreve e cola
+--   dois toques  → mãos livres: grava até tocar a tecla de novo
+--   Esc          → cancela a gravação sem colar nada
 -- Tudo roda no Mac: ffmpeg grava, whisper-cli (large-v3-turbo, Metal) transcreve.
 
 local M = {}
+
+-- Tecla do ditado: "optdireito" (padrão, não briga com o Wispr Flow) ou "fn"
+local TECLA = "optdireito"
+local CODIGOS = { optdireito = 61, fn = 63 }
+local FLAGS = { optdireito = "alt", fn = "fn" }
+local SEGURAR_MIN = 0.3      -- segundos: acima disso é "segurar"; abaixo é toque
+local JANELA_DUPLO = 0.35    -- segundos entre dois toques para virar mãos livres
 
 -- ffmpeg abre o microfone em ~0,5 s; o rec do sox levava ~2,5 s e cortava o começo da fala
 local REC = "/opt/homebrew/bin/ffmpeg"
@@ -17,12 +26,18 @@ local VOCABULARIO = "Claude, Claude Code, Infobip, ActiveCampaign, SendFlow, n8n
 local ALUCINACOES = { "legendas pela comunidade", "amara.org", "obrigado por assistir" }
 
 local gravacao = nil
-local inicio = 0
+local descartar = false
 local aviso = nil
+
+-- estado: "parado", "segurando", "aguardando2" (primeiro toque curto), "maoslivres"
+local estado = "parado"
+local apertouEm = 0
+local ignorarSoltar = false
+local timerDuplo = nil
 
 local function avisar(texto)
   if aviso then hs.alert.closeSpecific(aviso) end
-  aviso = hs.alert.show(texto, 30)
+  aviso = hs.alert.show(texto, 600)
 end
 
 local function fecharAviso()
@@ -66,13 +81,13 @@ local function transcrever()
          "--prompt", VOCABULARIO, "-f", AUDIO }):start()
 end
 
-function M.comecar()
+local function gravar()
   if gravacao then return end
   os.remove(AUDIO)
-  inicio = hs.timer.secondsSinceEpoch()
+  descartar = false
   gravacao = hs.task.new(REC, function()
     gravacao = nil
-    if hs.timer.secondsSinceEpoch() - inicio < 0.4 then
+    if descartar then
       fecharAviso()
       return
     end
@@ -80,14 +95,90 @@ function M.comecar()
   end, { "-loglevel", "error", "-y", "-f", "avfoundation", "-i", ":default",
          "-ar", "16000", "-ac", "1", AUDIO })
   gravacao:start()
-  avisar("🎙️ Gravando… solte para transcrever")
 end
 
-function M.parar()
+local function parar()
   if gravacao then gravacao:interrupt() end
 end
 
-hs.hotkey.bind({ "alt" }, "space", M.comecar, M.parar)
-hs.alert.show("Ditado Whisper pronto: segure ⌥+Espaço", 2)
+local function cancelar()
+  descartar = true
+  if gravacao then gravacao:interrupt() else fecharAviso() end
+end
+
+local function zerar()
+  if timerDuplo then timerDuplo:stop() end
+  timerDuplo = nil
+  estado = "parado"
+end
+
+local function apertou()
+  if estado == "parado" then
+    gravar()
+    estado = "segurando"
+    apertouEm = hs.timer.secondsSinceEpoch()
+    avisar("🎙️ Gravando… solte para transcrever")
+  elseif estado == "aguardando2" then
+    if timerDuplo then timerDuplo:stop() end
+    timerDuplo = nil
+    estado = "maoslivres"
+    ignorarSoltar = true
+    avisar("🎙️ Mãos livres: toque de novo para transcrever · Esc cancela")
+  elseif estado == "maoslivres" then
+    zerar()
+    ignorarSoltar = true
+    parar()
+  end
+end
+
+local function soltou()
+  if ignorarSoltar then
+    ignorarSoltar = false
+    return
+  end
+  if estado ~= "segurando" then return end
+  if hs.timer.secondsSinceEpoch() - apertouEm >= SEGURAR_MIN then
+    zerar()
+    parar()
+  else
+    -- toque curto: espera o segundo toque; se não vier, descarta
+    estado = "aguardando2"
+    timerDuplo = hs.timer.doAfter(JANELA_DUPLO, function()
+      zerar()
+      cancelar()
+    end)
+  end
+end
+
+-- Escuta só a tecla escolhida (modificadora): apertar e soltar chegam como flagsChanged
+M.teclaTap = hs.eventtap.new({ hs.eventtap.event.types.flagsChanged }, function(evento)
+  if evento:getKeyCode() ~= CODIGOS[TECLA] then return false end
+  if evento:getFlags()[FLAGS[TECLA]] then apertou() else soltou() end
+  return false
+end)
+
+-- Qualquer outra tecla durante "segurar" ou o primeiro toque cancela (era atalho, não ditado);
+-- Esc cancela também no mãos livres
+M.outrasTap = hs.eventtap.new({ hs.eventtap.event.types.keyDown }, function(evento)
+  if estado == "parado" then return false end
+  local esc = evento:getKeyCode() == hs.keycodes.map.escape
+  if estado == "maoslivres" and not esc then return false end
+  zerar()
+  ignorarSoltar = false
+  cancelar()
+  if esc then hs.alert.show("Ditado cancelado", 1) return true end
+  return false
+end)
+
+M.teclaTap:start()
+M.outrasTap:start()
+
+-- O macOS desliga eventtaps que demoram; religa se acontecer
+M.vigia = hs.timer.doEvery(5, function()
+  if not M.teclaTap:isEnabled() then M.teclaTap:start() end
+  if not M.outrasTap:isEnabled() then M.outrasTap:start() end
+end)
+
+hs.alert.show("Ditado Whisper pronto: segure ⌥ direito, ou dois toques para mãos livres", 3)
 
 return M
