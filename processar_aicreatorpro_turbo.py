@@ -378,6 +378,14 @@ async def main():
     progresso["em_andamento"] = None
     salvar_progresso(progresso)
     atualizar_status_markdown(concluidos, None, total_aulas)
+    
+    # Organização e consolidação final automática no GitHub
+    try:
+        import finalizar_aicreatorpro
+        finalizar_aicreatorpro.finalizar()
+    except Exception as e:
+        print(f"⚠️ Erro ao executar consolidação final: {e}")
+
     print("\n" + "=" * 75)
     print("🏁 PIPELINE CONCLUÍDO COM SUCESSO! Todas as 67 aulas foram processadas.")
     print("=" * 75)
