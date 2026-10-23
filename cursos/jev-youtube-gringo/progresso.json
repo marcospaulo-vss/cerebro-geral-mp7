@@ -16,14 +16,15 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "em_andamento": {
-    "msg_id": 13,
-    "tag": "#G13",
-    "titulo": "How to use Jev + Claude Code",
+    "msg_id": 14,
+    "tag": "#G14",
+    "titulo": "Jev fully explained: 10 practical ways to use it",
     "modulo": "Uso prático",
-    "submodulo": "Ray Amjad",
+    "submodulo": "Mark Kashef",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
