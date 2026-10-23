@@ -18,13 +18,14 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "em_andamento": {
-    "msg_id": 15,
-    "tag": "#G15",
-    "titulo": "Jev: the ultimate classification model?",
-    "modulo": "Uso prático",
+    "msg_id": 16,
+    "tag": "#G16",
+    "titulo": "Using Jev in your agent harness",
+    "modulo": "Agentes",
     "submodulo": "Sam Witteveen",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
