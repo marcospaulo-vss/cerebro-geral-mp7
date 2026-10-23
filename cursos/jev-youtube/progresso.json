@@ -5,20 +5,22 @@
   "inicio_coleta": "2026-10-23 15:32:25",
   "concluidos": [
     3,
-    5
+    5,
+    7
   ],
   "em_andamento": {
-    "msg_id": 5,
-    "tag": "#J05",
-    "titulo": "O que é o Jev? A nova IA que não escreve nada",
+    "msg_id": 7,
+    "tag": "#J07",
+    "titulo": "Jev: o que é e para que serve",
     "modulo": "Fundamentos",
-    "submodulo": "Hashtag No Code & IA",
+    "submodulo": "Educa Prática",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
   "falhas": [
     1,
     2,
-    4
+    4,
+    6
   ]
 }
