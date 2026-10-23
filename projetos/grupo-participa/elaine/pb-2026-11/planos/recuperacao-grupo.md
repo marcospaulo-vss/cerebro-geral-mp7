@@ -68,5 +68,5 @@ Os botões foram para o link cru do Sendflow, então não há contagem de clique
 | 3 | Links curtos | A planilha Links e UTM's (aba Patrimônio Brasil) tem os links por Diamante, mas não os da recuperação por canal. Criar no Switchy (o.patrimoniobrasil.com.br) |
 | 4 | Copy | validação da Ana Vieira |
 | 5 | Vídeo do By the Way | até 28/10, senão usa o e-book "O Número" |
-| 6 | Parada automática | a tag `PB-26 ENTROU NO GRUPO` (867) existe no AC, vazia. A chave da API do Sendflow neste Mac está "aguardando autorização do dono da conta", e o conector do Sendflow pede delegação: sem isso não há como saber sozinho quem entrou |
+| 6 | Parada automática | a tag `PB-26 ENTROU NO GRUPO` (867) existe no AC, vazia. Sendflow liberado no MCP em 23/10 (17h): já dá para ler entradas e saídas por dia. A exportação dos participantes, que fecha a lista de quem está fora, ainda depende de permissão |
 | 7 | Remetente | a concepção pede "Time Holding Brasil"; a decisão foi o número da Elaine. Alinhar com o Arthur |

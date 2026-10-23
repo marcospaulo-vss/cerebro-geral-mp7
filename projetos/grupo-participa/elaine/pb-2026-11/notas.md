@@ -1,6 +1,6 @@
 ---
 tipo: notas
-atualizado: 2026-10-22
+atualizado: 2026-10-23
 ---
 
 # Notas · Patrimônio Brasil (número da Dra. Elaine)
@@ -34,3 +34,6 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 | 15h43 | Chat | Decisões do Marcos Paulo: número da Elaine (2976), sem link curto do Switchy (vale o link do grupo de cada público), copy validada, remetente ok, vídeo do By the Way até 28/10. Listas no AC: `Patrimônio Brasil - Geral` (603, 8.916), `- AK1` (609, 4.619) e `- BL2 MQL` (610, 3.792) | FEITO | ALTA |
 | 15h43 | API | Templates do 3 ao cubo submetidos no 2976 como Utilidade: `pb_2026_11_rec_3c_d1`, `_d2`, `_d3`. Nome do lead no corpo e fim do link do botão variável (um template serve ao MQL e ao GERAL). Gerador em `pecas/fonte/cria-tpl-3-ao-cubo.py` | PENDENTE (aprovação da Meta) | ALTA |
 | 15h43 | Chat | Sendflow segue fechado deste Mac: a chave ainda volta "aguardando autorização do dono" e o conector pede delegação. Sem isso não sai a lista de quem está fora do grupo | PENDENTE | ALTA |
+| 17h | Chat | Sendflow liberado no MCP (chave delegada no painel + login refeito). Campanhas: `Patrimônio Brasil - MQL` e `Patrimônio Brasil \| GERAL` | FEITO | ALTA |
+| 17h | API | Efeito do toque de 22/10 pelo Sendflow (entradas por dia; média de 16 a 21/10 ≈ 70 no MQL e ≈ 55 no GERAL): MQL 337 em 22/10 e 220 em 23/10 (até 17h); GERAL 302 e 93. Excesso ≈ 400 no MQL e ≈ 280 no GERAL, bem acima do freio de 4 por mil. Saídas do grupo: MQL 27 em 22/10, GERAL 22. Estimativa por dia, não por pessoa | FEITO | ALTA |
+| 17h | Chat | Exportar os participantes dos grupos (para cruzar com o AC e montar a lista de quem está fora) foi bloqueado pela permissão do Claude Code (dado pessoal). Aguarda o Marcos Paulo liberar ou exportar pelo painel | PENDENTE | ALTA |
