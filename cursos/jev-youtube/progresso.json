@@ -15,14 +15,15 @@
     1,
     2,
     4,
-    6
+    6,
+    8
   ],
   "em_andamento": {
-    "msg_id": 6,
-    "tag": "#J06",
-    "titulo": "A IA nova mais quente explicada para todos (Jev)",
+    "msg_id": 8,
+    "tag": "#J08",
+    "titulo": "JEV: aula completa sobre o modelo que não gera texto",
     "modulo": "Fundamentos",
-    "submodulo": "Deborah Folloni",
+    "submodulo": "Anwar Hermuche",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
