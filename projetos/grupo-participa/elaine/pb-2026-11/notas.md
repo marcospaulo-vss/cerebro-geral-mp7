@@ -23,3 +23,11 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 | 16h35 | API | **Disparo da recuperação de grupo para a base geral** (`u2`, aprovado antes do `u1`, bulkId `pb-2026-11-rec-grupo-geral`), com ok do Marcos Paulo: 1.879 aceitos; às 16h40 havia 1.534 entregues, 156 pendentes, 180 não entregáveis e 9 na blocklist. **Custo R$ 135,20.** Total do projeto: R$ 194,32 | FEITO | ALTA |
 | 16h40 | API | 48 MQL da planilha geral receberam o link do grupo geral (pela planilha, deveriam ir para o VIP) | PENDENTE (decisão) | MÉDIA |
 | 16h50 | API | Os dois disparos lançados na aba API da planilha [seminario-conjunto-2026-11 - MENSAGERIA](https://docs.google.com/spreadsheets/d/1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M/edit), linhas 30 e 31, logo abaixo das recuperações de 06/10, com enviados, falhas, template, link e custo. Lidas e cliques ficam para a próxima leitura. A Jéssica liberou a edição da planilha | FEITO | ALTA |
+
+## 23/10/2026
+
+| Hora | Frente | O quê | Status | Importância |
+|---|---|---|---|---|
+| manhã | Chat | Plano da régua de recuperação de grupo (25/10 a 08/11) registrado em [[projetos/grupo-participa/elaine/pb-2026-11/planos/recuperacao-grupo\|planos/recuperacao-grupo]], com a situação dos 7 itens | FEITO | ALTA |
+| manhã | API | Leitura do toque de 22/10: VIP 722 entregues e 22 saíram (3,0%); geral 1.660 entregues e 41 saíram (2,5%) | FEITO | ALTA |
+| manhã | Chat | Sendflow sem acesso deste Mac (chave aguardando autorização do dono; conector pede delegação). Os CSVs de 22/10 saíram dos Downloads | PENDENTE | ALTA |
