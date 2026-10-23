@@ -1,7 +1,7 @@
 ---
 tipo: bloco-de-notas
 projeto: atm-marcio-2026-10
-atualizado: 2026-10-21
+atualizado: 2026-10-23
 ---
 
 # Bloco de notas · ATM Marcio (out/2026)
@@ -123,3 +123,4 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 10h30 | API | Revisão com o log da Infobip de 21/10 (ainda disponível; 20/10 já expirou): entregues e falhas finais de cada disparo de 21/10 | 21/10 conferido por bulkId | ALTA |
 | 10h30 | API | **O "custo dobrado" do L1 era outro projeto:** na janela de 18h30 a conta mandou 17.931 mensagens, 8.160 do projeto P3 pelo número 7946. Custo do L1 + G2 corrigido para R$ 0,0745/msg (R$ 727,43); R$ 607,68 eram do P3 | total API do ATM: **R$ 4.075,06** (R$ 998,93 estimado: R1 e R2) | ALTA |
 | 10h30 | E-mail | Métricas finais do ActiveCampaign + coluna de aberturas verificadas (sem robô) e linha TOTAL | 61.405 enviados · 5.801 aberturas únicas (1.889 verificadas) · 183 cliques · 65 descadastros | ALTA |
+| 11h | Projeto | **Ações do ATM encerradas.** Fechamento com números finais, acertos, erros e processo | [[projetos/grupo-participa/prof-marcio/atm-2026-10/fechamento\|fechamento.md]] · API R$ 4.075,06 · 439 inscritos | ALTA |

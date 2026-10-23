@@ -2,8 +2,8 @@
 tipo: projeto
 cliente: grupo-participa
 professor: prof-marcio
-status: ativo
-atualizado: 2026-10-21
+status: encerrado
+atualizado: 2026-10-23
 ---
 
 # ATM Marcio · out/2026 · Holding de 3 células
@@ -14,8 +14,11 @@ Voltar: [[projetos/grupo-participa/prof-marcio/CONTEXT|Prof. Marcio]]. A porta d
 
 ## Onde está cada coisa
 
+**Encerrado em 23/10/2026.** Comece pelo [[projetos/grupo-participa/prof-marcio/atm-2026-10/fechamento|Fechamento]]: números finais, acertos, erros e o processo.
+
 | Preciso de | Abra |
 |---|---|
+| **Fechamento: números finais, acertos, erros, processo** | [[projetos/grupo-participa/prof-marcio/atm-2026-10/fechamento\|Fechamento]] |
 | **O que foi feito, o que está pendente** | [[projetos/grupo-participa/prof-marcio/atm-2026-10/notas\|Bloco de notas]] (espelho da aba NOTAS da planilha) |
 | **O que cada lista recebeu (imagem, copy, link)** | [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/api\|Controle · API]] · [[projetos/grupo-participa/prof-marcio/atm-2026-10/controle/email\|Controle · E-mail]] (gerados por `pecas/fonte/gera-controle.py`) |
 | O plano geral da ação | [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10\|Plano]] |
