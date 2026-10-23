@@ -10,14 +10,15 @@
     9,
     11,
     12,
-    16
+    16,
+    19
   ],
   "em_andamento": {
-    "msg_id": 16,
-    "tag": "#J16",
-    "titulo": "O Jev é isso tudo? Testei na prática",
+    "msg_id": 19,
+    "tag": "#J19",
+    "titulo": "5 formas de usar JEV para construir agentes melhores",
     "modulo": "Uso prático",
-    "submodulo": "Promovaweb",
+    "submodulo": "Vini Lana",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
@@ -30,6 +31,8 @@
     10,
     13,
     14,
-    15
+    15,
+    17,
+    18
   ]
 }
