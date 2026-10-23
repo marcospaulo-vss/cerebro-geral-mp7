@@ -7,14 +7,15 @@
     3,
     5,
     7,
-    9
+    9,
+    11
   ],
   "em_andamento": {
-    "msg_id": 9,
-    "tag": "#J09",
-    "titulo": "Jeev: o novo hype de IA para devs",
+    "msg_id": 11,
+    "tag": "#J11",
+    "titulo": "JEV é hype?",
     "modulo": "Análise e comparativos",
-    "submodulo": "Código Fonte TV",
+    "submodulo": "Vini Lana",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
@@ -23,6 +24,7 @@
     2,
     4,
     6,
-    8
+    8,
+    10
   ]
 }
