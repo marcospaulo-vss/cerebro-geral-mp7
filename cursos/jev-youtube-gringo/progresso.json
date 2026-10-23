@@ -25,14 +25,15 @@
     19,
     20,
     21,
-    22
+    22,
+    23
   ],
   "em_andamento": {
-    "msg_id": 22,
-    "tag": "#G22",
-    "titulo": "Cloudflare challenged Jev: testing Clef",
+    "msg_id": 23,
+    "tag": "#G23",
+    "titulo": "Jev vs 12 local decision models",
     "modulo": "Críticas e concorrentes",
-    "submodulo": "Better Stack",
+    "submodulo": "The AI Automators",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
