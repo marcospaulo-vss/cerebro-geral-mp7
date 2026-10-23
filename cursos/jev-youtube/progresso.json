@@ -18,14 +18,15 @@
     6,
     8,
     10,
-    13
+    13,
+    14
   ],
   "em_andamento": {
-    "msg_id": 13,
-    "tag": "#J13",
-    "titulo": "Lançaram uma IA que se recusa a escrever (testei o Jev)",
-    "modulo": "Análise e comparativos",
-    "submodulo": "Matheus Battisti (Hora de Codar)",
+    "msg_id": 14,
+    "tag": "#J14",
+    "titulo": "Uso real do Jev",
+    "modulo": "Uso prático",
+    "submodulo": "Lucas Montano",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
