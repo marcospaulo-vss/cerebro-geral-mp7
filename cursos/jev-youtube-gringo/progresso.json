@@ -22,14 +22,15 @@
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
   "em_andamento": {
-    "msg_id": 19,
-    "tag": "#G19",
-    "titulo": "Jev with LangChain: smarter tool selection",
+    "msg_id": 20,
+    "tag": "#G20",
+    "titulo": "Jev AI: how to automate model routing",
     "modulo": "Agentes",
-    "submodulo": "Mohamed Naji Aboo",
+    "submodulo": "Julian Goldie",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
