@@ -29,14 +29,15 @@
     23,
     24,
     25,
-    26
+    26,
+    27
   ],
   "em_andamento": {
-    "msg_id": 26,
-    "tag": "#G26",
-    "titulo": "Jev fact-check: the 200x hype vs what's proven",
+    "msg_id": 27,
+    "tag": "#G27",
+    "titulo": "My fine-tuned open Laya beat Jev at tool-calling",
     "modulo": "Críticas e concorrentes",
-    "submodulo": "Prism Labs",
+    "submodulo": "Tonbi's AI Garage",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
