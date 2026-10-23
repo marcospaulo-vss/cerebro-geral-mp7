@@ -19,12 +19,13 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "em_andamento": {
-    "msg_id": 16,
-    "tag": "#G16",
-    "titulo": "Using Jev in your agent harness",
+    "msg_id": 17,
+    "tag": "#G17",
+    "titulo": "How to build things with Jev & OpenJevs",
     "modulo": "Agentes",
     "submodulo": "Sam Witteveen",
     "size_mb": 0,
