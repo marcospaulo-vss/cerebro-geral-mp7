@@ -112,3 +112,6 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 11h40 | API | **Freio de saída estourado:** `sem_atm_27_sairam` tem 175 (79 até o N1; ~96 depois do N1 = ~3% dos 3.129, acima de 2%) | PENDENTE (decisão do Marcos Paulo) | ALTA |
 | 11h50 | E-mail | AC: lista 643 `L2+L3 EMAIL` (3.176 importados, sem inscritos) e lista 644 `L1 BASE FRIA` (vazia). Campanhas E1 3625 (sex 18h), E2 3626, E3 3627, E4 3628, E5 3629, E6 3630 agendadas com A/B/C; E7-N 3631 em rascunho. Teste do E1 para marcospaulo@advmais.com | FEITO | ALTA |
 | 11h50 | E-mail | L1 (94 mil) fora dos envios até chegar o CSV; quando entrar, somar a lista 644 nas campanhas 3626 a 3631 | PENDENTE | ALTA |
+| 12h05 | E-mail | CSV da L1 recebido (94.344; todos já no AC pela amostra). Importação para a lista 644 sem os inscritos (94.334) | FEITO (rodando) | ALTA |
+| 12h10 | E-mail | Campanhas refeitas com as listas 643 + 644 (a API não troca lista): E1 3632 (sex 18h), E2 3633, E3 3634, E4 3635, E5 3636, E6 3637 agendadas; E7-N 3638 rascunho. As 3625 a 3631 foram apagadas | FEITO | ALTA |
+| 12h15 | API | **R3 agendado** sáb 24 (teste 9h45, envio 10h) e **R4 agendado** dom 25 (teste 19h45, envio 20h), lista refeita na hora. ~R$ 150 cada | AGENDADO | ALTA |

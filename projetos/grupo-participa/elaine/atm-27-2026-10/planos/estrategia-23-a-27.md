@@ -98,13 +98,14 @@ R$ 0,05 por toque (Utilidade). Não inscritos ~3.000 por envio; inscritos estima
 | Peça | Onde | Situação |
 |---|---|---|
 | R2 sex 19h30 | Infobip 2976, `r2_u2` + `sem_atm_27_r2.jpg` | **AGENDADO** por script no Mac: teste no 1203 às 19h15, lista refeita às 19h30 (L2+L3 − lista 640 − `sem_atm_27_sairam`), bulkId `sem-atm-27-r2`. Prévia: 3.092 (~R$ 155). Mac ligado até 19h35 |
-| R3, R4, A1, H1, H2, F1 | Infobip 2976 | mesmo script, agendar no dia (o horário da Infobip não agenda) |
+| R3 sáb 10h · R4 dom 20h | Infobip 2976, `r3_u2` / `r4_u2` | **AGENDADOS** (`agenda_dia.sh`, com data): teste no 1203 às 9h45 e 19h45, lista refeita na hora. ~R$ 150 cada. Mac ligado |
+| A1, H1, H2, F1 | Infobip 2976 | mesmo script, agendar na segunda |
 | Templates novos `t1`, `f1`, `v1`, `h1i`, `f1i`, `l1i` (`_u1`) | Infobip 2976 | submetidos como Utilidade, **em análise na Meta**. `f1i` e `l1i` com botão de URL variável `o.guardioesdolegado.com.br/{{1}}` (o link curto da sala entra no envio) |
 | Lista `[sem-atm-27-2026-10] L2+L3 EMAIL` | AC, lista **643** | 3.176 e-mails da L2 e da L3 (da Infobip People), sem os inscritos; 2.720 ativos no fim da importação |
-| Lista `[sem-atm-27-2026-10] L1 BASE FRIA` | AC, lista **644** | criada vazia: falta o CSV da L1 |
-| E1 sex 18h | AC campanha **3625** | AGENDADA · lista 643 · teste A/B/C (20% cada, vencedor por abertura em 2 h). Teste enviado para marcospaulo@advmais.com |
-| E2 sáb 9h · E3 dom 17h · E4 seg 8h · E5 ter 8h · E6 ter 14h | AC **3626 · 3627 · 3628 · 3629 · 3630** | AGENDADAS · lista 643 · mesmo teste A/B/C. Quando a L1 entrar, somar a lista 644 em cada uma |
-| E7-N ter 18h30 | AC **3631** | RASCUNHO · lista 643 · tirar os inscritos da 643 antes de soltar |
+| Lista `[sem-atm-27-2026-10] L1 BASE FRIA` | AC, lista **644** | CSV do Victor recebido 23/10 11h55: 94.344 linhas (Marcio 44.254 · Elaine 40.657 · os dois 9.433), todos já contatos do AC (amostra de 200), 94.334 importados sem os inscritos |
+| E1 sex 18h | AC campanha **3632** | AGENDADA · listas 643 + 644 · teste A/B/C (20% cada, vencedor por abertura em 2 h). Teste enviado para marcospaulo@advmais.com |
+| E2 sáb 9h · E3 dom 17h · E4 seg 8h · E5 ter 8h · E6 ter 14h | AC **3633 · 3634 · 3635 · 3636 · 3637** | AGENDADAS · listas 643 + 644 · mesmo teste A/B/C |
+| E7-N ter 18h30 | AC **3638** | RASCUNHO · listas 643 + 644 · tirar os inscritos das duas antes de soltar |
 | E7-I, E8 | | geram quando vier o link da sala: `node pecas/fonte/gera-email-reativacao.js copy/email/html <link-da-sala>` |
 
 HTML de todos: `copy/email/html/` (gerador `pecas/fonte/gera-email-reativacao.js`). Na API v1 do AC, `sdate` é lido em **horário de Brasília** (a tela mostra Chicago, 2 h a menos).
@@ -447,7 +448,6 @@ Frente Grupo (Sendflow). Sem `@all`, áudio no máximo 5 encaminhamentos por vez
 
 | O quê | Quem | Trava |
 |---|---|---|
-| CSV da L1 (94 mil) no Mac ou importação pela tela do AC | Marcos Paulo / Victor Hugo | E1 de hoje e todos os e-mails da L1 |
 | Link da sala (Zoom) do dia 27 | Arthur | F1-I, L1-I, L2-I, E7-I, E8, G6 a G8 |
 | Oferta e link do checkout | Arthur | O1, E9, G9 |
 | Ligar a automação 630 no construtor do AC | Marcos Paulo | e-mail de onboarding |
