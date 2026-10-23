@@ -24,14 +24,15 @@
     18,
     19,
     20,
-    21
+    21,
+    22
   ],
   "em_andamento": {
-    "msg_id": 21,
-    "tag": "#G21",
-    "titulo": "Open Jev models are here",
+    "msg_id": 22,
+    "tag": "#G22",
+    "titulo": "Cloudflare challenged Jev: testing Clef",
     "modulo": "Críticas e concorrentes",
-    "submodulo": "Sam Witteveen",
+    "submodulo": "Better Stack",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
