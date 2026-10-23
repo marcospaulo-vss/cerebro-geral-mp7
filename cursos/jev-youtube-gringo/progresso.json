@@ -21,14 +21,15 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
   "em_andamento": {
-    "msg_id": 18,
-    "tag": "#G18",
-    "titulo": "Jev as a decision layer: 8 agent use cases",
+    "msg_id": 19,
+    "tag": "#G19",
+    "titulo": "Jev with LangChain: smarter tool selection",
     "modulo": "Agentes",
-    "submodulo": "To Data & Beyond",
+    "submodulo": "Mohamed Naji Aboo",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },

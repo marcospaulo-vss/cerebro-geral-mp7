@@ -1,0 +1,40 @@
+---
+tipo: transcricao
+atualizado: 2026-10-23
+fonte: https://www.youtube.com/watch?v=QEcOXG85aIs
+canal: Mohamed Naji Aboo
+duracao: 8min54s
+modulo: Agentes
+---
+
+# #G19 Jev with LangChain: smarter tool selection
+
+Canal: Mohamed Naji Aboo · [vídeo](https://www.youtube.com/watch?v=QEcOXG85aIs)
+
+> Legenda do YouTube limpa automaticamente; pode ter erros de reconhecimento.
+
+Hi everyone, welcome back. Nagesh here. So we are continuing our discussion on Jew and in this video we will be focusing on how Jew and the LangChain work together. So LangChain is already integrated Jew using the package LangChain-TypeSafe. So we need to install this particular package to get the Jew. So I have additionally I have added these packages too. Okay. So this is the base basic LangChain open AI packages and LangChain community core packages and also the ENV or Python ENV to load the ENV files. So let's execute it. Then we can see we can see the let me load these files. Okay, so loading the environment files.
+
+Okay. Now simply we can see how how we how can we integrate or how can we work with LangChain and the Jew together. So as I mentioned we already have a package that is the LangChain-TypeSafe and we can use we can import the same noun and the classifiers by using this particular package. Okay. So we have imported this and we have I'm creating a classifier something like this classifier is equal to TypeSafe classifier. Now we can give our state, our context and our question. Okay. So here it is something like this. So what I can do I can create classifier.invoke I can call this one and here I can pass the state.
+
+Okay. So here I'm saying my payment is not yet received I need to get it today for sure. So this is my statement and I need to check this is critical or not. So for that I can pass a questions here I can ask for the criticality and I can check okay the the message is critical or not. Okay, so this is my question instruction. So using this instruction, okay, I'm running this and I'm running running so we will get the values in the response and I'm printing the response here. So let me execute it. So here we can see we are getting the response and type is the noun and uh it is a little critical because I'm getting 0.8 because which means which is close to one.
+
+Okay. So this was fine. Okay. So this is a basic example of um how how can we work Jew and the um LangChain works together. Now consider scenario in a multi-tool architecture, how can we make use of this Jew? Okay. For that I have created a a a dummy program or POC kind of a program and we can go through that. Okay. So here I have um importing few more things. I'm importing the create agent package and we have a tools is there and we are uh we have some kind of a callbacks and we are importing the type save LangChain types of also. So let me import this. Okay. So if you look on this, here I am mocking 10 tools.
+
+Okay. Um so here we can see one is the database tool and the email sending tool and recent a password tool and system status tool and here the invoices check and uh we have a another tool for uh updating the user profile, search knowledge base and other things are also there. Okay. So all these are dummy. Okay, we can see all these are hardcoded values. So let me execute it. And I'm creating a dictionary with the respect to these um tools. So let me execute it. Okay. And here uh I'm making it as a list values. So let me do that. Okay. Now what we are going to do, we are going to execute these tools with Jew and without Jew and we can see how much um performance difference that we will get.
+
+For that first I'm going to create a agent without Jew. So here this is our normal create agent mechanism. Here I'm using create agent passing the open AI model. Okay. So I already have the key in my .env file. And here I am passing the tools. So, let me do that. Okay. So, next step is I'm creating a classifier. So, using this classifier, I'm trying to find out the tool that I actually need to be called for a for a specific scenario. Okay. So, for that I'm creating a classifier. So, let's do that. And this is a method that is going to identify the tool name. Okay. For that, I can use I can use the classifier.invoke.
+
+Okay. So, we will have a user query and using this user query, I'm passing some questions. Okay. I'm passing some questions with with a choice. So, I'm So, these are the options. So, these options are all our tool names. So, I'm passing this tool name and I am asking, okay, this is my instruction. I'm asking, okay, select the single most appropriate tool need to handle for this request. So, goal is I'm passing a user query and I'm passing a all my tools and the instruction is something like a select the best tool from this. Okay. Now, once we have this the response ready, so this is similar to that we have done here.
+
+So, if you look on my previous simple example, we can see that I'm passing this context and I'm asking for the noun and we are getting the result, right? Instead of noun, here it is choices. Okay. So, here it is choices. I will get the choice details here. Okay. So, once I have the key, once I have the key, I will select the tool from the tool dictionary. Okay. So, if you look on this here, we have the tool dictionary and using this tool dictionary, I will select the tool name. Okay. So, once I have the tool name, I will do a create agent and I will pass only this tool. Then here I'm invoking my agent.
+
+This is a similar similar way I'm invoking the agent. I am passing the user query and we will get the result. Okay. So, let me execute it. This is a helper function that we are using to get the result. Okay. Now, coming to the real story. So, here this is my query user query. Look up user records for Jane Doe. So, this is my user query and I'm packing it with the format that we needed. So, let me execute it. Now, here I'm executing it in a two ways. So, first way I'm executing without Joe, okay? So, I'm taking this agent.invoke and I'm passing the user query. And I'm just keeping some track of what we called uh that is start time and end time to to to know that how much time it took and also I'm extracting some informations.
+
+Similar to that, I'm doing with the Joe also. Here I'm calling the run agent method that we have to just discuss and I'm passing the query result. I mean, query here. So, let's execute it. So, the execution is in progress. So, it is executing both without Joe and the with Joe. Okay, so execution is completed. Good. Now, we can see the statistics. So, I'm just printing all the statistics. So, let me execute it. Okay. So, here we can see without Joe tool is called. So, these are the tool that is selected. So, in both way without and with it is selecting the same database look up. So, here it is looking at the database look up.
+
+And here also without Joe is also selecting the tool the database tool. So, this is correct in both ways. And these are the some statistics. Okay, so without Joe here we can see it took like a 3.9 seconds and token is 617 and completion token is 64 and total token is 681. And the cost is around 0.02. This is a dummy calculation that we have done. 0.02, okay? Then if we come to Jev, Jev has got like a lesser time, 3.38. And the prompt token is really impressive, right? So this is only 157 token is there, okay? Then the completion of this 52 and total token is like a 20 9. So which is almost 1/3 of this particular thing, right?
+
+This This has got like a 681 and here we are getting only 20 9. And if you look on the cost ways, okay? Cost is also only 1/3 1/10 of the without Jev, right? So this actually clearly give us a intuition something like what is the importance of Jev, right? So when we use the Jev, it is giving some kind of a performance improvement, also cost savings, also. So this is kind of a high-level programming, so I'm not saying that this is the best thing, but I I just want to show you like what is the importance of Jev and how Jev can we save our money. So that is all about in this video. Please do like and subscribe.
+
+Have a nice day. Bye-bye.
