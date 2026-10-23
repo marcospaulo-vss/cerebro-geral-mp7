@@ -21,14 +21,15 @@
     13,
     14,
     15,
-    17
+    17,
+    18
   ],
   "em_andamento": {
-    "msg_id": 17,
-    "tag": "#J17",
-    "titulo": "10 casos reais de uso do JEV",
+    "msg_id": 18,
+    "tag": "#J18",
+    "titulo": "Jev + ChatGPT = fim do trabalho manual? Casos práticos",
     "modulo": "Uso prático",
-    "submodulo": "NoCode StartUp",
+    "submodulo": "Empresa 1P",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
