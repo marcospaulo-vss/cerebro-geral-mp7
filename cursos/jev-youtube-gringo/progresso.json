@@ -11,14 +11,15 @@
     5,
     6,
     7,
-    8
+    8,
+    9
   ],
   "em_andamento": {
-    "msg_id": 8,
-    "tag": "#G08",
-    "titulo": "Jev explained in 7min",
+    "msg_id": 9,
+    "tag": "#G09",
+    "titulo": "Yes, Jev is insane, but there's a catch",
     "modulo": "Fundamentos",
-    "submodulo": "Caleb Writes Code",
+    "submodulo": "Two Minute Papers",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
