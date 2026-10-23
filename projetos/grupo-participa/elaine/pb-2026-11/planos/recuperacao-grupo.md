@@ -17,7 +17,26 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Entram uns 80 novos fora por dia até 09/11. Ficam fora da régua: quem pediu para sair ou está na blocklist, os profissionais, a lista de espera da Black e os telefones inválidos (5555…, que recebem só e-mail).
 
-## Régua
+## Régua aprovada · versão Econômica (23/10, Marcos Paulo)
+
+Só API Utilidade pelo 2976 (4 toques) + e-mail no AC (grátis); sem robô. Começa hoje, para no fim de semana e volta na segunda depois das 9h. Todo toque passa antes pelo teste no 1203 e pelo ok do Marcos Paulo. Lista lida do painel na hora de cada envio.
+
+| Data | API (Infobip 2976) | E-mail (AC) |
+|---|---|---|
+| **Sex 23/10** | `pb_2026_11_rec_3c_d1` (teste enviado ao 1203 às 17h50) | E1 |
+| Sáb 24 e dom 25 | nada | nada |
+| **Seg 26/10** | 12h30 `pb_2026_11_rec_3c_d2` | 9h E2 |
+| Ter 27/10 | nada (dia da live do ATM 2 no mesmo 2976) | 12h30 E3 |
+| **Qua 28/10** | 12h30 `pb_2026_11_rec_3c_d3` | 9h E4 |
+| Qui 29/10 | nada (medição; sobe para a Padrão se bater os freios) | By the Way (vídeo ou e-book "O Número") |
+| 30/10 a 05/11 | pausa | pausa |
+| Sex 06 e sáb 07/11 | nada | reativação 1 e 2 |
+| **Dom 08/11** | 10h ponte "amanhã começa" (template a criar) | ponte |
+| 09/11 | só os lembretes da live | |
+
+Custo: ~R$ 240 por toque na base cheia (3.450 × R$ 0,07), caindo ~10% por toque: **~R$ 850** nos 4 toques; com os R$ 194 de 22/10, ~R$ 1.050 no evento. A Padrão (+ API em 29/10 e 06/11) dá ~R$ 1.130; a Completa (com robô) ~R$ 3.200.
+
+## Régua original do plano (referência)
 
 | Data | Bloco | 9h | 12h30 | 18h |
 |---|---|---|---|---|
