@@ -1,0 +1,25 @@
+# uso: envia.py <template> <imagem.jpg> <bulkId> <lista.txt|teste> [url_var]
+import json,os,sys,time,urllib.request
+key=os.environ["INFOBIP_API_KEY"]; base=os.environ["INFOBIP_BASE_URL"]
+tpl,img,bulk,lista=sys.argv[1:5]; urlvar=sys.argv[5] if len(sys.argv)>5 else None
+G="https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/"
+FROM="5521977052976"; TESTE=os.environ["TESTE_1203"]  # número de teste do Marcos Paulo, fora do repo
+nums=[TESTE] if lista=="teste" else [l.strip() for l in open(lista) if l.strip()]
+def msg(n):
+    btns=[]
+    if urlvar: btns.append({"type":"URL","parameter":urlvar})
+    btns.append({"type":"QUICK_REPLY","parameter":"SAIR"})
+    return {"from":FROM,"to":n,"content":{"templateName":tpl,"language":"pt_BR","templateData":{"body":{"placeholders":[]},"header":{"type":"IMAGE","mediaUrl":G+img},"buttons":btns}}}
+ok=rej=0
+for i in range(0,len(nums),500):
+    body=json.dumps({"bulkId":bulk+("-teste" if lista=="teste" else "")+(f"-{i//500}" if False else ""),"messages":[msg(n) for n in nums[i:i+500]]}).encode()
+    req=urllib.request.Request(base+"/whatsapp/1/message/template",data=body,method="POST",headers={"Authorization":"App "+key,"Content-Type":"application/json"})
+    for t in range(5):
+        try: r=json.load(urllib.request.urlopen(req)); break
+        except Exception as e: print("erro",e); time.sleep(5)
+    else: continue
+    for m in r.get("messages",[]):
+        if m["status"]["groupName"] in ("PENDING","DELIVERED"): ok+=1
+        else: rej+=1
+    time.sleep(1)
+print(json.dumps({"template":tpl,"bulkId":bulk,"aceitos":ok,"rejeitados":rej,"quando":time.strftime("%d/%m %H:%M:%S")}))
