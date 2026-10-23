@@ -10,14 +10,15 @@
     4,
     5,
     6,
-    7
+    7,
+    8
   ],
   "em_andamento": {
-    "msg_id": 7,
-    "tag": "#G07",
-    "titulo": "What is Jev? The AI model that doesn't generate text",
+    "msg_id": 8,
+    "tag": "#G08",
+    "titulo": "Jev explained in 7min",
     "modulo": "Fundamentos",
-    "submodulo": "IBM Technology",
+    "submodulo": "Caleb Writes Code",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
