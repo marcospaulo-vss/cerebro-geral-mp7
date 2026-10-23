@@ -97,3 +97,11 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 16:45 | API | **Agendamento do N1 parado** pelo Claude Code por falta de memória no Mac (junto com o monitor do status do AC). Nada foi enviado (nem o teste). Religar só com ok do Marcos Paulo | PENDENTE | ALTA |
 | 16:50 | API | Agendamento do N1 religado no Mac a pedido do Marcos Paulo (computador fica ligado): teste no 1203 às 19h45, envio às 20h00 | AGENDADO | ALTA |
 | 20:00 | API | **Disparo N1 feito**: o `r1_u2` (aviso com a pauta "o caso do Rafael") voltou Utilidade e foi usado, com a arte branca R1. Teste no 1203 às 19h45. Lista: 3.216 − 8 inscritos − 79 saíram = **3.129 aceitos, 0 rejeitados** (20h00:01 a 20h00:26), bulkId `sem-atm-27-n1`, ~R$ 156,45 | FEITO | ALTA |
+
+## 23/10/2026 (sex)
+
+| Hora | Frente | O quê | Status | Importância |
+|---|---|---|---|---|
+| 11h | Chat | Estratégia de 23 a 27/10 adaptada do ATM do Marcio ([[projetos/grupo-participa/elaine/atm-27-2026-10/planos/estrategia-23-a-27\|estrategia-23-a-27]]): reativação 1 toque por dia (R2 sex 19h30, R3 sáb 10h, R4 dom 20h), meteórico (amanhã, é hoje, hoje 14h, falta 1 hora), régua do dia 27 separando inscrito (sala) e não inscrito (página), medição ao meio-dia. Custo do evento: alta ~R$ 2.100, média ~R$ 1.510, baixa ~R$ 1.010 (já gasto ~R$ 322) | PENDENTE (aprovação) | ALTA |
+| 11h | API | Infobip 2976 conferida: `r2_u2`, `r3_u2`, `r4_u2`, `m5_u1`, `m6_u1`, `n2_u1` a `n4_u1` e `insc_u2` aprovados Utilidade; `n5_u1` e `n6_u1` voltaram Marketing (não usar). Faltam: hoje 14h, falta 1 hora (2 públicos), ao vivo, véspera dos inscritos | FEITO | ALTA |
+| 11h | E-mail | ActiveCampaign operacional de novo. Lista 640: 28 inscritos (com testes). Nenhuma campanha do ATM 2 enviada ainda; L1 ainda não importada | FEITO | ALTA |

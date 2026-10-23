@@ -3,7 +3,7 @@ tipo: projeto
 cliente: grupo-participa
 professor: elaine
 status: ativo
-atualizado: 2026-10-22
+atualizado: 2026-10-23
 ---
 
 # ATM 2 da Dra. Elaine · out/2026
@@ -131,6 +131,7 @@ Fonte: `departamentos/marketing/areas/mensageria/processos/abrir-grupos.md` e `p
 | Preciso de | Abra |
 |---|---|
 | **Planilha de mensageria** (CONFIG com números, tags e listas; NOTAS; API; E-MAIL; GRUPO) | https://docs.google.com/spreadsheets/d/1-Hiw6t2EFk1b8lU8_dtQGztFcTlTTgse3VWAqYtda9U |
+| **Estratégia de 23 a 27/10 (vale sobre as de API e e-mail)** (molde do ATM do Marcio, custo em 3 versões) | [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/estrategia-23-a-27]] |
 | **Estratégia de API** (Infobip, L2 e L3, 22 a 27/10, teste de formato, custo) | [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/api]] |
 | **Estratégia de e-mail** (ActiveCampaign, L1, 22 a 27/10) | [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/email]] |
 | **Copies de onboarding** (API Unnichat, e-mail com HTML A/B/C, boas-vindas fixada do grupo), com as imagens | [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/README]] (`copy/onboarding/`) |
