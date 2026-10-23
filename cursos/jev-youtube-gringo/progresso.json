@@ -3,6 +3,17 @@
   "especialista": "27 criadores e o fundador Diogo Almeida",
   "total_aulas": 27,
   "inicio_coleta": "2026-10-23 15:42:33",
-  "concluidos": [],
-  "em_andamento": null
+  "concluidos": [
+    1
+  ],
+  "em_andamento": {
+    "msg_id": 1,
+    "tag": "#G01",
+    "titulo": "Why I couldn't build Jev at OpenAI (Diogo Almeida)",
+    "modulo": "Criador e tese",
+    "submodulo": "Latent Space",
+    "size_mb": 0,
+    "etapa": "🚀 Sincronizando Git"
+  },
+  "falhas": []
 }
