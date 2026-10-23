@@ -1,150 +1,144 @@
 ---
 tipo: copy
 projeto: sem-atm-27-2026-10
-canal: grupo (WhatsApp, SendFlow)
+canal: grupos antigos dos Seminários (WhatsApp, SendFlow)
 status: para aprovação do Marcos Paulo
 atualizado: 2026-10-23
 ---
 
-# Régua do grupo · ATM 2 da Dra. Elaine (23 a 27/10)
+# Régua dos grupos antigos · ATM 2 da Dra. Elaine (23 a 27/10)
 
-Voltar: [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/estrategia-23-a-27|estratégia 23 a 27]] · boas-vindas em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/grupo|copy/onboarding/grupo]].
+Voltar: [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/estrategia-23-a-27|estratégia 23 a 27]].
 
-Quem dispara: Marcos Paulo, pelo SendFlow (campanha do grupo `sndflw.com/i/sematmout2`). A mesma régua está na aba **GRUPO** da planilha de mensageria.
+**Público:** os grupos antigos dos Seminários de Estruturação Patrimonial da Família. As pessoas já estão lá dentro, já participaram e já conversaram em seminários anteriores. Não é boas-vindas: é a Dra. Elaine voltando a falar com quem já a conhece e convidando para a reunião de terça.
 
-Regras: voz da Dra. Elaine (eu), sem `@all`, sem travessão, sem "holding", "blindagem", "aula", "aluno" e sem falar de replay. Áudio: no máximo 5 encaminhamentos por vez. Links: a sala e o checkout entram quando o Arthur passar; até lá ficam como `[LINK DA SALA]` e `[LINK DO CHECKOUT]`.
+**Objetivo:** levar à inscrição na página. Quem se inscreve recebe o grupo novo e o link da sala pelo fluxo de inscrição. Por isso todo link aqui é a **página**, nunca a sala (regra: não inscrito → página).
 
-| Peça | Quando | Tipo | Depende de |
+**Quem dispara:** Marcos Paulo, pelo SendFlow, nos grupos antigos. A mesma régua está na aba **GRUPO** da planilha de mensageria.
+
+**Regras:** voz da Dra. Elaine (eu), sem `@all`, sem travessão, sem "holding", "blindagem", "aula", "aluno", sem falar de replay. Não renomear os grupos antigos.
+
+**Links** (página com UTM do canal, para medir os grupos antigos à parte):
+- Reativação (sex a dom): `https://atm.guardioesdolegado.com.br/ak1/?utm_source=sendflow&utm_medium=grupo-antigo&utm_campaign=sem-atm-27-2026-10&utm_content=ak1&utm_term=reativacao`
+- 3 ao cubo (seg e ter): `https://atm.guardioesdolegado.com.br/ak1/?utm_source=sendflow&utm_medium=grupo-antigo&utm_campaign=sem-atm-27-2026-10&utm_content=ak1&utm_term=3-ao-cubo`
+
+Se quiser link curto, criar no encurtador `o.guardioesdolegado.com.br` como `atm1-rtv-grupo-antigo` e `atm1-3x3-grupo-antigo` apontando para os dois acima.
+
+| Peça | Quando | Tipo | Link |
 |---|---|---|---|
-| G1 | sex 23, 19h30 | texto fixado + arte | nada (já aprovada) |
-| G2 | sáb 24, 10h | áudio da Elaine (até 1 min) | áudio gravado; se não vier, vai o G2-T |
-| G3 | dom 25, 18h | enquete | nada |
-| G4 | dom 25, 20h15 | texto | nada |
-| G5 | seg 26, 17h | texto | nada |
-| G6 | ter 27, 8h | texto + nome do grupo | nada |
-| G7 | ter 27, 18h30 | texto + nome do grupo | nada |
-| G8 | ter 27, 19h20 | texto + descrição | link da sala |
-| G9 | ter 27, 19h30 | texto + nome do grupo | link da sala |
-| G10 | ter 27, 19h45 | texto | link da sala |
-| G11 | no pitch | texto | link do checkout |
+| GA1 | sex 23, 19h30 | texto (volta ao grupo + convite) | reativação |
+| GA2 | sáb 24, 10h | áudio da Elaine (ou GA2-T em texto) | reativação |
+| GA3 | dom 25, 18h | enquete | sem link |
+| GA4 | dom 25, 20h15 | texto (o relógio) | reativação |
+| GA5 | seg 26, 17h | texto (é amanhã) | 3 ao cubo |
+| GA6 | ter 27, 8h | texto (é hoje) | 3 ao cubo |
+| GA7 | ter 27, 14h | texto (hoje às 19h30) | 3 ao cubo |
+| GA8 | ter 27, 18h30 | texto (falta 1 hora) | 3 ao cubo |
+| GA9 | ter 27, 19h30 | texto (começou, ainda dá tempo) | 3 ao cubo |
 
-## G1 · sex 23, 19h30 · boas-vindas fixada
+## GA1 · sex 23, 19h30 · volta ao grupo + convite
 
-Texto e descrição em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/grupo|copy/onboarding/grupo]], com a arte `sem_atm_27_insc.jpg`. Fixar por 30 dias.
-
-## G2 · sáb 24, 10h · áudio da Dra. Elaine
-
-Roteiro para ela gravar (até 1 minuto, tom de conversa):
-
-> Oi, guardião, oi, guardiã. Aqui é a Dra. Elaine. Eu queria te contar rapidinho por que eu marquei essa reunião de terça.
-> No Seminário eu falei do Rafael. Ele herdou dos pais um apartamento quitado na Barra e, no inventário, perdeu quase metade. Não foi briga, não foi erro dele. Foi falta de organização.
-> Na terça, às sete e meia da noite, eu vou te mostrar o que dá para fazer antes, enquanto ainda dá. Deixa as notificações do grupo ligadas, porque o link sai aqui. Um beijo, fica com Deus.
-
-### G2-T · se o áudio não vier até 9h30
-
-> Bom dia, guardiões! ☀️
+> Oi, gente! Quanto tempo. 🧡
 >
-> No Seminário eu contei a história do Rafael. Ele herdou dos pais um apartamento quitado na Barra da Tijuca e, no inventário, perdeu *quase metade* do que eles construíram.
+> Aqui é a Dra. Elaine Montenegro. Muitos de vocês estiveram comigo no Seminário de Estruturação Patrimonial da Família, e eu nunca esqueci as perguntas que vocês me fizeram aqui.
+>
+> Por isso eu vou fazer uma coisa diferente: na *terça-feira, 27/10, às 19h30 (horário de Brasília)*, eu abro uma reunião fechada pelo Zoom, a Reunião com os Guardiões do Legado. Vou mostrar uma nova oportunidade para proteger o patrimônio da sua família.
+>
+> É gratuita, mas só entra quem se inscrever:
+> 👉 [link de reativação]
+>
+> Um beijo no coração de cada um de vocês.
+> *Dra. Elaine Montenegro*
+
+## GA2 · sáb 24, 10h · áudio da Dra. Elaine
+
+Roteiro para ela gravar (até 1 minuto). Depois do áudio, mandar o link de reativação numa mensagem curta: "Inscrição para terça: 👉 [link]".
+
+> Oi, gente, aqui é a Dra. Elaine. Muitos de vocês lembram do Rafael, que eu contei no Seminário. Ele herdou dos pais um apartamento quitado na Barra e, no inventário, perdeu quase metade. Não foi briga, não foi erro dele. Foi falta de organização.
+> Na terça, às sete e meia da noite, eu vou fazer uma reunião fechada pelo Zoom para mostrar o que dá para fazer antes, enquanto ainda dá. O link de inscrição está aqui embaixo. Um beijo, fiquem com Deus.
+
+### GA2-T · se o áudio não vier até 9h30
+
+> Bom dia, gente! ☀️
+>
+> Vocês lembram do Rafael, que eu contei no Seminário? Ele herdou dos pais um apartamento quitado na Barra da Tijuca e, no inventário, perdeu *quase metade* do que eles construíram.
 >
 > Não foi briga. Não foi erro dele. Foi falta de organização.
 >
-> Na terça-feira, 27/10, às 19h30, eu vou te mostrar o que dá para fazer *antes*, enquanto ainda dá.
->
-> Deixe as notificações do grupo ligadas: o link sai aqui.
+> Na terça-feira, 27/10, às 19h30, eu vou mostrar numa reunião fechada pelo Zoom o que dá para fazer *antes*, enquanto ainda dá. A inscrição é gratuita:
+> 👉 [link de reativação]
 >
 > *Dra. Elaine Montenegro*
 
-## G3 · dom 25, 18h · enquete
+## GA3 · dom 25, 18h · enquete
 
 Pergunta:
 
-> Guardiões, uma pergunta rápida antes de terça. Hoje, se alguma coisa acontecesse, a sua família saberia o que fazer com o patrimônio?
+> Gente, uma pergunta rápida. Hoje, se alguma coisa acontecesse, a sua família saberia o que fazer com o patrimônio?
 
 Opções:
 - Sim, está tudo organizado
 - Mais ou menos
 - Não, nunca parei para pensar nisso
 
-## G4 · dom 25, 20h15 · o relógio
+## GA4 · dom 25, 20h15 · o relógio
 
-> Guardiões, obrigada por responderem a enquete. 🧡
+> Obrigada por responderem, gente. 🧡
 >
 > Quem marcou "mais ou menos" ou "nunca parei para pensar nisso" não está sozinho: é a maioria das famílias que eu atendo.
 >
 > E existe um motivo para eu falar disso agora. A reforma tributária mudou a regra do imposto sobre a herança. O ITCMD vai deixar de ser fixo e passar a ser progressivo, e a alíquota pode sair de 8% para *até 21%*.
 >
-> Na terça-feira, às 19h30, eu te mostro o que dá para fazer enquanto a regra antiga ainda vale.
+> Na terça-feira, às 19h30, eu mostro o que dá para fazer enquanto a regra antiga ainda vale. Inscrição gratuita:
+> 👉 [link de reativação]
 >
 > *Dra. Elaine Montenegro*
 
-## G5 · seg 26, 17h · é amanhã
+## GA5 · seg 26, 17h · é amanhã
 
-> Guardiões, é amanhã! 📅
+> Gente, é amanhã! 📅
 >
-> *Terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.*
+> *Terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom*, a minha Reunião com os Guardiões do Legado.
 >
-> O link da sala sai aqui no grupo amanhã, às 19h20.
->
-> Separe uma hora sem interrupção. Se puder, chame quem decide com você sobre o patrimônio da família.
+> Quem se inscreve recebe o link da sala. Se você ainda não se inscreveu, é por aqui:
+> 👉 [link 3 ao cubo]
 >
 > *Dra. Elaine Montenegro*
 
-## G6 · ter 27, 8h · é hoje
+## GA6 · ter 27, 8h · é hoje
 
-Nome do grupo: `É HOJE · 19h30 · Guardiões do Legado`
-
-> É hoje, guardiões! ☀️
+> É hoje, gente! ☀️
 >
 > Às *19h30 (horário de Brasília)*, pelo Zoom, eu abro a Reunião com os Guardiões do Legado.
 >
-> O link sai aqui às 19h20. Deixe o celular carregado e as notificações ligadas.
+> Ainda não se inscreveu? Leva menos de um minuto:
+> 👉 [link 3 ao cubo]
 >
 > *Dra. Elaine Montenegro*
 
-## G7 · ter 27, 18h30 · falta 1 hora
+## GA7 · ter 27, 14h · hoje às 19h30
 
-Nome do grupo: `FALTA 1 HORA · Guardiões do Legado`
+> Gente, hoje às 19h30 eu vou mostrar o que eu faria no lugar de vocês para a família não passar pelo que o Rafael passou.
+>
+> É uma hora só. Separe esse horário:
+> 👉 [link 3 ao cubo]
+>
+> *Dra. Elaine Montenegro*
+
+## GA8 · ter 27, 18h30 · falta 1 hora
 
 > Falta 1 hora! ⏰
 >
-> Às 19h20 eu deixo aqui o link da sala. Já vai pegando um café e um lugar tranquilo.
+> Às 19h30 eu começo. Quem se inscrever agora ainda recebe o link da sala:
+> 👉 [link 3 ao cubo]
+
+## GA9 · ter 27, 19h30 · começou
+
+> Comecei! 🔴
 >
-> *Dra. Elaine Montenegro*
+> Ainda dá tempo: faça a inscrição e o link da sala chega na hora.
+> 👉 [link 3 ao cubo]
 
-## G8 · ter 27, 19h20 · sala aberta
+## Oferta
 
-Descrição do grupo: trocar a primeira linha por `Sala aberta: [LINK DA SALA]`.
-
-> A sala está aberta, guardiões! 🔓
->
-> 👉 [LINK DA SALA]
->
-> Entre agora para pegar um bom lugar. Começo às 19h30 em ponto.
-
-## G9 · ter 27, 19h30 · ao vivo
-
-Nome do grupo: `🔴 AO VIVO AGORA · Guardiões do Legado`
-
-> Começamos! 🔴
->
-> 👉 [LINK DA SALA]
-
-## G10 · ter 27, 19h45 · cadê você?
-
-> Cadê você? 👀
->
-> Eu já estou falando do caso do Rafael e do que muda com o ITCMD.
->
-> 👉 [LINK DA SALA]
-
-## G11 · no pitch · oferta
-
-Texto final depende da oferta que o Arthur passar (nome, condição e prazo). Estrutura:
-
-> Guardiões, o link que eu acabei de mostrar na reunião está aqui:
->
-> 👉 [LINK DO CHECKOUT]
->
-> [condição e prazo da oferta]
->
-> *Dra. Elaine Montenegro*
+Não entra nos grupos antigos por padrão: a oferta vai para quem está na reunião (grupo novo, sala e régua dos inscritos). Se quiser oferecer também aqui, decidir com o Arthur depois da live.

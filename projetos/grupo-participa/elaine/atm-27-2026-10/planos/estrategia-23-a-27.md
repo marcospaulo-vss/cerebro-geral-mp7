@@ -427,12 +427,25 @@ Rascunho. Sai quando o Marcos Paulo mandar, com o link do checkout do Arthur.
 
 ---
 
-# Parte 4 · Grupo
+# Parte 4 · Grupos antigos
 
-Frente Grupo (SendFlow), disparada pelo Marcos Paulo. **A régua completa, com todas as copies, está em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/grupo/regua|copy/grupo/regua]] e na aba GRUPO da planilha** (atualizada em 23/10, 17h40: G1 a G11, com enquete no domingo e o texto G2-T de reserva do áudio). Sem `@all`, áudio no máximo 5 encaminhamentos por vez.
+Frente Grupo (SendFlow), disparada pelo Marcos Paulo **nos grupos antigos dos Seminários** (as pessoas já estão lá e já participaram; não é boas-vindas). Objetivo: inscrição na página, nunca o link da sala. **Régua completa, com as copies e os links com UTM `utm_medium=grupo-antigo`, em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/grupo/regua|copy/grupo/regua]] e na aba GRUPO da planilha** (23/10, 17h55). Sem `@all`, sem renomear os grupos.
 
 | Peça | Quando | O quê |
 |---|---|---|
+| GA1 | sex 23, 19h30 | Volta ao grupo + convite |
+| GA2 / GA2-T | sáb 24, 10h | Áudio da Dra. Elaine (ou texto de reserva) |
+| GA3 | dom 25, 18h | Enquete: a família saberia o que fazer? |
+| GA4 | dom 25, 20h15 | O relógio (ITCMD) |
+| GA5 | seg 26, 17h | É amanhã |
+| GA6 | ter 27, 8h | É hoje |
+| GA7 | ter 27, 14h | Hoje às 19h30 |
+| GA8 | ter 27, 18h30 | Falta 1 hora |
+| GA9 | ter 27, 19h30 | Começou, ainda dá tempo |
+
+O grupo novo (`sndflw.com/i/sematmout2`) recebe só os inscritos: a boas-vindas fixada ([[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/grupo|copy/onboarding/grupo]]) e, no dia, o link da sala.
+
+---|---|---|
 | G1 | sex 23, 19h30 | Boas-vindas fixada |
 | G2 / G2-T | sáb 24, 10h | Áudio da Dra. Elaine (ou texto de reserva) |
 | G3 | dom 25, 18h | Enquete: a família saberia o que fazer? |
