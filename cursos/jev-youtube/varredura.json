@@ -1,0 +1,226 @@
+{
+  "fonte": "YouTube busca: jev o que é",
+  "aulas": [
+    {
+      "id": 1,
+      "video_id": "vzYKuvD05rE",
+      "url": "https://www.youtube.com/watch?v=vzYKuvD05rE",
+      "duration_seconds": 253,
+      "canal": "Max carrau IA",
+      "titulo": "Jev explicado em 4 minutos",
+      "modulo": "Fundamentos",
+      "tag": "#J01",
+      "size_mb": 0
+    },
+    {
+      "id": 2,
+      "video_id": "diMhkYWz7uw",
+      "url": "https://www.youtube.com/watch?v=diMhkYWz7uw",
+      "duration_seconds": 553,
+      "canal": "Elber Domingos (IMPACTUS Academy)",
+      "titulo": "Agora você entende o que é o JEV",
+      "modulo": "Fundamentos",
+      "tag": "#J02",
+      "size_mb": 0
+    },
+    {
+      "id": 3,
+      "video_id": "SxJpmhhU5-I",
+      "url": "https://www.youtube.com/watch?v=SxJpmhhU5-I",
+      "duration_seconds": 551,
+      "canal": "Matheus Fonseca",
+      "titulo": "JEV explicado em 9 minutos",
+      "modulo": "Fundamentos",
+      "tag": "#J03",
+      "size_mb": 0
+    },
+    {
+      "id": 4,
+      "video_id": "ihPBP1sGuOc",
+      "url": "https://www.youtube.com/watch?v=ihPBP1sGuOc",
+      "duration_seconds": 272,
+      "canal": "Escola de Aplicativos",
+      "titulo": "O que é o Jev? A IA que decide em vez de conversar",
+      "modulo": "Fundamentos",
+      "tag": "#J04",
+      "size_mb": 0
+    },
+    {
+      "id": 5,
+      "video_id": "CJqT5LrA2IA",
+      "url": "https://www.youtube.com/watch?v=CJqT5LrA2IA",
+      "duration_seconds": 1835,
+      "canal": "Hashtag No Code & IA",
+      "titulo": "O que é o Jev? A nova IA que não escreve nada",
+      "modulo": "Fundamentos",
+      "tag": "#J05",
+      "size_mb": 0
+    },
+    {
+      "id": 6,
+      "video_id": "QnS7YsM9YXA",
+      "url": "https://www.youtube.com/watch?v=QnS7YsM9YXA",
+      "duration_seconds": 1420,
+      "canal": "Deborah Folloni",
+      "titulo": "A IA nova mais quente explicada para todos (Jev)",
+      "modulo": "Fundamentos",
+      "tag": "#J06",
+      "size_mb": 0
+    },
+    {
+      "id": 7,
+      "video_id": "m_Oq0bG_Ynw",
+      "url": "https://www.youtube.com/watch?v=m_Oq0bG_Ynw",
+      "duration_seconds": 1309,
+      "canal": "Educa Prática",
+      "titulo": "Jev: o que é e para que serve",
+      "modulo": "Fundamentos",
+      "tag": "#J07",
+      "size_mb": 0
+    },
+    {
+      "id": 8,
+      "video_id": "iCkCeZOWZCE",
+      "url": "https://www.youtube.com/watch?v=iCkCeZOWZCE",
+      "duration_seconds": 4395,
+      "canal": "Anwar Hermuche",
+      "titulo": "JEV: aula completa sobre o modelo que não gera texto",
+      "modulo": "Fundamentos",
+      "tag": "#J08",
+      "size_mb": 0
+    },
+    {
+      "id": 9,
+      "video_id": "xG-xACzIJQU",
+      "url": "https://www.youtube.com/watch?v=xG-xACzIJQU",
+      "duration_seconds": 719,
+      "canal": "Código Fonte TV",
+      "titulo": "Jeev: o novo hype de IA para devs",
+      "modulo": "Análise e comparativos",
+      "tag": "#J09",
+      "size_mb": 0
+    },
+    {
+      "id": 10,
+      "video_id": "g_GZu-zFenA",
+      "url": "https://www.youtube.com/watch?v=g_GZu-zFenA",
+      "duration_seconds": 1174,
+      "canal": "Lucas Montano",
+      "titulo": "JEV vs ChatGPT e Claude",
+      "modulo": "Análise e comparativos",
+      "tag": "#J10",
+      "size_mb": 0
+    },
+    {
+      "id": 11,
+      "video_id": "QWap6zTgIH8",
+      "url": "https://www.youtube.com/watch?v=QWap6zTgIH8",
+      "duration_seconds": 1343,
+      "canal": "Vini Lana",
+      "titulo": "JEV é hype?",
+      "modulo": "Análise e comparativos",
+      "tag": "#J11",
+      "size_mb": 0
+    },
+    {
+      "id": 12,
+      "video_id": "VI7r1-BMN8I",
+      "url": "https://www.youtube.com/watch?v=VI7r1-BMN8I",
+      "duration_seconds": 2525,
+      "canal": "Rafael Quintanilha (QuantBrasil)",
+      "titulo": "Por que o lançamento do Jev é maior do que parece",
+      "modulo": "Análise e comparativos",
+      "tag": "#J12",
+      "size_mb": 0
+    },
+    {
+      "id": 13,
+      "video_id": "ae92ibehs4Q",
+      "url": "https://www.youtube.com/watch?v=ae92ibehs4Q",
+      "duration_seconds": 963,
+      "canal": "Matheus Battisti (Hora de Codar)",
+      "titulo": "Lançaram uma IA que se recusa a escrever (testei o Jev)",
+      "modulo": "Análise e comparativos",
+      "tag": "#J13",
+      "size_mb": 0
+    },
+    {
+      "id": 14,
+      "video_id": "h1qXAAgZCCQ",
+      "url": "https://www.youtube.com/watch?v=h1qXAAgZCCQ",
+      "duration_seconds": 959,
+      "canal": "Lucas Montano",
+      "titulo": "Uso real do Jev",
+      "modulo": "Uso prático",
+      "tag": "#J14",
+      "size_mb": 0
+    },
+    {
+      "id": 15,
+      "video_id": "CT13-5UYgFc",
+      "url": "https://www.youtube.com/watch?v=CT13-5UYgFc",
+      "duration_seconds": 991,
+      "canal": "mano deyvin",
+      "titulo": "JEV no Claude Code: o 10x é real?",
+      "modulo": "Uso prático",
+      "tag": "#J15",
+      "size_mb": 0
+    },
+    {
+      "id": 16,
+      "video_id": "Lt4yecnMDGs",
+      "url": "https://www.youtube.com/watch?v=Lt4yecnMDGs",
+      "duration_seconds": 2490,
+      "canal": "Promovaweb",
+      "titulo": "O Jev é isso tudo? Testei na prática",
+      "modulo": "Uso prático",
+      "tag": "#J16",
+      "size_mb": 0
+    },
+    {
+      "id": 17,
+      "video_id": "r9977PReqV0",
+      "url": "https://www.youtube.com/watch?v=r9977PReqV0",
+      "duration_seconds": 761,
+      "canal": "NoCode StartUp",
+      "titulo": "10 casos reais de uso do JEV",
+      "modulo": "Uso prático",
+      "tag": "#J17",
+      "size_mb": 0
+    },
+    {
+      "id": 18,
+      "video_id": "fVU-cvuBP2U",
+      "url": "https://www.youtube.com/watch?v=fVU-cvuBP2U",
+      "duration_seconds": 2062,
+      "canal": "Empresa 1P",
+      "titulo": "Jev + ChatGPT = fim do trabalho manual? Casos práticos",
+      "modulo": "Uso prático",
+      "tag": "#J18",
+      "size_mb": 0
+    },
+    {
+      "id": 19,
+      "video_id": "oOTLrRHlEsQ",
+      "url": "https://www.youtube.com/watch?v=oOTLrRHlEsQ",
+      "duration_seconds": 618,
+      "canal": "Vini Lana",
+      "titulo": "5 formas de usar JEV para construir agentes melhores",
+      "modulo": "Uso prático",
+      "tag": "#J19",
+      "size_mb": 0
+    },
+    {
+      "id": 20,
+      "video_id": "CupCEehe2OQ",
+      "url": "https://www.youtube.com/watch?v=CupCEehe2OQ",
+      "duration_seconds": 1412,
+      "canal": "Kelvin Cleto",
+      "titulo": "JEV: onde vejo dinheiro de verdade com IA",
+      "modulo": "Negócio",
+      "tag": "#J20",
+      "size_mb": 0
+    }
+  ],
+  "duracao_total_horas": 7.39
+}
