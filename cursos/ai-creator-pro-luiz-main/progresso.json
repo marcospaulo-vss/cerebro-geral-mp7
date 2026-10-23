@@ -6,6 +6,8 @@
   "total_aulas": 67,
   "total_gb": 6.24,
   "total_horas": 9.19,
-  "concluidos": [],
+  "concluidos": [
+    3
+  ],
   "em_andamento": null
 }
