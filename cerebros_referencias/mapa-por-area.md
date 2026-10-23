@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-10-19
+atualizado: 2026-10-23
 ---
 
 # Mapa por área dos cérebros de referência
@@ -40,6 +40,7 @@ Onde fica a transcrição bruta de cada um:
 | InfluLab | [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB\|índice InfluLab]] (em `cursos/`) |
 | Bruno Bracaioli | [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT\|índice Claude Code Architect]] (em `cursos/`) |
 | Luiz Eduardo (Promovaweb) | [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|índice Promovaweb]] (em `cursos/`) |
+| Jev (TypeSafe AI) | [[cerebros_referencias/Jev_TypeSafe/notas_curso/00-mapa-dos-videos\|mapa dos 47 vídeos]]; transcrições em `cursos/jev-youtube/` e `cursos/jev-youtube-gringo/` |
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
@@ -51,6 +52,7 @@ Onde fica a transcrição bruta de cada um:
 - InfluLab: [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL]] · [[cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.canvas|Canvas]]
 - Bruno Bracaioli: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas|Canvas]]
 - Luiz Eduardo (Promovaweb): [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL]]
+- Jev (TypeSafe AI): [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
@@ -62,6 +64,7 @@ Onde fica a transcrição bruta de cada um:
 | InfluLab (Gabriel Morais) | Vídeo vertical com IA, persona, prompts, TikTok Shop, agência de vídeo IA | [P] | 69 aulas (18,5 h), 26 materiais, 6 frameworks | [[cerebros_referencias/InfluLab_Influencers_IA/PERFIL_E_FRAMEWORKS\|InfluLab: perfil]] | Copy de venda consultiva; parte do curso é pitch de afiliado e promessa de renda |
 | Bruno Bracaioli | Claude Code, CLAUDE.md, skills, hooks, MCP, multi-agentes, tráfego com agentes | [P] | 50 gravações (47 h), 7 frameworks, 7 notas | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|Bruno: perfil]] | Copy e vendas; o módulo de tráfego é análise crítica, não manual de mídia |
 | Luiz Eduardo (Promovaweb) | Infraestrutura VPS (Hetzner, DO), Docker Swarm, Traefik, n8n avançado, Mautic, Typebot, Evolution API v2, DevOps | [P] | 462 aulas (91,4 h), 7 frameworks, 7 notas | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|Promovaweb: perfil]]; [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|Promovaweb: mapa mental]]; [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|Promovaweb: índice]] | Métodos de copy ou persuasão comercial; o foco é 100% arquitetura técnica, engenharia e código |
+| Jev (TypeSafe AI) | Modelo de decisão que não gera texto: classificar, rotear, pontuar e verificar dentro de automações e agentes, com confiança calibrada | [P] | 47 vídeos (20 h; 20 PT e 27 internacionais, 6 com o fundador), 8 frameworks, 7 notas | [[cerebros_referencias/Jev_TypeSafe/PERFIL_E_FRAMEWORKS\|Jev: perfil]]; [[cerebros_referencias/Jev_TypeSafe/aplicacao-mp7\|Jev: aplicação no MP7]] | Não é especialista nem método de venda; é uma ferramenta de outubro de 2026, sem documentação oficial lida e mudando rápido |
 | Érico Rocha | Fórmula de Lançamento: semente, clássico e relâmpago, Roma e objeções, oferta e preço, script de vendas, réguas e carrinho, tráfego por etapa, depoimentos e debriefing | [P] | 64 módulos, 412 aulas (182 h), 11 frameworks, 12 notas de módulo + mapa das aulas | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Érico: perfil]]; [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Érico: aplicacao-participa]] | Holding e serviço jurídico em si; metade é infoproduto e tráfego de ticket baixo; venda 1 a 1 só na reunião de fechamento e na recuperação; 7 aulas sem legenda e o aulão de CapCut vazio |
 | Raian Santos | Posicionamento, mentalidade, leitura, livros como ativo | [L] | 2 vídeos (103 livros; top 5) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | Método ou framework de venda, copy ou mensageria |
 | Especialistas Obsidian | Obsidian: estrutura do cofre e MOCs, links, tags e YAML, Templater, Dataview, captura e processamento, backup e IA no cofre | [P] | 31 vídeos em português (2022 e 2023), 6 frameworks, 4 notas de módulo + mapa | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|Obsidian: perfil]] | Nada de negócio, só método de organizar nota; telas e plugins datados; consultas e modelos reconstruídos pela fala (testar antes) |
@@ -204,6 +207,8 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 | Orquestrador N8N em cluster: filas Redis/RabbitMQ, Webhooks, JSON/Arrays | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/03-arquitetura-n8n-queues-redis-rabbitmq\|Promovaweb fw 03]] | fw 03; integração com MongoDB em fw 07 | [P] |
 | Infraestrutura VPS: Hetzner, Docker Swarm, Traefik SSL e Portainer | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/01-infraestrutura-vps-e-docker-swarm\|Promovaweb fw 01]]; [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/02-stack-martech-open-source\|Promovaweb fw 02]] | fw 01 (Hetzner, Swarm, Traefik); fw 02 (deploy dos stacks MarTech) | [P] |
 | IA sobre as notas do cofre | [[cerebros_referencias/Especialistas_Obsidian/frameworks/06-backup-plugins-e-ia\|Obsidian fw 06]] | seção "IA no vault" | [P] |
+| Classificar, rotear e decidir em volume sem LLM (triagem de respostas, lead score, fiscal de copy) | [[cerebros_referencias/Jev_TypeSafe/frameworks/01-quando-usar-jev\|Jev fw 01]]; [[cerebros_referencias/Jev_TypeSafe/aplicacao-mp7\|Jev: aplicação no MP7]] | fw 01 a 05; aplicação por prioridade | [P] |
+| Roteador de skill, modelo e tool, guardrail e juiz em agentes e no Claude Code | [[cerebros_referencias/Jev_TypeSafe/frameworks/06-jev-em-agentes-e-claude-code\|Jev fw 06]] | fw 06; padrões consolidados na nota 07 | [P] |
 
 ### 4.9 Organização do conhecimento
 
@@ -292,6 +297,7 @@ Regra da casa: peça jurídica ou contábil só sai com revisão do jurídico. O
 23. **Como acho e faço a triagem de parceiros que indicam clientes**: [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa|Ladeira: aplicacao-participa]] (seção 3.7); [[cerebros_referencias/Erico_Rocha/frameworks/10-depoimentos-debriefing-onboarding-e-gestao|Érico fw 10]] (seção 7, Método LEOA).
 24. **Posso usar essa técnica no jurídico ou contábil**: [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites|Ladeira fw 10]]; [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites|Érico fw 11]]; [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites|InfluLab fw 06]].
 25. **Quero um tom de texto provocativo, sem filtro**: [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS|Raian: perfil]]; [[cerebros_referencias/Leandro_Ladeira/frameworks/01-visao-e-persuasao|Ladeira fw 01]].
+26. **Dá para classificar ou decidir isso em volume sem pagar LLM?**: [[cerebros_referencias/Jev_TypeSafe/frameworks/01-quando-usar-jev|Jev fw 01]]; [[cerebros_referencias/Jev_TypeSafe/frameworks/07-custos-e-contas|Jev fw 07]]; [[cerebros_referencias/Jev_TypeSafe/aplicacao-mp7|Jev: aplicação no MP7]].
 
 ## 6. Onde aplicar na casa
 

@@ -3,7 +3,7 @@ tipo: contexto
 dominio: automacao
 dono: Marcos Paulo
 status: ativo
-atualizado: 2026-10-20
+atualizado: 2026-10-23
 ---
 
 # Automação e IA
@@ -24,6 +24,7 @@ O foco atual do Marcos Paulo: montar e manter agentes, skills, hooks, conexões 
 | Algo que gasta, envia ou roda sozinho | [[cerebros_referencias/Bruno_Bracaioli/frameworks/11-operacao-autonoma-e-gate-humano\|Bruno 11 Gate humano]] |
 | Sessão longa, compactar, retomar | [[cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo\|Bruno 08 Sessão]] |
 | Servidor, n8n, Docker, VPS | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|Promovaweb]] |
+| Classificar, rotear ou decidir em volume (respostas de disparo, lead score, roteador de skill) sem pagar LLM | [[cerebros_referencias/Jev_TypeSafe/aplicacao-mp7\|Jev: aplicação no MP7]] |
 | **Não carregue** | `arquivo/`, `empresa/` inteiro, transcrições brutas de curso |
 
 ## Regras

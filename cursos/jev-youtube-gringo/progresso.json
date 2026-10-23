@@ -32,14 +32,6 @@
     26,
     27
   ],
-  "em_andamento": {
-    "msg_id": 27,
-    "tag": "#G27",
-    "titulo": "My fine-tuned open Laya beat Jev at tool-calling",
-    "modulo": "Críticas e concorrentes",
-    "submodulo": "Tonbi's AI Garage",
-    "size_mb": 0,
-    "etapa": "🚀 Sincronizando Git"
-  },
+  "em_andamento": null,
   "falhas": []
 }

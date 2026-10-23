@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-10-19
+atualizado: 2026-10-23
 ---
 
 # Índice dos cursos
@@ -31,3 +31,5 @@ Voltar para [[cursos/CONTEXT]].
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].
+| Jev, vídeos em português (busca "jev o que é") | lido e aplicado (20 vídeos, 7,4 h); cérebro em cerebros_referencias/Jev_TypeSafe | 2026-10-23 | [[cursos/jev-youtube/CURSO]] |
+| Jev, vídeos internacionais (fundador, tutoriais, críticos) | lido e aplicado (27 vídeos, 12,8 h); cérebro em cerebros_referencias/Jev_TypeSafe | 2026-10-23 | [[cursos/jev-youtube-gringo/CURSO]] |
