@@ -4,19 +4,21 @@
   "total_aulas": 20,
   "inicio_coleta": "2026-10-23 15:32:25",
   "concluidos": [
-    3
+    3,
+    5
   ],
   "em_andamento": {
-    "msg_id": 3,
-    "tag": "#J03",
-    "titulo": "JEV explicado em 9 minutos",
+    "msg_id": 5,
+    "tag": "#J05",
+    "titulo": "O que é o Jev? A nova IA que não escreve nada",
     "modulo": "Fundamentos",
-    "submodulo": "Matheus Fonseca",
+    "submodulo": "Hashtag No Code & IA",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
   "falhas": [
     1,
-    2
+    2,
+    4
   ]
 }
