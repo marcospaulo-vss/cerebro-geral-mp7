@@ -63,7 +63,7 @@ Os botões foram para o link cru do Sendflow, então não há contagem de clique
 
 | # | Item | Situação em 23/10 |
 |---|---|---|
-| 1 | Lista nominal | AC acessível deste Mac pela API: tag `LEAD PB` (844) com 9.427, `PB MQL` (845) com 3.864, `PB NAO MQL` (846) com 1.482. Falta cruzar com quem está no grupo |
+| 1 | Lista nominal | Fonte: abas Recuperação Grupo VIP e Geral da planilha [PATRIMÔNIO BRASIL] LEADS, já filtradas por quem não está no grupo; contagem ao vivo na aba `_painel_recuperacao` (23/10 17h30: VIP 1.079, Geral 2.371). Antes: AC acessível deste Mac pela API: tag `LEAD PB` (844) com 9.427, `PB MQL` (845) com 3.864, `PB NAO MQL` (846) com 1.482. Falta cruzar com quem está no grupo |
 | 2 | Número da Elaine | Infobip 2976, com a foto dela. Mandou 2.723 em 22/10 sem bater limite |
 | 3 | Links curtos | A planilha Links e UTM's (aba Patrimônio Brasil) tem os links por Diamante, mas não os da recuperação por canal. Criar no Switchy (o.patrimoniobrasil.com.br) |
 | 4 | Copy | validação da Ana Vieira |
