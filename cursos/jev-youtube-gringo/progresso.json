@@ -4,14 +4,15 @@
   "total_aulas": 27,
   "inicio_coleta": "2026-10-23 15:42:33",
   "concluidos": [
-    1
+    1,
+    2
   ],
   "em_andamento": {
-    "msg_id": 1,
-    "tag": "#G01",
-    "titulo": "Why I couldn't build Jev at OpenAI (Diogo Almeida)",
+    "msg_id": 2,
+    "tag": "#G02",
+    "titulo": "Jev CEO: I made ChatGPT, now I'm building what's next",
     "modulo": "Criador e tese",
-    "submodulo": "Latent Space",
+    "submodulo": "AI Engineer",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
