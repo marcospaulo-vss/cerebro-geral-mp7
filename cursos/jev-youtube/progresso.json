@@ -16,14 +16,15 @@
     2,
     4,
     6,
-    8
+    8,
+    10
   ],
   "em_andamento": {
-    "msg_id": 8,
-    "tag": "#J08",
-    "titulo": "JEV: aula completa sobre o modelo que não gera texto",
-    "modulo": "Fundamentos",
-    "submodulo": "Anwar Hermuche",
+    "msg_id": 10,
+    "tag": "#J10",
+    "titulo": "JEV vs ChatGPT e Claude",
+    "modulo": "Análise e comparativos",
+    "submodulo": "Lucas Montano",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
