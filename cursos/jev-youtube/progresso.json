@@ -14,14 +14,15 @@
     19,
     1,
     2,
-    4
+    4,
+    6
   ],
   "em_andamento": {
-    "msg_id": 4,
-    "tag": "#J04",
-    "titulo": "O que é o Jev? A IA que decide em vez de conversar",
+    "msg_id": 6,
+    "tag": "#J06",
+    "titulo": "A IA nova mais quente explicada para todos (Jev)",
     "modulo": "Fundamentos",
-    "submodulo": "Escola de Aplicativos",
+    "submodulo": "Deborah Folloni",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
