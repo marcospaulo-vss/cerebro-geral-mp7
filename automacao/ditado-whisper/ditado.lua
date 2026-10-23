@@ -4,7 +4,10 @@
 --   Esc          → cancela a gravação sem colar nada
 -- Tudo roda no Mac: ffmpeg grava, whisper-cli (large-v3-turbo, Metal) transcreve.
 
+-- Fica em global (_G.ditadoWhisper) para o Lua não recolher os eventtaps
 local M = {}
+_G.ditadoWhisper = M
+M.debug = false
 
 -- Tecla do ditado: "optdireito" (padrão, não briga com o Wispr Flow) ou "fn"
 local TECLA = "optdireito"
@@ -152,6 +155,7 @@ end
 
 -- Escuta só a tecla escolhida (modificadora): apertar e soltar chegam como flagsChanged
 M.teclaTap = hs.eventtap.new({ hs.eventtap.event.types.flagsChanged }, function(evento)
+  if M.debug then print("ditado tecla", evento:getKeyCode(), hs.inspect(evento:getFlags()), estado) end
   if evento:getKeyCode() ~= CODIGOS[TECLA] then return false end
   if evento:getFlags()[FLAGS[TECLA]] then apertou() else soltou() end
   return false
