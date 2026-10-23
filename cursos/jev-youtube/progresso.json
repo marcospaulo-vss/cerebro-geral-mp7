@@ -22,14 +22,15 @@
     14,
     15,
     17,
-    18
+    18,
+    20
   ],
   "em_andamento": {
-    "msg_id": 18,
-    "tag": "#J18",
-    "titulo": "Jev + ChatGPT = fim do trabalho manual? Casos práticos",
-    "modulo": "Uso prático",
-    "submodulo": "Empresa 1P",
+    "msg_id": 20,
+    "tag": "#J20",
+    "titulo": "JEV: onde vejo dinheiro de verdade com IA",
+    "modulo": "Negócio",
+    "submodulo": "Kelvin Cleto",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
