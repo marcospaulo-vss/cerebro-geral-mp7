@@ -60,6 +60,7 @@ Formato ilustrativo montado a partir dos vídeos (#J03, #J09, #G07, #G18); confi
 ## Limites técnicos conhecidos
 
 - Versão em produção: **Jev 1.13** (#G01, #G03).
+- **Conferido no OpenRouter em 2026-10-23:** `typesafe/jev-1.13` (build 20260917), US$ 0,042 por milhão de entrada e saída zero, **contexto de 262 mil tokens** e entrada de **texto e imagem** (os vídeos falavam em 64 mil e só texto; a ficha mudou). Há também `typesafe/jev-router`, um roteador que escolhe modelo e esforço para cada pedido e cobra o preço do modelo escolhido.
 - Contexto: cerca de 64 mil tokens (alguns citam 32 mil, #G20); a acurácia cai em entrada muito longa e todos os modelos de decisão degradam acima de uns 100 mil (#G16, #G18).
 - Idioma: melhor em inglês. Português funciona, mas teste; traduzir antes é uma saída (#J13, #J15).
 - Entrada muito curta (duas palavras) derruba a confiança (#G15).
