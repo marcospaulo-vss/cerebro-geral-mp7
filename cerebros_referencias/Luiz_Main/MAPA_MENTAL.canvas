@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "centro",
+      "type": "text",
+      "x": -220,
+      "y": -90,
+      "width": 440,
+      "height": 180,
+      "text": "# Luiz Main — AI Creator PRO\n\nClonagem digital, influencers hiper-realistas, esteiras de geração de conteúdo e esteira de edição para monetização e prestação de serviços.",
+      "color": "6"
+    },
+    {
+      "id": "perfil",
+      "type": "file",
+      "file": "cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS.md",
+      "x": -150,
+      "y": -350,
+      "width": 300,
+      "height": 100
+    },
+    {
+      "id": "curso",
+      "type": "file",
+      "file": "cursos/ai-creator-pro-luiz-main/00_INDICE_AI_CREATOR_PRO.md",
+      "x": -150,
+      "y": 180,
+      "width": 300,
+      "height": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "centro",
+      "fromSide": "top",
+      "toNode": "perfil",
+      "toSide": "bottom"
+    },
+    {
+      "id": "e2",
+      "fromNode": "centro",
+      "fromSide": "bottom",
+      "toNode": "curso",
+      "toSide": "top"
+    }
+  ]
+}
