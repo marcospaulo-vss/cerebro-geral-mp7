@@ -17,14 +17,15 @@
     4,
     6,
     8,
-    10
+    10,
+    13
   ],
   "em_andamento": {
-    "msg_id": 10,
-    "tag": "#J10",
-    "titulo": "JEV vs ChatGPT e Claude",
+    "msg_id": 13,
+    "tag": "#J13",
+    "titulo": "Lançaram uma IA que se recusa a escrever (testei o Jev)",
     "modulo": "Análise e comparativos",
-    "submodulo": "Lucas Montano",
+    "submodulo": "Matheus Battisti (Hora de Codar)",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
