@@ -115,3 +115,11 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 02h | Drive | Pasta "Mensageria ATM 19 a 21-10" (em ATM - Black Friday) com API, E-mail, Grupo e LEIA PRIMEIRO (padrão e fontes) | padrão em [[mensageria/padrao-registro-disparos]] | ALTA |
 | 02h | E-mail | Divergência: 3594/3598/3602 (18h30) e 3595/3599/3603 (19h30) saíram com o botão para a página de inscrição, não para o Zoom | registrado na planilha e no Drive | MÉDIA |
 | 02h40 | Custos | Custo por disparo de API na planilha (coluna CUSTO, "como foi apurado" e custo por entregue, linha TOTAL) e doc "Custos · API" no Drive | total R$ 4.749,91 (R$ 1.065,52 estimado: R1 e R2); bloco L1 + G2 a R$ 0,137/msg e queda de R$ 830,48 em 20/10 sem disparo: investigar com a Infobip | ALTA |
+
+## 23/10/2026 (sex)
+
+| Hora | Canal | Ação | Resultado | Imp. |
+|---|---|---|---|---|
+| 10h30 | API | Revisão com o log da Infobip de 21/10 (ainda disponível; 20/10 já expirou): entregues e falhas finais de cada disparo de 21/10 | 21/10 conferido por bulkId | ALTA |
+| 10h30 | API | **O "custo dobrado" do L1 era outro projeto:** na janela de 18h30 a conta mandou 17.931 mensagens, 8.160 do projeto P3 pelo número 7946. Custo do L1 + G2 corrigido para R$ 0,0745/msg (R$ 727,43); R$ 607,68 eram do P3 | total API do ATM: **R$ 4.075,06** (R$ 998,93 estimado: R1 e R2) | ALTA |
+| 10h30 | E-mail | Métricas finais do ActiveCampaign + coluna de aberturas verificadas (sem robô) e linha TOTAL | 61.405 enviados · 5.801 aberturas únicas (1.889 verificadas) · 183 cliques · 65 descadastros | ALTA |

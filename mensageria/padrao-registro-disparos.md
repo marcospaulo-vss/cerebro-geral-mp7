@@ -34,6 +34,7 @@ Data e hora real (Brasília), público com quantidade, canal e número ou campan
 |---|---|---|
 | API | Infobip `messages-api/1/logs` por bulkId (guardar o bulkId de todo lote no log de envio) | o relatório some em ~48 h: levantar no dia seguinte |
 | API | Infobip `whatsapp/2/senders/{n}/templates` para texto e categoria | |
+| API | o saldo é da **conta inteira** (todos os números e projetos) | ❌ 23/10: o L1 do ATM "custou o dobro" porque o projeto P3 disparou 8.160 msgs pelo 7946 na mesma janela. Antes de ratear, contar no log todas as mensagens da conta na janela |
 | API | saldo antes e depois de **cada** disparo, gravado no log de envio | ❌ 22/10: custo cobrado na hora; sem leitura de saldo o custo vira estimativa, e disparos simultâneos só dão custo por rateio. Disparar um público por vez ou ler o saldo entre eles |
 | E-mail | ActiveCampaign v3 (campanha) e v1 `message_view` (HTML, assunto, link) | fuso da conta é Chicago (+2 h para Brasília) |
 | Links | abrir o link curto e ver o destino | ❌ 21/10: e-mails das 18h30 e 19h30 saíram para a página, anotado como Zoom |
