@@ -13,14 +13,15 @@
     7,
     8,
     9,
-    10
+    10,
+    11
   ],
   "em_andamento": {
-    "msg_id": 10,
-    "tag": "#G10",
-    "titulo": "Will Jev replace LLMs?",
+    "msg_id": 11,
+    "tag": "#G11",
+    "titulo": "Jev explained: demos and use cases",
     "modulo": "Fundamentos",
-    "submodulo": "Krish Naik",
+    "submodulo": "Syntax",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
