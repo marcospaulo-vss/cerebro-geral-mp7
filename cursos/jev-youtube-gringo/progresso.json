@@ -14,14 +14,15 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "em_andamento": {
-    "msg_id": 11,
-    "tag": "#G11",
-    "titulo": "Jev explained: demos and use cases",
-    "modulo": "Fundamentos",
-    "submodulo": "Syntax",
+    "msg_id": 12,
+    "tag": "#G12",
+    "titulo": "Jev is here. How to use it",
+    "modulo": "Uso prático",
+    "submodulo": "Greg Isenberg",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
