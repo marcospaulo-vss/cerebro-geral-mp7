@@ -19,14 +19,15 @@
     8,
     10,
     13,
-    14
+    14,
+    15
   ],
   "em_andamento": {
-    "msg_id": 14,
-    "tag": "#J14",
-    "titulo": "Uso real do Jev",
+    "msg_id": 15,
+    "tag": "#J15",
+    "titulo": "JEV no Claude Code: o 10x é real?",
     "modulo": "Uso prático",
-    "submodulo": "Lucas Montano",
+    "submodulo": "mano deyvin",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
