@@ -9,14 +9,15 @@
     3,
     4,
     5,
-    6
+    6,
+    7
   ],
   "em_andamento": {
-    "msg_id": 6,
-    "tag": "#G06",
-    "titulo": "Jev: ChatGPT co-creator's answer to RLHF",
-    "modulo": "Criador e tese",
-    "submodulo": "AI Council",
+    "msg_id": 7,
+    "tag": "#G07",
+    "titulo": "What is Jev? The AI model that doesn't generate text",
+    "modulo": "Fundamentos",
+    "submodulo": "IBM Technology",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
