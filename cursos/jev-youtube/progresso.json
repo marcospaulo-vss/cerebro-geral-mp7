@@ -9,14 +9,15 @@
     7,
     9,
     11,
-    12
+    12,
+    16
   ],
   "em_andamento": {
-    "msg_id": 12,
-    "tag": "#J12",
-    "titulo": "Por que o lançamento do Jev é maior do que parece",
-    "modulo": "Análise e comparativos",
-    "submodulo": "Rafael Quintanilha (QuantBrasil)",
+    "msg_id": 16,
+    "tag": "#J16",
+    "titulo": "O Jev é isso tudo? Testei na prática",
+    "modulo": "Uso prático",
+    "submodulo": "Promovaweb",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
@@ -26,6 +27,9 @@
     4,
     6,
     8,
-    10
+    10,
+    13,
+    14,
+    15
   ]
 }
