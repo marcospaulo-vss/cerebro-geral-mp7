@@ -20,14 +20,15 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
   "em_andamento": {
-    "msg_id": 17,
-    "tag": "#G17",
-    "titulo": "How to build things with Jev & OpenJevs",
+    "msg_id": 18,
+    "tag": "#G18",
+    "titulo": "Jev as a decision layer: 8 agent use cases",
     "modulo": "Agentes",
-    "submodulo": "Sam Witteveen",
+    "submodulo": "To Data & Beyond",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
