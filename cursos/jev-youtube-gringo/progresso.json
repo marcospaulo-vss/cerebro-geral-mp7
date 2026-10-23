@@ -28,14 +28,15 @@
     22,
     23,
     24,
-    25
+    25,
+    26
   ],
   "em_andamento": {
-    "msg_id": 25,
-    "tag": "#G25",
-    "titulo": "Jev vs Laya: the controversy so far",
+    "msg_id": 26,
+    "tag": "#G26",
+    "titulo": "Jev fact-check: the 200x hype vs what's proven",
     "modulo": "Críticas e concorrentes",
-    "submodulo": "Adam Gardner",
+    "submodulo": "Prism Labs",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
