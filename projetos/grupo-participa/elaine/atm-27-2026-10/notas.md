@@ -115,3 +115,6 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 12h05 | E-mail | CSV da L1 recebido (94.344; todos já no AC pela amostra). Importação para a lista 644 sem os inscritos (94.334) | FEITO (rodando) | ALTA |
 | 12h10 | E-mail | Campanhas refeitas com as listas 643 + 644 (a API não troca lista): E1 3632 (sex 18h), E2 3633, E3 3634, E4 3635, E5 3636, E6 3637 agendadas; E7-N 3638 rascunho. As 3625 a 3631 foram apagadas | FEITO | ALTA |
 | 12h15 | API | **R3 agendado** sáb 24 (teste 9h45, envio 10h) e **R4 agendado** dom 25 (teste 19h45, envio 20h), lista refeita na hora. ~R$ 150 cada | AGENDADO | ALTA |
+| 12h13 | API | **R2 adiantado e enviado** (pedido do Marcos Paulo; o agendamento das 19h30 foi cancelado): teste no 1203 12h13, envio 12h13 para L2+L3 − 22 inscritos − 176 saíram = **3.090 aceitos, 0 rejeitados**, bulkId `sem-atm-27-r2`, saldo antes R$ 13.492,18, ~R$ 155 | FEITO | ALTA |
+| 12h20 | E-mail | L1 em 5 listas de 20 mil (pedido do Marcos Paulo): 645 a 649 `L1 LOTE 1` a `LOTE 5`, subindo em sequência. A importação não aumenta o total da conta (todos já eram contatos: 512.593 → 512.606). Lista 644 fora de uso | FEITO (rodando) | ALTA |
+| 12h25 | E-mail | Campanhas refeitas nas listas 643 + 645 a 649: E1 3639 (sex 18h), E2 3640, E3 3641, E4 3642, E5 3643, E6 3644 agendadas; E7-N 3645 rascunho | FEITO | ALTA |

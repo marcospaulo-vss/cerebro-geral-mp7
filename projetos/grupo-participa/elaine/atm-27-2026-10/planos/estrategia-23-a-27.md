@@ -52,8 +52,9 @@ Antes de todo lote de API: tirar inscritos (lista 640 + planilha de leads), quem
 
 | Dia | Hora | Fase | API · não inscritos | API · inscritos | E-mail | Grupo |
 |---|---|---|---|---|---|---|
-| **sex 23** | 18h00 | Reativação | | | **E1** Lembra do Rafael? | |
-| sex 23 | 19h30 | Reativação | **R2** assunto novo | | | G1 boas-vindas fixada |
+| **sex 23** | 12h13 | Reativação | **R2** assunto novo (adiantado) | | | |
+| sex 23 | 18h00 | Reativação | | | **E1** Lembra do Rafael? | |
+| sex 23 | 19h30 | Reativação | | | | G1 boas-vindas fixada |
 | **sáb 24** | 09h00 | Reativação | | | **E2** O que eu não contei | |
 | sáb 24 | 10h00 | Reativação | **R3** o inventário do Rafael | | | G2 áudio |
 | **dom 25** | 17h00 | Reativação | | | **E3** O relógio | |
@@ -97,15 +98,15 @@ R$ 0,05 por toque (Utilidade). Não inscritos ~3.000 por envio; inscritos estima
 
 | Peça | Onde | Situação |
 |---|---|---|
-| R2 sex 19h30 | Infobip 2976, `r2_u2` + `sem_atm_27_r2.jpg` | **AGENDADO** por script no Mac: teste no 1203 às 19h15, lista refeita às 19h30 (L2+L3 − lista 640 − `sem_atm_27_sairam`), bulkId `sem-atm-27-r2`. Prévia: 3.092 (~R$ 155). Mac ligado até 19h35 |
+| R2 (adiantado de 19h30 para 12h13, pedido do Marcos Paulo) | Infobip 2976, `r2_u2` + `sem_atm_27_r2.jpg` | **FEITO** 23/10 12h13: teste no 1203 e envio para L2+L3 − 22 inscritos − 176 saíram = **3.090 aceitos, 0 rejeitados**, bulkId `sem-atm-27-r2`. Saldo antes R$ 13.492,18. ~R$ 155 |
 | R3 sáb 10h · R4 dom 20h | Infobip 2976, `r3_u2` / `r4_u2` | **AGENDADOS** (`agenda_dia.sh`, com data): teste no 1203 às 9h45 e 19h45, lista refeita na hora. ~R$ 150 cada. Mac ligado |
 | A1, H1, H2, F1 | Infobip 2976 | mesmo script, agendar na segunda |
 | Templates novos `t1`, `f1`, `v1`, `h1i`, `f1i`, `l1i` (`_u1`) | Infobip 2976 | submetidos como Utilidade, **em análise na Meta**. `f1i` e `l1i` com botão de URL variável `o.guardioesdolegado.com.br/{{1}}` (o link curto da sala entra no envio) |
 | Lista `[sem-atm-27-2026-10] L2+L3 EMAIL` | AC, lista **643** | 3.176 e-mails da L2 e da L3 (da Infobip People), sem os inscritos; 2.720 ativos no fim da importação |
-| Lista `[sem-atm-27-2026-10] L1 BASE FRIA` | AC, lista **644** | CSV do Victor recebido 23/10 11h55: 94.344 linhas (Marcio 44.254 · Elaine 40.657 · os dois 9.433), todos já contatos do AC (amostra de 200), 94.334 importados sem os inscritos |
-| E1 sex 18h | AC campanha **3632** | AGENDADA · listas 643 + 644 · teste A/B/C (20% cada, vencedor por abertura em 2 h). Teste enviado para marcospaulo@advmais.com |
-| E2 sáb 9h · E3 dom 17h · E4 seg 8h · E5 ter 8h · E6 ter 14h | AC **3633 · 3634 · 3635 · 3636 · 3637** | AGENDADAS · listas 643 + 644 · mesmo teste A/B/C |
-| E7-N ter 18h30 | AC **3638** | RASCUNHO · listas 643 + 644 · tirar os inscritos das duas antes de soltar |
+| L1 em lotes de 20 mil | AC, listas **645** a **649** `[sem-atm-27-2026-10] L1 LOTE 1` a `LOTE 5` (20 mil × 4 + 14.334) | CSV do Victor recebido 23/10 11h55: 94.344 linhas (Marcio 44.254 · Elaine 40.657 · os dois 9.433), 94.334 sem inscritos. Todos já eram contatos do AC: o total da conta foi de 512.593 para 512.606 com 29 mil importados. A lista 644 (primeira tentativa, 26.635) não é usada |
+| E1 sex 18h | AC campanha **3639** | AGENDADA · listas 643 + 645 a 649 · teste A/B/C (20% cada, vencedor por abertura em 2 h). Teste enviado para marcospaulo@advmais.com |
+| E2 sáb 9h · E3 dom 17h · E4 seg 8h · E5 ter 8h · E6 ter 14h | AC **3640 · 3641 · 3642 · 3643 · 3644** | AGENDADAS · listas 643 + 645 a 649 · mesmo teste A/B/C |
+| E7-N ter 18h30 | AC **3645** | RASCUNHO · listas 643 + 645 a 649 · tirar os inscritos antes de soltar |
 | E7-I, E8 | | geram quando vier o link da sala: `node pecas/fonte/gera-email-reativacao.js copy/email/html <link-da-sala>` |
 
 HTML de todos: `copy/email/html/` (gerador `pecas/fonte/gera-email-reativacao.js`). Na API v1 do AC, `sdate` é lido em **horário de Brasília** (a tela mostra Chicago, 2 h a menos).
