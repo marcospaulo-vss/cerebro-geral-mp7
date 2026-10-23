@@ -129,3 +129,6 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 18h05 | Grupo | Extensão das duas opções até as 19h: grp16 aprovada pelo Marcos Paulo (texto dele), arte `atm_ext19`; nome dos 8 grupos → "⏰ ATÉ 19H · Holding de 3 células #N" e descrição nova pelo SendFlow | ele envia pelo painel · API e e-mail da extensão aguardando aprovação | ALTA |
 | 18h25 | API | Templates `atm21_thb27_u1` (texto dele) e `atm21_thb27_u2` (texto neutro; as duas opções na arte `atm_thb27c`, preta, sem logo) submetidos como Utility, botão Ver detalhes → renov-out26 (utm infobip) | u2 voltou MARKETING; u1 em análise; disparo só com ordem | ALTA |
 | 18h27 | E-mail | Extensão até 19h (AC 3662, `pecas/emails/atm_insc_e4_ext19.html`) para a lista 628, liberada por ele | aguardando aprovação da AC (status 7) | ALTA |
+| 18h40 | API | Mais 4 versões Utility (u3 a u6) com arte neutra de aviso de prazo; u1 e u2 voltaram MARKETING e não foram usadas | u3 e u5 aprovadas UTILITY | ALTA |
+| 18h45 | API | Extensão até 19h (`atm21_thb27_u3`, Utility, arte `atm_thb27c`) para a base do CSV de cruzamento, liberada por ele | 548 aceitos (5211: 367 · 7946: 181) · ~R$ 40,83 estimado · teste no 1203 antes | ALTA |
+| 18h46 | E-mail | AC 3662 enviado | 539 enviados | ALTA |
