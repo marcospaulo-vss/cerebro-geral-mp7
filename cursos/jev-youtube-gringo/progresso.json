@@ -12,14 +12,15 @@
     6,
     7,
     8,
-    9
+    9,
+    10
   ],
   "em_andamento": {
-    "msg_id": 9,
-    "tag": "#G09",
-    "titulo": "Yes, Jev is insane, but there's a catch",
+    "msg_id": 10,
+    "tag": "#G10",
+    "titulo": "Will Jev replace LLMs?",
     "modulo": "Fundamentos",
-    "submodulo": "Two Minute Papers",
+    "submodulo": "Krish Naik",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
