@@ -17,14 +17,15 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
   "em_andamento": {
-    "msg_id": 14,
-    "tag": "#G14",
-    "titulo": "Jev fully explained: 10 practical ways to use it",
+    "msg_id": 15,
+    "tag": "#G15",
+    "titulo": "Jev: the ultimate classification model?",
     "modulo": "Uso prático",
-    "submodulo": "Mark Kashef",
+    "submodulo": "Sam Witteveen",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
