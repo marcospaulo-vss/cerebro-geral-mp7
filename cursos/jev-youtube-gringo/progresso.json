@@ -5,14 +5,15 @@
   "inicio_coleta": "2026-10-23 15:42:33",
   "concluidos": [
     1,
-    2
+    2,
+    3
   ],
   "em_andamento": {
-    "msg_id": 2,
-    "tag": "#G02",
-    "titulo": "Jev CEO: I made ChatGPT, now I'm building what's next",
+    "msg_id": 3,
+    "tag": "#G03",
+    "titulo": "Asking Jev's creator the hard questions",
     "modulo": "Criador e tese",
-    "submodulo": "AI Engineer",
+    "submodulo": "TWIML AI Podcast",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
