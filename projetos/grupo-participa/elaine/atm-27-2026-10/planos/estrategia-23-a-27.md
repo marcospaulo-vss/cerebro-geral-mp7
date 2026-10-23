@@ -429,12 +429,12 @@ Rascunho. Sai quando o Marcos Paulo mandar, com o link do checkout do Arthur.
 
 # Parte 4 · Grupos antigos
 
-Frente Grupo (SendFlow), disparada pelo Marcos Paulo **nos grupos antigos dos Seminários** (as pessoas já estão lá e já participaram; não é boas-vindas). Objetivo: inscrição na página, nunca o link da sala. **Régua completa, com as copies e os links com UTM `utm_medium=grupo-antigo`, em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/grupo/regua|copy/grupo/regua]] e na aba GRUPO da planilha** (23/10, 17h55). Sem `@all`, sem renomear os grupos.
+Frente Grupo (SendFlow), disparada pelo Marcos Paulo **nos grupos antigos dos Seminários** (as pessoas já estão lá e já participaram; não é boas-vindas). Objetivo: inscrição na página, nunca o link da sala. **Régua completa, com as copies e o link `o.guardioesdolegado.com.br/atm1-grupo`, em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/grupo/regua|copy/grupo/regua]] e na aba GRUPO da planilha** (23/10, 17h55). Sem `@all`, sem renomear os grupos.
 
 | Peça | Quando | O quê |
 |---|---|---|
 | GA1 | sex 23, 19h30 | Volta ao grupo + convite |
-| GA2 / GA2-T | sáb 24, 10h | Áudio da Dra. Elaine (ou texto de reserva) |
+| GA2 | sáb 24, 10h | O Rafael (texto; sem áudio) |
 | GA3 | dom 25, 18h | Enquete: a família saberia o que fazer? |
 | GA4 | dom 25, 20h15 | O relógio (ITCMD) |
 | GA5 | seg 26, 17h | É amanhã |
