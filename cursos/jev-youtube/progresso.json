@@ -13,14 +13,15 @@
     16,
     19,
     1,
-    2
+    2,
+    4
   ],
   "em_andamento": {
-    "msg_id": 2,
-    "tag": "#J02",
-    "titulo": "Agora você entende o que é o JEV",
+    "msg_id": 4,
+    "tag": "#J04",
+    "titulo": "O que é o Jev? A IA que decide em vez de conversar",
     "modulo": "Fundamentos",
-    "submodulo": "Elber Domingos (IMPACTUS Academy)",
+    "submodulo": "Escola de Aplicativos",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
