@@ -23,14 +23,15 @@
     17,
     18,
     19,
-    20
+    20,
+    21
   ],
   "em_andamento": {
-    "msg_id": 20,
-    "tag": "#G20",
-    "titulo": "Jev AI: how to automate model routing",
-    "modulo": "Agentes",
-    "submodulo": "Julian Goldie",
+    "msg_id": 21,
+    "tag": "#G21",
+    "titulo": "Open Jev models are here",
+    "modulo": "Críticas e concorrentes",
+    "submodulo": "Sam Witteveen",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
