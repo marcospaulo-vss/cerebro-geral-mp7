@@ -35,24 +35,23 @@ Mapa mental: [[cerebros_referencias/Luiz_Main/MAPA_MENTAL|Mapa Mental]] · visua
 
 ---
 
-## 🧭 Navegação Rápida
+## 🧭 Por Onde Começar
 
 | Objetivo | Recurso Recomendado |
 | :--- | :--- |
-| **Grade e Transcrições das Aulas** | [[cursos/ai-creator-pro-luiz-main/00_INDICE_AI_CREATOR_PRO\|Índice de 67 Aulas]] |
+| **Mapa Completo das 67 Aulas** | [[cerebros_referencias/Luiz_Main/notas_curso/00-mapa-das-aulas\|00-mapa-das-aulas]] |
+| **Resumo de Todos os Módulos** | [[cerebros_referencias/Luiz_Main/notas_curso/resumo-dos-modulos\|resumo-dos-modulos]] |
+| **Grade e Transcrições das Aulas** | [[cursos/ai-creator-pro-luiz-main/00_INDICE_AI_CREATOR_PRO\|00_INDICE_AI_CREATOR_PRO]] |
 | **Cockpit e Progresso em Tempo Real** | [[00_STATUS_PROCESSO_AICREATORPRO\|Status do Pipeline]] |
 | **Mapa Mental Geral da Empresa** | [[cerebros_referencias/MAPA_MENTAL_GERAL\|Mapa Mental Geral MP7]] |
 
 ---
 
-## 🛠️ Frameworks Operacionais
+## 🛠️ Frameworks Operacionais Destilados
 
-### 1. Framework do Clone Perfeito
-- **Coleta de Áudio:** Gravação limpa de amostras vocais em ambiente tratado para treinamento no ElevenLabs.
-- **Captura de Vídeo Base:** Iluminação frontal suave, olhar direto para a lente e enquadramento neutro.
-- **Sincronização Labial (Lip-Sync):** Ajuste de fonemas e ritmo de fala para evitar o efeito "vale da estranheza" (*uncanny valley*).
-
-### 2. Framework de Roteirização Viral
-- **Gancho (0-3s):** Quebra de padrão visual ou afirmação contraintuitiva.
-- **Retenção (3-20s):** Desenvolvimento em loop aberto com ritmo acelerado de edição.
-- **Chamada para Ação (CTA):** Comando simples e direto orientado a comentários ou cliques no link da bio.
+- [[cerebros_referencias/Luiz_Main/frameworks/01-clone-perfeito-e-clonagem-vocal|Framework 01: O Clone Perfeito & Clonagem Vocal e Visual]]
+- [[cerebros_referencias/Luiz_Main/frameworks/02-influencers-ia-e-consistencia-facial|Framework 02: Influencers de IA & Consistência Facial e Estética]]
+- [[cerebros_referencias/Luiz_Main/frameworks/03-roteiros-virais-e-modelos-de-video|Framework 03: Roteiros Virais & 10 Modelos de Alta Conversão]]
+- [[cerebros_referencias/Luiz_Main/frameworks/04-esteira-de-edicao-audiovisual-capcut|Framework 04: Esteira de Edição Audiovisual de Alto Impacto (CapCut & Presets)]]
+- [[cerebros_referencias/Luiz_Main/frameworks/05-funcionarios-de-ia-e-fotografia-de-produtos|Framework 05: Funcionários de IA & Fotografia Sintética de Produtos]]
+- [[cerebros_referencias/Luiz_Main/frameworks/06-precificacao-e-servicos-b2b|Framework 06: Precificação, Prestação de Serviços B2B e Monetização]]
