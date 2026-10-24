@@ -3,7 +3,7 @@ tipo: curso
 nome: AI Creator PRO - Luiz Main
 origem: Telegram (@xEistibus / AI Creator PRO)
 recebido: 2026-10-23
-estado: em processamento (67 aulas catalogadas)
+estado: concluído (100% - 67 aulas transcritas)
 canal_id: 4399197169
 total_aulas: 67
 duracao_total_horas: 9.19
