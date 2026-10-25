@@ -140,3 +140,5 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 24/10 10h05 | Inscritos | Lista 640: 100 (eram 51 ontem às 16h58) | FEITO | ALTA |
 | 25/10 17h35 | E-mail | E3 da L1 concluído às 17h32: 78.706 enviados em 3 lotes (3673 a 3675), listas 660 a 662 apagadas. 30 min: 370 aberturas (0,5%), 7 cliques. E2 da L1 fechado: 3.091 aberturas (3,9%), 35 cliques; B "%FIRSTNAME%, isso não é sorte" 4,6%, C 4,7%, A 2,9%. E3 da L2+L3 (3648) também parou com 0: lista 643 segue descadastrada, sem resposta do Marcos Paulo | PARCIAL | ALTA |
 | 25/10 17h35 | Inscritos | Lista 640: 165 (eram 100 sáb 10h) | FEITO | ALTA |
+| 25/10 20h05 | API | R4 enviado às 20h00: 3.023 (3.216 − 171 inscritos − 240 saíram), teste no 1203 às 19h45. ~R$ 151,20. API acumulada ~R$ 790 (M1, N1, R2, R3, R4). Fim dos disparos agendados em segundo plano: daqui em diante (A1, E4 da L1, régua de inscritos) nada está agendado | FEITO | ALTA |
+| 25/10 20h05 | Inscritos | Lista 640: 171 | FEITO | ALTA |
