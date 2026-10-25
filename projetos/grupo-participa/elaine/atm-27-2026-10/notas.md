@@ -138,3 +138,5 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 24/10 10h05 | E-mail | **Problema:** lista 643 (L2+L3, 2.720) está 100% descadastrada desde 23/10 ~15h (sem motivo registrado, mesma hora da limpeza de listas). E1 3646 (sex 18h) e E2 3647 (sáb 9h) pararam com 0 envios. E3 3648 a E6 3651 seguem agendados para a mesma lista e também sairiam com 0. Aguardando decisão do Marcos Paulo | PENDENTE | ALTA |
 | 24/10 10h05 | API | R3 enviado às 10h00: 3.054 (3.216 − 93 inscritos − 213 saíram), teste no 1203 às 9h45. ~R$ 152,70 | FEITO | ALTA |
 | 24/10 10h05 | Inscritos | Lista 640: 100 (eram 51 ontem às 16h58) | FEITO | ALTA |
+| 25/10 17h35 | E-mail | E3 da L1 concluído às 17h32: 78.706 enviados em 3 lotes (3673 a 3675), listas 660 a 662 apagadas. 30 min: 370 aberturas (0,5%), 7 cliques. E2 da L1 fechado: 3.091 aberturas (3,9%), 35 cliques; B "%FIRSTNAME%, isso não é sorte" 4,6%, C 4,7%, A 2,9%. E3 da L2+L3 (3648) também parou com 0: lista 643 segue descadastrada, sem resposta do Marcos Paulo | PARCIAL | ALTA |
+| 25/10 17h35 | Inscritos | Lista 640: 165 (eram 100 sáb 10h) | FEITO | ALTA |
