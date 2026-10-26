@@ -1,5 +1,5 @@
 """API do dia de live do PB pelo 2976: falta 1 hora e ao vivo, para TODOS os captados (no grupo, fora MQL e fora GERAL), botão = live no YouTube.
-Usa o pb_2026_11_aq_live (Utilidade, aprovado); muda só a arte. Na hora do envio tira de novo quem pediu para sair (tabela do n8n).
+Usa o pb_2026_11_aq_live_v2 (mesma copy em parágrafos) se aprovado como Utilidade, senão o pb_2026_11_aq_live; muda só a arte. Na hora do envio tira de novo quem pediu para sair (tabela do n8n).
 Uso: python3 -I envia-live-dia.py <pasta> <remetente> <1hora|aovivo> <video> --teste <numero> | --envio"""
 import csv, json, os, sys, time, urllib.request
 IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
@@ -10,8 +10,17 @@ H = {'Authorization': 'App ' + IK, 'Accept': 'application/json'}
 img = GIST + f'pb_aq_live1_{peca}.jpg'
 bulk = f'pb-2026-11-live1-{peca}'
 
+def modelo():
+    # a mesma copy em parágrafos (_v2) se já estiver aprovada como Utilidade; senão a de um bloco só
+    req = urllib.request.Request(f'{IB}/whatsapp/2/senders/{FROM}/templates', headers=H)
+    for t in json.load(urllib.request.urlopen(req, timeout=60)).get('templates', []):
+        if t['name'] == 'pb_2026_11_aq_live_v2' and t['status'] == 'APPROVED' and t['category'] == 'UTILITY': return t['name']
+    return 'pb_2026_11_aq_live'
+TPL = modelo()
+print(time.strftime('%H:%M:%S'), 'template', TPL, flush=True)
+
 def msg(tel, nome, b):
-    return {'from': FROM, 'to': tel, 'callbackData': b, 'content': {'templateName': 'pb_2026_11_aq_live', 'language': 'pt_BR', 'templateData': {
+    return {'from': FROM, 'to': tel, 'callbackData': b, 'content': {'templateName': TPL, 'language': 'pt_BR', 'templateData': {
         'body': {'placeholders': [nome or 'tudo bem', 'hoje, segunda, 26/10', TEMA]}, 'header': {'type': 'IMAGE', 'mediaUrl': img},
         'buttons': [{'type': 'URL', 'parameter': video}, {'type': 'QUICK_REPLY', 'parameter': 'SAIR'}]}}}
 
