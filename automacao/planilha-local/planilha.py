@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+# uso: planilha.py abas <id>
+#      planilha.py ler <id> "<Aba!A1:C10>"
+#      planilha.py formulas <id> "<Aba!A1:C10>"
+#      planilha.py gravar <id> "<Aba!A1:C2>" '<json [[...],[...]]>'
+#      planilha.py anexar <id> <Aba> '<json [[...]]>'
+#      planilha.py limpar <id> "<Aba!A1:C10>"
+# Config em ~/.config/planilha/ponte: 1ª linha a URL do app da web, 2ª a chave.
+import json, os, sys, urllib.request
+url, chave = open(os.path.expanduser("~/.config/planilha/ponte")).read().split()[:2]
+op, sid = sys.argv[1], sys.argv[2]
+p = {"chave": chave, "op": op, "id": sid}
+if op in ("ler", "formulas", "limpar", "gravar"): p["intervalo"] = sys.argv[3]
+if op == "gravar": p["valores"] = json.loads(sys.argv[4])
+if op == "anexar": p["aba"], p["valores"] = sys.argv[3], json.loads(sys.argv[4])
+req = urllib.request.Request(url, data=json.dumps(p).encode(), headers={"Content-Type": "application/json"})
+r = json.load(urllib.request.urlopen(req, timeout=120))
+print(json.dumps(r, ensure_ascii=False))
+sys.exit(0 if r.get("ok") else 1)
