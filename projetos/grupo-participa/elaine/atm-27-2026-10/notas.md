@@ -142,3 +142,7 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 25/10 17h35 | Inscritos | Lista 640: 165 (eram 100 sáb 10h) | FEITO | ALTA |
 | 25/10 20h05 | API | R4 enviado às 20h00: 3.023 (3.216 − 171 inscritos − 240 saíram), teste no 1203 às 19h45. ~R$ 151,20. API acumulada ~R$ 790 (M1, N1, R2, R3, R4). Fim dos disparos agendados em segundo plano: daqui em diante (A1, E4 da L1, régua de inscritos) nada está agendado | FEITO | ALTA |
 | 25/10 20h05 | Inscritos | Lista 640: 171 | FEITO | ALTA |
+| 26/10 10h40 | E-mail | **E4 das 8h não tinha saído**: a campanha 3649 (lista 643, L2+L3) parou com 0 e o rodízio da L1 não estava agendado. Os JSONs de e-mail tinham se perdido com a pasta temporária; as bases foram puxadas de novo do AC pelas tags 917 (L2+L3, 3.176) e 924 (L1 RODIZIO, 94.333), fora do git | FEITO | ALTA |
+| 26/10 10h45 | E-mail | **L2+L3 reativada e E4 enviado** (ordem do Marcos Paulo): lista nova 663 com 3.162 (sem inscritos), 2.708 ativos, campanha **3676** "Amanhã, às 19h30", 2.708 enviados; lista apagada depois do envio. ~450 não voltaram a ativo (descadastro ou bounce na conta) | FEITO | ALTA |
+| 26/10 10h49 | E-mail | **E4 da L1 rodando** no rodízio (~78,7 mil, assunto A/B/C por lote) | FEITO (rodando) | ALTA |
+| 26/10 10h49 | E-mail | E5 3650 (ter 8h) e E6 3651 (ter 14h) ainda apontam para a lista 643, que está vazia: refazer pelo mesmo caminho (lista nova da L2+L3 + rodízio da L1) | PENDENTE | ALTA |
