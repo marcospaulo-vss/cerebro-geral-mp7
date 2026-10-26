@@ -17,7 +17,7 @@ status: para revisão
 | Template | `pb_2026_11_cpl_grupo` |
 | Público | fora do grupo · MQL → grupo MQL · GERAL → grupo GERAL |
 | Botão | https://sndflw.com/i/patrimonio-brasil · https://sndflw.com/i/leLpKuo5JJnax63biG07 |
-| Arte | `pb_cpl2_hoje.jpg` [a gerar] |
+| Arte | `pb_cpl2_hoje.jpg` |
 | Status | para revisão |
 
 **Texto com as variáveis** ({{1}} nome · {{2}} dia · {{3}} aula · botão: fim do link do grupo):

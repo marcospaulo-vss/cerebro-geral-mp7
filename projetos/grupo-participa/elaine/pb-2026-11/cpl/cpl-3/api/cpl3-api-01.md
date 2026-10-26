@@ -17,7 +17,7 @@ status: para revisão
 | Template | `pb_2026_11_cpl_hoje` |
 | Público | no grupo (MQL e GERAL) |
 | Botão | [LINK_CPL3] |
-| Arte | `pb_cpl3_hoje.jpg` [a gerar] |
+| Arte | `pb_cpl3_hoje.jpg` |
 | Status | para revisão |
 
 **Texto com as variáveis** ({{1}} nome · {{2}} dia · {{3}} aula · {{4}} tema):

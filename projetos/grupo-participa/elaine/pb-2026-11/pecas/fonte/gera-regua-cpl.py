@@ -50,7 +50,7 @@ def q(txt):  # citação em bloco
 
 for c in CPLS:
     n, L = c['n'], c['link']
-    arte = lambda m: f"`pb_cpl{n}_{m}.jpg` [a gerar]"
+    arte = lambda m: f"`pb_cpl{n}_{m}.jpg`"
     # ---------------- API (Infobip 2976, Utilidade, imagem) ----------------
     grava(c, 'API', f'CPL{n}-API-01', '08h30', 'no grupo (MQL e GERAL)', 'é hoje · link da aula', L, arte('hoje'), f"""
 **Texto com as variáveis** ({{{{1}}}} nome · {{{{2}}}} dia · {{{{3}}}} aula · {{{{4}}}} tema):

@@ -16,7 +16,7 @@ status: para revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_hoje.jpg` [a gerar] |
+| Arte | `pb_cpl1_hoje.jpg` |
 | Status | para revisão |
 
 > *É HOJE* 🔴

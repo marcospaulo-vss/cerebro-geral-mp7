@@ -16,7 +16,7 @@ status: para revisão
 | Canal | E-mail |
 | Público | toda a base (listas 667, 668, 669 atualizadas) |
 | Botão | [LINK_CPL2] |
-| Arte | `pb_cpl2_1hora.jpg` [a gerar] |
+| Arte | `pb_cpl2_1hora.jpg` |
 | Status | para revisão |
 
 **Assunto:** Em 1 hora: Como evitar o inventário e proteger o que a sua família construiu

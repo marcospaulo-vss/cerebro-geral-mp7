@@ -12,9 +12,11 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 | O quê | Link |
 |---|---|
-| Pasta da régua (dentro de 01.4 - DISPAROS) | https://drive.google.com/drive/folders/1DPebTeX9vv-r41c5QlKu4w4a22axzj7X |
-| Planilha mestra (status, links dos docs, métricas, custo) | https://docs.google.com/spreadsheets/d/1YzM380UDAOc8K3WO7rQ8bUPQOl42rSln3dSkKb4mMbY/edit |
+| Pasta da régua (dentro de 01.4 - DISPAROS) | https://drive.google.com/drive/folders/15LqpXTirD28921vzrYesiUtnC1qa2oLi |
+| Planilha mestra (status, links dos docs, métricas, custo) | https://docs.google.com/spreadsheets/d/116tJzjJpd5wB_q6VLWYk8nPqOMEKymUDD5AOcfzbSuU/edit |
 | Versão com abas (LEIA-ME, RÉGUA, API, E-MAIL, GRUPO, MÉTRICAS, CUSTO) | `~/Downloads/pb-2026-11-regua-mensageria.xlsx` (gerada por `pecas/fonte/gera-planilha-regua.py`) |
+
+Cada documento traz a ficha da peça, a **prévia** de como o lead recebe (balão do WhatsApp da API, mensagem no grupo, descrição do grupo ou e-mail aberto, com a arte), o link da arte em 1080 × 1350 e a copy. A planilha tem as colunas Prévia, Arte e uma miniatura (`=IMAGE`). Artes e prévias ficam no gist `e09793edc0d59dcf45f504d949a8b8b7` (`pb_cpl<n>_<momento>.jpg`, `previa_<código>.jpg`). Geradores: `gera-arte-live-dia.js` (artes, agora também `cpl1` a `cpl3`), `monta-previas.py` + `gera-previa.js` + `corta-previa.py` (prévias) e `gera-doc-html.py` (documentos).
 
 Pastas: `01 · Aquecimento`, `02 · CPL 1 · seg 09-11`, `03 · CPL 2 · ter 10-11`, `04 · CPL 3 · qua 11-11 · abertura do carrinho`. Cada uma com `API`, `E-mail` e `Grupo`, um Google Doc por copy. Ids dos docs: `cpl/drive-ids.tsv`. As copies também ficam aqui em `cpl/cpl-<n>/<canal>/`, geradas por `pecas/fonte/gera-regua-cpl.py`.
 
@@ -71,6 +73,6 @@ Todas passam do teto de R$ 2.500 a R$ 3.000 por evento. A aba CUSTO da planilha 
 1. Links da transmissão dos 3 CPLs (`[LINK_CPL1]`, `[LINK_CPL2]`, `[LINK_CPL3]`) e onde ela acontece (YouTube, central ou app).
 2. `[LINK_CHECKOUT]`, valor da Sessão de Viabilidade no dia 11/11, pagamento e redação do bônus dos 50 primeiros (a palavra "manutenção" está em discussão).
 3. Título exato do CPL 2.
-4. Artes do dia (`pb_cpl<n>_hoje|tema|1hora|aovivo|andamento|amanha|carrinho.jpg`) e vídeo do dia para o grupo.
+4. Vídeo do dia para o grupo (as artes dos CPLs já estão prontas).
 5. Revisão da Ana Vieira (marca) e aprovação do Marcos Paulo, peça por peça, na coluna Status da planilha.
 6. Escolher a versão de custo.

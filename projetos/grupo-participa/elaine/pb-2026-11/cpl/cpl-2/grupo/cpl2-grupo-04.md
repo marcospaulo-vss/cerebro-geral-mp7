@@ -16,7 +16,7 @@ status: para revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Botão | [LINK_CPL2] |
-| Arte | `pb_cpl2_1hora.jpg` [a gerar] |
+| Arte | `pb_cpl2_1hora.jpg` |
 | Status | para revisão |
 
 > *Falta 1 hora* ⏳

@@ -16,7 +16,7 @@ status: para revisão
 | Canal | E-mail |
 | Público | toda a base |
 | Botão | [LINK_CPL2] |
-| Arte | `pb_cpl2_aovivo.jpg` [a gerar] |
+| Arte | `pb_cpl2_aovivo.jpg` |
 | Status | para revisão |
 
 **Assunto:** %FIRSTNAME%, começou: estou ao vivo agora

@@ -16,7 +16,7 @@ status: para revisão
 | Canal | E-mail |
 | Público | no grupo → aula · fora MQL → grupo MQL · fora GERAL → grupo GERAL (3 campanhas) |
 | Botão | [LINK_CPL1] · https://sndflw.com/i/patrimonio-brasil · https://sndflw.com/i/leLpKuo5JJnax63biG07 |
-| Arte | `pb_cpl1_hoje.jpg` [a gerar] |
+| Arte | `pb_cpl1_hoje.jpg` |
 | Status | para revisão |
 
 **Assunto:** Hoje, 19h30: Será que a sua família precisa de estruturação patrimonial?

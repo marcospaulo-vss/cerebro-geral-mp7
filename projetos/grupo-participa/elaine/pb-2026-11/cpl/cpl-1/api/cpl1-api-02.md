@@ -17,7 +17,7 @@ status: para revisão
 | Template | `pb_2026_11_cpl_tema` |
 | Público | toda a base |
 | Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_tema.jpg` [a gerar] |
+| Arte | `pb_cpl1_tema.jpg` |
 | Status | para revisão |
 
 **Texto com as variáveis** ({{1}} nome · {{2}} o que vamos tratar):

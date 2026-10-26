@@ -16,7 +16,7 @@ status: para revisão
 | Canal | Grupo |
 | Público | todos os grupos (versão THB nos grupos THB) |
 | Botão | [LINK_CPL3] |
-| Arte | `pb_cpl3_aovivo.jpg` [a gerar] |
+| Arte | `pb_cpl3_aovivo.jpg` |
 | Status | para revisão |
 
 > 🔴 *ESTAMOS AO VIVO*

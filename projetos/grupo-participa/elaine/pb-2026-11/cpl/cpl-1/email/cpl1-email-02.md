@@ -16,7 +16,7 @@ status: para revisão
 | Canal | E-mail |
 | Público | toda a base (listas 667, 668, 669 atualizadas) |
 | Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_1hora.jpg` [a gerar] |
+| Arte | `pb_cpl1_1hora.jpg` |
 | Status | para revisão |
 
 **Assunto:** Em 1 hora: Será que a sua família precisa de estruturação patrimonial?

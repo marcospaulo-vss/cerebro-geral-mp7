@@ -16,7 +16,7 @@ status: para revisão
 | Canal | E-mail |
 | Público | toda a base |
 | Botão | [LINK_CPL3] |
-| Arte | `pb_cpl2_amanha.jpg` [a gerar] |
+| Arte | `pb_cpl2_amanha.jpg` |
 | Status | para revisão |
 
 **Assunto:** O que você viu hoje, e o que vem amanhã

@@ -17,7 +17,7 @@ status: para revisão
 | Template | `pb_2026_11_cpl_aovivo` |
 | Público | toda a base |
 | Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_aovivo.jpg` [a gerar] |
+| Arte | `pb_cpl1_aovivo.jpg` |
 | Status | para revisão |
 
 **Texto com as variáveis** ({{1}} nome · {{2}} aula · {{3}} tema):

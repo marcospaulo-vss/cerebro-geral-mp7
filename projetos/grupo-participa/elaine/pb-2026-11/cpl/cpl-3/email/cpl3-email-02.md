@@ -16,7 +16,7 @@ status: para revisão
 | Canal | E-mail |
 | Público | toda a base (listas 667, 668, 669 atualizadas) |
 | Botão | [LINK_CPL3] |
-| Arte | `pb_cpl3_1hora.jpg` [a gerar] |
+| Arte | `pb_cpl3_1hora.jpg` |
 | Status | para revisão |
 
 **Assunto:** Em 1 hora: A ferramenta que protege o seu patrimônio de vez

@@ -17,7 +17,7 @@ status: para revisão
 | Template | `pb_2026_11_cpl_andamento` |
 | Público | toda a base |
 | Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_andamento.jpg` [a gerar] |
+| Arte | `pb_cpl1_andamento.jpg` |
 | Status | para revisão |
 
 **Texto com as variáveis** ({{1}} nome · {{2}} frase do dia):

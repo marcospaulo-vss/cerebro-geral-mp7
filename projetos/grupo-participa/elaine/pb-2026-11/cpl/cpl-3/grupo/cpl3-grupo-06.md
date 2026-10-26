@@ -16,7 +16,7 @@ status: para revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Botão | [LINK_CHECKOUT] |
-| Arte | `pb_cpl3_carrinho.jpg` [a gerar] |
+| Arte | `pb_cpl3_carrinho.jpg` |
 | Status | para revisão |
 
 > *A Sessão de Viabilidade está aberta* 🔓
