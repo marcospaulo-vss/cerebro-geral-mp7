@@ -1,6 +1,6 @@
 ---
 tipo: notas
-atualizado: 2026-10-23
+atualizado: 2026-10-26
 ---
 
 # Notas · Patrimônio Brasil (número da Dra. Elaine)
@@ -40,3 +40,10 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 | 17h30 | Chat | Aba `_painel_recuperacao` criada na planilha [[PATRIMÔNIO BRASIL] LEADS](https://docs.google.com/spreadsheets/d/1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0/edit), só fórmulas sobre as abas Recuperação Grupo VIP e Geral (quem entra no grupo sai sozinho). Leitura das 17h30: **VIP 1.079 fora** (todos MQL BL2), **Geral 2.371 fora** (BL2 886, AK1 1.404, Outra 81; 69 deveriam ir para o MQL). Total 3.450. Checagem a cada 30 min nesta sessão, com histórico na própria aba | FEITO | ALTA |
 | 17h50 | API | Régua Econômica aprovada pelo Marcos Paulo (hoje, depois só seg 26/10 após 9h; sem domingo; sem robô). Templates `rec_3c_d1` a `_d3` APPROVED/UTILITY. Teste do `d1` (VIP e Geral) enviado ao 1203. E1 escrito em `copy/email/`. Régua em [[projetos/grupo-participa/elaine/pb-2026-11/planos/recuperacao-grupo\|planos/recuperacao-grupo]] | FEITO | ALTA |
 | 17h50 | API | Disparo do `d1` e do E1 para a base: aguarda o ok do Marcos Paulo | PENDENTE | ALTA |
+
+## 26/10/2026
+
+| Hora | Frente | O quê | Status | Importância |
+|---|---|---|---|---|
+| manhã | Chat | Recuperação muda para a semana de aquecimento (decisão do Marcos Paulo): primeiro toque de API e e-mail com a agenda das lives e botão para o grupo, sem falar em grupo; depois, link da live. Mensageria da semana em [[projetos/grupo-participa/elaine/pb-2026-11/aquecimento/README\|aquecimento/]], um documento por dia de live + grupo. Arte `pb_aq_agenda_live1.jpg` (gerador `gera-arte-agenda-lives.js`) | FEITO | ALTA |
+| manhã | API | Submeter `pb_2026_11_aq_agenda` no 2976 e testar no 1203: aguarda o ok do Marcos Paulo. O d1 de 23/10 não saiu (lista bloqueada) | PENDENTE | ALTA |
