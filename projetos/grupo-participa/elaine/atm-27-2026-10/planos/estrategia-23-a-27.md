@@ -213,6 +213,8 @@ Para inscritos que não estão no grupo. Usa o fluxo do onboarding no n8n (toque
 |---|---|---|---|
 | `sem_atm_27_2026_10_insc_u2` | UTILITY, aprovado | `sem_atm_27_insc.jpg` | resposta rápida **Entrar no grupo** e **Sair** |
 
+**REC2 pausado** em 26/10 15h35 a pedido do Marcos Paulo (o GRP1 saiu para os 92 fora do grupo às 15h30).
+
 > Olá! Aqui é a Dra. Elaine Montenegro.
 >
 > Aviso: inscrição registrada na minha Reunião com os Guardiões do Legado, terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
