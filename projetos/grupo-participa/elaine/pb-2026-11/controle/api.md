@@ -65,7 +65,7 @@ Copy: [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo|ve
 | Status às 16h10 | 675 entregues (80%) · 64 pendentes (celular fora) · 99 não entregáveis (sem WhatsApp) · 6 na blocklist |
 | **Custo** | **R$ 59,12** pelo saldo da Infobip (R$ 14.773,22 antes e R$ 14.714,10 depois), cerca de R$ 0,07 por envio |
 
-## 26/10 · aquecimento Live 1 (pronto, aguardando teste no 1203 e ok)
+## 26/10 · aquecimento Live 1 (enviado 12h13: 9.760 aceitos, 442 falhas, ~R$ 683)
 
 | Público | Template | Botão | Envios | Custo est. |
 |---|---|---|---|---|
