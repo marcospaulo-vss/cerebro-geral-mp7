@@ -38,6 +38,19 @@ local function log(...)
   f:close()
 end
 
+-- Histórico de verdade: um arquivo por dia, fora do repositório (os ditados têm dado de lead)
+local HISTORICO = os.getenv("HOME") .. "/Documents/ditado-historico/"
+local function salvarHistorico(app, texto)
+  hs.fs.mkdir(HISTORICO)
+  local arquivo = HISTORICO .. os.date("%Y-%m-%d") .. ".md"
+  local novo = hs.fs.attributes(arquivo) == nil
+  local f = io.open(arquivo, "a")
+  if not f then return end
+  if novo then f:write("# Ditados de ", os.date("%d/%m/%Y"), "\n\n") end
+  f:write("- **", os.date("%H:%M:%S"), "** · ", app, " · ", texto, "\n")
+  f:close()
+end
+
 local gravacao = nil
 local descartar = false
 local aviso = nil
@@ -98,6 +111,7 @@ local function transcrever()
     end
     local app = hs.application.frontmostApplication()
     log("colando em", app and app:name() or "?", ":", texto)
+    salvarHistorico(app and app:name() or "?", texto)
     colar(texto)
   end, { "-m", MODELO, "-l", IDIOMA, "-nt", "-np", "-t", "6",
          "--prompt", VOCABULARIO, "-f", AUDIO }):start()

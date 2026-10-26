@@ -1,6 +1,6 @@
 ---
 tipo: automacao
-atualizado: 2026-10-23
+atualizado: 2026-10-26
 ---
 
 # Ditado local com Whisper
@@ -23,6 +23,7 @@ A tecla é a ⌥ esquerda (escolha do Marcos; o Wispr Flow usa a Fn). Atalhos co
 2. O `ffmpeg` grava o microfone em 16 kHz mono enquanto o atalho está apertado (o `rec` do sox foi trocado: levava ~2,5 s para abrir o microfone e cortava o começo da fala).
 3. O `whisper-cli` transcreve com o modelo `~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin` (o mesmo do transcritor de cursos), em português e com vocabulário dos projetos.
 4. O texto é colado com ⌘V e a área de transferência anterior volta em seguida.
+5. Cada ditado entra no histórico, um arquivo por dia em `~/Documents/ditado-historico/AAAA-MM-DD.md` (hora, app e texto). Fica fora do repositório porque os ditados têm nomes e conversas de lead. O log técnico (`$TMPDIR/ditado-whisper.log`) só serve para diagnóstico e some quando o Mac reinicia.
 
 Teste em 23/10/2026: frase de 3 s transcrita em cerca de 3 s, com "Infobip" e "ActiveCampaign" corretos.
 
