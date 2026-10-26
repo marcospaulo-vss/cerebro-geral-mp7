@@ -33,7 +33,7 @@ Grupos das campanhas *Patrimônio Brasil - MQL* e *Patrimônio Brasil | GERAL* n
 >
 > O link de cada live chega no seu WhatsApp e no seu e-mail no dia. Salve as datas na agenda.
 
-Imagem sugerida: a mesma da API de hoje (`pb_aq_agenda_live1.jpg`).
+Imagem sugerida: a mesma da API de hoje (`pb_aq_agenda_escura_live1.jpg`).
 
 ## Descrição nova dos grupos
 

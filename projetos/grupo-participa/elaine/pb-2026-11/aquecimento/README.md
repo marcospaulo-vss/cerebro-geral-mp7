@@ -41,10 +41,10 @@ Grupo (mensagem da semana e descrição nova): [[projetos/grupo-participa/elaine
 
 | Template | Uso | Variáveis | Imagem |
 |---|---|---|---|
-| `pb_2026_11_aq_agenda` | primeiro toque, 26/10 | {{1}} primeiro nome · botão: fim do link do grupo | `pb_aq_agenda_live1.jpg` |
-| `pb_2026_11_aq_live` | dias de live 2 a 4 | {{1}} primeiro nome · {{2}} dia (ex.: "hoje, quarta, 28/10") · {{3}} tema · botão: [fim do link da live] | `pb_aq_agenda_live2.jpg` a `_live4.jpg` |
+| `pb_2026_11_aq_agenda` | primeiro toque, 26/10 | {{1}} primeiro nome · botão: fim do link do grupo | `pb_aq_agenda_escura_live1.jpg` |
+| `pb_2026_11_aq_live` | dias de live 2 a 4 | {{1}} primeiro nome · {{2}} dia (ex.: "hoje, quarta, 28/10") · {{3}} tema · botão: [fim do link da live] | `pb_aq_agenda_escura_live2.jpg` a `_live4.jpg` |
 
-Imagens: gerador `pecas/fonte/gera-arte-agenda-lives.js` (parâmetro = live do dia, que fica em destaque). Link da arte de hoje: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/pb_aq_agenda_live1.jpg
+Imagens: gerador `pecas/fonte/gera-arte-agenda-escura.js` (modelo escuro aprovado em 26/10; o claro `gera-arte-agenda-lives.js` fica de reserva) (parâmetro = live do dia, que fica em destaque). Link da arte de hoje: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/pb_aq_agenda_escura_live1.jpg
 
 ## Custo (versão Econômica, só Utilidade)
 
