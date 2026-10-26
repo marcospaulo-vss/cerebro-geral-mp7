@@ -1,5 +1,5 @@
 """HTMLs dos e-mails do dia 26/10 (Live 1) do aquecimento do PB, um por público e botão.
-E1 agenda: fora do grupo MQL e GERAL (botão = grupo de cada um) e no grupo (botão = live). E2 falta 1 hora: todos (botão = live).
+E1 agenda: fora do grupo MQL e GERAL (botão = grupo de cada um) e no grupo (botão = live). E2 falta 1 hora e E3 ao vivo: todos (botão = live).
 Uso: python3 -I gera-email-aquecimento.py <pasta-de-saida>"""
 import os, sys
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
@@ -52,11 +52,18 @@ umahora = f'''<p style="{P}">%FIRSTNAME%, daqui a 1 hora começa a primeira live
 {botao(LIVE, 'ASSISTIR À LIVE')}
 <p style="{P}">Te vejo lá.</p>'''
 
+aovivo = f'''<p style="{P}">%FIRSTNAME%, começou. Estou ao vivo agora no YouTube.</p>
+<p style="{P}"><b>Tema de hoje:</b> {TEMA}</p>
+<p style="{P}">Entre agora para acompanhar desde o início o que muda, e o que não muda, no patrimônio da sua família.</p>
+{botao(LIVE, 'ENTRAR NA LIVE AGORA')}
+<p style="{P}">Se o botão não abrir, copie este link: {LIVE}</p>'''
+
 pre1 = '4 lives no YouTube antes do seminário. A primeira é hoje, às 19h30.'
 pecas = {
  'e1_grupo_mql': email('Agenda das lives', pre1, 'pb_aq_agenda_escura_live1.jpg', 'AGENDA DAS LIVES', 'A primeira live é hoje, às 19h30', agenda.replace('{botao}', botao('https://sndflw.com/i/patrimonio-brasil', 'QUERO ASSISTIR'))),
  'e1_grupo_geral': email('Agenda das lives', pre1, 'pb_aq_agenda_escura_live1.jpg', 'AGENDA DAS LIVES', 'A primeira live é hoje, às 19h30', agenda.replace('{botao}', botao('https://sndflw.com/i/leLpKuo5JJnax63biG07', 'QUERO ASSISTIR'))),
  'e1_live': email('Agenda das lives', pre1, 'pb_aq_agenda_escura_live1.jpg', 'AGENDA DAS LIVES', 'A primeira live é hoje, às 19h30', agenda.replace('{botao}', botao(LIVE, 'ASSISTIR À LIVE DE HOJE'))),
+ 'e3_aovivo': email('Ao vivo agora', 'Começou: a live de hoje já está no ar.', 'pb_aq_live1_aovivo.jpg', 'AO VIVO AGORA', 'Começou: estamos ao vivo', aovivo),
  'e2_1hora': email('Falta 1 hora', 'Às 19h30, ao vivo no YouTube.', 'pb_aq_live1_1hora.jpg', 'FALTA 1 HORA', 'Às 19h30, ao vivo no YouTube', umahora),
 }
 for nome, html in pecas.items():
