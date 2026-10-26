@@ -24,3 +24,8 @@ for i in range(0,len(nums),500):
         else: rej+=1
     time.sleep(1)
 print(json.dumps({"template":tpl,"bulkId":bulk,"aceitos":ok,"rejeitados":rej,"quando":time.strftime("%d/%m %H:%M:%S")}))
+if lista!="teste" and ok:  # todo envio de verdade vai para a planilha na hora (registra.py, pela ponte local)
+    try:
+        import runpy; reg=runpy.run_path("/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/elaine/atm-27-2026-10/pecas/fonte/disparo/registra.py")["registra"]
+        print(json.dumps({"planilha":reg(tpl,bulk,ok,rej)},ensure_ascii=False))
+    except Exception as e: print(json.dumps({"planilha":"falhou: "+str(e)[:200]}))
