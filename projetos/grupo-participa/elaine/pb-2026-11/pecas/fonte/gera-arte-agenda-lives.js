@@ -8,7 +8,7 @@ const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const id = 'pb_aq_agenda_live' + hoje;
 
 const lives = [
-  ['1', 'SEG', '26/10', 'Como o nome do novo presidente vai afetar o patrimônio da sua família?'],
+  ['1', 'SEG', '26/10', 'Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?'],
   ['2', 'QUA', '28/10', 'Como falar de herança com a família sem virar briga?'],
   ['3', 'SEG', '02/11', 'Testamento, doação ou seguro de vida evitam o inventário?'],
   ['4', 'QUA', '04/11', 'Como a reforma tributária muda o imposto que seus filhos vão pagar?'],

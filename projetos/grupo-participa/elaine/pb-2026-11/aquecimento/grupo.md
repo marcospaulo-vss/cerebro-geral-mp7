@@ -18,7 +18,7 @@ Grupos das campanhas *Patrimônio Brasil - MQL* e *Patrimônio Brasil | GERAL* n
 > Antes do seminário, teremos 4 lives no YouTube, no formato de um jornal, sempre às 19h30 (horário de Brasília):
 >
 > *Live 1 · hoje, segunda, 26/10*
-> Como o nome do novo presidente vai afetar o patrimônio da sua família?
+> Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?
 >
 > *Live 2 · quarta, 28/10*
 > Como falar de herança com a família sem virar briga?
@@ -40,7 +40,7 @@ Imagem sugerida: a mesma da API de hoje (`pb_aq_agenda_escura_live1.jpg`).
 > 🔴 *SEMINÁRIO PATRIMÔNIO BRASIL: 09, 10 E 11/11, ÀS 19H30 (BRASÍLIA), AO VIVO*
 >
 > Semana de aquecimento, lives no YouTube às 19h30:
-> • 26/10 · Como o nome do novo presidente vai afetar o patrimônio da sua família?
+> • 26/10 · Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?
 > • 28/10 · Como falar de herança com a família sem virar briga?
 > • 02/11 · Testamento, doação ou seguro de vida evitam o inventário?
 > • 04/11 · Como a reforma tributária muda o imposto que seus filhos vão pagar?

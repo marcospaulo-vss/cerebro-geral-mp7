@@ -11,7 +11,7 @@ const id = 'pb_aq_agenda_escura_live' + hoje;
 
 // [nº, dia da semana, data, chamada da miniatura (destaque em <em>), tema com a palavra-chave em <em>]
 const lives = [
-  ['1', 'SEGUNDA-FEIRA', '26/10', 'O NOVO <em>PRESIDENTE</em><br>E O PATRIMÔNIO', 'Como o nome do novo <em>presidente</em> vai afetar o patrimônio da sua família?'],
+  ['1', 'SEGUNDA-FEIRA', '26/10', 'A <em>REELEIÇÃO</em><br>E O PATRIMÔNIO', 'Como a <em>reeleição</em> do presidente Lula vai afetar o patrimônio da sua família?'],
   ['2', 'QUARTA-FEIRA', '28/10', '<em>HERANÇA</em><br>SEM BRIGA', 'Como falar de <em>herança</em> com a família sem virar briga?'],
   ['3', 'SEGUNDA-FEIRA', '02/11', 'O TESTAMENTO<br><em>RESOLVE?</em>', 'Testamento, doação ou seguro de vida evitam o <em>inventário</em>?'],
   ['4', 'QUARTA-FEIRA', '04/11', 'A <em>REFORMA</em><br>E A HERANÇA', 'Como a <em>reforma tributária</em> muda o imposto que seus filhos vão pagar?'],

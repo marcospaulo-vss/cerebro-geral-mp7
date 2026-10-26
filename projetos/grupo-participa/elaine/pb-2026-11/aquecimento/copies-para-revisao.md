@@ -23,7 +23,7 @@ O que está [entre colchetes] ainda falta.
 ### API · manhã · botão → grupo
 Imagem: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/pb_aq_agenda_escura_live1.jpg
 
-> Atualização da sua inscrição: {nome}, a programação do Seminário Patrimônio Brasil está publicada. Antes das aulas de 09, 10 e 11/11, acontecem 4 lives no YouTube, sempre às 19h30 (horário de Brasília). A primeira é hoje, 26/10, com o tema "Como o nome do novo presidente vai afetar o patrimônio da sua família?". As datas e os temas de todas estão no botão abaixo.
+> Atualização da sua inscrição: {nome}, antes das aulas do Seminário Patrimônio Brasil, em 09, 10 e 11/11, acontecem 4 lives no YouTube, sempre às 19h30 (horário de Brasília). A primeira é hoje, 26/10, com o tema "Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?". As datas e os temas de todas estão no botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 > [Quero assistir] [Sair]
@@ -40,12 +40,12 @@ Imagem: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f50
 >
 > Antes das três noites do Seminário Patrimônio Brasil, em 9, 10 e 11 de novembro, vão acontecer 4 lives no YouTube, em formato de jornal, sempre às 19h30 (horário de Brasília):
 >
-> **Segunda, 26/10 (hoje):** Como o nome do novo presidente vai afetar o patrimônio da sua família?
+> **Segunda, 26/10 (hoje):** Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?
 > **Quarta, 28/10:** Como falar de herança com a família sem virar briga?
 > **Segunda, 02/11:** Testamento, doação ou seguro de vida evitam o inventário?
 > **Quarta, 04/11:** Como a reforma tributária muda o imposto que seus filhos vão pagar?
 >
-> Hoje, eu e outros especialistas dos Diamantes Vermelhos vamos mostrar o que a eleição muda, e o que não muda, no patrimônio da sua família. Sem política: só as regras que valem para qualquer resultado.
+> Hoje, eu e outros especialistas dos Diamantes Vermelhos vamos mostrar o que a reeleição do presidente Lula muda, e o que não muda, no patrimônio da sua família. Sem torcida política: só as regras de herança, impostos e inventário.
 >
 > **[Quero assistir]**
 >
@@ -55,14 +55,14 @@ Imagem: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f50
 ☐ ✅ ☐ ✏️
 
 ### E-mail E2 · 18h30 · botão → [link da Live 1]
-**Assunto:** Em 1 hora: o que a eleição muda no patrimônio da sua família
+**Assunto:** Em 1 hora: o que a reeleição do Lula muda no patrimônio da sua família
 **Pré-cabeçalho:** Às 19h30, ao vivo no YouTube.
 
 > {nome}, daqui a 1 hora começa a primeira live da semana do Patrimônio Brasil.
 >
-> **Hoje, às 19h30 (horário de Brasília):** Como o nome do novo presidente vai afetar o patrimônio da sua família?
+> **Hoje, às 19h30 (horário de Brasília):** Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?
 >
-> Você vai entender o que muda e o que não muda com o resultado da eleição, e as três contas que o inventário cobra de uma família: dinheiro, tempo e briga.
+> Você vai entender o que muda e o que não muda com a reeleição do presidente Lula, e as três contas que o inventário cobra de uma família: dinheiro, tempo e briga.
 >
 > **[Assistir à live]**
 >
@@ -195,7 +195,7 @@ API: mesmo modelo da Live 2, com o tema "Testamento, doação ou seguro de vida 
 > Antes do seminário, teremos 4 lives no YouTube, no formato de um jornal, sempre às 19h30 (horário de Brasília):
 >
 > *Live 1 · hoje, segunda, 26/10*
-> Como o nome do novo presidente vai afetar o patrimônio da sua família?
+> Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?
 >
 > *Live 2 · quarta, 28/10*
 > Como falar de herança com a família sem virar briga?
@@ -216,7 +216,7 @@ API: mesmo modelo da Live 2, com o tema "Testamento, doação ou seguro de vida 
 > 🔴 *SEMINÁRIO PATRIMÔNIO BRASIL: 09, 10 E 11/11, ÀS 19H30 (BRASÍLIA), AO VIVO*
 >
 > Semana de aquecimento, lives no YouTube às 19h30:
-> • 26/10 · Como o nome do novo presidente vai afetar o patrimônio da sua família?
+> • 26/10 · Como a reeleição do presidente Lula vai afetar o patrimônio da sua família?
 > • 28/10 · Como falar de herança com a família sem virar briga?
 > • 02/11 · Testamento, doação ou seguro de vida evitam o inventário?
 > • 04/11 · Como a reforma tributária muda o imposto que seus filhos vão pagar?

@@ -15,7 +15,7 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - **Toda API vai com imagem**, sempre Utilidade, pelo Infobip 2976 (Dra. Elaine), no máximo 1 por pessoa por dia. E-mail pelo AC, remetente Elaine Montenegro.
 - **Público:** quem está nas abas Recuperação Grupo VIP e Geral da planilha [PATRIMÔNIO BRASIL] LEADS na hora do envio (contagem em `_painel_recuperacao`), menos quem apertou Sair, a blocklist, os inválidos e quem recebe o ATM 2 pelo 2976 no mesmo dia.
 - Teste no 1203 de 15 a 10 min antes de todo envio e ok do Marcos Paulo.
-- Proibido: Black Friday, "blindagem", promessa de economia ou faturamento, oferta, preço, urgência falsa, nome de candidato ou partido.
+- Proibido: Black Friday, "blindagem", promessa de economia ou faturamento, oferta, preço, urgência falsa, nome de candidato ou partido (exceção: o tema da Live 1 cita a reeleição do presidente Lula, por ordem do Marcos Paulo em 26/10).
 
 ## Links
 
