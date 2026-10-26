@@ -7,8 +7,11 @@ function doPost(e) {
   var p = JSON.parse(e.postData.contents);
   if (p.chave !== CHAVE) return saida({ ok: false, erro: 'chave' });
   try {
-    var ss = SpreadsheetApp.openById(p.id);
     var r;
+    // Drive: criar pasta e subir arquivo a partir de um link (artes, PDFs), sem passar pelo chat
+    if (p.op === 'pasta') { var pai = DriveApp.getFolderById(p.pai), it = pai.getFoldersByName(p.nome); r = (it.hasNext() ? it.next() : pai.createFolder(p.nome)).getId(); return saida({ ok: true, r: r }); }
+    if (p.op === 'subir_url') { var dest = DriveApp.getFolderById(p.pasta), ex = dest.getFilesByName(p.nome); if (ex.hasNext()) return saida({ ok: true, r: ex.next().getId(), ja: true }); var b = UrlFetchApp.fetch(p.url).getBlob().setName(p.nome); return saida({ ok: true, r: dest.createFile(b).getId() }); }
+    var ss = SpreadsheetApp.openById(p.id);
     if (p.op === 'abas') r = ss.getSheets().map(function (s) { return { nome: s.getName(), linhas: s.getLastRow(), colunas: s.getLastColumn() }; });
     else if (p.op === 'ler') r = ss.getRange(p.intervalo).getDisplayValues();
     else if (p.op === 'formulas') r = ss.getRange(p.intervalo).getFormulas();

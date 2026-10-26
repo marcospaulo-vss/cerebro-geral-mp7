@@ -5,11 +5,15 @@
 #      planilha.py gravar <id> "<Aba!A1:C2>" '<json [[...],[...]]>'
 #      planilha.py anexar <id> <Aba> '<json [[...]]>'
 #      planilha.py limpar <id> "<Aba!A1:C10>"
+#      planilha.py pasta <idPastaPai> "<nome>"            (Drive: cria ou acha a pasta)
+#      planilha.py subir_url <idPasta> "<nome.jpg>" <url> (Drive: sobe o arquivo do link)
 # Config em ~/.config/planilha/ponte: 1ª linha a URL do app da web, 2ª a chave.
 import json, os, sys, urllib.request
 url, chave = open(os.path.expanduser("~/.config/planilha/ponte")).read().split()[:2]
 op, sid = sys.argv[1], sys.argv[2]
 p = {"chave": chave, "op": op, "id": sid}
+if op == "pasta": p["pai"], p["nome"] = sid, sys.argv[3]
+if op == "subir_url": p["pasta"], p["nome"], p["url"] = sid, sys.argv[3], sys.argv[4]
 if op in ("ler", "formulas", "limpar", "gravar"): p["intervalo"] = sys.argv[3]
 if op == "gravar": p["valores"] = json.loads(sys.argv[4])
 if op == "anexar": p["aba"], p["valores"] = sys.argv[3], json.loads(sys.argv[4])
