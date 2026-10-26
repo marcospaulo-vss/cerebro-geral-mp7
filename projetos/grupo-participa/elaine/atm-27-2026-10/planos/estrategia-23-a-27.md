@@ -219,6 +219,20 @@ Para inscritos que não estão no grupo. Usa o fluxo do onboarding no n8n (toque
 >
 > Confira mais informações abaixo.
 
+### GRP1 · disparo único · recuperação do grupo com link (novo, 26/10)
+
+Para inscritos que não estão no grupo. Link no corpo e no botão, sem depender do fluxo do n8n.
+
+| Template | Categoria | Arte | Botões |
+|---|---|---|---|
+| `sem_atm_27_2026_10_grp1_u1` | UTILITY, aprovado 26/10 14h56 | `sem_atm_27_grupo.jpg` | URL **Entrar no grupo** (`sndflw.com/i/sematmout2`) e resposta rápida **Sair** |
+
+> Olá! Aqui é a Dra. Elaine Montenegro.
+>
+> Aviso para inscritos: a Reunião com os Guardiões do Legado é na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala é enviado no grupo dos inscritos.
+>
+> Caso ainda não tenha entrado no grupo, o acesso é por aqui: https://sndflw.com/i/sematmout2
+
 ### V1 · seg 26, 19h30 · véspera (novo)
 
 | Template | Categoria | Arte | Link |
