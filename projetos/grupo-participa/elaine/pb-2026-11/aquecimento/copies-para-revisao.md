@@ -54,7 +54,7 @@ Imagem: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f50
 
 ☐ ✅ ☐ ✏️
 
-### E-mail E2 · 18h30 · botão → [link da Live 1]
+### E-mail E2 · 18h30 · botão → https://www.youtube.com/watch?v=ZqeIRZK-GQI
 **Assunto:** Em 1 hora: o que a reeleição do Lula muda no patrimônio da sua família
 **Pré-cabeçalho:** Às 19h30, ao vivo no YouTube.
 
@@ -73,7 +73,7 @@ Imagem: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f50
 
 ---
 
-## 2. Qua 28/10 · Live 2 · tudo → [link da Live 2]
+## 2. Qua 28/10 · Live 2 · tudo → https://www.youtube.com/watch?v=c_mM1GfBEcg
 
 ### API · 9h30 (o mesmo modelo serve às lives 2, 3 e 4)
 > Lembrete da sua inscrição: {nome}, a transmissão de hoje, quarta, 28/10 do Seminário Patrimônio Brasil começa às 19h30 (horário de Brasília), ao vivo no YouTube. Tema: "Como falar de herança com a família sem virar briga?". O acesso está no botão abaixo.
@@ -115,7 +115,7 @@ Imagem: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f50
 
 ---
 
-## 3. Seg 02/11 · Live 3 · tudo → [link da Live 3]
+## 3. Seg 02/11 · Live 3 · tudo → https://www.youtube.com/watch?v=TdEQuWMrjvM
 
 API: mesmo modelo da Live 2, com o tema "Testamento, doação ou seguro de vida evitam o inventário?" (opcional, para economizar).
 
@@ -151,7 +151,7 @@ API: mesmo modelo da Live 2, com o tema "Testamento, doação ou seguro de vida 
 
 ---
 
-## 4. Qua 04/11 · Live 4 · tudo → [link da Live 4]
+## 4. Qua 04/11 · Live 4 · tudo → https://www.youtube.com/watch?v=hp8sm-HKxLs
 
 [Data a confirmar pelo Arthur.] API: mesmo modelo da Live 2, com o tema "Como a reforma tributária muda o imposto que seus filhos vão pagar?".
 

@@ -15,14 +15,23 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - **Toda API vai com imagem**, sempre Utilidade, pelo Infobip 2976 (Dra. Elaine), no máximo 1 por pessoa por dia. E-mail pelo AC, remetente Elaine Montenegro.
 - **Público:** quem está nas abas Recuperação Grupo VIP e Geral da planilha [PATRIMÔNIO BRASIL] LEADS na hora do envio (contagem em `_painel_recuperacao`), menos quem apertou Sair, a blocklist, os inválidos e quem recebe o ATM 2 pelo 2976 no mesmo dia.
 - Teste no 1203 de 15 a 10 min antes de todo envio e ok do Marcos Paulo.
-- Proibido: Black Friday, "blindagem", promessa de economia ou faturamento, oferta, preço, urgência falsa, nome de candidato ou partido (exceção: o tema da Live 1 cita a reeleição do presidente Lula, por ordem do Marcos Paulo em 26/10).
+- Proibido: Black Friday, "blindagem", promessa de economia ou faturamento, oferta, preço, urgência falsa. Citar o presidente Lula ou outra pessoa pelo nome está liberado (Marcos Paulo, 26/10).
 
 ## Links
 
 | Público | Primeiro toque (grupo) | Toques seguintes |
 |---|---|---|
-| VIP (MQL da BL2) | https://sndflw.com/i/patrimonio-brasil | [link da live do dia no YouTube] |
-| Geral | https://sndflw.com/i/leLpKuo5JJnax63biG07 | [link da live do dia no YouTube] |
+| VIP (MQL da BL2) | https://sndflw.com/i/patrimonio-brasil | link da live do dia (tabela abaixo) |
+| Geral | https://sndflw.com/i/leLpKuo5JJnax63biG07 | link da live do dia (tabela abaixo) |
+
+## Lives no YouTube
+
+| Live | Link |
+|---|---|
+| 1 · seg 26/10 | https://www.youtube.com/watch?v=ZqeIRZK-GQI |
+| 2 · qua 28/10 | https://www.youtube.com/watch?v=c_mM1GfBEcg |
+| 3 · seg 02/11 | https://www.youtube.com/watch?v=TdEQuWMrjvM |
+| 4 · qua 04/11 | https://www.youtube.com/watch?v=hp8sm-HKxLs |
 
 ## Calendário
 
@@ -41,8 +50,8 @@ Grupo (mensagem da semana e descrição nova): [[projetos/grupo-participa/elaine
 
 | Template | Uso | Variáveis | Imagem |
 |---|---|---|---|
-| `pb_2026_11_aq_agenda` | primeiro toque, 26/10 | {{1}} primeiro nome · botão: fim do link do grupo | `pb_aq_agenda_escura_live1.jpg` |
-| `pb_2026_11_aq_live` | dias de live 2 a 4 | {{1}} primeiro nome · {{2}} dia (ex.: "hoje, quarta, 28/10") · {{3}} tema · botão: [fim do link da live] | `pb_aq_agenda_escura_live2.jpg` a `_live4.jpg` |
+| `pb_2026_11_aq_agenda` (submetido 26/10, PENDING) | primeiro toque, 26/10 | {{1}} primeiro nome · botão: fim do link do grupo | `pb_aq_agenda_escura_live1.jpg` |
+| `pb_2026_11_aq_live` (submetido 26/10, PENDING) | dias de live 1 a 4 | {{1}} primeiro nome · {{2}} dia (ex.: "hoje, segunda, 26/10") · {{3}} tema · botão: id do vídeo do YouTube | `pb_aq_live1_hoje.jpg` (Live 1) |
 
 Imagens: gerador `pecas/fonte/gera-arte-agenda-escura.js` (modelo escuro aprovado em 26/10; o claro `gera-arte-agenda-lives.js` fica de reserva) (parâmetro = live do dia, que fica em destaque). Link da arte de hoje: https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/pb_aq_agenda_escura_live1.jpg
 
