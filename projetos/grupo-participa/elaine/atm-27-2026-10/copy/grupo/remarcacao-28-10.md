@@ -61,3 +61,17 @@ Em uma hora, eu vou mostrar por que testamento, doação e seguro de vida não e
 Se você ainda não se inscreveu, ganhou mais um dia. Garanta o seu lugar:
 👉 https://o.guardioesdolegado.com.br/atm1-grupo
 ```
+
+## Foto e descrição do grupo dos inscritos (junto com a GI-RM1)
+
+Foto: `sem_atm_27_capa_nova_data.jpg` (a capa do grupo com "NOVA DATA" e 28/10 no lugar de 27/10).
+
+Descrição:
+
+```
+Aqui é a Dra. Elaine Montenegro. Este é o grupo oficial da minha Reunião com os Guardiões do Legado.
+
+📅 NOVA DATA: quarta-feira, 28/10, às 19h30 (horário de Brasília), pelo Zoom.
+
+A sua inscrição continua valendo. Eu envio o link da reunião somente aqui, pouco antes de começar. Só eu e a minha equipe enviamos mensagens. Nunca pedimos senha, código, pagamento ou dados no privado.
+```
