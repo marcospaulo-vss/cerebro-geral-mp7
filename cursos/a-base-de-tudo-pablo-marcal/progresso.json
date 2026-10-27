@@ -12,5 +12,13 @@
     3,
     4
   ],
-  "em_andamento": null
+  "em_andamento": {
+    "msg_id": 5,
+    "tag": "#F04",
+    "titulo": "#Block004 — Ana Carolina + Bonus",
+    "modulo": "Ana Carolina + Bonus",
+    "size_mb": 451.75,
+    "duration_min": 82.69,
+    "etapa": "✍️ Whisper Metal M1"
+  }
 }
