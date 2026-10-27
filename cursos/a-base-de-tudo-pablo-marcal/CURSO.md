@@ -3,7 +3,7 @@ tipo: curso
 nome: A Base de Tudo - Pablo Marçal
 origem: Telegram (Canal ID: 2091599825)
 recebido: 2026-10-27
-estado: em processamento (12 blocos / 66 sub-aulas catalogadas)
+estado: concluído (100% - 12 blocos / 66 sub-aulas transcritas)
 canal_id: 2091599825
 total_aulas: 12
 duracao_total_horas: 12.3

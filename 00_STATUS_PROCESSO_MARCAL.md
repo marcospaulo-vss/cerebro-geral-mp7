@@ -7,10 +7,10 @@ total_aulas: 12
 tamanho_total: 5.28 GB
 duracao_total: 12h 18min
 inicio_global: "2026-10-27 12:25:09"
-progresso_atual: "0.0%"
-concluidas: 0
+progresso_atual: "100.0%"
+concluidas: 12
 atualizado: 2026-10-27
-status: em_processamento
+status: concluido_100%
 ---
 
 # 📊 Painel Gráfico & Cockpit — A Base de Tudo (Pablo Marçal)
