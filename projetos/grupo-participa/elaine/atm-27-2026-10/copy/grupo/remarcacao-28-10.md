@@ -11,7 +11,7 @@ v2 (revisão do Marcos Paulo no doc, 27/10 16h): **o grupo é fechado**, ningué
 
 ## Grupo dos inscritos · ~15h30 · GI-RM1
 
-Arte: `girm1v2` · nome do grupo: `📅 NOVA DATA · QUA 28/10 19H30 · Guardiões do Legado` · descrição com a data nova · fixar a mensagem
+Arte: `girm1v3` · nome do grupo: `📅 NOVA DATA · QUA 28/10 19H30 · Guardiões do Legado` · descrição com a data nova · fixar a mensagem
 
 ```
 Guardiões, um aviso importante. 📅
@@ -49,7 +49,7 @@ Enquete (várias respostas): **Qual é a sua maior dúvida sobre o patrimônio d
 
 ## Grupos antigos · ~15h30 · GA-RM1
 
-Arte: `garm1v2`
+Arte: `garm1v3`
 
 ```
 Guardiões, mudança de data. 📅

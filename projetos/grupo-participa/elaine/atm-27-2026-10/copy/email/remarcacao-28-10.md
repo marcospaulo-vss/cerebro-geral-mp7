@@ -18,7 +18,7 @@ Botão: **Quero participar amanhã** → `https://o.guardioesdolegado.com.br/atm
 
 A Reunião com os Guardiões do Legado não acontece hoje. Precisei mudar a data: ela passa para amanhã, quarta-feira, 28/10, às 19h30 (horário de Brasília), pelo Zoom.
 
-O conteúdo é o mesmo. Em uma hora, eu vou mostrar por que testamento, doação e seguro de vida não evitam o inventário, quanto esse processo pode custar para a sua família e o que as famílias organizadas fazem ainda em vida para que os filhos não briguem pelo patrimônio.
+Em uma hora, eu vou mostrar por que testamento, doação e seguro de vida não evitam o inventário, quanto esse processo pode custar para a sua família e o que as famílias organizadas fazem ainda em vida para que os filhos não briguem pelo patrimônio.
 
 Se você ainda não fez a sua inscrição, use esse dia a mais para garantir o seu lugar. O link da sala chega só para quem se inscreve.
 

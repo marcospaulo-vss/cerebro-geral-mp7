@@ -41,7 +41,9 @@ A régua de hoje, já revisada pela Ana (v2 com os ajustes), com "quarta-feira, 
 - [ ] **Página** `atm.guardioesdolegado.com.br/ak1` com a data nova.
 - [ ] **Confirmação de inscrição** (API e e-mail automáticos) com a data nova. Hoje ela diz 27/10.
 - [ ] Sala do Zoom de amanhã (o Arthur manda o link).
-- [x] Artes v2 (só "NOVA DATA"): rm1v2, rm1iv2 (API), garm1v2, girm1v2, girm2v2 (grupo).
+- [x] Artes v3 (modelo da v1, "NOVA DATA" pequeno em preto): rm1v3, rm1iv3 (API), garm1v3, girm1v3, girm2v2 (grupo).
+- [x] E-mail aprovado pelo Marcos Paulo e enviado em 27/10 a partir das 16h41 (E-RM1 em rodízio, E-RM1-I na lista 640).
+- [ ] Templates `rm1_u1` e `rm1i_u1` na Meta desde ~16h50.
 - [ ] Aprovação da Ana nas copies; teste no 1203 antes da API.
 
 Copies: `copy/api/remarcacao-28-10.md`, `copy/email/remarcacao-28-10.md`, `copy/grupo/remarcacao-28-10.md`.

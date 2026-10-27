@@ -14,6 +14,8 @@ PECAS = {  # peça: (html, pré-cabeçalho, assunto, rótulo na aba E-MAIL)
  "E7N": ("e7n_v2.html", "Ainda dá tempo de se inscrever e receber o link.", "Começo em 1 hora", "E7-N v2"),
  "E5I": ("e5i_v2.html", "Hoje, 19h30: o link da sala chega no grupo dos inscritos.", "Sua vaga de hoje, às 19h30, está garantida", "E5-I"),
  "E7I": ("e7i_v2.html", "Em 1 hora eu abro a sala. O link chega no grupo pouco antes de começar.", "Em 1 hora eu abro a sala para você", "E7-I v2"),
+ "ERM1": ("erm1.html", "Quarta-feira, 28/10, às 19h30, pelo Zoom.", "Mudei a data: amanhã, às 19h30", "E-RM1"),
+ "ERM1I": ("erm1i.html", "Quarta-feira, 28/10, às 19h30. O link da sala chega no grupo.", "Mudança de data: a sua vaga continua garantida", "E-RM1-I"),
  "E8": ("e8_v2.html", "Já começou. O link da sala está no grupo dos inscritos.", "Comecei. Entre agora.", "E8 v2"),
 }
 def v3(m, r, c=None):

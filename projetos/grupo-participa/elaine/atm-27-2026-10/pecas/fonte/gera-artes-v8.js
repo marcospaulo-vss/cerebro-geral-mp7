@@ -58,6 +58,11 @@ const pecas = [
   { id: 'sem_atm_27_garm1v2', data: '28/10', k: '', titulo: 'NOVA DATA', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: GRUPO },
   { id: 'sem_atm_27_girm1v2', data: '28/10', k: '', titulo: 'NOVA DATA', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Ative as notificações deste grupo' },
   { id: 'sem_atm_27_girm2v2', data: '28/10', k: 'ENQUETE', h1: 'Qual é a sua maior dúvida?', em: 'Amanhã eu respondo ao vivo.', hora: 'QUARTA · 19H30 · PELO ZOOM', cta: 'VOTE NA ENQUETE', toque: 'A enquete está logo abaixo ↓' },
+  // v3 (Marcos Paulo, 27/10 16h40): volta o modelo da v1; "NOVA DATA" pequeno e em preto no topo, sai só "Mudei a data".
+  { id: 'sem_atm_27_rm1v3', data: '28/10', k: 'NOVA DATA', kcor: '#111', h1: '', em: 'Mais um dia para se preparar.', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: API },
+  { id: 'sem_atm_27_rm1iv3', data: '28/10', k: 'NOVA DATA', kcor: '#111', h1: '', em: 'Sua vaga continua garantida.', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA NO GRUPO', toque: API },
+  { id: 'sem_atm_27_garm1v3', data: '28/10', k: 'NOVA DATA', kcor: '#111', h1: '', em: 'Mais um dia para se inscrever.', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: GRUPO },
+  { id: 'sem_atm_27_girm1v3', data: '28/10', k: 'NOVA DATA', kcor: '#111', h1: '', em: 'Sua vaga continua garantida.', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Ative as notificações deste grupo' },
 ];
 
 const fontes = `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">`;
@@ -83,8 +88,8 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:'DM Sans',sans-
 </style></head><body>
 <img class="foto" src="perfil_27-10.png">
 ${p.data ? `<div class="tapa"></div><div class="data">${p.data}</div>` : ''}
-<div class="k">${p.k}</div>
-${p.titulo ? `<div class="titulo">${p.titulo}</div>` : `<div class="h1">${p.h1}<br><em>${p.em}</em></div>`}
+<div class="k"${p.kcor ? ` style="color:${p.kcor}"` : ''}>${p.k}</div>
+${p.titulo ? `<div class="titulo">${p.titulo}</div>` : `<div class="h1">${p.h1 ? p.h1 + '<br>' : ''}<em>${p.em}</em></div>`}
 <div class="hora">${p.hora}</div>
 <div class="cta">${p.cta}</div>
 <div class="toque">${p.toque}</div>
