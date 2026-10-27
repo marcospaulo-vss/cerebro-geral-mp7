@@ -33,6 +33,6 @@ Já gasto até 26/10: ~R$ 877 (R$ 194 em 22/10 + ~R$ 683 em 26/10).
 
 ## Riscos
 
-- Teto combinado por evento: R$ 2.500 a R$ 3.000 (memória `teto-api-por-evento`). Todas as versões passam dele.
+- O PB não tem o teto de R$ 2.500 a R$ 3.000 dos ATMs: o orçamento de API é o que o Arthur aprovar.
 - 5 toques por dia no mesmo número (2976) derruba a nota de qualidade: bloqueio, limite de envio e templates reclassificados como Marketing. O 2976 também atende o ATM 2.
 - Grupo (Sendflow) e e-mail (AC) não custam por envio: são o canal natural para o falta 1 hora e o ao vivo.

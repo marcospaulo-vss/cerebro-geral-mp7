@@ -27,26 +27,26 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/planos/projecao-custo-api|p
 > • Fechamento, 14 e 15/11: 6 disparos → ~R$ 5.700
 > *Total: 44 disparos, ~594 mil envios, ~R$ 41.600*
 >
-> O teto combinado por evento é R$ 2.500 a R$ 3.000, o que dá cerca de 3 disparos para a base toda. Vamos precisar cortar. As opções:
+> Preciso que você aprove o orçamento de API do PB. As opções:
 > 1. Intermediária: 1 disparo por dia de live e 3 por dia de CPL, replay e treplay → ~R$ 18.900
 > 2. Econômica: 1 por dia de live e 2 por dia de CPL, replay e treplay; falta 1 hora e ao vivo só por grupo e e-mail → ~R$ 14.200
 > 3. API só para quem está fora do grupo (hoje são ~35% da base; quem está no grupo recebe pelo grupo, sem custo) → a régua completa cai para ~R$ 14.500
-> 4. Dentro do teto: só 3 disparos de API no evento inteiro (por exemplo, o primeiro do CPL 1, o do CPL 3 e o da abertura do carrinho); o resto por grupo e e-mail → ~R$ 2.800
+> 4. Enxuta: só 3 disparos de API no evento inteiro (por exemplo, o primeiro do CPL 1, o do CPL 3 e o da abertura do carrinho); o resto por grupo e e-mail → ~R$ 2.800
 >
 > Atenção: mensagem com oferta (carrinho, replay, treplay, fechamento) tende a ser classificada como Marketing (~R$ 0,35), cinco vezes mais cara. Por isso a oferta está só no e-mail e no grupo. E muitos disparos por dia no mesmo número derrubam a nota de qualidade dele, que também atende o ATM da Dra. Elaine.
 >
-> Até agora já gastamos ~R$ 877 no PB por esse número. Preciso que você escolha a opção (ou o teto novo) até [PRAZO], para eu submeter os templates dos CPLs a tempo.
+> Até agora já gastamos ~R$ 877 no PB por esse número. Preciso que você escolha a opção (ou um valor) até [PRAZO], para eu submeter os templates dos CPLs a tempo.
 
 ## Tarefa (ClickUp)
 
 - **Nome:** Decidir o orçamento total de API do Patrimônio Brasil para 15 mil leads
 - **Lista:** Tarefas · **Dono:** Arthur Galvão · **Prazo:** [dia e hora] · **Etiqueta:** `seminario-conjunto-2026-11`
 
-**O que fazer:** Escolher o orçamento total de API do Patrimônio Brasil, do aquecimento ao fechamento, entre as opções abaixo, ou definir um teto novo.
+**O que fazer:** Escolher o orçamento total de API do Patrimônio Brasil, do aquecimento ao fechamento, entre as opções abaixo ou definir um valor.
 
-**Por que fazer:** A projeção completa para 15 mil leads dá ~R$ 41.600, e o teto combinado por evento é R$ 2.500 a R$ 3.000. Sem a decisão, os templates dos CPLs não podem ser submetidos à Meta, e o prazo é antes de 09/11.
+**Por que fazer:** A projeção completa para 15 mil leads dá ~R$ 41.600. Sem a decisão, os templates dos CPLs não podem ser submetidos à Meta, e o prazo é antes de 09/11.
 
-**Resultado esperado:** No comentário da tarefa: a opção escolhida (ou o teto novo); se falta 1 hora e ao vivo vão por API ou só por grupo e e-mail; e se a base de 15 mil está confirmada.
+**Resultado esperado:** No comentário da tarefa: a opção escolhida (ou o valor); se falta 1 hora e ao vivo vão por API ou só por grupo e e-mail; e se a base de 15 mil está confirmada.
 
 **Insumos e links:**
 
@@ -63,7 +63,7 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/planos/projecao-custo-api|p
 | Intermediária | ~R$ 18.900 |
 | Econômica | ~R$ 14.200 |
 | API só para quem está fora do grupo | ~R$ 14.500 |
-| Dentro do teto (3 disparos no evento) | ~R$ 2.800 |
+| Enxuta (3 disparos no evento) | ~R$ 2.800 |
 
 - **Já gasto:** ~R$ 877.
 - **Risco 1:** oferta como Marketing, a ~R$ 0,35 por envio.
@@ -75,6 +75,6 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/planos/projecao-custo-api|p
 
 **Prazo:** [dia e hora]
 
-**Critério de pronto:** A opção ou o teto escolhido, mais as duas respostas, registrados no comentário.
+**Critério de pronto:** A opção ou o valor escolhido, mais as duas respostas, registrados no comentário.
 
 **Quem revisa:** Marcos Paulo.

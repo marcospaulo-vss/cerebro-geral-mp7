@@ -66,7 +66,7 @@ A base fixa da URL do botão entra no template na hora de submeter: se a transmi
 | Intermediária | 3 (é hoje, falta 1 hora, ao vivo) | ~122 mil | ~R$ 8.505 |
 | Econômica | 2 (é hoje, ao vivo); o resto só por grupo e e-mail | ~81 mil | ~R$ 5.670 |
 
-Todas passam do teto de R$ 2.500 a R$ 3.000 por evento. A aba CUSTO da planilha recalcula ao mudar os toques por dia.
+O PB não tem o teto de R$ 2.500 a R$ 3.000 (é dos ATMs): o orçamento é o que o Arthur aprovar. A aba CUSTO da planilha recalcula ao mudar os toques por dia.
 
 ## Falta para subir
 

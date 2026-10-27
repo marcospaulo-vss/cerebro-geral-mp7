@@ -135,7 +135,7 @@ r = cu.max_row + 1
 cu.append(['Total', f'=SUM(B8:B{r - 1})', f'=SUM(C8:C{r - 1})', f'=SUM(D8:D{r - 1})'])
 cu[f'D{r}'].number_format = '"R$" #,##0.00'; cu[f'C{r}'].number_format = '#,##0'
 for c in cu[r]: c.font = Font(bold=True)
-cu.append([]); cu.append(['Teto combinado por evento: R$ 2.500 a R$ 3.000. Mude os toques por dia na coluna B para ver as versões (máxima: 5 por CPL; econômica: 2 por CPL, falta 1 hora e ao vivo só por grupo e e-mail).'])
+cu.append([]); cu.append(['Orçamento: o que o Arthur aprovar (o teto de R$ 2.500 a R$ 3.000 é só dos ATMs). Mude os toques por dia na coluna B para ver as versões (máxima: 5 por CPL; econômica: 2 por CPL, falta 1 hora e ao vivo só por grupo e e-mail).'])
 for col, w in zip('ABCD', [36, 24, 18, 26]): cu.column_dimensions[col].width = w
 
 wb.save(saida)

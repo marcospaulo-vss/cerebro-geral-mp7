@@ -1,7 +1,7 @@
 ---
 tipo: projeto
 professor: elaine
-atualizado: 2026-10-22
+atualizado: 2026-10-27
 ---
 
 # Patrimônio Brasil · mensageria pelo número da Dra. Elaine
@@ -20,5 +20,15 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto 
 | Planilha de mensageria | [seminario-conjunto-2026-11 - MENSAGERIA](https://docs.google.com/spreadsheets/d/1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M/edit), aba API (todo disparo entra aqui com o custo) |
 | Disparos e custo | [[projetos/grupo-participa/elaine/pb-2026-11/controle/api\|controle/api]] |
 | Ações | [[projetos/grupo-participa/elaine/pb-2026-11/notas\|notas]] |
+
+## Não confundir com o ATM
+
+Este projeto não é o ATM 2 da Elaine, embora use o mesmo número 2976. Aqui:
+
+- **Não há teto de R$ 2.500 a R$ 3.000** (esse é só dos ATMs). O orçamento de API é o que o Arthur aprovar ([[projetos/grupo-participa/elaine/pb-2026-11/planos/projecao-custo-api|projeção]]).
+- "Inscrito" do ATM = **no grupo** (recebe o link da live); "não inscrito" = **fora do grupo** (recebe o link do grupo do seu público, VIP ou GERAL); "ao vivo" vai para todos.
+- R$ 0,07 por envio Utilidade. Em dia de live do ATM no 2976, sem API do PB.
+- A planilha de mensageria e a de leads são as da tabela acima, nunca as do ATM.
+- A recuperação está num documento só: [[projetos/grupo-participa/elaine/pb-2026-11/planos/estrategia-recuperacao-leads|estratégia de recuperação]].
 
 Toda peça da marca passa pela Ana Vieira (gp-operacoes, `marcas-e-publicos/patrimonio-brasil.md`).

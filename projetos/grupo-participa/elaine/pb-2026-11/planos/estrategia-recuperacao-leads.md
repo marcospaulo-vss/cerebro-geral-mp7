@@ -134,7 +134,7 @@ Na prática fica de 10 a 20% abaixo: telefones inválidos e mensagens não entre
 - Proibido: Black Friday, "blindagem", promessa de economia ou faturamento, urgência falsa. Oferta e preço só do CPL 3 em diante.
 - Freios (24h depois de cada envio): pedidos para sair ≤ 3% por público; entradas no grupo ≥ 4 por mil entregues. Se passar, suspende a API daquele público.
 - Risco do número: vários toques por dia no 2976 baixam a nota de qualidade. O 2976 também atende o ATM 2 (27/10).
-- Teto combinado: R$ 2.500 a R$ 3.000 por evento. As versões da seção 8 passam dele: decisão do Marcos Paulo.
+- O PB não tem o teto de R$ 2.500 a R$ 3.000 (esse é só dos ATMs). O orçamento de API do PB é aprovado pelo Arthur.
 
 ## 10. Pendências
 
