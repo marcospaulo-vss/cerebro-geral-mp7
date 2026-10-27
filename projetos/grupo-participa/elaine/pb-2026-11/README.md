@@ -29,6 +29,6 @@ Este projeto não é o ATM 2 da Elaine, embora use o mesmo número 2976. Aqui:
 - "Inscrito" do ATM = **no grupo** (recebe o link da live); "não inscrito" = **fora do grupo** (recebe o link do grupo do seu público, VIP ou GERAL); "ao vivo" vai para todos.
 - R$ 0,07 por envio Utilidade. Em dia de live do ATM no 2976, sem API do PB.
 - A planilha de mensageria e a de leads são as da tabela acima, nunca as do ATM.
-- A recuperação está num documento só: [[projetos/grupo-participa/elaine/pb-2026-11/planos/estrategia-recuperacao-leads|estratégia de recuperação]].
+- A recuperação está num documento só: [[projetos/grupo-participa/elaine/pb-2026-11/planos/estrategia-recuperacao-leads|estratégia de recuperação]] (o porquê) e o documento de revisão com a prévia de cada envio, gerado por `pecas/fonte/gera-doc-recuperacao.py` no modelo do "MENSAGERIA DE HOJE PARA REVISÃO" do ATM 2.
 
 Toda peça da marca passa pela Ana Vieira (gp-operacoes, `marcas-e-publicos/patrimonio-brasil.md`).

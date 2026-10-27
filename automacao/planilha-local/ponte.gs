@@ -11,6 +11,16 @@ function doPost(e) {
     // Drive: criar pasta e subir arquivo a partir de um link (artes, PDFs), sem passar pelo chat
     if (p.op === 'pasta') { var pai = DriveApp.getFolderById(p.pai), it = pai.getFoldersByName(p.nome); r = (it.hasNext() ? it.next() : pai.createFolder(p.nome)).getId(); return saida({ ok: true, r: r }); }
     if (p.op === 'subir_url') { var dest = DriveApp.getFolderById(p.pasta), ex = dest.getFilesByName(p.nome); if (ex.hasNext()) return saida({ ok: true, r: ex.next().getId(), ja: true }); var b = UrlFetchApp.fetch(p.url).getBlob().setName(p.nome); return saida({ ok: true, r: dest.createFile(b).getId() }); }
+    // Drive: cria um Google Doc a partir de HTML enviado pelo terminal (documentos de revisão grandes, com imagens por link)
+    if (p.op === 'doc_html') {
+      var b = 'pontedoc', meta = { name: p.nome, mimeType: 'application/vnd.google-apps.document', parents: [p.pasta] };
+      if (p.substituir) { var ex = DriveApp.getFolderById(p.pasta).getFilesByName(p.nome); while (ex.hasNext()) ex.next().setTrashed(true); }
+      var corpo = '--' + b + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + JSON.stringify(meta) + '\r\n--' + b + '\r\nContent-Type: text/html; charset=UTF-8\r\n\r\n' + p.html + '\r\n--' + b + '--';
+      var resp = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,webViewLink', { method: 'post', contentType: 'multipart/related; boundary=' + b,
+        payload: Utilities.newBlob(corpo).getBytes(), headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true });
+      if (resp.getResponseCode() >= 300) return saida({ ok: false, erro: resp.getContentText().slice(0, 500) });
+      return saida({ ok: true, r: JSON.parse(resp.getContentText()) });
+    }
     var ss = SpreadsheetApp.openById(p.id);
     if (p.op === 'abas') r = ss.getSheets().map(function (s) { return { nome: s.getName(), linhas: s.getLastRow(), colunas: s.getLastColumn() }; });
     else if (p.op === 'ler') r = ss.getRange(p.intervalo).getDisplayValues();

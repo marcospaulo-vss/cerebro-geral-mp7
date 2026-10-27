@@ -21,6 +21,7 @@ python3 -I automacao/planilha-local/planilha.py formulas <id> "API!A1:AC20"
 python3 -I automacao/planilha-local/planilha.py gravar <id> "API!A11:C11" '[["a","b","=K11*0,05"]]'
 python3 -I automacao/planilha-local/planilha.py anexar <id> NOTAS '[["26/10","..."]]'
 python3 -I automacao/planilha-local/planilha.py limpar <id> "API!A18:AC18"
+python3 -I automacao/planilha-local/planilha.py doc_html <idPasta> "Nome do doc" arquivo.html [--substituir]
 ```
 
 - Fórmulas em português do Brasil: `;` como separador e `0,05` com vírgula.

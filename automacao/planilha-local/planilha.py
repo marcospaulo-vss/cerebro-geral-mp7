@@ -11,6 +11,7 @@
 #      planilha.py valores <id> '<json [{"range","values"}]>' (grava como se digitado: fórmulas, datas, números)
 #      planilha.py pasta <idPastaPai> "<nome>"            (Drive: cria ou acha a pasta)
 #      planilha.py subir_url <idPasta> "<nome.jpg>" <url> (Drive: sobe o arquivo do link)
+#      planilha.py doc_html <idPasta> "<nome do doc>" <arquivo.html> [--substituir] (Drive: Google Doc a partir do HTML)
 # Config em ~/.config/planilha/ponte: 1ª linha a URL do app da web, 2ª a chave.
 import json, os, sys, urllib.request
 url, chave = open(os.path.expanduser("~/.config/planilha/ponte")).read().split()[:2]
@@ -18,6 +19,7 @@ op, sid = sys.argv[1], sys.argv[2]
 p = {"chave": chave, "op": op, "id": sid}
 if op == "pasta": p["pai"], p["nome"] = sid, sys.argv[3]
 if op == "subir_url": p["pasta"], p["nome"], p["url"] = sid, sys.argv[3], sys.argv[4]
+if op == "doc_html": p["pasta"], p["nome"], p["html"], p["substituir"] = sid, sys.argv[3], open(sys.argv[4]).read(), "--substituir" in sys.argv
 if op in ("ler", "formulas", "limpar", "gravar"): p["intervalo"] = sys.argv[3]
 if op == "gravar": p["valores"] = json.loads(sys.argv[4])
 if op == "anexar": p["aba"], p["valores"] = sys.argv[3], json.loads(sys.argv[4])
@@ -26,6 +28,6 @@ if op == "lote": p["requests"] = json.loads(sys.argv[3])
 if op == "meta" and len(sys.argv) > 3: p["campos"] = sys.argv[3]
 if op == "valores": p["dados"] = json.loads(sys.argv[3])
 req = urllib.request.Request(url, data=json.dumps(p).encode(), headers={"Content-Type": "application/json"})
-r = json.load(urllib.request.urlopen(req, timeout=120))
+r = json.load(urllib.request.urlopen(req, timeout=300))
 print(json.dumps(r, ensure_ascii=False))
 sys.exit(0 if r.get("ok") else 1)
