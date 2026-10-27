@@ -1,7 +1,7 @@
 ---
 tipo: copy
 canal: email
-atualizado: 2026-10-23
+atualizado: 2026-10-27
 ---
 
 # Recuperação de grupo · e-mails
@@ -17,7 +17,7 @@ ActiveCampaign, remetente Elaine Montenegro, na voz dela. Público: quem está n
 
 Proibido nos e-mails: Black Friday, "blindagem", promessa de faturamento, oferta, preço e urgência falsa.
 
-## E1 · 23/10 (sex) · junto com o `rec_3c_d1` · PARA REVISÃO
+## E1 · ter 27/10, 14h · PARA REVISÃO (não saiu em 23/10)
 
 **Assunto:** Seu acesso ao grupo do Patrimônio Brasil ainda está pendente
 **Pré-cabeçalho:** É por lá que eu envio o link das aulas de 9, 10 e 11/11.
@@ -42,6 +42,76 @@ Proibido nos e-mails: Black Friday, "blindagem", promessa de faturamento, oferta
 >
 > P.S.: Se você já entrou no grupo por outro número, pode desconsiderar este e-mail.
 
-## Próximos
+## E2 · qua 28/10, 9h · PARA REVISÃO
 
-E2 (26/10), E3 (27/10), E4 (28/10), By the Way (29/10) e reativação (06 a 08/11): escritos na véspera de cada um, para revisão.
+**Assunto:** %FIRSTNAME%, falta um passo na sua inscrição
+**Pré-cabeçalho:** O grupo é por onde chegam os links das aulas.
+
+> Olá, %FIRSTNAME%,
+>
+> Aqui é a Elaine Montenegro.
+>
+> A sua inscrição no Seminário Patrimônio Brasil está confirmada: 9, 10 e 11 de novembro, às 19h30 (horário de Brasília). Falta só um passo: entrar no grupo de participantes no WhatsApp.
+>
+> É por lá que saem os avisos de horário e o link de cada transmissão. Quem não está no grupo pode ficar sem o link na hora da aula.
+>
+> **[Entrar no grupo]**
+>
+> Elaine Montenegro
+>
+> P.S.: Se você já entrou no grupo por outro número, pode desconsiderar este e-mail.
+
+## E3 · qui 29/10, 9h · PARA REVISÃO
+
+**Assunto:** O link das aulas vai sair pelo grupo
+**Pré-cabeçalho:** O seu acesso ao grupo ainda está pendente.
+
+> Olá, %FIRSTNAME%,
+>
+> Uma pergunta que eu recebo muito: "como eu vou receber o link das aulas?"
+>
+> Pelo grupo de participantes no WhatsApp. É por lá que eu aviso o horário de cada noite e envio o link da transmissão, nos dias 9, 10 e 11 de novembro, às 19h30.
+>
+> Vi aqui que o seu acesso ao grupo ainda está pendente. Leva poucos segundos:
+>
+> **[Entrar no grupo]**
+>
+> Te espero lá.
+>
+> Elaine Montenegro
+
+## E4 · sex 30/10, 9h · PARA REVISÃO
+
+**Assunto:** %FIRSTNAME%, ainda falta você no grupo
+**Pré-cabeçalho:** Sem o grupo, o link das aulas não chega até você.
+
+> Olá, %FIRSTNAME%,
+>
+> Faltam 10 dias para o Seminário Patrimônio Brasil.
+>
+> A sua inscrição está confirmada, mas você ainda não entrou no grupo de participantes. Sem o grupo, o link das aulas de 9, 10 e 11 de novembro não chega até você.
+>
+> **[Entrar no grupo]**
+>
+> Elaine Montenegro
+
+## E5 · dom 08/11, 10h · ponte · PARA REVISÃO
+
+**Assunto:** Amanhã, às 19h30, começa o Seminário Patrimônio Brasil
+**Pré-cabeçalho:** Entre no grupo para receber o link da primeira aula.
+
+> Olá, %FIRSTNAME%,
+>
+> Amanhã, segunda, 9 de novembro, às 19h30 (horário de Brasília), começa a primeira aula do Seminário Patrimônio Brasil.
+>
+> O link da transmissão sai no grupo de participantes no WhatsApp, e o seu acesso ao grupo ainda está pendente.
+>
+> **[Entrar no grupo]**
+>
+> Até amanhã.
+>
+> Elaine Montenegro
+
+## A decidir
+
+By the Way (vídeo ou e-book "O Número") e reativação de 06 e 07/11: só se a medição de 31/10 pedir.

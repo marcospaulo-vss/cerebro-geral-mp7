@@ -1,11 +1,26 @@
 ---
 tipo: plano
-atualizado: 2026-10-23
+atualizado: 2026-10-27
 ---
 
 # Recuperação de grupo · régua de 25/10 a 08/11
 
 Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]. O objetivo é levar ao grupo do seu público quem se inscreveu e ainda não entrou: o MQL vai para "Patrimônio Brasil - MQL" (VIP) e o NML para "Patrimônio Brasil | GERAL". Quem entra no grupo sai da recuperação na hora. O plano chegou em 23/10, montado em outra máquina (pasta `recuperacao-grupo-pb26/`, que não está neste Mac). As copies dos templates, e-mails e robô estão no texto original, na conversa de 23/10, e ainda precisam da validação da Ana Vieira.
+
+## Régua retomada em 27/10 (vale esta)
+
+Decisão do Marcos Paulo em 27/10: volta a recuperação de grupo, **sem a semana de aquecimento**, **só para quem está fora do grupo** e **só API e e-mail** (grupo não, porque o público não está nele). O documento de aquecimento de 26/10 ficou como antigo. Lista puxada na hora de cada envio das abas Recuperação Grupo VIP e Geral da planilha de leads, sem quem pediu Sair e sem inválidos (27/10: VIP 1.075 e GERAL 2.144 com WhatsApp válido = 3.219). Teste no 1203 de 15 a 10 min antes de todo envio.
+
+| Data | API (Infobip 2976, Utilidade) | E-mail (AC) |
+|---|---|---|
+| Ter 27/10 | nada (live do ATM 2 no 2976) | 14h E1 · acesso ao grupo pendente |
+| **Qua 28/10** | 12h30 `pb_2026_11_rec_3c_d1` · ~R$ 225 | 9h E2 · falta um passo |
+| **Qui 29/10** | 12h30 `pb_2026_11_rec_3c_d2` · ~R$ 203 | 9h E3 · o link sai pelo grupo |
+| **Sex 30/10** | 12h30 `pb_2026_11_rec_3c_d3` · ~R$ 183 | 9h E4 · ainda falta você |
+| 31/10 a 07/11 | pausa (Black de 02 a 05/11) e medição | By the Way e reativação: a decidir |
+| **Dom 08/11** | 10h `pb_2026_11_rec_ponte` (a criar) · ~R$ 165 | 10h E5 · ponte "amanhã começa" |
+
+API: ~R$ 775 nos 4 toques (R$ 0,07 por envio, base caindo ~10% por toque). Botão: `sndflw.com/i/patrimonio-brasil` (VIP) ou `sndflw.com/i/leLpKuo5JJnax63biG07` (GERAL); arte `pb_rec_grupo_mql` ou `pb_rec_grupo_geral`. Copies em [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo|API]] e [[projetos/grupo-participa/elaine/pb-2026-11/copy/email/recuperacao-grupo|e-mail]].
 
 ## Quem está fora do grupo (23/10)
 
