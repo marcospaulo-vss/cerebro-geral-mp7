@@ -4,61 +4,66 @@ cerebro: pablo-marcal
 atualizado: 2026-10-27
 ---
 
-# Mapa Mental: Pablo Marçal (A Base de Tudo)
+# Mapa Mental Integrado: Pablo Marçal (A Base de Tudo & Networking Pro)
 
-Voltar: [[cerebros_referencias/mapa-por-area]] · Perfil: [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS]] · Curso: [[cursos/a-base-de-tudo-pablo-marcal/CURSO]]
+Voltar: [[cerebros_referencias/mapa-por-area]] · Perfil: [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS]] · Cursos: [[cursos/a-base-de-tudo-pablo-marcal/CURSO|A Base de Tudo]] · [[cursos/networking-pro-pablo-marcal/CURSO|Networking Pro]]
 
-> **Em uma frase:** Governança inegociável da família, pacto inquebrável de aliança matrimonial, transparência financeira, intimidade sem tabus e criação de filhos com mentalidade de reino e autonomia.
+> **Tese Unificada:** Quem governa a própria casa governa qualquer empresa ou nação. Com a autoimagem alinhada no lar e a identidade destravada perante Deus, o indivíduo entra em mesas de alto impacto gerando valor desproporcional e construindo redes indestrutíveis de prosperidade e legado.
 
 ```mermaid
 mindmap
   root((Pablo Marçal))
-    Aliança Matrimonial
-      Deixar Pai e Mãe
-      Pacto de Sangue vs Contrato
-      Unidade e Não Apenas União
-      Alvos em Comum
-    Governança e Identidade
-      A Trindade no Lar
-      7 Camadas da Identidade
-      3 Tipos de Homem e Mulher
-      Autoridade e Submissão
-    Intimidade e Sexualidade
-      Como Deus Vê o Sexo
-      Liberdade entre Quatro Paredes
-      Experiência vs Produto
-      Frequência e Canalização
-    Finanças e Prosperidade
-      A Família é um Reinado
-      Transparência Total sem Caixa 2
-      Comprar Casa vs Investir
-      Regime de Bens Estratégico
-    Filhos como Flechas
-      Fases da Infância e Maturação
-      Perigo da Superproteção
-      Educação para o Governo
-      Herança vs Legado
-    Cura e Conflitos
-      A Mesa de Comunhão
-      Eliminação de Ciúmes e Bloqueios
-      Superação de Falência e Vícios
-      Restauração da Vida Sexual
+    A Base de Tudo (Família & Lar)
+      Aliança Matrimonial
+        Deixar Pai e Mãe
+        Pacto de Aliança vs Contrato
+        Unidade Real (Uma Só Carne)
+      Governança & Identidade
+        Trindade no Lar
+        7 Camadas da Identidade
+        Autoridade e Sacerdócio
+      Intimidade sem Tabus
+        Experiência Conjugal Plena
+        Canalização de Energia
+      Prosperidade no Lar
+        A Família como Reinado
+        Transparência Financeira
+      Filhos como Flechas
+        Educação para o Governo
+        Antídoto à Superproteção
+      A Mesa e Conflitos
+        Comunhão e Cura Emocional
+    Networking Pro (Poder Relacional)
+      Autoimagem e Posicionamento
+        Destravamento de Identidade
+        Linguajar e Postura
+        Eliminação de Inferioridade
+      Geração de Valor
+        Transbordo Desproporcional
+        Servir Antes de Pedir
+        Resolver Dores Reais
+      Técnicas de Conexão
+        Perguntas Poderosas
+        Escuta Ativa e Rapport
+        Modelagem de Ambiência
+      Filtros e Erros Fatais
+        Combate ao Interesseirismo
+        Discrição e Sigilo de Bastidores
+        Lealdade aos Princípios
+      A Rede (Hub Relacional)
+        Atuação como Superconector
+        Círculo Íntimo vs Estratégico
+        Multiplicação de Oportunidades
 ```
 
 ---
 
-## Ramos do Ecossistema
+## 🏛️ Os Dois Pilares de Pablo Marçal no Cérebro Geral MP7
 
-### 1. Aliança & Paternidade/Maternidade
-- O fundamento espiritual e comportamental da família como centro de gravidade da vida.
-- Desmame emocional dos pais e autonomia do novo núcleo familiar.
+### 1. Governança Familiar (*A Base de Tudo*)
+- Fundamento inegociável da vida, aliança matrimonial de sangue, finanças transparentes e educação de filhos como flechas para o mundo.
+- [[cursos/a-base-de-tudo-pablo-marcal/00_INDICE_A_BASE_DE_TUDO|Grade Completa das 66 Sub-Aulas]]
 
-### 2. Intimidade & Sexualidade sem Culpa
-- Rompimento de bloqueios religiosos ou culturais na vida conjugal.
-- Construção de intimidade duradoura e conexão profunda.
-
-### 3. Prosperidade e Gestão do Lar
-- Tratamento da família como uma organização real: orçamento, metas financeiras, transparência absoluta.
-
-### 4. Filhos: Arqueiros e Flechas
-- Treinamento intencional dos filhos para lidar com o mundo real, empreender e governar.
+### 2. Poder Relacional e Conexões (*Networking Pro*)
+- Expansão externa de negócios, transbordo de valor, posicionamento de autoridade, ambiência de alta performance e formação de ecossistemas cooperativos.
+- [[cursos/networking-pro-pablo-marcal/00_INDICE_NETWORKING_PRO|Grade Completa das 32 Aulas]]
