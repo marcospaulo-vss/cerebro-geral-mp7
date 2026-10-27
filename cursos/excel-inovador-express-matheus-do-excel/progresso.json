@@ -7,6 +7,8 @@
   "total_gb": 10.9,
   "total_horas": 17.36,
   "canal_id": 3995640186,
-  "concluidos": [],
+  "concluidos": [
+    3
+  ],
   "em_andamento": null
 }
