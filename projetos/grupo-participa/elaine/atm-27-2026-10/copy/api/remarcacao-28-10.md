@@ -9,7 +9,7 @@ Plano: `planos/remarcacao-28-10.md`. Infobip, número de envio final 2976, categ
 
 ## RM1 · 🟠 Não inscritos (2.961) · botão: página
 
-Template: `sem_atm_27_2026_10_rm1_u1` · botão `https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip` · arte `rm1v1`
+Template: `sem_atm_27_2026_10_rm1_u1` · botão `https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip` · arte `rm1v2`
 
 ```
 Olá! Aqui é a Dra. Elaine Montenegro.
@@ -23,7 +23,7 @@ Para parar de receber mensagens, aperte Sair.
 
 ## RM1-I · 🟢 Inscritos (272) · botão: grupo
 
-Template: `sem_atm_27_2026_10_rm1i_u1` · botão `https://sndflw.com/i/sematmout2` · arte `rm1iv1`
+Template: `sem_atm_27_2026_10_rm1i_u1` · botão `https://sndflw.com/i/sematmout2` · arte `rm1iv2`
 
 ```
 Olá! Aqui é a Dra. Elaine Montenegro.
@@ -35,4 +35,4 @@ Confira mais informações abaixo.
 Para parar de receber mensagens, aperte Sair.
 ```
 
-Arte sugerida (a dor fica na arte, não no texto): "NOVA DATA · AMANHÃ, QUARTA 28/10 · 19H30" + "Mais um dia para descobrir quanto o inventário custaria para a sua família".
+Arte v2: só "NOVA DATA" no topo, 28/10 e "AMANHÃ · QUARTA · 19H30".

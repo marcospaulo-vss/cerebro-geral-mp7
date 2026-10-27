@@ -50,14 +50,14 @@ const pecas = [
   { id: 'sem_atm_27_gi3v3', k: 'JÁ COMEÇOU', h1: 'Comecei.', em: 'Estou te esperando na sala.', hora: '🔴 AO VIVO AGORA', cta: 'ENTRAR NA SALA AGORA', toque: GRUPO },
   { id: 'sem_atm_27_l2v3', k: 'JÁ COMEÇOU · AINDA DÁ TEMPO', h1: 'Ainda dá tempo de entrar.', em: 'Agora vem a parte que muda tudo.', hora: '🔴 AO VIVO AGORA', cta: 'ENTRAR NA SALA AGORA', toque: GRUPO },
 
-  // Remarcação (27/10, à tarde): a live passa para qua 28/10, 19h30. Data e hora uma vez só, "Mudei a data" no título.
+  // Remarcação (27/10, à tarde): a live passa para qua 28/10, 19h30. Data e hora uma vez só.
   // A foto de perfil traz "27/10" gravado: `data` cobre com uma faixa escura e escreve a data nova no mesmo lugar.
-  { id: 'sem_atm_27_rm1v1', data: '28/10', k: 'NOVA DATA', h1: 'Mudei a data.', em: 'Mais um dia para se preparar.', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: API },
-  { id: 'sem_atm_27_rm1iv1', data: '28/10', k: 'NOVA DATA', h1: 'Mudei a data.', em: 'Sua vaga continua garantida.', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA NO GRUPO', toque: API },
-  { id: 'sem_atm_27_garm1v1', data: '28/10', k: 'NOVA DATA', h1: 'Mudei a data.', em: 'Mais um dia para se inscrever.', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: GRUPO },
-  { id: 'sem_atm_27_girm1v1', data: '28/10', k: 'NOVA DATA', h1: 'Mudei a data.', em: 'Sua vaga continua garantida.', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Ative as notificações deste grupo' },
-  { id: 'sem_atm_27_girm2v1', data: '28/10', k: 'MANDE A SUA PERGUNTA', h1: 'Qual é a sua maior dúvida?', em: 'Amanhã eu respondo ao vivo.', hora: 'QUARTA · 19H30 · PELO ZOOM', cta: 'RESPONDA AQUI NO GRUPO', toque: 'Eu leio todas' },
-  { id: 'sem_atm_27_girm3v1', data: '28/10', k: 'ERA PARA SER AGORA', h1: 'Amanhã, neste horário,', em: 'eu abro a sala.', hora: 'QUARTA · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'Para hoje: anote os bens da sua família' },
+  // v2 (pedido do Marcos Paulo, 27/10 16h): só "Nova data" no topo, sem "Mudei a data" nem "Mais um dia…"; o grupo é fechado, então a peça das 17h chama para a enquete.
+  { id: 'sem_atm_27_rm1v2', data: '28/10', k: '', titulo: 'NOVA DATA', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: API },
+  { id: 'sem_atm_27_rm1iv2', data: '28/10', k: '', titulo: 'NOVA DATA', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA NO GRUPO', toque: API },
+  { id: 'sem_atm_27_garm1v2', data: '28/10', k: '', titulo: 'NOVA DATA', hora: 'AMANHÃ · QUARTA · 19H30', cta: INSC, toque: GRUPO },
+  { id: 'sem_atm_27_girm1v2', data: '28/10', k: '', titulo: 'NOVA DATA', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Ative as notificações deste grupo' },
+  { id: 'sem_atm_27_girm2v2', data: '28/10', k: 'ENQUETE', h1: 'Qual é a sua maior dúvida?', em: 'Amanhã eu respondo ao vivo.', hora: 'QUARTA · 19H30 · PELO ZOOM', cta: 'VOTE NA ENQUETE', toque: 'A enquete está logo abaixo ↓' },
 ];
 
 const fontes = `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">`;
@@ -76,6 +76,7 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:'DM Sans',sans-
 .cta{position:absolute;left:60px;right:60px;top:1203px;text-align:center;border-radius:999px;padding:24px 20px;
   background:linear-gradient(180deg,#FF8E1F,#E86F00);color:#fff;font-weight:800;font-size:44px;letter-spacing:.5px;
   box-shadow:0 12px 36px rgba(245,124,0,.55),inset 0 1px 0 rgba(255,255,255,.4)}
+.titulo{position:absolute;left:0;right:0;top:62px;text-align:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:120px;letter-spacing:4px;line-height:1;color:var(--l)}
 .tapa{position:absolute;left:110px;top:900px;width:860px;height:300px;border-radius:150px;background:#030303;filter:blur(18px)}
 .data{position:absolute;left:0;right:0;top:925px;text-align:center;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:200px;line-height:1;letter-spacing:2px;color:#fff;text-shadow:0 0 28px rgba(255,255,255,.75),0 0 8px rgba(255,255,255,.6)}
 .toque{position:absolute;left:0;right:0;top:1312px;text-align:center;font-size:22px;color:rgba(255,255,255,.75)}
@@ -83,7 +84,7 @@ html,body{width:1080px;height:1350px;overflow:hidden;font-family:'DM Sans',sans-
 <img class="foto" src="perfil_27-10.png">
 ${p.data ? `<div class="tapa"></div><div class="data">${p.data}</div>` : ''}
 <div class="k">${p.k}</div>
-<div class="h1">${p.h1}<br><em>${p.em}</em></div>
+${p.titulo ? `<div class="titulo">${p.titulo}</div>` : `<div class="h1">${p.h1}<br><em>${p.em}</em></div>`}
 <div class="hora">${p.hora}</div>
 <div class="cta">${p.cta}</div>
 <div class="toque">${p.toque}</div>

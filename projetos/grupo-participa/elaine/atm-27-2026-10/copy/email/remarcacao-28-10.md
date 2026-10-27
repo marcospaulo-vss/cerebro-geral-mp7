@@ -37,12 +37,9 @@ Botão: **Entrar no grupo dos inscritos** → `https://sndflw.com/i/sematmout2`
 ```
 %FIRSTNAME%, tudo certo com a sua inscrição. Só a data mudou.
 
-A Reunião com os Guardiões do Legado não acontece hoje. Ela passa para amanhã, quarta-feira, 28/10, às 19h30 (horário de Brasília), pelo Zoom. A sua vaga continua garantida e você não precisa fazer nada de novo.
+A Reunião com os Guardiões do Legado não acontece hoje. Ela passa para amanhã, quarta-feira, 28/10, às 19h30 (horário de Brasília), pelo Zoom. Mas fique tranquilo, a sua vaga continua garantida e você não precisa fazer nada de novo.
 
-Aproveite esse dia a mais para duas coisas:
-
-1. Anote os bens da sua família (imóveis, empresa, aplicações) e em nome de quem está cada um. Amanhã eu faço uma conta com você e esses números vão fazer diferença.
-2. Mande a sua pergunta no grupo dos inscritos. Eu separo as perguntas e respondo ao vivo.
+Aproveite esse dia a mais para anotar os bens da sua família (imóveis, empresa, aplicações) e em nome de quem está cada um. Amanhã eu faço uma conta com você e esses números vão fazer diferença.
 
 O link da sala chega no grupo pouco antes de começar. Se você ainda não está nele, entre agora:
 
