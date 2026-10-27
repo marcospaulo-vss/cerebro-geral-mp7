@@ -13,11 +13,12 @@ Decisão do Marcos Paulo em 27/10: volta a recuperação de grupo, **sem a seman
 
 | Data | API (Infobip 2976, Utilidade) | E-mail (AC) |
 |---|---|---|
-| Ter 27/10 | nada (live do ATM 2 no 2976) | 14h E1 · acesso ao grupo pendente |
-| **Qua 28/10** | 12h30 `pb_2026_11_rec_3c_d1` · ~R$ 225 | 9h E2 · falta um passo |
-| **Qui 29/10** | 12h30 `pb_2026_11_rec_3c_d2` · ~R$ 203 | 9h E3 · o link sai pelo grupo |
-| **Sex 30/10** | 12h30 `pb_2026_11_rec_3c_d3` · ~R$ 183 | 9h E4 · ainda falta você |
-| 31/10 a 07/11 | pausa (Black de 02 a 05/11) e medição | By the Way e reativação: a decidir |
+| Ter 27/10 | nada | 18h E1 · acesso ao grupo pendente |
+| Qua 28/10 | nada (live remarcada do ATM 2 no 2976) | 9h E2 · falta um passo |
+| **Qui 29/10** | 12h30 `pb_2026_11_rec_3c_d1` · ~R$ 225 | 9h E3 · o link sai pelo grupo |
+| **Sex 30/10** | 12h30 `pb_2026_11_rec_3c_d2` · ~R$ 203 | 9h E4 · ainda falta você |
+| **Sáb 31/10** | 12h30 `pb_2026_11_rec_3c_d3` · ~R$ 183 | nada |
+| 01 a 07/11 | pausa (Black de 02 a 05/11) e medição | By the Way e reativação: a decidir |
 | **Dom 08/11** | 10h `pb_2026_11_rec_ponte` (a criar) · ~R$ 165 | 10h E5 · ponte "amanhã começa" |
 
 API: ~R$ 775 nos 4 toques (R$ 0,07 por envio, base caindo ~10% por toque). Botão: `sndflw.com/i/patrimonio-brasil` (VIP) ou `sndflw.com/i/leLpKuo5JJnax63biG07` (GERAL); arte `pb_rec_grupo_mql` ou `pb_rec_grupo_geral`. Copies em [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo|API]] e [[projetos/grupo-participa/elaine/pb-2026-11/copy/email/recuperacao-grupo|e-mail]].
