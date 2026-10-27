@@ -10,5 +10,13 @@
   "concluidos": [
     3
   ],
-  "em_andamento": null
+  "em_andamento": {
+    "msg_id": 5,
+    "tag": "#A02",
+    "titulo": "Aula 1 - Identidade e Propósito",
+    "modulo": "Módulo 1 - Autoimagem",
+    "size_mb": 99.06,
+    "duration_min": 8.45,
+    "etapa": "✍️ Whisper Metal M1"
+  }
 }

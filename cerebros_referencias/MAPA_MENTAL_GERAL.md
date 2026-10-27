@@ -25,6 +25,8 @@ mindmap
       Especialistas Obsidian
     Tom e leitura
       Raian Santos
+    Planilhas e Dashboards
+      Matheus do Excel
 ```
 
 ## Cérebros
@@ -38,6 +40,7 @@ mindmap
 | Infraestrutura e automação N8N/WhatsApp | Luiz Eduardo Fonseca | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/luiz-eduardo-fonseca\|ficha]] |
 | Organizar o cofre | Especialistas Obsidian | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/especialistas-obsidian\|ficha]] |
 | Tom e leitura | Raian Santos | sem mapa (só livros) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/raian-santos\|ficha]] |
+| Automação em Excel e Dashboards | Matheus do Excel | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/matheus-do-excel\|ficha]] |
 
 ## Pontes entre os cérebros
 

@@ -26,7 +26,7 @@ status: em_processamento
 | :--- | :--- | :--- |
 | 🚀 **Tempo que Iniciou:** | **`27/10/2026 às 18:17:59`** | Início do pipeline autônomo local no Mac M1 |
 | 🎯 **Progresso Global:** | **`3.1%`** | **1 de 32 aulas concluídas** |
-| ⚡ **Atividade Atual:** | **`Aguardando próxima aula`** | Processamento streaming com descarte de mídia |
+| ⚡ **Atividade Atual:** | **`✍️ Whisper Metal M1 — #A02 Aula 1 - Identidade e Propósito`** | Processamento streaming com descarte de mídia |
 | 📦 **Volume de Mídia:** | **`3.28 GB`** | 100% do acervo audiovisual do curso |
 | 🕒 **Carga Horária Total:** | **`3 horas e 40 minutos`** | Duração total das 32 aulas |
 | 💾 **Armazenamento no Mac:** | **`0 GB de resíduo de vídeo`** | Descarte imediato do MP4 temporário após extração do áudio |
