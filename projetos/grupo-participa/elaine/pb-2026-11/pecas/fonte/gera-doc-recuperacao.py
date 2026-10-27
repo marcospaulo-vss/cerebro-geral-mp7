@@ -4,7 +4,8 @@ Ordem: dia a dia; em cada dia API, depois e-mail, depois grupo; em cada canal �
 Sai em HTML (o Drive converte em Google Doc e embute as imagens do gist).
 Uso: python3 -I gera-doc-recuperacao.py <manifesto.json> <previas.json> <saida.html>   (os dois JSON vêm do gera-regua-cpl.py e do monta-previas.py)"""
 import html, json, os, re, sys
-man, prev, saida = sys.argv[1:]
+man, prev, saida = sys.argv[1:4]
+SO_AQ = '--so-aquecimento' in sys.argv  # só a recuperação (lives e ponte), sem os CPLs: cabe no conector do Drive
 GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 YT = 'https://www.youtube.com/watch?v='
 G_VIP, G_GERAL = 'sndflw.com/i/patrimonio-brasil', 'sndflw.com/i/leLpKuo5JJnax63biG07'
@@ -57,8 +58,10 @@ for pid, mom in (('aq-g-semana', 'Mensagem da semana (agenda das lives)'), ('aq-
 # ---------- Aquecimento · Lives 2 a 4 (régua do ATM: fora → grupo, no grupo → live, ao vivo para todos)
 EM = {2: ('aq-live2-e3', 'aq-live2-e4'), 3: ('aq-live3-e5', 'aq-live3-e6'), 4: ('aq-live4-e7', 'aq-live4-e8')}
 OBS = {2: '', 3: ' · decidir se este dia tem API', 4: ' · data a confirmar pelo Arthur (colide com o replay da Black)'}
+VESPERA = {2: 'ter 27/10', 3: 'dom 01/11', 4: 'ter 03/11'}
 for n in (2, 3, 4):
     d, v, t = LIVES[n]; dia = d.split(',')[0][:3] + ' ' + d.split(', ')[1]
+    peca(VESPERA[n], '17:00', 'Grupo', NOGRUPO, f'Amanhã tem a Live {n}', objetivo='Véspera no grupo, com tema e link', link=YT + v, custo='R$ 0', pessoas='grupos MQL e GERAL', pendente='copy a escrever')
     peca(dia, '09:30', 'API', FORA, 'Recuperação: agenda das lives → grupo', objetivo='Quem ainda está fora entra no grupo do seu público (VIP ou GERAL)' + OBS[n],
          template='pb_2026_11_aq_agenda_v2 (A CRIAR: o aq_agenda tem a data da Live 1 fixa no texto)', link=f'{G_VIP} (MQL) · {G_GERAL} (GERAL)', custo=est(N_FORA), pessoas=f'~{N_FORA:,}'.replace(',', '.'),
          tipo='api', texto=AGENDA2.format(dia=d, tema=t), img=arte(f'pb_aq_agenda_escura_live{n}'), botoes=['Quero assistir', 'Sair'])
@@ -72,7 +75,6 @@ for n in (2, 3, 4):
         x = P[pid]
         peca(dia, hora, 'E-mail', TODOS, mom, objetivo='Levar à live (listas 667 no grupo, 668 fora MQL, 669 fora GERAL, refeitas com a base do dia)', link=YT + v, custo='R$ 0', pessoas='~10.100',
              tipo='email', texto=x['texto'], assunto=x.get('assunto'), pre=x.get('pre'), img=img_de(pid))
-    peca(dia, '17:00 (véspera)', 'Grupo', NOGRUPO, 'Amanhã tem live', objetivo='Véspera no grupo, com tema e link', link=YT + v, custo='R$ 0', pessoas='grupos MQL e GERAL', pendente='copy a escrever')
 peca('dom 08/11', '10:00', 'API', TODOS, 'Amanhã começa o Seminário', objetivo='Ponte para o CPL 1', template='a criar', link='[LINK_CPL1]', custo=est(N_TODOS), pessoas=f'~{N_TODOS:,}'.replace(',', '.'), pendente='template e copy a criar')
 peca('dom 08/11', '10:00', 'E-mail', TODOS, 'Amanhã começa o Seminário', objetivo='Ponte para o CPL 1', link='[LINK_CPL1]', custo='R$ 0', pessoas='~10.100', pendente='copy a escrever')
 peca('dom 08/11', '10:00', 'Grupo', NOGRUPO, 'Amanhã começa o Seminário', objetivo='Ponte para o CPL 1', link='—', custo='R$ 0', pessoas='grupos MQL e GERAL', pendente='copy a escrever')
@@ -94,17 +96,19 @@ for cod, m in M.items():
          link=m['botao'] or '—', custo=est(n) if canal == 'API' else 'R$ 0', pessoas=(f'~{n:,}'.replace(',', '.') if canal == 'API' else m['publico']),
          tipo=x['tipo'], texto=x['texto'], assunto=x.get('assunto'), pre=x.get('pre'), img=img_de(cod), botoes=[b['t'] for b in x.get('botoes', [])], grupo=x.get('grupo'))
 
+if SO_AQ: pecas = [p for p in pecas if p['dia'] not in DIAS.values()]
+
 # ---------- HTML
 def esc(s): return html.escape(s or '', quote=False)
 def md(s):  # negrito do e-mail (**x**) e do WhatsApp (*x*), quebras de linha
     s = esc(s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s); s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<b>\1</b>', s)
     return s.replace('\n', '<br>')
-T = '<table border="1" cellspacing="0" cellpadding="3" width="100%">'
-def ficha(linhas): return T + ''.join(f'<tr><td width="35%"><b>{esc(a)}</b></td><td>{b}</td></tr>' for a, b in linhas) + '</table>'
+T = '<table border="1">'
+def ficha(linhas): return T + ''.join(f'<tr><td><b>{esc(a)}</b></td><td>{b}</td></tr>' for a, b in linhas) + '</table>'
 def barra(t, cor='#1F5C4E'): return T + f'<tr><td bgcolor="{cor}"><font color="#ffffff"><b>{esc(t)}</b></font></td></tr></table>'
 def balao(miolo, fundo='#DCF8C6'):
-    return (T + f'<tr><td width="12%"></td><td bgcolor="{fundo}">{miolo}</td><td width="12%"></td></tr></table>')
+    return T + f'<tr><td bgcolor="{fundo}">{miolo}</td></tr></table>'
 def imagem(u, w=260): return f'<img src="{u}" width="{w}"><br>' if u else ''
 REV = (f'<p></p>{T}<tr><td>Revisão da Ana: ☐ Aprovado ☐ Aprovado com ajuste ☐ Não enviar<br>'
        'Ajuste / comentário: ______________________________________________</td></tr></table>')
@@ -145,11 +149,13 @@ api = [p for p in pecas if p['canal'] == 'API']
 def soma(lista): return sum(float(re.sub(r'[^\d,]', '', p['custo']).replace(',', '.') or 0) for p in lista if p['custo'].startswith(('R$', '~R$')))
 feito = soma([p for p in api if p.get('enviado')]); falta = soma([p for p in api if not p.get('enviado')])
 
+ESCOPO = 'semana de aquecimento (lives de 26/10 a 04/11) e ponte de 08/11' if SO_AQ else 'aquecimento (lives de 26/10 a 04/11) e aulas de 09, 10 e 11/11'
+PERIODO = 'de segunda 26/10 (Live 1) a domingo 08/11 (véspera do Seminário). As aulas de 09 a 11/11 têm documento próprio na pasta da régua' if SO_AQ else 'de segunda 26/10 (Live 1) a quarta 11/11 (CPL 3, abertura do carrinho)'
 h = ['<html><head><meta charset="utf-8"><title>MENSAGERIA DE RECUPERAÇÃO PARA REVISÃO · Patrimônio Brasil</title></head><body style="font-family:Arial">',
-     '<p><b>MENSAGERIA DE RECUPERAÇÃO PARA REVISÃO</b><br><b>Seminário Patrimônio Brasil · aquecimento (lives de 26/10 a 04/11) e aulas de 09, 10 e 11/11 · 19h30</b><br>Dra. Elaine Montenegro</p>',
+     f'<p><b>MENSAGERIA DE RECUPERAÇÃO PARA REVISÃO</b><br><b>Seminário Patrimônio Brasil · {ESCOPO} · 19h30</b><br>Dra. Elaine Montenegro</p>',
      f'<table><tr><td>{imagem(arte("pb_aq_agenda_escura_live2"), 220)}</td><td>{imagem(arte("pb_aq_live2_hoje"), 220)}</td></tr></table>',
      '<p><b>Para:</b> Ana Vieira (copy e aprovação da mensageria)<br><b>Preparado por:</b> Claude, a pedido do Marcos Paulo · 27/10/2026<br>'
-     '<b>Período:</b> de segunda 26/10 (Live 1) a quarta 11/11 (CPL 3, abertura do carrinho)<br>'
+     f'<b>Período:</b> {PERIODO}<br>'
      f'<b>Status: a Live 1 (26/10) já saiu (marcada ✅). Todo o resto aguarda a aprovação deste documento. Replay, treplay e fechamento entram depois.</b></p>',
      '<h1>1. Resumo em uma página</h1>',
      '<p>O que é: a mensageria de recuperação do Patrimônio Brasil em 3 canais. A lógica é a do ATM: quem está <b>fora do grupo</b> recebe o link do grupo do seu público (VIP ou GERAL), '
@@ -179,7 +185,7 @@ h.append('<h1>4. Pontos para a Ana decidir</h1><ul>'
          '<li>Recuperação de quem está fora do grupo nas Lives 2 a 4: o template <b>pb_2026_11_aq_agenda_v2</b> precisa ser criado (o atual tem a data da Live 1 fixa no texto).</li>'
          '<li>Falta 1 hora e ao vivo por API nas Lives 2 a 4: para todos (~R$ 665 cada) ou só para quem está no grupo (~R$ 440 cada).</li>'
          '<li>Live 3 (02/11): com ou sem API. Live 4: data a confirmar pelo Arthur.</li>'
-         '<li>CPLs: faltam os links da transmissão e do checkout, o valor do dia 11, o título exato do CPL 2 e os 6 templates dos CPLs (a submeter depois dos links).</li>'
+         + ('' if SO_AQ else '<li>CPLs: faltam os links da transmissão e do checkout, o valor do dia 11, o título exato do CPL 2 e os 6 templates dos CPLs (a submeter depois dos links).</li>') +
          '<li>Grupo: as mensagens de véspera das lives e a ponte de 08/11 ainda não têm copy.</li></ul>')
 h.append('<h1>5. Os envios, um a um</h1><p>Organizado por dia. Em cada dia, API, depois e-mail, depois grupo; em cada canal, primeiro 🟠 quem está fora do grupo, depois 🟢 quem está no grupo e por último ⚪ todos, em ordem de horário. Cada envio traz a ficha, a mensagem como chega e o campo de aprovação.</p>')
 for i, dia in enumerate(dias, 1):
