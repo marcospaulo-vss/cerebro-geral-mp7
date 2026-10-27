@@ -29,6 +29,27 @@ const pecas = [
   { id: 'sem_atm_27_gi1v2', k: 'GRUPO DOS INSCRITOS · É HOJE', h1: 'Hoje, 19h30.', em: 'O link da sala chega aqui.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'Ative as notificações deste grupo' },
   { id: 'sem_atm_27_gi2v2', k: 'A SALA ESTÁ ABERTA', h1: 'Entre agora e pegue', em: 'o seu lugar na primeira fila.', hora: 'COMEÇA ÀS 19H30', cta: SALA, toque: GRUPO },
   { id: 'sem_atm_27_gi3v2', k: 'AO VIVO AGORA', h1: 'Comecei.', em: 'Estou te esperando na sala.', hora: '🔴 AO VIVO AGORA', cta: 'ENTRAR NA SALA AGORA', toque: GRUPO },
+  { id: 'sem_atm_27_gi4v2', k: 'HOJE · 19H30 · O QUE VOCÊ LEVA', h1: 'A conta que quase ninguém faz.', em: 'Hoje eu faço com você.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'O link da sala chega aqui às 19h20' },
+  { id: 'sem_atm_27_gi5v2', k: 'HOJE · 19H30', h1: '"Isso é coisa de rico."', em: 'É exatamente o contrário.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'O link da sala chega aqui às 19h20' },
+  { id: 'sem_atm_27_gi6v2', k: 'FALTAM 30 MINUTOS', h1: 'O caso do Rafael,', em: 'do começo ao fim.', hora: 'COMEÇA ÀS 19H30', cta: 'O LINK CHEGA ÀS 19H20', toque: 'Fique por perto' },
+  // v3 · ajustes da Ana Vieira (27/10, 12h): a hora aparece uma vez só na arte, sem "grupo dos inscritos",
+  // frase sempre completa ("quase metade do patrimônio"), Rafael "do começo ao fim", ao vivo diz que já começou.
+  { id: 'sem_atm_27_h2v3', k: 'O CUSTO QUE NINGUÉM CALCULA', h1: 'De 20% a 40% do patrimônio.', em: 'É o que o inventário pode levar.', hora: 'HOJE · 19H30 · AO VIVO', cta: INSC, toque: API },
+  { id: 'sem_atm_27_f1v3', k: 'FALTA 1 HORA', h1: 'Quase metade do patrimônio.', em: 'O Rafael perdeu no inventário.', hora: 'ÀS 19H30 EU MOSTRO COMO EVITAR', cta: INSC, toque: API },
+  { id: 'sem_atm_27_f1iapiv3', k: 'FALTA 1 HORA', h1: 'Conheça o caso do Rafael', em: 'do começo ao fim.', hora: 'COMEÇA ÀS 19H30', cta: 'O LINK CHEGA NO GRUPO', toque: API },
+  { id: 'sem_atm_27_l1iapiv3', k: 'JÁ COMEÇOU', h1: 'Comecei.', em: 'Entre agora, estou te esperando.', hora: '🔴 AO VIVO AGORA', cta: 'PEGAR O LINK NO GRUPO', toque: API },
+  { id: 'sem_atm_27_l2iapiv3', k: 'JÁ COMEÇOU · AINDA DÁ TEMPO', h1: 'Ainda dá tempo de entrar.', em: 'Agora vem a parte que muda tudo.', hora: '🔴 AO VIVO AGORA', cta: 'PEGAR O LINK NO GRUPO', toque: API },
+  { id: 'sem_atm_27_ga6v3', k: 'É HOJE', h1: 'Seus filhos saberiam', em: 'onde está cada documento?', hora: 'HOJE · 19H30 · PELO ZOOM', cta: INSC, toque: GRUPO },
+  { id: 'sem_atm_27_ga7v3', k: 'OS TRÊS ENGANOS MAIS CAROS', h1: 'Testamento, doação, seguro.', em: 'Nenhum evita o inventário.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: INSC, toque: GRUPO },
+  { id: 'sem_atm_27_ga9v3', k: 'JÁ COMEÇOU', h1: 'Comecei.', em: 'Ainda dá tempo de entrar.', hora: '🔴 AO VIVO AGORA', cta: INSC, toque: GRUPO },
+  { id: 'sem_atm_27_gi1v3', k: 'É HOJE', h1: 'Hoje, 19h30.', em: 'O link da sala chega aqui.', hora: 'PELO ZOOM · AO VIVO', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'Ative as notificações deste grupo' },
+  { id: 'sem_atm_27_gi4v3', k: 'O QUE VOCÊ LEVA HOJE', h1: 'A conta que quase ninguém faz.', em: 'Hoje eu faço com você.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'O link da sala chega aqui, pouco antes de começar' },
+  { id: 'sem_atm_27_gi5v3', k: 'UM MITO QUE CUSTA CARO', h1: '"Isso é coisa de rico."', em: 'É exatamente o contrário.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'O link da sala chega aqui, pouco antes de começar' },
+  { id: 'sem_atm_27_f1iv3', k: 'FALTA 1 HORA', h1: 'Separe papel e caneta.', em: 'Às 19h30 eu abro a sala.', hora: 'PELO ZOOM · AO VIVO', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Fique por perto' },
+  { id: 'sem_atm_27_gi6v3', k: 'FALTAM 30 MINUTOS', h1: 'Conheça o caso do Rafael', em: 'do começo ao fim.', hora: 'COMEÇA ÀS 19H30', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Fique por perto' },
+  { id: 'sem_atm_27_gi3v3', k: 'JÁ COMEÇOU', h1: 'Comecei.', em: 'Estou te esperando na sala.', hora: '🔴 AO VIVO AGORA', cta: 'ENTRAR NA SALA AGORA', toque: GRUPO },
+  { id: 'sem_atm_27_l2v3', k: 'JÁ COMEÇOU · AINDA DÁ TEMPO', h1: 'Ainda dá tempo de entrar.', em: 'Agora vem a parte que muda tudo.', hora: '🔴 AO VIVO AGORA', cta: 'ENTRAR NA SALA AGORA', toque: GRUPO },
+
 ];
 
 const fontes = `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">`;
