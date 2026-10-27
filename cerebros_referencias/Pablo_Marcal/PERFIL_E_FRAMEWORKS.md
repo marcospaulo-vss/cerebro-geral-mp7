@@ -35,10 +35,12 @@ Mapa mental: [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL|Mapa Mental]] · fi
 
 ---
 
-## 🧭 Navegação Rápida
+## 🧭 Por Onde Começar
 
 | Objetivo | Recurso Recomendado |
 | :--- | :--- |
+| **Mapa Completo dos 12 Blocos e 66 Aulas** | [[cerebros_referencias/Pablo_Marcal/notas_curso/00-mapa-das-aulas\|00-mapa-das-aulas]] |
+| **Resumo Estruturado dos Módulos** | [[cerebros_referencias/Pablo_Marcal/notas_curso/resumo-dos-modulos\|resumo-dos-modulos]] |
 | **Grade de Blocos e Sub-Aulas** | [[cursos/a-base-de-tudo-pablo-marcal/00_INDICE_A_BASE_DE_TUDO\|00_INDICE_A_BASE_DE_TUDO (66 Sub-Aulas)]] |
 | **Cockpit de Processamento** | [[00_STATUS_PROCESSO_MARCAL\|Status do Pipeline]] |
 | **Mapa Mental Geral da Empresa** | [[cerebros_referencias/MAPA_MENTAL_GERAL\|Mapa Mental Geral MP7]] |
