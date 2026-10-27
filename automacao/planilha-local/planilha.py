@@ -5,6 +5,7 @@
 #      planilha.py gravar <id> "<Aba!A1:C2>" '<json [[...],[...]]>'
 #      planilha.py anexar <id> <Aba> '<json [[...]]>'
 #      planilha.py limpar <id> "<Aba!A1:C10>"
+#      planilha.py formatar <id> <Aba> '<json {"zerar","regras":[{r,fundo,cor,negrito,tam,mesclar,quebra,v,h,borda}],"alturas","larguras","congelar"}>'
 #      planilha.py pasta <idPastaPai> "<nome>"            (Drive: cria ou acha a pasta)
 #      planilha.py subir_url <idPasta> "<nome.jpg>" <url> (Drive: sobe o arquivo do link)
 # Config em ~/.config/planilha/ponte: 1ª linha a URL do app da web, 2ª a chave.
@@ -17,6 +18,7 @@ if op == "subir_url": p["pasta"], p["nome"], p["url"] = sid, sys.argv[3], sys.ar
 if op in ("ler", "formulas", "limpar", "gravar"): p["intervalo"] = sys.argv[3]
 if op == "gravar": p["valores"] = json.loads(sys.argv[4])
 if op == "anexar": p["aba"], p["valores"] = sys.argv[3], json.loads(sys.argv[4])
+if op == "formatar": p["aba"] = sys.argv[3]; p.update(json.loads(sys.argv[4]))
 req = urllib.request.Request(url, data=json.dumps(p).encode(), headers={"Content-Type": "application/json"})
 r = json.load(urllib.request.urlopen(req, timeout=120))
 print(json.dumps(r, ensure_ascii=False))

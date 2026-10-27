@@ -18,6 +18,27 @@ function doPost(e) {
     else if (p.op === 'gravar') { ss.getRange(p.intervalo).setValues(p.valores); r = p.valores.length; }
     else if (p.op === 'anexar') { var s = ss.getSheetByName(p.aba); p.valores.forEach(function (v) { s.appendRow(v); }); r = s.getLastRow(); }
     else if (p.op === 'limpar') { ss.getRange(p.intervalo).clearContent(); r = true; }
+    // Visual: zera o formato da aba e aplica faixas (cor, negrito, mesclar), alturas, larguras e congelar
+    else if (p.op === 'formatar') {
+      var s = ss.getSheetByName(p.aba);
+      if (p.zerar) { s.getRange(p.zerar).clearFormat().clearDataValidations(); s.getRange(p.zerar).breakApart(); }
+      (p.regras || []).forEach(function (f) {
+        var g = s.getRange(f.r);
+        if (f.mesclar) g.merge();
+        if (f.fundo) g.setBackground(f.fundo);
+        if (f.cor) g.setFontColor(f.cor);
+        if (f.negrito != null) g.setFontWeight(f.negrito ? 'bold' : 'normal');
+        if (f.tam) g.setFontSize(f.tam);
+        if (f.quebra) g.setWrap(true);
+        if (f.v) g.setVerticalAlignment(f.v);
+        if (f.h) g.setHorizontalAlignment(f.h);
+        if (f.borda) g.setBorder(true, true, true, true, true, true, f.borda, SpreadsheetApp.BorderStyle.SOLID);
+      });
+      (p.alturas || []).forEach(function (a) { s.setRowHeights(a[0], a[1], a[2]); });
+      (p.larguras || []).forEach(function (a) { s.setColumnWidth(a[0], a[1]); });
+      if (p.congelar != null) s.setFrozenRows(p.congelar);
+      r = true;
+    }
     else return saida({ ok: false, erro: 'op desconhecida: ' + p.op });
     SpreadsheetApp.flush();
     return saida({ ok: true, r: r });
