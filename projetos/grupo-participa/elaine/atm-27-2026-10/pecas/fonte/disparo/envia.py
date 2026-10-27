@@ -3,7 +3,8 @@ import json,os,sys,time,urllib.request
 key=os.environ["INFOBIP_API_KEY"]; base=os.environ["INFOBIP_BASE_URL"]
 tpl,img,bulk,lista=sys.argv[1:5]; urlvar=sys.argv[5] if len(sys.argv)>5 else None
 G="https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/"
-FROM="5521977052976"; TESTE=os.environ.get("TESTE_1203") or (open(os.path.expanduser("~/.config/infobip/teste_1203")).read().strip() if os.path.exists(os.path.expanduser("~/.config/infobip/teste_1203")) else None)  # número de teste do Marcos Paulo, fora do repo
+# Remetente: número da Dra. Elaine, com a foto dela (ordem do Marcos Paulo, 27/10 17h45). O 2976 é do Holding Brasil.
+FROM="5521999871864"; TESTE=os.environ.get("TESTE_1203") or (open(os.path.expanduser("~/.config/infobip/teste_1203")).read().strip() if os.path.exists(os.path.expanduser("~/.config/infobip/teste_1203")) else None)  # número de teste do Marcos Paulo, fora do repo
 if lista=="teste" and not TESTE: sys.exit("TESTE_1203 não definido: teste pulado")
 nums=[TESTE] if lista=="teste" else [l.strip() for l in open(lista) if l.strip()]
 def msg(n):
