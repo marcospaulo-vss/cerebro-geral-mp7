@@ -39,6 +39,11 @@ function doPost(e) {
       if (p.congelar != null) s.setFrozenRows(p.congelar);
       r = true;
     }
+    // Acesso total pela API do Sheets (serviço avançado "Google Sheets API" ligado no projeto):
+    // qualquer pedido do batchUpdate (formatos, validação, linhas, abas, mesclar, filtros, proteção, gráficos)
+    else if (p.op === 'lote') r = Sheets.Spreadsheets.batchUpdate({ requests: p.requests }, p.id);
+    else if (p.op === 'meta') r = Sheets.Spreadsheets.get(p.id, { fields: p.campos || 'sheets(properties,merges,conditionalFormats,protectedRanges)' });
+    else if (p.op === 'valores') r = Sheets.Spreadsheets.Values.batchUpdate({ valueInputOption: 'USER_ENTERED', data: p.dados }, p.id);
     else return saida({ ok: false, erro: 'op desconhecida: ' + p.op });
     SpreadsheetApp.flush();
     return saida({ ok: true, r: r });
