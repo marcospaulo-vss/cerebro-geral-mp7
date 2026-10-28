@@ -37,6 +37,7 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Disparar por API | [[empresa/departamentos/marketing/areas/mensageria/processos/disparar-por-api]] e o `playbook.md`, seções 5.6 e 7 |
 | Disparo pedido pelo Comercial | O `playbook.md` da Mensageria, seção 5.8, e o processo de disparo |
 | Montar régua de lançamento | `empresa/.../mensageria/processos/montar-regua-de-lancamento.md` |
+| Limite de e-mail do AC (900 mil/ciclo), uso por projeto |  [[mensageria/limite-email-activecampaign]] |
 | Número de envio e limites | O `playbook.md` da Mensageria, seção 5.6, e a seção `canais` do playbook do CRM |
 | Ficha, aprovação e agenda de disparos no CRM | A seção `modulo-disparos` e a `disparo-api` do playbook do CRM (`comercial_playbook_ler`) |
 | Regra, preço, limite, termo de uso ou erro da API oficial da Meta; API não oficial; plano e política da Unnichat | [[mensageria/dossie-whatsapp-meta-unnichat]] (conferir a data no cabeçalho e confirmar preço na Meta antes de usar) |
