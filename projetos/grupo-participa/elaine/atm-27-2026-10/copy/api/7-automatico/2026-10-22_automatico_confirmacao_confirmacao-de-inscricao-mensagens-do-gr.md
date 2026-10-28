@@ -18,8 +18,8 @@ atualizado: 2026-10-28
 | Status | ✅ ENVIADA |
 | Template | `insc_u1`, `insc_u2` |
 | Remetente | final 2976 |
-| Enviados | 1.395 |
-| Custo | R$69,75 |
+| Enviados | 1.401 |
+| Custo | R$70,05 |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
 | Copy no Google Docs | [abrir](https://docs.google.com/document/d/1MrOurx_ZEyNKNjKztaIcfApxmqQhDlWYy9xt1y4akHQ/edit) |
 | Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1PckHbw6Qv2mrnaLeooddpiV0aE0h3RbwmV1T16iBTPk) |

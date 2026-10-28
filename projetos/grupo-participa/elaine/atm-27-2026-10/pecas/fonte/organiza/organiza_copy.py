@@ -95,7 +95,9 @@ EQUIV_28 = {"GA10": "GA6", "GI10": "GI1", "GI11": "GI2", "GA11": "GA7", "GI12": 
 # ---------- fontes de e-mail ----------
 H = f"{C}/email/html"
 EMAIL_HTML = {"E1": "e1", "E2": "e2", "E3": "e3", "E4": "e4", "E5": "e5_v2", "E5-I": "e5i_v2", "E6": "e6_v2",
-              "E7-N": "e7n_v2", "E7-I": "e7i_v2", "E8": "e8_v2", "E-RM1": "erm1", "E-RM1-I": "erm1i"}
+              "E7-N": "e7n_v2", "E7-I": "e7i_v2", "E8": "e8_v2", "E-RM1": "erm1", "E-RM1-I": "erm1i",
+              # 28/10: a mesma copy aprovada pela Ana para 27/10 (o texto não cita data, só "hoje")
+              "E10": "e10", "E10-I": "e10i", "E11": "e11", "E12-N": "e12n", "E12-I": "e12i", "E13": "e13"}
 REAT = f"{C}/email/{ANT}/reativacao.md"; DV2 = f"{C}/email/{ANT}/dia-da-live-v2.md"
 def assuntos_email(cod):
     try:
@@ -189,7 +191,7 @@ def grupo():
             corpo = secao(RM, "Foto e descrição") if x[0] == "REMARCAÇÃO" else f"```\n{x[10]}\n```"
         elif cod in EQUIV_28:
             base27 = EQUIV_28[cod]
-            corpo = f"> Mesma copy do **{base27}** de 27/10 (abaixo). Antes de enviar, trocar \"terça, 27/10\" por \"quarta, 28/10\" e conferir o horário. Se a copy final mudar, ela entra aqui.\n\n{GRUPO_FONTE[base27]()}"
+            corpo = f"> Copy aprovada pela Ana para o **{base27}** de 27/10, sem nenhuma mudança: o texto não cita data (fala \"hoje\" e \"19h30\"). Só a arte mudou: a mesma, com 28/10.\n\n{re.sub(r'(?m)^Arte: `[^`]*`', f'Arte: `{d["arte"].removesuffix(".jpg")}`', GRUPO_FONTE[base27]())}"
         elif cod in GRUPO_FONTE: corpo = GRUPO_FONTE[cod]()
         elif cod == "GI18": corpo = "A escrever com o checkout do Arthur (Sessão de Viabilidade)."
         else: raise SystemExit(f"sem fonte: {cod}")
@@ -205,7 +207,7 @@ def indices():
     geral = [f"---\ntipo: indice\nprojeto: sem-atm-27-2026-10\natualizado: {HOJE}\n---\n",
              "# Copies do ATM 2 da Dra. Elaine · índice",
              "",
-             "No Drive: [00 · ÍNDICE POR ETAPA](https://docs.google.com/document/d/1BO1JHBx3UlTKh-lShWLbO53qnrBguLpPlwvEBLZzbS4/edit), na pasta [00 · POR ETAPA](https://drive.google.com/drive/folders/1ZekcKeOvVTXRVNpA-gMyMXEYxP3fLsB5) dentro de 01.4.1 - MENSAGERIA (um Google Doc por peça, mesma árvore daqui). Na planilha, a coluna COPY de cada linha abre o doc da peça.",
+             "No Drive: [00 · ÍNDICE POR ETAPA](https://docs.google.com/document/d/19b4URN7X7RhpYh2m6HkQ7iOJtzr-6JkCZuaKneVYuzs/edit), na pasta [00 · POR ETAPA](https://drive.google.com/drive/folders/1ZekcKeOvVTXRVNpA-gMyMXEYxP3fLsB5) dentro de 01.4.1 - MENSAGERIA (um Google Doc por peça, mesma árvore daqui). Na planilha, a coluna COPY de cada linha abre o doc da peça.",
              "",
              "Mesmo modelo da planilha de mensageria (abas API, E-MAIL e GRUPO): **canal → etapa → um arquivo por peça**, com o nome `data_hora_código_nome.md`. O código da peça (M1, H1-I, GA6, E-RM1…) é o mesmo da coluna PEÇA da planilha.",
              "",

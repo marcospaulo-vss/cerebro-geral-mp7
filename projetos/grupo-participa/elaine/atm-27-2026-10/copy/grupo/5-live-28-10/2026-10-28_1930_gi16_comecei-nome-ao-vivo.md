@@ -18,18 +18,24 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Agora: o caso do Rafael |
 | Formato | Imagem + texto + ação |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1XLW7IMiyh30v7rAEiklMlzVgJ9zFVSUCGJOCdwdD4rY/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1PuupHwKUOa3-kasr9sWnoXsjJEnoYyaTjGWz4d_u8Mo/edit) |
 | Linha na planilha | GRUPO, linha 62 |
 
 ## Copy
 
-> Mesma copy do **GI8** de 27/10 (abaixo). Antes de enviar, trocar "terça, 27/10" por "quarta, 28/10" e conferir o horário. Se a copy final mudar, ela entra aqui.
+> Copy aprovada pela Ana para o **GI8** de 27/10, sem nenhuma mudança: o texto não cita data (fala "hoje" e "19h30"). Só a arte mudou: a mesma, com 28/10.
 
-Arte: `gi3v2`
+Arte: `sem_atm_27_gi3v3_28`
 
 ```
 🔴 Comecei! Agora mesmo: o caso do Rafael e por que testamento, doação e seguro de vida não evitam o inventário. Entre agora: 👉 [LINK DA SALA]
 ```
+
+## Arte
+
+![sem_atm_27_gi3v3_28.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi3v3_28.jpg)
+
+`sem_atm_27_gi3v3_28.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi3v3_28.jpg)
 
 ## Observação
 

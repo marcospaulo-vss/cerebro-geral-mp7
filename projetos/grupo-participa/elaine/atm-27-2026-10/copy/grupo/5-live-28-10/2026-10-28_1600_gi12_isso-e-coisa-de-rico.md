@@ -18,14 +18,14 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Quem sofre é a família com 1 ou 2 imóveis |
 | Formato | Imagem + texto |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1XyXZXc5GLAGDWD81IKKy87Xe1FVeW68xDLoWrpjunv4/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1XdRdwjXCtY4wkTh5X97Uy4tpdlYzsiYH3XqtIc5hBVk/edit) |
 | Linha na planilha | GRUPO, linha 56 |
 
 ## Copy
 
-> Mesma copy do **GI4** de 27/10 (abaixo). Antes de enviar, trocar "terça, 27/10" por "quarta, 28/10" e conferir o horário. Se a copy final mudar, ela entra aqui.
+> Copy aprovada pela Ana para o **GI4** de 27/10, sem nenhuma mudança: o texto não cita data (fala "hoje" e "19h30"). Só a arte mudou: a mesma, com 28/10.
 
-Arte: `gi5v3`
+Arte: `sem_atm_27_gi5v3_28`
 
 ```
 Uma frase que eu ouço muito: *"Doutora, isso é coisa de rico. Eu só tenho a minha casa e um apartamento."*
@@ -38,6 +38,12 @@ Porque *imóvel não paga imposto. O que paga é dinheiro.* E quando o dinheiro 
 
 Hoje, às 19h30, eu mostro como evitar isso. Se esse é o seu caso, essa reunião foi feita para você.
 ```
+
+## Arte
+
+![sem_atm_27_gi5v3_28.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi5v3_28.jpg)
+
+`sem_atm_27_gi5v3_28.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi5v3_28.jpg)
 
 ## Observação
 

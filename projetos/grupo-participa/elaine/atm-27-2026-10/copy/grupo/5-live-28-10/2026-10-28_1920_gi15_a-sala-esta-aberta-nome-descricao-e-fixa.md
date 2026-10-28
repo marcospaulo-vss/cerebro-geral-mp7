@@ -18,18 +18,24 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Entre e pegue o seu lugar |
 | Formato | Imagem + texto + ação |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/18clSNbwvJRxQh9AcIpGBq95XFNdEO7N_9crn5nslMlI/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1yZaPolUIyen4LTHSh3DkGZ4_s4Qgta5t34FPhvY8Y8w/edit) |
 | Linha na planilha | GRUPO, linha 60 |
 
 ## Copy
 
-> Mesma copy do **GI7** de 27/10 (abaixo). Antes de enviar, trocar "terça, 27/10" por "quarta, 28/10" e conferir o horário. Se a copy final mudar, ela entra aqui.
+> Copy aprovada pela Ana para o **GI7** de 27/10, sem nenhuma mudança: o texto não cita data (fala "hoje" e "19h30"). Só a arte mudou: a mesma, com 28/10.
 
-Arte: `gi2v2`
+Arte: `sem_atm_27_gi2v2_28`
 
 ```
 A sala está aberta! 🔓 Entre agora e pegue o seu lugar: 👉 [LINK DA SALA] Eu começo pontualmente às 19h30 pelo caso do Rafael. É ele que explica todo o resto da noite, então não chegue atrasado.
 ```
+
+## Arte
+
+![sem_atm_27_gi2v2_28.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi2v2_28.jpg)
+
+`sem_atm_27_gi2v2_28.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi2v2_28.jpg)
 
 ## Observação
 

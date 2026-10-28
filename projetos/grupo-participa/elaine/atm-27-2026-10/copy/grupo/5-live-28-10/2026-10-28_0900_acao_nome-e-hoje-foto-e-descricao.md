@@ -29,7 +29,7 @@ Eu envio o link da sala somente aqui, pouco antes de começar. Ative as notifica
 
 Só eu e a minha equipe enviamos mensagens. Nunca pedimos senha, código, pagamento ou dados no privado. |
 | Formato | Ação (nome, foto e descrição) |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1_s1d7ootyA0hyXjaV8mQGcpr2kqo_2dHB9AAUjGfCDM/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1Zco1Pqfeb1PrdK4fvNcALO_JPW5N2OHewZOXam5CVZ8/edit) |
 | Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1og9hVk3N5BOQnyv6z7pHo4DVgDvXYmX9JkgPfc06fUk/edit) |
 | Linha na planilha | GRUPO, linha 52 |
 

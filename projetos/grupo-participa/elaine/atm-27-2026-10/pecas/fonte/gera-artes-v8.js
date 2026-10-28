@@ -65,6 +65,12 @@ const pecas = [
   { id: 'sem_atm_27_girm1v3', data: '28/10', k: 'NOVA DATA', kcor: '#111', h1: '', em: 'Sua vaga continua garantida.', hora: 'AMANHÃ · QUARTA · 19H30', cta: 'O LINK CHEGA AQUI NO GRUPO', toque: 'Ative as notificações deste grupo' },
 ];
 
+// Régua de grupo de qua 28/10 (live remarcada): as mesmas artes aprovadas pela Ana em 27/10, só com a data trocada para 28/10 (pedido do Marcos Paulo, 28/10).
+for (const b of ['ga6v3', 'gi1v3', 'gi4v3', 'ga7v3', 'gi5v3', 'ga8v2', 'f1iv3', 'gi6v3', 'gi2v2', 'ga9v3', 'gi3v3', 'l2v3']) {
+  const base = pecas.find(p => p.id === 'sem_atm_27_' + b);
+  pecas.push({ ...base, id: base.id + '_28', data: '28/10' });
+}
+
 const fontes = `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">`;
 const html = p => `<!doctype html><html><head><meta charset="utf-8">${fontes}<style>
 *{box-sizing:border-box;margin:0;padding:0}:root{--l:#F57C00}
