@@ -10,7 +10,7 @@ atualizado: 2026-10-27
 
 # 📚 Índice Geral de Aulas — Excel Inovador Express (Matheus do Excel)
 
-> **Status:** 🔄 Em Processamento Local (Whisper Metal M1 | Custo: R$ 0,00 e 0 tokens)  
+> **Status:** ✅ 100% Concluído e Transcrito Localmente (0 Tokens de IA) (Whisper Metal M1 | Custo: R$ 0,00 e 0 tokens)  
 > **Ficha Técnica do Curso:** [[cursos/excel-inovador-express-matheus-do-excel/CURSO|Ficha do Curso]]  
 > **Cérebro de Referência:** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]  
 > **Cockpit de Monitoramento:** [[00_STATUS_PROCESSO_EXCEL_INOVADOR|Cockpit em Tempo Real]] | [[00_DASHBOARD_MP7|Dashboard Geral MP7]]

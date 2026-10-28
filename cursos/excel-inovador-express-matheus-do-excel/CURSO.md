@@ -3,7 +3,7 @@ tipo: curso
 nome: Excel Inovador Express - Matheus do Excel
 origem: Telegram (Canal ID: 3995640186)
 recebido: 2026-10-27
-estado: em processamento (196 aulas catalogadas)
+estado: concluído (100% - 196 aulas transcritas)
 canal_id: 3995640186
 total_aulas: 196
 duracao_total_horas: 17.36
