@@ -64,7 +64,7 @@ Voltar: [índice geral](../README.md)
 
 | Etapa | Data e hora | Peça | Público | Status | Copy (GitHub) | Google Docs |
 |---|---|---|---|---|---|---|
-| 5 | 28/10 · 09:00 | Ações · nome ⏰ É HOJE, foto e descrição | 🟢 | ⏳ PENDENTE | [2026-10-28_0900_acao_nome-e-hoje-foto-e-descricao.md](5-live-28-10/2026-10-28_0900_acao_nome-e-hoje-foto-e-descricao.md) | [abrir](https://docs.google.com/document/d/1og9hVk3N5BOQnyv6z7pHo4DVgDvXYmX9JkgPfc06fUk/edit) |
+| 5 | 28/10 · 09:00 | Ações · nome ⏰ É HOJE, foto e descrição | 🟢 | ⏳ PENDENTE | [2026-10-28_0900_acao_nome-e-hoje-foto-e-descricao.md](5-live-28-10/2026-10-28_0900_acao_nome-e-hoje-foto-e-descricao.md) | [abrir](https://docs.google.com/document/d/1_s1d7ootyA0hyXjaV8mQGcpr2kqo_2dHB9AAUjGfCDM/edit) |
 | 5 | 28/10 · 09:00 | GA10 · É hoje | 🟠 | ⏳ PENDENTE | [2026-10-28_0900_ga10_e-hoje.md](5-live-28-10/2026-10-28_0900_ga10_e-hoje.md) | [abrir](https://docs.google.com/document/d/1s2X1lo7y14UDJBPxxnvDwHHTmnynCRdmJoETJ2pmOY4/edit) |
 | 5 | 28/10 · 09:05 | GI10 · É hoje | 🟢 | ⏳ PENDENTE | [2026-10-28_0905_gi10_e-hoje.md](5-live-28-10/2026-10-28_0905_gi10_e-hoje.md) | [abrir](https://docs.google.com/document/d/16k8pbzm_-i3HYm0MYEU6csL_0pQzjINn5Nr6_rRCWOg/edit) |
 | 5 | 28/10 · 12:00 | GI11 · O que você leva hoje | 🟢 | ⏳ PENDENTE | [2026-10-28_1200_gi11_o-que-voce-leva-hoje.md](5-live-28-10/2026-10-28_1200_gi11_o-que-voce-leva-hoje.md) | [abrir](https://docs.google.com/document/d/1CpmRt9Yby-G0LLP9s04Ml6IzftUlt4F4yWKfVQjtVts/edit) |

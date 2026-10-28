@@ -212,3 +212,4 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 - Planilha: a coluna COPY das abas API, E-MAIL e GRUPO abre o doc novo da peça (98 links). O doc antigo de revisão segue linkado dentro de cada arquivo do GitHub.
 - Geradores em `pecas/fonte/organiza/`.
 - Grupo de 28/10: os arquivos trazem a copy da peça equivalente de 27/10 com o aviso de trocar a data; artes de 28/10 ainda não definidas na planilha.
+- 28/10 ~10h · Grupo: foto do grupo dos inscritos para hoje (`copy/grupo/imagens/sem_atm_27_capa_hoje_28.jpg`, "É HOJE · 19H30 · 28/10", mesma base da capa NOVA DATA), nome `⏰ É HOJE 19H30 · Guardiões do Legado` e descrição nova. Na planilha (GRUPO linha 52), no arquivo `copy/grupo/5-live-28-10/…acao_nome-e-hoje…`, no doc da peça e a imagem solta na pasta 5 · LIVE 28-10 / GRUPO do Drive. A troca no grupo fica com o Marcos Paulo.
