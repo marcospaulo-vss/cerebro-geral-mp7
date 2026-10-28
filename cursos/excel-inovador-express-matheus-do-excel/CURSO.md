@@ -8,7 +8,7 @@ canal_id: 3995640186
 total_aulas: 196
 duracao_total_horas: 17.36
 tamanho_total_gb: 10.9
-atualizado: 2026-10-27
+atualizado: 2026-10-28
 ---
 
 # Excel Inovador Express — Matheus do Excel
@@ -63,3 +63,4 @@ Formação prática e acelerada de Excel do zero ao avançado, cobrindo automaç
 - **Transcrições das Aulas:** `cursos/excel-inovador-express-matheus-do-excel/transcricoes/`
 - **Dossiê Especialista:** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]
 - **Cockpit em Tempo Real:** [[00_STATUS_PROCESSO_EXCEL_INOVADOR|Status do Processo]]
+- **O que levar para o meu caso (Excel e Google Sheets):** [[cursos/excel-inovador-express-matheus-do-excel/notas/aplicacao-nos-projetos|Aplicação nos projetos]]
