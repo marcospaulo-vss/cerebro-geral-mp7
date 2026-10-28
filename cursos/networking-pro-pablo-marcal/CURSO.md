@@ -3,7 +3,7 @@ tipo: curso
 nome: Networking Pro - Pablo Marçal
 origem: Telegram (Canal ID: 2152086173)
 recebido: 2026-10-27
-estado: em processamento (32 aulas catalogadas)
+estado: concluído (100% - 32 aulas transcritas)
 canal_id: 2152086173
 total_aulas: 32
 duracao_total_horas: 3.67
