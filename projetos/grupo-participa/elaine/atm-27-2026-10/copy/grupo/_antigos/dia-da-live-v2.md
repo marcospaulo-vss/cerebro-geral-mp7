@@ -5,7 +5,7 @@ atualizado: 2026-10-27
 
 # Grupo · dia da live (27/10) · copy v2
 
-Pedido do Marcos Paulo em 27/10: trocar as copies genéricas por dor + motivo para entrar. Substitui o GA6 a GA9 de [[regua]]. Artes em `pecas/fonte/gera-artes-v8.js` (gist `sem_atm_27_<id>v2.jpg`). Documentos no Drive, pasta 04 · Dia do evento. Ações de nome, descrição e foto: aba GRUPO da planilha.
+Pedido do Marcos Paulo em 27/10: trocar as copies genéricas por dor + motivo para entrar. Substitui o GA6 a GA9 de `regua.md`. Artes em `pecas/fonte/gera-artes-v8.js` (gist `sem_atm_27_<id>v2.jpg`). Documentos no Drive, pasta 04 · Dia do evento. Ações de nome, descrição e foto: aba GRUPO da planilha.
 
 ## Grupos antigos (não inscritos) · link `atm1-grupo` · os grupos não são renomeados
 

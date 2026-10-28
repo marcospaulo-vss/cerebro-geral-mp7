@@ -46,4 +46,4 @@ A régua de hoje, já revisada pela Ana (v2 com os ajustes), com "quarta-feira, 
 - [ ] Templates `rm1_u1` e `rm1i_u1` na Meta desde ~16h50.
 - [ ] Aprovação da Ana nas copies; teste no 1203 antes da API.
 
-Copies: `copy/api/remarcacao-28-10.md`, `copy/email/remarcacao-28-10.md`, `copy/grupo/remarcacao-28-10.md`.
+Copies: uma por peça em `copy/<canal>/4-remarcacao/` (API, e-mail e grupo); índice em `copy/README.md`. Versão consolidada antiga: `copy/<canal>/_antigos/remarcacao-28-10.md`.

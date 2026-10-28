@@ -3,7 +3,7 @@ tipo: plano
 projeto: sem-atm-27-2026-10
 status: v2 · estratégia + todas as copies de 23 a 27/10 num arquivo só · versão média · API e e-mail configurados em 23/10
 atualizado: 2026-10-23
-fonte: projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10.md e dias/2026-10-21.md (o modelo); Infobip, templates do 2976 lidos em 23/10 (textos abaixo são os aprovados); ActiveCampaign, lista 640 lida em 23/10; copy/email/reativacao.md (E1 a E5)
+fonte: projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10.md e dias/2026-10-21.md (o modelo); Infobip, templates do 2976 lidos em 23/10 (textos abaixo são os aprovados); ActiveCampaign, lista 640 lida em 23/10; copy/email/_antigos/reativacao.md (E1 a E5; por peça em copy/email/1-reativacao/)
 ---
 
 # ATM 2 da Dra. Elaine · estratégia e copies de 23 a 27/10
