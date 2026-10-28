@@ -30,13 +30,13 @@ hora_grupo = lambda g: (p(f'%FIRSTNAME%, falta 1 hora para a live do Patrimônio
 aovivo = (p(f'%FIRSTNAME%, começou. Nós estamos ao vivo agora com {N3}.') + p(f'<b>Tema:</b> {TEMA}') + botao(LIVE, 'ENTRAR NA LIVE AGORA') +
           p(f'Se o botão não abrir, copie este link: {LIVE}'))
 pecas = {
- 'l2_e3_live': email('É hoje', 'A conversa que toda família adia.', 'pb_aq_live2_hoje_conv.jpg', 'LIVE 2 · HOJE, 19H30', 'Como falar de herança sem virar briga', hoje_live),
- 'l2_e3_grupo_mql': email('É hoje', 'Hoje, 19h30: como falar de herança sem virar briga.', 'pb_aq_live2_hoje_conv.jpg', 'LIVE 2 · HOJE, 19H30', 'O seu acesso ao grupo está pendente', hoje_grupo('mql')),
- 'l2_e3_grupo_geral': email('É hoje', 'Hoje, 19h30: como falar de herança sem virar briga.', 'pb_aq_live2_hoje_conv.jpg', 'LIVE 2 · HOJE, 19H30', 'O seu acesso ao grupo está pendente', hoje_grupo('geral')),
- 'l2_e4_live': email('Falta 1 hora', 'Às 19h30, ao vivo no YouTube.', 'pb_aq_live2_1hora_conv.jpg', 'FALTA 1 HORA', 'Às 19h30, ao vivo no YouTube', hora_live),
- 'l2_e4_grupo_mql': email('Falta 1 hora', 'Live às 19h30 com Deyse Engel Brandt, Anthony Sodré e Renan Martins.', 'pb_aq_live2_1hora_conv.jpg', 'FALTA 1 HORA', 'O seu acesso ao grupo ainda não foi concluído', hora_grupo('mql')),
- 'l2_e4_grupo_geral': email('Falta 1 hora', 'Live às 19h30 com Deyse Engel Brandt, Anthony Sodré e Renan Martins.', 'pb_aq_live2_1hora_conv.jpg', 'FALTA 1 HORA', 'O seu acesso ao grupo ainda não foi concluído', hora_grupo('geral')),
- 'l2_e5_aovivo': email('Ao vivo agora', 'Estamos ao vivo agora, no YouTube.', 'pb_aq_live2_aovivo_conv.jpg', 'AO VIVO AGORA', 'Começou: estamos ao vivo', aovivo),
+ 'l2_e3_live': email('É hoje', 'A conversa que toda família adia.', 'pb_aq_live2_hoje_conv2.jpg', 'LIVE 2 · HOJE, 19H30', 'Como falar de herança sem virar briga', hoje_live),
+ 'l2_e3_grupo_mql': email('É hoje', 'Hoje, 19h30: como falar de herança sem virar briga.', 'pb_aq_live2_hoje_conv2.jpg', 'LIVE 2 · HOJE, 19H30', 'O seu acesso ao grupo está pendente', hoje_grupo('mql')),
+ 'l2_e3_grupo_geral': email('É hoje', 'Hoje, 19h30: como falar de herança sem virar briga.', 'pb_aq_live2_hoje_conv2.jpg', 'LIVE 2 · HOJE, 19H30', 'O seu acesso ao grupo está pendente', hoje_grupo('geral')),
+ 'l2_e4_live': email('Falta 1 hora', 'Às 19h30, ao vivo no YouTube.', 'pb_aq_live2_1hora_conv2.jpg', 'FALTA 1 HORA', 'Às 19h30, ao vivo no YouTube', hora_live),
+ 'l2_e4_grupo_mql': email('Falta 1 hora', 'Live às 19h30 com Deyse Engel Brandt, Anthony Sodré e Renan Martins.', 'pb_aq_live2_1hora_conv2.jpg', 'FALTA 1 HORA', 'O seu acesso ao grupo ainda não foi concluído', hora_grupo('mql')),
+ 'l2_e4_grupo_geral': email('Falta 1 hora', 'Live às 19h30 com Deyse Engel Brandt, Anthony Sodré e Renan Martins.', 'pb_aq_live2_1hora_conv2.jpg', 'FALTA 1 HORA', 'O seu acesso ao grupo ainda não foi concluído', hora_grupo('geral')),
+ 'l2_e5_aovivo': email('Ao vivo agora', 'Estamos ao vivo agora, no YouTube.', 'pb_aq_live2_aovivo_conv2.jpg', 'AO VIVO AGORA', 'Começou: estamos ao vivo', aovivo),
 }
 for nome, html in pecas.items():
     open(os.path.join(out, nome + '.html'), 'w').write(html); print(nome)

@@ -1,6 +1,6 @@
 """API do dia de live do PB (Lives 2 a 4) pelo 2976, com os nomes de quem está na live (orientação da Ana Vieira, 28/10).
 hoje e 1hora: no grupo → live_hoje / live_1hora (botão = live) · fora VIP e fora GERAL → live_grupo_hoje / live_grupo_1hora (botão = grupo do público).
-aovivo: todos → live_aovivo (botão = live). Um bulkId por público. Arte: pb_aq_live<n>_<momento>_conv.jpg no gist.
+aovivo: todos → live_aovivo (botão = live). Um bulkId por público. Arte: pb_aq_live<n>_<momento>_conv2.jpg no gist.
 Listas: infobip_<publico>.csv do segmenta-aquecimento.py (fora do git); na hora tira de novo quem pediu para sair. O 1203 vai junto no envio.
 Uso: python3 -I envia-live-convidados.py <pasta> <live> <hoje|1hora|aovivo> --teste [no-grupo|fora-mql|fora-geral] | --contar | --envio"""
 import csv, json, os, sys, time, urllib.request
@@ -13,7 +13,7 @@ LIVES = {'2': ('quarta, 28/10', 'c_mM1GfBEcg', 'Deyse Engel Brandt, Anthony Sodr
 DIA, VIDEO, NOMES, TEMA = LIVES[live]
 GRUPO = {'fora-mql': 'patrimonio-brasil', 'fora-geral': 'leLpKuo5JJnax63biG07'}
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json'}
-img = GIST + f'pb_aq_live{live}_{peca}_conv.jpg'
+img = GIST + f'pb_aq_live{live}_{peca}_conv2.jpg'
 
 def conf(pub, nome):
     """template, variáveis do corpo e fim do link do botão para cada público"""

@@ -108,7 +108,7 @@ def monta():
                     ('18:30', 'Falta 1 hora → grupo VIP · acesso não concluído', '1hora', '🟠 Fora do grupo VIP (MQL)', 'pb_2026_11_live_grupo_1hora', 'AQ-LIVE2-A2G-1H', VIP, '🔗 grupo VIP'),
                     ('18:30', 'Falta 1 hora → grupo GERAL · acesso não concluído', '1hora', '🟠 Fora do grupo GERAL (não MQL)', 'pb_2026_11_live_grupo_1hora', 'AQ-LIVE2-A2G-1H', GERAL, '🔗 grupo GERAL'),
                     ('19:30', f'Ao vivo → live · {nomes}', 'aovivo', '🟢🟠 ' + TODOS, 'pb_2026_11_live_aovivo', 'AQ-LIVE2-A2-AV', yt + YT[2], '🔗 live')):
-                add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv', obs='Arte com as fotos de Deyse, Dra. Elaine, Anthony e Renan · teste no 1203 antes')
+                add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv2', obs='Arte com as fotos de Deyse, Dra. Elaine, Anthony e Renan · teste no 1203 antes')
             continue
         for hora, peca, m in (('09:30', 'É hoje → live', 'hoje'), ('18:30', 'Falta 1 hora → live', '1hora'), ('19:30', 'Estamos ao vivo → live', 'aovivo')):
             add(f'LIVE {n}', d, hora, peca, yt + YT[n], '🔗 live', '🟢🟠 ' + TODOS, doc(f'AQ-LIVE{n}-A{n}'), 'PENDENTE', 'pb_2026_11_aq_live_v2', arte=f'pb_aq_live{n}_{m}_esp',
