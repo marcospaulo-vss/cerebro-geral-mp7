@@ -8,7 +8,7 @@ const fs = require('fs'), path = require('path'), { execFileSync } = require('ch
 const [saida, live, momento, ...pessoas] = process.argv.slice(2);
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const base = path.resolve(__dirname, '../../../referencias/marca-pb/criativo-especialistas.png');
-const id = `pb_aq_live${live}_${momento}_conv3`;  // v3 (28/10 15h45): clean; nome novo para não pegar cache do gist e do WhatsApp
+const id = `pb_aq_live${live}_${momento}_conv4`;  // v4 (28/10 15h55): clean, só quem está na live (3 pessoas, maiores); nome novo para não pegar cache do gist e do WhatsApp
 const temas = {
   '2': 'Como falar de <em>herança</em> com a família sem virar briga?',
   '3': 'Testamento, doação ou seguro de vida evitam o <em>inventário</em>?',
@@ -18,13 +18,13 @@ const linha = { hoje: 'HOJE · 19H30 · AO VIVO NO YOUTUBE', '1hora': 'FALTA 1 H
 const aovivo = momento === 'aovivo';
 fs.mkdirSync(saida, { recursive: true });
 fs.copyFileSync(base, path.join(saida, 'base.png'));
-const W = 310, PASSO = 240, n = pessoas.length, x0 = Math.round((1080 - (W + (n - 1) * PASSO)) / 2);
+const n = pessoas.length, W = n <= 3 ? 380 : 310, PASSO = n <= 3 ? 330 : 240, x0 = Math.round((1080 - (W + (n - 1) * PASSO)) / 2);
 const fotos = pessoas.map((p, i) => {
   const [arq, nome, zoom = '1', desce] = p.split('=');
   const partes = nome.split(' '), k = nome.startsWith('Dra.') ? 2 : 1;
   const f = `p${i}${path.extname(arq)}`; fs.copyFileSync(arq, path.join(saida, f));
   const z = parseFloat(zoom);
-  return `<div class="p" style="left:${x0 + i * PASSO}px;z-index:${i === 1 || i === 2 ? 3 : 2}"><div class="ft"><img src="${f}" style="width:${z * 100}%;left:${-(z - 1) * 50}%;${desce === undefined ? 'bottom:0' : `top:${desce}px`}"></div></div>
+  return `<div class="p" style="left:${x0 + i * PASSO}px;z-index:${n === 3 ? (i === 1 ? 3 : 2) : (i === 1 || i === 2 ? 3 : 2)}"><div class="ft"><img src="${f}" style="width:${z * 100}%;left:${-(z - 1) * 50}%;${desce === undefined ? 'bottom:0' : `top:${desce}px`}"></div></div>
 <div class="nm" style="left:${x0 + i * PASSO - 20}px"><b>${partes.slice(0, k).join(' ')}</b>${partes.slice(k).join(' ')}</div>`;
 }).join('');
 
