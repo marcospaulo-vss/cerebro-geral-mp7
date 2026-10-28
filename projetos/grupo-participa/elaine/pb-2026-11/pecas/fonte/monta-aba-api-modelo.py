@@ -114,7 +114,7 @@ def monta():
                 pubid = 'no-grupo' if pub.startswith('🟢 ') else 'fora-mql' if 'VIP' in pub else 'fora-geral' if 'GERAL' in pub else 'todos'
                 feito = ENVIADOS_L2.get((m, pubid))
                 add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'ENVIADA' if feito else 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv4',
-                    bulk=f'pb-2026-11-live2-{m}-{pubid}' if feito else None, fixo=feito, real=feito and REAL_L2[m], teste='SIM' if feito else '', obs='Arte com Deyse, Anthony e Renan · teste no 1203 às 15h52' if feito else 'Arte com Deyse, Anthony e Renan · teste no 1203 15 min antes')
+                    bulk=f'pb-2026-11-live2-{m}-{pubid}' if feito else None, fixo=feito, real=feito and REAL_L2[m], teste='SIM' if feito else '', obs='Arte com Deyse, Anthony e Renan · teste no 1203 às 15h52' if feito else ('⏳ AGUARDA SUA AUTORIZAÇÃO · teste no 1203 às ' + ('18h15' if m == '1hora' else '19h15') + ' · ' + ('~R$ 796 os 3 públicos' if m == '1hora' else '~R$ 796')))
             continue
         for hora, peca, m in (('09:30', 'É hoje → live', 'hoje'), ('18:30', 'Falta 1 hora → live', '1hora'), ('19:30', 'Estamos ao vivo → live', 'aovivo')):
             add(f'LIVE {n}', d, hora, peca, yt + YT[n], '🔗 live', '🟢🟠 ' + TODOS, doc(f'AQ-LIVE{n}-A{n}'), 'PENDENTE', 'pb_2026_11_aq_live_v2', arte=f'pb_aq_live{n}_{m}_esp',

@@ -160,7 +160,7 @@ def email():
             if p['fase'] == 'AQUECIMENTO' and p['peca'].count(' · ') >= 4: pp = p['peca'].split(' · ')[-1][0].upper() + p['peca'].split(' · ')[-1][1:]
             hora = '16:30' if ' tarde ' in p['peca'] else hh(p['hora'])
             a.linha([p['fase'], p['data'] + '/2026', hora, p['peca'].replace('`', ''), p['botao'] if p['botao'].startswith('[') else '', pp, doc(p['codigo']), '', '', 'PENDENTE',
-                     '', '', '', '', '', '', '', '', '', 'DISPARO', ass, pre, '', p['ideia'], obs(p)])
+                     '', '', '', '', '', '', '', '', '', 'DISPARO', ass, pre, '', p['ideia'], '⛔ BLOQUEADO NO AC: revisão da importação de hoje parou as campanhas 3744 a 3746 (0 enviados) · reenvio assim que o AC liberar' if p['codigo'].startswith('AQ-LIVE2') else obs(p)])
     fim = len(a.L)
     a.total(['TOTAL REALIZADO', '', '', 'Só as linhas ENVIADA', '', '', '', '', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";K1:K{fim})', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";N1:N{fim})', '', f'=SUMIF(J1:J{fim};"ENVIADA";P1:P{fim})'])
     a.L[2][0] = f'="📧 E-MAILS ENVIADOS ATÉ AGORA: "&TEXT(K{len(a.L)};"#,##0")&"   ·   PEÇAS: "&COUNTIF(J1:J{fim};"ENVIADA")&" enviadas, "&COUNTIF(J1:J{fim};"PENDENTE")&" pendentes"'
@@ -232,9 +232,12 @@ def agenda():
               ('2026-10-27 18:10', 'API', 'Recuperação com a arte dos especialistas (VIP 1.094 + GERAL 2.069)', 'FEITO', 'Claude', 'R$ 221,41', 'Teste no 1203 às 17h55')]:
         a.linha(r)
     a.secao('🟡 MARCADO OU PENDENTE')
-    for r in [('2026-10-28 09:30', 'API', 'Live 2 · é hoje (arte dos especialistas)', 'PENDENTE', 'Claude', '~R$ 670', 'Arte precisa subir no gist'),
-              ('2026-10-28 18:30', 'API + e-mail', 'Live 2 · falta 1 hora', 'PENDENTE', 'Claude', '~R$ 670', ''),
-              ('2026-10-28 19:30', 'API + e-mail', 'Live 2 · ao vivo', 'PENDENTE', 'Claude', '~R$ 670', ''),
+    for r in [('2026-10-28 15:55', 'API', 'Live 2 · é hoje (no grupo 7.753 → live · fora VIP 1.164 e fora GERAL 2.458 → grupo)', 'FEITO', 'Claude', '~R$ 796', '11.375 aceitos, 0 rejeitados · teste no 1203 às 15h52'),
+              ('2026-10-28 tarde', 'E-mail', 'Live 2 · é hoje (E3, E3G)', 'BLOQUEADO', 'AC', 'R$ 0', 'AC parou as campanhas (revisão da importação de hoje) · reenviar quando liberar'),
+              ('2026-10-28 18:30', 'API', 'Live 2 · falta 1 hora (no grupo → live · fora VIP/GERAL → grupo)', 'AGUARDA OK', 'Claude', '~R$ 796', 'Teste no 1203 às 18h15 · precisa da autorização do Marcos Paulo'),
+              ('2026-10-28 18:30', 'E-mail', 'Live 2 · falta 1 hora (E4, E4G)', 'BLOQUEADO', 'AC', 'R$ 0', 'Depende do AC liberar'),
+              ('2026-10-28 19:30', 'API', 'Live 2 · ao vivo (todos → live)', 'AGUARDA OK', 'Claude', '~R$ 796', 'Teste no 1203 às 19h15 · precisa da autorização do Marcos Paulo'),
+              ('2026-10-28 19:30', 'E-mail', 'Live 2 · ao vivo (E5)', 'BLOQUEADO', 'AC', 'R$ 0', 'Depende do AC liberar'),
               ('2026-10-28 a 30/10 12:30', 'API', 'Recuperação 3 ao cubo (d1 a d3)', 'PENDENTE', 'Claude', '~R$ 220 por dia', 'Aguarda ok do Arthur'),
               ('2026-10-28 a 30/10 09:00', 'E-mail', 'Recuperação E2 a E4', 'PENDENTE', 'Claude', 'R$ 0', ''),
               ('2026-11-02 / 04', 'API + e-mail', 'Lives 3 e 4 (é hoje, falta 1 hora, ao vivo)', 'PENDENTE', 'Claude', '~R$ 670 por toque', 'Artes a gerar'),
