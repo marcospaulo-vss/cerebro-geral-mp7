@@ -2,45 +2,26 @@
 tipo: framework
 especialista: Matheus do Excel
 curso: Excel Inovador Express
-modulo: "03 / 06 / 12 - Atalhos e Velocidade"
-atualizado: 2026-10-27
+modulos: "03, 06, 07, 12"
+atualizado: 2026-10-28
 ---
 
-# Framework 01: Mentalidade de Automação, Tecla Alt e Atalhos de Velocidade
+# Framework 01: velocidade e base bem montada desde a primeira célula
 
-> **Cérebro de Referência:** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]  
-> **Curso:** [[cursos/excel-inovador-express-matheus-do-excel/CURSO|Excel Inovador Express]] | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR|Índice de Aulas]]
+Volta para o [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|dossiê]]. Detalhe nas notas dos módulos [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-03-primeiros-passos|03]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-06-preenchimento-automatico|06]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-07-construcao-do-projeto|07]] e [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-12-tecla-alt|12]].
 
----
+## A ideia
+Quem digita, formata e navega pelo teclado e deixa o Excel completar padrões gasta minutos onde outros gastam horas. Mas velocidade só vale se a base nasce certa.
 
-## 🎯 Conceito Central
-O uso contínuo do mouse no Excel é o maior gargalo de produtividade de analistas e gestores. A mentalidade inovadora foca no domínio das teclas de navegação, combinações de `Ctrl` para seleção em lote e no uso do menu sequencial acionado pela tecla `Alt`, permitindo operar qualquer comando da faixa de opções em frações de segundo.
+## Regras
+1. **Formate antes de digitar.** Coluna inteira já em data, moeda ou contábil. Nunca digite "R$" ou espaços à mão; para afastar texto da borda, Aumentar Recuo.
+2. **Não mescle células em base de dados.** Use `Ctrl+1` > Alinhamento > Centralizar seleção: mesmo visual, sem quebrar filtro, cópia e classificação.
+3. **Navegue sem mouse:** `Tab` anda, `Ctrl+seta` pula até o fim, `Ctrl+Shift+seta` seleciona, `Ctrl+D` repete para baixo, Caixa de Nome vai direto (ex.: S300).
+4. **Dê dois exemplos e arraste.** A alça aprende o passo (pares, de 15 em 15 min). Data: botão de opções pula fim de semana, salta mês ou ano.
+5. **`Ctrl+E` (Preenchimento Relâmpago)** separa e junta texto por exemplo. O resultado é fixo: se a origem muda, refaça ou use fórmula.
+6. **Tecla `Alt`:** aperte e leia as letras na tela. Vale decorar quatro: `Alt, C, V, V` (colar valores), `Alt, C, O, T` (autoajustar colunas), `Alt, S, C` (texto para colunas) e `Alt + =` (soma). As letras mudam com o idioma.
+7. **Proteja o trabalho:** AutoRecuperação a cada 1 minuto (Arquivo > Opções > Salvar). Excluir planilha no Excel não tem volta.
+8. **Barra de Acesso Rápido** com os comandos que você mais usa de várias guias.
 
-## 🔑 Pilares Operacionais
-
-1. **O Assistente `Alt`:**
-   - Pressionar a tecla `Alt` ativa as letras mnemônicas de cada guia e comando do Excel.
-   - Criar memória muscular para sequências rotineiras (ex: formatar números, inserir tabelas, ajustar largura de colunas).
-
-2. **Navegação Cirúrgica com `Ctrl` e `Shift`:**
-   - `Ctrl + Setas`: Navegação instantânea até a última célula preenchida da base.
-   - `Ctrl + Shift + Setas`: Seleção em bloco de tabelas com milhares de linhas sem rolagem manual.
-   - `Ctrl + D` e `Ctrl + R`: Preenchimento para baixo e para a direita instantâneo.
-
-3. **Preenchimento Relâmpago (`Ctrl + E`):**
-   - Reconhecimento de padrões para separar nomes, códigos, extrair domínios e formatar CPFs sem necessidade de fórmulas complexas.
-
----
-
-## 🚦 Fluxo de Aceleração de Rotinas
-
-```mermaid
-flowchart LR
-    A["Entrada na Base<br>(Ctrl + Home)"] --> B["Seleção em Lote<br>(Ctrl + Shift + Setas)"]
-    B --> C["Ação via Teclado<br>(Sequências de Alt)"]
-    C --> D["Preenchimento em Escala<br>(Ctrl + Enter / Ctrl + E)"]
-    style A fill:#2563eb,stroke:#3b82f6,color:#fff
-    style B fill:#059669,stroke:#10b981,color:#fff
-    style C fill:#d97706,stroke:#f59e0b,color:#fff
-    style D fill:#7c3aed,stroke:#8b5cf6,color:#fff
-```
+## Nos meus projetos
+- Planilha nova de mensageria: formatar colunas de data e hora antes de colar os envios; nada de célula mesclada nas seções (centralizar seleção no título).

@@ -12,59 +12,12 @@ Levantamento do curso cruzado com os meus projetos (mensageria dos eventos, pain
 
 - 196 vídeos, mas 18 aulas aparecem duas vezes (versão com e sem acento, módulos 03 a 13). São **178 aulas diferentes**.
 - O pacote de planilhas de apoio (`#Doc001`) **não está no Mac**: a pasta `materiais/` está vazia. As aulas dependem dessas planilhas para praticar.
-- O curso é 100% Excel. Nada de Google Sheets. A coluna "Sheets" abaixo é minha conferência.
+- O curso é 100% Excel. Nada de Google Sheets; a comparação é conferência nossa.
 - Não cobre: funções de data (HOJE, DIATRABALHO, DATADIF), Power Query, LET/LAMBDA, PROCX avançado (busca reversa, curinga). Fica para outra fonte.
 
-## Catálogo: função, para que serve e se funciona no Sheets
+## Catálogo de funções e o que muda no Sheets
 
-Fórmulas em pt-BR usam `;` e vírgula decimal, nos dois programas. O Sheets também aceita o nome em inglês.
-
-✅ igual · 🟡 existe com diferença · ❌ não existe no Sheets
-
-### Fórmulas e funções
-
-| Grupo | Funções (aulas) | Sheets |
-|---|---|---|
-| Base | Referência relativa, mista e absoluta `$A$1` (F085); porcentagem (F086); nomes de intervalo e gerenciador de nomes (F087–F088) | ✅ |
-| Matemática | SOMA, MULT, MÉDIA, MÁXIMO, MÍNIMO, MAIOR, MENOR (F092–F099); ARRED, INT, TRUNCAR (F112–F113); ALEATÓRIO, ALEATÓRIOENTRE (F091) | ✅ |
-| Lógica | SE, SE composto, E, OU e combinações (F100–F105); SEERRO (F110) | ✅ |
-| Contagem e soma com critério | CONT.VALORES/CONT.NÚM (F106), CONT.SE, CONT.SES, SOMASE, SOMASES, MÉDIASE, MÉDIASES, SOMARPRODUTO (F114–F121); ORDEM (F111) | ✅ |
-| Busca | PROCV exata e aproximada (F122–F125), PROCH (F126), CORRESP, ÍNDICE, ÍNDICE+CORRESP (F127–F129) | ✅ |
-| Busca dinâmica | INDIRETO (F130–F132), DESLOC (F133), TRANSPOR (F109) | ✅ (INDIRETO em lista suspensa: 🟡, ver abaixo) |
-| Entre abas | Cálculo em outra planilha (F107) | ✅ |
-| | Referência 3D `=SOMA(Jan:Dez!B2)` (F108) | ❌ (somar aba por aba) |
-| Texto | ARRUMAR, NÚM.CARACT, PROCURAR, LOCALIZAR, ESQUERDA, DIREITA, EXT.TEXTO, CONCATENAR, TEXTO, FORMULATEXTO, MUDAR, SUBSTITUIR (F135–F146) | ✅ |
-| Office 365 (matriz dinâmica) | ÚNICO, CLASSIFICAR, FILTRO com 1 ou mais critérios, PROCX (F147–F156) | ✅ (no Sheets sempre foram dinâmicas; PROCX = XLOOKUP) |
-
-### Recursos (sem fórmula)
-
-| Recurso (aulas) | Sheets |
-|---|---|
-| Filtro, filtro por cor, classificar (F045–F051) | ✅ (também "visualizações de filtro", uma por pessoa) |
-| Filtro avançado (F052) | 🟡 use FILTRO ou CONSULTA (QUERY) |
-| Validação de dados, lista suspensa (F056–F057, F076–F079) | ✅ (chips coloridos por opção) |
-| Lista suspensa dependente com INDIRETO (F131–F132, F134) | 🟡 a lista precisa vir de um intervalo; monta-se uma coluna auxiliar com FILTRO |
-| Circular dados inválidos (F058) | ❌ (o Sheets marca com triângulo vermelho) |
-| Texto para colunas (F060) | ✅ "Dividir texto em colunas" ou DIVIDIR |
-| Remover duplicatas (F061) | ✅ "Limpeza de dados > Remover cópias" |
-| Congelar painéis, ocultar linhas e colunas (F053–F055) | ✅ |
-| Proteger planilha, intervalos editáveis, pasta de trabalho (F062–F066) | ✅ "Proteger páginas e intervalos" (por pessoa, não por senha) |
-| Proteger o arquivo com senha (F067) | ❌ (controle é o compartilhamento) |
-| Formatar como Tabela, totais (F070–F075) | ✅ "Converter em tabela" |
-| Formato personalizado de CPF e celular (F080–F081) | ✅ "Formato de número personalizado" |
-| Preenchimento automático, listas personalizadas, preenchimento relâmpago (F034–F039) | 🟡 preenchimento sim; listas personalizadas não; relâmpago vira "Preenchimento inteligente" |
-| Colar especial (F029–F031) | 🟡 só valores, só formato, transposto; sem colar com operação |
-| Atalhos com Alt (F068–F069) | 🟡 outros atalhos (Ctrl + / mostra a lista) |
-| Formatação condicional: realce, primeiros e últimos, escala de cor, regra por fórmula (F157–F164) | ✅ |
-| Barra de dados e conjunto de ícones (F160, F162) | ❌ (substituto: `SPARKLINE` em barra ou emoji via SE) |
-| Gráficos de coluna, barra, pizza, rosca, linha (F165–F168) | ✅ |
-| Tabela dinâmica, análises, recomendada (F169–F172) | ✅ e **atualiza sozinha** |
-| Segmentação de dados (F173, F189) | ✅ "Controle de filtros" |
-| Linha do tempo (F173) | ❌ (segmentação por data) |
-| Gráfico dinâmico (F174) | 🟡 gráfico comum ligado à tabela dinâmica |
-| Macro gravada, referência absoluta e relativa, botão (F175–F179) | 🟡 "Extensões > Macros > Gravar macro" gera Apps Script; botão = desenho com script atribuído |
-| Dashboard: abas Menu, Dashboard, Base; formas, camadas, caixa de texto ligada a célula, hiperlink de navegação (F180–F195) | 🟡 dá para fazer, com menos acabamento visual (formas e camadas são limitadas) |
-| Macro para atualizar a tabela dinâmica (F196) | não precisa no Sheets |
+Ficou no dossiê: [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA|consulta rápida]] (fórmula por tarefa) e [[cerebros_referencias/Matheus_do_Excel/EXCEL_X_SHEETS|Excel x Sheets]].
 
 ## Regras do Matheus que valem para tudo
 

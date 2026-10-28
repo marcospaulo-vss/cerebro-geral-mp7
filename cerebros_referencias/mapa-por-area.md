@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-10-23
+atualizado: 2026-10-28
 ---
 
 # Mapa por área dos cérebros de referência
@@ -44,6 +44,7 @@ Onde fica a transcrição bruta de cada um:
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
+| Matheus do Excel | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR\|índice Excel Inovador]] (em `cursos/`); notas por módulo em `cursos/excel-inovador-express-matheus-do-excel/notas/` |
 
 ## Mapas mentais
 
@@ -53,6 +54,7 @@ Onde fica a transcrição bruta de cada um:
 - Bruno Bracaioli: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas|Canvas]]
 - Luiz Eduardo (Promovaweb): [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL]]
 - Jev (TypeSafe AI): [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL]]
+- Matheus do Excel: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
@@ -68,6 +70,7 @@ Onde fica a transcrição bruta de cada um:
 | Érico Rocha | Fórmula de Lançamento: semente, clássico e relâmpago, Roma e objeções, oferta e preço, script de vendas, réguas e carrinho, tráfego por etapa, depoimentos e debriefing | [P] | 64 módulos, 412 aulas (182 h), 11 frameworks, 12 notas de módulo + mapa das aulas | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Érico: perfil]]; [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Érico: aplicacao-participa]] | Holding e serviço jurídico em si; metade é infoproduto e tráfego de ticket baixo; venda 1 a 1 só na reunião de fechamento e na recuperação; 7 aulas sem legenda e o aulão de CapCut vazio |
 | Raian Santos | Posicionamento, mentalidade, leitura, livros como ativo | [L] | 2 vídeos (103 livros; top 5) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | Método ou framework de venda, copy ou mensageria |
 | Especialistas Obsidian | Obsidian: estrutura do cofre e MOCs, links, tags e YAML, Templater, Dataview, captura e processamento, backup e IA no cofre | [P] | 31 vídeos em português (2022 e 2023), 6 frameworks, 4 notas de módulo + mapa | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|Obsidian: perfil]] | Nada de negócio, só método de organizar nota; telas e plugins datados; consultas e modelos reconstruídos pela fala (testar antes) |
+| Matheus do Excel | Excel e Google Sheets: base e validação, fórmulas (SE, SOMASES, PROCV, PROCX, FILTRO), texto, tabela dinâmica, gráficos, formatação condicional, macros, dashboards | [P] | 178 aulas (17 h), 6 frameworks, 25 notas de módulo, consulta rápida | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|Matheus: perfil]]; [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Matheus: consulta rápida]] | Google Sheets (conferido por nós), funções de data, Power Query, VBA escrito à mão; planilhas de apoio não vieram |
 
 Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa-de-valor]].
 
@@ -243,6 +246,9 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 | Quanto investir: planejamento pela meta | [[cerebros_referencias/Erico_Rocha/frameworks/09-trafego-pago-e-metricas\|Érico fw 09]] | seção 1 (conta inversa) | [P] |
 | Gateway de pagamento no lançamento | [[cerebros_referencias/Erico_Rocha/notas_curso/05-lancamento-classico\|Érico notas 05]] | notas 05 (módulo 39, planejamento do gateway) | [P] |
 | Gestão de equipe e de campanha, painel diário | [[cerebros_referencias/Erico_Rocha/frameworks/10-depoimentos-debriefing-onboarding-e-gestao\|Érico fw 10]] | seção 6; aulas em Érico notas 08 (módulo 53); uso na casa em aplicacao-participa do Érico, 3.7 | [P] |
+| Planilha de controle (mensageria, leads, custos): fórmula para uma tarefa | [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Matheus: consulta rápida]] | por tarefa: buscar, contar, filtrar, texto, validar, proteger | [P] |
+| Painel de métricas (dashboard) | [[cerebros_referencias/Matheus_do_Excel/frameworks/06-design-executivo-e-criacao-de-dashboards\|Matheus fw 06]] | receita em 10 passos e a versão Sheets | [P] |
+| Levar do Excel para o Google Sheets | [[cerebros_referencias/Matheus_do_Excel/EXCEL_X_SHEETS\|Matheus: Excel x Sheets]] | | [P] |
 | Precificação | ver seção 4.4 | | |
 
 ### 4.12 Mentalidade e posicionamento

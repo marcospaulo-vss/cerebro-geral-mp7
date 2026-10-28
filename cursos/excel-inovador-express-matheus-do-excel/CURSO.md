@@ -63,4 +63,7 @@ Formação prática e acelerada de Excel do zero ao avançado, cobrindo automaç
 - **Transcrições das Aulas:** `cursos/excel-inovador-express-matheus-do-excel/transcricoes/`
 - **Dossiê Especialista:** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]
 - **Cockpit em Tempo Real:** [[00_STATUS_PROCESSO_EXCEL_INOVADOR|Status do Processo]]
+- **Dossiê (mapa mental, consulta rápida, Excel x Sheets, frameworks):** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]
+- **Notas por módulo (substituem os vídeos):** `cursos/excel-inovador-express-matheus-do-excel/notas/`, lista no [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL|mapa mental]]
+- **Falta:** o pacote de planilhas de apoio `#Doc001` (pasta `materiais/` vazia)
 - **O que levar para o meu caso (Excel e Google Sheets):** [[cursos/excel-inovador-express-matheus-do-excel/notas/aplicacao-nos-projetos|Aplicação nos projetos]]

@@ -2,63 +2,35 @@
 tipo: framework
 especialista: Matheus do Excel
 curso: Excel Inovador Express
-modulo: "25 - Como impressionar no trabalho através da criação de Dashboards"
-atualizado: 2026-10-27
+modulos: "25"
+atualizado: 2026-10-28
 ---
 
-# Framework 06: Design Executivo, Storytelling com Dados e Construção de Dashboards
+# Framework 06: dashboard de uma tela
 
-> **Cérebro de Referência:** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]  
-> **Curso:** [[cursos/excel-inovador-express-matheus-do-excel/CURSO|Excel Inovador Express]] | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR|Índice de Aulas]]
+Volta para o [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|dossiê]]. A receita completa em 22 passos, com tamanhos, cores e cada aula, está na nota do [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-25-dashboards|módulo 25]]; aqui fica a versão para consulta.
 
----
+## A receita em 10 passos
+1. **Pergunte antes** a quem vai usar quais análises o painel precisa ter.
+2. **Base estruturada** (cresce para baixo), formatada como tabela e nomeada `base_dados`. Coluna auxiliar de mês: `=TEXTO([@[Data de entrada]];"mmm")`.
+3. **Quatro abas:** Menu, Dashboard, Tabela Principal, Tabela Dinâmica.
+4. **Uma dinâmica, duplicada** para cada análise (vendedores, produtos, mês), classificada do maior para o menor. Top 3 numa mini-tabela `=B5`.
+5. **Layout:** sem linhas de grade e títulos; fundo escuro do tamanho de **uma tela** em 100%; blocos mais escuros com 45–50% de transparência, sem contorno, espaçamento igual.
+6. **Gráficos montados na aba da dinâmica,** limpos (sem botões de campo, grade, eixo, legenda redundante), recortados para o Dashboard, sem fundo e contorno, texto branco em negrito, rótulos de dados.
+7. **Segmentação e linha do tempo** ligadas às 3 dinâmicas por Conexões de Relatório.
+8. **Meta interativa:** botão de rotação ligado a uma célula, série Meta `=$E$9` em linha vermelha tracejada, caixa de texto com `=célula`.
+9. **Números curtos:** formato `R$ 00. "mil"`; aplicado no rótulo do gráfico para não se perder ao atualizar.
+10. **Navegação e fechamento:** ícone + texto agrupados com Link > Colocar neste documento; nenhum botão para a aba da dinâmica; macro "Atualizar" num botão de outra cor; salvar `.xlsm` e ocultar as guias.
 
-## 🎯 Conceito Central
-Um dashboard executivo no Excel não parece uma planilha tradicional; parece uma aplicação web ou de Business Intelligence. O objetivo é comunicar o estado do negócio em menos de 5 segundos para diretores e tomadores de decisão através de hierarquia visual limpa, paleta sóbria e navegação fluida.
+## Princípios
+- Uma tela só, uma paleta só (Layout da Página > Cores), destaque só no que importa (meta).
+- Proteja o motor: abas de cálculo ocultas e sem botão.
+- Mostre o que o dono pediu, não tudo que dá para mostrar.
 
-## 🔑 Pilares de Design e UX
+## No Google Sheets
+- Dinâmica atualiza sozinha (sem macro); controle de filtros já vale para tudo do mesmo intervalo.
+- Sem linha do tempo, botão de rotação, transparência de formas e caixa de texto com fórmula: monte o layout pintando células, número em célula formatada ou gráfico Scorecard, links em células.
+- Ver [[cerebros_referencias/Matheus_do_Excel/EXCEL_X_SHEETS|Excel x Sheets]].
 
-1. **Eliminação do "Ruído de Planilha":**
-   - Ocultar linhas de grade, barra de fórmulas, títulos de linhas/colunas e guias de planilhas secundárias.
-   - Usar fundo neutro sóbrio (cinza claro `#F3F4F6` ou Dark Mode corporativo) para destacar cards e gráficos.
-
-2. **Cards de KPI (Big Numbers):**
-   - Destacar os 3 a 5 números mais críticos do negócio no topo (ex: Faturamento, Margem %, Ticket Médio, Churn).
-   - Tipografia contrastante e ícones vetoriais sutis para contextualização.
-
-3. **Arquitetura de Telas e Navegação:**
-   - Criação de menu lateral ou superior com hiperlinks para alternar entre visões (Visão Geral, Vendas, Financeiro, Clientes).
-   - Organização de camadas (recuar/avançar objetos) e agrupamento de formas para manutenção simplificada.
-
-4. **Storytelling com Gráficos Corretos:**
-   - Gráfico de Linha para evolução temporal.
-   - Gráfico de Barras horizontais para rankings e comparações.
-   - Evitar gráficos de pizza com mais de 3 fatias; priorizar gráficos de rosca com KPI central.
-
----
-
-## 🚦 Anatomia de um Dashboard Executivo
-
-```mermaid
-flowchart TD
-    subgraph Header ["Topo Executivo"]
-        H1["Logo & Título do Painel"] --- H2["Última Atualização & Filtro de Ano"]
-    end
-    subgraph KPIs ["Linha de Indicadores Críticos (Cards)"]
-        K1["💰 Receita Total"] --- K2["📈 Margem Líquida"] --- K3["🎯 Atingimento de Meta"]
-    end
-    subgraph Body ["Área de Análise & BI"]
-        B1["Evolução Mensal (Linhas)"] --- B2["Ranking por Região (Barras)"]
-    end
-    subgraph Nav ["Menu Lateral de Navegação"]
-        N1["Botões com Hiperlink para Visões"]
-    end
-    
-    Header --> KPIs
-    KPIs --> Body
-    Nav -.-> Header
-    style Header fill:#1e293b,stroke:#334155,color:#fff
-    style KPIs fill:#0f766e,stroke:#14b8a6,color:#fff
-    style Body fill:#334155,stroke:#475569,color:#fff
-    style Nav fill:#1e293b,stroke:#334155,color:#fff
-```
+## Nos meus projetos
+- Aba PAINEL do evento (Sheets): IMPORTDATA como base, dinâmica por etapa e canal, linha de enviados/entregues por disparo, scorecard de custo contra o teto (só ATMs).

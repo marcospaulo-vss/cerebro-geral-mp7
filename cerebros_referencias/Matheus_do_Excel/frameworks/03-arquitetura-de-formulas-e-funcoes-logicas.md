@@ -2,42 +2,31 @@
 tipo: framework
 especialista: Matheus do Excel
 curso: Excel Inovador Express
-modulo: "14 / 15 / 16 / 17 / 19 - Funções e Fórmulas"
-atualizado: 2026-10-27
+modulos: "14, 15, 16, 17, 18, 19"
+atualizado: 2026-10-28
 ---
 
-# Framework 03: Arquitetura de Fórmulas, Lógica Condicional e Funções Modernas (PROCX / 365)
+# Framework 03: fórmulas que não quebram quando arrastadas nem quando a base cresce
 
-> **Cérebro de Referência:** [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|Dossiê Matheus do Excel]]  
-> **Curso:** [[cursos/excel-inovador-express-matheus-do-excel/CURSO|Excel Inovador Express]] | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR|Índice de Aulas]]
+Volta para o [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS|dossiê]]. Fórmulas prontas na [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA|consulta rápida]]. Detalhe nos módulos [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-14-introducao-a-formulas|14]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-15-funcoes-matematicas|15]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-16-funcoes-de-logica|16]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-17-biblioteca-de-funcoes-parte-1|17 parte 1]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-17-biblioteca-de-funcoes-parte-2|17 parte 2]], [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-18-funcoes-de-texto|18]] e [[cursos/excel-inovador-express-matheus-do-excel/notas/modulo-19-funcoes-office-365|19]].
 
----
+## A ideia
+Fórmula é conta de calculadora; função é um pacote pronto. As duas apontam para células, nunca para número digitado, e são montadas pensando no que acontece ao arrastar.
 
-## 🎯 Conceito Central
-Planilhas modernas abandonam fórmulas aninhadas quilométricas e funções frágeis (como PROCV com índices estáticos) em favor de lógica modular condicional e das funções matriciais dinâmicas do Office 365. Isso confere robustez e velocidade de recálculo ao arquivo.
+## Regras
+1. **Leia em voz alta:** `:` é "até", `;` é "e". No SE, o `;` é "então" e "senão".
+2. **Nunca digite número dentro da fórmula.** Taxa, meta e comissão ficam numa célula, travada com `F4` (`$F$3`) ou com nome (Gerenciador de Nomes).
+3. **Ordem de cálculo:** parênteses, potência, `* /`, `+ -`. Na dúvida, parênteses. Porcentagem é decimal: aumento `valor*(1+%)`, variação `novo/antigo-1`, participação `parte/total` com total travado.
+4. **Família condicional:** no SOMASE/MÉDIASE o intervalo a calcular vem **por último**; no SOMASES/MÉDIASES vem **primeiro**. Critério com operador entre aspas (`">70"`), com célula `">"&J1`. Coluna inteira (`C:C`) dispensa trava.
+5. **SE aninhado:** o 2º SE ocupa o "senão"; um `)` por SE. E = todas; OU = qualquer uma. Decida `>` ou `>=` antes.
+6. **Busca por chave única.** PROCV exato com `0`; PROCV de faixa com `1` e 1ª coluna crescente (pega o último limite menor ou igual). Resposta à esquerda: ÍNDICE+CORRESP ou PROCX. Intervalos no mesmo formato, senão volta a pessoa errada sem erro.
+7. **SEERRO por último**, depois de conferir a conta, para não esconder erro real.
+8. **Formatar casas decimais não muda o número;** ARRED, INT e TRUNCAR mudam (INT e TRUNCAR divergem nos negativos).
+9. **Funções dinâmicas (ÚNICO, CLASSIFICAR, FILTRO, PROCX):** aninhe de fora para dentro (`CLASSIFICAR(ÚNICO(...))`), no FILTRO `*` é E e `+` é OU, preencha o "se vazio", deixe a área de despejo livre. No Excel exigem 2021+/365; no Sheets existem em qualquer conta.
+10. **Texto com número:** `TEXTO(valor;"dd/mm/aaaa")` ao concatenar data ou moeda.
+11. **INDIRETO** transforma texto em referência (lista dependente); **DESLOC** + CONT.VALORES faz uma lista que cresce.
 
-## 🔑 Pilares Operacionais
-
-1. **A Revolução do `PROCX`:**
-   - Busca para a esquerda e para a direita sem restrição de posição.
-   - Tratamento de erro nativo (`se_não_encontrado`), eliminando a necessidade de envolver em `SEERRO`.
-   - Modos de correspondência exata por padrão e busca reversa (do fim para o início).
-
-2. **Lógica Condicional Multicritério:**
-   - `SE`, `E`, `OU` para modelagem de cenários de negócios.
-   - Uso das funções de agregação com critérios múltiplos: `SOMASES`, `CONT.SES`, `MÉDIASES`, `MÁXIMOSES` e `MÍNIMOSES`.
-
-3. **Matrizes Dinâmicas do Office 365:**
-   - `FILTRO`: Extrai registros automaticamente baseados em condições dinâmicas.
-   - `CLASSIFICAR` e `ÚNICO`: Criação de listas suspensas dependentes e ordenadas sem esforço manual.
-
----
-
-## 🚦 Tabela Comparativa de Evolução de Fórmulas
-
-| Tarefa | Abordagem Legada (Frágil) | Abordagem Inovadora (Robusta) |
-| :--- | :--- | :--- |
-| **Busca de Valor** | `=SEERRO(PROCV(A2; Tab; 4; FALSO); "")` | `=PROCX(A2; Tab[ID]; Tab[Salário]; "")` |
-| **Busca à Esquerda** | `=ÍNDICE(Tab[Nome]; CORRESP(A2; Tab[ID]; 0))` | `=PROCX(A2; Tab[ID]; Tab[Nome])` |
-| **Extração de Itens Únicos** | Filtro Avançado manual ou Tabela Dinâmica | `=ÚNICO(Tab[Categoria])` |
-| **Filtro em Tempo Real** | Macros complexas ou VBA | `=FILTRO(Tab; Tab[Vendas] > 1000)` |
+## Nos meus projetos
+- PAINEL de mensageria: `SEERRO(PROCX(bulkId;PAINEL!A:A;PAINEL!D:D);"aguardando")` leva a métrica do IMPORTDATA para a linha do disparo.
+- Custo e teto: preço por toque numa célula travada; `SOMASES` por canal e status.
+- Nome padrão do disparo: `=tag&" · "&lista&" · "&etapa&" · "&código&" · "&peça`.

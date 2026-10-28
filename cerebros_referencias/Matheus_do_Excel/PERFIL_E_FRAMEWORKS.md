@@ -2,53 +2,54 @@
 tipo: perfil
 especialista: Matheus do Excel
 curso: Excel Inovador Express
-atualizado: 2026-10-27
+atualizado: 2026-10-28
 ---
 
-# Matheus do Excel — Cérebro de Referência & Dossiê Geral
+# Matheus do Excel: dossiê
 
-Mapas e Fichas: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL|Mapa Mental Matheus do Excel]] · [[cursos/excel-inovador-express-matheus-do-excel/CURSO|Ficha do Curso]] · [[00_DASHBOARD_MP7|Dashboard Geral MP7]]
+Tudo o que o curso Excel Inovador Express ensina, lido aula por aula (196 transcrições, 178 aulas diferentes) e organizado para consulta. **Não é preciso reassistir nem retranscrever**: cada nota de módulo traz passo a passo, fórmulas, pegadinhas e o equivalente no Google Sheets.
 
-> **Especialidade Principal:** Automação de Planilhas, Engenharia de Fórmulas e Funções Avançadas (Office 365, PROCX, SE, MATRIZES), Higienização de Dados, Tabelas Dinâmicas, Automação via Gravação de Macros e Criação de Dashboards Executivos de Alto Impacto Visual.
-> **Acervo Catalogado:** Formação completa *Excel Inovador Express* com 24 módulos práticos, 196 aulas em vídeo (10.90 GB, 17.36 horas de áudio), materiais zip e transcrições estruturadas a custo zero via Whisper Metal M1.
+Mapa: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL|mapa mental e lista de notas]] · Curso: [[cursos/excel-inovador-express-matheus-do-excel/CURSO|ficha]] · Área: [[cerebros_referencias/mapa-por-area]]
 
----
+## Como usar
 
-## 🎯 Visão e Tese Central de Matheus do Excel
+| Pergunta | Arquivo |
+|---|---|
+| "Como faço X no Excel ou no Sheets?" | [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Consulta rápida]] |
+| "Isso funciona no Google Sheets?" | [[cerebros_referencias/Matheus_do_Excel/EXCEL_X_SHEETS\|Excel x Sheets]] |
+| "Como aplico nos eventos?" | [[cursos/excel-inovador-express-matheus-do-excel/notas/aplicacao-nos-projetos\|Aplicação nos projetos]] |
+| "Qual o passo a passo da aula?" | nota do módulo, pelo [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL\|mapa]] |
 
-1. **O Excel como Ferramenta de Multiplicação de Tempo:**
-   - Planilha manual é retrabalho perpétuo. Quem domina automação (atalhos com Alt e Ctrl, preenchimento relâmpago, macros) produz em minutos o que equipes inteiras levam dias.
+## Quem é e como ensina
 
-2. **Higiene e Governança de Dados:**
-   - Antes de qualquer cálculo ou gráfico, os dados precisam ser estruturados, limpos e formatados como tabela oficial do Excel. Lixo entra, lixo sai.
+Professor de Excel com público iniciante a intermediário. Ensina tudo no Excel em português (atalhos pt-BR, separador `;`), sempre com a mesma base fictícia que vai sendo reaproveitada: cadastro de funcionários (nome, estado, CPF, telefone, status, data de entrada, salário) e depois vendas por vendedor e categoria. Muito prático: monta, erra ao vivo e corrige. Promete "do zero ao avançado"; na prática, cobre bem o intermediário e para antes de Power Query, LET/LAMBDA, funções de data e VBA escrito à mão.
 
-3. **Arquitetura Lógica de Fórmulas:**
-   - Dominar o raciocínio condicional (SE, E, OU) e as funções modernas de busca matricial (PROCX, FILTRO, CLASSIFICAR) transforma planilhas estáticas em motores inteligentes de decisão.
+## A tese em 10 regras
 
-4. **Tabelas Dinâmicas como Motor de BI:**
-   - Agrupamento, segmentação de dados e cálculos dinâmicos sem fórmulas complexas, viabilizando análises multidimensionais imediatas.
+1. **Base cresce para baixo.** Cabeçalho é a pergunta, linha é a resposta. Mês em colunas quebra tudo que vem depois.
+2. **Base vira Tabela com nome** antes de qualquer fórmula, dinâmica ou gráfico.
+3. **Quem preenche escolhe, não digita:** validação com lista e estilo Parar; formatos personalizados para CPF e telefone.
+4. **Formate antes de digitar e não mescle;** centralize seleção.
+5. **Nunca digite número dentro da fórmula.** Meta, taxa e comissão numa célula travada (`F4`) ou com nome.
+6. **Busca por chave única,** e saiba qual busca usar: PROCV exato, PROCV de faixa, ÍNDICE+CORRESP, PROCX.
+7. **Limpe antes de medir** (ARRUMAR) e corte pelo separador, não pela posição.
+8. **Analise sem fórmula quando der:** dinâmica de base nomeada, segmentação, gráfico certo para cada pergunta, cor com meta em célula.
+9. **Automatize o que se repete** com macro gravada (relativa para "colar no fim"), salva em `.xlsm`, num botão.
+10. **Dashboard é uma tela,** com o que o dono pediu, uma paleta, motor oculto e navegação por botões.
 
-5. **Dashboards Executivos que Impressionam:**
-   - Dashboards não são gráficos coloridos espalhados; são interfaces limpas com paleta corporativa sóbria, hierarquia visual, botões interativos de navegação e KPIs cirúrgicos para a diretoria.
+## Frameworks
 
----
+- [[cerebros_referencias/Matheus_do_Excel/frameworks/01-mentalidade-de-automacao-e-atalhos|01. Velocidade e base bem montada]] (módulos 03, 06, 07, 12)
+- [[cerebros_referencias/Matheus_do_Excel/frameworks/02-limpeza-e-higienizacao-de-dados|02. Base limpa e padronizada]] (04, 05, 08, 09, 10, 13, 18)
+- [[cerebros_referencias/Matheus_do_Excel/frameworks/03-arquitetura-de-formulas-e-funcoes-logicas|03. Fórmulas que não quebram]] (14 a 19)
+- [[cerebros_referencias/Matheus_do_Excel/frameworks/04-modelagem-com-tabelas-dinamicas|04. Analisar sem fórmula]] (20 a 23)
+- [[cerebros_referencias/Matheus_do_Excel/frameworks/05-automacao-com-macros-e-rotinas|05. Macro gravada e botão]] (24)
+- [[cerebros_referencias/Matheus_do_Excel/frameworks/06-design-executivo-e-criacao-de-dashboards|06. Dashboard de uma tela]] (25)
 
-## 🧭 Por Onde Começar
+## Cuidados com o material
 
-| Objetivo | Recurso Recomendado |
-| :--- | :--- |
-| **Ficha Técnica do Curso** | [[cursos/excel-inovador-express-matheus-do-excel/CURSO\|CURSO.md]] |
-| **Grade Curricular (196 Aulas)** | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR\|00_INDICE_EXCEL_INOVADOR]] |
-| **Cockpit em Tempo Real** | [[00_STATUS_PROCESSO_EXCEL_INOVADOR\|Status do Processamento]] |
-| **Mapa Mental Geral da Empresa** | [[cerebros_referencias/MAPA_MENTAL_GERAL\|Mapa Mental Geral MP7]] |
-
----
-
-## 🛠️ Frameworks Operacionais Destilados
-
-- [[cerebros_referencias/Matheus_do_Excel/frameworks/01-mentalidade-de-automacao-e-atalhos|Framework 01: Mentalidade de Automação, Tecla Alt e Atalhos de Velocidade]]
-- [[cerebros_referencias/Matheus_do_Excel/frameworks/02-limpeza-e-higienizacao-de-dados|Framework 02: Limpeza Inteligente, Colar Especial e Higienização de Dados]]
-- [[cerebros_referencias/Matheus_do_Excel/frameworks/03-arquitetura-de-formulas-e-funcoes-logicas|Framework 03: Arquitetura de Fórmulas, Lógica Condicional e Funções Modernas (PROCX / 365)]]
-- [[cerebros_referencias/Matheus_do_Excel/frameworks/04-modelagem-com-tabelas-dinamicas|Framework 04: Modelagem com Tabelas Dinâmicas e Segmentação Interativa]]
-- [[cerebros_referencias/Matheus_do_Excel/frameworks/05-automacao-com-macros-e-rotinas|Framework 05: Automação com Gravação de Macros e Criação de Robôs de Planilha]]
-- [[cerebros_referencias/Matheus_do_Excel/frameworks/06-design-executivo-e-criacao-de-dashboards|Framework 06: Design Executivo, Storytelling com Dados e Construção de Dashboards]]
+- **Erros do professor corrigidos nas notas** (marcados): ordem crescente só vale no PROCV aproximado; PROCV com coluna negativa dá `#VALOR!`; PROCX também existe no Excel 2021 e na web, não só no 365; SUBSTITUIR sem o 4º argumento troca todas as ocorrências; faixas de formatação condicional com buraco (F157–F164); no Excel pt-BR `Ctrl+B` salva e `Ctrl+A` abre.
+- **Trechos de transcrição incerta** estão marcados nas notas; algumas sequências de `Alt` dependem da versão.
+- **Faltam as planilhas de apoio** (`#Doc001`): a pasta `materiais/` do curso está vazia.
+- **Duvidoso:** "100 mil pessoas impactadas" (sem fonte).
+- Nomes de pessoas dos exemplos foram trocados por "Funcionário A" etc.
