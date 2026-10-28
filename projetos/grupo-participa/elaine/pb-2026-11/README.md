@@ -12,10 +12,11 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto 
 |---|---|
 | Tag | `pb-2026-11` (template `pb_2026_11_…`, Infobip `[pb-2026-11] …`, bulkId `pb-2026-11-…`) |
 | Datas | CPLs 09, 10 e 11/11 às 19h30 · replay 12/11 · treplay 13/11 · carrinho fecha 15/11 |
-| Remetente | Infobip 2976 (Dra. Elaine) |
+| Remetente | Infobip 2976 (Patrimônio Brasil). Voz do conjunto: e-mails assinados "Especialistas do Patrimônio Brasil" |
 | Grupo VIP (Sendflow) | https://sndflw.com/i/patrimonio-brasil |
 | Identidade | a da página patrimoniobrasil.com.br: creme `#FBF8F3`, laranja `#EF7D00` / `#BC3709`, grafite `#1D1D1B`, Archivo, etiqueta de nome com borda laranja |
 | Artes | Identidade dos especialistas (criativo oficial: fundo branco, arcos laranja, os 5 especialistas). Gerador `pecas/fonte/gera-arte-especialistas.js`; imagens em `copy/api/imagens/*_esp.jpg`; base em `../referencias/marca-pb/`. Lista do dia no MD de cada live em `aquecimento/` |
+| Régua completa | [[projetos/grupo-participa/elaine/pb-2026-11/planos/regua-completa\|planos/regua-completa]] (temas de cada dia e uma linha por peça, de 28/10 a 15/11); copies em `cpl/<fase>/<canal>/`; no Drive, pasta da régua → `MENSAGERIA COMPLETA · versão atual (28-10)` |
 | Copy | [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo\|recuperação de grupo]] |
 | Planilha de leads | [[PATRIMÔNIO BRASIL] LEADS](https://docs.google.com/spreadsheets/d/1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0/edit), abas Recuperação Grupo VIP e Geral e `_painel_recuperacao` (fora do grupo, por fórmula) |
 | Planilha de mensageria | [seminario-conjunto-2026-11 - MENSAGERIA](https://docs.google.com/spreadsheets/d/1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M/edit), aba API (todo disparo entra aqui com o custo) |

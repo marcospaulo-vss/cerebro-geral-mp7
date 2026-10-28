@@ -3,7 +3,7 @@ tipo: copy
 canal: E-mail
 fase: CPL 1
 codigo: CPL1-EMAIL-02
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,12 +11,13 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | segunda, 09/11 · CPL 1 · Será que a sua família precisa de estruturação patrimonial? |
+| Dia | segunda, 09/11 · CPL 1 |
 | Hora | 18h30 |
 | Canal | E-mail |
-| Público | toda a base (listas 667, 668, 669 atualizadas) |
-| Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_1hora.jpg` |
+| Público | toda a base (listas 667, 668 e 669 atualizadas) |
+| Ideia central | falta 1 hora: o problema que quase nenhuma família calcula: o que o inventário tira de quem fica, em dinheiro, em tempo e em briga |
+| Botão / link | [LINK_CPL1] |
+| Arte | `pb_cpl1_1hora_esp.jpg` [a gerar] |
 | Status | para revisão |
 
 **Assunto:** Em 1 hora: Será que a sua família precisa de estruturação patrimonial?
@@ -26,10 +27,10 @@ status: para revisão
 >
 > **Hoje, às 19h30 (horário de Brasília):** Será que a sua família precisa de estruturação patrimonial?
 >
-> Vamos falar sobre o que o inventário cobra de uma família, em dinheiro, em tempo e em briga, e como saber se a sua está exposta.
+> Vamos tratar de o problema que quase nenhuma família calcula: o que o inventário tira de quem fica, em dinheiro, em tempo e em briga.
 >
 > **[Assistir à aula]**
 >
-> Te vejo lá.
+> Nos vemos lá.
 >
 > Elaine Montenegro

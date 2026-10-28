@@ -3,7 +3,7 @@ tipo: copy
 canal: Grupo
 fase: CPL 1
 codigo: CPL1-GRUPO-00
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,11 +11,12 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | segunda, 09/11 · CPL 1 · Será que a sua família precisa de estruturação patrimonial? |
+| Dia | segunda, 09/11 · CPL 1 |
 | Hora | 07h |
 | Canal | Grupo |
-| Público | todos os grupos MQL e GERAL |
-| Botão | — |
+| Público | todos os grupos VIP e GERAL |
+| Ideia central | a programação dos 3 dias, com o de hoje em destaque |
+| Botão / link | — |
 | Arte | — |
 | Status | para revisão |
 
@@ -28,7 +29,7 @@ status: para revisão
 > *Tema de hoje:* Será que a sua família precisa de estruturação patrimonial?
 >
 > • Aula 1 · seg 09/11 · Será que a sua família precisa de estruturação patrimonial?
-> • Aula 2 · ter 10/11 · Como evitar o inventário e proteger o que a sua família construiu
+> • Aula 2 · ter 10/11 · Como evitar o inventário e proteger o seu patrimônio?
 > • Aula 3 · qua 11/11 · A ferramenta que protege o seu patrimônio de vez
 >
 > O link de cada aula sai aqui. Desconfie de links com desconto: os números oficiais são os deste grupo.

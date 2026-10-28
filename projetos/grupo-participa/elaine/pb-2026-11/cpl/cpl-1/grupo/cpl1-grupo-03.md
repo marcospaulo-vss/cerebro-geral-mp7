@@ -3,7 +3,7 @@ tipo: copy
 canal: Grupo
 fase: CPL 1
 codigo: CPL1-GRUPO-03
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,11 +11,12 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | segunda, 09/11 · CPL 1 · Será que a sua família precisa de estruturação patrimonial? |
+| Dia | segunda, 09/11 · CPL 1 |
 | Hora | 17h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Botão | [LINK_CPL1] |
+| Ideia central | chame quem decide junto |
+| Botão / link | [LINK_CPL1] |
 | Arte | — |
 | Status | para revisão |
 

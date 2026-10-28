@@ -3,7 +3,7 @@ tipo: copy
 canal: Grupo
 fase: CPL 3
 codigo: CPL3-GRUPO-03
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,11 +11,12 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | quarta, 11/11 · CPL 3 · A ferramenta que protege o seu patrimônio de vez |
+| Dia | quarta, 11/11 · CPL 3 |
 | Hora | 17h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Botão | [LINK_CPL3] |
+| Ideia central | chame quem decide junto |
+| Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | para revisão |
 

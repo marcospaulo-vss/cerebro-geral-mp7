@@ -3,7 +3,7 @@ tipo: copy
 canal: Grupo
 fase: CPL 1
 codigo: CPL1-GRUPO-06
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,17 +11,20 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | segunda, 09/11 · CPL 1 · Será que a sua família precisa de estruturação patrimonial? |
+| Dia | segunda, 09/11 · CPL 1 |
 | Hora | 21h45 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Botão | [LINK_CPL2] |
+| Ideia central | Amanhã, terça, às 19h30, é a segunda aula: como evitar o inventário e proteger o seu patrimônio, com os pais no controle dos bens. No meio da aula, você descobre o número da sua família na calculadora O Número. |
+| Botão / link | [LINK_CPL2] |
 | Arte | — |
 | Status | para revisão |
 
-> Obrigada a todos que estiveram com a gente na *Aula 1* 🙏
+> Obrigado a todos que estiveram com a gente na *Aula 1* 🙏
 >
-> Amanhã, terça, às 19h30, é a segunda aula: os caminhos para a família não passar pelo inventário. E, durante a aula, você vai descobrir o número da sua família na calculadora do app.
+> Amanhã, terça, às 19h30, é a segunda aula: como evitar o inventário e proteger o seu patrimônio, com os pais no controle dos bens. No meio da aula, você descobre o número da sua família na calculadora O Número.
+>
+> E um aviso: no dia 11, no fim da terceira aula, vamos fazer um convite para quem quiser aplicar isso na própria família.
 >
 > Deixe o link salvo:
 > 👉 [LINK_CPL2]

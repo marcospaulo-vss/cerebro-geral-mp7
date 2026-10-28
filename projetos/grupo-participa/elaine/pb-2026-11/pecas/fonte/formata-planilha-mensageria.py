@@ -6,8 +6,7 @@ Uso: python3 -I formata-planilha-mensageria.py"""
 import json, os, subprocess
 PB = '1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M'
 PONTE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py')
-ABAS = ['API', 'EMAIL', 'GRUPO', 'LIGAÇÃO', 'SMS', 'CAMPANHAS_CONFIG', 'LINK']
-STATUS_COL = {'API': 7, 'EMAIL': 6, 'GRUPO': 7, 'LIGAÇÃO': 7, 'SMS': 6}  # índice da coluna STATUS (0 = A)
+STATUS_COL = {'API': 7, 'EMAIL': 6, 'EMAIIL': 6, 'GRUPO': 7, 'LIGAÇÃO': 7, 'SMS': 6}  # índice da coluna STATUS (0 = A)
 ETAPA = {'AUTOMAÇÃO': '#D9D2E9', 'DISPARO': '#D9D2E9', 'ONBOARDING': '#D9D2E9', 'RECUPERAÇÃO': '#F4CCCC', 'AQUECIMENTO': '#FCE5CD',
          'FALTA': '#FFF2CC', 'CPL1': '#CFE2F3', 'CPL2': '#C9DAF8', 'CPL3': '#D0E0E3', 'REPLAY': '#D9EAD3', 'TREPLAY': '#B6D7A8',
          'CARRINHO': '#EAD1DC', 'FECHAMENTO': '#EAD1DC', 'TOTAL': '#EFEFEF', 'CUSTO': '#EFEFEF'}
@@ -41,7 +40,7 @@ gr = ponte('ler', PB, 'GRUPO!A1:G80')
 for i, r in enumerate(gr):
     if i and r[0] and not r[6]: ponte('gravar', PB, f'GRUPO!G{i + 1}', json.dumps([['AK1, BL2 MQL, BL2 não-MQL, BL2 profissional']]))
 
-for aba in ABAS:
+for aba in ids:  # todas as abas
     p = ids[aba]; sid, nl, nc = p['sheetId'], p['gridProperties']['rowCount'], p['gridProperties']['columnCount']
     reqs = [{'repeatCell': {'range': faixa(sid, 0, nl, 0, nc), 'cell': {'userEnteredFormat': {
                 'backgroundColor': rgb('#FFFFFF'), 'textFormat': {'fontFamily': 'Arial', 'fontSize': 10, 'bold': False, 'italic': False,

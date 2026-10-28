@@ -3,7 +3,7 @@ tipo: copy
 canal: E-mail
 fase: CPL 1
 codigo: CPL1-EMAIL-01
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,12 +11,13 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | segunda, 09/11 · CPL 1 · Será que a sua família precisa de estruturação patrimonial? |
+| Dia | segunda, 09/11 · CPL 1 |
 | Hora | 08h |
 | Canal | E-mail |
-| Público | no grupo → aula · fora MQL → grupo MQL · fora GERAL → grupo GERAL (3 campanhas) |
-| Botão | [LINK_CPL1] · https://sndflw.com/i/patrimonio-brasil · https://sndflw.com/i/leLpKuo5JJnax63biG07 |
-| Arte | `pb_cpl1_hoje.jpg` |
+| Público | no grupo → aula · fora VIP → grupo VIP · fora GERAL → grupo GERAL (3 campanhas) |
+| Ideia central | é hoje: o problema |
+| Botão / link | [LINK_CPL1] · https://sndflw.com/i/patrimonio-brasil · https://sndflw.com/i/leLpKuo5JJnax63biG07 |
+| Arte | `pb_cpl1_hoje_esp.jpg` [a gerar] |
 | Status | para revisão |
 
 **Assunto:** Hoje, 19h30: Será que a sua família precisa de estruturação patrimonial?
@@ -24,13 +25,11 @@ status: para revisão
 
 > Olá, %FIRSTNAME%,
 >
-> Aqui é a Elaine Montenegro.
->
 > Hoje, segunda, 09/11, às 19h30 (horário de Brasília), é a primeira aula do Seminário Patrimônio Brasil.
 >
 > **Tema:** Será que a sua família precisa de estruturação patrimonial?
 >
-> Hoje eu mostro, com casos reais, o que acontece com o patrimônio de uma família quando ninguém se prepara: quanto o inventário cobra em dinheiro, quanto tempo os bens ficam parados e por que tanta família acaba brigando.
+> Hoje os especialistas do Patrimônio Brasil mostram o problema que quase nenhuma família calcula: como o patrimônio vai se perdendo em silêncio e o que o inventário tira de quem fica, em dinheiro, em tempo e em briga. Com casos reais.
 >
 > [versão fora do grupo] O link da transmissão e os materiais de cada aula saem pelo grupo oficial no WhatsApp. Entre pelo botão para receber.
 >

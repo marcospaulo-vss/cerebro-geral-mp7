@@ -3,7 +3,7 @@ tipo: copy
 canal: Grupo
 fase: CPL 2
 codigo: CPL2-GRUPO-00
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,11 +11,12 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | terça, 10/11 · CPL 2 · Como evitar o inventário e proteger o que a sua família construiu [título exato a confirmar na planilha de roteiro, aba CPL 2] |
+| Dia | terça, 10/11 · CPL 2 |
 | Hora | 07h |
 | Canal | Grupo |
-| Público | todos os grupos MQL e GERAL |
-| Botão | — |
+| Público | todos os grupos VIP e GERAL |
+| Ideia central | a programação dos 3 dias, com o de hoje em destaque |
+| Botão / link | — |
 | Arte | — |
 | Status | para revisão |
 
@@ -25,10 +26,10 @@ status: para revisão
 
 > 🔴 *SEMINÁRIO PATRIMÔNIO BRASIL · AULA 2 HOJE, 10/11, ÀS 19H30 (BRASÍLIA)*
 >
-> *Tema de hoje:* Como evitar o inventário e proteger o que a sua família construiu
+> *Tema de hoje:* Como evitar o inventário e proteger o seu patrimônio?
 >
 > • Aula 1 · seg 09/11 · Será que a sua família precisa de estruturação patrimonial?
-> • Aula 2 · ter 10/11 · Como evitar o inventário e proteger o que a sua família construiu
+> • Aula 2 · ter 10/11 · Como evitar o inventário e proteger o seu patrimônio?
 > • Aula 3 · qua 11/11 · A ferramenta que protege o seu patrimônio de vez
 >
 > O link de cada aula sai aqui. Desconfie de links com desconto: os números oficiais são os deste grupo.

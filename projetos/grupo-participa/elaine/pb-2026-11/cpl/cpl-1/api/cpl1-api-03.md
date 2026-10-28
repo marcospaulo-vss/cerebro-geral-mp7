@@ -3,7 +3,7 @@ tipo: copy
 canal: API
 fase: CPL 1
 codigo: CPL1-API-03
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,16 +11,17 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | segunda, 09/11 · CPL 1 · Será que a sua família precisa de estruturação patrimonial? |
+| Dia | segunda, 09/11 · CPL 1 |
 | Hora | 18h30 |
 | Canal | API |
 | Template | `pb_2026_11_cpl_1hora` |
 | Público | toda a base |
-| Botão | [LINK_CPL1] |
-| Arte | `pb_cpl1_1hora.jpg` |
+| Ideia central | falta 1 hora: Será que a sua família precisa de estruturação patrimonial? |
+| Botão / link | [LINK_CPL1] |
+| Arte | `pb_cpl1_1hora_esp.jpg` [a gerar] |
 | Status | para revisão |
 
-**Texto com as variáveis** ({{1}} nome · {{2}} aula · {{3}} tema):
+**Texto** ({{1}} nome · {{2}} aula · {{3}} tema):
 
 > Lembrete da sua inscrição: {{1}}, falta 1 hora para a {{2}} do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília). Tema: "{{3}}". O acesso está no botão abaixo.
 >
@@ -28,4 +29,4 @@ status: para revisão
 >
 > [Assistir à aula] [Sair]
 
-**Valores de hoje:** {{2}} = primeira aula · {{3}} = Será que a sua família precisa de estruturação patrimonial?.
+**Valores de hoje:** {{2}} = primeira aula · {{3}} = Será que a sua família precisa de estruturação patrimonial?

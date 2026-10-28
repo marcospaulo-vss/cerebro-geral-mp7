@@ -14,7 +14,7 @@
 #      planilha.py doc_html <idPasta> "<nome do doc>" <arquivo.html> [--substituir] (Drive: Google Doc a partir do HTML)
 # Config em ~/.config/planilha/ponte: 1ª linha a URL do app da web, 2ª a chave.
 import json, os, sys, urllib.request
-url, chave = open(os.path.expanduser("~/.config/planilha/ponte")).read().split()[:2]
+url, chave = open(os.path.expanduser(os.environ.get("PLANILHA_PONTE", "~/.config/planilha/ponte"))).read().split()[:2]
 op, sid = sys.argv[1], sys.argv[2]
 p = {"chave": chave, "op": op, "id": sid}
 if op == "pasta": p["pai"], p["nome"] = sid, sys.argv[3]

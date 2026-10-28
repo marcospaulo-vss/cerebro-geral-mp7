@@ -1,7 +1,8 @@
 """Monta as abas CONFIG, NOTAS, E-MAIL, GRUPO, AGENDA e INSCRITOS da planilha de mensageria do PB no modelo da planilha
 do ATM 2 (só o formato; o conteúdo é todo do Patrimônio Brasil) e aplica o visual de seções em todas, inclusive na API.
-Lê as abas antigas do PB do backup (PB_BACKUP=pasta com EMAIL.json e GRUPO.json) e o notas.md do projeto.
-Uso: PB_BACKUP=<pasta> python3 -I monta-abas-modelo.py"""
+Lê as abas antigas do PB do backup (PB_BACKUP=pasta com EMAIL.ler.json, GRUPO (ANTIGA).ler.json e LIGAÇÃO.ler.json), o notas.md do projeto
+e o manifesto da régua completa (PB_MANIFESTO, saída do gera-regua-completa.py) com os ids dos docs em cpl/drive-ids.tsv.
+Uso: PB_BACKUP=<pasta> PB_MANIFESTO=<manifesto.json> python3 -I monta-abas-modelo.py [config notas email grupo ligacao dashboard agenda inscritos]"""
 import json, os, re, subprocess
 PB = '1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M'
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -32,7 +33,9 @@ class Aba:
         self.nome, self.cab, self.n = nome, cab, len(cab)
         self.L, self.secoes, self.cabs, self.dados, self.totais = [], [], [], [], []
         self.linha([titulo]); self.linha([como]); self.linha(['']); self.resumo = 3
-    def linha(self, r): self.L.append((list(r) + [''] * self.n)[:self.n]); return len(self.L)
+    def linha(self, r):
+        r = ["'" + c if isinstance(c, str) and re.match(r'^\d{1,2}/\d{1,2}(/\d{4})?$', c) else c for c in r]  # data como texto
+        self.L.append((list(r) + [''] * self.n)[:self.n]); return len(self.L)
     def secao(self, titulo):
         self.fecha()
         if len(self.L) > 3: self.linha([''])
@@ -111,54 +114,111 @@ def notas():
     for r in linhas: a.linha(r)
     a.grava([95, 70, 80, 520, 420, 95, 95, 80, 160], alt_dados=40)
 
+MAN = json.load(open(os.environ['PB_MANIFESTO']))  # gera-regua-completa.py
+DOCS = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(AQUI, '../../cpl/drive-ids.tsv')) if '\t' in l)
+def bk(nome): return json.load(open(os.path.join(BK, nome)))['r']
+def doc(cod): return lk(f'https://docs.google.com/document/d/{DOCS[cod]}/edit', '📄 abrir copy') if cod in DOCS else ''
+def hh(h): return re.sub(r'^(\d{1,2})h(\d\d)?$', lambda m: f'{int(m.group(1)):02d}:{m.group(2) or "00"}', h)
+def assunto(p):
+    md = p.get('corpo') or open(os.path.join(AQUI, '../..', p['arquivo'])).read()
+    m = re.search(r'\*\*Assunto:\*\* (.+)', md); n = re.search(r'\*\*Pré-cabeçalho:\*\* (.+)', md)
+    return (m.group(1).strip() if m else ''), (n.group(1).strip() if n else '')
+def pub(s):
+    if s == 'ver arquivo': return 'Toda a base (no grupo + fora VIP + fora GERAL)'
+    return s[0].upper() + s[1:]
+def obs(p): return 'Aguarda definição (ver colchetes no doc)' if p['status'] == 'aguarda definição' else 'Copy em revisão'
+def da_regua(canal, fases):
+    for p in MAN:
+        if p['canal'] == canal and p['fase'] in fases: yield p
+SECOES = [('🔴', 'AQUECIMENTO · LIVES 2 A 4 · 28/10, 02/11 e 04/11', ('AQUECIMENTO',)), ('🟡', 'CONTAGEM E PONTE · 04 a 08/11', ('CONTAGEM', 'PONTE')),
+          ('🟣', 'CPL 1 · seg 09/11 · o problema', ('CPL 1',)), ('🟣', 'CPL 2 · ter 10/11 · a solução + calculadora O Número', ('CPL 2',)),
+          ('🟣', 'CPL 3 · qua 11/11 · o sistema + abertura da Sessão de Viabilidade', ('CPL 3',)), ('⚪', 'REPLAY · qui 12/11', ('REPLAY',)),
+          ('⚪', 'TREPLAY · sex 13/11', ('TREPLAY',)), ('⚪', 'CARRINHO · sáb 14/11', ('CARRINHO',)), ('⚪', 'FECHAMENTO · dom 15/11', ('FECHAMENTO',))]
+
 def email():
-    old = json.load(open(os.path.join(BK, 'EMAIL.json')))['r']
+    old = bk('EMAIL.ler.json')
     cab = ['ETAPA', 'DATA', 'HORÁRIO', 'PEÇA / CAMPANHA', 'LINK', 'PÚBLICO / LISTA', 'COPY', 'HORÁRIO REAL', 'TESTE', 'STATUS', 'ENVIADOS', 'ENTREGUES', '% ENTREGA',
-           'ABERTOS', '% ABERTURA', 'CLIQUES', '% CLIQUE', 'FALHAS', '% FALHAS', 'TIPO', 'ASSUNTOS A / B / C', 'PRÉ-CABEÇALHO', 'CAMPANHA AC', 'DESCADASTROS', 'OBSERVAÇÃO']
-    a = Aba('E-MAIL', '📧 E-MAIL · ActiveCampaign · Seminário Patrimônio Brasil', 'Como ler: cada seção é uma etapa, em ordem de horário · STATUS: ENVIADA, AGENDADA, PENDENTE, CANCELADA · remetente Elaine Montenegro · sem custo', cab)
+           'ABERTOS', '% ABERTURA', 'CLIQUES', '% CLIQUE', 'FALHAS', '% FALHAS', 'TIPO', 'ASSUNTO', 'PRÉ-CABEÇALHO', 'CAMPANHA AC', 'IDEIA CENTRAL', 'OBSERVAÇÃO']
+    a = Aba('E-MAIL', '📧 E-MAIL · ActiveCampaign · Seminário Patrimônio Brasil', 'Como ler: cada seção é uma etapa, em ordem de horário · STATUS: ENVIADA, AGENDADA, PENDENTE, CANCELADA · voz do conjunto, assinado "Especialistas do Patrimônio Brasil" · sem custo · copy de cada peça no Google Doc (coluna COPY)', cab)
     st = {'ENVIADO': 'ENVIADA', 'REVISÃO': 'PENDENTE'}
     def conv(r):
         dt = r[1].split(' ')
-        return [r[0], dt[0], dt[1] if len(dt) > 1 else '', r[2], lk(r[3], '🔗 link') if r[3].startswith('http') else r[3], r[4], r[5], dt[1] if r[6] == 'ENVIADO' and len(dt) > 1 else '',
-                '', st.get(r[6], r[6]), r[7], r[8], r[9], r[10], r[11], r[12], r[13], r[14], r[15], r[17], '', '', r[16], '', 'Copy em revisão' if r[6] == 'REVISÃO' else '']
-    grupos = [('⚙️ 1 · AUTOMÁTICO · onboarding (time)', lambda r: r[17] == 'AUTOMAÇÃO'), ('🔴 2 · AQUECIMENTO · LIVE 1 · seg 26/10', lambda r: r[0] == 'AQUECIMENTO'),
-              ('🔁 3 · RECUPERAÇÃO DO GRUPO · fora do grupo · E1 a E5', lambda r: r[0] == 'RECUPERAÇÃO'), ('🟣 4 · CPL 1 · 09/11', lambda r: r[0] == 'CPL1'),
-              ('🟣 5 · CPL 2 · 10/11', lambda r: r[0] == 'CPL2'), ('🟣 6 · CPL 3 · 11/11', lambda r: r[0] == 'CPL3')]
-    dados = [r + [''] * 18 for r in old[1:40] if r[2] and r[0] not in ('TOTAL REALIZADO',)]
-    for t, f in grupos:
-        a.secao(t)
+        return [r[0] or 'AUTOMÁTICO', dt[0], dt[1] if len(dt) > 1 else '', r[2], lk(r[3], '🔗 link') if r[3].startswith('http') else r[3], r[4], r[5], dt[1] if r[6] == 'ENVIADO' and len(dt) > 1 else '',
+                '', st.get(r[6], r[6]), r[7], r[8], r[9], r[10], r[11], r[12], r[13], r[14], r[15], r[17], '', '', r[16], '', '']
+    dados = [r + [''] * 18 for r in old[1:40] if r[2] and r[0] not in ('TOTAL REALIZADO',) and not r[0].startswith('CPL')]
+    for t_, f in [('⚙️ 1 · AUTOMÁTICO · onboarding (time)', lambda r: r[17] == 'AUTOMAÇÃO'), ('🔴 2 · AQUECIMENTO · LIVE 1 · seg 26/10', lambda r: r[0] == 'AQUECIMENTO'),
+                  ('🔁 3 · RECUPERAÇÃO DO GRUPO · fora do grupo · E1 a E5', lambda r: r[0] == 'RECUPERAÇÃO')]:
+        a.secao(t_)
         for r in dados:
             if f(r): a.linha(conv(r))
+    for k, (em, tit, fases) in enumerate(SECOES, 4):
+        a.secao(f'{em} {k} · {tit}')
+        for p in da_regua('E-mail', fases):
+            if p['fase'] == 'AQUECIMENTO' and p['data'] in ('26/10',): continue
+            ass, pre = assunto(p)
+            pp = pub(p['publico'])
+            if p['fase'] == 'AQUECIMENTO' and p['peca'].count(' · ') >= 4: pp = p['peca'].split(' · ')[-1][0].upper() + p['peca'].split(' · ')[-1][1:]
+            hora = '16:00' if ' tarde ' in p['peca'] else hh(p['hora'])
+            a.linha([p['fase'], p['data'] + '/2026', hora, p['peca'].replace('`', ''), p['botao'] if p['botao'].startswith('[') else '', pp, doc(p['codigo']), '', '', 'PENDENTE',
+                     '', '', '', '', '', '', '', '', '', 'DISPARO', ass, pre, '', p['ideia'], obs(p)])
     fim = len(a.L)
-    a.total(['TOTAL REALIZADO', '', '', 'Só as linhas ENVIADA', '', '', '', '', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";K1:K{fim})'])
-    a.L[2][0] = f'="📧 E-MAILS ENVIADOS ATÉ AGORA: "&TEXT(K{len(a.L)};"#,##0")&"   ·   ENVIOS: "&COUNTIF(J1:J{fim};"ENVIADA")&" feitos, "&COUNTIF(J1:J{fim};"PENDENTE")&" pendentes"'
-    a.grava([110, 85, 70, 300, 90, 260, 200, 75, 55, 90] + [75] * 9 + [90, 220, 200, 100, 90, 220])
+    a.total(['TOTAL REALIZADO', '', '', 'Só as linhas ENVIADA', '', '', '', '', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";K1:K{fim})', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";N1:N{fim})', '', f'=SUMIF(J1:J{fim};"ENVIADA";P1:P{fim})'])
+    a.L[2][0] = f'="📧 E-MAILS ENVIADOS ATÉ AGORA: "&TEXT(K{len(a.L)};"#,##0")&"   ·   PEÇAS: "&COUNTIF(J1:J{fim};"ENVIADA")&" enviadas, "&COUNTIF(J1:J{fim};"PENDENTE")&" pendentes"'
+    a.grava([110, 85, 70, 300, 90, 260, 110, 75, 55, 90] + [75] * 9 + [90, 300, 240, 100, 300, 220])
 
 def grupo():
-    old = json.load(open(os.path.join(BK, 'GRUPO.json')))['r']
-    cab = ['ETAPA', 'DATA', 'HORÁRIO', 'PEÇA / CAMPANHA', 'LINK', 'PÚBLICO / LISTA', 'COPY', 'HORÁRIO REAL', 'TESTE', 'STATUS', 'SOBRE O QUÊ', 'FORMATO', 'CONTA (SENDFLOW)', 'ARTE', 'LINK DA ARTE', 'OBSERVAÇÃO']
-    a = Aba('GRUPO', '📲 GRUPOS · SendFlow · Seminário Patrimônio Brasil', 'Como ler: cada seção é uma etapa, em ordem de horário · mensagens para quem já está nos grupos (VIP e GERAL) · STATUS: ENVIADA, AGENDADA, PENDENTE, CANCELADA', cab)
-    fases = []
-    for r in old[1:70]:
+    old = bk('GRUPO (ANTIGA).ler.json')
+    cab = ['ETAPA', 'DATA', 'HORÁRIO', 'PEÇA / CAMPANHA', 'LINK', 'PÚBLICO / LISTA', 'COPY', 'HORÁRIO REAL', 'TESTE', 'STATUS', 'IDEIA CENTRAL', 'FORMATO', 'CONTA (SENDFLOW)', 'ARTE', 'ENVIADOS', 'OBSERVAÇÃO']
+    a = Aba('GRUPO', '📲 GRUPOS · SendFlow · Seminário Patrimônio Brasil', 'Como ler: cada seção é uma etapa, em ordem de horário · mensagens para quem já está nos grupos (VIP e GERAL) · STATUS: ENVIADA, AGENDADA, PENDENTE, CANCELADA · copy no Google Doc (coluna COPY)', cab)
+    a.secao('🔴 1 · AQUECIMENTO · avisos das lives (plano do time)')
+    for r in old[1:10]:
         r = r + [''] * 11
-        if not r[3]: continue
-        f = r[0].strip()
-        etapa = 'AQUECIMENTO' if f.startswith(('AQUEC', 'FALTA')) else f
-        if etapa not in fases: fases.append(etapa)
-    titulos = {'AQUECIMENTO': '🔴 1 · AQUECIMENTO E CONTAGEM · lives e faltam X dias', 'CPL1': '🟣 2 · CPL 1 · 09/11', 'CPL2': '🟣 3 · CPL 2 · 10/11', 'CPL3': '🟣 4 · CPL 3 · 11/11',
-               'REPLAY': '⚪ 5 · REPLAY · 12/11', 'TREPLAY': '⚪ 6 · TREPLAY · 13/11', 'CARRINHO': '⚪ 7 · CARRINHO · 14/11', 'FECHAMENTO': '⚪ 8 · FECHAMENTO · 15/11'}
-    for etapa in fases:
-        a.secao(titulos.get(etapa, etapa))
-        for r in old[1:70]:
-            r = r + [''] * 11
-            f = r[0].strip()
-            if not r[3] or ('AQUECIMENTO' if f.startswith(('AQUEC', 'FALTA')) else f) != etapa: continue
-            a.linha([f, r[1], r[2], r[3], lk(r[4], '🔗 link') if r[4].startswith('http') else r[4], 'Grupos VIP e GERAL', lk(r[5], '📄 abrir copy') if r[5].startswith('http') else r[5],
-                     '', '', {'REVISÃO': 'PENDENTE', '': 'PENDENTE'}.get(r[7], r[7]), r[6], '', '', '', '', 'Copy em revisão' if r[7] == 'REVISÃO' else ''])
+        if not r[3] or not r[0].startswith('AQUEC'): continue
+        a.linha([r[0], r[1], r[2], r[3], lk(r[4], '🔗 live') if r[4].startswith('http') else r[4], 'Grupos VIP e GERAL', lk(r[5], '📄 abrir copy') if r[5].startswith('http') else r[5],
+                 '', '', 'CANCELADA' if r[1].startswith('28/10') else 'PENDENTE', 'aviso da live do dia', 'texto', '', '', '',
+                 'Cancelada: na Live 2 só API e e-mail, nada no grupo (Marcos Paulo e Ana Vieira, 28/10)' if r[1].startswith('28/10') else 'Roteiro: convite de live sai por API, e-mail, SMS e ligação, não como rotina no grupo; confirmar se vai'])
+    for k, (em, tit, fases) in enumerate(SECOES[1:], 2):
+        a.secao(f'{em} {k} · {tit}')
+        for p in da_regua('Grupo', fases):
+            fmt = 'nome + descrição' if 'descrição' in p['peca'] else 'vídeo' if 'vídeo' in p['peca'] else 'PDF' if 'material' in p['peca'] else 'áudio' if 'áudio' in p['peca'] else 'imagem + texto' if p['arte'] not in ('—', '') else 'texto'
+            a.linha([p['fase'], p['data'] + '/2026', hh(p['hora']), p['peca'], p['botao'] if p['botao'] not in ('—',) else '', pub(p['publico']), doc(p['codigo']), '', '', 'PENDENTE',
+                     p['ideia'], fmt, '', p['arte'].replace('`', ''), '', obs(p)])
     fim = len(a.L)
     a.L[2][0] = f'="📲 GRUPOS: "&COUNTIF(J1:J{fim};"ENVIADA")&" mensagens feitas · "&COUNTIF(J1:J{fim};"PENDENTE")&" pendentes"'
-    a.grava([120, 85, 70, 330, 90, 160, 110, 75, 55, 90, 260, 90, 120, 90, 90, 200])
+    a.grava([120, 85, 70, 300, 110, 180, 110, 75, 55, 90, 320, 110, 120, 200, 80, 260])
 
+def ligacao():
+    old = bk('LIGAÇÃO.ler.json')
+    cab = ['ETAPA', 'DATA', 'HORÁRIO', 'PEÇA / CAMPANHA', 'LINK', 'PÚBLICO / LISTA', 'COPY', 'STATUS', 'ENTREGUES', 'ATENDIDOS', 'CUSTO (R$)', 'OBSERVAÇÃO']
+    a = Aba('LIGAÇÃO', '📞 LIGAÇÃO · Seminário Patrimônio Brasil', 'Lembrete por ligação nos dias de aula (concepção, seção 13). Quem faz e para quem: a definir com o Arthur.', cab)
+    a.secao('🟣 1 · AULAS · 09, 10 e 11/11')
+    for p in da_regua('Ligação', ('CPL 1', 'CPL 2', 'CPL 3')):
+        a.linha([p['fase'], p['data'] + '/2026', hh(p['hora']), p['peca'], p['botao'], pub(p['publico']), doc(p['codigo']), 'PENDENTE', '', '', '', obs(p)])
+    a.secao('⚪ 2 · REPLAY E TREPLAY · 12 e 13/11 (plano do time)')
+    for r in old[1:]:
+        r = r + [''] * 11
+        if r[0] in ('REPLAY', 'TREPLAY'): a.linha([r[0], r[1], r[2], r[3], '', '[a definir]', '', 'PENDENTE', '', '', '', 'A definir'])
+    a.grava([110, 85, 70, 280, 110, 220, 110, 90, 80, 80, 90, 260])
+
+def dashboard():
+    cab = ['CANAL', 'PEÇAS NA RÉGUA', 'ENVIADAS', 'PENDENTES', 'ENVIOS (PESSOAS)', 'ABERTOS / LIDAS', 'CLIQUES', 'FALHAS', 'CUSTO (R$)', 'ONDE']
+    a = Aba('DASHBOARD', '📊 DASHBOARD · Seminário Patrimônio Brasil · visão consolidada da mensageria', 'Tudo por fórmula, das abas API, E-MAIL, GRUPO e LIGAÇÃO (e do PAINEL, que lê a Infobip). Régua completa e um Google Doc por peça no Drive (CONFIG).', cab)
+    a.L[2] = [''] * 10
+    a.secao('🔵 POR CANAL')
+    c = lambda aba, col, st: f'=COUNTIF(\'{aba}\'!{col}:{col};"{st}")'
+    s = lambda aba, scol, vcol: f'=SUMIF(\'{aba}\'!{scol}:{scol};"ENVIADA";\'{aba}\'!{vcol}:{vcol})'
+    a.linha(['📱 API (Infobip 2976)', f"=COUNTIF('API'!J:J;\"ENVIADA\")+COUNTIF('API'!J:J;\"PENDENTE\")", c('API', 'J', 'ENVIADA'), c('API', 'J', 'PENDENTE'),
+             s('API', 'J', 'K'), s('API', 'J', 'L'), s('API', 'J', 'P'), s('API', 'J', 'R'), s('API', 'J', 'X'), 'aba API'])
+    a.linha(['📧 E-mail (AC)', f"=COUNTIF('E-MAIL'!J:J;\"ENVIADA\")+COUNTIF('E-MAIL'!J:J;\"PENDENTE\")", c('E-MAIL', 'J', 'ENVIADA'), c('E-MAIL', 'J', 'PENDENTE'),
+             s('E-MAIL', 'J', 'K'), s('E-MAIL', 'J', 'N'), s('E-MAIL', 'J', 'P'), s('E-MAIL', 'J', 'R'), 0, 'aba E-MAIL'])
+    a.linha(['📲 Grupo (SendFlow)', f"=COUNTIF('GRUPO'!J:J;\"ENVIADA\")+COUNTIF('GRUPO'!J:J;\"PENDENTE\")", c('GRUPO', 'J', 'ENVIADA'), c('GRUPO', 'J', 'PENDENTE'), '', '', '', '', 0, 'aba GRUPO'])
+    a.linha(['📞 Ligação', f"=COUNTIF('LIGAÇÃO'!H:H;\"ENVIADA\")+COUNTIF('LIGAÇÃO'!H:H;\"PENDENTE\")", c('LIGAÇÃO', 'H', 'ENVIADA'), c('LIGAÇÃO', 'H', 'PENDENTE'), '', '', '', '', '', 'aba LIGAÇÃO'])
+    f_ = len(a.L)
+    a.total(['TOTAL'] + [f'=SUM({col(k)}{f_ - 3}:{col(k)}{f_})' for k in range(2, 10)] + [''])
+    a.secao('🟡 CUSTO DE API')
+    a.linha(['Gasto até agora', '', '', '', '', '', '', '', "=VLOOKUP(\"TOTAL REALIZADO\";'API'!A:X;24;0)", 'R$ 0,07 por envio Utilidade'])
+    a.linha(['Projetado até 15/11', '', '', '', '', '', '', '', "=VLOOKUP(\"TOTAL PROJETADO\";'API'!A:X;24;0)", 'sem teto: orçamento aprovado pelo Arthur'])
+    a.grava([220, 120, 100, 100, 130, 130, 100, 100, 120, 260])
 def agenda():
     a = Aba('AGENDA', '🗓️ AGENDA · Patrimônio Brasil · o que saiu e o que está marcado', 'Uma linha por envio ou tarefa, em ordem de horário (Brasília).', ['QUANDO', 'CANAL', 'AÇÃO', 'STATUS', 'QUEM', 'CUSTO', 'OBSERVAÇÃO'])
     a.L[2] = [''] * 7
@@ -193,4 +253,5 @@ def inscritos():
     a.grava([170, 120, 260, 300])
 
 if __name__ == '__main__':
-    config(); notas(); email(); grupo(); agenda(); inscritos()
+    import sys
+    for f in (sys.argv[1:] or ['config', 'notas', 'email', 'grupo', 'ligacao', 'dashboard', 'agenda', 'inscritos']): globals()[f]()

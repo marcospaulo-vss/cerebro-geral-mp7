@@ -3,7 +3,7 @@ tipo: copy
 canal: Grupo
 fase: CPL 2
 codigo: CPL2-GRUPO-01
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão
 ---
 
@@ -11,20 +11,21 @@ status: para revisão
 
 | | |
 |---|---|
-| Dia | terça, 10/11 · CPL 2 · Como evitar o inventário e proteger o que a sua família construiu [título exato a confirmar na planilha de roteiro, aba CPL 2] |
+| Dia | terça, 10/11 · CPL 2 |
 | Hora | 09h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Botão | [LINK_CPL2] |
-| Arte | `pb_cpl2_hoje.jpg` |
+| Ideia central | é hoje: a solução |
+| Botão / link | [LINK_CPL2] |
+| Arte | `pb_cpl2_hoje_esp.jpg` [a gerar] |
 | Status | para revisão |
 
 > *É HOJE* 🔴
 >
-> Hoje, terça, 10/11, às *19h30* (horário de Brasília), começa a *Aula 2* do Seminário Patrimônio Brasil.
+> Hoje, terça, 10/11, às *19h30* (horário de Brasília), é a *Aula 2* do Seminário Patrimônio Brasil.
 >
-> *Tema:* Como evitar o inventário e proteger o que a sua família construiu
+> *Tema:* Como evitar o inventário e proteger o seu patrimônio?
 >
-> Ontem você viu o tamanho do problema. Hoje é o dia dos caminhos: o que existe para a família não passar pelo inventário e quando cada caminho faz sentido. No meio da aula, a calculadora O Número é liberada no app, e você descobre o número da sua família.
+> Ontem você viu o tamanho do problema. Hoje é o dia da solução: como organizar o patrimônio para a família não passar pelo inventário, sem que os pais percam o controle do que construíram. No meio da aula, a calculadora O Número é liberada, e você descobre o número da sua família.
 >
 > Salve o horário. O link sai aqui no grupo.

@@ -1,10 +1,12 @@
 ---
 tipo: plano
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 status: para revisão e aprovação
 ---
 
 # Régua de mensageria dos CPLs 1, 2 e 3
+
+> **28/10: a régua completa (contagem, ponte, CPLs, replay, treplay, carrinho e fechamento) está em [[projetos/grupo-participa/elaine/pb-2026-11/planos/regua-completa|planos/regua-completa]]**, gerada por `pecas/fonte/gera-regua-completa.py`, com os temas oficiais do roteiro (título da Aula 2: "Como evitar o inventário e proteger o seu patrimônio?") e a voz do conjunto. No Drive: pasta `MENSAGERIA COMPLETA · versão atual (28-10)` dentro da pasta da régua, e o doc `00 · RÉGUA COMPLETA`. As pastas 01 a 04 de fora são a versão de 26/10. Este arquivo fica como histórico da versão de 26/10.
 
 Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]. Continua a régua do [[projetos/grupo-participa/elaine/pb-2026-11/aquecimento/README|aquecimento]]. Os CPLs 4 e 5 (replay de 12/11 e treplay de 13/11) e o fechamento ficam para depois (pedido do Marcos Paulo em 26/10). Fonte das datas e da oferta: gp-operacoes, `projetos/2026-11-seminario-conjunto/concepcao.md`, seções 1, 3, 6, 13 e 14.
 
@@ -18,7 +20,7 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Cada documento traz a ficha da peça, a **prévia** de como o lead recebe (balão do WhatsApp da API, mensagem no grupo, descrição do grupo ou e-mail aberto, com a arte), o link da arte em 1080 × 1350 e a copy. A planilha tem as colunas Prévia, Arte e uma miniatura (`=IMAGE`). Artes e prévias ficam no gist `e09793edc0d59dcf45f504d949a8b8b7` (`pb_cpl<n>_<momento>.jpg`, `previa_<código>.jpg`). Geradores: `gera-arte-live-dia.js` (artes, agora também `cpl1` a `cpl3`), `monta-previas.py` + `gera-previa.js` + `corta-previa.py` (prévias) e `gera-doc-html.py` (documentos).
 
-Pastas: `01 · Aquecimento`, `02 · CPL 1 · seg 09-11`, `03 · CPL 2 · ter 10-11`, `04 · CPL 3 · qua 11-11 · abertura do carrinho`. Cada uma com `API`, `E-mail` e `Grupo`, um Google Doc por copy. Ids dos docs: `cpl/drive-ids.tsv`. As copies também ficam aqui em `cpl/cpl-<n>/<canal>/`, geradas por `pecas/fonte/gera-regua-cpl.py`.
+Pastas: `01 · Aquecimento`, `02 · CPL 1 · seg 09-11`, `03 · CPL 2 · ter 10-11`, `04 · CPL 3 · qua 11-11 · abertura do carrinho`. Cada uma com `API`, `E-mail` e `Grupo`, um Google Doc por copy. Ids dos docs: `cpl/drive-ids.tsv`. As copies também ficam aqui em `cpl/cpl-<n>/<canal>/`, geradas por `pecas/fonte/gera-regua-completa.py` (antes `gera-regua-cpl.py`).
 
 ## Os três dias
 
