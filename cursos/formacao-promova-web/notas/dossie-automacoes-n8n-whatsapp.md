@@ -2,14 +2,14 @@
 tipo: dossie
 curso: formacao-promova-web
 especialista: Luiz Eduardo Fonseca (Promovaweb)
-atualizado: 2026-10-21
+atualizado: 2026-10-28
 ---
 
 # Dossiê: tudo que dá para fazer com as automações da Formação Promova Web (n8n + WhatsApp)
 
 Ficha do curso: [[cursos/formacao-promova-web/CURSO]]. Perfil do professor: [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS]].
 
-**Base:** leitura de 356 aulas transcritas (#F083 a #F438): setup das ferramentas, as 225 aulas de n8n, as 26 de WhatsApp e as 34 de Mautic. Ficaram de fora a VPS (#F001 a #F082), a produtividade e o empreendedorismo. O detalhe de cada faixa, com a aula de origem de cada item, está nas 10 notas da seção 7.
+**Base:** leitura de 356 aulas transcritas (#F083 a #F438): setup das ferramentas, as 225 aulas de n8n, as 26 de WhatsApp e as 34 de Mautic. O detalhe de cada faixa, com a aula de origem de cada item, está nas notas da seção 7. Em 2026-10-28 entraram as faixas que faltavam (VPS e Swarm, Mautic lido por inteiro, produtividade: notas 11 a 18), e o dossiê geral do professor passou a ser o [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|perfil e frameworks]]. Este arquivo continua sendo o catálogo de ideias de n8n e WhatsApp.
 
 ---
 
@@ -288,4 +288,12 @@ Cada ideia traz o gatilho, os passos e o resultado. A coluna "Precisa" diz se d�
 | [[cursos/formacao-promova-web/notas/07-n8n-escala-manutencao-e-backup]] | #F331 a #F378 | Escala, upgrade, usuários, backup no GitHub, básico |
 | [[cursos/formacao-promova-web/notas/08-whatsapp-evolution-parte-1]] | #F379 a #F391 | Evolution: instâncias, chaves, anti-ban, proxy |
 | [[cursos/formacao-promova-web/notas/09-whatsapp-chatwoot-eventos-e-filas]] | #F392 a #F404 | Chatwoot, eventos, RabbitMQ no n8n, node da Evolution |
-| [[cursos/formacao-promova-web/notas/10-mautic-automacao-de-marketing]] | #F405 a #F438 | Mautic (leitura parcial: transcrição suja) |
+| [[cursos/formacao-promova-web/notas/10-mautic-automacao-de-marketing]] | #F405 a #F438 | Mautic: visão geral (leitura parcial) |
+| [[cursos/formacao-promova-web/notas/11-configuracao-vps]] | #F001 a #F039 | VPS: Hetzner, DigitalOcean, firewall, SSH |
+| [[cursos/formacao-promova-web/notas/12-docker-swarm-traefik-wordpress-mautic]] | #F040 a #F082 | Stack do Swarm, bancos, WordPress, Mautic 4 |
+| [[cursos/formacao-promova-web/notas/13-mautic-1-fundamentos-crons-configuracoes]] | #F405 a #F410 | Mautic: crons e configurações |
+| [[cursos/formacao-promova-web/notas/14-mautic-2-contatos-campos-segmentos]] | #F411 a #F416 | Mautic: contatos, campos, segmentos |
+| [[cursos/formacao-promova-web/notas/15-mautic-3-formularios-ativos-focus]] | #F417 a #F423 | Mautic: formulários, ativos, Focus |
+| [[cursos/formacao-promova-web/notas/16-mautic-4-pontuacao-campanhas-optin-boas-vindas]] | #F424 a #F430 | Mautic: pontos, campanhas, opt-in, boas-vindas |
+| [[cursos/formacao-promova-web/notas/17-mautic-5-ebook-webinar-newsletter-emails]] | #F431 a #F438 | Mautic: e-book, webinar, newsletter, e-mails |
+| [[cursos/formacao-promova-web/notas/18-produtividade-segundo-cerebro-time-blocking]] | #F439 a #F460 | Segundo Cérebro e time blocking |

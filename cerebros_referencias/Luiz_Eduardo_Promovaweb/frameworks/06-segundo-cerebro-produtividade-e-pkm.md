@@ -1,37 +1,46 @@
 ---
 tipo: framework
-especialista: Luiz Eduardo Oliveira Fonseca (Promovaweb)
-tema: segundo-cerebro-produtividade-e-pkm
-atualizado: 2026-10-19
+cerebro: luiz-eduardo-promovaweb
+dominio: produtividade
+atualizado: 2026-10-28
 ---
 
-# Framework 06: Produtividade do Construtor de Sistemas e Segundo Cérebro
+# Framework 06: Segundo Cérebro, time blocking e limite de trabalho
 
-> **Origem:** Módulo 06 (Produtividade - 22 aulas: Segundo Cérebro, Time Blocking e ClickUp).  
-> **Objetivo:** Estabelecer uma rotina mental e operacional que proteja a capacidade cognitiva do desenvolvedor/arquiteto, transformando aprendizado caótico em ativos permanentes de inteligência.
+Volta para o [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|dossiê]]. Aula a aula, com o método numa página e a ponte para o Obsidian: [[cursos/formacao-promova-web/notas/18-produtividade-segundo-cerebro-time-blocking|Notas 18 (#F439–#F460)]].
 
----
+> **Em uma frase:** primeiro organizar a informação, depois o tempo, depois as tarefas; capture rápido, organize uma vez por semana, destile com as suas palavras e proteja o tempo com blocos por tipo de trabalho e hora para parar.
 
-## 1. A Filosofia do Segundo Cérebro na Prática
+## 1. Informação: o CODE de Tiago Forte (no Evernote dele)
 
-1. **A Mente Serve Para Ter Ideias, Não Para Guardá-las:**
-   - A tese central adaptada por Luiz Eduardo enfatiza que o cérebro humano é um processador de curto alcance com altíssima taxa de esquecimento.
-   - Todo comando de terminal, snippet de Docker Compose, regex do n8n ou arquitetura de campanha deve ser catalogado imediatamente após ser validado.
+| Etapa | Regra do Luiz |
+|---|---|
+| **Capturar** | tudo entra no Inbox sem triagem: foto, artigo pelo Web Clipper, e-mail encaminhado, áudio |
+| **Organizar** | revisão semanal de até 15 minutos, perguntando "preciso mesmo disso?" e apagando; pastas no PARA: projetos ativos, áreas, recursos, arquivo morto |
+| **Destilar** | reescrever com as suas palavras, adaptado à sua área, para o "você daqui a 5 anos" |
+| **Expressar** | o conhecimento destilado vira conteúdo, aula, processo; uma base da empresa alimentada pela equipe é, para ele, o maior ativo do negócio |
 
-2. **O Ciclo CODE Adaptado ao Obsidian MP7:**
-   - **Capture (Capturar):** Captura rápida sem julgamento na `inbox.md` ou Bloco de Notas.
-   - **Organize (Organizar):** Roteamento semanal para a pasta de destino (`comercial/`, `mensageria/`, `cursos/`, `cerebros_referencias/`).
-   - **Distill (Destilar):** Extrair o ouro (apenas frameworks, parâmetros e comandos reais; transcrição crua não entra no cérebro central).
-   - **Express (Expressar):** Transformar notas em agentes de automação, skills executáveis ou esteiras em produção.
+- **Poucos contêineres e muitas tags:** um caderno por área, nunca um por curso; uma nota por tema que vai crescendo.
+- **Projeto termina, área não.** Projeto ativo fica nos atalhos e sai quando acaba; o arquivo morto é o único lugar de "capturar e esquecer".
+- **Sem template de propósito:** o sistema nasce da sua rotina.
 
----
+## 2. Tempo: time blocking
 
-## 2. Metodologia Time Blocking (Gestão de Calendário)
+- **O bloco é uma categoria, não uma tarefa** ("Gravação", "Cuidados pessoais").
+- Agrupe por contexto; o trabalho que exige silêncio vai no período protegido.
+- Um calendário só, uma cor por tipo de bloco; intervalos de 5 a 15 minutos entre blocos.
+- **Celular e grupos só nos intervalos.** Só reuniões e consultorias são fixas; o resto se remaneja.
 
-1. **Blocos de Foco Profundo (Deep Work):**
-   - Janelas de 90 a 120 minutos sem notificações, dedicadas exclusivamente à construção de infraestrutura (VPS, Swarm, workflows complexos de n8n).
-   - Comunicações (Slack, WhatsApp, e-mail) são restritas a blocos periféricos no início e fim do dia.
+## 3. Limite: o recado do burnout
 
-2. **Divisão Rígida entre Operação e Estratégia:**
-   - **Bloco Operacional:** Responder transbordo no Chatwoot, verificar logs de erro no n8n, monitorar saúde das VPS no Hetzner.
-   - **Bloco Estratégico:** Desenhar novos funis no Mautic, refatorar código dos agentes, documentar frameworks de referência.
+- Hora para começar e para parar; demanda que chega fora do bloco é agendada, não atendida na hora.
+- Sem trabalho no fim de semana e no feriado.
+- **Responder grupo alheio sem objetivo é trabalho de graça** (só com fim claro: networking, autoridade, cliente).
+
+## 4. Tarefas (só a abertura)
+
+No ClickUp, tarefa vencida vira pendente e pede decisão (fazer hoje ou reagendar). Citando David Allen: o pior é esquecer que deixou de fazer. A parte prática do ClickUp não está nas aulas transcritas.
+
+## 5. Para o Marcos Paulo
+
+O cofre já é a versão Obsidian disso: `inbox.md` = Inbox (esvaziado toda semana), pastas por tema = áreas, `arquivo/` = arquivo morto, "uma nota por assunto, informação nova entra na nota existente" = destilar. O que o curso acrescenta: a **revisão semanal com o direito de apagar**, o **projeto ativo à mão e retirado quando acaba** e o **time blocking com hora de parar**. Método do cofre: [[cerebros_referencias/Especialistas_Obsidian/frameworks/05-fluxo-de-captura-e-processamento|Obsidian fw 05]].

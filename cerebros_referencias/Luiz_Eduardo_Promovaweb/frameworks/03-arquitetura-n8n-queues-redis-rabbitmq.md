@@ -1,97 +1,61 @@
 ---
 tipo: framework
-especialista: Luiz Eduardo Oliveira Fonseca (Promovaweb)
-tema: arquitetura-n8n-queues-redis-rabbitmq
-atualizado: 2026-10-19
+cerebro: luiz-eduardo-promovaweb
+dominio: automacao
+atualizado: 2026-10-28
 ---
 
-# Framework 03: Arquitetura n8n Avançada — Filas, Redis e RabbitMQ
+# Framework 03: n8n que não perde dado
 
-> **Origem:** Módulo 03 (Integração N8N - 225 aulas).  
-> **Objetivo:** Projetar esteiras de integração empresariais tolerantes a falhas, capazes de processar milhões de requisições sem esgotar memória ou travar a execução do n8n.
+Volta para o [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|dossiê]]. Catálogo completo (gatilhos, nodes, peças de fila) na seção 3 do [[cursos/formacao-promova-web/notas/dossie-automacoes-n8n-whatsapp|dossiê de automações]]. Aula a aula: [[cursos/formacao-promova-web/notas/03-n8n-core-nodes-e-expressoes|Notas 03]], [[cursos/formacao-promova-web/notas/04-n8n-gatilhos-webhooks-e-http|04]], [[cursos/formacao-promova-web/notas/05-n8n-code-bancos-redis-rabbitmq|05]], [[cursos/formacao-promova-web/notas/06-n8n-erros-mautic-e-google|06]] e [[cursos/formacao-promova-web/notas/07-n8n-escala-manutencao-e-backup|07]].
 
----
+> **Em uma frase:** normalize na entrada, ponha numa fila o que não precisa de resposta na hora, apague da fila só no sucesso, falhe de propósito quando o dado está errado e escale olhando métrica.
 
-## 1. Modos de Operação do n8n: Single vs Queue Mode
+## 1. O desenho de todo fluxo
 
-| Modo | Características | Limitações | Cenário Ideal |
-| :--- | :--- | :--- | :--- |
-| **Regular (Single)** | Um único processo Node.js executa o editor web, recebe webhooks e processa as tarefas. | Se um webhook pesado travar a CPU ou a memória exceder 2 GB, a instância inteira cai. | Ambientes de desenvolvimento e baixíssimo volume (<5 requisições/min). |
-| **Queue Mode (Modo Fila)** | Separação estrita de responsabilidades: 1 contêiner Webhook, 1 contêiner Editor e múltiplos **Workers** independentes conectados via **Redis**. | Requer configuração de Redis e escalonamento de múltiplos contêineres. | **Operações corporativas, e-commerce, lançamentos e esteiras da Mensageria MP7.** |
+1. **Um gatilho por workflow** (exceção: GET e POST no mesmo path, para verificação de webhook).
+2. **Normalizar logo depois do gatilho** (Set): tipar, padronizar e descartar o que não usa. Cada sistema manda de um jeito; payload enxuto poupa memória e banco.
+3. **Validar e falhar de forma explícita** (Stop and Error): telefone inválido, template não aprovado, lista abaixo do mínimo. "Dado errado gravado em silêncio também é erro."
+4. **Gravar cópia do estado no início** e atualizar o status a cada etapa: dá auditoria e reprocesso só do que falhou.
+5. **Uma tarefa por workflow;** sub-rotina com Execute Workflow. Evite fluxos de 50 nodes e vários ramos no mesmo fluxo.
+6. **Nomear todo node** em camelCase, sem acento; NoOp no fim = fluxo concluído.
+7. **Timeout em todo fluxo** (10 minutos no exemplo) e fuso configurado antes de agendar.
 
----
+## 2. As peças que garantem a entrega
 
-## 2. Padrão de Arquitetura em Modo Fila (Queue Mode)
+| Peça | Para quê |
+|---|---|
+| RabbitMQ, fila Quorum, mensagem durável, **apagar só no sucesso** | se qualquer node falha, a mensagem volta e é reprocessada; sobrevive a reinício |
+| Paralelismo limitado (ex.: 5) | o padrão puxa tudo e derruba o n8n e o destino |
+| Filas encadeadas | grava → põe no CRM → dispara; se o CRM cai, nada se perde |
+| `x-delivery-count` | acha a mensagem envenenada que volta sempre |
+| HTTP Request "never error" + Switch por código | 2xx segue, 429 espera e repete, 401 desliga e avisa, 5xx volta para a fila |
+| Loop Over Items + Wait | espaça item a item (o Wait sozinho roda uma vez por lote) |
+| Redis SET com prazo | cache de token, ID e validação paga |
+| Redis INCR + Cron que zera | cota por dia (ex.: envios por número) |
+| Redis PUSH/POP | junta eventos e manda um resumo só |
+| Redis Pub/Sub | um aviso dispara vários fluxos no mesmo segundo |
+| Upsert por chave única (Mongo, MySQL UNIQUE + Ignore) | uma ficha por pessoa, sem duplicar |
+| Error Workflow | **só alerta**; não reprocessa. O tratamento é a fila |
 
-```
-                 ┌─────────────────────────────────┐
-                 │       TRAEFIK (HTTPS)           │
-                 └──────────────┬──────────────────┘
-                                │
-               ┌────────────────┴────────────────┐
-               ▼                                 ▼
-   ┌───────────────────────┐         ┌───────────────────────┐
-   │    n8n Editor (UI)    │         │     n8n Webhook       │
-   │ (Criação de Workflows)│         │(Recebe requisições)   │
-   └───────────┬───────────┘         └───────────┬───────────┘
-               │                                 │
-               │         ┌──────────────┐        │
-               └────────►│ REDIS SERVER │◄───────┘
-                         │ (Fila Bull)  │
-                         └──────┬───────┘
-                                │
-        ┌───────────────────────┼───────────────────────┐
-        ▼                       ▼                       ▼
-┌───────────────┐       ┌───────────────┐       ┌───────────────┐
-│ n8n Worker 01 │       │ n8n Worker 02 │       │ n8n Worker 03 │
-│ (Executa Nós) │       │ (Executa Nós) │       │ (Executa Nós) │
-└───────┬───────┘       └───────┬───────┘       └───────┬───────┘
-        │                       │                       │
-        └───────────────────────┼───────────────────────┘
-                                ▼
-                    ┌───────────────────────┐
-                    │  POSTGRESQL (Storage) │
-                    │(Histórico de Execução)│
-                    └───────────────────────┘
-```
+Webhook direto tem duas chances de perder (entrega e processamento); fila, nenhuma. "O máximo que puder usar fila, use."
 
-### Variáveis Críticas de Ambiente para Queue Mode:
-```env
-EXECUTIONS_MODE=queue
-QUEUE_BULL_REDIS_HOST=redis
-QUEUE_BULL_REDIS_PORT=6379
-DB_TYPE=postgresdb
-DB_POSTGRESDB_HOST=postgres
-DB_POSTGRESDB_PORT=5432
-EXECUTIONS_DATA_PRUNE=true
-EXECUTIONS_DATA_MAX_AGE=168 # Apagar histórico após 7 dias para não estourar disco
-```
+## 3. Dia de pico
 
----
+- **Modo fila:** editor na tela, webhook recebe, Redis guarda o job, worker executa. Worker caiu, nada se perde; **webhook caiu, perde a chamada**.
+- **Webhook dedicado** para o endpoint pesado (a live), com réplicas próprias. Respond to Webhook com worker lento afoga o webhook: isole.
+- **Escala do worker:** concorrência, depois CPU e memória, por último réplica. A concorrência do worker deve ser o dobro do paralelismo do RabbitMQ. Webhook vale duas réplicas desde cedo.
+- **Polling:** busque só o que dá para processar antes da próxima rodada; 5 a 10 minutos. Schedules espaçados de 5 em 5 minutos; minutos irregulares para mensagem não ter ritmo de robô.
 
-## 3. O Papel do RabbitMQ na Mensageria
+## 4. Manutenção
 
-Enquanto o Redis gerencia as filas internas de tarefas do n8n, o **RabbitMQ** atua como o Message Broker para eventos de negócio:
-- **Desacoplamento de Produtor e Consumidor:** Um lead que preenche formulário é enviado para a exchange `leads.exchange` com a routing key `lead.novo`.
-- **Controle de Vazão (Rate Limiting Determinístico):** Se o WhatsApp só pode disparar 1 mensagem a cada 15 segundos para evitar bloqueios, o consumidor do RabbitMQ retira da fila respeitando rigidamente o limite `prefetch_count = 1`.
-- **Dead-Letter Exchanges (DLX):** Se uma chamada de API retornar erro `500` por 3 tentativas, a mensagem vai automaticamente para a fila de erro `leads.dlq` para análise manual, sem perda de faturamento.
+- Salvar erro sempre; sucesso só nas primeiras semanas. Apagar execuções com mais de 14 dias.
+- Backup dos workflows no GitHub (repositório privado) de hora em hora, só o que mudou.
+- `n8n audit` acha webhook sem autenticação e sem filtro. Defesa em camadas: segredo no cabeçalho, filtro dos campos, path com hash.
+- Abrir os fluxos principais todo dia atrás da bolinha vermelha; conferir os de backup uma ou duas vezes por semana (APIs expiram).
+- Upgrade só por motivo, homologado numa cópia; **nunca em véspera de lançamento**.
+- Memória é o problema mais comum; o node Code é o maior comedor de memória quando Set ou Filter resolvem.
 
----
+## 5. Para o Marcos Paulo
 
-## 4. Engenharia de Nós e Código (Node Code)
-
-1. **Manipulação de Arrays com JavaScript Moderno:**
-   - Evitar nós excessivos de Split/Item List: utilizar o nó `Code` (JavaScript) para transformações complexas de payloads JSON:
-   ```javascript
-   return $input.all().map(item => ({
-     json: {
-       nome_limpo: item.json.name.trim().toLowerCase(),
-       telefone_e164: item.json.phone.replace(/\D/g, ''),
-       origem: item.json.utm_source || 'organico',
-       data_processamento: new Date().toISOString()
-     }
-   }));
-   ```
-
-2. **Tratamento de Erros por Sub-Workflow (Error Trigger):**
-   - Configurar o fluxo com um `Error Workflow` padrão. Em caso de falha em qualquer nó, um webhook notifica instantaneamente o canal de alertas no Slack ou Telegram com o ID da execução, nó que falhou e stack trace.
+Quase tudo funciona **sem stack própria** (caminho A do [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|fw 07]]): roteador de erro da Infobip, porteiro antes do envio, alarme de falha, um fluxo por tarefa. Sem RabbitMQ e Redis, a "fila" pode ser uma aba de planilha com status ou a Data Table do n8n. O bloqueio prático: a chave do n8n do Grupo não lista workflows ([[mensageria/n8n-mensageria]]).

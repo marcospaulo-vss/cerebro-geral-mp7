@@ -1,104 +1,66 @@
 ---
 tipo: perfil
 especialista: Luiz Eduardo Oliveira Fonseca (Promovaweb)
-dominio: devops-martech-automacoes
-curso_origem: Formação - Promova Web
-atualizado: 2026-10-19
-tags:
-  - celebre
-  - cerebro-referencia
-  - devops
-  - martech
-  - n8n
-  - mautic
-  - typebot
-  - evolution-api
-  - docker-swarm
+curso: Formação Promova Web
+atualizado: 2026-10-28
 ---
 
-# Luiz Eduardo Oliveira Fonseca (Cérebro de Referência — Promovaweb)
+# Luiz Eduardo (Promovaweb): dossiê
 
-> **Especialidade:** Engenharia de Automação, MarTech Open-Source, Infraestrutura VPS (Hetzner e DigitalOcean), Docker Swarm, n8n Avançado (Filas, Webhooks, APIs e Escalabilidade), Mautic, Typebot, Evolution API v2, Chatwoot, RabbitMQ, Redis e Gestão de Tempo.
-> **Base de Conhecimento:** Curso *Formação - Promova Web* (462 aulas em vídeo, 49.57 GB, 91 horas e 25 minutos + stacks e arquivos de configuração).
+Tudo o que a Formação Promova Web ensina, lido aula por aula (460 das 462 aulas transcritas) e organizado para consulta. **Não é preciso reassistir nem retranscrever:** cada nota de faixa traz o que a aula ensina, o passo a passo, as pegadinhas e o que está datado.
 
----
+Mapa: [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL|mapa mental e lista de notas]] · Curso: [[cursos/formacao-promova-web/CURSO|ficha]] · Pessoa: [[pessoas/luiz-eduardo-fonseca]] · Área: [[cerebros_referencias/mapa-por-area]]
 
-## 🧭 Visão e Tese Central
+## Como usar
 
-1. **Soberania de Infraestrutura (Livre dos Pedágios de SaaS):**
-   - Ferramentas tradicionais de automação e CRM (ActiveCampaign, Zapier, Make, ManyChat) cobram por volume de leads ou por execução de tarefas, transformando o crescimento do negócio em um multiplicador exponencial de custos.
-   - A tese central da Promovaweb é a autonomia total: operar uma pilha MarTech open-source robusta em servidores VPS dedicados/privados (Hetzner na Alemanha ou DigitalOcean), pagando custo fixo em infraestrutura com escala virtualmente ilimitada.
+| Pergunta | Arquivo |
+|---|---|
+| "Como faço X (servidor, n8n, WhatsApp, Mautic)?" | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/CONSULTA_RAPIDA\|Consulta rápida]] |
+| "O que dá para aplicar na mensageria e nos eventos?" | [[cursos/formacao-promova-web/notas/dossie-automacoes-n8n-whatsapp\|Dossiê de automações]], seções 4 e 5 |
+| "Qual a regra dele sobre esse tema?" | os frameworks abaixo |
+| "O que a aula diz exatamente?" | nota da faixa, pelo [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|mapa]] |
 
-2. **Resiliência e Desacoplamento por Filas Assíncronas:**
-   - Automações corporativas não podem ser síncronas de ponta a ponta. Se um webhook de pagamento ou lead chega e a API do WhatsApp ou CRM oscilar, o dado não pode ser perdido.
-   - O modelo ensinado estrutura o **n8n em modo queue** com **Redis** e mensageria distribuída com **RabbitMQ**: o webhook responde `200 OK` instantaneamente, a mensagem entra na fila com tolerância a falhas, e os workers consomem na velocidade suportada pelo destino, com Dead-Letter Exchanges (DLX) para reprocessamento.
+## Quem é e como ensina
 
-3. **Ecossistema MarTech Integrado e Unificado:**
-   - Em vez de ferramentas isoladas, as aplicações funcionam como um organismo coordenado:
-     - **Traefik:** Roteador e proxy reverso inteligente com emissão automática de certificados SSL Let's Encrypt.
-     - **Docker Swarm:** Orquestrador de contêineres leve, resiliente e de manutenção simples.
-     - **Mautic:** O coração do CRM, lead scoring, segmentação e réguas de e-mail marketing.
-     - **Typebot & Chatwoot:** A interface conversacional com qualificação e transbordo humano.
-     - **Evolution API v2:** Conexão multi-instâncias ao WhatsApp oficial/web com controle de aquecimento.
-     - **n8n:** O cérebro central de integração e regras de negócio.
-     - **Dify:** Camada de inteligência artificial generativa e agentes de resposta.
-     - **Metabase:** Inteligência de negócios e visualização de dados de todas as frentes.
+Fundador da Promovaweb e de uma hospedagem de Mautic e n8n. Ensina infraestrutura e automação open source para quem quer prestar o serviço: monta tudo ao vivo, em Docker Swarm, e repete as mesmas regras de operação em todo módulo. As aulas de VPS, setup e n8n são gravadas e curtas (2024); as de Mautic são lives longas da "Universidade de Mautic" (2022), com muita conversa com alunos. Vende a tese de trocar SaaS por stack própria, mas avisa que isso só compensa quando o cliente paga pela manutenção.
 
-4. **DevOps Pragmático & Versionamento de Workflows:**
-   - Automação não é "arrastar blocos": é engenharia de software.
-   - Workflows devem ser auditáveis, testáveis, versionados no Git (GitHub) e com rotinas automatizadas de backup e rollback.
+## A tese em 10 regras
 
-5. **Produtividade do Construtor de Sistemas:**
-   - Nenhuma stack técnica funciona sem disciplina cognitiva. O especialista ensina a aplicação do método do Segundo Cérebro (arquitetura de notas e captura) e Time Blocking (blocos inegociáveis de calendário) para garantir foco na entrega de alto valor.
+1. **Separe banco e aplicação desde o primeiro cliente,** com backup diário e snapshot antes de mexer.
+2. **Tudo fechado no firewall,** só 80 e 443 abertas; porta de banco só para IP conhecido.
+3. **Versão fixa, stack versionado fora do servidor e chave de criptografia guardada.** Perder a chave é perder a aplicação.
+4. **Atualizar só por motivo, testado e nunca na véspera de lançamento.**
+5. **Normalize na entrada e falhe de propósito** quando o dado está errado.
+6. **O que não precisa de resposta na hora vai para a fila,** apagada só no sucesso.
+7. **Uma tarefa por fluxo,** escala olhando métrica e alarme para toda falha.
+8. **Toda ação vira marca no contato** (tag, ativo, ponto) e alimenta a próxima régua.
+9. **Clique vale mais que abertura e reputação vale mais que lead.**
+10. **Capture rápido, organize toda semana, destile com as suas palavras e tenha hora para parar.**
 
----
+## Frameworks
 
-## 🚀 Por Onde Começar
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/01-infraestrutura-vps-e-docker-swarm|01. VPS e Docker Swarm]] (módulo 01 e início do 02; notas 11 e 12)
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/02-stack-martech-open-source|02. A stack MarTech e como operá-la]] (módulo 02; notas 01, 02 e 12)
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/03-arquitetura-n8n-queues-redis-rabbitmq|03. n8n que não perde dado]] (módulo 03; notas 03 a 07)
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/04-whatsapp-evolution-typebot-chatwoot|04. WhatsApp com Evolution e Chatwoot]] (módulo 04; notas 08 e 09)
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/05-mautic-automacao-de-marketing|05. Mautic e automação de e-mail]] (módulo 05; notas 13 a 17), com a ponte para o ActiveCampaign
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/06-segundo-cerebro-produtividade-e-pkm|06. Segundo Cérebro e time blocking]] (módulo 06; nota 18)
+- [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|07. O método integrado]] (entrada, fila, destino; caminhos A e B)
 
-| Objetivo | O que abrir |
-| :--- | :--- |
-| **Mapa Mental Interligado (Mermaid)** | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|Mapa Mental do Ecossistema Promovaweb]] |
-| **Ficha no Cadastro de Pessoas** | [[pessoas/luiz-eduardo-fonseca\|Ficha Luiz Eduardo Fonseca]] |
-| **Método Integrado N8N x WhatsApp** | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp\|Framework 07: N8N + WhatsApp + Chatwoot]] |
-| **Visão Geral e Metadados do Curso** | [[cursos/formacao-promova-web/CURSO\|Dossiê da Formação Promova Web]] |
-| **Grade Completa das 462 Aulas** | [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|Índice das 462 Aulas]] |
-| **Painel de Processamento & Download ao Vivo** | [[00_STATUS_PROCESSO_PROMOVAWEB\|Monitor de Transcrição em Tempo Real]] |
-| **Frameworks Técnicos Destilados** | `frameworks/` (lista abaixo) |
-| **Notas Estruturadas por Módulo** | `notas_curso/` (lista abaixo) |
-| **Hub Central MP7** | [[00_DASHBOARD_MP7\|Dashboard Central MP7]] |
+## Cobertura
 
----
+| Faixa | Situação |
+|---|---|
+| F001–F460 | lidas por inteiro (notas 01 a 18) |
+| F461–F462 (empreendedorismo) | **não transcritas**: posicionamento e preço do serviço ficam sem fonte |
+| Aulas repetidas | F418 = F415 e F420 = F416. F409/F410, F428/F429, F431/F432 e F433/F434 têm o mesmo título, mas são uma aula partida em dois arquivos |
+| `#Doc001` (stacks e instalador) | citado no curso, não lido nesta leitura; nomes de variáveis e labels estão marcados "a conferir" nas notas |
 
-## 🛠️ Frameworks Prontos para Uso (Engenharia de Automação & DevOps)
+## Cuidados com o material
 
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/01-infraestrutura-vps-e-docker-swarm|01. Infraestrutura VPS e Docker Swarm]]:** Setup de servidores Hetzner e DigitalOcean, Debian hardened, firewall UFW, Termius SSH com chaves RSA/Ed25519 e orquestração Docker Swarm.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/02-stack-martech-open-source|02. Stack MarTech Open-Source]]:** Traefik como reverse proxy SSL, deploy de WordPress, Mautic, Typebot, Chatwoot, Evolution API v2, Dify, Cal.com e Metabase.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/03-arquitetura-n8n-queues-redis-rabbitmq|03. Arquitetura n8n Avançada e Filas]]:** Core nodes, expressões complexas, triggers, chamadas HTTP, scripts JavaScript, modo fila (queue mode) com Redis e RabbitMQ para alto volume.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/04-whatsapp-evolution-typebot-chatwoot|04. Ecossistema WhatsApp e Atendimento Omnichannel]]:** Conexão Evolution API v2, funis interativos com Typebot, transbordo para agentes humanos no Chatwoot e boas práticas anti-ban.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/05-mautic-automacao-de-marketing|05. Mautic e Automação de Marketing Profunda]]:** Gestão de contatos, segmentação dinâmica, lead scoring, construtor de campanhas, formulários, SMTP/Amazon SES e alta entregabilidade.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/06-segundo-cerebro-produtividade-e-pkm|06. Produtividade do Construtor]]:** Princípios de Segundo Cérebro (captura, processamento e destilação), Time Blocking e gestão de tarefas.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|07. Método Integrado N8N x WhatsApp (Guia Prático)]]:** Arquitetura orientada a eventos unindo N8N, Evolution API 2.0, Typebot, Chatwoot, MongoDB, scripts JavaScript, tratamento de webhooks e regras de anti-bloqueio.
-
----
-
-## 📑 Resumos Estruturados dos 7 Módulos
-
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/01-configuracao-vps|Módulo 01 — Configuração da VPS]]:** Hetzner Cloud, DigitalOcean, segurança de rede e terminal.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/02-setup-das-aplicacoes|Módulo 02 — Setup das Aplicações]]:** O stack MarTech completo rodando em contêineres orquestrados.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/03-integracao-n8n|Módulo 03 — Integração N8N (225 Aulas)]]:** Do zero ao DevOps de escalabilidade, bancos de dados e CI/CD.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/04-automacao-whatsapp|Módulo 04 — Automação WhatsApp]]:** Disparos, webhooks e mensagens conversacionais.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/05-automacao-marketing|Módulo 05 — Automação de Marketing Mautic]]:** Estruturação de funis, réguas e e-mail marketing.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/06-produtividade|Módulo 06 — Produtividade & Gestão de Tempo]]:** Metodologia de trabalho e organização pessoal.
-- **[[cerebros_referencias/Luiz_Eduardo_Promovaweb/notas_curso/07-empreendedorismo-e-vendas|Módulo 07 — Empreendedorismo & Vendas B2B]]:** Como ofertar soluções de dados e automação no mercado.
-
----
-
-## 🎯 Aplicação Imediata no Ecossistema MP7
-
-1. **Blindagem da [[mensageria/CONTEXT|Mensageria MP7]]:**
-   - Substituição de scripts avulsos pelo pipeline desacoplado n8n + Redis + RabbitMQ + Evolution API.
-   - Proteção contra rate-limits das operadoras e do Meta com controle determinístico de cadência.
-2. **Integração com o [[arquivo/comercial/CONTEXT|Comercial MP7]]:**
-   - Inserção de leads qualificados do Typebot diretamente nas esteiras do CRM Participa e Slack.
-3. **Redução de Custo de Ferramentas:**
-   - Centralização das aplicações na VPS MP7, eliminando assinaturas desnecessárias.
+- **Datado:** Mautic gravado nas versões 3 e 4 (2022); versões de imagens e preços de VPS de 2024; n8n 1.29. Conferir no Mautic 5, no n8n atual e nos preços de hoje.
+- **Anti-ban é experiência da comunidade, não regra da Meta**; números de volume por chip são duvidosos.
+- **Segurança do módulo 01 é fraca de propósito** (root com senha, sem chave SSH): completar antes de produção.
+- **Transcrição incerta** marcada nas notas (nomes de flags, labels do Traefik, alguns números do Evernote).
+- **Nada do curso foi executado.** Stacks, scripts e comandos só foram lidos (regra da casa).
+- Nomes de alunos, domínios, e-mails e senhas que apareceram nas aulas ficaram fora das notas.

@@ -1,70 +1,68 @@
 ---
 tipo: framework
-especialista: Luiz Eduardo Oliveira Fonseca (Promovaweb)
-tema: infraestrutura-vps-docker-swarm
-atualizado: 2026-10-19
+cerebro: luiz-eduardo-promovaweb
+dominio: infraestrutura
+atualizado: 2026-10-28
 ---
 
-# Framework 01: Infraestrutura Resiliente em VPS e Orquestração Docker Swarm
+# Framework 01: VPS e Docker Swarm do jeito do Luiz
 
-> **Origem:** Módulo 01 (Configuração da VPS - 39 aulas) e Módulo 02 (Setup das Aplicações - Stacks Swarm).  
-> **Objetivo:** Estabelecer uma infraestrutura de computação em nuvem privada, segura, de baixo custo fixo e alta disponibilidade para sustentar aplicações corporativas de marketing e automação.
+Volta para o [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS|dossiê]]. Passo a passo aula por aula: [[cursos/formacao-promova-web/notas/11-configuracao-vps|Notas 11 (VPS, #F001–#F039)]] e [[cursos/formacao-promova-web/notas/12-docker-swarm-traefik-wordpress-mautic|Notas 12 (Swarm, #F040–#F082)]].
 
----
+> **Em uma frase:** duas máquinas desde o primeiro cliente, tudo fechado no firewall do provedor, backup diário, snapshot antes de mexer, stack versionado no seu computador e versão fixa em toda imagem.
 
-## 1. Escolha do Provedor de VPS: Hetzner vs DigitalOcean
+## 1. A arquitetura padrão
 
-| Critério | Hetzner Cloud (Recomendado na Europa/EUA) | DigitalOcean (Alternativa Global) |
-| :--- | :--- | :--- |
-| **Custo-Benefício** | Imbatível (instâncias CPX com alto vCPU e RAM por fração do custo de AWS/Google Cloud). | Bom, porém ligeiramente mais caro por GB de RAM. |
-| **Tráfego de Rede** | Geralmente 20 TB inclusos por mês, com rede de altíssima velocidade. | 1 TB a 5 TB inclusos dependendo da droplet. |
-| **Recursos de Snapshot & Backup** | Snapshots instantâneos e rotina automática de 20% do valor da instância. | Backups semanais nativos e snapshots sob demanda. |
-| **Volumes Adicionais** | Block storage barato e de montagem rápida (`/mnt/HC_Volume_...`). | Block Storage integrado nativo. |
-| **Casos de Uso** | Banco de dados central, workers pesados de n8n, RabbitMQ e servidores de mídia. | Servidores de redundância ou ambientes de borda. |
+| Peça | O que roda | Regra |
+|---|---|---|
+| `manager01` | Traefik, Portainer e as aplicações (n8n, Chatwoot, Mautic, Typebot, Evolution) | IP alocado antes (IP tem histórico; o seu fica limpo e é reaproveitado) |
+| `bancodedados01` (worker do Swarm) | Postgres, MySQL (Percona), Mongo, Redis | mesma região e rede privada; backup com prioridade máxima |
+| Rede | uma overlay só, `network_swarm_public` (a antiga era `network_public`) | toda aplicação e todo banco nela |
+| DNS | todo subdomínio web aponta para o manager, onde está o Traefik | proxy do Cloudflare desligado no começo; nome neutro, sem o nome do sistema |
 
----
+Provedores do curso: Hetzner e DigitalOcean, Debian 12 x86, região nos EUA (na época não havia São Paulo), IPv4 só.
 
-## 2. Protocolo de Hardening do Servidor Debian (Linux)
+## 2. Regras da máquina
 
-1. **Atualização Inicial e Pacotes Essenciais:**
-   ```bash
-   apt update && apt upgrade -y
-   apt install -y curl wget git ufw htop net-tools fail2ban unzip
-   ```
+1. **Backup diário, nunca semanal**, e repassado no preço ao cliente.
+2. **Snapshot antes de toda atualização**; deu certo, apague (cobra por GB).
+3. **Desligue só pelo Shutdown / Turn off.** Power off, Reset e Power cycle corrompem banco.
+4. **Upgrade só de CPU e RAM** (reversível), desligado e em horário marcado. Aumentar disco não tem volta.
+5. **Nomes com papel e dois dígitos** (`manager01`), senhas num gerenciador, acessos no Termius.
 
-2. **Políticas de Firewall Restritivo (UFW):**
-   - **Regra Fundamental:** Fechar tudo por padrão e liberar estritamente o tráfego HTTP, HTTPS e SSH customizado:
-   ```bash
-   ufw default deny incoming
-   ufw default allow outgoing
-   ufw allow 22/tcp       # Porta SSH (ou porta alterada recomendada)
-   ufw allow 80/tcp       # HTTP (Traefik / Let's Encrypt)
-   ufw allow 443/tcp      # HTTPS (Traefik SSL)
-   ufw enable
-   ```
-   - **Atenção Crítica:** Jamais liberar portas internas de banco (`5432`, `3306`, `27017`, `6379`, `5672`). Elas devem rodar na rede virtual overlay do Docker Swarm.
+## 3. Firewall: tudo fechado, no painel do provedor
 
-3. **Acesso SSH Seguro (Termius & Chaves Criptográficas):**
-   - Desabilitar autenticação por senha no `/etc/ssh/sshd_config`:
-     ```
-     PasswordAuthentication no
-     PermitRootLogin prohibit-password
-     PubkeyAuthentication yes
-     ```
-   - Utilização de chaves Ed25519 ou RSA 4096-bit no Termius com backup seguro do cofre de chaves.
+O curso usa o firewall de borda do provedor, não o UFW.
 
----
+| Porta | Quem acessa |
+|---|---|
+| 80 e 443 | todo mundo |
+| 22 (SSH) | os IPs das VPS e o seu IP |
+| 2377, 2376, 7946 (TCP e UDP), 4789/UDP (Swarm) | só as VPS |
+| 3306, 5432, 5672, 6379, 27017 (bancos e fila) | as VPS e, se precisar, o seu IP |
+| 9001 e 9443 (Portainer) | só as VPS |
 
-## 3. Arquitetura Docker Swarm
+**Ponto fraco que ele mesmo adia para o "nível 2":** acesso como root com senha, sem chave SSH, sem fail2ban. Para produção real, isso é fraco: complete com chave SSH e login por senha desligado.
 
-Diferente do Kubernetes (complexo e pesado para times enxutos) e do Docker Compose simples (sem orquestração de falhas), o **Docker Swarm** oferece o equilíbrio perfeito:
-- **Zero Overhead:** O Swarm já vem embutido nativamente no daemon do Docker.
-- **Auto-Healing:** Se um contêiner do n8n ou Mautic travar por consumo excessivo de memória, o Swarm o reinicia automaticamente em segundos.
-- **Rede Overlay Criptografada:** Comunicação direta entre contêineres por nome de serviço DNS sem expor portas na máquina host.
+## 4. Anatomia de um stack (vale para qualquer app)
 
-### Inicialização do Cluster Swarm:
-```bash
-docker swarm init --advertise-addr <IP_PUBLICO_DA_VPS>
-docker network create --driver=overlay --attachable rede_publica
-docker network create --driver=overlay --attachable rede_interna
-```
+- Hierarquia: stack → serviço → container. **Um serviço por stack** (exceção: o Portainer com o agent).
+- `image` com **versão fixa**: nos bancos, trave a principal (`postgres:16-alpine`, `percona:8`, `mongo:7`); nas aplicações, a versão exata, homologada antes.
+- `volumes` externos; `networks` sempre a overlay externa; `deploy.placement` manda apps para o manager e bancos para o nó de banco.
+- `deploy.resources` com **limite** (não reserva): começar em 1 CPU e 1 GB e ajustar pelo Stats do Portainer; a soma dos limites abaixo de uns 80% da máquina.
+- `labels` do Traefik dão domínio e SSL ao serviço (nomes exatos dos labels: conferir no stack baixado).
+- **Porta publicada é brecha:** só com firewall por IP e um CNAME `db.` no lugar do IP. Painel web de banco não vai para a internet.
+
+## 5. A ordem de subir qualquer aplicação
+
+1. Criar o banco antes (Postgres ou MySQL; o Redis é um por aplicação).
+2. Lançar o DNS e **esperar propagar** (MXToolbox). O Let's Encrypt pune falha com 15 minutos e, depois de várias seguidas, com 24 horas.
+3. Colar no Portainer a cópia do stack que mora no seu computador, versionado.
+4. Seguir o log até "pronto" e só então abrir a tela; criar o admin na hora (a tela de cadastro fica aberta na internet).
+5. Backup diário ligado e Stats acompanhando.
+
+## 6. Como isso conversa com o Marcos Paulo
+
+Hoje a mensageria roda em SaaS (Infobip, SendFlow, ActiveCampaign) e no n8n do Grupo. Este framework só vira prática se ele decidir ter **um n8n ou uma stack própria** (caminho B do [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|framework 07]]). Nada do curso foi executado: stacks e instalador só foram lidos.
+
+**Datado:** preços de 2024, versões de 2024 (Mongo 8, RabbitMQ 4 e Mautic 5 já são estáveis), nomes de menu dos provedores.

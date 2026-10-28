@@ -2,12 +2,16 @@
 tipo: nota-de-curso
 curso: formacao-promova-web
 faixa: "#F405 a #F438"
-atualizado: 2026-10-21
+atualizado: 2026-10-28
 ---
 
 > Parte do [[cursos/formacao-promova-web/notas/dossie-automacoes-n8n-whatsapp|dossiê de automações n8n + WhatsApp]]. Lida das transcrições automáticas: termos corrigidos, o que não tem fonte está marcado como duvidoso. As ideias aplicadas são sugestões, não falas do professor.
 
 # Notas 10: Automação de Marketing com Mautic (aulas #F405 a #F438)
+
+> **Visão geral do módulo.** Esta nota foi feita com leitura parcial (ver o aviso abaixo). Em 2026-10-28 as 34 aulas foram lidas por inteiro nas notas 13 a 17, que valem mais que esta quando discordarem:
+> [[cursos/formacao-promova-web/notas/13-mautic-1-fundamentos-crons-configuracoes|13 (crons e configurações)]] · [[cursos/formacao-promova-web/notas/14-mautic-2-contatos-campos-segmentos|14 (contatos e segmentos)]] · [[cursos/formacao-promova-web/notas/15-mautic-3-formularios-ativos-focus|15 (formulários, ativos, Focus)]] · [[cursos/formacao-promova-web/notas/16-mautic-4-pontuacao-campanhas-optin-boas-vindas|16 (pontos, campanhas, opt-in, boas-vindas)]] · [[cursos/formacao-promova-web/notas/17-mautic-5-ebook-webinar-newsletter-emails|17 (e-book, webinar, newsletter, e-mails)]]. Síntese: [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/05-mautic-automacao-de-marketing|framework 05]].
+> Correções da leitura completa: #F418 e #F420 são mesmo cópias de #F415 e #F416; a entregabilidade (SPF, DKIM, MAIL FROM do SES) aparece em #F437 e #F438.
 
 **Aviso de leitura (leia primeiro).** A faixa tem cerca de 2,2 MB de texto, e o Whisper gerou muito trecho repetido ou sem sentido. O script já tira a repetição, mas sobra texto de aula ao vivo, com perguntas dos alunos e conversa solta. Não li as 34 aulas inteiras. Li a abertura de #F405 a #F409, trechos centrais de #F410, #F411, #F415, #F416, #F423, #F424, #F425, #F426, #F427, #F429, #F433, #F434, #F435, #F436 e #F437, e fiz uma varredura de frases-chave (n8n, WhatsApp, API, bounce, SMTP, opt-in, spam) em todas as 34 aulas.
 
