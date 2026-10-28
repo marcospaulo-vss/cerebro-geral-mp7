@@ -15,6 +15,7 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto 
 | Remetente | Infobip 2976 (Dra. Elaine) |
 | Grupo VIP (Sendflow) | https://sndflw.com/i/patrimonio-brasil |
 | Identidade | a da página patrimoniobrasil.com.br: creme `#FBF8F3`, laranja `#EF7D00` / `#BC3709`, grafite `#1D1D1B`, Archivo, etiqueta de nome com borda laranja |
+| Artes | Identidade dos especialistas (criativo oficial: fundo branco, arcos laranja, os 5 especialistas). Gerador `pecas/fonte/gera-arte-especialistas.js`; imagens em `copy/api/imagens/*_esp.jpg`; base em `../referencias/marca-pb/`. Lista do dia no MD de cada live em `aquecimento/` |
 | Copy | [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo\|recuperação de grupo]] |
 | Planilha de leads | [[PATRIMÔNIO BRASIL] LEADS](https://docs.google.com/spreadsheets/d/1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0/edit), abas Recuperação Grupo VIP e Geral e `_painel_recuperacao` (fora do grupo, por fórmula) |
 | Planilha de mensageria | [seminario-conjunto-2026-11 - MENSAGERIA](https://docs.google.com/spreadsheets/d/1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M/edit), aba API (todo disparo entra aqui com o custo) |
