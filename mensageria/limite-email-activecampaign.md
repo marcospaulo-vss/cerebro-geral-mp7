@@ -47,4 +47,22 @@ No ciclo (13/10 a 28/10) foram 896.007 envios. A ATM Elaine sozinha usou 53,7% d
 - Uma abertura abaixo de 5% na base fria sugere caixa de spam ou base morta. Mandar mais volume para ela piora a reputação do domínio para todos os projetos.
 - Para BF26, PB e as próximas ATMs, até o reset: e-mail só para inscritos, ex-alunos e quem abriu ou clicou nos últimos 90 dias. A base fria vai para a API ou o grupo. A cota de 900 mil é dividida por projeto antes de o ciclo começar.
 
+## Relevância pelo resultado: inscritos por canal (UTM)
+
+| Projeto | Canal | Inscritos | % dos inscritos | Envios | Inscritos por mil envios | Custo |
+|---|---|---:|---:|---:|---:|---|
+| ATM Elaine (até 28/10 16h45, 430) | Grupo | 227 | 52,8% | 41,5 mil membros | | R$ 0 |
+| | **E-mail** | **148** | **34,4%** | 481 mil | 0,31 | R$ 0 |
+| | API | 52 | 12,1% | ~32 mil | 1,6 | ~R$ 1.890 (~R$ 36 por inscrito) |
+| ATM Marcio (619 leads) | API | 521 | 84,2% | 55,9 mil | 9,3 | R$ 4.075 (~R$ 7,80 por lead) |
+| | **E-mail** | **92** | **14,9%** | 61,4 mil | 1,5 | R$ 0 |
+| Patrimônio Brasil | Captação | 100% tráfego pago (12.534 leads) | | | | |
+| | **E-mail** (aquecimento e live) | | | 36 mil | | 0,64% clique, o maior entre os grandes projetos |
+
+Fontes: aba Leads da planilha `[atm-marcio-2026-10] LEADS`, export dos inscritos do ATM Elaine de 28/10, aba Leads Gerais do `[PATRIMÔNIO BRASIL] LEADS` e aba PAINEL da mensageria do ATM 27. A BF26 não tem UTM por canal medida.
+
+**O que isso mostra:** o e-mail trouxe de 15% a 34% dos inscritos dos ATMs, sem custo. Por envio, ele rende de 5 a 6 vezes menos que a API. Na pausa, o projeto perde essa fatia, a menos que outro canal cubra.
+
+**Para cobrir pela API**, ao custo medido: os 92 do ATM Marcio sairiam por cerca de R$ 720, e os 148 do ATM Elaine por cerca de R$ 5.300 (passa do teto de R$ 3 mil). No PB não há teto, e a API já faz o papel principal.
+
 Limitações: as automações e os transacionais não entram nesta soma, porque a API devolve o total acumulado delas e não o do período. As taxas usam aberturas únicas sobre envios.
