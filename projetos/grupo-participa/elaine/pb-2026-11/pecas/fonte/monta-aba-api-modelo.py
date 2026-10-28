@@ -19,6 +19,9 @@ MAN = json.load(open(os.environ['PB_MANIFESTO']))  # gera-regua-completa.py
 DOCS = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(RAIZ, 'cpl', 'drive-ids.tsv')) if '\t' in l)
 def doc(cod): return f'https://docs.google.com/document/d/{DOCS[cod]}/edit' if cod in DOCS else ''
 def hh(h): return re.sub(r'^(\d{1,2})h(\d\d)?$', lambda m: f'{int(m.group(1)):02d}:{m.group(2) or "00"}', h)
+# disparos da Live 2 já feitos: (momento, público) → aceitos (o 1203 vai junto no no-grupo)
+ENVIADOS_L2 = {('hoje', 'no-grupo'): 7753, ('hoje', 'fora-mql'): 1164, ('hoje', 'fora-geral'): 2458}
+REAL_L2 = {'hoje': '15:55'}
 PUB = lambda s: ('🟢 ' if s.startswith('no grupo') else '🟠 ' if s.startswith('fora') else '🟢🟠 ') + s
 
 def ponte(*a):
@@ -108,7 +111,10 @@ def monta():
                     ('18:30', 'Falta 1 hora → grupo VIP · acesso não concluído', '1hora', '🟠 Fora do grupo VIP (MQL)', 'pb_2026_11_live_grupo_1hora', 'AQ-LIVE2-A2G-1H', VIP, '🔗 grupo VIP'),
                     ('18:30', 'Falta 1 hora → grupo GERAL · acesso não concluído', '1hora', '🟠 Fora do grupo GERAL (não MQL)', 'pb_2026_11_live_grupo_1hora', 'AQ-LIVE2-A2G-1H', GERAL, '🔗 grupo GERAL'),
                     ('19:30', f'Ao vivo → live · {nomes}', 'aovivo', '🟢🟠 ' + TODOS, 'pb_2026_11_live_aovivo', 'AQ-LIVE2-A2-AV', yt + YT[2], '🔗 live')):
-                add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv4', obs='Arte com as fotos de Deyse, Dra. Elaine, Anthony e Renan · teste no 1203 antes')
+                pubid = 'no-grupo' if pub.startswith('🟢 ') else 'fora-mql' if 'VIP' in pub else 'fora-geral' if 'GERAL' in pub else 'todos'
+                feito = ENVIADOS_L2.get((m, pubid))
+                add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'ENVIADA' if feito else 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv4',
+                    bulk=f'pb-2026-11-live2-{m}-{pubid}' if feito else None, fixo=feito, real=feito and REAL_L2[m], teste='SIM' if feito else '', obs='Arte com Deyse, Anthony e Renan · teste no 1203 às 15h52' if feito else 'Arte com Deyse, Anthony e Renan · teste no 1203 15 min antes')
             continue
         for hora, peca, m in (('09:30', 'É hoje → live', 'hoje'), ('18:30', 'Falta 1 hora → live', '1hora'), ('19:30', 'Estamos ao vivo → live', 'aovivo')):
             add(f'LIVE {n}', d, hora, peca, yt + YT[n], '🔗 live', '🟢🟠 ' + TODOS, doc(f'AQ-LIVE{n}-A{n}'), 'PENDENTE', 'pb_2026_11_aq_live_v2', arte=f'pb_aq_live{n}_{m}_esp',
