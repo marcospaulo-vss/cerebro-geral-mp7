@@ -49,17 +49,32 @@ function doPost(e) {
       if (p.congelar != null) s.setFrozenRows(p.congelar);
       r = true;
     }
-    // Acesso total pela API do Sheets (serviço avançado "Google Sheets API" ligado no projeto):
+    // Acesso total pela API REST do Sheets com o token do próprio script (não precisa ligar serviço avançado):
     // qualquer pedido do batchUpdate (formatos, validação, linhas, abas, mesclar, filtros, proteção, gráficos)
-    else if (p.op === 'lote') r = Sheets.Spreadsheets.batchUpdate({ requests: p.requests }, p.id);
-    else if (p.op === 'meta') r = Sheets.Spreadsheets.get(p.id, { fields: p.campos || 'sheets(properties,merges,conditionalFormats,protectedRanges)' });
-    else if (p.op === 'valores') r = Sheets.Spreadsheets.Values.batchUpdate({ valueInputOption: 'USER_ENTERED', data: p.dados }, p.id);
+    else if (p.op === 'lote') r = api('post', p.id + ':batchUpdate', { requests: p.requests });
+    else if (p.op === 'meta') r = api('get', p.id + '?fields=' + encodeURIComponent(p.campos || 'sheets(properties,merges,conditionalFormats,protectedRanges)'));
+    else if (p.op === 'valores') r = api('post', p.id + '/values:batchUpdate', { valueInputOption: 'USER_ENTERED', data: p.dados });
+    // Copia uma aba inteira (valores, fórmulas e formatação) de outra planilha para esta, com o nome pedido
+    else if (p.op === 'copiar_aba') {
+      var orig = SpreadsheetApp.openById(p.origem).getSheetByName(p.aba), nova = orig.copyTo(ss);
+      if (ss.getSheetByName(p.nome)) ss.deleteSheet(ss.getSheetByName(p.nome));
+      nova.setName(p.nome); r = nova.getSheetId();
+    }
+    else if (p.op === 'renomear_aba') { ss.getSheetByName(p.aba).setName(p.nome); r = true; }
     else return saida({ ok: false, erro: 'op desconhecida: ' + p.op });
     SpreadsheetApp.flush();
     return saida({ ok: true, r: r });
   } catch (err) {
     return saida({ ok: false, erro: String(err) });
   }
+}
+
+function api(metodo, caminho, corpo) {
+  var o = { method: metodo, headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true };
+  if (corpo) { o.contentType = 'application/json'; o.payload = JSON.stringify(corpo); }
+  var resp = UrlFetchApp.fetch('https://sheets.googleapis.com/v4/spreadsheets/' + caminho, o);
+  if (resp.getResponseCode() >= 300) throw new Error(resp.getContentText().slice(0, 800));
+  return JSON.parse(resp.getContentText());
 }
 
 function saida(o) {

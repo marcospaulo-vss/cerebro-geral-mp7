@@ -22,7 +22,15 @@ python3 -I automacao/planilha-local/planilha.py gravar <id> "API!A11:C11" '[["a"
 python3 -I automacao/planilha-local/planilha.py anexar <id> NOTAS '[["26/10","..."]]'
 python3 -I automacao/planilha-local/planilha.py limpar <id> "API!A18:AC18"
 python3 -I automacao/planilha-local/planilha.py doc_html <idPasta> "Nome do doc" arquivo.html [--substituir]
+python3 -I automacao/planilha-local/planilha.py meta <id> ["sheets(properties)"]
+python3 -I automacao/planilha-local/planilha.py lote <id> '[{"repeatCell": ...}]'      # batchUpdate do Sheets (formato, abas, mesclar)
+python3 -I automacao/planilha-local/planilha.py valores <id> '[{"range": "API!A1", "values": [["x"]]}]'
+python3 -I automacao/planilha-local/planilha.py copiar_aba <id> <idOrigem> "ABA DO MODELO" "NOME NOVO"
+python3 -I automacao/planilha-local/planilha.py renomear_aba <id> "ABA" "NOME NOVO"
 ```
+
+- `lote`, `meta` e `valores` chamam a API REST do Sheets com o token do próprio script: não precisa ligar serviço avançado.
+- `formulas` devolve só as células com fórmula (o resto vem vazio): para backup, use `ler`.
 
 - Fórmulas em português do Brasil: `;` como separador e `0,05` com vírgula.
 - Validação de dados vale: na aba API das planilhas de mensageria o status é ENVIADA, AGENDADA, PENDENTE, APROVADA ou CANCELADA (feminino).

@@ -27,6 +27,8 @@ if op == "formatar": p["aba"] = sys.argv[3]; p.update(json.loads(sys.argv[4]))
 if op == "lote": p["requests"] = json.loads(sys.argv[3])
 if op == "meta" and len(sys.argv) > 3: p["campos"] = sys.argv[3]
 if op == "valores": p["dados"] = json.loads(sys.argv[3])
+if op == "copiar_aba": p["origem"], p["aba"], p["nome"] = sys.argv[3], sys.argv[4], sys.argv[5]
+if op == "renomear_aba": p["aba"], p["nome"] = sys.argv[3], sys.argv[4]
 req = urllib.request.Request(url, data=json.dumps(p).encode(), headers={"Content-Type": "application/json"})
 r = json.load(urllib.request.urlopen(req, timeout=300))
 print(json.dumps(r, ensure_ascii=False))
