@@ -101,14 +101,14 @@ def monta():
         if n == 2:  # 28/10: refeita às 15h com a orientação da Ana (nomes de quem participa, fotos, fora do grupo → link do grupo)
             nomes = 'com Deyse Engel Brandt, Anthony Sodré e Renan Martins'
             for hora, peca, m, pub, tpl, cod, lk_, rot in (
-                    ('16:00', f'É hoje → live · {nomes}', 'hoje', '🟢 No grupo: 7.753', 'pb_2026_11_live_hoje', 'AQ-LIVE2-A2', yt + YT[2], '🔗 live'),
-                    ('16:00', 'É hoje → grupo VIP · acesso ao grupo pendente', 'hoje', '🟠 Fora do grupo VIP (MQL): 1.164', 'pb_2026_11_live_grupo_hoje', 'AQ-LIVE2-A2G', VIP, '🔗 grupo VIP'),
-                    ('16:00', 'É hoje → grupo GERAL · acesso ao grupo pendente', 'hoje', '🟠 Fora do grupo GERAL (não MQL): 2.458', 'pb_2026_11_live_grupo_hoje', 'AQ-LIVE2-A2G', GERAL, '🔗 grupo GERAL'),
+                    ('16:30', f'É hoje → live · {nomes}', 'hoje', '🟢 No grupo: 7.753', 'pb_2026_11_live_hoje', 'AQ-LIVE2-A2', yt + YT[2], '🔗 live'),
+                    ('16:30', 'É hoje → grupo VIP · acesso ao grupo pendente', 'hoje', '🟠 Fora do grupo VIP (MQL): 1.164', 'pb_2026_11_live_grupo_hoje', 'AQ-LIVE2-A2G', VIP, '🔗 grupo VIP'),
+                    ('16:30', 'É hoje → grupo GERAL · acesso ao grupo pendente', 'hoje', '🟠 Fora do grupo GERAL (não MQL): 2.458', 'pb_2026_11_live_grupo_hoje', 'AQ-LIVE2-A2G', GERAL, '🔗 grupo GERAL'),
                     ('18:30', f'Falta 1 hora → live · {nomes}', '1hora', '🟢 No grupo', 'pb_2026_11_live_1hora', 'AQ-LIVE2-A2-1H', yt + YT[2], '🔗 live'),
                     ('18:30', 'Falta 1 hora → grupo VIP · acesso não concluído', '1hora', '🟠 Fora do grupo VIP (MQL)', 'pb_2026_11_live_grupo_1hora', 'AQ-LIVE2-A2G-1H', VIP, '🔗 grupo VIP'),
                     ('18:30', 'Falta 1 hora → grupo GERAL · acesso não concluído', '1hora', '🟠 Fora do grupo GERAL (não MQL)', 'pb_2026_11_live_grupo_1hora', 'AQ-LIVE2-A2G-1H', GERAL, '🔗 grupo GERAL'),
                     ('19:30', f'Ao vivo → live · {nomes}', 'aovivo', '🟢🟠 ' + TODOS, 'pb_2026_11_live_aovivo', 'AQ-LIVE2-A2-AV', yt + YT[2], '🔗 live')):
-                add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv2', obs='Arte com as fotos de Deyse, Dra. Elaine, Anthony e Renan · teste no 1203 antes')
+                add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv3', obs='Arte com as fotos de Deyse, Dra. Elaine, Anthony e Renan · teste no 1203 antes')
             continue
         for hora, peca, m in (('09:30', 'É hoje → live', 'hoje'), ('18:30', 'Falta 1 hora → live', '1hora'), ('19:30', 'Estamos ao vivo → live', 'aovivo')):
             add(f'LIVE {n}', d, hora, peca, yt + YT[n], '🔗 live', '🟢🟠 ' + TODOS, doc(f'AQ-LIVE{n}-A{n}'), 'PENDENTE', 'pb_2026_11_aq_live_v2', arte=f'pb_aq_live{n}_{m}_esp',

@@ -158,7 +158,7 @@ def email():
             ass, pre = assunto(p)
             pp = pub(p['publico'])
             if p['fase'] == 'AQUECIMENTO' and p['peca'].count(' · ') >= 4: pp = p['peca'].split(' · ')[-1][0].upper() + p['peca'].split(' · ')[-1][1:]
-            hora = '16:00' if ' tarde ' in p['peca'] else hh(p['hora'])
+            hora = '16:30' if ' tarde ' in p['peca'] else hh(p['hora'])
             a.linha([p['fase'], p['data'] + '/2026', hora, p['peca'].replace('`', ''), p['botao'] if p['botao'].startswith('[') else '', pp, doc(p['codigo']), '', '', 'PENDENTE',
                      '', '', '', '', '', '', '', '', '', 'DISPARO', ass, pre, '', p['ideia'], obs(p)])
     fim = len(a.L)
