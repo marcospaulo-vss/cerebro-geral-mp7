@@ -17,6 +17,7 @@ atualizado: 2026-10-28
 | Público | 🟢 Lista 640 (inscritos) |
 | Status | ⏳ PENDENTE |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/112xjm1sLOkinfZv8wWDumyiJR908hSMa8yc70lrvX7A/edit) |
 | Linha na planilha | E-MAIL, linha 32 |
 
 ## Copy

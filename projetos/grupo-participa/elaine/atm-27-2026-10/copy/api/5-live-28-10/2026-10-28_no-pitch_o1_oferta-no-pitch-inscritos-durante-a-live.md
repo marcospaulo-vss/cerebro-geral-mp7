@@ -17,6 +17,7 @@ atualizado: 2026-10-28
 | Público | 🟢 Inscritos (lista 640) menos quem saiu |
 | Status | ⏳ PENDENTE |
 | Custo | R$12,00 |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1jBJXYu2aX7CByNdwx9IfuIgBH7CxMjaRjryICORgZgU/edit) |
 | Linha na planilha | API, linha 44 |
 
 ## Copy

@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | Em 1 hora eu abro a sala. Seu acesso está aqui. |
 | Campanha no AC | a criar |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1ZlbQYQ6IA0GN32toiRBGyO8WHajQHsuuDzjiiTcxkK4) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1czbGwVzdTjDECvJ_VASFhU_9RN4TMUctpoQrqZk0jLY/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1ZlbQYQ6IA0GN32toiRBGyO8WHajQHsuuDzjiiTcxkK4) |
 | Linha na planilha | E-MAIL, linha 21 |
 
 ## Copy

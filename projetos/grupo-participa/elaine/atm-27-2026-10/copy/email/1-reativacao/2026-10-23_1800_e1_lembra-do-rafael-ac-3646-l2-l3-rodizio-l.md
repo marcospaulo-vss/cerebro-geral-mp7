@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | Terça, 27/10, às 19h30, eu faço uma reunião fechada. Antes, quero te lembrar de uma história. |
 | Campanha no AC | L1: 3653 a 3658 (rodízio, 6 lotes) · L2+L3: 3646 |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-rtv-email |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1_nF21Dx6nvNR3s52SWd1Cc4ly2dUCnIHlEIIVd6w6A0) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1t6xN8PQvxRm5Le9v15O8CShW8V88luIVzg7GXt82EiI/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1_nF21Dx6nvNR3s52SWd1Cc4ly2dUCnIHlEIIVd6w6A0) |
 | Linha na planilha | E-MAIL, linha 7 |
 
 ## Copy

@@ -21,7 +21,8 @@ atualizado: 2026-10-28
 | Campanha no AC | 3723 |
 | Enviados | 342 |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1pnsr5xLlNXr36MneOYa7ZGAYop5ad0CRU0B5A_SaagA/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1QHhDJyyT-dPr_Vp3HIr0te56WAldyHbcN8vRTUOFHH4/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1pnsr5xLlNXr36MneOYa7ZGAYop5ad0CRU0B5A_SaagA/edit) |
 | Linha na planilha | E-MAIL, linha 26 |
 
 ## Copy

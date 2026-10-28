@@ -19,7 +19,8 @@ atualizado: 2026-10-28
 | Sobre o quê | Boas-vindas fixada no topo + descrição do grupo |
 | Formato | Texto fixado |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/16XGBqV2Fh5-6AbU2QVn8CUqIgbBctg_jkxk0e7ftR2Q) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/10X01N8_uu151jj3Rwv_ydjUSJcl72WHALAvOcDuhNcY/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/16XGBqV2Fh5-6AbU2QVn8CUqIgbBctg_jkxk0e7ftR2Q) |
 | Linha na planilha | GRUPO, linha 70 |
 
 ## Copy

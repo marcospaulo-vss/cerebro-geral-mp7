@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | Arte 08 (Comecei) |
 | Formato | Ação |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1FYq4AyXCa2l7KIkmKaKAiVN-fQIUoBeW8cmWye4glEk/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
 | Linha na planilha | GRUPO, linha 39 |
 
 ## Copy

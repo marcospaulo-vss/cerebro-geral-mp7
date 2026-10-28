@@ -17,6 +17,7 @@ atualizado: 2026-10-28
 | Público | 🟠 L1+L2+L3 sem inscritos (~97 mil) por rodízio |
 | Status | ⏳ PENDENTE |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-email |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1maOKOS5Hm70M4-PBI1P2Nkj8WVSfW7JdYwT5Aww8uTg/edit) |
 | Linha na planilha | E-MAIL, linha 34 |
 
 ## Copy

@@ -20,6 +20,7 @@ atualizado: 2026-10-28
 | Remetente | final 1864 (Dra. Elaine) |
 | Custo | 26,25 |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1_54Q1a1IiWzd_c41o_ZP1ToOQuyNzsUTiq2FUTl2MLQ/edit) |
 | Linha na planilha | API, linha 42 |
 
 ## Copy

@@ -19,7 +19,8 @@ atualizado: 2026-10-28
 | Sobre o quê | Apartamento quitado na Barra, quase metade perdida no inventário |
 | Formato | Texto |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-grupo |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/12LYOGE1qHNVgOSZ1fjPOYmcOlgOrYxuZMgG_ttUGkwE) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1xrsq9gSQ3MWxw_qRdQxGzkoe09o26nrI2VVGtRPr5L0/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/12LYOGE1qHNVgOSZ1fjPOYmcOlgOrYxuZMgG_ttUGkwE) |
 | Linha na planilha | GRUPO, linha 8 |
 
 ## Copy

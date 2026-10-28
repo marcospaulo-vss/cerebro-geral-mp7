@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Papel e caneta, chame quem decide com você |
 | Formato | Imagem + texto + ação |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1ttJicohswEFe35LK11VvHrwXVjRRFh7IGh8pbQpKWGs/edit) |
 | Linha na planilha | GRUPO, linha 58 |
 
 ## Copy

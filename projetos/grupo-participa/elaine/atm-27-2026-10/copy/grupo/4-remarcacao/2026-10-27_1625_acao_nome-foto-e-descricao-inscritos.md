@@ -19,6 +19,7 @@ atualizado: 2026-10-28
 | Sobre o quê | Nome 📅 NOVA DATA · QUA 28/10 19H30 · Guardiões do Legado; foto com NOVA DATA 28/10; descrição nova |
 | Formato | Ação |
 | Conta no SendFlow | Marcos Paulo |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1NHBWfVfK7Fiij20ePVXLXMdC63W9DrA41C0_NvLkv9o/edit) |
 | Linha na planilha | GRUPO, linha 44 |
 
 ## Copy

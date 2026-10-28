@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | Ainda dá tempo de se inscrever e receber o link. |
 | Campanha no AC | L2+L3: 3652 (rascunho) |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-email |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1832W8or-3FYpqWxz7jVSg88FjRlV_1Lnbxp28xbAVo0) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1aMYboiDZeW5BqpGyu07I2xF-OKfutvCdUHlecwOEPV8/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1832W8or-3FYpqWxz7jVSg88FjRlV_1Lnbxp28xbAVo0) |
 | Linha na planilha | E-MAIL, linha 20 |
 
 ## Copy

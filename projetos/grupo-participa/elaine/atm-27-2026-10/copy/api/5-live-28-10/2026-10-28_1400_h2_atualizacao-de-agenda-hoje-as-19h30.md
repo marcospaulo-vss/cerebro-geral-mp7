@@ -20,6 +20,7 @@ atualizado: 2026-10-28
 | Remetente | final 1864 (Dra. Elaine) |
 | Custo | 219,75 |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1SR6h-3lsZLdLkYxVwSoJm3Vf02HPRfYyofb2l1T201g/edit) |
 | Linha na planilha | API, linha 39 |
 
 ## Copy

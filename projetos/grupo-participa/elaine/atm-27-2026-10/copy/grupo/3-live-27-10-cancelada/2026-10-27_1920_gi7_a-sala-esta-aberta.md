@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | Entre e pegue o seu lugar; começo pelo caso do Rafael |
 | Formato | Imagem + texto |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1x9qd09sLZTChGHbvpJfqFUzUMvP6PW0HSaYuW3bFWsc/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
 | Linha na planilha | GRUPO, linha 32 |
 
 ## Copy

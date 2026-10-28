@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Link do checkout e mensagem da oferta fixada |
 | Formato | Ação |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1G9dgqmwHXqxTbmcD6iVRtQrYSF9SmCAl9akk9_h2u04/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
 | Linha na planilha | GRUPO, linha 65 |
 
 ## Copy

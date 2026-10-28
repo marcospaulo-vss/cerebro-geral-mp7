@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Entre e pegue o seu lugar |
 | Formato | Imagem + texto + ação |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/18clSNbwvJRxQh9AcIpGBq95XFNdEO7N_9crn5nslMlI/edit) |
 | Linha na planilha | GRUPO, linha 60 |
 
 ## Copy

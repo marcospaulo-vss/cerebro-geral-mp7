@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | Arte 01 (Hoje, 19h30) |
 | Formato | Ação |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1FMfH2YrESxCt6Jj7ZMG_HVEqH-QshOTcyVNMN-zC6JM/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
 | Linha na planilha | GRUPO, linha 22 |
 
 ## Copy

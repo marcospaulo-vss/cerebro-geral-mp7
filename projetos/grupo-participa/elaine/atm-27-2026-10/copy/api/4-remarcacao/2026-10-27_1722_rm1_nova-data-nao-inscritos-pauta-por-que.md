@@ -21,7 +21,8 @@ atualizado: 2026-10-28
 | Enviados | 2.932 |
 | Custo | R$ 213,20 |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1pnsr5xLlNXr36MneOYa7ZGAYop5ad0CRU0B5A_SaagA/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1H8yy91bFcEA9XpDZQrSqRu6fId3Otc-m-0sroUhI75I/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1pnsr5xLlNXr36MneOYa7ZGAYop5ad0CRU0B5A_SaagA/edit) |
 | Linha na planilha | API, linha 32 |
 
 ## Copy

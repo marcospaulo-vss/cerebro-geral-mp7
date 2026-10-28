@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Remetente | final 2976 |
 | Custo | R$ 0 (cancelado) |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/16rvGd8403Lo5wg4XMPI8ZBlTVzgDmWFuylubREMu8Zo) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1cwgdoArz1VnBespDDegQtVCxlkOh1oC-VzevYW3WqTE/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/16rvGd8403Lo5wg4XMPI8ZBlTVzgDmWFuylubREMu8Zo) |
 | Linha na planilha | API, linha 24 |
 
 ## Copy

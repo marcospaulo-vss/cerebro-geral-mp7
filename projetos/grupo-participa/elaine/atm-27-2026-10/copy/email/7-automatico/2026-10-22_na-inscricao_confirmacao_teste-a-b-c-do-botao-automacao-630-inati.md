@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ✅ ENVIADA |
 | Campanha no AC | Automação 630 [sem-atm-27-2026-10] ONBOARDING |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1AQ9DzAUGRZh9Q6BF_gkgPSa1PU76BfCbkZNUG533tmo) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1vC8Z9LZSKdMLentpfijOU7u7SaX9MndumdQdZIGJqF0/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1AQ9DzAUGRZh9Q6BF_gkgPSa1PU76BfCbkZNUG533tmo) |
 | Linha na planilha | E-MAIL, linha 41 |
 
 ## Copy

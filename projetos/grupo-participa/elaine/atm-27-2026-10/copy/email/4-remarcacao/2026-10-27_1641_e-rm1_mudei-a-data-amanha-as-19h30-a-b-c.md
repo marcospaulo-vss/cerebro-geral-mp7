@@ -21,7 +21,8 @@ atualizado: 2026-10-28
 | Campanha no AC | rodízio, 5 lotes (3724 a 3728) |
 | Enviados | 81229 |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-email |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1pnsr5xLlNXr36MneOYa7ZGAYop5ad0CRU0B5A_SaagA/edit) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1KnYSapSRKsOLfPS2_EMWaFnUVGhq0euJoZ7nSx47yQc/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1pnsr5xLlNXr36MneOYa7ZGAYop5ad0CRU0B5A_SaagA/edit) |
 | Linha na planilha | E-MAIL, linha 27 |
 
 ## Copy

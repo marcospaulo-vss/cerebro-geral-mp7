@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Quem sofre é a família com 1 ou 2 imóveis |
 | Formato | Imagem + texto |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1XyXZXc5GLAGDWD81IKKy87Xe1FVeW68xDLoWrpjunv4/edit) |
 | Linha na planilha | GRUPO, linha 56 |
 
 ## Copy

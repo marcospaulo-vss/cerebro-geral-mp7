@@ -19,7 +19,8 @@ atualizado: 2026-10-28
 | Sobre o quê | A reforma deixou o esperar mais caro |
 | Formato | Texto |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-grupo |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/12LYOGE1qHNVgOSZ1fjPOYmcOlgOrYxuZMgG_ttUGkwE) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1CRH-dwkmzcigD0Lpl4S4-j7lOUpkqdnodtG7uhaA9Vk/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/12LYOGE1qHNVgOSZ1fjPOYmcOlgOrYxuZMgG_ttUGkwE) |
 | Linha na planilha | GRUPO, linha 10 |
 
 ## Copy

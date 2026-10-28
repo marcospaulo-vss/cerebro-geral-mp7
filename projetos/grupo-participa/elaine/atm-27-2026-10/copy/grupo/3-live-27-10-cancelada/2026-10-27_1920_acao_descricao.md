@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | A sala está aberta: [LINK DA SALA] · Começo às 19h30 em ponto. Dra. Elaine Montenegro. |
 | Formato | Ação |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1BHRvev9fgyUYTJess9JM1UMFeicteOira22PXmAKRAk/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1cPhMSF0c6RiH-gVU0trJ0yfMWtgEnk14SjFf8NnMve0) |
 | Linha na planilha | GRUPO, linha 34 |
 
 ## Copy

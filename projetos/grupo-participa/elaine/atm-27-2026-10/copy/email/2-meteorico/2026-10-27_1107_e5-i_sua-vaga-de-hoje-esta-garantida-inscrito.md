@@ -19,7 +19,8 @@ atualizado: 2026-10-28
 | Assuntos (A / B / C) | Sua vaga de hoje, às 19h30, está garantida / %FIRSTNAME%, separe papel e caneta para hoje / Hoje você descobre quanto custaria o seu inventário |
 | Pré-cabeçalho | Hoje, 19h30: o link da sala está aqui. Separe papel e caneta. |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/19-oIO_aPwHxu346cINNDtYrxXPObEWiWg51kDnTkXBM) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/17K4RX8QoK1tRtfWyMrBeGOsyGHGJK1c35PFOW5QoiWo/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/19-oIO_aPwHxu346cINNDtYrxXPObEWiWg51kDnTkXBM) |
 | Linha na planilha | E-MAIL, linha 15 |
 
 ## Copy

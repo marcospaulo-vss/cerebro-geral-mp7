@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | Hoje, às 19h30, pelo Zoom: o que as famílias organizadas fazem ainda em vida. |
 | Campanha no AC | L2+L3: 3650 · L1: a agendar |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-email |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1oCTZQZ3ewxYsj6wsmT0oymMPpLIrL-e9kN8bIygs6vM) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1SqQ5GduiG3e4nD9DORyLt9RPeRhh_jjcJUelvSMwAIc/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1oCTZQZ3ewxYsj6wsmT0oymMPpLIrL-e9kN8bIygs6vM) |
 | Linha na planilha | E-MAIL, linha 14 |
 
 ## Copy

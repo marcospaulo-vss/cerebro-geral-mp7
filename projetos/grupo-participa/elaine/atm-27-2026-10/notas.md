@@ -204,3 +204,11 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 - Conferido: 0 erros de fórmula; API realizado R$ 1.428,00 (confirmação automática subiu para 1.395), projetado R$ 2.424,00; E-MAIL 81.571 enviados; GRUPO 12 feitos, 16 pendentes.
 - `registra.py` e `email_dia.py` agora procuram a linha até a 150 (antes 60), porque as abas cresceram.
 - Pendente: formato R$ uniforme na coluna X da API e as listas suspensas de TESTE/STATUS (precisam do serviço avançado); E1 a E5 seguem sem a quantidade enviada (já estavam vazios), puxar do AC.
+
+## 28/10 · copies organizadas no GitHub e no Drive
+
+- Pedido do Marcos Paulo: achar cada copy pelo mesmo modelo da planilha. GitHub: `copy/<canal>/<etapa>/<data>_<hora>_<código>_<nome>.md`, 98 peças (API 29, e-mail 20, grupo 49), com canal, etapa, data e hora, público, status, template ou assunto, link, arte, doc e linha da planilha. Índice em `copy/README.md` e um por canal. API com o texto exato do template aprovado na Infobip; e-mail com o texto do HTML enviado; grupo com a mensagem como vai no SendFlow. Os MDs consolidados de antes foram para `copy/<canal>/_antigos/`.
+- Drive: pasta `01.4.1 - MENSAGERIA/00 · POR ETAPA` (etapa → API / E-MAIL / GRUPO), um Google Doc por peça com a arte, mais o doc `00 · ÍNDICE POR ETAPA (abra aqui)`. As pastas 01 a 04 (por fase) ficam como histórico de revisão (o conector não move arquivos).
+- Planilha: a coluna COPY das abas API, E-MAIL e GRUPO abre o doc novo da peça (98 links). O doc antigo de revisão segue linkado dentro de cada arquivo do GitHub.
+- Geradores em `pecas/fonte/organiza/`.
+- Grupo de 28/10: os arquivos trazem a copy da peça equivalente de 27/10 com o aviso de trocar a data; artes de 28/10 ainda não definidas na planilha.

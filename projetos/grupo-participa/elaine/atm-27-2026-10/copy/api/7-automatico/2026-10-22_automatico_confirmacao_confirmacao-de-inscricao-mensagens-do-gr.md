@@ -21,7 +21,8 @@ atualizado: 2026-10-28
 | Enviados | 1.395 |
 | Custo | R$69,75 |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1PckHbw6Qv2mrnaLeooddpiV0aE0h3RbwmV1T16iBTPk) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1MrOurx_ZEyNKNjKztaIcfApxmqQhDlWYy9xt1y4akHQ/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1PckHbw6Qv2mrnaLeooddpiV0aE0h3RbwmV1T16iBTPk) |
 | Linha na planilha | API, linha 54 |
 
 ## Copy

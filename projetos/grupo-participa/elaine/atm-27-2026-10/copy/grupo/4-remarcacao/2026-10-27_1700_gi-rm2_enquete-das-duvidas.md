@@ -19,6 +19,7 @@ atualizado: 2026-10-28
 | Sobre o quê | Qual é a sua maior dúvida sobre o patrimônio? 6 opções; respondo ao vivo amanhã |
 | Formato | Imagem + enquete |
 | Conta no SendFlow | Marcos Paulo |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1_Vrcq38uiHEl97NqEfisMTQwjrn1dLhemVBSzSkRtBY/edit) |
 | Linha na planilha | GRUPO, linha 46 |
 
 ## Copy

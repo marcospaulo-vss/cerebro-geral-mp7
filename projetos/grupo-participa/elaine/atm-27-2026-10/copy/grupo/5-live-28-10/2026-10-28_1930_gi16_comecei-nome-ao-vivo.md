@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Agora: o caso do Rafael |
 | Formato | Imagem + texto + ação |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1XLW7IMiyh30v7rAEiklMlzVgJ9zFVSUCGJOCdwdD4rY/edit) |
 | Linha na planilha | GRUPO, linha 62 |
 
 ## Copy

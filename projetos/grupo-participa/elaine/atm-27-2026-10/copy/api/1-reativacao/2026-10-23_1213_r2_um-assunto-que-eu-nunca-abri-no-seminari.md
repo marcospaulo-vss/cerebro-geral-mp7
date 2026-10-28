@@ -21,7 +21,8 @@ atualizado: 2026-10-28
 | Enviados | 3.090 |
 | Custo | R$ 154,50 |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-rtv-api-infobip |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1nuHyaDC-Vd-W3E6DixvGKPLqb_X0HRRuziifjR7F1bw) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1qSXjuf8OFbAtwdEk8Cs9TI1P70g_Z65FMvOxVXXIpqk/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1nuHyaDC-Vd-W3E6DixvGKPLqb_X0HRRuziifjR7F1bw) |
 | Linha na planilha | API, linha 9 |
 
 ## Copy

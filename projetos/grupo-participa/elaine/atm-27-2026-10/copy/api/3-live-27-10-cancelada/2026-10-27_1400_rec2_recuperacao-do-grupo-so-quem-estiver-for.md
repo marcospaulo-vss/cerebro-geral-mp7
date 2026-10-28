@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Remetente | final 2976 |
 | Custo | R$ 0 (cancelado) |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1yRzxppwfwNlHTPurb8I6EdVWqwk3PNT_o63r30u8E5E) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1eAq_Sw3QXYWvYK-NNOsrhEX9-Kz0l2Reok-F_2dykMI/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1yRzxppwfwNlHTPurb8I6EdVWqwk3PNT_o63r30u8E5E) |
 | Linha na planilha | API, linha 23 |
 
 ## Copy

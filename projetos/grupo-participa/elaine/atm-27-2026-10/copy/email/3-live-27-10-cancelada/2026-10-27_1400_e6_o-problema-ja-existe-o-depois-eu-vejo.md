@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | Hoje, das 19h30 às 20h30, uma hora pela sua família. |
 | Campanha no AC | L2+L3: 3651 · L1: a agendar |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-email |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1eqh-avXwx2piOPyD_qmtrjzXQpsRvutpQoQfIsWXkmk) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1Pqoy5xNKWWvsKdXJXM0F-ju2zXkjxYIXwgIx7f5yD9A/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1eqh-avXwx2piOPyD_qmtrjzXQpsRvutpQoQfIsWXkmk) |
 | Linha na planilha | E-MAIL, linha 19 |
 
 ## Copy

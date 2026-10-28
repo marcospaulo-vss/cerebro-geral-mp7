@@ -19,6 +19,7 @@ atualizado: 2026-10-28
 | Sobre o quê | Vaga garantida, nada a fazer; anotar os bens da família para a conta de amanhã |
 | Formato | Imagem + texto + fixar |
 | Conta no SendFlow | Marcos Paulo |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1Nuh9UyXJ3Q8Q_tigeRnWHppht88jg92fRJ6DCHRwElo/edit) |
 | Linha na planilha | GRUPO, linha 45 |
 
 ## Copy

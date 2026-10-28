@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | Quem sofre é a família com 1 ou 2 imóveis no CPF; imóvel não paga imposto, quem paga é dinheiro |
 | Formato | Imagem + texto |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1v26rwirNdzpCzyaEnYXOWLpOLgq-7XguWTbwfFKcdfA/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
 | Linha na planilha | GRUPO, linha 27 |
 
 ## Copy

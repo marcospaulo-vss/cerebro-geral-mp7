@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Sessão de Viabilidade |
 | Formato | Texto + fixar |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1Yo30oUs_wYQqZJTeSVX5kPD9CYa8R8Ci5pANcwHsv3c/edit) |
 | Linha na planilha | GRUPO, linha 64 |
 
 ## Copy

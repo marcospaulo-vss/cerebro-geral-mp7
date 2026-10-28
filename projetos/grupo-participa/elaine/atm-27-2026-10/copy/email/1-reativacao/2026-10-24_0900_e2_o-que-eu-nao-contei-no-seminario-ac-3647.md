@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | E não é privilégio de quem tem muito. |
 | Campanha no AC | L2+L3: 3647 · L1: rodízio sáb 9h |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-rtv-email |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1qHFztgCKfiIKgBy2-7ZO2ouCXN5ATqMcXipeb8lhjWY) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1qmgD0zEcnkYBM_0WEssK8SC1eato2Y6k-ovUkMAwvJw/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1qHFztgCKfiIKgBy2-7ZO2ouCXN5ATqMcXipeb8lhjWY) |
 | Linha na planilha | E-MAIL, linha 8 |
 
 ## Copy

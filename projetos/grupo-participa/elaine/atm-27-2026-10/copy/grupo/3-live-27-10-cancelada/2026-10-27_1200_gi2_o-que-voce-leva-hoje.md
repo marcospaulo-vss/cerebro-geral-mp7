@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | A conta do inventário, os três enganos mais caros, o caminho das famílias organizadas |
 | Formato | Imagem + texto |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1KvNUyIhlchIt7C2g72dq5NPatYkTG1rotpzf0LEr1lg/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
 | Linha na planilha | GRUPO, linha 24 |
 
 ## Copy

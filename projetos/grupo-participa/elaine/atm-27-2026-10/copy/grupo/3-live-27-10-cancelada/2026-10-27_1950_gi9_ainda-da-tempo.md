@@ -18,7 +18,8 @@ atualizado: 2026-10-28
 | Status | ⚫ CANCELADA |
 | Sobre o quê | A parte que muda tudo: o que fazer ainda em vida |
 | Formato | Imagem + texto |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1E20IZmVmCQ_q60XuH8x8k0H3AEoJnxJU4hsa3H5cUkQ/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1MYIHONeA8vUcvuWHpWceijIQJ5OfCNoiP-Kfk8CCkQE) |
 | Linha na planilha | GRUPO, linha 40 |
 
 ## Copy

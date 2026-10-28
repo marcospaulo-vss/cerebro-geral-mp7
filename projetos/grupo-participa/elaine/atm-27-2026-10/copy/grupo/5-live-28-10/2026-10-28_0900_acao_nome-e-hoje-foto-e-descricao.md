@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | Nome, foto e descrição do dia |
 | Formato | Ação |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1og9hVk3N5BOQnyv6z7pHo4DVgDvXYmX9JkgPfc06fUk/edit) |
 | Linha na planilha | GRUPO, linha 52 |
 
 ## Copy

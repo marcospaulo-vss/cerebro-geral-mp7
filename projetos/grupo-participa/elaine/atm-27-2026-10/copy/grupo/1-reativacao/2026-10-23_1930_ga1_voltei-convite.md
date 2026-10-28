@@ -19,7 +19,8 @@ atualizado: 2026-10-28
 | Sobre o quê | Reencontro com quem fez o Seminário e convite para a reunião fechada |
 | Formato | Texto |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-grupo |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1LIwKTZvyLGYENxppYZzACvYKnOCuBKmKj1UGr5Km_IY) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1WneCwxe91RYK-lv9Jiakxlfj_fGq71kfSUqVF_OBC9I/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1LIwKTZvyLGYENxppYZzACvYKnOCuBKmKj1UGr5Km_IY) |
 | Linha na planilha | GRUPO, linha 7 |
 
 ## Copy

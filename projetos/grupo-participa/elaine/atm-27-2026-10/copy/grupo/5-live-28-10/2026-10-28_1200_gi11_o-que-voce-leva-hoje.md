@@ -18,6 +18,7 @@ atualizado: 2026-10-28
 | Status | ⏳ PENDENTE |
 | Sobre o quê | A conta do inventário, os três enganos, o caminho das famílias organizadas |
 | Formato | Imagem + texto |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1CpmRt9Yby-G0LLP9s04Ml6IzftUlt4F4yWKfVQjtVts/edit) |
 | Linha na planilha | GRUPO, linha 54 |
 
 ## Copy

@@ -20,6 +20,7 @@ atualizado: 2026-10-28
 | Formato | Imagem com legenda |
 | Conta no SendFlow | Disparo 3 (9725) |
 | Link da mensagem | https://o.guardioesdolegado.com.br/atm1-grupo |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1TQG8GJEdiLCwKcWMi1Rk4HoMHwa1psjSMvLNGwdhHN0/edit) |
 | Linha na planilha | GRUPO, linha 47 |
 
 ## Copy

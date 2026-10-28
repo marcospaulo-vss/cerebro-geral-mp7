@@ -20,7 +20,8 @@ atualizado: 2026-10-28
 | Pré-cabeçalho | Já começou. Ainda dá tempo de entrar. |
 | Campanha no AC | a criar |
 | Link da mensagem | https://sndflw.com/i/sematmout2 |
-| Copy no Google Docs | [abrir](https://docs.google.com/document/d/1V59cSdVNJ68PaRARtFLW3b3sphMz7PDEbHaLUmwC9Po) |
+| Copy no Google Docs | [abrir](https://docs.google.com/document/d/11mfVKwDVKkv4wuBuDTLJdwkVpeOuwedzTvZWDxEi_84/edit) |
+| Doc de revisão (antigo) | [abrir](https://docs.google.com/document/d/1V59cSdVNJ68PaRARtFLW3b3sphMz7PDEbHaLUmwC9Po) |
 | Linha na planilha | E-MAIL, linha 22 |
 
 ## Copy
