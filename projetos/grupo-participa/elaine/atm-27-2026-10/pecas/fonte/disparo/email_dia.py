@@ -17,6 +17,13 @@ PECAS = {  # peça: (html, pré-cabeçalho, assunto, rótulo na aba E-MAIL)
  "ERM1": ("erm1.html", "Quarta-feira, 28/10, às 19h30, pelo Zoom.", "Mudei a data: amanhã, às 19h30", "E-RM1"),
  "ERM1I": ("erm1i.html", "Quarta-feira, 28/10, às 19h30. O link da sala chega no grupo.", "Mudança de data: a sua vaga continua garantida", "E-RM1-I"),
  "E8": ("e8_v2.html", "Já começou. O link da sala está no grupo dos inscritos.", "Comecei. Entre agora.", "E8 v2"),
+ # qua 28/10 (live remarcada): a mesma copy aprovada para 27/10, que não cita data
+ "E10": ("e10.html", "Hoje, às 19h30, pelo Zoom: o que as famílias organizadas fazem ainda em vida.", "Se você faltasse amanhã, seus filhos saberiam o que fazer?", "E10"),
+ "E10I": ("e10i.html", "Hoje, 19h30: o link da sala chega no grupo dos inscritos.", "Sua vaga de hoje, às 19h30, está garantida", "E10-I"),
+ "E11": ("e11.html", "Hoje, das 19h30 às 20h30, uma hora pela sua família.", "Meus filhos se dão bem, não vai ter briga", "E11"),
+ "E12N": ("e12n.html", "Ainda dá tempo de se inscrever e receber o link.", "Começo em 1 hora", "E12-N"),
+ "E12I": ("e12i.html", "Em 1 hora eu abro a sala. O link chega no grupo pouco antes de começar.", "Em 1 hora eu abro a sala para você", "E12-I"),
+ "E13": ("e13.html", "Já começou. Ainda dá tempo de entrar.", "Comecei. Entre agora.", "E13"),
 }
 def v3(m, r, c=None):
     q = urllib.request.Request(U + "/api/3/" + r, method=m, data=json.dumps(c).encode() if c else None, headers={"Api-Token": K, "Content-Type": "application/json"})
