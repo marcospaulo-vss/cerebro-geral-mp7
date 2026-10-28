@@ -16,7 +16,7 @@ def registra(tpl, bulk, aceitos, rej):
     custo = f"R$ {aceitos * PRECO:.2f}".replace(".", ",")
     feito = []
     # aba API: a linha AGENDADA desse template vira ENVIADA, com as métricas puxando da aba PAINEL
-    api = ponte("ler", PLANILHA, "API!A1:W60").get("r", [])
+    api = ponte("ler", PLANILHA, "API!A1:W150").get("r", [])
     for n, row in enumerate(api, 1):
         if len(row) > 22 and curto in row[22] and row[9] in ("AGENDADA", "PENDENTE", "APROVADA", "PLANEJADO"):
             v = lambda c: f'=IFERROR(VALUE(VLOOKUP("{bulk}";PAINEL!A:F;{c};0));"")'

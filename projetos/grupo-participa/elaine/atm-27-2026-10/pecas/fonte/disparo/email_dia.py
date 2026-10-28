@@ -37,7 +37,7 @@ def campanha(peca, lst, prefixo, status):
     return m, c
 def registra(peca, enviados, obs):
     rot = PECAS[peca][3]; hora = time.strftime("%H:%M")
-    linhas = ponte("ler", PLANILHA, "E-MAIL!A1:J60").get("r", [])
+    linhas = ponte("ler", PLANILHA, "E-MAIL!A1:J150").get("r", [])
     for n, row in enumerate(linhas, 1):
         if len(row) > 9 and row[3].startswith(rot + " ") and row[9] != "ENVIADA":
             ponte("gravar", PLANILHA, f"E-MAIL!J{n}", json.dumps([["ENVIADA"]]))
