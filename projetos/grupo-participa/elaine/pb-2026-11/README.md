@@ -1,7 +1,7 @@
 ---
 tipo: projeto
 professor: elaine
-atualizado: 2026-10-27
+atualizado: 2026-10-29
 ---
 
 # Patrimônio Brasil · mensageria pelo número da Dra. Elaine
@@ -20,6 +20,8 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto 
 | Copy | [[projetos/grupo-participa/elaine/pb-2026-11/copy/api/recuperacao-grupo\|recuperação de grupo]] |
 | Planilha de leads | [[PATRIMÔNIO BRASIL] LEADS](https://docs.google.com/spreadsheets/d/1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0/edit), abas Recuperação Grupo VIP e Geral e `_painel_recuperacao` (fora do grupo, por fórmula) |
 | Planilha de mensageria | [seminario-conjunto-2026-11 - MENSAGERIA](https://docs.google.com/spreadsheets/d/1lE29JOLNUyfqk8FaZxGtcQYPtm0UeTOoqnUZajB916M/edit), aba API (todo disparo entra aqui com o custo) |
+| Recuperação por números | [[projetos/grupo-participa/elaine/pb-2026-11/planos/recuperacao-por-numeros\|planos/recuperacao-por-numeros]] (o que cada disparo trouxe, quem responde, iscas) |
+| Painéis automáticos (n8n) | `[pb-2026-11] PAINEL E-MAIL · AC` e `[pb-2026-11] PAINEL GRUPO · SendFlow` → aba PAINEL; API pelo painel do 2976; INSCRITOS por IMPORTRANGE da planilha de leads (só leitura) |
 | Disparos e custo | [[projetos/grupo-participa/elaine/pb-2026-11/controle/api\|controle/api]] |
 | Ações | [[projetos/grupo-participa/elaine/pb-2026-11/notas\|notas]] |
 
