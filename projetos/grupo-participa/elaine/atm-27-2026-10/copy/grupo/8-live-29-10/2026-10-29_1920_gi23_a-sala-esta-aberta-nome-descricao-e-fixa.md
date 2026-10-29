@@ -40,4 +40,4 @@ FIXAR: esta mensagem no topo
 
 ## Observação
 
-Aguarda o link da sala (Arthur)
+Link da sala no Switchy (Zoom 869 4948 6581)

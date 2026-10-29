@@ -7,6 +7,7 @@ import json, os, sys, urllib.request
 IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
 FROM = '5521999871864'
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/'
+DL = 'https://o.guardioesdolegado.com.br/{{1}}'
 GRUPO, PAGINA = 'https://sndflw.com/i/sematmout2', 'https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip'
 EX_VIDEO = 'https://www.w3schools.com/html/mov_bbb.mp4'  # só para a análise da Meta; o vídeo real vai no envio (mediaUrl)
 OI = 'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'
@@ -29,6 +30,17 @@ T = {
  # f129_u1 (29/10 ~16h): falta 1 hora para NÃO inscritos, no molde do h28_u1 (UTILITY), cabeçalho = manchete do grupo (modelo C).
  'sem_atm_27_2026_10_f129_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', PAGINA,
    OI + 'Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.'),
+ # u (29/10 ~17h): mesmos textos aprovados, com botão de URL variável (Switchy por peça: api-2910-f1i, f20i, l1i → Zoom; f1, l1 → página).
+ 'sem_atm_27_2026_10_f1i29_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', DL,
+   OI + 'Aviso para inscritos: a Reunião com os Guardiões do Legado começa em 1 hora, hoje, às 19h30 (horário de Brasília).\n\nSepare papel e caneta e, se puder, chame quem decide com você. O acesso à sala está no botão abaixo.'),
+ 'sem_atm_27_2026_10_f20i29_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', DL,
+   OI + 'Aviso para inscritos: a Reunião com os Guardiões do Legado começa em 20 minutos, às 19h30 (horário de Brasília), pelo Zoom. O acesso à sala está no botão abaixo.'),
+ 'sem_atm_27_2026_10_l1i29_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', DL,
+   OI + 'Aviso para inscritos: a Reunião com os Guardiões do Legado está acontecendo agora, pelo Zoom. O acesso à sala está no botão abaixo.\n\nConfira mais informações abaixo.'),
+ 'sem_atm_27_2026_10_f129_u2': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', DL,
+   OI + 'Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.'),
+ 'sem_atm_27_2026_10_l129_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', DL,
+   OI + 'Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.\n\nConfira mais informações abaixo.'),
 }
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}
 for nome, (fmt, ex, url, txt) in T.items():
@@ -36,7 +48,7 @@ for nome, (fmt, ex, url, txt) in T.items():
     body = {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {
         'header': {'format': fmt, 'example': ex}, 'body': {'text': txt},
         'footer': {'text': 'Para parar de receber mensagens, aperte Sair.'},
-        'buttons': [{'type': 'URL', 'text': 'Ver detalhes', 'url': url}, {'type': 'QUICK_REPLY', 'text': 'Sair'}], 'type': 'MEDIA'}}
+        'buttons': [{'type': 'URL', 'text': 'Ver detalhes', 'url': url, **({'example': url.replace('{{1}}', 'api-2910-f1i')} if '{{1}}' in url else {})}, {'type': 'QUICK_REPLY', 'text': 'Sair'}], 'type': 'MEDIA'}}
     req = urllib.request.Request(f'{IB}/whatsapp/2/senders/{FROM}/templates', data=json.dumps(body).encode(), method='POST', headers=H)
     try:
         with urllib.request.urlopen(req, timeout=60) as r: d = json.loads(r.read()); print(nome, r.status, d.get('status'), d.get('category'))

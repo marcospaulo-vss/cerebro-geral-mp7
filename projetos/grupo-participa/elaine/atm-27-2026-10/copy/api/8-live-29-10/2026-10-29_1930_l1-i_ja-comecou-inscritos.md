@@ -16,14 +16,14 @@ atualizado: 2026-10-29
 | Data e hora | 29/10/2026 · 19:30 |
 | Público | 🟢 Inscritos (lista 640) menos quem saiu (~460) |
 | Status | ⏳ PENDENTE de aprovação |
-| Template | `l1i28_u1` |
+| Template | `l1i29_u1` |
 | Remetente | final 1864 (Dra. Elaine) |
 | Custo estimado | R$ 35,00 (R$ 0,075 por envio, Utilidade) |
-| Link da mensagem | https://sndflw.com/i/sematmout2 |
+| Link da mensagem | https://o.guardioesdolegado.com.br/api-2910-l1i |
 
 ## Copy
 
-**Template `sem_atm_27_2026_10_l1i28_u1`** · UTILITY · APPROVED (o mesmo de 28/10, sem data no texto)
+**Template `sem_atm_27_2026_10_l1i29_u1`** · UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)
 
 Cabeçalho: imagem
 
@@ -36,7 +36,7 @@ Confira mais informações abaixo.
 ```
 
 - Rodapé: Para parar de receber mensagens, aperte Sair.
-- Botão: **Ver detalhes** → https://sndflw.com/i/sematmout2
+- Botão: **Ver detalhes** → https://o.guardioesdolegado.com.br/api-2910-l1i
 - Botão: **Sair** (resposta rápida)
 
 ## Arte

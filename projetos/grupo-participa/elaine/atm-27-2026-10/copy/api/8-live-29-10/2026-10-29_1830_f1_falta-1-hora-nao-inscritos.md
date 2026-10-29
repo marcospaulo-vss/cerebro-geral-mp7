@@ -16,14 +16,14 @@ atualizado: 2026-10-29
 | Data e hora | 29/10/2026 · 18:30 |
 | Público | 🟠 L2+L3 sem inscritos e sem quem saiu (~2.900) |
 | Status | ⏳ PENDENTE de aprovação |
-| Template | `f129_u1` |
+| Template | `f129_u2` |
 | Remetente | final 1864 (Dra. Elaine) |
 | Custo estimado | R$ 218,00 (R$ 0,075 por envio, Utilidade) |
-| Link da mensagem | https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip |
+| Link da mensagem | https://o.guardioesdolegado.com.br/api-2910-f1 |
 
 ## Copy
 
-**Template `sem_atm_27_2026_10_f129_u1`** · UTILITY · PENDING (enviado 29/10 16h40; se não aprovar como Utilidade, sai o t29_u2)
+**Template `sem_atm_27_2026_10_f129_u2`** · UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)
 
 Cabeçalho: imagem
 
@@ -36,7 +36,7 @@ Confira mais informações abaixo.
 ```
 
 - Rodapé: Para parar de receber mensagens, aperte Sair.
-- Botão: **Ver detalhes** → https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip
+- Botão: **Ver detalhes** → https://o.guardioesdolegado.com.br/api-2910-f1
 - Botão: **Sair** (resposta rápida)
 
 ## Arte

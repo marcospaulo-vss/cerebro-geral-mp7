@@ -36,4 +36,4 @@ NOME DO GRUPO: 🔴 AO VIVO AGORA · Guardiões do Legado
 
 ## Observação
 
-Aguarda o link da sala
+Link da sala no Switchy (Zoom 869 4948 6581)

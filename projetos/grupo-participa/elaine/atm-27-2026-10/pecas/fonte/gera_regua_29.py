@@ -7,6 +7,7 @@ import json, os
 C = "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/elaine/atm-27-2026-10/copy"
 ORG = os.environ["ORG_DIR"]
 G = "https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/"
+DL = "https://o.guardioesdolegado.com.br/"
 GRUPO, PAGINA, PAG_GRUPO = "https://sndflw.com/i/sematmout2", "https://o.guardioesdolegado.com.br/atm1-3x3-api-infobip", "https://o.guardioesdolegado.com.br/atm1-grupo"
 INSC, NAO = "🟢 Inscritos (lista 640) menos quem saiu (~460)", "🟠 L2+L3 sem inscritos e sem quem saiu (~2.900)"
 GI, GA = "🟢 Grupo dos inscritos (#1 e #2)", "🟠 Grupos antigos (Seminário)"
@@ -18,19 +19,25 @@ T = {  # texto exato dos templates (Infobip, remetente 1864)
  "t29_u2": OI + "Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.\n\nConfira mais informações abaixo.",
  "v29i_u2": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala é enviado no grupo dos inscritos.\n\nConfira mais informações abaixo.",
  "f129_u1": OI + "Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.",
+ "f1i29_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado começa em 1 hora, hoje, às 19h30 (horário de Brasília).\n\nSepare papel e caneta e, se puder, chame quem decide com você. O acesso à sala está no botão abaixo.",
+ "f20i29_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado começa em 20 minutos, às 19h30 (horário de Brasília), pelo Zoom. O acesso à sala está no botão abaixo.",
+ "l1i29_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado está acontecendo agora, pelo Zoom. O acesso à sala está no botão abaixo.\n\nConfira mais informações abaixo.",
+ "f129_u2": OI + "Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.",
+ "l129_u1": OI + "Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.\n\nConfira mais informações abaixo.",
  "v29_u2": OI + "Aviso: a minha Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.",
  "f1i28_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado começa em 1 hora, hoje, às 19h30 (horário de Brasília).\n\nSepare papel e caneta e, se puder, chame quem decide com você. O acesso à sala está no botão abaixo.",
  "l1i28_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado está acontecendo agora, pelo Zoom. O acesso à sala está no botão abaixo.\n\nConfira mais informações abaixo.",
 }
-ST = {"f129_u1": "UTILITY · PENDING (enviado 29/10 16h40; se não aprovar como Utilidade, sai o t29_u2)", "v29i_u2": "UTILITY · APPROVED 13h10 (o v29i_u1 virou MARKETING)", "v29i_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "v29_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "t29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o t29_u1 virou MARKETING)", "v29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o v29_u1 ia para MARKETING)",
+ST = {"f1i29_u1": "UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)", "f20i29_u1": "UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)", "l1i29_u1": "UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)", "f129_u2": "UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)", "l129_u1": "UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)", "f129_u1": "UTILITY · PENDING (enviado 29/10 16h40; se não aprovar como Utilidade, sai o t29_u2)", "v29i_u2": "UTILITY · APPROVED 13h10 (o v29i_u1 virou MARKETING)", "v29i_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "v29_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "t29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o t29_u1 virou MARKETING)", "v29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o v29_u1 ia para MARKETING)",
       "f1i28_u1": "UTILITY · APPROVED (o mesmo de 28/10, sem data no texto)", "l1i28_u1": "UTILITY · APPROVED (o mesmo de 28/10, sem data no texto)"}
 API = [  # código, hora, título, público, template, link, cabeçalho, custo estimado
  ("V29-I", "12:30", "Vídeo do número de ontem (inscritos)", INSC, "v29i_u2", GRUPO, "vídeo", 35),
  ("V29", "12:30", "Vídeo do número de ontem (não inscritos)", NAO, "v29_u2", PAGINA, "vídeo", 218),
- ("F1-I", "18:30", "Falta 1 hora (inscritos)", INSC, "f1i28_u1", GRUPO, "sem_atm_27_gi20_manchete_c.jpg", 35),
- ("F1", "18:30", "Falta 1 hora (não inscritos)", NAO, "f129_u1", PAGINA, "sem_atm_27_gi20_manchete_c.jpg", 218),
- ("L1-I", "19:30", "Já começou (inscritos)", INSC, "l1i28_u1", GRUPO, "sem_atm_27_l1i_29.jpg", 35),
- ("L1", "19:30", "Ao vivo agora (não inscritos)", NAO, "t29_u2", PAGINA, "sem_atm_27_l1_29.jpg", 218),
+ ("F1-I", "18:30", "Falta 1 hora (inscritos)", INSC, "f1i29_u1", DL + "api-2910-f1i", "sem_atm_27_gi20_manchete_c.jpg", 35),
+ ("F1", "18:30", "Falta 1 hora (não inscritos)", NAO, "f129_u2", DL + "api-2910-f1", "sem_atm_27_gi20_manchete_c.jpg", 218),
+ ("F20-I", "19:10", "Faltam 20 minutos (inscritos)", INSC, "f20i29_u1", DL + "api-2910-f20i", "sem_atm_27_gi20_manchete_c.jpg", 32),
+ ("L1-I", "19:30", "Já começou (inscritos)", INSC, "l1i29_u1", DL + "api-2910-l1i", "sem_atm_27_l1i_29.jpg", 35),
+ ("L1", "19:30", "Ao vivo agora (não inscritos)", NAO, "l129_u1", DL + "api-2910-l1", "sem_atm_27_l1_29.jpg", 218),
 ]
 VIDEO_GI = """Guardiões, gravei este vídeo para vocês agora há pouco. 🎥
 
@@ -70,13 +77,13 @@ GRP = [  # código, hora, título, público, formato, arte, link, sobre, copy, o
  ("GI22", "19:00", "Faltam 30 minutos", GI, "Imagem + texto", "sem_atm_27_gi6v3_29.jpg", "", "Começo pelo número de ontem",
   "Faltam 30 minutos, guardiões. ⏳\n\nJá estou me preparando aqui. Hoje eu começo pelo número que saiu ontem, os *11,3%*, e mostro o que ele muda no seu patrimônio a partir de janeiro e o que ainda dá tempo de fazer.\n\nDaqui a pouco o link da sala chega aqui. Fique por perto! 📲", "Texto novo (o de 28/10 falava do Rafael do começo ao fim)"),
  ("GI23", "19:20", "A sala está aberta + nome, descrição e fixar", GI, "Imagem + texto + ação", "sem_atm_27_gi2v2_29.jpg", "https://o.guardioesdolegado.com.br/sala-2910-gi23", "Entre e pegue o seu lugar",
-  "A sala está aberta! 🔓 Entre agora e pegue o seu lugar:\n👉 https://o.guardioesdolegado.com.br/sala-2910-gi23\n\nEu começo pontualmente às 19h30 pelo número que saiu ontem. É ele que explica todo o resto da noite, então não chegue atrasado.\n\nNOME DO GRUPO: 🔓 SALA ABERTA · Guardiões do Legado\nDESCRIÇÃO: A sala está aberta: https://o.guardioesdolegado.com.br/sala-2910-desc\nFIXAR: esta mensagem no topo", "Aguarda o link da sala (Arthur)"),
+  "A sala está aberta! 🔓 Entre agora e pegue o seu lugar:\n👉 https://o.guardioesdolegado.com.br/sala-2910-gi23\n\nEu começo pontualmente às 19h30 pelo número que saiu ontem. É ele que explica todo o resto da noite, então não chegue atrasado.\n\nNOME DO GRUPO: 🔓 SALA ABERTA · Guardiões do Legado\nDESCRIÇÃO: A sala está aberta: https://o.guardioesdolegado.com.br/sala-2910-desc\nFIXAR: esta mensagem no topo", "Link da sala no Switchy (Zoom 869 4948 6581)"),
  ("GA17", "19:30", "Comecei", GA, "Imagem + texto", "sem_atm_27_ga9v3_29.jpg", "https://o.guardioesdolegado.com.br/pag-2910-ga17", "O que está sendo mostrado agora",
   "Comecei. 🔴\n\nAgora mesmo estou mostrando o que muda no seu patrimônio a partir de janeiro e o que ainda dá tempo de fazer.\n\nAinda dá tempo de entrar: faça a inscrição e o link da sala chega na hora.\n👉 https://o.guardioesdolegado.com.br/pag-2910-ga17", "Base GA9 aprovada pela Ana, com o tema de hoje"),
  ("GI24", "19:30", "Comecei + nome 🔴 AO VIVO", GI, "Imagem + texto + ação", "sem_atm_27_gi3v3_29.jpg", "https://o.guardioesdolegado.com.br/sala-2910-gi24", "Agora: o número de ontem",
-  "🔴 Comecei! Agora mesmo: o número que saiu ontem e o que ele muda no seu patrimônio a partir de janeiro. Entre agora:\n👉 https://o.guardioesdolegado.com.br/sala-2910-gi24\n\nNOME DO GRUPO: 🔴 AO VIVO AGORA · Guardiões do Legado", "Aguarda o link da sala"),
+  "🔴 Comecei! Agora mesmo: o número que saiu ontem e o que ele muda no seu patrimônio a partir de janeiro. Entre agora:\n👉 https://o.guardioesdolegado.com.br/sala-2910-gi24\n\nNOME DO GRUPO: 🔴 AO VIVO AGORA · Guardiões do Legado", "Link da sala no Switchy (Zoom 869 4948 6581)"),
  ("GI25", "19:50", "Ainda dá tempo", GI, "Imagem + texto", "sem_atm_27_l2v3_29.jpg", "https://o.guardioesdolegado.com.br/sala-2910-gi25", "A parte que muda tudo",
-  "Ainda dá tempo! ⏳ Já mostrei o que muda a partir de janeiro. Agora vou entrar na parte que muda tudo: o que as famílias organizadas fazem *ainda em vida*, sem perder o controle do que construíram.\n👉 https://o.guardioesdolegado.com.br/sala-2910-gi25", "Aguarda o link da sala"),
+  "Ainda dá tempo! ⏳ Já mostrei o que muda a partir de janeiro. Agora vou entrar na parte que muda tudo: o que as famílias organizadas fazem *ainda em vida*, sem perder o controle do que construíram.\n👉 https://o.guardioesdolegado.com.br/sala-2910-gi25", "Link da sala no Switchy (Zoom 869 4948 6581)"),
  ("GI26", "no pitch", "Oferta", GI, "Texto + fixar", "", "checkout (Arthur)", "Sessão de Viabilidade", "A escrever com o checkout do Arthur (base: GI18 de 28/10).", "Escrever com o checkout"),
  ("AÇÃO", "21:00", "Ação · Nome do grupo", GI, "Ação", "", "", "Guardiões do Legado · Dra. Elaine Montenegro", "NOME DO GRUPO: Guardiões do Legado · Dra. Elaine Montenegro", "Próximo passo do grupo com o Arthur"),
 ]
