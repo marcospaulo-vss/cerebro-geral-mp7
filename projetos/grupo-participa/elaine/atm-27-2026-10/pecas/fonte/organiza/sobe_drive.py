@@ -6,7 +6,7 @@ C = "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/elaine/atm-27
 PL = "/Users/admcsm/orca/cerebro-geral-mp7/automacao/planilha-local/planilha.py"
 RAIZ = "1ZekcKeOvVTXRVNpA-gMyMXEYxP3fLsB5"
 NOME_ETAPA = {"1-reativacao": "1 · REATIVAÇÃO", "2-meteorico": "2 · METEÓRICO", "3-live-27-10-cancelada": "3 · LIVE 27-10 (CANCELADA)",
-              "4-remarcacao": "4 · REMARCAÇÃO", "5-live-28-10": "5 · LIVE 28-10 (HOJE)", "6-recuperacao": "6 · RECUPERAÇÃO DO GRUPO", "7-automatico": "7 · AUTOMÁTICO"}
+              "4-remarcacao": "4 · REMARCAÇÃO", "5-live-28-10": "5 · LIVE 28-10 (HOJE)", "8-live-29-10": "8 · LIVE 29-10 (HOJE)", "6-recuperacao": "6 · RECUPERAÇÃO DO GRUPO", "7-automatico": "7 · AUTOMÁTICO"}
 NOME_CANAL = {"API · WhatsApp (Infobip)": "API", "E-mail (ActiveCampaign)": "E-MAIL", "Grupos de WhatsApp (SendFlow)": "GRUPO"}
 
 def ponte(*a):
