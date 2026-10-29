@@ -1,6 +1,6 @@
 ---
 tipo: plano
-atualizado: 2026-10-26
+atualizado: 2026-10-29
 status: projeção para decisão do Marcos Paulo
 ---
 
@@ -10,7 +10,33 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
 
-## Versão pedida (máxima)
+## Orçamento de 29/10 a 15/11 (pedido do Marcos Paulo, 29/10/2026)
+
+Base real: o último toque (28/10, ao vivo da Live 2) saiu para **11.241** pessoas (no grupo 7.715, fora VIP 1.111, fora GERAL 2.415). R$ 0,07 por envio Utilidade. Sem e-mail (decisão de 29/10). Já gasto: **R$ 5.009**.
+
+Dois cenários: **A** a base fica como está (R$ 790 por toque para todos); **B** a captação continua até 08/11 (~450 novos com WhatsApp por dia, base de ~16 mil nas aulas, ~R$ 1.130 por toque).
+
+| Data | Toque (API) | Para quem | Toques | A (base atual) | B (com captação) | Situação |
+|---|---|---|---|---|---|---|
+| 30/10 a 01/11 | Recuperação 3 ao cubo, dias 1 a 3 | fora do grupo | 3 | R$ 735 | R$ 780 | aguarda ok |
+| 02/11 | Live 3: é hoje, falta 1 hora, ao vivo | todos | 3 | R$ 2.373 | R$ 2.751 | standby |
+| 04/11 | Live 4: é hoje, falta 1 hora, ao vivo | todos | 3 | R$ 2.373 | R$ 2.940 | standby |
+| 08/11 | Ponte: é amanhã | todos | 1 | R$ 791 | R$ 1.106 | copy em revisão |
+| 09/11 | CPL 1: é hoje, 14h, falta 1 hora, ao vivo, em andamento | todos | 5 | R$ 3.955 | R$ 5.670 | copy em revisão |
+| 10/11 | CPL 2: idem | todos | 5 | R$ 3.955 | R$ 5.670 | copy em revisão |
+| 11/11 | CPL 3: idem | todos | 5 | R$ 3.955 | R$ 5.670 | copy em revisão |
+| 12/11 | Replay: falta 1 hora, no ar | todos | 2 | R$ 1.582 | R$ 2.268 | aguarda definição |
+| 13 a 15/11 | Treplay, carrinho, fechamento | — | 0 | — | — | só grupo |
+| **Total** | | | **27** | **~R$ 19.700** | **~R$ 26.900** | |
+
+- A contagem (faltam 5 a 1 dias, 04 a 08/11) está só no grupo, sem custo. Uma API por dia em 05, 06 e 07/11 somaria ~R$ 2.400 (A) a ~R$ 3.200 (B).
+- Cortes possíveis: tirar o "14h" e o "em andamento" das 3 aulas economiza 6 toques, ~R$ 4.700 (A) a ~R$ 6.800 (B).
+- Risco: toque de oferta (carrinho da Aula 3) pode ser classificado como Marketing (~5x o preço).
+- Reserva de 5% para testes e reenvios.
+
+## Projeção antiga (26/10, base de 15 mil, todos os toques)
+
+### Versão pedida (máxima)
 
 | Fase | Dias | Toques por dia | Toques | Envios | Utilidade (R$ 0,07) | Se virar Marketing (R$ 0,35) |
 |---|---|---|---|---|---|---|
