@@ -21,8 +21,8 @@ def doc(cod): return f'https://docs.google.com/document/d/{DOCS[cod]}/edit' if c
 def hh(h): return re.sub(r'^(\d{1,2})h(\d\d)?$', lambda m: f'{int(m.group(1)):02d}:{m.group(2) or "00"}', h)
 # disparos da Live 2 já feitos: (momento, público) → aceitos (o 1203 vai junto no no-grupo)
 ENVIADOS_L2 = {('hoje', 'no-grupo'): 7753, ('hoje', 'fora-mql'): 1164, ('hoje', 'fora-geral'): 2458,
-               ('1hora', 'no-grupo'): 7739, ('1hora', 'fora-mql'): 1115, ('1hora', 'fora-geral'): 2420}
-REAL_L2 = {'hoje': '15:55', '1hora': '18:51'}
+               ('1hora', 'no-grupo'): 7739, ('1hora', 'fora-mql'): 1115, ('1hora', 'fora-geral'): 2420, ('aovivo', 'todos'): 11241}
+REAL_L2 = {'hoje': '15:55', '1hora': '18:51', 'aovivo': '19:31'}
 PUB = lambda s: ('🟢 ' if s.startswith('no grupo') else '🟠 ' if s.startswith('fora') else '🟢🟠 ') + s
 
 def ponte(*a):
@@ -115,7 +115,7 @@ def monta():
                 pubid = 'no-grupo' if pub.startswith('🟢 ') else 'fora-mql' if 'VIP' in pub else 'fora-geral' if 'GERAL' in pub else 'todos'
                 feito = ENVIADOS_L2.get((m, pubid))
                 add('LIVE 2', d, hora, peca, lk_, rot, pub, doc(cod), 'ENVIADA' if feito else 'AGENDADA' if m == 'aovivo' else 'PENDENTE', tpl, arte=f'pb_aq_live2_{m}_conv4',
-                    bulk=f'pb-2026-11-live2-{m}-{pubid}' if feito else None, fixo=feito, real=feito and REAL_L2[m], teste='SIM' if feito else '', obs=('Arte com Deyse, Anthony e Renan · teste no 1203 às ' + ('15h52' if m == 'hoje' else '18h50 · saiu às 18h51 (atrasado, com ok do Marcos Paulo) · 45 que entraram no grupo passaram para o envio do no grupo')) if feito else '⏰ AGENDADA · teste no 1203 às 19h15 · envio às 19h30 · ~R$ 790' if m == 'aovivo' else ('⏳ AGUARDA SUA AUTORIZAÇÃO · teste no 1203 às ' + ('18h15' if m == '1hora' else '19h15') + ' · ' + ('~R$ 796 os 3 públicos' if m == '1hora' else '~R$ 796')))
+                    bulk=f'pb-2026-11-live2-{m}-{pubid}' if feito else None, fixo=feito, real=feito and REAL_L2[m], teste='SIM' if feito else '', obs=('Arte com Deyse, Anthony e Renan · teste no 1203 às ' + ('15h52' if m == 'hoje' else '19h15 · 3 bulks: pb-2026-11-live2-aovivo-no-grupo 7.715, -fora-mql 1.111, -fora-geral 2.415' if m == 'aovivo' else '18h50 · saiu às 18h51 (atrasado, com ok do Marcos Paulo) · 45 que entraram no grupo passaram para o envio do no grupo')) if feito else '⏰ AGENDADA · teste no 1203 às 19h15 · envio às 19h30 · ~R$ 790' if m == 'aovivo' else ('⏳ AGUARDA SUA AUTORIZAÇÃO · teste no 1203 às ' + ('18h15' if m == '1hora' else '19h15') + ' · ' + ('~R$ 796 os 3 públicos' if m == '1hora' else '~R$ 796')))
             continue
         for hora, peca, m in (('09:30', 'É hoje → live', 'hoje'), ('18:30', 'Falta 1 hora → live', '1hora'), ('19:30', 'Estamos ao vivo → live', 'aovivo')):
             add(f'LIVE {n}', d, hora, peca, yt + YT[n], '🔗 live', '🟢🟠 ' + TODOS, doc(f'AQ-LIVE{n}-A{n}'), 'PENDENTE', 'pb_2026_11_aq_live_v2', arte=f'pb_aq_live{n}_{m}_esp',
