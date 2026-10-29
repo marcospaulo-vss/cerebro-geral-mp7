@@ -119,7 +119,7 @@ def monta():
             continue
         for hora, peca, m in (('09:30', 'É hoje → live', 'hoje'), ('18:30', 'Falta 1 hora → live', '1hora'), ('19:30', 'Estamos ao vivo → live', 'aovivo')):
             add(f'LIVE {n}', d, hora, peca, yt + YT[n], '🔗 live', '🟢🟠 ' + TODOS, doc(f'AQ-LIVE{n}-A{n}'), 'PENDENTE', 'pb_2026_11_aq_live_v2', arte=f'pb_aq_live{n}_{m}_esp',
-                obs='~R$ 670 · ' + ('arte dos especialistas pronta' if n == 2 else 'arte a gerar (gera-arte-especialistas.js)') + (' · data a confirmar (04 ou 06/11)' if n == 4 else ''))
+                obs='⏸️ STANDBY (Marcos Paulo, 29/10) · ~R$ 790 · arte e nomes a confirmar' + (' · data a confirmar (04 ou 06/11)' if n == 4 else ''))
 
     def regua(fases):
         for p in MAN:

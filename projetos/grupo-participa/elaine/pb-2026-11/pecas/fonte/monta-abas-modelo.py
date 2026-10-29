@@ -161,6 +161,8 @@ def email():
             hora = '16:30' if ' tarde ' in p['peca'] else hh(p['hora'])
             a.linha([p['fase'], p['data'] + '/2026', hora, p['peca'].replace('`', ''), p['botao'] if p['botao'].startswith('[') else '', pp, doc(p['codigo']), '', '', 'PENDENTE',
                      '', '', '', '', '', '', '', '', '', 'DISPARO', ass, pre, '', p['ideia'], '⛔ BLOQUEADO NO AC: revisão da importação de hoje parou as campanhas 3744 a 3746 (0 enviados) · reenvio assim que o AC liberar' if p['codigo'].startswith('AQ-LIVE2') else obs(p)])
+    for r in a.L:  # 29/10: o Marcos Paulo decidiu não enviar mais e-mail no PB
+        if len(r) > 24 and r[9] == 'PENDENTE': r[9], r[24] = 'CANCELADA', '⛔ CANCELADA · decisão de 29/10: o PB não envia mais e-mail'
     fim = len(a.L)
     a.total(['TOTAL REALIZADO', '', '', 'Só as linhas ENVIADA', '', '', '', '', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";K1:K{fim})', '', '', f'=SUMIF(J1:J{fim};"ENVIADA";N1:N{fim})', '', f'=SUMIF(J1:J{fim};"ENVIADA";P1:P{fim})'])
     a.L[2][0] = f'="📧 E-MAILS ENVIADOS ATÉ AGORA: "&TEXT(K{len(a.L)};"#,##0")&"   ·   PEÇAS: "&COUNTIF(J1:J{fim};"ENVIADA")&" enviadas, "&COUNTIF(J1:J{fim};"PENDENTE")&" pendentes"'
@@ -233,16 +235,14 @@ def agenda():
         a.linha(r)
     a.secao('🟡 MARCADO OU PENDENTE')
     for r in [('2026-10-28 15:55', 'API', 'Live 2 · é hoje (no grupo 7.753 → live · fora VIP 1.164 e fora GERAL 2.458 → grupo)', 'FEITO', 'Claude', '~R$ 796', '11.375 aceitos, 0 rejeitados · teste no 1203 às 15h52'),
-              ('2026-10-28 tarde', 'E-mail', 'Live 2 · é hoje (E3, E3G)', 'BLOQUEADO', 'AC', 'R$ 0', 'AC parou as campanhas (revisão da importação de hoje) · reenviar quando liberar'),
-              ('2026-10-28 18:30', 'API', 'Live 2 · falta 1 hora (no grupo → live · fora VIP/GERAL → grupo)', 'AGUARDA OK', 'Claude', '~R$ 796', 'Teste no 1203 às 18h15 · precisa da autorização do Marcos Paulo'),
-              ('2026-10-28 18:30', 'E-mail', 'Live 2 · falta 1 hora (E4, E4G)', 'BLOQUEADO', 'AC', 'R$ 0', 'Depende do AC liberar'),
-              ('2026-10-28 19:30', 'API', 'Live 2 · ao vivo (todos → live)', 'AGUARDA OK', 'Claude', '~R$ 796', 'Teste no 1203 às 19h15 · precisa da autorização do Marcos Paulo'),
-              ('2026-10-28 19:30', 'E-mail', 'Live 2 · ao vivo (E5)', 'BLOQUEADO', 'AC', 'R$ 0', 'Depende do AC liberar'),
+              ('2026-10-28 18:51', 'API', 'Live 2 · falta 1 hora (no grupo → live · fora VIP/GERAL → grupo)', 'FEITO', 'Claude', '~R$ 789', '11.274 aceitos · teste no 1203 às 18h50'),
+              ('2026-10-28 19:31', 'API', 'Live 2 · ao vivo (todos → live)', 'FEITO', 'Claude', '~R$ 787', '11.241 aceitos · teste no 1203 às 19h15'),
+              ('2026-10-28', 'E-mail', 'Live 2 · é hoje, falta 1 hora e ao vivo', 'CANCELADO', 'AC', 'R$ 0', 'Parados no AC (cota de envio); decisão de 29/10: o PB não envia mais e-mail'),
               ('2026-10-28 a 30/10 12:30', 'API', 'Recuperação 3 ao cubo (d1 a d3)', 'PENDENTE', 'Claude', '~R$ 220 por dia', 'Aguarda ok do Arthur'),
-              ('2026-10-28 a 30/10 09:00', 'E-mail', 'Recuperação E2 a E4', 'PENDENTE', 'Claude', 'R$ 0', ''),
-              ('2026-11-02 / 04', 'API + e-mail', 'Lives 3 e 4 (é hoje, falta 1 hora, ao vivo)', 'PENDENTE', 'Claude', '~R$ 670 por toque', 'Artes a gerar'),
-              ('2026-11-08 10:00', 'API + e-mail', 'Ponte · amanhã começa', 'PENDENTE', 'Claude', '~R$ 165', 'Template a criar'),
-              ('2026-11-09 a 11', 'API + e-mail + grupo', 'CPL 1, 2 e 3', 'PENDENTE', 'Claude', '~R$ 945 por toque', 'Copies em revisão')]:
+              ('2026-10-28 a 30/10 09:00', 'E-mail', 'Recuperação E2 a E4', 'CANCELADO', 'Claude', 'R$ 0', 'Decisão de 29/10: sem e-mail no PB'),
+              ('2026-11-02 / 04', 'API', 'Lives 3 e 4 (é hoje, falta 1 hora, ao vivo)', 'STANDBY', 'Claude', '~R$ 790 por toque', 'Em standby (Marcos Paulo, 29/10) · artes e nomes a confirmar'),
+              ('2026-11-08 10:00', 'API', 'Ponte · amanhã começa', 'PENDENTE', 'Claude', '~R$ 165', 'Template a criar'),
+              ('2026-11-09 a 11', 'API + grupo', 'CPL 1, 2 e 3', 'PENDENTE', 'Claude', '~R$ 945 por toque', 'Copies em revisão')]:
         a.linha(r)
     a.grava([170, 120, 420, 100, 100, 120, 300])
 
