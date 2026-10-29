@@ -35,6 +35,6 @@ O link da sala chega aqui, pouco antes de começar.
 
 ## Arte
 
-![sem_atm_27_gi20_29.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_29.jpg)
+![sem_atm_27_gi20_manchete_c.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_manchete_c.jpg)
 
-`sem_atm_27_gi20_29.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_29.jpg)
+`sem_atm_27_gi20_manchete_c.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_manchete_c.jpg)

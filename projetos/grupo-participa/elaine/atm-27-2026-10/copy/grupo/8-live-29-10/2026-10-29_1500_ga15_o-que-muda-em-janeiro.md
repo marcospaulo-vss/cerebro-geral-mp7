@@ -24,7 +24,9 @@ atualizado: 2026-10-29
 ```
 Guardiões, o imposto novo sobre consumo saiu maior do que todo mundo esperava: *11,3%* na parte federal, e não 9,21%.
 
-Para quem tem empresa, imóveis alugados ou patrimônio a proteger, a conta muda a partir de janeiro.
+Parece pouco, mas ele entra no preço de tudo o que a sua família consome e pesa ainda mais em quem tem empresa ou imóveis alugados.
+
+E quem deixa para organizar depois de janeiro já começa pagando a conta nova.
 
 Hoje, às 19h30, eu mostro de forma simples o que muda e o que ainda dá tempo de fazer. Garanta o seu lugar:
 👉 https://o.guardioesdolegado.com.br/pag-2910-ga15
@@ -32,10 +34,10 @@ Hoje, às 19h30, eu mostro de forma simples o que muda e o que ainda dá tempo d
 
 ## Arte
 
-![sem_atm_27_ga15_29.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_ga15_29.jpg)
+![sem_atm_27_gi20_manchete_c.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_manchete_c.jpg)
 
-`sem_atm_27_ga15_29.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_ga15_29.jpg)
+`sem_atm_27_gi20_manchete_c.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_manchete_c.jpg)
 
 ## Observação
 
-Conta Disparo 3 (9725)
+Copy adaptada pela equipe no doc da planilha · arte manchete modelo C · todas as campanhas antigas da Dra. Elaine
