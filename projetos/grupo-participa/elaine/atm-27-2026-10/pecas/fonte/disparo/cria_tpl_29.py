@@ -41,6 +41,11 @@ T = {
    OI + 'Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.'),
  'sem_atm_27_2026_10_l129_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', DL,
    OI + 'Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.\n\nConfira mais informações abaixo.'),
+ # ao vivo para não inscritos sem o Rafael (pedido do Marcos Paulo 17h25: hoje a pauta é a porcentagem). Duas versões; sai a primeira aprovada como Utilidade.
+ 'sem_atm_27_2026_10_l129_u2': ('IMAGE', G + 'sem_atm_27_l1_29.jpg', DL,
+   OI + 'Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: a alíquota de 11,3% aprovada para o novo imposto federal sobre consumo e o que ela muda no seu patrimônio.\n\nConfira mais informações abaixo.'),
+ 'sem_atm_27_2026_10_l129_u3': ('IMAGE', G + 'sem_atm_27_l1_29.jpg', DL,
+   OI + 'Aviso: a minha Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom. Tema: a alíquota de 11,3% do novo imposto federal sobre consumo.\n\nConfira mais informações abaixo.'),
 }
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}
 for nome, (fmt, ex, url, txt) in T.items():

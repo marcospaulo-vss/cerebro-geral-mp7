@@ -16,21 +16,21 @@ atualizado: 2026-10-29
 | Data e hora | 29/10/2026 · 19:30 |
 | Público | 🟠 L2+L3 sem inscritos e sem quem saiu (~2.900) |
 | Status | ⏳ PENDENTE de aprovação |
-| Template | `l129_u1` |
+| Template | `l129_u2` |
 | Remetente | final 1864 (Dra. Elaine) |
 | Custo estimado | R$ 218,00 (R$ 0,075 por envio, Utilidade) |
 | Link da mensagem | https://o.guardioesdolegado.com.br/api-2910-l1 |
 
 ## Copy
 
-**Template `sem_atm_27_2026_10_l129_u1`** · UTILITY · PENDING (enviado 29/10 16h55, botão com link do Switchy por peça; se não aprovar a tempo, sai o template aprovado de link fixo)
+**Template `sem_atm_27_2026_10_l129_u2`** · UTILITY · PENDING (enviado 17h25, pauta = 11,3%, sem o Rafael; reserva l129_u3; se nenhum for Utilidade, não sai)
 
 Cabeçalho: imagem
 
 ```
 Olá! Aqui é a Dra. Elaine Montenegro.
 
-Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.
+Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: a alíquota de 11,3% aprovada para o novo imposto federal sobre consumo e o que ela muda no seu patrimônio.
 
 Confira mais informações abaixo.
 ```
