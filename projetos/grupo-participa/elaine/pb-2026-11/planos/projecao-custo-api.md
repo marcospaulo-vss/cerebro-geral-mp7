@@ -10,6 +10,25 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
 
+## Orçamento de 29/10 a 06/11 com a estratégia completa (Marcos Paulo, 29/10/2026)
+
+Premissas dele: **mais recuperações** para quem está fora do grupo (sem e-mail, tudo por API) e **aquecimento para a base toda**, com **13 mil leads**. Fora do grupo ~31% (~4 mil). R$ 0,07: toque na base toda ~R$ 910; toque só para quem está fora ~R$ 280. Regra: no máximo 1 recuperação por pessoa por dia; nos dias de live quem está fora recebe as mensagens da live com o link do grupo (como na Live 2).
+
+| Data | Disparo | Para quem | Toques | Custo |
+|---|---|---|---|---|
+| Qui 29/10 | Recuperação · 3 ao cubo, dia 1 | fora do grupo | 1 | R$ 280 |
+| Sex 30/10 | Recuperação · 3 ao cubo, dia 2 | fora do grupo | 1 | R$ 280 |
+| Sáb 31/10 | Recuperação · 3 ao cubo, dia 3 | fora do grupo | 1 | R$ 280 |
+| Dom 01/11 | Recuperação · véspera da Live 3 | fora do grupo | 1 | R$ 280 |
+| Seg 02/11 | Live 3: é hoje, falta 1 hora, ao vivo | base toda (fora → link do grupo) | 3 | R$ 2.730 |
+| Ter 03/11 | Recuperação · véspera da Live 4 | fora do grupo | 1 | R$ 280 |
+| Qua 04/11 | Live 4: é hoje, falta 1 hora, ao vivo | base toda (fora → link do grupo) | 3 | R$ 2.730 |
+| Qui 05/11 | Recuperação · reativação 1 | fora do grupo | 1 | R$ 280 |
+| Sex 06/11 | Recuperação · reativação 2 | fora do grupo | 1 | R$ 280 |
+| **Total** | | | **13** | **~R$ 7.420** (com 5% de reserva, ~R$ 7.800) |
+
+Opcional: em 05 e 06/11 trocar a recuperação por um toque de contagem para a base toda (no grupo: faltam 4 e 3 dias; fora: o mesmo com o link do grupo): +R$ 1.260, total ~R$ 8.700 (~R$ 9.100 com reserva).
+
 ## Orçamento de 29/10 a 15/11 (pedido do Marcos Paulo, 29/10/2026)
 
 Base real: o último toque (28/10, ao vivo da Live 2) saiu para **11.241** pessoas (no grupo 7.715, fora VIP 1.111, fora GERAL 2.415). R$ 0,07 por envio Utilidade. Sem e-mail (decisão de 29/10). Já gasto: **R$ 5.009**.
