@@ -11,7 +11,7 @@ def msg(n):
     btns=[]
     if urlvar: btns.append({"type":"URL","parameter":urlvar})
     btns.append({"type":"QUICK_REPLY","parameter":"SAIR"})
-    return {"from":FROM,"to":n,"content":{"templateName":tpl,"language":"pt_BR","templateData":{"body":{"placeholders":[]},"header":{"type":"IMAGE","mediaUrl":G+img},"buttons":btns}}}
+    return {"from":FROM,"to":n,"content":{"templateName":tpl,"language":"pt_BR","templateData":{"body":{"placeholders":[]},"header":{"type":"VIDEO" if img.endswith(".mp4") else "IMAGE","mediaUrl":G+img},"buttons":btns}}}
 ok=rej=0
 for i in range(0,len(nums),500):
     body=json.dumps({"bulkId":bulk+("-teste" if lista=="teste" else "")+(f"-{i//500}" if False else ""),"messages":[msg(n) for n in nums[i:i+500]]}).encode()

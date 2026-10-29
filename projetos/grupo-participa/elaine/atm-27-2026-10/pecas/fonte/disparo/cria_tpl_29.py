@@ -23,6 +23,9 @@ T = {
    OI + 'Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.\n\nConfira mais informações abaixo.'),
  'sem_atm_27_2026_10_v29_u2': ('VIDEO', EX_VIDEO, PAGINA,
    OI + 'Aviso: a minha Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.'),
+ # v29i_u2 (29/10 ~12h45): o v29i_u1 foi aprovado MARKETING. Clone exato do h1i28_u1 (UTILITY) só com a data, cabeçalho de vídeo.
+ 'sem_atm_27_2026_10_v29i_u2': ('VIDEO', EX_VIDEO, GRUPO,
+   OI + 'Aviso para inscritos: a Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala é enviado no grupo dos inscritos.\n\nConfira mais informações abaixo.'),
 }
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}
 for nome, (fmt, ex, url, txt) in T.items():
