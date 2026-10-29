@@ -28,3 +28,5 @@ Regra do Marcos Paulo (29/10/2026): toda arte, doc ou arquivo que não for usado
 - Prévias de e-mail (o PB não envia mais e-mail): `previa_aq-live2-e3`, `previa_aq-live2-e4`, `previa_cpl1/2/3-email-01..04`, e `previa_aq-live2-a2` (prévia da API antiga da Live 2).
 
 **Mac (`~/Downloads/APAGAR-pb/arquivos-locais/`):** exports de lead e bases de 26 e 27/10, a planilha antiga em xlsx, o doc de revisão da recuperação de 27/10 (html e pdf), a estratégia de recuperação em md, uma cópia solta de `pb_rec_grupo_esp.jpg` e o export antigo da planilha de leads.
+
+**Planilha de mensageria (29/10, 10h):** as 7 abas antigas (GRUPO (ANTIGA), API (ANTIGA), EMAIL, EMAIIL, SMS, CAMPANHAS_CONFIG e LINK, as duas últimas sobras do seminário de setembro) foram copiadas para a planilha [APAGAR · abas antigas da planilha de mensageria do PB (29-10)](https://docs.google.com/spreadsheets/d/1f3_z0ZDsbsOAeRmOHooZZPCXt3w6GXfdqkJGvDaP8uU/edit), na pasta APAGAR, e tiradas da planilha do PB. Nenhuma aba atual puxava dado delas.
