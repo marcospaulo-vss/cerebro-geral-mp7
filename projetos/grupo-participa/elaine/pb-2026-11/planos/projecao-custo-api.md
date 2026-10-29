@@ -10,6 +10,21 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
 
+## Projeto todo (29/10/2026, base de 13 mil, estratégia completa)
+
+| Período | O que | Toques | Custo |
+|---|---|---|---|
+| Até 28/10 | Já gasto (recuperações de 06/10, 22/10 e 27/10; Lives 1 e 2) | | R$ 5.009 |
+| 29/10 a 06/11 | Recuperação diária (fora) + Lives 3 e 4 (base toda) | 13 | R$ 7.420 |
+| Sáb 07/11 | Recuperação · reativação 3 (fora) | 1 | R$ 280 |
+| Dom 08/11 | Ponte "é amanhã" (base toda) | 1 | R$ 910 |
+| 09 a 11/11 | Aulas 1, 2 e 3: é hoje, 14h, falta 1 hora, ao vivo, em andamento (base toda) | 15 | R$ 13.650 |
+| Qui 12/11 | Replay: falta 1 hora, no ar (base toda) | 2 | R$ 1.820 |
+| 13 a 15/11 | Treplay, carrinho, fechamento: só grupo | 0 | R$ 0 |
+| **Total do projeto** | | **32 a enviar** | **~R$ 29.100** (com 5% de reserva sobre o que falta, ~R$ 30.300) |
+
+Com a contagem por API em 05 e 06/11: +R$ 1.260. Sem o "14h" e o "em andamento" das aulas: −R$ 5.460. Mensagem de oferta classificada como Marketing custa ~5x.
+
 ## Orçamento de 29/10 a 06/11 com a estratégia completa (Marcos Paulo, 29/10/2026)
 
 Premissas dele: **mais recuperações** para quem está fora do grupo (sem e-mail, tudo por API) e **aquecimento para a base toda**, com **13 mil leads**. Fora do grupo ~31% (~4 mil). R$ 0,07: toque na base toda ~R$ 910; toque só para quem está fora ~R$ 280. Regra: no máximo 1 recuperação por pessoa por dia; nos dias de live quem está fora recebe as mensagens da live com o link do grupo (como na Live 2).
