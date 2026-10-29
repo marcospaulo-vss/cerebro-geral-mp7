@@ -20,6 +20,8 @@ const pecas = [
   // Grupo · peças novas do número de ontem, com outras fotos
   { id: 'sem_atm_27_gi20_29', foto: 'elaine_estudio_sorriso_2.png', k: 'O NÚMERO QUE SAIU ONTEM', h1: '11,3%, e não 9,21%.', em: 'Hoje eu mostro o que muda.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: 'FIQUE DE OLHO NO GRUPO', toque: 'O link da sala chega aqui, pouco antes de começar' },
   { id: 'sem_atm_27_ga15_29', foto: 'elaine_sala_blazer_azul.png', k: 'O QUE MUDA EM JANEIRO', h1: 'O imposto novo veio maior.', em: 'E pesa no seu patrimônio.', hora: 'HOJE · 19H30 · PELO ZOOM', cta: INSC, toque: GRUPO },
+  // GA16 v2 (29/10 17h20): falta 1 hora dos grupos antigos sem o Rafael, com o tema do vídeo (pedido do Marcos Paulo)
+  { id: 'sem_atm_27_ga16v2_29', data: '29/10', k: 'FALTA 1 HORA', h1: '11,3%, e não 9,21%.', em: 'Às 19h30 eu mostro o que muda.', hora: 'PELO ZOOM · AO VIVO', cta: INSC, toque: GRUPO },
   // Foto do grupo dos inscritos
   { id: 'sem_atm_27_capa_hoje_29', data: '29/10', k: '', titulo: 'É HOJE', hora: '19H30 · PELO ZOOM', cta: 'GUARDIÕES DO LEGADO', toque: '' },
 ];
