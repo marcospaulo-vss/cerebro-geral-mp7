@@ -29,6 +29,7 @@ Dois cenários: **A** a base fica como está (R$ 790 por toque para todos); **B*
 | 13 a 15/11 | Treplay, carrinho, fechamento | — | 0 | — | — | só grupo |
 | **Total** | | | **27** | **~R$ 19.700** | **~R$ 26.900** | |
 
+- **Recorte de 29/10 a 06/11** (pedido de 29/10): recuperação + Lives 3 e 4 = ~R$ 5.500 (A) a ~R$ 6.500 (B); com 5% de reserva, ~R$ 5.800 a ~R$ 6.800. Sem as lives (standby), só a recuperação: ~R$ 750. Contagem por API em 05 e 06/11 somaria ~R$ 1.600 a ~R$ 2.000.
 - A contagem (faltam 5 a 1 dias, 04 a 08/11) está só no grupo, sem custo. Uma API por dia em 05, 06 e 07/11 somaria ~R$ 2.400 (A) a ~R$ 3.200 (B).
 - Cortes possíveis: tirar o "14h" e o "em andamento" das 3 aulas economiza 6 toques, ~R$ 4.700 (A) a ~R$ 6.800 (B).
 - Risco: toque de oferta (carrinho da Aula 3) pode ser classificado como Marketing (~5x o preço).
