@@ -250,3 +250,10 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 - **Artes v9** (`pecas/fonte/gera-artes-v9.js`): 14 artes com 29/10, 2 novas com outras fotos da Dra. Elaine (recortes estúdio e blazer azul) e a capa É HOJE. No gist, em `copy/api/imagens` e `copy/grupo/imagens`.
 - **Drive:** 20 documentos em `00 · POR ETAPA / 8 · LIVE 29-10 (HOJE)` (API e GRUPO), um por peça, nome com PENDENTE; a coluna COPY da planilha abre cada um.
 - Pendências: vídeo editado (Marcos Paulo) e um endereço público para ele com tipo de vídeo (o gist entrega como arquivo genérico); aprovação das copies; link da sala (Arthur); teste no 1203 15 min antes de cada envio.
+
+## 29/10 · links rastreados no Switchy (métrica de cliques por peça)
+
+- 12h16 · Links da sala (Zoom 869 4948 6581) com UTM do código: `o.guardioesdolegado.com.br/sala-2910-gi23`, `-gi24`, `-gi25` e `sala-2910-desc` (descrição do grupo no GI23). O gi23 tem 1 clique de teste.
+- 12h35 · Página por peça nos grupos antigos: `pag-2910-ga14` a `pag-2910-ga17` (mesmo destino do `atm1-grupo`, `utm_content` = código). Aba GRUPO (coluna LINK), MDs de `copy/grupo/8-live-29-10/`, `gera_regua_29.py` e os 7 docs do Drive refeitos; a coluna COPY aponta para os docs novos.
+- API: os botões dos templates de hoje têm URL fixa aprovada (não inscritos `atm1-3x3-api-infobip`, inscritos `sndflw.com/i/sematmout2`). Cliques por disparo saem da diferença entre fotos do Switchy de 15 em 15 min na janela de cada envio. Foto das 12h16: `atm1-3x3-api-infobip` 319, `atm1-grupo` 1.394, `encontro_zoom` 162.
+- Pendente: link do checkout do GI26 (Arthur) para criar o rastreado; fluxo no n8n para o PAINEL puxar sozinho.

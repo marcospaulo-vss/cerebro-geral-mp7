@@ -17,13 +17,13 @@ atualizado: 2026-10-29
 | Público | 🟢 Grupo dos inscritos (#1 e #2) |
 | Status | ⏳ PENDENTE de aprovação |
 | Formato | Imagem + texto + ação |
-| Link da mensagem | [LINK DA SALA] |
+| Link da mensagem | https://o.guardioesdolegado.com.br/sala-2910-gi24 |
 
 ## Copy
 
 ```
 🔴 Comecei! Agora mesmo: o número que saiu ontem e o que ele muda no seu patrimônio a partir de janeiro. Entre agora:
-👉 [LINK DA SALA]
+👉 https://o.guardioesdolegado.com.br/sala-2910-gi24
 
 NOME DO GRUPO: 🔴 AO VIVO AGORA · Guardiões do Legado
 ```

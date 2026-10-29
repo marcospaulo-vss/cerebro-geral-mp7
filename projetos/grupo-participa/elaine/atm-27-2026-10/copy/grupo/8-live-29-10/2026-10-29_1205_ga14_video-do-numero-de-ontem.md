@@ -17,7 +17,7 @@ atualizado: 2026-10-29
 | Público | 🟠 Grupos antigos (Seminário) |
 | Status | ⏳ PENDENTE de aprovação |
 | Formato | Vídeo + legenda |
-| Link da mensagem | https://o.guardioesdolegado.com.br/atm1-grupo |
+| Link da mensagem | https://o.guardioesdolegado.com.br/pag-2910-ga14 |
 
 ## Copy
 
@@ -31,7 +31,7 @@ Se você tem empresa, imóveis alugados ou patrimônio a proteger, isso pesa ain
 *Hoje, às 19h30 (horário de Brasília)*, pelo Zoom, eu mostro o que muda no seu patrimônio a partir de janeiro e o que ainda dá tempo de fazer.
 
 É gratuita e o link da sala chega só para quem se inscreve:
-👉 https://o.guardioesdolegado.com.br/atm1-grupo
+👉 https://o.guardioesdolegado.com.br/pag-2910-ga14
 
 *Dra. Elaine Montenegro*
 ```

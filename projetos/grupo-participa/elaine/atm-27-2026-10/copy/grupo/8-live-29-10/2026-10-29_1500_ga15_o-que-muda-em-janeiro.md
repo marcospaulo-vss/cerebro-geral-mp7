@@ -17,7 +17,7 @@ atualizado: 2026-10-29
 | Público | 🟠 Grupos antigos (Seminário) |
 | Status | ⏳ PENDENTE de aprovação |
 | Formato | Imagem + texto |
-| Link da mensagem | https://o.guardioesdolegado.com.br/atm1-grupo |
+| Link da mensagem | https://o.guardioesdolegado.com.br/pag-2910-ga15 |
 
 ## Copy
 
@@ -27,7 +27,7 @@ Guardiões, o imposto novo sobre consumo saiu maior do que todo mundo esperava: 
 Para quem tem empresa, imóveis alugados ou patrimônio a proteger, a conta muda a partir de janeiro.
 
 Hoje, às 19h30, eu mostro de forma simples o que muda e o que ainda dá tempo de fazer. Garanta o seu lugar:
-👉 https://o.guardioesdolegado.com.br/atm1-grupo
+👉 https://o.guardioesdolegado.com.br/pag-2910-ga15
 ```
 
 ## Arte

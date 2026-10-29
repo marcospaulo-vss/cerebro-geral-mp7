@@ -17,18 +17,18 @@ atualizado: 2026-10-29
 | Público | 🟢 Grupo dos inscritos (#1 e #2) |
 | Status | ⏳ PENDENTE de aprovação |
 | Formato | Imagem + texto + ação |
-| Link da mensagem | [LINK DA SALA] |
+| Link da mensagem | https://o.guardioesdolegado.com.br/sala-2910-gi23 |
 
 ## Copy
 
 ```
 A sala está aberta! 🔓 Entre agora e pegue o seu lugar:
-👉 [LINK DA SALA]
+👉 https://o.guardioesdolegado.com.br/sala-2910-gi23
 
 Eu começo pontualmente às 19h30 pelo número que saiu ontem. É ele que explica todo o resto da noite, então não chegue atrasado.
 
 NOME DO GRUPO: 🔓 SALA ABERTA · Guardiões do Legado
-DESCRIÇÃO: A sala está aberta: [LINK DA SALA]
+DESCRIÇÃO: A sala está aberta: https://o.guardioesdolegado.com.br/sala-2910-desc
 FIXAR: esta mensagem no topo
 ```
 
