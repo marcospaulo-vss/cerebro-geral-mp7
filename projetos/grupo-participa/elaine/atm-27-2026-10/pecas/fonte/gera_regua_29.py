@@ -33,7 +33,7 @@ ST = {"f1i29_u1": "UTILITY · PENDING (enviado 29/10 16h55, botão com link do S
 API = [  # código, hora, título, público, template, link, cabeçalho, custo estimado
  ("V29-I", "12:30", "Vídeo do número de ontem (inscritos)", INSC, "v29i_u2", GRUPO, "vídeo", 35),
  ("V29", "12:30", "Vídeo do número de ontem (não inscritos)", NAO, "v29_u2", PAGINA, "vídeo", 218),
- ("F1-I", "18:30", "Falta 1 hora (inscritos)", INSC, "f1i29_u1", DL + "api-2910-f1i", "sem_atm_27_gi20_manchete_c.jpg", 35),
+ ("F1-I", "18:30", "Falta 1 hora (inscritos)", INSC, "f1i29_u1", DL + "api-2910-f1ig", "sem_atm_27_gi20_manchete_c.jpg", 35),
  ("F1", "18:30", "Falta 1 hora (não inscritos)", NAO, "f129_u2", DL + "api-2910-f1", "sem_atm_27_gi20_manchete_c.jpg", 218),
  ("F20-I", "19:10", "Faltam 20 minutos (inscritos)", INSC, "f20i29_u1", DL + "api-2910-f20i", "sem_atm_27_gi20_manchete_c.jpg", 32),
  ("L1-I", "19:30", "Já começou (inscritos)", INSC, "l1i29_u1", DL + "api-2910-l1i", "sem_atm_27_l1i_29.jpg", 35),

@@ -19,7 +19,7 @@ atualizado: 2026-10-29
 | Template | `f1i29_u1` |
 | Remetente | final 1864 (Dra. Elaine) |
 | Custo estimado | R$ 35,00 (R$ 0,075 por envio, Utilidade) |
-| Link da mensagem | https://o.guardioesdolegado.com.br/api-2910-f1i |
+| Link da mensagem | https://o.guardioesdolegado.com.br/api-2910-f1ig |
 
 ## Copy
 
@@ -36,7 +36,7 @@ Separe papel e caneta e, se puder, chame quem decide com você. O acesso à sala
 ```
 
 - Rodapé: Para parar de receber mensagens, aperte Sair.
-- Botão: **Ver detalhes** → https://o.guardioesdolegado.com.br/api-2910-f1i
+- Botão: **Ver detalhes** → https://o.guardioesdolegado.com.br/api-2910-f1ig
 - Botão: **Sair** (resposta rápida)
 
 ## Arte
