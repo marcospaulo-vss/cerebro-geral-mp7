@@ -10,6 +10,39 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
 
+## Projeto todo com comparecimento e ligação (29/10/2026, teto de R$ 35 mil)
+
+Pedido do Marcos Paulo: os 5 toques por dia de aula, mais toques extras de comparecimento durante a live ("ainda dá tempo", "vamos agora") e 1 ligação por dia de aula para a base de 15 mil. Teto: R$ 35 mil. Premissas: aquecimento e recuperação com a base de 13 mil (R$ 910 por toque na base toda, R$ 280 só para quem está fora); dias de aula com 15 mil (R$ 1.050 por toque de API); ligação por robô a R$ 0,1689 cada (CNHF, plano de recuperação), R$ 2.534 por dia para 15 mil.
+
+### Versão completa (tudo o que foi pedido)
+
+| Período | O que | Toques | Custo |
+|---|---|---|---|
+| Até 28/10 | Já gasto | | R$ 5.009 |
+| 29/10 a 07/11 | Recuperação diária (fora, 8 dias) | 8 | R$ 2.240 |
+| 02 e 04/11 | Lives 3 e 4: é hoje, falta 1 hora, ao vivo (base toda) | 6 | R$ 5.460 |
+| 08/11 | Ponte "é amanhã" | 1 | R$ 1.050 |
+| 09 a 11/11 | 5 toques por aula (é hoje, 14h, falta 1 hora, ao vivo, em andamento) | 15 | R$ 15.750 |
+| 09 a 11/11 | 2 extras de comparecimento por aula (19h45 "começou, entra agora", 20h45 "ainda dá tempo") | 6 | R$ 6.300 |
+| 09 a 11/11 | 1 ligação de robô por dia de aula, 15 mil | 3 | R$ 7.600 |
+| 12/11 | Replay: falta 1 hora, no ar | 2 | R$ 2.100 |
+| **Total** | API R$ 37.900 + ligação R$ 7.600 | | **~R$ 45.500** (passa ~R$ 10.500 do teto) |
+
+### Versão que cabe em R$ 35 mil (recomendada)
+
+| Período | O que | Toques | Custo |
+|---|---|---|---|
+| Até 28/10 | Já gasto | | R$ 5.009 |
+| 29/10 a 07/11 | Recuperação diária (fora) | 8 | R$ 2.240 |
+| 02 e 04/11 | Lives 3 e 4 (base toda) | 6 | R$ 5.460 |
+| 08/11 | Ponte | 1 | R$ 1.050 |
+| 09 a 11/11 | 4 toques por aula: é hoje 8h30, falta 1 hora, ao vivo, "ainda dá tempo" 20h (o 14h vai só no grupo) | 12 | R$ 12.600 |
+| 09 a 11/11 | 1 ligação de robô por dia de aula (17h, "hoje às 19h30") | 3 | R$ 7.600 |
+| 12/11 | Replay: só o "no ar" | 1 | R$ 1.050 |
+| **Total** | API R$ 27.400 + ligação R$ 7.600 | | **~R$ 35.000** |
+
+Se o teto de R$ 35 mil for só de API (ligação em outra verba), a versão completa sem a ligação dá ~R$ 37.900; tirando o "14h" das aulas, ~R$ 34.750.
+
 ## Projeto todo (29/10/2026, base de 13 mil, estratégia completa)
 
 | Período | O que | Toques | Custo |
