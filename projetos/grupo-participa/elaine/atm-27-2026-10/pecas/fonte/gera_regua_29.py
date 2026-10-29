@@ -17,17 +17,18 @@ T = {  # texto exato dos templates (Infobip, remetente 1864)
  "v29_u1": OI + "Aviso: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. " + VID + "\n\nConfira mais informações abaixo.",
  "t29_u2": OI + "Atualização de agenda: hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), acontece a minha Reunião com os Guardiões do Legado, pelo Zoom. Pauta: o caso do Rafael e o que as famílias organizadas fazem ainda em vida.\n\nConfira mais informações abaixo.",
  "v29i_u2": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala é enviado no grupo dos inscritos.\n\nConfira mais informações abaixo.",
+ "f129_u1": OI + "Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.",
  "v29_u2": OI + "Aviso: a minha Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.",
  "f1i28_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado começa em 1 hora, hoje, às 19h30 (horário de Brasília).\n\nSepare papel e caneta e, se puder, chame quem decide com você. O acesso à sala está no botão abaixo.",
  "l1i28_u1": OI + "Aviso para inscritos: a Reunião com os Guardiões do Legado está acontecendo agora, pelo Zoom. O acesso à sala está no botão abaixo.\n\nConfira mais informações abaixo.",
 }
-ST = {"v29i_u2": "UTILITY · APPROVED 13h10 (o v29i_u1 virou MARKETING)", "v29i_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "v29_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "t29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o t29_u1 virou MARKETING)", "v29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o v29_u1 ia para MARKETING)",
+ST = {"f129_u1": "UTILITY · PENDING (enviado 29/10 16h40; se não aprovar como Utilidade, sai o t29_u2)", "v29i_u2": "UTILITY · APPROVED 13h10 (o v29i_u1 virou MARKETING)", "v29i_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "v29_u1": "UTILITY · PENDING (enviado 29/10 ~12h)", "t29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o t29_u1 virou MARKETING)", "v29_u2": "UTILITY · PENDING (enviado 29/10 ~12h20; o v29_u1 ia para MARKETING)",
       "f1i28_u1": "UTILITY · APPROVED (o mesmo de 28/10, sem data no texto)", "l1i28_u1": "UTILITY · APPROVED (o mesmo de 28/10, sem data no texto)"}
 API = [  # código, hora, título, público, template, link, cabeçalho, custo estimado
  ("V29-I", "12:30", "Vídeo do número de ontem (inscritos)", INSC, "v29i_u2", GRUPO, "vídeo", 35),
  ("V29", "12:30", "Vídeo do número de ontem (não inscritos)", NAO, "v29_u2", PAGINA, "vídeo", 218),
- ("F1-I", "18:30", "Falta 1 hora (inscritos)", INSC, "f1i28_u1", GRUPO, "sem_atm_27_f1i_29.jpg", 35),
- ("F1", "18:30", "Falta 1 hora (não inscritos)", NAO, "t29_u2", PAGINA, "sem_atm_27_f1_29.jpg", 218),
+ ("F1-I", "18:30", "Falta 1 hora (inscritos)", INSC, "f1i28_u1", GRUPO, "sem_atm_27_gi20_manchete_c.jpg", 35),
+ ("F1", "18:30", "Falta 1 hora (não inscritos)", NAO, "f129_u1", PAGINA, "sem_atm_27_gi20_manchete_c.jpg", 218),
  ("L1-I", "19:30", "Já começou (inscritos)", INSC, "l1i28_u1", GRUPO, "sem_atm_27_l1i_29.jpg", 35),
  ("L1", "19:30", "Ao vivo agora (não inscritos)", NAO, "t29_u2", PAGINA, "sem_atm_27_l1_29.jpg", 218),
 ]

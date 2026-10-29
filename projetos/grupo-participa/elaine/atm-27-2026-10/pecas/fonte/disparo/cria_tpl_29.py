@@ -26,6 +26,9 @@ T = {
  # v29i_u2 (29/10 ~12h45): o v29i_u1 foi aprovado MARKETING. Clone exato do h1i28_u1 (UTILITY) só com a data, cabeçalho de vídeo.
  'sem_atm_27_2026_10_v29i_u2': ('VIDEO', EX_VIDEO, GRUPO,
    OI + 'Aviso para inscritos: a Reunião com os Guardiões do Legado é hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala é enviado no grupo dos inscritos.\n\nConfira mais informações abaixo.'),
+ # f129_u1 (29/10 ~16h): falta 1 hora para NÃO inscritos, no molde do h28_u1 (UTILITY), cabeçalho = manchete do grupo (modelo C).
+ 'sem_atm_27_2026_10_f129_u1': ('IMAGE', G + 'sem_atm_27_gi20_manchete_c.jpg', PAGINA,
+   OI + 'Aviso: a minha Reunião com os Guardiões do Legado começa em 1 hora, hoje, quinta-feira, 29/10, às 19h30 (horário de Brasília), pelo Zoom.\n\nConfira mais informações abaixo.'),
 }
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}
 for nome, (fmt, ex, url, txt) in T.items():

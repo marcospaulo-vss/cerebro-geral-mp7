@@ -41,9 +41,9 @@ Separe papel e caneta e, se puder, chame quem decide com você. O acesso à sala
 
 ## Arte
 
-![sem_atm_27_f1i_29.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_f1i_29.jpg)
+![sem_atm_27_gi20_manchete_c.jpg](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_manchete_c.jpg)
 
-`sem_atm_27_f1i_29.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_f1i_29.jpg)
+`sem_atm_27_gi20_manchete_c.jpg` · [abrir](https://gist.githubusercontent.com/marcospaulo-vss/f22793ba25f3bd9b0c353f39130e44ac/raw/sem_atm_27_gi20_manchete_c.jpg)
 
 ## Observação
 
