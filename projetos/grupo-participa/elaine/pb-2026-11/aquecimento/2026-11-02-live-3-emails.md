@@ -72,4 +72,4 @@ Ainda dá tempo de pegar desde o começo.
 
 **[Entrar na live agora]**
 
-Elaine Montenegro
+Equipe Patrimônio Brasil
