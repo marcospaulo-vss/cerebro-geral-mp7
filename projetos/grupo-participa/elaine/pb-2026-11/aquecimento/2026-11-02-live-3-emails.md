@@ -1,6 +1,6 @@
 # Live 3 · 02/11 · e-mails
 
-Com Anthony Sodré, Willian Loro e Bernardete. Botão: https://www.youtube.com/watch?v=TdEQuWMrjvM
+Remetente: Patrimônio Brasil. Na live: Anthony Sodré, Willian Loro e Bernardete. Botão: https://www.youtube.com/watch?v=TdEQuWMrjvM
 
 ## E5 · E-mail · 9h · é hoje
 
@@ -29,7 +29,7 @@ Se você já fez um desses movimentos, ou está pensando em fazer, esta é a liv
 
 **[Assistir à live]**
 
-Elaine Montenegro
+Equipe Patrimônio Brasil
 
 P.S.: Faltam 7 dias para o Seminário Patrimônio Brasil: 9, 10 e 11 de novembro, às 19h30.
 
@@ -55,7 +55,7 @@ Se você já tomou uma dessas decisões, vale conferir hoje se ela faz o que voc
 
 **[Assistir à live]**
 
-Elaine Montenegro
+Equipe Patrimônio Brasil
 
 ---
 
