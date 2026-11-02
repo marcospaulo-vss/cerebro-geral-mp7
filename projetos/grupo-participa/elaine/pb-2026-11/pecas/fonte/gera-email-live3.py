@@ -52,6 +52,17 @@ E = {
   p(f'%FIRSTNAME%, começou. Nós estamos ao vivo agora com {NOMES}.') + p(f'<b>Tema:</b> {TEMA}')
   + p('Ainda dá tempo de pegar desde o começo.') + botao('ENTRAR NA LIVE AGORA') + p(f'Se o botão não abrir, copie este link: {YT}')),
 }
+# Variantes para quem está fora do grupo (pedido do Marcos Paulo, 02/11): botão leva ao grupo do público
+GRUPOS = {'mql': 'https://chat.whatsapp.com/FBJ8poehrKW7IRDsFqSh5y', 'geral': 'https://chat.whatsapp.com/If1YbdNAb0WGggURgKzL6m'}
+PEND = p('Antes disso, um ponto da sua inscrição: <b>o seu acesso ao grupo de participantes ainda está pendente.</b> É no grupo que os participantes recebem os avisos e os materiais de cada encontro, até as aulas de 9, 10 e 11 de novembro.')
+for pub, url in GRUPOS.items():
+    for base, novo in (('l3_e5_hoje.html', f'l3_e5_hoje_fora_{pub}.html'), ('l3_e6_1hora.html', f'l3_e6_1hora_fora_{pub}.html')):
+        h = E[base].replace(f'href="{YT}"', f'href="{url}"').replace('ASSISTIR À LIVE &rarr;', 'ENTRAR NO GRUPO DE PARTICIPANTES &rarr;')
+        alvo = p('Se você já fez um desses movimentos') if 'e5' in base else p('Se você já tomou uma dessas decisões')
+        i = h.index(alvo[:120]) if alvo[:120] in h else None
+        k = h.index('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 26px 0;">')
+        h = h[:k] + PEND + h[k:]
+        E[novo] = h
 d = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../copy/email/html')
 for n, h in E.items():
     open(os.path.join(d, n), 'w').write(h); print(n, len(h))
