@@ -2,12 +2,14 @@
 // aprovou em 26/10 (referência do Método Perfeito): fundo escuro, serifa com destaque em laranja itálico,
 // linha do tempo à esquerda, miniatura por live e, ao lado, dia, data, hora e tema.
 // Cores e símbolo do Patrimônio Brasil (laranja #EF7D00). Não fala em grupo.
-// Vertical 4:5 (1080x1350). Uso: node gera-arte-agenda-escura.js <pasta-de-saida> [hoje: 1 a 4]
+// Vertical 4:5 (1080x1350). Uso: node gera-arte-agenda-escura.js <pasta-de-saida> [hoje: 1 a 4] [proximas]
+// proximas: só a live de hoje e as seguintes, maiores (pedido do Marcos Paulo, 02/11: tirar as que já passaram)
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
-const [saida, hoje = '1'] = process.argv.slice(2);
+const [saida, hoje = '1', modo] = process.argv.slice(2);
+const prox = modo === 'proximas';
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const foto = path.resolve(__dirname, '../../../referencias/fotos/recortes/elaine_escritorio_escuro.png');
-const id = 'pb_aq_agenda_escura_live' + hoje;
+const id = 'pb_aq_agenda_escura_live' + hoje + (prox ? '_proximas' : '');
 
 // [nº, dia da semana, data, chamada da miniatura (destaque em <em>), tema com a palavra-chave em <em>]
 const lives = [
@@ -23,7 +25,7 @@ const simbolo = (w, h) => `<svg viewBox="19.5 11.58 81 96.42" width="${w}" heigh
 const relogio = `<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#EF7D00" stroke-width="2.6" style="width:24px;height:24px"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2.5" stroke-linecap="round"/></svg>`;
 const calendario = `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C9B9A6" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>`;
 
-const linhas = lives.map(([n, dia, data, chamada, tema]) => `
+const linhas = lives.filter(([n]) => !prox || +n >= +hoje).map(([n, dia, data, chamada, tema]) => `
 <div class="linha${n === hoje ? ' hoje' : ''}">
   <span class="ponto"></span>
   <div class="thumb">
@@ -83,13 +85,23 @@ html,body{width:1080px;height:1350px;overflow:hidden;background:var(--fundo);col
 .marca{position:absolute;left:0;right:0;top:1270px;display:flex;justify-content:center;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-size:38px}
 .marca em{font-weight:700;font-style:italic}
 .marca i{font-style:normal;color:var(--l)}
+${prox ? `.trilho{top:340px;height:760px}
+.linhas{top:330px;gap:60px}
+.linha{height:350px;gap:40px}
+.thumb{width:500px;height:300px}
+.tt{font-size:15px;left:22px;top:18px}.td{font-size:15px;top:19px;right:20px}
+.tn{left:22px;top:78px;font-size:20px}
+.tc{left:22px;top:116px;font-size:46px}
+.tv{font-size:22px;padding:8px 16px;right:20px;bottom:18px}
+.dia{font-size:23px}.data{font-size:86px}.hora{font-size:32px}
+.tema{font-size:30px;margin-top:10px}` : ''}
 </style></head><body>
 <img class="foto" src="elaine.png">
 <div class="vinheta"></div>
 <div class="topo"><span>AGENDA · AQUECIMENTO</span><span class="d">PATRIMÔNIO BRASIL</span></div>
 <div class="fio" style="top:84px"></div>
 <div class="h1">Agenda das <em>lives</em></div>
-<div class="sub">${calendario}<span>26/10 A 04/11 · AO VIVO NO YOUTUBE · HORÁRIO DE BRASÍLIA</span></div>
+<div class="sub">${calendario}<span>${prox ? 'PRÓXIMAS LIVES' : '26/10 A 04/11'} · AO VIVO NO YOUTUBE · HORÁRIO DE BRASÍLIA</span></div>
 <div class="trilho"></div>
 <div class="linhas">${linhas}</div>
 <div class="fio" style="top:1158px"></div>

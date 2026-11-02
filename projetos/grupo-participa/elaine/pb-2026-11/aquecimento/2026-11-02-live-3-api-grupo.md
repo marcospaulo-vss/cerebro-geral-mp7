@@ -80,7 +80,7 @@ Entre pelo botão abaixo.
 
 ## Grupo · agenda · é hoje (VIP e GERAL)
 
-![agenda](../copy/api/imagens/pb_aq_agenda_escura_live3.jpg)
+![agenda](../copy/api/imagens/pb_aq_agenda_escura_live3_proximas.jpg)
 
 Hoje tem a Live 3 da Semana de Aquecimento do Patrimônio Brasil 📺
 
