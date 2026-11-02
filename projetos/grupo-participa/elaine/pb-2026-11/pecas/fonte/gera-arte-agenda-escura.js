@@ -99,10 +99,19 @@ html,body{width:1080px;height:1350px;overflow:hidden;background:var(--fundo);col
 
 fs.mkdirSync(saida, { recursive: true });
 fs.copyFileSync(foto, path.join(saida, 'elaine.png'));
-const f = path.join(saida, id + '.html');
+const f = path.resolve(saida, id + '.html');
 fs.writeFileSync(f, html);
 const out2x = path.join(saida, id + '@2x.png'), out = path.join(saida, id + '.jpg');
-execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350',
-  '--force-device-scale-factor=2', '--virtual-time-budget=12000', '--screenshot=' + out2x, 'file://' + f], { stdio: 'ignore' });
-execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', '-z', '1350', '1080', out2x, '--out', out], { stdio: 'ignore' });
-console.log(out);
+if (fs.existsSync(chrome)) {
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350',
+    '--force-device-scale-factor=2', '--virtual-time-budget=12000', '--screenshot=' + out2x, 'file://' + f], { stdio: 'ignore' });
+  execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', '-z', '1350', '1080', out2x, '--out', out], { stdio: 'ignore' });
+  console.log(out);
+} else {  // fora do Mac (sessão na nuvem): Playwright
+  (async () => {
+    const b = await require('playwright').chromium.launch();
+    const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
+    await p.goto('file://' + f, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
+    await p.screenshot({ path: out, type: 'jpeg', quality: 90 }); await b.close(); console.log(out);
+  })();
+}
