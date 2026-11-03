@@ -1,6 +1,6 @@
 ---
 tipo: plano
-atualizado: 2026-10-29
+atualizado: 2026-11-03
 ---
 
 # Recuperação por números · Patrimônio Brasil
@@ -62,3 +62,15 @@ Leitura: o lead que respondeu a pesquisa e declarou patrimônio alto responde o 
 - Entradas e saídas por dia, por público: aba PAINEL da planilha de mensageria (painel de grupo do PB, n8n `[pb-2026-11] PAINEL GRUPO · SendFlow`).
 - Inscritos, no grupo e fora: aba INSCRITOS (lê a planilha de leads por fórmula, sem mexer nela).
 - Cada disparo novo entra nesta tabela com entrada em 24 h, saída e custo por entrada.
+
+## 6. Entradas por disparo (leitura de 03/11, 20h02)
+
+Critério diferente da seção 1: a entrada vai para o último disparo com botão do grupo que a pessoa recebeu, até 48 h depois. Gerador `pecas/fonte/cruza-entradas-disparos.py`; lista com nome fora do git. Sem lista salva: 22/10 e vídeo de 30-31/10. A lista de 27/10 é a das 11h25, não a exata do envio.
+
+| Disparo | Lista | Entrou VIP | Entrou GERAL | Em 2 h | Total | Custo por entrada |
+|---|---|---|---|---|---|---|
+| 26/10 12h13 · agenda das lives | 3.398 | 78 | 97 | 127 | 175 | R$ 1,36 |
+| 27/10 18h10 · 5 especialistas | ~3.219 | 100 | 85 | 126 | 185 | R$ 1,22 |
+| 28/10 15h55 · Live 2 é hoje | 3.622 | 34 | 19 | 43 | 53 | R$ 4,78 |
+| 28/10 18h51 · Live 2 falta 1 hora | 3.577 | 36 | 57 | 65 | 93 | R$ 2,69 |
+| 03/11 18h41 · Faltam 6 dias (parcial, 1h20) | 5.584 | 81 | 53 | 134 | 134 | R$ 2,92 |
