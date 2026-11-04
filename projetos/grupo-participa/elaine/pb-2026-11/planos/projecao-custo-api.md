@@ -10,26 +10,29 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
 
-## Reajuste de 04/11/2026, desde o "faltam 6" (rascunho, aguarda decisão do Marcos Paulo)
+## Reajuste de 04/11/2026, decisões do Marcos Paulo
 
-Premissas: R$ 0,07 por envio; Live 4 com ~14.760 por toque; base cresce ~500 por dia (28/10 a 04/11); ~6.000 fora do grupo; ~16.800 na ponte; ~17.000 por toque de 09 a 12/11. Cada 1.000 leads a mais na semana de 09/11 somam ~R$ 1.190 em 17 toques.
+Premissas dele: **15 mil pessoas por toque** (R$ 1.050 a R$ 0,07), por causa dos números errados da base; fora do grupo ~6 mil (R$ 420); 5% de reserva sobre o que falta. Gasto até 04/11, pela planilha: **R$ 8.172,75**.
 
-| Período | O que | Toques | Só fora do grupo em 05 a 07/11 | Todos em 05 a 07/11 |
+| Data | O que | Para quem | Toques | Custo |
 |---|---|---|---|---|
-| 03/11 | Faltam 6, já enviado e pago | 1 | R$ 391 | R$ 391 |
-| 04/11 | Live 4 | 3 | R$ 3.100 | R$ 3.100 |
-| 05 a 07/11 | Faltam 4, 3 e 2 | 3 | R$ 1.260 | R$ 3.315 |
-| 08/11 | Ponte, faltam 1 | 1 | R$ 1.176 | R$ 1.176 |
-| **Esta semana, a pagar** | sem o faltam 6 | 7 | **R$ 5.536** | **R$ 7.591** |
-| 09 a 11/11 | CPLs, 5 toques por dia | 15 | R$ 17.850 | R$ 17.850 |
-| 12/11 | Replay, se o Arthur liberar | 2 | R$ 2.380 | R$ 2.380 |
-| **Semana que vem** | | 17 | **R$ 20.230** | **R$ 20.230** |
-| **Total a pedir** | | 24 | **R$ 25.766** | **R$ 27.821** |
-| **Com 5% de reserva** | | | **~R$ 27.100** | **~R$ 29.200** |
+| 04/11 | Live 4 | todos | 3 | R$ 3.150 |
+| 05/11 | Faltam 4 | fora do grupo | 1 | R$ 420 |
+| 06 e 07/11 | Faltam 3 e 2 | todos | 2 | R$ 2.100 |
+| 08/11 | Ponte, faltam 1 | todos | 1 | R$ 1.050 |
+| **Esta semana** | | | **7** | **R$ 6.720** |
+| 09 a 11/11 | 5 toques por dia | todos | 15 | R$ 15.750 |
+| 09 a 11/11 | 2 extras de comparecimento por dia | todos | 6 | R$ 6.300 |
+| 09 a 11/11 | Ligação convertida em API, 1 por dia (incógnita; como ligação de robô, ~R$ 7.600) | todos | 3 | R$ 3.150 |
+| 12/11 | Replay | todos | 5 | R$ 5.250 |
+| 13/11 | Treplay (provável; 5 toques é premissa, a confirmar) | inscritos | 5 | R$ 5.250 |
+| **Semana que vem** | | | **34** | **R$ 35.700** |
+| **A pedir** | | | **41** | **R$ 42.420** (com 5%: **R$ 44.541**) |
+| **Total do projeto** | gasto + a pedir | | | **R$ 50.592,75** (com 5%: **R$ 52.713,75**) |
 
-Fora da conta: ligação por robô (~R$ 7.600 na conta de 29/10, base de 15 mil) e os 2 extras de comparecimento por dia (6 toques, ~R$ 7.140).
+Carrinho e fechamento seguem só no grupo, sem API.
 
-Saldo da conta Infobip: R$ 5.825,99 em 03/11 às 18h41 e R$ 159,60 em 04/11 às 11h40. O PB gastou R$ 390,88 nesse intervalo; o saldo é da conta inteira e os outros números dispararam na mesma janela (notas de 03/11).
+Saldo da conta Infobip: R$ 5.825,99 em 03/11 às 18h41 e R$ 159,60 em 04/11 às 11h40; o PB gastou R$ 390,88 nesse intervalo. O saldo é da conta inteira.
 
 ## Projeto todo com comparecimento e ligação (29/10/2026, teto de R$ 35 mil)
 
