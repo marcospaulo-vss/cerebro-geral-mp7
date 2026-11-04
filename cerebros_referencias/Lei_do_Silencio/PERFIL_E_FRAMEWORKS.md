@@ -53,6 +53,7 @@ Os vídeos misturam três coisas diferentes:
 
 ## Notas
 
+- [[cerebros_referencias/Lei_do_Silencio/estudo-30-dias-manipulacao]]: estudo de 30 dias para decodificar a manipulação e se proteger
 - [[cerebros_referencias/Lei_do_Silencio/notas_curso/01-reconquista-parte-1]]
 - [[cerebros_referencias/Lei_do_Silencio/notas_curso/02-reconquista-parte-2]]
 - [[cerebros_referencias/Lei_do_Silencio/notas_curso/03-silencio-desapego-criticas-narcisismo]]
