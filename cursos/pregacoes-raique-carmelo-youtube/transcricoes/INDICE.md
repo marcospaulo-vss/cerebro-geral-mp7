@@ -5,10 +5,10 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-8 de 111 transcritas (5.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+9 de 111 transcritas (6.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
-## 2026 (8)
+## 2026 (9)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -20,3 +20,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-09-29 | [Deus Não Divide o Trono Com Seu Ego](2026/2026-09-29-deus-nao-divide-o-trono-com-seu-ego-9r9bm-jcru4.md) | 30:20 | [abrir](https://www.youtube.com/watch?v=9r9Bm-jCRu4) |
 | 2026-09-22 | [Semelhança](2026/2026-09-22-semelhanca-o6qs7i5euqu.md) | 26:25 | [abrir](https://www.youtube.com/watch?v=o6QS7i5eUQU) |
 | 2026-09-20 | [GET ONFIRE](2026/2026-09-20-get-onfire-neklvcihvx0.md) | 1:36:01 | [abrir](https://www.youtube.com/watch?v=nEklvcIHVx0) |
+| 2026-09-15 | [Não Esqueça o Que Deus Já Fez - pt 02](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md) | 42:16 | [abrir](https://www.youtube.com/watch?v=uLs7chISy2A) |
