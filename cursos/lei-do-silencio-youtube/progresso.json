@@ -11,14 +11,15 @@
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "em_andamento": {
-    "msg_id": 5,
-    "tag": "[LS-05]",
-    "titulo": "Foque em você e desapegue em silêncio ",
-    "modulo": "Superar e desapegar",
-    "submodulo": "Marina Cardoso",
+    "msg_id": 6,
+    "tag": "[LS-06]",
+    "titulo": "O QUE UM NARCISISTA SENTE QUANDO TENTAMOS APLICAR O TRATAMENTO DE SILÊNCIO?",
+    "modulo": "Tratamento de silêncio e narcisismo",
+    "submodulo": "Narciso, Seu Espelho Quebrou",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
