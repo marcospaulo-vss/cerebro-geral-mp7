@@ -145,7 +145,8 @@
   138,
   139,
   140,
-  141
+  141,
+  142
  ],
  "historico": [
   {
@@ -1979,6 +1980,19 @@
    "bytes_texto": 19591,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md",
+   "commit": "4428d7d"
+  },
+  {
+   "id": 142,
+   "tag": "[RC-142]",
+   "titulo": "PODGET | EP #17 | @joanerodriguesoficial | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 16:21:57",
+   "segundos": 4.9,
+   "palavras": 13197,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 73979,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-30-podget-pkhfppc9tza.md",
    "commit": ""
   }
  ],
@@ -1987,17 +2001,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 141,
-  "tag": "[RC-141]",
-  "titulo": "SEGUNDA ABUNDANTE | @JeffersoneSuellenOFICIAL | Ao Vivo Na Get Church Floripa",
-  "modulo": "2026",
+  "msg_id": 142,
+  "tag": "[RC-142]",
+  "titulo": "PODGET | EP #17 | @joanerodriguesoficial | GET CHURCH FLORIPA",
+  "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:21:34",
+  "inicio": "2026-11-04 16:21:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 142,
- "total_horas": 127.89
+ "total_aulas": 143,
+ "total_horas": 129.19
 }
