@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-117 de 117 transcritas (106.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+118 de 118 transcritas (107.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (59)
+## 2026 (60)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -33,6 +33,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-09-22 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-09-22-segunda-abundante-07_k_htfnby.md) | 50:50 | [abrir](https://www.youtube.com/watch?v=07_K_htFNBY) |
 | 2026-09-20 | [GET ONFIRE](2026/2026-09-20-get-onfire-neklvcihvx0.md) | 1:36:01 | [abrir](https://www.youtube.com/watch?v=nEklvcIHVx0) |
 | 2026-09-15 | [Não Esqueça o Que Deus Já Fez - pt 02](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md) | 42:16 | [abrir](https://www.youtube.com/watch?v=uLs7chISy2A) |
+| 2026-09-15 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-09-15-segunda-abundante-ktlmtklluxy.md) | 54:10 | [abrir](https://www.youtube.com/watch?v=ktlmtKLLUXY) |
 | 2026-09-08 | [Não Esqueça o Que Deus Já Fez - pt 01](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) | 46:25 | [abrir](https://www.youtube.com/watch?v=upKlAr94mYk) |
 | 2026-09-01 | [Escolhido Antes de Estar Pronto pt. 02](2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md) | 45:55 | [abrir](https://www.youtube.com/watch?v=RVSb1VhuNFs) |
 | 2026-08-25 | [Escolhido Antes de Estar Pronto pt.01](2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md) | 48:45 | [abrir](https://www.youtube.com/watch?v=dcyescu497o) |
