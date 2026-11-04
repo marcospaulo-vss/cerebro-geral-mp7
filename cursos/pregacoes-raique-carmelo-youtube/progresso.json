@@ -29,7 +29,8 @@
   89,
   90,
   88,
-  86
+  86,
+  87
  ],
  "historico": [
   {
@@ -355,6 +356,19 @@
    "bytes_texto": 31868,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-09-o-perigo-do-esquecimento-prt-1-vnlwjxn5d7k.md",
+   "commit": "177c0b1"
+  },
+  {
+   "id": 87,
+   "tag": "[RC-087]",
+   "titulo": "SEGUNDA ABUNDANTE | Pr Raique Carmelo @GetWorship",
+   "fim": "2026-11-04 15:01:33",
+   "segundos": 4.5,
+   "palavras": 1182,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7167,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-09-segunda-abundante-aedj__-f0fi.md",
    "commit": ""
   }
  ],
@@ -363,13 +377,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 86,
-  "tag": "[RC-086]",
-  "titulo": "O Perigo do Esquecimento prt. 1| Pr Raique Carmelo @GetWorship",
+  "msg_id": 87,
+  "tag": "[RC-087]",
+  "titulo": "SEGUNDA ABUNDANTE | Pr Raique Carmelo @GetWorship",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:01:11",
+  "inicio": "2026-11-04 15:01:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
