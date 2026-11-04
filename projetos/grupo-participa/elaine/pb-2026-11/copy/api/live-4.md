@@ -2,7 +2,7 @@
 tipo: copy
 canal: api
 atualizado: 2026-11-04
-status: templates em análise na Meta
+status: templates aprovados como Utilidade; documentos no Drive
 ---
 
 # Live 4 · 04/11 · API
