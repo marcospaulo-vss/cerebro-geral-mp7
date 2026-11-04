@@ -92,7 +92,8 @@
   27,
   26,
   25,
-  24
+  24,
+  23
  ],
  "historico": [
   {
@@ -1237,6 +1238,19 @@
    "bytes_texto": 33998,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-04-25-encare-sua-realidade-bgmruqvkh8y.md",
+   "commit": "bd55243"
+  },
+  {
+   "id": 23,
+   "tag": "[RC-023]",
+   "titulo": "O Poder Da Gratidão | Pastor Raique Carmelo | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:30:11",
+   "segundos": 5.1,
+   "palavras": 5562,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 33316,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-04-23-o-poder-da-gratidao-g0s-tuglpm8.md",
    "commit": ""
   }
  ],
@@ -1245,13 +1259,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 24,
-  "tag": "[RC-024]",
-  "titulo": "ENCARE SUA REALIDADE | Pastor Raique Carmelo | GET CHURCH FLORIPA",
+  "msg_id": 23,
+  "tag": "[RC-023]",
+  "titulo": "O Poder Da Gratidão | Pastor Raique Carmelo | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:29:48",
+  "inicio": "2026-11-04 15:30:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
