@@ -9,13 +9,14 @@
   "concluidos": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "em_andamento": {
-    "msg_id": 3,
-    "tag": "[LS-03]",
-    "titulo": "FAÇA ISSO PARA ESQUECER QUEM TE DEIXOU  | Marcos Lacerda, psicólogo",
-    "modulo": "Superar e desapegar",
+    "msg_id": 4,
+    "tag": "[LS-04]",
+    "titulo": "O PODER DO SILÊNCIO | Marcos Lacerda, psicólogo",
+    "modulo": "O poder do silêncio",
     "submodulo": "Nós da Questão",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
