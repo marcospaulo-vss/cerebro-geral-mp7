@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-86 de 111 transcritas (73.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+87 de 111 transcritas (74.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (33)
+## 2025 (34)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -109,3 +109,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-06-03 | [DEUS RESPONDE POSICIONAMENTOS](2025/2025-06-03-deus-responde-posicionamentos-bdpcxo95b8.md) | 1:10:40 | [abrir](https://www.youtube.com/watch?v=_BDPCXo95b8) |
 | 2025-05-27 | [Lembre O Que Deus Fez](2025/2025-05-27-lembre-o-que-deus-fez-27q8o6ojodg.md) | 1:08:55 | [abrir](https://www.youtube.com/watch?v=27q8o6OJODg) |
 | 2025-05-20 | [AMOR PERFEITO](2025/2025-05-20-amor-perfeito-ykws54fon1e.md) | 1:11:20 | [abrir](https://www.youtube.com/watch?v=YkWs54fOn1E) |
+| 2025-05-01 | [Antes da Necessidade, Deus já Preparou a PROVISÃO](2025/2025-05-01-antes-da-necessidade-deus-ja-preparou-a-provisao-eomnrj_ne4a.md) | 1:00:41 | [abrir](https://www.youtube.com/watch?v=EOMnRJ_nE4A) |

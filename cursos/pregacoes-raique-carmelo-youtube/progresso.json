@@ -90,7 +90,8 @@
   29,
   28,
   27,
-  26
+  26,
+  25
  ],
  "historico": [
   {
@@ -1209,6 +1210,19 @@
    "bytes_texto": 39505,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-05-20-amor-perfeito-ykws54fon1e.md",
+   "commit": "ac76275"
+  },
+  {
+   "id": 25,
+   "tag": "[RC-025]",
+   "titulo": "Antes da Necessidade, Deus já Preparou a PROVISÃO | Pastor Raique Carmelo | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:29:35",
+   "segundos": 4.7,
+   "palavras": 7227,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 42658,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-05-01-antes-da-necessidade-deus-ja-preparou-a-provisao-eomnrj_ne4a.md",
    "commit": ""
   }
  ],
@@ -1217,13 +1231,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 26,
-  "tag": "[RC-026]",
-  "titulo": "AMOR PERFEITO | Pr. Raique Carmelo | SEGUNDA ABUNDANTE | GET CHURCH FLORIPA",
+  "msg_id": 25,
+  "tag": "[RC-025]",
+  "titulo": "Antes da Necessidade, Deus já Preparou a PROVISÃO | Pastor Raique Carmelo | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:29:13",
+  "inicio": "2026-11-04 15:29:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
