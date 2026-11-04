@@ -49,7 +49,8 @@
   70,
   69,
   68,
-  67
+  67,
+  66
  ],
  "historico": [
   {
@@ -635,6 +636,19 @@
    "bytes_texto": 32778,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-03-17-nao-entre-no-navio-com-quem-esta-fugindo-de-deus-pwparpplqmq.md",
+   "commit": "c5e594b"
+  },
+  {
+   "id": 66,
+   "tag": "[RC-066]",
+   "titulo": "Submeter-se À Deus? | Pr Raique Carmelo | Get Church Floripa",
+   "fim": "2026-11-04 15:07:31",
+   "segundos": 4.5,
+   "palavras": 3645,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 21999,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-03-10-submeter-se-a-deus-idyxjeheyra.md",
    "commit": ""
   }
  ],
@@ -643,13 +657,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 67,
-  "tag": "[RC-067]",
-  "titulo": "Não Entre No Návio Com Quem Está Fugindo De Deus | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+  "msg_id": 66,
+  "tag": "[RC-066]",
+  "titulo": "Submeter-se À Deus? | Pr Raique Carmelo | Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:07:09",
+  "inicio": "2026-11-04 15:07:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
