@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-147 de 151 transcritas (133.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+148 de 152 transcritas (134.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -102,7 +102,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-06 | 🔎 [PODGET](2026/2026-01-06-podget-9agnnt-eepi.md) | 1:18:35 | [abrir](https://www.youtube.com/watch?v=9agnnT-eEPI) |
 | 2026-01-06 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md) | 40:50 | [abrir](https://www.youtube.com/watch?v=SD_vIH5b2Ls) |
 
-## 2025 (47)
+## 2025 (48)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -117,6 +117,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-12-09 | 🔎 [PODGET](2025/2025-12-09-podget-gtcaqgugt94.md) | 1:10:25 | [abrir](https://www.youtube.com/watch?v=GTCaqgUgt94) |
 | 2025-12-09 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-12-09-segunda-abundante-yeh3m3yv2ac.md) | 45:15 | [abrir](https://www.youtube.com/watch?v=YeH3M3YV2Ac) |
 | 2025-12-02 | [Nem Uma Unha](2025/2025-12-02-nem-uma-unha-inxbpwzahry.md) | 1:05:55 | [abrir](https://www.youtube.com/watch?v=INxbpwZahRY) |
+| 2025-12-02 | 🔎 [PODGET](2025/2025-12-02-podget-ac-gx8kpkey.md) | 1:10:45 | [abrir](https://www.youtube.com/watch?v=Ac-gx8KPKeY) |
 | 2025-11-25 | [Deus Não Precisa Da Sua Ajuda](2025/2025-11-25-deus-nao-precisa-da-sua-ajuda-od5oaud3z8s.md) | 46:55 | [abrir](https://www.youtube.com/watch?v=Od5oAUD3z8s) |
 | 2025-11-18 | [Não Tenho Nada](2025/2025-11-18-nao-tenho-nada-lnunj1n1aee.md) | 48:00 | [abrir](https://www.youtube.com/watch?v=LnuNj1N1aeE) |
 | 2025-11-11 | [A Culpa É De Deus](2025/2025-11-11-a-culpa-e-de-deus-pccqvqbmaoe.md) | 43:10 | [abrir](https://www.youtube.com/watch?v=PccQVQBMAoE) |
