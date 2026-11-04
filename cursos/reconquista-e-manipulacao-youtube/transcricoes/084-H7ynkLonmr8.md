@@ -1,0 +1,45 @@
+---
+tipo: transcricao
+atualizado: 2026-11-04
+fonte: https://www.youtube.com/watch?v=H7ynkLonmr8
+canal: "Papo com Anahy D'Amico"
+views: 100938
+publicado: 20251220
+duracao: 10min48s
+modulo: Vale a pena voltar (PT)
+idioma: pt
+---
+
+# [RM-084] Want to start over? Then stop insisting with Dr. Anahy
+
+Canal: Papo com Anahy D'Amico · [vídeo](https://www.youtube.com/watch?v=H7ynkLonmr8)
+
+> Legenda do YouTube limpa automaticamente; pode ter erros de reconhecimento.
+
+Muitas vezes a gente cresce acreditando que recomeçar é sempre fazer alguma coisa nova, né? Trocar de emprego, mudar de cidade, iniciar uma relação diferente. Mas e se na verdade recomeço fosse simplesmente parar de insistir no que já não funciona? Parou para pensar nisso já, né? O problema é que insistir virou sinônimo de coragem e desistir virou sinônimo de fraqueza. Mas a verdadeira coragem está em reconhecer o que precisa ser deixado para trás. Que que a gente tem tanto apego, né, gente? Precisamos falar disso. Quantas vezes a gente se encontra repetindo padrões, tentando eh consertar situações que claramente não tem solução, não tem mais conserto, né?
+
+Tentando mudar pessoas que não querem ser mudadas, tentando segurar relações que claramente estão desmoronando por dentro. Insistir demais é gastar energia tentando controlar o que não depende de você, não depende da gente, né? É lutar contra a realidade e se desgastar nesse processo. A vida não é sobre insistir, é sobre saber quando soltar, né? O desapego não é uma coisa fria, não é uma ausência de sentimentos. Aliás, ele, o desapego é importantíssimo, gente. Não significa que você não se importou. né? O desapego é um ato de autorespeito. É perceber que você merece investir a tua energia numa coisa que realmente cresça, não é?
+
+Que não tá preso a expectativas, ao passado ou a algo que não devolve nada, né? Que não não tem a contrapartida. E isso exige coragem, porque o conforto está justamente em continuar tentando, né? mesmo quando já não faz sentido, porque você fica naquilo que é conhecido, né? Em psicologia a gente fala que você fica na merda garantida, sabe? Muitas pessoas confundem desistência com fracasso e não tem nada a ver, né? Parar de insistir é na verdade uma decisão muito madura. É uma maneira de você preservar o teu bem-estar emocional, a tua saúde mental. Parar de insistir. A gente tá falando quando você insiste numa coisa que não tá dando nada, né?
+
+parar de insistir e reconhecer que nem todo investimento retorna da forma que você espera, né? E que nem toda relação, trabalho até ou projeto vai se transformar naquilo que a gente sonha. O desapego, ele é um ciclo natural da vida, né? Alguns ciclos eles se encerram por decisão própria, outros por circunstâncias. E quando você percebe que insistir, né, é só prolongar a dor, você encontra liberdade de realmente conseguir recomeçar. E recomeçar, gente, não precisa ser dramático, né? Não precisa envolver mudanças drásticas, né? Grandes mudanças externas. Às vezes o o recomeço é apenas você respirar fundo e decidir não se prender mais aquilo, entende, gente?
+
+é deixar de buscar aprovação onde não existe reciprocidade. É abandonar expectativas irreais sobre pessoas que não podem ou que não querem corresponder. É, é abrir mão daquilo que te consome sem culpa, né, e sem arrependimento também. Por que que a gente fica insistindo naquilo que não patina, não sai daquilo, desgasta, te corrói, né? E olha, muitas vezes deixar ir, deixar ir dói, né? Mas a dor não é sinal de fracasso, na verdade é sinal de que você tá consciente da sua própria dignidade, porque ninguém cresce mantendo as mãos presas a a as coisas que já não tem mais força, né? Insistir não é prova de amor, nem de caráter, nem de dedicação, nem de resiliência, né?
+
+Insistir numa coisa que já não corresponde, na verdade, é prolongar alguma coisa que não deveria mais fazer parte da tua história, né? Por que que você tá mantendo uma coisa que não faz mais sentido na tua vida? Não agrega nada, só te desgasta, né? A gente precisa desapegar. Eh, desapego não é ausência, é consciência, é clareza sobre o que faz sentido manter na tua vida e o que é hora de você deixar aí, né? O ciclo de insistir e soltar não é linear, né? A gente dá passos paraa frente e às vezes a gente dá dois para trás, não é assim? Aí a gente tenta de novo, a gente se machuca, percebe aí recomeça o processo.
+
+A vida inteira da gente é assim, é um eterno recomeçar, recalcular rotas, não é? E tudo bem, a perfeição não está em soltar de primeira, está em aprender a se respeitar durante o processo, né? Perceber, sabe? se entender. Isso não tá bom, eu tô patinando, né? Cada vez que você decide parar de insistir no que não serve mais, você tá abrindo espaço para novas experiências, novos relacionamentos, novas oportunidades. Isso é o verdadeiro recomeço, começar a investir energia no que no que faz sentido para você, naquilo que te nutre, né? Naquilo que te dá alegria, paz, né? A gente não tem controle sobre tantas situações.
+
+Vocês já perceberam? A gente acha às vezes que tem, mas a gente não tem, né? Na maioria das vezes, a única coisa que nós podemos mudar é a nossa própria postura. E isso já exige uma baita de uma coragem, né? De olhar para dentro, de perceber padrões repetidos, reconhecer limites, tomar decisões difíceis, né? e principalmente aceitar que algumas coisas não são feitas para permanecer na nossa vida. Sabe o que acontece quando você solta isso que tá empacando a tua vida? A vida não para. Ela continua como sempre continuou, só que com uma diferença. Você caminha leve, sem arrastar um peso daquilo que já não te pertence.
+
+Olha que não é não é gostoso isso? Parou para pensar? né? Recomeço não precisa ser um evento externo, pode ser um gesto interno, sabe? A escolha de parar de insistir, de não brigar mais com o que não se entrega. E é nesse espaço que a transformação vai acontecer, né? Porque desapegar não significa perder, ao contrário, significa ganhar liberdade, ganhar clareza e paz interior, porque não tem nada que deixa a gente mais irritado e sem paz do que insistir naquilo que não tem retorno. A gente se sente bobo, né? A vida não espera que você termine ciclos, mas você se sente vivo quando você termina. Cada ciclo encerrado é uma chance de se reconectar com você mesmo, se ouvir, crescer e iniciar outros, né?
+
+E aqui vão algumas maneiras de você recomeçar de forma prática, né? Então você tem que identificar padrões repetidos. O que que você sempre repete, né? Reconheça onde você tem insistido sem retorno. Liste, faça uma lista do que não serve mais para você. Isso eu não quero mais fazer na minha vida. Você tem que escrever o que que precisa ser deixado embora, sabe? Para você ter clareza mental. Crie pequenos rituais de desapego, sabe? Devolver objetos, finalizar conversas ou se permitir sentir sem se julgar, né? Estabeleça limites claros, né? Como aprender a dizer não, sem culpa, né? investir em você, colocar energia no que te faz crescer, no que te nutre emocionalmente, respirar, refletir diariamente, né?
+
+O recomeço é construído em pequenas decisões que você vai repetindo. Faça o que é bom para você, o que te deixa bem, né? Depois de de listar essas dicas, é importante lembrar que recomeçar não é só uma lista de ações, né? É um processo contínuo de autopercepção e de consciência. Você tem que perceber o que você tá sentindo e tomar consciência do que você quer, né? Cada vez que você se permite soltar, mesmo que por pequenos momentos, você pratica a coragem de se colocar em primeiro lugar, de honrar os seus limites, o seu bem-estar, não é? Recomeço é mais do que mudar as situações externas. Acima de tudo, é uma transformação dentro de você.
+
+é aprender a reconhecer o que realmente importa para você e direcionar a tua energia para aquilo que é bom, né? E muitas vezes isso envolve eh enfrentar sentimentos desconfortáveis, né? Por exemplo, a gente tem medo de se sentir sozinho, né? A gente sente culpa por desapegar, ansiedade pelo desconhecido, tudo isso faz parte do processo. E é exatamente assim que você vai se fortalecer, né? Porque o que a gente faz? A gente fica apegado naquilo que já é conhecido, mesmo que ruim. Quantos quantos casais eu vejo nessa situação ou empregos que já não dão mais nada? A chave tá em se permitir, sentir, aprender com cada experiência e continuar avançando, né?
+
+Mesmo quando o caminho parece incerto. Olha, gente, muito obrigada por vocês estarem aqui, por compartilhar a sua presença e energia nesse espaço de reflexão, né, e de transformação. E no próximo vídeo nós vamos continuar explorando caminhos de autoconhecimento, de desapego e coragem de deixar ir. A gente tem que deixar ir embora aquilo que não faz mais sentido na vida da gente, tá? E, ó, nunca se esqueça, é no silêncio, na escuta de si mesmo e na decisão de parar de insistir naquilo que não tá mais dando nada na tua vida, que nascem as maiores mudanças, tá bom? Ó, se essa mensagem tocou o teu coração, curta, comente, compartilhe e se inscreva aqui para mais conteúdos sobre consciência, bem-estar e amor próprio, tá bom?
+
+Grande beijo, gente.
