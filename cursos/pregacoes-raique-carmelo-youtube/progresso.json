@@ -48,7 +48,8 @@
   71,
   70,
   69,
-  68
+  68,
+  67
  ],
  "historico": [
   {
@@ -621,6 +622,19 @@
    "bytes_texto": 40793,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-03-24-amor-incomparavel-nrtw5wheaw4.md",
+   "commit": "44a4d1b"
+  },
+  {
+   "id": 67,
+   "tag": "[RC-067]",
+   "titulo": "Não Entre No Návio Com Quem Está Fugindo De Deus | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+   "fim": "2026-11-04 15:07:14",
+   "segundos": 4.7,
+   "palavras": 5450,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 32778,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-03-17-nao-entre-no-navio-com-quem-esta-fugindo-de-deus-pwparpplqmq.md",
    "commit": ""
   }
  ],
@@ -629,13 +643,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 68,
-  "tag": "[RC-068]",
-  "titulo": "Amor Incomparável | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+  "msg_id": 67,
+  "tag": "[RC-067]",
+  "titulo": "Não Entre No Návio Com Quem Está Fugindo De Deus | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:06:51",
+  "inicio": "2026-11-04 15:07:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

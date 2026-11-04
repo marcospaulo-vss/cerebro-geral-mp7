@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-44 de 111 transcritas (33.8 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+45 de 111 transcritas (34.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (44)
+## 2026 (45)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -62,3 +62,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-04-07 | [O MILAGRE COMEÇA ANTES DO TOQUE 😳 (essa revelação vai mudar sua fé)](2026/2026-04-07-o-milagre-comeca-antes-do-toque-essa-revelacao-vai-mudar-sua-i8oce5ashmq.md) | 48:50 | [abrir](https://www.youtube.com/watch?v=i8OCE5ashmQ) |
 | 2026-04-04 | [Solucionador de Problemas](2026/2026-04-04-solucionador-de-problemas-v3ym2u7u_xg.md) | 55:45 | [abrir](https://www.youtube.com/watch?v=V3Ym2U7U_Xg) |
 | 2026-03-24 | [Amor Incomparável](2026/2026-03-24-amor-incomparavel-nrtw5wheaw4.md) | 1:04:35 | [abrir](https://www.youtube.com/watch?v=NRtW5wheAW4) |
+| 2026-03-17 | [Não Entre No Návio Com Quem Está Fugindo De Deus](2026/2026-03-17-nao-entre-no-navio-com-quem-esta-fugindo-de-deus-pwparpplqmq.md) | 50:30 | [abrir](https://www.youtube.com/watch?v=PWparPplqMQ) |
