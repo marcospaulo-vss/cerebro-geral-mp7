@@ -54,7 +54,8 @@
   65,
   64,
   63,
-  62
+  62,
+  61
  ],
  "historico": [
   {
@@ -705,6 +706,19 @@
    "bytes_texto": 42705,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-10-frequencia-certa-4__ghj449_4.md",
+   "commit": "856983e"
+  },
+  {
+   "id": 61,
+   "tag": "[RC-061]",
+   "titulo": "Alinhe Seu Destino | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:09:01",
+   "segundos": 4.4,
+   "palavras": 6191,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 36432,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-03-alinhe-seu-destino-6kbmhcn3fb4.md",
    "commit": ""
   }
  ],
@@ -713,13 +727,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 62,
-  "tag": "[RC-062]",
-  "titulo": "Frequência Certa | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 61,
+  "tag": "[RC-061]",
+  "titulo": "Alinhe Seu Destino | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:08:39",
+  "inicio": "2026-11-04 15:08:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
