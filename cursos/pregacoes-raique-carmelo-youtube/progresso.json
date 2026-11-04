@@ -31,7 +31,8 @@
   88,
   86,
   87,
-  85
+  85,
+  84
  ],
  "historico": [
   {
@@ -383,6 +384,19 @@
    "bytes_texto": 49504,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-03-provisao-protecao-e-destino-ydkuythgabq.md",
+   "commit": "7c8395b"
+  },
+  {
+   "id": 84,
+   "tag": "[RC-084]",
+   "titulo": "Fé vs Ansiedade | Pr Raique Carmelo @GetWorship",
+   "fim": "2026-11-04 15:02:10",
+   "segundos": 4.4,
+   "palavras": 5711,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 32987,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-02-fe-vs-ansiedade-pvnadpvejuo.md",
    "commit": ""
   }
  ],
@@ -391,13 +405,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 85,
-  "tag": "[RC-085]",
-  "titulo": "Provisão, Proteção e Destino | TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Get Church Curitiba",
+  "msg_id": 84,
+  "tag": "[RC-084]",
+  "titulo": "Fé vs Ansiedade | Pr Raique Carmelo @GetWorship",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:01:46",
+  "inicio": "2026-11-04 15:02:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
