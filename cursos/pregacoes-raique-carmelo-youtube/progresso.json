@@ -114,7 +114,8 @@
   2,
   1,
   164,
-  165
+  165,
+  166
  ],
  "historico": [
   {
@@ -1545,6 +1546,19 @@
    "bytes_texto": 54466,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-06-23-faz-a-minha-vontade-tfe68jqp5ri.md",
+   "commit": "e1075e5"
+  },
+  {
+   "id": 166,
+   "tag": "[RC-166]",
+   "titulo": "☕ CAFÉ COM SABEDORIA | @LucasTorresOfc | Ao VIvo na Get Church FLoripa Segunda e Quarta, às 8h",
+   "fim": "2026-11-04 17:27:38",
+   "segundos": 4.4,
+   "palavras": 16394,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 95337,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-07-cafe-com-sabedoria-w2la51kogfq.md",
    "commit": ""
   }
  ],
@@ -1553,17 +1567,17 @@
  "revisar": [],
  "pid": 85919,
  "em_andamento": {
-  "msg_id": 165,
-  "tag": "[RC-165]",
-  "titulo": "Faz A MInha Vontade | Tiago Brunet | GET CHURCH FLORIPA",
-  "modulo": "2025",
+  "msg_id": 166,
+  "tag": "[RC-166]",
+  "titulo": "☕ CAFÉ COM SABEDORIA | @LucasTorresOfc | Ao VIvo na Get Church FLoripa Segunda e Quarta, às 8h",
+  "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 17:19:45",
+  "inicio": "2026-11-04 17:27:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 110,
- "total_horas": 101.71
+ "total_aulas": 111,
+ "total_horas": 103.75
 }
