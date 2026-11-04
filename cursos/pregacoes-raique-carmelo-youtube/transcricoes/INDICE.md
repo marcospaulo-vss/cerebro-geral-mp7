@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-156 de 163 transcritas (142.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+157 de 163 transcritas (142.9 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -102,7 +102,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-06 | 🔎 [PODGET](2026/2026-01-06-podget-9agnnt-eepi.md) | 1:18:35 | [abrir](https://www.youtube.com/watch?v=9agnnT-eEPI) |
 | 2026-01-06 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md) | 40:50 | [abrir](https://www.youtube.com/watch?v=SD_vIH5b2Ls) |
 
-## 2025 (56)
+## 2025 (57)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -130,6 +130,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-11-11 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-11-11-segunda-abundante-cfyehm-4xfw.md) | 38:59 | [abrir](https://www.youtube.com/watch?v=CfYEHm-4Xfw) |
 | 2025-11-04 | [Sonhar Gera Evolução](2025/2025-11-04-sonhar-gera-evolucao-pdy85juxqhy.md) | 47:25 | [abrir](https://www.youtube.com/watch?v=PDy85JUXQhY) |
 | 2025-11-04 | 🔎 [PODGET](2025/2025-11-04-podget-l-ibuf2kjis.md) | 1:07:15 | [abrir](https://www.youtube.com/watch?v=l-ibUf2KJIs) |
+| 2025-11-04 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-11-04-segunda-abundante-x9ntw0x8auy.md) | 41:15 | [abrir](https://www.youtube.com/watch?v=x9ntw0x8AUY) |
 | 2025-10-28 | [Renove Sua Visão](2025/2025-10-28-renove-sua-visao-03vvyskb7j4.md) | 51:15 | [abrir](https://www.youtube.com/watch?v=03vvYsKb7J4) |
 | 2025-10-21 | [A Mensagem que ABALOU Floripa](2025/2025-10-21-a-mensagem-que-abalou-floripa-ehl4ckgfpmm.md) | 1:02:30 | [abrir](https://www.youtube.com/watch?v=Ehl4CKGFPmM) |
 | 2025-10-14 | [Descobri O Que Preenche O Vazio](2025/2025-10-14-descobri-o-que-preenche-o-vazio-tjsbawahzm4.md) | 47:55 | [abrir](https://www.youtube.com/watch?v=tJsBAwahzM4) |
