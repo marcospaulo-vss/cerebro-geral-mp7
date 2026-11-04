@@ -136,7 +136,8 @@
   129,
   130,
   131,
-  132
+  132,
+  133
  ],
  "historico": [
   {
@@ -1853,6 +1854,19 @@
    "bytes_texto": 14196,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-05-segunda-abundante-m06szv4gdp4.md",
+   "commit": "1bfa628"
+  },
+  {
+   "id": 133,
+   "tag": "[RC-133]",
+   "titulo": "Deus Quer Você Rico, Grande e Influente (Mas Ninguém Te Conta Isso)",
+   "fim": "2026-11-04 16:12:16",
+   "segundos": 4.6,
+   "palavras": 4631,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 26375,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-06-deus-quer-voce-rico-grande-e-influente-mas-ninguem-te-conta-rfbsbuxdbie.md",
    "commit": ""
   }
  ],
@@ -1861,17 +1875,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 132,
-  "tag": "[RC-132]",
-  "titulo": "SEGUNDA ABUNDANTE | @GetWorship | Ao Vivo Get Church Floripa",
+  "msg_id": 133,
+  "tag": "[RC-133]",
+  "titulo": "Deus Quer Você Rico, Grande e Influente (Mas Ninguém Te Conta Isso)",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:08:54",
+  "inicio": "2026-11-04 16:12:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 132,
- "total_horas": 118.42
+ "total_aulas": 133,
+ "total_horas": 118.86
 }
