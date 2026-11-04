@@ -8,14 +8,15 @@
   "inicio_coleta": "2026-11-04 10:07:20",
   "concluidos": [
     1,
-    2
+    2,
+    3
   ],
   "em_andamento": {
-    "msg_id": 2,
-    "tag": "[LS-02]",
-    "titulo": "5 Lições de Como se DESLIGAR EMOCIONALMENTE de Alguém - Estoicismo de Marco Aurélio -Lições Estóicas",
+    "msg_id": 3,
+    "tag": "[LS-03]",
+    "titulo": "FAÇA ISSO PARA ESQUECER QUEM TE DEIXOU  | Marcos Lacerda, psicólogo",
     "modulo": "Superar e desapegar",
-    "submodulo": "Lições Estóicas",
+    "submodulo": "Nós da Questão",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
