@@ -10,7 +10,8 @@
   109,
   108,
   107,
-  106
+  106,
+  105
  ],
  "historico": [
   {
@@ -89,6 +90,19 @@
    "bytes_texto": 21076,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-29-deus-nao-divide-o-trono-com-seu-ego-9r9bm-jcru4.md",
+   "commit": "b4d7a69"
+  },
+  {
+   "id": 105,
+   "tag": "[RC-105]",
+   "titulo": "Semelhança | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 14:55:49",
+   "segundos": 4.7,
+   "palavras": 3240,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18951,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-22-semelhanca-o6qs7i5euqu.md",
    "commit": ""
   }
  ],
@@ -97,13 +111,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 106,
-  "tag": "[RC-106]",
-  "titulo": "Deus Não Divide o Trono Com Seu Ego | Pr Raique Carmelo",
+  "msg_id": 105,
+  "tag": "[RC-105]",
+  "titulo": "Semelhança | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:55:26",
+  "inicio": "2026-11-04 14:55:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
