@@ -62,7 +62,8 @@
   57,
   56,
   55,
-  54
+  54,
+  53
  ],
  "historico": [
   {
@@ -817,6 +818,19 @@
    "bytes_texto": 43379,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-02-nem-uma-unha-inxbpwzahry.md",
+   "commit": "636c37b"
+  },
+  {
+   "id": 53,
+   "tag": "[RC-053]",
+   "titulo": "Deus Não Precisa Da Sua Ajuda | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:11:24",
+   "segundos": 5.2,
+   "palavras": 5766,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 33491,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-11-25-deus-nao-precisa-da-sua-ajuda-od5oaud3z8s.md",
    "commit": ""
   }
  ],
@@ -825,13 +839,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 54,
-  "tag": "[RC-054]",
-  "titulo": "Nem Uma Unha | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 53,
+  "tag": "[RC-053]",
+  "titulo": "Deus Não Precisa Da Sua Ajuda | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:11:01",
+  "inicio": "2026-11-04 15:11:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
