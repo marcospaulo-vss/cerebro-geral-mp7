@@ -14,8 +14,14 @@ Transcrições das pregações dele no canal [Get Church TV](https://www.youtube
 ## O que entra
 
 - Todo vídeo com o nome dele no título.
-- Vídeo de 10 minutos ou mais cuja descrição cita o nome dele, mesmo com título genérico ("SEGUNDA ABUNDANTE"). Esses levam 🔎 no índice.
+- Vídeo de 10 minutos ou mais cuja descrição cita o nome dele, com título genérico e fala suficiente para ser pregação. Esses levam 🔎 no índice e foram conferidos.
 - Shorts e cortes não entram.
+
+## O que fica de fora
+
+- **"SEGUNDA/TERÇA ABUNDANTE | @GetWorship":** é só o louvor do culto; a pregação do mesmo dia sai em vídeo próprio. A descrição cita o nome dele e confunde.
+- **PODGET:** podcast com outros convidados; a descrição só repete o culto da semana.
+- A lista dos vídeos descartados, com o motivo, está no fim do índice.
 
 ## Como foi feito
 

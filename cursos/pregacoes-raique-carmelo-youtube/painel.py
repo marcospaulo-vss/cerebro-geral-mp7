@@ -77,7 +77,7 @@ def estado():
         "worker": {"vivo": vivo(prog.get("pid")), "pid": prog.get("pid"), "fim": prog.get("fim")},
         "andamento": andamento or None, "pausa": prog.get("pausa"),
         "descoberta": {"checados": cand.get("checados", 0), "total": cand.get("total", 0), "terminou": cand.get("terminou", False),
-                       "novos": len(cand.get("novos", [])), "erros": len(cand.get("erros", []))},
+                       "novos": len(cand.get("novos", [])), "erros": len(cand.get("erros", [])), "fora": len(scan.get("descartadas", [])) + cand.get("ignorados", 0)},
         "anos": sorted(anos.values(), key=lambda x: x["ano"], reverse=True),
         "ritmos": [h["segundos"] for h in hist[-40:]],
         "ultimas": [{"fim": h["fim"][11:], "tag": h["tag"], "titulo": h["titulo"], "palavras": h["palavras"], "commit": h.get("commit", ""),
@@ -137,7 +137,7 @@ kpi("Previsão de término",d.termino||(d.fila?"calculando":"–"),d.eta?`faltam
 kpi("Tempo de coleta",dur(d.decorrido),`início ${d.inicio}`,null));
 const a=d.andamento;$("agora").replaceChildren(...(a?[el("b",{},`${a.tag} ${a.titulo}`),el("div",{className:"sub"},`${a.modulo} · desde ${(a.inicio||"").slice(11)}`),el("div",{style:"margin-top:8px"},a.etapa)]:[el("span",{className:"sub"},d.fila?"Entre uma pregação e a próxima.":"Nada em andamento.")]),
 el("div",{className:"sub",style:"margin-top:10px"},`Volume: ${d.mb_texto.toFixed(1)} MB de texto · ${d.gb_audio.toFixed(2)} GB de áudio no Whisper (${d.whisper} pregações). Legenda não baixa vídeo.`));
-const c=d.descoberta;$("desc").replaceChildren(el("div",{},c.terminou?`Concluída: ${c.checados} descrições conferidas.`:c.total?`Conferindo descrições: ${c.checados} de ${c.total}.`:"Aguardando início."),bar(pct(c.checados,c.total)),el("div",{className:"sub",style:"margin-top:8px"},`${c.novos} pregações a mais achadas (🔎)${c.erros?` · ${c.erros} vídeos não abriram`:""}. O total pode subir até esta busca acabar.`));
+const c=d.descoberta;$("desc").replaceChildren(el("div",{},c.terminou?`Concluída: ${c.checados} descrições conferidas.`:c.total?`Conferindo descrições: ${c.checados} de ${c.total}.`:"Aguardando início."),bar(pct(c.checados,c.total)),el("div",{className:"sub",style:"margin-top:8px"},`${c.novos} pregações a mais achadas (🔎) · ${c.fora} vídeos fora por serem louvor ou podcast${c.erros?` · ${c.erros} vídeos não abriram`:""}. O total pode subir até esta busca acabar.`));
 $("anos").replaceChildren(...d.anos.map(y=>el("div",{className:"ano"},el("span",{},(y.ativo?"🔄 ":y.feitas==y.total?"✅ ":"⏳ ")+y.ano),bar(pct(y.feitas,y.total)),el("span",{style:"text-align:right"},`${y.feitas} / ${y.total}`))));
 const R=d.ritmos,box=$("ritmo");if(R.length){const m=Math.max(...R,1),ns="http://www.w3.org/2000/svg",s=document.createElementNS(ns,"svg");s.setAttribute("viewBox","0 0 400 70");s.setAttribute("preserveAspectRatio","none");
 R.forEach((v,i)=>{const r=document.createElementNS(ns,"rect"),w=400/40,h=Math.max(2,v/m*66);r.setAttribute("x",i*w);r.setAttribute("y",70-h);r.setAttribute("width",w-2);r.setAttribute("height",h);r.setAttribute("fill","var(--ok)");r.appendChild(document.createElementNS(ns,"title")).textContent=dur(v);s.append(r)});

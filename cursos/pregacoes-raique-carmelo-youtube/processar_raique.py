@@ -125,7 +125,11 @@ def whisper(aula, tmp, prog):
     srt = Path(tmp) / "audio.srt"
     if not srt.exists():
         return None, None, tamanho
-    return legivel(cues_srt(srt)), "Whisper local (large-v3-turbo)", tamanho
+    cues = legivel(cues_srt(srt))
+    palavras = " ".join(t for _, t in cues).lower().split()
+    if len(set(palavras)) < 0.05 * max(len(palavras), 1):
+        return None, None, tamanho  # entrou em repetição: não é transcrição
+    return cues, "Whisper local (large-v3-turbo)", tamanho
 
 
 def hms(seg):
@@ -195,6 +199,13 @@ def indice(scan, prog):
     linhas = [f"---\ntipo: indice\natualizado: {datetime.date.today()}\n---\n", "# Pregações do Pr. Raique Carmelo",
               "", f"{len(aulas)} de {len(scan['aulas'])} transcritas ({horas:.1f} h). Fonte: [Get Church TV]({scan['fonte']}).",
               "Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.", ""]
+    fora = scan.get("descartadas", [])
+    extra = []
+    if fora:
+        extra = ["", f"## Fora da coleção ({len(fora)})", "", "Vídeos que citam o nome dele mas não são pregação ou não têm texto aproveitável.", "",
+                 "| Data | Vídeo | Motivo |", "|---|---|---|"] + [
+            f"| {data_iso(d['data'])} | [{d['titulo'].split('|')[0].strip().replace('[', '(').replace(']', ')')}]({d['url']}) | {d['motivo']} |"
+            for d in sorted(fora, key=lambda d: d["data"], reverse=True)]
     series = {}
     for a in aulas:
         cab = a["titulo"].split("|")[0]
@@ -206,7 +217,7 @@ def indice(scan, prog):
         linhas += ["## Séries", ""]
         for nome, itens in sorted(series.items()):
             itens.sort(key=lambda a: a["data"])
-            linhas.append(f"- **{itens[0]['titulo'].split('|')[0].split(' - ')[0].strip()}**: " +
+            linhas.append(f"- **{SERIE.sub('', itens[0]['titulo'].split('|')[0]).split(' - ')[0].strip()}**: " +
                           " · ".join(f"[{i}]({rel(a)})" for i, a in enumerate(itens, 1)))
         linhas.append("")
     for ano in sorted({a["modulo"] for a in aulas}, reverse=True):
@@ -217,7 +228,7 @@ def indice(scan, prog):
             titulo = a["titulo"].split("|")[0].strip().replace("|", "/").replace("[", "(").replace("]", ")")
             linhas.append(f"| {data_iso(a['data'])} | {marca}[{titulo}]({rel(a)}) | {hms(a['duration_seconds'])} | [abrir]({a['url']}) |")
         linhas.append("")
-    (OUT / "INDICE.md").write_text("\n".join(linhas), encoding="utf-8")
+    (OUT / "INDICE.md").write_text("\n".join(linhas + extra) + "\n", encoding="utf-8")
 
 
 def git(*args):
@@ -242,8 +253,8 @@ def sincronizar(arquivos, mensagem):
 def incorporar(scan):
     """Traz o que a varredura de descrições achou. Só este processo grava varredura.json."""
     cand = ler(CANDIDATOS, {})
-    conhecidos = {a["video_id"] for a in scan["aulas"]}
-    proximo = max((a["id"] for a in scan["aulas"]), default=0) + 1
+    conhecidos = {a["video_id"] for a in scan["aulas"]} | {d["video_id"] for d in scan.get("descartadas", [])}
+    proximo = scan.get("proximo_id") or max((a["id"] for a in scan["aulas"]), default=0) + 1
     novos = 0
     for a in cand.get("novos", []):
         if a["video_id"] not in conhecidos:
@@ -251,6 +262,7 @@ def incorporar(scan):
             scan["aulas"].append(a)
             conhecidos.add(a["video_id"])
             proximo += 1
+            scan["proximo_id"] = proximo
             novos += 1
     if novos:
         gravar(VARREDURA, scan)
@@ -309,6 +321,16 @@ def main():
             prog["tentativas"][chave] = prog["tentativas"].get(chave, 0) + 1
             prog["falhas"][chave] = {"tag": aula["tag"], "titulo": aula["titulo"], "url": aula["url"], "tentativas": prog["tentativas"][chave]}
             gravar(PROGRESSO, prog)
+            continue
+        if aula["achado_por"] == "descricao" and contar(cues) / max(aula["duration_seconds"] / 60, 1) < 100:
+            # achado só pela descrição e com pouca fala: é louvor, não pregação
+            scan["aulas"].remove(aula)
+            scan.setdefault("descartadas", []).append({"tag": aula["tag"], "video_id": aula["video_id"], "titulo": aula["titulo"],
+                                                        "data": aula["data"], "url": aula["url"], "motivo": "pouca fala para a duração; provável louvor"})
+            gravar(VARREDURA, scan)
+            prog["em_andamento"] = None
+            gravar(PROGRESSO, prog)
+            time.sleep(10)
             continue
         arq = escrever(aula, cues, origem)
         prog["falhas"].pop(chave, None)

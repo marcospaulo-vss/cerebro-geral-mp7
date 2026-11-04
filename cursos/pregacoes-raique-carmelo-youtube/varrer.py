@@ -47,7 +47,7 @@ def metadados(video_id):
         erro = r.stderr.strip()[-300:]
         if re.search(r"429|Too Many Requests|not a bot", r.stderr):
             return None, BLOQUEIO
-        if re.search(r"private|unavailable|members|removed", erro, re.I):
+        if re.search(r"private|unavailable|members|removed|Apoie este criador|exclusiv", erro, re.I):
             return None, erro
         time.sleep(30 * (tentativa + 1))
     return None, erro
@@ -121,7 +121,10 @@ def descricoes():
             desc = info.get("description") or ""
             if NOME_DESC.search(desc) or NOME.search(info.get("title") or ""):
                 linha = next((l for l in desc.splitlines() if NOME_DESC.search(l)), "")
-                estado["novos"].append(montar(info, "descricao", linha.strip()[:200]))
+                if re.search(r"PODGET|ABUNDANTE", info.get("title") or "", re.I):
+                    estado["ignorados"] = estado.get("ignorados", 0) + 1  # podcast e louvor citam o nome sem ser pregação
+                else:
+                    estado["novos"].append(montar(info, "descricao", linha.strip()[:200]))
         gravar(CANDIDATOS, estado)
         time.sleep(4)
     estado["terminou"] = True
