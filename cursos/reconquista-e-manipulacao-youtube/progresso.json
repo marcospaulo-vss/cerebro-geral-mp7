@@ -9,14 +9,15 @@
   "concluidos": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "em_andamento": {
-    "msg_id": 3,
-    "tag": "[RM-003]",
-    "titulo": "Why Avoidant and Anxious Partners Find It Hard to Split Up",
-    "modulo": "Psicologia do término (EN)",
-    "submodulo": "The School of Life",
+    "msg_id": 4,
+    "tag": "[RM-004]",
+    "titulo": "Dr. Ramani on the Consequences of Leaving a Narcissist",
+    "modulo": "Manipulação e hoovering (EN)",
+    "submodulo": "DoctorRamani",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
