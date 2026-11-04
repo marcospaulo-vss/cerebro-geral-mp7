@@ -149,7 +149,8 @@
   142,
   143,
   144,
-  145
+  145,
+  146
  ],
  "historico": [
   {
@@ -2035,6 +2036,19 @@
    "bytes_texto": 17268,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-16-segunda-abundante-j6vc8kur0ig.md",
+   "commit": "3d72bb7"
+  },
+  {
+   "id": 146,
+   "tag": "[RC-146]",
+   "titulo": "PODGET | EP #14 | @GaabyOliveira @euthiagotavares | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 16:23:08",
+   "segundos": 4.7,
+   "palavras": 13865,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 77121,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-09-podget-gtcaqgugt94.md",
    "commit": ""
   }
  ],
@@ -2043,13 +2057,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 145,
-  "tag": "[RC-145]",
-  "titulo": "SEGUNDA ABUNDANTE | @GetWorship @querensantoss | Ao Vivo Na Get Church Floripa",
+  "msg_id": 146,
+  "tag": "[RC-146]",
+  "titulo": "PODGET | EP #14 | @GaabyOliveira @euthiagotavares | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:22:46",
+  "inicio": "2026-11-04 16:23:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
