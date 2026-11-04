@@ -6,7 +6,17 @@
   "total_horas": 13.67,
   "total_gb": 0,
   "inicio_coleta": "2026-11-04 10:07:20",
-  "concluidos": [],
-  "em_andamento": null,
+  "concluidos": [
+    1
+  ],
+  "em_andamento": {
+    "msg_id": 1,
+    "tag": "[LS-01]",
+    "titulo": "O que acontece quando você NÃO LIGA, NÃO VAI ATRÁS E SOME?",
+    "modulo": "Reconquista e contato zero",
+    "submodulo": "Reconquiste o Amor - R3LOVE",
+    "size_mb": 0,
+    "etapa": "🚀 Sincronizando Git"
+  },
   "falhas": []
 }
