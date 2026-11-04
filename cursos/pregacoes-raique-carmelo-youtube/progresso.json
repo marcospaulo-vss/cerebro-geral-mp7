@@ -43,7 +43,8 @@
   76,
   74,
   75,
-  73
+  73,
+  72
  ],
  "historico": [
   {
@@ -551,6 +552,19 @@
    "bytes_texto": 27710,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-23-nao-despreze-o-nada-o-que-voce-canta-define-sua-vida-ohcvzedzq3c.md",
+   "commit": "ac480e2"
+  },
+  {
+   "id": 72,
+   "tag": "[RC-072]",
+   "titulo": "Cuidado Com As Distrações | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+   "fim": "2026-11-04 15:05:43",
+   "segundos": 4.6,
+   "palavras": 7045,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40770,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-21-cuidado-com-as-distracoes-cmokvnaae9i.md",
    "commit": ""
   }
  ],
@@ -559,13 +573,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 73,
-  "tag": "[RC-073]",
-  "titulo": "NÃO DESPREZE O NADA: O QUE VOCÊ CANTA DEFINE SUA VIDA | Raique Carmelo",
+  "msg_id": 72,
+  "tag": "[RC-072]",
+  "titulo": "Cuidado Com As Distrações | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:05:21",
+  "inicio": "2026-11-04 15:05:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
