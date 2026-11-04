@@ -1,6 +1,6 @@
 ---
 tipo: plano
-atualizado: 2026-10-29
+atualizado: 2026-11-04
 status: projeção para decisão do Marcos Paulo
 ---
 
@@ -9,6 +9,39 @@ status: projeção para decisão do Marcos Paulo
 Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]. Calendário: gp-operacoes, `projetos/2026-11-seminario-conjunto/concepcao.md` (CPL 1 09/11, CPL 2 10/11, CPL 3 e carrinho 11/11, replay 12/11, treplay 13/11, fechamento 15/11).
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
+
+## Reajuste de 04/11/2026, API e ligação separadas
+
+Decisões do Marcos Paulo: 15 mil pessoas por toque, 5% de reserva, API e ligação em verbas separadas. A ligação é do LigueLead (fatura própria, fora do saldo da Infobip); ainda é incógnita e, se não sair, vira 1 toque de API por dia (R$ 3.150), no lugar dela.
+
+### API (Infobip 2976, R$ 0,07 por envio)
+
+| Data | O que | Para quem | Toques | Custo |
+|---|---|---|---|---|
+| 04/11 | Live 4 | todos | 3 | R$ 3.150 |
+| 05/11 | Faltam 4 | fora do grupo (~6 mil) | 1 | R$ 420 |
+| 06 e 07/11 | Faltam 3 e 2 | todos | 2 | R$ 2.100 |
+| 08/11 | Ponte, faltam 1 | todos | 1 | R$ 1.050 |
+| **Esta semana** | | | **7** | **R$ 6.720** |
+| 09 a 11/11 | 5 toques por dia | todos | 15 | R$ 15.750 |
+| 09 a 11/11 | 2 extras de comparecimento por dia | todos | 6 | R$ 6.300 |
+| 12/11 | Replay | todos | 5 | R$ 5.250 |
+| 13/11 | Treplay (5 toques é premissa, a confirmar) | inscritos | 5 | R$ 5.250 |
+| **Semana que vem** | | | **31** | **R$ 32.550** |
+| **Total API a pedir** | | | **38** | **R$ 39.270** (com 5%: **R$ 41.233,50**) |
+
+Já gasto em API: R$ 8.172,75. Total de API no projeto: R$ 47.442,75 (com 5%: R$ 49.406,25).
+
+### Ligação (LigueLead)
+
+| Data | O que | Para quem | Ligações | Custo |
+|---|---|---|---|---|
+| 09 a 11/11 | 1 ligação gravada por dia, até 30 s | 15 mil | 45.000 | R$ 7.600,50 (com 5%: R$ 7.980,53) |
+
+### Revisão dos preços (04/11)
+
+- **API:** R$ 0,07 confere com a medição pelo saldo em 22/10: R$ 59,12 em 844 envios (R$ 0,0700) e ~R$ 194 em 2.723 (R$ 0,0712). A cobrança acompanhou os envios aceitos, não os entregues. A tabela da Meta é R$ 0,035; o log central de 15/10 registrou R$ 0,08. O log da Infobip não traz preço e o saldo de 03/11 está misturado com outros números, então não há medição recente. A R$ 0,08, a API a pedir sobe para R$ 44.880 (+R$ 5.610). Medir no primeiro toque da Live 4, lendo o saldo antes e depois.
+- **Ligação:** R$ 0,1689 vem do plano de recuperação, com origem no CNHF, sem fatura nem contrato conferidos. A documentação pública do LigueLead cobra em créditos: até 30 s, 1 crédito; acima, 2. Não confirmado: valor do crédito hoje e se cobra por ligação disparada ou atendida. Se for só atendida (65,8% no CNHF), ~R$ 5.000. Alerta: no CNHF, R$ 985,01 gastos com zero entregas registradas (plano de 11/08). Confirmar preço com a fatura ou o LigueLead antes de pedir.
 
 ## Projeto todo com comparecimento e ligação (29/10/2026, teto de R$ 35 mil)
 
