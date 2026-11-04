@@ -47,14 +47,15 @@
     38,
     39,
     40,
-    41
+    41,
+    42
   ],
   "em_andamento": {
-    "msg_id": 41,
-    "tag": "[LS-41]",
-    "titulo": "O que você precisa saber para não errar mais no CONTATO ZERO.",
+    "msg_id": 42,
+    "tag": "[LS-42]",
+    "titulo": "CONTATO ZERO - VIRE O JOGO E DEIXE ELE DESESPERADO",
     "modulo": "Reconquista e contato zero",
-    "submodulo": "Luciano Castro",
+    "submodulo": "Joyce Borges - \"Mulher Exceção\" ",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
