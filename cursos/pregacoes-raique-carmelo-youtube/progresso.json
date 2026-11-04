@@ -37,7 +37,8 @@
   82,
   81,
   80,
-  79
+  79,
+  78
  ],
  "historico": [
   {
@@ -467,6 +468,19 @@
    "bytes_texto": 31808,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-12-o-sonhador-mor-vvirep2zaea.md",
+   "commit": "1e423ab"
+  },
+  {
+   "id": 78,
+   "tag": "[RC-078]",
+   "titulo": "Não Faça De Qualquer Jeito | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+   "fim": "2026-11-04 15:03:56",
+   "segundos": 4.9,
+   "palavras": 6441,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 37135,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-05-nao-faca-de-qualquer-jeito-titugxysnfg.md",
    "commit": ""
   }
  ],
@@ -475,13 +489,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 79,
-  "tag": "[RC-079]",
-  "titulo": "O Sonhador-Mor | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+  "msg_id": 78,
+  "tag": "[RC-078]",
+  "titulo": "Não Faça De Qualquer Jeito | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:03:33",
+  "inicio": "2026-11-04 15:03:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
