@@ -102,7 +102,8 @@
   17,
   16,
   15,
-  14
+  14,
+  13
  ],
  "historico": [
   {
@@ -1377,6 +1378,19 @@
    "bytes_texto": 40364,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-07-02-deus-nao-trabalha-com-desocupados-v1--33mymtq.md",
+   "commit": "df5c265"
+  },
+  {
+   "id": 13,
+   "tag": "[RC-013]",
+   "titulo": "MESMO SEM ENTENDER, PRECISAMOS CONFIAR NO PLANO DIVINO | PR. RAIQUE CARMELO",
+   "fim": "2026-11-04 15:33:09",
+   "segundos": 4.8,
+   "palavras": 3130,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18634,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-06-25-mesmo-sem-entender-precisamos-confiar-no-plano-divino-eh2o65viex8.md",
    "commit": ""
   }
  ],
@@ -1385,13 +1399,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 14,
-  "tag": "[RC-014]",
-  "titulo": "DEUS NÃO TRABALHA COM DESOCUPADOS | PR. RAIQUE CARMELO",
+  "msg_id": 13,
+  "tag": "[RC-013]",
+  "titulo": "MESMO SEM ENTENDER, PRECISAMOS CONFIAR NO PLANO DIVINO | PR. RAIQUE CARMELO",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:32:47",
+  "inicio": "2026-11-04 15:33:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
