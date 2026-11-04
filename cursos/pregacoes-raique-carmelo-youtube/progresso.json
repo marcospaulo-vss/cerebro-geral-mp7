@@ -36,7 +36,8 @@
   83,
   82,
   81,
-  80
+  80,
+  79
  ],
  "historico": [
   {
@@ -453,6 +454,19 @@
    "bytes_texto": 40039,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-19-manasses-x-efraim-jpig-u4eqbw.md",
+   "commit": "946a8ec"
+  },
+  {
+   "id": 79,
+   "tag": "[RC-079]",
+   "titulo": "O Sonhador-Mor | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+   "fim": "2026-11-04 15:03:38",
+   "segundos": 4.7,
+   "palavras": 5504,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 31808,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-12-o-sonhador-mor-vvirep2zaea.md",
    "commit": ""
   }
  ],
@@ -461,13 +475,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 80,
-  "tag": "[RC-080]",
-  "titulo": "MANASSES X EFRAIM | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+  "msg_id": 79,
+  "tag": "[RC-079]",
+  "titulo": "O Sonhador-Mor | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:03:16",
+  "inicio": "2026-11-04 15:03:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
