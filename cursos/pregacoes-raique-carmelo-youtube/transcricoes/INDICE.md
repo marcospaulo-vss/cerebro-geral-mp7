@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-111 de 111 transcritas (103.8 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+108 de 108 transcritas (99.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (52)
+## 2026 (51)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -28,7 +28,6 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-09-20 | [GET ONFIRE](2026/2026-09-20-get-onfire-neklvcihvx0.md) | 1:36:01 | [abrir](https://www.youtube.com/watch?v=nEklvcIHVx0) |
 | 2026-09-15 | [Não Esqueça o Que Deus Já Fez - pt 02](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md) | 42:16 | [abrir](https://www.youtube.com/watch?v=uLs7chISy2A) |
 | 2026-09-08 | [Não Esqueça o Que Deus Já Fez - pt 01](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) | 46:25 | [abrir](https://www.youtube.com/watch?v=upKlAr94mYk) |
-| 2026-09-07 | 🔎 [☕ CAFÉ COM SABEDORIA](2026/2026-09-07-cafe-com-sabedoria-w2la51kogfq.md) | 2:02:50 | [abrir](https://www.youtube.com/watch?v=w2la51kOgFQ) |
 | 2026-09-01 | [Escolhido Antes de Estar Pronto pt. 02](2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md) | 45:55 | [abrir](https://www.youtube.com/watch?v=RVSb1VhuNFs) |
 | 2026-08-25 | [Escolhido Antes de Estar Pronto pt.01](2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md) | 48:45 | [abrir](https://www.youtube.com/watch?v=dcyescu497o) |
 | 2026-08-18 | [Mantenha o Sonho Vivo Mesmo no Poço, Deus Tem um Propósito](2026/2026-08-18-mantenha-o-sonho-vivo-mesmo-no-poco-deus-tem-um-proposito-if-3b5aht1i.md) | 42:16 | [abrir](https://www.youtube.com/watch?v=if-3B5ahT1I) |
@@ -71,7 +70,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (42)
+## 2025 (40)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -93,7 +92,6 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-09-16 | [NÃO OLHE](2025/2025-09-16-nao-olhe-o_xw1tjzu3o.md) | 49:10 | [abrir](https://www.youtube.com/watch?v=o_xw1TJZU3o) |
 | 2025-09-09 | [Níveis de Oportunidade](2025/2025-09-09-niveis-de-oportunidade-hdobjp3olmg.md) | 1:05:30 | [abrir](https://www.youtube.com/watch?v=HdObjp3OLMg) |
 | 2025-09-02 | [Chega de Migalhas](2025/2025-09-02-chega-de-migalhas-juy6zobh3ke.md) | 1:00:30 | [abrir](https://www.youtube.com/watch?v=JUY6ZobH3kE) |
-| 2025-08-26 | 🔎 [Sofrimento É Arma](2025/2025-08-26-sofrimento-e-arma-f1jgwna3yzs.md) | 1:07:20 | [abrir](https://www.youtube.com/watch?v=f1jGWna3YZs) |
 | 2025-08-19 | [3 Coisas Impossíveis Para Deus](2025/2025-08-19-3-coisas-impossiveis-para-deus-tbns_74eoli.md) | 53:20 | [abrir](https://www.youtube.com/watch?v=tBns_74EOLI) |
 | 2025-08-12 | [Apenas Uma Palavra](2025/2025-08-12-apenas-uma-palavra-jq00rjlz_r4.md) | 1:20:35 | [abrir](https://www.youtube.com/watch?v=jq00rJlz_r4) |
 | 2025-08-05 | [Orgulho Sem Limites](2025/2025-08-05-orgulho-sem-limites-pxiohi-hjuy.md) | 1:01:00 | [abrir](https://www.youtube.com/watch?v=PxioHI-hJUY) |
@@ -103,7 +101,6 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-07-08 | [O Impossível É Normal](2025/2025-07-08-o-impossivel-e-normal-5fhowbyxwvi.md) | 1:08:40 | [abrir](https://www.youtube.com/watch?v=5fHOwbYxwVI) |
 | 2025-07-01 | [DEUS PROMETE, PROVÊ E TRANSFORMA](2025/2025-07-01-deus-promete-prove-e-transforma-bo26sw2y3am.md) | 55:40 | [abrir](https://www.youtube.com/watch?v=bO26Sw2y3AM) |
 | 2025-06-24 | [OUSE SONHAR](2025/2025-06-24-ouse-sonhar-uo6xj8s9oa4.md) | 1:01:45 | [abrir](https://www.youtube.com/watch?v=uO6Xj8s9oa4) |
-| 2025-06-23 | 🔎 [Faz A MInha Vontade](2025/2025-06-23-faz-a-minha-vontade-tfe68jqp5ri.md) | 1:07:28 | [abrir](https://www.youtube.com/watch?v=TfE68jQP5RI) |
 | 2025-06-17 | [Para Onde Você Está Olhando?](2025/2025-06-17-para-onde-voce-esta-olhando-5jjw1qjubq.md) | 1:00:45 | [abrir](https://www.youtube.com/watch?v=_5JJw1QJUbQ) |
 | 2025-06-10 | [CONEXÃO DIVINA](2025/2025-06-10-conexao-divina-7clgdbk0a9i.md) | 49:05 | [abrir](https://www.youtube.com/watch?v=7CLgdBk0A9I) |
 | 2025-06-03 | [DEUS RESPONDE POSICIONAMENTOS](2025/2025-06-03-deus-responde-posicionamentos-bdpcxo95b8.md) | 1:10:40 | [abrir](https://www.youtube.com/watch?v=_BDPCXo95b8) |
@@ -141,64 +138,67 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2024-03-12 | [VOCÊ PRECISA ELIMINAR AS DISTRAÇÕES](2024/2024-03-12-voce-precisa-eliminar-as-distracoes-fp2vmzn-exe.md) | 1:44:51 | [abrir](https://www.youtube.com/watch?v=fp2vmZN-EXE) |
 
 
-## Fora da coleção (55)
+## Fora da coleção (58)
 
 Vídeos que citam o nome dele mas não são pregação ou não têm texto aproveitável.
 
 | Data | Vídeo | Motivo |
 |---|---|---|
-| 2026-11-03 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=a1DW1rIqANQ) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-10-27 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=fiAW9aKPeYY) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-10-21 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=tS-LRqurrPA) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-10-20 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=EPZOSvZja_I) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-09-29 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=P_H8nDCDf4Q) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-09-22 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=07_K_htFNBY) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-09-15 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=ktlmtKLLUXY) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-09-08 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=4MqFrVU6QaY) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-07-28 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=np2LjHbEHpc) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-07-21 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=lPM7DSmiooM) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-07-14 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=SnKw2ZC7B1E) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-07-07 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=Jf77DlChEsA) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-07-02 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=CR-TN93doiQ) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-07-01 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=PD1Yzlt6hic) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-06-23 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=H9fjzwM7J3A) | só louvor; a pregação saiu em vídeo próprio |
+| 2026-11-03 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=a1DW1rIqANQ) | louvor do culto, sem pregação |
+| 2026-10-27 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=fiAW9aKPeYY) | louvor do culto, sem pregação |
+| 2026-10-21 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=tS-LRqurrPA) | louvor do culto, sem pregação |
+| 2026-10-20 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=EPZOSvZja_I) | louvor do culto, sem pregação |
+| 2026-09-29 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=P_H8nDCDf4Q) | louvor do culto, sem pregação |
+| 2026-09-22 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=07_K_htFNBY) | louvor do culto, sem pregação |
+| 2026-09-15 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=ktlmtKLLUXY) | louvor do culto, sem pregação |
+| 2026-09-08 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=4MqFrVU6QaY) | louvor do culto, sem pregação |
+| 2026-09-07 | [☕ CAFÉ COM SABEDORIA](https://www.youtube.com/watch?v=w2la51kOgFQ) | Café com Sabedoria com vários pastores; não é pregação dele |
+| 2026-07-28 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=np2LjHbEHpc) | louvor do culto, sem pregação |
+| 2026-07-21 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=lPM7DSmiooM) | louvor do culto, sem pregação |
+| 2026-07-14 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=SnKw2ZC7B1E) | louvor do culto, sem pregação |
+| 2026-07-07 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=Jf77DlChEsA) | louvor do culto, sem pregação |
+| 2026-07-02 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=CR-TN93doiQ) | louvor do culto, sem pregação |
+| 2026-07-01 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=PD1Yzlt6hic) | louvor do culto, sem pregação |
+| 2026-06-23 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=H9fjzwM7J3A) | louvor do culto, sem pregação |
 | 2026-06-17 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=wxa7yKlCj0k) | só louvor, embora o título cite o nome |
-| 2026-06-16 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=1CAPTm-TbAk) | só louvor; a pregação saiu em vídeo próprio |
+| 2026-06-16 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=1CAPTm-TbAk) | louvor do culto, sem pregação |
 | 2026-06-09 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=AeDj__-f0fI) | só louvor, embora o título cite o nome |
-| 2026-05-27 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=Q-dA-jk8DEk) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-05-20 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=JYBiOLZqNLs) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-05-19 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=pHiWUowp5Ao) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-05-12 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=w1ue9A3Dpko) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-05-05 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=M06SZv4gdp4) | só louvor; a pregação saiu em vídeo próprio |
+| 2026-05-27 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=Q-dA-jk8DEk) | louvor do culto, sem pregação |
+| 2026-05-20 | [TERÇA ABUNDANTE](https://www.youtube.com/watch?v=JYBiOLZqNLs) | louvor do culto, sem pregação |
+| 2026-05-19 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=pHiWUowp5Ao) | louvor do culto, sem pregação |
+| 2026-05-12 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=w1ue9A3Dpko) | louvor do culto, sem pregação |
+| 2026-05-05 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=M06SZv4gdp4) | louvor do culto, sem pregação |
 | 2026-04-06 | [Deus Quer Você Rico, Grande e Influente (Mas Ninguém Te Conta Isso)](https://www.youtube.com/watch?v=RFBsbUxdBiE) | painel com outros pregadores; quem fala é o Bispo Júlio Vertullo, não é pregação dele |
-| 2026-03-10 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=nvWb7W6EzFA) | só louvor; a pregação saiu em vídeo próprio |
-| 2026-03-03 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=89GeXxy2UIY) | só louvor; a pregação saiu em vídeo próprio |
+| 2026-03-10 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=nvWb7W6EzFA) | louvor do culto, sem pregação |
+| 2026-03-03 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=89GeXxy2UIY) | louvor do culto, sem pregação |
 | 2026-02-03 | [PODGET](https://www.youtube.com/watch?v=IdbApmmeGoA) | podcast; a descrição só cita outro culto |
 | 2026-01-27 | [PODGET](https://www.youtube.com/watch?v=cROiv636p-4) | podcast; a descrição só cita outro culto |
 | 2026-01-20 | [PODGET](https://www.youtube.com/watch?v=E9pVAu55Q3Y) | podcast; a descrição só cita outro culto |
 | 2026-01-13 | [PODGET](https://www.youtube.com/watch?v=YoaJ7Uj8VCI) | podcast; a descrição só cita outro culto |
 | 2026-01-06 | [PODGET](https://www.youtube.com/watch?v=9agnnT-eEPI) | podcast; a descrição só cita outro culto |
-| 2026-01-06 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=SD_vIH5b2Ls) | só louvor; a pregação saiu em vídeo próprio |
+| 2026-01-06 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=SD_vIH5b2Ls) | louvor do culto, sem pregação |
 | 2025-12-30 | [PODGET](https://www.youtube.com/watch?v=PKhFppC9tZA) | podcast; a descrição só cita outro culto |
 | 2025-12-24 | [PODGET](https://www.youtube.com/watch?v=3CW6C-MJi38) | podcast; a descrição só cita outro culto |
 | 2025-12-16 | [PODGET](https://www.youtube.com/watch?v=lLGlO541Zgk) | podcast; a descrição só cita outro culto |
-| 2025-12-16 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=j6vc8kUR0Ig) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-12-16 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=j6vc8kUR0Ig) | louvor do culto, sem pregação |
 | 2025-12-09 | [PODGET](https://www.youtube.com/watch?v=GTCaqgUgt94) | podcast; a descrição só cita outro culto |
-| 2025-12-09 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=YeH3M3YV2Ac) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-12-09 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=YeH3M3YV2Ac) | louvor do culto, sem pregação |
 | 2025-12-02 | [PODGET](https://www.youtube.com/watch?v=Ac-gx8KPKeY) | podcast; a descrição só cita outro culto |
-| 2025-12-02 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=mkgXA1MNfrg) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-12-02 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=mkgXA1MNfrg) | louvor do culto, sem pregação |
 | 2025-11-25 | [PODGET](https://www.youtube.com/watch?v=uN0TTAXIMqQ) | podcast; a descrição só cita outro culto |
-| 2025-11-25 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=xai22nFqHbk) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-11-25 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=xai22nFqHbk) | louvor do culto, sem pregação |
 | 2025-11-18 | [PODGET](https://www.youtube.com/watch?v=woI7F1Of3OY) | podcast; a descrição só cita outro culto |
-| 2025-11-18 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=Xv6bGJjhVTc) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-11-18 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=Xv6bGJjhVTc) | louvor do culto, sem pregação |
 | 2025-11-11 | [PODGET](https://www.youtube.com/watch?v=TC-e8z5uB0g) | podcast; a descrição só cita outro culto |
-| 2025-11-11 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=CfYEHm-4Xfw) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-11-11 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=CfYEHm-4Xfw) | louvor do culto, sem pregação |
 | 2025-11-04 | [PODGET](https://www.youtube.com/watch?v=l-ibUf2KJIs) | podcast; a descrição só cita outro culto |
-| 2025-11-04 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=x9ntw0x8AUY) | só louvor; a pregação saiu em vídeo próprio |
-| 2025-10-28 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=16VwkPfaoAk) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-11-04 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=x9ntw0x8AUY) | louvor do culto, sem pregação |
+| 2025-10-28 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=16VwkPfaoAk) | louvor do culto, sem pregação |
 | 2025-10-21 | [PODGET](https://www.youtube.com/watch?v=9tI5fWk-De0) | podcast; a descrição só cita outro culto |
-| 2025-10-21 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=TgfSkkqL220) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-10-21 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=TgfSkkqL220) | louvor do culto, sem pregação |
 | 2025-10-15 | [PODGET](https://www.youtube.com/watch?v=soGKSzNhdyE) | podcast; a descrição só cita outro culto |
-| 2025-10-14 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=vGnaqzarAwA) | só louvor; a pregação saiu em vídeo próprio |
-| 2025-10-07 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=Fs_eXlxfT6o) | só louvor; a pregação saiu em vídeo próprio |
+| 2025-10-14 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=vGnaqzarAwA) | louvor do culto, sem pregação |
+| 2025-10-07 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=Fs_eXlxfT6o) | louvor do culto, sem pregação |
+| 2025-08-26 | [Sofrimento É Arma](https://www.youtube.com/watch?v=f1jGWna3YZs) | pregação do Pr. Sidney Almeida; a descrição só cita outro culto |
 | 2025-07-22 | [SEGUNDA ABUNDANTE](https://www.youtube.com/watch?v=I6nm--HfiMk) | sem legenda em português; Whisper gerou texto repetido, inutilizável |
+| 2025-06-23 | [Faz A MInha Vontade](https://www.youtube.com/watch?v=TfE68jQP5RI) | pregação de Tiago Brunet; a descrição só cita o nome |

@@ -112,10 +112,7 @@
   4,
   3,
   2,
-  1,
-  164,
-  165,
-  166
+  1
  ],
  "historico": [
   {
@@ -1521,45 +1518,6 @@
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-03-12-voce-precisa-eliminar-as-distracoes-fp2vmzn-exe.md",
    "commit": "f20197d"
-  },
-  {
-   "id": 164,
-   "tag": "[RC-164]",
-   "titulo": "Sofrimento É Arma | Pr. Sidney Almeida | Ao Vivo Na Get Church Floripa",
-   "fim": "2026-11-04 17:17:32",
-   "segundos": 4.5,
-   "palavras": 6783,
-   "origem": "Legenda automática do YouTube (pt-orig)",
-   "bytes_texto": 41294,
-   "bytes_audio": 0,
-   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-08-26-sofrimento-e-arma-f1jgwna3yzs.md",
-   "commit": "88ef6de"
-  },
-  {
-   "id": 165,
-   "tag": "[RC-165]",
-   "titulo": "Faz A MInha Vontade | Tiago Brunet | GET CHURCH FLORIPA",
-   "fim": "2026-11-04 17:19:50",
-   "segundos": 4.9,
-   "palavras": 9252,
-   "origem": "Legenda automática do YouTube (pt-orig)",
-   "bytes_texto": 54466,
-   "bytes_audio": 0,
-   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-06-23-faz-a-minha-vontade-tfe68jqp5ri.md",
-   "commit": "e1075e5"
-  },
-  {
-   "id": 166,
-   "tag": "[RC-166]",
-   "titulo": "☕ CAFÉ COM SABEDORIA | @LucasTorresOfc | Ao VIvo na Get Church FLoripa Segunda e Quarta, às 8h",
-   "fim": "2026-11-04 17:27:38",
-   "segundos": 4.4,
-   "palavras": 16394,
-   "origem": "Legenda automática do YouTube (pt-orig)",
-   "bytes_texto": 95337,
-   "bytes_audio": 0,
-   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-07-cafe-com-sabedoria-w2la51kogfq.md",
-   "commit": "1813b46"
   }
  ],
  "tentativas": {},
@@ -1569,6 +1527,6 @@
  "em_andamento": null,
  "pausa": null,
  "fim": "2026-11-04 17:49:54",
- "total_aulas": 111,
- "total_horas": 103.75
+ "total_aulas": 108,
+ "total_horas": 99.46
 }
