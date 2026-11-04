@@ -36,14 +36,15 @@
     27,
     28,
     29,
-    30
+    30,
+    31
   ],
   "em_andamento": {
-    "msg_id": 30,
-    "tag": "[LS-30]",
-    "titulo": "CONTATO ZERO NÃO Funciona com APEGO EVITATIVO | A DINÂMICA QUE NINGUEM FALA",
-    "modulo": "Críticas ao contato zero",
-    "submodulo": "Affetos e Afins - Anny Barreto",
+    "msg_id": 31,
+    "tag": "[LS-31]",
+    "titulo": "Como lidar com o tratamento de SILÊNCIO COMO CASTIGO? / Jhanda Siqueira",
+    "modulo": "Tratamento de silêncio e narcisismo",
+    "submodulo": "Psicóloga Jhanda Siqueira",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
