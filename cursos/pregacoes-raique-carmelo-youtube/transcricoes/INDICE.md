@@ -5,10 +5,10 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-5 de 111 transcritas (3.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+6 de 111 transcritas (3.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
-## 2026 (5)
+## 2026 (6)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -17,3 +17,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-10-20 | [Ninguém Encontra Quem Deus Esconde](2026/2026-10-20-ninguem-encontra-quem-deus-esconde-awb2pc9q5zy.md) | 34:50 | [abrir](https://www.youtube.com/watch?v=awB2Pc9q5zY) |
 | 2026-10-13 | [Quando Deus Te Esconde](2026/2026-10-13-quando-deus-te-esconde-m7w4w3z96wo.md) | 34:10 | [abrir](https://www.youtube.com/watch?v=m7W4W3z96Wo) |
 | 2026-10-06 | [O Caráter de Deus](2026/2026-10-06-o-carater-de-deus-fxyayefccac.md) | 38:15 | [abrir](https://www.youtube.com/watch?v=FXyAyefCCac) |
+| 2026-09-29 | [Deus Não Divide o Trono Com Seu Ego](2026/2026-09-29-deus-nao-divide-o-trono-com-seu-ego-9r9bm-jcru4.md) | 30:20 | [abrir](https://www.youtube.com/watch?v=9r9Bm-jCRu4) |
