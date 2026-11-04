@@ -125,7 +125,8 @@
   118,
   119,
   120,
-  121
+  121,
+  122
  ],
  "historico": [
   {
@@ -1699,6 +1700,19 @@
    "bytes_texto": 22617,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-07-21-segunda-abundante-lpm7dsmioom.md",
+   "commit": "076196e"
+  },
+  {
+   "id": 122,
+   "tag": "[RC-122]",
+   "titulo": "SEGUNDA ABUNDANTE | @GetWorship | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:59:31",
+   "segundos": 4.2,
+   "palavras": 4296,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 26231,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-07-14-segunda-abundante-snkw2zc7b1e.md",
    "commit": ""
   }
  ],
@@ -1707,17 +1721,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 121,
-  "tag": "[RC-121]",
+  "msg_id": 122,
+  "tag": "[RC-122]",
   "titulo": "SEGUNDA ABUNDANTE | @GetWorship | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:58:09",
+  "inicio": "2026-11-04 15:59:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 121,
- "total_horas": 110.42
+ "total_aulas": 122,
+ "total_horas": 111.45
 }
