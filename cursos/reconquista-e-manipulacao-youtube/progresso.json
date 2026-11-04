@@ -108,14 +108,6 @@
     99,
     100
   ],
-  "em_andamento": {
-    "msg_id": 100,
-    "tag": "[RM-100]",
-    "titulo": "IS IT WORTH GETTING BACK WITH AN EX? (With Caio Pimentel) | MHM PODCAST",
-    "modulo": "Vale a pena voltar (PT)",
-    "submodulo": "Cortes do MHM",
-    "size_mb": 0,
-    "etapa": "🚀 Sincronizando Git"
-  },
+  "em_andamento": null,
   "falhas": []
 }
