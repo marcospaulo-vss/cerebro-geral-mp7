@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-73 de 111 transcritas (60.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+74 de 111 transcritas (61.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (20)
+## 2025 (21)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -96,3 +96,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-09-02 | [Chega de Migalhas](2025/2025-09-02-chega-de-migalhas-juy6zobh3ke.md) | 1:00:30 | [abrir](https://www.youtube.com/watch?v=JUY6ZobH3kE) |
 | 2025-08-19 | [3 Coisas Impossíveis Para Deus](2025/2025-08-19-3-coisas-impossiveis-para-deus-tbns_74eoli.md) | 53:20 | [abrir](https://www.youtube.com/watch?v=tBns_74EOLI) |
 | 2025-08-12 | [Apenas Uma Palavra](2025/2025-08-12-apenas-uma-palavra-jq00rjlz_r4.md) | 1:20:35 | [abrir](https://www.youtube.com/watch?v=jq00rJlz_r4) |
+| 2025-08-05 | [Orgulho Sem Limites](2025/2025-08-05-orgulho-sem-limites-pxiohi-hjuy.md) | 1:01:00 | [abrir](https://www.youtube.com/watch?v=PxioHI-hJUY) |
