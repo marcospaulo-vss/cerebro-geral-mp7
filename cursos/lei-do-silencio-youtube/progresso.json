@@ -29,14 +29,15 @@
     20,
     21,
     22,
-    23
+    23,
+    24
   ],
   "em_andamento": {
-    "msg_id": 23,
-    "tag": "[LS-23]",
-    "titulo": "Neurociência: Como SUPERAR o Fim de um RELACIONAMENTO - Pedro Calabrez",
-    "modulo": "Superar e desapegar",
-    "submodulo": "Lugar da Mente",
+    "msg_id": 24,
+    "tag": "[LS-24]",
+    "titulo": "O PODER PSICOLÓGICO do SILÊNCIO – COMO IGNORAR SEM IGNORAR",
+    "modulo": "O poder do silêncio",
+    "submodulo": "Ítalo Ventura",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
