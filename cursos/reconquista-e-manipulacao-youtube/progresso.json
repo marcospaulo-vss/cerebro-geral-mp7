@@ -35,14 +35,15 @@
     26,
     27,
     28,
-    29
+    29,
+    30
   ],
   "em_andamento": {
-    "msg_id": 29,
-    "tag": "[RM-029]",
-    "titulo": "If you still think about your ex every day and can’t move on, please watch this...",
-    "modulo": "Psicologia do término (EN)",
-    "submodulo": "Jay Shetty Podcast and Jay Shetty",
+    "msg_id": 30,
+    "tag": "[RM-030]",
+    "titulo": "5 Signs it's a Trauma Bond, not Love",
+    "modulo": "Manipulação e hoovering (EN)",
+    "submodulo": "Jimmy on Relationships",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
