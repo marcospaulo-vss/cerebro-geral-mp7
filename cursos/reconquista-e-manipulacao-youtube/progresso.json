@@ -77,14 +77,15 @@
     68,
     69,
     70,
-    71
+    71,
+    72
   ],
   "em_andamento": {
-    "msg_id": 71,
-    "tag": "[RM-071]",
-    "titulo": "O QUE ACONTECE NO CÉREBRO EM UM TÉRMINO DE RELACIONAMENTO?",
-    "modulo": "Vale a pena voltar (PT)",
-    "submodulo": "Eslen Delanogare",
+    "msg_id": 72,
+    "tag": "[RM-072]",
+    "titulo": "She said she's made up her mind and doesn't want to go back (How can I make her change her mind?)",
+    "modulo": "Reconquista (PT)",
+    "submodulo": "Papo de Hétero",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
