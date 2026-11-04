@@ -140,7 +140,8 @@
   133,
   134,
   135,
-  136
+  136,
+  137
  ],
  "historico": [
   {
@@ -1909,6 +1910,19 @@
    "bytes_texto": 71707,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-03-podget-idbapmmegoa.md",
+   "commit": "3e161b9"
+  },
+  {
+   "id": 137,
+   "tag": "[RC-137]",
+   "titulo": "PODGET | EP #21 | Pra Gabriela Torres | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 16:19:58",
+   "segundos": 5.2,
+   "palavras": 13813,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 76692,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-01-27-podget-croiv636p-4.md",
    "commit": ""
   }
  ],
@@ -1917,17 +1931,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 136,
-  "tag": "[RC-136]",
-  "titulo": "PODGET | EP #22 | Felipe Alves | GET CHURCH FLORIPA",
+  "msg_id": 137,
+  "tag": "[RC-137]",
+  "titulo": "PODGET | EP #21 | Pra Gabriela Torres | GET CHURCH FLORIPA",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:19:04",
+  "inicio": "2026-11-04 16:19:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 136,
- "total_horas": 121.1
+ "total_aulas": 138,
+ "total_horas": 123.49
 }
