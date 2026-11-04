@@ -37,14 +37,15 @@
     28,
     29,
     30,
-    31
+    31,
+    32
   ],
   "em_andamento": {
-    "msg_id": 31,
-    "tag": "[LS-31]",
-    "titulo": "Como lidar com o tratamento de SILÊNCIO COMO CASTIGO? / Jhanda Siqueira",
-    "modulo": "Tratamento de silêncio e narcisismo",
-    "submodulo": "Psicóloga Jhanda Siqueira",
+    "msg_id": 32,
+    "tag": "[LS-32]",
+    "titulo": "Como se reaproximar do jeito certo após a estratégia do estado neutro",
+    "modulo": "Reconquista e contato zero",
+    "submodulo": "Luciano Castro",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
