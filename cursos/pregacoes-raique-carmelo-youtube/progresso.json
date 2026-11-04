@@ -11,7 +11,8 @@
   108,
   107,
   106,
-  105
+  105,
+  104
  ],
  "historico": [
   {
@@ -103,6 +104,19 @@
    "bytes_texto": 18951,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-22-semelhanca-o6qs7i5euqu.md",
+   "commit": "c0c854b"
+  },
+  {
+   "id": 104,
+   "tag": "[RC-104]",
+   "titulo": "GET ONFIRE | @rickytavares & Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 14:56:07",
+   "segundos": 5.2,
+   "palavras": 10150,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 59649,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-20-get-onfire-neklvcihvx0.md",
    "commit": ""
   }
  ],
@@ -111,13 +125,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 105,
-  "tag": "[RC-105]",
-  "titulo": "Semelhança | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 104,
+  "tag": "[RC-104]",
+  "titulo": "GET ONFIRE | @rickytavares & Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:55:45",
+  "inicio": "2026-11-04 14:56:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
