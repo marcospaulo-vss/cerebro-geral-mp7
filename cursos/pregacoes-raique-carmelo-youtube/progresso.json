@@ -147,7 +147,8 @@
   140,
   141,
   142,
-  143
+  143,
+  144
  ],
  "historico": [
   {
@@ -2007,6 +2008,19 @@
    "bytes_texto": 85564,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-24-podget-3cw6c-mji38.md",
+   "commit": "9ed0987"
+  },
+  {
+   "id": 144,
+   "tag": "[RC-144]",
+   "titulo": "PODGET | EP #15 | @ovictorpontel | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 16:22:33",
+   "segundos": 4.6,
+   "palavras": 14301,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 82282,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-16-podget-llglo541zgk.md",
    "commit": ""
   }
  ],
@@ -2015,17 +2029,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 143,
-  "tag": "[RC-143]",
-  "titulo": "PODGET | EP #16 | @jozzialmeidaofc @kleytonribeiroofc | GET CHURCH FLORIPA",
+  "msg_id": 144,
+  "tag": "[RC-144]",
+  "titulo": "PODGET | EP #15 | @ovictorpontel | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:22:11",
+  "inicio": "2026-11-04 16:22:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 145,
- "total_horas": 131.34
+ "total_aulas": 147,
+ "total_horas": 133.27
 }

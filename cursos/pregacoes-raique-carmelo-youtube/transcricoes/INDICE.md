@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-143 de 145 transcritas (129.2 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+144 de 147 transcritas (130.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -102,7 +102,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-06 | 🔎 [PODGET](2026/2026-01-06-podget-9agnnt-eepi.md) | 1:18:35 | [abrir](https://www.youtube.com/watch?v=9agnnT-eEPI) |
 | 2026-01-06 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md) | 40:50 | [abrir](https://www.youtube.com/watch?v=SD_vIH5b2Ls) |
 
-## 2025 (43)
+## 2025 (44)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -111,6 +111,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-12-24 | 🔎 [PODGET](2025/2025-12-24-podget-3cw6c-mji38.md) | 1:17:55 | [abrir](https://www.youtube.com/watch?v=3CW6C-MJi38) |
 | 2025-12-23 | [Uma Fé Madura](2025/2025-12-23-uma-fe-madura-4v-dj9o6xzm.md) | 1:09:25 | [abrir](https://www.youtube.com/watch?v=4v-dJ9o6xZM) |
 | 2025-12-16 | [DESENTERRE SEUS SONHOS](2025/2025-12-16-desenterre-seus-sonhos-nkcvuqj9ai0.md) | 56:55 | [abrir](https://www.youtube.com/watch?v=NKCVuqJ9AI0) |
+| 2025-12-16 | 🔎 [PODGET](2025/2025-12-16-podget-llglo541zgk.md) | 1:20:25 | [abrir](https://www.youtube.com/watch?v=lLGlO541Zgk) |
 | 2025-12-09 | [Adoração Verdadeira](2025/2025-12-09-adoracao-verdadeira-j2opn6pucuy.md) | 58:55 | [abrir](https://www.youtube.com/watch?v=J2oPN6PUcuY) |
 | 2025-12-02 | [Nem Uma Unha](2025/2025-12-02-nem-uma-unha-inxbpwzahry.md) | 1:05:55 | [abrir](https://www.youtube.com/watch?v=INxbpwZahRY) |
 | 2025-11-25 | [Deus Não Precisa Da Sua Ajuda](2025/2025-11-25-deus-nao-precisa-da-sua-ajuda-od5oaud3z8s.md) | 46:55 | [abrir](https://www.youtube.com/watch?v=Od5oAUD3z8s) |
