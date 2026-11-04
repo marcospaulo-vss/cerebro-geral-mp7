@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-76 de 111 transcritas (63.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+77 de 111 transcritas (64.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (23)
+## 2025 (24)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -99,3 +99,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-08-05 | [Orgulho Sem Limites](2025/2025-08-05-orgulho-sem-limites-pxiohi-hjuy.md) | 1:01:00 | [abrir](https://www.youtube.com/watch?v=PxioHI-hJUY) |
 | 2025-07-29 | [Posicionamento É a Chave](2025/2025-07-29-posicionamento-e-a-chave-riphhjc2_su.md) | 1:04:25 | [abrir](https://www.youtube.com/watch?v=riphhjc2_SU) |
 | 2025-07-22 | [Você Não É Descartável](2025/2025-07-22-voce-nao-e-descartavel-5vspm4atlbi.md) | 1:06:00 | [abrir](https://www.youtube.com/watch?v=5vspM4AtlBI) |
+| 2025-07-22 | [SEGUNDA ABUNDANTE](2025/2025-07-22-segunda-abundante-i6nm--hfimk.md) | 40:25 | [abrir](https://www.youtube.com/watch?v=I6nm--HfiMk) |
