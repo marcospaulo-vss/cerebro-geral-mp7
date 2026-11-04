@@ -41,14 +41,15 @@
     32,
     33,
     34,
-    35
+    35,
+    36
   ],
   "em_andamento": {
-    "msg_id": 35,
-    "tag": "[RM-035]",
-    "titulo": "How long does it take to get over a breakup? | Am I Normal? with Mona Chalabi",
-    "modulo": "Psicologia do término (EN)",
-    "submodulo": "TED",
+    "msg_id": 36,
+    "tag": "[RM-036]",
+    "titulo": "5 Characteristics of a Manipulative Person | Marcos Lacerda, psychologist",
+    "modulo": "Manipulação e abuso (PT)",
+    "submodulo": "Nós da Questão",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
