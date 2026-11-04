@@ -26,7 +26,8 @@
   93,
   92,
   91,
-  89
+  89,
+  90
  ],
  "historico": [
   {
@@ -313,6 +314,19 @@
    "bytes_texto": 34659,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-17-caminhos-antigos-nao-te-levarao-a-novos-destinos-hacg7wzmzhi.md",
+   "commit": "6e374b3"
+  },
+  {
+   "id": 90,
+   "tag": "[RC-090]",
+   "titulo": "TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Ao Vivo Get Church Curitiba",
+   "fim": "2026-11-04 15:00:40",
+   "segundos": 4.2,
+   "palavras": 3246,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18527,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-17-terca-abundante-wxa7yklcj0k.md",
    "commit": ""
   }
  ],
@@ -321,13 +335,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 89,
-  "tag": "[RC-089]",
-  "titulo": "CAMINHOS ANTIGOS NÃO TE LEVARÃO A NOVOS DESTINOS | Pr Raique Carmelo | Ao Vivo Get Church Curitiba",
+  "msg_id": 90,
+  "tag": "[RC-090]",
+  "titulo": "TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Ao Vivo Get Church Curitiba",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:00:17",
+  "inicio": "2026-11-04 15:00:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
