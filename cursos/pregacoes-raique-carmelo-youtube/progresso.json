@@ -114,7 +114,8 @@
   5,
   4,
   3,
-  2
+  2,
+  1
  ],
  "historico": [
   {
@@ -1545,6 +1546,19 @@
    "bytes_texto": 30290,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-03-19-deus-nao-investe-na-necessidade-deus-iveste-no-proposito-4t8zpemi3to.md",
+   "commit": "c048f73"
+  },
+  {
+   "id": 1,
+   "tag": "[RC-001]",
+   "titulo": "VOCÊ PRECISA ELIMINAR AS DISTRAÇÕES | RAIQUE CARMELO | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:36:39",
+   "segundos": 6.1,
+   "palavras": 10307,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 59125,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-03-12-voce-precisa-eliminar-as-distracoes-fp2vmzn-exe.md",
    "commit": ""
   }
  ],
@@ -1553,13 +1567,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 2,
-  "tag": "[RC-002]",
-  "titulo": "DEUS NÃO INVESTE NA NECESSIDADE, DEUS IVESTE NO PROPÓSITO | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
+  "msg_id": 1,
+  "tag": "[RC-001]",
+  "titulo": "VOCÊ PRECISA ELIMINAR AS DISTRAÇÕES | RAIQUE CARMELO | GET CHURCH FLORIPA",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:36:15",
+  "inicio": "2026-11-04 15:36:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

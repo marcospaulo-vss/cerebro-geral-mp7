@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-110 de 111 transcritas (99.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+111 de 111 transcritas (101.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -118,7 +118,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
 | 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
 
-## 2024 (16)
+## 2024 (17)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -138,3 +138,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2024-04-02 | [DEUS É TUDO QUE VOCÊ PRECISA](2024/2024-04-02-deus-e-tudo-que-voce-precisa-fix9bg-1vo0.md) | 1:53:52 | [abrir](https://www.youtube.com/watch?v=fiX9Bg-1vO0) |
 | 2024-03-26 | [A RESPOSTA ESTÁ DENTRO DE VOCÊ](2024/2024-03-26-a-resposta-esta-dentro-de-voce-snl20neuhyq.md) | 40:44 | [abrir](https://www.youtube.com/watch?v=snL20NeUhyQ) |
 | 2024-03-19 | [DEUS NÃO INVESTE NA NECESSIDADE, DEUS IVESTE NO PROPÓSITO](2024/2024-03-19-deus-nao-investe-na-necessidade-deus-iveste-no-proposito-4t8zpemi3to.md) | 43:39 | [abrir](https://www.youtube.com/watch?v=4T8zpemi3To) |
+| 2024-03-12 | [VOCÊ PRECISA ELIMINAR AS DISTRAÇÕES](2024/2024-03-12-voce-precisa-eliminar-as-distracoes-fp2vmzn-exe.md) | 1:44:51 | [abrir](https://www.youtube.com/watch?v=fp2vmZN-EXE) |
