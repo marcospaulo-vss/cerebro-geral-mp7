@@ -78,14 +78,15 @@
     69,
     70,
     71,
-    72
+    72,
+    73
   ],
   "em_andamento": {
-    "msg_id": 72,
-    "tag": "[RM-072]",
-    "titulo": "She said she's made up her mind and doesn't want to go back (How can I make her change her mind?)",
-    "modulo": "Reconquista (PT)",
-    "submodulo": "Papo de Hétero",
+    "msg_id": 73,
+    "tag": "[RM-073]",
+    "titulo": "IS IT WORTH GETTING BACK WITH AN EX?? (with João Melo) | MHM PODCAST",
+    "modulo": "Vale a pena voltar (PT)",
+    "submodulo": "Cortes do MHM",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
