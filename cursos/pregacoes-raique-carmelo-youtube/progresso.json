@@ -107,7 +107,8 @@
   12,
   11,
   10,
-  9
+  9,
+  8
  ],
  "historico": [
   {
@@ -1447,6 +1448,19 @@
    "bytes_texto": 31050,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-30-vencendo-os-gigantes-dzfqzgcym4m.md",
+   "commit": "ea445bc"
+  },
+  {
+   "id": 8,
+   "tag": "[RC-008]",
+   "titulo": "VENCENDO GIGANTES | PR. RAIQUE CARMELO | PT.2 | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:34:35",
+   "segundos": 4.7,
+   "palavras": 6550,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 39384,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-23-vencendo-gigantes-iha5bv3mgr8.md",
    "commit": ""
   }
  ],
@@ -1455,13 +1469,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 9,
-  "tag": "[RC-009]",
-  "titulo": "VENCENDO OS GIGANTES | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
+  "msg_id": 8,
+  "tag": "[RC-008]",
+  "titulo": "VENCENDO GIGANTES | PR. RAIQUE CARMELO | PT.2 | GET CHURCH FLORIPA",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:34:14",
+  "inicio": "2026-11-04 15:34:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

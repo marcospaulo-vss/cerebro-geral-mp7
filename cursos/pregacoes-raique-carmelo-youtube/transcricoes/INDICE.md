@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-103 de 111 transcritas (91.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+104 de 111 transcritas (92.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -118,7 +118,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
 | 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
 
-## 2024 (9)
+## 2024 (10)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -131,3 +131,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2024-05-14 | [JESUS TE CONVIDA A EXPERIMENTAR O QUE NINGUÉM EXPERIMENTOU](2024/2024-05-14-jesus-te-convida-a-experimentar-o-que-ninguem-experimentou-uuvl05xfrvs.md) | 27:28 | [abrir](https://www.youtube.com/watch?v=UUvl05xFrvs) |
 | 2024-05-07 | [DERRUBANDO GIGANTES - RAIQUE CARMELO](2024/2024-05-07-derrubando-gigantes-raique-carmelo-f7gd4xt5cpa.md) | 1:03:20 | [abrir](https://www.youtube.com/watch?v=f7gd4xt5CpA) |
 | 2024-04-30 | [VENCENDO OS GIGANTES](2024/2024-04-30-vencendo-os-gigantes-dzfqzgcym4m.md) | 50:37 | [abrir](https://www.youtube.com/watch?v=DZfQZgcYM4M) |
+| 2024-04-23 | [VENCENDO GIGANTES](2024/2024-04-23-vencendo-gigantes-iha5bv3mgr8.md) | 1:06:42 | [abrir](https://www.youtube.com/watch?v=ihA5bV3Mgr8) |
