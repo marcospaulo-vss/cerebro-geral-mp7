@@ -35,3 +35,4 @@ Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/f
 | Jev, vídeos internacionais (fundador, tutoriais, críticos) | lido e aplicado (27 vídeos, 12,8 h); cérebro em cerebros_referencias/Jev_TypeSafe | 2026-10-23 | [[cursos/jev-youtube-gringo/CURSO]] |
 | Lei do silêncio pós-término (YouTube) | lido (50 vídeos, 13,7 h); dossiê em cerebros_referencias/Lei_do_Silencio | 2026-11-04 | [[cursos/lei-do-silencio-youtube/CURSO]] |
 | Reconquista e manipulação no término (YouTube) | lido (100 vídeos, 26,8 h, português e inglês); dossiê em cerebros_referencias/Reconquista_e_Manipulacao | 2026-11-04 | [[cursos/reconquista-e-manipulacao-youtube/CURSO]] |
+| Pregações do Pr. Raique Carmelo (Get Church TV, YouTube) | coleta em andamento | 2026-11-04 | [[cursos/pregacoes-raique-carmelo-youtube/CURSO]] |
