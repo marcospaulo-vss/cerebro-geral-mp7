@@ -5,7 +5,8 @@
  "total_gb": 0,
  "inicio_coleta": "2026-11-04 14:36:48",
  "concluidos": [
-  111
+  111,
+  110
  ],
  "historico": [
   {
@@ -19,6 +20,19 @@
    "bytes_texto": 29184,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-11-03-deus-de-promessas-jzszgc_ti2y.md",
+   "commit": "a9dd46c"
+  },
+  {
+   "id": 110,
+   "tag": "[RC-110]",
+   "titulo": "O Amor de Deus | Pr Raique Carmelo",
+   "fim": "2026-11-04 14:37:01",
+   "segundos": 4.3,
+   "palavras": 4058,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 23840,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-10-27-o-amor-de-deus-rff8tq0n0jk.md",
    "commit": ""
   }
  ],
@@ -27,13 +41,13 @@
  "revisar": [],
  "pid": 55466,
  "em_andamento": {
-  "msg_id": 111,
-  "tag": "[RC-111]",
-  "titulo": "Deus de Promessas | Pr Raique Carmelo",
+  "msg_id": 110,
+  "tag": "[RC-110]",
+  "titulo": "O Amor de Deus | Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:36:48",
+  "inicio": "2026-11-04 14:36:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
