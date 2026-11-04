@@ -6,7 +6,17 @@
   "total_horas": 26.76,
   "total_gb": 0,
   "inicio_coleta": "2026-11-04 12:28:00",
-  "concluidos": [],
-  "em_andamento": null,
+  "concluidos": [
+    1
+  ],
+  "em_andamento": {
+    "msg_id": 1,
+    "tag": "[RM-001]",
+    "titulo": "How to fix a broken heart | Guy Winch | TED",
+    "modulo": "Psicologia do término (EN)",
+    "submodulo": "TED",
+    "size_mb": 0,
+    "etapa": "🚀 Sincronizando Git"
+  },
   "falhas": []
 }
