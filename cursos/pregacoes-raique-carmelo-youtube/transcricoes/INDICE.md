@@ -5,16 +5,16 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-19 de 111 transcritas (13.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+20 de 111 transcritas (14.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
 
 - **Escolhido Antes de Estar Pronto pt.01**: [1](2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md) · [2](2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md)
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
-- **Tabernáculo de Moisés**: [1](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [2](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [3](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [4](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
+- **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (19)
+## 2026 (20)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -37,3 +37,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-07-14 | [Tabernáculo de Moisés - pt 03](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) | 34:34 | [abrir](https://www.youtube.com/watch?v=gSCTgS8MCB8) |
 | 2026-07-07 | [Tabernáculo de Moisés - pt 02](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) | 43:45 | [abrir](https://www.youtube.com/watch?v=PSAxVcif590) |
 | 2026-07-01 | [NÃO ACEITE MIGALHAS](2026/2026-07-01-nao-aceite-migalhas-hsygfpcmf_a.md) | 47:30 | [abrir](https://www.youtube.com/watch?v=HsYgFPCMF_A) |
+| 2026-06-30 | [Tabernáculo de Moisés - pt 01](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) | 48:29 | [abrir](https://www.youtube.com/watch?v=9mWLSxSRmSM) |

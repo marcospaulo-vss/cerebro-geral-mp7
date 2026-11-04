@@ -23,7 +23,8 @@
   96,
   95,
   94,
-  93
+  93,
+  92
  ],
  "historico": [
   {
@@ -271,6 +272,19 @@
    "bytes_texto": 36611,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-07-01-nao-aceite-migalhas-hsygfpcmf_a.md",
+   "commit": "d9cf22a"
+  },
+  {
+   "id": 92,
+   "tag": "[RC-092]",
+   "titulo": "Tabernáculo de Moisés - pt 01| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 14:59:47",
+   "segundos": 5.2,
+   "palavras": 6090,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 35481,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md",
    "commit": ""
   }
  ],
@@ -279,13 +293,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 93,
-  "tag": "[RC-093]",
-  "titulo": "NÃO ACEITE MIGALHAS | TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Ao Vivo Get Church Curitiba",
+  "msg_id": 92,
+  "tag": "[RC-092]",
+  "titulo": "Tabernáculo de Moisés - pt 01| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:59:25",
+  "inicio": "2026-11-04 14:59:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
