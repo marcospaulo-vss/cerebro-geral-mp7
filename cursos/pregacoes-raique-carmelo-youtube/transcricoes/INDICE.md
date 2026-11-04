@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-99 de 111 transcritas (88.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+100 de 111 transcritas (89.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -118,7 +118,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
 | 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
 
-## 2024 (5)
+## 2024 (6)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -127,3 +127,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2024-12-10 | [Voltando Ao Primeiro Amor](2024/2024-12-10-voltando-ao-primeiro-amor-lmhlsehh0cw.md) | 1:03:12 | [abrir](https://www.youtube.com/watch?v=lmhLseHH0Cw) |
 | 2024-07-02 | [DEUS NÃO TRABALHA COM DESOCUPADOS](2024/2024-07-02-deus-nao-trabalha-com-desocupados-v1--33mymtq.md) | 1:00:38 | [abrir](https://www.youtube.com/watch?v=v1--33mYMtQ) |
 | 2024-06-25 | [MESMO SEM ENTENDER, PRECISAMOS CONFIAR NO PLANO DIVINO](2024/2024-06-25-mesmo-sem-entender-precisamos-confiar-no-plano-divino-eh2o65viex8.md) | 28:53 | [abrir](https://www.youtube.com/watch?v=Eh2o65viex8) |
+| 2024-06-11 | [AINDA QUE NINGUÉM ACREDITE, CREIA VOCÊ SOZINHO](2024/2024-06-11-ainda-que-ninguem-acredite-creia-voce-sozinho-xs2sjr4lilk.md) | 1:00:40 | [abrir](https://www.youtube.com/watch?v=xs2SJR4LiLk) |

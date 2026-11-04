@@ -103,7 +103,8 @@
   16,
   15,
   14,
-  13
+  13,
+  12
  ],
  "historico": [
   {
@@ -1391,6 +1392,19 @@
    "bytes_texto": 18634,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-06-25-mesmo-sem-entender-precisamos-confiar-no-plano-divino-eh2o65viex8.md",
+   "commit": "5d14a59"
+  },
+  {
+   "id": 12,
+   "tag": "[RC-012]",
+   "titulo": "AINDA QUE NINGUÉM ACREDITE, CREIA VOCÊ SOZINHO | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:33:27",
+   "segundos": 4.7,
+   "palavras": 6290,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 38223,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-06-11-ainda-que-ninguem-acredite-creia-voce-sozinho-xs2sjr4lilk.md",
    "commit": ""
   }
  ],
@@ -1399,13 +1413,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 13,
-  "tag": "[RC-013]",
-  "titulo": "MESMO SEM ENTENDER, PRECISAMOS CONFIAR NO PLANO DIVINO | PR. RAIQUE CARMELO",
+  "msg_id": 12,
+  "tag": "[RC-012]",
+  "titulo": "AINDA QUE NINGUÉM ACREDITE, CREIA VOCÊ SOZINHO | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:33:04",
+  "inicio": "2026-11-04 15:33:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
