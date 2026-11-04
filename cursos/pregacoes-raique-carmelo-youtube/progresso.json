@@ -15,7 +15,8 @@
   104,
   103,
   102,
-  101
+  101,
+  100
  ],
  "historico": [
   {
@@ -159,6 +160,19 @@
    "bytes_texto": 32123,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md",
+   "commit": "be075bb"
+  },
+  {
+   "id": 100,
+   "tag": "[RC-100]",
+   "titulo": "Escolhido Antes de Estar Pronto pt.01| Pr Raique Carmelo",
+   "fim": "2026-11-04 14:57:24",
+   "segundos": 5.3,
+   "palavras": 5503,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 32215,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md",
    "commit": ""
   }
  ],
@@ -167,13 +181,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 101,
-  "tag": "[RC-101]",
-  "titulo": "Escolhido Antes de Estar Pronto pt. 02 | Pr Raique Carmelo",
+  "msg_id": 100,
+  "tag": "[RC-100]",
+  "titulo": "Escolhido Antes de Estar Pronto pt.01| Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:57:00",
+  "inicio": "2026-11-04 14:57:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
