@@ -95,7 +95,8 @@
   24,
   23,
   22,
-  21
+  21,
+  20
  ],
  "historico": [
   {
@@ -1279,6 +1280,19 @@
    "bytes_texto": 35826,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-01-21-deus-investe-em-proposito-armodf9yrlu.md",
+   "commit": "c6d27a5"
+  },
+  {
+   "id": 20,
+   "tag": "[RC-020]",
+   "titulo": "O Deus Que Revela Caminhos | Pr. Raique Carmelo | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:31:04",
+   "segundos": 4.5,
+   "palavras": 7628,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 44273,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-01-14-o-deus-que-revela-caminhos-asbey9b3agc.md",
    "commit": ""
   }
  ],
@@ -1287,13 +1301,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 21,
-  "tag": "[RC-021]",
-  "titulo": "Deus Investe Em Propósito | Pr. Raique Carmelo | GET CHURCH FLORIPA",
+  "msg_id": 20,
+  "tag": "[RC-020]",
+  "titulo": "O Deus Que Revela Caminhos | Pr. Raique Carmelo | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:30:41",
+  "inicio": "2026-11-04 15:30:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

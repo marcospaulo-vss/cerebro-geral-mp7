@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-91 de 111 transcritas (78.2 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+92 de 111 transcritas (79.2 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (38)
+## 2025 (39)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -114,3 +114,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-04-23 | [O Poder Da Gratidão](2025/2025-04-23-o-poder-da-gratidao-g0s-tuglpm8.md) | 59:06 | [abrir](https://www.youtube.com/watch?v=g0S-TUGlPM8) |
 | 2025-04-16 | [Ser Medíocre é ser Mediano](2025/2025-04-16-ser-mediocre-e-ser-mediano-2c9ztxrxsds.md) | 53:35 | [abrir](https://www.youtube.com/watch?v=2C9zTXRXsDs) |
 | 2025-01-21 | [Deus Investe Em Propósito](2025/2025-01-21-deus-investe-em-proposito-armodf9yrlu.md) | 48:08 | [abrir](https://www.youtube.com/watch?v=ArMODF9yRLU) |
+| 2025-01-14 | [O Deus Que Revela Caminhos](2025/2025-01-14-o-deus-que-revela-caminhos-asbey9b3agc.md) | 1:02:29 | [abrir](https://www.youtube.com/watch?v=aSBEy9B3agc) |
