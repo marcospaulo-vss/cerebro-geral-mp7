@@ -122,3 +122,9 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 | 20h15 | Planilha | Planilha PB-CLAUDEMP7 (136kMts57PH5TlxhNATTUFOWA0FtY6y-uh_YgC5aOikc) organizada em abas, uma por tipo de informação: LEIA-ME, INSCRITOS, RESUMO RECUPERAÇÃO, ENTRADAS POR DISPARO, RECEBEU E NÃO ENTROU, GRUPO POR DIA, INGRESSO ETC, API DISPAROS, CLIQUES SWITCHY, E-MAIL AC, SAÍRAM DA API, NÚMERO ERRADO. Script `pecas/fonte/atualiza-pb-claudemp7.py` | FEITO | ALTA |
 | 20h20 | Planilha | Atualização automática da PB-CLAUDEMP7 no n8n (decisão do Marcos Paulo), em andamento: listas dos 5 disparos e os números errados na tabela `pb_2026_11_lista` (script `pecas/fonte/sobe-lista-disparo.py`). Falta a credencial "Ponte planilhas" no n8n: a gravação pelo Claude foi bloqueada pelo sistema de permissões, o Marcos Paulo cria na tela | PENDENTE | ALTA |
 | 20h30 | Planilha | Atualização automática da PB-CLAUDEMP7 ativa no n8n (`[pb-2026-11] ATUALIZA PB-CLAUDEMP7`, às :35, roda em cerca de 1 min): inscritos, resumo por disparo, entradas com nome, quem recebeu e não entrou, grupo por dia, saídas, API, e-mail e eventos do SendFlow. Teste completo com 22 de 22 gravações certas. Cliques seguem foto até corrigir a credencial do Switchy; número errado segue foto de 29/10 | FEITO | ALTA |
+
+## 04/11/2026
+
+| Hora | Frente | O quê | Status | Importância |
+|---|---|---|---|---|
+| 09h15 | Planilha | Auditoria Infobip, AC e SendFlow × planilha de mensageria (pedido do Marcos Paulo). Lançado: vídeo da eleição 30/10 (933) e 31/10 (11.276); Live 3 falta 1 hora (13.686) e ao vivo (13.716); grupo Semana de Aquecimento 26/10 e Live 3 é hoje 02/11 com métricas; trocas de descrição 29/10 GERAL e 03/11 VIP. Marcado como não saiu: 3 ao cubo, Live 3 é hoje na API, grupo de 03/11 "amanhã tem Live 4", e-mails da Live 3 (rascunhos 3764 a 3770, AC acima do limite de contatos). Pendente de confirmação: público do vídeo e template da Live 3 | FEITO | ALTA |
