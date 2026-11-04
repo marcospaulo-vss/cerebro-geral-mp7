@@ -91,7 +91,8 @@
   28,
   27,
   26,
-  25
+  25,
+  24
  ],
  "historico": [
   {
@@ -1223,6 +1224,19 @@
    "bytes_texto": 42658,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-05-01-antes-da-necessidade-deus-ja-preparou-a-provisao-eomnrj_ne4a.md",
+   "commit": "db9a9cd"
+  },
+  {
+   "id": 24,
+   "tag": "[RC-024]",
+   "titulo": "ENCARE SUA REALIDADE | Pastor Raique Carmelo | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:29:53",
+   "segundos": 4.6,
+   "palavras": 5676,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 33998,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-04-25-encare-sua-realidade-bgmruqvkh8y.md",
    "commit": ""
   }
  ],
@@ -1231,13 +1245,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 25,
-  "tag": "[RC-025]",
-  "titulo": "Antes da Necessidade, Deus já Preparou a PROVISÃO | Pastor Raique Carmelo | GET CHURCH FLORIPA",
+  "msg_id": 24,
+  "tag": "[RC-024]",
+  "titulo": "ENCARE SUA REALIDADE | Pastor Raique Carmelo | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:29:31",
+  "inicio": "2026-11-04 15:29:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
