@@ -25,7 +25,8 @@
   94,
   93,
   92,
-  91
+  91,
+  89
  ],
  "historico": [
   {
@@ -299,6 +300,19 @@
    "bytes_texto": 25207,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-23-caminhos-antigos-b_g0galatic.md",
+   "commit": "1db5745"
+  },
+  {
+   "id": 89,
+   "tag": "[RC-089]",
+   "titulo": "CAMINHOS ANTIGOS NÃO TE LEVARÃO A NOVOS DESTINOS | Pr Raique Carmelo | Ao Vivo Get Church Curitiba",
+   "fim": "2026-11-04 15:00:22",
+   "segundos": 4.6,
+   "palavras": 5979,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 34659,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-17-caminhos-antigos-nao-te-levarao-a-novos-destinos-hacg7wzmzhi.md",
    "commit": ""
   }
  ],
@@ -307,13 +321,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 91,
-  "tag": "[RC-091]",
-  "titulo": "Caminhos Antigos | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 89,
+  "tag": "[RC-089]",
+  "titulo": "CAMINHOS ANTIGOS NÃO TE LEVARÃO A NOVOS DESTINOS | Pr Raique Carmelo | Ao Vivo Get Church Curitiba",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:00:00",
+  "inicio": "2026-11-04 15:00:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
