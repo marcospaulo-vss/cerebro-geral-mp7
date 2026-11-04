@@ -53,6 +53,8 @@ Os vídeos misturam três coisas diferentes:
 
 ## Notas
 
+- [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo]]: passo a passo de contato zero e reaproximação
+- [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL]]: mapa mental dos dois acervos
 - [[cerebros_referencias/Lei_do_Silencio/estudo-30-dias-manipulacao]]: estudo de 30 dias para decodificar a manipulação e se proteger
 - [[cerebros_referencias/Lei_do_Silencio/notas_curso/01-reconquista-parte-1]]
 - [[cerebros_referencias/Lei_do_Silencio/notas_curso/02-reconquista-parte-2]]

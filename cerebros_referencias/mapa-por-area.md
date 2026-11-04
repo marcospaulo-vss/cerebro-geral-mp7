@@ -56,6 +56,7 @@ Onde fica a transcrição bruta de cada um:
 - Bruno Bracaioli: [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas|Canvas]]
 - Luiz Eduardo (Promovaweb): [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL]]
 - Jev (TypeSafe AI): [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL]]
+- Lei do silêncio e reconquista: [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL]] · [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL.canvas|Canvas]] · [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo|Guia]]
 - Matheus do Excel: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]

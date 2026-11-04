@@ -1,0 +1,477 @@
+{
+ "nodes": [
+  {
+   "id": "centro",
+   "type": "text",
+   "x": -240,
+   "y": -90,
+   "width": 480,
+   "height": 180,
+   "text": "# Contato zero e reaproximação\n\nPare de procurar, recupere a cabeça, decida com calma e, se ainda fizer sentido, converse às claras e aceite a resposta.",
+   "color": "6"
+  },
+  {
+   "id": "g0",
+   "type": "group",
+   "x": -170,
+   "y": -1170,
+   "width": 340,
+   "height": 340,
+   "label": "Antes de começar",
+   "color": "1"
+  },
+  {
+   "id": "n0_0",
+   "type": "text",
+   "x": -150,
+   "y": -1130,
+   "width": 300,
+   "height": 74,
+   "text": "Abuso ou ameaça: segurança primeiro"
+  },
+  {
+   "id": "n0_1",
+   "type": "text",
+   "x": -150,
+   "y": -1040,
+   "width": 300,
+   "height": 74,
+   "text": "Pediu para não procurar: respeite"
+  },
+  {
+   "id": "n0_2",
+   "type": "text",
+   "x": -150,
+   "y": -950,
+   "width": 300,
+   "height": 74,
+   "text": "Em outra relação: não interfira"
+  },
+  {
+   "id": "g1",
+   "type": "group",
+   "x": 713,
+   "y": -1012,
+   "width": 340,
+   "height": 610,
+   "label": "Fase 1: contato zero",
+   "color": "2"
+  },
+  {
+   "id": "n1_0",
+   "type": "text",
+   "x": 733,
+   "y": -972,
+   "width": 300,
+   "height": 74,
+   "text": "Mínimo de 30 dias"
+  },
+  {
+   "id": "n1_1",
+   "type": "text",
+   "x": 733,
+   "y": -882,
+   "width": 300,
+   "height": 74,
+   "text": "Avisar a pausa"
+  },
+  {
+   "id": "n1_2",
+   "type": "text",
+   "x": 733,
+   "y": -792,
+   "width": 300,
+   "height": 74,
+   "text": "Cortar gatilhos e notícias"
+  },
+  {
+   "id": "n1_3",
+   "type": "text",
+   "x": 733,
+   "y": -702,
+   "width": 300,
+   "height": 74,
+   "text": "Rotina: escrever, exercício, plano"
+  },
+  {
+   "id": "n1_4",
+   "type": "text",
+   "x": 733,
+   "y": -612,
+   "width": 300,
+   "height": 74,
+   "text": "Vontade de procurar: esperar 12 horas"
+  },
+  {
+   "id": "n1_5",
+   "type": "text",
+   "x": 733,
+   "y": -522,
+   "width": 300,
+   "height": 74,
+   "text": "Filhos ou trabalho: só o necessário"
+  },
+  {
+   "id": "g2",
+   "type": "group",
+   "x": 1080,
+   "y": -260,
+   "width": 340,
+   "height": 520,
+   "label": "Fase 2: decidir",
+   "color": "3"
+  },
+  {
+   "id": "n2_0",
+   "type": "text",
+   "x": 1100,
+   "y": -220,
+   "width": 300,
+   "height": 74,
+   "text": "Quero a pessoa ou a companhia?"
+  },
+  {
+   "id": "n2_1",
+   "type": "text",
+   "x": 1100,
+   "y": -130,
+   "width": 300,
+   "height": 74,
+   "text": "Por que acabou de verdade?"
+  },
+  {
+   "id": "n2_2",
+   "type": "text",
+   "x": 1100,
+   "y": -40,
+   "width": 300,
+   "height": 74,
+   "text": "Qual foi a minha parte?"
+  },
+  {
+   "id": "n2_3",
+   "type": "text",
+   "x": 1100,
+   "y": 50,
+   "width": 300,
+   "height": 74,
+   "text": "O que já mudou na prática?"
+  },
+  {
+   "id": "n2_4",
+   "type": "text",
+   "x": 1100,
+   "y": 140,
+   "width": 300,
+   "height": 74,
+   "text": "Aceito um não?"
+  },
+  {
+   "id": "g3",
+   "type": "group",
+   "x": 713,
+   "y": 447,
+   "width": 340,
+   "height": 520,
+   "label": "Fase 3: reaproximar",
+   "color": "4"
+  },
+  {
+   "id": "n3_0",
+   "type": "text",
+   "x": 733,
+   "y": 487,
+   "width": 300,
+   "height": 74,
+   "text": "Uma mensagem clara"
+  },
+  {
+   "id": "n3_1",
+   "type": "text",
+   "x": 733,
+   "y": 577,
+   "width": 300,
+   "height": 74,
+   "text": "Sem resposta em 14 dias é não"
+  },
+  {
+   "id": "n3_2",
+   "type": "text",
+   "x": 733,
+   "y": 667,
+   "width": 300,
+   "height": 74,
+   "text": "Ouvir antes de falar"
+  },
+  {
+   "id": "n3_3",
+   "type": "text",
+   "x": 733,
+   "y": 757,
+   "width": 300,
+   "height": 74,
+   "text": "Assumir sem justificar"
+  },
+  {
+   "id": "n3_4",
+   "type": "text",
+   "x": 733,
+   "y": 847,
+   "width": 300,
+   "height": 74,
+   "text": "Dizer o que quer e perguntar"
+  },
+  {
+   "id": "g4",
+   "type": "group",
+   "x": -170,
+   "y": 785,
+   "width": 340,
+   "height": 430,
+   "label": "Se voltarem",
+   "color": "5"
+  },
+  {
+   "id": "n4_0",
+   "type": "text",
+   "x": -150,
+   "y": 825,
+   "width": 300,
+   "height": 74,
+   "text": "Ir devagar"
+  },
+  {
+   "id": "n4_1",
+   "type": "text",
+   "x": -150,
+   "y": 915,
+   "width": 300,
+   "height": 74,
+   "text": "Novas regras concretas"
+  },
+  {
+   "id": "n4_2",
+   "type": "text",
+   "x": -150,
+   "y": 1005,
+   "width": 300,
+   "height": 74,
+   "text": "Tratar a causa"
+  },
+  {
+   "id": "n4_3",
+   "type": "text",
+   "x": -150,
+   "y": 1095,
+   "width": 300,
+   "height": 74,
+   "text": "Revisar em 90 dias"
+  },
+  {
+   "id": "g5",
+   "type": "group",
+   "x": -1053,
+   "y": 492,
+   "width": 340,
+   "height": 430,
+   "label": "Se não voltar",
+   "color": "6"
+  },
+  {
+   "id": "n5_0",
+   "type": "text",
+   "x": -1033,
+   "y": 532,
+   "width": 300,
+   "height": 74,
+   "text": "Mais 30 dias de rotina"
+  },
+  {
+   "id": "n5_1",
+   "type": "text",
+   "x": -1033,
+   "y": 622,
+   "width": 300,
+   "height": 74,
+   "text": "Listar o que aprendeu"
+  },
+  {
+   "id": "n5_2",
+   "type": "text",
+   "x": -1033,
+   "y": 712,
+   "width": 300,
+   "height": 74,
+   "text": "Parar de esperar"
+  },
+  {
+   "id": "n5_3",
+   "type": "text",
+   "x": -1033,
+   "y": 802,
+   "width": 300,
+   "height": 74,
+   "text": "Terapia se a dor não passar"
+  },
+  {
+   "id": "g6",
+   "type": "group",
+   "x": -1420,
+   "y": -260,
+   "width": 340,
+   "height": 520,
+   "label": "Reconhecer manipulação",
+   "color": "1"
+  },
+  {
+   "id": "n6_0",
+   "type": "text",
+   "x": -1400,
+   "y": -220,
+   "width": 300,
+   "height": 74,
+   "text": "Intimidade rápida e isolamento"
+  },
+  {
+   "id": "n6_1",
+   "type": "text",
+   "x": -1400,
+   "y": -130,
+   "width": 300,
+   "height": 74,
+   "text": "Gaslighting e culpa invertida"
+  },
+  {
+   "id": "n6_2",
+   "type": "text",
+   "x": -1400,
+   "y": -40,
+   "width": 300,
+   "height": 74,
+   "text": "Silêncio como castigo"
+  },
+  {
+   "id": "n6_3",
+   "type": "text",
+   "x": -1400,
+   "y": 50,
+   "width": 300,
+   "height": 74,
+   "text": "Volta quando você se recupera"
+  },
+  {
+   "id": "n6_4",
+   "type": "text",
+   "x": -1400,
+   "y": 140,
+   "width": 300,
+   "height": 74,
+   "text": "Padrão repetido, não episódio"
+  },
+  {
+   "id": "g7",
+   "type": "group",
+   "x": -1053,
+   "y": -967,
+   "width": 340,
+   "height": 520,
+   "label": "Fora do plano",
+   "color": "2"
+  },
+  {
+   "id": "n7_0",
+   "type": "text",
+   "x": -1033,
+   "y": -927,
+   "width": 300,
+   "height": 74,
+   "text": "Causar pânico ou ciúme"
+  },
+  {
+   "id": "n7_1",
+   "type": "text",
+   "x": -1033,
+   "y": -837,
+   "width": 300,
+   "height": 74,
+   "text": "Fingir bem-estar"
+  },
+  {
+   "id": "n7_2",
+   "type": "text",
+   "x": -1033,
+   "y": -747,
+   "width": 300,
+   "height": 74,
+   "text": "Pretexto e perfil falso"
+  },
+  {
+   "id": "n7_3",
+   "type": "text",
+   "x": -1033,
+   "y": -657,
+   "width": 300,
+   "height": 74,
+   "text": "Interferir na relação nova"
+  },
+  {
+   "id": "n7_4",
+   "type": "text",
+   "x": -1033,
+   "y": -567,
+   "width": 300,
+   "height": 74,
+   "text": "Tratar o não como obstáculo"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "centro",
+   "toNode": "g0",
+   "label": "Antes de começar"
+  },
+  {
+   "id": "e1",
+   "fromNode": "centro",
+   "toNode": "g1",
+   "label": "Fase 1: contato zero"
+  },
+  {
+   "id": "e2",
+   "fromNode": "centro",
+   "toNode": "g2",
+   "label": "Fase 2: decidir"
+  },
+  {
+   "id": "e3",
+   "fromNode": "centro",
+   "toNode": "g3",
+   "label": "Fase 3: reaproximar"
+  },
+  {
+   "id": "e4",
+   "fromNode": "centro",
+   "toNode": "g4",
+   "label": "Se voltarem"
+  },
+  {
+   "id": "e5",
+   "fromNode": "centro",
+   "toNode": "g5",
+   "label": "Se não voltar"
+  },
+  {
+   "id": "e6",
+   "fromNode": "centro",
+   "toNode": "g6",
+   "label": "Reconhecer manipulação"
+  },
+  {
+   "id": "e7",
+   "fromNode": "centro",
+   "toNode": "g7",
+   "label": "Fora do plano"
+  }
+ ]
+}

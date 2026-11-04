@@ -87,6 +87,8 @@ O detalhe está em [[cerebros_referencias/Reconquista_e_Manipulacao/notas_curso/
 
 ## Notas
 
+- [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo]]: passo a passo de contato zero e reaproximação
+- [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL]]: mapa mental dos dois acervos
 - [[cerebros_referencias/Reconquista_e_Manipulacao/notas_curso/01-reconquista-pt]]
 - [[cerebros_referencias/Reconquista_e_Manipulacao/notas_curso/02-voltar-e-manipulacao-pt]]
 - [[cerebros_referencias/Reconquista_e_Manipulacao/notas_curso/03-get-your-ex-back-en]]
