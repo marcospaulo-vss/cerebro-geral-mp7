@@ -1,0 +1,43 @@
+{
+ "curso": "Pregações do Pr. Raique Carmelo (YouTube)",
+ "especialista": "Pr. Raique Carmelo",
+ "canal_id": "@Getchurchtv",
+ "total_gb": 0,
+ "inicio_coleta": "2026-11-04 14:36:48",
+ "concluidos": [
+  111
+ ],
+ "historico": [
+  {
+   "id": 111,
+   "tag": "[RC-111]",
+   "titulo": "Deus de Promessas | Pr Raique Carmelo",
+   "fim": "2026-11-04 14:36:51",
+   "segundos": 3.9,
+   "palavras": 5039,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 29184,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-11-03-deus-de-promessas-jzszgc_ti2y.md",
+   "commit": ""
+  }
+ ],
+ "tentativas": {},
+ "falhas": {},
+ "revisar": [],
+ "pid": 55466,
+ "em_andamento": {
+  "msg_id": 111,
+  "tag": "[RC-111]",
+  "titulo": "Deus de Promessas | Pr Raique Carmelo",
+  "modulo": "2026",
+  "submodulo": "Get Church TV",
+  "size_mb": 0,
+  "inicio": "2026-11-04 14:36:48",
+  "etapa": "🚀 Sincronizando Git"
+ },
+ "pausa": null,
+ "fim": null,
+ "total_aulas": 111,
+ "total_horas": 101.26
+}
