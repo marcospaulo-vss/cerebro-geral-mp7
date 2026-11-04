@@ -99,7 +99,8 @@
   20,
   19,
   18,
-  17
+  17,
+  16
  ],
  "historico": [
   {
@@ -1335,6 +1336,19 @@
    "bytes_texto": 44979,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-12-24-deus-ouve-deus-ve-deus-faz-8f70wdlsmqy.md",
+   "commit": "5278bae"
+  },
+  {
+   "id": 16,
+   "tag": "[RC-016]",
+   "titulo": "Qual a Sua Frequência? | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:32:15",
+   "segundos": 4.8,
+   "palavras": 18577,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 106552,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-12-17-qual-a-sua-frequencia-99wr8108vgw.md",
    "commit": ""
   }
  ],
@@ -1343,13 +1357,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 17,
-  "tag": "[RC-017]",
-  "titulo": "Deus Ouve, Deus Vê, Deus Faz! | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 16,
+  "tag": "[RC-016]",
+  "titulo": "Qual a Sua Frequência? | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:31:52",
+  "inicio": "2026-11-04 15:32:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
