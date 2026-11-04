@@ -2,7 +2,7 @@
 """Cataloga as pregações do Pr. Raique Carmelo no canal Get Church TV.
 
 --titulos    : nome no título; grava varredura.json (roda uma vez, em primeiro plano).
---descricoes : confere a descrição dos demais vídeos; grava candidatos.json, que o processar.py incorpora.
+--descricoes : confere a descrição dos demais vídeos; grava candidatos.json, que o processar_raique.py incorpora.
 """
 import argparse, concurrent.futures as cf, json, os, re, subprocess, time
 from pathlib import Path

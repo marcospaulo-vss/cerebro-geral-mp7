@@ -1,7 +1,7 @@
 {
  "curso": "Pregações do Pr. Raique Carmelo (YouTube)",
  "especialista": "Pr. Raique Carmelo",
- "canal_id": "@Getchurchtv",
+ "canal_id": "",
  "total_gb": 0,
  "inicio_coleta": "2026-11-04 14:36:48",
  "concluidos": [
@@ -47,22 +47,31 @@
    "bytes_texto": 26952,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-10-20-ninguem-encontra-quem-deus-esconde-awb2pc9q5zy.md",
-   "commit": ""
+   "commit": "e0bc9cf"
   }
  ],
- "tentativas": {},
- "falhas": {},
+ "tentativas": {
+  "108": 1
+ },
+ "falhas": {
+  "108": {
+   "tag": "[RC-108]",
+   "titulo": "Quando Deus Te Esconde | Pr Raique Carmelo",
+   "url": "https://www.youtube.com/watch?v=m7W4W3z96Wo",
+   "tentativas": 1
+  }
+ },
  "revisar": [],
  "pid": 55466,
  "em_andamento": {
-  "msg_id": 109,
-  "tag": "[RC-109]",
-  "titulo": "Ninguém Encontra Quem Deus Esconde | Pr Raique Carmelo",
+  "msg_id": 107,
+  "tag": "[RC-107]",
+  "titulo": "O Caráter de Deus | Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:37:07",
-  "etapa": "🚀 Sincronizando Git"
+  "inicio": "2026-11-04 14:37:35",
+  "etapa": "📥 Baixando legenda"
  },
  "pausa": null,
  "fim": null,

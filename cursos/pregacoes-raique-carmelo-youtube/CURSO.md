@@ -26,6 +26,6 @@ Transcrições das pregações dele no canal [Get Church TV](https://www.youtube
 ## Comandos
 
 - Catalogar: `python3 -I cursos/pregacoes-raique-carmelo-youtube/varrer.py --titulos`, depois `--descricoes`.
-- Transcrever ou retomar: `python3 -I cursos/pregacoes-raique-carmelo-youtube/processar.py`.
+- Transcrever ou retomar: `python3 -I cursos/pregacoes-raique-carmelo-youtube/processar_raique.py`.
 - Painel: `python3 -I cursos/pregacoes-raique-carmelo-youtube/painel.py` e abrir http://localhost:8787.
 - Terminal: `python3 .claude/skills/transcritor-e-monitor-de-cursos/terminal_dashboard.py --curso pregacoes-raique-carmelo-youtube`.

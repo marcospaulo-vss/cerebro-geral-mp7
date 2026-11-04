@@ -261,7 +261,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     prog = ler(PROGRESSO, None) or {
         "curso": "Pregações do Pr. Raique Carmelo (YouTube)", "especialista": "Pr. Raique Carmelo",
-        "canal_id": "@Getchurchtv", "total_gb": 0, "inicio_coleta": agora(), "concluidos": [], "historico": [],
+        "canal_id": "", "total_gb": 0, "inicio_coleta": agora(), "concluidos": [], "historico": [],
         "tentativas": {}, "falhas": {}, "revisar": []}
     prog.update(pid=os.getpid(), em_andamento=None, pausa=None, fim=None)
     gravar(PROGRESSO, prog)
