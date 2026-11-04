@@ -17,13 +17,14 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "em_andamento": {
-    "msg_id": 11,
-    "tag": "[RM-011]",
-    "titulo": "HOW TO PULL THE RUG OUT FROM UNDER A MANIPULATOR | Marcos Lacerda",
-    "modulo": "Manipulação e abuso (PT)",
+    "msg_id": 12,
+    "tag": "[RM-012]",
+    "titulo": "NEVER RESTART A RELATIONSHIP THAT’S ALREADY OVER | Marcos Lacerda, Psychologist",
+    "modulo": "Vale a pena voltar (PT)",
     "submodulo": "Nós da Questão",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
