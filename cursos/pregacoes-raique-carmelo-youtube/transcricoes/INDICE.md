@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-48 de 111 transcritas (36.8 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+49 de 111 transcritas (37.8 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (48)
+## 2026 (49)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -66,3 +66,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-03-10 | [Submeter-se À Deus?](2026/2026-03-10-submeter-se-a-deus-idyxjeheyra.md) | 36:15 | [abrir](https://www.youtube.com/watch?v=iDYXjEHeYrA) |
 | 2026-03-03 | [Olhe Para O Alto](2026/2026-03-03-olhe-para-o-alto-bvdpwk9h_ta.md) | 41:15 | [abrir](https://www.youtube.com/watch?v=bvDPwk9H_tA) |
 | 2026-02-24 | [O Poder Do Servir](2026/2026-02-24-o-poder-do-servir-vulhpnhz_4o.md) | 51:05 | [abrir](https://www.youtube.com/watch?v=VuLhPnHZ_4o) |
+| 2026-02-17 | [Encerre Ciclos](2026/2026-02-17-encerre-ciclos-khlryzqg6ms.md) | 59:30 | [abrir](https://www.youtube.com/watch?v=khLRyzqG6Ms) |

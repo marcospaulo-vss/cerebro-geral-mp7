@@ -52,7 +52,8 @@
   67,
   66,
   65,
-  64
+  64,
+  63
  ],
  "historico": [
   {
@@ -677,6 +678,19 @@
    "bytes_texto": 32184,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-24-o-poder-do-servir-vulhpnhz_4o.md",
+   "commit": "5d8f8cc"
+  },
+  {
+   "id": 63,
+   "tag": "[RC-063]",
+   "titulo": "Encerre Ciclos | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:08:26",
+   "segundos": 4.5,
+   "palavras": 7072,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 41640,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-17-encerre-ciclos-khlryzqg6ms.md",
    "commit": ""
   }
  ],
@@ -685,13 +699,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 64,
-  "tag": "[RC-064]",
-  "titulo": "O Poder Do Servir | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+  "msg_id": 63,
+  "tag": "[RC-063]",
+  "titulo": "Encerre Ciclos | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:08:03",
+  "inicio": "2026-11-04 15:08:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
