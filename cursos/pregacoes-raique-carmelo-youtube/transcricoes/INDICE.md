@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-93 de 111 transcritas (80.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+94 de 111 transcritas (81.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (40)
+## 2025 (41)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -116,3 +116,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-21 | [Deus Investe Em Propósito](2025/2025-01-21-deus-investe-em-proposito-armodf9yrlu.md) | 48:08 | [abrir](https://www.youtube.com/watch?v=ArMODF9yRLU) |
 | 2025-01-14 | [O Deus Que Revela Caminhos](2025/2025-01-14-o-deus-que-revela-caminhos-asbey9b3agc.md) | 1:02:29 | [abrir](https://www.youtube.com/watch?v=aSBEy9B3agc) |
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
+| 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
