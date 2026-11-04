@@ -7,7 +7,7 @@ atualizado: 2026-11-04
 
 Junta os 150 vídeos: [[cerebros_referencias/Lei_do_Silencio/PERFIL_E_FRAMEWORKS|lei do silêncio]] (LS) e [[cerebros_referencias/Reconquista_e_Manipulacao/PERFIL_E_FRAMEWORKS|reconquista]] (RM). Mapa: [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL]].
 
-**Regra do guia:** tudo aqui pode ser feito às claras. Técnica que só funciona se o outro não souber ficou de fora ([lista no fim](#o-que-ficou-de-fora)).
+**Regra do guia:** tudo aqui pode ser feito às claras. Técnica que só funciona se o outro não souber ficou de fora ([[#O que ficou de fora|lista no fim]]).
 
 **Sem garantia:** nenhum vídeo tem dado de quantas pessoas voltam. Os prazos abaixo são escolhas práticas, não ciência.
 
@@ -19,7 +19,7 @@ Não procure a pessoa se:
 - Ela pediu para você não procurar. O pedido vale até ela mudar de ideia por conta própria.
 - Ela está em outra relação. Não interfira.
 
-Nesses casos, faça só as fases 1 e 2 e vá direto para o [encerramento](#se-nao-voltar).
+Nesses casos, faça só as fases 1 e 2 e vá direto para o [[#Se não voltar|encerramento]].
 
 ## Fase 1: contato zero (mínimo de 30 dias)
 
@@ -86,7 +86,7 @@ Responda por escrito:
 6. **Histórico:** é a primeira volta ou mais uma repetição?
 7. **Conselho:** o que eu diria a um amigo nessa situação? (RM-041)
 
-**Só siga se** conseguir explicar a causa, mostrar uma mudança real e aceitar um não. Caso contrário, vá para o [encerramento](#se-nao-voltar).
+**Só siga se** conseguir explicar a causa, mostrar uma mudança real e aceitar um não. Caso contrário, vá para o [[#Se não voltar|encerramento]].
 
 ## Fase 3: reaproximação
 
