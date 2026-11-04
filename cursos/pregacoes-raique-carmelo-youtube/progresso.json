@@ -111,7 +111,8 @@
   8,
   7,
   6,
-  5
+  5,
+  4
  ],
  "historico": [
   {
@@ -1503,6 +1504,19 @@
    "bytes_texto": 78530,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-05-deus-vai-fazer-mais-do-que-voce-imagina-ej048-jomfy.md",
+   "commit": "222d7c7"
+  },
+  {
+   "id": 4,
+   "tag": "[RC-004]",
+   "titulo": "DEUS É TUDO QUE VOCÊ PRECISA | PR. RAIQUE CARMELO | VALESCA MAYSSA | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:35:45",
+   "segundos": 4.6,
+   "palavras": 11596,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 66477,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-02-deus-e-tudo-que-voce-precisa-fix9bg-1vo0.md",
    "commit": ""
   }
  ],
@@ -1511,13 +1525,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 5,
-  "tag": "[RC-005]",
-  "titulo": "DEUS VAI FAZER MAIS DO QUE VOCÊ IMAGINA | RAIQUE CARMELO",
+  "msg_id": 4,
+  "tag": "[RC-004]",
+  "titulo": "DEUS É TUDO QUE VOCÊ PRECISA | PR. RAIQUE CARMELO | VALESCA MAYSSA | GET CHURCH FLORIPA",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:35:23",
+  "inicio": "2026-11-04 15:35:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
