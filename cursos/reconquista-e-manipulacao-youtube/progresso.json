@@ -59,14 +59,15 @@
     50,
     51,
     52,
-    53
+    53,
+    54
   ],
   "em_andamento": {
-    "msg_id": 53,
-    "tag": "[RM-053]",
-    "titulo": "5 TRUQUES para RECONQUISTAR sem correr atrás",
-    "modulo": "Reconquista (PT)",
-    "submodulo": "Reconquiste o Amor - R3LOVE",
+    "msg_id": 54,
+    "tag": "[RM-054]",
+    "titulo": "Psychologist Reveals: How to Get Close to an Avoidant Partner",
+    "modulo": "Psicologia do término (EN)",
+    "submodulo": "Dr Ruth Ann Harpur",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
