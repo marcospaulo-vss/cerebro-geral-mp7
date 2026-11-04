@@ -58,14 +58,6 @@
     49,
     50
   ],
-  "em_andamento": {
-    "msg_id": 50,
-    "tag": "[LS-50]",
-    "titulo": "Contato zero não vai fazer ex voltar— faça isso…",
-    "modulo": "Críticas ao contato zero",
-    "submodulo": "André Camboim",
-    "size_mb": 0,
-    "etapa": "🚀 Sincronizando Git"
-  },
+  "em_andamento": null,
   "falhas": []
 }
