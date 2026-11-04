@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-162 de 163 transcritas (147.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+163 de 163 transcritas (148.2 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -102,7 +102,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-06 | 🔎 [PODGET](2026/2026-01-06-podget-9agnnt-eepi.md) | 1:18:35 | [abrir](https://www.youtube.com/watch?v=9agnnT-eEPI) |
 | 2026-01-06 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md) | 40:50 | [abrir](https://www.youtube.com/watch?v=SD_vIH5b2Ls) |
 
-## 2025 (62)
+## 2025 (63)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -140,6 +140,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-10-14 | [Descobri O Que Preenche O Vazio](2025/2025-10-14-descobri-o-que-preenche-o-vazio-tjsbawahzm4.md) | 47:55 | [abrir](https://www.youtube.com/watch?v=tJsBAwahzM4) |
 | 2025-10-14 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-10-14-segunda-abundante-vgnaqzarawa.md) | 40:55 | [abrir](https://www.youtube.com/watch?v=vGnaqzarAwA) |
 | 2025-10-07 | [Frutos do Destino](2025/2025-10-07-frutos-do-destino-53brpgb6o38.md) | 51:10 | [abrir](https://www.youtube.com/watch?v=53BrPGB6o38) |
+| 2025-10-07 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-10-07-segunda-abundante-fs_exlxft6o.md) | 42:59 | [abrir](https://www.youtube.com/watch?v=Fs_eXlxfT6o) |
 | 2025-09-30 | [PROMESSA INESQUECÍVEIS](2025/2025-09-30-promessa-inesqueciveis-epcy7mr5d_i.md) | 1:00:20 | [abrir](https://www.youtube.com/watch?v=EpcY7mR5D_I) |
 | 2025-09-23 | [O Pouco É Suficiente Para Deus](2025/2025-09-23-o-pouco-e-suficiente-para-deus-ee6tjlil4ww.md) | 58:50 | [abrir](https://www.youtube.com/watch?v=eE6tJLIL4Ww) |
 | 2025-09-16 | [NÃO OLHE](2025/2025-09-16-nao-olhe-o_xw1tjzu3o.md) | 49:10 | [abrir](https://www.youtube.com/watch?v=o_xw1TJZU3o) |
