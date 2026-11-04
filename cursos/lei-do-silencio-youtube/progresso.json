@@ -41,14 +41,15 @@
     32,
     33,
     34,
-    35
+    35,
+    36
   ],
   "em_andamento": {
-    "msg_id": 35,
-    "tag": "[LS-35]",
-    "titulo": "Por que o seu silêncio é tão poderoso e faz ele(a) voltar para você?",
-    "modulo": "Reconquista e contato zero",
-    "submodulo": "Luciano Castro",
+    "msg_id": 36,
+    "tag": "[LS-36]",
+    "titulo": "PORQUE O SILÊNCIO DO OUTRO LHE ENLOUQUECE - E COMO AGIR | Marcos Lacerda, psicólogo",
+    "modulo": "O poder do silêncio",
+    "submodulo": "Nós da Questão",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
