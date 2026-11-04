@@ -70,14 +70,15 @@
     61,
     62,
     63,
-    64
+    64,
+    65
   ],
   "em_andamento": {
-    "msg_id": 64,
-    "tag": "[RM-064]",
-    "titulo": "Give Me 15 Minutes and See How to Make Someone Come Back to You",
-    "modulo": "Reconquista (PT)",
-    "submodulo": "Alexander Voger",
+    "msg_id": 65,
+    "tag": "[RM-065]",
+    "titulo": "STOP the narcissist from HOOVERING you",
+    "modulo": "Manipulação e hoovering (EN)",
+    "submodulo": "DoctorRamani",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
