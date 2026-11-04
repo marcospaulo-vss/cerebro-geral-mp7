@@ -8,14 +8,15 @@
   "inicio_coleta": "2026-11-04 12:28:00",
   "concluidos": [
     1,
-    2
+    2,
+    3
   ],
   "em_andamento": {
-    "msg_id": 2,
-    "tag": "[RM-002]",
-    "titulo": "How to Get Over The End of a Relationship | Antonio Pascual-Leone | TEDxUniversityofWindsor",
+    "msg_id": 3,
+    "tag": "[RM-003]",
+    "titulo": "Why Avoidant and Anxious Partners Find It Hard to Split Up",
     "modulo": "Psicologia do término (EN)",
-    "submodulo": "TEDx Talks",
+    "submodulo": "The School of Life",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
