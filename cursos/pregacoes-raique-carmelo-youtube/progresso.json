@@ -110,7 +110,8 @@
   9,
   8,
   7,
-  6
+  6,
+  5
  ],
  "historico": [
   {
@@ -1489,6 +1490,19 @@
    "bytes_texto": 25656,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-09-movendo-se-para-o-novo-zhsmvoua0s.md",
+   "commit": "f6e58c5"
+  },
+  {
+   "id": 5,
+   "tag": "[RC-005]",
+   "titulo": "DEUS VAI FAZER MAIS DO QUE VOCÊ IMAGINA | RAIQUE CARMELO",
+   "fim": "2026-11-04 15:35:28",
+   "segundos": 4.9,
+   "palavras": 13299,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 78530,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-05-deus-vai-fazer-mais-do-que-voce-imagina-ej048-jomfy.md",
    "commit": ""
   }
  ],
@@ -1497,13 +1511,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 6,
-  "tag": "[RC-006]",
-  "titulo": "MOVENDO-SE PARA O NOVO | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
+  "msg_id": 5,
+  "tag": "[RC-005]",
+  "titulo": "DEUS VAI FAZER MAIS DO QUE VOCÊ IMAGINA | RAIQUE CARMELO",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:35:05",
+  "inicio": "2026-11-04 15:35:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
