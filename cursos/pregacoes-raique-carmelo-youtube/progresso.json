@@ -20,7 +20,8 @@
   99,
   98,
   97,
-  96
+  96,
+  95
  ],
  "historico": [
   {
@@ -229,6 +230,19 @@
    "bytes_texto": 31614,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md",
+   "commit": "cdea4fc"
+  },
+  {
+   "id": 95,
+   "tag": "[RC-095]",
+   "titulo": "Tabernáculo de Moisés - pt 03| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 14:58:55",
+   "segundos": 5.1,
+   "palavras": 4406,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 26026,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md",
    "commit": ""
   }
  ],
@@ -237,13 +251,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 96,
-  "tag": "[RC-096]",
-  "titulo": "Tabernáculo de Moisés - pt 04| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 95,
+  "tag": "[RC-095]",
+  "titulo": "Tabernáculo de Moisés - pt 03| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:58:32",
+  "inicio": "2026-11-04 14:58:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

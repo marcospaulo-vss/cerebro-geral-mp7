@@ -5,16 +5,16 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-16 de 111 transcritas (11.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+17 de 111 transcritas (12.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
 
 - **Escolhido Antes de Estar Pronto pt.01**: [1](2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md) · [2](2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md)
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
-- **Tabernáculo de Moisés**: [1](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [2](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
+- **Tabernáculo de Moisés**: [1](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [2](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [3](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (16)
+## 2026 (17)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -34,3 +34,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-08-11 | [Mantenha o Sonho Vivo](2026/2026-08-11-mantenha-o-sonho-vivo-e9hliijbmec.md) | 29:00 | [abrir](https://www.youtube.com/watch?v=E9HLiijBMec) |
 | 2026-07-28 | [Tabernáculo de Moisés - pt 05](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md) | 54:49 | [abrir](https://www.youtube.com/watch?v=jYjW9XKf0QI) |
 | 2026-07-21 | [Tabernáculo de Moisés - pt 04](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) | 41:29 | [abrir](https://www.youtube.com/watch?v=rFSX6Bz4vWw) |
+| 2026-07-14 | [Tabernáculo de Moisés - pt 03](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) | 34:34 | [abrir](https://www.youtube.com/watch?v=gSCTgS8MCB8) |
