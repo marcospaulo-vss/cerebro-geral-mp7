@@ -112,7 +112,8 @@
   7,
   6,
   5,
-  4
+  4,
+  3
  ],
  "historico": [
   {
@@ -1517,6 +1518,19 @@
    "bytes_texto": 66477,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-04-02-deus-e-tudo-que-voce-precisa-fix9bg-1vo0.md",
+   "commit": "f2b85b7"
+  },
+  {
+   "id": 3,
+   "tag": "[RC-003]",
+   "titulo": "A RESPOSTA ESTÁ DENTRO DE VOCÊ | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:36:03",
+   "segundos": 4.6,
+   "palavras": 5108,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 30140,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-03-26-a-resposta-esta-dentro-de-voce-snl20neuhyq.md",
    "commit": ""
   }
  ],
@@ -1525,13 +1539,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 4,
-  "tag": "[RC-004]",
-  "titulo": "DEUS É TUDO QUE VOCÊ PRECISA | PR. RAIQUE CARMELO | VALESCA MAYSSA | GET CHURCH FLORIPA",
+  "msg_id": 3,
+  "tag": "[RC-003]",
+  "titulo": "A RESPOSTA ESTÁ DENTRO DE VOCÊ | PR. RAIQUE CARMELO | GET CHURCH FLORIPA",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:35:41",
+  "inicio": "2026-11-04 15:35:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
