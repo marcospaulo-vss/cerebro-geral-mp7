@@ -30,3 +30,9 @@ Regra do Marcos Paulo (29/10/2026): toda arte, doc ou arquivo que não for usado
 **Mac (`~/Downloads/APAGAR-pb/arquivos-locais/`):** exports de lead e bases de 26 e 27/10, a planilha antiga em xlsx, o doc de revisão da recuperação de 27/10 (html e pdf), a estratégia de recuperação em md, uma cópia solta de `pb_rec_grupo_esp.jpg` e o export antigo da planilha de leads.
 
 **Planilha de mensageria (29/10, 10h):** as 7 abas antigas (GRUPO (ANTIGA), API (ANTIGA), EMAIL, EMAIIL, SMS, CAMPANHAS_CONFIG e LINK, as duas últimas sobras do seminário de setembro) foram copiadas para a planilha [APAGAR · abas antigas da planilha de mensageria do PB (29-10)](https://docs.google.com/spreadsheets/d/1f3_z0ZDsbsOAeRmOHooZZPCXt3w6GXfdqkJGvDaP8uU/edit), na pasta APAGAR, e tiradas da planilha do PB. Nenhuma aba atual puxava dado delas.
+
+## 04/11/2026 · para mover à mão (o acesso do conector não move arquivos do Marcos Paulo)
+
+Para `01 · Aquecimento / Grupo`: pasta `Contagem · 06 a 08-11` (1Ef25KW4kqi7fhf2Gf7gBkz5W3yWHZUSX), doc do Modelo 2 da Live 4 (1szAXk6e38a-0u8AUHBZ7WrEnP_fiw3x4RnMBchgsDwA) e arte `pb_gr_live4_ultima` (1hvCjv7U2DWEPbZYK93dW7HyINc64h5VW).
+
+Para APAGAR (1GVC5BpnLuuaiKeUreE5f0LNns3-k-UNd): Modelos 1 e 3 da Live 4 (1Jt6GsQJRbGqVK0CXXkaoiMPfqNyO3cHBNuCuF36dQLs, 1Hyz1cMe7Qt2WZy7k3c1I0yybxFybIIBUn5BR5GTo97M), pasta vazia Artes (1EW9JasiqACahgFLJzBivQAfEbLbqSyX_), documentos antigos L4-2, L4-3, L4-5 e L4-6 (1NgxLuC_kXRYJOqtenBGJyEkVqJojme90JbRwKh-DHbM, 1dWIjMUQmRDII0lKqd_ihUCz45dXupZfubW64tsebJco, 1pPeo_GAGE-S-nZRXUpEJkZZz9cEY0SmN8m4qgI6V2SM, 1E7aMbBf7QbrP1GaXybogJEHFK-jrpR3IQ-S0V6G8ihY).
