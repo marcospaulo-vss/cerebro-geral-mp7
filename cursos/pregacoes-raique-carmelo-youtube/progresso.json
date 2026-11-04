@@ -89,7 +89,8 @@
   30,
   29,
   28,
-  27
+  27,
+  26
  ],
  "historico": [
   {
@@ -1195,6 +1196,19 @@
    "bytes_texto": 44996,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-05-27-lembre-o-que-deus-fez-27q8o6ojodg.md",
+   "commit": "0c84722"
+  },
+  {
+   "id": 26,
+   "tag": "[RC-026]",
+   "titulo": "AMOR PERFEITO | Pr. Raique Carmelo | SEGUNDA ABUNDANTE | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:29:18",
+   "segundos": 4.7,
+   "palavras": 6724,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 39505,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-05-20-amor-perfeito-ykws54fon1e.md",
    "commit": ""
   }
  ],
@@ -1203,13 +1217,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 27,
-  "tag": "[RC-027]",
-  "titulo": "Lembre O Que Deus Fez | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 26,
+  "tag": "[RC-026]",
+  "titulo": "AMOR PERFEITO | Pr. Raique Carmelo | SEGUNDA ABUNDANTE | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:28:54",
+  "inicio": "2026-11-04 15:29:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
