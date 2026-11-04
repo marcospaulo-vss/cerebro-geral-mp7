@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-105 de 111 transcritas (93.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+106 de 111 transcritas (94.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -118,7 +118,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
 | 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
 
-## 2024 (11)
+## 2024 (12)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -133,3 +133,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2024-04-30 | [VENCENDO OS GIGANTES](2024/2024-04-30-vencendo-os-gigantes-dzfqzgcym4m.md) | 50:37 | [abrir](https://www.youtube.com/watch?v=DZfQZgcYM4M) |
 | 2024-04-23 | [VENCENDO GIGANTES](2024/2024-04-23-vencendo-gigantes-iha5bv3mgr8.md) | 1:06:42 | [abrir](https://www.youtube.com/watch?v=ihA5bV3Mgr8) |
 | 2024-04-16 | [VENCENDO GIGANTES](2024/2024-04-16-vencendo-gigantes-p61bgvp258k.md) | 53:32 | [abrir](https://www.youtube.com/watch?v=P61BGVP258k) |
+| 2024-04-09 | [MOVENDO-SE PARA O NOVO](2024/2024-04-09-movendo-se-para-o-novo-zhsmvoua0s.md) | 37:18 | [abrir](https://www.youtube.com/watch?v=_zHSmVoUa0s) |
