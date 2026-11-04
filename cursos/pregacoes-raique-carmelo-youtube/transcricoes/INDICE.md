@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-128 de 128 transcritas (115.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+129 de 130 transcritas (116.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (70)
+## 2026 (71)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -66,6 +66,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-05-27 | 🔎 [TERÇA ABUNDANTE](2026/2026-05-27-terca-abundante-q-da-jk8dek.md) | 55:20 | [abrir](https://www.youtube.com/watch?v=Q-dA-jk8DEk) |
 | 2026-05-26 | [Erga Seus Olhos](2026/2026-05-26-erga-seus-olhos-fd6tdxuj_zo.md) | 37:55 | [abrir](https://www.youtube.com/watch?v=FD6TDxUJ_Zo) |
 | 2026-05-20 | [VOCÊ NÃO É DESCARTÁVEL](2026/2026-05-20-voce-nao-e-descartavel-gcr8u7xm3zi.md) | 1:02:10 | [abrir](https://www.youtube.com/watch?v=gCR8U7xM3ZI) |
+| 2026-05-20 | 🔎 [TERÇA ABUNDANTE](2026/2026-05-20-terca-abundante-jybiolzqnls.md) | 45:10 | [abrir](https://www.youtube.com/watch?v=JYBiOLZqNLs) |
 | 2026-05-19 | [MANASSES X EFRAIM](2026/2026-05-19-manasses-x-efraim-jpig-u4eqbw.md) | 56:20 | [abrir](https://www.youtube.com/watch?v=JPIG-U4EQBw) |
 | 2026-05-12 | [O Sonhador-Mor](2026/2026-05-12-o-sonhador-mor-vvirep2zaea.md) | 42:40 | [abrir](https://www.youtube.com/watch?v=VvIRep2zaEA) |
 | 2026-05-05 | [Não Faça De Qualquer Jeito](2026/2026-05-05-nao-faca-de-qualquer-jeito-titugxysnfg.md) | 43:35 | [abrir](https://www.youtube.com/watch?v=TiTUGXYSnfg) |
