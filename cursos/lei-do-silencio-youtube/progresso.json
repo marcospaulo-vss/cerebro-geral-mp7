@@ -23,14 +23,15 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
   "em_andamento": {
-    "msg_id": 17,
-    "tag": "[LS-17]",
-    "titulo": "A DURA Verdade sobre o que Acontece com a Pessoa Depois que te Abandona",
-    "modulo": "Superar e desapegar",
-    "submodulo": "Legado Estoico",
+    "msg_id": 18,
+    "tag": "[LS-18]",
+    "titulo": "Faça Falta Na Prática - A Regra do Contato Zero",
+    "modulo": "Reconquista e contato zero",
+    "submodulo": "Alexander Voger",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
