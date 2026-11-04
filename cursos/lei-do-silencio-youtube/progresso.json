@@ -7,14 +7,15 @@
   "total_gb": 0,
   "inicio_coleta": "2026-11-04 10:07:20",
   "concluidos": [
-    1
+    1,
+    2
   ],
   "em_andamento": {
-    "msg_id": 1,
-    "tag": "[LS-01]",
-    "titulo": "O que acontece quando você NÃO LIGA, NÃO VAI ATRÁS E SOME?",
-    "modulo": "Reconquista e contato zero",
-    "submodulo": "Reconquiste o Amor - R3LOVE",
+    "msg_id": 2,
+    "tag": "[LS-02]",
+    "titulo": "5 Lições de Como se DESLIGAR EMOCIONALMENTE de Alguém - Estoicismo de Marco Aurélio -Lições Estóicas",
+    "modulo": "Superar e desapegar",
+    "submodulo": "Lições Estóicas",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
