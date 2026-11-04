@@ -45,14 +45,15 @@
     36,
     37,
     38,
-    39
+    39,
+    40
   ],
   "em_andamento": {
-    "msg_id": 39,
-    "tag": "[RM-039]",
-    "titulo": "7 Signs of Emotional Manipulation",
-    "modulo": "Manipulação e abuso (PT)",
-    "submodulo": "Cantinho da Psicóloga",
+    "msg_id": 40,
+    "tag": "[RM-040]",
+    "titulo": "Psychologist On Why The Initiator Of The Breakup Comes Back & If Reconnection Makes Sense",
+    "modulo": "Psicologia do término (EN)",
+    "submodulo": "Dr. Maika Steinborn",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
