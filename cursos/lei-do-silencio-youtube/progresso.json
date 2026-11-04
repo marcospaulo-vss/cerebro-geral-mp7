@@ -24,14 +24,15 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
   "em_andamento": {
-    "msg_id": 18,
-    "tag": "[LS-18]",
-    "titulo": "Faça Falta Na Prática - A Regra do Contato Zero",
-    "modulo": "Reconquista e contato zero",
-    "submodulo": "Alexander Voger",
+    "msg_id": 19,
+    "tag": "[LS-19]",
+    "titulo": "O QUE FAZER QUANDO O OUTRO SE CALA | Marcos Lacerda, psicólogo",
+    "modulo": "O poder do silêncio",
+    "submodulo": "Nós da Questão",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
