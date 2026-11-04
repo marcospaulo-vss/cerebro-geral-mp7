@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-131 de 131 transcritas (117.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+132 de 132 transcritas (118.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (73)
+## 2026 (74)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -72,6 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-05-12 | [O Sonhador-Mor](2026/2026-05-12-o-sonhador-mor-vvirep2zaea.md) | 42:40 | [abrir](https://www.youtube.com/watch?v=VvIRep2zaEA) |
 | 2026-05-12 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-05-12-segunda-abundante-w1ue9a3dpko.md) | 48:15 | [abrir](https://www.youtube.com/watch?v=w1ue9A3Dpko) |
 | 2026-05-05 | [Não Faça De Qualquer Jeito](2026/2026-05-05-nao-faca-de-qualquer-jeito-titugxysnfg.md) | 43:35 | [abrir](https://www.youtube.com/watch?v=TiTUGXYSnfg) |
+| 2026-05-05 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-05-05-segunda-abundante-m06szv4gdp4.md) | 42:04 | [abrir](https://www.youtube.com/watch?v=M06SZv4gdp4) |
 | 2026-05-01 | [Por que Deus rejeitou Saul, mas não Davi? (A resposta vai te chocar)](2026/2026-05-01-por-que-deus-rejeitou-saul-mas-nao-davi-a-resposta-vai-te-ch-s6sovnxgysa.md) | 56:55 | [abrir](https://www.youtube.com/watch?v=s6SOvnxGySA) |
 | 2026-04-30 | [POR QUE VOCÊ ESTÁ PARADO? DEUS JÁ LIBEROU A PALAVRA!](2026/2026-04-30-por-que-voce-esta-parado-deus-ja-liberou-a-palavra-ggexki6nsve.md) | 1:01:26 | [abrir](https://www.youtube.com/watch?v=GGExkI6nSVE) |
 | 2026-04-24 | [O DIA QUE DEUS SECOU O RIBEIRO (E MUDOU TUDO NA MINHA VIDA)](2026/2026-04-24-o-dia-que-deus-secou-o-ribeiro-e-mudou-tudo-na-minha-vida-iy7c7m6xnhg.md) | 1:02:02 | [abrir](https://www.youtube.com/watch?v=IY7C7M6xNHg) |
