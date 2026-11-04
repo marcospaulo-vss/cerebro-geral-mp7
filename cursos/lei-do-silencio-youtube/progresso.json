@@ -50,14 +50,15 @@
     41,
     42,
     43,
-    44
+    44,
+    45
   ],
   "em_andamento": {
-    "msg_id": 44,
-    "tag": "[LS-44]",
-    "titulo": "Contato Zero Funciona? O Que Ninguém Explica Antes de Você Bloquear",
+    "msg_id": 45,
+    "tag": "[LS-45]",
+    "titulo": "Não faça o contato zero. Estão MENTINDO para você.",
     "modulo": "Críticas ao contato zero",
-    "submodulo": "Thomas Schultz",
+    "submodulo": "Caroline Lemos | Reconquista ",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
