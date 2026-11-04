@@ -40,7 +40,8 @@
   79,
   78,
   77,
-  76
+  76,
+  74
  ],
  "historico": [
   {
@@ -509,6 +510,19 @@
    "bytes_texto": 44429,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-30-por-que-voce-esta-parado-deus-ja-liberou-a-palavra-ggexki6nsve.md",
+   "commit": "dda02cd"
+  },
+  {
+   "id": 74,
+   "tag": "[RC-074]",
+   "titulo": "O DIA QUE DEUS SECOU O RIBEIRO (E MUDOU TUDO NA MINHA VIDA) | Raique Carmelo",
+   "fim": "2026-11-04 15:04:48",
+   "segundos": 4.2,
+   "palavras": 7412,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 43533,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-24-o-dia-que-deus-secou-o-ribeiro-e-mudou-tudo-na-minha-vida-iy7c7m6xnhg.md",
    "commit": ""
   }
  ],
@@ -517,13 +531,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 76,
-  "tag": "[RC-076]",
-  "titulo": "POR QUE VOCÊ ESTÁ PARADO? DEUS JÁ LIBEROU A PALAVRA! | Raique Carmelo",
+  "msg_id": 74,
+  "tag": "[RC-074]",
+  "titulo": "O DIA QUE DEUS SECOU O RIBEIRO (E MUDOU TUDO NA MINHA VIDA) | Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:04:26",
+  "inicio": "2026-11-04 15:04:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
