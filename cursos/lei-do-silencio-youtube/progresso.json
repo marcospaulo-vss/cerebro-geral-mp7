@@ -49,14 +49,15 @@
     40,
     41,
     42,
-    43
+    43,
+    44
   ],
   "em_andamento": {
-    "msg_id": 43,
-    "tag": "[LS-43]",
-    "titulo": "ISSO faz ELA VOLTAR depois do NÃO-CONTATO",
-    "modulo": "Reconquista e contato zero",
-    "submodulo": "Daniel Alfem",
+    "msg_id": 44,
+    "tag": "[LS-44]",
+    "titulo": "Contato Zero Funciona? O Que Ninguém Explica Antes de Você Bloquear",
+    "modulo": "Críticas ao contato zero",
+    "submodulo": "Thomas Schultz",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
