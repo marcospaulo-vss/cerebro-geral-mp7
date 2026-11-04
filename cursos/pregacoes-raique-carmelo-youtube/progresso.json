@@ -139,7 +139,8 @@
   132,
   133,
   134,
-  135
+  135,
+  136
  ],
  "historico": [
   {
@@ -1895,6 +1896,19 @@
    "bytes_texto": 11531,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-03-03-segunda-abundante-89gexxy2uiy.md",
+   "commit": "fa9cebf"
+  },
+  {
+   "id": 136,
+   "tag": "[RC-136]",
+   "titulo": "PODGET | EP #22 | Felipe Alves | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 16:19:09",
+   "segundos": 4.9,
+   "palavras": 13120,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 71707,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-03-podget-idbapmmegoa.md",
    "commit": ""
   }
  ],
@@ -1903,17 +1917,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 135,
-  "tag": "[RC-135]",
-  "titulo": "SEGUNDA ABUNDANTE | @GetWorship | Ao Vivo Na Get Church Floripa",
+  "msg_id": 136,
+  "tag": "[RC-136]",
+  "titulo": "PODGET | EP #22 | Felipe Alves | GET CHURCH FLORIPA",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:16:17",
+  "inicio": "2026-11-04 16:19:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 135,
- "total_horas": 119.95
+ "total_aulas": 136,
+ "total_horas": 121.1
 }
