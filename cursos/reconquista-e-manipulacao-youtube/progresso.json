@@ -15,14 +15,15 @@
     6,
     7,
     8,
-    9
+    9,
+    10
   ],
   "em_andamento": {
-    "msg_id": 9,
-    "tag": "[RM-009]",
-    "titulo": "The Secret of Successful Relationships:  Rupture and Repair",
-    "modulo": "Psicologia do término (EN)",
-    "submodulo": "The School of Life",
+    "msg_id": 10,
+    "tag": "[RM-010]",
+    "titulo": "How to get your ex back when they don’t have feelings for you",
+    "modulo": "Get your ex back (EN)",
+    "submodulo": "Brad Browning",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
