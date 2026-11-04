@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-151 de 158 transcritas (137.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+152 de 159 transcritas (138.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -102,7 +102,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-06 | 🔎 [PODGET](2026/2026-01-06-podget-9agnnt-eepi.md) | 1:18:35 | [abrir](https://www.youtube.com/watch?v=9agnnT-eEPI) |
 | 2026-01-06 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md) | 40:50 | [abrir](https://www.youtube.com/watch?v=SD_vIH5b2Ls) |
 
-## 2025 (51)
+## 2025 (52)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -123,6 +123,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-11-25 | 🔎 [PODGET](2025/2025-11-25-podget-un0ttaximqq.md) | 1:21:30 | [abrir](https://www.youtube.com/watch?v=uN0TTAXIMqQ) |
 | 2025-11-25 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-11-25-segunda-abundante-xai22nfqhbk.md) | 57:45 | [abrir](https://www.youtube.com/watch?v=xai22nFqHbk) |
 | 2025-11-18 | [Não Tenho Nada](2025/2025-11-18-nao-tenho-nada-lnunj1n1aee.md) | 48:00 | [abrir](https://www.youtube.com/watch?v=LnuNj1N1aeE) |
+| 2025-11-18 | 🔎 [PODGET](2025/2025-11-18-podget-woi7f1of3oy.md) | 1:16:25 | [abrir](https://www.youtube.com/watch?v=woI7F1Of3OY) |
 | 2025-11-11 | [A Culpa É De Deus](2025/2025-11-11-a-culpa-e-de-deus-pccqvqbmaoe.md) | 43:10 | [abrir](https://www.youtube.com/watch?v=PccQVQBMAoE) |
 | 2025-11-04 | [Sonhar Gera Evolução](2025/2025-11-04-sonhar-gera-evolucao-pdy85juxqhy.md) | 47:25 | [abrir](https://www.youtube.com/watch?v=PDy85JUXQhY) |
 | 2025-10-28 | [Renove Sua Visão](2025/2025-10-28-renove-sua-visao-03vvyskb7j4.md) | 51:15 | [abrir](https://www.youtube.com/watch?v=03vvYsKb7J4) |
