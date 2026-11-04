@@ -21,14 +21,15 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "em_andamento": {
-    "msg_id": 15,
-    "tag": "[LS-15]",
-    "titulo": "COMO SUPERAR O FIM DE UM RELACIONAMENTO | REFLEXÕES SOBRE O DESAPEGO EMOCIONAL (CARL JUNG)",
-    "modulo": "Superar e desapegar",
-    "submodulo": "Emocional Sem Barreiras",
+    "msg_id": 16,
+    "tag": "[LS-16]",
+    "titulo": "Se Alguém Se Afastar e Te Ignorar, Faça Isso! (5 Coisas Que Funcionam)",
+    "modulo": "Reconquista e contato zero",
+    "submodulo": "Alexander Voger",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
