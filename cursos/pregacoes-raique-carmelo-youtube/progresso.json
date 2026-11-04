@@ -131,7 +131,8 @@
   124,
   125,
   126,
-  127
+  127,
+  128
  ],
  "historico": [
   {
@@ -1783,6 +1784,19 @@
    "bytes_texto": 16922,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-16-segunda-abundante-1captm-tbak.md",
+   "commit": "51ce5c5"
+  },
+  {
+   "id": 128,
+   "tag": "[RC-128]",
+   "titulo": "TERÇA ABUNDANTE | @GetWorship | Ao Vivo Get Church Curitiba",
+   "fim": "2026-11-04 16:05:16",
+   "segundos": 4.7,
+   "palavras": 3960,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 23228,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-27-terca-abundante-q-da-jk8dek.md",
    "commit": ""
   }
  ],
@@ -1791,17 +1805,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 127,
-  "tag": "[RC-127]",
-  "titulo": "SEGUNDA ABUNDANTE | @GetWorship",
+  "msg_id": 128,
+  "tag": "[RC-128]",
+  "titulo": "TERÇA ABUNDANTE | @GetWorship | Ao Vivo Get Church Curitiba",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:03:24",
+  "inicio": "2026-11-04 16:05:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 127,
- "total_horas": 114.64
+ "total_aulas": 128,
+ "total_horas": 115.56
 }
