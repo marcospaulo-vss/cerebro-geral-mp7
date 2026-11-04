@@ -55,7 +55,8 @@
   64,
   63,
   62,
-  61
+  61,
+  60
  ],
  "historico": [
   {
@@ -719,6 +720,19 @@
    "bytes_texto": 36432,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-03-alinhe-seu-destino-6kbmhcn3fb4.md",
+   "commit": "bef4a89"
+  },
+  {
+   "id": 60,
+   "tag": "[RC-060]",
+   "titulo": "Toda Direção Carrega Provisão | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:09:20",
+   "segundos": 4.7,
+   "palavras": 4796,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 27853,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md",
    "commit": ""
   }
  ],
@@ -727,13 +741,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 61,
-  "tag": "[RC-061]",
-  "titulo": "Alinhe Seu Destino | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 60,
+  "tag": "[RC-060]",
+  "titulo": "Toda Direção Carrega Provisão | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:08:57",
+  "inicio": "2026-11-04 15:09:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
