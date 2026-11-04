@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-12 de 111 transcritas (8.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+13 de 111 transcritas (9.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -13,7 +13,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Escolhido Antes de Estar Pronto pt.01**: [1](2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md) · [2](2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md)
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 
-## 2026 (12)
+## 2026 (13)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -29,3 +29,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-09-08 | [Não Esqueça o Que Deus Já Fez - pt 01](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) | 46:25 | [abrir](https://www.youtube.com/watch?v=upKlAr94mYk) |
 | 2026-09-01 | [Escolhido Antes de Estar Pronto pt. 02](2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02-rvsb1vhunfs.md) | 45:55 | [abrir](https://www.youtube.com/watch?v=RVSb1VhuNFs) |
 | 2026-08-25 | [Escolhido Antes de Estar Pronto pt.01](2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01-dcyescu497o.md) | 48:45 | [abrir](https://www.youtube.com/watch?v=dcyescu497o) |
+| 2026-08-18 | [Mantenha o Sonho Vivo Mesmo no Poço, Deus Tem um Propósito](2026/2026-08-18-mantenha-o-sonho-vivo-mesmo-no-poco-deus-tem-um-proposito-if-3b5aht1i.md) | 42:16 | [abrir](https://www.youtube.com/watch?v=if-3B5ahT1I) |
