@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-94 de 111 transcritas (81.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+95 de 111 transcritas (82.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -117,3 +117,9 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-14 | [O Deus Que Revela Caminhos](2025/2025-01-14-o-deus-que-revela-caminhos-asbey9b3agc.md) | 1:02:29 | [abrir](https://www.youtube.com/watch?v=aSBEy9B3agc) |
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
 | 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
+
+## 2024 (1)
+
+| Data | Pregação | Duração | Vídeo |
+|---|---|---|---|
+| 2024-12-24 | [Deus Ouve, Deus Vê, Deus Faz!](2024/2024-12-24-deus-ouve-deus-ve-deus-faz-8f70wdlsmqy.md) | 1:09:14 | [abrir](https://www.youtube.com/watch?v=8f70WDlSMQY) |
