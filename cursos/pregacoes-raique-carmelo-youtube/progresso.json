@@ -18,7 +18,8 @@
   101,
   100,
   99,
-  98
+  98,
+  97
  ],
  "historico": [
   {
@@ -201,6 +202,19 @@
    "bytes_texto": 20039,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-08-11-mantenha-o-sonho-vivo-e9hliijbmec.md",
+   "commit": "38c3ee0"
+  },
+  {
+   "id": 97,
+   "tag": "[RC-097]",
+   "titulo": "Tabernáculo de Moisés - pt 05| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 14:58:19",
+   "segundos": 4.8,
+   "palavras": 6649,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 38896,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md",
    "commit": ""
   }
  ],
@@ -209,13 +223,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 98,
-  "tag": "[RC-098]",
-  "titulo": "Mantenha o Sonho Vivo | Pr Raique Carmelo",
+  "msg_id": 97,
+  "tag": "[RC-097]",
+  "titulo": "Tabernáculo de Moisés - pt 05| Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:57:56",
+  "inicio": "2026-11-04 14:58:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
