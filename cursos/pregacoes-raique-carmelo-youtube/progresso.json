@@ -101,7 +101,8 @@
   18,
   17,
   16,
-  15
+  15,
+  14
  ],
  "historico": [
   {
@@ -1363,6 +1364,19 @@
    "bytes_texto": 40155,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-12-10-voltando-ao-primeiro-amor-lmhlsehh0cw.md",
+   "commit": "064ceda"
+  },
+  {
+   "id": 14,
+   "tag": "[RC-014]",
+   "titulo": "DEUS NÃO TRABALHA COM DESOCUPADOS | PR. RAIQUE CARMELO",
+   "fim": "2026-11-04 15:32:51",
+   "segundos": 4.6,
+   "palavras": 6742,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40364,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-07-02-deus-nao-trabalha-com-desocupados-v1--33mymtq.md",
    "commit": ""
   }
  ],
@@ -1371,13 +1385,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 15,
-  "tag": "[RC-015]",
-  "titulo": "Voltando Ao Primeiro Amor | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 14,
+  "tag": "[RC-014]",
+  "titulo": "DEUS NÃO TRABALHA COM DESOCUPADOS | PR. RAIQUE CARMELO",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:32:28",
+  "inicio": "2026-11-04 15:32:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
