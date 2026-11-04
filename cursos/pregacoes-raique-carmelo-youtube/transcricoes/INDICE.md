@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-61 de 111 transcritas (48.9 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+62 de 111 transcritas (49.7 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (8)
+## 2025 (9)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -84,3 +84,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-11-25 | [Deus Não Precisa Da Sua Ajuda](2025/2025-11-25-deus-nao-precisa-da-sua-ajuda-od5oaud3z8s.md) | 46:55 | [abrir](https://www.youtube.com/watch?v=Od5oAUD3z8s) |
 | 2025-11-18 | [Não Tenho Nada](2025/2025-11-18-nao-tenho-nada-lnunj1n1aee.md) | 48:00 | [abrir](https://www.youtube.com/watch?v=LnuNj1N1aeE) |
 | 2025-11-11 | [A Culpa É De Deus](2025/2025-11-11-a-culpa-e-de-deus-pccqvqbmaoe.md) | 43:10 | [abrir](https://www.youtube.com/watch?v=PccQVQBMAoE) |
+| 2025-11-04 | [Sonhar Gera Evolução](2025/2025-11-04-sonhar-gera-evolucao-pdy85juxqhy.md) | 47:25 | [abrir](https://www.youtube.com/watch?v=PDy85JUXQhY) |
