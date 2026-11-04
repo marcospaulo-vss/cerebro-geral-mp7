@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-69 de 111 transcritas (56.1 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+70 de 111 transcritas (57.2 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (16)
+## 2025 (17)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -92,3 +92,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-09-30 | [PROMESSA INESQUECÍVEIS](2025/2025-09-30-promessa-inesqueciveis-epcy7mr5d_i.md) | 1:00:20 | [abrir](https://www.youtube.com/watch?v=EpcY7mR5D_I) |
 | 2025-09-23 | [O Pouco É Suficiente Para Deus](2025/2025-09-23-o-pouco-e-suficiente-para-deus-ee6tjlil4ww.md) | 58:50 | [abrir](https://www.youtube.com/watch?v=eE6tJLIL4Ww) |
 | 2025-09-16 | [NÃO OLHE](2025/2025-09-16-nao-olhe-o_xw1tjzu3o.md) | 49:10 | [abrir](https://www.youtube.com/watch?v=o_xw1TJZU3o) |
+| 2025-09-09 | [Níveis de Oportunidade](2025/2025-09-09-niveis-de-oportunidade-hdobjp3olmg.md) | 1:05:30 | [abrir](https://www.youtube.com/watch?v=HdObjp3OLMg) |
