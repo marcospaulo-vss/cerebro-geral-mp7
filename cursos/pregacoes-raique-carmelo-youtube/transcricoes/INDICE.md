@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-96 de 111 transcritas (85.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+97 de 111 transcritas (86.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -118,9 +118,10 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-01-07 | [Caminhos EXTRAORDINÁRIOS](2025/2025-01-07-caminhos-extraordinarios-cv628drgt_4.md) | 52:43 | [abrir](https://www.youtube.com/watch?v=cV628DRgt_4) |
 | 2025-01-03 | [Você É Único](2025/2025-01-03-voce-e-unico-wlq_cbbgt0m.md) | 1:13:29 | [abrir](https://www.youtube.com/watch?v=WLq_cBBGt0M) |
 
-## 2024 (2)
+## 2024 (3)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
 | 2024-12-24 | [Deus Ouve, Deus Vê, Deus Faz!](2024/2024-12-24-deus-ouve-deus-ve-deus-faz-8f70wdlsmqy.md) | 1:09:14 | [abrir](https://www.youtube.com/watch?v=8f70WDlSMQY) |
 | 2024-12-17 | [Qual a Sua Frequência?](2024/2024-12-17-qual-a-sua-frequencia-99wr8108vgw.md) | 3:05:46 | [abrir](https://www.youtube.com/watch?v=99WR8108vGw) |
+| 2024-12-10 | [Voltando Ao Primeiro Amor](2024/2024-12-10-voltando-ao-primeiro-amor-lmhlsehh0cw.md) | 1:03:12 | [abrir](https://www.youtube.com/watch?v=lmhLseHH0Cw) |

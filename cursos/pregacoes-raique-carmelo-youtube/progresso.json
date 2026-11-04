@@ -100,7 +100,8 @@
   19,
   18,
   17,
-  16
+  16,
+  15
  ],
  "historico": [
   {
@@ -1349,6 +1350,19 @@
    "bytes_texto": 106552,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-12-17-qual-a-sua-frequencia-99wr8108vgw.md",
+   "commit": "4ed5f8a"
+  },
+  {
+   "id": 15,
+   "tag": "[RC-015]",
+   "titulo": "Voltando Ao Primeiro Amor | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 15:32:33",
+   "segundos": 4.7,
+   "palavras": 6900,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40155,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-12-10-voltando-ao-primeiro-amor-lmhlsehh0cw.md",
    "commit": ""
   }
  ],
@@ -1357,13 +1371,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 16,
-  "tag": "[RC-016]",
-  "titulo": "Qual a Sua Frequência? | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 15,
+  "tag": "[RC-015]",
+  "titulo": "Voltando Ao Primeiro Amor | Pr. Raique Carmelo | Ao Vivo Na Get Church Floripa",
   "modulo": "2024",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:32:10",
+  "inicio": "2026-11-04 15:32:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
