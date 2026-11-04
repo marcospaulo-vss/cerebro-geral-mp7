@@ -11,14 +11,15 @@
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "em_andamento": {
-    "msg_id": 5,
-    "tag": "[RM-005]",
-    "titulo": "#1 Weird Way to Get Him Back (or Get Over Him Faster) - Matthew Hussey, Get The Guy",
-    "modulo": "Get your ex back (EN)",
-    "submodulo": "Matthew Hussey",
+    "msg_id": 6,
+    "tag": "[RM-006]",
+    "titulo": "Can Exes Be Friends?",
+    "modulo": "Psicologia do término (EN)",
+    "submodulo": "The School of Life",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
