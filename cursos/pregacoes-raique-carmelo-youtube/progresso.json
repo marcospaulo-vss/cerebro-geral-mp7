@@ -153,7 +153,8 @@
   146,
   147,
   148,
-  149
+  149,
+  150
  ],
  "historico": [
   {
@@ -2091,6 +2092,19 @@
    "bytes_texto": 13642,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-12-02-segunda-abundante-mkgxa1mnfrg.md",
+   "commit": "7c35773"
+  },
+  {
+   "id": 150,
+   "tag": "[RC-150]",
+   "titulo": "PODGET | EP #12 | Pra @erickanascimento | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 16:24:18",
+   "segundos": 4.5,
+   "palavras": 15136,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 84685,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-11-25-podget-un0ttaximqq.md",
    "commit": ""
   }
  ],
@@ -2099,17 +2113,17 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 149,
-  "tag": "[RC-149]",
-  "titulo": "SEGUNDA ABUNDANTE | @GetWorship | Ao Vivo Na Get Church Floripa",
+  "msg_id": 150,
+  "tag": "[RC-150]",
+  "titulo": "PODGET | EP #12 | Pra @erickanascimento | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 16:23:57",
+  "inicio": "2026-11-04 16:24:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
- "total_aulas": 154,
- "total_horas": 140.49
+ "total_aulas": 156,
+ "total_horas": 142.26
 }
