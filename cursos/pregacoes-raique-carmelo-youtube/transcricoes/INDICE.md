@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-64 de 111 transcritas (51.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+65 de 111 transcritas (52.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (11)
+## 2025 (12)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -87,3 +87,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-11-04 | [Sonhar Gera Evolução](2025/2025-11-04-sonhar-gera-evolucao-pdy85juxqhy.md) | 47:25 | [abrir](https://www.youtube.com/watch?v=PDy85JUXQhY) |
 | 2025-10-28 | [Renove Sua Visão](2025/2025-10-28-renove-sua-visao-03vvyskb7j4.md) | 51:15 | [abrir](https://www.youtube.com/watch?v=03vvYsKb7J4) |
 | 2025-10-21 | [A Mensagem que ABALOU Floripa](2025/2025-10-21-a-mensagem-que-abalou-floripa-ehl4ckgfpmm.md) | 1:02:30 | [abrir](https://www.youtube.com/watch?v=Ehl4CKGFPmM) |
+| 2025-10-14 | [Descobri O Que Preenche O Vazio](2025/2025-10-14-descobri-o-que-preenche-o-vazio-tjsbawahzm4.md) | 47:55 | [abrir](https://www.youtube.com/watch?v=tJsBAwahzM4) |
