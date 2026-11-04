@@ -62,14 +62,15 @@
     53,
     54,
     55,
-    56
+    56,
+    57
   ],
   "em_andamento": {
-    "msg_id": 56,
-    "tag": "[RM-056]",
-    "titulo": "HOW TO MAKE HER FEEL LIKE SHE'S MISSING THE RIGHT MAN?",
-    "modulo": "Reconquista (PT)",
-    "submodulo": "Caroline Lemos | Reconquista",
+    "msg_id": 57,
+    "tag": "[RM-057]",
+    "titulo": "Psychologist On Why You’re Better Off Accepting The Breakup Than Staying Emotionally Connected",
+    "modulo": "Psicologia do término (EN)",
+    "submodulo": "Dr. Maika Steinborn",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
