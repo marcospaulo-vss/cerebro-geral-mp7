@@ -12,6 +12,7 @@ CANAL = "https://www.youtube.com/@Getchurchtv"
 NOME = re.compile(r"ra[iy]que|carmelo", re.I)
 NOME_DESC = re.compile(r"ra[iy]que", re.I)
 DURACAO_MINIMA = 600  # abaixo de 10 min é corte ou Short, não pregação
+BLOQUEIO = "bloqueio"
 VARREDURA, CANDIDATOS = BASE / "varredura.json", BASE / "candidatos.json"
 
 
@@ -44,6 +45,8 @@ def metadados(video_id):
         if r.returncode == 0 and r.stdout.strip():
             return json.loads(r.stdout), None
         erro = r.stderr.strip()[-300:]
+        if re.search(r"429|Too Many Requests|not a bot", r.stderr):
+            return None, BLOQUEIO
         if re.search(r"private|unavailable|members|removed", erro, re.I):
             return None, erro
         time.sleep(30 * (tentativa + 1))
@@ -80,27 +83,47 @@ def titulos():
 
 
 def descricoes():
-    conhecidos = {a["video_id"] for a in json.loads(VARREDURA.read_text(encoding="utf-8"))["aulas"]}
-    fila = [v for v in listar().values()
-            if v["id"] not in conhecidos and (v["dur"] is None or v["dur"] >= DURACAO_MINIMA)]
-    estado = {"total": len(fila), "checados": 0, "terminou": False, "erros": [], "novos": []}
+    """Um vídeo por vez e só depois das pregações com nome no título; retoma de onde parou."""
+    estado = {"total": 0, "checados": 0, "terminou": False, "erros": [], "novos": [], "vistos": []}
+    if CANDIDATOS.exists():
+        salvo = json.loads(CANDIDATOS.read_text(encoding="utf-8"))
+        if salvo.get("vistos"):
+            estado = salvo
     gravar(CANDIDATOS, estado)
-
-    def conferir(v):
-        time.sleep(1)
-        return v, *metadados(v["id"])
-
-    with cf.ThreadPoolExecutor(2) as ex:
-        for v, info, erro in ex.map(conferir, fila):
-            estado["checados"] += 1
-            if info is None:
-                estado["erros"].append({"video_id": v["id"], "titulo": v["titulo"], "motivo": erro})
-            elif info.get("live_status") != "is_upcoming":
-                desc = info.get("description") or ""
-                if NOME_DESC.search(desc) or NOME.search(info.get("title") or ""):
-                    linha = next((l for l in desc.splitlines() if NOME_DESC.search(l)), "")
-                    estado["novos"].append(montar(info, "descricao", linha.strip()[:200]))
-            gravar(CANDIDATOS, estado)
+    while True:
+        scan = json.loads(VARREDURA.read_text(encoding="utf-8"))
+        prog = json.loads((BASE / "progresso.json").read_text(encoding="utf-8"))
+        titulos_ok = {a["id"] for a in scan["aulas"] if a["achado_por"] == "titulo"}
+        tentou = {int(k) for k, v in prog.get("tentativas", {}).items() if v >= 3}
+        if titulos_ok <= set(prog["concluidos"]) | tentou:
+            break
+        time.sleep(30)
+    conhecidos = {a["video_id"] for a in scan["aulas"]}
+    fila = [v for v in listar().values() if v["id"] not in conhecidos and v["id"] not in estado["vistos"]
+            and (v["dur"] is None or v["dur"] >= DURACAO_MINIMA)]
+    estado["total"] = estado["checados"] + len(fila)
+    gravar(CANDIDATOS, estado)
+    espera = 600
+    for v in fila:
+        while True:
+            info, erro = metadados(v["id"])
+            if erro != BLOQUEIO:
+                break
+            print(f"[bloqueio] espera {espera}s", flush=True)
+            time.sleep(espera)
+            espera = min(espera * 2, 3600)
+        espera = 600
+        estado["checados"] += 1
+        estado["vistos"].append(v["id"])
+        if info is None:
+            estado["erros"].append({"video_id": v["id"], "titulo": v["titulo"], "motivo": erro})
+        elif info.get("live_status") != "is_upcoming":
+            desc = info.get("description") or ""
+            if NOME_DESC.search(desc) or NOME.search(info.get("title") or ""):
+                linha = next((l for l in desc.splitlines() if NOME_DESC.search(l)), "")
+                estado["novos"].append(montar(info, "descricao", linha.strip()[:200]))
+        gravar(CANDIDATOS, estado)
+        time.sleep(4)
     estado["terminou"] = True
     gravar(CANDIDATOS, estado)
     print(f"descrições conferidas: {estado['checados']}, novas: {len(estado['novos'])}, erros: {len(estado['erros'])}", flush=True)

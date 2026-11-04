@@ -50,27 +50,18 @@
    "commit": "e0bc9cf"
   }
  ],
- "tentativas": {
-  "108": 1
- },
- "falhas": {
-  "108": {
-   "tag": "[RC-108]",
-   "titulo": "Quando Deus Te Esconde | Pr Raique Carmelo",
-   "url": "https://www.youtube.com/watch?v=m7W4W3z96Wo",
-   "tentativas": 1
-  }
- },
+ "tentativas": {},
+ "falhas": {},
  "revisar": [],
- "pid": 55466,
+ "pid": 57296,
  "em_andamento": {
-  "msg_id": 107,
-  "tag": "[RC-107]",
-  "titulo": "O Caráter de Deus | Pr Raique Carmelo",
+  "msg_id": 101,
+  "tag": "[RC-101]",
+  "titulo": "Escolhido Antes de Estar Pronto pt. 02 | Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:37:35",
+  "inicio": "2026-11-04 14:39:26",
   "etapa": "📥 Baixando legenda"
  },
  "pausa": null,

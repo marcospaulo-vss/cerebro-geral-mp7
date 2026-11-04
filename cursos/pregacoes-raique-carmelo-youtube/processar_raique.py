@@ -41,7 +41,7 @@ def etapa(prog, texto):
 
 def yt(args, timeout=240):
     r = subprocess.run(["yt-dlp", "--no-warnings", *args], capture_output=True, text=True, timeout=timeout)
-    if "429" in r.stderr or "Too Many Requests" in r.stderr:
+    if re.search(r"429|Too Many Requests|not a bot", r.stderr):
         raise LimiteYouTube(r.stderr.strip()[-200:])
     return r
 
@@ -265,7 +265,7 @@ def main():
         "tentativas": {}, "falhas": {}, "revisar": []}
     prog.update(pid=os.getpid(), em_andamento=None, pausa=None, fim=None)
     gravar(PROGRESSO, prog)
-    espera = 120
+    espera = 300
     while True:
         scan = ler(VARREDURA, None)
         cand = incorporar(scan)
@@ -294,17 +294,17 @@ def main():
                 if not cues:
                     cues, origem, tamanho = whisper(aula, tmp, prog)
         except LimiteYouTube as e:
-            prog["pausa"] = {"motivo": "O YouTube limitou os pedidos (429); retomando sozinho", "ate": (datetime.datetime.now() + datetime.timedelta(seconds=espera)).strftime("%H:%M:%S")}
+            prog["pausa"] = {"motivo": "O YouTube pediu uma pausa (limite ou checagem de robô); retoma sozinho", "ate": (datetime.datetime.now() + datetime.timedelta(seconds=espera)).strftime("%H:%M:%S")}
             prog["em_andamento"]["etapa"] = "⏸️ Aguardando o limite do YouTube"
             gravar(PROGRESSO, prog)
-            print(f"[429] {aula['tag']}: espera {espera}s", flush=True)
+            print(f"[bloqueio] {aula['tag']}: espera {espera}s", flush=True)
             time.sleep(espera)
             espera = min(espera * 2, 1800)
             prog["pausa"] = None
             continue
         except subprocess.TimeoutExpired:
             cues, origem, tamanho = None, None, 0
-        espera = 120
+        espera = 300
         if not cues:
             prog["tentativas"][chave] = prog["tentativas"].get(chave, 0) + 1
             prog["falhas"][chave] = {"tag": aula["tag"], "titulo": aula["titulo"], "url": aula["url"], "tentativas": prog["tentativas"][chave]}
@@ -326,7 +326,7 @@ def main():
         prog["historico"][-1]["commit"] = hash_
         prog["em_andamento"] = None
         gravar(PROGRESSO, prog)
-        time.sleep(3)
+        time.sleep(10)  # ritmo baixo para não acionar o bloqueio do YouTube
     prog.update(em_andamento=None, fim=agora())
     gravar(PROGRESSO, prog)
     indice(scan, prog)
