@@ -25,14 +25,15 @@
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
   "em_andamento": {
-    "msg_id": 19,
-    "tag": "[LS-19]",
-    "titulo": "O QUE FAZER QUANDO O OUTRO SE CALA | Marcos Lacerda, psicólogo",
-    "modulo": "O poder do silêncio",
-    "submodulo": "Nós da Questão",
+    "msg_id": 20,
+    "tag": "[LS-20]",
+    "titulo": "TERMINOU? VEJA ESSE VÍDEO…",
+    "modulo": "Superar e desapegar",
+    "submodulo": "Fe Alves",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
