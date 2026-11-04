@@ -63,14 +63,15 @@
     54,
     55,
     56,
-    57
+    57,
+    58
   ],
   "em_andamento": {
-    "msg_id": 57,
-    "tag": "[RM-057]",
-    "titulo": "Psychologist On Why You’re Better Off Accepting The Breakup Than Staying Emotionally Connected",
-    "modulo": "Psicologia do término (EN)",
-    "submodulo": "Dr. Maika Steinborn",
+    "msg_id": 58,
+    "tag": "[RM-058]",
+    "titulo": "How to rescue a relationship after betrayal?",
+    "modulo": "Manipulação e abuso (PT)",
+    "submodulo": "Brasil Paralelo",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
