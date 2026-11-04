@@ -112,7 +112,8 @@
   4,
   3,
   2,
-  1
+  1,
+  164
  ],
  "historico": [
   {
@@ -1518,15 +1519,37 @@
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2024/2024-03-12-voce-precisa-eliminar-as-distracoes-fp2vmzn-exe.md",
    "commit": "f20197d"
+  },
+  {
+   "id": 164,
+   "tag": "[RC-164]",
+   "titulo": "Sofrimento É Arma | Pr. Sidney Almeida | Ao Vivo Na Get Church Floripa",
+   "fim": "2026-11-04 17:17:32",
+   "segundos": 4.5,
+   "palavras": 6783,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 41294,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-08-26-sofrimento-e-arma-f1jgwna3yzs.md",
+   "commit": ""
   }
  ],
  "tentativas": {},
  "falhas": {},
  "revisar": [],
- "pid": 60078,
- "em_andamento": null,
+ "pid": 85919,
+ "em_andamento": {
+  "msg_id": 164,
+  "tag": "[RC-164]",
+  "titulo": "Sofrimento É Arma | Pr. Sidney Almeida | Ao Vivo Na Get Church Floripa",
+  "modulo": "2025",
+  "submodulo": "Get Church TV",
+  "size_mb": 0,
+  "inicio": "2026-11-04 17:17:28",
+  "etapa": "🚀 Sincronizando Git"
+ },
  "pausa": null,
  "fim": null,
- "total_aulas": 108,
- "total_horas": 99.46
+ "total_aulas": 109,
+ "total_horas": 100.58
 }
