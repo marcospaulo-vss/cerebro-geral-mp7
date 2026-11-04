@@ -73,14 +73,15 @@
     64,
     65,
     66,
-    67
+    67,
+    68
   ],
   "em_andamento": {
-    "msg_id": 67,
-    "tag": "[RM-067]",
-    "titulo": "Games Your Ex Plays When They Want You Back",
-    "modulo": "Get your ex back (EN)",
-    "submodulo": "Brad Browning",
+    "msg_id": 68,
+    "tag": "[RM-068]",
+    "titulo": "HOW TO SAVE YOUR RELATIONSHIP - Anahy D'Amico Advice",
+    "modulo": "Reconquista (PT)",
+    "submodulo": "Papo com Anahy D'Amico",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
