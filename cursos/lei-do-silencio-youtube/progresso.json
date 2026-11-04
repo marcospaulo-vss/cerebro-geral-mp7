@@ -35,14 +35,15 @@
     26,
     27,
     28,
-    29
+    29,
+    30
   ],
   "em_andamento": {
-    "msg_id": 29,
-    "tag": "[LS-29]",
-    "titulo": "ELE VAI VOLTAR CHORANDO  DEPOIS DO CONTATO ZERO",
-    "modulo": "Reconquista e contato zero",
-    "submodulo": "Jouber Albuquerque",
+    "msg_id": 30,
+    "tag": "[LS-30]",
+    "titulo": "CONTATO ZERO NÃO Funciona com APEGO EVITATIVO | A DINÂMICA QUE NINGUEM FALA",
+    "modulo": "Críticas ao contato zero",
+    "submodulo": "Affetos e Afins - Anny Barreto",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
