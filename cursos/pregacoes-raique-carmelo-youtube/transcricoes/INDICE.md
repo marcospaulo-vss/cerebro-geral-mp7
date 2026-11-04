@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-79 de 111 transcritas (66.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+80 de 111 transcritas (67.3 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -72,7 +72,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
 
-## 2025 (26)
+## 2025 (27)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -102,3 +102,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-07-22 | [SEGUNDA ABUNDANTE](2025/2025-07-22-segunda-abundante-i6nm--hfimk.md) | 40:25 | [abrir](https://www.youtube.com/watch?v=I6nm--HfiMk) |
 | 2025-07-15 | [O Preço Da Intimidade](2025/2025-07-15-o-preco-da-intimidade-axezwsajyu4.md) | 1:00:20 | [abrir](https://www.youtube.com/watch?v=AXEZwSaJyu4) |
 | 2025-07-08 | [O Impossível É Normal](2025/2025-07-08-o-impossivel-e-normal-5fhowbyxwvi.md) | 1:08:40 | [abrir](https://www.youtube.com/watch?v=5fHOwbYxwVI) |
+| 2025-07-01 | [DEUS PROMETE, PROVÊ E TRANSFORMA](2025/2025-07-01-deus-promete-prove-e-transforma-bo26sw2y3am.md) | 55:40 | [abrir](https://www.youtube.com/watch?v=bO26Sw2y3AM) |
