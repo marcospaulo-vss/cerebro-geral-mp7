@@ -27,7 +27,8 @@
   92,
   91,
   89,
-  90
+  90,
+  88
  ],
  "historico": [
   {
@@ -327,6 +328,19 @@
    "bytes_texto": 18527,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-17-terca-abundante-wxa7yklcj0k.md",
+   "commit": "6d9f815"
+  },
+  {
+   "id": 88,
+   "tag": "[RC-088]",
+   "titulo": "O Perigo do Esquecimento | Pr Raique Carmelo",
+   "fim": "2026-11-04 15:00:58",
+   "segundos": 4.9,
+   "palavras": 3853,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 22313,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-16-o-perigo-do-esquecimento-6o4i1ardxx8.md",
    "commit": ""
   }
  ],
@@ -335,13 +349,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 90,
-  "tag": "[RC-090]",
-  "titulo": "TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Ao Vivo Get Church Curitiba",
+  "msg_id": 88,
+  "tag": "[RC-088]",
+  "titulo": "O Perigo do Esquecimento | Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:00:36",
+  "inicio": "2026-11-04 15:00:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
