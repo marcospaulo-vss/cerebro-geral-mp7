@@ -30,14 +30,15 @@
     21,
     22,
     23,
-    24
+    24,
+    25
   ],
   "em_andamento": {
-    "msg_id": 24,
-    "tag": "[LS-24]",
-    "titulo": "O PODER PSICOLÓGICO do SILÊNCIO – COMO IGNORAR SEM IGNORAR",
-    "modulo": "O poder do silêncio",
-    "submodulo": "Ítalo Ventura",
+    "msg_id": 25,
+    "tag": "[LS-25]",
+    "titulo": "COMO MEXER COM O EMOCIONAL DELA MESMO SEM CONTATO?",
+    "modulo": "Reconquista e contato zero",
+    "submodulo": "Caroline Lemos | Reconquista ",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
