@@ -7,7 +7,8 @@
  "concluidos": [
   111,
   110,
-  109
+  109,
+  108
  ],
  "historico": [
   {
@@ -48,21 +49,34 @@
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-10-20-ninguem-encontra-quem-deus-esconde-awb2pc9q5zy.md",
    "commit": "e0bc9cf"
+  },
+  {
+   "id": 108,
+   "tag": "[RC-108]",
+   "titulo": "Quando Deus Te Esconde | Pr Raique Carmelo",
+   "fim": "2026-11-04 14:54:53",
+   "segundos": 5.2,
+   "palavras": 2913,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17092,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-10-13-quando-deus-te-esconde-m7w4w3z96wo.md",
+   "commit": ""
   }
  ],
  "tentativas": {},
  "falhas": {},
  "revisar": [],
- "pid": 57296,
+ "pid": 60078,
  "em_andamento": {
-  "msg_id": 101,
-  "tag": "[RC-101]",
-  "titulo": "Escolhido Antes de Estar Pronto pt. 02 | Pr Raique Carmelo",
+  "msg_id": 108,
+  "tag": "[RC-108]",
+  "titulo": "Quando Deus Te Esconde | Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:39:26",
-  "etapa": "📥 Baixando legenda"
+  "inicio": "2026-11-04 14:54:48",
+  "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
