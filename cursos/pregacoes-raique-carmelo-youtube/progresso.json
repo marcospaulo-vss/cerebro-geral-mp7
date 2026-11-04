@@ -94,7 +94,8 @@
   25,
   24,
   23,
-  22
+  22,
+  21
  ],
  "historico": [
   {
@@ -1265,6 +1266,19 @@
    "bytes_texto": 38169,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-04-16-ser-mediocre-e-ser-mediano-2c9ztxrxsds.md",
+   "commit": "bb39782"
+  },
+  {
+   "id": 21,
+   "tag": "[RC-021]",
+   "titulo": "Deus Investe Em Propósito | Pr. Raique Carmelo | GET CHURCH FLORIPA",
+   "fim": "2026-11-04 15:30:46",
+   "segundos": 4.6,
+   "palavras": 6006,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 35826,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2025/2025-01-21-deus-investe-em-proposito-armodf9yrlu.md",
    "commit": ""
   }
  ],
@@ -1273,13 +1287,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 22,
-  "tag": "[RC-022]",
-  "titulo": "Ser Medíocre é ser Mediano | Pastor Raique Carmelo | GET CHURCH FLORIPA",
+  "msg_id": 21,
+  "tag": "[RC-021]",
+  "titulo": "Deus Investe Em Propósito | Pr. Raique Carmelo | GET CHURCH FLORIPA",
   "modulo": "2025",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:30:24",
+  "inicio": "2026-11-04 15:30:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
