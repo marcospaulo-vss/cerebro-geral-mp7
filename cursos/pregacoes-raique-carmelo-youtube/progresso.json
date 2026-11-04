@@ -35,7 +35,8 @@
   84,
   83,
   82,
-  81
+  81,
+  80
  ],
  "historico": [
   {
@@ -439,6 +440,19 @@
    "bytes_texto": 40308,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-20-voce-nao-e-descartavel-gcr8u7xm3zi.md",
+   "commit": "f8d1f0b"
+  },
+  {
+   "id": 80,
+   "tag": "[RC-080]",
+   "titulo": "MANASSES X EFRAIM | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+   "fim": "2026-11-04 15:03:20",
+   "segundos": 4.5,
+   "palavras": 6733,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40039,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-05-19-manasses-x-efraim-jpig-u4eqbw.md",
    "commit": ""
   }
  ],
@@ -447,13 +461,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 81,
-  "tag": "[RC-081]",
-  "titulo": "VOCÊ NÃO É DESCARTÁVEL | TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Get Church Curitiba",
+  "msg_id": 80,
+  "tag": "[RC-080]",
+  "titulo": "MANASSES X EFRAIM | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:02:58",
+  "inicio": "2026-11-04 15:03:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
