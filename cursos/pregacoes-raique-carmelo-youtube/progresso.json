@@ -51,7 +51,8 @@
   68,
   67,
   66,
-  65
+  65,
+  64
  ],
  "historico": [
   {
@@ -663,6 +664,19 @@
    "bytes_texto": 29938,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-03-03-olhe-para-o-alto-bvdpwk9h_ta.md",
+   "commit": "547270f"
+  },
+  {
+   "id": 64,
+   "tag": "[RC-064]",
+   "titulo": "O Poder Do Servir | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
+   "fim": "2026-11-04 15:08:08",
+   "segundos": 4.8,
+   "palavras": 5522,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 32184,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-02-24-o-poder-do-servir-vulhpnhz_4o.md",
    "commit": ""
   }
  ],
@@ -671,13 +685,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 65,
-  "tag": "[RC-065]",
-  "titulo": "Olhe Para O Alto | Pr Raique Carmelo | Ao Vivo Na Get Church Floripa",
+  "msg_id": 64,
+  "tag": "[RC-064]",
+  "titulo": "O Poder Do Servir | Pr Raique Carmelo | Ao Vivo Get Church Floripa",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:07:45",
+  "inicio": "2026-11-04 15:08:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
