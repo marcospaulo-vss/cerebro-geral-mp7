@@ -44,14 +44,15 @@
     35,
     36,
     37,
-    38
+    38,
+    39
   ],
   "em_andamento": {
-    "msg_id": 38,
-    "tag": "[RM-038]",
-    "titulo": "Why do narcissists stay in touch with their exes?",
-    "modulo": "Manipulação e hoovering (EN)",
-    "submodulo": "DoctorRamani",
+    "msg_id": 39,
+    "tag": "[RM-039]",
+    "titulo": "7 Signs of Emotional Manipulation",
+    "modulo": "Manipulação e abuso (PT)",
+    "submodulo": "Cantinho da Psicóloga",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
