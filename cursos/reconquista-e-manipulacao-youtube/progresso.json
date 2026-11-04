@@ -14,14 +14,15 @@
     5,
     6,
     7,
-    8
+    8,
+    9
   ],
   "em_andamento": {
-    "msg_id": 8,
-    "tag": "[RM-008]",
-    "titulo": "A Must-Watch Before Making a Decision to End Your Relationship | Jay Shetty and Esther Perel",
+    "msg_id": 9,
+    "tag": "[RM-009]",
+    "titulo": "The Secret of Successful Relationships:  Rupture and Repair",
     "modulo": "Psicologia do término (EN)",
-    "submodulo": "The Breakup Bounce",
+    "submodulo": "The School of Life",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
