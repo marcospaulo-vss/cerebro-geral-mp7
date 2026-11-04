@@ -75,14 +75,15 @@
     66,
     67,
     68,
-    69
+    69,
+    70
   ],
   "em_andamento": {
-    "msg_id": 69,
-    "tag": "[RM-069]",
-    "titulo": "VOLTAR COM O EX SÓ FUNCIONA SE FOR DESSA FORMA",
-    "modulo": "Reconquista (PT)",
-    "submodulo": "Gabriele Perobelli",
+    "msg_id": 70,
+    "tag": "[RM-070]",
+    "titulo": "A MANIPULAÇÃO no RELACIONAMENTO ABUSIVO com Dra Anahy D'Amico",
+    "modulo": "Manipulação e abuso (PT)",
+    "submodulo": "amores possíveis",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
