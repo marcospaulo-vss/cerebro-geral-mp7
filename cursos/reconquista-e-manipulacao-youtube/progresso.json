@@ -40,14 +40,15 @@
     31,
     32,
     33,
-    34
+    34,
+    35
   ],
   "em_andamento": {
-    "msg_id": 34,
-    "tag": "[RM-034]",
-    "titulo": "How to Deal with Emotionally Manipulative People",
-    "modulo": "Manipulação e hoovering (EN)",
-    "submodulo": "HealthyGamerGG",
+    "msg_id": 35,
+    "tag": "[RM-035]",
+    "titulo": "How long does it take to get over a breakup? | Am I Normal? with Mona Chalabi",
+    "modulo": "Psicologia do término (EN)",
+    "submodulo": "TED",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
