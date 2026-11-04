@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-53 de 111 transcritas (41.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+54 de 111 transcritas (42.4 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -71,3 +71,9 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-02-03 | [Alinhe Seu Destino](2026/2026-02-03-alinhe-seu-destino-6kbmhcn3fb4.md) | 1:03:15 | [abrir](https://www.youtube.com/watch?v=6kBmhCN3FB4) |
 | 2026-01-27 | [Toda Direção Carrega Provisão](2026/2026-01-27-toda-direcao-carrega-provisao-ozzi0vype0m.md) | 33:20 | [abrir](https://www.youtube.com/watch?v=OzZI0vYpE0M) |
 | 2026-01-13 | [A Condição Esta Vindo](2026/2026-01-13-a-condicao-esta-vindo-cfti5_qn1lm.md) | 57:30 | [abrir](https://www.youtube.com/watch?v=cFTi5_qn1lM) |
+
+## 2025 (1)
+
+| Data | Pregação | Duração | Vídeo |
+|---|---|---|---|
+| 2025-12-30 | [Ambiente Errado](2025/2025-12-30-ambiente-errado-niwn1nqyd6a.md) | 1:03:00 | [abrir](https://www.youtube.com/watch?v=NIWn1nQYd6A) |
