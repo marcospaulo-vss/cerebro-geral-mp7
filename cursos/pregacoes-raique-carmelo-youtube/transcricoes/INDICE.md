@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-40 de 111 transcritas (30.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+41 de 111 transcritas (31.0 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (40)
+## 2026 (41)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -58,3 +58,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-04-24 | [A LUZ QUE MUDA TUDO NÃO É DO SOL (VOCÊ PRECISA ENTENDER ISSO!)](2026/2026-04-24-a-luz-que-muda-tudo-nao-e-do-sol-voce-precisa-entender-isso-jl_6hzo_0y4.md) | 36:33 | [abrir](https://www.youtube.com/watch?v=jl_6hzO_0Y4) |
 | 2026-04-23 | [NÃO DESPREZE O NADA: O QUE VOCÊ CANTA DEFINE SUA VIDA](2026/2026-04-23-nao-despreze-o-nada-o-que-voce-canta-define-sua-vida-ohcvzedzq3c.md) | 43:54 | [abrir](https://www.youtube.com/watch?v=oHCvZeDZQ3c) |
 | 2026-04-21 | [Cuidado Com As Distrações](2026/2026-04-21-cuidado-com-as-distracoes-cmokvnaae9i.md) | 1:00:15 | [abrir](https://www.youtube.com/watch?v=CmOkVnAaE9I) |
+| 2026-04-14 | [VOCÊ NÃO É UM ERRO: A VERDADE QUE VAI MUDAR SUA IDENTIDADE HOJE](2026/2026-04-14-voce-nao-e-um-erro-a-verdade-que-vai-mudar-sua-identidade-ho-bn-u0k8tljg.md) | 29:51 | [abrir](https://www.youtube.com/watch?v=Bn-U0K8Tljg) |
