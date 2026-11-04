@@ -6,7 +6,8 @@
  "inicio_coleta": "2026-11-04 14:36:48",
  "concluidos": [
   111,
-  110
+  110,
+  109
  ],
  "historico": [
   {
@@ -33,6 +34,19 @@
    "bytes_texto": 23840,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-10-27-o-amor-de-deus-rff8tq0n0jk.md",
+   "commit": "4aabe79"
+  },
+  {
+   "id": 109,
+   "tag": "[RC-109]",
+   "titulo": "Ninguém Encontra Quem Deus Esconde | Pr Raique Carmelo",
+   "fim": "2026-11-04 14:37:11",
+   "segundos": 4.3,
+   "palavras": 4613,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 26952,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-10-20-ninguem-encontra-quem-deus-esconde-awb2pc9q5zy.md",
    "commit": ""
   }
  ],
@@ -41,13 +55,13 @@
  "revisar": [],
  "pid": 55466,
  "em_andamento": {
-  "msg_id": 110,
-  "tag": "[RC-110]",
-  "titulo": "O Amor de Deus | Pr Raique Carmelo",
+  "msg_id": 109,
+  "tag": "[RC-109]",
+  "titulo": "Ninguém Encontra Quem Deus Esconde | Pr Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 14:36:57",
+  "inicio": "2026-11-04 14:37:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
