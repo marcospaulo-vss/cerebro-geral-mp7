@@ -102,14 +102,15 @@
     93,
     94,
     95,
-    96
+    96,
+    97
   ],
   "em_andamento": {
-    "msg_id": 96,
-    "tag": "[RM-096]",
-    "titulo": "Live102: GET BACK WITH YOUR EX, YES OR NO?",
-    "modulo": "Vale a pena voltar (PT)",
-    "submodulo": "Pamela Magalhães",
+    "msg_id": 97,
+    "tag": "[RM-097]",
+    "titulo": "5 TRIGGERS TO WIN BACK YOUR EX AND MAKE HER WANT TO GET BACK WITH YOU.",
+    "modulo": "Reconquista (PT)",
+    "submodulo": "Caroline Lemos | Reconquista",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
