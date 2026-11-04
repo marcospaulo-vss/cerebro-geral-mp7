@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-10-28
+atualizado: 2026-11-04
 ---
 
 # Mapa por área dos cérebros de referência
@@ -41,6 +41,7 @@ Onde fica a transcrição bruta de cada um:
 | Bruno Bracaioli | [[cursos/claude-code-architect-bracaioli/00_INDICE_CLAUDE_CODE_ARCHITECT\|índice Claude Code Architect]] (em `cursos/`) |
 | Luiz Eduardo (Promovaweb) | [[cursos/formacao-promova-web/00_INDICE_FORMACAO_PROMOVA_WEB\|índice Promovaweb]] (em `cursos/`) |
 | Jev (TypeSafe AI) | [[cerebros_referencias/Jev_TypeSafe/notas_curso/00-mapa-dos-videos\|mapa dos 47 vídeos]]; transcrições em `cursos/jev-youtube/` e `cursos/jev-youtube-gringo/` |
+| Lei do silêncio pós-término | [[cerebros_referencias/Lei_do_Silencio/notas_curso/00-mapa-dos-videos\|mapa dos 50 vídeos]]; transcrições em `cursos/lei-do-silencio-youtube/` |
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
@@ -67,6 +68,7 @@ Onde fica a transcrição bruta de cada um:
 | Bruno Bracaioli | Claude Code, CLAUDE.md, skills, hooks, MCP, multi-agentes, tráfego com agentes | [P] | 50 gravações (47 h), 7 frameworks, 7 notas | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|Bruno: perfil]] | Copy e vendas; o módulo de tráfego é análise crítica, não manual de mídia |
 | Luiz Eduardo (Promovaweb) | VPS e Docker Swarm, stack MarTech open source, n8n que não perde dado (filas, erros, escala), Evolution API 2 e Chatwoot, Mautic completo (segmentos, campanhas, opt-in, webinar), Segundo Cérebro e time blocking | [P] | 460 aulas lidas (91 h), 7 frameworks, 18 notas por faixa, consulta rápida | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|Promovaweb: perfil]]; [[cerebros_referencias/Luiz_Eduardo_Promovaweb/CONSULTA_RAPIDA\|Promovaweb: consulta rápida]]; [[cursos/formacao-promova-web/notas/dossie-automacoes-n8n-whatsapp\|Promovaweb: dossiê de automações]] | Copy e venda; empreendedorismo (F461–F462) não transcrito; Mautic gravado na versão 4 |
 | Jev (TypeSafe AI) | Modelo de decisão que não gera texto: classificar, rotear, pontuar e verificar dentro de automações e agentes, com confiança calibrada | [P] | 47 vídeos (20 h; 20 PT e 27 internacionais, 6 com o fundador), 8 frameworks, 7 notas | [[cerebros_referencias/Jev_TypeSafe/PERFIL_E_FRAMEWORKS\|Jev: perfil]]; [[cerebros_referencias/Jev_TypeSafe/aplicacao-mp7\|Jev: aplicação no MP7]] | Não é especialista nem método de venda; é uma ferramenta de outubro de 2026, sem documentação oficial lida e mudando rápido |
+| Lei do silêncio pós-término | Contato zero depois do término: consensos, divergências e o que não tem fonte | [P] | 50 vídeos (13,7 h), 3 notas | [[cerebros_referencias/Lei_do_Silencio/PERFIL_E_FRAMEWORKS\|Lei do silêncio: dossiê]] | Tema, não especialista; promessas e ciência sem fonte, parte com técnicas de manipulação |
 | Érico Rocha | Fórmula de Lançamento: semente, clássico e relâmpago, Roma e objeções, oferta e preço, script de vendas, réguas e carrinho, tráfego por etapa, depoimentos e debriefing | [P] | 64 módulos, 412 aulas (182 h), 11 frameworks, 12 notas de módulo + mapa das aulas | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Érico: perfil]]; [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Érico: aplicacao-participa]] | Holding e serviço jurídico em si; metade é infoproduto e tráfego de ticket baixo; venda 1 a 1 só na reunião de fechamento e na recuperação; 7 aulas sem legenda e o aulão de CapCut vazio |
 | Raian Santos | Posicionamento, mentalidade, leitura, livros como ativo | [L] | 2 vídeos (103 livros; top 5) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | Método ou framework de venda, copy ou mensageria |
 | Especialistas Obsidian | Obsidian: estrutura do cofre e MOCs, links, tags e YAML, Templater, Dataview, captura e processamento, backup e IA no cofre | [P] | 31 vídeos em português (2022 e 2023), 6 frameworks, 4 notas de módulo + mapa | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|Obsidian: perfil]] | Nada de negócio, só método de organizar nota; telas e plugins datados; consultas e modelos reconstruídos pela fala (testar antes) |
