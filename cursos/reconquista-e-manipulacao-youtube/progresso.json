@@ -37,14 +37,15 @@
     28,
     29,
     30,
-    31
+    31,
+    32
   ],
   "em_andamento": {
-    "msg_id": 31,
-    "tag": "[RM-031]",
-    "titulo": "4 signs of emotional abuse - Viann Nguyen-Feng",
-    "modulo": "Manipulação e hoovering (EN)",
-    "submodulo": "TED-Ed",
+    "msg_id": 32,
+    "tag": "[RM-032]",
+    "titulo": "Como RECONQUISTAR um amor perdido em 5 passos (INFALÍVEL)",
+    "modulo": "Reconquista (PT)",
+    "submodulo": "Escola do Amor - The Love School",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
