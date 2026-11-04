@@ -46,7 +46,8 @@
   73,
   72,
   71,
-  70
+  70,
+  69
  ],
  "historico": [
   {
@@ -593,6 +594,19 @@
    "bytes_texto": 33730,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-07-o-milagre-comeca-antes-do-toque-essa-revelacao-vai-mudar-sua-i8oce5ashmq.md",
+   "commit": "fe93b66"
+  },
+  {
+   "id": 69,
+   "tag": "[RC-069]",
+   "titulo": "Solucionador de Problemas | Pr Raique Carmelo - @LucasTorresOfc | Conf Vida Abundante",
+   "fim": "2026-11-04 15:06:38",
+   "segundos": 4.2,
+   "palavras": 8068,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 46505,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-04-solucionador-de-problemas-v3ym2u7u_xg.md",
    "commit": ""
   }
  ],
@@ -601,13 +615,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 70,
-  "tag": "[RC-070]",
-  "titulo": "O MILAGRE COMEÇA ANTES DO TOQUE 😳 (essa revelação vai mudar sua fé) | Pr Raique Carmelo",
+  "msg_id": 69,
+  "tag": "[RC-069]",
+  "titulo": "Solucionador de Problemas | Pr Raique Carmelo - @LucasTorresOfc | Conf Vida Abundante",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:06:14",
+  "inicio": "2026-11-04 15:06:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
