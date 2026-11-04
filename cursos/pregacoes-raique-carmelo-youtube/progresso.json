@@ -30,7 +30,8 @@
   90,
   88,
   86,
-  87
+  87,
+  85
  ],
  "historico": [
   {
@@ -369,6 +370,19 @@
    "bytes_texto": 7167,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-09-segunda-abundante-aedj__-f0fi.md",
+   "commit": "00feddc"
+  },
+  {
+   "id": 85,
+   "tag": "[RC-085]",
+   "titulo": "Provisão, Proteção e Destino | TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Get Church Curitiba",
+   "fim": "2026-11-04 15:01:52",
+   "segundos": 6.5,
+   "palavras": 8397,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 49504,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-06-03-provisao-protecao-e-destino-ydkuythgabq.md",
    "commit": ""
   }
  ],
@@ -377,13 +391,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 87,
-  "tag": "[RC-087]",
-  "titulo": "SEGUNDA ABUNDANTE | Pr Raique Carmelo @GetWorship",
+  "msg_id": 85,
+  "tag": "[RC-085]",
+  "titulo": "Provisão, Proteção e Destino | TERÇA ABUNDANTE | Pr Raique Carmelo @GetWorship | Get Church Curitiba",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:01:28",
+  "inicio": "2026-11-04 15:01:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

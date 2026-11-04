@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-26 de 111 transcritas (18.5 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+27 de 111 transcritas (19.6 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -14,7 +14,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 - **Não Esqueça o Que Deus Já Fez**: [1](2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01-upklar94myk.md) · [2](2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02-uls7chisy2a.md)
 - **Tabernáculo de Moisés**: [1](2026/2026-06-30-tabernaculo-de-moises-pt-01-9mwlsxsrmsm.md) · [2](2026/2026-07-07-tabernaculo-de-moises-pt-02-psaxvcif590.md) · [3](2026/2026-07-14-tabernaculo-de-moises-pt-03-gsctgs8mcb8.md) · [4](2026/2026-07-21-tabernaculo-de-moises-pt-04-rfsx6bz4vww.md) · [5](2026/2026-07-28-tabernaculo-de-moises-pt-05-jyjw9xkf0qi.md)
 
-## 2026 (26)
+## 2026 (27)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -44,3 +44,4 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-06-16 | [O Perigo do Esquecimento](2026/2026-06-16-o-perigo-do-esquecimento-6o4i1ardxx8.md) | 32:43 | [abrir](https://www.youtube.com/watch?v=6O4I1aRdXx8) |
 | 2026-06-09 | [O Perigo do Esquecimento prt. 1](2026/2026-06-09-o-perigo-do-esquecimento-prt-1-vnlwjxn5d7k.md) | 50:20 | [abrir](https://www.youtube.com/watch?v=VNlwJXn5d7k) |
 | 2026-06-09 | [SEGUNDA ABUNDANTE](2026/2026-06-09-segunda-abundante-aedj__-f0fi.md) | 17:46 | [abrir](https://www.youtube.com/watch?v=AeDj__-f0fI) |
+| 2026-06-03 | [Provisão, Proteção e Destino](2026/2026-06-03-provisao-protecao-e-destino-ydkuythgabq.md) | 1:06:14 | [abrir](https://www.youtube.com/watch?v=YDkUyTHgAbQ) |
