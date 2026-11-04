@@ -10,14 +10,15 @@
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "em_andamento": {
-    "msg_id": 4,
-    "tag": "[LS-04]",
-    "titulo": "O PODER DO SILÊNCIO | Marcos Lacerda, psicólogo",
-    "modulo": "O poder do silêncio",
-    "submodulo": "Nós da Questão",
+    "msg_id": 5,
+    "tag": "[LS-05]",
+    "titulo": "Foque em você e desapegue em silêncio ",
+    "modulo": "Superar e desapegar",
+    "submodulo": "Marina Cardoso",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
