@@ -1,6 +1,6 @@
 ---
 tipo: plano
-atualizado: 2026-10-29
+atualizado: 2026-11-04
 status: projeção para decisão do Marcos Paulo
 ---
 
@@ -9,6 +9,27 @@ status: projeção para decisão do Marcos Paulo
 Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]. Calendário: gp-operacoes, `projetos/2026-11-seminario-conjunto/concepcao.md` (CPL 1 09/11, CPL 2 10/11, CPL 3 e carrinho 11/11, replay 12/11, treplay 13/11, fechamento 15/11).
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
+
+## Reajuste de 04/11/2026, desde o "faltam 6" (rascunho, aguarda decisão do Marcos Paulo)
+
+Premissas: R$ 0,07 por envio; Live 4 com ~14.760 por toque; base cresce ~500 por dia (28/10 a 04/11); ~6.000 fora do grupo; ~16.800 na ponte; ~17.000 por toque de 09 a 12/11. Cada 1.000 leads a mais na semana de 09/11 somam ~R$ 1.190 em 17 toques.
+
+| Período | O que | Toques | Só fora do grupo em 05 a 07/11 | Todos em 05 a 07/11 |
+|---|---|---|---|---|
+| 03/11 | Faltam 6, já enviado e pago | 1 | R$ 391 | R$ 391 |
+| 04/11 | Live 4 | 3 | R$ 3.100 | R$ 3.100 |
+| 05 a 07/11 | Faltam 4, 3 e 2 | 3 | R$ 1.260 | R$ 3.315 |
+| 08/11 | Ponte, faltam 1 | 1 | R$ 1.176 | R$ 1.176 |
+| **Esta semana, a pagar** | sem o faltam 6 | 7 | **R$ 5.536** | **R$ 7.591** |
+| 09 a 11/11 | CPLs, 5 toques por dia | 15 | R$ 17.850 | R$ 17.850 |
+| 12/11 | Replay, se o Arthur liberar | 2 | R$ 2.380 | R$ 2.380 |
+| **Semana que vem** | | 17 | **R$ 20.230** | **R$ 20.230** |
+| **Total a pedir** | | 24 | **R$ 25.766** | **R$ 27.821** |
+| **Com 5% de reserva** | | | **~R$ 27.100** | **~R$ 29.200** |
+
+Fora da conta: ligação por robô (~R$ 7.600 na conta de 29/10, base de 15 mil) e os 2 extras de comparecimento por dia (6 toques, ~R$ 7.140).
+
+Saldo da conta Infobip: R$ 5.825,99 em 03/11 às 18h41 e R$ 159,60 em 04/11 às 11h40. O PB gastou R$ 390,88 nesse intervalo; o saldo é da conta inteira e os outros números dispararam na mesma janela (notas de 03/11).
 
 ## Projeto todo com comparecimento e ligação (29/10/2026, teto de R$ 35 mil)
 
