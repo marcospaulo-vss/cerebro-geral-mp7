@@ -5,7 +5,7 @@ atualizado: 2026-11-04
 
 # Pregações do Pr. Raique Carmelo
 
-158 de 163 transcritas (143.8 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
+159 de 163 transcritas (144.9 h). Fonte: [Get Church TV](https://www.youtube.com/@Getchurchtv).
 Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o nome; achada pela descrição.
 
 ## Séries
@@ -102,7 +102,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2026-01-06 | 🔎 [PODGET](2026/2026-01-06-podget-9agnnt-eepi.md) | 1:18:35 | [abrir](https://www.youtube.com/watch?v=9agnnT-eEPI) |
 | 2026-01-06 | 🔎 [SEGUNDA ABUNDANTE](2026/2026-01-06-segunda-abundante-sd_vih5b2ls.md) | 40:50 | [abrir](https://www.youtube.com/watch?v=SD_vIH5b2Ls) |
 
-## 2025 (58)
+## 2025 (59)
 
 | Data | Pregação | Duração | Vídeo |
 |---|---|---|---|
@@ -134,6 +134,7 @@ Ficha: [[cursos/pregacoes-raique-carmelo-youtube/CURSO]]. 🔎 = título sem o n
 | 2025-10-28 | [Renove Sua Visão](2025/2025-10-28-renove-sua-visao-03vvyskb7j4.md) | 51:15 | [abrir](https://www.youtube.com/watch?v=03vvYsKb7J4) |
 | 2025-10-28 | 🔎 [SEGUNDA ABUNDANTE](2025/2025-10-28-segunda-abundante-16vwkpfaoak.md) | 49:50 | [abrir](https://www.youtube.com/watch?v=16VwkPfaoAk) |
 | 2025-10-21 | [A Mensagem que ABALOU Floripa](2025/2025-10-21-a-mensagem-que-abalou-floripa-ehl4ckgfpmm.md) | 1:02:30 | [abrir](https://www.youtube.com/watch?v=Ehl4CKGFPmM) |
+| 2025-10-21 | 🔎 [PODGET](2025/2025-10-21-podget-9ti5fwk-de0.md) | 1:05:50 | [abrir](https://www.youtube.com/watch?v=9tI5fWk-De0) |
 | 2025-10-14 | [Descobri O Que Preenche O Vazio](2025/2025-10-14-descobri-o-que-preenche-o-vazio-tjsbawahzm4.md) | 47:55 | [abrir](https://www.youtube.com/watch?v=tJsBAwahzM4) |
 | 2025-10-07 | [Frutos do Destino](2025/2025-10-07-frutos-do-destino-53brpgb6o38.md) | 51:10 | [abrir](https://www.youtube.com/watch?v=53BrPGB6o38) |
 | 2025-09-30 | [PROMESSA INESQUECÍVEIS](2025/2025-09-30-promessa-inesqueciveis-epcy7mr5d_i.md) | 1:00:20 | [abrir](https://www.youtube.com/watch?v=EpcY7mR5D_I) |
