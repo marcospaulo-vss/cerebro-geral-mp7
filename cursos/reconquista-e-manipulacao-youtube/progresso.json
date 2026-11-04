@@ -76,14 +76,15 @@
     67,
     68,
     69,
-    70
+    70,
+    71
   ],
   "em_andamento": {
-    "msg_id": 70,
-    "tag": "[RM-070]",
-    "titulo": "A MANIPULAÇÃO no RELACIONAMENTO ABUSIVO com Dra Anahy D'Amico",
-    "modulo": "Manipulação e abuso (PT)",
-    "submodulo": "amores possíveis",
+    "msg_id": 71,
+    "tag": "[RM-071]",
+    "titulo": "O QUE ACONTECE NO CÉREBRO EM UM TÉRMINO DE RELACIONAMENTO?",
+    "modulo": "Vale a pena voltar (PT)",
+    "submodulo": "Eslen Delanogare",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
