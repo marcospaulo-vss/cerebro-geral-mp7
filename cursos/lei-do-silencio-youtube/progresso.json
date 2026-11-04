@@ -48,14 +48,15 @@
     39,
     40,
     41,
-    42
+    42,
+    43
   ],
   "em_andamento": {
-    "msg_id": 42,
-    "tag": "[LS-42]",
-    "titulo": "CONTATO ZERO - VIRE O JOGO E DEIXE ELE DESESPERADO",
+    "msg_id": 43,
+    "tag": "[LS-43]",
+    "titulo": "ISSO faz ELA VOLTAR depois do NÃO-CONTATO",
     "modulo": "Reconquista e contato zero",
-    "submodulo": "Joyce Borges - \"Mulher Exceção\" ",
+    "submodulo": "Daniel Alfem",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
