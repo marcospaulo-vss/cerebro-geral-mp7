@@ -40,14 +40,15 @@
     31,
     32,
     33,
-    34
+    34,
+    35
   ],
   "em_andamento": {
-    "msg_id": 34,
-    "tag": "[LS-34]",
-    "titulo": "QUEBRE O CONTATO ZERO APENAS SE ISSO ACONTECER",
+    "msg_id": 35,
+    "tag": "[LS-35]",
+    "titulo": "Por que o seu silêncio é tão poderoso e faz ele(a) voltar para você?",
     "modulo": "Reconquista e contato zero",
-    "submodulo": "Alexander Voger",
+    "submodulo": "Luciano Castro",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
