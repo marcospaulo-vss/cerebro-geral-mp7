@@ -42,7 +42,8 @@
   77,
   76,
   74,
-  75
+  75,
+  73
  ],
  "historico": [
   {
@@ -537,6 +538,19 @@
    "bytes_texto": 28375,
    "bytes_audio": 0,
    "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-24-a-luz-que-muda-tudo-nao-e-do-sol-voce-precisa-entender-isso-jl_6hzo_0y4.md",
+   "commit": "7507bad"
+  },
+  {
+   "id": 73,
+   "tag": "[RC-073]",
+   "titulo": "NÃO DESPREZE O NADA: O QUE VOCÊ CANTA DEFINE SUA VIDA | Raique Carmelo",
+   "fim": "2026-11-04 15:05:25",
+   "segundos": 4.7,
+   "palavras": 4738,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 27710,
+   "bytes_audio": 0,
+   "arquivo": "cursos/pregacoes-raique-carmelo-youtube/transcricoes/2026/2026-04-23-nao-despreze-o-nada-o-que-voce-canta-define-sua-vida-ohcvzedzq3c.md",
    "commit": ""
   }
  ],
@@ -545,13 +559,13 @@
  "revisar": [],
  "pid": 60078,
  "em_andamento": {
-  "msg_id": 75,
-  "tag": "[RC-075]",
-  "titulo": "A LUZ QUE MUDA TUDO NÃO É DO SOL (VOCÊ PRECISA ENTENDER ISSO!) | Raique Carmelo",
+  "msg_id": 73,
+  "tag": "[RC-073]",
+  "titulo": "NÃO DESPREZE O NADA: O QUE VOCÊ CANTA DEFINE SUA VIDA | Raique Carmelo",
   "modulo": "2026",
   "submodulo": "Get Church TV",
   "size_mb": 0,
-  "inicio": "2026-11-04 15:05:03",
+  "inicio": "2026-11-04 15:05:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
