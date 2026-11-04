@@ -28,6 +28,7 @@ Voltar para [[cursos/CONTEXT]].
 | Big Black Friday Infinita (Lançamento Relâmpago) | aplicado (transcrição Hotmart HLS) | 2026-10-18 | [[cursos/black-friday-infinita/CURSO]] |
 | Laboratório de Influencers IA - InfluLab (Gabriel Morais) | concluído 100% (69 aulas transcritas, 18.57h) | 2026-10-18 | [[cursos/Laboratorio_de_Influencers_IA_InfluLab/00_INDICE_INFLULAB]] |
 | Formação - Promova Web (Luiz Eduardo Fonseca) | 460 aulas transcritas e integradas (99,6%); 7 frameworks, mapa mental Mermaid, ficha de pessoa e método N8N x WhatsApp aplicados | 2026-10-21 | [[cursos/formacao-promova-web/CURSO]] |
+| Lei do silêncio pós-término (YouTube) | lido (50 vídeos, 13,7 h); dossiê em cerebros_referencias/Lei_do_Silencio | 2026-11-04 | [[cursos/lei-do-silencio-youtube/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].

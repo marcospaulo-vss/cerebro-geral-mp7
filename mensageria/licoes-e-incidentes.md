@@ -3,7 +3,7 @@ tipo: referencia
 dominio: mensageria
 dono: Marcos Paulo
 status: rascunho
-atualizado: 2026-10-19
+atualizado: 2026-10-23
 ---
 
 # Lições, incidentes e segurança da mensageria
@@ -29,6 +29,8 @@ Volta para [[mensageria/CONTEXT]]. Regras que vieram destes incidentes: [[mensag
 | 31/07 | Trocar o grupo ativo derrubou o ingresso: cerca de 440 leads perdidos | Conferir a coorte do dia após toda troca |
 
 Resultado de 18/10 (base semanal): 21.636 envios, 10 entradas no grupo e R$ 1.589 gastos, cerca de R$ 159 por entrada.
+
+**Do próprio Marcos Paulo:** os incidentes do ATM do Prof. Marcio (19 a 23/10/2026), com a regra de cada um, estão em [[projetos/grupo-participa/prof-marcio/atm-2026-10/fechamento|Fechamento do ATM Marcio]], seção 4.
 
 ## Regras de operação que se repetem
 

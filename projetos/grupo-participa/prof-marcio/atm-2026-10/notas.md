@@ -1,7 +1,7 @@
 ---
 tipo: bloco-de-notas
 projeto: atm-marcio-2026-10
-atualizado: 2026-10-21
+atualizado: 2026-10-23
 ---
 
 # Bloco de notas · ATM Marcio (out/2026)
@@ -123,3 +123,12 @@ Status: **FEITO** · **AGENDADO** · **PENDENTE** · **SUSPENSO**. Importância:
 | 10h30 | API | Revisão com o log da Infobip de 21/10 (ainda disponível; 20/10 já expirou): entregues e falhas finais de cada disparo de 21/10 | 21/10 conferido por bulkId | ALTA |
 | 10h30 | API | **O "custo dobrado" do L1 era outro projeto:** na janela de 18h30 a conta mandou 17.931 mensagens, 8.160 do projeto P3 pelo número 7946. Custo do L1 + G2 corrigido para R$ 0,0745/msg (R$ 727,43); R$ 607,68 eram do P3 | total API do ATM: **R$ 4.075,06** (R$ 998,93 estimado: R1 e R2) | ALTA |
 | 10h30 | E-mail | Métricas finais do ActiveCampaign + coluna de aberturas verificadas (sem robô) e linha TOTAL | 61.405 enviados · 5.801 aberturas únicas (1.889 verificadas) · 183 cliques · 65 descadastros | ALTA |
+| 11h | Projeto | **Ações do ATM encerradas.** Fechamento com números finais, acertos, erros e processo | [[projetos/grupo-participa/prof-marcio/atm-2026-10/fechamento\|fechamento.md]] · API R$ 4.075,06 · 439 inscritos | ALTA |
+| 17h45 | Grupo | Projeto reaberto para documentar o grupo: aba **GRUPO** da planilha com os 15 envios do SendFlow (campanha `atm-21-2026-10`), nome `atm-21-2026-10 · grupo · grpNN · …`, copy, link, imagem, número e métricas | 8.110 destinatários · 3.805 receberam · 4.442 leram · 8 grupos, 485 participantes, 1.147 cliques no link de entrada. Erros: ao vivo 5 saiu duas vezes (20h00 e 20h10); ao vivo 7 saiu sem link às 20h30 e foi reenviada às 20h40 | MÉDIA |
+| 17h45 | E-mail | Aba **EMAIL** (a que alimenta o DASHBOARD) com as 21 campanhas e o rascunho 3620: nome com a tag, corpo, link do botão, métricas, campanha AC e observações. Links do Zoom (3618 e 3619) conferidos no AC | a aba EMAIIL ficou como cópia antiga, pode ser apagada | MÉDIA |
+| 18h05 | Grupo | Extensão das duas opções até as 19h: grp16 aprovada pelo Marcos Paulo (texto dele), arte `atm_ext19`; nome dos 8 grupos → "⏰ ATÉ 19H · Holding de 3 células #N" e descrição nova pelo SendFlow | ele envia pelo painel · API e e-mail da extensão aguardando aprovação | ALTA |
+| 18h25 | API | Templates `atm21_thb27_u1` (texto dele) e `atm21_thb27_u2` (texto neutro; as duas opções na arte `atm_thb27c`, preta, sem logo) submetidos como Utility, botão Ver detalhes → renov-out26 (utm infobip) | u2 voltou MARKETING; u1 em análise; disparo só com ordem | ALTA |
+| 18h27 | E-mail | Extensão até 19h (AC 3662, `pecas/emails/atm_insc_e4_ext19.html`) para a lista 628, liberada por ele | aguardando aprovação da AC (status 7) | ALTA |
+| 18h40 | API | Mais 4 versões Utility (u3 a u6) com arte neutra de aviso de prazo; u1 e u2 voltaram MARKETING e não foram usadas | u3 e u5 aprovadas UTILITY | ALTA |
+| 18h45 | API | Extensão até 19h (`atm21_thb27_u3`, Utility, arte `atm_thb27c`) para a base do CSV de cruzamento, liberada por ele | 548 aceitos (5211: 367 · 7946: 181) · ~R$ 40,83 estimado · teste no 1203 antes | ALTA |
+| 18h46 | E-mail | AC 3662 enviado | 539 enviados | ALTA |

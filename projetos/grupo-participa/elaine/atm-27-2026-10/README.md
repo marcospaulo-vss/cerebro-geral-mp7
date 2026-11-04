@@ -135,8 +135,7 @@ Fonte: `departamentos/marketing/areas/mensageria/processos/abrir-grupos.md` e `p
 | **Estratégia de API** (Infobip, L2 e L3, 22 a 27/10, teste de formato, custo) | [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/api]] |
 | **Estratégia de e-mail** (ActiveCampaign, L1, 22 a 27/10) | [[projetos/grupo-participa/elaine/atm-27-2026-10/planos/email]] |
 | **Copies de onboarding** (API Unnichat, e-mail com HTML A/B/C, boas-vindas fixada do grupo), com as imagens | [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/README]] (`copy/onboarding/`) |
-| **Copies de reativação por API** (13 peças, cada uma com a arte) | [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/api/reativacao]] (`copy/api/`) |
-| **Copies de reativação por e-mail** (7 e-mails) | [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/email/reativacao]] (`copy/email/`) |
+| **Todas as copies, uma por peça** (API, e-mail e grupo), por etapa e na ordem da planilha, com template, arte, link e Google Docs | [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/README]] (`copy/<canal>/<etapa>/`) |
 | Fotos e identidade da Dra. Elaine | [[projetos/grupo-participa/elaine/referencias/README]] |
 | O que foi feito e o que está pendente | [[projetos/grupo-participa/elaine/atm-27-2026-10/notas\|Bloco de notas]] |
 | Concepção do ATM 1 (o modelo) | `empresa/projetos/2026-10-atm-elaine-1/concepcao.md` |

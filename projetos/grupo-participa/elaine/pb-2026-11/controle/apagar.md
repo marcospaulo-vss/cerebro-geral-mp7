@@ -1,0 +1,32 @@
+---
+tipo: controle
+atualizado: 2026-10-29
+---
+
+# APAGAR · o que saiu de uso no PB
+
+Regra do Marcos Paulo (29/10/2026): toda arte, doc ou arquivo que não for usado vai para a pasta APAGAR, nunca é apagado direto. Ele apaga quando quiser. Antes de mover, conferir que nada na planilha de mensageria aponta para o arquivo.
+
+| Onde | Pasta |
+|---|---|
+| Drive | [APAGAR · arquivos e artes não usados (PB)](https://drive.google.com/drive/folders/1GVC5BpnLuuaiKeUreE5f0LNns3-k-UNd), dentro da pasta da régua |
+| Mac | `~/Downloads/APAGAR-pb/` (fora do git; tem export de lead) |
+
+## 29/10/2026
+
+**Drive (movido para APAGAR):**
+- Pastas antigas de 26/10: `01 · Aquecimento`, `02 · CPL 1`, `03 · CPL 2`, `04 · CPL 3` (substituídas por `MENSAGERIA COMPLETA · versão atual (28-10)`; nenhum doc delas está na planilha).
+- Docs `zz · ANTIGO (não usar) · aquecimento 26-10 a 08-11` e a planilha antiga `PB 2026-11 · Régua de mensageria e métricas`.
+- Da pasta `05 · Grupo`: os 5 docs que a planilha não usa (03-11 a 08-11 antigos: falta 5, 4, 3, 2 e 1 dia). Os 3 que a aba GRUPO usa ficaram.
+- Subpasta `artes não usadas (gist)`: 30 artes tiradas do gist (abaixo).
+
+**Não consegui mover (são da conta do Marcos Paulo, o conector é da Isabela):** a pasta solta `01.1 · Contagem e ponte · 04 a 08-11` na raiz da régua e as subpastas `E-mail` dentro de `MENSAGERIA COMPLETA` (sem uso desde que o e-mail saiu). Mover à mão.
+
+**Gist (tiradas do gist, cópia no Drive e em `~/Downloads/APAGAR-pb/artes-gist/`):** 30 artes.
+- Live 2, versões que não saíram: `pb_aq_live2_hoje`, `pb_aq_live2_1hora`, e `_conv`, `_conv2`, `_conv3`, `_esp` de hoje, 1 hora e ao vivo. Saiu só a `_conv4`.
+- `pb_aq_agenda_escura_live2` (post de grupo da Live 2 cancelado).
+- Prévias de e-mail (o PB não envia mais e-mail): `previa_aq-live2-e3`, `previa_aq-live2-e4`, `previa_cpl1/2/3-email-01..04`, e `previa_aq-live2-a2` (prévia da API antiga da Live 2).
+
+**Mac (`~/Downloads/APAGAR-pb/arquivos-locais/`):** exports de lead e bases de 26 e 27/10, a planilha antiga em xlsx, o doc de revisão da recuperação de 27/10 (html e pdf), a estratégia de recuperação em md, uma cópia solta de `pb_rec_grupo_esp.jpg` e o export antigo da planilha de leads.
+
+**Planilha de mensageria (29/10, 10h):** as 7 abas antigas (GRUPO (ANTIGA), API (ANTIGA), EMAIL, EMAIIL, SMS, CAMPANHAS_CONFIG e LINK, as duas últimas sobras do seminário de setembro) foram copiadas para a planilha [APAGAR · abas antigas da planilha de mensageria do PB (29-10)](https://docs.google.com/spreadsheets/d/1f3_z0ZDsbsOAeRmOHooZZPCXt3w6GXfdqkJGvDaP8uU/edit), na pasta APAGAR, e tiradas da planilha do PB. Nenhuma aba atual puxava dado delas.

@@ -262,3 +262,11 @@ Agradecimento + próximo passo, assinado "Forte abraço, Prof. Marcio". Sem prom
 - [ ] Mensagem fixada publicada e fixada
 - [ ] Link da sala testado no celular, em 4G (Érico 07)
 - [ ] Quem opera o grupo e em que celular
+
+### 23/10 · grp16 · extensão até 19h · APROVADA (Marcos Paulo)
+
+Imagem: `pecas/artes/atm_ext19.png`. Nome dos grupos: ⏰ ATÉ 19H · Holding de 3 células #N. Descrição: as duas opções abertas até hoje, sexta, 23/10, às 19h, com o link.
+
+> As duas opções que eu abri na reunião continuam abertas: a Implementação Assistida, com o meu acompanhamento, ou o ingresso no Time Holding Brasil, com acesso ao Holding Masters. A gente vai estender impreterivelmente até as 19h, horário de Brasília.
+>
+> Escolha a sua opção aqui: o.timeholdingbrasil.com.br/renov-out26-grupo

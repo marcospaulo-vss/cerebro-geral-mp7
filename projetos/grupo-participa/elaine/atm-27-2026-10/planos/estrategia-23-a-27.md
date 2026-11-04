@@ -3,7 +3,7 @@ tipo: plano
 projeto: sem-atm-27-2026-10
 status: v2 · estratégia + todas as copies de 23 a 27/10 num arquivo só · versão média · API e e-mail configurados em 23/10
 atualizado: 2026-10-23
-fonte: projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10.md e dias/2026-10-21.md (o modelo); Infobip, templates do 2976 lidos em 23/10 (textos abaixo são os aprovados); ActiveCampaign, lista 640 lida em 23/10; copy/email/reativacao.md (E1 a E5)
+fonte: projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10.md e dias/2026-10-21.md (o modelo); Infobip, templates do 2976 lidos em 23/10 (textos abaixo são os aprovados); ActiveCampaign, lista 640 lida em 23/10; copy/email/_antigos/reativacao.md (E1 a E5; por peça em copy/email/1-reativacao/)
 ---
 
 # ATM 2 da Dra. Elaine · estratégia e copies de 23 a 27/10
@@ -213,11 +213,27 @@ Para inscritos que não estão no grupo. Usa o fluxo do onboarding no n8n (toque
 |---|---|---|---|
 | `sem_atm_27_2026_10_insc_u2` | UTILITY, aprovado | `sem_atm_27_insc.jpg` | resposta rápida **Entrar no grupo** e **Sair** |
 
+**REC2 pausado** em 26/10 15h35 a pedido do Marcos Paulo (o GRP1 saiu para os 92 fora do grupo às 15h30).
+
 > Olá! Aqui é a Dra. Elaine Montenegro.
 >
 > Aviso: inscrição registrada na minha Reunião com os Guardiões do Legado, terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom.
 >
 > Confira mais informações abaixo.
+
+### GRP1 · disparo único · recuperação do grupo com link (novo, 26/10)
+
+Para inscritos que não estão no grupo. Link no corpo e no botão, sem depender do fluxo do n8n.
+
+| Template | Categoria | Arte | Botões |
+|---|---|---|---|
+| `sem_atm_27_2026_10_grp1_u1` | UTILITY, aprovado 26/10 14h56 | `sem_atm_27_grupo.jpg` | URL **Entrar no grupo** (`sndflw.com/i/sematmout2`) e resposta rápida **Sair** |
+
+> Olá! Aqui é a Dra. Elaine Montenegro.
+>
+> Aviso para inscritos: a Reunião com os Guardiões do Legado é na terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala é enviado no grupo dos inscritos.
+>
+> Caso ainda não tenha entrado no grupo, o acesso é por aqui: https://sndflw.com/i/sematmout2
 
 ### V1 · seg 26, 19h30 · véspera (novo)
 
@@ -427,12 +443,38 @@ Rascunho. Sai quando o Marcos Paulo mandar, com o link do checkout do Arthur.
 
 ---
 
-# Parte 4 · Grupo
+# Parte 4 · Grupos antigos
 
-Frente Grupo (Sendflow). Sem `@all`, áudio no máximo 5 encaminhamentos por vez. A boas-vindas fixada está em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/grupo|copy/onboarding/grupo]].
+Frente Grupo (SendFlow), disparada pelo Marcos Paulo **nos grupos antigos dos Seminários** (as pessoas já estão lá e já participaram; não é boas-vindas). Objetivo: inscrição na página, nunca o link da sala. **Régua completa, com as copies e o link `o.guardioesdolegado.com.br/atm1-grupo`, em [[projetos/grupo-participa/elaine/atm-27-2026-10/copy/grupo/regua|copy/grupo/regua]] e na aba GRUPO da planilha** (23/10, 17h55). Sem `@all`, sem renomear os grupos.
 
-| Peça | Quando | Texto |
+| Peça | Quando | O quê |
 |---|---|---|
+| GA1 | sex 23, 19h30 | Volta ao grupo + convite |
+| GA2 | sáb 24, 10h | O Rafael (texto; sem áudio) |
+| GA3 | dom 25, 18h | Enquete: a família saberia o que fazer? |
+| GA4 | dom 25, 20h15 | O relógio (ITCMD) |
+| GA5 | seg 26, 17h | É amanhã |
+| GA6 | ter 27, 8h | É hoje |
+| GA7 | ter 27, 14h | Hoje às 19h30 |
+| GA8 | ter 27, 18h30 | Falta 1 hora |
+| GA9 | ter 27, 19h30 | Começou, ainda dá tempo |
+
+O grupo novo (`sndflw.com/i/sematmout2`) recebe só os inscritos: a boas-vindas fixada ([[projetos/grupo-participa/elaine/atm-27-2026-10/copy/onboarding/grupo|copy/onboarding/grupo]]) e, no dia, o link da sala.
+
+---|---|---|
+| G1 | sex 23, 19h30 | Boas-vindas fixada |
+| G2 / G2-T | sáb 24, 10h | Áudio da Dra. Elaine (ou texto de reserva) |
+| G3 | dom 25, 18h | Enquete: a família saberia o que fazer? |
+| G4 | dom 25, 20h15 | O relógio (ITCMD) |
+| G5 | seg 26, 17h | É amanhã |
+| G6 | ter 27, 8h | É hoje + nome do grupo |
+| G7 | ter 27, 18h30 | Falta 1 hora + nome do grupo |
+| G8 | ter 27, 19h20 | Sala aberta (link da sala) |
+| G9 | ter 27, 19h30 | Ao vivo (link da sala) |
+| G10 | ter 27, 19h45 | Cadê você? (link da sala) |
+| G11 | no pitch | Oferta (link do checkout) |
+
+---|---|---|
 | G1 | sex 23, 19h30 | Boas-vindas fixada (onboarding) |
 | G2 | sáb 24, 10h | Áudio da Dra. Elaine (até 1 min): quem ela é, o caso do Rafael em 3 frases, "terça eu te mostro o que dá para fazer antes". **Gravar com ela** |
 | G3 | seg 26, 17h | "Guardiões, é amanhã! Terça-feira, 27/10, às 19h30 (horário de Brasília), pelo Zoom. O link da sala sai aqui no grupo amanhã, às 19h20. Separe uma hora sem interrupção." |
