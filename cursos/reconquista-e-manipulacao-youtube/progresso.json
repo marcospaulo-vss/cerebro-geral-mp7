@@ -12,14 +12,15 @@
     3,
     4,
     5,
-    6
+    6,
+    7
   ],
   "em_andamento": {
-    "msg_id": 6,
-    "tag": "[RM-006]",
-    "titulo": "Can Exes Be Friends?",
-    "modulo": "Psicologia do término (EN)",
-    "submodulo": "The School of Life",
+    "msg_id": 7,
+    "tag": "[RM-007]",
+    "titulo": "10 Signs You're Being Manipulated",
+    "modulo": "Manipulação e hoovering (EN)",
+    "submodulo": "Psych2Go",
     "size_mb": 0,
     "etapa": "🚀 Sincronizando Git"
   },
