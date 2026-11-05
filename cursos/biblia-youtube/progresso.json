@@ -428,7 +428,8 @@
   42,
   43,
   44,
-  45
+  45,
+  46
  ],
  "historico": [
   {
@@ -6365,6 +6366,20 @@
    "bytes_texto": 56246,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/52-romanos.md",
+   "commit": "aa78232e"
+  },
+  {
+   "id": 46,
+   "tag": "[BIB-0046]",
+   "titulo": "1 Coríntios — NVI",
+   "fim": "2026-11-05 18:30:23",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 8859,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 55055,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -6391,13 +6406,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 45,
-  "tag": "[BIB-0045]",
-  "titulo": "Romanos — NVI",
+  "msg_id": 46,
+  "tag": "[BIB-0046]",
+  "titulo": "1 Coríntios — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:30:03",
+  "inicio": "2026-11-05 18:30:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
