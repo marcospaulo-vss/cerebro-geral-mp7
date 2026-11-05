@@ -27,7 +27,8 @@
   819,
   820,
   821,
-  822
+  822,
+  823
  ],
  "historico": [
   {
@@ -350,6 +351,20 @@
    "bytes_texto": 189770,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/29-isaias.md",
+   "commit": "d14e300"
+  },
+  {
+   "id": 823,
+   "tag": "[BIB-0823]",
+   "titulo": "Jeremias — NIV",
+   "fim": "2026-11-05 16:29:31",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 38623,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 214524,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/30-jeremias.md",
    "commit": ""
   }
  ],
@@ -361,13 +376,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 822,
-  "tag": "[BIB-0822]",
-  "titulo": "Isaías — NIV",
+  "msg_id": 823,
+  "tag": "[BIB-0823]",
+  "titulo": "Jeremias — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:29:09",
+  "inicio": "2026-11-05 16:29:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

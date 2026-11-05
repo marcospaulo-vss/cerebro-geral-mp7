@@ -32,7 +32,7 @@ atualizado: 2026-11-05
 | [Eclesiastes](25-eclesiastes.md) | Fruit Tree | 36:41 | 5.067 | Legenda automática do YouTube (en-orig) |
 | [Cânticos](26-cantares.md) | Fruit Tree | 21:40 | 2.614 | Legenda automática do YouTube (en-orig) |
 | [Isaías](29-isaias.md) | Fruit Tree | 4:12:53 | 34.615 | Legenda automática do YouTube (en-orig) |
-| Jeremias | Fruit Tree | 4:19:38 | na fila | |
+| [Jeremias](30-jeremias.md) | Fruit Tree | 4:19:38 | 38.623 | Legenda automática do YouTube (en-orig) |
 | Lamentações | Fruit Tree | 23:56 | na fila | |
 | Ezequiel | Fruit Tree | 4:11:00 | na fila | |
 | Daniel | Fruit Tree | 1:13:26 | na fila | |
