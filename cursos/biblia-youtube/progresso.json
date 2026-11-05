@@ -177,7 +177,8 @@
   313,
   314,
   315,
-  316
+  316,
+  317
  ],
  "historico": [
   {
@@ -2600,6 +2601,20 @@
    "bytes_texto": 65278,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/53-1-corintios.md",
+   "commit": "408ac478"
+  },
+  {
+   "id": 317,
+   "tag": "[BIB-0317]",
+   "titulo": "2 Coríntios — NTLH",
+   "fim": "2026-11-05 17:14:22",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 7409,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 43955,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/54-2-corintios.md",
    "commit": ""
   }
  ],
@@ -2615,13 +2630,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 316,
-  "tag": "[BIB-0316]",
-  "titulo": "1 Coríntios — NTLH",
+  "msg_id": 317,
+  "tag": "[BIB-0317]",
+  "titulo": "2 Coríntios — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:14:00",
+  "inicio": "2026-11-05 17:14:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

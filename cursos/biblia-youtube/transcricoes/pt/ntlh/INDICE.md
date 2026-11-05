@@ -55,7 +55,7 @@ atualizado: 2026-11-05
 | [Atos](51-atos.md) | Nova Jerusalém | 3:06:46 | 25.495 | Legenda automática do YouTube (pt-orig) |
 | [Romanos](52-romanos.md) | Nova Jerusalém | 1:24:40 | 11.744 | Legenda automática do YouTube (pt-orig) |
 | [1 Coríntios](53-1-corintios.md) | Nova Jerusalém | 1:22:45 | 11.136 | Legenda automática do YouTube (pt-orig) |
-| 2 Coríntios | Nova Jerusalém | 55:08 | na fila | |
+| [2 Coríntios](54-2-corintios.md) | Nova Jerusalém | 55:08 | 7.409 | Legenda automática do YouTube (pt-orig) |
 | Gálatas | Nova Jerusalém | 29:11 | na fila | |
 | Efésios | Nova Jerusalém | 28:27 | na fila | |
 | Filipenses | Nova Jerusalém | 19:45 | na fila | |
