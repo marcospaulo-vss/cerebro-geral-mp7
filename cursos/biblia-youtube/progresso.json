@@ -66,7 +66,8 @@
   859,
   860,
   861,
-  862
+  862,
+  863
  ],
  "historico": [
   {
@@ -935,6 +936,20 @@
    "bytes_texto": 2309,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/71-3-joao.md",
+   "commit": "d4d3b3b"
+  },
+  {
+   "id": 863,
+   "tag": "[BIB-0863]",
+   "titulo": "Judas — NIV",
+   "fim": "2026-11-05 16:40:23",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 619,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 4257,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/72-judas.md",
    "commit": ""
   }
  ],
@@ -948,13 +963,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 862,
-  "tag": "[BIB-0862]",
-  "titulo": "3 João — NIV",
+  "msg_id": 863,
+  "tag": "[BIB-0863]",
+  "titulo": "Judas — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:40:01",
+  "inicio": "2026-11-05 16:40:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
