@@ -44,7 +44,7 @@ atualizado: 2026-11-05
 | [Miqueias](40-miqueias.md) | Nova Jerusalém | 23:54 | 3.124 | Legenda automática do YouTube (pt-orig) |
 | [Naum](41-naum.md) | Nova Jerusalém | 09:21 | 1.192 | Legenda automática do YouTube (pt-orig) |
 | [Habacuque](42-habacuque.md) | Nova Jerusalém | 11:34 | 1.501 | Legenda automática do YouTube (pt-orig) |
-| Sofonias | Nova Jerusalém | 12:59 | na fila | |
+| [Sofonias](43-sofonias.md) | Nova Jerusalém | 12:59 | 1.660 | Legenda automática do YouTube (pt-orig) |
 | Ageu | Nova Jerusalém | 08:37 | na fila | |
 | Zacarias | Nova Jerusalém | 46:20 | na fila | |
 | Malaquias | Nova Jerusalém | 13:57 | na fila | |

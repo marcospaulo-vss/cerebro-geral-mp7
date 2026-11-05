@@ -166,7 +166,8 @@
   302,
   303,
   304,
-  305
+  305,
+  306
  ],
  "historico": [
   {
@@ -2435,6 +2436,20 @@
    "bytes_texto": 9258,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/42-habacuque.md",
+   "commit": "e9d19bc"
+  },
+  {
+   "id": 306,
+   "tag": "[BIB-0306]",
+   "titulo": "Sofonias — NTLH",
+   "fim": "2026-11-05 17:10:53",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 1660,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10150,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -2450,13 +2465,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 305,
-  "tag": "[BIB-0305]",
-  "titulo": "Habacuque — NTLH",
+  "msg_id": 306,
+  "tag": "[BIB-0306]",
+  "titulo": "Sofonias — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:10:32",
+  "inicio": "2026-11-05 17:10:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
