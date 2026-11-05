@@ -357,7 +357,8 @@
   639,
   640,
   641,
-  642
+  642,
+  643
  ],
  "historico": [
   {
@@ -5300,6 +5301,20 @@
    "bytes_texto": 126724,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/47-mateus.md",
+   "commit": "fba6f5d8"
+  },
+  {
+   "id": 643,
+   "tag": "[BIB-0643]",
+   "titulo": "Marcos — KJV",
+   "fim": "2026-11-05 18:11:01",
+   "segundos": 7.4,
+   "videos": 1,
+   "palavras": 15229,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 81000,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/48-marcos.md",
    "commit": ""
   }
  ],
@@ -5326,13 +5341,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 642,
-  "tag": "[BIB-0642]",
-  "titulo": "Mateus — KJV",
+  "msg_id": 643,
+  "tag": "[BIB-0643]",
+  "titulo": "Marcos — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:10:35",
+  "inicio": "2026-11-05 18:10:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
