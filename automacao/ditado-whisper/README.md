@@ -20,7 +20,7 @@ A tecla é a ⌥ esquerda (escolha do Marcos; o Wispr Flow usa a Fn). Atalhos co
 
 ## O que aparece na tela
 
-Uma barra embaixo, no centro da tela, com o tempo, o nível do microfone e o texto ao vivo, atualizado a cada 3 s, mais ou menos. O ponto cinza é "abrindo o microfone"; vermelho é "pode falar"; laranja é "finalizando"; verde é "colado". O texto ao vivo é só prévia: o colado é o resultado final.
+Um indicador pequeno no canto inferior direito de cada monitor, por cima de qualquer janela, em todas as mesas e em tela cheia. Mostra só o estado, sem o texto: ponto cinza "Abrindo…"; vermelho com o tempo e o nível do microfone, gravando; laranja "Transcrevendo" ou "Limpando…"; verde "Colado". No comando de voz, o tempo vem com "Editar". Mensagens de erro aparecem no alerta central.
 
 O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último ditado (também em ⌃⌥V), transcrever de novo o último áudio, copiar um ditado recente, abrir o histórico, editar dicionário e atalhos.
 

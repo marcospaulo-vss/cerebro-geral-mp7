@@ -38,3 +38,5 @@ Unichat => Unnichat
 Info Bip => Infobip
 Send Flow => SendFlow
 Active Campaign => ActiveCampaign
+Orca
+Mac
