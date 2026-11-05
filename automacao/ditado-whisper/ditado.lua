@@ -893,6 +893,16 @@ function M.revisarPalavras(depois)
   M.tarefaRevisao:start()
 end
 
+-- O microfone leva um tempo para abrir; quem fala antes disso perde o começo da frase
+function M.esperarAudio(arq, limite)
+  local fim = hs.timer.secondsSinceEpoch() + limite
+  while hs.timer.secondsSinceEpoch() < fim do
+    if (hs.fs.attributes(arq, "size") or 0) > 3244 then return true end -- cabeçalho do wav + 0,1 s de áudio
+    hs.timer.usleep(50000)
+  end
+  return false
+end
+
 -- Grava as frases do teste de qualidade pelo próprio Hammerspoon, que já tem permissão de microfone
 function M.gravarFrasesTeste()
   local frases = {}
@@ -909,10 +919,17 @@ function M.gravarFrasesTeste()
     local jeito = i > #frases - 2 and "SUSSURRANDO" or "voz normal"
     local titulo = string.format("Frase %d de %d · %s", i, #frases, jeito)
     if hs.dialog.blockAlert(titulo, frase, "Gravar", "Parar o teste") ~= "Gravar" then return end
+    local arq = destino .. string.format("%02d.wav", i)
+    os.remove(arq)
     local tarefa = hs.task.new(REC, nil, { "-loglevel", "error", "-y", "-f", "avfoundation", "-i", ":default",
-      "-ar", "16000", "-ac", "1", destino .. string.format("%02d.wav", i) })
+      "-ar", "16000", "-ac", "1", "-flush_packets", "1", arq })
     tarefa:start()
-    hs.dialog.blockAlert("🔴 Gravando · " .. titulo, frase .. "\n\nLeia a frase e clique em Terminar.", "Terminar")
+    if not M.esperarAudio(arq, 8) then
+      tarefa:terminate()
+      hs.alert.show("O microfone não abriu. Teste interrompido.", 4)
+      return
+    end
+    hs.dialog.blockAlert("🔴 Fale agora · " .. titulo, frase .. "\n\nLeia a frase inteira e só depois clique em Terminar.", "Terminar")
     tarefa:interrupt()
     tarefa:waitUntilExit()
   end

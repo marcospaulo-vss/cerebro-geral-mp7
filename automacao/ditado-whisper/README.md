@@ -48,7 +48,7 @@ Sussurro: não há ajuste de volume, porque o Whisper transcreveu igual o mesmo 
 
 As frases ficam em `teste/frases.txt`; as gravações, em `~/Documents/ditado-testes/`, fora do repositório.
 
-1. Menu 🎙 > Gravar as frases do teste de qualidade: mostra uma frase por vez e grava as 10.
+1. Menu 🎙 > Gravar as frases do teste de qualidade: mostra uma frase por vez e grava as 10. Fale só quando aparecer "🔴 Fale agora": o aviso espera o microfone abrir.
 2. Dite as mesmas frases no Wispr Flow, uma por linha, e salve em `~/Documents/ditado-testes/wispr.txt`. É outra fala, então a comparação com o Wispr Flow é aproximada.
 3. `python3 teste/comparar.py` mostra as palavras erradas e o tempo. Rode depois de cada mudança no motor ou no dicionário.
 

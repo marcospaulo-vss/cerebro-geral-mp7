@@ -49,6 +49,10 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--parakeet")
 args = ap.parse_args()
 frases = [l.strip() for l in (AQUI / "frases.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
+for i, frase in enumerate(frases, 1):
+    wav = PASTA / f"{i:02d}.wav"
+    if wav.exists() and wav.stat().st_size / 32000 < 0.3 * len(palavras(frase)):
+        print(f"AVISO: {wav.name} curto demais para a frase; a gravação pode ter cortado a fala")
 motores = {"Whisper": whisper}
 if args.parakeet:
     motores["Parakeet"] = parakeet(args.parakeet)
