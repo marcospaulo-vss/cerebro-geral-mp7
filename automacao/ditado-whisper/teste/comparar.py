@@ -5,10 +5,10 @@ Uso: comparar.py                      Whisper (precisa do whisper-server ligado)
      comparar.py --parakeet CAMINHO   inclui o Parakeet (caminho do fluidaudiocli)
 Se existir wispr.txt na pasta das gravações, entra na comparação, só com erro por palavra.
 """
-import argparse, pathlib, re, subprocess, time, unicodedata
+import argparse, os, pathlib, re, subprocess, time, unicodedata
 
 AQUI = pathlib.Path(__file__).parent
-PASTA = pathlib.Path.home() / "Documents" / "ditado-testes"
+PASTA = pathlib.Path(os.environ.get("DITADO_TESTES", pathlib.Path.home() / "Documents" / "ditado-testes"))
 
 
 def palavras(texto):
