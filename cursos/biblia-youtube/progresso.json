@@ -337,7 +337,8 @@
   619,
   620,
   621,
-  622
+  622,
+  623
  ],
  "historico": [
   {
@@ -5000,6 +5001,20 @@
    "bytes_texto": 83496,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/24-proverbios.md",
+   "commit": "d0b7b14c"
+  },
+  {
+   "id": 623,
+   "tag": "[BIB-0623]",
+   "titulo": "Eclesiastes — KJV",
+   "fim": "2026-11-05 18:04:59",
+   "segundos": 7.2,
+   "videos": 1,
+   "palavras": 5598,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 29992,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -5026,13 +5041,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 622,
-  "tag": "[BIB-0622]",
-  "titulo": "Provérbios — KJV",
+  "msg_id": 623,
+  "tag": "[BIB-0623]",
+  "titulo": "Eclesiastes — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:04:35",
+  "inicio": "2026-11-05 18:04:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
