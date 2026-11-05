@@ -585,7 +585,8 @@
   67,
   68,
   69,
-  70
+  70,
+  71
  ],
  "historico": [
   {
@@ -8720,6 +8721,20 @@
    "bytes_texto": 132061,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/04-numeros.md",
+   "commit": "b1925354"
+  },
+  {
+   "id": 71,
+   "tag": "[BIB-0071]",
+   "titulo": "Deuteronômio — NAA",
+   "fim": "2026-11-05 19:38:43",
+   "segundos": 175.3,
+   "videos": 20,
+   "palavras": 15994,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 93556,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -8761,17 +8776,22 @@
    "tag": "[BIB-0070]",
    "titulo": "Números — NAA",
    "motivo": "livro com capítulo faltando"
+  },
+  {
+   "tag": "[BIB-0071]",
+   "titulo": "Deuteronômio — NAA",
+   "motivo": "livro com capítulo faltando"
   }
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 70,
-  "tag": "[BIB-0070]",
-  "titulo": "Números — NAA",
+  "msg_id": 71,
+  "tag": "[BIB-0071]",
+  "titulo": "Deuteronômio — NAA",
   "modulo": "pt/naa",
   "submodulo": "Bíblia em Audio",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:31:33",
+  "inicio": "2026-11-05 19:35:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

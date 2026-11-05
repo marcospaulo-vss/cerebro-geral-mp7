@@ -13,5 +13,5 @@ atualizado: 2026-11-05
 | [Êxodo](02-exodo.md) | Bíblia em Audio | 3:16:51 | 26.253 | Legenda automática do YouTube (pt-orig) |
 | [Levítico](03-levitico.md) | Bíblia em Audio | 2:30:46 | 20.388 | Legenda automática do YouTube (pt-orig) |
 | [Números](04-numeros.md) | Bíblia em Audio | 2:57:41 | 22.262 | Legenda automática do YouTube (pt-orig) |
-| Deuteronômio | Bíblia em Audio | 1:58:11 | na fila | |
+| [Deuteronômio](05-deuteronomio.md) | Bíblia em Audio | 1:58:11 | 15.994 | Legenda automática do YouTube (pt-orig) |
 | Salmos | Bíblia 100% | 36:48 | na fila | |
