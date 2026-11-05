@@ -31,7 +31,7 @@ atualizado: 2026-11-05
 | Provérbios | Wesley Moura | 1:57:26 | na fila | |
 | Eclesiastes | Wesley Moura | 41:15 | na fila | |
 | [Cânticos](26-cantares.md) | Evangelho Eterno | 23:07 | 2.436 | Legenda automática do YouTube (pt-orig) |
-| Isaías | Evangelho Eterno | 4:24:27 | na fila | |
+| [Isaías](29-isaias.md) | Evangelho Eterno | 4:24:27 | 30.586 | Legenda automática do YouTube (pt-orig) |
 | Jeremias | Evangelho Eterno | 5:01:47 | na fila | |
 | Lamentações | Evangelho Eterno | 25:32 | na fila | |
 | Ezequiel | Wesley Moura | 3:56:42 | na fila | |
