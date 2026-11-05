@@ -584,7 +584,8 @@
   602,
   67,
   68,
-  69
+  69,
+  70
  ],
  "historico": [
   {
@@ -8705,6 +8706,20 @@
    "bytes_texto": 119184,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/03-levitico.md",
+   "commit": "943d2b8f"
+  },
+  {
+   "id": 70,
+   "tag": "[BIB-0070]",
+   "titulo": "Números — NAA",
+   "fim": "2026-11-05 19:35:37",
+   "segundos": 243.4,
+   "videos": 28,
+   "palavras": 22262,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 132061,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/04-numeros.md",
    "commit": ""
   }
  ],
@@ -8741,17 +8756,22 @@
    "tag": "[BIB-0069]",
    "titulo": "Levítico — NAA",
    "motivo": "livro com capítulo faltando"
+  },
+  {
+   "tag": "[BIB-0070]",
+   "titulo": "Números — NAA",
+   "motivo": "livro com capítulo faltando"
   }
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 69,
-  "tag": "[BIB-0069]",
-  "titulo": "Levítico — NAA",
+  "msg_id": 70,
+  "tag": "[BIB-0070]",
+  "titulo": "Números — NAA",
   "modulo": "pt/naa",
   "submodulo": "Bíblia em Audio",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:27:51",
+  "inicio": "2026-11-05 19:31:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
