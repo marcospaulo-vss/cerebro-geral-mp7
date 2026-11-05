@@ -416,7 +416,8 @@
   30,
   31,
   32,
-  33
+  33,
+  34
  ],
  "historico": [
   {
@@ -6185,6 +6186,20 @@
    "bytes_texto": 16246,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/40-miqueias.md",
+   "commit": "7e4e330a"
+  },
+  {
+   "id": 34,
+   "tag": "[BIB-0034]",
+   "titulo": "Naum — NVI",
+   "fim": "2026-11-05 18:27:05",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 1119,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7385,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/41-naum.md",
    "commit": ""
   }
  ],
@@ -6211,13 +6226,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 33,
-  "tag": "[BIB-0033]",
-  "titulo": "Miqueias — NVI",
+  "msg_id": 34,
+  "tag": "[BIB-0034]",
+  "titulo": "Naum — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:26:45",
+  "inicio": "2026-11-05 18:27:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
