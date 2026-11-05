@@ -18,7 +18,7 @@ Por idioma e versão. Ficha, método e limites: [[cursos/biblia-youtube/CURSO]].
 | [NVT — Nova Versão Transformadora](pt/nvt/INDICE.md) | pt | 0 / 66 | 93.5 | 0 | nada |
 | [BKJ — Bíblia King James 1611](pt/kj1611/INDICE.md) | pt | 55 / 66 | 109.5 | 514.247 | nada |
 | [A Mensagem](pt/mensagem/INDICE.md) | pt | 0 / 66 | 96.8 | 0 | nada |
-| [Cid Moreira — Bíblia narrada](pt/cid-moreira/INDICE.md) | pt | 18 / 66 | 136.7 | 358.906 | nada |
+| [Cid Moreira — Bíblia narrada](pt/cid-moreira/INDICE.md) | pt | 19 / 66 | 136.7 | 373.181 | nada |
 | [Ave Maria (católica)](pt/ave-maria/INDICE.md) | pt | 66 / 73 | 87.4 | 658.152 | Judite. 2 Macabeus. Baruc. 1 Pedro |
 | [KJV — King James Version](en/kjv/INDICE.md) | en | 66 / 66 | 79.3 | 779.911 | nada |
 | [NKJV — New King James Version](en/nkjv/INDICE.md) | en | 64 / 66 | 74.6 | 748.559 | Cânticos |

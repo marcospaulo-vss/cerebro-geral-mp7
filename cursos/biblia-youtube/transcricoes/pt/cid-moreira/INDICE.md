@@ -28,7 +28,7 @@ atualizado: 2026-11-05
 | [Ester](19-ester.md) | Holy Bible | 58:36 | 5.305 | Legenda automática do YouTube (pt-orig) |
 | Jó | Holy Bible | 3:30:01 | na fila | |
 | [Salmos](23-salmos.md) | Holy Bible | 8:59:10 | 41.184 | Legenda automática do YouTube (pt-orig) |
-| Provérbios | Holy Bible | 2:53:55 | na fila | |
+| [Provérbios](24-proverbios.md) | Holy Bible | 2:53:55 | 14.275 | Legenda automática do YouTube (pt-orig) |
 | Eclesiastes | Holy Bible | 1:00:02 | na fila | |
 | Cânticos | Holy Bible | 30:49 | na fila | |
 | Isaías | Holy Bible | 6:49:14 | na fila | |
