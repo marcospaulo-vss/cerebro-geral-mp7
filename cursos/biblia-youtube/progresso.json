@@ -182,7 +182,8 @@
   318,
   319,
   320,
-  321
+  321,
+  322
  ],
  "historico": [
   {
@@ -2675,6 +2676,20 @@
    "bytes_texto": 15634,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/58-colossenses.md",
+   "commit": "d2b4be9d"
+  },
+  {
+   "id": 322,
+   "tag": "[BIB-0322]",
+   "titulo": "1 Tessalonicenses — NTLH",
+   "fim": "2026-11-05 17:15:43",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 2265,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 14076,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -2690,13 +2705,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 321,
-  "tag": "[BIB-0321]",
-  "titulo": "Colossenses — NTLH",
+  "msg_id": 322,
+  "tag": "[BIB-0322]",
+  "titulo": "1 Tessalonicenses — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:15:21",
+  "inicio": "2026-11-05 17:15:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
