@@ -254,7 +254,8 @@
   259,
   260,
   261,
-  262
+  262,
+  263
  ],
  "historico": [
   {
@@ -3755,6 +3756,20 @@
    "bytes_texto": 37841,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/65-hebreus.md",
+   "commit": "a81adc89"
+  },
+  {
+   "id": 263,
+   "tag": "[BIB-0263]",
+   "titulo": "Tiago — ACF",
+   "fim": "2026-11-05 17:38:55",
+   "segundos": 19.8,
+   "videos": 1,
+   "palavras": 2133,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13017,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/66-tiago.md",
    "commit": ""
   }
  ],
@@ -3770,13 +3785,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 262,
-  "tag": "[BIB-0262]",
-  "titulo": "Hebreus — ACF",
+  "msg_id": 263,
+  "tag": "[BIB-0263]",
+  "titulo": "Tiago — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:38:00",
+  "inicio": "2026-11-05 17:38:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
