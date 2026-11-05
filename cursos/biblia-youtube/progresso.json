@@ -33,7 +33,8 @@
   825,
   826,
   827,
-  828
+  828,
+  829
  ],
  "historico": [
   {
@@ -440,6 +441,20 @@
    "bytes_texto": 10829,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/36-joel.md",
+   "commit": "0ab68c3"
+  },
+  {
+   "id": 829,
+   "tag": "[BIB-0829]",
+   "titulo": "Amós — NIV",
+   "fim": "2026-11-05 16:31:10",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 3824,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 21305,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/37-amos.md",
    "commit": ""
   }
  ],
@@ -451,13 +466,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 828,
-  "tag": "[BIB-0828]",
-  "titulo": "Joel — NIV",
+  "msg_id": 829,
+  "tag": "[BIB-0829]",
+  "titulo": "Amós — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:30:48",
+  "inicio": "2026-11-05 16:31:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
