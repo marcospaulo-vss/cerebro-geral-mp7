@@ -113,7 +113,8 @@
   711,
   712,
   713,
-  714
+  714,
+  715
  ],
  "historico": [
   {
@@ -1640,6 +1641,20 @@
    "bytes_texto": 32984,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/54-2-corintios.md",
+   "commit": "f13acbf"
+  },
+  {
+   "id": 715,
+   "tag": "[BIB-0715]",
+   "titulo": "Gálatas — NKJV",
+   "fim": "2026-11-05 16:55:54",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 3110,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 17223,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/55-galatas.md",
    "commit": ""
   }
  ],
@@ -1654,13 +1669,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 714,
-  "tag": "[BIB-0714]",
-  "titulo": "2 Coríntios — NKJV",
+  "msg_id": 715,
+  "tag": "[BIB-0715]",
+  "titulo": "Gálatas — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:55:34",
+  "inicio": "2026-11-05 16:55:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
