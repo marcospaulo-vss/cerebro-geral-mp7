@@ -582,7 +582,8 @@
   600,
   601,
   602,
-  67
+  67,
+  68
  ],
  "historico": [
   {
@@ -8675,6 +8676,20 @@
    "bytes_texto": 200731,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/01-genesis.md",
+   "commit": "a949c942"
+  },
+  {
+   "id": 68,
+   "tag": "[BIB-0068]",
+   "titulo": "Êxodo — NAA",
+   "fim": "2026-11-05 19:27:39",
+   "segundos": 310.2,
+   "videos": 36,
+   "palavras": 26253,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 152537,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/02-exodo.md",
    "commit": ""
   }
  ],
@@ -8701,16 +8716,22 @@
  "erros_whisper": {},
  "tentativas": {},
  "falhas": {},
- "revisar": [],
+ "revisar": [
+  {
+   "tag": "[BIB-0068]",
+   "titulo": "Êxodo — NAA",
+   "motivo": "livro com capítulo faltando"
+  }
+ ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 67,
-  "tag": "[BIB-0067]",
-  "titulo": "Gênesis — NAA",
+  "msg_id": 68,
+  "tag": "[BIB-0068]",
+  "titulo": "Êxodo — NAA",
   "modulo": "pt/naa",
   "submodulo": "Bíblia em Audio",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:15:14",
+  "inicio": "2026-11-05 19:22:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
