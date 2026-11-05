@@ -74,4 +74,4 @@ atualizado: 2026-11-05
 | [2 João](70-2-joao.md) | Holy Bible and Christianity | 01:58 | 254 | Legenda automática do YouTube (pt-orig) |
 | [3 João](71-3-joao.md) | Holy Bible and Christianity | 02:03 | 299 | Legenda automática do YouTube (pt-orig) |
 | [Judas](72-judas.md) | Holy Bible and Christianity | 04:28 | 597 | Legenda automática do YouTube (pt-orig) |
-| Apocalipse | Holy Bible and Christianity | 1:11:40 | na fila | |
+| [Apocalipse](73-apocalipse.md) | Holy Bible and Christianity | 1:11:40 | 10.454 | Legenda automática do YouTube (pt-orig) |
