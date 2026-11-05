@@ -34,7 +34,7 @@ atualizado: 2026-11-05
 | [Isaías](29-isaias.md) | Audio Bible Channel | 2:30:37 | 23.895 | Legenda automática do YouTube (en-orig) |
 | [Jeremias](30-jeremias.md) | Audio Bible Channel | 4:40:36 | 42.831 | Legenda automática do YouTube (en-orig) |
 | [Lamentações](31-lamentacoes.md) | Audio Bible Channel | 25:44 | 3.416 | Legenda automática do YouTube (en-orig) |
-| Ezequiel | Audio Bible Channel | 3:53:01 | na fila | |
+| [Ezequiel](33-ezequiel.md) | Audio Bible Channel | 3:53:01 | 39.435 | Legenda automática do YouTube (en-orig) |
 | Daniel | Audio Bible Channel | 1:05:39 | na fila | |
 | Oseias | Audio Bible Channel | 34:17 | na fila | |
 | Joel | Audio Bible Channel | 12:59 | na fila | |
