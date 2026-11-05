@@ -220,7 +220,8 @@
   225,
   226,
   227,
-  228
+  228,
+  229
  ],
  "historico": [
   {
@@ -3245,6 +3246,20 @@
    "bytes_texto": 224374,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/30-jeremias.md",
+   "commit": "5406872b"
+  },
+  {
+   "id": 229,
+   "tag": "[BIB-0229]",
+   "titulo": "Lamentações — ACF",
+   "fim": "2026-11-05 17:26:10",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 3066,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 19229,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -3260,13 +3275,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 228,
-  "tag": "[BIB-0228]",
-  "titulo": "Jeremias — ACF",
+  "msg_id": 229,
+  "tag": "[BIB-0229]",
+  "titulo": "Lamentações — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:25:48",
+  "inicio": "2026-11-05 17:26:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -13,7 +13,7 @@ Por idioma e versão. Ficha, método e limites: [[cursos/biblia-youtube/CURSO]].
 | [NAA — Nova Almeida Atualizada](pt/naa/INDICE.md) | pt | 0 / 66 | 15.8 | 0 | Josué. Juízes. Rute. 1 Samuel. 2 Samuel. 1 Reis. 2 Reis. 1 Crônicas. 2 Crônicas. Esdras. Neemias. Ester. Jó. Provérbios. Eclesiastes. Cânticos. Isaías. Jeremias. Lamentações. Ezequiel. Daniel. Oseias. Joel. Amós. Obadias. Jonas. Miqueias. Naum. Habacuque. Sofonias. Ageu. Zacarias. Malaquias. Mateus. Marcos. Lucas. João. Atos. Romanos. 1 Coríntios. 2 Coríntios. Gálatas. Efésios. Filipenses. Colossenses. 1 Tessalonicenses. 2 Tessalonicenses. 1 Timóteo. 2 Timóteo. Tito. Filemom. Hebreus. Tiago. 1 Pedro. 2 Pedro. 1 João. 2 João. 3 João. Judas. Apocalipse |
 | [ARA — Almeida Revista e Atualizada](pt/ara/INDICE.md) | pt | 0 / 66 | 90.0 | 0 | nada |
 | [ARC — Almeida Revista e Corrigida](pt/arc/INDICE.md) | pt | 0 / 66 | 90.0 | 0 | nada |
-| [ACF — Almeida Corrigida Fiel](pt/acf/INDICE.md) | pt | 24 / 66 | 80.2 | 468.906 | nada |
+| [ACF — Almeida Corrigida Fiel](pt/acf/INDICE.md) | pt | 25 / 66 | 80.2 | 471.972 | nada |
 | [NTLH — Nova Tradução na Linguagem de Hoje](pt/ntlh/INDICE.md) | pt | 64 / 66 | 94.9 | 734.156 | 2 João |
 | [NVT — Nova Versão Transformadora](pt/nvt/INDICE.md) | pt | 0 / 66 | 93.5 | 0 | nada |
 | [BKJ — Bíblia King James 1611](pt/kj1611/INDICE.md) | pt | 0 / 66 | 109.5 | 0 | nada |
