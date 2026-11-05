@@ -49,7 +49,7 @@ atualizado: 2026-11-05
 | [Zacarias](45-zacarias.md) | Bíblia King James. Áudio | 57:16 | 7.280 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Bíblia King James. Áudio | 25:13 | 3.047 | Legenda automática do YouTube (pt-orig) |
 | [Mateus](47-mateus.md) | Bíblia King James. Áudio | 2:57:47 | 22.366 | Legenda automática do YouTube (pt-orig) |
-| Marcos | Bíblia King James, Áudio | 1:55:11 | na fila | |
+| [Marcos](48-marcos.md) | Bíblia King James. Áudio | 1:55:11 | 14.538 | Legenda automática do YouTube (pt-orig) |
 | Lucas | Bíblia King James, Áudio | 3:07:42 | na fila | |
 | João | Bíblia King James, Áudio | 2:13:38 | na fila | |
 | Atos | Bíblia King James, Áudio | 3:03:33 | na fila | |
