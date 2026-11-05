@@ -327,7 +327,8 @@
   609,
   610,
   611,
-  612
+  612,
+  613
  ],
  "historico": [
   {
@@ -4850,6 +4851,20 @@
    "bytes_texto": 109191,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/10-2-samuel.md",
+   "commit": "c24d7ab8"
+  },
+  {
+   "id": 613,
+   "tag": "[BIB-0613]",
+   "titulo": "1 Reis — KJV",
+   "fim": "2026-11-05 18:02:11",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 24601,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 130508,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/11-1-reis.md",
    "commit": ""
   }
  ],
@@ -4876,13 +4891,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 612,
-  "tag": "[BIB-0612]",
-  "titulo": "2 Samuel — KJV",
+  "msg_id": 613,
+  "tag": "[BIB-0613]",
+  "titulo": "1 Reis — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:01:50",
+  "inicio": "2026-11-05 18:02:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
