@@ -71,7 +71,7 @@ atualizado: 2026-11-05
 | [Tito](63-tito.md) | Bíblia Católica Online | 07:14 | 904 | Legenda manual do YouTube (pt-BR) |
 | [Filemom](64-filemom.md) | Bíblia Católica Online | 03:39 | 446 | Legenda manual do YouTube (pt-BR) |
 | [Hebreus](65-hebreus.md) | Bíblia Católica Online | 46:59 | 6.494 | Legenda manual do YouTube (pt-BR) |
-| Tiago | Bíblia Católica Online | 16:26 | na fila | |
+| [Tiago](66-tiago.md) | Bíblia Católica Online | 16:26 | 2.159 | Legenda manual do YouTube (pt-BR) |
 | 2 Pedro | Bíblia Católica Online | 10:40 | na fila | |
 | 1 João | Bíblia Católica Online | 16:19 | na fila | |
 | 2 João | Bíblia Católica Online | 02:34 | na fila | |
