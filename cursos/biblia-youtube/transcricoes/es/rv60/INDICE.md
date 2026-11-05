@@ -20,7 +20,7 @@ atualizado: 2026-11-05
 | [1 Samuel](09-1-samuel.md) | Canal Cristiano Colombia | 2:11:03 | 23.121 | Legenda automática do YouTube (es-orig) |
 | [2 Samuel](10-2-samuel.md) | Canal Cristiano Colombia | 1:46:58 | 18.924 | Legenda automática do YouTube (es-orig) |
 | [1 Reis](11-1-reis.md) | Canal Cristiano Colombia | 2:08:59 | 22.534 | Legenda automática do YouTube (es-orig) |
-| 2 Reis | Canal Cristiano Colombia | 2:01:44 | na fila | |
+| [2 Reis](12-2-reis.md) | Canal Cristiano Colombia | 2:01:44 | 21.402 | Legenda automática do YouTube (es-orig) |
 | 1 Crônicas | Canal Cristiano Colombia | 1:54:32 | na fila | |
 | 2 Crônicas | Canal Cristiano Colombia | 2:15:25 | na fila | |
 | Esdras | Canal Cristiano Colombia | 40:43 | na fila | |

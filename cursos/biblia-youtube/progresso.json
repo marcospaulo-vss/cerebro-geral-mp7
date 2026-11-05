@@ -460,7 +460,8 @@
   872,
   873,
   874,
-  875
+  875,
+  876
  ],
  "historico": [
   {
@@ -6845,6 +6846,20 @@
    "bytes_texto": 126200,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/11-1-reis.md",
+   "commit": "37777e81"
+  },
+  {
+   "id": 876,
+   "tag": "[BIB-0876]",
+   "titulo": "2 Reis — RVR1960",
+   "fim": "2026-11-05 18:38:48",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 21402,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 120127,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -6871,13 +6886,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 875,
-  "tag": "[BIB-0875]",
-  "titulo": "1 Reis — RVR1960",
+  "msg_id": 876,
+  "tag": "[BIB-0876]",
+  "titulo": "2 Reis — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:38:27",
+  "inicio": "2026-11-05 18:38:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
