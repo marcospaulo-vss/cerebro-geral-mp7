@@ -97,7 +97,8 @@
   695,
   696,
   697,
-  698
+  698,
+  699
  ],
  "historico": [
   {
@@ -1400,6 +1401,20 @@
    "bytes_texto": 4100,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/38-obadias.md",
+   "commit": "16b7426"
+  },
+  {
+   "id": 699,
+   "tag": "[BIB-0699]",
+   "titulo": "Jonas — NKJV",
+   "fim": "2026-11-05 16:50:06",
+   "segundos": 9.4,
+   "videos": 1,
+   "palavras": 1303,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 7280,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/39-jonas.md",
    "commit": ""
   }
  ],
@@ -1414,13 +1429,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 698,
-  "tag": "[BIB-0698]",
-  "titulo": "Obadias — NKJV",
+  "msg_id": 699,
+  "tag": "[BIB-0699]",
+  "titulo": "Jonas — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:49:37",
+  "inicio": "2026-11-05 16:49:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
