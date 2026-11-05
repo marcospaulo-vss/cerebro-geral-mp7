@@ -526,7 +526,8 @@
   541,
   542,
   543,
-  544
+  544,
+  545
  ],
  "historico": [
   {
@@ -7835,6 +7836,20 @@
    "bytes_texto": 105052,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/11-1-reis.md",
+   "commit": "af585f02"
+  },
+  {
+   "id": 545,
+   "tag": "[BIB-0545]",
+   "titulo": "2 Reis — Ave Maria (católica)",
+   "fim": "2026-11-05 18:57:08",
+   "segundos": 8.8,
+   "videos": 1,
+   "palavras": 19446,
+   "origem": "Legenda manual do YouTube (pt)",
+   "bytes_texto": 117500,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -7861,13 +7876,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 544,
-  "tag": "[BIB-0544]",
-  "titulo": "1 Reis — Ave Maria (católica)",
+  "msg_id": 545,
+  "tag": "[BIB-0545]",
+  "titulo": "2 Reis — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:56:43",
+  "inicio": "2026-11-05 18:56:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
