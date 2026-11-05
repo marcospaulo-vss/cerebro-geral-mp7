@@ -168,7 +168,8 @@
   304,
   305,
   306,
-  307
+  307,
+  308
  ],
  "historico": [
   {
@@ -2465,6 +2466,20 @@
    "bytes_texto": 7055,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/44-ageu.md",
+   "commit": "180d64eb"
+  },
+  {
+   "id": 308,
+   "tag": "[BIB-0308]",
+   "titulo": "Zacarias — NTLH",
+   "fim": "2026-11-05 17:11:26",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 6069,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 35724,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -2480,13 +2495,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 307,
-  "tag": "[BIB-0307]",
-  "titulo": "Ageu — NTLH",
+  "msg_id": 308,
+  "tag": "[BIB-0308]",
+  "titulo": "Zacarias — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:11:04",
+  "inicio": "2026-11-05 17:11:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
