@@ -55,7 +55,8 @@
   848,
   849,
   850,
-  851
+  851,
+  852
  ],
  "historico": [
   {
@@ -770,6 +771,20 @@
    "bytes_texto": 11269,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/59-1-tessalonicenses.md",
+   "commit": "1fd7fc0"
+  },
+  {
+   "id": 852,
+   "tag": "[BIB-0852]",
+   "titulo": "2 Tessalonicenses — NIV",
+   "fim": "2026-11-05 16:37:20",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1124,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 6826,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -783,13 +798,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 851,
-  "tag": "[BIB-0851]",
-  "titulo": "1 Tessalonicenses — NIV",
+  "msg_id": 852,
+  "tag": "[BIB-0852]",
+  "titulo": "2 Tessalonicenses — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:37:00",
+  "inicio": "2026-11-05 16:37:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
