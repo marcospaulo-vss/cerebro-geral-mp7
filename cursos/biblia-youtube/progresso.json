@@ -385,7 +385,8 @@
   667,
   668,
   1,
-  2
+  2,
+  3
  ],
  "historico": [
   {
@@ -5720,6 +5721,20 @@
    "bytes_texto": 149342,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/02-exodo.md",
+   "commit": "7577e32a"
+  },
+  {
+   "id": 3,
+   "tag": "[BIB-0003]",
+   "titulo": "Levítico — NVI",
+   "fim": "2026-11-05 18:18:47",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 19401,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 114100,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/03-levitico.md",
    "commit": ""
   }
  ],
@@ -5746,13 +5761,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 2,
-  "tag": "[BIB-0002]",
-  "titulo": "Êxodo — NVI",
+  "msg_id": 3,
+  "tag": "[BIB-0003]",
+  "titulo": "Levítico — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:18:26",
+  "inicio": "2026-11-05 18:18:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
