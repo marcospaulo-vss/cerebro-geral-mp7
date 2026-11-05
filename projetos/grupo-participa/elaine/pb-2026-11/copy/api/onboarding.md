@@ -10,7 +10,7 @@ status: montado; a troca depende do teste e do ok do Marcos Paulo
 ## Fluxo atual (05/11)
 
 1. **Template:** `pb_2026_11_on_mql_u5` e `pb_2026_11_on_ak1_u5`, imagem `pb_on_inscricao_v3.jpg`, um botão de resposta "Entrar no grupo" (`PB_GRUPO_MQL`, `PB_GRUPO_AK1`), sem link no corpo.
-2. **Clique:** abre a janela de 24h e envia mensagem normal com o link do grupo, a agenda e o material.
+2. **Clique:** abre a janela de 24h e envia mensagem normal com a imagem `imagens/pb_on_grupo_material_v1.jpg`, o aviso do material na descrição do grupo, a agenda e o botão de link "Entrar no grupo" (Messages API da Infobip).
 3. **Conferência:** `[pb-2026-11] ONBOARDING · CONFERÊNCIA` (5ulOr9X1YiRvg5hD), de 30 em 30 min, grava as abas "Inscritos · Receberam API" e "Inscritos · Não receberam API". O início é o primeiro envio real.
 
 Os itens abaixo sobre `_u3` e "Acessar material" são a versão anterior.
