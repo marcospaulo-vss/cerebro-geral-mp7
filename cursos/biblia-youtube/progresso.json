@@ -189,7 +189,8 @@
   325,
   326,
   327,
-  328
+  328,
+  329
  ],
  "historico": [
   {
@@ -2780,6 +2781,20 @@
    "bytes_texto": 49149,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/65-hebreus.md",
+   "commit": "6eec93b3"
+  },
+  {
+   "id": 329,
+   "tag": "[BIB-0329]",
+   "titulo": "Tiago — NTLH",
+   "fim": "2026-11-05 17:17:32",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2529,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15294,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/66-tiago.md",
    "commit": ""
   }
  ],
@@ -2795,13 +2810,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 328,
-  "tag": "[BIB-0328]",
-  "titulo": "Hebreus — NTLH",
+  "msg_id": 329,
+  "tag": "[BIB-0329]",
+  "titulo": "Tiago — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:17:12",
+  "inicio": "2026-11-05 17:17:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
