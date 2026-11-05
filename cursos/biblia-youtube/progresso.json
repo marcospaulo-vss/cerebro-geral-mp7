@@ -446,7 +446,8 @@
   60,
   61,
   62,
-  63
+  63,
+  64
  ],
  "historico": [
   {
@@ -6635,6 +6636,20 @@
    "bytes_texto": 2092,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/70-2-joao.md",
+   "commit": "576991ad"
+  },
+  {
+   "id": 64,
+   "tag": "[BIB-0064]",
+   "titulo": "3 João — NVI",
+   "fim": "2026-11-05 18:35:04",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 299,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 2321,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -6661,13 +6676,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 63,
-  "tag": "[BIB-0063]",
-  "titulo": "2 João — NVI",
+  "msg_id": 64,
+  "tag": "[BIB-0064]",
+  "titulo": "3 João — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:34:44",
+  "inicio": "2026-11-05 18:35:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
