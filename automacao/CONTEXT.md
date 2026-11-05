@@ -17,13 +17,14 @@ O foco atual do Marcos Paulo: montar e manter agentes, skills, hooks, conexões 
 | Situação | Leia |
 |---|---|
 | Decidir onde uma regra ou um passo mora (CLAUDE.md, skill, agente, hook, MCP) | [[cerebros_referencias/Bruno_Bracaioli/modelo-bruno-x-cerebro-mp7\|Modelo do Bruno x cérebro MP7]], seção 1 |
+| Saber qual cérebro usar e o que já foi aplicado | [[automacao/aplicacao-cerebros]] |
 | Criar ou mudar skill | [[cerebros_referencias/Bruno_Bracaioli/frameworks/03-skills-superpoderes\|Bruno 03 Skills]] |
 | Criar ou mudar hook ou trava | [[cerebros_referencias/Bruno_Bracaioli/frameworks/04-hooks-e-automacoes\|Bruno 04 Hooks]] e `.claude/README.md` |
 | Agente ou conexão MCP | [[cerebros_referencias/Bruno_Bracaioli/frameworks/05-multi-agents-e-mcp\|Bruno 05 Multi-agents e MCP]] |
 | Projeto novo de automação | [[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development\|Bruno 06 Spec]] |
 | Algo que gasta, envia ou roda sozinho | [[cerebros_referencias/Bruno_Bracaioli/frameworks/11-operacao-autonoma-e-gate-humano\|Bruno 11 Gate humano]] |
 | Sessão longa, compactar, retomar | [[cerebros_referencias/Bruno_Bracaioli/frameworks/08-sessao-contexto-e-custo\|Bruno 08 Sessão]] |
-| Servidor, n8n, Docker, VPS | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|Promovaweb]] |
+| Servidor, n8n, Docker, VPS | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL#Decisões\|Promovaweb: Decisões]] |
 | Classificar, rotear ou decidir em volume (respostas de disparo, lead score, roteador de skill) sem pagar LLM | [[cerebros_referencias/Jev_TypeSafe/aplicacao-mp7\|Jev: aplicação no MP7]] |
 | **Não carregue** | `arquivo/`, `empresa/` inteiro, transcrições brutas de curso |
 

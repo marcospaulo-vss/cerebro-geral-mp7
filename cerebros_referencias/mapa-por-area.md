@@ -1,11 +1,11 @@
 ---
 tipo: indice
-atualizado: 2026-11-04
+atualizado: 2026-11-05
 ---
 
 # Mapa por área dos cérebros de referência
 
-Consulta, não estudo: você chega com uma tarefa, acha a linha e clica.
+Consulta, não estudo: você chega com uma tarefa, acha a linha e clica. A entrada curta é o [[cerebros_referencias/CONTEXT|roteador]]; este mapa é o detalhe.
 
 ## 1. Como usar
 
@@ -25,8 +25,8 @@ Todo cérebro [P] segue a mesma ordem de leitura, do mais curto ao mais longo:
 | Peça | Para que serve | Quem tem |
 | --- | --- | --- |
 | `PERFIL_E_FRAMEWORKS.md` | Porta de entrada: tese, por onde começar, lista de frameworks e notas, cuidados | Todos |
-| `MAPA_MENTAL.md` (e `MAPA_MENTAL.canvas`) | Visão do cérebro numa página: temas, frameworks e ligações, em texto e no Canvas | Ladeira, Érico, InfluLab, Bruno, Obsidian |
-| `aplicacao-participa.md` | Resposta direta: o que serve na venda de holding, top técnicas, por área, o que não serve | Ladeira e Érico |
+| `MAPA_MENTAL.md` (e `MAPA_MENTAL.canvas`) | Visão do cérebro numa página, com **Decisões** ("se X, então Y") e Ligações | Todos os de trabalho, menos Raian, e Pablo |
+| `aplicacao-participa.md` | Feito para o Comercial, que você deixou. Foco atual: [[mensageria/aplicacao-ladeira-erico]] e [[automacao/aplicacao-cerebros]] | Ladeira, Érico e Bruno |
 | `notas_curso/00-mapa-das-aulas.md` | Achar uma aula ou vídeo pelo tema; aponta a nota do módulo e a transcrição | Ladeira, InfluLab, Érico, Obsidian |
 | `notas_curso/NN-...` | Resumo aula por aula de um bloco de módulos | Todos os [P] |
 | `frameworks/NN-...` | A técnica pronta: passo a passo, modelo, quando usar, erros, uso na Participa | Todos os [P] |
@@ -44,6 +44,8 @@ Onde fica a transcrição bruta de cada um:
 | Lei do silêncio pós-término | [[cerebros_referencias/Lei_do_Silencio/notas_curso/00-mapa-dos-videos\|mapa dos 50 vídeos]]; transcrições em `cursos/lei-do-silencio-youtube/` |
 | Reconquista e manipulação no término | [[cerebros_referencias/Reconquista_e_Manipulacao/notas_curso/00-mapa-dos-videos\|mapa dos 100 vídeos]]; transcrições em `cursos/reconquista-e-manipulacao-youtube/` |
 | Pregações do Pr. Raique Carmelo | [[cursos/pregacoes-raique-carmelo-youtube/transcricoes/INDICE\|índice das 108 pregações]]; transcrições em `cursos/pregacoes-raique-carmelo-youtube/` |
+| Luiz Main | [[cursos/ai-creator-pro-luiz-main/00_INDICE_AI_CREATOR_PRO\|índice AI Creator PRO]] (em `cursos/`) |
+| Pablo Marçal | [[cursos/a-base-de-tudo-pablo-marcal/00_INDICE_A_BASE_DE_TUDO\|A Base de Tudo]] e [[cursos/networking-pro-pablo-marcal/00_INDICE_NETWORKING_PRO\|Networking Pro]] (em `cursos/`) |
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
@@ -59,6 +61,8 @@ Onde fica a transcrição bruta de cada um:
 - Jev (TypeSafe AI): [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL]]
 - Lei do silêncio e reconquista: [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL]] · [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL.canvas|Canvas]] · [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo|Guia]]
 - Matheus do Excel: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL]]
+- Luiz Main: [[cerebros_referencias/Luiz_Main/MAPA_MENTAL]] · [[cerebros_referencias/Luiz_Main/MAPA_MENTAL.canvas|Canvas]]
+- Pablo Marçal: [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas|Canvas]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
@@ -78,6 +82,10 @@ Onde fica a transcrição bruta de cada um:
 | Raian Santos | Posicionamento, mentalidade, leitura, livros como ativo | [L] | 2 vídeos (103 livros; top 5) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | Método ou framework de venda, copy ou mensageria |
 | Especialistas Obsidian | Obsidian: estrutura do cofre e MOCs, links, tags e YAML, Templater, Dataview, captura e processamento, backup e IA no cofre | [P] | 31 vídeos em português (2022 e 2023), 6 frameworks, 4 notas de módulo + mapa | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|Obsidian: perfil]] | Nada de negócio, só método de organizar nota; telas e plugins datados; consultas e modelos reconstruídos pela fala (testar antes) |
 | Matheus do Excel | Excel e Google Sheets: base e validação, fórmulas (SE, SOMASES, PROCV, PROCX, FILTRO), texto, tabela dinâmica, gráficos, formatação condicional, macros, dashboards | [P] | 178 aulas (17 h), 6 frameworks, 25 notas de módulo, consulta rápida | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|Matheus: perfil]]; [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Matheus: consulta rápida]] | Google Sheets (conferido por nós), funções de data, Power Query, VBA escrito à mão; planilhas de apoio não vieram |
+| Luiz Main | Clone digital, voz, lip-sync, influencer de IA, esteira de edição, preço de serviço | [P] | 67 aulas (9,2 h), 6 frameworks, 2 notas | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|Luiz Main: perfil]] | Copy de venda e estratégia de lançamento |
+| Pablo Marçal (pessoal) | Família, identidade e networking | [P] | 98 aulas (16 h), 11 frameworks, 2 notas | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|Pablo: perfil]] | Dados de resultado; só os frameworks 07 a 11 servem a trabalho, como hipótese |
+
+**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo e Pablo Marçal não entram em tarefa de trabalho, a não ser que você peça.
 
 Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa-de-valor]].
 
@@ -106,6 +114,8 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 | Checklist de aprovação de mensagem | [[mensageria/copy-ladeira-aplicada\|copy-ladeira-aplicada]]; [[cerebros_referencias/Leandro_Ladeira/frameworks/10-checklists-e-limites\|Ladeira fw 10]]; [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]] | copy-ladeira-aplicada, seção 5; Ladeira fw 10; Érico fw 11, "Checklist antes de publicar ou disparar" | [P] |
 
 ### 4.2 Comercial (SDR, closer, reunião, objeções)
+
+Você deixou o Comercial em 2026-10-20: use só se pedir.
 
 > Arquivado: o Marcos deixou o Comercial em 2026-10-20. A tabela fica como referência de técnica de venda; a frente antiga está em [[arquivo/comercial/README|arquivo/comercial]].
 
@@ -175,6 +185,9 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 
 | Preciso de | Abra | Onde | Prof. |
 | --- | --- | --- | --- |
+| Clone digital e clonagem de voz | [[cerebros_referencias/Luiz_Main/frameworks/01-clone-perfeito-e-clonagem-vocal\|Luiz Main fw 01]] | fw 01; confira os limites no perfil | [P] |
+| Influencer de IA com rosto consistente | [[cerebros_referencias/Luiz_Main/frameworks/02-influencers-ia-e-consistencia-facial\|Luiz Main fw 02]] | fw 02 | [P] |
+| Roteiro de vídeo e esteira de edição no CapCut | [[cerebros_referencias/Luiz_Main/frameworks/03-roteiros-virais-e-modelos-de-video\|Luiz Main fw 03]]; [[cerebros_referencias/Luiz_Main/frameworks/04-esteira-de-edicao-audiovisual-capcut\|fw 04]] | fw 03 e 04 | [P] |
 | Instagram, YouTube, TikTok: ganchos e histórias | [[cerebros_referencias/Leandro_Ladeira/frameworks/09-conteudo-hooks-historias\|Ladeira fw 09]]; [[cerebros_referencias/Leandro_Ladeira/notas_curso/09-conteudo\|Ladeira notas 09]] | fw 09; notas 09 (aulas 104 a 121) | [P] |
 | Reels de pergunta e resposta, CTA por palavra-chave no direct | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa\|Ladeira: aplicacao-participa]] | seção 2.13; seção 3.4 (Conteúdo e anúncios) | [P] |
 | Conteúdo de audiência: raiz e Nutella, linhas editoriais | [[cerebros_referencias/Erico_Rocha/frameworks/05-captacao-cli-pesquisa-e-aquecimento\|Érico fw 05]]; [[cerebros_referencias/Erico_Rocha/notas_curso/03-audiencia-e-conteudo\|Érico notas 03]] | fw 05, seção 7; notas 03 (módulos 19 a 22); uso na casa em aplicacao-participa do Érico, 3.5 | [P] |
@@ -242,6 +255,8 @@ Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa
 
 | Preciso de | Abra | Onde | Prof. |
 | --- | --- | --- | --- |
+| Preço e venda de serviço de IA para empresas | [[cerebros_referencias/Luiz_Main/frameworks/06-precificacao-e-servicos-b2b\|Luiz Main fw 06]] | fw 06; valores do curso são "(duvidoso)" | [P] |
+| Networking: conexão, geração de valor, erros, rede | [[cerebros_referencias/Pablo_Marcal/frameworks/09-tecnicas-de-conexao-e-modelagem\|Pablo fw 09]]; [[cerebros_referencias/Pablo_Marcal/frameworks/10-os-erros-fatais-do-networking\|fw 10]] | frameworks 07 a 11; escritos antes da transcrição, são hipótese até conferir | [P] |
 | Achar e fechar com um parceiro (Método LEOA) e papéis na parceria | [[cerebros_referencias/Erico_Rocha/frameworks/10-depoimentos-debriefing-onboarding-e-gestao\|Érico fw 10]]; [[cerebros_referencias/Erico_Rocha/notas_curso/08-dominio-metodo-leoa-contratos-produto-gestao\|Érico notas 08]] | fw 10, seção 7; notas 08 (módulo 50) e [[cerebros_referencias/Erico_Rocha/notas_curso/09-whatsapp-r2x-ferramentas-e-expert\|notas 09]] (módulo 58); a reunião em Érico fw 07, "Reunião de fechamento" | [P] |
 | Parceiros que indicam: contadores, advogados, indicadores | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa\|Ladeira: aplicacao-participa]]; [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Érico: aplicacao-participa]] | Ladeira 3.7: indicação no dia a dia. Érico 3.8: prospecção e formalização pelo LEOA | [P] |
 | Contratos da relação parceiro-lançador | [[cerebros_referencias/Erico_Rocha/notas_curso/08-dominio-metodo-leoa-contratos-produto-gestao\|Érico notas 08]] | notas 08 (módulo 51; contrato de lançamento, não de holding). Partilha de honorários: [[cerebros_referencias/Erico_Rocha/frameworks/11-riscos-e-limites\|Érico fw 11]], seção 1 | [P] |
@@ -324,6 +339,8 @@ Regra da casa: peça jurídica ou contábil só sai com revisão do jurídico. O
 | Frente de Automação e IA (foco atual: agentes, skills, hooks, MCPs) | [[automacao/CONTEXT]] |
 | Comercial (arquivado em 2026-10-20) | [[arquivo/comercial/README]] |
 | Frente da Mensageria (réguas, número, API) | [[mensageria/CONTEXT]] |
+| Ladeira e Érico aplicados à mensageria | [[mensageria/aplicacao-ladeira-erico]] |
+| Que cérebro usar em cada automação | [[automacao/aplicacao-cerebros]] |
 | Copy do Ladeira já aplicada à mensagem | [[mensageria/copy-ladeira-aplicada]] |
 | O que dá para usar na venda de holding (Ladeira) | [[cerebros_referencias/Leandro_Ladeira/aplicacao-participa]] |
 | O que dá para usar na venda de holding (Érico) | [[cerebros_referencias/Erico_Rocha/aplicacao-participa]] |
@@ -334,7 +351,7 @@ Regra da casa: peça jurídica ou contábil só sai com revisão do jurídico. O
 
 - **7 aulas do Érico sem legenda** (dúvidas e plantões de tráfego) e o aulão de CapCut vazio; materiais de apoio do curso (planilhas, PDFs, modelo de contrato) não vieram. Lista em [[cerebros_referencias/Erico_Rocha/aplicacao-participa|Érico: aplicacao-participa]], seção 6.
 - **Nada sobre holding, sucessão, jurídico ou contábil em si:** os cérebros ensinam venda, evento e conteúdo, não o produto da Participa. A fonte do produto é o `empresa/` e o playbook do CRM.
-- **Sem régua pronta de renovação ou reativação** de cliente antigo; há a recorrência do Ladeira (fw 08) e o onboarding do Érico (fw 10, seção 5), não uma régua.
+- **Sem régua pronta de renovação ou reativação** de cliente antigo, nem para quem cancelou (churn, win-back, reconquistar cliente); há a recorrência do Ladeira (fw 08) e o onboarding do Érico (fw 10, seção 5), não uma régua.
 - **Raian [L]:** só duas listas de livros, sem método aplicável.
 - **Promovaweb sem empreendedorismo:** as aulas F461 e F462 (posicionamento e preço do serviço) não foram transcritas.
 - **Obsidian datado:** vídeos de 2022 e 2023; plugins e preços mudaram, e consultas e modelos foram reconstruídos pela fala.

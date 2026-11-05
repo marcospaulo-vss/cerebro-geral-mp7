@@ -5,6 +5,8 @@ description: Cria, conecta e faz deploy de servidores MCP (Model Context Protoco
 
 # Arquiteto Claude — Servidores MCP (Model Context Protocol)
 
+Antes de decidir, leia a seção Decisões de `cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md` e `cerebros_referencias/Bruno_Bracaioli/frameworks/05-multi-agents-e-mcp.md`.
+
 O Model Context Protocol (MCP) é o padrão aberto que conecta LLMs a sistemas de dados e ferramentas externas.
 
 Bruno Bracaioli ensina dois modos arquiteturais fundamentais:

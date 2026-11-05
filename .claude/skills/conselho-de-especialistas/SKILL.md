@@ -1,13 +1,13 @@
 ---
 name: conselho-de-especialistas
-description: Mistura as estratégias dos especialistas de referência (Ladeira, Érico, InfluLab, Bruno, Obsidian) para um cenário, mostrando onde concordam, onde divergem e um plano único. Use quando o Marcos Paulo disser "faz o suco", "mistura as estratégias", "o que cada um faria", "conselho dos especialistas", "compara o Ladeira e o Érico para esse caso".
+description: Mistura as estratégias dos especialistas de referência (Ladeira, Érico, InfluLab, Luiz Main, Bruno, Jev, Promovaweb, Matheus, Obsidian) para um cenário, mostrando onde concordam, onde divergem e um plano único. Use quando o Marcos Paulo disser "faz o suco", "mistura as estratégias", "o que cada um faria", "conselho dos especialistas", "compara o Ladeira e o Érico para esse caso".
 ---
 
 # Conselho de especialistas
 
 Cada especialista tem um mapa mental com a seção **Decisões** (regras "se X, faça Y"). O índice está em `cerebros_referencias/MAPA_MENTAL_GERAL.md` e o cruzamento por área em `cerebros_referencias/mapa-por-area.md`. Esta skill não copia os métodos: consulta as regras de cada um e compara.
 
-Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cerebro-geral-mp7`; fora dele, use o caminho completo.
+Os caminhos desta skill partem da raiz do repositório aberto; fora dele, use o checkout principal em `/Users/admcsm/orca/cerebro-geral-mp7`.
 
 ## Quem fala sobre o quê
 
@@ -17,6 +17,12 @@ Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cereb
 | Evento, lançamento, live, script, réguas | `cerebros_referencias/Erico_Rocha/MAPA_MENTAL.md` |
 | Vídeo, conteúdo em escala, porta-voz IA | `cerebros_referencias/InfluLab_Influencers_IA/MAPA_MENTAL.md` |
 | Automatizar com agente, skill, hook, MCP | `cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md` |
+| Modelo que classifica, roteia, pontua ou verifica sem gerar texto | `cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL.md` |
+| VPS, n8n, Evolution, Chatwoot, Mautic | `cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL.md` |
+| Planilha, fórmula, dashboard | `cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL.md` |
+| Clone digital, voz, esteira de edição | `cerebros_referencias/Luiz_Main/MAPA_MENTAL.md` |
+| Mensageria de evento | `mensageria/aplicacao-ladeira-erico.md`, depois os mapas de Ladeira e Érico |
+| Qual cérebro usar numa automação | `automacao/aplicacao-cerebros.md` |
 | Reativar base parada | Ladeira (recuperação, pico fechado) e Érico (relâmpago, pesquisa "o que te impediu") |
 | Evento ou programa para parceiros | Érico (semente, parcerias) e Ladeira (prospecção 1 a 1) |
 | Organizar conhecimento no cofre | `cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.md` |
@@ -41,6 +47,8 @@ Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cereb
 
 ## Regras
 
+- Cérebro marcado como pessoal em `cerebros_referencias/CONTEXT.md` não entra, a não ser que o Marcos peça. Se o tema for parceria ou relacionamento profissional, os frameworks 07 a 11 de Pablo Marçal podem entrar quando ele pedir, marcados como hipótese: foram escritos antes da transcrição do curso.
+- Clone de voz ou rosto de pessoa real: os frameworks do Luiz Main não falam de consentimento. Siga os limites em `cerebros_referencias/InfluLab_Influencers_IA/frameworks/` e os do perfil do Luiz Main, e peça autorização antes.
 - Só propõe. Nunca envia mensagem, nunca grava no CRM, nunca cria arquivo sem o Marcos pedir.
 - **Estratégia da casa tem a palavra final.** Consulte a skill `cerebro-do-marcio`, se estiver disponível, e as regras da mensageria em `mensageria/CONTEXT.md` quando o tema for disparo; o que vier dali entra como coluna "Casa" e prevalece sobre os especialistas. Quando o cérebro do Márcio do Marcos estiver no repositório, ele passa a ser a fonte. Se nada puder ser consultado, avise no fim: "a estratégia da casa ainda não foi consultada".
 - O Marcos não faz mais parte do Comercial: não consulte o CRM do Comercial. Nenhum dado de lead vai para a resposta.

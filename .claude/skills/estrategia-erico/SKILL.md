@@ -7,7 +7,7 @@ description: Monta uma estratégia no método do Érico Rocha (Fórmula de Lanç
 
 O método mora em `cerebros_referencias/Erico_Rocha/`. A árvore de decisão é a seção **Decisões** de `cerebros_referencias/Erico_Rocha/MAPA_MENTAL.md`; os tipos de lançamento estão na seção **Modos**. Esta skill não copia o método: lê a árvore, escolhe o caminho e abre só os frameworks indicados.
 
-Os caminhos desta skill partem da raiz do repositório `/Users/admcsm/orca/cerebro-geral-mp7`; fora dele, use o caminho completo.
+Os caminhos desta skill partem da raiz do repositório aberto; fora dele, use o checkout principal em `/Users/admcsm/orca/cerebro-geral-mp7`.
 
 ## Passos
 

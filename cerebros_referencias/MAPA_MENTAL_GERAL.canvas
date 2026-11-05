@@ -123,6 +123,60 @@
    "y": -700,
    "width": 1200,
    "height": 950
+  },
+  {
+   "id": "jev",
+   "type": "file",
+   "file": "cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL.md",
+   "x": -1300,
+   "y": 1700,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "pmw",
+   "type": "file",
+   "file": "cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL.md",
+   "x": 300,
+   "y": 1700,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "mat",
+   "type": "file",
+   "file": "cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL.md",
+   "x": 1900,
+   "y": 1700,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "mai",
+   "type": "file",
+   "file": "cerebros_referencias/Luiz_Main/MAPA_MENTAL.md",
+   "x": -1300,
+   "y": 2900,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "rec",
+   "type": "file",
+   "file": "cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL.md",
+   "x": 300,
+   "y": 2900,
+   "width": 1200,
+   "height": 950
+  },
+  {
+   "id": "pab",
+   "type": "file",
+   "file": "cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.md",
+   "x": 1900,
+   "y": 2900,
+   "width": 1200,
+   "height": 950
   }
  ],
  "edges": [
@@ -167,6 +221,54 @@
    "fromNode": "rai",
    "toNode": "lad",
    "label": "tom provocativo na copy"
+  },
+  {
+   "id": "njev",
+   "fromNode": "centro",
+   "toNode": "jev"
+  },
+  {
+   "id": "npmw",
+   "fromNode": "centro",
+   "toNode": "pmw"
+  },
+  {
+   "id": "nmat",
+   "fromNode": "centro",
+   "toNode": "mat"
+  },
+  {
+   "id": "nmai",
+   "fromNode": "centro",
+   "toNode": "mai"
+  },
+  {
+   "id": "nrec",
+   "fromNode": "centro",
+   "toNode": "rec"
+  },
+  {
+   "id": "npab",
+   "fromNode": "centro",
+   "toNode": "pab"
+  },
+  {
+   "id": "x1",
+   "fromNode": "bru",
+   "toNode": "jev",
+   "label": "agente e modelo que decide"
+  },
+  {
+   "id": "x2",
+   "fromNode": "bru",
+   "toNode": "pmw",
+   "label": "agente e infraestrutura"
+  },
+  {
+   "id": "x3",
+   "fromNode": "inf",
+   "toNode": "mai",
+   "label": "vídeo com IA"
   }
  ]
 }

@@ -2,7 +2,7 @@
 tipo: perfil
 especialista: Luiz Main
 curso: AI Creator PRO
-atualizado: 2026-10-23
+atualizado: 2026-11-05
 ---
 
 # Luiz Main — AI Creator PRO (Cérebro de Referência)
@@ -55,3 +55,14 @@ Mapa mental: [[cerebros_referencias/Luiz_Main/MAPA_MENTAL|Mapa Mental]] · visua
 - [[cerebros_referencias/Luiz_Main/frameworks/04-esteira-de-edicao-audiovisual-capcut|Framework 04: Esteira de Edição Audiovisual de Alto Impacto (CapCut & Presets)]]
 - [[cerebros_referencias/Luiz_Main/frameworks/05-funcionarios-de-ia-e-fotografia-de-produtos|Framework 05: Funcionários de IA & Fotografia Sintética de Produtos]]
 - [[cerebros_referencias/Luiz_Main/frameworks/06-precificacao-e-servicos-b2b|Framework 06: Precificação, Prestação de Serviços B2B e Monetização]]
+
+---
+
+## Limites e riscos
+
+- **Consentimento:** frameworks e notas do curso não falam de consentimento nem de direito de imagem e voz, embora vendam "Clone Digital de Especialista". As transcrições não foram conferidas. Clone de terceiro segue a regra da casa: [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites#4. Direitos de imagem, voz e deepfake|InfluLab 06]].
+- **Aviso de IA:** o material busca clone "indistinguível" e stories que simulam rotina para criar conexão parassocial, sem falar em rotular como IA. Regra da casa: [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites#1. Publicidade enganosa de influencer IA sem aviso|InfluLab 06]].
+- **Cópia:** o "Agente Copião" reescreve vídeo da concorrência. Modele a estrutura, nunca fala, cena ou pessoa: [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/06-riscos-e-limites#5. Direitos autorais ao recriar vídeo de terceiro|InfluLab 06]].
+- **Preços e margens sem fonte:** faixas de serviço, margens de 85–95% e estúdio de "R$ 5.000+" são fala dele, não verificadas. Os frameworks se contradizem no headshot: R$ 50–150 no 05 e R$ 80–250 no 06.
+- **Parâmetros técnicos não verificados:** ajustes do ElevenLabs, tempos e nomes de ferramenta não foram conferidos na documentação atual e podem ter mudado. Conferir em especial se 2 a 5 minutos de amostra bastam para PVC.
+- **Material incompleto:** os frameworks foram criados minutos depois da última transcrição e não foram conferidos contra a fala. O 03 promete 10 modelos e lista 5. "Formato campeão" não está nos frameworks, só no perfil; presets e contratos de recorrência só no mapa ou no título.

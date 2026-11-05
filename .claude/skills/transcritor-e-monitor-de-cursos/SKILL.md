@@ -18,7 +18,7 @@ Esta skill define o padrão obrigatório de ingestão, transcrição autônoma e
 > [!IMPORTANT]
 > **SEMPRE que o usuário solicitar gerar, transcrever, processar ou catalogar um curso, playlist, canal ou transição:**
 > 1. **Escanear e Catalogar o Acervo:** Gerar o arquivo de varredura (`varredura_<curso>.json` ou `scan_youtube.json`) contendo todas as aulas, tamanhos, módulos e tags padronizadas.
-> 2. **Criar Cérebro de Referência & Dossiê:** Criar a pasta em `cerebros_referencias/<Especialista>/` com frameworks, dossiê do especialista e notas por módulo.
+> 2. **Criar Cérebro de Referência & Dossiê:** Criar a pasta em `cerebros_referencias/<Especialista>/` com frameworks, dossiê do especialista e notas por módulo. Registre em `cerebros_referencias/CONTEXT.md` (trabalho ou pessoal), `mapa-por-area.md`, `MAPA_MENTAL_GERAL.md` e `cursos/INDEX.md`, e rode `python3 automacao/checar_cerebros.py`.
 > 3. **Lançar Worker em Segundo Plano:** Executar o motor autônomo local (Whisper Large-v3-Turbo quantizado Metal M1 para Telegram/arquivos ou extração instantânea para YouTube) com **custo zero de tokens**.
 > 4. **Ativar Dashboard no Terminal Imediatamente:** Executar o painel interativo em tempo real via `terminal_dashboard.py` (ou `monitor_<curso>.py`), atualizando a cada **2 segundos** e gerando checkpoints a cada **12 segundos**.
 > 5. **Sincronização Contínua com Git:** Commitar e pushar no GitHub a cada aula concluída (`git pull --rebase --autostash && git push`).
