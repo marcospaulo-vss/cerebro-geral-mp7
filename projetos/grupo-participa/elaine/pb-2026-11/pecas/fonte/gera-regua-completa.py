@@ -29,6 +29,7 @@ def api(texto, botoes):
     return q(texto + '\n\n' + SAIR + '\n\n' + botoes) + '\n\n' + RESERVA
 
 def email(assunto, pre, txt):
+    txt = re.sub(r'(?<!\*)\*([^*\n]+)\*(?!\*)', r'**\1**', txt)  # e-mail usa negrito, não o asterisco do WhatsApp
     return f'**Assunto:** {assunto}\n**Pré-cabeçalho:** {pre}\n\n' + q(txt + f'\n\n{ASS}')
 
 def grava(pasta, fase, data, dia, hora, canal, cod, peca, publico, ideia, botao, arte, corpo, template=''):

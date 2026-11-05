@@ -29,13 +29,13 @@ status: revisão
 >
 > Hoje é o outro lado dessa história.
 >
-> Às 19h30 (horário de Brasília), o nosso time mostra *como evitar o inventário e proteger o seu patrimônio*, sem que você perca o controle do que levou uma vida para construir.
+> Às 19h30 (horário de Brasília), o nosso time mostra **como evitar o inventário e proteger o seu patrimônio**, sem que você perca o controle do que levou uma vida para construir.
 >
 > E, durante a transmissão, a calculadora O Número é liberada: você descobre, ao vivo, o número da sua família.
 >
 > Depois de hoje, essa preocupação pode começar a ter um caminho.
 >
-> *Ative agora o lembrete*, para estar com a gente às 19h30:
+> **Ative agora o lembrete**, para estar com a gente às 19h30:
 >
 > **[Ativar o lembrete agora]**
 >

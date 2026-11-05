@@ -29,11 +29,11 @@ status: revisão
 >
 > É nesse momento que muitas famílias descobrem o inventário: as contas, a espera e as conversas que nunca aconteceram. E muitas só percebem depois o que poderia ter sido diferente.
 >
-> Hoje, às 19h30 (horário de Brasília), o nosso time abre o Seminário Patrimônio Brasil com a pergunta *Será que a sua família precisa de estruturação patrimonial?* Com casos reais, sem juridiquês.
+> Hoje, às 19h30 (horário de Brasília), o nosso time abre o Seminário Patrimônio Brasil com a pergunta **Será que a sua família precisa de estruturação patrimonial?** Com casos reais, sem juridiquês.
 >
 > Você ainda está a tempo de saber antes.
 >
-> *Ative agora o lembrete*, para estar com a gente às 19h30:
+> **Ative agora o lembrete**, para estar com a gente às 19h30:
 >
 > **[Ativar o lembrete agora]**
 >

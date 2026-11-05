@@ -27,11 +27,11 @@ status: revisão
 >
 > Depois de uma noite como a de ontem, é comum pensar: "a minha família precisa ver isso".
 >
-> Hoje, às 19h30 (horário de Brasília), a gente reapresenta a terceira transmissão: *A ferramenta que protege o seu patrimônio de vez*. É o sistema, passo a passo, e o convite para quem quiser aplicar.
+> Hoje, às 19h30 (horário de Brasília), a gente reapresenta a terceira transmissão: **A ferramenta que protege o seu patrimônio de vez**. É o sistema, passo a passo, e o convite para quem quiser aplicar.
 >
 > Se a vida não deixou você assistir, ou se quem decide com você não viu, esta é a hora de sentar junto.
 >
-> *Ative agora o lembrete:*
+> **Ative agora o lembrete:**
 >
 > **[Ativar o lembrete agora]**
 >

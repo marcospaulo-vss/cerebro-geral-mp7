@@ -31,7 +31,7 @@ status: revisão
 >
 > Às vezes é vendo a história de outra família que a gente entende o que quer para a nossa.
 >
-> *Ative agora o lembrete:*
+> **Ative agora o lembrete:**
 >
 > **[Ativar o lembrete agora]**
 >

@@ -27,13 +27,13 @@ status: revisão
 >
 > Você não chegou até aqui por acaso. Vem acompanhando estas noites porque se importa com o que vai acontecer com a sua família.
 >
-> Hoje, às 19h30 (horário de Brasília), é a última transmissão: *A ferramenta que protege o seu patrimônio de vez*. O sistema, passo a passo, numa família como a sua.
+> Hoje, às 19h30 (horário de Brasília), é a última transmissão: **A ferramenta que protege o seu patrimônio de vez**. O sistema, passo a passo, numa família como a sua.
 >
 > No fim, a gente faz um convite para quem quiser aplicar, com uma condição que vale só hoje, 11/11.
 >
 > Se puder, assista com quem decide junto com você. Essa decisão fica mais leve a dois.
 >
-> *Ative agora o lembrete*, para estar com a gente às 19h30:
+> **Ative agora o lembrete**, para estar com a gente às 19h30:
 >
 > **[Ativar o lembrete agora]**
 >

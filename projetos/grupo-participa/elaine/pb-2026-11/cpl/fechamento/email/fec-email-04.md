@@ -29,7 +29,7 @@ status: revisão
 >
 > Obrigado por ter estado com a gente. Falar do futuro da família não é fácil, e você veio mesmo assim. O que você viu nestas noites continua valendo, e esperamos que essa conversa siga viva aí na sua casa.
 >
-> Se ficou alguma dúvida, *fale agora com o nosso time:*
+> Se ficou alguma dúvida, **fale agora com o nosso time:**
 >
 > **[Falar com o time]** (https://wa.me/5521979674276)
 >
