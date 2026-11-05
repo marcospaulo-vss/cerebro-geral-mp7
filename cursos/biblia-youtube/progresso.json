@@ -260,7 +260,8 @@
   265,
   266,
   267,
-  268
+  268,
+  269
  ],
  "historico": [
   {
@@ -3845,6 +3846,20 @@
    "bytes_texto": 2100,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/71-3-joao.md",
+   "commit": "e78e8eaa"
+  },
+  {
+   "id": 269,
+   "tag": "[BIB-0269]",
+   "titulo": "Judas — ACF",
+   "fim": "2026-11-05 17:41:48",
+   "segundos": 6.7,
+   "videos": 1,
+   "palavras": 561,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 4161,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/72-judas.md",
    "commit": ""
   }
  ],
@@ -3860,13 +3875,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 268,
-  "tag": "[BIB-0268]",
-  "titulo": "3 João — ACF",
+  "msg_id": 269,
+  "tag": "[BIB-0269]",
+  "titulo": "Judas — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:41:15",
+  "inicio": "2026-11-05 17:41:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
