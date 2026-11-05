@@ -381,7 +381,8 @@
   663,
   664,
   665,
-  666
+  666,
+  667
  ],
  "historico": [
   {
@@ -5660,6 +5661,20 @@
    "bytes_texto": 2296,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/71-3-joao.md",
+   "commit": "b8a2afce"
+  },
+  {
+   "id": 667,
+   "tag": "[BIB-0667]",
+   "titulo": "Judas — KJV",
+   "fim": "2026-11-05 18:17:42",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 620,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 4255,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/72-judas.md",
    "commit": ""
   }
  ],
@@ -5686,13 +5701,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 666,
-  "tag": "[BIB-0666]",
-  "titulo": "3 João — KJV",
+  "msg_id": 667,
+  "tag": "[BIB-0667]",
+  "titulo": "Judas — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:17:22",
+  "inicio": "2026-11-05 18:17:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
