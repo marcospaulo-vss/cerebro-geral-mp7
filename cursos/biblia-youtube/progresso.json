@@ -200,7 +200,8 @@
   205,
   206,
   207,
-  208
+  208,
+  209
  ],
  "historico": [
   {
@@ -2945,6 +2946,20 @@
    "bytes_texto": 168027,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/04-numeros.md",
+   "commit": "1c03ab06"
+  },
+  {
+   "id": 209,
+   "tag": "[BIB-0209]",
+   "titulo": "Deuteronômio — ACF",
+   "fim": "2026-11-05 17:20:41",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 24488,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 141129,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -2960,13 +2975,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 208,
-  "tag": "[BIB-0208]",
-  "titulo": "Números — ACF",
+  "msg_id": 209,
+  "tag": "[BIB-0209]",
+  "titulo": "Deuteronômio — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:20:19",
+  "inicio": "2026-11-05 17:20:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
