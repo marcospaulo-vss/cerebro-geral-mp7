@@ -341,7 +341,8 @@
   623,
   624,
   625,
-  626
+  626,
+  627
  ],
  "historico": [
   {
@@ -5060,6 +5061,20 @@
    "bytes_texto": 231062,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/30-jeremias.md",
+   "commit": "e741af45"
+  },
+  {
+   "id": 627,
+   "tag": "[BIB-0627]",
+   "titulo": "Lamentações — KJV",
+   "fim": "2026-11-05 18:06:24",
+   "segundos": 6.1,
+   "videos": 1,
+   "palavras": 3416,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 19387,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -5086,13 +5101,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 626,
-  "tag": "[BIB-0626]",
-  "titulo": "Jeremias — KJV",
+  "msg_id": 627,
+  "tag": "[BIB-0627]",
+  "titulo": "Lamentações — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:05:56",
+  "inicio": "2026-11-05 18:06:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
