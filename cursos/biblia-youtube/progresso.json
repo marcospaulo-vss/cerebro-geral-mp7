@@ -231,7 +231,8 @@
   236,
   237,
   238,
-  239
+  239,
+  240
  ],
  "historico": [
   {
@@ -3410,6 +3411,20 @@
    "bytes_texto": 8326,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/42-habacuque.md",
+   "commit": "25d7f81d"
+  },
+  {
+   "id": 240,
+   "tag": "[BIB-0240]",
+   "titulo": "Sofonias — ACF",
+   "fim": "2026-11-05 17:29:17",
+   "segundos": 6.6,
+   "videos": 1,
+   "palavras": 1452,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 9321,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -3425,13 +3440,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 239,
-  "tag": "[BIB-0239]",
-  "titulo": "Habacuque — ACF",
+  "msg_id": 240,
+  "tag": "[BIB-0240]",
+  "titulo": "Sofonias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:28:52",
+  "inicio": "2026-11-05 17:29:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

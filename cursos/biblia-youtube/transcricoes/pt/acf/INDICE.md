@@ -44,7 +44,7 @@ atualizado: 2026-11-05
 | [Miqueias](40-miqueias.md) | Bíblia Falada Fiel ACF | 18:21 | 2.760 | Legenda automática do YouTube (pt-orig) |
 | [Naum](41-naum.md) | Bíblia Falada Fiel ACF | 08:05 | 1.180 | Legenda automática do YouTube (pt-orig) |
 | [Habacuque](42-habacuque.md) | Bíblia Falada Fiel ACF | 09:21 | 1.297 | Legenda automática do YouTube (pt-orig) |
-| Sofonias | Bíblia Falada Fiel ACF | 09:41 | na fila | |
+| [Sofonias](43-sofonias.md) | Bíblia Falada Fiel ACF | 09:41 | 1.452 | Legenda automática do YouTube (pt-orig) |
 | Ageu | Bíblia Falada Fiel ACF | 07:10 | na fila | |
 | Zacarias | Bíblia Falada Fiel ACF | 37:22 | na fila | |
 | Malaquias | Bíblia Falada Fiel ACF | 11:08 | na fila | |
