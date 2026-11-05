@@ -138,7 +138,8 @@
   273,
   274,
   275,
-  276
+  276,
+  277
  ],
  "historico": [
   {
@@ -2015,6 +2016,20 @@
    "bytes_texto": 97024,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/06-josue.md",
+   "commit": "1d658ee"
+  },
+  {
+   "id": 277,
+   "tag": "[BIB-0277]",
+   "titulo": "Juízes — NTLH",
+   "fim": "2026-11-05 17:02:58",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 16784,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 96403,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/07-juizes.md",
    "commit": ""
   }
  ],
@@ -2029,13 +2044,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 276,
-  "tag": "[BIB-0276]",
-  "titulo": "Josué — NTLH",
+  "msg_id": 277,
+  "tag": "[BIB-0277]",
+  "titulo": "Juízes — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:02:38",
+  "inicio": "2026-11-05 17:02:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
