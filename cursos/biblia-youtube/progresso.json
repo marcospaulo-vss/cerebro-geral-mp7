@@ -409,7 +409,8 @@
   23,
   24,
   25,
-  26
+  26,
+  27
  ],
  "historico": [
   {
@@ -6080,6 +6081,20 @@
    "bytes_texto": 194998,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/33-ezequiel.md",
+   "commit": "82969e8b"
+  },
+  {
+   "id": 27,
+   "tag": "[BIB-0027]",
+   "titulo": "Daniel — NVI",
+   "fim": "2026-11-05 18:25:16",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 9870,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 57939,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/34-daniel.md",
    "commit": ""
   }
  ],
@@ -6106,13 +6121,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 26,
-  "tag": "[BIB-0026]",
-  "titulo": "Ezequiel — NVI",
+  "msg_id": 27,
+  "tag": "[BIB-0027]",
+  "titulo": "Daniel — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:24:54",
+  "inicio": "2026-11-05 18:25:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
