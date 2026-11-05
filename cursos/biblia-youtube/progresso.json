@@ -383,7 +383,8 @@
   665,
   666,
   667,
-  668
+  668,
+  1
  ],
  "historico": [
   {
@@ -5690,6 +5691,20 @@
    "bytes_texto": 63607,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/73-apocalipse.md",
+   "commit": "5b3e015d"
+  },
+  {
+   "id": 1,
+   "tag": "[BIB-0001]",
+   "titulo": "Gênesis — NVI",
+   "fim": "2026-11-05 18:18:15",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 31931,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 180718,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/01-genesis.md",
    "commit": ""
   }
  ],
@@ -5716,13 +5731,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 668,
-  "tag": "[BIB-0668]",
-  "titulo": "Apocalipse — KJV",
-  "modulo": "en/kjv",
-  "submodulo": "Audio Bible Channel",
+  "msg_id": 1,
+  "tag": "[BIB-0001]",
+  "titulo": "Gênesis — NVI",
+  "modulo": "pt/nvi",
+  "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:17:53",
+  "inicio": "2026-11-05 18:18:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# NVI — Nova Versão Internacional
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Holy Bible and Christianity | 3:33:30 | 31.931 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Holy Bible and Christianity | 2:55:46 | na fila | |
+| Levítico | Holy Bible and Christianity | 2:08:38 | na fila | |
+| Números | Holy Bible and Christianity | 2:59:34 | na fila | |
+| Deuteronômio | Holy Bible and Christianity | 2:39:29 | na fila | |
+| Josué | Holy Bible and Christianity | 1:51:03 | na fila | |
+| Juízes | Holy Bible and Christianity | 1:49:11 | na fila | |
+| Rute | Holy Bible and Christianity | 17:16 | na fila | |
+| 1 Samuel | Holy Bible and Christianity | 2:33:48 | na fila | |
+| 2 Samuel | Holy Bible and Christianity | 2:02:37 | na fila | |
+| 1 Reis | Holy Bible and Christianity | 2:26:51 | na fila | |
+| 2 Reis | Holy Bible and Christianity | 2:26:51 | na fila | |
+| 1 Crônicas | Holy Bible and Christianity | 2:19:39 | na fila | |
+| 2 Crônicas | Holy Bible and Christianity | 2:39:54 | na fila | |
+| Esdras | Holy Bible and Christianity | 47:06 | na fila | |
+| Neemias | Holy Bible and Christianity | 1:10:37 | na fila | |
+| Ester | Holy Bible and Christianity | 35:10 | na fila | |
+| Jó | Holy Bible and Christianity | 1:58:59 | na fila | |
+| Salmos | Holy Bible and Christianity | 5:09:54 | na fila | |
+| Provérbios | Holy Bible and Christianity | 1:48:43 | na fila | |
+| Eclesiastes | Holy Bible and Christianity | 39:03 | na fila | |
+| Cânticos | Holy Bible and Christianity | 20:05 | na fila | |
+| Isaías | Holy Bible and Christianity | 4:16:07 | na fila | |
+| Jeremias | Holy Bible and Christianity | 4:41:04 | na fila | |
+| Lamentações | Holy Bible and Christianity | 24:02 | na fila | |
+| Ezequiel | Holy Bible and Christianity | 4:17:55 | na fila | |
+| Daniel | Holy Bible and Christianity | 1:14:37 | na fila | |
+| Oseias | Holy Bible and Christianity | 36:48 | na fila | |
+| Joel | Holy Bible and Christianity | 13:50 | na fila | |
+| Amós | Holy Bible and Christianity | 27:05 | na fila | |
+| Obadias | Holy Bible and Christianity | 04:19 | na fila | |
+| Jonas | Holy Bible and Christianity | 08:29 | na fila | |
+| Miqueias | Holy Bible and Christianity | 21:12 | na fila | |
+| Naum | Holy Bible and Christianity | 09:20 | na fila | |
+| Habacuque | Holy Bible and Christianity | 10:36 | na fila | |
+| Sofonias | Holy Bible and Christianity | 11:10 | na fila | |
+| Ageu | Holy Bible and Christianity | 07:32 | na fila | |
+| Zacarias | Holy Bible and Christianity | 39:48 | na fila | |
+| Malaquias | Holy Bible and Christianity | 12:56 | na fila | |
+| Mateus | Holy Bible and Christianity | 2:45:00 | na fila | |
+| Marcos | Holy Bible and Christianity | 1:45:18 | na fila | |
+| Lucas | Holy Bible and Christianity | 2:56:21 | na fila | |
+| João | Holy Bible and Christianity | 2:10:13 | na fila | |
+| Atos | Holy Bible and Christianity | 2:49:14 | na fila | |
+| Romanos | Holy Bible and Christianity | 1:15:09 | na fila | |
+| 1 Coríntios | Holy Bible and Christianity | 59:44 | na fila | |
+| 2 Coríntios | Holy Bible and Christianity | 39:18 | na fila | |
+| Gálatas | Holy Bible and Christianity | 19:13 | na fila | |
+| Efésios | Holy Bible and Christianity | 19:00 | na fila | |
+| Filipenses | Holy Bible and Christianity | 13:49 | na fila | |
+| Colossenses | Holy Bible and Christianity | 13:24 | na fila | |
+| 1 Tessalonicenses | Holy Bible and Christianity | 11:59 | na fila | |
+| 2 Tessalonicenses | Holy Bible and Christianity | 06:39 | na fila | |
+| 1 Timóteo | Holy Bible and Christianity | 15:08 | na fila | |
+| 2 Timóteo | Holy Bible and Christianity | 11:08 | na fila | |
+| Tito | Holy Bible and Christianity | 07:01 | na fila | |
+| Filemom | Holy Bible and Christianity | 02:54 | na fila | |
+| Hebreus | Holy Bible and Christianity | 45:05 | na fila | |
+| Tiago | Holy Bible and Christianity | 15:22 | na fila | |
+| 1 Pedro | Holy Bible and Christianity | 16:46 | na fila | |
+| 2 Pedro | Holy Bible and Christianity | 10:32 | na fila | |
+| 1 João | Holy Bible and Christianity | 15:03 | na fila | |
+| 2 João | Holy Bible and Christianity | 01:58 | na fila | |
+| 3 João | Holy Bible and Christianity | 02:03 | na fila | |
+| Judas | Holy Bible and Christianity | 04:28 | na fila | |
+| Apocalipse | Holy Bible and Christianity | 1:11:40 | na fila | |
