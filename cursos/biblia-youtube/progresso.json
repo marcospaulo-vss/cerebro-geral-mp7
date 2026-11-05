@@ -625,7 +625,8 @@
   968,
   969,
   971,
-  972
+  972,
+  973
  ],
  "historico": [
   {
@@ -9320,6 +9321,20 @@
    "bytes_texto": 143417,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/49-lucas.md",
+   "commit": "acdfe3c7"
+  },
+  {
+   "id": 973,
+   "tag": "[BIB-0973]",
+   "titulo": "João — Cid Moreira",
+   "fim": "2026-11-05 19:55:45",
+   "segundos": 189.2,
+   "videos": 21,
+   "palavras": 18866,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 110099,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/50-joao.md",
    "commit": ""
   }
  ],
@@ -9379,13 +9394,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 972,
-  "tag": "[BIB-0972]",
-  "titulo": "Lucas — Cid Moreira",
+  "msg_id": 973,
+  "tag": "[BIB-0973]",
+  "titulo": "João — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:52:20",
+  "inicio": "2026-11-05 19:52:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
