@@ -230,7 +230,8 @@
   235,
   236,
   237,
-  238
+  238,
+  239
  ],
  "historico": [
   {
@@ -3395,6 +3396,20 @@
    "bytes_texto": 7666,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/41-naum.md",
+   "commit": "0308ef3b"
+  },
+  {
+   "id": 239,
+   "tag": "[BIB-0239]",
+   "titulo": "Habacuque — ACF",
+   "fim": "2026-11-05 17:28:58",
+   "segundos": 6.1,
+   "videos": 1,
+   "palavras": 1297,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8326,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -3410,13 +3425,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 238,
-  "tag": "[BIB-0238]",
-  "titulo": "Naum — ACF",
+  "msg_id": 239,
+  "tag": "[BIB-0239]",
+  "titulo": "Habacuque — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:28:34",
+  "inicio": "2026-11-05 17:28:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
