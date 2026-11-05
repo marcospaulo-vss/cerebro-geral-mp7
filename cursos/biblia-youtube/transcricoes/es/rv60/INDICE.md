@@ -72,6 +72,6 @@ atualizado: 2026-11-05
 | [2 Pedro](68-2-pedro.md) | Canal Cristiano Colombia | 09:32 | 1.486 | Legenda automática do YouTube (es-orig) |
 | [1 João](69-1-joao.md) | Canal Cristiano Colombia | 14:21 | 2.410 | Legenda automática do YouTube (es-orig) |
 | [2 João](70-2-joao.md) | Canal Cristiano Colombia | 01:49 | 292 | Legenda automática do YouTube (es-orig) |
-| 3 João | Canal Cristiano Colombia | 01:54 | na fila | |
+| [3 João](71-3-joao.md) | Canal Cristiano Colombia | 01:54 | 302 | Legenda automática do YouTube (es-orig) |
 | Judas | Canal Cristiano Colombia | 03:58 | na fila | |
 | Apocalipse | Canal Cristiano Colombia | 1:04:37 | na fila | |
