@@ -44,7 +44,7 @@ atualizado: 2026-11-05
 | [Miqueias](40-miqueias.md) | Bíblia King James. Áudio | 32:28 | 4.063 | Legenda automática do YouTube (pt-orig) |
 | [Naum](41-naum.md) | Bíblia King James. Áudio | 14:49 | 1.820 | Legenda automática do YouTube (pt-orig) |
 | [Habacuque](42-habacuque.md) | Bíblia King James. Áudio | 19:03 | 2.359 | Legenda automática do YouTube (pt-orig) |
-| Sofonias | Bíblia King James, Áudio | 19:07 | na fila | |
+| [Sofonias](43-sofonias.md) | Bíblia King James. Áudio | 19:07 | 2.363 | Legenda automática do YouTube (pt-orig) |
 | Ageu | Bíblia King James, Áudio | 16:06 | na fila | |
 | Zacarias | Bíblia King James, Áudio | 57:16 | na fila | |
 | Malaquias | Bíblia King James, Áudio | 25:13 | na fila | |
