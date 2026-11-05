@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | Bíblia Falada Fiel ACF | 2:35:47 | 24.488 | Legenda automática do YouTube (pt-orig) |
 | [Josué](06-josue.md) | Bíblia Falada Fiel ACF | 1:51:37 | 16.830 | Legenda automática do YouTube (pt-orig) |
 | [Juízes](07-juizes.md) | Bíblia Falada Fiel ACF | 1:52:50 | 16.808 | Legenda automática do YouTube (pt-orig) |
-| Rute | Bíblia Falada Fiel ACF | 14:52 | na fila | |
+| [Rute](08-rute.md) | Bíblia Falada Fiel ACF | 14:52 | 2.245 | Legenda automática do YouTube (pt-orig) |
 | 1 Samuel | Bíblia Falada Fiel ACF | 2:30:36 | na fila | |
 | 2 Samuel | Bíblia Falada Fiel ACF | 2:04:46 | na fila | |
 | 1 Reis | Bíblia Falada Fiel ACF | 2:24:37 | na fila | |
