@@ -24,7 +24,7 @@ atualizado: 2026-11-05
 | [1 Crônicas](13-1-cronicas.md) | Nova Jerusalém | 2:38:10 | 20.455 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Nova Jerusalém | 3:05:16 | 25.392 | Legenda automática do YouTube (pt-orig) |
 | [Esdras](15-esdras.md) | Nova Jerusalém | 53:50 | 6.610 | Legenda automática do YouTube (pt-orig) |
-| Neemias | Nova Jerusalém | 1:22:42 | na fila | |
+| [Neemias](16-neemias.md) | Nova Jerusalém | 1:22:42 | 10.468 | Legenda automática do YouTube (pt-orig) |
 | Ester | Nova Jerusalém | 37:29 | na fila | |
 | Jó | Nova Jerusalém | 2:15:30 | na fila | |
 | Salmos | Nova Jerusalém | 5:36:48 | na fila | |
