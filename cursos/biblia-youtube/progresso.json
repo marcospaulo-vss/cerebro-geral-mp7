@@ -498,7 +498,8 @@
   910,
   911,
   912,
-  913
+  913,
+  914
  ],
  "historico": [
   {
@@ -7415,6 +7416,20 @@
    "bytes_texto": 18259,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/56-efesios.md",
+   "commit": "b86d1152"
+  },
+  {
+   "id": 914,
+   "tag": "[BIB-0914]",
+   "titulo": "Filipenses — RVR1960",
+   "fim": "2026-11-05 18:49:10",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 2096,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 13157,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -7441,13 +7456,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 913,
-  "tag": "[BIB-0913]",
-  "titulo": "Efésios — RVR1960",
+  "msg_id": 914,
+  "tag": "[BIB-0914]",
+  "titulo": "Filipenses — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:48:50",
+  "inicio": "2026-11-05 18:49:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
