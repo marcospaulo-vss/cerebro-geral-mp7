@@ -433,7 +433,8 @@
   47,
   48,
   49,
-  50
+  50,
+  51
  ],
  "historico": [
   {
@@ -6440,6 +6441,20 @@
    "bytes_texto": 13331,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/57-filipenses.md",
+   "commit": "06c4b8d5"
+  },
+  {
+   "id": 51,
+   "tag": "[BIB-0051]",
+   "titulo": "Colossenses — NVI",
+   "fim": "2026-11-05 18:31:41",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 1915,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12206,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -6466,13 +6481,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 50,
-  "tag": "[BIB-0050]",
-  "titulo": "Filipenses — NVI",
+  "msg_id": 51,
+  "tag": "[BIB-0051]",
+  "titulo": "Colossenses — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:31:20",
+  "inicio": "2026-11-05 18:31:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

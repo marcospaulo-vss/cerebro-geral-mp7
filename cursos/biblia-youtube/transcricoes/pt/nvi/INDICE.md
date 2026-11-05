@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Gálatas](55-galatas.md) | Holy Bible and Christianity | 19:13 | 2.830 | Legenda automática do YouTube (pt-orig) |
 | [Efésios](56-efesios.md) | Holy Bible and Christianity | 19:00 | 2.810 | Legenda automática do YouTube (pt-orig) |
 | [Filipenses](57-filipenses.md) | Holy Bible and Christianity | 13:49 | 2.119 | Legenda automática do YouTube (pt-orig) |
-| Colossenses | Holy Bible and Christianity | 13:24 | na fila | |
+| [Colossenses](58-colossenses.md) | Holy Bible and Christianity | 13:24 | 1.915 | Legenda automática do YouTube (pt-orig) |
 | 1 Tessalonicenses | Holy Bible and Christianity | 11:59 | na fila | |
 | 2 Tessalonicenses | Holy Bible and Christianity | 06:39 | na fila | |
 | 1 Timóteo | Holy Bible and Christianity | 15:08 | na fila | |
