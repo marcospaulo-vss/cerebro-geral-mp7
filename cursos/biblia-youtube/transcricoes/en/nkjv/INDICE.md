@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Lamentações](31-lamentacoes.md) | The Bible-smith Project | 17:48 | 3.298 | Legenda automática do YouTube (en-orig) |
 | [Ezequiel](33-ezequiel.md) | The Bible-smith Project | 3:11:14 | 37.661 | Legenda automática do YouTube (en-orig) |
 | [Daniel](34-daniel.md) | The Bible-smith Project | 1:06:09 | 11.255 | Legenda automática do YouTube (en-orig) |
-| Oseias | The Bible-smith Project | 28:39 | na fila | |
+| [Oseias](35-oseias.md) | The Bible-smith Project | 28:39 | 5.013 | Legenda automática do YouTube (en-orig) |
 | Joel | The Bible-smith Project | 11:14 | na fila | |
 | Amós | The Bible-smith Project | 22:22 | na fila | |
 | Obadias | The Bible-smith Project | 03:30 | na fila | |
