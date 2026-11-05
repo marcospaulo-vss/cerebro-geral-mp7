@@ -670,7 +670,8 @@
   353,
   354,
   357,
-  358
+  358,
+  359
  ],
  "historico": [
   {
@@ -9995,6 +9996,20 @@
    "bytes_texto": 187624,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/29-isaias.md",
+   "commit": "e3973cc6"
+  },
+  {
+   "id": 359,
+   "tag": "[BIB-0359]",
+   "titulo": "Jeremias — NVT",
+   "fim": "2026-11-05 20:33:31",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 33799,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 206532,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/30-jeremias.md",
    "commit": ""
   }
  ],
@@ -10097,13 +10112,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 358,
-  "tag": "[BIB-0358]",
-  "titulo": "Isaías — NVT",
+  "msg_id": 359,
+  "tag": "[BIB-0359]",
+  "titulo": "Jeremias — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:33:10",
+  "inicio": "2026-11-05 20:33:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
