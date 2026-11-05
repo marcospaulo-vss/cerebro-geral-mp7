@@ -362,7 +362,8 @@
   644,
   645,
   646,
-  647
+  647,
+  648
  ],
  "historico": [
   {
@@ -5375,6 +5376,20 @@
    "bytes_texto": 51981,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/52-romanos.md",
+   "commit": "290d9ac8"
+  },
+  {
+   "id": 648,
+   "tag": "[BIB-0648]",
+   "titulo": "1 Coríntios — KJV",
+   "fim": "2026-11-05 18:12:23",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 9534,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 50763,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -5401,13 +5416,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 647,
-  "tag": "[BIB-0647]",
-  "titulo": "Romanos — KJV",
+  "msg_id": 648,
+  "tag": "[BIB-0648]",
+  "titulo": "1 Coríntios — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:12:02",
+  "inicio": "2026-11-05 18:12:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
