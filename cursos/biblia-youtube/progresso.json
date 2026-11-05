@@ -87,7 +87,8 @@
   685,
   686,
   687,
-  688
+  688,
+  689
  ],
  "historico": [
   {
@@ -1250,6 +1251,20 @@
    "bytes_texto": 82978,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/24-proverbios.md",
+   "commit": "a061f36"
+  },
+  {
+   "id": 689,
+   "tag": "[BIB-0689]",
+   "titulo": "Eclesiastes — NKJV",
+   "fim": "2026-11-05 16:46:28",
+   "segundos": 5.7,
+   "videos": 1,
+   "palavras": 5371,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 28620,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -1264,13 +1279,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 688,
-  "tag": "[BIB-0688]",
-  "titulo": "Provérbios — NKJV",
+  "msg_id": 689,
+  "tag": "[BIB-0689]",
+  "titulo": "Eclesiastes — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:46:03",
+  "inicio": "2026-11-05 16:46:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
