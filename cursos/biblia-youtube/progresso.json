@@ -661,7 +661,8 @@
   344,
   345,
   346,
-  347
+  347,
+  348
  ],
  "historico": [
   {
@@ -9861,6 +9862,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/12-2-reis.md",
    "commit": ""
+  },
+  {
+   "id": 348,
+   "tag": "[BIB-0348]",
+   "titulo": "1 Crônicas — NVT",
+   "fim": "2026-11-05 20:23:15",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 17623,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 105740,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/13-1-cronicas.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9919,13 +9934,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 347,
-  "tag": "[BIB-0347]",
-  "titulo": "2 Reis — NVT",
+  "msg_id": 348,
+  "tag": "[BIB-0348]",
+  "titulo": "1 Crônicas — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:22:54",
+  "inicio": "2026-11-05 20:23:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
