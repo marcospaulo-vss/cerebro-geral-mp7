@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Nova Jerusalém | 4:20:15 | 35.874 | Legenda automática do YouTube (pt-orig) |
-| Êxodo | Nova Jerusalém | 3:41:29 | na fila | |
+| [Êxodo](02-exodo.md) | Nova Jerusalém | 3:41:29 | 30.250 | Legenda automática do YouTube (pt-orig) |
 | Levítico | Nova Jerusalém | 2:41:20 | na fila | |
 | Números | Nova Jerusalém | 3:19:40 | na fila | |
 | Deuteronômio | Nova Jerusalém | 3:12:13 | na fila | |
