@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | Canal Cristiano Colombia | 3:22:57 | 35.003 | Legenda automática do YouTube (es-orig) |
 | [Êxodo](02-exodo.md) | Canal Cristiano Colombia | 2:47:28 | 28.454 | Legenda automática do YouTube (es-orig) |
 | [Levítico](03-levitico.md) | Canal Cristiano Colombia | 1:53:12 | 18.659 | Legenda automática do YouTube (es-orig) |
-| Números | Canal Cristiano Colombia | 2:48:33 | na fila | |
+| [Números](04-numeros.md) | Canal Cristiano Colombia | 2:48:33 | 28.199 | Legenda automática do YouTube (es-orig) |
 | Deuteronômio | Canal Cristiano Colombia | 2:20:01 | na fila | |
 | Josué | Canal Cristiano Colombia | 1:40:23 | na fila | |
 | Juízes | Canal Cristiano Colombia | 1:36:46 | na fila | |

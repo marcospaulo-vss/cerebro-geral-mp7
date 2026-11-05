@@ -452,7 +452,8 @@
   66,
   865,
   866,
-  867
+  867,
+  868
  ],
  "historico": [
   {
@@ -6725,6 +6726,20 @@
    "bytes_texto": 110774,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/03-levitico.md",
+   "commit": "ba840ed7"
+  },
+  {
+   "id": 868,
+   "tag": "[BIB-0868]",
+   "titulo": "Números — RVR1960",
+   "fim": "2026-11-05 18:36:38",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 28199,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 165160,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/04-numeros.md",
    "commit": ""
   }
  ],
@@ -6751,13 +6766,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 867,
-  "tag": "[BIB-0867]",
-  "titulo": "Levítico — RVR1960",
+  "msg_id": 868,
+  "tag": "[BIB-0868]",
+  "titulo": "Números — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:36:17",
+  "inicio": "2026-11-05 18:36:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
