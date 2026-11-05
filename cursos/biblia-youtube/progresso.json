@@ -444,7 +444,8 @@
   58,
   59,
   60,
-  61
+  61,
+  62
  ],
  "historico": [
   {
@@ -6605,6 +6606,20 @@
    "bytes_texto": 9635,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/68-2-pedro.md",
+   "commit": "f20f5c53"
+  },
+  {
+   "id": 62,
+   "tag": "[BIB-0062]",
+   "titulo": "1 João — NVI",
+   "fim": "2026-11-05 18:34:33",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2277,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13562,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/69-1-joao.md",
    "commit": ""
   }
  ],
@@ -6631,13 +6646,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 61,
-  "tag": "[BIB-0061]",
-  "titulo": "2 Pedro — NVI",
+  "msg_id": 62,
+  "tag": "[BIB-0062]",
+  "titulo": "1 João — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:34:13",
+  "inicio": "2026-11-05 18:34:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
