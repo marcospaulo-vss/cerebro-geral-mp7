@@ -46,7 +46,7 @@ atualizado: 2026-11-05
 | [Habacuque](42-habacuque.md) | Bíblia Falada Fiel ACF | 09:21 | 1.297 | Legenda automática do YouTube (pt-orig) |
 | [Sofonias](43-sofonias.md) | Bíblia Falada Fiel ACF | 09:41 | 1.452 | Legenda automática do YouTube (pt-orig) |
 | [Ageu](44-ageu.md) | Bíblia Falada Fiel ACF | 07:10 | 1.015 | Legenda automática do YouTube (pt-orig) |
-| Zacarias | Bíblia Falada Fiel ACF | 37:22 | na fila | |
+| [Zacarias](45-zacarias.md) | Bíblia Falada Fiel ACF | 37:22 | 5.608 | Legenda automática do YouTube (pt-orig) |
 | Malaquias | Bíblia Falada Fiel ACF | 11:08 | na fila | |
 | Mateus | The Audio Power | 2:40:01 | na fila | |
 | Marcos | Bíblia Falada Fiel ACF | 1:33:39 | na fila | |
