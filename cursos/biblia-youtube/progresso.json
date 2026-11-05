@@ -117,7 +117,8 @@
   715,
   716,
   717,
-  718
+  718,
+  719
  ],
  "historico": [
   {
@@ -1700,6 +1701,20 @@
    "bytes_texto": 11671,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/58-colossenses.md",
+   "commit": "f78402d"
+  },
+  {
+   "id": 719,
+   "tag": "[BIB-0719]",
+   "titulo": "1 Tessalonicenses — NKJV",
+   "fim": "2026-11-05 16:57:08",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 1847,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 10460,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -1714,13 +1729,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 718,
-  "tag": "[BIB-0718]",
-  "titulo": "Colossenses — NKJV",
+  "msg_id": 719,
+  "tag": "[BIB-0719]",
+  "titulo": "1 Tessalonicenses — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:56:38",
+  "inicio": "2026-11-05 16:57:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

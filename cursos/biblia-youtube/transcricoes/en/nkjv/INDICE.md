@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Efésios](56-efesios.md) | The Bible-smith Project | 21:31 | 3.038 | Legenda automática do YouTube (en-orig) |
 | [Filipenses](57-filipenses.md) | The Bible-smith Project | 15:27 | 2.197 | Legenda automática do YouTube (en-orig) |
 | [Colossenses](58-colossenses.md) | The Bible-smith Project | 14:49 | 1.997 | Legenda automática do YouTube (en-orig) |
-| 1 Tessalonicenses | The Bible-smith Project | 13:17 | na fila | |
+| [1 Tessalonicenses](59-1-tessalonicenses.md) | The Bible-smith Project | 13:17 | 1.847 | Legenda automática do YouTube (en-orig) |
 | 2 Tessalonicenses | The Bible-smith Project | 07:11 | na fila | |
 | 1 Timóteo | The Bible-smith Project | 16:48 | na fila | |
 | 2 Timóteo | Main Point Ministries | 14:31 | na fila | |
