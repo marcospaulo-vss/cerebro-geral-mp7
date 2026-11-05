@@ -226,7 +226,8 @@
   231,
   232,
   233,
-  234
+  234,
+  235
  ],
  "historico": [
   {
@@ -3335,6 +3336,20 @@
    "bytes_texto": 22260,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/37-amos.md",
+   "commit": "22d33628"
+  },
+  {
+   "id": 235,
+   "tag": "[BIB-0235]",
+   "titulo": "Obadias — ACF",
+   "fim": "2026-11-05 17:27:48",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 553,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 3870,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/38-obadias.md",
    "commit": ""
   }
  ],
@@ -3350,13 +3365,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 234,
-  "tag": "[BIB-0234]",
-  "titulo": "Amós — ACF",
+  "msg_id": 235,
+  "tag": "[BIB-0235]",
+  "titulo": "Obadias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:27:28",
+  "inicio": "2026-11-05 17:27:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
