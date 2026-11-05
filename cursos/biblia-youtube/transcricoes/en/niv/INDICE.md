@@ -43,7 +43,7 @@ atualizado: 2026-11-05
 | [Jonas](39-jonas.md) | Fruit Tree | 08:00 | 1.218 | Legenda automática do YouTube (en-orig) |
 | [Miqueias](40-miqueias.md) | Fruit Tree | 19:09 | 2.847 | Legenda automática do YouTube (en-orig) |
 | [Naum](41-naum.md) | Fruit Tree | 08:06 | 1.122 | Legenda automática do YouTube (en-orig) |
-| Habacuque | Fruit Tree | 09:54 | na fila | |
+| [Habacuque](42-habacuque.md) | Fruit Tree | 09:54 | 1.324 | Legenda automática do YouTube (en-orig) |
 | Sofonias | Fruit Tree | 10:34 | na fila | |
 | Ageu | Fruit Tree | 07:39 | na fila | |
 | Zacarias | Fruit Tree | 37:32 | na fila | |

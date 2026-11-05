@@ -37,7 +37,8 @@
   829,
   831,
   832,
-  833
+  833,
+  834
  ],
  "historico": [
   {
@@ -500,6 +501,20 @@
    "bytes_texto": 6993,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/41-naum.md",
+   "commit": "aa6d39b"
+  },
+  {
+   "id": 834,
+   "tag": "[BIB-0834]",
+   "titulo": "Habacuque — NIV",
+   "fim": "2026-11-05 16:32:25",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 1324,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 8040,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -513,13 +528,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 833,
-  "tag": "[BIB-0833]",
-  "titulo": "Naum — NIV",
+  "msg_id": 834,
+  "tag": "[BIB-0834]",
+  "titulo": "Habacuque — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:32:03",
+  "inicio": "2026-11-05 16:32:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
