@@ -244,7 +244,8 @@
   249,
   250,
   251,
-  252
+  252,
+  253
  ],
  "historico": [
   {
@@ -3605,6 +3606,20 @@
    "bytes_texto": 17018,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/55-galatas.md",
+   "commit": "c14835a0"
+  },
+  {
+   "id": 253,
+   "tag": "[BIB-0253]",
+   "titulo": "Efésios — ACF",
+   "fim": "2026-11-05 17:34:21",
+   "segundos": 8.3,
+   "videos": 1,
+   "palavras": 2760,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 16686,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/56-efesios.md",
    "commit": ""
   }
  ],
@@ -3620,13 +3635,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 252,
-  "tag": "[BIB-0252]",
-  "titulo": "Gálatas — ACF",
+  "msg_id": 253,
+  "tag": "[BIB-0253]",
+  "titulo": "Efésios — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:33:43",
+  "inicio": "2026-11-05 17:34:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

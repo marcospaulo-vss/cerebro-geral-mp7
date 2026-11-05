@@ -57,7 +57,7 @@ atualizado: 2026-11-05
 | [1 Coríntios](53-1-corintios.md) | The Audio Power | 1:02:04 | 8.372 | Legenda automática do YouTube (pt-orig) |
 | [2 Coríntios](54-2-corintios.md) | The Audio Power | 42:10 | 5.412 | Legenda automática do YouTube (pt-orig) |
 | [Gálatas](55-galatas.md) | The Audio Power | 21:21 | 2.778 | Legenda automática do YouTube (pt-orig) |
-| Efésios | The Audio Power | 20:11 | na fila | |
+| [Efésios](56-efesios.md) | The Audio Power | 20:11 | 2.760 | Legenda automática do YouTube (pt-orig) |
 | Filipenses | The Audio Power | 14:47 | na fila | |
 | Colossenses | The Audio Power | 13:47 | na fila | |
 | 1 Tessalonicenses | The Audio Power | 13:03 | na fila | |
