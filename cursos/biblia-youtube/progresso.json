@@ -29,7 +29,8 @@
   821,
   822,
   823,
-  824
+  824,
+  825
  ],
  "historico": [
   {
@@ -380,6 +381,20 @@
    "bytes_texto": 18129,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/31-lamentacoes.md",
+   "commit": "53ce89d"
+  },
+  {
+   "id": 825,
+   "tag": "[BIB-0825]",
+   "titulo": "Ezequiel — NIV",
+   "fim": "2026-11-05 16:30:03",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 36088,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 196633,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -391,13 +406,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 824,
-  "tag": "[BIB-0824]",
-  "titulo": "Lamentações — NIV",
+  "msg_id": 825,
+  "tag": "[BIB-0825]",
+  "titulo": "Ezequiel — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:29:42",
+  "inicio": "2026-11-05 16:29:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
