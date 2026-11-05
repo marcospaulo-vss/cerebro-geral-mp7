@@ -186,7 +186,8 @@
   322,
   323,
   324,
-  325
+  325,
+  326
  ],
  "historico": [
   {
@@ -2735,6 +2736,20 @@
    "bytes_texto": 12397,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/62-2-timoteo.md",
+   "commit": "cc6e59b5"
+  },
+  {
+   "id": 326,
+   "tag": "[BIB-0326]",
+   "titulo": "Tito — NTLH",
+   "fim": "2026-11-05 17:16:45",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 1243,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8007,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/63-tito.md",
    "commit": ""
   }
  ],
@@ -2750,13 +2765,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 325,
-  "tag": "[BIB-0325]",
-  "titulo": "2 Timóteo — NTLH",
+  "msg_id": 326,
+  "tag": "[BIB-0326]",
+  "titulo": "Tito — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:16:25",
+  "inicio": "2026-11-05 17:16:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
