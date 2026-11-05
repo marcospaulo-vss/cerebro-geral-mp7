@@ -532,7 +532,8 @@
   548,
   549,
   550,
-  551
+  551,
+  552
  ],
  "historico": [
   {
@@ -7925,6 +7926,20 @@
    "bytes_texto": 45410,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/19-ester.md",
+   "commit": "344866bc"
+  },
+  {
+   "id": 552,
+   "tag": "[BIB-0552]",
+   "titulo": "1 Macabeus — Ave Maria (católica)",
+   "fim": "2026-11-05 18:59:07",
+   "segundos": 8.3,
+   "videos": 1,
+   "palavras": 19030,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 121165,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/20-1-macabeus.md",
    "commit": ""
   }
  ],
@@ -7952,13 +7967,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 551,
-  "tag": "[BIB-0551]",
-  "titulo": "Ester — Ave Maria (católica)",
+  "msg_id": 552,
+  "tag": "[BIB-0552]",
+  "titulo": "1 Macabeus — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:58:39",
+  "inicio": "2026-11-05 18:58:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
