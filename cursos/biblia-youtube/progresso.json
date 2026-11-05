@@ -676,7 +676,8 @@
   362,
   363,
   373,
-  375
+  375,
+  376
  ],
  "historico": [
   {
@@ -10085,6 +10086,20 @@
    "bytes_texto": 125532,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/47-mateus.md",
+   "commit": "7a74ae40"
+  },
+  {
+   "id": 376,
+   "tag": "[BIB-0376]",
+   "titulo": "Marcos — NVT",
+   "fim": "2026-11-05 20:51:12",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 13212,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 81075,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/48-marcos.md",
    "commit": ""
   }
  ],
@@ -10274,13 +10289,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 375,
-  "tag": "[BIB-0375]",
-  "titulo": "Mateus — NVT",
+  "msg_id": 376,
+  "tag": "[BIB-0376]",
+  "titulo": "Marcos — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:50:51",
+  "inicio": "2026-11-05 20:51:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

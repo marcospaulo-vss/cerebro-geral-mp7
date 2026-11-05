@@ -49,7 +49,7 @@ atualizado: 2026-11-05
 | [Zacarias](45-zacarias.md) | Evangelho Eterno | 48:12 | 5.191 | Legenda automática do YouTube (pt-orig) |
 | Malaquias | Wesley Moura | 13:28 | na fila | |
 | [Mateus](47-mateus.md) | Evangelho Eterno | 2:51:25 | 20.686 | Legenda automática do YouTube (pt-orig) |
-| Marcos | Evangelho Eterno | 1:46:53 | na fila | |
+| [Marcos](48-marcos.md) | Evangelho Eterno | 1:46:53 | 13.212 | Legenda automática do YouTube (pt-orig) |
 | Lucas | Evangelho Eterno | 2:53:35 | na fila | |
 | João | Evangelho Eterno | 2:12:57 | na fila | |
 | Atos | Evangelho Eterno | 2:47:54 | na fila | |
