@@ -68,7 +68,8 @@
   861,
   862,
   863,
-  864
+  864,
+  669
  ],
  "historico": [
   {
@@ -965,6 +966,20 @@
    "bytes_texto": 62763,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/73-apocalipse.md",
+   "commit": "5c589a1"
+  },
+  {
+   "id": 669,
+   "tag": "[BIB-0669]",
+   "titulo": "Gênesis — NKJV",
+   "fim": "2026-11-05 16:40:55",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 37569,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 196193,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/01-genesis.md",
    "commit": ""
   }
  ],
@@ -978,13 +993,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 864,
-  "tag": "[BIB-0864]",
-  "titulo": "Apocalipse — NIV",
-  "modulo": "en/niv",
-  "submodulo": "Fruit Tree",
+  "msg_id": 669,
+  "tag": "[BIB-0669]",
+  "titulo": "Gênesis — NKJV",
+  "modulo": "en/nkjv",
+  "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:40:34",
+  "inicio": "2026-11-05 16:40:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

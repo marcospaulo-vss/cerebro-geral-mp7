@@ -1,0 +1,76 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# NKJV — New King James Version
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | The Bible-smith Project | 3:28:00 | 37.569 | Legenda automática do YouTube (en-orig) |
+| Êxodo | The Bible-smith Project | 2:48:02 | na fila | |
+| Levítico | The Bible-smith Project | 2:03:33 | na fila | |
+| Números | The Bible-smith Project | 2:46:12 | na fila | |
+| Deuteronômio | The Bible-smith Project | 2:25:11 | na fila | |
+| Josué | The Bible-smith Project | 1:42:27 | na fila | |
+| Juízes | The Bible-smith Project | 1:37:27 | na fila | |
+| Rute | The Bible-smith Project | 12:54 | na fila | |
+| 1 Samuel | The Bible-smith Project | 2:06:40 | na fila | |
+| 2 Samuel | The Bible-smith Project | 1:49:07 | na fila | |
+| 1 Reis | The Bible-smith Project | 2:08:34 | na fila | |
+| 2 Reis | The Bible-smith Project | 2:00:24 | na fila | |
+| 1 Crônicas | The Bible-smith Project | 1:59:26 | na fila | |
+| 2 Crônicas | The Bible-smith Project | 2:15:24 | na fila | |
+| Esdras | The Bible-smith Project | 40:55 | na fila | |
+| Neemias | The Bible-smith Project | 57:33 | na fila | |
+| Ester | The Bible-smith Project | 29:27 | na fila | |
+| Jó | The Bible-smith Project | 1:39:53 | na fila | |
+| Salmos | The Bible-smith Project | 4:13:05 | na fila | |
+| Provérbios | The Bible-smith Project | 1:26:01 | na fila | |
+| Eclesiastes | The Bible-smith Project | 29:54 | na fila | |
+| Isaías | The Bible-smith Project | 3:21:40 | na fila | |
+| Jeremias | The Bible-smith Project | 3:40:47 | na fila | |
+| Lamentações | The Bible-smith Project | 17:48 | na fila | |
+| Ezequiel | The Bible-smith Project | 3:11:14 | na fila | |
+| Daniel | The Bible-smith Project | 1:06:09 | na fila | |
+| Oseias | The Bible-smith Project | 28:39 | na fila | |
+| Joel | The Bible-smith Project | 11:14 | na fila | |
+| Amós | The Bible-smith Project | 22:22 | na fila | |
+| Obadias | The Bible-smith Project | 03:30 | na fila | |
+| Jonas | The Bible-smith Project | 07:05 | na fila | |
+| Miqueias | The Bible-smith Project | 16:49 | na fila | |
+| Naum | The Bible-smith Project | 07:06 | na fila | |
+| Habacuque | The Bible-smith Project | 07:52 | na fila | |
+| Sofonias | The Bible-smith Project | 08:31 | na fila | |
+| Ageu | The Bible-smith Project | 05:35 | na fila | |
+| Zacarias | The Bible-smith Project | 31:38 | na fila | |
+| Malaquias | The Bible-smith Project | 09:19 | na fila | |
+| Mateus | The Bible-smith Project | 2:50:00 | na fila | |
+| Marcos | The Bible-smith Project | 1:43:15 | na fila | |
+| Lucas | The Bible-smith Project | 2:54:40 | na fila | |
+| João | The Bible-smith Project | 2:14:11 | na fila | |
+| Atos | The Bible-smith Project | 2:47:49 | na fila | |
+| Romanos | The Bible-smith Project | 1:09:45 | na fila | |
+| 1 Coríntios | The Bible-smith Project | 1:02:34 | na fila | |
+| 2 Coríntios | The Bible-smith Project | 40:31 | na fila | |
+| Gálatas | The Bible-smith Project | 21:58 | na fila | |
+| Efésios | The Bible-smith Project | 21:31 | na fila | |
+| Filipenses | The Bible-smith Project | 15:27 | na fila | |
+| Colossenses | The Bible-smith Project | 14:49 | na fila | |
+| 1 Tessalonicenses | The Bible-smith Project | 13:17 | na fila | |
+| 2 Tessalonicenses | The Bible-smith Project | 07:11 | na fila | |
+| 1 Timóteo | The Bible-smith Project | 16:48 | na fila | |
+| 2 Timóteo | Main Point Ministries | 14:31 | na fila | |
+| Tito | The Bible-smith Project | 07:23 | na fila | |
+| Filemom | The Bible-smith Project | 03:27 | na fila | |
+| Hebreus | The Bible-smith Project | 53:09 | na fila | |
+| Tiago | The Bible-smith Project | 16:01 | na fila | |
+| 1 Pedro | The Bible-smith Project | 16:58 | na fila | |
+| 2 Pedro | The Bible-smith Project | 10:57 | na fila | |
+| 1 João | The Bible-smith Project | 17:06 | na fila | |
+| 2 João | The Bible-smith Project | 02:11 | na fila | |
+| 3 João | The Bible-smith Project | 02:07 | na fila | |
+| Judas | The Bible-smith Project | 04:35 | na fila | |
+| Apocalipse | The Bible-smith Project | 1:16:49 | na fila | |
