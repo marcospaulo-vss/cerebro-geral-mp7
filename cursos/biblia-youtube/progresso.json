@@ -325,7 +325,8 @@
   607,
   608,
   609,
-  610
+  610,
+  611
  ],
  "historico": [
   {
@@ -4820,6 +4821,20 @@
    "bytes_texto": 13846,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/08-rute.md",
+   "commit": "8ed6d00d"
+  },
+  {
+   "id": 611,
+   "tag": "[BIB-0611]",
+   "titulo": "1 Samuel — KJV",
+   "fim": "2026-11-05 18:01:39",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 25127,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 132586,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/09-1-samuel.md",
    "commit": ""
   }
  ],
@@ -4846,13 +4861,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 610,
-  "tag": "[BIB-0610]",
-  "titulo": "Rute — KJV",
+  "msg_id": 611,
+  "tag": "[BIB-0611]",
+  "titulo": "1 Samuel — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:01:17",
+  "inicio": "2026-11-05 18:01:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
