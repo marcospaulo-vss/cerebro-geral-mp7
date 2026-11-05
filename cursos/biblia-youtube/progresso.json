@@ -569,7 +569,8 @@
   587,
   588,
   589,
-  590
+  590,
+  591
  ],
  "historico": [
   {
@@ -8480,6 +8481,20 @@
    "bytes_texto": 6884,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/60-2-tessalonicenses.md",
+   "commit": "9be4083d"
+  },
+  {
+   "id": 591,
+   "tag": "[BIB-0591]",
+   "titulo": "1 Timóteo — Ave Maria (católica)",
+   "fim": "2026-11-05 19:11:21",
+   "segundos": 9.2,
+   "videos": 1,
+   "palavras": 2272,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 14878,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -8509,13 +8524,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 590,
-  "tag": "[BIB-0590]",
-  "titulo": "2 Tessalonicenses — Ave Maria (católica)",
+  "msg_id": 591,
+  "tag": "[BIB-0591]",
+  "titulo": "1 Timóteo — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:10:53",
+  "inicio": "2026-11-05 19:11:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

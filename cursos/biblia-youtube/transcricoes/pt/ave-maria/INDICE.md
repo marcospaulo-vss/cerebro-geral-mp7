@@ -66,7 +66,7 @@ atualizado: 2026-11-05
 | [Colossenses](58-colossenses.md) | Bíblia Católica Online | 14:28 | 1.874 | Legenda manual do YouTube (pt-BR) |
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | Bíblia Católica Online | 13:38 | 1.777 | Legenda automática do YouTube (pt-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Bíblia Católica Online | 07:35 | 1.029 | Legenda manual do YouTube (pt-BR) |
-| 1 Timóteo | Bíblia Católica Online | 16:51 | na fila | |
+| [1 Timóteo](61-1-timoteo.md) | Bíblia Católica Online | 16:51 | 2.272 | Legenda manual do YouTube (pt-BR) |
 | 2 Timóteo | Bíblia Católica Online | 12:15 | na fila | |
 | Tito | Bíblia Católica Online | 07:14 | na fila | |
 | Filemom | Bíblia Católica Online | 03:39 | na fila | |
