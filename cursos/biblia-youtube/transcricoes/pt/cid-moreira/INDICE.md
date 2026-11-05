@@ -33,7 +33,7 @@ atualizado: 2026-11-05
 | [Cânticos](26-cantares.md) | Holy Bible | 30:49 | 2.692 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Holy Bible | 6:49:14 | 35.551 | Legenda automática do YouTube (pt-orig) |
 | Jeremias | Holy Bible | 7:07:37 | na fila | |
-| Lamentações | Holy Bible | 34:23 | na fila | |
+| [Lamentações](31-lamentacoes.md) | Holy Bible | 34:23 | 3.180 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Holy Bible | 5:49:12 | na fila | |
 | Daniel | Holy Bible | 2:01:41 | na fila | |
 | Oseias | Holy Bible | 1:05:35 | na fila | |
