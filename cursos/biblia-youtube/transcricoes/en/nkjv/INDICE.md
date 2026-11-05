@@ -37,7 +37,7 @@ atualizado: 2026-11-05
 | [Daniel](34-daniel.md) | The Bible-smith Project | 1:06:09 | 11.255 | Legenda automática do YouTube (en-orig) |
 | [Oseias](35-oseias.md) | The Bible-smith Project | 28:39 | 5.013 | Legenda automática do YouTube (en-orig) |
 | [Joel](36-joel.md) | The Bible-smith Project | 11:14 | 1.974 | Legenda automática do YouTube (en-orig) |
-| Amós | The Bible-smith Project | 22:22 | na fila | |
+| [Amós](37-amos.md) | The Bible-smith Project | 22:22 | 4.015 | Legenda automática do YouTube (en-orig) |
 | Obadias | The Bible-smith Project | 03:30 | na fila | |
 | Jonas | The Bible-smith Project | 07:05 | na fila | |
 | Miqueias | The Bible-smith Project | 16:49 | na fila | |
