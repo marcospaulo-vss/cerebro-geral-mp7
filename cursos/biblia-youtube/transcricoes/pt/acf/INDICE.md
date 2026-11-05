@@ -32,7 +32,7 @@ atualizado: 2026-11-05
 | [Eclesiastes](25-eclesiastes.md) | Bíblia Falada Fiel ACF | 33:22 | 5.299 | Legenda automática do YouTube (pt-orig) |
 | [Cânticos](26-cantares.md) | Bíblia Falada Fiel ACF | 17:16 | 2.561 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Bíblia Falada Fiel ACF | 3:43:02 | 33.440 | Legenda automática do YouTube (pt-orig) |
-| Jeremias | Bíblia Falada Fiel ACF | 4:14:13 | na fila | |
+| [Jeremias](30-jeremias.md) | Bíblia Falada Fiel ACF | 4:14:13 | 38.080 | Legenda automática do YouTube (pt-orig) |
 | Lamentações | Bíblia Falada Fiel ACF | 21:25 | na fila | |
 | Ezequiel | Bíblia Falada Fiel ACF | 3:48:16 | na fila | |
 | Daniel | Bíblia Falada Fiel ACF | 1:10:10 | na fila | |

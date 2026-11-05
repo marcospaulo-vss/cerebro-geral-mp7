@@ -219,7 +219,8 @@
   224,
   225,
   226,
-  227
+  227,
+  228
  ],
  "historico": [
   {
@@ -3230,6 +3231,20 @@
    "bytes_texto": 197559,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/29-isaias.md",
+   "commit": "8abd57f0"
+  },
+  {
+   "id": 228,
+   "tag": "[BIB-0228]",
+   "titulo": "Jeremias — ACF",
+   "fim": "2026-11-05 17:25:53",
+   "segundos": 5.8,
+   "videos": 1,
+   "palavras": 38080,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 224374,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/30-jeremias.md",
    "commit": ""
   }
  ],
@@ -3245,13 +3260,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 227,
-  "tag": "[BIB-0227]",
-  "titulo": "Isaías — ACF",
+  "msg_id": 228,
+  "tag": "[BIB-0228]",
+  "titulo": "Jeremias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:25:31",
+  "inicio": "2026-11-05 17:25:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
