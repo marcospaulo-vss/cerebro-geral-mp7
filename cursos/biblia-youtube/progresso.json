@@ -139,7 +139,8 @@
   274,
   275,
   276,
-  277
+  277,
+  278
  ],
  "historico": [
   {
@@ -2030,6 +2031,20 @@
    "bytes_texto": 96403,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/07-juizes.md",
+   "commit": "d89a2cb"
+  },
+  {
+   "id": 278,
+   "tag": "[BIB-0278]",
+   "titulo": "Rute — NTLH",
+   "fim": "2026-11-05 17:03:14",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2388,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13872,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/08-rute.md",
    "commit": ""
   }
  ],
@@ -2044,13 +2059,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 277,
-  "tag": "[BIB-0277]",
-  "titulo": "Juízes — NTLH",
+  "msg_id": 278,
+  "tag": "[BIB-0278]",
+  "titulo": "Rute — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:02:54",
+  "inicio": "2026-11-05 17:03:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
