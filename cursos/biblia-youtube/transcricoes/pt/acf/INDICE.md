@@ -63,7 +63,7 @@ atualizado: 2026-11-05
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | The Audio Power | 13:03 | 1.766 | Legenda automática do YouTube (pt-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | The Audio Power | 06:59 | 940 | Legenda automática do YouTube (pt-orig) |
 | [1 Timóteo](61-1-timoteo.md) | The Audio Power | 16:18 | 2.109 | Legenda automática do YouTube (pt-orig) |
-| 2 Timóteo | The Audio Power | 11:50 | na fila | |
+| [2 Timóteo](62-2-timoteo.md) | The Audio Power | 11:50 | 670 | Legenda automática do YouTube (pt-orig) |
 | Tito | The Audio Power | 07:18 | na fila | |
 | Filemom | The Audio Power | 03:00 | na fila | |
 | Hebreus | The Audio Power | 45:46 | na fila | |
