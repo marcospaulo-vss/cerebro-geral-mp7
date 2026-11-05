@@ -45,7 +45,7 @@ atualizado: 2026-11-05
 | [Amós](37-amos.md) | Bíblia Católica Online | 25:45 | 3.580 | Legenda manual do YouTube (pt-BR) |
 | [Obadias](38-obadias.md) | Bíblia Católica Online | 04:34 | 547 | Legenda manual do YouTube (pt-BR) |
 | [Jonas](39-jonas.md) | Bíblia Católica Online | 09:01 | 1.122 | Legenda automática do YouTube (pt-orig) |
-| Miqueias | Bíblia Católica Online | 19:17 | na fila | |
+| [Miqueias](40-miqueias.md) | Bíblia Católica Online | 19:17 | 2.667 | Legenda manual do YouTube (pt-BR) |
 | Naum | Bíblia Católica Online | 08:39 | na fila | |
 | Habacuque | Bíblia Católica Online | 10:06 | na fila | |
 | Sofonias | Bíblia Católica Online | 10:29 | na fila | |
