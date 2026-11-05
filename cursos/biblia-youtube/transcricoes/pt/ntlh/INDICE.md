@@ -48,7 +48,7 @@ atualizado: 2026-11-05
 | [Ageu](44-ageu.md) | Nova Jerusalém | 08:37 | 1.137 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Nova Jerusalém | 46:20 | 6.069 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Nova Jerusalém | 13:57 | 1.849 | Legenda automática do YouTube (pt-orig) |
-| Mateus | Nova Jerusalém | 3:04:49 | na fila | |
+| [Mateus](47-mateus.md) | Nova Jerusalém | 3:04:49 | 24.692 | Legenda automática do YouTube (pt-orig) |
 | Marcos | Nova Jerusalém | 1:57:03 | na fila | |
 | Lucas | Nova Jerusalém | 3:15:50 | na fila | |
 | João | Nova Jerusalém | 2:21:48 | na fila | |

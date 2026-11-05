@@ -170,7 +170,8 @@
   306,
   307,
   308,
-  309
+  309,
+  310
  ],
  "historico": [
   {
@@ -2495,6 +2496,20 @@
    "bytes_texto": 11200,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/46-malaquias.md",
+   "commit": "31cf456f"
+  },
+  {
+   "id": 310,
+   "tag": "[BIB-0310]",
+   "titulo": "Mateus — NTLH",
+   "fim": "2026-11-05 17:12:13",
+   "segundos": 11.7,
+   "videos": 1,
+   "palavras": 24692,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 142569,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/47-mateus.md",
    "commit": ""
   }
  ],
@@ -2510,13 +2525,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 309,
-  "tag": "[BIB-0309]",
-  "titulo": "Malaquias — NTLH",
+  "msg_id": 310,
+  "tag": "[BIB-0310]",
+  "titulo": "Mateus — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:11:38",
+  "inicio": "2026-11-05 17:12:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
