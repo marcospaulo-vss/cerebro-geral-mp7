@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | Fruit Tree | 4:04:19 | 35.412 | Legenda automática do YouTube (en-orig) |
 | [Êxodo](02-exodo.md) | Fruit Tree | 3:15:28 | 28.708 | Legenda automática do YouTube (en-orig) |
 | [Levítico](03-levitico.md) | Fruit Tree | 2:24:41 | 22.155 | Legenda automática do YouTube (en-orig) |
-| Números | Fruit Tree | 3:15:30 | na fila | |
+| [Números](04-numeros.md) | Fruit Tree | 3:15:30 | 28.348 | Legenda automática do YouTube (en-orig) |
 | Deuteronômio | Fruit Tree | 2:45:21 | na fila | |
 | Josué | Fruit Tree | 1:47:45 | na fila | |
 | Juízes | Fruit Tree | 1:47:28 | na fila | |
