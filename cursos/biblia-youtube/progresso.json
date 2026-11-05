@@ -588,7 +588,8 @@
   70,
   71,
   72,
-  931
+  931,
+  932
  ],
  "historico": [
   {
@@ -8765,6 +8766,20 @@
    "bytes_texto": 191444,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/01-genesis.md",
+   "commit": "164009c9"
+  },
+  {
+   "id": 932,
+   "tag": "[BIB-0932]",
+   "titulo": "Êxodo — Cid Moreira",
+   "fim": "2026-11-05 19:42:04",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 28335,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 163899,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/02-exodo.md",
    "commit": ""
   }
  ],
@@ -8820,13 +8835,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 931,
-  "tag": "[BIB-0931]",
-  "titulo": "Gênesis — Cid Moreira",
+  "msg_id": 932,
+  "tag": "[BIB-0932]",
+  "titulo": "Êxodo — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:41:43",
+  "inicio": "2026-11-05 19:41:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
