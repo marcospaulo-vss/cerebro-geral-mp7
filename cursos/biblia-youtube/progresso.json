@@ -107,7 +107,8 @@
   705,
   706,
   707,
-  708
+  708,
+  709
  ],
  "historico": [
   {
@@ -1550,6 +1551,20 @@
    "bytes_texto": 77637,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/48-marcos.md",
+   "commit": "f688758"
+  },
+  {
+   "id": 709,
+   "tag": "[BIB-0709]",
+   "titulo": "Lucas — NKJV",
+   "fim": "2026-11-05 16:54:10",
+   "segundos": 8.6,
+   "videos": 1,
+   "palavras": 24414,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 129005,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/49-lucas.md",
    "commit": ""
   }
  ],
@@ -1564,13 +1579,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 708,
-  "tag": "[BIB-0708]",
-  "titulo": "Marcos — NKJV",
+  "msg_id": 709,
+  "tag": "[BIB-0709]",
+  "titulo": "Lucas — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:53:29",
+  "inicio": "2026-11-05 16:54:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

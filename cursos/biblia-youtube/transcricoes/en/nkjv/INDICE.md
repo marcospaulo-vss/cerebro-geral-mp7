@@ -49,7 +49,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | The Bible-smith Project | 09:19 | 1.765 | Legenda automática do YouTube (en-orig) |
 | [Mateus](47-mateus.md) | The Bible-smith Project | 2:50:00 | 22.307 | Legenda automática do YouTube (en-orig) |
 | [Marcos](48-marcos.md) | The Bible-smith Project | 1:43:15 | 14.112 | Legenda automática do YouTube (en-orig) |
-| Lucas | The Bible-smith Project | 2:54:40 | na fila | |
+| [Lucas](49-lucas.md) | The Bible-smith Project | 2:54:40 | 24.414 | Legenda automática do YouTube (en-orig) |
 | João | The Bible-smith Project | 2:14:11 | na fila | |
 | Atos | The Bible-smith Project | 2:47:49 | na fila | |
 | Romanos | The Bible-smith Project | 1:09:45 | na fila | |
