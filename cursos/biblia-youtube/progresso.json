@@ -295,7 +295,8 @@
   442,
   443,
   444,
-  445
+  445,
+  446
  ],
  "historico": [
   {
@@ -4370,6 +4371,20 @@
    "bytes_texto": 149365,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/51-atos.md",
+   "commit": "bc24a509"
+  },
+  {
+   "id": 446,
+   "tag": "[BIB-0446]",
+   "titulo": "Romanos — BKJ",
+   "fim": "2026-11-05 17:53:37",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 10021,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 61797,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/52-romanos.md",
    "commit": ""
   }
  ],
@@ -4396,13 +4411,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 445,
-  "tag": "[BIB-0445]",
-  "titulo": "Atos — BKJ",
+  "msg_id": 446,
+  "tag": "[BIB-0446]",
+  "titulo": "Romanos — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:53:10",
+  "inicio": "2026-11-05 17:53:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
