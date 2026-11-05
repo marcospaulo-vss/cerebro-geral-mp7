@@ -4,7 +4,7 @@ nome: Venda Todo Santo Dia 2026 (VTSD 2.0), Leandro Ladeira
 origem: três arquivos zip (.zip.001) em Downloads; pasta "Cursos/09 - Doação", com a marca "By @xEistibus" em todos os arquivos
 recebido: 2026-10-17
 estado: lido (apostilas em PDF e páginas de links); sem os vídeos
-atualizado: 2026-10-17
+atualizado: 2026-11-05
 ---
 
 # Venda Todo Santo Dia 2026 (VTSD 2.0)
@@ -36,9 +36,9 @@ Método de Leandro Ladeira, com Vitor Albuquerque e Ruy Guimarães, para criar e
 | 11 Administrativo e Financeiro (8) | Tipo de empresa, PF x PJ, nota fiscal, fundamentos financeiros, DRE, organização, reinvestimento, distribuição de lucro | Médio (conferir tudo com contador) |
 | 13 e 15 Bônus | SaaS (repetido) e palestras (só o anúncio da mentoria) | Baixo |
 
-Cérebro de copy por tema: [[cursos/cerebro-ladeira-copy/CONTEXT]]. Uso na Mensageria: [[mensageria/copy-ladeira-aplicada]].
+Cérebro de copy por tema: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]]. Uso na Mensageria: [[mensageria/copy-ladeira-aplicada]].
 
-Notas por módulo (o que foi lido, aula por aula): [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/03-introducao]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/04-concepcao-de-produto]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/05-criacao-do-produto]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/06-fluxos-de-venda]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/07-redacao-publicitaria]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/09-conteudo]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/10-mercado-digital]], [[cursos/venda-todo-santo-dia-leandro-ladeira/notas/11-administrativo-financeiro]].
+Notas por módulo (o que foi lido, aula por aula): [[cerebros_referencias/Leandro_Ladeira/notas_curso/03-introducao]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/04-concepcao-de-produto]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/05-criacao-do-produto]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/06-fluxos-de-venda]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/07-redacao-publicitaria]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/09-conteudo]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/10-mercado-digital]], [[cerebros_referencias/Leandro_Ladeira/notas_curso/11-administrativo-financeiro]].
 
 ## A ideia central do método
 

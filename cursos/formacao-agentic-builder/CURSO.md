@@ -4,7 +4,7 @@ nome: Formação Agentic Builder (NoCode StartUp)
 origem: Formacao_Agentic_Builder_NoCode_StartUp-001.zip.001, em ~/Downloads
 recebido: 2026-10-16
 estado: lido
-atualizado: 2026-10-16
+atualizado: 2026-11-05
 ---
 
 # Formação Agentic Builder
@@ -37,7 +37,7 @@ Só o volume `.001` do zip estava em `Downloads`, e abriu inteiro.
 
 1. **Travas fixas** no `settings.json`: permissões (liberar, perguntar, bloquear), hooks e sandbox. Regra do sistema vale mais que instrução no texto.
 2. **Agentes:** bloco de limites, "nunca invente, diga que não achou", saída em blocos fixos e `model` por agente.
-3. **Skills:** a receita do curso (processo sem Claude, gatilho, referências, 1 a 3 exemplos reais, plano antes de criar, iterar). Candidatas: voz do Comercial, preparar ligação, resumo do dia e uma para criar skills.
+3. **Skills:** a receita do curso (processo sem Claude, gatilho, referências, 1 a 3 exemplos reais, plano antes de criar, iterar). Candidatas: resumo do dia e uma para criar skills.
 4. **Memória em duas camadas:** log bruto por dia mais arquivo curado de até 150 linhas, atualizado toda semana em modo proposta, com o meu ok.
 5. **Rotinas locais só de leitura** (Maestri), nunca na nuvem.
 6. **Governança:** README em `.claude/` com quem edita e a checagem de 4 pontos antes de instalar algo de fora (autoria, README, `SKILL.md`, issues).
