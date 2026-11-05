@@ -26,7 +26,7 @@ atualizado: 2026-11-05
 | [Esdras](15-esdras.md) | Fruit Tree | 44:36 | 6.298 | Legenda automática do YouTube (en-orig) |
 | [Neemias](16-neemias.md) | Fruit Tree | 1:07:49 | 9.539 | Legenda automática do YouTube (en-orig) |
 | [Ester](19-ester.md) | Fruit Tree | 33:24 | 5.177 | Legenda automática do YouTube (en-orig) |
-| Jó | Fruit Tree | 2:01:30 | na fila | |
+| [Jó](22-jo.md) | Fruit Tree | 2:01:30 | 17.085 | Legenda automática do YouTube (en-orig) |
 | Salmos | Fruit Tree | 5:16:26 | na fila | |
 | Provérbios | Fruit Tree | 1:50:40 | na fila | |
 | Eclesiastes | Fruit Tree | 36:41 | na fila | |

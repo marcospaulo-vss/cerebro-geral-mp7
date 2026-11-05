@@ -21,7 +21,8 @@
   813,
   814,
   815,
-  816
+  816,
+  817
  ],
  "historico": [
   {
@@ -260,6 +261,20 @@
    "bytes_texto": 29560,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/19-ester.md",
+   "commit": "3abde2d"
+  },
+  {
+   "id": 817,
+   "tag": "[BIB-0817]",
+   "titulo": "Jó — NIV",
+   "fim": "2026-11-05 16:26:54",
+   "segundos": 24.9,
+   "videos": 1,
+   "palavras": 17085,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 92837,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/22-jo.md",
    "commit": ""
   }
  ],
@@ -271,13 +286,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 816,
-  "tag": "[BIB-0816]",
-  "titulo": "Ester — NIV",
+  "msg_id": 817,
+  "tag": "[BIB-0817]",
+  "titulo": "Jó — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:25:35",
+  "inicio": "2026-11-05 16:26:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
