@@ -23,7 +23,7 @@ atualizado: 2026-11-05
 | [2 Reis](12-2-reis.md) | Bíblia Católica Online | 2:19:03 | 19.446 | Legenda manual do YouTube (pt) |
 | [1 Crônicas](13-1-cronicas.md) | Bíblia Católica Online | 2:14:25 | 13.638 | Legenda automática do YouTube (pt-orig) |
 | 2 Crônicas | Bíblia Católica Online | 2:37:29 | na fila | |
-| Esdras | Bíblia Católica Online | 46:51 | na fila | |
+| [Esdras](15-esdras.md) | Bíblia Católica Online | 46:51 | 5.153 | Legenda automática do YouTube (pt-orig) |
 | Neemias | Bíblia Católica Online | 1:07:35 | na fila | |
 | Tobias | Bíblia Católica Online | 44:54 | na fila | |
 | Ester | Bíblia Católica Online | 51:46 | na fila | |
