@@ -1,11 +1,19 @@
 ---
 tipo: copy
 canal: api
-atualizado: 2026-11-04
+atualizado: 2026-11-05
 status: montado; a troca depende do teste e do ok do Marcos Paulo
 ---
 
 # Onboarding do PB no n8n + Infobip 2976
+
+## Fluxo atual (05/11)
+
+1. **Template:** `pb_2026_11_on_mql_u5` e `pb_2026_11_on_ak1_u5`, imagem `pb_on_inscricao_v3.jpg`, um botão de resposta "Entrar no grupo" (`PB_GRUPO_MQL`, `PB_GRUPO_AK1`), sem link no corpo.
+2. **Clique:** abre a janela de 24h e envia mensagem normal com o link do grupo, a agenda e o material.
+3. **Conferência:** `[pb-2026-11] ONBOARDING · CONFERÊNCIA` (5ulOr9X1YiRvg5hD), de 30 em 30 min, grava as abas "Inscritos · Receberam API" e "Inscritos · Não receberam API". O início é o primeiro envio real.
+
+Os itens abaixo sobre `_u3` e "Acessar material" são a versão anterior.
 
 Migração das automações do Unnichat `MQL_1 - ONBOARDING (v2)` e `AK1_1 - ONBOARDING (07.10)`. Enquanto os endereços abaixo não forem ligados, o onboarding segue no Unnichat.
 
@@ -25,39 +33,35 @@ Aceita formulário do ActiveCampaign (`contact[phone]`, `contact[first_name]`) e
 - A Infobip só aceita uma assinatura de entrada por número, e a do 2976 aponta para `[sem-atm-27-2026-10] ONBOARDING API`. Por isso esse fluxo ganhou um ramo que encaminha ao PB os botões com código `PB_`.
 - Tabelas: `pb_2026_11_onboarding_enviados`, `pb_2026_11_onboarding_cliques`; quem sai entra na mesma lista de saída já usada nos envios do PB.
 
-## Primeira mensagem (template, imagem `imagens/pb_on_inscricao_v2.jpg`)
+## Primeira mensagem (template, imagem `imagens/pb_on_inscricao_v3.jpg`, com as 20 pessoas)
 
-`pb_2026_11_on_mql_u1` e `pb_2026_11_on_ak1_u1`: botões Acessar material, Parar mensagens e Entrar no grupo. `_u2` é a reserva sem o botão de link.
+`pb_2026_11_on_mql_u3` e `pb_2026_11_on_ak1_u3`, aprovados como Utilidade. Botões: Entrar no grupo (link) e Acessar material. `_u4` é a reserva, sem "Falta só um passo". `_u1` e `_u2` não são mais usados.
 
 > Olá, {{1}}! Sua inscrição no Patrimônio Brasil está confirmada.
 >
-> *Para entrar no grupo oficial no WhatsApp, clique em*: https://o.patrimoniobrasil.com.br/on-grupo-vip (MQL) ou /on-grupo-geral (Normal)
+> Falta só um passo: entrar no grupo oficial no WhatsApp. Os links de acesso às transmissões e os avisos referentes à sua inscrição serão enviados pelo grupo.
 >
-> Os links de acesso às transmissões e os avisos referentes à sua inscrição serão enviados pelo grupo.
+> *Para entrar no grupo clique em*: https://o.patrimoniobrasil.com.br/on-grupo-vip (MQL) ou /on-grupo-geral (Normal)
 >
-> Para receber o material, toque em Acessar material.
+> Rodapé: Para parar mensagens, digite SAIR.
 
-## Respostas aos botões
+## Resposta a "Acessar material"
 
-**Acessar material, MQL:**
+Mesmo texto nos dois públicos, com o link do grupo de cada um:
 
-> Entre em nossos canais oficiais para ficar informado com as principais novidades do evento!
+> 📂 *Seu material está na descrição do grupo oficial do Patrimônio Brasil.*
 >
-> 👉 https://o.patrimoniobrasil.com.br/on-grupo-vip
+> Entre no grupo para acessar:
+> 👉 link do grupo
 >
-> Nos vemos nas transmissões, dias 9, 10 e 11/11, sempre às 19h30! 🚀
-
-**Acessar material, Normal:**
-
-> 📂 Seu material já está disponível!
+> É pelo grupo também que você recebe o link de cada transmissão.
 >
-> Você encontra tudo na descrição do grupo oficial do Patrimônio Brasil no WhatsApp.
+> 📅 *O Seminário Patrimônio Brasil acontece em 3 dias, sempre às 19h30 (horário de Brasília), ao vivo no YouTube:*
 >
-> Ainda não entrou no grupo? Toque aqui:
-> 👉 https://o.patrimoniobrasil.com.br/on-grupo-geral
+> *Segunda, 09/11:* Será que a sua família precisa de estruturação patrimonial?
 >
-> Nos vemos nas transmissões, dias 9, 10 e 11/11, sempre às 19h30! 🚀
-
-**Parar mensagens:**
-
-> Pronto. Você não vai mais receber nossas mensagens sobre o Patrimônio Brasil.
+> *Terça, 10/11:* Como evitar o inventário e proteger o seu patrimônio? Nesse dia, liberamos a calculadora O Número.
+>
+> *Quarta, 11/11:* A ferramenta que protege o seu patrimônio de vez.
+>
+> Toque no link acima e entre agora, para não perder nenhum aviso.
