@@ -440,7 +440,8 @@
   54,
   55,
   56,
-  57
+  57,
+  58
  ],
  "historico": [
   {
@@ -6545,6 +6546,20 @@
    "bytes_texto": 3081,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/64-filemom.md",
+   "commit": "408d3d62"
+  },
+  {
+   "id": 58,
+   "tag": "[BIB-0058]",
+   "titulo": "Hebreus — NVI",
+   "fim": "2026-11-05 18:33:30",
+   "segundos": 5.8,
+   "videos": 1,
+   "palavras": 6512,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 41793,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -6571,13 +6586,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 57,
-  "tag": "[BIB-0057]",
-  "titulo": "Filemom — NVI",
+  "msg_id": 58,
+  "tag": "[BIB-0058]",
+  "titulo": "Hebreus — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:33:08",
+  "inicio": "2026-11-05 18:33:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
