@@ -879,6 +879,8 @@ end
 M.atalhoColar = hs.hotkey.bind({ "ctrl", "alt" }, "v", M.colarUltimo)
 
 -- ───── Início ─────
+-- Sem ícone no Dock: só assim o macOS deixa o indicador aparecer sobre apps em tela cheia
+hs.dockicon.hide()
 -- Apaga motor antigo e sobras de execuções anteriores
 os.execute("/usr/bin/pkill -f 'whisper-server.*--port " .. PORTA .. "' 2>/dev/null")
 os.execute("/bin/rm -f '" .. TMP .. "'ditado-*.pcm '" .. TMP .. "'ditado-pedido-*.wav 2>/dev/null")

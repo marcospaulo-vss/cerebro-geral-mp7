@@ -22,6 +22,8 @@ A tecla é a ⌥ esquerda (escolha do Marcos; o Wispr Flow usa a Fn). Atalhos co
 
 Um indicador pequeno no canto inferior direito de cada monitor, por cima de qualquer janela, em todas as mesas e em tela cheia. Mostra só o estado, sem o texto: ponto cinza "Abrindo…"; vermelho com o tempo e o nível do microfone, gravando; laranja "Transcrevendo" ou "Limpando…"; verde "Colado". No comando de voz, o tempo vem com "Editar". Mensagens de erro aparecem no alerta central.
 
+O Hammerspoon fica sem ícone no Dock: é o que permite o indicador aparecer sobre apps em tela cheia. As opções dele continuam no ícone do martelo, na barra do Mac.
+
 O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último ditado (também em ⌃⌥V), transcrever de novo o último áudio, copiar um ditado recente, abrir o histórico, editar dicionário e atalhos.
 
 ## Dicionário e atalhos de voz
