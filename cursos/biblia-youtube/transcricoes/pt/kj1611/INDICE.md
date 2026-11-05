@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Gálatas](55-galatas.md) | Bíblia King James. Áudio | 26:49 | 3.348 | Legenda automática do YouTube (pt-orig) |
 | [Efésios](56-efesios.md) | Bíblia King James. Áudio | 25:27 | 3.142 | Legenda automática do YouTube (pt-orig) |
 | [Filipenses](57-filipenses.md) | Bíblia King James. Áudio | 19:00 | 2.334 | Legenda automática do YouTube (pt-orig) |
-| Colossenses | Bíblia King James, Áudio | 17:25 | na fila | |
+| [Colossenses](58-colossenses.md) | Bíblia King James. Áudio | 17:25 | 2.046 | Legenda automática do YouTube (pt-orig) |
 | 1 Tessalonicenses | Bíblia King James, Áudio | 16:57 | na fila | |
 | 2 Tessalonicenses | Bíblia King James, Áudio | 09:01 | na fila | |
 | 1 Timóteo | Bíblia King James, Áudio | 21:02 | na fila | |

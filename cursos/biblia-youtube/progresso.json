@@ -301,7 +301,8 @@
   448,
   449,
   450,
-  451
+  451,
+  452
  ],
  "historico": [
   {
@@ -4460,6 +4461,20 @@
    "bytes_texto": 15044,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/57-filipenses.md",
+   "commit": "a1dd2eb7"
+  },
+  {
+   "id": 452,
+   "tag": "[BIB-0452]",
+   "titulo": "Colossenses — BKJ",
+   "fim": "2026-11-05 17:55:12",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2046,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13246,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -4486,13 +4501,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 451,
-  "tag": "[BIB-0451]",
-  "titulo": "Filipenses — BKJ",
+  "msg_id": 452,
+  "tag": "[BIB-0452]",
+  "titulo": "Colossenses — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:54:51",
+  "inicio": "2026-11-05 17:55:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
