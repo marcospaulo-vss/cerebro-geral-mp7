@@ -130,7 +130,8 @@
   728,
   729,
   730,
-  731
+  731,
+  732
  ],
  "historico": [
   {
@@ -1895,6 +1896,20 @@
    "bytes_texto": 2218,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/71-3-joao.md",
+   "commit": "d8a09a9"
+  },
+  {
+   "id": 732,
+   "tag": "[BIB-0732]",
+   "titulo": "Judas — NKJV",
+   "fim": "2026-11-05 17:00:38",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 614,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 4199,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/72-judas.md",
    "commit": ""
   }
  ],
@@ -1909,13 +1924,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 731,
-  "tag": "[BIB-0731]",
-  "titulo": "3 João — NKJV",
+  "msg_id": 732,
+  "tag": "[BIB-0732]",
+  "titulo": "Judas — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:00:17",
+  "inicio": "2026-11-05 17:00:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
