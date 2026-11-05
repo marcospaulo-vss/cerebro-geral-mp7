@@ -194,7 +194,8 @@
   330,
   331,
   332,
-  333
+  333,
+  334
  ],
  "historico": [
   {
@@ -2855,6 +2856,20 @@
    "bytes_texto": 2693,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/71-3-joao.md",
+   "commit": "18dcac1c"
+  },
+  {
+   "id": 334,
+   "tag": "[BIB-0334]",
+   "titulo": "Judas — NTLH",
+   "fim": "2026-11-05 17:18:53",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 787,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 5500,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/72-judas.md",
    "commit": ""
   }
  ],
@@ -2870,13 +2885,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 333,
-  "tag": "[BIB-0333]",
-  "titulo": "3 João — NTLH",
+  "msg_id": 334,
+  "tag": "[BIB-0334]",
+  "titulo": "Judas — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:18:33",
+  "inicio": "2026-11-05 17:18:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

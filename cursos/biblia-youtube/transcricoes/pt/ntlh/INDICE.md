@@ -72,5 +72,5 @@ atualizado: 2026-11-05
 | [2 Pedro](68-2-pedro.md) | Nova Jerusalém | 13:38 | 1.787 | Legenda automática do YouTube (pt-orig) |
 | [1 João](69-1-joao.md) | Nova Jerusalém | 19:09 | 2.734 | Legenda automática do YouTube (pt-orig) |
 | [3 João](71-3-joao.md) | Nova Jerusalém | 02:32 | 358 | Legenda automática do YouTube (pt-orig) |
-| Judas | Nova Jerusalém | 06:09 | na fila | |
+| [Judas](72-judas.md) | Nova Jerusalém | 06:09 | 787 | Legenda automática do YouTube (pt-orig) |
 | Apocalipse | Nova Jerusalém | 1:29:11 | na fila | |
