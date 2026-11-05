@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | Fruit Tree | 11:57 | 1.688 | Legenda automática do YouTube (en-orig) |
 | [Mateus](47-mateus.md) | Fruit Tree | 2:36:07 | 22.687 | Legenda automática do YouTube (en-orig) |
 | [Marcos](48-marcos.md) | Fruit Tree | 2:02:19 | 14.641 | Legenda automática do YouTube (en-orig) |
-| Lucas | Fruit Tree | 2:45:38 | na fila | |
+| [Lucas](49-lucas.md) | Fruit Tree | 2:45:38 | 24.217 | Legenda automática do YouTube (en-orig) |
 | João | Fruit Tree | 2:23:58 | na fila | |
 | Atos | Fruit Tree | 2:35:29 | na fila | |
 | Romanos | Fruit Tree | 1:09:50 | na fila | |
