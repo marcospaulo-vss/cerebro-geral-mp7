@@ -606,7 +606,8 @@
   946,
   947,
   949,
-  950
+  950,
+  951
  ],
  "historico": [
   {
@@ -9035,6 +9036,20 @@
    "bytes_texto": 86970,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/24-proverbios.md",
+   "commit": "d850c080"
+  },
+  {
+   "id": 951,
+   "tag": "[BIB-0951]",
+   "titulo": "Eclesiastes — Cid Moreira",
+   "fim": "2026-11-05 19:47:11",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 5330,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 31905,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -9091,13 +9106,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 950,
-  "tag": "[BIB-0950]",
-  "titulo": "Provérbios — Cid Moreira",
+  "msg_id": 951,
+  "tag": "[BIB-0951]",
+  "titulo": "Eclesiastes — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:46:51",
+  "inicio": "2026-11-05 19:47:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
