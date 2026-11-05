@@ -54,7 +54,7 @@ atualizado: 2026-11-05
 | [Atos](51-atos.md) | The Bible-smith Project | 2:47:49 | 23.391 | Legenda automática do YouTube (en-orig) |
 | [Romanos](52-romanos.md) | The Bible-smith Project | 1:09:45 | 9.503 | Legenda automática do YouTube (en-orig) |
 | [1 Coríntios](53-1-corintios.md) | The Bible-smith Project | 1:02:34 | 9.455 | Legenda automática do YouTube (en-orig) |
-| 2 Coríntios | The Bible-smith Project | 40:31 | na fila | |
+| [2 Coríntios](54-2-corintios.md) | The Bible-smith Project | 40:31 | 6.061 | Legenda automática do YouTube (en-orig) |
 | Gálatas | The Bible-smith Project | 21:58 | na fila | |
 | Efésios | The Bible-smith Project | 21:31 | na fila | |
 | Filipenses | The Bible-smith Project | 15:27 | na fila | |

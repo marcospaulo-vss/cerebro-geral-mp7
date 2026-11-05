@@ -112,7 +112,8 @@
   710,
   711,
   712,
-  713
+  713,
+  714
  ],
  "historico": [
   {
@@ -1625,6 +1626,20 @@
    "bytes_texto": 50000,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/53-1-corintios.md",
+   "commit": "3dd6e11"
+  },
+  {
+   "id": 714,
+   "tag": "[BIB-0714]",
+   "titulo": "2 Coríntios — NKJV",
+   "fim": "2026-11-05 16:55:38",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 6061,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 32984,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/54-2-corintios.md",
    "commit": ""
   }
  ],
@@ -1639,13 +1654,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 713,
-  "tag": "[BIB-0713]",
-  "titulo": "1 Coríntios — NKJV",
+  "msg_id": 714,
+  "tag": "[BIB-0714]",
+  "titulo": "2 Coríntios — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:55:14",
+  "inicio": "2026-11-05 16:55:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
