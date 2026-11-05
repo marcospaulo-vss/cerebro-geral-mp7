@@ -199,7 +199,8 @@
   335,
   205,
   206,
-  207
+  207,
+  208
  ],
  "historico": [
   {
@@ -2930,6 +2931,20 @@
    "bytes_texto": 122794,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/03-levitico.md",
+   "commit": "f6850bd4"
+  },
+  {
+   "id": 208,
+   "tag": "[BIB-0208]",
+   "titulo": "Números — ACF",
+   "fim": "2026-11-05 17:20:24",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 28212,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 168027,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/04-numeros.md",
    "commit": ""
   }
  ],
@@ -2945,13 +2960,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 207,
-  "tag": "[BIB-0207]",
-  "titulo": "Levítico — ACF",
+  "msg_id": 208,
+  "tag": "[BIB-0208]",
+  "titulo": "Números — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:20:00",
+  "inicio": "2026-11-05 17:20:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

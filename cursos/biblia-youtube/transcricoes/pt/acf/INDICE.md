@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | Bíblia Falada Fiel ACF | 3:47:35 | 34.400 | Legenda automática do YouTube (pt-orig) |
 | [Êxodo](02-exodo.md) | Bíblia Falada Fiel ACF | 3:06:55 | 28.616 | Legenda automática do YouTube (pt-orig) |
 | [Levítico](03-levitico.md) | Bíblia Falada Fiel ACF | 2:15:15 | 20.778 | Legenda automática do YouTube (pt-orig) |
-| Números | Bíblia Falada Fiel ACF | 3:10:58 | na fila | |
+| [Números](04-numeros.md) | Bíblia Falada Fiel ACF | 3:10:58 | 28.212 | Legenda automática do YouTube (pt-orig) |
 | Deuteronômio | Bíblia Falada Fiel ACF | 2:35:47 | na fila | |
 | Josué | Bíblia Falada Fiel ACF | 1:51:37 | na fila | |
 | Juízes | Bíblia Falada Fiel ACF | 1:52:50 | na fila | |
