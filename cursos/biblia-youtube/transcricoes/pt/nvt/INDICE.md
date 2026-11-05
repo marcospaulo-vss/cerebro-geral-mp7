@@ -46,7 +46,7 @@ atualizado: 2026-11-05
 | Habacuque | Wesley Moura | 10:12 | na fila | |
 | Sofonias | Wesley Moura | 10:58 | na fila | |
 | Ageu | Wesley Moura | 07:28 | na fila | |
-| Zacarias | Evangelho Eterno | 48:12 | na fila | |
+| [Zacarias](45-zacarias.md) | Evangelho Eterno | 48:12 | 5.191 | Legenda automática do YouTube (pt-orig) |
 | Malaquias | Wesley Moura | 13:28 | na fila | |
 | Mateus | Evangelho Eterno | 2:51:25 | na fila | |
 | Marcos | Evangelho Eterno | 1:46:53 | na fila | |
