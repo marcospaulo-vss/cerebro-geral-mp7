@@ -304,7 +304,8 @@
   451,
   452,
   453,
-  454
+  454,
+  455
  ],
  "historico": [
   {
@@ -4505,6 +4506,20 @@
    "bytes_texto": 7374,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/60-2-tessalonicenses.md",
+   "commit": "ef543057"
+  },
+  {
+   "id": 455,
+   "tag": "[BIB-0455]",
+   "titulo": "1 Timóteo — BKJ",
+   "fim": "2026-11-05 17:55:59",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2498,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 16308,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -4531,13 +4546,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 454,
-  "tag": "[BIB-0454]",
-  "titulo": "2 Tessalonicenses — BKJ",
+  "msg_id": 455,
+  "tag": "[BIB-0455]",
+  "titulo": "1 Timóteo — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:55:38",
+  "inicio": "2026-11-05 17:55:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
