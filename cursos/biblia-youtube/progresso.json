@@ -591,7 +591,8 @@
   931,
   932,
   933,
-  934
+  934,
+  935
  ],
  "historico": [
   {
@@ -8810,6 +8811,20 @@
    "bytes_texto": 150150,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/04-numeros.md",
+   "commit": "a4fb6253"
+  },
+  {
+   "id": 935,
+   "tag": "[BIB-0935]",
+   "titulo": "Deuteronômio — Cid Moreira",
+   "fim": "2026-11-05 19:42:53",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 25340,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 153965,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -8865,13 +8880,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 934,
-  "tag": "[BIB-0934]",
-  "titulo": "Números — Cid Moreira",
+  "msg_id": 935,
+  "tag": "[BIB-0935]",
+  "titulo": "Deuteronômio — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:42:31",
+  "inicio": "2026-11-05 19:42:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
