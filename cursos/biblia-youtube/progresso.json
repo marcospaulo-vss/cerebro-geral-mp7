@@ -354,7 +354,8 @@
   636,
   637,
   638,
-  639
+  639,
+  640
  ],
  "historico": [
   {
@@ -5255,6 +5256,20 @@
    "bytes_texto": 6420,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/44-ageu.md",
+   "commit": "303dff69"
+  },
+  {
+   "id": 640,
+   "tag": "[BIB-0640]",
+   "titulo": "Zacarias — KJV",
+   "fim": "2026-11-05 18:09:56",
+   "segundos": 6.4,
+   "videos": 1,
+   "palavras": 6468,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 34660,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -5281,13 +5296,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 639,
-  "tag": "[BIB-0639]",
-  "titulo": "Ageu — KJV",
+  "msg_id": 640,
+  "tag": "[BIB-0640]",
+  "titulo": "Zacarias — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:09:32",
+  "inicio": "2026-11-05 18:09:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
