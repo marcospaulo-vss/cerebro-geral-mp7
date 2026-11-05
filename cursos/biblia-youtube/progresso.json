@@ -123,7 +123,8 @@
   721,
   722,
   723,
-  724
+  724,
+  725
  ],
  "historico": [
   {
@@ -1790,6 +1791,20 @@
    "bytes_texto": 3009,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/64-filemom.md",
+   "commit": "b90f036"
+  },
+  {
+   "id": 725,
+   "tag": "[BIB-0725]",
+   "titulo": "Hebreus — NKJV",
+   "fim": "2026-11-05 16:58:45",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 6836,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 38499,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -1804,13 +1819,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 724,
-  "tag": "[BIB-0724]",
-  "titulo": "Filemom — NKJV",
+  "msg_id": 725,
+  "tag": "[BIB-0725]",
+  "titulo": "Hebreus — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:58:24",
+  "inicio": "2026-11-05 16:58:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

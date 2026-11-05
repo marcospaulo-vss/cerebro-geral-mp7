@@ -65,7 +65,7 @@ atualizado: 2026-11-05
 | [2 Timóteo](62-2-timoteo.md) | Main Point Ministries | 14:31 | 1.662 | Legenda automática do YouTube (en-orig) |
 | [Tito](63-tito.md) | The Bible-smith Project | 07:23 | 886 | Legenda automática do YouTube (en-orig) |
 | [Filemom](64-filemom.md) | The Bible-smith Project | 03:27 | 450 | Legenda automática do YouTube (en-orig) |
-| Hebreus | The Bible-smith Project | 53:09 | na fila | |
+| [Hebreus](65-hebreus.md) | The Bible-smith Project | 53:09 | 6.836 | Legenda automática do YouTube (en-orig) |
 | Tiago | The Bible-smith Project | 16:01 | na fila | |
 | 1 Pedro | The Bible-smith Project | 16:58 | na fila | |
 | 2 Pedro | The Bible-smith Project | 10:57 | na fila | |
