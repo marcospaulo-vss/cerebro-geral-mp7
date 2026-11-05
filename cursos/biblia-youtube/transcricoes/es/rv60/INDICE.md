@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | Canal Cristiano Colombia | 3:58:51 | 37.578 | Legenda automática do YouTube (es-orig) |
 | [Provérbios](24-proverbios.md) | Canal Cristiano Colombia | 1:29:44 | 13.883 | Legenda automática do YouTube (es-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Canal Cristiano Colombia | 29:37 | 5.259 | Legenda automática do YouTube (es-orig) |
-| Cânticos | Canal Cristiano Colombia | 14:52 | na fila | |
+| [Cânticos](26-cantares.md) | Canal Cristiano Colombia | 14:52 | 2.428 | Legenda automática do YouTube (es-orig) |
 | Isaías | Canal Cristiano Colombia | 3:10:12 | na fila | |
 | Jeremias | Canal Cristiano Colombia | 3:39:14 | na fila | |
 | Lamentações | Canal Cristiano Colombia | 18:43 | na fila | |

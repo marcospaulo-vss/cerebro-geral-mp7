@@ -470,7 +470,8 @@
   882,
   883,
   884,
-  885
+  885,
+  886
  ],
  "historico": [
   {
@@ -6995,6 +6996,20 @@
    "bytes_texto": 30059,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/25-eclesiastes.md",
+   "commit": "795d7707"
+  },
+  {
+   "id": 886,
+   "tag": "[BIB-0886]",
+   "titulo": "Cânticos — RVR1960",
+   "fim": "2026-11-05 18:41:28",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2428,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 14692,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/26-cantares.md",
    "commit": ""
   }
  ],
@@ -7021,13 +7036,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 885,
-  "tag": "[BIB-0885]",
-  "titulo": "Eclesiastes — RVR1960",
+  "msg_id": 886,
+  "tag": "[BIB-0886]",
+  "titulo": "Cânticos — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:41:08",
+  "inicio": "2026-11-05 18:41:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
