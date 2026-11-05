@@ -10,7 +10,8 @@
   802,
   803,
   804,
-  805
+  805,
+  806
  ],
  "historico": [
   {
@@ -95,6 +96,20 @@
    "bytes_texto": 93906,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/06-josue.md",
+   "commit": "b5af33f"
+  },
+  {
+   "id": 806,
+   "tag": "[BIB-0806]",
+   "titulo": "Juízes — NIV",
+   "fim": "2026-11-05 16:19:13",
+   "segundos": 9.8,
+   "videos": 1,
+   "palavras": 16239,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 89589,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/07-juizes.md",
    "commit": ""
   }
  ],
@@ -106,13 +121,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 805,
-  "tag": "[BIB-0805]",
-  "titulo": "Josué — NIV",
+  "msg_id": 806,
+  "tag": "[BIB-0806]",
+  "titulo": "Juízes — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:18:39",
+  "inicio": "2026-11-05 16:19:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
