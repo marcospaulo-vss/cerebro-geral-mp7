@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-API-01 · 08h30 · é hoje · link da transmissão
+# CPL2-API-01 · 08h30 · é hoje · ative o lembrete
 
 | | |
 |---|---|
 | Dia | terça, 10/11 · CPL 2 |
 | Hora | 08h30 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_hoje` |
+| Template | `pb_2026_11_cpl2_hoje` |
 | Público | no grupo (VIP e GERAL) |
-| Ideia central | é hoje: a solução |
+| Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
 | Botão / link | [LINK_CPL2] |
 | Arte | `pb_cpl2_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} dia · {{3}} transmissão · {{4}} tema):
-
-> Lembrete da sua inscrição: {{1}}, hoje, {{2}}, às 19h30 (horário de Brasília), acontece a {{3}} do Seminário Patrimônio Brasil, ao vivo. Tema: "{{4}}". O acesso à transmissão está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, hoje, terça, 10/11, às 19h30 (horário de Brasília), é a segunda transmissão do Seminário Patrimônio Brasil.
+>
+> Ontem veio o problema. Hoje vem o alívio: como proteger o patrimônio da família mantendo os pais no controle do que construíram.
+>
+> *Ative agora o lembrete* pelo botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Assistir à transmissão] [Sair]
+> [Ativar o lembrete] [Sair]
 
-**Valores de hoje:** {{2}} = terça, 10/11 · {{3}} = segunda transmissão · {{4}} = Como evitar o inventário e proteger o seu patrimônio?
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.

@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-API-01 · 08h30 · é hoje · link da transmissão
+# CPL3-API-01 · 08h30 · é hoje · ative o lembrete
 
 | | |
 |---|---|
 | Dia | quarta, 11/11 · CPL 3 |
 | Hora | 08h30 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_hoje` |
+| Template | `pb_2026_11_cpl3_hoje` |
 | Público | no grupo (VIP e GERAL) |
-| Ideia central | é hoje: o sistema e o convite |
+| Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} dia · {{3}} transmissão · {{4}} tema):
-
-> Lembrete da sua inscrição: {{1}}, hoje, {{2}}, às 19h30 (horário de Brasília), acontece a {{3}} do Seminário Patrimônio Brasil, ao vivo. Tema: "{{4}}". O acesso à transmissão está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, hoje, quarta, 11/11, às 19h30 (horário de Brasília), é a terceira transmissão do Seminário Patrimônio Brasil.
+>
+> Hoje tudo se junta: o sistema que coloca de pé, numa família como a sua, tudo o que você viu nestas noites.
+>
+> *Ative agora o lembrete* pelo botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Assistir à transmissão] [Sair]
+> [Ativar o lembrete] [Sair]
 
-**Valores de hoje:** {{2}} = quarta, 11/11 · {{3}} = terceira transmissão · {{4}} = A ferramenta que protege o seu patrimônio de vez
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.

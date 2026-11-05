@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-API-05 · 20h15 · em andamento, ainda dá tempo
+# CPL2-API-05 · 20h15 · em andamento · ainda dá tempo
 
 | | |
 |---|---|
 | Dia | terça, 10/11 · CPL 2 |
 | Hora | 20h15 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_andamento` |
+| Template | `pb_2026_11_cpl2_andamento` |
 | Público | toda a base |
-| Ideia central | Daqui a pouco a calculadora O Número é liberada: deixe o celular por perto. |
+| Por que a pessoa age | Daqui a pouco a calculadora O Número é liberada, e você descobre o número da sua família. Deixe o celular por perto. |
 | Botão / link | [LINK_CPL2] |
 | Arte | `pb_cpl2_andamento_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} frase do dia):
-
-> Atualização da sua inscrição: {{1}}, a transmissão de hoje do Seminário Patrimônio Brasil está em andamento e a transmissão continua aberta. {{2}} Ainda dá tempo de entrar pelo botão abaixo.
+> Atualização da sua inscrição: {{1}}, a transmissão de hoje do Seminário Patrimônio Brasil continua no ar.
+>
+> Daqui a pouco a calculadora O Número é liberada, e você descobre o número da sua família. Deixe o celular por perto.
+>
+> *Entre agora ao vivo* pelo botão abaixo: ainda dá tempo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Entrar na transmissão] [Sair]
+> [Entrar ao vivo agora] [Sair]
 
-**{{2}} hoje:** Daqui a pouco a calculadora O Número é liberada: deixe o celular por perto.
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.

@@ -15,15 +15,15 @@ status: revisão
 | Hora | 13h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | objeção nº 1: "preciso falar com o marido ou a esposa" |
+| Por que a pessoa age | objeção nº 1: "preciso falar com o marido ou a esposa" |
 | Botão / link | material [PDF a definir] |
 | Arte | [PDF a receber] |
 | Status | revisão |
 
-> Muita gente nos escreveu ontem: "preciso conversar com o meu marido / a minha esposa antes de decidir". 💬
+> "Preciso conversar com o meu marido, com a minha esposa, antes de decidir." 💬
 >
-> Faz todo sentido. Por isso preparamos um material curto para essa conversa: [PDF].
+> É natural pensar assim, e faz todo sentido. Essa decisão é da família.
 >
-> Se a decisão for de vocês dois, a Sessão de Viabilidade pode ser feita junto.
+> Por isso preparamos um material curto para ajudar nessa conversa, que muita gente adia por não saber como começar: [PDF]
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Baixe agora e converse hoje com quem decide junto com você.*

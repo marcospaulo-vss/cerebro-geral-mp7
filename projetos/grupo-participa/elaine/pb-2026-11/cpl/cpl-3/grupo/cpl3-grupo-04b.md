@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-GRUPO-04B · 19h · a sala está aberta
+# CPL3-GRUPO-04B · 19h · a sala está aberta · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,15 @@ status: revisão
 | Hora | 19h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | a sala abre às 19h (sessão extra antes da transmissão) |
+| Por que a pessoa age | chegar antes e assistir do começo |
 | Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | revisão |
 
 > A sala da *Transmissão 3* já está aberta 🚪
 >
-> [Se houver sessão extra: antes da transmissão, das 19h às 19h30, {o que acontece na sessão extra: conteúdo ou tira-dúvidas, pendência 13}.]
+> É a última noite. Chame quem decide junto com você e assistam do começo: é hoje que tudo se junta.
 >
-> 👉 [LINK_CPL3]
+> [Se houver sessão extra: das 19h às 19h30, {o que acontece na sessão extra: pendência 13}.]
+>
+> 👉 *Entre agora:* [LINK_CPL3]

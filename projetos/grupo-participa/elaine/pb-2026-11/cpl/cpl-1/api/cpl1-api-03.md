@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-API-03 · 18h30 · falta 1 hora
+# CPL1-API-03 · 18h30 · falta 1 hora · ative o lembrete
 
 | | |
 |---|---|
 | Dia | segunda, 09/11 · CPL 1 |
 | Hora | 18h30 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_1hora` |
+| Template | `pb_2026_11_cpl1_1hora` |
 | Público | toda a base |
-| Ideia central | falta 1 hora: Será que a sua família precisa de estruturação patrimonial? |
+| Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_1hora_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} transmissão · {{3}} tema):
-
-> Lembrete da sua inscrição: {{1}}, falta 1 hora para a {{2}} do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília). Tema: "{{3}}". O acesso está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, falta 1 hora para a primeira transmissão do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília).
+>
+> Daqui a 1 hora, você pode descobrir com calma o que muitas famílias só descobrem no pior momento.
+>
+> *Ative agora o lembrete* pelo botão abaixo, para entrar assim que começar.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Assistir à transmissão] [Sair]
+> [Ativar o lembrete] [Sair]
 
-**Valores de hoje:** {{2}} = primeira transmissão · {{3}} = Será que a sua família precisa de estruturação patrimonial?
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.

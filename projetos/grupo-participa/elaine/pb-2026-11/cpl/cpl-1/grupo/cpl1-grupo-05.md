@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-GRUPO-05 · 19h30 · estamos ao vivo
+# CPL1-GRUPO-05 · 19h30 · estamos ao vivo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 19h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | começou agora |
+| Por que a pessoa age | começou, e é sobre a sua família |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > 🔴 *ESTAMOS AO VIVO*
 >
-> A *Transmissão 1* do Seminário Patrimônio Brasil começou agora.
+> Tudo o que a gente vai mostrar agora é para a sua família nunca precisar aprender isso do jeito mais difícil.
 >
-> 👉 [LINK_CPL1]
+> 👉 *Entre agora ao vivo:* [LINK_CPL1]

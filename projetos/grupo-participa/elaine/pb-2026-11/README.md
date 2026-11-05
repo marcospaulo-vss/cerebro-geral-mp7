@@ -12,7 +12,7 @@ Voltar: [[projetos/grupo-participa/elaine/CONTEXT|Elaine]]. Seminário conjunto 
 |---|---|
 | Tag | `pb-2026-11` (template `pb_2026_11_…`, Infobip `[pb-2026-11] …`, bulkId `pb-2026-11-…`) |
 | Datas | CPLs 09, 10 e 11/11 às 19h30 · replay 12/11 · treplay 13/11 · carrinho fecha 15/11 |
-| Remetente | Infobip 2976 (Patrimônio Brasil). Voz do conjunto: e-mails assinados "Especialistas do Patrimônio Brasil" |
+| Remetente | Infobip 2976 (Patrimônio Brasil). Voz do time: comunicação do time para o lead, e-mails assinados "Time Patrimônio Brasil" (05/11) |
 | Grupo VIP (Sendflow) | https://sndflw.com/i/patrimonio-brasil |
 | Identidade | a da página patrimoniobrasil.com.br: creme `#FBF8F3`, laranja `#EF7D00` / `#BC3709`, grafite `#1D1D1B`, Archivo, etiqueta de nome com borda laranja |
 | Artes | Identidade dos especialistas (criativo oficial: fundo branco, arcos laranja, os 5 especialistas). Gerador `pecas/fonte/gera-arte-especialistas.js`; imagens em `copy/api/imagens/*_esp.jpg`; base em `../referencias/marca-pb/`. Lista do dia no MD de cada live em `aquecimento/` |

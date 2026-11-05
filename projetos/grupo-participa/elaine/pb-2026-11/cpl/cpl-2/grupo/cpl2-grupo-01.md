@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-GRUPO-01 · 09h · é hoje
+# CPL2-GRUPO-01 · 09h · é hoje · ative o lembrete
 
 | | |
 |---|---|
@@ -15,17 +15,19 @@ status: revisão
 | Hora | 09h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | é hoje: a solução |
+| Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
 | Botão / link | [LINK_CPL2] |
 | Arte | `pb_cpl2_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > *É HOJE* 🔴
 >
-> Hoje, terça, 10/11, às *19h30* (horário de Brasília), é a *Transmissão 2* do Seminário Patrimônio Brasil.
+> Terça, 10/11, às *19h30* (Brasília), é a *Transmissão 2* do Seminário Patrimônio Brasil.
 >
-> *Tema:* Como evitar o inventário e proteger o seu patrimônio?
+> Ontem foi difícil de ouvir, a gente sabe. Hoje é o dia do alívio.
 >
-> Ontem você viu o tamanho do problema. Hoje é o dia da solução: como organizar o patrimônio para a família não passar pelo inventário, sem que os pais percam o controle do que construíram. No meio da transmissão, a calculadora O Número é liberada, e você descobre o número da sua família.
+> Você vai ver como organizar o patrimônio para a família não passar pelo inventário, sem que os pais percam o controle do que construíram.
 >
-> Salve o horário. O link sai aqui no grupo.
+> E, no meio da transmissão, a calculadora O Número é liberada: você descobre o número da sua família.
+>
+> 👉 *Ative agora o lembrete:* [LINK_CPL2]

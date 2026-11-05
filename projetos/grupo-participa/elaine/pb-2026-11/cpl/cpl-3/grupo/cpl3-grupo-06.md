@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-GRUPO-06 · 20h40 · Sessão de Viabilidade aberta
+# CPL3-GRUPO-06 · 20h40 · Sessão de Viabilidade aberta · garanta a sua
 
 | | |
 |---|---|
@@ -15,12 +15,14 @@ status: revisão
 | Hora | 20h40 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | logo depois do convite: aberta agora, condição de hoje |
+| Por que a pessoa age | decidir agora, com a condição de hoje |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | `pb_cpl3_carrinho_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > *A Sessão de Viabilidade está aberta* 🔓
+>
+> Você acompanhou até aqui porque se importa. Agora a gente olha para a sua família: um dos escritórios mostra, com clareza, se faz sentido no seu caso e como fazer.
 >
 > A condição de hoje vale só em 11/11, até [HORA DO FIM].
 >
@@ -28,4 +30,4 @@ status: revisão
 > ✅ os 50 primeiros recebem [BÔNUS DOS 50 PRIMEIROS: redação a validar]
 > ✅ garantia de devolução integral
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

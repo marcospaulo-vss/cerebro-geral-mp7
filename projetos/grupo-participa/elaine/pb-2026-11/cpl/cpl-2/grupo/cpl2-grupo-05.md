@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-GRUPO-05 · 19h30 · estamos ao vivo
+# CPL2-GRUPO-05 · 19h30 · estamos ao vivo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 19h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | começou agora |
+| Por que a pessoa age | começou, e é sobre a sua família |
 | Botão / link | [LINK_CPL2] |
 | Arte | `pb_cpl2_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > 🔴 *ESTAMOS AO VIVO*
 >
-> A *Transmissão 2* do Seminário Patrimônio Brasil começou agora.
+> É agora que a preocupação de ontem começa a virar caminho.
 >
-> 👉 [LINK_CPL2]
+> 👉 *Entre agora ao vivo:* [LINK_CPL2]

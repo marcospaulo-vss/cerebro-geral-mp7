@@ -15,7 +15,7 @@ status: revisão
 | Hora | 09h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | último dia, hora real do fim |
+| Por que a pessoa age | escassez real: só hora e vagas verdadeiras |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
@@ -26,4 +26,4 @@ status: revisão
 
 > ⏳ *ÚLTIMO DIA* da Sessão de Viabilidade: hoje, até [HORA].
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

@@ -15,8 +15,8 @@ status: revisão
 | Hora | 07h |
 | Canal | Grupo |
 | Público | todos os grupos VIP e GERAL |
-| Ideia central | a programação dos 3 dias, com o de hoje em destaque |
-| Botão / link | — |
+| Por que a pessoa age | a programação dos 3 dias, com o de hoje em destaque |
+| Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | revisão |
 
@@ -32,4 +32,6 @@ status: revisão
 > • Transmissão 2 · ter 10/11 · Como evitar o inventário e proteger o seu patrimônio?
 > • Transmissão 3 · qua 11/11 · A ferramenta que protege o seu patrimônio de vez
 >
-> O link de cada transmissão sai aqui. Desconfie de links com desconto: os números oficiais são os deste grupo.
+> Desconfie de links com desconto: os números oficiais são os deste grupo.
+>
+> 👉 *Ative agora o lembrete:* [LINK_CPL3]

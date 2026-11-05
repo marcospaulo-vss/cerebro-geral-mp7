@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# FEC-GRUPO-03 · 18h · Faltam [X] horas
+# FEC-GRUPO-03 · 18h · a conversa de hoje
 
 | | |
 |---|---|
@@ -15,11 +15,13 @@ status: revisão
 | Hora | 18h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | escassez real: só hora e vagas verdadeiras |
+| Por que a pessoa age | decidir junto |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
 
-> Faltam [X] horas. Se a decisão é de vocês dois, essa é a hora da conversa. 💬
+> Faltam [X] horas 💬
 >
-> 👉 [LINK_CHECKOUT]
+> Se a decisão é de vocês dois, esta é a hora daquela conversa. Domingo à noite, à mesa, é um bom lugar para pensar em quem vocês querem proteger.
+>
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

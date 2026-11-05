@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-GRUPO-05B · 20h15 · ainda dá tempo
+# CPL1-GRUPO-05B · 20h15 · ainda dá tempo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 20h15 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | Ainda vem o caso de uma família, contado do começo ao fim. |
+| Por que a pessoa age | Ainda vem o caso de uma família, contado do começo ao fim: como estava, o que perdeu e o que poderia ter sido diferente. |
 | Botão / link | [LINK_CPL1] |
 | Arte | — |
 | Status | revisão |
 
-> Ainda dá tempo de entrar ⏱️
+> Ainda dá tempo ⏱️
 >
-> Ainda vem o caso de uma família, contado do começo ao fim.
+> Ainda vem o caso de uma família, contado do começo ao fim: como estava, o que perdeu e o que poderia ter sido diferente.
 >
-> 👉 [LINK_CPL1]
+> 👉 *Entre agora ao vivo:* [LINK_CPL1]

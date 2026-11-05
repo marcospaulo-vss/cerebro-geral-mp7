@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# REP-GRUPO-03 · 19h30 · reapresentação no ar
+# REP-GRUPO-03 · 19h30 · no ar · assista agora
 
 | | |
 |---|---|
@@ -15,13 +15,15 @@ status: revisão
 | Hora | 19h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | no ar agora |
+| Por que a pessoa age | ver juntos o que faltou |
 | Botão / link | [LINK_REPLAY] |
 | Arte | — |
 | Status | revisão |
 
-> 🔴 A reapresentação da *Transmissão 3* está no ar.
+> 🔴 *Está no ar a reapresentação da Transmissão 3.*
 >
-> 👉 [LINK_REPLAY]
+> Pegue quem decide junto com você e assistam. Ver isso a dois hoje pode evitar uma conversa muito mais difícil no futuro.
+>
+> 👉 *Entre agora:* [LINK_REPLAY]
 
 Anunciar replay derruba o ao vivo (seminários anteriores: 9,64% para 2,39%). Pendência CH-05: o Arthur decide se o replay é anunciado à base toda.

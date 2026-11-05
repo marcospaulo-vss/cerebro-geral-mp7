@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-API-01 · 08h30 · é hoje · link da transmissão
+# CPL1-API-01 · 08h30 · é hoje · ative o lembrete
 
 | | |
 |---|---|
 | Dia | segunda, 09/11 · CPL 1 |
 | Hora | 08h30 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_hoje` |
+| Template | `pb_2026_11_cpl1_hoje` |
 | Público | no grupo (VIP e GERAL) |
-| Ideia central | é hoje: o problema |
+| Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} dia · {{3}} transmissão · {{4}} tema):
-
-> Lembrete da sua inscrição: {{1}}, hoje, {{2}}, às 19h30 (horário de Brasília), acontece a {{3}} do Seminário Patrimônio Brasil, ao vivo. Tema: "{{4}}". O acesso à transmissão está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, hoje, segunda, 09/11, às 19h30 (horário de Brasília), é a primeira transmissão do Seminário Patrimônio Brasil.
+>
+> Hoje você vai ver, em casos reais, o que o inventário tira de uma família quando ninguém se preparou. Vale reservar esta noite por quem você ama.
+>
+> *Ative agora o lembrete* pelo botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Assistir à transmissão] [Sair]
+> [Ativar o lembrete] [Sair]
 
-**Valores de hoje:** {{2}} = segunda, 09/11 · {{3}} = primeira transmissão · {{4}} = Será que a sua família precisa de estruturação patrimonial?
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.

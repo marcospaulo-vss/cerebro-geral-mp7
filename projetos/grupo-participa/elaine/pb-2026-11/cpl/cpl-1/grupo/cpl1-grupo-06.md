@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-GRUPO-06 · 21h45 · depois da transmissão · amanhã
+# CPL1-GRUPO-06 · 21h45 · depois da transmissão · ative o lembrete de amanhã
 
 | | |
 |---|---|
@@ -15,16 +15,15 @@ status: revisão
 | Hora | 21h45 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | Amanhã, terça, às 19h30, é a segunda transmissão: como evitar o inventário e proteger o seu patrimônio, com os pais no controle dos bens. No meio da transmissão, você descobre o número da sua família na calculadora O Número. |
+| Por que a pessoa age | antecipar o que vem amanhã |
 | Botão / link | [LINK_CPL2] |
 | Arte | — |
 | Status | revisão |
 
-> Obrigado a todos que estiveram com a gente na *Transmissão 1* 🙏
+> Obrigado por ter ficado com a gente hoje 🙏
 >
-> Amanhã, terça, às 19h30, é a segunda transmissão: como evitar o inventário e proteger o seu patrimônio, com os pais no controle dos bens. No meio da transmissão, você descobre o número da sua família na calculadora O Número.
+> Sabemos que não é uma conversa fácil. Olhar para isso já é um ato de cuidado com a sua família.
 >
-> E um aviso: no dia 11, no fim da terceira transmissão, vamos fazer um convite para quem quiser aplicar isso na própria família.
+> Amanhã vem a parte boa: como evitar o inventário e proteger o patrimônio, com os pais no controle do que construíram. E, ao vivo, você descobre o número da sua família na calculadora O Número.
 >
-> Deixe o link salvo:
-> 👉 [LINK_CPL2]
+> 👉 *Ative agora o lembrete de amanhã:* [LINK_CPL2]

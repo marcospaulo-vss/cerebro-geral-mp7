@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# TRE-GRUPO-03 · 19h30 · estamos ao vivo
+# TRE-GRUPO-03 · 19h30 · estamos ao vivo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 19h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | no ar agora |
+| Por que a pessoa age | ver o caso ao vivo |
 | Botão / link | [LINK_TREPLAY] |
 | Arte | — |
 | Status | revisão |
 
 > 🔴 *ESTAMOS AO VIVO*
 >
-> O último encontro do Seminário Patrimônio Brasil começou.
+> Começou o último encontro: a história de uma família, contada do começo ao fim.
 >
-> 👉 [LINK_TREPLAY]
+> 👉 *Entre agora ao vivo:* [LINK_TREPLAY]

@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-GRUPO-02 · 14h · vídeo do dia + link
+# CPL1-GRUPO-02 · 14h · vídeo do dia · ative o lembrete
 
 | | |
 |---|---|
@@ -15,14 +15,15 @@ status: revisão
 | Hora | 14h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | o problema que quase nenhuma família calcula: o que o inventário tira de quem fica, em dinheiro, em tempo e em briga |
+| Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
 | Botão / link | [LINK_CPL1] |
 | Arte | [VÍDEO DO DIA a receber] |
 | Status | revisão |
 
-> O Seminário Patrimônio Brasil começa hoje 🎥
+> A gente separou este vídeo para você ver antes da transmissão de hoje 🎥
 >
-> Assista ao vídeo e já deixe o link da transmissão salvo:
-> 👉 [LINK_CPL1]
+> O que uma vida inteira construiu pode ir se perdendo em silêncio, sem que ninguém perceba.
 >
 > *Hoje, 19h30 (Brasília):* Será que a sua família precisa de estruturação patrimonial?
+>
+> 👉 *Assista e ative agora o lembrete:* [LINK_CPL1]

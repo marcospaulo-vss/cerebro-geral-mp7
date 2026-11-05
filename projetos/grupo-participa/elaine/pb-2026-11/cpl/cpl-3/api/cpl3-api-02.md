@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-API-02 · 14h · o que vamos tratar hoje
+# CPL3-API-02 · 14h · o que vamos tratar hoje · ative o lembrete
 
 | | |
 |---|---|
 | Dia | quarta, 11/11 · CPL 3 |
 | Hora | 14h |
 | Canal | API |
-| Template | `pb_2026_11_cpl_tema` |
+| Template | `pb_2026_11_cpl3_tema` |
 | Público | toda a base |
-| Ideia central | o sistema que protege o patrimônio da família, passo a passo; no fim, o convite para quem quiser aplicar |
+| Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_tema_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} o que vamos tratar):
-
-> Lembrete da sua inscrição: {{1}}, hoje às 19h30 (horário de Brasília) tem transmissão do Seminário Patrimônio Brasil. O que vamos tratar: {{2}}. Deixe o horário reservado. O acesso está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, hoje, às 19h30 (horário de Brasília), tem transmissão do Seminário Patrimônio Brasil.
+>
+> Você chegou até aqui porque se importa com o futuro da sua família. Hoje você vê, passo a passo, como essa proteção é feita de verdade.
+>
+> *Ative agora o lembrete* pelo botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Ver a transmissão] [Sair]
+> [Ativar o lembrete] [Sair]
 
-**{{2}} hoje:** o sistema que protege o patrimônio da família, passo a passo; no fim, o convite para quem quiser aplicar.
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.

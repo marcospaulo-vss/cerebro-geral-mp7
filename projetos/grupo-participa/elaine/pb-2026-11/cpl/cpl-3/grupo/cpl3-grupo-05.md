@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-GRUPO-05 · 19h30 · estamos ao vivo
+# CPL3-GRUPO-05 · 19h30 · estamos ao vivo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 19h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | começou agora |
+| Por que a pessoa age | começou, e é sobre a sua família |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > 🔴 *ESTAMOS AO VIVO*
 >
-> A *Transmissão 3* do Seminário Patrimônio Brasil começou agora.
+> É a última transmissão, e a noite em que tudo o que você viu vira um passo a passo para a sua família.
 >
-> 👉 [LINK_CPL3]
+> 👉 *Entre agora ao vivo:* [LINK_CPL3]

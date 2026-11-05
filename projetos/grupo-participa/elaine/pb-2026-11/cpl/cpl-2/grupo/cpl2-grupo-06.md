@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-GRUPO-06 · 21h45 · depois da transmissão · amanhã
+# CPL2-GRUPO-06 · 21h45 · depois da transmissão · ative o lembrete de amanhã
 
 | | |
 |---|---|
@@ -15,16 +15,15 @@ status: revisão
 | Hora | 21h45 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | Amanhã, quarta, às 19h30, é a terceira e última transmissão: o sistema que coloca tudo isso de pé na sua família. |
+| Por que a pessoa age | antecipar o que vem amanhã |
 | Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | revisão |
 
-> Obrigado a todos que estiveram com a gente na *Transmissão 2* 🙏
+> Obrigado por ter ficado com a gente hoje 🙏
 >
-> Amanhã, quarta, às 19h30, é a terceira e última transmissão: o sistema que coloca tudo isso de pé na sua família.
+> Agora você já viu o problema e o caminho. Falta entender como isso fica de pé, na prática, numa família como a sua.
 >
-> No fim, vamos fazer um convite, com uma condição que vale só no dia 11. Se puder, assista com quem decide junto com você.
+> Amanhã, às 19h30, é a terceira e última transmissão: o sistema, passo a passo. No fim, a gente faz um convite, com uma condição que vale só no dia 11. Se puder, assista com quem decide junto com você.
 >
-> Deixe o link salvo:
-> 👉 [LINK_CPL3]
+> 👉 *Ative agora o lembrete de amanhã:* [LINK_CPL3]

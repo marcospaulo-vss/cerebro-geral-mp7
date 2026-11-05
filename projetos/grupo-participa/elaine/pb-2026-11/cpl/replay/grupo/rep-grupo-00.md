@@ -15,7 +15,7 @@ status: revisão
 | Hora | 09h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | o grupo passa a ser o canal da Sessão de Viabilidade |
+| Por que a pessoa age | o grupo passa a ser o canal da Sessão de Viabilidade |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
@@ -30,4 +30,4 @@ status: revisão
 >
 > [condição de 12 a 15/11 a definir: a de 11/11 vale só no dia]
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Garanta agora a sua:* [LINK_CHECKOUT]

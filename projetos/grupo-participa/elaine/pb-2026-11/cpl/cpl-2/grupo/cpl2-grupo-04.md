@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-GRUPO-04 · 18h30 · falta 1 hora
+# CPL2-GRUPO-04 · 18h30 · falta 1 hora · ative o lembrete
 
 | | |
 |---|---|
@@ -15,14 +15,15 @@ status: revisão
 | Hora | 18h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | falta 1 hora: Como evitar o inventário e proteger o seu patrimônio? |
+| Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
 | Botão / link | [LINK_CPL2] |
 | Arte | `pb_cpl2_1hora_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > *Falta 1 hora* ⏳
 >
-> Às 19h30 começa a *Transmissão 2*: Como evitar o inventário e proteger o seu patrimônio?
+> Você construiu tudo isso para dar segurança a quem ama.
 >
-> Entre pelo link:
-> 👉 [LINK_CPL2]
+> Daqui a 1 hora, a gente mostra como fazer essa segurança chegar até eles, com você no controle.
+>
+> 👉 *Ative agora o lembrete:* [LINK_CPL2]

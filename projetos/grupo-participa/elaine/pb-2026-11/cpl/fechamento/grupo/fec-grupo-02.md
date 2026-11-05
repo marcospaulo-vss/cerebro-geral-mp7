@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# FEC-GRUPO-02 · 15h · Faltam [X] horas
+# FEC-GRUPO-02 · 15h · faltam poucas horas
 
 | | |
 |---|---|
@@ -15,11 +15,15 @@ status: revisão
 | Hora | 15h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | escassez real: só hora e vagas verdadeiras |
+| Por que a pessoa age | escassez real: só hora e vagas verdadeiras |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
 
-> Faltam [X] horas ⏳ [vagas reais, se houver número].
+> Faltam [X] horas ⏳
 >
-> 👉 [LINK_CHECKOUT]
+> Você não precisa decidir tudo hoje. Só precisa dar o primeiro passo: deixar um especialista olhar o caso da sua família.
+>
+> [vagas reais, se houver número]
+>
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

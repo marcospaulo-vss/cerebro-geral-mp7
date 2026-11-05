@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# FEC-GRUPO-04 · [hora do fim − 1h] · Falta 1 hora para fechar
+# FEC-GRUPO-04 · [hora do fim − 1h] · falta 1 hora
 
 | | |
 |---|---|
@@ -15,11 +15,13 @@ status: revisão
 | Hora | [hora do fim − 1h] |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | escassez real: só hora e vagas verdadeiras |
+| Por que a pessoa age | escassez real: só hora e vagas verdadeiras |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
 
-> Falta 1 hora para fechar ⏳
+> *Falta 1 hora para fechar* ⏳
 >
-> 👉 [LINK_CHECKOUT]
+> Daqui a uma hora, esta condição termina. O cuidado com a sua família continua sendo seu.
+>
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

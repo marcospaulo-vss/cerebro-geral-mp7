@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-GRUPO-03 · 17h · prepare-se para a transmissão
+# CPL3-GRUPO-03 · 17h · chame quem decide junto
 
 | | |
 |---|---|
@@ -15,16 +15,15 @@ status: revisão
 | Hora | 17h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | chame quem decide junto |
+| Por que a pessoa age | essa decisão é da família, não só sua |
 | Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | revisão |
 
 > Faltam 2h30 para a *Transmissão 3* ⏰
 >
-> Para aproveitar a transmissão de hoje:
-> ✅ assista de um lugar tranquilo, de preferência no computador ou na TV
-> ✅ tenha papel e caneta por perto
-> ✅ chame quem decide junto com você sobre o patrimônio da família: marido, esposa, filhos
+> Hoje pode ser a noite de uma decisão importante para a sua família. Decisões assim ficam mais leves quando são tomadas a dois. ❤️
 >
-> Link da transmissão: [LINK_CPL3]
+> Marido, esposa, filhos: quem decide junto com você precisa ouvir isso também.
+>
+> 👉 *Mande agora este link para essa pessoa:* [LINK_CPL3]

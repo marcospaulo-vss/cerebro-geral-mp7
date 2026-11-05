@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-GRUPO-04 · 18h30 · falta 1 hora
+# CPL3-GRUPO-04 · 18h30 · falta 1 hora · ative o lembrete
 
 | | |
 |---|---|
@@ -15,14 +15,15 @@ status: revisão
 | Hora | 18h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | falta 1 hora: A ferramenta que protege o seu patrimônio de vez |
+| Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_1hora_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > *Falta 1 hora* ⏳
 >
-> Às 19h30 começa a *Transmissão 3*: A ferramenta que protege o seu patrimônio de vez
+> Muita família passa a vida adiando essa decisão, até o dia em que não pode mais escolher.
 >
-> Entre pelo link:
-> 👉 [LINK_CPL3]
+> Você chegou até a última noite. Falta 1 hora para ver como fazer diferente.
+>
+> 👉 *Ative agora o lembrete:* [LINK_CPL3]

@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# REP-GRUPO-04 · 20h40 · link da Sessão de Viabilidade
+# REP-GRUPO-04 · 20h40 · link da Sessão de Viabilidade · garanta a sua
 
 | | |
 |---|---|
@@ -15,13 +15,15 @@ status: revisão
 | Hora | 20h40 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | logo depois do convite reapresentado |
+| Por que a pessoa age | decidir logo depois de ver o convite |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
 
-> Para quem acabou de ver o convite na reapresentação: 🔓
+> Se você acabou de ver o convite, não deixe esse sentimento passar. 🔓
+>
+> Muita decisão importante fica para depois e acaba nunca acontecendo.
 >
 > [condição de 12 a 15/11 a definir: a de 11/11 vale só no dia]
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

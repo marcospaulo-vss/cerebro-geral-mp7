@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-GRUPO-01 · 09h · é hoje
+# CPL1-GRUPO-01 · 09h · é hoje · ative o lembrete
 
 | | |
 |---|---|
@@ -15,17 +15,19 @@ status: revisão
 | Hora | 09h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | é hoje: o problema |
+| Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > *É HOJE* 🔴
 >
-> Hoje, segunda, 09/11, às *19h30* (horário de Brasília), é a *Transmissão 1* do Seminário Patrimônio Brasil.
+> Segunda, 09/11, às *19h30* (Brasília), é a *Transmissão 1* do Seminário Patrimônio Brasil.
 >
-> *Tema:* Será que a sua família precisa de estruturação patrimonial?
+> Toda família acha que ainda tem tempo para falar de patrimônio. Até o dia em que precisa resolver tudo de uma vez, no meio da dor.
 >
-> Hoje os especialistas do Patrimônio Brasil mostram o problema que quase nenhuma família calcula: como o patrimônio vai se perdendo em silêncio e o que o inventário tira de quem fica, em dinheiro, em tempo e em briga. Com casos reais.
+> Hoje a gente mostra, com casos reais, o que o inventário tira de quem fica: em dinheiro, em tempo e em briga.
 >
-> Salve o horário. O link sai aqui no grupo.
+> Se alguém precisa olhar para isso na sua família, que seja você, e que seja agora.
+>
+> 👉 *Ative agora o lembrete:* [LINK_CPL1]

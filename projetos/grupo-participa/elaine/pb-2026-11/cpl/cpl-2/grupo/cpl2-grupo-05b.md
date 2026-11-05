@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-GRUPO-05B · 20h15 · ainda dá tempo
+# CPL2-GRUPO-05B · 20h15 · ainda dá tempo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 20h15 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | Daqui a pouco a calculadora O Número é liberada: deixe o celular por perto. |
+| Por que a pessoa age | Daqui a pouco a calculadora O Número é liberada. É o momento em que essa conversa deixa de ser sobre "as famílias" e passa a ser sobre a sua. |
 | Botão / link | [LINK_CPL2] |
 | Arte | — |
 | Status | revisão |
 
-> Ainda dá tempo de entrar ⏱️
+> Ainda dá tempo ⏱️
 >
-> Daqui a pouco a calculadora O Número é liberada: deixe o celular por perto.
+> Daqui a pouco a calculadora O Número é liberada. É o momento em que essa conversa deixa de ser sobre "as famílias" e passa a ser sobre a sua.
 >
-> 👉 [LINK_CPL2]
+> 👉 *Entre agora ao vivo:* [LINK_CPL2]

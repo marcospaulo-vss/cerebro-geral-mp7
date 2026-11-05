@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-GRUPO-02 · 14h · vídeo do dia + link
+# CPL2-GRUPO-02 · 14h · vídeo do dia · ative o lembrete
 
 | | |
 |---|---|
@@ -15,14 +15,15 @@ status: revisão
 | Hora | 14h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | como evitar o inventário mantendo os pais no controle dos bens; no meio da transmissão, a calculadora O Número é liberada |
+| Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
 | Botão / link | [LINK_CPL2] |
 | Arte | [VÍDEO DO DIA a receber] |
 | Status | revisão |
 
-> Hoje tem a Transmissão 2 do Seminário Patrimônio Brasil 🎥
+> Antes da transmissão de hoje, veja este vídeo que a gente separou para você 🎥
 >
-> Assista ao vídeo e já deixe o link da transmissão salvo:
-> 👉 [LINK_CPL2]
+> Proteger a família não precisa significar abrir mão do que você construiu. É disso que a gente fala hoje.
 >
 > *Hoje, 19h30 (Brasília):* Como evitar o inventário e proteger o seu patrimônio?
+>
+> 👉 *Assista e ative agora o lembrete:* [LINK_CPL2]

@@ -15,13 +15,15 @@ status: revisão
 | Hora | [hora do fim − 1h] |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | escassez real: hora do fim e vagas reais |
+| Por que a pessoa age | escassez real: hora do fim e vagas reais |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
 
 > Falta 1 hora para acabar a condição de hoje ⏳
 >
+> Essa decisão parece pequena perto do que ela protege.
+>
 > [Vagas reais: X dos 10 primeiros e Y dos 50 primeiros já preenchidas.]
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

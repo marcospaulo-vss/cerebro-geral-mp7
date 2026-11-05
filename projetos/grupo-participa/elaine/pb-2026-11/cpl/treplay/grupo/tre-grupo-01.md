@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# TRE-GRUPO-01 · 09h · hoje: estudo de caso
+# TRE-GRUPO-01 · 09h · hoje: estudo de caso · ative o lembrete
 
 | | |
 |---|---|
@@ -15,13 +15,15 @@ status: revisão
 | Hora | 09h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | um caso de família, do começo ao fim, na sessão extra |
+| Por que a pessoa age | ver uma família real do começo ao fim |
 | Botão / link | [LINK_TREPLAY] |
 | Arte | — |
 | Status | revisão |
 
-> Hoje, às 19h30, tem o último encontro do Seminário Patrimônio Brasil. 📂
+> Hoje, às 19h30, é o último encontro do Seminário Patrimônio Brasil 📂
 >
-> Na sessão extra, os especialistas abrem um caso de família do começo ao fim: como estava, o que foi feito e como ficou. [caso a confirmar]
+> É uma coisa ouvir a teoria. É outra ver uma família de verdade: como estava, o que foi feito e como ficou. [caso a confirmar, com autorização]
 >
-> 👉 [LINK_TREPLAY]
+> Talvez você reconheça a sua nessa história.
+>
+> 👉 *Ative agora o lembrete:* [LINK_TREPLAY]

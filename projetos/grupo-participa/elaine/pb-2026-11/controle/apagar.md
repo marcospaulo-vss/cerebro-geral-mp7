@@ -46,3 +46,5 @@ Tudo em `APAGAR / 05-11 · régua antiga, ponte e e-mails` (17--RcsCgF8xZ0tEogVd
 - API que não saiu: AQ-LIVE2-A2 antiga e AQ-LIVE4-A4. Grupo: Modelos 1 e 3 da Live 4, AQ-G-DESCRICAO antiga.
 - A régua antiga foi para a raiz de APAGAR: `00 · RÉGUA ANTIGA · 28-10`.
 Os docs de peças já enviadas ficam em `01 · Já enviado`, com o texto que saiu, mesmo quando trazem a palavra proibida: são o registro.
+
+**05/11, 15h40 (copies refeitas):** em `APAGAR / 05-11 · régua antiga, ponte e e-mails / 05-11 · copies antes da reescrita` (1MbLOGUnmMA2giJmHl7dKOFE3D29NgAXi): as pastas 02 a 09 da versão anterior e a régua anterior. Não apagadas, para o Marcos Paulo conferir e excluir.

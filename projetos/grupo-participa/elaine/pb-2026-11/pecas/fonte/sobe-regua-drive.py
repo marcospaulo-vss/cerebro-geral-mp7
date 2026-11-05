@@ -7,7 +7,7 @@ raiz, man, tmp = sys.argv[1:4]
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PONTE = os.path.normpath(os.path.join(AQUI, '../../../../../../automacao/planilha-local/planilha.py'))
 REGUA = '15LqpXTirD28921vzrYesiUtnC1qa2oLi'  # pasta "Régua de mensageria" do PB, dentro de 01.4 - DISPAROS
-PASTAS = {'CPL 1': '03 · CPL 1 · seg 09-11', 'CPL 2': '04 · CPL 2 · ter 10-11', 'CPL 3': '05 · CPL 3 · qua 11-11 · abertura do carrinho',
+PASTAS = {'CONTAGEM': '02 · Contagem · 05 a 08-11', 'CPL 1': '03 · CPL 1 · seg 09-11', 'CPL 2': '04 · CPL 2 · ter 10-11', 'CPL 3': '05 · CPL 3 · qua 11-11 · abertura do carrinho',
           'REPLAY': '06 · Replay · qui 12-11', 'TREPLAY': '07 · Treplay · sex 13-11', 'CARRINHO': '08 · Carrinho · sáb 14-11', 'FECHAMENTO': '09 · Fechamento · dom 15-11'}
 os.makedirs(tmp, exist_ok=True)
 def inline(s):
@@ -71,7 +71,7 @@ if os.path.exists(arq):
 pecas = json.load(open(man))
 so = set(sys.argv[4:]) if len(sys.argv) > 4 else None
 for p in pecas:
-    if p['fase'] == 'CONTAGEM' or (so and p['codigo'] not in so): continue
+    if so and p['codigo'] not in so: continue
     md = p.get('corpo') or open(os.path.join(raiz, p['arquivo'])).read().split('---\n', 2)[2]
     aviso = ('<p style="color:#BC3709"><b>Em revisão:</b> os trechos entre colchetes dependem de decisão ou link que ainda não existe.</p>'
              if '[' in open(os.path.join(raiz, p['arquivo'])).read().split('---\n', 2)[2] else '')
@@ -107,7 +107,7 @@ while i < len(L):
     elif l.strip(): out.append(f'<p>{inline(re.sub(r"\[\[[^|\]]*\|([^\]]*)\]\]", r"\1", l))}</p>')
     i += 1
 f = os.path.join(tmp, 'REGUA.html'); open(f, 'w').write(ent('<html><head><meta charset="utf-8"></head><body>' + ''.join(out) + '</body></html>'))
-r = ponte('doc_html', REGUA, '00 · RÉGUA COMPLETA · Patrimônio Brasil · temas e grade', f, '--substituir')
+r = ponte('doc_html', ponte('pasta', REGUA, '00 · Régua e planos'), '00 · RÉGUA COMPLETA · Patrimônio Brasil · temas e grade', f, '--substituir')
 ids['REGUA-COMPLETA'] = r['id']
 open(arq, 'w').write(''.join(f'{c}\t{i}\n' for c, i in sorted(ids.items())))
 print('REGUA-COMPLETA', r['id'])

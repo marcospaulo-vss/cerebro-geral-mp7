@@ -7,28 +7,30 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL2-API-04 · 19h30 · começou, ao vivo
+# CPL2-API-04 · 19h30 · começou · entre agora ao vivo
 
 | | |
 |---|---|
 | Dia | terça, 10/11 · CPL 2 |
 | Hora | 19h30 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_aovivo` |
+| Template | `pb_2026_11_cpl2_aovivo` |
 | Público | toda a base |
-| Ideia central | começou agora |
+| Por que a pessoa age | começou, e é sobre a sua família |
 | Botão / link | [LINK_CPL2] |
 | Arte | `pb_cpl2_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} transmissão · {{3}} tema):
-
-> Atualização da sua inscrição: {{1}}, a {{2}} do Seminário Patrimônio Brasil começou agora, ao vivo. Tema: "{{3}}". Entre pelo botão abaixo.
+> Atualização da sua inscrição: {{1}}, a segunda transmissão do Seminário Patrimônio Brasil começou agora.
+>
+> Começou. Hoje é o dia de sair da preocupação e ver o caminho.
+>
+> *Entre agora ao vivo* pelo botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Entrar na transmissão] [Sair]
+> [Entrar ao vivo agora] [Sair]
 
-**Valores de hoje:** {{2}} = segunda transmissão · {{3}} = Como evitar o inventário e proteger o seu patrimônio?
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.
 
 Horário: o roteiro tem a sala aberta às 19h (sessão extra) e o ao vivo do grupo às 19h58 nos seminários anteriores. Proposta: 19h30. [confirmar com o Arthur]

@@ -15,11 +15,11 @@ status: revisão
 | Hora | 19h |
 | Canal | Ligação |
 | Público | [público a definir: no grupo ou fora do grupo] |
-| Ideia central | lembrar a transmissão de hoje e o link |
+| Por que a pessoa age | lembrar por que vale estar lá hoje |
 | Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | revisão |
 
 **Roteiro curto** (ligação gravada ou time):
 
-> Oi, aqui é do Seminário Patrimônio Brasil. Hoje, às 19h30, tem a terceira transmissão: A ferramenta que protege o seu patrimônio de vez. O link está no seu WhatsApp. Até daqui a pouco.
+> Oi, aqui é o time do Patrimônio Brasil. Hoje, às 19h30, tem a terceira transmissão: A ferramenta que protege o seu patrimônio de vez. É uma conversa sobre o futuro da sua família, e a gente quer muito você lá. O link está no seu WhatsApp: entre assim que desligar. Até daqui a pouco.

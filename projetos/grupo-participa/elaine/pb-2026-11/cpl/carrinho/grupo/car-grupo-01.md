@@ -15,13 +15,15 @@ status: revisão
 | Hora | 10h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | um áudio de 5 minutos para ouvir com quem decide junto |
+| Por que a pessoa age | abrir a conversa em casa, sem peso |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | [ÁUDIO a gravar] |
 | Status | revisão |
 
-> Um áudio de 5 minutos para ouvir com quem decide junto com você 🎧
+> Sábado é um bom dia para essa conversa 🎧
+>
+> A gente gravou um áudio de 5 minutos para você ouvir com quem decide junto. Sem pressa, em casa, como essa conversa merece.
 >
 > [áudio]
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Ouça agora e, se fizer sentido para vocês, garanta a sua Sessão:* [LINK_CHECKOUT]

@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# TRE-GRUPO-04 · 21h · as dúvidas de hoje
+# TRE-GRUPO-04 · 21h · as dúvidas de hoje · garanta a sua
 
 | | |
 |---|---|
@@ -15,12 +15,14 @@ status: revisão
 | Hora | 21h |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | responder as objeções que apareceram no encontro |
+| Por que a pessoa age | tirar a dúvida que ainda segura a decisão |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
 | Status | revisão |
 
-> As 3 perguntas que mais apareceram hoje: 💬
+> As 3 perguntas que mais apareceram hoje 💬
+>
+> Se alguma delas é a sua, você não está sozinho. Dúvida é sinal de quem leva a sério a própria família.
 >
 > 1. [pergunta real 1 + resposta]
 > 2. [pergunta real 2 + resposta]
@@ -28,4 +30,4 @@ status: revisão
 >
 > [condição de 12 a 15/11 a definir: a de 11/11 vale só no dia]
 >
-> 👉 [LINK_CHECKOUT]
+> 👉 *Garanta agora a sua Sessão de Viabilidade:* [LINK_CHECKOUT]

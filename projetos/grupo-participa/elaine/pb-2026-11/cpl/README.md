@@ -6,7 +6,7 @@ status: para revisão e aprovação
 
 # Régua de mensageria dos CPLs 1, 2 e 3
 
-> **Histórico da versão de 26/10. Versão atual (05/11): [[projetos/grupo-participa/elaine/pb-2026-11/planos/regua-completa|planos/regua-completa]], sem e-mail e sem ponte, tudo em revisão.**
+> **Histórico da versão de 26/10. Versão atual (05/11): [[projetos/grupo-participa/elaine/pb-2026-11/planos/regua-completa|planos/regua-completa]], refeita com emoção e uma ação no final de cada peça, com 15 e-mails, tudo em revisão.**
 
 > **28/10: a régua completa (contagem, ponte, CPLs, replay, treplay, carrinho e fechamento) está em [[projetos/grupo-participa/elaine/pb-2026-11/planos/regua-completa|planos/regua-completa]]**, gerada por `pecas/fonte/gera-regua-completa.py`, com os temas oficiais do roteiro (título da Transmissão 2: "Como evitar o inventário e proteger o seu patrimônio?") e a voz do conjunto. No Drive: pasta `MENSAGERIA COMPLETA · versão atual (28-10)` dentro da pasta da régua, e o doc `00 · RÉGUA COMPLETA`. As pastas 01 a 04 de fora são a versão de 26/10. Este arquivo fica como histórico da versão de 26/10.
 

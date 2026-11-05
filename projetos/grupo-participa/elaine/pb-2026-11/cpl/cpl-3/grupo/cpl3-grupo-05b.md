@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-GRUPO-05B · 20h15 · ainda dá tempo
+# CPL3-GRUPO-05B · 20h15 · ainda dá tempo · entre agora
 
 | | |
 |---|---|
@@ -15,13 +15,13 @@ status: revisão
 | Hora | 20h15 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | Daqui a pouco os especialistas apresentam o próximo passo para quem quiser aplicar na própria família. |
+| Por que a pessoa age | Daqui a pouco o nosso time apresenta o próximo passo para quem quiser aplicar isso na própria família. Vale estar lá para decidir sabendo de tudo. |
 | Botão / link | [LINK_CPL3] |
 | Arte | — |
 | Status | revisão |
 
-> Ainda dá tempo de entrar ⏱️
+> Ainda dá tempo ⏱️
 >
-> Daqui a pouco os especialistas apresentam o próximo passo para quem quiser aplicar na própria família.
+> Daqui a pouco o nosso time apresenta o próximo passo para quem quiser aplicar isso na própria família. Vale estar lá para decidir sabendo de tudo.
 >
-> 👉 [LINK_CPL3]
+> 👉 *Entre agora ao vivo:* [LINK_CPL3]

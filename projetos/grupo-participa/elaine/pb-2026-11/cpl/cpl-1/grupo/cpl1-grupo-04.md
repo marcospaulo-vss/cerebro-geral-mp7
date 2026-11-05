@@ -7,7 +7,7 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL1-GRUPO-04 · 18h30 · falta 1 hora
+# CPL1-GRUPO-04 · 18h30 · falta 1 hora · ative o lembrete
 
 | | |
 |---|---|
@@ -15,14 +15,15 @@ status: revisão
 | Hora | 18h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | falta 1 hora: Será que a sua família precisa de estruturação patrimonial? |
+| Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_1hora_esp.jpg` [a gerar] |
 | Status | revisão |
 
 > *Falta 1 hora* ⏳
 >
-> Às 19h30 começa a *Transmissão 1*: Será que a sua família precisa de estruturação patrimonial?
+> Se algo acontecesse amanhã, a sua família saberia o que fazer?
 >
-> Entre pelo link:
-> 👉 [LINK_CPL1]
+> Muitas só encontram essa resposta no pior momento. Hoje, às 19h30, você pode encontrá-la com tempo de agir.
+>
+> 👉 *Ative agora o lembrete:* [LINK_CPL1]

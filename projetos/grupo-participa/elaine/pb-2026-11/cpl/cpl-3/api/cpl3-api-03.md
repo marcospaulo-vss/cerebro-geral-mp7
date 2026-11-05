@@ -7,26 +7,28 @@ atualizado: 2026-11-05
 status: revisão
 ---
 
-# CPL3-API-03 · 18h30 · falta 1 hora
+# CPL3-API-03 · 18h30 · falta 1 hora · ative o lembrete
 
 | | |
 |---|---|
 | Dia | quarta, 11/11 · CPL 3 |
 | Hora | 18h30 |
 | Canal | API |
-| Template | `pb_2026_11_cpl_1hora` |
+| Template | `pb_2026_11_cpl3_1hora` |
 | Público | toda a base |
-| Ideia central | falta 1 hora: A ferramenta que protege o seu patrimônio de vez |
+| Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_1hora_esp.jpg` [a gerar] |
 | Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} transmissão · {{3}} tema):
-
-> Lembrete da sua inscrição: {{1}}, falta 1 hora para a {{2}} do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília). Tema: "{{3}}". O acesso está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, falta 1 hora para a terceira transmissão do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília).
+>
+> Daqui a 1 hora é a última transmissão. É a noite que junta tudo o que você viu e mostra como colocar isso de pé.
+>
+> *Ative agora o lembrete* pelo botão abaixo, para entrar assim que começar.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Assistir à transmissão] [Sair]
+> [Ativar o lembrete] [Sair]
 
-**Valores de hoje:** {{2}} = terceira transmissão · {{3}} = A ferramenta que protege o seu patrimônio de vez
+Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.
