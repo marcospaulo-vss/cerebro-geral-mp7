@@ -346,7 +346,8 @@
   628,
   629,
   630,
-  631
+  631,
+  632
  ],
  "historico": [
   {
@@ -5135,6 +5136,20 @@
    "bytes_texto": 11562,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/36-joel.md",
+   "commit": "fa42f30d"
+  },
+  {
+   "id": 632,
+   "tag": "[BIB-0632]",
+   "titulo": "Amós — KJV",
+   "fim": "2026-11-05 18:07:47",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 4242,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 23279,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/37-amos.md",
    "commit": ""
   }
  ],
@@ -5161,13 +5176,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 631,
-  "tag": "[BIB-0631]",
-  "titulo": "Joel — KJV",
+  "msg_id": 632,
+  "tag": "[BIB-0632]",
+  "titulo": "Amós — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:07:25",
+  "inicio": "2026-11-05 18:07:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

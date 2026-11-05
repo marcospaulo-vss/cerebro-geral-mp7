@@ -38,7 +38,7 @@ atualizado: 2026-11-05
 | [Daniel](34-daniel.md) | Audio Bible Channel | 1:05:39 | 11.644 | Legenda automática do YouTube (en-orig) |
 | [Oseias](35-oseias.md) | Audio Bible Channel | 34:17 | 5.208 | Legenda automática do YouTube (en-orig) |
 | [Joel](36-joel.md) | Audio Bible Channel | 12:59 | 2.035 | Legenda automática do YouTube (en-orig) |
-| Amós | Audio Bible Channel | 25:47 | na fila | |
+| [Amós](37-amos.md) | Audio Bible Channel | 25:47 | 4.242 | Legenda automática do YouTube (en-orig) |
 | Obadias | Audio Bible Channel | 04:32 | na fila | |
 | Jonas | Audio Bible Channel | 07:43 | na fila | |
 | Miqueias | Audio Bible Channel | 20:48 | na fila | |
