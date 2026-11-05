@@ -425,7 +425,8 @@
   39,
   40,
   41,
-  42
+  42,
+  43
  ],
  "historico": [
   {
@@ -6320,6 +6321,20 @@
    "bytes_texto": 126741,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/49-lucas.md",
+   "commit": "f8779c38"
+  },
+  {
+   "id": 43,
+   "tag": "[BIB-0043]",
+   "titulo": "João — NVI",
+   "fim": "2026-11-05 18:29:35",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 16605,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 96222,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/50-joao.md",
    "commit": ""
   }
  ],
@@ -6346,13 +6361,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 42,
-  "tag": "[BIB-0042]",
-  "titulo": "Lucas — NVI",
+  "msg_id": 43,
+  "tag": "[BIB-0043]",
+  "titulo": "João — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:29:15",
+  "inicio": "2026-11-05 18:29:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

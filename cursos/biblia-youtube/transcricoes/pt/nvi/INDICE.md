@@ -51,7 +51,7 @@ atualizado: 2026-11-05
 | [Mateus](47-mateus.md) | Holy Bible and Christianity | 2:45:00 | 20.057 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Holy Bible and Christianity | 1:45:18 | 12.209 | Legenda automática do YouTube (pt-orig) |
 | [Lucas](49-lucas.md) | Holy Bible and Christianity | 2:56:21 | 21.363 | Legenda automática do YouTube (pt-orig) |
-| João | Holy Bible and Christianity | 2:10:13 | na fila | |
+| [João](50-joao.md) | Holy Bible and Christianity | 2:10:13 | 16.605 | Legenda automática do YouTube (pt-orig) |
 | Atos | Holy Bible and Christianity | 2:49:14 | na fila | |
 | Romanos | Holy Bible and Christianity | 1:15:09 | na fila | |
 | 1 Coríntios | Holy Bible and Christianity | 59:44 | na fila | |
