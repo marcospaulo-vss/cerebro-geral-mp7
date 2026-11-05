@@ -261,7 +261,8 @@
   266,
   267,
   268,
-  269
+  269,
+  270
  ],
  "historico": [
   {
@@ -3860,6 +3861,20 @@
    "bytes_texto": 4161,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/72-judas.md",
+   "commit": "b3c79a49"
+  },
+  {
+   "id": 270,
+   "tag": "[BIB-0270]",
+   "titulo": "Apocalipse — ACF",
+   "fim": "2026-11-05 17:42:07",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 10944,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 61514,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -3875,13 +3890,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 269,
-  "tag": "[BIB-0269]",
-  "titulo": "Judas — ACF",
+  "msg_id": 270,
+  "tag": "[BIB-0270]",
+  "titulo": "Apocalipse — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:41:42",
+  "inicio": "2026-11-05 17:42:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
