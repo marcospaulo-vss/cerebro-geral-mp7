@@ -74,7 +74,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | Bíblia Católica Online | 16:26 | 2.159 | Legenda manual do YouTube (pt-BR) |
 | [2 Pedro](68-2-pedro.md) | Bíblia Católica Online | 10:40 | 1.443 | Legenda manual do YouTube (pt-BR) |
 | [1 João](69-1-joao.md) | Bíblia Católica Online | 16:19 | 2.264 | Legenda manual do YouTube (pt-BR) |
-| 2 João | Bíblia Católica Online | 02:34 | na fila | |
+| [2 João](70-2-joao.md) | Bíblia Católica Online | 02:34 | 282 | Legenda manual do YouTube (pt-BR) |
 | 3 João | Bíblia Católica Online | 02:44 | na fila | |
 | Judas | Bíblia Católica Online | 05:00 | na fila | |
 | Apocalipse | Bíblia Católica Online | 1:10:50 | na fila | |
