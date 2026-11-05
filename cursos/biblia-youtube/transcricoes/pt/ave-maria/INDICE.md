@@ -69,7 +69,7 @@ atualizado: 2026-11-05
 | [1 Timóteo](61-1-timoteo.md) | Bíblia Católica Online | 16:51 | 2.272 | Legenda manual do YouTube (pt-BR) |
 | [2 Timóteo](62-2-timoteo.md) | Bíblia Católica Online | 12:15 | 1.560 | Legenda manual do YouTube (pt-BR) |
 | [Tito](63-tito.md) | Bíblia Católica Online | 07:14 | 904 | Legenda manual do YouTube (pt-BR) |
-| Filemom | Bíblia Católica Online | 03:39 | na fila | |
+| [Filemom](64-filemom.md) | Bíblia Católica Online | 03:39 | 446 | Legenda manual do YouTube (pt-BR) |
 | Hebreus | Bíblia Católica Online | 46:59 | na fila | |
 | Tiago | Bíblia Católica Online | 16:26 | na fila | |
 | 2 Pedro | Bíblia Católica Online | 10:40 | na fila | |
