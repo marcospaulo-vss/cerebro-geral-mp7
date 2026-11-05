@@ -221,7 +221,8 @@
   226,
   227,
   228,
-  229
+  229,
+  230
  ],
  "historico": [
   {
@@ -3260,6 +3261,20 @@
    "bytes_texto": 19229,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/31-lamentacoes.md",
+   "commit": "da13266e"
+  },
+  {
+   "id": 230,
+   "tag": "[BIB-0230]",
+   "titulo": "Ezequiel — ACF",
+   "fim": "2026-11-05 17:26:26",
+   "segundos": 5.7,
+   "videos": 1,
+   "palavras": 35011,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 202532,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -3275,13 +3290,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 229,
-  "tag": "[BIB-0229]",
-  "titulo": "Lamentações — ACF",
+  "msg_id": 230,
+  "tag": "[BIB-0230]",
+  "titulo": "Ezequiel — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:26:05",
+  "inicio": "2026-11-05 17:26:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
