@@ -578,7 +578,8 @@
   596,
   597,
   598,
-  599
+  599,
+  600
  ],
  "historico": [
   {
@@ -8615,6 +8616,20 @@
    "bytes_texto": 2222,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/70-2-joao.md",
+   "commit": "6cbe5a71"
+  },
+  {
+   "id": 600,
+   "tag": "[BIB-0600]",
+   "titulo": "3 João — Ave Maria (católica)",
+   "fim": "2026-11-05 19:14:24",
+   "segundos": 9.0,
+   "videos": 1,
+   "palavras": 286,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 2284,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -8644,13 +8659,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 599,
-  "tag": "[BIB-0599]",
-  "titulo": "2 João — Ave Maria (católica)",
+  "msg_id": 600,
+  "tag": "[BIB-0600]",
+  "titulo": "3 João — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:13:56",
+  "inicio": "2026-11-05 19:14:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
