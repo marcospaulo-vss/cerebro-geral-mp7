@@ -181,7 +181,8 @@
   317,
   318,
   319,
-  320
+  320,
+  321
  ],
  "historico": [
   {
@@ -2660,6 +2661,20 @@
    "bytes_texto": 16301,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/57-filipenses.md",
+   "commit": "7bc9ce15"
+  },
+  {
+   "id": 321,
+   "tag": "[BIB-0321]",
+   "titulo": "Colossenses — NTLH",
+   "fim": "2026-11-05 17:15:27",
+   "segundos": 5.7,
+   "videos": 1,
+   "palavras": 2603,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15634,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -2675,13 +2690,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 320,
-  "tag": "[BIB-0320]",
-  "titulo": "Filipenses — NTLH",
+  "msg_id": 321,
+  "tag": "[BIB-0321]",
+  "titulo": "Colossenses — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:15:05",
+  "inicio": "2026-11-05 17:15:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

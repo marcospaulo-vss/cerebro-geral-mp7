@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Gálatas](55-galatas.md) | Nova Jerusalém | 29:11 | 3.872 | Legenda automática do YouTube (pt-orig) |
 | [Efésios](56-efesios.md) | Nova Jerusalém | 28:27 | 3.864 | Legenda automática do YouTube (pt-orig) |
 | [Filipenses](57-filipenses.md) | Nova Jerusalém | 19:45 | 2.712 | Legenda automática do YouTube (pt-orig) |
-| Colossenses | Nova Jerusalém | 19:45 | na fila | |
+| [Colossenses](58-colossenses.md) | Nova Jerusalém | 19:45 | 2.603 | Legenda automática do YouTube (pt-orig) |
 | 1 Tessalonicenses | Nova Jerusalém | 16:44 | na fila | |
 | 2 Tessalonicenses | Nova Jerusalém | 09:02 | na fila | |
 | 1 Timóteo | Nova Jerusalém | 21:24 | na fila | |
