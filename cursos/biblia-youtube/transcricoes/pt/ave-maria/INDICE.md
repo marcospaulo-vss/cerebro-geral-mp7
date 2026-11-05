@@ -42,7 +42,7 @@ atualizado: 2026-11-05
 | [Daniel](34-daniel.md) | Bíblia Católica Online | 1:34:32 | 13.149 | Legenda manual do YouTube (pt-BR) |
 | [Oseias](35-oseias.md) | Bíblia Católica Online | 30:54 | 4.188 | Legenda manual do YouTube (pt-BR) |
 | [Joel](36-joel.md) | Bíblia Católica Online | 12:45 | 1.635 | Legenda automática do YouTube (pt-orig) |
-| Amós | Bíblia Católica Online | 25:45 | na fila | |
+| [Amós](37-amos.md) | Bíblia Católica Online | 25:45 | 3.580 | Legenda manual do YouTube (pt-BR) |
 | Obadias | Bíblia Católica Online | 04:34 | na fila | |
 | Jonas | Bíblia Católica Online | 09:01 | na fila | |
 | Miqueias | Bíblia Católica Online | 19:17 | na fila | |
