@@ -183,7 +183,8 @@
   319,
   320,
   321,
-  322
+  322,
+  323
  ],
  "historico": [
   {
@@ -2690,6 +2691,20 @@
    "bytes_texto": 14076,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/59-1-tessalonicenses.md",
+   "commit": "36c4ffc2"
+  },
+  {
+   "id": 323,
+   "tag": "[BIB-0323]",
+   "titulo": "2 Tessalonicenses — NTLH",
+   "fim": "2026-11-05 17:15:59",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1238,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8016,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -2705,13 +2720,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 322,
-  "tag": "[BIB-0322]",
-  "titulo": "1 Tessalonicenses — NTLH",
+  "msg_id": 323,
+  "tag": "[BIB-0323]",
+  "titulo": "2 Tessalonicenses — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:15:38",
+  "inicio": "2026-11-05 17:15:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
