@@ -640,7 +640,8 @@
   984,
   985,
   986,
-  987
+  987,
+  988
  ],
  "historico": [
   {
@@ -9545,6 +9546,20 @@
    "bytes_texto": 3897,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/64-filemom.md",
+   "commit": "bc316176"
+  },
+  {
+   "id": 988,
+   "tag": "[BIB-0988]",
+   "titulo": "Hebreus — Cid Moreira",
+   "fim": "2026-11-05 20:12:18",
+   "segundos": 101.5,
+   "videos": 13,
+   "palavras": 8071,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 49303,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -9604,13 +9619,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 987,
-  "tag": "[BIB-0987]",
-  "titulo": "Filemom — Cid Moreira",
+  "msg_id": 988,
+  "tag": "[BIB-0988]",
+  "titulo": "Hebreus — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:10:22",
+  "inicio": "2026-11-05 20:10:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

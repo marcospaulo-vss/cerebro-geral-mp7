@@ -66,7 +66,7 @@ atualizado: 2026-11-05
 | [2 Timóteo](62-2-timoteo.md) | Holy Bible | 21:30 | 1.978 | Legenda automática do YouTube (pt-orig) |
 | [Tito](63-tito.md) | Holy Bible | 11:47 | 1.209 | Legenda automática do YouTube (pt-orig) |
 | [Filemom](64-filemom.md) | Holy Bible | 05:21 | 581 | Legenda automática do YouTube (pt-orig) |
-| Hebreus | Holy Bible | 1:20:02 | na fila | |
+| [Hebreus](65-hebreus.md) | Holy Bible | 1:20:02 | 8.071 | Legenda automática do YouTube (pt-orig) |
 | Tiago | Holy Bible | 25:15 | na fila | |
 | 1 Pedro | Holy Bible | 30:49 | na fila | |
 | 2 Pedro | Holy Bible | 17:21 | na fila | |
