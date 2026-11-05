@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | Evangelho Eterno | 4:14:31 | 32.632 | Legenda automática do YouTube (pt-orig) |
 | [Êxodo](02-exodo.md) | Evangelho Eterno | 4:14:31 | 27.818 | Legenda automática do YouTube (pt-orig) |
 | [Levítico](03-levitico.md) | Evangelho Eterno | 2:54:02 | 20.559 | Legenda automática do YouTube (pt-orig) |
-| Números | Evangelho Eterno | 4:05:32 | na fila | |
+| [Números](04-numeros.md) | Evangelho Eterno | 4:05:32 | 27.405 | Legenda automática do YouTube (pt-orig) |
 | Deuteronômio | Evangelho Eterno | 3:19:10 | na fila | |
 | Josué | Evangelho Eterno | 2:16:28 | na fila | |
 | Juízes | Evangelho Eterno | 2:11:35 | na fila | |
