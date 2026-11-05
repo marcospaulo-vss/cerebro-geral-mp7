@@ -624,7 +624,8 @@
   967,
   968,
   969,
-  971
+  971,
+  972
  ],
  "historico": [
   {
@@ -9305,6 +9306,20 @@
    "bytes_texto": 84908,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/48-marcos.md",
+   "commit": "362fd7fb"
+  },
+  {
+   "id": 972,
+   "tag": "[BIB-0972]",
+   "titulo": "Lucas — Cid Moreira",
+   "fim": "2026-11-05 19:52:25",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 24257,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 143417,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/49-lucas.md",
    "commit": ""
   }
  ],
@@ -9364,13 +9379,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 971,
-  "tag": "[BIB-0971]",
-  "titulo": "Marcos — Cid Moreira",
+  "msg_id": 972,
+  "tag": "[BIB-0972]",
+  "titulo": "Lucas — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:52:04",
+  "inicio": "2026-11-05 19:52:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
