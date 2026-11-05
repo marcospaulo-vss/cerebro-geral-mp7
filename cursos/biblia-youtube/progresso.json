@@ -103,7 +103,8 @@
   701,
   702,
   703,
-  704
+  704,
+  705
  ],
  "historico": [
   {
@@ -1490,6 +1491,20 @@
    "bytes_texto": 6185,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/44-ageu.md",
+   "commit": "e15fc2a"
+  },
+  {
+   "id": 705,
+   "tag": "[BIB-0705]",
+   "titulo": "Zacarias — NKJV",
+   "fim": "2026-11-05 16:52:35",
+   "segundos": 7.4,
+   "videos": 1,
+   "palavras": 6156,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 32519,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -1504,13 +1519,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 704,
-  "tag": "[BIB-0704]",
-  "titulo": "Ageu — NKJV",
+  "msg_id": 705,
+  "tag": "[BIB-0705]",
+  "titulo": "Zacarias — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:52:06",
+  "inicio": "2026-11-05 16:52:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

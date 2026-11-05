@@ -45,7 +45,7 @@ atualizado: 2026-11-05
 | [Habacuque](42-habacuque.md) | The Bible-smith Project | 07:52 | 1.400 | Legenda automática do YouTube (en-orig) |
 | [Sofonias](43-sofonias.md) | The Bible-smith Project | 08:31 | 1.571 | Legenda automática do YouTube (en-orig) |
 | [Ageu](44-ageu.md) | The Bible-smith Project | 05:35 | 1.086 | Legenda automática do YouTube (en-orig) |
-| Zacarias | The Bible-smith Project | 31:38 | na fila | |
+| [Zacarias](45-zacarias.md) | The Bible-smith Project | 31:38 | 6.156 | Legenda automática do YouTube (en-orig) |
 | Malaquias | The Bible-smith Project | 09:19 | na fila | |
 | Mateus | The Bible-smith Project | 2:50:00 | na fila | |
 | Marcos | The Bible-smith Project | 1:43:15 | na fila | |
