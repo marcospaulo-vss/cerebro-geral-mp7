@@ -491,7 +491,8 @@
   903,
   904,
   905,
-  906
+  906,
+  907
  ],
  "historico": [
   {
@@ -7310,6 +7311,20 @@
    "bytes_texto": 134927,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/49-lucas.md",
+   "commit": "d33c2f4c"
+  },
+  {
+   "id": 907,
+   "tag": "[BIB-0907]",
+   "titulo": "João — RVR1960",
+   "fim": "2026-11-05 18:47:20",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 17410,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 100787,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/50-joao.md",
    "commit": ""
   }
  ],
@@ -7336,13 +7351,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 906,
-  "tag": "[BIB-0906]",
-  "titulo": "Lucas — RVR1960",
+  "msg_id": 907,
+  "tag": "[BIB-0907]",
+  "titulo": "João — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:46:59",
+  "inicio": "2026-11-05 18:47:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
