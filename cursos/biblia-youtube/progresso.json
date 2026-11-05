@@ -501,7 +501,8 @@
   913,
   914,
   915,
-  916
+  916,
+  917
  ],
  "historico": [
   {
@@ -7460,6 +7461,20 @@
    "bytes_texto": 11844,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/59-1-tessalonicenses.md",
+   "commit": "b4fd445a"
+  },
+  {
+   "id": 917,
+   "tag": "[BIB-0917]",
+   "titulo": "2 Tessalonicenses — RVR1960",
+   "fim": "2026-11-05 18:50:17",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 1000,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 6721,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -7486,13 +7501,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 916,
-  "tag": "[BIB-0916]",
-  "titulo": "1 Tessalonicenses — RVR1960",
+  "msg_id": 917,
+  "tag": "[BIB-0917]",
+  "titulo": "2 Tessalonicenses — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:49:37",
+  "inicio": "2026-11-05 18:50:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
