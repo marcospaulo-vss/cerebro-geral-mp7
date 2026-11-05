@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Jeremias](30-jeremias.md) | Bíblia Falada Fiel ACF | 4:14:13 | 38.080 | Legenda automática do YouTube (pt-orig) |
 | [Lamentações](31-lamentacoes.md) | Bíblia Falada Fiel ACF | 21:25 | 3.066 | Legenda automática do YouTube (pt-orig) |
 | [Ezequiel](33-ezequiel.md) | Bíblia Falada Fiel ACF | 3:48:16 | 35.011 | Legenda automática do YouTube (pt-orig) |
-| Daniel | Bíblia Falada Fiel ACF | 1:10:10 | na fila | |
+| [Daniel](34-daniel.md) | Bíblia Falada Fiel ACF | 1:10:10 | 10.642 | Legenda automática do YouTube (pt-orig) |
 | Oseias | Bíblia Falada Fiel ACF | 31:46 | na fila | |
 | Joel | Bíblia Falada Fiel ACF | 12:07 | na fila | |
 | Amós | Bíblia Falada Fiel ACF | 24:48 | na fila | |
