@@ -671,7 +671,8 @@
   354,
   357,
   358,
-  359
+  359,
+  360
  ],
  "historico": [
   {
@@ -10010,6 +10011,20 @@
    "bytes_texto": 206532,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/30-jeremias.md",
+   "commit": "eb158508"
+  },
+  {
+   "id": 360,
+   "tag": "[BIB-0360]",
+   "titulo": "Lamentações — NVT",
+   "fim": "2026-11-05 20:33:47",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2931,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18559,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -10112,13 +10127,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 359,
-  "tag": "[BIB-0359]",
-  "titulo": "Jeremias — NVT",
+  "msg_id": 360,
+  "tag": "[BIB-0360]",
+  "titulo": "Lamentações — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:33:26",
+  "inicio": "2026-11-05 20:33:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -33,7 +33,7 @@ atualizado: 2026-11-05
 | [Cânticos](26-cantares.md) | Evangelho Eterno | 23:07 | 2.436 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Evangelho Eterno | 4:24:27 | 30.586 | Legenda automática do YouTube (pt-orig) |
 | [Jeremias](30-jeremias.md) | Evangelho Eterno | 5:01:47 | 33.799 | Legenda automática do YouTube (pt-orig) |
-| Lamentações | Evangelho Eterno | 25:32 | na fila | |
+| [Lamentações](31-lamentacoes.md) | Evangelho Eterno | 25:32 | 2.931 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Wesley Moura | 3:56:42 | na fila | |
 | Daniel | Evangelho Eterno | 1:19:51 | na fila | |
 | Oseias | Evangelho Eterno | 41:35 | na fila | |
