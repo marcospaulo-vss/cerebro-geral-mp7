@@ -41,7 +41,8 @@
   834,
   835,
   836,
-  837
+  837,
+  838
  ],
  "historico": [
   {
@@ -560,6 +561,20 @@
    "bytes_texto": 31386,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/45-zacarias.md",
+   "commit": "9949ca4"
+  },
+  {
+   "id": 838,
+   "tag": "[BIB-0838]",
+   "titulo": "Malaquias — NIV",
+   "fim": "2026-11-05 16:33:30",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 1688,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 9756,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -573,13 +588,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 837,
-  "tag": "[BIB-0837]",
-  "titulo": "Zacarias — NIV",
+  "msg_id": 838,
+  "tag": "[BIB-0838]",
+  "titulo": "Malaquias — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:33:08",
+  "inicio": "2026-11-05 16:33:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

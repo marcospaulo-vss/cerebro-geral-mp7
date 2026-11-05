@@ -1,0 +1,48 @@
+---
+tipo: transcricao
+atualizado: 2026-11-05
+versao: "NIV — New International Version (David Suchet)"
+lingua: en
+livro: "Malaquias"
+ordem: 46
+canal: "Fruit Tree"
+videos: 1
+duracao: 11:57
+palavras: 1688
+capitulos_marcados: 4 de 4
+origem: "Legenda automática do YouTube (en-orig)"
+---
+
+# Malaquias · NIV — New International Version (David Suchet)
+
+> Transcrição da fala do vídeo (Legenda automática do YouTube (en-orig)), canal Fruit Tree. Tem erros de reconhecimento e não tem numeração de versículos: não use como texto de referência.
+
+[ver vídeo](https://www.youtube.com/watch?v=ropkTg3fKVE)
+
+## Capítulo 1
+
+**[00:00](https://youtu.be/ropkTg3fKVE?t=0)** the book of malachi malachi chapter 1 a prophecy the word of the lord to israel through malachi i have loved you says the lord but you ask how have you loved us was not esau jacob's brother declares the lord yet i have loved jacob but esau i have hated and i have turned his hill country into a wasteland and left his inheritance to the desert jackals edom may say though we have been crushed we will rebuild the ruins but this is what the lord almighty says they may build but i will demolish they will be called the wicked land a people always under the wrath of the lord you will see it with your own eyes and say great is the lord even beyond the borders of israel a son honors his father and a slave his master if i am a father where is the honor due to me if i am a master where is the respect due to me says the lord almighty
+
+**[01:21](https://youtu.be/ropkTg3fKVE?t=81)** it is you priests who show contempt for my name but you ask how have we shown contempt for your name by offering defiled food on my altar but you ask how have we defiled you by saying that the lord's table is contemptible when you offer blind animals for sacrifice is that not wrong when you sacrifice lame or diseased animals is that not wrong try offering them to your governor would he be pleased with you would he accept you says the lord almighty now plead with god to be gracious to us with such offerings from your hands will he accept you says the lord almighty oh that one of you would shut the temple doors so that you would not light useless fires on my altar i am not pleased with you says the lord almighty and i will accept no offering from your hands my name will be great among the nations from where the sun rises to where it sets in every place incense and pure offerings will be brought to me because my name will be great among the
+
+**[02:39](https://youtu.be/ropkTg3fKVE?t=159)** nations says the lord almighty but you profane it by saying the lord's table is defiled and its food is contemptible and you say what a burden and you sniff at it contemptuously says the lord almighty when you bring injured lame or diseased animals and offer them as sacrifices should i accept them from your hands says the lord cursed is the cheat who has an acceptable male in his flock and vows to give it but then sacrifices a blemished animal to the lord for i am a great king says the lord almighty
+
+## Capítulo 2
+
+**[03:25](https://youtu.be/ropkTg3fKVE?t=205)** and my name is to be feared among the nations malachi chapter 2 and now you priests this warning is for you if you do not listen if you do not resolve to honor my name says the lord almighty i will send a curse on you and i will curse your blessings yes i have already cursed them because you have not resolved to honor me because of you i will rebuke your descendants i will smear on your faces that dung from your festival sacrifices and you will be carried off with it and you will know that i have sent you this warning so that my covenant with levi may continue says the lord almighty my covenant was with him a covenant of life and peace and i gave them to him this called for reverence and he revered me and stood in or of my name true instruction was in his mouth and nothing false was found on his lips he walked with me in peace and uprightness and turned many from sin for the lips of a priest ought to preserve knowledge because he is the messenger of the lord
+
+**[04:43](https://youtu.be/ropkTg3fKVE?t=283)** almighty and people seek instruction from his mouth but you have turned from the way and by your teaching have caused many to stumble you have violated the covenant with levi says the lord almighty so i have caused you to be despised and humiliated before all the people because you have not followed my ways but have shown partiality in matters of the law do we not all have one father did not one god create us why do we profane the covenant of our ancestors by being unfaithful to one another judah has been unfaithful a detestable thing has been committed in israel and in jerusalem judah has desecrated the sanctuary the lord loves by marrying women who worship a foreign god as for the man who does this whoever he may be may the lord remove him from the tents of jacob even though he brings an offering to the lord almighty another thing you do you flood the lord's altar with tears you weep and wail because he no longer looks with favor on your offerings or accepts them with pleasure from your hands you ask why it is because the lord is the witness between you
+
+**[06:03](https://youtu.be/ropkTg3fKVE?t=363)** and the wife of your youth you have been unfaithful to her though she is your partner the wife of your marriage covenant has not the one god made you you belong to him in body and spirit and what does the one god seek godly offspring so be on your guard and do not be unfaithful to the wife of your youth the man who hates and divorces his wife says the lord the god of israel does violence to the one he should protect says the lord almighty so be on your guard and do not be unfaithful you have weary the lord with your words how have we worried him you ask by saying all who do evil are good in the eyes of the lord and he is pleased with them or where is
+
+## Capítulo 3
+
+**[06:58](https://youtu.be/ropkTg3fKVE?t=418)** the god of justice malachi chapter 3 i will send my messenger who will prepare the way before me then suddenly the lord you are seeking will come to his temple the messenger of the covenant whom you desire will come says the lord almighty but who can endure the day of his coming who can stand when he appears for he will be like a refiner's fire or a launderer's soap he will sit as a refiner and purifier of silver he will purify the levites and refine them like gold and silver then the lord will have men who will bring offerings in righteousness and the offerings of judah and jerusalem will be acceptable to the lord as in days gone by as in former years so i will come to put you on trial i will be quick to testify against sorcerers adulterers and perjurers against those who defraud labourers of their wages who oppress the widows and the fatherless and deprive the foreigners among you of justice but do not fear me says the lord almighty
+
+**[08:15](https://youtu.be/ropkTg3fKVE?t=495)** i the lord do not change so you the descendants of jacob are not destroyed ever since the time of your ancestors you have turned away from my decrees and have not kept them return to me and i will return to you says the lord almighty but you ask how are we to return will a mere mortal rob god yet you rob me but you ask how are we robbing you in tithes and offerings you are under a curse your whole nation because you are robbing me bring the whole tithe into the storehouse that there may be food in my house test me in this says the lord almighty and see if i will not throw open the floodgates of heaven and pour out so much blessing that there will not be room enough to store it i will prevent pests from devouring your crops and the vines in your fields will not drop their fruit before it is ripe says the lord almighty then all the nations will call you blessed for yours will be a delightful land says the lord almighty
+
+**[09:35](https://youtu.be/ropkTg3fKVE?t=575)** you have spoken arrogantly against me says the lord yet you ask what have we said against you you have said it is futile to serve god what do we gain by carrying out his requirements and going about like mourners before the lord almighty but now we call the arrogant blessed certainly evildoers prosper and even when they put god to the test they get away with it then those who feared the lord talked with each other and the lord listened and heard the scroll of remembrance was written in his presence concerning those who feared the lord and honored his name on the day when i act says the lord almighty they will be my treasured possession i will spare them just as a father has compassion and spares his son who serves him and you will again see the distinction between the righteous and the wicked between those who serve god and those
+
+## Capítulo 4
+
+**[10:39](https://youtu.be/ropkTg3fKVE?t=639)** who do not malachi chapter 4 surely the day is coming it will burn like a furnace all the arrogant and every evildoer will be stubble and that day that is coming will set them on fire says the lord almighty not a root or a branch will be left to them but for you who revere my name the sun of righteousness will rise with healing in its rays and you will go out and frolic like well-fed calves then you will trample on the wicked they will be ashes under the soles of your feet on the day when i act says the lord almighty remember the law of my servant moses the decrees and laws i gave him at horeb for all israel see i will send the prophet elijah to you before that great and dreadful day of the lord comes he will turn the hearts of the parents to their children and the hearts of the children to their parents or else i will come and strike the land with total destruction
