@@ -67,7 +67,7 @@ atualizado: 2026-11-05
 | [Filemom](64-filemom.md) | The Bible-smith Project | 03:27 | 450 | Legenda automática do YouTube (en-orig) |
 | [Hebreus](65-hebreus.md) | The Bible-smith Project | 53:09 | 6.836 | Legenda automática do YouTube (en-orig) |
 | [Tiago](66-tiago.md) | The Bible-smith Project | 16:01 | 2.719 | Legenda automática do YouTube (en-orig) |
-| 1 Pedro | The Bible-smith Project | 16:58 | na fila | |
+| [1 Pedro](67-1-pedro.md) | The Bible-smith Project | 16:58 | 2.422 | Legenda automática do YouTube (en-orig) |
 | 2 Pedro | The Bible-smith Project | 10:57 | na fila | |
 | 1 João | The Bible-smith Project | 17:06 | na fila | |
 | 2 João | The Bible-smith Project | 02:11 | na fila | |

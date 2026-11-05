@@ -125,7 +125,8 @@
   723,
   724,
   725,
-  726
+  726,
+  727
  ],
  "historico": [
   {
@@ -1820,6 +1821,20 @@
    "bytes_texto": 15001,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/66-tiago.md",
+   "commit": "187ba62"
+  },
+  {
+   "id": 727,
+   "tag": "[BIB-0727]",
+   "titulo": "1 Pedro — NKJV",
+   "fim": "2026-11-05 16:59:18",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 2422,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 14048,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -1834,13 +1849,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 726,
-  "tag": "[BIB-0726]",
-  "titulo": "Tiago — NKJV",
+  "msg_id": 727,
+  "tag": "[BIB-0727]",
+  "titulo": "1 Pedro — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:58:57",
+  "inicio": "2026-11-05 16:59:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
