@@ -135,7 +135,8 @@
   733,
   271,
   272,
-  273
+  273,
+  274
  ],
  "historico": [
   {
@@ -1970,6 +1971,20 @@
    "bytes_texto": 128107,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/03-levitico.md",
+   "commit": "92926fa"
+  },
+  {
+   "id": 274,
+   "tag": "[BIB-0274]",
+   "titulo": "Números — NTLH",
+   "fim": "2026-11-05 17:02:10",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 26749,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 154727,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/04-numeros.md",
    "commit": ""
   }
  ],
@@ -1984,13 +1999,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 273,
-  "tag": "[BIB-0273]",
-  "titulo": "Levítico — NTLH",
+  "msg_id": 274,
+  "tag": "[BIB-0274]",
+  "titulo": "Números — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:01:47",
+  "inicio": "2026-11-05 17:02:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
