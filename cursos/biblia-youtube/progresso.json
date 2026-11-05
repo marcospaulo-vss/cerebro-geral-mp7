@@ -439,7 +439,8 @@
   53,
   54,
   55,
-  56
+  56,
+  57
  ],
  "historico": [
   {
@@ -6530,6 +6531,20 @@
    "bytes_texto": 6334,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/63-tito.md",
+   "commit": "4ad386e2"
+  },
+  {
+   "id": 57,
+   "tag": "[BIB-0057]",
+   "titulo": "Filemom — NVI",
+   "fim": "2026-11-05 18:33:13",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 419,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 3081,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/64-filemom.md",
    "commit": ""
   }
  ],
@@ -6556,13 +6571,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 56,
-  "tag": "[BIB-0056]",
-  "titulo": "Tito — NVI",
+  "msg_id": 57,
+  "tag": "[BIB-0057]",
+  "titulo": "Filemom — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:32:53",
+  "inicio": "2026-11-05 18:33:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
