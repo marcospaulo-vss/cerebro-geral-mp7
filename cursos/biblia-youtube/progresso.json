@@ -581,7 +581,8 @@
   599,
   600,
   601,
-  602
+  602,
+  67
  ],
  "historico": [
   {
@@ -8660,6 +8661,20 @@
    "bytes_texto": 59033,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/73-apocalipse.md",
+   "commit": "f75372f3"
+  },
+  {
+   "id": 67,
+   "tag": "[BIB-0067]",
+   "titulo": "Gênesis — NAA",
+   "fim": "2026-11-05 19:22:18",
+   "segundos": 423.2,
+   "videos": 50,
+   "palavras": 35019,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 200731,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/01-genesis.md",
    "commit": ""
   }
  ],
@@ -8689,13 +8704,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 602,
-  "tag": "[BIB-0602]",
-  "titulo": "Apocalipse — Ave Maria (católica)",
-  "modulo": "pt/ave-maria",
-  "submodulo": "Bíblia Católica Online",
+  "msg_id": 67,
+  "tag": "[BIB-0067]",
+  "titulo": "Gênesis — NAA",
+  "modulo": "pt/naa",
+  "submodulo": "Bíblia em Audio",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:14:55",
+  "inicio": "2026-11-05 19:15:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
