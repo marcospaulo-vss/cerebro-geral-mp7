@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | Audio Bible Channel | 2:44:39 | 28.415 | Legenda automática do YouTube (en-orig) |
 | [Josué](06-josue.md) | Audio Bible Channel | 1:55:04 | 18.866 | Legenda automática do YouTube (en-orig) |
 | [Juízes](07-juizes.md) | Audio Bible Channel | 1:43:35 | 19.057 | Legenda automática do YouTube (en-orig) |
-| Rute | Audio Bible Channel | 14:14 | na fila | |
+| [Rute](08-rute.md) | Audio Bible Channel | 14:14 | 2.558 | Legenda automática do YouTube (en-orig) |
 | 1 Samuel | Audio Bible Channel | 2:15:36 | na fila | |
 | 2 Samuel | Audio Bible Channel | 1:55:18 | na fila | |
 | 1 Reis | Audio Bible Channel | 2:36:23 | na fila | |

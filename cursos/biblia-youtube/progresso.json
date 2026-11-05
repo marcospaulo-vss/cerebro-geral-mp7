@@ -324,7 +324,8 @@
   606,
   607,
   608,
-  609
+  609,
+  610
  ],
  "historico": [
   {
@@ -4805,6 +4806,20 @@
    "bytes_texto": 101082,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/07-juizes.md",
+   "commit": "b4916550"
+  },
+  {
+   "id": 610,
+   "tag": "[BIB-0610]",
+   "titulo": "Rute — KJV",
+   "fim": "2026-11-05 18:01:22",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 2558,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13846,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/08-rute.md",
    "commit": ""
   }
  ],
@@ -4831,13 +4846,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 609,
-  "tag": "[BIB-0609]",
-  "titulo": "Juízes — KJV",
+  "msg_id": 610,
+  "tag": "[BIB-0610]",
+  "titulo": "Rute — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:01:00",
+  "inicio": "2026-11-05 18:01:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
