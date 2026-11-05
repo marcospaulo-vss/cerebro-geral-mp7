@@ -48,7 +48,7 @@ atualizado: 2026-11-05
 | [Zacarias](45-zacarias.md) | The Bible-smith Project | 31:38 | 6.156 | Legenda automática do YouTube (en-orig) |
 | [Malaquias](46-malaquias.md) | The Bible-smith Project | 09:19 | 1.765 | Legenda automática do YouTube (en-orig) |
 | [Mateus](47-mateus.md) | The Bible-smith Project | 2:50:00 | 22.307 | Legenda automática do YouTube (en-orig) |
-| Marcos | The Bible-smith Project | 1:43:15 | na fila | |
+| [Marcos](48-marcos.md) | The Bible-smith Project | 1:43:15 | 14.112 | Legenda automática do YouTube (en-orig) |
 | Lucas | The Bible-smith Project | 2:54:40 | na fila | |
 | João | The Bible-smith Project | 2:14:11 | na fila | |
 | Atos | The Bible-smith Project | 2:47:49 | na fila | |
