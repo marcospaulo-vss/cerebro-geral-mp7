@@ -31,7 +31,7 @@ atualizado: 2026-11-05
 | [Jó](22-jo.md) | Bíblia Católica Online | 1:54:44 | 15.558 | Legenda manual do YouTube (pt-BR) |
 | [Salmos](23-salmos.md) | Bíblia Católica Online | 4:36:48 | 39.190 | Legenda automática do YouTube (pt-orig) |
 | [Provérbios](24-proverbios.md) | Bíblia Católica Online | 1:34:12 | 13.487 | Legenda manual do YouTube (pt-BR) |
-| Eclesiastes | Bíblia Católica Online | 35:11 | na fila | |
+| [Eclesiastes](25-eclesiastes.md) | Bíblia Católica Online | 35:11 | 5.033 | Legenda manual do YouTube (pt-BR) |
 | Cânticos | Bíblia Católica Online | 18:17 | na fila | |
 | Sabedoria | Bíblia Católica Online | 1:06:22 | na fila | |
 | Eclesiástico | Bíblia Católica Online | 3:14:37 | na fila | |
