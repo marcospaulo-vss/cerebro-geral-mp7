@@ -104,7 +104,8 @@
   702,
   703,
   704,
-  705
+  705,
+  706
  ],
  "historico": [
   {
@@ -1505,6 +1506,20 @@
    "bytes_texto": 32519,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/45-zacarias.md",
+   "commit": "2e4e575"
+  },
+  {
+   "id": 706,
+   "tag": "[BIB-0706]",
+   "titulo": "Malaquias — NKJV",
+   "fim": "2026-11-05 16:52:54",
+   "segundos": 6.9,
+   "videos": 1,
+   "palavras": 1765,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 9836,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -1519,13 +1534,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 705,
-  "tag": "[BIB-0705]",
-  "titulo": "Zacarias — NKJV",
+  "msg_id": 706,
+  "tag": "[BIB-0706]",
+  "titulo": "Malaquias — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:52:28",
+  "inicio": "2026-11-05 16:52:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
