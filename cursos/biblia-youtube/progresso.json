@@ -633,7 +633,8 @@
   977,
   978,
   979,
-  980
+  980,
+  981
  ],
  "historico": [
   {
@@ -9440,6 +9441,20 @@
    "bytes_texto": 16157,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/57-filipenses.md",
+   "commit": "404f0fae"
+  },
+  {
+   "id": 981,
+   "tag": "[BIB-0981]",
+   "titulo": "Colossenses — Cid Moreira",
+   "fim": "2026-11-05 20:06:34",
+   "segundos": 30.8,
+   "videos": 4,
+   "palavras": 2524,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15857,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -9499,13 +9514,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 980,
-  "tag": "[BIB-0980]",
-  "titulo": "Filipenses — Cid Moreira",
+  "msg_id": 981,
+  "tag": "[BIB-0981]",
+  "titulo": "Colossenses — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:05:15",
+  "inicio": "2026-11-05 20:06:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
