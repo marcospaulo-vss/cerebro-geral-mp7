@@ -245,7 +245,8 @@
   250,
   251,
   252,
-  253
+  253,
+  254
  ],
  "historico": [
   {
@@ -3620,6 +3621,20 @@
    "bytes_texto": 16686,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/56-efesios.md",
+   "commit": "919a7308"
+  },
+  {
+   "id": 254,
+   "tag": "[BIB-0254]",
+   "titulo": "Filipenses — ACF",
+   "fim": "2026-11-05 17:34:47",
+   "segundos": 14.3,
+   "videos": 1,
+   "palavras": 1937,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11896,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -3635,13 +3650,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 253,
-  "tag": "[BIB-0253]",
-  "titulo": "Efésios — ACF",
+  "msg_id": 254,
+  "tag": "[BIB-0254]",
+  "titulo": "Filipenses — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:34:12",
+  "inicio": "2026-11-05 17:34:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
