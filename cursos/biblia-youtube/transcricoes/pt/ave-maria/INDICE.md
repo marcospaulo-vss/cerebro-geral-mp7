@@ -13,7 +13,7 @@ atualizado: 2026-11-05
 | [Êxodo](02-exodo.md) | Bíblia Católica Online | 3:07:02 | 23.830 | Legenda automática do YouTube (pt-orig) |
 | [Levítico](03-levitico.md) | Bíblia Católica Online | 2:11:02 | 17.944 | Legenda automática do YouTube (pt-orig) |
 | [Números](04-numeros.md) | Bíblia Católica Online | 3:04:08 | 22.162 | Legenda automática do YouTube (pt-orig) |
-| Deuteronômio | Bíblia Católica Online | 2:37:18 | na fila | |
+| [Deuteronômio](05-deuteronomio.md) | Bíblia Católica Online | 2:37:18 | 20.984 | Legenda automática do YouTube (pt-orig) |
 | Josué | Bíblia Católica Online | 1:48:01 | na fila | |
 | Juízes | Bíblia Católica Online | 1:50:56 | na fila | |
 | Rute | Bíblia Católica Online | 16:02 | na fila | |

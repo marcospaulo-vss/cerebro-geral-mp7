@@ -519,7 +519,8 @@
   534,
   535,
   536,
-  537
+  537,
+  538
  ],
  "historico": [
   {
@@ -7730,6 +7731,20 @@
    "bytes_texto": 134369,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/04-numeros.md",
+   "commit": "f738ebc5"
+  },
+  {
+   "id": 538,
+   "tag": "[BIB-0538]",
+   "titulo": "Deuteronômio — Ave Maria (católica)",
+   "fim": "2026-11-05 18:55:08",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 20984,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 123925,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -7756,13 +7771,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 537,
-  "tag": "[BIB-0537]",
-  "titulo": "Números — Ave Maria (católica)",
+  "msg_id": 538,
+  "tag": "[BIB-0538]",
+  "titulo": "Deuteronômio — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:54:37",
+  "inicio": "2026-11-05 18:55:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
