@@ -288,7 +288,8 @@
   435,
   436,
   437,
-  438
+  438,
+  439
  ],
  "historico": [
   {
@@ -4265,6 +4266,20 @@
    "bytes_texto": 12111,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/44-ageu.md",
+   "commit": "29535447"
+  },
+  {
+   "id": 439,
+   "tag": "[BIB-0439]",
+   "titulo": "Zacarias — BKJ",
+   "fim": "2026-11-05 17:51:36",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 7280,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 44363,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -4291,13 +4306,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 438,
-  "tag": "[BIB-0438]",
-  "titulo": "Ageu — BKJ",
+  "msg_id": 439,
+  "tag": "[BIB-0439]",
+  "titulo": "Zacarias — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:51:15",
+  "inicio": "2026-11-05 17:51:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

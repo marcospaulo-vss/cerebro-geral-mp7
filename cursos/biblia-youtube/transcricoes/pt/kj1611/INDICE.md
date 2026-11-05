@@ -46,7 +46,7 @@ atualizado: 2026-11-05
 | [Habacuque](42-habacuque.md) | Bíblia King James. Áudio | 19:03 | 2.359 | Legenda automática do YouTube (pt-orig) |
 | [Sofonias](43-sofonias.md) | Bíblia King James. Áudio | 19:07 | 2.363 | Legenda automática do YouTube (pt-orig) |
 | [Ageu](44-ageu.md) | Bíblia King James. Áudio | 16:06 | 1.913 | Legenda automática do YouTube (pt-orig) |
-| Zacarias | Bíblia King James, Áudio | 57:16 | na fila | |
+| [Zacarias](45-zacarias.md) | Bíblia King James. Áudio | 57:16 | 7.280 | Legenda automática do YouTube (pt-orig) |
 | Malaquias | Bíblia King James, Áudio | 25:13 | na fila | |
 | Mateus | Bíblia King James, Áudio | 2:57:47 | na fila | |
 | Marcos | Bíblia King James, Áudio | 1:55:11 | na fila | |
