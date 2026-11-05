@@ -22,7 +22,7 @@ atualizado: 2026-11-05
 | [1 Reis](11-1-reis.md) | Canal Cristiano Colombia | 2:08:59 | 22.534 | Legenda automática do YouTube (es-orig) |
 | [2 Reis](12-2-reis.md) | Canal Cristiano Colombia | 2:01:44 | 21.402 | Legenda automática do YouTube (es-orig) |
 | [1 Crônicas](13-1-cronicas.md) | Canal Cristiano Colombia | 1:54:32 | 18.273 | Legenda automática do YouTube (es-orig) |
-| 2 Crônicas | Canal Cristiano Colombia | 2:15:25 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | Canal Cristiano Colombia | 2:15:25 | 23.910 | Legenda automática do YouTube (es-orig) |
 | Esdras | Canal Cristiano Colombia | 40:43 | na fila | |
 | Neemias | Canal Cristiano Colombia | 57:01 | na fila | |
 | Ester | Canal Cristiano Colombia | 28:39 | na fila | |
