@@ -612,7 +612,8 @@
   953,
   955,
   957,
-  958
+  958,
+  959
  ],
  "historico": [
   {
@@ -9125,6 +9126,20 @@
    "bytes_texto": 32021,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/35-oseias.md",
+   "commit": "d9a2631d"
+  },
+  {
+   "id": 959,
+   "tag": "[BIB-0959]",
+   "titulo": "Joel — Cid Moreira",
+   "fim": "2026-11-05 19:49:10",
+   "segundos": 15.0,
+   "videos": 1,
+   "palavras": 1835,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11407,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/36-joel.md",
    "commit": ""
   }
  ],
@@ -9183,13 +9198,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 958,
-  "tag": "[BIB-0958]",
-  "titulo": "Oseias — Cid Moreira",
+  "msg_id": 959,
+  "tag": "[BIB-0959]",
+  "titulo": "Joel — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:48:40",
+  "inicio": "2026-11-05 19:48:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
