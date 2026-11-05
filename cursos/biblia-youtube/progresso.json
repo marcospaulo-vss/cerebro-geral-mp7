@@ -129,7 +129,8 @@
   727,
   728,
   729,
-  730
+  730,
+  731
  ],
  "historico": [
   {
@@ -1880,6 +1881,20 @@
    "bytes_texto": 2208,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/70-2-joao.md",
+   "commit": "463cbc3"
+  },
+  {
+   "id": 731,
+   "tag": "[BIB-0731]",
+   "titulo": "3 João — NKJV",
+   "fim": "2026-11-05 17:00:22",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 304,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 2218,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -1894,13 +1909,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 730,
-  "tag": "[BIB-0730]",
-  "titulo": "2 João — NKJV",
+  "msg_id": 731,
+  "tag": "[BIB-0731]",
+  "titulo": "3 João — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:00:02",
+  "inicio": "2026-11-05 17:00:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
