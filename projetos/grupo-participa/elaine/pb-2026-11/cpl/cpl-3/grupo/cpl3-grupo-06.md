@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CPL 3
 codigo: CPL3-GRUPO-06
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL3-GRUPO-06 · 20h40 · Sessão de Viabilidade aberta
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | logo depois do convite: aberta agora, condição de hoje |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | `pb_cpl3_carrinho_esp.jpg` [a gerar] |
-| Status | aguarda definição |
+| Status | revisão |
 
 > *A Sessão de Viabilidade está aberta* 🔓
 >

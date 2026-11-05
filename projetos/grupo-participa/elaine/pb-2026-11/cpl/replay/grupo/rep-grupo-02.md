@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: REPLAY
 codigo: REP-GRUPO-02
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # REP-GRUPO-02 · 18h30 · falta 1 hora para a reapresentação
@@ -15,12 +15,12 @@ status: aguarda definição
 | Hora | 18h30 |
 | Canal | Grupo |
 | Público | todos os grupos |
-| Ideia central | reapresentação da Aula 3 hoje, para quem não decidiu |
+| Ideia central | reapresentação da Transmissão 3 hoje, para quem não decidiu |
 | Botão / link | [LINK_REPLAY] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
-> Hoje, às 19h30, reapresentamos a *Aula 3*: *A ferramenta que protege o seu patrimônio de vez*.
+> Hoje, às 19h30, reapresentamos a *Transmissão 3*: *A ferramenta que protege o seu patrimônio de vez*.
 >
 > Para quem não conseguiu assistir ou quer rever com a família.
 >

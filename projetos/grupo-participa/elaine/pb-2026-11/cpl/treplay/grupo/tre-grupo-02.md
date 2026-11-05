@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: TREPLAY
 codigo: TRE-GRUPO-02
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # TRE-GRUPO-02 · 18h30 · falta 1 hora
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | último encontro em 1 hora |
 | Botão / link | [LINK_TREPLAY] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Falta 1 hora para o último encontro ⏳
 >

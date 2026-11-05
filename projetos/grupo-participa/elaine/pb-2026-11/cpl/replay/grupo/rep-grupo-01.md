@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: REPLAY
 codigo: REP-GRUPO-01
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # REP-GRUPO-01 · 13h · material: como conversar com quem decide
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | objeção nº 1: "preciso falar com o marido ou a esposa" |
 | Botão / link | material [PDF a definir] |
 | Arte | [PDF a receber] |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Muita gente nos escreveu ontem: "preciso conversar com o meu marido / a minha esposa antes de decidir". 💬
 >

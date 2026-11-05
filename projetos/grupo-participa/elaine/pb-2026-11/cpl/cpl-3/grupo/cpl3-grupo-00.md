@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CPL 3
 codigo: CPL3-GRUPO-00
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL3-GRUPO-00 · 07h · nome e descrição do grupo
@@ -18,18 +18,18 @@ status: para revisão
 | Ideia central | a programação dos 3 dias, com o de hoje em destaque |
 | Botão / link | — |
 | Arte | — |
-| Status | para revisão |
+| Status | revisão |
 
-**Nome do grupo:** PB · AULA 3 HOJE 19H30 [confirmar padrão de nome com o Victor Hugo]
+**Nome do grupo:** PB · TRANSMISSÃO 3 HOJE 19H30 [confirmar padrão de nome com o Victor Hugo]
 
 **Descrição:**
 
-> 🔴 *SEMINÁRIO PATRIMÔNIO BRASIL · AULA 3 HOJE, 11/11, ÀS 19H30 (BRASÍLIA)*
+> 🔴 *SEMINÁRIO PATRIMÔNIO BRASIL · TRANSMISSÃO 3 HOJE, 11/11, ÀS 19H30 (BRASÍLIA)*
 >
 > *Tema de hoje:* A ferramenta que protege o seu patrimônio de vez
 >
-> • Aula 1 · seg 09/11 · Será que a sua família precisa de estruturação patrimonial?
-> • Aula 2 · ter 10/11 · Como evitar o inventário e proteger o seu patrimônio?
-> • Aula 3 · qua 11/11 · A ferramenta que protege o seu patrimônio de vez
+> • Transmissão 1 · seg 09/11 · Será que a sua família precisa de estruturação patrimonial?
+> • Transmissão 2 · ter 10/11 · Como evitar o inventário e proteger o seu patrimônio?
+> • Transmissão 3 · qua 11/11 · A ferramenta que protege o seu patrimônio de vez
 >
-> O link de cada aula sai aqui. Desconfie de links com desconto: os números oficiais são os deste grupo.
+> O link de cada transmissão sai aqui. Desconfie de links com desconto: os números oficiais são os deste grupo.

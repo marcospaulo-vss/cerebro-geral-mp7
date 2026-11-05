@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: FECHAMENTO
 codigo: FEC-GRUPO-02
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # FEC-GRUPO-02 · 15h · Faltam [X] horas
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | escassez real: só hora e vagas verdadeiras |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Faltam [X] horas ⏳ [vagas reais, se houver número].
 >

@@ -2,7 +2,7 @@
 tipo: copy
 canal: grupo
 atualizado: 2026-11-04
-status: para o Marcos Paulo escolher
+status: revisão
 ---
 
 # Grupo Antecipação · foto, nome e descrição

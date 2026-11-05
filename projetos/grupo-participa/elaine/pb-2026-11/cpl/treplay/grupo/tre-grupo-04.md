@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: TREPLAY
 codigo: TRE-GRUPO-04
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # TRE-GRUPO-04 · 21h · as dúvidas de hoje
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | responder as objeções que apareceram no encontro |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > As 3 perguntas que mais apareceram hoje: 💬
 >

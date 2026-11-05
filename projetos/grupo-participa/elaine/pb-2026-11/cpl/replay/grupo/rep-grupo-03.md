@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: REPLAY
 codigo: REP-GRUPO-03
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # REP-GRUPO-03 · 19h30 · reapresentação no ar
@@ -18,9 +18,9 @@ status: aguarda definição
 | Ideia central | no ar agora |
 | Botão / link | [LINK_REPLAY] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
-> 🔴 A reapresentação da *Aula 3* está no ar.
+> 🔴 A reapresentação da *Transmissão 3* está no ar.
 >
 > 👉 [LINK_REPLAY]
 

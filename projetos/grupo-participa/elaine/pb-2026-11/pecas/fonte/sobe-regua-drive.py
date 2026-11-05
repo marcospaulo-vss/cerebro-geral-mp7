@@ -7,11 +7,8 @@ raiz, man, tmp = sys.argv[1:4]
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PONTE = os.path.normpath(os.path.join(AQUI, '../../../../../../automacao/planilha-local/planilha.py'))
 REGUA = '15LqpXTirD28921vzrYesiUtnC1qa2oLi'  # pasta "Régua de mensageria" do PB, dentro de 01.4 - DISPAROS
-ATUAL = 'MENSAGERIA COMPLETA · versão atual (28-10)'  # as pastas 01 a 04 de fora são a versão de 26/10 (os docs de lá não podem ser apagados pela ponte)
-PASTAS = {'AQUECIMENTO': '01 · Aquecimento', 'CONTAGEM': '01.1 · Contagem e ponte · 04 a 08-11', 'PONTE': '01.1 · Contagem e ponte · 04 a 08-11',
-          'CPL 1': '02 · CPL 1 · seg 09-11', 'CPL 2': '03 · CPL 2 · ter 10-11', 'CPL 3': '04 · CPL 3 · qua 11-11 · abertura do carrinho',
-          'REPLAY': '05 · Replay · qui 12-11', 'TREPLAY': '06 · Treplay · sex 13-11', 'CARRINHO': '07 · Carrinho e fechamento · 14 e 15-11',
-          'FECHAMENTO': '07 · Carrinho e fechamento · 14 e 15-11'}
+PASTAS = {'CPL 1': '03 · CPL 1 · seg 09-11', 'CPL 2': '04 · CPL 2 · ter 10-11', 'CPL 3': '05 · CPL 3 · qua 11-11 · abertura do carrinho',
+          'REPLAY': '06 · Replay · qui 12-11', 'TREPLAY': '07 · Treplay · sex 13-11', 'CARRINHO': '08 · Carrinho · sáb 14-11', 'FECHAMENTO': '09 · Fechamento · dom 15-11'}
 os.makedirs(tmp, exist_ok=True)
 def inline(s):
     s = H.escape(s, quote=False)
@@ -62,7 +59,7 @@ pastas = {}
 def pasta(fase, canal):
     k = (fase, canal)
     if k not in pastas:
-        mae = ponte('pasta', ponte('pasta', REGUA, ATUAL), PASTAS[fase])
+        mae = ponte('pasta', REGUA, PASTAS[fase])
         pastas[k] = ponte('pasta', mae, canal)
     return pastas[k]
 
@@ -74,10 +71,10 @@ if os.path.exists(arq):
 pecas = json.load(open(man))
 so = set(sys.argv[4:]) if len(sys.argv) > 4 else None
 for p in pecas:
-    if so and p['codigo'] not in so: continue
+    if p['fase'] == 'CONTAGEM' or (so and p['codigo'] not in so): continue
     md = p.get('corpo') or open(os.path.join(raiz, p['arquivo'])).read().split('---\n', 2)[2]
-    aviso = ('<p style="color:#BC3709"><b>Aguarda definição:</b> os trechos entre colchetes dependem de decisão ou link que ainda não existe.</p>'
-             if p['status'] == 'aguarda definição' else '')
+    aviso = ('<p style="color:#BC3709"><b>Em revisão:</b> os trechos entre colchetes dependem de decisão ou link que ainda não existe.</p>'
+             if '[' in open(os.path.join(raiz, p['arquivo'])).read().split('---\n', 2)[2] else '')
     html = f'<html><head><meta charset="utf-8"></head><body>{aviso}' + ''.join(corpo(md)) + f'<p style="color:#888">Fonte no repositório: {p["arquivo"]}</p></body></html>'
     f = os.path.join(tmp, p['codigo'] + '.html'); open(f, 'w').write(ent(html))
     r = ponte('doc_html', pasta(p['fase'], p['canal']), p['titulo'].replace('/', '-').replace('`', ''), f, '--substituir')

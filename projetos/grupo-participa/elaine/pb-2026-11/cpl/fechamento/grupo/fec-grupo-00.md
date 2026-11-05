@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: FECHAMENTO
 codigo: FEC-GRUPO-00
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # FEC-GRUPO-00 · 09h · nome e descrição: último dia
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | último dia, hora real do fim |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 **Nome do grupo:** PB · ÚLTIMO DIA [confirmar com o Victor Hugo]
 

@@ -3,11 +3,11 @@ tipo: copy
 canal: Grupo
 fase: CPL 3
 codigo: CPL3-GRUPO-03
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
-# CPL3-GRUPO-03 · 17h · prepare-se para a aula
+# CPL3-GRUPO-03 · 17h · prepare-se para a transmissão
 
 | | |
 |---|---|
@@ -18,13 +18,13 @@ status: para revisão
 | Ideia central | chame quem decide junto |
 | Botão / link | [LINK_CPL3] |
 | Arte | — |
-| Status | para revisão |
+| Status | revisão |
 
-> Faltam 2h30 para a *Aula 3* ⏰
+> Faltam 2h30 para a *Transmissão 3* ⏰
 >
-> Para aproveitar a aula de hoje:
+> Para aproveitar a transmissão de hoje:
 > ✅ assista de um lugar tranquilo, de preferência no computador ou na TV
 > ✅ tenha papel e caneta por perto
 > ✅ chame quem decide junto com você sobre o patrimônio da família: marido, esposa, filhos
 >
-> Link da aula: [LINK_CPL3]
+> Link da transmissão: [LINK_CPL3]

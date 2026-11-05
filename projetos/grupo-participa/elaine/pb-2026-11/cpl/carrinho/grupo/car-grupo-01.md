@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CARRINHO
 codigo: CAR-GRUPO-01
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CAR-GRUPO-01 · 10h · áudio para ouvir com a família
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | um áudio de 5 minutos para ouvir com quem decide junto |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | [ÁUDIO a gravar] |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Um áudio de 5 minutos para ouvir com quem decide junto com você 🎧
 >

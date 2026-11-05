@@ -3,8 +3,8 @@ tipo: copy
 canal: API
 fase: CPL 3
 codigo: CPL3-API-02
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL3-API-02 · 14h · o que vamos tratar hoje
@@ -19,14 +19,14 @@ status: para revisão
 | Ideia central | o sistema que protege o patrimônio da família, passo a passo; no fim, o convite para quem quiser aplicar |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_tema_esp.jpg` [a gerar] |
-| Status | para revisão |
+| Status | revisão |
 
 **Texto** ({{1}} nome · {{2}} o que vamos tratar):
 
-> Lembrete da sua inscrição: {{1}}, hoje às 19h30 (horário de Brasília) tem aula do Seminário Patrimônio Brasil. O que vamos tratar: {{2}}. Deixe o horário reservado. O acesso está no botão abaixo.
+> Lembrete da sua inscrição: {{1}}, hoje às 19h30 (horário de Brasília) tem transmissão do Seminário Patrimônio Brasil. O que vamos tratar: {{2}}. Deixe o horário reservado. O acesso está no botão abaixo.
 >
 > *Para parar de receber, aperte Sair*
 >
-> [Ver a aula de hoje] [Sair]
+> [Ver a transmissão] [Sair]
 
 **{{2}} hoje:** o sistema que protege o patrimônio da família, passo a passo; no fim, o convite para quem quiser aplicar.

@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: TREPLAY
 codigo: TRE-GRUPO-01
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # TRE-GRUPO-01 · 09h · hoje: estudo de caso
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | um caso de família, do começo ao fim, na sessão extra |
 | Botão / link | [LINK_TREPLAY] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Hoje, às 19h30, tem o último encontro do Seminário Patrimônio Brasil. 📂
 >

@@ -3,8 +3,8 @@ tipo: copy
 canal: API
 fase: CPL 3
 codigo: CPL3-API-01G
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL3-API-01G · 08h30 · é hoje · entrar no grupo
@@ -19,14 +19,14 @@ status: para revisão
 | Ideia central | o link sai pelo grupo: entre para receber |
 | Botão / link | https://sndflw.com/i/patrimonio-brasil · https://sndflw.com/i/leLpKuo5JJnax63biG07 |
 | Arte | `pb_cpl3_hoje_esp.jpg` [a gerar] |
-| Status | para revisão |
+| Status | revisão |
 
-**Texto** ({{1}} nome · {{2}} dia · {{3}} aula · botão: fim do link do grupo):
+**Texto** ({{1}} nome · {{2}} dia · {{3}} transmissão · botão: fim do link do grupo):
 
-> Lembrete da sua inscrição: {{1}}, hoje, {{2}}, às 19h30 (horário de Brasília), acontece a {{3}} do Seminário Patrimônio Brasil. O link da transmissão e os materiais de cada aula saem pelo grupo oficial no WhatsApp. Entre pelo botão abaixo para receber o acesso.
+> Lembrete da sua inscrição: {{1}}, hoje, {{2}}, às 19h30 (horário de Brasília), acontece a {{3}} do Seminário Patrimônio Brasil. O link da transmissão e os materiais de cada transmissão saem pelo grupo oficial no WhatsApp. Entre pelo botão abaixo para receber o acesso.
 >
 > *Para parar de receber, aperte Sair*
 >
 > [Entrar no grupo] [Sair]
 
-A partir das 14h, quem está fora do grupo também recebe o link da aula: no dia, o objetivo é a pessoa assistir.
+A partir das 14h, quem está fora do grupo também recebe o link da transmissão: no dia, o objetivo é a pessoa assistir.

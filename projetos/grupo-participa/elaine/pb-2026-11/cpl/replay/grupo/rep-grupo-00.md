@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: REPLAY
 codigo: REP-GRUPO-00
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # REP-GRUPO-00 · 09h · nome e descrição: Sessão de Viabilidade aberta
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | o grupo passa a ser o canal da Sessão de Viabilidade |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 **Nome do grupo:** PB · SESSÃO DE VIABILIDADE ABERTA [confirmar com o Victor Hugo]
 

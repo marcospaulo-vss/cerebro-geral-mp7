@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CPL 1
 codigo: CPL1-GRUPO-01
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL1-GRUPO-01 · 09h · é hoje
@@ -18,11 +18,11 @@ status: para revisão
 | Ideia central | é hoje: o problema |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_hoje_esp.jpg` [a gerar] |
-| Status | para revisão |
+| Status | revisão |
 
 > *É HOJE* 🔴
 >
-> Hoje, segunda, 09/11, às *19h30* (horário de Brasília), é a *Aula 1* do Seminário Patrimônio Brasil.
+> Hoje, segunda, 09/11, às *19h30* (horário de Brasília), é a *Transmissão 1* do Seminário Patrimônio Brasil.
 >
 > *Tema:* Será que a sua família precisa de estruturação patrimonial?
 >

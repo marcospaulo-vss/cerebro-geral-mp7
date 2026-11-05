@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: REPLAY
 codigo: REP-GRUPO-04
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # REP-GRUPO-04 · 20h40 · link da Sessão de Viabilidade
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | logo depois do convite reapresentado |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Para quem acabou de ver o convite na reapresentação: 🔓
 >

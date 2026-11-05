@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CARRINHO
 codigo: CAR-GRUPO-02
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CAR-GRUPO-02 · 18h · as dúvidas mais comuns
@@ -18,7 +18,7 @@ status: aguarda definição
 | Ideia central | tempo, manutenção, "não é para mim" |
 | Botão / link | [LINK_CHECKOUT] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > As dúvidas mais comuns sobre a Sessão de Viabilidade 💬
 >

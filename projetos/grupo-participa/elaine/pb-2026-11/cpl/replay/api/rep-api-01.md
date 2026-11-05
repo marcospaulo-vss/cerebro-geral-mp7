@@ -3,8 +3,8 @@ tipo: copy
 canal: API
 fase: REPLAY
 codigo: REP-API-01
-atualizado: 2026-10-28
-status: aguarda definição
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # REP-API-01 · 18h30 · falta 1 hora
@@ -16,10 +16,10 @@ status: aguarda definição
 | Canal | API |
 | Template | `pb_2026_11_cpl_1hora` |
 | Público | toda a base, sem quem já comprou [só se o CH-05 liberar] |
-| Ideia central | reapresentação da Aula 3 |
+| Ideia central | reapresentação da Transmissão 3 |
 | Botão / link | [LINK_REPLAY] |
 | Arte | — |
-| Status | aguarda definição |
+| Status | revisão |
 
 > Lembrete da sua inscrição: {{1}}, falta 1 hora para a {{2}} do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília). Tema: "{{3}}". O acesso está no botão abaixo.
 >
@@ -27,6 +27,6 @@ status: aguarda definição
 >
 > [Assistir] [Sair]
 
-**Valores:** {{2}} = reapresentação da terceira aula · {{3}} = A ferramenta que protege o seu patrimônio de vez
+**Valores:** {{2}} = reapresentação da terceira transmissão · {{3}} = A ferramenta que protege o seu patrimônio de vez
 
 Anunciar replay derruba o ao vivo (seminários anteriores: 9,64% para 2,39%). Pendência CH-05: o Arthur decide se o replay é anunciado à base toda.

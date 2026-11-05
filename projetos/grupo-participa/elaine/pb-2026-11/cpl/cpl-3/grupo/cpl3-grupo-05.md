@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CPL 3
 codigo: CPL3-GRUPO-05
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL3-GRUPO-05 · 19h30 · estamos ao vivo
@@ -18,10 +18,10 @@ status: para revisão
 | Ideia central | começou agora |
 | Botão / link | [LINK_CPL3] |
 | Arte | `pb_cpl3_aovivo_esp.jpg` [a gerar] |
-| Status | para revisão |
+| Status | revisão |
 
 > 🔴 *ESTAMOS AO VIVO*
 >
-> A *Aula 3* do Seminário Patrimônio Brasil começou agora.
+> A *Transmissão 3* do Seminário Patrimônio Brasil começou agora.
 >
 > 👉 [LINK_CPL3]

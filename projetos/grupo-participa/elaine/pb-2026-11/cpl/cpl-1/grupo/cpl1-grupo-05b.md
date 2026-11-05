@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CPL 1
 codigo: CPL1-GRUPO-05B
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL1-GRUPO-05B · 20h15 · ainda dá tempo
@@ -18,7 +18,7 @@ status: para revisão
 | Ideia central | Ainda vem o caso de uma família, contado do começo ao fim. |
 | Botão / link | [LINK_CPL1] |
 | Arte | — |
-| Status | para revisão |
+| Status | revisão |
 
 > Ainda dá tempo de entrar ⏱️
 >

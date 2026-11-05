@@ -3,8 +3,8 @@ tipo: copy
 canal: Grupo
 fase: CPL 1
 codigo: CPL1-GRUPO-05
-atualizado: 2026-10-28
-status: para revisão
+atualizado: 2026-11-05
+status: revisão
 ---
 
 # CPL1-GRUPO-05 · 19h30 · estamos ao vivo
@@ -18,10 +18,10 @@ status: para revisão
 | Ideia central | começou agora |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cpl1_aovivo_esp.jpg` [a gerar] |
-| Status | para revisão |
+| Status | revisão |
 
 > 🔴 *ESTAMOS AO VIVO*
 >
-> A *Aula 1* do Seminário Patrimônio Brasil começou agora.
+> A *Transmissão 1* do Seminário Patrimônio Brasil começou agora.
 >
 > 👉 [LINK_CPL1]

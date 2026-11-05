@@ -18,7 +18,7 @@ O formato segue a descrição de grupo da Black Conhecimento Infinito #2, que o 
 > Se você chegou até aqui, é porque sua inscrição no *Seminário Patrimônio Brasil* está confirmada!
 >
 > 📅 Datas: *9, 10 e 11 de novembro, às 19h30* (horário de Brasília)
-> 📍 Onde: *Ao vivo no YouTube* – _o link de cada aula será enviado aqui no grupo, no dia._
+> 📍 Onde: *Ao vivo no YouTube* – _o link de cada transmissão será enviado aqui no grupo, no dia._
 >
 > ________
 >

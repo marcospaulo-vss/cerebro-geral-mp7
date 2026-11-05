@@ -1,6 +1,6 @@
 ---
 tipo: controle
-atualizado: 2026-10-29
+atualizado: 2026-11-05
 ---
 
 # APAGAR · o que saiu de uso no PB
@@ -36,3 +36,13 @@ Regra do Marcos Paulo (29/10/2026): toda arte, doc ou arquivo que não for usado
 Para `01 · Aquecimento / Grupo`: pasta `Contagem · 06 a 08-11` (1Ef25KW4kqi7fhf2Gf7gBkz5W3yWHZUSX), doc do Modelo 2 da Live 4 (1szAXk6e38a-0u8AUHBZ7WrEnP_fiw3x4RnMBchgsDwA) e arte `pb_gr_live4_ultima` (1hvCjv7U2DWEPbZYK93dW7HyINc64h5VW).
 
 Para APAGAR (1GVC5BpnLuuaiKeUreE5f0LNns3-k-UNd): Modelos 1 e 3 da Live 4 (1Jt6GsQJRbGqVK0CXXkaoiMPfqNyO3cHBNuCuF36dQLs, 1Hyz1cMe7Qt2WZy7k3c1I0yybxFybIIBUn5BR5GTo97M), pasta vazia Artes (1EW9JasiqACahgFLJzBivQAfEbLbqSyX_), documentos antigos L4-2, L4-3, L4-5 e L4-6 (1NgxLuC_kXRYJOqtenBGJyEkVqJojme90JbRwKh-DHbM, 1dWIjMUQmRDII0lKqd_ihUCz45dXupZfubW64tsebJco, 1pPeo_GAGE-S-nZRXUpEJkZZz9cEY0SmN8m4qgI6V2SM, 1E7aMbBf7QbrP1GaXybogJEHFK-jrpR3IQ-S0V6G8ihY).
+
+## 05/11/2026 · pedido do Marcos Paulo: documentos antigos fora e Drive organizado
+
+Tudo em `APAGAR / 05-11 · régua antiga, ponte e e-mails` (17--RcsCgF8xZ0tEogVdtbaeZTyPEB-nO), movido pelo conector. A pendência à mão de 04/11 ficou resolvida.
+- `MENSAGERIA COMPLETA · versão antiga (28-10)`: todas as peças de 04 a 15/11 da versão com a palavra proibida, os e-mails e a ponte.
+- `01.1 · Contagem e ponte · 04 a 08-11` (cópia solta na raiz) e `05 · Grupo · Live 4 e contagem` (vazia, com a pasta Artes).
+- E-mails que não saíram: Live 2, 3 e 4 (14 docs) e `Recuperação do grupo` (E1 a E5).
+- API que não saiu: AQ-LIVE2-A2 antiga e AQ-LIVE4-A4. Grupo: Modelos 1 e 3 da Live 4, AQ-G-DESCRICAO antiga.
+- A régua antiga foi para a raiz de APAGAR: `00 · RÉGUA ANTIGA · 28-10`.
+Os docs de peças já enviadas ficam em `01 · Já enviado`, com o texto que saiu, mesmo quando trazem a palavra proibida: são o registro.
