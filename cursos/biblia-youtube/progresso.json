@@ -576,7 +576,8 @@
   594,
   595,
   596,
-  597
+  597,
+  598
  ],
  "historico": [
   {
@@ -8585,6 +8586,20 @@
    "bytes_texto": 9800,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/68-2-pedro.md",
+   "commit": "2b1f1fa7"
+  },
+  {
+   "id": 598,
+   "tag": "[BIB-0598]",
+   "titulo": "1 João — Ave Maria (católica)",
+   "fim": "2026-11-05 19:13:45",
+   "segundos": 10.0,
+   "videos": 1,
+   "palavras": 2264,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 13651,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/69-1-joao.md",
    "commit": ""
   }
  ],
@@ -8614,13 +8629,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 597,
-  "tag": "[BIB-0597]",
-  "titulo": "2 Pedro — Ave Maria (católica)",
+  "msg_id": 598,
+  "tag": "[BIB-0598]",
+  "titulo": "1 João — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:13:15",
+  "inicio": "2026-11-05 19:13:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
