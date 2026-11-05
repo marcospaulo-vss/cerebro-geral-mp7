@@ -240,7 +240,8 @@
   245,
   246,
   247,
-  248
+  248,
+  249
  ],
  "historico": [
   {
@@ -3546,6 +3547,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/51-atos.md",
    "commit": ""
+  },
+  {
+   "id": 249,
+   "tag": "[BIB-0249]",
+   "titulo": "Romanos — ACF",
+   "fim": "2026-11-05 17:32:47",
+   "segundos": 8.9,
+   "videos": 1,
+   "palavras": 8786,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 54002,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/52-romanos.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -3560,13 +3575,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 248,
-  "tag": "[BIB-0248]",
-  "titulo": "Atos — ACF",
+  "msg_id": 249,
+  "tag": "[BIB-0249]",
+  "titulo": "Romanos — ACF",
   "modulo": "pt/acf",
-  "submodulo": "Bíblia Falada Fiel ACF",
+  "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:32:06",
+  "inicio": "2026-11-05 17:32:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
