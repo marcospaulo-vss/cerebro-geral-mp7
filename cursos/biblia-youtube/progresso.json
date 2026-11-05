@@ -329,7 +329,8 @@
   611,
   612,
   613,
-  614
+  614,
+  615
  ],
  "historico": [
   {
@@ -4880,6 +4881,20 @@
    "bytes_texto": 124324,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/12-2-reis.md",
+   "commit": "f481776d"
+  },
+  {
+   "id": 615,
+   "tag": "[BIB-0615]",
+   "titulo": "1 Crônicas — KJV",
+   "fim": "2026-11-05 18:02:43",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 20538,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 112765,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -4906,13 +4921,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 614,
-  "tag": "[BIB-0614]",
-  "titulo": "2 Reis — KJV",
+  "msg_id": 615,
+  "tag": "[BIB-0615]",
+  "titulo": "1 Crônicas — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:02:22",
+  "inicio": "2026-11-05 18:02:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
