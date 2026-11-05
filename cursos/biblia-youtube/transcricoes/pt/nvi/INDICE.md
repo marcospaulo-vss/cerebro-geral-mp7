@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | Holy Bible and Christianity | 12:56 | 1.660 | Legenda automática do YouTube (pt-orig) |
 | [Mateus](47-mateus.md) | Holy Bible and Christianity | 2:45:00 | 20.057 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Holy Bible and Christianity | 1:45:18 | 12.209 | Legenda automática do YouTube (pt-orig) |
-| Lucas | Holy Bible and Christianity | 2:56:21 | na fila | |
+| [Lucas](49-lucas.md) | Holy Bible and Christianity | 2:56:21 | 21.363 | Legenda automática do YouTube (pt-orig) |
 | João | Holy Bible and Christianity | 2:10:13 | na fila | |
 | Atos | Holy Bible and Christianity | 2:49:14 | na fila | |
 | Romanos | Holy Bible and Christianity | 1:15:09 | na fila | |
