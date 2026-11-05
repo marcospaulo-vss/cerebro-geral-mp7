@@ -344,7 +344,8 @@
   626,
   627,
   628,
-  629
+  629,
+  630
  ],
  "historico": [
   {
@@ -5105,6 +5106,20 @@
    "bytes_texto": 63661,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/34-daniel.md",
+   "commit": "4aaf7ab3"
+  },
+  {
+   "id": 630,
+   "tag": "[BIB-0630]",
+   "titulo": "Oseias — KJV",
+   "fim": "2026-11-05 18:07:14",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 5208,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 28759,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/35-oseias.md",
    "commit": ""
   }
  ],
@@ -5131,13 +5146,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 629,
-  "tag": "[BIB-0629]",
-  "titulo": "Daniel — KJV",
+  "msg_id": 630,
+  "tag": "[BIB-0630]",
+  "titulo": "Oseias — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:06:51",
+  "inicio": "2026-11-05 18:07:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
