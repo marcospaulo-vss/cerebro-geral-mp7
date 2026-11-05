@@ -345,7 +345,8 @@
   627,
   628,
   629,
-  630
+  630,
+  631
  ],
  "historico": [
   {
@@ -5120,6 +5121,20 @@
    "bytes_texto": 28759,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/35-oseias.md",
+   "commit": "79de7cd5"
+  },
+  {
+   "id": 631,
+   "tag": "[BIB-0631]",
+   "titulo": "Joel — KJV",
+   "fim": "2026-11-05 18:07:30",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 2035,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 11562,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/36-joel.md",
    "commit": ""
   }
  ],
@@ -5146,13 +5161,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 630,
-  "tag": "[BIB-0630]",
-  "titulo": "Oseias — KJV",
+  "msg_id": 631,
+  "tag": "[BIB-0631]",
+  "titulo": "Joel — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:07:09",
+  "inicio": "2026-11-05 18:07:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
