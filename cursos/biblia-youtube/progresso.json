@@ -228,7 +228,8 @@
   233,
   234,
   235,
-  236
+  236,
+  237
  ],
  "historico": [
   {
@@ -3365,6 +3366,20 @@
    "bytes_texto": 7564,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/39-jonas.md",
+   "commit": "34c3748d"
+  },
+  {
+   "id": 237,
+   "tag": "[BIB-0237]",
+   "titulo": "Miqueias — ACF",
+   "fim": "2026-11-05 17:28:22",
+   "segundos": 5.7,
+   "videos": 1,
+   "palavras": 2760,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 16856,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -3380,13 +3395,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 236,
-  "tag": "[BIB-0236]",
-  "titulo": "Jonas — ACF",
+  "msg_id": 237,
+  "tag": "[BIB-0237]",
+  "titulo": "Miqueias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:27:59",
+  "inicio": "2026-11-05 17:28:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
