@@ -28,7 +28,7 @@ atualizado: 2026-11-05
 | [Ester](19-ester.md) | Bíblia Falada Fiel ACF | 33:33 | 5.271 | Legenda automática do YouTube (pt-orig) |
 | [Jó](22-jo.md) | Bíblia Falada Fiel ACF | 1:55:04 | 16.670 | Legenda automática do YouTube (pt-orig) |
 | [Salmos](23-salmos.md) | Bíblia Falada Fiel ACF | 4:37:11 | 39.014 | Legenda automática do YouTube (pt-orig) |
-| Provérbios | Bíblia Falada Fiel ACF | 1:36:20 | na fila | |
+| [Provérbios](24-proverbios.md) | Bíblia Falada Fiel ACF | 1:36:20 | 14.279 | Legenda automática do YouTube (pt-orig) |
 | Eclesiastes | Bíblia Falada Fiel ACF | 33:22 | na fila | |
 | Cânticos | Bíblia Falada Fiel ACF | 17:16 | na fila | |
 | Isaías | Bíblia Falada Fiel ACF | 3:43:02 | na fila | |
