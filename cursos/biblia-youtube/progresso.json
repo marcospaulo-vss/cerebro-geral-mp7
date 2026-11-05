@@ -303,7 +303,8 @@
   450,
   451,
   452,
-  453
+  453,
+  454
  ],
  "historico": [
   {
@@ -4490,6 +4491,20 @@
    "bytes_texto": 13452,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/59-1-tessalonicenses.md",
+   "commit": "51263ad8"
+  },
+  {
+   "id": 454,
+   "tag": "[BIB-0454]",
+   "titulo": "2 Tessalonicenses — BKJ",
+   "fim": "2026-11-05 17:55:43",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1091,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7374,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -4516,13 +4531,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 453,
-  "tag": "[BIB-0453]",
-  "titulo": "1 Tessalonicenses — BKJ",
+  "msg_id": 454,
+  "tag": "[BIB-0454]",
+  "titulo": "2 Tessalonicenses — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:55:23",
+  "inicio": "2026-11-05 17:55:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
