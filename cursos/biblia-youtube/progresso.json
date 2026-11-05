@@ -549,7 +549,8 @@
   565,
   566,
   567,
-  568
+  568,
+  569
  ],
  "historico": [
   {
@@ -8180,6 +8181,20 @@
    "bytes_texto": 3906,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/38-obadias.md",
+   "commit": "cdc12fb7"
+  },
+  {
+   "id": 569,
+   "tag": "[BIB-0569]",
+   "titulo": "Jonas — Ave Maria (católica)",
+   "fim": "2026-11-05 19:04:41",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 1122,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7545,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/39-jonas.md",
    "commit": ""
   }
  ],
@@ -8207,13 +8222,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 568,
-  "tag": "[BIB-0568]",
-  "titulo": "Obadias — Ave Maria (católica)",
+  "msg_id": 569,
+  "tag": "[BIB-0569]",
+  "titulo": "Jonas — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:04:17",
+  "inicio": "2026-11-05 19:04:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
