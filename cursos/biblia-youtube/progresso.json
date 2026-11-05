@@ -308,7 +308,8 @@
   455,
   456,
   457,
-  458
+  458,
+  459
  ],
  "historico": [
   {
@@ -4565,6 +4566,20 @@
    "bytes_texto": 3529,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/64-filemom.md",
+   "commit": "ee998275"
+  },
+  {
+   "id": 459,
+   "tag": "[BIB-0459]",
+   "titulo": "Hebreus — BKJ",
+   "fim": "2026-11-05 17:57:01",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 7171,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 45646,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -4591,13 +4606,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 458,
-  "tag": "[BIB-0458]",
-  "titulo": "Filemom — BKJ",
+  "msg_id": 459,
+  "tag": "[BIB-0459]",
+  "titulo": "Hebreus — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:56:41",
+  "inicio": "2026-11-05 17:56:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
