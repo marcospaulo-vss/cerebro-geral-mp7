@@ -58,7 +58,7 @@ atualizado: 2026-11-05
 | [2 Coríntios](54-2-corintios.md) | Fruit Tree | 1:03:53 | 9.538 | Legenda automática do YouTube (en-orig) |
 | [Gálatas](55-galatas.md) | Fruit Tree | 22:16 | 3.247 | Legenda automática do YouTube (en-orig) |
 | [Efésios](56-efesios.md) | Fruit Tree | 20:25 | 3.094 | Legenda automática do YouTube (en-orig) |
-| Filipenses | Fruit Tree | 15:24 | na fila | |
+| [Filipenses](57-filipenses.md) | Fruit Tree | 15:24 | 2.301 | Legenda automática do YouTube (en-orig) |
 | Colossenses | Fruit Tree | 14:07 | na fila | |
 | 1 Tessalonicenses | Fruit Tree | 12:24 | na fila | |
 | 2 Tessalonicenses | Fruit Tree | 07:08 | na fila | |
