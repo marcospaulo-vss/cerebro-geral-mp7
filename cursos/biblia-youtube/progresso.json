@@ -280,7 +280,8 @@
   424,
   426,
   429,
-  430
+  430,
+  431
  ],
  "historico": [
   {
@@ -4145,6 +4146,20 @@
    "bytes_texto": 17146,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/36-joel.md",
+   "commit": "e0db8769"
+  },
+  {
+   "id": 431,
+   "tag": "[BIB-0431]",
+   "titulo": "Amós — BKJ",
+   "fim": "2026-11-05 17:49:28",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 5897,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 36029,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/37-amos.md",
    "commit": ""
   }
  ],
@@ -4171,13 +4186,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 430,
-  "tag": "[BIB-0430]",
-  "titulo": "Joel — BKJ",
+  "msg_id": 431,
+  "tag": "[BIB-0431]",
+  "titulo": "Amós — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:49:07",
+  "inicio": "2026-11-05 17:49:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
