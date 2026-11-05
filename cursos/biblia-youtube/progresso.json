@@ -647,7 +647,8 @@
   991,
   992,
   993,
-  994
+  994,
+  995
  ],
  "historico": [
   {
@@ -9650,6 +9651,20 @@
    "bytes_texto": 2569,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/71-3-joao.md",
+   "commit": "4f71a5f8"
+  },
+  {
+   "id": 995,
+   "tag": "[BIB-0995]",
+   "titulo": "Judas — Cid Moreira",
+   "fim": "2026-11-05 20:16:04",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 781,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 5507,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/72-judas.md",
    "commit": ""
   }
  ],
@@ -9709,13 +9724,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 994,
-  "tag": "[BIB-0994]",
-  "titulo": "3 João — Cid Moreira",
+  "msg_id": 995,
+  "tag": "[BIB-0995]",
+  "titulo": "Judas — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:15:44",
+  "inicio": "2026-11-05 20:15:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

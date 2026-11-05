@@ -73,5 +73,5 @@ atualizado: 2026-11-05
 | [1 João](69-1-joao.md) | Holy Bible | 28:13 | 2.660 | Legenda automática do YouTube (pt-orig) |
 | [2 João](70-2-joao.md) | Holy Bible | 03:49 | 313 | Legenda automática do YouTube (pt-orig) |
 | [3 João](71-3-joao.md) | Holy Bible | 03:51 | 345 | Legenda automática do YouTube (pt-orig) |
-| Judas | Holy Bible | 09:20 | na fila | |
+| [Judas](72-judas.md) | Holy Bible | 09:20 | 781 | Legenda automática do YouTube (pt-orig) |
 | Apocalipse | Holy Bible | 2:22:34 | na fila | |
