@@ -64,7 +64,7 @@ atualizado: 2026-11-05
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Fruit Tree | 07:08 | 1.124 | Legenda automática do YouTube (en-orig) |
 | [1 Timóteo](61-1-timoteo.md) | Fruit Tree | 17:08 | 2.454 | Legenda automática do YouTube (en-orig) |
 | [2 Timóteo](62-2-timoteo.md) | Fruit Tree | 12:22 | 1.739 | Legenda automática do YouTube (en-orig) |
-| Tito | Fruit Tree | 07:04 | na fila | |
+| [Tito](63-tito.md) | Fruit Tree | 07:04 | 1.005 | Legenda automática do YouTube (en-orig) |
 | Filemom | Fruit Tree | 03:00 | na fila | |
 | Hebreus | Fruit Tree | 47:35 | na fila | |
 | Tiago | Fruit Tree | 15:54 | na fila | |
