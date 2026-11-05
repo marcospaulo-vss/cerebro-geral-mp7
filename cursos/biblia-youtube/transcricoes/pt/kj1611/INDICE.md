@@ -31,7 +31,7 @@ atualizado: 2026-11-05
 | Provérbios | Bíblia King James, Áudio | 2:18:49 | na fila | |
 | [Eclesiastes](25-eclesiastes.md) | Bíblia King James. Áudio | 55:47 | 7.175 | Legenda automática do YouTube (pt-orig) |
 | [Cânticos](26-cantares.md) | Bíblia King James. Áudio | 33:15 | 4.138 | Legenda automática do YouTube (pt-orig) |
-| Isaías | Bíblia King James, Áudio | 5:17:12 | na fila | |
+| [Isaías](29-isaias.md) | Bíblia King James. Áudio | 5:17:12 | 39.672 | Legenda automática do YouTube (pt-orig) |
 | Jeremias | Bíblia King James, Áudio | 5:40:24 | na fila | |
 | Lamentações | Bíblia King James, Áudio | 37:35 | na fila | |
 | Ezequiel | Bíblia King James, Áudio | 5:24:22 | na fila | |
