@@ -79,7 +79,8 @@
   677,
   678,
   679,
-  680
+  680,
+  681
  ],
  "historico": [
   {
@@ -1130,6 +1131,20 @@
    "bytes_texto": 120031,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/12-2-reis.md",
+   "commit": "28468a5"
+  },
+  {
+   "id": 681,
+   "tag": "[BIB-0681]",
+   "titulo": "1 Crônicas — NKJV",
+   "fim": "2026-11-05 16:44:06",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 20472,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 110256,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -1144,13 +1159,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 680,
-  "tag": "[BIB-0680]",
-  "titulo": "2 Reis — NKJV",
+  "msg_id": 681,
+  "tag": "[BIB-0681]",
+  "titulo": "1 Crônicas — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:43:44",
+  "inicio": "2026-11-05 16:44:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
