@@ -239,7 +239,8 @@
   244,
   245,
   246,
-  247
+  247,
+  248
  ],
  "historico": [
   {
@@ -3530,6 +3531,20 @@
    "bytes_texto": 98733,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/50-joao.md",
+   "commit": "384e3cc3"
+  },
+  {
+   "id": 248,
+   "tag": "[BIB-0248]",
+   "titulo": "Atos — ACF",
+   "fim": "2026-11-05 17:32:28",
+   "segundos": 22.1,
+   "videos": 1,
+   "palavras": 21112,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 130138,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/51-atos.md",
    "commit": ""
   }
  ],
@@ -3545,13 +3560,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 247,
-  "tag": "[BIB-0247]",
-  "titulo": "João — ACF",
+  "msg_id": 248,
+  "tag": "[BIB-0248]",
+  "titulo": "Atos — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:31:45",
+  "inicio": "2026-11-05 17:32:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
