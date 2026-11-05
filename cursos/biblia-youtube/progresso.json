@@ -38,7 +38,8 @@
   831,
   832,
   833,
-  834
+  834,
+  835
  ],
  "historico": [
   {
@@ -515,6 +516,20 @@
    "bytes_texto": 8040,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/42-habacuque.md",
+   "commit": "b356fa4"
+  },
+  {
+   "id": 835,
+   "tag": "[BIB-0835]",
+   "titulo": "Sofonias — NIV",
+   "fim": "2026-11-05 16:32:41",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1506,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 8889,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -528,13 +543,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 834,
-  "tag": "[BIB-0834]",
-  "titulo": "Habacuque — NIV",
+  "msg_id": 835,
+  "tag": "[BIB-0835]",
+  "titulo": "Sofonias — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:32:19",
+  "inicio": "2026-11-05 16:32:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
