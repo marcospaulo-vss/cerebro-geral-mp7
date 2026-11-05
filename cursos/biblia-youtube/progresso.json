@@ -56,7 +56,8 @@
   849,
   850,
   851,
-  852
+  852,
+  853
  ],
  "historico": [
   {
@@ -785,6 +786,20 @@
    "bytes_texto": 6826,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/60-2-tessalonicenses.md",
+   "commit": "54138c2"
+  },
+  {
+   "id": 853,
+   "tag": "[BIB-0853]",
+   "titulo": "1 Timóteo — NIV",
+   "fim": "2026-11-05 16:37:36",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2454,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 14679,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -798,13 +813,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 852,
-  "tag": "[BIB-0852]",
-  "titulo": "2 Tessalonicenses — NIV",
+  "msg_id": 853,
+  "tag": "[BIB-0853]",
+  "titulo": "1 Timóteo — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:37:15",
+  "inicio": "2026-11-05 16:37:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
