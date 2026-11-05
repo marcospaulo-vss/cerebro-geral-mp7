@@ -246,7 +246,8 @@
   251,
   252,
   253,
-  254
+  254,
+  255
  ],
  "historico": [
   {
@@ -3635,6 +3636,20 @@
    "bytes_texto": 11896,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/57-filipenses.md",
+   "commit": "4e7a7965"
+  },
+  {
+   "id": 255,
+   "tag": "[BIB-0255]",
+   "titulo": "Colossenses — ACF",
+   "fim": "2026-11-05 17:35:13",
+   "segundos": 10.9,
+   "videos": 1,
+   "palavras": 1886,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11898,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -3650,13 +3665,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 254,
-  "tag": "[BIB-0254]",
-  "titulo": "Filipenses — ACF",
+  "msg_id": 255,
+  "tag": "[BIB-0255]",
+  "titulo": "Colossenses — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:34:33",
+  "inicio": "2026-11-05 17:35:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
