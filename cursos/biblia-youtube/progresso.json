@@ -380,7 +380,8 @@
   662,
   663,
   664,
-  665
+  665,
+  666
  ],
  "historico": [
   {
@@ -5645,6 +5646,20 @@
    "bytes_texto": 2284,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/70-2-joao.md",
+   "commit": "aa55cc7f"
+  },
+  {
+   "id": 666,
+   "tag": "[BIB-0666]",
+   "titulo": "3 João — KJV",
+   "fim": "2026-11-05 18:17:27",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 308,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 2296,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -5671,13 +5686,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 665,
-  "tag": "[BIB-0665]",
-  "titulo": "2 João — KJV",
+  "msg_id": 666,
+  "tag": "[BIB-0666]",
+  "titulo": "3 João — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:17:06",
+  "inicio": "2026-11-05 18:17:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
