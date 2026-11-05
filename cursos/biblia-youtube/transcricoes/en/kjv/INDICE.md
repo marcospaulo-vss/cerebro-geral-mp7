@@ -74,4 +74,4 @@ atualizado: 2026-11-05
 | [2 João](70-2-joao.md) | Audio Bible Channel | 02:07 | 315 | Legenda automática do YouTube (en-orig) |
 | [3 João](71-3-joao.md) | Audio Bible Channel | 02:11 | 308 | Legenda automática do YouTube (en-orig) |
 | [Judas](72-judas.md) | Audio Bible Channel | 04:54 | 620 | Legenda automática do YouTube (en-orig) |
-| Apocalipse | Audio Bible Channel | 1:06:32 | na fila | |
+| [Apocalipse](73-apocalipse.md) | Audio Bible Channel | 1:06:32 | 12.031 | Legenda automática do YouTube (en-orig) |
