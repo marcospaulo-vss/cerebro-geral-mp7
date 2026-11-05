@@ -11,9 +11,13 @@ AQUI = pathlib.Path(__file__).parent
 PASTA = pathlib.Path(os.environ.get("DITADO_TESTES", pathlib.Path.home() / "Documents" / "ditado-testes"))
 
 
+NUMEROS = {"3": "três", "8": "oito", "9": "nove", "20": "vinte", "dra": "doutora", "20h": "vinte horas", "3h": "três horas"}
+
+
 def palavras(texto):
+    """Número em algarismo e por extenso contam como a mesma palavra: é o jeito de escrever, não erro de escuta."""
     texto = unicodedata.normalize("NFC", texto.lower())
-    return re.findall(r"[\wÀ-ÿ]+", texto)
+    return " ".join(NUMEROS.get(p, p) for p in re.findall(r"[\wÀ-ÿ]+", texto)).split()
 
 
 def erro(ref, hip):
@@ -37,9 +41,10 @@ def whisper(wav):
     return " ".join(r.stdout.split())
 
 
-def parakeet(cli):
+def parakeet(cli, vocab=None):
     def rodar(wav):
-        r = subprocess.run([cli, "transcribe", str(wav), "--model-version", "v3"], capture_output=True, text=True)
+        extra = ["--custom-vocab", vocab] if vocab else []
+        r = subprocess.run([cli, "transcribe", str(wav), "--model-version", "v3", *extra], capture_output=True, text=True)
         achado = re.findall(r"^Final transcription:\s*\n?(.*)$", r.stdout, re.M) or re.findall(r"^Final transcription:\s*(.+)$", r.stdout, re.M)
         return " ".join((achado[-1] if achado else r.stdout.strip().splitlines()[-1]).split())
     return rodar
@@ -47,6 +52,7 @@ def parakeet(cli):
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--parakeet")
+ap.add_argument("--vocab", help="arquivo de termos, um por linha: testa também o Parakeet com o vocabulário")
 args = ap.parse_args()
 frases = [l.strip() for l in (AQUI / "frases.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
 for i, frase in enumerate(frases, 1):
@@ -56,6 +62,8 @@ for i, frase in enumerate(frases, 1):
 motores = {"Whisper": whisper}
 if args.parakeet:
     motores["Parakeet"] = parakeet(args.parakeet)
+    if args.vocab:
+        motores["Parakeet + vocabulário"] = parakeet(args.parakeet, args.vocab)
 
 totais = {}
 for nome, motor in motores.items():
