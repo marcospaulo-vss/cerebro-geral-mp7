@@ -637,7 +637,8 @@
   981,
   982,
   983,
-  984
+  984,
+  985
  ],
  "historico": [
   {
@@ -9500,6 +9501,20 @@
    "bytes_texto": 17774,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/61-1-timoteo.md",
+   "commit": "6fdf3ecb"
+  },
+  {
+   "id": 985,
+   "tag": "[BIB-0985]",
+   "titulo": "2 Timóteo — Cid Moreira",
+   "fim": "2026-11-05 20:09:36",
+   "segundos": 31.0,
+   "videos": 4,
+   "palavras": 1978,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12419,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/62-2-timoteo.md",
    "commit": ""
   }
  ],
@@ -9559,13 +9574,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 984,
-  "tag": "[BIB-0984]",
-  "titulo": "1 Timóteo — Cid Moreira",
+  "msg_id": 985,
+  "tag": "[BIB-0985]",
+  "titulo": "2 Timóteo — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:08:09",
+  "inicio": "2026-11-05 20:09:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
