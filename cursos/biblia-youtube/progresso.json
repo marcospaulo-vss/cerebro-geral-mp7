@@ -273,7 +273,8 @@
   415,
   416,
   417,
-  418
+  418,
+  419
  ],
  "historico": [
   {
@@ -4040,6 +4041,20 @@
    "bytes_texto": 41985,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/19-ester.md",
+   "commit": "8b3fcdd8"
+  },
+  {
+   "id": 419,
+   "tag": "[BIB-0419]",
+   "titulo": "Jó — BKJ",
+   "fim": "2026-11-05 17:46:53",
+   "segundos": 3.7,
+   "videos": 1,
+   "palavras": 20354,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 122304,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/22-jo.md",
    "commit": ""
   }
  ],
@@ -4061,13 +4076,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 418,
-  "tag": "[BIB-0418]",
-  "titulo": "Ester — BKJ",
+  "msg_id": 419,
+  "tag": "[BIB-0419]",
+  "titulo": "Jó — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:46:33",
+  "inicio": "2026-11-05 17:46:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
