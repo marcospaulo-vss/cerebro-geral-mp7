@@ -21,7 +21,7 @@ atualizado: 2026-11-05
 | [2 Samuel](10-2-samuel.md) | Fruit Tree | 2:02:41 | 18.907 | Legenda automática do YouTube (en-orig) |
 | [1 Reis](11-1-reis.md) | Fruit Tree | 2:19:04 | 21.938 | Legenda automática do YouTube (en-orig) |
 | [2 Reis](12-2-reis.md) | Fruit Tree | 2:15:26 | 21.555 | Legenda automática do YouTube (en-orig) |
-| 1 Crônicas | Fruit Tree | 2:18:09 | na fila | |
+| [1 Crônicas](13-1-cronicas.md) | Fruit Tree | 2:18:09 | 18.498 | Legenda automática do YouTube (en-orig) |
 | 2 Crônicas | Fruit Tree | 2:34:25 | na fila | |
 | Esdras | Fruit Tree | 44:36 | na fila | |
 | Neemias | Fruit Tree | 1:07:49 | na fila | |
