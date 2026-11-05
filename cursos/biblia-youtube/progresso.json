@@ -488,7 +488,8 @@
   900,
   901,
   902,
-  903
+  903,
+  904
  ],
  "historico": [
   {
@@ -7265,6 +7266,20 @@
    "bytes_texto": 10327,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/46-malaquias.md",
+   "commit": "c142a063"
+  },
+  {
+   "id": 904,
+   "tag": "[BIB-0904]",
+   "titulo": "Mateus — RVR1960",
+   "fim": "2026-11-05 18:46:33",
+   "segundos": 15.0,
+   "videos": 1,
+   "palavras": 21148,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 125596,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/47-mateus.md",
    "commit": ""
   }
  ],
@@ -7291,13 +7306,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 903,
-  "tag": "[BIB-0903]",
-  "titulo": "Malaquias — RVR1960",
+  "msg_id": 904,
+  "tag": "[BIB-0904]",
+  "titulo": "Mateus — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:46:02",
+  "inicio": "2026-11-05 18:46:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
