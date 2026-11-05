@@ -480,7 +480,8 @@
   892,
   893,
   894,
-  895
+  895,
+  896
  ],
  "historico": [
   {
@@ -7145,6 +7146,20 @@
    "bytes_texto": 3967,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/38-obadias.md",
+   "commit": "4f715997"
+  },
+  {
+   "id": 896,
+   "tag": "[BIB-0896]",
+   "titulo": "Jonas — RVR1960",
+   "fim": "2026-11-05 18:44:09",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 1183,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 7409,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/39-jonas.md",
    "commit": ""
   }
  ],
@@ -7171,13 +7186,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 895,
-  "tag": "[BIB-0895]",
-  "titulo": "Obadias — RVR1960",
+  "msg_id": 896,
+  "tag": "[BIB-0896]",
+  "titulo": "Jonas — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:43:49",
+  "inicio": "2026-11-05 18:44:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
