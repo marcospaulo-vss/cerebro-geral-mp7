@@ -77,7 +77,8 @@
   674,
   676,
   677,
-  678
+  678,
+  679
  ],
  "historico": [
   {
@@ -1100,6 +1101,20 @@
    "bytes_texto": 105689,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/10-2-samuel.md",
+   "commit": "7f15ec1"
+  },
+  {
+   "id": 679,
+   "tag": "[BIB-0679]",
+   "titulo": "1 Reis — NKJV",
+   "fim": "2026-11-05 16:43:33",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 23766,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 128522,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/11-1-reis.md",
    "commit": ""
   }
  ],
@@ -1114,13 +1129,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 678,
-  "tag": "[BIB-0678]",
-  "titulo": "2 Samuel — NKJV",
+  "msg_id": 679,
+  "tag": "[BIB-0679]",
+  "titulo": "1 Reis — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:43:12",
+  "inicio": "2026-11-05 16:43:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
