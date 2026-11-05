@@ -427,7 +427,8 @@
   41,
   42,
   43,
-  44
+  44,
+  45
  ],
  "historico": [
   {
@@ -6350,6 +6351,20 @@
    "bytes_texto": 126468,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/51-atos.md",
+   "commit": "83370fba"
+  },
+  {
+   "id": 45,
+   "tag": "[BIB-0045]",
+   "titulo": "Romanos — NVI",
+   "fim": "2026-11-05 18:30:08",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 9032,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 56246,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/52-romanos.md",
    "commit": ""
   }
  ],
@@ -6376,13 +6391,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 44,
-  "tag": "[BIB-0044]",
-  "titulo": "Atos — NVI",
+  "msg_id": 45,
+  "tag": "[BIB-0045]",
+  "titulo": "Romanos — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:29:46",
+  "inicio": "2026-11-05 18:30:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
