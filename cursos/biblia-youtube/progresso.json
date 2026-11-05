@@ -198,7 +198,8 @@
   334,
   335,
   205,
-  206
+  206,
+  207
  ],
  "historico": [
   {
@@ -2915,6 +2916,20 @@
    "bytes_texto": 165509,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/02-exodo.md",
+   "commit": "e79213b8"
+  },
+  {
+   "id": 207,
+   "tag": "[BIB-0207]",
+   "titulo": "Levítico — ACF",
+   "fim": "2026-11-05 17:20:08",
+   "segundos": 7.6,
+   "videos": 1,
+   "palavras": 20778,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 122794,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/03-levitico.md",
    "commit": ""
   }
  ],
@@ -2930,13 +2945,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 206,
-  "tag": "[BIB-0206]",
-  "titulo": "Êxodo — ACF",
+  "msg_id": 207,
+  "tag": "[BIB-0207]",
+  "titulo": "Levítico — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:19:44",
+  "inicio": "2026-11-05 17:20:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
