@@ -395,7 +395,8 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "historico": [
   {
@@ -5870,6 +5871,20 @@
    "bytes_texto": 112942,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/12-2-reis.md",
+   "commit": "dc737aa1"
+  },
+  {
+   "id": 13,
+   "tag": "[BIB-0013]",
+   "titulo": "1 Crônicas — NVI",
+   "fim": "2026-11-05 18:21:25",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 17692,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 103632,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -5896,13 +5911,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 12,
-  "tag": "[BIB-0012]",
-  "titulo": "2 Reis — NVI",
+  "msg_id": 13,
+  "tag": "[BIB-0013]",
+  "titulo": "1 Crônicas — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:21:04",
+  "inicio": "2026-11-05 18:21:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
