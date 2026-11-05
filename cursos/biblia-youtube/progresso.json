@@ -632,7 +632,8 @@
   976,
   977,
   978,
-  979
+  979,
+  980
  ],
  "historico": [
   {
@@ -9425,6 +9426,20 @@
    "bytes_texto": 22685,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/56-efesios.md",
+   "commit": "2a77db9c"
+  },
+  {
+   "id": 980,
+   "tag": "[BIB-0980]",
+   "titulo": "Filipenses — Cid Moreira",
+   "fim": "2026-11-05 20:05:53",
+   "segundos": 37.8,
+   "videos": 4,
+   "palavras": 2610,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 16157,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -9484,13 +9499,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 979,
-  "tag": "[BIB-0979]",
-  "titulo": "Efésios — Cid Moreira",
+  "msg_id": 980,
+  "tag": "[BIB-0980]",
+  "titulo": "Filipenses — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:04:20",
+  "inicio": "2026-11-05 20:05:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
