@@ -430,7 +430,8 @@
   44,
   45,
   46,
-  47
+  47,
+  48
  ],
  "historico": [
   {
@@ -6395,6 +6396,20 @@
    "bytes_texto": 35549,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/54-2-corintios.md",
+   "commit": "f284a81d"
+  },
+  {
+   "id": 48,
+   "tag": "[BIB-0048]",
+   "titulo": "Gálatas — NVI",
+   "fim": "2026-11-05 18:30:54",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 2830,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17691,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/55-galatas.md",
    "commit": ""
   }
  ],
@@ -6421,13 +6436,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 47,
-  "tag": "[BIB-0047]",
-  "titulo": "2 Coríntios — NVI",
+  "msg_id": 48,
+  "tag": "[BIB-0048]",
+  "titulo": "Gálatas — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:30:34",
+  "inicio": "2026-11-05 18:30:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
