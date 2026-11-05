@@ -1,7 +1,7 @@
 ---
 tipo: copy
 canal: grupo
-atualizado: 2026-11-04
+atualizado: 2026-11-05
 status: revisão
 ---
 
@@ -57,3 +57,37 @@ Em `imagens/`: `antecipacao_a_selo_ouro.jpg`, `antecipacao_b_prioritario.jpg` (r
 > Você disse que não quer esperar, então vamos tratar você assim: as próximas informações saem aqui primeiro.
 >
 > 🔔 Deixe as notificações deste grupo ligadas. É por aqui que vamos avisar o próximo passo.
+
+## Primeira mensagem no grupo (para o Marcos Paulo escolher)
+
+Grupo "Patrimônio Brasil | Prioritário #1", 64 pessoas em 05/11 16h. Nenhuma mensagem enviada até agora. Só texto, sem link e sem arte. Trocar "Bom dia" pelo cumprimento do horário do envio.
+
+### Modelo 1 · Próximo do texto da tarefa
+
+> Bom dia, pessoal!
+>
+> Este grupo foi criado para quem já entendeu que precisa organizar o patrimônio da família e quer atendimento prioritário.
+>
+> Em breve, o nosso time vai entrar em contato com vocês para explicar os próximos passos.
+>
+> 🔔 Deixem as notificações deste grupo ligadas.
+
+### Modelo 2 · Cuidado com a família
+
+> Bom dia, pessoal!
+>
+> Organizar o patrimônio é uma forma de cuidar de quem a gente ama. Quem está aqui já entendeu isso e não quer deixar para depois.
+>
+> Foi para vocês que criamos este grupo de atendimento prioritário. Em breve, o nosso time vai entrar em contato para explicar os próximos passos.
+>
+> 🔔 Deixem as notificações deste grupo ligadas.
+
+### Modelo 3 · A decisão de não esperar
+
+> Bom dia, pessoal! Que bom ter vocês aqui.
+>
+> Vocês decidiram não esperar para organizar o patrimônio da família, e a gente vai tratar essa decisão com prioridade.
+>
+> Em breve, o nosso time vai falar com vocês e explicar os próximos passos.
+>
+> 🔔 Deixem as notificações deste grupo ligadas.
