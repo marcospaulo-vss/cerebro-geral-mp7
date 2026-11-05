@@ -41,7 +41,7 @@ atualizado: 2026-11-05
 | [Amós](37-amos.md) | Holy Bible and Christianity | 27:05 | 3.535 | Legenda automática do YouTube (pt-orig) |
 | [Obadias](38-obadias.md) | Holy Bible and Christianity | 04:19 | 528 | Legenda automática do YouTube (pt-orig) |
 | [Jonas](39-jonas.md) | Holy Bible and Christianity | 08:29 | 1.121 | Legenda automática do YouTube (pt-orig) |
-| Miqueias | Holy Bible and Christianity | 21:12 | na fila | |
+| [Miqueias](40-miqueias.md) | Holy Bible and Christianity | 21:12 | 2.650 | Legenda automática do YouTube (pt-orig) |
 | Naum | Holy Bible and Christianity | 09:20 | na fila | |
 | Habacuque | Holy Bible and Christianity | 10:36 | na fila | |
 | Sofonias | Holy Bible and Christianity | 11:10 | na fila | |
