@@ -487,7 +487,8 @@
   899,
   900,
   901,
-  902
+  902,
+  903
  ],
  "historico": [
   {
@@ -7250,6 +7251,20 @@
    "bytes_texto": 33419,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/45-zacarias.md",
+   "commit": "41340cd7"
+  },
+  {
+   "id": 903,
+   "tag": "[BIB-0903]",
+   "titulo": "Malaquias — RVR1960",
+   "fim": "2026-11-05 18:46:07",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 1614,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 10327,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -7276,13 +7291,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 902,
-  "tag": "[BIB-0902]",
-  "titulo": "Zacarias — RVR1960",
+  "msg_id": 903,
+  "tag": "[BIB-0903]",
+  "titulo": "Malaquias — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:45:47",
+  "inicio": "2026-11-05 18:46:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
