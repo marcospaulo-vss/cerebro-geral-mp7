@@ -423,7 +423,8 @@
   37,
   38,
   39,
-  40
+  40,
+  41
  ],
  "historico": [
   {
@@ -6290,6 +6291,20 @@
    "bytes_texto": 118875,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/47-mateus.md",
+   "commit": "43960f17"
+  },
+  {
+   "id": 41,
+   "tag": "[BIB-0041]",
+   "titulo": "Marcos — NVI",
+   "fim": "2026-11-05 18:29:04",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 12209,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 73737,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/48-marcos.md",
    "commit": ""
   }
  ],
@@ -6316,13 +6331,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 40,
-  "tag": "[BIB-0040]",
-  "titulo": "Mateus — NVI",
+  "msg_id": 41,
+  "tag": "[BIB-0041]",
+  "titulo": "Marcos — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:28:34",
+  "inicio": "2026-11-05 18:28:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
