@@ -247,7 +247,8 @@
   252,
   253,
   254,
-  255
+  255,
+  256
  ],
  "historico": [
   {
@@ -3650,6 +3651,20 @@
    "bytes_texto": 11898,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/58-colossenses.md",
+   "commit": "02d7f383"
+  },
+  {
+   "id": 256,
+   "tag": "[BIB-0256]",
+   "titulo": "1 Tessalonicenses — ACF",
+   "fim": "2026-11-05 17:35:42",
+   "segundos": 9.9,
+   "videos": 1,
+   "palavras": 1766,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11166,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -3665,13 +3680,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 255,
-  "tag": "[BIB-0255]",
-  "titulo": "Colossenses — ACF",
+  "msg_id": 256,
+  "tag": "[BIB-0256]",
+  "titulo": "1 Tessalonicenses — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:35:02",
+  "inicio": "2026-11-05 17:35:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
