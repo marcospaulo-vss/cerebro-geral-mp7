@@ -33,6 +33,25 @@ O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último di
 - Dizer "nova linha" ou "novo parágrafo" quebra o texto. "Hum" e "ahn" saem sozinhos.
 - Depois de editar: menu 🎙 > Recarregar. Vale também para `estilos.txt`.
 
+## Nada se perde e dicionário que aprende
+
+- **Cancelou sem querer:** menu 🎙 > Recuperar o ditado cancelado, por até 10 minutos. Vale para gravação de pelo menos 1 s. O áudio fica só no Mac.
+- **Colou no lugar errado ou em lugar nenhum:** ⌃⌥V cola de novo, e o menu lista os últimos ditados. O ditado não tenta adivinhar se há campo de texto, porque o Orca não informa isso ao sistema.
+- **O que estava copiado:** volta depois de colar, inclusive imagem.
+- **Contexto da tela:** o título da janela e o texto selecionado viram pista para o Whisper acertar nomes. Fica no motor local, e só o Whisper vê.
+- **Erro repetido:** menu 🎙 > Adicionar correção (`MEC => Mac`).
+- **Revisão semanal:** o ditado avisa quando há palavras que o corretor pt-BR não conhece. A lista fica em `~/Documents/ditado-historico/revisao.md`. Ela é aproximada: traz termos em inglês e não pega palavra real no lugar errado ("arco" no lugar de "Orca").
+
+Sussurro: não há ajuste de volume, porque o Whisper transcreveu igual o mesmo áudio até com 1% do volume (teste simulado de 05/11/2026). Falta confirmar com voz sussurrada, nas frases 9 e 10 do teste abaixo.
+
+## Teste de qualidade
+
+As frases ficam em `teste/frases.txt`; as gravações, em `~/Documents/ditado-testes/`, fora do repositório.
+
+1. `python3 teste/gravar.py` grava as 10 frases.
+2. Dite as mesmas frases no Wispr Flow, uma por linha, e salve em `~/Documents/ditado-testes/wispr.txt`. É outra fala, então a comparação com o Wispr Flow é aproximada.
+3. `python3 teste/comparar.py` mostra as palavras erradas e o tempo. Rode depois de cada mudança no motor ou no dicionário.
+
 ## Limpeza com IA e comando de voz
 
 Usam o Claude Haiku 5.5 (`claude-haiku-5-5`). A chave da API fica em `~/.config/anthropic/api_key`, fora do repositório.

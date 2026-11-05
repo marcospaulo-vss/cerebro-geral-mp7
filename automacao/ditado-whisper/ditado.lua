@@ -459,22 +459,46 @@ end
 -- ───── Sessão de ditado ─────
 local sessao = nil
 local ultimoTexto, ultimoBruto, ultimoAudio, recentes = nil, nil, nil, {}
+local cancelado = nil -- { arq, ate }: áudio cancelado que ainda dá para recuperar
+local CANCELADO_DURA = 10 * 60
+local CANCELADO_MIN = BYTES_SEG -- menos de 1 s não era ditado
 
 local function promptDe(s)
   local feitos = {}
   for _, v in ipairs(s.pedidosTrecho) do if v and v ~= "" then table.insert(feitos, v) end end
   local anterior = table.concat(feitos, " ")
   if #anterior > 160 then anterior = anterior:sub(-160):gsub("^[^ ]* ", "") end
-  return vocabulario .. (anterior ~= "" and (" " .. anterior) or "")
+  local contexto = s.contexto and s.contexto ~= "" and (" Contexto: " .. s.contexto .. ".") or ""
+  return vocabulario .. contexto .. (anterior ~= "" and (" " .. anterior) or "")
 end
 
 local function colar(texto)
-  local anterior = hs.pasteboard.getContents()
+  -- guarda tudo o que estava copiado, inclusive imagem e arquivo, não só texto
+  local anterior = hs.pasteboard.readAllData()
   hs.pasteboard.setContents(texto)
   hs.eventtap.keyStroke({ "cmd" }, "v", 0)
-  hs.timer.doAfter(0.8, function()
-    if anterior then hs.pasteboard.setContents(anterior) end
+  M.timerColar = hs.timer.doAfter(0.8, function()
+    if anterior and next(anterior) then hs.pasteboard.clearContents(); hs.pasteboard.writeAllData(anterior) end
   end)
+end
+
+-- Pista para o Whisper acertar nomes: título da janela e texto selecionado. Só vai ao motor local
+local function contextoDaTela()
+  local partes = {}
+  local app = hs.application.frontmostApplication()
+  local janela = app and app:focusedWindow()
+  local titulo = janela and janela:title()
+  if titulo and titulo ~= "" then table.insert(partes, (titulo:gsub("^(.-)%s*[%-–—|]%s*Google Chrome.*$", "%1"))) end
+  local ok, selecao = pcall(function()
+    local sistema = hs.axuielement.systemWideElement()
+    sistema:setTimeout(0.2)
+    local foco = sistema:attributeValue("AXFocusedUIElement")
+    return foco and foco:attributeValue("AXSelectedText")
+  end)
+  if ok and type(selecao) == "string" and selecao:find("%S") then table.insert(partes, selecao) end
+  local texto = table.concat(partes, ". "):gsub("%s+", " ")
+  if utf8.len(texto) and utf8.len(texto) > 150 then texto = texto:sub(1, utf8.offset(texto, 151) - 1) end
+  return utf8.len(texto) and texto or ""
 end
 
 local function entregar(texto, info)
@@ -646,6 +670,7 @@ local function gravar(comando)
   local s = { arq = arq, inicio = hs.timer.secondsSinceEpoch(), confirmado = 0, ultimoTam = 0, pedidosTrecho = {}, comando = comando }
   sessao = s
   log("gravar: inicio")
+  M.timerContexto = hs.timer.doAfter(0, function() s.contexto = contextoDaTela() end) -- fora do eventtap, que não pode demorar
   local entrada = (M.modoTeste and M.fonteTeste) and { "-re", "-i", M.fonteTeste } or { "-f", "avfoundation", "-i", ":default" }
   local args = { "-loglevel", "error", "-y" }
   for _, v in ipairs(entrada) do table.insert(args, v) end
@@ -658,7 +683,16 @@ local function gravar(comando)
       if s.relogio then s.relogio:stop(); s.relogio = nil end
       for i = #fila, 1, -1 do if fila[i].arq == arq then table.remove(fila, i) end end
       s.encerrada = true
-      hs.timer.doAfter(3, function() os.remove(arq) end)
+      if tamanhoDe(arq) >= CANCELADO_MIN and not M.modoTeste then
+        if cancelado then os.remove(cancelado.arq) end
+        cancelado = { arq = arq, ate = hs.timer.secondsSinceEpoch() + CANCELADO_DURA }
+        if M.timerCancelado then M.timerCancelado:stop() end
+        M.timerCancelado = hs.timer.doAfter(CANCELADO_DURA, function()
+          if cancelado then os.remove(cancelado.arq); cancelado = nil end
+        end)
+      else
+        M.timerApagar = hs.timer.doAfter(3, function() os.remove(arq) end)
+      end
       M.atualizarMenu("🎙")
       return
     end
@@ -798,6 +832,21 @@ function M.retranscrever()
   end })
 end
 
+function M.recuperarCancelado()
+  if not cancelado then return end
+  local arq = cancelado.arq
+  cancelado = nil
+  if M.timerCancelado then M.timerCancelado:stop() end
+  motorIniciar()
+  mostrar("Transcrevendo", COR.pensa)
+  M.atualizarMenu("⏳")
+  pedir({ tipo = "recuperar", prioridade = true, arq = arq, de = 0, ate = tamanhoDe(arq), prompt = vocabulario, cb = function(t)
+    os.remove(arq)
+    if t == nil or t == "" then mostrarErro("Não saiu texto desse áudio."); M.atualizarMenu("🎙"); return end
+    M.refinar(ajustar(t), entregar)
+  end })
+end
+
 local function abrirArquivo(c) hs.execute('open "' .. c .. '"') end
 
 -- Salva a chave copiada fora do repositório, sem passar por chat nem terminal, e testa
@@ -818,6 +867,30 @@ function M.salvarChaveCopiada()
   iaPedir("Responda só: ok", "teste", 15, function(t, motivo)
     hs.alert.show(t and "IA ligada e funcionando" or ("A chave não funcionou: " .. motivo), 4)
   end)
+end
+
+-- Dicionário: correção rápida e revisão semanal das palavras que o corretor não conhece
+function M.adicionarCorrecao()
+  hs.focus()
+  local b1, errado = hs.dialog.textPrompt("Adicionar correção", "O que o Whisper escreve de errado? (ex.: MEC)", "", "Continuar", "Cancelar")
+  if b1 ~= "Continuar" or not errado:find("%S") then return end
+  local b2, certo = hs.dialog.textPrompt("Adicionar correção", "Como deve ficar? (ex.: Mac)", "", "Salvar", "Cancelar")
+  if b2 ~= "Salvar" or not certo:find("%S") then return end
+  local f = io.open(ARQ_DICIONARIO, "a")
+  if not f then return end
+  f:write(errado, " => ", certo, "\n")
+  f:close()
+  carregarRegras()
+  hs.alert.show("Correção salva: " .. errado .. " vira " .. certo, 2)
+end
+
+function M.revisarPalavras(depois)
+  M.tarefaRevisao = hs.task.new("/usr/bin/swift", function(codigo, saida, erro)
+    log("revisao", codigo, (erro or ""):sub(-200))
+    hs.settings.set("ditado.revisao", os.time())
+    if depois then depois(codigo == 0, tonumber((saida or ""):match("%d+")) or 0) end
+  end, { PASTA .. "revisar-palavras.swift", ARQ_DICIONARIO })
+  M.tarefaRevisao:start()
 end
 
 function M.alternarIA()
@@ -848,6 +921,7 @@ local function menuItens()
     { title = "Colar o último ditado (⌃⌥V)", fn = M.colarUltimo, disabled = ultimoTexto == nil },
     { title = "Colar o último sem a edição da IA", fn = M.colarUltimoBruto, disabled = ultimoBruto == nil },
     { title = "Transcrever de novo o último áudio", fn = M.retranscrever, disabled = ultimoAudio == nil },
+    { title = "Recuperar o ditado cancelado (até 10 min)", fn = M.recuperarCancelado, disabled = cancelado == nil },
   }
   if #recentes > 0 then
     table.insert(itens, { title = "-" })
@@ -861,6 +935,13 @@ local function menuItens()
     { title = "Limpeza com IA", checked = iaLigada, fn = M.alternarIA },
     { title = iaChave() and "Trocar a chave da IA (copie a nova antes)" or "Ativar a IA (copie a chave antes)", fn = M.salvarChaveCopiada },
     { title = "Abrir o histórico de hoje", fn = function() abrirArquivo(HISTORICO .. os.date("%Y-%m-%d") .. ".md") end },
+    { title = "Adicionar correção", fn = M.adicionarCorrecao },
+    { title = "Revisar palavras da semana", fn = function()
+      hs.alert.show("Revisando o histórico…", 1)
+      M.revisarPalavras(function(ok)
+        if ok then abrirArquivo(HISTORICO .. "revisao.md") else hs.alert.show("A revisão falhou: veja o log técnico", 3) end
+      end)
+    end },
     { title = "Editar o dicionário", fn = function() abrirArquivo(ARQ_DICIONARIO) end },
     { title = "Editar os atalhos de voz", fn = function() abrirArquivo(ARQ_ATALHOS) end },
     { title = "Editar o tom de cada app", fn = function() abrirArquivo(ARQ_ESTILOS) end },
@@ -890,6 +971,17 @@ hs.timer.doAfter(0.5, motorIniciar)
 M.teclaTap:start()
 M.outrasTap:start()
 
+-- Uma vez por semana, avisa se há palavras para revisar
+M.vigiaRevisao = hs.timer.doEvery(6 * 3600, function()
+  if os.time() - (hs.settings.get("ditado.revisao") or 0) < 7 * 86400 then return end
+  M.revisarPalavras(function(ok, n)
+    if ok and n > 0 then
+      hs.notify.new(function() abrirArquivo(HISTORICO .. "revisao.md") end,
+        { title = "Ditado", informativeText = n .. " palavras para revisar. Clique para abrir." }):send()
+    end
+  end)
+end)
+
 -- O macOS desliga eventtaps que demoram; religa se acontecer. Também tira o modelo da memória se ficar ocioso
 M.vigia = hs.timer.doEvery(5, function()
   if not M.teclaTap:isEnabled() then M.teclaTap:start() end
@@ -902,6 +994,8 @@ end)
 -- Testes: simula o ditado com um arquivo de áudio em vez do microfone
 function M.testeIniciar(arquivo, comando, selecao) M.modoTeste = true; M.resultadoTeste = nil; M.selecaoTeste = selecao; M.fonteTeste = arquivo; gravar(comando) end
 function M.iaErro() return iaUltimoErro end
+function M.testeContexto() return contextoDaTela() end
+function M.testeCancelado() return cancelado and cancelado.arq end
 function M.testeParar() parar(); M.fonteTeste = nil end
 function M.testeFim() M.modoTeste = false; M.fonteTeste = nil; M.selecaoTeste = nil end
 function M.motorPronto() return motor.pronto end

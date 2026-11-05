@@ -1,0 +1,11 @@
+# Uma frase por linha. As duas últimas são para gravar sussurrando.
+Preciso do webhook do Patrimônio Brasil funcionando na página até as três da tarde.
+O template da Infobip foi aprovado como utilidade e custa oito centavos por mensagem.
+Coloca no n8n um fluxo que lê a planilha e grava os leads no ActiveCampaign.
+Abre o Orca, confere o ditado no Hammerspoon e me diz se o Whisper carregou no Mac.
+A Dra. Elaine e o Victor Hugo pediram o relatório do SendFlow até sexta-feira.
+Manda o link do grupo no Unnichat e confere quantos cliques entraram no Switchy.
+A live começa às vinte horas do dia nove de novembro, horário de Brasília.
+Depois do disparo, atualiza a aba de métricas e me manda o custo por lead.
+Estou falando baixo porque tem gente aqui, mas preciso do webhook funcionando hoje.
+Confere o template na Infobip e me avisa quando a planilha estiver atualizada.
