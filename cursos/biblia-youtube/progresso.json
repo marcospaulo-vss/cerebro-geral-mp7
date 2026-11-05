@@ -631,7 +631,8 @@
   975,
   976,
   977,
-  978
+  978,
+  979
  ],
  "historico": [
   {
@@ -9410,6 +9411,20 @@
    "bytes_texto": 23223,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/55-galatas.md",
+   "commit": "5fd3878f"
+  },
+  {
+   "id": 979,
+   "tag": "[BIB-0979]",
+   "titulo": "Efésios — Cid Moreira",
+   "fim": "2026-11-05 20:05:04",
+   "segundos": 43.5,
+   "videos": 6,
+   "palavras": 3723,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 22685,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/56-efesios.md",
    "commit": ""
   }
  ],
@@ -9469,13 +9484,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 978,
-  "tag": "[BIB-0978]",
-  "titulo": "Gálatas — Cid Moreira",
+  "msg_id": 979,
+  "tag": "[BIB-0979]",
+  "titulo": "Efésios — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:03:25",
+  "inicio": "2026-11-05 20:04:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
