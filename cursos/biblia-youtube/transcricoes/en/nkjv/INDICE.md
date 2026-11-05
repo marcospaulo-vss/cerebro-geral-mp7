@@ -20,7 +20,7 @@ atualizado: 2026-11-05
 | [1 Samuel](09-1-samuel.md) | The Bible-smith Project | 2:06:40 | 24.480 | Legenda automática do YouTube (en-orig) |
 | [2 Samuel](10-2-samuel.md) | The Bible-smith Project | 1:49:07 | 20.228 | Legenda automática do YouTube (en-orig) |
 | [1 Reis](11-1-reis.md) | The Bible-smith Project | 2:08:34 | 23.766 | Legenda automática do YouTube (en-orig) |
-| 2 Reis | The Bible-smith Project | 2:00:24 | na fila | |
+| [2 Reis](12-2-reis.md) | The Bible-smith Project | 2:00:24 | 23.000 | Legenda automática do YouTube (en-orig) |
 | 1 Crônicas | The Bible-smith Project | 1:59:26 | na fila | |
 | 2 Crônicas | The Bible-smith Project | 2:15:24 | na fila | |
 | Esdras | The Bible-smith Project | 40:55 | na fila | |
