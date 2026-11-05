@@ -229,7 +229,8 @@
   234,
   235,
   236,
-  237
+  237,
+  238
  ],
  "historico": [
   {
@@ -3380,6 +3381,20 @@
    "bytes_texto": 16856,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/40-miqueias.md",
+   "commit": "c0502594"
+  },
+  {
+   "id": 238,
+   "tag": "[BIB-0238]",
+   "titulo": "Naum — ACF",
+   "fim": "2026-11-05 17:28:40",
+   "segundos": 6.8,
+   "videos": 1,
+   "palavras": 1180,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7666,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/41-naum.md",
    "commit": ""
   }
  ],
@@ -3395,13 +3410,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 237,
-  "tag": "[BIB-0237]",
-  "titulo": "Miqueias — ACF",
+  "msg_id": 238,
+  "tag": "[BIB-0238]",
+  "titulo": "Naum — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:28:17",
+  "inicio": "2026-11-05 17:28:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
