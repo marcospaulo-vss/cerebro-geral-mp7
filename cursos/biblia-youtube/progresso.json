@@ -164,7 +164,8 @@
   300,
   301,
   302,
-  303
+  303,
+  304
  ],
  "historico": [
   {
@@ -2405,6 +2406,20 @@
    "bytes_texto": 18804,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/40-miqueias.md",
+   "commit": "bc93860"
+  },
+  {
+   "id": 304,
+   "tag": "[BIB-0304]",
+   "titulo": "Naum — NTLH",
+   "fim": "2026-11-05 17:10:21",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 1192,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7883,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/41-naum.md",
    "commit": ""
   }
  ],
@@ -2420,13 +2435,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 303,
-  "tag": "[BIB-0303]",
-  "titulo": "Miqueias — NTLH",
+  "msg_id": 304,
+  "tag": "[BIB-0304]",
+  "titulo": "Naum — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:10:00",
+  "inicio": "2026-11-05 17:10:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
