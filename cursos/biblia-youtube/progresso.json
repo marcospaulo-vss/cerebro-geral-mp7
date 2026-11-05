@@ -195,7 +195,8 @@
   331,
   332,
   333,
-  334
+  334,
+  335
  ],
  "historico": [
   {
@@ -2870,6 +2871,20 @@
    "bytes_texto": 5500,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/72-judas.md",
+   "commit": "a8472435"
+  },
+  {
+   "id": 335,
+   "tag": "[BIB-0335]",
+   "titulo": "Apocalipse — NTLH",
+   "fim": "2026-11-05 17:19:13",
+   "segundos": 8.9,
+   "videos": 1,
+   "palavras": 11592,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 67985,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -2885,13 +2900,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 334,
-  "tag": "[BIB-0334]",
-  "titulo": "Judas — NTLH",
+  "msg_id": 335,
+  "tag": "[BIB-0335]",
+  "titulo": "Apocalipse — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:18:48",
+  "inicio": "2026-11-05 17:19:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
