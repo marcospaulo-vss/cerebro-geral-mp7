@@ -614,7 +614,8 @@
   957,
   958,
   959,
-  960
+  960,
+  961
  ],
  "historico": [
   {
@@ -9155,6 +9156,20 @@
    "bytes_texto": 25039,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/37-amos.md",
+   "commit": "30bd6b48"
+  },
+  {
+   "id": 961,
+   "tag": "[BIB-0961]",
+   "titulo": "Obadias — Cid Moreira",
+   "fim": "2026-11-05 19:49:41",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 615,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 4428,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/38-obadias.md",
    "commit": ""
   }
  ],
@@ -9213,13 +9228,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 960,
-  "tag": "[BIB-0960]",
-  "titulo": "Amós — Cid Moreira",
+  "msg_id": 961,
+  "tag": "[BIB-0961]",
+  "titulo": "Obadias — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:49:21",
+  "inicio": "2026-11-05 19:49:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
