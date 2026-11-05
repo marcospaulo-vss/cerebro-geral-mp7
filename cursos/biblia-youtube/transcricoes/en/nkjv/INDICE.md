@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | The Bible-smith Project | 3:28:00 | 37.569 | Legenda automática do YouTube (en-orig) |
 | [Êxodo](02-exodo.md) | The Bible-smith Project | 2:48:02 | 31.920 | Legenda automática do YouTube (en-orig) |
 | [Levítico](03-levitico.md) | The Bible-smith Project | 2:03:33 | 23.844 | Legenda automática do YouTube (en-orig) |
-| Números | The Bible-smith Project | 2:46:12 | na fila | |
+| [Números](04-numeros.md) | The Bible-smith Project | 2:46:12 | 31.099 | Legenda automática do YouTube (en-orig) |
 | Deuteronômio | The Bible-smith Project | 2:25:11 | na fila | |
 | Josué | The Bible-smith Project | 1:42:27 | na fila | |
 | Juízes | The Bible-smith Project | 1:37:27 | na fila | |

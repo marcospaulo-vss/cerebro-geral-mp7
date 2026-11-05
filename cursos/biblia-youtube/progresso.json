@@ -71,7 +71,8 @@
   864,
   669,
   670,
-  671
+  671,
+  672
  ],
  "historico": [
   {
@@ -1010,6 +1011,20 @@
    "bytes_texto": 125430,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/03-levitico.md",
+   "commit": "b6d49e8"
+  },
+  {
+   "id": 672,
+   "tag": "[BIB-0672]",
+   "titulo": "Números — NKJV",
+   "fim": "2026-11-05 16:41:46",
+   "segundos": 7.2,
+   "videos": 1,
+   "palavras": 31099,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 167089,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/04-numeros.md",
    "commit": ""
   }
  ],
@@ -1023,13 +1038,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 671,
-  "tag": "[BIB-0671]",
-  "titulo": "Levítico — NKJV",
+  "msg_id": 672,
+  "tag": "[BIB-0672]",
+  "titulo": "Números — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:41:22",
+  "inicio": "2026-11-05 16:41:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
