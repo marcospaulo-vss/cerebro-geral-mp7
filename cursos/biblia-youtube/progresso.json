@@ -157,7 +157,8 @@
   292,
   293,
   294,
-  295
+  295,
+  297
  ],
  "historico": [
   {
@@ -2300,12 +2301,27 @@
    "bytes_texto": 19309,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/31-lamentacoes.md",
+   "commit": "21866e1"
+  },
+  {
+   "id": 297,
+   "tag": "[BIB-0297]",
+   "titulo": "Daniel — NTLH",
+   "fim": "2026-11-05 17:08:23",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 10742,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 61488,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/34-daniel.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
   "ggetmvj_sBM": true,
-  "A5uC-9WnFjQ": true
+  "A5uC-9WnFjQ": true,
+  "GG05o86DxV4": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -2314,13 +2330,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 295,
-  "tag": "[BIB-0295]",
-  "titulo": "Lamentações — NTLH",
+  "msg_id": 297,
+  "tag": "[BIB-0297]",
+  "titulo": "Daniel — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:07:53",
+  "inicio": "2026-11-05 17:08:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

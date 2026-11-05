@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Jeremias](30-jeremias.md) | Nova Jerusalém | 4:55:01 | 39.974 | Legenda automática do YouTube (pt-orig) |
 | [Lamentações](31-lamentacoes.md) | Nova Jerusalém | 24:42 | 3.207 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Nova Jerusalém | 4:15:07 | na fila | |
-| Daniel | Nova Jerusalém | 1:20:44 | na fila | |
+| [Daniel](34-daniel.md) | Nova Jerusalém | 1:20:44 | 10.742 | Legenda automática do YouTube (pt-orig) |
 | Oseias | Nova Jerusalém | 43:09 | na fila | |
 | Joel | Nova Jerusalém | 14:40 | na fila | |
 | Amós | Nova Jerusalém | 32:55 | na fila | |
