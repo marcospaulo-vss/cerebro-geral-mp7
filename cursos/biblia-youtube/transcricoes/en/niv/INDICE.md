@@ -37,7 +37,7 @@ atualizado: 2026-11-05
 | [Ezequiel](33-ezequiel.md) | Fruit Tree | 4:11:00 | 36.088 | Legenda automática do YouTube (en-orig) |
 | [Daniel](34-daniel.md) | Fruit Tree | 1:13:26 | 10.581 | Legenda automática do YouTube (en-orig) |
 | [Oseias](35-oseias.md) | Fruit Tree | 35:33 | 4.906 | Legenda automática do YouTube (en-orig) |
-| Joel | Fruit Tree | 13:11 | na fila | |
+| [Joel](36-joel.md) | Fruit Tree | 13:11 | 1.855 | Legenda automática do YouTube (en-orig) |
 | Amós | Fruit Tree | 25:35 | na fila | |
 | Obadias | Fruit Tree | 03:54 | na fila | |
 | Jonas | Fruit Tree | 08:00 | na fila | |
