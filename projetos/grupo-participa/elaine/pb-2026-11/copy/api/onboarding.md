@@ -2,7 +2,7 @@
 tipo: copy
 canal: api
 atualizado: 2026-11-05
-status: montado; a troca depende do teste e do ok do Marcos Paulo
+status: no ar desde 05/11, pelo final 2976 (decisão do Marcos Paulo); Unnichat desligado
 ---
 
 # Onboarding do PB no n8n + Infobip 2976
@@ -11,11 +11,11 @@ status: montado; a troca depende do teste e do ok do Marcos Paulo
 
 1. **Template:** `pb_2026_11_on_mql_u5` e `pb_2026_11_on_ak1_u5`, imagem `pb_on_inscricao_v3.jpg`, um botão de resposta "Entrar no grupo" (`PB_GRUPO_MQL`, `PB_GRUPO_AK1`), sem link no corpo.
 2. **Clique:** abre a janela de 24h e envia mensagem normal com a imagem `imagens/pb_on_grupo_material_v2.jpg` (sem data e sem botão desenhado), o aviso do material na descrição do grupo, a agenda e o botão de link "Entrar no grupo" (`/whatsapp/1/message/interactive/url-button`; a Messages API descarta o botão quando há imagem).
-3. **Conferência:** `[pb-2026-11] ONBOARDING · CONFERÊNCIA` (5ulOr9X1YiRvg5hD), de 30 em 30 min, grava as abas "Inscritos · Receberam API" e "Inscritos · Não receberam API". O início é o primeiro envio real.
+3. **Conferência:** `[pb-2026-11] ONBOARDING · CONFERÊNCIA` (5ulOr9X1YiRvg5hD), de 1 em 1 min, grava as abas "Inscritos · Receberam API" e "Inscritos · Não receberam API". O início é o primeiro envio real.
 
 Os itens abaixo sobre `_u3` e "Acessar material" são a versão anterior.
 
-Migração das automações do Unnichat `MQL_1 - ONBOARDING (v2)` e `AK1_1 - ONBOARDING (07.10)`. Enquanto os endereços abaixo não forem ligados, o onboarding segue no Unnichat.
+Substituiu as automações do Unnichat `MQL_1 - ONBOARDING (v2)` e `AK1_1 - ONBOARDING (07.10)`, desligadas em 05/11.
 
 ## Endereços de entrada (POST)
 
