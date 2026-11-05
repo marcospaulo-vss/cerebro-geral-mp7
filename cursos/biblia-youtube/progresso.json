@@ -524,7 +524,8 @@
   539,
   540,
   541,
-  542
+  542,
+  543
  ],
  "historico": [
   {
@@ -7805,6 +7806,20 @@
    "bytes_texto": 106131,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/09-1-samuel.md",
+   "commit": "25e9b056"
+  },
+  {
+   "id": 543,
+   "tag": "[BIB-0543]",
+   "titulo": "2 Samuel — Ave Maria (católica)",
+   "fim": "2026-11-05 18:56:32",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 14501,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 84955,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/10-2-samuel.md",
    "commit": ""
   }
  ],
@@ -7831,13 +7846,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 542,
-  "tag": "[BIB-0542]",
-  "titulo": "1 Samuel — Ave Maria (católica)",
+  "msg_id": 543,
+  "tag": "[BIB-0543]",
+  "titulo": "2 Samuel — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:56:10",
+  "inicio": "2026-11-05 18:56:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
