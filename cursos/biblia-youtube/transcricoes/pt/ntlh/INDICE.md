@@ -18,7 +18,7 @@ atualizado: 2026-11-05
 | [Juízes](07-juizes.md) | Nova Jerusalém | 2:02:08 | 16.784 | Legenda automática do YouTube (pt-orig) |
 | [Rute](08-rute.md) | Nova Jerusalém | 17:17 | 2.388 | Legenda automática do YouTube (pt-orig) |
 | [1 Samuel](09-1-samuel.md) | Nova Jerusalém | 2:45:40 | 22.657 | Legenda automática do YouTube (pt-orig) |
-| 2 Samuel | Nova Jerusalém | 2:12:42 | na fila | |
+| [2 Samuel](10-2-samuel.md) | Nova Jerusalém | 2:12:42 | 18.859 | Legenda automática do YouTube (pt-orig) |
 | 1 Reis | Nova Jerusalém | 2:41:35 | na fila | |
 | 2 Reis | Nova Jerusalém | 2:37:31 | na fila | |
 | 1 Crônicas | Nova Jerusalém | 2:38:10 | na fila | |
