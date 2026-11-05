@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [1 Pedro](67-1-pedro.md) | The Bible-smith Project | 16:58 | 2.422 | Legenda automática do YouTube (en-orig) |
 | [2 Pedro](68-2-pedro.md) | The Bible-smith Project | 10:57 | 1.516 | Legenda automática do YouTube (en-orig) |
 | [1 João](69-1-joao.md) | The Bible-smith Project | 17:06 | 2.532 | Legenda automática do YouTube (en-orig) |
-| 2 João | The Bible-smith Project | 02:11 | na fila | |
+| [2 João](70-2-joao.md) | The Bible-smith Project | 02:11 | 307 | Legenda automática do YouTube (en-orig) |
 | 3 João | The Bible-smith Project | 02:07 | na fila | |
 | Judas | The Bible-smith Project | 04:35 | na fila | |
 | Apocalipse | The Bible-smith Project | 1:16:49 | na fila | |

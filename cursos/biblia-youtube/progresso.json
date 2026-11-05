@@ -128,7 +128,8 @@
   726,
   727,
   728,
-  729
+  729,
+  730
  ],
  "historico": [
   {
@@ -1865,6 +1866,20 @@
    "bytes_texto": 13541,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/69-1-joao.md",
+   "commit": "84197c3"
+  },
+  {
+   "id": 730,
+   "tag": "[BIB-0730]",
+   "titulo": "2 João — NKJV",
+   "fim": "2026-11-05 17:00:06",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 307,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 2208,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/70-2-joao.md",
    "commit": ""
   }
  ],
@@ -1879,13 +1894,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 729,
-  "tag": "[BIB-0729]",
-  "titulo": "1 João — NKJV",
+  "msg_id": 730,
+  "tag": "[BIB-0730]",
+  "titulo": "2 João — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:59:45",
+  "inicio": "2026-11-05 17:00:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
