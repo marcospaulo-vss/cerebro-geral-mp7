@@ -62,7 +62,7 @@ atualizado: 2026-11-05
 | [Colossenses](58-colossenses.md) | Audio Bible Channel | 12:45 | 2.011 | Legenda automática do YouTube (en-orig) |
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | Audio Bible Channel | 11:50 | 1.869 | Legenda automática do YouTube (en-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Audio Bible Channel | 06:44 | 1.047 | Legenda automática do YouTube (en-orig) |
-| 1 Timóteo | Audio Bible Channel | 15:36 | na fila | |
+| [1 Timóteo](61-1-timoteo.md) | Audio Bible Channel | 15:36 | 2.284 | Legenda automática do YouTube (en-orig) |
 | 2 Timóteo | Audio Bible Channel | 11:26 | na fila | |
 | Tito | Audio Bible Channel | 06:34 | na fila | |
 | Filemom | Audio Bible Channel | 03:11 | na fila | |

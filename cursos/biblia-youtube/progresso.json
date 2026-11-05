@@ -370,7 +370,8 @@
   652,
   653,
   654,
-  655
+  655,
+  656
  ],
  "historico": [
   {
@@ -5495,6 +5496,20 @@
    "bytes_texto": 6299,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/60-2-tessalonicenses.md",
+   "commit": "725f6ee1"
+  },
+  {
+   "id": 656,
+   "tag": "[BIB-0656]",
+   "titulo": "1 Timóteo — KJV",
+   "fim": "2026-11-05 18:14:27",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2284,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13665,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -5521,13 +5536,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 655,
-  "tag": "[BIB-0655]",
-  "titulo": "2 Tessalonicenses — KJV",
+  "msg_id": 656,
+  "tag": "[BIB-0656]",
+  "titulo": "1 Timóteo — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:14:07",
+  "inicio": "2026-11-05 18:14:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
