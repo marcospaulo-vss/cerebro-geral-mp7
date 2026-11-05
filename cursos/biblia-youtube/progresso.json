@@ -600,7 +600,8 @@
   940,
   941,
   942,
-  943
+  943,
+  944
  ],
  "historico": [
   {
@@ -8945,6 +8946,20 @@
    "bytes_texto": 115898,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/13-1-cronicas.md",
+   "commit": "784d4a15"
+  },
+  {
+   "id": 944,
+   "tag": "[BIB-0944]",
+   "titulo": "2 Crônicas — Cid Moreira",
+   "fim": "2026-11-05 19:45:17",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 24638,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 150061,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -9000,13 +9015,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 943,
-  "tag": "[BIB-0943]",
-  "titulo": "1 Crônicas — Cid Moreira",
+  "msg_id": 944,
+  "tag": "[BIB-0944]",
+  "titulo": "2 Crônicas — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:44:56",
+  "inicio": "2026-11-05 19:45:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
