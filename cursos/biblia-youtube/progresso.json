@@ -269,7 +269,8 @@
   407,
   409,
   410,
-  414
+  414,
+  415
  ],
  "historico": [
   {
@@ -3980,6 +3981,20 @@
    "bytes_texto": 126202,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/13-1-cronicas.md",
+   "commit": "516555ea"
+  },
+  {
+   "id": 415,
+   "tag": "[BIB-0415]",
+   "titulo": "2 Crônicas — BKJ",
+   "fim": "2026-11-05 17:45:48",
+   "segundos": 7.3,
+   "videos": 1,
+   "palavras": 27426,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 165459,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -4001,13 +4016,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 414,
-  "tag": "[BIB-0414]",
-  "titulo": "1 Crônicas — BKJ",
+  "msg_id": 415,
+  "tag": "[BIB-0415]",
+  "titulo": "2 Crônicas — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:45:24",
+  "inicio": "2026-11-05 17:45:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

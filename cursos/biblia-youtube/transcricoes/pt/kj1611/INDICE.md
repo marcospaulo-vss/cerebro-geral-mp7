@@ -22,7 +22,7 @@ atualizado: 2026-11-05
 | 1 Reis | Bíblia King James, Áudio | 3:13:25 | na fila | |
 | 2 Reis | Bíblia King James, Áudio | 3:02:44 | na fila | |
 | [1 Crônicas](13-1-cronicas.md) | Bíblia King James. Áudio | 3:08:58 | 21.111 | Legenda automática do YouTube (pt-orig) |
-| 2 Crônicas | Bíblia King James, Áudio | 3:41:31 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | Bíblia King James. Áudio | 3:41:31 | 27.426 | Legenda automática do YouTube (pt-orig) |
 | Esdras | Bíblia King James, Áudio | 1:05:58 | na fila | |
 | Neemias | Bíblia King James, Áudio | 1:31:50 | na fila | |
 | Ester | Bíblia King James, Áudio | 52:29 | na fila | |
