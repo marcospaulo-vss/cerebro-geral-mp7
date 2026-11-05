@@ -663,7 +663,8 @@
   346,
   347,
   348,
-  349
+  349,
+  350
  ],
  "historico": [
   {
@@ -9891,6 +9892,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/14-2-cronicas.md",
    "commit": ""
+  },
+  {
+   "id": 350,
+   "tag": "[BIB-0350]",
+   "titulo": "Esdras — NVT",
+   "fim": "2026-11-05 20:23:47",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 6194,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 38491,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/15-esdras.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9949,13 +9964,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 349,
-  "tag": "[BIB-0349]",
-  "titulo": "2 Crônicas — NVT",
+  "msg_id": 350,
+  "tag": "[BIB-0350]",
+  "titulo": "Esdras — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:23:26",
+  "inicio": "2026-11-05 20:23:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

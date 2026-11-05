@@ -23,7 +23,7 @@ atualizado: 2026-11-05
 | [2 Reis](12-2-reis.md) | Evangelho Eterno | 2:28:43 | 19.459 | Legenda automática do YouTube (pt-orig) |
 | [1 Crônicas](13-1-cronicas.md) | Evangelho Eterno | 2:43:50 | 17.623 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Evangelho Eterno | 3:09:54 | 22.501 | Legenda automática do YouTube (pt-orig) |
-| Esdras | Evangelho Eterno | 56:19 | na fila | |
+| [Esdras](15-esdras.md) | Evangelho Eterno | 56:19 | 6.194 | Legenda automática do YouTube (pt-orig) |
 | Neemias | Evangelho Eterno | 1:20:31 | na fila | |
 | Ester | Evangelho Eterno | 40:08 | na fila | |
 | Jó | Evangelho Eterno | 2:27:32 | na fila | |
