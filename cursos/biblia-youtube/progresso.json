@@ -592,7 +592,8 @@
   932,
   933,
   934,
-  935
+  935,
+  936
  ],
  "historico": [
   {
@@ -8825,6 +8826,20 @@
    "bytes_texto": 153965,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/05-deuteronomio.md",
+   "commit": "c0020ec6"
+  },
+  {
+   "id": 936,
+   "tag": "[BIB-0936]",
+   "titulo": "Josué — Cid Moreira",
+   "fim": "2026-11-05 19:43:09",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 16320,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 96546,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/06-josue.md",
    "commit": ""
   }
  ],
@@ -8880,13 +8895,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 935,
-  "tag": "[BIB-0935]",
-  "titulo": "Deuteronômio — Cid Moreira",
+  "msg_id": 936,
+  "tag": "[BIB-0936]",
+  "titulo": "Josué — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:42:48",
+  "inicio": "2026-11-05 19:43:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

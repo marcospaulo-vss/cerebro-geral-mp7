@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Holy Bible | 3:30:14 | 21.667 | Legenda automática do YouTube (pt-orig) |
 | [Números](04-numeros.md) | Holy Bible | 5:01:05 | 25.289 | Legenda automática do YouTube (pt-orig) |
 | [Deuteronômio](05-deuteronomio.md) | Holy Bible | 4:43:49 | 25.340 | Legenda automática do YouTube (pt-orig) |
-| Josué | Holy Bible | 3:07:33 | na fila | |
+| [Josué](06-josue.md) | Holy Bible | 3:07:33 | 16.320 | Legenda automática do YouTube (pt-orig) |
 | Juízes | Holy Bible | 2:57:45 | na fila | |
 | Rute | Holy Bible | 23:00 | na fila | |
 | 1 Samuel | Holy Bible | 4:12:44 | na fila | |
