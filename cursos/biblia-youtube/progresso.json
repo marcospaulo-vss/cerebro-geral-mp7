@@ -51,7 +51,8 @@
   844,
   845,
   846,
-  847
+  847,
+  848
  ],
  "historico": [
   {
@@ -710,6 +711,20 @@
    "bytes_texto": 18222,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/55-galatas.md",
+   "commit": "b8ecbef"
+  },
+  {
+   "id": 848,
+   "tag": "[BIB-0848]",
+   "titulo": "Efésios — NIV",
+   "fim": "2026-11-05 16:36:17",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 3094,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 17741,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/56-efesios.md",
    "commit": ""
   }
  ],
@@ -723,13 +738,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 847,
-  "tag": "[BIB-0847]",
-  "titulo": "Gálatas — NIV",
+  "msg_id": 848,
+  "tag": "[BIB-0848]",
+  "titulo": "Efésios — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:35:56",
+  "inicio": "2026-11-05 16:36:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
