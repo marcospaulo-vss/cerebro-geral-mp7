@@ -57,7 +57,7 @@ atualizado: 2026-11-05
 | [1 Coríntios](53-1-corintios.md) | Audio Bible Channel | 1:02:02 | 9.534 | Legenda automática do YouTube (en-orig) |
 | [2 Coríntios](54-2-corintios.md) | Audio Bible Channel | 39:27 | 6.117 | Legenda automática do YouTube (en-orig) |
 | [Gálatas](55-galatas.md) | Audio Bible Channel | 19:35 | 3.116 | Legenda automática do YouTube (en-orig) |
-| Efésios | Audio Bible Channel | 19:06 | na fila | |
+| [Efésios](56-efesios.md) | Audio Bible Channel | 19:06 | 3.053 | Legenda automática do YouTube (en-orig) |
 | Filipenses | Audio Bible Channel | 13:57 | na fila | |
 | Colossenses | Audio Bible Channel | 12:45 | na fila | |
 | 1 Tessalonicenses | Audio Bible Channel | 11:50 | na fila | |
