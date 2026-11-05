@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Fruit Tree | 2:24:41 | 22.155 | Legenda automática do YouTube (en-orig) |
 | [Números](04-numeros.md) | Fruit Tree | 3:15:30 | 28.348 | Legenda automática do YouTube (en-orig) |
 | [Deuteronômio](05-deuteronomio.md) | Fruit Tree | 2:45:21 | 25.636 | Legenda automática do YouTube (en-orig) |
-| Josué | Fruit Tree | 1:47:45 | na fila | |
+| [Josué](06-josue.md) | Fruit Tree | 1:47:45 | 16.318 | Legenda automática do YouTube (en-orig) |
 | Juízes | Fruit Tree | 1:47:28 | na fila | |
 | Rute | Fruit Tree | 15:17 | na fila | |
 | 1 Samuel | Fruit Tree | 2:26:33 | na fila | |
