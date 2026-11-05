@@ -26,7 +26,7 @@ atualizado: 2026-11-05
 | [Esdras](15-esdras.md) | Audio Bible Channel | 45:34 | 7.420 | Legenda automática do YouTube (en-orig) |
 | [Neemias](16-neemias.md) | Audio Bible Channel | 1:03:49 | 10.460 | Legenda automática do YouTube (en-orig) |
 | [Ester](19-ester.md) | Audio Bible Channel | 34:32 | 5.686 | Legenda automática do YouTube (en-orig) |
-| Jó | Audio Bible Channel | 2:03:11 | na fila | |
+| [Jó](22-jo.md) | Audio Bible Channel | 2:03:11 | 18.214 | Legenda automática do YouTube (en-orig) |
 | Salmos | Audio Bible Channel | 4:36:24 | na fila | |
 | Provérbios | Audio Bible Channel | 1:34:53 | na fila | |
 | Eclesiastes | Audio Bible Channel | 33:15 | na fila | |
