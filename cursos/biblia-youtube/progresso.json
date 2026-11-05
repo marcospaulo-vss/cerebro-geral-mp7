@@ -207,7 +207,8 @@
   212,
   213,
   214,
-  215
+  215,
+  216
  ],
  "historico": [
   {
@@ -3050,6 +3051,20 @@
    "bytes_texto": 125121,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/11-1-reis.md",
+   "commit": "7523067a"
+  },
+  {
+   "id": 216,
+   "tag": "[BIB-0216]",
+   "titulo": "2 Reis — ACF",
+   "fim": "2026-11-05 17:22:32",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 20394,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 115859,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -3065,13 +3080,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 215,
-  "tag": "[BIB-0215]",
-  "titulo": "1 Reis — ACF",
+  "msg_id": 216,
+  "tag": "[BIB-0216]",
+  "titulo": "2 Reis — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:22:12",
+  "inicio": "2026-11-05 17:22:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
