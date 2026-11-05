@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Canal Cristiano Colombia | 1:53:12 | 18.659 | Legenda automática do YouTube (es-orig) |
 | [Números](04-numeros.md) | Canal Cristiano Colombia | 2:48:33 | 28.199 | Legenda automática do YouTube (es-orig) |
 | [Deuteronômio](05-deuteronomio.md) | Canal Cristiano Colombia | 2:20:01 | 24.427 | Legenda automática do YouTube (es-orig) |
-| Josué | Canal Cristiano Colombia | 1:40:23 | na fila | |
+| [Josué](06-josue.md) | Canal Cristiano Colombia | 1:40:23 | 17.041 | Legenda automática do YouTube (es-orig) |
 | Juízes | Canal Cristiano Colombia | 1:36:46 | na fila | |
 | Rute | Canal Cristiano Colombia | 13:00 | na fila | |
 | 1 Samuel | Canal Cristiano Colombia | 2:11:03 | na fila | |
