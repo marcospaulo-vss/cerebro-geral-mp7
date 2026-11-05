@@ -543,7 +543,8 @@
   559,
   560,
   561,
-  562
+  562,
+  563
  ],
  "historico": [
   {
@@ -8090,6 +8091,20 @@
    "bytes_texto": 18242,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/31-lamentacoes.md",
+   "commit": "5ef41e65"
+  },
+  {
+   "id": 563,
+   "tag": "[BIB-0563]",
+   "titulo": "Ezequiel — Ave Maria (católica)",
+   "fim": "2026-11-05 19:02:39",
+   "segundos": 8.7,
+   "videos": 1,
+   "palavras": 32762,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 199833,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -8117,13 +8132,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 562,
-  "tag": "[BIB-0562]",
-  "titulo": "Lamentações — Ave Maria (católica)",
+  "msg_id": 563,
+  "tag": "[BIB-0563]",
+  "titulo": "Ezequiel — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:02:11",
+  "inicio": "2026-11-05 19:02:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
