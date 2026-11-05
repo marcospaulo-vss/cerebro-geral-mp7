@@ -492,7 +492,8 @@
   904,
   905,
   906,
-  907
+  907,
+  908
  ],
  "historico": [
   {
@@ -7325,6 +7326,20 @@
    "bytes_texto": 100787,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/50-joao.md",
+   "commit": "67bdc572"
+  },
+  {
+   "id": 908,
+   "tag": "[BIB-0908]",
+   "titulo": "Atos — RVR1960",
+   "fim": "2026-11-05 18:47:36",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 21912,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 133491,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/51-atos.md",
    "commit": ""
   }
  ],
@@ -7351,13 +7366,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 907,
-  "tag": "[BIB-0907]",
-  "titulo": "João — RVR1960",
+  "msg_id": 908,
+  "tag": "[BIB-0908]",
+  "titulo": "Atos — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:47:15",
+  "inicio": "2026-11-05 18:47:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
