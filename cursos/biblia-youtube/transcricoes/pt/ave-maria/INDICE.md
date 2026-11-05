@@ -1,0 +1,80 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# Ave Maria (católica)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Bíblia Católica Online | 3:53:24 | 28.319 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Bíblia Católica Online | 3:07:02 | na fila | |
+| Levítico | Bíblia Católica Online | 2:11:02 | na fila | |
+| Números | Bíblia Católica Online | 3:04:08 | na fila | |
+| Deuteronômio | Bíblia Católica Online | 2:37:18 | na fila | |
+| Josué | Bíblia Católica Online | 1:48:01 | na fila | |
+| Juízes | Bíblia Católica Online | 1:50:56 | na fila | |
+| Rute | Bíblia Católica Online | 16:02 | na fila | |
+| 1 Samuel | Bíblia Católica Online | 2:27:14 | na fila | |
+| 2 Samuel | Bíblia Católica Online | 2:02:06 | na fila | |
+| 1 Reis | Bíblia Católica Online | 2:22:40 | na fila | |
+| 2 Reis | Bíblia Católica Online | 2:19:03 | na fila | |
+| 1 Crônicas | Bíblia Católica Online | 2:14:25 | na fila | |
+| 2 Crônicas | Bíblia Católica Online | 2:37:29 | na fila | |
+| Esdras | Bíblia Católica Online | 46:51 | na fila | |
+| Neemias | Bíblia Católica Online | 1:07:35 | na fila | |
+| Tobias | Bíblia Católica Online | 44:54 | na fila | |
+| Ester | Bíblia Católica Online | 51:46 | na fila | |
+| 1 Macabeus | Bíblia Católica Online | 2:16:59 | na fila | |
+| Jó | Bíblia Católica Online | 1:54:44 | na fila | |
+| Salmos | Bíblia Católica Online | 4:36:48 | na fila | |
+| Provérbios | Bíblia Católica Online | 1:34:12 | na fila | |
+| Eclesiastes | Bíblia Católica Online | 35:11 | na fila | |
+| Cânticos | Bíblia Católica Online | 18:17 | na fila | |
+| Sabedoria | Bíblia Católica Online | 1:06:22 | na fila | |
+| Eclesiástico | Bíblia Católica Online | 3:14:37 | na fila | |
+| Isaías | Bíblia Católica Online | 3:41:35 | na fila | |
+| Jeremias | Bíblia Católica Online | 4:14:41 | na fila | |
+| Lamentações | Bíblia Católica Online | 24:15 | na fila | |
+| Ezequiel | Bíblia Católica Online | 3:48:28 | na fila | |
+| Daniel | Bíblia Católica Online | 1:34:32 | na fila | |
+| Oseias | Bíblia Católica Online | 30:54 | na fila | |
+| Joel | Bíblia Católica Online | 12:45 | na fila | |
+| Amós | Bíblia Católica Online | 25:45 | na fila | |
+| Obadias | Bíblia Católica Online | 04:34 | na fila | |
+| Jonas | Bíblia Católica Online | 09:01 | na fila | |
+| Miqueias | Bíblia Católica Online | 19:17 | na fila | |
+| Naum | Bíblia Católica Online | 08:39 | na fila | |
+| Habacuque | Bíblia Católica Online | 10:06 | na fila | |
+| Sofonias | Bíblia Católica Online | 10:29 | na fila | |
+| Ageu | Bíblia Católica Online | 07:41 | na fila | |
+| Zacarias | Bíblia Católica Online | 39:01 | na fila | |
+| Malaquias | Bíblia Católica Online | 12:07 | na fila | |
+| Mateus | Bíblia Católica Online | 2:21:05 | na fila | |
+| Marcos | Bíblia Católica Online | 1:27:52 | na fila | |
+| Lucas | Bíblia Católica Online | 2:29:37 | na fila | |
+| João | Bíblia Católica Online | 1:53:50 | na fila | |
+| Atos | Bíblia Católica Online | 2:25:39 | na fila | |
+| Romanos | Bíblia Católica Online | 1:05:06 | na fila | |
+| 1 Coríntios | Bíblia Católica Online | 1:03:46 | na fila | |
+| 2 Coríntios | Bíblia Católica Online | 42:42 | na fila | |
+| Gálatas | Bíblia Católica Online | 21:20 | na fila | |
+| Efésios | Bíblia Católica Online | 20:26 | na fila | |
+| Filipenses | Bíblia Católica Online | 15:11 | na fila | |
+| Colossenses | Bíblia Católica Online | 14:28 | na fila | |
+| 1 Tessalonicenses | Bíblia Católica Online | 13:38 | na fila | |
+| 2 Tessalonicenses | Bíblia Católica Online | 07:35 | na fila | |
+| 1 Timóteo | Bíblia Católica Online | 16:51 | na fila | |
+| 2 Timóteo | Bíblia Católica Online | 12:15 | na fila | |
+| Tito | Bíblia Católica Online | 07:14 | na fila | |
+| Filemom | Bíblia Católica Online | 03:39 | na fila | |
+| Hebreus | Bíblia Católica Online | 46:59 | na fila | |
+| Tiago | Bíblia Católica Online | 16:26 | na fila | |
+| 2 Pedro | Bíblia Católica Online | 10:40 | na fila | |
+| 1 João | Bíblia Católica Online | 16:19 | na fila | |
+| 2 João | Bíblia Católica Online | 02:34 | na fila | |
+| 3 João | Bíblia Católica Online | 02:44 | na fila | |
+| Judas | Bíblia Católica Online | 05:00 | na fila | |
+| Apocalipse | Bíblia Católica Online | 1:10:50 | na fila | |
