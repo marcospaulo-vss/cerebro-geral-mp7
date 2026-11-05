@@ -25,7 +25,7 @@ atualizado: 2026-11-05
 | [2 Crônicas](14-2-cronicas.md) | Holy Bible | 4:19:22 | 24.638 | Legenda automática do YouTube (pt-orig) |
 | [Esdras](15-esdras.md) | Holy Bible | 1:14:13 | 6.569 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Holy Bible | 1:58:58 | 10.280 | Legenda automática do YouTube (pt-orig) |
-| Ester | Holy Bible | 58:36 | na fila | |
+| [Ester](19-ester.md) | Holy Bible | 58:36 | 5.305 | Legenda automática do YouTube (pt-orig) |
 | Jó | Holy Bible | 3:30:01 | na fila | |
 | Salmos | Holy Bible | 8:59:10 | na fila | |
 | Provérbios | Holy Bible | 2:53:55 | na fila | |
