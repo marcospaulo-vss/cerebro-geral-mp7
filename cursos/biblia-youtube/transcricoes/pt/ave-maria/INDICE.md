@@ -62,7 +62,7 @@ atualizado: 2026-11-05
 | [2 Coríntios](54-2-corintios.md) | Bíblia Católica Online | 42:42 | 5.772 | Legenda manual do YouTube (pt-BR) |
 | Gálatas | Bíblia Católica Online | 21:20 | na fila | |
 | [Efésios](56-efesios.md) | Bíblia Católica Online | 20:26 | 2.825 | Legenda manual do YouTube (pt-BR) |
-| Filipenses | Bíblia Católica Online | 15:11 | na fila | |
+| [Filipenses](57-filipenses.md) | Bíblia Católica Online | 15:11 | 2.066 | Legenda manual do YouTube (pt-BR) |
 | Colossenses | Bíblia Católica Online | 14:28 | na fila | |
 | 1 Tessalonicenses | Bíblia Católica Online | 13:38 | na fila | |
 | 2 Tessalonicenses | Bíblia Católica Online | 07:35 | na fila | |
