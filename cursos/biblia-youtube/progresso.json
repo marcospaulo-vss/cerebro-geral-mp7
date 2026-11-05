@@ -586,7 +586,8 @@
   68,
   69,
   70,
-  71
+  71,
+  72
  ],
  "historico": [
   {
@@ -8735,6 +8736,20 @@
    "bytes_texto": 93556,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/05-deuteronomio.md",
+   "commit": "d037bb28"
+  },
+  {
+   "id": 72,
+   "tag": "[BIB-0072]",
+   "titulo": "Salmos — NAA",
+   "fim": "2026-11-05 19:41:32",
+   "segundos": 157.9,
+   "videos": 18,
+   "palavras": 4546,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 28554,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/23-salmos.md",
    "commit": ""
   }
  ],
@@ -8781,17 +8796,22 @@
    "tag": "[BIB-0071]",
    "titulo": "Deuteronômio — NAA",
    "motivo": "livro com capítulo faltando"
+  },
+  {
+   "tag": "[BIB-0072]",
+   "titulo": "Salmos — NAA",
+   "motivo": "livro com capítulo faltando"
   }
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 71,
-  "tag": "[BIB-0071]",
-  "titulo": "Deuteronômio — NAA",
+  "msg_id": 72,
+  "tag": "[BIB-0072]",
+  "titulo": "Salmos — NAA",
   "modulo": "pt/naa",
-  "submodulo": "Bíblia em Audio",
+  "submodulo": "Bíblia 100%",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:35:48",
+  "inicio": "2026-11-05 19:38:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
