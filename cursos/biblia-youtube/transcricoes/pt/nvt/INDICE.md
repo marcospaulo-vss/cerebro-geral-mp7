@@ -51,7 +51,7 @@ atualizado: 2026-11-05
 | [Mateus](47-mateus.md) | Evangelho Eterno | 2:51:25 | 20.686 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Evangelho Eterno | 1:46:53 | 13.212 | Legenda automática do YouTube (pt-orig) |
 | [Lucas](49-lucas.md) | Evangelho Eterno | 2:53:35 | 22.070 | Legenda automática do YouTube (pt-orig) |
-| João | Evangelho Eterno | 2:12:57 | na fila | |
+| [João](50-joao.md) | Evangelho Eterno | 2:12:57 | 16.620 | Legenda automática do YouTube (pt-orig) |
 | Atos | Evangelho Eterno | 2:47:54 | na fila | |
 | Romanos | Wesley Moura | 1:17:13 | na fila | |
 | 1 Coríntios | Wesley Moura | 1:11:42 | na fila | |
