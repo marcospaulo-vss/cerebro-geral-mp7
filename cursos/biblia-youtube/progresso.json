@@ -349,7 +349,8 @@
   631,
   632,
   633,
-  634
+  634,
+  635
  ],
  "historico": [
   {
@@ -5180,6 +5181,20 @@
    "bytes_texto": 7540,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/39-jonas.md",
+   "commit": "7ec0e914"
+  },
+  {
+   "id": 635,
+   "tag": "[BIB-0635]",
+   "titulo": "Miqueias — KJV",
+   "fim": "2026-11-05 18:08:35",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 3150,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 17517,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -5206,13 +5221,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 634,
-  "tag": "[BIB-0634]",
-  "titulo": "Jonas — KJV",
+  "msg_id": 635,
+  "tag": "[BIB-0635]",
+  "titulo": "Miqueias — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:08:14",
+  "inicio": "2026-11-05 18:08:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
