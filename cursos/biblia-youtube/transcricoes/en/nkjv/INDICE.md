@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | The Bible-smith Project | 4:13:05 | 43.645 | Legenda automática do YouTube (en-orig) |
 | [Provérbios](24-proverbios.md) | The Bible-smith Project | 1:26:01 | 14.886 | Legenda automática do YouTube (en-orig) |
 | [Eclesiastes](25-eclesiastes.md) | The Bible-smith Project | 29:54 | 5.371 | Legenda automática do YouTube (en-orig) |
-| Isaías | The Bible-smith Project | 3:21:40 | na fila | |
+| [Isaías](29-isaias.md) | The Bible-smith Project | 3:21:40 | 36.270 | Legenda automática do YouTube (en-orig) |
 | Jeremias | The Bible-smith Project | 3:40:47 | na fila | |
 | Lamentações | The Bible-smith Project | 17:48 | na fila | |
 | Ezequiel | The Bible-smith Project | 3:11:14 | na fila | |

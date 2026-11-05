@@ -88,7 +88,8 @@
   686,
   687,
   688,
-  689
+  689,
+  690
  ],
  "historico": [
   {
@@ -1265,6 +1266,20 @@
    "bytes_texto": 28620,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/25-eclesiastes.md",
+   "commit": "93c1501"
+  },
+  {
+   "id": 690,
+   "tag": "[BIB-0690]",
+   "titulo": "Isaías — NKJV",
+   "fim": "2026-11-05 16:46:47",
+   "segundos": 7.1,
+   "videos": 1,
+   "palavras": 36270,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 194041,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/29-isaias.md",
    "commit": ""
   }
  ],
@@ -1279,13 +1294,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 689,
-  "tag": "[BIB-0689]",
-  "titulo": "Eclesiastes — NKJV",
+  "msg_id": 690,
+  "tag": "[BIB-0690]",
+  "titulo": "Isaías — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:46:23",
+  "inicio": "2026-11-05 16:46:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
