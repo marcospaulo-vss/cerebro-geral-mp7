@@ -352,7 +352,8 @@
   634,
   635,
   636,
-  637
+  637,
+  638
  ],
  "historico": [
   {
@@ -5225,6 +5226,20 @@
    "bytes_texto": 8769,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/42-habacuque.md",
+   "commit": "ba1398bb"
+  },
+  {
+   "id": 638,
+   "tag": "[BIB-0638]",
+   "titulo": "Sofonias — KJV",
+   "fim": "2026-11-05 18:09:21",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1621,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 9379,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -5251,13 +5266,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 637,
-  "tag": "[BIB-0637]",
-  "titulo": "Habacuque — KJV",
+  "msg_id": 638,
+  "tag": "[BIB-0638]",
+  "titulo": "Sofonias — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:09:01",
+  "inicio": "2026-11-05 18:09:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
