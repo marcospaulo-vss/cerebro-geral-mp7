@@ -18,7 +18,7 @@ atualizado: 2026-11-05
 | [Juízes](07-juizes.md) | Evangelho Eterno | 2:11:35 | 15.358 | Legenda automática do YouTube (pt-orig) |
 | [Rute](08-rute.md) | Evangelho Eterno | 17:26 | 2.127 | Legenda automática do YouTube (pt-orig) |
 | [1 Samuel](09-1-samuel.md) | Evangelho Eterno | 2:37:54 | 20.082 | Legenda automática do YouTube (pt-orig) |
-| 2 Samuel | Evangelho Eterno | 2:07:53 | na fila | |
+| [2 Samuel](10-2-samuel.md) | Evangelho Eterno | 2:07:53 | 16.654 | Legenda automática do YouTube (pt-orig) |
 | 1 Reis | Evangelho Eterno | 2:32:33 | na fila | |
 | 2 Reis | Evangelho Eterno | 2:28:43 | na fila | |
 | 1 Crônicas | Evangelho Eterno | 2:43:50 | na fila | |
