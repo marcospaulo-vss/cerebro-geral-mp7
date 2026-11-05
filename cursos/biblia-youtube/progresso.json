@@ -347,7 +347,8 @@
   629,
   630,
   631,
-  632
+  632,
+  633
  ],
  "historico": [
   {
@@ -5150,6 +5151,20 @@
    "bytes_texto": 23279,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/37-amos.md",
+   "commit": "00f27da4"
+  },
+  {
+   "id": 633,
+   "tag": "[BIB-0633]",
+   "titulo": "Obadias — KJV",
+   "fim": "2026-11-05 18:08:03",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 669,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 4349,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/38-obadias.md",
    "commit": ""
   }
  ],
@@ -5176,13 +5191,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 632,
-  "tag": "[BIB-0632]",
-  "titulo": "Amós — KJV",
+  "msg_id": 633,
+  "tag": "[BIB-0633]",
+  "titulo": "Obadias — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:07:42",
+  "inicio": "2026-11-05 18:07:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
