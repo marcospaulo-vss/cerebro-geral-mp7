@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | Audio Bible Channel | 16:47 | 2.319 | Legenda automática do YouTube (en-orig) |
 | [1 Pedro](67-1-pedro.md) | Audio Bible Channel | 16:13 | 2.504 | Legenda automática do YouTube (en-orig) |
 | [2 Pedro](68-2-pedro.md) | Audio Bible Channel | 10:05 | 1.570 | Legenda automática do YouTube (en-orig) |
-| 1 João | Audio Bible Channel | 15:18 | na fila | |
+| [1 João](69-1-joao.md) | Audio Bible Channel | 15:18 | 2.537 | Legenda automática do YouTube (en-orig) |
 | 2 João | Audio Bible Channel | 02:07 | na fila | |
 | 3 João | Audio Bible Channel | 02:11 | na fila | |
 | Judas | Audio Bible Channel | 04:54 | na fila | |
