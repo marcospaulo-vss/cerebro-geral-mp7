@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | Holy Bible | 25:15 | 2.449 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | Holy Bible | 30:49 | 2.852 | Legenda automática do YouTube (pt-orig) |
 | [2 Pedro](68-2-pedro.md) | Holy Bible | 17:21 | 1.743 | Legenda automática do YouTube (pt-orig) |
-| 1 João | Holy Bible | 28:13 | na fila | |
+| [1 João](69-1-joao.md) | Holy Bible | 28:13 | 2.660 | Legenda automática do YouTube (pt-orig) |
 | 2 João | Holy Bible | 03:49 | na fila | |
 | 3 João | Holy Bible | 03:51 | na fila | |
 | Judas | Holy Bible | 09:20 | na fila | |

@@ -644,7 +644,8 @@
   988,
   989,
   990,
-  991
+  991,
+  992
  ],
  "historico": [
   {
@@ -9605,6 +9606,20 @@
    "bytes_texto": 11316,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/68-2-pedro.md",
+   "commit": "239507e2"
+  },
+  {
+   "id": 992,
+   "tag": "[BIB-0992]",
+   "titulo": "1 João — Cid Moreira",
+   "fim": "2026-11-05 20:15:18",
+   "segundos": 37.7,
+   "videos": 5,
+   "palavras": 2660,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15983,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/69-1-joao.md",
    "commit": ""
   }
  ],
@@ -9664,13 +9679,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 991,
-  "tag": "[BIB-0991]",
-  "titulo": "2 Pedro — Cid Moreira",
+  "msg_id": 992,
+  "tag": "[BIB-0992]",
+  "titulo": "1 João — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:14:06",
+  "inicio": "2026-11-05 20:14:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
