@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# BKJ — Bíblia King James 1611
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Bíblia King James. Áudio | 5:06:06 | 38.139 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Bíblia King James, Áudio | 4:28:00 | na fila | |
+| Levítico | Bíblia King James, Áudio | 3:10:00 | na fila | |
+| Números | Bíblia King James, Áudio | 4:21:20 | na fila | |
+| Deuteronômio | Bíblia King James, Áudio | 3:42:45 | na fila | |
+| Josué | Bíblia King James, Áudio | 2:35:07 | na fila | |
+| Juízes | Bíblia King James, Áudio | 2:31:39 | na fila | |
+| Rute | Bíblia King James, Áudio | 29:42 | na fila | |
+| 1 Samuel | Bíblia King James, Áudio | 3:21:40 | na fila | |
+| 2 Samuel | Bíblia King James, Áudio | 2:43:21 | na fila | |
+| 1 Reis | Bíblia King James, Áudio | 3:13:25 | na fila | |
+| 2 Reis | Bíblia King James, Áudio | 3:02:44 | na fila | |
+| 1 Crônicas | Bíblia King James, Áudio | 3:08:58 | na fila | |
+| 2 Crônicas | Bíblia King James, Áudio | 3:41:31 | na fila | |
+| Esdras | Bíblia King James, Áudio | 1:05:58 | na fila | |
+| Neemias | Bíblia King James, Áudio | 1:31:50 | na fila | |
+| Ester | Bíblia King James, Áudio | 52:29 | na fila | |
+| Jó | Bíblia King James, Áudio | 2:42:40 | na fila | |
+| Salmos | Bíblia King James, Áudio | 5:57:43 | na fila | |
+| Provérbios | Bíblia King James, Áudio | 2:18:49 | na fila | |
+| Eclesiastes | Bíblia King James, Áudio | 55:47 | na fila | |
+| Cânticos | Bíblia King James, Áudio | 33:15 | na fila | |
+| Isaías | Bíblia King James, Áudio | 5:17:12 | na fila | |
+| Jeremias | Bíblia King James, Áudio | 5:40:24 | na fila | |
+| Lamentações | Bíblia King James, Áudio | 37:35 | na fila | |
+| Ezequiel | Bíblia King James, Áudio | 5:24:22 | na fila | |
+| Daniel | Bíblia King James, Áudio | 1:48:05 | na fila | |
+| Oseias | Bíblia King James, Áudio | 52:35 | na fila | |
+| Joel | Bíblia King James, Áudio | 22:42 | na fila | |
+| Amós | Bíblia King James, Áudio | 46:17 | na fila | |
+| Obadias | Bíblia King James, Áudio | 12:16 | na fila | |
+| Jonas | Bíblia King James, Áudio | 16:56 | na fila | |
+| Miqueias | Bíblia King James, Áudio | 32:28 | na fila | |
+| Naum | Bíblia King James, Áudio | 14:49 | na fila | |
+| Habacuque | Bíblia King James, Áudio | 19:03 | na fila | |
+| Sofonias | Bíblia King James, Áudio | 19:07 | na fila | |
+| Ageu | Bíblia King James, Áudio | 16:06 | na fila | |
+| Zacarias | Bíblia King James, Áudio | 57:16 | na fila | |
+| Malaquias | Bíblia King James, Áudio | 25:13 | na fila | |
+| Mateus | Bíblia King James, Áudio | 2:57:47 | na fila | |
+| Marcos | Bíblia King James, Áudio | 1:55:11 | na fila | |
+| Lucas | Bíblia King James, Áudio | 3:07:42 | na fila | |
+| João | Bíblia King James, Áudio | 2:13:38 | na fila | |
+| Atos | Bíblia King James, Áudio | 3:03:33 | na fila | |
+| Romanos | Bíblia King James, Áudio | 1:22:51 | na fila | |
+| 1 Coríntios | Bíblia King James, Áudio | 1:22:30 | na fila | |
+| 2 Coríntios | Bíblia King James, Áudio | 53:32 | na fila | |
+| Gálatas | Bíblia King James, Áudio | 26:49 | na fila | |
+| Efésios | Bíblia King James, Áudio | 25:27 | na fila | |
+| Filipenses | Bíblia King James, Áudio | 19:00 | na fila | |
+| Colossenses | Bíblia King James, Áudio | 17:25 | na fila | |
+| 1 Tessalonicenses | Bíblia King James, Áudio | 16:57 | na fila | |
+| 2 Tessalonicenses | Bíblia King James, Áudio | 09:01 | na fila | |
+| 1 Timóteo | Bíblia King James, Áudio | 21:02 | na fila | |
+| 2 Timóteo | Bíblia King James, Áudio | 14:43 | na fila | |
+| Tito | Bíblia King James, Áudio | 09:02 | na fila | |
+| Filemom | Bíblia King James, Áudio | 03:46 | na fila | |
+| Hebreus | Bíblia King James, Áudio | 58:52 | na fila | |
+| Tiago | Bíblia King James, Áudio | 20:21 | na fila | |
+| 1 Pedro | Bíblia King James, Áudio | 21:34 | na fila | |
+| 2 Pedro | Bíblia King James, Áudio | 13:15 | na fila | |
+| 1 João | Bíblia King James, Áudio | 19:18 | na fila | |
+| 2 João | Bíblia King James, Áudio | 02:40 | na fila | |
+| 3 João | Bíblia King James, Áudio | 02:50 | na fila | |
+| Judas | Bíblia King James, Áudio | 05:26 | na fila | |
+| Apocalipse | Bíblia King James, Áudio | 1:26:19 | na fila | |
