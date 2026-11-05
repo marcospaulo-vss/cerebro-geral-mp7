@@ -435,7 +435,8 @@
   49,
   50,
   51,
-  52
+  52,
+  53
  ],
  "historico": [
   {
@@ -6470,6 +6471,20 @@
    "bytes_texto": 11399,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/59-1-tessalonicenses.md",
+   "commit": "77a4fb3f"
+  },
+  {
+   "id": 53,
+   "tag": "[BIB-0053]",
+   "titulo": "2 Tessalonicenses — NVI",
+   "fim": "2026-11-05 18:32:12",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1025,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 6700,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -6496,13 +6511,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 52,
-  "tag": "[BIB-0052]",
-  "titulo": "1 Tessalonicenses — NVI",
+  "msg_id": 53,
+  "tag": "[BIB-0053]",
+  "titulo": "2 Tessalonicenses — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:31:52",
+  "inicio": "2026-11-05 18:32:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
