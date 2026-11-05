@@ -22,7 +22,7 @@ atualizado: 2026-11-05
 | [1 Reis](11-1-reis.md) | The Bible-smith Project | 2:08:34 | 23.766 | Legenda automática do YouTube (en-orig) |
 | [2 Reis](12-2-reis.md) | The Bible-smith Project | 2:00:24 | 23.000 | Legenda automática do YouTube (en-orig) |
 | [1 Crônicas](13-1-cronicas.md) | The Bible-smith Project | 1:59:26 | 20.472 | Legenda automática do YouTube (en-orig) |
-| 2 Crônicas | The Bible-smith Project | 2:15:24 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | The Bible-smith Project | 2:15:24 | 25.379 | Legenda automática do YouTube (en-orig) |
 | Esdras | The Bible-smith Project | 40:55 | na fila | |
 | Neemias | The Bible-smith Project | 57:33 | na fila | |
 | Ester | The Bible-smith Project | 29:27 | na fila | |

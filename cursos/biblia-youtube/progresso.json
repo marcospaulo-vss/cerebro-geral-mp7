@@ -80,7 +80,8 @@
   678,
   679,
   680,
-  681
+  681,
+  682
  ],
  "historico": [
   {
@@ -1145,6 +1146,20 @@
    "bytes_texto": 110256,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/13-1-cronicas.md",
+   "commit": "51d4898"
+  },
+  {
+   "id": 682,
+   "tag": "[BIB-0682]",
+   "titulo": "2 Crônicas — NKJV",
+   "fim": "2026-11-05 16:44:23",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 25379,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 138282,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -1159,13 +1174,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 681,
-  "tag": "[BIB-0681]",
-  "titulo": "1 Crônicas — NKJV",
+  "msg_id": 682,
+  "tag": "[BIB-0682]",
+  "titulo": "2 Crônicas — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:44:01",
+  "inicio": "2026-11-05 16:44:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
