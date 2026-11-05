@@ -21,7 +21,7 @@ atualizado: 2026-11-05
 | [2 Samuel](10-2-samuel.md) | Bíblia Falada Fiel ACF | 2:04:46 | 18.815 | Legenda automática do YouTube (pt-orig) |
 | [1 Reis](11-1-reis.md) | Bíblia Falada Fiel ACF | 2:24:37 | 22.156 | Legenda automática do YouTube (pt-orig) |
 | [2 Reis](12-2-reis.md) | Bíblia Falada Fiel ACF | 2:14:50 | 20.394 | Legenda automática do YouTube (pt-orig) |
-| 1 Crônicas | Bíblia Falada Fiel ACF | 2:14:05 | na fila | |
+| [1 Crônicas](13-1-cronicas.md) | Bíblia Falada Fiel ACF | 2:14:05 | 18.627 | Legenda automática do YouTube (pt-orig) |
 | 2 Crônicas | Bíblia Falada Fiel ACF | 2:36:46 | na fila | |
 | Esdras | Bíblia Falada Fiel ACF | 46:01 | na fila | |
 | Neemias | Bíblia Falada Fiel ACF | 1:06:26 | na fila | |

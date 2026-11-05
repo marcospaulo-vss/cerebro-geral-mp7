@@ -208,7 +208,8 @@
   213,
   214,
   215,
-  216
+  216,
+  217
  ],
  "historico": [
   {
@@ -3065,6 +3066,20 @@
    "bytes_texto": 115859,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/12-2-reis.md",
+   "commit": "a67d99a4"
+  },
+  {
+   "id": 217,
+   "tag": "[BIB-0217]",
+   "titulo": "1 Crônicas — ACF",
+   "fim": "2026-11-05 17:22:49",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 18627,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 109088,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -3080,13 +3095,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 216,
-  "tag": "[BIB-0216]",
-  "titulo": "2 Reis — ACF",
+  "msg_id": 217,
+  "tag": "[BIB-0217]",
+  "titulo": "1 Crônicas — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:22:28",
+  "inicio": "2026-11-05 17:22:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
