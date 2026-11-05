@@ -66,7 +66,7 @@ atualizado: 2026-11-05
 | [2 Timóteo](62-2-timoteo.md) | Nova Jerusalém | 14:53 | 2.022 | Legenda automática do YouTube (pt-orig) |
 | [Tito](63-tito.md) | Nova Jerusalém | 09:17 | 1.243 | Legenda automática do YouTube (pt-orig) |
 | [Filemom](64-filemom.md) | Nova Jerusalém | 04:06 | 597 | Legenda automática do YouTube (pt-orig) |
-| Hebreus | Nova Jerusalém | 1:00:54 | na fila | |
+| [Hebreus](65-hebreus.md) | Nova Jerusalém | 1:00:54 | 8.347 | Legenda automática do YouTube (pt-orig) |
 | Tiago | Nova Jerusalém | 18:26 | na fila | |
 | 1 Pedro | Nova Jerusalém | 21:49 | na fila | |
 | 2 Pedro | Nova Jerusalém | 13:38 | na fila | |

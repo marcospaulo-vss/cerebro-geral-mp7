@@ -188,7 +188,8 @@
   324,
   325,
   326,
-  327
+  327,
+  328
  ],
  "historico": [
   {
@@ -2765,6 +2766,20 @@
    "bytes_texto": 3919,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/64-filemom.md",
+   "commit": "8d407502"
+  },
+  {
+   "id": 328,
+   "tag": "[BIB-0328]",
+   "titulo": "Hebreus — NTLH",
+   "fim": "2026-11-05 17:17:17",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 8347,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 49149,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -2780,13 +2795,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 327,
-  "tag": "[BIB-0327]",
-  "titulo": "Filemom — NTLH",
+  "msg_id": 328,
+  "tag": "[BIB-0328]",
+  "titulo": "Hebreus — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:16:56",
+  "inicio": "2026-11-05 17:17:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
