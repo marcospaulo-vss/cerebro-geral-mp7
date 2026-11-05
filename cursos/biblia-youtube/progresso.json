@@ -137,7 +137,8 @@
   272,
   273,
   274,
-  275
+  275,
+  276
  ],
  "historico": [
   {
@@ -2000,6 +2001,20 @@
    "bytes_texto": 151235,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/05-deuteronomio.md",
+   "commit": "90cb525"
+  },
+  {
+   "id": 276,
+   "tag": "[BIB-0276]",
+   "titulo": "Josué — NTLH",
+   "fim": "2026-11-05 17:02:43",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 16740,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 97024,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/06-josue.md",
    "commit": ""
   }
  ],
@@ -2014,13 +2029,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 275,
-  "tag": "[BIB-0275]",
-  "titulo": "Deuteronômio — NTLH",
+  "msg_id": 276,
+  "tag": "[BIB-0276]",
+  "titulo": "Josué — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:02:21",
+  "inicio": "2026-11-05 17:02:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

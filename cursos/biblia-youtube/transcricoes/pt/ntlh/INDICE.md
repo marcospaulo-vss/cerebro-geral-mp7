@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Nova Jerusalém | 2:41:20 | 22.209 | Legenda automática do YouTube (pt-orig) |
 | [Números](04-numeros.md) | Nova Jerusalém | 3:19:40 | 26.749 | Legenda automática do YouTube (pt-orig) |
 | [Deuteronômio](05-deuteronomio.md) | Nova Jerusalém | 3:12:13 | 26.151 | Legenda automática do YouTube (pt-orig) |
-| Josué | Nova Jerusalém | 2:06:15 | na fila | |
+| [Josué](06-josue.md) | Nova Jerusalém | 2:06:15 | 16.740 | Legenda automática do YouTube (pt-orig) |
 | Juízes | Nova Jerusalém | 2:02:08 | na fila | |
 | Rute | Nova Jerusalém | 17:17 | na fila | |
 | 1 Samuel | Nova Jerusalém | 2:45:40 | na fila | |
