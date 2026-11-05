@@ -69,7 +69,7 @@ atualizado: 2026-11-05
 | [Hebreus](65-hebreus.md) | Nova Jerusalém | 1:00:54 | 8.347 | Legenda automática do YouTube (pt-orig) |
 | [Tiago](66-tiago.md) | Nova Jerusalém | 18:26 | 2.529 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | Nova Jerusalém | 21:49 | 2.968 | Legenda automática do YouTube (pt-orig) |
-| 2 Pedro | Nova Jerusalém | 13:38 | na fila | |
+| [2 Pedro](68-2-pedro.md) | Nova Jerusalém | 13:38 | 1.787 | Legenda automática do YouTube (pt-orig) |
 | 1 João | Nova Jerusalém | 19:09 | na fila | |
 | 3 João | Nova Jerusalém | 02:32 | na fila | |
 | Judas | Nova Jerusalém | 06:09 | na fila | |
