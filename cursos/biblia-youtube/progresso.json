@@ -419,7 +419,8 @@
   33,
   34,
   35,
-  36
+  36,
+  37
  ],
  "historico": [
   {
@@ -6230,6 +6231,20 @@
    "bytes_texto": 8821,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/43-sofonias.md",
+   "commit": "48936c5e"
+  },
+  {
+   "id": 37,
+   "tag": "[BIB-0037]",
+   "titulo": "Ageu — NVI",
+   "fim": "2026-11-05 18:27:51",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 938,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 5967,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/44-ageu.md",
    "commit": ""
   }
  ],
@@ -6256,13 +6271,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 36,
-  "tag": "[BIB-0036]",
-  "titulo": "Sofonias — NVI",
+  "msg_id": 37,
+  "tag": "[BIB-0037]",
+  "titulo": "Ageu — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:27:31",
+  "inicio": "2026-11-05 18:27:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
