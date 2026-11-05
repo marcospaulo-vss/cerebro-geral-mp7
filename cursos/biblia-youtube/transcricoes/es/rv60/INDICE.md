@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | Canal Cristiano Colombia | 09:29 | 1.614 | Legenda automática do YouTube (es-orig) |
 | [Mateus](47-mateus.md) | Canal Cristiano Colombia | 2:16:35 | 21.148 | Legenda automática do YouTube (es-orig) |
 | [Marcos](48-marcos.md) | Canal Cristiano Colombia | 1:24:08 | 13.296 | Legenda automática do YouTube (es-orig) |
-| Lucas | Canal Cristiano Colombia | 2:25:11 | na fila | |
+| [Lucas](49-lucas.md) | Canal Cristiano Colombia | 2:25:11 | 22.833 | Legenda automática do YouTube (es-orig) |
 | João | Canal Cristiano Colombia | 1:46:43 | na fila | |
 | Atos | Canal Cristiano Colombia | 2:19:25 | na fila | |
 | Romanos | Canal Cristiano Colombia | 56:31 | na fila | |

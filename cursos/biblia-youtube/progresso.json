@@ -490,7 +490,8 @@
   902,
   903,
   904,
-  905
+  905,
+  906
  ],
  "historico": [
   {
@@ -7295,6 +7296,20 @@
    "bytes_texto": 78938,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/48-marcos.md",
+   "commit": "4a9f368c"
+  },
+  {
+   "id": 906,
+   "tag": "[BIB-0906]",
+   "titulo": "Lucas — RVR1960",
+   "fim": "2026-11-05 18:47:04",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 22833,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 134927,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/49-lucas.md",
    "commit": ""
   }
  ],
@@ -7321,13 +7336,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 905,
-  "tag": "[BIB-0905]",
-  "titulo": "Marcos — RVR1960",
+  "msg_id": 906,
+  "tag": "[BIB-0906]",
+  "titulo": "Lucas — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:46:44",
+  "inicio": "2026-11-05 18:46:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
