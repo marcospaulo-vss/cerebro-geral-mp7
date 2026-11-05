@@ -626,7 +626,8 @@
   969,
   971,
   972,
-  973
+  973,
+  974
  ],
  "historico": [
   {
@@ -9335,6 +9336,20 @@
    "bytes_texto": 110099,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/50-joao.md",
+   "commit": "5cd457a7"
+  },
+  {
+   "id": 974,
+   "tag": "[BIB-0974]",
+   "titulo": "Atos — Cid Moreira",
+   "fim": "2026-11-05 19:56:01",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 24284,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 147283,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/51-atos.md",
    "commit": ""
   }
  ],
@@ -9394,13 +9409,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 973,
-  "tag": "[BIB-0973]",
-  "titulo": "João — Cid Moreira",
+  "msg_id": 974,
+  "tag": "[BIB-0974]",
+  "titulo": "Atos — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:52:36",
+  "inicio": "2026-11-05 19:55:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
