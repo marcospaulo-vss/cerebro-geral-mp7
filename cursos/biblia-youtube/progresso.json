@@ -465,7 +465,8 @@
   877,
   878,
   879,
-  880
+  880,
+  881
  ],
  "historico": [
   {
@@ -6920,6 +6921,20 @@
    "bytes_texto": 55731,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/16-neemias.md",
+   "commit": "fecf79c0"
+  },
+  {
+   "id": 881,
+   "tag": "[BIB-0881]",
+   "titulo": "Ester — RVR1960",
+   "fim": "2026-11-05 18:40:09",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 5349,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 30447,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/19-ester.md",
    "commit": ""
   }
  ],
@@ -6946,13 +6961,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 880,
-  "tag": "[BIB-0880]",
-  "titulo": "Neemias — RVR1960",
+  "msg_id": 881,
+  "tag": "[BIB-0881]",
+  "titulo": "Ester — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:39:48",
+  "inicio": "2026-11-05 18:40:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
