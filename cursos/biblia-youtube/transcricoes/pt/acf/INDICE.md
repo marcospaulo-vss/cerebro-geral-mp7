@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Bíblia Falada Fiel ACF | 2:15:15 | 20.778 | Legenda automática do YouTube (pt-orig) |
 | [Números](04-numeros.md) | Bíblia Falada Fiel ACF | 3:10:58 | 28.212 | Legenda automática do YouTube (pt-orig) |
 | [Deuteronômio](05-deuteronomio.md) | Bíblia Falada Fiel ACF | 2:35:47 | 24.488 | Legenda automática do YouTube (pt-orig) |
-| Josué | Bíblia Falada Fiel ACF | 1:51:37 | na fila | |
+| [Josué](06-josue.md) | Bíblia Falada Fiel ACF | 1:51:37 | 16.830 | Legenda automática do YouTube (pt-orig) |
 | Juízes | Bíblia Falada Fiel ACF | 1:52:50 | na fila | |
 | Rute | Bíblia Falada Fiel ACF | 14:52 | na fila | |
 | 1 Samuel | Bíblia Falada Fiel ACF | 2:30:36 | na fila | |

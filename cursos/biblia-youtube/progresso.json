@@ -201,7 +201,8 @@
   206,
   207,
   208,
-  209
+  209,
+  210
  ],
  "historico": [
   {
@@ -2960,6 +2961,20 @@
    "bytes_texto": 141129,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/05-deuteronomio.md",
+   "commit": "8774250d"
+  },
+  {
+   "id": 210,
+   "tag": "[BIB-0210]",
+   "titulo": "Josué — ACF",
+   "fim": "2026-11-05 17:20:57",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 16830,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 97192,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/06-josue.md",
    "commit": ""
   }
  ],
@@ -2975,13 +2990,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 209,
-  "tag": "[BIB-0209]",
-  "titulo": "Deuteronômio — ACF",
+  "msg_id": 210,
+  "tag": "[BIB-0210]",
+  "titulo": "Josué — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:20:35",
+  "inicio": "2026-11-05 17:20:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
