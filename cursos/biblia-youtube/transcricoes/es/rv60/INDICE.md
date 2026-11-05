@@ -26,7 +26,7 @@ atualizado: 2026-11-05
 | [Esdras](15-esdras.md) | Canal Cristiano Colombia | 40:43 | 6.604 | Legenda automática do YouTube (es-orig) |
 | [Neemias](16-neemias.md) | Canal Cristiano Colombia | 57:01 | 9.354 | Legenda automática do YouTube (es-orig) |
 | [Ester](19-ester.md) | Canal Cristiano Colombia | 28:39 | 5.349 | Legenda automática do YouTube (es-orig) |
-| Jó | Canal Cristiano Colombia | 1:35:52 | na fila | |
+| [Jó](22-jo.md) | Canal Cristiano Colombia | 1:35:52 | 16.225 | Legenda automática do YouTube (es-orig) |
 | Salmos | Canal Cristiano Colombia | 3:58:51 | na fila | |
 | Provérbios | Canal Cristiano Colombia | 1:29:44 | na fila | |
 | Eclesiastes | Canal Cristiano Colombia | 29:37 | na fila | |
