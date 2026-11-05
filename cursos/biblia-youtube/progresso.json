@@ -102,7 +102,8 @@
   700,
   701,
   702,
-  703
+  703,
+  704
  ],
  "historico": [
   {
@@ -1475,6 +1476,20 @@
    "bytes_texto": 9142,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/43-sofonias.md",
+   "commit": "896f962"
+  },
+  {
+   "id": 704,
+   "tag": "[BIB-0704]",
+   "titulo": "Ageu — NKJV",
+   "fim": "2026-11-05 16:52:12",
+   "segundos": 6.7,
+   "videos": 1,
+   "palavras": 1086,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 6185,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/44-ageu.md",
    "commit": ""
   }
  ],
@@ -1489,13 +1504,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 703,
-  "tag": "[BIB-0703]",
-  "titulo": "Sofonias — NKJV",
+  "msg_id": 704,
+  "tag": "[BIB-0704]",
+  "titulo": "Ageu — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:51:45",
+  "inicio": "2026-11-05 16:52:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
