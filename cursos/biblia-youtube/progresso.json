@@ -121,7 +121,8 @@
   719,
   720,
   721,
-  722
+  722,
+  723
  ],
  "historico": [
   {
@@ -1760,6 +1761,20 @@
    "bytes_texto": 10198,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/62-2-timoteo.md",
+   "commit": "774c9db"
+  },
+  {
+   "id": 723,
+   "tag": "[BIB-0723]",
+   "titulo": "Tito — NKJV",
+   "fim": "2026-11-05 16:58:13",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 886,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 5830,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/63-tito.md",
    "commit": ""
   }
  ],
@@ -1774,13 +1789,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 722,
-  "tag": "[BIB-0722]",
-  "titulo": "2 Timóteo — NKJV",
+  "msg_id": 723,
+  "tag": "[BIB-0723]",
+  "titulo": "Tito — NKJV",
   "modulo": "en/nkjv",
-  "submodulo": "Main Point Ministries",
+  "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:57:52",
+  "inicio": "2026-11-05 16:58:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
