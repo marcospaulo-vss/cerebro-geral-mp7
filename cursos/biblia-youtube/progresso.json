@@ -285,7 +285,8 @@
   432,
   433,
   434,
-  435
+  435,
+  436
  ],
  "historico": [
   {
@@ -4220,6 +4221,20 @@
    "bytes_texto": 11715,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/41-naum.md",
+   "commit": "1866e787"
+  },
+  {
+   "id": 436,
+   "tag": "[BIB-0436]",
+   "titulo": "Habacuque — BKJ",
+   "fim": "2026-11-05 17:50:46",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2359,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15233,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -4246,13 +4261,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 435,
-  "tag": "[BIB-0435]",
-  "titulo": "Naum — BKJ",
+  "msg_id": 436,
+  "tag": "[BIB-0436]",
+  "titulo": "Habacuque — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:50:26",
+  "inicio": "2026-11-05 17:50:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
