@@ -12,7 +12,8 @@
   804,
   805,
   806,
-  807
+  807,
+  808
  ],
  "historico": [
   {
@@ -125,6 +126,20 @@
    "bytes_texto": 13174,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/08-rute.md",
+   "commit": "e362318"
+  },
+  {
+   "id": 808,
+   "tag": "[BIB-0808]",
+   "titulo": "1 Samuel — NIV",
+   "fim": "2026-11-05 16:19:55",
+   "segundos": 6.0,
+   "videos": 1,
+   "palavras": 22408,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 120492,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/09-1-samuel.md",
    "commit": ""
   }
  ],
@@ -136,13 +151,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 807,
-  "tag": "[BIB-0807]",
-  "titulo": "Rute — NIV",
+  "msg_id": 808,
+  "tag": "[BIB-0808]",
+  "titulo": "1 Samuel — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:19:26",
+  "inicio": "2026-11-05 16:19:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
