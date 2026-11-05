@@ -20,7 +20,8 @@
   812,
   813,
   814,
-  815
+  815,
+  816
  ],
  "historico": [
   {
@@ -245,6 +246,20 @@
    "bytes_texto": 56362,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/16-neemias.md",
+   "commit": "be50d19"
+  },
+  {
+   "id": 816,
+   "tag": "[BIB-0816]",
+   "titulo": "Ester — NIV",
+   "fim": "2026-11-05 16:26:06",
+   "segundos": 31.6,
+   "videos": 1,
+   "palavras": 5177,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 29560,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/19-ester.md",
    "commit": ""
   }
  ],
@@ -256,13 +271,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 815,
-  "tag": "[BIB-0815]",
-  "titulo": "Neemias — NIV",
+  "msg_id": 816,
+  "tag": "[BIB-0816]",
+  "titulo": "Ester — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:24:33",
+  "inicio": "2026-11-05 16:25:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
