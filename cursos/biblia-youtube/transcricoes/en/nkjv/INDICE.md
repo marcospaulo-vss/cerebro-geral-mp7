@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | The Bible-smith Project | 3:28:00 | 37.569 | Legenda automática do YouTube (en-orig) |
-| Êxodo | The Bible-smith Project | 2:48:02 | na fila | |
+| [Êxodo](02-exodo.md) | The Bible-smith Project | 2:48:02 | 31.920 | Legenda automática do YouTube (en-orig) |
 | Levítico | The Bible-smith Project | 2:03:33 | na fila | |
 | Números | The Bible-smith Project | 2:46:12 | na fila | |
 | Deuteronômio | The Bible-smith Project | 2:25:11 | na fila | |

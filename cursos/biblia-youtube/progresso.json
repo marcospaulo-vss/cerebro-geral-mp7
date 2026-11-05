@@ -69,7 +69,8 @@
   862,
   863,
   864,
-  669
+  669,
+  670
  ],
  "historico": [
   {
@@ -980,6 +981,20 @@
    "bytes_texto": 196193,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/01-genesis.md",
+   "commit": "470f3bd"
+  },
+  {
+   "id": 670,
+   "tag": "[BIB-0670]",
+   "titulo": "Êxodo — NKJV",
+   "fim": "2026-11-05 16:41:11",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 31920,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 167129,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/02-exodo.md",
    "commit": ""
   }
  ],
@@ -993,13 +1008,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 669,
-  "tag": "[BIB-0669]",
-  "titulo": "Gênesis — NKJV",
+  "msg_id": 670,
+  "tag": "[BIB-0670]",
+  "titulo": "Êxodo — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:40:50",
+  "inicio": "2026-11-05 16:41:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
