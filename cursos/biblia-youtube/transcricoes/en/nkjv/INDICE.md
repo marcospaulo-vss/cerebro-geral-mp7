@@ -27,7 +27,7 @@ atualizado: 2026-11-05
 | [Neemias](16-neemias.md) | The Bible-smith Project | 57:33 | 9.927 | Legenda automática do YouTube (en-orig) |
 | [Ester](19-ester.md) | The Bible-smith Project | 29:27 | 5.463 | Legenda automática do YouTube (en-orig) |
 | [Jó](22-jo.md) | The Bible-smith Project | 1:39:53 | 17.773 | Legenda automática do YouTube (en-orig) |
-| Salmos | The Bible-smith Project | 4:13:05 | na fila | |
+| [Salmos](23-salmos.md) | The Bible-smith Project | 4:13:05 | 43.645 | Legenda automática do YouTube (en-orig) |
 | Provérbios | The Bible-smith Project | 1:26:01 | na fila | |
 | Eclesiastes | The Bible-smith Project | 29:54 | na fila | |
 | Isaías | The Bible-smith Project | 3:21:40 | na fila | |
