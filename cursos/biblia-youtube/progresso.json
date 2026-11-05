@@ -161,7 +161,8 @@
   297,
   298,
   299,
-  300
+  300,
+  301
  ],
  "historico": [
   {
@@ -2360,6 +2361,20 @@
    "bytes_texto": 25237,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/37-amos.md",
+   "commit": "ed662a5"
+  },
+  {
+   "id": 301,
+   "tag": "[BIB-0301]",
+   "titulo": "Obadias — NTLH",
+   "fim": "2026-11-05 17:09:33",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 633,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 4468,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/38-obadias.md",
    "commit": ""
   }
  ],
@@ -2375,13 +2390,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 300,
-  "tag": "[BIB-0300]",
-  "titulo": "Amós — NTLH",
+  "msg_id": 301,
+  "tag": "[BIB-0301]",
+  "titulo": "Obadias — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:09:11",
+  "inicio": "2026-11-05 17:09:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
