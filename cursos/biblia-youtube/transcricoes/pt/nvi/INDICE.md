@@ -32,7 +32,7 @@ atualizado: 2026-11-05
 | [Eclesiastes](25-eclesiastes.md) | Holy Bible and Christianity | 39:03 | 4.969 | Legenda automática do YouTube (pt-orig) |
 | [Cânticos](26-cantares.md) | Holy Bible and Christianity | 20:05 | 2.613 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Holy Bible and Christianity | 4:16:07 | 31.902 | Legenda automática do YouTube (pt-orig) |
-| Jeremias | Holy Bible and Christianity | 4:41:04 | na fila | |
+| [Jeremias](30-jeremias.md) | Holy Bible and Christianity | 4:41:04 | 35.890 | Legenda automática do YouTube (pt-orig) |
 | Lamentações | Holy Bible and Christianity | 24:02 | na fila | |
 | Ezequiel | Holy Bible and Christianity | 4:17:55 | na fila | |
 | Daniel | Holy Bible and Christianity | 1:14:37 | na fila | |

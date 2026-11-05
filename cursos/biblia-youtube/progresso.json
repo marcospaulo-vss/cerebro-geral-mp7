@@ -406,7 +406,8 @@
   20,
   21,
   22,
-  23
+  23,
+  24
  ],
  "historico": [
   {
@@ -6035,6 +6036,20 @@
    "bytes_texto": 187178,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/29-isaias.md",
+   "commit": "75abdbd2"
+  },
+  {
+   "id": 24,
+   "tag": "[BIB-0024]",
+   "titulo": "Jeremias — NVI",
+   "fim": "2026-11-05 18:24:27",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 35890,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 211519,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/30-jeremias.md",
    "commit": ""
   }
  ],
@@ -6061,13 +6076,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 23,
-  "tag": "[BIB-0023]",
-  "titulo": "Isaías — NVI",
+  "msg_id": 24,
+  "tag": "[BIB-0024]",
+  "titulo": "Jeremias — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:24:06",
+  "inicio": "2026-11-05 18:24:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
