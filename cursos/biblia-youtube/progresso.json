@@ -287,7 +287,8 @@
   434,
   435,
   436,
-  437
+  437,
+  438
  ],
  "historico": [
   {
@@ -4250,6 +4251,20 @@
    "bytes_texto": 15065,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/43-sofonias.md",
+   "commit": "ec0ce64a"
+  },
+  {
+   "id": 438,
+   "tag": "[BIB-0438]",
+   "titulo": "Ageu — BKJ",
+   "fim": "2026-11-05 17:51:21",
+   "segundos": 5.8,
+   "videos": 1,
+   "palavras": 1913,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12111,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/44-ageu.md",
    "commit": ""
   }
  ],
@@ -4276,13 +4291,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 437,
-  "tag": "[BIB-0437]",
-  "titulo": "Sofonias — BKJ",
+  "msg_id": 438,
+  "tag": "[BIB-0438]",
+  "titulo": "Ageu — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:50:58",
+  "inicio": "2026-11-05 17:51:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
