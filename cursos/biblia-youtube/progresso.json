@@ -377,7 +377,8 @@
   659,
   660,
   661,
-  662
+  662,
+  663
  ],
  "historico": [
   {
@@ -5600,6 +5601,20 @@
    "bytes_texto": 14426,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/67-1-pedro.md",
+   "commit": "678b5bdf"
+  },
+  {
+   "id": 663,
+   "tag": "[BIB-0663]",
+   "titulo": "2 Pedro — KJV",
+   "fim": "2026-11-05 18:16:37",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1570,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 9563,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/68-2-pedro.md",
    "commit": ""
   }
  ],
@@ -5626,13 +5641,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 662,
-  "tag": "[BIB-0662]",
-  "titulo": "1 Pedro — KJV",
+  "msg_id": 663,
+  "tag": "[BIB-0663]",
+  "titulo": "2 Pedro — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:16:16",
+  "inicio": "2026-11-05 18:16:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
