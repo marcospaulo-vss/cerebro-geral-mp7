@@ -196,7 +196,8 @@
   332,
   333,
   334,
-  335
+  335,
+  205
  ],
  "historico": [
   {
@@ -2885,6 +2886,20 @@
    "bytes_texto": 67985,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/73-apocalipse.md",
+   "commit": "79ed5b50"
+  },
+  {
+   "id": 205,
+   "tag": "[BIB-0205]",
+   "titulo": "Gênesis — ACF",
+   "fim": "2026-11-05 17:19:32",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 34400,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 195413,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/01-genesis.md",
    "commit": ""
   }
  ],
@@ -2900,13 +2915,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 335,
-  "tag": "[BIB-0335]",
-  "titulo": "Apocalipse — NTLH",
-  "modulo": "pt/ntlh",
-  "submodulo": "Nova Jerusalém",
+  "msg_id": 205,
+  "tag": "[BIB-0205]",
+  "titulo": "Gênesis — ACF",
+  "modulo": "pt/acf",
+  "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:19:04",
+  "inicio": "2026-11-05 17:19:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

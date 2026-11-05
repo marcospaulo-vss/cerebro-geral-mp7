@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# ACF — Almeida Corrigida Fiel
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Bíblia Falada Fiel ACF | 3:47:35 | 34.400 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Bíblia Falada Fiel ACF | 3:06:55 | na fila | |
+| Levítico | Bíblia Falada Fiel ACF | 2:15:15 | na fila | |
+| Números | Bíblia Falada Fiel ACF | 3:10:58 | na fila | |
+| Deuteronômio | Bíblia Falada Fiel ACF | 2:35:47 | na fila | |
+| Josué | Bíblia Falada Fiel ACF | 1:51:37 | na fila | |
+| Juízes | Bíblia Falada Fiel ACF | 1:52:50 | na fila | |
+| Rute | Bíblia Falada Fiel ACF | 14:52 | na fila | |
+| 1 Samuel | Bíblia Falada Fiel ACF | 2:30:36 | na fila | |
+| 2 Samuel | Bíblia Falada Fiel ACF | 2:04:46 | na fila | |
+| 1 Reis | Bíblia Falada Fiel ACF | 2:24:37 | na fila | |
+| 2 Reis | Bíblia Falada Fiel ACF | 2:14:50 | na fila | |
+| 1 Crônicas | Bíblia Falada Fiel ACF | 2:14:05 | na fila | |
+| 2 Crônicas | Bíblia Falada Fiel ACF | 2:36:46 | na fila | |
+| Esdras | Bíblia Falada Fiel ACF | 46:01 | na fila | |
+| Neemias | Bíblia Falada Fiel ACF | 1:06:26 | na fila | |
+| Ester | Bíblia Falada Fiel ACF | 33:33 | na fila | |
+| Jó | Bíblia Falada Fiel ACF | 1:55:04 | na fila | |
+| Salmos | Bíblia Falada Fiel ACF | 4:37:11 | na fila | |
+| Provérbios | Bíblia Falada Fiel ACF | 1:36:20 | na fila | |
+| Eclesiastes | Bíblia Falada Fiel ACF | 33:22 | na fila | |
+| Cânticos | Bíblia Falada Fiel ACF | 17:16 | na fila | |
+| Isaías | Bíblia Falada Fiel ACF | 3:43:02 | na fila | |
+| Jeremias | Bíblia Falada Fiel ACF | 4:14:13 | na fila | |
+| Lamentações | Bíblia Falada Fiel ACF | 21:25 | na fila | |
+| Ezequiel | Bíblia Falada Fiel ACF | 3:48:16 | na fila | |
+| Daniel | Bíblia Falada Fiel ACF | 1:10:10 | na fila | |
+| Oseias | Bíblia Falada Fiel ACF | 31:46 | na fila | |
+| Joel | Bíblia Falada Fiel ACF | 12:07 | na fila | |
+| Amós | Bíblia Falada Fiel ACF | 24:48 | na fila | |
+| Obadias | Bíblia Falada Fiel ACF | 03:45 | na fila | |
+| Jonas | Bíblia Falada Fiel ACF | 08:12 | na fila | |
+| Miqueias | Bíblia Falada Fiel ACF | 18:21 | na fila | |
+| Naum | Bíblia Falada Fiel ACF | 08:05 | na fila | |
+| Habacuque | Bíblia Falada Fiel ACF | 09:21 | na fila | |
+| Sofonias | Bíblia Falada Fiel ACF | 09:41 | na fila | |
+| Ageu | Bíblia Falada Fiel ACF | 07:10 | na fila | |
+| Zacarias | Bíblia Falada Fiel ACF | 37:22 | na fila | |
+| Malaquias | Bíblia Falada Fiel ACF | 11:08 | na fila | |
+| Mateus | The Audio Power | 2:40:01 | na fila | |
+| Marcos | Bíblia Falada Fiel ACF | 1:33:39 | na fila | |
+| Lucas | Bíblia Falada Fiel ACF | 2:36:21 | na fila | |
+| João | Bíblia Falada Fiel ACF | 1:57:54 | na fila | |
+| Atos | Bíblia Falada Fiel ACF | 2:30:09 | na fila | |
+| Romanos | The Audio Power | 1:05:23 | na fila | |
+| 1 Coríntios | The Audio Power | 1:02:04 | na fila | |
+| 2 Coríntios | The Audio Power | 42:10 | na fila | |
+| Gálatas | The Audio Power | 21:21 | na fila | |
+| Efésios | The Audio Power | 20:11 | na fila | |
+| Filipenses | The Audio Power | 14:47 | na fila | |
+| Colossenses | The Audio Power | 13:47 | na fila | |
+| 1 Tessalonicenses | The Audio Power | 13:03 | na fila | |
+| 2 Tessalonicenses | The Audio Power | 06:59 | na fila | |
+| 1 Timóteo | The Audio Power | 16:18 | na fila | |
+| 2 Timóteo | The Audio Power | 11:50 | na fila | |
+| Tito | The Audio Power | 07:18 | na fila | |
+| Filemom | The Audio Power | 03:00 | na fila | |
+| Hebreus | The Audio Power | 45:46 | na fila | |
+| Tiago | The Audio Power | 15:54 | na fila | |
+| 1 Pedro | The Audio Power | 17:11 | na fila | |
+| 2 Pedro | The Audio Power | 10:19 | na fila | |
+| 1 João | The Audio Power | 15:24 | na fila | |
+| 2 João | The Audio Power | 01:58 | na fila | |
+| 3 João | The Audio Power | 02:00 | na fila | |
+| Judas | The Audio Power | 04:27 | na fila | |
+| Apocalipse | The Audio Power | 1:14:33 | na fila | |
