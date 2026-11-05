@@ -91,7 +91,8 @@
   689,
   690,
   691,
-  692
+  692,
+  693
  ],
  "historico": [
   {
@@ -1310,6 +1311,20 @@
    "bytes_texto": 18347,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/31-lamentacoes.md",
+   "commit": "12dc8e7"
+  },
+  {
+   "id": 693,
+   "tag": "[BIB-0693]",
+   "titulo": "Ezequiel — NKJV",
+   "fim": "2026-11-05 16:47:45",
+   "segundos": 8.9,
+   "videos": 1,
+   "palavras": 37661,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 199337,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -1324,13 +1339,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 692,
-  "tag": "[BIB-0692]",
-  "titulo": "Lamentações — NKJV",
+  "msg_id": 693,
+  "tag": "[BIB-0693]",
+  "titulo": "Ezequiel — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:47:17",
+  "inicio": "2026-11-05 16:47:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
