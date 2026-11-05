@@ -278,7 +278,8 @@
   422,
   423,
   424,
-  426
+  426,
+  429
  ],
  "historico": [
   {
@@ -4115,6 +4116,20 @@
    "bytes_texto": 30189,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/31-lamentacoes.md",
+   "commit": "553e6f9e"
+  },
+  {
+   "id": 429,
+   "tag": "[BIB-0429]",
+   "titulo": "Oseias — BKJ",
+   "fim": "2026-11-05 17:48:56",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 6650,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40879,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/35-oseias.md",
    "commit": ""
   }
  ],
@@ -4130,7 +4145,9 @@
   "Cir0k47cgxM": true,
   "Nd7S_vxnmDI": true,
   "vHG3uL_r0BM": true,
-  "vCoHRRHFeug": true
+  "vCoHRRHFeug": true,
+  "YIydh1JELoY": true,
+  "_RRfFuSzeRg": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -4139,13 +4156,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 426,
-  "tag": "[BIB-0426]",
-  "titulo": "Lamentações — BKJ",
+  "msg_id": 429,
+  "tag": "[BIB-0429]",
+  "titulo": "Oseias — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:48:20",
+  "inicio": "2026-11-05 17:48:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

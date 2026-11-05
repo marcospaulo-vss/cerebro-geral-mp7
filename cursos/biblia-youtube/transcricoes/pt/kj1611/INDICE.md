@@ -36,7 +36,7 @@ atualizado: 2026-11-05
 | [Lamentações](31-lamentacoes.md) | Bíblia King James. Áudio | 37:35 | 4.686 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Bíblia King James, Áudio | 5:24:22 | na fila | |
 | Daniel | Bíblia King James, Áudio | 1:48:05 | na fila | |
-| Oseias | Bíblia King James, Áudio | 52:35 | na fila | |
+| [Oseias](35-oseias.md) | Bíblia King James. Áudio | 52:35 | 6.650 | Legenda automática do YouTube (pt-orig) |
 | Joel | Bíblia King James, Áudio | 22:42 | na fila | |
 | Amós | Bíblia King James, Áudio | 46:17 | na fila | |
 | Obadias | Bíblia King James, Áudio | 12:16 | na fila | |
