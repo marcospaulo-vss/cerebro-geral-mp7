@@ -236,7 +236,8 @@
   241,
   242,
   243,
-  244
+  244,
+  245
  ],
  "historico": [
   {
@@ -3485,6 +3486,20 @@
    "bytes_texto": 117430,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/47-mateus.md",
+   "commit": "32e2e2cc"
+  },
+  {
+   "id": 245,
+   "tag": "[BIB-0245]",
+   "titulo": "Marcos — ACF",
+   "fim": "2026-11-05 17:31:07",
+   "segundos": 13.2,
+   "videos": 1,
+   "palavras": 12849,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 78645,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/48-marcos.md",
    "commit": ""
   }
  ],
@@ -3500,13 +3515,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 244,
-  "tag": "[BIB-0244]",
-  "titulo": "Mateus — ACF",
+  "msg_id": 245,
+  "tag": "[BIB-0245]",
+  "titulo": "Marcos — ACF",
   "modulo": "pt/acf",
-  "submodulo": "The Audio Power",
+  "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:30:32",
+  "inicio": "2026-11-05 17:30:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
