@@ -306,7 +306,8 @@
   453,
   454,
   455,
-  456
+  456,
+  457
  ],
  "historico": [
   {
@@ -4535,6 +4536,20 @@
    "bytes_texto": 11612,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/62-2-timoteo.md",
+   "commit": "31687d5b"
+  },
+  {
+   "id": 457,
+   "tag": "[BIB-0457]",
+   "titulo": "Tito — BKJ",
+   "fim": "2026-11-05 17:56:30",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 1065,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7342,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/63-tito.md",
    "commit": ""
   }
  ],
@@ -4561,13 +4576,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 456,
-  "tag": "[BIB-0456]",
-  "titulo": "2 Timóteo — BKJ",
+  "msg_id": 457,
+  "tag": "[BIB-0457]",
+  "titulo": "Tito — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:56:10",
+  "inicio": "2026-11-05 17:56:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
