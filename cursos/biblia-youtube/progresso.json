@@ -494,7 +494,8 @@
   906,
   907,
   908,
-  909
+  909,
+  910
  ],
  "historico": [
   {
@@ -7355,6 +7356,20 @@
    "bytes_texto": 54501,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/52-romanos.md",
+   "commit": "55a07d02"
+  },
+  {
+   "id": 910,
+   "tag": "[BIB-0910]",
+   "titulo": "1 Coríntios — RVR1960",
+   "fim": "2026-11-05 18:48:07",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 8695,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 52401,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -7381,13 +7396,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 909,
-  "tag": "[BIB-0909]",
-  "titulo": "Romanos — RVR1960",
+  "msg_id": 910,
+  "tag": "[BIB-0910]",
+  "titulo": "1 Coríntios — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:47:47",
+  "inicio": "2026-11-05 18:48:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

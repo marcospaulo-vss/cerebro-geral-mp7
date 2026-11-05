@@ -54,7 +54,7 @@ atualizado: 2026-11-05
 | [João](50-joao.md) | Canal Cristiano Colombia | 1:46:43 | 17.410 | Legenda automática do YouTube (es-orig) |
 | [Atos](51-atos.md) | Canal Cristiano Colombia | 2:19:25 | 21.912 | Legenda automática do YouTube (es-orig) |
 | [Romanos](52-romanos.md) | Canal Cristiano Colombia | 56:31 | 9.119 | Legenda automática do YouTube (es-orig) |
-| 1 Coríntios | Canal Cristiano Colombia | 54:19 | na fila | |
+| [1 Coríntios](53-1-corintios.md) | Canal Cristiano Colombia | 54:19 | 8.695 | Legenda automática do YouTube (es-orig) |
 | 2 Coríntios | Canal Cristiano Colombia | 37:33 | na fila | |
 | Gálatas | Canal Cristiano Colombia | 18:15 | na fila | |
 | Efésios | Canal Cristiano Colombia | 18:14 | na fila | |
