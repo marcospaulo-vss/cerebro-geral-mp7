@@ -292,7 +292,8 @@
   439,
   440,
   441,
-  442
+  442,
+  443
  ],
  "historico": [
   {
@@ -4325,6 +4326,20 @@
    "bytes_texto": 89057,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/48-marcos.md",
+   "commit": "f5cc5fbf"
+  },
+  {
+   "id": 443,
+   "tag": "[BIB-0443]",
+   "titulo": "Lucas — BKJ",
+   "fim": "2026-11-05 17:52:39",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 25646,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 161591,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/49-lucas.md",
    "commit": ""
   }
  ],
@@ -4351,13 +4366,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 442,
-  "tag": "[BIB-0442]",
-  "titulo": "Marcos — BKJ",
+  "msg_id": 443,
+  "tag": "[BIB-0443]",
+  "titulo": "Lucas — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:52:19",
+  "inicio": "2026-11-05 17:52:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
