@@ -404,7 +404,8 @@
   18,
   19,
   20,
-  21
+  21,
+  22
  ],
  "historico": [
   {
@@ -6005,6 +6006,20 @@
    "bytes_texto": 28617,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/25-eclesiastes.md",
+   "commit": "fb3d5229"
+  },
+  {
+   "id": 22,
+   "tag": "[BIB-0022]",
+   "titulo": "Cânticos — NVI",
+   "fim": "2026-11-05 18:23:55",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2613,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15465,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/26-cantares.md",
    "commit": ""
   }
  ],
@@ -6031,13 +6046,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 21,
-  "tag": "[BIB-0021]",
-  "titulo": "Eclesiastes — NVI",
+  "msg_id": 22,
+  "tag": "[BIB-0022]",
+  "titulo": "Cânticos — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:23:35",
+  "inicio": "2026-11-05 18:23:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
