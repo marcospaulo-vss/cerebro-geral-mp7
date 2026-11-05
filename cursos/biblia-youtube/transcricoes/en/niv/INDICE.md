@@ -41,7 +41,7 @@ atualizado: 2026-11-05
 | [Amós](37-amos.md) | Fruit Tree | 25:35 | 3.824 | Legenda automática do YouTube (en-orig) |
 | Obadias | Fruit Tree | 03:54 | na fila | |
 | [Jonas](39-jonas.md) | Fruit Tree | 08:00 | 1.218 | Legenda automática do YouTube (en-orig) |
-| Miqueias | Fruit Tree | 19:09 | na fila | |
+| [Miqueias](40-miqueias.md) | Fruit Tree | 19:09 | 2.847 | Legenda automática do YouTube (en-orig) |
 | Naum | Fruit Tree | 08:06 | na fila | |
 | Habacuque | Fruit Tree | 09:54 | na fila | |
 | Sofonias | Fruit Tree | 10:34 | na fila | |

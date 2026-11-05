@@ -35,7 +35,8 @@
   827,
   828,
   829,
-  831
+  831,
+  832
  ],
  "historico": [
   {
@@ -470,6 +471,20 @@
    "bytes_texto": 7087,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/39-jonas.md",
+   "commit": "80e49b9"
+  },
+  {
+   "id": 832,
+   "tag": "[BIB-0832]",
+   "titulo": "Miqueias — NIV",
+   "fim": "2026-11-05 16:31:52",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2847,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 16252,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -483,13 +498,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 831,
-  "tag": "[BIB-0831]",
-  "titulo": "Jonas — NIV",
+  "msg_id": 832,
+  "tag": "[BIB-0832]",
+  "titulo": "Miqueias — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:31:32",
+  "inicio": "2026-11-05 16:31:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
