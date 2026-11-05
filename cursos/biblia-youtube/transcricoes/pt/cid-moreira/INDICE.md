@@ -40,7 +40,7 @@ atualizado: 2026-11-05
 | [Joel](36-joel.md) | Holy Bible | 21:20 | 1.835 | Legenda automática do YouTube (pt-orig) |
 | [Amós](37-amos.md) | Holy Bible | 53:10 | 4.151 | Legenda automática do YouTube (pt-orig) |
 | [Obadias](38-obadias.md) | Holy Bible | 07:44 | 615 | Legenda automática do YouTube (pt-orig) |
-| Jonas | Holy Bible | 15:41 | na fila | |
+| [Jonas](39-jonas.md) | Holy Bible | 15:41 | 1.241 | Legenda automática do YouTube (pt-orig) |
 | Miqueias | Holy Bible | 36:09 | na fila | |
 | Naum | Holy Bible | 15:51 | na fila | |
 | Habacuque | Holy Bible | 17:06 | na fila | |

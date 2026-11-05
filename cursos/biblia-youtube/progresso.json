@@ -615,7 +615,8 @@
   958,
   959,
   960,
-  961
+  961,
+  962
  ],
  "historico": [
   {
@@ -9170,6 +9171,20 @@
    "bytes_texto": 4428,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/38-obadias.md",
+   "commit": "11e42530"
+  },
+  {
+   "id": 962,
+   "tag": "[BIB-0962]",
+   "titulo": "Jonas — Cid Moreira",
+   "fim": "2026-11-05 19:49:56",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 1241,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7735,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/39-jonas.md",
    "commit": ""
   }
  ],
@@ -9228,13 +9243,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 961,
-  "tag": "[BIB-0961]",
-  "titulo": "Obadias — Cid Moreira",
+  "msg_id": 962,
+  "tag": "[BIB-0962]",
+  "titulo": "Jonas — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:49:37",
+  "inicio": "2026-11-05 19:49:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
