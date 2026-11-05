@@ -45,7 +45,7 @@ atualizado: 2026-11-05
 | [Naum](41-naum.md) | Canal Cristiano Colombia | 06:51 | 1.065 | Legenda automática do YouTube (es-orig) |
 | [Habacuque](42-habacuque.md) | Canal Cristiano Colombia | 07:50 | 1.302 | Legenda automática do YouTube (es-orig) |
 | [Sofonias](43-sofonias.md) | Canal Cristiano Colombia | 08:31 | 1.389 | Legenda automática do YouTube (es-orig) |
-| Ageu | Canal Cristiano Colombia | 06:16 | na fila | |
+| [Ageu](44-ageu.md) | Canal Cristiano Colombia | 06:16 | 1.008 | Legenda automática do YouTube (es-orig) |
 | Zacarias | Canal Cristiano Colombia | 32:51 | na fila | |
 | Malaquias | Canal Cristiano Colombia | 09:29 | na fila | |
 | Mateus | Canal Cristiano Colombia | 2:16:35 | na fila | |

@@ -485,7 +485,8 @@
   897,
   898,
   899,
-  900
+  900,
+  901
  ],
  "historico": [
   {
@@ -7220,6 +7221,20 @@
    "bytes_texto": 9012,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/43-sofonias.md",
+   "commit": "3b2cabb8"
+  },
+  {
+   "id": 901,
+   "tag": "[BIB-0901]",
+   "titulo": "Ageu — RVR1960",
+   "fim": "2026-11-05 18:45:36",
+   "segundos": 14.2,
+   "videos": 1,
+   "palavras": 1008,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 6539,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/44-ageu.md",
    "commit": ""
   }
  ],
@@ -7246,13 +7261,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 900,
-  "tag": "[BIB-0900]",
-  "titulo": "Sofonias — RVR1960",
+  "msg_id": 901,
+  "tag": "[BIB-0901]",
+  "titulo": "Ageu — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:45:06",
+  "inicio": "2026-11-05 18:45:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
