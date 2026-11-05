@@ -178,7 +178,8 @@
   314,
   315,
   316,
-  317
+  317,
+  318
  ],
  "historico": [
   {
@@ -2615,6 +2616,20 @@
    "bytes_texto": 43955,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/54-2-corintios.md",
+   "commit": "8fb38900"
+  },
+  {
+   "id": 318,
+   "tag": "[BIB-0318]",
+   "titulo": "Gálatas — NTLH",
+   "fim": "2026-11-05 17:14:38",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 3872,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 23080,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/55-galatas.md",
    "commit": ""
   }
  ],
@@ -2630,13 +2645,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 317,
-  "tag": "[BIB-0317]",
-  "titulo": "2 Coríntios — NTLH",
+  "msg_id": 318,
+  "tag": "[BIB-0318]",
+  "titulo": "Gálatas — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:14:17",
+  "inicio": "2026-11-05 17:14:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
