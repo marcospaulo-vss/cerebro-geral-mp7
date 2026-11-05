@@ -234,7 +234,8 @@
   239,
   240,
   241,
-  242
+  242,
+  243
  ],
  "historico": [
   {
@@ -3455,6 +3456,20 @@
    "bytes_texto": 33837,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/45-zacarias.md",
+   "commit": "8ab8de3a"
+  },
+  {
+   "id": 243,
+   "tag": "[BIB-0243]",
+   "titulo": "Malaquias — ACF",
+   "fim": "2026-11-05 17:30:20",
+   "segundos": 9.9,
+   "videos": 1,
+   "palavras": 1655,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10295,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -3470,13 +3485,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 242,
-  "tag": "[BIB-0242]",
-  "titulo": "Zacarias — ACF",
+  "msg_id": 243,
+  "tag": "[BIB-0243]",
+  "titulo": "Malaquias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:29:50",
+  "inicio": "2026-11-05 17:30:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
