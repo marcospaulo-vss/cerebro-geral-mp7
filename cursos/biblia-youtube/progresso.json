@@ -511,7 +511,8 @@
   923,
   924,
   925,
-  926
+  926,
+  927
  ],
  "historico": [
   {
@@ -7610,6 +7611,20 @@
    "bytes_texto": 14328,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/69-1-joao.md",
+   "commit": "6471369e"
+  },
+  {
+   "id": 927,
+   "tag": "[BIB-0927]",
+   "titulo": "2 João — RVR1960",
+   "fim": "2026-11-05 18:52:52",
+   "segundos": 4.1,
+   "videos": 1,
+   "palavras": 292,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 2329,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/70-2-joao.md",
    "commit": ""
   }
  ],
@@ -7636,13 +7651,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 926,
-  "tag": "[BIB-0926]",
-  "titulo": "1 João — RVR1960",
+  "msg_id": 927,
+  "tag": "[BIB-0927]",
+  "titulo": "2 João — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:52:33",
+  "inicio": "2026-11-05 18:52:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
