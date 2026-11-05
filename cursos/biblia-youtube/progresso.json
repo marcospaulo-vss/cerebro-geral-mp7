@@ -283,7 +283,8 @@
   430,
   431,
   432,
-  433
+  433,
+  434
  ],
  "historico": [
   {
@@ -4190,6 +4191,20 @@
    "bytes_texto": 13071,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/39-jonas.md",
+   "commit": "345c5db2"
+  },
+  {
+   "id": 434,
+   "tag": "[BIB-0434]",
+   "titulo": "Miqueias — BKJ",
+   "fim": "2026-11-05 17:50:15",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 4063,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 25179,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -4216,13 +4231,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 433,
-  "tag": "[BIB-0433]",
-  "titulo": "Jonas — BKJ",
+  "msg_id": 434,
+  "tag": "[BIB-0434]",
+  "titulo": "Miqueias — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:49:55",
+  "inicio": "2026-11-05 17:50:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
