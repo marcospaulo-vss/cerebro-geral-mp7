@@ -527,7 +527,8 @@
   542,
   543,
   544,
-  545
+  545,
+  546
  ],
  "historico": [
   {
@@ -7850,6 +7851,20 @@
    "bytes_texto": 117500,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/12-2-reis.md",
+   "commit": "7edc8849"
+  },
+  {
+   "id": 546,
+   "tag": "[BIB-0546]",
+   "titulo": "1 Crônicas — Ave Maria (católica)",
+   "fim": "2026-11-05 18:57:23",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 13638,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 82739,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -7876,13 +7891,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 545,
-  "tag": "[BIB-0545]",
-  "titulo": "2 Reis — Ave Maria (católica)",
+  "msg_id": 546,
+  "tag": "[BIB-0546]",
+  "titulo": "1 Crônicas — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:56:59",
+  "inicio": "2026-11-05 18:57:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
