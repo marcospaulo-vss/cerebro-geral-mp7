@@ -418,7 +418,8 @@
   32,
   33,
   34,
-  35
+  35,
+  36
  ],
  "historico": [
   {
@@ -6215,6 +6216,20 @@
    "bytes_texto": 8212,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/42-habacuque.md",
+   "commit": "53cc2c97"
+  },
+  {
+   "id": 36,
+   "tag": "[BIB-0036]",
+   "titulo": "Sofonias — NVI",
+   "fim": "2026-11-05 18:27:36",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1357,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8821,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -6241,13 +6256,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 35,
-  "tag": "[BIB-0035]",
-  "titulo": "Habacuque — NVI",
+  "msg_id": 36,
+  "tag": "[BIB-0036]",
+  "titulo": "Sofonias — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:27:16",
+  "inicio": "2026-11-05 18:27:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
