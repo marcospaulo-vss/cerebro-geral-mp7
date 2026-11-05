@@ -146,7 +146,8 @@
   281,
   282,
   283,
-  284
+  284,
+  285
  ],
  "historico": [
   {
@@ -2135,6 +2136,20 @@
    "bytes_texto": 147025,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/14-2-cronicas.md",
+   "commit": "30c32bd"
+  },
+  {
+   "id": 285,
+   "tag": "[BIB-0285]",
+   "titulo": "Esdras — NTLH",
+   "fim": "2026-11-05 17:05:08",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 6610,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40079,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/15-esdras.md",
    "commit": ""
   }
  ],
@@ -2149,13 +2164,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 284,
-  "tag": "[BIB-0284]",
-  "titulo": "2 Crônicas — NTLH",
+  "msg_id": 285,
+  "tag": "[BIB-0285]",
+  "titulo": "Esdras — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:04:47",
+  "inicio": "2026-11-05 17:05:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
