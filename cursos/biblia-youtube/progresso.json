@@ -302,7 +302,8 @@
   449,
   450,
   451,
-  452
+  452,
+  453
  ],
  "historico": [
   {
@@ -4475,6 +4476,20 @@
    "bytes_texto": 13246,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/58-colossenses.md",
+   "commit": "6524a75f"
+  },
+  {
+   "id": 453,
+   "tag": "[BIB-0453]",
+   "titulo": "1 Tessalonicenses — BKJ",
+   "fim": "2026-11-05 17:55:28",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2097,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13452,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -4501,13 +4516,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 452,
-  "tag": "[BIB-0452]",
-  "titulo": "Colossenses — BKJ",
+  "msg_id": 453,
+  "tag": "[BIB-0453]",
+  "titulo": "1 Tessalonicenses — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:55:07",
+  "inicio": "2026-11-05 17:55:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
