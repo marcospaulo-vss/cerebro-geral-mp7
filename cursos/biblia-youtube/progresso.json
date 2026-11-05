@@ -552,7 +552,8 @@
   568,
   569,
   570,
-  571
+  571,
+  572
  ],
  "historico": [
   {
@@ -8225,6 +8226,20 @@
    "bytes_texto": 7239,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/41-naum.md",
+   "commit": "29688b9b"
+  },
+  {
+   "id": 572,
+   "tag": "[BIB-0572]",
+   "titulo": "Habacuque — Ave Maria (católica)",
+   "fim": "2026-11-05 19:05:40",
+   "segundos": 8.4,
+   "videos": 1,
+   "palavras": 1350,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 8633,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -8252,13 +8267,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 571,
-  "tag": "[BIB-0571]",
-  "titulo": "Naum — Ave Maria (católica)",
+  "msg_id": 572,
+  "tag": "[BIB-0572]",
+  "titulo": "Habacuque — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:05:12",
+  "inicio": "2026-11-05 19:05:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

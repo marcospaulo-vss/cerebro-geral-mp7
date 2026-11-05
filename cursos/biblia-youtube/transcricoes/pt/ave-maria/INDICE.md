@@ -47,7 +47,7 @@ atualizado: 2026-11-05
 | [Jonas](39-jonas.md) | Bíblia Católica Online | 09:01 | 1.122 | Legenda automática do YouTube (pt-orig) |
 | [Miqueias](40-miqueias.md) | Bíblia Católica Online | 19:17 | 2.667 | Legenda manual do YouTube (pt-BR) |
 | [Naum](41-naum.md) | Bíblia Católica Online | 08:39 | 1.077 | Legenda manual do YouTube (pt-BR) |
-| Habacuque | Bíblia Católica Online | 10:06 | na fila | |
+| [Habacuque](42-habacuque.md) | Bíblia Católica Online | 10:06 | 1.350 | Legenda manual do YouTube (pt-BR) |
 | Sofonias | Bíblia Católica Online | 10:29 | na fila | |
 | Ageu | Bíblia Católica Online | 07:41 | na fila | |
 | Zacarias | Bíblia Católica Online | 39:01 | na fila | |
