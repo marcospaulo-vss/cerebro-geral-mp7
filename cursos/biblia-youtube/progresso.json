@@ -450,7 +450,8 @@
   64,
   65,
   66,
-  865
+  865,
+  866
  ],
  "historico": [
   {
@@ -6695,6 +6696,20 @@
    "bytes_texto": 195807,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/01-genesis.md",
+   "commit": "fd47b5d6"
+  },
+  {
+   "id": 866,
+   "tag": "[BIB-0866]",
+   "titulo": "Êxodo — RVR1960",
+   "fim": "2026-11-05 18:36:06",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 28454,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 164148,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/02-exodo.md",
    "commit": ""
   }
  ],
@@ -6721,13 +6736,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 865,
-  "tag": "[BIB-0865]",
-  "titulo": "Gênesis — RVR1960",
+  "msg_id": 866,
+  "tag": "[BIB-0866]",
+  "titulo": "Êxodo — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:35:46",
+  "inicio": "2026-11-05 18:36:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
