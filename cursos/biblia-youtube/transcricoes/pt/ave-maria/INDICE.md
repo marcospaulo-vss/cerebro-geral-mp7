@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Cânticos](26-cantares.md) | Bíblia Católica Online | 18:17 | 2.433 | Legenda automática do YouTube (pt-orig) |
 | [Sabedoria](27-sabedoria.md) | Bíblia Católica Online | 1:06:22 | 9.562 | Legenda manual do YouTube (pt-BR) |
 | [Eclesiástico](28-eclesiastico.md) | Bíblia Católica Online | 3:14:37 | 28.100 | Legenda manual do YouTube (pt-BR) |
-| Isaías | Bíblia Católica Online | 3:41:35 | na fila | |
+| [Isaías](29-isaias.md) | Bíblia Católica Online | 3:41:35 | 30.793 | Legenda manual do YouTube (pt-BR) |
 | Jeremias | Bíblia Católica Online | 4:14:41 | na fila | |
 | Lamentações | Bíblia Católica Online | 24:15 | na fila | |
 | Ezequiel | Bíblia Católica Online | 3:48:28 | na fila | |
