@@ -197,7 +197,8 @@
   333,
   334,
   335,
-  205
+  205,
+  206
  ],
  "historico": [
   {
@@ -2900,6 +2901,20 @@
    "bytes_texto": 195413,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/01-genesis.md",
+   "commit": "b5e2a2a9"
+  },
+  {
+   "id": 206,
+   "tag": "[BIB-0206]",
+   "titulo": "Êxodo — ACF",
+   "fim": "2026-11-05 17:19:49",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 28616,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 165509,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/02-exodo.md",
    "commit": ""
   }
  ],
@@ -2915,13 +2930,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 205,
-  "tag": "[BIB-0205]",
-  "titulo": "Gênesis — ACF",
+  "msg_id": 206,
+  "tag": "[BIB-0206]",
+  "titulo": "Êxodo — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:19:27",
+  "inicio": "2026-11-05 17:19:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

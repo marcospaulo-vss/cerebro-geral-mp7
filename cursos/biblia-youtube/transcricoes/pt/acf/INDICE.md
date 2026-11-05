@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Bíblia Falada Fiel ACF | 3:47:35 | 34.400 | Legenda automática do YouTube (pt-orig) |
-| Êxodo | Bíblia Falada Fiel ACF | 3:06:55 | na fila | |
+| [Êxodo](02-exodo.md) | Bíblia Falada Fiel ACF | 3:06:55 | 28.616 | Legenda automática do YouTube (pt-orig) |
 | Levítico | Bíblia Falada Fiel ACF | 2:15:15 | na fila | |
 | Números | Bíblia Falada Fiel ACF | 3:10:58 | na fila | |
 | Deuteronômio | Bíblia Falada Fiel ACF | 2:35:47 | na fila | |
