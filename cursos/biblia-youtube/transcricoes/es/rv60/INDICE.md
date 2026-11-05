@@ -18,7 +18,7 @@ atualizado: 2026-11-05
 | [Juízes](07-juizes.md) | Canal Cristiano Colombia | 1:36:46 | 17.189 | Legenda automática do YouTube (es-orig) |
 | [Rute](08-rute.md) | Canal Cristiano Colombia | 13:00 | 2.308 | Legenda automática do YouTube (es-orig) |
 | [1 Samuel](09-1-samuel.md) | Canal Cristiano Colombia | 2:11:03 | 23.121 | Legenda automática do YouTube (es-orig) |
-| 2 Samuel | Canal Cristiano Colombia | 1:46:58 | na fila | |
+| [2 Samuel](10-2-samuel.md) | Canal Cristiano Colombia | 1:46:58 | 18.924 | Legenda automática do YouTube (es-orig) |
 | 1 Reis | Canal Cristiano Colombia | 2:08:59 | na fila | |
 | 2 Reis | Canal Cristiano Colombia | 2:01:44 | na fila | |
 | 1 Crônicas | Canal Cristiano Colombia | 1:54:32 | na fila | |

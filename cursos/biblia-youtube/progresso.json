@@ -458,7 +458,8 @@
   870,
   871,
   872,
-  873
+  873,
+  874
  ],
  "historico": [
   {
@@ -6815,6 +6816,20 @@
    "bytes_texto": 131692,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/09-1-samuel.md",
+   "commit": "f1e35004"
+  },
+  {
+   "id": 874,
+   "tag": "[BIB-0874]",
+   "titulo": "2 Samuel — RVR1960",
+   "fim": "2026-11-05 18:38:16",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 18924,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 106907,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/10-2-samuel.md",
    "commit": ""
   }
  ],
@@ -6841,13 +6856,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 873,
-  "tag": "[BIB-0873]",
-  "titulo": "1 Samuel — RVR1960",
+  "msg_id": 874,
+  "tag": "[BIB-0874]",
+  "titulo": "2 Samuel — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:37:54",
+  "inicio": "2026-11-05 18:38:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
