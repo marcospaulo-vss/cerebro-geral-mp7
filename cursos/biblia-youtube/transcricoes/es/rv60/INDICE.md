@@ -60,7 +60,7 @@ atualizado: 2026-11-05
 | [Efésios](56-efesios.md) | Canal Cristiano Colombia | 18:14 | 2.954 | Legenda automática do YouTube (es-orig) |
 | [Filipenses](57-filipenses.md) | Canal Cristiano Colombia | 12:53 | 2.096 | Legenda automática do YouTube (es-orig) |
 | [Colossenses](58-colossenses.md) | Canal Cristiano Colombia | 12:14 | 1.964 | Legenda automática do YouTube (es-orig) |
-| 1 Tessalonicenses | Canal Cristiano Colombia | 11:19 | na fila | |
+| [1 Tessalonicenses](59-1-tessalonicenses.md) | Canal Cristiano Colombia | 11:19 | 1.789 | Legenda automática do YouTube (es-orig) |
 | 2 Tessalonicenses | Canal Cristiano Colombia | 06:11 | na fila | |
 | 1 Timóteo | Canal Cristiano Colombia | 14:12 | na fila | |
 | 2 Timóteo | Canal Cristiano Colombia | 10:14 | na fila | |
