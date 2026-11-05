@@ -36,7 +36,7 @@ atualizado: 2026-11-05
 | [Lamentações](31-lamentacoes.md) | Holy Bible | 34:23 | 3.180 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Holy Bible | 5:49:12 | na fila | |
 | [Daniel](34-daniel.md) | Holy Bible | 2:01:41 | 10.728 | Legenda automática do YouTube (pt-orig) |
-| Oseias | Holy Bible | 1:05:35 | na fila | |
+| [Oseias](35-oseias.md) | Holy Bible | 1:05:35 | 5.405 | Legenda automática do YouTube (pt-orig) |
 | Joel | Holy Bible | 21:20 | na fila | |
 | Amós | Holy Bible | 53:10 | na fila | |
 | Obadias | Holy Bible | 07:44 | na fila | |
