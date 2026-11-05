@@ -32,7 +32,7 @@ atualizado: 2026-11-05
 | [Eclesiastes](25-eclesiastes.md) | Audio Bible Channel | 33:15 | 5.598 | Legenda automática do YouTube (en-orig) |
 | [Cânticos](26-cantares.md) | Audio Bible Channel | 16:23 | 2.676 | Legenda automática do YouTube (en-orig) |
 | [Isaías](29-isaias.md) | Audio Bible Channel | 2:30:37 | 23.895 | Legenda automática do YouTube (en-orig) |
-| Jeremias | Audio Bible Channel | 4:40:36 | na fila | |
+| [Jeremias](30-jeremias.md) | Audio Bible Channel | 4:40:36 | 42.831 | Legenda automática do YouTube (en-orig) |
 | Lamentações | Audio Bible Channel | 25:44 | na fila | |
 | Ezequiel | Audio Bible Channel | 3:53:01 | na fila | |
 | Daniel | Audio Bible Channel | 1:05:39 | na fila | |
