@@ -24,7 +24,7 @@ atualizado: 2026-11-05
 | [1 Crônicas](13-1-cronicas.md) | Canal Cristiano Colombia | 1:54:32 | 18.273 | Legenda automática do YouTube (es-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Canal Cristiano Colombia | 2:15:25 | 23.910 | Legenda automática do YouTube (es-orig) |
 | [Esdras](15-esdras.md) | Canal Cristiano Colombia | 40:43 | 6.604 | Legenda automática do YouTube (es-orig) |
-| Neemias | Canal Cristiano Colombia | 57:01 | na fila | |
+| [Neemias](16-neemias.md) | Canal Cristiano Colombia | 57:01 | 9.354 | Legenda automática do YouTube (es-orig) |
 | Ester | Canal Cristiano Colombia | 28:39 | na fila | |
 | Jó | Canal Cristiano Colombia | 1:35:52 | na fila | |
 | Salmos | Canal Cristiano Colombia | 3:58:51 | na fila | |
