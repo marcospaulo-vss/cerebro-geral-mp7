@@ -33,7 +33,7 @@ atualizado: 2026-11-05
 | [Cânticos](26-cantares.md) | Bíblia King James. Áudio | 33:15 | 4.138 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Bíblia King James. Áudio | 5:17:12 | 39.672 | Legenda automática do YouTube (pt-orig) |
 | Jeremias | Bíblia King James, Áudio | 5:40:24 | na fila | |
-| Lamentações | Bíblia King James, Áudio | 37:35 | na fila | |
+| [Lamentações](31-lamentacoes.md) | Bíblia King James. Áudio | 37:35 | 4.686 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Bíblia King James, Áudio | 5:24:22 | na fila | |
 | Daniel | Bíblia King James, Áudio | 1:48:05 | na fila | |
 | Oseias | Bíblia King James, Áudio | 52:35 | na fila | |

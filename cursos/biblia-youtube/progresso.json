@@ -277,7 +277,8 @@
   419,
   422,
   423,
-  424
+  424,
+  426
  ],
  "historico": [
   {
@@ -4100,6 +4101,20 @@
    "bytes_texto": 238933,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/29-isaias.md",
+   "commit": "4e45501a"
+  },
+  {
+   "id": 426,
+   "tag": "[BIB-0426]",
+   "titulo": "Lamentações — BKJ",
+   "fim": "2026-11-05 17:48:24",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 4686,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 30189,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -4114,7 +4129,8 @@
   "dzqWkDfmWQM": true,
   "Cir0k47cgxM": true,
   "Nd7S_vxnmDI": true,
-  "vHG3uL_r0BM": true
+  "vHG3uL_r0BM": true,
+  "vCoHRRHFeug": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -4123,13 +4139,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 424,
-  "tag": "[BIB-0424]",
-  "titulo": "Isaías — BKJ",
+  "msg_id": 426,
+  "tag": "[BIB-0426]",
+  "titulo": "Lamentações — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:47:55",
+  "inicio": "2026-11-05 17:48:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
