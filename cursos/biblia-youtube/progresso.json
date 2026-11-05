@@ -544,7 +544,8 @@
   560,
   561,
   562,
-  563
+  563,
+  564
  ],
  "historico": [
   {
@@ -8105,6 +8106,20 @@
    "bytes_texto": 199833,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/33-ezequiel.md",
+   "commit": "46f89947"
+  },
+  {
+   "id": 564,
+   "tag": "[BIB-0564]",
+   "titulo": "Daniel — Ave Maria (católica)",
+   "fim": "2026-11-05 19:03:00",
+   "segundos": 9.3,
+   "videos": 1,
+   "palavras": 13149,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 81259,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/34-daniel.md",
    "commit": ""
   }
  ],
@@ -8132,13 +8147,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 563,
-  "tag": "[BIB-0563]",
-  "titulo": "Ezequiel — Ave Maria (católica)",
+  "msg_id": 564,
+  "tag": "[BIB-0564]",
+  "titulo": "Daniel — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:02:31",
+  "inicio": "2026-11-05 19:02:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
