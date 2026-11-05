@@ -16,7 +16,7 @@ Por idioma e versão. Ficha, método e limites: [[cursos/biblia-youtube/CURSO]].
 | [ACF — Almeida Corrigida Fiel](pt/acf/INDICE.md) | pt | 66 / 66 | 80.2 | 700.641 | nada |
 | [NTLH — Nova Tradução na Linguagem de Hoje](pt/ntlh/INDICE.md) | pt | 64 / 66 | 94.9 | 734.156 | 2 João |
 | [NVT — Nova Versão Transformadora](pt/nvt/INDICE.md) | pt | 0 / 66 | 93.5 | 0 | nada |
-| [BKJ — Bíblia King James 1611](pt/kj1611/INDICE.md) | pt | 45 / 66 | 109.5 | 484.361 | nada |
+| [BKJ — Bíblia King James 1611](pt/kj1611/INDICE.md) | pt | 46 / 66 | 109.5 | 484.838 | nada |
 | [A Mensagem](pt/mensagem/INDICE.md) | pt | 0 / 66 | 96.8 | 0 | nada |
 | [Cid Moreira — Bíblia narrada](pt/cid-moreira/INDICE.md) | pt | 0 / 66 | 136.7 | 0 | nada |
 | [Ave Maria (católica)](pt/ave-maria/INDICE.md) | pt | 0 / 73 | 87.4 | 0 | Judite. 2 Macabeus. Baruc. 1 Pedro |

@@ -307,7 +307,8 @@
   454,
   455,
   456,
-  457
+  457,
+  458
  ],
  "historico": [
   {
@@ -4550,6 +4551,20 @@
    "bytes_texto": 7342,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/63-tito.md",
+   "commit": "ae3d7456"
+  },
+  {
+   "id": 458,
+   "tag": "[BIB-0458]",
+   "titulo": "Filemom — BKJ",
+   "fim": "2026-11-05 17:56:45",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 477,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 3529,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/64-filemom.md",
    "commit": ""
   }
  ],
@@ -4576,13 +4591,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 457,
-  "tag": "[BIB-0457]",
-  "titulo": "Tito — BKJ",
+  "msg_id": 458,
+  "tag": "[BIB-0458]",
+  "titulo": "Filemom — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:56:26",
+  "inicio": "2026-11-05 17:56:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

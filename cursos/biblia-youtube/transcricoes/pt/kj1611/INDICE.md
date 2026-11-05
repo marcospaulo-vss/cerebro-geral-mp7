@@ -65,7 +65,7 @@ atualizado: 2026-11-05
 | [1 Timóteo](61-1-timoteo.md) | Bíblia King James. Áudio | 21:02 | 2.498 | Legenda automática do YouTube (pt-orig) |
 | [2 Timóteo](62-2-timoteo.md) | Bíblia King James. Áudio | 14:43 | 1.745 | Legenda automática do YouTube (pt-orig) |
 | [Tito](63-tito.md) | Bíblia King James. Áudio | 09:02 | 1.065 | Legenda automática do YouTube (pt-orig) |
-| Filemom | Bíblia King James, Áudio | 03:46 | na fila | |
+| [Filemom](64-filemom.md) | Bíblia King James. Áudio | 03:46 | 477 | Legenda automática do YouTube (pt-orig) |
 | Hebreus | Bíblia King James, Áudio | 58:52 | na fila | |
 | Tiago | Bíblia King James, Áudio | 20:21 | na fila | |
 | 1 Pedro | Bíblia King James, Áudio | 21:34 | na fila | |
