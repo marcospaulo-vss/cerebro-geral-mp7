@@ -316,7 +316,8 @@
   463,
   464,
   465,
-  466
+  466,
+  467
  ],
  "historico": [
   {
@@ -4685,6 +4686,20 @@
    "bytes_texto": 5081,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/72-judas.md",
+   "commit": "78ba47a0"
+  },
+  {
+   "id": 467,
+   "tag": "[BIB-0467]",
+   "titulo": "Apocalipse — BKJ",
+   "fim": "2026-11-05 17:59:09",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 11682,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 68666,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -4711,13 +4726,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 466,
-  "tag": "[BIB-0466]",
-  "titulo": "Judas — BKJ",
+  "msg_id": 467,
+  "tag": "[BIB-0467]",
+  "titulo": "Apocalipse — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:58:49",
+  "inicio": "2026-11-05 17:59:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
