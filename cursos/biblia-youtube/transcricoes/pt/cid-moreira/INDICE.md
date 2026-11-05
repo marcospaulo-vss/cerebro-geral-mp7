@@ -49,7 +49,7 @@ atualizado: 2026-11-05
 | [Zacarias](45-zacarias.md) | Holy Bible | 1:09:23 | 5.841 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Holy Bible | 20:03 | 1.767 | Legenda automática do YouTube (pt-orig) |
 | Mateus | Holy Bible | 4:28:25 | na fila | |
-| Marcos | Holy Bible | 2:40:26 | na fila | |
+| [Marcos](48-marcos.md) | Holy Bible | 2:40:26 | 14.194 | Legenda automática do YouTube (pt-orig) |
 | Lucas | Holy Bible | 4:32:01 | na fila | |
 | João | Holy Bible | 3:24:19 | na fila | |
 | Atos | Holy Bible | 4:26:01 | na fila | |
