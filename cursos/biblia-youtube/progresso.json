@@ -100,7 +100,8 @@
   698,
   699,
   700,
-  701
+  701,
+  702
  ],
  "historico": [
   {
@@ -1445,6 +1446,20 @@
    "bytes_texto": 7249,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/41-naum.md",
+   "commit": "d310831"
+  },
+  {
+   "id": 702,
+   "tag": "[BIB-0702]",
+   "titulo": "Habacuque — NKJV",
+   "fim": "2026-11-05 16:51:31",
+   "segundos": 7.8,
+   "videos": 1,
+   "palavras": 1400,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 8291,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -1459,13 +1474,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 701,
-  "tag": "[BIB-0701]",
-  "titulo": "Naum — NKJV",
+  "msg_id": 702,
+  "tag": "[BIB-0702]",
+  "titulo": "Habacuque — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:51:00",
+  "inicio": "2026-11-05 16:51:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
