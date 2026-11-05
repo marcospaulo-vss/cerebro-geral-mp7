@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Audio Bible Channel | 3:45:01 | 38.287 | Legenda automática do YouTube (en-orig) |
-| Êxodo | Audio Bible Channel | 3:21:53 | na fila | |
+| [Êxodo](02-exodo.md) | Audio Bible Channel | 3:21:53 | 32.678 | Legenda automática do YouTube (en-orig) |
 | Levítico | Audio Bible Channel | 2:25:01 | na fila | |
 | Números | Audio Bible Channel | 3:24:01 | na fila | |
 | Deuteronômio | Audio Bible Channel | 2:44:39 | na fila | |
