@@ -268,7 +268,8 @@
   404,
   407,
   409,
-  410
+  410,
+  414
  ],
  "historico": [
   {
@@ -3965,6 +3966,20 @@
    "bytes_texto": 151684,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/09-1-samuel.md",
+   "commit": "6f51b023"
+  },
+  {
+   "id": 414,
+   "tag": "[BIB-0414]",
+   "titulo": "1 Crônicas — BKJ",
+   "fim": "2026-11-05 17:45:29",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 21111,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 126202,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -3974,7 +3989,10 @@
   "GG05o86DxV4": true,
   "soRKakLkwpY": true,
   "q0T0H8rONj4": true,
-  "7vZkgbzU6A8": true
+  "7vZkgbzU6A8": true,
+  "tm7vuuTSjVo": true,
+  "dzqWkDfmWQM": true,
+  "Cir0k47cgxM": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -3983,13 +4001,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 410,
-  "tag": "[BIB-0410]",
-  "titulo": "1 Samuel — BKJ",
+  "msg_id": 414,
+  "tag": "[BIB-0414]",
+  "titulo": "1 Crônicas — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:44:42",
+  "inicio": "2026-11-05 17:45:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
