@@ -601,7 +601,8 @@
   941,
   942,
   943,
-  944
+  944,
+  945
  ],
  "historico": [
   {
@@ -8960,6 +8961,20 @@
    "bytes_texto": 150061,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/14-2-cronicas.md",
+   "commit": "fe8b4194"
+  },
+  {
+   "id": 945,
+   "tag": "[BIB-0945]",
+   "titulo": "Esdras — Cid Moreira",
+   "fim": "2026-11-05 19:45:33",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 6569,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40050,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/15-esdras.md",
    "commit": ""
   }
  ],
@@ -9015,13 +9030,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 944,
-  "tag": "[BIB-0944]",
-  "titulo": "2 Crônicas — Cid Moreira",
+  "msg_id": 945,
+  "tag": "[BIB-0945]",
+  "titulo": "Esdras — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:45:13",
+  "inicio": "2026-11-05 19:45:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

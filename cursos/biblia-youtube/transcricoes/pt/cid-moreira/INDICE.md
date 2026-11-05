@@ -23,7 +23,7 @@ atualizado: 2026-11-05
 | [2 Reis](12-2-reis.md) | Holy Bible | 3:48:11 | 21.455 | Legenda automática do YouTube (pt-orig) |
 | [1 Crônicas](13-1-cronicas.md) | Holy Bible | 3:30:42 | 20.230 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Holy Bible | 4:19:22 | 24.638 | Legenda automática do YouTube (pt-orig) |
-| Esdras | Holy Bible | 1:14:13 | na fila | |
+| [Esdras](15-esdras.md) | Holy Bible | 1:14:13 | 6.569 | Legenda automática do YouTube (pt-orig) |
 | Neemias | Holy Bible | 1:58:58 | na fila | |
 | Ester | Holy Bible | 58:36 | na fila | |
 | Jó | Holy Bible | 3:30:01 | na fila | |
