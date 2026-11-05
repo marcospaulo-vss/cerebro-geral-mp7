@@ -675,7 +675,8 @@
   360,
   362,
   363,
-  373
+  373,
+  375
  ],
  "historico": [
   {
@@ -10070,6 +10071,20 @@
    "bytes_texto": 32440,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/45-zacarias.md",
+   "commit": "fba2f331"
+  },
+  {
+   "id": 375,
+   "tag": "[BIB-0375]",
+   "titulo": "Mateus — NVT",
+   "fim": "2026-11-05 20:50:56",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 20686,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 125532,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/47-mateus.md",
    "commit": ""
   }
  ],
@@ -10220,7 +10235,11 @@
   "u6KHDsBXTzM": true,
   "s33Vjj2yUrk": true,
   "qYIef8JD-Lg": true,
-  "_YLwqEWJ64I": true
+  "_YLwqEWJ64I": true,
+  "KaWpaE1gvbQ": true,
+  "Xh48uS5LtK4": true,
+  "d8kSHh3jsb0": true,
+  "epIGHEJ6YH4": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -10255,13 +10274,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 373,
-  "tag": "[BIB-0373]",
-  "titulo": "Zacarias — NVT",
+  "msg_id": 375,
+  "tag": "[BIB-0375]",
+  "titulo": "Mateus — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:49:48",
+  "inicio": "2026-11-05 20:50:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
