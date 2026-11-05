@@ -163,7 +163,8 @@
   299,
   300,
   301,
-  302
+  302,
+  303
  ],
  "historico": [
   {
@@ -2390,6 +2391,20 @@
    "bytes_texto": 7825,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/39-jonas.md",
+   "commit": "e22e7a8"
+  },
+  {
+   "id": 303,
+   "tag": "[BIB-0303]",
+   "titulo": "Miqueias — NTLH",
+   "fim": "2026-11-05 17:10:05",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 3124,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18804,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -2405,13 +2420,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 302,
-  "tag": "[BIB-0302]",
-  "titulo": "Jonas — NTLH",
+  "msg_id": 303,
+  "tag": "[BIB-0303]",
+  "titulo": "Miqueias — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:09:44",
+  "inicio": "2026-11-05 17:10:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

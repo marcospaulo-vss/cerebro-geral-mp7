@@ -41,7 +41,7 @@ atualizado: 2026-11-05
 | [Amós](37-amos.md) | Nova Jerusalém | 32:55 | 4.317 | Legenda automática do YouTube (pt-orig) |
 | [Obadias](38-obadias.md) | Nova Jerusalém | 04:53 | 633 | Legenda automática do YouTube (pt-orig) |
 | [Jonas](39-jonas.md) | Nova Jerusalém | 09:25 | 1.279 | Legenda automática do YouTube (pt-orig) |
-| Miqueias | Nova Jerusalém | 23:54 | na fila | |
+| [Miqueias](40-miqueias.md) | Nova Jerusalém | 23:54 | 3.124 | Legenda automática do YouTube (pt-orig) |
 | Naum | Nova Jerusalém | 09:21 | na fila | |
 | Habacuque | Nova Jerusalém | 11:34 | na fila | |
 | Sofonias | Nova Jerusalém | 12:59 | na fila | |
