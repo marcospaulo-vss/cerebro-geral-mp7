@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | Audio Bible Channel | 11:54 | 1.791 | Legenda automática do YouTube (en-orig) |
 | [Mateus](47-mateus.md) | Audio Bible Channel | 2:21:03 | 23.756 | Legenda automática do YouTube (en-orig) |
 | [Marcos](48-marcos.md) | Audio Bible Channel | 1:38:13 | 15.229 | Legenda automática do YouTube (en-orig) |
-| Lucas | Audio Bible Channel | 2:24:06 | na fila | |
+| [Lucas](49-lucas.md) | Audio Bible Channel | 2:24:06 | 25.977 | Legenda automática do YouTube (en-orig) |
 | João | Audio Bible Channel | 1:57:49 | na fila | |
 | Atos | Audio Bible Channel | 2:16:56 | na fila | |
 | Romanos | Audio Bible Channel | 1:04:45 | na fila | |
