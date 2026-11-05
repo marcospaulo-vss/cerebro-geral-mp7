@@ -639,7 +639,8 @@
   983,
   984,
   985,
-  986
+  986,
+  987
  ],
  "historico": [
   {
@@ -9530,6 +9531,20 @@
    "bytes_texto": 7801,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/63-tito.md",
+   "commit": "4c292219"
+  },
+  {
+   "id": 987,
+   "tag": "[BIB-0987]",
+   "titulo": "Filemom — Cid Moreira",
+   "fim": "2026-11-05 20:10:26",
+   "segundos": 4.1,
+   "videos": 1,
+   "palavras": 581,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 3897,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/64-filemom.md",
    "commit": ""
   }
  ],
@@ -9589,13 +9604,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 986,
-  "tag": "[BIB-0986]",
-  "titulo": "Tito — Cid Moreira",
+  "msg_id": 987,
+  "tag": "[BIB-0987]",
+  "titulo": "Filemom — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:09:47",
+  "inicio": "2026-11-05 20:10:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
