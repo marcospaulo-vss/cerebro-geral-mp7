@@ -45,7 +45,8 @@
   838,
   839,
   840,
-  841
+  841,
+  842
  ],
  "historico": [
   {
@@ -620,6 +621,20 @@
    "bytes_texto": 129808,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/49-lucas.md",
+   "commit": "68e327a"
+  },
+  {
+   "id": 842,
+   "tag": "[BIB-0842]",
+   "titulo": "João — NIV",
+   "fim": "2026-11-05 16:34:40",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 18435,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 97209,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/50-joao.md",
    "commit": ""
   }
  ],
@@ -633,13 +648,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 841,
-  "tag": "[BIB-0841]",
-  "titulo": "Lucas — NIV",
+  "msg_id": 842,
+  "tag": "[BIB-0842]",
+  "titulo": "João — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:34:19",
+  "inicio": "2026-11-05 16:34:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
