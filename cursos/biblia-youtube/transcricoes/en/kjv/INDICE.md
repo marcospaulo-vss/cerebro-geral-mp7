@@ -18,7 +18,7 @@ atualizado: 2026-11-05
 | [Juízes](07-juizes.md) | Audio Bible Channel | 1:43:35 | 19.057 | Legenda automática do YouTube (en-orig) |
 | [Rute](08-rute.md) | Audio Bible Channel | 14:14 | 2.558 | Legenda automática do YouTube (en-orig) |
 | [1 Samuel](09-1-samuel.md) | Audio Bible Channel | 2:15:36 | 25.127 | Legenda automática do YouTube (en-orig) |
-| 2 Samuel | Audio Bible Channel | 1:55:18 | na fila | |
+| [2 Samuel](10-2-samuel.md) | Audio Bible Channel | 1:55:18 | 20.728 | Legenda automática do YouTube (en-orig) |
 | 1 Reis | Audio Bible Channel | 2:36:23 | na fila | |
 | 2 Reis | Audio Bible Channel | 2:26:33 | na fila | |
 | 1 Crônicas | Audio Bible Channel | 2:14:44 | na fila | |
