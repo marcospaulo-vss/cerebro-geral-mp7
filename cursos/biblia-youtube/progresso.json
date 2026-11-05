@@ -403,7 +403,8 @@
   17,
   18,
   19,
-  20
+  20,
+  21
  ],
  "historico": [
   {
@@ -5990,6 +5991,20 @@
    "bytes_texto": 81315,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/24-proverbios.md",
+   "commit": "af375d4d"
+  },
+  {
+   "id": 21,
+   "tag": "[BIB-0021]",
+   "titulo": "Eclesiastes — NVI",
+   "fim": "2026-11-05 18:23:40",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 4969,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 28617,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -6016,13 +6031,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 20,
-  "tag": "[BIB-0020]",
-  "titulo": "Provérbios — NVI",
+  "msg_id": 21,
+  "tag": "[BIB-0021]",
+  "titulo": "Eclesiastes — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:23:19",
+  "inicio": "2026-11-05 18:23:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
