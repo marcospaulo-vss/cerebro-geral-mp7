@@ -224,7 +224,8 @@
   229,
   230,
   231,
-  232
+  232,
+  233
  ],
  "historico": [
   {
@@ -3305,6 +3306,20 @@
    "bytes_texto": 28306,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/35-oseias.md",
+   "commit": "09152b36"
+  },
+  {
+   "id": 233,
+   "tag": "[BIB-0233]",
+   "titulo": "Joel — ACF",
+   "fim": "2026-11-05 17:27:17",
+   "segundos": 6.1,
+   "videos": 1,
+   "palavras": 1794,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11228,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/36-joel.md",
    "commit": ""
   }
  ],
@@ -3320,13 +3335,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 232,
-  "tag": "[BIB-0232]",
-  "titulo": "Oseias — ACF",
+  "msg_id": 233,
+  "tag": "[BIB-0233]",
+  "titulo": "Joel — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:26:54",
+  "inicio": "2026-11-05 17:27:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
