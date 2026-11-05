@@ -642,7 +642,8 @@
   986,
   987,
   988,
-  989
+  989,
+  990
  ],
  "historico": [
   {
@@ -9575,6 +9576,20 @@
    "bytes_texto": 15443,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/66-tiago.md",
+   "commit": "ea246618"
+  },
+  {
+   "id": 990,
+   "tag": "[BIB-0990]",
+   "titulo": "1 Pedro — Cid Moreira",
+   "fim": "2026-11-05 20:13:55",
+   "segundos": 36.5,
+   "videos": 5,
+   "palavras": 2852,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17865,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -9634,13 +9649,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 989,
-  "tag": "[BIB-0989]",
-  "titulo": "Tiago — Cid Moreira",
+  "msg_id": 990,
+  "tag": "[BIB-0990]",
+  "titulo": "1 Pedro — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:12:30",
+  "inicio": "2026-11-05 20:13:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
