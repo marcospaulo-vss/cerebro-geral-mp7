@@ -213,7 +213,8 @@
   218,
   219,
   220,
-  221
+  221,
+  222
  ],
  "historico": [
   {
@@ -3140,6 +3141,20 @@
    "bytes_texto": 30629,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/19-ester.md",
+   "commit": "39a4765f"
+  },
+  {
+   "id": 222,
+   "tag": "[BIB-0222]",
+   "titulo": "Jó — ACF",
+   "fim": "2026-11-05 17:24:14",
+   "segundos": 6.8,
+   "videos": 1,
+   "palavras": 16670,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 98142,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/22-jo.md",
    "commit": ""
   }
  ],
@@ -3155,13 +3170,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 221,
-  "tag": "[BIB-0221]",
-  "titulo": "Ester — ACF",
+  "msg_id": 222,
+  "tag": "[BIB-0222]",
+  "titulo": "Jó — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:23:52",
+  "inicio": "2026-11-05 17:24:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

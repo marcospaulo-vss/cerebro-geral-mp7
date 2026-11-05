@@ -26,7 +26,7 @@ atualizado: 2026-11-05
 | [Esdras](15-esdras.md) | Bíblia Falada Fiel ACF | 46:01 | 6.449 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Bíblia Falada Fiel ACF | 1:06:26 | 9.247 | Legenda automática do YouTube (pt-orig) |
 | [Ester](19-ester.md) | Bíblia Falada Fiel ACF | 33:33 | 5.271 | Legenda automática do YouTube (pt-orig) |
-| Jó | Bíblia Falada Fiel ACF | 1:55:04 | na fila | |
+| [Jó](22-jo.md) | Bíblia Falada Fiel ACF | 1:55:04 | 16.670 | Legenda automática do YouTube (pt-orig) |
 | Salmos | Bíblia Falada Fiel ACF | 4:37:11 | na fila | |
 | Provérbios | Bíblia Falada Fiel ACF | 1:36:20 | na fila | |
 | Eclesiastes | Bíblia Falada Fiel ACF | 33:22 | na fila | |
