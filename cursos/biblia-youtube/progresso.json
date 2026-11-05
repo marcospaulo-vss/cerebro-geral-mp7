@@ -441,7 +441,8 @@
   55,
   56,
   57,
-  58
+  58,
+  59
  ],
  "historico": [
   {
@@ -6560,6 +6561,20 @@
    "bytes_texto": 41793,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/65-hebreus.md",
+   "commit": "59191473"
+  },
+  {
+   "id": 59,
+   "tag": "[BIB-0059]",
+   "titulo": "Tiago — NVI",
+   "fim": "2026-11-05 18:33:45",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2149,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13465,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/66-tiago.md",
    "commit": ""
   }
  ],
@@ -6586,13 +6601,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 58,
-  "tag": "[BIB-0058]",
-  "titulo": "Hebreus — NVI",
+  "msg_id": 59,
+  "tag": "[BIB-0059]",
+  "titulo": "Tiago — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:33:24",
+  "inicio": "2026-11-05 18:33:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

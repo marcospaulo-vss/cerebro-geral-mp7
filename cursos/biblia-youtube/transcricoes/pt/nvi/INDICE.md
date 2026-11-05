@@ -67,7 +67,7 @@ atualizado: 2026-11-05
 | [Tito](63-tito.md) | Holy Bible and Christianity | 07:01 | 931 | Legenda automática do YouTube (pt-orig) |
 | [Filemom](64-filemom.md) | Holy Bible and Christianity | 02:54 | 419 | Legenda automática do YouTube (pt-orig) |
 | [Hebreus](65-hebreus.md) | Holy Bible and Christianity | 45:05 | 6.512 | Legenda automática do YouTube (pt-orig) |
-| Tiago | Holy Bible and Christianity | 15:22 | na fila | |
+| [Tiago](66-tiago.md) | Holy Bible and Christianity | 15:22 | 2.149 | Legenda automática do YouTube (pt-orig) |
 | 1 Pedro | Holy Bible and Christianity | 16:46 | na fila | |
 | 2 Pedro | Holy Bible and Christianity | 10:32 | na fila | |
 | 1 João | Holy Bible and Christianity | 15:03 | na fila | |
