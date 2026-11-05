@@ -37,14 +37,14 @@ const cssWpp = `${base}
 .desc h4{font-size:12px;color:#008069;margin-bottom:8px;font-weight:600}`;
 
 function api(p) {
-  return tela('Dra. Elaine Montenegro', 'Conta comercial', `<div class="dia">HOJE</div>
+  return tela(p.remetente || 'Dra. Elaine Montenegro', 'Conta comercial', `<div class="dia">HOJE</div>
 <div class="msg">${p.img ? `<img src="${src(p.img)}">` : ''}<div class="txt">${wpp(p.texto)}</div>
 ${p.rodape ? `<div class="rod">${esc(p.rodape)}</div>` : ''}<div class="hora">${p.hora}</div></div>
 ${(p.botoes || []).map((b) => `<div class="bt">${icone[b.tipo] || ''} ${esc(b.t)}</div>`).join('')}`);
 }
 function grupo(p) {
-  return tela(p.grupo || 'Patrimônio Brasil | MQL', 'Elaine, Equipe PB e outras 248 pessoas', `<div class="dia">HOJE</div>
-<div class="msg"><div class="quem">~ Dra. Elaine Montenegro</div>${p.img ? `<img src="${src(p.img)}">` : ''}<div class="txt">${wpp(p.texto)}</div><div class="hora">${p.hora}</div></div>`);
+  return tela(p.grupo || 'Patrimônio Brasil | MQL', p.remetente ? `${p.remetente} e participantes` : 'Elaine, Equipe PB e outras 248 pessoas', `<div class="dia">HOJE</div>
+<div class="msg"><div class="quem">~ ${esc(p.remetente || 'Dra. Elaine Montenegro')}</div>${p.img ? `<img src="${src(p.img)}">` : ''}<div class="txt">${wpp(p.texto)}</div><div class="hora">${p.hora}</div></div>`);
 }
 function descricao(p) {
   return tela(p.grupo || 'PB · AULA HOJE 19H30', 'Dados do grupo', `<div class="desc"><h4>Nome do grupo</h4><div style="margin-bottom:14px"><b>${esc(p.grupo)}</b></div><h4>Descrição</h4>${wpp(p.texto)}</div>`);
@@ -70,12 +70,26 @@ ${p.img ? `<img src="${src(p.img)}" style="display:block;width:100%">` : ''}
 </div></div></div>`;
 }
 
+// e-mail final pronto (HTML do ActiveCampaign), dentro do quadro de quem abre a caixa de entrada
+function emailhtml(p) {
+  const F = "font-family:Arial,Helvetica,sans-serif;";
+  return `<div style="width:640px;background:#fff"><div style="padding:16px 20px;border-bottom:1px solid #e5e5e5;${F}"><div style="font-size:19px;font-weight:700;color:#202124;margin-bottom:10px">${esc(p.assunto)}</div>
+<div style="display:flex;gap:10px;align-items:center"><div style="width:36px;height:36px;border-radius:50%;background:#EF7D00;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">P</div>
+<div><div style="font-size:14px;color:#202124"><b>${esc(p.remetente)}</b> &lt;apoio@advmais.com&gt;</div><div style="font-size:12px;color:#5f6368">para mim${p.hora ? ' · ' + p.hora : ''}</div></div></div>
+<div style="margin-top:10px;font-size:12.5px;color:#5f6368">Pré-cabeçalho: ${esc(p.pre)}</div></div>
+<div style="background:#EFE8DF;padding:20px;display:flex;justify-content:center">${p.corpo}</div></div>`;
+}
+// quadro no lugar da arte que ainda não existe
+function quadro(p) {
+  return `<div style="width:430px;height:538px;background:#121110;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px;border:3px dashed #EF7D00;font-family:Arial,Helvetica,sans-serif">
+<div style="color:#EF7D00;font-size:34px;font-weight:800;letter-spacing:2px">${esc(p.titulo)}</div><div style="color:#fff;font-size:18px;word-break:break-all">${esc(p.rotulo)}</div></div>`;
+}
 for (const p of previas) {
-  const corpo = { api, grupo, descricao, email }[p.tipo](p);
-  const largura = p.tipo === 'email' ? 640 : 430;
+  const corpo = { api, grupo, descricao, email, emailhtml, quadro }[p.tipo](p);
+  const largura = /^email/.test(p.tipo) ? 640 : 430;
   const f = path.join(saida, p.id + '.html');
   fs.writeFileSync(f, `<!doctype html><html><head><meta charset="utf-8"><style>${cssWpp}</style></head><body>${corpo}</body></html>`);
-  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--window-size=${largura},2600`, '--force-device-scale-factor=2',
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--window-size=${largura},${p.tipo === 'emailhtml' ? 3600 : 2600}`, '--force-device-scale-factor=2',
     '--virtual-time-budget=8000', '--screenshot=' + path.join(saida, p.id + '@2x.png'), 'file://' + f], { stdio: 'ignore' });
   console.log(p.id);
 }

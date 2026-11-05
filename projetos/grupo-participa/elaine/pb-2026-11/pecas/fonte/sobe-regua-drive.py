@@ -1,9 +1,11 @@
 """Sobe a régua completa do PB para o Drive: uma pasta por fase, uma subpasta por canal, um Google Doc por peça (ficha + copy),
 e o documento 00 · RÉGUA COMPLETA (temas e grade) na raiz da pasta da régua. Grava os ids em cpl/drive-ids.tsv.
 As funções inline e corpo são as do gera-doc-html.py.
-Uso: python3 -I sobe-regua-drive.py <pasta-do-projeto> <manifesto.json> <pasta-temporária>"""
+Uso: python3 -I sobe-regua-drive.py <pasta-do-projeto> <manifesto.json> <pasta-temporária> <previas.json> [códigos...]"""
 import html as H, json, os, re, subprocess, sys
-raiz, man, tmp = sys.argv[1:4]
+raiz, man, tmp, prev_arq = sys.argv[1:5]
+GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
+PREV = {x['codigo']: x for x in json.load(open(prev_arq)) if x.get('codigo')}
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PONTE = os.path.normpath(os.path.join(AQUI, '../../../../../../automacao/planilha-local/planilha.py'))
 REGUA = '15LqpXTirD28921vzrYesiUtnC1qa2oLi'  # pasta "Régua de mensageria" do PB, dentro de 01.4 - DISPAROS
@@ -69,13 +71,30 @@ if os.path.exists(arq):
     for l in open(arq):
         if '\t' in l: c, i = l.rstrip('\n').split('\t'); ids[c] = i
 pecas = json.load(open(man))
-so = set(sys.argv[4:]) if len(sys.argv) > 4 else None
+so = set(sys.argv[5:]) if len(sys.argv) > 5 else None
 for p in pecas:
     if so and p['codigo'] not in so: continue
     md = p.get('corpo') or open(os.path.join(raiz, p['arquivo'])).read().split('---\n', 2)[2]
     aviso = ('<p style="color:#BC3709"><b>Em revisão:</b> os trechos entre colchetes dependem de decisão ou link que ainda não existe.</p>'
              if '[' in open(os.path.join(raiz, p['arquivo'])).read().split('---\n', 2)[2] else '')
-    html = f'<html><head><meta charset="utf-8"></head><body>{aviso}' + ''.join(corpo(md)) + f'<p style="color:#888">Fonte no repositório: {p["arquivo"]}</p></body></html>'
+    partes = corpo(md)
+    v = PREV.get(p['codigo'])
+    if v:  # API, grupo e e-mail: prévia e arte logo depois da ficha, copy embaixo
+        tit = {'api': 'Prévia no WhatsApp', 'grupo': 'Prévia no grupo do WhatsApp', 'emailhtml': 'Prévia do e-mail aberto'}[v['tipo']]
+        larg = 470 if v['tipo'] == 'emailhtml' else 300
+        bl = [f'<h2>{tit}</h2>', f'<p><img src="{GIST}{v["id"]}.jpg" width="{larg}"></p>', '<p style="color:#888">Nome de exemplo: Maria. O que está entre colchetes ainda não existe.</p>', '<h2>Arte</h2>']
+        if v.get('arte_pub'):
+            bl.append(f'<p><img src="{GIST}{v["arte_pub"]}" width="300"></p>')
+            bl.append(f'<p>{H.escape(v["arte_rotulo"])}</p>' if v['arte_existe'] else f'<p style="color:#BC3709"><b>Ainda não existe:</b> {H.escape(v["arte_rotulo"])}. O quadro acima só marca o lugar da arte.</p>')
+        else: bl.append('<p>Esta peça sai sem arte.</p>')
+        if v['tipo'] == 'emailhtml':
+            hid = ponte('subir_url', ponte('pasta', pasta(p['fase'], p['canal']), 'HTML'), p['codigo'].lower() + '.html', f'{GIST}email_{p["codigo"].lower()}.html')
+            hid = hid['id'] if isinstance(hid, dict) else hid
+            bl += ['<h2>HTML do e-mail</h2>', f'<p><a href="https://drive.google.com/file/d/{hid}/view">Abrir o arquivo HTML no Drive</a>, pronto para colar no ActiveCampaign.</p>']
+        bl.append('<h2>Copy</h2>')
+        k = next((j for j, x in enumerate(partes) if x.startswith('<table border')), 0) + 1
+        partes = partes[:k] + bl + partes[k:]
+    html = f'<html><head><meta charset="utf-8"></head><body>{aviso}' + ''.join(partes) + '</body></html>'
     f = os.path.join(tmp, p['codigo'] + '.html'); open(f, 'w').write(ent(html))
     r = ponte('doc_html', pasta(p['fase'], p['canal']), p['titulo'].replace('/', '-').replace('`', ''), f, '--substituir')
     ids[p['codigo']] = r['id']; print(p['codigo'], r['id'], flush=True)
