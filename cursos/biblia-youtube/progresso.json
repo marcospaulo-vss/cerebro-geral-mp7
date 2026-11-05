@@ -61,7 +61,8 @@
   854,
   855,
   856,
-  857
+  857,
+  858
  ],
  "historico": [
   {
@@ -860,6 +861,20 @@
    "bytes_texto": 39961,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/65-hebreus.md",
+   "commit": "0b89520"
+  },
+  {
+   "id": 858,
+   "tag": "[BIB-0858]",
+   "titulo": "Tiago — NIV",
+   "fim": "2026-11-05 16:38:59",
+   "segundos": 7.4,
+   "videos": 1,
+   "palavras": 2335,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13536,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/66-tiago.md",
    "commit": ""
   }
  ],
@@ -873,13 +888,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 857,
-  "tag": "[BIB-0857]",
-  "titulo": "Hebreus — NIV",
+  "msg_id": 858,
+  "tag": "[BIB-0858]",
+  "titulo": "Tiago — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:38:35",
+  "inicio": "2026-11-05 16:38:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

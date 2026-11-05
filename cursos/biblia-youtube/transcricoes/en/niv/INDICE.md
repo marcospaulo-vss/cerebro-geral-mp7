@@ -67,7 +67,7 @@ atualizado: 2026-11-05
 | [Tito](63-tito.md) | Fruit Tree | 07:04 | 1.005 | Legenda automática do YouTube (en-orig) |
 | [Filemom](64-filemom.md) | Fruit Tree | 03:00 | 480 | Legenda automática do YouTube (en-orig) |
 | [Hebreus](65-hebreus.md) | Fruit Tree | 47:35 | 7.081 | Legenda automática do YouTube (en-orig) |
-| Tiago | Fruit Tree | 15:54 | na fila | |
+| [Tiago](66-tiago.md) | Fruit Tree | 15:54 | 2.335 | Legenda automática do YouTube (en-orig) |
 | 2 Pedro | Fruit Tree | 10:25 | na fila | |
 | 1 João | Fruit Tree | 16:30 | na fila | |
 | 2 João | Fruit Tree | 01:52 | na fila | |
