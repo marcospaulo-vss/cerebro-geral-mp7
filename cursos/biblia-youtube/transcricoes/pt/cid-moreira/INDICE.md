@@ -47,7 +47,7 @@ atualizado: 2026-11-05
 | [Sofonias](43-sofonias.md) | Holy Bible | 20:25 | 1.630 | Legenda automática do YouTube (pt-orig) |
 | [Ageu](44-ageu.md) | Holy Bible | 12:40 | 1.071 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Holy Bible | 1:09:23 | 5.841 | Legenda automática do YouTube (pt-orig) |
-| Malaquias | Holy Bible | 20:03 | na fila | |
+| [Malaquias](46-malaquias.md) | Holy Bible | 20:03 | 1.767 | Legenda automática do YouTube (pt-orig) |
 | Mateus | Holy Bible | 4:28:25 | na fila | |
 | Marcos | Holy Bible | 2:40:26 | na fila | |
 | Lucas | Holy Bible | 4:32:01 | na fila | |

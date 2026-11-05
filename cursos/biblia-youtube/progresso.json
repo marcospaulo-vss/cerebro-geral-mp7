@@ -622,7 +622,8 @@
   965,
   966,
   967,
-  968
+  968,
+  969
  ],
  "historico": [
   {
@@ -9275,6 +9276,20 @@
    "bytes_texto": 36624,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/45-zacarias.md",
+   "commit": "887788b4"
+  },
+  {
+   "id": 969,
+   "tag": "[BIB-0969]",
+   "titulo": "Malaquias — Cid Moreira",
+   "fim": "2026-11-05 19:51:45",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1767,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11065,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -9333,13 +9348,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 968,
-  "tag": "[BIB-0968]",
-  "titulo": "Zacarias — Cid Moreira",
+  "msg_id": 969,
+  "tag": "[BIB-0969]",
+  "titulo": "Malaquias — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:51:25",
+  "inicio": "2026-11-05 19:51:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
