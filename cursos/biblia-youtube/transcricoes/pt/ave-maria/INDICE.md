@@ -77,4 +77,4 @@ atualizado: 2026-11-05
 | [2 João](70-2-joao.md) | Bíblia Católica Online | 02:34 | 282 | Legenda manual do YouTube (pt-BR) |
 | [3 João](71-3-joao.md) | Bíblia Católica Online | 02:44 | 286 | Legenda manual do YouTube (pt-BR) |
 | [Judas](72-judas.md) | Bíblia Católica Online | 05:00 | 615 | Legenda manual do YouTube (pt-BR) |
-| Apocalipse | Bíblia Católica Online | 1:10:50 | na fila | |
+| [Apocalipse](73-apocalipse.md) | Bíblia Católica Online | 1:10:50 | 10.102 | Legenda manual do YouTube (pt-BR) |
