@@ -90,7 +90,8 @@
   688,
   689,
   690,
-  691
+  691,
+  692
  ],
  "historico": [
   {
@@ -1295,6 +1296,20 @@
    "bytes_texto": 221710,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/30-jeremias.md",
+   "commit": "ec0d4b2"
+  },
+  {
+   "id": 692,
+   "tag": "[BIB-0692]",
+   "titulo": "Lamentações — NKJV",
+   "fim": "2026-11-05 16:47:24",
+   "segundos": 7.1,
+   "videos": 1,
+   "palavras": 3298,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 18347,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -1309,13 +1324,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 691,
-  "tag": "[BIB-0691]",
-  "titulo": "Jeremias — NKJV",
+  "msg_id": 692,
+  "tag": "[BIB-0692]",
+  "titulo": "Lamentações — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:47:00",
+  "inicio": "2026-11-05 16:47:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
