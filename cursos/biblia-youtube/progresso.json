@@ -15,7 +15,8 @@
   807,
   808,
   809,
-  810
+  810,
+  811
  ],
  "historico": [
   {
@@ -170,6 +171,20 @@
    "bytes_texto": 118820,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/11-1-reis.md",
+   "commit": "e10cd91"
+  },
+  {
+   "id": 811,
+   "tag": "[BIB-0811]",
+   "titulo": "2 Reis — NIV",
+   "fim": "2026-11-05 16:21:51",
+   "segundos": 29.2,
+   "videos": 1,
+   "palavras": 21555,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 116576,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -181,13 +196,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 810,
-  "tag": "[BIB-0810]",
-  "titulo": "1 Reis — NIV",
+  "msg_id": 811,
+  "tag": "[BIB-0811]",
+  "titulo": "2 Reis — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:20:43",
+  "inicio": "2026-11-05 16:21:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
