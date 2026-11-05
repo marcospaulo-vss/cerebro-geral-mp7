@@ -71,6 +71,6 @@ atualizado: 2026-11-05
 | [2 Pedro](68-2-pedro.md) | Fruit Tree | 10:25 | 1.563 | Legenda automática do YouTube (en-orig) |
 | [1 João](69-1-joao.md) | Fruit Tree | 16:30 | 2.544 | Legenda automática do YouTube (en-orig) |
 | [2 João](70-2-joao.md) | Fruit Tree | 01:52 | 301 | Legenda automática do YouTube (en-orig) |
-| 3 João | Fruit Tree | 02:02 | na fila | |
+| [3 João](71-3-joao.md) | Fruit Tree | 02:02 | 324 | Legenda automática do YouTube (en-orig) |
 | Judas | Fruit Tree | 04:34 | na fila | |
 | Apocalipse | Fruit Tree | 1:25:09 | na fila | |
