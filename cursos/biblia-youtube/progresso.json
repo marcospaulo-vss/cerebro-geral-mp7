@@ -434,7 +434,8 @@
   48,
   49,
   50,
-  51
+  51,
+  52
  ],
  "historico": [
   {
@@ -6455,6 +6456,20 @@
    "bytes_texto": 12206,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/58-colossenses.md",
+   "commit": "2e594281"
+  },
+  {
+   "id": 52,
+   "tag": "[BIB-0052]",
+   "titulo": "1 Tessalonicenses — NVI",
+   "fim": "2026-11-05 18:31:56",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1754,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11399,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -6481,13 +6496,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 51,
-  "tag": "[BIB-0051]",
-  "titulo": "Colossenses — NVI",
+  "msg_id": 52,
+  "tag": "[BIB-0052]",
+  "titulo": "1 Tessalonicenses — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:31:36",
+  "inicio": "2026-11-05 18:31:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
