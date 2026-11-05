@@ -431,7 +431,8 @@
   45,
   46,
   47,
-  48
+  48,
+  49
  ],
  "historico": [
   {
@@ -6410,6 +6411,20 @@
    "bytes_texto": 17691,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/55-galatas.md",
+   "commit": "b9270c55"
+  },
+  {
+   "id": 49,
+   "tag": "[BIB-0049]",
+   "titulo": "Efésios — NVI",
+   "fim": "2026-11-05 18:31:09",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2810,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17406,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/56-efesios.md",
    "commit": ""
   }
  ],
@@ -6436,13 +6451,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 48,
-  "tag": "[BIB-0048]",
-  "titulo": "Gálatas — NVI",
+  "msg_id": 49,
+  "tag": "[BIB-0049]",
+  "titulo": "Efésios — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:30:49",
+  "inicio": "2026-11-05 18:31:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
