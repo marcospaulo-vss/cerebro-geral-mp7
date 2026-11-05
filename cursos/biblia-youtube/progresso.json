@@ -659,7 +659,8 @@
   342,
   343,
   344,
-  345
+  345,
+  346
  ],
  "historico": [
   {
@@ -9831,6 +9832,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/10-2-samuel.md",
    "commit": ""
+  },
+  {
+   "id": 346,
+   "tag": "[BIB-0346]",
+   "titulo": "1 Reis — NVT",
+   "fim": "2026-11-05 20:22:43",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 20088,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 118357,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/11-1-reis.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9889,13 +9904,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 345,
-  "tag": "[BIB-0345]",
-  "titulo": "2 Samuel — NVT",
+  "msg_id": 346,
+  "tag": "[BIB-0346]",
+  "titulo": "1 Reis — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:22:23",
+  "inicio": "2026-11-05 20:22:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
