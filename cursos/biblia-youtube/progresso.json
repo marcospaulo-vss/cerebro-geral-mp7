@@ -503,7 +503,8 @@
   915,
   916,
   917,
-  918
+  918,
+  919
  ],
  "historico": [
   {
@@ -7490,6 +7491,20 @@
    "bytes_texto": 14230,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/61-1-timoteo.md",
+   "commit": "8d7ceb6c"
+  },
+  {
+   "id": 919,
+   "tag": "[BIB-0919]",
+   "titulo": "2 Timóteo — RVR1960",
+   "fim": "2026-11-05 18:50:49",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1556,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 10128,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/62-2-timoteo.md",
    "commit": ""
   }
  ],
@@ -7516,13 +7531,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 918,
-  "tag": "[BIB-0918]",
-  "titulo": "1 Timóteo — RVR1960",
+  "msg_id": 919,
+  "tag": "[BIB-0919]",
+  "titulo": "2 Timóteo — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:50:28",
+  "inicio": "2026-11-05 18:50:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
