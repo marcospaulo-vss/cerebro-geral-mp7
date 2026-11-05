@@ -24,7 +24,7 @@ atualizado: 2026-11-05
 | [1 Crônicas](13-1-cronicas.md) | Holy Bible and Christianity | 2:19:39 | 17.692 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Holy Bible and Christianity | 2:39:54 | 22.198 | Legenda automática do YouTube (pt-orig) |
 | [Esdras](15-esdras.md) | Holy Bible and Christianity | 47:06 | 6.025 | Legenda automática do YouTube (pt-orig) |
-| Neemias | Holy Bible and Christianity | 1:10:37 | na fila | |
+| [Neemias](16-neemias.md) | Holy Bible and Christianity | 1:10:37 | 9.119 | Legenda automática do YouTube (pt-orig) |
 | Ester | Holy Bible and Christianity | 35:10 | na fila | |
 | Jó | Holy Bible and Christianity | 1:58:59 | na fila | |
 | Salmos | Holy Bible and Christianity | 5:09:54 | na fila | |
