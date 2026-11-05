@@ -484,7 +484,8 @@
   896,
   897,
   898,
-  899
+  899,
+  900
  ],
  "historico": [
   {
@@ -7205,6 +7206,20 @@
    "bytes_texto": 8209,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/42-habacuque.md",
+   "commit": "1b2190c7"
+  },
+  {
+   "id": 900,
+   "tag": "[BIB-0900]",
+   "titulo": "Sofonias — RVR1960",
+   "fim": "2026-11-05 18:45:11",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 1389,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 9012,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -7231,13 +7246,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 899,
-  "tag": "[BIB-0899]",
-  "titulo": "Habacuque — RVR1960",
+  "msg_id": 900,
+  "tag": "[BIB-0900]",
+  "titulo": "Sofonias — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:44:51",
+  "inicio": "2026-11-05 18:45:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
