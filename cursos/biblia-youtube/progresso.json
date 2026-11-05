@@ -223,7 +223,8 @@
   228,
   229,
   230,
-  231
+  231,
+  232
  ],
  "historico": [
   {
@@ -3290,6 +3291,20 @@
    "bytes_texto": 62556,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/34-daniel.md",
+   "commit": "14b0efbb"
+  },
+  {
+   "id": 232,
+   "tag": "[BIB-0232]",
+   "titulo": "Oseias — ACF",
+   "fim": "2026-11-05 17:26:59",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 4600,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 28306,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/35-oseias.md",
    "commit": ""
   }
  ],
@@ -3305,13 +3320,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 231,
-  "tag": "[BIB-0231]",
-  "titulo": "Daniel — ACF",
+  "msg_id": 232,
+  "tag": "[BIB-0232]",
+  "titulo": "Oseias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:26:38",
+  "inicio": "2026-11-05 17:26:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
