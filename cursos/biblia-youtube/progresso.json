@@ -481,7 +481,8 @@
   893,
   894,
   895,
-  896
+  896,
+  897
  ],
  "historico": [
   {
@@ -7160,6 +7161,20 @@
    "bytes_texto": 7409,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/39-jonas.md",
+   "commit": "988d655e"
+  },
+  {
+   "id": 897,
+   "tag": "[BIB-0897]",
+   "titulo": "Miqueias — RVR1960",
+   "fim": "2026-11-05 18:44:25",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2599,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 16054,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -7186,13 +7201,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 896,
-  "tag": "[BIB-0896]",
-  "titulo": "Jonas — RVR1960",
+  "msg_id": 897,
+  "tag": "[BIB-0897]",
+  "titulo": "Miqueias — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:44:05",
+  "inicio": "2026-11-05 18:44:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
