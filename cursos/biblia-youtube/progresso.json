@@ -118,7 +118,8 @@
   716,
   717,
   718,
-  719
+  719,
+  720
  ],
  "historico": [
   {
@@ -1715,6 +1716,20 @@
    "bytes_texto": 10460,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/59-1-tessalonicenses.md",
+   "commit": "39d3871"
+  },
+  {
+   "id": 720,
+   "tag": "[BIB-0720]",
+   "titulo": "2 Tessalonicenses — NKJV",
+   "fim": "2026-11-05 16:57:24",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1051,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 6296,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -1729,13 +1744,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 719,
-  "tag": "[BIB-0719]",
-  "titulo": "1 Tessalonicenses — NKJV",
+  "msg_id": 720,
+  "tag": "[BIB-0720]",
+  "titulo": "2 Tessalonicenses — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:57:02",
+  "inicio": "2026-11-05 16:57:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
