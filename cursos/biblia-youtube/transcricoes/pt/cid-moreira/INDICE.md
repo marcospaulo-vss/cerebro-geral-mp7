@@ -45,7 +45,7 @@ atualizado: 2026-11-05
 | [Naum](41-naum.md) | Holy Bible | 15:51 | 1.226 | Legenda automática do YouTube (pt-orig) |
 | [Habacuque](42-habacuque.md) | Holy Bible | 17:06 | 1.464 | Legenda automática do YouTube (pt-orig) |
 | [Sofonias](43-sofonias.md) | Holy Bible | 20:25 | 1.630 | Legenda automática do YouTube (pt-orig) |
-| Ageu | Holy Bible | 12:40 | na fila | |
+| [Ageu](44-ageu.md) | Holy Bible | 12:40 | 1.071 | Legenda automática do YouTube (pt-orig) |
 | Zacarias | Holy Bible | 1:09:23 | na fila | |
 | Malaquias | Holy Bible | 20:03 | na fila | |
 | Mateus | Holy Bible | 4:28:25 | na fila | |

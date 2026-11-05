@@ -620,7 +620,8 @@
   963,
   964,
   965,
-  966
+  966,
+  967
  ],
  "historico": [
   {
@@ -9245,6 +9246,20 @@
    "bytes_texto": 10181,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/43-sofonias.md",
+   "commit": "06d079dd"
+  },
+  {
+   "id": 967,
+   "tag": "[BIB-0967]",
+   "titulo": "Ageu — Cid Moreira",
+   "fim": "2026-11-05 19:51:14",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 1071,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7086,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/44-ageu.md",
    "commit": ""
   }
  ],
@@ -9303,13 +9318,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 966,
-  "tag": "[BIB-0966]",
-  "titulo": "Sofonias — Cid Moreira",
+  "msg_id": 967,
+  "tag": "[BIB-0967]",
+  "titulo": "Ageu — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:50:53",
+  "inicio": "2026-11-05 19:51:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
