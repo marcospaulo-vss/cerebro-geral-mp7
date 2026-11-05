@@ -51,7 +51,7 @@ atualizado: 2026-11-05
 | [Mateus](47-mateus.md) | The Audio Power | 2:40:01 | 20.057 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Bíblia Falada Fiel ACF | 1:33:39 | 12.849 | Legenda automática do YouTube (pt-orig) |
 | [Lucas](49-lucas.md) | Bíblia Falada Fiel ACF | 2:36:21 | 21.992 | Legenda automática do YouTube (pt-orig) |
-| João | Bíblia Falada Fiel ACF | 1:57:54 | na fila | |
+| [João](50-joao.md) | Bíblia Falada Fiel ACF | 1:57:54 | 16.710 | Legenda automática do YouTube (pt-orig) |
 | Atos | Bíblia Falada Fiel ACF | 2:30:09 | na fila | |
 | Romanos | The Audio Power | 1:05:23 | na fila | |
 | 1 Coríntios | The Audio Power | 1:02:04 | na fila | |

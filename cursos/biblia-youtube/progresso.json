@@ -238,7 +238,8 @@
   243,
   244,
   245,
-  246
+  246,
+  247
  ],
  "historico": [
   {
@@ -3515,6 +3516,20 @@
    "bytes_texto": 132053,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/49-lucas.md",
+   "commit": "d3ed99da"
+  },
+  {
+   "id": 247,
+   "tag": "[BIB-0247]",
+   "titulo": "João — ACF",
+   "fim": "2026-11-05 17:31:53",
+   "segundos": 7.6,
+   "videos": 1,
+   "palavras": 16710,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 98733,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/50-joao.md",
    "commit": ""
   }
  ],
@@ -3530,13 +3545,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 246,
-  "tag": "[BIB-0246]",
-  "titulo": "Lucas — ACF",
+  "msg_id": 247,
+  "tag": "[BIB-0247]",
+  "titulo": "João — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:31:21",
+  "inicio": "2026-11-05 17:31:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
