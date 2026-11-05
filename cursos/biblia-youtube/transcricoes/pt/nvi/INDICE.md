@@ -69,7 +69,7 @@ atualizado: 2026-11-05
 | [Hebreus](65-hebreus.md) | Holy Bible and Christianity | 45:05 | 6.512 | Legenda automática do YouTube (pt-orig) |
 | [Tiago](66-tiago.md) | Holy Bible and Christianity | 15:22 | 2.149 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | Holy Bible and Christianity | 16:46 | 2.352 | Legenda automática do YouTube (pt-orig) |
-| 2 Pedro | Holy Bible and Christianity | 10:32 | na fila | |
+| [2 Pedro](68-2-pedro.md) | Holy Bible and Christianity | 10:32 | 1.424 | Legenda automática do YouTube (pt-orig) |
 | 1 João | Holy Bible and Christianity | 15:03 | na fila | |
 | 2 João | Holy Bible and Christianity | 01:58 | na fila | |
 | 3 João | Holy Bible and Christianity | 02:03 | na fila | |
