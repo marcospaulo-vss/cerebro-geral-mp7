@@ -48,7 +48,7 @@ atualizado: 2026-11-05
 | [Ageu](44-ageu.md) | Bíblia Falada Fiel ACF | 07:10 | 1.015 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Bíblia Falada Fiel ACF | 37:22 | 5.608 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Bíblia Falada Fiel ACF | 11:08 | 1.655 | Legenda automática do YouTube (pt-orig) |
-| Mateus | The Audio Power | 2:40:01 | na fila | |
+| [Mateus](47-mateus.md) | The Audio Power | 2:40:01 | 20.057 | Legenda automática do YouTube (pt-orig) |
 | Marcos | Bíblia Falada Fiel ACF | 1:33:39 | na fila | |
 | Lucas | Bíblia Falada Fiel ACF | 2:36:21 | na fila | |
 | João | Bíblia Falada Fiel ACF | 1:57:54 | na fila | |

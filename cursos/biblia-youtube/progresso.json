@@ -235,7 +235,8 @@
   240,
   241,
   242,
-  243
+  243,
+  244
  ],
  "historico": [
   {
@@ -3470,6 +3471,20 @@
    "bytes_texto": 10295,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/46-malaquias.md",
+   "commit": "b05b5b77"
+  },
+  {
+   "id": 244,
+   "tag": "[BIB-0244]",
+   "titulo": "Mateus — ACF",
+   "fim": "2026-11-05 17:30:40",
+   "segundos": 8.6,
+   "videos": 1,
+   "palavras": 20057,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 117430,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/47-mateus.md",
    "commit": ""
   }
  ],
@@ -3485,13 +3500,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 243,
-  "tag": "[BIB-0243]",
-  "titulo": "Malaquias — ACF",
+  "msg_id": 244,
+  "tag": "[BIB-0244]",
+  "titulo": "Mateus — ACF",
   "modulo": "pt/acf",
-  "submodulo": "Bíblia Falada Fiel ACF",
+  "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:30:10",
+  "inicio": "2026-11-05 17:30:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
