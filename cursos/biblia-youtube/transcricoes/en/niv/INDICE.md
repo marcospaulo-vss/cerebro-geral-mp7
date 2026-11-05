@@ -1,0 +1,76 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# NIV — New International Version (David Suchet)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Fruit Tree | 4:04:19 | 35.412 | Legenda automática do YouTube (en-orig) |
+| Êxodo | Fruit Tree | 3:15:28 | na fila | |
+| Levítico | Fruit Tree | 2:24:41 | na fila | |
+| Números | Fruit Tree | 3:15:30 | na fila | |
+| Deuteronômio | Fruit Tree | 2:45:21 | na fila | |
+| Josué | Fruit Tree | 1:47:45 | na fila | |
+| Juízes | Fruit Tree | 1:47:28 | na fila | |
+| Rute | Fruit Tree | 15:17 | na fila | |
+| 1 Samuel | Fruit Tree | 2:26:33 | na fila | |
+| 2 Samuel | Fruit Tree | 2:02:41 | na fila | |
+| 1 Reis | Fruit Tree | 2:19:04 | na fila | |
+| 2 Reis | Fruit Tree | 2:15:26 | na fila | |
+| 1 Crônicas | Fruit Tree | 2:18:09 | na fila | |
+| 2 Crônicas | Fruit Tree | 2:34:25 | na fila | |
+| Esdras | Fruit Tree | 44:36 | na fila | |
+| Neemias | Fruit Tree | 1:07:49 | na fila | |
+| Ester | Fruit Tree | 33:24 | na fila | |
+| Jó | Fruit Tree | 2:01:30 | na fila | |
+| Salmos | Fruit Tree | 5:16:26 | na fila | |
+| Provérbios | Fruit Tree | 1:50:40 | na fila | |
+| Eclesiastes | Fruit Tree | 36:41 | na fila | |
+| Cânticos | Fruit Tree | 21:40 | na fila | |
+| Isaías | Fruit Tree | 4:12:53 | na fila | |
+| Jeremias | Fruit Tree | 4:19:38 | na fila | |
+| Lamentações | Fruit Tree | 23:56 | na fila | |
+| Ezequiel | Fruit Tree | 4:11:00 | na fila | |
+| Daniel | Fruit Tree | 1:13:26 | na fila | |
+| Oseias | Fruit Tree | 35:33 | na fila | |
+| Joel | Fruit Tree | 13:11 | na fila | |
+| Amós | Fruit Tree | 25:35 | na fila | |
+| Obadias | Fruit Tree | 03:54 | na fila | |
+| Jonas | Fruit Tree | 08:00 | na fila | |
+| Miqueias | Fruit Tree | 19:09 | na fila | |
+| Naum | Fruit Tree | 08:06 | na fila | |
+| Habacuque | Fruit Tree | 09:54 | na fila | |
+| Sofonias | Fruit Tree | 10:34 | na fila | |
+| Ageu | Fruit Tree | 07:39 | na fila | |
+| Zacarias | Fruit Tree | 37:32 | na fila | |
+| Malaquias | Fruit Tree | 11:57 | na fila | |
+| Mateus | Fruit Tree | 2:36:07 | na fila | |
+| Marcos | Fruit Tree | 2:02:19 | na fila | |
+| Lucas | Fruit Tree | 2:45:38 | na fila | |
+| João | Fruit Tree | 2:23:58 | na fila | |
+| Atos | Fruit Tree | 2:35:29 | na fila | |
+| Romanos | Fruit Tree | 1:09:50 | na fila | |
+| 1 Coríntios | Fruit Tree | 1:03:38 | na fila | |
+| 2 Coríntios | Fruit Tree | 1:03:53 | na fila | |
+| Gálatas | Fruit Tree | 22:16 | na fila | |
+| Efésios | Fruit Tree | 20:25 | na fila | |
+| Filipenses | Fruit Tree | 15:24 | na fila | |
+| Colossenses | Fruit Tree | 14:07 | na fila | |
+| 1 Tessalonicenses | Fruit Tree | 12:24 | na fila | |
+| 2 Tessalonicenses | Fruit Tree | 07:08 | na fila | |
+| 1 Timóteo | Fruit Tree | 17:08 | na fila | |
+| 2 Timóteo | Fruit Tree | 12:22 | na fila | |
+| Tito | Fruit Tree | 07:04 | na fila | |
+| Filemom | Fruit Tree | 03:00 | na fila | |
+| Hebreus | Fruit Tree | 47:35 | na fila | |
+| Tiago | Fruit Tree | 15:54 | na fila | |
+| 2 Pedro | Fruit Tree | 10:25 | na fila | |
+| 1 João | Fruit Tree | 16:30 | na fila | |
+| 2 João | Fruit Tree | 01:52 | na fila | |
+| 3 João | Fruit Tree | 02:02 | na fila | |
+| Judas | Fruit Tree | 04:34 | na fila | |
+| Apocalipse | Fruit Tree | 1:25:09 | na fila | |

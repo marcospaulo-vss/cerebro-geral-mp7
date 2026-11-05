@@ -1,0 +1,47 @@
+{
+ "curso": "Bíblia em transcrição (YouTube)",
+ "especialista": "15+ versões",
+ "canal_id": "",
+ "total_gb": 0,
+ "inicio_coleta": "2026-11-05 16:16:33",
+ "concluidos": [
+  800
+ ],
+ "historico": [
+  {
+   "id": 800,
+   "tag": "[BIB-0800]",
+   "titulo": "Gênesis — NIV",
+   "fim": "2026-11-05 16:16:39",
+   "segundos": 5.9,
+   "videos": 1,
+   "palavras": 35412,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 190114,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/01-genesis.md",
+   "commit": ""
+  }
+ ],
+ "sem_legenda": {},
+ "indisponiveis": {},
+ "erros_whisper": {},
+ "tentativas": {},
+ "falhas": {},
+ "revisar": [],
+ "pid": 56847,
+ "em_andamento": {
+  "msg_id": 800,
+  "tag": "[BIB-0800]",
+  "titulo": "Gênesis — NIV",
+  "modulo": "en/niv",
+  "submodulo": "Fruit Tree",
+  "size_mb": 0,
+  "inicio": "2026-11-05 16:16:33",
+  "etapa": "🚀 Sincronizando Git"
+ },
+ "pausa": null,
+ "fim": null,
+ "total_aulas": 996,
+ "total_horas": 1363.93
+}
