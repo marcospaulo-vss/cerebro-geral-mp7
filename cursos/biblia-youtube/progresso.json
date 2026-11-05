@@ -297,7 +297,8 @@
   444,
   445,
   446,
-  447
+  447,
+  448
  ],
  "historico": [
   {
@@ -4400,6 +4401,20 @@
    "bytes_texto": 60931,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/53-1-corintios.md",
+   "commit": "cdaec659"
+  },
+  {
+   "id": 448,
+   "tag": "[BIB-0448]",
+   "titulo": "2 Coríntios — BKJ",
+   "fim": "2026-11-05 17:54:09",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 6395,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 40788,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/54-2-corintios.md",
    "commit": ""
   }
  ],
@@ -4426,13 +4441,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 447,
-  "tag": "[BIB-0447]",
-  "titulo": "1 Coríntios — BKJ",
+  "msg_id": 448,
+  "tag": "[BIB-0448]",
+  "titulo": "2 Coríntios — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:53:48",
+  "inicio": "2026-11-05 17:54:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
