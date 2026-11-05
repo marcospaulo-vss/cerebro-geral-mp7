@@ -149,7 +149,8 @@
   284,
   285,
   286,
-  287
+  287,
+  288
  ],
  "historico": [
   {
@@ -2180,6 +2181,20 @@
    "bytes_texto": 31210,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/19-ester.md",
+   "commit": "88804af"
+  },
+  {
+   "id": 288,
+   "tag": "[BIB-0288]",
+   "titulo": "Jó — NTLH",
+   "fim": "2026-11-05 17:05:57",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 18371,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 104807,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/22-jo.md",
    "commit": ""
   }
  ],
@@ -2194,13 +2209,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 287,
-  "tag": "[BIB-0287]",
-  "titulo": "Ester — NTLH",
+  "msg_id": 288,
+  "tag": "[BIB-0288]",
+  "titulo": "Jó — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:05:36",
+  "inicio": "2026-11-05 17:05:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

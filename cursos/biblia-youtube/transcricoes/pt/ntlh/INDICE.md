@@ -26,7 +26,7 @@ atualizado: 2026-11-05
 | [Esdras](15-esdras.md) | Nova Jerusalém | 53:50 | 6.610 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Nova Jerusalém | 1:22:42 | 10.468 | Legenda automática do YouTube (pt-orig) |
 | [Ester](19-ester.md) | Nova Jerusalém | 37:29 | 5.400 | Legenda automática do YouTube (pt-orig) |
-| Jó | Nova Jerusalém | 2:15:30 | na fila | |
+| [Jó](22-jo.md) | Nova Jerusalém | 2:15:30 | 18.371 | Legenda automática do YouTube (pt-orig) |
 | Salmos | Nova Jerusalém | 5:36:48 | na fila | |
 | Provérbios | Nova Jerusalém | 1:50:15 | na fila | |
 | Eclesiastes | Nova Jerusalém | 39:09 | na fila | |
