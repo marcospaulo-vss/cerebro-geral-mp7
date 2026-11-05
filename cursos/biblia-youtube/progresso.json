@@ -562,7 +562,8 @@
   578,
   579,
   580,
-  582
+  582,
+  583
  ],
  "historico": [
   {
@@ -8375,6 +8376,20 @@
    "bytes_texto": 54983,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/52-romanos.md",
+   "commit": "8cb24fa4"
+  },
+  {
+   "id": 583,
+   "tag": "[BIB-0583]",
+   "titulo": "1 Coríntios — Ave Maria (católica)",
+   "fim": "2026-11-05 19:08:59",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 8313,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 51703,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -8403,13 +8418,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 582,
-  "tag": "[BIB-0582]",
-  "titulo": "Romanos — Ave Maria (católica)",
+  "msg_id": 583,
+  "tag": "[BIB-0583]",
+  "titulo": "1 Coríntios — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:08:35",
+  "inicio": "2026-11-05 19:08:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
