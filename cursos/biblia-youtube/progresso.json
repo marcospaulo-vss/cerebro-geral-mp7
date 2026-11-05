@@ -518,7 +518,8 @@
   930,
   534,
   535,
-  536
+  536,
+  537
  ],
  "historico": [
   {
@@ -7715,6 +7716,20 @@
    "bytes_texto": 107018,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/03-levitico.md",
+   "commit": "c32fa2f9"
+  },
+  {
+   "id": 537,
+   "tag": "[BIB-0537]",
+   "titulo": "Números — Ave Maria (católica)",
+   "fim": "2026-11-05 18:54:52",
+   "segundos": 15.0,
+   "videos": 1,
+   "palavras": 22162,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 134369,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/04-numeros.md",
    "commit": ""
   }
  ],
@@ -7741,13 +7756,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 536,
-  "tag": "[BIB-0536]",
-  "titulo": "Levítico — Ave Maria (católica)",
+  "msg_id": 537,
+  "tag": "[BIB-0537]",
+  "titulo": "Números — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:54:21",
+  "inicio": "2026-11-05 18:54:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
