@@ -469,7 +469,8 @@
   881,
   882,
   883,
-  884
+  884,
+  885
  ],
  "historico": [
   {
@@ -6980,6 +6981,20 @@
    "bytes_texto": 81122,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/24-proverbios.md",
+   "commit": "d536eda9"
+  },
+  {
+   "id": 885,
+   "tag": "[BIB-0885]",
+   "titulo": "Eclesiastes — RVR1960",
+   "fim": "2026-11-05 18:41:12",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 5259,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 30059,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -7006,13 +7021,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 884,
-  "tag": "[BIB-0884]",
-  "titulo": "Provérbios — RVR1960",
+  "msg_id": 885,
+  "tag": "[BIB-0885]",
+  "titulo": "Eclesiastes — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:40:51",
+  "inicio": "2026-11-05 18:41:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
