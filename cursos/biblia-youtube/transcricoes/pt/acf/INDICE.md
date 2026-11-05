@@ -66,7 +66,7 @@ atualizado: 2026-11-05
 | [2 Timóteo](62-2-timoteo.md) | The Audio Power | 11:50 | 670 | Legenda automática do YouTube (pt-orig) |
 | [Tito](63-tito.md) | The Audio Power | 07:18 | 857 | Legenda automática do YouTube (pt-orig) |
 | [Filemom](64-filemom.md) | The Audio Power | 03:00 | 415 | Legenda automática do YouTube (pt-orig) |
-| Hebreus | The Audio Power | 45:46 | na fila | |
+| [Hebreus](65-hebreus.md) | The Audio Power | 45:46 | 6.166 | Legenda automática do YouTube (pt-orig) |
 | Tiago | The Audio Power | 15:54 | na fila | |
 | 1 Pedro | The Audio Power | 17:11 | na fila | |
 | 2 Pedro | The Audio Power | 10:19 | na fila | |
