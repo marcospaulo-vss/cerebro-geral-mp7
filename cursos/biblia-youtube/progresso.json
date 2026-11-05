@@ -13,7 +13,8 @@
   805,
   806,
   807,
-  808
+  808,
+  809
  ],
  "historico": [
   {
@@ -140,6 +141,20 @@
    "bytes_texto": 120492,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/09-1-samuel.md",
+   "commit": "fa4723b"
+  },
+  {
+   "id": 809,
+   "tag": "[BIB-0809]",
+   "titulo": "2 Samuel — NIV",
+   "fim": "2026-11-05 16:20:24",
+   "segundos": 16.3,
+   "videos": 1,
+   "palavras": 18907,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 102042,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/10-2-samuel.md",
    "commit": ""
   }
  ],
@@ -151,13 +166,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 808,
-  "tag": "[BIB-0808]",
-  "titulo": "1 Samuel — NIV",
+  "msg_id": 809,
+  "tag": "[BIB-0809]",
+  "titulo": "2 Samuel — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:19:49",
+  "inicio": "2026-11-05 16:20:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
