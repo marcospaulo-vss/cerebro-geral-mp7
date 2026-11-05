@@ -414,7 +414,8 @@
   28,
   29,
   30,
-  31
+  31,
+  32
  ],
  "historico": [
   {
@@ -6155,6 +6156,20 @@
    "bytes_texto": 3819,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/38-obadias.md",
+   "commit": "2b7d903f"
+  },
+  {
+   "id": 32,
+   "tag": "[BIB-0032]",
+   "titulo": "Jonas — NVI",
+   "fim": "2026-11-05 18:26:34",
+   "segundos": 4.2,
+   "videos": 1,
+   "palavras": 1121,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7078,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/39-jonas.md",
    "commit": ""
   }
  ],
@@ -6181,13 +6196,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 31,
-  "tag": "[BIB-0031]",
-  "titulo": "Obadias — NVI",
+  "msg_id": 32,
+  "tag": "[BIB-0032]",
+  "titulo": "Jonas — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:26:14",
+  "inicio": "2026-11-05 18:26:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
