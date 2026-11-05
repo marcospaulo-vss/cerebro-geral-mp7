@@ -64,7 +64,7 @@ atualizado: 2026-11-05
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Audio Bible Channel | 06:44 | 1.047 | Legenda automática do YouTube (en-orig) |
 | [1 Timóteo](61-1-timoteo.md) | Audio Bible Channel | 15:36 | 2.284 | Legenda automática do YouTube (en-orig) |
 | [2 Timóteo](62-2-timoteo.md) | Audio Bible Channel | 11:26 | 1.696 | Legenda automática do YouTube (en-orig) |
-| Tito | Audio Bible Channel | 06:34 | na fila | |
+| [Tito](63-tito.md) | Audio Bible Channel | 06:34 | 915 | Legenda automática do YouTube (en-orig) |
 | Filemom | Audio Bible Channel | 03:11 | na fila | |
 | Hebreus | Audio Bible Channel | 43:18 | na fila | |
 | Tiago | Audio Bible Channel | 16:47 | na fila | |

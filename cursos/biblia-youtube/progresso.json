@@ -372,7 +372,8 @@
   654,
   655,
   656,
-  657
+  657,
+  658
  ],
  "historico": [
   {
@@ -5525,6 +5526,20 @@
    "bytes_texto": 10114,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/62-2-timoteo.md",
+   "commit": "acc7058d"
+  },
+  {
+   "id": 658,
+   "tag": "[BIB-0658]",
+   "titulo": "Tito — KJV",
+   "fim": "2026-11-05 18:15:08",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 915,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 5883,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/63-tito.md",
    "commit": ""
   }
  ],
@@ -5551,13 +5566,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 657,
-  "tag": "[BIB-0657]",
-  "titulo": "2 Timóteo — KJV",
+  "msg_id": 658,
+  "tag": "[BIB-0658]",
+  "titulo": "Tito — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:14:38",
+  "inicio": "2026-11-05 18:15:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
