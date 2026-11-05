@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Bíblia King James. Áudio | 5:06:06 | 38.139 | Legenda automática do YouTube (pt-orig) |
-| Êxodo | Bíblia King James, Áudio | 4:28:00 | na fila | |
+| [Êxodo](02-exodo.md) | Bíblia King James. Áudio | 4:28:00 | 32.280 | Legenda automática do YouTube (pt-orig) |
 | Levítico | Bíblia King James, Áudio | 3:10:00 | na fila | |
 | Números | Bíblia King James, Áudio | 4:21:20 | na fila | |
 | Deuteronômio | Bíblia King James, Áudio | 3:42:45 | na fila | |

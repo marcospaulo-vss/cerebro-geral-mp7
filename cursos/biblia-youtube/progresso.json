@@ -263,7 +263,8 @@
   268,
   269,
   270,
-  402
+  402,
+  403
  ],
  "historico": [
   {
@@ -3890,6 +3891,20 @@
    "bytes_texto": 222844,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/01-genesis.md",
+   "commit": "c2ff6cca"
+  },
+  {
+   "id": 403,
+   "tag": "[BIB-0403]",
+   "titulo": "Êxodo — BKJ",
+   "fim": "2026-11-05 17:42:51",
+   "segundos": 11.2,
+   "videos": 1,
+   "palavras": 32280,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 192815,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/02-exodo.md",
    "commit": ""
   }
  ],
@@ -3905,13 +3920,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 402,
-  "tag": "[BIB-0402]",
-  "titulo": "Gênesis — BKJ",
+  "msg_id": 403,
+  "tag": "[BIB-0403]",
+  "titulo": "Êxodo — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:42:20",
+  "inicio": "2026-11-05 17:42:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
