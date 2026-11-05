@@ -190,7 +190,8 @@
   326,
   327,
   328,
-  329
+  329,
+  330
  ],
  "historico": [
   {
@@ -2795,6 +2796,20 @@
    "bytes_texto": 15294,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/66-tiago.md",
+   "commit": "1ecb69a0"
+  },
+  {
+   "id": 330,
+   "tag": "[BIB-0330]",
+   "titulo": "1 Pedro — NTLH",
+   "fim": "2026-11-05 17:17:48",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2968,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18050,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -2810,13 +2825,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 329,
-  "tag": "[BIB-0329]",
-  "titulo": "Tiago — NTLH",
+  "msg_id": 330,
+  "tag": "[BIB-0330]",
+  "titulo": "1 Pedro — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:17:28",
+  "inicio": "2026-11-05 17:17:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
