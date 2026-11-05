@@ -893,6 +893,32 @@ function M.revisarPalavras(depois)
   M.tarefaRevisao:start()
 end
 
+-- Grava as frases do teste de qualidade pelo próprio Hammerspoon, que já tem permissão de microfone
+function M.gravarFrasesTeste()
+  local frases = {}
+  local f = io.open(PASTA .. "teste/frases.txt", "r")
+  if not f then return end
+  for linha in f:lines() do
+    if linha:find("%S") and linha:sub(1, 1) ~= "#" then table.insert(frases, linha) end
+  end
+  f:close()
+  local destino = os.getenv("HOME") .. "/Documents/ditado-testes/"
+  hs.fs.mkdir(destino)
+  hs.focus()
+  for i, frase in ipairs(frases) do
+    local jeito = i > #frases - 2 and "SUSSURRANDO" or "voz normal"
+    local titulo = string.format("Frase %d de %d · %s", i, #frases, jeito)
+    if hs.dialog.blockAlert(titulo, frase, "Gravar", "Parar o teste") ~= "Gravar" then return end
+    local tarefa = hs.task.new(REC, nil, { "-loglevel", "error", "-y", "-f", "avfoundation", "-i", ":default",
+      "-ar", "16000", "-ac", "1", destino .. string.format("%02d.wav", i) })
+    tarefa:start()
+    hs.dialog.blockAlert("🔴 Gravando · " .. titulo, frase .. "\n\nLeia a frase e clique em Terminar.", "Terminar")
+    tarefa:interrupt()
+    tarefa:waitUntilExit()
+  end
+  hs.alert.show("Frases gravadas. Avise o Claude.", 4)
+end
+
 function M.alternarIA()
   iaLigada = not iaLigada
   hs.settings.set("ditado.ia", iaLigada)
@@ -936,6 +962,7 @@ local function menuItens()
     { title = iaChave() and "Trocar a chave da IA (copie a nova antes)" or "Ativar a IA (copie a chave antes)", fn = M.salvarChaveCopiada },
     { title = "Abrir o histórico de hoje", fn = function() abrirArquivo(HISTORICO .. os.date("%Y-%m-%d") .. ".md") end },
     { title = "Adicionar correção", fn = M.adicionarCorrecao },
+    { title = "Gravar as frases do teste de qualidade", fn = M.gravarFrasesTeste },
     { title = "Revisar palavras da semana", fn = function()
       hs.alert.show("Revisando o histórico…", 1)
       M.revisarPalavras(function(ok)
