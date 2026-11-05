@@ -211,7 +211,8 @@
   216,
   217,
   218,
-  219
+  219,
+  220
  ],
  "historico": [
   {
@@ -3110,6 +3111,20 @@
    "bytes_texto": 38938,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/15-esdras.md",
+   "commit": "86469ab3"
+  },
+  {
+   "id": 220,
+   "tag": "[BIB-0220]",
+   "titulo": "Neemias — ACF",
+   "fim": "2026-11-05 17:23:41",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 9247,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 55826,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/16-neemias.md",
    "commit": ""
   }
  ],
@@ -3125,13 +3140,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 219,
-  "tag": "[BIB-0219]",
-  "titulo": "Esdras — ACF",
+  "msg_id": 220,
+  "tag": "[BIB-0220]",
+  "titulo": "Neemias — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:23:16",
+  "inicio": "2026-11-05 17:23:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
