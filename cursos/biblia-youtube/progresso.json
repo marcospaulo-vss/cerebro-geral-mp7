@@ -225,7 +225,8 @@
   230,
   231,
   232,
-  233
+  233,
+  234
  ],
  "historico": [
   {
@@ -3320,6 +3321,20 @@
    "bytes_texto": 11228,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/36-joel.md",
+   "commit": "08a09897"
+  },
+  {
+   "id": 234,
+   "tag": "[BIB-0234]",
+   "titulo": "Amós — ACF",
+   "fim": "2026-11-05 17:27:33",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 3714,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 22260,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/37-amos.md",
    "commit": ""
   }
  ],
@@ -3335,13 +3350,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 233,
-  "tag": "[BIB-0233]",
-  "titulo": "Joel — ACF",
+  "msg_id": 234,
+  "tag": "[BIB-0234]",
+  "titulo": "Amós — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:27:11",
+  "inicio": "2026-11-05 17:27:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
