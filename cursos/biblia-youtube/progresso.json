@@ -350,7 +350,8 @@
   632,
   633,
   634,
-  635
+  635,
+  636
  ],
  "historico": [
   {
@@ -5195,6 +5196,20 @@
    "bytes_texto": 17517,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/40-miqueias.md",
+   "commit": "7a0b7c9a"
+  },
+  {
+   "id": 636,
+   "tag": "[BIB-0636]",
+   "titulo": "Naum — KJV",
+   "fim": "2026-11-05 18:08:50",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 1293,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 7758,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/41-naum.md",
    "commit": ""
   }
  ],
@@ -5221,13 +5236,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 635,
-  "tag": "[BIB-0635]",
-  "titulo": "Miqueias — KJV",
+  "msg_id": 636,
+  "tag": "[BIB-0636]",
+  "titulo": "Naum — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:08:30",
+  "inicio": "2026-11-05 18:08:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
