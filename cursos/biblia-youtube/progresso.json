@@ -47,7 +47,8 @@
   840,
   841,
   842,
-  843
+  843,
+  844
  ],
  "historico": [
   {
@@ -650,6 +651,20 @@
    "bytes_texto": 128764,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/51-atos.md",
+   "commit": "a7c1012"
+  },
+  {
+   "id": 844,
+   "tag": "[BIB-0844]",
+   "titulo": "Romanos — NIV",
+   "fim": "2026-11-05 16:35:12",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 9922,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 56511,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/52-romanos.md",
    "commit": ""
   }
  ],
@@ -663,13 +678,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 843,
-  "tag": "[BIB-0843]",
-  "titulo": "Atos — NIV",
+  "msg_id": 844,
+  "tag": "[BIB-0844]",
+  "titulo": "Romanos — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:34:51",
+  "inicio": "2026-11-05 16:35:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
