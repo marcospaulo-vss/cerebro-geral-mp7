@@ -26,7 +26,8 @@
   818,
   819,
   820,
-  821
+  821,
+  822
  ],
  "historico": [
   {
@@ -335,6 +336,20 @@
    "bytes_texto": 15386,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/26-cantares.md",
+   "commit": "ab4aa49"
+  },
+  {
+   "id": 822,
+   "tag": "[BIB-0822]",
+   "titulo": "Isaías — NIV",
+   "fim": "2026-11-05 16:29:14",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 34615,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 189770,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/29-isaias.md",
    "commit": ""
   }
  ],
@@ -346,13 +361,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 821,
-  "tag": "[BIB-0821]",
-  "titulo": "Cânticos — NIV",
+  "msg_id": 822,
+  "tag": "[BIB-0822]",
+  "titulo": "Isaías — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:28:52",
+  "inicio": "2026-11-05 16:29:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
