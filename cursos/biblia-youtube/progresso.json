@@ -656,7 +656,8 @@
   339,
   340,
   341,
-  342
+  342,
+  343
  ],
  "historico": [
   {
@@ -9786,6 +9787,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/07-juizes.md",
    "commit": ""
+  },
+  {
+   "id": 343,
+   "tag": "[BIB-0343]",
+   "titulo": "Rute — NVT",
+   "fim": "2026-11-05 20:21:57",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2127,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12986,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/08-rute.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9844,13 +9859,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 342,
-  "tag": "[BIB-0342]",
-  "titulo": "Juízes — NVT",
+  "msg_id": 343,
+  "tag": "[BIB-0343]",
+  "titulo": "Rute — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:21:34",
+  "inicio": "2026-11-05 20:21:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

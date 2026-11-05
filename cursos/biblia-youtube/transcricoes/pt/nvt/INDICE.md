@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | Evangelho Eterno | 3:19:10 | 23.613 | Legenda automática do YouTube (pt-orig) |
 | [Josué](06-josue.md) | Evangelho Eterno | 2:16:28 | 15.674 | Legenda automática do YouTube (pt-orig) |
 | [Juízes](07-juizes.md) | Evangelho Eterno | 2:11:35 | 15.358 | Legenda automática do YouTube (pt-orig) |
-| Rute | Evangelho Eterno | 17:26 | na fila | |
+| [Rute](08-rute.md) | Evangelho Eterno | 17:26 | 2.127 | Legenda automática do YouTube (pt-orig) |
 | 1 Samuel | Evangelho Eterno | 2:37:54 | na fila | |
 | 2 Samuel | Evangelho Eterno | 2:07:53 | na fila | |
 | 1 Reis | Evangelho Eterno | 2:32:33 | na fila | |
