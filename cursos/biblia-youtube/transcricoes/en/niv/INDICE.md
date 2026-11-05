@@ -54,7 +54,7 @@ atualizado: 2026-11-05
 | [João](50-joao.md) | Fruit Tree | 2:23:58 | 18.435 | Legenda automática do YouTube (en-orig) |
 | [Atos](51-atos.md) | Fruit Tree | 2:35:29 | 23.139 | Legenda automática do YouTube (en-orig) |
 | [Romanos](52-romanos.md) | Fruit Tree | 1:09:50 | 9.922 | Legenda automática do YouTube (en-orig) |
-| 1 Coríntios | Fruit Tree | 1:03:38 | na fila | |
+| [1 Coríntios](53-1-corintios.md) | Fruit Tree | 1:03:38 | 9.763 | Legenda automática do YouTube (en-orig) |
 | 2 Coríntios | Fruit Tree | 1:03:53 | na fila | |
 | Gálatas | Fruit Tree | 22:16 | na fila | |
 | Efésios | Fruit Tree | 20:25 | na fila | |
