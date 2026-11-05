@@ -63,7 +63,7 @@ atualizado: 2026-11-05
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | Bíblia King James. Áudio | 16:57 | 2.097 | Legenda automática do YouTube (pt-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Bíblia King James. Áudio | 09:01 | 1.091 | Legenda automática do YouTube (pt-orig) |
 | [1 Timóteo](61-1-timoteo.md) | Bíblia King James. Áudio | 21:02 | 2.498 | Legenda automática do YouTube (pt-orig) |
-| 2 Timóteo | Bíblia King James, Áudio | 14:43 | na fila | |
+| [2 Timóteo](62-2-timoteo.md) | Bíblia King James. Áudio | 14:43 | 1.745 | Legenda automática do YouTube (pt-orig) |
 | Tito | Bíblia King James, Áudio | 09:02 | na fila | |
 | Filemom | Bíblia King James, Áudio | 03:46 | na fila | |
 | Hebreus | Bíblia King James, Áudio | 58:52 | na fila | |
