@@ -39,7 +39,7 @@ atualizado: 2026-11-05
 | [Oseias](35-oseias.md) | Bíblia King James. Áudio | 52:35 | 6.650 | Legenda automática do YouTube (pt-orig) |
 | [Joel](36-joel.md) | Bíblia King James. Áudio | 22:42 | 2.731 | Legenda automática do YouTube (pt-orig) |
 | [Amós](37-amos.md) | Bíblia King James. Áudio | 46:17 | 5.897 | Legenda automática do YouTube (pt-orig) |
-| Obadias | Bíblia King James, Áudio | 12:16 | na fila | |
+| [Obadias](38-obadias.md) | Bíblia King James. Áudio | 12:16 | 1.359 | Legenda automática do YouTube (pt-orig) |
 | Jonas | Bíblia King James, Áudio | 16:56 | na fila | |
 | Miqueias | Bíblia King James, Áudio | 32:28 | na fila | |
 | Naum | Bíblia King James, Áudio | 14:49 | na fila | |
