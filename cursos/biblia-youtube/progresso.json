@@ -131,7 +131,8 @@
   729,
   730,
   731,
-  732
+  732,
+  733
  ],
  "historico": [
   {
@@ -1910,6 +1911,20 @@
    "bytes_texto": 4199,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/72-judas.md",
+   "commit": "d004729"
+  },
+  {
+   "id": 733,
+   "tag": "[BIB-0733]",
+   "titulo": "Apocalipse — NKJV",
+   "fim": "2026-11-05 17:00:54",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 11460,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 62139,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -1924,13 +1939,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 732,
-  "tag": "[BIB-0732]",
-  "titulo": "Judas — NKJV",
+  "msg_id": 733,
+  "tag": "[BIB-0733]",
+  "titulo": "Apocalipse — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:00:33",
+  "inicio": "2026-11-05 17:00:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
