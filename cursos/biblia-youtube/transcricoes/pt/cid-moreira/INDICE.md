@@ -38,7 +38,7 @@ atualizado: 2026-11-05
 | [Daniel](34-daniel.md) | Holy Bible | 2:01:41 | 10.728 | Legenda automática do YouTube (pt-orig) |
 | [Oseias](35-oseias.md) | Holy Bible | 1:05:35 | 5.405 | Legenda automática do YouTube (pt-orig) |
 | [Joel](36-joel.md) | Holy Bible | 21:20 | 1.835 | Legenda automática do YouTube (pt-orig) |
-| Amós | Holy Bible | 53:10 | na fila | |
+| [Amós](37-amos.md) | Holy Bible | 53:10 | 4.151 | Legenda automática do YouTube (pt-orig) |
 | Obadias | Holy Bible | 07:44 | na fila | |
 | Jonas | Holy Bible | 15:41 | na fila | |
 | Miqueias | Holy Bible | 36:09 | na fila | |
