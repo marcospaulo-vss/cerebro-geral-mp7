@@ -388,7 +388,8 @@
   2,
   3,
   4,
-  5
+  5,
+  6
  ],
  "historico": [
   {
@@ -5765,6 +5766,20 @@
    "bytes_texto": 138340,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/05-deuteronomio.md",
+   "commit": "b2f74122"
+  },
+  {
+   "id": 6,
+   "tag": "[BIB-0006]",
+   "titulo": "Josué — NVI",
+   "fim": "2026-11-05 18:19:34",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 14910,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 86782,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/06-josue.md",
    "commit": ""
   }
  ],
@@ -5791,13 +5806,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 5,
-  "tag": "[BIB-0005]",
-  "titulo": "Deuteronômio — NVI",
+  "msg_id": 6,
+  "tag": "[BIB-0006]",
+  "titulo": "Josué — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:19:14",
+  "inicio": "2026-11-05 18:19:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
