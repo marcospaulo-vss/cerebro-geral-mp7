@@ -343,7 +343,8 @@
   625,
   626,
   627,
-  628
+  628,
+  629
  ],
  "historico": [
   {
@@ -5090,6 +5091,20 @@
    "bytes_texto": 210945,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/33-ezequiel.md",
+   "commit": "3ce49132"
+  },
+  {
+   "id": 629,
+   "tag": "[BIB-0629]",
+   "titulo": "Daniel — KJV",
+   "fim": "2026-11-05 18:06:57",
+   "segundos": 6.0,
+   "videos": 1,
+   "palavras": 11644,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 63661,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/34-daniel.md",
    "commit": ""
   }
  ],
@@ -5116,13 +5131,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 628,
-  "tag": "[BIB-0628]",
-  "titulo": "Ezequiel — KJV",
+  "msg_id": 629,
+  "tag": "[BIB-0629]",
+  "titulo": "Daniel — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:06:35",
+  "inicio": "2026-11-05 18:06:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

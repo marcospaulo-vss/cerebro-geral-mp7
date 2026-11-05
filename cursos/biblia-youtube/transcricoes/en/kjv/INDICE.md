@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Jeremias](30-jeremias.md) | Audio Bible Channel | 4:40:36 | 42.831 | Legenda automática do YouTube (en-orig) |
 | [Lamentações](31-lamentacoes.md) | Audio Bible Channel | 25:44 | 3.416 | Legenda automática do YouTube (en-orig) |
 | [Ezequiel](33-ezequiel.md) | Audio Bible Channel | 3:53:01 | 39.435 | Legenda automática do YouTube (en-orig) |
-| Daniel | Audio Bible Channel | 1:05:39 | na fila | |
+| [Daniel](34-daniel.md) | Audio Bible Channel | 1:05:39 | 11.644 | Legenda automática do YouTube (en-orig) |
 | Oseias | Audio Bible Channel | 34:17 | na fila | |
 | Joel | Audio Bible Channel | 12:59 | na fila | |
 | Amós | Audio Bible Channel | 25:47 | na fila | |
