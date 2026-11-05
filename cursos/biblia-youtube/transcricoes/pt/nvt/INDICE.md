@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | Evangelho Eterno | 5:13:31 | 36.341 | Legenda automática do YouTube (pt-orig) |
 | Provérbios | Wesley Moura | 1:57:26 | na fila | |
 | Eclesiastes | Wesley Moura | 41:15 | na fila | |
-| Cânticos | Evangelho Eterno | 23:07 | na fila | |
+| [Cânticos](26-cantares.md) | Evangelho Eterno | 23:07 | 2.436 | Legenda automática do YouTube (pt-orig) |
 | Isaías | Evangelho Eterno | 4:24:27 | na fila | |
 | Jeremias | Evangelho Eterno | 5:01:47 | na fila | |
 | Lamentações | Evangelho Eterno | 25:32 | na fila | |
