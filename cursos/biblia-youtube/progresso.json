@@ -317,7 +317,8 @@
   464,
   465,
   466,
-  467
+  467,
+  603
  ],
  "historico": [
   {
@@ -4700,6 +4701,20 @@
    "bytes_texto": 68666,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/73-apocalipse.md",
+   "commit": "5329e535"
+  },
+  {
+   "id": 603,
+   "tag": "[BIB-0603]",
+   "titulo": "Gênesis — KJV",
+   "fim": "2026-11-05 17:59:25",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 38287,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 198195,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/01-genesis.md",
    "commit": ""
   }
  ],
@@ -4726,13 +4741,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 467,
-  "tag": "[BIB-0467]",
-  "titulo": "Apocalipse — BKJ",
-  "modulo": "pt/kj1611",
-  "submodulo": "Bíblia King James, Áudio",
+  "msg_id": 603,
+  "tag": "[BIB-0603]",
+  "titulo": "Gênesis — KJV",
+  "modulo": "en/kjv",
+  "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:59:04",
+  "inicio": "2026-11-05 17:59:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

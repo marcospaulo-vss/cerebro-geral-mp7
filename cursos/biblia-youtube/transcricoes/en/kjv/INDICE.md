@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# KJV — King James Version
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Audio Bible Channel | 3:45:01 | 38.287 | Legenda automática do YouTube (en-orig) |
+| Êxodo | Audio Bible Channel | 3:21:53 | na fila | |
+| Levítico | Audio Bible Channel | 2:25:01 | na fila | |
+| Números | Audio Bible Channel | 3:24:01 | na fila | |
+| Deuteronômio | Audio Bible Channel | 2:44:39 | na fila | |
+| Josué | Audio Bible Channel | 1:55:04 | na fila | |
+| Juízes | Audio Bible Channel | 1:43:35 | na fila | |
+| Rute | Audio Bible Channel | 14:14 | na fila | |
+| 1 Samuel | Audio Bible Channel | 2:15:36 | na fila | |
+| 2 Samuel | Audio Bible Channel | 1:55:18 | na fila | |
+| 1 Reis | Audio Bible Channel | 2:36:23 | na fila | |
+| 2 Reis | Audio Bible Channel | 2:26:33 | na fila | |
+| 1 Crônicas | Audio Bible Channel | 2:14:44 | na fila | |
+| 2 Crônicas | Audio Bible Channel | 2:33:28 | na fila | |
+| Esdras | Audio Bible Channel | 45:34 | na fila | |
+| Neemias | Audio Bible Channel | 1:03:49 | na fila | |
+| Ester | Audio Bible Channel | 34:32 | na fila | |
+| Jó | Audio Bible Channel | 2:03:11 | na fila | |
+| Salmos | Audio Bible Channel | 4:36:24 | na fila | |
+| Provérbios | Audio Bible Channel | 1:34:53 | na fila | |
+| Eclesiastes | Audio Bible Channel | 33:15 | na fila | |
+| Cânticos | Audio Bible Channel | 16:23 | na fila | |
+| Isaías | Audio Bible Channel | 2:30:37 | na fila | |
+| Jeremias | Audio Bible Channel | 4:40:36 | na fila | |
+| Lamentações | Audio Bible Channel | 25:44 | na fila | |
+| Ezequiel | Audio Bible Channel | 3:53:01 | na fila | |
+| Daniel | Audio Bible Channel | 1:05:39 | na fila | |
+| Oseias | Audio Bible Channel | 34:17 | na fila | |
+| Joel | Audio Bible Channel | 12:59 | na fila | |
+| Amós | Audio Bible Channel | 25:47 | na fila | |
+| Obadias | Audio Bible Channel | 04:32 | na fila | |
+| Jonas | Audio Bible Channel | 07:43 | na fila | |
+| Miqueias | Audio Bible Channel | 20:48 | na fila | |
+| Naum | Audio Bible Channel | 09:17 | na fila | |
+| Habacuque | Audio Bible Channel | 10:25 | na fila | |
+| Sofonias | Audio Bible Channel | 09:30 | na fila | |
+| Ageu | Audio Bible Channel | 07:31 | na fila | |
+| Zacarias | Audio Bible Channel | 39:01 | na fila | |
+| Malaquias | Audio Bible Channel | 11:54 | na fila | |
+| Mateus | Audio Bible Channel | 2:21:03 | na fila | |
+| Marcos | Audio Bible Channel | 1:38:13 | na fila | |
+| Lucas | Audio Bible Channel | 2:24:06 | na fila | |
+| João | Audio Bible Channel | 1:57:49 | na fila | |
+| Atos | Audio Bible Channel | 2:16:56 | na fila | |
+| Romanos | Audio Bible Channel | 1:04:45 | na fila | |
+| 1 Coríntios | Audio Bible Channel | 1:02:02 | na fila | |
+| 2 Coríntios | Audio Bible Channel | 39:27 | na fila | |
+| Gálatas | Audio Bible Channel | 19:35 | na fila | |
+| Efésios | Audio Bible Channel | 19:06 | na fila | |
+| Filipenses | Audio Bible Channel | 13:57 | na fila | |
+| Colossenses | Audio Bible Channel | 12:45 | na fila | |
+| 1 Tessalonicenses | Audio Bible Channel | 11:50 | na fila | |
+| 2 Tessalonicenses | Audio Bible Channel | 06:44 | na fila | |
+| 1 Timóteo | Audio Bible Channel | 15:36 | na fila | |
+| 2 Timóteo | Audio Bible Channel | 11:26 | na fila | |
+| Tito | Audio Bible Channel | 06:34 | na fila | |
+| Filemom | Audio Bible Channel | 03:11 | na fila | |
+| Hebreus | Audio Bible Channel | 43:18 | na fila | |
+| Tiago | Audio Bible Channel | 16:47 | na fila | |
+| 1 Pedro | Audio Bible Channel | 16:13 | na fila | |
+| 2 Pedro | Audio Bible Channel | 10:05 | na fila | |
+| 1 João | Audio Bible Channel | 15:18 | na fila | |
+| 2 João | Audio Bible Channel | 02:07 | na fila | |
+| 3 João | Audio Bible Channel | 02:11 | na fila | |
+| Judas | Audio Bible Channel | 04:54 | na fila | |
+| Apocalipse | Audio Bible Channel | 1:06:32 | na fila | |
