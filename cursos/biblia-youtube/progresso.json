@@ -539,7 +539,8 @@
   555,
   556,
   557,
-  558
+  558,
+  559
  ],
  "historico": [
   {
@@ -8030,6 +8031,20 @@
    "bytes_texto": 60024,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/27-sabedoria.md",
+   "commit": "ae491df7"
+  },
+  {
+   "id": 559,
+   "tag": "[BIB-0559]",
+   "titulo": "Eclesiástico — Ave Maria (católica)",
+   "fim": "2026-11-05 19:01:20",
+   "segundos": 9.4,
+   "videos": 1,
+   "palavras": 28100,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 171594,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/28-eclesiastico.md",
    "commit": ""
   }
  ],
@@ -8057,13 +8072,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 558,
-  "tag": "[BIB-0558]",
-  "titulo": "Sabedoria — Ave Maria (católica)",
+  "msg_id": 559,
+  "tag": "[BIB-0559]",
+  "titulo": "Eclesiástico — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:00:51",
+  "inicio": "2026-11-05 19:01:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
