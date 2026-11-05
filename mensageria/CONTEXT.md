@@ -45,13 +45,15 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Telefone brasileiro, base e limpeza do público | [[mensageria/telefone-e-publico]] |
 | Montar e disparar uma campanha (fases, teste, trava, relatório) | [[mensageria/fluxo-de-disparo]] |
 | Operar a Infobip (números, rotas, o que a conta alcança) | [[mensageria/infobip-operacao]] |
-| Fluxo ou webhook no n8n | [[mensageria/n8n-mensageria]] |
+| Fluxo ou webhook no n8n | [[mensageria/n8n-mensageria]]; escala e fila em [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL#Decisões\|Promovaweb: Decisões]] |
+| Classificar respostas de disparo sem gerar texto | [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL#Decisões\|Jev: Decisões]] |
 | Onboarding de inscrito pelo WhatsApp no n8n (botões, janela de 24h, coleta de dados) | [[mensageria/onboarding-whatsapp-n8n]] |
 | Montar a mensageria de um evento novo (tag padrão, AC, Unnichat, planilha) | [[mensageria/setup-de-evento]] |
 | Qualidade do número, custo, benchmarks e registro | [[mensageria/saude-do-numero-e-custo]] |
 | Incidente, lição ou segurança da mensageria | [[mensageria/licoes-e-incidentes]] |
 | Saber o que foi pedido e feito na Mensageria | [[mensageria/diario]] |
 | Escrever ou revisar o texto de uma mensagem ou régua | [[mensageria/copy-ladeira-aplicada]] |
+| Saber o que Ladeira e Érico recomendam em cada momento da régua | [[mensageria/aplicacao-ladeira-erico]] |
 
 Os caminhos com `...` completam em `empresa/departamentos/marketing/areas/mensageria/`. O `empresa/` é só leitura.
 

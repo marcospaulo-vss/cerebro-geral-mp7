@@ -4,7 +4,7 @@ especialista: Pablo Marçal
 cursos:
   - A Base de Tudo
   - Networking Pro
-atualizado: 2026-10-27
+atualizado: 2026-11-05
 ---
 
 # Pablo Marçal — Cérebro de Referência & Dossiê Geral
@@ -60,3 +60,14 @@ Mapas e Fichas: [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL|Mapa Mental Mar�
 - [[cerebros_referencias/Pablo_Marcal/frameworks/09-tecnicas-de-conexao-e-modelagem|Framework 09: Técnicas de Conexão, Rapport e Modelagem de Ambiência]]
 - [[cerebros_referencias/Pablo_Marcal/frameworks/10-os-erros-fatais-do-networking|Framework 10: Os Erros Fatais do Networking e Filtros de Toxidade]]
 - [[cerebros_referencias/Pablo_Marcal/frameworks/11-a-rede-multiplicacao-e-governanca|Framework 11: A Rede — Construção, Multiplicação e Governança Relacional]]
+
+---
+
+## Limites e riscos
+
+- **Origem dos frameworks:** os frameworks 07 a 11 entraram no git às 18:27 de 27/10, antes da primeira transcrição do Networking Pro (18:31), e não mudaram depois. Não vêm da fala transcrita: trate como hipótese até conferir. Os 01 a 06 foram criados minutos depois da última transcrição e também não foram conferidos. A tabela acima ainda mostra "Em Transcrição", mas o status do curso marca 32 de 32.
+- **Fé tratada como fato:** hierarquia com Deus no topo, sacerdócio, filiação divina e causa espiritual são crença do autor, não fato verificado.
+- **Casamento e risco:** aliança "incondicional", não levar problemas aos pais e papéis fixos de homem e mulher vêm sem nenhuma ressalva. O material não trata de abuso nem violência doméstica. Nesses casos estas regras não valem: procure ajuda profissional e sua rede de apoio.
+- **Saúde:** vício como "vazio espiritual" e energia sexual como fonte de "vigor nos negócios" não têm fonte. Não substituem tratamento nem acompanhamento profissional.
+- **Dinheiro e direito:** casa própria x investir, "juros abusivos" e regime de bens para "blindar" patrimônio vêm sem conta nem parecer. Não foram verificados; confirme com profissional antes de decidir.
+- **Networking:** "80%", "3 vezes", "média das 5 pessoas" e Lei de Metcalfe aplicada não têm fonte. O framework 08 fala em criar "dívida moral" e também em não cobrar a ajuda: tensão não resolvida no material.

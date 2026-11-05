@@ -5,6 +5,8 @@ description: Projeta, implementa e audita hooks determinísticos no Claude Code 
 
 # Arquiteto Claude — Hooks Determinísticos & Guardrails
 
+Antes de decidir, leia a seção Decisões de `cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md` e `cerebros_referencias/Bruno_Bracaioli/frameworks/04-hooks-e-automacoes.md`.
+
 Hooks são o sistema de **garantias determinísticas** do Claude Code: enquanto `CLAUDE.md` e `SKILL.md` são orientações consultivas (*advisory* que o modelo pode esquecer com o aumento do contexto), hooks são executados pelo próprio sistema **sem opção de ignorar**.
 
 Se uma ação DEVE acontecer sempre (ex: segurança, linter, telemetria), use Hook.

@@ -5,6 +5,8 @@ description: Conduz o desenvolvimento de projetos, agentes e automações comple
 
 # Arquiteto Claude — Spec-Driven Development (SDD)
 
+Antes de decidir, leia a seção Decisões de `cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md` e `cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development.md`.
+
 Metodologia anti-alucinação de Bruno Bracaioli: antes de escrever qualquer código, o sistema gera a "planta baixa" (SPEC) estruturada em ondas atômicas e contratos inegociáveis.
 
 O Claude Code nunca deve codar livremente sem especificação validada. Instrução vaga gera alucinação; especificação estruturada gera determinismo.

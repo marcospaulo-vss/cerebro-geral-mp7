@@ -1,11 +1,11 @@
 ---
 tipo: moc
-atualizado: 2026-10-19
+atualizado: 2026-11-05
 ---
 
 # Mapa mental geral dos cérebros de referência
 
-Voltar: [[cerebros_referencias/mapa-por-area]] · visual: [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
+Voltar: [[cerebros_referencias/CONTEXT|roteador]] · [[cerebros_referencias/mapa-por-area]] · visual: [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
 Em uma frase: Ladeira e Érico ensinam a vender, InfluLab ensina a produzir conteúdo em vídeo, Bruno ensina a montar a máquina com IA, Obsidian ensina a organizar o que se aprende; Raian dá tom e leitura.
 
@@ -17,8 +17,11 @@ mindmap
       Érico Rocha
     Produzir conteúdo
       InfluLab
+      Luiz Main
     Montar a máquina
       Bruno Bracaioli
+    Modelo que decide
+      Jev TypeSafe
     Infraestrutura e automações
       Luiz Eduardo Promovaweb
     Organizar
@@ -27,6 +30,10 @@ mindmap
       Raian Santos
     Planilhas e Dashboards
       Matheus do Excel
+    Pessoal
+      Reconquista e Lei do Silêncio
+      Raique Carmelo
+      Pablo Marçal
 ```
 
 ## Cérebros
@@ -40,7 +47,13 @@ mindmap
 | Infraestrutura e automação N8N/WhatsApp | Luiz Eduardo Fonseca | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/luiz-eduardo-fonseca\|ficha]] |
 | Organizar o cofre | Especialistas Obsidian | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/especialistas-obsidian\|ficha]] |
 | Tom e leitura | Raian Santos | sem mapa (só livros) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/raian-santos\|ficha]] |
-| Automação em Excel e Dashboards | Matheus do Excel | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/matheus-do-excel\|ficha]] |
+| Automação em Excel e Dashboards | Matheus do Excel | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|perfil]] | — |
+| Modelo que classifica, roteia e verifica | Jev (TypeSafe AI) | [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Jev_TypeSafe/PERFIL_E_FRAMEWORKS\|perfil]] | — |
+| Clone digital e esteira de vídeo | Luiz Main | [[cerebros_referencias/Luiz_Main/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Luiz_Main/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|perfil]] | — |
+| Pessoal: término e reaproximação | Reconquista_e_Manipulacao | [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Reconquista_e_Manipulacao/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
+| Pessoal: contato zero | Lei_do_Silencio | sem mapa próprio | [[cerebros_referencias/Lei_do_Silencio/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
+| Pessoal: pregações | Raique_Carmelo | sem mapa | [[cerebros_referencias/Raique_Carmelo/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
+| Pessoal: família e networking | Pablo_Marcal | [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 
 ## Pontes entre os cérebros
 
@@ -51,9 +64,14 @@ Cada ponte está detalhada na seção "Ligações com outros cérebros" do mapa 
 - **Ladeira e Érico com Bruno**: réguas, roteiros e qualificação viram skill, hook ou agente.
 - **Bruno com Obsidian**: o Claude lendo o cofre, CLAUDE.md enxuto, contexto e organização.
 - **Obsidian com todos**: o caminho transcrição, notas por módulo, frameworks e mapa é o mesmo em cada cérebro.
+- **Jev com Bruno e Promovaweb**: Bruno monta o agente, Promovaweb a infraestrutura e Jev o modelo que decide dentro do fluxo.
+- **Luiz Main com InfluLab**: os dois produzem vídeo com IA; compare antes de escolher a ferramenta.
+- **Matheus com a mensageria**: planilha operacional e painel de cada disparo.
 - **Raian**: tom provocativo e primeira pessoa, para usar junto com a copy do Ladeira.
 
 ## Como usar com as skills
+
+Cérebro pessoal fica fora das skills abaixo, a não ser que você peça.
 
 - Uma pergunta de um especialista só: skill `estrategia-ladeira` ou `estrategia-erico`.
 - Misturar os especialistas: skill `conselho-de-especialistas`, que lê a seção Decisões de cada mapa e mostra onde concordam e onde divergem.
