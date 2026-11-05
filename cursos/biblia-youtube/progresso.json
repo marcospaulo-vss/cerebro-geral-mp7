@@ -136,7 +136,8 @@
   271,
   272,
   273,
-  274
+  274,
+  275
  ],
  "historico": [
   {
@@ -1985,6 +1986,20 @@
    "bytes_texto": 154727,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/04-numeros.md",
+   "commit": "4cf06f3"
+  },
+  {
+   "id": 275,
+   "tag": "[BIB-0275]",
+   "titulo": "Deuteronômio — NTLH",
+   "fim": "2026-11-05 17:02:27",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 26151,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 151235,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -1999,13 +2014,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 274,
-  "tag": "[BIB-0274]",
-  "titulo": "Números — NTLH",
+  "msg_id": 275,
+  "tag": "[BIB-0275]",
+  "titulo": "Deuteronômio — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:02:04",
+  "inicio": "2026-11-05 17:02:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
