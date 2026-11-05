@@ -447,7 +447,8 @@
   61,
   62,
   63,
-  64
+  64,
+  65
  ],
  "historico": [
   {
@@ -6650,6 +6651,20 @@
    "bytes_texto": 2321,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/71-3-joao.md",
+   "commit": "507e5494"
+  },
+  {
+   "id": 65,
+   "tag": "[BIB-0065]",
+   "titulo": "Judas — NVI",
+   "fim": "2026-11-05 18:35:19",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 597,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 4432,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/72-judas.md",
    "commit": ""
   }
  ],
@@ -6676,13 +6691,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 64,
-  "tag": "[BIB-0064]",
-  "titulo": "3 João — NVI",
+  "msg_id": 65,
+  "tag": "[BIB-0065]",
+  "titulo": "Judas — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:35:00",
+  "inicio": "2026-11-05 18:35:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
