@@ -33,7 +33,7 @@ atualizado: 2026-11-05
 | [Cânticos](26-cantares.md) | Nova Jerusalém | 21:23 | 2.805 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Nova Jerusalém | 4:35:46 | 36.886 | Legenda automática do YouTube (pt-orig) |
 | [Jeremias](30-jeremias.md) | Nova Jerusalém | 4:55:01 | 39.974 | Legenda automática do YouTube (pt-orig) |
-| Lamentações | Nova Jerusalém | 24:42 | na fila | |
+| [Lamentações](31-lamentacoes.md) | Nova Jerusalém | 24:42 | 3.207 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Nova Jerusalém | 4:15:07 | na fila | |
 | Daniel | Nova Jerusalém | 1:20:44 | na fila | |
 | Oseias | Nova Jerusalém | 43:09 | na fila | |

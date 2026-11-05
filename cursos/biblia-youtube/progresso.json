@@ -156,7 +156,8 @@
   291,
   292,
   293,
-  294
+  294,
+  295
  ],
  "historico": [
   {
@@ -2285,6 +2286,20 @@
    "bytes_texto": 230272,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/30-jeremias.md",
+   "commit": "b134a56"
+  },
+  {
+   "id": 295,
+   "tag": "[BIB-0295]",
+   "titulo": "Lamentações — NTLH",
+   "fim": "2026-11-05 17:07:57",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 3207,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 19309,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -2299,13 +2314,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 294,
-  "tag": "[BIB-0294]",
-  "titulo": "Jeremias — NTLH",
+  "msg_id": 295,
+  "tag": "[BIB-0295]",
+  "titulo": "Lamentações — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:07:33",
+  "inicio": "2026-11-05 17:07:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
