@@ -217,7 +217,8 @@
   222,
   223,
   224,
-  225
+  225,
+  226
  ],
  "historico": [
   {
@@ -3200,6 +3201,20 @@
    "bytes_texto": 30528,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/25-eclesiastes.md",
+   "commit": "c5bda25d"
+  },
+  {
+   "id": 226,
+   "tag": "[BIB-0226]",
+   "titulo": "Cânticos — ACF",
+   "fim": "2026-11-05 17:25:20",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 2561,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15397,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/26-cantares.md",
    "commit": ""
   }
  ],
@@ -3215,13 +3230,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 225,
-  "tag": "[BIB-0225]",
-  "titulo": "Eclesiastes — ACF",
+  "msg_id": 226,
+  "tag": "[BIB-0226]",
+  "titulo": "Cânticos — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:24:58",
+  "inicio": "2026-11-05 17:25:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
