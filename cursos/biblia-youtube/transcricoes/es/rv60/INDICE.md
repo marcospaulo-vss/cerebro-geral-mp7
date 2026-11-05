@@ -27,7 +27,7 @@ atualizado: 2026-11-05
 | [Neemias](16-neemias.md) | Canal Cristiano Colombia | 57:01 | 9.354 | Legenda automática do YouTube (es-orig) |
 | [Ester](19-ester.md) | Canal Cristiano Colombia | 28:39 | 5.349 | Legenda automática do YouTube (es-orig) |
 | [Jó](22-jo.md) | Canal Cristiano Colombia | 1:35:52 | 16.225 | Legenda automática do YouTube (es-orig) |
-| Salmos | Canal Cristiano Colombia | 3:58:51 | na fila | |
+| [Salmos](23-salmos.md) | Canal Cristiano Colombia | 3:58:51 | 37.578 | Legenda automática do YouTube (es-orig) |
 | Provérbios | Canal Cristiano Colombia | 1:29:44 | na fila | |
 | Eclesiastes | Canal Cristiano Colombia | 29:37 | na fila | |
 | Cânticos | Canal Cristiano Colombia | 14:52 | na fila | |

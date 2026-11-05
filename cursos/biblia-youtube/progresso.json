@@ -467,7 +467,8 @@
   879,
   880,
   881,
-  882
+  882,
+  883
  ],
  "historico": [
   {
@@ -6950,6 +6951,20 @@
    "bytes_texto": 95914,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/22-jo.md",
+   "commit": "eb5c0d96"
+  },
+  {
+   "id": 883,
+   "tag": "[BIB-0883]",
+   "titulo": "Salmos — RVR1960",
+   "fim": "2026-11-05 18:40:40",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 37578,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 228699,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/23-salmos.md",
    "commit": ""
   }
  ],
@@ -6976,13 +6991,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 882,
-  "tag": "[BIB-0882]",
-  "titulo": "Jó — RVR1960",
+  "msg_id": 883,
+  "tag": "[BIB-0883]",
+  "titulo": "Salmos — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:40:20",
+  "inicio": "2026-11-05 18:40:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
