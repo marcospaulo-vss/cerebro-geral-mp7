@@ -298,7 +298,8 @@
   445,
   446,
   447,
-  448
+  448,
+  449
  ],
  "historico": [
   {
@@ -4415,6 +4416,20 @@
    "bytes_texto": 40788,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/54-2-corintios.md",
+   "commit": "5bfa1d29"
+  },
+  {
+   "id": 449,
+   "tag": "[BIB-0449]",
+   "titulo": "Gálatas — BKJ",
+   "fim": "2026-11-05 17:54:24",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 3348,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 21143,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/55-galatas.md",
    "commit": ""
   }
  ],
@@ -4441,13 +4456,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 448,
-  "tag": "[BIB-0448]",
-  "titulo": "2 Coríntios — BKJ",
+  "msg_id": 449,
+  "tag": "[BIB-0449]",
+  "titulo": "Gálatas — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:54:04",
+  "inicio": "2026-11-05 17:54:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

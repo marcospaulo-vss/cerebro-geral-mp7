@@ -56,7 +56,7 @@ atualizado: 2026-11-05
 | [Romanos](52-romanos.md) | Bíblia King James. Áudio | 1:22:51 | 10.021 | Legenda automática do YouTube (pt-orig) |
 | [1 Coríntios](53-1-corintios.md) | Bíblia King James. Áudio | 1:22:30 | 9.883 | Legenda automática do YouTube (pt-orig) |
 | [2 Coríntios](54-2-corintios.md) | Bíblia King James. Áudio | 53:32 | 6.395 | Legenda automática do YouTube (pt-orig) |
-| Gálatas | Bíblia King James, Áudio | 26:49 | na fila | |
+| [Gálatas](55-galatas.md) | Bíblia King James. Áudio | 26:49 | 3.348 | Legenda automática do YouTube (pt-orig) |
 | Efésios | Bíblia King James, Áudio | 25:27 | na fila | |
 | Filipenses | Bíblia King James, Áudio | 19:00 | na fila | |
 | Colossenses | Bíblia King James, Áudio | 17:25 | na fila | |
