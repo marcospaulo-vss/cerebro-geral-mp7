@@ -410,7 +410,8 @@
   24,
   25,
   26,
-  27
+  27,
+  28
  ],
  "historico": [
   {
@@ -6095,6 +6096,20 @@
    "bytes_texto": 57939,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/34-daniel.md",
+   "commit": "b26a9205"
+  },
+  {
+   "id": 28,
+   "tag": "[BIB-0028]",
+   "titulo": "Oseias — NVI",
+   "fim": "2026-11-05 18:25:32",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 4529,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 27488,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/35-oseias.md",
    "commit": ""
   }
  ],
@@ -6121,13 +6136,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 27,
-  "tag": "[BIB-0027]",
-  "titulo": "Daniel — NVI",
+  "msg_id": 28,
+  "tag": "[BIB-0028]",
+  "titulo": "Oseias — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:25:11",
+  "inicio": "2026-11-05 18:25:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
