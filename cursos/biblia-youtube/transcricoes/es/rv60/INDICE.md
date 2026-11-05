@@ -31,7 +31,7 @@ atualizado: 2026-11-05
 | [Provérbios](24-proverbios.md) | Canal Cristiano Colombia | 1:29:44 | 13.883 | Legenda automática do YouTube (es-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Canal Cristiano Colombia | 29:37 | 5.259 | Legenda automática do YouTube (es-orig) |
 | [Cânticos](26-cantares.md) | Canal Cristiano Colombia | 14:52 | 2.428 | Legenda automática do YouTube (es-orig) |
-| Isaías | Canal Cristiano Colombia | 3:10:12 | na fila | |
+| [Isaías](29-isaias.md) | Canal Cristiano Colombia | 3:10:12 | 31.924 | Legenda automática do YouTube (es-orig) |
 | Jeremias | Canal Cristiano Colombia | 3:39:14 | na fila | |
 | Lamentações | Canal Cristiano Colombia | 18:43 | na fila | |
 | Ezequiel | Canal Cristiano Colombia | 3:17:54 | na fila | |
