@@ -558,7 +558,8 @@
   574,
   575,
   576,
-  577
+  577,
+  578
  ],
  "historico": [
   {
@@ -8315,6 +8316,20 @@
    "bytes_texto": 121979,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/47-mateus.md",
+   "commit": "77edce93"
+  },
+  {
+   "id": 578,
+   "tag": "[BIB-0578]",
+   "titulo": "Marcos — Ave Maria (católica)",
+   "fim": "2026-11-05 19:07:37",
+   "segundos": 8.8,
+   "videos": 1,
+   "palavras": 12591,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 75712,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/48-marcos.md",
    "commit": ""
   }
  ],
@@ -8342,13 +8357,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 577,
-  "tag": "[BIB-0577]",
-  "titulo": "Mateus — Ave Maria (católica)",
+  "msg_id": 578,
+  "tag": "[BIB-0578]",
+  "titulo": "Marcos — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:07:09",
+  "inicio": "2026-11-05 19:07:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
