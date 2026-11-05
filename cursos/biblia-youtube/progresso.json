@@ -645,7 +645,8 @@
   989,
   990,
   991,
-  992
+  992,
+  993
  ],
  "historico": [
   {
@@ -9620,6 +9621,20 @@
    "bytes_texto": 15983,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/69-1-joao.md",
+   "commit": "29e2c10e"
+  },
+  {
+   "id": 993,
+   "tag": "[BIB-0993]",
+   "titulo": "2 João — Cid Moreira",
+   "fim": "2026-11-05 20:15:33",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 313,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 2431,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/70-2-joao.md",
    "commit": ""
   }
  ],
@@ -9679,13 +9694,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 992,
-  "tag": "[BIB-0992]",
-  "titulo": "1 João — Cid Moreira",
+  "msg_id": 993,
+  "tag": "[BIB-0993]",
+  "titulo": "2 João — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:14:40",
+  "inicio": "2026-11-05 20:15:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
