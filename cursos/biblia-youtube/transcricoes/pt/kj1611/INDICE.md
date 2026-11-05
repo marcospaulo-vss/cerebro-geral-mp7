@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | Bíblia King James. Áudio | 20:21 | 2.485 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | Bíblia King James. Áudio | 21:34 | 2.636 | Legenda automática do YouTube (pt-orig) |
 | [2 Pedro](68-2-pedro.md) | Bíblia King James. Áudio | 13:15 | 1.589 | Legenda automática do YouTube (pt-orig) |
-| 1 João | Bíblia King James, Áudio | 19:18 | na fila | |
+| [1 João](69-1-joao.md) | Bíblia King James. Áudio | 19:18 | 2.505 | Legenda automática do YouTube (pt-orig) |
 | 2 João | Bíblia King James, Áudio | 02:40 | na fila | |
 | 3 João | Bíblia King James, Áudio | 02:50 | na fila | |
 | Judas | Bíblia King James, Áudio | 05:26 | na fila | |

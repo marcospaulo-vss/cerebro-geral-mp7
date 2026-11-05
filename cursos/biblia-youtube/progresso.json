@@ -312,7 +312,8 @@
   459,
   460,
   461,
-  462
+  462,
+  463
  ],
  "historico": [
   {
@@ -4625,6 +4626,20 @@
    "bytes_texto": 11001,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/68-2-pedro.md",
+   "commit": "2b16964f"
+  },
+  {
+   "id": 463,
+   "tag": "[BIB-0463]",
+   "titulo": "1 João — BKJ",
+   "fim": "2026-11-05 17:58:04",
+   "segundos": 4.2,
+   "videos": 1,
+   "palavras": 2505,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15155,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/69-1-joao.md",
    "commit": ""
   }
  ],
@@ -4651,13 +4666,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 462,
-  "tag": "[BIB-0462]",
-  "titulo": "2 Pedro — BKJ",
+  "msg_id": 463,
+  "tag": "[BIB-0463]",
+  "titulo": "1 João — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:57:45",
+  "inicio": "2026-11-05 17:58:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
