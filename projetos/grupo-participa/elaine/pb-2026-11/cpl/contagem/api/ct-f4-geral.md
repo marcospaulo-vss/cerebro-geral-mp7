@@ -4,22 +4,22 @@ canal: API
 fase: CONTAGEM
 codigo: CT-F4-GERAL
 atualizado: 2026-11-05
-status: revisão
+status: agendado
 ---
 
-# CT-F4-GERAL · a definir · Faltam 4 dias → grupo GERAL · recuperação
+# CT-F4-GERAL · 18h15 e 20h30 · Faltam 4 dias → grupo GERAL · recuperação
 
 | | |
 |---|---|
 | Dia | quinta, 05/11 · CONTAGEM |
-| Hora | a definir |
+| Hora | 18h15 (metade A) e 20h30 (metade B) |
 | Canal | API |
 | Template | `pb_2026_11_rec_f4_geral` |
 | Público | fora do grupo GERAL |
 | Por que a pessoa age | não ficar de fora das noites que falam da sua família |
 | Botão / link | https://o.patrimoniobrasil.com.br/grupo-geral-0511 |
 | Arte | `pb_cont_4_ig.jpg` |
-| Status | revisão |
+| Status | agendado |
 
 > {{1}}, faltam 4 dias para o Seminário Patrimônio Brasil: 09, 10 e 11/11, sempre às 19h30 (horário de Brasília).
 >
@@ -30,8 +30,8 @@ status: revisão
 > *Entre agora no grupo* pelo botão abaixo ou pelo link:
 > https://o.patrimoniobrasil.com.br/grupo-geral-0511
 >
-> *Para parar de receber, aperte Sair*
+> *Para parar mensagens, digite SAIR.*
 >
-> [Entrar no grupo agora] [Sair]
+> [Entrar no grupo agora]
 
-Se a Meta classificar como Marketing: tirar o parágrafo do meio e reenviar, mantendo a ação no final.
+Aprovado como Utilidade pela Meta em 05/11.

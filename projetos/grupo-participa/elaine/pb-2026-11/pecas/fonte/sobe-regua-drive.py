@@ -96,10 +96,11 @@ for p in pecas:
         partes = partes[:k] + bl + partes[k:]
     html = f'<html><head><meta charset="utf-8"></head><body>{aviso}' + ''.join(partes) + '</body></html>'
     f = os.path.join(tmp, p['codigo'] + '.html'); open(f, 'w').write(ent(html))
-    r = ponte('doc_html', pasta(p['fase'], p['canal']), p['titulo'].replace('/', '-').replace('`', ''), f, '--substituir')
+    r = ponte('doc_html', pasta(p['fase'], p['canal']), p['titulo'].replace('/', '-').replace('`', ''), f)
     ids[p['codigo']] = r['id']; print(p['codigo'], r['id'], flush=True)
     open(arq, 'w').write(''.join(f'{c}\t{i}\n' for c, i in sorted(ids.items())))
 
+if so: sys.exit()  # subida parcial não refaz a régua: o link dela está em outros lugares
 # documento-índice: a régua completa (temas + grade), com o link de cada doc
 md = open(os.path.join(raiz, 'planos', 'regua-completa.md')).read().split('---\n', 2)[2]
 linhas = []

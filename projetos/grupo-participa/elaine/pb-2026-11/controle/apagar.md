@@ -50,3 +50,4 @@ Os docs de peças já enviadas ficam em `01 · Já enviado`, com o texto que sai
 **05/11, 15h40 (copies refeitas):** em `APAGAR / 05-11 · régua antiga, ponte e e-mails / 05-11 · copies antes da reescrita` (1MbLOGUnmMA2giJmHl7dKOFE3D29NgAXi): as pastas 02 a 09 da versão anterior e a régua anterior. Não apagadas, para o Marcos Paulo conferir e excluir.
 
 **05/11, 16h45 (documentos com prévia):** em `APAGAR / 05-11 · régua antiga, ponte e e-mails / 05-11 · copies sem prévia` (1yvBjJKx3CN1eLEJyc3PH5LkDxl2Axg3b): as pastas 02 a 09 sem prévia e a régua anterior. Não apagadas, para o Marcos Paulo conferir e excluir.
+No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos templates aprovados.
