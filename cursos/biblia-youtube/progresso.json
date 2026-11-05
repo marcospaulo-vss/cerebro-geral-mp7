@@ -478,7 +478,8 @@
   890,
   891,
   892,
-  893
+  893,
+  894
  ],
  "historico": [
   {
@@ -7115,6 +7116,20 @@
    "bytes_texto": 10986,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/36-joel.md",
+   "commit": "69d76475"
+  },
+  {
+   "id": 894,
+   "tag": "[BIB-0894]",
+   "titulo": "Amós — RVR1960",
+   "fim": "2026-11-05 18:43:38",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 3605,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 21676,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/37-amos.md",
    "commit": ""
   }
  ],
@@ -7141,13 +7156,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 893,
-  "tag": "[BIB-0893]",
-  "titulo": "Joel — RVR1960",
+  "msg_id": 894,
+  "tag": "[BIB-0894]",
+  "titulo": "Amós — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:43:17",
+  "inicio": "2026-11-05 18:43:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
