@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Jeremias](30-jeremias.md) | Evangelho Eterno | 5:01:47 | 33.799 | Legenda automática do YouTube (pt-orig) |
 | [Lamentações](31-lamentacoes.md) | Evangelho Eterno | 25:32 | 2.931 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Wesley Moura | 3:56:42 | na fila | |
-| Daniel | Evangelho Eterno | 1:19:51 | na fila | |
+| [Daniel](34-daniel.md) | Evangelho Eterno | 1:19:51 | 9.611 | Legenda automática do YouTube (pt-orig) |
 | Oseias | Evangelho Eterno | 41:35 | na fila | |
 | Joel | Wesley Moura | 13:35 | na fila | |
 | Amós | Wesley Moura | 27:48 | na fila | |
