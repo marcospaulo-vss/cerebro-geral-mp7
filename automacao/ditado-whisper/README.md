@@ -5,7 +5,7 @@ atualizado: 2026-11-05
 
 # Ditado local com Whisper
 
-Uma tecla só, a **⌥ (Option) da esquerda**, no jeito do Wispr Flow. O texto é colado onde o cursor está, em qualquer app. Roda todo no Mac, sem custo e sem nuvem.
+Uma tecla para ditar, a **⌥ (Option) da esquerda**, no jeito do Wispr Flow. O texto é colado onde o cursor está, em qualquer app. O áudio é transcrito no Mac. O texto só sai dele se a IA estiver ativada (veja abaixo).
 
 | Gesto | O que faz |
 |---|---|
@@ -14,6 +14,7 @@ Uma tecla só, a **⌥ (Option) da esquerda**, no jeito do Wispr Flow. O texto �
 | Um toque só | Nada (descarta) |
 | Esc | Cancela a gravação sem colar |
 | Outra tecla junto | Cancela (era atalho, não ditado) |
+| Selecionar um texto e segurar a **⌥ direita** | Comando de voz: diga o que mudar ("deixa mais curto"); o resultado substitui a seleção |
 
 A tecla é a ⌥ esquerda (escolha do Marcos; o Wispr Flow usa a Fn). Atalhos com ⌥ continuam funcionando: apertar outra tecla junto cancela o ditado. Para trocar, mude `TECLA` no topo do `ditado.lua` (`"optdireito"` ou `"fn"`).
 
@@ -28,7 +29,22 @@ O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último di
 - `dicionario.txt`: termos que ele deve reconhecer e trocas fixas (`ZebHawk => webhook`).
 - `atalhos.txt`: frase falada que vira um texto pronto (`atalho assinatura => Abraço,\nMarcos Paulo`).
 - Dizer "nova linha" ou "novo parágrafo" quebra o texto. "Hum" e "ahn" saem sozinhos.
-- Depois de editar: menu 🎙 > Recarregar.
+- Depois de editar: menu 🎙 > Recarregar. Vale também para `estilos.txt`.
+
+## Limpeza com IA e comando de voz
+
+Usam o Claude Haiku 5.5 (`claude-haiku-5-5`). A chave da API fica em `~/.config/anthropic/api_key`, fora do repositório.
+
+**Para ativar:** copie a chave da API e clique em menu 🎙 > Ativar a IA. O ditado salva a chave, limpa a área de transferência e testa.
+
+- **Limpeza:** tira a parte que você corrigiu ("otimizar não, melhorar" vira "melhorar"), hesitações e frases recomeçadas. Ditados com menos de 4 palavras não passam pela IA.
+- **Tom por app:** `estilos.txt` define como o texto sai no WhatsApp, Slack, e-mail e nos apps de código.
+- **Comando de voz:** edita o texto selecionado. Se falhar, o texto fica como estava.
+- **Se a IA falhar ou demorar:** cola o texto do Whisper e avisa na barra. A limpeza espera de 5 a 30 s, conforme o tamanho do texto.
+- **Se a resposta fugir do tamanho do ditado:** ela é descartada, porque a IA pode ter respondido em vez de revisar.
+- **Para desfazer:** menu 🎙 > Colar o último sem a edição da IA. O histórico guarda as duas versões.
+- **Privacidade:** com a IA ligada, o texto ditado vai para a API da Anthropic, inclusive nomes e conversas de lead. Para ficar 100% local, desmarque Limpeza com IA no menu. O comando de voz sempre usa a API, porque não existe sem IA.
+- **Custo:** o menu mostra os pedidos e o gasto estimado do dia, a US$ 0,10 por milhão de tokens de entrada e US$ 0,50 de saída (preço de 06/10/2026).
 
 ## Como funciona
 
@@ -36,7 +52,7 @@ O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último di
 2. O `ffmpeg` grava o microfone em 16 kHz mono num arquivo PCM, que pode ser lido enquanto grava.
 3. O `whisper-server` deixa o modelo `~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin` na memória (cerca de 680 MB) e sai dela depois de 30 min sem ditar. Se ele falhar, o final cai no `whisper-cli`.
 4. A cada 15 s de fala o trecho é fechado numa pausa e transcrito. Ao soltar a tecla, só falta o último trecho, por isso ditado longo não demora mais que ditado curto.
-5. O texto é ajustado, colado com ⌘V e a área de transferência anterior volta em seguida.
+5. O texto é ajustado, passa pela limpeza com IA se ela estiver ligada, é colado com ⌘V e a área de transferência anterior volta em seguida.
 6. Cada ditado entra no histórico, um arquivo por dia em `~/Documents/ditado-historico/AAAA-MM-DD.md` (hora, app e texto). Fica fora do repositório porque os ditados têm nomes e conversas de lead. O log técnico (`$TMPDIR/ditado-whisper.log`) mostra o tempo de cada pedido e some quando o Mac reinicia.
 
 Medido neste M1 em 05/11/2026 com o motor na memória: cada pedido leva de 2,2 a 2,8 s, qualquer que seja o tamanho do trecho (antes, 4,3 s para 12 s de fala e 5 s para 30 s). Reduzir o `audio-ctx` acelerou áudio de 4 s, mas piorou muito o de 15 s (de 2,5 s para 6,4 s), então ficou o padrão.
@@ -56,5 +72,6 @@ No topo de `ditado.lua`: tecla (`TECLA`), tempos dos gestos, idioma, tamanho do 
 
 - Nada acontece: falta Acessibilidade ou o Hammerspoon não está aberto.
 - "Não ouvi nada" sempre, ou a barra avisa que o microfone não abriu: falta permissão de Microfone.
-- A tecla dispara junto com outro app: trocar `TECLA` no topo do `ditado.lua`.
+- A barra avisa "Colado sem IA": o motivo aparece nela e no menu 🎙. Chave recusada: copie outra e use Trocar a chave da IA.
+- A tecla dispara junto com outro app: trocar `TECLA` ou `TECLA_COMANDO` no topo do `ditado.lua`.
 - Silêncio pode virar uma palavra inventada ("Obrigado."): o Whisper alucina sem fala; acrescentar a frase em `ALUCINACOES` se repetir.

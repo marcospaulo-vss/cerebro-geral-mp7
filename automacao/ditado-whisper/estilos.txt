@@ -1,0 +1,10 @@
+# Tom da limpeza com IA em cada app. Formato: nome do app ou título da janela => como o texto deve sair.
+# Vale a primeira linha que combinar, de cima para baixo. Sem combinar, fica o tom neutro.
+# Depois de editar: menu 🎙 > Recarregar.
+WhatsApp => Conversa de WhatsApp: informal e direto, frases curtas, sem ponto final na última frase.
+Slack => Mensagem de trabalho: direta e cordial, sem formalidade.
+Gmail => E-mail: frases completas e tom profissional, sem inventar saudação nem assinatura.
+Mail => E-mail: frases completas e tom profissional, sem inventar saudação nem assinatura.
+Orca => Pedido técnico para um assistente de código: mantenha nomes de arquivo, comandos e termos em inglês como foram ditos.
+Terminal => Pedido técnico para um assistente de código: mantenha nomes de arquivo, comandos e termos em inglês como foram ditos.
+Code => Pedido técnico para um assistente de código: mantenha nomes de arquivo, comandos e termos em inglês como foram ditos.
