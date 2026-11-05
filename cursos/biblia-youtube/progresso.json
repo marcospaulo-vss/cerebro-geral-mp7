@@ -145,7 +145,8 @@
   280,
   281,
   282,
-  283
+  283,
+  284
  ],
  "historico": [
   {
@@ -2120,6 +2121,20 @@
    "bytes_texto": 116729,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/13-1-cronicas.md",
+   "commit": "1702fec"
+  },
+  {
+   "id": 284,
+   "tag": "[BIB-0284]",
+   "titulo": "2 Crônicas — NTLH",
+   "fim": "2026-11-05 17:04:52",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 25392,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 147025,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -2134,13 +2149,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 283,
-  "tag": "[BIB-0283]",
-  "titulo": "1 Crônicas — NTLH",
+  "msg_id": 284,
+  "tag": "[BIB-0284]",
+  "titulo": "2 Crônicas — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:04:31",
+  "inicio": "2026-11-05 17:04:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
