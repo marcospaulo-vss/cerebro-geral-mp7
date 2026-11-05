@@ -666,7 +666,8 @@
   349,
   350,
   351,
-  352
+  352,
+  353
  ],
  "historico": [
   {
@@ -9936,6 +9937,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/19-ester.md",
    "commit": ""
+  },
+  {
+   "id": 353,
+   "tag": "[BIB-0353]",
+   "titulo": "Jó — NVT",
+   "fim": "2026-11-05 20:24:33",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 15253,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 91602,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/22-jo.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9994,13 +10009,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 352,
-  "tag": "[BIB-0352]",
-  "titulo": "Ester — NVT",
+  "msg_id": 353,
+  "tag": "[BIB-0353]",
+  "titulo": "Jó — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:24:13",
+  "inicio": "2026-11-05 20:24:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
