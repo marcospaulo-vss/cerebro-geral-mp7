@@ -64,7 +64,7 @@ atualizado: 2026-11-05
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Holy Bible and Christianity | 06:39 | 1.025 | Legenda automática do YouTube (pt-orig) |
 | [1 Timóteo](61-1-timoteo.md) | Holy Bible and Christianity | 15:08 | 2.273 | Legenda automática do YouTube (pt-orig) |
 | [2 Timóteo](62-2-timoteo.md) | Holy Bible and Christianity | 11:08 | 1.569 | Legenda automática do YouTube (pt-orig) |
-| Tito | Holy Bible and Christianity | 07:01 | na fila | |
+| [Tito](63-tito.md) | Holy Bible and Christianity | 07:01 | 931 | Legenda automática do YouTube (pt-orig) |
 | Filemom | Holy Bible and Christianity | 02:54 | na fila | |
 | Hebreus | Holy Bible and Christianity | 45:05 | na fila | |
 | Tiago | Holy Bible and Christianity | 15:22 | na fila | |
