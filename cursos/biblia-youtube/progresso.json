@@ -143,7 +143,8 @@
   278,
   279,
   280,
-  281
+  281,
+  282
  ],
  "historico": [
   {
@@ -2090,6 +2091,20 @@
    "bytes_texto": 128053,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/11-1-reis.md",
+   "commit": "bf8509c"
+  },
+  {
+   "id": 282,
+   "tag": "[BIB-0282]",
+   "titulo": "2 Reis — NTLH",
+   "fim": "2026-11-05 17:04:20",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 21892,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 124062,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -2104,13 +2119,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 281,
-  "tag": "[BIB-0281]",
-  "titulo": "1 Reis — NTLH",
+  "msg_id": 282,
+  "tag": "[BIB-0282]",
+  "titulo": "2 Reis — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:03:59",
+  "inicio": "2026-11-05 17:04:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

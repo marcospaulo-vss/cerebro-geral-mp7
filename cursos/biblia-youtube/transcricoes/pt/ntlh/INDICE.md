@@ -20,7 +20,7 @@ atualizado: 2026-11-05
 | [1 Samuel](09-1-samuel.md) | Nova Jerusalém | 2:45:40 | 22.657 | Legenda automática do YouTube (pt-orig) |
 | [2 Samuel](10-2-samuel.md) | Nova Jerusalém | 2:12:42 | 18.859 | Legenda automática do YouTube (pt-orig) |
 | [1 Reis](11-1-reis.md) | Nova Jerusalém | 2:41:35 | 22.768 | Legenda automática do YouTube (pt-orig) |
-| 2 Reis | Nova Jerusalém | 2:37:31 | na fila | |
+| [2 Reis](12-2-reis.md) | Nova Jerusalém | 2:37:31 | 21.892 | Legenda automática do YouTube (pt-orig) |
 | 1 Crônicas | Nova Jerusalém | 2:38:10 | na fila | |
 | 2 Crônicas | Nova Jerusalém | 3:05:16 | na fila | |
 | Esdras | Nova Jerusalém | 53:50 | na fila | |
