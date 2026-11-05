@@ -167,7 +167,8 @@
   303,
   304,
   305,
-  306
+  306,
+  307
  ],
  "historico": [
   {
@@ -2450,6 +2451,20 @@
    "bytes_texto": 10150,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/43-sofonias.md",
+   "commit": "070c87a8"
+  },
+  {
+   "id": 307,
+   "tag": "[BIB-0307]",
+   "titulo": "Ageu — NTLH",
+   "fim": "2026-11-05 17:11:09",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 1137,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7055,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/44-ageu.md",
    "commit": ""
   }
  ],
@@ -2465,13 +2480,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 306,
-  "tag": "[BIB-0306]",
-  "titulo": "Sofonias — NTLH",
+  "msg_id": 307,
+  "tag": "[BIB-0307]",
+  "titulo": "Ageu — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:10:48",
+  "inicio": "2026-11-05 17:11:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
