@@ -399,7 +399,8 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "historico": [
   {
@@ -5930,6 +5931,20 @@
    "bytes_texto": 54937,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/16-neemias.md",
+   "commit": "23323428"
+  },
+  {
+   "id": 17,
+   "tag": "[BIB-0017]",
+   "titulo": "Ester — NVI",
+   "fim": "2026-11-05 18:22:35",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 4870,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 29021,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/19-ester.md",
    "commit": ""
   }
  ],
@@ -5956,13 +5971,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 16,
-  "tag": "[BIB-0016]",
-  "titulo": "Neemias — NVI",
+  "msg_id": 17,
+  "tag": "[BIB-0017]",
+  "titulo": "Ester — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:22:15",
+  "inicio": "2026-11-05 18:22:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
