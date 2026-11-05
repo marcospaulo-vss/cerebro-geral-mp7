@@ -151,7 +151,8 @@
   286,
   287,
   288,
-  289
+  289,
+  290
  ],
  "historico": [
   {
@@ -2210,6 +2211,20 @@
    "bytes_texto": 249244,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/23-salmos.md",
+   "commit": "6432aa1"
+  },
+  {
+   "id": 290,
+   "tag": "[BIB-0290]",
+   "titulo": "Provérbios — NTLH",
+   "fim": "2026-11-05 17:06:30",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 14505,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 85022,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/24-proverbios.md",
    "commit": ""
   }
  ],
@@ -2224,13 +2239,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 289,
-  "tag": "[BIB-0289]",
-  "titulo": "Salmos — NTLH",
+  "msg_id": 290,
+  "tag": "[BIB-0290]",
+  "titulo": "Provérbios — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:06:08",
+  "inicio": "2026-11-05 17:06:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

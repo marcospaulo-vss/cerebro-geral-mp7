@@ -28,7 +28,7 @@ atualizado: 2026-11-05
 | [Ester](19-ester.md) | Nova Jerusalém | 37:29 | 5.400 | Legenda automática do YouTube (pt-orig) |
 | [Jó](22-jo.md) | Nova Jerusalém | 2:15:30 | 18.371 | Legenda automática do YouTube (pt-orig) |
 | [Salmos](23-salmos.md) | Nova Jerusalém | 5:36:48 | 44.402 | Legenda automática do YouTube (pt-orig) |
-| Provérbios | Nova Jerusalém | 1:50:15 | na fila | |
+| [Provérbios](24-proverbios.md) | Nova Jerusalém | 1:50:15 | 14.505 | Legenda automática do YouTube (pt-orig) |
 | Eclesiastes | Nova Jerusalém | 39:09 | na fila | |
 | Cânticos | Nova Jerusalém | 21:23 | na fila | |
 | Isaías | Nova Jerusalém | 4:35:46 | na fila | |
