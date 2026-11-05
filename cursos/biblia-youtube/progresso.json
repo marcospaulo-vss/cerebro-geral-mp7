@@ -64,7 +64,8 @@
   857,
   858,
   859,
-  860
+  860,
+  861
  ],
  "historico": [
   {
@@ -905,6 +906,20 @@
    "bytes_texto": 13772,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/69-1-joao.md",
+   "commit": "9d42ea5"
+  },
+  {
+   "id": 861,
+   "tag": "[BIB-0861]",
+   "titulo": "2 João — NIV",
+   "fim": "2026-11-05 16:39:50",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 301,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 2224,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/70-2-joao.md",
    "commit": ""
   }
  ],
@@ -918,13 +933,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 860,
-  "tag": "[BIB-0860]",
-  "titulo": "1 João — NIV",
+  "msg_id": 861,
+  "tag": "[BIB-0861]",
+  "titulo": "2 João — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:39:28",
+  "inicio": "2026-11-05 16:39:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
