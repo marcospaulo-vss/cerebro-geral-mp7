@@ -255,7 +255,8 @@
   260,
   261,
   262,
-  263
+  263,
+  264
  ],
  "historico": [
   {
@@ -3770,6 +3771,20 @@
    "bytes_texto": 13017,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/66-tiago.md",
+   "commit": "529a9b42"
+  },
+  {
+   "id": 264,
+   "tag": "[BIB-0264]",
+   "titulo": "1 Pedro — ACF",
+   "fim": "2026-11-05 17:39:29",
+   "segundos": 15.8,
+   "videos": 1,
+   "palavras": 2185,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 14001,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -3785,13 +3800,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 263,
-  "tag": "[BIB-0263]",
-  "titulo": "Tiago — ACF",
+  "msg_id": 264,
+  "tag": "[BIB-0264]",
+  "titulo": "1 Pedro — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:38:35",
+  "inicio": "2026-11-05 17:39:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

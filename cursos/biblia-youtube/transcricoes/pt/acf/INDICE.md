@@ -68,7 +68,7 @@ atualizado: 2026-11-05
 | [Filemom](64-filemom.md) | The Audio Power | 03:00 | 415 | Legenda automática do YouTube (pt-orig) |
 | [Hebreus](65-hebreus.md) | The Audio Power | 45:46 | 6.166 | Legenda automática do YouTube (pt-orig) |
 | [Tiago](66-tiago.md) | The Audio Power | 15:54 | 2.133 | Legenda automática do YouTube (pt-orig) |
-| 1 Pedro | The Audio Power | 17:11 | na fila | |
+| [1 Pedro](67-1-pedro.md) | The Audio Power | 17:11 | 2.185 | Legenda automática do YouTube (pt-orig) |
 | 2 Pedro | The Audio Power | 10:19 | na fila | |
 | 1 João | The Audio Power | 15:24 | na fila | |
 | 2 João | The Audio Power | 01:58 | na fila | |
