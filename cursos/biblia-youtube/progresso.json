@@ -432,7 +432,8 @@
   46,
   47,
   48,
-  49
+  49,
+  50
  ],
  "historico": [
   {
@@ -6425,6 +6426,20 @@
    "bytes_texto": 17406,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/56-efesios.md",
+   "commit": "edc286ed"
+  },
+  {
+   "id": 50,
+   "tag": "[BIB-0050]",
+   "titulo": "Filipenses — NVI",
+   "fim": "2026-11-05 18:31:25",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2119,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13331,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -6451,13 +6466,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 49,
-  "tag": "[BIB-0049]",
-  "titulo": "Efésios — NVI",
+  "msg_id": 50,
+  "tag": "[BIB-0050]",
+  "titulo": "Filipenses — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:31:05",
+  "inicio": "2026-11-05 18:31:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
