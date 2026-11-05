@@ -28,7 +28,8 @@
   820,
   821,
   822,
-  823
+  823,
+  824
  ],
  "historico": [
   {
@@ -365,6 +366,20 @@
    "bytes_texto": 214524,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/30-jeremias.md",
+   "commit": "fd7c3fe"
+  },
+  {
+   "id": 824,
+   "tag": "[BIB-0824]",
+   "titulo": "Lamentações — NIV",
+   "fim": "2026-11-05 16:29:47",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 3198,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 18129,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -376,13 +391,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 823,
-  "tag": "[BIB-0823]",
-  "titulo": "Jeremias — NIV",
+  "msg_id": 824,
+  "tag": "[BIB-0824]",
+  "titulo": "Lamentações — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:29:26",
+  "inicio": "2026-11-05 16:29:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
