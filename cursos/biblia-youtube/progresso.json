@@ -81,7 +81,8 @@
   679,
   680,
   681,
-  682
+  682,
+  683
  ],
  "historico": [
   {
@@ -1160,6 +1161,20 @@
    "bytes_texto": 138282,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/14-2-cronicas.md",
+   "commit": "d742b21"
+  },
+  {
+   "id": 683,
+   "tag": "[BIB-0683]",
+   "titulo": "Esdras — NKJV",
+   "fim": "2026-11-05 16:44:39",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 6991,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 38653,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/15-esdras.md",
    "commit": ""
   }
  ],
@@ -1174,13 +1189,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 682,
-  "tag": "[BIB-0682]",
-  "titulo": "2 Crônicas — NKJV",
+  "msg_id": 683,
+  "tag": "[BIB-0683]",
+  "titulo": "Esdras — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:44:18",
+  "inicio": "2026-11-05 16:44:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
