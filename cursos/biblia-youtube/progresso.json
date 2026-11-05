@@ -243,7 +243,8 @@
   248,
   249,
   250,
-  251
+  251,
+  252
  ],
  "historico": [
   {
@@ -3590,6 +3591,20 @@
    "bytes_texto": 32944,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/54-2-corintios.md",
+   "commit": "4d4ae505"
+  },
+  {
+   "id": 252,
+   "tag": "[BIB-0252]",
+   "titulo": "Gálatas — ACF",
+   "fim": "2026-11-05 17:33:58",
+   "segundos": 14.7,
+   "videos": 1,
+   "palavras": 2778,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17018,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/55-galatas.md",
    "commit": ""
   }
  ],
@@ -3605,13 +3620,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 251,
-  "tag": "[BIB-0251]",
-  "titulo": "2 Coríntios — ACF",
+  "msg_id": 252,
+  "tag": "[BIB-0252]",
+  "titulo": "Gálatas — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:33:20",
+  "inicio": "2026-11-05 17:33:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
