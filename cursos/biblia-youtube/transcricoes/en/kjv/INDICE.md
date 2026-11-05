@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | Audio Bible Channel | 4:36:24 | 43.927 | Legenda automática do YouTube (en-orig) |
 | [Provérbios](24-proverbios.md) | Audio Bible Channel | 1:34:53 | 15.109 | Legenda automática do YouTube (en-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Audio Bible Channel | 33:15 | 5.598 | Legenda automática do YouTube (en-orig) |
-| Cânticos | Audio Bible Channel | 16:23 | na fila | |
+| [Cânticos](26-cantares.md) | Audio Bible Channel | 16:23 | 2.676 | Legenda automática do YouTube (en-orig) |
 | Isaías | Audio Bible Channel | 2:30:37 | na fila | |
 | Jeremias | Audio Bible Channel | 4:40:36 | na fila | |
 | Lamentações | Audio Bible Channel | 25:44 | na fila | |
