@@ -43,7 +43,8 @@
   836,
   837,
   838,
-  839
+  839,
+  840
  ],
  "historico": [
   {
@@ -590,6 +591,20 @@
    "bytes_texto": 122461,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/47-mateus.md",
+   "commit": "4c0becb"
+  },
+  {
+   "id": 840,
+   "tag": "[BIB-0840]",
+   "titulo": "Marcos — NIV",
+   "fim": "2026-11-05 16:34:07",
+   "segundos": 7.7,
+   "videos": 1,
+   "palavras": 14641,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 79358,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/48-marcos.md",
    "commit": ""
   }
  ],
@@ -603,13 +618,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 839,
-  "tag": "[BIB-0839]",
-  "titulo": "Mateus — NIV",
+  "msg_id": 840,
+  "tag": "[BIB-0840]",
+  "titulo": "Marcos — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:33:41",
+  "inicio": "2026-11-05 16:34:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
