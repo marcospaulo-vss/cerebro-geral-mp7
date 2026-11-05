@@ -51,7 +51,7 @@ atualizado: 2026-11-05
 | [Mateus](47-mateus.md) | Bíblia King James. Áudio | 2:57:47 | 22.366 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Bíblia King James. Áudio | 1:55:11 | 14.538 | Legenda automática do YouTube (pt-orig) |
 | [Lucas](49-lucas.md) | Bíblia King James. Áudio | 3:07:42 | 25.646 | Legenda automática do YouTube (pt-orig) |
-| João | Bíblia King James, Áudio | 2:13:38 | na fila | |
+| [João](50-joao.md) | Bíblia King James. Áudio | 2:13:38 | 17.959 | Legenda automática do YouTube (pt-orig) |
 | Atos | Bíblia King James, Áudio | 3:03:33 | na fila | |
 | Romanos | Bíblia King James, Áudio | 1:22:51 | na fila | |
 | 1 Coríntios | Bíblia King James, Áudio | 1:22:30 | na fila | |
