@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | Nova Jerusalém | 18:26 | 2.529 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | Nova Jerusalém | 21:49 | 2.968 | Legenda automática do YouTube (pt-orig) |
 | [2 Pedro](68-2-pedro.md) | Nova Jerusalém | 13:38 | 1.787 | Legenda automática do YouTube (pt-orig) |
-| 1 João | Nova Jerusalém | 19:09 | na fila | |
+| [1 João](69-1-joao.md) | Nova Jerusalém | 19:09 | 2.734 | Legenda automática do YouTube (pt-orig) |
 | 3 João | Nova Jerusalém | 02:32 | na fila | |
 | Judas | Nova Jerusalém | 06:09 | na fila | |
 | Apocalipse | Nova Jerusalém | 1:29:11 | na fila | |
