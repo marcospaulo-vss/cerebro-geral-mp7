@@ -108,7 +108,8 @@
   706,
   707,
   708,
-  709
+  709,
+  710
  ],
  "historico": [
   {
@@ -1565,6 +1566,20 @@
    "bytes_texto": 129005,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/49-lucas.md",
+   "commit": "65cfc98"
+  },
+  {
+   "id": 710,
+   "tag": "[BIB-0710]",
+   "titulo": "João — NKJV",
+   "fim": "2026-11-05 16:54:30",
+   "segundos": 7.2,
+   "videos": 1,
+   "palavras": 18164,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 96407,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/50-joao.md",
    "commit": ""
   }
  ],
@@ -1579,13 +1594,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 709,
-  "tag": "[BIB-0709]",
-  "titulo": "Lucas — NKJV",
+  "msg_id": 710,
+  "tag": "[BIB-0710]",
+  "titulo": "João — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:54:02",
+  "inicio": "2026-11-05 16:54:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
