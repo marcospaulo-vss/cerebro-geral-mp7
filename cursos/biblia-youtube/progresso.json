@@ -387,7 +387,8 @@
   1,
   2,
   3,
-  4
+  4,
+  5
  ],
  "historico": [
   {
@@ -5750,6 +5751,20 @@
    "bytes_texto": 154508,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/04-numeros.md",
+   "commit": "75b1aa8c"
+  },
+  {
+   "id": 5,
+   "tag": "[BIB-0005]",
+   "titulo": "Deuteronômio — NVI",
+   "fim": "2026-11-05 18:19:18",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 24002,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 138340,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -5776,13 +5791,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 4,
-  "tag": "[BIB-0004]",
-  "titulo": "Números — NVI",
+  "msg_id": 5,
+  "tag": "[BIB-0005]",
+  "titulo": "Deuteronômio — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:18:58",
+  "inicio": "2026-11-05 18:19:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
