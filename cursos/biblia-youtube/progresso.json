@@ -154,7 +154,8 @@
   289,
   290,
   291,
-  292
+  292,
+  293
  ],
  "historico": [
   {
@@ -2255,6 +2256,20 @@
    "bytes_texto": 16597,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/26-cantares.md",
+   "commit": "4bc21d4"
+  },
+  {
+   "id": 293,
+   "tag": "[BIB-0293]",
+   "titulo": "Isaías — NTLH",
+   "fim": "2026-11-05 17:07:22",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 36886,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 213234,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/29-isaias.md",
    "commit": ""
   }
  ],
@@ -2269,13 +2284,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 292,
-  "tag": "[BIB-0292]",
-  "titulo": "Cânticos — NTLH",
+  "msg_id": 293,
+  "tag": "[BIB-0293]",
+  "titulo": "Isaías — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:06:59",
+  "inicio": "2026-11-05 17:07:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
