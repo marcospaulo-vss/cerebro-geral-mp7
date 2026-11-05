@@ -114,7 +114,8 @@
   712,
   713,
   714,
-  715
+  715,
+  716
  ],
  "historico": [
   {
@@ -1655,6 +1656,20 @@
    "bytes_texto": 17223,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/55-galatas.md",
+   "commit": "012599b"
+  },
+  {
+   "id": 716,
+   "tag": "[BIB-0716]",
+   "titulo": "Efésios — NKJV",
+   "fim": "2026-11-05 16:56:11",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 3038,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 17214,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/56-efesios.md",
    "commit": ""
   }
  ],
@@ -1669,13 +1684,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 715,
-  "tag": "[BIB-0715]",
-  "titulo": "Gálatas — NKJV",
+  "msg_id": 716,
+  "tag": "[BIB-0716]",
+  "titulo": "Efésios — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:55:49",
+  "inicio": "2026-11-05 16:56:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
