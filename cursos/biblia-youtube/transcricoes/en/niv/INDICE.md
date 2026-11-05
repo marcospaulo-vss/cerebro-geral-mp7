@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | Fruit Tree | 5:16:26 | 40.192 | Legenda automática do YouTube (en-orig) |
 | [Provérbios](24-proverbios.md) | Fruit Tree | 1:50:40 | 14.321 | Legenda automática do YouTube (en-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Fruit Tree | 36:41 | 5.067 | Legenda automática do YouTube (en-orig) |
-| Cânticos | Fruit Tree | 21:40 | na fila | |
+| [Cânticos](26-cantares.md) | Fruit Tree | 21:40 | 2.614 | Legenda automática do YouTube (en-orig) |
 | Isaías | Fruit Tree | 4:12:53 | na fila | |
 | Jeremias | Fruit Tree | 4:19:38 | na fila | |
 | Lamentações | Fruit Tree | 23:56 | na fila | |

@@ -25,7 +25,8 @@
   817,
   818,
   819,
-  820
+  820,
+  821
  ],
  "historico": [
   {
@@ -320,6 +321,20 @@
    "bytes_texto": 28325,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/25-eclesiastes.md",
+   "commit": "8973b93"
+  },
+  {
+   "id": 821,
+   "tag": "[BIB-0821]",
+   "titulo": "Cânticos — NIV",
+   "fim": "2026-11-05 16:28:58",
+   "segundos": 5.8,
+   "videos": 1,
+   "palavras": 2614,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 15386,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/26-cantares.md",
    "commit": ""
   }
  ],
@@ -331,13 +346,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 820,
-  "tag": "[BIB-0820]",
-  "titulo": "Eclesiastes — NIV",
+  "msg_id": 821,
+  "tag": "[BIB-0821]",
+  "titulo": "Cânticos — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:28:26",
+  "inicio": "2026-11-05 16:28:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
