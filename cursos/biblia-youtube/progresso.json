@@ -310,7 +310,8 @@
   457,
   458,
   459,
-  460
+  460,
+  461
  ],
  "historico": [
   {
@@ -4595,6 +4596,20 @@
    "bytes_texto": 15923,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/66-tiago.md",
+   "commit": "4aee0062"
+  },
+  {
+   "id": 461,
+   "tag": "[BIB-0461]",
+   "titulo": "1 Pedro — BKJ",
+   "fim": "2026-11-05 17:57:33",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 2636,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17041,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -4621,13 +4636,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 460,
-  "tag": "[BIB-0460]",
-  "titulo": "Tiago — BKJ",
+  "msg_id": 461,
+  "tag": "[BIB-0461]",
+  "titulo": "1 Pedro — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:57:12",
+  "inicio": "2026-11-05 17:57:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
