@@ -52,7 +52,7 @@ atualizado: 2026-11-05
 | [Ageu](44-ageu.md) | Bíblia Católica Online | 07:41 | 973 | Legenda manual do YouTube (pt-BR) |
 | [Zacarias](45-zacarias.md) | Bíblia Católica Online | 39:01 | 5.273 | Legenda manual do YouTube (pt-BR) |
 | [Malaquias](46-malaquias.md) | Bíblia Católica Online | 12:07 | 1.642 | Legenda manual do YouTube (pt-BR) |
-| Mateus | Bíblia Católica Online | 2:21:05 | na fila | |
+| [Mateus](47-mateus.md) | Bíblia Católica Online | 2:21:05 | 19.692 | Legenda manual do YouTube (pt-BR) |
 | Marcos | Bíblia Católica Online | 1:27:52 | na fila | |
 | Lucas | Bíblia Católica Online | 2:29:37 | na fila | |
 | João | Bíblia Católica Online | 1:53:50 | na fila | |
