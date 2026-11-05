@@ -597,7 +597,8 @@
   937,
   938,
   939,
-  940
+  940,
+  941
  ],
  "historico": [
   {
@@ -8900,6 +8901,20 @@
    "bytes_texto": 104294,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/10-2-samuel.md",
+   "commit": "939f7ff1"
+  },
+  {
+   "id": 941,
+   "tag": "[BIB-0941]",
+   "titulo": "1 Reis — Cid Moreira",
+   "fim": "2026-11-05 19:44:30",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 22093,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 126529,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/11-1-reis.md",
    "commit": ""
   }
  ],
@@ -8955,13 +8970,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 940,
-  "tag": "[BIB-0940]",
-  "titulo": "2 Samuel — Cid Moreira",
+  "msg_id": 941,
+  "tag": "[BIB-0941]",
+  "titulo": "1 Reis — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:44:09",
+  "inicio": "2026-11-05 19:44:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
