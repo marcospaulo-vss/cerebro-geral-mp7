@@ -73,5 +73,5 @@ atualizado: 2026-11-05
 | [1 João](69-1-joao.md) | Bíblia King James. Áudio | 19:18 | 2.505 | Legenda automática do YouTube (pt-orig) |
 | [2 João](70-2-joao.md) | Bíblia King James. Áudio | 02:40 | 318 | Legenda automática do YouTube (pt-orig) |
 | [3 João](71-3-joao.md) | Bíblia King James. Áudio | 02:50 | 334 | Legenda automática do YouTube (pt-orig) |
-| Judas | Bíblia King James, Áudio | 05:26 | na fila | |
+| [Judas](72-judas.md) | Bíblia King James. Áudio | 05:26 | 689 | Legenda automática do YouTube (pt-orig) |
 | Apocalipse | Bíblia King James, Áudio | 1:26:19 | na fila | |
