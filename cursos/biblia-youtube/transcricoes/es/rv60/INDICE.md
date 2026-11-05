@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | [Jeremias](30-jeremias.md) | Canal Cristiano Colombia | 3:39:14 | 37.321 | Legenda automática do YouTube (es-orig) |
 | [Lamentações](31-lamentacoes.md) | Canal Cristiano Colombia | 18:43 | 2.955 | Legenda automática do YouTube (es-orig) |
 | [Ezequiel](33-ezequiel.md) | Canal Cristiano Colombia | 3:17:54 | 34.305 | Legenda automática do YouTube (es-orig) |
-| Daniel | Canal Cristiano Colombia | 59:19 | na fila | |
+| [Daniel](34-daniel.md) | Canal Cristiano Colombia | 59:19 | 10.594 | Legenda automática do YouTube (es-orig) |
 | Oseias | Canal Cristiano Colombia | 27:17 | na fila | |
 | Joel | Canal Cristiano Colombia | 10:24 | na fila | |
 | Amós | Canal Cristiano Colombia | 21:13 | na fila | |

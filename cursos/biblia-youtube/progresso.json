@@ -475,7 +475,8 @@
   887,
   888,
   889,
-  890
+  890,
+  891
  ],
  "historico": [
   {
@@ -7070,6 +7071,20 @@
    "bytes_texto": 198591,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/33-ezequiel.md",
+   "commit": "f46090db"
+  },
+  {
+   "id": 891,
+   "tag": "[BIB-0891]",
+   "titulo": "Daniel — RVR1960",
+   "fim": "2026-11-05 18:42:48",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 10594,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 61307,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/34-daniel.md",
    "commit": ""
   }
  ],
@@ -7096,13 +7111,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 890,
-  "tag": "[BIB-0890]",
-  "titulo": "Ezequiel — RVR1960",
+  "msg_id": 891,
+  "tag": "[BIB-0891]",
+  "titulo": "Daniel — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:42:27",
+  "inicio": "2026-11-05 18:42:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
