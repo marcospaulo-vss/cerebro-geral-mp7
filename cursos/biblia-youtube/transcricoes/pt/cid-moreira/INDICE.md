@@ -56,7 +56,7 @@ atualizado: 2026-11-05
 | [Romanos](52-romanos.md) | Holy Bible | 1:56:41 | 11.429 | Legenda automática do YouTube (pt-orig) |
 | [1 Coríntios](53-1-corintios.md) | Holy Bible | 1:48:49 | 10.918 | Legenda automática do YouTube (pt-orig) |
 | [2 Coríntios](54-2-corintios.md) | Holy Bible | 1:09:51 | 7.196 | Legenda automática do YouTube (pt-orig) |
-| Gálatas | Holy Bible | 39:22 | na fila | |
+| [Gálatas](55-galatas.md) | Holy Bible | 39:22 | 3.772 | Legenda automática do YouTube (pt-orig) |
 | Efésios | Holy Bible | 39:27 | na fila | |
 | Filipenses | Holy Bible | 27:03 | na fila | |
 | Colossenses | Holy Bible | 27:00 | na fila | |
