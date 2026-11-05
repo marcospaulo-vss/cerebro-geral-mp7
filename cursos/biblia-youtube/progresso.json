@@ -257,7 +257,8 @@
   262,
   263,
   264,
-  265
+  265,
+  266
  ],
  "historico": [
   {
@@ -3800,6 +3801,20 @@
    "bytes_texto": 5428,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/68-2-pedro.md",
+   "commit": "eed1ac9d"
+  },
+  {
+   "id": 266,
+   "tag": "[BIB-0266]",
+   "titulo": "1 João — ACF",
+   "fim": "2026-11-05 17:40:27",
+   "segundos": 8.8,
+   "videos": 1,
+   "palavras": 1508,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8960,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/69-1-joao.md",
    "commit": ""
   }
  ],
@@ -3815,13 +3830,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 265,
-  "tag": "[BIB-0265]",
-  "titulo": "2 Pedro — ACF",
+  "msg_id": 266,
+  "tag": "[BIB-0266]",
+  "titulo": "1 João — ACF",
   "modulo": "pt/acf",
   "submodulo": "The Audio Power",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:39:46",
+  "inicio": "2026-11-05 17:40:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | The Audio Power | 15:54 | 2.133 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | The Audio Power | 17:11 | 2.185 | Legenda automática do YouTube (pt-orig) |
 | [2 Pedro](68-2-pedro.md) | The Audio Power | 10:19 | 732 | Legenda automática do YouTube (pt-orig) |
-| 1 João | The Audio Power | 15:24 | na fila | |
+| [1 João](69-1-joao.md) | The Audio Power | 15:24 | 1.508 | Legenda automática do YouTube (pt-orig) |
 | 2 João | The Audio Power | 01:58 | na fila | |
 | 3 João | The Audio Power | 02:00 | na fila | |
 | Judas | The Audio Power | 04:27 | na fila | |
