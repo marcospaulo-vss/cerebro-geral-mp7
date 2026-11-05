@@ -48,7 +48,7 @@ atualizado: 2026-11-05
 | [Ageu](44-ageu.md) | Holy Bible and Christianity | 07:32 | 938 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Holy Bible and Christianity | 39:48 | 5.070 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Holy Bible and Christianity | 12:56 | 1.660 | Legenda automática do YouTube (pt-orig) |
-| Mateus | Holy Bible and Christianity | 2:45:00 | na fila | |
+| [Mateus](47-mateus.md) | Holy Bible and Christianity | 2:45:00 | 20.057 | Legenda automática do YouTube (pt-orig) |
 | Marcos | Holy Bible and Christianity | 1:45:18 | na fila | |
 | Lucas | Holy Bible and Christianity | 2:56:21 | na fila | |
 | João | Holy Bible and Christianity | 2:10:13 | na fila | |
