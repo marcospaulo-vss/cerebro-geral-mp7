@@ -169,7 +169,8 @@
   305,
   306,
   307,
-  308
+  308,
+  309
  ],
  "historico": [
   {
@@ -2480,6 +2481,20 @@
    "bytes_texto": 35724,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/45-zacarias.md",
+   "commit": "53a2a630"
+  },
+  {
+   "id": 309,
+   "tag": "[BIB-0309]",
+   "titulo": "Malaquias — NTLH",
+   "fim": "2026-11-05 17:11:49",
+   "segundos": 10.9,
+   "videos": 1,
+   "palavras": 1849,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11200,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -2495,13 +2510,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 308,
-  "tag": "[BIB-0308]",
-  "titulo": "Zacarias — NTLH",
+  "msg_id": 309,
+  "tag": "[BIB-0309]",
+  "titulo": "Malaquias — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:11:20",
+  "inicio": "2026-11-05 17:11:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
