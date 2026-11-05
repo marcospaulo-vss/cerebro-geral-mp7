@@ -336,7 +336,8 @@
   618,
   619,
   620,
-  621
+  621,
+  622
  ],
  "historico": [
   {
@@ -4985,6 +4986,20 @@
    "bytes_texto": 234842,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/23-salmos.md",
+   "commit": "8f502884"
+  },
+  {
+   "id": 622,
+   "tag": "[BIB-0622]",
+   "titulo": "Provérbios — KJV",
+   "fim": "2026-11-05 18:04:40",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 15109,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 83496,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/24-proverbios.md",
    "commit": ""
   }
  ],
@@ -5011,13 +5026,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 621,
-  "tag": "[BIB-0621]",
-  "titulo": "Salmos — KJV",
+  "msg_id": 622,
+  "tag": "[BIB-0622]",
+  "titulo": "Provérbios — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:04:17",
+  "inicio": "2026-11-05 18:04:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
