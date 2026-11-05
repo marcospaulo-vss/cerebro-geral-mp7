@@ -71,7 +71,7 @@ atualizado: 2026-11-05
 | [1 Pedro](67-1-pedro.md) | Holy Bible and Christianity | 16:46 | 2.352 | Legenda automática do YouTube (pt-orig) |
 | [2 Pedro](68-2-pedro.md) | Holy Bible and Christianity | 10:32 | 1.424 | Legenda automática do YouTube (pt-orig) |
 | [1 João](69-1-joao.md) | Holy Bible and Christianity | 15:03 | 2.277 | Legenda automática do YouTube (pt-orig) |
-| 2 João | Holy Bible and Christianity | 01:58 | na fila | |
+| [2 João](70-2-joao.md) | Holy Bible and Christianity | 01:58 | 254 | Legenda automática do YouTube (pt-orig) |
 | 3 João | Holy Bible and Christianity | 02:03 | na fila | |
 | Judas | Holy Bible and Christianity | 04:28 | na fila | |
 | Apocalipse | Holy Bible and Christianity | 1:11:40 | na fila | |
