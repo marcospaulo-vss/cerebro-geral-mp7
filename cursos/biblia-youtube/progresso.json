@@ -274,7 +274,8 @@
   416,
   417,
   418,
-  419
+  419,
+  422
  ],
  "historico": [
   {
@@ -4055,6 +4056,20 @@
    "bytes_texto": 122304,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/22-jo.md",
+   "commit": "befdc8a7"
+  },
+  {
+   "id": 422,
+   "tag": "[BIB-0422]",
+   "titulo": "Eclesiastes — BKJ",
+   "fim": "2026-11-05 17:47:28",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 7175,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 43309,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -4067,7 +4082,9 @@
   "7vZkgbzU6A8": true,
   "tm7vuuTSjVo": true,
   "dzqWkDfmWQM": true,
-  "Cir0k47cgxM": true
+  "Cir0k47cgxM": true,
+  "Nd7S_vxnmDI": true,
+  "vHG3uL_r0BM": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -4076,13 +4093,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 419,
-  "tag": "[BIB-0419]",
-  "titulo": "Jó — BKJ",
+  "msg_id": 422,
+  "tag": "[BIB-0422]",
+  "titulo": "Eclesiastes — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:46:49",
+  "inicio": "2026-11-05 17:47:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
