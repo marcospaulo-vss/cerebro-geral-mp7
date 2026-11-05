@@ -134,7 +134,8 @@
   732,
   733,
   271,
-  272
+  272,
+  273
  ],
  "historico": [
   {
@@ -1955,6 +1956,20 @@
    "bytes_texto": 171605,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/02-exodo.md",
+   "commit": "17c3513"
+  },
+  {
+   "id": 273,
+   "tag": "[BIB-0273]",
+   "titulo": "Levítico — NTLH",
+   "fim": "2026-11-05 17:01:52",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 22209,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 128107,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/03-levitico.md",
    "commit": ""
   }
  ],
@@ -1969,13 +1984,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 272,
-  "tag": "[BIB-0272]",
-  "titulo": "Êxodo — NTLH",
+  "msg_id": 273,
+  "tag": "[BIB-0273]",
+  "titulo": "Levítico — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:01:29",
+  "inicio": "2026-11-05 17:01:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

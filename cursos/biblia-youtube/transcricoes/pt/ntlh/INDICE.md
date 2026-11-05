@@ -11,7 +11,7 @@ atualizado: 2026-11-05
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Nova Jerusalém | 4:20:15 | 35.874 | Legenda automática do YouTube (pt-orig) |
 | [Êxodo](02-exodo.md) | Nova Jerusalém | 3:41:29 | 30.250 | Legenda automática do YouTube (pt-orig) |
-| Levítico | Nova Jerusalém | 2:41:20 | na fila | |
+| [Levítico](03-levitico.md) | Nova Jerusalém | 2:41:20 | 22.209 | Legenda automática do YouTube (pt-orig) |
 | Números | Nova Jerusalém | 3:19:40 | na fila | |
 | Deuteronômio | Nova Jerusalém | 3:12:13 | na fila | |
 | Josué | Nova Jerusalém | 2:06:15 | na fila | |
