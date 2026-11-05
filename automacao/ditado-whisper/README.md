@@ -71,12 +71,14 @@ Usam o Claude Haiku 5.5 (`claude-haiku-5-5`). A chave da API fica em `~/.config/
 
 1. O Hammerspoon escuta a tecla (`ditado.lua`) e decide o gesto: segurar mais de 0,3 s, ou dois toques em até 0,35 s.
 2. O `ffmpeg` grava o microfone em 16 kHz mono num arquivo PCM, que pode ser lido enquanto grava.
-3. O `whisper-server` deixa o modelo `~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin` na memória (cerca de 680 MB) e sai dela depois de 30 min sem ditar. Se ele falhar, o final cai no `whisper-cli`.
+3. O motor padrão é o Parakeet Ultra (`parakeet-server/`), que fica na memória e roda no chip neural do Mac. Se ele não estiver pronto ou não responder em 8 s, o trecho cai no `whisper-cli`. Com o Motor: Whisper no menu 🎙, o `whisper-server` deixa o modelo `~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin` na memória e sai dela depois de 30 min sem ditar. A skill de transcrição de cursos usa o `whisper-cli` com esse mesmo arquivo: não apague o modelo.
 4. A cada 15 s de fala o trecho é fechado numa pausa e transcrito. Ao soltar a tecla, só falta o último trecho, por isso ditado longo não demora mais que ditado curto.
 5. O texto é ajustado, passa pela limpeza com IA se ela estiver ligada, é colado com ⌘V e a área de transferência anterior volta em seguida.
 6. Cada ditado entra no histórico, um arquivo por dia em `~/Documents/ditado-historico/AAAA-MM-DD.md` (hora, app e texto). Fica fora do repositório porque os ditados têm nomes e conversas de lead. O log técnico (`$TMPDIR/ditado-whisper.log`) mostra o tempo de cada pedido e some quando o Mac reinicia.
 
-Medido neste M1 em 05/11/2026 com o motor na memória: cada pedido leva de 2,2 a 2,8 s, qualquer que seja o tamanho do trecho (antes, 4,3 s para 12 s de fala e 5 s para 30 s). Reduzir o `audio-ctx` acelerou áudio de 4 s, mas piorou muito o de 15 s (de 2,5 s para 6,4 s), então ficou o padrão.
+Medido neste M1 em 05/11/2026 com o Parakeet Ultra na memória: 0,2 a 0,3 s por pedido, de 4 a 15 s de fala; cerca de 625 MB de memória, quase toda no chip neural (610 MB). Nas 10 frases gravadas por Marcos Paulo, antes das correções do dicionário: Whisper 59 de 144 palavras erradas, Parakeet v3 45, Ultra 44. O vocabulário do Parakeet (`--custom-vocab`) não ajudou (46 no v3) e trocou palavras comuns, por isso ficou de fora; o motor também não usa o contexto da tela, só o Whisper usa.
+
+Whisper medido no mesmo M1 com o motor na memória: cada pedido leva de 2,2 a 2,8 s, qualquer que seja o tamanho do trecho (antes, 4,3 s para 12 s de fala e 5 s para 30 s). Reduzir o `audio-ctx` acelerou áudio de 4 s, mas piorou muito o de 15 s (de 2,5 s para 6,4 s), então ficou o padrão.
 
 ## Instalação (já feita neste Mac)
 
@@ -84,6 +86,18 @@ Medido neste M1 em 05/11/2026 com o motor na memória: cada pedido leva de 2,2 a
 - `~/.hammerspoon/init.lua`: `require("hs.ipc")` (permite o comando `hs` no terminal) e `dofile("./automacao/ditado-whisper/ditado.lua")`
 - Permissões em Ajustes do Sistema > Privacidade e Segurança: **Acessibilidade** e **Microfone** para o Hammerspoon.
 - Hammerspoon > Preferências: marcar "Launch Hammerspoon at login".
+
+## Parakeet
+
+Compilar e instalar, depois de mudar `parakeet-server/` (FluidAudio em commit fixo no `Package.swift`):
+
+```
+cd parakeet-server && swift build -c release
+mkdir -p ~/.local/share/parakeet
+cp -Rf .build/release/parakeet-server .build/release/FluidAudio_LuxTtsG2pResources.bundle ~/.local/share/parakeet/
+```
+
+Na primeira execução, ele baixa o modelo (cerca de 600 MB) para `~/Library/Application Support/FluidAudio/` e compila, o que levou cerca de 100 s; depois, sobe em cerca de 1 s. Depois de instalar: menu do Hammerspoon > Reload Config.
 
 ## Ajustes
 

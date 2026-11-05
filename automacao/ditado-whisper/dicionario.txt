@@ -38,5 +38,10 @@ Unichat => Unnichat
 Info Bip => Infobip
 Send Flow => SendFlow
 Active Campaign => ActiveCampaign
+N oito N => n8n
+N8N => n8n
+Inchat => Unnichat
+Infobi => Infobip
+Vitor Hugo => Victor Hugo
 Orca
 Mac

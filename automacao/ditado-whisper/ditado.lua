@@ -31,6 +31,9 @@ local CURL = "/usr/bin/curl"
 local WHISPER = "/opt/homebrew/bin/whisper-cli"
 local SERVIDOR = "/opt/homebrew/bin/whisper-server"
 local MODELO = os.getenv("HOME") .. "/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin"
+local PARAKEET = os.getenv("HOME") .. "/.local/share/parakeet/parakeet-server" -- fonte em parakeet-server/
+local PARAKEET_MODELO = "ultra"
+local PARAKEET_LIMITE = 8    -- segundos sem resposta para cair no Whisper; o normal é menos de 1 s
 local TMP = os.getenv("TMPDIR") or "/tmp/"
 local PASTA = hs.fs.pathToAbsolute(debug.getinfo(1, "S").source:sub(2)):match("^(.*)/[^/]*$") .. "/"
 local ARQ_DICIONARIO = PASTA .. "dicionario.txt"
@@ -112,6 +115,7 @@ local function limpar(saida)
   local texto = semAcentoSolto:gsub("%[[^%]]*%]", ""):gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
   if not texto:find("%w") then return "" end -- só pontuação é o Whisper ouvindo silêncio
   local minusculo = texto:lower()
+  if minusculo:match("^u+h+[%.,!]?$") then return "" end -- o Parakeet ouvindo ruído
   for _, frase in ipairs(ALUCINACOES) do
     if minusculo:find(frase, 1, true) then return "" end
   end
@@ -192,8 +196,61 @@ local function mostrarErro(texto)
   esconder(5)
 end
 
--- ───── Motor (whisper-server) ─────
+-- ───── Motor (Parakeet por padrão; whisper-server ou whisper-cli de reserva) ─────
 local motor = { tarefa = nil, pronto = false, ultimoUso = 0 }
+local parakeet = { tarefa = nil, pronto = false, resto = "", pedido = nil }
+
+local function usaParakeet()
+  return hs.settings.get("ditado.motor") ~= "whisper" and hs.fs.attributes(PARAKEET) ~= nil
+end
+
+local function parakeetResposta(linha)
+  local ok, r = pcall(hs.json.decode, linha)
+  if not ok or type(r) ~= "table" then return end
+  if r.pronto then
+    parakeet.pronto = true
+    log("parakeet pronto")
+    if M.fila then M.fila() end
+  elseif parakeet.pedido then
+    local cb = parakeet.pedido
+    parakeet.pedido = nil
+    cb(r.texto, r.erro)
+  elseif r.erro then
+    log("parakeet erro:", tostring(r.erro):sub(1, 200))
+  end
+end
+
+local function parakeetIniciar()
+  if parakeet.tarefa and parakeet.tarefa:isRunning() then return end
+  parakeet.pronto, parakeet.resto = false, ""
+  log("parakeet iniciar")
+  local minha
+  minha = hs.task.new(PARAKEET, function(codigo, _, erro)
+    log("parakeet saiu codigo", codigo, (erro or ""):sub(-200))
+    if parakeet.tarefa ~= minha then return end
+    parakeet.tarefa, parakeet.pronto = nil, false
+    if parakeet.pedido then
+      local cb = parakeet.pedido
+      parakeet.pedido = nil
+      cb(nil, "o motor parou")
+    end
+  end, function(_, saida)
+    parakeet.resto = parakeet.resto .. (saida or "")
+    for linha in parakeet.resto:gmatch("([^\n]*)\n") do
+      if linha:sub(1, 1) == "{" then parakeetResposta(linha) end
+    end
+    parakeet.resto = parakeet.resto:match("([^\n]*)$") or ""
+    return true
+  end, { PARAKEET_MODELO })
+  parakeet.tarefa = minha
+  minha:start()
+end
+
+local function parakeetParar()
+  parakeet.pronto = false
+  if parakeet.tarefa then parakeet.tarefa:terminate() end
+  parakeet.tarefa = nil
+end
 
 local function motorParar(motivo)
   log("motor parar:", motivo)
@@ -205,6 +262,7 @@ end
 
 local function motorIniciar()
   motor.ultimoUso = hs.timer.secondsSinceEpoch()
+  if usaParakeet() then return parakeetIniciar() end
   if motor.tarefa and motor.tarefa:isRunning() then return end
   motor.pronto = false
   log("motor iniciar")
@@ -300,6 +358,30 @@ local function executar(p)
   p.wav = TMP .. "ditado-pedido-" .. contador .. ".wav"
   local dados = lerPcm(p.arq, p.de, p.ate)
   escreverWav(p.wav, dados)
+  if usaParakeet() then
+    if not parakeet.pronto then return pedirCli(p) end
+    local vigia
+    parakeet.pedido = function(texto, erro)
+      if vigia then vigia:stop(); vigia = nil end
+      log(p.tipo, string.format("parakeet: %.1fs de audio em %.2fs", #dados / BYTES_SEG, hs.timer.secondsSinceEpoch() - inicio))
+      if texto == nil then
+        log("parakeet falhou:", tostring(erro):sub(1, 200))
+        return pedirCli(p)
+      end
+      os.remove(p.wav)
+      emAndamento = nil
+      p.cb(limpar(texto))
+      M.fila()
+    end
+    vigia = hs.timer.doAfter(PARAKEET_LIMITE, function()
+      local cb = parakeet.pedido
+      parakeet.pedido = nil
+      parakeetParar()
+      if cb then cb(nil, "sem resposta em " .. PARAKEET_LIMITE .. " s") end
+    end)
+    parakeet.tarefa:setInput(p.wav .. "\n")
+    return
+  end
   if not motor.pronto then return pedirCli(p) end
   p.tarefa = hs.task.new(CURL, function(codigo, saida, erro)
     log(p.tipo, string.format("%.1fs de audio em %.1fs", #dados / BYTES_SEG, hs.timer.secondsSinceEpoch() - inicio), "curl", codigo)
@@ -936,6 +1018,13 @@ function M.gravarFrasesTeste()
   hs.alert.show("Frases gravadas. Avise o Claude.", 4)
 end
 
+function M.escolherMotor(nome)
+  hs.settings.set("ditado.motor", nome)
+  if nome == "whisper" then parakeetParar() else motorParar("trocou para o parakeet") end
+  motorIniciar()
+  hs.alert.show(nome == "whisper" and "Motor: Whisper" or "Motor: Parakeet", 1.5)
+end
+
 function M.alternarIA()
   iaLigada = not iaLigada
   hs.settings.set("ditado.ia", iaLigada)
@@ -956,7 +1045,8 @@ end
 
 local function menuItens()
   local itens = {
-    { title = motor.pronto and "Motor pronto, resposta rápida" or (motor.tarefa and "Motor carregando…" or "Motor em espera, sobe no próximo ditado"), disabled = true },
+    { title = usaParakeet() and (parakeet.pronto and "Parakeet pronto, resposta rápida" or "Parakeet carregando: o Whisper cobre até lá")
+        or (motor.pronto and "Whisper pronto" or (motor.tarefa and "Whisper carregando…" or "Whisper em espera, sobe no próximo ditado")), disabled = true },
     { title = "Segure ⌥ esquerdo · dois toques: mãos livres · Esc cancela", disabled = true },
     { title = "Selecione um texto e segure ⌥ direito: comando de voz", disabled = true },
     { title = linhaIA(), disabled = true },
@@ -975,6 +1065,8 @@ local function menuItens()
   end
   for _, i in ipairs({
     { title = "-" },
+    { title = "Motor: Parakeet", checked = usaParakeet(), fn = function() M.escolherMotor("parakeet") end, disabled = hs.fs.attributes(PARAKEET) == nil },
+    { title = "Motor: Whisper", checked = not usaParakeet(), fn = function() M.escolherMotor("whisper") end },
     { title = "Limpeza com IA", checked = iaLigada, fn = M.alternarIA },
     { title = iaChave() and "Trocar a chave da IA (copie a nova antes)" or "Ativar a IA (copie a chave antes)", fn = M.salvarChaveCopiada },
     { title = "Abrir o histórico de hoje", fn = function() abrirArquivo(HISTORICO .. os.date("%Y-%m-%d") .. ".md") end },
@@ -1008,6 +1100,7 @@ M.atalhoColar = hs.hotkey.bind({ "ctrl", "alt" }, "v", M.colarUltimo)
 hs.dockicon.hide()
 -- Apaga motor antigo e sobras de execuções anteriores
 os.execute("/usr/bin/pkill -f 'whisper-server.*--port " .. PORTA .. "' 2>/dev/null")
+os.execute("/usr/bin/pkill -x parakeet-server 2>/dev/null")
 os.execute("/bin/rm -f '" .. TMP .. "'ditado-*.pcm '" .. TMP .. "'ditado-pedido-*.wav 2>/dev/null")
 carregarRegras()
 hs.timer.doAfter(0.5, motorIniciar)
@@ -1042,7 +1135,8 @@ function M.testeContexto() return contextoDaTela() end
 function M.testeCancelado() return cancelado and cancelado.arq end
 function M.testeParar() parar(); M.fonteTeste = nil end
 function M.testeFim() M.modoTeste = false; M.fonteTeste = nil; M.selecaoTeste = nil end
-function M.motorPronto() return motor.pronto end
+function M.motorPronto() if usaParakeet() then return parakeet.pronto end return motor.pronto end
+function M.motorNome() return usaParakeet() and "parakeet" or "whisper" end
 function M.hudQuantos() local o = {}; for _, c in ipairs(huds) do table.insert(o, c:frame().x .. "," .. c:frame().y .. " " .. tostring(c:isShowing())) end; return table.concat(o, " | ") end
 
 hs.alert.show("Ditado pronto: ⌥ esquerdo dita, ⌥ direito edita o texto selecionado.", 2)
