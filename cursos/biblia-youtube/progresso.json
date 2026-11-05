@@ -664,7 +664,8 @@
   347,
   348,
   349,
-  350
+  350,
+  351
  ],
  "historico": [
   {
@@ -9906,6 +9907,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/15-esdras.md",
    "commit": ""
+  },
+  {
+   "id": 351,
+   "tag": "[BIB-0351]",
+   "titulo": "Neemias — NVT",
+   "fim": "2026-11-05 20:24:02",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 9316,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 59890,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/16-neemias.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9964,13 +9979,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 350,
-  "tag": "[BIB-0350]",
-  "titulo": "Esdras — NVT",
+  "msg_id": 351,
+  "tag": "[BIB-0351]",
+  "titulo": "Neemias — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:23:42",
+  "inicio": "2026-11-05 20:23:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
