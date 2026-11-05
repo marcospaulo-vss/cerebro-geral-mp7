@@ -296,7 +296,8 @@
   443,
   444,
   445,
-  446
+  446,
+  447
  ],
  "historico": [
   {
@@ -4385,6 +4386,20 @@
    "bytes_texto": 61797,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/52-romanos.md",
+   "commit": "8ac422fb"
+  },
+  {
+   "id": 447,
+   "tag": "[BIB-0447]",
+   "titulo": "1 Coríntios — BKJ",
+   "fim": "2026-11-05 17:53:53",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 9883,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 60931,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -4411,13 +4426,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 446,
-  "tag": "[BIB-0446]",
-  "titulo": "Romanos — BKJ",
+  "msg_id": 447,
+  "tag": "[BIB-0447]",
+  "titulo": "1 Coríntios — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:53:32",
+  "inicio": "2026-11-05 17:53:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
