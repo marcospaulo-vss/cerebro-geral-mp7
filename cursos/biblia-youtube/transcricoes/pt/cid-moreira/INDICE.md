@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | Jeremias | Holy Bible | 7:07:37 | na fila | |
 | [Lamentações](31-lamentacoes.md) | Holy Bible | 34:23 | 3.180 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Holy Bible | 5:49:12 | na fila | |
-| Daniel | Holy Bible | 2:01:41 | na fila | |
+| [Daniel](34-daniel.md) | Holy Bible | 2:01:41 | 10.728 | Legenda automática do YouTube (pt-orig) |
 | Oseias | Holy Bible | 1:05:35 | na fila | |
 | Joel | Holy Bible | 21:20 | na fila | |
 | Amós | Holy Bible | 53:10 | na fila | |

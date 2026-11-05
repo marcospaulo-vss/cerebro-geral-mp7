@@ -610,7 +610,8 @@
   951,
   952,
   953,
-  955
+  955,
+  957
  ],
  "historico": [
   {
@@ -9095,6 +9096,20 @@
    "bytes_texto": 19611,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/31-lamentacoes.md",
+   "commit": "544f0128"
+  },
+  {
+   "id": 957,
+   "tag": "[BIB-0957]",
+   "titulo": "Daniel — Cid Moreira",
+   "fim": "2026-11-05 19:48:29",
+   "segundos": 4.0,
+   "videos": 1,
+   "palavras": 10728,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 65080,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/34-daniel.md",
    "commit": ""
   }
  ],
@@ -9117,7 +9132,8 @@
   "-TngZM9FPRk": true,
   "vsVhNr6DAgI": true,
   "Sq3DmUXzWDA": true,
-  "kBbklanynDs": true
+  "kBbklanynDs": true,
+  "NtyBGdU1hxs": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -9152,13 +9168,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 955,
-  "tag": "[BIB-0955]",
-  "titulo": "Lamentações — Cid Moreira",
+  "msg_id": 957,
+  "tag": "[BIB-0957]",
+  "titulo": "Daniel — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:48:02",
+  "inicio": "2026-11-05 19:48:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
