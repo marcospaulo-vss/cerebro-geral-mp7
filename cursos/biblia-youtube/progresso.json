@@ -36,7 +36,8 @@
   828,
   829,
   831,
-  832
+  832,
+  833
  ],
  "historico": [
   {
@@ -485,6 +486,20 @@
    "bytes_texto": 16252,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/40-miqueias.md",
+   "commit": "08ce801"
+  },
+  {
+   "id": 833,
+   "tag": "[BIB-0833]",
+   "titulo": "Naum — NIV",
+   "fim": "2026-11-05 16:32:08",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 1122,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 6993,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/41-naum.md",
    "commit": ""
   }
  ],
@@ -498,13 +513,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 832,
-  "tag": "[BIB-0832]",
-  "titulo": "Miqueias — NIV",
+  "msg_id": 833,
+  "tag": "[BIB-0833]",
+  "titulo": "Naum — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:31:48",
+  "inicio": "2026-11-05 16:32:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
