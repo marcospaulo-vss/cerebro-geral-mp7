@@ -8,7 +8,8 @@
   800,
   801,
   802,
-  803
+  803,
+  804
  ],
  "historico": [
   {
@@ -65,6 +66,20 @@
    "bytes_texto": 158016,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/04-numeros.md",
+   "commit": "ded76d7"
+  },
+  {
+   "id": 804,
+   "tag": "[BIB-0804]",
+   "titulo": "Deuteronômio — NIV",
+   "fim": "2026-11-05 16:18:22",
+   "segundos": 16.1,
+   "videos": 1,
+   "palavras": 25636,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 137234,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -76,13 +91,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 803,
-  "tag": "[BIB-0803]",
-  "titulo": "Números — NIV",
+  "msg_id": 804,
+  "tag": "[BIB-0804]",
+  "titulo": "Deuteronômio — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:17:32",
+  "inicio": "2026-11-05 16:18:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
