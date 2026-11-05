@@ -634,7 +634,8 @@
   978,
   979,
   980,
-  981
+  981,
+  982
  ],
  "historico": [
   {
@@ -9455,6 +9456,20 @@
    "bytes_texto": 15857,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/58-colossenses.md",
+   "commit": "e7736e28"
+  },
+  {
+   "id": 982,
+   "tag": "[BIB-0982]",
+   "titulo": "1 Tessalonicenses — Cid Moreira",
+   "fim": "2026-11-05 20:07:23",
+   "segundos": 37.3,
+   "videos": 5,
+   "palavras": 2192,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 14108,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -9514,13 +9529,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 981,
-  "tag": "[BIB-0981]",
-  "titulo": "Colossenses — Cid Moreira",
+  "msg_id": 982,
+  "tag": "[BIB-0982]",
+  "titulo": "1 Tessalonicenses — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:06:04",
+  "inicio": "2026-11-05 20:06:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
