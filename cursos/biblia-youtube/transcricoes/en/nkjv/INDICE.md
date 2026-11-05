@@ -40,7 +40,7 @@ atualizado: 2026-11-05
 | [Amós](37-amos.md) | The Bible-smith Project | 22:22 | 4.015 | Legenda automática do YouTube (en-orig) |
 | [Obadias](38-obadias.md) | The Bible-smith Project | 03:30 | 650 | Legenda automática do YouTube (en-orig) |
 | [Jonas](39-jonas.md) | The Bible-smith Project | 07:05 | 1.303 | Legenda automática do YouTube (en-orig) |
-| Miqueias | The Bible-smith Project | 16:49 | na fila | |
+| [Miqueias](40-miqueias.md) | The Bible-smith Project | 16:49 | 2.998 | Legenda automática do YouTube (en-orig) |
 | Naum | The Bible-smith Project | 07:06 | na fila | |
 | Habacuque | The Bible-smith Project | 07:52 | na fila | |
 | Sofonias | The Bible-smith Project | 08:31 | na fila | |

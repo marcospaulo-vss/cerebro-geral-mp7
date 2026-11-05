@@ -98,7 +98,8 @@
   696,
   697,
   698,
-  699
+  699,
+  700
  ],
  "historico": [
   {
@@ -1415,6 +1416,20 @@
    "bytes_texto": 7280,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/39-jonas.md",
+   "commit": "c883e90"
+  },
+  {
+   "id": 700,
+   "tag": "[BIB-0700]",
+   "titulo": "Miqueias — NKJV",
+   "fim": "2026-11-05 16:50:36",
+   "segundos": 16.5,
+   "videos": 1,
+   "palavras": 2998,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 16542,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -1429,13 +1444,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 699,
-  "tag": "[BIB-0699]",
-  "titulo": "Jonas — NKJV",
+  "msg_id": 700,
+  "tag": "[BIB-0700]",
+  "titulo": "Miqueias — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:49:56",
+  "inicio": "2026-11-05 16:50:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
