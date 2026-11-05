@@ -119,7 +119,8 @@
   717,
   718,
   719,
-  720
+  720,
+  721
  ],
  "historico": [
   {
@@ -1730,6 +1731,20 @@
    "bytes_texto": 6296,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/60-2-tessalonicenses.md",
+   "commit": "0ab5cad"
+  },
+  {
+   "id": 721,
+   "tag": "[BIB-0721]",
+   "titulo": "1 Timóteo — NKJV",
+   "fim": "2026-11-05 16:57:41",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2217,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13365,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -1744,13 +1759,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 720,
-  "tag": "[BIB-0720]",
-  "titulo": "2 Tessalonicenses — NKJV",
+  "msg_id": 721,
+  "tag": "[BIB-0721]",
+  "titulo": "1 Timóteo — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:57:19",
+  "inicio": "2026-11-05 16:57:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
