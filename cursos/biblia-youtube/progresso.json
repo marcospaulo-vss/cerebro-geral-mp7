@@ -364,7 +364,8 @@
   646,
   647,
   648,
-  649
+  649,
+  650
  ],
  "historico": [
   {
@@ -5405,6 +5406,20 @@
    "bytes_texto": 33482,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/54-2-corintios.md",
+   "commit": "5bb80824"
+  },
+  {
+   "id": 650,
+   "tag": "[BIB-0650]",
+   "titulo": "Gálatas — KJV",
+   "fim": "2026-11-05 18:12:54",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 3116,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 17196,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/55-galatas.md",
    "commit": ""
   }
  ],
@@ -5431,13 +5446,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 649,
-  "tag": "[BIB-0649]",
-  "titulo": "2 Coríntios — KJV",
+  "msg_id": 650,
+  "tag": "[BIB-0650]",
+  "titulo": "Gálatas — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:12:34",
+  "inicio": "2026-11-05 18:12:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
