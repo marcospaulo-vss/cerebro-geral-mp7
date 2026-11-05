@@ -531,7 +531,8 @@
   546,
   548,
   549,
-  550
+  550,
+  551
  ],
  "historico": [
   {
@@ -7910,6 +7911,20 @@
    "bytes_texto": 37778,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/17-tobias.md",
+   "commit": "0d31798a"
+  },
+  {
+   "id": 551,
+   "tag": "[BIB-0551]",
+   "titulo": "Ester — Ave Maria (católica)",
+   "fim": "2026-11-05 18:58:48",
+   "segundos": 9.1,
+   "videos": 1,
+   "palavras": 7667,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 45410,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/19-ester.md",
    "commit": ""
   }
  ],
@@ -7937,13 +7952,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 550,
-  "tag": "[BIB-0550]",
-  "titulo": "Tobias — Ave Maria (católica)",
+  "msg_id": 551,
+  "tag": "[BIB-0551]",
+  "titulo": "Ester — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:58:20",
+  "inicio": "2026-11-05 18:58:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -26,7 +26,7 @@ atualizado: 2026-11-05
 | [Esdras](15-esdras.md) | Bíblia Católica Online | 46:51 | 5.153 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Bíblia Católica Online | 1:07:35 | 8.923 | Legenda manual do YouTube (pt) |
 | [Tobias](17-tobias.md) | Bíblia Católica Online | 44:54 | 6.029 | Legenda manual do YouTube (pt) |
-| Ester | Bíblia Católica Online | 51:46 | na fila | |
+| [Ester](19-ester.md) | Bíblia Católica Online | 51:46 | 7.667 | Legenda manual do YouTube (pt-BR) |
 | 1 Macabeus | Bíblia Católica Online | 2:16:59 | na fila | |
 | Jó | Bíblia Católica Online | 1:54:44 | na fila | |
 | Salmos | Bíblia Católica Online | 4:36:48 | na fila | |
