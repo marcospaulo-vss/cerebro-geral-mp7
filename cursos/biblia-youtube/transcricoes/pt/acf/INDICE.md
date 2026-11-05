@@ -23,7 +23,7 @@ atualizado: 2026-11-05
 | [2 Reis](12-2-reis.md) | Bíblia Falada Fiel ACF | 2:14:50 | 20.394 | Legenda automática do YouTube (pt-orig) |
 | [1 Crônicas](13-1-cronicas.md) | Bíblia Falada Fiel ACF | 2:14:05 | 18.627 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Bíblia Falada Fiel ACF | 2:36:46 | 23.544 | Legenda automática do YouTube (pt-orig) |
-| Esdras | Bíblia Falada Fiel ACF | 46:01 | na fila | |
+| [Esdras](15-esdras.md) | Bíblia Falada Fiel ACF | 46:01 | 6.449 | Legenda automática do YouTube (pt-orig) |
 | Neemias | Bíblia Falada Fiel ACF | 1:06:26 | na fila | |
 | Ester | Bíblia Falada Fiel ACF | 33:33 | na fila | |
 | Jó | Bíblia Falada Fiel ACF | 1:55:04 | na fila | |

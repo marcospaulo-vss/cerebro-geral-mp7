@@ -210,7 +210,8 @@
   215,
   216,
   217,
-  218
+  218,
+  219
  ],
  "historico": [
   {
@@ -3095,6 +3096,20 @@
    "bytes_texto": 138225,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/14-2-cronicas.md",
+   "commit": "704a7685"
+  },
+  {
+   "id": 219,
+   "tag": "[BIB-0219]",
+   "titulo": "Esdras — ACF",
+   "fim": "2026-11-05 17:23:23",
+   "segundos": 6.5,
+   "videos": 1,
+   "palavras": 6449,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 38938,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/15-esdras.md",
    "commit": ""
   }
  ],
@@ -3110,13 +3125,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 218,
-  "tag": "[BIB-0218]",
-  "titulo": "2 Crônicas — ACF",
+  "msg_id": 219,
+  "tag": "[BIB-0219]",
+  "titulo": "Esdras — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:23:00",
+  "inicio": "2026-11-05 17:23:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
