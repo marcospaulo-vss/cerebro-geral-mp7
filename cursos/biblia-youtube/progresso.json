@@ -271,7 +271,8 @@
   410,
   414,
   415,
-  416
+  416,
+  417
  ],
  "historico": [
   {
@@ -4010,6 +4011,20 @@
    "bytes_texto": 49276,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/15-esdras.md",
+   "commit": "b7267175"
+  },
+  {
+   "id": 417,
+   "tag": "[BIB-0417]",
+   "titulo": "Neemias — BKJ",
+   "fim": "2026-11-05 17:46:21",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 11159,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 72378,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/16-neemias.md",
    "commit": ""
   }
  ],
@@ -4031,13 +4046,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 416,
-  "tag": "[BIB-0416]",
-  "titulo": "Esdras — BKJ",
+  "msg_id": 417,
+  "tag": "[BIB-0417]",
+  "titulo": "Neemias — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:46:00",
+  "inicio": "2026-11-05 17:46:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
