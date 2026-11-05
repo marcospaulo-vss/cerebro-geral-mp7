@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | The Bible-smith Project | 2:03:33 | 23.844 | Legenda automática do YouTube (en-orig) |
 | [Números](04-numeros.md) | The Bible-smith Project | 2:46:12 | 31.099 | Legenda automática do YouTube (en-orig) |
 | [Deuteronômio](05-deuteronomio.md) | The Bible-smith Project | 2:25:11 | 27.715 | Legenda automática do YouTube (en-orig) |
-| Josué | The Bible-smith Project | 1:42:27 | na fila | |
+| [Josué](06-josue.md) | The Bible-smith Project | 1:42:27 | 18.474 | Legenda automática do YouTube (en-orig) |
 | Juízes | The Bible-smith Project | 1:37:27 | na fila | |
 | Rute | The Bible-smith Project | 12:54 | na fila | |
 | 1 Samuel | The Bible-smith Project | 2:06:40 | na fila | |
