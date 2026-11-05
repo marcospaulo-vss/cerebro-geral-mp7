@@ -660,7 +660,8 @@
   343,
   344,
   345,
-  346
+  346,
+  347
  ],
  "historico": [
   {
@@ -9846,6 +9847,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/11-1-reis.md",
    "commit": ""
+  },
+  {
+   "id": 347,
+   "tag": "[BIB-0347]",
+   "titulo": "2 Reis — NVT",
+   "fim": "2026-11-05 20:22:59",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 19459,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 115922,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/12-2-reis.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9904,13 +9919,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 346,
-  "tag": "[BIB-0346]",
-  "titulo": "1 Reis — NVT",
+  "msg_id": 347,
+  "tag": "[BIB-0347]",
+  "titulo": "2 Reis — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:22:39",
+  "inicio": "2026-11-05 20:22:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
