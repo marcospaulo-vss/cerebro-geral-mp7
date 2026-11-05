@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Audio Bible Channel | 2:25:01 | 24.575 | Legenda automática do YouTube (en-orig) |
 | [Números](04-numeros.md) | Audio Bible Channel | 3:24:01 | 32.575 | Legenda automática do YouTube (en-orig) |
 | [Deuteronômio](05-deuteronomio.md) | Audio Bible Channel | 2:44:39 | 28.415 | Legenda automática do YouTube (en-orig) |
-| Josué | Audio Bible Channel | 1:55:04 | na fila | |
+| [Josué](06-josue.md) | Audio Bible Channel | 1:55:04 | 18.866 | Legenda automática do YouTube (en-orig) |
 | Juízes | Audio Bible Channel | 1:43:35 | na fila | |
 | Rute | Audio Bible Channel | 14:14 | na fila | |
 | 1 Samuel | Audio Bible Channel | 2:15:36 | na fila | |
