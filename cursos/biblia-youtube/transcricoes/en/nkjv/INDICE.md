@@ -57,7 +57,7 @@ atualizado: 2026-11-05
 | [2 Coríntios](54-2-corintios.md) | The Bible-smith Project | 40:31 | 6.061 | Legenda automática do YouTube (en-orig) |
 | [Gálatas](55-galatas.md) | The Bible-smith Project | 21:58 | 3.110 | Legenda automática do YouTube (en-orig) |
 | [Efésios](56-efesios.md) | The Bible-smith Project | 21:31 | 3.038 | Legenda automática do YouTube (en-orig) |
-| Filipenses | The Bible-smith Project | 15:27 | na fila | |
+| [Filipenses](57-filipenses.md) | The Bible-smith Project | 15:27 | 2.197 | Legenda automática do YouTube (en-orig) |
 | Colossenses | The Bible-smith Project | 14:49 | na fila | |
 | 1 Tessalonicenses | The Bible-smith Project | 13:17 | na fila | |
 | 2 Tessalonicenses | The Bible-smith Project | 07:11 | na fila | |

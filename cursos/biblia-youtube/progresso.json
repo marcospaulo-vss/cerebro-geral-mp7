@@ -115,7 +115,8 @@
   713,
   714,
   715,
-  716
+  716,
+  717
  ],
  "historico": [
   {
@@ -1670,6 +1671,20 @@
    "bytes_texto": 17214,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/56-efesios.md",
+   "commit": "1b1459e"
+  },
+  {
+   "id": 717,
+   "tag": "[BIB-0717]",
+   "titulo": "Filipenses — NKJV",
+   "fim": "2026-11-05 16:56:27",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 2197,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 12428,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -1684,13 +1699,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 716,
-  "tag": "[BIB-0716]",
-  "titulo": "Efésios — NKJV",
+  "msg_id": 717,
+  "tag": "[BIB-0717]",
+  "titulo": "Filipenses — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:56:06",
+  "inicio": "2026-11-05 16:56:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
