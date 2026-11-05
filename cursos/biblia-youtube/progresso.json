@@ -83,7 +83,8 @@
   681,
   682,
   683,
-  684
+  684,
+  685
  ],
  "historico": [
   {
@@ -1190,6 +1191,20 @@
    "bytes_texto": 54736,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/16-neemias.md",
+   "commit": "c841b1d"
+  },
+  {
+   "id": 685,
+   "tag": "[BIB-0685]",
+   "titulo": "Ester — NKJV",
+   "fim": "2026-11-05 16:45:11",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 5463,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 30476,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/19-ester.md",
    "commit": ""
   }
  ],
@@ -1204,13 +1219,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 684,
-  "tag": "[BIB-0684]",
-  "titulo": "Neemias — NKJV",
+  "msg_id": 685,
+  "tag": "[BIB-0685]",
+  "titulo": "Ester — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:44:51",
+  "inicio": "2026-11-05 16:45:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

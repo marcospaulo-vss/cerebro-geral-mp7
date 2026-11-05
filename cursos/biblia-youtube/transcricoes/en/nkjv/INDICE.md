@@ -25,7 +25,7 @@ atualizado: 2026-11-05
 | [2 Crônicas](14-2-cronicas.md) | The Bible-smith Project | 2:15:24 | 25.379 | Legenda automática do YouTube (en-orig) |
 | [Esdras](15-esdras.md) | The Bible-smith Project | 40:55 | 6.991 | Legenda automática do YouTube (en-orig) |
 | [Neemias](16-neemias.md) | The Bible-smith Project | 57:33 | 9.927 | Legenda automática do YouTube (en-orig) |
-| Ester | The Bible-smith Project | 29:27 | na fila | |
+| [Ester](19-ester.md) | The Bible-smith Project | 29:27 | 5.463 | Legenda automática do YouTube (en-orig) |
 | Jó | The Bible-smith Project | 1:39:53 | na fila | |
 | Salmos | The Bible-smith Project | 4:13:05 | na fila | |
 | Provérbios | The Bible-smith Project | 1:26:01 | na fila | |
