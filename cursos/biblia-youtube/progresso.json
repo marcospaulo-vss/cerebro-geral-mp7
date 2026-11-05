@@ -602,7 +602,8 @@
   942,
   943,
   944,
-  945
+  945,
+  946
  ],
  "historico": [
   {
@@ -8975,6 +8976,20 @@
    "bytes_texto": 40050,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/15-esdras.md",
+   "commit": "a55fcc1b"
+  },
+  {
+   "id": 946,
+   "tag": "[BIB-0946]",
+   "titulo": "Neemias — Cid Moreira",
+   "fim": "2026-11-05 19:45:59",
+   "segundos": 14.9,
+   "videos": 1,
+   "palavras": 10280,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 61741,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/16-neemias.md",
    "commit": ""
   }
  ],
@@ -9030,13 +9045,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 945,
-  "tag": "[BIB-0945]",
-  "titulo": "Esdras — Cid Moreira",
+  "msg_id": 946,
+  "tag": "[BIB-0946]",
+  "titulo": "Neemias — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:45:28",
+  "inicio": "2026-11-05 19:45:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
