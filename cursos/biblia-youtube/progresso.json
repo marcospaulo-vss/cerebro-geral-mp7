@@ -507,7 +507,8 @@
   919,
   920,
   921,
-  922
+  922,
+  923
  ],
  "historico": [
   {
@@ -7550,6 +7551,20 @@
    "bytes_texto": 40496,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/65-hebreus.md",
+   "commit": "73f789ea"
+  },
+  {
+   "id": 923,
+   "tag": "[BIB-0923]",
+   "titulo": "Tiago — RVR1960",
+   "fim": "2026-11-05 18:51:51",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 2192,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 13820,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/66-tiago.md",
    "commit": ""
   }
  ],
@@ -7576,13 +7591,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 922,
-  "tag": "[BIB-0922]",
-  "titulo": "Hebreus — RVR1960",
+  "msg_id": 923,
+  "tag": "[BIB-0923]",
+  "titulo": "Tiago — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:51:31",
+  "inicio": "2026-11-05 18:51:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
