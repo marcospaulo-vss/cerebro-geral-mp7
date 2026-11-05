@@ -24,7 +24,7 @@ atualizado: 2026-11-05
 | [1 Crônicas](13-1-cronicas.md) | Audio Bible Channel | 2:14:44 | 20.538 | Legenda automática do YouTube (en-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Audio Bible Channel | 2:33:28 | 26.161 | Legenda automática do YouTube (en-orig) |
 | [Esdras](15-esdras.md) | Audio Bible Channel | 45:34 | 7.420 | Legenda automática do YouTube (en-orig) |
-| Neemias | Audio Bible Channel | 1:03:49 | na fila | |
+| [Neemias](16-neemias.md) | Audio Bible Channel | 1:03:49 | 10.460 | Legenda automática do YouTube (en-orig) |
 | Ester | Audio Bible Channel | 34:32 | na fila | |
 | Jó | Audio Bible Channel | 2:03:11 | na fila | |
 | Salmos | Audio Bible Channel | 4:36:24 | na fila | |
