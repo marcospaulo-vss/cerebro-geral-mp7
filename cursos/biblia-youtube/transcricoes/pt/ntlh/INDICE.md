@@ -63,7 +63,7 @@ atualizado: 2026-11-05
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | Nova Jerusalém | 16:44 | 2.265 | Legenda automática do YouTube (pt-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Nova Jerusalém | 09:02 | 1.238 | Legenda automática do YouTube (pt-orig) |
 | [1 Timóteo](61-1-timoteo.md) | Nova Jerusalém | 21:24 | 2.976 | Legenda automática do YouTube (pt-orig) |
-| 2 Timóteo | Nova Jerusalém | 14:53 | na fila | |
+| [2 Timóteo](62-2-timoteo.md) | Nova Jerusalém | 14:53 | 2.022 | Legenda automática do YouTube (pt-orig) |
 | Tito | Nova Jerusalém | 09:17 | na fila | |
 | Filemom | Nova Jerusalém | 04:06 | na fila | |
 | Hebreus | Nova Jerusalém | 1:00:54 | na fila | |
