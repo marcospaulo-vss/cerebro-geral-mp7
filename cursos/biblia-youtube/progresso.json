@@ -673,7 +673,8 @@
   358,
   359,
   360,
-  362
+  362,
+  363
  ],
  "historico": [
   {
@@ -10040,6 +10041,20 @@
    "bytes_texto": 60382,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/34-daniel.md",
+   "commit": "9a09daca"
+  },
+  {
+   "id": 363,
+   "tag": "[BIB-0363]",
+   "titulo": "Oseias — NVT",
+   "fim": "2026-11-05 20:43:10",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 4592,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 28711,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/35-oseias.md",
    "commit": ""
   }
  ],
@@ -10190,13 +10205,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 362,
-  "tag": "[BIB-0362]",
-  "titulo": "Daniel — NVT",
+  "msg_id": 363,
+  "tag": "[BIB-0363]",
+  "titulo": "Oseias — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:42:49",
+  "inicio": "2026-11-05 20:43:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
