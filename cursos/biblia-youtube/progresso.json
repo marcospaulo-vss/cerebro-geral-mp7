@@ -272,7 +272,8 @@
   414,
   415,
   416,
-  417
+  417,
+  418
  ],
  "historico": [
   {
@@ -4025,6 +4026,20 @@
    "bytes_texto": 72378,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/16-neemias.md",
+   "commit": "60e1b0b8"
+  },
+  {
+   "id": 418,
+   "tag": "[BIB-0418]",
+   "titulo": "Ester — BKJ",
+   "fim": "2026-11-05 17:46:38",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 6907,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 41985,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/19-ester.md",
    "commit": ""
   }
  ],
@@ -4046,13 +4061,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 417,
-  "tag": "[BIB-0417]",
-  "titulo": "Neemias — BKJ",
+  "msg_id": 418,
+  "tag": "[BIB-0418]",
+  "titulo": "Ester — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:46:16",
+  "inicio": "2026-11-05 17:46:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

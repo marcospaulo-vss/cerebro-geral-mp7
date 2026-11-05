@@ -25,7 +25,7 @@ atualizado: 2026-11-05
 | [2 Crônicas](14-2-cronicas.md) | Bíblia King James. Áudio | 3:41:31 | 27.426 | Legenda automática do YouTube (pt-orig) |
 | [Esdras](15-esdras.md) | Bíblia King James. Áudio | 1:05:58 | 8.087 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Bíblia King James. Áudio | 1:31:50 | 11.159 | Legenda automática do YouTube (pt-orig) |
-| Ester | Bíblia King James, Áudio | 52:29 | na fila | |
+| [Ester](19-ester.md) | Bíblia King James. Áudio | 52:29 | 6.907 | Legenda automática do YouTube (pt-orig) |
 | Jó | Bíblia King James, Áudio | 2:42:40 | na fila | |
 | Salmos | Bíblia King James, Áudio | 5:57:43 | na fila | |
 | Provérbios | Bíblia King James, Áudio | 2:18:49 | na fila | |
