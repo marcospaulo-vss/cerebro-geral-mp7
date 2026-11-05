@@ -40,7 +40,7 @@ atualizado: 2026-11-05
 | [Joel](36-joel.md) | Audio Bible Channel | 12:59 | 2.035 | Legenda automática do YouTube (en-orig) |
 | [Amós](37-amos.md) | Audio Bible Channel | 25:47 | 4.242 | Legenda automática do YouTube (en-orig) |
 | [Obadias](38-obadias.md) | Audio Bible Channel | 04:32 | 669 | Legenda automática do YouTube (en-orig) |
-| Jonas | Audio Bible Channel | 07:43 | na fila | |
+| [Jonas](39-jonas.md) | Audio Bible Channel | 07:43 | 1.330 | Legenda automática do YouTube (en-orig) |
 | Miqueias | Audio Bible Channel | 20:48 | na fila | |
 | Naum | Audio Bible Channel | 09:17 | na fila | |
 | Habacuque | Audio Bible Channel | 10:25 | na fila | |

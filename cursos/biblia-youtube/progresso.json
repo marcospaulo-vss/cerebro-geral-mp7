@@ -348,7 +348,8 @@
   630,
   631,
   632,
-  633
+  633,
+  634
  ],
  "historico": [
   {
@@ -5165,6 +5166,20 @@
    "bytes_texto": 4349,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/38-obadias.md",
+   "commit": "fad81b2c"
+  },
+  {
+   "id": 634,
+   "tag": "[BIB-0634]",
+   "titulo": "Jonas — KJV",
+   "fim": "2026-11-05 18:08:19",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 1330,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 7540,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/39-jonas.md",
    "commit": ""
   }
  ],
@@ -5191,13 +5206,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 633,
-  "tag": "[BIB-0633]",
-  "titulo": "Obadias — KJV",
+  "msg_id": 634,
+  "tag": "[BIB-0634]",
+  "titulo": "Jonas — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:07:58",
+  "inicio": "2026-11-05 18:08:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
