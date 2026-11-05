@@ -11,7 +11,7 @@ atualizado: 2026-11-05
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Holy Bible | 5:41:49 | 33.812 | Legenda automática do YouTube (pt-orig) |
 | [Êxodo](02-exodo.md) | Holy Bible | 4:54:24 | 28.335 | Legenda automática do YouTube (pt-orig) |
-| Levítico | Holy Bible | 3:30:14 | na fila | |
+| [Levítico](03-levitico.md) | Holy Bible | 3:30:14 | 21.667 | Legenda automática do YouTube (pt-orig) |
 | Números | Holy Bible | 5:01:05 | na fila | |
 | Deuteronômio | Holy Bible | 4:43:49 | na fila | |
 | Josué | Holy Bible | 3:07:33 | na fila | |
