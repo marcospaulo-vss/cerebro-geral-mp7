@@ -55,7 +55,7 @@ atualizado: 2026-11-05
 | [Mateus](47-mateus.md) | Bíblia Católica Online | 2:21:05 | 19.692 | Legenda manual do YouTube (pt-BR) |
 | [Marcos](48-marcos.md) | Bíblia Católica Online | 1:27:52 | 12.591 | Legenda manual do YouTube (pt-BR) |
 | [Lucas](49-lucas.md) | Bíblia Católica Online | 2:29:37 | 21.335 | Legenda manual do YouTube (pt-BR) |
-| João | Bíblia Católica Online | 1:53:50 | na fila | |
+| [João](50-joao.md) | Bíblia Católica Online | 1:53:50 | 16.326 | Legenda manual do YouTube (pt-BR) |
 | Atos | Bíblia Católica Online | 2:25:39 | na fila | |
 | Romanos | Bíblia Católica Online | 1:05:06 | na fila | |
 | 1 Coríntios | Bíblia Católica Online | 1:03:46 | na fila | |
