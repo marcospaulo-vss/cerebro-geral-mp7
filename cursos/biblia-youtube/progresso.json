@@ -5,7 +5,8 @@
  "total_gb": 0,
  "inicio_coleta": "2026-11-05 16:16:33",
  "concluidos": [
-  800
+  800,
+  801
  ],
  "historico": [
   {
@@ -20,6 +21,20 @@
    "bytes_texto": 190114,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/01-genesis.md",
+   "commit": "49a391c"
+  },
+  {
+   "id": 801,
+   "tag": "[BIB-0801]",
+   "titulo": "Êxodo — NIV",
+   "fim": "2026-11-05 16:16:55",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 28708,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 155618,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/02-exodo.md",
    "commit": ""
   }
  ],
@@ -31,13 +46,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 800,
-  "tag": "[BIB-0800]",
-  "titulo": "Gênesis — NIV",
+  "msg_id": 801,
+  "tag": "[BIB-0801]",
+  "titulo": "Êxodo — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:16:33",
+  "inicio": "2026-11-05 16:16:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

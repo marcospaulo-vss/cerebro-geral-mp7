@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Fruit Tree | 4:04:19 | 35.412 | Legenda automática do YouTube (en-orig) |
-| Êxodo | Fruit Tree | 3:15:28 | na fila | |
+| [Êxodo](02-exodo.md) | Fruit Tree | 3:15:28 | 28.708 | Legenda automática do YouTube (en-orig) |
 | Levítico | Fruit Tree | 2:24:41 | na fila | |
 | Números | Fruit Tree | 3:15:30 | na fila | |
 | Deuteronômio | Fruit Tree | 2:45:21 | na fila | |
