@@ -516,7 +516,8 @@
   928,
   929,
   930,
-  534
+  534,
+  535
  ],
  "historico": [
   {
@@ -7685,6 +7686,20 @@
    "bytes_texto": 165004,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/01-genesis.md",
+   "commit": "c425890f"
+  },
+  {
+   "id": 535,
+   "tag": "[BIB-0535]",
+   "titulo": "Êxodo — Ave Maria (católica)",
+   "fim": "2026-11-05 18:54:10",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 23830,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 141970,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/02-exodo.md",
    "commit": ""
   }
  ],
@@ -7711,13 +7726,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 534,
-  "tag": "[BIB-0534]",
-  "titulo": "Gênesis — Ave Maria (católica)",
+  "msg_id": 535,
+  "tag": "[BIB-0535]",
+  "titulo": "Êxodo — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:53:50",
+  "inicio": "2026-11-05 18:54:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
