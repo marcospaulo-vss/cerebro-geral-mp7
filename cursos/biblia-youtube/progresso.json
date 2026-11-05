@@ -407,7 +407,8 @@
   21,
   22,
   23,
-  24
+  24,
+  25
  ],
  "historico": [
   {
@@ -6050,6 +6051,20 @@
    "bytes_texto": 211519,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/30-jeremias.md",
+   "commit": "0dbf1dea"
+  },
+  {
+   "id": 25,
+   "tag": "[BIB-0025]",
+   "titulo": "Lamentações — NVI",
+   "fim": "2026-11-05 18:24:43",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 3059,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18778,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -6076,13 +6091,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 24,
-  "tag": "[BIB-0024]",
-  "titulo": "Jeremias — NVI",
+  "msg_id": 25,
+  "tag": "[BIB-0025]",
+  "titulo": "Lamentações — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:24:22",
+  "inicio": "2026-11-05 18:24:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
