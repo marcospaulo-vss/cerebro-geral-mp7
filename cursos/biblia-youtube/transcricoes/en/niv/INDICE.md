@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | Fruit Tree | 2:45:21 | 25.636 | Legenda automática do YouTube (en-orig) |
 | [Josué](06-josue.md) | Fruit Tree | 1:47:45 | 16.318 | Legenda automática do YouTube (en-orig) |
 | [Juízes](07-juizes.md) | Fruit Tree | 1:47:28 | 16.239 | Legenda automática do YouTube (en-orig) |
-| Rute | Fruit Tree | 15:17 | na fila | |
+| [Rute](08-rute.md) | Fruit Tree | 15:17 | 2.339 | Legenda automática do YouTube (en-orig) |
 | 1 Samuel | Fruit Tree | 2:26:33 | na fila | |
 | 2 Samuel | Fruit Tree | 2:02:41 | na fila | |
 | 1 Reis | Fruit Tree | 2:19:04 | na fila | |

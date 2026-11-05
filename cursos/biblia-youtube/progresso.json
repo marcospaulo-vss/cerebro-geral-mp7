@@ -11,7 +11,8 @@
   803,
   804,
   805,
-  806
+  806,
+  807
  ],
  "historico": [
   {
@@ -110,6 +111,20 @@
    "bytes_texto": 89589,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/07-juizes.md",
+   "commit": "18cb841"
+  },
+  {
+   "id": 807,
+   "tag": "[BIB-0807]",
+   "titulo": "Rute — NIV",
+   "fim": "2026-11-05 16:19:35",
+   "segundos": 9.0,
+   "videos": 1,
+   "palavras": 2339,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13174,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/08-rute.md",
    "commit": ""
   }
  ],
@@ -121,13 +136,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 806,
-  "tag": "[BIB-0806]",
-  "titulo": "Juízes — NIV",
+  "msg_id": 807,
+  "tag": "[BIB-0807]",
+  "titulo": "Rute — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:19:03",
+  "inicio": "2026-11-05 16:19:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
