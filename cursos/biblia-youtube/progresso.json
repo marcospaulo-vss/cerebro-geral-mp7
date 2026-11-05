@@ -384,7 +384,8 @@
   666,
   667,
   668,
-  1
+  1,
+  2
  ],
  "historico": [
   {
@@ -5705,6 +5706,20 @@
    "bytes_texto": 180718,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/01-genesis.md",
+   "commit": "ae23b068"
+  },
+  {
+   "id": 2,
+   "tag": "[BIB-0002]",
+   "titulo": "Êxodo — NVI",
+   "fim": "2026-11-05 18:18:31",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 25867,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 149342,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/02-exodo.md",
    "commit": ""
   }
  ],
@@ -5731,13 +5746,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 1,
-  "tag": "[BIB-0001]",
-  "titulo": "Gênesis — NVI",
+  "msg_id": 2,
+  "tag": "[BIB-0002]",
+  "titulo": "Êxodo — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:18:09",
+  "inicio": "2026-11-05 18:18:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
