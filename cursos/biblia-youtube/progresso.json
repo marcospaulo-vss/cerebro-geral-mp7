@@ -619,7 +619,8 @@
   962,
   963,
   964,
-  965
+  965,
+  966
  ],
  "historico": [
   {
@@ -9230,6 +9231,20 @@
    "bytes_texto": 9199,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/42-habacuque.md",
+   "commit": "d9f7c2d1"
+  },
+  {
+   "id": 966,
+   "tag": "[BIB-0966]",
+   "titulo": "Sofonias — Cid Moreira",
+   "fim": "2026-11-05 19:50:58",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 1630,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10181,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -9288,13 +9303,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 965,
-  "tag": "[BIB-0965]",
-  "titulo": "Habacuque — Cid Moreira",
+  "msg_id": 966,
+  "tag": "[BIB-0966]",
+  "titulo": "Sofonias — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:50:38",
+  "inicio": "2026-11-05 19:50:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
