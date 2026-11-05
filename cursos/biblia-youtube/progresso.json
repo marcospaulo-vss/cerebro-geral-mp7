@@ -534,7 +534,8 @@
   550,
   551,
   552,
-  553
+  553,
+  554
  ],
  "historico": [
   {
@@ -7955,6 +7956,20 @@
    "bytes_texto": 94645,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/22-jo.md",
+   "commit": "60c1d39c"
+  },
+  {
+   "id": 554,
+   "tag": "[BIB-0554]",
+   "titulo": "Salmos — Ave Maria (católica)",
+   "fim": "2026-11-05 18:59:44",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 39190,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 234061,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/23-salmos.md",
    "commit": ""
   }
  ],
@@ -7982,13 +7997,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 553,
-  "tag": "[BIB-0553]",
-  "titulo": "Jó — Ave Maria (católica)",
+  "msg_id": 554,
+  "tag": "[BIB-0554]",
+  "titulo": "Salmos — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:59:18",
+  "inicio": "2026-11-05 18:59:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

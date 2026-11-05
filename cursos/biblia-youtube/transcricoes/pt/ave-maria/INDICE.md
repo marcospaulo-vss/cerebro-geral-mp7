@@ -29,7 +29,7 @@ atualizado: 2026-11-05
 | [Ester](19-ester.md) | Bíblia Católica Online | 51:46 | 7.667 | Legenda manual do YouTube (pt-BR) |
 | [1 Macabeus](20-1-macabeus.md) | Bíblia Católica Online | 2:16:59 | 19.030 | Legenda manual do YouTube (pt-BR) |
 | [Jó](22-jo.md) | Bíblia Católica Online | 1:54:44 | 15.558 | Legenda manual do YouTube (pt-BR) |
-| Salmos | Bíblia Católica Online | 4:36:48 | na fila | |
+| [Salmos](23-salmos.md) | Bíblia Católica Online | 4:36:48 | 39.190 | Legenda automática do YouTube (pt-orig) |
 | Provérbios | Bíblia Católica Online | 1:34:12 | na fila | |
 | Eclesiastes | Bíblia Católica Online | 35:11 | na fila | |
 | Cânticos | Bíblia Católica Online | 18:17 | na fila | |
