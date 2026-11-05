@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | Holy Bible | 8:59:10 | 41.184 | Legenda automática do YouTube (pt-orig) |
 | [Provérbios](24-proverbios.md) | Holy Bible | 2:53:55 | 14.275 | Legenda automática do YouTube (pt-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Holy Bible | 1:00:02 | 5.330 | Legenda automática do YouTube (pt-orig) |
-| Cânticos | Holy Bible | 30:49 | na fila | |
+| [Cânticos](26-cantares.md) | Holy Bible | 30:49 | 2.692 | Legenda automática do YouTube (pt-orig) |
 | Isaías | Holy Bible | 6:49:14 | na fila | |
 | Jeremias | Holy Bible | 7:07:37 | na fila | |
 | Lamentações | Holy Bible | 34:23 | na fila | |
