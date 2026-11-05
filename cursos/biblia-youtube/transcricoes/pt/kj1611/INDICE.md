@@ -67,7 +67,7 @@ atualizado: 2026-11-05
 | [Tito](63-tito.md) | Bíblia King James. Áudio | 09:02 | 1.065 | Legenda automática do YouTube (pt-orig) |
 | [Filemom](64-filemom.md) | Bíblia King James. Áudio | 03:46 | 477 | Legenda automática do YouTube (pt-orig) |
 | [Hebreus](65-hebreus.md) | Bíblia King James. Áudio | 58:52 | 7.171 | Legenda automática do YouTube (pt-orig) |
-| Tiago | Bíblia King James, Áudio | 20:21 | na fila | |
+| [Tiago](66-tiago.md) | Bíblia King James. Áudio | 20:21 | 2.485 | Legenda automática do YouTube (pt-orig) |
 | 1 Pedro | Bíblia King James, Áudio | 21:34 | na fila | |
 | 2 Pedro | Bíblia King James, Áudio | 13:15 | na fila | |
 | 1 João | Bíblia King James, Áudio | 19:18 | na fila | |

@@ -309,7 +309,8 @@
   456,
   457,
   458,
-  459
+  459,
+  460
  ],
  "historico": [
   {
@@ -4580,6 +4581,20 @@
    "bytes_texto": 45646,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/65-hebreus.md",
+   "commit": "3dde1b82"
+  },
+  {
+   "id": 460,
+   "tag": "[BIB-0460]",
+   "titulo": "Tiago — BKJ",
+   "fim": "2026-11-05 17:57:17",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2485,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15923,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/66-tiago.md",
    "commit": ""
   }
  ],
@@ -4606,13 +4621,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 459,
-  "tag": "[BIB-0459]",
-  "titulo": "Hebreus — BKJ",
+  "msg_id": 460,
+  "tag": "[BIB-0460]",
+  "titulo": "Tiago — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:56:56",
+  "inicio": "2026-11-05 17:57:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
