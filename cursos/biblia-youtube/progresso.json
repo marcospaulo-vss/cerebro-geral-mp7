@@ -556,7 +556,8 @@
   572,
   573,
   574,
-  575
+  575,
+  576
  ],
  "historico": [
   {
@@ -8285,6 +8286,20 @@
    "bytes_texto": 32662,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/45-zacarias.md",
+   "commit": "d21c63c2"
+  },
+  {
+   "id": 576,
+   "tag": "[BIB-0576]",
+   "titulo": "Malaquias — Ave Maria (católica)",
+   "fim": "2026-11-05 19:06:58",
+   "segundos": 8.2,
+   "videos": 1,
+   "palavras": 1642,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 10206,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -8312,13 +8327,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 575,
-  "tag": "[BIB-0575]",
-  "titulo": "Zacarias — Ave Maria (católica)",
+  "msg_id": 576,
+  "tag": "[BIB-0576]",
+  "titulo": "Malaquias — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:06:30",
+  "inicio": "2026-11-05 19:06:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

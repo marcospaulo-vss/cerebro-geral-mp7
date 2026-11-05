@@ -51,7 +51,7 @@ atualizado: 2026-11-05
 | [Sofonias](43-sofonias.md) | Bíblia Católica Online | 10:29 | 1.426 | Legenda manual do YouTube (pt-BR) |
 | [Ageu](44-ageu.md) | Bíblia Católica Online | 07:41 | 973 | Legenda manual do YouTube (pt-BR) |
 | [Zacarias](45-zacarias.md) | Bíblia Católica Online | 39:01 | 5.273 | Legenda manual do YouTube (pt-BR) |
-| Malaquias | Bíblia Católica Online | 12:07 | na fila | |
+| [Malaquias](46-malaquias.md) | Bíblia Católica Online | 12:07 | 1.642 | Legenda manual do YouTube (pt-BR) |
 | Mateus | Bíblia Católica Online | 2:21:05 | na fila | |
 | Marcos | Bíblia Católica Online | 1:27:52 | na fila | |
 | Lucas | Bíblia Católica Online | 2:29:37 | na fila | |
