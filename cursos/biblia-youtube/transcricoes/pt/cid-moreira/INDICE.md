@@ -27,7 +27,7 @@ atualizado: 2026-11-05
 | [Neemias](16-neemias.md) | Holy Bible | 1:58:58 | 10.280 | Legenda automática do YouTube (pt-orig) |
 | [Ester](19-ester.md) | Holy Bible | 58:36 | 5.305 | Legenda automática do YouTube (pt-orig) |
 | Jó | Holy Bible | 3:30:01 | na fila | |
-| Salmos | Holy Bible | 8:59:10 | na fila | |
+| [Salmos](23-salmos.md) | Holy Bible | 8:59:10 | 41.184 | Legenda automática do YouTube (pt-orig) |
 | Provérbios | Holy Bible | 2:53:55 | na fila | |
 | Eclesiastes | Holy Bible | 1:00:02 | na fila | |
 | Cânticos | Holy Bible | 30:49 | na fila | |

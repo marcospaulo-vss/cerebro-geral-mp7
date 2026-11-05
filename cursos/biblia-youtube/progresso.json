@@ -604,7 +604,8 @@
   944,
   945,
   946,
-  947
+  947,
+  949
  ],
  "historico": [
   {
@@ -9005,6 +9006,20 @@
    "bytes_texto": 31480,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/19-ester.md",
+   "commit": "6522461a"
+  },
+  {
+   "id": 949,
+   "tag": "[BIB-0949]",
+   "titulo": "Salmos — Cid Moreira",
+   "fim": "2026-11-05 19:46:40",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 41184,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 247993,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/23-salmos.md",
    "commit": ""
   }
  ],
@@ -9025,7 +9040,8 @@
   "_RRfFuSzeRg": true,
   "9YFLB-3OYYI": true,
   "-TngZM9FPRk": true,
-  "vsVhNr6DAgI": true
+  "vsVhNr6DAgI": true,
+  "Sq3DmUXzWDA": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -9060,13 +9076,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 947,
-  "tag": "[BIB-0947]",
-  "titulo": "Ester — Cid Moreira",
+  "msg_id": 949,
+  "tag": "[BIB-0949]",
+  "titulo": "Salmos — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:46:10",
+  "inicio": "2026-11-05 19:46:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
