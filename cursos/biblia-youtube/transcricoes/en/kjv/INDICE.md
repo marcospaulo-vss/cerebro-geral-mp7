@@ -23,7 +23,7 @@ atualizado: 2026-11-05
 | [2 Reis](12-2-reis.md) | Audio Bible Channel | 2:26:33 | 23.679 | Legenda automática do YouTube (en-orig) |
 | [1 Crônicas](13-1-cronicas.md) | Audio Bible Channel | 2:14:44 | 20.538 | Legenda automática do YouTube (en-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Audio Bible Channel | 2:33:28 | 26.161 | Legenda automática do YouTube (en-orig) |
-| Esdras | Audio Bible Channel | 45:34 | na fila | |
+| [Esdras](15-esdras.md) | Audio Bible Channel | 45:34 | 7.420 | Legenda automática do YouTube (en-orig) |
 | Neemias | Audio Bible Channel | 1:03:49 | na fila | |
 | Ester | Audio Bible Channel | 34:32 | na fila | |
 | Jó | Audio Bible Channel | 2:03:11 | na fila | |
