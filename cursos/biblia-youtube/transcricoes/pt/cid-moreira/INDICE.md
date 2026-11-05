@@ -21,7 +21,7 @@ atualizado: 2026-11-05
 | [2 Samuel](10-2-samuel.md) | Holy Bible | 3:19:23 | 18.111 | Legenda automática do YouTube (pt-orig) |
 | [1 Reis](11-1-reis.md) | Holy Bible | 3:41:54 | 22.093 | Legenda automática do YouTube (pt-orig) |
 | [2 Reis](12-2-reis.md) | Holy Bible | 3:48:11 | 21.455 | Legenda automática do YouTube (pt-orig) |
-| 1 Crônicas | Holy Bible | 3:30:42 | na fila | |
+| [1 Crônicas](13-1-cronicas.md) | Holy Bible | 3:30:42 | 20.230 | Legenda automática do YouTube (pt-orig) |
 | 2 Crônicas | Holy Bible | 4:19:22 | na fila | |
 | Esdras | Holy Bible | 1:14:13 | na fila | |
 | Neemias | Holy Bible | 1:58:58 | na fila | |

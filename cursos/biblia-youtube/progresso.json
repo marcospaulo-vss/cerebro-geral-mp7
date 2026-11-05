@@ -599,7 +599,8 @@
   939,
   940,
   941,
-  942
+  942,
+  943
  ],
  "historico": [
   {
@@ -8930,6 +8931,20 @@
    "bytes_texto": 122977,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/12-2-reis.md",
+   "commit": "30599421"
+  },
+  {
+   "id": 943,
+   "tag": "[BIB-0943]",
+   "titulo": "1 Crônicas — Cid Moreira",
+   "fim": "2026-11-05 19:45:01",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 20230,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 115898,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -8985,13 +9000,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 942,
-  "tag": "[BIB-0942]",
-  "titulo": "2 Reis — Cid Moreira",
+  "msg_id": 943,
+  "tag": "[BIB-0943]",
+  "titulo": "1 Crônicas — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:44:40",
+  "inicio": "2026-11-05 19:44:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
