@@ -522,7 +522,8 @@
   537,
   538,
   539,
-  540
+  540,
+  541
  ],
  "historico": [
   {
@@ -7775,6 +7776,20 @@
    "bytes_texto": 76325,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/07-juizes.md",
+   "commit": "edea170f"
+  },
+  {
+   "id": 541,
+   "tag": "[BIB-0541]",
+   "titulo": "Rute — Ave Maria (católica)",
+   "fim": "2026-11-05 18:55:59",
+   "segundos": 8.6,
+   "videos": 1,
+   "palavras": 2074,
+   "origem": "Legenda manual do YouTube (pt)",
+   "bytes_texto": 12956,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/08-rute.md",
    "commit": ""
   }
  ],
@@ -7801,13 +7816,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 540,
-  "tag": "[BIB-0540]",
-  "titulo": "Juízes — Ave Maria (católica)",
+  "msg_id": 541,
+  "tag": "[BIB-0541]",
+  "titulo": "Rute — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:55:35",
+  "inicio": "2026-11-05 18:55:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

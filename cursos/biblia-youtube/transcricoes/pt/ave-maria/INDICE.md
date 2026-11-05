@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | Bíblia Católica Online | 2:37:18 | 20.984 | Legenda automática do YouTube (pt-orig) |
 | [Josué](06-josue.md) | Bíblia Católica Online | 1:48:01 | 15.045 | Legenda automática do YouTube (pt-orig) |
 | [Juízes](07-juizes.md) | Bíblia Católica Online | 1:50:56 | 12.531 | Legenda automática do YouTube (pt-orig) |
-| Rute | Bíblia Católica Online | 16:02 | na fila | |
+| [Rute](08-rute.md) | Bíblia Católica Online | 16:02 | 2.074 | Legenda manual do YouTube (pt) |
 | 1 Samuel | Bíblia Católica Online | 2:27:14 | na fila | |
 | 2 Samuel | Bíblia Católica Online | 2:02:06 | na fila | |
 | 1 Reis | Bíblia Católica Online | 2:22:40 | na fila | |
