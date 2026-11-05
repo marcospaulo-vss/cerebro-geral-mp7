@@ -587,7 +587,8 @@
   69,
   70,
   71,
-  72
+  72,
+  931
  ],
  "historico": [
   {
@@ -8750,6 +8751,20 @@
    "bytes_texto": 28554,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/naa/23-salmos.md",
+   "commit": "3f4d48eb"
+  },
+  {
+   "id": 931,
+   "tag": "[BIB-0931]",
+   "titulo": "Gênesis — Cid Moreira",
+   "fim": "2026-11-05 19:41:48",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 33812,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 191444,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/01-genesis.md",
    "commit": ""
   }
  ],
@@ -8805,13 +8820,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 72,
-  "tag": "[BIB-0072]",
-  "titulo": "Salmos — NAA",
-  "modulo": "pt/naa",
-  "submodulo": "Bíblia 100%",
+  "msg_id": 931,
+  "tag": "[BIB-0931]",
+  "titulo": "Gênesis — Cid Moreira",
+  "modulo": "pt/cid-moreira",
+  "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:38:54",
+  "inicio": "2026-11-05 19:41:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

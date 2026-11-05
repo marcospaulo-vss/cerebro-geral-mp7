@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# Cid Moreira — Bíblia narrada
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Holy Bible | 5:41:49 | 33.812 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Holy Bible | 4:54:24 | na fila | |
+| Levítico | Holy Bible | 3:30:14 | na fila | |
+| Números | Holy Bible | 5:01:05 | na fila | |
+| Deuteronômio | Holy Bible | 4:43:49 | na fila | |
+| Josué | Holy Bible | 3:07:33 | na fila | |
+| Juízes | Holy Bible | 2:57:45 | na fila | |
+| Rute | Holy Bible | 23:00 | na fila | |
+| 1 Samuel | Holy Bible | 4:12:44 | na fila | |
+| 2 Samuel | Holy Bible | 3:19:23 | na fila | |
+| 1 Reis | Holy Bible | 3:41:54 | na fila | |
+| 2 Reis | Holy Bible | 3:48:11 | na fila | |
+| 1 Crônicas | Holy Bible | 3:30:42 | na fila | |
+| 2 Crônicas | Holy Bible | 4:19:22 | na fila | |
+| Esdras | Holy Bible | 1:14:13 | na fila | |
+| Neemias | Holy Bible | 1:58:58 | na fila | |
+| Ester | Holy Bible | 58:36 | na fila | |
+| Jó | Holy Bible | 3:30:01 | na fila | |
+| Salmos | Holy Bible | 8:59:10 | na fila | |
+| Provérbios | Holy Bible | 2:53:55 | na fila | |
+| Eclesiastes | Holy Bible | 1:00:02 | na fila | |
+| Cânticos | Holy Bible | 30:49 | na fila | |
+| Isaías | Holy Bible | 6:49:14 | na fila | |
+| Jeremias | Holy Bible | 7:07:37 | na fila | |
+| Lamentações | Holy Bible | 34:23 | na fila | |
+| Ezequiel | Holy Bible | 5:49:12 | na fila | |
+| Daniel | Holy Bible | 2:01:41 | na fila | |
+| Oseias | Holy Bible | 1:05:35 | na fila | |
+| Joel | Holy Bible | 21:20 | na fila | |
+| Amós | Holy Bible | 53:10 | na fila | |
+| Obadias | Holy Bible | 07:44 | na fila | |
+| Jonas | Holy Bible | 15:41 | na fila | |
+| Miqueias | Holy Bible | 36:09 | na fila | |
+| Naum | Holy Bible | 15:51 | na fila | |
+| Habacuque | Holy Bible | 17:06 | na fila | |
+| Sofonias | Holy Bible | 20:25 | na fila | |
+| Ageu | Holy Bible | 12:40 | na fila | |
+| Zacarias | Holy Bible | 1:09:23 | na fila | |
+| Malaquias | Holy Bible | 20:03 | na fila | |
+| Mateus | Holy Bible | 4:28:25 | na fila | |
+| Marcos | Holy Bible | 2:40:26 | na fila | |
+| Lucas | Holy Bible | 4:32:01 | na fila | |
+| João | Holy Bible | 3:24:19 | na fila | |
+| Atos | Holy Bible | 4:26:01 | na fila | |
+| Romanos | Holy Bible | 1:56:41 | na fila | |
+| 1 Coríntios | Holy Bible | 1:48:49 | na fila | |
+| 2 Coríntios | Holy Bible | 1:09:51 | na fila | |
+| Gálatas | Holy Bible | 39:22 | na fila | |
+| Efésios | Holy Bible | 39:27 | na fila | |
+| Filipenses | Holy Bible | 27:03 | na fila | |
+| Colossenses | Holy Bible | 27:00 | na fila | |
+| 1 Tessalonicenses | Holy Bible | 23:21 | na fila | |
+| 2 Tessalonicenses | Holy Bible | 12:44 | na fila | |
+| 1 Timóteo | Holy Bible | 29:44 | na fila | |
+| 2 Timóteo | Holy Bible | 21:30 | na fila | |
+| Tito | Holy Bible | 11:47 | na fila | |
+| Filemom | Holy Bible | 05:21 | na fila | |
+| Hebreus | Holy Bible | 1:20:02 | na fila | |
+| Tiago | Holy Bible | 25:15 | na fila | |
+| 1 Pedro | Holy Bible | 30:49 | na fila | |
+| 2 Pedro | Holy Bible | 17:21 | na fila | |
+| 1 João | Holy Bible | 28:13 | na fila | |
+| 2 João | Holy Bible | 03:49 | na fila | |
+| 3 João | Holy Bible | 03:51 | na fila | |
+| Judas | Holy Bible | 09:20 | na fila | |
+| Apocalipse | Holy Bible | 2:22:34 | na fila | |
