@@ -657,7 +657,8 @@
   340,
   341,
   342,
-  343
+  343,
+  344
  ],
  "historico": [
   {
@@ -9801,6 +9802,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/08-rute.md",
    "commit": ""
+  },
+  {
+   "id": 344,
+   "tag": "[BIB-0344]",
+   "titulo": "1 Samuel — NVT",
+   "fim": "2026-11-05 20:22:13",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 20082,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 120016,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/09-1-samuel.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9859,13 +9874,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 343,
-  "tag": "[BIB-0343]",
-  "titulo": "Rute — NVT",
+  "msg_id": 344,
+  "tag": "[BIB-0344]",
+  "titulo": "1 Samuel — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:21:52",
+  "inicio": "2026-11-05 20:22:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
