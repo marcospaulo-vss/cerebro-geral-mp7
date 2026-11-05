@@ -542,7 +542,8 @@
   558,
   559,
   560,
-  561
+  561,
+  562
  ],
  "historico": [
   {
@@ -8075,6 +8076,20 @@
    "bytes_texto": 217244,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/30-jeremias.md",
+   "commit": "495c4633"
+  },
+  {
+   "id": 562,
+   "tag": "[BIB-0562]",
+   "titulo": "Lamentações — Ave Maria (católica)",
+   "fim": "2026-11-05 19:02:20",
+   "segundos": 8.7,
+   "videos": 1,
+   "palavras": 2935,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 18242,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -8102,13 +8117,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 561,
-  "tag": "[BIB-0561]",
-  "titulo": "Jeremias — Ave Maria (católica)",
+  "msg_id": 562,
+  "tag": "[BIB-0562]",
+  "titulo": "Lamentações — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:01:51",
+  "inicio": "2026-11-05 19:02:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -37,7 +37,7 @@ atualizado: 2026-11-05
 | [Eclesiástico](28-eclesiastico.md) | Bíblia Católica Online | 3:14:37 | 28.100 | Legenda manual do YouTube (pt-BR) |
 | [Isaías](29-isaias.md) | Bíblia Católica Online | 3:41:35 | 30.793 | Legenda manual do YouTube (pt-BR) |
 | [Jeremias](30-jeremias.md) | Bíblia Católica Online | 4:14:41 | 35.120 | Legenda manual do YouTube (pt-BR) |
-| Lamentações | Bíblia Católica Online | 24:15 | na fila | |
+| [Lamentações](31-lamentacoes.md) | Bíblia Católica Online | 24:15 | 2.935 | Legenda manual do YouTube (pt-BR) |
 | Ezequiel | Bíblia Católica Online | 3:48:28 | na fila | |
 | Daniel | Bíblia Católica Online | 1:34:32 | na fila | |
 | Oseias | Bíblia Católica Online | 30:54 | na fila | |
