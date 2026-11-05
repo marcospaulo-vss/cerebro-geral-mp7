@@ -47,7 +47,7 @@ atualizado: 2026-11-05
 | [Sofonias](43-sofonias.md) | Audio Bible Channel | 09:30 | 1.621 | Legenda automática do YouTube (en-orig) |
 | [Ageu](44-ageu.md) | Audio Bible Channel | 07:31 | 1.124 | Legenda automática do YouTube (en-orig) |
 | [Zacarias](45-zacarias.md) | Audio Bible Channel | 39:01 | 6.468 | Legenda automática do YouTube (en-orig) |
-| Malaquias | Audio Bible Channel | 11:54 | na fila | |
+| [Malaquias](46-malaquias.md) | Audio Bible Channel | 11:54 | 1.791 | Legenda automática do YouTube (en-orig) |
 | Mateus | Audio Bible Channel | 2:21:03 | na fila | |
 | Marcos | Audio Bible Channel | 1:38:13 | na fila | |
 | Lucas | Audio Bible Channel | 2:24:06 | na fila | |
