@@ -175,7 +175,8 @@
   311,
   312,
   313,
-  314
+  314,
+  315
  ],
  "historico": [
   {
@@ -2570,6 +2571,20 @@
    "bytes_texto": 150856,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/51-atos.md",
+   "commit": "3e6a136e"
+  },
+  {
+   "id": 315,
+   "tag": "[BIB-0315]",
+   "titulo": "Romanos — NTLH",
+   "fim": "2026-11-05 17:13:49",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 11744,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 67223,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/52-romanos.md",
    "commit": ""
   }
  ],
@@ -2585,13 +2600,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 314,
-  "tag": "[BIB-0314]",
-  "titulo": "Atos — NTLH",
+  "msg_id": 315,
+  "tag": "[BIB-0315]",
+  "titulo": "Romanos — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:13:25",
+  "inicio": "2026-11-05 17:13:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
