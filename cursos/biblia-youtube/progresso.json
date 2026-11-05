@@ -667,7 +667,8 @@
   350,
   351,
   352,
-  353
+  353,
+  354
  ],
  "historico": [
   {
@@ -9951,6 +9952,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/22-jo.md",
    "commit": ""
+  },
+  {
+   "id": 354,
+   "tag": "[BIB-0354]",
+   "titulo": "Salmos — NVT",
+   "fim": "2026-11-05 20:24:49",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 36341,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 217090,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/23-salmos.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -10009,13 +10024,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 353,
-  "tag": "[BIB-0353]",
-  "titulo": "Jó — NVT",
+  "msg_id": 354,
+  "tag": "[BIB-0354]",
+  "titulo": "Salmos — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:24:29",
+  "inicio": "2026-11-05 20:24:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

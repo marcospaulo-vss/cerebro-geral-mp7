@@ -27,7 +27,7 @@ atualizado: 2026-11-05
 | [Neemias](16-neemias.md) | Evangelho Eterno | 1:20:31 | 9.316 | Legenda automática do YouTube (pt-orig) |
 | [Ester](19-ester.md) | Evangelho Eterno | 40:08 | 4.844 | Legenda automática do YouTube (pt-orig) |
 | [Jó](22-jo.md) | Evangelho Eterno | 2:27:32 | 15.253 | Legenda automática do YouTube (pt-orig) |
-| Salmos | Evangelho Eterno | 5:13:31 | na fila | |
+| [Salmos](23-salmos.md) | Evangelho Eterno | 5:13:31 | 36.341 | Legenda automática do YouTube (pt-orig) |
 | Provérbios | Wesley Moura | 1:57:26 | na fila | |
 | Eclesiastes | Wesley Moura | 41:15 | na fila | |
 | Cânticos | Evangelho Eterno | 23:07 | na fila | |
