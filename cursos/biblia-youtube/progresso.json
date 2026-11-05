@@ -127,7 +127,8 @@
   725,
   726,
   727,
-  728
+  728,
+  729
  ],
  "historico": [
   {
@@ -1850,6 +1851,20 @@
    "bytes_texto": 9325,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/68-2-pedro.md",
+   "commit": "c9676c2"
+  },
+  {
+   "id": 729,
+   "tag": "[BIB-0729]",
+   "titulo": "1 João — NKJV",
+   "fim": "2026-11-05 16:59:51",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 2532,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13541,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/69-1-joao.md",
    "commit": ""
   }
  ],
@@ -1864,13 +1879,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 728,
-  "tag": "[BIB-0728]",
-  "titulo": "2 Pedro — NKJV",
+  "msg_id": 729,
+  "tag": "[BIB-0729]",
+  "titulo": "1 João — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:59:29",
+  "inicio": "2026-11-05 16:59:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
