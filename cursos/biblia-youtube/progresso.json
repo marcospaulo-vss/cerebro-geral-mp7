@@ -394,7 +394,8 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
  "historico": [
   {
@@ -5855,6 +5856,20 @@
    "bytes_texto": 116401,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/11-1-reis.md",
+   "commit": "0f2449ca"
+  },
+  {
+   "id": 12,
+   "tag": "[BIB-0012]",
+   "titulo": "2 Reis — NVI",
+   "fim": "2026-11-05 18:21:09",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 19207,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 112942,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -5881,13 +5896,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 11,
-  "tag": "[BIB-0011]",
-  "titulo": "1 Reis — NVI",
+  "msg_id": 12,
+  "tag": "[BIB-0012]",
+  "titulo": "2 Reis — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:20:48",
+  "inicio": "2026-11-05 18:21:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

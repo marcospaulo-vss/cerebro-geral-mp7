@@ -20,7 +20,7 @@ atualizado: 2026-11-05
 | [1 Samuel](09-1-samuel.md) | Holy Bible and Christianity | 2:33:48 | 20.317 | Legenda automática do YouTube (pt-orig) |
 | [2 Samuel](10-2-samuel.md) | Holy Bible and Christianity | 2:02:37 | 16.735 | Legenda automática do YouTube (pt-orig) |
 | [1 Reis](11-1-reis.md) | Holy Bible and Christianity | 2:26:51 | 20.438 | Legenda automática do YouTube (pt-orig) |
-| 2 Reis | Holy Bible and Christianity | 2:26:51 | na fila | |
+| [2 Reis](12-2-reis.md) | Holy Bible and Christianity | 2:26:51 | 19.207 | Legenda automática do YouTube (pt-orig) |
 | 1 Crônicas | Holy Bible and Christianity | 2:19:39 | na fila | |
 | 2 Crônicas | Holy Bible and Christianity | 2:39:54 | na fila | |
 | Esdras | Holy Bible and Christianity | 47:06 | na fila | |
