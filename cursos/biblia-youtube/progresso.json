@@ -655,7 +655,8 @@
   338,
   339,
   340,
-  341
+  341,
+  342
  ],
  "historico": [
   {
@@ -9771,6 +9772,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/06-josue.md",
    "commit": ""
+  },
+  {
+   "id": 342,
+   "tag": "[BIB-0342]",
+   "titulo": "Juízes — NVT",
+   "fim": "2026-11-05 20:21:40",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 15358,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 92517,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/07-juizes.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9829,13 +9844,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 341,
-  "tag": "[BIB-0341]",
-  "titulo": "Josué — NVT",
+  "msg_id": 342,
+  "tag": "[BIB-0342]",
+  "titulo": "Juízes — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:21:01",
+  "inicio": "2026-11-05 20:21:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
