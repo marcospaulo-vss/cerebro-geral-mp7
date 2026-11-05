@@ -141,7 +141,7 @@ local function hudCriar()
   local tela = hs.screen.mainScreen():frame()
   hud = hs.canvas.new({ x = tela.x + (tela.w - LARG) / 2, y = tela.y + tela.h - ALT - 34, w = LARG, h = ALT })
   hud:level(hs.canvas.windowLevels.overlay)
-  hud:behaviorAsLabels({ "canJoinAllSpaces", "stationary" })
+  hud:behaviorAsLabels({ "canJoinAllSpaces", "stationary", "fullScreenAuxiliary" })
   hud:appendElements(
     { type = "rectangle", action = "fill", fillColor = { red = .07, green = .07, blue = .08, alpha = .95 },
       roundedRectRadii = { xRadius = 16, yRadius = 16 } },
@@ -170,6 +170,9 @@ end
 local function mostrar(status, texto, cor, nivel)
   if hudFechar then hudFechar:stop(); hudFechar = nil end
   hudCriar()
+  -- a barra acompanha a tela em uso, inclusive no meio da gravação
+  local tela = hs.screen.mainScreen():frame()
+  hud:topLeft({ x = tela.x + (tela.w - LARG) / 2, y = tela.y + tela.h - ALT - 34 })
   hud["status"].text = status or ""
   if texto then hud["texto"].text = ultimosCaracteres(texto, 170) end
   if cor then hud["ponto"].fillColor = cor end
@@ -688,7 +691,7 @@ local function gravar(comando)
   local s = { arq = arq, inicio = hs.timer.secondsSinceEpoch(), confirmado = 0, ultimaPrevia = 0, ultimoTam = 0, trechos = {}, pedidosTrecho = {}, previa = "", comando = comando }
   sessao = s
   log("gravar: inicio")
-  local entrada = M.fonteTeste and { "-re", "-i", M.fonteTeste } or { "-f", "avfoundation", "-i", ":default" }
+  local entrada = (M.modoTeste and M.fonteTeste) and { "-re", "-i", M.fonteTeste } or { "-f", "avfoundation", "-i", ":default" }
   local args = { "-loglevel", "error", "-y" }
   for _, v in ipairs(entrada) do table.insert(args, v) end
   for _, v in ipairs({ "-ar", "16000", "-ac", "1", "-f", "s16le", "-flush_packets", "1", arq }) do table.insert(args, v) end
@@ -943,7 +946,7 @@ end)
 function M.testeIniciar(arquivo, comando, selecao) M.modoTeste = true; M.resultadoTeste = nil; M.selecaoTeste = selecao; M.fonteTeste = arquivo; gravar(comando) end
 function M.iaErro() return iaUltimoErro end
 function M.testeParar() parar(); M.fonteTeste = nil end
-function M.testeFim() M.modoTeste = false end
+function M.testeFim() M.modoTeste = false; M.fonteTeste = nil; M.selecaoTeste = nil end
 function M.motorPronto() return motor.pronto end
 function M.hudImagem(c) if hud then hud:imageFromCanvas():saveToFile(c); return hs.inspect(hud:frame()) .. tostring(hud:isShowing()) end return 'sem barra' end
 
