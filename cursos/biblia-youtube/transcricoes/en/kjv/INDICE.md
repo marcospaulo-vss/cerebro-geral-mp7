@@ -45,7 +45,7 @@ atualizado: 2026-11-05
 | [Naum](41-naum.md) | Audio Bible Channel | 09:17 | 1.293 | Legenda automática do YouTube (en-orig) |
 | [Habacuque](42-habacuque.md) | Audio Bible Channel | 10:25 | 1.478 | Legenda automática do YouTube (en-orig) |
 | [Sofonias](43-sofonias.md) | Audio Bible Channel | 09:30 | 1.621 | Legenda automática do YouTube (en-orig) |
-| Ageu | Audio Bible Channel | 07:31 | na fila | |
+| [Ageu](44-ageu.md) | Audio Bible Channel | 07:31 | 1.124 | Legenda automática do YouTube (en-orig) |
 | Zacarias | Audio Bible Channel | 39:01 | na fila | |
 | Malaquias | Audio Bible Channel | 11:54 | na fila | |
 | Mateus | Audio Bible Channel | 2:21:03 | na fila | |
