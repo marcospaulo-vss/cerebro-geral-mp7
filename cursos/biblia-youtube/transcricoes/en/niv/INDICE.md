@@ -24,7 +24,7 @@ atualizado: 2026-11-05
 | [1 Crônicas](13-1-cronicas.md) | Fruit Tree | 2:18:09 | 18.498 | Legenda automática do YouTube (en-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Fruit Tree | 2:34:25 | 23.810 | Legenda automática do YouTube (en-orig) |
 | [Esdras](15-esdras.md) | Fruit Tree | 44:36 | 6.298 | Legenda automática do YouTube (en-orig) |
-| Neemias | Fruit Tree | 1:07:49 | na fila | |
+| [Neemias](16-neemias.md) | Fruit Tree | 1:07:49 | 9.539 | Legenda automática do YouTube (en-orig) |
 | Ester | Fruit Tree | 33:24 | na fila | |
 | Jó | Fruit Tree | 2:01:30 | na fila | |
 | Salmos | Fruit Tree | 5:16:26 | na fila | |

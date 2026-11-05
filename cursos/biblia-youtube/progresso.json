@@ -19,7 +19,8 @@
   811,
   812,
   813,
-  814
+  814,
+  815
  ],
  "historico": [
   {
@@ -230,6 +231,20 @@
    "bytes_texto": 36280,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/15-esdras.md",
+   "commit": "e875489"
+  },
+  {
+   "id": 815,
+   "tag": "[BIB-0815]",
+   "titulo": "Neemias — NIV",
+   "fim": "2026-11-05 16:25:01",
+   "segundos": 27.7,
+   "videos": 1,
+   "palavras": 9539,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 56362,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/16-neemias.md",
    "commit": ""
   }
  ],
@@ -241,13 +256,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 814,
-  "tag": "[BIB-0814]",
-  "titulo": "Esdras — NIV",
+  "msg_id": 815,
+  "tag": "[BIB-0815]",
+  "titulo": "Neemias — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:24:03",
+  "inicio": "2026-11-05 16:24:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
