@@ -598,7 +598,8 @@
   938,
   939,
   940,
-  941
+  941,
+  942
  ],
  "historico": [
   {
@@ -8915,6 +8916,20 @@
    "bytes_texto": 126529,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/11-1-reis.md",
+   "commit": "ff363a24"
+  },
+  {
+   "id": 942,
+   "tag": "[BIB-0942]",
+   "titulo": "2 Reis — Cid Moreira",
+   "fim": "2026-11-05 19:44:45",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 21455,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 122977,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -8970,13 +8985,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 941,
-  "tag": "[BIB-0941]",
-  "titulo": "1 Reis — Cid Moreira",
+  "msg_id": 942,
+  "tag": "[BIB-0942]",
+  "titulo": "2 Reis — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:44:25",
+  "inicio": "2026-11-05 19:44:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
