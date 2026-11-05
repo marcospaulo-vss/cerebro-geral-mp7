@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | Audio Bible Channel | 3:45:01 | 38.287 | Legenda automática do YouTube (en-orig) |
 | [Êxodo](02-exodo.md) | Audio Bible Channel | 3:21:53 | 32.678 | Legenda automática do YouTube (en-orig) |
 | [Levítico](03-levitico.md) | Audio Bible Channel | 2:25:01 | 24.575 | Legenda automática do YouTube (en-orig) |
-| Números | Audio Bible Channel | 3:24:01 | na fila | |
+| [Números](04-numeros.md) | Audio Bible Channel | 3:24:01 | 32.575 | Legenda automática do YouTube (en-orig) |
 | Deuteronômio | Audio Bible Channel | 2:44:39 | na fila | |
 | Josué | Audio Bible Channel | 1:55:04 | na fila | |
 | Juízes | Audio Bible Channel | 1:43:35 | na fila | |
