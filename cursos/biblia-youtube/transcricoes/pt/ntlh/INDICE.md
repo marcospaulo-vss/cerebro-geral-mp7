@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | [Salmos](23-salmos.md) | Nova Jerusalém | 5:36:48 | 44.402 | Legenda automática do YouTube (pt-orig) |
 | [Provérbios](24-proverbios.md) | Nova Jerusalém | 1:50:15 | 14.505 | Legenda automática do YouTube (pt-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Nova Jerusalém | 39:09 | 5.461 | Legenda automática do YouTube (pt-orig) |
-| Cânticos | Nova Jerusalém | 21:23 | na fila | |
+| [Cânticos](26-cantares.md) | Nova Jerusalém | 21:23 | 2.805 | Legenda automática do YouTube (pt-orig) |
 | Isaías | Nova Jerusalém | 4:35:46 | na fila | |
 | Jeremias | Nova Jerusalém | 4:55:01 | na fila | |
 | Lamentações | Nova Jerusalém | 24:42 | na fila | |

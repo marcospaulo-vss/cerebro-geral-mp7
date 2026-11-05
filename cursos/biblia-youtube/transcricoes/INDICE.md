@@ -14,7 +14,7 @@ Por idioma e versão. Ficha, método e limites: [[cursos/biblia-youtube/CURSO]].
 | [ARA — Almeida Revista e Atualizada](pt/ara/INDICE.md) | pt | 0 / 66 | 90.0 | 0 | nada |
 | [ARC — Almeida Revista e Corrigida](pt/arc/INDICE.md) | pt | 0 / 66 | 90.0 | 0 | nada |
 | [ACF — Almeida Corrigida Fiel](pt/acf/INDICE.md) | pt | 0 / 66 | 80.2 | 0 | nada |
-| [NTLH — Nova Tradução na Linguagem de Hoje](pt/ntlh/INDICE.md) | pt | 21 / 66 | 94.9 | 414.385 | 2 João |
+| [NTLH — Nova Tradução na Linguagem de Hoje](pt/ntlh/INDICE.md) | pt | 22 / 66 | 94.9 | 417.190 | 2 João |
 | [NVT — Nova Versão Transformadora](pt/nvt/INDICE.md) | pt | 0 / 66 | 93.5 | 0 | nada |
 | [BKJ — Bíblia King James 1611](pt/kj1611/INDICE.md) | pt | 0 / 66 | 109.5 | 0 | nada |
 | [A Mensagem](pt/mensagem/INDICE.md) | pt | 0 / 66 | 96.8 | 0 | nada |
