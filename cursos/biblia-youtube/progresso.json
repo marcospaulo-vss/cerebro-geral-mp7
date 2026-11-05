@@ -14,7 +14,8 @@
   806,
   807,
   808,
-  809
+  809,
+  810
  ],
  "historico": [
   {
@@ -155,6 +156,20 @@
    "bytes_texto": 102042,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/10-2-samuel.md",
+   "commit": "5d0f734"
+  },
+  {
+   "id": 810,
+   "tag": "[BIB-0810]",
+   "titulo": "1 Reis — NIV",
+   "fim": "2026-11-05 16:21:02",
+   "segundos": 18.7,
+   "videos": 1,
+   "palavras": 21938,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 118820,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/11-1-reis.md",
    "commit": ""
   }
  ],
@@ -166,13 +181,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 809,
-  "tag": "[BIB-0809]",
-  "titulo": "2 Samuel — NIV",
+  "msg_id": 810,
+  "tag": "[BIB-0810]",
+  "titulo": "1 Reis — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:20:08",
+  "inicio": "2026-11-05 16:20:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

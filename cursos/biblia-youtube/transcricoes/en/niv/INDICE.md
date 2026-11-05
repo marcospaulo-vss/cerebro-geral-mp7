@@ -19,7 +19,7 @@ atualizado: 2026-11-05
 | [Rute](08-rute.md) | Fruit Tree | 15:17 | 2.339 | Legenda automática do YouTube (en-orig) |
 | [1 Samuel](09-1-samuel.md) | Fruit Tree | 2:26:33 | 22.408 | Legenda automática do YouTube (en-orig) |
 | [2 Samuel](10-2-samuel.md) | Fruit Tree | 2:02:41 | 18.907 | Legenda automática do YouTube (en-orig) |
-| 1 Reis | Fruit Tree | 2:19:04 | na fila | |
+| [1 Reis](11-1-reis.md) | Fruit Tree | 2:19:04 | 21.938 | Legenda automática do YouTube (en-orig) |
 | 2 Reis | Fruit Tree | 2:15:26 | na fila | |
 | 1 Crônicas | Fruit Tree | 2:18:09 | na fila | |
 | 2 Crônicas | Fruit Tree | 2:34:25 | na fila | |
