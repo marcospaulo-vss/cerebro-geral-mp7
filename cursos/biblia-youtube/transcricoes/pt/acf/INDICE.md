@@ -29,7 +29,7 @@ atualizado: 2026-11-05
 | [Jó](22-jo.md) | Bíblia Falada Fiel ACF | 1:55:04 | 16.670 | Legenda automática do YouTube (pt-orig) |
 | [Salmos](23-salmos.md) | Bíblia Falada Fiel ACF | 4:37:11 | 39.014 | Legenda automática do YouTube (pt-orig) |
 | [Provérbios](24-proverbios.md) | Bíblia Falada Fiel ACF | 1:36:20 | 14.279 | Legenda automática do YouTube (pt-orig) |
-| Eclesiastes | Bíblia Falada Fiel ACF | 33:22 | na fila | |
+| [Eclesiastes](25-eclesiastes.md) | Bíblia Falada Fiel ACF | 33:22 | 5.299 | Legenda automática do YouTube (pt-orig) |
 | Cânticos | Bíblia Falada Fiel ACF | 17:16 | na fila | |
 | Isaías | Bíblia Falada Fiel ACF | 3:43:02 | na fila | |
 | Jeremias | Bíblia Falada Fiel ACF | 4:14:13 | na fila | |
