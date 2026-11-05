@@ -34,7 +34,8 @@
   826,
   827,
   828,
-  829
+  829,
+  831
  ],
  "historico": [
   {
@@ -455,10 +456,26 @@
    "bytes_texto": 21305,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/37-amos.md",
+   "commit": "2628e20"
+  },
+  {
+   "id": 831,
+   "tag": "[BIB-0831]",
+   "titulo": "Jonas — NIV",
+   "fim": "2026-11-05 16:31:36",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1218,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 7087,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/39-jonas.md",
    "commit": ""
   }
  ],
- "sem_legenda": {},
+ "sem_legenda": {
+  "ggetmvj_sBM": true
+ },
  "indisponiveis": {},
  "erros_whisper": {},
  "tentativas": {},
@@ -466,13 +483,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 829,
-  "tag": "[BIB-0829]",
-  "titulo": "Amós — NIV",
+  "msg_id": 831,
+  "tag": "[BIB-0831]",
+  "titulo": "Jonas — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:31:05",
+  "inicio": "2026-11-05 16:31:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
