@@ -62,7 +62,7 @@ atualizado: 2026-11-05
 | [Colossenses](58-colossenses.md) | Holy Bible | 27:00 | 2.524 | Legenda automática do YouTube (pt-orig) |
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | Holy Bible | 23:21 | 2.192 | Legenda automática do YouTube (pt-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Holy Bible | 12:44 | 1.206 | Legenda automática do YouTube (pt-orig) |
-| 1 Timóteo | Holy Bible | 29:44 | na fila | |
+| [1 Timóteo](61-1-timoteo.md) | Holy Bible | 29:44 | 2.846 | Legenda automática do YouTube (pt-orig) |
 | 2 Timóteo | Holy Bible | 21:30 | na fila | |
 | Tito | Holy Bible | 11:47 | na fila | |
 | Filemom | Holy Bible | 05:21 | na fila | |

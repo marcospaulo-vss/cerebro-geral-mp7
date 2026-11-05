@@ -636,7 +636,8 @@
   980,
   981,
   982,
-  983
+  983,
+  984
  ],
  "historico": [
   {
@@ -9485,6 +9486,20 @@
    "bytes_texto": 7833,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/60-2-tessalonicenses.md",
+   "commit": "cba05165"
+  },
+  {
+   "id": 984,
+   "tag": "[BIB-0984]",
+   "titulo": "1 Timóteo — Cid Moreira",
+   "fim": "2026-11-05 20:08:54",
+   "segundos": 45.0,
+   "videos": 6,
+   "palavras": 2846,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17774,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -9544,13 +9559,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 983,
-  "tag": "[BIB-0983]",
-  "titulo": "2 Tessalonicenses — Cid Moreira",
+  "msg_id": 984,
+  "tag": "[BIB-0984]",
+  "titulo": "1 Timóteo — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:07:34",
+  "inicio": "2026-11-05 20:08:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
