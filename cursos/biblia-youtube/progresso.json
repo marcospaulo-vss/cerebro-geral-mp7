@@ -290,7 +290,8 @@
   437,
   438,
   439,
-  440
+  440,
+  441
  ],
  "historico": [
   {
@@ -4295,6 +4296,20 @@
    "bytes_texto": 19372,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/46-malaquias.md",
+   "commit": "fc185e31"
+  },
+  {
+   "id": 441,
+   "tag": "[BIB-0441]",
+   "titulo": "Mateus — BKJ",
+   "fim": "2026-11-05 17:52:08",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 22366,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 134672,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/47-mateus.md",
    "commit": ""
   }
  ],
@@ -4321,13 +4336,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 440,
-  "tag": "[BIB-0440]",
-  "titulo": "Malaquias — BKJ",
+  "msg_id": 441,
+  "tag": "[BIB-0441]",
+  "titulo": "Mateus — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:51:47",
+  "inicio": "2026-11-05 17:52:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
