@@ -74,7 +74,8 @@
   671,
   672,
   673,
-  674
+  674,
+  676
  ],
  "historico": [
   {
@@ -1055,11 +1056,26 @@
    "bytes_texto": 98870,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/06-josue.md",
+   "commit": "16f3010"
+  },
+  {
+   "id": 676,
+   "tag": "[BIB-0676]",
+   "titulo": "Rute — NKJV",
+   "fim": "2026-11-05 16:42:44",
+   "segundos": 5.9,
+   "videos": 1,
+   "palavras": 2507,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13556,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/08-rute.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "ggetmvj_sBM": true
+  "ggetmvj_sBM": true,
+  "A5uC-9WnFjQ": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -1068,13 +1084,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 674,
-  "tag": "[BIB-0674]",
-  "titulo": "Josué — NKJV",
+  "msg_id": 676,
+  "tag": "[BIB-0676]",
+  "titulo": "Rute — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:42:13",
+  "inicio": "2026-11-05 16:42:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

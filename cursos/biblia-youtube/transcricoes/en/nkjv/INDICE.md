@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | The Bible-smith Project | 2:25:11 | 27.715 | Legenda automática do YouTube (en-orig) |
 | [Josué](06-josue.md) | The Bible-smith Project | 1:42:27 | 18.474 | Legenda automática do YouTube (en-orig) |
 | Juízes | The Bible-smith Project | 1:37:27 | na fila | |
-| Rute | The Bible-smith Project | 12:54 | na fila | |
+| [Rute](08-rute.md) | The Bible-smith Project | 12:54 | 2.507 | Legenda automática do YouTube (en-orig) |
 | 1 Samuel | The Bible-smith Project | 2:06:40 | na fila | |
 | 2 Samuel | The Bible-smith Project | 1:49:07 | na fila | |
 | 1 Reis | The Bible-smith Project | 2:08:34 | na fila | |
