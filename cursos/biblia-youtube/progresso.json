@@ -227,7 +227,8 @@
   232,
   233,
   234,
-  235
+  235,
+  236
  ],
  "historico": [
   {
@@ -3350,6 +3351,20 @@
    "bytes_texto": 3870,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/38-obadias.md",
+   "commit": "6825580a"
+  },
+  {
+   "id": 236,
+   "tag": "[BIB-0236]",
+   "titulo": "Jonas — ACF",
+   "fim": "2026-11-05 17:28:04",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 1203,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7564,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/39-jonas.md",
    "commit": ""
   }
  ],
@@ -3365,13 +3380,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 235,
-  "tag": "[BIB-0235]",
-  "titulo": "Obadias — ACF",
+  "msg_id": 236,
+  "tag": "[BIB-0236]",
+  "titulo": "Jonas — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:27:44",
+  "inicio": "2026-11-05 17:27:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
