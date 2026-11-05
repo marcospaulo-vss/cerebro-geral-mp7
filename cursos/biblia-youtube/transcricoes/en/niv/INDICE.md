@@ -46,7 +46,7 @@ atualizado: 2026-11-05
 | [Habacuque](42-habacuque.md) | Fruit Tree | 09:54 | 1.324 | Legenda automática do YouTube (en-orig) |
 | [Sofonias](43-sofonias.md) | Fruit Tree | 10:34 | 1.506 | Legenda automática do YouTube (en-orig) |
 | [Ageu](44-ageu.md) | Fruit Tree | 07:39 | 1.036 | Legenda automática do YouTube (en-orig) |
-| Zacarias | Fruit Tree | 37:32 | na fila | |
+| [Zacarias](45-zacarias.md) | Fruit Tree | 37:32 | 5.645 | Legenda automática do YouTube (en-orig) |
 | Malaquias | Fruit Tree | 11:57 | na fila | |
 | Mateus | Fruit Tree | 2:36:07 | na fila | |
 | Marcos | Fruit Tree | 2:02:19 | na fila | |

@@ -40,7 +40,8 @@
   833,
   834,
   835,
-  836
+  836,
+  837
  ],
  "historico": [
   {
@@ -545,6 +546,20 @@
    "bytes_texto": 6426,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/44-ageu.md",
+   "commit": "8195f9c"
+  },
+  {
+   "id": 837,
+   "tag": "[BIB-0837]",
+   "titulo": "Zacarias — NIV",
+   "fim": "2026-11-05 16:33:13",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 5645,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 31386,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -558,13 +573,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 836,
-  "tag": "[BIB-0836]",
-  "titulo": "Ageu — NIV",
+  "msg_id": 837,
+  "tag": "[BIB-0837]",
+  "titulo": "Zacarias — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:32:52",
+  "inicio": "2026-11-05 16:33:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
