@@ -590,7 +590,8 @@
   72,
   931,
   932,
-  933
+  933,
+  934
  ],
  "historico": [
   {
@@ -8795,6 +8796,20 @@
    "bytes_texto": 127224,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/03-levitico.md",
+   "commit": "57f3bf66"
+  },
+  {
+   "id": 934,
+   "tag": "[BIB-0934]",
+   "titulo": "Números — Cid Moreira",
+   "fim": "2026-11-05 19:42:37",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 25289,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 150150,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/04-numeros.md",
    "commit": ""
   }
  ],
@@ -8850,13 +8865,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 933,
-  "tag": "[BIB-0933]",
-  "titulo": "Levítico — Cid Moreira",
+  "msg_id": 934,
+  "tag": "[BIB-0934]",
+  "titulo": "Números — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:42:15",
+  "inicio": "2026-11-05 19:42:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
