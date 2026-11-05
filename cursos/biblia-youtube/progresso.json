@@ -359,7 +359,8 @@
   641,
   642,
   643,
-  644
+  644,
+  645
  ],
  "historico": [
   {
@@ -5330,6 +5331,20 @@
    "bytes_texto": 136559,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/49-lucas.md",
+   "commit": "63072799"
+  },
+  {
+   "id": 645,
+   "tag": "[BIB-0645]",
+   "titulo": "João — KJV",
+   "fim": "2026-11-05 18:11:34",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 19138,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 99834,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/50-joao.md",
    "commit": ""
   }
  ],
@@ -5356,13 +5371,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 644,
-  "tag": "[BIB-0644]",
-  "titulo": "Lucas — KJV",
+  "msg_id": 645,
+  "tag": "[BIB-0645]",
+  "titulo": "João — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:11:13",
+  "inicio": "2026-11-05 18:11:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
