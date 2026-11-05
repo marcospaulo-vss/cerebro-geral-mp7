@@ -37,7 +37,7 @@ atualizado: 2026-11-05
 | [Ezequiel](33-ezequiel.md) | Holy Bible and Christianity | 4:17:55 | 33.601 | Legenda automática do YouTube (pt-orig) |
 | [Daniel](34-daniel.md) | Holy Bible and Christianity | 1:14:37 | 9.870 | Legenda automática do YouTube (pt-orig) |
 | [Oseias](35-oseias.md) | Holy Bible and Christianity | 36:48 | 4.529 | Legenda automática do YouTube (pt-orig) |
-| Joel | Holy Bible and Christianity | 13:50 | na fila | |
+| [Joel](36-joel.md) | Holy Bible and Christianity | 13:50 | 1.739 | Legenda automática do YouTube (pt-orig) |
 | Amós | Holy Bible and Christianity | 27:05 | na fila | |
 | Obadias | Holy Bible and Christianity | 04:19 | na fila | |
 | Jonas | Holy Bible and Christianity | 08:29 | na fila | |

@@ -411,7 +411,8 @@
   25,
   26,
   27,
-  28
+  28,
+  29
  ],
  "historico": [
   {
@@ -6110,6 +6111,20 @@
    "bytes_texto": 27488,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/35-oseias.md",
+   "commit": "70c884fd"
+  },
+  {
+   "id": 29,
+   "tag": "[BIB-0029]",
+   "titulo": "Joel — NVI",
+   "fim": "2026-11-05 18:25:48",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 1739,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10994,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/36-joel.md",
    "commit": ""
   }
  ],
@@ -6136,13 +6151,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 28,
-  "tag": "[BIB-0028]",
-  "titulo": "Oseias — NVI",
+  "msg_id": 29,
+  "tag": "[BIB-0029]",
+  "titulo": "Joel — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:25:27",
+  "inicio": "2026-11-05 18:25:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
