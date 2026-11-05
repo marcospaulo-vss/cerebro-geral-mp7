@@ -52,7 +52,7 @@ atualizado: 2026-11-05
 | [Marcos](48-marcos.md) | Nova Jerusalém | 1:57:03 | 15.476 | Legenda automática do YouTube (pt-orig) |
 | [Lucas](49-lucas.md) | Nova Jerusalém | 3:15:50 | 25.997 | Legenda automática do YouTube (pt-orig) |
 | [João](50-joao.md) | Nova Jerusalém | 2:21:48 | 19.384 | Legenda automática do YouTube (pt-orig) |
-| Atos | Nova Jerusalém | 3:06:46 | na fila | |
+| [Atos](51-atos.md) | Nova Jerusalém | 3:06:46 | 25.495 | Legenda automática do YouTube (pt-orig) |
 | Romanos | Nova Jerusalém | 1:24:40 | na fila | |
 | 1 Coríntios | Nova Jerusalém | 1:22:45 | na fila | |
 | 2 Coríntios | Nova Jerusalém | 55:08 | na fila | |
