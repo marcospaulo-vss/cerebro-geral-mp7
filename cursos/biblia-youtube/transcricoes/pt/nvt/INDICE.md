@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# NVT — Nova Versão Transformadora
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Evangelho Eterno | 4:14:31 | 32.632 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Evangelho Eterno | 4:14:31 | na fila | |
+| Levítico | Evangelho Eterno | 2:54:02 | na fila | |
+| Números | Evangelho Eterno | 4:05:32 | na fila | |
+| Deuteronômio | Evangelho Eterno | 3:19:10 | na fila | |
+| Josué | Evangelho Eterno | 2:16:28 | na fila | |
+| Juízes | Evangelho Eterno | 2:11:35 | na fila | |
+| Rute | Evangelho Eterno | 17:26 | na fila | |
+| 1 Samuel | Evangelho Eterno | 2:37:54 | na fila | |
+| 2 Samuel | Evangelho Eterno | 2:07:53 | na fila | |
+| 1 Reis | Evangelho Eterno | 2:32:33 | na fila | |
+| 2 Reis | Evangelho Eterno | 2:28:43 | na fila | |
+| 1 Crônicas | Evangelho Eterno | 2:43:50 | na fila | |
+| 2 Crônicas | Evangelho Eterno | 3:09:54 | na fila | |
+| Esdras | Evangelho Eterno | 56:19 | na fila | |
+| Neemias | Evangelho Eterno | 1:20:31 | na fila | |
+| Ester | Evangelho Eterno | 40:08 | na fila | |
+| Jó | Evangelho Eterno | 2:27:32 | na fila | |
+| Salmos | Evangelho Eterno | 5:13:31 | na fila | |
+| Provérbios | Wesley Moura | 1:57:26 | na fila | |
+| Eclesiastes | Wesley Moura | 41:15 | na fila | |
+| Cânticos | Evangelho Eterno | 23:07 | na fila | |
+| Isaías | Evangelho Eterno | 4:24:27 | na fila | |
+| Jeremias | Evangelho Eterno | 5:01:47 | na fila | |
+| Lamentações | Evangelho Eterno | 25:32 | na fila | |
+| Ezequiel | Wesley Moura | 3:56:42 | na fila | |
+| Daniel | Evangelho Eterno | 1:19:51 | na fila | |
+| Oseias | Evangelho Eterno | 41:35 | na fila | |
+| Joel | Wesley Moura | 13:35 | na fila | |
+| Amós | Wesley Moura | 27:48 | na fila | |
+| Obadias | Wesley Moura | 04:40 | na fila | |
+| Jonas | Wesley Moura | 08:22 | na fila | |
+| Miqueias | Wesley Moura | 20:58 | na fila | |
+| Naum | Wesley Moura | 09:15 | na fila | |
+| Habacuque | Wesley Moura | 10:12 | na fila | |
+| Sofonias | Wesley Moura | 10:58 | na fila | |
+| Ageu | Wesley Moura | 07:28 | na fila | |
+| Zacarias | Evangelho Eterno | 48:12 | na fila | |
+| Malaquias | Wesley Moura | 13:28 | na fila | |
+| Mateus | Evangelho Eterno | 2:51:25 | na fila | |
+| Marcos | Evangelho Eterno | 1:46:53 | na fila | |
+| Lucas | Evangelho Eterno | 2:53:35 | na fila | |
+| João | Evangelho Eterno | 2:12:57 | na fila | |
+| Atos | Evangelho Eterno | 2:47:54 | na fila | |
+| Romanos | Wesley Moura | 1:17:13 | na fila | |
+| 1 Coríntios | Wesley Moura | 1:11:42 | na fila | |
+| 2 Coríntios | Wesley Moura | 47:51 | na fila | |
+| Gálatas | Wesley Moura | 25:53 | na fila | |
+| Efésios | Wesley Moura | 24:14 | na fila | |
+| Filipenses | Wesley Moura | 17:17 | na fila | |
+| Colossenses | Wesley Moura | 15:59 | na fila | |
+| 1 Tessalonicenses | Wesley Moura | 14:20 | na fila | |
+| 2 Tessalonicenses | Wesley Moura | 07:44 | na fila | |
+| 1 Timóteo | Wesley Moura | 18:45 | na fila | |
+| 2 Timóteo | Wesley Moura | 13:18 | na fila | |
+| Tito | Wesley Moura | 08:04 | na fila | |
+| Filemom | Wesley Moura | 03:09 | na fila | |
+| Hebreus | Wesley Moura | 53:30 | na fila | |
+| Tiago | Wesley Moura | 18:09 | na fila | |
+| 1 Pedro | Wesley Moura | 19:57 | na fila | |
+| 2 Pedro | Wesley Moura | 12:01 | na fila | |
+| 1 João | Wesley Moura | 18:21 | na fila | |
+| 2 João | Wesley Moura | 02:05 | na fila | |
+| 3 João | Wesley Moura | 02:26 | na fila | |
+| Judas | Wesley Moura | 05:34 | na fila | |
+| Apocalipse | Wesley Moura | 1:20:19 | na fila | |

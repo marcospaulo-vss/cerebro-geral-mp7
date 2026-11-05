@@ -649,7 +649,8 @@
   993,
   994,
   995,
-  996
+  996,
+  336
  ],
  "historico": [
   {
@@ -9680,6 +9681,20 @@
    "bytes_texto": 69381,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/73-apocalipse.md",
+   "commit": "95a10bab"
+  },
+  {
+   "id": 336,
+   "tag": "[BIB-0336]",
+   "titulo": "Gênesis — NVT",
+   "fim": "2026-11-05 20:19:25",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 32632,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 193490,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/01-genesis.md",
    "commit": ""
   }
  ],
@@ -9739,13 +9754,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 996,
-  "tag": "[BIB-0996]",
-  "titulo": "Apocalipse — Cid Moreira",
-  "modulo": "pt/cid-moreira",
-  "submodulo": "Holy Bible",
+  "msg_id": 336,
+  "tag": "[BIB-0336]",
+  "titulo": "Gênesis — NVT",
+  "modulo": "pt/nvt",
+  "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:16:15",
+  "inicio": "2026-11-05 20:19:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
