@@ -62,7 +62,7 @@ atualizado: 2026-11-05
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | The Bible-smith Project | 13:17 | 1.847 | Legenda automática do YouTube (en-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | The Bible-smith Project | 07:11 | 1.051 | Legenda automática do YouTube (en-orig) |
 | [1 Timóteo](61-1-timoteo.md) | The Bible-smith Project | 16:48 | 2.217 | Legenda automática do YouTube (en-orig) |
-| 2 Timóteo | Main Point Ministries | 14:31 | na fila | |
+| [2 Timóteo](62-2-timoteo.md) | Main Point Ministries | 14:31 | 1.662 | Legenda automática do YouTube (en-orig) |
 | Tito | The Bible-smith Project | 07:23 | na fila | |
 | Filemom | The Bible-smith Project | 03:27 | na fila | |
 | Hebreus | The Bible-smith Project | 53:09 | na fila | |

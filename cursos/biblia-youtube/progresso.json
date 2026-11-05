@@ -120,7 +120,8 @@
   718,
   719,
   720,
-  721
+  721,
+  722
  ],
  "historico": [
   {
@@ -1745,6 +1746,20 @@
    "bytes_texto": 13365,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/61-1-timoteo.md",
+   "commit": "912742a"
+  },
+  {
+   "id": 722,
+   "tag": "[BIB-0722]",
+   "titulo": "2 Timóteo — NKJV",
+   "fim": "2026-11-05 16:57:57",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 1662,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 10198,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/62-2-timoteo.md",
    "commit": ""
   }
  ],
@@ -1759,13 +1774,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 721,
-  "tag": "[BIB-0721]",
-  "titulo": "1 Timóteo — NKJV",
+  "msg_id": 722,
+  "tag": "[BIB-0722]",
+  "titulo": "2 Timóteo — NKJV",
   "modulo": "en/nkjv",
-  "submodulo": "The Bible-smith Project",
+  "submodulo": "Main Point Ministries",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:57:37",
+  "inicio": "2026-11-05 16:57:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
