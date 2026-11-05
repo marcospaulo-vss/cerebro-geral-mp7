@@ -193,7 +193,8 @@
   329,
   330,
   331,
-  332
+  332,
+  333
  ],
  "historico": [
   {
@@ -2840,6 +2841,20 @@
    "bytes_texto": 15804,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/69-1-joao.md",
+   "commit": "3a530a33"
+  },
+  {
+   "id": 333,
+   "tag": "[BIB-0333]",
+   "titulo": "3 João — NTLH",
+   "fim": "2026-11-05 17:18:37",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 358,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 2693,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -2855,13 +2870,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 332,
-  "tag": "[BIB-0332]",
-  "titulo": "1 João — NTLH",
+  "msg_id": 333,
+  "tag": "[BIB-0333]",
+  "titulo": "3 João — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:18:17",
+  "inicio": "2026-11-05 17:18:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
