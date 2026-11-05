@@ -34,7 +34,7 @@ atualizado: 2026-11-05
 | [Isaías](29-isaias.md) | Holy Bible and Christianity | 4:16:07 | 31.902 | Legenda automática do YouTube (pt-orig) |
 | [Jeremias](30-jeremias.md) | Holy Bible and Christianity | 4:41:04 | 35.890 | Legenda automática do YouTube (pt-orig) |
 | [Lamentações](31-lamentacoes.md) | Holy Bible and Christianity | 24:02 | 3.059 | Legenda automática do YouTube (pt-orig) |
-| Ezequiel | Holy Bible and Christianity | 4:17:55 | na fila | |
+| [Ezequiel](33-ezequiel.md) | Holy Bible and Christianity | 4:17:55 | 33.601 | Legenda automática do YouTube (pt-orig) |
 | Daniel | Holy Bible and Christianity | 1:14:37 | na fila | |
 | Oseias | Holy Bible and Christianity | 36:48 | na fila | |
 | Joel | Holy Bible and Christianity | 13:50 | na fila | |
