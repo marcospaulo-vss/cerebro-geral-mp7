@@ -42,7 +42,7 @@ atualizado: 2026-11-05
 | [Obadias](38-obadias.md) | Canal Cristiano Colombia | 03:25 | 568 | Legenda automática do YouTube (es-orig) |
 | [Jonas](39-jonas.md) | Canal Cristiano Colombia | 06:53 | 1.183 | Legenda automática do YouTube (es-orig) |
 | [Miqueias](40-miqueias.md) | Canal Cristiano Colombia | 15:50 | 2.599 | Legenda automática do YouTube (es-orig) |
-| Naum | Canal Cristiano Colombia | 06:51 | na fila | |
+| [Naum](41-naum.md) | Canal Cristiano Colombia | 06:51 | 1.065 | Legenda automática do YouTube (es-orig) |
 | Habacuque | Canal Cristiano Colombia | 07:50 | na fila | |
 | Sofonias | Canal Cristiano Colombia | 08:31 | na fila | |
 | Ageu | Canal Cristiano Colombia | 06:16 | na fila | |
