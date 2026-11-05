@@ -1,0 +1,40 @@
+# Dicionário do ditado. Editou? Menu 🎙 > Recarregar.
+# Linha simples: termo que o Whisper deve reconhecer.
+# "errado => certo": troca fixa depois da transcrição (não importa maiúscula).
+
+Claude
+Claude Code
+Infobip
+ActiveCampaign
+SendFlow
+Switchy
+Unnichat
+n8n
+MCP
+skill
+hook
+webhook
+holding
+Grupo Participa
+Patrimônio Brasil
+WhatsApp
+template
+disparo
+mensageria
+Whisper
+Wispr Flow
+Hammerspoon
+Victor Hugo
+Dra. Elaine
+
+e-book do Patrimônio => webhook do Patrimônio
+ZebHawk => webhook
+Zeb Hawk => webhook
+Web Hook => webhook
+Web Hawk => webhook
+Whisper Flow => Wispr Flow
+Esper Flow => Wispr Flow
+Unichat => Unnichat
+Info Bip => Infobip
+Send Flow => SendFlow
+Active Campaign => ActiveCampaign

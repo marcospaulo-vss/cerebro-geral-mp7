@@ -1,0 +1,4 @@
+# Atalhos de voz: fale a frase da esquerda e entra o texto da direita.
+# Use \n para quebrar linha. Editou? Menu 🎙 > Recarregar.
+# Exemplo (tire o # para ativar):
+# atalho assinatura => Abraço,\nMarcos Paulo
