@@ -82,7 +82,8 @@
   680,
   681,
   682,
-  683
+  683,
+  684
  ],
  "historico": [
   {
@@ -1175,6 +1176,20 @@
    "bytes_texto": 38653,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/15-esdras.md",
+   "commit": "7e4a419"
+  },
+  {
+   "id": 684,
+   "tag": "[BIB-0684]",
+   "titulo": "Neemias — NKJV",
+   "fim": "2026-11-05 16:44:56",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 9927,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 54736,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/16-neemias.md",
    "commit": ""
   }
  ],
@@ -1189,13 +1204,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 683,
-  "tag": "[BIB-0683]",
-  "titulo": "Esdras — NKJV",
+  "msg_id": 684,
+  "tag": "[BIB-0684]",
+  "titulo": "Neemias — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:44:34",
+  "inicio": "2026-11-05 16:44:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
