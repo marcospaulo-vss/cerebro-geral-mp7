@@ -64,7 +64,7 @@ atualizado: 2026-11-05
 | [Efésios](56-efesios.md) | Bíblia Católica Online | 20:26 | 2.825 | Legenda manual do YouTube (pt-BR) |
 | [Filipenses](57-filipenses.md) | Bíblia Católica Online | 15:11 | 2.066 | Legenda manual do YouTube (pt-BR) |
 | [Colossenses](58-colossenses.md) | Bíblia Católica Online | 14:28 | 1.874 | Legenda manual do YouTube (pt-BR) |
-| 1 Tessalonicenses | Bíblia Católica Online | 13:38 | na fila | |
+| [1 Tessalonicenses](59-1-tessalonicenses.md) | Bíblia Católica Online | 13:38 | 1.777 | Legenda automática do YouTube (pt-orig) |
 | 2 Tessalonicenses | Bíblia Católica Online | 07:35 | na fila | |
 | 1 Timóteo | Bíblia Católica Online | 16:51 | na fila | |
 | 2 Timóteo | Bíblia Católica Online | 12:15 | na fila | |
