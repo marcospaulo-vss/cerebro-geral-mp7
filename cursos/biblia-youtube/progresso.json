@@ -390,7 +390,8 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "historico": [
   {
@@ -5795,6 +5796,20 @@
    "bytes_texto": 87384,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/07-juizes.md",
+   "commit": "c76eb9a5"
+  },
+  {
+   "id": 8,
+   "tag": "[BIB-0008]",
+   "titulo": "Rute — NVI",
+   "fim": "2026-11-05 18:20:06",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2097,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13219,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/08-rute.md",
    "commit": ""
   }
  ],
@@ -5821,13 +5836,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 7,
-  "tag": "[BIB-0007]",
-  "titulo": "Juízes — NVI",
+  "msg_id": 8,
+  "tag": "[BIB-0008]",
+  "titulo": "Rute — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:19:45",
+  "inicio": "2026-11-05 18:20:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
