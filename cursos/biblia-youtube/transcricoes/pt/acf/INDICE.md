@@ -72,6 +72,6 @@ atualizado: 2026-11-05
 | [2 Pedro](68-2-pedro.md) | The Audio Power | 10:19 | 732 | Legenda automática do YouTube (pt-orig) |
 | [1 João](69-1-joao.md) | The Audio Power | 15:24 | 1.508 | Legenda automática do YouTube (pt-orig) |
 | [2 João](70-2-joao.md) | The Audio Power | 01:58 | 280 | Legenda automática do YouTube (pt-orig) |
-| 3 João | The Audio Power | 02:00 | na fila | |
+| [3 João](71-3-joao.md) | The Audio Power | 02:00 | 268 | Legenda automática do YouTube (pt-orig) |
 | Judas | The Audio Power | 04:27 | na fila | |
 | Apocalipse | The Audio Power | 1:14:33 | na fila | |
