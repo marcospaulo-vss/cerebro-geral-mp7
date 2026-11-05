@@ -575,7 +575,8 @@
   593,
   594,
   595,
-  596
+  596,
+  597
  ],
  "historico": [
   {
@@ -8570,6 +8571,20 @@
    "bytes_texto": 13570,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/66-tiago.md",
+   "commit": "8c6cccd1"
+  },
+  {
+   "id": 597,
+   "tag": "[BIB-0597]",
+   "titulo": "2 Pedro — Ave Maria (católica)",
+   "fim": "2026-11-05 19:13:24",
+   "segundos": 8.9,
+   "videos": 1,
+   "palavras": 1443,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 9800,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/68-2-pedro.md",
    "commit": ""
   }
  ],
@@ -8599,13 +8614,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 596,
-  "tag": "[BIB-0596]",
-  "titulo": "Tiago — Ave Maria (católica)",
+  "msg_id": 597,
+  "tag": "[BIB-0597]",
+  "titulo": "2 Pedro — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:12:55",
+  "inicio": "2026-11-05 19:13:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -72,7 +72,7 @@ atualizado: 2026-11-05
 | [Filemom](64-filemom.md) | Bíblia Católica Online | 03:39 | 446 | Legenda manual do YouTube (pt-BR) |
 | [Hebreus](65-hebreus.md) | Bíblia Católica Online | 46:59 | 6.494 | Legenda manual do YouTube (pt-BR) |
 | [Tiago](66-tiago.md) | Bíblia Católica Online | 16:26 | 2.159 | Legenda manual do YouTube (pt-BR) |
-| 2 Pedro | Bíblia Católica Online | 10:40 | na fila | |
+| [2 Pedro](68-2-pedro.md) | Bíblia Católica Online | 10:40 | 1.443 | Legenda manual do YouTube (pt-BR) |
 | 1 João | Bíblia Católica Online | 16:19 | na fila | |
 | 2 João | Bíblia Católica Online | 02:34 | na fila | |
 | 3 João | Bíblia Católica Online | 02:44 | na fila | |
