@@ -171,7 +171,8 @@
   307,
   308,
   309,
-  310
+  310,
+  311
  ],
  "historico": [
   {
@@ -2510,6 +2511,20 @@
    "bytes_texto": 142569,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/47-mateus.md",
+   "commit": "09f86b33"
+  },
+  {
+   "id": 311,
+   "tag": "[BIB-0311]",
+   "titulo": "Marcos — NTLH",
+   "fim": "2026-11-05 17:12:37",
+   "segundos": 8.4,
+   "videos": 1,
+   "palavras": 15476,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 90787,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/48-marcos.md",
    "commit": ""
   }
  ],
@@ -2525,13 +2540,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 310,
-  "tag": "[BIB-0310]",
-  "titulo": "Mateus — NTLH",
+  "msg_id": 311,
+  "tag": "[BIB-0311]",
+  "titulo": "Marcos — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:12:02",
+  "inicio": "2026-11-05 17:12:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

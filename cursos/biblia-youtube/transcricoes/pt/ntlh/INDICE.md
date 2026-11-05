@@ -49,7 +49,7 @@ atualizado: 2026-11-05
 | [Zacarias](45-zacarias.md) | Nova Jerusalém | 46:20 | 6.069 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Nova Jerusalém | 13:57 | 1.849 | Legenda automática do YouTube (pt-orig) |
 | [Mateus](47-mateus.md) | Nova Jerusalém | 3:04:49 | 24.692 | Legenda automática do YouTube (pt-orig) |
-| Marcos | Nova Jerusalém | 1:57:03 | na fila | |
+| [Marcos](48-marcos.md) | Nova Jerusalém | 1:57:03 | 15.476 | Legenda automática do YouTube (pt-orig) |
 | Lucas | Nova Jerusalém | 3:15:50 | na fila | |
 | João | Nova Jerusalém | 2:21:48 | na fila | |
 | Atos | Nova Jerusalém | 3:06:46 | na fila | |
