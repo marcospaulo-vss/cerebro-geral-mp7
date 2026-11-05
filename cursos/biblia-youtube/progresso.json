@@ -237,7 +237,8 @@
   242,
   243,
   244,
-  245
+  245,
+  246
  ],
  "historico": [
   {
@@ -3500,6 +3501,20 @@
    "bytes_texto": 78645,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/48-marcos.md",
+   "commit": "9fbd048a"
+  },
+  {
+   "id": 246,
+   "tag": "[BIB-0246]",
+   "titulo": "Lucas — ACF",
+   "fim": "2026-11-05 17:31:33",
+   "segundos": 12.2,
+   "videos": 1,
+   "palavras": 21992,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 132053,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/acf/49-lucas.md",
    "commit": ""
   }
  ],
@@ -3515,13 +3530,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 245,
-  "tag": "[BIB-0245]",
-  "titulo": "Marcos — ACF",
+  "msg_id": 246,
+  "tag": "[BIB-0246]",
+  "titulo": "Lucas — ACF",
   "modulo": "pt/acf",
   "submodulo": "Bíblia Falada Fiel ACF",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:30:54",
+  "inicio": "2026-11-05 17:31:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

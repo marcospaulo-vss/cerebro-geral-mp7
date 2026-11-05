@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | Bíblia Falada Fiel ACF | 11:08 | 1.655 | Legenda automática do YouTube (pt-orig) |
 | [Mateus](47-mateus.md) | The Audio Power | 2:40:01 | 20.057 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Bíblia Falada Fiel ACF | 1:33:39 | 12.849 | Legenda automática do YouTube (pt-orig) |
-| Lucas | Bíblia Falada Fiel ACF | 2:36:21 | na fila | |
+| [Lucas](49-lucas.md) | Bíblia Falada Fiel ACF | 2:36:21 | 21.992 | Legenda automática do YouTube (pt-orig) |
 | João | Bíblia Falada Fiel ACF | 1:57:54 | na fila | |
 | Atos | Bíblia Falada Fiel ACF | 2:30:09 | na fila | |
 | Romanos | The Audio Power | 1:05:23 | na fila | |
