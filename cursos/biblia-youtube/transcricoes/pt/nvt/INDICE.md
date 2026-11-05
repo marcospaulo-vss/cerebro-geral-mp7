@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Evangelho Eterno | 4:14:31 | 32.632 | Legenda automática do YouTube (pt-orig) |
-| Êxodo | Evangelho Eterno | 4:14:31 | na fila | |
+| [Êxodo](02-exodo.md) | Evangelho Eterno | 4:14:31 | 27.818 | Legenda automática do YouTube (pt-orig) |
 | Levítico | Evangelho Eterno | 2:54:02 | na fila | |
 | Números | Evangelho Eterno | 4:05:32 | na fila | |
 | Deuteronômio | Evangelho Eterno | 3:19:10 | na fila | |
