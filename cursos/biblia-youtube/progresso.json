@@ -361,7 +361,8 @@
   643,
   644,
   645,
-  646
+  646,
+  647
  ],
  "historico": [
   {
@@ -5360,6 +5361,20 @@
    "bytes_texto": 132035,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/51-atos.md",
+   "commit": "543b2e6f"
+  },
+  {
+   "id": 647,
+   "tag": "[BIB-0647]",
+   "titulo": "Romanos — KJV",
+   "fim": "2026-11-05 18:12:07",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 9483,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 51981,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/kjv/52-romanos.md",
    "commit": ""
   }
  ],
@@ -5386,13 +5401,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 646,
-  "tag": "[BIB-0646]",
-  "titulo": "Atos — KJV",
+  "msg_id": 647,
+  "tag": "[BIB-0647]",
+  "titulo": "Romanos — KJV",
   "modulo": "en/kjv",
   "submodulo": "Audio Bible Channel",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:11:46",
+  "inicio": "2026-11-05 18:12:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

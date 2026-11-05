@@ -53,7 +53,7 @@ atualizado: 2026-11-05
 | [Lucas](49-lucas.md) | Audio Bible Channel | 2:24:06 | 25.977 | Legenda automática do YouTube (en-orig) |
 | [João](50-joao.md) | Audio Bible Channel | 1:57:49 | 19.138 | Legenda automática do YouTube (en-orig) |
 | [Atos](51-atos.md) | Audio Bible Channel | 2:16:56 | 24.329 | Legenda automática do YouTube (en-orig) |
-| Romanos | Audio Bible Channel | 1:04:45 | na fila | |
+| [Romanos](52-romanos.md) | Audio Bible Channel | 1:04:45 | 9.483 | Legenda automática do YouTube (en-orig) |
 | 1 Coríntios | Audio Bible Channel | 1:02:02 | na fila | |
 | 2 Coríntios | Audio Bible Channel | 39:27 | na fila | |
 | Gálatas | Audio Bible Channel | 19:35 | na fila | |
