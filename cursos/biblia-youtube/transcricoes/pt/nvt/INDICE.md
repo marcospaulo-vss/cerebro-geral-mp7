@@ -25,7 +25,7 @@ atualizado: 2026-11-05
 | [2 Crônicas](14-2-cronicas.md) | Evangelho Eterno | 3:09:54 | 22.501 | Legenda automática do YouTube (pt-orig) |
 | [Esdras](15-esdras.md) | Evangelho Eterno | 56:19 | 6.194 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Evangelho Eterno | 1:20:31 | 9.316 | Legenda automática do YouTube (pt-orig) |
-| Ester | Evangelho Eterno | 40:08 | na fila | |
+| [Ester](19-ester.md) | Evangelho Eterno | 40:08 | 4.844 | Legenda automática do YouTube (pt-orig) |
 | Jó | Evangelho Eterno | 2:27:32 | na fila | |
 | Salmos | Evangelho Eterno | 5:13:31 | na fila | |
 | Provérbios | Wesley Moura | 1:57:26 | na fila | |

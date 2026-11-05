@@ -665,7 +665,8 @@
   348,
   349,
   350,
-  351
+  351,
+  352
  ],
  "historico": [
   {
@@ -9921,6 +9922,20 @@
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/16-neemias.md",
    "commit": ""
+  },
+  {
+   "id": 352,
+   "tag": "[BIB-0352]",
+   "titulo": "Ester — NVT",
+   "fim": "2026-11-05 20:24:18",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 4844,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 29281,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvt/19-ester.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -9979,13 +9994,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 351,
-  "tag": "[BIB-0351]",
-  "titulo": "Neemias — NVT",
+  "msg_id": 352,
+  "tag": "[BIB-0352]",
+  "titulo": "Ester — NVT",
   "modulo": "pt/nvt",
   "submodulo": "Evangelho Eterno",
   "size_mb": 0,
-  "inicio": "2026-11-05 20:23:58",
+  "inicio": "2026-11-05 20:24:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
