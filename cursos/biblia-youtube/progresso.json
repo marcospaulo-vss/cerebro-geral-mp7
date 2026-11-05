@@ -132,7 +132,8 @@
   730,
   731,
   732,
-  733
+  733,
+  271
  ],
  "historico": [
   {
@@ -1925,6 +1926,20 @@
    "bytes_texto": 62139,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/73-apocalipse.md",
+   "commit": "c2f1eb9"
+  },
+  {
+   "id": 271,
+   "tag": "[BIB-0271]",
+   "titulo": "Gênesis — NTLH",
+   "fim": "2026-11-05 17:01:14",
+   "segundos": 8.4,
+   "videos": 1,
+   "palavras": 35874,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 200937,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/01-genesis.md",
    "commit": ""
   }
  ],
@@ -1939,13 +1954,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 733,
-  "tag": "[BIB-0733]",
-  "titulo": "Apocalipse — NKJV",
-  "modulo": "en/nkjv",
-  "submodulo": "The Bible-smith Project",
+  "msg_id": 271,
+  "tag": "[BIB-0271]",
+  "titulo": "Gênesis — NTLH",
+  "modulo": "pt/ntlh",
+  "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:00:49",
+  "inicio": "2026-11-05 17:01:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

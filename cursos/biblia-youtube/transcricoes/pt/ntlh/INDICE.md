@@ -1,0 +1,76 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# NTLH — Nova Tradução na Linguagem de Hoje
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Nova Jerusalém | 4:20:15 | 35.874 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | Nova Jerusalém | 3:41:29 | na fila | |
+| Levítico | Nova Jerusalém | 2:41:20 | na fila | |
+| Números | Nova Jerusalém | 3:19:40 | na fila | |
+| Deuteronômio | Nova Jerusalém | 3:12:13 | na fila | |
+| Josué | Nova Jerusalém | 2:06:15 | na fila | |
+| Juízes | Nova Jerusalém | 2:02:08 | na fila | |
+| Rute | Nova Jerusalém | 17:17 | na fila | |
+| 1 Samuel | Nova Jerusalém | 2:45:40 | na fila | |
+| 2 Samuel | Nova Jerusalém | 2:12:42 | na fila | |
+| 1 Reis | Nova Jerusalém | 2:41:35 | na fila | |
+| 2 Reis | Nova Jerusalém | 2:37:31 | na fila | |
+| 1 Crônicas | Nova Jerusalém | 2:38:10 | na fila | |
+| 2 Crônicas | Nova Jerusalém | 3:05:16 | na fila | |
+| Esdras | Nova Jerusalém | 53:50 | na fila | |
+| Neemias | Nova Jerusalém | 1:22:42 | na fila | |
+| Ester | Nova Jerusalém | 37:29 | na fila | |
+| Jó | Nova Jerusalém | 2:15:30 | na fila | |
+| Salmos | Nova Jerusalém | 5:36:48 | na fila | |
+| Provérbios | Nova Jerusalém | 1:50:15 | na fila | |
+| Eclesiastes | Nova Jerusalém | 39:09 | na fila | |
+| Cânticos | Nova Jerusalém | 21:23 | na fila | |
+| Isaías | Nova Jerusalém | 4:35:46 | na fila | |
+| Jeremias | Nova Jerusalém | 4:55:01 | na fila | |
+| Lamentações | Nova Jerusalém | 24:42 | na fila | |
+| Ezequiel | Nova Jerusalém | 4:15:07 | na fila | |
+| Daniel | Nova Jerusalém | 1:20:44 | na fila | |
+| Oseias | Nova Jerusalém | 43:09 | na fila | |
+| Joel | Nova Jerusalém | 14:40 | na fila | |
+| Amós | Nova Jerusalém | 32:55 | na fila | |
+| Obadias | Nova Jerusalém | 04:53 | na fila | |
+| Jonas | Nova Jerusalém | 09:25 | na fila | |
+| Miqueias | Nova Jerusalém | 23:54 | na fila | |
+| Naum | Nova Jerusalém | 09:21 | na fila | |
+| Habacuque | Nova Jerusalém | 11:34 | na fila | |
+| Sofonias | Nova Jerusalém | 12:59 | na fila | |
+| Ageu | Nova Jerusalém | 08:37 | na fila | |
+| Zacarias | Nova Jerusalém | 46:20 | na fila | |
+| Malaquias | Nova Jerusalém | 13:57 | na fila | |
+| Mateus | Nova Jerusalém | 3:04:49 | na fila | |
+| Marcos | Nova Jerusalém | 1:57:03 | na fila | |
+| Lucas | Nova Jerusalém | 3:15:50 | na fila | |
+| João | Nova Jerusalém | 2:21:48 | na fila | |
+| Atos | Nova Jerusalém | 3:06:46 | na fila | |
+| Romanos | Nova Jerusalém | 1:24:40 | na fila | |
+| 1 Coríntios | Nova Jerusalém | 1:22:45 | na fila | |
+| 2 Coríntios | Nova Jerusalém | 55:08 | na fila | |
+| Gálatas | Nova Jerusalém | 29:11 | na fila | |
+| Efésios | Nova Jerusalém | 28:27 | na fila | |
+| Filipenses | Nova Jerusalém | 19:45 | na fila | |
+| Colossenses | Nova Jerusalém | 19:45 | na fila | |
+| 1 Tessalonicenses | Nova Jerusalém | 16:44 | na fila | |
+| 2 Tessalonicenses | Nova Jerusalém | 09:02 | na fila | |
+| 1 Timóteo | Nova Jerusalém | 21:24 | na fila | |
+| 2 Timóteo | Nova Jerusalém | 14:53 | na fila | |
+| Tito | Nova Jerusalém | 09:17 | na fila | |
+| Filemom | Nova Jerusalém | 04:06 | na fila | |
+| Hebreus | Nova Jerusalém | 1:00:54 | na fila | |
+| Tiago | Nova Jerusalém | 18:26 | na fila | |
+| 1 Pedro | Nova Jerusalém | 21:49 | na fila | |
+| 2 Pedro | Nova Jerusalém | 13:38 | na fila | |
+| 1 João | Nova Jerusalém | 19:09 | na fila | |
+| 3 João | Nova Jerusalém | 02:32 | na fila | |
+| Judas | Nova Jerusalém | 06:09 | na fila | |
+| Apocalipse | Nova Jerusalém | 1:29:11 | na fila | |
