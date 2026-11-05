@@ -608,7 +608,8 @@
   949,
   950,
   951,
-  952
+  952,
+  953
  ],
  "historico": [
   {
@@ -9065,6 +9066,20 @@
    "bytes_texto": 16049,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/26-cantares.md",
+   "commit": "33070c9d"
+  },
+  {
+   "id": 953,
+   "tag": "[BIB-0953]",
+   "titulo": "Isaías — Cid Moreira",
+   "fim": "2026-11-05 19:47:42",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 35551,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 209764,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/29-isaias.md",
    "commit": ""
   }
  ],
@@ -9121,13 +9136,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 952,
-  "tag": "[BIB-0952]",
-  "titulo": "Cânticos — Cid Moreira",
+  "msg_id": 953,
+  "tag": "[BIB-0953]",
+  "titulo": "Isaías — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:47:22",
+  "inicio": "2026-11-05 19:47:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
