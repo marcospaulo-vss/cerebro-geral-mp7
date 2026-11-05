@@ -314,7 +314,8 @@
   461,
   462,
   463,
-  464
+  464,
+  465
  ],
  "historico": [
   {
@@ -4655,6 +4656,20 @@
    "bytes_texto": 2502,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/70-2-joao.md",
+   "commit": "e1d00794"
+  },
+  {
+   "id": 465,
+   "tag": "[BIB-0465]",
+   "titulo": "3 João — BKJ",
+   "fim": "2026-11-05 17:58:38",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 334,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 2620,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -4681,13 +4696,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 464,
-  "tag": "[BIB-0464]",
-  "titulo": "2 João — BKJ",
+  "msg_id": 465,
+  "tag": "[BIB-0465]",
+  "titulo": "3 João — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:58:15",
+  "inicio": "2026-11-05 17:58:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
