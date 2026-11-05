@@ -60,7 +60,8 @@
   853,
   854,
   855,
-  856
+  856,
+  857
  ],
  "historico": [
   {
@@ -845,6 +846,20 @@
    "bytes_texto": 3093,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/64-filemom.md",
+   "commit": "1e657b8"
+  },
+  {
+   "id": 857,
+   "tag": "[BIB-0857]",
+   "titulo": "Hebreus — NIV",
+   "fim": "2026-11-05 16:38:40",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 7081,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 39961,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -858,13 +873,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 856,
-  "tag": "[BIB-0856]",
-  "titulo": "Filemom — NIV",
+  "msg_id": 857,
+  "tag": "[BIB-0857]",
+  "titulo": "Hebreus — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:38:19",
+  "inicio": "2026-11-05 16:38:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
