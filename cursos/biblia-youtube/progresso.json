@@ -159,7 +159,8 @@
   294,
   295,
   297,
-  298
+  298,
+  299
  ],
  "historico": [
   {
@@ -2330,6 +2331,20 @@
    "bytes_texto": 32632,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/35-oseias.md",
+   "commit": "f7066c0"
+  },
+  {
+   "id": 299,
+   "tag": "[BIB-0299]",
+   "titulo": "Joel — NTLH",
+   "fim": "2026-11-05 17:08:58",
+   "segundos": 6.0,
+   "videos": 1,
+   "palavras": 1915,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11658,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/36-joel.md",
    "commit": ""
   }
  ],
@@ -2345,13 +2360,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 298,
-  "tag": "[BIB-0298]",
-  "titulo": "Oseias — NTLH",
+  "msg_id": 299,
+  "tag": "[BIB-0299]",
+  "titulo": "Joel — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:08:34",
+  "inicio": "2026-11-05 17:08:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
