@@ -294,7 +294,8 @@
   441,
   442,
   443,
-  444
+  444,
+  445
  ],
  "historico": [
   {
@@ -4355,6 +4356,20 @@
    "bytes_texto": 104977,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/50-joao.md",
+   "commit": "f41837af"
+  },
+  {
+   "id": 445,
+   "tag": "[BIB-0445]",
+   "titulo": "Atos — BKJ",
+   "fim": "2026-11-05 17:53:20",
+   "segundos": 10.0,
+   "videos": 1,
+   "palavras": 23840,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 149365,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/51-atos.md",
    "commit": ""
   }
  ],
@@ -4381,13 +4396,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 444,
-  "tag": "[BIB-0444]",
-  "titulo": "João — BKJ",
+  "msg_id": 445,
+  "tag": "[BIB-0445]",
+  "titulo": "Atos — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:52:51",
+  "inicio": "2026-11-05 17:53:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
