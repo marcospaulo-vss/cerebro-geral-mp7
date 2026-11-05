@@ -437,7 +437,8 @@
   51,
   52,
   53,
-  54
+  54,
+  55
  ],
  "historico": [
   {
@@ -6500,6 +6501,20 @@
    "bytes_texto": 14610,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/61-1-timoteo.md",
+   "commit": "e7eba2f4"
+  },
+  {
+   "id": 55,
+   "tag": "[BIB-0055]",
+   "titulo": "2 Timóteo — NVI",
+   "fim": "2026-11-05 18:32:42",
+   "segundos": 4.2,
+   "videos": 1,
+   "palavras": 1569,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10299,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/nvi/62-2-timoteo.md",
    "commit": ""
   }
  ],
@@ -6526,13 +6541,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 54,
-  "tag": "[BIB-0054]",
-  "titulo": "1 Timóteo — NVI",
+  "msg_id": 55,
+  "tag": "[BIB-0055]",
+  "titulo": "2 Timóteo — NVI",
   "modulo": "pt/nvi",
   "submodulo": "Holy Bible and Christianity",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:32:23",
+  "inicio": "2026-11-05 18:32:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
