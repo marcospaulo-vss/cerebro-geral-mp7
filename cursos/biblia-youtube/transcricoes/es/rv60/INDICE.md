@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# RVR1960 — Reina-Valera 1960
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | Canal Cristiano Colombia | 3:22:57 | 35.003 | Legenda automática do YouTube (es-orig) |
+| Êxodo | Canal Cristiano Colombia | 2:47:28 | na fila | |
+| Levítico | Canal Cristiano Colombia | 1:53:12 | na fila | |
+| Números | Canal Cristiano Colombia | 2:48:33 | na fila | |
+| Deuteronômio | Canal Cristiano Colombia | 2:20:01 | na fila | |
+| Josué | Canal Cristiano Colombia | 1:40:23 | na fila | |
+| Juízes | Canal Cristiano Colombia | 1:36:46 | na fila | |
+| Rute | Canal Cristiano Colombia | 13:00 | na fila | |
+| 1 Samuel | Canal Cristiano Colombia | 2:11:03 | na fila | |
+| 2 Samuel | Canal Cristiano Colombia | 1:46:58 | na fila | |
+| 1 Reis | Canal Cristiano Colombia | 2:08:59 | na fila | |
+| 2 Reis | Canal Cristiano Colombia | 2:01:44 | na fila | |
+| 1 Crônicas | Canal Cristiano Colombia | 1:54:32 | na fila | |
+| 2 Crônicas | Canal Cristiano Colombia | 2:15:25 | na fila | |
+| Esdras | Canal Cristiano Colombia | 40:43 | na fila | |
+| Neemias | Canal Cristiano Colombia | 57:01 | na fila | |
+| Ester | Canal Cristiano Colombia | 28:39 | na fila | |
+| Jó | Canal Cristiano Colombia | 1:35:52 | na fila | |
+| Salmos | Canal Cristiano Colombia | 3:58:51 | na fila | |
+| Provérbios | Canal Cristiano Colombia | 1:29:44 | na fila | |
+| Eclesiastes | Canal Cristiano Colombia | 29:37 | na fila | |
+| Cânticos | Canal Cristiano Colombia | 14:52 | na fila | |
+| Isaías | Canal Cristiano Colombia | 3:10:12 | na fila | |
+| Jeremias | Canal Cristiano Colombia | 3:39:14 | na fila | |
+| Lamentações | Canal Cristiano Colombia | 18:43 | na fila | |
+| Ezequiel | Canal Cristiano Colombia | 3:17:54 | na fila | |
+| Daniel | Canal Cristiano Colombia | 59:19 | na fila | |
+| Oseias | Canal Cristiano Colombia | 27:17 | na fila | |
+| Joel | Canal Cristiano Colombia | 10:24 | na fila | |
+| Amós | Canal Cristiano Colombia | 21:13 | na fila | |
+| Obadias | Canal Cristiano Colombia | 03:25 | na fila | |
+| Jonas | Canal Cristiano Colombia | 06:53 | na fila | |
+| Miqueias | Canal Cristiano Colombia | 15:50 | na fila | |
+| Naum | Canal Cristiano Colombia | 06:51 | na fila | |
+| Habacuque | Canal Cristiano Colombia | 07:50 | na fila | |
+| Sofonias | Canal Cristiano Colombia | 08:31 | na fila | |
+| Ageu | Canal Cristiano Colombia | 06:16 | na fila | |
+| Zacarias | Canal Cristiano Colombia | 32:51 | na fila | |
+| Malaquias | Canal Cristiano Colombia | 09:29 | na fila | |
+| Mateus | Canal Cristiano Colombia | 2:16:35 | na fila | |
+| Marcos | Canal Cristiano Colombia | 1:24:08 | na fila | |
+| Lucas | Canal Cristiano Colombia | 2:25:11 | na fila | |
+| João | Canal Cristiano Colombia | 1:46:43 | na fila | |
+| Atos | Canal Cristiano Colombia | 2:19:25 | na fila | |
+| Romanos | Canal Cristiano Colombia | 56:31 | na fila | |
+| 1 Coríntios | Canal Cristiano Colombia | 54:19 | na fila | |
+| 2 Coríntios | Canal Cristiano Colombia | 37:33 | na fila | |
+| Gálatas | Canal Cristiano Colombia | 18:15 | na fila | |
+| Efésios | Canal Cristiano Colombia | 18:14 | na fila | |
+| Filipenses | Canal Cristiano Colombia | 12:53 | na fila | |
+| Colossenses | Canal Cristiano Colombia | 12:14 | na fila | |
+| 1 Tessalonicenses | Canal Cristiano Colombia | 11:19 | na fila | |
+| 2 Tessalonicenses | Canal Cristiano Colombia | 06:11 | na fila | |
+| 1 Timóteo | Canal Cristiano Colombia | 14:12 | na fila | |
+| 2 Timóteo | Canal Cristiano Colombia | 10:14 | na fila | |
+| Tito | Canal Cristiano Colombia | 06:05 | na fila | |
+| Filemom | Canal Cristiano Colombia | 02:30 | na fila | |
+| Hebreus | Canal Cristiano Colombia | 40:59 | na fila | |
+| Tiago | Canal Cristiano Colombia | 14:08 | na fila | |
+| 1 Pedro | Canal Cristiano Colombia | 15:18 | na fila | |
+| 2 Pedro | Canal Cristiano Colombia | 09:32 | na fila | |
+| 1 João | Canal Cristiano Colombia | 14:21 | na fila | |
+| 2 João | Canal Cristiano Colombia | 01:49 | na fila | |
+| 3 João | Canal Cristiano Colombia | 01:54 | na fila | |
+| Judas | Canal Cristiano Colombia | 03:58 | na fila | |
+| Apocalipse | Canal Cristiano Colombia | 1:04:37 | na fila | |
