@@ -70,7 +70,8 @@
   863,
   864,
   669,
-  670
+  670,
+  671
  ],
  "historico": [
   {
@@ -995,6 +996,20 @@
    "bytes_texto": 167129,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/02-exodo.md",
+   "commit": "c03c6e7"
+  },
+  {
+   "id": 671,
+   "tag": "[BIB-0671]",
+   "titulo": "Levítico — NKJV",
+   "fim": "2026-11-05 16:41:27",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 23844,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 125430,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/03-levitico.md",
    "commit": ""
   }
  ],
@@ -1008,13 +1023,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 670,
-  "tag": "[BIB-0670]",
-  "titulo": "Êxodo — NKJV",
+  "msg_id": 671,
+  "tag": "[BIB-0671]",
+  "titulo": "Levítico — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:41:06",
+  "inicio": "2026-11-05 16:41:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
