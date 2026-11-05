@@ -6,6 +6,8 @@ status: projeção para decisão do Marcos Paulo
 
 # Projeção de custo de API · aquecimento, CPLs e carrinho
 
+> Atualização de 05/11/2026: preço medido de R$ 0,0816 por entregue. Gasto R$ 12.147,06 + 35 toques restantes = R$ 50.960,10 (aba API, TOTAL PROJETADO).
+
 Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]. Calendário: gp-operacoes, `projetos/2026-11-seminario-conjunto/concepcao.md` (CPL 1 09/11, CPL 2 10/11, CPL 3 e carrinho 11/11, replay 12/11, treplay 13/11, fechamento 15/11).
 
 Premissas: base de **15.000 leads** (média de captação, pedido do Marcos Paulo), todos recebem todo toque. Utilidade a **R$ 0,07** por envio (real do PB em 22/10). Marketing a **~R$ 0,35**: mensagem com oferta, preço ou carrinho tende a virar Marketing. Na prática ~10% não é entregue nem cobrado, e os telefones válidos são ~90% da base (26/10: 9.760 de 10.859).
