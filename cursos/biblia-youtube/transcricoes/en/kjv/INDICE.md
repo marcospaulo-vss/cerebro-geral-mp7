@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Gálatas](55-galatas.md) | Audio Bible Channel | 19:35 | 3.116 | Legenda automática do YouTube (en-orig) |
 | [Efésios](56-efesios.md) | Audio Bible Channel | 19:06 | 3.053 | Legenda automática do YouTube (en-orig) |
 | [Filipenses](57-filipenses.md) | Audio Bible Channel | 13:57 | 2.211 | Legenda automática do YouTube (en-orig) |
-| Colossenses | Audio Bible Channel | 12:45 | na fila | |
+| [Colossenses](58-colossenses.md) | Audio Bible Channel | 12:45 | 2.011 | Legenda automática do YouTube (en-orig) |
 | 1 Tessalonicenses | Audio Bible Channel | 11:50 | na fila | |
 | 2 Tessalonicenses | Audio Bible Channel | 06:44 | na fila | |
 | 1 Timóteo | Audio Bible Channel | 15:36 | na fila | |
