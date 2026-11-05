@@ -101,7 +101,8 @@
   699,
   700,
   701,
-  702
+  702,
+  703
  ],
  "historico": [
   {
@@ -1460,6 +1461,20 @@
    "bytes_texto": 8291,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/42-habacuque.md",
+   "commit": "de37cdd"
+  },
+  {
+   "id": 703,
+   "tag": "[BIB-0703]",
+   "titulo": "Sofonias — NKJV",
+   "fim": "2026-11-05 16:51:51",
+   "segundos": 7.0,
+   "videos": 1,
+   "palavras": 1571,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 9142,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -1474,13 +1489,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 702,
-  "tag": "[BIB-0702]",
-  "titulo": "Habacuque — NKJV",
+  "msg_id": 703,
+  "tag": "[BIB-0703]",
+  "titulo": "Sofonias — NKJV",
   "modulo": "en/nkjv",
   "submodulo": "The Bible-smith Project",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:51:23",
+  "inicio": "2026-11-05 16:51:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
