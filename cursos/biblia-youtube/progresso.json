@@ -517,7 +517,8 @@
   929,
   930,
   534,
-  535
+  535,
+  536
  ],
  "historico": [
   {
@@ -7700,6 +7701,20 @@
    "bytes_texto": 141970,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/02-exodo.md",
+   "commit": "36e99e65"
+  },
+  {
+   "id": 536,
+   "tag": "[BIB-0536]",
+   "titulo": "Levítico — Ave Maria (católica)",
+   "fim": "2026-11-05 18:54:26",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 17944,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 107018,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/03-levitico.md",
    "commit": ""
   }
  ],
@@ -7726,13 +7741,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 535,
-  "tag": "[BIB-0535]",
-  "titulo": "Êxodo — Ave Maria (católica)",
+  "msg_id": 536,
+  "tag": "[BIB-0536]",
+  "titulo": "Levítico — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:54:05",
+  "inicio": "2026-11-05 18:54:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

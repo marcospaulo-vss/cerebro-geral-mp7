@@ -11,7 +11,7 @@ atualizado: 2026-11-05
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Bíblia Católica Online | 3:53:24 | 28.319 | Legenda automática do YouTube (pt-orig) |
 | [Êxodo](02-exodo.md) | Bíblia Católica Online | 3:07:02 | 23.830 | Legenda automática do YouTube (pt-orig) |
-| Levítico | Bíblia Católica Online | 2:11:02 | na fila | |
+| [Levítico](03-levitico.md) | Bíblia Católica Online | 2:11:02 | 17.944 | Legenda automática do YouTube (pt-orig) |
 | Números | Bíblia Católica Online | 3:04:08 | na fila | |
 | Deuteronômio | Bíblia Católica Online | 2:37:18 | na fila | |
 | Josué | Bíblia Católica Online | 1:48:01 | na fila | |
