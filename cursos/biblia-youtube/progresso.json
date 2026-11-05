@@ -282,7 +282,8 @@
   429,
   430,
   431,
-  432
+  432,
+  433
  ],
  "historico": [
   {
@@ -4175,6 +4176,20 @@
    "bytes_texto": 9109,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/38-obadias.md",
+   "commit": "ab2d7658"
+  },
+  {
+   "id": 433,
+   "tag": "[BIB-0433]",
+   "titulo": "Jonas — BKJ",
+   "fim": "2026-11-05 17:49:59",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 2069,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13071,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/39-jonas.md",
    "commit": ""
   }
  ],
@@ -4201,13 +4216,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 432,
-  "tag": "[BIB-0432]",
-  "titulo": "Obadias — BKJ",
+  "msg_id": 433,
+  "tag": "[BIB-0433]",
+  "titulo": "Jonas — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:49:39",
+  "inicio": "2026-11-05 17:49:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
