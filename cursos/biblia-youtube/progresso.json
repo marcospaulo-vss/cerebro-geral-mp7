@@ -30,7 +30,8 @@
   822,
   823,
   824,
-  825
+  825,
+  826
  ],
  "historico": [
   {
@@ -395,6 +396,20 @@
    "bytes_texto": 196633,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/33-ezequiel.md",
+   "commit": "8fb29a7"
+  },
+  {
+   "id": 826,
+   "tag": "[BIB-0826]",
+   "titulo": "Daniel — NIV",
+   "fim": "2026-11-05 16:30:20",
+   "segundos": 5.8,
+   "videos": 1,
+   "palavras": 10581,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 60546,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/34-daniel.md",
    "commit": ""
   }
  ],
@@ -406,13 +421,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 825,
-  "tag": "[BIB-0825]",
-  "titulo": "Ezequiel — NIV",
+  "msg_id": 826,
+  "tag": "[BIB-0826]",
+  "titulo": "Daniel — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:29:58",
+  "inicio": "2026-11-05 16:30:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
