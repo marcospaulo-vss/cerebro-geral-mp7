@@ -570,7 +570,8 @@
   588,
   589,
   590,
-  591
+  591,
+  592
  ],
  "historico": [
   {
@@ -8495,6 +8496,20 @@
    "bytes_texto": 14878,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/61-1-timoteo.md",
+   "commit": "863be8f7"
+  },
+  {
+   "id": 592,
+   "tag": "[BIB-0592]",
+   "titulo": "2 Timóteo — Ave Maria (católica)",
+   "fim": "2026-11-05 19:11:42",
+   "segundos": 9.6,
+   "videos": 1,
+   "palavras": 1560,
+   "origem": "Legenda manual do YouTube (pt-BR)",
+   "bytes_texto": 10450,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/62-2-timoteo.md",
    "commit": ""
   }
  ],
@@ -8524,13 +8539,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 591,
-  "tag": "[BIB-0591]",
-  "titulo": "1 Timóteo — Ave Maria (católica)",
+  "msg_id": 592,
+  "tag": "[BIB-0592]",
+  "titulo": "2 Timóteo — Ave Maria (católica)",
   "modulo": "pt/ave-maria",
   "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:11:12",
+  "inicio": "2026-11-05 19:11:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
