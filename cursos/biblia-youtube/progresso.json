@@ -67,7 +67,8 @@
   860,
   861,
   862,
-  863
+  863,
+  864
  ],
  "historico": [
   {
@@ -950,6 +951,20 @@
    "bytes_texto": 4257,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/72-judas.md",
+   "commit": "c42c702"
+  },
+  {
+   "id": 864,
+   "tag": "[BIB-0864]",
+   "titulo": "Apocalipse — NIV",
+   "fim": "2026-11-05 16:40:39",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 11488,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 62763,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -963,13 +978,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 863,
-  "tag": "[BIB-0863]",
-  "titulo": "Judas — NIV",
+  "msg_id": 864,
+  "tag": "[BIB-0864]",
+  "titulo": "Apocalipse — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:40:18",
+  "inicio": "2026-11-05 16:40:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
