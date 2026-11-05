@@ -68,7 +68,7 @@ atualizado: 2026-11-05
 | [Filemom](64-filemom.md) | Canal Cristiano Colombia | 02:30 | 408 | Legenda automática do YouTube (es-orig) |
 | [Hebreus](65-hebreus.md) | Canal Cristiano Colombia | 40:59 | 6.555 | Legenda automática do YouTube (es-orig) |
 | [Tiago](66-tiago.md) | Canal Cristiano Colombia | 14:08 | 2.192 | Legenda automática do YouTube (es-orig) |
-| 1 Pedro | Canal Cristiano Colombia | 15:18 | na fila | |
+| [1 Pedro](67-1-pedro.md) | Canal Cristiano Colombia | 15:18 | 2.309 | Legenda automática do YouTube (es-orig) |
 | 2 Pedro | Canal Cristiano Colombia | 09:32 | na fila | |
 | 1 João | Canal Cristiano Colombia | 14:21 | na fila | |
 | 2 João | Canal Cristiano Colombia | 01:49 | na fila | |
