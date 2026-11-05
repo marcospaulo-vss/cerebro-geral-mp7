@@ -594,7 +594,8 @@
   934,
   935,
   936,
-  937
+  937,
+  938
  ],
  "historico": [
   {
@@ -8855,6 +8856,20 @@
    "bytes_texto": 94642,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/07-juizes.md",
+   "commit": "25f1a10a"
+  },
+  {
+   "id": 938,
+   "tag": "[BIB-0938]",
+   "titulo": "Rute — Cid Moreira",
+   "fim": "2026-11-05 19:43:42",
+   "segundos": 6.1,
+   "videos": 1,
+   "palavras": 2247,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13351,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/08-rute.md",
    "commit": ""
   }
  ],
@@ -8910,13 +8925,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 937,
-  "tag": "[BIB-0937]",
-  "titulo": "Juízes — Cid Moreira",
+  "msg_id": 938,
+  "tag": "[BIB-0938]",
+  "titulo": "Rute — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-05 19:43:20",
+  "inicio": "2026-11-05 19:43:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
