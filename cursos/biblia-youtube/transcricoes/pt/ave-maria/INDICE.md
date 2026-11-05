@@ -19,7 +19,7 @@ atualizado: 2026-11-05
 | [Rute](08-rute.md) | Bíblia Católica Online | 16:02 | 2.074 | Legenda manual do YouTube (pt) |
 | [1 Samuel](09-1-samuel.md) | Bíblia Católica Online | 2:27:14 | 17.878 | Legenda automática do YouTube (pt-orig) |
 | [2 Samuel](10-2-samuel.md) | Bíblia Católica Online | 2:02:06 | 14.501 | Legenda automática do YouTube (pt-orig) |
-| 1 Reis | Bíblia Católica Online | 2:22:40 | na fila | |
+| [1 Reis](11-1-reis.md) | Bíblia Católica Online | 2:22:40 | 17.972 | Legenda automática do YouTube (pt-orig) |
 | 2 Reis | Bíblia Católica Online | 2:19:03 | na fila | |
 | 1 Crônicas | Bíblia Católica Online | 2:14:25 | na fila | |
 | 2 Crônicas | Bíblia Católica Online | 2:37:29 | na fila | |
