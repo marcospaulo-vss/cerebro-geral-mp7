@@ -17,7 +17,7 @@ atualizado: 2026-11-05
 | [Josué](06-josue.md) | Holy Bible | 3:07:33 | 16.320 | Legenda automática do YouTube (pt-orig) |
 | [Juízes](07-juizes.md) | Holy Bible | 2:57:45 | 16.280 | Legenda automática do YouTube (pt-orig) |
 | [Rute](08-rute.md) | Holy Bible | 23:00 | 2.247 | Legenda automática do YouTube (pt-orig) |
-| 1 Samuel | Holy Bible | 4:12:44 | na fila | |
+| [1 Samuel](09-1-samuel.md) | Holy Bible | 4:12:44 | 19.751 | Legenda automática do YouTube (pt-orig) |
 | 2 Samuel | Holy Bible | 3:19:23 | na fila | |
 | 1 Reis | Holy Bible | 3:41:54 | na fila | |
 | 2 Reis | Holy Bible | 3:48:11 | na fila | |
