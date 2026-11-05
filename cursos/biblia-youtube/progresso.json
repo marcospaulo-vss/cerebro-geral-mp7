@@ -49,7 +49,8 @@
   842,
   843,
   844,
-  845
+  845,
+  846
  ],
  "historico": [
   {
@@ -680,6 +681,20 @@
    "bytes_texto": 52860,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/53-1-corintios.md",
+   "commit": "5af94f5"
+  },
+  {
+   "id": 846,
+   "tag": "[BIB-0846]",
+   "titulo": "2 Coríntios — NIV",
+   "fim": "2026-11-05 16:35:45",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 9538,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 53149,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/niv/54-2-corintios.md",
    "commit": ""
   }
  ],
@@ -693,13 +708,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 845,
-  "tag": "[BIB-0845]",
-  "titulo": "1 Coríntios — NIV",
+  "msg_id": 846,
+  "tag": "[BIB-0846]",
+  "titulo": "2 Coríntios — NIV",
   "modulo": "en/niv",
   "submodulo": "Fruit Tree",
   "size_mb": 0,
-  "inicio": "2026-11-05 16:35:24",
+  "inicio": "2026-11-05 16:35:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
