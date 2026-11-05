@@ -267,7 +267,8 @@
   403,
   404,
   407,
-  409
+  409,
+  410
  ],
  "historico": [
   {
@@ -3950,6 +3951,20 @@
    "bytes_texto": 22579,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/08-rute.md",
+   "commit": "774bf4ce"
+  },
+  {
+   "id": 410,
+   "tag": "[BIB-0410]",
+   "titulo": "1 Samuel — BKJ",
+   "fim": "2026-11-05 17:44:48",
+   "segundos": 5.9,
+   "videos": 1,
+   "palavras": 25502,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 151684,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/09-1-samuel.md",
    "commit": ""
   }
  ],
@@ -3968,13 +3983,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 409,
-  "tag": "[BIB-0409]",
-  "titulo": "Rute — BKJ",
+  "msg_id": 410,
+  "tag": "[BIB-0410]",
+  "titulo": "1 Samuel — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:44:25",
+  "inicio": "2026-11-05 17:44:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

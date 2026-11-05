@@ -17,7 +17,7 @@ atualizado: 2026-11-05
 | [Josué](06-josue.md) | Bíblia King James. Áudio | 2:35:07 | 18.876 | Legenda automática do YouTube (pt-orig) |
 | Juízes | Bíblia King James, Áudio | 2:31:39 | na fila | |
 | [Rute](08-rute.md) | Bíblia King James. Áudio | 29:42 | 3.737 | Legenda automática do YouTube (pt-orig) |
-| 1 Samuel | Bíblia King James, Áudio | 3:21:40 | na fila | |
+| [1 Samuel](09-1-samuel.md) | Bíblia King James. Áudio | 3:21:40 | 25.502 | Legenda automática do YouTube (pt-orig) |
 | 2 Samuel | Bíblia King James, Áudio | 2:43:21 | na fila | |
 | 1 Reis | Bíblia King James, Áudio | 3:13:25 | na fila | |
 | 2 Reis | Bíblia King James, Áudio | 3:02:44 | na fila | |
