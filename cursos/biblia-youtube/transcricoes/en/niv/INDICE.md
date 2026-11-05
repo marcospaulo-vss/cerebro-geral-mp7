@@ -60,7 +60,7 @@ atualizado: 2026-11-05
 | [Efésios](56-efesios.md) | Fruit Tree | 20:25 | 3.094 | Legenda automática do YouTube (en-orig) |
 | [Filipenses](57-filipenses.md) | Fruit Tree | 15:24 | 2.301 | Legenda automática do YouTube (en-orig) |
 | [Colossenses](58-colossenses.md) | Fruit Tree | 14:07 | 2.076 | Legenda automática do YouTube (en-orig) |
-| 1 Tessalonicenses | Fruit Tree | 12:24 | na fila | |
+| [1 Tessalonicenses](59-1-tessalonicenses.md) | Fruit Tree | 12:24 | 1.965 | Legenda automática do YouTube (en-orig) |
 | 2 Tessalonicenses | Fruit Tree | 07:08 | na fila | |
 | 1 Timóteo | Fruit Tree | 17:08 | na fila | |
 | 2 Timóteo | Fruit Tree | 12:22 | na fila | |
