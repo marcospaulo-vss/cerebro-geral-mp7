@@ -474,7 +474,8 @@
   886,
   887,
   888,
-  889
+  889,
+  890
  ],
  "historico": [
   {
@@ -7055,6 +7056,20 @@
    "bytes_texto": 18589,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/31-lamentacoes.md",
+   "commit": "7a0742fe"
+  },
+  {
+   "id": 890,
+   "tag": "[BIB-0890]",
+   "titulo": "Ezequiel — RVR1960",
+   "fim": "2026-11-05 18:42:32",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 34305,
+   "origem": "Legenda automática do YouTube (es-orig)",
+   "bytes_texto": 198591,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/es/rv60/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -7081,13 +7096,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 889,
-  "tag": "[BIB-0889]",
-  "titulo": "Lamentações — RVR1960",
+  "msg_id": 890,
+  "tag": "[BIB-0890]",
+  "titulo": "Ezequiel — RVR1960",
   "modulo": "es/rv60",
   "submodulo": "Canal Cristiano Colombia",
   "size_mb": 0,
-  "inicio": "2026-11-05 18:42:11",
+  "inicio": "2026-11-05 18:42:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
