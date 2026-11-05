@@ -265,7 +265,8 @@
   270,
   402,
   403,
-  404
+  404,
+  407
  ],
  "historico": [
   {
@@ -3920,13 +3921,29 @@
    "bytes_texto": 142901,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/03-levitico.md",
+   "commit": "6dee64c1"
+  },
+  {
+   "id": 407,
+   "tag": "[BIB-0407]",
+   "titulo": "Josué — BKJ",
+   "fim": "2026-11-05 17:43:57",
+   "segundos": 6.5,
+   "videos": 1,
+   "palavras": 18876,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 113652,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/kj1611/06-josue.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
   "ggetmvj_sBM": true,
   "A5uC-9WnFjQ": true,
-  "GG05o86DxV4": true
+  "GG05o86DxV4": true,
+  "soRKakLkwpY": true,
+  "q0T0H8rONj4": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -3935,13 +3952,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 404,
-  "tag": "[BIB-0404]",
-  "titulo": "Levítico — BKJ",
+  "msg_id": 407,
+  "tag": "[BIB-0407]",
+  "titulo": "Josué — BKJ",
   "modulo": "pt/kj1611",
   "submodulo": "Bíblia King James, Áudio",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:43:05",
+  "inicio": "2026-11-05 17:43:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

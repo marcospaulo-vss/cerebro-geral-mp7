@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | Bíblia King James. Áudio | 3:10:00 | 23.547 | Legenda automática do YouTube (pt-orig) |
 | Números | Bíblia King James, Áudio | 4:21:20 | na fila | |
 | Deuteronômio | Bíblia King James, Áudio | 3:42:45 | na fila | |
-| Josué | Bíblia King James, Áudio | 2:35:07 | na fila | |
+| [Josué](06-josue.md) | Bíblia King James. Áudio | 2:35:07 | 18.876 | Legenda automática do YouTube (pt-orig) |
 | Juízes | Bíblia King James, Áudio | 2:31:39 | na fila | |
 | Rute | Bíblia King James, Áudio | 29:42 | na fila | |
 | 1 Samuel | Bíblia King James, Áudio | 3:21:40 | na fila | |
