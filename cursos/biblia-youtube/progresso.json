@@ -180,7 +180,8 @@
   316,
   317,
   318,
-  319
+  319,
+  320
  ],
  "historico": [
   {
@@ -2645,6 +2646,20 @@
    "bytes_texto": 22682,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/56-efesios.md",
+   "commit": "68408d9e"
+  },
+  {
+   "id": 320,
+   "tag": "[BIB-0320]",
+   "titulo": "Filipenses — NTLH",
+   "fim": "2026-11-05 17:15:10",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 2712,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 16301,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -2660,13 +2675,13 @@
  "revisar": [],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 319,
-  "tag": "[BIB-0319]",
-  "titulo": "Efésios — NTLH",
+  "msg_id": 320,
+  "tag": "[BIB-0320]",
+  "titulo": "Filipenses — NTLH",
   "modulo": "pt/ntlh",
   "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-05 17:14:49",
+  "inicio": "2026-11-05 17:15:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
