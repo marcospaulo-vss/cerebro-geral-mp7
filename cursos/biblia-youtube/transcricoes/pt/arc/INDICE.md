@@ -28,7 +28,7 @@ atualizado: 2026-11-05
 | [Ester](19-ester.md) | A Biblia Completa | 35:26 | 5.288 | Legenda automática do YouTube (pt-orig) |
 | [Jó](22-jo.md) | A Biblia Completa | 2:08:31 | 16.697 | Legenda automática do YouTube (pt-orig) |
 | [Salmos](23-salmos.md) | A Biblia Completa | 5:00:48 | 38.577 | Legenda automática do YouTube (pt-orig) |
-| Provérbios | A Biblia Completa | 1:47:31 | na fila | |
+| [Provérbios](24-proverbios.md) | A Biblia Completa | 1:47:31 | 14.144 | Legenda automática do YouTube (pt-orig) |
 | Eclesiastes | A Biblia Completa | 36:09 | na fila | |
 | Cânticos | A Biblia Completa | 18:17 | na fila | |
 | Isaías | Bíblia JFA Offline | 4:55:43 | na fila | |

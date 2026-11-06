@@ -762,7 +762,8 @@
   154,
   155,
   156,
-  157
+  157,
+  158
  ],
  "historico": [
   {
@@ -11375,6 +11376,20 @@
    "bytes_texto": 228645,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/23-salmos.md",
+   "commit": "688caa92"
+  },
+  {
+   "id": 158,
+   "tag": "[BIB-0158]",
+   "titulo": "Provérbios — ARC",
+   "fim": "2026-11-05 22:29:43",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 14144,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 83149,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/24-proverbios.md",
    "commit": ""
   }
  ],
@@ -11710,13 +11725,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 157,
-  "tag": "[BIB-0157]",
-  "titulo": "Salmos — ARC",
+  "msg_id": 158,
+  "tag": "[BIB-0158]",
+  "titulo": "Provérbios — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:29:22",
+  "inicio": "2026-11-05 22:29:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
