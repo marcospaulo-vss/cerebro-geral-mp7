@@ -1,0 +1,105 @@
+{
+ "video_id": "riphhjc2_SU",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "55:58",
+ "fora_do_ensino": [
+  {"ini": "29:24", "fim": "30:44", "tipo": "louvor"},
+  {"ini": "48:04", "fim": "49:23", "tipo": "louvor"},
+  {"ini": "55:58", "fim": "57:16", "tipo": "louvor"},
+  {"ini": "57:16", "fim": "59:55", "tipo": "apelo"},
+  {"ini": "59:55", "fim": "1:02:37", "tipo": "aviso"},
+  {"ini": "1:02:37", "fim": "1:03:55", "tipo": "apelo"}
+ ],
+ "texto_base": ["Jó 1:1-22"],
+ "tese": "Posicionamento vale mais que condição: Jó perdeu tudo e não perdeu a posição de adorador. Deus avalia o caráter, não as posses, e a dor revela quem a pessoa é.",
+ "resumo": "Ele lê Jó 1 e começa pelo que Deus diz de Jó: fala de integridade, não de empresas e contas. Daí separa bênção de posses e provisão de aprovação. Mostra a tese do diabo, que Jó só ama a Deus porque tem, e a resposta de Deus, que permite a perda dentro de um limite para a essência aparecer. Jó perde tudo em um dia e adora. Deus não responde às perguntas de Jó, e a saída é confiar sem entender. Com Jó 29 e 19, mostra que o homem respeita resultado e Deus respeita posicionamento. Em Jó 42, Jó perdeu a condição mas não a posição, e Deus devolve o dobro, menos nos filhos, porque ele não os perdeu: Deus os guardou.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "Jó e o testemunho de Deus", "ideia": "Lê Jó 1:1-8. Quando Deus fala de Jó, fala de integridade e caráter, e não de gado, empresas ou contas. Deus não avalia a pessoa pelo que ela tem."},
+  {"t": "05:21", "titulo": "Posses não medem a bênção", "ideia": "As pessoas ligam bênção a coisas, mas a bênção de Deus está ligada ao caráter. A provisão não significa aprovação, e a escassez não significa espiritualidade."},
+  {"t": "10:48", "titulo": "A tese do diabo e a dor que revela", "ideia": "Em Jó 1:9-11 o diabo diz que Jó só é porque tem. Deus permite a perda para mostrar quem Jó é, e com Deuteronômio 8:2 ele conclui que a dor revela caráter."},
+  {"t": "16:06", "titulo": "O limite e o culto atacado", "ideia": "Deus autoriza tocar nos bens e nos filhos, mas não na vida de Jó. A luta tem limite. A primeira perda são os bois do sacrifício: o diabo mira primeiro o culto."},
+  {"t": "21:21", "titulo": "Tudo em um dia", "ideia": "Camelos, ovelhas, servos e dez filhos em um único dia. Ele pede para ninguém dizer mais que está na luta de Jó."},
+  {"t": "22:44", "titulo": "Jó adorou sem motivos", "ideia": "Jó tinha motivos para dizer que Deus era injusto e adorou. Pergunta o que Deus vai achar em quem for apertado: adoração ou murmuração."},
+  {"t": "25:25", "titulo": "Confiar sem entender", "ideia": "Jó faz 16 perguntas e Deus não responde nenhuma, mas faz 70. Jó não precisa entender, precisa confiar. Quem tenta entender Deus entra em colapso, e o texto de Salmos 42 manda esperar em Deus."},
+  {"t": "36:10", "titulo": "Nu eu vim", "ideia": "Com hospital, prisão e cemitério, mostra o que importa. Se no fim a pessoa não leva nada, não deve brigar no meio pelo que não vai levar."},
+  {"t": "40:09", "titulo": "O homem respeita resultado", "ideia": "Em Jó 29 os anciãos se levantavam para Jó e depois não mais. O homem respeita resultado e muita gente se relaciona com o resultado, mas Jó sabe que seu redentor vive e se levantará."},
+  {"t": "49:23", "titulo": "Condição e posição", "ideia": "Em Jó 42:10 o Senhor vira o cativeiro quando Jó ora pelos amigos estáveis. Ele perdeu a condição, não a posição, e no reino de Deus posicionamento vale mais que condição."},
+  {"t": "52:03", "titulo": "O dobro e os dez filhos", "ideia": "Deus dá o dobro de ovelhas, camelos, bois e jumentas, mas só dez filhos, não vinte. Os primeiros dez não foram perdidos, Deus os guardou, e há respostas que só virão no céu."}
+ ],
+ "temas": ["posicionamento", "sofrimento-e-processo", "responsabilidade-e-carater", "adoracao-e-louvor", "carater-de-deus", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "bom-momento", "t": "08:03", "nota": "A provisão e o crescimento financeiro não são sinal de aprovação de Deus."},
+  {"id": "gigante", "t": "16:06", "nota": "A luta que a pessoa enfrenta tem um limite estabelecido por Deus, que não perde o controle."},
+  {"id": "injustica", "t": "24:04", "nota": "Jó tinha motivos para dizer que era injusto e adorou: a pergunta é o que Deus acha na hora da luta."},
+  {"id": "esperando", "t": "33:23", "nota": "Quem sofre sem entender deve esperar em Deus, que não se esqueceu nem desistiu."},
+  {"id": "rejeitado", "t": "41:27", "nota": "Muita gente não está com a pessoa, está com o resultado dela. Se o homem não honra, quem escolheu a pessoa se levanta."},
+  {"id": "perda", "t": "54:39", "nota": "Muita coisa que se pensa ter perdido, Deus guardou, e tem respostas que só virão no céu."}
+ ],
+ "personagens": ["Jó", "Satanás"],
+ "passagens": [
+  {"ref": "Jó 1:1-5", "t": "00:01", "uso": "Quem era Jó: íntegro, reto, rico e pai zeloso."},
+  {"ref": "Jó 1:6-8", "t": "02:38", "uso": "Deus dá testemunho do caráter de Jó diante de Satanás."},
+  {"ref": "Jó 1:9-11", "t": "10:48", "uso": "A tese do diabo: Jó só ama a Deus porque tem."},
+  {"ref": "Deuteronômio 8:2", "t": "13:24", "uso": "Deus guiou o povo no deserto para provar o que havia no coração."},
+  {"ref": "Jó 1:12", "t": "16:06", "uso": "Deus dá limite ao diabo: tocar em tudo que Jó tem, mas não nele."},
+  {"ref": "Jó 1:13-19", "t": "17:23", "uso": "As perdas de Jó em um único dia."},
+  {"ref": "Jó 1:20-22", "t": "22:44", "uso": "Jó rasga o manto, se lança em terra e adora."},
+  {"ref": "Salmos 42:5", "t": "33:23", "uso": "Por que se abate a alma: espera em Deus."},
+  {"ref": "Eclesiastes 7:2", "t": "38:51", "uso": "É melhor ir a um velório do que a uma festa."},
+  {"ref": "Jó 29:7-8", "t": "40:09", "uso": "Antes os anciãos se levantavam quando Jó chegava."},
+  {"ref": "Jó 19:25", "t": "42:49", "uso": "Eu sei que meu redentor vive e por fim se levantará."},
+  {"ref": "Isaías 43:13", "t": "48:04", "uso": "Ninguém pode fazer escapar das mãos de Deus."},
+  {"ref": "Jó 42:10", "t": "49:23", "uso": "O Senhor vira o cativeiro de Jó quando ele ora pelos amigos."},
+  {"ref": "Jó 42:12-13", "t": "52:03", "uso": "Deus dá o dobro dos bens e os mesmos dez filhos."}
+ ],
+ "achados": [
+  {"t": "02:38", "ref": "Jó 1:8", "observacao": "Quando Deus fala de Jó, fala de homem íntegro, reto, temente a Deus e que se desvia do mal. Não cita empresas nem conta bancária.", "conclusao": "Deus não avalia a pessoa pelo que ela tem, e sim pelo caráter."},
+  {"t": "12:05", "ref": "Jó 1:9-11", "observacao": "Para Deus, Jó tem porque é. Para o diabo, Jó é porque tem.", "conclusao": "O diabo diz que ninguém ama a Deus mais do que ao dinheiro, à família e a si mesmo, e Deus permite a prova para mostrar que tem como."},
+  {"t": "14:48", "ref": "Deuteronômio 8:2", "observacao": "Deus deixou o povo 40 anos no deserto para humilhar e provar o que havia no coração.", "conclusao": "Deus permite a crise e a dor para a essência da pessoa aparecer, e a dor revela caráter."},
+  {"t": "16:06", "ref": "Jó 1:12", "observacao": "Deus põe tudo na mão do diabo, mas diz que ele não toca na alma de Jó.", "conclusao": "O diabo não vai além do limite que Deus estabeleceu, e a luta de cada um tem um limite."},
+  {"t": "18:42", "ref": "Jó 1:14-15", "observacao": "A primeira perda são os bois e jumentas, e Jó usava os bois para sacrificar.", "conclusao": "O diabo é estratégico: a primeira coisa que ele tenta tocar é o culto e a adoração."},
+  {"t": "28:02", "ref": null, "observacao": "Jó faz 16 perguntas a Deus e nenhuma é respondida de forma direta. Deus faz 70 perguntas a Jó.", "conclusao": "Deus faz o que faz porque é o que é: a pessoa não precisa entender, precisa confiar."},
+  {"t": "50:41", "ref": "Jó 42:10", "observacao": "Jó, quebrado, ora pelos amigos, que estavam estáveis, e é nesse momento que o Senhor vira o cativeiro.", "conclusao": "Jó perdeu a condição mas não a posição, e no reino de Deus posicionamento vale mais que condição."},
+  {"t": "53:22", "ref": "Jó 42:13", "observacao": "Deus dá em dobro o que Jó perdeu, mas dá dez filhos e não vinte, porque Jó não perdeu os primeiros dez.", "conclusao": "O que a pessoa pensa que perdeu, Deus pode ter guardado, e há respostas que só virão no céu."}
+ ],
+ "frases": [
+  {"t": "04:01", "texto": "Deus não te avalia pelo que você tem.", "destaque": true},
+  {"t": "06:41", "texto": "Pare de associar que você é abençoado por aquilo que você tem.", "destaque": false},
+  {"t": "06:41", "texto": "A proposta do evangelho não é o que você conquistou depois que você se tornou crente, mas quem você se tornou depois que você começou a caminhar com Cristo.", "destaque": false},
+  {"t": "08:03", "texto": "A provisão não significa aprovação.", "destaque": false},
+  {"t": "08:03", "texto": "A sua escassez também não fala nada sobre a sua espiritualidade.", "destaque": false},
+  {"t": "13:24", "texto": "A dor também revela caráter.", "destaque": true},
+  {"t": "16:06", "texto": "A luta que você tá enfrentando tem um limite estabelecido por Deus.", "destaque": true},
+  {"t": "17:23", "texto": "Deus não perde o controle de nada.", "destaque": false},
+  {"t": "24:04", "texto": "A pergunta é: o que Deus vai achar em você o dia que ele te apertar?", "destaque": false},
+  {"t": "26:43", "texto": "Deus faz o que faz porque ele é o que é.", "destaque": false},
+  {"t": "28:02", "texto": "Jó, você não precisa entender, você precisa confiar.", "destaque": false},
+  {"t": "37:31", "texto": "Se no fim você não vai levar nada, porque você briga tanto no meio pelas coisas que no fim você não vai levar?", "destaque": false},
+  {"t": "41:27", "texto": "Deus respeita posicionamento.", "destaque": false},
+  {"t": "45:26", "texto": "Não se preocupe. Se o homem não se levantar para te honrar, quem te escolheu vai se levantar.", "destaque": true},
+  {"t": "50:41", "texto": "No reino de Deus, posicionamento vale mais que condição.", "destaque": true},
+  {"t": "55:58", "texto": "Tem mistérios que Deus só vai revelar para você no céu.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "36:10", "tipo": "ilustracao", "titulo": "Três lugares antes de morrer", "resumo": "Diz que todo homem deveria visitar o hospital, onde a saúde vale mais que tudo, a prisão, onde se vê o poder das escolhas, e o cemitério, onde se vê que o fim é igual para todos e que nada se leva."},
+  {"t": "40:09", "tipo": "analogia", "titulo": "Quem se levanta para receber", "resumo": "Usa o exemplo de receber um presidente de outro país: ninguém recebe sentado quem honra. Levantar é dizer com o corpo que se respeita a história da pessoa, e é isso que os anciãos deixaram de fazer com Jó."},
+  {"t": "45:26", "tipo": "ilustracao", "titulo": "A igreja que se levantou sem ele pedir", "resumo": "Depois de citar o redentor que se levanta, a igreja toda se levanta sem ninguém pedir. Ele usa o momento para dizer que levantar é agir, como Jesus que se levanta na tempestade, e que Jó dizia que Deus vai agir."}
+ ],
+ "aplicacoes": [
+  "Medir a bênção e a aprovação de Deus pelo caráter, não pelo que se tem.",
+  "Adorar a Deus mesmo sem entender os motivos, em vez de insistir no porquê.",
+  "Lembrar, na luta, que Deus colocou um limite e não perde o controle.",
+  "Reavaliar o que importa na vida e deixar de brigar pelo que não se leva no fim.",
+  "Manter o posicionamento de adorador mesmo se a condição for perdida."
+ ],
+ "apelo": {"t": "57:16", "tipo": "entrega", "resumo": "Chama quem nunca fez a confissão de amar a Deus acima de tudo e quem se afastou a vir à frente para oração, e convida quem tem amigo a ajudá-lo a vir."},
+ "cuidados": [
+  {"t": "21:21", "tipo": "fato", "nota": "Diz que as ovelhas de Jó abasteciam grifes de luxo e que ele tinha uma transportadora de 3.000 camelos. É contextualização dele, não está no texto."},
+  {"t": "26:43", "tipo": "fato", "nota": "Dá os números de 16 perguntas de Jó e 70 de Deus. Conferir a contagem antes de citar."},
+  {"t": "53:22", "tipo": "doutrina", "nota": "Lê que Deus não deu vinte filhos porque os dez primeiros foram guardados. É leitura dele: o texto de Jó 42 não explica a conta."},
+  {"t": "1:02:37", "tipo": "doutrina", "nota": "Declara que o celular de quem ouve trará uma das melhores notícias da vida. É palavra profética dele, não promessa bíblica."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Respostas da equipe e vocativos misturados à fala, e trechos cantados entre 29:24 e 30:44, 48:04 e 49:23 e depois de 55:58."}
+}

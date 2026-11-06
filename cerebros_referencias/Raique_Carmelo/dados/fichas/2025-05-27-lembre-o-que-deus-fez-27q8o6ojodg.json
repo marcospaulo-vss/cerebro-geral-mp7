@@ -1,0 +1,106 @@
+{
+ "video_id": "27q8o6OJODg",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:05",
+ "fim_ensino": "1:04:13",
+ "fora_do_ensino": [
+  {"ini": "13:13", "fim": "14:32", "tipo": "louvor"},
+  {"ini": "17:14", "fim": "18:35", "tipo": "louvor"},
+  {"ini": "53:32", "fim": "54:53", "tipo": "louvor"},
+  {"ini": "1:04:13", "fim": "1:06:59", "tipo": "louvor"},
+  {"ini": "1:06:59", "fim": "1:08:18", "tipo": "aviso"}
+ ],
+ "texto_base": ["1 Samuel 17"],
+ "tese": "Deus acha e escolhe antes de a pessoa nascer, e quem o conhece entra só nas guerras do seu propósito, faz a sua parte com a pedra e reconhece que quem derruba o gigante é Deus.",
+ "resumo": "Ele parte do Salmo 89 para dizer que Davi não procurou um trono: foi achado por Deus, que o escolheu antes de ele nascer, quando Saul foi rejeitado. Depois mostra Samuel preso por dó de Saul a uma estação que Deus já encerrou: ciclos terminam mesmo que o sentimento continue, e o ciclo que não se fecha pode matar. Em 1 Samuel 17, o gigante só cresce enquanto ninguém o enfrenta. Davi pergunta pela recompensa porque é intencional e só entra em guerra que combina com a sua unção, se desvia do irmão que o ataca e atribui o livramento a Deus, não à sorte. A pedra é de Davi, mas quem derruba é Deus. Fecha com a espada de Golias: o que foi feito para destruir vira testemunho.",
+ "movimentos": [
+  {"t": "00:05", "titulo": "Deus achou Davi", "ideia": "Pelo Salmo 89:20, não foi Davi que achou Deus, foi Deus que o achou. Saul reinou 40 anos, mas foi rejeitado logo no começo e usou a coroa mais tempo rejeitado do que aprovado."},
+  {"t": "08:00", "titulo": "Escolhido antes de nascer", "ideia": "Pelas contas dele, quando Deus rejeitou Saul, Davi nem tinha nascido. Deus escolhe antes de formar no ventre: a pessoa não é um erro e Deus escreveu a sua história."},
+  {"t": "14:32", "titulo": "Samuel não via o novo", "ideia": "Samuel sabia que havia um novo rei, mas não o via. A fé não depende do que a pessoa visualiza, e o novo já está preparado antes de ser visto."},
+  {"t": "18:35", "titulo": "Até quando terás dó de Saul", "ideia": "Mais de duas décadas depois, Deus pergunta a Samuel até quando terá dó. O apego ao velho o impede de se mover, e o sentimento não obriga Deus a nada."},
+  {"t": "29:14", "titulo": "O gigante que cresce", "ideia": "Em 1 Samuel 17, o gigante está embaixo, depois subindo, depois subiu. Quem adia o enfrentamento vê o problema crescer."},
+  {"t": "31:57", "titulo": "Davi intencional", "ideia": "Davi pergunta o que recebe quem vencer porque conhece o Deus que serve. Ele não entra em guerra que não vale a pena, só naquela que o leva ao destino."},
+  {"t": "37:13", "titulo": "O inimigo comum e o irmão", "ideia": "Eliabe se irrita com Davi em vez de enfrentar Golias, e Davi se desvia dele. A guerra é de um lado só, e a pedra é para o filisteu, não para o irmão."},
+  {"t": "41:11", "titulo": "Quem você ouve", "ideia": "Quem nunca venceu o gigante quer que se acredite que ele é invencível. É preciso andar com quem já o derrubou, e Deus conecta a pessoa com quem financia o seu propósito."},
+  {"t": "45:17", "titulo": "O leão, o urso e a sorte", "ideia": "Davi atribui o livramento ao Senhor, não à própria habilidade. Quem conta com a sorte pode não voltar, quem conta com Deus volta com testemunho, e o mérito é dele."},
+  {"t": "50:52", "titulo": "Quem derrubou o gigante", "ideia": "O texto diz que o gigante caiu para a frente: a pedra não o derrubaria assim, quem derrubou foi Deus. Ele manda a igreja pegar a pedra pela fé, pois cada um faz a sua parte."},
+  {"t": "1:00:12", "titulo": "A espada de Golias", "ideia": "No dia do medo de Davi, Deus reservou a espada de Golias. O que foi feito para destruir a pessoa vira o seu maior testemunho."}
+ ],
+ "temas": ["batalha-espiritual", "identidade-e-escolha", "fe-e-confianca", "tempos-estacoes-ciclos", "responsabilidade-e-carater"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "09:16", "nota": "Quem cresceu em família desestruturada ou se sente um erro: Deus o escolheu antes de ser formado no ventre."},
+  {"id": "fim-de-ciclo", "t": "19:57", "nota": "Ciclos se encerram mesmo que os sentimentos continuem, e o apego ao velho bloqueia o novo."},
+  {"id": "gigante", "t": "30:32", "nota": "Enfrentar o gigante hoje, porque quem adia o vê crescer."},
+  {"id": "criticas", "t": "39:52", "nota": "Quando o ataque vem de um irmão, a guerra é de um lado só: desviar-se e não virar inimigo."},
+  {"id": "amizades", "t": "41:11", "nota": "Parar de pedir conselho a quem não chegou aonde se quer chegar e andar com quem já venceu o gigante."},
+  {"id": "ansioso", "t": "57:36", "nota": "Descansar o coração diante do medo: o futuro e a família são de Deus."},
+  {"id": "doenca-milagre", "t": "57:36", "nota": "Palavra de que Deus toca a saúde e quebra o decreto de morte."}
+ ],
+ "personagens": ["Davi", "Saul", "Samuel", "Golias", "Eliabe", "Jessé"],
+ "passagens": [
+  {"ref": "Salmos 89:20", "t": "00:05", "uso": "Deus diz que achou Davi, seu servo: foi Deus quem o achou."},
+  {"ref": "Atos 13:21", "t": "02:49", "uso": "Paulo diz que Saul reinou 40 anos."},
+  {"ref": "1 Samuel 13:1", "t": "04:05", "uso": "Saul reinou 40 anos, mas foi rejeitado logo no segundo ano."},
+  {"ref": "1 Samuel 13:13-14", "t": "05:23", "uso": "Samuel diz a Saul que Deus já buscou um homem segundo o seu coração."},
+  {"ref": "2 Samuel 5:4", "t": "06:42", "uso": "Davi tinha 30 anos quando começou a reinar."},
+  {"ref": "Salmos 139:16", "t": "10:35", "uso": "Todos os dias foram escritos no livro de Deus antes de existirem."},
+  {"ref": "1 Samuel 16:1", "t": "18:35", "uso": "Até quando terás dó de Saul, havendo-o eu rejeitado?"},
+  {"ref": "1 Samuel 16:2", "t": "26:38", "uso": "Samuel teme que Saul o mate."},
+  {"ref": "1 Samuel 17:8", "t": "27:55", "uso": "O filisteu pede um homem que desça para lutar com ele."},
+  {"ref": "1 Samuel 17:23-25", "t": "29:14", "uso": "O gigante, antes embaixo, aparece subindo e depois subiu."},
+  {"ref": "1 Samuel 17:26", "t": "31:57", "uso": "Davi pergunta o que receberá quem vencer o filisteu."},
+  {"ref": "1 Samuel 17:28-30", "t": "37:13", "uso": "Eliabe se irrita com Davi, que se desvia dele."},
+  {"ref": "1 Samuel 17:37", "t": "45:17", "uso": "O Senhor que livrou do leão e do urso livrará do filisteu."},
+  {"ref": "Salmos 91:1", "t": "46:44", "uso": "A sombra do Onipotente é para quem habita no esconderijo do Altíssimo."},
+  {"ref": "Salmos 3:5", "t": "48:03", "uso": "Davi reconhece que dormiu e acordou porque o Senhor o sustentou."},
+  {"ref": "1 Samuel 21:8-9", "t": "1:00:12", "uso": "Davi fugitivo e desarmado recebe a espada de Golias."}
+ ],
+ "achados": [
+  {"t": "08:00", "ref": "1 Samuel 13:14", "observacao": "Samuel diz que Deus já tinha buscado um homem segundo o seu coração. Pelas contas dele, Davi tinha 30 anos ao começar a reinar e Saul ficou cerca de 39 anos no trono depois de rejeitado.", "conclusao": "Quando Saul foi rejeitado Davi nem tinha nascido: Deus já tinha preparado tudo. Ninguém é escolhido porque nasceu, só nasceu porque Deus o escolheu."},
+  {"t": "18:35", "ref": "1 Samuel 16:1", "observacao": "Entre a rejeição de Saul e a unção de Davi passam mais de duas décadas, e Deus pergunta a Samuel até quando terá dó de Saul.", "conclusao": "O apego ao velho impede de se mover para o novo. Deus está dizendo que a pessoa já devia ter acessado o novo faz tempo, mas o sentimento a sabota."},
+  {"t": "26:38", "ref": "1 Samuel 16:2", "observacao": "Samuel, que tinha dó de Saul, agora diz que tem medo de que Saul o mate.", "conclusao": "O homem de quem sentiu dó é o homem de quem agora sente medo: o ciclo que não se fecha pode matar."},
+  {"t": "30:32", "ref": "1 Samuel 17:8", "observacao": "No versículo 8 o gigante está embaixo, no 23 vem subindo e no 25 já subiu.", "conclusao": "Enquanto não se decide enfrentar o gigante, ele só cresce. Há gigantes que deviam ter sido enfrentados há 10 anos."},
+  {"t": "35:56", "ref": "1 Samuel 17:26", "observacao": "Davi pergunta qual é a recompensa de quem vencer o filisteu: casar com a filha do rei, não pagar imposto, morar no palácio.", "conclusao": "Davi via ali a oportunidade de acessar o destino da unção de rei. Ele só entra em guerra que combina com o que Deus falou."},
+  {"t": "38:34", "ref": null, "observacao": "Segundo ele, isso não tem no Google: Davi levou queijo, mantimentos e pão aos irmãos e usou pedra contra o filisteu.", "conclusao": "Hoje as pessoas dão pão ao gigante e pedrada nos irmãos, quando a pedra é para o filisteu."},
+  {"t": "50:52", "ref": "1 Samuel 17:49", "observacao": "A pedrada pegou na testa, mas o texto diz que o gigante caiu para a frente, e se fosse a pedra ele cairia para trás.", "conclusao": "Davi deu a pedrada, mas quem derrubou o gigante foi Deus."},
+  {"t": "1:01:33", "ref": "1 Samuel 21:9", "observacao": "Davi, em fuga e em medo, recebe a espada de Golias, com a qual cortou a cabeça dele.", "conclusao": "Deus reservou a espada para o dia da fraqueza de Davi. O que o diabo usa para ferir, Deus transforma em testemunho."}
+ ],
+ "frases": [
+  {"t": "00:05", "texto": "Davi não estava procurando um trono. Deus estava procurando um rei.", "destaque": true},
+  {"t": "08:00", "texto": "Você não foi escolhido porque nasceu. Você só nasceu porque Deus te escolheu.", "destaque": false},
+  {"t": "09:16", "texto": "Você não é um erro.", "destaque": true},
+  {"t": "10:35", "texto": "Deus escreveu a sua história.", "destaque": true},
+  {"t": "11:54", "texto": "Talvez hoje você tá vivendo uma vírgula, pensando que é um ponto final.", "destaque": false},
+  {"t": "15:53", "texto": "A fé não tem a ver com aquilo que você está visualizando, porque se você vê, isso não é fé, isso é lógica.", "destaque": false},
+  {"t": "24:00", "texto": "Por isso que você não pode tomar decisões permanentes movido por sentimentos temporários.", "destaque": false},
+  {"t": "27:55", "texto": "O ciclo que eu não fecho é o ciclo que pode me matar.", "destaque": false},
+  {"t": "30:32", "texto": "Enquanto você não tomar decisão de enfrentar o gigante, ele só vai crescer.", "destaque": false},
+  {"t": "34:35", "texto": "Para de entrar em guerra que não faz sentido.", "destaque": true},
+  {"t": "38:34", "texto": "O problema é que hoje em dia as pessoas estão dando pão pro gigante e pedrada nos irmãos.", "destaque": false},
+  {"t": "41:11", "texto": "Para de pedir conselho para quem não chegou onde você quer chegar.", "destaque": false},
+  {"t": "43:52", "texto": "Toda vez que Deus quer te levar para um novo nível, Deus nem sempre te dá coisas. Deus te conecta com pessoas que podem financiar o teu propósito.", "destaque": true},
+  {"t": "46:44", "texto": "Quem conta com a sorte pode não voltar para contar história.", "destaque": true},
+  {"t": "54:53", "texto": "Deus não vai jogar pedra por você.", "destaque": true},
+  {"t": "1:02:55", "texto": "O que foi feito para destruir vai virar o seu maior testemunho.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "22:37", "tipo": "analogia", "titulo": "O otimismo do réveillon", "resumo": "Lembra quem acorda dizendo que o dia vai ser maravilhoso e depois vê o ânimo do réveillon sumir. Serve para mostrar que sentimento oscila e não é fé."},
+  {"t": "34:35", "tipo": "humor", "titulo": "A toalha na cama", "resumo": "Brinca que a esposa pedir para não deixar a toalha na cama é uma guerra que ela já venceu. Ilustra o ponto de não entrar em briga que não vale a pena."},
+  {"t": "41:11", "tipo": "analogia", "titulo": "Casamento é bucha", "resumo": "Diz que quem ouve quem fala mal do casamento ou de empreender nunca vai casar nem empreender. Exemplo de ouvir quem não venceu o gigante."}
+ ],
+ "aplicacoes": [
+  "Parar de depender de previsibilidade humana para se mover em direção ao propósito que Deus falou.",
+  "Fechar o ciclo que Deus já encerrou, mesmo que o sentimento continue.",
+  "Enfrentar hoje o gigante que se vem adiando, antes que ele cresça.",
+  "Escolher só as guerras que combinam com o que Deus falou e se desviar de quem ataca sem motivo.",
+  "Fazer a própria parte, a pedra, e reconhecer que quem derruba o gigante é Deus."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "08:00", "tipo": "fato", "nota": "A conta de que Davi nem tinha nascido quando Saul foi rejeitado (39 anos de reinado depois, Davi com 30 ao reinar) e a idade de 16 anos em 1 Samuel 16 são cálculos dele. O número em 1 Samuel 13:1 é discutido no texto."},
+  {"t": "50:52", "tipo": "fato", "nota": "O argumento de que a pedra na testa derrubaria o gigante para trás é raciocínio dele, não está no texto bíblico."},
+  {"t": "57:36", "tipo": "conselho", "nota": "Declara cura e proteção da saúde em palavra profética sobre quem ouve. Não substitui acompanhamento médico."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Há muita conversa com um pastor da equipe e trechos cantados no meio da fala, com nomes e frases cantadas deturpados na legenda."}
+}
