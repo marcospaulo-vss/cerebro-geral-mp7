@@ -41,7 +41,7 @@ atualizado: 2026-11-06
 | Amós | Ponto com a Palavra | 35:54 | na fila | |
 | Obadias | Ponto com a Palavra | 05:30 | na fila | |
 | [Jonas](39-jonas.md) | Ponto com a Palavra | 10:31 | 1.265 | Legenda automática do YouTube (pt-orig) |
-| Miqueias | Ponto com a Palavra | 26:09 | na fila | |
+| [Miqueias](40-miqueias.md) | Ponto com a Palavra | 26:09 | 3.281 | Legenda automática do YouTube (pt-orig) |
 | Naum | Ponto com a Palavra | 11:30 | na fila | |
 | Habacuque | Ponto com a Palavra | 12:46 | na fila | |
 | Sofonias | Ponto com a Palavra | 13:58 | na fila | |

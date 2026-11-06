@@ -859,7 +859,8 @@
   492,
   493,
   494,
-  499
+  499,
+  500
  ],
  "historico": [
   {
@@ -12830,6 +12831,20 @@
    "bytes_texto": 8174,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/39-jonas.md",
+   "commit": "eeef4e90"
+  },
+  {
+   "id": 500,
+   "tag": "[BIB-0500]",
+   "titulo": "Miqueias — A Mensagem",
+   "fim": "2026-11-06 04:17:27",
+   "segundos": 50.9,
+   "videos": 7,
+   "palavras": 3281,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 20500,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -13290,13 +13305,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 499,
-  "tag": "[BIB-0499]",
-  "titulo": "Jonas — A Mensagem",
+  "msg_id": 500,
+  "tag": "[BIB-0500]",
+  "titulo": "Miqueias — A Mensagem",
   "modulo": "pt/mensagem",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 04:15:57",
+  "inicio": "2026-11-06 04:16:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
