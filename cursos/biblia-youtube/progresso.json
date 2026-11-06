@@ -802,7 +802,8 @@
   202,
   203,
   73,
-  74
+  74,
+  79
  ],
  "historico": [
   {
@@ -11975,6 +11976,20 @@
    "bytes_texto": 165605,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/02-exodo.md",
+   "commit": "ea252aea"
+  },
+  {
+   "id": 79,
+   "tag": "[BIB-0079]",
+   "titulo": "Juízes — ARA",
+   "fim": "2026-11-06 00:13:25",
+   "segundos": 156.3,
+   "videos": 21,
+   "palavras": 16461,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 95551,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/07-juizes.md",
    "commit": ""
   }
  ],
@@ -12289,7 +12304,12 @@
   "PFRdWxPNEm8": true,
   "Q65DuNOlh-Q": true,
   "50vfLsn9FPY": true,
-  "FdreTbcOuAI": true
+  "FdreTbcOuAI": true,
+  "jqKNPyVCWG4": true,
+  "qQgq1K9AA-4": true,
+  "AnQiwPW5cNE": true,
+  "s2ejouVAi0Y": true,
+  "KtGvRKXl8Sc": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12324,13 +12344,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 74,
-  "tag": "[BIB-0074]",
-  "titulo": "Êxodo — ARA",
+  "msg_id": 79,
+  "tag": "[BIB-0079]",
+  "titulo": "Juízes — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:50:16",
+  "inicio": "2026-11-06 00:10:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

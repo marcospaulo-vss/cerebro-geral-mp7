@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # BKJ — Bíblia King James 1611

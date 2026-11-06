@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # RVR1960 — Reina-Valera 1960

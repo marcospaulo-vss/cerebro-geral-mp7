@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # ARA — Almeida Revista e Atualizada
@@ -15,7 +15,7 @@ atualizado: 2026-11-05
 | Números | Ponto com a Palavra | 3:28:56 | na fila | |
 | Deuteronômio | Ponto com a Palavra | 2:58:32 | na fila | |
 | Josué | Ponto com a Palavra | 2:06:15 | na fila | |
-| Juízes | Ponto com a Palavra | 2:05:42 | na fila | |
+| [Juízes](07-juizes.md) | Ponto com a Palavra | 2:05:42 | 16.461 | Legenda automática do YouTube (pt-orig) |
 | Rute | Ponto com a Palavra | 16:39 | na fila | |
 | 1 Samuel | Ponto com a Palavra | 2:47:31 | na fila | |
 | 2 Samuel | Ponto com a Palavra | 2:19:06 | na fila | |
