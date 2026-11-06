@@ -21,7 +21,7 @@ atualizado: 2026-11-06
 | [2 Samuel](10-2-samuel.md) | Ponto com a Palavra | 2:19:06 | 17.996 | Legenda automática do YouTube (pt-orig) |
 | 1 Reis | Ponto com a Palavra | 2:45:34 | na fila | |
 | [2 Reis](12-2-reis.md) | Ponto com a Palavra | 2:40:18 | 21.002 | Legenda automática do YouTube (pt-orig) |
-| 1 Crônicas | Ponto com a Palavra | 2:32:07 | na fila | |
+| [1 Crônicas](13-1-cronicas.md) | Ponto com a Palavra | 2:32:07 | 18.664 | Legenda automática do YouTube (pt-orig) |
 | 2 Crônicas | Ponto com a Palavra | 3:03:34 | na fila | |
 | Esdras | Ponto com a Palavra | 53:08 | na fila | |
 | Neemias | Ponto com a Palavra | 1:16:10 | na fila | |

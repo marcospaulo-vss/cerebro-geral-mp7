@@ -806,7 +806,8 @@
   79,
   81,
   82,
-  84
+  84,
+  85
  ],
  "historico": [
   {
@@ -12035,6 +12036,20 @@
    "bytes_texto": 120246,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/12-2-reis.md",
+   "commit": "3909d4a2"
+  },
+  {
+   "id": 85,
+   "tag": "[BIB-0085]",
+   "titulo": "1 Crônicas — ARA",
+   "fim": "2026-11-06 00:30:56",
+   "segundos": 218.4,
+   "videos": 29,
+   "palavras": 18664,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 110098,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -12391,13 +12406,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 84,
-  "tag": "[BIB-0084]",
-  "titulo": "2 Reis — ARA",
+  "msg_id": 85,
+  "tag": "[BIB-0085]",
+  "titulo": "1 Crônicas — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 00:24:05",
+  "inicio": "2026-11-06 00:27:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
