@@ -793,7 +793,8 @@
   193,
   194,
   195,
-  196
+  196,
+  197
  ],
  "historico": [
   {
@@ -11840,6 +11841,20 @@
    "bytes_texto": 39986,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/65-hebreus.md",
+   "commit": "dbb3f43d"
+  },
+  {
+   "id": 197,
+   "tag": "[BIB-0197]",
+   "titulo": "Tiago — ARC",
+   "fim": "2026-11-05 23:37:42",
+   "segundos": 38.7,
+   "videos": 5,
+   "palavras": 2170,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13908,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/66-tiago.md",
    "commit": ""
   }
  ],
@@ -12187,13 +12202,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 196,
-  "tag": "[BIB-0196]",
-  "titulo": "Hebreus — ARC",
+  "msg_id": 197,
+  "tag": "[BIB-0197]",
+  "titulo": "Tiago — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:35:12",
+  "inicio": "2026-11-05 23:37:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

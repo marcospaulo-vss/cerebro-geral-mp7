@@ -67,7 +67,7 @@ atualizado: 2026-11-05
 | [Tito](63-tito.md) | Bíblia JFA Offline | 09:07 | 889 | Legenda automática do YouTube (pt-orig) |
 | [Filemom](64-filemom.md) | Bíblia em Audio | 02:48 | 406 | Legenda automática do YouTube (pt-orig) |
 | [Hebreus](65-hebreus.md) | Bíblia JFA Offline | 56:23 | 6.387 | Legenda automática do YouTube (pt-orig) |
-| Tiago | Bíblia JFA Offline | 19:57 | na fila | |
+| [Tiago](66-tiago.md) | Bíblia JFA Offline | 19:57 | 2.170 | Legenda automática do YouTube (pt-orig) |
 | 1 Pedro | Bíblia JFA Offline | 21:40 | na fila | |
 | 2 Pedro | Bíblia JFA Offline | 12:59 | na fila | |
 | 1 João | Bíblia JFA Offline | 20:05 | na fila | |
