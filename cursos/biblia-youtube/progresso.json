@@ -805,7 +805,8 @@
   74,
   79,
   81,
-  82
+  82,
+  84
  ],
  "historico": [
   {
@@ -12020,6 +12021,20 @@
    "bytes_texto": 102390,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/10-2-samuel.md",
+   "commit": "40381bd6"
+  },
+  {
+   "id": 84,
+   "tag": "[BIB-0084]",
+   "titulo": "2 Reis — ARA",
+   "fim": "2026-11-06 00:27:07",
+   "segundos": 181.3,
+   "videos": 25,
+   "palavras": 21002,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 120246,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -12340,7 +12355,8 @@
   "AnQiwPW5cNE": true,
   "s2ejouVAi0Y": true,
   "KtGvRKXl8Sc": true,
-  "PbxPgVWiU9Q": true
+  "PbxPgVWiU9Q": true,
+  "ydE_jheNaNU": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12375,13 +12391,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 82,
-  "tag": "[BIB-0082]",
-  "titulo": "2 Samuel — ARA",
+  "msg_id": 84,
+  "tag": "[BIB-0084]",
+  "titulo": "2 Reis — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 00:18:09",
+  "inicio": "2026-11-06 00:24:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
