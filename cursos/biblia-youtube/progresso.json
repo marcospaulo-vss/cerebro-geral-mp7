@@ -837,7 +837,8 @@
   118,
   120,
   121,
-  123
+  123,
+  124
  ],
  "historico": [
   {
@@ -12500,6 +12501,20 @@
    "bytes_texto": 12489,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/58-colossenses.md",
+   "commit": "fbac8bd1"
+  },
+  {
+   "id": 124,
+   "tag": "[BIB-0124]",
+   "titulo": "1 Tessalonicenses — ARA",
+   "fim": "2026-11-06 02:09:54",
+   "segundos": 39.0,
+   "videos": 5,
+   "palavras": 1886,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12341,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -12869,13 +12884,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 123,
-  "tag": "[BIB-0123]",
-  "titulo": "Colossenses — ARA",
+  "msg_id": 124,
+  "tag": "[BIB-0124]",
+  "titulo": "1 Tessalonicenses — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:08:32",
+  "inicio": "2026-11-06 02:09:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

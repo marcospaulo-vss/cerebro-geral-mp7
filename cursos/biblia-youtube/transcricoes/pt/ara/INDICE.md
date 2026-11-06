@@ -60,7 +60,7 @@ atualizado: 2026-11-06
 | [Efésios](56-efesios.md) | Ponto com a Palavra | 20:11 | 2.833 | Legenda automática do YouTube (pt-orig) |
 | Filipenses | Ponto com a Palavra | 15:26 | na fila | |
 | [Colossenses](58-colossenses.md) | Ponto com a Palavra | 14:29 | 1.880 | Legenda automática do YouTube (pt-orig) |
-| 1 Tessalonicenses | Ponto com a Palavra | 13:47 | na fila | |
+| [1 Tessalonicenses](59-1-tessalonicenses.md) | Ponto com a Palavra | 13:47 | 1.886 | Legenda automática do YouTube (pt-orig) |
 | 2 Tessalonicenses | Ponto com a Palavra | 07:31 | na fila | |
 | 1 Timóteo | Ponto com a Palavra | 16:37 | na fila | |
 | 2 Timóteo | Ponto com a Palavra | 11:52 | na fila | |
