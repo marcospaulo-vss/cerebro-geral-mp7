@@ -685,7 +685,8 @@
   735,
   736,
   737,
-  738
+  738,
+  739
  ],
  "historico": [
   {
@@ -10220,6 +10221,20 @@
    "bytes_texto": 147663,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/05-deuteronomio.md",
+   "commit": "d88f8251"
+  },
+  {
+   "id": 739,
+   "tag": "[BIB-0739]",
+   "titulo": "Josué — WEB",
+   "fim": "2026-11-05 21:19:47",
+   "segundos": 5.0,
+   "videos": 1,
+   "palavras": 18550,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 100068,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/06-josue.md",
    "commit": ""
   }
  ],
@@ -10552,13 +10567,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 738,
-  "tag": "[BIB-0738]",
-  "titulo": "Deuteronômio — WEB",
+  "msg_id": 739,
+  "tag": "[BIB-0739]",
+  "titulo": "Josué — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:19:24",
+  "inicio": "2026-11-05 21:19:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

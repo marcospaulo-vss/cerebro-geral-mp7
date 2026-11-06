@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | GodsWord | 2:10:42 | 23.787 | Legenda automática do YouTube (en-orig) |
 | [Números](04-numeros.md) | GodsWord | 3:02:08 | 31.756 | Legenda automática do YouTube (en-orig) |
 | [Deuteronômio](05-deuteronomio.md) | GodsWord | 2:38:13 | 28.283 | Legenda automática do YouTube (en-orig) |
-| Josué | GodsWord | 1:47:28 | na fila | |
+| [Josué](06-josue.md) | GodsWord | 1:47:28 | 18.550 | Legenda automática do YouTube (en-orig) |
 | Juízes | GodsWord | 1:44:45 | na fila | |
 | Rute | GodsWord | 13:24 | na fila | |
 | 1 Samuel | CISK AudioWorks | 2:37:41 | na fila | |
