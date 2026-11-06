@@ -883,7 +883,8 @@
   533,
   830,
   675,
-  296
+  296,
+  547
  ],
  "historico": [
   {
@@ -13190,6 +13191,20 @@
    "bytes_texto": 200684,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/33-ezequiel.md",
+   "commit": "d0bc05d9"
+  },
+  {
+   "id": 547,
+   "tag": "[BIB-0547]",
+   "titulo": "2 Crônicas — Ave Maria (católica)",
+   "fim": "2026-11-06 06:46:23",
+   "segundos": 2048.1,
+   "videos": 1,
+   "palavras": 22337,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 137679,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -13205,7 +13220,6 @@
   "vCoHRRHFeug": true,
   "YIydh1JELoY": true,
   "_RRfFuSzeRg": true,
-  "9YFLB-3OYYI": true,
   "-TngZM9FPRk": true,
   "vsVhNr6DAgI": true,
   "Sq3DmUXzWDA": true,
@@ -13669,20 +13683,20 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 296,
-  "tag": "[BIB-0296]",
-  "titulo": "Ezequiel — NTLH",
-  "modulo": "pt/ntlh",
-  "submodulo": "Nova Jerusalém",
+  "msg_id": 547,
+  "tag": "[BIB-0547]",
+  "titulo": "2 Crônicas — Ave Maria (católica)",
+  "modulo": "pt/ave-maria",
+  "submodulo": "Bíblia Católica Online",
   "size_mb": 0,
-  "inicio": "2026-11-06 05:18:56",
+  "inicio": "2026-11-06 06:12:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 708464692,
- "whisper_audio_s": 22143,
- "whisper_proc_s": 4311
+ "bytes_audio": 1010817558,
+ "whisper_audio_s": 31592,
+ "whisper_proc_s": 6322
 }

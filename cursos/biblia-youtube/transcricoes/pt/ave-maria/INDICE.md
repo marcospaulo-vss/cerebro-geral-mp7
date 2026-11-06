@@ -22,7 +22,7 @@ atualizado: 2026-11-06
 | [1 Reis](11-1-reis.md) | Bíblia Católica Online | 2:22:40 | 17.972 | Legenda automática do YouTube (pt-orig) |
 | [2 Reis](12-2-reis.md) | Bíblia Católica Online | 2:19:03 | 19.446 | Legenda manual do YouTube (pt) |
 | [1 Crônicas](13-1-cronicas.md) | Bíblia Católica Online | 2:14:25 | 13.638 | Legenda automática do YouTube (pt-orig) |
-| 2 Crônicas | Bíblia Católica Online | 2:37:29 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | Bíblia Católica Online | 2:37:29 | 22.337 | Whisper local (large-v3-turbo) |
 | [Esdras](15-esdras.md) | Bíblia Católica Online | 46:51 | 5.153 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Bíblia Católica Online | 1:07:35 | 8.923 | Legenda manual do YouTube (pt) |
 | [Tobias](17-tobias.md) | Bíblia Católica Online | 44:54 | 6.029 | Legenda manual do YouTube (pt) |
