@@ -874,7 +874,8 @@
   519,
   521,
   522,
-  524
+  524,
+  527
  ],
  "historico": [
   {
@@ -13055,6 +13056,20 @@
    "bytes_texto": 3168,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/64-filemom.md",
+   "commit": "c2da9369"
+  },
+  {
+   "id": 527,
+   "tag": "[BIB-0527]",
+   "titulo": "1 Pedro — A Mensagem",
+   "fim": "2026-11-06 04:52:40",
+   "segundos": 36.2,
+   "videos": 5,
+   "palavras": 2614,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 16341,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -13498,7 +13513,10 @@
   "EoscTecLcl4": true,
   "j2a7IvgEt6I": true,
   "dQwqwD2H14U": true,
-  "wir6-lnMfII": true
+  "wir6-lnMfII": true,
+  "ngakcQhkH8I": true,
+  "ill2TGAJcWI": true,
+  "t0SjZPafleA": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -13533,13 +13551,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 524,
-  "tag": "[BIB-0524]",
-  "titulo": "Filemom — A Mensagem",
+  "msg_id": 527,
+  "tag": "[BIB-0527]",
+  "titulo": "1 Pedro — A Mensagem",
   "modulo": "pt/mensagem",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 04:49:26",
+  "inicio": "2026-11-06 04:52:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
