@@ -67,7 +67,7 @@ atualizado: 2026-11-05
 | [Tito](63-tito.md) | GodsWord | 05:46 | 903 | Legenda automática do YouTube (en-orig) |
 | Filemom | GodsWord | 02:33 | na fila | |
 | [Hebreus](65-hebreus.md) | GodsWord | 36:18 | 6.923 | Legenda automática do YouTube (en-orig) |
-| Tiago | GodsWord | 12:44 | na fila | |
+| [Tiago](66-tiago.md) | GodsWord | 12:44 | 2.270 | Legenda automática do YouTube (en-orig) |
 | 1 Pedro | CISK AudioWorks | 16:55 | na fila | |
 | 2 Pedro | CISK AudioWorks | 10:39 | na fila | |
 | 1 João | CISK AudioWorks | 16:13 | na fila | |
