@@ -886,7 +886,8 @@
   296,
   547,
   581,
-  585
+  585,
+  752
  ],
  "historico": [
   {
@@ -13235,6 +13236,20 @@
    "bytes_texto": 17904,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ave-maria/55-galatas.md",
+   "commit": "af7d582e"
+  },
+  {
+   "id": 752,
+   "tag": "[BIB-0752]",
+   "titulo": "Salmos — WEB",
+   "fim": "2026-11-06 07:23:27",
+   "segundos": 6.3,
+   "videos": 150,
+   "palavras": 42038,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 246928,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/23-salmos.md",
    "commit": ""
   }
  ],
@@ -13678,8 +13693,12 @@
   "t0SjZPafleA": true,
   "vXD34kAAxt0": true
  },
- "indisponiveis": {},
- "erros_whisper": {},
+ "indisponiveis": {
+  "X1WUrL6CtYo": "o Whisper falhou"
+ },
+ "erros_whisper": {
+  "X1WUrL6CtYo": 2
+ },
  "tentativas": {},
  "falhas": {},
  "revisar": [
@@ -13707,24 +13726,29 @@
    "tag": "[BIB-0072]",
    "titulo": "Salmos — NAA",
    "motivo": "livro com capítulo faltando"
+  },
+  {
+   "tag": "[BIB-0752]",
+   "titulo": "Salmos — WEB",
+   "motivo": "livro com capítulo faltando"
   }
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 585,
-  "tag": "[BIB-0585]",
-  "titulo": "Gálatas — Ave Maria (católica)",
-  "modulo": "pt/ave-maria",
-  "submodulo": "Bíblia Católica Online",
+  "msg_id": 752,
+  "tag": "[BIB-0752]",
+  "titulo": "Salmos — WEB",
+  "modulo": "en/web",
+  "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-06 07:17:39",
+  "inicio": "2026-11-06 07:23:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 1331403554,
- "whisper_audio_s": 41611,
- "whisper_proc_s": 8435
+ "bytes_audio": 1332543530,
+ "whisper_audio_s": 41647,
+ "whisper_proc_s": 8442
 }

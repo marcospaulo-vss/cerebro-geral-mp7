@@ -27,7 +27,7 @@ atualizado: 2026-11-06
 | [Neemias](16-neemias.md) | GodsWord | 1:05:16 | 10.126 | Legenda automática do YouTube (en-orig) |
 | [Ester](19-ester.md) | GodsWord | 32:51 | 5.612 | Legenda automática do YouTube (en-orig) |
 | [Jó](22-jo.md) | GodsWord | 1:47:55 | 17.867 | Legenda automática do YouTube (en-orig) |
-| Salmos | CISK AudioWorks | 4:47:14 | na fila | |
+| [Salmos](23-salmos.md) | CISK AudioWorks | 4:47:14 | 42.038 | Legenda automática do YouTube (en-orig) |
 | [Provérbios](24-proverbios.md) | GodsWord | 1:32:17 | 14.568 | Legenda automática do YouTube (en-orig) |
 | [Eclesiastes](25-eclesiastes.md) | GodsWord | 33:15 | 5.520 | Legenda automática do YouTube (en-orig) |
 | [Cânticos](26-cantares.md) | GodsWord | 16:42 | 2.562 | Legenda automática do YouTube (en-orig) |
