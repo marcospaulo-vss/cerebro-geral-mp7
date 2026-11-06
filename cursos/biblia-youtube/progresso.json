@@ -814,7 +814,8 @@
   90,
   92,
   93,
-  94
+  94,
+  95
  ],
  "historico": [
   {
@@ -12155,6 +12156,20 @@
    "bytes_texto": 15240,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/26-cantares.md",
+   "commit": "425f5b08"
+  },
+  {
+   "id": 95,
+   "tag": "[BIB-0095]",
+   "titulo": "Isaías — ARA",
+   "fim": "2026-11-06 01:19:16",
+   "segundos": 491.5,
+   "videos": 66,
+   "palavras": 33828,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 201949,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/29-isaias.md",
    "commit": ""
   }
  ],
@@ -12515,13 +12530,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 94,
-  "tag": "[BIB-0094]",
-  "titulo": "Cânticos — ARA",
+  "msg_id": 95,
+  "tag": "[BIB-0095]",
+  "titulo": "Isaías — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:09:53",
+  "inicio": "2026-11-06 01:11:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
