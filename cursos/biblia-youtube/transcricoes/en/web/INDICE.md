@@ -22,7 +22,7 @@ atualizado: 2026-11-05
 | [1 Reis](11-1-reis.md) | CISK AudioWorks | 2:32:54 | 22.963 | Legenda automática do YouTube (en-orig) |
 | [2 Reis](12-2-reis.md) | CISK AudioWorks | 2:26:41 | 22.282 | Legenda automática do YouTube (en-orig) |
 | [1 Crônicas](13-1-cronicas.md) | CISK AudioWorks | 2:17:59 | 19.139 | Legenda automática do YouTube (en-orig) |
-| 2 Crônicas | CISK AudioWorks | 2:47:11 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | CISK AudioWorks | 2:47:11 | 24.633 | Legenda automática do YouTube (en-orig) |
 | Esdras | GodsWord | 45:25 | na fila | |
 | Neemias | GodsWord | 1:05:16 | na fila | |
 | Ester | GodsWord | 32:51 | na fila | |

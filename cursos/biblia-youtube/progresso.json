@@ -693,7 +693,8 @@
   743,
   744,
   745,
-  746
+  746,
+  747
  ],
  "historico": [
   {
@@ -10340,6 +10341,20 @@
    "bytes_texto": 113955,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/13-1-cronicas.md",
+   "commit": "c993df65"
+  },
+  {
+   "id": 747,
+   "tag": "[BIB-0747]",
+   "titulo": "2 Crônicas — WEB",
+   "fim": "2026-11-05 21:44:04",
+   "segundos": 297.8,
+   "videos": 36,
+   "palavras": 24633,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 142965,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -10672,13 +10687,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 746,
-  "tag": "[BIB-0746]",
-  "titulo": "1 Crônicas — WEB",
+  "msg_id": 747,
+  "tag": "[BIB-0747]",
+  "titulo": "2 Crônicas — WEB",
   "modulo": "en/web",
   "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:35:04",
+  "inicio": "2026-11-05 21:39:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
