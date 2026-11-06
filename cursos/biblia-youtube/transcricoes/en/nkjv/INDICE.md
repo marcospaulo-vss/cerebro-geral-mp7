@@ -15,7 +15,7 @@ atualizado: 2026-11-06
 | [Números](04-numeros.md) | The Bible-smith Project | 2:46:12 | 31.099 | Legenda automática do YouTube (en-orig) |
 | [Deuteronômio](05-deuteronomio.md) | The Bible-smith Project | 2:25:11 | 27.715 | Legenda automática do YouTube (en-orig) |
 | [Josué](06-josue.md) | The Bible-smith Project | 1:42:27 | 18.474 | Legenda automática do YouTube (en-orig) |
-| Juízes | The Bible-smith Project | 1:37:27 | na fila | |
+| [Juízes](07-juizes.md) | The Bible-smith Project | 1:37:27 | 18.261 | Whisper local (large-v3-turbo) |
 | [Rute](08-rute.md) | The Bible-smith Project | 12:54 | 2.507 | Legenda automática do YouTube (en-orig) |
 | [1 Samuel](09-1-samuel.md) | The Bible-smith Project | 2:06:40 | 24.480 | Legenda automática do YouTube (en-orig) |
 | [2 Samuel](10-2-samuel.md) | The Bible-smith Project | 1:49:07 | 20.228 | Legenda automática do YouTube (en-orig) |
