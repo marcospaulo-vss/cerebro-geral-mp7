@@ -72,6 +72,6 @@ atualizado: 2026-11-05
 | [2 Pedro](68-2-pedro.md) | Bíblia JFA Offline | 12:59 | 1.397 | Legenda automática do YouTube (pt-orig) |
 | [1 João](69-1-joao.md) | Bíblia JFA Offline | 20:05 | 2.331 | Legenda automática do YouTube (pt-orig) |
 | [2 João](70-2-joao.md) | Bíblia JFA Offline | 02:44 | 286 | Legenda automática do YouTube (pt-orig) |
-| 3 João | Bíblia JFA Offline | 02:42 | na fila | |
+| [3 João](71-3-joao.md) | Bíblia JFA Offline | 02:42 | 269 | Legenda automática do YouTube (pt-orig) |
 | Judas | Bíblia JFA Offline | 05:29 | na fila | |
 | Apocalipse | Bíblia JFA Offline | 1:32:42 | na fila | |
