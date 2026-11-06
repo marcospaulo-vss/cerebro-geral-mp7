@@ -795,7 +795,8 @@
   195,
   196,
   197,
-  198
+  198,
+  199
  ],
  "historico": [
   {
@@ -11870,6 +11871,20 @@
    "bytes_texto": 15188,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/67-1-pedro.md",
+   "commit": "b8165a53"
+  },
+  {
+   "id": 199,
+   "tag": "[BIB-0199]",
+   "titulo": "2 Pedro — ARC",
+   "fim": "2026-11-05 23:39:04",
+   "segundos": 23.0,
+   "videos": 3,
+   "palavras": 1397,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 9601,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/68-2-pedro.md",
    "commit": ""
   }
  ],
@@ -12217,13 +12232,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 198,
-  "tag": "[BIB-0198]",
-  "titulo": "1 Pedro — ARC",
+  "msg_id": 199,
+  "tag": "[BIB-0199]",
+  "titulo": "2 Pedro — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:37:53",
+  "inicio": "2026-11-05 23:38:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
