@@ -1,4 +1,4 @@
-"""Cria o fluxo [pb-2026-11] MONITOR DE GRUPO no n8n: de hora em hora confere links, grupos e entradas, grava a aba Monitor Grupo da PB-CLAUDEMP7 e avisa no WhatsApp só quando há problema.
+"""Cria o fluxo [pb-2026-11] MONITOR DE GRUPO no n8n: de hora em hora confere links, grupos e entradas, grava a aba Monitor Grupo da PB-CLAUDEMP7 e avisa no WhatsApp só o que é urgente, em linguagem clara.
 Só leitura no SendFlow: nenhum grupo é alterado e nada é enviado a lead. Nenhum telefone vai para a aba.
 Uso: python3 -I cria-monitor-grupo.py          (cria)   |   python3 -I cria-monitor-grupo.py <id do fluxo>   (atualiza)"""
 import json, os, sys, urllib.request
@@ -72,7 +72,7 @@ se('VIP respondeu?', '={{ $json.statusCode === 200 }}')
 no('Esperar 70 s', 'n8n-nodes-base.wait', 1.1, {'amount': 70})
 web('Grupos GERAL', f'https://sendflow.pro/sendapi/releases/{GERAL}/groups', JSN, False, C_SF)
 code('Consolidar', r"""
-const CAP = 230, MIN_VAGAS = 200, FRIO = 2, SILENCIO = 90;
+const CAP = 230, MIN_VAGAS = 200, FRIO_PLANILHA = 2, FRIO_AVISO = 4, SIL_PLANILHA = 90, SIL_AVISO = 240;
 const VIP = '%s', GERAL = '%s';
 const st = $getWorkflowStaticData('global');
 const seguro = n => { try { return $(n).first().json } catch (e) { return null } };
@@ -86,42 +86,57 @@ const conta = (lista, e, c) => lista.filter(r => r.evento === e && r.campanha ==
 const h1 = janela(3600e3), h24 = janela(864e5);
 const E = 'group.updated.members.added', S = 'group.updated.members.removed';
 const m = { vipE: conta(h1, E, VIP), vipS: conta(h1, S, VIP), gerE: conta(h1, E, GERAL), gerS: conta(h1, S, GERAL), vip24: conta(h24, E, VIP), ger24: conta(h24, E, GERAL) };
-const probs = {}, unicos = [];
-// 1. Sendhook parado: o SendFlow manda eventos o tempo todo
+const probs = {}, unicos = [], notas = [];
+const CHAME = 'O que fazer: me chame aqui no Claude para eu verificar.';
+const podeAvisar = hora >= 7 && hora < 23;
+// 1. Sendhook parado: não atrapalha o lead, só a contagem. Planilha em 90 min, WhatsApp em 4 h
 const ult = ev.length ? Math.max(...ev.map(t)) : 0, semEv = ult ? Math.round((agora - ult) / 6e4) : 9999;
-if (semEv > SILENCIO) probs.silencio = `SendFlow sem mandar eventos há ${semEv} min`;
+if (semEv > SIL_PLANILHA) notas.push(`SendFlow sem mandar eventos há ${semEv} min`);
+if (semEv > SIL_AVISO) probs.silencio = { tit: `O SendFlow parou de informar entradas e saídas dos grupos há ${Math.floor(semEv / 60)} horas`, det: `Os grupos podem estar normais, mas as contagens de entrada pararam de atualizar. ${CHAME}` };
 // 2. Conta caiu, banida, campanha sem conta, ação agendada falhou
-const graves = { 'account.banned': 'conta banida', 'account.logged-out': 'conta desconectada', 'release.without-associated-accounts': 'campanha sem conta', 'scheduled-action.failed': 'ação agendada falhou' };
-for (const r of ev) if (t(r) > desde && graves[r.evento]) { let nome = ''; try { const d = JSON.parse(r.bruto).data || {}; nome = d.name || d.campaignName || '' } catch (e) {} const x = `${graves[r.evento]}${nome ? ': ' + nome : ''}`; if (!unicos.includes(x)) unicos.push(x); }
+const graves = {
+  'account.banned': n => ({ tit: `A conta ${n || 'do SendFlow'} foi banida`, det: 'Ela não envia mais mensagens nem gerencia grupos. O que fazer: troque essa conta nos próximos envios agendados.' }),
+  'account.logged-out': n => ({ tit: `A conta ${n || 'do SendFlow'} desconectou`, det: 'Enquanto estiver fora, ela não envia mensagens nem gerencia grupos. O que fazer: reconecte pelo QR Code no painel do SendFlow.' }),
+  'release.without-associated-accounts': n => ({ tit: `A campanha ${n || 'do SendFlow'} ficou sem conta`, det: 'Sem conta, os grupos dela não recebem envios nem ajustes. O que fazer: associe uma conta à campanha no painel do SendFlow.' }),
+  'scheduled-action.failed': n => ({ tit: `Uma ação agendada falhou no SendFlow${n ? ': ' + n : ''}`, det: 'Pode ser uma mensagem que não saiu para os grupos. O que fazer: confira os agendamentos no painel e reenvie se for preciso.' })
+};
+for (const r of ev) if (t(r) > desde && graves[r.evento]) { let nome = ''; try { const d = JSON.parse(r.bruto).data || {}; nome = d.name || d.campaignName || '' } catch (e) {} const x = graves[r.evento](nome); if (!unicos.some(u => u.tit === x.tit)) unicos.push(x); }
 // 3. Grupos
 const lerG = n => { const j = seguro(n); return j && j.statusCode === 200 ? (j.body.items || j.body || []) : null };
 const gv = lerG('Grupos VIP'), gg = lerG('Grupos GERAL');
 const res = l => { const ab = l.filter(g => !g.full && !g.suspended); return { abertos: ab.length, vagas: ab.reduce((s, g) => s + Math.max(0, CAP - (g.participantsAmount || 0)), 0), total: l.reduce((s, g) => s + (g.participantsAmount || 0), 0), susp: l.filter(g => g.suspended || g.growthLocked).map(g => g.name) } };
 const rv = gv ? res(gv) : null, rg = gg ? res(gg) : null;
-const ped = seguro('Chave do SendFlow'), lido = seguro('Hora de ler os grupos?');
+const ped = seguro('Chave do SendFlow');
 const tentou = ped !== null;
-if (tentou && (!gv || !gg)) { const v = seguro('Grupos VIP'); const cod = (v && v.statusCode) || (ped && ped.statusCode) || 'sem resposta'; probs.chave = `não consegui ler os grupos no SendFlow (${cod}); sem nova leitura por 3 h`; st.pausa = agora + 3 * 3600e3; }
+if (tentou && (!gv || !gg)) { const v = seguro('Grupos VIP'); const cod = (v && v.statusCode) || (ped && ped.statusCode) || 'sem resposta'; notas.push(`não consegui ler os grupos no SendFlow (${cod}); sem nova leitura por 3 h`); st.pausa = agora + 3 * 3600e3; }
 for (const [nome, r] of [['VIP', rv], ['GERAL', rg]]) if (r) {
-  if (r.abertos === 0) probs['sem' + nome] = `${nome} sem nenhum grupo aberto`;
-  else if (r.vagas < MIN_VAGAS) probs['vaga' + nome] = `${nome} com ~${r.vagas} vagas em ${r.abertos} grupo(s)`;
-  if (r.susp.length) probs['susp' + nome] = `${nome}: grupo suspenso ou travado: ${r.susp.join(', ').slice(0, 120)}`;
+  if (r.abertos === 0) probs['sem' + nome] = { tit: `A campanha ${nome} está sem nenhum grupo aberto`, det: 'Quem clicar no link agora não tem grupo para entrar. O que fazer: abra ou crie um grupo nessa campanha.' };
+  else if (r.vagas < MIN_VAGAS) probs['vaga' + nome] = { tit: `Os grupos ${nome} estão quase sem vagas: cerca de ${r.vagas}`, det: `Há ${r.abertos} grupo(s) aberto(s), e um disparo pode lotar tudo. O que fazer: crie um grupo novo antes do próximo envio.` };
+  if (r.susp.length) probs['susp' + nome] = { tit: `Grupo ${nome} suspenso ou travado: ${r.susp.join(', ').slice(0, 100)}`, det: 'Quem cair nele pode não conseguir entrar. O que fazer: tire esse grupo da campanha ou abra outro.' };
 }
-// 4. Links
+// 4. Links: só avisa se a falha se repetir em 2 rodadas seguidas (a 1ª pode ser instabilidade)
 const L = seguro('Ler o convite').links || [];
 const conv = {}; for (const g of [...(gv || []), ...(gg || [])]) conv[g.inviteCode] = g;
 const ruins = [];
-for (const l of L) { if (!l.ok) ruins.push(`${l.nome} sem convite válido (${l.st1}/${l.st2})`); else if (conv[l.cod] && (conv[l.cod].full || conv[l.cod].suspended)) ruins.push(`${l.nome} leva a grupo cheio: ${l.grupo}`); else if ((gv || gg) && gv && gg && !conv[l.cod]) ruins.push(`${l.nome} leva a grupo fora das campanhas: ${l.grupo}`); }
-if (ruins.length) probs.link = ruins.join('; ');
-// 5. Ninguém entrando, de 8h às 22h, 2 horas seguidas
+for (const l of L) { if (!l.ok) ruins.push(`${l.nome} não abre o convite`); else if (conv[l.cod] && (conv[l.cod].full || conv[l.cod].suspended)) ruins.push(`${l.nome} leva a grupo cheio (${l.grupo})`); else if ((gv || gg) && gv && gg && !conv[l.cod]) ruins.push(`${l.nome} leva a grupo fora das campanhas (${l.grupo})`); }
+st.linkRuim = ruins.length ? (st.linkRuim || 0) + 1 : 0;
+if (ruins.length) notas.push(ruins.join('; '));
+if (st.linkRuim >= 2) probs.link = { tit: ruins.length === L.length ? `Nenhum dos ${L.length} links de grupo está funcionando` : `${ruins.length} de ${L.length} links de grupo com problema`, det: `Quem clicar pode não conseguir entrar no grupo. Conferi 2 vezes, com 1 hora de intervalo: ${ruins.join('; ').slice(0, 400)}. ${CHAME}` };
+// 5. Ninguém entrando, de 8h às 22h. Planilha em 2 h, WhatsApp em 4 h
 st.frio = st.frio || { VIP: 0, GERAL: 0 };
-for (const [nome, n] of [['VIP', m.vipE], ['GERAL', m.gerE]]) { st.frio[nome] = hora >= 8 && hora <= 22 && n === 0 ? st.frio[nome] + 1 : 0; if (st.frio[nome] >= FRIO) probs['frio' + nome] = `${nome} sem nenhuma entrada há ${st.frio[nome]} horas`; }
-// Aviso: problema novo ou repetido depois de 2 h; normalizou avisa uma vez
-st.av = st.av || {};
-const novos = [...unicos]; for (const [k, v] of Object.entries(probs)) if (!st.av[k] || agora - st.av[k].em > 2 * 3600e3) { novos.push(v); st.av[k] = { em: agora, txt: v }; }
-const norm = []; for (const k of Object.keys(st.av)) if (!probs[k]) { norm.push(st.av[k].txt); delete st.av[k]; }
+for (const [nome, n] of [['VIP', m.vipE], ['GERAL', m.gerE]]) { st.frio[nome] = hora >= 8 && hora <= 22 && n === 0 ? st.frio[nome] + 1 : 0; if (st.frio[nome] >= FRIO_PLANILHA) notas.push(`${nome} sem nenhuma entrada há ${st.frio[nome]} horas`); if (st.frio[nome] >= FRIO_AVISO) probs['frio' + nome] = { tit: `Ninguém entrou nos grupos ${nome} nas últimas ${st.frio[nome]} horas`, det: `Pode ser falta de envio nesse período ou algo errado no caminho até o grupo. O que fazer: entre pelo link para testar e, se falhar, me chame aqui no Claude.` }; }
+// Aviso: problema novo ou repetido depois de 6 h; das 23h às 7h segura e manda às 7h
+st.av = st.av || {}; st.pend = st.pend || [];
+for (const u of unicos) if (!st.pend.some(x => x.tit === u.tit)) st.pend.push(u);
+const novos = [], norm = [];
+if (podeAvisar) {
+  novos.push(...st.pend); st.pend = [];
+  for (const [k, v] of Object.entries(probs)) if (!st.av[k] || agora - st.av[k].em > 6 * 3600e3) { novos.push(v); st.av[k] = { em: agora, tit: v.tit }; }
+  for (const k of Object.keys(st.av)) if (!probs[k]) { norm.push(st.av[k].tit || st.av[k].txt); delete st.av[k]; }
+}
 st.ate = agora;
 const achar = re => (L.find(l => re.test(l.nome)) || {}).grupo || '';
-const todos = [...unicos, ...Object.values(probs)];
+const todos = [...unicos.map(u => u.tit), ...notas];
 const linha = ["'" + quando, todos.length ? 'ATENÇÃO' : 'OK', `${L.filter(l => l.ok).length}/${L.length}`, achar(/VIP direto/), achar(/GERAL direto/), m.vipE, m.vipS, m.gerE, m.gerS, m.vip24, m.ger24, rv ? rv.abertos : '', rv ? rv.vagas : '', rv ? rv.total : '', rg ? rg.abertos : '', rg ? rg.vagas : '', rg ? rg.total : '', semEv, todos.join(' · ')];
 return [{ json: { linha, novos, norm, quando } }];
 """ % (VIP, GERAL))
@@ -129,12 +144,13 @@ ponte('Gravar na aba Monitor Grupo', '={{ JSON.stringify({ op: "anexar", id: "%s
 code('Só se houver aviso', r"""
 const c = $('Consolidar').first().json;
 if (!c.novos.length && !c.norm.length) return [];
-const tit = c.novos.length ? `Grupo PB, ${c.novos.length} ${c.novos.length > 1 ? 'problemas' : 'problema'} às ${c.quando.slice(11)}` : `Grupo PB normalizado às ${c.quando.slice(11)}`;
-const det = [c.novos.join(' · '), c.norm.length ? 'Normalizou: ' + c.norm.join(' · ') : ''].filter(Boolean).join(' | ');
-return [{ json: { tit, det } }];
+const res = c.norm.length ? 'Resolvido, não precisa fazer nada: ' + c.norm.join('; ') + '.' : '';
+if (!c.novos.length) return [{ json: { tit: 'Problema resolvido nos grupos do PB', det: res } }];
+if (c.novos.length === 1) return [{ json: { tit: c.novos[0].tit, det: [c.novos[0].det, res].filter(Boolean).join(' ') } }];
+return [{ json: { tit: `${c.novos.length} problemas nos grupos do PB`, det: [c.novos.map((n, i) => `${i + 1}) ${n.tit}. ${n.det}`).join(' '), res].filter(Boolean).join(' ') } }];
 """)
 no('Avisar no WhatsApp 1203', 'n8n-nodes-base.httpRequest', 4.2, {'method': 'POST', 'url': IB + '/whatsapp/1/message/template', 'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'sendBody': True, 'specifyBody': 'json',
-   'jsonBody': '={{ JSON.stringify({ bulkId: "pb-2026-11-alerta", messages: [{ from: "%s", to: "%s", content: { templateName: "pb_2026_11_alerta_u1", language: "pt_BR", templateData: { body: { placeholders: [String($json.tit).slice(0, 200), String($json.det).replace(/\\s+/g, " ").slice(0, 900)] } } } }] }) }}' % (DE, PARA), 'options': {'timeout': 30000}}, C_IB)
+   'jsonBody': '={{ JSON.stringify({ bulkId: "pb-2026-11-alerta", messages: [{ from: "%s", to: "%s", content: { templateName: "pb_2026_11_alerta_u1", language: "pt_BR", templateData: { body: { placeholders: [String($json.tit).slice(0, 200), String($json.det).replace(/\\s+/g, " ").slice(0, 700)] } } } }] }) }}' % (DE, PARA), 'options': {'timeout': 30000}}, C_IB)
 seq = [n['name'] for n in nodes]
 con = {}
 def liga(a, b, saida=0):
