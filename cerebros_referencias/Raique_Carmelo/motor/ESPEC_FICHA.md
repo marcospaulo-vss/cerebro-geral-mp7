@@ -48,13 +48,13 @@ Grave um JSON com exatamente estes campos, nesta ordem. Os valores abaixo define
 | `historias` | Testemunhos, causos, comparações e piadas com função no argumento: `{"t","tipo","titulo","resumo"}`. Tipos: `testemunho` (da vida dele), `ilustracao` (causo ou história), `analogia`, `humor`. Narrativa bíblica não entra aqui. Lista vazia se não houver. |
 | `aplicacoes` | 2 a 5 frases dizendo o que ele manda a pessoa fazer, começando com verbo. |
 | `apelo` | Como termina: `{"t","tipo","resumo"}`, ou `null` se o vídeo acaba sem apelo. |
-| `cuidados` | O que não pode ser repetido sem conferir: `{"t","tipo","nota"}`. Tipos: `fato` (número, história ou ciência que parece errado ou exagerado), `original` (alegação sobre hebraico ou grego), `doutrina` (leitura dele que outros cristãos contestam), `conselho` (saúde, dinheiro ou decisão com risco), `legenda` (trecho incompreensível). Lista vazia se não houver. Não invente problema. |
+| `cuidados` | O que não pode ser repetido sem conferir: `{"t","tipo","nota"}`. Tipos: `fato` (número, história ou ciência que parece errado ou exagerado), `original` (alegação sobre hebraico ou grego), `doutrina` (leitura dele que outros cristãos contestam), `conselho` (saúde, dinheiro ou decisão com risco), `legenda` (trecho que muda o sentido e não dá para entender, nunca para avisar que há música). Lista vazia se não houver. Não invente problema. |
 | `qualidade` | `{"legenda","obs"}`. `legenda`: `boa`, `media` ou `ruim`. `obs`: o que atrapalhou, em uma frase. |
 
 ## Regras de `frases`
 
 - Copie a fala como está no parágrafo daquele minuto. Pode corrigir pontuação, acento e erro evidente de legenda ("mão doleiro" vira "mão do oleiro"). Não reescreva, não junte falas distantes, não melhore o texto. Um conferidor automático compara cada frase com a transcrição e recusa o que não bater.
-- Escolha as que valem por si: quem nunca viu a pregação entende e quer anotar.
+- Escolha as que valem por si: quem nunca viu a pregação entende e quer anotar. Fragmento que depende do contexto fica de fora.
 - `destaque: true` quando ele mesmo marca a frase, repetindo, mandando anotar ou pedindo para a igreja repetir.
 - Se a frase começa no fim de um parágrafo e termina no seguinte, use o minuto do parágrafo em que ela começa.
 
