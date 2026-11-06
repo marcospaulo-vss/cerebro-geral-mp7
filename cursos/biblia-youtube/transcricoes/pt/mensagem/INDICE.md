@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-06
+---
+
+# A Mensagem
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| Gênesis | Ponto com a Palavra | 4:23:36 | na fila | |
+| Êxodo | Ponto com a Palavra | 3:38:58 | na fila | |
+| Levítico | Ponto com a Palavra | 2:47:10 | na fila | |
+| Números | Ponto com a Palavra | 3:46:02 | na fila | |
+| Deuteronômio | Ponto com a Palavra | 3:28:17 | na fila | |
+| Josué | Ponto com a Palavra | 2:01:46 | na fila | |
+| [Juízes](07-juizes.md) | Ponto com a Palavra | 2:01:28 | 15.406 | Legenda automática do YouTube (pt-orig) |
+| Rute | Ponto com a Palavra | 18:17 | na fila | |
+| 1 Samuel | Ponto com a Palavra | 2:45:57 | na fila | |
+| 2 Samuel | Ponto com a Palavra | 2:12:58 | na fila | |
+| 1 Reis | Ponto com a Palavra | 2:38:48 | na fila | |
+| 2 Reis | Ponto com a Palavra | 2:35:01 | na fila | |
+| 1 Crônicas | Ponto com a Palavra | 2:31:34 | na fila | |
+| 2 Crônicas | Ponto com a Palavra | 2:58:41 | na fila | |
+| Esdras | Ponto com a Palavra | 50:49 | na fila | |
+| Neemias | Ponto com a Palavra | 1:15:25 | na fila | |
+| Ester | Ponto com a Palavra | 37:39 | na fila | |
+| Jó | Ponto com a Palavra | 2:23:21 | na fila | |
+| Salmos | Ponto com a Palavra | 5:47:42 | na fila | |
+| Provérbios | Ponto com a Palavra | 1:59:45 | na fila | |
+| Eclesiastes | Ponto com a Palavra | 41:06 | na fila | |
+| Cânticos | Ponto com a Palavra | 23:23 | na fila | |
+| Isaías | Ponto com a Palavra | 4:58:21 | na fila | |
+| Jeremias | Ponto com a Palavra | 5:28:04 | na fila | |
+| Lamentações | Ponto com a Palavra | 27:11 | na fila | |
+| Ezequiel | Ponto com a Palavra | 4:35:43 | na fila | |
+| Daniel | Ponto com a Palavra | 1:16:55 | na fila | |
+| Oseias | Ponto com a Palavra | 48:14 | na fila | |
+| Joel | Ponto com a Palavra | 16:43 | na fila | |
+| Amós | Ponto com a Palavra | 35:54 | na fila | |
+| Obadias | Ponto com a Palavra | 05:30 | na fila | |
+| Jonas | Ponto com a Palavra | 10:31 | na fila | |
+| Miqueias | Ponto com a Palavra | 26:09 | na fila | |
+| Naum | Ponto com a Palavra | 11:30 | na fila | |
+| Habacuque | Ponto com a Palavra | 12:46 | na fila | |
+| Sofonias | Ponto com a Palavra | 13:58 | na fila | |
+| Ageu | Ponto com a Palavra | 09:44 | na fila | |
+| Zacarias | Ponto com a Palavra | 50:05 | na fila | |
+| Malaquias | Ponto com a Palavra | 17:05 | na fila | |
+| Mateus | Ponto com a Palavra | 3:00:56 | na fila | |
+| Marcos | Ponto com a Palavra | 1:43:52 | na fila | |
+| Lucas | Ponto com a Palavra | 2:56:09 | na fila | |
+| João | Ponto com a Palavra | 2:18:07 | na fila | |
+| Atos | Ponto com a Palavra | 3:02:56 | na fila | |
+| Romanos | Ponto com a Palavra | 1:33:36 | na fila | |
+| 1 Coríntios | Ponto com a Palavra | 1:28:10 | na fila | |
+| 2 Coríntios | Ponto com a Palavra | 57:09 | na fila | |
+| Gálatas | Ponto com a Palavra | 31:14 | na fila | |
+| Efésios | Ponto com a Palavra | 27:11 | na fila | |
+| Filipenses | Ponto com a Palavra | 22:32 | na fila | |
+| Colossenses | Ponto com a Palavra | 19:27 | na fila | |
+| 1 Tessalonicenses | Ponto com a Palavra | 15:48 | na fila | |
+| 2 Tessalonicenses | Bíblia Falada A Mensagem | 08:53 | na fila | |
+| 1 Timóteo | Ponto com a Palavra | 18:48 | na fila | |
+| 2 Timóteo | Ponto com a Palavra | 13:20 | na fila | |
+| Tito | Ponto com a Palavra | 08:02 | na fila | |
+| Filemom | Ponto com a Palavra | 03:18 | na fila | |
+| Hebreus | Ponto com a Palavra | 55:20 | na fila | |
+| Tiago | Ponto com a Palavra | 18:00 | na fila | |
+| 1 Pedro | Ponto com a Palavra | 20:45 | na fila | |
+| 2 Pedro | Ponto com a Palavra | 13:12 | na fila | |
+| 1 João | Ponto com a Palavra | 22:10 | na fila | |
+| 2 João | Ponto com a Palavra | 02:17 | na fila | |
+| 3 João | Ponto com a Palavra | 02:29 | na fila | |
+| Judas | Ponto com a Palavra | 05:27 | na fila | |
+| Apocalipse | Ponto com a Palavra | 1:29:00 | na fila | |
