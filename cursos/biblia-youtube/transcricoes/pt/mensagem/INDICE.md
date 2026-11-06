@@ -74,4 +74,4 @@ atualizado: 2026-11-06
 | [2 João](70-2-joao.md) | Ponto com a Palavra | 02:17 | 298 | Legenda automática do YouTube (pt-orig) |
 | [3 João](71-3-joao.md) | Ponto com a Palavra | 02:29 | 331 | Legenda automática do YouTube (pt-orig) |
 | [Judas](72-judas.md) | Ponto com a Palavra | 05:27 | 705 | Legenda automática do YouTube (pt-orig) |
-| Apocalipse | Ponto com a Palavra | 1:29:00 | na fila | |
+| [Apocalipse](73-apocalipse.md) | Ponto com a Palavra | 1:29:00 | 10.357 | Legenda automática do YouTube (pt-orig) + Whisper local (large-v3-turbo) |
