@@ -38,7 +38,7 @@ atualizado: 2026-11-05
 | [Daniel](34-daniel.md) | GodsWord | 1:05:36 | 11.507 | Legenda automática do YouTube (en-orig) |
 | [Oseias](35-oseias.md) | GodsWord | 29:42 | 5.102 | Legenda automática do YouTube (en-orig) |
 | [Joel](36-joel.md) | GodsWord | 10:47 | 1.955 | Legenda automática do YouTube (en-orig) |
-| Amós | GodsWord | 22:53 | na fila | |
+| [Amós](37-amos.md) | GodsWord | 22:53 | 4.099 | Legenda automática do YouTube (en-orig) |
 | Obadias | GodsWord | 03:28 | na fila | |
 | Jonas | GodsWord | 07:11 | na fila | |
 | Miqueias | GodsWord | 16:18 | na fila | |
