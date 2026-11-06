@@ -758,7 +758,8 @@
   150,
   151,
   152,
-  153
+  153,
+  154
  ],
  "historico": [
   {
@@ -11315,6 +11316,20 @@
    "bytes_texto": 38482,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/15-esdras.md",
+   "commit": "8d4ef7db"
+  },
+  {
+   "id": 154,
+   "tag": "[BIB-0154]",
+   "titulo": "Neemias — ARC",
+   "fim": "2026-11-05 22:28:38",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 9255,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 55181,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/16-neemias.md",
    "commit": ""
   }
  ],
@@ -11650,13 +11665,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 153,
-  "tag": "[BIB-0153]",
-  "titulo": "Esdras — ARC",
+  "msg_id": 154,
+  "tag": "[BIB-0154]",
+  "titulo": "Neemias — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:28:17",
+  "inicio": "2026-11-05 22:28:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
