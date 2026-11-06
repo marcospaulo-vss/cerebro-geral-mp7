@@ -68,7 +68,7 @@ atualizado: 2026-11-06
 | [Filemom](64-filemom.md) | Ponto com a Palavra | 03:06 | 416 | Legenda automática do YouTube (pt-orig) |
 | Hebreus | Ponto com a Palavra | 51:08 | na fila | |
 | Tiago | Ponto com a Palavra | 17:43 | na fila | |
-| 1 Pedro | Ponto com a Palavra | 19:36 | na fila | |
+| [1 Pedro](67-1-pedro.md) | Ponto com a Palavra | 19:36 | 2.372 | Legenda automática do YouTube (pt-orig) |
 | 2 Pedro | Ponto com a Palavra | 12:14 | na fila | |
 | 1 João | Ponto com a Palavra | 19:01 | na fila | |
 | 2 João | Ponto com a Palavra | 02:14 | na fila | |
