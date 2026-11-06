@@ -3,8 +3,8 @@ tipo: copy
 canal: API
 fase: CONTAGEM
 codigo: CT-F3-G
-atualizado: 2026-11-05
-status: revisão
+atualizado: 2026-11-06
+status: cancelado
 ---
 
 # CT-F3-G · a definir · Faltam 3 dias · no grupo
@@ -19,7 +19,7 @@ status: revisão
 | Por que a pessoa age | cuidar da família enquanto há tempo de escolher; não esquecer na hora |
 | Botão / link | [LINK_CPL1] |
 | Arte | `pb_cont_3_ig.jpg` |
-| Status | revisão |
+| Status | cancelado em 06/11: toda a base recebe o link do grupo (CT-F3-VIP e CT-F3-GERAL) |
 
 > Lembrete da sua inscrição: {{1}}, faltam 3 dias para o Seminário Patrimônio Brasil: 09, 10 e 11/11, sempre às 19h30 (horário de Brasília).
 >
