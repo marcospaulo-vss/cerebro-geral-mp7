@@ -770,7 +770,8 @@
   165,
   167,
   168,
-  169
+  169,
+  170
  ],
  "historico": [
   {
@@ -11495,6 +11496,20 @@
    "bytes_texto": 3887,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/38-obadias.md",
+   "commit": "2e29c65d"
+  },
+  {
+   "id": 170,
+   "tag": "[BIB-0170]",
+   "titulo": "Jonas — ARC",
+   "fim": "2026-11-05 22:57:40",
+   "segundos": 29.3,
+   "videos": 4,
+   "palavras": 1246,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7726,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/39-jonas.md",
    "commit": ""
   }
  ],
@@ -11837,13 +11852,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 169,
-  "tag": "[BIB-0169]",
-  "titulo": "Obadias — ARC",
+  "msg_id": 170,
+  "tag": "[BIB-0170]",
+  "titulo": "Jonas — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:56:55",
+  "inicio": "2026-11-05 22:57:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
