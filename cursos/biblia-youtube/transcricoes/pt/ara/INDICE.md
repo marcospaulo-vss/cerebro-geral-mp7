@@ -63,7 +63,7 @@ atualizado: 2026-11-06
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | Ponto com a Palavra | 13:47 | 1.886 | Legenda automática do YouTube (pt-orig) |
 | 2 Tessalonicenses | Ponto com a Palavra | 07:31 | na fila | |
 | [1 Timóteo](61-1-timoteo.md) | Ponto com a Palavra | 16:37 | 2.213 | Legenda automática do YouTube (pt-orig) |
-| 2 Timóteo | Ponto com a Palavra | 11:52 | na fila | |
+| [2 Timóteo](62-2-timoteo.md) | Ponto com a Palavra | 11:52 | 1.570 | Legenda automática do YouTube (pt-orig) |
 | Tito | Ponto com a Palavra | 07:15 | na fila | |
 | Filemom | Ponto com a Palavra | 03:06 | na fila | |
 | Hebreus | Ponto com a Palavra | 51:08 | na fila | |
