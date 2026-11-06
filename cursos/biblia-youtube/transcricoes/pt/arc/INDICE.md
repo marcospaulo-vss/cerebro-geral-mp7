@@ -39,7 +39,7 @@ atualizado: 2026-11-05
 | Oseias | Bíblia JFA Offline | 42:13 | na fila | |
 | [Joel](36-joel.md) | Bíblia JFA Offline | 15:33 | 1.804 | Legenda automática do YouTube (pt-orig) |
 | [Amós](37-amos.md) | Bíblia JFA Offline | 33:01 | 3.846 | Legenda automática do YouTube (pt-orig) |
-| Obadias | Bíblia JFA Offline | 04:44 | na fila | |
+| [Obadias](38-obadias.md) | Bíblia JFA Offline | 04:44 | 569 | Legenda automática do YouTube (pt-orig) |
 | Jonas | Bíblia JFA Offline | 10:22 | na fila | |
 | Miqueias | Bíblia JFA Offline | 24:49 | na fila | |
 | Naum | Bíblia JFA Offline | 11:09 | na fila | |
