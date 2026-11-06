@@ -32,7 +32,7 @@ atualizado: 2026-11-06
 | [Eclesiastes](25-eclesiastes.md) | Ponto com a Palavra | 39:12 | 5.222 | Legenda automática do YouTube (pt-orig) |
 | [Cânticos](26-cantares.md) | Ponto com a Palavra | 20:52 | 2.461 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Ponto com a Palavra | 4:27:43 | 33.828 | Legenda automática do YouTube (pt-orig) |
-| Jeremias | Ponto com a Palavra | 4:57:07 | na fila | |
+| [Jeremias](30-jeremias.md) | Ponto com a Palavra | 4:57:07 | 37.886 | Legenda automática do YouTube (pt-orig) |
 | Lamentações | Ponto com a Palavra | 25:41 | na fila | |
 | Ezequiel | Ponto com a Palavra | 4:20:56 | na fila | |
 | Daniel | Ponto com a Palavra | 1:18:42 | na fila | |
