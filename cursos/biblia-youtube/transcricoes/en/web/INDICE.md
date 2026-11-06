@@ -56,7 +56,7 @@ atualizado: 2026-11-05
 | [Romanos](52-romanos.md) | GodsWord | 51:41 | 9.467 | Legenda automática do YouTube (en-orig) |
 | [1 Coríntios](53-1-corintios.md) | CISK AudioWorks | 1:03:16 | 9.412 | Legenda automática do YouTube (en-orig) |
 | [2 Coríntios](54-2-corintios.md) | CISK AudioWorks | 41:17 | 6.131 | Legenda automática do YouTube (en-orig) |
-| Gálatas | GodsWord | 16:45 | na fila | |
+| [Gálatas](55-galatas.md) | GodsWord | 16:45 | 3.120 | Legenda automática do YouTube (en-orig) |
 | Efésios | GodsWord | 16:52 | na fila | |
 | Filipenses | GodsWord | 12:26 | na fila | |
 | Colossenses | GodsWord | 11:28 | na fila | |
