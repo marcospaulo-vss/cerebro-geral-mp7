@@ -745,7 +745,8 @@
   798,
   799,
   139,
-  140
+  140,
+  141
  ],
  "historico": [
   {
@@ -11120,6 +11121,20 @@
    "bytes_texto": 162894,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/02-exodo.md",
+   "commit": "c0b4b7e5"
+  },
+  {
+   "id": 141,
+   "tag": "[BIB-0141]",
+   "titulo": "Levítico — ARC",
+   "fim": "2026-11-05 22:25:10",
+   "segundos": 5.8,
+   "videos": 1,
+   "palavras": 20786,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 121096,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/03-levitico.md",
    "commit": ""
   }
  ],
@@ -11455,13 +11470,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 140,
-  "tag": "[BIB-0140]",
-  "titulo": "Êxodo — ARC",
+  "msg_id": 141,
+  "tag": "[BIB-0141]",
+  "titulo": "Levítico — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:24:47",
+  "inicio": "2026-11-05 22:25:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
