@@ -800,7 +800,8 @@
   200,
   201,
   202,
-  203
+  203,
+  73
  ],
  "historico": [
   {
@@ -11945,6 +11946,20 @@
    "bytes_texto": 4341,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/72-judas.md",
+   "commit": "60a1ad64"
+  },
+  {
+   "id": 73,
+   "tag": "[BIB-0073]",
+   "titulo": "Gênesis — ARA",
+   "fim": "2026-11-05 23:50:04",
+   "segundos": 373.1,
+   "videos": 50,
+   "palavras": 33299,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 191873,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/01-genesis.md",
    "commit": ""
   }
  ],
@@ -12257,7 +12272,9 @@
   "J4Sy17Vf-BA": true,
   "R3jF7TQFzkU": true,
   "PFRdWxPNEm8": true,
-  "Q65DuNOlh-Q": true
+  "Q65DuNOlh-Q": true,
+  "50vfLsn9FPY": true,
+  "FdreTbcOuAI": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12292,13 +12309,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 203,
-  "tag": "[BIB-0203]",
-  "titulo": "Judas — ARC",
-  "modulo": "pt/arc",
-  "submodulo": "Bíblia JFA Offline",
+  "msg_id": 73,
+  "tag": "[BIB-0073]",
+  "titulo": "Gênesis — ARA",
+  "modulo": "pt/ara",
+  "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:40:37",
+  "inicio": "2026-11-05 23:43:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
