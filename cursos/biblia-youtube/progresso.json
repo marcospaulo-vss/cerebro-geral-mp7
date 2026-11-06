@@ -831,7 +831,8 @@
   109,
   110,
   111,
-  112
+  112,
+  113
  ],
  "historico": [
   {
@@ -12410,6 +12411,20 @@
    "bytes_texto": 121378,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/47-mateus.md",
+   "commit": "8689a14a"
+  },
+  {
+   "id": 113,
+   "tag": "[BIB-0113]",
+   "titulo": "Marcos — ARA",
+   "fim": "2026-11-06 01:50:39",
+   "segundos": 119.8,
+   "videos": 16,
+   "palavras": 12453,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 75944,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/48-marcos.md",
    "commit": ""
   }
  ],
@@ -12771,13 +12786,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 112,
-  "tag": "[BIB-0112]",
-  "titulo": "Mateus — ARA",
+  "msg_id": 113,
+  "tag": "[BIB-0113]",
+  "titulo": "Marcos — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:45:01",
+  "inicio": "2026-11-06 01:48:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

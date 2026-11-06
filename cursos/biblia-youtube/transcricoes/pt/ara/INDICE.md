@@ -49,7 +49,7 @@ atualizado: 2026-11-06
 | [Zacarias](45-zacarias.md) | Ponto com a Palavra | 43:30 | 5.416 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Ponto com a Palavra | 13:19 | 1.669 | Legenda automática do YouTube (pt-orig) |
 | [Mateus](47-mateus.md) | Ponto com a Palavra | 2:39:23 | 20.283 | Legenda automática do YouTube (pt-orig) |
-| Marcos | Ponto com a Palavra | 1:36:03 | na fila | |
+| [Marcos](48-marcos.md) | Ponto com a Palavra | 1:36:03 | 12.453 | Legenda automática do YouTube (pt-orig) |
 | Lucas | Ponto com a Palavra | 2:48:59 | na fila | |
 | João | Ponto com a Palavra | 2:10:13 | na fila | |
 | Atos | Ponto com a Palavra | 2:42:04 | na fila | |
