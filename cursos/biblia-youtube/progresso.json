@@ -713,7 +713,8 @@
   764,
   765,
   766,
-  767
+  767,
+  768
  ],
  "historico": [
   {
@@ -10640,6 +10641,20 @@
    "bytes_texto": 7152,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/41-naum.md",
+   "commit": "c1eca0e6"
+  },
+  {
+   "id": 768,
+   "tag": "[BIB-0768]",
+   "titulo": "Habacuque — WEB",
+   "fim": "2026-11-05 22:09:06",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 1384,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 8034,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -10973,13 +10988,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 767,
-  "tag": "[BIB-0767]",
-  "titulo": "Naum — WEB",
+  "msg_id": 768,
+  "tag": "[BIB-0768]",
+  "titulo": "Habacuque — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:08:46",
+  "inicio": "2026-11-05 22:09:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
