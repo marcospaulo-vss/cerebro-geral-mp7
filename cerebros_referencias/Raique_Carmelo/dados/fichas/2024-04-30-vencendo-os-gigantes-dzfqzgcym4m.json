@@ -1,0 +1,98 @@
+{
+ "video_id": "DZfQZgcYM4M",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "49:32",
+ "fora_do_ensino": [
+  {"ini": "13:11", "fim": "14:35", "tipo": "louvor"},
+  {"ini": "19:56", "fim": "21:23", "tipo": "louvor"},
+  {"ini": "38:42", "fim": "41:21", "tipo": "louvor"},
+  {"ini": "44:10", "fim": "45:30", "tipo": "louvor"}
+ ],
+ "texto_base": ["Jeremias 18:1-6"],
+ "tese": "O gigante do comodismo espiritual cai quando a pessoa se dispõe a um novo nível de entrega: o oleiro já está trabalhando, o vaso se quebra pela matéria podre, e mesmo quebrado continua na mão de Deus, que o refaz com o mesmo barro.",
+ "resumo": "Ele lê Jeremias 18:1-6 e define o gigante da noite: o comodismo espiritual, um gigante silencioso. Primeiro situa o texto no exílio babilônico, de que o oleiro e o vaso são figuras. Depois nota que Jeremias já ouvia Deus no verso 1 e mesmo assim é mandado à olaria: cada nível de revelação pede uma entrega. Mostra que o oleiro já estava trabalhando, que o texto diz que o vaso se quebrou e não que Deus o quebrou, e que o barro era podre, ligando Jeremias 13:7 a Romanos 7. Conclui que o vaso quebrado segue na mão do oleiro, que o refaz com o mesmo barro. Termina chamando quem se afastou.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "O texto e o exílio", "ideia": "Lê Jeremias 18:1-6 e explica as figuras: o oleiro é Deus, o vaso é a casa de Israel e o vaso quebrado é o exílio babilônico, com o templo destruído e a Arca desaparecida."},
+  {"t": "05:16", "titulo": "Já ouvia Deus e foi mandado à olaria", "ideia": "No verso 1 Jeremias já ouve o Senhor e no 2 é mandado à olaria. Existe um nível de revelação que só vem na geografia certa e na entrega."},
+  {"t": "09:17", "titulo": "O gigante do comodismo espiritual", "ideia": "Deus convida a sair do crente acomodado: abrir a Bíblia, orar e jejuar em casa. O gigante da noite é silencioso, não grita e bloqueia."},
+  {"t": "17:15", "titulo": "O oleiro já estava trabalhando", "ideia": "Quando Jeremias chega, o oleiro já fazia a sua obra. Atrás do caos, Deus trabalha além da capacidade visual."},
+  {"t": "22:42", "titulo": "O vaso se quebrou", "ideia": "O texto diz que o vaso se quebrou, não que o oleiro o quebrou. Deus não é carrasco, e muita coisa que se atribui ao diabo vem das próprias escolhas."},
+  {"t": "30:36", "titulo": "O barro podre", "ideia": "Ligando Jeremias 13:7 a Jeremias 18, diz que o vaso quebrou porque a argila era podre, figura da natureza caída. O oleiro escolheu esse barro."},
+  {"t": "34:36", "titulo": "Nem todo erro é por querer", "ideia": "Com Paulo em Romanos 7, diz que há quem erre sem querer porque herdou uma matéria fraca. Deus escolheu sabendo e não errou ao escolher."},
+  {"t": "41:21", "titulo": "Quebrado, mas na mão do oleiro", "ideia": "O vaso se quebrou na mão do oleiro, onde estava quando perfeito. Nenhuma situação tira Deus do controle da história."},
+  {"t": "45:30", "titulo": "A palavra como espelho", "ideia": "Na criação a pessoa é a coroa de Deus, mas na natureza caída é pior do que pensa. A palavra mostra isso para que dependa de um Salvador."},
+  {"t": "46:48", "titulo": "O mesmo barro, outro vaso", "ideia": "O texto diz que o oleiro tomou o mesmo barro e fez outro vaso. Ele não descartou o barro podre, porque o amor de Deus não desiste."},
+  {"t": "48:08", "titulo": "No reino ninguém é descartável", "ideia": "O homem joga fora quem não produz, mas Deus não quer a pessoa pelo que ela faz. O que Deus tem na vida de alguém é só dela."}
+ ],
+ "temas": ["palavra-e-revelacao", "obediencia-e-entrega", "responsabilidade-e-carater", "identidade-e-escolha", "amor-e-graca", "batalha-espiritual"],
+ "situacoes": [
+  {"id": "sem-resultado", "t": "18:32", "nota": "Quem volta da igreja e vê que nada muda: o oleiro não está parado, mesmo que a pessoa não perceba."},
+  {"id": "ansioso", "t": "22:42", "nota": "Se soubesse tudo o que Deus faz a seu favor, a pessoa não teria medo do amanhã."},
+  {"id": "tentacao", "t": "34:36", "nota": "Quem não vence um erro nem sempre falta vontade: carrega uma matéria fraca, e Deus conhece a fragilidade."},
+  {"id": "errei", "t": "46:48", "nota": "O oleiro não troca o barro: refaz o vaso quebrado com a mesma matéria."},
+  {"id": "sem-valor", "t": "48:08", "nota": "No reino de Deus ninguém é descartável, e ele não quer a pessoa pelo que ela produz."},
+  {"id": "casamento-familia", "t": "42:44", "nota": "A família pode estar quebrada, mas continua na mão do oleiro."},
+  {"id": "afastado", "t": "49:32", "nota": "Convite a quem a natureza caída tirou do propósito e afastou de Deus."}
+ ],
+ "personagens": ["Jeremias", "Nabucodonosor", "Paulo", "Adão"],
+ "passagens": [
+  {"ref": "Jeremias 18:1-6", "t": "00:01", "uso": "Texto-base: o oleiro e o vaso."},
+  {"ref": "Tiago 4:8", "t": "09:17", "uso": "Chegar-se a Deus para que ele se chegue à pessoa."},
+  {"ref": "Ageu 2:9", "t": "21:23", "uso": "A glória da segunda casa será maior que a da primeira."},
+  {"ref": "Jeremias 13:7", "t": "30:36", "uso": "O cinto apodrecido, ligado ao vaso que se quebrou."},
+  {"ref": "Romanos 5:12", "t": "35:55", "uso": "Por um só homem todos se tornaram pecadores."},
+  {"ref": "Romanos 7:19", "t": "35:55", "uso": "O bem que quero não faço, e o mal que não quero faço."},
+  {"ref": "1 João 4:19", "t": "37:15", "uso": "Deus nos amou primeiro."},
+  {"ref": "Jeremias 18:4", "t": "41:21", "uso": "O vaso se quebrou na mão do oleiro e foi refeito."}
+ ],
+ "achados": [
+  {"t": "02:36", "ref": "Jeremias 18:4", "observacao": "Segundo ele, o oleiro é Deus, o vaso é a casa de Israel e o vaso que se quebra representa o exílio babilônico.", "conclusao": "Deus fala com Jeremias no meio do caos de Israel, depois de perdidos o templo, os muros e a Arca."},
+  {"t": "07:56", "ref": "Jeremias 18:2", "observacao": "No verso 1 Jeremias já ouve o Senhor, e no verso 2 Deus o manda à olaria para ouvir outras palavras.", "conclusao": "Existe um nível de revelação que só vem na geografia certa. Deus convida a sair da zona de conforto."},
+  {"t": "17:15", "ref": "Jeremias 18:3", "observacao": "Quando Jeremias chega, o oleiro já estava fazendo a sua obra sobre as rodas. Não começou a trabalhar depois que ele chegou.", "conclusao": "Atrás do caos, Deus não está parado: trabalha além da capacidade visual da pessoa."},
+  {"t": "22:42", "ref": "Jeremias 18:4", "observacao": "O texto diz que o vaso se quebrou na mão do oleiro. Ele desafia a provar na Bíblia que o oleiro o quebrou.", "conclusao": "Deus não é carrasco nem tem prazer em ver o filho arrebentado. Quem se quebra por escolhas erradas não deve culpá-lo."},
+  {"t": "31:56", "ref": "Jeremias 13:7", "observacao": "Segundo ele, o original hebraico usa o mesmo termo para o cinto podre de Jeremias 13:7 e para o vaso que se quebra.", "conclusao": "O vaso se quebrou porque a argila era podre, e essa matéria aponta para a natureza caída."},
+  {"t": "33:16", "ref": "Jeremias 18:4", "observacao": "O oleiro escolheu o barro e poderia ter usado um melhor, mas escolheu o podre.", "conclusao": "Com um barro perfeito, ninguém veria o poder de Deus. Na fraqueza ele revela o seu poder."},
+  {"t": "41:21", "ref": "Jeremias 18:4", "observacao": "O vaso se quebrou na mão do oleiro, o mesmo lugar onde estava quando perfeito.", "conclusao": "Nenhuma situação tira Deus do controle: família, empresa ou ministério quebrados continuam na mão dele."},
+  {"t": "46:48", "ref": "Jeremias 18:4", "observacao": "O texto não diz que o oleiro pegou outra matéria: ele tomou o mesmo barro e fez outro vaso.", "conclusao": "Deus não descartou o barro podre, porque o amor dele não desiste."}
+ ],
+ "frases": [
+  {"t": "07:56", "texto": "Existe um nível de revelação que Deus só vai te proporcionar na geografia certa.", "destaque": false},
+  {"t": "07:56", "texto": "Você não pode se acomodar no que você tá vivendo com Deus.", "destaque": false},
+  {"t": "14:35", "texto": "Hoje nós vamos vencer esse gigante silencioso.", "destaque": false},
+  {"t": "21:23", "texto": "Eu estou trabalhando além da sua capacidade visual.", "destaque": false},
+  {"t": "22:42", "texto": "Deus está trabalhando em silêncio, mas ele está trabalhando.", "destaque": false},
+  {"t": "24:00", "texto": "Deus não tem prazer em te ver arrebentado.", "destaque": false},
+  {"t": "25:20", "texto": "Não culpe a Deus pelas suas escolhas erradas.", "destaque": false},
+  {"t": "26:40", "texto": "É muito mais fácil espiritualizar do que tratar caráter.", "destaque": false},
+  {"t": "29:18", "texto": "Para de ver diabo onde não tem.", "destaque": true},
+  {"t": "33:16", "texto": "Nesse eu tenho oportunidade de revelar o meu poder.", "destaque": false},
+  {"t": "37:15", "texto": "Deus não errou quando ele te escolheu.", "destaque": true},
+  {"t": "37:15", "texto": "Um Deus que te ama mesmo conhecendo a tua fragilidade.", "destaque": false},
+  {"t": "42:44", "texto": "Não existe nenhuma situação na vida capaz de tirar Deus do controle da sua história.", "destaque": false},
+  {"t": "42:44", "texto": "O vaso pode estar quebrado, mas ele continua na mão do oleiro.", "destaque": true},
+  {"t": "46:48", "texto": "O amor de Deus jamais vai desistir de mim.", "destaque": false},
+  {"t": "48:08", "texto": "No reino de Deus ninguém é descartável.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "26:40", "tipo": "testemunho", "titulo": "Crescer no meio pentecostal", "resumo": "Diz que cresceu no meio pentecostal e sabe como funciona: quando não é Deus, culpam o diabo, e quando não é o diabo, culpam Deus, porque é mais fácil espiritualizar do que tratar caráter."},
+  {"t": "27:58", "tipo": "humor", "titulo": "O pneu furado", "resumo": "Quem acha que o diabo furou o pneu a caminho do culto, quando o pneu estava careca, e quem diz que Deus mandou um borracheiro. Também a luz cortada por conta não paga."},
+  {"t": "29:18", "tipo": "ilustracao", "titulo": "A moça que pulava a janela", "resumo": "Uma família cristã acha que o diabo leva a filha para a balada toda noite. O pai fica de guarda e vê quem estava na janela: era ela mesma que pulava."},
+  {"t": "48:08", "tipo": "analogia", "titulo": "Isto não é uma empresa", "resumo": "O homem joga fora quem não produz e contrata outro. No reino de Deus ninguém é descartável: o que Deus tem na vida de alguém é só dela."}
+ ],
+ "aplicacoes": [
+  "Sair do comodismo espiritual: abrir a Bíblia, orar e jejuar também dentro de casa, não só na igreja.",
+  "Confiar que Deus está trabalhando mesmo quando só se enxerga o caos.",
+  "Assumir as próprias escolhas e parar de culpar Deus ou o diabo por tudo.",
+  "Reconhecer a própria fraqueza e a natureza caída para depender do Salvador.",
+  "Voltar para Deus, que não descarta quem se quebrou."
+ ],
+ "apelo": {"t": "49:32", "tipo": "reconciliacao", "resumo": "Pergunta quem está afastado da igreja porque a natureza caída o tirou do propósito e quer voltar. O vídeo termina no início do chamado."},
+ "cuidados": [
+  {"t": "05:16", "tipo": "fato", "nota": "Diz que a Arca da Aliança some depois de Nabucodonosor e nunca mais é mencionada na Bíblia. Há menções posteriores, como em Hebreus 9 e Apocalipse 11:19."},
+  {"t": "24:00", "tipo": "doutrina", "nota": "Sustenta que o oleiro não quebrou o vaso e que quem o quebra é a própria matéria. É leitura dele do verbo, outros pregadores leem a quebra como ação de Deus."},
+  {"t": "31:56", "tipo": "original", "nota": "Afirma que o hebraico usa o mesmo termo para o cinto podre de Jeremias 13:7 e para o vaso que se quebra em 18:4. Conferir no original antes de citar."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor longo entra no meio da fala, a legenda erra nomes e pontuação, e a transcrição termina no início do apelo."}
+}

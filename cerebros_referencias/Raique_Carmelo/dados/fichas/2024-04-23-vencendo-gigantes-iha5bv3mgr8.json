@@ -1,0 +1,102 @@
+{
+ "video_id": "ihA5bV3Mgr8",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "58:35",
+ "fora_do_ensino": [
+  {"ini": "14:31", "fim": "15:49", "tipo": "louvor"},
+  {"ini": "34:25", "fim": "35:44", "tipo": "louvor"},
+  {"ini": "37:03", "fim": "49:16", "tipo": "apelo"},
+  {"ini": "58:35", "fim": "1:01:17", "tipo": "louvor"},
+  {"ini": "1:01:17", "fim": "1:05:29", "tipo": "oracao"}
+ ],
+ "texto_base": ["1 Samuel 17:28-30"],
+ "tese": "Quem vence gigantes calcula o risco, escolhe o inimigo certo, não ouve pessimistas e abraça uma causa maior que a própria, e nos dias de cansaço lembra o que Deus já o fez vencer.",
+ "resumo": "Ele lê 1 Samuel 17:28 e parte do irmão que menospreza Davi para mostrar que a vida o treinou contra leões e ursos. Da guerra contra Golias tira lições: calcular se a recompensa vale o risco, enfrentar hoje o gigante que cresce a cada dia, usar o pão para os irmãos e a pedra para o inimigo, e se desviar de quem não é o inimigo. Depois manda não ouvir pessimistas nem pedir conselho a quem nunca venceu gigantes. O centro é a causa maior: Davi luta porque o exército do Deus vivo foi afrontado. Faz o apelo e volta para fechar com a espada de Golias, que traz a Davi a memória do que Deus já fez.",
+ "movimentos": [
+  {"t": "01:17", "titulo": "Davi e o irmão mais velho", "ideia": "Lê 1 Samuel 17:28 e mostra o irmão mais velho de Davi o menosprezando e o acusando de presunção. Davi sempre foi visto de forma pejorativa."},
+  {"t": "03:55", "titulo": "Treinado pela vida, contra leões e ursos", "ideia": "Davi nunca treinou em exército e aprendeu com as circunstâncias que Deus preparava. Venceu leões e ursos, porque Deus o treinava para lutar contra qualquer inimigo."},
+  {"t": "07:56", "titulo": "Calcular risco e recompensa", "ideia": "Davi soube da recompensa e calculou que valia o risco. A lição é evitar guerras desnecessárias: o imaturo briga por tudo."},
+  {"t": "15:49", "titulo": "O gigante que sobe", "ideia": "Nos versos 8, 23 e 25 ele vê Golias embaixo, subindo e já subido. Em 40 dias sem ninguém decidir, o gigante só cresceu."},
+  {"t": "19:45", "titulo": "O pão para os irmãos, a pedra para o gigante", "ideia": "Davi foi levar pão e usou a pedra contra o gigante. Hoje as pessoas invertem: alimentam o inimigo e apedrejam os irmãos."},
+  {"t": "22:24", "titulo": "Desviar-se de quem não é o inimigo", "ideia": "No verso 30 Davi se desvia do irmão que o confronta. O irmão não era o inimigo, o filisteu era."},
+  {"t": "23:44", "titulo": "Não ouvir os pessimistas", "ideia": "Quem nunca venceu um gigante diz que eles são invencíveis. Ele manda escolher quem influencia e ouvir conselho de quem já derrubou gigantes."},
+  {"t": "29:05", "titulo": "Uma causa maior que a sua", "ideia": "Davi não entra na guerra só pela recompensa: o gigante afronta o exército do Deus vivo. É tempo de abraçar as causas de Deus."},
+  {"t": "31:44", "titulo": "Sucesso na causa errada", "ideia": "Fala da geração que só quer lutar as próprias causas. O maior fracasso é ter sucesso numa causa que não é de Deus."},
+  {"t": "37:03", "titulo": "Apelo e uma pedra só", "ideia": "Chama quem parou de viver pela causa de Deus e quem nunca recebeu Jesus. Uma pedra bastou, assim como um filho bastou."},
+  {"t": "49:16", "titulo": "A espada de Golias", "ideia": "Em 1 Samuel 21:8-9 a única arma de Davi é a espada de Golias. Ela traz a memória: se não morreu lá atrás, não é agora."}
+ ],
+ "temas": ["batalha-espiritual", "proposito-e-chamado", "ambientes-e-relacionamentos", "memoria-e-gratidao", "igreja-e-comunhao"],
+ "situacoes": [
+  {"id": "gigante", "t": "18:27", "nota": "Existem inimigos que não se pode deixar para amanhã: enquanto não há decisão, o gigante só cresce."},
+  {"id": "decisao", "t": "09:15", "nota": "Antes de entrar numa guerra, calcular se a recompensa vale o risco."},
+  {"id": "criticas", "t": "23:44", "nota": "Quem venceu gigantes não perde tempo com pessimistas, e quem nunca venceu um diz que são invencíveis."},
+  {"id": "amizades", "t": "25:02", "nota": "A pessoa que se ouve com constância é quem influencia: escolher conselheiros que já derrubaram gigantes."},
+  {"id": "casamento-familia", "t": "25:02", "nota": "Conflito no casamento é normal, e o conselho de quem nunca venceu esse gigante leva a desistir do que Deus tem."},
+  {"id": "cansado", "t": "53:19", "nota": "No dia de medo e exaustão, lembrar que já venceu gigantes maiores e é mais forte do que imagina."},
+  {"id": "sem-direcao", "t": "33:05", "nota": "Deus procura quem abra mão da própria causa para viver por uma causa maior."}
+ ],
+ "personagens": ["Davi", "Golias", "Eliabe", "Saul", "Aimeleque", "Jesus"],
+ "passagens": [
+  {"ref": "1 Samuel 17:28-30", "t": "01:17", "uso": "Texto-base: a ira do irmão e Davi se desviando."},
+  {"ref": "1 Samuel 17:34-37", "t": "05:15", "uso": "Davi conhecido por vencer leões e ursos."},
+  {"ref": "1 Samuel 17:25", "t": "07:56", "uso": "A recompensa a quem vencesse o filisteu."},
+  {"ref": "1 Samuel 17:16", "t": "15:49", "uso": "Os 40 dias em que Golias afrontou Israel."},
+  {"ref": "1 Samuel 17:8", "t": "15:49", "uso": "No verso 8 o gigante está embaixo."},
+  {"ref": "1 Samuel 17:23-26", "t": "17:07", "uso": "Golias vem subindo e já subiu."},
+  {"ref": "1 Samuel 17:33", "t": "23:44", "uso": "Saul diz que Davi é pequeno demais para lutar."},
+  {"ref": "1 Samuel 17:26", "t": "29:05", "uso": "Quem é esse incircunciso para afrontar o exército do Deus vivo."},
+  {"ref": "João 3:16", "t": "39:59", "uso": "Deus deu o seu único filho, assim como uma pedra bastou."},
+  {"ref": "1 Samuel 21:8-9", "t": "49:16", "uso": "A única arma que havia era a espada de Golias."},
+  {"ref": "1 Samuel 17:51", "t": "51:55", "uso": "Davi corta a cabeça do gigante com a espada dele."}
+ ],
+ "achados": [
+  {"t": "05:15", "ref": null, "observacao": "Davi não venceu apenas leões nem apenas ursos: venceu os dois, e cada um exige uma forma diferente de luta.", "conclusao": "Deus treina por todos os lados, porque não faz nada pela metade."},
+  {"t": "07:56", "ref": "1 Samuel 17:25", "observacao": "Antes de entrar na guerra, Davi ouve a recompensa: riquezas do rei, sem imposto, a filha do rei e acesso ao palácio. Ele calcula risco e recompensa.", "conclusao": "Davi não entrava em guerras em que a recompensa não valia o risco."},
+  {"t": "17:07", "ref": "1 Samuel 17:8", "observacao": "No verso 8 o gigante está embaixo, no 23 vem subindo e no 25 os homens dizem que ele subiu. Foram 40 dias sem ninguém decidir.", "conclusao": "Enquanto a pessoa não decide enfrentar o inimigo, ele só cresce. Fora de casa, depois dentro, depois deitado na cama."},
+  {"t": "19:45", "ref": null, "observacao": "Segundo ele, isso não tem no Google: Davi foi levar pão aos irmãos e acabou usando a pedra contra o gigante.", "conclusao": "Pão para os irmãos, pedra para o inimigo. Hoje se inverte: alimenta-se o gigante e se apedreja o irmão."},
+  {"t": "22:24", "ref": "1 Samuel 17:30", "observacao": "Diante da acusação do irmão mais velho, o texto diz que Davi se desviou dele e falou conforme aquela palavra.", "conclusao": "Davi sabia qual era o inimigo. Quem olha o irmão como inimigo luta da forma errada."},
+  {"t": "30:24", "ref": "1 Samuel 17:26", "observacao": "Segundo ele, incircunciso significa homem sem aliança com Deus. Davi diz que o filisteu afronta o exército do Deus vivo, não ele.", "conclusao": "Davi abraça uma causa que não é dele, e é isso que o sustenta, não a recompensa."},
+  {"t": "51:55", "ref": "1 Samuel 21:9", "observacao": "A única arma que o sacerdote tinha era a espada de Golias. A pedra só derrubou o gigante, e Davi o matou cortando a cabeça com a espada dele.", "conclusao": "Nos dias de cansaço, a espada do gigante traz à memória que Davi já venceu coisa maior."},
+  {"t": "54:40", "ref": "1 Samuel 21:9", "observacao": "A segunda mensagem que ele diz que a espada deu a Davi: fui feita para te matar, mas Deus me usou para te fortalecer.", "conclusao": "O que o inimigo usou para destruir, Deus pode usar para promover."}
+ ],
+ "frases": [
+  {"t": "03:55", "texto": "Ninguém melhor que a vida para te ensinar as lições que você não consegue aprender na escola.", "destaque": false},
+  {"t": "05:15", "texto": "Não adianta você ser um baita empresário e um péssimo pai de família.", "destaque": false},
+  {"t": "06:37", "texto": "Deus não faz nada pela metade.", "destaque": false},
+  {"t": "09:15", "texto": "Antes de você entrar em alguma guerra, calcule se a recompensa vale o risco, que você vai evitar muitas guerras desnecessárias.", "destaque": false},
+  {"t": "18:27", "texto": "Enquanto você não toma decisão para enfrentar o inimigo, ele só vai crescendo.", "destaque": false},
+  {"t": "19:45", "texto": "Davi usou o pão para alimentar os irmãos e a pedra para derrubar o gigante.", "destaque": true},
+  {"t": "19:45", "texto": "O problema é que hoje em dia as pessoas estão alimentando o gigante e atacando pedra nos irmãos.", "destaque": false},
+  {"t": "22:24", "texto": "Meu irmão não é meu inimigo. Meu inimigo é o filisteu.", "destaque": false},
+  {"t": "23:44", "texto": "Aqueles que nunca venceram um gigante, vão falar para você que os gigantes são invencíveis.", "destaque": false},
+  {"t": "23:44", "texto": "Vencedores de gigantes não perdem tempo com pessimistas.", "destaque": true},
+  {"t": "30:24", "texto": "É tempo de você começar a abraçar as causas de Deus.", "destaque": false},
+  {"t": "33:05", "texto": "O maior fracasso de um homem, ele ter sucesso em uma causa que não é de Deus.", "destaque": false},
+  {"t": "33:05", "texto": "Legado não é aquilo que você deixa para as pessoas. Legado é aquilo que você deixa nas pessoas.", "destaque": false},
+  {"t": "54:40", "texto": "Se você não morreu lá atrás, não é agora que você vai morrer.", "destaque": true},
+  {"t": "55:59", "texto": "O que o diabo tava tentando usar para te matar é o que Deus vai usar para te promover.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "10:35", "tipo": "analogia", "titulo": "A criança e o pirulito", "resumo": "Uma criança briga por um pirulito ou uma bala porque é imatura. Há adultos que carregam muitos anos no documento e seguem imaturos, entrando em guerras que não valem a pena."},
+  {"t": "11:52", "tipo": "testemunho", "titulo": "Guerras desnecessárias", "resumo": "Diz que sentiu na pele o que é entrar em guerra desnecessária ao emprestar dinheiro e cartão a quem não tinha condição de pagar, e depois ter de cobrar o amigo."},
+  {"t": "11:52", "tipo": "humor", "titulo": "A toalha na cama e o casamento", "resumo": "Brinca com guerras desnecessárias: o marido que deixa a toalha na cama sabendo que a esposa não gosta e quem casou sabendo que o outro era violento."},
+  {"t": "19:45", "tipo": "analogia", "titulo": "O inimigo que entra em casa", "resumo": "O inimigo que está fora de casa, se não for enfrentado, daqui a pouco está dentro e deitado na cama."},
+  {"t": "21:03", "tipo": "analogia", "titulo": "O exército em que o soldado mata o outro", "resumo": "Lamenta que a igreja seja o único exército em que o soldado mata o outro: uma igreja fala mal da outra e se deixa de lutar contra o inimigo comum."},
+  {"t": "25:02", "tipo": "ilustracao", "titulo": "O conselho de quem nunca venceu o gigante", "resumo": "Num conflito de casamento, quem pede conselho a quem nunca venceu esse gigante ouve que é para separar, e acaba desistindo do que Deus tem para a pessoa."}
+ ],
+ "aplicacoes": [
+  "Calcular se a recompensa vale o risco antes de entrar numa guerra.",
+  "Enfrentar hoje o gigante que cresce e parar de apedrejar os irmãos, que não são o inimigo.",
+  "Buscar conselho só de quem já venceu gigantes e deixar de ouvir pessimistas.",
+  "Abraçar as causas de Deus acima dos próprios sonhos e ideais.",
+  "Lembrar, nos dias de cansaço e medo, das guerras que Deus já fez vencer."
+ ],
+ "apelo": {"t": "37:03", "tipo": "salvacao", "resumo": "Chama à frente quem parou de viver pela causa de Deus, quem se afastou e quem nunca recebeu Jesus como salvador. Ora por eles e diz que o maior milagre é o da salvação."},
+ "cuidados": [
+  {"t": "18:27", "tipo": "doutrina", "nota": "Lê o subir de Golias nos versos 8, 23 e 25 como o gigante crescendo ao longo dos 40 dias. É leitura dele, o texto descreve o gigante saindo das fileiras filisteias."},
+  {"t": "21:03", "tipo": "fato", "nota": "Afirma que a igreja é o único exército em que o soldado mata o outro. É figura de linguagem dele, não um dado."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Conversas de palco, louvor e falas da equipe se misturam ao ensino, e o canto entra no meio da fala em vários trechos."}
+}
