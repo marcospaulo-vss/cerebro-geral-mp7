@@ -54,7 +54,7 @@ atualizado: 2026-11-06
 | João | Ponto com a Palavra | 2:10:13 | na fila | |
 | Atos | Ponto com a Palavra | 2:42:04 | na fila | |
 | Romanos | Ponto com a Palavra | 1:03:05 | na fila | |
-| 1 Coríntios | Ponto com a Palavra | 1:01:07 | na fila | |
+| [1 Coríntios](53-1-corintios.md) | Ponto com a Palavra | 1:01:07 | 8.690 | Legenda automática do YouTube (pt-orig) |
 | 2 Coríntios | Ponto com a Palavra | 41:01 | na fila | |
 | Gálatas | Ponto com a Palavra | 19:58 | na fila | |
 | Efésios | Ponto com a Palavra | 20:11 | na fila | |
