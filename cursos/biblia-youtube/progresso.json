@@ -803,7 +803,8 @@
   203,
   73,
   74,
-  79
+  79,
+  81
  ],
  "historico": [
   {
@@ -11990,6 +11991,20 @@
    "bytes_texto": 95551,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/07-juizes.md",
+   "commit": "fd9b33a3"
+  },
+  {
+   "id": 81,
+   "tag": "[BIB-0081]",
+   "titulo": "1 Samuel — ARA",
+   "fim": "2026-11-06 00:17:58",
+   "segundos": 229.5,
+   "videos": 31,
+   "palavras": 22139,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 126783,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/09-1-samuel.md",
    "commit": ""
   }
  ],
@@ -12309,7 +12324,8 @@
   "qQgq1K9AA-4": true,
   "AnQiwPW5cNE": true,
   "s2ejouVAi0Y": true,
-  "KtGvRKXl8Sc": true
+  "KtGvRKXl8Sc": true,
+  "PbxPgVWiU9Q": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12344,13 +12360,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 79,
-  "tag": "[BIB-0079]",
-  "titulo": "Juízes — ARA",
+  "msg_id": 81,
+  "tag": "[BIB-0081]",
+  "titulo": "1 Samuel — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 00:10:48",
+  "inicio": "2026-11-06 00:14:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
