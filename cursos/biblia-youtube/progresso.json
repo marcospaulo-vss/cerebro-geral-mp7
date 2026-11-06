@@ -747,7 +747,8 @@
   139,
   140,
   141,
-  142
+  142,
+  143
  ],
  "historico": [
   {
@@ -11150,6 +11151,20 @@
    "bytes_texto": 166349,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/04-numeros.md",
+   "commit": "02bdf6f0"
+  },
+  {
+   "id": 143,
+   "tag": "[BIB-0143]",
+   "titulo": "Deuteronômio — ARC",
+   "fim": "2026-11-05 22:25:43",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 24528,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 139064,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -11485,13 +11500,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 142,
-  "tag": "[BIB-0142]",
-  "titulo": "Números — ARC",
+  "msg_id": 143,
+  "tag": "[BIB-0143]",
+  "titulo": "Deuteronômio — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:25:22",
+  "inicio": "2026-11-05 22:25:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
