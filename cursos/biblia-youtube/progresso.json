@@ -818,7 +818,8 @@
   95,
   96,
   97,
-  98
+  98,
+  99
  ],
  "historico": [
   {
@@ -12215,6 +12216,20 @@
    "bytes_texto": 200091,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/33-ezequiel.md",
+   "commit": "126d708e"
+  },
+  {
+   "id": 99,
+   "tag": "[BIB-0099]",
+   "titulo": "Daniel — ARA",
+   "fim": "2026-11-06 01:34:32",
+   "segundos": 88.5,
+   "videos": 12,
+   "palavras": 10533,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 61912,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/34-daniel.md",
    "commit": ""
   }
  ],
@@ -12575,13 +12590,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 98,
-  "tag": "[BIB-0098]",
-  "titulo": "Ezequiel — ARA",
+  "msg_id": 99,
+  "tag": "[BIB-0099]",
+  "titulo": "Daniel — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:26:52",
+  "inicio": "2026-11-06 01:33:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
