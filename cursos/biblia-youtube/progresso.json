@@ -712,7 +712,8 @@
   763,
   764,
   765,
-  766
+  766,
+  767
  ],
  "historico": [
   {
@@ -10625,6 +10626,20 @@
    "bytes_texto": 16435,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/40-miqueias.md",
+   "commit": "e546265e"
+  },
+  {
+   "id": 767,
+   "tag": "[BIB-0767]",
+   "titulo": "Naum — WEB",
+   "fim": "2026-11-05 22:08:50",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 1212,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 7152,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/41-naum.md",
    "commit": ""
   }
  ],
@@ -10958,13 +10973,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 766,
-  "tag": "[BIB-0766]",
-  "titulo": "Miqueias — WEB",
+  "msg_id": 767,
+  "tag": "[BIB-0767]",
+  "titulo": "Naum — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:08:30",
+  "inicio": "2026-11-05 22:08:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
