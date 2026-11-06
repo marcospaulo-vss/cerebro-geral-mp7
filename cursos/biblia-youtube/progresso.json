@@ -817,7 +817,8 @@
   94,
   95,
   96,
-  97
+  97,
+  98
  ],
  "historico": [
   {
@@ -12200,6 +12201,20 @@
    "bytes_texto": 19655,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/31-lamentacoes.md",
+   "commit": "54ac6c7e"
+  },
+  {
+   "id": 98,
+   "tag": "[BIB-0098]",
+   "titulo": "Ezequiel — ARA",
+   "fim": "2026-11-06 01:32:52",
+   "segundos": 359.5,
+   "videos": 48,
+   "palavras": 34012,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 200091,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -12560,13 +12575,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 97,
-  "tag": "[BIB-0097]",
-  "titulo": "Lamentações — ARA",
+  "msg_id": 98,
+  "tag": "[BIB-0098]",
+  "titulo": "Ezequiel — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:26:04",
+  "inicio": "2026-11-06 01:26:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
