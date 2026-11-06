@@ -1,11 +1,11 @@
 ---
 tipo: automacao
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # Ditado local com Whisper
 
-Uma tecla para ditar, a **⌥ (Option) da esquerda**, no jeito do Wispr Flow. O texto é colado onde o cursor está, em qualquer app. O áudio é transcrito no Mac. O texto só sai dele se a IA estiver ativada (veja abaixo).
+Uma tecla para ditar, a **⌥ (Option) da esquerda**, no jeito do Wispr Flow. O texto é colado onde o cursor está, em qualquer app. O áudio é transcrito no Mac. Só o comando de voz usa a nuvem, e só se você ativar.
 
 | Gesto | O que faz |
 |---|---|
@@ -20,7 +20,7 @@ A tecla é a ⌥ esquerda (escolha do Marcos; o Wispr Flow usa a Fn). Atalhos co
 
 ## O que aparece na tela
 
-Um indicador pequeno no canto inferior direito de cada monitor, por cima de qualquer janela, em todas as mesas e em tela cheia. Mostra só o estado, sem o texto: ponto cinza "Abrindo…"; vermelho com o tempo e o nível do microfone, gravando; laranja "Transcrevendo" ou "Limpando…"; verde "Colado". No comando de voz, o tempo vem com "Editar". Mensagens de erro aparecem no alerta central.
+Um indicador pequeno no canto inferior direito de cada monitor, por cima de qualquer janela, em todas as mesas e em tela cheia. Mostra só o estado, sem o texto: ponto cinza "Abrindo…"; vermelho com o tempo e o nível do microfone, gravando; laranja "Transcrevendo" ou "Organizando…"; verde "Colado". No comando de voz, o tempo vem com "Editar". Mensagens de erro aparecem no alerta central.
 
 O Hammerspoon fica sem ícone no Dock: é o que permite o indicador aparecer sobre apps em tela cheia. As opções dele continuam no ícone do martelo, na barra do Mac.
 
@@ -52,20 +52,24 @@ As frases ficam em `teste/frases.txt`; as gravações, em `~/Documents/ditado-te
 2. Dite as mesmas frases no Wispr Flow, uma por linha, e salve em `~/Documents/ditado-testes/wispr.txt`. É outra fala, então a comparação com o Wispr Flow é aproximada.
 3. `python3 teste/comparar.py` mostra as palavras erradas e o tempo. Rode depois de cada mudança no motor ou no dicionário.
 
-## Limpeza com IA e comando de voz
+## Organização do texto, 100% no Mac
 
-Usam o Claude Haiku 5.5 (`claude-haiku-5-5`). A chave da API fica em `~/.config/anthropic/api_key`, fora do repositório.
+O ditado passa por `organizar.py` antes de colar. Áudio e texto não saem do Mac; o único endereço usado é o `llama-server` em `127.0.0.1`.
 
-**Para ativar:** copie a chave da API e clique em menu 🎙 > Ativar a IA. O ditado salva a chave, limpa a área de transferência e testa.
+- **Listas, na hora e sem IA:** "número 1, faça um bolo, número 2, sirva o bolo" vira uma linha por item. Também vale "item", "tópico", "passo", "ponto", "1." e "primeiro, ... segundo, ...". Precisa de pelo menos dois itens em sequência. Lista não passa pelo modelo, que trocava palavras dos itens.
+- **Vícios, sem IA:** tira "né", "entendeu" e "tipo assim" quando estão soltos entre vírgulas ou no fim da frase, e palavra repetida ("a gente a gente"). "Já já" e "não, não" ficam.
+- **Limpeza com modelo local:** o Gemma 4 E2B (`~/.local/share/llama/gemma-4-E2B-it-Q4_0.gguf`, 2,8 GB) acerta pontuação, tira hesitações e aplica o tom do app (`estilos.txt`). Desligar: menu 🎙 > Organizar com IA local. Listas e vícios continuam.
+- **Memória:** o modelo sobe quando você começa a ditar e sai depois de 30 min sem uso. Até carregar (14 a 28 s medidos com o Mac ocupado), o ditado cola só com as regras.
+- **Trava:** a resposta do modelo é descartada se inventar palavras, cortar demais, mudar número ou link, ou responder em vez de revisar. Nesses casos, ou se passar do limite de 8 a 25 s, cola o texto das regras. O motivo fica no menu 🎙 e no log técnico.
+- **Para desfazer:** menu 🎙 > Colar o último sem organizar. O histórico guarda as duas versões.
 
-- **Limpeza:** tira a parte que você corrigiu ("otimizar não, melhorar" vira "melhorar"), hesitações e frases recomeçadas. Ditados com menos de 4 palavras não passam pela IA.
-- **Tom por app:** `estilos.txt` define como o texto sai no WhatsApp, Slack, e-mail e nos apps de código.
-- **Comando de voz:** edita o texto selecionado. Se falhar, o texto fica como estava.
-- **Se a IA falhar ou demorar:** cola o texto do Whisper e avisa na barra. A limpeza espera de 5 a 30 s, conforme o tamanho do texto.
-- **Se a resposta fugir do tamanho do ditado:** ela é descartada, porque a IA pode ter respondido em vez de revisar.
-- **Para desfazer:** menu 🎙 > Colar o último sem a edição da IA. O histórico guarda as duas versões.
-- **Privacidade:** com a IA ligada, o texto ditado vai para a API da Anthropic, inclusive nomes e conversas de lead. Para ficar 100% local, desmarque Limpeza com IA no menu. O comando de voz sempre usa a API, porque não existe sem IA.
-- **Custo:** o menu mostra os pedidos e o gasto estimado do dia, a US$ 0,10 por milhão de tokens de entrada e US$ 0,50 de saída (preço de 06/10/2026).
+Medido em 06/11/2026 neste M1 de 8 GB, com a transcrição da Bíblia ocupando o chip: de 2 a 13 s por ditado com o modelo. Sem essa carga ainda não foi medido. Comparados com as mesmas falas: Qwen3 1.7B (deixou vícios e mudou o sentido de uma correção) e Gemma 3 4B (mais lento, cortou "da noite").
+
+Limites: correção falada nem sempre sai ("às oito, ou melhor, às nove" saiu; "otimizar não, melhorar" não). O modelo pode fazer pequenas trocas que a trava não pega ("8 giga" virou "8 GB"). Testes: `python3 teste/test_organizar.py` (regras e trava) e `python3 teste/avaliar_organizar.py` (modelo, com o servidor ligado).
+
+## Comando de voz
+
+Edita o texto selecionado e é a única função que usa a nuvem: vai para o Claude Haiku 5.5 (`claude-haiku-5-5`), com a chave em `~/.config/anthropic/api_key`. Sem chave, não funciona; o ditado segue normal. Para ativar: copie a chave e clique em menu 🎙 > Ativar o comando de voz na nuvem. O texto selecionado e o pedido saem do Mac. Se falhar, o texto fica como estava.
 
 ## Como funciona
 
@@ -73,7 +77,7 @@ Usam o Claude Haiku 5.5 (`claude-haiku-5-5`). A chave da API fica em `~/.config/
 2. O `ffmpeg` grava o microfone em 16 kHz mono num arquivo PCM, que pode ser lido enquanto grava.
 3. O motor padrão é o Parakeet Ultra (`parakeet-server/`), que fica na memória e roda no chip neural do Mac. Se ele não estiver pronto ou não responder em 8 s, o trecho cai no `whisper-cli`. Com o Motor: Whisper no menu 🎙, o `whisper-server` deixa o modelo `~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin` na memória e sai dela depois de 30 min sem ditar. A skill de transcrição de cursos usa o `whisper-cli` com esse mesmo arquivo: não apague o modelo.
 4. A cada 15 s de fala o trecho é fechado numa pausa e transcrito. Ao soltar a tecla, só falta o último trecho, por isso ditado longo não demora mais que ditado curto.
-5. O texto é ajustado, passa pela limpeza com IA se ela estiver ligada, é colado com ⌘V e a área de transferência anterior volta em seguida.
+5. O texto é ajustado, passa por `organizar.py`, é colado com ⌘V e a área de transferência anterior volta em seguida.
 6. Cada ditado entra no histórico, um arquivo por dia em `~/Documents/ditado-historico/AAAA-MM-DD.md` (hora, app e texto). Fica fora do repositório porque os ditados têm nomes e conversas de lead. O log técnico (`$TMPDIR/ditado-whisper.log`) mostra o tempo de cada pedido e some quando o Mac reinicia.
 
 Medido neste M1 em 05/11/2026 com o Parakeet Ultra na memória: 0,2 a 0,3 s por pedido, de 4 a 15 s de fala; cerca de 625 MB de memória, quase toda no chip neural (610 MB). Nas 10 frases gravadas por Marcos Paulo, antes das correções do dicionário: Whisper 59 de 144 palavras erradas, Parakeet v3 45, Ultra 44. O vocabulário do Parakeet (`--custom-vocab`) não ajudou (46 no v3) e trocou palavras comuns, por isso ficou de fora; o motor também não usa o contexto da tela, só o Whisper usa.
@@ -107,6 +111,6 @@ No topo de `ditado.lua`: tecla (`TECLA`), tempos dos gestos, idioma, tamanho do 
 
 - Nada acontece: falta Acessibilidade ou o Hammerspoon não está aberto.
 - "Não ouvi nada" sempre, ou a barra avisa que o microfone não abriu: falta permissão de Microfone.
-- A barra avisa "Colado sem IA": o motivo aparece nela e no menu 🎙. Chave recusada: copie outra e use Trocar a chave da IA.
+- Saiu sem a limpeza do modelo: o motivo aparece no menu 🎙.
 - A tecla dispara junto com outro app: trocar `TECLA` ou `TECLA_COMANDO` no topo do `ditado.lua`.
 - Silêncio pode virar uma palavra inventada ("Obrigado."): o Whisper alucina sem fala; acrescentar a frase em `ALUCINACOES` se repetir.

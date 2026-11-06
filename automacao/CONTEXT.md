@@ -45,7 +45,7 @@ O foco atual do Marcos Paulo: montar e manter agentes, skills, hooks, conexões 
 | Skills de processamento e cursos | `.claude/skills/` | `transcritor-e-monitor-de-cursos` (Telegram, YouTube, local com dashboard no terminal em tempo real) |
 | Skills de construção | `.claude/skills/` | `arquiteto-claude-spec`, `-hooks`, `-mcp` (revisar: ver Pendências) |
 | Skill do cérebro | `.claude/skills/` | `registrar-pessoa` |
-| Ditado por voz | `automacao/ditado-whisper/` | Hammerspoon + sox + whisper-cli local: segure ⌥+Espaço, fale, solte e o texto é colado |
+| Ditado por voz | `automacao/ditado-whisper/` | Hammerspoon + Parakeet/Whisper + modelo local: segure ⌥, fale, solte e o texto é organizado (listas, vícios) e colado, tudo no Mac |
 | Agentes | `.claude/agents/` | nenhum ativo (os do Comercial foram arquivados) |
 | Travas | `.claude/settings.json`, `.claude/hooks/` | ver `.claude/README.md` |
 | Conexões | conectores do Claude | Slack, Gmail, Agenda, Drive e Planilhas, ClickUp, ActiveCampaign. O CRM do Comercial (`comercial`, `clint`) não é mais usado: desconectar em `/mcp` |

@@ -1,4 +1,4 @@
-# Tom da limpeza com IA em cada app. Formato: nome do app ou título da janela => como o texto deve sair.
+# Tom da limpeza com o modelo local em cada app. Formato: nome do app ou título da janela => como o texto deve sair.
 # Vale a primeira linha que combinar, de cima para baixo. Sem combinar, fica o tom neutro.
 # Depois de editar: menu 🎙 > Recarregar.
 WhatsApp => Conversa de WhatsApp: informal e direto, frases curtas, sem ponto final na última frase.
