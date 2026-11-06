@@ -766,7 +766,8 @@
   158,
   159,
   160,
-  163
+  163,
+  165
  ],
  "historico": [
   {
@@ -11435,6 +11436,20 @@
    "bytes_texto": 19304,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/31-lamentacoes.md",
+   "commit": "6c25c14c"
+  },
+  {
+   "id": 165,
+   "tag": "[BIB-0165]",
+   "titulo": "Daniel — ARC",
+   "fim": "2026-11-05 22:52:54",
+   "segundos": 101.4,
+   "videos": 12,
+   "palavras": 10824,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 62553,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/34-daniel.md",
    "commit": ""
   }
  ],
@@ -11739,7 +11754,9 @@
   "ssKfj4DPs1Y": true,
   "N2bxX9U9X_M": true,
   "n1AvkmifH_0": true,
-  "QUBJYyM7tEM": true
+  "QUBJYyM7tEM": true,
+  "gIx36LGsq5w": true,
+  "WDkA3_XfXvY": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -11774,13 +11791,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 163,
-  "tag": "[BIB-0163]",
-  "titulo": "Lamentações — ARC",
+  "msg_id": 165,
+  "tag": "[BIB-0165]",
+  "titulo": "Daniel — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:45:53",
+  "inicio": "2026-11-05 22:51:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

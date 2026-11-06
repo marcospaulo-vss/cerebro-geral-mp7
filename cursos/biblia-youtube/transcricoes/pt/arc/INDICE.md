@@ -35,7 +35,7 @@ atualizado: 2026-11-05
 | Jeremias | Bíblia JFA Offline | 4:46:23 | na fila | |
 | [Lamentações](31-lamentacoes.md) | Bíblia JFA Offline | 28:03 | 3.155 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Bíblia em Audio | 2:37:16 | na fila | |
-| Daniel | Bíblia JFA Offline | 1:25:20 | na fila | |
+| [Daniel](34-daniel.md) | Bíblia JFA Offline | 1:25:20 | 10.824 | Legenda automática do YouTube (pt-orig) |
 | Oseias | Bíblia JFA Offline | 42:13 | na fila | |
 | Joel | Bíblia JFA Offline | 15:33 | na fila | |
 | Amós | Bíblia JFA Offline | 33:01 | na fila | |
