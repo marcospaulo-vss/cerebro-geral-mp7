@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# WEB — World English Bible
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | GodsWord | 3:32:09 | 36.123 | Legenda automática do YouTube (en-orig) |
+| Êxodo | GodsWord | 2:58:54 | na fila | |
+| Levítico | GodsWord | 2:10:42 | na fila | |
+| Números | GodsWord | 3:02:08 | na fila | |
+| Deuteronômio | GodsWord | 2:38:13 | na fila | |
+| Josué | GodsWord | 1:47:28 | na fila | |
+| Juízes | GodsWord | 1:44:45 | na fila | |
+| Rute | GodsWord | 13:24 | na fila | |
+| 1 Samuel | CISK AudioWorks | 2:37:41 | na fila | |
+| 2 Samuel | CISK AudioWorks | 2:10:17 | na fila | |
+| 1 Reis | CISK AudioWorks | 2:32:54 | na fila | |
+| 2 Reis | CISK AudioWorks | 2:26:41 | na fila | |
+| 1 Crônicas | CISK AudioWorks | 2:17:59 | na fila | |
+| 2 Crônicas | CISK AudioWorks | 2:47:11 | na fila | |
+| Esdras | GodsWord | 45:25 | na fila | |
+| Neemias | GodsWord | 1:05:16 | na fila | |
+| Ester | GodsWord | 32:51 | na fila | |
+| Jó | GodsWord | 1:47:55 | na fila | |
+| Salmos | CISK AudioWorks | 4:47:14 | na fila | |
+| Provérbios | GodsWord | 1:32:17 | na fila | |
+| Eclesiastes | GodsWord | 33:15 | na fila | |
+| Cânticos | GodsWord | 16:42 | na fila | |
+| Isaías | GodsWord | 3:43:00 | na fila | |
+| Jeremias | GodsWord | 4:11:40 | na fila | |
+| Lamentações | GodsWord | 19:06 | na fila | |
+| Ezequiel | GodsWord | 3:43:08 | na fila | |
+| Daniel | GodsWord | 1:05:36 | na fila | |
+| Oseias | GodsWord | 29:42 | na fila | |
+| Joel | GodsWord | 10:47 | na fila | |
+| Amós | GodsWord | 22:53 | na fila | |
+| Obadias | GodsWord | 03:28 | na fila | |
+| Jonas | GodsWord | 07:11 | na fila | |
+| Miqueias | GodsWord | 16:18 | na fila | |
+| Naum | GodsWord | 07:02 | na fila | |
+| Habacuque | GodsWord | 07:58 | na fila | |
+| Sofonias | GodsWord | 08:50 | na fila | |
+| Ageu | GodsWord | 05:56 | na fila | |
+| Zacarias | GodsWord | 34:07 | na fila | |
+| Malaquias | GodsWord | 09:18 | na fila | |
+| Mateus | GodsWord | 2:06:36 | na fila | |
+| Marcos | GodsWord | 1:16:07 | na fila | |
+| Lucas | GodsWord | 2:12:40 | na fila | |
+| João | GodsWord | 1:42:42 | na fila | |
+| Atos | GodsWord | 1:58:59 | na fila | |
+| Romanos | GodsWord | 51:41 | na fila | |
+| 1 Coríntios | CISK AudioWorks | 1:03:16 | na fila | |
+| 2 Coríntios | CISK AudioWorks | 41:17 | na fila | |
+| Gálatas | GodsWord | 16:45 | na fila | |
+| Efésios | GodsWord | 16:52 | na fila | |
+| Filipenses | GodsWord | 12:26 | na fila | |
+| Colossenses | GodsWord | 11:28 | na fila | |
+| 1 Tessalonicenses | CISK AudioWorks | 12:34 | na fila | |
+| 2 Tessalonicenses | CISK AudioWorks | 06:48 | na fila | |
+| 1 Timóteo | CISK AudioWorks | 16:35 | na fila | |
+| 2 Timóteo | CISK AudioWorks | 11:26 | na fila | |
+| Tito | GodsWord | 05:46 | na fila | |
+| Filemom | GodsWord | 02:33 | na fila | |
+| Hebreus | GodsWord | 36:18 | na fila | |
+| Tiago | GodsWord | 12:44 | na fila | |
+| 1 Pedro | CISK AudioWorks | 16:55 | na fila | |
+| 2 Pedro | CISK AudioWorks | 10:39 | na fila | |
+| 1 João | CISK AudioWorks | 16:13 | na fila | |
+| 2 João | CISK AudioWorks | 01:56 | na fila | |
+| 3 João | CISK AudioWorks | 01:53 | na fila | |
+| Judas | GodsWord | 03:39 | na fila | |
+| Apocalipse | GodsWord | 1:00:05 | na fila | |
