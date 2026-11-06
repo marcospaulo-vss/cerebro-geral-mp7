@@ -34,7 +34,7 @@ atualizado: 2026-11-06
 | Isaías | Ponto com a Palavra | 4:58:21 | na fila | |
 | Jeremias | Ponto com a Palavra | 5:28:04 | na fila | |
 | [Lamentações](31-lamentacoes.md) | Ponto com a Palavra | 27:11 | 3.209 | Legenda automática do YouTube (pt-orig) |
-| Ezequiel | Ponto com a Palavra | 4:35:43 | na fila | |
+| [Ezequiel](33-ezequiel.md) | Ponto com a Palavra | 4:35:43 | 33.427 | Legenda automática do YouTube (pt-orig) |
 | Daniel | Ponto com a Palavra | 1:16:55 | na fila | |
 | Oseias | Ponto com a Palavra | 48:14 | na fila | |
 | Joel | Ponto com a Palavra | 16:43 | na fila | |
