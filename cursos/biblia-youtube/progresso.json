@@ -778,7 +778,8 @@
   175,
   176,
   177,
-  178
+  178,
+  179
  ],
  "historico": [
   {
@@ -11615,6 +11616,20 @@
    "bytes_texto": 124254,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/47-mateus.md",
+   "commit": "4cb1f23e"
+  },
+  {
+   "id": 179,
+   "tag": "[BIB-0179]",
+   "titulo": "Marcos — ARC",
+   "fim": "2026-11-05 23:10:42",
+   "segundos": 155.6,
+   "videos": 16,
+   "palavras": 13178,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 78849,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/48-marcos.md",
    "commit": ""
   }
  ],
@@ -11958,13 +11973,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 178,
-  "tag": "[BIB-0178]",
-  "titulo": "Mateus — ARC",
+  "msg_id": 179,
+  "tag": "[BIB-0179]",
+  "titulo": "Marcos — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:04:00",
+  "inicio": "2026-11-05 23:08:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
