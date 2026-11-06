@@ -846,7 +846,8 @@
   132,
   133,
   134,
-  135
+  135,
+  136
  ],
  "historico": [
   {
@@ -12635,6 +12636,20 @@
    "bytes_texto": 2299,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/70-2-joao.md",
+   "commit": "19748115"
+  },
+  {
+   "id": 136,
+   "tag": "[BIB-0136]",
+   "titulo": "3 João — ARA",
+   "fim": "2026-11-06 02:17:53",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 281,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 2335,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/71-3-joao.md",
    "commit": ""
   }
  ],
@@ -13008,13 +13023,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 135,
-  "tag": "[BIB-0135]",
-  "titulo": "2 João — ARA",
+  "msg_id": 136,
+  "tag": "[BIB-0136]",
+  "titulo": "3 João — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:17:33",
+  "inicio": "2026-11-06 02:17:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
