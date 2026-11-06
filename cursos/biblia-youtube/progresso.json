@@ -768,7 +768,8 @@
   160,
   163,
   165,
-  167
+  167,
+  168
  ],
  "historico": [
   {
@@ -11465,6 +11466,20 @@
    "bytes_texto": 11167,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/36-joel.md",
+   "commit": "8340fae8"
+  },
+  {
+   "id": 168,
+   "tag": "[BIB-0168]",
+   "titulo": "Amós — ARC",
+   "fim": "2026-11-05 22:56:44",
+   "segundos": 72.4,
+   "videos": 9,
+   "palavras": 3846,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 22653,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/37-amos.md",
    "commit": ""
   }
  ],
@@ -11807,13 +11822,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 167,
-  "tag": "[BIB-0167]",
-  "titulo": "Joel — ARC",
+  "msg_id": 168,
+  "tag": "[BIB-0168]",
+  "titulo": "Amós — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:54:57",
+  "inicio": "2026-11-05 22:55:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
