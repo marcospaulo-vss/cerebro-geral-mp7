@@ -868,7 +868,8 @@
   509,
   511,
   512,
-  516
+  516,
+  517
  ],
  "historico": [
   {
@@ -12965,6 +12966,20 @@
    "bytes_texto": 22343,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/56-efesios.md",
+   "commit": "c6aacf9f"
+  },
+  {
+   "id": 517,
+   "tag": "[BIB-0517]",
+   "titulo": "Filipenses — A Mensagem",
+   "fim": "2026-11-06 04:45:14",
+   "segundos": 30.3,
+   "videos": 4,
+   "palavras": 2760,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17520,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -13439,13 +13454,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 516,
-  "tag": "[BIB-0516]",
-  "titulo": "Efésios — A Mensagem",
+  "msg_id": 517,
+  "tag": "[BIB-0517]",
+  "titulo": "Filipenses — A Mensagem",
   "modulo": "pt/mensagem",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 04:43:48",
+  "inicio": "2026-11-06 04:44:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
