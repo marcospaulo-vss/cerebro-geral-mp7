@@ -17,7 +17,7 @@ Por idioma e versão. Ficha, método e limites: [[cursos/biblia-youtube/CURSO]].
 | [NTLH — Nova Tradução na Linguagem de Hoje](pt/ntlh/INDICE.md) | pt | 64 / 66 | 94.9 | 734.156 | 2 João |
 | [NVT — Nova Versão Transformadora](pt/nvt/INDICE.md) | pt | 31 / 66 | 93.5 | 536.591 | nada |
 | [BKJ — Bíblia King James 1611](pt/kj1611/INDICE.md) | pt | 55 / 66 | 109.5 | 514.247 | nada |
-| [A Mensagem](pt/mensagem/INDICE.md) | pt | 6 / 66 | 96.8 | 91.418 | nada |
+| [A Mensagem](pt/mensagem/INDICE.md) | pt | 7 / 66 | 96.8 | 94.627 | nada |
 | [Cid Moreira — Bíblia narrada](pt/cid-moreira/INDICE.md) | pt | 62 / 66 | 136.7 | 624.585 | nada |
 | [Ave Maria (católica)](pt/ave-maria/INDICE.md) | pt | 66 / 73 | 87.4 | 658.152 | Judite. 2 Macabeus. Baruc. 1 Pedro |
 | [KJV — King James Version](en/kjv/INDICE.md) | en | 66 / 66 | 79.3 | 779.911 | nada |
