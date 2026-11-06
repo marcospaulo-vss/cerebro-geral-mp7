@@ -34,7 +34,7 @@ atualizado: 2026-11-06
 | [Isaías](29-isaias.md) | Nova Jerusalém | 4:35:46 | 36.886 | Legenda automática do YouTube (pt-orig) |
 | [Jeremias](30-jeremias.md) | Nova Jerusalém | 4:55:01 | 39.974 | Legenda automática do YouTube (pt-orig) |
 | [Lamentações](31-lamentacoes.md) | Nova Jerusalém | 24:42 | 3.207 | Legenda automática do YouTube (pt-orig) |
-| Ezequiel | Nova Jerusalém | 4:15:07 | na fila | |
+| [Ezequiel](33-ezequiel.md) | Nova Jerusalém | 4:15:07 | 34.578 | Whisper local (large-v3-turbo) |
 | [Daniel](34-daniel.md) | Nova Jerusalém | 1:20:44 | 10.742 | Legenda automática do YouTube (pt-orig) |
 | [Oseias](35-oseias.md) | Nova Jerusalém | 43:09 | 5.654 | Legenda automática do YouTube (pt-orig) |
 | [Joel](36-joel.md) | Nova Jerusalém | 14:40 | 1.915 | Legenda automática do YouTube (pt-orig) |

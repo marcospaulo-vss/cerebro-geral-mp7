@@ -882,7 +882,8 @@
   532,
   533,
   830,
-  675
+  675,
+  296
  ],
  "historico": [
   {
@@ -13175,11 +13176,24 @@
    "bytes_texto": 98424,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/nkjv/07-juizes.md",
+   "commit": "1f1ff778"
+  },
+  {
+   "id": 296,
+   "tag": "[BIB-0296]",
+   "titulo": "Ezequiel — NTLH",
+   "fim": "2026-11-06 06:12:03",
+   "segundos": 3187.5,
+   "videos": 1,
+   "palavras": 34578,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 200684,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ntlh/33-ezequiel.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "GG05o86DxV4": true,
   "soRKakLkwpY": true,
   "q0T0H8rONj4": true,
   "7vZkgbzU6A8": true,
@@ -13655,20 +13669,20 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 675,
-  "tag": "[BIB-0675]",
-  "titulo": "Juízes — NKJV",
-  "modulo": "en/nkjv",
-  "submodulo": "The Bible-smith Project",
+  "msg_id": 296,
+  "tag": "[BIB-0296]",
+  "titulo": "Ezequiel — NTLH",
+  "modulo": "pt/ntlh",
+  "submodulo": "Nova Jerusalém",
   "size_mb": 0,
-  "inicio": "2026-11-06 05:00:56",
+  "inicio": "2026-11-06 05:18:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 218656946,
- "whisper_audio_s": 6836,
- "whisper_proc_s": 1189
+ "bytes_audio": 708464692,
+ "whisper_audio_s": 22143,
+ "whisper_proc_s": 4311
 }
