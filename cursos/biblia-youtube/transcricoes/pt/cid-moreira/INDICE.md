@@ -26,7 +26,7 @@ atualizado: 2026-11-06
 | [Esdras](15-esdras.md) | Holy Bible | 1:14:13 | 6.569 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Holy Bible | 1:58:58 | 10.280 | Legenda automática do YouTube (pt-orig) |
 | [Ester](19-ester.md) | Holy Bible | 58:36 | 5.305 | Legenda automática do YouTube (pt-orig) |
-| Jó | Holy Bible | 3:30:01 | na fila | |
+| [Jó](22-jo.md) | Holy Bible | 3:30:01 | 22.674 | Whisper local (large-v3-turbo) |
 | [Salmos](23-salmos.md) | Holy Bible | 8:59:10 | 41.184 | Legenda automática do YouTube (pt-orig) |
 | [Provérbios](24-proverbios.md) | Holy Bible | 2:53:55 | 14.275 | Legenda automática do YouTube (pt-orig) |
 | [Eclesiastes](25-eclesiastes.md) | Holy Bible | 1:00:02 | 5.330 | Legenda automática do YouTube (pt-orig) |
