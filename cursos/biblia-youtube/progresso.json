@@ -683,7 +683,8 @@
   379,
   734,
   735,
-  736
+  736,
+  737
  ],
  "historico": [
   {
@@ -10190,6 +10191,20 @@
    "bytes_texto": 125244,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/03-levitico.md",
+   "commit": "7de4f7a9"
+  },
+  {
+   "id": 737,
+   "tag": "[BIB-0737]",
+   "titulo": "Números — WEB",
+   "fim": "2026-11-05 21:19:12",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 31756,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 171354,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/04-numeros.md",
    "commit": ""
   }
  ],
@@ -10522,13 +10537,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 736,
-  "tag": "[BIB-0736]",
-  "titulo": "Levítico — WEB",
+  "msg_id": 737,
+  "tag": "[BIB-0737]",
+  "titulo": "Números — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:18:51",
+  "inicio": "2026-11-05 21:19:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
