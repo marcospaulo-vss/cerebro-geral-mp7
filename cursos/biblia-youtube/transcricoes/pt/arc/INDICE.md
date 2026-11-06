@@ -41,7 +41,7 @@ atualizado: 2026-11-05
 | [Amós](37-amos.md) | Bíblia JFA Offline | 33:01 | 3.846 | Legenda automática do YouTube (pt-orig) |
 | [Obadias](38-obadias.md) | Bíblia JFA Offline | 04:44 | 569 | Legenda automática do YouTube (pt-orig) |
 | [Jonas](39-jonas.md) | Bíblia JFA Offline | 10:22 | 1.246 | Legenda automática do YouTube (pt-orig) |
-| Miqueias | Bíblia JFA Offline | 24:49 | na fila | |
+| [Miqueias](40-miqueias.md) | Bíblia JFA Offline | 24:49 | 2.873 | Legenda automática do YouTube (pt-orig) |
 | Naum | Bíblia JFA Offline | 11:09 | na fila | |
 | Habacuque | Bíblia JFA Offline | 12:21 | na fila | |
 | Sofonias | Bíblia JFA Offline | 12:44 | na fila | |

@@ -771,7 +771,8 @@
   167,
   168,
   169,
-  170
+  170,
+  171
  ],
  "historico": [
   {
@@ -11510,6 +11511,20 @@
    "bytes_texto": 7726,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/39-jonas.md",
+   "commit": "15d55d80"
+  },
+  {
+   "id": 171,
+   "tag": "[BIB-0171]",
+   "titulo": "Miqueias — ARC",
+   "fim": "2026-11-05 22:58:54",
+   "segundos": 62.8,
+   "videos": 7,
+   "palavras": 2873,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17210,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -11852,13 +11867,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 170,
-  "tag": "[BIB-0170]",
-  "titulo": "Jonas — ARC",
+  "msg_id": 171,
+  "tag": "[BIB-0171]",
+  "titulo": "Miqueias — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:57:11",
+  "inicio": "2026-11-05 22:57:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
