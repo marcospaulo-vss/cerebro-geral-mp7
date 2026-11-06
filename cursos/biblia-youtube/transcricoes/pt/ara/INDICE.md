@@ -48,7 +48,7 @@ atualizado: 2026-11-06
 | [Ageu](44-ageu.md) | Ponto com a Palavra | 08:15 | 1.048 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Ponto com a Palavra | 43:30 | 5.416 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Ponto com a Palavra | 13:19 | 1.669 | Legenda automática do YouTube (pt-orig) |
-| Mateus | Ponto com a Palavra | 2:39:23 | na fila | |
+| [Mateus](47-mateus.md) | Ponto com a Palavra | 2:39:23 | 20.283 | Legenda automática do YouTube (pt-orig) |
 | Marcos | Ponto com a Palavra | 1:36:03 | na fila | |
 | Lucas | Ponto com a Palavra | 2:48:59 | na fila | |
 | João | Ponto com a Palavra | 2:10:13 | na fila | |
