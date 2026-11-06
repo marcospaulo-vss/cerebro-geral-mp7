@@ -1,0 +1,104 @@
+{
+ "video_id": "IY7C7M6xNHg",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:03",
+ "fim_ensino": "47:34",
+ "fora_do_ensino": [
+  {"ini": "47:34", "fim": "1:00:35", "tipo": "apelo"}
+ ],
+ "texto_base": ["1 Reis 17:2-9"],
+ "tese": "Deus prepara a provisão antes da necessidade, mas a provisão é temporária: quando o ribeiro seca, é Deus tirando a pessoa do conforto para ela não perder o destino.",
+ "resumo": "Ele recapitula a seca profetizada por Elias e mostra que Deus mandou o profeta se esconder no ribeiro depois de já ter ordenado aos corvos: Deus se antecipa à necessidade. Dali tira que o ribeiro é provisão temporária, como o maná, e que não faltar nada não significa estar no destino. Quando o ribeiro seca, Deus tira a pessoa do conforto para ela não perder o que vem. Em Sarepta, o pedido do primeiro bolo reposiciona a viúva de quem recebe ajuda para quem ajuda, e ele chama a igreja a ser solucionadora de problemas, como Davi, José e Neemias. No Carmelo, Elias ouve chuva abundante onde o servo vê céu limpo, e a nuvem pequena mostra que Deus levanta o improvável. Termina em apelo no altar.",
+ "movimentos": [
+  {"t": "00:03", "titulo": "A seca e o esconderijo", "ideia": "Recapitula a profecia de Elias e a ordem de se esconder no ribeiro. Esconder-se nem sempre é sinal de estar mal, e quem não aceita sumir quando Deus manda se fere pelo orgulho."},
+  {"t": "05:15", "titulo": "Os corvos já estavam ordenados", "ideia": "Deus falou primeiro com os corvos e depois com o profeta. Ele se antecipa, como no cordeiro preparado antes da fundação do mundo e nos dias da criação."},
+  {"t": "10:41", "titulo": "Nada falta, mas não é o destino", "ideia": "Elias tem água, pão e carne todos os dias, e ainda assim o ribeiro é provisão temporária para um tempo de transição. Não se acomodar é diferente de ser ingrato."},
+  {"t": "14:36", "titulo": "O maná e o prazo de validade", "ideia": "O maná estragava no dia seguinte para o povo não se acostumar. O destino é uma terra que mana leite e mel, e quem já está em abundância não deve se prender à provisão."},
+  {"t": "17:15", "titulo": "O ribeiro que Deus seca", "ideia": "Para a pessoa não perder o destino, Deus a expulsa do ambiente onde tem provisão. Quem soubesse o porquê do ribeiro seco agradeceria em vez de chorar."},
+  {"t": "19:49", "titulo": "O punhado da viúva", "ideia": "A viúva de Sarepta fala de morte, mas tem um punhado na mão. A mente de escassez só enxerga o que falta, e o que parece pouco é o começo."},
+  {"t": "22:27", "titulo": "Quem vive de ajuda e quem vive para ajudar", "ideia": "Elias pede o primeiro bolo para reposicionar a viúva. Sem ela assumir a posição de quem resolve o problema de outro, ele não libera a palavra de multiplicação."},
+  {"t": "25:04", "titulo": "Solucionadores de problemas", "ideia": "Davi, José e Neemias chegaram aonde chegaram por resolverem problemas. Quem vive para resolver não depende do palácio, é o palácio que precisa dele."},
+  {"t": "27:42", "titulo": "Ninguém encontra quem Deus esconde", "ideia": "Acabe, com todos os recursos, não achou um profeta que não tinha recurso. O abrigo de Deus é a sombra de quem habita nele."},
+  {"t": "29:05", "titulo": "O ruído de uma abundante chuva", "ideia": "Elias ouve chuva e o servo diz que não há nada. O que Deus fala nem sempre combina com o cenário, e ele conta o próprio testemunho de profecias sem nenhum sinal na vida."},
+  {"t": "40:53", "titulo": "Mesmo lugar, outra frequência", "ideia": "Só Elias ouve a chuva porque estar no mesmo ambiente não é estar na mesma frequência. Quem não ouviu o que a pessoa ouviu não tem como acreditar no que ela acredita."},
+  {"t": "43:36", "titulo": "A nuvem pequena", "ideia": "A nuvem do tamanho da mão de um homem anuncia chuva grande. Deus levanta os improváveis e a pessoa precisa aprender a perceber os pequenos pontos de apoio."}
+ ],
+ "temas": ["provisao-e-abundancia", "tempos-estacoes-ciclos", "destino-e-direcao", "fe-e-confianca", "servico-e-trabalho", "sofrimento-e-processo"],
+ "situacoes": [
+  {"id": "perda", "t": "18:32", "nota": "Ribeiros que secaram na vida podem ter sido secados por Deus para a pessoa não perder o destino, e a dor hoje vira agradecimento depois."},
+  {"id": "fim-de-ciclo", "t": "17:15", "nota": "Às vezes Deus expulsa do ambiente de provisão para a pessoa não perder o destino."},
+  {"id": "bom-momento", "t": "13:19", "nota": "Estar bem não é tudo o que Deus tem: aproveitar e agradecer, sem se acomodar."},
+  {"id": "sem-recursos", "t": "21:09", "nota": "Quem olha para o que não tem nunca terá o suficiente; o punhado na mão é o começo."},
+  {"id": "sem-resultado", "t": "31:44", "nota": "Quando o cenário não combina com o que Deus falou, a pessoa deve se apegar ao que ele falou."},
+  {"id": "criticas", "t": "40:53", "nota": "Não esperar que pessoas que não ouviram o que a pessoa ouviu acreditem no que ela acredita."},
+  {"id": "afastado", "t": "47:34", "nota": "Quem se afastou e está sem a frequência certa é convidado a voltar sem esperar a condição perfeita."}
+ ],
+ "personagens": ["Elias", "Acabe", "Obadias", "Viúva de Sarepta", "Davi", "José", "Neemias"],
+ "passagens": [
+  {"ref": "1 Reis 17:1-3", "t": "01:19", "uso": "Elias profetiza a seca e Deus manda se esconder no ribeiro de Querite."},
+  {"ref": "1 Reis 17:4", "t": "03:57", "uso": "Deus já havia ordenado aos corvos que sustentassem o profeta."},
+  {"ref": "Apocalipse 13:8", "t": "06:47", "uso": "O cordeiro sacrificado antes da fundação do mundo: Deus se antecipa."},
+  {"ref": "Êxodo 16", "t": "14:36", "uso": "O maná estragava no dia seguinte, sinal de provisão e não de destino."},
+  {"ref": "1 Reis 17:7", "t": "17:15", "uso": "Deus faz o ribeiro secar."},
+  {"ref": "1 Reis 17:9", "t": "19:49", "uso": "Deus manda Elias para Sarepta, onde ordenou uma viúva."},
+  {"ref": "1 Reis 17:12-13", "t": "22:27", "uso": "O punhado de farinha e o pedido do primeiro bolo."},
+  {"ref": "1 Samuel 16:23", "t": "25:04", "uso": "Davi chamado ao palácio para acalmar o rei por ser solucionador."},
+  {"ref": "Gênesis 41", "t": "26:24", "uso": "José vira governador por chegar diante de Faraó para resolver o problema."},
+  {"ref": "Neemias 2", "t": "26:24", "uso": "Neemias decide reconstruir os muros destruídos."},
+  {"ref": "1 Reis 18:10", "t": "27:42", "uso": "Acabe procurou Elias em toda nação e não o achou."},
+  {"ref": "Salmos 91:1", "t": "27:42", "uso": "A sombra é para quem habita no esconderijo do Altíssimo."},
+  {"ref": "1 Reis 18:41-43", "t": "29:05", "uso": "Elias ouve chuva abundante enquanto o servo vê o céu vazio."},
+  {"ref": "Provérbios 3:16", "t": "31:44", "uso": "Na mão direita longa vida, na esquerda riqueza e honra, contra o diagnóstico."},
+  {"ref": "1 Reis 18:44", "t": "42:15", "uso": "Na sétima vez surge uma nuvem do tamanho da mão de um homem."}
+ ],
+ "achados": [
+  {"t": "03:57", "ref": "1 Reis 17:4", "observacao": "O texto diz 'tenho ordenado aos corvos', e não que ordenará. Ele nota que em outras tradições é 'ordenei': Deus já havia falado com os corvos antes de falar com o profeta.", "conclusao": "Antes de Deus te esconder, ele te dá a provisão. Ele não espera a necessidade surgir para preparar."},
+  {"t": "12:01", "ref": "1 Reis 17:3-6", "observacao": "Elias tem água no ribeiro e pão e carne todos os dias. Nada falta, mas quem o levou ali foi Deus e o lugar não é o destino.", "conclusao": "O ribeiro é provisão temporária para um tempo de transição, não um fim, um meio."},
+  {"t": "14:36", "ref": "Êxodo 16", "observacao": "Segundo ele, maná significa 'o que é isso' no original. O maná estragava no dia seguinte e por isso não era destino, tinha prazo de validade.", "conclusao": "Deus fazia o maná estragar para o povo não se acostumar: o destino era uma terra que mana leite e mel."},
+  {"t": "17:15", "ref": "1 Reis 17:7", "observacao": "Elias não queria que o ribeiro secasse, pois era o seu meio de sobrevivência. Foi Deus quem o fez secar.", "conclusao": "Às vezes Deus expulsa a pessoa do ambiente onde tem provisão para ela não perder o destino."},
+  {"t": "19:49", "ref": "1 Reis 17:12", "observacao": "A viúva tem um discurso de morte, mas diz que tem um punhado de farinha, uma mão cheia.", "conclusao": "Há quem esteja com a mão cheia olhando só para o que falta, e isso é mente de escassez."},
+  {"t": "22:27", "ref": "1 Reis 17:13", "observacao": "Elias pede à viúva que faça primeiro um bolo para ele, mesmo ela dizendo que só tem a última refeição.", "conclusao": "Ele a reposiciona de quem vive de ajuda para quem vive para ajudar: sem isso não libera a palavra de multiplicação."},
+  {"t": "30:24", "ref": "1 Reis 18:41-43", "observacao": "Elias ouve o ruído de uma chuva abundante e o servo volta dizendo que não há nada. Os dois estavam no mesmo lugar e só Elias ouviu.", "conclusao": "Estar no mesmo lugar não é estar na mesma frequência, e o profético vai além da realidade visível."},
+  {"t": "43:36", "ref": "1 Reis 18:44", "observacao": "O barulho que Elias ouviu era de chuva grande, mas a nuvem que aparece é pequena, do tamanho da mão de um homem.", "conclusao": "Existem nuvens grandes e vazias; Deus não depende de grandes nuvens para mandar grande chuva e levanta os improváveis."}
+ ],
+ "frases": [
+  {"t": "02:38", "texto": "Elias, nem sempre se esconder é sinal de estar mal. Às vezes se ausentar é só a melhor maneira de se preservar.", "destaque": false},
+  {"t": "05:15", "texto": "Porque antes de Deus te esconder, ele te dá a provisão.", "destaque": true},
+  {"t": "05:15", "texto": "Deus não vai preparar o seu futuro. Já está tudo preparado.", "destaque": true},
+  {"t": "12:01", "texto": "O ribeiro é uma provisão temporária para um tempo de transição.", "destaque": true},
+  {"t": "13:19", "texto": "Não se acomode, aproveite, agradeça, mas nunca tire os olhos do seu futuro.", "destaque": false},
+  {"t": "15:55", "texto": "Se o seu destino é abundância, não se prenda à provisão.", "destaque": false},
+  {"t": "17:15", "texto": "Às vezes, pra eu não perder o meu destino, Deus me expulsa do ambiente que eu tenho provisão.", "destaque": false},
+  {"t": "18:32", "texto": "Tem alguns ribeiros que se secaram na sua vida que Deus secou pra você não perder o seu destino.", "destaque": false},
+  {"t": "21:09", "texto": "Quem vive olhando para o que não tem, nunca vai ter o suficiente.", "destaque": true},
+  {"t": "22:27", "texto": "Só tem dois tipos de pessoas na vida. A que vive de ajuda e a que vive para ajudar.", "destaque": false},
+  {"t": "26:24", "texto": "Quem vive para resolver problemas não precisa de palácio, não depende de palácio.", "destaque": false},
+  {"t": "27:42", "texto": "Porque ninguém encontra quem Deus esconde.", "destaque": false},
+  {"t": "31:44", "texto": "Muitas vezes o que Deus nos faz ouvir. Não se encaixa com a nossa realidade.", "destaque": false},
+  {"t": "39:34", "texto": "Tudo que Deus fala com você hoje é porque Deus já está vendo o teu futuro.", "destaque": false},
+  {"t": "40:53", "texto": "Estar no mesmo lugar não significa estar na mesma frequência.", "destaque": true},
+  {"t": "42:15", "texto": "Porque se eu vejo não é fé, é lógica.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "10:41", "tipo": "humor", "titulo": "Os corvos com a mochila de entrega", "resumo": "Brinca imaginando os corvos levando pão e carne a Elias todos os dias com uma mochila de entregador de aplicativo."},
+  {"t": "31:44", "tipo": "analogia", "titulo": "A palavra na igreja e o diagnóstico em casa", "resumo": "Ouve na igreja que Deus restaura a família e dá longa vida, e em casa encontra a família em crise, o diagnóstico e a conta vazia. É o cenário que não combina com o que Deus falou."},
+  {"t": "33:02", "tipo": "testemunho", "titulo": "Profecias sem malas", "resumo": "Jovem e pobre, ouvia profetas dizerem que ele viajaria de avião e preparasse as malas, enquanto não tinha nem mochila nem passagem e a geladeira tinha só arroz e vinagre. Hoje entende que Deus já o via no futuro."},
+  {"t": "36:57", "tipo": "testemunho", "titulo": "O trabalho no cemitério", "resumo": "Usava roupas de brechó, passava roupa com o bule de café e, no dia de finados, plantava e regava flores nos túmulos por o que a pessoa quisesse dar, chegando a comer pizza no rodízio quando ganhava mais."}
+ ],
+ "aplicacoes": [
+  "Reconhecer que Deus já preparou a provisão antes de a necessidade aparecer.",
+  "Aproveitar e agradecer a fase atual, sem se acomodar e sem tirar os olhos do futuro.",
+  "Aceitar o ribeiro seco como proteção do destino e suportar a dor.",
+  "Parar de olhar para o que falta e usar o que já está na mão.",
+  "Apegar-se ao que Deus falou quando o cenário não combinar."
+ ],
+ "apelo": {"t": "47:34", "tipo": "reconciliacao", "resumo": "Chama quem se afastou e quem nunca fez parte de igreja a subir ao altar para entrar na frequência certa. Mais de 180 pessoas descem ao altar, e ele ora por restauração moral e dos valores."},
+ "cuidados": [
+  {"t": "14:36", "tipo": "original", "nota": "Afirma que maná significa 'o que é isso' no original. Conferir no hebraico antes de citar."},
+  {"t": "14:36", "tipo": "fato", "nota": "Diz que o maná tinha todos os nutrientes de que o ser humano precisava e estima dois milhões de hebreus. Nenhum dos dois números ou detalhes vem do texto."},
+  {"t": "17:15", "tipo": "doutrina", "nota": "Propõe reler os 40 anos de maná como punição e não só provisão. É leitura dele, não consenso."},
+  {"t": "18:32", "tipo": "doutrina", "nota": "Aplica o ribeiro seco a qualquer perda pessoal, dizendo que Deus secou para a pessoa não perder o destino. É aplicação dele, não afirmação do texto."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Falas se repetem em eco em alguns trechos, a plateia e outros pastores interrompem, e de 54:58 a 57:50 há só contagem de números."}
+}

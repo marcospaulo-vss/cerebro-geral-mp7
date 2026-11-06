@@ -1,0 +1,96 @@
+{
+ "video_id": "gCR8U7xM3ZI",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:21",
+ "fim_ensino": "44:14",
+ "fora_do_ensino": [
+  {"ini": "24:22", "fim": "25:45", "tipo": "louvor"},
+  {"ini": "32:15", "fim": "33:40", "tipo": "louvor"},
+  {"ini": "44:14", "fim": "58:37", "tipo": "apelo"},
+  {"ini": "58:37", "fim": "59:54", "tipo": "oracao"},
+  {"ini": "59:54", "fim": "1:01:13", "tipo": "aviso"}
+ ],
+ "texto_base": ["Jeremias 18:1-6"],
+ "tese": "O vaso se quebrou pela fraqueza do barro, não por mão pesada do oleiro, e mesmo assim Deus refaz a pessoa com a mesma matéria, porque o amor dele não descarta ninguém.",
+ "resumo": "Ele conclui a mensagem da semana anterior lendo Jeremias 18 verso a verso. No verso 1 Jeremias já ouve a Deus, mas no verso 2 é mandado à olaria: Deus mede o nível da revelação pelo nível da entrega, e Jeremias precisa se levantar e descer por escolha própria. O oleiro já estava trabalhando quando ele chegou, então não ver nada não quer dizer que Deus esteja parado. Depois destaca que o texto diz que o vaso se quebrou, não que o oleiro o quebrou. Liga com Jeremias 13 para dizer que o barro era frágil, e usa Paulo e Pedro para mostrar que Deus escolhe sabendo da fraqueza. Termina perguntando por que o oleiro não trocou o barro, e abre o apelo à restauração.",
+ "movimentos": [
+  {"t": "01:21", "titulo": "Jeremias já ouve a Deus", "ideia": "No verso 1 a palavra do Senhor vem a Jeremias. No verso 2 Deus o manda descer à casa do oleiro para lá ouvir mais, e ele pergunta por que ir se Deus já falava."},
+  {"t": "06:33", "titulo": "Revelação e entrega", "ideia": "Jeremias não é levantado no colo: ele mesmo precisa se levantar. Deus mede o nível da revelação pelo nível da entrega, e Tiago 4:8 mostra que a pessoa se chega primeiro."},
+  {"t": "09:07", "titulo": "Só tem tempo para o que prioriza", "ideia": "Quem diz que não tem tempo para orar na verdade não prioriza. Com Oseias 6:3, pede relacionamento diário com Deus, não só um dia da semana."},
+  {"t": "13:21", "titulo": "A geografia certa e o livre-arbítrio", "ideia": "Há revelação que Deus só dá no lugar certo. Jeremias desceu por escolha própria, porque Deus nunca tira o direito de escolher para onde ir."},
+  {"t": "16:00", "titulo": "O oleiro já estava trabalhando", "ideia": "A primeira coisa que Jeremias viu foi o oleiro trabalhando. Deus age antes de a pessoa ver, e o milagre já está a caminho."},
+  {"t": "20:12", "titulo": "O vaso se quebrou", "ideia": "O texto não diz que o oleiro quebrou o vaso. Ele cresceu ouvindo o contrário, e afirma que Deus não tem prazer em ver ninguém quebrado."},
+  {"t": "27:02", "titulo": "O cinto apodrecido", "ideia": "Liga Jeremias 13 a Jeremias 18: o barro era frágil, apodrecido. Essa fragilidade fala da natureza caída, como Paulo descreve em Romanos 7."},
+  {"t": "34:58", "titulo": "Por que escolher um barro podre", "ideia": "Deus não escolhe pelo que a pessoa é, mas pelo que pode se tornar. Mesmo fraco e caindo na mesma área, a pessoa deve ficar na igreja."},
+  {"t": "37:39", "titulo": "Pedro e a mão estendida", "ideia": "Jesus chamou Pedro sabendo que ele afundaria e estendeu a mão no ponto exato do limite dele. O momento não anula uma história."},
+  {"t": "42:57", "titulo": "Por que o oleiro não trocou o barro", "ideia": "O barro comprometeu o resultado, mas o oleiro refez o vaso com a mesma matéria. O amor de Deus não é interesseiro e não descarta ninguém."}
+ ],
+ "temas": ["identidade-e-escolha", "amor-e-graca", "responsabilidade-e-carater", "obediencia-e-entrega", "palavra-e-revelacao"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "44:14", "nota": "Deus não quer a pessoa pelo talento: os homens querem o que ela faz, Deus quer ela."},
+  {"id": "errei", "t": "36:18", "nota": "Quem promete não errar mais e erra na mesma área: o barro é fraco e Deus não se assusta com isso."},
+  {"id": "afastado", "t": "44:14", "nota": "Quem viveu coisas incríveis com Deus e se afastou do propósito é chamado a levantar a mão e ser restaurado."},
+  {"id": "fe-fraca", "t": "41:38", "nota": "Deus não se esqueceu do quanto a pessoa acreditou nele: há um memorial diante dele com a história dela."},
+  {"id": "sem-resultado", "t": "16:00", "nota": "Quem vai à igreja e não vê nada: Deus já está trabalhando, mesmo sem a pessoa ver."}
+ ],
+ "personagens": ["Jeremias", "Oseias", "Paulo", "Adão", "Pedro", "Jesus"],
+ "passagens": [
+  {"ref": "Jeremias 18:1-6", "t": "01:21", "uso": "Texto-base: o oleiro e o vaso."},
+  {"ref": "Tiago 4:8", "t": "06:33", "uso": "A pessoa se chega a Deus e ele se chega a ela."},
+  {"ref": "Oseias 6:3", "t": "10:26", "uso": "Conhecer e prosseguir em conhecer ao Senhor, dia após dia."},
+  {"ref": "Isaías 64:4", "t": "17:19", "uso": "Deus trabalha para aqueles que nele esperam."},
+  {"ref": "Jeremias 13:7", "t": "27:02", "uso": "O cinto enterrado e apodrecido, ligado ao vaso que se quebrou."},
+  {"ref": "Oseias 1:2", "t": "28:21", "uso": "Deus faz o profeta sentir o que ele sente, no caso do casamento de Oseias."},
+  {"ref": "Romanos 7:19", "t": "30:55", "uso": "O bem que Paulo quer ele não faz, e o mal que não quer faz."},
+  {"ref": "João 15:16", "t": "30:55", "uso": "Não foram vocês que escolheram a Jesus, foi ele quem os escolheu."},
+  {"ref": "Gênesis 3:9", "t": "37:39", "uso": "Depois da queda Deus pergunta a Adão onde ele está."},
+  {"ref": "Mateus 14:28-31", "t": "37:39", "uso": "Pedro anda sobre as águas, afunda e Jesus estende a mão."},
+  {"ref": "Ageu 2:9", "t": "42:57", "uso": "A glória da segunda casa será maior do que a da primeira."}
+ ],
+ "achados": [
+  {"t": "03:57", "ref": "Jeremias 18:1-2", "observacao": "Jeremias já ouvia a Deus no verso 1, e mesmo assim Deus o manda à olaria para lá ouvir as suas palavras.", "conclusao": "Deus não quer só uma experiência de ouvir: quer envolver a pessoa, e há revelação que exige deslocamento."},
+  {"t": "06:33", "ref": "Jeremias 18:2", "observacao": "A ordem é levanta-te: quem precisa se levantar é Jeremias, não é Deus que o levanta.", "conclusao": "Deus mede o nível da revelação pelo nível da entrega."},
+  {"t": "14:40", "ref": "Jeremias 18:3", "observacao": "Jeremias diz que desceu, e que Deus não o obrigou.", "conclusao": "Deus nunca tira o direito de a pessoa escolher para onde ir: isso é o livre-arbítrio."},
+  {"t": "16:00", "ref": "Jeremias 18:3", "observacao": "A primeira coisa que Jeremias vê ao chegar é o oleiro já trabalhando, antes de ele chegar.", "conclusao": "Deus trabalha sem a pessoa ver, e não ver não significa que Deus esteja parado."},
+  {"t": "20:12", "ref": "Jeremias 18:4", "observacao": "O texto diz que o vaso se quebrou na mão do oleiro, e não que o oleiro o quebrou.", "conclusao": "Deus não tem prazer no caos nem em ver a pessoa quebrada, e muitas quebras vêm de decisões precipitadas."},
+  {"t": "29:38", "ref": "Jeremias 13:7", "observacao": "Segundo ele, nos textos originais o vaso se quebra porque a argila era frágil e apodrecida, como o cinto enterrado.", "conclusao": "A fragilidade do barro fala da natureza caída, e a pessoa não é má só porque quer."},
+  {"t": "42:57", "ref": "Jeremias 18:4", "observacao": "O barro comprometeu o resultado e o certo seria trocá-lo, mas o oleiro usa a mesma matéria-prima para fazer outro vaso.", "conclusao": "Deus não desiste nem abre mão da pessoa."}
+ ],
+ "frases": [
+  {"t": "06:33", "texto": "Então, você percebe que tem coisas que Deus só te entrega quando você se entrega.", "destaque": false},
+  {"t": "06:33", "texto": "Deus mede o nível da revelação pelo nível da sua entrega.", "destaque": false},
+  {"t": "06:33", "texto": "Então, o comodismo, meu amigo, é o travesseiro da estagnação.", "destaque": false},
+  {"t": "09:07", "texto": "Eu só tenho tempo para aquilo que eu priorizo.", "destaque": true},
+  {"t": "13:21", "texto": "Tem revelações que Deus só te dá na geografia certa.", "destaque": false},
+  {"t": "14:40", "texto": "Deus nunca vai tirar o direito de você escolher para onde você quer ir.", "destaque": false},
+  {"t": "17:19", "texto": "Não é porque você não está visualizando que Deus esteja parado.", "destaque": true},
+  {"t": "21:29", "texto": "Deus não tem prazer no caos das nossas vidas.", "destaque": false},
+  {"t": "29:38", "texto": "Você não é mau porque você quer. Você é mau porque você já nasceu com uma natureza caída.", "destaque": false},
+  {"t": "34:58", "texto": "O seu eu caído é o seu maior inimigo.", "destaque": false},
+  {"t": "34:58", "texto": "Deus não te escolhe pelo que você é. Deus te escolhe por aquilo que você pode se tornar.", "destaque": true},
+  {"t": "37:39", "texto": "A tua fraqueza não assusta Deus.", "destaque": true},
+  {"t": "37:39", "texto": "O seu erro não diminui o que Deus sente por você.", "destaque": true},
+  {"t": "38:59", "texto": "Nunca critique alguém que caiu de uma altura que você nunca esteve.", "destaque": false},
+  {"t": "40:19", "texto": "Jesus se responsabiliza por todo aquele que ele chama.", "destaque": true},
+  {"t": "44:14", "texto": "Os homens querem o seu talento. Deus quer você.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "21:29", "tipo": "testemunho", "titulo": "Cuidado senão Deus vai te quebrar", "resumo": "Cresceu ouvindo pregar que foi o oleiro quem quebrou o vaso, e por isso aprendeu a temer que Deus o quebrasse. Diz que o texto não afirma isso."},
+  {"t": "18:55", "tipo": "humor", "titulo": "A igreja levantou sem ninguém pedir", "resumo": "Brinca que ninguém mandou o povo levantar. Lê o gesto como sinal de que o milagre já tinha chegado, porque o oleiro já trabalhava antes de eles chegarem."}
+ ],
+ "aplicacoes": [
+  "Sair do comodismo espiritual e dar o primeiro passo, porque Deus se chega a quem se chega a ele.",
+  "Priorizar o tempo com Deus em vez de dizer que não tem tempo.",
+  "Assumir as próprias escolhas e não culpar Deus pelo que se quebrou.",
+  "Confiar que Deus já está trabalhando, mesmo sem nenhum sinal visível.",
+  "Ficar na igreja mesmo fraco e não criticar quem caiu."
+ ],
+ "apelo": {"t": "44:14", "tipo": "restauracao", "resumo": "Chama quem se sente um vaso quebrado ou afastado do propósito a levantar a mão e subir ao altar. Depois conta as vidas que se renderam e conduz uma oração de confissão de fé."},
+ "cuidados": [
+  {"t": "29:38", "tipo": "original", "nota": "Diz que nos textos hebraicos a argila de Jeremias 18 era apodrecida, como o cinto de Jeremias 13. Conferir no original antes de citar."},
+  {"t": "28:21", "tipo": "fato", "nota": "Conta a história de Oseias com falas inventadas (a mulher que trai de novo, a reação do profeta). O diálogo é recriação dele, não está no texto."},
+  {"t": "33:40", "tipo": "doutrina", "nota": "Diz que o maior inimigo da pessoa não é o diabo nem os demônios, e sim o próprio eu caído. É leitura dele, não consenso."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Brincadeiras com outros pastores e trechos de canto entram no meio da fala, e o louvor e a contagem de vidas ocupam a parte final."}
+}

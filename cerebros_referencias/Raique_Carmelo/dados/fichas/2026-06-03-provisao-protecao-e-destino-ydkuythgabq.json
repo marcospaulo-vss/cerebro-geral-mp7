@@ -1,0 +1,96 @@
+{
+ "video_id": "YDkUyTHgAbQ",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "58:59",
+ "fora_do_ensino": [
+  {"ini": "23:39", "fim": "24:57", "tipo": "louvor"},
+  {"ini": "30:13", "fim": "34:13", "tipo": "louvor"},
+  {"ini": "58:59", "fim": "1:04:55", "tipo": "apelo"},
+  {"ini": "1:04:55", "fim": "1:06:14", "tipo": "aviso"}
+ ],
+ "texto_base": ["Êxodo 2:1-9"],
+ "tese": "O que parece problema pode ser a resposta de Deus: o projeto que ele faz gerar cresce até escondido, exige que a pessoa solte o controle e chega ao destino pela mão de quem Deus conecta, trazendo provisão, proteção e destino.",
+ "resumo": "Ele começa situando Moisés como o maior líder de Israel e recapitula José no Egito, o novo faraó e o decreto de morte sobre os meninos hebreus. Depois lê Êxodo 2 verso a verso, com a ajuda de um pastor da equipe. O menino que parece um problema é a resposta que o povo pedia. A mãe o esconde, e o projeto cresce mesmo escondido, até o dia em que ela precisa soltá-lo na arca: a fé começa onde o controle termina. Quem enxerga o bebê é a princesa, porque Deus apresenta o projeto a quem tem recurso para financiá-lo. A mãe é contratada e recebe salário. Ele fecha com provisão, proteção e destino e chama os afastados ao altar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Moisés e o Egito de José", "ideia": "Moisés é o maior líder de Israel. Ele recapitula José governador, a morte dele e o novo faraó, que escraviza os hebreus."},
+  {"t": "09:14", "titulo": "O decreto contra os meninos", "ideia": "O faraó acha que a força dos hebreus está nos homens e manda matar os meninos. Ele não sabe que luta contra a palavra de Deus a Abraão."},
+  {"t": "10:33", "titulo": "Um menino que parece problema", "ideia": "Em Êxodo 2 nasce um menino quando só os meninos são condenados. Nem todo problema é ameaça: às vezes é a resposta de Deus ainda não compreendida."},
+  {"t": "17:02", "titulo": "O projeto escondido", "ideia": "A mãe esconde o menino por três meses. Nem todo projeto que Deus faz gerar pode ir para a vitrine: algumas coisas precisam ser preservadas antes de serem reveladas."},
+  {"t": "21:02", "titulo": "Escondido, mas crescendo", "ideia": "Ela não consegue mais esconder porque o menino cresce. O projeto de Deus ganha forma sem depender de exposição ou de visibilidade."},
+  {"t": "26:15", "titulo": "A arca e o controle", "ideia": "Segurar mais tempo seria perder o menino. Ela prepara a arca e entrega a Deus: a fé começa onde o controle humano termina, e depender de Deus é anular a autossuficiência."},
+  {"t": "36:53", "titulo": "Quem viu o menino", "ideia": "As donzelas estavam mais perto, mas quem viu a arca foi a princesa. Deus apresenta o projeto a quem tem o recurso, e a bênção sempre passa pela mão de alguém."},
+  {"t": "43:23", "titulo": "Conexão e recurso", "ideia": "No colo da mãe Moisés é escravo, no colo da filha de Faraó é príncipe. Quem gerou o projeto não tem o recurso, e Deus sabe na mão de quem ele está."},
+  {"t": "48:39", "titulo": "Estética e DNA", "ideia": "A princesa tem dinheiro e não tem leite, a mãe tem leite e não tem dinheiro. Ministério relevante precisa de DNA, não só de estética."},
+  {"t": "52:29", "titulo": "A mãe recebe salário", "ideia": "A princesa pede que ela cuide do bebê e a paga. Deus mexe em vida financeira e faz a pessoa viver do que ama."},
+  {"t": "53:45", "titulo": "Provisão, proteção e destino", "ideia": "Ele declara que em 2026 não vão faltar as três bênçãos: provisão, proteção e destino. Em cada família Deus levanta alguém para quebrar o ciclo da escassez."}
+ ],
+ "temas": ["provisao-e-abundancia", "proposito-e-chamado", "fe-e-confianca", "ambientes-e-relacionamentos", "destino-e-direcao", "sonhos-e-visao"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "46:04", "nota": "O Deus que fez a pessoa gerar o projeto vai apresentar quem pode financiá-lo."},
+  {"id": "sem-resultado", "t": "22:19", "nota": "O projeto que é de Deus pode estar escondido, mas não está parado nem esquecido."},
+  {"id": "comecando", "t": "17:02", "nota": "Preservar o projeto novo e não expô-lo a quem não tem maturidade para conhecê-lo."},
+  {"id": "amizades", "t": "18:20", "nota": "Parar de abrir a porta da casa e de expor os projetos para qualquer um."},
+  {"id": "gigante", "t": "14:27", "nota": "O que todos veem como problema pode ser oportunidade ou resposta, como Davi viu em Golias."},
+  {"id": "rejeitado", "t": "52:29", "nota": "Mesmo que tentem excluir, quem gerou o projeto continua no meio dele."},
+  {"id": "afastado", "t": "58:59", "nota": "Convite a quem está afastado do propósito para voltar e viver o destino que é a presença de Deus."}
+ ],
+ "personagens": ["Moisés", "Joquebede", "Miriã", "Faraó", "Filha de Faraó", "José", "Davi", "Golias"],
+ "passagens": [
+  {"ref": "Êxodo 2:1-9", "t": "10:33", "uso": "Texto-base: o nascimento de Moisés, a arca e a princesa."},
+  {"ref": "Êxodo 1:22", "t": "07:56", "uso": "O decreto de Faraó para jogar os meninos no Nilo."},
+  {"ref": "Gênesis 12:2", "t": "10:33", "uso": "A palavra a Abraão, que fazia o povo crescer apesar da opressão."},
+  {"ref": "1 Samuel 17", "t": "14:27", "uso": "Golias visto como problema por todos e como oportunidade por Davi."},
+  {"ref": "Jeremias 17:5", "t": "27:34", "uso": "Maldito o homem que confia no homem: cuidado para não confiar em si mesmo."},
+  {"ref": "Isaías 54:17", "t": "56:23", "uso": "Nenhuma arma preparada contra ti prosperará."},
+  {"ref": "Salmos 91:7", "t": "56:23", "uso": "Mil cairão ao lado, dez mil à direita, e a casa não será atingida."}
+ ],
+ "achados": [
+  {"t": "13:10", "ref": "Êxodo 2:2", "observacao": "Nasce um menino quando Faraó só mandou matar os meninos. Se fosse menina, não haveria problema. O povo orava por um libertador e o menino parecia um problema.", "conclusao": "Nem todo problema é ameaça: às vezes é uma resposta de Deus que ainda não foi compreendida."},
+  {"t": "17:02", "ref": "Êxodo 2:2", "observacao": "A mãe esconde o menino por três meses, porque se o descobrissem ele seria morto.", "conclusao": "Nem todo projeto que Deus faz gerar pode ir para a vitrine. Quanto menos gente souber, menos o projeto é estragado."},
+  {"t": "19:45", "ref": "Êxodo 2:3", "observacao": "O texto diz que ela não podia mais escondê-lo, não que não queria. Ela quis manter e tentou. O menino não cabia mais escondido porque crescia.", "conclusao": "O projeto de Deus se desenvolve mesmo escondido e não depende de exposição para ganhar forma."},
+  {"t": "26:15", "ref": "Êxodo 2:3", "observacao": "Se ela o segurasse mais tempo, o choro aumentaria e ele seria descoberto. Ela prepara a arca de juncos e o coloca à beira do rio.", "conclusao": "Tudo o que Deus quer que a pessoa solte e ela tenta reter corre o risco de se perder. A fé começa onde o controle humano termina."},
+  {"t": "36:53", "ref": "Êxodo 2:5", "observacao": "As donzelas estavam na margem, mais perto da arca, mas o texto diz que ela, a princesa, viu a arca no meio do junco.", "conclusao": "Deus não apresenta o projeto a quem não tem recurso para financiá-lo. A bênção não cai do céu, passa pela mão de alguém."},
+  {"t": "42:04", "ref": "Êxodo 2:5-10", "observacao": "No colo da mãe Moisés é escravo, no colo da filha de Faraó é príncipe.", "conclusao": "Uma conexão muda a vida para sempre, e é preciso mostrar o projeto a quem combina com ele."},
+  {"t": "47:22", "ref": "Êxodo 2:7-9", "observacao": "A princesa tem dinheiro mas não tem leite. A mãe tem leite mas não tem dinheiro, e a princesa a contrata e paga salário.", "conclusao": "O dinheiro constrói estética, não genética. Quem gerou o projeto não fica de fora, e Deus mexe em vida financeira."}
+ ],
+ "frases": [
+  {"t": "14:27", "texto": "Nem tudo que vem como um problema de fato é um problema. Às vezes é uma resposta de Deus que você ainda não conseguiu compreender.", "destaque": true},
+  {"t": "17:02", "texto": "Nem todo o projeto que Deus te entrega você pode colocar na vitrine.", "destaque": true},
+  {"t": "18:20", "texto": "O que ninguém sabe, ninguém estraga.", "destaque": true},
+  {"t": "18:20", "texto": "Algumas coisas precisam ser preservadas antes de serem reveladas.", "destaque": false},
+  {"t": "21:02", "texto": "Porque o projeto de Deus não depende de exposição pra ganhar forma.", "destaque": false},
+  {"t": "22:19", "texto": "Projeto de Deus até escondido cresce.", "destaque": true},
+  {"t": "22:19", "texto": "Pode estar escondido, mas não está parado.", "destaque": false},
+  {"t": "27:34", "texto": "Há momentos que a fé começa exatamente aonde o controle humano termina.", "destaque": true},
+  {"t": "27:34", "texto": "Tudo que você segura com a sua mão, você corre o risco de comprometer.", "destaque": false},
+  {"t": "38:11", "texto": "Porque Deus não apresenta projeto para quem não tem recurso para financiá-lo.", "destaque": false},
+  {"t": "39:29", "texto": "A benção de Deus sempre passa pela mão de alguém.", "destaque": true},
+  {"t": "42:04", "texto": "No colo de Joquebede Moisés é um escravo. Mas no colo da filha de Faraó Moisés é príncipe.", "destaque": false},
+  {"t": "46:04", "texto": "O Deus que te fez gerar o projeto é o Deus que vai se encarregar em te apresentar quem pode financiá-lo.", "destaque": false},
+  {"t": "48:39", "texto": "Ministério relevante não se constrói com estética, precisa de DNA.", "destaque": false},
+  {"t": "52:29", "texto": "Tem coisa que o dinheiro não resolve.", "destaque": false},
+  {"t": "55:06", "texto": "Em cada família Deus levanta uma pessoa para quebrar o ciclo da escassez e da pobreza.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "44:44", "tipo": "analogia", "titulo": "O projeto já desenhado", "resumo": "Descreve quem já tem a ideia, o desenho, o número de cômodos, a cor da parede e o nome da marca, e olha para o projeto sem saber como fazê-lo dar certo por falta de recurso."},
+  {"t": "48:39", "tipo": "analogia", "titulo": "Galpão, parede preta e LED", "resumo": "Diz que muitos acham que ministério relevante se faz alugando um galpão, pintando a parede de preto, comprando um LED e tendo um Instagram bombado, e responde que falta o DNA."},
+  {"t": "52:29", "tipo": "humor", "titulo": "Pix na época", "resumo": "Ao dizer que a mãe recebeu pagamento para cuidar do filho, brinca que não havia pix na época e que está contextualizando, para mostrar que Deus mexe na vida financeira."}
+ ],
+ "aplicacoes": [
+  "Preservar o projeto que Deus deu antes de exibi-lo, e parar de abrir a porta para quem não tem maturidade para conhecê-lo.",
+  "Descansar quando o projeto parece parado ou sem visibilidade, porque o que é de Deus cresce até escondido.",
+  "Soltar o controle e entregar a Deus a família, a empresa e o ministério, sem apoiar o futuro na força do próprio braço.",
+  "Mostrar o projeto a quem combina com ele e confiar que Deus sabe na mão de quem está o recurso.",
+  "Receber provisão, proteção e destino como bênçãos para o ano e agir como quem vai quebrar o ciclo da escassez na família."
+ ],
+ "apelo": {"t": "58:59", "tipo": "reconciliacao", "resumo": "Chama ao altar quem está afastado do propósito ou nunca confessou a fé em público. Pede que os voluntários ajudem quem sobe e ora com eles de olhos fechados."},
+ "cuidados": [
+  {"t": "06:37", "tipo": "fato", "nota": "Diz que todas as pirâmides egípcias foram construídas pelo trabalho escravo dos hebreus. Afirmação histórica sem base firme, conferir antes de repetir."},
+  {"t": "15:45", "tipo": "original", "nota": "Afirma que \"formoso\" em Êxodo 2:2 significa saudável no hebraico. Conferir no original antes de citar."},
+  {"t": "39:29", "tipo": "doutrina", "nota": "Fala como profeta que em 2026 Deus vai levantar conexões que financiarão o propósito de quem ouve. É declaração profética dele, não promessa do texto."},
+  {"t": "55:06", "tipo": "doutrina", "nota": "Diz que em cada família Deus escolhe pelo menos uma pessoa para quebrar o ciclo da pobreza e da escassez. Leitura dele, sem texto bíblico que a afirme."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e eco misturados à fala em vários trechos, nomes de pessoas distorcidos pela legenda e respostas da plateia coladas ao texto."}
+}
