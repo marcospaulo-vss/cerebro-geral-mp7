@@ -18,7 +18,7 @@ atualizado: 2026-11-06
 | [Juízes](07-juizes.md) | Ponto com a Palavra | 2:01:28 | 15.406 | Legenda automática do YouTube (pt-orig) |
 | Rute | Ponto com a Palavra | 18:17 | na fila | |
 | [1 Samuel](09-1-samuel.md) | Ponto com a Palavra | 2:45:57 | 21.401 | Legenda automática do YouTube (pt-orig) |
-| 2 Samuel | Ponto com a Palavra | 2:12:58 | na fila | |
+| [2 Samuel](10-2-samuel.md) | Ponto com a Palavra | 2:12:58 | 17.438 | Legenda automática do YouTube (pt-orig) |
 | 1 Reis | Ponto com a Palavra | 2:38:48 | na fila | |
 | 2 Reis | Ponto com a Palavra | 2:35:01 | na fila | |
 | 1 Crônicas | Ponto com a Palavra | 2:31:34 | na fila | |

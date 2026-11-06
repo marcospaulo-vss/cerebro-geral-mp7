@@ -851,7 +851,8 @@
   137,
   138,
   474,
-  476
+  476,
+  477
  ],
  "historico": [
   {
@@ -12710,6 +12711,20 @@
    "bytes_texto": 128519,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/09-1-samuel.md",
+   "commit": "bb4806ed"
+  },
+  {
+   "id": 477,
+   "tag": "[BIB-0477]",
+   "titulo": "2 Samuel — A Mensagem",
+   "fim": "2026-11-06 02:58:58",
+   "segundos": 180.6,
+   "videos": 24,
+   "palavras": 17438,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 102527,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/10-2-samuel.md",
    "commit": ""
   }
  ],
@@ -13112,13 +13127,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 476,
-  "tag": "[BIB-0476]",
-  "titulo": "1 Samuel — A Mensagem",
+  "msg_id": 477,
+  "tag": "[BIB-0477]",
+  "titulo": "2 Samuel — A Mensagem",
   "modulo": "pt/mensagem",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:51:53",
+  "inicio": "2026-11-06 02:55:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
