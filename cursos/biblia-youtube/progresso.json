@@ -783,7 +783,8 @@
   180,
   183,
   184,
-  185
+  185,
+  186
  ],
  "historico": [
   {
@@ -11690,6 +11691,20 @@
    "bytes_texto": 35968,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/54-2-corintios.md",
+   "commit": "c1137d3c"
+  },
+  {
+   "id": 186,
+   "tag": "[BIB-0186]",
+   "titulo": "Gálatas — ARC",
+   "fim": "2026-11-05 23:28:51",
+   "segundos": 46.8,
+   "videos": 6,
+   "palavras": 2886,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 18129,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/55-galatas.md",
    "commit": ""
   }
  ],
@@ -12036,13 +12051,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 185,
-  "tag": "[BIB-0185]",
-  "titulo": "2 Coríntios — ARC",
+  "msg_id": 186,
+  "tag": "[BIB-0186]",
+  "titulo": "Gálatas — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:26:06",
+  "inicio": "2026-11-05 23:28:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
