@@ -727,7 +727,8 @@
   779,
   780,
   781,
-  782
+  782,
+  783
  ],
  "historico": [
   {
@@ -10850,6 +10851,20 @@
    "bytes_texto": 17208,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/56-efesios.md",
+   "commit": "a7ddc3cc"
+  },
+  {
+   "id": 783,
+   "tag": "[BIB-0783]",
+   "titulo": "Filipenses — WEB",
+   "fim": "2026-11-05 22:16:32",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 2221,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 12378,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -11184,13 +11199,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 782,
-  "tag": "[BIB-0782]",
-  "titulo": "Efésios — WEB",
+  "msg_id": 783,
+  "tag": "[BIB-0783]",
+  "titulo": "Filipenses — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:16:13",
+  "inicio": "2026-11-05 22:16:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
