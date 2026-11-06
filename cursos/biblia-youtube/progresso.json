@@ -687,7 +687,8 @@
   737,
   738,
   739,
-  740
+  740,
+  741
  ],
  "historico": [
   {
@@ -10250,6 +10251,20 @@
    "bytes_texto": 98271,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/07-juizes.md",
+   "commit": "697178ba"
+  },
+  {
+   "id": 741,
+   "tag": "[BIB-0741]",
+   "titulo": "Rute — WEB",
+   "fim": "2026-11-05 21:20:18",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 2508,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 13474,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/08-rute.md",
    "commit": ""
   }
  ],
@@ -10582,13 +10597,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 740,
-  "tag": "[BIB-0740]",
-  "titulo": "Juízes — WEB",
+  "msg_id": 741,
+  "tag": "[BIB-0741]",
+  "titulo": "Rute — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:19:58",
+  "inicio": "2026-11-05 21:20:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

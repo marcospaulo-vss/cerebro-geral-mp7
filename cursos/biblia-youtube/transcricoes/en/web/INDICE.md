@@ -16,7 +16,7 @@ atualizado: 2026-11-05
 | [Deuteronômio](05-deuteronomio.md) | GodsWord | 2:38:13 | 28.283 | Legenda automática do YouTube (en-orig) |
 | [Josué](06-josue.md) | GodsWord | 1:47:28 | 18.550 | Legenda automática do YouTube (en-orig) |
 | [Juízes](07-juizes.md) | GodsWord | 1:44:45 | 18.531 | Legenda automática do YouTube (en-orig) |
-| Rute | GodsWord | 13:24 | na fila | |
+| [Rute](08-rute.md) | GodsWord | 13:24 | 2.508 | Legenda automática do YouTube (en-orig) |
 | 1 Samuel | CISK AudioWorks | 2:37:41 | na fila | |
 | 2 Samuel | CISK AudioWorks | 2:10:17 | na fila | |
 | 1 Reis | CISK AudioWorks | 2:32:54 | na fila | |
