@@ -848,7 +848,8 @@
   134,
   135,
   136,
-  137
+  137,
+  138
  ],
  "historico": [
   {
@@ -12665,6 +12666,20 @@
    "bytes_texto": 4579,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/72-judas.md",
+   "commit": "b98eade2"
+  },
+  {
+   "id": 138,
+   "tag": "[BIB-0138]",
+   "titulo": "Apocalipse — ARA",
+   "fim": "2026-11-06 02:21:06",
+   "segundos": 165.6,
+   "videos": 22,
+   "palavras": 10617,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 63237,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -13038,13 +13053,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 137,
-  "tag": "[BIB-0137]",
-  "titulo": "Judas — ARA",
+  "msg_id": 138,
+  "tag": "[BIB-0138]",
+  "titulo": "Apocalipse — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:18:05",
+  "inicio": "2026-11-06 02:18:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
