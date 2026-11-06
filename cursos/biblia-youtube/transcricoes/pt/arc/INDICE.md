@@ -61,7 +61,7 @@ atualizado: 2026-11-05
 | [Filipenses](57-filipenses.md) | Bíblia JFA Offline | 19:46 | 2.109 | Legenda automática do YouTube (pt-orig) |
 | [Colossenses](58-colossenses.md) | Bíblia JFA Offline | 17:31 | 1.933 | Legenda automática do YouTube (pt-orig) |
 | 1 Tessalonicenses | Bíblia JFA Offline | 16:12 | na fila | |
-| 2 Tessalonicenses | Bíblia JFA Offline | 08:53 | na fila | |
+| [2 Tessalonicenses](60-2-tessalonicenses.md) | Bíblia JFA Offline | 08:53 | 1.002 | Legenda automática do YouTube (pt-orig) |
 | 1 Timóteo | Bíblia JFA Offline | 21:12 | na fila | |
 | 2 Timóteo | Bíblia JFA Offline | 14:40 | na fila | |
 | Tito | Bíblia JFA Offline | 09:07 | na fila | |
