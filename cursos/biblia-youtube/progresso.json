@@ -841,7 +841,8 @@
   124,
   126,
   127,
-  128
+  128,
+  129
  ],
  "historico": [
   {
@@ -12560,6 +12561,20 @@
    "bytes_texto": 6583,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/63-tito.md",
+   "commit": "5f809520"
+  },
+  {
+   "id": 129,
+   "tag": "[BIB-0129]",
+   "titulo": "Filemom — ARA",
+   "fim": "2026-11-06 02:12:47",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 416,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 3103,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/64-filemom.md",
    "commit": ""
   }
  ],
@@ -12930,13 +12945,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 128,
-  "tag": "[BIB-0128]",
-  "titulo": "Tito — ARA",
+  "msg_id": 129,
+  "tag": "[BIB-0129]",
+  "titulo": "Filemom — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:12:09",
+  "inicio": "2026-11-06 02:12:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
