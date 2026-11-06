@@ -772,7 +772,8 @@
   168,
   169,
   170,
-  171
+  171,
+  173
  ],
  "historico": [
   {
@@ -11525,6 +11526,20 @@
    "bytes_texto": 17210,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/40-miqueias.md",
+   "commit": "0e9686e4"
+  },
+  {
+   "id": 173,
+   "tag": "[BIB-0173]",
+   "titulo": "Habacuque — ARC",
+   "fim": "2026-11-05 22:59:55",
+   "segundos": 23.1,
+   "videos": 3,
+   "palavras": 1403,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8823,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -11832,7 +11847,8 @@
   "QUBJYyM7tEM": true,
   "gIx36LGsq5w": true,
   "WDkA3_XfXvY": true,
-  "BqK8XFJXUPQ": true
+  "BqK8XFJXUPQ": true,
+  "ktHemE5xyc0": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -11867,13 +11883,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 171,
-  "tag": "[BIB-0171]",
-  "titulo": "Miqueias — ARC",
+  "msg_id": 173,
+  "tag": "[BIB-0173]",
+  "titulo": "Habacuque — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:57:51",
+  "inicio": "2026-11-05 22:59:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -43,7 +43,7 @@ atualizado: 2026-11-05
 | [Jonas](39-jonas.md) | Bíblia JFA Offline | 10:22 | 1.246 | Legenda automática do YouTube (pt-orig) |
 | [Miqueias](40-miqueias.md) | Bíblia JFA Offline | 24:49 | 2.873 | Legenda automática do YouTube (pt-orig) |
 | Naum | Bíblia JFA Offline | 11:09 | na fila | |
-| Habacuque | Bíblia JFA Offline | 12:21 | na fila | |
+| [Habacuque](42-habacuque.md) | Bíblia JFA Offline | 12:21 | 1.403 | Legenda automática do YouTube (pt-orig) |
 | Sofonias | Bíblia JFA Offline | 12:44 | na fila | |
 | Ageu | Bíblia JFA Offline | 08:55 | na fila | |
 | Zacarias | Bíblia JFA Offline | 49:47 | na fila | |
