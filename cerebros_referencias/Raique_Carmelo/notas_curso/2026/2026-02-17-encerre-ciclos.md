@@ -9,7 +9,7 @@ local: Get Church Floripa
 texto_base: ["1 Samuel 16:1-2"]
 temas: [tempos-estacoes-ciclos, mente-e-coracao, obediencia-e-entrega, memoria-e-gratidao, maturidade-espiritual]
 fonte: https://www.youtube.com/watch?v=khLRyzqG6Ms
-atualizado: 2026-11-04
+atualizado: 2026-11-05
 ---
 
 # Encerre Ciclos
@@ -30,7 +30,7 @@ Ele parte da mente, que trabalha com memória e imaginação, e usa Davi para mo
 - [03:57](https://youtu.be/khLRyzqG6Ms?t=237) **O ponto de apoio de Davi.** Diante de Golias, Davi se apoia no histórico com o leão e o urso e atribui o livramento ao Senhor, não à própria habilidade.
 - [07:53](https://youtu.be/khLRyzqG6Ms?t=473) **Saul perde o reinado.** Saul começa bem, mas não espera Samuel e oferece o sacrifício. Deus trabalha com princípio, não com método, e o pragmatismo custa o trono.
 - [15:42](https://youtu.be/khLRyzqG6Ms?t=942) **Deus já tinha outro rei.** O texto diz que Deus já tinha buscado um homem segundo o seu coração: ele se antecipa à necessidade.
-- [17:00](https://youtu.be/khLRyzqG6Ms?t=1020) **Até quando terás dó?.** O apego de Samuel ao velho o impede de acessar o novo. A fé não anula o sentimento, mas o sentimento não obriga Deus a validar nada.
+- [17:00](https://youtu.be/khLRyzqG6Ms?t=1020) **Até quando terás dó?** O apego de Samuel ao velho o impede de acessar o novo. A fé não anula o sentimento, mas o sentimento não obriga Deus a validar nada.
 - [22:18](https://youtu.be/khLRyzqG6Ms?t=1338) **Recomeço e novo começo.** No recomeço a pessoa volta à mesma planta, como o vaso refeito. No novo começo Deus troca o ponto de partida.
 - [24:54](https://youtu.be/khLRyzqG6Ms?t=1494) **Tempos e estações.** Deus é imutável, mas muda os tempos e as estações. Quem não discerne fica parado numa estação em que Deus já não está.
 - [27:31](https://youtu.be/khLRyzqG6Ms?t=1651) **Gratidão que vira prisão.** Ser grato a quem foi bom por um tempo não obriga a ficar estagnado. Quem ama de verdade tem prazer em ver a pessoa crescer.
