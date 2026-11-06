@@ -760,7 +760,8 @@
   152,
   153,
   154,
-  155
+  155,
+  156
  ],
  "historico": [
   {
@@ -11345,6 +11346,20 @@
    "bytes_texto": 30054,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/19-ester.md",
+   "commit": "b878ccbd"
+  },
+  {
+   "id": 156,
+   "tag": "[BIB-0156]",
+   "titulo": "Jó — ARC",
+   "fim": "2026-11-05 22:29:11",
+   "segundos": 5.7,
+   "videos": 1,
+   "palavras": 16697,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 96969,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/22-jo.md",
    "commit": ""
   }
  ],
@@ -11680,13 +11695,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 155,
-  "tag": "[BIB-0155]",
-  "titulo": "Ester — ARC",
+  "msg_id": 156,
+  "tag": "[BIB-0156]",
+  "titulo": "Jó — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:28:49",
+  "inicio": "2026-11-05 22:29:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
