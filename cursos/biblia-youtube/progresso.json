@@ -711,7 +711,8 @@
   762,
   763,
   764,
-  765
+  765,
+  766
  ],
  "historico": [
   {
@@ -10610,6 +10611,20 @@
    "bytes_texto": 7088,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/39-jonas.md",
+   "commit": "0d3d439a"
+  },
+  {
+   "id": 766,
+   "tag": "[BIB-0766]",
+   "titulo": "Miqueias — WEB",
+   "fim": "2026-11-05 22:08:35",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 3021,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 16435,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/40-miqueias.md",
    "commit": ""
   }
  ],
@@ -10943,13 +10958,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 765,
-  "tag": "[BIB-0765]",
-  "titulo": "Jonas — WEB",
+  "msg_id": 766,
+  "tag": "[BIB-0766]",
+  "titulo": "Miqueias — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:08:14",
+  "inicio": "2026-11-05 22:08:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
