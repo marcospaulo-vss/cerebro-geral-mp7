@@ -40,7 +40,7 @@ atualizado: 2026-11-05
 | [Joel](36-joel.md) | GodsWord | 10:47 | 1.955 | Legenda automática do YouTube (en-orig) |
 | [Amós](37-amos.md) | GodsWord | 22:53 | 4.099 | Legenda automática do YouTube (en-orig) |
 | [Obadias](38-obadias.md) | GodsWord | 03:28 | 625 | Legenda automática do YouTube (en-orig) |
-| Jonas | GodsWord | 07:11 | na fila | |
+| [Jonas](39-jonas.md) | GodsWord | 07:11 | 1.286 | Legenda automática do YouTube (en-orig) |
 | Miqueias | GodsWord | 16:18 | na fila | |
 | Naum | GodsWord | 07:02 | na fila | |
 | Habacuque | GodsWord | 07:58 | na fila | |

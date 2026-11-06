@@ -710,7 +710,8 @@
   761,
   762,
   763,
-  764
+  764,
+  765
  ],
  "historico": [
   {
@@ -10595,6 +10596,20 @@
    "bytes_texto": 3906,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/38-obadias.md",
+   "commit": "6ff2f687"
+  },
+  {
+   "id": 765,
+   "tag": "[BIB-0765]",
+   "titulo": "Jonas — WEB",
+   "fim": "2026-11-05 22:08:19",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 1286,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 7088,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/39-jonas.md",
    "commit": ""
   }
  ],
@@ -10928,13 +10943,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 764,
-  "tag": "[BIB-0764]",
-  "titulo": "Obadias — WEB",
+  "msg_id": 765,
+  "tag": "[BIB-0765]",
+  "titulo": "Jonas — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:07:59",
+  "inicio": "2026-11-05 22:08:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
