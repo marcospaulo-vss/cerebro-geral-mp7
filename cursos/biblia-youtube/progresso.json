@@ -741,7 +741,8 @@
   794,
   795,
   796,
-  797
+  797,
+  798
  ],
  "historico": [
   {
@@ -11060,6 +11061,20 @@
    "bytes_texto": 2224,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/71-3-joao.md",
+   "commit": "3b921b59"
+  },
+  {
+   "id": 798,
+   "tag": "[BIB-0798]",
+   "titulo": "Judas — WEB",
+   "fim": "2026-11-05 22:24:04",
+   "segundos": 4.1,
+   "videos": 1,
+   "palavras": 613,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 4118,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/72-judas.md",
    "commit": ""
   }
  ],
@@ -11395,13 +11410,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 797,
-  "tag": "[BIB-0797]",
-  "titulo": "3 João — WEB",
+  "msg_id": 798,
+  "tag": "[BIB-0798]",
+  "titulo": "Judas — WEB",
   "modulo": "en/web",
-  "submodulo": "CISK AudioWorks",
+  "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:23:45",
+  "inicio": "2026-11-05 22:24:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
