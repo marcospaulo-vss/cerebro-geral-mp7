@@ -22,7 +22,7 @@ atualizado: 2026-11-06
 | 1 Reis | Ponto com a Palavra | 2:38:48 | na fila | |
 | 2 Reis | Ponto com a Palavra | 2:35:01 | na fila | |
 | 1 Crônicas | Ponto com a Palavra | 2:31:34 | na fila | |
-| 2 Crônicas | Ponto com a Palavra | 2:58:41 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | Ponto com a Palavra | 2:58:41 | 22.292 | Legenda automática do YouTube (pt-orig) |
 | Esdras | Ponto com a Palavra | 50:49 | na fila | |
 | Neemias | Ponto com a Palavra | 1:15:25 | na fila | |
 | Ester | Ponto com a Palavra | 37:39 | na fila | |

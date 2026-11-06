@@ -852,7 +852,8 @@
   138,
   474,
   476,
-  477
+  477,
+  481
  ],
  "historico": [
   {
@@ -12725,6 +12726,20 @@
    "bytes_texto": 102527,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/10-2-samuel.md",
+   "commit": "4e32449a"
+  },
+  {
+   "id": 481,
+   "tag": "[BIB-0481]",
+   "titulo": "2 Crônicas — A Mensagem",
+   "fim": "2026-11-06 03:13:29",
+   "segundos": 261.7,
+   "videos": 36,
+   "palavras": 22292,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 137414,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -13092,7 +13107,18 @@
   "5Z-eGW8wfN0": true,
   "HwLGXUT-sRM": true,
   "nzeiK5DEit0": true,
-  "ZtqPdqUs3fk": true
+  "ZtqPdqUs3fk": true,
+  "jubnp-c84Ac": true,
+  "4tNOKVc7nJM": true,
+  "wbSK3JTrB_0": true,
+  "G8zBdh3vt54": true,
+  "GJL3hCaZ44A": true,
+  "G4rC-_WI9bw": true,
+  "6lv2AATmypo": true,
+  "afqpfCO6qLw": true,
+  "BeCwtV2vALI": true,
+  "_VCt_ANHZXU": true,
+  "0SXHjJsQArw": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -13127,13 +13153,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 477,
-  "tag": "[BIB-0477]",
-  "titulo": "2 Samuel — A Mensagem",
+  "msg_id": 481,
+  "tag": "[BIB-0481]",
+  "titulo": "2 Crônicas — A Mensagem",
   "modulo": "pt/mensagem",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:55:57",
+  "inicio": "2026-11-06 03:09:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
