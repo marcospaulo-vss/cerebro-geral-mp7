@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_ct_f2_grupo` |
 | Público | no grupo (VIP e GERAL) |
 | Por que a pessoa age | cuidar da família enquanto há tempo de escolher; não esquecer na hora |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/ct-f2-g |
 | Arte | `pb_cont_2_ig.jpg` |
 | Status | revisão |
 

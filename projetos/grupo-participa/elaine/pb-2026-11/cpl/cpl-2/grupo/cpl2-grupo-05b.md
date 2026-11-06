@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | Daqui a pouco a calculadora O Número é liberada. É o momento em que essa conversa deixa de ser sobre "as famílias" e passa a ser sobre a sua. |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-grupo-05b |
 | Arte | — |
 | Status | revisão |
 
@@ -24,4 +24,4 @@ status: revisão
 >
 > Daqui a pouco a calculadora O Número é liberada. É o momento em que essa conversa deixa de ser sobre "as famílias" e passa a ser sobre a sua.
 >
-> 👉 *Entre agora ao vivo:* [LINK_CPL2]
+> 👉 *Entre agora ao vivo:* https://o.patrimoniobrasil.com.br/cpl2-grupo-05b

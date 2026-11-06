@@ -16,7 +16,7 @@ status: revisão
 | Canal | E-mail |
 | Público | inscritos (listas 667, 668 e 669), sem quem já comprou |
 | Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-email-01 |
 | Arte | `pb_cpl3_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 

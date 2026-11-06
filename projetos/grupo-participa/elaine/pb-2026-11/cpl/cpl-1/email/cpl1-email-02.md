@@ -16,7 +16,7 @@ status: revisão
 | Canal | E-mail |
 | Público | inscritos (listas 667, 668 e 669), sem quem já comprou |
 | Por que a pessoa age | começou, e é sobre a sua família |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-email-02 |
 | Arte | `pb_cpl1_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -33,6 +33,6 @@ status: revisão
 >
 > **[Entrar ao vivo agora]**
 >
-> Se o botão não abrir, copie este link: [LINK_CPL1]
+> Se o botão não abrir, copie este link: https://o.patrimoniobrasil.com.br/cpl1-email-02
 >
 > Time Patrimônio Brasil

@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_cpl3_andamento` |
 | Público | toda a base |
 | Por que a pessoa age | Daqui a pouco o nosso time apresenta o próximo passo para quem quiser aplicar isso na própria família. |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-api-05 |
 | Arte | `pb_cpl3_andamento_esp.jpg` [a gerar] |
 | Status | revisão |
 

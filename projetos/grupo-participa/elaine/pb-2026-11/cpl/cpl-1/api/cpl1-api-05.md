@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_cpl1_andamento` |
 | Público | toda a base |
 | Por que a pessoa age | Ainda vem o caso de uma família, contado do começo ao fim. Pode ser a história que faltava para você olhar para a sua. |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-api-05 |
 | Arte | `pb_cpl1_andamento_esp.jpg` [a gerar] |
 | Status | revisão |
 

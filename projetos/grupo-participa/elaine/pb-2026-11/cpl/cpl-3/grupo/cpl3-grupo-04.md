@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-grupo-04 |
 | Arte | `pb_cpl3_1hora_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > Você chegou até a última noite. Falta 1 hora para ver como fazer diferente.
 >
-> 👉 *Ative agora o lembrete:* [LINK_CPL3]
+> 👉 *Ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl3-grupo-04

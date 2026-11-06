@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-grupo-02 |
 | Arte | [VÍDEO DO DIA a receber] |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > *Hoje, 19h30 (Brasília):* Será que a sua família precisa de estruturação patrimonial?
 >
-> 👉 *Assista e ative agora o lembrete:* [LINK_CPL1]
+> 👉 *Assista e ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl1-grupo-02

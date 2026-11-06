@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | começou, e é sobre a sua família |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-grupo-05 |
 | Arte | `pb_cpl3_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -24,4 +24,4 @@ status: revisão
 >
 > É a última transmissão, e a noite em que tudo o que você viu vira um passo a passo para a sua família.
 >
-> 👉 *Entre agora ao vivo:* [LINK_CPL3]
+> 👉 *Entre agora ao vivo:* https://o.patrimoniobrasil.com.br/cpl3-grupo-05

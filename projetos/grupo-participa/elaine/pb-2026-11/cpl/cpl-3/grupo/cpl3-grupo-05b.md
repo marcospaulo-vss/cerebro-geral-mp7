@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | Daqui a pouco o nosso time apresenta o próximo passo para quem quiser aplicar isso na própria família. Vale estar lá para decidir sabendo de tudo. |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-grupo-05b |
 | Arte | — |
 | Status | revisão |
 
@@ -24,4 +24,4 @@ status: revisão
 >
 > Daqui a pouco o nosso time apresenta o próximo passo para quem quiser aplicar isso na própria família. Vale estar lá para decidir sabendo de tudo.
 >
-> 👉 *Entre agora ao vivo:* [LINK_CPL3]
+> 👉 *Entre agora ao vivo:* https://o.patrimoniobrasil.com.br/cpl3-grupo-05b

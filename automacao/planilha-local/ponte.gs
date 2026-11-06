@@ -21,6 +21,7 @@ function doPost(e) {
       if (resp.getResponseCode() >= 300) return saida({ ok: false, erro: resp.getContentText().slice(0, 500) });
       return saida({ ok: true, r: JSON.parse(resp.getContentText()) });
     }
+    if (p.op === 'doc_trocar') { var corpoDoc = DocumentApp.openById(p.id).getBody(), n = corpoDoc.getText().split(p.de).length - 1; if (n) corpoDoc.replaceText(p.de.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), p.para); return saida({ ok: true, r: n }); }
     var ss = SpreadsheetApp.openById(p.id);
     if (p.op === 'abas') r = ss.getSheets().map(function (s) { return { nome: s.getName(), linhas: s.getLastRow(), colunas: s.getLastColumn() }; });
     else if (p.op === 'ler') r = ss.getRange(p.intervalo).getDisplayValues();

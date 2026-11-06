@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_cpl3_tema` |
 | Público | toda a base |
 | Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-api-02 |
 | Arte | `pb_cpl3_tema_esp.jpg` [a gerar] |
 | Status | revisão |
 

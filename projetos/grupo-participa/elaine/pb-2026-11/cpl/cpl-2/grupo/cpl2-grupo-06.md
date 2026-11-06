@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | antecipar o que vem amanhã |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-grupo-06 |
 | Arte | — |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > Amanhã, às 19h30, é a terceira e última transmissão: o sistema, passo a passo. No fim, a gente faz um convite, com uma condição que vale só no dia 11. Se puder, assista com quem decide junto com você.
 >
-> 👉 *Ative agora o lembrete de amanhã:* [LINK_CPL3]
+> 👉 *Ative agora o lembrete de amanhã:* https://o.patrimoniobrasil.com.br/cpl2-grupo-06

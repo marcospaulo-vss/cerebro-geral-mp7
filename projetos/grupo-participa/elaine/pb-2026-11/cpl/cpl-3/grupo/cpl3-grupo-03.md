@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | essa decisão é da família, não só sua |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-grupo-03 |
 | Arte | — |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > Marido, esposa, filhos: quem decide junto com você precisa ouvir isso também.
 >
-> 👉 *Mande agora este link para essa pessoa:* [LINK_CPL3]
+> 👉 *Mande agora este link para essa pessoa:* https://o.patrimoniobrasil.com.br/cpl3-grupo-03

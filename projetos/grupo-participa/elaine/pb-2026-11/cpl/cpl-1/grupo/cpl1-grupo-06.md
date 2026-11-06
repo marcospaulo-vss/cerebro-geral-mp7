@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | antecipar o que vem amanhã |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-grupo-06 |
 | Arte | — |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > Amanhã vem a parte boa: como evitar o inventário e proteger o patrimônio, com os pais no controle do que construíram. E, ao vivo, você descobre o número da sua família na calculadora O Número.
 >
-> 👉 *Ative agora o lembrete de amanhã:* [LINK_CPL2]
+> 👉 *Ative agora o lembrete de amanhã:* https://o.patrimoniobrasil.com.br/cpl1-grupo-06

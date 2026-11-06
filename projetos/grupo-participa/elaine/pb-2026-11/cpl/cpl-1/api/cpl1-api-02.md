@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_cpl1_tema` |
 | Público | toda a base |
 | Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-api-02 |
 | Arte | `pb_cpl1_tema_esp.jpg` [a gerar] |
 | Status | revisão |
 

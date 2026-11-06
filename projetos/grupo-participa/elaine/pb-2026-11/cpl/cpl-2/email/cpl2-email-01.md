@@ -16,7 +16,7 @@ status: revisão
 | Canal | E-mail |
 | Público | inscritos (listas 667, 668 e 669), sem quem já comprou |
 | Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-email-01 |
 | Arte | `pb_cpl2_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 

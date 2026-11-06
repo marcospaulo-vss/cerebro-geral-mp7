@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_cpl1_aovivo` |
 | Público | toda a base |
 | Por que a pessoa age | começou, e é sobre a sua família |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-api-04 |
 | Arte | `pb_cpl1_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 

@@ -74,7 +74,7 @@ O PB não tem o teto de R$ 2.500 a R$ 3.000 (é dos ATMs): o orçamento é o que
 
 ## Falta para subir
 
-1. Links da transmissão dos 3 CPLs (`[LINK_CPL1]`, `[LINK_CPL2]`, `[LINK_CPL3]`) e onde ela acontece (YouTube, central ou app).
+1. Resolvido em 06/11: YouTube XpetEf8XO6k, M0UcF-x3Oy4 e qGWg8Djk2w4, um link rastreado por peça em `links-cpl.tsv` (`pecas/fonte/links-cpl.py`). Regerar a régua traz os placeholders de volta: rodar `--arquivos` em seguida.
 2. `[LINK_CHECKOUT]`, valor da Sessão de Viabilidade no dia 11/11, pagamento e redação do bônus dos 50 primeiros (a palavra "manutenção" está em discussão).
 3. Título exato do CPL 2.
 4. Vídeo do dia para o grupo (as artes dos CPLs já estão prontas).

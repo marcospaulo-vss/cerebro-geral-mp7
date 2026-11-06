@@ -16,7 +16,7 @@ status: revisão
 | Canal | Ligação |
 | Público | [público a definir: no grupo ou fora do grupo] |
 | Por que a pessoa age | lembrar por que vale estar lá hoje |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-lig-01 |
 | Arte | — |
 | Status | revisão |
 

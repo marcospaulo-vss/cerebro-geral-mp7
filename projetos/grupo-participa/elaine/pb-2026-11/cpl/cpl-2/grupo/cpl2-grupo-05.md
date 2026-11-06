@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | começou, e é sobre a sua família |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-grupo-05 |
 | Arte | `pb_cpl2_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -24,4 +24,4 @@ status: revisão
 >
 > É agora que a preocupação de ontem começa a virar caminho.
 >
-> 👉 *Entre agora ao vivo:* [LINK_CPL2]
+> 👉 *Entre agora ao vivo:* https://o.patrimoniobrasil.com.br/cpl2-grupo-05

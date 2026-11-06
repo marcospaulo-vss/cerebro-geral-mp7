@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | essa decisão é da família, não só sua |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-grupo-03 |
 | Arte | — |
 | Status | revisão |
 
@@ -28,4 +28,4 @@ status: revisão
 >
 > Deixe o celular por perto: a calculadora O Número é liberada durante a transmissão.
 >
-> 👉 *Mande agora este link para essa pessoa:* [LINK_CPL2]
+> 👉 *Mande agora este link para essa pessoa:* https://o.patrimoniobrasil.com.br/cpl2-grupo-03

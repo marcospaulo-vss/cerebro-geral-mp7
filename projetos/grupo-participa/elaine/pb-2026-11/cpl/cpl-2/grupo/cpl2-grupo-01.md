@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-grupo-01 |
 | Arte | `pb_cpl2_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -30,4 +30,4 @@ status: revisão
 >
 > E, no meio da transmissão, a calculadora O Número é liberada: você descobre o número da sua família.
 >
-> 👉 *Ative agora o lembrete:* [LINK_CPL2]
+> 👉 *Ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl2-grupo-01

@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | chegar antes e assistir do começo |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-grupo-04b |
 | Arte | — |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > [Se houver sessão extra: das 19h às 19h30, {o que acontece na sessão extra: pendência 13}.]
 >
-> 👉 *Entre agora:* [LINK_CPL3]
+> 👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl3-grupo-04b

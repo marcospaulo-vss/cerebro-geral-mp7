@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos VIP e GERAL |
 | Por que a pessoa age | a programação dos 3 dias, com o de hoje em destaque |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-grupo-00 |
 | Arte | — |
 | Status | revisão |
 
@@ -34,4 +34,4 @@ status: revisão
 >
 > Desconfie de links com desconto: os números oficiais são os deste grupo.
 >
-> 👉 *Ative agora o lembrete:* [LINK_CPL1]
+> 👉 *Ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl1-grupo-00

@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | começou, e é sobre a sua família |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-grupo-05 |
 | Arte | `pb_cpl1_aovivo_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -24,4 +24,4 @@ status: revisão
 >
 > Tudo o que a gente vai mostrar agora é para a sua família nunca precisar aprender isso do jeito mais difícil.
 >
-> 👉 *Entre agora ao vivo:* [LINK_CPL1]
+> 👉 *Entre agora ao vivo:* https://o.patrimoniobrasil.com.br/cpl1-grupo-05

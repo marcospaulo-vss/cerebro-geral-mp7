@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | Ainda vem o caso de uma família, contado do começo ao fim: como estava, o que perdeu e o que poderia ter sido diferente. |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-grupo-05b |
 | Arte | — |
 | Status | revisão |
 
@@ -24,4 +24,4 @@ status: revisão
 >
 > Ainda vem o caso de uma família, contado do começo ao fim: como estava, o que perdeu e o que poderia ter sido diferente.
 >
-> 👉 *Entre agora ao vivo:* [LINK_CPL1]
+> 👉 *Entre agora ao vivo:* https://o.patrimoniobrasil.com.br/cpl1-grupo-05b

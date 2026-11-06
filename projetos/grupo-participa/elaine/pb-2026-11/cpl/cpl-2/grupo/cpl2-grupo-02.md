@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | sentir o alívio de ver que existe caminho, sem perder o controle do que construiu |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-grupo-02 |
 | Arte | [VÍDEO DO DIA a receber] |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > *Hoje, 19h30 (Brasília):* Como evitar o inventário e proteger o seu patrimônio?
 >
-> 👉 *Assista e ative agora o lembrete:* [LINK_CPL2]
+> 👉 *Assista e ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl2-grupo-02

@@ -17,7 +17,7 @@ status: revisão
 | Template | `pb_2026_11_cpl2_andamento` |
 | Público | toda a base |
 | Por que a pessoa age | Daqui a pouco a calculadora O Número é liberada, e você descobre o número da sua família. Deixe o celular por perto. |
-| Botão / link | [LINK_CPL2] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl2-api-05 |
 | Arte | `pb_cpl2_andamento_esp.jpg` [a gerar] |
 | Status | revisão |
 

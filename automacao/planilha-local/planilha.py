@@ -12,6 +12,7 @@
 #      planilha.py pasta <idPastaPai> "<nome>"            (Drive: cria ou acha a pasta)
 #      planilha.py subir_url <idPasta> "<nome.jpg>" <url> (Drive: sobe o arquivo do link)
 #      planilha.py doc_html <idPasta> "<nome do doc>" <arquivo.html> [--substituir] (Drive: Google Doc a partir do HTML)
+#      planilha.py doc_trocar <idDoc> "<texto>" "<novo>"   (troca no próprio Doc, mantém id e comentários; devolve quantas)
 # Config em ~/.config/planilha/ponte: 1ª linha a URL do app da web, 2ª a chave.
 import json, os, sys, urllib.request
 url, chave = open(os.path.expanduser(os.environ.get("PLANILHA_PONTE", "~/.config/planilha/ponte"))).read().split()[:2]
@@ -27,6 +28,7 @@ if op == "formatar": p["aba"] = sys.argv[3]; p.update(json.loads(sys.argv[4]))
 if op == "lote": p["requests"] = json.loads(sys.argv[3])
 if op == "meta" and len(sys.argv) > 3: p["campos"] = sys.argv[3]
 if op == "valores": p["dados"] = json.loads(sys.argv[3])
+if op == "doc_trocar": p["de"], p["para"] = sys.argv[3], sys.argv[4]
 if op == "copiar_aba": p["origem"], p["aba"], p["nome"] = sys.argv[3], sys.argv[4], sys.argv[5]
 if op == "renomear_aba": p["aba"], p["nome"] = sys.argv[3], sys.argv[4]
 req = urllib.request.Request(url, data=json.dumps(p).encode(), headers={"Content-Type": "application/json"})

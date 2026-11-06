@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-grupo-01 |
 | Arte | `pb_cpl1_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 
@@ -30,4 +30,4 @@ status: revisão
 >
 > Se alguém precisa olhar para isso na sua família, que seja você, e que seja agora.
 >
-> 👉 *Ative agora o lembrete:* [LINK_CPL1]
+> 👉 *Ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl1-grupo-01

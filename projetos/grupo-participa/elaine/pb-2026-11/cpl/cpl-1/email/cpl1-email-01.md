@@ -16,7 +16,7 @@ status: revisão
 | Canal | E-mail |
 | Público | inscritos (listas 667, 668 e 669), sem quem já comprou |
 | Por que a pessoa age | ver o que o inventário tira de quem fica enquanto ainda há tempo de agir |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl1-email-01 |
 | Arte | `pb_cpl1_hoje_esp.jpg` [a gerar] |
 | Status | revisão |
 

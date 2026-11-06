@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | cuidar da família enquanto há tempo de escolher |
-| Botão / link | [LINK_CPL1] |
+| Botão / link | https://o.patrimoniobrasil.com.br/ct-grupo-f2 |
 | Arte | `pb_cont_2_ig.jpg` |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > 📅 9, 10 e 11/11, às 19h30 (horário de Brasília), ao vivo no YouTube.
 >
-> 👉 *Ative agora o lembrete:* [LINK_CPL1]
+> 👉 *Ative agora o lembrete:* https://o.patrimoniobrasil.com.br/ct-grupo-f2

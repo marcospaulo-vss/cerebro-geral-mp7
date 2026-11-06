@@ -16,7 +16,7 @@ status: revisão
 | Canal | Grupo |
 | Público | todos os grupos |
 | Por que a pessoa age | transformar a preocupação em decisão: ver o sistema e o próximo passo para a sua família |
-| Botão / link | [LINK_CPL3] |
+| Botão / link | https://o.patrimoniobrasil.com.br/cpl3-grupo-02 |
 | Arte | [VÍDEO DO DIA a receber] |
 | Status | revisão |
 
@@ -26,4 +26,4 @@ status: revisão
 >
 > *Hoje, 19h30 (Brasília):* A ferramenta que protege o seu patrimônio de vez
 >
-> 👉 *Assista e ative agora o lembrete:* [LINK_CPL3]
+> 👉 *Assista e ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl3-grupo-02
