@@ -5,83 +5,350 @@
  "inicio_ensino": "00:01",
  "fim_ensino": "54:43",
  "fora_do_ensino": [
-  {"ini": "38:16", "fim": "45:30", "tipo": "louvor"},
-  {"ini": "54:43", "fim": "1:05:30", "tipo": "apelo"}
+  {
+   "ini": "38:16",
+   "fim": "45:30",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "54:43",
+   "fim": "1:05:14",
+   "tipo": "apelo"
+  }
  ],
- "texto_base": ["Lucas 18:35-43"],
+ "texto_base": [
+  "Lucas 18:35-43"
+ ],
  "tese": "O sucesso não é sorte, é saber aproveitar as oportunidades: o lugar em que a pessoa se posiciona define o que ela vai viver, e quem sabe o que quer e ouve quem fica chega ao maior milagre, que é contemplar Cristo.",
  "resumo": "Ele abre separando oportunidades comuns, medianas e raras e diz que o sucesso é saber aproveitá-las. Em Lucas 18, tira de Jericó uma lição de posicionamento: o cego estava à beira do caminho, no lugar certo, e por isso soube que Jesus passava. Daí vem o conselho de se ausentar dos lugares onde se é apenas tolerado. Depois mostra que o cego tinha visão, que a visão dá acesso ao futuro antes de ele chegar, e que quem repreende o clamor são os que passam, não os que ficam. Jesus pergunta o que ele quer: saber o que se quer é o primeiro passo. Termina dizendo que o maior milagre é o cego seguir Cristo depois de curado.",
  "movimentos": [
-  {"t": "00:01", "titulo": "Três níveis de oportunidade", "ideia": "Há oportunidades convencionais, que voltam todo dia, medianas, como a Copa do Mundo a cada quatro anos, e raras, que aparecem uma vez e mudam a vida. Muita gente perde por não perceber."},
-  {"t": "03:56", "titulo": "Dois milagres em Jericó", "ideia": "Em Jericó Jesus atinge as duas classes: ao mendigo no chão diz levanta e ao chefe dos publicanos na árvore diz desce. O mesmo amor vale para o pobre e para o rico."},
-  {"t": "09:12", "titulo": "O cego estava no lugar certo", "ideia": "O cego não via ninguém, mas quem passava o via. Ele ouviu falar de Jesus porque estava posicionado. Ele afirma que o lugar importa e que o lugar certo é o que dá espaço para mudar de vida."},
-  {"t": "17:03", "titulo": "Semente, semeador e solo", "ideia": "Na parábola do semeador a semente e o semeador são os mesmos e só o solo muda. Jesus transforma a terra de quem o encontra, mas há solo que não vai ser transformado."},
-  {"t": "19:38", "titulo": "Ausente-se de onde é tolerado", "ideia": "O tempo é o que a pessoa tem de mais precioso. Ele aconselha sair dos lugares onde é tolerada e usa o violinista do metrô para mostrar que a mediocridade não reconhece a excelência."},
-  {"t": "23:39", "titulo": "O cego que tinha visão", "ideia": "Disseram ao cego que passava o Nazareno, mas ele clama pelo Filho de Davi. Estar cego não é não ter visão, e a fé de quem pede de verdade muda o comportamento depois da oração."},
-  {"t": "29:02", "titulo": "A visão dá acesso ao futuro", "ideia": "Com Atos 9, mostra um Saulo cego que vê Ananias entrando antes de ele chegar. Quem acessa o futuro em Deus não vive desesperado pelo que ainda não aconteceu."},
-  {"t": "32:57", "titulo": "Declaração sobre o futuro", "ideia": "Pede que cada um profetize sobre a própria vida, com a banda ao fundo, apoiado em Jeremias: as palavras que se liberam hoje moldam o mundo de amanhã."},
-  {"t": "45:30", "titulo": "Os que passam repreendem", "ideia": "Quem repreende o cego são os que iam passando. A pessoa deve parar de ouvir quem só passa pela sua vida e aprender a ouvir quem fica."},
-  {"t": "48:10", "titulo": "Que queres que te faça?", "ideia": "Jesus pergunta ao cego o que ele quer. Saber o que se quer é o primeiro passo para uma vida com propósito, e um porquê absoluto mantém a pessoa em movimento."},
-  {"t": "52:07", "titulo": "O maior milagre", "ideia": "Em outro evangelho Jesus manda o cego ir, mas ele segue Jesus pelo caminho. A primeira coisa que viu foi Cristo, e quem contempla essa beleza não é feliz em outro lugar."}
+  {
+   "t": "00:01",
+   "titulo": "Três níveis de oportunidade",
+   "ideia": "Há oportunidades convencionais, que voltam todo dia, medianas, como a Copa do Mundo a cada quatro anos, e raras, que aparecem uma vez e mudam a vida. Muita gente perde por não perceber."
+  },
+  {
+   "t": "03:56",
+   "titulo": "Dois milagres em Jericó",
+   "ideia": "Em Jericó Jesus atinge as duas classes: ao mendigo no chão diz levanta e ao chefe dos publicanos na árvore diz desce. O mesmo amor vale para o pobre e para o rico."
+  },
+  {
+   "t": "09:12",
+   "titulo": "O cego estava no lugar certo",
+   "ideia": "O cego não via ninguém, mas quem passava o via. Ele ouviu falar de Jesus porque estava posicionado. Ele afirma que o lugar importa e que o lugar certo é o que dá espaço para mudar de vida."
+  },
+  {
+   "t": "17:03",
+   "titulo": "Semente, semeador e solo",
+   "ideia": "Na parábola do semeador a semente e o semeador são os mesmos e só o solo muda. Jesus transforma a terra de quem o encontra, mas há solo que não vai ser transformado."
+  },
+  {
+   "t": "19:38",
+   "titulo": "Ausente-se de onde é tolerado",
+   "ideia": "O tempo é o que a pessoa tem de mais precioso. Ele aconselha sair dos lugares onde é tolerada e usa o violinista do metrô para mostrar que a mediocridade não reconhece a excelência."
+  },
+  {
+   "t": "23:39",
+   "titulo": "O cego que tinha visão",
+   "ideia": "Disseram ao cego que passava o Nazareno, mas ele clama pelo Filho de Davi. Estar cego não é não ter visão, e a fé de quem pede de verdade muda o comportamento depois da oração."
+  },
+  {
+   "t": "29:02",
+   "titulo": "A visão dá acesso ao futuro",
+   "ideia": "Com Atos 9, mostra um Saulo cego que vê Ananias entrando antes de ele chegar. Quem acessa o futuro em Deus não vive desesperado pelo que ainda não aconteceu."
+  },
+  {
+   "t": "32:57",
+   "titulo": "Declaração sobre o futuro",
+   "ideia": "Pede que cada um profetize sobre a própria vida, com a banda ao fundo, apoiado em Jeremias: as palavras que se liberam hoje moldam o mundo de amanhã."
+  },
+  {
+   "t": "45:30",
+   "titulo": "Os que passam repreendem",
+   "ideia": "Quem repreende o cego são os que iam passando. A pessoa deve parar de ouvir quem só passa pela sua vida e aprender a ouvir quem fica."
+  },
+  {
+   "t": "48:10",
+   "titulo": "Que queres que te faça?",
+   "ideia": "Jesus pergunta ao cego o que ele quer. Saber o que se quer é o primeiro passo para uma vida com propósito, e um porquê absoluto mantém a pessoa em movimento."
+  },
+  {
+   "t": "52:07",
+   "titulo": "O maior milagre",
+   "ideia": "Em outro evangelho Jesus manda o cego ir, mas ele segue Jesus pelo caminho. A primeira coisa que viu foi Cristo, e quem contempla essa beleza não é feliz em outro lugar."
+  }
  ],
- "temas": ["ambientes-e-relacionamentos", "posicionamento", "sonhos-e-visao", "proposito-e-chamado", "fe-e-confianca"],
+ "temas": [
+  "ambientes-e-relacionamentos",
+  "posicionamento",
+  "sonhos-e-visao",
+  "proposito-e-chamado",
+  "fe-e-confianca"
+ ],
  "situacoes": [
-  {"id": "amizades", "t": "13:10", "nota": "Avalie se o lugar onde você está dá espaço para crescer e mudar de vida."},
-  {"id": "orgulho", "t": "13:10", "nota": "Muitas vezes o orgulho faz a pessoa ficar no lugar errado."},
-  {"id": "criticas", "t": "48:10", "nota": "Pare de dar ouvidos a quem só passa e ouça quem fica."},
-  {"id": "sem-direcao", "t": "49:31", "nota": "Saber o que se quer é o primeiro passo para viver com propósito."},
-  {"id": "sem-recursos", "t": "31:37", "nota": "No futuro que Deus tem preparado a pessoa não vive em escassez."},
-  {"id": "ansioso", "t": "31:37", "nota": "Quem acessa o futuro em Deus não fica desesperado, porque sabe o que está preparado."}
+  {
+   "id": "amizades",
+   "t": "13:10",
+   "nota": "Avalie se o lugar onde você está dá espaço para crescer e mudar de vida."
+  },
+  {
+   "id": "orgulho",
+   "t": "13:10",
+   "nota": "Muitas vezes o orgulho faz a pessoa ficar no lugar errado."
+  },
+  {
+   "id": "criticas",
+   "t": "48:10",
+   "nota": "Pare de dar ouvidos a quem só passa e ouça quem fica."
+  },
+  {
+   "id": "sem-direcao",
+   "t": "49:31",
+   "nota": "Saber o que se quer é o primeiro passo para viver com propósito."
+  },
+  {
+   "id": "sem-recursos",
+   "t": "31:37",
+   "nota": "No futuro que Deus tem preparado a pessoa não vive em escassez."
+  },
+  {
+   "id": "ansioso",
+   "t": "31:37",
+   "nota": "Quem acessa o futuro em Deus não fica desesperado, porque sabe o que está preparado."
+  }
  ],
- "personagens": ["Bartimeu", "Zaqueu", "Jesus", "Saulo", "Ananias"],
+ "personagens": [
+  "Bartimeu",
+  "Zaqueu",
+  "Jesus",
+  "Saulo",
+  "Ananias"
+ ],
  "passagens": [
-  {"ref": "Lucas 18:35-43", "t": "03:56", "uso": "Texto-base: o cego de Jericó."},
-  {"ref": "Lucas 19:5", "t": "06:35", "uso": "Zaqueu na árvore e a ordem de Jesus: desce."},
-  {"ref": "Gênesis 1:2", "t": "18:20", "uso": "O Espírito pairava sobre as águas preparando a terra."},
-  {"ref": "Lucas 18:37-38", "t": "23:39", "uso": "Informam o Nazareno e o cego clama pelo Filho de Davi."},
-  {"ref": "Mateus 6:9-10", "t": "26:23", "uso": "O Pai Nosso como pedido de que o céu se manifeste na terra."},
-  {"ref": "2 Coríntios 5:7", "t": "29:02", "uso": "Andamos por fé e não por vista."},
-  {"ref": "Atos 9:10-12", "t": "29:02", "uso": "Saulo cego vê em visão Ananias entrando para orar por ele."},
-  {"ref": "Jeremias 1:5", "t": "32:57", "uso": "Deus escolheu Jeremias antes de ele ser formado, e ele profetizou para si."},
-  {"ref": "Lucas 18:39", "t": "45:30", "uso": "Os que iam passando repreendiam o cego."},
-  {"ref": "Lucas 18:41", "t": "48:10", "uso": "Jesus pergunta o que ele quer que lhe faça."},
-  {"ref": "Lucas 18:42-43", "t": "52:07", "uso": "Vê, a tua fé te salvou, e ele seguia glorificando a Deus."},
-  {"ref": "Marcos 10:52", "t": "52:07", "uso": "O outro evangelista traz Jesus dizendo vai, mas o cego o segue."}
+  {
+   "ref": "Lucas 18:35-43",
+   "t": "03:56",
+   "uso": "Texto-base: o cego de Jericó."
+  },
+  {
+   "ref": "Lucas 19:5",
+   "t": "06:35",
+   "uso": "Zaqueu na árvore e a ordem de Jesus: desce."
+  },
+  {
+   "ref": "Gênesis 1:2",
+   "t": "18:20",
+   "uso": "O Espírito pairava sobre as águas preparando a terra."
+  },
+  {
+   "ref": "Lucas 18:37-38",
+   "t": "23:39",
+   "uso": "Informam o Nazareno e o cego clama pelo Filho de Davi."
+  },
+  {
+   "ref": "Mateus 6:9-10",
+   "t": "26:23",
+   "uso": "O Pai Nosso como pedido de que o céu se manifeste na terra."
+  },
+  {
+   "ref": "2 Coríntios 5:7",
+   "t": "29:02",
+   "uso": "Andamos por fé e não por vista."
+  },
+  {
+   "ref": "Atos 9:10-12",
+   "t": "29:02",
+   "uso": "Saulo cego vê em visão Ananias entrando para orar por ele."
+  },
+  {
+   "ref": "Jeremias 1:5",
+   "t": "32:57",
+   "uso": "Deus escolheu Jeremias antes de ele ser formado, e ele profetizou para si."
+  },
+  {
+   "ref": "Lucas 18:39",
+   "t": "45:30",
+   "uso": "Os que iam passando repreendiam o cego."
+  },
+  {
+   "ref": "Lucas 18:41",
+   "t": "48:10",
+   "uso": "Jesus pergunta o que ele quer que lhe faça."
+  },
+  {
+   "ref": "Lucas 18:42-43",
+   "t": "52:07",
+   "uso": "Vê, a tua fé te salvou, e ele seguia glorificando a Deus."
+  },
+  {
+   "ref": "Marcos 10:52",
+   "t": "52:07",
+   "uso": "O outro evangelista traz Jesus dizendo vai, mas o cego o segue."
+  }
  ],
  "achados": [
-  {"t": "06:35", "ref": "Lucas 19:5", "observacao": "Em Jericó há dois encontros: o mendigo no chão, a quem Jesus diz levanta, e o chefe dos publicanos na árvore, a quem diz desce.", "conclusao": "Quando a graça se manifesta traz alinhamento, e Deus quer salvar todas as classes, não só a de quem não tem nada."},
-  {"t": "09:12", "ref": "Lucas 18:35", "observacao": "O cego estava sentado à beira do caminho. Ele não via ninguém, mas todos que passassem por ali o veriam.", "conclusao": "Ele mudou de vida porque estava no lugar certo. O lugar em que a pessoa está importa e define o que ela vai viver."},
-  {"t": "17:03", "ref": null, "observacao": "Na parábola do semeador a semente e o semeador são os mesmos nos quatro solos, e só em um deles dá certo.", "conclusao": "O problema está na terra. Não adianta carregar boa semente insistindo no solo errado."},
-  {"t": "23:39", "ref": "Lucas 18:37-38", "observacao": "Informam ao cego que passa o Nazareno, mas ele clama por Jesus, Filho de Davi.", "conclusao": "Todos viam a natureza terrena e ele reconheceu a natureza divina. Era um cego que enxergava mais do que todos."},
-  {"t": "29:02", "ref": "Atos 9:10-12", "observacao": "Saulo está cego, e mesmo assim tem uma visão em que vê entrar um homem que vai pôr as mãos sobre ele.", "conclusao": "Estar cego não é não ter visão. Quem tem visão acessa o futuro antes de ele chegar."},
-  {"t": "45:30", "ref": "Lucas 18:39", "observacao": "Quem repreende o cego para que se cale são os que iam passando.", "conclusao": "Quem passa não se importa com a sua dor. A pessoa deve ouvir quem fica."},
-  {"t": "48:10", "ref": "Lucas 18:41", "observacao": "Jesus para e pergunta ao cego: que queres que te faça?", "conclusao": "Saber o que se quer é o primeiro passo. Não saber condiciona a pessoa a aceitar qualquer coisa."},
-  {"t": "52:07", "ref": "Marcos 10:52", "observacao": "O outro evangelista traz Jesus dizendo ao cego vai, mas está escrito que ele seguiu Jesus no caminho.", "conclusao": "O maior milagre não é voltar a enxergar: a primeira coisa que ele viu foi Jesus, e as ambições passageiras não atraem mais do que Cristo."}
+  {
+   "t": "06:35",
+   "ref": "Lucas 19:5",
+   "observacao": "Em Jericó há dois encontros: o mendigo no chão, a quem Jesus diz levanta, e o chefe dos publicanos na árvore, a quem diz desce.",
+   "conclusao": "Quando a graça se manifesta traz alinhamento, e Deus quer salvar todas as classes, não só a de quem não tem nada."
+  },
+  {
+   "t": "09:12",
+   "ref": "Lucas 18:35",
+   "observacao": "O cego estava sentado à beira do caminho. Ele não via ninguém, mas todos que passassem por ali o veriam.",
+   "conclusao": "Ele mudou de vida porque estava no lugar certo. O lugar em que a pessoa está importa e define o que ela vai viver."
+  },
+  {
+   "t": "17:03",
+   "ref": null,
+   "observacao": "Na parábola do semeador a semente e o semeador são os mesmos nos quatro solos, e só em um deles dá certo.",
+   "conclusao": "O problema está na terra. Não adianta carregar boa semente insistindo no solo errado."
+  },
+  {
+   "t": "23:39",
+   "ref": "Lucas 18:37-38",
+   "observacao": "Informam ao cego que passa o Nazareno, mas ele clama por Jesus, Filho de Davi.",
+   "conclusao": "Todos viam a natureza terrena e ele reconheceu a natureza divina. Era um cego que enxergava mais do que todos."
+  },
+  {
+   "t": "29:02",
+   "ref": "Atos 9:10-12",
+   "observacao": "Saulo está cego, e mesmo assim tem uma visão em que vê entrar um homem que vai pôr as mãos sobre ele.",
+   "conclusao": "Estar cego não é não ter visão. Quem tem visão acessa o futuro antes de ele chegar."
+  },
+  {
+   "t": "45:30",
+   "ref": "Lucas 18:39",
+   "observacao": "Quem repreende o cego para que se cale são os que iam passando.",
+   "conclusao": "Quem passa não se importa com a sua dor. A pessoa deve ouvir quem fica."
+  },
+  {
+   "t": "48:10",
+   "ref": "Lucas 18:41",
+   "observacao": "Jesus para e pergunta ao cego: que queres que te faça?",
+   "conclusao": "Saber o que se quer é o primeiro passo. Não saber condiciona a pessoa a aceitar qualquer coisa."
+  },
+  {
+   "t": "52:07",
+   "ref": "Marcos 10:52",
+   "observacao": "O outro evangelista traz Jesus dizendo ao cego vai, mas está escrito que ele seguiu Jesus no caminho.",
+   "conclusao": "O maior milagre não é voltar a enxergar: a primeira coisa que ele viu foi Jesus, e as ambições passageiras não atraem mais do que Cristo."
+  }
  ],
  "frases": [
-  {"t": "02:37", "texto": "Deus abre a porta e quem decide se vai entrar nela ou não é você.", "destaque": false},
-  {"t": "07:53", "texto": "Então, o mesmo amor que Deus tem pela classe de Bartimeu, ele tem pela classe de Zaqueu.", "destaque": false},
-  {"t": "11:51", "texto": "Deus criou lugares antes de criar as pessoas.", "destaque": false},
-  {"t": "11:51", "texto": "O lugar que você está é o que vai definir o que você vai viver.", "destaque": true},
-  {"t": "19:38", "texto": "Se ausente dos lugares que você é tolerado, porque Deus quer te levar para lugares que você vai ser celebrado.", "destaque": true},
-  {"t": "22:22", "texto": "Um ambiente aonde a mediocridade impera nunca vai reconhecer a excelência.", "destaque": true},
-  {"t": "22:22", "texto": "Talvez o seu maior erro é que você tá se diminuindo para se encaixar em lugares que Deus não te quer.", "destaque": false},
-  {"t": "27:44", "texto": "A maior prova de que você não crê em muita coisa que você tá pedindo para Deus fazer é a forma que você se comporta depois que você ora.", "destaque": false},
-  {"t": "27:44", "texto": "E aí você deixa de viver como quem pede, passa a viver como quem já recebeu.", "destaque": false},
-  {"t": "30:18", "texto": "Perceba que as coisas não acontecem aqui primeiro.", "destaque": false},
-  {"t": "30:18", "texto": "Então, perceba que a visão me dá acesso ao futuro antes dele chegar.", "destaque": false},
-  {"t": "48:10", "texto": "Teu erro é que você dá muita atenção para quem só passa.", "destaque": true},
-  {"t": "48:10", "texto": "E Deus está hoje te educando a ouvir quem fica.", "destaque": false},
-  {"t": "49:31", "texto": "Saber o que quer na vida é o primeiro passo para viver uma vida com propósito.", "destaque": true},
-  {"t": "49:31", "texto": "Não saber o que você quer vai te condicionar a aceitar qualquer coisa.", "destaque": false},
-  {"t": "53:25", "texto": "Quem uma vez contemplou a beleza de Cristo não consegue ser feliz em nenhum outro lugar.", "destaque": false}
+  {
+   "t": "02:37",
+   "texto": "Deus abre a porta e quem decide se vai entrar nela ou não é você.",
+   "destaque": false
+  },
+  {
+   "t": "07:53",
+   "texto": "Então, o mesmo amor que Deus tem pela classe de Bartimeu, ele tem pela classe de Zaqueu.",
+   "destaque": false
+  },
+  {
+   "t": "11:51",
+   "texto": "Deus criou lugares antes de criar as pessoas.",
+   "destaque": false
+  },
+  {
+   "t": "11:51",
+   "texto": "O lugar que você está é o que vai definir o que você vai viver.",
+   "destaque": true
+  },
+  {
+   "t": "19:38",
+   "texto": "Se ausente dos lugares que você é tolerado, porque Deus quer te levar para lugares que você vai ser celebrado.",
+   "destaque": true
+  },
+  {
+   "t": "22:22",
+   "texto": "Um ambiente aonde a mediocridade impera nunca vai reconhecer a excelência.",
+   "destaque": true
+  },
+  {
+   "t": "22:22",
+   "texto": "Talvez o seu maior erro é que você tá se diminuindo para se encaixar em lugares que Deus não te quer.",
+   "destaque": false
+  },
+  {
+   "t": "27:44",
+   "texto": "A maior prova de que você não crê em muita coisa que você tá pedindo para Deus fazer é a forma que você se comporta depois que você ora.",
+   "destaque": false
+  },
+  {
+   "t": "27:44",
+   "texto": "E aí você deixa de viver como quem pede, passa a viver como quem já recebeu.",
+   "destaque": false
+  },
+  {
+   "t": "30:18",
+   "texto": "Perceba que as coisas não acontecem aqui primeiro.",
+   "destaque": false
+  },
+  {
+   "t": "30:18",
+   "texto": "Então, perceba que a visão me dá acesso ao futuro antes dele chegar.",
+   "destaque": false
+  },
+  {
+   "t": "48:10",
+   "texto": "Teu erro é que você dá muita atenção para quem só passa.",
+   "destaque": true
+  },
+  {
+   "t": "48:10",
+   "texto": "E Deus está hoje te educando a ouvir quem fica.",
+   "destaque": false
+  },
+  {
+   "t": "49:31",
+   "texto": "Saber o que quer na vida é o primeiro passo para viver uma vida com propósito.",
+   "destaque": true
+  },
+  {
+   "t": "49:31",
+   "texto": "Não saber o que você quer vai te condicionar a aceitar qualquer coisa.",
+   "destaque": false
+  },
+  {
+   "t": "53:25",
+   "texto": "Quem uma vez contemplou a beleza de Cristo não consegue ser feliz em nenhum outro lugar.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "14:27", "tipo": "ilustracao", "titulo": "A cantora que mudou de cidade", "resumo": "Uma cantora da equipe é a mesma pessoa e tem a mesma voz, mas ganhou um novo rumo ao se mudar para o lugar certo. Ele a vê voltar à cidade de origem sendo filmada por todos."},
-  {"t": "15:46", "tipo": "ilustracao", "titulo": "O amigo que mudou de estado", "resumo": "Um amigo, empresário de jogador de futebol, tinha casa e dinheiro num lugar que não era o dele. Mudou de estado para morar em Florianópolis ao entender o poder da ambiência."},
-  {"t": "22:22", "tipo": "ilustracao", "titulo": "O violinista no metrô", "resumo": "Um dos melhores violinistas do mundo tocou disfarçado no metrô de Washington e juntou 30 e poucos dólares. Na véspera tinha lotado um estádio. O ambiente medíocre não reconhece a excelência."},
-  {"t": "31:37", "tipo": "testemunho", "titulo": "Sem desespero para casar", "resumo": "Diz que não vive desesperado para casar porque, no mundo espiritual, já vê filhos e ouve eles pregando. Quem acessa o futuro em Deus não vive ansioso."},
-  {"t": "50:49", "tipo": "analogia", "titulo": "O jovem que quer ficar milionário", "resumo": "Um jovem que põe na cabeça que vai ficar milionário procura caminhos e não se acomoda. Mesmo sem chegar lá, em algum lugar ele chega. É o efeito de um porquê."}
+  {
+   "t": "14:27",
+   "tipo": "ilustracao",
+   "titulo": "A cantora que mudou de cidade",
+   "resumo": "Uma cantora da equipe é a mesma pessoa e tem a mesma voz, mas ganhou um novo rumo ao se mudar para o lugar certo. Ele a vê voltar à cidade de origem sendo filmada por todos."
+  },
+  {
+   "t": "15:46",
+   "tipo": "ilustracao",
+   "titulo": "O amigo que mudou de estado",
+   "resumo": "Um amigo, empresário de jogador de futebol, tinha casa e dinheiro num lugar que não era o dele. Mudou de estado para morar em Florianópolis ao entender o poder da ambiência."
+  },
+  {
+   "t": "22:22",
+   "tipo": "ilustracao",
+   "titulo": "O violinista no metrô",
+   "resumo": "Um dos melhores violinistas do mundo tocou disfarçado no metrô de Washington e juntou 30 e poucos dólares. Na véspera tinha lotado um estádio. O ambiente medíocre não reconhece a excelência."
+  },
+  {
+   "t": "31:37",
+   "tipo": "testemunho",
+   "titulo": "Sem desespero para casar",
+   "resumo": "Diz que não vive desesperado para casar porque, no mundo espiritual, já vê filhos e ouve eles pregando. Quem acessa o futuro em Deus não vive ansioso."
+  },
+  {
+   "t": "50:49",
+   "tipo": "analogia",
+   "titulo": "O jovem que quer ficar milionário",
+   "resumo": "Um jovem que põe na cabeça que vai ficar milionário procura caminhos e não se acomoda. Mesmo sem chegar lá, em algum lugar ele chega. É o efeito de um porquê."
+  }
  ],
  "aplicacoes": [
   "Avaliar se o lugar onde você está tem espaço para crescer e mudar de vida.",
@@ -90,14 +357,45 @@
   "Definir com clareza o que você quer e ter um porquê absoluto.",
   "Orar crendo no que pede e viver como quem já recebeu."
  ],
- "apelo": {"t": "54:43", "tipo": "ministracao", "resumo": "Ministração com palavras sobre pessoas na plateia, seguida de convite a quem quer se firmar e não se perder com o mundo e a quem quer fazer uma aliança com Deus. Anuncia a continuação do culto na segunda seguinte e encerra com oração."},
+ "apelo": {
+  "t": "54:43",
+  "tipo": "ministracao",
+  "resumo": "Ministração com palavras sobre pessoas na plateia, seguida de convite a quem quer se firmar e não se perder com o mundo e a quem quer fazer uma aliança com Deus. Anuncia a continuação do culto na segunda seguinte e encerra com oração."
+ },
  "cuidados": [
-  {"t": "05:16", "tipo": "fato", "nota": "Diz que o texto registra só dois milagres de Jesus em Jericó. O encontro com Zaqueu é uma conversão, não uma cura."},
-  {"t": "07:53", "tipo": "fato", "nota": "Atribui a uma teologia franciscana a ideia de que Deus só quer salvar os pobres. É uma leitura histórica dele, sem fonte citada."},
-  {"t": "19:38", "tipo": "conselho", "nota": "Aconselha se ausentar dos lugares onde se é apenas tolerado. Decisão de sair de emprego, igreja ou casa pede avaliação cuidadosa."},
-  {"t": "22:22", "tipo": "fato", "nota": "Conta que o violinista tocava um violino de 3,5 milhões de dólares e na véspera encheu um estádio em Boston. Os detalhes do episódio de Washington conferem só em parte."},
-  {"t": "30:18", "tipo": "doutrina", "nota": "Diz que as coisas acontecem primeiro no mundo espiritual e que a visão dá acesso ao futuro. É leitura dele de Atos 9."},
-  {"t": "32:57", "tipo": "doutrina", "nota": "Ensina que a pessoa é o maior profeta da própria vida e que as palavras que libera moldam o amanhã. É leitura dele de Jeremias 1."}
+  {
+   "t": "05:16",
+   "tipo": "fato",
+   "nota": "Diz que o texto registra só dois milagres de Jesus em Jericó. O encontro com Zaqueu é uma conversão, não uma cura."
+  },
+  {
+   "t": "07:53",
+   "tipo": "fato",
+   "nota": "Atribui a uma teologia franciscana a ideia de que Deus só quer salvar os pobres. É uma leitura histórica dele, sem fonte citada."
+  },
+  {
+   "t": "19:38",
+   "tipo": "conselho",
+   "nota": "Aconselha se ausentar dos lugares onde se é apenas tolerado. Decisão de sair de emprego, igreja ou casa pede avaliação cuidadosa."
+  },
+  {
+   "t": "22:22",
+   "tipo": "fato",
+   "nota": "Conta que o violinista tocava um violino de 3,5 milhões de dólares e na véspera encheu um estádio em Boston. Os detalhes do episódio de Washington conferem só em parte."
+  },
+  {
+   "t": "30:18",
+   "tipo": "doutrina",
+   "nota": "Diz que as coisas acontecem primeiro no mundo espiritual e que a visão dá acesso ao futuro. É leitura dele de Atos 9."
+  },
+  {
+   "t": "32:57",
+   "tipo": "doutrina",
+   "nota": "Ensina que a pessoa é o maior profeta da própria vida e que as palavras que libera moldam o amanhã. É leitura dele de Jeremias 1."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "Diálogo com outros pastores e cantores sem marcação de voz, nomes distorcidos, louvor de 35:37 a 45:30 e ministração em eco no fim."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Diálogo com outros pastores e cantores sem marcação de voz, nomes distorcidos, louvor de 35:37 a 45:30 e ministração em eco no fim."
+ }
 }

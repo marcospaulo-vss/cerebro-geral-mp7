@@ -5,83 +5,353 @@
  "inicio_ensino": "01:18",
  "fim_ensino": "43:12",
  "fora_do_ensino": [
-  {"ini": "18:39", "fim": "27:22", "tipo": "louvor"},
-  {"ini": "39:11", "fim": "41:50", "tipo": "louvor"},
-  {"ini": "43:12", "fim": "43:54", "tipo": "aviso"}
+  {
+   "ini": "18:39",
+   "fim": "27:22",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "39:11",
+   "fim": "41:50",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "43:12",
+   "fim": "43:12",
+   "tipo": "aviso"
+  }
  ],
- "texto_base": ["Gênesis 1:1"],
+ "texto_base": [
+  "Gênesis 1:1"
+ ],
  "tese": "Tudo que se canta se manifesta, e quem é desprezado não deve ser medido pelo que se vê: criar é poder exclusivo de Deus, que do nada faz tudo, e tudo que ele faz começa nos céus e desce à terra.",
  "resumo": "Ele começa pela Bíblia e pelo Gênesis, que chama de gabarito de tudo, e passa pelo Éden, pela árvore da vida e por Ezequiel 28 para falar de Lúcifer como um ser criado com som dentro de si. Daí tira que toda música carrega uma frequência e que o que se canta se manifesta. Depois de um longo louvor, volta ao Gênesis 1:1: criar é poder só de Deus, o homem apenas forma, e por isso não se deve desprezar o nada. Fecha mostrando que Deus começa tudo nos céus, do véu rasgado de alto a baixo aos três céus de Paulo, e que só Jesus leva ao terceiro.",
  "movimentos": [
-  {"t": "01:18", "titulo": "A Bíblia e o Gênesis", "ideia": "A Bíblia é a regra de fé. O Gênesis é o primeiro livro, mas não o mais antigo, e é o gabarito de tudo: o nome vem de Bereshit, no princípio."},
-  {"t": "05:16", "titulo": "No Éden, não do Éden", "ideia": "O texto diz que Deus plantou um jardim no Éden. Para ele, o Éden é um lugar de plenitude que não é daqui."},
-  {"t": "06:35", "titulo": "A árvore da vida", "ideia": "Deus expulsou o homem para que, caído, não comesse da árvore da vida e vivesse eternamente. Até no que priva, Deus revela amor."},
-  {"t": "09:12", "titulo": "O Éden nunca foi daqui", "ideia": "A árvore da vida que estava no Éden reaparece no paraíso de Deus, em Apocalipse. Por isso o Éden nunca foi daqui."},
-  {"t": "10:30", "titulo": "Lúcifer e o som", "ideia": "Lendo Ezequiel 28 com duplo sentido, ele diz que tambores e pífaros foram colocados em Lúcifer na criação: o diabo sabe o poder da música."},
-  {"t": "13:12", "titulo": "Tudo que você canta se manifesta", "ideia": "Música carrega frequência e atinge as emoções. Com exemplos do treino, da loja e das letras, ele afirma que o que se canta se atrai."},
-  {"t": "27:22", "titulo": "No princípio, Deus criou", "ideia": "Se é o princípio, nada havia antes de Deus. Criar, bara, é poder exclusivo dele."},
-  {"t": "30:00", "titulo": "Formar não é criar", "ideia": "O marceneiro forma a mesa a partir da madeira. Deus formou o homem do pó, mas criou o mundo do nada. Por isso: nunca despreze um nada."},
-  {"t": "33:58", "titulo": "Deus começa tudo nos céus", "ideia": "O texto diz os céus e a terra, nessa ordem. O tabernáculo na terra era cópia do celestial, e a vontade de Deus deve ser feita na terra como nos céus."},
-  {"t": "35:15", "titulo": "O véu rasgado de cima para baixo", "ideia": "O véu se rasgou de alto a baixo porque a salvação é obra de Deus para o homem. Religião é subir a escada, evangelho é Jesus descendo."},
-  {"t": "36:35", "titulo": "Os três céus", "ideia": "Com Paulo, ele distingue o céu atmosférico, o astronômico e o do trono de Deus, ao qual só Jesus dá acesso."}
+  {
+   "t": "01:18",
+   "titulo": "A Bíblia e o Gênesis",
+   "ideia": "A Bíblia é a regra de fé. O Gênesis é o primeiro livro, mas não o mais antigo, e é o gabarito de tudo: o nome vem de Bereshit, no princípio."
+  },
+  {
+   "t": "05:16",
+   "titulo": "No Éden, não do Éden",
+   "ideia": "O texto diz que Deus plantou um jardim no Éden. Para ele, o Éden é um lugar de plenitude que não é daqui."
+  },
+  {
+   "t": "06:35",
+   "titulo": "A árvore da vida",
+   "ideia": "Deus expulsou o homem para que, caído, não comesse da árvore da vida e vivesse eternamente. Até no que priva, Deus revela amor."
+  },
+  {
+   "t": "09:12",
+   "titulo": "O Éden nunca foi daqui",
+   "ideia": "A árvore da vida que estava no Éden reaparece no paraíso de Deus, em Apocalipse. Por isso o Éden nunca foi daqui."
+  },
+  {
+   "t": "10:30",
+   "titulo": "Lúcifer e o som",
+   "ideia": "Lendo Ezequiel 28 com duplo sentido, ele diz que tambores e pífaros foram colocados em Lúcifer na criação: o diabo sabe o poder da música."
+  },
+  {
+   "t": "13:12",
+   "titulo": "Tudo que você canta se manifesta",
+   "ideia": "Música carrega frequência e atinge as emoções. Com exemplos do treino, da loja e das letras, ele afirma que o que se canta se atrai."
+  },
+  {
+   "t": "27:22",
+   "titulo": "No princípio, Deus criou",
+   "ideia": "Se é o princípio, nada havia antes de Deus. Criar, bara, é poder exclusivo dele."
+  },
+  {
+   "t": "30:00",
+   "titulo": "Formar não é criar",
+   "ideia": "O marceneiro forma a mesa a partir da madeira. Deus formou o homem do pó, mas criou o mundo do nada. Por isso: nunca despreze um nada."
+  },
+  {
+   "t": "33:58",
+   "titulo": "Deus começa tudo nos céus",
+   "ideia": "O texto diz os céus e a terra, nessa ordem. O tabernáculo na terra era cópia do celestial, e a vontade de Deus deve ser feita na terra como nos céus."
+  },
+  {
+   "t": "35:15",
+   "titulo": "O véu rasgado de cima para baixo",
+   "ideia": "O véu se rasgou de alto a baixo porque a salvação é obra de Deus para o homem. Religião é subir a escada, evangelho é Jesus descendo."
+  },
+  {
+   "t": "36:35",
+   "titulo": "Os três céus",
+   "ideia": "Com Paulo, ele distingue o céu atmosférico, o astronômico e o do trono de Deus, ao qual só Jesus dá acesso."
+  }
  ],
- "temas": ["adoracao-e-louvor", "carater-de-deus", "milagres-e-sobrenatural", "cruz-e-salvacao", "mente-e-coracao"],
+ "temas": [
+  "adoracao-e-louvor",
+  "carater-de-deus",
+  "milagres-e-sobrenatural",
+  "cruz-e-salvacao",
+  "mente-e-coracao"
+ ],
  "situacoes": [
-  {"id": "sem-valor", "t": "32:38", "nota": "Quem olha para você e te menospreza não tem noção do que Deus pode fazer na tua história."},
-  {"id": "sem-recursos", "t": "31:17", "nota": "Do nada Deus pode fazer tudo: não despreze o nada."},
-  {"id": "comecando", "t": "32:38", "nota": "Ninguém imaginava Davi rei nem José governador, e Deus fez de quem era visto como nada."}
+  {
+   "id": "sem-valor",
+   "t": "32:38",
+   "nota": "Quem olha para você e te menospreza não tem noção do que Deus pode fazer na tua história."
+  },
+  {
+   "id": "sem-recursos",
+   "t": "31:17",
+   "nota": "Do nada Deus pode fazer tudo: não despreze o nada."
+  },
+  {
+   "id": "comecando",
+   "t": "32:38",
+   "nota": "Ninguém imaginava Davi rei nem José governador, e Deus fez de quem era visto como nada."
+  }
  ],
- "personagens": ["Adão", "Lúcifer", "Moisés", "Paulo", "Davi", "José", "Jesus"],
+ "personagens": [
+  "Adão",
+  "Lúcifer",
+  "Moisés",
+  "Paulo",
+  "Davi",
+  "José",
+  "Jesus"
+ ],
  "passagens": [
-  {"ref": "Gênesis 2:8", "t": "05:16", "uso": "Deus plantou um jardim no Éden, não do Éden."},
-  {"ref": "Gênesis 3:22", "t": "06:35", "uso": "Deus impede o homem caído de comer da árvore da vida."},
-  {"ref": "Apocalipse 2:7", "t": "07:52", "uso": "A árvore da vida aparece no paraíso de Deus."},
-  {"ref": "Ezequiel 28:13-14", "t": "10:30", "uso": "Profecia ao rei de Tiro com duplo sentido, lida como Lúcifer."},
-  {"ref": "Salmos 22:3", "t": "22:51", "uso": "Deus habita entre os louvores."},
-  {"ref": "Gênesis 1:1", "t": "27:22", "uso": "Texto-base: no princípio criou Deus os céus e a terra."},
-  {"ref": "Gênesis 2:7", "t": "30:00", "uso": "Deus formou o homem do pó da terra, sem criar."},
-  {"ref": "Mateus 6:10", "t": "33:58", "uso": "Seja feita a tua vontade na terra como nos céus."},
-  {"ref": "Hebreus 8:5", "t": "33:58", "uso": "O tabernáculo de Moisés era cópia do original no céu."},
-  {"ref": "Salmos 139:16", "t": "33:58", "uso": "Os dias foram escritos no livro de Deus antes de existirem."},
-  {"ref": "João 19:30", "t": "33:58", "uso": "Tetelestai: está consumado."},
-  {"ref": "Mateus 27:51", "t": "35:15", "uso": "O véu do templo se rasgou de alto a baixo."},
-  {"ref": "2 Coríntios 12:2", "t": "35:15", "uso": "Paulo foi arrebatado ao terceiro céu."},
-  {"ref": "João 14:6", "t": "37:54", "uso": "Jesus é o único caminho ao Pai."}
+  {
+   "ref": "Gênesis 2:8",
+   "t": "05:16",
+   "uso": "Deus plantou um jardim no Éden, não do Éden."
+  },
+  {
+   "ref": "Gênesis 3:22",
+   "t": "06:35",
+   "uso": "Deus impede o homem caído de comer da árvore da vida."
+  },
+  {
+   "ref": "Apocalipse 2:7",
+   "t": "07:52",
+   "uso": "A árvore da vida aparece no paraíso de Deus."
+  },
+  {
+   "ref": "Ezequiel 28:13-14",
+   "t": "10:30",
+   "uso": "Profecia ao rei de Tiro com duplo sentido, lida como Lúcifer."
+  },
+  {
+   "ref": "Salmos 22:3",
+   "t": "22:51",
+   "uso": "Deus habita entre os louvores."
+  },
+  {
+   "ref": "Gênesis 1:1",
+   "t": "27:22",
+   "uso": "Texto-base: no princípio criou Deus os céus e a terra."
+  },
+  {
+   "ref": "Gênesis 2:7",
+   "t": "30:00",
+   "uso": "Deus formou o homem do pó da terra, sem criar."
+  },
+  {
+   "ref": "Mateus 6:10",
+   "t": "33:58",
+   "uso": "Seja feita a tua vontade na terra como nos céus."
+  },
+  {
+   "ref": "Hebreus 8:5",
+   "t": "33:58",
+   "uso": "O tabernáculo de Moisés era cópia do original no céu."
+  },
+  {
+   "ref": "Salmos 139:16",
+   "t": "33:58",
+   "uso": "Os dias foram escritos no livro de Deus antes de existirem."
+  },
+  {
+   "ref": "João 19:30",
+   "t": "33:58",
+   "uso": "Tetelestai: está consumado."
+  },
+  {
+   "ref": "Mateus 27:51",
+   "t": "35:15",
+   "uso": "O véu do templo se rasgou de alto a baixo."
+  },
+  {
+   "ref": "2 Coríntios 12:2",
+   "t": "35:15",
+   "uso": "Paulo foi arrebatado ao terceiro céu."
+  },
+  {
+   "ref": "João 14:6",
+   "t": "37:54",
+   "uso": "Jesus é o único caminho ao Pai."
+  }
  ],
  "achados": [
-  {"t": "05:16", "ref": "Gênesis 2:8", "observacao": "O texto diz que Deus plantou um jardim no Éden, não um jardim do Éden.", "conclusao": "O Éden é um lugar de plenitude e não é daqui."},
-  {"t": "07:52", "ref": "Gênesis 3:22", "observacao": "Deus expulsa o homem para que, caído, não coma da árvore da vida e viva eternamente.", "conclusao": "Se comesse, a queda seria eterna. Até naquilo que Deus priva, ele revela o seu amor."},
-  {"t": "09:12", "ref": "Apocalipse 2:7", "observacao": "A árvore da vida que estava na casa de Adão, no Éden, aparece agora no paraíso de Deus.", "conclusao": "O Éden nunca foi daqui."},
-  {"t": "10:30", "ref": "Ezequiel 28:13", "observacao": "A profecia dirigida ao rei de Tiro fala de quem esteve no Éden e de tambores e pífaros dentro dele no dia em que foi criado.", "conclusao": "Ele lê aí Lúcifer, criado com o som dentro de si, e diz que por isso o diabo sabe o poder da música."},
-  {"t": "30:00", "ref": "Gênesis 2:7", "observacao": "O texto diz que Deus formou o homem do pó da terra, não que o criou.", "conclusao": "Quem usa matéria pronta forma. Só Deus chama à existência o que não existe, então não se deve desprezar o nada."},
-  {"t": "33:58", "ref": "Gênesis 1:1", "observacao": "O versículo diz os céus e a terra, nessa ordem.", "conclusao": "Deus não começa nada aqui embaixo: tudo que ele faz começa nos céus, e o tabernáculo terreno era cópia do celestial."},
-  {"t": "35:15", "ref": "Mateus 27:51", "observacao": "O véu do templo se rasgou de alto a baixo e não de baixo para cima.", "conclusao": "A salvação é obra de Deus para o homem. Não se é salvo pela oração ou pelo jejum, mas pelo céu."},
-  {"t": "36:35", "ref": "2 Coríntios 12:2", "observacao": "Paulo fala de um terceiro céu, e o Gênesis fala dos céus no plural.", "conclusao": "Existem três céus: o atmosférico, o astronômico e o do trono de Deus, e só Jesus é o caminho até o terceiro."}
+  {
+   "t": "05:16",
+   "ref": "Gênesis 2:8",
+   "observacao": "O texto diz que Deus plantou um jardim no Éden, não um jardim do Éden.",
+   "conclusao": "O Éden é um lugar de plenitude e não é daqui."
+  },
+  {
+   "t": "07:52",
+   "ref": "Gênesis 3:22",
+   "observacao": "Deus expulsa o homem para que, caído, não coma da árvore da vida e viva eternamente.",
+   "conclusao": "Se comesse, a queda seria eterna. Até naquilo que Deus priva, ele revela o seu amor."
+  },
+  {
+   "t": "09:12",
+   "ref": "Apocalipse 2:7",
+   "observacao": "A árvore da vida que estava na casa de Adão, no Éden, aparece agora no paraíso de Deus.",
+   "conclusao": "O Éden nunca foi daqui."
+  },
+  {
+   "t": "10:30",
+   "ref": "Ezequiel 28:13",
+   "observacao": "A profecia dirigida ao rei de Tiro fala de quem esteve no Éden e de tambores e pífaros dentro dele no dia em que foi criado.",
+   "conclusao": "Ele lê aí Lúcifer, criado com o som dentro de si, e diz que por isso o diabo sabe o poder da música."
+  },
+  {
+   "t": "30:00",
+   "ref": "Gênesis 2:7",
+   "observacao": "O texto diz que Deus formou o homem do pó da terra, não que o criou.",
+   "conclusao": "Quem usa matéria pronta forma. Só Deus chama à existência o que não existe, então não se deve desprezar o nada."
+  },
+  {
+   "t": "33:58",
+   "ref": "Gênesis 1:1",
+   "observacao": "O versículo diz os céus e a terra, nessa ordem.",
+   "conclusao": "Deus não começa nada aqui embaixo: tudo que ele faz começa nos céus, e o tabernáculo terreno era cópia do celestial."
+  },
+  {
+   "t": "35:15",
+   "ref": "Mateus 27:51",
+   "observacao": "O véu do templo se rasgou de alto a baixo e não de baixo para cima.",
+   "conclusao": "A salvação é obra de Deus para o homem. Não se é salvo pela oração ou pelo jejum, mas pelo céu."
+  },
+  {
+   "t": "36:35",
+   "ref": "2 Coríntios 12:2",
+   "observacao": "Paulo fala de um terceiro céu, e o Gênesis fala dos céus no plural.",
+   "conclusao": "Existem três céus: o atmosférico, o astronômico e o do trono de Deus, e só Jesus é o caminho até o terceiro."
+  }
  ],
  "frases": [
-  {"t": "07:52", "texto": "Até naquilo que Deus nos priva, Deus revela o seu amor.", "destaque": false},
-  {"t": "13:12", "texto": "Toda música carrega uma frequência.", "destaque": true},
-  {"t": "13:12", "texto": "Quando o diabo quer corromper uma nação, o diabo corrompe a música dessa nação.", "destaque": false},
-  {"t": "13:12", "texto": "Tudo que você canta se manifesta.", "destaque": true},
-  {"t": "14:31", "texto": "Tudo que você canta, você atrai.", "destaque": false},
-  {"t": "28:39", "texto": "Deus vem antes do começo.", "destaque": false},
-  {"t": "28:39", "texto": "Criar é um poder exclusivo de Deus.", "destaque": false},
-  {"t": "30:00", "texto": "O homem forma, Deus cria.", "destaque": false},
-  {"t": "31:17", "texto": "Só Deus tem o poder de chamar a existência aquilo que não existe.", "destaque": false},
-  {"t": "31:17", "texto": "Nunca despreze um nada.", "destaque": true},
-  {"t": "32:38", "texto": "Quem olha para você hoje e te menospreza não tem noção do que Deus pode fazer na tua história.", "destaque": true},
-  {"t": "33:58", "texto": "Deus não começa nada aqui.", "destaque": false},
-  {"t": "35:15", "texto": "Salvação não é uma obra do homem para Deus. A salvação é uma obra de Deus para o homem.", "destaque": false},
-  {"t": "35:15", "texto": "Religião é o homem tentando construir uma escada da terra para encontrar Deus no céu. Evangelho é Jesus descendo do céu para salvar o homem na terra.", "destaque": false},
-  {"t": "35:15", "texto": "Você não foi salvo pelo que você fez, pela sua oração, pelo seu jejum. Você foi salvo pelo céu.", "destaque": false}
+  {
+   "t": "07:52",
+   "texto": "Até naquilo que Deus nos priva, Deus revela o seu amor.",
+   "destaque": false
+  },
+  {
+   "t": "13:12",
+   "texto": "Toda música carrega uma frequência.",
+   "destaque": true
+  },
+  {
+   "t": "13:12",
+   "texto": "Quando o diabo quer corromper uma nação, o diabo corrompe a música dessa nação.",
+   "destaque": false
+  },
+  {
+   "t": "13:12",
+   "texto": "Tudo que você canta se manifesta.",
+   "destaque": true
+  },
+  {
+   "t": "14:31",
+   "texto": "Tudo que você canta, você atrai.",
+   "destaque": false
+  },
+  {
+   "t": "28:39",
+   "texto": "Deus vem antes do começo.",
+   "destaque": false
+  },
+  {
+   "t": "28:39",
+   "texto": "Criar é um poder exclusivo de Deus.",
+   "destaque": false
+  },
+  {
+   "t": "30:00",
+   "texto": "O homem forma, Deus cria.",
+   "destaque": false
+  },
+  {
+   "t": "31:17",
+   "texto": "Só Deus tem o poder de chamar a existência aquilo que não existe.",
+   "destaque": false
+  },
+  {
+   "t": "31:17",
+   "texto": "Nunca despreze um nada.",
+   "destaque": true
+  },
+  {
+   "t": "32:38",
+   "texto": "Quem olha para você hoje e te menospreza não tem noção do que Deus pode fazer na tua história.",
+   "destaque": true
+  },
+  {
+   "t": "33:58",
+   "texto": "Deus não começa nada aqui.",
+   "destaque": false
+  },
+  {
+   "t": "35:15",
+   "texto": "Salvação não é uma obra do homem para Deus. A salvação é uma obra de Deus para o homem.",
+   "destaque": false
+  },
+  {
+   "t": "35:15",
+   "texto": "Religião é o homem tentando construir uma escada da terra para encontrar Deus no céu. Evangelho é Jesus descendo do céu para salvar o homem na terra.",
+   "destaque": false
+  },
+  {
+   "t": "35:15",
+   "texto": "Você não foi salvo pelo que você fez, pela sua oração, pelo seu jejum. Você foi salvo pelo céu.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "14:31", "tipo": "ilustracao", "titulo": "Beethoven nas indústrias", "resumo": "Diz que na Europa colocavam o som de Beethoven nas fábricas e os trabalhadores produziam mais do que sem música."},
-  {"t": "14:31", "tipo": "analogia", "titulo": "A música no treino", "resumo": "Quem treina com música do seu gosto corre mais do que sem ela, porque a música produz dopamina: o que se ouve tem frequência."},
-  {"t": "15:53", "tipo": "humor", "titulo": "A música da loja chique", "resumo": "A música elegante da loja não está lá à toa: faz o cliente entrar na frequência e esquecer a fatura quando a esposa pede a bolsa."},
-  {"t": "15:53", "tipo": "analogia", "titulo": "Sofrência e revolta", "resumo": "Quem ouve música de traição relembra a dor, e quem ouve letras de revolta social fica revoltado: a pessoa canta e atrai aquela frequência."},
-  {"t": "30:00", "tipo": "analogia", "titulo": "O marceneiro e a mesa", "resumo": "O marceneiro não cria a mesa, forma a partir da madeira, que também daria uma bateria ou uma baqueta. Quem usa matéria pronta só dá forma."},
-  {"t": "36:35", "tipo": "analogia", "titulo": "Companhias aéreas, NASA e o terceiro céu", "resumo": "Qualquer companhia aérea leva ao primeiro céu, só a NASA e os bilionários chegam ao segundo, e ao terceiro só Jesus leva."}
+  {
+   "t": "14:31",
+   "tipo": "ilustracao",
+   "titulo": "Beethoven nas indústrias",
+   "resumo": "Diz que na Europa colocavam o som de Beethoven nas fábricas e os trabalhadores produziam mais do que sem música."
+  },
+  {
+   "t": "14:31",
+   "tipo": "analogia",
+   "titulo": "A música no treino",
+   "resumo": "Quem treina com música do seu gosto corre mais do que sem ela, porque a música produz dopamina: o que se ouve tem frequência."
+  },
+  {
+   "t": "15:53",
+   "tipo": "humor",
+   "titulo": "A música da loja chique",
+   "resumo": "A música elegante da loja não está lá à toa: faz o cliente entrar na frequência e esquecer a fatura quando a esposa pede a bolsa."
+  },
+  {
+   "t": "15:53",
+   "tipo": "analogia",
+   "titulo": "Sofrência e revolta",
+   "resumo": "Quem ouve música de traição relembra a dor, e quem ouve letras de revolta social fica revoltado: a pessoa canta e atrai aquela frequência."
+  },
+  {
+   "t": "30:00",
+   "tipo": "analogia",
+   "titulo": "O marceneiro e a mesa",
+   "resumo": "O marceneiro não cria a mesa, forma a partir da madeira, que também daria uma bateria ou uma baqueta. Quem usa matéria pronta só dá forma."
+  },
+  {
+   "t": "36:35",
+   "tipo": "analogia",
+   "titulo": "Companhias aéreas, NASA e o terceiro céu",
+   "resumo": "Qualquer companhia aérea leva ao primeiro céu, só a NASA e os bilionários chegam ao segundo, e ao terceiro só Jesus leva."
+  }
  ],
  "aplicacoes": [
   "Não desprezar o que parece pequeno ou nada, em si mesmo ou nos outros.",
@@ -90,13 +360,40 @@
   "Lembrar que a salvação vem de cima e não de obras para alcançar Deus.",
   "Viver na terra um reflexo do que Deus faz nos céus."
  ],
- "apelo": {"t": "43:12", "tipo": "convite", "resumo": "Convida quem veio pela primeira vez a ir às primeiras poltronas depois do culto para conhecer a visão da igreja e a voltar na terça seguinte para ouvir o fim da pregação."},
+ "apelo": {
+  "t": "43:12",
+  "tipo": "convite",
+  "resumo": "Convida quem veio pela primeira vez a ir às primeiras poltronas depois do culto para conhecer a visão da igreja e a voltar na terça seguinte para ouvir o fim da pregação."
+ },
  "cuidados": [
-  {"t": "02:38", "tipo": "fato", "nota": "Diz que Jó é provavelmente o livro mais antigo da Bíblia em data de registro. É hipótese dele, muito debatida."},
-  {"t": "10:30", "tipo": "doutrina", "nota": "Lê Ezequiel 28 como referência a Lúcifer, com tambores e pífaros como o som dentro dele. Outros leem como oráculo ao rei de Tiro, e a ideia de um Lúcifer líder de louvor é contestada."},
-  {"t": "14:31", "tipo": "fato", "nota": "Diz que é comprovado cientificamente que o som de Beethoven aumentava a produção nas indústrias da Europa. Conferir antes de citar."},
-  {"t": "13:12", "tipo": "doutrina", "nota": "Afirma que tudo que se canta se manifesta e se atrai. É leitura dele da relação entre música, frequência e vida, sem texto bíblico que a sustente."},
-  {"t": "30:00", "tipo": "original", "nota": "Afirma que bara, criar, é poder exclusivo de Deus e que formar é outra palavra em hebraico. Conferir no original antes de citar."}
+  {
+   "t": "02:38",
+   "tipo": "fato",
+   "nota": "Diz que Jó é provavelmente o livro mais antigo da Bíblia em data de registro. É hipótese dele, muito debatida."
+  },
+  {
+   "t": "10:30",
+   "tipo": "doutrina",
+   "nota": "Lê Ezequiel 28 como referência a Lúcifer, com tambores e pífaros como o som dentro dele. Outros leem como oráculo ao rei de Tiro, e a ideia de um Lúcifer líder de louvor é contestada."
+  },
+  {
+   "t": "14:31",
+   "tipo": "fato",
+   "nota": "Diz que é comprovado cientificamente que o som de Beethoven aumentava a produção nas indústrias da Europa. Conferir antes de citar."
+  },
+  {
+   "t": "13:12",
+   "tipo": "doutrina",
+   "nota": "Afirma que tudo que se canta se manifesta e se atrai. É leitura dele da relação entre música, frequência e vida, sem texto bíblico que a sustente."
+  },
+  {
+   "t": "30:00",
+   "tipo": "original",
+   "nota": "Afirma que bara, criar, é poder exclusivo de Deus e que formar é outra palavra em hebraico. Conferir no original antes de citar."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "Há longos blocos de louvor com a fala dele misturada, nomes trocados pela legenda e muitas respostas da plateia dentro do texto."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Há longos blocos de louvor com a fala dele misturada, nomes trocados pela legenda e muitas respostas da plateia dentro do texto."
+ }
 }

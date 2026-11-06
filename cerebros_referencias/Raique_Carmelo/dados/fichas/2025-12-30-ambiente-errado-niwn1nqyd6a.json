@@ -5,82 +5,345 @@
  "inicio_ensino": "00:02",
  "fim_ensino": "56:06",
  "fora_do_ensino": [
-  {"ini": "36:02", "fim": "40:13", "tipo": "louvor"},
-  {"ini": "56:06", "fim": "1:00:09", "tipo": "louvor"},
-  {"ini": "1:00:09", "fim": "1:03:00", "tipo": "apelo"}
+  {
+   "ini": "36:02",
+   "fim": "40:13",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "56:06",
+   "fim": "1:00:09",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "1:00:09",
+   "fim": "1:02:47",
+   "tipo": "apelo"
+  }
  ],
- "texto_base": ["Lucas 18:35-42"],
+ "texto_base": [
+  "Lucas 18:35-42"
+ ],
  "tese": "O lugar importa: Bartimeu encontrou Jesus porque estava bem posicionado, e quem tem visão, e não só vista, sabe o que quer, reconhece quem Jesus é e, depois de vê-lo, escolhe segui-lo.",
  "resumo": "Parte da oportunidade e de Bartimeu, o cego de Jericó, para dizer que o lugar importa: ele encontrou Jesus porque estava à beira do caminho. Com o semeador e o violinista no metrô, mostra que o mesmo dom rende diferente conforme o ambiente, e que é preciso estar onde se é celebrado e não tolerado. Em seguida distingue vista de visão: Bartimeu chama Jesus de Filho de Davi, e Saulo vê em visão a cura antes de ela acontecer. Quem tem visão profetiza sobre a própria vida, dá ouvido a quem fica e sabe o que quer, como Adão ao rejeitar o que não combina. Termina em Marcos 10:52, em que quem vê Jesus o segue.",
  "movimentos": [
-  {"t": "00:02", "titulo": "A vida é feita de oportunidades", "ideia": "Há coisas que não voltam: a flecha lançada, a palavra pronunciada e a oportunidade perdida. Deus abre as portas, mas a pessoa decide entrar. Apresenta Bartimeu, que aproveitou uma grande oportunidade."},
-  {"t": "02:39", "titulo": "Dois milagres em Jericó", "ideia": "Em Jericó ficam registrados o milagre de um mendigo e o de Zaqueu, chefe dos publicanos. Para um Jesus diz levanta, para o outro desce: onde a graça se manifesta, ela traz alinhamento."},
-  {"t": "07:53", "titulo": "O lugar importa", "ideia": "Bartimeu estava à beira do caminho: não via ninguém, mas todos teriam que vê-lo. Estar bem posicionado deu a ele o encontro com Jesus, e antes de criar pessoas Deus criou lugares."},
-  {"t": "11:48", "titulo": "O semeador e o solo", "ideia": "O semeador e a semente eram os mesmos, mas só a terra boa produziu. Em lugar errado a pessoa pensa que não é boa, quando o problema é o ambiente. Para 2026, Deus planta em lugares que combinam com o propósito."},
-  {"t": "20:04", "titulo": "O violinista no metrô", "ideia": "Um dos melhores violinistas do mundo, com um violino de milhões, ganhou poucos dólares no metrô. Há lugares onde a mediocridade é tão grande que a excelência não é valorizada."},
-  {"t": "22:42", "titulo": "Vista e visão", "ideia": "Disseram a Bartimeu que o Nazareno passava, mas ele clama Filho de Davi. Todos viam a natureza terrena de Jesus, ele viu a divina. Tem gente que tem vista, mas não tem visão."},
-  {"t": "28:01", "titulo": "A visão visita o futuro", "ideia": "Com Atos 9, mostra que Saulo, cego, viu em visão Ananias curá-lo antes de Ananias chegar. Tudo acontece primeiro no plano espiritual, e quem tem visão age no presente conforme o futuro que Deus reservou."},
-  {"t": "40:13", "titulo": "Como imagina na alma", "ideia": "Com Provérbios 23:7, diz que a imagem que a pessoa tem de si define o futuro. Bartimeu, mesmo cego, criou uma imagem de quem Jesus é."},
-  {"t": "42:58", "titulo": "Dar ouvido a quem fica", "ideia": "Quem mandou Bartimeu calar eram os que iam passando. Quem passa não tem empatia com a dor, e a pessoa deve dar ouvido a quem fica."},
-  {"t": "44:21", "titulo": "Saber o que se quer", "ideia": "Jesus pergunta o que ele quer e ele responde sem rodeio. Saber o que quer é metade do caminho. Com Adão, mostra que reconhecer o que não combina prepara para receber o que Deus preparou."},
-  {"t": "54:47", "titulo": "Quem vê Jesus o segue", "ideia": "Em Marcos 10:52 Jesus diz vai, e Bartimeu seguiu Jesus pelo caminho. Não tem como ver Jesus e não desejar caminhar com ele."}
+  {
+   "t": "00:02",
+   "titulo": "A vida é feita de oportunidades",
+   "ideia": "Há coisas que não voltam: a flecha lançada, a palavra pronunciada e a oportunidade perdida. Deus abre as portas, mas a pessoa decide entrar. Apresenta Bartimeu, que aproveitou uma grande oportunidade."
+  },
+  {
+   "t": "02:39",
+   "titulo": "Dois milagres em Jericó",
+   "ideia": "Em Jericó ficam registrados o milagre de um mendigo e o de Zaqueu, chefe dos publicanos. Para um Jesus diz levanta, para o outro desce: onde a graça se manifesta, ela traz alinhamento."
+  },
+  {
+   "t": "07:53",
+   "titulo": "O lugar importa",
+   "ideia": "Bartimeu estava à beira do caminho: não via ninguém, mas todos teriam que vê-lo. Estar bem posicionado deu a ele o encontro com Jesus, e antes de criar pessoas Deus criou lugares."
+  },
+  {
+   "t": "11:48",
+   "titulo": "O semeador e o solo",
+   "ideia": "O semeador e a semente eram os mesmos, mas só a terra boa produziu. Em lugar errado a pessoa pensa que não é boa, quando o problema é o ambiente. Para 2026, Deus planta em lugares que combinam com o propósito."
+  },
+  {
+   "t": "20:04",
+   "titulo": "O violinista no metrô",
+   "ideia": "Um dos melhores violinistas do mundo, com um violino de milhões, ganhou poucos dólares no metrô. Há lugares onde a mediocridade é tão grande que a excelência não é valorizada."
+  },
+  {
+   "t": "22:42",
+   "titulo": "Vista e visão",
+   "ideia": "Disseram a Bartimeu que o Nazareno passava, mas ele clama Filho de Davi. Todos viam a natureza terrena de Jesus, ele viu a divina. Tem gente que tem vista, mas não tem visão."
+  },
+  {
+   "t": "28:01",
+   "titulo": "A visão visita o futuro",
+   "ideia": "Com Atos 9, mostra que Saulo, cego, viu em visão Ananias curá-lo antes de Ananias chegar. Tudo acontece primeiro no plano espiritual, e quem tem visão age no presente conforme o futuro que Deus reservou."
+  },
+  {
+   "t": "40:13",
+   "titulo": "Como imagina na alma",
+   "ideia": "Com Provérbios 23:7, diz que a imagem que a pessoa tem de si define o futuro. Bartimeu, mesmo cego, criou uma imagem de quem Jesus é."
+  },
+  {
+   "t": "42:58",
+   "titulo": "Dar ouvido a quem fica",
+   "ideia": "Quem mandou Bartimeu calar eram os que iam passando. Quem passa não tem empatia com a dor, e a pessoa deve dar ouvido a quem fica."
+  },
+  {
+   "t": "44:21",
+   "titulo": "Saber o que se quer",
+   "ideia": "Jesus pergunta o que ele quer e ele responde sem rodeio. Saber o que quer é metade do caminho. Com Adão, mostra que reconhecer o que não combina prepara para receber o que Deus preparou."
+  },
+  {
+   "t": "54:47",
+   "titulo": "Quem vê Jesus o segue",
+   "ideia": "Em Marcos 10:52 Jesus diz vai, e Bartimeu seguiu Jesus pelo caminho. Não tem como ver Jesus e não desejar caminhar com ele."
+  }
  ],
- "temas": ["posicionamento", "ambientes-e-relacionamentos", "sonhos-e-visao", "proposito-e-chamado", "fe-e-confianca"],
+ "temas": [
+  "posicionamento",
+  "ambientes-e-relacionamentos",
+  "sonhos-e-visao",
+  "proposito-e-chamado",
+  "fe-e-confianca"
+ ],
  "situacoes": [
-  {"id": "sem-resultado", "t": "13:10", "nota": "Quem acha que o que carrega não é bom e que nada dá certo pode estar plantado no lugar errado."},
-  {"id": "sem-valor", "t": "14:33", "nota": "Num lugar onde é tolerado em vez de celebrado, a pessoa não descobre quem é."},
-  {"id": "fim-de-ciclo", "t": "17:16", "nota": "Deus pode tirar a pessoa de geografias que não combinam com o propósito e prover o necessário."},
-  {"id": "criticas", "t": "41:36", "nota": "Quem manda calar não precisa ser respondido: Bartimeu gritou ainda mais."},
-  {"id": "amizades", "t": "42:58", "nota": "Parar de dar ouvido a quem só passa e dar ouvido a quem fica."},
-  {"id": "sem-direcao", "t": "45:39", "nota": "Quem não sabe onde quer chegar se perde em qualquer lugar: é preciso ter clareza do que se quer."},
-  {"id": "afastado", "t": "1:00:09", "nota": "Quem se afastou e se perdeu nas coisas da vida é chamado a voltar para Jesus."}
+  {
+   "id": "sem-resultado",
+   "t": "13:10",
+   "nota": "Quem acha que o que carrega não é bom e que nada dá certo pode estar plantado no lugar errado."
+  },
+  {
+   "id": "sem-valor",
+   "t": "14:33",
+   "nota": "Num lugar onde é tolerado em vez de celebrado, a pessoa não descobre quem é."
+  },
+  {
+   "id": "fim-de-ciclo",
+   "t": "17:16",
+   "nota": "Deus pode tirar a pessoa de geografias que não combinam com o propósito e prover o necessário."
+  },
+  {
+   "id": "criticas",
+   "t": "41:36",
+   "nota": "Quem manda calar não precisa ser respondido: Bartimeu gritou ainda mais."
+  },
+  {
+   "id": "amizades",
+   "t": "42:58",
+   "nota": "Parar de dar ouvido a quem só passa e dar ouvido a quem fica."
+  },
+  {
+   "id": "sem-direcao",
+   "t": "45:39",
+   "nota": "Quem não sabe onde quer chegar se perde em qualquer lugar: é preciso ter clareza do que se quer."
+  },
+  {
+   "id": "afastado",
+   "t": "1:00:09",
+   "nota": "Quem se afastou e se perdeu nas coisas da vida é chamado a voltar para Jesus."
+  }
  ],
- "personagens": ["Bartimeu", "Jesus", "Zaqueu", "Ananias", "Saulo", "Adão", "Jeremias"],
+ "personagens": [
+  "Bartimeu",
+  "Jesus",
+  "Zaqueu",
+  "Ananias",
+  "Saulo",
+  "Adão",
+  "Jeremias"
+ ],
  "passagens": [
-  {"ref": "Lucas 18:35-42", "t": "00:02", "uso": "Texto-base: Bartimeu, o cego que clama a Jesus em Jericó."},
-  {"ref": "Lucas 19:1-10", "t": "02:39", "uso": "Zaqueu sobe na figueira por ser baixo, não por soberba."},
-  {"ref": "Marcos 16:15", "t": "17:16", "uso": "Ide por todo o mundo, contraposto a não insistir onde não recebem."},
-  {"ref": "Hebreus 11:1", "t": "25:18", "uso": "A fé é a certeza das coisas que se esperam."},
-  {"ref": "Atos 9:10-12", "t": "28:01", "uso": "Saulo vê em visão Ananias curá-lo antes de ele chegar."},
-  {"ref": "1 Coríntios 2:9", "t": "30:36", "uso": "O que Deus reservou, olhos não viram nem ouvidos ouviram."},
-  {"ref": "Jeremias 1:5", "t": "33:18", "uso": "Antes de ser formado no ventre, Jeremias foi escolhido."},
-  {"ref": "Provérbios 23:7", "t": "40:13", "uso": "Como imagina em sua alma, assim é a pessoa."},
-  {"ref": "Lucas 18:39", "t": "41:36", "uso": "Os que iam passando mandam Bartimeu calar, e ele clama mais."},
-  {"ref": "Gênesis 2:18-20", "t": "46:57", "uso": "Adão dá nomes aos animais e não acha ajudadora idônea."},
-  {"ref": "Marcos 10:52", "t": "54:47", "uso": "Jesus diz vai, e o homem vê e segue Jesus pelo caminho."}
+  {
+   "ref": "Lucas 18:35-42",
+   "t": "00:02",
+   "uso": "Texto-base: Bartimeu, o cego que clama a Jesus em Jericó."
+  },
+  {
+   "ref": "Lucas 19:1-10",
+   "t": "02:39",
+   "uso": "Zaqueu sobe na figueira por ser baixo, não por soberba."
+  },
+  {
+   "ref": "Marcos 16:15",
+   "t": "17:16",
+   "uso": "Ide por todo o mundo, contraposto a não insistir onde não recebem."
+  },
+  {
+   "ref": "Hebreus 11:1",
+   "t": "25:18",
+   "uso": "A fé é a certeza das coisas que se esperam."
+  },
+  {
+   "ref": "Atos 9:10-12",
+   "t": "28:01",
+   "uso": "Saulo vê em visão Ananias curá-lo antes de ele chegar."
+  },
+  {
+   "ref": "1 Coríntios 2:9",
+   "t": "30:36",
+   "uso": "O que Deus reservou, olhos não viram nem ouvidos ouviram."
+  },
+  {
+   "ref": "Jeremias 1:5",
+   "t": "33:18",
+   "uso": "Antes de ser formado no ventre, Jeremias foi escolhido."
+  },
+  {
+   "ref": "Provérbios 23:7",
+   "t": "40:13",
+   "uso": "Como imagina em sua alma, assim é a pessoa."
+  },
+  {
+   "ref": "Lucas 18:39",
+   "t": "41:36",
+   "uso": "Os que iam passando mandam Bartimeu calar, e ele clama mais."
+  },
+  {
+   "ref": "Gênesis 2:18-20",
+   "t": "46:57",
+   "uso": "Adão dá nomes aos animais e não acha ajudadora idônea."
+  },
+  {
+   "ref": "Marcos 10:52",
+   "t": "54:47",
+   "uso": "Jesus diz vai, e o homem vê e segue Jesus pelo caminho."
+  }
  ],
  "achados": [
-  {"t": "01:21", "ref": "Lucas 18:41", "observacao": "Na Bíblia mais próxima do original, Bartimeu não pede apenas que veja, mas que torne a ver.", "conclusao": "Ninguém torna a ter o que nunca teve: por isso muitos estudiosos acreditam que Bartimeu não nasceu cego."},
-  {"t": "03:58", "ref": "Lucas 19:3", "observacao": "Zaqueu subiu na figueira por ser de baixa estatura e para ver Jesus.", "conclusao": "Não foi por arrogância, como algumas pregações dizem: as pessoas forçam coisas que não estão no texto."},
-  {"t": "07:53", "ref": "Lucas 18:35", "observacao": "Bartimeu mendigava à beira do caminho. Não via ninguém, mas todos que passassem teriam que vê-lo.", "conclusao": "Ele encontrou a vida em Jesus porque estava no lugar certo: o lugar importa."},
-  {"t": "22:42", "ref": "Lucas 18:37-38", "observacao": "Informaram que Jesus Nazareno passava, mas Bartimeu clamou Jesus, Filho de Davi.", "conclusao": "Todos viam a natureza terrena de Jesus, e ele, cego, viu a divina: tem gente que tem vista, mas não tem visão."},
-  {"t": "29:18", "ref": "Atos 9:12", "observacao": "Saulo estava cego, mas em visão viu Ananias entrar e impor as mãos nele para que tornasse a ver, antes de Ananias sair de onde estava.", "conclusao": "Nada acontece primeiro neste plano: tudo acontece primeiro no plano divino, e quem tem visão visita o futuro antes."},
-  {"t": "42:58", "ref": "Lucas 18:39", "observacao": "Quem repreendia Bartimeu para que se calasse eram os que iam passando.", "conclusao": "É fácil falar e passar. A pessoa deve dar ouvido a quem fica, porque quem fica se importa com a dor dela."},
-  {"t": "48:14", "ref": "Gênesis 2:18-20", "observacao": "Quem diz que não é bom que o homem esteja só é Deus, e não Adão. Deus o leva a ver os animais, e Adão conclui que não havia ajudadora idônea para ele.", "conclusao": "Adão sabia o que não combinava com ele. Quem para de dizer sim para qualquer coisa está pronto para o que Deus preparou."},
-  {"t": "54:47", "ref": "Marcos 10:52", "observacao": "Jesus diz vai, mas o homem, ao ver, segue Jesus pelo caminho.", "conclusao": "Não tem como ver Jesus e não desejar caminhar com ele."}
+  {
+   "t": "01:21",
+   "ref": "Lucas 18:41",
+   "observacao": "Na Bíblia mais próxima do original, Bartimeu não pede apenas que veja, mas que torne a ver.",
+   "conclusao": "Ninguém torna a ter o que nunca teve: por isso muitos estudiosos acreditam que Bartimeu não nasceu cego."
+  },
+  {
+   "t": "03:58",
+   "ref": "Lucas 19:3",
+   "observacao": "Zaqueu subiu na figueira por ser de baixa estatura e para ver Jesus.",
+   "conclusao": "Não foi por arrogância, como algumas pregações dizem: as pessoas forçam coisas que não estão no texto."
+  },
+  {
+   "t": "07:53",
+   "ref": "Lucas 18:35",
+   "observacao": "Bartimeu mendigava à beira do caminho. Não via ninguém, mas todos que passassem teriam que vê-lo.",
+   "conclusao": "Ele encontrou a vida em Jesus porque estava no lugar certo: o lugar importa."
+  },
+  {
+   "t": "22:42",
+   "ref": "Lucas 18:37-38",
+   "observacao": "Informaram que Jesus Nazareno passava, mas Bartimeu clamou Jesus, Filho de Davi.",
+   "conclusao": "Todos viam a natureza terrena de Jesus, e ele, cego, viu a divina: tem gente que tem vista, mas não tem visão."
+  },
+  {
+   "t": "29:18",
+   "ref": "Atos 9:12",
+   "observacao": "Saulo estava cego, mas em visão viu Ananias entrar e impor as mãos nele para que tornasse a ver, antes de Ananias sair de onde estava.",
+   "conclusao": "Nada acontece primeiro neste plano: tudo acontece primeiro no plano divino, e quem tem visão visita o futuro antes."
+  },
+  {
+   "t": "42:58",
+   "ref": "Lucas 18:39",
+   "observacao": "Quem repreendia Bartimeu para que se calasse eram os que iam passando.",
+   "conclusao": "É fácil falar e passar. A pessoa deve dar ouvido a quem fica, porque quem fica se importa com a dor dela."
+  },
+  {
+   "t": "48:14",
+   "ref": "Gênesis 2:18-20",
+   "observacao": "Quem diz que não é bom que o homem esteja só é Deus, e não Adão. Deus o leva a ver os animais, e Adão conclui que não havia ajudadora idônea para ele.",
+   "conclusao": "Adão sabia o que não combinava com ele. Quem para de dizer sim para qualquer coisa está pronto para o que Deus preparou."
+  },
+  {
+   "t": "54:47",
+   "ref": "Marcos 10:52",
+   "observacao": "Jesus diz vai, mas o homem, ao ver, segue Jesus pelo caminho.",
+   "conclusao": "Não tem como ver Jesus e não desejar caminhar com ele."
+  }
  ],
  "frases": [
-  {"t": "00:02", "texto": "Existem no mínimo três coisas na vida que nunca mais voltam. A flecha lançada, a palavra pronunciada e a oportunidade perdida.", "destaque": false},
-  {"t": "06:33", "texto": "Onde a graça se manifesta, ela traz alinhamento.", "destaque": false},
-  {"t": "09:11", "texto": "O lugar importa tanto que antes de Deus criar pessoas, Deus criou lugares.", "destaque": true},
-  {"t": "11:48", "texto": "Não adianta você ser um bom semeador, carregar uma boa semente se o lugar for errado.", "destaque": false},
-  {"t": "14:33", "texto": "Quando você tá num lugar aonde você é tolerado, ao invés de você ser celebrado, você não consegue descobrir quem você é.", "destaque": false},
-  {"t": "21:23", "texto": "Existem lugares aonde a mediocridade é tão grande que a excelência nunca vai ser valorizada.", "destaque": false},
-  {"t": "24:00", "texto": "O pior cego é o que não tem visão.", "destaque": false},
-  {"t": "30:36", "texto": "Quem tem visão consegue visitar o futuro antes do futuro chegar.", "destaque": false},
-  {"t": "31:55", "texto": "Quem tem visão consegue se comportar no presente de uma forma congruente com aquilo que ele sabe que Deus reservou no futuro.", "destaque": true},
-  {"t": "33:18", "texto": "O maior profeta da sua história você vai encontrar na frente do espelho.", "destaque": true},
-  {"t": "40:13", "texto": "A visão que você tem sobre si define muito sobre o seu futuro.", "destaque": false},
-  {"t": "42:58", "texto": "Quem passa não tá preocupado com a sua dor.", "destaque": false},
-  {"t": "42:58", "texto": "Pare de perder tempo com quem só passa.", "destaque": false},
-  {"t": "45:39", "texto": "E saber o que quer na vida já é metade do caminho para você chegar onde deseja.", "destaque": false},
-  {"t": "45:39", "texto": "Quem não sabe onde quer chegar se perde em qualquer lugar.", "destaque": false},
-  {"t": "54:47", "texto": "Não tem como ver Jesus e não desejar caminhar com ele.", "destaque": true}
+  {
+   "t": "00:02",
+   "texto": "Existem no mínimo três coisas na vida que nunca mais voltam. A flecha lançada, a palavra pronunciada e a oportunidade perdida.",
+   "destaque": false
+  },
+  {
+   "t": "06:33",
+   "texto": "Onde a graça se manifesta, ela traz alinhamento.",
+   "destaque": false
+  },
+  {
+   "t": "09:11",
+   "texto": "O lugar importa tanto que antes de Deus criar pessoas, Deus criou lugares.",
+   "destaque": true
+  },
+  {
+   "t": "11:48",
+   "texto": "Não adianta você ser um bom semeador, carregar uma boa semente se o lugar for errado.",
+   "destaque": false
+  },
+  {
+   "t": "14:33",
+   "texto": "Quando você tá num lugar aonde você é tolerado, ao invés de você ser celebrado, você não consegue descobrir quem você é.",
+   "destaque": false
+  },
+  {
+   "t": "21:23",
+   "texto": "Existem lugares aonde a mediocridade é tão grande que a excelência nunca vai ser valorizada.",
+   "destaque": false
+  },
+  {
+   "t": "24:00",
+   "texto": "O pior cego é o que não tem visão.",
+   "destaque": false
+  },
+  {
+   "t": "30:36",
+   "texto": "Quem tem visão consegue visitar o futuro antes do futuro chegar.",
+   "destaque": false
+  },
+  {
+   "t": "31:55",
+   "texto": "Quem tem visão consegue se comportar no presente de uma forma congruente com aquilo que ele sabe que Deus reservou no futuro.",
+   "destaque": true
+  },
+  {
+   "t": "33:18",
+   "texto": "O maior profeta da sua história você vai encontrar na frente do espelho.",
+   "destaque": true
+  },
+  {
+   "t": "40:13",
+   "texto": "A visão que você tem sobre si define muito sobre o seu futuro.",
+   "destaque": false
+  },
+  {
+   "t": "42:58",
+   "texto": "Quem passa não tá preocupado com a sua dor.",
+   "destaque": false
+  },
+  {
+   "t": "42:58",
+   "texto": "Pare de perder tempo com quem só passa.",
+   "destaque": false
+  },
+  {
+   "t": "45:39",
+   "texto": "E saber o que quer na vida já é metade do caminho para você chegar onde deseja.",
+   "destaque": false
+  },
+  {
+   "t": "45:39",
+   "texto": "Quem não sabe onde quer chegar se perde em qualquer lugar.",
+   "destaque": false
+  },
+  {
+   "t": "54:47",
+   "texto": "Não tem como ver Jesus e não desejar caminhar com ele.",
+   "destaque": true
+  }
  ],
  "historias": [
-  {"t": "20:04", "tipo": "ilustracao", "titulo": "O violinista no metrô", "resumo": "Num experimento social, um dos melhores violinistas do mundo tocou horas no metrô de Washington com um violino de 1713 avaliado em milhões e ganhou pouco mais de 30 dólares. No dia anterior encheu um estádio em Boston. A moral: o lugar importa."},
-  {"t": "50:54", "tipo": "humor", "titulo": "Adão e a anta", "resumo": "Imagina Adão olhando a vaca, a égua e a anta e dizendo que não combinavam com ele, e brinca que tem gente que abraça qualquer anta que aparece no caminho."},
-  {"t": "57:24", "tipo": "testemunho", "titulo": "Ficar todas as segundas", "resumo": "Diz que alguém lhe falou que ele não viaja nem aproveita porque fica todas as segundas, e responde que poderia ir a qualquer lugar do mundo, mas nenhum é tão maravilhoso quanto aquele, onde a glória de Deus o atraiu."}
+  {
+   "t": "20:04",
+   "tipo": "ilustracao",
+   "titulo": "O violinista no metrô",
+   "resumo": "Num experimento social, um dos melhores violinistas do mundo tocou horas no metrô de Washington com um violino de 1713 avaliado em milhões e ganhou pouco mais de 30 dólares. No dia anterior encheu um estádio em Boston. A moral: o lugar importa."
+  },
+  {
+   "t": "50:54",
+   "tipo": "humor",
+   "titulo": "Adão e a anta",
+   "resumo": "Imagina Adão olhando a vaca, a égua e a anta e dizendo que não combinavam com ele, e brinca que tem gente que abraça qualquer anta que aparece no caminho."
+  },
+  {
+   "t": "57:24",
+   "tipo": "testemunho",
+   "titulo": "Ficar todas as segundas",
+   "resumo": "Diz que alguém lhe falou que ele não viaja nem aproveita porque fica todas as segundas, e responde que poderia ir a qualquer lugar do mundo, mas nenhum é tão maravilhoso quanto aquele, onde a glória de Deus o atraiu."
+  }
  ],
  "aplicacoes": [
   "Avaliar se o lugar onde está dá oportunidade de crescer e mudar de vida, e sair dele se não der.",
@@ -89,13 +352,40 @@
   "Profetizar sobre a própria vida o que crê que Deus já preparou.",
   "Ver Jesus e escolher segui-lo, em vez de só pedir o milagre."
  ],
- "apelo": {"t": "1:00:09", "tipo": "reconciliacao", "resumo": "Chama quem quer voltar para Jesus a sair do lugar e ir à frente, lembrando que quem contempla a beleza de Cristo não é feliz longe dele. Ele ora, declara uma virada de vida antes da virada do ano e recebe as pessoas como família."},
+ "apelo": {
+  "t": "1:00:09",
+  "tipo": "reconciliacao",
+  "resumo": "Chama quem quer voltar para Jesus a sair do lugar e ir à frente, lembrando que quem contempla a beleza de Cristo não é feliz longe dele. Ele ora, declara uma virada de vida antes da virada do ano e recebe as pessoas como família."
+ },
  "cuidados": [
-  {"t": "01:21", "tipo": "original", "nota": "Diz que no texto mais próximo do original o pedido é que eu torne a ver, o que indicaria que Bartimeu já enxergou antes. A Bíblia não diz a causa da cegueira, é inferência de estudiosos."},
-  {"t": "17:16", "tipo": "conselho", "nota": "Afirma que Deus vai expulsar a pessoa de geografias que não combinam com o propósito e prover tudo. É declaração dele, e não decisão para tomar sem avaliar a própria realidade."},
-  {"t": "20:04", "tipo": "fato", "nota": "Conta o experimento do violinista no metrô, com violino de 1713 de 3,5 milhões de dólares e pouco mais de 30 dólares na caixinha. Conferir os números antes de citar."},
-  {"t": "30:36", "tipo": "doutrina", "nota": "Ensina que tudo acontece primeiro no plano espiritual e que quem tem visão visita o futuro antes. É leitura dele a partir de Atos 9."},
-  {"t": "33:18", "tipo": "doutrina", "nota": "Diz que o maior profeta da vida de alguém é a própria pessoa e que ela deve profetizar sobre si. É leitura dele, que outros cristãos contestam."}
+  {
+   "t": "01:21",
+   "tipo": "original",
+   "nota": "Diz que no texto mais próximo do original o pedido é que eu torne a ver, o que indicaria que Bartimeu já enxergou antes. A Bíblia não diz a causa da cegueira, é inferência de estudiosos."
+  },
+  {
+   "t": "17:16",
+   "tipo": "conselho",
+   "nota": "Afirma que Deus vai expulsar a pessoa de geografias que não combinam com o propósito e prover tudo. É declaração dele, e não decisão para tomar sem avaliar a própria realidade."
+  },
+  {
+   "t": "20:04",
+   "tipo": "fato",
+   "nota": "Conta o experimento do violinista no metrô, com violino de 1713 de 3,5 milhões de dólares e pouco mais de 30 dólares na caixinha. Conferir os números antes de citar."
+  },
+  {
+   "t": "30:36",
+   "tipo": "doutrina",
+   "nota": "Ensina que tudo acontece primeiro no plano espiritual e que quem tem visão visita o futuro antes. É leitura dele a partir de Atos 9."
+  },
+  {
+   "t": "33:18",
+   "tipo": "doutrina",
+   "nota": "Diz que o maior profeta da vida de alguém é a própria pessoa e que ela deve profetizar sobre si. É leitura dele, que outros cristãos contestam."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "O louvor e a ministração ficam misturados à fala em vários trechos, nomes da plateia aparecem distorcidos e há conversa com os pastores em trocas rápidas."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "O louvor e a ministração ficam misturados à fala em vários trechos, nomes da plateia aparecem distorcidos e há conversa com os pastores em trocas rápidas."
+ }
 }

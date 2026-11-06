@@ -5,84 +5,356 @@
  "inicio_ensino": "00:00",
  "fim_ensino": "58:57",
  "fora_do_ensino": [
-  {"ini": "31:25", "fim": "32:49", "tipo": "louvor"},
-  {"ini": "47:22", "fim": "52:22", "tipo": "louvor"},
-  {"ini": "58:57", "fim": "1:00:30", "tipo": "louvor"}
+  {
+   "ini": "31:25",
+   "fim": "32:49",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "47:22",
+   "fim": "52:22",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "58:57",
+   "fim": "1:00:21",
+   "tipo": "louvor"
+  }
  ],
- "texto_base": ["Atos 3:1-10"],
+ "texto_base": [
+  "Atos 3:1-10"
+ ],
  "tese": "Deus não quer dar uma ajudinha, quer levantar de vez: antes de mudar a realidade ele muda a mentalidade, e o que ele tem para dar fala de destino, não de necessidade.",
  "resumo": "Ele conta a história do coxo da porta do templo e a lê verso a verso, com observações que diz ver pouco. O homem era levado à porta, e não ao templo, tinha mais de 40 anos e vivia de esmola todos os dias, no lugar certo e com a motivação errada. Pedro e João não levam esmola: a primeira palavra é olha para nós, porque o problema dos pés gerou um efeito colateral na mente. Daí vêm a mente que dá o comando, as crenças herdadas e o pedir alguma coisa. Pedro diz que não tem prata nem ouro, e ele opõe necessidade e propósito. Termina com o primeiro lugar que o homem escolhe, o templo, e com a seleção das amizades.",
  "movimentos": [
-  {"t": "00:00", "titulo": "A história resumida", "ideia": "Conta a sua primeira pregação aos 14 anos e resume Atos 3 em menos de um minuto, para mostrar que mesmo um texto simples tem revelação."},
-  {"t": "03:55", "titulo": "Levado à porta, não ao templo", "ideia": "O texto diz que o homem era levado à porta, e não ao templo. Ele via todos entrando e nunca soube como era lá dentro."},
-  {"t": "05:12", "titulo": "Mais de 40 anos", "ideia": "Com Atos 4:22, mostra que o homem tinha mais de 40 anos e que nasceu coxo, e não mendigo. Passou anos vivendo de esmola."},
-  {"t": "07:50", "titulo": "Lugar certo, motivação errada", "ideia": "Todos os dias ele estava na porta do templo, entre pessoas devotas, e pedia dinheiro, não oração. Ficava ali porque era rentável."},
-  {"t": "11:47", "titulo": "A esmola não tira do lugar", "ideia": "A esmola alegra, mas manda voltar amanhã. Pedro e João não levam esmola, porque o evangelho levanta de vez. O problema é conviver só com quem tem migalhas."},
-  {"t": "15:45", "titulo": "Olha para nós", "ideia": "A primeira mensagem de Pedro não é levanta e anda. O problema dos pés gerou um efeito colateral na mente, e Deus resolve também o que o problema fez com a pessoa."},
-  {"t": "22:17", "titulo": "A mente dá o comando", "ideia": "É a mente que comanda as pernas. Com Romanos 12:2 e Salomão, defende que Deus toca primeiro na mente e que o evangelho desconstrói crenças herdadas."},
-  {"t": "28:49", "titulo": "Alguma coisa", "ideia": "O homem esperava alguma coisa, algo indefinido que não resolvia nada. Deus é poderoso para fazer infinitamente mais, e ele cita Abraão contando as estrelas."},
-  {"t": "36:46", "titulo": "Não tenho prata nem ouro", "ideia": "Pedro não tem o que o homem queria. O que o homem quer fala da necessidade e o que Deus tem fala do destino."},
-  {"t": "39:23", "titulo": "Propósito ou necessidade", "ideia": "Quem vive por necessidade trabalha todo dia, quem vive por propósito vê o dinheiro como consequência. A pessoa é lembrada pelos problemas que resolve ou cria."},
-  {"t": "44:42", "titulo": "Levanta e anda", "ideia": "Curado, o homem escolhe ir ao templo. Deus nunca tira o direito de escolher o caminho, e quem reconhece por quem foi levantado não é feliz longe do altar."},
-  {"t": "52:22", "titulo": "O lugar que ele acessou", "ideia": "O maior milagre foi o lugar, e não o pulo. Ele alerta que a força vinda de Deus não deve ser usada para fins que não o glorificam, e termina mandando selecionar as amizades."}
+  {
+   "t": "00:00",
+   "titulo": "A história resumida",
+   "ideia": "Conta a sua primeira pregação aos 14 anos e resume Atos 3 em menos de um minuto, para mostrar que mesmo um texto simples tem revelação."
+  },
+  {
+   "t": "03:55",
+   "titulo": "Levado à porta, não ao templo",
+   "ideia": "O texto diz que o homem era levado à porta, e não ao templo. Ele via todos entrando e nunca soube como era lá dentro."
+  },
+  {
+   "t": "05:12",
+   "titulo": "Mais de 40 anos",
+   "ideia": "Com Atos 4:22, mostra que o homem tinha mais de 40 anos e que nasceu coxo, e não mendigo. Passou anos vivendo de esmola."
+  },
+  {
+   "t": "07:50",
+   "titulo": "Lugar certo, motivação errada",
+   "ideia": "Todos os dias ele estava na porta do templo, entre pessoas devotas, e pedia dinheiro, não oração. Ficava ali porque era rentável."
+  },
+  {
+   "t": "11:47",
+   "titulo": "A esmola não tira do lugar",
+   "ideia": "A esmola alegra, mas manda voltar amanhã. Pedro e João não levam esmola, porque o evangelho levanta de vez. O problema é conviver só com quem tem migalhas."
+  },
+  {
+   "t": "15:45",
+   "titulo": "Olha para nós",
+   "ideia": "A primeira mensagem de Pedro não é levanta e anda. O problema dos pés gerou um efeito colateral na mente, e Deus resolve também o que o problema fez com a pessoa."
+  },
+  {
+   "t": "22:17",
+   "titulo": "A mente dá o comando",
+   "ideia": "É a mente que comanda as pernas. Com Romanos 12:2 e Salomão, defende que Deus toca primeiro na mente e que o evangelho desconstrói crenças herdadas."
+  },
+  {
+   "t": "28:49",
+   "titulo": "Alguma coisa",
+   "ideia": "O homem esperava alguma coisa, algo indefinido que não resolvia nada. Deus é poderoso para fazer infinitamente mais, e ele cita Abraão contando as estrelas."
+  },
+  {
+   "t": "36:46",
+   "titulo": "Não tenho prata nem ouro",
+   "ideia": "Pedro não tem o que o homem queria. O que o homem quer fala da necessidade e o que Deus tem fala do destino."
+  },
+  {
+   "t": "39:23",
+   "titulo": "Propósito ou necessidade",
+   "ideia": "Quem vive por necessidade trabalha todo dia, quem vive por propósito vê o dinheiro como consequência. A pessoa é lembrada pelos problemas que resolve ou cria."
+  },
+  {
+   "t": "44:42",
+   "titulo": "Levanta e anda",
+   "ideia": "Curado, o homem escolhe ir ao templo. Deus nunca tira o direito de escolher o caminho, e quem reconhece por quem foi levantado não é feliz longe do altar."
+  },
+  {
+   "t": "52:22",
+   "titulo": "O lugar que ele acessou",
+   "ideia": "O maior milagre foi o lugar, e não o pulo. Ele alerta que a força vinda de Deus não deve ser usada para fins que não o glorificam, e termina mandando selecionar as amizades."
+  }
  ],
- "temas": ["mente-e-coracao", "ambientes-e-relacionamentos", "proposito-e-chamado", "milagres-e-sobrenatural", "presenca-e-intimidade"],
+ "temas": [
+  "mente-e-coracao",
+  "ambientes-e-relacionamentos",
+  "proposito-e-chamado",
+  "milagres-e-sobrenatural",
+  "presenca-e-intimidade"
+ ],
  "situacoes": [
-  {"id": "amizades", "t": "13:05", "nota": "Quem só convive com quem oferece migalhas continua no mesmo lugar, e ele manda trocar por quem confronta a se levantar."},
-  {"id": "sem-direcao", "t": "38:05", "nota": "Deus investe em propósito, e não em necessidade."},
-  {"id": "sem-recursos", "t": "42:03", "nota": "Se a vida colocou alguém em nível de necessitado, Deus está mudando o nível dele."},
-  {"id": "bom-momento", "t": "55:00", "nota": "O perigo é se sentir forte e escolher cardápio de culto, deixando de depender de Deus."}
+  {
+   "id": "amizades",
+   "t": "13:05",
+   "nota": "Quem só convive com quem oferece migalhas continua no mesmo lugar, e ele manda trocar por quem confronta a se levantar."
+  },
+  {
+   "id": "sem-direcao",
+   "t": "38:05",
+   "nota": "Deus investe em propósito, e não em necessidade."
+  },
+  {
+   "id": "sem-recursos",
+   "t": "42:03",
+   "nota": "Se a vida colocou alguém em nível de necessitado, Deus está mudando o nível dele."
+  },
+  {
+   "id": "bom-momento",
+   "t": "55:00",
+   "nota": "O perigo é se sentir forte e escolher cardápio de culto, deixando de depender de Deus."
+  }
  ],
- "personagens": ["Pedro", "João", "Salomão", "Abraão", "Paulo", "Jesus"],
+ "personagens": [
+  "Pedro",
+  "João",
+  "Salomão",
+  "Abraão",
+  "Paulo",
+  "Jesus"
+ ],
  "passagens": [
-  {"ref": "Atos 3:1-10", "t": "01:17", "uso": "Texto-base: o coxo na porta do templo e a cura por Pedro e João."},
-  {"ref": "Atos 3:2", "t": "03:55", "uso": "O homem era levado todos os dias à porta do templo."},
-  {"ref": "Atos 4:22", "t": "05:12", "uso": "O homem curado tinha mais de 40 anos."},
-  {"ref": "Atos 3:3-4", "t": "15:45", "uso": "Pedro e João fitam o homem e dizem olha para nós."},
-  {"ref": "Salmos 121:1-2", "t": "19:40", "uso": "Olhar para o alto: de onde vem o socorro."},
-  {"ref": "Romanos 12:2", "t": "23:36", "uso": "Não se conformar com o mundo, mas transformar a mente."},
-  {"ref": "1 Reis 3:9-13", "t": "24:54", "uso": "Salomão pediu entendimento e recebeu também riqueza."},
-  {"ref": "Efésios 3:20", "t": "30:06", "uso": "Deus faz infinitamente mais do que pedimos ou pensamos."},
-  {"ref": "Gênesis 15:5", "t": "32:49", "uso": "Deus manda Abraão contar as estrelas."},
-  {"ref": "1 Coríntios 2:9", "t": "35:27", "uso": "O que Deus preparou olhos não viram nem ouvidos ouviram."},
-  {"ref": "Atos 3:6", "t": "36:46", "uso": "Pedro diz que não tem prata nem ouro e dá o que tem."},
-  {"ref": "Mateus 6:33", "t": "39:23", "uso": "Buscar primeiro o reino e o resto vem acrescentado."},
-  {"ref": "Atos 3:7-8", "t": "44:42", "uso": "O homem é levantado, salta e entra no templo."},
-  {"ref": "Salmos 27:4", "t": "56:20", "uso": "Pedir uma coisa ao Senhor: que os pés estejam na casa dele."}
+  {
+   "ref": "Atos 3:1-10",
+   "t": "01:17",
+   "uso": "Texto-base: o coxo na porta do templo e a cura por Pedro e João."
+  },
+  {
+   "ref": "Atos 3:2",
+   "t": "03:55",
+   "uso": "O homem era levado todos os dias à porta do templo."
+  },
+  {
+   "ref": "Atos 4:22",
+   "t": "05:12",
+   "uso": "O homem curado tinha mais de 40 anos."
+  },
+  {
+   "ref": "Atos 3:3-4",
+   "t": "15:45",
+   "uso": "Pedro e João fitam o homem e dizem olha para nós."
+  },
+  {
+   "ref": "Salmos 121:1-2",
+   "t": "19:40",
+   "uso": "Olhar para o alto: de onde vem o socorro."
+  },
+  {
+   "ref": "Romanos 12:2",
+   "t": "23:36",
+   "uso": "Não se conformar com o mundo, mas transformar a mente."
+  },
+  {
+   "ref": "1 Reis 3:9-13",
+   "t": "24:54",
+   "uso": "Salomão pediu entendimento e recebeu também riqueza."
+  },
+  {
+   "ref": "Efésios 3:20",
+   "t": "30:06",
+   "uso": "Deus faz infinitamente mais do que pedimos ou pensamos."
+  },
+  {
+   "ref": "Gênesis 15:5",
+   "t": "32:49",
+   "uso": "Deus manda Abraão contar as estrelas."
+  },
+  {
+   "ref": "1 Coríntios 2:9",
+   "t": "35:27",
+   "uso": "O que Deus preparou olhos não viram nem ouvidos ouviram."
+  },
+  {
+   "ref": "Atos 3:6",
+   "t": "36:46",
+   "uso": "Pedro diz que não tem prata nem ouro e dá o que tem."
+  },
+  {
+   "ref": "Mateus 6:33",
+   "t": "39:23",
+   "uso": "Buscar primeiro o reino e o resto vem acrescentado."
+  },
+  {
+   "ref": "Atos 3:7-8",
+   "t": "44:42",
+   "uso": "O homem é levantado, salta e entra no templo."
+  },
+  {
+   "ref": "Salmos 27:4",
+   "t": "56:20",
+   "uso": "Pedir uma coisa ao Senhor: que os pés estejam na casa dele."
+  }
  ],
  "achados": [
-  {"t": "03:55", "ref": "Atos 3:2", "observacao": "O homem era levado à porta do templo, e não ao templo, porque a lei restringia o acesso de quem tinha deformidade física. Para ele, esse é um detalhe que muitos pregadores erram. Ele conhecia a porta e não conhecia o templo.", "conclusao": "Estava perto, mas fora: vivia na porta de um lugar que nunca tinha visto por dentro."},
-  {"t": "05:12", "ref": "Atos 4:22", "observacao": "O texto diz que o homem curado tinha mais de 40 anos e que era coxo desde o ventre. Ele não se tornou coxo, foi gerado assim.", "conclusao": "Esteve muitos anos vivendo de migalhas, mesmo não tendo nascido mendigo."},
-  {"t": "07:50", "ref": "Atos 3:2", "observacao": "O homem era posto na porta todos os dias, entre pessoas movidas por devoção, e pedia esmola, e não oração.", "conclusao": "Estava no lugar certo com a motivação errada, pedindo dinheiro quando devia pedir para ficar de pé."},
-  {"t": "15:45", "ref": "Atos 3:4", "observacao": "A primeira coisa que Pedro diz é olha para nós, e não levanta e anda. O homem olhava para o chão.", "conclusao": "O problema dos pés gerou um efeito colateral na mente, e antes de mudar a realidade Deus muda a mentalidade."},
-  {"t": "28:49", "ref": "Atos 3:5", "observacao": "O homem olhou esperando receber alguma coisa, e ele nota o artigo indefinido: nem ele sabia o que esperava.", "conclusao": "Alguma coisa não resolve o problema nem leva ao destino, e Deus quer superar essa expectativa."},
-  {"t": "36:46", "ref": "Atos 3:6", "observacao": "Pedro diz que não tem prata nem ouro, que era o que o homem queria, e dá o que tem em nome de Jesus.", "conclusao": "O que o coxo quer fala da necessidade, e o que Deus tem fala do destino. Nem sempre o que a pessoa quer a levanta."},
-  {"t": "44:42", "ref": "Atos 3:8", "observacao": "Curado, o homem podia ir a qualquer lugar e escolheu entrar no templo. Ninguém o obrigou.", "conclusao": "Deus nunca tira o direito de escolher o caminho, e quem reconhece quem o levantou não encontra felicidade longe do altar."},
-  {"t": "57:38", "ref": "Atos 3:2", "observacao": "O que o homem não viveu em 40 anos com quem o carregava até a porta, viveu em um dia ao se conectar com quem carregava o evangelho.", "conclusao": "As amizades certas aceleram a vida. Ele manda ser seletivo e escolher pessoas que carregam Jesus."}
+  {
+   "t": "03:55",
+   "ref": "Atos 3:2",
+   "observacao": "O homem era levado à porta do templo, e não ao templo, porque a lei restringia o acesso de quem tinha deformidade física. Para ele, esse é um detalhe que muitos pregadores erram. Ele conhecia a porta e não conhecia o templo.",
+   "conclusao": "Estava perto, mas fora: vivia na porta de um lugar que nunca tinha visto por dentro."
+  },
+  {
+   "t": "05:12",
+   "ref": "Atos 4:22",
+   "observacao": "O texto diz que o homem curado tinha mais de 40 anos e que era coxo desde o ventre. Ele não se tornou coxo, foi gerado assim.",
+   "conclusao": "Esteve muitos anos vivendo de migalhas, mesmo não tendo nascido mendigo."
+  },
+  {
+   "t": "07:50",
+   "ref": "Atos 3:2",
+   "observacao": "O homem era posto na porta todos os dias, entre pessoas movidas por devoção, e pedia esmola, e não oração.",
+   "conclusao": "Estava no lugar certo com a motivação errada, pedindo dinheiro quando devia pedir para ficar de pé."
+  },
+  {
+   "t": "15:45",
+   "ref": "Atos 3:4",
+   "observacao": "A primeira coisa que Pedro diz é olha para nós, e não levanta e anda. O homem olhava para o chão.",
+   "conclusao": "O problema dos pés gerou um efeito colateral na mente, e antes de mudar a realidade Deus muda a mentalidade."
+  },
+  {
+   "t": "28:49",
+   "ref": "Atos 3:5",
+   "observacao": "O homem olhou esperando receber alguma coisa, e ele nota o artigo indefinido: nem ele sabia o que esperava.",
+   "conclusao": "Alguma coisa não resolve o problema nem leva ao destino, e Deus quer superar essa expectativa."
+  },
+  {
+   "t": "36:46",
+   "ref": "Atos 3:6",
+   "observacao": "Pedro diz que não tem prata nem ouro, que era o que o homem queria, e dá o que tem em nome de Jesus.",
+   "conclusao": "O que o coxo quer fala da necessidade, e o que Deus tem fala do destino. Nem sempre o que a pessoa quer a levanta."
+  },
+  {
+   "t": "44:42",
+   "ref": "Atos 3:8",
+   "observacao": "Curado, o homem podia ir a qualquer lugar e escolheu entrar no templo. Ninguém o obrigou.",
+   "conclusao": "Deus nunca tira o direito de escolher o caminho, e quem reconhece quem o levantou não encontra felicidade longe do altar."
+  },
+  {
+   "t": "57:38",
+   "ref": "Atos 3:2",
+   "observacao": "O que o homem não viveu em 40 anos com quem o carregava até a porta, viveu em um dia ao se conectar com quem carregava o evangelho.",
+   "conclusao": "As amizades certas aceleram a vida. Ele manda ser seletivo e escolher pessoas que carregam Jesus."
+  }
  ],
  "frases": [
-  {"t": "07:50", "texto": "Ele tá no lugar certo, mas com a motivação errada.", "destaque": false},
-  {"t": "11:47", "texto": "A proposta do evangelho não é me dar uma ajudinha. A proposta do evangelho é me levantar de uma vez por todas.", "destaque": false},
-  {"t": "13:05", "texto": "O seu problema é que você se relaciona com pessoas que só têm migalhas para te oferecer.", "destaque": true},
-  {"t": "14:23", "texto": "Chega de andar com pessoas que só tem migalhas para te oferecer.", "destaque": true},
-  {"t": "17:04", "texto": "Deus não quer resolver apenas o seu problema. Deus quer resolver também o que o seu problema fez com você.", "destaque": true},
-  {"t": "18:21", "texto": "Antes de Deus mudar a sua realidade, Deus está interessado em mudar a sua mentalidade.", "destaque": true},
-  {"t": "18:21", "texto": "Enquanto você viver olhando para baixo, é a terra que vai definir até onde você pode ir.", "destaque": false},
-  {"t": "23:36", "texto": "Uma mente enferma, paralisada, atrofiada, paralisa um corpo todo.", "destaque": false},
-  {"t": "26:14", "texto": "Nem toda a informação que você recebeu ao longo da vida combina com o que Deus tem para você.", "destaque": false},
-  {"t": "38:05", "texto": "O que o coxo quer fala da necessidade. O que Deus tem fala do destino.", "destaque": true},
-  {"t": "38:05", "texto": "Deus não investe em necessidade, Deus investe em propósito.", "destaque": false},
-  {"t": "39:23", "texto": "Todo homem que vive por um propósito, o dinheiro é consequência.", "destaque": false},
-  {"t": "43:24", "texto": "Nem sempre o que a gente quer nos levanta.", "destaque": false},
-  {"t": "46:03", "texto": "Deus nunca vai tirar o direito de você escolher para onde você quer ir.", "destaque": true},
-  {"t": "53:41", "texto": "Quando você se sentir forte, que aí você não precisa de mais ninguém para te carregar.", "destaque": false}
+  {
+   "t": "07:50",
+   "texto": "Ele tá no lugar certo, mas com a motivação errada.",
+   "destaque": false
+  },
+  {
+   "t": "11:47",
+   "texto": "A proposta do evangelho não é me dar uma ajudinha. A proposta do evangelho é me levantar de uma vez por todas.",
+   "destaque": false
+  },
+  {
+   "t": "13:05",
+   "texto": "O seu problema é que você se relaciona com pessoas que só têm migalhas para te oferecer.",
+   "destaque": true
+  },
+  {
+   "t": "14:23",
+   "texto": "Chega de andar com pessoas que só tem migalhas para te oferecer.",
+   "destaque": true
+  },
+  {
+   "t": "17:04",
+   "texto": "Deus não quer resolver apenas o seu problema. Deus quer resolver também o que o seu problema fez com você.",
+   "destaque": true
+  },
+  {
+   "t": "18:21",
+   "texto": "Antes de Deus mudar a sua realidade, Deus está interessado em mudar a sua mentalidade.",
+   "destaque": true
+  },
+  {
+   "t": "18:21",
+   "texto": "Enquanto você viver olhando para baixo, é a terra que vai definir até onde você pode ir.",
+   "destaque": false
+  },
+  {
+   "t": "23:36",
+   "texto": "Uma mente enferma, paralisada, atrofiada, paralisa um corpo todo.",
+   "destaque": false
+  },
+  {
+   "t": "26:14",
+   "texto": "Nem toda a informação que você recebeu ao longo da vida combina com o que Deus tem para você.",
+   "destaque": false
+  },
+  {
+   "t": "38:05",
+   "texto": "O que o coxo quer fala da necessidade. O que Deus tem fala do destino.",
+   "destaque": true
+  },
+  {
+   "t": "38:05",
+   "texto": "Deus não investe em necessidade, Deus investe em propósito.",
+   "destaque": false
+  },
+  {
+   "t": "39:23",
+   "texto": "Todo homem que vive por um propósito, o dinheiro é consequência.",
+   "destaque": false
+  },
+  {
+   "t": "43:24",
+   "texto": "Nem sempre o que a gente quer nos levanta.",
+   "destaque": false
+  },
+  {
+   "t": "46:03",
+   "texto": "Deus nunca vai tirar o direito de você escolher para onde você quer ir.",
+   "destaque": true
+  },
+  {
+   "t": "53:41",
+   "texto": "Quando você se sentir forte, que aí você não precisa de mais ninguém para te carregar.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "00:00", "tipo": "testemunho", "titulo": "A primeira pregação", "resumo": "Conta que pregou pela primeira vez aos 14 anos, sobre o paralítico do tanque de Betesda, de olhos fechados, com medo, e que isso foi o início de mais de 15 anos de pregação."},
-  {"t": "10:28", "tipo": "ilustracao", "titulo": "O coxo e a esmola da plateia", "resumo": "Pede dinheiro à plateia para encenar o coxo recebendo esmola, e a alegria dele mostra que a esmola agrada mas não tira ninguém do lugar."},
-  {"t": "22:17", "tipo": "ilustracao", "titulo": "O que comanda as pernas", "resumo": "Faz um pastor andar pelo palco e pergunta o que dá o comando às pernas. A resposta, a mente, mostra que uma mente enferma paralisa o corpo."},
-  {"t": "26:14", "tipo": "analogia", "titulo": "Manga com leite", "resumo": "Quem não toma suco de manga com leite por medo de morrer aprendeu isso da mãe e da avó. É uma crença herdada que o evangelho precisa desconstruir."},
-  {"t": "55:00", "tipo": "testemunho", "titulo": "De Dubai a Floripa", "resumo": "Diz que estava em Dubai e poderia ficar na Europa, mas voltou a pregar na igreja. É a mensagem de que não esqueceu de onde Deus o tirou, quando dormia na igreja por não ter nada."}
+  {
+   "t": "00:00",
+   "tipo": "testemunho",
+   "titulo": "A primeira pregação",
+   "resumo": "Conta que pregou pela primeira vez aos 14 anos, sobre o paralítico do tanque de Betesda, de olhos fechados, com medo, e que isso foi o início de mais de 15 anos de pregação."
+  },
+  {
+   "t": "10:28",
+   "tipo": "ilustracao",
+   "titulo": "O coxo e a esmola da plateia",
+   "resumo": "Pede dinheiro à plateia para encenar o coxo recebendo esmola, e a alegria dele mostra que a esmola agrada mas não tira ninguém do lugar."
+  },
+  {
+   "t": "22:17",
+   "tipo": "ilustracao",
+   "titulo": "O que comanda as pernas",
+   "resumo": "Faz um pastor andar pelo palco e pergunta o que dá o comando às pernas. A resposta, a mente, mostra que uma mente enferma paralisa o corpo."
+  },
+  {
+   "t": "26:14",
+   "tipo": "analogia",
+   "titulo": "Manga com leite",
+   "resumo": "Quem não toma suco de manga com leite por medo de morrer aprendeu isso da mãe e da avó. É uma crença herdada que o evangelho precisa desconstruir."
+  },
+  {
+   "t": "55:00",
+   "tipo": "testemunho",
+   "titulo": "De Dubai a Floripa",
+   "resumo": "Diz que estava em Dubai e poderia ficar na Europa, mas voltou a pregar na igreja. É a mensagem de que não esqueceu de onde Deus o tirou, quando dormia na igreja por não ter nada."
+  }
  ],
  "aplicacoes": [
   "Parar de conviver só com quem oferece migalhas e buscar quem confronta a se levantar.",
@@ -91,11 +363,30 @@
   "Escolher o altar e a presença de Deus, e usar a força recebida para glorificá-lo.",
   "Selecionar as amizades e andar com quem carrega Jesus."
  ],
- "apelo": {"t": "56:20", "tipo": "consagracao", "resumo": "Pede que quem visita pela primeira vez fique na frente, convida a fazer um propósito de amar a Deus acima de tudo e encerra com a bênção, enquanto o louvor continua."},
+ "apelo": {
+  "t": "56:20",
+  "tipo": "consagracao",
+  "resumo": "Pede que quem visita pela primeira vez fique na frente, convida a fazer um propósito de amar a Deus acima de tudo e encerra com a bênção, enquanto o louvor continua."
+ },
  "cuidados": [
-  {"t": "03:55", "tipo": "fato", "nota": "Diz que a lei proibia o acesso ao templo de qualquer deficiente físico. O texto de Levítico se refere a quem servia como sacerdote, e a afirmação é mais ampla."},
-  {"t": "09:09", "tipo": "doutrina", "nota": "Afirma que o lugar era rentável e que quem o carregava talvez o incentivasse a se fazer de vítima. É inferência dele, o texto de Atos não diz isso."},
-  {"t": "30:06", "tipo": "doutrina", "nota": "Diz que palavras ditas em ambiente profético se tornam decreto. É leitura dele, não consenso entre cristãos."}
+  {
+   "t": "03:55",
+   "tipo": "fato",
+   "nota": "Diz que a lei proibia o acesso ao templo de qualquer deficiente físico. O texto de Levítico se refere a quem servia como sacerdote, e a afirmação é mais ampla."
+  },
+  {
+   "t": "09:09",
+   "tipo": "doutrina",
+   "nota": "Afirma que o lugar era rentável e que quem o carregava talvez o incentivasse a se fazer de vítima. É inferência dele, o texto de Atos não diz isso."
+  },
+  {
+   "t": "30:06",
+   "tipo": "doutrina",
+   "nota": "Diz que palavras ditas em ambiente profético se tornam decreto. É leitura dele, não consenso entre cristãos."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "Há eco, canto e fala misturados em vários trechos, como entre 19:40 e 22:17 e entre 46:03 e 52:22, além de nomes trocados."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Há eco, canto e fala misturados em vários trechos, como entre 19:40 e 22:17 e entre 46:03 e 52:22, além de nomes trocados."
+ }
 }

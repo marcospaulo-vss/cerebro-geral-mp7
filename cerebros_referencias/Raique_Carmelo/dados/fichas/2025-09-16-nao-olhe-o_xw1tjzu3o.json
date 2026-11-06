@@ -5,78 +5,322 @@
  "inicio_ensino": "00:00",
  "fim_ensino": "34:25",
  "fora_do_ensino": [
-  {"ini": "06:35", "fim": "10:31", "tipo": "testemunho-de-terceiro"},
-  {"ini": "29:04", "fim": "31:49", "tipo": "louvor"},
-  {"ini": "34:25", "fim": "37:58", "tipo": "louvor"},
-  {"ini": "37:58", "fim": "49:10", "tipo": "apelo"}
+  {
+   "ini": "06:35",
+   "fim": "10:31",
+   "tipo": "testemunho-de-terceiro"
+  },
+  {
+   "ini": "29:04",
+   "fim": "31:49",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "34:25",
+   "fim": "37:58",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "37:58",
+   "fim": "48:46",
+   "tipo": "apelo"
+  }
  ],
- "texto_base": ["1 Reis 17:1-16"],
+ "texto_base": [
+  "1 Reis 17:1-16"
+ ],
  "tese": "Deus prepara a provisão antes da necessidade, mas a provisão é meio e não destino: o ribeiro que seca é Deus tirando a pessoa dali, e quem agradece pelo pouco que tem na mão acessa a multiplicação.",
  "resumo": "Com 1 Reis 17, ele mostra Elias mandado a se esconder junto ao riacho, onde Deus já tinha dado ordem aos corvos antes de a fome chegar. Daí tira que Deus providencia antes aquilo de que a pessoa precisa. Quando o riacho seca, a lição é que o ribeiro é meio e não destino, e que não se coloca o coração em algo que pode secar. Em Sarepta, a viúva diz que só tem um punhado de farinha: a mão está cheia e a boca fala em vazio. Quem só olha para o que falta perde o que Deus deu. Jesus deu graças antes de multiplicar os pães, e uma palavra de Deus vale mais que um bom plano.",
  "movimentos": [
-  {"t": "00:00", "titulo": "Elias manda esconder-se", "ideia": "Depois de confrontar o rei, Elias recebe a ordem de sair de cena. Sair de cena nem sempre é sinal de que algo vai mal: pode ser uma forma de se preservar."},
-  {"t": "03:57", "titulo": "Deus já tinha dado a ordem", "ideia": "O verbo está no passado: Deus já havia dado ordem aos corvos antes de Elias sentir fome. Deus providencia antes, e muita coisa que ele fez a pessoa ainda não sabe."},
-  {"t": "10:31", "titulo": "O ribeiro seca", "ideia": "O tempo passa e o riacho seca. Frustração é expectativa não alcançada, e o problema é a expectativa posta numa provisão temporária que não era o último endereço do profeta."},
-  {"t": "13:08", "titulo": "Ribeiro é meio, não destino", "ideia": "Não colocar o coração num ribeiro que pode se secar. Deus pode fechar a torneira para a pessoa não perder o destino. A pessoa precisa do ribeiro, mas depende só de Deus."},
-  {"t": "17:08", "titulo": "A viúva ordenada", "ideia": "Deus diz a Elias que já ordenou uma viúva para sustentá-lo. Ele imagina uma viúva em melhor situação, mas ela está pior que ele."},
-  {"t": "18:26", "titulo": "A mão cheia", "ideia": "A viúva diz que só tem um punhado de farinha. Um punhado é uma mão cheia, mas a boca insiste em dizer que está vazia, e o diabo quer fixar a atenção no que falta."},
-  {"t": "21:06", "titulo": "O poder do reconhecimento", "ideia": "No jardim o homem trocou todas as árvores por uma que faltava. O que a pessoa não reconhece, não desfruta, e só quem reconhece se contenta com o que Deus colocou na mão."},
-  {"t": "25:04", "titulo": "Gratidão antes da multiplicação", "ideia": "Diante da multidão faminta Jesus pergunta o que tem, não o que falta, e dá graças antes de multiplicar. Só acessa a unção da multiplicação quem aprende gratidão."},
-  {"t": "31:49", "titulo": "Uma palavra vale mais que um plano", "ideia": "O que a pessoa chama de pouco, Deus chama de começo. Elias tinha uma palavra e a viúva tinha farinha, e o muito sem uma palavra de Deus pode acabar."}
+  {
+   "t": "00:00",
+   "titulo": "Elias manda esconder-se",
+   "ideia": "Depois de confrontar o rei, Elias recebe a ordem de sair de cena. Sair de cena nem sempre é sinal de que algo vai mal: pode ser uma forma de se preservar."
+  },
+  {
+   "t": "03:57",
+   "titulo": "Deus já tinha dado a ordem",
+   "ideia": "O verbo está no passado: Deus já havia dado ordem aos corvos antes de Elias sentir fome. Deus providencia antes, e muita coisa que ele fez a pessoa ainda não sabe."
+  },
+  {
+   "t": "10:31",
+   "titulo": "O ribeiro seca",
+   "ideia": "O tempo passa e o riacho seca. Frustração é expectativa não alcançada, e o problema é a expectativa posta numa provisão temporária que não era o último endereço do profeta."
+  },
+  {
+   "t": "13:08",
+   "titulo": "Ribeiro é meio, não destino",
+   "ideia": "Não colocar o coração num ribeiro que pode se secar. Deus pode fechar a torneira para a pessoa não perder o destino. A pessoa precisa do ribeiro, mas depende só de Deus."
+  },
+  {
+   "t": "17:08",
+   "titulo": "A viúva ordenada",
+   "ideia": "Deus diz a Elias que já ordenou uma viúva para sustentá-lo. Ele imagina uma viúva em melhor situação, mas ela está pior que ele."
+  },
+  {
+   "t": "18:26",
+   "titulo": "A mão cheia",
+   "ideia": "A viúva diz que só tem um punhado de farinha. Um punhado é uma mão cheia, mas a boca insiste em dizer que está vazia, e o diabo quer fixar a atenção no que falta."
+  },
+  {
+   "t": "21:06",
+   "titulo": "O poder do reconhecimento",
+   "ideia": "No jardim o homem trocou todas as árvores por uma que faltava. O que a pessoa não reconhece, não desfruta, e só quem reconhece se contenta com o que Deus colocou na mão."
+  },
+  {
+   "t": "25:04",
+   "titulo": "Gratidão antes da multiplicação",
+   "ideia": "Diante da multidão faminta Jesus pergunta o que tem, não o que falta, e dá graças antes de multiplicar. Só acessa a unção da multiplicação quem aprende gratidão."
+  },
+  {
+   "t": "31:49",
+   "titulo": "Uma palavra vale mais que um plano",
+   "ideia": "O que a pessoa chama de pouco, Deus chama de começo. Elias tinha uma palavra e a viúva tinha farinha, e o muito sem uma palavra de Deus pode acabar."
+  }
  ],
- "temas": ["provisao-e-abundancia", "memoria-e-gratidao", "tempos-estacoes-ciclos", "fe-e-confianca", "palavra-e-revelacao"],
+ "temas": [
+  "provisao-e-abundancia",
+  "memoria-e-gratidao",
+  "tempos-estacoes-ciclos",
+  "fe-e-confianca",
+  "palavra-e-revelacao"
+ ],
  "situacoes": [
-  {"id": "esperando", "t": "06:35", "nota": "A provisão que ainda não chegou à mão pode já estar preparada, porque Deus já deu a ordem."},
-  {"id": "fim-de-ciclo", "t": "10:31", "nota": "Os ciclos passam e o ribeiro seca: é preciso perceber o nível baixando e se preparar para mudar."},
-  {"id": "perda", "t": "14:26", "nota": "Quando a vida tira a pessoa de um lugar confortável, ele diz que Deus pode estar fechando a torneira para ela não perder o destino."},
-  {"id": "sem-recursos", "t": "18:26", "nota": "Quem se vê sem nada deve olhar para a mão, porque já tem o suficiente para viver o extraordinário."}
+  {
+   "id": "esperando",
+   "t": "06:35",
+   "nota": "A provisão que ainda não chegou à mão pode já estar preparada, porque Deus já deu a ordem."
+  },
+  {
+   "id": "fim-de-ciclo",
+   "t": "10:31",
+   "nota": "Os ciclos passam e o ribeiro seca: é preciso perceber o nível baixando e se preparar para mudar."
+  },
+  {
+   "id": "perda",
+   "t": "14:26",
+   "nota": "Quando a vida tira a pessoa de um lugar confortável, ele diz que Deus pode estar fechando a torneira para ela não perder o destino."
+  },
+  {
+   "id": "sem-recursos",
+   "t": "18:26",
+   "nota": "Quem se vê sem nada deve olhar para a mão, porque já tem o suficiente para viver o extraordinário."
+  }
  ],
- "personagens": ["Elias", "Acabe", "A viúva de Sarepta", "Adão", "Jesus"],
+ "personagens": [
+  "Elias",
+  "Acabe",
+  "A viúva de Sarepta",
+  "Adão",
+  "Jesus"
+ ],
  "passagens": [
-  {"ref": "1 Reis 17:1", "t": "00:00", "uso": "Elias profetiza a Acabe que não cairá orvalho nem chuva."},
-  {"ref": "1 Reis 17:2-3", "t": "01:18", "uso": "Deus manda Elias sair e se esconder no riacho de Querite."},
-  {"ref": "1 Reis 17:4", "t": "02:37", "uso": "Deus já tinha dado ordem aos corvos para alimentá-lo."},
-  {"ref": "Salmos 127:4", "t": "09:15", "uso": "Texto em que o cantor convidado conta que a Bíblia abriu, como flechas na mão do valente."},
-  {"ref": "1 Reis 17:7", "t": "10:31", "uso": "O riacho secou depois de algum tempo por falta de chuva."},
-  {"ref": "1 Reis 17:9", "t": "17:08", "uso": "Deus já ordenou a uma viúva de Sarepta que lhe dê comida."},
-  {"ref": "1 Reis 17:12", "t": "18:26", "uso": "A viúva diz que não tem pão, só um punhado de farinha."},
-  {"ref": "Gênesis 2:16", "t": "21:06", "uso": "Deus deu ao homem toda árvore do jardim, e a serpente apontou a que faltava."},
-  {"ref": "Salmos 118:24", "t": "21:06", "uso": "Este é o dia que o Senhor fez, para quem reconhece."},
-  {"ref": "João 6:9-11", "t": "25:04", "uso": "Jesus pergunta o que tem, recebe cinco pães e dois peixes e dá graças."},
-  {"ref": "1 Reis 17:14", "t": "33:05", "uso": "Não vai faltar farinha na panela nem azeite na botija."},
-  {"ref": "1 Reis 18:44", "t": "34:25", "uso": "Uma pequena nuvem do tamanho da mão de um homem como sinal de chuva."}
+  {
+   "ref": "1 Reis 17:1",
+   "t": "00:00",
+   "uso": "Elias profetiza a Acabe que não cairá orvalho nem chuva."
+  },
+  {
+   "ref": "1 Reis 17:2-3",
+   "t": "01:18",
+   "uso": "Deus manda Elias sair e se esconder no riacho de Querite."
+  },
+  {
+   "ref": "1 Reis 17:4",
+   "t": "02:37",
+   "uso": "Deus já tinha dado ordem aos corvos para alimentá-lo."
+  },
+  {
+   "ref": "Salmos 127:4",
+   "t": "09:15",
+   "uso": "Texto em que o cantor convidado conta que a Bíblia abriu, como flechas na mão do valente."
+  },
+  {
+   "ref": "1 Reis 17:7",
+   "t": "10:31",
+   "uso": "O riacho secou depois de algum tempo por falta de chuva."
+  },
+  {
+   "ref": "1 Reis 17:9",
+   "t": "17:08",
+   "uso": "Deus já ordenou a uma viúva de Sarepta que lhe dê comida."
+  },
+  {
+   "ref": "1 Reis 17:12",
+   "t": "18:26",
+   "uso": "A viúva diz que não tem pão, só um punhado de farinha."
+  },
+  {
+   "ref": "Gênesis 2:16",
+   "t": "21:06",
+   "uso": "Deus deu ao homem toda árvore do jardim, e a serpente apontou a que faltava."
+  },
+  {
+   "ref": "Salmos 118:24",
+   "t": "21:06",
+   "uso": "Este é o dia que o Senhor fez, para quem reconhece."
+  },
+  {
+   "ref": "João 6:9-11",
+   "t": "25:04",
+   "uso": "Jesus pergunta o que tem, recebe cinco pães e dois peixes e dá graças."
+  },
+  {
+   "ref": "1 Reis 17:14",
+   "t": "33:05",
+   "uso": "Não vai faltar farinha na panela nem azeite na botija."
+  },
+  {
+   "ref": "1 Reis 18:44",
+   "t": "34:25",
+   "uso": "Uma pequena nuvem do tamanho da mão de um homem como sinal de chuva."
+  }
  ],
  "achados": [
-  {"t": "01:18", "ref": "1 Reis 17:3", "observacao": "Depois de confrontar o rei, a primeira ordem de Deus a Elias é sair daqui e se esconder.", "conclusao": "Sair de cena não é sinal de que a pessoa está mal, é uma forma de se preservar. Quando Deus manda esconder, não inventa de aparecer."},
-  {"t": "02:37", "ref": "1 Reis 17:4", "observacao": "O texto não diz que Deus vai dar ordem aos corvos: ele diz que já deu. O verbo está no passado.", "conclusao": "Deus providencia antes aquilo de que a pessoa precisa, antes mesmo de ela saber que precisa. A mensagem não é Deus vai preparar, é já está tudo preparado."},
-  {"t": "11:50", "ref": "1 Reis 17:7", "observacao": "O riacho secou, e o texto não diz que Elias queria isso nem que o diabo o secou.", "conclusao": "O ribeiro era uma provisão temporária para um tempo de transição e não o último endereço do profeta. A frustração vem da expectativa posta nele."},
-  {"t": "14:26", "ref": "1 Reis 17:7", "observacao": "Ele lê o fim do riacho como obra de Deus, que fecha a torneira da provisão para Elias não perder o destino.", "conclusao": "Não foi o diabo que secou esse ribeiro, foi Deus que expulsou a pessoa dele. O ribeiro não é destino, é meio."},
-  {"t": "17:08", "ref": "1 Reis 17:9", "observacao": "Deus diz que já ordenou a uma viúva que dê comida a Elias, e a viúva chega a Sarepta em situação pior que a dele.", "conclusao": "O sustento pode vir de quem parece não ter nada, e a pessoa precisa estar atenta ao que Deus já ordenou."},
-  {"t": "18:26", "ref": "1 Reis 17:12", "observacao": "A viúva fala que não tem nenhum pedaço de pão, só um punhado de farinha. Um punhado é uma mão cheia.", "conclusao": "A mão está cheia e a boca insiste em dizer que está vazia. Quem só enxerga escassez não percebe que já tem o suficiente."},
-  {"t": "21:06", "ref": "Gênesis 2:16", "observacao": "Deus deu ao homem toda árvore do jardim, e a serpente chama a atenção para a que faltava.", "conclusao": "O diabo apresenta falta para tirar a capacidade de reconhecer o que Deus já deu, e o que não se reconhece não se desfruta."},
-  {"t": "25:04", "ref": null, "observacao": "Antes de multiplicar os pães e os peixes do menino, Jesus não reclama do pouco: levanta e dá graças.", "conclusao": "Só acessa a unção da multiplicação quem primeiro aprende gratidão. Jesus perguntou o que tem, não o que faltava."}
+  {
+   "t": "01:18",
+   "ref": "1 Reis 17:3",
+   "observacao": "Depois de confrontar o rei, a primeira ordem de Deus a Elias é sair daqui e se esconder.",
+   "conclusao": "Sair de cena não é sinal de que a pessoa está mal, é uma forma de se preservar. Quando Deus manda esconder, não inventa de aparecer."
+  },
+  {
+   "t": "02:37",
+   "ref": "1 Reis 17:4",
+   "observacao": "O texto não diz que Deus vai dar ordem aos corvos: ele diz que já deu. O verbo está no passado.",
+   "conclusao": "Deus providencia antes aquilo de que a pessoa precisa, antes mesmo de ela saber que precisa. A mensagem não é Deus vai preparar, é já está tudo preparado."
+  },
+  {
+   "t": "11:50",
+   "ref": "1 Reis 17:7",
+   "observacao": "O riacho secou, e o texto não diz que Elias queria isso nem que o diabo o secou.",
+   "conclusao": "O ribeiro era uma provisão temporária para um tempo de transição e não o último endereço do profeta. A frustração vem da expectativa posta nele."
+  },
+  {
+   "t": "14:26",
+   "ref": "1 Reis 17:7",
+   "observacao": "Ele lê o fim do riacho como obra de Deus, que fecha a torneira da provisão para Elias não perder o destino.",
+   "conclusao": "Não foi o diabo que secou esse ribeiro, foi Deus que expulsou a pessoa dele. O ribeiro não é destino, é meio."
+  },
+  {
+   "t": "17:08",
+   "ref": "1 Reis 17:9",
+   "observacao": "Deus diz que já ordenou a uma viúva que dê comida a Elias, e a viúva chega a Sarepta em situação pior que a dele.",
+   "conclusao": "O sustento pode vir de quem parece não ter nada, e a pessoa precisa estar atenta ao que Deus já ordenou."
+  },
+  {
+   "t": "18:26",
+   "ref": "1 Reis 17:12",
+   "observacao": "A viúva fala que não tem nenhum pedaço de pão, só um punhado de farinha. Um punhado é uma mão cheia.",
+   "conclusao": "A mão está cheia e a boca insiste em dizer que está vazia. Quem só enxerga escassez não percebe que já tem o suficiente."
+  },
+  {
+   "t": "21:06",
+   "ref": "Gênesis 2:16",
+   "observacao": "Deus deu ao homem toda árvore do jardim, e a serpente chama a atenção para a que faltava.",
+   "conclusao": "O diabo apresenta falta para tirar a capacidade de reconhecer o que Deus já deu, e o que não se reconhece não se desfruta."
+  },
+  {
+   "t": "25:04",
+   "ref": null,
+   "observacao": "Antes de multiplicar os pães e os peixes do menino, Jesus não reclama do pouco: levanta e dá graças.",
+   "conclusao": "Só acessa a unção da multiplicação quem primeiro aprende gratidão. Jesus perguntou o que tem, não o que faltava."
+  }
  ],
  "frases": [
-  {"t": "02:37", "texto": "Tem horas que sair de cena não é uma mensagem que você tá mal. É apenas uma forma de se preservar.", "destaque": false},
-  {"t": "05:15", "texto": "Porque Deus prepara o que o homem precisa antes do homem saber que vai precisar.", "destaque": true},
-  {"t": "11:50", "texto": "O problema aqui não é o ribeiro sem água.", "destaque": false},
-  {"t": "13:08", "texto": "Não coloque o seu coração em um ribeiro que pode se secar.", "destaque": true},
-  {"t": "14:26", "texto": "Não foi o diabo que secou esse ribeiro, fui eu que te expulsei dele.", "destaque": true},
-  {"t": "14:26", "texto": "E o ribeiro não é destino. O ribeiro é meio.", "destaque": false},
-  {"t": "15:44", "texto": "Eu preciso do Ribeiro, mas não dependo dele.", "destaque": false},
-  {"t": "15:44", "texto": "O pior erro de uma pessoa é quando ela passa a depender de ribeiros que podem se secar.", "destaque": false},
-  {"t": "18:26", "texto": "Às vezes a mão está cheia, mas a boca insiste em falar que ela tá vazia.", "destaque": true},
-  {"t": "19:46", "texto": "O diabo quer que você olhe pra escassez, que aí você não consegue perceber que você já tem o suficiente para viver o extraordinário.", "destaque": false},
-  {"t": "21:06", "texto": "Tudo que você não reconhece, você não desfruta.", "destaque": false},
-  {"t": "25:04", "texto": "Porque só acessa a unção da multiplicação quem primeiro aprende o que é gratidão.", "destaque": true},
-  {"t": "26:23", "texto": "Quem não agradece perde, quem agradece multiplica.", "destaque": false},
-  {"t": "31:49", "texto": "O que você chama de pouco, Deus chama de começo.", "destaque": true},
-  {"t": "33:05", "texto": "Ter uma palavra é muito melhor do que ter um bom planejamento.", "destaque": true},
-  {"t": "33:05", "texto": "O muito sem uma palavra de Deus pode acabar.", "destaque": false}
+  {
+   "t": "02:37",
+   "texto": "Tem horas que sair de cena não é uma mensagem que você tá mal. É apenas uma forma de se preservar.",
+   "destaque": false
+  },
+  {
+   "t": "05:15",
+   "texto": "Porque Deus prepara o que o homem precisa antes do homem saber que vai precisar.",
+   "destaque": true
+  },
+  {
+   "t": "11:50",
+   "texto": "O problema aqui não é o ribeiro sem água.",
+   "destaque": false
+  },
+  {
+   "t": "13:08",
+   "texto": "Não coloque o seu coração em um ribeiro que pode se secar.",
+   "destaque": true
+  },
+  {
+   "t": "14:26",
+   "texto": "Não foi o diabo que secou esse ribeiro, fui eu que te expulsei dele.",
+   "destaque": true
+  },
+  {
+   "t": "14:26",
+   "texto": "E o ribeiro não é destino. O ribeiro é meio.",
+   "destaque": false
+  },
+  {
+   "t": "15:44",
+   "texto": "Eu preciso do Ribeiro, mas não dependo dele.",
+   "destaque": false
+  },
+  {
+   "t": "15:44",
+   "texto": "O pior erro de uma pessoa é quando ela passa a depender de ribeiros que podem se secar.",
+   "destaque": false
+  },
+  {
+   "t": "18:26",
+   "texto": "Às vezes a mão está cheia, mas a boca insiste em falar que ela tá vazia.",
+   "destaque": true
+  },
+  {
+   "t": "19:46",
+   "texto": "O diabo quer que você olhe pra escassez, que aí você não consegue perceber que você já tem o suficiente para viver o extraordinário.",
+   "destaque": false
+  },
+  {
+   "t": "21:06",
+   "texto": "Tudo que você não reconhece, você não desfruta.",
+   "destaque": false
+  },
+  {
+   "t": "25:04",
+   "texto": "Porque só acessa a unção da multiplicação quem primeiro aprende o que é gratidão.",
+   "destaque": true
+  },
+  {
+   "t": "26:23",
+   "texto": "Quem não agradece perde, quem agradece multiplica.",
+   "destaque": false
+  },
+  {
+   "t": "31:49",
+   "texto": "O que você chama de pouco, Deus chama de começo.",
+   "destaque": true
+  },
+  {
+   "t": "33:05",
+   "texto": "Ter uma palavra é muito melhor do que ter um bom planejamento.",
+   "destaque": true
+  },
+  {
+   "t": "33:05",
+   "texto": "O muito sem uma palavra de Deus pode acabar.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "15:44", "tipo": "analogia", "titulo": "Preciso de você, mas não dependo", "resumo": "Diz ao pastor que prega com ele que precisa dele, mas não pode depender dele: se dependesse, no dia em que faltasse tudo daria errado. Precisa de pessoas e recursos, mas depende só de Deus."},
-  {"t": "33:05", "tipo": "ilustracao", "titulo": "O muito sem uma palavra", "resumo": "Conhece jogadores de futebol que ganharam muito e pessoas que ganharam na Mega-Sena, mas sem viver sobre uma palavra o muito acabou. O pouco com a palavra de Deus não falta."}
+  {
+   "t": "15:44",
+   "tipo": "analogia",
+   "titulo": "Preciso de você, mas não dependo",
+   "resumo": "Diz ao pastor que prega com ele que precisa dele, mas não pode depender dele: se dependesse, no dia em que faltasse tudo daria errado. Precisa de pessoas e recursos, mas depende só de Deus."
+  },
+  {
+   "t": "33:05",
+   "tipo": "ilustracao",
+   "titulo": "O muito sem uma palavra",
+   "resumo": "Conhece jogadores de futebol que ganharam muito e pessoas que ganharam na Mega-Sena, mas sem viver sobre uma palavra o muito acabou. O pouco com a palavra de Deus não falta."
+  }
  ],
  "aplicacoes": [
   "Reconhecer e agradecer pelo que Deus já colocou na sua mão antes de pedir mais.",
@@ -85,11 +329,30 @@
   "Confiar que a provisão que ainda não chegou já foi ordenada por Deus.",
   "Viver sobre uma palavra de Deus em vez de confiar só em planos e recursos."
  ],
- "apelo": {"t": "37:58", "tipo": "confissao-de-fe", "resumo": "Convida quem nunca fez a confissão pública de fé e quem se afastou a ficar de pé e ir à frente, conduz a oração de confissão, libera palavras sobre pessoas e convida a voltar na segunda seguinte para a continuação."},
+ "apelo": {
+  "t": "37:58",
+  "tipo": "confissao-de-fe",
+  "resumo": "Convida quem nunca fez a confissão pública de fé e quem se afastou a ficar de pé e ir à frente, conduz a oração de confissão, libera palavras sobre pessoas e convida a voltar na segunda seguinte para a continuação."
+ },
  "cuidados": [
-  {"t": "14:26", "tipo": "doutrina", "nota": "Lê o fim do riacho como Deus expulsando a pessoa do ribeiro. O texto diz que ele secou por falta de chuva, e atribuir a causa a Deus é leitura dele."},
-  {"t": "21:06", "tipo": "fato", "nota": "Põe na boca da serpente a frase 'ainda falta uma árvore'. É paráfrase dele, não está assim em Gênesis."},
-  {"t": "25:04", "tipo": "doutrina", "nota": "Ensina que só acessa a unção da multiplicação quem primeiro é grato. É leitura dele do gesto de Jesus de dar graças."}
+  {
+   "t": "14:26",
+   "tipo": "doutrina",
+   "nota": "Lê o fim do riacho como Deus expulsando a pessoa do ribeiro. O texto diz que ele secou por falta de chuva, e atribuir a causa a Deus é leitura dele."
+  },
+  {
+   "t": "21:06",
+   "tipo": "fato",
+   "nota": "Põe na boca da serpente a frase 'ainda falta uma árvore'. É paráfrase dele, não está assim em Gênesis."
+  },
+  {
+   "t": "25:04",
+   "tipo": "doutrina",
+   "nota": "Ensina que só acessa a unção da multiplicação quem primeiro é grato. É leitura dele do gesto de Jesus de dar graças."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "Vozes do pastor e do cantor convidado se alternam sem marcação, e de 27:43 a 37:58 a fala vem misturada ao canto."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Vozes do pastor e do cantor convidado se alternam sem marcação, e de 27:43 a 37:58 a fala vem misturada ao canto."
+ }
 }

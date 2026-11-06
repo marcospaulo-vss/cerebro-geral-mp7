@@ -8,6 +8,7 @@ grafia das referências; o que não dá para corrigir sozinho fica na lista de e
 """
 import json
 import pathlib
+import re
 import sys
 
 import comum
@@ -53,9 +54,21 @@ def validar(arq, trans, lim, corrigir):
             erros.append(f"{onde}: {e}")
         return False
 
+    def encaixar(item, chave):
+        """Leva o minuto de um limite de bloco ao início do parágrafo em que ele cai."""
+        nonlocal mudou
+        if item[chave] in tempos or not corrigir or not re.fullmatch(r"[0-9:]+", item[chave]):
+            return
+        seg = comum.segundos(item[chave])
+        item[chave] = [p["t"] for p in paras if p["seg"] <= seg][-1]
+        mudou = True
+
+    encaixar(d, "fim_ensino")
     conf_t(d["inicio_ensino"], "inicio_ensino")
     conf_t(d["fim_ensino"], "fim_ensino")
     for b in d["fora_do_ensino"]:
+        encaixar(b, "ini")
+        encaixar(b, "fim")
         conf_t(b["ini"], "fora_do_ensino.ini")
         conf_t(b["fim"], "fora_do_ensino.fim")
         if b["tipo"] not in VOC["tipos_fora"]:
