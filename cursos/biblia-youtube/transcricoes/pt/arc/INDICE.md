@@ -55,7 +55,7 @@ atualizado: 2026-11-05
 | Atos | Bíblia JFA Offline | 2:54:20 | na fila | |
 | [Romanos](52-romanos.md) | Bíblia JFA Offline | 1:21:35 | 8.968 | Legenda automática do YouTube (pt-orig) |
 | [1 Coríntios](53-1-corintios.md) | Bíblia JFA Offline | 1:19:26 | 8.742 | Legenda automática do YouTube (pt-orig) |
-| 2 Coríntios | Bíblia JFA Offline | 55:42 | na fila | |
+| [2 Coríntios](54-2-corintios.md) | Bíblia JFA Offline | 55:42 | 5.748 | Legenda automática do YouTube (pt-orig) |
 | Gálatas | Bíblia JFA Offline | 26:12 | na fila | |
 | Efésios | Bíblia JFA Offline | 25:24 | na fila | |
 | Filipenses | Bíblia JFA Offline | 19:46 | na fila | |

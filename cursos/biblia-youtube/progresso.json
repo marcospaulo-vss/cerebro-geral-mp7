@@ -782,7 +782,8 @@
   179,
   180,
   183,
-  184
+  184,
+  185
  ],
  "historico": [
   {
@@ -11675,6 +11676,20 @@
    "bytes_texto": 53406,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/53-1-corintios.md",
+   "commit": "fc028b0c"
+  },
+  {
+   "id": 185,
+   "tag": "[BIB-0185]",
+   "titulo": "2 Coríntios — ARC",
+   "fim": "2026-11-05 23:27:53",
+   "segundos": 107.3,
+   "videos": 13,
+   "palavras": 5748,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 35968,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/54-2-corintios.md",
    "commit": ""
   }
  ],
@@ -12021,13 +12036,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 184,
-  "tag": "[BIB-0184]",
-  "titulo": "1 Coríntios — ARC",
+  "msg_id": 185,
+  "tag": "[BIB-0185]",
+  "titulo": "2 Coríntios — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:23:51",
+  "inicio": "2026-11-05 23:26:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
