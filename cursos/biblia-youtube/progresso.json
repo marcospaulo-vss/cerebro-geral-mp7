@@ -688,7 +688,8 @@
   738,
   739,
   740,
-  741
+  741,
+  742
  ],
  "historico": [
   {
@@ -10265,6 +10266,20 @@
    "bytes_texto": 13474,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/08-rute.md",
+   "commit": "c1d168ba"
+  },
+  {
+   "id": 742,
+   "tag": "[BIB-0742]",
+   "titulo": "1 Samuel — WEB",
+   "fim": "2026-11-05 21:24:44",
+   "segundos": 254.8,
+   "videos": 31,
+   "palavras": 23702,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 132323,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/09-1-samuel.md",
    "commit": ""
   }
  ],
@@ -10597,13 +10612,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 741,
-  "tag": "[BIB-0741]",
-  "titulo": "Rute — WEB",
+  "msg_id": 742,
+  "tag": "[BIB-0742]",
+  "titulo": "1 Samuel — WEB",
   "modulo": "en/web",
-  "submodulo": "GodsWord",
+  "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:20:14",
+  "inicio": "2026-11-05 21:20:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
