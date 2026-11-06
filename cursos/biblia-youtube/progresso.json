@@ -781,7 +781,8 @@
   178,
   179,
   180,
-  183
+  183,
+  184
  ],
  "historico": [
   {
@@ -11660,6 +11661,20 @@
    "bytes_texto": 54591,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/52-romanos.md",
+   "commit": "2bf9e0ee"
+  },
+  {
+   "id": 184,
+   "tag": "[BIB-0184]",
+   "titulo": "1 Coríntios — ARC",
+   "fim": "2026-11-05 23:25:54",
+   "segundos": 123.3,
+   "videos": 16,
+   "palavras": 8742,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 53406,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -12006,13 +12021,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 183,
-  "tag": "[BIB-0183]",
-  "titulo": "Romanos — ARC",
+  "msg_id": 184,
+  "tag": "[BIB-0184]",
+  "titulo": "1 Coríntios — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:21:15",
+  "inicio": "2026-11-05 23:23:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
