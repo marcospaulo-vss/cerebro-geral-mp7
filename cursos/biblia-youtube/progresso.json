@@ -761,7 +761,8 @@
   153,
   154,
   155,
-  156
+  156,
+  157
  ],
  "historico": [
   {
@@ -11360,6 +11361,20 @@
    "bytes_texto": 96969,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/22-jo.md",
+   "commit": "5bf6732a"
+  },
+  {
+   "id": 157,
+   "tag": "[BIB-0157]",
+   "titulo": "Salmos — ARC",
+   "fim": "2026-11-05 22:29:28",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 38577,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 228645,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/23-salmos.md",
    "commit": ""
   }
  ],
@@ -11695,13 +11710,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 156,
-  "tag": "[BIB-0156]",
-  "titulo": "Jó — ARC",
+  "msg_id": 157,
+  "tag": "[BIB-0157]",
+  "titulo": "Salmos — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:29:05",
+  "inicio": "2026-11-05 22:29:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
