@@ -887,7 +887,8 @@
   547,
   581,
   585,
-  752
+  752,
+  770
  ],
  "historico": [
   {
@@ -13250,6 +13251,20 @@
    "bytes_texto": 246928,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/23-salmos.md",
+   "commit": "e7dd8093"
+  },
+  {
+   "id": 770,
+   "tag": "[BIB-0770]",
+   "titulo": "Ageu — WEB",
+   "fim": "2026-11-06 07:25:12",
+   "segundos": 60.6,
+   "videos": 1,
+   "palavras": 1073,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 6310,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/44-ageu.md",
    "commit": ""
   }
  ],
@@ -13543,7 +13558,6 @@
   "MZIrvrfrwv0": true,
   "AtLTCg28xNk": true,
   "X1WUrL6CtYo": true,
-  "E1wYngqTS1w": true,
   "oN7mLgLaQ_g": true,
   "ssKfj4DPs1Y": true,
   "N2bxX9U9X_M": true,
@@ -13697,7 +13711,8 @@
   "X1WUrL6CtYo": "o Whisper falhou"
  },
  "erros_whisper": {
-  "X1WUrL6CtYo": 2
+  "X1WUrL6CtYo": 2,
+  "E1wYngqTS1w": 1
  },
  "tentativas": {},
  "falhas": {},
@@ -13735,20 +13750,20 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 752,
-  "tag": "[BIB-0752]",
-  "titulo": "Salmos — WEB",
+  "msg_id": 770,
+  "tag": "[BIB-0770]",
+  "titulo": "Ageu — WEB",
   "modulo": "en/web",
-  "submodulo": "CISK AudioWorks",
+  "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-06 07:23:21",
+  "inicio": "2026-11-06 07:24:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 1332543530,
- "whisper_audio_s": 41647,
- "whisper_proc_s": 8442
+ "bytes_audio": 1343928074,
+ "whisper_audio_s": 42003,
+ "whisper_proc_s": 8498
 }

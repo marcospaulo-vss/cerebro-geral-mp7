@@ -45,7 +45,7 @@ atualizado: 2026-11-06
 | [Naum](41-naum.md) | GodsWord | 07:02 | 1.212 | Legenda automática do YouTube (en-orig) |
 | [Habacuque](42-habacuque.md) | GodsWord | 07:58 | 1.384 | Legenda automática do YouTube (en-orig) |
 | [Sofonias](43-sofonias.md) | GodsWord | 08:50 | 1.589 | Legenda automática do YouTube (en-orig) |
-| Ageu | GodsWord | 05:56 | na fila | |
+| [Ageu](44-ageu.md) | GodsWord | 05:56 | 1.073 | Whisper local (large-v3-turbo) |
 | [Zacarias](45-zacarias.md) | GodsWord | 34:07 | 6.162 | Legenda automática do YouTube (en-orig) |
 | [Malaquias](46-malaquias.md) | GodsWord | 09:18 | 1.731 | Legenda automática do YouTube (en-orig) |
 | [Mateus](47-mateus.md) | GodsWord | 2:06:36 | 22.903 | Legenda automática do YouTube (en-orig) |
