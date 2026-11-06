@@ -824,7 +824,8 @@
   101,
   102,
   103,
-  104
+  104,
+  106
  ],
  "historico": [
   {
@@ -12305,6 +12306,20 @@
    "bytes_texto": 7701,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/39-jonas.md",
+   "commit": "9432aa0a"
+  },
+  {
+   "id": 106,
+   "tag": "[BIB-0106]",
+   "titulo": "Naum — ARA",
+   "fim": "2026-11-06 01:40:43",
+   "segundos": 22.0,
+   "videos": 3,
+   "palavras": 1188,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 7684,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/41-naum.md",
    "commit": ""
   }
  ],
@@ -12630,7 +12645,8 @@
   "wui4oJjaPYU": true,
   "Pkh0Qm9gtME": true,
   "QYUh2mqAtag": true,
-  "56VqQRcbv_Q": true
+  "56VqQRcbv_Q": true,
+  "3rssKMfL3hM": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12665,13 +12681,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 104,
-  "tag": "[BIB-0104]",
-  "titulo": "Jonas — ARA",
+  "msg_id": 106,
+  "tag": "[BIB-0106]",
+  "titulo": "Naum — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:38:46",
+  "inicio": "2026-11-06 01:40:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
