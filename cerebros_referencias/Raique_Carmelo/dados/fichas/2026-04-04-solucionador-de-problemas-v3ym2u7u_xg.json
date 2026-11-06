@@ -1,0 +1,107 @@
+{
+ "video_id": "V3Ym2U7U_Xg",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "53:08",
+ "fora_do_ensino": [
+  {"ini": "53:08", "fim": "54:26", "tipo": "apelo"}
+ ],
+ "texto_base": ["1 Reis 17:1-16"],
+ "tese": "Deus prepara a provisão antes do destino, o ribeiro é passagem e não destino, e quem olha para o que falta perde a chave que Deus já pôs na sua mão, enquanto quem vive para resolver problemas é quem Deus usa.",
+ "resumo": "Ele parte de Elias, que anuncia a seca e recebe de Deus a ordem de se esconder no Querite. Os corvos já estavam ordenados: Deus prepara a provisão antes do destino. O ribeiro, porém, é passagem e não destino, e seca para o profeta seguir a palavra até Sarepta. Lá a viúva fala como quem acabou, com um punhado na mão. Daí vêm a chave que já está na mão, o pouco que a gratidão multiplica e o medo que impede o milagre. Passa por primícias e generosidade como posicionamento, e fecha com Davi e José como solucionadores de problemas, que Deus usa e a história lembra, com decreto de unção nova.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Elias anuncia a seca", "ideia": "Elias diz ao rei que não choverá. Acabe se casara com Jezabel, devota de Baal, deus da chuva, e a seca durou três anos e meio."},
+  {"t": "05:16", "titulo": "Esconda-se no Querite", "ideia": "Deus manda Elias sair de cena. Nem sempre sair de cena é sinal de estar mal: às vezes é Deus preservando e livrando de coisas piores."},
+  {"t": "09:19", "titulo": "Já dei ordem aos corvos", "ideia": "A ordem aos corvos está no passado: Deus já tinha providenciado antes de falar com o profeta. Nada pega Deus de surpresa."},
+  {"t": "14:37", "titulo": "A geografia profética", "ideia": "A ordem aos corvos não dizia onde, mas aonde Elias estivesse. Há coisas que só acontecem no lugar que Deus mandou, e Deus pode mudar a pessoa de geografia."},
+  {"t": "19:55", "titulo": "O ribeiro é passagem", "ideia": "Nada faltava a Elias no ribeiro, mas o ribeiro não era destino. Cuidado com o sucesso atual, e com o lugar em que os sonhos já viraram realidade."},
+  {"t": "26:27", "titulo": "Provisão, não destino", "ideia": "Com o maná que apodrecia e a festa no deserto de Êxodo 5, mostra que provisão é temporária e que a pessoa sempre tem algo para dar."},
+  {"t": "30:23", "titulo": "O ribeiro secou", "ideia": "O ribeiro seca, e não foi o diabo. Elias fica sem água, mas não sem palavra, e a provisão mora na palavra que leva a Sarepta."},
+  {"t": "33:03", "titulo": "A viúva de Sarepta", "ideia": "A viúva fala como quem não tem mais jeito. Quando pensa que é o fim, Deus manda um profeta, que passa na vida uma vez só."},
+  {"t": "37:00", "titulo": "A chave está na mão", "ideia": "Um punhado é uma mão cheia. Com Moisés, Davi e Sansão, mostra que o milagre está no que já está na mão, e que a mentalidade de escassez impede de ver."},
+  {"t": "41:11", "titulo": "O pouco que se agradece", "ideia": "Deus nunca usa o que falta, usa o que a pessoa tem. Jesus agradeceu antes de multiplicar os pães, e quem agradece multiplica o pouco."},
+  {"t": "43:50", "titulo": "Sem medo, Deus em primeiro e generosidade", "ideia": "Sem medo não há milagre. Honrar a Deus com as primícias e ser generoso é posição de quem ajuda, e não de quem vive pedindo."},
+  {"t": "49:08", "titulo": "O solucionador de problemas", "ideia": "A pessoa é lembrada pelos problemas que causa ou resolve. Davi e José chegaram ao palácio por resolver problemas, e quem vive para isso vê as bênçãos correrem atrás."}
+ ],
+ "temas": ["provisao-e-abundancia", "destino-e-direcao", "tempos-estacoes-ciclos", "dinheiro-e-generosidade", "memoria-e-gratidao", "servico-e-trabalho"],
+ "situacoes": [
+  {"id": "ansioso", "t": "10:37", "nota": "Deus não vai preparar o seu futuro: já está tudo preparado."},
+  {"id": "decisao", "t": "17:12", "nota": "Deus habilita a ler onde a pessoa deve estar e com quem deve caminhar."},
+  {"id": "bom-momento", "t": "19:55", "nota": "Cuidado com o que se enxerga como sucesso atual, para não acomodar e perder o que Deus tem."},
+  {"id": "fim-de-ciclo", "t": "26:27", "nota": "Não colocar o coração em ribeiros que Deus nunca disse que durariam para sempre."},
+  {"id": "perda", "t": "30:23", "nota": "Quem chora por ribeiros que secaram não tem noção do que Deus preparou."},
+  {"id": "sem-recursos", "t": "37:00", "nota": "O pouco na mão pode não bastar, mas na mão de Deus basta: o milagre já está no que a pessoa tem."},
+  {"id": "servir", "t": "49:08", "nota": "Ser solucionador de problemas na família, na empresa e nas relações."}
+ ],
+ "personagens": ["Elias", "Acabe", "Jezabel", "José", "Abraão", "Moisés", "Davi", "Sansão", "Jesus", "Salomão"],
+ "passagens": [
+  {"ref": "1 Reis 17:1-16", "t": "00:00", "uso": "Texto-base: Elias, o Querite, os corvos e a viúva de Sarepta."},
+  {"ref": "1 Reis 17:2-4", "t": "04:00", "uso": "Deus manda Elias se esconder no Querite e ordena aos corvos que o sustentem."},
+  {"ref": "Gênesis 12:1", "t": "17:12", "uso": "Abraão deve sair da terra para ir ao lugar que Deus mostrar."},
+  {"ref": "Gênesis 15:5", "t": "22:31", "uso": "Deus manda Abraão olhar as estrelas e ver se pode contá-las."},
+  {"ref": "1 Coríntios 2:9", "t": "22:31", "uso": "Nem olhos viram o que Deus preparou aos que o amam."},
+  {"ref": "Êxodo 16", "t": "26:27", "uso": "O maná guardado para o dia seguinte apodrece."},
+  {"ref": "Êxodo 5:1", "t": "27:46", "uso": "Deus quer que o povo escravo faça uma festa no deserto."},
+  {"ref": "1 Reis 17:7-9", "t": "30:23", "uso": "O riacho seca e Deus manda Elias a Sarepta, onde há uma viúva."},
+  {"ref": "Mateus 14:29", "t": "31:43", "uso": "Sair do barco e caminhar sobre as águas: o chão aparece ao caminhar na palavra."},
+  {"ref": "1 Reis 17:12", "t": "33:03", "uso": "A viúva tem só um punhado de farinha e fará a última refeição."},
+  {"ref": "Êxodo 4:2", "t": "37:00", "uso": "O cajado na mão de Moisés."},
+  {"ref": "1 Samuel 17:40", "t": "37:00", "uso": "O que Davi tinha na mão contra Golias."},
+  {"ref": "Juízes 15:15", "t": "37:00", "uso": "A queixada de jumento na mão de Sansão."},
+  {"ref": "Mateus 14:13-21", "t": "41:11", "uso": "Os cinco mil alimentados: Jesus pergunta o que eles têm, não o que falta."},
+  {"ref": "Provérbios 3:9-10", "t": "43:50", "uso": "Honrar o Senhor com as primícias e os celeiros transbordarão."},
+  {"ref": "Atos 20:35", "t": "46:27", "uso": "É melhor dar do que receber, lido como posicionamento."},
+  {"ref": "Provérbios 11:25", "t": "46:27", "uso": "A alma generosa prosperará."},
+  {"ref": "Eclesiastes 10:7", "t": "47:48", "uso": "Servos a cavalo e príncipes a pé: gente que tem e é miserável, gente que não tem e é generosa."},
+  {"ref": "1 Samuel 16:14-23", "t": "50:27", "uso": "Davi é chamado ao palácio para tocar para Saul, resolvendo um problema."},
+  {"ref": "Gênesis 41", "t": "50:27", "uso": "José interpreta o sonho do faraó e chega a governador."},
+  {"ref": "Gênesis 12:2", "t": "51:47", "uso": "Deus diz a Abraão que seria uma bênção, e as bênçãos o seguiriam."}
+ ],
+ "achados": [
+  {"t": "09:19", "ref": "1 Reis 17:4", "observacao": "Na versão que ele usa, Deus diz que já deu ordem aos corvos, no passado, e não que dará.", "conclusao": "Deus já tinha providenciado a provisão antes de falar com Elias. A mensagem é que Deus já preparou."},
+  {"t": "15:54", "ref": "1 Reis 17:4", "observacao": "Deus mandou os corvos irem atrás de Elias aonde quer que ele estivesse, e não ao Querite.", "conclusao": "Há uma geografia profética onde o milagre acontece, e algumas coisas não ocorrem em qualquer lugar."},
+  {"t": "19:55", "ref": "1 Reis 17:5", "observacao": "No ribeiro nada faltava a Elias, mas o ribeiro era só passagem.", "conclusao": "Não faltar nada hoje não significa que já se viveu tudo o que Deus tem."},
+  {"t": "30:23", "ref": "1 Reis 17:7", "observacao": "O texto diz que o riacho secou por falta de chuva, e não que o diabo o secou.", "conclusao": "Tem horas que, se Deus não secar o ribeiro, a pessoa perde o destino."},
+  {"t": "31:43", "ref": "1 Reis 17:8-9", "observacao": "Elias fica sem água, mas não sem palavra: Deus o manda imediatamente a Sarepta.", "conclusao": "A provisão mora na palavra. Quem caminha pela visão que Deus dá vê a provisão chegar."},
+  {"t": "33:03", "ref": "1 Reis 17:9", "observacao": "Deus ordena a uma viúva, uma improvável, que sustente Elias, e ela fala como quem não tem mais jeito.", "conclusao": "Quando ela pensou que era o fim, Deus pôs um profeta no caminho, e há profetas que passam na vida só uma vez."},
+  {"t": "35:41", "ref": "1 Reis 17:12", "observacao": "A viúva diz que só tem um punhado de farinha, e um punhado é uma mão cheia.", "conclusao": "A pessoa reclama que não tem o suficiente com a mão cheia de coisa para Deus fazer milagre."},
+  {"t": "43:50", "ref": "1 Reis 17:13", "observacao": "Elias manda a viúva fazer primeiro um pequeno bolo, antes de fazer para si e para o filho.", "conclusao": "A abundância se libera com um princípio: Deus em primeiro lugar, ou ele não está."}
+ ],
+ "frases": [
+  {"t": "08:00", "texto": "Você não tá atrasado. Você está sendo preservado.", "destaque": true},
+  {"t": "08:00", "texto": "Deus está te escondendo para te livrar de coisas piores.", "destaque": false},
+  {"t": "10:37", "texto": "Deus não vai preparar o teu futuro. Já está tudo preparado.", "destaque": true},
+  {"t": "11:54", "texto": "Nada pega Deus de surpresa.", "destaque": true},
+  {"t": "26:27", "texto": "Então, cuidado para não colocar o coração em ribeiros, que Deus nunca falou que vai durar para sempre.", "destaque": true},
+  {"t": "29:06", "texto": "Você sempre tem algo para dar.", "destaque": false},
+  {"t": "29:06", "texto": "A tua promessa, querido, primeiro, ela começa com uma mudança de mentalidade.", "destaque": false},
+  {"t": "30:23", "texto": "Tem horas que se Deus não secar o ribeiro, a gente perde o nosso destino.", "destaque": false},
+  {"t": "38:20", "texto": "Deus já colocou a chave na tua mão.", "destaque": true},
+  {"t": "39:50", "texto": "Quem vive olhando para o que não tem, nunca terá o suficiente.", "destaque": true},
+  {"t": "41:11", "texto": "Então, pare de supervalorizar o que falta e começa a celebrar Deus pelo que tem.", "destaque": false},
+  {"t": "46:27", "texto": "Porque quem é generoso já não tá mais na posição de pedinte.", "destaque": false},
+  {"t": "49:08", "texto": "Você é um solucionador de problemas ou você é um criador de problemas?", "destaque": true},
+  {"t": "51:47", "texto": "Quem vive para resolver problema, as bênçãos correm atrás dele.", "destaque": true},
+  {"t": "53:08", "texto": "Resolva os problemas que os seus problemas vão ser resolvidos.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "01:20", "tipo": "analogia", "titulo": "São Pedro e a chuva", "resumo": "Para explicar Baal, deus da chuva, lembra a avó católica dizendo que São Pedro mandaria chuva: o povo atribuía a chuva a outro."},
+  {"t": "21:13", "tipo": "analogia", "titulo": "Aluguel em dia e ônibus", "resumo": "Quem paga o aluguel em dia ou consegue pagar o ônibus não deve concluir que viverá assim para sempre. Deus prover não significa que ele não tem mais."}
+ ],
+ "aplicacoes": [
+  "Aceitar sair de cena quando Deus manda se esconder, sem correr atrás de visibilidade.",
+  "Não colocar o coração em ribeiros que Deus não prometeu que durariam, e seguir a palavra quando um seca.",
+  "Olhar para o que já tem na mão, agradecer por isso e entregar a Deus.",
+  "Colocar Deus em primeiro lugar e viver como quem ajuda, não como quem pede.",
+  "Decidir ser solucionador de problemas na família, na empresa e onde passar."
+ ],
+ "apelo": {"t": "53:08", "tipo": "ministracao", "resumo": "Encerra com decretos de unção nova sobre os presentes, para resolver problemas que ninguém resolve, com ousadia, conquista e multiplicação, e convida quem é batizado com o Espírito Santo a falar em línguas."},
+ "cuidados": [
+  {"t": "26:27", "tipo": "fato", "nota": "Fala em 2 milhões de hebreus no deserto comendo maná. O número é estimativa, não vem do texto."},
+  {"t": "30:23", "tipo": "legenda", "nota": "O fim do parágrafo ('de se envolver uma abundante chuva, fica presa a Ribeiro') não faz sentido na legenda. Não citar."},
+  {"t": "42:29", "tipo": "conselho", "nota": "Diz que agradecer pelo salário o multiplica e que vai passar a sobrar no mercado. É promessa de resultado financeiro que o texto bíblico não garante."},
+  {"t": "43:50", "tipo": "doutrina", "nota": "Liga a abundância a honrar a Deus com as primícias (Provérbios 3:9) e diz que não existe milagre onde o medo impera. É leitura de prosperidade dele, que outros contestam."}
+ ],
+ "qualidade": {"legenda": "ruim", "obs": "A pregação é em dupla com outro pastor, sem identificação de quem fala, com eco e canto misturados à fala, e por isso as frases vêm só de trechos com as marcas de voz dele."}
+}
