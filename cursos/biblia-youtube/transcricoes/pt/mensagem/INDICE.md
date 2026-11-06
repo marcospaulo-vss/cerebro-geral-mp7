@@ -65,7 +65,7 @@ atualizado: 2026-11-06
 | [1 Timóteo](61-1-timoteo.md) | Ponto com a Palavra | 18:48 | 2.461 | Legenda automática do YouTube (pt-orig) |
 | [2 Timóteo](62-2-timoteo.md) | Ponto com a Palavra | 13:20 | 1.768 | Legenda automática do YouTube (pt-orig) |
 | Tito | Ponto com a Palavra | 08:02 | na fila | |
-| Filemom | Ponto com a Palavra | 03:18 | na fila | |
+| [Filemom](64-filemom.md) | Ponto com a Palavra | 03:18 | 451 | Legenda automática do YouTube (pt-orig) |
 | Hebreus | Ponto com a Palavra | 55:20 | na fila | |
 | Tiago | Ponto com a Palavra | 18:00 | na fila | |
 | 1 Pedro | Ponto com a Palavra | 20:45 | na fila | |
