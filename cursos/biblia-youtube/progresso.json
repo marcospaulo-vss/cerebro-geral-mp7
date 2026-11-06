@@ -890,7 +890,8 @@
   752,
   770,
   790,
-  948
+  948,
+  954
  ],
  "historico": [
   {
@@ -13295,6 +13296,20 @@
    "bytes_texto": 127998,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/22-jo.md",
+   "commit": "ac5df26a"
+  },
+  {
+   "id": 954,
+   "tag": "[BIB-0954]",
+   "titulo": "Jeremias — Cid Moreira",
+   "fim": "2026-11-06 11:24:45",
+   "segundos": 5694.5,
+   "videos": 1,
+   "palavras": 41436,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 245597,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/30-jeremias.md",
    "commit": ""
   }
  ],
@@ -13310,7 +13325,6 @@
   "vCoHRRHFeug": true,
   "YIydh1JELoY": true,
   "_RRfFuSzeRg": true,
-  "kBbklanynDs": true,
   "NtyBGdU1hxs": true,
   "zXw2Lgn4pbE": true,
   "L_KPdostGJ0": true,
@@ -13776,22 +13790,22 @@
    "motivo": "livro com capítulo faltando"
   }
  ],
- "pid": 56847,
+ "pid": 8009,
  "em_andamento": {
-  "msg_id": 948,
-  "tag": "[BIB-0948]",
-  "titulo": "Jó — Cid Moreira",
+  "msg_id": 954,
+  "tag": "[BIB-0954]",
+  "titulo": "Jeremias — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-06 07:26:03",
+  "inicio": "2026-11-06 09:49:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 1752050698,
- "whisper_audio_s": 54757,
- "whisper_proc_s": 11593
+ "bytes_audio": 2573074936,
+ "whisper_audio_s": 80414,
+ "whisper_proc_s": 17151
 }

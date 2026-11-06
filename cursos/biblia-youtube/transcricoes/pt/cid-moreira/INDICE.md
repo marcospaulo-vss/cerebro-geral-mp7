@@ -32,7 +32,7 @@ atualizado: 2026-11-06
 | [Eclesiastes](25-eclesiastes.md) | Holy Bible | 1:00:02 | 5.330 | Legenda automática do YouTube (pt-orig) |
 | [Cânticos](26-cantares.md) | Holy Bible | 30:49 | 2.692 | Legenda automática do YouTube (pt-orig) |
 | [Isaías](29-isaias.md) | Holy Bible | 6:49:14 | 35.551 | Legenda automática do YouTube (pt-orig) |
-| Jeremias | Holy Bible | 7:07:37 | na fila | |
+| [Jeremias](30-jeremias.md) | Holy Bible | 7:07:37 | 41.436 | Whisper local (large-v3-turbo) |
 | [Lamentações](31-lamentacoes.md) | Holy Bible | 34:23 | 3.180 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Holy Bible | 5:49:12 | na fila | |
 | [Daniel](34-daniel.md) | Holy Bible | 2:01:41 | 10.728 | Legenda automática do YouTube (pt-orig) |
