@@ -37,7 +37,7 @@ atualizado: 2026-11-06
 | [Ezequiel](33-ezequiel.md) | Ponto com a Palavra | 4:20:56 | 34.012 | Legenda automática do YouTube (pt-orig) |
 | [Daniel](34-daniel.md) | Ponto com a Palavra | 1:18:42 | 10.533 | Legenda automática do YouTube (pt-orig) |
 | [Oseias](35-oseias.md) | Ponto com a Palavra | 36:49 | 4.667 | Legenda automática do YouTube (pt-orig) |
-| Joel | Ponto com a Palavra | 14:00 | na fila | |
+| [Joel](36-joel.md) | Ponto com a Palavra | 14:00 | 1.781 | Legenda automática do YouTube (pt-orig) |
 | Amós | Ponto com a Palavra | 28:46 | na fila | |
 | Obadias | Ponto com a Palavra | 04:27 | na fila | |
 | Jonas | Ponto com a Palavra | 09:21 | na fila | |
