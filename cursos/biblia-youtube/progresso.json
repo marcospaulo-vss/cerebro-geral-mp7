@@ -774,7 +774,8 @@
   170,
   171,
   173,
-  174
+  174,
+  175
  ],
  "historico": [
   {
@@ -11555,6 +11556,20 @@
    "bytes_texto": 9346,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/43-sofonias.md",
+   "commit": "e02c6d4b"
+  },
+  {
+   "id": 175,
+   "tag": "[BIB-0175]",
+   "titulo": "Ageu — ARC",
+   "fim": "2026-11-05 23:00:55",
+   "segundos": 14.5,
+   "videos": 2,
+   "palavras": 1054,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 6604,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/44-ageu.md",
    "commit": ""
   }
  ],
@@ -11898,13 +11913,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 174,
-  "tag": "[BIB-0174]",
-  "titulo": "Sofonias — ARC",
+  "msg_id": 175,
+  "tag": "[BIB-0175]",
+  "titulo": "Ageu — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:00:06",
+  "inicio": "2026-11-05 23:00:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
