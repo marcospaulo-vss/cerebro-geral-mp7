@@ -810,7 +810,8 @@
   85,
   86,
   87,
-  88
+  88,
+  90
  ],
  "historico": [
   {
@@ -12095,6 +12096,20 @@
    "bytes_texto": 55412,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/16-neemias.md",
+   "commit": "c69ae95e"
+  },
+  {
+   "id": 90,
+   "tag": "[BIB-0090]",
+   "titulo": "Jó — ARA",
+   "fim": "2026-11-06 00:45:30",
+   "segundos": 311.9,
+   "videos": 42,
+   "palavras": 17013,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 102058,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/22-jo.md",
    "commit": ""
   }
  ],
@@ -12416,7 +12431,8 @@
   "s2ejouVAi0Y": true,
   "KtGvRKXl8Sc": true,
   "PbxPgVWiU9Q": true,
-  "ydE_jheNaNU": true
+  "ydE_jheNaNU": true,
+  "wui4oJjaPYU": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12451,13 +12467,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 88,
-  "tag": "[BIB-0088]",
-  "titulo": "Neemias — ARA",
+  "msg_id": 90,
+  "tag": "[BIB-0090]",
+  "titulo": "Jó — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 00:37:13",
+  "inicio": "2026-11-06 00:40:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

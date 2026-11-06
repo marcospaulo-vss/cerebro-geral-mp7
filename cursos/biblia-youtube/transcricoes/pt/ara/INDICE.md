@@ -26,7 +26,7 @@ atualizado: 2026-11-06
 | [Esdras](15-esdras.md) | Ponto com a Palavra | 53:08 | 6.449 | Legenda automática do YouTube (pt-orig) |
 | [Neemias](16-neemias.md) | Ponto com a Palavra | 1:16:10 | 9.099 | Legenda automática do YouTube (pt-orig) |
 | Ester | Ponto com a Palavra | 39:11 | na fila | |
-| Jó | Ponto com a Palavra | 2:11:46 | na fila | |
+| [Jó](22-jo.md) | Ponto com a Palavra | 2:11:46 | 17.013 | Legenda automática do YouTube (pt-orig) |
 | Salmos | Ponto com a Palavra | 5:25:51 | na fila | |
 | Provérbios | Ponto com a Palavra | 1:51:46 | na fila | |
 | Eclesiastes | Ponto com a Palavra | 39:12 | na fila | |
