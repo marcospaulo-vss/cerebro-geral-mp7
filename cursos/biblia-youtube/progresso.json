@@ -813,7 +813,8 @@
   88,
   90,
   92,
-  93
+  93,
+  94
  ],
  "historico": [
   {
@@ -12140,6 +12141,20 @@
    "bytes_texto": 30568,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/25-eclesiastes.md",
+   "commit": "48247bb7"
+  },
+  {
+   "id": 94,
+   "tag": "[BIB-0094]",
+   "titulo": "Cânticos — ARA",
+   "fim": "2026-11-06 01:10:53",
+   "segundos": 59.7,
+   "videos": 8,
+   "palavras": 2461,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 15240,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/26-cantares.md",
    "commit": ""
   }
  ],
@@ -12500,13 +12515,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 93,
-  "tag": "[BIB-0093]",
-  "titulo": "Eclesiastes — ARA",
+  "msg_id": 94,
+  "tag": "[BIB-0094]",
+  "titulo": "Cânticos — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:08:14",
+  "inicio": "2026-11-06 01:09:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
