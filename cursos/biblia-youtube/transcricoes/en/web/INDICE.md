@@ -34,7 +34,7 @@ atualizado: 2026-11-05
 | [Isaías](29-isaias.md) | GodsWord | 3:43:00 | 36.618 | Legenda automática do YouTube (en-orig) |
 | [Jeremias](30-jeremias.md) | GodsWord | 4:11:40 | 42.664 | Legenda automática do YouTube (en-orig) |
 | [Lamentações](31-lamentacoes.md) | GodsWord | 19:06 | 3.412 | Legenda automática do YouTube (en-orig) |
-| Ezequiel | GodsWord | 3:43:08 | na fila | |
+| [Ezequiel](33-ezequiel.md) | GodsWord | 3:43:08 | 38.850 | Legenda automática do YouTube (en-orig) |
 | Daniel | GodsWord | 1:05:36 | na fila | |
 | Oseias | GodsWord | 29:42 | na fila | |
 | Joel | GodsWord | 10:47 | na fila | |
