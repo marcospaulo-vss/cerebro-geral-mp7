@@ -44,7 +44,7 @@ atualizado: 2026-11-06
 | [Miqueias](40-miqueias.md) | Ponto com a Palavra | 26:09 | 3.281 | Legenda automática do YouTube (pt-orig) |
 | Naum | Ponto com a Palavra | 11:30 | na fila | |
 | [Habacuque](42-habacuque.md) | Ponto com a Palavra | 12:46 | 1.500 | Legenda automática do YouTube (pt-orig) |
-| Sofonias | Ponto com a Palavra | 13:58 | na fila | |
+| [Sofonias](43-sofonias.md) | Ponto com a Palavra | 13:58 | 1.678 | Legenda automática do YouTube (pt-orig) |
 | Ageu | Ponto com a Palavra | 09:44 | na fila | |
 | Zacarias | Ponto com a Palavra | 50:05 | na fila | |
 | Malaquias | Ponto com a Palavra | 17:05 | na fila | |
