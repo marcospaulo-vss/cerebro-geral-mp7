@@ -5,81 +5,339 @@
  "inicio_ensino": "00:05",
  "fim_ensino": "50:22",
  "fora_do_ensino": [
-  {"ini": "44:53", "fim": "46:12", "tipo": "louvor"},
-  {"ini": "50:22", "fim": "51:39", "tipo": "louvor"},
-  {"ini": "51:39", "fim": "1:02:55", "tipo": "apelo"}
+  {
+   "ini": "44:53",
+   "fim": "46:12",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "50:22",
+   "fim": "51:39",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "51:39",
+   "fim": "1:02:25",
+   "tipo": "apelo"
+  }
  ],
- "texto_base": ["1 Reis 18:41-44"],
+ "texto_base": [
+  "1 Reis 18:41-44"
+ ],
  "tese": "Estar no mesmo lugar não é estar na mesma frequência: o que Deus faz a pessoa ouvir nem sempre combina com o cenário, e só ouve a chuva abundante quem ora, mesmo quando a nuvem é pequena.",
  "resumo": "Ele retoma 1 Reis 18 no ponto em que Acabe chama Elias de perturbador de Israel. A resposta de Elias mostra que quem sabe quem é em Deus não se paralisa com críticas nem se perde com elogios. Depois do desafio no Carmelo, Elias manda Acabe comer e beber porque ouve o ruído de uma chuva abundante, mas o servo volta dizendo que não há nada. Disso vem a ideia central: o que Deus faz ouvir nem sempre combina com o cenário, e estar no mesmo lugar não é estar na mesma frequência. Ele conta o próprio caso, a palavra que não combinava com a casa. A chuva vem de uma nuvem pequena como a mão de um homem. Termina chamando os afastados ao altar.",
  "movimentos": [
-  {"t": "00:05", "titulo": "Retomada da série", "ideia": "Recapitula que o rei procurou Elias por toda a terra e não o achou, porque ninguém encontra quem Deus esconde, e segue para 1 Reis 18."},
-  {"t": "02:40", "titulo": "O perturbador de Israel", "ideia": "Acabe chama Elias de perturbador por causa da seca de três anos e meio, que gerou colapso religioso, político e econômico, e o culpa pelo caos."},
-  {"t": "04:02", "titulo": "Identidade acima do rótulo", "ideia": "Elias devolve a culpa a Acabe e à casa do pai. Quem tem identidade em Deus não se perde nos elogios nem para nas críticas."},
-  {"t": "10:29", "titulo": "O desafio no Carmelo", "ideia": "Elias, sozinho contra 850 profetas, deixa os adversários começarem primeiro, zomba deles ao meio-dia e, resumindo, Deus responde com fogo."},
-  {"t": "15:48", "titulo": "O som da chuva e o servo que não vê nada", "ideia": "Elias manda Acabe comer e beber porque ouve uma chuva abundante e ora enquanto o rei come. O servo olha o mar e diz que não há nada."},
-  {"t": "18:34", "titulo": "Palavras que não combinam com o cenário", "ideia": "Muitas vezes o que Deus fala não se encaixa com o que a pessoa vive. Ele conta o próprio caso e conclui que Deus não consulta o passado para determinar o futuro."},
-  {"t": "32:56", "titulo": "Mesmo lugar, outra frequência", "ideia": "O rei, o servo e Elias estavam no mesmo lugar e só Elias ouviu. Quem está no ambiente certo pode estar na frequência errada."},
-  {"t": "36:55", "titulo": "Quem contraria nem sempre quer o mal", "ideia": "Muitos contrariam a postura de fé porque estão em outra frequência. A pessoa deve manter firme o som que ouviu."},
-  {"t": "39:33", "titulo": "A nuvem pequena", "ideia": "O servo volta sete vezes e na sétima vê uma nuvem como a mão de um homem. Deus não precisa de grandes nuvens para mandar grandes chuvas."},
-  {"t": "46:12", "titulo": "Todas as áreas inundadas", "ideia": "Declara que a chuva será abundante sobre família, emoções, finanças, empresas e ministério."},
-  {"t": "48:56", "titulo": "O som da novidade", "ideia": "Elias, ouvindo o som da novidade, não chora mais por um ribeiro. Só chora quem não se envolve com esse som."}
+  {
+   "t": "00:05",
+   "titulo": "Retomada da série",
+   "ideia": "Recapitula que o rei procurou Elias por toda a terra e não o achou, porque ninguém encontra quem Deus esconde, e segue para 1 Reis 18."
+  },
+  {
+   "t": "02:40",
+   "titulo": "O perturbador de Israel",
+   "ideia": "Acabe chama Elias de perturbador por causa da seca de três anos e meio, que gerou colapso religioso, político e econômico, e o culpa pelo caos."
+  },
+  {
+   "t": "04:02",
+   "titulo": "Identidade acima do rótulo",
+   "ideia": "Elias devolve a culpa a Acabe e à casa do pai. Quem tem identidade em Deus não se perde nos elogios nem para nas críticas."
+  },
+  {
+   "t": "10:29",
+   "titulo": "O desafio no Carmelo",
+   "ideia": "Elias, sozinho contra 850 profetas, deixa os adversários começarem primeiro, zomba deles ao meio-dia e, resumindo, Deus responde com fogo."
+  },
+  {
+   "t": "15:48",
+   "titulo": "O som da chuva e o servo que não vê nada",
+   "ideia": "Elias manda Acabe comer e beber porque ouve uma chuva abundante e ora enquanto o rei come. O servo olha o mar e diz que não há nada."
+  },
+  {
+   "t": "18:34",
+   "titulo": "Palavras que não combinam com o cenário",
+   "ideia": "Muitas vezes o que Deus fala não se encaixa com o que a pessoa vive. Ele conta o próprio caso e conclui que Deus não consulta o passado para determinar o futuro."
+  },
+  {
+   "t": "32:56",
+   "titulo": "Mesmo lugar, outra frequência",
+   "ideia": "O rei, o servo e Elias estavam no mesmo lugar e só Elias ouviu. Quem está no ambiente certo pode estar na frequência errada."
+  },
+  {
+   "t": "36:55",
+   "titulo": "Quem contraria nem sempre quer o mal",
+   "ideia": "Muitos contrariam a postura de fé porque estão em outra frequência. A pessoa deve manter firme o som que ouviu."
+  },
+  {
+   "t": "39:33",
+   "titulo": "A nuvem pequena",
+   "ideia": "O servo volta sete vezes e na sétima vê uma nuvem como a mão de um homem. Deus não precisa de grandes nuvens para mandar grandes chuvas."
+  },
+  {
+   "t": "46:12",
+   "titulo": "Todas as áreas inundadas",
+   "ideia": "Declara que a chuva será abundante sobre família, emoções, finanças, empresas e ministério."
+  },
+  {
+   "t": "48:56",
+   "titulo": "O som da novidade",
+   "ideia": "Elias, ouvindo o som da novidade, não chora mais por um ribeiro. Só chora quem não se envolve com esse som."
+  }
  ],
- "temas": ["palavra-e-revelacao", "promessas-de-deus", "oracao-jejum-consagracao", "identidade-e-escolha", "ambientes-e-relacionamentos", "fe-e-confianca"],
+ "temas": [
+  "palavra-e-revelacao",
+  "promessas-de-deus",
+  "oracao-jejum-consagracao",
+  "identidade-e-escolha",
+  "ambientes-e-relacionamentos",
+  "fe-e-confianca"
+ ],
  "situacoes": [
-  {"id": "criticas", "t": "09:11", "nota": "Quem tem identidade em Deus não se perde com elogios nem para com as críticas, e deve parar de se preocupar com o que falam."},
-  {"id": "casamento-familia", "t": "19:53", "nota": "Mesmo com a família em crise, ele declara que Deus está agindo enquanto a pessoa está no culto."},
-  {"id": "sem-resultado", "t": "21:11", "nota": "A pessoa ouve palavra de Deus e, ao sair, a empresa não cresce: o que Deus fala nem sempre se encaixa no cenário."},
-  {"id": "amizades", "t": "38:15", "nota": "Quem está em outra frequência não entende o posicionamento de fé: não saia da frequência certa por causa de quem está na errada."},
-  {"id": "esperando", "t": "39:33", "nota": "O servo precisou voltar sete vezes antes de ver a nuvem: a resposta pode vir pequena e depois de insistir."},
-  {"id": "fe-fraca", "t": "42:13", "nota": "Quem espera grandes sinais para crer deve valorizar os pequenos pontos de apoio que Deus já levantou."},
-  {"id": "afastado", "t": "51:39", "nota": "Quem parou de viver o propósito por causa de um cenário contraditório pode voltar a se envolver com o que Deus falou."}
+  {
+   "id": "criticas",
+   "t": "09:11",
+   "nota": "Quem tem identidade em Deus não se perde com elogios nem para com as críticas, e deve parar de se preocupar com o que falam."
+  },
+  {
+   "id": "casamento-familia",
+   "t": "19:53",
+   "nota": "Mesmo com a família em crise, ele declara que Deus está agindo enquanto a pessoa está no culto."
+  },
+  {
+   "id": "sem-resultado",
+   "t": "21:11",
+   "nota": "A pessoa ouve palavra de Deus e, ao sair, a empresa não cresce: o que Deus fala nem sempre se encaixa no cenário."
+  },
+  {
+   "id": "amizades",
+   "t": "38:15",
+   "nota": "Quem está em outra frequência não entende o posicionamento de fé: não saia da frequência certa por causa de quem está na errada."
+  },
+  {
+   "id": "esperando",
+   "t": "39:33",
+   "nota": "O servo precisou voltar sete vezes antes de ver a nuvem: a resposta pode vir pequena e depois de insistir."
+  },
+  {
+   "id": "fe-fraca",
+   "t": "42:13",
+   "nota": "Quem espera grandes sinais para crer deve valorizar os pequenos pontos de apoio que Deus já levantou."
+  },
+  {
+   "id": "afastado",
+   "t": "51:39",
+   "nota": "Quem parou de viver o propósito por causa de um cenário contraditório pode voltar a se envolver com o que Deus falou."
+  }
  ],
- "personagens": ["Elias", "Acabe", "Obadias", "O servo de Elias"],
+ "personagens": [
+  "Elias",
+  "Acabe",
+  "Obadias",
+  "O servo de Elias"
+ ],
  "passagens": [
-  {"ref": "1 Reis 17:1", "t": "02:40", "uso": "Elias profetiza que não haveria chuva."},
-  {"ref": "1 Reis 18:17", "t": "01:23", "uso": "Acabe pergunta a Elias se ele é o perturbador de Israel."},
-  {"ref": "1 Reis 18:18", "t": "04:02", "uso": "Elias responde que o perturbador é Acabe, que abandonou os mandamentos."},
-  {"ref": "1 Reis 18:19", "t": "10:29", "uso": "O desafio no Carmelo contra os 850 profetas."},
-  {"ref": "1 Reis 18:27", "t": "13:08", "uso": "Elias zomba dos profetas de Baal ao meio-dia."},
-  {"ref": "1 Reis 18:38", "t": "14:29", "uso": "Elias ora e Deus envia fogo."},
-  {"ref": "1 Reis 18:41", "t": "15:48", "uso": "Elias ouve o ruído de uma chuva abundante."},
-  {"ref": "1 Reis 18:42-43", "t": "17:14", "uso": "Elias ora enquanto o servo olha o mar e vê nada."},
-  {"ref": "1 Reis 18:44", "t": "39:33", "uso": "Na sétima vez surge uma nuvem pequena como a mão de um homem."},
-  {"ref": "1 Coríntios 1:27", "t": "42:13", "uso": "Deus escolhe as coisas loucas para confundir as sábias."}
+  {
+   "ref": "1 Reis 17:1",
+   "t": "02:40",
+   "uso": "Elias profetiza que não haveria chuva."
+  },
+  {
+   "ref": "1 Reis 18:17",
+   "t": "01:23",
+   "uso": "Acabe pergunta a Elias se ele é o perturbador de Israel."
+  },
+  {
+   "ref": "1 Reis 18:18",
+   "t": "04:02",
+   "uso": "Elias responde que o perturbador é Acabe, que abandonou os mandamentos."
+  },
+  {
+   "ref": "1 Reis 18:19",
+   "t": "10:29",
+   "uso": "O desafio no Carmelo contra os 850 profetas."
+  },
+  {
+   "ref": "1 Reis 18:27",
+   "t": "13:08",
+   "uso": "Elias zomba dos profetas de Baal ao meio-dia."
+  },
+  {
+   "ref": "1 Reis 18:38",
+   "t": "14:29",
+   "uso": "Elias ora e Deus envia fogo."
+  },
+  {
+   "ref": "1 Reis 18:41",
+   "t": "15:48",
+   "uso": "Elias ouve o ruído de uma chuva abundante."
+  },
+  {
+   "ref": "1 Reis 18:42-43",
+   "t": "17:14",
+   "uso": "Elias ora enquanto o servo olha o mar e vê nada."
+  },
+  {
+   "ref": "1 Reis 18:44",
+   "t": "39:33",
+   "uso": "Na sétima vez surge uma nuvem pequena como a mão de um homem."
+  },
+  {
+   "ref": "1 Coríntios 1:27",
+   "t": "42:13",
+   "uso": "Deus escolhe as coisas loucas para confundir as sábias."
+  }
  ],
  "achados": [
-  {"t": "02:40", "ref": "1 Reis 18:17", "observacao": "Acabe chama Elias de perturbador de Israel. Ele destaca que a seca gerou colapso religioso, político e econômico, e que o rei o culpa por todo o caos.", "conclusao": "Elias foi tratado como problema por causa do posicionamento, e não se abalou porque sabe quem é em Deus."},
-  {"t": "04:02", "ref": "1 Reis 18:18", "observacao": "Elias responde que quem perturba é Acabe e a casa do pai dele, por abandonarem os mandamentos.", "conclusao": "Quem tem a identidade firmada em Deus não adota o rótulo que lhe põem."},
-  {"t": "13:08", "ref": "1 Reis 18:27", "observacao": "Elias deixa os 850 profetas começarem o culto primeiro e ao meio-dia zomba deles, dizendo que talvez o deus deles esteja viajando ou dormindo.", "conclusao": "Elias estava tão convicto que cedeu a vantagem aos adversários."},
-  {"t": "17:14", "ref": "1 Reis 18:42-43", "observacao": "Elias tinha ouvido o ruído de uma chuva abundante, mas o servo volta dizendo que não há nada, enquanto o rei comia e bebia e Elias orava.", "conclusao": "O que Deus faz a pessoa ouvir nem sempre se encaixa com a realidade que ela vê."},
-  {"t": "32:56", "ref": "1 Reis 18:41-43", "observacao": "O rei, o servo e Elias estavam no mesmo lugar e só Elias ouviu a chuva.", "conclusao": "Estar no mesmo ambiente não significa estar na mesma frequência, e tem coisas que só ouve quem ora."},
-  {"t": "39:33", "ref": "1 Reis 18:43-44", "observacao": "Na primeira vez o servo diz que não há nada, Elias manda voltar sete vezes, e só na sétima aparece a nuvem pequena como a mão de um homem.", "conclusao": "A resposta pode exigir insistência e vir em tamanho pequeno."},
-  {"t": "40:51", "ref": "1 Reis 18:44", "observacao": "Ele nota que a chuva ouvida era abundante e a nuvem é pequena, e diz que pela meteorologia o tempo teria de fechar para cair chuva forte.", "conclusao": "Deus não precisa de grandes nuvens para mandar grandes chuvas: o céu trabalha também com coisas pequenas."}
+  {
+   "t": "02:40",
+   "ref": "1 Reis 18:17",
+   "observacao": "Acabe chama Elias de perturbador de Israel. Ele destaca que a seca gerou colapso religioso, político e econômico, e que o rei o culpa por todo o caos.",
+   "conclusao": "Elias foi tratado como problema por causa do posicionamento, e não se abalou porque sabe quem é em Deus."
+  },
+  {
+   "t": "04:02",
+   "ref": "1 Reis 18:18",
+   "observacao": "Elias responde que quem perturba é Acabe e a casa do pai dele, por abandonarem os mandamentos.",
+   "conclusao": "Quem tem a identidade firmada em Deus não adota o rótulo que lhe põem."
+  },
+  {
+   "t": "13:08",
+   "ref": "1 Reis 18:27",
+   "observacao": "Elias deixa os 850 profetas começarem o culto primeiro e ao meio-dia zomba deles, dizendo que talvez o deus deles esteja viajando ou dormindo.",
+   "conclusao": "Elias estava tão convicto que cedeu a vantagem aos adversários."
+  },
+  {
+   "t": "17:14",
+   "ref": "1 Reis 18:42-43",
+   "observacao": "Elias tinha ouvido o ruído de uma chuva abundante, mas o servo volta dizendo que não há nada, enquanto o rei comia e bebia e Elias orava.",
+   "conclusao": "O que Deus faz a pessoa ouvir nem sempre se encaixa com a realidade que ela vê."
+  },
+  {
+   "t": "32:56",
+   "ref": "1 Reis 18:41-43",
+   "observacao": "O rei, o servo e Elias estavam no mesmo lugar e só Elias ouviu a chuva.",
+   "conclusao": "Estar no mesmo ambiente não significa estar na mesma frequência, e tem coisas que só ouve quem ora."
+  },
+  {
+   "t": "39:33",
+   "ref": "1 Reis 18:43-44",
+   "observacao": "Na primeira vez o servo diz que não há nada, Elias manda voltar sete vezes, e só na sétima aparece a nuvem pequena como a mão de um homem.",
+   "conclusao": "A resposta pode exigir insistência e vir em tamanho pequeno."
+  },
+  {
+   "t": "40:51",
+   "ref": "1 Reis 18:44",
+   "observacao": "Ele nota que a chuva ouvida era abundante e a nuvem é pequena, e diz que pela meteorologia o tempo teria de fechar para cair chuva forte.",
+   "conclusao": "Deus não precisa de grandes nuvens para mandar grandes chuvas: o céu trabalha também com coisas pequenas."
+  }
  ],
  "frases": [
-  {"t": "09:11", "texto": "Tem muita gente indigente no mundo espiritual.", "destaque": false},
-  {"t": "09:11", "texto": "Eu não me perco com os elogios e não paro com as críticas, porque eu sei quem eu sou em Deus.", "destaque": false},
-  {"t": "09:11", "texto": "Pare de se preocupar muito com o que os outros falam ao seu respeito.", "destaque": false},
-  {"t": "10:29", "texto": "Não se esqueça quem você é em Deus.", "destaque": true},
-  {"t": "17:14", "texto": "Muitas vezes o que Deus me faz ouvir não se encaixa com a minha realidade.", "destaque": false},
-  {"t": "30:20", "texto": "Não é porque Deus tá limitado com teu agora, é porque Deus já tá te vendo no futuro.", "destaque": false},
-  {"t": "31:39", "texto": "Enfrente o que tiver que enfrentar, mas não se esqueça do som que Deus te fez ouvir.", "destaque": true},
-  {"t": "32:56", "texto": "Está no mesmo lugar não significa estar na mesma frequência.", "destaque": true},
-  {"t": "32:56", "texto": "O fato de você tá na igreja todo dia não significa que você está na frequência certa.", "destaque": false},
-  {"t": "34:14", "texto": "Porque tem coisas que só ouve quem ora.", "destaque": false},
-  {"t": "36:55", "texto": "Nem sempre vão te contrariar porque querem teu mal.", "destaque": false},
-  {"t": "38:15", "texto": "Você não vai sair da frequência certa por causa de quem tá na errada, mas quem tá na errada vai entrar na certa por causa de você.", "destaque": false},
-  {"t": "40:51", "texto": "Porque Deus não precisa de grandes nuvens para mandar grandes chuvas.", "destaque": false},
-  {"t": "42:13", "texto": "É que você tá esperando grandes sinais para crer que Deus está com você.", "destaque": false},
-  {"t": "48:56", "texto": "Você só chora por um ribeiro quando não se envolve com o som da novidade.", "destaque": false}
+  {
+   "t": "09:11",
+   "texto": "Tem muita gente indigente no mundo espiritual.",
+   "destaque": false
+  },
+  {
+   "t": "09:11",
+   "texto": "Eu não me perco com os elogios e não paro com as críticas, porque eu sei quem eu sou em Deus.",
+   "destaque": false
+  },
+  {
+   "t": "09:11",
+   "texto": "Pare de se preocupar muito com o que os outros falam ao seu respeito.",
+   "destaque": false
+  },
+  {
+   "t": "10:29",
+   "texto": "Não se esqueça quem você é em Deus.",
+   "destaque": true
+  },
+  {
+   "t": "17:14",
+   "texto": "Muitas vezes o que Deus me faz ouvir não se encaixa com a minha realidade.",
+   "destaque": false
+  },
+  {
+   "t": "30:20",
+   "texto": "Não é porque Deus tá limitado com teu agora, é porque Deus já tá te vendo no futuro.",
+   "destaque": false
+  },
+  {
+   "t": "31:39",
+   "texto": "Enfrente o que tiver que enfrentar, mas não se esqueça do som que Deus te fez ouvir.",
+   "destaque": true
+  },
+  {
+   "t": "32:56",
+   "texto": "Está no mesmo lugar não significa estar na mesma frequência.",
+   "destaque": true
+  },
+  {
+   "t": "32:56",
+   "texto": "O fato de você tá na igreja todo dia não significa que você está na frequência certa.",
+   "destaque": false
+  },
+  {
+   "t": "34:14",
+   "texto": "Porque tem coisas que só ouve quem ora.",
+   "destaque": false
+  },
+  {
+   "t": "36:55",
+   "texto": "Nem sempre vão te contrariar porque querem teu mal.",
+   "destaque": false
+  },
+  {
+   "t": "38:15",
+   "texto": "Você não vai sair da frequência certa por causa de quem tá na errada, mas quem tá na errada vai entrar na certa por causa de você.",
+   "destaque": false
+  },
+  {
+   "t": "40:51",
+   "texto": "Porque Deus não precisa de grandes nuvens para mandar grandes chuvas.",
+   "destaque": false
+  },
+  {
+   "t": "42:13",
+   "texto": "É que você tá esperando grandes sinais para crer que Deus está com você.",
+   "destaque": false
+  },
+  {
+   "t": "48:56",
+   "texto": "Você só chora por um ribeiro quando não se envolve com o som da novidade.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "07:54", "tipo": "analogia", "titulo": "Identidade e aeroporto", "resumo": "Quem morre sem documento é enterrado como indigente, e quem não tem identificação não pega um voo. Assim há muita gente indigente no mundo espiritual, mexida por qualquer coisa que falam."},
-  {"t": "11:49", "tipo": "analogia", "titulo": "Jogar em casa", "resumo": "Todo atleta prefere jogar em casa, mas Elias, em desvantagem, deixa os profetas de Baal começarem o culto primeiro, o que mostra a convicção dele."},
-  {"t": "22:29", "tipo": "testemunho", "titulo": "A palavra que não combinava com a casa", "resumo": "Cresceu na igreja com o pai alcoolista e a geladeira com arroz e vinagre. Ouvia dos profetas que Deus o escolheu e que faria as malas, mas voltava para uma realidade que não combinava. Hoje entende que a palavra era para o futuro."},
-  {"t": "27:45", "tipo": "testemunho", "titulo": "A cova no cemitério", "resumo": "Criança, ganhava moedas oferecendo plantar flores e fazer cova no cemitério no dia de finados. Olhava os aviões e se perguntava como seria um avião, sem ninguém na família ter entrado em um."},
-  {"t": "40:51", "tipo": "ilustracao", "titulo": "A roupa no varal", "resumo": "A avó pedia para pegar a roupa quando o tempo fechava, sinal de temporal. Usa isso para mostrar que a chuva forte costuma anunciar-se por céu fechado, o contrário da nuvem pequena de Elias."}
+  {
+   "t": "07:54",
+   "tipo": "analogia",
+   "titulo": "Identidade e aeroporto",
+   "resumo": "Quem morre sem documento é enterrado como indigente, e quem não tem identificação não pega um voo. Assim há muita gente indigente no mundo espiritual, mexida por qualquer coisa que falam."
+  },
+  {
+   "t": "11:49",
+   "tipo": "analogia",
+   "titulo": "Jogar em casa",
+   "resumo": "Todo atleta prefere jogar em casa, mas Elias, em desvantagem, deixa os profetas de Baal começarem o culto primeiro, o que mostra a convicção dele."
+  },
+  {
+   "t": "22:29",
+   "tipo": "testemunho",
+   "titulo": "A palavra que não combinava com a casa",
+   "resumo": "Cresceu na igreja com o pai alcoolista e a geladeira com arroz e vinagre. Ouvia dos profetas que Deus o escolheu e que faria as malas, mas voltava para uma realidade que não combinava. Hoje entende que a palavra era para o futuro."
+  },
+  {
+   "t": "27:45",
+   "tipo": "testemunho",
+   "titulo": "A cova no cemitério",
+   "resumo": "Criança, ganhava moedas oferecendo plantar flores e fazer cova no cemitério no dia de finados. Olhava os aviões e se perguntava como seria um avião, sem ninguém na família ter entrado em um."
+  },
+  {
+   "t": "40:51",
+   "tipo": "ilustracao",
+   "titulo": "A roupa no varal",
+   "resumo": "A avó pedia para pegar a roupa quando o tempo fechava, sinal de temporal. Usa isso para mostrar que a chuva forte costuma anunciar-se por céu fechado, o contrário da nuvem pequena de Elias."
+  }
  ],
  "aplicacoes": [
   "Firmar a identidade em Deus e deixar de ser regido pelo que os outros acham.",
@@ -88,11 +346,30 @@
   "Valorizar os pequenos sinais que Deus levanta.",
   "Voltar a se envolver com o que Deus falou, se parou por causa do cenário."
  ],
- "apelo": {"t": "51:39", "tipo": "reconciliacao", "resumo": "Chama quem se afastou ou parou no meio do caminho a levantar a mão e subir ao altar, inclusive quem nunca viveu esse ambiente. Ora por eles, acolhe a transmissão online e convida os novos a ficarem para um momento."},
+ "apelo": {
+  "t": "51:39",
+  "tipo": "reconciliacao",
+  "resumo": "Chama quem se afastou ou parou no meio do caminho a levantar a mão e subir ao altar, inclusive quem nunca viveu esse ambiente. Ora por eles, acolhe a transmissão online e convida os novos a ficarem para um momento."
+ },
  "cuidados": [
-  {"t": "02:40", "tipo": "fato", "nota": "Diz que a seca durou três anos e meio e que a agricultura era a maior força econômica de Israel. O número aparece em Lucas 4:25 e Tiago 5:17, não em 1 Reis 18; a parte econômica é leitura dele."},
-  {"t": "19:53", "tipo": "doutrina", "nota": "Fala como profeta e declara que Deus está tocando na saúde do pai de alguém e que a casa servirá ao Senhor. É palavra profética dele, não promessa do texto."},
-  {"t": "54:22", "tipo": "doutrina", "nota": "Afirma que tudo que acontece no mundo visível é reflexo do mundo espiritual. É leitura dele."}
+  {
+   "t": "02:40",
+   "tipo": "fato",
+   "nota": "Diz que a seca durou três anos e meio e que a agricultura era a maior força econômica de Israel. O número aparece em Lucas 4:25 e Tiago 5:17, não em 1 Reis 18; a parte econômica é leitura dele."
+  },
+  {
+   "t": "19:53",
+   "tipo": "doutrina",
+   "nota": "Fala como profeta e declara que Deus está tocando na saúde do pai de alguém e que a casa servirá ao Senhor. É palavra profética dele, não promessa do texto."
+  },
+  {
+   "t": "54:22",
+   "tipo": "doutrina",
+   "nota": "Afirma que tudo que acontece no mundo visível é reflexo do mundo espiritual. É leitura dele."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "Legenda sem pontuação, com eco das repetições da igreja e música entre 35:36 e 47:39 e depois de 54:22; alguns nomes foram trocados pela legenda."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Legenda sem pontuação, com eco das repetições da igreja e música entre 35:36 e 47:39 e depois de 54:22; alguns nomes foram trocados pela legenda."
+ }
 }

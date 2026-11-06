@@ -1,0 +1,96 @@
+{
+ "video_id": "PccQVQBMAoE",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "33:00",
+ "fora_do_ensino": [
+  {"ini": "33:00", "fim": "38:45", "tipo": "apelo"},
+  {"ini": "38:45", "fim": "41:28", "tipo": "oracao"},
+  {"ini": "41:28", "fim": "42:47", "tipo": "apelo"}
+ ],
+ "texto_base": ["Êxodo 3:1-4"],
+ "tese": "Deus não precisa de coisas extraordinárias, só de alguém disponível no lugar certo. O que revela Deus numa sarça é a resistência, não o fogo, e ele quer ocupar o centro da vida, não o canto.",
+ "resumo": "Ele lê Êxodo 3 verso a verso. Moisés está num dia comum, com as ovelhas do sogro, e a sarça que Deus usa já estava no caminho dele. O lugar só é comum até Deus se manifestar nele. Moisés para, e o que o atrai não é o fogo, e sim uma sarça que não se consome: a marca de Deus é a resistência. Daí tira que não se deve normalizar o sobrenatural nem alegar falta de tempo, porque tempo é questão de prioridade. Mostra que o texto repete que Deus está no meio da sarça, e conclui que ele quer o centro. Termina chamando afastados e quem nunca confessou Jesus para o altar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Moisés aos oitenta anos", "ideia": "Moisés viveu quarenta anos no palácio e fugiu aos quarenta depois de matar um egípcio. Agora cuida das ovelhas do sogro no deserto."},
+  {"t": "02:41", "titulo": "Um dia comum", "ideia": "Para Moisés é mais um dia de trabalho, mas Deus é especialista em fazer o extraordinário em dias comuns."},
+  {"t": "03:58", "titulo": "A sarça já estava no caminho", "ideia": "Deus não colocou a sarça: entrou numa que já estava no caminho de Moisés. Deus procura os mais disponíveis, não os mais preparados."},
+  {"t": "09:15", "titulo": "Comum até Deus entrar", "ideia": "Moisés já tinha passado por ali muitas vezes sem dar atenção. O lugar só é comum até Deus se manifestar nele, e negócios, casamento e consultório mudam quando ele entra."},
+  {"t": "11:50", "titulo": "A grande visão é a resistência", "ideia": "Sarça pegar fogo era normal no deserto. O que chamou a atenção foi o fogo não consumir a sarça: para identificar Deus, olhe a resistência."},
+  {"t": "17:09", "titulo": "Deus garante a sustentabilidade", "ideia": "Quem foi atraído por Deus não precisa temer prazo de validade: se Deus está no meio, ele sustenta até o fim."},
+  {"t": "18:27", "titulo": "Não normalizar o sobrenatural", "ideia": "Moisés parou do trabalho para olhar. Quem trata a manifestação de Deus como normal passa por ela e perde o que Deus preparou. Ele dá o exemplo da própria gratidão."},
+  {"t": "22:24", "titulo": "Tempo é prioridade", "ideia": "É impossível construir algo com Deus sem dedicar tempo. Não é falta de tempo, é falta de prioridade."},
+  {"t": "25:00", "titulo": "Deus no meio", "ideia": "Nos versos 2 e 4 Deus está no meio da sarça. Ele ocupa o centro, e não o canto da vida, dos negócios, do relacionamento ou do ministério."},
+  {"t": "29:00", "titulo": "O vazio das coisas", "ideia": "Carro, bolsa de grife e dinheiro não preenchem. Se Deus sair, acaba tudo, e a sarça não se consome porque Deus está no meio dela."},
+  {"t": "31:41", "titulo": "Não espere o fundo do poço", "ideia": "Há quem espere estar arrebentado para acordar. Ele chama os afastados a pôr Deus de volta no centro."}
+ ],
+ "temas": ["presenca-e-intimidade", "milagres-e-sobrenatural", "proposito-e-chamado", "oracao-jejum-consagracao", "memoria-e-gratidao"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "07:55", "nota": "Deus é especialista em pegar pessoas em quem ninguém acredita para fazer o que ninguém imagina."},
+  {"id": "criticas", "t": "14:32", "nota": "Muitos que o criticaram no começo já não estão na presença de Deus: o que conta é a resistência."},
+  {"id": "tentacao", "t": "17:09", "nota": "O Deus que atraiu a pessoa é o que a sustenta para não voltar à vida anterior."},
+  {"id": "bom-momento", "t": "21:06", "nota": "Quem se acostuma a bater recorde perde o poder de celebrar e a vida perde o sentido."},
+  {"id": "errei", "t": "31:41", "nota": "Não é preciso esperar o fundo do poço: dá para corrigir a rota agora."},
+  {"id": "afastado", "t": "33:00", "nota": "Convite a quem acredita em Deus mas se afastou e não vive o propósito."}
+ ],
+ "personagens": ["Moisés", "Jetro", "Filho pródigo"],
+ "passagens": [
+  {"ref": "Êxodo 3:1", "t": "01:20", "uso": "Moisés pastoreia o rebanho do sogro e chega ao monte Horebe."},
+  {"ref": "Êxodo 3:2", "t": "02:41", "uso": "O anjo do Senhor aparece em chama de fogo no meio da sarça."},
+  {"ref": "Êxodo 3:3", "t": "09:15", "uso": "Moisés decide se virar para ver a grande visão."},
+  {"ref": "Êxodo 3:4", "t": "26:22", "uso": "Deus chama do meio da sarça."},
+  {"ref": "Salmos 125:1", "t": "15:51", "uso": "Os que confiam no Senhor são como o monte Sião, que não se abala."},
+  {"ref": "Salmos 46:5", "t": "27:40", "uso": "Deus está no meio da cidade e ela não será abalada."},
+  {"ref": "Ezequiel 37", "t": "27:40", "uso": "Deus leva Ezequiel para o meio de um vale de ossos."},
+  {"ref": "João 19:18", "t": "29:00", "uso": "Jesus morre na cruz do meio."},
+  {"ref": "Mateus 18:20", "t": "29:00", "uso": "Onde dois ou mais estão reunidos, ele está no meio."},
+  {"ref": "Lucas 15:11-32", "t": "31:41", "uso": "O filho pródigo que não esperou o fundo do poço."},
+  {"ref": "Mateus 11:28", "t": "33:00", "uso": "Vinde a mim os cansados e oprimidos."}
+ ],
+ "achados": [
+  {"t": "02:41", "ref": "Êxodo 3:1-2", "observacao": "Moisés tem oitenta anos, quarenta no palácio e quarenta no deserto, e leva as ovelhas do sogro sempre pelo mesmo caminho.", "conclusao": "Para Moisés é um dia comum, mas Deus é especialista em fazer o extraordinário em dias comuns."},
+  {"t": "03:58", "ref": "Êxodo 3:2", "observacao": "Deus não colocou a sarça: o anjo entrou numa sarça que já estava no caminho de Moisés, um arbusto sem graça que ninguém olharia.", "conclusao": "Deus não precisa de coisas extraordinárias, só de alguém disponível no lugar estratégico."},
+  {"t": "09:15", "ref": "Êxodo 3:3", "observacao": "Moisés já tinha passado muitas vezes pela sarça sem parar, e agora diz que vai se virar para lá.", "conclusao": "O lugar só é comum até Deus se manifestar nele."},
+  {"t": "11:50", "ref": "Êxodo 3:3", "observacao": "A grande visão que Moisés cita não é o fogo, que era comum no deserto, e sim a sarça que não se consumia.", "conclusao": "Para identificar Deus numa sarça ou numa pessoa, não olhe o fogo, olhe a resistência."},
+  {"t": "18:27", "ref": "Êxodo 3:3", "observacao": "O trabalho de Moisés era cuidar das ovelhas, mas ele parou para olhar o fenômeno.", "conclusao": "Quem normaliza a manifestação de Deus passa por ela e perde o que Deus preparou."},
+  {"t": "26:22", "ref": "Êxodo 3:2", "observacao": "No verso 2 o anjo entra no meio da sarça e no verso 4 Deus chama do meio da sarça.", "conclusao": "Deus sempre ocupa o centro e não quer ficar no canto da vida de ninguém."},
+  {"t": "30:19", "ref": "Êxodo 3:2", "observacao": "A sarça não se consome porque Deus está no meio dela, e não por ter galhos fortes.", "conclusao": "Se Deus se ausentar, acaba tudo."}
+ ],
+ "frases": [
+  {"t": "02:41", "texto": "Deus é especialista em fazer coisas extraordinárias em dias comuns.", "destaque": false},
+  {"t": "06:37", "texto": "Deus só precisa de alguém que esteja disponível no lugar certo.", "destaque": false},
+  {"t": "06:37", "texto": "Enquanto o mundo procura os mais preparados, Deus procura os mais disponíveis.", "destaque": false},
+  {"t": "09:15", "texto": "O lugar só é comum até Deus se manifestar nele.", "destaque": false},
+  {"t": "14:32", "texto": "O que atrai Moisés não é o fogo, é a resistência.", "destaque": true},
+  {"t": "15:51", "texto": "o que identifica Deus em uma sarsa, em uma pessoa, não é o fogo que ela tem, é resistência.", "destaque": false},
+  {"t": "17:09", "texto": "Eu garanto a resiliência, eu garanto a sustentabilidade, você não vai cair.", "destaque": false},
+  {"t": "21:06", "texto": "Quando você se acostuma em bater recorde, você perde o poder de celebrar.", "destaque": false},
+  {"t": "22:24", "texto": "É impossível construir algo com Deus sem dedicar tempo.", "destaque": true},
+  {"t": "23:42", "texto": "Não é que você não tem tempo, é que para você não é mais prioridade.", "destaque": true},
+  {"t": "25:00", "texto": "Deus não quer competir com a tua agenda corrida.", "destaque": false},
+  {"t": "26:22", "texto": "Deus não quer tá no canto da tua vida.", "destaque": false},
+  {"t": "30:19", "texto": "Se Deus se ausentar dos teus negócios, acabou tudo.", "destaque": false},
+  {"t": "36:00", "texto": "Os melhores cultos da minha vida não foram aqueles que eu pulei", "destaque": false}
+ ],
+ "historias": [
+  {"t": "10:33", "tipo": "analogia", "titulo": "Cantor e consultório", "resumo": "Um cantor só é comum até Deus se revelar na voz dele, e um consultório é só normal até Deus se revelar nele. O mesmo vale para o negócio e o casamento."},
+  {"t": "21:06", "tipo": "testemunho", "titulo": "A igreja cheia na segunda", "resumo": "Diz que prega ali há quase dois anos e que precisa lembrar que uma igreja cheia na segunda não é normal. Agradece a Deus para não se acostumar."},
+  {"t": "22:24", "tipo": "testemunho", "titulo": "Quando eu era quebrado", "resumo": "Conta que já não tinha onde morar nem condição de ter um carro simples. Hoje reconhece a intervenção de Deus e quer honrar o que vive."},
+  {"t": "36:00", "tipo": "testemunho", "titulo": "Os melhores cultos", "resumo": "Os melhores cultos que viveu foram aqueles em que voltou para casa confrontado, decidido a corrigir a rota. Diz que há momentos em que Deus quer ver a pessoa chorando, não pulando."}
+ ],
+ "aplicacoes": [
+  "Reconhecer e honrar o que Deus faz na vida, sem tratar o sobrenatural como normal.",
+  "Dedicar tempo a Deus e tratá-lo como prioridade, em vez de alegar correria.",
+  "Colocar Deus no centro da vida, dos negócios, do relacionamento e do ministério, e não no canto.",
+  "Corrigir a rota agora, sem esperar chegar ao fundo do poço."
+ ],
+ "apelo": {"t": "33:00", "tipo": "reconciliacao", "resumo": "Chama à frente os afastados que querem Deus de volta ao centro e quem nunca confessou Jesus. Ora de joelhos por eles e termina dando as boas-vindas à família da igreja."},
+ "cuidados": [
+  {"t": "01:20", "tipo": "fato", "nota": "Diz que Moisés estudou nas melhores faculdades. O texto bíblico fala da instrução dele na sabedoria dos egípcios, não em faculdades."},
+  {"t": "11:50", "tipo": "doutrina", "nota": "Lê a grande visão como a sarça que resiste ao fogo e transforma isso em critério para identificar Deus. É leitura dele do texto."},
+  {"t": "25:00", "tipo": "doutrina", "nota": "Conclui do verso repetido do meio da sarça que Deus sempre ocupa o centro, e lista outras passagens com a palavra meio. É leitura dele."},
+  {"t": "17:09", "tipo": "conselho", "nota": "Garante que quem foi atraído por Deus não vai voltar às drogas. É afirmação de fé dele, não substitui acompanhamento de quem enfrenta dependência."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita conversa com o pastor ao lado, canto entre as frases (13:12, 14:32, 36:00) e nomes e referências errados na legenda."}
+}
