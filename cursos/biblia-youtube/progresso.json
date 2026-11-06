@@ -843,7 +843,8 @@
   127,
   128,
   129,
-  132
+  132,
+  133
  ],
  "historico": [
   {
@@ -12590,6 +12591,20 @@
    "bytes_texto": 15803,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/67-1-pedro.md",
+   "commit": "41dcc1ce"
+  },
+  {
+   "id": 133,
+   "tag": "[BIB-0133]",
+   "titulo": "2 Pedro — ARA",
+   "fim": "2026-11-06 02:16:34",
+   "segundos": 21.9,
+   "videos": 3,
+   "palavras": 1476,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10302,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/68-2-pedro.md",
    "commit": ""
   }
  ],
@@ -12963,13 +12978,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 132,
-  "tag": "[BIB-0132]",
-  "titulo": "1 Pedro — ARA",
+  "msg_id": 133,
+  "tag": "[BIB-0133]",
+  "titulo": "2 Pedro — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:15:23",
+  "inicio": "2026-11-06 02:16:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
