@@ -17,7 +17,7 @@ atualizado: 2026-11-05
 | [Josué](06-josue.md) | A Biblia Completa | 2:01:20 | 17.055 | Legenda automática do YouTube (pt-orig) |
 | [Juízes](07-juizes.md) | A Biblia Completa | 2:00:14 | 16.977 | Legenda automática do YouTube (pt-orig) |
 | [Rute](08-rute.md) | A Biblia Completa | 16:00 | 2.253 | Legenda automática do YouTube (pt-orig) |
-| 1 Samuel | A Biblia Completa | 2:39:56 | na fila | |
+| [1 Samuel](09-1-samuel.md) | A Biblia Completa | 2:39:56 | 22.883 | Legenda automática do YouTube (pt-orig) |
 | 2 Samuel | A Biblia Completa | 2:12:41 | na fila | |
 | 1 Reis | A Biblia Completa | 2:34:34 | na fila | |
 | 2 Reis | A Biblia Completa | 2:26:48 | na fila | |

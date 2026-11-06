@@ -751,7 +751,8 @@
   143,
   144,
   145,
-  146
+  146,
+  147
  ],
  "historico": [
   {
@@ -11210,6 +11211,20 @@
    "bytes_texto": 13324,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/08-rute.md",
+   "commit": "903cfe7a"
+  },
+  {
+   "id": 147,
+   "tag": "[BIB-0147]",
+   "titulo": "1 Samuel — ARC",
+   "fim": "2026-11-05 22:26:46",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 22883,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 130035,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/09-1-samuel.md",
    "commit": ""
   }
  ],
@@ -11545,13 +11560,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 146,
-  "tag": "[BIB-0146]",
-  "titulo": "Rute — ARC",
+  "msg_id": 147,
+  "tag": "[BIB-0147]",
+  "titulo": "1 Samuel — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:26:26",
+  "inicio": "2026-11-05 22:26:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
