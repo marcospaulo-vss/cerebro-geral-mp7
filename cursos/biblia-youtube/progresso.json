@@ -743,7 +743,8 @@
   796,
   797,
   798,
-  799
+  799,
+  139
  ],
  "historico": [
   {
@@ -11090,6 +11091,20 @@
    "bytes_texto": 60680,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/73-apocalipse.md",
+   "commit": "70ee8500"
+  },
+  {
+   "id": 139,
+   "tag": "[BIB-0139]",
+   "titulo": "Gênesis — ARC",
+   "fim": "2026-11-05 22:24:36",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 34423,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 193124,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/01-genesis.md",
    "commit": ""
   }
  ],
@@ -11425,13 +11440,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 799,
-  "tag": "[BIB-0799]",
-  "titulo": "Apocalipse — WEB",
-  "modulo": "en/web",
-  "submodulo": "GodsWord",
+  "msg_id": 139,
+  "tag": "[BIB-0139]",
+  "titulo": "Gênesis — ARC",
+  "modulo": "pt/arc",
+  "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:24:15",
+  "inicio": "2026-11-05 22:24:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

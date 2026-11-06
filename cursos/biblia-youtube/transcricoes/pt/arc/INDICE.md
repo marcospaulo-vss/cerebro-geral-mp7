@@ -1,0 +1,77 @@
+---
+tipo: indice
+atualizado: 2026-11-05
+---
+
+# ARC — Almeida Revista e Corrigida
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| Livro | Canal | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| [Gênesis](01-genesis.md) | A Biblia Completa | 4:07:51 | 34.423 | Legenda automática do YouTube (pt-orig) |
+| Êxodo | A Biblia Completa | 3:22:04 | na fila | |
+| Levítico | A Biblia Completa | 2:26:20 | na fila | |
+| Números | A Biblia Completa | 3:28:35 | na fila | |
+| Deuteronômio | A Biblia Completa | 2:48:45 | na fila | |
+| Josué | A Biblia Completa | 2:01:20 | na fila | |
+| Juízes | A Biblia Completa | 2:00:14 | na fila | |
+| Rute | A Biblia Completa | 16:00 | na fila | |
+| 1 Samuel | A Biblia Completa | 2:39:56 | na fila | |
+| 2 Samuel | A Biblia Completa | 2:12:41 | na fila | |
+| 1 Reis | A Biblia Completa | 2:34:34 | na fila | |
+| 2 Reis | A Biblia Completa | 2:26:48 | na fila | |
+| 1 Crônicas | A Biblia Completa | 2:27:10 | na fila | |
+| 2 Crônicas | A Biblia Completa | 2:46:16 | na fila | |
+| Esdras | A Biblia Completa | 49:47 | na fila | |
+| Neemias | A Biblia Completa | 1:11:52 | na fila | |
+| Ester | A Biblia Completa | 35:26 | na fila | |
+| Jó | A Biblia Completa | 2:08:31 | na fila | |
+| Salmos | A Biblia Completa | 5:00:48 | na fila | |
+| Provérbios | A Biblia Completa | 1:47:31 | na fila | |
+| Eclesiastes | A Biblia Completa | 36:09 | na fila | |
+| Cânticos | A Biblia Completa | 18:17 | na fila | |
+| Isaías | Bíblia JFA Offline | 4:55:43 | na fila | |
+| Jeremias | Bíblia JFA Offline | 4:46:23 | na fila | |
+| Lamentações | Bíblia JFA Offline | 28:03 | na fila | |
+| Ezequiel | Bíblia em Audio | 2:37:16 | na fila | |
+| Daniel | Bíblia JFA Offline | 1:25:20 | na fila | |
+| Oseias | Bíblia JFA Offline | 42:13 | na fila | |
+| Joel | Bíblia JFA Offline | 15:33 | na fila | |
+| Amós | Bíblia JFA Offline | 33:01 | na fila | |
+| Obadias | Bíblia JFA Offline | 04:44 | na fila | |
+| Jonas | Bíblia JFA Offline | 10:22 | na fila | |
+| Miqueias | Bíblia JFA Offline | 24:49 | na fila | |
+| Naum | Bíblia JFA Offline | 11:09 | na fila | |
+| Habacuque | Bíblia JFA Offline | 12:21 | na fila | |
+| Sofonias | Bíblia JFA Offline | 12:44 | na fila | |
+| Ageu | Bíblia JFA Offline | 08:55 | na fila | |
+| Zacarias | Bíblia JFA Offline | 49:47 | na fila | |
+| Malaquias | Bíblia JFA Offline | 14:46 | na fila | |
+| Mateus | Bíblia JFA Offline | 3:00:37 | na fila | |
+| Marcos | Bíblia JFA Offline | 1:56:01 | na fila | |
+| Lucas | Bíblia JFA Offline | 3:12:04 | na fila | |
+| João | Bíblia JFA Offline | 2:24:23 | na fila | |
+| Atos | Bíblia JFA Offline | 2:54:20 | na fila | |
+| Romanos | Bíblia JFA Offline | 1:21:35 | na fila | |
+| 1 Coríntios | Bíblia JFA Offline | 1:19:26 | na fila | |
+| 2 Coríntios | Bíblia JFA Offline | 55:42 | na fila | |
+| Gálatas | Bíblia JFA Offline | 26:12 | na fila | |
+| Efésios | Bíblia JFA Offline | 25:24 | na fila | |
+| Filipenses | Bíblia JFA Offline | 19:46 | na fila | |
+| Colossenses | Bíblia JFA Offline | 17:31 | na fila | |
+| 1 Tessalonicenses | Bíblia JFA Offline | 16:12 | na fila | |
+| 2 Tessalonicenses | Bíblia JFA Offline | 08:53 | na fila | |
+| 1 Timóteo | Bíblia JFA Offline | 21:12 | na fila | |
+| 2 Timóteo | Bíblia JFA Offline | 14:40 | na fila | |
+| Tito | Bíblia JFA Offline | 09:07 | na fila | |
+| Filemom | Bíblia em Audio | 02:48 | na fila | |
+| Hebreus | Bíblia JFA Offline | 56:23 | na fila | |
+| Tiago | Bíblia JFA Offline | 19:57 | na fila | |
+| 1 Pedro | Bíblia JFA Offline | 21:40 | na fila | |
+| 2 Pedro | Bíblia JFA Offline | 12:59 | na fila | |
+| 1 João | Bíblia JFA Offline | 20:05 | na fila | |
+| 2 João | Bíblia JFA Offline | 02:44 | na fila | |
+| 3 João | Bíblia JFA Offline | 02:42 | na fila | |
+| Judas | Bíblia JFA Offline | 05:29 | na fila | |
+| Apocalipse | Bíblia JFA Offline | 1:32:42 | na fila | |
