@@ -784,7 +784,8 @@
   183,
   184,
   185,
-  186
+  186,
+  187
  ],
  "historico": [
   {
@@ -11705,6 +11706,20 @@
    "bytes_texto": 18129,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/55-galatas.md",
+   "commit": "98f6bc79"
+  },
+  {
+   "id": 187,
+   "tag": "[BIB-0187]",
+   "titulo": "Efésios — ARC",
+   "fim": "2026-11-05 23:29:50",
+   "segundos": 47.0,
+   "videos": 6,
+   "palavras": 2857,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 17718,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/56-efesios.md",
    "commit": ""
   }
  ],
@@ -12051,13 +12066,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 186,
-  "tag": "[BIB-0186]",
-  "titulo": "Gálatas — ARC",
+  "msg_id": 187,
+  "tag": "[BIB-0187]",
+  "titulo": "Efésios — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:28:04",
+  "inicio": "2026-11-05 23:29:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
