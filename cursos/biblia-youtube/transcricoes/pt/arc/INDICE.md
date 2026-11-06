@@ -29,7 +29,7 @@ atualizado: 2026-11-05
 | [Jó](22-jo.md) | A Biblia Completa | 2:08:31 | 16.697 | Legenda automática do YouTube (pt-orig) |
 | [Salmos](23-salmos.md) | A Biblia Completa | 5:00:48 | 38.577 | Legenda automática do YouTube (pt-orig) |
 | [Provérbios](24-proverbios.md) | A Biblia Completa | 1:47:31 | 14.144 | Legenda automática do YouTube (pt-orig) |
-| Eclesiastes | A Biblia Completa | 36:09 | na fila | |
+| [Eclesiastes](25-eclesiastes.md) | A Biblia Completa | 36:09 | 5.350 | Legenda automática do YouTube (pt-orig) |
 | Cânticos | A Biblia Completa | 18:17 | na fila | |
 | Isaías | Bíblia JFA Offline | 4:55:43 | na fila | |
 | Jeremias | Bíblia JFA Offline | 4:46:23 | na fila | |

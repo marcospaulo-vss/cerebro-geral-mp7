@@ -763,7 +763,8 @@
   155,
   156,
   157,
-  158
+  158,
+  159
  ],
  "historico": [
   {
@@ -11390,6 +11391,20 @@
    "bytes_texto": 83149,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/24-proverbios.md",
+   "commit": "a54a9303"
+  },
+  {
+   "id": 159,
+   "tag": "[BIB-0159]",
+   "titulo": "Eclesiastes — ARC",
+   "fim": "2026-11-05 22:29:59",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 5350,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 30210,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/25-eclesiastes.md",
    "commit": ""
   }
  ],
@@ -11725,13 +11740,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 158,
-  "tag": "[BIB-0158]",
-  "titulo": "Provérbios — ARC",
+  "msg_id": 159,
+  "tag": "[BIB-0159]",
+  "titulo": "Eclesiastes — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:29:39",
+  "inicio": "2026-11-05 22:29:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
