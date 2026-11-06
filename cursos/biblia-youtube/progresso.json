@@ -838,7 +838,8 @@
   120,
   121,
   123,
-  124
+  124,
+  126
  ],
  "historico": [
   {
@@ -12515,6 +12516,20 @@
    "bytes_texto": 12341,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/59-1-tessalonicenses.md",
+   "commit": "d9c6210f"
+  },
+  {
+   "id": 126,
+   "tag": "[BIB-0126]",
+   "titulo": "1 Timóteo — ARA",
+   "fim": "2026-11-06 02:11:17",
+   "segundos": 45.6,
+   "videos": 6,
+   "palavras": 2213,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 14924,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -12849,7 +12864,8 @@
   "lT5kmKid3JQ": true,
   "zCTBg2L-TaY": true,
   "qw1sV8PlRNw": true,
-  "JuDIcuTrrdc": true
+  "JuDIcuTrrdc": true,
+  "ZWI9Grz3Zjc": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12884,13 +12900,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 124,
-  "tag": "[BIB-0124]",
-  "titulo": "1 Tessalonicenses — ARA",
+  "msg_id": 126,
+  "tag": "[BIB-0126]",
+  "titulo": "1 Timóteo — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:09:15",
+  "inicio": "2026-11-06 02:10:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
