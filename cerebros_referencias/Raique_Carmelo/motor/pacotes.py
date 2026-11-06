@@ -40,7 +40,7 @@ def main():
     pregs = [p for p in construir.carregar() if p["e_pregacao_dele"]]
     for fw in json.loads((comum.MOTOR / "frameworks.json").read_text(encoding="utf-8")):
         temas = set(fw["temas"])
-        centrais = [p for p in pregs if temas & set(p["temas"][:2])]
+        centrais = [p for p in pregs if temas & set(p["temas"][:2]) or (fw.get("serie") and p["serie"] == fw["serie"])]
         secundarias = [p for p in pregs if temas & set(p["temas"][2:]) and p not in centrais]
         texto = [f"# Pacote: {fw['titulo']}", f"Centrais: {len(centrais)}. Secundárias: {len(secundarias)}.", ""]
         texto += [bloco(p, True) + "\n" for p in centrais]
