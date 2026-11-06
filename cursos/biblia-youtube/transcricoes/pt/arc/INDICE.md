@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | Bíblia JFA Offline | 14:46 | 1.697 | Legenda automática do YouTube (pt-orig) |
 | [Mateus](47-mateus.md) | Bíblia JFA Offline | 3:00:37 | 20.896 | Legenda automática do YouTube (pt-orig) |
 | [Marcos](48-marcos.md) | Bíblia JFA Offline | 1:56:01 | 13.178 | Legenda automática do YouTube (pt-orig) |
-| Lucas | Bíblia JFA Offline | 3:12:04 | na fila | |
+| [Lucas](49-lucas.md) | Bíblia JFA Offline | 3:12:04 | 22.477 | Legenda automática do YouTube (pt-orig) |
 | João | Bíblia JFA Offline | 2:24:23 | na fila | |
 | Atos | Bíblia JFA Offline | 2:54:20 | na fila | |
 | Romanos | Bíblia JFA Offline | 1:21:35 | na fila | |

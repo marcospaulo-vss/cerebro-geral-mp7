@@ -779,7 +779,8 @@
   176,
   177,
   178,
-  179
+  179,
+  180
  ],
  "historico": [
   {
@@ -11630,6 +11631,20 @@
    "bytes_texto": 78849,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/48-marcos.md",
+   "commit": "610078d8"
+  },
+  {
+   "id": 180,
+   "tag": "[BIB-0180]",
+   "titulo": "Lucas — ARC",
+   "fim": "2026-11-05 23:14:25",
+   "segundos": 210.3,
+   "videos": 24,
+   "palavras": 22477,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 132012,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/49-lucas.md",
    "commit": ""
   }
  ],
@@ -11973,13 +11988,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 179,
-  "tag": "[BIB-0179]",
-  "titulo": "Marcos — ARC",
+  "msg_id": 180,
+  "tag": "[BIB-0180]",
+  "titulo": "Lucas — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:08:07",
+  "inicio": "2026-11-05 23:10:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
