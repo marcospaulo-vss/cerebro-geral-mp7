@@ -702,7 +702,8 @@
   753,
   754,
   755,
-  756
+  756,
+  757
  ],
  "historico": [
   {
@@ -10475,6 +10476,20 @@
    "bytes_texto": 196358,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/29-isaias.md",
+   "commit": "aed8d501"
+  },
+  {
+   "id": 757,
+   "tag": "[BIB-0757]",
+   "titulo": "Jeremias — WEB",
+   "fim": "2026-11-05 22:06:11",
+   "segundos": 6.5,
+   "videos": 1,
+   "palavras": 42664,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 226403,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/30-jeremias.md",
    "commit": ""
   }
  ],
@@ -10808,13 +10823,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 756,
-  "tag": "[BIB-0756]",
-  "titulo": "Isaías — WEB",
+  "msg_id": 757,
+  "tag": "[BIB-0757]",
+  "titulo": "Jeremias — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:05:47",
+  "inicio": "2026-11-05 22:06:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

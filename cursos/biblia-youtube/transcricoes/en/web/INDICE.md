@@ -32,7 +32,7 @@ atualizado: 2026-11-05
 | [Eclesiastes](25-eclesiastes.md) | GodsWord | 33:15 | 5.520 | Legenda automática do YouTube (en-orig) |
 | [Cânticos](26-cantares.md) | GodsWord | 16:42 | 2.562 | Legenda automática do YouTube (en-orig) |
 | [Isaías](29-isaias.md) | GodsWord | 3:43:00 | 36.618 | Legenda automática do YouTube (en-orig) |
-| Jeremias | GodsWord | 4:11:40 | na fila | |
+| [Jeremias](30-jeremias.md) | GodsWord | 4:11:40 | 42.664 | Legenda automática do YouTube (en-orig) |
 | Lamentações | GodsWord | 19:06 | na fila | |
 | Ezequiel | GodsWord | 3:43:08 | na fila | |
 | Daniel | GodsWord | 1:05:36 | na fila | |
