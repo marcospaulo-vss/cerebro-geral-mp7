@@ -40,7 +40,7 @@ atualizado: 2026-11-06
 | [Joel](36-joel.md) | Ponto com a Palavra | 14:00 | 1.781 | Legenda automática do YouTube (pt-orig) |
 | [Amós](37-amos.md) | Ponto com a Palavra | 28:46 | 3.768 | Legenda automática do YouTube (pt-orig) |
 | [Obadias](38-obadias.md) | Ponto com a Palavra | 04:27 | 571 | Legenda automática do YouTube (pt-orig) |
-| Jonas | Ponto com a Palavra | 09:21 | na fila | |
+| [Jonas](39-jonas.md) | Ponto com a Palavra | 09:21 | 1.229 | Legenda automática do YouTube (pt-orig) |
 | Miqueias | Ponto com a Palavra | 22:13 | na fila | |
 | Naum | Ponto com a Palavra | 09:14 | na fila | |
 | Habacuque | Ponto com a Palavra | 10:45 | na fila | |
