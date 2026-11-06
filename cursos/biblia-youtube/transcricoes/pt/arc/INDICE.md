@@ -22,7 +22,7 @@ atualizado: 2026-11-05
 | [1 Reis](11-1-reis.md) | A Biblia Completa | 2:34:34 | 22.233 | Legenda automática do YouTube (pt-orig) |
 | [2 Reis](12-2-reis.md) | A Biblia Completa | 2:26:48 | 20.846 | Legenda automática do YouTube (pt-orig) |
 | [1 Crônicas](13-1-cronicas.md) | A Biblia Completa | 2:27:10 | 18.935 | Legenda automática do YouTube (pt-orig) |
-| 2 Crônicas | A Biblia Completa | 2:46:16 | na fila | |
+| [2 Crônicas](14-2-cronicas.md) | A Biblia Completa | 2:46:16 | 23.680 | Legenda automática do YouTube (pt-orig) |
 | Esdras | A Biblia Completa | 49:47 | na fila | |
 | Neemias | A Biblia Completa | 1:11:52 | na fila | |
 | Ester | A Biblia Completa | 35:26 | na fila | |

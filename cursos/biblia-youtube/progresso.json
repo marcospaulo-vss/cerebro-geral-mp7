@@ -756,7 +756,8 @@
   148,
   149,
   150,
-  151
+  151,
+  152
  ],
  "historico": [
   {
@@ -11285,6 +11286,20 @@
    "bytes_texto": 109028,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/13-1-cronicas.md",
+   "commit": "af1d30db"
+  },
+  {
+   "id": 152,
+   "tag": "[BIB-0152]",
+   "titulo": "2 Crônicas — ARC",
+   "fim": "2026-11-05 22:28:05",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 23680,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 136183,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/14-2-cronicas.md",
    "commit": ""
   }
  ],
@@ -11620,13 +11635,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 151,
-  "tag": "[BIB-0151]",
-  "titulo": "1 Crônicas — ARC",
+  "msg_id": 152,
+  "tag": "[BIB-0152]",
+  "titulo": "2 Crônicas — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:27:45",
+  "inicio": "2026-11-05 22:28:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
