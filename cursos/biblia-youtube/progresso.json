@@ -825,7 +825,8 @@
   102,
   103,
   104,
-  106
+  106,
+  107
  ],
  "historico": [
   {
@@ -12320,6 +12321,20 @@
    "bytes_texto": 7684,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/41-naum.md",
+   "commit": "6189df51"
+  },
+  {
+   "id": 107,
+   "tag": "[BIB-0107]",
+   "titulo": "Habacuque — ARA",
+   "fim": "2026-11-06 01:41:16",
+   "segundos": 21.8,
+   "videos": 3,
+   "palavras": 1377,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 8607,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/42-habacuque.md",
    "commit": ""
   }
  ],
@@ -12681,13 +12696,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 106,
-  "tag": "[BIB-0106]",
-  "titulo": "Naum — ARA",
+  "msg_id": 107,
+  "tag": "[BIB-0107]",
+  "titulo": "Habacuque — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:40:21",
+  "inicio": "2026-11-06 01:40:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
