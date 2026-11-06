@@ -840,7 +840,8 @@
   123,
   124,
   126,
-  127
+  127,
+  128
  ],
  "historico": [
   {
@@ -12545,6 +12546,20 @@
    "bytes_texto": 10814,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/62-2-timoteo.md",
+   "commit": "dcb63450"
+  },
+  {
+   "id": 128,
+   "tag": "[BIB-0128]",
+   "titulo": "Tito — ARA",
+   "fim": "2026-11-06 02:12:31",
+   "segundos": 22.1,
+   "videos": 3,
+   "palavras": 910,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 6583,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/63-tito.md",
    "commit": ""
   }
  ],
@@ -12915,13 +12930,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 127,
-  "tag": "[BIB-0127]",
-  "titulo": "2 Timóteo — ARA",
+  "msg_id": 128,
+  "tag": "[BIB-0128]",
+  "titulo": "Tito — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:11:28",
+  "inicio": "2026-11-06 02:12:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
