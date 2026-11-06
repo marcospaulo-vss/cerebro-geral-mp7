@@ -52,7 +52,7 @@ atualizado: 2026-11-05
 | [Marcos](48-marcos.md) | GodsWord | 1:16:07 | 14.313 | Legenda automática do YouTube (en-orig) |
 | [Lucas](49-lucas.md) | GodsWord | 2:12:40 | 24.600 | Legenda automática do YouTube (en-orig) |
 | [João](50-joao.md) | GodsWord | 1:42:42 | 18.711 | Legenda automática do YouTube (en-orig) |
-| Atos | GodsWord | 1:58:59 | na fila | |
+| [Atos](51-atos.md) | GodsWord | 1:58:59 | 23.218 | Legenda automática do YouTube (en-orig) |
 | Romanos | GodsWord | 51:41 | na fila | |
 | 1 Coríntios | CISK AudioWorks | 1:03:16 | na fila | |
 | 2 Coríntios | CISK AudioWorks | 41:17 | na fila | |

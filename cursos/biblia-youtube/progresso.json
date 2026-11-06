@@ -721,7 +721,8 @@
   773,
   774,
   775,
-  776
+  776,
+  777
  ],
  "historico": [
   {
@@ -10760,6 +10761,20 @@
    "bytes_texto": 100703,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/50-joao.md",
+   "commit": "252cdca0"
+  },
+  {
+   "id": 777,
+   "tag": "[BIB-0777]",
+   "titulo": "Atos — WEB",
+   "fim": "2026-11-05 22:11:27",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 23218,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 126072,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/51-atos.md",
    "commit": ""
   }
  ],
@@ -11094,13 +11109,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 776,
-  "tag": "[BIB-0776]",
-  "titulo": "João — WEB",
+  "msg_id": 777,
+  "tag": "[BIB-0777]",
+  "titulo": "Atos — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:11:05",
+  "inicio": "2026-11-05 22:11:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
