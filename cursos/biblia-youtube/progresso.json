@@ -709,7 +709,8 @@
   760,
   761,
   762,
-  763
+  763,
+  764
  ],
  "historico": [
   {
@@ -10580,6 +10581,20 @@
    "bytes_texto": 21880,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/37-amos.md",
+   "commit": "41c7e234"
+  },
+  {
+   "id": 764,
+   "tag": "[BIB-0764]",
+   "titulo": "Obadias — WEB",
+   "fim": "2026-11-05 22:08:04",
+   "segundos": 4.7,
+   "videos": 1,
+   "palavras": 625,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 3906,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/38-obadias.md",
    "commit": ""
   }
  ],
@@ -10913,13 +10928,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 763,
-  "tag": "[BIB-0763]",
-  "titulo": "Amós — WEB",
+  "msg_id": 764,
+  "tag": "[BIB-0764]",
+  "titulo": "Obadias — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:07:43",
+  "inicio": "2026-11-05 22:07:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
