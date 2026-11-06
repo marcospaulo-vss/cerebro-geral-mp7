@@ -827,7 +827,8 @@
   104,
   106,
   107,
-  108
+  108,
+  109
  ],
  "historico": [
   {
@@ -12350,6 +12351,20 @@
    "bytes_texto": 9193,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/43-sofonias.md",
+   "commit": "b513fc03"
+  },
+  {
+   "id": 109,
+   "tag": "[BIB-0109]",
+   "titulo": "Ageu — ARA",
+   "fim": "2026-11-06 01:42:15",
+   "segundos": 15.2,
+   "videos": 2,
+   "palavras": 1048,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 6552,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/44-ageu.md",
    "commit": ""
   }
  ],
@@ -12711,13 +12726,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 108,
-  "tag": "[BIB-0108]",
-  "titulo": "Sofonias — ARA",
+  "msg_id": 109,
+  "tag": "[BIB-0109]",
+  "titulo": "Ageu — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:41:27",
+  "inicio": "2026-11-06 01:42:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
