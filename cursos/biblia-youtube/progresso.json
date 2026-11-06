@@ -754,7 +754,8 @@
   146,
   147,
   148,
-  149
+  149,
+  150
  ],
  "historico": [
   {
@@ -11255,6 +11256,20 @@
    "bytes_texto": 124781,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/11-1-reis.md",
+   "commit": "3e562c46"
+  },
+  {
+   "id": 150,
+   "tag": "[BIB-0150]",
+   "titulo": "2 Reis — ARC",
+   "fim": "2026-11-05 22:27:34",
+   "segundos": 4.5,
+   "videos": 1,
+   "palavras": 20846,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 117147,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/12-2-reis.md",
    "commit": ""
   }
  ],
@@ -11590,13 +11605,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 149,
-  "tag": "[BIB-0149]",
-  "titulo": "1 Reis — ARC",
+  "msg_id": 150,
+  "tag": "[BIB-0150]",
+  "titulo": "2 Reis — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:27:13",
+  "inicio": "2026-11-05 22:27:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
