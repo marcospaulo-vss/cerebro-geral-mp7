@@ -698,7 +698,8 @@
   748,
   749,
   750,
-  751
+  751,
+  753
  ],
  "historico": [
   {
@@ -10415,6 +10416,20 @@
    "bytes_texto": 95440,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/22-jo.md",
+   "commit": "91937330"
+  },
+  {
+   "id": 753,
+   "tag": "[BIB-0753]",
+   "titulo": "Provérbios — WEB",
+   "fim": "2026-11-05 22:05:04",
+   "segundos": 5.5,
+   "videos": 1,
+   "palavras": 14568,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 80543,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/24-proverbios.md",
    "commit": ""
   }
  ],
@@ -10712,7 +10727,8 @@
   "rsmOjrihZP0": true,
   "NEFHuR0uGEo": true,
   "MZIrvrfrwv0": true,
-  "AtLTCg28xNk": true
+  "AtLTCg28xNk": true,
+  "X1WUrL6CtYo": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -10747,13 +10763,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 751,
-  "tag": "[BIB-0751]",
-  "titulo": "Jó — WEB",
+  "msg_id": 753,
+  "tag": "[BIB-0753]",
+  "titulo": "Provérbios — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:45:03",
+  "inicio": "2026-11-05 22:04:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

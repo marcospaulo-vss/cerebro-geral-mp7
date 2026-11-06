@@ -28,7 +28,7 @@ atualizado: 2026-11-05
 | [Ester](19-ester.md) | GodsWord | 32:51 | 5.612 | Legenda automática do YouTube (en-orig) |
 | [Jó](22-jo.md) | GodsWord | 1:47:55 | 17.867 | Legenda automática do YouTube (en-orig) |
 | Salmos | CISK AudioWorks | 4:47:14 | na fila | |
-| Provérbios | GodsWord | 1:32:17 | na fila | |
+| [Provérbios](24-proverbios.md) | GodsWord | 1:32:17 | 14.568 | Legenda automática do YouTube (en-orig) |
 | Eclesiastes | GodsWord | 33:15 | na fila | |
 | Cânticos | GodsWord | 16:42 | na fila | |
 | Isaías | GodsWord | 3:43:00 | na fila | |
