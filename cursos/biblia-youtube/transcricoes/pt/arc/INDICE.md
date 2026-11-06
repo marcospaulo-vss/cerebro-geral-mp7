@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Gálatas](55-galatas.md) | Bíblia JFA Offline | 26:12 | 2.886 | Legenda automática do YouTube (pt-orig) |
 | [Efésios](56-efesios.md) | Bíblia JFA Offline | 25:24 | 2.857 | Legenda automática do YouTube (pt-orig) |
 | [Filipenses](57-filipenses.md) | Bíblia JFA Offline | 19:46 | 2.109 | Legenda automática do YouTube (pt-orig) |
-| Colossenses | Bíblia JFA Offline | 17:31 | na fila | |
+| [Colossenses](58-colossenses.md) | Bíblia JFA Offline | 17:31 | 1.933 | Legenda automática do YouTube (pt-orig) |
 | 1 Tessalonicenses | Bíblia JFA Offline | 16:12 | na fila | |
 | 2 Tessalonicenses | Bíblia JFA Offline | 08:53 | na fila | |
 | 1 Timóteo | Bíblia JFA Offline | 21:12 | na fila | |

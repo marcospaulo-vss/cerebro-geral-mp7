@@ -786,7 +786,8 @@
   185,
   186,
   187,
-  188
+  188,
+  189
  ],
  "historico": [
   {
@@ -11735,6 +11736,20 @@
    "bytes_texto": 13235,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/57-filipenses.md",
+   "commit": "32bad81a"
+  },
+  {
+   "id": 189,
+   "tag": "[BIB-0189]",
+   "titulo": "Colossenses — ARC",
+   "fim": "2026-11-05 23:31:15",
+   "segundos": 30.0,
+   "videos": 4,
+   "palavras": 1933,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12349,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -12081,13 +12096,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 188,
-  "tag": "[BIB-0188]",
-  "titulo": "Filipenses — ARC",
+  "msg_id": 189,
+  "tag": "[BIB-0189]",
+  "titulo": "Colossenses — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:30:02",
+  "inicio": "2026-11-05 23:30:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
