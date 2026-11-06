@@ -706,7 +706,8 @@
   757,
   758,
   759,
-  760
+  760,
+  761
  ],
  "historico": [
   {
@@ -10535,6 +10536,20 @@
    "bytes_texto": 61988,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/34-daniel.md",
+   "commit": "d7a7d43f"
+  },
+  {
+   "id": 761,
+   "tag": "[BIB-0761]",
+   "titulo": "Oseias — WEB",
+   "fim": "2026-11-05 22:07:16",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 5102,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 27667,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/35-oseias.md",
    "commit": ""
   }
  ],
@@ -10868,13 +10883,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 760,
-  "tag": "[BIB-0760]",
-  "titulo": "Daniel — WEB",
+  "msg_id": 761,
+  "tag": "[BIB-0761]",
+  "titulo": "Oseias — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:06:55",
+  "inicio": "2026-11-05 22:07:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
