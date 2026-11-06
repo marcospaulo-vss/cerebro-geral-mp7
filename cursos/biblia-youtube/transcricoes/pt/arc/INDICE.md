@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | A Biblia Completa | 4:07:51 | 34.423 | Legenda automática do YouTube (pt-orig) |
-| Êxodo | A Biblia Completa | 3:22:04 | na fila | |
+| [Êxodo](02-exodo.md) | A Biblia Completa | 3:22:04 | 28.479 | Legenda automática do YouTube (pt-orig) |
 | Levítico | A Biblia Completa | 2:26:20 | na fila | |
 | Números | A Biblia Completa | 3:28:35 | na fila | |
 | Deuteronômio | A Biblia Completa | 2:48:45 | na fila | |
