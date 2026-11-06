@@ -53,7 +53,7 @@ atualizado: 2026-11-06
 | [Lucas](49-lucas.md) | Ponto com a Palavra | 2:56:09 | 23.054 | Legenda automática do YouTube (pt-orig) |
 | João | Ponto com a Palavra | 2:18:07 | na fila | |
 | [Atos](51-atos.md) | Ponto com a Palavra | 3:02:56 | 23.359 | Legenda automática do YouTube (pt-orig) |
-| Romanos | Ponto com a Palavra | 1:33:36 | na fila | |
+| [Romanos](52-romanos.md) | Ponto com a Palavra | 1:33:36 | 12.488 | Legenda automática do YouTube (pt-orig) |
 | 1 Coríntios | Ponto com a Palavra | 1:28:10 | na fila | |
 | 2 Coríntios | Ponto com a Palavra | 57:09 | na fila | |
 | Gálatas | Ponto com a Palavra | 31:14 | na fila | |
