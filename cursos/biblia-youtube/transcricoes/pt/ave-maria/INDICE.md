@@ -60,7 +60,7 @@ atualizado: 2026-11-06
 | [Romanos](52-romanos.md) | Bíblia Católica Online | 1:05:06 | 8.997 | Legenda manual do YouTube (pt-BR) |
 | [1 Coríntios](53-1-corintios.md) | Bíblia Católica Online | 1:03:46 | 8.313 | Legenda automática do YouTube (pt-orig) |
 | [2 Coríntios](54-2-corintios.md) | Bíblia Católica Online | 42:42 | 5.772 | Legenda manual do YouTube (pt-BR) |
-| Gálatas | Bíblia Católica Online | 21:20 | na fila | |
+| [Gálatas](55-galatas.md) | Bíblia Católica Online | 21:20 | 2.784 | Whisper local (large-v3-turbo) |
 | [Efésios](56-efesios.md) | Bíblia Católica Online | 20:26 | 2.825 | Legenda manual do YouTube (pt-BR) |
 | [Filipenses](57-filipenses.md) | Bíblia Católica Online | 15:11 | 2.066 | Legenda manual do YouTube (pt-BR) |
 | [Colossenses](58-colossenses.md) | Bíblia Católica Online | 14:28 | 1.874 | Legenda manual do YouTube (pt-BR) |
