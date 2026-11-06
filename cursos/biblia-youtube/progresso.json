@@ -749,7 +749,8 @@
   141,
   142,
   143,
-  144
+  144,
+  145
  ],
  "historico": [
   {
@@ -11180,6 +11181,20 @@
    "bytes_texto": 97328,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/06-josue.md",
+   "commit": "0e1490a1"
+  },
+  {
+   "id": 145,
+   "tag": "[BIB-0145]",
+   "titulo": "Juízes — ARC",
+   "fim": "2026-11-05 22:26:15",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 16977,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 98408,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/07-juizes.md",
    "commit": ""
   }
  ],
@@ -11515,13 +11530,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 144,
-  "tag": "[BIB-0144]",
-  "titulo": "Josué — ARC",
+  "msg_id": 145,
+  "tag": "[BIB-0145]",
+  "titulo": "Juízes — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:25:54",
+  "inicio": "2026-11-05 22:26:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
