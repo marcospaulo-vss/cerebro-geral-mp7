@@ -70,7 +70,7 @@ atualizado: 2026-11-05
 | [Tiago](66-tiago.md) | Bíblia JFA Offline | 19:57 | 2.170 | Legenda automática do YouTube (pt-orig) |
 | [1 Pedro](67-1-pedro.md) | Bíblia JFA Offline | 21:40 | 2.313 | Legenda automática do YouTube (pt-orig) |
 | [2 Pedro](68-2-pedro.md) | Bíblia JFA Offline | 12:59 | 1.397 | Legenda automática do YouTube (pt-orig) |
-| 1 João | Bíblia JFA Offline | 20:05 | na fila | |
+| [1 João](69-1-joao.md) | Bíblia JFA Offline | 20:05 | 2.331 | Legenda automática do YouTube (pt-orig) |
 | 2 João | Bíblia JFA Offline | 02:44 | na fila | |
 | 3 João | Bíblia JFA Offline | 02:42 | na fila | |
 | Judas | Bíblia JFA Offline | 05:29 | na fila | |
