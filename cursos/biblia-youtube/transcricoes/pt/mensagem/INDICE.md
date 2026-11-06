@@ -57,7 +57,7 @@ atualizado: 2026-11-06
 | 1 Coríntios | Ponto com a Palavra | 1:28:10 | na fila | |
 | 2 Coríntios | Ponto com a Palavra | 57:09 | na fila | |
 | Gálatas | Ponto com a Palavra | 31:14 | na fila | |
-| Efésios | Ponto com a Palavra | 27:11 | na fila | |
+| [Efésios](56-efesios.md) | Ponto com a Palavra | 27:11 | 3.673 | Legenda automática do YouTube (pt-orig) |
 | Filipenses | Ponto com a Palavra | 22:32 | na fila | |
 | Colossenses | Ponto com a Palavra | 19:27 | na fila | |
 | 1 Tessalonicenses | Ponto com a Palavra | 15:48 | na fila | |
