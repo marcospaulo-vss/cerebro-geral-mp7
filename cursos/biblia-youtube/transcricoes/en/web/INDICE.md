@@ -65,7 +65,7 @@ atualizado: 2026-11-06
 | [1 Timóteo](61-1-timoteo.md) | CISK AudioWorks | 16:35 | 2.294 | Legenda automática do YouTube (en-orig) |
 | [2 Timóteo](62-2-timoteo.md) | CISK AudioWorks | 11:26 | 1.628 | Legenda automática do YouTube (en-orig) |
 | [Tito](63-tito.md) | GodsWord | 05:46 | 903 | Legenda automática do YouTube (en-orig) |
-| Filemom | GodsWord | 02:33 | na fila | |
+| [Filemom](64-filemom.md) | GodsWord | 02:33 | 445 | Whisper local (large-v3-turbo) |
 | [Hebreus](65-hebreus.md) | GodsWord | 36:18 | 6.923 | Legenda automática do YouTube (en-orig) |
 | [Tiago](66-tiago.md) | GodsWord | 12:44 | 2.270 | Legenda automática do YouTube (en-orig) |
 | [1 Pedro](67-1-pedro.md) | CISK AudioWorks | 16:55 | 2.437 | Legenda automática do YouTube (en-orig) |

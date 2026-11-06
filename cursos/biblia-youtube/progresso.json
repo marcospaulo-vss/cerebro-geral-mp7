@@ -888,7 +888,8 @@
   581,
   585,
   752,
-  770
+  770,
+  790
  ],
  "historico": [
   {
@@ -13265,6 +13266,20 @@
    "bytes_texto": 6310,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/44-ageu.md",
+   "commit": "a57212fe"
+  },
+  {
+   "id": 790,
+   "tag": "[BIB-0790]",
+   "titulo": "Filemom — WEB",
+   "fim": "2026-11-06 07:25:52",
+   "segundos": 29.7,
+   "videos": 1,
+   "palavras": 445,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 2936,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/64-filemom.md",
    "commit": ""
   }
  ],
@@ -13558,7 +13573,6 @@
   "MZIrvrfrwv0": true,
   "AtLTCg28xNk": true,
   "X1WUrL6CtYo": true,
-  "oN7mLgLaQ_g": true,
   "ssKfj4DPs1Y": true,
   "N2bxX9U9X_M": true,
   "n1AvkmifH_0": true,
@@ -13750,20 +13764,20 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 770,
-  "tag": "[BIB-0770]",
-  "titulo": "Ageu — WEB",
+  "msg_id": 790,
+  "tag": "[BIB-0790]",
+  "titulo": "Filemom — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-06 07:24:11",
+  "inicio": "2026-11-06 07:25:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 1343928074,
- "whisper_audio_s": 42003,
- "whisper_proc_s": 8498
+ "bytes_audio": 1348818460,
+ "whisper_audio_s": 42156,
+ "whisper_proc_s": 8524
 }
