@@ -30,7 +30,7 @@ atualizado: 2026-11-05
 | Salmos | CISK AudioWorks | 4:47:14 | na fila | |
 | [Provérbios](24-proverbios.md) | GodsWord | 1:32:17 | 14.568 | Legenda automática do YouTube (en-orig) |
 | [Eclesiastes](25-eclesiastes.md) | GodsWord | 33:15 | 5.520 | Legenda automática do YouTube (en-orig) |
-| Cânticos | GodsWord | 16:42 | na fila | |
+| [Cânticos](26-cantares.md) | GodsWord | 16:42 | 2.562 | Legenda automática do YouTube (en-orig) |
 | Isaías | GodsWord | 3:43:00 | na fila | |
 | Jeremias | GodsWord | 4:11:40 | na fila | |
 | Lamentações | GodsWord | 19:06 | na fila | |

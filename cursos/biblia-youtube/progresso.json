@@ -700,7 +700,8 @@
   750,
   751,
   753,
-  754
+  754,
+  755
  ],
  "historico": [
   {
@@ -10445,6 +10446,20 @@
    "bytes_texto": 29320,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/25-eclesiastes.md",
+   "commit": "223cb511"
+  },
+  {
+   "id": 755,
+   "tag": "[BIB-0755]",
+   "titulo": "Cânticos — WEB",
+   "fim": "2026-11-05 22:05:36",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 2562,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 14334,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/26-cantares.md",
    "commit": ""
   }
  ],
@@ -10778,13 +10793,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 754,
-  "tag": "[BIB-0754]",
-  "titulo": "Eclesiastes — WEB",
+  "msg_id": 755,
+  "tag": "[BIB-0755]",
+  "titulo": "Cânticos — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:05:16",
+  "inicio": "2026-11-05 22:05:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
