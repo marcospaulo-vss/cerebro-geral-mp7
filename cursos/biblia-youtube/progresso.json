@@ -715,7 +715,8 @@
   766,
   767,
   768,
-  769
+  769,
+  771
  ],
  "historico": [
   {
@@ -10670,6 +10671,20 @@
    "bytes_texto": 9007,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/43-sofonias.md",
+   "commit": "1766b405"
+  },
+  {
+   "id": 771,
+   "tag": "[BIB-0771]",
+   "titulo": "Zacarias — WEB",
+   "fim": "2026-11-05 22:09:47",
+   "segundos": 4.4,
+   "videos": 1,
+   "palavras": 6162,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 32250,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -10968,7 +10983,8 @@
   "NEFHuR0uGEo": true,
   "MZIrvrfrwv0": true,
   "AtLTCg28xNk": true,
-  "X1WUrL6CtYo": true
+  "X1WUrL6CtYo": true,
+  "E1wYngqTS1w": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -11003,13 +11019,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 769,
-  "tag": "[BIB-0769]",
-  "titulo": "Sofonias — WEB",
+  "msg_id": 771,
+  "tag": "[BIB-0771]",
+  "titulo": "Zacarias — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:09:17",
+  "inicio": "2026-11-05 22:09:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
