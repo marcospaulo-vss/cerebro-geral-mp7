@@ -707,7 +707,8 @@
   758,
   759,
   760,
-  761
+  761,
+  762
  ],
  "historico": [
   {
@@ -10550,6 +10551,20 @@
    "bytes_texto": 27667,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/35-oseias.md",
+   "commit": "500c0b2f"
+  },
+  {
+   "id": 762,
+   "tag": "[BIB-0762]",
+   "titulo": "Joel — WEB",
+   "fim": "2026-11-05 22:07:31",
+   "segundos": 4.3,
+   "videos": 1,
+   "palavras": 1955,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 11049,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/36-joel.md",
    "commit": ""
   }
  ],
@@ -10883,13 +10898,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 761,
-  "tag": "[BIB-0761]",
-  "titulo": "Oseias — WEB",
+  "msg_id": 762,
+  "tag": "[BIB-0762]",
+  "titulo": "Joel — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:07:11",
+  "inicio": "2026-11-05 22:07:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
