@@ -720,7 +720,8 @@
   772,
   773,
   774,
-  775
+  775,
+  776
  ],
  "historico": [
   {
@@ -10745,6 +10746,20 @@
    "bytes_texto": 129408,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/49-lucas.md",
+   "commit": "55de9015"
+  },
+  {
+   "id": 776,
+   "tag": "[BIB-0776]",
+   "titulo": "João — WEB",
+   "fim": "2026-11-05 22:11:10",
+   "segundos": 5.1,
+   "videos": 1,
+   "palavras": 18711,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 100703,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/50-joao.md",
    "commit": ""
   }
  ],
@@ -11079,13 +11094,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 775,
-  "tag": "[BIB-0775]",
-  "titulo": "Lucas — WEB",
+  "msg_id": 776,
+  "tag": "[BIB-0776]",
+  "titulo": "João — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:10:47",
+  "inicio": "2026-11-05 22:11:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
