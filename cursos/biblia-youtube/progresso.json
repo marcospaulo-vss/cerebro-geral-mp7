@@ -821,7 +821,8 @@
   98,
   99,
   100,
-  101
+  101,
+  102
  ],
  "historico": [
   {
@@ -12260,6 +12261,20 @@
    "bytes_texto": 11293,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/36-joel.md",
+   "commit": "3354438e"
+  },
+  {
+   "id": 102,
+   "tag": "[BIB-0102]",
+   "titulo": "Amós — ARA",
+   "fim": "2026-11-06 01:38:19",
+   "segundos": 65.7,
+   "videos": 9,
+   "palavras": 3768,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 22619,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/37-amos.md",
    "commit": ""
   }
  ],
@@ -12620,13 +12635,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 101,
-  "tag": "[BIB-0101]",
-  "titulo": "Joel — ARA",
+  "msg_id": 102,
+  "tag": "[BIB-0102]",
+  "titulo": "Amós — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:36:40",
+  "inicio": "2026-11-06 01:37:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
