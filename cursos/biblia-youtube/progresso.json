@@ -767,7 +767,8 @@
   159,
   160,
   163,
-  165
+  165,
+  167
  ],
  "historico": [
   {
@@ -11450,6 +11451,20 @@
    "bytes_texto": 62553,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/34-daniel.md",
+   "commit": "07679176"
+  },
+  {
+   "id": 167,
+   "tag": "[BIB-0167]",
+   "titulo": "Joel — ARC",
+   "fim": "2026-11-05 22:55:20",
+   "segundos": 23.2,
+   "videos": 3,
+   "palavras": 1804,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 11167,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/36-joel.md",
    "commit": ""
   }
  ],
@@ -11756,7 +11771,8 @@
   "n1AvkmifH_0": true,
   "QUBJYyM7tEM": true,
   "gIx36LGsq5w": true,
-  "WDkA3_XfXvY": true
+  "WDkA3_XfXvY": true,
+  "BqK8XFJXUPQ": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -11791,13 +11807,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 165,
-  "tag": "[BIB-0165]",
-  "titulo": "Daniel — ARC",
+  "msg_id": 167,
+  "tag": "[BIB-0167]",
+  "titulo": "Joel — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:51:13",
+  "inicio": "2026-11-05 22:54:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

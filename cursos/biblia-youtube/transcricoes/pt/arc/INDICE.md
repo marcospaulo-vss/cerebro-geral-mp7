@@ -37,7 +37,7 @@ atualizado: 2026-11-05
 | Ezequiel | Bíblia em Audio | 2:37:16 | na fila | |
 | [Daniel](34-daniel.md) | Bíblia JFA Offline | 1:25:20 | 10.824 | Legenda automática do YouTube (pt-orig) |
 | Oseias | Bíblia JFA Offline | 42:13 | na fila | |
-| Joel | Bíblia JFA Offline | 15:33 | na fila | |
+| [Joel](36-joel.md) | Bíblia JFA Offline | 15:33 | 1.804 | Legenda automática do YouTube (pt-orig) |
 | Amós | Bíblia JFA Offline | 33:01 | na fila | |
 | Obadias | Bíblia JFA Offline | 04:44 | na fila | |
 | Jonas | Bíblia JFA Offline | 10:22 | na fila | |
