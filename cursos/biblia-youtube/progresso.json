@@ -696,7 +696,8 @@
   746,
   747,
   748,
-  749
+  749,
+  750
  ],
  "historico": [
   {
@@ -10385,6 +10386,20 @@
    "bytes_texto": 56115,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/16-neemias.md",
+   "commit": "9849de5a"
+  },
+  {
+   "id": 750,
+   "tag": "[BIB-0750]",
+   "titulo": "Ester — WEB",
+   "fim": "2026-11-05 21:44:52",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 5612,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 31232,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/19-ester.md",
    "commit": ""
   }
  ],
@@ -10717,13 +10732,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 749,
-  "tag": "[BIB-0749]",
-  "titulo": "Neemias — WEB",
+  "msg_id": 750,
+  "tag": "[BIB-0750]",
+  "titulo": "Ester — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:44:31",
+  "inicio": "2026-11-05 21:44:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

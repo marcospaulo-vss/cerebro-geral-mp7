@@ -25,7 +25,7 @@ atualizado: 2026-11-05
 | [2 Crônicas](14-2-cronicas.md) | CISK AudioWorks | 2:47:11 | 24.633 | Legenda automática do YouTube (en-orig) |
 | [Esdras](15-esdras.md) | GodsWord | 45:25 | 7.155 | Legenda automática do YouTube (en-orig) |
 | [Neemias](16-neemias.md) | GodsWord | 1:05:16 | 10.126 | Legenda automática do YouTube (en-orig) |
-| Ester | GodsWord | 32:51 | na fila | |
+| [Ester](19-ester.md) | GodsWord | 32:51 | 5.612 | Legenda automática do YouTube (en-orig) |
 | Jó | GodsWord | 1:47:55 | na fila | |
 | Salmos | CISK AudioWorks | 4:47:14 | na fila | |
 | Provérbios | GodsWord | 1:32:17 | na fila | |
