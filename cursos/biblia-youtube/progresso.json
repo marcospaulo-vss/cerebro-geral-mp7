@@ -718,7 +718,8 @@
   769,
   771,
   772,
-  773
+  773,
+  774
  ],
  "historico": [
   {
@@ -10715,6 +10716,20 @@
    "bytes_texto": 121270,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/47-mateus.md",
+   "commit": "ab132f3c"
+  },
+  {
+   "id": 774,
+   "tag": "[BIB-0774]",
+   "titulo": "Marcos — WEB",
+   "fim": "2026-11-05 22:10:36",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 14313,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 76018,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/48-marcos.md",
    "commit": ""
   }
  ],
@@ -11049,13 +11064,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 773,
-  "tag": "[BIB-0773]",
-  "titulo": "Mateus — WEB",
+  "msg_id": 774,
+  "tag": "[BIB-0774]",
+  "titulo": "Marcos — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:10:14",
+  "inicio": "2026-11-05 22:10:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
