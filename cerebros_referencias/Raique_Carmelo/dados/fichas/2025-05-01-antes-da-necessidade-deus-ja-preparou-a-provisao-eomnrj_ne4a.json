@@ -1,0 +1,111 @@
+{
+ "video_id": "EOMnRJ_nE4A",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "58:26",
+ "fora_do_ensino": [
+  {"ini": "46:15", "fim": "47:38", "tipo": "louvor"},
+  {"ini": "50:15", "fim": "55:43", "tipo": "apelo"},
+  {"ini": "58:26", "fim": "59:44", "tipo": "oracao"}
+ ],
+ "texto_base": ["1 Reis 17:2-4", "1 Reis 19:4-8"],
+ "tese": "Antes de a necessidade surgir, Deus já preparou a provisão, mas a provisão é meio e não destino: quem a toma por destino estagna, e o altar de Deus pede o que falta, não o que sobra.",
+ "resumo": "Ele abre lendo 1 Reis 19, com Elias deitado debaixo do zimbro, e volta ao começo da história do profeta. Elias profetiza a seca e prefere ser eficiente a ser popular. Deus o manda ao ribeiro de Querite e diz que já ordenou aos corvos: a provisão vem antes da fome. Daí ele tira que o ribeiro é meio e não destino, como o maná com prazo de validade, e que o ribeiro seca para a pessoa não ficar estagnada. No Carmelo, Elias repara o altar quebrado e manda derramar doze cântaros em plena seca: Deus pede o que falta. Fecha voltando ao zimbro, onde o anjo vem uma segunda vez, e conclui que Deus não desiste.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Elias, a seca e a profecia indesejada", "ideia": "Lê 1 Reis 19 e volta ao começo: Elias aparece anunciando a seca a um rei que ensinava que a chuva vinha de Baal, e isso põe a cabeça dele a prêmio."},
+  {"t": "05:19", "titulo": "Eficiente, não popular", "ideia": "Elias prefere ser eficiente a ser popular. A mensagem de um profeta é antagônica ao mundo, e Deus prefere ver o povo perdendo a vê-lo perdido."},
+  {"t": "10:41", "titulo": "Os corvos já ordenados", "ideia": "Em 1 Reis 17, Deus manda Elias ao ribeiro e diz que ordenou aos corvos. Ele conclui que Deus falou com os corvos antes de falar com o profeta."},
+  {"t": "13:19", "titulo": "Antes da necessidade, a provisão", "ideia": "Deus não espera a necessidade surgir para preparar a provisão. Ele liga isso ao cordeiro morto antes da fundação do mundo e à criação, em que cada dia sustenta o seguinte."},
+  {"t": "19:52", "titulo": "A linguagem do amor é obediência", "ideia": "Os corvos foram ordenados para o Querite. Para viver o que Deus preparou, Elias tinha de estar onde Deus mandou."},
+  {"t": "22:29", "titulo": "Provisão é meio, não destino", "ideia": "O Querite não faltava nada, mas era meio. O lugar em que a pessoa se sente garantida pode estagná-la, e o maná que apodrecia mostra a provisão com prazo de validade."},
+  {"t": "27:46", "titulo": "O ribeiro secou", "ideia": "O ribeiro seca para Elias se mover. Às vezes Deus tira a pessoa de lugares que a limitam, e não foi armadilha de ninguém."},
+  {"t": "30:24", "titulo": "Ninguém encontra quem Deus esconde", "ideia": "O rei, com todo recurso, não achou o profeta. Ninguém derruba quem Deus levantou, e ele declara livramento sobre a igreja."},
+  {"t": "35:44", "titulo": "O altar quebrado ainda é de Deus", "ideia": "No Carmelo, Elias repara o altar do Senhor que estava quebrado. O mau momento da pessoa não muda a quem ela pertence."},
+  {"t": "38:20", "titulo": "Entregar o que falta", "ideia": "Elias manda derramar água em plena seca, doze cântaros. No altar não se põe o que sobra, mas o que falta, e Deus quer todos os dias."},
+  {"t": "44:56", "titulo": "Quem vê a chuva não teme entregar", "ideia": "Elias já ouvia o ruído de uma abundante chuva. Quem sabe o que Deus tem não teme entregar o que ele pede, e a recompensa é maior que a renúncia."},
+  {"t": "55:43", "titulo": "O Deus que não desiste", "ideia": "Volta a 1 Reis 19: Elias comeu e dormiu de novo, e o anjo veio uma segunda vez. Deus pergunta o que fazes aqui, e está com ele até na caverna."}
+ ],
+ "temas": ["provisao-e-abundancia", "destino-e-direcao", "obediencia-e-entrega", "tempos-estacoes-ciclos", "dinheiro-e-generosidade", "carater-de-deus"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "13:19", "nota": "Antes da necessidade surgir, Deus já tem a provisão preparada: não é que ele vai preparar, ele já preparou."},
+  {"id": "ansioso", "t": "14:39", "nota": "O futuro já está preparado por Deus, e tudo o que ele cria não é para passar necessidade."},
+  {"id": "fim-de-ciclo", "t": "27:46", "nota": "Quando o ribeiro seca, foi Deus que permitiu, para a pessoa não perder o destino."},
+  {"id": "bom-momento", "t": "22:29", "nota": "O lugar mais perigoso é onde a pessoa se sente garantida, porque a estabilidade pode estagnar."},
+  {"id": "criticas", "t": "30:24", "nota": "Ninguém consegue prejudicar quem Deus abençoou, mesmo que a ameaça venha de alguém mais poderoso."},
+  {"id": "errei", "t": "57:04", "nota": "Mesmo para quem não aproveitou as oportunidades, Deus é o Deus da segunda chance e não desiste."},
+  {"id": "perda", "t": "29:03", "nota": "O fim da provisão pode ser visto como a pior coisa, mas às vezes Deus expulsa dos lugares que limitam."}
+ ],
+ "personagens": ["Elias", "Acabe", "Jezabel", "Obadias", "Pedro", "Jesus", "Abraão"],
+ "passagens": [
+  {"ref": "1 Reis 19:4-8", "t": "00:00", "uso": "Elias sob o zimbro pede a morte e o anjo o alimenta."},
+  {"ref": "1 Reis 17:1", "t": "01:20", "uso": "Elias anuncia ao rei que não haverá chuva nem orvalho."},
+  {"ref": "João 6:67-68", "t": "08:01", "uso": "Para quem iremos nós, se só Jesus tem palavras de vida eterna."},
+  {"ref": "1 Reis 17:2-4", "t": "09:21", "uso": "Texto-base: o ribeiro de Querite e os corvos já ordenados."},
+  {"ref": "Gênesis 12:1", "t": "12:00", "uso": "Contraste: Abraão não viu a terra, mas Elias já tinha os corvos ordenados."},
+  {"ref": "Apocalipse 13:8", "t": "13:19", "uso": "O cordeiro sacrificado antes da fundação do mundo."},
+  {"ref": "Gênesis 1", "t": "15:57", "uso": "Cada dia da criação sustenta o seguinte."},
+  {"ref": "Êxodo 16", "t": "25:07", "uso": "O maná guardado apodrecia: provisão diária com prazo de validade."},
+  {"ref": "1 Reis 17:7", "t": "27:46", "uso": "O ribeiro secou depois de alguns dias."},
+  {"ref": "1 Reis 18:10", "t": "29:03", "uso": "O rei procurou Elias em todos os reinos e não o achou."},
+  {"ref": "Salmos 91:7", "t": "30:24", "uso": "Mil cairão ao teu lado, mas tu não serás atingido."},
+  {"ref": "Isaías 54:17", "t": "31:44", "uso": "Nenhuma arma preparada contra ti prosperará."},
+  {"ref": "1 Reis 18:17", "t": "33:05", "uso": "Acabe acusa Elias de perturbar Israel, e Elias devolve a acusação."},
+  {"ref": "1 Reis 18:30-35", "t": "35:44", "uso": "Elias repara o altar, usa doze pedras e manda encher quatro cântaros três vezes."},
+  {"ref": "1 Reis 18:41", "t": "44:56", "uso": "Elias diz a Acabe que há ruído de uma abundante chuva."},
+  {"ref": "2 Crônicas 7:14", "t": "48:57", "uso": "Se o povo se humilhar e orar, Deus ouvirá e sarará a terra."},
+  {"ref": "Jeremias 29:11", "t": "48:57", "uso": "Deus quer dar um futuro de paz e não de mal."}
+ ],
+ "achados": [
+  {"t": "10:41", "ref": "1 Reis 17:4", "observacao": "Deus diz a Elias que já ordenou aos corvos que o sustentem, antes de Elias ter fome.", "conclusao": "Deus falou com os corvos antes de falar com o profeta: antes de sentir fome, Elias já tinha o recurso preparado."},
+  {"t": "22:29", "ref": "1 Reis 17:3-4", "observacao": "O destino que Deus deu aos corvos foi o Querite, onde Elias tinha tudo e nada lhe faltava.", "conclusao": "Para os corvos o Querite é destino, mas para Elias é meio. Tomar a provisão temporária como último endereço é o perigo."},
+  {"t": "25:07", "ref": "Êxodo 16:19-20", "observacao": "O maná que os espertinhos guardavam apodrecia, porque era provisão diária.", "conclusao": "Deus dizia que não era para guardar, pois o destino era uma terra que mana leite e mel. Guardar maná é mentalidade de deserto, de escravo e de medo."},
+  {"t": "27:46", "ref": "1 Reis 17:7", "observacao": "Passados dias, o ribeiro que sustentava o profeta se secou.", "conclusao": "Deus permitiu o ribeiro secar para Elias se mover e não perder o destino. Para quem foi expulso de um lugar, não foi armadilha, foi Deus."},
+  {"t": "35:44", "ref": "1 Reis 18:30", "observacao": "Elias repara o altar do Senhor, que estava quebrado, e o texto o chama de altar do Senhor.", "conclusao": "Mesmo quebrado, o altar tinha dono. O mau momento não interfere no pertencimento: a pessoa continua sendo de Deus."},
+  {"t": "38:20", "ref": "1 Reis 18:34", "observacao": "Em três anos e meio de seca, Elias manda encher quatro cântaros de água, três vezes, e derramar sobre o holocausto.", "conclusao": "No altar não se coloca o que sobra, mas o que falta. Para ele, os doze cântaros sugerem os doze meses: Deus quer todos os dias."},
+  {"t": "44:56", "ref": "1 Reis 18:41", "observacao": "Elias diz a Acabe que há ruído de uma abundante chuva, quando ainda não havia nuvem.", "conclusao": "Para quem já visualiza o que Deus tem, doze cântaros não são nada. Só teme entregar quem perdeu a visão do que Deus tem."},
+  {"t": "57:04", "ref": "1 Reis 19:9", "observacao": "Deus pergunta a Elias o que fazes aqui, e não o que fazes aí.", "conclusao": "Deus já o esperava na caverna: até na escuridão e na depressão mais profunda ele está com a pessoa."}
+ ],
+ "frases": [
+  {"t": "05:19", "texto": "Elias prefere ser eficiente do que ser popular.", "destaque": true},
+  {"t": "05:19", "texto": "A popularidade tem matado mais profetas do que a perseguição.", "destaque": false},
+  {"t": "06:39", "texto": "Porque Deus prefere te ver perdendo do que te ver perdido.", "destaque": false},
+  {"t": "13:19", "texto": "Antes da necessidade, Deus já tem a provisão.", "destaque": true},
+  {"t": "14:39", "texto": "Tudo que Deus cria, Deus não cria para passar necessidade.", "destaque": false},
+  {"t": "17:17", "texto": "O que Deus faz um dia sustenta o que Deus vai fazer no outro dia.", "destaque": false},
+  {"t": "19:52", "texto": "A linguagem do amor de Deus é obediência.", "destaque": true},
+  {"t": "22:29", "texto": "O problema é quando eu começo a enxergar uma provisão temporária como meu último endereço.", "destaque": true},
+  {"t": "23:49", "texto": "Não faça de um piso o teto.", "destaque": false},
+  {"t": "25:07", "texto": "Aproveite a provisão, só não se prenda ela.", "destaque": false},
+  {"t": "27:46", "texto": "Não te prejudicaram. Foi Deus que permitiu o ribeiro se secar só para você não perder o seu destino.", "destaque": true},
+  {"t": "30:24", "texto": "Ninguém encontra quem Deus esconde.", "destaque": false},
+  {"t": "37:03", "texto": "O seu mau momento não interfere no seu pertencimento.", "destaque": false},
+  {"t": "39:38", "texto": "Deus tá te pedindo nessa noite o que te falta.", "destaque": true},
+  {"t": "57:04", "texto": "Deus nunca vai desistir de você.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "14:39", "tipo": "humor", "titulo": "Em quantos dias Deus criou o mundo", "resumo": "Pergunta a alguém da plateia e brinca com a resposta sete: Deus usou seis dias e no sétimo descansou. Usa isso para chegar ao sexto dia, quando fez o homem."},
+  {"t": "17:17", "tipo": "analogia", "titulo": "O boi e o capim", "resumo": "Deus não fez o boi para depois pensar no que dar de comer. Antes de criar o boi, mandou a terra produzir o capim."},
+  {"t": "21:10", "tipo": "humor", "titulo": "Os corvos com a mochila de entrega", "resumo": "Imagina os corvos chegando todo dia com a mochilinha de entrega de comida, e Elias sem pagar nada, descansando no ribeiro."},
+  {"t": "23:49", "tipo": "analogia", "titulo": "O aluguel em dia", "resumo": "Pagar o aluguel em dia e ter dinheiro para o ônibus é provisão. Isso não significa que morar de aluguel ou andar de transporte seja o destino."},
+  {"t": "26:24", "tipo": "analogia", "titulo": "O posto de gasolina e o ovo", "resumo": "Quem já saiu do deserto mas só põe 20 no posto, ou só come ovo com a família, mostra mentalidade de deserto e medo de que falte amanhã."}
+ ],
+ "aplicacoes": [
+  "Confiar que Deus já preparou o que vai faltar, em vez de viver só esperando que ele prepare.",
+  "Obedecer ao que Deus fala e estar no lugar para onde ele mandou.",
+  "Aproveitar a provisão sem fazer dela destino e sem guardá-la por medo.",
+  "Entregar a Deus o que falta, o tempo e os dias inteiros, e não o que sobra.",
+  "Lembrar que Deus não desiste e que o mau momento não muda a quem se pertence."
+ ],
+ "apelo": {"t": "50:15", "tipo": "entrega", "resumo": "Chama quem sabe o que Deus está pedindo e tem dificuldade de entregar a sair do lugar e vir à frente, com louvor de entrega. Depois volta a Elias e ao Deus que não desiste, convida os visitantes a ficar para um momento deles e passa a oração a outro pastor."},
+ "cuidados": [
+  {"t": "06:39", "tipo": "doutrina", "nota": "Lê que Deus permitiu a seca e a perda do povo porque prefere vê-lo perdendo a perdido. É leitura dele sobre o sentido da seca."},
+  {"t": "08:01", "tipo": "fato", "nota": "Dramatiza uma fala de Jesus aos discípulos sobre o evangelho não se adaptar aos interesses. João 6 registra a pergunta de Jesus e a resposta de Pedro, não esse diálogo."},
+  {"t": "25:07", "tipo": "fato", "nota": "Diz que eram aproximadamente 2 milhões de hebreus no deserto. É estimativa comum, mas o texto bíblico não traz esse número."},
+  {"t": "29:03", "tipo": "legenda", "nota": "A frase sobre vender o carro até hoje não dá para entender na legenda."},
+  {"t": "31:44", "tipo": "doutrina", "nota": "Declara uma unção de invisibilidade e que ninguém mata quem Deus quer vivo. Outros cristãos não leem essas promessas como garantia geral."},
+  {"t": "42:15", "tipo": "doutrina", "nota": "Liga os doze cântaros aos doze meses e às doze tribos. O texto de 1 Reis 18 liga as doze pedras às tribos: os meses são leitura dele."},
+  {"t": "44:56", "tipo": "conselho", "nota": "Diz que sair de uma cidade ou abrir mão de uma casa não é nada para quem vê o que Deus tem. É decisão de risco, e ele não a dá como regra para todos."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita interação com a plateia e nomes trocados na legenda, com trechos cantados e em eco em 31:44, 43:37 e de 46:15 a 55:43."}
+}
