@@ -56,7 +56,7 @@ atualizado: 2026-11-06
 | [Marcos](48-marcos.md) | Bíblia Católica Online | 1:27:52 | 12.591 | Legenda manual do YouTube (pt-BR) |
 | [Lucas](49-lucas.md) | Bíblia Católica Online | 2:29:37 | 21.335 | Legenda manual do YouTube (pt-BR) |
 | [João](50-joao.md) | Bíblia Católica Online | 1:53:50 | 16.326 | Legenda manual do YouTube (pt-BR) |
-| Atos | Bíblia Católica Online | 2:25:39 | na fila | |
+| [Atos](51-atos.md) | Bíblia Católica Online | 2:25:39 | 20.547 | Whisper local (large-v3-turbo) |
 | [Romanos](52-romanos.md) | Bíblia Católica Online | 1:05:06 | 8.997 | Legenda manual do YouTube (pt-BR) |
 | [1 Coríntios](53-1-corintios.md) | Bíblia Católica Online | 1:03:46 | 8.313 | Legenda automática do YouTube (pt-orig) |
 | [2 Coríntios](54-2-corintios.md) | Bíblia Católica Online | 42:42 | 5.772 | Legenda manual do YouTube (pt-BR) |
