@@ -714,7 +714,8 @@
   765,
   766,
   767,
-  768
+  768,
+  769
  ],
  "historico": [
   {
@@ -10655,6 +10656,20 @@
    "bytes_texto": 8034,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/42-habacuque.md",
+   "commit": "9df8ea8e"
+  },
+  {
+   "id": 769,
+   "tag": "[BIB-0769]",
+   "titulo": "Sofonias — WEB",
+   "fim": "2026-11-05 22:09:22",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 1589,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 9007,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -10988,13 +11003,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 768,
-  "tag": "[BIB-0768]",
-  "titulo": "Habacuque — WEB",
+  "msg_id": 769,
+  "tag": "[BIB-0769]",
+  "titulo": "Sofonias — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:09:01",
+  "inicio": "2026-11-05 22:09:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

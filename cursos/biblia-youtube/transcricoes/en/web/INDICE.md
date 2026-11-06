@@ -44,7 +44,7 @@ atualizado: 2026-11-05
 | [Miqueias](40-miqueias.md) | GodsWord | 16:18 | 3.021 | Legenda automática do YouTube (en-orig) |
 | [Naum](41-naum.md) | GodsWord | 07:02 | 1.212 | Legenda automática do YouTube (en-orig) |
 | [Habacuque](42-habacuque.md) | GodsWord | 07:58 | 1.384 | Legenda automática do YouTube (en-orig) |
-| Sofonias | GodsWord | 08:50 | na fila | |
+| [Sofonias](43-sofonias.md) | GodsWord | 08:50 | 1.589 | Legenda automática do YouTube (en-orig) |
 | Ageu | GodsWord | 05:56 | na fila | |
 | Zacarias | GodsWord | 34:07 | na fila | |
 | Malaquias | GodsWord | 09:18 | na fila | |
