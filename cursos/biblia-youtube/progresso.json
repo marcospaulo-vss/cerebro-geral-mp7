@@ -722,7 +722,8 @@
   774,
   775,
   776,
-  777
+  777,
+  778
  ],
  "historico": [
   {
@@ -10775,6 +10776,20 @@
    "bytes_texto": 126072,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/51-atos.md",
+   "commit": "4367f51d"
+  },
+  {
+   "id": 778,
+   "tag": "[BIB-0778]",
+   "titulo": "Romanos — WEB",
+   "fim": "2026-11-05 22:11:44",
+   "segundos": 5.6,
+   "videos": 1,
+   "palavras": 9467,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 51055,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/52-romanos.md",
    "commit": ""
   }
  ],
@@ -11109,13 +11124,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 777,
-  "tag": "[BIB-0777]",
-  "titulo": "Atos — WEB",
+  "msg_id": 778,
+  "tag": "[BIB-0778]",
+  "titulo": "Romanos — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:11:21",
+  "inicio": "2026-11-05 22:11:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
