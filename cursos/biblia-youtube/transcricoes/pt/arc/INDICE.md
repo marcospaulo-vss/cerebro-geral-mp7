@@ -65,7 +65,7 @@ atualizado: 2026-11-05
 | [1 Timóteo](61-1-timoteo.md) | Bíblia JFA Offline | 21:12 | 2.212 | Legenda automática do YouTube (pt-orig) |
 | [2 Timóteo](62-2-timoteo.md) | Bíblia JFA Offline | 14:40 | 1.581 | Legenda automática do YouTube (pt-orig) |
 | [Tito](63-tito.md) | Bíblia JFA Offline | 09:07 | 889 | Legenda automática do YouTube (pt-orig) |
-| Filemom | Bíblia em Audio | 02:48 | na fila | |
+| [Filemom](64-filemom.md) | Bíblia em Audio | 02:48 | 406 | Legenda automática do YouTube (pt-orig) |
 | Hebreus | Bíblia JFA Offline | 56:23 | na fila | |
 | Tiago | Bíblia JFA Offline | 19:57 | na fila | |
 | 1 Pedro | Bíblia JFA Offline | 21:40 | na fila | |
