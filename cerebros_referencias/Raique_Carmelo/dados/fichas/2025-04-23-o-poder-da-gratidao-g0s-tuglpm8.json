@@ -1,0 +1,100 @@
+{
+ "video_id": "g0S-TUGlPM8",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "54:28",
+ "fora_do_ensino": [
+  {"ini": "22:43", "fim": "25:37", "tipo": "louvor"},
+  {"ini": "39:06", "fim": "47:48", "tipo": "louvor"},
+  {"ini": "54:28", "fim": "58:28", "tipo": "apelo"}
+ ],
+ "texto_base": ["Gênesis 2:16-17"],
+ "tese": "Gratidão é desfrutar e cuidar do jardim que Deus deu: o diabo derruba apresentando uma árvore que falta, e quem só olha para o que não tem reclama, perde a unção da multiplicação e nunca tem o suficiente.",
+ "resumo": "Ele parte de Gênesis 2:16, onde Deus ordena ao homem que desfrute de toda árvore do jardim, e conclui que desfrutar também é uma forma de agradecer. Com Eclesiastes, mostra que a capacidade de desfrutar é um dom de Deus, e que a alegria vem do que se desfruta, não do que se tem. A serpente derruba o homem apresentando uma árvore que faltava. Jesus agradece antes de multiplicar os pães, e reclamar é dizer a Deus que o que ele fez não basta. Conta o prejuízo que sofreu e como a gratidão o sustentou. Fecha com a família como o jardim a cuidar e com o filho pródigo, que precisou voltar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Desfrutar também é agradecer", "ideia": "Em Gênesis 2:16 Deus ordena ao homem que desfrute de toda árvore do jardim. Ele não o pôs ali para observar, e desfrutar é uma forma de agradecer."},
+  {"t": "06:37", "titulo": "Desfrutar é dom de Deus", "ideia": "Com Eclesiastes 3 e 2:24 diz que o dom de Deus não é ter carrão ou mansão, mas conseguir desfrutar. A alegria vem do que se desfruta e não do que se tem."},
+  {"t": "10:38", "titulo": "A árvore proibida", "ideia": "Deus permitiu tudo menos uma árvore. Ele pergunta o que o homem fazia perto dela e aplica a quem vive encostado em árvores que não têm a ver com o propósito."},
+  {"t": "14:33", "titulo": "Ainda falta uma árvore", "ideia": "No Éden havia duas vozes, e a serpente disse que ainda faltava uma árvore. O homem trocou o paraíso por uma árvore que faltava, e o diabo derruba apresentando uma falta."},
+  {"t": "17:16", "titulo": "Quem olha o que falta nunca tem o suficiente", "ideia": "Olhar o que não se tem leva a deixar de celebrar o que Deus deu. A ingratidão gera dúvida e morte."},
+  {"t": "18:35", "titulo": "Jesus agradece antes de multiplicar", "ideia": "Diante dos cinco mil com fome, Jesus levanta os olhos e agradece pelo que havia. Quem não agradece não desfruta da unção da multiplicação."},
+  {"t": "21:21", "titulo": "Reclamar diz que Deus não basta", "ideia": "Quem reclama diz a Deus que o que ele fez não é o bastante. A murmuração não combina com quem caminha com Deus."},
+  {"t": "27:07", "titulo": "Cuidar do jardim", "ideia": "Deus mandou desfrutar, lavrar e guardar o jardim. O jardim é a família, e a pessoa corre atrás do que falta e esquece de cuidar dela."},
+  {"t": "29:56", "titulo": "O desejo do ter e o tédio do possuir", "ideia": "O altar não deve alimentar o desejo desenfreado do mais. Quem não tem Deus oscila entre o anseio do ter e o tédio de possuir."},
+  {"t": "33:53", "titulo": "O prejuízo e a gratidão", "ideia": "Conta que ganhou muito no mercado financeiro, perdeu quase tudo e entrou em tristeza. O que o fez continuar foi parar de chorar pelo que faltava e celebrar o que tinha."},
+  {"t": "49:08", "titulo": "Gratidão na prática", "ideia": "Manda agradecer pelo carro, pelas pernas, pela casa e pela família, por mais louca que seja, e ligar para quem se ama."},
+  {"t": "51:53", "titulo": "A volta do filho pródigo", "ideia": "Para ele, o pródigo teve de se levantar e voltar. A distância da volta é a mesma da ida, por isso é mais difícil voltar de quem foi longe."}
+ ],
+ "temas": ["memoria-e-gratidao", "mente-e-coracao", "pecado-e-arrependimento", "provisao-e-abundancia", "familia-e-casamento"],
+ "situacoes": [
+  {"id": "tentacao", "t": "11:56", "nota": "Quem vive encostado em árvores que não têm a ver com o propósito está perto de perder a família."},
+  {"id": "comparacao", "t": "17:16", "nota": "Olhar para o que não se tem, ou para o gramado do vizinho, tira a alegria do que Deus deu."},
+  {"id": "sem-recursos", "t": "18:35", "nota": "Jesus agradeceu pelo pouco que havia antes de multiplicar."},
+  {"id": "casamento-familia", "t": "27:07", "nota": "A família é o jardim a cuidar, regar e proteger, e vale ligar hoje para quem se ama."},
+  {"id": "perda", "t": "36:28", "nota": "Depois do prejuízo, o Espírito Santo o mandou olhar ao redor e agradecer pelo que tinha."},
+  {"id": "afastado", "t": "53:10", "nota": "Quem foi longe demais precisa voltar, e voltar é mais difícil quanto mais longe se foi."}
+ ],
+ "personagens": ["Adão", "Eva", "Jesus", "Filho pródigo"],
+ "passagens": [
+  {"ref": "Gênesis 2:16", "t": "00:00", "uso": "Deus ordena que o homem coma livremente de toda árvore do jardim."},
+  {"ref": "Eclesiastes 3:12-13", "t": "05:19", "uso": "É dom de Deus o homem comer, beber e desfrutar do seu trabalho."},
+  {"ref": "Eclesiastes 2:24", "t": "07:54", "uso": "Nada é melhor ao homem do que comer, beber e fazer a alma gozar o bem."},
+  {"ref": "Gênesis 2:17", "t": "10:38", "uso": "A única árvore proibida é a do conhecimento do bem e do mal."},
+  {"ref": "Gênesis 3:1-6", "t": "13:14", "uso": "A voz da serpente diz que ainda falta uma árvore."},
+  {"ref": "Mateus 14:15-21", "t": "18:35", "uso": "Jesus agradece e multiplica pães e peixes para cinco mil."},
+  {"ref": "Gênesis 2:15", "t": "27:07", "uso": "Desfrutar, lavrar e guardar: cuidar, regar e proteger o jardim."},
+  {"ref": "Lucas 15:13", "t": "53:10", "uso": "O pródigo foi para uma terra distante."},
+  {"ref": "Lucas 15:18", "t": "51:53", "uso": "Levantar-me-ei e irei ter com o meu pai."},
+  {"ref": "Salmos 20:7", "t": "46:23", "uso": "Uns confiam em carros, outros em cavalos, nós no nome do Senhor."},
+  {"ref": "Mateus 11:30", "t": "57:08", "uso": "O jugo de Jesus é suave e o fardo é leve."}
+ ],
+ "achados": [
+  {"t": "01:20", "ref": "Gênesis 2:16", "observacao": "O texto diz que o Senhor ordenou, e a ordem é comer livremente de toda árvore do jardim.", "conclusao": "Deus não pôs o homem no jardim só para observar, mas para desfrutar. Desfrutar também é uma forma de agradecer."},
+  {"t": "06:37", "ref": "Eclesiastes 3:13", "observacao": "O texto diz que é dom de Deus o homem poder comer, beber e desfrutar o bem de todo o seu trabalho.", "conclusao": "O dom de Deus não é o carrão nem a mansão, mas conseguir desfrutar. Tem gente que tem e não sabe desfrutar."},
+  {"t": "11:56", "ref": "Gênesis 2:17", "observacao": "Só uma árvore foi proibida, e Deus mandou desfrutar de tudo o mais. Ele pergunta o que o casal fazia perto dela.", "conclusao": "Muita gente ainda não comeu do fruto, mas está encostada na árvore, num lugar que não tem a ver com o propósito."},
+  {"t": "14:33", "ref": "Gênesis 3:1-6", "observacao": "A serpente não fala contra o paraíso, apenas diz que ainda falta uma árvore.", "conclusao": "O homem trocou o paraíso por uma árvore que faltava. O diabo apresenta uma falta, e quem olha para ela deixa de honrar o jardim."},
+  {"t": "18:35", "ref": "Mateus 14:19", "observacao": "Antes de multiplicar os pães e os peixes, Jesus levantou os olhos aos céus e deu graças pelo que tinha.", "conclusao": "Quem não é grato não desfruta da unção da multiplicação, e quem só reclama do que falta não consegue multiplicar."},
+  {"t": "27:07", "ref": "Gênesis 2:15", "observacao": "A ordem de Deus ao homem inclui desfrutar, lavrar e guardar o jardim, que ele traduz como cuidar, regar e proteger.", "conclusao": "O jardim é a família. Correr atrás do que falta faz esquecer de cuidar do que Deus deu."},
+  {"t": "53:10", "ref": "Lucas 15:18", "observacao": "O pródigo diz que se levantará e irá ter com o pai. Para ele, o pai não foi atrás do filho: o pródigo é que teve de voltar.", "conclusao": "A distância da volta é a mesma da ida, e quanto mais longe a pessoa vai, mais difícil fica voltar."}
+ ],
+ "frases": [
+  {"t": "01:20", "texto": "Desfrutar também é uma forma de agradecer.", "destaque": true},
+  {"t": "02:39", "texto": "Alegria não vem do que você tem. A alegria vem daquilo que você desfruta.", "destaque": false},
+  {"t": "06:37", "texto": "O dom de Deus é você conseguir desfrutar.", "destaque": false},
+  {"t": "14:33", "texto": "O homem trocou o paraíso por uma árvore que tava faltando.", "destaque": true},
+  {"t": "14:33", "texto": "Toda vez que o diabo quer derrubar alguém, o diabo apresenta a esta pessoa uma falta.", "destaque": false},
+  {"t": "14:33", "texto": "Tudo que você não honra, você perde.", "destaque": false},
+  {"t": "15:53", "texto": "E é isso que a ingratidão faz, gera morte.", "destaque": false},
+  {"t": "17:16", "texto": "Enquanto você olhar para o que você não tem. Você nunca vai ter o suficiente.", "destaque": true},
+  {"t": "18:35", "texto": "Porque quem não é grato não desfruta da unção da multiplicação.", "destaque": false},
+  {"t": "21:21", "texto": "Toda vez que você reclama, você tá falando para Deus. O que o Senhor fez na minha vida e o que o Senhor tá fazendo até aqui não é o bastante para eu ser feliz.", "destaque": true},
+  {"t": "28:37", "texto": "A pessoa não sabe o que você sente, ela sabe o que você demonstra.", "destaque": false},
+  {"t": "32:34", "texto": "Hoje eu só vim te lembrar, desfrute, cuide e proteja o jardim que Deus te deu.", "destaque": false},
+  {"t": "37:47", "texto": "É parar de chorar pelo que tava faltando e começar a celebrar Deus pelo que eu tinha.", "destaque": false},
+  {"t": "53:10", "texto": "Porque quanto mais longe você vai, mais difícil fica para você voltar.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "02:39", "tipo": "testemunho", "titulo": "A montanha-russa em Tampa", "resumo": "Num parque em Tampa, ele andou umas dez vezes na mesma montanha-russa e se perguntou se quem a construiu ou o dono do parque teria a mesma alegria. Conclui que um constrói, outro tem e o pobre desfruta."},
+  {"t": "05:19", "tipo": "humor", "titulo": "Amigos ricos e iates", "resumo": "Brinca que ora para Deus não dar a ele dinheiro e sim amigos ricos, ao olhar os iates e lanchas à venda, e que assim fariam a conferência da igreja em alto mar."},
+  {"t": "11:56", "tipo": "humor", "titulo": "Encostado na árvore proibida", "resumo": "Faz graça com os casados que vivem encostados em árvores que podem acabar com a família, citando a balada. A piada aplica a árvore proibida a quem flerta fora do casamento."},
+  {"t": "29:56", "tipo": "ilustracao", "titulo": "A resposta de um Rockefeller", "resumo": "Conta que um membro de uma das famílias mais ricas do mundo, ao ser perguntado de quanto dinheiro um homem precisa para ser feliz, respondeu: só mais um pouquinho."},
+  {"t": "33:53", "tipo": "testemunho", "titulo": "O ganho e o prejuízo na pandemia", "resumo": "Diz que já passou fome, empreendeu e na pandemia ganhou mais de 130 mil em 10 dias. Depois teve quase 1 milhão de prejuízo, ficou uma semana quase em depressão e saiu pela gratidão."},
+  {"t": "53:10", "tipo": "analogia", "titulo": "A distância da volta", "resumo": "Se o pródigo foi 10 km para longe, a volta é de 10 km, e se foi 100, a volta é de 100. Quem foi longe demais tem mais caminho para voltar."}
+ ],
+ "aplicacoes": [
+  "Desfrutar do que Deus deu e agradecer antes de pedir mais.",
+  "Parar de olhar para a árvore que falta e olhar para o jardim que já tem.",
+  "Cuidar, regar e proteger a família, ligando hoje para quem se ama.",
+  "Agradecer pela família, pelo carro, pelas pernas e pela casa, por mais simples que sejam.",
+  "Levantar e voltar a Deus, sem esperar que ele venha buscar."
+ ],
+ "apelo": {"t": "54:28", "tipo": "reconciliacao", "resumo": "Chama quem se perdeu atrás do que não tinha e quer voltar a viver a vontade de Deus a ficar de pé e ir à frente. Convida também os visitantes e encerra com a bênção e o convite para a segunda seguinte."},
+ "cuidados": [
+  {"t": "18:35", "tipo": "legenda", "nota": "Diz que Jesus perguntou o que faltava, não o que tinha. Pelo argumento do trecho, provavelmente é o contrário. Conferir no vídeo."},
+  {"t": "29:56", "tipo": "fato", "nota": "A resposta só mais um pouquinho é atribuída por ele a alguém da família Rockefeller, sem nome nem fonte. Não repetir como citação sem conferir."},
+  {"t": "37:47", "tipo": "conselho", "nota": "Conta que vendeu tudo no prejuízo mesmo sabendo que o preço oscilava e podia subir. É decisão financeira dele, não orientação."},
+  {"t": "53:10", "tipo": "doutrina", "nota": "Diz que o pai não foi atrás do pródigo e que o levantar tem de ser do homem. É leitura dele, e Lucas 15:20 mostra o pai correndo ao encontro do filho quando o vê."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita conversa solta com a plateia, trechos cantados no meio e nomes e termos trocados na legenda."}
+}
