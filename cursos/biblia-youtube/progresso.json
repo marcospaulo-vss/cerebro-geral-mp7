@@ -799,7 +799,8 @@
   199,
   200,
   201,
-  202
+  202,
+  203
  ],
  "historico": [
   {
@@ -11930,6 +11931,20 @@
    "bytes_texto": 2183,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/71-3-joao.md",
+   "commit": "a8c56a56"
+  },
+  {
+   "id": 203,
+   "tag": "[BIB-0203]",
+   "titulo": "Judas — ARC",
+   "fim": "2026-11-05 23:40:42",
+   "segundos": 5.3,
+   "videos": 1,
+   "palavras": 562,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 4341,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/72-judas.md",
    "commit": ""
   }
  ],
@@ -12277,13 +12292,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 202,
-  "tag": "[BIB-0202]",
-  "titulo": "3 João — ARC",
+  "msg_id": 203,
+  "tag": "[BIB-0203]",
+  "titulo": "Judas — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:40:21",
+  "inicio": "2026-11-05 23:40:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
