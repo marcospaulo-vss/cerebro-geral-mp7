@@ -765,7 +765,8 @@
   157,
   158,
   159,
-  160
+  160,
+  163
  ],
  "historico": [
   {
@@ -11420,6 +11421,20 @@
    "bytes_texto": 14890,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/26-cantares.md",
+   "commit": "6ef6ac07"
+  },
+  {
+   "id": 163,
+   "tag": "[BIB-0163]",
+   "titulo": "Lamentações — ARC",
+   "fim": "2026-11-05 22:46:31",
+   "segundos": 38.6,
+   "videos": 5,
+   "palavras": 3155,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 19304,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -11720,7 +11735,11 @@
   "AtLTCg28xNk": true,
   "X1WUrL6CtYo": true,
   "E1wYngqTS1w": true,
-  "oN7mLgLaQ_g": true
+  "oN7mLgLaQ_g": true,
+  "ssKfj4DPs1Y": true,
+  "N2bxX9U9X_M": true,
+  "n1AvkmifH_0": true,
+  "QUBJYyM7tEM": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -11755,13 +11774,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 160,
-  "tag": "[BIB-0160]",
-  "titulo": "Cânticos — ARC",
+  "msg_id": 163,
+  "tag": "[BIB-0163]",
+  "titulo": "Lamentações — ARC",
   "modulo": "pt/arc",
-  "submodulo": "A Biblia Completa",
+  "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:30:10",
+  "inicio": "2026-11-05 22:45:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -33,7 +33,7 @@ atualizado: 2026-11-05
 | [Cânticos](26-cantares.md) | A Biblia Completa | 18:17 | 2.531 | Legenda automática do YouTube (pt-orig) |
 | Isaías | Bíblia JFA Offline | 4:55:43 | na fila | |
 | Jeremias | Bíblia JFA Offline | 4:46:23 | na fila | |
-| Lamentações | Bíblia JFA Offline | 28:03 | na fila | |
+| [Lamentações](31-lamentacoes.md) | Bíblia JFA Offline | 28:03 | 3.155 | Legenda automática do YouTube (pt-orig) |
 | Ezequiel | Bíblia em Audio | 2:37:16 | na fila | |
 | Daniel | Bíblia JFA Offline | 1:25:20 | na fila | |
 | Oseias | Bíblia JFA Offline | 42:13 | na fila | |
