@@ -731,7 +731,8 @@
   783,
   784,
   785,
-  786
+  786,
+  787
  ],
  "historico": [
   {
@@ -10910,6 +10911,20 @@
    "bytes_texto": 6577,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/60-2-tessalonicenses.md",
+   "commit": "f92aeeaa"
+  },
+  {
+   "id": 787,
+   "tag": "[BIB-0787]",
+   "titulo": "1 Timóteo — WEB",
+   "fim": "2026-11-05 22:19:30",
+   "segundos": 45.9,
+   "videos": 6,
+   "palavras": 2294,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 14518,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -11244,13 +11259,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 786,
-  "tag": "[BIB-0786]",
-  "titulo": "2 Tessalonicenses — WEB",
+  "msg_id": 787,
+  "tag": "[BIB-0787]",
+  "titulo": "1 Timóteo — WEB",
   "modulo": "en/web",
   "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:18:10",
+  "inicio": "2026-11-05 22:18:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

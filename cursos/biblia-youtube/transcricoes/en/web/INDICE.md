@@ -62,7 +62,7 @@ atualizado: 2026-11-05
 | [Colossenses](58-colossenses.md) | GodsWord | 11:28 | 2.010 | Legenda automática do YouTube (en-orig) |
 | [1 Tessalonicenses](59-1-tessalonicenses.md) | CISK AudioWorks | 12:34 | 1.849 | Legenda automática do YouTube (en-orig) |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | CISK AudioWorks | 06:48 | 1.048 | Legenda automática do YouTube (en-orig) |
-| 1 Timóteo | CISK AudioWorks | 16:35 | na fila | |
+| [1 Timóteo](61-1-timoteo.md) | CISK AudioWorks | 16:35 | 2.294 | Legenda automática do YouTube (en-orig) |
 | 2 Timóteo | CISK AudioWorks | 11:26 | na fila | |
 | Tito | GodsWord | 05:46 | na fila | |
 | Filemom | GodsWord | 02:33 | na fila | |
