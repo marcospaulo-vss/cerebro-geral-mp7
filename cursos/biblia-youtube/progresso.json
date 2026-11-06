@@ -729,7 +729,8 @@
   781,
   782,
   783,
-  784
+  784,
+  785
  ],
  "historico": [
   {
@@ -10880,6 +10881,20 @@
    "bytes_texto": 11540,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/58-colossenses.md",
+   "commit": "e977fd4d"
+  },
+  {
+   "id": 785,
+   "tag": "[BIB-0785]",
+   "titulo": "1 Tessalonicenses — WEB",
+   "fim": "2026-11-05 22:17:59",
+   "segundos": 49.7,
+   "videos": 5,
+   "palavras": 1849,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 11267,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/59-1-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -11214,13 +11229,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 784,
-  "tag": "[BIB-0784]",
-  "titulo": "Colossenses — WEB",
+  "msg_id": 785,
+  "tag": "[BIB-0785]",
+  "titulo": "1 Tessalonicenses — WEB",
   "modulo": "en/web",
-  "submodulo": "GodsWord",
+  "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:16:43",
+  "inicio": "2026-11-05 22:17:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
