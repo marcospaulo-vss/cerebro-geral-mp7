@@ -64,7 +64,7 @@ atualizado: 2026-11-05
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | CISK AudioWorks | 06:48 | 1.048 | Legenda automática do YouTube (en-orig) |
 | [1 Timóteo](61-1-timoteo.md) | CISK AudioWorks | 16:35 | 2.294 | Legenda automática do YouTube (en-orig) |
 | [2 Timóteo](62-2-timoteo.md) | CISK AudioWorks | 11:26 | 1.628 | Legenda automática do YouTube (en-orig) |
-| Tito | GodsWord | 05:46 | na fila | |
+| [Tito](63-tito.md) | GodsWord | 05:46 | 903 | Legenda automática do YouTube (en-orig) |
 | Filemom | GodsWord | 02:33 | na fila | |
 | Hebreus | GodsWord | 36:18 | na fila | |
 | Tiago | GodsWord | 12:44 | na fila | |
