@@ -57,7 +57,7 @@ atualizado: 2026-11-06
 | [1 Coríntios](53-1-corintios.md) | Ponto com a Palavra | 1:01:07 | 8.690 | Legenda automática do YouTube (pt-orig) |
 | 2 Coríntios | Ponto com a Palavra | 41:01 | na fila | |
 | [Gálatas](55-galatas.md) | Ponto com a Palavra | 19:58 | 2.865 | Legenda automática do YouTube (pt-orig) |
-| Efésios | Ponto com a Palavra | 20:11 | na fila | |
+| [Efésios](56-efesios.md) | Ponto com a Palavra | 20:11 | 2.833 | Legenda automática do YouTube (pt-orig) |
 | Filipenses | Ponto com a Palavra | 15:26 | na fila | |
 | Colossenses | Ponto com a Palavra | 14:29 | na fila | |
 | 1 Tessalonicenses | Ponto com a Palavra | 13:47 | na fila | |
