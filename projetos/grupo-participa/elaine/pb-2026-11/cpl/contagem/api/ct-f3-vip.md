@@ -4,7 +4,7 @@ canal: API
 fase: CONTAGEM
 codigo: CT-F3-VIP
 atualizado: 2026-11-06
-status: revisão
+status: agendado
 ---
 
 # CT-F3-VIP · a definir · Faltam 3 dias → grupo VIP
@@ -12,26 +12,25 @@ status: revisão
 | | |
 |---|---|
 | Dia | sexta, 06/11 · CONTAGEM |
-| Hora | a definir |
+| Hora | em lotes: 12h, 15h, 18h10 e 20h30 |
 | Canal | API |
-| Template | `pb_2026_11_ct_f3_vip` |
-| Público | toda a base inscrita VIP (MQL), dentro ou fora do grupo |
+| Template | `pb_2026_11_ct_f3_pendente_vip` |
+| Público | toda a base VIP (MQL), menos quem pediu para sair |
 | Por que a pessoa age | não ficar de fora das noites que falam da sua família |
-| Botão / link | https://o.patrimoniobrasil.com.br/grupo-vip-0611 |
-| Arte | `pb_cont_3_ig.jpg` |
-| Status | revisão |
+| Botão / link | Ver → https://o.patrimoniobrasil.com.br/grupo-vip-0611 |
+| Arte | `pb_cont_3_pendente_v2.jpg` |
+| Status | agendado |
 
-> {{1}}, faltam 3 dias para o Seminário Patrimônio Brasil: 09, 10 e 11/11, sempre às 19h30 (horário de Brasília).
+> Aviso aos inscritos: {{1}}, a sua vaga no Seminário Patrimônio Brasil está confirmada e faltam 3 dias: 09, 10 e 11/11, às 19h30 (horário de Brasília).
 >
-> Sua inscrição está confirmada, e os avisos e o link de cada transmissão saem pelo grupo oficial no WhatsApp.
+> ⚠️ *SEU ACESSO AO GRUPO ESTÁ PENDENTE.*
 >
-> A gente não quer que você chegue até aqui e fique de fora justamente das noites que falam da sua família.
+> É por esse grupo que enviamos o link de cada transmissão, os materiais e os avisos de horário.
 >
-> *Caso ainda não tenha entrado, entre agora no grupo* pelo botão abaixo ou pelo link:
-> https://o.patrimoniobrasil.com.br/grupo-vip-0611
+> Para ver, toque no botão abaixo.
 >
 > *Para parar mensagens, digite SAIR.*
 >
-> [Entrar no grupo agora]
+> [Ver]
 
-Submetido à Meta em 06/11 como Utilidade. Reserva `pb_2026_11_ct_f3_vip_b`, sem o parágrafo do meio, se a principal virar Marketing.
+Aprovado como Utilidade pela Meta em 06/11. Texto e arte com "pendente" por decisão do Marcos Paulo, para toda a base, inclusive quem já está no grupo.
