@@ -1,0 +1,97 @@
+{
+ "video_id": "uO6Xj8s9oa4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:03",
+ "fim_ensino": "39:59",
+ "fora_do_ensino": [
+  {"ini": "17:08", "fim": "19:47", "tipo": "louvor"},
+  {"ini": "22:28", "fim": "23:48", "tipo": "louvor"},
+  {"ini": "34:29", "fim": "35:49", "tipo": "louvor"},
+  {"ini": "39:59", "fim": "46:52", "tipo": "louvor"},
+  {"ini": "46:52", "fim": "1:01:42", "tipo": "apelo"}
+ ],
+ "texto_base": ["Gênesis 37:3-8"],
+ "tese": "O sonho de Deus nasce no conflito, não depende de ambiente nem de posição e ninguém consegue tirá-lo: a túnica vem do homem e pode ser arrancada, o sonho vem de Deus e leva a pessoa mais longe do que o lugar que lhe parece justo.",
+ "resumo": "Ele fala sobre sonhos e os trata como combustível que dá sentido à vida. Percorre Gênesis 37 com José: o pai dá uma túnica, os irmãos odeiam, e é nesse ambiente pesado que José sonha. Os irmãos o chamam de sonhador-mor e ligam o sonho à túnica, mas ele diz que Jacó deu a túnica e Deus deu o sonho, e que a cadeira de Jacó era pequena para o que José carregava. Daí concluem a expulsão, a prisão e o Egito como parte do plano, Deus revelando quem José era no lugar onde não queria estar. Termina chamando a pessoa a parar de se diminuir e a sair de onde é só tolerada.",
+ "movimentos": [
+  {"t": "00:03", "titulo": "O sonho como combustível", "ideia": "Uma vida sem sonhos é sem sentido. A pessoa não morre quando o coração para, mas quando deixa de sonhar. José sonhou aos 17 anos e governou o Egito aos 30, depois de 13 anos de processo."},
+  {"t": "02:42", "titulo": "Sonhar em ambiente de conflito", "ideia": "O pai dá a José uma túnica talar, os irmãos o odeiam e José sonha nesse ambiente pesado. Os sonhos de Deus nascem no caos, florescem na rejeição e se cumprem no tempo certo."},
+  {"t": "06:40", "titulo": "O sonhador-mor", "ideia": "Os irmãos o chamam de maior dos sonhadores. O problema é a capacidade de sonhar ser maior do que a posição de caçula e as expectativas sobre ele."},
+  {"t": "09:19", "titulo": "A túnica e o sonho", "ideia": "Os irmãos pensam que o sonho vem da túnica. Mas Jacó deu a túnica e Deus deu o sonho: a túnica pode ser arrancada, o sonho não."},
+  {"t": "13:14", "titulo": "A cadeira de Jacó era pequena", "ideia": "Os irmãos entendem que o sonho fala da cadeira do pai e tentam afastar José. Para ele, Deus preparava uma cadeira muito maior."},
+  {"t": "21:08", "titulo": "Expulso para se tornar quem Deus quer", "ideia": "José ficaria com o pai, mas ficar onde se quer pode impedir de se tornar quem Deus quer. A dor impede de ver o propósito por trás do que acontece."},
+  {"t": "25:06", "titulo": "Mais perto do que Deus preparou", "ideia": "Ao afastar José, os irmãos pensaram afastá-lo do sonho, mas o aproximaram. Deus usa até o que machuca, porque todas as coisas cooperam para o bem."},
+  {"t": "29:05", "titulo": "Quem você é no lugar que não queria", "ideia": "Só no Egito, na casa de Potifar, tudo o que José tocava prosperava. Deus revela quem a pessoa é no lugar em que ela não quer estar."},
+  {"t": "30:22", "titulo": "Do sonho pessoal ao sonho dos outros", "ideia": "A história começa com o sonho dele, mas depois ele vive pelo sonho do copeiro, do padeiro e do faraó. Ministério é viver pelo sonho de alguém, e o sonho de Deus abençoa uma nação."},
+  {"t": "33:05", "titulo": "Parar de se diminuir", "ideia": "Se a pessoa precisa se diminuir para caber num lugar ou ao lado de alguém, aquilo não combina com o propósito. Chama a romper com o que atrapalha o sonho."},
+  {"t": "38:24", "titulo": "Sair de onde só é tolerado", "ideia": "Declara que Deus vai tirar a pessoa dos lugares em que é só tolerada e plantá-la ao lado de quem reconhece seu valor e seu propósito."}
+ ],
+ "temas": ["sonhos-e-visao", "proposito-e-chamado", "sofrimento-e-processo", "destino-e-direcao", "ambientes-e-relacionamentos"],
+ "situacoes": [
+  {"id": "rejeitado", "t": "05:20", "nota": "Os sonhos de Deus nascem no caos e florescem na rejeição, sem depender de ambiente favorável."},
+  {"id": "criticas", "t": "14:31", "nota": "Quem a família diz que não vai longe: o que Deus colocou dentro vai levar muito além."},
+  {"id": "fim-de-ciclo", "t": "21:08", "nota": "Às vezes Deus tira de um lugar sem dar opção, porque ficar impediria de se tornar quem ele quer."},
+  {"id": "ansioso", "t": "23:48", "nota": "A dor não deixa ver o propósito por trás de tudo, e é por isso que a ansiedade pega."},
+  {"id": "cansado", "t": "26:29", "nota": "Para quem pensa em desistir: a pessoa pode ter perdido o controle, mas Deus não perdeu."},
+  {"id": "amizades", "t": "33:05", "nota": "Se alguém precisa se diminuir para ficar ao lado de certas pessoas, elas não combinam com o destino dele."}
+ ],
+ "personagens": ["José", "Jacó", "Potifar", "Faraó"],
+ "passagens": [
+  {"ref": "Gênesis 37:3", "t": "02:42", "uso": "O pai ama José mais que os irmãos e lhe dá a túnica."},
+  {"ref": "Gênesis 37:4", "t": "04:01", "uso": "Os irmãos o odeiam e não falam com ele em paz."},
+  {"ref": "Gênesis 37:5", "t": "04:01", "uso": "José sonha e conta aos irmãos, que o odeiam ainda mais."},
+  {"ref": "Gênesis 37:19", "t": "06:40", "uso": "Os irmãos o chamam de sonhador-mor."},
+  {"ref": "Gênesis 37:8", "t": "13:14", "uso": "Os irmãos entendem que ele reinará sobre eles."},
+  {"ref": "1 Coríntios 2:9", "t": "15:50", "uso": "O que Deus preparou nenhum olho viu nem ouvido ouviu."},
+  {"ref": "Romanos 8:28", "t": "27:48", "uso": "Todas as coisas cooperam para o bem de quem ama a Deus."},
+  {"ref": "Gênesis 39:3", "t": "29:05", "uso": "Na casa de Potifar, tudo o que José fazia prosperava."},
+  {"ref": "Gênesis 37:7-9", "t": "30:22", "uso": "Os sonhos dos feixes e do sol, da lua e das estrelas."},
+  {"ref": "Romanos 12:2", "t": "35:49", "uso": "Viver a vontade boa, perfeita e agradável de Deus."},
+  {"ref": "Habacuque 3:17-18", "t": "34:29", "uso": "Ainda que a figueira não floresça, a pessoa se alegrará no Senhor."},
+  {"ref": "Lucas 15:4", "t": "56:14", "uso": "O pastor deixa as 99 para buscar a ovelha perdida."},
+  {"ref": "1 Coríntios 2:4", "t": "58:55", "uso": "A pregação de Paulo não foi de palavras persuasivas, mas de poder."}
+ ],
+ "achados": [
+  {"t": "02:42", "ref": "Gênesis 37:3", "observacao": "Diz que a túnica de várias cores aparece em algumas traduções, mas uma tradução mais próxima do original fala de túnica talar, de mangas longas. O pai expressa o amor por um presente, não por palavras.", "conclusao": "O presente, dado ao caçula, gerou nos irmãos uma percepção negativa e um ambiente sem diálogo."},
+  {"t": "05:20", "ref": "Gênesis 37:5", "observacao": "José sonha justamente quando o ambiente já estava pesado por causa da túnica.", "conclusao": "Os sonhos de Deus não dependem de ambiente favorável: nascem no caos, florescem na rejeição e se cumprem no tempo certo."},
+  {"t": "06:40", "ref": "Gênesis 37:19", "observacao": "Os irmãos o chamam de sonhador-mor, o maior dos sonhadores, não de simples sonhador.", "conclusao": "O problema não é sonhar, é a capacidade de sonhar ser maior do que a posição e as expectativas que as pessoas têm sobre a pessoa."},
+  {"t": "09:19", "ref": "Gênesis 37:5", "observacao": "Os irmãos entendem que José sonhou porque ganhou a túnica, já que o presente vem num versículo e o sonho no seguinte.", "conclusao": "Jacó deu a túnica, mas quem deu o sonho foi Deus. O que o homem dá pode ser tirado, o que Deus dá ninguém arranca."},
+  {"t": "13:14", "ref": "Gênesis 37:8", "observacao": "Quando os irmãos dizem que ele reinará sobre eles, entendem que o sonho fala da cadeira do pai e por isso tentam afastá-lo da casa.", "conclusao": "O sonho de Deus não falava da cadeira de Jacó: a cadeira que Deus tinha para José era muito maior."},
+  {"t": "25:06", "ref": null, "observacao": "Os irmãos acharam que, ao vender José, o afastavam do sonho.", "conclusao": "Quanto mais José se afastou do que parecia melhor, mais perto do que Deus tinha ele ficou."},
+  {"t": "29:05", "ref": "Gênesis 39:3", "observacao": "Segundo ele, não há relato de que as coisas prosperassem quando José punha a mão na casa do pai. Só na casa de Potifar o texto diz que tudo o que ele fazia prosperava.", "conclusao": "Deus revela quem a pessoa é no lugar em que ela não quer estar."},
+  {"t": "30:22", "ref": "Gênesis 40:1-8", "observacao": "A história começa com o sonho pessoal de José, mas na cela quem sonha são o copeiro e o padeiro e no Egito é o faraó.", "conclusao": "O chamado começa com o sonho pessoal, que depois morre para a pessoa viver pelo sonho dos outros. Isso é ministério."}
+ ],
+ "frases": [
+  {"t": "00:03", "texto": "O sonho é o combustível que dá sentido pra sua existência.", "destaque": false},
+  {"t": "01:23", "texto": "Uma pessoa não morre quando o coração para de bater, mas quando ela deixa de sonhar.", "destaque": false},
+  {"t": "05:20", "texto": "Os sonhos de Deus não dependem de ambientes favoráveis.", "destaque": false},
+  {"t": "05:20", "texto": "Eles nascem no caos. florescem na rejeição e se cumprem no tempo certo.", "destaque": false},
+  {"t": "09:19", "texto": "Jacó deu a túnica, mas quem deu o sonho foi Deus.", "destaque": true},
+  {"t": "10:37", "texto": "Porque se foi o homem que te deu, isso pode ser tirado, manchado, rasgado.", "destaque": false},
+  {"t": "10:37", "texto": "O sonho que Deus te deu, ninguém pode tirar.", "destaque": false},
+  {"t": "21:08", "texto": "Tem horas que se você ficar onde você quer, você não se torna quem Deus quer que você seja.", "destaque": false},
+  {"t": "26:29", "texto": "Você pode ter perdido o controle, mas Deus não perdeu o controle.", "destaque": false},
+  {"t": "27:48", "texto": "Deus usa até aquilo que me machuca para me aproximar do meu propósito.", "destaque": false},
+  {"t": "29:05", "texto": "Às vezes Deus revela quem é você no lugar que você não quer estar.", "destaque": false},
+  {"t": "29:05", "texto": "A cadeira de Jacó é muito pequena pro potencial que eu coloquei dentro de você.", "destaque": false},
+  {"t": "30:22", "texto": "Ministério é isso. É você viver pelo sonho de alguém.", "destaque": false},
+  {"t": "38:24", "texto": "Chega de viver aonde você é tolerado.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "11:55", "tipo": "humor", "titulo": "Gente em Nárnia", "resumo": "Diz que do púlpito se percebe quem está fora do ar: depois do culto a pessoa responde que foi bênção, mas não guardou nada. Daí a insistência nos detalhes e entrelinhas do texto."}
+ ],
+ "aplicacoes": [
+  "Guardar o sonho que Deus deu e não se apegar à túnica que um homem entregou.",
+  "Apoiar a vida no que Deus deu, não no que as pessoas deram.",
+  "Parar de lutar por coisas que não combinam com o potencial que Deus colocou.",
+  "Sair dos lugares e das companhias que exigem se diminuir.",
+  "Confiar que o que machuca faz parte do propósito e viver também pelo sonho dos outros."
+ ],
+ "apelo": {"t": "46:52", "tipo": "confissao-de-fe", "resumo": "Pede que ninguém saia antes da bênção e chama quem nunca fez confissão de fé e quem se afastou a ir à frente. Conta as vidas que se levantam, ora por restauração, pureza e libertação de vícios, e termina recebendo os que foram à frente."},
+ "cuidados": [
+  {"t": "02:42", "tipo": "original", "nota": "Afirma que túnica talar, de mangas longas, é a tradução mais próxima do original, e não túnica de várias cores. Conferir no hebraico."},
+  {"t": "27:48", "tipo": "doutrina", "nota": "Amplia Romanos 8:28 para dizer que tudo o que fere faz parte do propósito da pessoa. É leitura dele, e o texto fala dos que amam a Deus."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Falas da equipe e canções se misturam à pregação e há vários trechos com nomes e palavras mal transcritos."}
+}
