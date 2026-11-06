@@ -775,7 +775,8 @@
   171,
   173,
   174,
-  175
+  175,
+  176
  ],
  "historico": [
   {
@@ -11570,6 +11571,20 @@
    "bytes_texto": 6604,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/44-ageu.md",
+   "commit": "fe80d820"
+  },
+  {
+   "id": 176,
+   "tag": "[BIB-0176]",
+   "titulo": "Zacarias — ARC",
+   "fim": "2026-11-05 23:03:06",
+   "segundos": 119.5,
+   "videos": 14,
+   "palavras": 5711,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 33809,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/45-zacarias.md",
    "commit": ""
   }
  ],
@@ -11913,13 +11928,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 175,
-  "tag": "[BIB-0175]",
-  "titulo": "Ageu — ARC",
+  "msg_id": 176,
+  "tag": "[BIB-0176]",
+  "titulo": "Zacarias — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:00:41",
+  "inicio": "2026-11-05 23:01:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
