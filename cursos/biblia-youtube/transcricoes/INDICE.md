@@ -23,5 +23,5 @@ Por idioma e versão. Ficha, método e limites: [[cursos/biblia-youtube/CURSO]].
 | [KJV — King James Version](en/kjv/INDICE.md) | en | 66 / 66 | 79.3 | 779.911 | nada |
 | [NKJV — New King James Version](en/nkjv/INDICE.md) | en | 64 / 66 | 74.6 | 748.559 | Cânticos |
 | [WEB — World English Bible](en/web/INDICE.md) | en | 63 / 66 | 76.6 | 722.966 | nada |
-| [NIV — New International Version (David Suchet)](en/niv/INDICE.md) | en | 64 / 66 | 84.6 | 730.722 | 1 Pedro |
+| [NIV — New International Version (David Suchet)](en/niv/INDICE.md) | en | 65 / 66 | 84.6 | 731.301 | 1 Pedro |
 | [RVR1960 — Reina-Valera 1960](es/rv60/INDICE.md) | es | 66 / 66 | 70.3 | 704.503 | nada |

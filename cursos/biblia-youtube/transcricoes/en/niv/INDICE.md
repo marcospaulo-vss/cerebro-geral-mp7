@@ -39,7 +39,7 @@ atualizado: 2026-11-06
 | [Oseias](35-oseias.md) | Fruit Tree | 35:33 | 4.906 | Legenda automática do YouTube (en-orig) |
 | [Joel](36-joel.md) | Fruit Tree | 13:11 | 1.855 | Legenda automática do YouTube (en-orig) |
 | [Amós](37-amos.md) | Fruit Tree | 25:35 | 3.824 | Legenda automática do YouTube (en-orig) |
-| Obadias | Fruit Tree | 03:54 | na fila | |
+| [Obadias](38-obadias.md) | Fruit Tree | 03:54 | 579 | Whisper local (large-v3-turbo) |
 | [Jonas](39-jonas.md) | Fruit Tree | 08:00 | 1.218 | Legenda automática do YouTube (en-orig) |
 | [Miqueias](40-miqueias.md) | Fruit Tree | 19:09 | 2.847 | Legenda automática do YouTube (en-orig) |
 | [Naum](41-naum.md) | Fruit Tree | 08:06 | 1.122 | Legenda automática do YouTube (en-orig) |
