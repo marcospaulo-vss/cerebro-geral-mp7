@@ -746,7 +746,8 @@
   799,
   139,
   140,
-  141
+  141,
+  142
  ],
  "historico": [
   {
@@ -11135,6 +11136,20 @@
    "bytes_texto": 121096,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/03-levitico.md",
+   "commit": "9970f79e"
+  },
+  {
+   "id": 142,
+   "tag": "[BIB-0142]",
+   "titulo": "Números — ARC",
+   "fim": "2026-11-05 22:25:27",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 28205,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 166349,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/04-numeros.md",
    "commit": ""
   }
  ],
@@ -11470,13 +11485,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 141,
-  "tag": "[BIB-0141]",
-  "titulo": "Levítico — ARC",
+  "msg_id": 142,
+  "tag": "[BIB-0142]",
+  "titulo": "Números — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:25:05",
+  "inicio": "2026-11-05 22:25:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

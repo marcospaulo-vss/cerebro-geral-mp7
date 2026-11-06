@@ -12,7 +12,7 @@ atualizado: 2026-11-05
 | [Gênesis](01-genesis.md) | A Biblia Completa | 4:07:51 | 34.423 | Legenda automática do YouTube (pt-orig) |
 | [Êxodo](02-exodo.md) | A Biblia Completa | 3:22:04 | 28.479 | Legenda automática do YouTube (pt-orig) |
 | [Levítico](03-levitico.md) | A Biblia Completa | 2:26:20 | 20.786 | Legenda automática do YouTube (pt-orig) |
-| Números | A Biblia Completa | 3:28:35 | na fila | |
+| [Números](04-numeros.md) | A Biblia Completa | 3:28:35 | 28.205 | Legenda automática do YouTube (pt-orig) |
 | Deuteronômio | A Biblia Completa | 2:48:45 | na fila | |
 | Josué | A Biblia Completa | 2:01:20 | na fila | |
 | Juízes | A Biblia Completa | 2:00:14 | na fila | |
