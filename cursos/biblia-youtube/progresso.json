@@ -764,7 +764,8 @@
   156,
   157,
   158,
-  159
+  159,
+  160
  ],
  "historico": [
   {
@@ -11405,6 +11406,20 @@
    "bytes_texto": 30210,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/25-eclesiastes.md",
+   "commit": "ca99a75d"
+  },
+  {
+   "id": 160,
+   "tag": "[BIB-0160]",
+   "titulo": "Cânticos — ARC",
+   "fim": "2026-11-05 22:30:15",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 2531,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 14890,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/26-cantares.md",
    "commit": ""
   }
  ],
@@ -11740,13 +11755,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 159,
-  "tag": "[BIB-0159]",
-  "titulo": "Eclesiastes — ARC",
+  "msg_id": 160,
+  "tag": "[BIB-0160]",
+  "titulo": "Cânticos — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:29:54",
+  "inicio": "2026-11-05 22:30:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
