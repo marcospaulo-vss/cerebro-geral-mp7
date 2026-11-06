@@ -14,7 +14,7 @@ atualizado: 2026-11-05
 | [Levítico](03-levitico.md) | A Biblia Completa | 2:26:20 | 20.786 | Legenda automática do YouTube (pt-orig) |
 | [Números](04-numeros.md) | A Biblia Completa | 3:28:35 | 28.205 | Legenda automática do YouTube (pt-orig) |
 | [Deuteronômio](05-deuteronomio.md) | A Biblia Completa | 2:48:45 | 24.528 | Legenda automática do YouTube (pt-orig) |
-| Josué | A Biblia Completa | 2:01:20 | na fila | |
+| [Josué](06-josue.md) | A Biblia Completa | 2:01:20 | 17.055 | Legenda automática do YouTube (pt-orig) |
 | Juízes | A Biblia Completa | 2:00:14 | na fila | |
 | Rute | A Biblia Completa | 16:00 | na fila | |
 | 1 Samuel | A Biblia Completa | 2:39:56 | na fila | |

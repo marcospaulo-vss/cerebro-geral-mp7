@@ -748,7 +748,8 @@
   140,
   141,
   142,
-  143
+  143,
+  144
  ],
  "historico": [
   {
@@ -11165,6 +11166,20 @@
    "bytes_texto": 139064,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/05-deuteronomio.md",
+   "commit": "928c277d"
+  },
+  {
+   "id": 144,
+   "tag": "[BIB-0144]",
+   "titulo": "Josué — ARC",
+   "fim": "2026-11-05 22:25:59",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 17055,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 97328,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/06-josue.md",
    "commit": ""
   }
  ],
@@ -11500,13 +11515,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 143,
-  "tag": "[BIB-0143]",
-  "titulo": "Deuteronômio — ARC",
+  "msg_id": 144,
+  "tag": "[BIB-0144]",
+  "titulo": "Josué — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:25:38",
+  "inicio": "2026-11-05 22:25:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
