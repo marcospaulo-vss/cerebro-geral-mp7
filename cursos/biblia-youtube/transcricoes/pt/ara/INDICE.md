@@ -23,7 +23,7 @@ atualizado: 2026-11-06
 | [2 Reis](12-2-reis.md) | Ponto com a Palavra | 2:40:18 | 21.002 | Legenda automática do YouTube (pt-orig) |
 | [1 Crônicas](13-1-cronicas.md) | Ponto com a Palavra | 2:32:07 | 18.664 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Ponto com a Palavra | 3:03:34 | 23.409 | Legenda automática do YouTube (pt-orig) |
-| Esdras | Ponto com a Palavra | 53:08 | na fila | |
+| [Esdras](15-esdras.md) | Ponto com a Palavra | 53:08 | 6.449 | Legenda automática do YouTube (pt-orig) |
 | Neemias | Ponto com a Palavra | 1:16:10 | na fila | |
 | Ester | Ponto com a Palavra | 39:11 | na fila | |
 | Jó | Ponto com a Palavra | 2:11:46 | na fila | |

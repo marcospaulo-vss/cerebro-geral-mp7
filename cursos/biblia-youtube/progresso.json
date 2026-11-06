@@ -808,7 +808,8 @@
   82,
   84,
   85,
-  86
+  86,
+  87
  ],
  "historico": [
   {
@@ -12065,6 +12066,20 @@
    "bytes_texto": 141560,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/14-2-cronicas.md",
+   "commit": "49f82e52"
+  },
+  {
+   "id": 87,
+   "tag": "[BIB-0087]",
+   "titulo": "Esdras — ARA",
+   "fim": "2026-11-06 00:37:02",
+   "segundos": 77.0,
+   "videos": 10,
+   "palavras": 6449,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 38572,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/15-esdras.md",
    "commit": ""
   }
  ],
@@ -12421,13 +12436,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 86,
-  "tag": "[BIB-0086]",
-  "titulo": "2 Crônicas — ARA",
+  "msg_id": 87,
+  "tag": "[BIB-0087]",
+  "titulo": "Esdras — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 00:31:07",
+  "inicio": "2026-11-06 00:35:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
