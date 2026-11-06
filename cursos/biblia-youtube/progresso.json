@@ -862,7 +862,8 @@
   499,
   500,
   502,
-  503
+  503,
+  506
  ],
  "historico": [
   {
@@ -12875,6 +12876,20 @@
    "bytes_texto": 10847,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/43-sofonias.md",
+   "commit": "f1b1ba7e"
+  },
+  {
+   "id": 506,
+   "tag": "[BIB-0506]",
+   "titulo": "Malaquias — A Mensagem",
+   "fim": "2026-11-06 04:21:49",
+   "segundos": 31.0,
+   "videos": 4,
+   "palavras": 2025,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12825,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/mensagem/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -13302,7 +13317,10 @@
   "-919vtyZXA8": true,
   "c97MhjzMjuY": true,
   "pZmyozrdMN8": true,
-  "NQO7Key5Lfw": true
+  "NQO7Key5Lfw": true,
+  "VurhZMtTMzs": true,
+  "ijw8XQS8Q0s": true,
+  "YTpeY6yb5MM": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -13337,13 +13355,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 503,
-  "tag": "[BIB-0503]",
-  "titulo": "Sofonias — A Mensagem",
+  "msg_id": 506,
+  "tag": "[BIB-0506]",
+  "titulo": "Malaquias — A Mensagem",
   "modulo": "pt/mensagem",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 04:18:40",
+  "inicio": "2026-11-06 04:21:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
