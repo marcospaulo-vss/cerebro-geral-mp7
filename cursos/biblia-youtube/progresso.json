@@ -836,7 +836,8 @@
   114,
   118,
   120,
-  121
+  121,
+  123
  ],
  "historico": [
   {
@@ -12485,6 +12486,20 @@
    "bytes_texto": 17666,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/56-efesios.md",
+   "commit": "6b273956"
+  },
+  {
+   "id": 123,
+   "tag": "[BIB-0123]",
+   "titulo": "Colossenses — ARA",
+   "fim": "2026-11-06 02:09:03",
+   "segundos": 31.1,
+   "videos": 4,
+   "palavras": 1880,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 12489,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -12818,7 +12833,8 @@
   "Y-HGQ-fAseM": true,
   "lT5kmKid3JQ": true,
   "zCTBg2L-TaY": true,
-  "qw1sV8PlRNw": true
+  "qw1sV8PlRNw": true,
+  "JuDIcuTrrdc": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12853,13 +12869,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 121,
-  "tag": "[BIB-0121]",
-  "titulo": "Efésios — ARA",
+  "msg_id": 123,
+  "tag": "[BIB-0123]",
+  "titulo": "Colossenses — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 02:07:04",
+  "inicio": "2026-11-06 02:08:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
