@@ -70,7 +70,7 @@ atualizado: 2026-11-06
 | Tiago | Ponto com a Palavra | 18:00 | na fila | |
 | [1 Pedro](67-1-pedro.md) | Ponto com a Palavra | 20:45 | 2.614 | Legenda automática do YouTube (pt-orig) |
 | 2 Pedro | Ponto com a Palavra | 13:12 | na fila | |
-| 1 João | Ponto com a Palavra | 22:10 | na fila | |
+| [1 João](69-1-joao.md) | Ponto com a Palavra | 22:10 | 2.815 | Legenda automática do YouTube (pt-orig) |
 | 2 João | Ponto com a Palavra | 02:17 | na fila | |
 | 3 João | Ponto com a Palavra | 02:29 | na fila | |
 | Judas | Ponto com a Palavra | 05:27 | na fila | |
