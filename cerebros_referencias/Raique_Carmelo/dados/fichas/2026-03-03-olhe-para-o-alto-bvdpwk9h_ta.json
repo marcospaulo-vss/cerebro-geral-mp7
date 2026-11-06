@@ -1,0 +1,97 @@
+{
+ "video_id": "bvDPwk9H_tA",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:23",
+ "fim_ensino": "40:00",
+ "fora_do_ensino": [
+  {"ini": "00:02", "fim": "01:23", "tipo": "aviso"},
+  {"ini": "33:15", "fim": "38:41", "tipo": "apelo"},
+  {"ini": "40:00", "fim": "41:15", "tipo": "oracao"}
+ ],
+ "texto_base": ["Atos 3:1-10"],
+ "tese": "Antes de curar as pernas, Deus cura a mente: quem vive de cabeça baixa pedindo esmola precisa olhar para cima, trocar o que quer pelo que precisa e se cercar de quem confronta e levanta.",
+ "resumo": "Ele abre Atos 3 mostrando que o coxo era levado não ao templo, mas à porta, e que já passava dos quarenta anos pedindo esmola. O ponto é que ele pede dinheiro, não oração: está no lugar certo com a motivação errada, e a esmola o mantém no mesmo ponto. Pedro e João não começam com levanta e anda, mas com olha para nós: antes de curar as pernas, Deus cura a mente, e quem estava de cabeça baixa precisa olhar para cima. Daí ele liga Abraão e as estrelas, avisa contra quem só oferece migalhas, e diz que Pedro não tinha o que o homem queria, mas o que ele precisava. Fecha chamando os afastados ao altar e observando que o homem curado escolheu o templo.",
+ "movimentos": [
+  {"t": "01:23", "titulo": "O homem levado à porta", "ideia": "O coxo era levado todos os dias, e não para o templo, mas para a porta, para pedir esmola."},
+  {"t": "02:43", "titulo": "O limite era a porta", "ideia": "Pela lei, quem tinha deficiência não entrava no templo, pois se entendia que carregava maldição por pecado dos antepassados."},
+  {"t": "04:02", "titulo": "Nasceu coxo, passava dos quarenta anos", "ideia": "Por Atos 4:22 o homem tinha mais de 40 anos. Nascido coxo, nunca deu um passo com estabilidade."},
+  {"t": "05:24", "titulo": "Lugar certo, motivação errada", "ideia": "Ele convivia com quem ora e não pedia oração, só esmola. Estava ali para bater a meta, não para ficar de pé."},
+  {"t": "08:02", "titulo": "A esmola que mantém no chão", "ideia": "Pelo olhar de business, ser levado todo dia mostra que o negócio dava certo. A esmola carrega a mensagem de voltar amanhã."},
+  {"t": "11:57", "titulo": "Quem só tem esmola para oferecer", "ideia": "A cura não vem da esmola, mas da mensagem de confronto. Convém se ligar a quem confronta e levanta."},
+  {"t": "13:19", "titulo": "Olha para nós", "ideia": "Pedro não começa com levanta e anda. O problema maior estava na mentalidade, e o homem olhava para baixo."},
+  {"t": "18:31", "titulo": "Abraão e as estrelas", "ideia": "Deus mandou Abraão contar estrelas sabendo que ele não conseguiria, porque queria um homem cheio de promessas olhando para cima."},
+  {"t": "20:03", "titulo": "Quem carrega educa o olhar", "ideia": "Quem o carregava para pedir esmola o educava a olhar para baixo. Pedro e João o inspiram a olhar para cima."},
+  {"t": "22:38", "titulo": "Esperando alguma coisa", "ideia": "O homem esperava receber deles alguma coisa, termo indefinido que não resolve a vida. Deus reservava muito mais."},
+  {"t": "27:54", "titulo": "Querer e precisar", "ideia": "Pedro diz que não tem prata nem ouro. O que o homem queria não o tiraria do chão; é preciso decidir pelo que se precisa, não pelo que se quer."},
+  {"t": "38:41", "titulo": "O primeiro lugar que ele escolheu", "ideia": "Depois de curado, o homem entra no templo sem ninguém o obrigar. Deus nunca tira o direito de escolher para onde ir."}
+ ],
+ "temas": ["mente-e-coracao", "ambientes-e-relacionamentos", "destino-e-direcao", "promessas-de-deus", "obediencia-e-entrega"],
+ "situacoes": [
+  {"id": "amizades", "t": "10:38", "nota": "Quem só tem migalhas para oferecer pode estar bloqueando o destino sem a pessoa perceber."},
+  {"id": "cansado", "t": "15:55", "nota": "O diabo quer que a pessoa abaixe a cabeça e desista, mas o que Deus tem é maior do que ela imagina."},
+  {"id": "decisao", "t": "30:31", "nota": "Não tomar decisões pelo que se quer, mas buscar o que se precisa."},
+  {"id": "rejeitado", "t": "31:50", "nota": "Quem não teve apoio da terra ouve que Deus diz ser o pai que lhe faltou."},
+  {"id": "afastado", "t": "33:15", "nota": "Quem se afastou é chamado a abraçar o que precisa e descer ao altar."},
+  {"id": "errei", "t": "37:24", "nota": "Quem espera a condição perfeita para abraçar o que precisa talvez nunca abrace; Deus chama do jeito que está."}
+ ],
+ "personagens": ["Pedro", "João", "O homem coxo", "Abraão"],
+ "passagens": [
+  {"ref": "Atos 3:1-10", "t": "01:23", "uso": "Texto-base: o coxo à porta do templo e a cura por Pedro e João."},
+  {"ref": "Atos 4:22", "t": "02:43", "uso": "O homem curado tinha mais de 40 anos."},
+  {"ref": "Atos 3:4", "t": "13:19", "uso": "Pedro manda o homem olhar para eles antes de curá-lo."},
+  {"ref": "Gênesis 15:5", "t": "17:14", "uso": "Deus leva Abraão para fora da tenda para contar as estrelas."},
+  {"ref": "Atos 3:5", "t": "22:38", "uso": "O homem olha esperando receber alguma coisa."},
+  {"ref": "Efésios 3:20", "t": "23:57", "uso": "Deus faz infinitamente mais do que pedimos ou pensamos."},
+  {"ref": "Atos 3:6", "t": "26:36", "uso": "Pedro diz que não tem prata nem ouro."},
+  {"ref": "Salmos 37:23", "t": "26:36", "uso": "O Deus que confirma os passos de um homem bom."},
+  {"ref": "2 Coríntios 12:9", "t": "37:24", "uso": "O poder de Deus se aperfeiçoa na fraqueza."},
+  {"ref": "Atos 3:8", "t": "38:41", "uso": "O homem curado entra no templo com eles."}
+ ],
+ "achados": [
+  {"t": "02:43", "ref": "Atos 3:2", "observacao": "Segundo ele, o homem era levado à porta do templo, e não ao templo, porque a lei proibia o acesso de quem tinha deficiência.", "conclusao": "O limite dele era a porta."},
+  {"t": "05:24", "ref": "Atos 3:3", "observacao": "O homem convive com pessoas que oram e mesmo assim pede esmola, não oração.", "conclusao": "Está no lugar certo, mas movido pela motivação errada: não quer ficar de pé, quer bater a meta."},
+  {"t": "08:02", "ref": "Atos 3:2", "observacao": "Ele é levado todos os dias, e quem o leva não muda de lugar, o que mostra que a esmola rendia.", "conclusao": "A esmola carrega a mensagem de voltar amanhã para manter a paralisia; o evangelho veio para levantar de uma vez por todas."},
+  {"t": "13:19", "ref": "Atos 3:4", "observacao": "A primeira fala de Pedro não é levanta e anda, é olha para nós. Se o homem tivesse olhando para Pedro, não seria preciso mandar.", "conclusao": "O homem olhava para baixo, e o maior problema estava na mentalidade: antes de curar as pernas, Deus precisa sarar a mente."},
+  {"t": "18:31", "ref": "Gênesis 15:5", "observacao": "Deus mandou Abraão contar as estrelas sabendo que ele não conseguiria o número exato.", "conclusao": "Deus queria que o homem cheio de promessas olhasse para cima, porque ao levantar a cabeça a perspectiva muda."},
+  {"t": "22:38", "ref": "Atos 3:5", "observacao": "O texto diz que o homem olhou esperando receber deles alguma coisa, um termo indefinido.", "conclusao": "Alguma coisa não o tira do chão nem o faz acessar o destino, e Deus tinha reservado muito mais."},
+  {"t": "29:14", "ref": "Atos 3:6", "observacao": "Pedro diz que não tem prata nem ouro, o que o homem queria.", "conclusao": "Nem sempre Deus dá o que queremos, porque o que queremos oscila e não tira do chão; Deus entrega o que precisamos."},
+  {"t": "38:41", "ref": "Atos 3:8", "observacao": "O primeiro lugar que o homem escolhe ir, já de pé, é o templo, sem que Pedro ou João o obriguem.", "conclusao": "Deus nunca tira o direito de escolher para onde ir, e o que importa é escolher o altar."}
+ ],
+ "frases": [
+  {"t": "10:38", "texto": "Porque quem só tem migalhas para te oferecer pode estar bloqueando o seu destino sem você perceber.", "destaque": false},
+  {"t": "10:38", "texto": "Porque a ideia do evangelho não é me dar uma ajudinha. A ideia do evangelho é me levantar de uma vez por todas.", "destaque": false},
+  {"t": "11:57", "texto": "É que você tá cercado de gente que só te oferece o que faz você sorrir.", "destaque": true},
+  {"t": "11:57", "texto": "Porque a cura não vai ser gerada na esmola, mas na mensagem de confronto.", "destaque": false},
+  {"t": "13:19", "texto": "Porque o maior problema desse homem não está nos pés, tá na mentalidade.", "destaque": false},
+  {"t": "13:19", "texto": "Ele nasce coxo, mas não nasce mendigo.", "destaque": false},
+  {"t": "14:35", "texto": "Porque antes de Deus sarar as pernas, Deus precisa sarar a mente.", "destaque": true},
+  {"t": "15:55", "texto": "Antes de Deus mudar a sua realidade, Deus tá interessado em mudar a sua mentalidade.", "destaque": false},
+  {"t": "15:55", "texto": "Enquanto você ficar olhando para baixo, você nunca vai acessar o que Deus tem.", "destaque": false},
+  {"t": "18:31", "texto": "Quando nós levantamos a cabeça, a nossa perspectiva muda.", "destaque": true},
+  {"t": "18:31", "texto": "Você já viu alguém contar estrela olhando para baixo?", "destaque": false},
+  {"t": "20:03", "texto": "Quem carrega ele para pedir esmola educa ele olhar para baixo.", "destaque": false},
+  {"t": "29:14", "texto": "Não viva uma vida buscando o que você quer, porque o que você quer oscila, muda, varia.", "destaque": false},
+  {"t": "30:31", "texto": "Não viva tomando decisões baseado naquilo que você quer, mas viva buscando aquilo que você precisa.", "destaque": false},
+  {"t": "38:41", "texto": "A tua fragilidade é o palco perfeito para a manifestação da glória de Deus.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "08:02", "tipo": "humor", "titulo": "O coxo não aceita cinquenta", "resumo": "Brinca perguntando quem tem cinquenta ou cem reais para dar e conclui que o homem não aceitaria pouco, para reforçar que a esmola era o negócio dele."},
+  {"t": "09:21", "tipo": "humor", "titulo": "A alegria do coxo", "resumo": "Encena a festa do homem ao receber esmola, para mostrar que ele fica feliz com a ajudinha, mas ela o mantém no mesmo lugar."}
+ ],
+ "aplicacoes": [
+  "Levantar a cabeça e tirar o olhar do chão.",
+  "Rever as relações: cuidado com quem só oferece migalha e busque quem confronta e levanta.",
+  "Trocar o que se quer pelo que se precisa, mesmo sem vontade de orar ou de ir à igreja.",
+  "Não esperar a condição perfeita para abraçar o que se precisa.",
+  "Escolher o altar com a força que Deus dá."
+ ],
+ "apelo": {"t": "33:15", "tipo": "reconciliacao", "resumo": "Chama quem se afastou a levantar a mão e correr ao altar para abraçar o que precisa. Ora por eles, conta 55 vidas rendidas e manda abrirem os olhos."},
+ "cuidados": [
+  {"t": "02:43", "tipo": "fato", "nota": "Diz que a lei proibia qualquer deficiente de acessar o templo por ser visto como maldição. A restrição conhecida no texto bíblico vale para sacerdotes (Levítico 21), não para todos. Conferir antes de repetir."},
+  {"t": "05:24", "tipo": "doutrina", "nota": "Conclui que o homem não pedia oração por querer só bater a meta, e que a esmola rendia bem. É inferência dele, o texto não diz isso."},
+  {"t": "18:31", "tipo": "doutrina", "nota": "Diz que Deus mandou Abraão contar as estrelas sabendo que não conseguiria, só para ele olhar para cima. É leitura dele."},
+  {"t": "22:38", "tipo": "doutrina", "nota": "Declara uma unção de aceleração, em que a pessoa vive em um dia o que não viveu a vida toda, e que Deus levantará quem financie o propósito. É palavra profética dele."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Eco de repetições da igreja e vários nomes trocados pela legenda; de 34:39 a 37:24 predomina canto com fala solta."}
+}

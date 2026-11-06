@@ -1,0 +1,351 @@
+{
+ "video_id": "gSCTgS8MCB8",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "30:29",
+ "fora_do_ensino": [
+  {
+   "ini": "19:57",
+   "fim": "21:16",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "22:32",
+   "fim": "23:49",
+   "tipo": "testemunho-de-terceiro"
+  },
+  {
+   "ini": "23:49",
+   "fim": "25:13",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "30:29",
+   "fim": "31:48",
+   "tipo": "aviso"
+  },
+  {
+   "ini": "31:48",
+   "fim": "33:06",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "33:06",
+   "fim": "34:24",
+   "tipo": "aviso"
+  }
+ ],
+ "texto_base": [
+  "Êxodo 14:19-25"
+ ],
+ "tese": "Milagre pode vir em processo e de forma diferente da esperada, Deus esconde e atrasa os inimigos do seu povo, e a vida pautada na revelação e não no próprio desenho depende da unção que capacita cada um.",
+ "resumo": "Ele retoma Êxodo 14: o vento oriental soprou toda a noite, então o milagre foi um processo, e repete o testemunho do terno bege para dizer que quem só vê Deus no extraordinário ignora o sustento diário. Em seguida mostra a nuvem que fazia duas funções, clareando para Israel e escurecendo para o Egito, e as rodas tiradas dos carros de Faraó, de modo que até os egípcios reconheceram que Deus lutava por Israel. Passa ao tabernáculo como revelação e não desenho e a Bezalel e Aoliabe: a unção capacita a realizar o que a força própria não alcança e vem para funções diferentes. Deixa para a semana seguinte a direção da porta do tabernáculo.",
+ "movimentos": [
+  {
+   "t": "00:00",
+   "titulo": "O vento oriental",
+   "ideia": "Retoma Êxodo 14:21: o vento soprou toda aquela noite, então o mar não se abriu de uma vez. Existem milagres que acontecem dentro de um processo."
+  },
+  {
+   "t": "03:58",
+   "titulo": "O terno bege outra vez",
+   "ideia": "Repete o testemunho do terno bege: o milagre não veio como ele esperava. Quem só vê Deus no extraordinário corre o risco de ignorá-lo no sustento diário."
+  },
+  {
+   "t": "09:25",
+   "titulo": "Faraó e seus cavalos",
+   "ideia": "Contextualiza Êxodo 14: cerca de 2 milhões de hebreus atravessaram, e as éguas de Faraó eram as mais valiosas, velozes e resistentes."
+  },
+  {
+   "t": "12:02",
+   "titulo": "A nuvem de duas funções",
+   "ideia": "Em Êxodo 14:19-20, uma única nuvem clareava para Israel e escurecia para os egípcios, como um insulfilm. Há livramentos em que Deus faz os inimigos perderem a pessoa de vista."
+  },
+  {
+   "t": "14:38",
+   "titulo": "As rodas dos carros",
+   "ideia": "Lê Isaías 54:17 e Êxodo 14:25: Deus tirou as rodas dos carros de Faraó e atrasa quem quer o mal do seu povo."
+  },
+  {
+   "t": "18:39",
+   "titulo": "Até os inimigos reconhecem",
+   "ideia": "Os egípcios dizem que fogem de Israel porque o Senhor peleja por eles. O maior testemunho da presença de Deus é o inimigo admitir isso."
+  },
+  {
+   "t": "21:16",
+   "titulo": "Revelação e não desenho",
+   "ideia": "O tabernáculo não foi projeto arquitetônico, foi revelação. Uma coisa é pautar a vida no que se desenha, outra é pautá-la no que Deus revela."
+  },
+  {
+   "t": "26:30",
+   "titulo": "Quem constrói o tabernáculo",
+   "ideia": "Moisés recebe a planta, mas quem constrói são Bezalel e Aoliabe, capacitados pelo Espírito de Deus."
+  },
+  {
+   "t": "27:49",
+   "titulo": "O que é unção",
+   "ideia": "Unção é capacitação divina para realizar o que a força do próprio braço não alcança. Alguns acessos o dinheiro e o network dão, mas certas realizações só a unção dá."
+  },
+  {
+   "t": "29:08",
+   "titulo": "Funções diferentes",
+   "ideia": "A unção vem do mesmo Deus para funções diferentes: uns para revelar, outros para executar e outros para sustentar. Deixa a pergunta sobre a direção da porta do tabernáculo para a semana seguinte."
+  }
+ ],
+ "temas": [
+  "milagres-e-sobrenatural",
+  "batalha-espiritual",
+  "palavra-e-revelacao",
+  "espirito-santo-e-uncao",
+  "tabernaculo-e-tipologia"
+ ],
+ "situacoes": [
+  {
+   "id": "sem-resultado",
+   "t": "02:40",
+   "nota": "Moisés estendeu a mão e não via nada: existem milagres que acontecem dentro de um processo."
+  },
+  {
+   "id": "doenca-milagre",
+   "t": "06:45",
+   "nota": "Nem sempre o milagre é a cura: às vezes é Deus não deixar a pessoa prostrada."
+  },
+  {
+   "id": "criticas",
+   "t": "13:20",
+   "nota": "O inimigo procura e não acha: Deus esconde a pessoa de quem a quer pegar."
+  },
+  {
+   "id": "gigante",
+   "t": "15:56",
+   "nota": "Faraó tinha carros e cavalos e o povo estava a pé: Deus tirou as rodas dos carros."
+  },
+  {
+   "id": "sem-direcao",
+   "t": "25:13",
+   "nota": "A revelação de Deus começa quando a necessidade de inventar termina."
+  },
+  {
+   "id": "servir",
+   "t": "29:08",
+   "nota": "Deus unge uns para revelar, outros para executar e outros para sustentar."
+  }
+ ],
+ "personagens": [
+  "Moisés",
+  "Faraó",
+  "Bezalel",
+  "Aoliabe"
+ ],
+ "passagens": [
+  {
+   "ref": "Êxodo 14:21",
+   "t": "00:00",
+   "uso": "O vento oriental soprou o mar toda aquela noite."
+  },
+  {
+   "ref": "João 6:37",
+   "t": "05:18",
+   "uso": "Ao que vem a Jesus, de maneira nenhuma será lançado fora."
+  },
+  {
+   "ref": "Êxodo 14:19-20",
+   "t": "10:43",
+   "uso": "A nuvem se põe atrás do povo, clareando Israel e escurecendo os egípcios."
+  },
+  {
+   "ref": "Cantares 1:9",
+   "t": "10:43",
+   "uso": "Salomão fala das éguas de Faraó como as mais preciosas."
+  },
+  {
+   "ref": "Isaías 54:17",
+   "t": "14:38",
+   "uso": "Nenhuma arma preparada contra o povo de Deus prosperará."
+  },
+  {
+   "ref": "Êxodo 14:25",
+   "t": "14:38",
+   "uso": "Deus tirou as rodas dos carros e os egípcios decidiram fugir de Israel."
+  },
+  {
+   "ref": "Salmos 20:7",
+   "t": "15:56",
+   "uso": "Uns confiam em carros, outros em cavalos, mas nós no nome do Senhor."
+  },
+  {
+   "ref": "Êxodo 31:1-6",
+   "t": "26:30",
+   "uso": "O Espírito de Deus capacita Bezalel e Aoliabe para construir o tabernáculo."
+  },
+  {
+   "ref": "Números 6:24-26",
+   "t": "30:29",
+   "uso": "Bênção: o Senhor te abençoe e te guarde."
+  },
+  {
+   "ref": "Salmos 91:7",
+   "t": "33:06",
+   "uso": "Mil cairão ao lado e dez mil à direita, mas a família não será atingida."
+  }
+ ],
+ "achados": [
+  {
+   "t": "01:17",
+   "ref": "Êxodo 14:21",
+   "observacao": "A Bíblia faz questão de dizer que o vento era oriental e que soprou toda aquela noite.",
+   "conclusao": "Ele vê a possibilidade de o mar ter sido aberto de trás para frente e não de uma vez, de modo que o milagre foi um processo."
+  },
+  {
+   "t": "12:02",
+   "ref": "Êxodo 14:19-20",
+   "observacao": "Há um anjo e uma nuvem, e a mesma nuvem clareia a noite para os hebreus e é trevas para os egípcios.",
+   "conclusao": "Funciona como um insulfilm: os hebreus viam os egípcios, que não os viam. Existem livramentos que só acontecem porque Deus faz os inimigos perderem a pessoa de vista."
+  },
+  {
+   "t": "15:56",
+   "ref": "Êxodo 14:25",
+   "observacao": "O texto diz que Deus tirou as rodas dos carros de Faraó e que eles os governavam com dificuldade.",
+   "conclusao": "Deus sabe como atrasar quem quer fazer mal ao seu povo, e o povo estava a pé."
+  },
+  {
+   "t": "18:39",
+   "ref": "Êxodo 14:25",
+   "observacao": "Quem diz 'fujamos da face de Israel' são os egípcios, porque o Senhor peleja por Israel.",
+   "conclusao": "O maior testemunho da presença de Deus é quando até os inimigos reconhecem que ele luta pela pessoa."
+  },
+  {
+   "t": "21:16",
+   "ref": null,
+   "observacao": "Deus não disse a Moisés para inventar uma casa para ele se manifestar: disse que ia revelar como queria ser conhecido.",
+   "conclusao": "Uma coisa é pautar a vida no que se desenha, outra é pautá-la no que Deus revela. Ele conta que seguir uma palavra de Deus fez as portas se abrirem."
+  },
+  {
+   "t": "26:30",
+   "ref": "Êxodo 31:1-6",
+   "observacao": "Moisés recebe a planta do tabernáculo, mas quem o constrói são dois homens, Bezalel e Aoliabe, e a construção não foi feita com o próprio intelecto deles: o Espírito de Deus os capacitou.",
+   "conclusao": "A revelação é de um e a execução de outros, e a contribuição vem de todo coração que se move voluntariamente."
+  },
+  {
+   "t": "27:49",
+   "ref": null,
+   "observacao": "Deus ungiu Bezalel e Aoliabe porque sem a unção eles não conseguiriam construir o tabernáculo.",
+   "conclusao": "Unção é capacitação divina para realizar o que nunca se conseguiria com a força do próprio braço."
+  }
+ ],
+ "frases": [
+  {
+   "t": "02:40",
+   "texto": "Existem milagres que acontecem dentro de um processo.",
+   "destaque": false
+  },
+  {
+   "t": "03:58",
+   "texto": "Nem sempre Deus vai fazer o milagre como você projetou na sua mente.",
+   "destaque": false
+  },
+  {
+   "t": "08:06",
+   "texto": "Quem só vê Deus no extraordinário corre o risco de ignorar Deus no sustento diário.",
+   "destaque": true
+  },
+  {
+   "t": "08:06",
+   "texto": "Tem muitos milagres que você já está vivendo e só falta reconhecer.",
+   "destaque": true
+  },
+  {
+   "t": "13:20",
+   "texto": "Existem livramentos que só acontecem porque Deus faz os teus inimigos te perder de vista.",
+   "destaque": true
+  },
+  {
+   "t": "13:20",
+   "texto": "Você não tá de pé porque você é bom, ligeiro e inteligente. Você tá de pé porque toda vez que o diabo tentou te pegar, uma unção de invisibilidade te escondeu.",
+   "destaque": true
+  },
+  {
+   "t": "15:56",
+   "texto": "Você acha que Deus não sabe como atrasar os teus inimigos?",
+   "destaque": false
+  },
+  {
+   "t": "17:13",
+   "texto": "Deus está atrasando quem tá querendo te fazer mal.",
+   "destaque": true
+  },
+  {
+   "t": "18:39",
+   "texto": "O maior testemunho da presença de Deus é quando até os seus inimigos reconhecem que Deus está lutando por você.",
+   "destaque": false
+  },
+  {
+   "t": "25:13",
+   "texto": "A revelação de Deus começa quando a nossa necessidade de inventar termina.",
+   "destaque": true
+  },
+  {
+   "t": "27:49",
+   "texto": "É uma capacitação divina pro homem realizar aquilo que nunca, jamais ele conseguiria realizar com a força do próprio braço.",
+   "destaque": true
+  },
+  {
+   "t": "27:49",
+   "texto": "Tem acessos que o dinheiro vai te dar, tem acessos que o network vai te dar, mas existem algumas realizações que só unção.",
+   "destaque": false
+  },
+  {
+   "t": "29:08",
+   "texto": "A unção vem do mesmo Deus, mas para funções diferentes.",
+   "destaque": false
+  },
+  {
+   "t": "29:08",
+   "texto": "Uns Deus unge para dar revelação, outros Deus unge para executar e outros Deus capacita para sustentar.",
+   "destaque": false
+  }
+ ],
+ "historias": [
+  {
+   "t": "03:58",
+   "tipo": "testemunho",
+   "titulo": "O terno bege",
+   "resumo": "Orou pedindo um terno bege de 149 reais que não tinha dinheiro para comprar, esperando receber dinheiro. Um evangelista da rua o chamou e lhe deu um terno bege usado. Lição: não aconteceu como ele esperava, mas foi milagre."
+  },
+  {
+   "t": "12:02",
+   "tipo": "analogia",
+   "titulo": "O insulfilm",
+   "resumo": "Compara a nuvem ao insulfilm do carro: quem está dentro vê o que está fora, e quem está fora não vê o que está dentro."
+  }
+ ],
+ "aplicacoes": [
+  "Reconhecer os milagres que já vive, inclusive o sustento do dia a dia.",
+  "Confiar que Deus atrasa e esconde quem quer fazer mal, em vez de confiar na própria velocidade.",
+  "Abrir mão do próprio desenho para viver a revelação de Deus.",
+  "Servir na função em que Deus unge, sem depender da força do próprio braço."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {
+   "t": "01:17",
+   "tipo": "doutrina",
+   "nota": "Sugere que o mar pode ter se aberto de trás para frente a partir de 'vento oriental'. Êxodo 14:21 não diz a direção; é possibilidade que ele mesmo marca como tal."
+  },
+  {
+   "t": "10:43",
+   "tipo": "fato",
+   "nota": "Afirma que cerca de 2 milhões de hebreus atravessaram o mar e que há cavalos avaliados em milhões de dólares no Oriente Médio hoje. São estimativas dele."
+  },
+  {
+   "t": "13:20",
+   "tipo": "doutrina",
+   "nota": "Fala em uma unção de invisibilidade que esconde a pessoa do inimigo. É leitura dele a partir da nuvem de Êxodo 14, não está no texto."
+  }
+ ],
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Entre 21:16 e 25:13 cada fala vem repetida em eco por outra voz, e o louvor se mistura à fala em vários trechos."
+ }
+}

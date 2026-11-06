@@ -1,0 +1,103 @@
+{
+ "video_id": "hacG7wZmZHI",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:17",
+ "fim_ensino": "42:34",
+ "fora_do_ensino": [
+  {"ini": "42:34", "fim": "43:54", "tipo": "apelo"},
+  {"ini": "43:54", "fim": "45:11", "tipo": "oracao"},
+  {"ini": "45:11", "fim": "46:29", "tipo": "louvor"},
+  {"ini": "46:29", "fim": "47:51", "tipo": "apelo"}
+ ],
+ "texto_base": ["1 Samuel 16:1-2"],
+ "tese": "Ciclos se encerram mesmo que os sentimentos continuem: a dó pelo velho impede de acessar o novo que Deus já preparou, e o ciclo que a pessoa não fecha pode destruí-la.",
+ "resumo": "Ele parte de Atos 13, onde Paulo diz que Davi é homem segundo o coração de Deus, e faz uma conta: Saul reinou 40 anos, mas foi rejeitado cedo, e Samuel já diz que Deus tinha buscado um substituto. Daí tira que Deus se antecipa à necessidade e escolheu Davi antes de ele nascer. Depois vai a 1 Samuel 16:1, onde Deus pergunta até quando Samuel terá dó de Saul: o sentimento pelo velho o impedia de acessar o novo. Separa fé de sentimento, lembra que Deus não muda mas se move e distingue recomeço de novo começo. Fecha com a objeção de Samuel, que passa da dó ao medo: o ciclo que não se fecha mata.",
+ "movimentos": [
+  {"t": "01:17", "titulo": "Noite de se desligar do velho", "ideia": "Apresenta o tema: caminhos antigos não levam a novos destinos, e aquela noite é de se desconectar do que não combina com o propósito."},
+  {"t": "03:54", "titulo": "Davi, segundo o coração de Deus", "ideia": "Lê Atos 13:21-22, em que Paulo revalida a ideia nascida no diálogo de Samuel com Saul. Diz que só Davi carrega esse adjetivo na Bíblia."},
+  {"t": "06:29", "titulo": "Saul rejeitado, Davi já buscado", "ideia": "Saul reinou 40 anos, mas em 1 Samuel 13 já é rejeitado por arrogância. O texto diz que Deus já tem buscado um homem segundo o seu coração."},
+  {"t": "09:05", "titulo": "Deus se antecipa", "ideia": "Deus não espera o trono vagar nem a necessidade surgir: a provisão já está pronta. Faz a conta de que Davi nem tinha nascido quando Saul foi rejeitado."},
+  {"t": "11:53", "titulo": "Escolhido antes de nascer", "ideia": "Deus não escolheu Davi porque ele nasceu: ele só nasceu porque Deus o escolheu. Ele aplica a quem cresceu sem pai e se acha um erro."},
+  {"t": "14:33", "titulo": "O esquecido que ninguém via", "ideia": "Lista personagens que pareciam esquecidos. Nem o pai de Davi o chamou para a unção, mas Deus vê o que ninguém consegue enxergar."},
+  {"t": "18:51", "titulo": "Até quando terás dó de Saul?", "ideia": "Em 1 Samuel 16:1 o profeta que ouve Deus desde pequeno está travado pela dó de Saul. O sentimento pelo velho o impede de acessar o novo."},
+  {"t": "22:53", "titulo": "Fé não é sentimento", "ideia": "A fé tem a ver com o que Deus fala, não com o que se sente. A fé não anula o sentimento, e decisões permanentes tomadas por sentimentos temporários comprometem o futuro."},
+  {"t": "26:50", "titulo": "Direção ou validação", "ideia": "Há quem só queira que Deus valide o que já decidiu. Com Daniel 2:21, diz que Deus não muda, mas se move, e que sabedoria é discernir tempos e estações."},
+  {"t": "29:29", "titulo": "O que foi bom por um tempo", "ideia": "Deus nem sempre manda sair do que é ruim: às vezes manda deixar o que foi bom por um tempo. Com Isaías 43:18-19, diz que ele faz coisa nova."},
+  {"t": "36:04", "titulo": "Recomeço e novo começo", "ideia": "No recomeço Deus usa o mesmo ponto de partida, a mesma planta e a mesma pessoa. No novo começo muda o ponto de partida, o desenho e a geografia."},
+  {"t": "38:40", "titulo": "O ciclo que não se fecha mata", "ideia": "Em 1 Samuel 16:2 Samuel passa da dó ao medo de Saul. A consciência já mostra o que não combina com o propósito, e ir para a cruz é pedir ajuda para vencer a carne."}
+ ],
+ "temas": ["tempos-estacoes-ciclos", "mente-e-coracao", "identidade-e-escolha", "provisao-e-abundancia", "orgulho-e-humildade"],
+ "situacoes": [
+  {"id": "fim-de-ciclo", "t": "25:32", "nota": "Ciclos se encerram mesmo que os sentimentos continuem."},
+  {"id": "sem-valor", "t": "11:53", "nota": "Quem cresceu sem pai e se acha um erro foi escolhido por Deus antes de ser gerado."},
+  {"id": "decisao", "t": "24:14", "nota": "Não tomar decisões permanentes em cima de sentimentos temporários."},
+  {"id": "esperando", "t": "32:06", "nota": "Deus já preparou o que vem depois, e quem soubesse não se lamentaria pelo que ele rejeitou."},
+  {"id": "amizades", "t": "29:29", "nota": "Às vezes Deus manda se desconectar de pessoas e lugares que por um tempo foram bons."},
+  {"id": "comecando", "t": "36:04", "nota": "Em certas situações Deus não faz recomeço, faz um novo começo."},
+  {"id": "tentacao", "t": "39:58", "nota": "A consciência já sabe o que não combina com o propósito; ir para a cruz é pedir ajuda para vencer a carne."}
+ ],
+ "personagens": ["Davi", "Saul", "Samuel", "Jessé", "Paulo"],
+ "passagens": [
+  {"ref": "Atos 13:21-22", "t": "03:54", "uso": "Paulo revalida que Davi é homem conforme o coração de Deus."},
+  {"ref": "Provérbios 16:18", "t": "05:11", "uso": "A soberba precede a queda."},
+  {"ref": "1 Samuel 13:1", "t": "06:29", "uso": "Saul tinha um ano de reinado quando foi rejeitado, na leitura dele."},
+  {"ref": "1 Samuel 13:14", "t": "06:29", "uso": "Já tem buscado o Senhor um homem segundo o seu coração."},
+  {"ref": "2 Samuel 5:4", "t": "10:32", "uso": "Davi tinha 30 anos quando começou a reinar."},
+  {"ref": "Salmos 139:16", "t": "13:13", "uso": "Todos os dias foram escritos no livro antes de existirem."},
+  {"ref": "Isaías 49:15", "t": "13:13", "uso": "Pode uma mãe se esquecer de um filho?"},
+  {"ref": "1 Samuel 16:1", "t": "18:51", "uso": "Texto-base: até quando terás dó de Saul?"},
+  {"ref": "1 Samuel 16:4", "t": "18:51", "uso": "Os anciões perguntam se a vinda de Samuel é de paz."},
+  {"ref": "Jeremias 17:9", "t": "24:14", "uso": "Enganoso é o coração do homem."},
+  {"ref": "Daniel 2:21", "t": "26:50", "uso": "Deus muda os tempos e as estações."},
+  {"ref": "Hebreus 13:8", "t": "26:50", "uso": "Deus é o mesmo ontem, hoje e eternamente."},
+  {"ref": "Isaías 43:18-19", "t": "30:46", "uso": "Não lembrar das coisas passadas: Deus faz coisa nova."},
+  {"ref": "1 Samuel 16:2", "t": "38:40", "uso": "Samuel teme que Saul o mate."}
+ ],
+ "achados": [
+  {"t": "06:29", "ref": "1 Samuel 13:1", "observacao": "Lendo Atos 13:21 com 1 Samuel 13:1, Saul reinou 40 anos, mas só um ano tinha passado quando foi rejeitado.", "conclusao": "Ele ficou no trono por cerca de 38 anos depois de rejeitado, com a posição de rei e sem o aval do céu."},
+  {"t": "07:50", "ref": "1 Samuel 13:14", "observacao": "Samuel diz que Deus já tem buscado um homem segundo o seu coração, e não que vai buscar.", "conclusao": "A mensagem não é que Deus vai preparar, é que Deus já preparou."},
+  {"t": "10:32", "ref": "2 Samuel 5:4", "observacao": "Davi tinha 30 anos quando começou a reinar. Pela conta dele, quando Saul foi rejeitado Davi ainda nem tinha nascido.", "conclusao": "Deus escolheu Davi antes de ele nascer: Davi só nasceu porque Deus já o havia escolhido."},
+  {"t": "16:14", "ref": "1 Samuel 16:5", "observacao": "Jessé chamou todos os filhos para a unção menos Davi, que estava no pasto.", "conclusao": "Nem o pai acreditava que Davi pudesse ser rei, mas Deus viu nele o que ninguém conseguiu enxergar."},
+  {"t": "18:51", "ref": "1 Samuel 16:1", "observacao": "Quem fala é o Senhor, e o que trava Samuel, que ouve Deus desde pequeno, é a dó de Saul.", "conclusao": "O sentimento que ele nutre pelo velho não o deixa acessar o novo, e a fé não anula o sentimento."},
+  {"t": "26:50", "ref": "Daniel 2:21", "observacao": "Deus é imutável e mesmo assim é ele quem muda os tempos e as estações.", "conclusao": "Deus não muda, mas se move: é preciso ler para onde ele está se movendo."},
+  {"t": "38:40", "ref": "1 Samuel 16:2", "observacao": "Samuel, que tinha dó de Saul, no verso seguinte tem medo de que Saul o mate.", "conclusao": "O ciclo que a pessoa não fecha é o que pode matá-la."}
+ ],
+ "frases": [
+  {"t": "06:29", "texto": "O orgulho sempre vai fazer você viver um nível abaixo do que Deus quer.", "destaque": false},
+  {"t": "09:05", "texto": "Deus não espera uma necessidade surgir para depois preparar a provisão.", "destaque": false},
+  {"t": "11:53", "texto": "Deus não te escolheu porque você nasceu. Você só nasceu porque Deus te escolheu.", "destaque": true},
+  {"t": "11:53", "texto": "Quem disse que você não foi planejado?", "destaque": false},
+  {"t": "17:32", "texto": "Deus viu em você algo que ninguém conseguiu enxergar.", "destaque": true},
+  {"t": "20:10", "texto": "O sentimento de dó que ele nutre pelo velho não está deixando ele acessar o novo.", "destaque": false},
+  {"t": "22:53", "texto": "A fé não tem a ver com o que você sente. A fé tem a ver com aquilo que Deus fala.", "destaque": true},
+  {"t": "24:14", "texto": "Se você é uma pessoa que toma decisões permanentes em cima de sentimentos temporários, você é uma pessoa que pode comprometer o teu futuro e o futuro de uma nação.", "destaque": false},
+  {"t": "25:32", "texto": "Ciclos se encerram mesmo que os sentimentos continuem.", "destaque": true},
+  {"t": "26:50", "texto": "Tem gente que não quer direcionamento, tem gente que só quer validação.", "destaque": true},
+  {"t": "28:08", "texto": "Deus não muda, mas Deus constantemente se move.", "destaque": false},
+  {"t": "30:46", "texto": "E tem gente aqui que está tentando levar para o futuro o que Deus já falou faz tempo que tem que ficar no passado.", "destaque": false},
+  {"t": "32:06", "texto": "Se você soubesse o que Deus preparou você não estaria se lamentando pelo que Deus rejeitou.", "destaque": true},
+  {"t": "32:06", "texto": "Deus nunca vai fechar uma porta sem antes preparar uma porta maior para você.", "destaque": false},
+  {"t": "39:58", "texto": "O ciclo que você não fecha é o que pode te matar.", "destaque": false},
+  {"t": "42:34", "texto": "Tenha medo de não viver o que Deus tem.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "21:33", "tipo": "analogia", "titulo": "Acordar com o pé direito", "resumo": "A pessoa acorda sentindo que o dia vai ser maravilhoso e, ao meio-dia, já não sente nada. Serve para mostrar que o sentimento oscila e a fé não depende dele."},
+  {"t": "25:32", "tipo": "ilustracao", "titulo": "Ora para eu casar com ele", "resumo": "Já pediram que ele orasse para casar com um homem que, na foto, aparecia com outra família. Mostra quem usa Deus para validar o que já quer."},
+  {"t": "36:04", "tipo": "humor", "titulo": "Não vai divorciar depois da pregação", "resumo": "Brinca pedindo que ninguém largue o casamento por causa da pregação e avisa que quem ouve uma palavra e diz que Deus falou que não é a pessoa pode fazer loucura."}
+ ],
+ "aplicacoes": [
+  "Identificar o Saul de cada área da vida, a pessoa, o lugar ou a sociedade que Deus já rejeitou e que você ainda sustenta.",
+  "Ler se aquilo pelo que você luta combina com o seu propósito antes de lutar por isso.",
+  "Distinguir fé de sentimento e decidir pelo que Deus fala, não pelo que você sente naquele dia.",
+  "Buscar direção, e não só validação, quando levar uma decisão a Deus.",
+  "Fechar o ciclo que a consciência já apontou, pedindo ajuda para vencer a carne."
+ ],
+ "apelo": {"t": "42:34", "tipo": "reconciliacao", "resumo": "Diz para não ter medo de mudar, convida a ajudar quem precisa voltar para Jesus e chama os que desceram ao altar. Pede que quem mora na cidade volte pelo menos sete terças-feiras."},
+ "cuidados": [
+  {"t": "10:32", "tipo": "fato", "nota": "A conta de que Davi ainda não tinha nascido quando Saul foi rejeitado é dele e depende de ler 1 Samuel 13:1 como um ano de reinado e Atos 13:21 como 40 anos. O número de 1 Samuel 13:1 é discutido nas traduções."},
+  {"t": "20:10", "tipo": "fato", "nota": "Diz que passaram no mínimo oito anos até Davi nascer e que ele foi ungido por volta dos 16 anos, mais de 20 anos depois da rejeição de Saul. A Bíblia não dá essas datas."},
+  {"t": "13:13", "tipo": "legenda", "nota": "A legenda traz Salmo 100 e em seguida Salmo 139. O texto lido sobre os dias escritos no livro é do Salmo 139."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Há muitas respostas de outros pastores sem marca clara de quem fala, e música misturada à fala em trechos como 13:13 a 16:14."}
+}

@@ -1,0 +1,306 @@
+{
+ "video_id": "E9HLiijBMec",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "27:54",
+ "fora_do_ensino": [
+  {
+   "ini": "22:20",
+   "fim": "24:59",
+   "tipo": "testemunho-de-terceiro"
+  },
+  {
+   "ini": "27:54",
+   "fim": "27:54",
+   "tipo": "aviso"
+  }
+ ],
+ "texto_base": [
+  "Gênesis 37"
+ ],
+ "tese": "Deus dá sonho até em ambiente hostil e em estação difícil, e quem sonha precisa mantê-lo vivo sem deixar que lembranças, críticas ou a visão pequena dos outros definam o tamanho do seu futuro.",
+ "resumo": "Ele começa dizendo que o sonho dá esperança e sentido à vida, que o lugar mais perigoso não é o fundo do poço e sim aquele em que o sonho se realizou, e que as lembranças não podem ser maiores que os sonhos. Depois entra em Gênesis 37: a túnica de José ocupava mais espaço e despertou inveja, e mesmo num ambiente hostil Deus lhe deu um sonho. Os irmãos o chamam de sonhador mor e interpretam o sonho pela cadeira de Jacó, o único mundo que conhecem. Com Isaías 55:8-9 ele diz que o que Deus fará é maior do que pensam. A pregação fica incompleta, e ele promete continuar na segunda seguinte.",
+ "movimentos": [
+  {
+   "t": "00:00",
+   "titulo": "O sonho dá sentido à vida",
+   "ideia": "Deus deu ao homem a capacidade de sonhar porque ninguém caminha sem esperança. O lugar mais perigoso é aquele em que o sonho se realizou, e quem perde a habilidade de sonhar perde a vontade de viver."
+  },
+  {
+   "t": "02:36",
+   "titulo": "Lembranças maiores que os sonhos",
+   "ideia": "Quem tem lembranças maiores que os sonhos vive de saudosismo. Por mais incrível que tenha sido o passado, é preciso crer que Deus pode surpreender no futuro."
+  },
+  {
+   "t": "05:15",
+   "titulo": "A túnica que ocupava mais espaço",
+   "ideia": "Em Gênesis 37:3-4, a túnica de José era talar, de mangas longas, e ocupava mais espaço. Os irmãos não tinham inveja da túnica, e sim do espaço que ele passou a ocupar."
+  },
+  {
+   "t": "07:53",
+   "titulo": "Quem cresce é criticado",
+   "ideia": "Há quem torça por você desde que você não fique maior que ele. Quem não quer ser criticado só tem um caminho: ser irrelevante."
+  },
+  {
+   "t": "10:26",
+   "titulo": "Sonho em ambiente hostil",
+   "ideia": "Em Gênesis 37:5 o ambiente era de ódio e mesmo assim José sonhou. Deus não depende de ambiente favorável para entregar grandes sonhos."
+  },
+  {
+   "t": "11:45",
+   "titulo": "A estação difícil e a visão pequena",
+   "ideia": "José não deixou uma estação ruim definir o seu futuro. Uma fase difícil não pode produzir uma visão pequena do que vem adiante."
+  },
+  {
+   "t": "13:02",
+   "titulo": "O sonhador mor",
+   "ideia": "Em Gênesis 37:19 os irmãos chamam José de sonhador mor. Para ele, mor é o maior naquilo que faz, e o sonho de José ultrapassou a expectativa que criaram sobre ele."
+  },
+  {
+   "t": "16:59",
+   "titulo": "Quem não sonha interpreta o sonho",
+   "ideia": "Os irmãos leem o sonho como a cadeira de Jacó, a maior que conhecem. Quanto mais afastaram José dela, mais perto ele ficou do que Deus tinha para ele."
+  },
+  {
+   "t": "19:36",
+   "titulo": "Os caminhos de Deus são mais altos",
+   "ideia": "Com Isaías 55:8-9, afirma que o que Deus fará é maior do que estão pensando. Não se deve permitir que o limite da visão de alguém limite o destino."
+  },
+  {
+   "t": "26:36",
+   "titulo": "Sonho contado a ambientes pequenos",
+   "ideia": "O problema é contar grandes sonhos a quem só conhece ambientes pequenos. Ele para aí, sem chegar à venda de José, e deixa o resto para a semana seguinte."
+  }
+ ],
+ "temas": [
+  "sonhos-e-visao",
+  "ambientes-e-relacionamentos",
+  "destino-e-direcao",
+  "memoria-e-gratidao",
+  "sofrimento-e-processo"
+ ],
+ "situacoes": [
+  {
+   "id": "bom-momento",
+   "t": "01:17",
+   "nota": "Quem já alcançou o que queria corre o risco de perder a vontade de viver se parar de sonhar."
+  },
+  {
+   "id": "amizades",
+   "t": "07:53",
+   "nota": "Tem gente que torce por você desde que você não se torne maior que ela, e a competição começa quando você muda de nível."
+  },
+  {
+   "id": "criticas",
+   "t": "09:10",
+   "nota": "Quem começa a ocupar espaço será incômodo para quem não é resolvido por dentro, e isso faz parte do jogo."
+  },
+  {
+   "id": "rejeitado",
+   "t": "10:26",
+   "nota": "José sonhou em casa de ódio: Deus não depende de ambiente favorável para entregar grandes sonhos."
+  },
+  {
+   "id": "cansado",
+   "t": "11:45",
+   "nota": "No pior momento da vida Deus pode dar o maior sonho, e a estação ruim não define o futuro."
+  }
+ ],
+ "personagens": [
+  "José",
+  "Jacó"
+ ],
+ "passagens": [
+  {
+   "ref": "Gênesis 37:3-4",
+   "t": "05:15",
+   "uso": "A túnica dada por Jacó e o ódio dos irmãos."
+  },
+  {
+   "ref": "Gênesis 37:5",
+   "t": "10:26",
+   "uso": "José sonha em ambiente hostil."
+  },
+  {
+   "ref": "Gênesis 37:19",
+   "t": "13:02",
+   "uso": "Os irmãos chamam José de sonhador mor."
+  },
+  {
+   "ref": "Gênesis 37:6-8",
+   "t": "15:39",
+   "uso": "O sonho dos molhos e a pergunta se José reinará sobre os irmãos."
+  },
+  {
+   "ref": "Isaías 55:8-9",
+   "t": "19:36",
+   "uso": "Os pensamentos e caminhos de Deus são mais altos que os nossos."
+  }
+ ],
+ "achados": [
+  {
+   "t": "05:15",
+   "ref": "Gênesis 37:3",
+   "observacao": "Segundo ele, no original a túnica é talar, de mangas longas, enquanto a convencional ia só até o cotovelo.",
+   "conclusao": "Os irmãos também tinham túnicas: a inveja era do espaço maior que a de José ocupava."
+  },
+  {
+   "t": "10:26",
+   "ref": "Gênesis 37:5",
+   "observacao": "O ambiente era hostil e o certo seria José ter um pesadelo, mas o texto diz que ele teve um sonho.",
+   "conclusao": "Deus não depende de ambiente favorável para entregar grandes sonhos."
+  },
+  {
+   "t": "13:02",
+   "ref": "Gênesis 37:19",
+   "observacao": "Os irmãos o chamam de sonhador mor, e ele diz que mor na Bíblia indica o maior naquilo que faz.",
+   "conclusao": "O problema não era José sonhar, era ser o maior sonhador: o sonho passou da expectativa que os outros tinham dele."
+  },
+  {
+   "t": "16:59",
+   "ref": "Gênesis 37:8",
+   "observacao": "Os irmãos entendem o sonho como José reinando sobre eles e ficando com a cadeira do pai.",
+   "conclusao": "É gente que não sonha interpretando sonho de sonhador, a partir da maior cadeira que conhece."
+  },
+  {
+   "t": "18:16",
+   "ref": null,
+   "observacao": "Por causa dessa leitura, os irmãos fizeram de tudo para afastar José da cadeira de Jacó.",
+   "conclusao": "Quanto mais o afastavam dela, mais perto ele ficava do que Deus tinha para ele."
+  },
+  {
+   "t": "19:36",
+   "ref": "Isaías 55:8-9",
+   "observacao": "Os pensamentos e caminhos de Deus são mais altos que os do homem.",
+   "conclusao": "O que Deus vai fazer na vida da pessoa é muito maior do que o que estão pensando."
+  }
+ ],
+ "frases": [
+  {
+   "t": "00:00",
+   "texto": "É impossível você caminhar sem esperança.",
+   "destaque": false
+  },
+  {
+   "t": "01:17",
+   "texto": "Tem gente que tem força pra chegar, mas depois que chega, não sabe mais viver.",
+   "destaque": false
+  },
+  {
+   "t": "01:17",
+   "texto": "Um homem morre quando ele para de sonhar.",
+   "destaque": true
+  },
+  {
+   "t": "02:36",
+   "texto": "Você não pode permitir que as lembranças sejam maiores que os seus sonhos.",
+   "destaque": true
+  },
+  {
+   "t": "06:33",
+   "texto": "Tem gente que se incomoda com o espaço que você começou a ocupar.",
+   "destaque": false
+  },
+  {
+   "t": "07:53",
+   "texto": "É por isso que tem gente que torce por você, desde que você não se torne maior do que elas.",
+   "destaque": false
+  },
+  {
+   "t": "07:53",
+   "texto": "Se você não quer que falem de você, seja irrelevante.",
+   "destaque": false
+  },
+  {
+   "t": "10:26",
+   "texto": "É porque Deus não depende de ambiente favorável pra te entregar grandes sonhos.",
+   "destaque": false
+  },
+  {
+   "t": "10:26",
+   "texto": "Não deixe que o pior momento da sua vida te convença que os melhores capítulos da sua história já passaram.",
+   "destaque": false
+  },
+  {
+   "t": "11:45",
+   "texto": "No pior momento da sua vida Deus pode te dar o maior sonho.",
+   "destaque": true
+  },
+  {
+   "t": "11:45",
+   "texto": "O que você não pode permitir é que uma estação difícil produza uma visão pequena do seu futuro.",
+   "destaque": false
+  },
+  {
+   "t": "16:59",
+   "texto": "É gente que não sonha querendo interpretar sonho de sonhador.",
+   "destaque": false
+  },
+  {
+   "t": "18:16",
+   "texto": "Só que os irmãos não sabiam que quanto mais eles afastavam José da cadeira de Jacó, mais perto José estava do que Deus tinha pra ele.",
+   "destaque": false
+  },
+  {
+   "t": "19:36",
+   "texto": "O que Deus vai fazer é maior do que estão pensando.",
+   "destaque": true
+  },
+  {
+   "t": "20:54",
+   "texto": "Tem muita gente tentando interpretar o teu futuro com base no único mundo que eles conhecem.",
+   "destaque": false
+  }
+ ],
+ "historias": [
+  {
+   "t": "03:59",
+   "tipo": "ilustracao",
+   "titulo": "A música de quinze anos atrás",
+   "resumo": "Um pastor de louvor da equipe gravou há 15 anos uma música que o Brasil conheceu. Ele diz que Deus o trouxe para um novo dia, para que não ficasse na lembrança do passado."
+  },
+  {
+   "t": "07:53",
+   "tipo": "humor",
+   "titulo": "O crente até pisarem no calo",
+   "resumo": "Brinca com quem é crente até alguém falar mal dele, para introduzir o conselho sobre críticas."
+  },
+  {
+   "t": "09:10",
+   "tipo": "analogia",
+   "titulo": "O mendigo na rua",
+   "resumo": "Ninguém fala mal de um mendigo jogado que não faz nada. Quem não quer ser criticado teria de ser irrelevante."
+  },
+  {
+   "t": "15:39",
+   "tipo": "analogia",
+   "titulo": "Sonhar na cidade onde cresceu",
+   "resumo": "Enquanto a pessoa sonha dentro do que esperam dela na cidade onde cresceu, tudo bem. O problema começa quando o sonho ultrapassa a expectativa."
+  }
+ ],
+ "aplicacoes": [
+  "Manter o sonho vivo, sem parar de sonhar mesmo depois de alcançar o que queria.",
+  "Cuidar para que o sonho seja maior que as lembranças do passado.",
+  "Aceitar a crítica como parte de ocupar espaço e crescer.",
+  "Recusar que um ambiente hostil ou uma estação difícil diminua a visão do futuro.",
+  "Não deixar que o limite da visão de alguém limite o seu destino."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {
+   "t": "05:15",
+   "tipo": "original",
+   "nota": "Afirma que no original a túnica é talar, de mangas longas, e que a comum ia até o cotovelo. Conferir antes de citar."
+  },
+  {
+   "t": "13:02",
+   "tipo": "original",
+   "nota": "Diz que mor na Bíblia indica especialista ou o maior naquilo que faz, e dá copeiro mor como exemplo. Conferir no original antes de citar."
+  }
+ ],
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Conversa com a equipe e trechos cantados entram no meio da fala, e a pregação termina incompleta, continuando na semana seguinte."
+ }
+}

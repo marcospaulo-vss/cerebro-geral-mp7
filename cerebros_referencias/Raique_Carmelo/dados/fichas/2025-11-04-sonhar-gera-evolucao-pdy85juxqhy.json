@@ -1,0 +1,93 @@
+{
+ "video_id": "PDy85JUXQhY",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:02",
+ "fim_ensino": "45:09",
+ "fora_do_ensino": [
+  {"ini": "02:43", "fim": "04:02", "tipo": "aviso"},
+  {"ini": "22:33", "fim": "23:53", "tipo": "louvor"},
+  {"ini": "45:09", "fim": "46:38", "tipo": "louvor"}
+ ],
+ "texto_base": ["Gênesis 37:2-8"],
+ "tese": "Quem sonha com Deus cresce e incomoda. O que o homem dá pode ser arrancado, mas o sonho que vem de Deus ninguém tira, e até o mal planejado contra o sonhador serve ao plano maior de Deus.",
+ "resumo": "Ele parte da ideia de que sonhar dá sentido à vida e usa José, em Gênesis 37, para mostrar o que acontece com quem sonha. A túnica de mangas longas ocupava mais espaço e incomodou os irmãos: crescer traz oposição. O sonho veio em meio ao caos, e José era um sonhador maior que as expectativas criadas sobre ele. O pai deu a túnica, mas o sonho vem de Deus, e por isso ninguém o arranca. Os irmãos leram o sonho como cobiça pela cadeira de Jacó, mas Deus reservava uma cadeira maior. O que usaram para afastar José o aproximou. Fecha com a cadeia de acontecimentos até o Egito e o reencontro, em que os irmãos não o reconhecem.",
+ "movimentos": [
+  {"t": "00:02", "titulo": "Sonhar dá sentido à vida", "ideia": "Um homem não morre quando o coração para, mas quando deixa de sonhar. O lugar mais perigoso é aquele em que os sonhos já se realizaram, por isso é preciso manter a habilidade de sonhar."},
+  {"t": "05:26", "titulo": "A túnica que ocupa espaço", "ideia": "A túnica de José era de mangas longas e ocupava mais espaço que as dos irmãos. Tudo o que ocupa mais espaço incomoda, e é impossível crescer sem incomodar."},
+  {"t": "09:21", "titulo": "Sonho em meio ao caos", "ideia": "Numa família sem diálogo, José sonhava. Deus não depende de clima perfeito, e a crise pode ser o momento do maior sonho."},
+  {"t": "10:41", "titulo": "O sonhador mor", "ideia": "José era o especialista em sonhar. O problema não está no sonho, mas na projeção que fizeram sobre ele: o sonho ultrapassava a posição que ocupava."},
+  {"t": "14:37", "titulo": "Túnica do homem, sonho de Deus", "ideia": "Os irmãos ligaram o sonho à túnica. O pai pode dar a túnica, mas o sonho quem dá é Deus, e túnica se arranca, se rasga e se mancha."},
+  {"t": "18:32", "titulo": "Quem interpreta o sonho alheio", "ideia": "Os irmãos entenderam o sonho como indireta sobre a cadeira de Jacó. Quem não sonha tenta medir até onde o sonhador chega, por isso é preciso escolher para quem contar."},
+  {"t": "21:14", "titulo": "Uma cadeira maior", "ideia": "A cadeira que Deus reservou a José não era a de Jacó. Deus vai fazer mais do que as pessoas pensam."},
+  {"t": "25:11", "titulo": "O que afasta aproxima", "ideia": "Vender José para longe da cadeira de Jacó o levou para mais perto do sonho. Deus não perdeu o controle sobre o que prejudica a pessoa."},
+  {"t": "30:28", "titulo": "Todas as coisas cooperam", "ideia": "Nada do que a pessoa passa está fora do plano. Deus quer usar até o que ela não entende."},
+  {"t": "34:35", "titulo": "Portas pequenas demais", "ideia": "Muitos lutam por coisas que não combinam com o propósito. José prosperou no Egito, e a porta antiga era pequena para o que Deus tinha preparado."},
+  {"t": "37:13", "titulo": "A cadeia de acontecimentos", "ideia": "Passo a passo, da túnica ao governo do Egito, à família salva, ao nascimento de Jesus e à cruz: tudo faz parte de um plano perfeito."},
+  {"t": "41:12", "titulo": "Os irmãos não o reconhecem", "ideia": "Em Gênesis 42, José conhece os irmãos e eles não o conhecem. Quem sonha evolui, e o que Deus fará será tão grande que até os próximos não vão reconhecer a pessoa."}
+ ],
+ "temas": ["sonhos-e-visao", "carater-de-deus", "proposito-e-chamado", "ambientes-e-relacionamentos", "destino-e-direcao"],
+ "situacoes": [
+  {"id": "sem-direcao", "t": "00:02", "nota": "Pessoa sem sonhos é pessoa sem esperança, sem direção e sem propósito."},
+  {"id": "bom-momento", "t": "01:21", "nota": "O lugar mais perigoso é onde os sonhos já se realizaram: é preciso manutenção para não perder a habilidade de sonhar."},
+  {"id": "criticas", "t": "06:44", "nota": "Se alguém incomoda toda hora, é sinal de que a pessoa está crescendo, e é preciso se preparar para a oposição."},
+  {"id": "rejeitado", "t": "25:11", "nota": "O que os outros usaram para afastar a pessoa do sonho a empurrou para mais perto."},
+  {"id": "ansioso", "t": "26:33", "nota": "Se Deus mostrasse que a mão dele está por trás até do que a pessoa não queria, ela não estaria tão angustiada."},
+  {"id": "perda", "t": "35:53", "nota": "A porta que deu errado era pequena demais para o que Deus preparou."}
+ ],
+ "personagens": ["José", "Jacó", "Faraó", "Jesus"],
+ "passagens": [
+  {"ref": "Gênesis 37:2-8", "t": "04:02", "uso": "Texto-base: a túnica, o sonho e a reação dos irmãos."},
+  {"ref": "Gênesis 37:19", "t": "10:41", "uso": "Os irmãos chamam José de sonhador mor."},
+  {"ref": "Gênesis 39:2-3", "t": "35:53", "uso": "No Egito o Senhor era com José e tudo o que fazia prosperava."},
+  {"ref": "Romanos 8:28", "t": "30:28", "uso": "Todas as coisas cooperam para o bem dos que amam a Deus."},
+  {"ref": "Salmos 42:5", "t": "31:46", "uso": "Esperar em Deus quando a alma está abatida."},
+  {"ref": "1 Coríntios 2:9", "t": "22:33", "uso": "Os olhos não viram o que Deus preparou."},
+  {"ref": "Gênesis 42:6-8", "t": "41:12", "uso": "José governador reconhece os irmãos, que não o reconhecem."}
+ ],
+ "achados": [
+  {"t": "05:26", "ref": "Gênesis 37:3", "observacao": "Segundo ele, no texto original a túnica de José era talar, de mangas compridas, enquanto as dos irmãos iam até o cotovelo. A diferença não era só a cor.", "conclusao": "A túnica ocupava mais espaço e por isso incomodou: tudo que ocupa mais espaço incomoda."},
+  {"t": "09:21", "ref": "Gênesis 37:4", "observacao": "Os irmãos não conseguiam falar com José pacificamente, e mesmo nesse ambiente José sonha.", "conclusao": "Deus não depende de cenário perfeito: a crise pode ser o momento do maior sonho da vida."},
+  {"t": "10:41", "ref": "Gênesis 37:19", "observacao": "Os irmãos o chamam de sonhador mor, que ele lê como especialista, o maior dos sonhadores.", "conclusao": "O problema é quando o sonho ultrapassa a expectativa que as pessoas criaram sobre a posição de quem sonha."},
+  {"t": "14:37", "ref": "Gênesis 37:3", "observacao": "No verso 3 José ganha a túnica e no verso 5 conta o sonho, e os irmãos ligam um ao outro.", "conclusao": "O pai pode dar a túnica, mas o sonho quem dá é Deus. Arrancaram e mancharam a túnica, mas não o sonho."},
+  {"t": "19:55", "ref": "Gênesis 37:6-8", "observacao": "José só relata o sonho, mas os irmãos o interpretam como uma indireta sobre a cadeira de Jacó.", "conclusao": "Quem não sonha tenta interpretar o sonho de sonhador e medir aonde ele vai chegar, por isso é preciso escolher para quem contar."},
+  {"t": "21:14", "ref": null, "observacao": "Os irmãos pensavam que o sonho apontava para a cadeira do pai. A cadeira reservada por Deus a José era a de governador.", "conclusao": "Deus tinha um plano ainda maior do que o que os outros imaginavam."},
+  {"t": "35:53", "ref": "Gênesis 39:2-3", "observacao": "Segundo ele, as coisas não prosperavam enquanto José estava com a família, mas no Egito tudo o que tocava prosperava.", "conclusao": "Não era José que não merecia a cadeira ou a porta: a porta é que era pequena para o seu potencial."},
+  {"t": "43:52", "ref": "Gênesis 42:8", "observacao": "José conheceu os irmãos, mas eles não o conheceram.", "conclusao": "Quem vive para matar o sonho dos outros não muda, e quem sonha evolui até ficar irreconhecível."}
+ ],
+ "frases": [
+  {"t": "00:02", "texto": "Eu aprendi que um homem não morre quando o coração dele para de bater, mas quando ele deixa de sonhar.", "destaque": false},
+  {"t": "01:21", "texto": "O lugar mais perigoso para se estar é no lugar aonde os seus sonhos já se tornaram realidade e os seus objetivos foram alcançados.", "destaque": false},
+  {"t": "06:44", "texto": "Primeira verdade, é impossível crescer sem incomodar.", "destaque": true},
+  {"t": "06:44", "texto": "Se você não tá preparado para lidar com oposição, você não tá preparado para crescer.", "destaque": false},
+  {"t": "09:21", "texto": "Deus pode dar os maiores sonhos da sua vida nos piores momentos.", "destaque": false},
+  {"t": "14:37", "texto": "O pai pode dar túnica, mas o sonho quem dá é Deus.", "destaque": true},
+  {"t": "17:12", "texto": "O que o homem te dá, o homem pode arrancar. O que o homem te dá, o homem pode rasgar.", "destaque": true},
+  {"t": "19:55", "texto": "É que quem não sonha tá tentando interpretar sonho de sonhador.", "destaque": false},
+  {"t": "21:14", "texto": "Deus vai fazer mais do que você tá imaginando.", "destaque": false},
+  {"t": "25:11", "texto": "Aquilo que eles usaram para afastar José do sonho o levou para mais perto.", "destaque": true},
+  {"t": "27:51", "texto": "Eu não perdi o controle não.", "destaque": true},
+  {"t": "34:35", "texto": "Pare de lutar por coisas que não combinam com o teu propósito.", "destaque": false},
+  {"t": "35:53", "texto": "Não é você que não merecia aquela porta. É aquela porta que não era compatível com o teu potencial.", "destaque": false},
+  {"t": "43:52", "texto": "Porque quem vive para matar sonho dos outros não muda.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "08:03", "tipo": "analogia", "titulo": "Ninguém fala mal de quem não faz nada", "resumo": "Diz que nunca viu alguém falar mal de quem não produz nada. Por isso, quem incomoda os outros o tempo todo está crescendo."},
+  {"t": "43:52", "tipo": "analogia", "titulo": "Pessoas que não mudam", "resumo": "Com os anos, algumas pessoas mantêm o mesmo discurso e a mesma mente, enquanto quem sonha em poucos meses parece outra pessoa."}
+ ],
+ "aplicacoes": [
+  "Fazer manutenção da habilidade de sonhar para a vida não perder o sentido.",
+  "Preparar-se emocional e espiritualmente para a oposição, porque crescer incomoda.",
+  "Escolher bem para quem contar o sonho que Deus deu.",
+  "Apoiar o futuro no que Deus dá, não no que o homem dá e pode tirar.",
+  "Parar de lutar por portas, lugares e relações que não combinam com o propósito."
+ ],
+ "apelo": {"t": "45:09", "tipo": "ministracao", "resumo": "Termina afirmando que o que Deus vai fazer será tão grande que até os mais próximos não vão reconhecer a pessoa, e o vídeo fecha em louvor."},
+ "cuidados": [
+  {"t": "05:26", "tipo": "original", "nota": "Afirma que no texto original a túnica é talar, de mangas compridas, e que as túnicas comuns iam até o cotovelo. Conferir no hebraico antes de citar."},
+  {"t": "10:41", "tipo": "original", "nota": "Lê sonhador mor como especialista no que faz. Conferir o sentido da expressão no original antes de citar."},
+  {"t": "35:53", "tipo": "doutrina", "nota": "Diz que as coisas prosperavam no Egito e não com a família, e conclui que há quem insista em geografias erradas. É leitura dele do texto."},
+  {"t": "29:11", "tipo": "legenda", "nota": "Entre 27:51 e 30:28 a fala se mistura com música e a lista de nomes não é confiável. Conferir no vídeo."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trocas de voz com os pastores, perguntas e respostas repetidas em eco, e trechos de louvor misturados à fala."}
+}

@@ -1,0 +1,93 @@
+{
+ "video_id": "rFSX6Bz4vWw",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "31:25",
+ "fora_do_ensino": [
+  {"ini": "31:25", "fim": "36:51", "tipo": "apelo"},
+  {"ini": "36:51", "fim": "39:30", "tipo": "oracao"},
+  {"ini": "39:30", "fim": "40:48", "tipo": "aviso"}
+ ],
+ "texto_base": ["Êxodo 25:8"],
+ "tese": "O deserto é passagem e a provisão não é destino: quem quer entrar na presença de Deus decide dar as costas ao passado e decidir pelo que Deus revelou, não pelo que sente.",
+ "resumo": "Ele recapitula o milagre em processo e a nuvem que protegeu o povo, e lê Êxodo 25:8: o tabernáculo é revelação, e a revelação supera o desenho que a pessoa faz. A tenda tinha de ser móvel porque o deserto era passagem: um endereço fixo diria que o fim do povo era o deserto. Nada faltava ali, mas a provisão não é destino. Mostra as tribos em volta do tabernáculo, com acesso igual para todos, e a porta voltada ao oriente, que fazia o israelita virar as costas ao Egito. Com Filipenses 3:13, diz que só entra na presença quem deixa o passado e decide pelo que Deus revelou, não pelo que sente. Termina chamando quem está afastado a subir para orar.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "Recapitulação", "ideia": "Retoma o mar que não abriu de uma vez, o milagre em processo e as rodas tiradas dos carros de Faraó: Deus sabe atrasar os inimigos."},
+  {"t": "02:35", "titulo": "Êxodo 25:8 e a revelação", "ideia": "Lê que Deus mandou fazer um santuário para habitar no meio do povo. O tabernáculo não é projeto arquitetônico, é revelação, e pautar a vida na revelação vale mais que pautá-la no próprio desenho."},
+  {"t": "05:10", "titulo": "Isaías 55:8-9", "ideia": "Os pensamentos de Deus são mais altos: por melhor que seja o que a pessoa planejou, não se compara com o que Deus quer que ela viva."},
+  {"t": "09:13", "titulo": "Uma tenda móvel", "ideia": "Sem GPS no deserto, a nuvem parava e o povo levantava o tabernáculo, e quando se movia o povo tirava as estacas. Deus exigiu a tenda móvel."},
+  {"t": "11:51", "titulo": "O deserto não é destino", "ideia": "Uma tenda fixa diria que o último endereço do povo era o deserto. Ser móvel era dizer que havia terra prometida, esperança e o melhor de Deus."},
+  {"t": "14:27", "titulo": "Nada faltava", "ideia": "No deserto havia maná, água da rocha, a nuvem contra o sol e o fogo contra o frio. O fato de não faltar nada não significa que seja destino."},
+  {"t": "18:17", "titulo": "Provisão sem apego", "ideia": "Agradecer a provisão, mas não se prender a ela: este mundo é lugar de passagem e a terra prometida é outra."},
+  {"t": "20:54", "titulo": "As tribos em volta da tenda", "ideia": "As doze tribos eram separadas em quatro grupos de três e o tabernáculo era erguido no meio delas, de modo que o acesso fosse igual para todos."},
+  {"t": "23:30", "titulo": "A porta oriental", "ideia": "Em Êxodo 27:13 a porta fica no oriente. O israelita que entrava dava as costas à direção do Egito e do sol, que lembrava o que aprendeu lá."},
+  {"t": "26:08", "titulo": "Dar as costas ao passado", "ideia": "Ninguém entra na presença de Deus sem decidir dar as costas ao passado. Com Filipenses 3:13, é preciso esquecer o que fica para trás."},
+  {"t": "28:45", "titulo": "O que se sente e o que se sabe", "ideia": "O sentimento é instável e o que Deus revelou é permanente. O problema é tomar decisões permanentes por sentimentos temporários."},
+  {"t": "30:07", "titulo": "O eterno e o momentâneo", "ideia": "O diabo ataca onde a pessoa é mais vulnerável. O prazer é momentâneo e não preenche, e Deus convida a pessoa a abraçar o que é eterno."}
+ ],
+ "temas": ["destino-e-direcao", "palavra-e-revelacao", "tabernaculo-e-tipologia", "presenca-e-intimidade", "mente-e-coracao"],
+ "situacoes": [
+  {"id": "sem-direcao", "t": "03:52", "nota": "O desenho que a pessoa fez para o futuro, por melhor que seja, não se compara ao que Deus quer que ela viva."},
+  {"id": "bom-momento", "t": "18:17", "nota": "Agradecer a provisão, mas não se prender a ela nem esquecer que o destino não é o deserto."},
+  {"id": "fim-de-ciclo", "t": "26:08", "nota": "O Egito pode existir atrás, mas não pode continuar diante dos olhos: é preciso decidir dar as costas ao passado."},
+  {"id": "decisao", "t": "28:45", "nota": "Não tomar decisões permanentes em cima de sentimentos temporários, mas pelo que Deus revelou."},
+  {"id": "tentacao", "t": "30:07", "nota": "O diabo ataca na área mais vulnerável, e o prazer é momentâneo e não preenche."},
+  {"id": "afastado", "t": "32:44", "nota": "Quem crê em Deus mas está afastado do que ele tem é convidado a subir para orar."}
+ ],
+ "personagens": ["Moisés", "Faraó"],
+ "passagens": [
+  {"ref": "Êxodo 14:21", "t": "00:01", "uso": "Recapitula o vento oriental: o mar não abriu de uma vez."},
+  {"ref": "Êxodo 14:25", "t": "01:18", "uso": "Recapitula as rodas tiradas dos carros de Faraó."},
+  {"ref": "Salmos 20:7", "t": "02:35", "uso": "Uns confiam em carros, mas nós no nome do Senhor."},
+  {"ref": "Êxodo 25:8", "t": "02:35", "uso": "Texto-base: um santuário para Deus habitar no meio do povo."},
+  {"ref": "Isaías 55:8-9", "t": "05:10", "uso": "Os pensamentos e caminhos de Deus são mais altos que os da pessoa."},
+  {"ref": "Números 2", "t": "20:54", "uso": "As doze tribos em quatro grupos de três ao redor do tabernáculo."},
+  {"ref": "Mateus 18:20", "t": "23:30", "uso": "Onde dois ou mais estiverem reunidos, Jesus está no meio."},
+  {"ref": "Êxodo 27:13", "t": "23:30", "uso": "A largura do pátio e a porta do lado oriental."},
+  {"ref": "Filipenses 3:13", "t": "27:27", "uso": "Esquecer o que fica para trás e avançar."}
+ ],
+ "achados": [
+  {"t": "05:10", "ref": "Isaías 55:8-9", "observacao": "Os pensamentos de Deus não são os da pessoa e os caminhos dele são mais altos como os céus são mais altos que a terra.", "conclusao": "Por melhor que seja o que a pessoa planejou para o futuro, não se compara com o que Deus quer que ela viva."},
+  {"t": "10:34", "ref": null, "observacao": "Quando a nuvem parava, era o sinal de levantar o tabernáculo; quando voltava a se mover, o povo tirava as estacas e continuava a caminhada.", "conclusao": "O tabernáculo era móvel porque Deus conduzia o povo, que não tinha como achar sozinho a direção no deserto."},
+  {"t": "11:51", "ref": "Êxodo 25:8", "observacao": "Deus pediu uma tenda móvel e não um tabernáculo fixo no deserto.", "conclusao": "Um tabernáculo fixo diria que o último endereço do povo era o deserto. Móvel, diz que há terra prometida, esperança e o melhor de Deus."},
+  {"t": "17:01", "ref": null, "observacao": "No deserto não faltava nada: maná, água da rocha, a nuvem como proteção contra o sol e a coluna de fogo contra o frio.", "conclusao": "O fato de não faltar nada não significa que seja destino. Há provisão no lugar de passagem, mas ela não é para levar pelo resto da vida."},
+  {"t": "22:13", "ref": "Números 2", "observacao": "As doze tribos eram separadas em quatro grupos de três e o tabernáculo era levantado no meio delas.", "conclusao": "O acesso é igual para todos: na presença de Deus não tem camarote nem carteirinha."},
+  {"t": "24:48", "ref": "Êxodo 27:13", "observacao": "A porta do tabernáculo ficava virada para o oriente, então quem entrava dava as costas para o lado do nascer do sol, que ele associa ao Egito e ao deus Rá.", "conclusao": "Ninguém entra na presença de Deus sem antes decidir dar as costas ao passado."},
+  {"t": "27:27", "ref": "Filipenses 3:13", "observacao": "Paulo diz que faz uma coisa: esquece as coisas que ficam atrás e avança para as que estão adiante.", "conclusao": "É impossível acessar o que Deus tem sem esquecer as coisas que para trás ficam."}
+ ],
+ "frases": [
+  {"t": "02:35", "texto": "Mas quem peleja a tua guerra nunca perdeu uma batalha.", "destaque": false},
+  {"t": "03:52", "texto": "Por melhor que seja, o desenho que você fez pro teu futuro, ele não se compara com aquilo que Deus quer que você viva.", "destaque": false},
+  {"t": "05:10", "texto": "Toda obra de Deus começa quando um homem decide parar de inventar para começar a obedecer.", "destaque": false},
+  {"t": "11:51", "texto": "Moisés, o tabernáculo não pode ser fixo porque eu tenho uma terra prometida para você.", "destaque": true},
+  {"t": "13:08", "texto": "O deserto não é o teu último endereço. O deserto é só uma passagem.", "destaque": false},
+  {"t": "19:35", "texto": "Existe uma terra prometida para você.", "destaque": false},
+  {"t": "22:13", "texto": "Na presença de Deus não tem camarote.", "destaque": true},
+  {"t": "22:13", "texto": "Você pode ser milionário lá fora, você pode ser famoso lá fora, você pode ser importante lá fora, mas quando chega diante da presença de Deus, todos somos iguais.", "destaque": false},
+  {"t": "26:08", "texto": "Ninguém entra na presença de Deus sem antes decidir dar as costas ao passado.", "destaque": true},
+  {"t": "26:08", "texto": "O Egito pode até continuar existindo atrás de você, mas ele não pode continuar existindo diante dos teus olhos.", "destaque": false},
+  {"t": "27:27", "texto": "É impossível você acessar o que Deus tem se você não deixar, se você não se esquecer as coisas que para trás ficam.", "destaque": false},
+  {"t": "28:45", "texto": "O que você sente é instável, o que você sabe é permanente.", "destaque": true},
+  {"t": "28:45", "texto": "Esse é o problema de uma pessoa que toma decisões permanentes em cima de sentimentos temporários, que ela não calcula o resultado.", "destaque": false},
+  {"t": "30:07", "texto": "O diabo nunca vai te oferecer algo que ele não sabe ou que ele percebeu que não enche os teus olhos.", "destaque": false},
+  {"t": "31:25", "texto": "Deus te convida para te dar o que é eterno e não momentâneo.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "09:13", "tipo": "analogia", "titulo": "GPS no deserto", "resumo": "Pergunta se havia GPS, Waze ou Google Maps no deserto: o povo sabia a direção porque a nuvem parava e se movia."},
+  {"t": "24:48", "tipo": "analogia", "titulo": "O Egito de hoje", "resumo": "Traduz o Egito para o presente: balada, drogas e madrugada virada. É isso que o israelita lembrava ao olhar para o leste, e é o que a pessoa precisa deixar para trás."},
+  {"t": "28:45", "tipo": "humor", "titulo": "Acordar sentindo que não sabe dirigir", "resumo": "Pergunta se alguém já acordou sentindo que não sabia dirigir, para mostrar que o sentimento muda a cada dia e o que se sabe não muda."}
+ ],
+ "aplicacoes": [
+  "Agradecer a provisão do deserto sem se prender a ela, lembrando que o destino é outro.",
+  "Pautar a vida na revelação de Deus e não no desenho que a própria pessoa fez para o futuro.",
+  "Dar as costas ao passado antes de entrar na presença de Deus.",
+  "Decidir pelo que Deus revelou e não pelo que se sente no dia."
+ ],
+ "apelo": {"t": "31:25", "tipo": "reconciliacao", "resumo": "Chama de pé quem crê em Deus mas está afastado ou não vive o propósito e o convida a subir para orar. Muitas pessoas vêm à frente, há oração de entrega a Jesus e o anúncio de mais de 120 vidas na transmissão."},
+ "cuidados": [
+  {"t": "15:45", "tipo": "fato", "nota": "Diz que a roupa do povo crescia conforme o corpo no deserto. O texto bíblico não diz isso; é leitura dele."},
+  {"t": "24:48", "tipo": "fato", "nota": "Afirma que o Egito ficava ao leste e que o nascer do sol lembrava o Egito. Geograficamente o Egito fica a oeste de Israel; conferir antes de repetir."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Entre 03:52 e 22:13 as falas vêm repetidas em eco por outra voz e há canto misturado à fala."}
+}

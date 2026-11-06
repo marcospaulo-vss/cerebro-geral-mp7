@@ -1,0 +1,91 @@
+{
+ "video_id": "dcyescu497o",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:02",
+ "fim_ensino": "38:32",
+ "fora_do_ensino": [
+  {"ini": "18:36", "fim": "19:55", "tipo": "louvor"},
+  {"ini": "21:16", "fim": "26:42", "tipo": "louvor"},
+  {"ini": "38:32", "fim": "45:06", "tipo": "apelo"},
+  {"ini": "45:06", "fim": "46:27", "tipo": "oracao"},
+  {"ini": "46:27", "fim": "47:46", "tipo": "aviso"}
+ ],
+ "texto_base": ["Lucas 5:1-8"],
+ "tese": "Jesus escolhe pelo que a graça vai fazer e não pelo que a pessoa é hoje: entrou no barco de um homem inconstante, sabendo que ele negaria e afundaria, e estendeu a mão exatamente onde ele afundou.",
+ "resumo": "Ele abre dizendo que informação se aprende na escola e revelação só Deus dá, e recapitula João 21:25 para chegar a Lucas 5. Lê o chamado de Pedro e nota que Jesus entrou no barco dele, e não o contrário, escolhendo um homem inconstante. Depois da pesca, Pedro apresenta o pecado e Jesus apresenta o propósito: a escolha vem da graça, e Jesus já sabia que Pedro negaria e afundaria. Passa a Mateus 14, onde Jesus convida Pedro a andar sobre as águas conhecendo o limite dele e estende a mão no ponto em que ele afunda. Fecha com a glória da segunda casa e abre o apelo à restauração.",
+ "movimentos": [
+  {"t": "00:02", "titulo": "Informação e revelação", "ideia": "Ele diz conhecer a Bíblia de capa a capa, mas que trazer informação é uma coisa e trazer revelação é outra. Orou no carro pedindo uma palavra e diz que Deus a colocou no coração."},
+  {"t": "02:40", "titulo": "Os milagres de Jesus", "ideia": "Com João 21:25, lembra que Jesus fez muito mais do que foi registrado. Nos quatro evangelhos há 35 milagres, contados por autores com perspectivas diferentes. Lucas 5 mostra Jesus vencendo a natureza e a escassez."},
+  {"t": "06:35", "titulo": "O barco de Pedro", "ideia": "Lê Lucas 5:1-3. Pedro pescou a noite toda e nada pegou. Ele nota que há duas leituras para as redes lavadas: desistência ou preparo para outro dia. Jesus entra no barco de Pedro."},
+  {"t": "10:29", "titulo": "Jesus escolheu um homem problemático", "ideia": "Quem escolhe é Jesus, e escolhe um homem instável. Uma resposta da equipe vira o fio: Deus não abre o livro das nossas incapacidades e capacita pelo propósito que depositou."},
+  {"t": "13:12", "titulo": "O pecado e o propósito", "ideia": "Em Lucas 5:8 o milagre constrange Pedro, que se apresenta como pecador. Jesus não concorda nem discute: apresenta o propósito de pescador de homens."},
+  {"t": "15:55", "titulo": "Foi Jesus que escolheu", "ideia": "Quem acha que escolheu ser crente só aceitou uma escolha divina. Jesus sabia que Pedro o negaria e afundaria e escolheu mesmo assim. As pessoas querem questionar a escolha de Deus, e ele relembra a própria."},
+  {"t": "19:55", "titulo": "Para quem se sente incapaz", "ideia": "Diz que veio pregar para quem se sente fraco e incapaz. O momento de cada um não determina onde Jesus pode levar, e Deus conhecia a fraqueza e escolheu mesmo assim."},
+  {"t": "27:59", "titulo": "Jesus convida quem vai afundar", "ideia": "Em Mateus 14:30 Pedro sente o vento, tem medo e clama. Quem o convidou a andar sobre as águas já conhecia o limite dele."},
+  {"t": "31:53", "titulo": "A mão estendida", "ideia": "O texto diz que Jesus estendeu a mão, sem correr. Não precisou correr porque estava exatamente onde Pedro afundou, e a fraqueza de ninguém pega Deus de surpresa."},
+  {"t": "35:54", "titulo": "Na ida e na volta", "ideia": "Na leitura dele, Pedro voltou ao barco andando sobre as águas com Jesus. Quem o viu afundar achou que nunca mais se levantaria, mas a glória da segunda casa será maior que a primeira. Fala a quem já viveu pela fé e hoje não crê mais."}
+ ],
+ "temas": ["identidade-e-escolha", "proposito-e-chamado", "amor-e-graca", "perdao-e-restauracao", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "19:55", "nota": "Quem se sente incapaz e fraco ouve que Deus não errou quando o escolheu e já conhecia a fraqueza."},
+  {"id": "culpa", "t": "13:12", "nota": "Quando a pessoa apresenta o pecado, Jesus apresenta o propósito dela."},
+  {"id": "afastado", "t": "37:12", "nota": "Quem já viveu pela fé e hoje parece não crer mais: chegou o dia da restauração."},
+  {"id": "errei", "t": "37:12", "nota": "Deus acredita que a pessoa pode dar a volta por cima."},
+  {"id": "comecando", "t": "41:11", "nota": "Quem espera ficar pronto não vai ficar: é Jesus quem chama, apesar da circunstância."}
+ ],
+ "personagens": ["Pedro", "Jesus", "Lucas"],
+ "passagens": [
+  {"ref": "João 21:25", "t": "02:40", "uso": "Jesus fez muito mais milagres do que os livros poderiam conter."},
+  {"ref": "Lucas 5:1-3", "t": "06:35", "uso": "Texto-base: Jesus junto ao lago entra no barco de Simão."},
+  {"ref": "Lucas 5:3", "t": "09:14", "uso": "Jesus escolheu o barco e o homem, e não o contrário."},
+  {"ref": "Lucas 5:8", "t": "13:12", "uso": "Pedro se prostra e se declara pecador diante do milagre."},
+  {"ref": "Lucas 5:10", "t": "14:32", "uso": "Jesus responde ao pecado de Pedro com o chamado a pescador de homens."},
+  {"ref": "João 15:16", "t": "15:55", "uso": "Não fostes vós que me escolhestes, mas eu a vós."},
+  {"ref": "2 Coríntios 12:9", "t": "19:55", "uso": "A graça basta e o poder se aperfeiçoa na fraqueza."},
+  {"ref": "Mateus 14:30", "t": "27:59", "uso": "Pedro sente o vento, tem medo e clama: Senhor, salva-me."},
+  {"ref": "Mateus 14:31", "t": "31:53", "uso": "Jesus estende a mão e segura Pedro que afunda."},
+  {"ref": "Efésios 3:20", "t": "42:27", "uso": "Jesus pode fazer infinitamente mais do que a pessoa pede."}
+ ],
+ "achados": [
+  {"t": "07:54", "ref": "Lucas 5:2", "observacao": "Os pescadores estavam lavando as redes. Ele nota que já viu gente pregar que Pedro tinha desistido, mas que pescador não pesca com rede suja.", "conclusao": "A cena admite duas leituras: desistência ou preparo para outro dia. Para ele, tudo depende da perspectiva."},
+  {"t": "10:29", "ref": "Lucas 5:3", "observacao": "Entre os dois barcos, Jesus entra no de Simão. Não foi Pedro quem escolheu Jesus para entrar no barco dele.", "conclusao": "A escolha parte de Jesus, e ele a faz sobre um homem inconstante."},
+  {"t": "13:12", "ref": "Lucas 5:8", "observacao": "Diante do milagre, Pedro não comemora a pesca: constrange-se e diz que é um homem pecador.", "conclusao": "Pedro apresenta o pecado, Jesus apresenta o propósito. Ele não escolhe pelo que a pessoa é, mas pelo que a graça vai fazer dela."},
+  {"t": "15:55", "ref": "João 15:16", "observacao": "Jesus diz que não foram os discípulos que o escolheram. Ele já sabia que Pedro o negaria e afundaria.", "conclusao": "Quem pensa que escolheu ser crente apenas aceitou uma escolha divina feita sabendo de tudo."},
+  {"t": "29:15", "ref": "Mateus 14:29-30", "observacao": "Quem convida Pedro a caminhar sobre as águas é Jesus, que sabia que Pedro temeria o vento.", "conclusao": "Jesus convida alguém que sabe que vai afundar, porque conhece o limite dele."},
+  {"t": "33:12", "ref": "Mateus 14:31", "observacao": "O texto diz que Jesus estendeu a mão e não que correu para salvar Pedro.", "conclusao": "Jesus não precisou correr porque estava exatamente onde Pedro afundou: a fraqueza de Pedro não o pegou de surpresa."},
+  {"t": "35:54", "ref": "Mateus 14:31-32", "observacao": "Na leitura dele, Pedro voltou ao barco com Jesus andando sobre as águas, então andou na ida e na volta.", "conclusao": "Mesmo depois de afundar, Pedro caminha de novo: a glória da segunda casa será maior do que a primeira."}
+ ],
+ "frases": [
+  {"t": "00:02", "texto": "Informação é uma coisa, você consegue na escola. Revelação só Deus te dá.", "destaque": false},
+  {"t": "13:12", "texto": "Pedro apresenta o pecado dele. Jesus apresenta o propósito de Pedro.", "destaque": false},
+  {"t": "14:32", "texto": "Eu não te escolhi pelo que você é. Eu te escolhi pelo que a minha graça vai fazer você se tornar.", "destaque": false},
+  {"t": "15:55", "texto": "Mas na verdade você só aceitou uma escolha divina.", "destaque": false},
+  {"t": "19:55", "texto": "O seu momento não determina onde Deus pode te levar, onde ele quer te colocar e o ministério que ele tem na tua vida.", "destaque": true},
+  {"t": "19:55", "texto": "Deus não errou quando te escolheu.", "destaque": false},
+  {"t": "29:15", "texto": "Jesus convida um cara que vai afundar.", "destaque": false},
+  {"t": "33:12", "texto": "Porque Jesus estava exatamente aonde Pedro afundou.", "destaque": false},
+  {"t": "34:32", "texto": "Quando Deus te escolheu, ele já conhecia as suas virtudes e as suas fraquezas e mesmo assim te amou.", "destaque": false},
+  {"t": "37:12", "texto": "A glória da segunda casa vai ser maior do que a primeira.", "destaque": true},
+  {"t": "37:12", "texto": "Deus acredita que você pode dar a volta por cima.", "destaque": false},
+  {"t": "39:54", "texto": "Eu não tô te apresentando uma religião. Eu não tô te apresentando um dogma. Eu tô te apresentando um Deus que te ama muito.", "destaque": false},
+  {"t": "41:11", "texto": "Você precisa colocar na sua mente que independente da circunstância, independente da tempestade, é Jesus que está te chamando para viver extraordinário.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "17:17", "tipo": "testemunho", "titulo": "Eu não escolhi ser pregador", "resumo": "Diz que não escolheu ser pregador nem crente, que Deus o escolheu, e que às vezes pergunta a Deus como ele o escolheu, já que as pessoas têm expectativa alta."},
+  {"t": "17:17", "tipo": "analogia", "titulo": "Quem questiona a escolha de Deus", "resumo": "Imita quem desconfia de alguém que Deus escolheu, lembrando o passado da pessoa, e diz que as pessoas querem questionar a escolha de Deus."}
+ ],
+ "aplicacoes": [
+  "Parar de medir o próprio valor pela fraqueza de hoje, porque Deus escolhe pelo propósito que a graça vai realizar.",
+  "Lembrar que a escolha partiu de Jesus, que já conhecia o limite de cada um quando chamou.",
+  "Aceitar a mão estendida no ponto em que afundou e voltar ao propósito.",
+  "Responder ao chamado sem esperar ficar pronto."
+ ],
+ "apelo": {"t": "38:32", "tipo": "restauracao", "resumo": "Chama ao altar quem está afastado, quem quer entregar a vida e a família e quem está ali pela primeira vez, pedindo para toda a igreja fechar os olhos. Anuncia mais de 160 decisões na transmissão online, e um pastor da equipe ora pelos que vieram."},
+ "cuidados": [
+  {"t": "03:58", "tipo": "fato", "nota": "Diz que os quatro evangelhos registram 35 milagres e que Lucas nunca caminhou com Jesus. A contagem de milagres varia conforme o critério."},
+  {"t": "17:17", "tipo": "legenda", "nota": "O trecho em que imita quem questiona a escolha de Deus mistura canto e fala, e não dá para recuperar com certeza o que ele diz."},
+  {"t": "35:54", "tipo": "doutrina", "nota": "A volta de Pedro ao barco caminhando sobre as águas é leitura dele. Mateus 14 não afirma que Pedro andou de novo."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor se mistura à fala, as respostas da equipe vêm coladas e a legenda troca nomes e palavras."}
+}

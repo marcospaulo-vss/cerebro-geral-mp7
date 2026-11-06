@@ -5,73 +5,296 @@
  "inicio_ensino": "00:00",
  "fim_ensino": "28:31",
  "fora_do_ensino": [
-  {"ini": "14:32", "fim": "17:14", "tipo": "louvor"},
-  {"ini": "22:29", "fim": "24:39", "tipo": "louvor"},
-  {"ini": "28:31", "fim": "29:51", "tipo": "louvor"}
+  {
+   "ini": "14:32",
+   "fim": "17:14",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "22:29",
+   "fim": "24:39",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "28:31",
+   "fim": "28:31",
+   "tipo": "louvor"
+  }
  ],
- "texto_base": ["Gênesis 2:16-17", "Isaías 14:12-14"],
+ "texto_base": [
+  "Gênesis 2:16-17",
+  "Isaías 14:12-14"
+ ],
  "tese": "A pessoa não é um erro: o sonho de Lúcifer era ser semelhante ao Altíssimo, e Deus deu ao homem a sua imagem, por isso a identidade vem do que Deus disse e não de um padrão do mundo.",
  "resumo": "Ele abre dizendo que ninguém é erro nem acaso e volta a Gênesis 2: Deus fez o jardim para o homem desfrutar, e desfrutar é um dom. Mostra a única árvore proibida, a queda e o motivo de Deus lançar o homem fora, para que não vivesse eternamente caído. Com Apocalipse 2:7 conclui que o Éden nunca foi daqui. Em Ezequiel 28 e Isaías 14 apresenta Lúcifer, que habitou o Éden antes de Adão e quis ser semelhante ao Altíssimo. O que Deus negou a ele deu ao homem: a sua imagem. Daí vem a raiva do diabo e a identidade da pessoa. No meio passa pela música e fecha com as digitais de Deus: ninguém tem a mesma.",
  "movimentos": [
-  {"t": "00:00", "titulo": "Você não é um erro", "ideia": "Abre afirmando que a pessoa não é acidente, nem acaso, nem evolução de um macaco, e sim a coroa da criação de Deus."},
-  {"t": "01:18", "titulo": "O jardim é para desfrutar", "ideia": "Em Gênesis 2:16, Deus ordena que Adão coma livremente. A alegria não vem do que se tem, mas do que se aprende a desfrutar, e o desfrute é um dom."},
-  {"t": "02:35", "titulo": "A árvore restrita", "ideia": "Só uma árvore foi restringida, a do conhecimento. Adão cai quando quer conhecer mais do que Deus estabeleceu."},
-  {"t": "03:52", "titulo": "Por que lançou o homem fora", "ideia": "Em Gênesis 3:22, Deus impede o acesso à árvore da vida para o homem não viver eternamente caído. O homem não foi feito para morrer."},
-  {"t": "06:31", "titulo": "O Éden nunca foi daqui", "ideia": "Apocalipse 2:7 põe a árvore da vida no paraíso de Deus. Deus conectou o jardim físico a um ambiente espiritual para se relacionar com o homem."},
-  {"t": "07:50", "titulo": "Lúcifer no Éden", "ideia": "Em Ezequiel 28:13, lido como profecia de duplo sentido, Lúcifer esteve no Éden antes de Adão, com pedras preciosas, tambores e pífaros."},
-  {"t": "10:35", "titulo": "A música tem frequência", "ideia": "Diz que Deus pôs música em Lúcifer e que o diabo corrompe uma nação pela letra. Tudo que se canta se manifesta, e o ponto é o que se quer atrair."},
-  {"t": "18:33", "titulo": "O sonho de Lúcifer", "ideia": "Em Isaías 14:12-14, o plano era subir acima das estrelas e ser semelhante ao Altíssimo. Deus responde que isso nunca será e dá ao homem a sua imagem e semelhança."},
-  {"t": "21:12", "titulo": "Identidade, não autoestima", "ideia": "O diabo tem raiva da pessoa porque ela é a cara de Deus. Por isso não depende de padrão estético do mundo: é o que Deus disse que é."},
-  {"t": "24:39", "titulo": "As digitais de Deus", "ideia": "Tudo que Deus criou, criou com palavras, mas o homem ele formou com a própria mão. Por isso ninguém tem a mesma digital, e a Palavra quebra cadeias de inferioridade."}
+  {
+   "t": "00:00",
+   "titulo": "Você não é um erro",
+   "ideia": "Abre afirmando que a pessoa não é acidente, nem acaso, nem evolução de um macaco, e sim a coroa da criação de Deus."
+  },
+  {
+   "t": "01:18",
+   "titulo": "O jardim é para desfrutar",
+   "ideia": "Em Gênesis 2:16, Deus ordena que Adão coma livremente. A alegria não vem do que se tem, mas do que se aprende a desfrutar, e o desfrute é um dom."
+  },
+  {
+   "t": "02:35",
+   "titulo": "A árvore restrita",
+   "ideia": "Só uma árvore foi restringida, a do conhecimento. Adão cai quando quer conhecer mais do que Deus estabeleceu."
+  },
+  {
+   "t": "03:52",
+   "titulo": "Por que lançou o homem fora",
+   "ideia": "Em Gênesis 3:22, Deus impede o acesso à árvore da vida para o homem não viver eternamente caído. O homem não foi feito para morrer."
+  },
+  {
+   "t": "06:31",
+   "titulo": "O Éden nunca foi daqui",
+   "ideia": "Apocalipse 2:7 põe a árvore da vida no paraíso de Deus. Deus conectou o jardim físico a um ambiente espiritual para se relacionar com o homem."
+  },
+  {
+   "t": "07:50",
+   "titulo": "Lúcifer no Éden",
+   "ideia": "Em Ezequiel 28:13, lido como profecia de duplo sentido, Lúcifer esteve no Éden antes de Adão, com pedras preciosas, tambores e pífaros."
+  },
+  {
+   "t": "10:35",
+   "titulo": "A música tem frequência",
+   "ideia": "Diz que Deus pôs música em Lúcifer e que o diabo corrompe uma nação pela letra. Tudo que se canta se manifesta, e o ponto é o que se quer atrair."
+  },
+  {
+   "t": "18:33",
+   "titulo": "O sonho de Lúcifer",
+   "ideia": "Em Isaías 14:12-14, o plano era subir acima das estrelas e ser semelhante ao Altíssimo. Deus responde que isso nunca será e dá ao homem a sua imagem e semelhança."
+  },
+  {
+   "t": "21:12",
+   "titulo": "Identidade, não autoestima",
+   "ideia": "O diabo tem raiva da pessoa porque ela é a cara de Deus. Por isso não depende de padrão estético do mundo: é o que Deus disse que é."
+  },
+  {
+   "t": "24:39",
+   "titulo": "As digitais de Deus",
+   "ideia": "Tudo que Deus criou, criou com palavras, mas o homem ele formou com a própria mão. Por isso ninguém tem a mesma digital, e a Palavra quebra cadeias de inferioridade."
+  }
  ],
- "temas": ["identidade-e-escolha", "batalha-espiritual", "amor-e-graca", "adoracao-e-louvor"],
+ "temas": [
+  "identidade-e-escolha",
+  "batalha-espiritual",
+  "amor-e-graca",
+  "adoracao-e-louvor"
+ ],
  "situacoes": [
-  {"id": "sem-valor", "t": "21:12", "nota": "Pare de chorar pelos cantos: a pessoa é a cara de Deus, preciosa, e não é um erro."},
-  {"id": "comparacao", "t": "21:12", "nota": "A identidade não depende de um padrão mundial nem de uma forma estética que o homem fez."}
+  {
+   "id": "sem-valor",
+   "t": "21:12",
+   "nota": "Pare de chorar pelos cantos: a pessoa é a cara de Deus, preciosa, e não é um erro."
+  },
+  {
+   "id": "comparacao",
+   "t": "21:12",
+   "nota": "A identidade não depende de um padrão mundial nem de uma forma estética que o homem fez."
+  }
  ],
- "personagens": ["Adão", "Lúcifer", "Rei de Tiro"],
+ "personagens": [
+  "Adão",
+  "Lúcifer",
+  "Rei de Tiro"
+ ],
  "passagens": [
-  {"ref": "Gênesis 2:8", "t": "00:00", "uso": "Deus planta um jardim no Éden."},
-  {"ref": "Gênesis 2:16-17", "t": "01:18", "uso": "Comer livremente de todas as árvores, menos a do conhecimento."},
-  {"ref": "Gênesis 3:22", "t": "03:52", "uso": "Deus impede o homem de comer da árvore da vida e viver eternamente."},
-  {"ref": "Apocalipse 2:7", "t": "06:31", "uso": "A árvore da vida está no meio do paraíso de Deus."},
-  {"ref": "Ezequiel 28:13", "t": "07:50", "uso": "Estiveste no Éden: profecia de duplo sentido, rei de Tiro e Lúcifer."},
-  {"ref": "Isaías 14:12-14", "t": "18:33", "uso": "O plano de Lúcifer de ser semelhante ao Altíssimo."},
-  {"ref": "Gênesis 1:26", "t": "19:52", "uso": "Deus faz o homem à sua imagem e semelhança."},
-  {"ref": "Gênesis 1:3", "t": "24:39", "uso": "Haja luz: tudo que Deus criou, criou com palavras."},
-  {"ref": "Gênesis 2:7", "t": "25:56", "uso": "Deus forma o homem do pó da terra com a própria mão."}
+  {
+   "ref": "Gênesis 2:8",
+   "t": "00:00",
+   "uso": "Deus planta um jardim no Éden."
+  },
+  {
+   "ref": "Gênesis 2:16-17",
+   "t": "01:18",
+   "uso": "Comer livremente de todas as árvores, menos a do conhecimento."
+  },
+  {
+   "ref": "Gênesis 3:22",
+   "t": "03:52",
+   "uso": "Deus impede o homem de comer da árvore da vida e viver eternamente."
+  },
+  {
+   "ref": "Apocalipse 2:7",
+   "t": "06:31",
+   "uso": "A árvore da vida está no meio do paraíso de Deus."
+  },
+  {
+   "ref": "Ezequiel 28:13",
+   "t": "07:50",
+   "uso": "Estiveste no Éden: profecia de duplo sentido, rei de Tiro e Lúcifer."
+  },
+  {
+   "ref": "Isaías 14:12-14",
+   "t": "18:33",
+   "uso": "O plano de Lúcifer de ser semelhante ao Altíssimo."
+  },
+  {
+   "ref": "Gênesis 1:26",
+   "t": "19:52",
+   "uso": "Deus faz o homem à sua imagem e semelhança."
+  },
+  {
+   "ref": "Gênesis 1:3",
+   "t": "24:39",
+   "uso": "Haja luz: tudo que Deus criou, criou com palavras."
+  },
+  {
+   "ref": "Gênesis 2:7",
+   "t": "25:56",
+   "uso": "Deus forma o homem do pó da terra com a própria mão."
+  }
  ],
  "achados": [
-  {"t": "01:18", "ref": "Gênesis 2:16", "observacao": "Deus ordena que Adão coma livremente de toda árvore do jardim: o jardim não foi feito para o homem só olhar.", "conclusao": "O dom de Deus não é apenas aquisição, é desfrute. Deus quer dar também condições para desfrutar da vida."},
-  {"t": "02:35", "ref": "Gênesis 2:17", "observacao": "Das árvores do jardim, só uma foi restringida: a do conhecimento do bem e do mal.", "conclusao": "Adão cai quando quer conhecer mais do que Deus estabeleceu que ele conhecesse."},
-  {"t": "03:52", "ref": "Gênesis 3:22", "observacao": "Depois da queda, Deus não deixa o homem comer da árvore da vida para não viver eternamente.", "conclusao": "O problema não é o homem viver para sempre, é viver eternamente caído. Até aquilo que Deus priva revela o seu amor."},
-  {"t": "06:31", "ref": "Apocalipse 2:7", "observacao": "A árvore da vida, que em Gênesis estava no Éden, agora está no meio do paraíso de Deus, reservada a quem vencer.", "conclusao": "O Éden nunca foi daqui: Deus ligou o jardim físico a um ambiente espiritual."},
-  {"t": "07:50", "ref": "Ezequiel 28:13", "observacao": "A profecia fala ao rei de Tiro, que nunca esteve no Éden. Por isso ele lê duplo sentido, também dirigido a Lúcifer.", "conclusao": "Lúcifer habitou no Éden antes de Adão."},
-  {"t": "10:35", "ref": "Ezequiel 28:13", "observacao": "Ele lê os tambores e pífaros feitos no dia em que foi criado como sinal de que Deus colocou a música dentro de Lúcifer.", "conclusao": "O diabo sabe o poder da música e corrompe uma nação corrompendo a letra dela."},
-  {"t": "19:52", "ref": "Isaías 14:14", "observacao": "O sonho de Lúcifer era ser semelhante ao Altíssimo, e Deus responde que isso nunca foi nem será.", "conclusao": "O que Deus não deixou Lúcifer ser, deu ao homem: a sua imagem e semelhança. Por isso o diabo tem raiva da pessoa."},
-  {"t": "25:56", "ref": "Gênesis 2:7", "observacao": "Tudo que Deus criou, criou com palavras, mas o homem foi formado do pó da terra com a própria mão.", "conclusao": "O homem carrega as digitais de Deus, e entre mais de 8 bilhões de pessoas ninguém tem a mesma digital."}
+  {
+   "t": "01:18",
+   "ref": "Gênesis 2:16",
+   "observacao": "Deus ordena que Adão coma livremente de toda árvore do jardim: o jardim não foi feito para o homem só olhar.",
+   "conclusao": "O dom de Deus não é apenas aquisição, é desfrute. Deus quer dar também condições para desfrutar da vida."
+  },
+  {
+   "t": "02:35",
+   "ref": "Gênesis 2:17",
+   "observacao": "Das árvores do jardim, só uma foi restringida: a do conhecimento do bem e do mal.",
+   "conclusao": "Adão cai quando quer conhecer mais do que Deus estabeleceu que ele conhecesse."
+  },
+  {
+   "t": "03:52",
+   "ref": "Gênesis 3:22",
+   "observacao": "Depois da queda, Deus não deixa o homem comer da árvore da vida para não viver eternamente.",
+   "conclusao": "O problema não é o homem viver para sempre, é viver eternamente caído. Até aquilo que Deus priva revela o seu amor."
+  },
+  {
+   "t": "06:31",
+   "ref": "Apocalipse 2:7",
+   "observacao": "A árvore da vida, que em Gênesis estava no Éden, agora está no meio do paraíso de Deus, reservada a quem vencer.",
+   "conclusao": "O Éden nunca foi daqui: Deus ligou o jardim físico a um ambiente espiritual."
+  },
+  {
+   "t": "07:50",
+   "ref": "Ezequiel 28:13",
+   "observacao": "A profecia fala ao rei de Tiro, que nunca esteve no Éden. Por isso ele lê duplo sentido, também dirigido a Lúcifer.",
+   "conclusao": "Lúcifer habitou no Éden antes de Adão."
+  },
+  {
+   "t": "10:35",
+   "ref": "Ezequiel 28:13",
+   "observacao": "Ele lê os tambores e pífaros feitos no dia em que foi criado como sinal de que Deus colocou a música dentro de Lúcifer.",
+   "conclusao": "O diabo sabe o poder da música e corrompe uma nação corrompendo a letra dela."
+  },
+  {
+   "t": "19:52",
+   "ref": "Isaías 14:14",
+   "observacao": "O sonho de Lúcifer era ser semelhante ao Altíssimo, e Deus responde que isso nunca foi nem será.",
+   "conclusao": "O que Deus não deixou Lúcifer ser, deu ao homem: a sua imagem e semelhança. Por isso o diabo tem raiva da pessoa."
+  },
+  {
+   "t": "25:56",
+   "ref": "Gênesis 2:7",
+   "observacao": "Tudo que Deus criou, criou com palavras, mas o homem foi formado do pó da terra com a própria mão.",
+   "conclusao": "O homem carrega as digitais de Deus, e entre mais de 8 bilhões de pessoas ninguém tem a mesma digital."
+  }
  ],
  "frases": [
-  {"t": "00:00", "texto": "Você não é um erro, você não é um acidente, você não é obra do acaso, você não é evolução de um macaco, você é a coroa da criação de Deus, então valorize-se.", "destaque": true},
-  {"t": "01:18", "texto": "A alegria não vem daquilo que você tem, a alegria vem daquilo que você aprende a desfrutar.", "destaque": false},
-  {"t": "01:18", "texto": "O desfrute é um dom de Deus.", "destaque": false},
-  {"t": "01:18", "texto": "Deus não quer só te dar dinheiro, Deus quer te dar condições para desfrutar da vida.", "destaque": false},
-  {"t": "03:52", "texto": "O homem não foi feito para morrer.", "destaque": true},
-  {"t": "05:12", "texto": "O problema não tá no homem viver para sempre, o problema tá no homem viver eternamente caído.", "destaque": false},
-  {"t": "05:12", "texto": "Até aquilo que Deus te priva, Deus revela o seu amor.", "destaque": false},
-  {"t": "06:31", "texto": "O Éden nunca foi daqui.", "destaque": false},
-  {"t": "11:51", "texto": "Toda música tem uma frequência.", "destaque": true},
-  {"t": "13:10", "texto": "Tudo que eu canto se manifesta.", "destaque": true},
-  {"t": "13:10", "texto": "Não é sobre se é ou não pecado ouvir música secular. É sobre o que você quer atrair.", "destaque": false},
-  {"t": "19:52", "texto": "O sonho do diabo era ter o que Deus te deu.", "destaque": false},
-  {"t": "21:12", "texto": "Isso não é autoestima, meu amigo. Isso é identidade.", "destaque": false},
-  {"t": "21:12", "texto": "Eu sou aquilo que Deus disse que eu sou e eu não sou um erro.", "destaque": true},
-  {"t": "27:14", "texto": "No meio de mais de 8 bilhões de pessoas, ninguém tem a mesma digital que a sua.", "destaque": false}
+  {
+   "t": "00:00",
+   "texto": "Você não é um erro, você não é um acidente, você não é obra do acaso, você não é evolução de um macaco, você é a coroa da criação de Deus, então valorize-se.",
+   "destaque": true
+  },
+  {
+   "t": "01:18",
+   "texto": "A alegria não vem daquilo que você tem, a alegria vem daquilo que você aprende a desfrutar.",
+   "destaque": false
+  },
+  {
+   "t": "01:18",
+   "texto": "O desfrute é um dom de Deus.",
+   "destaque": false
+  },
+  {
+   "t": "01:18",
+   "texto": "Deus não quer só te dar dinheiro, Deus quer te dar condições para desfrutar da vida.",
+   "destaque": false
+  },
+  {
+   "t": "03:52",
+   "texto": "O homem não foi feito para morrer.",
+   "destaque": true
+  },
+  {
+   "t": "05:12",
+   "texto": "O problema não tá no homem viver para sempre, o problema tá no homem viver eternamente caído.",
+   "destaque": false
+  },
+  {
+   "t": "05:12",
+   "texto": "Até aquilo que Deus te priva, Deus revela o seu amor.",
+   "destaque": false
+  },
+  {
+   "t": "06:31",
+   "texto": "O Éden nunca foi daqui.",
+   "destaque": false
+  },
+  {
+   "t": "11:51",
+   "texto": "Toda música tem uma frequência.",
+   "destaque": true
+  },
+  {
+   "t": "13:10",
+   "texto": "Tudo que eu canto se manifesta.",
+   "destaque": true
+  },
+  {
+   "t": "13:10",
+   "texto": "Não é sobre se é ou não pecado ouvir música secular. É sobre o que você quer atrair.",
+   "destaque": false
+  },
+  {
+   "t": "19:52",
+   "texto": "O sonho do diabo era ter o que Deus te deu.",
+   "destaque": false
+  },
+  {
+   "t": "21:12",
+   "texto": "Isso não é autoestima, meu amigo. Isso é identidade.",
+   "destaque": false
+  },
+  {
+   "t": "21:12",
+   "texto": "Eu sou aquilo que Deus disse que eu sou e eu não sou um erro.",
+   "destaque": true
+  },
+  {
+   "t": "27:14",
+   "texto": "No meio de mais de 8 bilhões de pessoas, ninguém tem a mesma digital que a sua.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "10:35", "tipo": "analogia", "titulo": "O treino com música", "resumo": "Quem treina sem música treina de um jeito, e com a música de que gosta rende mais, porque a música gera dopamina e faz ir além. Usa isso para dizer que a música tem frequência."},
-  {"t": "13:10", "tipo": "ilustracao", "titulo": "A loja chique e a fatura", "resumo": "Diz que a música de fundo das lojas sofisticadas não é despretensiosa: serve para fazer o cliente esquecer a fatura e se empolgar com o crédito."},
-  {"t": "13:10", "tipo": "humor", "titulo": "A música de traição", "resumo": "Brinca que quem ouve música de traição começa a chorar, fica inseguro e liga para o cônjuge, para mostrar que a pessoa atrai o que canta."}
+  {
+   "t": "10:35",
+   "tipo": "analogia",
+   "titulo": "O treino com música",
+   "resumo": "Quem treina sem música treina de um jeito, e com a música de que gosta rende mais, porque a música gera dopamina e faz ir além. Usa isso para dizer que a música tem frequência."
+  },
+  {
+   "t": "13:10",
+   "tipo": "ilustracao",
+   "titulo": "A loja chique e a fatura",
+   "resumo": "Diz que a música de fundo das lojas sofisticadas não é despretensiosa: serve para fazer o cliente esquecer a fatura e se empolgar com o crédito."
+  },
+  {
+   "t": "13:10",
+   "tipo": "humor",
+   "titulo": "A música de traição",
+   "resumo": "Brinca que quem ouve música de traição começa a chorar, fica inseguro e liga para o cônjuge, para mostrar que a pessoa atrai o que canta."
+  }
  ],
  "aplicacoes": [
   "Parar de se definir por padrão estético do mundo e se ver como Deus disse.",
@@ -81,11 +304,34 @@
  ],
  "apelo": null,
  "cuidados": [
-  {"t": "05:12", "tipo": "doutrina", "nota": "Afirma que antes da queda não existia nenhuma doença e que o homem foi feito imortal. É leitura dele, não está dita assim no texto."},
-  {"t": "07:50", "tipo": "doutrina", "nota": "Lê Ezequiel 28 como fala ao rei de Tiro e a Lúcifer ao mesmo tempo. Essa leitura de duplo sentido é contestada por parte dos cristãos."},
-  {"t": "10:35", "tipo": "doutrina", "nota": "Diz que há uma linha teológica segundo a qual Lúcifer era o regente do coral de Deus. Ele mesmo a apresenta como linha teológica, não como texto."},
-  {"t": "11:51", "tipo": "fato", "nota": "Diz que é comprovado cientificamente que tudo que se canta se atrai, e que na Europa operários renderam mais ouvindo Beethoven. Não dá fonte para nenhuma das duas coisas."},
-  {"t": "18:33", "tipo": "doutrina", "nota": "Lê Isaías 14:12-14 como a queda de Lúcifer. No contexto o texto é dirigido ao rei da Babilônia, e a leitura sobre Lúcifer é contestada."}
+  {
+   "t": "05:12",
+   "tipo": "doutrina",
+   "nota": "Afirma que antes da queda não existia nenhuma doença e que o homem foi feito imortal. É leitura dele, não está dita assim no texto."
+  },
+  {
+   "t": "07:50",
+   "tipo": "doutrina",
+   "nota": "Lê Ezequiel 28 como fala ao rei de Tiro e a Lúcifer ao mesmo tempo. Essa leitura de duplo sentido é contestada por parte dos cristãos."
+  },
+  {
+   "t": "10:35",
+   "tipo": "doutrina",
+   "nota": "Diz que há uma linha teológica segundo a qual Lúcifer era o regente do coral de Deus. Ele mesmo a apresenta como linha teológica, não como texto."
+  },
+  {
+   "t": "11:51",
+   "tipo": "fato",
+   "nota": "Diz que é comprovado cientificamente que tudo que se canta se atrai, e que na Europa operários renderam mais ouvindo Beethoven. Não dá fonte para nenhuma das duas coisas."
+  },
+  {
+   "t": "18:33",
+   "tipo": "doutrina",
+   "nota": "Lê Isaías 14:12-14 como a queda de Lúcifer. No contexto o texto é dirigido ao rei da Babilônia, e a leitura sobre Lúcifer é contestada."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "Louvor entra no meio da fala, o trecho de 14:32 a 17:14 tem pouco texto e a voz da equipe respondendo se mistura à dele."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Louvor entra no meio da fala, o trecho de 14:32 a 17:14 tem pouco texto e a voz da equipe respondendo se mistura à dele."
+ }
 }
