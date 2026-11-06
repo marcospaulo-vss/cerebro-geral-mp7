@@ -63,7 +63,7 @@ atualizado: 2026-11-05
 | 1 Tessalonicenses | Bíblia JFA Offline | 16:12 | na fila | |
 | [2 Tessalonicenses](60-2-tessalonicenses.md) | Bíblia JFA Offline | 08:53 | 1.002 | Legenda automática do YouTube (pt-orig) |
 | [1 Timóteo](61-1-timoteo.md) | Bíblia JFA Offline | 21:12 | 2.212 | Legenda automática do YouTube (pt-orig) |
-| 2 Timóteo | Bíblia JFA Offline | 14:40 | na fila | |
+| [2 Timóteo](62-2-timoteo.md) | Bíblia JFA Offline | 14:40 | 1.581 | Legenda automática do YouTube (pt-orig) |
 | Tito | Bíblia JFA Offline | 09:07 | na fila | |
 | Filemom | Bíblia em Audio | 02:48 | na fila | |
 | Hebreus | Bíblia JFA Offline | 56:23 | na fila | |
