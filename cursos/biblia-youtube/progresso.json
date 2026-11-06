@@ -684,7 +684,8 @@
   734,
   735,
   736,
-  737
+  737,
+  738
  ],
  "historico": [
   {
@@ -10205,6 +10206,20 @@
    "bytes_texto": 171354,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/04-numeros.md",
+   "commit": "cdfed2f8"
+  },
+  {
+   "id": 738,
+   "tag": "[BIB-0738]",
+   "titulo": "Deuteronômio — WEB",
+   "fim": "2026-11-05 21:19:31",
+   "segundos": 7.1,
+   "videos": 1,
+   "palavras": 28283,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 147663,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/05-deuteronomio.md",
    "commit": ""
   }
  ],
@@ -10537,13 +10552,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 737,
-  "tag": "[BIB-0737]",
-  "titulo": "Números — WEB",
+  "msg_id": 738,
+  "tag": "[BIB-0738]",
+  "titulo": "Deuteronômio — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:19:07",
+  "inicio": "2026-11-05 21:19:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
