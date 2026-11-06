@@ -891,7 +891,8 @@
   770,
   790,
   948,
-  954
+  954,
+  956
  ],
  "historico": [
   {
@@ -13310,6 +13311,20 @@
    "bytes_texto": 245597,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/30-jeremias.md",
+   "commit": "1dddb0ee"
+  },
+  {
+   "id": 956,
+   "tag": "[BIB-0956]",
+   "titulo": "Ezequiel — Cid Moreira",
+   "fim": "2026-11-06 12:35:37",
+   "segundos": 4241.3,
+   "videos": 1,
+   "palavras": 35231,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 208246,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/33-ezequiel.md",
    "commit": ""
   }
  ],
@@ -13325,7 +13340,6 @@
   "vCoHRRHFeug": true,
   "YIydh1JELoY": true,
   "_RRfFuSzeRg": true,
-  "NtyBGdU1hxs": true,
   "zXw2Lgn4pbE": true,
   "L_KPdostGJ0": true,
   "LH6h9lR-LcE": true,
@@ -13792,20 +13806,20 @@
  ],
  "pid": 8009,
  "em_andamento": {
-  "msg_id": 954,
-  "tag": "[BIB-0954]",
-  "titulo": "Jeremias — Cid Moreira",
+  "msg_id": 956,
+  "tag": "[BIB-0956]",
+  "titulo": "Ezequiel — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-06 09:49:50",
+  "inicio": "2026-11-06 11:24:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 2573074936,
- "whisper_audio_s": 80414,
- "whisper_proc_s": 17151
+ "bytes_audio": 3243539130,
+ "whisper_audio_s": 101366,
+ "whisper_proc_s": 21246
 }
