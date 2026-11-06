@@ -703,7 +703,8 @@
   754,
   755,
   756,
-  757
+  757,
+  758
  ],
  "historico": [
   {
@@ -10490,6 +10491,20 @@
    "bytes_texto": 226403,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/30-jeremias.md",
+   "commit": "2afa1bb6"
+  },
+  {
+   "id": 758,
+   "tag": "[BIB-0758]",
+   "titulo": "Lamentações — WEB",
+   "fim": "2026-11-05 22:06:27",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 3412,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 18650,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/31-lamentacoes.md",
    "commit": ""
   }
  ],
@@ -10823,13 +10838,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 757,
-  "tag": "[BIB-0757]",
-  "titulo": "Jeremias — WEB",
+  "msg_id": 758,
+  "tag": "[BIB-0758]",
+  "titulo": "Lamentações — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:06:04",
+  "inicio": "2026-11-05 22:06:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
