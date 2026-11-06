@@ -128,6 +128,8 @@ Ele lê Atos 3:1-8 e vai tirando os detalhes do texto. O coxo nasceu assim, é l
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-01-21-deus-investe-em-proposito|Deus Investe Em Propósito]] (2025-01-21): Atos 3:1-6
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-09-02-chega-de-migalhas|Chega de Migalhas]] (2025-09-02): Atos 3:1-10
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-03-03-olhe-para-o-alto|Olhe Para O Alto]] (2026-03-03): Atos 3:1-10
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-01-nao-aceite-migalhas|Não Aceite Migalhas]] (2026-07-01): Atos 3:1-8
 
 ## Sobre o vídeo
 

@@ -140,8 +140,11 @@ Ele abre lendo 1 Reis 19, com Elias deitado debaixo do zimbro, e volta ao começ
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-12-17-qual-a-sua-frequencia|Qual a Sua Frequência?]] (2024-12-17): 1 Reis 17:3-9, 1 Reis 18:30-44
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-09-16-nao-olhe|Não Olhe]] (2025-09-16): 1 Reis 17:1-16
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-09-23-o-pouco-e-suficiente-para-deus|O Pouco É Suficiente Para Deus]] (2025-09-23): 1 Reis 17:2-12
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-01-27-toda-direcao-carrega-provisao|Toda Direção Carrega Provisão]] (2026-01-27): 1 Reis 17:1-8
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-02-03-alinhe-seu-destino|Alinhe Seu Destino]] (2026-02-03): 1 Reis 17:7-9
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-04-solucionador-de-problemas|Solucionador de Problemas]] (2026-04-04): 1 Reis 17:1-16
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-24-o-dia-que-deus-secou-o-ribeiro-e-mudou-tudo-na-minha-vida|O Dia que Deus Secou o Ribeiro]] (2026-04-24): 1 Reis 17:2-9
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-10-13-quando-deus-te-esconde|Quando Deus Te Esconde]] (2026-10-13): 1 Reis 17:1-3
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-10-20-ninguem-encontra-quem-deus-esconde|Ninguém Encontra Quem Deus Esconde]] (2026-10-20): 1 Reis 17:1-4
 
 ## Sobre o vídeo

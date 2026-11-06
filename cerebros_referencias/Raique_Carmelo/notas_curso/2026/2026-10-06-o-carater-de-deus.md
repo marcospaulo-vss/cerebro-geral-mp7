@@ -111,6 +111,7 @@ Ele abre com a mãe de Moisés, que esconde o filho do decreto de morte, e tira 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-01-deus-promete-prove-e-transforma|Deus Promete, Provê e Transforma]] (2025-07-01): Êxodo 3:6
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-08-o-impossivel-e-normal|O Impossível É Normal]] (2025-07-08): Êxodo 3:6
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-15-o-preco-da-intimidade|O Preço Da Intimidade]] (2025-07-15): Êxodo 3:1-4
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-11-11-a-culpa-e-de-deus|A Culpa É De Deus]] (2025-11-11): Êxodo 3:1-4
 
 ## Sobre o vídeo
 

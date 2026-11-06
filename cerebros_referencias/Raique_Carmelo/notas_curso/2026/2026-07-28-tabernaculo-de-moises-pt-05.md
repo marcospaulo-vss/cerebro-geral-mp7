@@ -23,7 +23,7 @@ atualizado: 2026-11-06
 
 Ele abre com Êxodo 25:8 e afirma que o tabernáculo nunca foi só uma tenda: Deus tirou o povo do Egito para ele desfrutar da sua presença, sem obrigar ninguém a servi-lo. Mostra que o medo fez o povo terceirizar o relacionamento, que uma nuvem guiava o deserto e que a revelação dada a Moisés foi executada por homens ungidos com funções diferentes. Depois percorre as peças do tabernáculo como figuras de Cristo: o Santo dos Santos, a posição no meio das tribos, a porta única voltada para o oriente, o altar do cordeiro sem culpa e a pia de bronze, onde a palavra funciona como espelho. Termina chamando quem está afastado.
 
-**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-06-30-tabernaculo-de-moises-pt-01|Tabernáculo de Moisés Parte 1]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]]
+**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-06-30-tabernaculo-de-moises-pt-01|Tabernáculo de Moisés Parte 1]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-14-tabernaculo-de-moises-pt-03|Tabernáculo de Moisés Parte 3]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-21-tabernaculo-de-moises-pt-04|Tabernáculo de Moisés Parte 4]]
 
 **Temas:** Tabernáculo e tipologia · Presença e intimidade com Deus · Cruz, salvação e evangelho · Espírito Santo e unção · Palavra de Deus e revelação
 
@@ -129,7 +129,11 @@ Ele abre com Êxodo 25:8 e afirma que o tabernáculo nunca foi só uma tenda: De
 - [26:28](https://youtu.be/jYjW9XKf0QI?t=1588) (fato) Conta que o sumo sacerdote usava sinos, era segurado por uma corda e morria se Deus recusasse o sacrifício. A corda e a morte no Santo dos Santos vêm de tradição judaica, não do texto bíblico: conferir antes de repetir.
 - [33:08](https://youtu.be/jYjW9XKf0QI?t=1988) (fato) Liga o oriente ao Egito, ao deus Rá e à praga da escuridão. Geograficamente o Egito fica a oeste do Sinai e a porta do tabernáculo ficava a leste: é leitura dele, conferir antes de citar.
 
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-21-tabernaculo-de-moises-pt-04|Tabernáculo de Moisés Parte 4]] (2026-07-21): Êxodo 25:8
+
 ## Sobre o vídeo
 
 - Legenda media: Falas em eco da equipe e trechos cantados entram no meio da fala, e há muitas conversas paralelas até 14:36.
-- Fora do ensino: [40:59](https://youtu.be/jYjW9XKf0QI?t=2459) a [42:19](https://youtu.be/jYjW9XKf0QI?t=2539) (louvor), [48:55](https://youtu.be/jYjW9XKf0QI?t=2935) a [52:52](https://youtu.be/jYjW9XKf0QI?t=3172) (apelo), [52:52](https://youtu.be/jYjW9XKf0QI?t=3172) a [54:13](https://youtu.be/jYjW9XKf0QI?t=3253) (oracao), [54:13](https://youtu.be/jYjW9XKf0QI?t=3253) a 54:49 (aviso)
+- Fora do ensino: [40:59](https://youtu.be/jYjW9XKf0QI?t=2459) a [42:19](https://youtu.be/jYjW9XKf0QI?t=2539) (louvor), [48:55](https://youtu.be/jYjW9XKf0QI?t=2935) a [52:52](https://youtu.be/jYjW9XKf0QI?t=3172) (apelo), [52:52](https://youtu.be/jYjW9XKf0QI?t=3172) a [54:13](https://youtu.be/jYjW9XKf0QI?t=3253) (oracao), [54:13](https://youtu.be/jYjW9XKf0QI?t=3253) a [54:13](https://youtu.be/jYjW9XKf0QI?t=3253) (aviso)

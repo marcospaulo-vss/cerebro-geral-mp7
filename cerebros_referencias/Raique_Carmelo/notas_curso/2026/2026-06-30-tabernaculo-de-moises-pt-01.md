@@ -23,7 +23,7 @@ atualizado: 2026-11-06
 
 Ele diz que vai pregar o tabernáculo de Moisés e abre com Moisés tirado das águas: a mãe escrava entrega um escravo e Deus devolve um libertador. A introdução vira pregação em Êxodo 14. Pelo vento oriental que soprou a noite toda, mostra que o milagre não foi instantâneo e que nem sempre vem como se espera, e conta o terno bege que recebeu como resposta de oração. Depois lê que Deus tirou a coluna da frente e se pôs entre Israel e os egípcios: escuridão para eles, luz para o povo. Conclui que Deus esconde, guarda e peleja, e deixa o tabernáculo para a semana seguinte. Termina chamando os afastados ao altar.
 
-**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-28-tabernaculo-de-moises-pt-05|Tabernáculo de Moisés Parte 5]]
+**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-14-tabernaculo-de-moises-pt-03|Tabernáculo de Moisés Parte 3]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-21-tabernaculo-de-moises-pt-04|Tabernáculo de Moisés Parte 4]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-28-tabernaculo-de-moises-pt-05|Tabernáculo de Moisés Parte 5]]
 
 **Temas:** Milagres, cura e o impossível · Gigantes e batalha espiritual · Fé e confiança · Ansiedade, medo e espera · Oração, jejum e consagração
 
@@ -127,6 +127,7 @@ Ele diz que vai pregar o tabernáculo de Moisés e abre com Moisés tirado das �
 ## Mesma passagem em outras pregações
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]] (2026-07-07): Êxodo 14:19-25
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-14-tabernaculo-de-moises-pt-03|Tabernáculo de Moisés Parte 3]] (2026-07-14): Êxodo 14:19-25
 
 ## Sobre o vídeo
 

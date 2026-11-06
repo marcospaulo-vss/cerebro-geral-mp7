@@ -113,6 +113,12 @@ Ele prega Lucas 5 a partir do barco de Pedro. Havia dois barcos à beira do lago
 - [21:31](https://youtu.be/LnuNj1N1aeE?t=1291) (fato) Diz que a pesca vem 'no outro dia'. No texto de Lucas 5, Jesus manda lançar a rede na mesma manhã, logo depois da noite sem peixe.
 - [25:35](https://youtu.be/LnuNj1N1aeE?t=1535) (fato) Afirma que 'os humilhados serão exaltados' não está na Bíblia, só 'aquele que humilha a si mesmo'. Mateus 23:12 e Lucas 14:11 trazem a frase com 'quem se humilhar'. É destaque da leitura dele.
 
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-03-10-submeter-se-a-deus|Submeter-se À Deus?]] (2026-03-10): Lucas 5:1-11
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-08-25-escolhido-antes-de-estar-pronto-pt-01|Escolhido Antes de Estar Pronto Parte 1]] (2026-08-25): Lucas 5:1-8
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-09-01-escolhido-antes-de-estar-pronto-pt-02|Escolhido Antes de Estar Pronto Parte 2]] (2026-09-01): Lucas 5:1-11
+
 ## Sobre o vídeo
 
 - Legenda media: Louvor e conversa informal entram no meio da fala, principalmente de 12:00 a 17:39 e de 29:31 a 32:10.

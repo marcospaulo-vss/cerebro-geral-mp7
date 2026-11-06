@@ -120,4 +120,4 @@ Ele retoma a mensagem da semana anterior: toda queda é precedida por um esqueci
 ## Sobre o vídeo
 
 - Legenda media: Falas da plateia, eco e conversas soltas se misturam ao texto, a pregação para pelo meio e o vídeo termina em avisos sem apelo.
-- Fora do ensino: [28:52](https://youtu.be/6O4I1aRdXx8?t=1732) a 32:43 (aviso)
+- Fora do ensino: [28:52](https://youtu.be/6O4I1aRdXx8?t=1732) a [32:36](https://youtu.be/6O4I1aRdXx8?t=1956) (aviso)

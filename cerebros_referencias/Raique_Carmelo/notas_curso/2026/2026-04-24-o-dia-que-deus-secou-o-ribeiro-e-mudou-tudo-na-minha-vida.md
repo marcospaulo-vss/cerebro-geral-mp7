@@ -136,7 +136,10 @@ Ele recapitula a seca profetizada por Elias e mostra que Deus mandou o profeta s
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-05-01-antes-da-necessidade-deus-ja-preparou-a-provisao|Antes da Necessidade, Deus Já Preparou a Provisão]] (2025-05-01): 1 Reis 17:2-4, 1 Reis 19:4-8
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-09-16-nao-olhe|Não Olhe]] (2025-09-16): 1 Reis 17:1-16
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-09-23-o-pouco-e-suficiente-para-deus|O Pouco É Suficiente Para Deus]] (2025-09-23): 1 Reis 17:2-12
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-01-27-toda-direcao-carrega-provisao|Toda Direção Carrega Provisão]] (2026-01-27): 1 Reis 17:1-8
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-02-03-alinhe-seu-destino|Alinhe Seu Destino]] (2026-02-03): 1 Reis 17:7-9
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-04-solucionador-de-problemas|Solucionador de Problemas]] (2026-04-04): 1 Reis 17:1-16
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-10-13-quando-deus-te-esconde|Quando Deus Te Esconde]] (2026-10-13): 1 Reis 17:1-3
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-10-20-ninguem-encontra-quem-deus-esconde|Ninguém Encontra Quem Deus Esconde]] (2026-10-20): 1 Reis 17:1-4
 
 ## Sobre o vídeo

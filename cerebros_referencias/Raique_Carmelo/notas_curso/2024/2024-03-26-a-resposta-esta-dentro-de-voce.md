@@ -127,6 +127,7 @@ Ele parte de Gênesis 1 para distinguir criar, que é do nada e só Deus faz, de
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-08-12-apenas-uma-palavra|Apenas Uma Palavra]] (2025-08-12): Gênesis 1:1-11
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-23-nao-despreze-o-nada-o-que-voce-canta-define-sua-vida|Não Despreze o Nada: o que Você Canta Define Sua Vida]] (2026-04-23): Gênesis 1:1
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-24-a-luz-que-muda-tudo-nao-e-do-sol-voce-precisa-entender-isso|A Luz que Muda Tudo Não É do Sol]] (2026-04-24): Gênesis 1:2-3, Gênesis 1:11
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-30-por-que-voce-esta-parado-deus-ja-liberou-a-palavra|Por que Você Está Parado? Deus Já Liberou a Palavra!]] (2026-04-30): Gênesis 1:11
 
 ## Sobre o vídeo

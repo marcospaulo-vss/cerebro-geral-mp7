@@ -126,6 +126,7 @@ Parte de Êxodo 3:6, em que Deus se apresenta como o Deus de Abraão, de Isaque 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-04-02-deus-e-tudo-que-voce-precisa|Deus É Tudo que Você Precisa]] (2024-04-02): Êxodo 3:1-14
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-08-o-impossivel-e-normal|O Impossível É Normal]] (2025-07-08): Êxodo 3:6
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-15-o-preco-da-intimidade|O Preço Da Intimidade]] (2025-07-15): Êxodo 3:1-4
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-11-11-a-culpa-e-de-deus|A Culpa É De Deus]] (2025-11-11): Êxodo 3:1-4
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-10-06-o-carater-de-deus|O Caráter de Deus]] (2026-10-06): Êxodo 3:13-14
 
 ## Sobre o vídeo

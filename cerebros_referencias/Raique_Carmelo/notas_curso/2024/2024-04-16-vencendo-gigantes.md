@@ -129,6 +129,9 @@ Retomando a semana anterior, ele lê 1 Samuel 16:17-18 e mostra que Davi, ungido
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-10-07-frutos-do-destino|Frutos do Destino]] (2025-10-07): 1 Samuel 16
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-02-17-encerre-ciclos|Encerre Ciclos]] (2026-02-17): 1 Samuel 16:1-2
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-05-05-nao-faca-de-qualquer-jeito|Não Faça De Qualquer Jeito]] (2026-05-05): 1 Samuel 16:17-18
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-06-17-caminhos-antigos-nao-te-levarao-a-novos-destinos|Caminhos Antigos Não Te Levarão a Novos Destinos]] (2026-06-17): 1 Samuel 16:1-2
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-09-08-nao-esqueca-o-que-deus-ja-fez-pt-01|Não Esqueça o Que Deus Já Fez Parte 1]] (2026-09-08): 1 Samuel 16:14-18
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-09-15-nao-esqueca-o-que-deus-ja-fez-pt-02|Não Esqueça o Que Deus Já Fez Parte 2]] (2026-09-15): 1 Samuel 16:14-18
 
 ## Sobre o vídeo
 

@@ -129,6 +129,7 @@ Ele começa pela Bíblia e pelo Gênesis, que chama de gabarito de tudo, e passa
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-03-26-a-resposta-esta-dentro-de-voce|A Resposta Está Dentro de Você]] (2024-03-26): Gênesis 1:11
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-08-12-apenas-uma-palavra|Apenas Uma Palavra]] (2025-08-12): Gênesis 1:1-11
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-24-a-luz-que-muda-tudo-nao-e-do-sol-voce-precisa-entender-isso|A Luz que Muda Tudo Não É do Sol]] (2026-04-24): Gênesis 1:2-3, Gênesis 1:11
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-04-30-por-que-voce-esta-parado-deus-ja-liberou-a-palavra|Por que Você Está Parado? Deus Já Liberou a Palavra!]] (2026-04-30): Gênesis 1:11
 
 ## Sobre o vídeo

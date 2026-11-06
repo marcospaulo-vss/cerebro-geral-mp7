@@ -127,4 +127,4 @@ Ele começa situando Moisés como o maior líder de Israel e recapitula José no
 ## Sobre o vídeo
 
 - Legenda media: Louvor e eco misturados à fala em vários trechos, nomes de pessoas distorcidos pela legenda e respostas da plateia coladas ao texto.
-- Fora do ensino: [23:39](https://youtu.be/YDkUyTHgAbQ?t=1419) a [24:57](https://youtu.be/YDkUyTHgAbQ?t=1497) (louvor), [30:13](https://youtu.be/YDkUyTHgAbQ?t=1813) a [34:13](https://youtu.be/YDkUyTHgAbQ?t=2053) (louvor), [58:59](https://youtu.be/YDkUyTHgAbQ?t=3539) a [1:04:55](https://youtu.be/YDkUyTHgAbQ?t=3895) (apelo), [1:04:55](https://youtu.be/YDkUyTHgAbQ?t=3895) a 1:06:14 (aviso)
+- Fora do ensino: [23:39](https://youtu.be/YDkUyTHgAbQ?t=1419) a [24:57](https://youtu.be/YDkUyTHgAbQ?t=1497) (louvor), [30:13](https://youtu.be/YDkUyTHgAbQ?t=1813) a [34:13](https://youtu.be/YDkUyTHgAbQ?t=2053) (louvor), [58:59](https://youtu.be/YDkUyTHgAbQ?t=3539) a [1:04:55](https://youtu.be/YDkUyTHgAbQ?t=3895) (apelo), [1:04:55](https://youtu.be/YDkUyTHgAbQ?t=3895) a [1:04:55](https://youtu.be/YDkUyTHgAbQ?t=3895) (aviso)

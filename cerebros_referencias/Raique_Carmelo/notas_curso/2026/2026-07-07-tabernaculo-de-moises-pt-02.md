@@ -23,7 +23,7 @@ atualizado: 2026-11-06
 
 Ele abre explicando o que o povo cantava no louvor: diante do trovão no monte, o povo teve medo e terceirizou o relacionamento com Deus. Descreve a planta do tabernáculo e o santo dos santos e volta ao Êxodo 14. O vento oriental soprou a noite toda, então o milagre foi gradual, e o testemunho do terno bege mostra que milagre diferente do esperado continua sendo milagre. Depois lê a nuvem que clareava o campo de Israel e escurecia o dos egípcios, como um insulfilm, e as rodas tiradas dos carros de Faraó. Fecha dizendo que o tabernáculo foi revelação, não projeto, e que Moisés trilhou um caminho revelado. Termina convidando a igreja a voltar na segunda seguinte com três pessoas.
 
-**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-06-30-tabernaculo-de-moises-pt-01|Tabernáculo de Moisés Parte 1]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-28-tabernaculo-de-moises-pt-05|Tabernáculo de Moisés Parte 5]]
+**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-06-30-tabernaculo-de-moises-pt-01|Tabernáculo de Moisés Parte 1]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-14-tabernaculo-de-moises-pt-03|Tabernáculo de Moisés Parte 3]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-21-tabernaculo-de-moises-pt-04|Tabernáculo de Moisés Parte 4]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-28-tabernaculo-de-moises-pt-05|Tabernáculo de Moisés Parte 5]]
 
 **Temas:** Milagres, cura e o impossível · Palavra de Deus e revelação · Gigantes e batalha espiritual · Tabernáculo e tipologia · Destino e direção de Deus
 
@@ -120,6 +120,7 @@ Ele abre explicando o que o povo cantava no louvor: diante do trovão no monte, 
 ## Mesma passagem em outras pregações
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-06-30-tabernaculo-de-moises-pt-01|Tabernáculo de Moisés Parte 1]] (2026-06-30): Êxodo 14:19-25
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-14-tabernaculo-de-moises-pt-03|Tabernáculo de Moisés Parte 3]] (2026-07-14): Êxodo 14:19-25
 
 ## Sobre o vídeo
 

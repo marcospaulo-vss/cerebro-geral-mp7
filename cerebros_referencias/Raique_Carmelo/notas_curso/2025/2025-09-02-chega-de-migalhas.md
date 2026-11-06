@@ -128,6 +128,8 @@ Ele conta a história do coxo da porta do templo e a lê verso a verso, com obse
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-04-05-deus-vai-fazer-mais-do-que-voce-imagina|Deus Vai Fazer Mais do que Você Imagina]] (2024-04-05): Atos 3:1-8
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-01-21-deus-investe-em-proposito|Deus Investe Em Propósito]] (2025-01-21): Atos 3:1-6
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-03-03-olhe-para-o-alto|Olhe Para O Alto]] (2026-03-03): Atos 3:1-10
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-01-nao-aceite-migalhas|Não Aceite Migalhas]] (2026-07-01): Atos 3:1-8
 
 ## Sobre o vídeo
 

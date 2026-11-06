@@ -108,7 +108,9 @@ Ele parte do sonho como combustível da vida e afirma que o lugar mais perigoso 
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-07-02-deus-nao-trabalha-com-desocupados|Deus Não Trabalha com Desocupados]] (2024-07-02): Gênesis 37:19
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-06-24-ouse-sonhar|Ouse Sonhar]] (2025-06-24): Gênesis 37:3-8
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-11-04-sonhar-gera-evolucao|Sonhar Gera Evolução]] (2025-11-04): Gênesis 37:2-8
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-05-12-o-sonhador-mor|O Sonhador-Mor]] (2026-05-12): Gênesis 37:3-19
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-08-11-mantenha-o-sonho-vivo|Mantenha o Sonho Vivo]] (2026-08-11): Gênesis 37
 
 ## Sobre o vídeo
 

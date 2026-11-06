@@ -114,8 +114,9 @@ Ele abre dizendo que ninguém é erro nem acaso e volta a Gênesis 2: Deus fez o
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-01-03-voce-e-unico|Você É Único]] (2025-01-03): Gênesis 2:16-17
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-04-23-o-poder-da-gratidao|O Poder Da Gratidão]] (2025-04-23): Gênesis 2:16-17
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-09-22-semelhanca|Semelhança]] (2026-09-22): Isaías 14:12-14
 
 ## Sobre o vídeo
 
 - Legenda media: Louvor entra no meio da fala, o trecho de 14:32 a 17:14 tem pouco texto e a voz da equipe respondendo se mistura à dele.
-- Fora do ensino: [14:32](https://youtu.be/Bn-U0K8Tljg?t=872) a [17:14](https://youtu.be/Bn-U0K8Tljg?t=1034) (louvor), [22:29](https://youtu.be/Bn-U0K8Tljg?t=1349) a [24:39](https://youtu.be/Bn-U0K8Tljg?t=1479) (louvor), [28:31](https://youtu.be/Bn-U0K8Tljg?t=1711) a 29:51 (louvor)
+- Fora do ensino: [14:32](https://youtu.be/Bn-U0K8Tljg?t=872) a [17:14](https://youtu.be/Bn-U0K8Tljg?t=1034) (louvor), [22:29](https://youtu.be/Bn-U0K8Tljg?t=1349) a [24:39](https://youtu.be/Bn-U0K8Tljg?t=1479) (louvor), [28:31](https://youtu.be/Bn-U0K8Tljg?t=1711) a [28:31](https://youtu.be/Bn-U0K8Tljg?t=1711) (louvor)

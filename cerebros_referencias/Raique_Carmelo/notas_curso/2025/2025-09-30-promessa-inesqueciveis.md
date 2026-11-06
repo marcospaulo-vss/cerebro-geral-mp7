@@ -129,6 +129,7 @@ Ele recapitula a semana anterior: o ribeiro de Querite seca, mas Elias recebe a 
 ## Mesma passagem em outras pregações
 
 - [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-12-17-qual-a-sua-frequencia|Qual a Sua Frequência?]] (2024-12-17): 1 Reis 17:3-9, 1 Reis 18:30-44
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-02-10-frequencia-certa|Frequência Certa]] (2026-02-10): 1 Reis 18:41-44
 
 ## Sobre o vídeo
 
