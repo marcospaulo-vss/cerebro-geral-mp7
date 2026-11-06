@@ -28,7 +28,7 @@ atualizado: 2026-11-06
 | Ester | Ponto com a Palavra | 39:11 | na fila | |
 | [Jó](22-jo.md) | Ponto com a Palavra | 2:11:46 | 17.013 | Legenda automática do YouTube (pt-orig) |
 | Salmos | Ponto com a Palavra | 5:25:51 | na fila | |
-| Provérbios | Ponto com a Palavra | 1:51:46 | na fila | |
+| [Provérbios](24-proverbios.md) | Ponto com a Palavra | 1:51:46 | 14.221 | Legenda automática do YouTube (pt-orig) |
 | Eclesiastes | Ponto com a Palavra | 39:12 | na fila | |
 | Cânticos | Ponto com a Palavra | 20:52 | na fila | |
 | Isaías | Ponto com a Palavra | 4:27:43 | na fila | |

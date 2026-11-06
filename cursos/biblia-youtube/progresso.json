@@ -811,7 +811,8 @@
   86,
   87,
   88,
-  90
+  90,
+  92
  ],
  "historico": [
   {
@@ -12110,6 +12111,20 @@
    "bytes_texto": 102058,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/22-jo.md",
+   "commit": "14c9ae90"
+  },
+  {
+   "id": 92,
+   "tag": "[BIB-0092]",
+   "titulo": "Provérbios — ARA",
+   "fim": "2026-11-06 01:08:02",
+   "segundos": 227.2,
+   "videos": 31,
+   "palavras": 14221,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 85516,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/24-proverbios.md",
    "commit": ""
   }
  ],
@@ -12432,7 +12447,10 @@
   "KtGvRKXl8Sc": true,
   "PbxPgVWiU9Q": true,
   "ydE_jheNaNU": true,
-  "wui4oJjaPYU": true
+  "wui4oJjaPYU": true,
+  "Pkh0Qm9gtME": true,
+  "QYUh2mqAtag": true,
+  "56VqQRcbv_Q": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -12467,13 +12485,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 90,
-  "tag": "[BIB-0090]",
-  "titulo": "Jó — ARA",
+  "msg_id": 92,
+  "tag": "[BIB-0092]",
+  "titulo": "Provérbios — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 00:40:18",
+  "inicio": "2026-11-06 01:04:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
