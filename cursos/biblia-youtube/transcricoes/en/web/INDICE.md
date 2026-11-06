@@ -47,7 +47,7 @@ atualizado: 2026-11-05
 | [Sofonias](43-sofonias.md) | GodsWord | 08:50 | 1.589 | Legenda automática do YouTube (en-orig) |
 | Ageu | GodsWord | 05:56 | na fila | |
 | [Zacarias](45-zacarias.md) | GodsWord | 34:07 | 6.162 | Legenda automática do YouTube (en-orig) |
-| Malaquias | GodsWord | 09:18 | na fila | |
+| [Malaquias](46-malaquias.md) | GodsWord | 09:18 | 1.731 | Legenda automática do YouTube (en-orig) |
 | Mateus | GodsWord | 2:06:36 | na fila | |
 | Marcos | GodsWord | 1:16:07 | na fila | |
 | Lucas | GodsWord | 2:12:40 | na fila | |
