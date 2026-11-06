@@ -730,7 +730,8 @@
   782,
   783,
   784,
-  785
+  785,
+  786
  ],
  "historico": [
   {
@@ -10895,6 +10896,20 @@
    "bytes_texto": 11267,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/59-1-tessalonicenses.md",
+   "commit": "bc683a49"
+  },
+  {
+   "id": 786,
+   "tag": "[BIB-0786]",
+   "titulo": "2 Tessalonicenses — WEB",
+   "fim": "2026-11-05 22:18:33",
+   "segundos": 22.4,
+   "videos": 3,
+   "palavras": 1048,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 6577,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/60-2-tessalonicenses.md",
    "commit": ""
   }
  ],
@@ -11229,13 +11244,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 785,
-  "tag": "[BIB-0785]",
-  "titulo": "1 Tessalonicenses — WEB",
+  "msg_id": 786,
+  "tag": "[BIB-0786]",
+  "titulo": "2 Tessalonicenses — WEB",
   "modulo": "en/web",
   "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:17:09",
+  "inicio": "2026-11-05 22:18:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
