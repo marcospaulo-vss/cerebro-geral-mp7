@@ -48,7 +48,7 @@ atualizado: 2026-11-06
 | [Ageu](44-ageu.md) | Holy Bible | 12:40 | 1.071 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Holy Bible | 1:09:23 | 5.841 | Legenda automática do YouTube (pt-orig) |
 | [Malaquias](46-malaquias.md) | Holy Bible | 20:03 | 1.767 | Legenda automática do YouTube (pt-orig) |
-| Mateus | Holy Bible | 4:28:25 | na fila | |
+| [Mateus](47-mateus.md) | Holy Bible | 4:28:25 | 25.453 | Whisper local (large-v3-turbo) |
 | [Marcos](48-marcos.md) | Holy Bible | 2:40:26 | 14.194 | Legenda automática do YouTube (pt-orig) |
 | [Lucas](49-lucas.md) | Holy Bible | 4:32:01 | 24.257 | Legenda automática do YouTube (pt-orig) |
 | [João](50-joao.md) | Holy Bible | 3:24:19 | 18.866 | Legenda automática do YouTube (pt-orig) |

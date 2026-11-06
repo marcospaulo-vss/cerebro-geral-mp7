@@ -892,7 +892,8 @@
   790,
   948,
   954,
-  956
+  956,
+  970
  ],
  "historico": [
   {
@@ -13325,6 +13326,20 @@
    "bytes_texto": 208246,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/33-ezequiel.md",
+   "commit": "b1692688"
+  },
+  {
+   "id": 970,
+   "tag": "[BIB-0970]",
+   "titulo": "Mateus — Cid Moreira",
+   "fim": "2026-11-06 13:39:14",
+   "segundos": 3805.7,
+   "videos": 1,
+   "palavras": 25453,
+   "origem": "Whisper local (large-v3-turbo)",
+   "bytes_texto": 155129,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/cid-moreira/47-mateus.md",
    "commit": ""
   }
  ],
@@ -13340,7 +13355,6 @@
   "vCoHRRHFeug": true,
   "YIydh1JELoY": true,
   "_RRfFuSzeRg": true,
-  "zXw2Lgn4pbE": true,
   "L_KPdostGJ0": true,
   "LH6h9lR-LcE": true,
   "-c7I_TWxreU": true,
@@ -13806,20 +13820,20 @@
  ],
  "pid": 8009,
  "em_andamento": {
-  "msg_id": 956,
-  "tag": "[BIB-0956]",
-  "titulo": "Ezequiel — Cid Moreira",
+  "msg_id": 970,
+  "tag": "[BIB-0970]",
+  "titulo": "Mateus — Cid Moreira",
   "modulo": "pt/cid-moreira",
   "submodulo": "Holy Bible",
   "size_mb": 0,
-  "inicio": "2026-11-06 11:24:56",
+  "inicio": "2026-11-06 12:35:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 996,
  "total_horas": 1363.93,
- "bytes_audio": 3243539130,
- "whisper_audio_s": 101366,
- "whisper_proc_s": 21246
+ "bytes_audio": 3758899228,
+ "whisper_audio_s": 117471,
+ "whisper_proc_s": 24974
 }
