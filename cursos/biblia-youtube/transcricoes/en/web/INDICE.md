@@ -54,7 +54,7 @@ atualizado: 2026-11-05
 | [João](50-joao.md) | GodsWord | 1:42:42 | 18.711 | Legenda automática do YouTube (en-orig) |
 | [Atos](51-atos.md) | GodsWord | 1:58:59 | 23.218 | Legenda automática do YouTube (en-orig) |
 | [Romanos](52-romanos.md) | GodsWord | 51:41 | 9.467 | Legenda automática do YouTube (en-orig) |
-| 1 Coríntios | CISK AudioWorks | 1:03:16 | na fila | |
+| [1 Coríntios](53-1-corintios.md) | CISK AudioWorks | 1:03:16 | 9.412 | Legenda automática do YouTube (en-orig) |
 | 2 Coríntios | CISK AudioWorks | 41:17 | na fila | |
 | Gálatas | GodsWord | 16:45 | na fila | |
 | Efésios | GodsWord | 16:52 | na fila | |

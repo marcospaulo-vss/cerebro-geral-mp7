@@ -723,7 +723,8 @@
   775,
   776,
   777,
-  778
+  778,
+  779
  ],
  "historico": [
   {
@@ -10790,6 +10791,20 @@
    "bytes_texto": 51055,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/52-romanos.md",
+   "commit": "d4d802d0"
+  },
+  {
+   "id": 779,
+   "tag": "[BIB-0779]",
+   "titulo": "1 Coríntios — WEB",
+   "fim": "2026-11-05 22:13:56",
+   "segundos": 120.9,
+   "videos": 16,
+   "palavras": 9412,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 53386,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/53-1-corintios.md",
    "commit": ""
   }
  ],
@@ -11124,13 +11139,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 778,
-  "tag": "[BIB-0778]",
-  "titulo": "Romanos — WEB",
+  "msg_id": 779,
+  "tag": "[BIB-0779]",
+  "titulo": "1 Coríntios — WEB",
   "modulo": "en/web",
-  "submodulo": "GodsWord",
+  "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:11:38",
+  "inicio": "2026-11-05 22:11:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
