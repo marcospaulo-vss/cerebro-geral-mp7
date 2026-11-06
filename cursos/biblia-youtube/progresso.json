@@ -777,7 +777,8 @@
   174,
   175,
   176,
-  177
+  177,
+  178
  ],
  "historico": [
   {
@@ -11600,6 +11601,20 @@
    "bytes_texto": 10415,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/46-malaquias.md",
+   "commit": "db763a59"
+  },
+  {
+   "id": 178,
+   "tag": "[BIB-0178]",
+   "titulo": "Mateus — ARC",
+   "fim": "2026-11-05 23:07:56",
+   "segundos": 235.4,
+   "videos": 28,
+   "palavras": 20896,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 124254,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/47-mateus.md",
    "commit": ""
   }
  ],
@@ -11943,13 +11958,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 177,
-  "tag": "[BIB-0177]",
-  "titulo": "Malaquias — ARC",
+  "msg_id": 178,
+  "tag": "[BIB-0178]",
+  "titulo": "Mateus — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:03:18",
+  "inicio": "2026-11-05 23:04:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
