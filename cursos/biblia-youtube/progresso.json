@@ -788,7 +788,8 @@
   187,
   188,
   189,
-  191
+  191,
+  192
  ],
  "historico": [
   {
@@ -11765,6 +11766,20 @@
    "bytes_texto": 6659,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/60-2-tessalonicenses.md",
+   "commit": "23afb677"
+  },
+  {
+   "id": 192,
+   "tag": "[BIB-0192]",
+   "titulo": "1 Timóteo — ARC",
+   "fim": "2026-11-05 23:33:28",
+   "segundos": 46.0,
+   "videos": 6,
+   "palavras": 2212,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 14449,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/61-1-timoteo.md",
    "commit": ""
   }
  ],
@@ -12112,13 +12127,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 191,
-  "tag": "[BIB-0191]",
-  "titulo": "2 Tessalonicenses — ARC",
+  "msg_id": 192,
+  "tag": "[BIB-0192]",
+  "titulo": "1 Timóteo — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:32:07",
+  "inicio": "2026-11-05 23:32:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
