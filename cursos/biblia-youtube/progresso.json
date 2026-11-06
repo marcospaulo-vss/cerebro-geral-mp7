@@ -736,7 +736,8 @@
   788,
   789,
   791,
-  792
+  792,
+  793
  ],
  "historico": [
   {
@@ -10985,6 +10986,20 @@
    "bytes_texto": 12617,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/66-tiago.md",
+   "commit": "ccdd3ba4"
+  },
+  {
+   "id": 793,
+   "tag": "[BIB-0793]",
+   "titulo": "1 Pedro — WEB",
+   "fim": "2026-11-05 22:21:56",
+   "segundos": 36.5,
+   "videos": 5,
+   "palavras": 2437,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 14889,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/67-1-pedro.md",
    "commit": ""
   }
  ],
@@ -11320,13 +11335,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 792,
-  "tag": "[BIB-0792]",
-  "titulo": "Tiago — WEB",
+  "msg_id": 793,
+  "tag": "[BIB-0793]",
+  "titulo": "1 Pedro — WEB",
   "modulo": "en/web",
-  "submodulo": "GodsWord",
+  "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:21:00",
+  "inicio": "2026-11-05 22:21:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
