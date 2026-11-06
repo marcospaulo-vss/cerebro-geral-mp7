@@ -705,7 +705,8 @@
   756,
   757,
   758,
-  759
+  759,
+  760
  ],
  "historico": [
   {
@@ -10520,6 +10521,20 @@
    "bytes_texto": 206136,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/33-ezequiel.md",
+   "commit": "d0f0a989"
+  },
+  {
+   "id": 760,
+   "tag": "[BIB-0760]",
+   "titulo": "Daniel — WEB",
+   "fim": "2026-11-05 22:06:59",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 11507,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 61988,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/34-daniel.md",
    "commit": ""
   }
  ],
@@ -10853,13 +10868,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 759,
-  "tag": "[BIB-0759]",
-  "titulo": "Ezequiel — WEB",
+  "msg_id": 760,
+  "tag": "[BIB-0760]",
+  "titulo": "Daniel — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:06:38",
+  "inicio": "2026-11-05 22:06:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
