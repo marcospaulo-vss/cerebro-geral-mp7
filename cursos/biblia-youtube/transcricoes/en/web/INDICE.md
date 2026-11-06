@@ -72,6 +72,6 @@ atualizado: 2026-11-05
 | [2 Pedro](68-2-pedro.md) | CISK AudioWorks | 10:39 | 1.527 | Legenda automática do YouTube (en-orig) |
 | [1 João](69-1-joao.md) | CISK AudioWorks | 16:13 | 2.474 | Legenda automática do YouTube (en-orig) |
 | [2 João](70-2-joao.md) | CISK AudioWorks | 01:56 | 298 | Legenda automática do YouTube (en-orig) |
-| 3 João | CISK AudioWorks | 01:53 | na fila | |
+| [3 João](71-3-joao.md) | CISK AudioWorks | 01:53 | 296 | Legenda automática do YouTube (en-orig) |
 | Judas | GodsWord | 03:39 | na fila | |
 | Apocalipse | GodsWord | 1:00:05 | na fila | |
