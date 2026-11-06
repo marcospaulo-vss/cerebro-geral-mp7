@@ -1,0 +1,104 @@
+{
+ "video_id": "jYjW9XKf0QI",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "48:55",
+ "fora_do_ensino": [
+  {"ini": "40:59", "fim": "42:19", "tipo": "louvor"},
+  {"ini": "48:55", "fim": "52:52", "tipo": "apelo"},
+  {"ini": "52:52", "fim": "54:13", "tipo": "oracao"},
+  {"ini": "54:13", "fim": "54:49", "tipo": "aviso"}
+ ],
+ "texto_base": ["Êxodo 25:8"],
+ "tese": "O tabernáculo nunca foi só uma tenda: Deus libertou o povo para viver em relacionamento com ele, e cada peça aponta para Cristo, a única porta, o cordeiro sem culpa e a palavra que confronta e purifica.",
+ "resumo": "Ele abre com Êxodo 25:8 e afirma que o tabernáculo nunca foi só uma tenda: Deus tirou o povo do Egito para ele desfrutar da sua presença, sem obrigar ninguém a servi-lo. Mostra que o medo fez o povo terceirizar o relacionamento, que uma nuvem guiava o deserto e que a revelação dada a Moisés foi executada por homens ungidos com funções diferentes. Depois percorre as peças do tabernáculo como figuras de Cristo: o Santo dos Santos, a posição no meio das tribos, a porta única voltada para o oriente, o altar do cordeiro sem culpa e a pia de bronze, onde a palavra funciona como espelho. Termina chamando quem está afastado.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Nunca foi só uma tenda", "ideia": "Em Êxodo 25:8 a ideia de Deus sempre foi relacionamento. Ele tirou o povo do Egito para que, livre, desfrutasse da sua presença, e deixou uma opção de erro no Éden para ninguém ser obrigado a servi-lo."},
+  {"t": "09:20", "titulo": "O medo terceirizou a relação", "ideia": "O povo pediu que Moisés fosse sozinho ouvir Deus. Ele compara com quem vive pedindo oração aos outros, como se a oração do pastor fosse mais poderosa que a sua."},
+  {"t": "11:57", "titulo": "A nuvem que guia", "ideia": "No deserto não havia placa nem GPS, só a nuvem. Quem corre por ansiedade ou para por desânimo perde a nuvem de vista, que representa a direção de Deus."},
+  {"t": "14:36", "titulo": "Revelação e capacitação", "ideia": "Deus revelou a planta a Moisés e capacitou dois homens para executá-la (Êxodo 31). Ele define unção como capacitação divina para fazer o que a pessoa não faria com a força do próprio braço."},
+  {"t": "22:29", "titulo": "Cada um com uma unção", "ideia": "Com Êxodo 25, mostra que Deus dá revelação a um, capacita outros para executar e levanta outros para sustentar. A fonte é a mesma, mas os propósitos diferem, e ninguém faz tudo sozinho."},
+  {"t": "23:50", "titulo": "O Santo dos Santos e a arca", "ideia": "Descreve o lugar restrito, a arca da aliança e o propiciatório com os dois querubins. Conta a prática dos sinos na veste do sumo sacerdote e liga movimento e barulho à vida."},
+  {"t": "29:14", "titulo": "Sem área VIP", "ideia": "O tabernáculo era levantado no meio das 12 tribos, em quatro grupos de três. Ele conclui que Deus está no centro e o acesso é igual para todos."},
+  {"t": "30:32", "titulo": "Uma só porta", "ideia": "O tabernáculo tinha uma única porta. Com João 10:9, afirma que só existe um caminho até Deus e um intermediador, Jesus."},
+  {"t": "33:08", "titulo": "A porta virada para o oriente", "ideia": "Segundo ele, o oriente lembrava o Egito, o deus sol e o passado. Quem entra na presença de Deus dá as costas a isso."},
+  {"t": "37:02", "titulo": "O cordeiro sem culpa", "ideia": "O altar do sacrifício pedia um cordeiro sem defeito, porque sem sangue não há perdão. O homem culpado levava um cordeiro inocente, e Jesus foi voluntariamente no lugar de quem era culpado."},
+  {"t": "45:00", "titulo": "A pia de bronze", "ideia": "Com Tiago 1 e Efésios 5:26, a pia de bronze é a palavra: espelho que revela a imperfeição e, quando a pessoa abre o coração, purifica. Muita gente foge dela porque confronta."}
+ ],
+ "temas": ["tabernaculo-e-tipologia", "presenca-e-intimidade", "cruz-e-salvacao", "espirito-santo-e-uncao", "palavra-e-revelacao"],
+ "situacoes": [
+  {"id": "sem-direcao", "t": "11:57", "nota": "Não é preciso saber o trajeto inteiro, só não perder a nuvem, que é a direção de Deus, de vista."},
+  {"id": "ansioso", "t": "13:18", "nota": "Quem se move por ansiedade e corre demais perde a direção de Deus."},
+  {"id": "fim-de-ciclo", "t": "33:08", "nota": "Ao entrar na presença de Deus, a pessoa dá as costas ao passado."},
+  {"id": "culpa", "t": "39:41", "nota": "Jesus assumiu a culpa que era da pessoa e foi à cruz voluntariamente."},
+  {"id": "criticas", "t": "46:20", "nota": "Se falam mal de você, não se sinta injustiçado: a palavra mostra que você é pior do que dizem, só que eles não sabem de tudo."},
+  {"id": "afastado", "t": "48:55", "nota": "Quem está longe dos caminhos do Senhor não deve ficar procrastinando a volta: Jesus pode escrever a história de novo."}
+ ],
+ "personagens": ["Moisés", "Bezalel", "Aoliabe", "Adão", "Faraó", "Jesus", "Pedro", "Salomão"],
+ "passagens": [
+  {"ref": "Êxodo 25:8", "t": "00:00", "uso": "Texto-base: Deus manda construir o santuário para habitar no meio do povo."},
+  {"ref": "Gênesis 2:16-17", "t": "02:36", "uso": "A árvore proibida como opção de erro que torna o homem livre."},
+  {"ref": "Êxodo 31:1-6", "t": "14:36", "uso": "Deus enche dois homens de sabedoria para executar a obra do tabernáculo."},
+  {"ref": "Êxodo 25:1-3", "t": "22:29", "uso": "A oferta voluntária que sustenta a obra que Moisés recebeu em revelação."},
+  {"ref": "João 10:9", "t": "31:48", "uso": "Jesus como a porta, a única porta do tabernáculo."},
+  {"ref": "João 14:6", "t": "31:48", "uso": "Ninguém vem ao Pai a não ser por Jesus."},
+  {"ref": "Levítico 22:20-21", "t": "37:02", "uso": "Nenhuma oferta a Deus podia ter defeito."},
+  {"ref": "Levítico 1:3", "t": "38:21", "uso": "O holocausto era macho sem defeito, oferecido à porta da tenda."},
+  {"ref": "Hebreus 9:22", "t": "38:21", "uso": "Sem derramamento de sangue não há remissão."},
+  {"ref": "Isaías 53:7", "t": "42:19", "uso": "O cordeiro levado ao matadouro sem abrir a boca."},
+  {"ref": "Mateus 26:53", "t": "43:41", "uso": "Jesus poderia pedir ao Pai anjos e ninguém o mataria."},
+  {"ref": "João 10:18", "t": "43:41", "uso": "Jesus entrega a própria vida voluntariamente."},
+  {"ref": "Tiago 1:22-25", "t": "45:00", "uso": "A palavra como espelho para quem ouve e não pratica."},
+  {"ref": "Eclesiastes 7:2", "t": "47:37", "uso": "Salomão diz que é melhor estar num velório do que numa festa."},
+  {"ref": "Efésios 5:26", "t": "47:37", "uso": "A lavagem da água pela palavra, ligada à pia de bronze."}
+ ],
+ "achados": [
+  {"t": "00:00", "ref": "Êxodo 25:8", "observacao": "O texto manda fazer um santuário para Deus habitar no meio do povo.", "conclusao": "A ideia nunca foi uma tenda, foi relacionamento: Deus libertou para que o povo desfrutasse da presença dele."},
+  {"t": "02:36", "ref": "Gênesis 2:16-17", "observacao": "No paraíso havia uma árvore que Deus mandou não comer.", "conclusao": "Sem opção de erro o homem seria obrigado a servir a Deus. Deus não obriga ninguém a se relacionar com ele."},
+  {"t": "15:54", "ref": "Êxodo 31:3-6", "observacao": "O texto diz que o Espírito de Deus encheu os dois de sabedoria para fazer tudo o que Deus ordenou.", "conclusao": "Se Deus não capacitasse, eles não conseguiriam fazer o que ele mandou. Unção é capacitação, e a revelação vai para um, a execução para outro."},
+  {"t": "29:14", "ref": null, "observacao": "Deus mandou separar as 12 tribos em quatro grupos de três e levantar o tabernáculo no meio de todas.", "conclusao": "Não há área VIP: a tribo mais famosa não tinha acesso privilegiado à presença."},
+  {"t": "30:32", "ref": "João 10:9", "observacao": "O tabernáculo tinha uma só porta, e Jesus diz ser a porta.", "conclusao": "Não existem vários caminhos para chegar a Deus."},
+  {"t": "33:08", "ref": null, "observacao": "Segundo ele, a única porta era virada para o oriente, direção do nascer do sol e do Egito.", "conclusao": "Ao entrar na presença, o povo dá as costas ao passado e aos vícios que lembravam o Egito."},
+  {"t": "38:21", "ref": "Hebreus 9:22", "observacao": "O homem culpado leva ao altar um cordeiro que não fez nada de errado e derrama o sangue dele.", "conclusao": "Quem devia morrer era a pessoa. Jesus assumiu a culpa dela e foi voluntariamente, ao contrário do cordeiro."},
+  {"t": "46:20", "ref": "Tiago 1:23-24", "observacao": "Na pia de bronze, o sumo sacerdote via o reflexo da mão suja de sangue do sacrifício.", "conclusao": "A palavra é o espelho que revela o que ninguém sabe e, a quem abre o coração, purifica."}
+ ],
+ "frases": [
+  {"t": "01:19", "texto": "Deus não tirou o povo do Egito só para eles serem livres.", "destaque": false},
+  {"t": "03:52", "texto": "Deus sempre vai te dar o direito de você escolher para onde você quer ir.", "destaque": false},
+  {"t": "09:20", "texto": "O medo terceirizou o relacionamento.", "destaque": false},
+  {"t": "10:39", "texto": "Não existe oração super poderosa. O que existe é um Deus todo-poderoso que ouve oração de pessoas fracas, mas sinceras.", "destaque": true},
+  {"t": "11:57", "texto": "Você não precisa saber de todo trajeto. Você só não pode perder a nuvem de vista.", "destaque": true},
+  {"t": "14:36", "texto": "Sabe quando a obra de Deus começa de uma forma extraordinária? Quando a minha necessidade de inventar termina e eu decido obedecer.", "destaque": false},
+  {"t": "18:35", "texto": "É uma capacitação divina pro homem realizar o que ele não conseguiria realizar com a força do próprio braço.", "destaque": false},
+  {"t": "18:35", "texto": "Mas existem portas que eu só acesso quando Deus me capacita para entrar nelas.", "destaque": false},
+  {"t": "22:29", "texto": "Moisés recebeu a revelação, mas não vai financiar tudo sozinho.", "destaque": false},
+  {"t": "30:32", "texto": "Quando Deus se manifesta, a presença dele está no centro e o acesso é de igual para todos.", "destaque": false},
+  {"t": "31:48", "texto": "Só existe um caminho. Só um intermediador entre Deus e o homem. Jesus Cristo de Nazaré.", "destaque": false},
+  {"t": "39:41", "texto": "Eu era culpado. Ele assumiu a nossa culpa.", "destaque": false},
+  {"t": "43:41", "texto": "Porque na cruz ele já tava olhando você.", "destaque": false},
+  {"t": "46:20", "texto": "Quando você vai pra palavra, você vê que você não é tão bom assim, porque a palavra revela o que as pessoas não sabem.", "destaque": false},
+  {"t": "46:20", "texto": "A palavra é um espelho aonde o que ninguém sabe é revelado ali.", "destaque": true},
+  {"t": "47:37", "texto": "É melhor ser confrontado, porque aí você vê a real das coisas do que viver iludido.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "10:39", "tipo": "analogia", "titulo": "O crente 6 horas", "resumo": "Descreve quem vive pedindo oração aos outros porque acha que a oração do pastor é mais poderosa que a sua, e responde que não existe oração super poderosa."},
+  {"t": "17:12", "tipo": "humor", "titulo": "A unção de pular", "resumo": "Brinca com os jeitos de reagir à unção, sem criticar quem os pratica, para dizer que unção não é pular e sim capacitação."},
+  {"t": "30:32", "tipo": "analogia", "titulo": "Porsche e Uber", "resumo": "Deus não olha quem chegou de carro caro e dá dois passos até sua glória, nem quem veio de aplicativo e precisa andar muito: o acesso é igual."},
+  {"t": "38:21", "tipo": "testemunho", "titulo": "Chorar pelo cordeiro", "resumo": "Conta que, ao ler pela primeira vez sobre o cordeiro sem culpa levado ao altar, ainda muito novo, chorou por dias."},
+  {"t": "47:37", "tipo": "testemunho", "titulo": "Cemitério e hospital", "resumo": "Diz que não gosta de ir a cemitério e hospital porque o confrontam, e usa isso para falar do confronto da palavra."}
+ ],
+ "aplicacoes": [
+  "Seguir a direção de Deus sem correr por ansiedade e sem parar por desânimo.",
+  "Orar por conta própria, sem terceirizar o relacionamento com Deus a outra pessoa.",
+  "Entrar na presença de Deus pela única porta, Jesus, dando as costas ao passado.",
+  "Reconhecer que cada um tem uma unção diferente e que ninguém faz tudo sozinho.",
+  "Ir à palavra para ser confrontado e purificado, em vez de fugir dela."
+ ],
+ "apelo": {"t": "48:55", "tipo": "reconciliacao", "resumo": "Chama quem está afastado a ficar de pé e subir ao altar. Há oração por essas vidas, contagem até três e boas-vindas à família de Deus."},
+ "cuidados": [
+  {"t": "26:28", "tipo": "fato", "nota": "Conta que o sumo sacerdote usava sinos, era segurado por uma corda e morria se Deus recusasse o sacrifício. A corda e a morte no Santo dos Santos vêm de tradição judaica, não do texto bíblico: conferir antes de repetir."},
+  {"t": "33:08", "tipo": "fato", "nota": "Liga o oriente ao Egito, ao deus Rá e à praga da escuridão. Geograficamente o Egito fica a oeste do Sinai e a porta do tabernáculo ficava a leste: é leitura dele, conferir antes de citar."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Falas em eco da equipe e trechos cantados entram no meio da fala, e há muitas conversas paralelas até 14:36."}
+}

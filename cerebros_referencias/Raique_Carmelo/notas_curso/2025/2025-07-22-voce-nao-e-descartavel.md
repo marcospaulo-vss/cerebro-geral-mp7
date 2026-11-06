@@ -9,7 +9,7 @@ local: Get Church Floripa
 texto_base: ["Jeremias 18:1-6"]
 temas: [amor-e-graca, identidade-e-escolha, responsabilidade-e-carater, obediencia-e-entrega, cruz-e-salvacao]
 fonte: https://www.youtube.com/watch?v=5vspM4AtlBI
-atualizado: 2026-11-04
+atualizado: 2026-11-06
 ---
 
 # Você Não É Descartável
@@ -113,6 +113,13 @@ Ele lê Jeremias 18 verso a verso e tira quatro movimentos do texto. Deus já fa
 - [41:08](https://youtu.be/5vspM4AtlBI?t=2468) (fato) Diz que Paulo escreveu praticamente todo o Novo Testamento. A tradição atribui a ele 13 dos 27 livros.
 - [37:04](https://youtu.be/5vspM4AtlBI?t=2224) (original) Afirma que o hebraico de Jeremias 13:7 e 18:4 usa a mesma expressão. Conferir no original antes de citar.
 - [42:28](https://youtu.be/5vspM4AtlBI?t=2548) (doutrina) Diz que os filhos de Adão não são imagem e semelhança de Deus. Gênesis 9:6 e Tiago 3:9 falam da imagem de Deus depois da queda: é leitura dele, não consenso.
+
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-04-30-vencendo-os-gigantes|Vencendo os Gigantes]] (2024-04-30): Jeremias 18:1-6
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-10-21-a-mensagem-que-abalou-floripa|A Mensagem que Abalou Floripa]] (2025-10-21): Jeremias 18:1-4
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-03-24-amor-incomparavel|Amor Incomparável]] (2026-03-24): Jeremias 18:1-4
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-05-20-voce-nao-e-descartavel|Você Não É Descartável]] (2026-05-20): Jeremias 18:1-6
 
 ## Sobre o vídeo
 

@@ -10,7 +10,7 @@ serie: "Tabernáculo de Moisés"
 texto_base: ["Êxodo 14:19-25"]
 temas: [milagres-e-sobrenatural, batalha-espiritual, fe-e-confianca, ansiedade-medo-espera, oracao-jejum-consagracao]
 fonte: https://www.youtube.com/watch?v=9mWLSxSRmSM
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # Tabernáculo de Moisés Parte 1
@@ -22,6 +22,8 @@ atualizado: 2026-11-05
 **Tese:** Nem sempre o milagre vem como a pessoa projetou, e no mar Vermelho Deus se põe entre o povo e o inimigo: escurece o campo dele, tira as rodas dos carros e peleja por quem não luta sozinho.
 
 Ele diz que vai pregar o tabernáculo de Moisés e abre com Moisés tirado das águas: a mãe escrava entrega um escravo e Deus devolve um libertador. A introdução vira pregação em Êxodo 14. Pelo vento oriental que soprou a noite toda, mostra que o milagre não foi instantâneo e que nem sempre vem como se espera, e conta o terno bege que recebeu como resposta de oração. Depois lê que Deus tirou a coluna da frente e se pôs entre Israel e os egípcios: escuridão para eles, luz para o povo. Conclui que Deus esconde, guarda e peleja, e deixa o tabernáculo para a semana seguinte. Termina chamando os afastados ao altar.
+
+**Série:** Tabernáculo de Moisés: [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]], [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-28-tabernaculo-de-moises-pt-05|Tabernáculo de Moisés Parte 5]]
 
 **Temas:** Milagres, cura e o impossível · Gigantes e batalha espiritual · Fé e confiança · Ansiedade, medo e espera · Oração, jejum e consagração
 
@@ -121,6 +123,10 @@ Ele diz que vai pregar o tabernáculo de Moisés e abre com Moisés tirado das �
 - [06:33](https://youtu.be/9mWLSxSRmSM?t=393) (doutrina) Diz que o mar se abriu de trás para a frente, por causa do vento oriental e do tamanho do povo. É dedução dele a partir de Êxodo 14:21, não está no texto.
 - [27:49](https://youtu.be/9mWLSxSRmSM?t=1669) (doutrina) Fala de uma unção de invisibilidade sobre a pessoa. A expressão é dele, sem versículo que a diga.
 - [29:07](https://youtu.be/9mWLSxSRmSM?t=1747) (legenda) Trechos cantados e a recitação de Salmos 91 se misturam à fala entre 27:49 e 30:29. Frases desse trecho não foram usadas.
+
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-07-07-tabernaculo-de-moises-pt-02|Tabernáculo de Moisés Parte 2]] (2026-07-07): Êxodo 14:19-25
 
 ## Sobre o vídeo
 

@@ -1,0 +1,101 @@
+{
+ "video_id": "i8OCE5ashmQ",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:33",
+ "fim_ensino": "42:42",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "01:33", "tipo": "aviso"},
+  {"ini": "24:12", "fim": "25:33", "tipo": "louvor"},
+  {"ini": "36:02", "fim": "37:22", "tipo": "louvor"},
+  {"ini": "42:42", "fim": "47:58", "tipo": "apelo"}
+ ],
+ "texto_base": ["Marcos 5:21-34"],
+ "tese": "O milagre da mulher não começa no toque, começa no ouvir: a fé nasce de ouvir a Palavra, que é Jesus, e quem ouve crê, declara sem talvez, toca e depois confessa publicamente.",
+ "resumo": "Ele lê a história de Jairo e da mulher do fluxo de sangue e primeiro mostra o contexto: doze anos de doença, a impureza da lei e o isolamento. Diz que Jesus não apareceu antes de ela gastar tudo porque há problemas que nenhum recurso da terra resolve. O centro vem no verso 27: o milagre começa quando ela ouve falar de Jesus, o Verbo, e a fé vem de ouvir a Palavra, que cria realidades. Depois, em Mateus 9, ela fala consigo mesma, sem talvez e sem plano B, e a fé se manifesta na declaração. Ela toca nas vestes e, ao confessar em público, recebe cura e salvação. Termina convidando quem nunca confessou Jesus a subir ao altar.",
+ "movimentos": [
+  {"t": "01:33", "titulo": "A história simples de Marcos 5", "ideia": "Lê o texto de Jairo e da mulher, conta que no começo do ministério recorria a histórias simples e destaca doze anos de hemorragia e a fé dela."},
+  {"t": "06:55", "titulo": "A mulher impura", "ideia": "Com Levítico 15, Levítico 13 e Números 5, mostra que ela era tida como imunda, evitada e mantida fora do convívio, e sofria também a pressão da religião."},
+  {"t": "10:53", "titulo": "Doze anos e doze anos", "ideia": "A filha de Jairo tem quase doze anos, a mesma idade do sofrimento da mulher. Ela gastou tudo com os médicos, e há problemas que nenhum recurso da terra resolve."},
+  {"t": "12:12", "titulo": "Por que Jesus não veio antes", "ideia": "Pergunta se é melhor o milagre antes ou depois de gastar tudo e conclui que há coisas que só Deus faz, o Deus do impossível."},
+  {"t": "16:14", "titulo": "O milagre começa na audição", "ideia": "Em Marcos 5:27 ela ouve falar de Jesus antes de tocar. Com João 1 e Romanos 10:17, Jesus é o Verbo e a única fonte de fé é a Palavra."},
+  {"t": "21:33", "titulo": "A Palavra cria realidades", "ideia": "O que Deus fala não só descreve, cria. Cita o centurião que pediu só uma palavra e a Palavra como lâmpada, sustento e escudo."},
+  {"t": "25:33", "titulo": "Escutar não é ouvir", "ideia": "O diabo coloca cera nos ouvidos espirituais. Quem apenas escuta não ouve. Antes de restaurar os ossos secos, Deus os mandou ouvir."},
+  {"t": "29:28", "titulo": "Ela falava consigo mesma", "ideia": "Em Mateus 9:21 ela dizia consigo. Sem ninguém para motivá-la, foi a primeira a acreditar, e quem depende dos outros para se motivar fica no mesmo lugar."},
+  {"t": "32:05", "titulo": "Fé que se manifesta na declaração", "ideia": "A fé não está na declaração, mas se manifesta nela. Ela não disse talvez nem será, e quem tem fé no plano A não consegue ter plano B."},
+  {"t": "40:02", "titulo": "Nas vestes, aos pés", "ideia": "Ela tocou na parte de baixo da roupa. Enquanto muitos querem as mãos, o lugar mais alto é nos pés de Jesus."},
+  {"t": "41:21", "titulo": "Cura no toque, salvação na confissão", "ideia": "A cura veio quando ela tocou. Jesus pergunta quem o tocou para ela confessar em público e sair com a salvação, e quem tem vergonha desfruta da cura mas deixa de viver a salvação."}
+ ],
+ "temas": ["palavra-e-revelacao", "fe-e-confianca", "milagres-e-sobrenatural", "cruz-e-salvacao"],
+ "situacoes": [
+  {"id": "doenca-milagre", "t": "14:52", "nota": "Existem problemas que nenhum recurso da terra resolve, mas o que o homem não pode fazer, o Deus que você serve faz."},
+  {"id": "gigante", "t": "14:52", "nota": "Quem já bateu em várias portas sem êxito: o Deus do impossível faz o que o homem não pode."},
+  {"id": "fe-fraca", "t": "33:23", "nota": "A dúvida sai do coração e Deus coloca convicção no lugar, sem talvez."},
+  {"id": "cansado", "t": "30:48", "nota": "Há horas em que ninguém vai motivar nem ouvir, e a pessoa precisa ser o seu maior motivador."}
+ ],
+ "personagens": ["Jesus", "Mulher do fluxo de sangue", "Jairo", "Centurião de Cafarnaum", "Ezequiel"],
+ "passagens": [
+  {"ref": "Marcos 5:21-34", "t": "01:33", "uso": "Texto-base: Jairo, a mulher do fluxo de sangue e o toque."},
+  {"ref": "Levítico 15:25", "t": "06:55", "uso": "A mulher com fluxo de sangue era considerada imunda."},
+  {"ref": "Levítico 13:45-46", "t": "08:13", "uso": "O imundo habitava só, fora do arraial."},
+  {"ref": "Números 5:2-3", "t": "09:33", "uso": "A lei mandava lançar fora do arraial quem tinha fluxo."},
+  {"ref": "Marcos 5:27", "t": "16:14", "uso": "Ouvindo falar de Jesus, ela veio por detrás: o milagre começa na audição."},
+  {"ref": "João 1:1-5", "t": "17:33", "uso": "Jesus é o Verbo, a Palavra encarnada."},
+  {"ref": "Romanos 10:17", "t": "18:53", "uso": "A fé vem pelo ouvir a Palavra de Deus."},
+  {"ref": "Mateus 8:5-13", "t": "21:33", "uso": "O centurião pede só uma palavra e Jesus elogia a fé dele."},
+  {"ref": "Salmos 119:105", "t": "22:51", "uso": "A Palavra como lâmpada para os pés e luz para o caminho."},
+  {"ref": "Mateus 4:4", "t": "22:51", "uso": "Nem só de pão viverá o homem, mas de toda palavra de Deus."},
+  {"ref": "Salmos 119:11", "t": "22:51", "uso": "Guardar a Palavra no coração para não pecar."},
+  {"ref": "Ezequiel 37:4", "t": "28:09", "uso": "Deus manda os ossos secos ouvirem a palavra antes de restaurar."},
+  {"ref": "Mateus 9:21", "t": "29:28", "uso": "Ela dizia consigo mesma que, se tocasse na roupa, ficaria sã."},
+  {"ref": "Romanos 10:9-10", "t": "42:42", "uso": "Quem crê no coração e confessa com a boca é salvo."}
+ ],
+ "achados": [
+  {"t": "16:14", "ref": "Marcos 5:27", "observacao": "O versículo diz que ela veio por detrás ouvindo falar de Jesus: a audição vem antes do toque.", "conclusao": "O milagre não começa no toque, começa no ouvir."},
+  {"t": "18:53", "ref": "Romanos 10:17", "observacao": "Com João 1, ele identifica Jesus como o Verbo, a Palavra encarnada, e liga isso à fé que vem do ouvir.", "conclusao": "Ouvir falar de Jesus é ouvir a Palavra, e a única fonte de fé genuína é a Palavra de Deus."},
+  {"t": "29:28", "ref": "Mateus 9:21", "observacao": "Ele marca como revelação que Mateus registra que ela dizia consigo mesma, talvez porque não havia ninguém para ouvi-la.", "conclusao": "Quem depende dos outros para se motivar fica no mesmo lugar: é preciso ser o primeiro a acreditar."},
+  {"t": "32:05", "ref": "Marcos 5:28", "observacao": "Ela não diz talvez nem será: diz que, se tão somente tocar, será curada.", "conclusao": "Fé não está nas declarações, mas se manifesta nelas, e por isso é preciso cuidar do que se declara."},
+  {"t": "10:53", "ref": "Marcos 5:25-26", "observacao": "A mulher sofre doze anos com o fluxo e a filha de Jairo tem quase doze anos. Quando a filha nasce, começa o sofrimento dela.", "conclusao": "Os dois milagres se cruzam no mesmo texto, e a mulher gastou tudo sem que nenhum médico resolvesse."},
+  {"t": "40:02", "ref": "Marcos 5:27", "observacao": "Ela tocou nas vestes, por baixo, enquanto todos querem estar em cima.", "conclusao": "O lugar mais alto para se estar é nos pés de Jesus."},
+  {"t": "41:21", "ref": "Marcos 5:34", "observacao": "A virtude saiu quando ela tocou, mas Jesus pergunta quem o tocou para que ela confesse em público.", "conclusao": "A fé dá a cura, a coragem de confessar dá acesso à salvação."},
+  {"t": "28:09", "ref": "Ezequiel 37:4", "observacao": "Antes de restaurar o vale, Deus não disse escutem, mandou os ossos ouvirem a palavra do Senhor.", "conclusao": "A restauração está na atenção que a pessoa dá à Palavra."}
+ ],
+ "frases": [
+  {"t": "10:53", "texto": "Existem problemas que nenhum recurso da terra é capaz de solucionar.", "destaque": false},
+  {"t": "14:52", "texto": "Tem coisas que só Deus faz.", "destaque": false},
+  {"t": "16:14", "texto": "O milagre não começa no toque, o milagre começa na audição.", "destaque": true},
+  {"t": "20:14", "texto": "A única fonte de fé genuína é a palavra de Deus.", "destaque": false},
+  {"t": "20:14", "texto": "Quando a palavra de Deus está sendo ministrada, fé está sendo gerada em você.", "destaque": false},
+  {"t": "21:33", "texto": "O que Deus fala não apenas descreve a realidade, o que Deus fala cria novas realidades.", "destaque": true},
+  {"t": "25:33", "texto": "Só a palavra de Deus pode gerar fé em você para te tirar dessa situação.", "destaque": false},
+  {"t": "28:09", "texto": "A sua restauração está na atenção que você dá pra palavra de Deus.", "destaque": true},
+  {"t": "30:48", "texto": "Tem horas que você não vai ter ninguém para te ouvir.", "destaque": true},
+  {"t": "32:05", "texto": "Seja o teu maior motivador.", "destaque": true},
+  {"t": "32:05", "texto": "Fé não está nas declarações, mas a fé se manifesta nelas.", "destaque": true},
+  {"t": "32:05", "texto": "Tudo que você declara, meu amigo, revela no que você acredita.", "destaque": false},
+  {"t": "33:23", "texto": "Tem horas que você não pode dar lugar pro talvez na tua vida.", "destaque": false},
+  {"t": "37:22", "texto": "Quando você tem fé no A, você não consegue ter um B.", "destaque": false},
+  {"t": "40:02", "texto": "O lugar mais alto para se estar é nos pés de Jesus.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "12:12", "tipo": "testemunho", "titulo": "O susto do hemograma", "resumo": "Conta que um exame de sangue pediu repetição e o médico perguntou por uma deficiência. Naquele momento sentiu a alma sair e viu que, num susto de saúde, o dinheiro perde o valor."},
+  {"t": "14:52", "tipo": "analogia", "titulo": "Um milhão antes ou depois", "resumo": "Supõe que ela gastou um milhão de reais e pergunta se é melhor Jesus aparecer antes ou depois. Usa a conta para dizer que Deus quis ensinar que há problemas que dinheiro não resolve."},
+  {"t": "26:51", "tipo": "analogia", "titulo": "Ouvir e escutar", "resumo": "Manda bater num prato e diferencia: quem escuta, o som entra por um lado e sai pelo outro. Quem ouve, o som entra e fica."},
+  {"t": "30:48", "tipo": "testemunho", "titulo": "Pregando para ninguém", "resumo": "No começo do ministério pregava para a rua, ninguém lhe dava oportunidade e ele falava diante do espelho que Deus o tinha escolhido e que ia romper."}
+ ],
+ "aplicacoes": [
+  "Atentar à Palavra na hora da pregação, sem se distrair, porque nela a fé está sendo gerada.",
+  "Cuidar do que se declara, porque a declaração revela no que a pessoa acredita.",
+  "Ser o próprio motivador quando não houver ninguém para ouvir ou animar.",
+  "Trocar o talvez por convicção diante do que Deus falou.",
+  "Confessar Jesus com a boca, em público, para viver a salvação e não só a cura."
+ ],
+ "apelo": {"t": "42:42", "tipo": "confissao-publica", "resumo": "Chama quem nunca confessou Jesus publicamente a subir ao altar. Várias pessoas sobem, ele conduz a oração de confissão e convida quem está pela primeira vez para o momento de 5 minutos no auditório."},
+ "cuidados": [
+  {"t": "14:52", "tipo": "doutrina", "nota": "Diz que Jesus não apareceu antes para dar a ela a lição de que dinheiro não resolve. O texto não explica o motivo: é leitura dele."},
+  {"t": "32:05", "tipo": "doutrina", "nota": "Afirma que tudo que a pessoa declara se manifesta, inclusive coisas ruins. Leitura dele sobre declaração, que outros cristãos contestam."},
+  {"t": "41:21", "tipo": "doutrina", "nota": "Separa a cura, recebida no toque, da salvação, recebida na confissão pública. É leitura dele do verso 34."},
+  {"t": "21:33", "tipo": "fato", "nota": "Cita Hebreus 13 para dizer que a Palavra sustenta todas as coisas. A ideia aparece em Hebreus 1:3: conferir a referência antes de citar."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor entra no meio da fala e vozes da equipe respondendo trocam de voz sem aviso, o que embaralha a legenda em vários trechos."}
+}

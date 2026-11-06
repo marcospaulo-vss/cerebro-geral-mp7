@@ -9,7 +9,7 @@ local: Get Church Floripa
 texto_base: ["1 Samuel 16:1-2"]
 temas: [tempos-estacoes-ciclos, mente-e-coracao, obediencia-e-entrega, memoria-e-gratidao, maturidade-espiritual]
 fonte: https://www.youtube.com/watch?v=khLRyzqG6Ms
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # Encerre Ciclos
@@ -117,6 +117,14 @@ Ele parte da mente, que trabalha com memória e imaginação, e usa Davi para mo
 ## Antes de citar
 
 - [11:49](https://youtu.be/khLRyzqG6Ms?t=709) (fato) Apresenta pragmatismo como termo da psicologia e o define como buscar o objetivo a qualquer custo. O sentido filosófico da palavra é outro.
+
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-04-09-movendo-se-para-o-novo|Movendo-se para o Novo]] (2024-04-09): 1 Samuel 16:1-2
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2024/2024-04-16-vencendo-gigantes|Vencendo Gigantes]] (2024-04-16): 1 Samuel 16:17-18
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-04-16-ser-mediocre-e-ser-mediano|Ser Medíocre é ser Mediano]] (2025-04-16): Salmos 89:20, 1 Samuel 16:17-18
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-10-07-frutos-do-destino|Frutos do Destino]] (2025-10-07): 1 Samuel 16
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-05-05-nao-faca-de-qualquer-jeito|Não Faça De Qualquer Jeito]] (2026-05-05): 1 Samuel 16:17-18
 
 ## Sobre o vídeo
 

@@ -9,7 +9,7 @@ local: Get Church Floripa
 texto_base: ["Êxodo 3:1-14"]
 temas: [carater-de-deus, presenca-e-intimidade, dinheiro-e-generosidade, tabernaculo-e-tipologia, milagres-e-sobrenatural, batalha-espiritual]
 fonte: https://www.youtube.com/watch?v=fiX9Bg-1vO0
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # Deus É Tudo que Você Precisa
@@ -125,6 +125,13 @@ Ele começa pelo tabernáculo e diz que tudo que Deus faz é intencional: em Êx
 - [1:36:05](https://youtu.be/fiX9Bg-1vO0?t=5765) (fato) Fala em aproximadamente 2 milhões de hebreus. É estimativa dele, e o número varia conforme a fonte.
 - [1:42:42](https://youtu.be/fiX9Bg-1vO0?t=6162) (doutrina) Diz que os nomes de Deus como Jiré, Rafá e Nissi não foram ditos por Deus e vieram de quem viveu a experiência. É leitura dele e há quem conteste.
 - [1:45:24](https://youtu.be/fiX9Bg-1vO0?t=6324) (original) Afirma que o hebraico de Eu sou o que sou não leva adjetivo e quer dizer eu sou tudo o que você precisar que eu seja. A segunda parte é leitura dele. A transcrição do hebraico na legenda é ilegível.
+
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-01-deus-promete-prove-e-transforma|Deus Promete, Provê e Transforma]] (2025-07-01): Êxodo 3:6
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-08-o-impossivel-e-normal|O Impossível É Normal]] (2025-07-08): Êxodo 3:6
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-07-15-o-preco-da-intimidade|O Preço Da Intimidade]] (2025-07-15): Êxodo 3:1-4
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2026/2026-10-06-o-carater-de-deus|O Caráter de Deus]] (2026-10-06): Êxodo 3:13-14
 
 ## Sobre o vídeo
 

@@ -1,0 +1,401 @@
+{
+ "video_id": "VNlwJXn5d7k",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "05:12",
+ "fim_ensino": "40:44",
+ "fora_do_ensino": [
+  {
+   "ini": "23:47",
+   "fim": "26:09",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "30:07",
+   "fim": "35:20",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "36:42",
+   "fim": "38:08",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "40:44",
+   "fim": "44:45",
+   "tipo": "apelo"
+  },
+  {
+   "ini": "44:45",
+   "fim": "46:04",
+   "tipo": "oracao"
+  },
+  {
+   "ini": "46:04",
+   "fim": "49:56",
+   "tipo": "aviso"
+  }
+ ],
+ "texto_base": [
+  "Deuteronômio 8:11-14"
+ ],
+ "tese": "Toda queda é precedida por um esquecimento: quem perde a memória do que Deus fez e de quem é passa a duvidar do que já teve certeza, por isso Deus manda levantar memoriais e a pessoa precisa escolher o que ocupa a mente.",
+ "resumo": "Ele lê Deuteronômio 8 e mostra que o aviso de Deus é para o tempo da fartura, quando o poder faz o homem se achar autossuficiente. Define a amnésia espiritual: quem perde a memória espiritual passa a duvidar do que um dia teve certeza. Com Sansão e Pedro afirma que toda queda é precedida por um esquecimento, e chama o galo de consciência. Mostra que Deus criou memoriais: as pedras de Josué, a pedra de Jacó e a ceia. Em Lamentações 3:21 vê a escolha de trazer à memória o que dá esperança, e avisa que o desespero nasce quando a memória dos problemas passa a dos milagres. Chama a cantar com o mar fechado, a pôr a mente no sangue de Jesus e termina com apelo aos afastados.",
+ "movimentos": [
+  {
+   "t": "05:12",
+   "titulo": "O aviso de Deuteronômio 8",
+   "ideia": "Deus manda a pessoa se guardar para não esquecer dele quando estiver farta, com casas, rebanhos e ouro. O poder faz o homem pensar que é autossuficiente."
+  },
+  {
+   "t": "07:55",
+   "titulo": "Amnésia espiritual e Sansão",
+   "ideia": "Quem perde a memória espiritual duvida do que um dia teve certeza. Sansão cai ao esquecer quem era, a aliança e o propósito, não quando Dalila corta o cabelo."
+  },
+  {
+   "t": "09:13",
+   "titulo": "Pedro e o galo",
+   "ideia": "Pedro nega porque esquece a advertência de Jesus. Ele dá ao galo o nome de consciência, que só canta depois que a pessoa vacila."
+  },
+  {
+   "t": "11:51",
+   "titulo": "As doze pedras de Josué",
+   "ideia": "Deus manda tirar doze pedras do Jordão para que os filhos perguntem o que significam. Toda família precisa de um memorial da intervenção de Deus."
+  },
+  {
+   "t": "14:31",
+   "titulo": "A pedra de Jacó e a ceia",
+   "ideia": "A pedra de Betel não tinha poder, o valor estava na memória que carregava. Jesus instituiu a ceia porque o ser humano esquece."
+  },
+  {
+   "t": "17:06",
+   "titulo": "Trazer à memória o que dá esperança",
+   "ideia": "Em Lamentações 3:21 o profeta escolhe o que ocupar a mente. Nem tudo merece espaço na mente, porque ela dirige os passos."
+  },
+  {
+   "t": "19:46",
+   "titulo": "Areia e mármore",
+   "ideia": "O desespero nasce quando a memória dos problemas fica maior que a memória dos milagres. A pessoa escreve o que Deus fez na areia e os problemas no mármore."
+  },
+  {
+   "t": "22:25",
+   "titulo": "Ser feliz, não importante",
+   "ideia": "Quem olha para o que Deus já fez vive mais do que merece. Ser feliz é mais importante que ser importante, mesmo que a figueira não floresça."
+  },
+  {
+   "t": "26:09",
+   "titulo": "Cantar com o mar fechado",
+   "ideia": "Miriã cantou depois que o mar abriu, a coisa certa na hora errada. Deus procura adoradores que cantam com o mar ainda fechado, lembrando de onde ele os tirou."
+  },
+  {
+   "t": "35:20",
+   "titulo": "O sangue na mente",
+   "ideia": "Há quem pense mais no pecado cometido do que no sangue que Jesus verteu. O que deve ocupar a mente é o sacrifício dele, onde a graça superabundou."
+  },
+  {
+   "t": "38:08",
+   "titulo": "O Egito dentro da memória",
+   "ideia": "O povo saiu do Egito numa noite, mas o Egito levou 40 anos para sair de dentro deles. Os pensamentos ensaiam as ações, e o capacete da salvação protege a mente."
+  }
+ ],
+ "temas": [
+  "memoria-e-gratidao",
+  "mente-e-coracao",
+  "pecado-e-arrependimento",
+  "adoracao-e-louvor",
+  "cruz-e-salvacao"
+ ],
+ "situacoes": [
+  {
+   "id": "bom-momento",
+   "t": "06:35",
+   "nota": "Na fartura, não se esquecer do Deus que tirou do Egito, porque o poder faz o homem se achar autossuficiente."
+  },
+  {
+   "id": "ansioso",
+   "t": "19:46",
+   "nota": "O desespero começa quando a memória dos problemas fica maior que a memória dos milagres."
+  },
+  {
+   "id": "esperando",
+   "t": "27:27",
+   "nota": "Cantar que o Senhor é Deus com o mar ainda fechado, lembrando de onde ele tirou."
+  },
+  {
+   "id": "culpa",
+   "t": "35:20",
+   "nota": "Quem pensa mais no erro do que no sangue de Jesus precisa pôr o sacrifício dele na mente."
+  },
+  {
+   "id": "errei",
+   "t": "42:01",
+   "nota": "Deus chama para colocar os erros no mar do esquecimento, mesmo quando a pessoa não consegue se perdoar."
+  },
+  {
+   "id": "afastado",
+   "t": "40:44",
+   "nota": "Convite a quem se afastou para ter a memória espiritual ativada e vir ao altar."
+  }
+ ],
+ "personagens": [
+  "Sansão",
+  "Pedro",
+  "Josué",
+  "Jacó",
+  "Jesus",
+  "Jeremias",
+  "Miriã"
+ ],
+ "passagens": [
+  {
+   "ref": "Deuteronômio 8:11-14",
+   "t": "05:12",
+   "uso": "Texto-base: não esquecer do Senhor quando estiver farto e próspero."
+  },
+  {
+   "ref": "Juízes 16",
+   "t": "07:55",
+   "uso": "Sansão perde a memória de quem era antes de perder a força."
+  },
+  {
+   "ref": "Mateus 26:34",
+   "t": "09:13",
+   "uso": "Jesus avisa Pedro de que o negaria antes de o galo cantar."
+  },
+  {
+   "ref": "Josué 4:6-7",
+   "t": "11:51",
+   "uso": "As doze pedras do Jordão como memorial para os filhos."
+  },
+  {
+   "ref": "Gênesis 28:18-22",
+   "t": "14:31",
+   "uso": "Jacó levanta a pedra de Betel como memorial do encontro com Deus."
+  },
+  {
+   "ref": "Lucas 22:19",
+   "t": "15:48",
+   "uso": "A ceia instituída para lembrar o sacrifício de Jesus."
+  },
+  {
+   "ref": "Lamentações 3:21",
+   "t": "17:06",
+   "uso": "Trazer à memória o que dá esperança."
+  },
+  {
+   "ref": "Habacuque 3:17-18",
+   "t": "22:25",
+   "uso": "Ainda que a figueira não floresça, exultar no Deus da salvação."
+  },
+  {
+   "ref": "Êxodo 15:20-21",
+   "t": "26:09",
+   "uso": "Miriã canta depois que o mar se abre."
+  },
+  {
+   "ref": "João 4:23",
+   "t": "27:27",
+   "uso": "Deus procura verdadeiros adoradores."
+  },
+  {
+   "ref": "Romanos 5:20",
+   "t": "35:20",
+   "uso": "Onde abundou o pecado, superabundou a graça."
+  },
+  {
+   "ref": "Efésios 6:17",
+   "t": "39:25",
+   "uso": "O capacete da salvação como a proteção da mente."
+  },
+  {
+   "ref": "Provérbios 4:23",
+   "t": "40:44",
+   "uso": "Sobre tudo o que se deve guardar, guarda o coração."
+  }
+ ],
+ "achados": [
+  {
+   "t": "07:55",
+   "ref": "Juízes 16",
+   "observacao": "Sansão não perdeu primeiro a força, perdeu primeiro a memória: esqueceu quem era, a aliança, o voto e o propósito pelo qual nasceu.",
+   "conclusao": "A queda dele não acontece quando Dalila corta as tranças, mas quando perde a memória de quem era."
+  },
+  {
+   "t": "10:31",
+   "ref": "Mateus 26:34",
+   "observacao": "Jesus diz a Pedro que ele o negará antes que o galo cante, e não depois. Ele marca como algo que não tem no Google.",
+   "conclusao": "O galo é a consciência, e ela só canta depois que a pessoa nega. Se cantasse antes, Pedro não negaria."
+  },
+  {
+   "t": "11:51",
+   "ref": "Josué 4:6-7",
+   "observacao": "Um homem de cada tribo tira uma pedra do Jordão, para que os filhos perguntem o que significam e ouçam da intervenção de Deus.",
+   "conclusao": "As pedras são memorial contra a amnésia. Muita família é destruída porque não tem memorial."
+  },
+  {
+   "t": "14:31",
+   "ref": "Gênesis 28:18",
+   "observacao": "Jacó levanta a pedra em que dormiu como coluna, derrama azeite e chama o lugar de Betel.",
+   "conclusao": "A pedra não tinha poder, o valor estava na memória do lugar onde Deus falou, apareceu e fez promessas."
+  },
+  {
+   "t": "17:06",
+   "ref": "Lamentações 3:21",
+   "observacao": "Em outra tradução o texto diz \"quero trazer à memória o que me pode dar esperança\". Jeremias escolhe o que ocupar a mente.",
+   "conclusao": "Aquilo que domina a mente dirige os passos, e a vida se move em direção aos pensamentos que se alimenta."
+  },
+  {
+   "t": "22:25",
+   "ref": "Habacuque 3:17-18",
+   "observacao": "Ainda que a figueira não floresça e a oliveira não produza, o profeta diz que se exultará no Deus da sua salvação.",
+   "conclusao": "Mesmo que não aconteça o que se quer, a pessoa pode ser grata por tudo o que Deus já fez. Ser feliz é mais importante que ser importante."
+  },
+  {
+   "t": "27:27",
+   "ref": "Êxodo 15:20-21",
+   "observacao": "Miriã canta que só o Senhor é Deus depois que o mar se abre e os inimigos estão na praia. Ele diz que ela fez a coisa certa na hora errada.",
+   "conclusao": "Deus procura verdadeiros adoradores, os que cantam também com o mar fechado, lembrando que não estão mais no Egito."
+  },
+  {
+   "t": "38:08",
+   "ref": null,
+   "observacao": "O povo saiu do Egito numa noite, mas o Egito levou 40 anos para sair de dentro da memória deles.",
+   "conclusao": "É preciso cuidar do que ocupa a mente, porque os pensamentos são ensaios das ações."
+  }
+ ],
+ "frases": [
+  {
+   "t": "06:35",
+   "texto": "O poder faz o homem pensar que ele é autossuficiente.",
+   "destaque": false
+  },
+  {
+   "t": "07:55",
+   "texto": "Uma pessoa que tá com uma amnésia espiritual, ela começa a duvidar de coisas que um dia ela teve certeza.",
+   "destaque": false
+  },
+  {
+   "t": "09:13",
+   "texto": "Repita isso comigo: toda queda é precedida por um esquecimento.",
+   "destaque": true
+  },
+  {
+   "t": "10:31",
+   "texto": "O galo só canta depois que a gente nega.",
+   "destaque": true
+  },
+  {
+   "t": "10:31",
+   "texto": "Já observou que a consciência é só depois que tu vacila.",
+   "destaque": false
+  },
+  {
+   "t": "13:12",
+   "texto": "Sabe por que que tem muita família sendo destruídas? Porque não tem memorial.",
+   "destaque": false
+  },
+  {
+   "t": "18:24",
+   "texto": "Nem tudo merece espaço na sua mente.",
+   "destaque": true
+  },
+  {
+   "t": "18:24",
+   "texto": "Porque aquilo que domina a sua mente acaba dirigindo os seus passos.",
+   "destaque": false
+  },
+  {
+   "t": "19:46",
+   "texto": "O desespero nasce quando a memória dos problemas se torna maior que a memória dos milagres.",
+   "destaque": true
+  },
+  {
+   "t": "19:46",
+   "texto": "É que muitas vezes nós escrevemos tudo que Deus fez na areia e escrevemos todos os nossos problemas no mármore.",
+   "destaque": false
+  },
+  {
+   "t": "22:25",
+   "texto": "Ser feliz é mais importante do que ser importante.",
+   "destaque": false
+  },
+  {
+   "t": "27:27",
+   "texto": "Miriam fez a coisa certa, mas na hora errada.",
+   "destaque": false
+  },
+  {
+   "t": "35:20",
+   "texto": "Tem gente aqui que tá pensando mais no pecado que cometeu do que no sangue que verteu.",
+   "destaque": false
+  },
+  {
+   "t": "38:08",
+   "texto": "Os seus pensamentos são ensaios das suas ações.",
+   "destaque": false
+  },
+  {
+   "t": "39:25",
+   "texto": "Porque quando eu me esqueço do que Deus já fez no passado, eu paro de acreditar naquilo que Deus pode fazer no futuro.",
+   "destaque": false
+  },
+  {
+   "t": "40:44",
+   "texto": "Porque a água que afunda o navio é a que entra.",
+   "destaque": false
+  }
+ ],
+ "historias": [
+  {
+   "t": "10:31",
+   "tipo": "analogia",
+   "titulo": "O galo é a consciência",
+   "resumo": "Reconhece que muitos veem no galo um horário, mas dá a ele o nome de consciência: ela só canta depois que a pessoa vacila e fica se perguntando por que fez aquilo."
+  },
+  {
+   "t": "19:46",
+   "tipo": "analogia",
+   "titulo": "Areia e mármore",
+   "resumo": "Diz que muitas vezes a pessoa escreve na areia o que Deus fez, que logo se apaga, e no mármore os problemas, que olha todo dia: dívida, família, confusão."
+  },
+  {
+   "t": "40:44",
+   "tipo": "analogia",
+   "titulo": "A água que afunda o barco",
+   "resumo": "Diz ao pastor da equipe que a água que afunda o navio é a que entra, e usa isso para falar de guardar a mente, onde está o coração no sentido bíblico."
+  }
+ ],
+ "aplicacoes": [
+  "Guardar um memorial do que Deus fez em casa, para que os filhos saibam que Deus é real e age.",
+  "Escolher o que ocupar a mente e alimentar o que lembra o que Deus já fez.",
+  "Manter a dependência de Deus na fartura, sem se achar autossuficiente.",
+  "Cantar que o Senhor é Deus mesmo com o mar fechado, lembrando de onde ele tirou.",
+  "Pôr o sacrifício de Jesus na mente no lugar do erro cometido."
+ ],
+ "apelo": {
+  "t": "40:44",
+  "tipo": "reconciliacao",
+  "resumo": "Chama ao altar quem se afastou e quer ter a memória espiritual ativada e quem nunca confessou Jesus. Uma irmã ora por eles e ele anuncia que mais de 120 pessoas se renderam na transmissão online."
+ },
+ "cuidados": [
+  {
+   "t": "10:31",
+   "tipo": "doutrina",
+   "nota": "Dá ao galo o nome de consciência e reconhece que muitos o entendem como horário. É leitura dele, não está no texto."
+  },
+  {
+   "t": "40:44",
+   "tipo": "original",
+   "nota": "Afirma que coração na Bíblia é leb, mente. Conferir no hebraico antes de citar."
+  },
+  {
+   "t": "48:39",
+   "tipo": "doutrina",
+   "nota": "Declara que até o que estava programado para dar errado dará certo e que Deus fará em dias o que levaria anos. São declarações proféticas dele."
+  }
+ ],
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Louvor e eco entre 23:47 e 38:08, fala repetida em coro de 27:27 a 30:07 e nomes de pessoas distorcidos pela legenda."
+ }
+}

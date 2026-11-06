@@ -1,0 +1,83 @@
+{
+ "video_id": "9r9Bm-jCRu4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "28:31",
+ "fora_do_ensino": [
+  {"ini": "16:57", "fim": "18:18", "tipo": "louvor"}
+ ],
+ "texto_base": ["2 Reis 5:1"],
+ "tese": "Deus resiste ao soberbo, e o orgulho faz o homem viver um nível abaixo do que Deus tem e o impede de ouvir a voz que mudaria o seu destino, que pode vir de quem não tem nome.",
+ "resumo": "Ele parte de Tiago 4:6: o único perfil que Deus resiste é o soberbo, e não por errar, já que todos erram, mas por não reconhecer o erro. Resistir é barrar a passagem, e o orgulho faz o homem viver abaixo do que Deus tem. Em 2 Reis 5 apresenta Naamã, general cheio de medalhas, cujo versículo termina em porém, leproso. Daí tira que todo homem tem uma área que só Deus resolve, que não se mostra fragilidade a quem não pode fortalecer e que o porém de hoje não apaga a história de vitórias. Depois, a menina cativa sem nome mostra que a voz do destino pode vir de baixo, e que o orgulho atrapalha a audição.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Deus resiste aos soberbos", "ideia": "Em Tiago 4:6 só existe um perfil que Deus resiste: o soberbo. O Deus que amou o mundo resiste a um tipo de pessoa."},
+  {"t": "02:37", "titulo": "Não é o erro, é não reconhecer o erro", "ideia": "Todos pecaram, então o erro não explica a resistência. Quem não reconhece que está errado não se arrepende e não recebe perdão. Ele apresenta isso como uma linha teológica, sem afirmar."},
+  {"t": "05:12", "titulo": "O que é resistir", "ideia": "Demonstra no palco que resistir é barrar a passagem. Com Deus a favor, todos podem ser contra e a pessoa passa. Com Deus contra, ninguém a favor adianta."},
+  {"t": "06:33", "titulo": "O orgulho rebaixa o nível", "ideia": "Nem todo mundo que não vence está sob ataque do diabo: alguns soberbos estão sob a resistência de Deus. Anuncia o tema: Deus não divide o trono com o seu ego."},
+  {"t": "07:50", "titulo": "Naamã, o general condecorado", "ideia": "Em 2 Reis 5:1 Naamã é capitão do exército da maior potência da época, de muito respeito, e a Bíblia reconhece que o Senhor deu livramento aos sírios por meio dele."},
+  {"t": "11:41", "titulo": "Porém, leproso", "ideia": "O versículo enaltece Naamã e termina, depois da vírgula, em leproso. Por mais alta a posição, sempre há uma área que só Deus resolve."},
+  {"t": "13:01", "titulo": "A lepra e a postura", "ideia": "A lepra tirava o convívio social, mas Naamã manteve o cargo. Daí a lição: não mostre fragilidade a quem não pode fortalecer, porque nem todos querem o seu bem."},
+  {"t": "15:39", "titulo": "O porém não anula a história", "ideia": "A lepra de hoje não apaga as vitórias de ontem. Uma fase ruim não significa uma vida inteira ruim."},
+  {"t": "20:48", "titulo": "O Deus do passado opera hoje", "ideia": "Quem valida só a fase atual esquece o que Deus fez. O mesmo Deus que curou Naamã opera no presente e no futuro, e aquele não é o fim."},
+  {"t": "23:26", "titulo": "A menina sem nome", "ideia": "Em 2 Reis 5:2-3 quem aponta o profeta à esposa de Naamã é uma menina israelita cativa, anônima. Ela não tem nome, mas tem mensagem."},
+  {"t": "26:09", "titulo": "O orgulho atrapalha a audição", "ideia": "A voz do destino não vem necessariamente de um patamar elevado. O orgulho faz a pessoa ouvir só quem tem dinheiro ou seguidores."}
+ ],
+ "temas": ["orgulho-e-humildade", "memoria-e-gratidao", "sofrimento-e-processo", "destino-e-direcao", "ambientes-e-relacionamentos"],
+ "situacoes": [
+  {"id": "orgulho", "t": "06:33", "nota": "A única coisa que faz o homem viver um nível abaixo do que Deus tem é o orgulho."},
+  {"id": "sem-resultado", "t": "06:33", "nota": "Quem não vence na vida nem sempre está sob ataque do diabo: pode ser Deus resistindo a um soberbo."},
+  {"id": "criticas", "t": "01:19", "nota": "Se falam mal de você, não se sinta injustiçado: eles não sabem de tudo."},
+  {"id": "bom-momento", "t": "11:41", "nota": "Por mais alta que seja a posição, sempre haverá uma área da vida que só Deus pode resolver."},
+  {"id": "amizades", "t": "14:21", "nota": "Pare de contar a vida a todos: nem todo mundo quer o seu bem."},
+  {"id": "doenca-milagre", "t": "20:48", "nota": "O Deus que já fez milagre no passado pode fazer o milagre hoje."}
+ ],
+ "personagens": ["Naamã", "Ben-Hadade", "Menina israelita"],
+ "passagens": [
+  {"ref": "Tiago 4:6", "t": "00:00", "uso": "Deus resiste aos soberbos, o único perfil que ele resiste."},
+  {"ref": "Romanos 3:23", "t": "01:19", "uso": "Todos pecaram, então o erro não explica a rejeição do soberbo."},
+  {"ref": "2 Reis 5:1", "t": "07:50", "uso": "Texto-base: Naamã, homem valoroso, porém leproso."},
+  {"ref": "2 Reis 5:2-3", "t": "23:26", "uso": "A menina israelita cativa indica o profeta à esposa de Naamã."}
+ ],
+ "achados": [
+  {"t": "02:37", "ref": "Tiago 4:6", "observacao": "Todos erram, então Deus não resiste ao soberbo por ele ter errado. O soberbo não consegue reconhecer que está errado.", "conclusao": "Sem reconhecer o erro não há arrependimento, e sem arrependimento não há perdão."},
+  {"t": "06:33", "ref": "Tiago 4:6", "observacao": "Resistir é barrar a passagem, como ele demonstra no palco com um pastor tentando passar.", "conclusao": "Quem não vence na vida não está necessariamente sob a fúria do diabo: Deus pode estar resistindo a um soberbo."},
+  {"t": "11:41", "ref": "2 Reis 5:1", "observacao": "O versículo começa só com as qualidades de Naamã e termina, depois da vírgula, com leproso.", "conclusao": "Por mais alto o lugar, há sempre uma área da vida que só Deus pode resolver."},
+  {"t": "13:01", "ref": "2 Reis 5:1", "observacao": "Segundo ele, os historiadores dizem que a lepra ainda não tinha se alastrado, era uma pequena mancha, o que explicaria Naamã manter o cargo.", "conclusao": "Diante do exército ele mantinha a postura: não mostre fragilidade a quem não pode fortalecer."},
+  {"t": "15:39", "ref": "2 Reis 5:1", "observacao": "Naamã estava leproso, mas tinha vencido muitas guerras.", "conclusao": "O meu porém não anula a minha história."},
+  {"t": "23:26", "ref": "2 Reis 5:2-3", "observacao": "Quem fala à esposa de Naamã é uma menina israelita levada cativa, anônima, que trabalha como escrava na casa dele.", "conclusao": "Ela não tem nome, mas tem mensagem: a voz do destino veio da cozinha, não de um patamar elevado."}
+ ],
+ "frases": [
+  {"t": "06:33", "texto": "Por isso que a única coisa que faz o homem viver um nível abaixo do que Deus tem é o orgulho.", "destaque": false},
+  {"t": "06:33", "texto": "Deus não divide o trono com o seu ego.", "destaque": true},
+  {"t": "11:41", "texto": "Por mais alto que seja o lugar que você esteja, você sempre terá uma área da sua vida que só Deus pode resolver.", "destaque": true},
+  {"t": "14:21", "texto": "Não mostre as suas fragilidades pra quem não pode te fortalecer.", "destaque": true},
+  {"t": "14:21", "texto": "Em tanque onde tem tubarão, você não pode sangrar.", "destaque": false},
+  {"t": "14:21", "texto": "Nem todo mundo quer te ajudar. Algumas pessoas só querem informação.", "destaque": false},
+  {"t": "15:39", "texto": "O meu porém não anula a minha história.", "destaque": true},
+  {"t": "18:18", "texto": "Uma fase ruim não significa uma vida inteira ruim.", "destaque": true},
+  {"t": "20:48", "texto": "Eu vim aqui para te lembrar que o Deus que já fez no passado pode fazer o milagre por você hoje.", "destaque": false},
+  {"t": "22:06", "texto": "Não invalide aquilo que Deus já fez na sua vida por uma fase ruim porque o mesmo Deus que operou no passado opera no presente e vai operar no teu futuro.", "destaque": false},
+  {"t": "24:47", "texto": "A gente tá preferindo quem tem nome sem mensagem.", "destaque": false},
+  {"t": "24:47", "texto": "Ter nome não significa ter mensagem.", "destaque": false},
+  {"t": "26:09", "texto": "Cuidado com o orgulho. O orgulho pode te impedir de ouvir a voz que vai mudar o seu destino.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:19", "tipo": "humor", "titulo": "Quem fala mal de você", "resumo": "Diz que todos são pecadores e que, se alguém fala mal de você, você está no lucro, porque é pior do que falam e eles não sabem de tudo."},
+  {"t": "05:12", "tipo": "ilustracao", "titulo": "A demonstração de resistir", "resumo": "Pede a um pastor que tente passar por ele e o barra, para mostrar o que significa Deus resistir a alguém."},
+  {"t": "14:21", "tipo": "analogia", "titulo": "Sangrar em tanque de tubarões", "resumo": "Quem mostra a fraqueza a todos é como quem sangra num tanque com tubarões: nem todos querem o seu bem."},
+  {"t": "28:31", "tipo": "testemunho", "titulo": "Pessoas sem nome", "resumo": "Diz que chegou onde chegou porque Deus levantou pessoas sem nome para falar do seu destino."}
+ ],
+ "aplicacoes": [
+  "Reconhecer o próprio erro, porque o orgulho é o que faz Deus resistir.",
+  "Parar de contar a vida a todos e de mostrar a fragilidade a quem não pode fortalecer.",
+  "Não invalidar o que Deus já fez por causa de uma fase ruim.",
+  "Ouvir quem não tem nome, dinheiro ou seguidores, mas tem mensagem."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "03:54", "tipo": "doutrina", "nota": "Apresenta a blasfêmia contra o Espírito Santo como não reconhecer o erro. Ele mesmo diz que é uma linha teológica e que não afirma."},
+  {"t": "13:01", "tipo": "fato", "nota": "Afirma que historiadores dizem que a lepra de Naamã estava no início, uma pequena mancha. O texto bíblico não diz isso."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Cantos e conversa com a equipe se misturam à fala, e de 26:09 a 28:31 há um salto sem texto."}
+}

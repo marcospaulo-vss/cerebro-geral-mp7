@@ -9,7 +9,7 @@ local: Get Church
 texto_base: ["Gênesis 3:9"]
 temas: [promessas-de-deus, amor-e-graca, identidade-e-escolha, perdao-e-restauracao, servico-e-trabalho]
 fonte: https://www.youtube.com/watch?v=JzsZgC_TI2Y
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # Deus de Promessas
@@ -106,6 +106,11 @@ Ele abre contando a infância pobre em São Paulo, quando no feriado de finados 
 - [24:58](https://youtu.be/JzsZgC_TI2Y?t=1498) (doutrina) Diz que Deus não perguntou por que Adão comeu o fruto. Em Gênesis 3:11 Deus pergunta se ele comeu da árvore: a leitura de que Deus não tratou do pecado nesse encontro é dele.
 - [38:11](https://youtu.be/JzsZgC_TI2Y?t=2291) (fato) As contagens de vidas rendidas variam na própria fala: 129 no local, 257 online, 396, 'mais de 400' e por fim 'mais de 350'. Não repetir um número só.
 - [21:01](https://youtu.be/JzsZgC_TI2Y?t=1261) (legenda) Trechos cantados entram no meio da fala entre 18:25 e 24:58. Nada disso foi usado nas frases.
+
+## Mesma passagem em outras pregações
+
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-05-20-amor-perfeito|Amor Perfeito]] (2025-05-20): Gênesis 3:9-10
+- [[cerebros_referencias/Raique_Carmelo/notas_curso/2025/2025-06-17-para-onde-voce-esta-olhando|Para Onde Você Está Olhando?]] (2025-06-17): Gênesis 3:6
 
 ## Sobre o vídeo
 

@@ -501,6 +501,39 @@ def mapa_pregacoes(pregs, data):
     return txt
 
 
+CITA = re.compile(r"\{\{([\w-]+)@([0-9:]+)\}\}")
+
+
+def render_framework(arq, pregs, data, erros):
+    """Troca os códigos {{id@minuto}} por links e confere cada citação."""
+    por_id = {p["video_id"]: p for p in pregs}
+    bruto = arq.read_text(encoding="utf-8")
+    m = re.match(r"---\n(.*?)\n---\n", bruto, re.S)
+    corpo = bruto[m.end():] if m else bruto
+    for q, vid, t in re.findall(r'"([^"]{12,})"\s*\{\{([\w-]+)@([0-9:]+)\}\}', corpo):
+        if vid in por_id:
+            _, nota_q = comum.localizar_frase(q, list(por_id[vid]["tmap"].values()), t)
+            if nota_q < 0.85:
+                erros.append(f"{arq.name}: citação não confere em {vid}@{t}: {q[:60]!r}")
+
+    def troca(x):
+        vid, t = x[1], x[2]
+        p = por_id.get(vid)
+        if not p or t not in p["tmap"]:
+            erros.append(f"{arq.name}: código inválido {x[0]}")
+            return x[0]
+        return f"([{p['titulo']}, {t}]({p['tmap'][t]['url']}))"
+
+    corpo = CITA.sub(troca, corpo)
+    if "—" in corpo:
+        erros.append(f"{arq.name}: tem travessão")
+    titulo = re.search(r"^# (.+)$", corpo, re.M)[1]
+    cab = (
+        f"---\ntipo: nota\ncurso: pregacoes-raique-carmelo-youtube\ntema: {titulo}\natualizado: {data}\n---\n\n"
+    )
+    return cab + corpo.lstrip()
+
+
 def gravar(rel, conteudo, contagem):
     alvo = comum.RAIZ / rel
     alvo.parent.mkdir(parents=True, exist_ok=True)
@@ -531,7 +564,12 @@ def main():
     gravar(f"{CEREBRO_REL}/indices/frases.md", idx_frases(dele, data), contagem)
     gravar(f"{CEREBRO_REL}/indices/historias.md", idx_historias(dele, data), contagem)
     gravar(f"{CEREBRO_REL}/indices/antes-de-citar.md", idx_cuidados(dele, data), contagem)
-    print(f"{len(pregs)} fichas lidas, {contagem['gravados']} arquivos gravados")
+    erros = []
+    for arq in sorted((comum.CEREBRO / "dados/frameworks").glob("*.md")):
+        gravar(f"{CEREBRO_REL}/frameworks/{arq.name}", render_framework(arq, pregs, data, erros), contagem)
+    for e in erros:
+        print("ERRO", e)
+    print(f"{len(pregs)} fichas lidas, {contagem['gravados']} arquivos gravados, {len(erros)} erros de framework")
 
 
 if __name__ == "__main__":

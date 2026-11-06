@@ -1,0 +1,99 @@
+{
+ "video_id": "pVNadPVejUo",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:18",
+ "fim_ensino": "36:36",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "01:18", "tipo": "aviso"},
+  {"ini": "36:36", "fim": "37:58", "tipo": "oracao"},
+  {"ini": "37:58", "fim": "39:15", "tipo": "louvor"},
+  {"ini": "39:15", "fim": "40:32", "tipo": "apelo"}
+ ],
+ "texto_base": ["Gálatas 4:22-23", "Gênesis 15:1-5"],
+ "tese": "A fé espera o tempo de Deus e a ansiedade escolhe atalhos: quem tenta ajudar Deus gera um Ismael, e quem tem promessa precisa olhar para cima e andar de cabeça erguida.",
+ "resumo": "Continuação da mensagem sobre Abraão. Ele recapitula que Abraão é o pai da fé por organizar a vida em torno do que Deus disse, e que Deus lhe mandou primeiro levantar os olhos. Depois mostra que a promessa de um filho apontava para o impossível, e que Sara e Abraão, tentando ajudar Deus, geraram Ismael: em Gálatas 4 o filho da escrava nasceu segundo a carne. A fé espera o tempo de Deus, a ansiedade escolhe atalhos, mas o erro deles não anulou a promessa. Em Gênesis 15 Deus leva Abraão para fora da tenda e manda contar as estrelas, para que ele olhe para cima. A mulher encurvada de Lucas 13 vira exemplo de prisão espiritual. Fecha com a liberdade em Cristo e a mente como lugar de batalha.",
+ "movimentos": [
+  {"t": "01:18", "titulo": "O pai da fé", "ideia": "Abraão é chamado pai da fé por ser o primeiro a organizar a vida em torno do que Deus disse, mesmo sem evidências, e por obedecer antes de entender."},
+  {"t": "03:53", "titulo": "O plano de Deus é maior", "ideia": "Com Isaías 55:8-9, afirma que nenhum plano da pessoa é maior que o de Deus, e chama a parar de apoiar a vida na força do próprio braço."},
+  {"t": "05:13", "titulo": "Levanta os olhos", "ideia": "Recapita Gênesis 13:14. Deus não começa entregando a terra: manda olhar, porque toda conquista começa na visão e a vida caminha na direção dela."},
+  {"t": "07:52", "titulo": "Promessa e esposa estéril", "ideia": "Deus promete uma grande nação a um homem casado com uma mulher estéril. Deus nunca promete o que a pessoa consegue sozinha, e a fraqueza é palco da glória dele."},
+  {"t": "11:47", "titulo": "Ajudar Deus gerou Ismael", "ideia": "Sara dá a serva a Abraão pensando em ajudar Deus. A intenção era nobre, mas Deus não precisa de ajuda, precisa que a pessoa confie."},
+  {"t": "15:38", "titulo": "A fé espera, a ansiedade escolhe atalhos", "ideia": "Em Gálatas 4:22-23 o filho da escrava nasceu segundo a carne. Ismael é o que a ansiedade faz gerar, e a pessoa não deve chamar de bênção o que gerou na carne."},
+  {"t": "20:51", "titulo": "O erro não anulou a promessa", "ideia": "Abraão e Sara erraram, Deus ficou um período sem falar com eles, mas o erro não anulou o que ele tinha prometido."},
+  {"t": "22:08", "titulo": "Deus leva Abraão para fora", "ideia": "Em Gênesis 15 quem leva Abraão para fora da tenda é Deus. Para viver um novo nível, Deus muda a pessoa de ambiente, e há ambientes que limitam a visão."},
+  {"t": "26:00", "titulo": "Contar as estrelas", "ideia": "Deus não manda olhar a idade de Sara nem a circunstância, manda olhar o céu. O segredo está num novo posicionamento, e Deus pega pela mão quem não consegue se mover."},
+  {"t": "29:54", "titulo": "A mulher encurvada", "ideia": "Em Lucas 13 Jesus diz que a mulher estava presa havia 18 anos, e não doente. Para ele, o plano do diabo é impedir a pessoa de olhar para o que Deus tem."},
+  {"t": "33:53", "titulo": "Quem é livre de verdade", "ideia": "Quem faz tudo o que quer é escravo do próprio desejo. No reino de Deus é livre quem, por amar a Deus, não faz tudo o que quer."},
+  {"t": "35:15", "titulo": "A mente como campo de batalha", "ideia": "O pensamento é um ensaio da ação, por isso o diabo planta pensamentos que comprometem o propósito. O capacete da salvação protege a mente."}
+ ],
+ "temas": ["ansiedade-medo-espera", "fe-e-confianca", "promessas-de-deus", "posicionamento", "batalha-espiritual"],
+ "situacoes": [
+  {"id": "ansioso", "t": "15:38", "nota": "A ansiedade escolhe atalhos, enquanto a fé espera o tempo de Deus."},
+  {"id": "esperando", "t": "13:03", "nota": "Quem tenta ajudar Deus para a promessa sair acaba gerando o que Deus não mandou: ele precisa que a pessoa confie."},
+  {"id": "errei", "t": "22:08", "nota": "O erro de Abraão e Sara não anulou a promessa, e Deus esquece os erros de quem se arrepende."},
+  {"id": "fim-de-ciclo", "t": "24:43", "nota": "Quem quer viver algo novo mas está preso ao lugar de onde Deus já o tirou deixa de pegar a bênção."},
+  {"id": "sem-direcao", "t": "26:00", "nota": "Quem está com dúvida do propósito pode ser pego pela mão por Deus, que o conduz ao lugar certo."},
+  {"id": "tentacao", "t": "33:53", "nota": "Fazer tudo o que se quer não é liberdade: em Cristo a pessoa deixa de ser escrava do pecado."}
+ ],
+ "personagens": ["Abraão", "Sara", "Agar", "Ismael", "Isaque", "Ló", "Jesus", "A mulher encurvada"],
+ "passagens": [
+  {"ref": "Gênesis 12:1", "t": "02:35", "uso": "Deus manda Abraão sair da terra, sem dar um mapa."},
+  {"ref": "Isaías 55:8-9", "t": "03:53", "uso": "Os caminhos e pensamentos de Deus são mais altos que os nossos."},
+  {"ref": "Gênesis 13:14-15", "t": "05:13", "uso": "Depois que Ló se aparta, Deus manda Abraão levantar os olhos."},
+  {"ref": "Gênesis 12:2", "t": "07:52", "uso": "Deus promete a Abraão uma grande nação."},
+  {"ref": "Gênesis 16:1-4", "t": "11:47", "uso": "Sara propõe que Abraão se deite com a serva Agar."},
+  {"ref": "Gálatas 4:22-23", "t": "15:38", "uso": "O filho da escrava nasceu segundo a carne, o da livre por promessa."},
+  {"ref": "Gênesis 15:1-5", "t": "22:08", "uso": "Deus leva Abraão para fora e manda contar as estrelas."},
+  {"ref": "Salmos 121:1-2", "t": "28:35", "uso": "Elevo os olhos para os montes, de onde vem o socorro."},
+  {"ref": "Lucas 13:11-16", "t": "29:54", "uso": "A mulher encurvada por 18 anos é solta por Jesus."},
+  {"ref": "João 8:32", "t": "33:53", "uso": "Conhecereis a verdade e a verdade vos libertará."},
+  {"ref": "João 8:36", "t": "33:53", "uso": "Se o Filho vos libertar, sereis verdadeiramente livres."},
+  {"ref": "Efésios 6:17", "t": "36:36", "uso": "O capacete da salvação protege a mente."}
+ ],
+ "achados": [
+  {"t": "16:56", "ref": "Gálatas 4:23", "observacao": "O filho da escrava nasceu segundo a carne, e o texto não diz que nasceu segundo a vontade de Deus.", "conclusao": "Ismael é o que a pessoa consegue, e a ansiedade faz gerar o que Deus nunca mandou gerar."},
+  {"t": "20:51", "ref": null, "observacao": "Segundo ele, Deus ficou um período sem falar com Abraão e Sara depois do erro, mas isso não anulou o que prometera.", "conclusao": "A palavra de Deus não volta, e o erro humano não cancela a promessa."},
+  {"t": "23:26", "ref": "Gênesis 15:5", "observacao": "O texto diz que Deus o levou fora da tenda, e não que Abraão saiu.", "conclusao": "Para viver um novo nível, Deus muda a pessoa de ambiente, e há ambientes que limitam a visão."},
+  {"t": "26:00", "ref": "Gênesis 15:5", "observacao": "A leitura é que Deus levou Abraão para fora, e não que apenas mandou sair.", "conclusao": "Quando a pessoa está com dúvida do propósito, Deus pode pegá-la pela mão e conduzi-la."},
+  {"t": "27:18", "ref": "Gênesis 15:5", "observacao": "Deus manda contar as estrelas sabendo que Abraão não conseguiria, e não manda olhar a idade de Sara nem a circunstância.", "conclusao": "O segredo não está no número das estrelas, e sim num novo posicionamento: quem tem promessa não anda de cabeça baixa."},
+  {"t": "31:12", "ref": "Lucas 13:16", "observacao": "Jesus fala da mulher como presa por Satanás havia 18 anos, e não como doente.", "conclusao": "Muito do que aparece no físico tem causa espiritual, e o plano do diabo é impedir a pessoa de olhar para o que Deus tem."}
+ ],
+ "frases": [
+  {"t": "01:18", "texto": "Mas se tornou o pai da fé porque foi o primeiro homem a organizar toda a sua vida em direção daquilo que Deus disse, mesmo sem ver evidências.", "destaque": false},
+  {"t": "02:35", "texto": "Abraão é o pai da fé porque ele começa a obedecer antes de entender.", "destaque": false},
+  {"t": "03:53", "texto": "Por melhor que você seja em planejar, nenhum plano que você faz é maior do que o que Deus planejou para você.", "destaque": false},
+  {"t": "06:35", "texto": "Aquilo que domina a sua visão determina a direção da sua vida.", "destaque": true},
+  {"t": "09:10", "texto": "Deus nunca vai te prometer aquilo que você consegue sozinho.", "destaque": false},
+  {"t": "09:10", "texto": "Se o teu dinheiro resolve, não é promessa, é planejamento.", "destaque": false},
+  {"t": "13:03", "texto": "Deus não precisa da tua ajuda.", "destaque": true},
+  {"t": "15:38", "texto": "A fé espera o tempo de Deus, a ansiedade escolhe atalhos.", "destaque": false},
+  {"t": "15:38", "texto": "Quando você tenta ajudar Deus, você acaba construindo aquilo que Deus nunca mandou você construir.", "destaque": false},
+  {"t": "16:56", "texto": "Ismael não é aquilo que Deus te dá. Ismael é aquilo que você consegue.", "destaque": false},
+  {"t": "18:15", "texto": "Pare de falar que foi Deus que te deu o que você gerou na carne.", "destaque": false},
+  {"t": "23:26", "texto": "Porque para você viver um novo nível, Deus te muda de ambiente.", "destaque": false},
+  {"t": "26:00", "texto": "Nem que Deus tenha que te pegar pela mão pra te conduzir pro lugar certo, Deus vai fazer isso, mas você não vai viver limitado.", "destaque": true},
+  {"t": "27:18", "texto": "Deus só não queria ver um homem cheio de promessas olhando pra baixo.", "destaque": false},
+  {"t": "32:32", "texto": "A pior prisão não é a física. A pior prisão é espiritual.", "destaque": true},
+  {"t": "33:53", "texto": "Mas quem faz tudo o que quer não é livre, é escravo do próprio desejo.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "11:47", "tipo": "humor", "titulo": "A reação de Abraão", "resumo": "Brinca com a reação de Abraão, aos 75 anos, quando a esposa propõe que ele se deite com a serva. Depois diz que a intenção deles era ajudar Deus."},
+  {"t": "29:54", "tipo": "analogia", "titulo": "Quem olha para baixo", "resumo": "Lista o que vê quem vive olhando para baixo: poeira, limitação, notícias, prognóstico humano e projeção de economistas. Quem olha para cima não depende do que a terra diz."}
+ ],
+ "aplicacoes": [
+  "Esperar o tempo de Deus e confiar, em vez de escolher atalhos para ajudá-lo.",
+  "Assumir o que foi gerado na ansiedade, sem chamar de bênção o que veio da carne.",
+  "Levantar a cabeça e olhar para cima, e não para a circunstância ou para o prognóstico.",
+  "Aceitar deixar o ambiente de onde Deus já tirou para viver algo novo.",
+  "Orar para que a mente seja limpa e recusar comportamentos que comprometem o propósito."
+ ],
+ "apelo": {"t": "36:36", "tipo": "libertacao", "resumo": "Conduz uma oração de limpeza da mente e de recusa dos erros repetidos pela família. Declara quebradas as correntes espirituais e fecha com uma música sobre ser livre."},
+ "cuidados": [
+  {"t": "10:29", "tipo": "fato", "nota": "Diz que Sara ficou 20 anos sem engravidar antes de propor Agar. Gênesis 16:3 fala em dez anos em Canaã."},
+  {"t": "14:20", "tipo": "fato", "nota": "Liga as guerras do Oriente Médio à briga entre Ismael e Isaque, e árabes e judeus como descendentes de cada um. Simplifica uma questão histórica complexa."},
+  {"t": "19:32", "tipo": "doutrina", "nota": "Atribui à ansiedade as guerras de hoje, como as mortes de crianças em Gaza, e diz que a maioria das guerras da pessoa vem da própria ansiedade. É leitura dele."},
+  {"t": "31:12", "tipo": "conselho", "nota": "Afirma que muita coisa que aparece no físico tem causa espiritual. Não substitui avaliação médica de quem tem doença na coluna ou outra."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Os diálogos com outro pastor em marcas de troca de voz embaralham quem fala, e o final traz oração e canto sobrepostos."}
+}

@@ -1,0 +1,91 @@
+{
+ "video_id": "PSAxVcif590",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "39:28",
+ "fora_do_ensino": [
+  {"ini": "26:12", "fim": "30:05", "tipo": "louvor"},
+  {"ini": "39:28", "fim": "42:02", "tipo": "apelo"},
+  {"ini": "42:02", "fim": "43:20", "tipo": "aviso"}
+ ],
+ "texto_base": ["Êxodo 14:19-25"],
+ "tese": "Deus age de modo diferente do que a pessoa projeta, esconde e protege o seu povo dos inimigos, e quem abre mão do próprio desenho passa a andar por caminhos revelados por ele.",
+ "resumo": "Ele abre explicando o que o povo cantava no louvor: diante do trovão no monte, o povo teve medo e terceirizou o relacionamento com Deus. Descreve a planta do tabernáculo e o santo dos santos e volta ao Êxodo 14. O vento oriental soprou a noite toda, então o milagre foi gradual, e o testemunho do terno bege mostra que milagre diferente do esperado continua sendo milagre. Depois lê a nuvem que clareava o campo de Israel e escurecia o dos egípcios, como um insulfilm, e as rodas tiradas dos carros de Faraó. Fecha dizendo que o tabernáculo foi revelação, não projeto, e que Moisés trilhou um caminho revelado. Termina convidando a igreja a voltar na segunda seguinte com três pessoas.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Tabernáculo como revelação", "ideia": "O tabernáculo na terra era réplica do que Deus mostrou a Moisés no céu. Ele explica o louvor cantado: diante do trovão no monte, o povo teve medo e terceirizou o relacionamento com Deus."},
+  {"t": "03:57", "titulo": "A planta e o santo dos santos", "ideia": "Descreve o pátio, o altar, a pia, o véu e as duas repartições. No santo dos santos ficava a arca, e só o sumo sacerdote entrava, uma vez por ano, no dia da expiação."},
+  {"t": "06:32", "titulo": "O vento oriental", "ideia": "Contextualiza a saída do Egito e lê Êxodo 14:21: o vento soprou toda aquela noite, então o milagre foi gradual e não instantâneo."},
+  {"t": "09:11", "titulo": "Milagre diferente do esperado", "ideia": "Conta o testemunho do terno bege e conclui que o que foge do projeto da pessoa não deixa de ser milagre. Muito milagre já está sendo vivido sem ser reconhecido."},
+  {"t": "14:24", "titulo": "O mar aberto para outro", "ideia": "O mar se fechou sobre os egípcios: quem quer atravessar o mar que Deus abriu para outra pessoa não consegue. Destaca o contraste entre os hebreus a pé e o exército de Faraó."},
+  {"t": "15:44", "titulo": "A nuvem que escondia", "ideia": "Em Êxodo 14:19-20, uma única nuvem clareava o campo de Israel e escurecia o dos egípcios, como um insulfilm. Livramento nem sempre é velocidade: é Deus escondendo."},
+  {"t": "19:46", "titulo": "Promessa de proteção", "ideia": "Declara sobre a igreja que os inimigos não vão alcançá-la e lê Isaías 54:17."},
+  {"t": "23:28", "titulo": "As rodas dos carros", "ideia": "Em Êxodo 14:25, Deus tirou as rodas dos carros de Faraó. Uns confiam em carros, mas Deus sabe atrasar os inimigos e avançar quem confia nele."},
+  {"t": "30:05", "titulo": "Revelação e não desenho", "ideia": "Deus não mandou inventar um lugar para ele aparecer: revelou como queria ser conhecido. O novo nível vem quando a pessoa abre mão do seu desenho."},
+  {"t": "34:01", "titulo": "Caminhos revelados", "ideia": "Em Salmos 103:7, Deus revelou os seus caminhos a Moisés. Moisés deixou o caminho comum, a corrida dos ratos, pelo caminho revelado, e Deus faz em meses o que a pessoa não viveu a vida toda."}
+ ],
+ "temas": ["milagres-e-sobrenatural", "palavra-e-revelacao", "batalha-espiritual", "tabernaculo-e-tipologia", "destino-e-direcao"],
+ "situacoes": [
+  {"id": "sem-resultado", "t": "11:48", "nota": "Muito milagre já está sendo vivido e só precisa ser reconhecido."},
+  {"id": "ansioso", "t": "18:20", "nota": "Quem não consegue dormir de inquietação é chamado a descansar o coração, porque Deus guarda a pessoa e a casa."},
+  {"id": "criticas", "t": "17:01", "nota": "Quando o inimigo tenta pegar, Deus esconde: o livramento não vem da velocidade da pessoa."},
+  {"id": "gigante", "t": "23:28", "nota": "Dois milhões de hebreus a pé diante do exército de Faraó: Deus tirou as rodas dos carros."},
+  {"id": "sem-recursos", "t": "24:50", "nota": "Mesmo sem recurso nem padrinho, Deus sabe fazer a pessoa avançar e dificultar os inimigos."},
+  {"id": "sem-direcao", "t": "36:37", "nota": "Quem não tem clareza sobre o caminho vai receber caminhos revelados por Deus."}
+ ],
+ "personagens": ["Moisés", "Faraó"],
+ "passagens": [
+  {"ref": "Êxodo 14:21", "t": "06:32", "uso": "O vento oriental soprou a noite toda: milagre gradual."},
+  {"ref": "Êxodo 14:27-28", "t": "14:24", "uso": "O mar se fechou sobre os egípcios que tentaram atravessar."},
+  {"ref": "Êxodo 14:19-20", "t": "15:44", "uso": "Uma única nuvem clareava Israel e escurecia os egípcios."},
+  {"ref": "Salmos 91:7", "t": "19:46", "uso": "Mil cairão ao lado, dez mil à direita, mas não atingirá o fiel."},
+  {"ref": "Isaías 54:17", "t": "21:25", "uso": "Toda ferramenta preparada contra a pessoa não prosperará."},
+  {"ref": "Êxodo 14:25", "t": "23:28", "uso": "Deus tirou as rodas dos carros de Faraó."},
+  {"ref": "Salmos 20:7", "t": "24:50", "uso": "Uns confiam em carros, mas nós faremos menção do nome do Senhor."},
+  {"ref": "Salmos 103:7", "t": "34:01", "uso": "Deus revelou os seus caminhos a Moisés."},
+  {"ref": "Eclesiastes 5:5", "t": "40:45", "uso": "É melhor não fazer voto do que fazer e não cumprir."}
+ ],
+ "achados": [
+  {"t": "02:38", "ref": null, "observacao": "Quando Deus desceu no monte com trovão e vento para falar com o povo, o povo tirou o corpo fora e pediu que Moisés subisse no lugar deles.", "conclusao": "O intuito de Deus era falar com a nação, mas o medo fez o povo terceirizar o relacionamento com ele."},
+  {"t": "07:54", "ref": "Êxodo 14:21", "observacao": "O texto diz que o vento era oriental e que soprou o mar toda aquela noite.", "conclusao": "O milagre foi gradual e não instantâneo. Nem sempre Deus trabalha como se espera, e isso não o torna menos milagre."},
+  {"t": "14:24", "ref": "Êxodo 14:27-28", "observacao": "O mar se abriu para o povo hebreu e se fechou quando os egípcios tentaram passar.", "conclusao": "Quando Deus abre o mar para um, não adianta outro querer entrar: muita gente quer atravessar o mar que Deus abriu para outra pessoa."},
+  {"t": "15:44", "ref": "Êxodo 14:19-20", "observacao": "Há uma única nuvem, e ela clareia a noite para Israel e é trevas para os egípcios.", "conclusao": "Funciona como um insulfilm: os hebreus viam os egípcios, mas os egípcios não viam os hebreus. O livramento nem sempre vem da velocidade, mas de Deus esconder."},
+  {"t": "23:28", "ref": "Êxodo 14:25", "observacao": "O texto diz que Deus tirou as rodas dos carros e que os egípcios os governavam com dificuldade.", "conclusao": "A confiança de Faraó estava em carros, cavalos e cavaleiros, e Deus sabe como atrasar os inimigos."},
+  {"t": "30:05", "ref": null, "observacao": "Deus não disse a Moisés para inventar uma tenda para ele aparecer: disse que ia revelar como queria ser conhecido.", "conclusao": "O tabernáculo foi revelação e não projeto arquitetônico. Um novo nível começa quando a pessoa para de viver no que desenhou e passa a viver no que Deus revelou."},
+  {"t": "35:19", "ref": "Salmos 103:7", "observacao": "O versículo diz que Deus revelou os seus caminhos a Moisés e aos israelitas os seus feitos maravilhosos.", "conclusao": "Moisés foi Moisés porque deixou de andar por um caminho comum para viver por um caminho revelado."}
+ ],
+ "frases": [
+  {"t": "02:38", "texto": "Mas o medo fez com que o povo terceirizasse o relacionamento deles com Deus.", "destaque": false},
+  {"t": "09:11", "texto": "Tem milagres que acontecem de forma diferente da que nós projetamos. Mas não é porque tá acontecendo de uma forma diferente que deixou de ser milagre.", "destaque": true},
+  {"t": "11:48", "texto": "Nem sempre o milagre é Deus te dar uma casa própria. Às vezes o milagre é só Deus não deixar o pão de cada dia faltar na sua mesa.", "destaque": false},
+  {"t": "11:48", "texto": "Tem muito milagre que você já tá vivendo, só precisa reconhecer.", "destaque": true},
+  {"t": "14:24", "texto": "Quando Deus abre o mar para um, não adianta você querer entrar.", "destaque": false},
+  {"t": "17:01", "texto": "Não é porque você é veloz. Não é porque você é ligeiro. É porque toda vez que o diabo tentou te pegar, Deus te escondeu.", "destaque": false},
+  {"t": "17:01", "texto": "Uma coisa é quando você escapa, outra coisa é quando Deus te esconde e te livra.", "destaque": true},
+  {"t": "24:50", "texto": "Toda vez que você quer fazer, Deus para para deixar você fazer. Agora toda vez que você confia, Deus faz por você.", "destaque": false},
+  {"t": "31:24", "texto": "Eu vou te revelar como eu quero ser conhecido.", "destaque": true},
+  {"t": "31:24", "texto": "Você começa a viver um novo nível em Deus quando você tem coragem de abrir mão do teu desenho para começar a viver a revelação.", "destaque": true},
+  {"t": "35:19", "texto": "Moisés deixou de andar por um caminho comum para começar a viver por um caminho revelado.", "destaque": false},
+  {"t": "36:37", "texto": "Quando você trilha um caminho revelado, Deus faz em meses.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "09:11", "tipo": "testemunho", "titulo": "O terno bege", "resumo": "Sem dinheiro, orou pedindo a Deus um terno bege de 149 reais que viu num pastor. Na mesma semana um evangelista da rua lhe deu um terno bege, mas usado. Lição: o milagre veio diferente do que ele projetou, e continuou sendo milagre."},
+  {"t": "11:48", "tipo": "analogia", "titulo": "O que um dia foi oração", "resumo": "Lembra a quem orou para casar ou ter filhos e hoje reclama do cônjuge e das crianças: chama de peste o que um dia foi pedido."},
+  {"t": "13:08", "tipo": "humor", "titulo": "Pensou que vinha uma e veio outra", "resumo": "Brinca que a pessoa pediu um tipo de cônjuge e Deus mandou outro, para ilustrar o milagre que vem diferente do esperado."},
+  {"t": "17:01", "tipo": "analogia", "titulo": "O insulfilm", "resumo": "Compara a nuvem ao insulfilm do carro: quem está dentro vê quem está fora, e quem está fora não vê quem está dentro."}
+ ],
+ "aplicacoes": [
+  "Reconhecer os milagres que já vive, mesmo os que vieram diferentes do que projetou.",
+  "Confiar em Deus e não na própria velocidade nem nos próprios recursos.",
+  "Abrir mão do próprio desenho para andar pelo caminho que Deus revela.",
+  "Convidar no mínimo três pessoas para o culto da segunda seguinte e cumprir o voto feito."
+ ],
+ "apelo": {"t": "39:28", "tipo": "convite", "resumo": "Pede que cada um faça o voto de voltar na segunda seguinte com no mínimo três pessoas, avisa que é melhor não fazer voto do que não cumprir e chama quem veio pela primeira vez às primeiras poltronas."},
+ "cuidados": [
+  {"t": "06:32", "tipo": "fato", "nota": "Diz que a família ficou 430 anos no Egito, mas nem todo o período foi de escravidão, e dá idades de José. A cronologia é dele; conferir antes de citar."},
+  {"t": "09:11", "tipo": "doutrina", "nota": "Afirma que o mar se abriu de trás para frente e não de frente para trás. Êxodo 14:21 só diz vento oriental toda a noite; a direção é leitura dele."},
+  {"t": "14:24", "tipo": "fato", "nota": "Fala em aproximadamente 2 milhões de hebreus. É estimativa, o texto não traz o número direto."},
+  {"t": "17:01", "tipo": "doutrina", "nota": "Fala em uma unção de invisibilidade sobre a vida da pessoa, a partir da nuvem de Êxodo 14. É leitura dele, não está no texto."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor misturado à fala em vários trechos e nomes da plateia aparecem a todo momento; a pregação é entremeada por conversa com outros pastores."}
+}

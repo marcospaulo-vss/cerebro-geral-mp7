@@ -1,0 +1,19 @@
+[
+ {"n": 1, "slug": "proposito-chamado-e-destino", "titulo": "Propósito, chamado e destino", "temas": ["proposito-e-chamado", "destino-e-direcao"]},
+ {"n": 2, "slug": "provisao-dinheiro-e-generosidade", "titulo": "Provisão, dinheiro e generosidade", "temas": ["provisao-e-abundancia", "dinheiro-e-generosidade"]},
+ {"n": 3, "slug": "fe-ansiedade-e-espera", "titulo": "Fé, ansiedade e espera", "temas": ["fe-e-confianca", "ansiedade-medo-espera"]},
+ {"n": 4, "slug": "tempos-ciclos-e-recomecos", "titulo": "Tempos, ciclos e recomeços", "temas": ["tempos-estacoes-ciclos", "perdao-e-restauracao"]},
+ {"n": 5, "slug": "sonhos-e-visao", "titulo": "Sonhos e visão", "temas": ["sonhos-e-visao"]},
+ {"n": 6, "slug": "identidade-amor-e-cruz", "titulo": "Identidade, amor de Deus e cruz", "temas": ["identidade-e-escolha", "amor-e-graca", "cruz-e-salvacao"]},
+ {"n": 7, "slug": "presenca-adoracao-e-oracao", "titulo": "Presença, adoração e oração", "temas": ["presenca-e-intimidade", "adoracao-e-louvor", "oracao-jejum-consagracao", "espirito-santo-e-uncao"]},
+ {"n": 8, "slug": "palavra-revelacao-e-promessas", "titulo": "Palavra, revelação e promessas", "temas": ["palavra-e-revelacao", "promessas-de-deus"]},
+ {"n": 9, "slug": "obediencia-carater-e-responsabilidade", "titulo": "Obediência, caráter e responsabilidade", "temas": ["obediencia-e-entrega", "responsabilidade-e-carater", "pecado-e-arrependimento"]},
+ {"n": 10, "slug": "orgulho-humildade-e-maturidade", "titulo": "Orgulho, humildade e maturidade", "temas": ["orgulho-e-humildade", "maturidade-espiritual"]},
+ {"n": 11, "slug": "memoria-e-gratidao", "titulo": "Memória, gratidão e esquecimento", "temas": ["memoria-e-gratidao"]},
+ {"n": 12, "slug": "mente-e-coracao", "titulo": "Mente, coração e emoções", "temas": ["mente-e-coracao"]},
+ {"n": 13, "slug": "ambientes-posicionamento-e-familia", "titulo": "Ambientes, posicionamento e família", "temas": ["ambientes-e-relacionamentos", "posicionamento", "familia-e-casamento"]},
+ {"n": 14, "slug": "processo-sofrimento-e-batalha", "titulo": "Processo, sofrimento e batalha", "temas": ["sofrimento-e-processo", "batalha-espiritual"]},
+ {"n": 15, "slug": "servico-excelencia-e-lideranca", "titulo": "Serviço, excelência e liderança", "temas": ["servico-e-trabalho", "honra-e-lideranca", "igreja-e-comunhao"]},
+ {"n": 16, "slug": "milagres-e-carater-de-deus", "titulo": "Milagres, o impossível e o caráter de Deus", "temas": ["milagres-e-sobrenatural", "carater-de-deus"]},
+ {"n": 17, "slug": "tabernaculo", "titulo": "Tabernáculo e tipologia", "temas": ["tabernaculo-e-tipologia"]}
+]
