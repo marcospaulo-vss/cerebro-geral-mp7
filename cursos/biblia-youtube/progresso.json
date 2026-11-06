@@ -719,7 +719,8 @@
   771,
   772,
   773,
-  774
+  774,
+  775
  ],
  "historico": [
   {
@@ -10730,6 +10731,20 @@
    "bytes_texto": 76018,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/48-marcos.md",
+   "commit": "19111bbe"
+  },
+  {
+   "id": 775,
+   "tag": "[BIB-0775]",
+   "titulo": "Lucas — WEB",
+   "fim": "2026-11-05 22:10:53",
+   "segundos": 5.7,
+   "videos": 1,
+   "palavras": 24600,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 129408,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/49-lucas.md",
    "commit": ""
   }
  ],
@@ -11064,13 +11079,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 774,
-  "tag": "[BIB-0774]",
-  "titulo": "Marcos — WEB",
+  "msg_id": 775,
+  "tag": "[BIB-0775]",
+  "titulo": "Lucas — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:10:30",
+  "inicio": "2026-11-05 22:10:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

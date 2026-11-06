@@ -50,7 +50,7 @@ atualizado: 2026-11-05
 | [Malaquias](46-malaquias.md) | GodsWord | 09:18 | 1.731 | Legenda automática do YouTube (en-orig) |
 | [Mateus](47-mateus.md) | GodsWord | 2:06:36 | 22.903 | Legenda automática do YouTube (en-orig) |
 | [Marcos](48-marcos.md) | GodsWord | 1:16:07 | 14.313 | Legenda automática do YouTube (en-orig) |
-| Lucas | GodsWord | 2:12:40 | na fila | |
+| [Lucas](49-lucas.md) | GodsWord | 2:12:40 | 24.600 | Legenda automática do YouTube (en-orig) |
 | João | GodsWord | 1:42:42 | na fila | |
 | Atos | GodsWord | 1:58:59 | na fila | |
 | Romanos | GodsWord | 51:41 | na fila | |
