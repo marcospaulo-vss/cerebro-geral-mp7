@@ -742,7 +742,8 @@
   795,
   796,
   797,
-  798
+  798,
+  799
  ],
  "historico": [
   {
@@ -11075,6 +11076,20 @@
    "bytes_texto": 4118,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/72-judas.md",
+   "commit": "8f3ae889"
+  },
+  {
+   "id": 799,
+   "tag": "[BIB-0799]",
+   "titulo": "Apocalipse — WEB",
+   "fim": "2026-11-05 22:24:20",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 11524,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 60680,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/73-apocalipse.md",
    "commit": ""
   }
  ],
@@ -11410,13 +11425,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 798,
-  "tag": "[BIB-0798]",
-  "titulo": "Judas — WEB",
+  "msg_id": 799,
+  "tag": "[BIB-0799]",
+  "titulo": "Apocalipse — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:24:00",
+  "inicio": "2026-11-05 22:24:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
