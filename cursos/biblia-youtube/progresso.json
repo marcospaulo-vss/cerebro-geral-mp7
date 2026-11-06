@@ -728,7 +728,8 @@
   780,
   781,
   782,
-  783
+  783,
+  784
  ],
  "historico": [
   {
@@ -10865,6 +10866,20 @@
    "bytes_texto": 12378,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/57-filipenses.md",
+   "commit": "e609b053"
+  },
+  {
+   "id": 784,
+   "tag": "[BIB-0784]",
+   "titulo": "Colossenses — WEB",
+   "fim": "2026-11-05 22:16:58",
+   "segundos": 14.5,
+   "videos": 1,
+   "palavras": 2010,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 11540,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/58-colossenses.md",
    "commit": ""
   }
  ],
@@ -11199,13 +11214,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 783,
-  "tag": "[BIB-0783]",
-  "titulo": "Filipenses — WEB",
+  "msg_id": 784,
+  "tag": "[BIB-0784]",
+  "titulo": "Colossenses — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:16:28",
+  "inicio": "2026-11-05 22:16:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

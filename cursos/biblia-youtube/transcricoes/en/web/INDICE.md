@@ -59,7 +59,7 @@ atualizado: 2026-11-05
 | [Gálatas](55-galatas.md) | GodsWord | 16:45 | 3.120 | Legenda automática do YouTube (en-orig) |
 | [Efésios](56-efesios.md) | GodsWord | 16:52 | 3.089 | Legenda automática do YouTube (en-orig) |
 | [Filipenses](57-filipenses.md) | GodsWord | 12:26 | 2.221 | Legenda automática do YouTube (en-orig) |
-| Colossenses | GodsWord | 11:28 | na fila | |
+| [Colossenses](58-colossenses.md) | GodsWord | 11:28 | 2.010 | Legenda automática do YouTube (en-orig) |
 | 1 Tessalonicenses | CISK AudioWorks | 12:34 | na fila | |
 | 2 Tessalonicenses | CISK AudioWorks | 06:48 | na fila | |
 | 1 Timóteo | CISK AudioWorks | 16:35 | na fila | |
