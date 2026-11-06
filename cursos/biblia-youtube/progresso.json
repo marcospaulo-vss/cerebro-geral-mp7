@@ -773,7 +773,8 @@
   169,
   170,
   171,
-  173
+  173,
+  174
  ],
  "historico": [
   {
@@ -11540,6 +11541,20 @@
    "bytes_texto": 8823,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/42-habacuque.md",
+   "commit": "2822a404"
+  },
+  {
+   "id": 174,
+   "tag": "[BIB-0174]",
+   "titulo": "Sofonias — ARC",
+   "fim": "2026-11-05 23:00:30",
+   "segundos": 23.3,
+   "videos": 3,
+   "palavras": 1514,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 9346,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/43-sofonias.md",
    "commit": ""
   }
  ],
@@ -11883,13 +11898,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 173,
-  "tag": "[BIB-0173]",
-  "titulo": "Habacuque — ARC",
+  "msg_id": 174,
+  "tag": "[BIB-0174]",
+  "titulo": "Sofonias — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:59:32",
+  "inicio": "2026-11-05 23:00:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
