@@ -1,0 +1,91 @@
+{
+ "video_id": "LnuNj1N1aeE",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:19",
+ "fim_ensino": "37:32",
+ "fora_do_ensino": [
+  {"ini": "12:00", "fim": "17:39", "tipo": "louvor"},
+  {"ini": "29:31", "fim": "32:10", "tipo": "louvor"},
+  {"ini": "37:32", "fim": "41:32", "tipo": "apelo"},
+  {"ini": "41:32", "fim": "46:49", "tipo": "oracao"}
+ ],
+ "texto_base": ["Lucas 5:1-11"],
+ "tese": "Jesus entra no barco vazio de Pedro porque não escolhe por falta de opção nem pelo que a pessoa tem a oferecer, e antes de resolver o problema quer resolver a pessoa, dando uma missão maior que a pesca.",
+ "resumo": "Ele prega Lucas 5 a partir do barco de Pedro. Havia dois barcos à beira do lago e Jesus entrou no de Simão, que estava vazio: a escolha não nasce da falta de opção nem do que a pessoa pode oferecer. O barco vazio abre espaço para Jesus, e a frustração de uma noite sem peixe prepara a melhor experiência. Antes da pesca, Jesus pregou: Deus quer resolver a pessoa, não só o problema. Pedro lança a rede sob a palavra, sujeitando a própria técnica. O barco cheio quase afunda, por isso o sucesso pede cuidado e partilha. Termina na missão: Pedro deixa tudo para seguir Jesus e descobre o propósito.",
+ "movimentos": [
+  {"t": "01:19", "titulo": "O barco que Jesus escolhe", "ideia": "Havia dois barcos e Jesus entrou no de Simão. A escolha dele não é por falta de opção, mas pela soberania de Deus, que é incontestável."},
+  {"t": "05:19", "titulo": "Um barco vazio", "ideia": "Jesus escolhe o barco sem peixe. Muita gente só aparece quando há algo a oferecer, mas Jesus não está interessado no que a pessoa pode dar."},
+  {"t": "08:01", "titulo": "Espaço para Jesus", "ideia": "Se o barco estivesse cheio, não haveria espaço para ele. Um dia a pessoa vai agradecer por algumas pescas terem dado errado."},
+  {"t": "09:20", "titulo": "Tudo foi emprestado", "ideia": "Jesus pegou o barco emprestado, como o ventre, a manjedora, a casa da ceia, a cruz e o túmulo. A única casa que ele comprou, com sangue, é a pessoa."},
+  {"t": "17:39", "titulo": "Antes da pesca, a palavra", "ideia": "Jesus pregou antes do milagre. Deus quer resolver a pessoa, não só o problema: o peixe muda a realidade, a palavra muda a mentalidade."},
+  {"t": "21:31", "titulo": "Sem Jesus no barco", "ideia": "A noite sem peixe não foi falta de peixe no mar, foi falta de Jesus no barco. A maior experiência pode vir depois da maior frustração."},
+  {"t": "22:51", "titulo": "Sob a tua palavra", "ideia": "Pedro lança a rede sob a palavra, sujeitando técnica, experiência e capacidade. Quem ouve e não pratica tem só informação, não revelação."},
+  {"t": "32:10", "titulo": "O perigo do barco cheio", "ideia": "O barco vazio não corria risco, o cheio quase afundou. Lidar com sucesso é mais difícil que lidar com fracasso, e a saída de Pedro foi chamar outros barcos."},
+  {"t": "36:11", "titulo": "Da bênção à missão", "ideia": "Jesus dá a Pedro uma missão, não só uma bênção. Pedro deixa barco, redes e peixes, e o propósito é a maior fortuna que alguém pode achar."}
+ ],
+ "temas": ["identidade-e-escolha", "obediencia-e-entrega", "palavra-e-revelacao", "proposito-e-chamado", "orgulho-e-humildade"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "06:42", "nota": "Jesus escolhe o barco vazio e não quer nada em troca: o valor da pessoa não está no que ela oferece."},
+  {"id": "sem-resultado", "t": "08:01", "nota": "Algumas pescas dão errado para abrir espaço a Jesus, e um dia a pessoa vai agradecer por isso."},
+  {"id": "orgulho", "t": "24:10", "nota": "Quem não vive o que Deus tem muitas vezes não consegue sujeitar a própria habilidade à palavra."},
+  {"id": "bom-momento", "t": "32:10", "nota": "Quando o barco enche é mais perigoso do que na prova: cuidado com o desequilíbrio e compartilhe a bênção."},
+  {"id": "sem-direcao", "t": "36:11", "nota": "O propósito só se descobre seguindo a Jesus, e é a maior fortuna que um homem pode encontrar."},
+  {"id": "afastado", "t": "37:32", "nota": "Convida quem se afastou da missão e quer voltar a viver o propósito."}
+ ],
+ "personagens": ["Pedro", "Jesus"],
+ "passagens": [
+  {"ref": "Lucas 5:1-11", "t": "01:19", "uso": "Texto-base: Jesus no barco de Simão e a pesca maravilhosa."},
+  {"ref": "Mateus 28:20", "t": "10:39", "uso": "Jesus promete estar com a pessoa todos os dias."},
+  {"ref": "Romanos 12:2", "t": "20:15", "uso": "Transformar-se pela renovação da mente, não só mudar de realidade."},
+  {"ref": "João 15:5", "t": "21:31", "uso": "Sem Jesus nada se pode fazer."},
+  {"ref": "Mateus 7:24-27", "t": "28:12", "uso": "Quem ouve e pratica constrói na rocha, quem só ouve constrói na areia."},
+  {"ref": "Lucas 5:10", "t": "36:11", "uso": "Pedro passa a ser pescador de homens."},
+  {"ref": "1 Coríntios 11:28-29", "t": "41:32", "uso": "Examinar-se antes de participar da ceia."}
+ ],
+ "achados": [
+  {"t": "02:39", "ref": "Lucas 5:3", "observacao": "Havia dois barcos junto à praia e Jesus entrou no de Simão, quando havia outros melhores e mais estruturados.", "conclusao": "A escolha de Jesus não é por falta de opção, e a soberania de Deus é incontestável: ele escolhe quem quer."},
+  {"t": "03:59", "ref": "Lucas 5:3", "observacao": "Jesus entrou no barco de Pedro, que estava vazio, porque Pedro trabalhou a noite toda e não pescou nada.", "conclusao": "Jesus escolhe barco vazio: ele não está interessado no que a pessoa pode oferecer."},
+  {"t": "09:20", "ref": "Lucas 5:3", "observacao": "Jesus não tomou o barco, pegou emprestado, como o útero, a manjedora, a casa da última ceia, a cruz e o túmulo.", "conclusao": "A única casa que Jesus comprou, e com sangue, são as pessoas, porque ele quer fazer morada todos os dias."},
+  {"t": "17:39", "ref": "Lucas 5:3", "observacao": "Antes de convidar Pedro para a pesca maravilhosa, Jesus pregou a palavra.", "conclusao": "Não adianta barco cheio de peixes e alma vazia de pão: Deus quer resolver a pessoa, e o resto se resolve."},
+  {"t": "22:51", "ref": "Lucas 5:5", "observacao": "Pedro diz que lançará a rede 'sob' a tua palavra, e ele estava acostumado a pescar por cima, pela técnica.", "conclusao": "Sujeitar toda a técnica, a capacidade e a experiência à palavra é o que destrava o que Deus tem."},
+  {"t": "32:10", "ref": "Lucas 5:7", "observacao": "O barco vazio não corria risco de afundar, mas cheio de peixes o texto diz que quase foi a pique.", "conclusao": "É mais perigoso lidar com sucesso do que com fracasso."},
+  {"t": "34:50", "ref": "Lucas 5:7", "observacao": "A estratégia de Pedro para o barco não afundar foi chamar outros barcos.", "conclusao": "A bênção que só envolve a própria pessoa não é bênção: o que não serve ao reino não serve para nada."}
+ ],
+ "frases": [
+  {"t": "02:39", "texto": "Deus não te escolheu por falta de opção.", "destaque": false},
+  {"t": "03:59", "texto": "Deus escolhe quem quer, usa quem quer, levanta quem quer e ninguém tem nada a ver com isso.", "destaque": false},
+  {"t": "05:19", "texto": "Valorize quem tá com você na tempestade, porque em dias de sol a praia sempre fica cheia.", "destaque": false},
+  {"t": "06:42", "texto": "A maioria dos homens se relacionam por interesse.", "destaque": false},
+  {"t": "08:01", "texto": "Ainda bem que esse barco tava vazio, porque se ele tivesse cheio, não teria espaço para Jesus nele.", "destaque": true},
+  {"t": "08:01", "texto": "Um dia você vai agradecer por algumas pescas terem dado erradas.", "destaque": true},
+  {"t": "18:57", "texto": "Porque não adianta um barco cheio de peixes e alma vazia de pão.", "destaque": true},
+  {"t": "18:57", "texto": "Antes de Deus resolver o seu problema, Deus tá interessado em resolver você.", "destaque": true},
+  {"t": "20:15", "texto": "Um peixe vai resolver o teu problema momentâneo.", "destaque": true},
+  {"t": "21:31", "texto": "Não é porque o mar estava sem peixe, é porque Jesus não estava no barco.", "destaque": false},
+  {"t": "21:31", "texto": "A maior experiência da sua vida pode vir após a sua maior frustração.", "destaque": true},
+  {"t": "28:12", "texto": "Porque palavra de Deus sem ser colocada em prática é apenas informação, não é revelação.", "destaque": false},
+  {"t": "32:10", "texto": "É muito mais perigoso lidar com sucesso do que com fracasso.", "destaque": false},
+  {"t": "36:11", "texto": "Aquilo que não serve pro reino não serve para nada.", "destaque": false},
+  {"t": "37:32", "texto": "Sabe qual é os dois dias mais importantes na vida de um homem? Primeiro é o dia que ele nasce. Segundo é o dia que ele descobre porque nasceu.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:19", "tipo": "testemunho", "titulo": "O mar da Galileia", "resumo": "Em Israel ficou hospedado de frente para o lago, e na madrugada chorou olhando para ele, pensando que ali Jesus acalmou a tempestade e Pedro caminhou sobre as águas."},
+  {"t": "06:42", "tipo": "testemunho", "titulo": "O dia em que o barco estiver vazio", "resumo": "Diz que hoje tem força e convites, mas no dia em que ninguém mais o quiser nem o seguir nas redes, sabe que Jesus ainda estará no barco dele."},
+  {"t": "10:39", "tipo": "analogia", "titulo": "A casa de três dias", "resumo": "Explica por que Jesus não comprou um túmulo: ninguém compra uma casa para passar só três dias nela."},
+  {"t": "25:35", "tipo": "humor", "titulo": "A subida ao monte a pé", "resumo": "Conta que subia a pé 30 minutos para orar, sem receber carona dos irmãos de carro, e pensava em atropelar quando comprasse o seu. Usa a cena para falar de quem humilha a si mesmo."}
+ ],
+ "aplicacoes": [
+  "Entregar o barco vazio a Jesus, sem esperar ter algo a oferecer.",
+  "Lançar a rede sob a palavra, sujeitando a técnica e a experiência ao que Deus diz.",
+  "Praticar o que ouve, para a palavra deixar de ser informação e virar revelação.",
+  "Compartilhar a bênção e cuidar do equilíbrio quando o barco encher.",
+  "Buscar a missão, e não só a bênção."
+ ],
+ "apelo": {"t": "37:32", "tipo": "reconciliacao", "resumo": "Chama quem se afastou da missão e quer voltar a viver o propósito. Muitos vão à frente para orar, depois da ceia e de uma oração por restauração e libertação."},
+ "cuidados": [
+  {"t": "21:31", "tipo": "fato", "nota": "Diz que a pesca vem 'no outro dia'. No texto de Lucas 5, Jesus manda lançar a rede na mesma manhã, logo depois da noite sem peixe."},
+  {"t": "25:35", "tipo": "fato", "nota": "Afirma que 'os humilhados serão exaltados' não está na Bíblia, só 'aquele que humilha a si mesmo'. Mateus 23:12 e Lucas 14:11 trazem a frase com 'quem se humilhar'. É destaque da leitura dele."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e conversa informal entram no meio da fala, principalmente de 12:00 a 17:39 e de 29:31 a 32:10."}
+}

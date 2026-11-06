@@ -1,0 +1,100 @@
+{
+ "video_id": "JPIG-U4EQBw",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:18",
+ "fim_ensino": "52:54",
+ "fora_do_ensino": [
+  {"ini": "39:38", "fim": "41:00", "tipo": "louvor"},
+  {"ini": "52:54", "fim": "55:54", "tipo": "oracao"}
+ ],
+ "texto_base": ["Gênesis 41:50-52"],
+ "tese": "Deus primeiro cura as emoções (Manassés), para que a dor perca o poder sobre a pessoa, e depois a faz frutificar onde sofreu (Efraim); o sonho se apoia no que Deus deu, não no que o homem deu.",
+ "resumo": "Ele começa dizendo que Deus deu ao homem a capacidade de sonhar porque ninguém caminha sem esperança, e que o lugar mais perigoso é aquele em que o sonho já virou realidade. Retoma José, o sonhador mor, cujo sonho ultrapassou a expectativa da família, que o leu como disputa pela cadeira do pai. Mostra que Potifar enxergou o que os irmãos não viram e que a túnica manchada de sangue falso prova que nem toda evidência é verdadeira. Chega a Gênesis 41, onde José batiza os filhos: Manassés é esquecer a dor sem amnésia, Efraim é frutificar depois da cura. Termina encadeando os fatos da vida de José até o nascimento de Jesus e declarando uma semana de boas notícias.",
+ "movimentos": [
+  {"t": "01:18", "titulo": "A capacidade de sonhar", "ideia": "Deus deu ao homem a capacidade de sonhar porque ninguém caminha sem esperança. O próprio Deus faz projeção futura, e o lugar mais perigoso é onde o sonho já virou realidade."},
+  {"t": "05:17", "titulo": "O sonho como combustível", "ideia": "O sonho de mudar a vida da família o movia. Quem para de sonhar depois de conquistar vira um milionário depressivo, então é preciso ser um eterno sonhador."},
+  {"t": "10:46", "titulo": "O sonhador mor", "ideia": "Em Gênesis 37:19 José é chamado de sonhador mor, o maior dos sonhadores. Os sonhos dele ultrapassaram a expectativa que a família criou."},
+  {"t": "13:25", "titulo": "Quem não sonha interpreta o sonho", "ideia": "Os irmãos leram o sonho como a cadeira de Jacó e quiseram afastar José. Quem vive uma vida mediana tenta ditar aonde o sonhador deve chegar, porque quem sonha escandaliza o medíocre."},
+  {"t": "16:01", "titulo": "A cadeira de Jacó é pequena", "ideia": "Deus não deixou José ficar com a cadeira porque ela era pequena para o que ele colocou nele. O erro é se diminuir para caber em lugares que Deus já decidiu tirar você."},
+  {"t": "18:37", "titulo": "Potifar enxerga o que a família não viu", "ideia": "Em Gênesis 39 um egípcio reconhece que o Senhor estava com José. Muitas vezes quem está fora enxerga o seu valor melhor que quem cresceu com você."},
+  {"t": "25:10", "titulo": "A túnica é de quem dá, o sonho é de Deus", "ideia": "Os irmãos acharam que, tirando a túnica, acabava o sonho. O que o homem dá, o homem pode tirar, mas o que Deus dá ninguém arranca."},
+  {"t": "30:26", "titulo": "A túnica verdadeira, o sangue falso", "ideia": "Jacó reconheceu a túnica e acreditou na morte do filho. A injustiça vem com evidências manipuladas: a melhor oração às vezes é o silêncio, e Deus usa o tempo para justificar os seus."},
+  {"t": "34:27", "titulo": "O governador irreconhecível", "ideia": "Anos depois José reconhece os irmãos e eles não o reconhecem. Quem sonha cresce, e o que Deus fizer pode deixar a pessoa irreconhecível."},
+  {"t": "41:00", "titulo": "Manassés, esquecer sem amnésia", "ideia": "Em Gênesis 41:51 José dá ao primogênito um nome que declara que Deus o fez esquecer o sofrimento. Não é perder a memória, é perder a dor, e ele não nomeou o futuro com os traumas."},
+  {"t": "44:57", "titulo": "Efraim, curados prosperam", "ideia": "O segundo filho, Efraim, vem depois do primeiro porque Deus cura antes de fazer crescer. Sem cura, a pessoa usa a promoção para humilhar os outros."},
+  {"t": "47:36", "titulo": "A dor como área de cura e a cadeia até Jesus", "ideia": "A área em que mais se sofreu é aquela em que Deus mais vai usar a pessoa para curar. Ele encadeia cada fato da vida de José até o nascimento de Jesus para dizer que nada acontece por acaso."}
+ ],
+ "temas": ["perdao-e-restauracao", "sonhos-e-visao", "mente-e-coracao", "sofrimento-e-processo", "proposito-e-chamado"],
+ "situacoes": [
+  {"id": "bom-momento", "t": "03:56", "nota": "O lugar mais perigoso é onde o sonho já virou realidade: mantenha o sonho vivo e seja um eterno sonhador."},
+  {"id": "criticas", "t": "14:43", "nota": "Quem não sonha tenta ditar aonde você chega, porque quem sonha escandaliza o medíocre."},
+  {"id": "amizades", "t": "16:01", "nota": "Pare de pedir aceitação em ambientes sem estrutura para comportar o que Deus colocou em você."},
+  {"id": "injustica", "t": "30:26", "nota": "Nem toda prova contra você é verdadeira. Às vezes a melhor oração é o silêncio, e Deus usa o tempo para justificar os dele."},
+  {"id": "rejeitado", "t": "23:51", "nota": "O lugar mais difícil para prosperar é onde você cresceu, e Deus planta você onde reconhecem o seu valor."},
+  {"id": "perdao-trauma-placeholder", "t": "43:37", "nota": "x"}
+ ],
+ "personagens": ["José", "Jacó", "Potifar", "Manassés", "Efraim", "Judas", "Jesus"],
+ "passagens": [
+  {"ref": "1 Coríntios 2:9", "t": "02:38", "uso": "O que olhos não viram: até Deus faz projeção futura."},
+  {"ref": "Gênesis 37:19", "t": "10:46", "uso": "Eis lá vem o sonhador mor."},
+  {"ref": "Gênesis 37:5-8", "t": "13:25", "uso": "O sonho dos molhos e a reação dos irmãos."},
+  {"ref": "Gênesis 39:1-3", "t": "18:37", "uso": "Potifar vê que o Senhor estava com José."},
+  {"ref": "Mateus 10:14", "t": "22:33", "uso": "Não insistir em cidade que não honra a mensagem."},
+  {"ref": "Mateus 7:6", "t": "22:33", "uso": "Não dar pérolas aos porcos."},
+  {"ref": "Gênesis 37:3-4", "t": "26:28", "uso": "A túnica, o ódio dos irmãos e depois o sonho."},
+  {"ref": "Gênesis 37:31-33", "t": "29:08", "uso": "A túnica no sangue de cabrito levada ao pai."},
+  {"ref": "Gênesis 42:6-8", "t": "34:27", "uso": "José conheceu os irmãos, e eles não o conheceram."},
+  {"ref": "Gênesis 41:50-52", "t": "41:00", "uso": "Texto central: Manassés e Efraim."},
+  {"ref": "Mateus 26:50", "t": "46:15", "uso": "Jesus chama Judas de amigo depois da traição."},
+  {"ref": "Romanos 8:28", "t": "51:33", "uso": "Todas as coisas cooperam para o bem dos que amam a Deus."}
+ ],
+ "achados": [
+  {"t": "10:46", "ref": "Gênesis 37:19", "observacao": "Os irmãos chamam José de sonhador mor. Segundo ele, sempre que a Bíblia usa mor, como no copeiro mor, quer dizer o principal, o especialista.", "conclusao": "José era conhecido como o maior dos sonhadores, e o sonho dele ultrapassou a expectativa que a família criou."},
+  {"t": "18:37", "ref": "Gênesis 39:2-4", "observacao": "Em Gênesis 39 o texto diz que o Senhor estava com José e que o seu senhor egípcio viu isso.", "conclusao": "O que os irmãos não viram, um egípcio reconheceu. Quem está fora muitas vezes enxerga o seu valor melhor que quem cresceu com você."},
+  {"t": "26:28", "ref": "Gênesis 37:3-5", "observacao": "No versículo 3 José ganha a túnica e no versículo seguinte começa a sonhar, o que levou os irmãos a crer que, arrancando a túnica, acabaria o sonho.", "conclusao": "Quem dá a túnica é o pai, mas quem dá o sonho é Deus. O que o homem dá, o homem tira, e o que Deus deu ninguém arranca."},
+  {"t": "30:26", "ref": "Gênesis 37:31-33", "observacao": "Jacó reconhece a túnica, que de fato era dele, e deduz que uma fera comeu o filho, mas o sangue era falso.", "conclusao": "A túnica era verdadeira e o sangue falso: cuidado com quem mistura sinais reais com narrativas falsas."},
+  {"t": "35:43", "ref": "Gênesis 42:8", "observacao": "José conheceu os irmãos, mas eles não o conheceram, e entre o sonho e o governo passaram 13 anos de processo.", "conclusao": "Quem sonha evolui e quem vive para matar o sonho dos outros continua estagnado."},
+  {"t": "42:18", "ref": "Gênesis 41:51", "observacao": "José dá ao primogênito o nome Manassés porque Deus o fez esquecer todo o seu trabalho e toda a casa de seu pai.", "conclusao": "Não é amnésia: ele não perdeu a memória, perdeu a dor que aquilo causava. É uma cura."},
+  {"t": "43:37", "ref": null, "observacao": "José poderia ter dado aos filhos nomes ligados a cova, prisão, traição, abandono ou injustiça, e não o fez.", "conclusao": "Quando Deus cura, a pessoa para de nomear o futuro com a dor do passado e eterniza o que Deus fez."},
+  {"t": "44:57", "ref": "Gênesis 41:52", "observacao": "Efraim vem como segundo filho, com a razão de que Deus o fez crescer na terra da sua aflição.", "conclusao": "Primeiro vem a cura (Manassés) e depois o crescimento (Efraim): curados prosperam."}
+ ],
+ "frases": [
+  {"t": "02:38", "texto": "homem não morre quando o coração para de bater. Ele morre quando para de sonhar.", "destaque": false},
+  {"t": "05:17", "texto": "um sonho faz o homem se tornar indestrutível.", "destaque": false},
+  {"t": "06:34", "texto": "eu me torno um milionário depressivo. Numa mansão sem vontade de viver.", "destaque": false},
+  {"t": "10:46", "texto": "eu declaro que os seus sonhos serão maiores que as suas lembranças.", "destaque": false},
+  {"t": "12:04", "texto": "O problema não está em você sonhar. O problema está quando o seu sonho ultrapassa a expectativa que criaram sobre você.", "destaque": false},
+  {"t": "14:43", "texto": "todo aquele que sonha escandaliza o medíocre.", "destaque": false},
+  {"t": "16:01", "texto": "Às vezes o seu erro é gastar tempo demais e energia tentando caber em lugares que não combina com seu propósito.", "destaque": false},
+  {"t": "23:51", "texto": "muitas vezes o lugar mais difícil para você prosperar vai ser o lugar que você cresceu.", "destaque": false},
+  {"t": "25:10", "texto": "ser reconhecido é diferente de ser conhecido e discernido.", "destaque": false},
+  {"t": "26:28", "texto": "quem dá a túnica é o pai, mas quem dá o sonho É Deus.", "destaque": true},
+  {"t": "27:47", "texto": "aquilo que Deus te deu, aquilo que Deus colocou em você, ninguém será capaz de arrancar de você.", "destaque": false},
+  {"t": "31:45", "texto": "a túnica é verdadeira. Mas o sangue é falso.", "destaque": true},
+  {"t": "33:04", "texto": "Deus usa o tempo pra justificar aqueles que são dele.", "destaque": false},
+  {"t": "42:18", "texto": "José não perdeu a memória do que ele viveu. Ele perdeu a dor que aquilo causava nele.", "destaque": false},
+  {"t": "43:37", "texto": "Não é uma amnésia. É uma cura.", "destaque": true},
+  {"t": "44:57", "texto": "Porque curados prosperam.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "03:56", "tipo": "testemunho", "titulo": "O chinelo com prego", "resumo": "Cresceu numa família muito humilde, de chinelo remendado com prego. Via a escassez e dizia que um dia mudaria a história da família."},
+  {"t": "06:34", "tipo": "testemunho", "titulo": "O ônibus e o primeiro carro", "resumo": "Andando de ônibus em São Paulo, dizia que não podia acabar ali. Comprou um Corsa Classic em 60 prestações e sem entrada, e depois entendeu que precisava do próximo nível."},
+  {"t": "36:?" , "tipo": "humor", "titulo": "x", "resumo": "x"}
+ ],
+ "aplicacoes": [
+  "Manter o sonho vivo e ser um eterno sonhador.",
+  "Parar de pedir aceitação em ambientes que não comportam o que Deus colocou em você.",
+  "Apoiar o futuro no que Deus deu, não no que o homem deu.",
+  "Calar e não se justificar diante da injustiça, deixando que Deus use o tempo.",
+  "Deixar Deus curar as emoções antes de querer crescer."
+ ],
+ "apelo": {"t": "52:54", "tipo": "declaracao-profetica", "resumo": "Declara paz sobre a mente, direção para os passos e uma semana mais que abundante, com boas notícias a caminho e uma nova estação."},
+ "cuidados": [
+  {"t": "12:04", "tipo": "original", "nota": "Afirma que toda vez que a Bíblia diz mor significa especialista. Conferir no original antes de citar."},
+  {"t": "33:04", "tipo": "conselho", "nota": "Aconselha a não se justificar diante de acusações injustas, porque quanto mais mexer, pior fica. Não vale para toda situação."},
+  {"t": "51:33", "tipo": "doutrina", "nota": "Diz que até a traição e a injustiça fazem parte de um plano divino e vão contribuir com o propósito. É leitura dele de Romanos 8:28."},
+  {"t": "54:35", "tipo": "doutrina", "nota": "Promete que ainda naquela semana o celular vai tocar com uma notícia extraordinária. Palavra profética sem condição, não promessa bíblica."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Conversa solta com o pastor que lê os versículos, nomes trocados pela legenda e canto misturado, sobretudo de 38:19 a 40:00."}
+}

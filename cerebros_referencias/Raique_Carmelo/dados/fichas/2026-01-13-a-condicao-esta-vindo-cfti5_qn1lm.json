@@ -1,0 +1,94 @@
+{
+ "video_id": "cFTi5_qn1lM",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "53:10",
+ "fora_do_ensino": [
+  {"ini": "38:35", "fim": "39:56", "tipo": "louvor"},
+  {"ini": "53:10", "fim": "56:01", "tipo": "louvor"},
+  {"ini": "56:01", "fim": "57:20", "tipo": "aviso"}
+ ],
+ "texto_base": ["Atos 12:1-10"],
+ "tese": "Quem espera ter condição para começar nunca começa: a ordem de Deus vem carregada de autoridade e a condição chega enquanto a pessoa obedece, como as algemas de Pedro, que só caíram quando ele se levantou.",
+ "resumo": "Ele lê Atos 12 e parte da perseguição à igreja primitiva: Herodes mata Tiago, prende Pedro e põe dezesseis soldados para vigiá-lo. Responde por que um morreu e o outro não: Deus tem propósitos diferentes, e na agenda dele Pedro só morreria velho. Para Herodes Pedro estava preso, mas para o céu estava guardado. Pedro dorme entre dois soldados, e dali vem o convite ao descanso de fé, que Deus mesmo pratica ao descansar satisfeito. Quando o anjo manda levantar, as algemas só caem na obediência: a condição vem enquanto a pessoa faz. Pedro calça as sandálias, pega a capa e sai como quem viveu um livramento, seguindo o anjo até a porta de ferro que se abre sozinha.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "A igreja perseguida", "ideia": "Situa o livro de Atos e a perseguição desde o nascimento da igreja, do Império Romano aos países onde a Bíblia é proibida."},
+  {"t": "03:57", "titulo": "Herodes prende Pedro", "ideia": "Lê Atos 12: Tiago é morto, Herodes percebe que isso lhe rende apoio político e prende Pedro sob dezesseis soldados até depois da Páscoa."},
+  {"t": "10:34", "titulo": "Por que um morreu e o outro não", "ideia": "Rejeita a ideia de que Pedro foi salvo só porque a igreja orou. Deus não é injusto nem tem filhos prediletos: tem propósitos diferentes."},
+  {"t": "14:31", "titulo": "Na agenda de Deus", "ideia": "Com João 21:18, mostra que Jesus já dissera que Pedro morreria velho. Ninguém mata quem Deus quer que fique vivo."},
+  {"t": "18:37", "titulo": "Preso para Herodes, guardado para Deus", "ideia": "Quem olha só para a cela não vê o cuidado de Deus por trás da situação. Manda olhar para o cuidado dele."},
+  {"t": "21:20", "titulo": "Pedro dormia", "ideia": "Dormir entre dois soldados na véspera da execução mostra um descanso que depende de fé e não de ambiente."},
+  {"t": "25:25", "titulo": "Descansar não é estar exausto", "ideia": "Com Isaías 40:28 e a criação, explica que Deus descansou satisfeito, não cansado. A noite será governada pela fé ou pela ansiedade."},
+  {"t": "33:18", "titulo": "Levanta-te", "ideia": "A ordem do anjo a um homem algemado vem com autoridade, e as algemas caem quando Pedro obedece. A condição vem durante a obediência."},
+  {"t": "39:56", "titulo": "A viúva e os vasos", "ideia": "Compara com a viúva que recebe a palavra do profeta sem saber como virá o azeite: o recurso veio enquanto ela fazia."},
+  {"t": "42:33", "titulo": "Sandálias e capa", "ideia": "O anjo não manda Pedro fugir: manda calçar e pegar a capa. Não é fuga, é livramento, e Pedro sai como quem viveu um milagre."},
+  {"t": "46:34", "titulo": "Quem tem autoridade vai na frente", "ideia": "Pedro segue o anjo, e quem quer ir na frente de Deus anda pelo próprio caminho. O que vem será tão extraordinário que parecerá sonho."},
+  {"t": "49:11", "titulo": "A porta de ferro", "ideia": "A porta se abre sozinha. Há portas que o network, o dinheiro e os amigos abrem e portas que só Deus abre."}
+ ],
+ "temas": ["fe-e-confianca", "obediencia-e-entrega", "ansiedade-medo-espera", "destino-e-direcao", "milagres-e-sobrenatural"],
+ "situacoes": [
+  {"id": "ansioso", "t": "30:40", "nota": "A noite será governada pela fé ou pela ansiedade, e preocupar-se com o amanhã não resolve nada."},
+  {"id": "criticas", "t": "20:01", "nota": "Quem se sente preso em perseguição deve parar de olhar a cela e olhar o cuidado de Deus sobre a situação."},
+  {"id": "comecando", "t": "34:38", "nota": "Para de esperar condição para começar: faz o que Deus mandou e a condição vem enquanto faz."},
+  {"id": "sem-recursos", "t": "39:56", "nota": "A viúva sem dinheiro tinha só a palavra do profeta, e o recurso veio enquanto ela agia."},
+  {"id": "fe-fraca", "t": "41:14", "nota": "Pergunta onde está a fé de quem espera ver e ter garantia antes de agir."}
+ ],
+ "personagens": ["Pedro", "Herodes", "Tiago", "Jesus"],
+ "passagens": [
+  {"ref": "Atos 12:1-10", "t": "03:57", "uso": "Texto-base: Pedro preso, guardado por dezesseis soldados e libertado pelo anjo."},
+  {"ref": "João 21:18", "t": "14:31", "uso": "Jesus anuncia que Pedro seria levado quando velho, na morte que glorificaria Deus."},
+  {"ref": "Isaías 40:28", "t": "25:25", "uso": "Deus nem se cansa nem se fatiga."},
+  {"ref": "Gênesis 2:2", "t": "26:44", "uso": "Deus descansou no sétimo dia, por satisfação e não por exaustão."},
+  {"ref": "Mateus 8:26", "t": "28:03", "uso": "Jesus dorme na tempestade e questiona o medo dos discípulos."},
+  {"ref": "Salmos 30:5", "t": "30:40", "uso": "O choro dura uma noite, e a alegria vem ao amanhecer."},
+  {"ref": "Filipenses 4:7", "t": "31:58", "uso": "A paz que excede todo entendimento permite descansar com leveza."},
+  {"ref": "2 Reis 4:1-7", "t": "39:56", "uso": "A viúva que enche vasos emprestados e recebe azeite enquanto obedece."}
+ ],
+ "achados": [
+  {"t": "06:32", "ref": "Atos 12:4", "observacao": "Dezesseis soldados vigiam Pedro, com dois dentro da cela, um à direita e outro à esquerda, algo que ele diz não existir em presídio de segurança máxima no Brasil.", "conclusao": "Tem horas em que o inferno se levanta de forma tão terrível que se percebe que não é normal."},
+  {"t": "15:49", "ref": "João 21:18", "observacao": "Jesus diz que Pedro, quando fosse velho, seria levado para onde não quisesse. Ele lê aí que a morte só viria na velhice.", "conclusao": "Na agenda de Herodes Pedro morria depois do feriado, na agenda de Deus só quando ficasse velho. Ninguém mata quem Deus quer vivo."},
+  {"t": "22:39", "ref": "Atos 12:6", "observacao": "Pedro dormia entre dois soldados na noite anterior à execução. Pergunta quem consegue dormir sabendo que morre amanhã.", "conclusao": "Descanso não depende de ambiente, depende de fé. Quem só descansa quando tudo se resolve ainda não aprendeu a confiar."},
+  {"t": "26:44", "ref": "Gênesis 2:2", "observacao": "Isaías diz que Deus não se cansa, mas Gênesis diz que ele descansou.", "conclusao": "Descansar não é sinônimo de exaustão: Deus descansou por satisfação, pelo propósito cumprido, e quem descansa assim crê."},
+  {"t": "33:18", "ref": "Atos 12:7", "observacao": "O anjo manda Pedro, que está algemado, levantar-se, e as algemas só caem quando ele obedece.", "conclusao": "Toda ordem de Deus vem carregada de autoridade. Nem sempre ele capacita para fazer, às vezes capacita enquanto a pessoa faz."},
+  {"t": "42:33", "ref": "Atos 12:8", "observacao": "O anjo manda Pedro calçar as sandálias e pegar a capa, em vez de mandá-lo correr porque Herodes quer matá-lo.", "conclusao": "Não é uma fuga, é um livramento: Pedro não sairia como fugitivo mas de cabeça erguida, como quem viveu uma libertação."},
+  {"t": "46:34", "ref": "Atos 12:9", "observacao": "Pedro segue o anjo, e quem tem mais autoridade vai na frente.", "conclusao": "Quem tenta ir na frente de Deus anda pelo próprio caminho. Deixar Deus ir na frente é seguir os caminhos dele."},
+  {"t": "49:11", "ref": "Atos 12:10", "observacao": "A porta de ferro que dá para a cidade se abre por si mesma, sem motor nem trilho e sem os guardas abrirem.", "conclusao": "Quem abriu foi Deus. Há portas que o network, o dinheiro e os amigos abrem, e portas que só ele pode abrir."}
+ ],
+ "frases": [
+  {"t": "17:08", "texto": "Ninguém mata quem Deus quer que fique vivo.", "destaque": true},
+  {"t": "20:01", "texto": "Para de olhar pra cela, para de olhar pras algemas.", "destaque": false},
+  {"t": "24:07", "texto": "Descanso não depende de ambiente, depende de fé.", "destaque": false},
+  {"t": "24:07", "texto": "Quem te prometeu garante.", "destaque": false},
+  {"t": "25:25", "texto": "Quem só descansa quando tudo se resolve é porque ainda não conseguiu aprender a confiar.", "destaque": true},
+  {"t": "26:44", "texto": "Deus não descansou porque tava cansado. Deus descansou porque tava satisfeito.", "destaque": false},
+  {"t": "28:03", "texto": "Só descansa quem crê.", "destaque": false},
+  {"t": "33:18", "texto": "Toda ordem que Deus libera vem carregada de autoridade.", "destaque": true},
+  {"t": "33:18", "texto": "Nem sempre Deus te capacita para fazer. Às vezes Deus te capacita enquanto você faz.", "destaque": true},
+  {"t": "34:38", "texto": "Para de esperar condição para começar a fazer. Começa a fazer que a condição vai vir quando você estiver fazendo.", "destaque": true},
+  {"t": "35:57", "texto": "Quem espera condições para fazer, nunca faz.", "destaque": false},
+  {"t": "37:15", "texto": "É de pé que as cadeias caem.", "destaque": true},
+  {"t": "45:12", "texto": "Você não vai sair dessa situação como fugitivo. Você vai sair como alguém que foi guardado por Deus.", "destaque": false},
+  {"t": "47:54", "texto": "Para de querer ir na frente de Deus. Deixa Deus ir na tua frente.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:20", "tipo": "ilustracao", "titulo": "O código do peixe", "resumo": "Explica que o peixe desenhado em partes por dois irmãos era um código de reconhecimento entre cristãos perseguidos, que não podiam se saudar abertamente."},
+  {"t": "15:49", "tipo": "ilustracao", "titulo": "Pedro de cabeça para baixo", "resumo": "Lembra que Pedro negou Jesus por medo de morrer e depois pediu para ser crucificado de cabeça para baixo, por não ser digno de morrer como o mestre."}
+ ],
+ "aplicacoes": [
+  "Descansar na fé, sem esperar o problema ser resolvido para ter paz.",
+  "Começar o que Deus mandou mesmo sem condição, confiando que ela vem enquanto se faz.",
+  "Deixar Deus ir na frente em vez de querer ir na frente dele.",
+  "Parar de olhar para a cela e olhar para o cuidado de Deus na situação.",
+  "Viver como quem vive milagre, de cabeça erguida e sem mostrar fraqueza."
+ ],
+ "apelo": {"t": "56:01", "tipo": "convite a quem chegou", "resumo": "Convida quem está pela primeira vez a ir às primeiras fileiras e encerra com a bênção sacerdotal."},
+ "cuidados": [
+  {"t": "01:20", "tipo": "fato", "nota": "Apresenta o peixe como código secreto da igreja primitiva para se reconhecerem sob perseguição. É tradição histórica, não ensino do texto bíblico."},
+  {"t": "15:49", "tipo": "fato", "nota": "A morte de Pedro crucificado de cabeça para baixo vem da tradição da igreja, não do texto bíblico."},
+  {"t": "17:08", "tipo": "doutrina", "nota": "Afirma que ninguém mata quem Deus quer que fique vivo. Ele mesmo reconhece que Tiago foi morto, e explica a diferença pelos propósitos distintos de Deus."},
+  {"t": "26:44", "tipo": "legenda", "nota": "Ele fala em Gênesis 22, mas o versículo lido, sobre Deus descansar no sétimo dia, é Gênesis 2:2."},
+  {"t": "31:58", "tipo": "conselho", "nota": "Diz que as cartelas de remédio logo deixarão de fazer parte da vida de quem descansa em Deus. Ele afirma não ser contra psicologia nem medicação: não interromper tratamento sem orientação médica."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e eco de outra voz se misturam à fala, e há nomes e pontuação errados na legenda automática."}
+}

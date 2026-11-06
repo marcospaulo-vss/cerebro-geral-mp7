@@ -1,0 +1,107 @@
+{
+ "video_id": "eE6tJLIL4Ww",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:02",
+ "fim_ensino": "46:10",
+ "fora_do_ensino": [
+  {"ini": "23:40", "fim": "24:59", "tipo": "louvor"},
+  {"ini": "30:18", "fim": "31:40", "tipo": "louvor"},
+  {"ini": "46:10", "fim": "54:18", "tipo": "oracao"},
+  {"ini": "54:18", "fim": "58:50", "tipo": "aviso"}
+ ],
+ "texto_base": ["1 Reis 17:2-12"],
+ "tese": "O pouco que está na mão, entregue a Deus com gratidão e sob obediência, é suficiente: Deus se antecipa na provisão, a provisão é meio e não destino, e quem anda sob uma palavra é sustentado e também escondido dos inimigos.",
+ "resumo": "Ele conclui a pregação de 1 Reis 17 começada na semana anterior. Recapitula que Deus se antecipa: a ordem aos corvos veio antes da fome, mas só no lugar onde Deus mandou Elias estar. A provisão é temporária, como o maná que apodrecia, e quem viveu no deserto precisa largar a mentalidade de escassez. Na viúva, o pouco que ela chama de nada Deus chama de começo, e a gratidão antecede a multiplicação. Em 1 Reis 18 e em Êxodo 14, mostra que Deus não só provê, mas esconde: ninguém acha quem ele esconde, e a nuvem fez trevas para os egípcios e luz para Israel. Termina na ceia, lembrando que tudo é graça.",
+ "movimentos": [
+  {"t": "00:02", "titulo": "O Deus que se antecipa", "ideia": "Recapitula 1 Reis 17: Deus já tinha dado ordem aos corvos antes de falar com Elias. Nada pega Deus de surpresa, e o cordeiro estava preparado antes da queda."},
+  {"t": "05:13", "titulo": "A ordem vale no lugar que Deus mandou", "ideia": "Os corvos alimentavam Elias no riacho. Fora da geografia que Deus mandou ele não acessaria o que estava preparado, porque a obediência leva ao que Deus tem."},
+  {"t": "06:31", "titulo": "Provisão é meio, não destino", "ideia": "O riacho secou porque era provisão temporária para um tempo de transição. O querite é só um meio, e o problema é fazer do meio o destino. O maná apodrecia por ter prazo de validade."},
+  {"t": "11:43", "titulo": "Agradeça, mas não se prenda", "ideia": "Quem viveu no deserto se comporta como se ainda estivesse nele, mesmo com a conta cheia. Ele pede para agradecer a provisão sem se prender e sem pedir demissão por isso."},
+  {"t": "13:10", "titulo": "A viúva e o punhado de farinha", "ideia": "Elias esperava uma viúva melhor que ele e encontra uma pior. Ela diz que só tem um punhado de farinha e um cântaro, e a mão cheia é chamada de nada."},
+  {"t": "15:45", "titulo": "Pouco para Deus é começo", "ideia": "Deus nunca teve problema com pouco, porque pode multiplicar. Gideão e Adão recebem a mesma resposta: o que precisam já está com eles."},
+  {"t": "18:21", "titulo": "Gratidão destrava a multiplicação", "ideia": "Jesus pergunta o que tem e dá graças antes de multiplicar. Quem olha para a falta vive na falta, e o ingrato não prospera."},
+  {"t": "21:05", "titulo": "Farinha na panela todo dia", "ideia": "Elias libera a palavra de que não vai faltar farinha nem azeite, e a viúva acorda todos os dias com os dois. Uma palavra de Deus vale mais que um bom planejamento."},
+  {"t": "24:59", "titulo": "Quem Deus esconde ninguém acha", "ideia": "Em 1 Reis 18 o rei procura Elias em toda nação e não o acha. Quando a pessoa anda sob obediência e uma palavra, Deus faz questão de prover e de esconder."},
+  {"t": "32:58", "titulo": "A nuvem e o filme do carro", "ideia": "Em Êxodo 14 o anjo e a nuvem passam para trás do povo, com trevas para os egípcios e luz para Israel. Deus ainda solta as rodas dos carros de guerra."},
+  {"t": "43:36", "titulo": "Ceia: graça, não mérito", "ideia": "A ceia é memorial da graça. Quem acha que a merece não a entendeu, e tomá-la indignamente é participar sem reconhecer que Cristo morreu pela pessoa."}
+ ],
+ "temas": ["provisao-e-abundancia", "memoria-e-gratidao", "obediencia-e-entrega", "palavra-e-revelacao", "carater-de-deus", "batalha-espiritual"],
+ "situacoes": [
+  {"id": "fim-de-ciclo", "t": "06:31", "nota": "O ribeiro secou porque era provisão temporária, e Deus levou Elias adiante."},
+  {"id": "bom-momento", "t": "11:43", "nota": "Agradeça pela provisão, mas não se prenda a ela e dependa só do Senhor."},
+  {"id": "sem-recursos", "t": "14:26", "nota": "Quem só enxerga escassez não percebe que já tem o suficiente para viver o extraordinário."},
+  {"id": "comecando", "t": "15:45", "nota": "O que a pessoa chama de pouco, Deus chama de começo."},
+  {"id": "criticas", "t": "27:35", "nota": "Sob obediência e uma palavra, Deus esconde a pessoa dos inimigos e ninguém toca nela."},
+  {"id": "gigante", "t": "28:55", "nota": "Mesmo quando quem ameaça tem muito recurso, Deus está guardando e ninguém toca nela."},
+  {"id": "culpa", "t": "44:53", "nota": "A ceia não é para quem se acha digno, mas para o pecador que reconhece que Jesus morreu por ele."}
+ ],
+ "personagens": ["Elias", "A viúva de Sarepta", "Acabe", "Obadias", "Faraó", "Gideão", "Adão", "Jesus", "Paulo"],
+ "passagens": [
+  {"ref": "1 Reis 17:2-4", "t": "01:19", "uso": "Texto-base: Elias no riacho e a ordem dada aos corvos."},
+  {"ref": "1 Reis 17:7", "t": "06:31", "uso": "O riacho secou, provisão temporária para tempo de transição."},
+  {"ref": "Êxodo 16:19-20", "t": "09:07", "uso": "O maná guardado para o outro dia apodrecia."},
+  {"ref": "1 Reis 17:9", "t": "14:26", "uso": "Deus já ordenou a uma viúva que o sustente."},
+  {"ref": "1 Reis 17:12", "t": "14:26", "uso": "A viúva diz que só tem um punhado de farinha e um cântaro."},
+  {"ref": "Juízes 6:15", "t": "15:45", "uso": "Gideão diz ser o menor da casa do pai, e Deus manda ir na força que tem."},
+  {"ref": "Gênesis 2:21-22", "t": "17:03", "uso": "Deus tirou a mulher da costela de Adão: o que precisa está nele."},
+  {"ref": "João 6:9-11", "t": "17:03", "uso": "Jesus pergunta o que há, recebe pães e peixes e dá graças."},
+  {"ref": "1 Reis 17:14", "t": "21:05", "uso": "Não vai faltar farinha na panela nem azeite na botija."},
+  {"ref": "1 Reis 18:10-11", "t": "24:59", "uso": "Obadias diz que o rei procurou Elias em toda nação."},
+  {"ref": "Salmos 91:7", "t": "28:55", "uso": "Mil cairão ao teu lado e dez mil à tua direita."},
+  {"ref": "Isaías 54:17", "t": "28:55", "uso": "Toda arma preparada contra ti não prevalecerá."},
+  {"ref": "Salmos 20:7", "t": "32:58", "uso": "Uns confiam em carros, outros em cavalos, mas nós no nome do Senhor."},
+  {"ref": "Êxodo 14:18-25", "t": "32:58", "uso": "O anjo e a nuvem vão para trás de Israel e as rodas dos carros se soltam."},
+  {"ref": "Salmos 119:105", "t": "41:00", "uso": "A palavra é lâmpada para os pés e luz para o caminho."},
+  {"ref": "1 Coríntios 11:27-29", "t": "43:36", "uso": "Examine-se a si mesmo e não tome a ceia indignamente."}
+ ],
+ "achados": [
+  {"t": "02:36", "ref": "1 Reis 17:4", "observacao": "Deus não diz que vai ordenar aos corvos, diz que já deu ordem. Ele fala com os corvos antes de falar com Elias.", "conclusao": "Deus se antecipa: antes de Elias sentir fome já havia provisão determinada. Nada pega Deus de surpresa."},
+  {"t": "05:13", "ref": "1 Reis 17:4", "observacao": "A ordem era que os corvos alimentassem Elias lá, no riacho, e não em qualquer lugar onde ele estivesse.", "conclusao": "Se Elias não estivesse na geografia que Deus mandou, não acessaria o que estava preparado. A obediência leva a acessar o que Deus tem."},
+  {"t": "06:31", "ref": "1 Reis 17:7", "observacao": "O riacho secou por falta de chuva, e o último endereço de Elias não é o querite.", "conclusao": "O ribeiro era provisão temporária para um tempo de transição. O problema é fazer de um meio o destino."},
+  {"t": "14:26", "ref": "1 Reis 17:12", "observacao": "A viúva diz que não tem pão, mas tem um punhado de farinha e um cântaro de azeite. Um punhado é uma mão cheia.", "conclusao": "Às vezes a mão está cheia e a boca diz que está vazia. A escassez cega para o que já está presente."},
+  {"t": "18:21", "ref": "João 6:9-11", "observacao": "Antes de multiplicar os pães e os peixes diante da multidão, Jesus levanta e dá graças. Ele não perguntou o que faltava, mas o que havia.", "conclusao": "Deus não usa o que falta, usa o que a pessoa tem. A gratidão dá acesso à unção da multiplicação."},
+  {"t": "21:05", "ref": "1 Reis 17:14", "observacao": "Elias libera a palavra de que não vai faltar farinha na panela nem azeite na botija, e ele relembra que o tempo sem chuva durou três anos e meio.", "conclusao": "A viúva tinha farinha e Elias tinha uma palavra. Melhor que ter um bom planejamento é ter uma palavra de Deus."},
+  {"t": "26:17", "ref": "1 Reis 18:10", "observacao": "Obadias diz a Elias que o rei Acabe o procurou em toda nação e fazia o povo jurar que não o tinha encontrado.", "conclusao": "Quando a pessoa anda sob obediência e uma palavra, Deus faz questão não só de prover, mas de esconder. Quem Deus esconde ninguém acha."},
+  {"t": "35:41", "ref": "Êxodo 14:19-20", "observacao": "O anjo que ia à frente de Israel e a coluna de nuvem passam para trás, entre os egípcios e os israelitas, e a nuvem traz trevas para um lado e luz para o outro.", "conclusao": "Como o filme de um carro, quem está fora não vê quem está dentro. Os inimigos não enxergaram e Israel foi clareado."}
+ ],
+ "frases": [
+  {"t": "06:31", "texto": "O ribeiro não era aposentadoria para o profeta, era apenas uma provisão temporária.", "destaque": false},
+  {"t": "07:48", "texto": "O problema é quando eu tento fazer de um meio o meu destino.", "destaque": false},
+  {"t": "07:48", "texto": "Porque provisão não é destino. Provisão é meio.", "destaque": true},
+  {"t": "11:43", "texto": "Agradeça, mas não se prenda.", "destaque": false},
+  {"t": "11:43", "texto": "Eu preciso do ribeiro, eu preciso dos corvos, eu preciso do pão e da carne, mas eu dependo só do Senhor.", "destaque": false},
+  {"t": "14:26", "texto": "Às vezes a mão tá cheia, mas a boca insiste em dizer que tá vazia.", "destaque": false},
+  {"t": "15:45", "texto": "Isso que você tá chamando de pouco, Deus chama de começo.", "destaque": true},
+  {"t": "18:21", "texto": "Deus nunca vai me perguntar o que tá faltando.", "destaque": false},
+  {"t": "19:46", "texto": "Eu nunca vi um ingrato multiplicando, prosperando, porque parece que as coisas bloqueiam para quem é ingrato.", "destaque": false},
+  {"t": "22:23", "texto": "Melhor que ter um bom planejamento é ter uma palavra de Deus.", "destaque": true},
+  {"t": "22:23", "texto": "Você não precisa de muito para chegar onde Deus quer, porque o pouco que tá na sua mão, nas mãos de Deus, é o suficiente para ele multiplicar e fazer você viver o seu propósito.", "destaque": false},
+  {"t": "27:35", "texto": "Quando nós andamos debaixo de obediência e debaixo de uma palavra de Deus, Deus faz questão não só de prover, mas de nos esconder.", "destaque": true},
+  {"t": "27:35", "texto": "Quando Deus decide esconder uma pessoa, nem o rei mais poderoso consegue achar essa pessoa.", "destaque": false},
+  {"t": "28:55", "texto": "Quem Deus esconde ninguém acha.", "destaque": false},
+  {"t": "35:41", "texto": "Porque quando Deus perceber que tem que ficar na tua frente, Deus vai ficar.", "destaque": false},
+  {"t": "39:41", "texto": "Ninguém toca em quem Deus quer guardar.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "10:25", "tipo": "analogia", "titulo": "A mentalidade de deserto", "resumo": "Tem gente que viveu tanto tempo na escassez que hoje, com a conta cheia, não consegue encher o tanque nem entrar num restaurante bom. Ainda se comporta como quem está no deserto."},
+  {"t": "13:10", "tipo": "humor", "titulo": "Vai para Floripa que já ordenei um viúvo", "resumo": "Brinca que, se Deus mandasse alguém ir a Florianópolis porque já ordenou um viúvo para sustentá-lo, a pessoa esperaria um viúvo rico. Mostra a expectativa de Elias sobre a viúva."},
+  {"t": "18:21", "tipo": "analogia", "titulo": "Mil vezes zero", "resumo": "Pergunta quanto é mil vezes zero e liga a conta à ideia de que quem olha para a falta vive na falta e não consegue multiplicar."},
+  {"t": "37:02", "tipo": "analogia", "titulo": "O filme do carro", "resumo": "Quem está fora do carro com filme escuro não vê quem está dentro, mas quem está dentro vê quem está fora. Assim os egípcios não viam Israel."}
+ ],
+ "aplicacoes": [
+  "Agradecer pelo que está na sua mão antes de pedir multiplicação.",
+  "Aproveitar a provisão sem se prender a ela e depender só de Deus.",
+  "Permanecer na geografia que Deus mandou, obedecendo à palavra recebida.",
+  "Abandonar a mentalidade de escassez do deserto.",
+  "Confiar que Deus esconde e guarda quem anda sob obediência e uma palavra."
+ ],
+ "apelo": {"t": "54:18", "tipo": "convite", "resumo": "Anuncia um batismo especial para quem frequenta a reunião e pede que cada um traga na segunda seguinte alguém que nunca trouxe, porque ele contará o testemunho. Convida os visitantes às primeiras fileiras e encerra com a bênção."},
+ "cuidados": [
+  {"t": "17:03", "tipo": "legenda", "nota": "A fala sobre Adão e a costela vem distorcida, com 'minha disjuntora idônea'. O sentido é a ajudadora idônea de Gênesis 2."},
+  {"t": "31:40", "tipo": "fato", "nota": "Repete que hoje é o primeiro dia do calendário judaico, quando os decretos são liberados. Atribui a informação a outra pessoa e não a explica."},
+  {"t": "32:58", "tipo": "doutrina", "nota": "Identifica o anjo de Êxodo 14:19 com o próprio Deus e diz que a leitura da nuvem 'não tem no Google'. É leitura dele, que outros contestam."},
+  {"t": "44:53", "tipo": "doutrina", "nota": "Diz que quem acha que merece não deve tomar a ceia. É leitura dele de 1 Coríntios 11, e outros entendem o 'indignamente' de outra forma."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Vozes se alternam sem marcação, canto e a ceia entram no meio da fala, e termos como 'ceia' aparecem distorcidos na legenda."}
+}

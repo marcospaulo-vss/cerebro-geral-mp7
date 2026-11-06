@@ -1,0 +1,113 @@
+{
+ "video_id": "INxbpwZahRY",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "1:01:03",
+ "fora_do_ensino": [
+  {"ini": "29:10", "fim": "30:29", "tipo": "oracao"},
+  {"ini": "36:03", "fim": "38:13", "tipo": "louvor"},
+  {"ini": "40:51", "fim": "42:18", "tipo": "louvor"},
+  {"ini": "55:41", "fim": "59:42", "tipo": "louvor"},
+  {"ini": "1:01:03", "fim": "1:05:55", "tipo": "aviso"}
+ ],
+ "texto_base": ["Êxodo 10:26"],
+ "tese": "Deus é tudo o que a pessoa precisar que ele seja, e a libertação só é completa quando nada fica no Egito: nem a família, nem os recursos, nem a mente de escravo. Diante do mar fechado, a pessoa age e crê que Deus trabalha sem ela ver.",
+ "resumo": "Ele parte do nome de Deus em Êxodo 3:14: Deus não se limita a um adjetivo e é tudo o que a pessoa precisar que ele seja. Moisés enfrenta Faraó com um acesso que Deus abriu com um propósito, e cada praga mira um deus do Egito. Faraó negocia: cultuar dentro do Egito, ir só os homens. Moisés responde que nem uma unha ficará, e o ponto vira a família e a libertação completa. Depois mostra o caminho mais longo pelo deserto, que cura a mente de escravo, e o mar fechado, onde o povo age em obediência enquanto Deus trabalha sem ser visto. Fecha com a campanha de gratidão.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O nome revela identidade", "ideia": "Moisés pergunta o nome de Deus. Só falamos de Moisés porque Deus entrou na história dele e o chamou pelo nome primeiro."},
+  {"t": "02:42", "titulo": "Eu sou o que sou", "ideia": "A frase só fecha com um adjetivo, mas Deus não coloca nenhum, porque se limitaria a uma circunstância. Ele é tudo o que a pessoa precisar que ele seja."},
+  {"t": "07:58", "titulo": "A palavra e a necessidade", "ideia": "O que se renova a cada manhã são as misericórdias, não a palavra. Muda a necessidade da pessoa, e Deus se manifesta conforme ela."},
+  {"t": "11:51", "titulo": "Acesso com desígnio", "ideia": "Moisés não precisou marcar reunião com Faraó porque era de casa. Deus não dá acesso sem desígnio, e toda unção carrega um propósito."},
+  {"t": "17:05", "titulo": "As pragas e os deuses do Egito", "ideia": "Cada praga tem um porquê: o Nilo virou sangue, o sol escureceu e o primogênito morreu, tudo mirando o que o Egito adorava."},
+  {"t": "19:45", "titulo": "As propostas de Faraó", "ideia": "Faraó aceita que adorem, mas dentro do Egito, ou que só os homens vão. O diabo tolera crentes, mas quer segurar a família."},
+  {"t": "23:44", "titulo": "Ninguém fica para trás", "ideia": "Palavra profética sobre as famílias: Deus quer salvar toda a casa, do mais novo ao mais velho, e cadeias estão sendo quebradas."},
+  {"t": "30:29", "titulo": "Nem uma unha", "ideia": "Moisés recusa sair sem o gado e sem a família. A pessoa não aceita viver o que Deus tem sozinha, e libertação completa é nada ficar para trás."},
+  {"t": "38:13", "titulo": "Miriã e o mar fechado", "ideia": "Miriã cantou depois do mar aberto. Deus procura adoradores que cantem diante do mar fechado."},
+  {"t": "42:18", "titulo": "O caminho mais longo", "ideia": "Deus faz o povo rodear pelo deserto para curar a mente de escravo. Importa mais quem a pessoa se torna do que o que ela conquista."},
+  {"t": "47:33", "titulo": "O mar e as cebolas do Egito", "ideia": "Diante do mar fechado, o povo sente falta do Egito. Quem fixa o olhar no passado acha até a escravidão mais atraente que a dependência de Deus."},
+  {"t": "50:13", "titulo": "Marchem", "ideia": "Deus responde a Moisés mandando o povo marchar: a melhor oração é a ação. O vento soprou a noite toda, e Deus trabalha mesmo sem a pessoa ver."}
+ ],
+ "temas": ["carater-de-deus", "familia-e-casamento", "batalha-espiritual", "sofrimento-e-processo", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "casamento-familia", "t": "22:23", "nota": "O diabo quer segurar a família, mas Deus quer salvar a casa inteira e ninguém vai ficar para trás."},
+  {"id": "fim-de-ciclo", "t": "34:26", "nota": "Libertação completa é quando nada fica para trás, senão sempre haverá um motivo para voltar ao Egito."},
+  {"id": "comparacao", "t": "44:56", "nota": "Quem confunde espiritualidade com aquisição acha que só quem tem ápice visível está abençoado."},
+  {"id": "gigante", "t": "47:33", "nota": "Diante do mar fechado, a pessoa age em obediência, porque Deus responde marchando, não gritando."},
+  {"id": "sem-resultado", "t": "54:15", "nota": "Quem obedece há anos e não vê resultado: não é porque não está vendo que não está acontecendo nada."},
+  {"id": "deus-distante", "t": "59:42", "nota": "Mesmo no silêncio, Deus está trabalhando sem a pessoa ver."}
+ ],
+ "personagens": ["Moisés", "Faraó", "Miriã"],
+ "passagens": [
+  {"ref": "Êxodo 3:14", "t": "00:00", "uso": "O nome de Deus: Eu sou o que sou."},
+  {"ref": "Lamentações 3:22-23", "t": "07:58", "uso": "As misericórdias se renovam a cada manhã."},
+  {"ref": "Isaías 61:1", "t": "13:10", "uso": "A unção é para levar liberdade aos cativos."},
+  {"ref": "Êxodo 7:14", "t": "17:05", "uso": "A primeira praga: a água do Nilo vira sangue."},
+  {"ref": "Êxodo 8:25", "t": "19:45", "uso": "Faraó manda sacrificar a Deus dentro do Egito."},
+  {"ref": "Êxodo 10:11", "t": "22:23", "uso": "Faraó aceita só os homens, não mulheres e crianças."},
+  {"ref": "Josué 24:15", "t": "26:27", "uso": "Eu e a minha casa serviremos ao Senhor."},
+  {"ref": "Êxodo 10:26", "t": "30:29", "uso": "Texto-base: nenhuma unha ficará no Egito."},
+  {"ref": "Êxodo 13:17-18", "t": "42:18", "uso": "Deus não leva pelo caminho mais perto, e faz o povo rodear."},
+  {"ref": "Êxodo 14:11-13", "t": "47:33", "uso": "O povo reclama diante do mar, e Moisés manda estar quieto."},
+  {"ref": "Isaías 43:18", "t": "48:51", "uso": "Não lembrar das coisas passadas."},
+  {"ref": "Êxodo 14:15", "t": "50:13", "uso": "Deus pergunta por que Moisés clama e manda marchar."},
+  {"ref": "1 Tessalonicenses 5:17", "t": "51:31", "uso": "Orai sem cessar, vivido também pelo comportamento."},
+  {"ref": "Êxodo 14:21", "t": "52:54", "uso": "O vento oriental sopra a noite toda e retira o mar."},
+  {"ref": "Isaías 64:4", "t": "59:42", "uso": "Deus age em favor de quem nele espera."}
+ ],
+ "achados": [
+  {"t": "02:42", "ref": "Êxodo 3:14", "observacao": "Quando Moisés pergunta o nome, Deus não usa um adjetivo como Jirê, Rafá ou Shalom, que seriam uma circunstância.", "conclusao": "Se Deus se descrevesse por um adjetivo, se limitaria. Ele é tudo o que a pessoa precisar que ele seja."},
+  {"t": "11:51", "ref": null, "observacao": "Moisés cresceu no palácio e por isso não precisou marcar agenda para falar com Faraó.", "conclusao": "Deus não dá acesso sem desígnio: toda porta que ele abre tem um propósito, e os acessos são para ele se revelar."},
+  {"t": "17:05", "ref": "Êxodo 7:14", "observacao": "A água do Nilo virou sangue porque o rio era um deus para o Egito, e o sol escureceu porque o Egito cultuava o sol.", "conclusao": "Cada praga tem um porquê, e toda falsa iluminação cai diante da presença de Deus."},
+  {"t": "19:45", "ref": "Êxodo 8:25", "observacao": "Faraó propõe que Moisés e Arão sacrifiquem a Deus, mas dentro da terra do Egito.", "conclusao": "É a proposta de cultuar sem ruptura. O perigo é se acostumar no Egito e chamar isso de avivamento."},
+  {"t": "22:23", "ref": "Êxodo 10:11", "observacao": "Faraó aceita que só os homens vão servir ao Senhor.", "conclusao": "O diabo tolera crentes, mas não quer que a família viva o que a pessoa vive."},
+  {"t": "30:29", "ref": "Êxodo 10:26", "observacao": "Moisés diz que o gado também há de ir e que nenhuma unha ficará.", "conclusao": "Não se aceita viver o que Deus tem sozinho, e a promessa de Deus vem por completo."},
+  {"t": "42:18", "ref": "Êxodo 13:17", "observacao": "Havia um caminho mais perto, pela terra dos filisteus, e mesmo assim Deus fez o povo rodear pelo deserto.", "conclusao": "Antes da terra prometida, Deus cura a mente de escravo. O povo saiu do Egito, mas o Egito ainda não tinha saído do povo."},
+  {"t": "52:54", "ref": "Êxodo 14:21", "observacao": "O vento oriental soprou toda a noite e veio do deserto, não do Egito.", "conclusao": "O mar não abriu de frente para trás, então o povo não viu a abertura. Obedecer sem ver não quer dizer que nada esteja acontecendo."}
+ ],
+ "frases": [
+  {"t": "00:00", "texto": "Todo nome revela identidade.", "destaque": false},
+  {"t": "01:21", "texto": "a nossa história só faz sentido se Deus estiver envolvido nela.", "destaque": false},
+  {"t": "06:38", "texto": "Eu sou tudo que você precisar que eu seja.", "destaque": true},
+  {"t": "07:58", "texto": "O que se renova a cada manhã não é a palavra, são as misericórdias.", "destaque": false},
+  {"t": "07:58", "texto": "Foi a sua necessidade que mudou.", "destaque": false},
+  {"t": "11:51", "texto": "Deus não dá acesso sem desígnio.", "destaque": true},
+  {"t": "14:29", "texto": "Toda vez que um homem se esquece do propósito da unção, ele abusa dela sem perceber.", "destaque": false},
+  {"t": "21:05", "texto": "O perigo não é cultuar no Egito, é se acostumar com isso e ainda chamar isso de avivamento.", "destaque": false},
+  {"t": "21:05", "texto": "Ele aceita que você faça uma adoração, mas não viva uma transformação.", "destaque": false},
+  {"t": "22:23", "texto": "O diabo até aceita que você se torne crente, mas ele não quer que a sua família viva o que você tá vivendo.", "destaque": false},
+  {"t": "23:44", "texto": "Não vai ficar nenhum para trás.", "destaque": true},
+  {"t": "30:29", "texto": "Eu não aceito viver o que Deus tem sozinho.", "destaque": true},
+  {"t": "31:47", "texto": "O problema tá quando ele começa a fazer acordos.", "destaque": false},
+  {"t": "34:26", "texto": "Libertação completa é quando nada fica para trás.", "destaque": true},
+  {"t": "34:26", "texto": "Se algo fica no Egito, você sempre vai ter um motivo para voltar para lá.", "destaque": false},
+  {"t": "38:13", "texto": "Deus não tá procurando uma geração de Miriã, porque a geração de Miriã depende de mar aberto para cantar.", "destaque": false},
+  {"t": "44:56", "texto": "Deus não tá se importando em quando você vai chegar. Mas como você estará quando chegar?", "destaque": false},
+  {"t": "46:13", "texto": "Deus está mais interessado em quem você se tornará do que com que você conquistará.", "destaque": false},
+  {"t": "46:13", "texto": "O povo tinha saído do Egito, só que o Egito não tinha saído do povo.", "destaque": false},
+  {"t": "54:15", "texto": "Tá acontecendo sem você ver.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "07:58", "tipo": "analogia", "titulo": "Cada um com a sua necessidade", "resumo": "Diz que, numa igreja com milhares, uns precisam de prosperidade, outros de cura, e para alguns nada disso toca. Deus se mostra como a necessidade de cada um."},
+  {"t": "11:51", "tipo": "analogia", "titulo": "Uma reunião com o presidente", "resumo": "Compara Moisés diante de Faraó com a dificuldade de conseguir uma reunião com um dos homens mais poderosos do mundo hoje, para mostrar que Moisés era de casa."},
+  {"t": "13:10", "tipo": "testemunho", "titulo": "Cresci na Assembleia de Deus", "resumo": "Diz que cresceu e foi uma dessas pessoas para quem pular na igreja era a única alegria, mas que toda unção carrega um propósito."},
+  {"t": "44:56", "tipo": "ilustracao", "titulo": "Porsche, Ferrari e Jurerê", "resumo": "Imita quem liga a bênção de Deus a carro, casa e bairro, para dizer que a maior bênção é quem a pessoa se tornou ao longo do caminho."}
+ ],
+ "aplicacoes": [
+  "Lembrar o porquê de cada porta, acesso e unção que Deus dá.",
+  "Recusar acordos que permitem cultuar sem romper com o Egito.",
+  "Levar a família junto, sem aceitar viver sozinho o que Deus tem.",
+  "Agir em obediência diante do mar fechado, sem esperar ver o mar abrir.",
+  "Adorar e crer antes da vitória visível."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "02:42", "tipo": "original", "nota": "Afirma que a expressão hebraica de Êxodo 3:14 só fecha com um adjetivo em português e que Deus evita adjetivos para não se limitar. É leitura dele; conferir no hebraico antes de citar."},
+  {"t": "10:33", "tipo": "fato", "nota": "Diz que Faraó pagou a faculdade de Moisés. A Bíblia diz que a filha de Faraó o criou como filho."},
+  {"t": "17:05", "tipo": "fato", "nota": "Liga cada praga a um deus egípcio: o Nilo, o sol e o primogênito de Faraó como deus vivo. É leitura comum, mas o texto bíblico não explica as pragas assim."},
+  {"t": "17:05", "tipo": "legenda", "nota": "O nome do deus ligado ao Nilo vem errado na legenda, como 'rap'."},
+  {"t": "44:56", "tipo": "fato", "nota": "Diz que em linha reta o povo chegaria a Canaã em cerca de 40 dias. É estimativa dele."},
+  {"t": "52:54", "tipo": "fato", "nota": "Afirma que o mar não abriu de frente para trás e que o povo não viu a abertura, porque o vento veio do deserto. É dedução dele, o texto não descreve a direção da abertura."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e coro se misturam à fala em 36:03 a 40:51 e 55:41 a 59:42, e o nome do deus do Nilo veio errado."}
+}

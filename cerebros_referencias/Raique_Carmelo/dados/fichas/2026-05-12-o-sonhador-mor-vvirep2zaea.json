@@ -1,0 +1,99 @@
+{
+ "video_id": "VvIRep2zaEA",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "37:41",
+ "fora_do_ensino": [
+  {"ini": "26:32", "fim": "35:00", "tipo": "louvor"},
+  {"ini": "37:41", "fim": "41:37", "tipo": "apelo"}
+ ],
+ "texto_base": ["Gênesis 37:3-19"],
+ "tese": "Deus capacitou o homem para sonhar e não espera o ambiente melhorar para dar um sonho: quem sonha acima da expectativa dos outros é rejeitado, mas o que parece perda ou expulsão da origem aproxima do propósito.",
+ "resumo": "Ele parte da ideia de que o homem morre quando perde a capacidade de sonhar e de que o lugar mais perigoso é aquele em que os sonhos já se realizaram. Conta a promessa que fez à avó e mostra o sonho como combustível. Depois entra em Gênesis 37: a túnica talar, o ambiente ruim em que o sonho nasce, o título de sonhador mor e a reação dos irmãos, que leem o sonho de José como disputa pela cadeira do pai. Daí tira que a distância imposta pelos irmãos aproxima José do propósito e que Deus muitas vezes tira a pessoa da origem. Fecha com Gênesis 50:20 e o aviso de que o pior mal é perder o coração de sonhador. A mensagem fica inacabada e continua na semana seguinte.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Quem para de sonhar morre", "ideia": "Deus deu ao homem a capacidade de sonhar porque sem expectativa de futuro não há esperança nem razão para viver. As lembranças não podem ser maiores que os sonhos."},
+  {"t": "02:37", "titulo": "O lugar mais perigoso", "ideia": "É o lugar em que os sonhos se tornaram realidade e os ideais foram alcançados, porque ali a pessoa precisa reativar a habilidade de sonhar."},
+  {"t": "03:55", "titulo": "O sonho como combustível", "ideia": "Contando a promessa que fez à avó, mostra que quem tem um sonho se torna imbatível e que nenhuma crítica ou calúnia o para. Depois de realizar um sonho, é preciso sonhar de novo."},
+  {"t": "08:01", "titulo": "A túnica talar", "ideia": "Em Gênesis 37 a túnica de José era de mangas longas, as dos irmãos iam até o cotovelo. Há quem aceite você no mesmo nível e não suporte quem ocupa mais espaço."},
+  {"t": "11:54", "titulo": "O sonho nasce no caos", "ideia": "O ambiente na família estava ruim e mesmo assim está escrito que José teve um sonho. Deus não espera o ambiente melhorar para liberar um grande sonho."},
+  {"t": "13:12", "titulo": "O sonhador mor", "ideia": "Em Gênesis 37:19 os irmãos chamam José de sonhador mor, o maior, o especialista em sonhar."},
+  {"t": "15:52", "titulo": "O sonho acima da expectativa", "ideia": "O problema não está em sonhar, e sim em o sonho ultrapassar a expectativa que criaram sobre você. Quem não sonha tenta interpretar o sonho de quem sonha, e os irmãos leram o sonho como disputa pela cadeira do pai."},
+  {"t": "19:48", "titulo": "Quanto mais longe, mais perto", "ideia": "Os irmãos queriam José longe para o sonho não acontecer, mas quanto mais longe ele ia, mais perto ficava. A cadeira não merecia o potencial que Deus pôs nele, e o que parece perda pode ser livramento."},
+  {"t": "21:06", "titulo": "Deus não deixa na origem", "ideia": "A maioria das pessoas que Deus quer usar de modo extraordinário ele não deixa na origem. O lugar mais difícil para prosperar é onde você cresceu, onde todos conhecem demais, como em Nazaré e com Abraão."},
+  {"t": "23:44", "titulo": "Não foi perda, foi Deus que arrancou", "ideia": "Para acessar o propósito, Deus às vezes expulsa a pessoa do lugar de que ela não quer sair. Com a visão aberta, ela pararia de chorar por coisas que eram motivo de ação de graças."},
+  {"t": "25:06", "titulo": "O mal transformado em bem", "ideia": "Em Gênesis 50:20 José conclui que Deus transformou em bem o mal que lhe fizeram. A pior coisa que alguém pode fazer é tornar você tão ruim quanto ele e tirar de você o coração de sonhador."},
+  {"t": "35:00", "titulo": "Ler antes de lutar pela cadeira", "ideia": "Antes de lutar por uma cadeira é preciso ler se é isso que Deus tem, porque o orgulho prende a coisas que não combinam com o propósito. Termina no chamado a quem quer voltar."}
+ ],
+ "temas": ["sonhos-e-visao", "ambientes-e-relacionamentos", "destino-e-direcao", "proposito-e-chamado", "sofrimento-e-processo"],
+ "situacoes": [
+  {"id": "bom-momento", "t": "02:37", "nota": "O lugar mais perigoso é onde os sonhos já se realizaram: é preciso reativar a habilidade de sonhar."},
+  {"id": "criticas", "t": "03:55", "nota": "Quem tem um sonho se torna imbatível e nenhuma crítica ou calúnia o para."},
+  {"id": "rejeitado", "t": "10:37", "nota": "Quando a inveja afasta as pessoas, Deus ainda libera o sonho no meio do conflito."},
+  {"id": "perda", "t": "19:48", "nota": "Muito do que a pessoa acha que perdeu foi livramento de Deus."},
+  {"id": "fim-de-ciclo", "t": "21:06", "nota": "Deus costuma não deixar na origem quem ele quer usar de modo extraordinário."},
+  {"id": "decisao", "t": "35:00", "nota": "Antes de lutar por uma cadeira, ler se é isso que Deus tem."},
+  {"id": "afastado", "t": "37:41", "nota": "Chama quem se afastou do propósito a voltar e abrir mão dos próprios sonhos para viver os de Deus."}
+ ],
+ "personagens": ["José", "Jacó", "Abraão", "Jesus", "Faraó"],
+ "passagens": [
+  {"ref": "Gênesis 37:3", "t": "08:01", "uso": "A túnica talar de mangas longas que José ganhou do pai."},
+  {"ref": "Eclesiastes 7:10", "t": "08:01", "uso": "Lido por um pastor: é estupidez dizer que os dias passados eram melhores."},
+  {"ref": "Gênesis 37:4", "t": "10:37", "uso": "Os irmãos o odiaram e já não lhe falavam pacificamente."},
+  {"ref": "Gênesis 37:5", "t": "10:37", "uso": "Mesmo com o ambiente ruim, está escrito que José teve um sonho."},
+  {"ref": "Gênesis 37:19", "t": "13:12", "uso": "Eis lá vem o sonhador mor."},
+  {"ref": "Gênesis 37:8-10", "t": "17:09", "uso": "Os feixes, o sol, a lua e as estrelas se curvando, e a reação dos irmãos e do pai."},
+  {"ref": "Marcos 6:5", "t": "21:06", "uso": "Jesus não pôde fazer milagres em Nazaré."},
+  {"ref": "Gênesis 12:1", "t": "22:23", "uso": "Deus pede a Abraão que saia da terra e da parentela."},
+  {"ref": "Gênesis 50:20", "t": "25:06", "uso": "O mal que fizeram contra José, Deus transformou em bem."},
+  {"ref": "Gênesis 41", "t": "36:24", "uso": "O sonho do Faraó e José como ministro da economia do Egito."}
+ ],
+ "achados": [
+  {"t": "09:19", "ref": "Gênesis 37:3", "observacao": "A túnica de José era talar, de mangas longas, e as dos irmãos eram convencionais, até o cotovelo. Todos tinham túnica, o que mudava era o espaço que a dele ocupava.", "conclusao": "Tem gente que só lida com você enquanto você estiver no mesmo nível e no mesmo espaço dela. O sucesso potencializa a inveja em pessoas mal resolvidas."},
+  {"t": "11:54", "ref": "Gênesis 37:5", "observacao": "Com o ambiente ruim e sem diálogo na família, o esperado seria um pesadelo, mas está escrito que José teve um sonho.", "conclusao": "Deus não espera o ambiente melhorar para liberar um grande sonho. Os sonhos de Deus nascem no caos, florescem na rejeição e se cumprem na hora certa."},
+  {"t": "14:33", "ref": "Gênesis 37:19", "observacao": "Uma tradução diz apenas o sonhador, mas no texto os irmãos dizem sonhador mor. Segundo ele, sempre que a Bíblia usa mor, como no copeiro mor, fala do maior, do especialista.", "conclusao": "José não era conhecido como um simples sonhador, e sim como o especialista em sonhar."},
+  {"t": "18:28", "ref": "Gênesis 37:8", "observacao": "Quem sonhou foi José, mas quem interpretou o sonho foram os irmãos, que o leram como José reinando sobre eles e ficando com a cadeira do pai.", "conclusao": "É gente que não sonha tentando interpretar sonho de sonhador."},
+  {"t": "19:48", "ref": null, "observacao": "Para os irmãos, afastar José da casa do pai impediria o sonho. Mas eles nem acreditavam que José merecia aquela cadeira.", "conclusao": "Quanto mais longe José ia, mais perto o sonho ficava. A cadeira não merecia o potencial que Deus pôs nele."},
+  {"t": "21:06", "ref": "Marcos 6:5", "observacao": "Sendo Deus na terra, Jesus não pôde fazer milagres em Nazaré, onde cresceu. Com Abraão, Deus também exigiu sair da terra e da parentela, e o patriarca só voltou a ouvir depois de se separar de Ló.", "conclusao": "Onde você cresceu eles conhecem demais, e Deus não quer a pessoa em lugares de gente que conhece a história dela e acha o que ela é capaz."},
+  {"t": "36:24", "ref": null, "observacao": "Faraó sonhou com sete vacas gordas e sete magras, e José se tornou ministro da economia do Egito e poupou o mundo de morrer.", "conclusao": "Se José não estivesse onde Deus queria, a família morreria, Israel seria riscado do mapa e Jesus não nasceria."}
+ ],
+ "frases": [
+  {"t": "00:00", "texto": "um homem não morre quando o coração para de bater. Morre quando ele perde a capacidade de sonhar.", "destaque": false},
+  {"t": "00:00", "texto": "As suas lembranças não podem ser maiores que os seus sonhos.", "destaque": true},
+  {"t": "02:37", "texto": "o lugar mais perigoso para o homem estar é aonde os seus sonhos se tornaram realidade e os seus ideais foram alcançados.", "destaque": false},
+  {"t": "03:55", "texto": "uma pessoa que tem um sonho, ela se torna uma pessoa imbatível.", "destaque": false},
+  {"t": "10:37", "texto": "o sucesso potencializa a inveja em pessoas mal resolvidas.", "destaque": false},
+  {"t": "11:54", "texto": "Deus não espera o ambiente melhorar para liberar um grande sonho.", "destaque": true},
+  {"t": "11:54", "texto": "Eles nascem no caos, florescem na rejeição e se cumprem na hora certa.", "destaque": false},
+  {"t": "11:54", "texto": "Nem todo sonho nasce em lugares de paz.", "destaque": false},
+  {"t": "15:52", "texto": "O problema não tá em José sonhar. O problema tá quando o sonho de José ultrapassa a expectativa que criaram sobre ele.", "destaque": false},
+  {"t": "18:28", "texto": "É gente que não sonha tentando interpretar sonho de sonhador.", "destaque": true},
+  {"t": "19:48", "texto": "Não é porque José não merecia aquela cadeira, é porque aquela cadeira não merecia o potencial que Deus tinha colocado dentro de José.", "destaque": true},
+  {"t": "21:06", "texto": "se você tivesse ideia do que eu preparei para você, você não estaria chorando pelo lugar que eu não deixei você permanecer.", "destaque": false},
+  {"t": "21:06", "texto": "A maioria das pessoas que Deus quer fazer algo extraordinário, Deus não deixa elas ficar na sua origem.", "destaque": false},
+  {"t": "25:06", "texto": "A pior dificuldade que as situações e as pessoas podem fazer na tua vida é tirar de você um coração de sonhador.", "destaque": false},
+  {"t": "35:00", "texto": "antes de lutar por uma cadeira, você precisa fazer a leitura se é isso que Deus tem.", "destaque": false},
+  {"t": "35:00", "texto": "às vezes o teu orgulho, o teu ego vai fazer você perder tempo com coisas que não combinam com teu propósito.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "02:37", "tipo": "testemunho", "titulo": "A promessa à avó", "resumo": "Sendo o caçula, prometeu à avó, na UTI, que cuidaria da mãe. Quando ela morreu, a promessa virou um sonho que o fazia dormir pensando em como mudar a vida da família."},
+  {"t": "05:14", "tipo": "analogia", "titulo": "O carro e a casa que aparecem em todo lugar", "resumo": "Quando se sonha com um carro ou uma casa, parece que se vê o mesmo carro e a mesma casa a toda hora. O sonho tem poder de levar além."},
+  {"t": "05:14", "tipo": "testemunho", "titulo": "A casa da mãe e o próximo sonho", "resumo": "Depois de construir uma casa e imóveis de renda para a mãe, percebeu que precisava de outro sonho: filho, casamento, algo novo. Quem para de sonhar para."},
+  {"t": "01:17", "tipo": "analogia", "titulo": "Viver como um museu", "resumo": "Tem gente que vive de lembranças como um museu. Ter memorial é fundamental, mas se a pessoa se prende ao que viveu e não desenha futuro, a vida perde o sentido."}
+ ],
+ "aplicacoes": [
+  "Reativar a habilidade de sonhar, sobretudo depois de realizar um sonho.",
+  "Manter as lembranças menores que as expectativas de futuro.",
+  "Sonhar sem esperar o ambiente melhorar.",
+  "Ver como possível livramento aquilo que você pensa que perdeu.",
+  "Ler se a cadeira pela qual você luta é a que Deus preparou."
+ ],
+ "apelo": {"t": "37:41", "tipo": "reconciliacao", "resumo": "Chama à frente quem se afastou do propósito e quer abrir mão dos próprios sonhos para viver os de Deus, com louvor e oração pelos que vêm ao altar."},
+ "cuidados": [
+  {"t": "14:33", "tipo": "original", "nota": "Afirma que toda vez que a Bíblia usa a palavra mor ela quer dizer o maior, o especialista. Conferir no original antes de citar."},
+  {"t": "09:19", "tipo": "original", "nota": "Diz que a túnica talar de mangas longas vem dos textos originais. Conferir antes de citar."},
+  {"t": "22:23", "tipo": "doutrina", "nota": "Liga a demora de Abraão à morte do pai e à companhia de Ló, dizendo que Deus só voltou a falar depois que ele se separou de Ló. É leitura dele da narrativa."},
+  {"t": "23:44", "tipo": "doutrina", "nota": "Diz que não foi a pessoa que perdeu, foi Deus que arrancou do lugar. Aplicação pessoal que nem toda perda comporta."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita conversa solta com o pastor que lê os versículos, nomes trocados pela legenda e canto misturado, sobretudo de 26:32 a 35:00."}
+}

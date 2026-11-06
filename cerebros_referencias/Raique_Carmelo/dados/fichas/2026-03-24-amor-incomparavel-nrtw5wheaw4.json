@@ -1,0 +1,101 @@
+{
+ "video_id": "NRtW5wheAW4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "43:59",
+ "fora_do_ensino": [
+  {"ini": "18:33", "fim": "19:53", "tipo": "louvor"},
+  {"ini": "33:08", "fim": "34:30", "tipo": "louvor"},
+  {"ini": "43:59", "fim": "58:42", "tipo": "apelo"},
+  {"ini": "58:42", "fim": "1:01:19", "tipo": "aviso"}
+ ],
+ "texto_base": ["Jeremias 18:1-4"],
+ "tese": "O amor de Deus é ágape, incondicional: o vaso se quebrou pela fraqueza do barro e não pela mão do oleiro, e mesmo assim Deus o refaz com a mesma matéria, porque quer a pessoa e não o que ela faz.",
+ "resumo": "Ele abre com João 3:16 como resumo da Bíblia e mostra que o amor de Deus é incalculável: não depende do acerto de ninguém e vem da natureza dele. Compara os amores eros, fileo e storge com o ágape, que continua ativo mesmo sem ser correspondido, e lembra que o amor de uma mãe pode falhar, o de Deus não. Daí vai a Jeremias 18: Deus já falava no verso 1 e manda o profeta se levantar no verso 2, porque o nível de revelação segue o nível de entrega. O oleiro já trabalhava, o vaso se quebrou por si, a argila era podre, e mesmo assim ele refaz com o mesmo barro. Termina em Gênesis 3:9, onde Deus pergunta a Adão onde ele está, e no convite a quem se afastou.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "João 3:16 como resumo da Bíblia", "ideia": "Depois de 19 anos pregando, diz que toda a Bíblia aponta para um versículo. Lê cada palavra de João 3:16 como um superlativo do amor de Deus."},
+  {"t": "03:56", "titulo": "Um amor incalculável", "ideia": "Não há largura nem profundidade que meça o amor de Deus. Ele não ama na medida do acerto da pessoa, mas na medida da natureza dele, e ama sem ser amado."},
+  {"t": "05:17", "titulo": "Eros, fileo, storge e ágape", "ideia": "Os três primeiros amores dependem de desejo, afinidade ou vínculo e podem falhar. O ágape é incondicional e segue ativo mesmo quando não correspondido."},
+  {"t": "09:20", "titulo": "Mais forte que o amor de mãe", "ideia": "Em Isaías 49:15, Deus compara o seu amor ao mais forte da terra e diz que, se esse falhar, o dele jamais falha."},
+  {"t": "10:40", "titulo": "Novo nível de revelação", "ideia": "Em Jeremias 18:1-2, Deus já falava com o profeta e mesmo assim o manda se levantar e descer à casa do oleiro. Quem quer revelação nova precisa de uma entrega nova."},
+  {"t": "21:12", "titulo": "Prioridade e o oleiro que já trabalha", "ideia": "Falta de tempo é falta de prioridade. No verso 3 o oleiro já estava fazendo a obra: Deus já está fazendo, mesmo que a pessoa não perceba."},
+  {"t": "23:48", "titulo": "Foi o vaso que se quebrou", "ideia": "O texto diz que o vaso se quebrou, não que o oleiro o quebrou. Ele lê o vaso como Israel no cativeiro e afirma que Deus não tem prazer em ver vaso quebrado."},
+  {"t": "29:03", "titulo": "A argila era podre", "ideia": "Liga a expressão do vaso que se quebra ao cinto apodrecido de Jeremias 13:7. O barro é a natureza caída herdada de Adão, e Paulo descreve essa luta em Romanos 7."},
+  {"t": "34:30", "titulo": "Por que não escolheu barro melhor", "ideia": "Se o barro fosse perfeito, o mérito seria dele. A fragilidade é o palco da glória de Deus, e Deus não errou ao escolher."},
+  {"t": "38:28", "titulo": "Nem todo mundo cai porque quer", "ideia": "Pede que ninguém critique quem caiu de uma altura que não conhece e lembra de Pedro, que saiu do barco para caminhar e não para afundar."},
+  {"t": "41:19", "titulo": "O mesmo barro", "ideia": "No verso 4 o oleiro refaz o vaso com a mesma matéria, mesmo vendo que ela comprometeu o resultado. O amor de Deus jamais descarta."},
+  {"t": "43:59", "titulo": "Onde estás?", "ideia": "Em Gênesis 3:9 Deus não pergunta a Adão o que ele fez. Ele desce para falar de relacionamento, não de pecado."}
+ ],
+ "temas": ["amor-e-graca", "responsabilidade-e-carater", "obediencia-e-entrega", "identidade-e-escolha", "perdao-e-restauracao"],
+ "situacoes": [
+  {"id": "sem-resultado", "t": "23:48", "nota": "Quem vai à igreja e não vê nada: o fato de não perceber não significa que Deus esteja parado."},
+  {"id": "ansioso", "t": "27:45", "nota": "Quem está em crise de ansiedade e em cacos: Deus não tem prazer nisso e tem pensamentos de paz a respeito dele."},
+  {"id": "criticas", "t": "30:25", "nota": "Quem fala mal não sabe de tudo, porque todo homem carrega uma natureza caída."},
+  {"id": "sem-valor", "t": "34:30", "nota": "Deus não errou quando escolheu a pessoa, e a fraqueza dela não o espanta."},
+  {"id": "errei", "t": "39:58", "nota": "Nada de errado que a pessoa faz altera o que Deus sente por ela."},
+  {"id": "afastado", "t": "43:59", "nota": "Deus pergunta onde a pessoa está, não o que fez, e chama quem se afastou a ser restaurado."}
+ ],
+ "personagens": ["Jeremias", "Paulo", "Adão", "Pedro"],
+ "passagens": [
+  {"ref": "João 3:16", "t": "01:19", "uso": "Resumo da Bíblia: cada palavra aponta para a maior expressão do amor de Deus."},
+  {"ref": "Isaías 49:15", "t": "09:20", "uso": "O amor de Deus comparado ao de uma mãe, e maior que ele."},
+  {"ref": "Jeremias 18:1-4", "t": "10:40", "uso": "Texto-base: o profeta, a casa do oleiro e o vaso."},
+  {"ref": "Mateus 6:33", "t": "22:30", "uso": "Priorizar as coisas de Deus em vez de alegar falta de tempo."},
+  {"ref": "Jeremias 29:11", "t": "27:45", "uso": "Deus tem pensamentos de paz e não de mal sobre a pessoa."},
+  {"ref": "Jeremias 13:7", "t": "29:03", "uso": "O cinto apodrecido, ligado ao vaso que se quebrou."},
+  {"ref": "Romanos 7:19", "t": "30:25", "uso": "O bem que quero não faço: sinal da natureza caída."},
+  {"ref": "2 Coríntios 12:9", "t": "35:50", "uso": "A graça basta e o poder se aperfeiçoa na fraqueza."},
+  {"ref": "Mateus 14:28-31", "t": "38:28", "uso": "Pedro sai do barco e afunda: não critique quem cai."},
+  {"ref": "Jeremias 18:4", "t": "39:58", "uso": "O oleiro refaz o vaso com a mesma matéria."},
+  {"ref": "Gênesis 3:9", "t": "43:59", "uso": "Deus pergunta a Adão onde ele está, não o que fez."},
+  {"ref": "Romanos 10:9-10", "t": "58:42", "uso": "Crer no coração e confessar com a boca para ser salvo."}
+ ],
+ "achados": [
+  {"t": "11:57", "ref": "Jeremias 18:2", "observacao": "No verso 1 Deus já falava com Jeremias sem que ele fizesse nada, e no verso 2 manda que ele se levante e vá à casa do oleiro para ouvir ali.", "conclusao": "Deus fala em casa, mas há revelação que exige levantar-se. O nível de revelação acompanha o nível de entrega."},
+  {"t": "22:30", "ref": "Jeremias 18:3", "observacao": "Quando o profeta chega, o oleiro já estava fazendo a sua obra. Ele não começou depois da chegada.", "conclusao": "A mensagem não é que Deus vai trabalhar, é que Deus já está trabalhando. Não perceber não significa que ele esteja parado."},
+  {"t": "23:48", "ref": "Jeremias 18:4", "observacao": "O texto diz que o vaso se quebrou na mão do oleiro, não que o oleiro o quebrou. O vaso representa Israel no cativeiro babilônico.", "conclusao": "Há pregação de um deus de mão pesada que não sai do texto. Deus não tem prazer em ver vaso quebrado."},
+  {"t": "29:03", "ref": "Jeremias 13:7", "observacao": "Segundo ele, no hebraico a expressão do vaso que se quebra é a mesma usada para o cinto que apodreceu.", "conclusao": "O vaso se quebrou porque a argila era podre, não porque a mão do oleiro é pesada. Isso fala da natureza caída."},
+  {"t": "34:30", "ref": "Jeremias 18:4", "observacao": "O oleiro via que o barro podre poderia comprometer a obra e mesmo assim não escolheu outro.", "conclusao": "Se o barro fosse perfeito, o mérito seria dele. A fragilidade é o palco da glória, e Deus não errou ao escolher."},
+  {"t": "39:58", "ref": "Jeremias 18:4", "observacao": "Se a matéria comprometeu o primeiro resultado, o lógico seria trocar o barro, mas o texto diz que ele tornou a fazer outro vaso.", "conclusao": "O amor de Deus jamais vai descartar, nem o Pedro que afunda, que nega ou que corta a orelha de alguém."},
+  {"t": "43:59", "ref": "Gênesis 3:9", "observacao": "Depois da queda Deus pergunta a Adão onde ele está. Não pergunta por que comeu o fruto.", "conclusao": "O que a pessoa faz não pesa mais para Deus do que quem ela é. Ele desce para falar de relacionamento, não de pecado."}
+ ],
+ "frases": [
+  {"t": "03:56", "texto": "E Deus não te ama na medida do teu acerto, mas na medida da natureza dele.", "destaque": false},
+  {"t": "03:56", "texto": "Deus é o único ser que ama sem ser amado.", "destaque": true},
+  {"t": "07:58", "texto": "Esse amor ágape é o amor que mesmo quando não correspondido, ele ainda está ativo.", "destaque": false},
+  {"t": "09:20", "texto": "Se o amor de uma mãe falhar, que é o amor mais forte que existe na terra, se esse falhar, olha o que Deus diz: o meu amor jamais vai falhar.", "destaque": false},
+  {"t": "14:37", "texto": "A igreja brasileira tá acostumada a funcionar, mas Deus está nos convidando para fluirmos.", "destaque": false},
+  {"t": "14:37", "texto": "Tem coisas que Deus só te entrega depois que você se entrega.", "destaque": true},
+  {"t": "21:12", "texto": "Eu só tenho tempo para aquilo que eu priorizo.", "destaque": true},
+  {"t": "23:48", "texto": "O fato de você não estar percebendo não significa que Deus esteja parado.", "destaque": false},
+  {"t": "25:08", "texto": "Não foi o oleiro que quebrou o vaso, foi o próprio vaso que se quebrou.", "destaque": false},
+  {"t": "26:27", "texto": "Deus não tem prazer em ver vaso quebrado.", "destaque": false},
+  {"t": "34:30", "texto": "A sua fragilidade é o palco perfeito para a manifestação da glória de Deus.", "destaque": false},
+  {"t": "34:30", "texto": "Deus não errou quando ele te escolheu.", "destaque": false},
+  {"t": "38:28", "texto": "Nunca critique alguém que caiu de uma altura que você nunca esteve.", "destaque": false},
+  {"t": "39:58", "texto": "Nada de errado que você faz é capaz de alterar o que Deus sente por você.", "destaque": false},
+  {"t": "43:59", "texto": "Deus não desceu para falar de pecado. Deus desceu para falar de relacionamento.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "05:17", "tipo": "humor", "titulo": "O que está de pé um dia murcha", "resumo": "Ao explicar o amor eros, brinca com o jovem que decide pelo desejo e lembra que a glória do ser humano nasce, cresce, murcha e morre, com ou sem procedimento estético."},
+  {"t": "14:37", "tipo": "analogia", "titulo": "Esperar Deus pegar no colo", "resumo": "Tem gente que não acessa um novo nível de revelação porque espera que Deus venha pegá-la no colo, em vez de se levantar."},
+  {"t": "30:25", "tipo": "humor", "titulo": "Um monte de anjinhos", "resumo": "Pede que olhem o auditório e diz que ninguém ali parece anjo. Conclui que quem fala mal de você está no lucro, porque não sabe de tudo."},
+  {"t": "42:41", "tipo": "analogia", "titulo": "Quando a voz não alcançar mais", "resumo": "Diz que um dia a capacidade vai falhar e quem hoje procura a pessoa vai querer outra. O amor de Deus continua no dia em que ninguém mais estiver interessado."},
+  {"t": "56:05", "tipo": "testemunho", "titulo": "Levantar pessoas", "resumo": "Diz que há homens que nasceram para levantar prédios e ele, para levantar pessoas, e que gastará todos os dias no altar, mesmo cansado."}
+ ],
+ "aplicacoes": [
+  "Sair da passividade espiritual e entregar o que ainda não foi entregue, porque a revelação acompanha a entrega.",
+  "Priorizar as coisas de Deus em vez de justificar a ausência com a falta de tempo.",
+  "Assumir as próprias escolhas, sem culpar Deus pelo vaso quebrado.",
+  "Evitar criticar quem caiu, lembrando que nem todo mundo cai porque quer.",
+  "Voltar para Deus sem esperar ficar perfeito, porque ele pergunta onde a pessoa está e não o que ela fez."
+ ],
+ "apelo": {"t": "43:59", "tipo": "restauracao", "resumo": "Chama quem está afastado ou quebrado a subir ao altar para ser restaurado, ora pelos que vêm, conta 103 vidas rendidas a Jesus e declara bênção e nova estação sobre elas."},
+ "cuidados": [
+  {"t": "00:00", "tipo": "fato", "nota": "Dá 1189 capítulos e cerca de 31.173 versículos para os 66 livros. A contagem de versículos varia entre traduções."},
+  {"t": "25:08", "tipo": "doutrina", "nota": "Afirma que a mão do oleiro não é pesada e que o vaso se quebrou por si. Jeremias 18:6-10 também fala de Deus arrancar e derrubar nações: é ênfase dele, não consenso."},
+  {"t": "29:03", "tipo": "original", "nota": "Afirma que o hebraico do vaso que se quebra e do cinto apodrecido de Jeremias 13:7 usa a mesma expressão. Conferir no original antes de citar."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canto, eco e vozes de apoio se misturam à fala, sobretudo de 17:13 a 21:12 e de 33:08 a 37:09, e a legenda erra nomes e versículos."}
+}

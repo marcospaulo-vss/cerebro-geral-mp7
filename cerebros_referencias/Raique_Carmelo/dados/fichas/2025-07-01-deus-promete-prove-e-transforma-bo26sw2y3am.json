@@ -1,0 +1,99 @@
+{
+ "video_id": "bO26Sw2y3AM",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "49:18",
+ "fora_do_ensino": [
+  {"ini": "31:56", "fim": "33:16", "tipo": "louvor"},
+  {"ini": "36:01", "fim": "37:21", "tipo": "louvor"},
+  {"ini": "38:40", "fim": "45:22", "tipo": "apelo"},
+  {"ini": "49:18", "fim": "54:33", "tipo": "apelo"}
+ ],
+ "texto_base": ["Êxodo 3:6"],
+ "tese": "Quando Deus se revela, vem com um destino novo, e o plano dele é sempre maior que o da pessoa: Deus não precisa da ajuda da ansiedade, precisa de confiança, e o que se constrói com as próprias mãos é Ismael, não Isaque.",
+ "resumo": "Parte de Êxodo 3:6, em que Deus se apresenta como o Deus de Abraão, de Isaque e de Jacó, e lê nos três nomes um Deus que promete, que provê e que transforma. Fica só no primeiro ponto. Mostra que toda promessa aponta para o impossível e que a ansiedade fez Abraão e Sara gerarem Ismael por conta própria, com consequências que dura até hoje. Daí a pergunta central: você gera Isaque ou Ismael? Passa por Gálatas 4, por Jesus no deserto e por quem se afunda procurando alívio para a alma, e chega a Gênesis 15, onde até o pai da fé teve medo. A mensagem fica pela metade, e ele promete concluir na segunda seguinte.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Deus aparece com um destino novo", "ideia": "Quando Deus aparece na história de alguém, vem com um destino e um caminho novos. O plano dele é sempre maior que o da pessoa, que deve ter planos, mas sem garantia de que darão certo."},
+  {"t": "03:57", "titulo": "O Deus de Abraão, Isaque e Jacó", "ideia": "Deus escolheu três patriarcas imperfeitos e disponíveis para se revelar a Moisés. Na leitura dele, é o Deus que promete, que provê e que transforma."},
+  {"t": "08:02", "titulo": "Promessa aponta para o impossível", "ideia": "Deus só promete o que a pessoa não consegue sozinha. As três matriarcas eram estéreis, porque o impossível é o palco do milagre."},
+  {"t": "11:56", "titulo": "A ansiedade de Abraão e Sara", "ideia": "Dez anos depois da promessa, Sara propõe Agar. Eles não queriam errar, mas Deus não precisa de ajuda, precisa de confiança."},
+  {"t": "15:54", "titulo": "Ismael e as guerras de Israel", "ideia": "Liga as guerras de Israel contra seus vizinhos a Ismael atacando Isaque, para mostrar que a ansiedade gera efeitos que a oração depois não reverte."},
+  {"t": "17:16", "titulo": "Isaque ou Ismael?", "ideia": "A fé espera o tempo de Deus, a ansiedade cria atalhos. Alerta contra dar testemunho de bênção do que se conseguiu na força do próprio braço."},
+  {"t": "22:35", "titulo": "O que a Bíblia diz de Ismael", "ideia": "Com Gálatas 4, Ismael é o nascido segundo a carne e representa tudo o que a pessoa constrói sem depender de Deus: o filho da precipitação."},
+  {"t": "23:52", "titulo": "Só você pode estragar tudo", "ideia": "Com Isaías 43:13, afirma que a pessoa é a única que pode impedir o que Deus tem para ela, se não agir como Deus quer."},
+  {"t": "26:29", "titulo": "Deserto, monte, resistir e fugir", "ideia": "O Espírito levou Jesus ao deserto e o diabo ao monte alto: nem todo mundo no alto foi posto por Deus. A Bíblia manda resistir ao diabo e fugir dos próprios desejos."},
+  {"t": "33:16", "titulo": "Ninguém quer errar", "ideia": "Abraão e Sara não queriam errar. Quem se afunda no vício procura alívio para uma dor na alma, e todo excesso revela uma falta."},
+  {"t": "37:21", "titulo": "Cansado de gerar Ismael", "ideia": "Ismael é o que a pessoa constrói com as próprias mãos e não a realiza. Isaque só vem pela fé, e chega o tempo de acessar Jesus."},
+  {"t": "45:22", "titulo": "O pai da fé tinha medo", "ideia": "Em Gênesis 15, Abraão teme morrer sem herdeiro. Nem o pai da fé era super-homem, e Deus conhecia seus medos ao escolhê-lo."}
+ ],
+ "temas": ["promessas-de-deus", "ansiedade-medo-espera", "fe-e-confianca", "destino-e-direcao", "carater-de-deus"],
+ "situacoes": [
+  {"id": "ansioso", "t": "14:35", "nota": "A ansiedade leva a decisões com consequências irreparáveis: Deus não precisa que a pessoa interfira, precisa que ela confie."},
+  {"id": "esperando", "t": "17:16", "nota": "A fé espera o tempo de Deus: Isaque veio no tempo de Deus e Ismael no tempo da ansiedade."},
+  {"id": "tentacao", "t": "33:16", "nota": "Quem cai no vício procura alívio para uma dor na alma, e todo excesso revela uma falta."},
+  {"id": "errei", "t": "37:21", "nota": "Fala a quem está cansado de errar tentando acertar e de gerar Ismael com as próprias mãos."},
+  {"id": "fe-fraca", "t": "48:01", "nota": "Até o pai da fé teve medo: a pessoa não deve se sentir mal por suas fragilidades."}
+ ],
+ "personagens": ["Abraão", "Sara", "Agar", "Isaque", "Ismael", "Jacó", "Moisés", "Jesus", "Rebeca", "Raquel"],
+ "passagens": [
+  {"ref": "Êxodo 3:6", "t": "03:57", "uso": "Texto-base: Deus se apresenta como o Deus de Abraão, Isaque e Jacó."},
+  {"ref": "Provérbios 21:31", "t": "02:37", "uso": "O cavalo se prepara para a batalha, mas a vitória vem do Senhor."},
+  {"ref": "Isaías 55:8-9", "t": "02:37", "uso": "Os caminhos e pensamentos de Deus são mais altos que os nossos."},
+  {"ref": "Gênesis 12:2", "t": "08:02", "uso": "Deus promete a Abraão fazer dele uma grande nação."},
+  {"ref": "Gênesis 16:1-4", "t": "11:56", "uso": "Sara oferece a serva Agar a Abraão."},
+  {"ref": "Gálatas 4:22-23", "t": "21:16", "uso": "Abraão teve dois filhos: o da escrava nasceu segundo a carne."},
+  {"ref": "Isaías 43:13", "t": "23:52", "uso": "Ninguém faz escapar das mãos de Deus: quem impedirá?"},
+  {"ref": "Tiago 4:7", "t": "25:11", "uso": "Resistir ao diabo, que fugirá."},
+  {"ref": "Mateus 4:1-11", "t": "26:29", "uso": "O Espírito leva Jesus ao deserto e o diabo o leva ao monte alto."},
+  {"ref": "2 Timóteo 2:22", "t": "29:16", "uso": "Fugir dos desejos da mocidade."},
+  {"ref": "1 Tessalonicenses 5:22", "t": "29:16", "uso": "Fugir da aparência do mal."},
+  {"ref": "Gênesis 15:2-4", "t": "45:22", "uso": "Abraão teme que o mordomo seja seu herdeiro e Deus responde com uma palavra."}
+ ],
+ "achados": [
+  {"t": "03:57", "ref": "Êxodo 3:6", "observacao": "Deus poderia dizer que é todo-poderoso, mas escolhe três nomes: Abraão, Isaque e Jacó, três homens imperfeitos e disponíveis.", "conclusao": "Os três nomes mostram o Deus que promete, o que provê e o que transforma."},
+  {"t": "09:20", "ref": null, "observacao": "As esposas dos três patriarcas, Sara, Rebeca e Raquel, eram estéreis.", "conclusao": "O impossível é o palco que Deus escolhe para manifestar o milagre dele. Quando é possível, não é promessa."},
+  {"t": "15:54", "ref": "Gênesis 16:1-4", "observacao": "Liga a decisão de Abraão e Sara com Agar aos conflitos atuais de Israel, como Ismael contra Isaque.", "conclusao": "A ansiedade pode gerar o que Deus nunca mandou construir, com efeitos que a oração depois não reverte."},
+  {"t": "21:16", "ref": "Gálatas 4:22-23", "observacao": "O filho da escrava nasceu segundo a carne, o da livre segundo a promessa.", "conclusao": "Ismael é tudo o que o homem tenta construir pelas próprias mãos, sem depender de Deus: o filho da precipitação, não da promessa."},
+  {"t": "23:52", "ref": "Isaías 43:13", "observacao": "A pergunta é quem impedirá. Ele responde que a pessoa é a única que pode impedir o que Deus tem para ela.", "conclusao": "Se ela não agir como Deus quer, impede o que Deus quer que viva. Só ela pode estragar tudo."},
+  {"t": "26:29", "ref": "Mateus 4:1-11", "observacao": "O Espírito levou Jesus ao deserto e o diabo o levou ao topo do monte. Jesus não fugiu do diabo, resistiu.", "conclusao": "Nem todo mundo que está no alto foi posto por Deus, e há quem esteja no deserto porque o Espírito levou."},
+  {"t": "29:16", "ref": "2 Timóteo 2:22", "observacao": "A Bíblia não manda fugir do diabo, manda resistir. Manda fugir dos próprios desejos e da aparência do mal.", "conclusao": "O que pode acabar com o que Deus desenhou são os desejos caídos da pessoa, não o diabo."},
+  {"t": "48:01", "ref": "Gênesis 15:2-4", "observacao": "Abraão, o pai da fé, teme morrer sem herdeiro, e Deus responde com uma palavra.", "conclusao": "Ninguém é super-homem: Deus já conhecia os medos de quem escolheu."}
+ ],
+ "frases": [
+  {"t": "00:00", "texto": "Quando Deus aparece na história de alguém, é para gerar novos destinos.", "destaque": false},
+  {"t": "01:20", "texto": "Quem não tem um plano já planejou a fracassar.", "destaque": false},
+  {"t": "02:37", "texto": "Por melhor que seja o seu plano de vida, ele sempre vai estar abaixo daquilo que Deus preparou.", "destaque": false},
+  {"t": "06:41", "texto": "Hoje eu vim pregar sobre o Deus que promete, que provê e que transforma.", "destaque": true},
+  {"t": "08:02", "texto": "Toda promessa que Deus faz aponta para o impossível.", "destaque": false},
+  {"t": "09:20", "texto": "Deus nunca vai prometer aquilo que você consegue sozinho.", "destaque": false},
+  {"t": "10:38", "texto": "O impossível é o palco que Deus escolhe para manifestar o milagre dele.", "destaque": false},
+  {"t": "14:35", "texto": "Deus não precisa que você interfira. Deus precisa que você confie.", "destaque": true},
+  {"t": "17:16", "texto": "A ansiedade pode fazer você gerar o que Deus nunca mandou você construir.", "destaque": true},
+  {"t": "17:16", "texto": "Isaque veio no tempo de Deus, Ismael veio no tempo da ansiedade.", "destaque": false},
+  {"t": "19:56", "texto": "Não atribua a Deus aquilo que você conseguiu com o teu esquema.", "destaque": false},
+  {"t": "27:54", "texto": "Nem todo mundo que tá no alto tá porque Deus colocou.", "destaque": false},
+  {"t": "29:16", "texto": "É melhor estar no deserto com o espírito do que estar num monte muito alto com o diabo.", "destaque": false},
+  {"t": "33:16", "texto": "Todo excesso revela uma falta.", "destaque": false},
+  {"t": "37:21", "texto": "Isaque é aquilo que você só consegue pela fé.", "destaque": false},
+  {"t": "48:01", "texto": "O pai da fé tava com medo porque ninguém é super homem.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "18:36", "tipo": "analogia", "titulo": "Olha o que Deus me deu", "resumo": "Há gente que gera Ismael e dá testemunho de bênção. O homem tenta atribuir a Deus o que conseguiu com a força do próprio braço, como dinheiro obtido com esquema."},
+  {"t": "33:16", "tipo": "analogia", "titulo": "A válvula de escape", "resumo": "Quem se perde em drogas, bebida ou prostituição não quer o fim da vida: procura alívio para uma dor na alma, cada um com sua válvula de escape."}
+ ],
+ "aplicacoes": [
+  "Ter planos, mas se apoiar no plano de Deus, que é maior.",
+  "Confiar em vez de interferir quando a resposta demora.",
+  "Parar de atribuir a Deus o que veio do próprio esquema.",
+  "Resistir ao diabo e fugir dos próprios desejos todos os dias.",
+  "Não julgar quem está perdido, porque todo excesso revela uma falta."
+ ],
+ "apelo": {"t": "38:40", "tipo": "confissao-de-fe", "resumo": "Chama quem nunca fez confissão de fé e quem se afastou a ir à frente, ora e faz uma declaração de viver por fé e não por ansiedade. Diz que terminará a mensagem na segunda seguinte, porque ficou só no primeiro tópico."},
+ "cuidados": [
+  {"t": "15:54", "tipo": "fato", "nota": "Atribui as guerras atuais de Israel à briga entre Ismael e Isaque, e chama os muçulmanos de descendentes de Ismael. É uma simplificação histórica, sem como confirmar."},
+  {"t": "23:52", "tipo": "doutrina", "nota": "Lê Isaías 43:13 dizendo que a pessoa é a única que pode impedir o que Deus tem para ela. É leitura dele, que parece conflitar com a soberania de Deus no próprio versículo."},
+  {"t": "33:16", "tipo": "fato", "nota": "Generaliza que ninguém se droga ou se prostitui porque quer, só por buscar alívio para a alma. É afirmação geral dele, não dado."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canções e falas da equipe se misturam à pregação, e há trechos com nomes e palavras mal transcritos."}
+}

@@ -1,0 +1,101 @@
+{
+ "video_id": "4v-dJ9o6xZM",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:09",
+ "fim_ensino": "58:44",
+ "fora_do_ensino": [
+  {"ini": "20:10", "fim": "27:00", "tipo": "louvor"},
+  {"ini": "52:09", "fim": "53:28", "tipo": "louvor"},
+  {"ini": "58:44", "fim": "1:09:25", "tipo": "apelo"}
+ ],
+ "texto_base": ["Marcos 5:21-36"],
+ "tese": "Fé madura não depende de garantias nem de resultados: Jairo se prostra antes de ter resposta, reconhece quem Jesus é e, diante da má notícia, crê sozinho, porque o que a pessoa crê define tudo.",
+ "resumo": "Ele lê Marcos 5 e fixa em Jairo, pai de uma filha única de cerca de doze anos, à beira da morte. A primeira atitude de Jairo é se prostrar aos pés de Jesus, sem garantia de resposta, e aí ele define a fé madura. Daí tira que os pés de Jesus valem mais que as mãos, porque o milagre resolve uma fase e o caráter sustenta a vida, e que a oração começa reconhecendo quem Deus é. Depois chega a notícia da morte, trazida por gente próxima, e Jesus diz que ele creia somente. Ele conclui que a fé pode ser sozinha, com um testemunho da própria vida, e que o que se crê define tudo.",
+ "movimentos": [
+  {"t": "00:09", "titulo": "O texto e Cafarnaum", "ideia": "Lê Marcos 5:21-24 e 35-36 e situa a cena em Cafarnaum, onde Jairo era responsável pela sinagoga, e conta a visita a Israel."},
+  {"t": "05:27", "titulo": "Dois contrapontos na mesma história", "ideia": "A filha de Jairo tem cerca de doze anos e a mulher do fluxo sofre há doze: no dia em que uma família celebra, outra começa a sofrer. Deus não tem filhos prediletos, tem planos diferentes."},
+  {"t": "10:46", "titulo": "Jairo aos pés de Jesus", "ideia": "Em vez de pedir, Jairo se prostra. A fé madura não depende de garantias, de resultados nem de esperar a resposta chegar, e reconhece Jesus mesmo no dia mau."},
+  {"t": "16:13", "titulo": "Os pés valem mais que as mãos", "ideia": "Todo milagre passa, até o dos que Jesus curou. Quem só busca as mãos se relaciona com o que Jesus pode fazer, quem está aos pés conhece o caráter dele, que sustenta a vida inteira."},
+  {"t": "27:00", "titulo": "Orar reconhecendo quem Deus é", "ideia": "Pelo Pai Nosso, a oração começa reconhecendo e agradecendo, e só depois expõe o pedido. A oração muda quem ora, não os planos de Deus, e é diálogo."},
+  {"t": "36:18", "titulo": "O terno e os milagres que já vive", "ideia": "Conta como Deus respondeu a um pedido de infância de forma diferente da esperada. Nem sempre o milagre vem como a pessoa projetou, mas continua sendo milagre."},
+  {"t": "44:12", "titulo": "A má notícia no caminho", "ideia": "Quando Jairo foi buscar Jesus a filha não estava morta, e no retorno ela morreu. Caminhar com Jesus não livra das más notícias."},
+  {"t": "46:51", "titulo": "Os inimigos da fé", "ideia": "Quem leva a notícia são pessoas próximas, que não foram buscar nada e perguntam por que ele ainda incomoda o mestre. Ele ensina a não dar atenção ao que não edifica."},
+  {"t": "49:29", "titulo": "Crer somente, crer sozinho", "ideia": "Lê o crê somente de Jesus como: ainda que ninguém creia, creia você sozinho. Jairo não pode terceirizar a fé nem depender de plateia."},
+  {"t": "53:28", "titulo": "O testemunho de quem acreditou sozinho", "ideia": "Conta que, sem ninguém acreditando com ele, decidiu acreditar sozinho no que Deus falava. O propósito é de cada um, e todo projeto sem fé nasce em risco."},
+  {"t": "56:06", "titulo": "O fogo cruzado entre morte e vida", "ideia": "De um lado dizem que a filha morreu, do outro Jesus diz que não tema. O que falam não define nada, o que a pessoa crê define tudo, e o que Deus falou deve ficar escrito no mármore."}
+ ],
+ "temas": ["fe-e-confianca", "maturidade-espiritual", "carater-de-deus", "oracao-jejum-consagracao", "milagres-e-sobrenatural"],
+ "situacoes": [
+  {"id": "esperando", "t": "12:04", "nota": "A fé madura não espera a resposta chegar para se manifestar, e adora antes de ter garantia."},
+  {"id": "ansioso", "t": "34:59", "nota": "Não viver ansioso: colocar as petições diante de Deus em oração, com ações de graça."},
+  {"id": "sem-recursos", "t": "38:56", "nota": "Às vezes o milagre é só não faltar o pão de cada dia, e a pessoa precisa reconhecê-lo."},
+  {"id": "fe-fraca", "t": "44:12", "nota": "Quando começa a caminhar com Jesus e tudo complica, a má notícia não deve fazer a pessoa perder a fé."},
+  {"id": "criticas", "t": "46:51", "nota": "No meio do milagre há quem só carregue notícia ruim: não dar atenção ao que não edifica."},
+  {"id": "casamento-familia", "t": "50:51", "nota": "Não é porque alguém da família não crê que a pessoa deixa de crer: a fé dela pode influenciar os de perto."},
+  {"id": "afastado", "t": "58:44", "nota": "Quem acreditou e esmoreceu por causa de uma má notícia pode voltar e abraçar a vida."}
+ ],
+ "personagens": ["Jairo", "Jesus", "Mulher do fluxo de sangue", "Pedro", "Tiago"],
+ "passagens": [
+  {"ref": "Marcos 5:21-24", "t": "00:09", "uso": "Jairo se prostra aos pés de Jesus e pede pela filha."},
+  {"ref": "Marcos 5:35-36", "t": "01:28", "uso": "A notícia de que a filha morreu e a resposta de Jesus: não temas, crê somente."},
+  {"ref": "Atos 12:2-11", "t": "06:45", "uso": "Tiago é morto à espada e Pedro é livrado da prisão: planos diferentes."},
+  {"ref": "Mateus 6:9-10", "t": "27:00", "uso": "No Pai Nosso o reconhecimento de quem Deus é vem antes do pedido."},
+  {"ref": "Filipenses 4:6", "t": "34:59", "uso": "Não andar ansioso, mas apresentar a Deus as petições em oração."},
+  {"ref": "Jeremias 33:3", "t": "34:59", "uso": "Clamar a Deus e receber coisas grandes que a pessoa ainda não sabe."},
+  {"ref": "Salmos 50:15", "t": "34:59", "uso": "Invocar a Deus no dia da angústia."},
+  {"ref": "Mateus 7:7", "t": "34:59", "uso": "Pedir, buscar e bater."},
+  {"ref": "Salmos 34:17", "t": "34:59", "uso": "Os justos clamam e o Senhor os livra das angústias."},
+  {"ref": "João 10:10", "t": "58:44", "uso": "O diabo veio roubar e matar, Jesus veio dar vida em abundância."}
+ ],
+ "achados": [
+  {"t": "05:27", "ref": "Marcos 5:25-42", "observacao": "Ele nota que a filha de Jairo tem cerca de doze anos e que a mulher do fluxo sofre há doze, duas datas aproximadas no mesmo texto. Chama de reflexão que não tem no Google.", "conclusao": "No dia em que a alegria de uma família é celebrada, começa o sofrimento de outra: a Bíblia está cheia de contrapontos."},
+  {"t": "10:46", "ref": "Marcos 5:22", "observacao": "A primeira ação de Jairo diante de Jesus é se prostrar aos seus pés, e não pedir.", "conclusao": "Fé madura não depende de garantias, de resultados nem de esperar a resposta para se manifestar."},
+  {"t": "14:48", "ref": "Marcos 5:22", "observacao": "Jairo chega primeiro perto dos pés de Jesus, e não das mãos.", "conclusao": "Quem só busca as mãos se relaciona com o que Jesus pode fazer; quem está aos pés reconhece quem ele é."},
+  {"t": "27:00", "ref": "Mateus 6:9-10", "observacao": "No modelo do Pai Nosso, a pessoa primeiro santifica o nome e reconhece o reino, e só depois pede.", "conclusao": "Quem ora deve chegar reconhecendo quem Deus é e agradecendo, e só depois expor o que precisa."},
+  {"t": "44:12", "ref": "Marcos 5:35", "observacao": "Quando Jairo foi buscar Jesus a menina não estava morta, e a notícia da morte chega no retorno.", "conclusao": "Caminhar com Jesus não ausenta das más notícias, e é preciso não deixar uma delas apagar a fé."},
+  {"t": "46:51", "ref": "Marcos 5:35", "observacao": "Quem leva a notícia são pessoas próximas de Jairo, que não foram buscar nada por ele e perguntam por que ainda incomoda o mestre.", "conclusao": "Ele os chama de inimigos da fé: no meio do milagre, há quem só carregue más notícias."},
+  {"t": "49:29", "ref": "Marcos 5:36", "observacao": "Segundo ele, o texto original não diz somente creia, mas crer somente, que ele traduz como: ainda que ninguém creia, creia sozinho.", "conclusao": "Jairo não podia terceirizar a responsabilidade nem depender de arquibancada para acreditar no que era dele."}
+ ],
+ "frases": [
+  {"t": "12:04", "texto": "Uma fé madura não depende de garantias.", "destaque": true},
+  {"t": "13:23", "texto": "Deus não é o teu funcionário, Deus não é o teu empregado.", "destaque": false},
+  {"t": "14:48", "texto": "Quem só busca as mãos de Jesus, só se relaciona com o que Jesus pode fazer.", "destaque": false},
+  {"t": "18:51", "texto": "No dia bom Deus é bom, mas no dia mau Deus continua sendo bom.", "destaque": false},
+  {"t": "18:51", "texto": "Milagre resolve uma fase, mas o caráter de Jesus sustenta uma vida inteira para sempre.", "destaque": true},
+  {"t": "32:20", "texto": "A oração não muda os planos de Deus. A oração muda quem ora.", "destaque": true},
+  {"t": "32:20", "texto": "A oração é um meio de você alinhar o seu coração ao coração de Deus.", "destaque": false},
+  {"t": "33:40", "texto": "É impossível você desenvolver um relacionamento com Deus sem orar.", "destaque": true},
+  {"t": "38:56", "texto": "Nem sempre Deus vai responder como você tá esperando.", "destaque": false},
+  {"t": "38:56", "texto": "Mas o fato de acontecer de forma diferente não deixa de ser milagre.", "destaque": true},
+  {"t": "45:33", "texto": "Caminhar com Jesus não te ausenta das más notícias.", "destaque": false},
+  {"t": "48:11", "texto": "Eu aprendi que o que não me edifica não merece a minha atenção.", "destaque": false},
+  {"t": "49:29", "texto": "Ainda que ninguém creia, crê sozinho.", "destaque": true},
+  {"t": "50:51", "texto": "Deus não te chamou para ser influenciado. Deus te chamou para influenciar.", "destaque": true},
+  {"t": "56:06", "texto": "O que falam não define nada. O que você acredita define tudo.", "destaque": false},
+  {"t": "57:24", "texto": "A gente escreve o que Deus fala na areia e escreve o que o diabo fala no mármore.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "04:08", "tipo": "humor", "titulo": "Por que Pedro negou Jesus três vezes", "resumo": "Em Cafarnaum, o guia judeu diz que descobriram por que Pedro negou Jesus três vezes: porque Jesus curou a sogra dele. Ele avisa que era brincadeira."},
+  {"t": "16:13", "tipo": "analogia", "titulo": "Cadê Lázaro, cadê Bartimeu", "resumo": "Pergunta à igreja onde estão hoje Lázaro, a mulher do fluxo de sangue e Bartimeu e responde que estão mortos, para provar que todo milagre passa."},
+  {"t": "33:40", "tipo": "ilustracao", "titulo": "A rainha e o homem de joelhos", "resumo": "Conta que uma rainha da Inglaterra disse ter mais medo de um homem de joelhos do que de todos os canhões da Rússia, para mostrar o poder da oração."},
+  {"t": "36:18", "tipo": "testemunho", "titulo": "O terno do pastor", "resumo": "Aos doze anos, gostou do terno do pastor e orou por um igual, sem dinheiro para comprar. Dias depois um vizinho evangelista o chamou e lhe deu um terno usado, e ele aprendeu que o milagre veio de forma diferente da imaginada."},
+  {"t": "48:11", "tipo": "testemunho", "titulo": "A morte do irmão mais velho", "resumo": "Duas segundas antes, enterrou o irmão mais velho. Quando a conversa em casa volta ao luto, ele a leva para as coisas boas, porque chorar ouvindo o que não edifica tira a vontade de viver."},
+  {"t": "53:28", "tipo": "testemunho", "titulo": "Acreditar sozinho", "resumo": "Na adolescência, ouvia profecias de que seria levantado, mas em casa havia o pai bêbado, banho de água fria e só arroz com vinagre. Sem ninguém acreditando, decidiu acreditar sozinho, e hoje até professoras que reclamavam dele mandam mensagens."}
+ ],
+ "aplicacoes": [
+  "Chegar a Deus reconhecendo quem ele é e agradecendo, e só depois expor o que precisa.",
+  "Buscar os pés de Jesus e não só as mãos: conhecer o caráter dele, e não apenas o que ele pode dar.",
+  "Reconhecer os milagres que já acontecem, mesmo quando vêm de forma diferente da projetada.",
+  "Dar atenção só ao que edifica e não se deixar conduzir por quem carrega notícia ruim.",
+  "Crer sozinho, sem depender de plateia, e deixar a fé influenciar quem está ao redor."
+ ],
+ "apelo": {"t": "58:44", "tipo": "reconciliacao", "resumo": "Chama quem está afastado e quer abraçar a vida a vir à frente. Várias pessoas sobem, ele ora, quebra decretos de morte, declara cura e restauração e as recebe como uma família imperfeita, depois de uma fala sobre a arma que é a Bíblia."},
+ "cuidados": [
+  {"t": "04:08", "tipo": "fato", "nota": "Diz que a casa da sogra de Pedro fica em frente à sinagoga de Jairo, com comprovação arqueológica, segundo o guia. Conferir antes de citar."},
+  {"t": "28:20", "tipo": "doutrina", "nota": "Reconstrói a oração de Jairo (entra na minha casa, mexe com minha estrutura). O texto traz apenas o pedido de Marcos 5:23."},
+  {"t": "33:40", "tipo": "fato", "nota": "Atribui a uma rainha da Inglaterra a frase de que temia mais um homem de joelhos do que todos os canhões da Rússia. Não dá fonte, e a atribuição é duvidosa."},
+  {"t": "49:29", "tipo": "original", "nota": "Afirma que no original se lê crer somente e que a frase significa creia sozinho, ainda que ninguém creia. Conferir no grego."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Há muito louvor misturado à fala, nomes da plateia distorcidos, e os versículos lidos por outra pessoa vêm quase sem pontuação."}
+}

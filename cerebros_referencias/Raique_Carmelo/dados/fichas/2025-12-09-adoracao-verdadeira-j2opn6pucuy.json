@@ -1,0 +1,106 @@
+{
+ "video_id": "J2oPN6PUcuY",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "52:08",
+ "fora_do_ensino": [
+  {"ini": "24:03", "fim": "26:57", "tipo": "louvor"},
+  {"ini": "32:17", "fim": "33:40", "tipo": "louvor"},
+  {"ini": "52:08", "fim": "56:05", "tipo": "apelo"},
+  {"ini": "56:05", "fim": "58:40", "tipo": "oracao"}
+ ],
+ "texto_base": ["Salmos 84"],
+ "tese": "A adoração é a forma mais alta de guerra espiritual e transforma o vale: quem tem a mente em Deus passa pelo vale das lágrimas com os pés nele, mas sem o coração, e semeia mesmo chorando.",
+ "resumo": "Ele prega o Salmo 84, cântico de peregrinos escrito pelos filhos de Corá, e parte do pardal: até quem o mundo não valoriza encontra casa na presença de Deus. Os filhos de um homem rebelde mostram que a família de origem não decide o destino. Daí vai à guerra de Josafá, a Jó e a Paulo e Silas para afirmar que adoração é batalha. Depois entra no vale de Baca, o vale das lágrimas: quem recebe força de Deus transforma o vale em fontes, e a tristeza é um momento, não um estado. Chorar sentado ou semear em lágrimas. O fecho é que o vale pode ter os pés, mas não o coração. Termina em apelo.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O Salmo 84", "ideia": "Salmos é um livro poético de cânticos, e o Salmo 84 foi feito por peregrinos, os filhos de Corá."},
+  {"t": "04:00", "titulo": "Salmo de peregrinação", "ideia": "Peregrinos viajavam para as festas em Sião, muitos a pé por mais de 150 km. Querem estar nos átrios do Senhor, porque um dia ali vale mais que mil."},
+  {"t": "06:39", "titulo": "O pardal", "ideia": "O pardal não tinha valor, mas o salmista diz que ele achou um lar. Para quem se sente descartável, Deus comprou com o sangue do Filho."},
+  {"t": "09:20", "titulo": "Os filhos de Corá", "ideia": "Corá foi rebelde, mas seus filhos escreveram esse salmo. Ter vindo de família ruim não obriga a fracassar."},
+  {"t": "14:33", "titulo": "A guerra de Josafá", "ideia": "Sem saber o que fazer, o rei põe os levitas na frente. A batalha é vencida com adoração."},
+  {"t": "19:51", "titulo": "Adoração é guerra", "ideia": "Adoração e guerra andam juntas. Com Jó, mostra a adoração como a forma mais alta de guerra espiritual, que tira os olhos do problema."},
+  {"t": "26:57", "titulo": "Paulo e Silas na prisão", "ideia": "À meia-noite, presos, cantavam e oravam. Todas as portas se abriram e as correntes de todos caíram."},
+  {"t": "29:39", "titulo": "Música não é adoração", "ideia": "A música vai do coração ao público, a adoração só vai a Deus. Ele não adora pelo que Deus faz, mas pelo que ele é."},
+  {"t": "33:40", "titulo": "O vale de Baca", "ideia": "Baca é o vale das lágrimas. Quem recebe força de Deus não é influenciado pelo vale, e o transforma em lugar de fontes."},
+  {"t": "40:15", "titulo": "Momento, não estado", "ideia": "A tristeza do crente é um momento, não um estilo de vida. O choro é uma possibilidade, a alegria é uma certeza."},
+  {"t": "45:33", "titulo": "Sentado ou semeando", "ideia": "Com os Salmos 137 e 126, mostra dois jeitos de lidar com o choro: ficar sentado chorando ou semear em lágrimas."},
+  {"t": "49:31", "titulo": "O vale só terá os pés", "ideia": "O coração, para o judeu, é a mente. Não há problema em estar no vale, o problema é quando o vale tem o coração."}
+ ],
+ "temas": ["adoracao-e-louvor", "sofrimento-e-processo", "batalha-espiritual", "mente-e-coracao", "responsabilidade-e-carater"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "09:20", "nota": "O mundo pode não valorizar, mas Deus valoriza tanto a pessoa que a comprou com o sangue do Filho."},
+  {"id": "casamento-familia", "t": "13:15", "nota": "Não é porque alguém da família fracassou que a pessoa é obrigada a fracassar."},
+  {"id": "gigante", "t": "14:33", "nota": "Sem saber o que fazer, a pessoa só não pode tirar os olhos do Senhor."},
+  {"id": "perda", "t": "21:16", "nota": "Jó perdeu tudo e respondeu com adoração, que tira os olhos do problema."},
+  {"id": "cansado", "t": "48:10", "nota": "Mesmo chorando, não pare de semear: o choro é momento e a colheita vem com alegria."}
+ ],
+ "personagens": ["Corá", "Josafá", "Jó", "Paulo", "Silas", "Davi"],
+ "passagens": [
+  {"ref": "Salmos 84", "t": "01:20", "uso": "Texto-base: o cântico dos peregrinos, lido por inteiro."},
+  {"ref": "Salmos 84:3", "t": "05:20", "uso": "Até o pardal achou um lar."},
+  {"ref": "Salmos 84:10", "t": "05:20", "uso": "Melhor é um dia nos átrios do que mil em outro lugar."},
+  {"ref": "Lucas 12:6-7", "t": "06:39", "uso": "Nenhum pardal é esquecido por Deus, e a pessoa vale mais."},
+  {"ref": "Números 16", "t": "10:38", "uso": "Corá, Datã e Abirão se rebelaram contra Moisés."},
+  {"ref": "2 Crônicas 20:12", "t": "14:33", "uso": "Não sabemos o que fazer, mas os olhos estão em ti."},
+  {"ref": "2 Crônicas 20:15-17", "t": "15:52", "uso": "A batalha não é de vocês, o Senhor pelejará."},
+  {"ref": "2 Crônicas 20:19", "t": "18:31", "uso": "Levitas coraítas louvam na guerra."},
+  {"ref": "Salmos 149:6", "t": "19:51", "uso": "Altos louvores na boca e espada de dois gumes."},
+  {"ref": "Jó 1:20", "t": "19:51", "uso": "Jó perde tudo e se prostra em adoração."},
+  {"ref": "Atos 16:25-26", "t": "26:57", "uso": "Paulo e Silas cantam na prisão e as portas se abrem."},
+  {"ref": "Salmos 84:5-6", "t": "33:40", "uso": "Quem recebe força de Deus faz do vale de Baca um lugar de fontes."},
+  {"ref": "Mateus 5:4", "t": "38:56", "uso": "Bem-aventurados os que choram, porque serão consolados."},
+  {"ref": "Habacuque 3:17-18", "t": "41:33", "uso": "Mesmo sem fruto, me alegrarei no Senhor."},
+  {"ref": "Salmos 30:5", "t": "42:52", "uso": "O choro pode durar uma noite, mas a alegria vem pela manhã."},
+  {"ref": "Salmos 137:1", "t": "45:33", "uso": "Sentados e chorando junto aos rios da Babilônia."},
+  {"ref": "Salmos 126:5", "t": "46:51", "uso": "Quem semeia com lágrimas colhe com alegria."}
+ ],
+ "achados": [
+  {"t": "06:39", "ref": "Salmos 84:3", "observacao": "O pardal, que não valia nada, é a ave que acha um lar nos átrios do Senhor, e Jesus diz que cinco são vendidos por duas moedas.", "conclusao": "Até quem o mundo não valoriza encontra casa na presença de Deus."},
+  {"t": "11:57", "ref": "Salmos 84", "observacao": "O salmo foi escrito pelos filhos de Corá, filhos de um homem rebelde.", "conclusao": "Deus não deixa escolher a família em que se nasce, mas cada um escolhe a família que vai construir. Desculpa de família louca não cola."},
+  {"t": "18:31", "ref": "2 Crônicas 20:19", "observacao": "Os levitas descendentes dos coatitas e dos coraítas estavam na guerra de Josafá, sem espada nem escudo.", "conclusao": "A batalha foi vencida com adoração: culto não é lazer, é batalha."},
+  {"t": "21:16", "ref": "Jó 1:20", "observacao": "Depois de perder tudo, Jó levanta, rasga o manto, raspa a cabeça e se prostra para adorar.", "conclusao": "A adoração é a forma mais alta de guerra espiritual, porque tira os olhos do problema e os fixa em Deus."},
+  {"t": "26:57", "ref": "Atos 16:25-26", "observacao": "Por volta da meia-noite, entre o fim de um dia e o início de outro, Paulo e Silas cantavam presos, e todas as portas e correntes se soltaram.", "conclusao": "Ao invés de reclamar da vida, a pessoa canta. Adoração libertou a todos e levou o carcereiro à salvação."},
+  {"t": "35:00", "ref": "Salmos 84:6", "observacao": "Baca significa árido e virou vale das lágrimas porque as balsameiras, as únicas plantas que cresciam ali, pareciam chorar.", "conclusao": "Quem passa pelo vale com a mente em Deus não é influenciado por ele e o transforma em lugar de fontes."},
+  {"t": "48:10", "ref": "Salmos 126:5", "observacao": "No Salmo 137 alguém está sentado chorando, no 126 alguém semeia com lágrimas.", "conclusao": "Há dois jeitos de lidar com o choro: sentado ou semeando. Quem semeia em lágrimas volta colhendo com alegria."},
+  {"t": "49:31", "ref": "Salmos 84:5", "observacao": "Quando o judeu fala de coração, ele está falando de mente, e os caminhos altos são os caminhos conectados em Deus.", "conclusao": "O vale pode ter os pés da pessoa, mas não o coração, que é a mente."}
+ ],
+ "frases": [
+  {"t": "07:59", "texto": "Eu tenho uma palavra para você que se sente dispensável, descartável e desprezível.", "destaque": false},
+  {"t": "09:20", "texto": "o mundo pode não te valorizar, mas ele te valoriza tanto que ele te comprou.", "destaque": false},
+  {"t": "11:57", "texto": "todo homem tem o direito de escolher a família que ele vai construir.", "destaque": false},
+  {"t": "13:15", "texto": "Não é porque alguém da sua família fracassou que você é obrigado a fracassar.", "destaque": false},
+  {"t": "14:33", "texto": "Você pode estar sem saber o que fazer. Você só não pode tirar os olhos do Senhor.", "destaque": false},
+  {"t": "18:31", "texto": "Culto não é lazer, culto é batalha.", "destaque": true},
+  {"t": "18:31", "texto": "Culto não é entretenimento, culto é batalha.", "destaque": true},
+  {"t": "21:16", "texto": "a adoração é a forma mais alta de guerra espiritual, porque ela tira os seus olhos do problema e fixa os seus olhos em Deus.", "destaque": false},
+  {"t": "29:39", "texto": "Eu não tô falando de música, tô falando de adoração.", "destaque": false},
+  {"t": "30:57", "texto": "E até nos piores dias da minha vida, eu sei que Deus continua sendo bom.", "destaque": false},
+  {"t": "37:37", "texto": "O vale não vai influenciar você. Você vai influenciar o vale.", "destaque": true},
+  {"t": "40:15", "texto": "a tristeza na vida de um crente não é um estilo de vida, é apenas um momento.", "destaque": true},
+  {"t": "40:15", "texto": "Posso ter um momento de tristeza, mas eu não posso me tornar uma pessoa triste.", "destaque": false},
+  {"t": "42:52", "texto": "o choro é uma possibilidade. Alegria é uma certeza.", "destaque": true},
+  {"t": "48:10", "texto": "Tem dois jeitos de você lidar com a lágrima. Sentado ou semeando.", "destaque": true},
+  {"t": "50:51", "texto": "Não tem problema passar pelo vale ou estar no vale.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "06:39", "tipo": "analogia", "titulo": "Os pombos da cidade", "resumo": "Compara o pardal aos pombos do centro de uma cidade: ninguém pagaria um real por eles, e é essa ave que acha lar nos átrios."},
+  {"t": "07:59", "tipo": "humor", "titulo": "Black Friday dos pardais", "resumo": "Brinca que pelo preço de duas moedas se levavam cinco pardais, com um de brinde, para mostrar que o pardal não valia nada."},
+  {"t": "42:52", "tipo": "testemunho", "titulo": "Corrigir a letra", "resumo": "Diz que ajudou a compor uma canção num voo e pediu uma correção, porque o salmista diz que o choro pode durar uma noite, e não que dura."}
+ ],
+ "aplicacoes": [
+  "Adorar pelo que Deus é, não pelo que ele faz.",
+  "Cantar e orar no meio da prisão, em vez de reclamar.",
+  "Não tomar o passado da família como destino.",
+  "Manter os olhos em Deus quando não souber o que fazer.",
+  "Semear mesmo chorando, sem sentar no vale.",
+  "Deixar que o vale tenha só os pés, e não o coração."
+ ],
+ "apelo": {"t": "52:08", "tipo": "reconciliacao", "resumo": "Chama quem se afastou e trocou o que Deus tinha por um momento de prazer. Muitos vão à frente, e ele ora por eles e conduz uma oração de entrega."},
+ "cuidados": [
+  {"t": "18:31", "tipo": "doutrina", "nota": "Liga os coraítas que estavam na guerra de Josafá aos autores do Salmo 84. 2 Crônicas 20:19 cita coraítas, mas não os liga à autoria do salmo: é ligação dele."},
+  {"t": "35:00", "tipo": "fato", "nota": "Diz que Baca significa árido e que só as balsameiras cresciam no vale, parecendo chorar. É tradição de leitura, não está no salmo."},
+  {"t": "49:31", "tipo": "original", "nota": "Afirma que 'coração' em hebraico é mente e que peregrinos significa caminhos altos. Conferir no original antes de citar."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canto entra na fala em 17:10 a 18:31, 22:43 a 26:57, 30:57 a 33:40 e 42:52 a 45:33; a pontuação e alguns nomes vêm errados."}
+}

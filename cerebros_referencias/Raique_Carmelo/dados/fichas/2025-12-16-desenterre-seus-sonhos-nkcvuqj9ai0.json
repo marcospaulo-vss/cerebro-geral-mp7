@@ -1,0 +1,98 @@
+{
+ "video_id": "NKCVuqJ9AI0",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "50:38",
+ "fora_do_ensino": [
+  {"ini": "44:07", "fim": "45:26", "tipo": "louvor"},
+  {"ini": "50:38", "fim": "56:55", "tipo": "apelo"}
+ ],
+ "texto_base": ["Ezequiel 37:1-7"],
+ "tese": "Quando o sonho de uma pessoa morre, o de Deus pode nascer: Deus não deixa enterrar quem está no pior momento, porque se relaciona com a pessoa e não com o momento dela, e já age enquanto ela obedece.",
+ "resumo": "Ele parte de Ezequiel, filho de sacerdote, que aos 25 anos foi levado cativo e perdeu o destino natural de se tornar sacerdote. No ano em que o sonho morre, os céus se abrem: a pessoa percebe o céu aberto quando põe a visão no lugar certo e para de perguntar o porquê. Daí vêm a dor inevitável e o luto opcional, com Davi, que chora enquanto há possibilidade e se levanta quando não há mais. Em Ezequiel 37, o vale de ossos sequíssimos mostra o cuidado de Deus: os ossos não foram pisados nem enterrados, e Deus se relaciona com a pessoa, não com o momento. Enquanto Ezequiel profetiza, Deus já age. Termina no amor que não depende do que a pessoa oferece.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "Ezequiel e o destino de sacerdote", "ideia": "Ele conta como chegou à mensagem e apresenta Ezequiel, filho de sacerdote, com o destino natural de exercer o sacerdócio aos 30 anos."},
+  {"t": "04:00", "titulo": "O cativeiro interrompe o destino", "ideia": "Aos 25 anos Ezequiel é levado para a Babilônia. O povo vive o oposto das promessas de Deuteronômio 28 por ter desobedecido, e faltam cinco anos para o sonho dele se realizar."},
+  {"t": "09:23", "titulo": "Quando o sonho morre, o de Deus nasce", "ideia": "No ano em que Ezequiel seria sacerdote, os céus se abrem e ele vê visões. Nem todo cativeiro é castigo: às vezes é a geografia onde nasce o chamado."},
+  {"t": "12:02", "titulo": "O céu aberto e a visão no lugar certo", "ideia": "A dor tenta roubar o foco. A pessoa percebe o céu aberto quando para de perguntar o porquê e pergunta o que Deus quer mostrar na situação."},
+  {"t": "14:43", "titulo": "Dor inevitável, luto opcional", "ideia": "Com a morte da esposa de Ezequiel e o filho de Davi, ele ensina a lidar com o irreversível: há tempo de chorar e tempo de se levantar e prosseguir."},
+  {"t": "21:27", "titulo": "O vale de ossos sequíssimos", "ideia": "Começa a pregação em Ezequiel 37. O Espírito leva Ezequiel a um vale de ossos sequíssimos, um lugar que ele não escolheu, e Deus o faz andar ao redor deles."},
+  {"t": "24:02", "titulo": "Cuidado para não pisar em ninguém", "ideia": "Deus não deixa Ezequiel pisar nos ossos. As pessoas tratam bem quem está no auge e pisam em quem está embaixo, mas quem está caído hoje pode ser levantado amanhã."},
+  {"t": "29:21", "titulo": "Ninguém jogou terra", "ideia": "Os ossos estavam sobre a face do vale, não enterrados. A maior prova de que Deus tem plano é que não deixou ninguém enterrar a pessoa, e ele neutraliza o arco e a lança dos inimigos."},
+  {"t": "31:58", "titulo": "Deus quer a pessoa, não o momento", "ideia": "Os homens invalidam uma história por um mau momento, Deus não. Com Pedro afundando nas águas, mostra que a fraqueza não o pega de surpresa, e que ele guarda a trajetória de fé de cada um."},
+  {"t": "37:11", "titulo": "A última palavra é de Deus", "ideia": "Ezequiel não dá opinião quando Deus pergunta se os ossos viverão. A última palavra sobre a vida de alguém não está na boca dos homens: se Deus não disse que acabou, não acabou."},
+  {"t": "39:47", "titulo": "Deus age enquanto se obedece", "ideia": "O texto diz que houve um ruído enquanto Ezequiel profetizava, não depois. Deus já está trabalhando a favor da pessoa durante a obediência, sem esperar o culto acabar."},
+  {"t": "46:43", "titulo": "O amor que não depende da pessoa", "ideia": "A sequidão da pessoa não muda o que Deus sente por ela. Ele não quer o talento nem a utilidade, quer a pessoa, e esse amor não desiste."}
+ ],
+ "temas": ["sonhos-e-visao", "sofrimento-e-processo", "amor-e-graca", "ambientes-e-relacionamentos", "obediencia-e-entrega", "milagres-e-sobrenatural"],
+ "situacoes": [
+  {"id": "sem-direcao", "t": "10:43", "nota": "Quem não vive o que sonhou está como Ezequiel: a frustração pode ser o lugar onde nasce o chamado."},
+  {"id": "perda", "t": "20:07", "nota": "Há perdas irreversíveis: chorar enquanto há possibilidade e, quando não há mais, levantar e prosseguir."},
+  {"id": "rejeitado", "t": "25:19", "nota": "Quando a fase é difícil, muitos desaparecem, mas quem hoje menospreza não sabe o que Deus preparou."},
+  {"id": "sem-valor", "t": "31:58", "nota": "Deus não invalida a história por um mau momento: ele quer a pessoa, não o momento dela."},
+  {"id": "doenca-milagre", "t": "42:25", "nota": "Ele declara que Deus já está agindo enquanto a pessoa está ali, inclusive no corpo."},
+  {"id": "errei", "t": "46:43", "nota": "Nada que a pessoa faça diminui o amor de Deus por ela, nem o fim de semana de excessos."},
+  {"id": "afastado", "t": "50:38", "nota": "Quem se afastou e se reconhece como os ossos fracos é chamado a voltar: existe esperança em Jesus."}
+ ],
+ "personagens": ["Ezequiel", "Davi", "Pedro", "Jesus"],
+ "passagens": [
+  {"ref": "Ezequiel 1:3", "t": "01:22", "uso": "Ezequiel, filho de Buzi, o sacerdote: privilégio de família sacerdotal."},
+  {"ref": "Deuteronômio 28", "t": "05:22", "uso": "Bênçãos pela obediência e maldições pela desobediência, pano de fundo do cativeiro."},
+  {"ref": "Ezequiel 1:1", "t": "08:03", "uso": "No trigésimo ano, junto ao rio Quebar, os céus se abrem."},
+  {"ref": "Ezequiel 24:15-18", "t": "13:22", "uso": "Deus avisa que a esposa vai morrer e pede que ele não se lamente."},
+  {"ref": "2 Samuel 12:16-20", "t": "17:25", "uso": "Davi jejua pelo filho e, com a morte, se levanta e adora."},
+  {"ref": "Ezequiel 37:1-7", "t": "21:27", "uso": "Texto-base: o vale de ossos sequíssimos e a profecia sobre eles."},
+  {"ref": "Salmos 46:9", "t": "30:39", "uso": "Deus quebra o arco e corta a lança, lidos como inimigos distantes e próximos."},
+  {"ref": "Mateus 14:28-31", "t": "33:19", "uso": "Pedro afunda ao olhar o vento e Jesus estende a mão."},
+  {"ref": "Isaías 64:4", "t": "41:05", "uso": "Deus trabalha para aqueles que nele esperam."},
+  {"ref": "Romanos 10:9-10", "t": "54:36", "uso": "Quem crê no coração e confessa com a boca que Jesus é Senhor."}
+ ],
+ "achados": [
+  {"t": "08:03", "ref": "Ezequiel 1:1", "observacao": "A visão vem no trigésimo ano, o ano em que Ezequiel se tornaria sacerdote e viveria seu destino natural, mas ele está preso junto a um rio.", "conclusao": "No dia em que o sonho de Ezequiel morre, o de Deus nasce. Nem todo cativeiro é castigo."},
+  {"t": "10:43", "ref": "Ezequiel 1:1", "observacao": "Ezequiel, frustrado e longe do lugar que queria, percebe os céus abertos olhando para o alto.", "conclusao": "O céu não se abre quando a dor acaba: a pessoa o percebe quando põe a visão no lugar certo."},
+  {"t": "14:43", "ref": "Ezequiel 24:16-18", "observacao": "Deus avisa Ezequiel da morte da esposa, mas não quer vê-lo se lamentando publicamente.", "conclusao": "A dor é inevitável, mas viver em luto eterno é opcional."},
+  {"t": "18:49", "ref": "2 Samuel 12:20", "observacao": "Davi chora e jejua enquanto o filho vive, e quando a criança morre se levanta, se lava, se unge e adora.", "conclusao": "Há tempo de chorar, mas há tempo de se levantar quando a situação é irreversível."},
+  {"t": "22:44", "ref": "Ezequiel 37:2", "observacao": "Deus faz Ezequiel andar ao redor dos ossos, sem pisar em nenhum, e ele explica que o osso pisado hoje pode fazer parte do exército de amanhã.", "conclusao": "Cuidado para não pisar em ninguém, porque Deus pode levantar quem hoje parece seco."},
+  {"t": "27:58", "ref": "Ezequiel 37:2", "observacao": "Os ossos estavam sobre a face do vale, sequíssimos, mas não foram enterrados.", "conclusao": "Não terem jogado terra é a prova de que Deus tinha plano com eles, e com a pessoa."},
+  {"t": "37:11", "ref": "Ezequiel 37:3", "observacao": "Deus pergunta se os ossos viverão e Ezequiel responde que Deus é quem sabe, sem dar opinião.", "conclusao": "A última palavra não pertence ao homem, pertence a Deus."},
+  {"t": "39:47", "ref": "Ezequiel 37:7", "observacao": "O texto diz que houve um ruído enquanto Ezequiel profetizava, e não depois de profetizar.", "conclusao": "Deus não espera o culto acabar para agir: durante a obediência há intervenção divina."}
+ ],
+ "frases": [
+  {"t": "09:23", "texto": "No dia que o sonho de Ezequiel morre, o de Deus nasce.", "destaque": false},
+  {"t": "09:23", "texto": "Nem todo cativeiro é castigo.", "destaque": false},
+  {"t": "10:43", "texto": "O céu não se abre quando a dor acaba.", "destaque": false},
+  {"t": "13:22", "texto": "A revelação não apaga a dor, mas tira dela o poder de governo sobre a sua vida.", "destaque": false},
+  {"t": "14:43", "texto": "A dor na vida é inevitável. Mas agora viver em um luto eterno é opcional.", "destaque": false},
+  {"t": "20:07", "texto": "Tem um tempo de chorar na vida, mas também tem um tempo de se levantar e prosseguir.", "destaque": true},
+  {"t": "24:02", "texto": "Cuidado para não pisar em ninguém na vida, porque o osso que você pisa hoje pode ser alguém que Deus vai levantar amanhã.", "destaque": true},
+  {"t": "26:38", "texto": "Se você não pode ajudar, não atrapalha.", "destaque": false},
+  {"t": "29:21", "texto": "Você pode estar na pior fase da sua vida, mas não te enterraram.", "destaque": false},
+  {"t": "31:58", "texto": "Deus não quer o teu momento. Deus quer você.", "destaque": false},
+  {"t": "33:19", "texto": "Os homens são acostumados a invalidar uma história por um mau momento.", "destaque": false},
+  {"t": "38:28", "texto": "Se Deus não falou que acabou, não acabou.", "destaque": false},
+  {"t": "39:47", "texto": "Deus não vai esperar o culto acabar para começar a agir.", "destaque": true},
+  {"t": "46:43", "texto": "Não tem nada que você possa fazer que vai diminuir o amor que Deus tem por você.", "destaque": true},
+  {"t": "49:20", "texto": "Deus quer a gente, não o que nós podemos fazer.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "16:04", "tipo": "ilustracao", "titulo": "O luto de mais de vinte anos", "resumo": "Depois das pregações, pessoas pedem oração chorando como se tivesse acabado de acontecer, e ele descobre que a perda foi há mais de dez ou vinte anos. Usa o caso para falar de gestão emocional diante do irreversível."},
+  {"t": "24:02", "tipo": "humor", "titulo": "O contato do osso seco", "resumo": "Brinca perguntando quem quer o contato, a foto ou a amizade do osso sequíssimo, para mostrar que as pessoas se relacionam com o momento e somem na fase difícil."},
+  {"t": "30:39", "tipo": "analogia", "titulo": "O arco e a lança", "resumo": "Lê o arco como arma de quem ataca de longe, como quem observa a vida alheia nas redes, e a lança como arma de quem entra na casa e diz ser amigo. Diz que Deus neutraliza as duas."}
+ ],
+ "aplicacoes": [
+  "Parar de perguntar o porquê da dor e perguntar o que Deus quer mostrar nela.",
+  "Aprender a lidar com o irreversível: chorar enquanto há possibilidade e levantar quando não há mais.",
+  "Cuidar de quem está no pior momento e, se não puder ajudar, não atrapalhar.",
+  "Obedecer ao que Deus manda sem esperar o fim do culto, porque ele age durante a obediência.",
+  "Descansar no amor de Deus, que não depende do que a pessoa tem para oferecer."
+ ],
+ "apelo": {"t": "50:38", "tipo": "reconciliacao", "resumo": "Chama de pé quem se afastou e se sente como os ossos desacreditados, e depois quem quer se entregar a esse amor. Várias pessoas vão à frente, ele ora, declara restauração, conduz uma oração de entrega e as recebe como família."},
+ "cuidados": [
+  {"t": "08:03", "tipo": "doutrina", "nota": "Lê o trigésimo ano de Ezequiel 1:1 como o ano em que ele se tornaria sacerdote, aos 30. Há debate entre os estudiosos sobre a que o trigésimo ano se refere."},
+  {"t": "22:44", "tipo": "original", "nota": "Diz que o texto original usa para os ossos uma expressão mais forte que secos, algo próximo de decomposição, e que a tradução correta é sequíssimos. Conferir no hebraico."},
+  {"t": "24:02", "tipo": "doutrina", "nota": "Põe na boca de Deus uma fala que não está no texto: o osso que se pisa hoje pode fazer parte do exército de amanhã. É leitura dele."},
+  {"t": "42:25", "tipo": "doutrina", "nota": "Declara que Deus está agindo agora no corpo de quem está ali e que doenças futuras, como o câncer, não vão se manifestar. É declaração dele, não promessa do texto."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trechos cantados entram no meio da fala, muitos nomes da plateia aparecem distorcidos e os versículos lidos por outra pessoa vêm sem pontuação."}
+}

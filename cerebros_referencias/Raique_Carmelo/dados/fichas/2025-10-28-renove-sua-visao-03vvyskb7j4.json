@@ -1,0 +1,102 @@
+{
+ "video_id": "03vvYsKb7J4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:03",
+ "fim_ensino": "45:02",
+ "fora_do_ensino": [
+  {"ini": "17:28", "fim": "18:48", "tipo": "louvor"},
+  {"ini": "45:02", "fim": "46:21", "tipo": "oracao"},
+  {"ini": "46:21", "fim": "48:58", "tipo": "oracao"},
+  {"ini": "48:58", "fim": "50:20", "tipo": "louvor"},
+  {"ini": "50:20", "fim": "50:20", "tipo": "aviso"}
+ ],
+ "texto_base": ["2 Samuel 9"],
+ "tese": "Nem sempre o problema está no lugar, às vezes está na visão: quem relê o que vive vê que não está esquecido, está escondido, e que Deus cuida do seu até em Lodebar.",
+ "resumo": "Ele parte da ideia de que tudo depende do ponto de vista e mostra que Eva, Ló, Sansão e Davi caíram pelo olhar. Depois lê 2 Samuel 9 e propõe uma releitura de Mefibosete: Lodebar não é só o pior lugar do mundo, é onde o diabo não conseguiu matar o príncipe, que ali estava na casa de Maquir. Daí tira que a pessoa não está esquecida, está escondida, e que o problema pode estar na visão e não no lugar. Aplica isso à família imperfeita, ao sucesso medido pelo contentamento e à alegria que está no caminho, não no topo. Conta como reformou o próprio quarto, fecha com gratidão e conduz a ceia.",
+ "movimentos": [
+  {"t": "00:03", "titulo": "A queda nasce no olhar", "ideia": "Tudo depende do ponto de vista. Eva, Ló, Sansão e Davi caíram pelo olhar, e o olhar bom ou mau define a vida que a pessoa vive."},
+  {"t": "04:12", "titulo": "Guardar os olhos", "ideia": "Quem não guarda os olhos perde o coração. Com Jó, que fez um pacto com os olhos, e com Pedro, que afundou ao olhar para o vento, ele anuncia a releitura da história de Mefibosete."},
+  {"t": "05:31", "titulo": "O menino que ficou coxo", "ideia": "Resume a queda de Saul e a fuga da babá, que deixou cair o bebê num acidente. Ele critica pregações que tratam o acidente como maldade, como as que mandam Zaqueu descer da árvore."},
+  {"t": "09:33", "titulo": "A leitura comum de Lodebar", "ideia": "A plateia sabe que Lodebar não é lugar desejado, e Mefibosete teria preferido Jerusalém. Esse é o ponto de partida antes de virar a chave."},
+  {"t": "12:09", "titulo": "Lodebar como esconderijo", "ideia": "O diabo não conseguiu matar Mefibosete em Lodebar. Para ele, Deus usa até circunstâncias que a pessoa não entende para preservá-la, e quem está ali não está esquecido, está escondido."},
+  {"t": "18:48", "titulo": "O problema está na visão", "ideia": "Nem sempre a pessoa precisa trocar de lugar: às vezes precisa trocar a visão. Para quem olha de forma negativa, nenhum lugar basta, nem o paraíso."},
+  {"t": "22:43", "titulo": "Ressignificar a família", "ideia": "Ninguém escolhe a família em que nasce. Quem só olha para os problemas se acha azarado, mas a família desajustada de uns é o sonho de outros, e maturidade é lidar com o que não se pode mudar."},
+  {"t": "26:39", "titulo": "Sucesso é contentamento", "ideia": "Sucesso, para ele, é ser contente com o que Deus deu, e não a régua do outro. A alegria está no caminho, não no topo, e o desejo de chegar longe não pode impedir de ver Deus onde se está."},
+  {"t": "30:34", "titulo": "A casa de Maquir", "ideia": "Em 2 Samuel 9:4 o texto cita primeiro a casa de Maquir e só depois Lodebar. O cuidado de Deus pesa mais que o caos, e quem sustenta sem aparecer é fundamental, ainda que não seja o principal."},
+  {"t": "34:33", "titulo": "O Lodebar dele", "ideia": "Mostra fotos da casa onde cresceu e conta que, em vez de querer sair, passou a mudar o lugar onde estava. Concluiu que não é preciso mudar de lugar para mudar de realidade."},
+  {"t": "43:44", "titulo": "Gratidão", "ideia": "Aconselha a agradecer em casa e no carro, por mais simples que sejam, porque a gratidão começa quando a visão muda. Diz que a pessoa já tem tudo para ser feliz."}
+ ],
+ "temas": ["mente-e-coracao", "sofrimento-e-processo", "memoria-e-gratidao", "maturidade-espiritual", "carater-de-deus"],
+ "situacoes": [
+  {"id": "deus-distante", "t": "13:30", "nota": "Diz que a mão de Deus está por trás do que acontece e que, se a pessoa soubesse dos livramentos, não estaria tão triste."},
+  {"id": "sem-valor", "t": "16:09", "nota": "A pessoa não está atrasada nem esquecida, está sendo preservada e escondida."},
+  {"id": "casamento-familia", "t": "22:43", "nota": "Quem nasceu numa família imperfeita pode ressignificar o olhar: ninguém escolhe a família, e a imperfeita de um é o sonho de outro."},
+  {"id": "comparacao", "t": "26:39", "nota": "O sucesso não é definido pela régua do outro, e o contente num Fusca pode ser mais feliz que quem está numa Ferrari."},
+  {"id": "sem-recursos", "t": "27:56", "nota": "Quem tem salário mínimo e vida simples, mas vê Deus nisso, é uma pessoa de sucesso."},
+  {"id": "fim-de-ciclo", "t": "39:45", "nota": "Não é preciso mudar de lugar para mudar de realidade: ele passou a mudar o lugar onde estava."}
+ ],
+ "personagens": ["Mefibosete", "Maquir", "Ziba", "Davi", "Eva", "Ló", "Sansão", "Pedro", "Jó", "Zaqueu"],
+ "passagens": [
+  {"ref": "Mateus 6:22-23", "t": "00:03", "uso": "Olhos bons enchem o corpo de luz, olhos maus o enchem de trevas."},
+  {"ref": "Gênesis 3:6", "t": "00:03", "uso": "A queda de Eva começa com o ver."},
+  {"ref": "Gênesis 13:10", "t": "01:25", "uso": "Ló levanta os olhos e vê a campina do Jordão."},
+  {"ref": "Juízes 14:2", "t": "01:25", "uso": "Sansão diz que viu uma mulher."},
+  {"ref": "2 Samuel 11:2", "t": "02:45", "uso": "Davi vê uma mulher do terraço."},
+  {"ref": "Jó 31:1", "t": "04:12", "uso": "Jó fez um pacto com os seus olhos."},
+  {"ref": "Mateus 14:29-30", "t": "04:12", "uso": "Pedro caminha olhando para Jesus e afunda ao olhar o vento."},
+  {"ref": "Lucas 19:1-4", "t": "08:08", "uso": "Zaqueu sobe na árvore porque era pequeno, não por soberba."},
+  {"ref": "2 Samuel 9:3", "t": "10:51", "uso": "Ainda há um filho de Jônatas aleijado dos pés."},
+  {"ref": "2 Samuel 9:4", "t": "30:34", "uso": "Ele está na casa de Maquir, em Lodebar."},
+  {"ref": "1 Coríntios 11:28", "t": "46:21", "uso": "Examine-se a pessoa a si mesma antes da ceia."}
+ ],
+ "achados": [
+  {"t": "01:25", "ref": null, "observacao": "Eva, Ló, Sansão e Davi aparecem em textos diferentes e todos caem depois de ver.", "conclusao": "Toda queda acontece através do olhar, e a forma como a pessoa olha define o que vai viver."},
+  {"t": "08:08", "ref": "Lucas 19:3", "observacao": "Zaqueu subiu na árvore porque era pequeno, e não porque era soberbo.", "conclusao": "Muita interpretação da Bíblia fere o texto: o que está escrito não é o que a pessoa interpreta."},
+  {"t": "12:09", "ref": "2 Samuel 9:3", "observacao": "O diabo não conseguiu matar Mefibosete em Lodebar, e o rei pergunta por ele ali.", "conclusao": "Para ele, Lodebar é esconderijo de Deus para guardar um príncipe em vida, e não arma do diabo."},
+  {"t": "25:22", "ref": "2 Samuel 9:3", "observacao": "Mefibosete nada fez de errado para ficar coxo, perder a família e parar em Lodebar.", "conclusao": "Ele pode acreditar que Deus não o ama ou agradecer por estar vivo. Quem acha a mão de Deus por trás do que vive zerou o game."},
+  {"t": "31:53", "ref": "2 Samuel 9:4", "observacao": "A resposta cita primeiro a casa de Maquir e só depois a geografia de Lodebar.", "conclusao": "O cuidado de Deus é mais importante que o caos que aconteceu, e até em Lodebar Deus tem um elemento surpresa para cuidar dos seus."},
+  {"t": "33:12", "ref": "2 Samuel 9:4", "observacao": "O rei foi atrás de Mefibosete, não de Maquir, que ninguém aplaude nem prega sobre.", "conclusao": "Nem sempre o fundamental é o principal. Deus tem as suas colunas, cujo papel é sustentar, não aparecer."}
+ ],
+ "frases": [
+  {"t": "00:03", "texto": "Tudo na vida depende do ponto de vista.", "destaque": false},
+  {"t": "00:03", "texto": "Os olhos é a fonte de todo desejo.", "destaque": true},
+  {"t": "04:12", "texto": "Então, quem não guarda os olhos, perde o coração.", "destaque": false},
+  {"t": "13:30", "texto": "Se você soubesse dos livramentos que Deus te deu, tem te dado, que você ainda não conseguiu perceber, você não estaria tão triste.", "destaque": false},
+  {"t": "16:09", "texto": "Você não tá esquecido, você tá escondido.", "destaque": true},
+  {"t": "24:02", "texto": "É você aprender a lidar como Deus espera com aquilo que você não tem poder de mudar.", "destaque": false},
+  {"t": "25:22", "texto": "Se você conseguir encontrar a mão de Deus por detrás do que você tá vivendo, você zerou o game.", "destaque": false},
+  {"t": "27:56", "texto": "Não espere chegar no topo para ser feliz, porque a alegria não tá no topo, tá no caminho.", "destaque": false},
+  {"t": "29:13", "texto": "Não tem problema eu querer chegar longe. O problema é quando o meu desejo de chegar longe me impede de ver Deus onde eu estou.", "destaque": false},
+  {"t": "31:53", "texto": "Porque o cuidado de Deus é mais importante que o caos que aconteceu.", "destaque": false},
+  {"t": "33:12", "texto": "Nem sempre o fundamental é o principal.", "destaque": true},
+  {"t": "33:12", "texto": "O papel de uma coluna não é aparecer. O papel de uma coluna é sustentar.", "destaque": false},
+  {"t": "39:45", "texto": "Você não precisa de mudar de lugar para mudar de realidade.", "destaque": false},
+  {"t": "41:05", "texto": "Você não vai conseguir mudar o mundo, mas lute para mudar o seu mundo.", "destaque": false},
+  {"t": "42:23", "texto": "Nem sempre o problema tá no lugar. Às vezes o problema tá como você tá olhando.", "destaque": false},
+  {"t": "43:44", "texto": "Porque a gratidão começa quando você muda a visão.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "08:08", "tipo": "ilustracao", "titulo": "Desce, Zaqueu", "resumo": "Lembra pregadores que mandam Zaqueu descer porque estaria soberbo no alto. Responde que ele subiu por ser pequeno, para mostrar como a interpretação pode ferir o texto."},
+  {"t": "09:33", "tipo": "humor", "titulo": "Viagem para Paris, Maldivas ou Lodebar", "resumo": "Oferece pagar uma viagem de executiva para Paris ou as Maldivas e todos se animam. Ao oferecer uma viagem a Lodebar, mostra que ninguém quer, e esse é o ponto de partida da releitura."},
+  {"t": "22:43", "tipo": "analogia", "titulo": "O sapato e quem não tem os pés", "resumo": "Diz que a pessoa só reclama de não ter sapato até encontrar alguém sem os pés, e que a família desajustada de uma pessoa é o sonho de outra."},
+  {"t": "26:39", "tipo": "analogia", "titulo": "A Ferrari e o Fusca", "resumo": "Compara quem dirige uma Ferrari e é infeliz com quem dirige um Fusca e é feliz, para mostrar que o sucesso se define pelo contentamento."},
+  {"t": "33:12", "tipo": "analogia", "titulo": "O cartaz do culto", "resumo": "Lembra que a foto dos pregadores está no cartaz, mas não a de quem cuida dos carros ou limpa o banheiro, para distinguir os principais dos fundamentais."},
+  {"t": "34:33", "tipo": "testemunho", "titulo": "A casa mais feia da rua", "resumo": "Conta que sua casa era a mais feia da rua e que quase toda noite havia confusão em casa. Mostra o primeiro carro, comprado em 60 prestações, e o quarto sem forro."},
+  {"t": "37:09", "tipo": "testemunho", "titulo": "Os DVDs e a conta bancária", "resumo": "Conta que vendia DVDs e passou a cobrar mais depois do conselho de um empresário. Também conta que depositava e sacava dinheiro para criar movimentação na conta e conseguir crédito."},
+  {"t": "39:45", "tipo": "testemunho", "titulo": "Mudar o quarto em vez de sair dele", "resumo": "Conta que voltava do hotel para o quarto simples e pedia a Deus para sair dali. Depois decidiu bater a laje, colocar ar-condicionado e forro, enquanto louvava trancado durante as brigas em casa."}
+ ],
+ "aplicacoes": [
+  "Reler o que se vive à luz de Deus, procurando a mão dele por trás do caos.",
+  "Parar de esperar chegar ao topo para ser feliz e viver a alegria no caminho.",
+  "Mudar o lugar onde está, em vez de querer sair dele.",
+  "Agradecer em casa e no carro, por mais simples que sejam.",
+  "Valorizar quem sustenta sem aparecer."
+ ],
+ "apelo": {"t": "43:44", "tipo": "gratidao", "resumo": "Pede para ficar de pé e aconselha a agradecer em casa e no carro. Um pastor da equipe ora pela nova visão, e ele conduz a ceia como fortalecimento."},
+ "cuidados": [
+  {"t": "12:09", "tipo": "doutrina", "nota": "Apresenta Lodebar como esconderijo de Deus para guardar o príncipe. O texto de 2 Samuel 9 não diz isso: é leitura dele."},
+  {"t": "37:09", "tipo": "conselho", "nota": "Conta que depositava e sacava dinheiro na mesma hora para parecer ter movimentação e conseguir crédito, e diz que a lei não proíbe. Conferir antes de repetir."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Em 18:48 e 20:05 as frases vêm duplicadas em eco, e o trecho da ceia (46:21 a 48:58) está marcado como oração por falta de tipo próprio."}
+}

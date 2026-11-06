@@ -1,0 +1,101 @@
+{
+ "video_id": "tJsBAwahzM4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "42:13",
+ "fora_do_ensino": [
+  {"ini": "42:13", "fim": "46:05", "tipo": "apelo"},
+  {"ini": "46:05", "fim": "47:24", "tipo": "oracao"}
+ ],
+ "texto_base": ["Êxodo 2:1-10"],
+ "tese": "O que parece um problema pode ser a solução de Deus, que usa até quem quer prejudicar para cumprir o propósito, e a plenitude não está em conquista alguma: Deus não tem tudo de que a pessoa precisa, ele é tudo de que ela precisa.",
+ "resumo": "Ele parte do sonho de Faraó, que só fez sentido quando José o interpretou, para dizer que Deus coloca pessoas estratégicas no caminho de quem vai a outro nível. Passa ao Egito depois de José e ao decreto contra os meninos hebreus e lê Êxodo 2: a mãe de Moisés gera o que Faraó proibiu, esconde o filho, o entrega ao rio e o recebe de volta com salário, criado no palácio. Dali tira que o projeto de Deus cresce até escondido e que o sonho de Deus é maior que o da mãe. Em Êxodo 3, o nome Eu Sou leva ao ponto final: a alegria está em Deus. Termina com apelo a quem se afastou.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Sonho sem revelação", "ideia": "Faraó sonhou, mas a revelação estava com José. Deus coloca pessoas estratégicas no caminho de quem vai a outro nível, e ninguém constrói algo grande sozinho."},
+  {"t": "04:03", "titulo": "O melhor do Egito e o novo faraó", "ideia": "O convite original foi para os hebreus desfrutarem do melhor do Egito. O sofrimento começa quando um novo faraó não valida o que o antecessor fez e usa o povo como escada."},
+  {"t": "07:58", "titulo": "O decreto e o problema que é solução", "ideia": "Faraó manda matar os meninos hebreus, e a mãe de Moisés gera o filho. O que parece problema pode ser a solução e o passaporte para a melhor estação."},
+  {"t": "11:57", "titulo": "Esconder o que Deus gera", "ideia": "Ela esconde o menino por três meses. Existem projetos que Deus faz gerar e que não podem ser expostos, e é preciso estabelecer níveis de intimidade."},
+  {"t": "15:51", "titulo": "Até escondido cresce", "ideia": "Ela não consegue mais esconder o filho porque ele cresce. Se o projeto é de Deus, até escondido ele cresce, e ela o entrega ao Nilo."},
+  {"t": "19:47", "titulo": "O menino volta com salário", "ideia": "A filha de Faraó vê o cesto, e o menino volta ao colo da própria mãe, que passa a ser paga para cuidar dele. Quem queria matar agora paga a faculdade."},
+  {"t": "23:47", "titulo": "Moisés preparado no palácio", "ideia": "Deus usa até quem quer prejudicar a pessoa. Moisés precisava ser preparado para liderar e não poderia crescer com mentalidade de escravo."},
+  {"t": "27:41", "titulo": "O sonho da mãe e o sonho de Deus", "ideia": "A mãe sonhava salvar um filho, e Deus queria libertar uma nação. O que é de Deus não acaba na pessoa, é a partir dela."},
+  {"t": "29:00", "titulo": "Um dia comum e a sarça", "ideia": "Moisés tem 80 anos e apascenta ovelhas quando Deus aparece. Para alguns é só mais uma segunda-feira, mas é o dia perfeito para o extraordinário."},
+  {"t": "32:53", "titulo": "Moisés, Moisés", "ideia": "Deus chama Moisés duas vezes pelo nome. O nome revela identidade, e Deus mostra que o conhece antes de ser conhecido."},
+  {"t": "35:31", "titulo": "Eu sou o que sou", "ideia": "Jirê, Rafá e Shalom foram nomes dados por quem viveu uma experiência. Deus se apresenta como ilimitado: ele é tudo de que a pessoa precisa."},
+  {"t": "39:29", "titulo": "A alegria está em alguém", "ideia": "A felicidade não está no topo, mas em Deus. Pedro diz para quem iremos nós, e não para onde."}
+ ],
+ "temas": ["carater-de-deus", "proposito-e-chamado", "ambientes-e-relacionamentos", "sofrimento-e-processo", "destino-e-direcao"],
+ "situacoes": [
+  {"id": "gigante", "t": "10:37", "nota": "O que parece um grande problema pode ser a solução, então a pessoa não deve abortar o projeto por causa de um decreto humano."},
+  {"id": "amizades", "t": "13:14", "nota": "Existem níveis de amizade: a multidão não pode acessar a intimidade, porque a intimidade mata o herói."},
+  {"id": "decisao", "t": "17:12", "nota": "Quando a mão não consegue mais manter o projeto vivo, a pessoa o coloca na mão de quem o deu."},
+  {"id": "esperando", "t": "25:05", "nota": "Às vezes a pessoa não entende por que precisa ser escondida, mas Deus a prepara para o futuro."},
+  {"id": "injustica", "t": "23:47", "nota": "Deus vai usar até quem quer prejudicar a pessoa para cumprir o propósito dela."},
+  {"id": "cansado", "t": "27:41", "nota": "O que a pessoa chama de prova e de luta pode ser o estágio de preparo."},
+  {"id": "afastado", "t": "42:13", "nota": "Convida quem se afastou do Senhor a voltar hoje e dar um passo de fé."}
+ ],
+ "personagens": ["José", "Faraó", "Moisés", "Joquebede", "Miriã", "Filha de Faraó"],
+ "passagens": [
+  {"ref": "Gênesis 45:17-18", "t": "04:03", "uso": "Faraó convida a família de José a desfrutar do melhor do Egito."},
+  {"ref": "Êxodo 1:8-9", "t": "06:40", "uso": "Levanta-se um novo rei que não validou o que José proporcionou."},
+  {"ref": "Êxodo 1:16", "t": "07:58", "uso": "O decreto de Faraó às parteiras para matar os meninos."},
+  {"ref": "Êxodo 2:1-10", "t": "09:18", "uso": "Texto-base: o nascimento, o cesto no Nilo e o menino criado no palácio."},
+  {"ref": "Êxodo 3:1-6", "t": "30:20", "uso": "Deus aparece a Moisés na sarça e o chama pelo nome."},
+  {"ref": "Êxodo 3:14", "t": "35:31", "uso": "Deus responde: Eu sou o que sou."},
+  {"ref": "Salmos 23:1", "t": "38:09", "uso": "O Senhor é o meu pastor e de nada tenho falta."},
+  {"ref": "2 Coríntios 12:9", "t": "38:09", "uso": "A graça de Deus basta."},
+  {"ref": "João 6:67-68", "t": "40:52", "uso": "Pedro responde: para quem iremos nós?"}
+ ],
+ "achados": [
+  {"t": "07:58", "ref": "Êxodo 1:8", "observacao": "Segundo ele, o texto original diz que o novo rei não reconheceu, não validou, o que o antecessor proporcionou à família de José.", "conclusao": "O sofrimento do povo não veio do convite original de Faraó, que era o melhor do Egito, mas de um novo faraó que não validou o que o antecessor fez."},
+  {"t": "11:57", "ref": "Êxodo 2:2", "observacao": "Quando o texto diz que o menino era formoso, ele afirma que no hebraico a palavra fala de saúde, não de fisionomia.", "conclusao": "A mãe esconde o filho três meses, e existem projetos que Deus faz gerar e que precisam ser guardados no secreto."},
+  {"t": "15:51", "ref": "Êxodo 2:3", "observacao": "A mãe queria manter o menino escondido, mas não pôde mais porque ele foi crescendo.", "conclusao": "Se o projeto é realmente de Deus, até escondido ele cresce, e projeto de Deus não depende de vitrine."},
+  {"t": "18:29", "ref": "Êxodo 2:5", "observacao": "Quem vê o cesto é a filha de Faraó, apesar de haver donzelas mais perto. As donzelas não tinham recursos para salvar o menino.", "conclusao": "Deus não apresenta um projeto a quem não tem recurso para financiá-lo, e faz gente grande descer do palácio para se conectar com o que ele deu."},
+  {"t": "21:08", "ref": "Êxodo 2:9", "observacao": "A mãe volta a criar o próprio filho e recebe salário da filha de Faraó. A escrava passa a colaboradora do palácio.", "conclusao": "Deus manda soluções em embalagens que ninguém espera. Quem queria matar as crianças agora paga a faculdade do menino."},
+  {"t": "23:47", "ref": "Êxodo 2:10", "observacao": "Moisés cresce no palácio e não com a mãe escrava, no colo do homem que queria matá-lo.", "conclusao": "O libertador precisava ser preparado: quem tem mentalidade de escravo não liberta escravo. Nem todo esconderijo é para matar."},
+  {"t": "32:53", "ref": "Êxodo 3:4", "observacao": "Deus chama Moisés pelo nome duas vezes antes de ele saber quem está na sarça.", "conclusao": "O nome revela identidade: Deus conhece a pessoa antes de ser conhecido e nunca chama quem não tem capacidade."},
+  {"t": "35:31", "ref": "Êxodo 3:14", "observacao": "Ele nota que Eu sou, sem adjetivo, é uma frase incompleta. Jirê, Rafá e Shalom foram nomes dados por homens que viveram uma experiência com Deus.", "conclusao": "Deus se apresenta como ilimitado: Eu sou tudo que você precisar que eu seja."}
+ ],
+ "frases": [
+  {"t": "01:20", "texto": "Então, se você tá construindo tudo sozinho, esse é o maior sinal que o que você está construindo não é grande, porque ninguém constrói algo grande sozinho.", "destaque": true},
+  {"t": "04:03", "texto": "Então, a conexão certa te leva para o seu destino.", "destaque": false},
+  {"t": "10:37", "texto": "Isso que você tá enxergando como um grande problema pode ser o passaporte para você acessar a melhor estação da sua vida.", "destaque": true},
+  {"t": "10:37", "texto": "Deus envia as maiores soluções em embalagens que nós não estamos esperando.", "destaque": false},
+  {"t": "13:14", "texto": "Cuidado, porque a intimidade mata o herói.", "destaque": false},
+  {"t": "15:51", "texto": "Se o projeto que você carrega realmente é de Deus, até escondido ele vai crescer.", "destaque": true},
+  {"t": "15:51", "texto": "Projeto de Deus cresce até longe das vitrines.", "destaque": false},
+  {"t": "23:47", "texto": "Deus vai usar até quem quer te prejudicar para cumprir o propósito que ele tem na tua vida.", "destaque": true},
+  {"t": "27:41", "texto": "O seu estágio já começou e você não percebeu.", "destaque": true},
+  {"t": "27:41", "texto": "O sonho de Joquebed era salvar apenas um filho, mas o sonho de Deus era libertar uma nação.", "destaque": false},
+  {"t": "29:00", "texto": "Porque tudo que é de Deus não acaba em você, é a partir de você.", "destaque": false},
+  {"t": "30:20", "texto": "Para algumas pessoas, hoje é só mais uma segunda-feira, mas hoje é o dia perfeito para Deus fazer o extraordinário.", "destaque": true},
+  {"t": "32:53", "texto": "Eu não só te conheço, eu te conheço mais do que você mesmo se conhece.", "destaque": false},
+  {"t": "38:09", "texto": "Deus não tem tudo que você precisa. Ele é tudo que você precisa.", "destaque": true},
+  {"t": "39:29", "texto": "A felicidade, o contentamento, a plenitude, a satisfação não está em nenhuma conquista que você vai conseguir ao longo da tua trajetória, mas está nele.", "destaque": false},
+  {"t": "40:52", "texto": "Não espere chegar para ser feliz.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "06:40", "tipo": "analogia", "titulo": "O presidente antigo e o novo", "resumo": "Compara o novo faraó a um presidente que não valida os privilégios que o antecessor deu aos imigrantes."},
+  {"t": "21:08", "tipo": "ilustracao", "titulo": "O faraó e o Moisezinho", "resumo": "Ele encena a cena com uma criança da plateia no colo de um pastor fazendo o papel de Faraó. O faraó que queria matar fala que ninguém mexe com o neto dele."},
+  {"t": "35:31", "tipo": "analogia", "titulo": "O Eu sou sem adjetivo", "resumo": "Explica que a frase Eu sou só faz sentido com um adjetivo, como cantora ou advogado. Deus não coloca adjetivo porque é tudo de que a pessoa precisar."},
+  {"t": "40:52", "tipo": "ilustracao", "titulo": "Só mais um pouquinho", "resumo": "Conta que perguntaram a um membro de uma das famílias mais ricas do mundo quanto dinheiro o homem precisa para ser feliz, e ele respondeu só mais um pouquinho."}
+ ],
+ "aplicacoes": [
+  "Reconhecer e buscar as conexões estratégicas que Deus coloca no caminho, em vez de construir tudo sozinho.",
+  "Guardar no secreto os projetos que Deus gera e estabelecer limites de intimidade com quem é da multidão.",
+  "Entregar a Deus o projeto que a própria mão já não consegue manter vivo.",
+  "Tratar a luta e o esconderijo como estágio de preparo, não como castigo.",
+  "Buscar em Deus, e não em conquistas, a plenitude e a alegria, e voltar a ele quem se afastou."
+ ],
+ "apelo": {"t": "42:13", "tipo": "reconciliacao", "resumo": "Chama à frente quem se afastou e quer voltar, e quem nunca fez a confissão de fé em público. Ora por quem se rendeu e desafia a igreja a convidar, na próxima segunda, alguém que se perdeu."},
+ "cuidados": [
+  {"t": "05:23", "tipo": "fato", "nota": "Diz que a família de José teve pelo menos 80 anos de conforto e que os hebreus eram cerca de 2 milhões ao atravessar o Mar Vermelho. Os números são estimativas dele e devem ser conferidos."},
+  {"t": "07:58", "tipo": "original", "nota": "Afirma que o texto original de Êxodo 1:8 diz que o rei não reconheceu, não validou, o que o antecessor fez. Conferir no original antes de citar."},
+  {"t": "11:57", "tipo": "original", "nota": "Afirma que formoso, em Êxodo 2:2, quer dizer saudável no hebraico. Conferir no original antes de citar."},
+  {"t": "36:50", "tipo": "original", "nota": "Diz que Eu sou o que sou significa, no original, eu sou tudo que você precisar que eu seja, e que Deus nunca disse que o nome dele é Jirê. Conferir no hebraico antes de citar."},
+  {"t": "38:09", "tipo": "original", "nota": "Diz que a tradução nada me faltará, de Salmos 23:1, é errada e que o sentido original é de nada tenho falta. Conferir no hebraico antes de citar."},
+  {"t": "40:52", "tipo": "fato", "nota": "Conta a resposta de um membro de uma das famílias mais ricas do mundo, sem dizer quem foi. É anedota sem fonte."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Uma pastora da equipe lê os versículos e responde, com muitas trocas de voz marcadas por >>, e há trechos cantados no meio da fala."}
+}
