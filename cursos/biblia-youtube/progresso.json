@@ -694,7 +694,8 @@
   744,
   745,
   746,
-  747
+  747,
+  748
  ],
  "historico": [
   {
@@ -10355,6 +10356,20 @@
    "bytes_texto": 142965,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/14-2-cronicas.md",
+   "commit": "bd6702ff"
+  },
+  {
+   "id": 748,
+   "tag": "[BIB-0748]",
+   "titulo": "Esdras — WEB",
+   "fim": "2026-11-05 21:44:20",
+   "segundos": 4.8,
+   "videos": 1,
+   "palavras": 7155,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 39612,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/15-esdras.md",
    "commit": ""
   }
  ],
@@ -10687,13 +10702,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 747,
-  "tag": "[BIB-0747]",
-  "titulo": "2 Crônicas — WEB",
+  "msg_id": 748,
+  "tag": "[BIB-0748]",
+  "titulo": "Esdras — WEB",
   "modulo": "en/web",
-  "submodulo": "CISK AudioWorks",
+  "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:39:06",
+  "inicio": "2026-11-05 21:44:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
