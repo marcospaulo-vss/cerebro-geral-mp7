@@ -24,7 +24,7 @@ atualizado: 2026-11-06
 | [1 Crônicas](13-1-cronicas.md) | Ponto com a Palavra | 2:32:07 | 18.664 | Legenda automática do YouTube (pt-orig) |
 | [2 Crônicas](14-2-cronicas.md) | Ponto com a Palavra | 3:03:34 | 23.409 | Legenda automática do YouTube (pt-orig) |
 | [Esdras](15-esdras.md) | Ponto com a Palavra | 53:08 | 6.449 | Legenda automática do YouTube (pt-orig) |
-| Neemias | Ponto com a Palavra | 1:16:10 | na fila | |
+| [Neemias](16-neemias.md) | Ponto com a Palavra | 1:16:10 | 9.099 | Legenda automática do YouTube (pt-orig) |
 | Ester | Ponto com a Palavra | 39:11 | na fila | |
 | Jó | Ponto com a Palavra | 2:11:46 | na fila | |
 | Salmos | Ponto com a Palavra | 5:25:51 | na fila | |
