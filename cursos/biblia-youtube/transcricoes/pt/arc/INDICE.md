@@ -47,7 +47,7 @@ atualizado: 2026-11-05
 | [Sofonias](43-sofonias.md) | Bíblia JFA Offline | 12:44 | 1.514 | Legenda automática do YouTube (pt-orig) |
 | [Ageu](44-ageu.md) | Bíblia JFA Offline | 08:55 | 1.054 | Legenda automática do YouTube (pt-orig) |
 | [Zacarias](45-zacarias.md) | Bíblia JFA Offline | 49:47 | 5.711 | Legenda automática do YouTube (pt-orig) |
-| Malaquias | Bíblia JFA Offline | 14:46 | na fila | |
+| [Malaquias](46-malaquias.md) | Bíblia JFA Offline | 14:46 | 1.697 | Legenda automática do YouTube (pt-orig) |
 | Mateus | Bíblia JFA Offline | 3:00:37 | na fila | |
 | Marcos | Bíblia JFA Offline | 1:56:01 | na fila | |
 | Lucas | Bíblia JFA Offline | 3:12:04 | na fila | |

@@ -776,7 +776,8 @@
   173,
   174,
   175,
-  176
+  176,
+  177
  ],
  "historico": [
   {
@@ -11585,6 +11586,20 @@
    "bytes_texto": 33809,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/45-zacarias.md",
+   "commit": "cbd856d9"
+  },
+  {
+   "id": 177,
+   "tag": "[BIB-0177]",
+   "titulo": "Malaquias — ARC",
+   "fim": "2026-11-05 23:03:49",
+   "segundos": 31.6,
+   "videos": 4,
+   "palavras": 1697,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 10415,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/46-malaquias.md",
    "commit": ""
   }
  ],
@@ -11928,13 +11943,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 176,
-  "tag": "[BIB-0176]",
-  "titulo": "Zacarias — ARC",
+  "msg_id": 177,
+  "tag": "[BIB-0177]",
+  "titulo": "Malaquias — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:01:06",
+  "inicio": "2026-11-05 23:03:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
