@@ -682,7 +682,8 @@
   378,
   379,
   734,
-  735
+  735,
+  736
  ],
  "historico": [
   {
@@ -10175,6 +10176,20 @@
    "bytes_texto": 165495,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/02-exodo.md",
+   "commit": "1f666bc5"
+  },
+  {
+   "id": 736,
+   "tag": "[BIB-0736]",
+   "titulo": "Levítico — WEB",
+   "fim": "2026-11-05 21:18:56",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 23787,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 125244,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/03-levitico.md",
    "commit": ""
   }
  ],
@@ -10507,13 +10522,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 735,
-  "tag": "[BIB-0735]",
-  "titulo": "Êxodo — WEB",
+  "msg_id": 736,
+  "tag": "[BIB-0736]",
+  "titulo": "Levítico — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:18:35",
+  "inicio": "2026-11-05 21:18:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

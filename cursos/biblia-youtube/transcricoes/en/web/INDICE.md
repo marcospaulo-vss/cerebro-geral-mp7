@@ -11,7 +11,7 @@ atualizado: 2026-11-05
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | GodsWord | 3:32:09 | 36.123 | Legenda automática do YouTube (en-orig) |
 | [Êxodo](02-exodo.md) | GodsWord | 2:58:54 | 31.316 | Legenda automática do YouTube (en-orig) |
-| Levítico | GodsWord | 2:10:42 | na fila | |
+| [Levítico](03-levitico.md) | GodsWord | 2:10:42 | 23.787 | Legenda automática do YouTube (en-orig) |
 | Números | GodsWord | 3:02:08 | na fila | |
 | Deuteronômio | GodsWord | 2:38:13 | na fila | |
 | Josué | GodsWord | 1:47:28 | na fila | |
