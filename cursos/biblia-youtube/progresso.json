@@ -686,7 +686,8 @@
   736,
   737,
   738,
-  739
+  739,
+  740
  ],
  "historico": [
   {
@@ -10235,6 +10236,20 @@
    "bytes_texto": 100068,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/06-josue.md",
+   "commit": "3e1ad623"
+  },
+  {
+   "id": 740,
+   "tag": "[BIB-0740]",
+   "titulo": "Juízes — WEB",
+   "fim": "2026-11-05 21:20:03",
+   "segundos": 4.9,
+   "videos": 1,
+   "palavras": 18531,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 98271,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/07-juizes.md",
    "commit": ""
   }
  ],
@@ -10567,13 +10582,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 739,
-  "tag": "[BIB-0739]",
-  "titulo": "Josué — WEB",
+  "msg_id": 740,
+  "tag": "[BIB-0740]",
+  "titulo": "Juízes — WEB",
   "modulo": "en/web",
   "submodulo": "GodsWord",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:19:42",
+  "inicio": "2026-11-05 21:19:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
