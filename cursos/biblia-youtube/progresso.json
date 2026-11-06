@@ -801,7 +801,8 @@
   201,
   202,
   203,
-  73
+  73,
+  74
  ],
  "historico": [
   {
@@ -11960,6 +11961,20 @@
    "bytes_texto": 191873,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/01-genesis.md",
+   "commit": "760af799"
+  },
+  {
+   "id": 74,
+   "tag": "[BIB-0074]",
+   "titulo": "Êxodo — ARA",
+   "fim": "2026-11-05 23:55:17",
+   "segundos": 301.7,
+   "videos": 40,
+   "palavras": 28456,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 165605,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/02-exodo.md",
    "commit": ""
   }
  ],
@@ -12309,13 +12324,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 73,
-  "tag": "[BIB-0073]",
-  "titulo": "Gênesis — ARA",
+  "msg_id": 74,
+  "tag": "[BIB-0074]",
+  "titulo": "Êxodo — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:43:51",
+  "inicio": "2026-11-05 23:50:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

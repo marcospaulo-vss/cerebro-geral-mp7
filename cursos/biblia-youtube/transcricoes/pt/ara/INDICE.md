@@ -10,7 +10,7 @@ atualizado: 2026-11-05
 | Livro | Canal | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | [Gênesis](01-genesis.md) | Ponto com a Palavra | 4:10:12 | 33.299 | Legenda automática do YouTube (pt-orig) |
-| Êxodo | Ponto com a Palavra | 3:29:33 | na fila | |
+| [Êxodo](02-exodo.md) | Ponto com a Palavra | 3:29:33 | 28.456 | Legenda automática do YouTube (pt-orig) |
 | Levítico | Ponto com a Palavra | 2:29:33 | na fila | |
 | Números | Ponto com a Palavra | 3:28:56 | na fila | |
 | Deuteronômio | Ponto com a Palavra | 2:58:32 | na fila | |
