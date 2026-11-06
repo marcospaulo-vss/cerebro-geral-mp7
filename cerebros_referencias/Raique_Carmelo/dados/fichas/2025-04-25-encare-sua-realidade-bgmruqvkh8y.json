@@ -1,0 +1,99 @@
+{
+ "video_id": "bgMRuqvkH8Y",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "40:57",
+ "fora_do_ensino": [
+  {"ini": "38:14", "fim": "39:37", "tipo": "louvor"},
+  {"ini": "40:57", "fim": "42:21", "tipo": "apelo"},
+  {"ini": "42:21", "fim": "44:56", "tipo": "oracao"}
+ ],
+ "texto_base": ["Ezequiel 37:1-2"],
+ "tese": "Deus não maquia a situação nem deixa a pessoa parada no vale: quem encara a própria realidade e continua em movimento vê Deus agir no caminho, porque o que está seco tem valor para ele, mesmo sem preço.",
+ "resumo": "Ele lê Ezequiel 37 e tira da cena do vale lições sobre realidade, movimento e valor. Parte do fato de que Deus levou o profeta a um vale de ossos sequíssimos, sem maquiar nada, e conclui que só busca restauração quem encara a própria realidade. Depois mostra que o mesmo Deus que leva ao vale faz andar: vale é lugar de passagem, e o milagre acontece no caminho, como a água virada em vinho e o mar aberto diante de Israel. Em seguida, nota que Ezequiel não podia pisar nos ossos e que eles não foram enterrados: osso não tem preço, mas tem valor. Fecha com o ruído do verso 7, Deus agindo enquanto se profetiza, e chama quem se sente osso seco a ficar de pé.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O vale de ossos sequíssimos", "ideia": "Não foi Ezequiel que foi ao vale: a mão do Senhor o levou. O texto diz sequíssimos, não secos, e os ossos representam os judeus exilados."},
+  {"t": "02:38", "titulo": "Encarar a realidade", "ideia": "Deus não maquia a situação. Quem foge da realidade não busca restauração, e a maquiagem disfarça, não transforma."},
+  {"t": "06:35", "titulo": "O pródigo e o viciado", "ideia": "O pródigo só acordou ao olhar para a real. Sem reconhecimento não há cura, e quem não encara a realidade não sai da lama."},
+  {"t": "09:10", "titulo": "Deus faz andar", "ideia": "O Deus que leva ao vale quer a pessoa em movimento. Vale é lugar de passagem, não de moradia."},
+  {"t": "13:09", "titulo": "A água virou vinho no caminho", "ideia": "Em Caná, Jesus mandou encher as talhas, porque Deus não faz nada pela metade. A água virou vinho enquanto era levada, e o milagre acontece enquanto se caminha."},
+  {"t": "15:47", "titulo": "Só marchar", "ideia": "Diante do mar, a ordem a Israel foi marchar. O papel da pessoa é não parar, e o de Deus é abrir o mar."},
+  {"t": "19:51", "titulo": "Não pisar nos ossos", "ideia": "Deus não deixou Ezequiel pisar em nenhum osso, porque havia propósito para eles. O osso que se pisa hoje pode ser quem Deus levanta amanhã."},
+  {"t": "22:26", "titulo": "Quem fica no seu momento", "ideia": "Gente natural se relaciona com o momento da pessoa, não com ela. Deus não quer a voz nem o dinheiro: quer a pessoa."},
+  {"t": "30:24", "titulo": "Preço e valor", "ideia": "Osso não tem preço, mas tem valor. Quem corre atrás do que tem preço pode perder o que tem valor, como a família."},
+  {"t": "34:19", "titulo": "Ossos na superfície", "ideia": "Os ossos estavam sequíssimos, mas não enterrados. Se não jogaram terra, é sinal de que Deus tem plano."},
+  {"t": "35:36", "titulo": "Deus age durante", "ideia": "No verso 7 houve ruído enquanto o profeta profetizava. Deus não espera o culto acabar para começar a agir."},
+  {"t": "39:37", "titulo": "A profecia levanta o exército", "ideia": "Os ossos eram um exército. Quem já viveu coisas incríveis com Deus e hoje está fora do lugar será posto de pé pela palavra."}
+ ],
+ "temas": ["perdao-e-restauracao", "sofrimento-e-processo", "milagres-e-sobrenatural", "ambientes-e-relacionamentos", "identidade-e-escolha"],
+ "situacoes": [
+  {"id": "cansado", "t": "15:47", "nota": "Mesmo com pouco faturamento, agenda vazia, sem dinheiro e sem forças: não pare, porque enquanto se caminha Deus realiza milagres."},
+  {"id": "ansioso", "t": "19:51", "nota": "Para quem não se move por causa de depressão ou crise de ansiedade, diz que Deus está quebrando cadeias emocionais durante a pregação."},
+  {"id": "amizades", "t": "23:46", "nota": "Pergunta se os amigos estão com a pessoa ou com o momento dela, e manda cuidar das expectativas nos relacionamentos."},
+  {"id": "afastado", "t": "40:57", "nota": "Chama quem já viveu coisas incríveis com Deus, se afastou e quer voltar ao centro da vontade dele."},
+  {"id": "tentacao", "t": "07:54", "nota": "Sem reconhecimento não há cura: o viciado precisa olhar a realidade e pedir ajuda."},
+  {"id": "casamento-familia", "t": "35:36", "nota": "Sobre filhos no mundo das drogas: se não jogaram terra, Deus tem plano."},
+  {"id": "sem-valor", "t": "22:26", "nota": "Quem menospreza não tem noção do plano de Deus: você é muito mais do que aparenta hoje."}
+ ],
+ "personagens": ["Ezequiel", "Filho pródigo", "Jesus", "Maria", "Moisés", "José"],
+ "passagens": [
+  {"ref": "Ezequiel 37:1-2", "t": "00:00", "uso": "Texto-base: o vale de ossos e o profeta conduzido por Deus."},
+  {"ref": "Lucas 15:11-32", "t": "06:35", "uso": "O pródigo só acorda quando olha para a realidade."},
+  {"ref": "Salmos 23:2-4", "t": "10:29", "uso": "Pastos verdejantes e vale da sombra da morte: o vale é lugar de passar."},
+  {"ref": "João 2:1-11", "t": "11:49", "uso": "A água virou vinho no caminho, enquanto as talhas eram levadas."},
+  {"ref": "Êxodo 14:15", "t": "15:47", "uso": "Israel manda marchar diante do mar, com os inimigos atrás."},
+  {"ref": "Ezequiel 37:7", "t": "35:36", "uso": "Houve ruído enquanto o profeta profetizava: Deus age durante."},
+  {"ref": "Salmos 30:5", "t": "38:14", "uso": "O choro dura uma noite, mas a alegria vem pela manhã."}
+ ],
+ "achados": [
+  {"t": "00:00", "ref": "Ezequiel 37:1", "observacao": "O texto diz que a mão do Senhor veio sobre o profeta e o pôs no vale: não foi Ezequiel que foi.", "conclusao": "É Deus quem conduz o profeta ao vale, e ninguém iria ali por vontade própria."},
+  {"t": "00:00", "ref": "Ezequiel 37:1", "observacao": "Segundo ele, o título diz ossos secos, mas Ezequiel usa uma expressão pior: sequíssimos, ossos expostos ao sol por muito tempo.", "conclusao": "Os ossos representam a vergonha de Israel exilado diante das nações, e Deus mostrou algo desagradável porque essa era a realidade."},
+  {"t": "09:10", "ref": "Ezequiel 37:2", "observacao": "O texto diz que o Senhor o fez andar ao redor dos ossos.", "conclusao": "O Deus que permite entrar no vale se responsabiliza por fazer a pessoa se mover: uma coisa é estar no vale, outra é ficar parado."},
+  {"t": "13:09", "ref": "João 2:7", "observacao": "Jesus mandou encher as talhas, e a água virou vinho no trajeto até o mestre-sala, não no momento de encher.", "conclusao": "A água colocada representa o vinho recebido, e o milagre acontece no caminho. Por isso não se pode parar."},
+  {"t": "19:51", "ref": "Ezequiel 37:2", "observacao": "Deus fez Ezequiel andar ao redor dos ossos, sem pisar em nenhum.", "conclusao": "Havia propósito para os ossos: o osso que se pisa hoje pode ser quem Deus levanta amanhã. Ele liga isso a José e a Davi."},
+  {"t": "34:19", "ref": "Ezequiel 37:2", "observacao": "Os ossos eram muito numerosos na superfície do vale: estavam sequíssimos, mas não foram enterrados.", "conclusao": "Se não jogaram terra, é sinal de que Deus tem plano."},
+  {"t": "35:36", "ref": "Ezequiel 37:7", "observacao": "Enquanto o profeta profetizava, houve um ruído: Deus começou a agir antes de a profecia terminar.", "conclusao": "Deus não espera o culto acabar. Quem está ali já tem Deus operando na situação."},
+  {"t": "39:37", "ref": null, "observacao": "Ele lê os ossos sequíssimos como um poderoso exército de antes, com capitão e guerreiros, agora fora do lugar.", "conclusao": "Quem já viveu coisas incríveis com Deus e hoje está caído será posto de pé pela palavra."}
+ ],
+ "frases": [
+  {"t": "02:38", "texto": "Deus não maquia situação.", "destaque": false},
+  {"t": "02:38", "texto": "Encare a sua realidade, por mais feia que ela seja.", "destaque": true},
+  {"t": "03:56", "texto": "Tem muita gente procurando consolo no dia que é para enfrentar o confronto.", "destaque": false},
+  {"t": "07:54", "texto": "Sem reconhecimento não tem cura.", "destaque": false},
+  {"t": "10:29", "texto": "Uma coisa é estar no vale, outra coisa é ficar parado.", "destaque": false},
+  {"t": "11:49", "texto": "Vale é lugar de passagem, não lugar de moradia.", "destaque": false},
+  {"t": "15:47", "texto": "Enquanto você se movimenta, o milagre acontece.", "destaque": false},
+  {"t": "17:07", "texto": "O meu papel é só não parar. O de Deus é abrir o mar.", "destaque": true},
+  {"t": "17:07", "texto": "Você não foi chamado para ficar parado.", "destaque": false},
+  {"t": "21:08", "texto": "O osso que você pisa hoje pode ser quem eu vou levantar amanhã.", "destaque": true},
+  {"t": "23:46", "texto": "Elas não se relacionam com você, elas se relacionam com o seu momento", "destaque": false},
+  {"t": "26:26", "texto": "Deus não quer o teu dinheiro. Deus quer você.", "destaque": false},
+  {"t": "30:24", "texto": "Nem tudo na vida que tem preço tem valor.", "destaque": false},
+  {"t": "35:36", "texto": "Se não jogaram terra é que Deus tem plano.", "destaque": false},
+  {"t": "39:37", "texto": "Uma profecia vai te levantar hoje, uma palavra vai te colocar de pé hoje.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "03:56", "tipo": "analogia", "titulo": "A maquiagem", "resumo": "A maquiagem não transforma, só disfarça as imperfeições. Do mesmo jeito, muita gente tenta maquiar a situação em vez de encará-la."},
+  {"t": "05:13", "tipo": "humor", "titulo": "O lava-rápido ao lado do bar", "resumo": "Ele conta que foi lavar o carro de madrugada num lava-rápido ao lado de um bar e foi reconhecido por conhecidos que estavam lá. Conclui que Deus levantou a igreja de trás dos ossos."},
+  {"t": "07:54", "tipo": "analogia", "titulo": "O viciado que nega", "resumo": "Quem está viciado diz que para quando quiser. Sem reconhecer o problema, a pessoa não desfruta da cura."},
+  {"t": "22:26", "tipo": "analogia", "titulo": "Ninguém quer osso seco", "resumo": "Ninguém quer seguir, ter o contato ou ser amigo de osso seco. Por isso as pessoas naturais não avaliam como Deus avalia."},
+  {"t": "27:46", "tipo": "humor", "titulo": "Quanto vale um osso", "resumo": "Brinca com a plateia sobre quem vende osso e qual seria o preço, para chegar a que osso não tem preço, mas tem valor."},
+  {"t": "31:44", "tipo": "analogia", "titulo": "O celular e o carro", "resumo": "Pega o celular e fala do carro: se quebrar ou for roubado, compra outro. Tudo o que tem preço é substituível, e o que tem valor não é."}
+ ],
+ "aplicacoes": [
+  "Encarar a realidade como ela é, sem maquiar nem fugir, para poder buscar a restauração.",
+  "Continuar em movimento no vale, sem parar, porque o milagre acontece no caminho.",
+  "Evitar pisar em alguém e avaliar a pessoa só pelo momento que ela vive.",
+  "Rever as amizades e perguntar quem está com a pessoa e quem está com o momento dela.",
+  "Trocar a busca por preço pela busca por valor, cuidando da família."
+ ],
+ "apelo": {"t": "40:57", "tipo": "reconciliacao", "resumo": "Chama de pé quem já viveu coisas incríveis com Deus, se afastou e se vê como osso sequíssimo, e também quem nunca fez aliança com ele. Convida a ir ao altar, e outro pastor ora."},
+ "cuidados": [
+  {"t": "00:00", "tipo": "original", "nota": "Afirma que o texto usa sequíssimos e não secos, mais forte que secos. Conferir no original antes de citar."},
+  {"t": "13:09", "tipo": "doutrina", "nota": "Diz que a água virou vinho no caminho, enquanto era levada ao mestre-sala. O texto de João 2 não marca o momento exato: é leitura dele."},
+  {"t": "21:08", "tipo": "doutrina", "nota": "Lê que Deus não deixou Ezequiel pisar nos ossos porque cada osso tinha propósito. O texto só diz que o fez andar ao redor: é leitura dele."},
+  {"t": "35:36", "tipo": "doutrina", "nota": "Aplica a ausência de terra sobre os ossos a filhos no mundo das drogas, como sinal de que Deus tem plano. É leitura e consolo dele, sem garantia no texto."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita interação com a plateia e nomes trocados na legenda. Entre 24:46 e 26:26 há trecho cantado de demonstração, e de 38:14 a 39:37 a fala vem em eco e com música."}
+}

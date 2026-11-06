@@ -1,0 +1,103 @@
+{
+ "video_id": "8f70WDlSMQY",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "52:31",
+ "fora_do_ensino": [
+  {"ini": "13:18", "fim": "16:04", "tipo": "louvor"},
+  {"ini": "39:54", "fim": "42:32", "tipo": "louvor"},
+  {"ini": "45:15", "fim": "48:30", "tipo": "louvor"},
+  {"ini": "52:31", "fim": "1:03:05", "tipo": "apelo"},
+  {"ini": "1:03:05", "fim": "1:07:08", "tipo": "oracao"}
+ ],
+ "texto_base": ["2 Samuel 5:16", "Isaías 38:1-8"],
+ "tese": "Os nomes que Davi deu a três filhos revelam quem Deus é: Deus ouve, Deus vê e Deus faz, e quem ora e chora diante dele recebe resposta, às vezes de um jeito que não esperava.",
+ "resumo": "Ele abre com a tradição judaica de dar nomes que carregam significado: cita Jacó, Icabode e a troca dos nomes de Abrão e Sarai, e conclui que Deus acrescenta o que é necessário e remove o que atrapalha o propósito. Em 2 Samuel 5:16 lê os nomes de três filhos de Davi e dá a cada um um sentido: Deus ouve, Deus vê, Deus faz. Primeiro, o Deus que ouve, diferente dos ídolos, que convida à oração e responde, nem sempre como se espera. Segundo, o Deus que vê: em Isaías 38 Ezequias recebe um decreto de morte, ora e chora, e Deus acrescenta 15 anos. Terceiro, o Deus que faz: ele põe limite no inimigo, quebra o arco e corta a lança. Termina com apelo aos afastados.",
+ "movimentos": [
+  {"t": "01:22", "titulo": "O poder do nome", "ideia": "Na tradição judaica o nome carrega significado profético. Jacó, Esaú e Icabode mostram nomes ligados à circunstância ou ao futuro."},
+  {"t": "05:18", "titulo": "Deus troca nomes", "ideia": "Deus acrescenta uma letra ao nome de Abrão e tira outra do de Sarai porque os nomes não combinavam com o propósito. Ele acrescenta o necessário e remove o que atrapalha."},
+  {"t": "07:58", "titulo": "Os três nomes dos filhos de Davi", "ideia": "Em 2 Samuel 5:16, Davi honra a Deus em cada nome: Deus ouve, Deus vê, Deus faz."},
+  {"t": "09:20", "titulo": "O Deus que ouve", "ideia": "Diferente dos ídolos, que têm ouvidos e não ouvem, o Deus invisível ouve. Por isso a vida de oração é fundamental."},
+  {"t": "17:22", "titulo": "Não existe oração super poderosa", "ideia": "Só há um mediador entre Deus e o homem. A oração de qualquer pessoa, se for de coração, chega ao Deus poderoso que ouve."},
+  {"t": "19:59", "titulo": "Oração treinável e respostas inesperadas", "ideia": "A oração se constrói aos poucos. Ele conta como pediu um terno e recebeu um usado, e conclui que milagres nem sempre chegam como esperados."},
+  {"t": "26:36", "titulo": "O Deus que vê: Ezequias", "ideia": "Ezequias recebe decreto de morte, vira o rosto para a parede, ora e chora. Deus manda o profeta voltar, diz que ouviu e viu as lágrimas e acrescenta 15 anos."},
+  {"t": "34:38", "titulo": "Deus interpreta as lágrimas", "ideia": "Ana orava sem conseguir falar e foi tomada por embriagada. O Deus que vê sabe interpretar o que as lágrimas dizem."},
+  {"t": "35:58", "titulo": "O Deus que faz", "ideia": "Não adiantaria Deus ouvir e ver sem agir. Pelo Salmo 46:9, ele faz cessar as guerras e põe limite no inimigo, como pôs no mar."},
+  {"t": "42:32", "titulo": "Tangedores e música", "ideia": "Aos músicos da igreja, diz que tangedores carregam algo além da nota e que a pessoa atrai aquilo que canta."},
+  {"t": "48:30", "titulo": "Quebra o arco e corta a lança", "ideia": "O arco é a arma de quem ataca de longe e a lança, de quem está perto. Deus neutraliza os dois tipos de inimigo."},
+  {"t": "52:31", "titulo": "Chamado de volta", "ideia": "Convida os que se esqueceram do Deus que ouve, vê e faz, e os que nunca viveram isso, a virem à frente."}
+ ],
+ "temas": ["oracao-jejum-consagracao", "carater-de-deus", "milagres-e-sobrenatural", "batalha-espiritual", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "esperando", "t": "23:57", "nota": "Deus nem sempre responde como a pessoa espera, e isso não quer dizer que não respondeu."},
+  {"id": "sem-recursos", "t": "25:16", "nota": "Às vezes o milagre é só não faltar o dinheiro do aluguel nem o pão de cada dia."},
+  {"id": "doenca-milagre", "t": "30:42", "nota": "Ezequias teve o decreto de morte quebrado por uma oração simples e ganhou 15 anos."},
+  {"id": "deus-distante", "t": "35:58", "nota": "Deus vê a angústia e cada lágrima, mesmo quando as pessoas não entendem o choro."},
+  {"id": "criticas", "t": "48:30", "nota": "Quem tenta prejudicar de longe ou de perto vai se frustrar, porque Deus neutraliza o arco e a lança."},
+  {"id": "afastado", "t": "52:31", "nota": "Quem se esqueceu do Deus que ouve, vê e faz está sendo chamado de volta."}
+ ],
+ "personagens": ["Jacó", "Esaú", "Abraão", "Sara", "Davi", "Ezequias", "Isaías", "Ana", "Eli", "Jesus"],
+ "passagens": [
+  {"ref": "Gênesis 25:26", "t": "02:39", "uso": "Jacó recebe o nome por nascer agarrado ao calcanhar do irmão."},
+  {"ref": "1 Samuel 4:21", "t": "03:57", "uso": "Icabode, nome ligado à circunstância em que a glória se foi."},
+  {"ref": "Gênesis 17:5", "t": "05:18", "uso": "Abrão vira Abraão e Sarai vira Sara, nomes que combinam com o propósito."},
+  {"ref": "2 Samuel 5:16", "t": "07:58", "uso": "Os nomes dos três filhos de Davi em Jerusalém."},
+  {"ref": "Isaías 59:1", "t": "09:20", "uso": "A mão do Senhor não está encolhida nem o ouvido tapado."},
+  {"ref": "Salmos 94:9", "t": "10:40", "uso": "Quem fez o ouvido não ouve?"},
+  {"ref": "Salmos 115:3-8", "t": "10:40", "uso": "Os ídolos têm ouvidos e não ouvem; o Deus verdadeiro ouve."},
+  {"ref": "1 Timóteo 2:5", "t": "17:22", "uso": "Só existe um mediador entre Deus e os homens, por isso nenhuma oração é super poderosa."},
+  {"ref": "Jeremias 33:3", "t": "18:41", "uso": "Clama a mim e te responderei, e coisas grandes anunciarei."},
+  {"ref": "Salmos 50:15", "t": "18:41", "uso": "Invocar a Deus no dia da angústia."},
+  {"ref": "Mateus 7:7", "t": "18:41", "uso": "Pedir, buscar e bater como impulso para a vida de oração."},
+  {"ref": "Mateus 21:22", "t": "21:17", "uso": "Tudo o que pedir com fé em oração, receberá."},
+  {"ref": "Isaías 38:1-8", "t": "26:36", "uso": "Ezequias, o decreto de morte, a oração, os 15 anos e a sombra que recua."},
+  {"ref": "1 Samuel 1:12-14", "t": "34:38", "uso": "Ana orando sem som, tomada por embriagada."},
+  {"ref": "Salmos 46:9", "t": "37:17", "uso": "Deus faz cessar as guerras até o fim da terra."},
+  {"ref": "Isaías 54:17", "t": "49:48", "uso": "Nenhuma ferramenta preparada contra ti prosperará."},
+  {"ref": "Romanos 10:9", "t": "1:00:28", "uso": "Crer no coração e confessar com a boca para ser salvo."}
+ ],
+ "achados": [
+  {"t": "05:18", "ref": "Gênesis 17:5", "observacao": "Deus acrescenta uma letra ao nome de Abrão e tira uma do nome de Sarai, porque os nomes não combinavam com o propósito.", "conclusao": "Deus acrescenta o que for necessário e remove o que atrapalha a pessoa de viver o destino."},
+  {"t": "07:58", "ref": "2 Samuel 5:16", "observacao": "Davi deu a três filhos nomes que, na leitura dele, significam Deus ouve, Deus vê e Deus faz.", "conclusao": "Com os nomes dos filhos, Davi honrava a Deus e revelava quem ele é."},
+  {"t": "29:17", "ref": "Isaías 38:4", "observacao": "O profeta já tinha entregado a profecia e saído do palácio quando a palavra do Senhor o manda voltar.", "conclusao": "Deus ouve a oração enquanto ela acontece e age sobre o que já foi dito."},
+  {"t": "30:42", "ref": "Isaías 38:5", "observacao": "Deus diz que ouviu a oração e viu as lágrimas, e por isso acrescenta 15 anos.", "conclusao": "Deus não se limita a ouvir: vê o choro e responde a ele."},
+  {"t": "33:19", "ref": "Isaías 38:8", "observacao": "A sombra do sol recua dez graus como sinal para o rei.", "conclusao": "Na leitura dele, Deus mudou a rotação da terra para dar a vitória ao rei por causa de uma oração."},
+  {"t": "34:38", "ref": "1 Samuel 1:12-14", "observacao": "Ana tinha tanta angústia que só movia a boca, e o sacerdote a interpretou como embriagada.", "conclusao": "O Deus que vê também sabe interpretar o que as lágrimas estão dizendo."},
+  {"t": "48:30", "ref": "Salmos 46:9", "observacao": "O texto diz que Deus quebra o arco e corta a lança. Para ele, o arco é a arma de longe e a lança, a de perto.", "conclusao": "Deus neutraliza os inimigos distantes e os próximos, inclusive quem se diz amigo."}
+ ],
+ "frases": [
+  {"t": "06:36", "texto": "O que Deus tiver que acrescentar para você viver o seu propósito, Deus vai acrescentar. Mas o que Deus perceber que precisa ser removido para você viver o seu destino, Deus vai remover.", "destaque": true},
+  {"t": "09:20", "texto": "Deus ouve, Deus vê e Deus faz.", "destaque": true},
+  {"t": "11:57", "texto": "Se a igreja tivesse convicção de como Deus ouve, a igreja andaria de joelhos.", "destaque": false},
+  {"t": "17:22", "texto": "Não existe oração super poderosa, existe um Deus poderoso que ouve a oração de seres humanos frágeis.", "destaque": true},
+  {"t": "19:59", "texto": "A oração é uma chave que nos dá acesso ao Deus do impossível.", "destaque": false},
+  {"t": "23:57", "texto": "Nem sempre Deus vai responder o que você tá pedindo como você tá esperando que ele vai responder.", "destaque": true},
+  {"t": "25:16", "texto": "Nem sempre o milagre é Deus te dá a casa própria. Às vezes o milagre é só não faltar o dinheiro para pagar o aluguel.", "destaque": false},
+  {"t": "32:01", "texto": "Você não tem noção do resultado que a sua oração vai gerar.", "destaque": false},
+  {"t": "34:38", "texto": "O Deus que vê, ele também sabe interpretar o que as suas lágrimas estão dizendo.", "destaque": false},
+  {"t": "37:17", "texto": "O inimigo só vai ir até onde Deus permitir.", "destaque": true},
+  {"t": "49:48", "texto": "Quem tá de longe tentando te prejudicar irá se frustrar.", "destaque": true},
+  {"t": "51:09", "texto": "Neutraliza os inimigos que estão distantes e também neutraliza os inimigos que estão perto.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:22", "tipo": "humor", "titulo": "O nome inventado", "resumo": "Diz que não sabe o significado do próprio nome, que acha inventado para seguir a inicial dos irmãos mais velhos. Serve de entrada para o tema dos nomes."},
+  {"t": "21:17", "tipo": "testemunho", "titulo": "O terno bege", "resumo": "Voluntário ainda jovem, queria uma roupa social e não tinha dinheiro. Depois de ouvir o pastor pregar sobre pedir em oração, pediu um terno. Dias depois um evangelista da rua lhe deu um terno bege, da cor que pediu, mas usado e não novo."}
+ ],
+ "aplicacoes": [
+  "Orar com constância, começando com um minuto e aumentando aos poucos, porque a oração dá acesso ao Deus do impossível.",
+  "Reconhecer os milagres que já aconteceram, mesmo os que chegaram de forma diferente da esperada.",
+  "Confiar que Deus acrescenta o necessário e remove o que atrapalha o propósito.",
+  "Entregar a Deus a angústia e as lágrimas, sabendo que ele vê e age.",
+  "Voltar para Deus, se estiver afastado."
+ ],
+ "apelo": {"t": "52:31", "tipo": "reconciliacao", "resumo": "Chama os afastados e quem nunca viveu a fé a virem à frente, diz que Deus chama a pessoa do jeito que ela está e conduz a oração de entrega da vida a Jesus. Convida os novos a um encontro de visão da igreja e termina com a apresentação de uma criança e a bênção."},
+ "cuidados": [
+  {"t": "05:18", "tipo": "original", "nota": "Diz que Sarai significa estéril e Sara, fértil. Conferir o sentido dos nomes no hebraico antes de citar."},
+  {"t": "09:20", "tipo": "original", "nota": "Os sentidos Deus ouve, Deus vê e Deus faz para os três nomes são dele. Conferir os significados hebraicos antes de repetir."},
+  {"t": "18:41", "tipo": "fato", "nota": "Atribui à rainha da Inglaterra a frase de que teme mais um crente de joelhos do que os canhões da Rússia, sem nome nem fonte. Conferir antes de citar."},
+  {"t": "33:19", "tipo": "doutrina", "nota": "O texto fala da sombra que recua dez graus. Que Deus tenha mudado a rotação da terra é leitura dele."},
+  {"t": "42:32", "tipo": "doutrina", "nota": "Diz que Lúcifer carregava a música dentro de si ao ser criado. É leitura dele de Ezequiel 28, que outros cristãos não compartilham."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Cantos entram no meio da fala, há muitas trocas de voz e vários trechos com palavras truncadas."}
+}

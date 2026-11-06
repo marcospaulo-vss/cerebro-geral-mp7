@@ -1,0 +1,101 @@
+{
+ "video_id": "snL20NeUhyQ",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "33:08",
+ "fora_do_ensino": [
+  {"ini": "14:33", "fim": "16:05", "tipo": "louvor"},
+  {"ini": "25:22", "fim": "26:40", "tipo": "outro-pregador"},
+  {"ini": "33:08", "fim": "37:02", "tipo": "apelo"},
+  {"ini": "37:02", "fim": "39:47", "tipo": "louvor"}
+ ],
+ "texto_base": ["Gênesis 1:11"],
+ "tese": "A terra, sem forma e vazia, já tinha em si o potencial que Deus ativou com uma palavra: quem olha para o que falta não percebe o que já tem, e tudo de que a pessoa precisa para o propósito Deus já colocou dentro dela.",
+ "resumo": "Ele parte de Gênesis 1 para distinguir criar, que é do nada e só Deus faz, de formar, que usa matéria. Daí tira que não se deve desprezar o nada e que tudo começa em cima: céus antes da terra, o véu rasgado de cima para baixo, os três céus. Mostra que a luz do primeiro dia não é a do sol. O centro é o verso 11: Deus manda a própria terra produzir, e ela era sem forma e vazia mas tinha potencial. Quem olha para o que falta não vê o que tem, como na multiplicação dos pães. O dilúvio tira o superficial, não o profundo. Termina em que a pessoa só será quem veio para ser se viver por uma palavra, e chama quem se afastou ao altar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Criar e formar", "ideia": "Gênesis não é o livro mais antigo, mas fala da origem de tudo. O verbo criar (bará) é poder exclusivo de Deus, e o homem foi formado, porque feito de matéria já existente."},
+  {"t": "06:39", "titulo": "Nunca despreze o nada", "ideia": "No princípio não havia matéria alguma, e Deus fez tudo. Se o Egito não tinha cargo de governador, Deus criou o cargo para José."},
+  {"t": "09:14", "titulo": "Tudo começa em cima", "ideia": "Deus criou os céus e depois a terra, e o véu do templo se rasgou de cima para baixo. A salvação é obra de Deus para o homem, não do homem para Deus."},
+  {"t": "10:31", "titulo": "Os três céus", "ideia": "Os céus estão no plural. Ele os distingue em atmosférico, astronômico e o dos céus, onde está o trono, e diz que ao terceiro só se chega por Jesus."},
+  {"t": "16:05", "titulo": "A luz que não é a do sol", "ideia": "A primeira luz é anterior ao sol, criado no quarto dia: é a luz que emana de Deus. Em Apocalipse 22:5 Deus ilumina a cidade, e a terra nem sabia que estava em trevas."},
+  {"t": "21:28", "titulo": "Deus manda a terra produzir", "ideia": "No verso 11 Deus não diz 'haja plantas', manda a terra produzi-las. Deus nunca dá ordem que a pessoa não possa cumprir."},
+  {"t": "24:05", "titulo": "Sem forma e vazia, mas com potencial", "ideia": "A terra do verso 2 é a mesma que produz no 11. Faltar forma não era faltar potencial: faltava a ordem de Deus."},
+  {"t": "26:40", "titulo": "Quem olha o que falta não vê o que tem", "ideia": "A serpente colocou uma falta no Éden. Jesus perguntou aos discípulos o que tinham, deu graças e multiplicou."},
+  {"t": "29:15", "titulo": "O dilúvio e o profundo", "ideia": "O dilúvio arranca o superficial, mas não o que Deus colocou no profundo. Ficar calculando o que foi levado tira a capacidade de produzir."},
+  {"t": "31:49", "titulo": "Viver por uma palavra", "ideia": "A terra só descobriu quem era ao se conectar com a palavra. Quem vive por uma palavra tem tudo, e muito sem palavra acaba rápido."}
+ ],
+ "temas": ["proposito-e-chamado", "palavra-e-revelacao", "memoria-e-gratidao", "sofrimento-e-processo", "carater-de-deus"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "26:40", "nota": "Quem olha só para o que falta não percebe o que já tem na mão."},
+  {"id": "perda", "t": "30:32", "nota": "Esquecer o que o dilúvio levou, para não perder o potencial de produção."},
+  {"id": "cansado", "t": "31:49", "nota": "Quem não tem força nem para levantar da cama pode voltar a viver por uma palavra."},
+  {"id": "sem-direcao", "t": "31:49", "nota": "Tudo de que a pessoa precisa para cumprir o propósito está dentro dela."},
+  {"id": "afastado", "t": "33:08", "nota": "Quem se afastou e passou a viver pela necessidade é chamado a voltar a viver pela palavra."}
+ ],
+ "personagens": ["Jó", "Moisés", "José", "Adão", "Jesus", "Paulo", "Noé", "Abraão", "Gideão"],
+ "passagens": [
+  {"ref": "Gênesis 1:1", "t": "00:00", "uso": "No princípio criou Deus os céus e a terra, ponto de partida."},
+  {"ref": "Gênesis 2:7", "t": "03:59", "uso": "O Senhor formou o homem do pó da terra."},
+  {"ref": "Mateus 27:51", "t": "09:14", "uso": "O véu do templo rasgado de cima para baixo."},
+  {"ref": "Mateus 6:33", "t": "10:31", "uso": "Buscar primeiro o reino, as coisas de cima."},
+  {"ref": "2 Coríntios 12:2", "t": "10:31", "uso": "Paulo fala de um homem levado ao terceiro céu."},
+  {"ref": "João 14:6", "t": "13:08", "uso": "Jesus é o único caminho ao terceiro céu e ao Pai."},
+  {"ref": "Gênesis 1:3", "t": "16:05", "uso": "Haja luz, a primeira fala de Deus."},
+  {"ref": "Gênesis 1:14", "t": "17:25", "uso": "O sol só é criado no quarto dia."},
+  {"ref": "Apocalipse 22:5", "t": "18:45", "uso": "Na nova cidade, Deus ilumina e não será preciso luz de sol."},
+  {"ref": "Salmos 139:12", "t": "18:45", "uso": "Para Deus, dia e noite são a mesma coisa."},
+  {"ref": "Gênesis 1:11", "t": "21:28", "uso": "Texto-base: Deus manda a terra produzir plantas."},
+  {"ref": "Gênesis 1:2", "t": "24:05", "uso": "A terra sem forma e vazia."},
+  {"ref": "Gênesis 3:1-5", "t": "26:40", "uso": "A serpente aponta a árvore que falta no Éden."},
+  {"ref": "João 6:8-11", "t": "27:57", "uso": "Cinco pães e dois peixes, e Jesus dá graças."},
+  {"ref": "Ageu 2:9", "t": "37:02", "uso": "A glória da segunda casa será maior que a da primeira."}
+ ],
+ "achados": [
+  {"t": "03:59", "ref": "Gênesis 2:7", "observacao": "O texto diz que Deus formou o homem do pó, não que o criou. Tudo que parte de uma matéria já existente é formado.", "conclusao": "Criar do nada é poder só de Deus, e o homem pode apenas formar algo novo a partir do que Deus criou."},
+  {"t": "07:57", "ref": null, "observacao": "No Egito não existia cargo de governador, e mesmo assim José se tornou governador.", "conclusao": "Quando Deus tem um plano para alguém, cria até o cargo que não existe para que o nome dele seja glorificado."},
+  {"t": "09:14", "ref": "Gênesis 1:1", "observacao": "Deus criou os céus e a terra, e não a terra e os céus. O véu do templo se rasgou de cima para baixo na cruz.", "conclusao": "Tudo começa em cima: a salvação é obra de Deus para o homem, e religião é o homem tentando subir por uma escada."},
+  {"t": "10:31", "ref": "Gênesis 1:1", "observacao": "O texto diz 'os céus', no plural, e Paulo fala de um homem levado ao terceiro céu.", "conclusao": "Há mais de um céu, e a prioridade de Deus são as coisas do alto."},
+  {"t": "17:25", "ref": "Gênesis 1:3", "observacao": "A luz do primeiro dia não pode ser a do sol, que só é criado no quarto dia. Segundo ele, haja luz significa 'manifeste-se' no hebraico.", "conclusao": "É a luz que emana de Deus, a mesma que ilumina a Nova Jerusalém."},
+  {"t": "21:28", "ref": "Gênesis 1:11", "observacao": "Aqui Deus não diz 'haja plantas', manda a própria terra produzir a erva, a relva e as árvores.", "conclusao": "Deus nunca coloca a mão no que a pessoa pode fazer e nunca dá ordem que ela não possa executar."},
+  {"t": "24:05", "ref": "Gênesis 1:2", "observacao": "A terra sem forma e vazia do verso 2 é a que Deus manda produzir no 11.", "conclusao": "Estar sem forma e vazia não significa estar sem potencial: faltava a ordem de Deus."},
+  {"t": "27:57", "ref": "João 6:8-11", "observacao": "Jesus não perguntou o que faltava, perguntou o que eles tinham, e deu graças pelos cinco pães e dois peixes.", "conclusao": "Quem aprende a ser grato pelo que tem na mão vê Deus trazer o que falta pela multiplicação."}
+ ],
+ "frases": [
+  {"t": "06:39", "texto": "Nunca despreze o nada. Porque na matemática de Deus, o nada também é um número.", "destaque": true},
+  {"t": "09:14", "texto": "Religião é o homem tentando construir uma escada da terra para encontrar Deus no céu. Evangelho é Deus descendo do céu através da cruz para salvar o homem na terra.", "destaque": false},
+  {"t": "10:31", "texto": "Tudo começa em cima.", "destaque": true},
+  {"t": "17:25", "texto": "Não é a luz do sol, é a luz que emana de Deus.", "destaque": false},
+  {"t": "22:48", "texto": "Deus nunca vai colocar a mão naquilo que você mesmo pode fazer.", "destaque": false},
+  {"t": "22:48", "texto": "Deus nunca vai me dar uma ordem que eu não seja capaz de executar.", "destaque": false},
+  {"t": "24:05", "texto": "Se prepare para produzir o que você nunca produziu.", "destaque": true},
+  {"t": "25:22", "texto": "O fato da terra, por um momento, estar sem forma e vazia não significava que ela estava sem potencial.", "destaque": false},
+  {"t": "29:15", "texto": "Quando eu aprendo a ser grato pelo que tá na minha mão, Deus traz o que tá faltando através da unção, da multiplicação.", "destaque": false},
+  {"t": "29:15", "texto": "Esquece o que falta. Celebre pelo que você já tem.", "destaque": true},
+  {"t": "30:32", "texto": "Nenhum dilúvio é capaz de tirar o que Deus colocou no profundo.", "destaque": false},
+  {"t": "30:32", "texto": "Você tá procurando fora as respostas que Deus já colocou dentro.", "destaque": false},
+  {"t": "31:49", "texto": "Tudo que você precisa para cumprir o seu propósito está dentro de você.", "destaque": true},
+  {"t": "33:08", "texto": "Você nunca vai ser quem você veio para ser se você não viver por uma palavra.", "destaque": false},
+  {"t": "34:27", "texto": "O problema que você tá enfrentando não veio para te matar, ele veio só para revelar Deus de uma maneira diferente na tua vida.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "03:59", "tipo": "analogia", "titulo": "A tribuna e o marceneiro", "resumo": "Aponta a tribuna e diz que o marceneiro a formou a partir da madeira. Tudo feito de uma matéria que já existe é formado, não criado."},
+  {"t": "11:50", "tipo": "analogia", "titulo": "Quem leva o homem a cada céu", "resumo": "As companhias aéreas levam o homem ao primeiro céu, só a NASA e bilionários ao segundo, e ao terceiro só Jesus."},
+  {"t": "30:32", "tipo": "analogia", "titulo": "O dilúvio e a classe executiva", "resumo": "Diz que o dilúvio pode tirar dinheiro, carro importado e a poltrona da classe executiva, mas não o que Deus colocou no profundo."}
+ ],
+ "aplicacoes": [
+  "Parar de olhar para o que falta e agradecer pelo que já está na mão.",
+  "Descobrir o potencial que Deus colocou dentro, em vez de procurar fora as respostas.",
+  "Esquecer o que o dilúvio levou e voltar a produzir.",
+  "Viver por uma palavra de Deus, não pela própria necessidade.",
+  "Priorizar as coisas de cima."
+ ],
+ "apelo": {"t": "33:08", "tipo": "retorno", "resumo": "Chama quem se afastou da presença de Deus a sair do lugar e ir ao altar para renovar o voto. Diz que tem milagres que só se recebem ali, e muitas pessoas descem."},
+ "cuidados": [
+  {"t": "00:00", "tipo": "fato", "nota": "Diz que o livro de Jó provavelmente é mais antigo que Gênesis. A datação de Jó é debatida, e ele mesmo usa 'provavelmente'."},
+  {"t": "02:39", "tipo": "original", "nota": "Afirma que o verbo hebraico bará indica poder exclusivo de Deus e se distingue de formar. Conferir no original antes de citar."},
+  {"t": "11:50", "tipo": "doutrina", "nota": "A divisão em céu atmosférico, astronômico e céu dos céus é leitura tradicional dele, que Gênesis 1:1 não afirma de forma explícita."},
+  {"t": "17:25", "tipo": "original", "nota": "Diz que 'haja luz' significa 'manifeste-se' no hebraico e que a luz do primeiro dia é a luz de Deus. Conferir antes de citar."}
+ ],
+ "qualidade": {"legenda": "boa", "obs": "Pregação em diálogo com outro pastor que lê e responde, e entre 25:22 e 26:40 outra voz fala sem marcação, o que pode confundir quem fala."}
+}

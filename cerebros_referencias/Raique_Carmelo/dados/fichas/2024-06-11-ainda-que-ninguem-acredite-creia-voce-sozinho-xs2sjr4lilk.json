@@ -1,0 +1,103 @@
+{
+ "video_id": "xs2SJR4LiLk",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "1:00:36",
+ "fora_do_ensino": [
+  {"ini": "23:05", "fim": "29:56", "tipo": "louvor"}
+ ],
+ "texto_base": ["Marcos 5:21-36"],
+ "tese": "Jairo chega a Jesus adorando antes de pedir, e quando a notícia piora e ninguém ao redor acredita, Jesus o manda crer sozinho: a fé se firma em quem Deus é, não no milagre que ele faz.",
+ "resumo": "Ele lê Marcos 5 e fixa em Jairo, um líder religioso desesperado por causa da filha. A primeira atitude dele diante de Jesus é se prostrar, não pedir. Daí vem a distinção entre se relacionar com as mãos de Deus e com o caráter de Deus: os milagres passam, quem Deus é permanece. Passa por Miriã e o mar fechado, pela ordem do Pai Nosso e pelo testemunho do terno usado, para dizer que milagre nem sempre vem do jeito esperado. Quando chega a notícia de que a menina morreu, ele diz que a situação piora para Deus ser o único glorificado. Jesus manda crer somente, e ele conclui: ainda que ninguém acredite, creia sozinho.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "O texto e a série Fé", "ideia": "Lê Marcos 5:21-36, a filha de Jairo à beira da morte, e destaca o que Jesus diz: não temas, crê somente."},
+  {"t": "02:41", "titulo": "Cafarnaum e quem era Jairo", "ideia": "Situa o episódio logo depois da tempestade e apresenta Jairo como responsável pela sinagoga, um religioso que recorre a Jesus por uma filha única."},
+  {"t": "09:21", "titulo": "Jairo se prostra", "ideia": "A primeira atitude de Jairo diante de Jesus foi se prostrar, não pedir o milagre. Ele adora sem saber qual será a resposta."},
+  {"t": "13:23", "titulo": "Caráter de Deus ou mãos de Deus", "ideia": "A geração que busca Deus só pelo que ele pode fazer se perde quando a resposta não vem. É preciso se relacionar com quem ele é."},
+  {"t": "16:03", "titulo": "Milagres passam", "ideia": "Todos os que foram curados ou ressuscitados morreram depois. O que sustenta é o caráter de Deus, e por isso ele serve ao Senhor mesmo sem receber tudo o que quer."},
+  {"t": "21:43", "titulo": "O mar fechado", "ideia": "Deus não procura uma geração de Miriã, que canta depois que o mar abre, e sim quem o adora diante do mar fechado."},
+  {"t": "29:56", "titulo": "Adorar antes de pedir", "ideia": "No Pai Nosso o santificado seja o teu nome vem antes do pedido. Agradecer primeiro é estratégia de guerra espiritual, porque só a água que entra afunda o barco."},
+  {"t": "33:58", "titulo": "Jairo ora", "ideia": "Depois de adorar, Jairo roga. Não existe oração superpoderosa, existe um Deus poderoso que ouve pessoas frágeis, e oração é diálogo."},
+  {"t": "39:12", "titulo": "O terno usado", "ideia": "Conta o testemunho do terno que pediu e recebeu usado. Nem sempre Deus responde da forma esperada, e nem por isso deixa de ser milagre."},
+  {"t": "41:55", "titulo": "A notícia da morte", "ideia": "Colegas de Jairo chegam sem ninguém perguntar para dar a notícia e questionar. Quando a pessoa vai orar, pode piorar, para que só Deus seja glorificado."},
+  {"t": "48:33", "titulo": "Crê somente", "ideia": "Não temas e crê somente: o original sugere crer sozinho, ainda que ninguém acredite. É o início da série Fé, com foco na fé individual."},
+  {"t": "51:17", "titulo": "Quando ninguém acreditava", "ideia": "Conta da juventude pobre, das profecias sobre viajar e dos cartões de visita impressos em tinta rosa, para mostrar que vale a pena acreditar até o fim no que Deus falou."}
+ ],
+ "temas": ["fe-e-confianca", "adoracao-e-louvor", "carater-de-deus", "milagres-e-sobrenatural", "oracao-jejum-consagracao", "sofrimento-e-processo"],
+ "situacoes": [
+  {"id": "fe-fraca", "t": "49:56", "nota": "Mesmo que família, colegas e amigos não acreditem, a pessoa precisa crer sozinha no seu milagre."},
+  {"id": "doenca-milagre", "t": "13:23", "nota": "Por mais desesperado que esteja, não deixe a crise fazer esquecer quem Jesus é."},
+  {"id": "esperando", "t": "39:12", "nota": "A resposta pode não vir como esperada e mesmo assim ser milagre."},
+  {"id": "criticas", "t": "41:55", "nota": "Há quem leve notícia de morte e tente destruir a fé de quem está orando."},
+  {"id": "sem-recursos", "t": "51:17", "nota": "Ele acreditou sem ter dinheiro, mochila ou passagem, e hoje voa nas maiores categorias."},
+  {"id": "cansado", "t": "56:38", "nota": "Ele passa a fé de não desistir, a partir da própria história."},
+  {"id": "ansioso", "t": "48:33", "nota": "Não deixar a notícia ruim alterar o comportamento nem o desespero tirar do propósito."}
+ ],
+ "personagens": ["Jairo", "Jesus", "Miriã"],
+ "passagens": [
+  {"ref": "Marcos 5:21-24", "t": "00:01", "uso": "Texto-base: Jairo se prostra e pede pela filha."},
+  {"ref": "Marcos 5:35-36", "t": "01:20", "uso": "A notícia da morte e a palavra de Jesus: não temas, crê somente."},
+  {"ref": "Salmos 23:4", "t": "16:03", "uso": "Passar pelo vale da sombra da morte sabendo quem Deus é."},
+  {"ref": "Salmos 91:7", "t": "16:03", "uso": "Mil cairão ao lado, mas a pessoa não será atingida."},
+  {"ref": "Isaías 54:17", "t": "16:03", "uso": "Toda arma preparada contra a pessoa não prosperará."},
+  {"ref": "Isaías 9:6", "t": "17:23", "uso": "Os títulos de Jesus como razão para adorar."},
+  {"ref": "Êxodo 15:20-21", "t": "21:43", "uso": "Miriã canta depois que o mar se abriu."},
+  {"ref": "Mateus 6:9-10", "t": "29:56", "uso": "A ordem do Pai Nosso: reconhecer o nome antes de pedir o reino."},
+  {"ref": "Mateus 21:22", "t": "35:17", "uso": "Tudo o que pedir crendo em oração receberá."},
+  {"ref": "Salmos 50:15", "t": "35:17", "uso": "Invocar a Deus no dia da angústia."},
+  {"ref": "Mateus 7:7", "t": "36:35", "uso": "Pedir, buscar e bater."},
+  {"ref": "Jeremias 33:3", "t": "36:35", "uso": "Clamar a Deus e ouvir coisas grandes e ocultas."}
+ ],
+ "achados": [
+  {"t": "12:00", "ref": "Marcos 5:22", "observacao": "Antes de pedir, Jairo se prostra. No texto original, o gesto aponta para uma postura de inclinação em reconhecimento a quem Jesus é.", "conclusao": "Jairo adora sem saber se vai sair com a resposta que quer: ele diz que não sabe o que vai acontecer, mas sabe quem Jesus é."},
+  {"t": "29:56", "ref": "Mateus 6:9-10", "observacao": "No modelo de oração de Jesus, santificado seja o teu nome vem antes de vem a nós o teu reino.", "conclusao": "A oração começa reconhecendo quem Deus é e agradecendo, depois vêm os pedidos. Primeiro se posiciona como adorador e servo."},
+  {"t": "32:35", "ref": "Marcos 5:22-23", "observacao": "Jairo primeiro se prostra e só depois começa a rogar, que é suplicar muito, e foi ele mesmo orar em vez de pedir que alguém orasse por ele.", "conclusao": "Palavras poucas, se sinceras, são ouvidas, e cada um precisa orar por si."},
+  {"t": "41:55", "ref": "Marcos 5:35", "observacao": "Os colegas de Jairo chegam dando a notícia de que a filha morreu sem que ninguém tenha perguntado nada, e ainda questionam por que ele incomoda o mestre.", "conclusao": "Há quem ame levar notícia de morte, e são destruidores de fé."},
+  {"t": "44:37", "ref": "Marcos 5:23", "observacao": "Quando Jairo foi clamar, a menina estava moribunda. Ao chegar perto de casa, ela já tinha morrido.", "conclusao": "Quando o difícil piora depois de a pessoa buscar a Deus, é uma oportunidade para Deus ser glorificado e não dividir a glória."},
+  {"t": "48:33", "ref": "Marcos 5:36", "observacao": "Segundo ele, no grego a ordem é crer somente, e não somente crer. Quer dizer que Jesus manda crer sozinho, mesmo que ninguém mais acredite.", "conclusao": "A fé é individual: ainda que ninguém acredite, creia sozinho."},
+  {"t": "08:02", "ref": "Marcos 5:25", "observacao": "A menina tinha quase 12 anos e a mulher do fluxo de sangue sofria havia 12 anos. Ele liga o nascimento da menina ao início do sofrimento da mulher.", "conclusao": "Enquanto o pai celebrava o nascimento, outra pessoa começava a sofrer. Ele só pincela e diz que prega sobre ela outro dia."}
+ ],
+ "frases": [
+  {"t": "13:23", "texto": "Por mais desesperado que você esteja, pela situação, pela circunstância, pelo momento, pelas notícias, pelas tragédias, você não pode permitir que as crises externas te façam esquecer quem Jesus é.", "destaque": false},
+  {"t": "13:23", "texto": "O problema é que nós estamos vendo uma geração que não se relaciona com o caráter de Deus, mas com as mãos de Deus.", "destaque": false},
+  {"t": "16:03", "texto": "Todos os milagres que Jesus fez passaram porque milagres passam.", "destaque": false},
+  {"t": "16:03", "texto": "Eu preciso me relacionar com o caráter de Deus.", "destaque": false},
+  {"t": "21:43", "texto": "Deus tá procurando uma geração que mesmo diante do mar fechado lembra quem ele é.", "destaque": false},
+  {"t": "31:17", "texto": "Antes de pedir, agradece.", "destaque": false},
+  {"t": "32:35", "texto": "A única água que afunda o barco é a água que entra.", "destaque": false},
+  {"t": "33:58", "texto": "O que existe é um Deus poderoso que ouve oração de pessoas frágeis.", "destaque": false},
+  {"t": "39:12", "texto": "Mas não é porque a resposta não vem como você tá esperando que não seja milagre.", "destaque": true},
+  {"t": "40:29", "texto": "Nem sempre o milagre é Deus te dar uma casa própria. Às vezes o milagre é só não faltar o pão de cada dia na sua mesa.", "destaque": false},
+  {"t": "41:55", "texto": "Tem gente que ama levar notícia de morte.", "destaque": false},
+  {"t": "47:14", "texto": "Deus não divide a glória dele com ninguém.", "destaque": true},
+  {"t": "49:56", "texto": "Ainda que ninguém acredite, creia sozinho.", "destaque": true},
+  {"t": "51:17", "texto": "Porque tem horas que se você esperar os outros acreditarem, vai dar errado.", "destaque": false},
+  {"t": "56:38", "texto": "Eu aprendi que a crise, o sofrimento, é a principal arma para amadurecer a personalidade humana.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "05:21", "tipo": "humor", "titulo": "A sinagoga e a casa da sogra de Pedro", "resumo": "Na viagem a Israel, o guia mostra que a sinagoga de Jairo fica de frente com a casa da sogra de Pedro, e ele brinca com a explicação do guia sobre a negação de Pedro."},
+  {"t": "18:46", "tipo": "analogia", "titulo": "Hino horizontal e louvor vertical", "resumo": "Compara hinos que apontam da plateia para os inimigos, que servem de motivação, com o louvor, que só tem um destino: a Deus."},
+  {"t": "35:17", "tipo": "ilustracao", "titulo": "A rainha e o crente de joelhos", "resumo": "Cita que a rainha da Inglaterra temia mais um crente de joelhos do que todos os canhões da Rússia, para mostrar o poder da oração."},
+  {"t": "36:35", "tipo": "testemunho", "titulo": "O terno bege usado", "resumo": "Novo na igreja e sem dinheiro, orou para ter um terno como o do pastor. Um evangelista o chamou e deu um terno bege, só que usado: a resposta veio diferente do esperado."},
+  {"t": "41:55", "tipo": "analogia", "titulo": "Notícia de avião", "resumo": "Só se dá notícia quando o avião cai, nunca quando decola: assim há quem só leve notícia ruim."},
+  {"t": "51:17", "tipo": "testemunho", "titulo": "Arroz com vinagre e cartões cor-de-rosa", "resumo": "Comia arroz com vinagre, tomava banho frio e imprimiu cartões de visita em tinta rosa quando os profetas falavam que ele andaria de avião. Muitos o chamavam de louco."},
+  {"t": "57:59", "tipo": "testemunho", "titulo": "Os voos de hoje", "resumo": "Sem dinheiro para entrar em um avião, hoje voa dezenas de vezes por ano e recebe tratamento das companhias. Diz que é um jovem que acreditou sozinho."}
+ ],
+ "aplicacoes": [
+  "Chegar diante de Deus adorando e reconhecendo quem ele é antes de apresentar o pedido.",
+  "Começar a oração agradecendo, para esvaziar a crise antes que ela entre.",
+  "Orar por si mesmo, com poucas palavras e sinceras, em vez de depender da oração de outro.",
+  "Reconhecer os milagres que chegam de forma diferente da esperada.",
+  "Crer sozinho no que Deus falou, ainda que a família, os amigos e os colegas não acreditem."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "05:21", "tipo": "fato", "nota": "Diz que a casa da sogra de Pedro é comprovada arqueologicamente e que a sinagoga de Jairo fica de frente com ela. Conferir antes de repetir."},
+  {"t": "08:02", "tipo": "doutrina", "nota": "Liga a idade da menina ao tempo de sofrimento da mulher do fluxo de sangue. É leitura dele, o texto não faz essa ligação."},
+  {"t": "35:17", "tipo": "fato", "nota": "Atribui à rainha da Inglaterra a frase de que temia mais um crente de joelhos do que os canhões da Rússia. Conferir a origem da citação."},
+  {"t": "47:14", "tipo": "doutrina", "nota": "Afirma que Deus não permitiu que outros socorressem para ser o único glorificado. É leitura dele, não consenso."},
+  {"t": "48:33", "tipo": "original", "nota": "Diz que no grego a ordem é crer somente e que isso significa crer sozinho. Conferir no original antes de citar."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trechos de louvor entram no meio da fala entre 17:23 e 29:56, e a legenda erra nomes e palavras em vários pontos."}
+}

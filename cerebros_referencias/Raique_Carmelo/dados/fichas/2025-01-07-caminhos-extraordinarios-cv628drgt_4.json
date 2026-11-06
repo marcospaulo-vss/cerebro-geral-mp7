@@ -1,0 +1,99 @@
+{
+ "video_id": "cV628DRgt_4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "46:39",
+ "fora_do_ensino": [
+  {"ini": "14:39", "fim": "19:57", "tipo": "testemunho-de-terceiro"},
+  {"ini": "36:58", "fim": "39:40", "tipo": "louvor"},
+  {"ini": "42:26", "fim": "45:20", "tipo": "louvor"},
+  {"ini": "46:39", "fim": "51:57", "tipo": "apelo"}
+ ],
+ "texto_base": ["Salmos 103:7"],
+ "tese": "Existe um caminho natural e um caminho revelado por Deus. Quem carrega um projeto de Deus o vê crescer mesmo escondido e sob opressão, mas precisa tirá-lo do próprio controle e ligá-lo à conexão certa.",
+ "resumo": "Parte de Salmos 103:7 para distinguir o caminho natural do caminho revelado, e diz que os resultados da vida mostram qual a pessoa trilhou. Libera uma palavra profética para 2025 e entra na história de Moisés. Desfaz a ideia de 430 anos de escravidão, mostra o povo multiplicando sob opressão e Joquebede escondendo o menino. Tira três pontos: projeto de Deus cresce até escondido, é preciso sair do controle e entregá-lo a Deus, e a conexão certa vale mais que muitas pessoas. Conclui que o propósito antecede a existência e que não foi sorte. Termina com apelo a quem se afastou do propósito.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Caminho natural e caminho revelado", "ideia": "Salmos 103:7 mostra um caminho comum e outros que Deus revela. O resultado da vida indica qual a pessoa trilhou."},
+  {"t": "04:06", "titulo": "Palavra para 2025", "ideia": "Declara que Deus vai revelar caminhos extraordinários, com experiências e resultados que a pessoa nunca teve."},
+  {"t": "06:47", "titulo": "O convite do Faraó", "ideia": "Em Gênesis 45, o Faraó convida a família de José para o melhor da terra do Egito. O convite foi de abundância, não de escravidão."},
+  {"t": "10:44", "titulo": "De 70 a dois milhões", "ideia": "Os hebreus entram no Egito em cerca de 70 e saem em cerca de dois milhões. Um novo Faraó teme o crescimento e oprime o povo."},
+  {"t": "14:39", "titulo": "Quanto mais oprimidos, mais crescem", "ideia": "Êxodo 1:12 diz que, quanto mais oprimiam, mais se multiplicavam. Quem carrega a bênção cresce até em meio às oposições."},
+  {"t": "21:14", "titulo": "O projeto escondido", "ideia": "Joquebede esconde o menino por três meses. Projetos precisam ser guardados, e nem todos têm maturidade para conhecê-los."},
+  {"t": "23:52", "titulo": "Ela não pôde mais", "ideia": "O texto diz que ela não pôde mais ocultá-lo. Enquanto escondido, o menino crescia: projeto de Deus até escondido cresce."},
+  {"t": "25:10", "titulo": "Sair do controle", "ideia": "Ao deixar o cesto no rio, ela entrega o projeto a quem o deu. Quem segura demais arrisca perder."},
+  {"t": "29:04", "titulo": "A conexão certa", "ideia": "Foi a filha do Faraó, e não as donzelas, quem viu o cesto. Basta a conexão certa, e Deus manda o recurso para o projeto que deu."},
+  {"t": "34:19", "titulo": "Quem te segura no colo", "ideia": "No colo da mãe, escravo; no das donzelas, morto; no da princesa, príncipe. Tudo depende de quem se está conectado, e a mente de escravo precisa se expandir."},
+  {"t": "39:40", "titulo": "O propósito antecede a existência", "ideia": "Instrumentos e volante existem por um propósito anterior. Também a pessoa: nada foi sorte ou acaso."},
+  {"t": "46:39", "titulo": "Livramento sem propósito", "ideia": "Há quem tenha vivido o livramento e se esquecido do propósito, e é chamado de volta."}
+ ],
+ "temas": ["proposito-e-chamado", "destino-e-direcao", "ambientes-e-relacionamentos", "obediencia-e-entrega", "provisao-e-abundancia"],
+ "situacoes": [
+  {"id": "criticas", "t": "19:57", "nota": "Quem carrega a bênção de Deus cresce até em meio às oposições, e não precisa se preocupar."},
+  {"id": "sem-resultado", "t": "25:10", "nota": "Se o projeto é mesmo de Deus, até escondido ele vai crescer."},
+  {"id": "liderar", "t": "26:27", "nota": "O controle absoluto da empresa ou do ministério não pode estar na mão de quem lidera, mas na de quem deu o projeto."},
+  {"id": "sem-recursos", "t": "30:25", "nota": "Deus não apresenta projeto a quem não tem recurso para financiá-lo; ele envia o recurso."},
+  {"id": "amizades", "t": "31:43", "nota": "Deus vai mexer no ciclo de relacionamentos e tirar quem não combina com o propósito."},
+  {"id": "sem-direcao", "t": "39:40", "nota": "Antes de a pessoa existir já havia um propósito preparado para ela viver."},
+  {"id": "afastado", "t": "46:39", "nota": "Quem viveu o livramento e se esqueceu do propósito é chamado a voltar."}
+ ],
+ "personagens": ["Moisés", "José", "Faraó", "Joquebede", "Miriã", "Filha de Faraó"],
+ "passagens": [
+  {"ref": "Salmos 103:7", "t": "00:00", "uso": "Texto-base: Deus revelou seus caminhos a Moisés."},
+  {"ref": "Gênesis 45:16-18", "t": "06:47", "uso": "O Faraó convida a família de José para a fartura do Egito."},
+  {"ref": "Êxodo 1:5", "t": "10:44", "uso": "A família de Jacó chega ao Egito com cerca de 70 pessoas."},
+  {"ref": "Êxodo 1:9", "t": "13:21", "uso": "O novo Faraó teme o povo mais numeroso e poderoso."},
+  {"ref": "Êxodo 1:12", "t": "14:39", "uso": "Quanto mais oprimidos, mais se multiplicavam."},
+  {"ref": "Êxodo 1:16", "t": "19:57", "uso": "O decreto para matar os meninos hebreus."},
+  {"ref": "Êxodo 2:2", "t": "21:14", "uso": "Joquebede esconde o menino por três meses."},
+  {"ref": "Êxodo 2:3", "t": "23:52", "uso": "Não podendo mais ocultá-lo, coloca o menino num cesto no rio."},
+  {"ref": "Êxodo 2:4-5", "t": "29:04", "uso": "A irmã vigia de longe, e a filha do Faraó vê o cesto."}
+ ],
+ "achados": [
+  {"t": "01:21", "ref": "Salmos 103:7", "observacao": "O versículo mostra um caminho comum e, ao mesmo tempo, caminhos que Deus revela ao homem.", "conclusao": "O resultado da vida indica qual caminho a pessoa trilhou: natural, próprio ou revelado."},
+  {"t": "06:47", "ref": "Gênesis 45:16-18", "observacao": "O Faraó ficou sabendo da chegada dos irmãos de José e oferece a melhor terra do Egito e a fartura da terra.", "conclusao": "O convite foi de abundância, não de escravidão, e o governo de José durou 80 anos."},
+  {"t": "10:44", "ref": "Êxodo 1:5", "observacao": "A família de Jacó entra no Egito com cerca de 70 pessoas e sai com cerca de dois milhões.", "conclusao": "Aponta para a multiplicação que declara para o ano da igreja."},
+  {"t": "14:39", "ref": "Êxodo 1:12", "observacao": "Quanto mais os egípcios oprimiam o povo, mais ele se multiplicava.", "conclusao": "Quem carrega a bênção de Deus cresce até em meio às oposições."},
+  {"t": "21:14", "ref": "Êxodo 2:2", "observacao": "Joquebede vê que o menino é formoso e o esconde por três meses.", "conclusao": "Existem projetos que, para não morrerem, precisam ser escondidos."},
+  {"t": "23:52", "ref": "Êxodo 2:3", "observacao": "O texto diz que ela não pôde mais ocultá-lo, não que não quis. Enquanto escondido, o menino crescia.", "conclusao": "Se o projeto é de Deus, até escondido ele cresce."},
+  {"t": "25:10", "ref": "Êxodo 2:3", "observacao": "Ao deixar o cesto no rio, Joquebede não abandona o menino.", "conclusao": "É uma entrega: se não cabe mais na minha mão, coloco na de quem me deu o projeto."},
+  {"t": "29:04", "ref": "Êxodo 2:5", "observacao": "As donzelas estavam na margem, mais perto, mas foi a filha do Faraó quem viu o cesto.", "conclusao": "Não é preciso de muitas pessoas, só da conexão certa, de quem pode mudar a história."}
+ ],
+ "frases": [
+  {"t": "02:43", "texto": "Se os seus resultados são naturais, essa é a prova que você sempre viveu por um caminho natural.", "destaque": true},
+  {"t": "02:43", "texto": "Se os seus resultados são péssimos, essa é a prova que você trilhou os seus próprios caminhos.", "destaque": false},
+  {"t": "04:06", "texto": "Se prepare, porque Deus irá te revelar caminhos extraordinários.", "destaque": true},
+  {"t": "14:39", "texto": "Quanto mais espremia, mais nasciam hebreus.", "destaque": true},
+  {"t": "19:57", "texto": "Quem carrega a bênção de Deus cresce até em meio às oposições.", "destaque": true},
+  {"t": "21:14", "texto": "Existem projetos que, para não morrerem, precisam ser escondidos.", "destaque": false},
+  {"t": "22:33", "texto": "Quanto menos as pessoas souberem da sua vida e dos seus projetos, mais feliz e bem-sucedido você será.", "destaque": false},
+  {"t": "25:10", "texto": "Se o projeto que você carrega realmente é de Deus, até escondido ele vai crescer.", "destaque": true},
+  {"t": "26:27", "texto": "Tudo que você segura com a sua mão você corre o risco de perder.", "destaque": false},
+  {"t": "26:27", "texto": "2025 é o ano de você sair do controle.", "destaque": true},
+  {"t": "30:25", "texto": "Você não precisa de muitas pessoas para chegar onde Deus quer, você precisa só da conexão certa.", "destaque": true},
+  {"t": "33:00", "texto": "Toda vez que Deus vai te levar para um novo nível, Deus não vai te dar coisas, Deus vai te apresentar pessoas certas.", "destaque": true},
+  {"t": "34:19", "texto": "Mente de escravo não liberta escravo.", "destaque": false},
+  {"t": "35:39", "texto": "A mente do ser humano é igual um paraquedas, só funciona quando abre.", "destaque": false},
+  {"t": "39:40", "texto": "O propósito antecede a sua existência.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "23:52", "tipo": "humor", "titulo": "Onde esconder o bebê", "resumo": "Encena Joquebede procurando um canto da casa para esconder o menino, no quarto de hóspedes, em outro cômodo, na cozinha. Mostra que ela esgotou o que podia fazer."},
+  {"t": "35:39", "tipo": "analogia", "titulo": "A mente como paraquedas", "resumo": "A mente só funciona quando abre. Aplica a quem cresceu em escassez e carrega uma mentalidade de escravo, que não deixa viver como Deus quer."},
+  {"t": "39:40", "tipo": "analogia", "titulo": "O volante e os instrumentos", "resumo": "A bateria, a guitarra, as baquetas e o volante do carro foram feitos por um propósito anterior, não para depois descobrir para que servem. Assim também a pessoa."}
+ ],
+ "aplicacoes": [
+  "Buscar caminhos revelados por Deus em vez de repetir o caminho natural.",
+  "Guardar os projetos que Deus entrega e não expô-los a quem não tem maturidade.",
+  "Entregar a Deus o controle absoluto da empresa, do ministério e dos projetos.",
+  "Rever as amizades e se aproximar de pessoas compatíveis com o propósito.",
+  "Voltar a viver o propósito, se o livramento foi vivido e o propósito esquecido."
+ ],
+ "apelo": {"t": "46:39", "tipo": "reconciliacao", "resumo": "Chama os afastados e quem é de outra religião a virem ao altar. Mais de cem pessoas vêm, e há oração de receber Jesus de volta e bênção sobre o novo ciclo."},
+ "cuidados": [
+  {"t": "08:06", "tipo": "fato", "nota": "Afirma que a escravidão foi de 200 a 300 anos, com mais de cem anos de fartura antes. Êxodo 12:40 fala em 430 anos de permanência no Egito. Conferir."},
+  {"t": "12:02", "tipo": "fato", "nota": "Diz que cerca de dois milhões de hebreus atravessaram o Mar Vermelho. É estimativa, não número do texto."},
+  {"t": "26:27", "tipo": "conselho", "nota": "Aconselha tirar o controle absoluto da empresa da mão do gestor. Decisão de negócio com risco: não repetir como regra sem conferir."},
+  {"t": "34:19", "tipo": "fato", "nota": "Afirma que o Faraó pagou a faculdade de Moisés e o fez poliglota. O texto bíblico não detalha isso assim."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e o testemunho de um pastor da equipe entram no meio, e há muitos diálogos curtos com a equipe."}
+}
