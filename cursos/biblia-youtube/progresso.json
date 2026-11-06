@@ -797,7 +797,8 @@
   197,
   198,
   199,
-  200
+  200,
+  201
  ],
  "historico": [
   {
@@ -11900,6 +11901,20 @@
    "bytes_texto": 13804,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/69-1-joao.md",
+   "commit": "3f82c655"
+  },
+  {
+   "id": 201,
+   "tag": "[BIB-0201]",
+   "titulo": "2 João — ARC",
+   "fim": "2026-11-05 23:40:10",
+   "segundos": 5.4,
+   "videos": 1,
+   "palavras": 286,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 2215,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/70-2-joao.md",
    "commit": ""
   }
  ],
@@ -12247,13 +12262,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 200,
-  "tag": "[BIB-0200]",
-  "titulo": "1 João — ARC",
+  "msg_id": 201,
+  "tag": "[BIB-0201]",
+  "titulo": "2 João — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:39:15",
+  "inicio": "2026-11-05 23:40:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
