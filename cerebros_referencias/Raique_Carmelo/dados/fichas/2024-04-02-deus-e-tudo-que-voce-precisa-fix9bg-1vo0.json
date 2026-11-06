@@ -1,0 +1,108 @@
+{
+ "video_id": "fiX9Bg-1vO0",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "49:30",
+ "fim_ensino": "1:52:04",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "23:44", "tipo": "louvor"},
+  {"ini": "23:44", "fim": "27:53", "tipo": "oracao"},
+  {"ini": "27:53", "fim": "37:33", "tipo": "louvor"},
+  {"ini": "37:33", "fim": "49:30", "tipo": "aviso"},
+  {"ini": "1:02:44", "fim": "1:09:26", "tipo": "oferta"},
+  {"ini": "1:10:49", "fim": "1:12:06", "tipo": "aviso"},
+  {"ini": "1:50:42", "fim": "1:52:04", "tipo": "louvor"},
+  {"ini": "1:52:04", "fim": "1:53:22", "tipo": "apelo"}
+ ],
+ "texto_base": ["Êxodo 3:1-14"],
+ "tese": "Deus é tudo o que a pessoa precisar: ao revelar a Moisés o nome Eu sou, sem adjetivo, ele não se limita a nenhuma circunstância, e quem tem a presença dele tem o que precisa para ser feliz e cumprir o propósito.",
+ "resumo": "Ele começa pelo tabernáculo e diz que tudo que Deus faz é intencional: em Êxodo 25 Deus pede ouro, prata e bronze para que todos possam participar, e dali tira que a pessoa deve honrar o nível em que Deus a colocou ao ofertar. Depois prega Êxodo 3 na série sobre Moisés. A sarça arde e não se consome: o sinal de que Deus está ali não é o fogo, é a resistência. Moisés para e dedica tempo, e Deus fala do meio da sarça, lugar onde ele gosta de estar. Pelo nome Eu sou, sem adjetivo, Deus é tudo o que a pessoa precisar. Moisés recusa a promessa sem a presença, e ele chama os caídos de volta.",
+ "movimentos": [
+  {"t": "49:30", "titulo": "Tudo que Deus faz é intencional", "ideia": "Deus mostra a Moisés o tabernáculo do céu, com planta e medidas, e pede uma cópia na terra. Em Êxodo 25 quem pede a oferta é Moisés, mas a oferta é para Deus."},
+  {"t": "53:34", "titulo": "Por que não só ouro", "ideia": "Se Deus pedisse só ouro, só participaria quem tivesse ouro. Pedindo ouro, prata e bronze, abre a oportunidade para todos."},
+  {"t": "54:52", "titulo": "Tudo é uma mensagem", "ideia": "A estrutura da igreja e a excelência com que tudo é feito são uma mensagem para o mundo espiritual. Ele cita o custo de remover o LED e a expansão em oração."},
+  {"t": "58:49", "titulo": "Honrar o nível", "ideia": "Deus não quer o dinheiro, quer que a pessoa honre o nível em que a colocou. Ofertar abaixo dele é um pedido de rebaixamento no mundo espiritual."},
+  {"t": "1:01:26", "titulo": "Generoso porque já é abençoado", "ideia": "Não se dá a Deus algo que ele não tenha dado primeiro. Ele não oferta para ser abençoado: oferta porque já é abençoado, com alegria, como viu em Angola."},
+  {"t": "1:09:26", "titulo": "Atraídos pela glória", "ideia": "Na série sobre Moisés, os 120 anos se dividem em três fases: viver do recurso do faraó, do próprio recurso e agora do recurso do céu, na dependência de Deus."},
+  {"t": "1:20:07", "titulo": "A sarça que não se consumia", "ideia": "Sarça pegando fogo era comum no deserto. O que intriga Moisés é uma que não se consome. O sinal de que Deus entrou não é o fogo, é a resistência."},
+  {"t": "1:24:05", "titulo": "Não normalize o sobrenatural", "ideia": "Moisés valorizou a manifestação e dedicou tempo. Ele manda não normalizar o sobrenatural nem se acostumar a bater recordes sem celebrar. Quem não tem tempo para Deus vive perdendo tempo."},
+  {"t": "1:29:30", "titulo": "O meio é o lugar de Deus", "ideia": "Deus entra no meio da sarça e brada de lá. Junta o tabernáculo no meio das tribos e a coluna de nuvem que se põe entre Israel e os egípcios no mar. Deus não quer ficar no canto da vida."},
+  {"t": "1:40:04", "titulo": "O nome revela identidade", "ideia": "Deus chama Moisés pelo nome duas vezes. Moisés pergunta o nome de Deus, e a resposta em Êxodo 3:14 é Eu sou o que sou."},
+  {"t": "1:44:03", "titulo": "Eu sou, sem adjetivo", "ideia": "Os nomes que se dão a Deus vêm de experiências de cada situação. Deus não dá adjetivo para não se limitar: é tudo o que a pessoa precisar. Com ele, pode faltar tudo e ainda se ter o necessário."},
+  {"t": "1:49:23", "titulo": "A presença antes da promessa", "ideia": "Quando Deus oferece a promessa sem a presença, Moisés recusa. Quem perde a presença de Deus perde tudo, e o convite é para quem caiu voltar."}
+ ],
+ "temas": ["carater-de-deus", "presenca-e-intimidade", "dinheiro-e-generosidade", "tabernaculo-e-tipologia", "milagres-e-sobrenatural", "batalha-espiritual"],
+ "situacoes": [
+  {"id": "criticas", "t": "1:22:45", "nota": "Quem acha que o que a pessoa vive é fogo de palha e dá data para acabar: se Deus está no meio, ela permanece."},
+  {"id": "bom-momento", "t": "1:25:26", "nota": "Quem se acostuma a bater recordes perde a unção de celebrar: reconhecer o sobrenatural e agradecer."},
+  {"id": "gigante", "t": "1:37:24", "nota": "Quem persegue pode ter mais recursos, mas quem guarda a pessoa é maior do que quem ataca."},
+  {"id": "sem-recursos", "t": "1:48:02", "nota": "Pode faltar as coisas, mas se o Senhor não falta, a pessoa tem tudo que precisa para ser feliz e cumprir o propósito."},
+  {"id": "perda", "t": "1:49:23", "nota": "Quem perde dinheiro perde pouco, quem perde amigos perde muito, quem perde família perde mais, e quem perde a presença de Deus perde tudo."},
+  {"id": "afastado", "t": "1:52:04", "nota": "Quem caiu e se afastou é chamado a sair do lugar e ir à frente para restaurar a presença."}
+ ],
+ "personagens": ["Moisés", "Faraó"],
+ "passagens": [
+  {"ref": "Êxodo 25:1-3", "t": "50:50", "uso": "Deus pede oferta de ouro, prata e bronze para o tabernáculo."},
+  {"ref": "Êxodo 3:1-4", "t": "1:12:06", "uso": "Texto-base: a sarça que arde e não se consome, e Deus chama do meio."},
+  {"ref": "Salmos 125:1", "t": "1:22:45", "uso": "Quem espera no Senhor é como os montes de Sião, que não se abalam."},
+  {"ref": "Salmos 22:3", "t": "1:29:30", "uso": "Deus entronizado no meio dos louvores."},
+  {"ref": "Mateus 18:20", "t": "1:30:48", "uso": "Onde dois ou mais estiverem reunidos, ele estará no meio."},
+  {"ref": "Salmos 46:4-5", "t": "1:32:05", "uso": "Deus está no meio da cidade e ela não será abalada."},
+  {"ref": "Êxodo 13:21", "t": "1:32:05", "uso": "A coluna de nuvem e de fogo guiava o povo, com Deus no meio."},
+  {"ref": "Êxodo 14:19-20", "t": "1:33:24", "uso": "Deus sai da frente e vai para o meio, entre Israel e os egípcios."},
+  {"ref": "Salmos 20:7", "t": "1:36:05", "uso": "Uns confiam em carros, outros em cavalos, mas nós no nome do Senhor."},
+  {"ref": "Romanos 8:31", "t": "1:37:24", "uso": "Se Deus é por nós, quem será contra nós."},
+  {"ref": "1 João 4:4", "t": "1:37:24", "uso": "Maior é o que está conosco do que o que está no mundo."},
+  {"ref": "Êxodo 3:14", "t": "1:40:04", "uso": "Eu sou o que sou como nome de Deus a Moisés."},
+  {"ref": "Salmos 23:1", "t": "1:48:02", "uso": "O Senhor é o meu pastor e nada me faltará."},
+  {"ref": "Êxodo 33:15", "t": "1:49:23", "uso": "Moisés recusa a promessa sem a presença de Deus."}
+ ],
+ "achados": [
+  {"t": "52:09", "ref": "Êxodo 25:2", "observacao": "Quem vai pedir a oferta é Moisés, mas a oferta não é para Moisés: é para Deus.", "conclusao": "Quem recolhe a oferta não é o destinatário dela."},
+  {"t": "53:34", "ref": "Êxodo 25:3", "observacao": "Deus pede ouro, prata e bronze, e não só ouro. Se pedisse só ouro, só poderia participar quem tivesse ouro.", "conclusao": "Deus é intencional em abrir a oportunidade para quem tem ouro, prata e bronze."},
+  {"t": "1:18:44", "ref": "Êxodo 3:2", "observacao": "Diz que o anjo aparece com A maiúsculo nos textos originais e que isso indica uma teofania, porque Deus não pode aparecer ao homem em sua essência sem que ele morra.", "conclusao": "Não é um anjo comum: é o próprio Deus se manifestando a Moisés."},
+  {"t": "1:20:07", "ref": "Êxodo 3:2", "observacao": "Era comum a sarça pegar fogo no deserto e ser consumida. O que intriga Moisés é uma sarça que arde e não se consome.", "conclusao": "Quando Deus entra, entra para dar resistência. O que identifica Deus é a resistência, não o fogo."},
+  {"t": "1:29:30", "ref": "Êxodo 3:4", "observacao": "No verso 2 Deus entra no meio da sarça e no verso 4 ele brada do meio da sarça.", "conclusao": "O meio é o lugar de Deus. Ele não quer estar no canto da família, da empresa ou do relacionamento."},
+  {"t": "1:33:24", "ref": "Êxodo 14:19-20", "observacao": "A coluna sai da frente e vai para trás, para ficar entre Israel e os egípcios. Era escuridão para eles e claridade para o povo.", "conclusao": "Enquanto o inimigo arma o laço, Deus já está revelando tudo."},
+  {"t": "1:45:24", "ref": "Êxodo 3:14", "observacao": "Deus responde Eu sou o que sou, sem adjetivo, quando Moisés pede seu nome.", "conclusao": "Um nome limitaria Deus a uma circunstância. Sem adjetivo, ele é tudo o que a pessoa precisar que ele seja."},
+  {"t": "1:49:23", "ref": "Êxodo 33:15", "observacao": "Deus oferece cumprir a promessa mandando um anjo, mas ficando de fora. Moisés responde que, sem a presença, não quer sair dali.", "conclusao": "Moisés prefere morrer no deserto com Deus a viver a promessa sem ele."}
+ ],
+ "frases": [
+  {"t": "49:30", "texto": "tudo que Deus faz é intencional", "destaque": true},
+  {"t": "54:52", "texto": "na vida tudo é uma mensagem para o mundo espiritual", "destaque": true},
+  {"t": "58:49", "texto": "Deus quer que nós honramos o nível que ele nos colocou", "destaque": true},
+  {"t": "1:00:08", "texto": "tudo que você entrega para Deus que não honra o nível que ele te colocou é um pedido de rebaixamento no mundo espiritual", "destaque": false},
+  {"t": "1:01:26", "texto": "eu não oferto para ser abençoado eu oferto eu sou Generoso Porque eu já sou abençoado", "destaque": false},
+  {"t": "1:24:05", "texto": "não normalize o sobrenatural", "destaque": true},
+  {"t": "1:26:45", "texto": "quem não tem tempo para Deus vive perdendo tempo", "destaque": true},
+  {"t": "1:29:30", "texto": "o meio é o lugar que Deus gosta de estar", "destaque": false},
+  {"t": "1:30:48", "texto": "o teu problema é que você deixou o canto para Deus", "destaque": true},
+  {"t": "1:34:42", "texto": "enquanto ele arma o laço prepara a lança faz o buraco Deus já está revelando tudo", "destaque": false},
+  {"t": "1:37:24", "texto": "aquele que te guarda é maior do que aquele que te ataca", "destaque": true},
+  {"t": "1:40:04", "texto": "nome revela identidade", "destaque": false},
+  {"t": "1:46:44", "texto": "Deus é tudo que você precisa", "destaque": true},
+  {"t": "1:49:23", "texto": "quem perde dinheiro perde pouco quem perde amigos perde muito quem perde família perde muito mais mas quem perde a presença de Deus perde tudo", "destaque": true}
+ ],
+ "historias": [
+  {"t": "56:11", "tipo": "ilustracao", "titulo": "O custo do LED", "resumo": "Remover e recolocar a estrutura do LED custou R$ 6.000, e o painel escolhido é dos melhores que existem. Usa o exemplo para mostrar que tudo é uma mensagem para o mundo espiritual."},
+  {"t": "58:49", "tipo": "testemunho", "titulo": "Sem R$ 1 para ofertar", "resumo": "Já passou fases sem ter o que comer, pediu dinheiro para comprar pão e ficava no culto com vontade de ofertar R$ 1 sem ter. Hoje não entrega R$ 5 ou R$ 10 porque não honraria o nível que Deus lhe deu."},
+  {"t": "1:02:44", "tipo": "testemunho", "titulo": "Honra em Angola", "resumo": "Pregando em Angola, as pessoas colocavam relógio e dinheiro em suas mãos e aos seus pés. Um pastor explicou que ali aprenderam a honrar quando Deus se manifesta, e ofertam dançando de alegria."},
+  {"t": "1:34:42", "tipo": "analogia", "titulo": "O insulfilme de Deus", "resumo": "Quem está dentro do carro insulfilmado vê quem está fora, mas quem está fora não vê dentro. Os hebreus viam os egípcios e os egípcios não viam Israel."}
+ ],
+ "aplicacoes": [
+  "Honrar o nível em que Deus colocou a pessoa ao ofertar, sem entregar abaixo dele.",
+  "Ofertar com alegria e como generoso, sabendo que já é abençoado.",
+  "Não normalizar o sobrenatural: parar, dedicar tempo a Deus e agradecer.",
+  "Convidar Deus para o meio da família, da empresa e do relacionamento, e não deixar no canto.",
+  "Querer a presença de Deus antes da promessa e voltar a ele quem caiu."
+ ],
+ "apelo": {"t": "1:52:04", "tipo": "retorno", "resumo": "Chama quem caiu e se afastou, e quer a presença de volta, a sair do lugar e ir à frente para orar. A igreja celebra quem vem chorando."},
+ "cuidados": [
+  {"t": "1:00:08", "tipo": "doutrina", "nota": "Diz que ofertar abaixo do nível em que Deus colocou a pessoa é um pedido de rebaixamento no mundo espiritual. É leitura dele, sem versículo que a diga."},
+  {"t": "1:18:44", "tipo": "original", "nota": "Afirma que nos textos originais o anjo vem com A maiúsculo e marca uma teofania. O hebraico não tem maiúsculas e a distinção vem do tradutor. Conferir."},
+  {"t": "1:36:05", "tipo": "fato", "nota": "Fala em aproximadamente 2 milhões de hebreus. É estimativa dele, e o número varia conforme a fonte."},
+  {"t": "1:42:42", "tipo": "doutrina", "nota": "Diz que os nomes de Deus como Jiré, Rafá e Nissi não foram ditos por Deus e vieram de quem viveu a experiência. É leitura dele e há quem conteste."},
+  {"t": "1:45:24", "tipo": "original", "nota": "Afirma que o hebraico de Eu sou o que sou não leva adjetivo e quer dizer eu sou tudo o que você precisar que eu seja. A segunda parte é leitura dele. A transcrição do hebraico na legenda é ilegível."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "A legenda não tem pontuação, traz nomes trocados e música misturada à fala, e a voz de um pastor convidado entra em vários trechos."}
+}
