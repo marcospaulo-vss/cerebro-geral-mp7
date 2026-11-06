@@ -19,7 +19,7 @@ atualizado: 2026-11-05
 | [Rute](08-rute.md) | GodsWord | 13:24 | 2.508 | Legenda automática do YouTube (en-orig) |
 | [1 Samuel](09-1-samuel.md) | CISK AudioWorks | 2:37:41 | 23.702 | Legenda automática do YouTube (en-orig) |
 | [2 Samuel](10-2-samuel.md) | CISK AudioWorks | 2:10:17 | 19.487 | Legenda automática do YouTube (en-orig) |
-| 1 Reis | CISK AudioWorks | 2:32:54 | na fila | |
+| [1 Reis](11-1-reis.md) | CISK AudioWorks | 2:32:54 | 22.963 | Legenda automática do YouTube (en-orig) |
 | 2 Reis | CISK AudioWorks | 2:26:41 | na fila | |
 | 1 Crônicas | CISK AudioWorks | 2:17:59 | na fila | |
 | 2 Crônicas | CISK AudioWorks | 2:47:11 | na fila | |

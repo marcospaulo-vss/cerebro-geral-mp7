@@ -690,7 +690,8 @@
   740,
   741,
   742,
-  743
+  743,
+  744
  ],
  "historico": [
   {
@@ -10295,6 +10296,20 @@
    "bytes_texto": 109118,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/10-2-samuel.md",
+   "commit": "57630395"
+  },
+  {
+   "id": 744,
+   "tag": "[BIB-0744]",
+   "titulo": "1 Reis — WEB",
+   "fim": "2026-11-05 21:31:23",
+   "segundos": 179.1,
+   "videos": 22,
+   "palavras": 22963,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 127705,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/11-1-reis.md",
    "commit": ""
   }
  ],
@@ -10627,13 +10642,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 743,
-  "tag": "[BIB-0743]",
-  "titulo": "2 Samuel — WEB",
+  "msg_id": 744,
+  "tag": "[BIB-0744]",
+  "titulo": "1 Reis — WEB",
   "modulo": "en/web",
   "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:24:55",
+  "inicio": "2026-11-05 21:28:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
