@@ -792,7 +792,8 @@
   192,
   193,
   194,
-  195
+  195,
+  196
  ],
  "historico": [
   {
@@ -11825,6 +11826,20 @@
    "bytes_texto": 3005,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/64-filemom.md",
+   "commit": "686a8860"
+  },
+  {
+   "id": 196,
+   "tag": "[BIB-0196]",
+   "titulo": "Hebreus — ARC",
+   "fim": "2026-11-05 23:36:52",
+   "segundos": 100.6,
+   "videos": 13,
+   "palavras": 6387,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 39986,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/65-hebreus.md",
    "commit": ""
   }
  ],
@@ -12172,13 +12187,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 195,
-  "tag": "[BIB-0195]",
-  "titulo": "Filemom — ARC",
+  "msg_id": 196,
+  "tag": "[BIB-0196]",
+  "titulo": "Hebreus — ARC",
   "modulo": "pt/arc",
-  "submodulo": "Bíblia em Audio",
+  "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:34:56",
+  "inicio": "2026-11-05 23:35:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
