@@ -785,7 +785,8 @@
   184,
   185,
   186,
-  187
+  187,
+  188
  ],
  "historico": [
   {
@@ -11720,6 +11721,20 @@
    "bytes_texto": 17718,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/56-efesios.md",
+   "commit": "437438a7"
+  },
+  {
+   "id": 188,
+   "tag": "[BIB-0188]",
+   "titulo": "Filipenses — ARC",
+   "fim": "2026-11-05 23:30:34",
+   "segundos": 31.8,
+   "videos": 4,
+   "palavras": 2109,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 13235,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/57-filipenses.md",
    "commit": ""
   }
  ],
@@ -12066,13 +12081,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 187,
-  "tag": "[BIB-0187]",
-  "titulo": "Efésios — ARC",
+  "msg_id": 188,
+  "tag": "[BIB-0188]",
+  "titulo": "Filipenses — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:29:03",
+  "inicio": "2026-11-05 23:30:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
