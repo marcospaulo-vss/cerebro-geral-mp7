@@ -822,7 +822,8 @@
   99,
   100,
   101,
-  102
+  102,
+  103
  ],
  "historico": [
   {
@@ -12275,6 +12276,20 @@
    "bytes_texto": 22619,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/37-amos.md",
+   "commit": "accd7841"
+  },
+  {
+   "id": 103,
+   "tag": "[BIB-0103]",
+   "titulo": "Obadias — ARA",
+   "fim": "2026-11-06 01:38:35",
+   "segundos": 4.1,
+   "videos": 1,
+   "palavras": 571,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 4009,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/ara/38-obadias.md",
    "commit": ""
   }
  ],
@@ -12635,13 +12650,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 102,
-  "tag": "[BIB-0102]",
-  "titulo": "Amós — ARA",
+  "msg_id": 103,
+  "tag": "[BIB-0103]",
+  "titulo": "Obadias — ARA",
   "modulo": "pt/ara",
   "submodulo": "Ponto com a Palavra",
   "size_mb": 0,
-  "inicio": "2026-11-06 01:37:14",
+  "inicio": "2026-11-06 01:38:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

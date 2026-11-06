@@ -39,7 +39,7 @@ atualizado: 2026-11-06
 | [Oseias](35-oseias.md) | Ponto com a Palavra | 36:49 | 4.667 | Legenda automática do YouTube (pt-orig) |
 | [Joel](36-joel.md) | Ponto com a Palavra | 14:00 | 1.781 | Legenda automática do YouTube (pt-orig) |
 | [Amós](37-amos.md) | Ponto com a Palavra | 28:46 | 3.768 | Legenda automática do YouTube (pt-orig) |
-| Obadias | Ponto com a Palavra | 04:27 | na fila | |
+| [Obadias](38-obadias.md) | Ponto com a Palavra | 04:27 | 571 | Legenda automática do YouTube (pt-orig) |
 | Jonas | Ponto com a Palavra | 09:21 | na fila | |
 | Miqueias | Ponto com a Palavra | 22:13 | na fila | |
 | Naum | Ponto com a Palavra | 09:14 | na fila | |
