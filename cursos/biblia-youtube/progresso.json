@@ -780,7 +780,8 @@
   177,
   178,
   179,
-  180
+  180,
+  183
  ],
  "historico": [
   {
@@ -11645,6 +11646,20 @@
    "bytes_texto": 132012,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/49-lucas.md",
+   "commit": "eb733f0d"
+  },
+  {
+   "id": 183,
+   "tag": "[BIB-0183]",
+   "titulo": "Romanos — ARC",
+   "fim": "2026-11-05 23:23:39",
+   "segundos": 144.7,
+   "videos": 16,
+   "palavras": 8968,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 54591,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/52-romanos.md",
    "commit": ""
   }
  ],
@@ -11953,7 +11968,10 @@
   "gIx36LGsq5w": true,
   "WDkA3_XfXvY": true,
   "BqK8XFJXUPQ": true,
-  "ktHemE5xyc0": true
+  "ktHemE5xyc0": true,
+  "J4Sy17Vf-BA": true,
+  "R3jF7TQFzkU": true,
+  "PFRdWxPNEm8": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
@@ -11988,13 +12006,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 180,
-  "tag": "[BIB-0180]",
-  "titulo": "Lucas — ARC",
+  "msg_id": 183,
+  "tag": "[BIB-0183]",
+  "titulo": "Romanos — ARC",
   "modulo": "pt/arc",
   "submodulo": "Bíblia JFA Offline",
   "size_mb": 0,
-  "inicio": "2026-11-05 23:10:55",
+  "inicio": "2026-11-05 23:21:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
