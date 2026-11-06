@@ -5,61 +5,229 @@
  "inicio_ensino": "00:00",
  "fim_ensino": "22:26",
  "fora_do_ensino": [
-  {"ini": "13:14", "fim": "14:36", "tipo": "louvor"},
-  {"ini": "22:26", "fim": "25:18", "tipo": "oracao"},
-  {"ini": "25:18", "fim": "26:25", "tipo": "testemunho-de-terceiro"}
+  {
+   "ini": "13:14",
+   "fim": "14:36",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "22:26",
+   "fim": "25:18",
+   "tipo": "oracao"
+  },
+  {
+   "ini": "25:18",
+   "fim": "25:18",
+   "tipo": "testemunho-de-terceiro"
+  }
  ],
- "texto_base": ["Isaías 14:12-14"],
+ "texto_base": [
+  "Isaías 14:12-14"
+ ],
  "tese": "O sonho de Lúcifer era ser semelhante ao Altíssimo, e Deus deu ao homem, feito à sua imagem e semelhança, o que negou ao diabo: por isso o diabo o odeia e a pessoa vale pelo que Deus fez nela.",
  "resumo": "A gravação pega a pregação já em andamento, com Tiago 4:6: Deus resiste ao soberbo, não porque ele errou, mas porque não reconhece o erro, e se Deus está contra, nada adianta. Daí ele vai a Isaías 14 e mostra o plano de Lúcifer: subir acima das estrelas de Deus e ser semelhante ao Altíssimo. Com Gênesis 1:26, diz que Deus deu ao homem o que negou a Lúcifer, e por isso o diabo o odeia. A pessoa não é erro nem acaso: tudo Deus fez com a palavra, mas o homem ele moldou do barro, e carrega as digitais de Deus. Termina com autoestima, padrão de beleza e o anúncio de Naamã.",
  "movimentos": [
-  {"t": "00:00", "titulo": "Deus resiste ao soberbo", "ideia": "Com Tiago 4:6, diz que o problema não é quem está contra a pessoa, mas Deus estar contra. Talvez o que trava a vida não seja o diabo, e sim Deus resistindo ao orgulho."},
-  {"t": "04:01", "titulo": "Por que Deus resiste", "ideia": "Deus não rejeita o soberbo por ter errado, mas porque ele não reconhece o erro. Faz um desvio sobre a blasfêmia contra o Espírito Santo como linha teológica."},
-  {"t": "07:55", "titulo": "A queda de Lúcifer", "ideia": "Lê Isaías 14 como a explicação de por que o diabo virou diabo e mostra o que ele dizia no coração."},
-  {"t": "09:12", "titulo": "O plano: ser semelhante ao Altíssimo", "ideia": "Lúcifer queria subir acima das estrelas de Deus e firmar o trono acima do trono dele. O sonho era a semelhança com o Altíssimo."},
-  {"t": "10:33", "titulo": "O que Deus deu ao homem", "ideia": "Com Gênesis 1:26, diz que Deus respondeu a Lúcifer que ele nunca foi, não é e jamais será, e deu ao homem a semelhança. Daí vem a raiva do diabo."},
-  {"t": "11:54", "titulo": "Imagem e semelhança", "ideia": "A pessoa não é erro nem obra de acaso, é espelho que reflete a imagem do Senhor. A igreja repete que é imagem e semelhança do Altíssimo."},
-  {"t": "14:36", "titulo": "As digitais de Deus", "ideia": "Tudo Deus criou com a palavra, mas o homem ele fez com as mãos. O homem é o único ser que carrega as digitais de Deus e ninguém é igual a ele."},
-  {"t": "17:13", "titulo": "Padrão de beleza e autoestima", "ideia": "Aplica a imagem de Deus à aparência: não foi Deus quem criou o padrão de beleza do mundo, e quem se ama ninguém segura."},
-  {"t": "22:26", "titulo": "Anúncio da próxima mensagem", "ideia": "Anuncia que vai pregar sobre Naamã na segunda seguinte e encerra com a bênção."}
+  {
+   "t": "00:00",
+   "titulo": "Deus resiste ao soberbo",
+   "ideia": "Com Tiago 4:6, diz que o problema não é quem está contra a pessoa, mas Deus estar contra. Talvez o que trava a vida não seja o diabo, e sim Deus resistindo ao orgulho."
+  },
+  {
+   "t": "04:01",
+   "titulo": "Por que Deus resiste",
+   "ideia": "Deus não rejeita o soberbo por ter errado, mas porque ele não reconhece o erro. Faz um desvio sobre a blasfêmia contra o Espírito Santo como linha teológica."
+  },
+  {
+   "t": "07:55",
+   "titulo": "A queda de Lúcifer",
+   "ideia": "Lê Isaías 14 como a explicação de por que o diabo virou diabo e mostra o que ele dizia no coração."
+  },
+  {
+   "t": "09:12",
+   "titulo": "O plano: ser semelhante ao Altíssimo",
+   "ideia": "Lúcifer queria subir acima das estrelas de Deus e firmar o trono acima do trono dele. O sonho era a semelhança com o Altíssimo."
+  },
+  {
+   "t": "10:33",
+   "titulo": "O que Deus deu ao homem",
+   "ideia": "Com Gênesis 1:26, diz que Deus respondeu a Lúcifer que ele nunca foi, não é e jamais será, e deu ao homem a semelhança. Daí vem a raiva do diabo."
+  },
+  {
+   "t": "11:54",
+   "titulo": "Imagem e semelhança",
+   "ideia": "A pessoa não é erro nem obra de acaso, é espelho que reflete a imagem do Senhor. A igreja repete que é imagem e semelhança do Altíssimo."
+  },
+  {
+   "t": "14:36",
+   "titulo": "As digitais de Deus",
+   "ideia": "Tudo Deus criou com a palavra, mas o homem ele fez com as mãos. O homem é o único ser que carrega as digitais de Deus e ninguém é igual a ele."
+  },
+  {
+   "t": "17:13",
+   "titulo": "Padrão de beleza e autoestima",
+   "ideia": "Aplica a imagem de Deus à aparência: não foi Deus quem criou o padrão de beleza do mundo, e quem se ama ninguém segura."
+  },
+  {
+   "t": "22:26",
+   "titulo": "Anúncio da próxima mensagem",
+   "ideia": "Anuncia que vai pregar sobre Naamã na segunda seguinte e encerra com a bênção."
+  }
  ],
- "temas": ["identidade-e-escolha", "orgulho-e-humildade", "batalha-espiritual", "mente-e-coracao"],
+ "temas": [
+  "identidade-e-escolha",
+  "orgulho-e-humildade",
+  "batalha-espiritual",
+  "mente-e-coracao"
+ ],
  "situacoes": [
-  {"id": "orgulho", "t": "02:40", "nota": "Faça uma análise: pode ser que Deus esteja resistindo pela altivez, arrogância e orgulho."},
-  {"id": "sem-valor", "t": "11:54", "nota": "Você não é erro, nem obra de um acaso: é imagem e semelhança do Altíssimo."},
-  {"id": "comparacao", "t": "17:13", "nota": "Pare de querer se encaixar num padrão de beleza que não foi Deus que criou."}
+  {
+   "id": "orgulho",
+   "t": "02:40",
+   "nota": "Faça uma análise: pode ser que Deus esteja resistindo pela altivez, arrogância e orgulho."
+  },
+  {
+   "id": "sem-valor",
+   "t": "11:54",
+   "nota": "Você não é erro, nem obra de um acaso: é imagem e semelhança do Altíssimo."
+  },
+  {
+   "id": "comparacao",
+   "t": "17:13",
+   "nota": "Pare de querer se encaixar num padrão de beleza que não foi Deus que criou."
+  }
  ],
- "personagens": ["Lúcifer"],
+ "personagens": [
+  "Lúcifer"
+ ],
  "passagens": [
-  {"ref": "João 3:16", "t": "00:00", "uso": "O amor que deu a maior oferta, o filho unigênito, a vida eterna."},
-  {"ref": "Tiago 4:6", "t": "00:00", "uso": "Deus resiste aos soberbos e dá graça aos humildes."},
-  {"ref": "Isaías 14:12-14", "t": "07:55", "uso": "Texto-base: a queda de Lúcifer e o plano de ser semelhante ao Altíssimo."},
-  {"ref": "Gênesis 1:26", "t": "10:33", "uso": "Deus faz o homem à sua imagem, conforme a sua semelhança."},
-  {"ref": "Gênesis 1:3-11", "t": "14:36", "uso": "Tudo que Deus criou, criou dizendo: 'e disse Deus'."},
-  {"ref": "2 Reis 5", "t": "22:26", "uso": "Anuncia o capítulo de Naamã como tema da segunda seguinte."}
+  {
+   "ref": "João 3:16",
+   "t": "00:00",
+   "uso": "O amor que deu a maior oferta, o filho unigênito, a vida eterna."
+  },
+  {
+   "ref": "Tiago 4:6",
+   "t": "00:00",
+   "uso": "Deus resiste aos soberbos e dá graça aos humildes."
+  },
+  {
+   "ref": "Isaías 14:12-14",
+   "t": "07:55",
+   "uso": "Texto-base: a queda de Lúcifer e o plano de ser semelhante ao Altíssimo."
+  },
+  {
+   "ref": "Gênesis 1:26",
+   "t": "10:33",
+   "uso": "Deus faz o homem à sua imagem, conforme a sua semelhança."
+  },
+  {
+   "ref": "Gênesis 1:3-11",
+   "t": "14:36",
+   "uso": "Tudo que Deus criou, criou dizendo: 'e disse Deus'."
+  },
+  {
+   "ref": "2 Reis 5",
+   "t": "22:26",
+   "uso": "Anuncia o capítulo de Naamã como tema da segunda seguinte."
+  }
  ],
  "achados": [
-  {"t": "02:40", "ref": "Tiago 4:6", "observacao": "Ele pergunta o que é Deus resistir e lembra que outras versões dizem que Deus rejeita ou abate o soberbo.", "conclusao": "Resistir é Deus contra. Talvez não seja o diabo que está parando a pessoa, e sim Deus resistindo pela altivez e pelo orgulho."},
-  {"t": "04:01", "ref": "Tiago 4:6", "observacao": "Deus não rejeita o soberbo porque falhou, já que todo mundo erra.", "conclusao": "Deus rejeita o soberbo porque ele não consegue reconhecer que está errado."},
-  {"t": "09:12", "ref": "Isaías 14:13-14", "observacao": "No coração, o querubim ungido diz 'subirei' acima das estrelas de Deus e 'serei semelhante ao Altíssimo'.", "conclusao": "Esse é o plano que fez Lúcifer virar Satanás: firmar o trono acima do trono de Deus."},
-  {"t": "10:33", "ref": "Gênesis 1:26", "observacao": "O sonho de Lúcifer era a semelhança com o Altíssimo, e Gênesis 1:26 diz que Deus faz o homem conforme a sua semelhança.", "conclusao": "O que Deus não deu a Lúcifer, deu ao homem, e é por isso que o diabo tem raiva da pessoa."},
-  {"t": "14:36", "ref": "Gênesis 1:3-11", "observacao": "Cada passo da criação vem com 'e disse Deus', mas na hora de fazer o homem Deus desceu no barro.", "conclusao": "O homem é o único ser do universo que carrega as digitais de Deus."}
+  {
+   "t": "02:40",
+   "ref": "Tiago 4:6",
+   "observacao": "Ele pergunta o que é Deus resistir e lembra que outras versões dizem que Deus rejeita ou abate o soberbo.",
+   "conclusao": "Resistir é Deus contra. Talvez não seja o diabo que está parando a pessoa, e sim Deus resistindo pela altivez e pelo orgulho."
+  },
+  {
+   "t": "04:01",
+   "ref": "Tiago 4:6",
+   "observacao": "Deus não rejeita o soberbo porque falhou, já que todo mundo erra.",
+   "conclusao": "Deus rejeita o soberbo porque ele não consegue reconhecer que está errado."
+  },
+  {
+   "t": "09:12",
+   "ref": "Isaías 14:13-14",
+   "observacao": "No coração, o querubim ungido diz 'subirei' acima das estrelas de Deus e 'serei semelhante ao Altíssimo'.",
+   "conclusao": "Esse é o plano que fez Lúcifer virar Satanás: firmar o trono acima do trono de Deus."
+  },
+  {
+   "t": "10:33",
+   "ref": "Gênesis 1:26",
+   "observacao": "O sonho de Lúcifer era a semelhança com o Altíssimo, e Gênesis 1:26 diz que Deus faz o homem conforme a sua semelhança.",
+   "conclusao": "O que Deus não deu a Lúcifer, deu ao homem, e é por isso que o diabo tem raiva da pessoa."
+  },
+  {
+   "t": "14:36",
+   "ref": "Gênesis 1:3-11",
+   "observacao": "Cada passo da criação vem com 'e disse Deus', mas na hora de fazer o homem Deus desceu no barro.",
+   "conclusao": "O homem é o único ser do universo que carrega as digitais de Deus."
+  }
  ],
  "frases": [
-  {"t": "00:00", "texto": "Por isso que eu falo, não importa quem tá contra você, o problema é se Deus estiver contra você.", "destaque": false},
-  {"t": "01:22", "texto": "Se Deus estiver a favor desse homem, ninguém para esse cara.", "destaque": false},
-  {"t": "04:01", "texto": "Deus rejeita o soberbo porque o soberbo não consegue reconhecer que tá errado.", "destaque": false},
-  {"t": "10:33", "texto": "Você nunca foi, não é e jamais será.", "destaque": false},
-  {"t": "10:33", "texto": "A maior raiva do diabo é que toda vez que ele olha para você, ele vê aquilo que ele queria ter.", "destaque": false},
-  {"t": "10:33", "texto": "Deus te deu o que o diabo mais queria ter.", "destaque": true},
-  {"t": "11:54", "texto": "Eu não sou erro. Eu não sou obra de um acaso. Eu não sou fruto de uma relação de uma noite. Eu sou a imagem semelhança do Altíssimo.", "destaque": false},
-  {"t": "15:53", "texto": "O homem é o único ser do universo que carrega as digitais de Deus.", "destaque": true},
-  {"t": "15:53", "texto": "Isso não é mensagem de autoajuda. Isso é mensagem de ajuda do alto.", "destaque": false},
-  {"t": "17:13", "texto": "Para de querer se encaixar num padrão de beleza que não foi Deus que criou.", "destaque": false}
+  {
+   "t": "00:00",
+   "texto": "Por isso que eu falo, não importa quem tá contra você, o problema é se Deus estiver contra você.",
+   "destaque": false
+  },
+  {
+   "t": "01:22",
+   "texto": "Se Deus estiver a favor desse homem, ninguém para esse cara.",
+   "destaque": false
+  },
+  {
+   "t": "04:01",
+   "texto": "Deus rejeita o soberbo porque o soberbo não consegue reconhecer que tá errado.",
+   "destaque": false
+  },
+  {
+   "t": "10:33",
+   "texto": "Você nunca foi, não é e jamais será.",
+   "destaque": false
+  },
+  {
+   "t": "10:33",
+   "texto": "A maior raiva do diabo é que toda vez que ele olha para você, ele vê aquilo que ele queria ter.",
+   "destaque": false
+  },
+  {
+   "t": "10:33",
+   "texto": "Deus te deu o que o diabo mais queria ter.",
+   "destaque": true
+  },
+  {
+   "t": "11:54",
+   "texto": "Eu não sou erro. Eu não sou obra de um acaso. Eu não sou fruto de uma relação de uma noite. Eu sou a imagem semelhança do Altíssimo.",
+   "destaque": false
+  },
+  {
+   "t": "15:53",
+   "texto": "O homem é o único ser do universo que carrega as digitais de Deus.",
+   "destaque": true
+  },
+  {
+   "t": "15:53",
+   "texto": "Isso não é mensagem de autoajuda. Isso é mensagem de ajuda do alto.",
+   "destaque": false
+  },
+  {
+   "t": "17:13",
+   "texto": "Para de querer se encaixar num padrão de beleza que não foi Deus que criou.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "15:53", "tipo": "analogia", "titulo": "Mais de 8 bilhões e nenhum igual", "resumo": "Cita o IBGE, que aponta mais de 8 bilhões de habitantes, e diz que não existe outro igual a ele. Pode haver quem se pareça, mas cada um é único."},
-  {"t": "19:52", "tipo": "ilustracao", "titulo": "A mulher linda que se acha feia", "resumo": "Uma mulher bonita que se convence de que é feia busca uma cirurgia atrás da outra e nunca se sente bonita. Já quem se ama e tem autoestima ninguém segura."}
+  {
+   "t": "15:53",
+   "tipo": "analogia",
+   "titulo": "Mais de 8 bilhões e nenhum igual",
+   "resumo": "Cita o IBGE, que aponta mais de 8 bilhões de habitantes, e diz que não existe outro igual a ele. Pode haver quem se pareça, mas cada um é único."
+  },
+  {
+   "t": "19:52",
+   "tipo": "ilustracao",
+   "titulo": "A mulher linda que se acha feia",
+   "resumo": "Uma mulher bonita que se convence de que é feia busca uma cirurgia atrás da outra e nunca se sente bonita. Já quem se ama e tem autoestima ninguém segura."
+  }
  ],
  "aplicacoes": [
   "Examinar se o orgulho está fazendo Deus resistir e reconhecer os próprios erros.",
@@ -67,11 +235,30 @@
   "Parar de querer se encaixar num padrão de beleza que o mundo criou.",
   "Lembrar que a pessoa é única e carrega as digitais de Deus."
  ],
- "apelo": {"t": "22:26", "tipo": "convite", "resumo": "Convida a voltar na segunda seguinte para a mensagem sobre Naamã e encerra com a bênção sacerdotal."},
+ "apelo": {
+  "t": "22:26",
+  "tipo": "convite",
+  "resumo": "Convida a voltar na segunda seguinte para a mensagem sobre Naamã e encerra com a bênção sacerdotal."
+ },
  "cuidados": [
-  {"t": "07:55", "tipo": "doutrina", "nota": "Lê Isaías 14:12-14 como a queda de Satanás, referindo-se a Lúcifer. Ele mesmo diz que há quem afirme que o nome não existe nos textos originais."},
-  {"t": "09:12", "tipo": "original", "nota": "Diz que El Shadai no original é 'aquele que amamenta', além de todo-poderoso. Conferir antes de citar."},
-  {"t": "05:20", "tipo": "doutrina", "nota": "Apresenta a blasfêmia contra o Espírito Santo como não reconhecer os erros e a cruz. Ele mesmo diz que é uma linha teológica."}
+  {
+   "t": "07:55",
+   "tipo": "doutrina",
+   "nota": "Lê Isaías 14:12-14 como a queda de Satanás, referindo-se a Lúcifer. Ele mesmo diz que há quem afirme que o nome não existe nos textos originais."
+  },
+  {
+   "t": "09:12",
+   "tipo": "original",
+   "nota": "Diz que El Shadai no original é 'aquele que amamenta', além de todo-poderoso. Conferir antes de citar."
+  },
+  {
+   "t": "05:20",
+   "tipo": "doutrina",
+   "nota": "Apresenta a blasfêmia contra o Espírito Santo como não reconhecer os erros e a cruz. Ele mesmo diz que é uma linha teológica."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "A gravação começa no meio da pregação, com muita interação e brincadeiras com a plateia e a equipe; há canto entre 13:14 e 14:36 e, a partir de 25:18, fala de outra pessoa."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "A gravação começa no meio da pregação, com muita interação e brincadeiras com a plateia e a equipe; há canto entre 13:14 e 14:36 e, a partir de 25:18, fala de outra pessoa."
+ }
 }

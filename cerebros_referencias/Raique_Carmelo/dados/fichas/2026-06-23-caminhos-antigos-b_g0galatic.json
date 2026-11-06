@@ -5,73 +5,296 @@
  "inicio_ensino": "00:00",
  "fim_ensino": "33:37",
  "fora_do_ensino": [
-  {"ini": "17:18", "fim": "21:18", "tipo": "louvor"},
-  {"ini": "33:37", "fim": "42:13", "tipo": "louvor"},
-  {"ini": "42:13", "fim": "45:15", "tipo": "aviso"}
+  {
+   "ini": "17:18",
+   "fim": "21:18",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "33:37",
+   "fim": "42:13",
+   "tipo": "louvor"
+  },
+  {
+   "ini": "42:13",
+   "fim": "44:51",
+   "tipo": "aviso"
+  }
  ],
- "texto_base": ["Atos 13:21-22"],
+ "texto_base": [
+  "Atos 13:21-22"
+ ],
  "tese": "Deus não espera a necessidade chegar para prover: já buscou e preparou tudo antes, e escolheu cada pessoa antes de ela nascer. Quem pode estragar isso é a arrogância da própria pessoa.",
  "resumo": "Ele abre com a TV de tubo e o celular antigo: o que foi bênção numa estação pode virar limitação em outra. Lê Atos 13 e 1 Samuel 13 para mostrar que Saul tinha tudo para dar certo e se perdeu pela arrogância, e que a única pessoa capaz de estragar o que Deus preparou é a própria pessoa. Depois mostra que Saul continuou no trono cerca de 38 anos depois de rejeitado, e que Deus já tinha buscado Davi. Com isso conclui que Deus não espera a necessidade, e usa a criação para mostrar o pasto antes do boi. Fecha na conta que indica que Davi nem tinha nascido: Deus escolhe antes de a pessoa nascer.",
  "movimentos": [
-  {"t": "00:00", "titulo": "A TV de tubo", "ideia": "Usa a TV de tubo e o celular antigo para dizer que o que foi bênção por uma estação pode se tornar limitação para outra."},
-  {"t": "02:47", "titulo": "Saul reinou 40 anos", "ideia": "Lê Atos 13:21: Saul reinou 40 anos, mas foi rejeitado por Deus por causa da arrogância, da soberba e da altivez."},
-  {"t": "05:28", "titulo": "Saul tinha tudo para dar certo", "ideia": "Em 1 Samuel 13:13 Samuel diz que, com obediência, Deus confirmaria o reino para sempre. A arrogância impede reconhecer o erro, e Deus resiste ao soberbo."},
-  {"t": "08:07", "titulo": "Só uma pessoa pode estragar tudo", "ideia": "A única pessoa que pode estragar o que Deus tem na vida de alguém é ela mesma. Lê Isaías 43:13 como pergunta e não como afirmação."},
-  {"t": "10:45", "titulo": "Rejeitado e ainda no trono", "ideia": "Em 1 Samuel 13:14 e Atos 13:22, Saul tinha a posição de rei, mas o céu já o havia rejeitado: autoritarismo sem autoridade."},
-  {"t": "13:22", "titulo": "Deus já tinha buscado", "ideia": "O texto não diz que Deus vai buscar, e sim que já buscou. Deus não espera a necessidade chegar para prover, e o Cordeiro já estava preparado antes da fundação do mundo."},
-  {"t": "21:18", "titulo": "A criação e o sustento", "ideia": "Deus poderia ter criado tudo em um dia, mas usou um processo em que cada dia sustenta o seguinte. Criou o pasto antes do boi e deixou Adão por último."},
-  {"t": "25:30", "titulo": "A conta que ninguém esperava", "ideia": "Saul ficou no trono no mínimo 38 anos depois de rejeitado, e Davi só começou a reinar aos 30. Então Davi nem tinha nascido quando Deus já o havia achado."},
-  {"t": "29:35", "titulo": "Escolhido antes de nascer", "ideia": "Deus não esperou a pessoa nascer para escolhê-la. Aplica a quem cresceu sem pai ou com espírito de orfandade e se sente fruto de uma noite."}
+  {
+   "t": "00:00",
+   "titulo": "A TV de tubo",
+   "ideia": "Usa a TV de tubo e o celular antigo para dizer que o que foi bênção por uma estação pode se tornar limitação para outra."
+  },
+  {
+   "t": "02:47",
+   "titulo": "Saul reinou 40 anos",
+   "ideia": "Lê Atos 13:21: Saul reinou 40 anos, mas foi rejeitado por Deus por causa da arrogância, da soberba e da altivez."
+  },
+  {
+   "t": "05:28",
+   "titulo": "Saul tinha tudo para dar certo",
+   "ideia": "Em 1 Samuel 13:13 Samuel diz que, com obediência, Deus confirmaria o reino para sempre. A arrogância impede reconhecer o erro, e Deus resiste ao soberbo."
+  },
+  {
+   "t": "08:07",
+   "titulo": "Só uma pessoa pode estragar tudo",
+   "ideia": "A única pessoa que pode estragar o que Deus tem na vida de alguém é ela mesma. Lê Isaías 43:13 como pergunta e não como afirmação."
+  },
+  {
+   "t": "10:45",
+   "titulo": "Rejeitado e ainda no trono",
+   "ideia": "Em 1 Samuel 13:14 e Atos 13:22, Saul tinha a posição de rei, mas o céu já o havia rejeitado: autoritarismo sem autoridade."
+  },
+  {
+   "t": "13:22",
+   "titulo": "Deus já tinha buscado",
+   "ideia": "O texto não diz que Deus vai buscar, e sim que já buscou. Deus não espera a necessidade chegar para prover, e o Cordeiro já estava preparado antes da fundação do mundo."
+  },
+  {
+   "t": "21:18",
+   "titulo": "A criação e o sustento",
+   "ideia": "Deus poderia ter criado tudo em um dia, mas usou um processo em que cada dia sustenta o seguinte. Criou o pasto antes do boi e deixou Adão por último."
+  },
+  {
+   "t": "25:30",
+   "titulo": "A conta que ninguém esperava",
+   "ideia": "Saul ficou no trono no mínimo 38 anos depois de rejeitado, e Davi só começou a reinar aos 30. Então Davi nem tinha nascido quando Deus já o havia achado."
+  },
+  {
+   "t": "29:35",
+   "titulo": "Escolhido antes de nascer",
+   "ideia": "Deus não esperou a pessoa nascer para escolhê-la. Aplica a quem cresceu sem pai ou com espírito de orfandade e se sente fruto de uma noite."
+  }
  ],
- "temas": ["provisao-e-abundancia", "identidade-e-escolha", "orgulho-e-humildade", "responsabilidade-e-carater", "tempos-estacoes-ciclos"],
+ "temas": [
+  "provisao-e-abundancia",
+  "identidade-e-escolha",
+  "orgulho-e-humildade",
+  "responsabilidade-e-carater",
+  "tempos-estacoes-ciclos"
+ ],
  "situacoes": [
-  {"id": "sem-valor", "t": "29:35", "nota": "Quem cresceu sem figura paterna e acha que é fruto de uma noite sempre esteve nos planos de Deus."},
-  {"id": "sem-recursos", "t": "14:39", "nota": "Deus não espera a necessidade chegar para prover: antes dela, a provisão já está preparada."},
-  {"id": "esperando", "t": "15:57", "nota": "Talvez ainda não tenha chegado, mas já está tudo preparado."},
-  {"id": "orgulho", "t": "06:47", "nota": "Quem não reconhece o próprio erro é resistido por Deus, e o orgulho faz viver um nível abaixo do que ele quer."},
-  {"id": "fim-de-ciclo", "t": "01:25", "nota": "O que foi bênção por uma estação pode se tornar limitação para outra."},
-  {"id": "bom-momento", "t": "08:07", "nota": "Quem tem tudo para dar certo só precisa não estragar tudo."}
+  {
+   "id": "sem-valor",
+   "t": "29:35",
+   "nota": "Quem cresceu sem figura paterna e acha que é fruto de uma noite sempre esteve nos planos de Deus."
+  },
+  {
+   "id": "sem-recursos",
+   "t": "14:39",
+   "nota": "Deus não espera a necessidade chegar para prover: antes dela, a provisão já está preparada."
+  },
+  {
+   "id": "esperando",
+   "t": "15:57",
+   "nota": "Talvez ainda não tenha chegado, mas já está tudo preparado."
+  },
+  {
+   "id": "orgulho",
+   "t": "06:47",
+   "nota": "Quem não reconhece o próprio erro é resistido por Deus, e o orgulho faz viver um nível abaixo do que ele quer."
+  },
+  {
+   "id": "fim-de-ciclo",
+   "t": "01:25",
+   "nota": "O que foi bênção por uma estação pode se tornar limitação para outra."
+  },
+  {
+   "id": "bom-momento",
+   "t": "08:07",
+   "nota": "Quem tem tudo para dar certo só precisa não estragar tudo."
+  }
  ],
- "personagens": ["Saul", "Samuel", "Davi", "Adão", "Paulo"],
+ "personagens": [
+  "Saul",
+  "Samuel",
+  "Davi",
+  "Adão",
+  "Paulo"
+ ],
  "passagens": [
-  {"ref": "Atos 13:21", "t": "02:47", "uso": "Saul reinou 40 anos em Israel."},
-  {"ref": "1 Samuel 13:13", "t": "04:07", "uso": "Com obediência, Deus confirmaria o reino de Saul para sempre."},
-  {"ref": "Tiago 4:6", "t": "06:47", "uso": "Deus resiste ao soberbo."},
-  {"ref": "Isaías 43:13", "t": "09:25", "uso": "Lido como pergunta: agindo eu, quem o impedirá?"},
-  {"ref": "1 Samuel 13:14", "t": "10:45", "uso": "Já tem buscado o Senhor um homem segundo o seu coração."},
-  {"ref": "Atos 13:22", "t": "12:04", "uso": "Achei Davi, homem conforme o meu coração."},
-  {"ref": "Apocalipse 13:8", "t": "15:57", "uso": "O Cordeiro estava preparado antes da fundação do mundo."},
-  {"ref": "Gênesis 1", "t": "21:18", "uso": "Cada dia da criação sustenta o dia seguinte."},
-  {"ref": "2 Samuel 5:4", "t": "26:55", "uso": "Davi tinha 30 anos quando começou a reinar."},
-  {"ref": "Josué 3:5", "t": "42:13", "uso": "Santificai-vos, porque amanhã o Senhor fará maravilhas."}
+  {
+   "ref": "Atos 13:21",
+   "t": "02:47",
+   "uso": "Saul reinou 40 anos em Israel."
+  },
+  {
+   "ref": "1 Samuel 13:13",
+   "t": "04:07",
+   "uso": "Com obediência, Deus confirmaria o reino de Saul para sempre."
+  },
+  {
+   "ref": "Tiago 4:6",
+   "t": "06:47",
+   "uso": "Deus resiste ao soberbo."
+  },
+  {
+   "ref": "Isaías 43:13",
+   "t": "09:25",
+   "uso": "Lido como pergunta: agindo eu, quem o impedirá?"
+  },
+  {
+   "ref": "1 Samuel 13:14",
+   "t": "10:45",
+   "uso": "Já tem buscado o Senhor um homem segundo o seu coração."
+  },
+  {
+   "ref": "Atos 13:22",
+   "t": "12:04",
+   "uso": "Achei Davi, homem conforme o meu coração."
+  },
+  {
+   "ref": "Apocalipse 13:8",
+   "t": "15:57",
+   "uso": "O Cordeiro estava preparado antes da fundação do mundo."
+  },
+  {
+   "ref": "Gênesis 1",
+   "t": "21:18",
+   "uso": "Cada dia da criação sustenta o dia seguinte."
+  },
+  {
+   "ref": "2 Samuel 5:4",
+   "t": "26:55",
+   "uso": "Davi tinha 30 anos quando começou a reinar."
+  },
+  {
+   "ref": "Josué 3:5",
+   "t": "42:13",
+   "uso": "Santificai-vos, porque amanhã o Senhor fará maravilhas."
+  }
  ],
  "achados": [
-  {"t": "05:28", "ref": "1 Samuel 13:13", "observacao": "Samuel diz que, com obediência, o Senhor teria confirmado o reino de Saul para sempre.", "conclusao": "Saul tinha tudo para dar certo, e o problema dele não foi a fraqueza, foi a arrogância."},
-  {"t": "09:25", "ref": "Isaías 43:13", "observacao": "O versículo termina com uma pergunta, quem o impedirá, e não com a afirmação de que ninguém impedirá.", "conclusao": "Existe uma pessoa que pode impedir o agir de Deus na sua vida, e é a própria pessoa."},
-  {"t": "12:04", "ref": "Atos 13:21", "observacao": "Saul reinou 40 anos, mas foi rejeitado depois de um ano de reinado, então ficou no trono por mais uns 38 anos.", "conclusao": "Ele tinha cara de rei e usava a coroa, mas o céu já o havia rejeitado: tinha autoritarismo e não tinha mais autoridade."},
-  {"t": "13:22", "ref": "1 Samuel 13:14", "observacao": "O texto diz que Deus já tem buscado um homem segundo o seu coração, e não que vai buscar.", "conclusao": "Deus não esperou o trono vagar nem a necessidade chegar: a provisão já estava pronta."},
-  {"t": "15:57", "ref": "Apocalipse 13:8", "observacao": "O Cordeiro já havia sido sacrificado antes da fundação do mundo, antes de Adão pecar.", "conclusao": "Deus não espera a necessidade para depois preparar o plano: ele sempre se antecipa."},
-  {"t": "21:18", "ref": "Gênesis 1", "observacao": "Deus poderia ter feito tudo em um dia e fez em sete. Criou o pasto antes do boi, e Adão só no sexto dia.", "conclusao": "O que Deus faz em um dia sustenta o que faz no outro, e tudo que criou antes de Adão já era o sustento dele."},
-  {"t": "26:55", "ref": "2 Samuel 5:4", "observacao": "Davi tinha 30 anos quando começou a reinar. Pela conta dele, Davi ainda não tinha nascido quando Saul foi rejeitado.", "conclusao": "Deus achou Davi antes de ele ser gerado no ventre da mãe: não esperou a pessoa nascer para escolher."}
+  {
+   "t": "05:28",
+   "ref": "1 Samuel 13:13",
+   "observacao": "Samuel diz que, com obediência, o Senhor teria confirmado o reino de Saul para sempre.",
+   "conclusao": "Saul tinha tudo para dar certo, e o problema dele não foi a fraqueza, foi a arrogância."
+  },
+  {
+   "t": "09:25",
+   "ref": "Isaías 43:13",
+   "observacao": "O versículo termina com uma pergunta, quem o impedirá, e não com a afirmação de que ninguém impedirá.",
+   "conclusao": "Existe uma pessoa que pode impedir o agir de Deus na sua vida, e é a própria pessoa."
+  },
+  {
+   "t": "12:04",
+   "ref": "Atos 13:21",
+   "observacao": "Saul reinou 40 anos, mas foi rejeitado depois de um ano de reinado, então ficou no trono por mais uns 38 anos.",
+   "conclusao": "Ele tinha cara de rei e usava a coroa, mas o céu já o havia rejeitado: tinha autoritarismo e não tinha mais autoridade."
+  },
+  {
+   "t": "13:22",
+   "ref": "1 Samuel 13:14",
+   "observacao": "O texto diz que Deus já tem buscado um homem segundo o seu coração, e não que vai buscar.",
+   "conclusao": "Deus não esperou o trono vagar nem a necessidade chegar: a provisão já estava pronta."
+  },
+  {
+   "t": "15:57",
+   "ref": "Apocalipse 13:8",
+   "observacao": "O Cordeiro já havia sido sacrificado antes da fundação do mundo, antes de Adão pecar.",
+   "conclusao": "Deus não espera a necessidade para depois preparar o plano: ele sempre se antecipa."
+  },
+  {
+   "t": "21:18",
+   "ref": "Gênesis 1",
+   "observacao": "Deus poderia ter feito tudo em um dia e fez em sete. Criou o pasto antes do boi, e Adão só no sexto dia.",
+   "conclusao": "O que Deus faz em um dia sustenta o que faz no outro, e tudo que criou antes de Adão já era o sustento dele."
+  },
+  {
+   "t": "26:55",
+   "ref": "2 Samuel 5:4",
+   "observacao": "Davi tinha 30 anos quando começou a reinar. Pela conta dele, Davi ainda não tinha nascido quando Saul foi rejeitado.",
+   "conclusao": "Deus achou Davi antes de ele ser gerado no ventre da mãe: não esperou a pessoa nascer para escolher."
+  }
  ],
  "frases": [
-  {"t": "01:25", "texto": "Então, o que foi bênção por uma estação pode se tornar uma limitação para outra.", "destaque": true},
-  {"t": "06:47", "texto": "A única coisa que faz uma pessoa ficar com a cara do diabo é o orgulho.", "destaque": true},
-  {"t": "08:07", "texto": "A arrogância, o orgulho sempre vai fazer você viver um nível abaixo do que Deus quer.", "destaque": false},
-  {"t": "08:07", "texto": "Só tem uma pessoa que pode estragar tudo na sua vida.", "destaque": false},
-  {"t": "09:25", "texto": "Se tudo der errado no teu futuro, assuma a responsabilidade, porque você é a única pessoa que pode estragar tudo na sua vida.", "destaque": false},
-  {"t": "09:25", "texto": "Não é uma afirmação, é uma pergunta.", "destaque": false},
-  {"t": "12:04", "texto": "Ele tinha autoritarismo, não tinha mais autoridade.", "destaque": false},
-  {"t": "14:39", "texto": "Porque Deus não espera a necessidade de chegar para prover.", "destaque": false},
-  {"t": "15:57", "texto": "Deus não vai preparar. Já está tudo preparado.", "destaque": true},
-  {"t": "29:35", "texto": "Deus não esperou você nascer para depois te escolher.", "destaque": false},
-  {"t": "29:35", "texto": "Deus não te escolheu porque você nasceu. Você só nasceu porque Deus te escolheu.", "destaque": true},
-  {"t": "32:18", "texto": "A escolha de Deus antecede o nascimento.", "destaque": false},
-  {"t": "42:13", "texto": "Eu fui escolhido por Deus e você foi escolhido por Deus.", "destaque": false}
+  {
+   "t": "01:25",
+   "texto": "Então, o que foi bênção por uma estação pode se tornar uma limitação para outra.",
+   "destaque": true
+  },
+  {
+   "t": "06:47",
+   "texto": "A única coisa que faz uma pessoa ficar com a cara do diabo é o orgulho.",
+   "destaque": true
+  },
+  {
+   "t": "08:07",
+   "texto": "A arrogância, o orgulho sempre vai fazer você viver um nível abaixo do que Deus quer.",
+   "destaque": false
+  },
+  {
+   "t": "08:07",
+   "texto": "Só tem uma pessoa que pode estragar tudo na sua vida.",
+   "destaque": false
+  },
+  {
+   "t": "09:25",
+   "texto": "Se tudo der errado no teu futuro, assuma a responsabilidade, porque você é a única pessoa que pode estragar tudo na sua vida.",
+   "destaque": false
+  },
+  {
+   "t": "09:25",
+   "texto": "Não é uma afirmação, é uma pergunta.",
+   "destaque": false
+  },
+  {
+   "t": "12:04",
+   "texto": "Ele tinha autoritarismo, não tinha mais autoridade.",
+   "destaque": false
+  },
+  {
+   "t": "14:39",
+   "texto": "Porque Deus não espera a necessidade de chegar para prover.",
+   "destaque": false
+  },
+  {
+   "t": "15:57",
+   "texto": "Deus não vai preparar. Já está tudo preparado.",
+   "destaque": true
+  },
+  {
+   "t": "29:35",
+   "texto": "Deus não esperou você nascer para depois te escolher.",
+   "destaque": false
+  },
+  {
+   "t": "29:35",
+   "texto": "Deus não te escolheu porque você nasceu. Você só nasceu porque Deus te escolheu.",
+   "destaque": true
+  },
+  {
+   "t": "32:18",
+   "texto": "A escolha de Deus antecede o nascimento.",
+   "destaque": false
+  },
+  {
+   "t": "42:13",
+   "texto": "Eu fui escolhido por Deus e você foi escolhido por Deus.",
+   "destaque": false
+  }
  ],
  "historias": [
-  {"t": "00:00", "tipo": "analogia", "titulo": "A TV de tubo", "resumo": "Imagina alguém com uma TV de tubo de 29 polegadas que funciona e foi útil por anos. Se ela se prende àquela TV, não se abre para o que é melhor."},
-  {"t": "30:55", "tipo": "analogia", "titulo": "Cem milhões de concorrentes", "resumo": "Para quem não crê na Bíblia, argumenta com a ciência: entre 100 e 300 milhões de espermatozoides, só um fecunda. Conclui que Deus apontou cada pessoa entre milhões."}
+  {
+   "t": "00:00",
+   "tipo": "analogia",
+   "titulo": "A TV de tubo",
+   "resumo": "Imagina alguém com uma TV de tubo de 29 polegadas que funciona e foi útil por anos. Se ela se prende àquela TV, não se abre para o que é melhor."
+  },
+  {
+   "t": "30:55",
+   "tipo": "analogia",
+   "titulo": "Cem milhões de concorrentes",
+   "resumo": "Para quem não crê na Bíblia, argumenta com a ciência: entre 100 e 300 milhões de espermatozoides, só um fecunda. Conclui que Deus apontou cada pessoa entre milhões."
+  }
  ],
  "aplicacoes": [
   "Assumir a responsabilidade pelo próprio futuro em vez de culpar os outros.",
@@ -80,11 +303,30 @@
   "Viver como alguém escolhido por Deus antes de nascer e não como fruto do acaso.",
   "Convidar amigos e familiares para o culto da semana seguinte."
  ],
- "apelo": {"t": "42:13", "tipo": "convite", "resumo": "Anuncia uma semana de consagração e jejum com a equipe de louvor, pede que convidem familiares e pessoas em necessidade e chama os visitantes a ficar para um momento. Encerra com bênção."},
+ "apelo": {
+  "t": "42:13",
+  "tipo": "convite",
+  "resumo": "Anuncia uma semana de consagração e jejum com a equipe de louvor, pede que convidem familiares e pessoas em necessidade e chama os visitantes a ficar para um momento. Encerra com bênção."
+ },
  "cuidados": [
-  {"t": "09:25", "tipo": "doutrina", "nota": "Lê Isaías 43:13 como pergunta cuja resposta seria a própria pessoa. A maioria das traduções lê como afirmação de que ninguém impede Deus. É leitura dele."},
-  {"t": "26:55", "tipo": "fato", "nota": "A conta de que Davi ainda não tinha nascido quando Saul foi rejeitado depende de ler 1 Samuel 13:1 como um ano de reinado e Atos 13:21 como 40 anos. É conta dele."},
-  {"t": "30:55", "tipo": "fato", "nota": "Usa a faixa de 100 a 300 milhões de espermatozoides como argumento de que Deus escolheu a pessoa. O argumento é dele, a Bíblia não faz essa conta."}
+  {
+   "t": "09:25",
+   "tipo": "doutrina",
+   "nota": "Lê Isaías 43:13 como pergunta cuja resposta seria a própria pessoa. A maioria das traduções lê como afirmação de que ninguém impede Deus. É leitura dele."
+  },
+  {
+   "t": "26:55",
+   "tipo": "fato",
+   "nota": "A conta de que Davi ainda não tinha nascido quando Saul foi rejeitado depende de ler 1 Samuel 13:1 como um ano de reinado e Atos 13:21 como 40 anos. É conta dele."
+  },
+  {
+   "t": "30:55",
+   "tipo": "fato",
+   "nota": "Usa a faixa de 100 a 300 milhões de espermatozoides como argumento de que Deus escolheu a pessoa. O argumento é dele, a Bíblia não faz essa conta."
+  }
  ],
- "qualidade": {"legenda": "media", "obs": "A tradução para o inglês repete cada frase entre marcas de troca de voz de 15:57 a 29:35, e há trechos cantados misturados à fala."}
+ "qualidade": {
+  "legenda": "media",
+  "obs": "A tradução para o inglês repete cada frase entre marcas de troca de voz de 15:57 a 29:35, e há trechos cantados misturados à fala."
+ }
 }

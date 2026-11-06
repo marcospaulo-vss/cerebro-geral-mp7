@@ -1,0 +1,79 @@
+{
+ "video_id": "iDYXjEHeYrA",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "35:40",
+ "fora_do_ensino": [],
+ "texto_base": ["Lucas 5:1-11"],
+ "tese": "Deus escolhe por soberania e não pelo que a pessoa tem a oferecer, e quem submete a própria habilidade à palavra dele vê o barco vazio dar lugar a uma pesca que se divide com outros.",
+ "resumo": "Ele lê Lucas 5 e para na primeira pergunta: por que Jesus entrou no barco de Pedro, se havia outro? Daí tira a soberania da escolha de Deus, que não depende de falta de opção nem do que a pessoa tem a oferecer. O barco de Pedro estava vazio, e foi bom, porque cheio não teria espaço para Jesus. Jesus pega o barco emprestado, como pegou o ventre, o jumentinho, a casa e o túmulo, mas a pessoa ele compra com sangue. Pedro diz 'sob a tua palavra' e submete habilidade e experiência. Vêm as redes cheias, o barco quase afundando e o pedido de ajuda: o que Deus dá é para compartilhar. Termina com Pedro deixando barco, redes e peixes para seguir Jesus.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Lucas 5 e os dois barcos", "ideia": "Lê Lucas 5:1-3: a multidão, o mar da Galileia, dois barcos na praia e Jesus entrando no de Simão, que é Pedro."},
+  {"t": "03:59", "titulo": "Jesus escolheu o barco de Pedro", "ideia": "Havia outra opção, e Jesus escolheu aquele. Deus não escolhe por falta de opção, e não foi a pessoa que escolheu ser crente."},
+  {"t": "05:17", "titulo": "Escolha soberana e incontestável", "ideia": "Não tem como explicar por que Deus escolheu um e não outro. A escolha é soberana, e ninguém pode contestá-la."},
+  {"t": "07:52", "titulo": "O barco estava vazio", "ideia": "Os pescadores lavavam as redes porque não pescaram nada. Jesus escolheu um barco sem peixe, que não tinha nada a oferecer, e isso ensina a valorizar quem fica ao lado em dia sem sol."},
+  {"t": "11:50", "titulo": "Que bom que estava vazio", "ideia": "Se estivesse cheio, não haveria espaço para Jesus. Há um propósito até por trás das frustrações, e a fraqueza é palco para a glória de Deus."},
+  {"t": "15:45", "titulo": "O barco emprestado e a cruz", "ideia": "Jesus pegou o barco emprestado, como o ventre, o jumentinho, a casa da ceia e o túmulo. A pessoa ele não pegou emprestada: comprou com sangue."},
+  {"t": "21:08", "titulo": "Sob a tua palavra", "ideia": "Pedro, acostumado a viver sobre o barco e o mar, diz que age sob a palavra. Submeter-se é pôr a habilidade e o que se acha abaixo da palavra de Deus."},
+  {"t": "26:24", "titulo": "As redes cheias", "ideia": "O Pedro que nada pescou agora tem as redes cheias. Ele diz que há momentos em que Deus esconde os peixes, e que o que Deus fará será grande demais para carregar sozinho."},
+  {"t": "30:20", "titulo": "O barco quase afunda", "ideia": "Pedro precisa pedir ajuda, e os dois barcos quase afundam. Há bênçãos que Deus dá para serem compartilhadas."},
+  {"t": "32:57", "titulo": "Pedro deixa tudo", "ideia": "De volta à praia, Pedro abandona o barco, as redes e os peixes, que eram a empresa, o recurso e o faturamento, para viver com Jesus."}
+ ],
+ "temas": ["identidade-e-escolha", "obediencia-e-entrega", "carater-de-deus", "provisao-e-abundancia", "cruz-e-salvacao"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "10:34", "nota": "Deus não escolhe pelo que a pessoa pode dar, e viu a pessoa quando ninguém conseguia enxergá-la."},
+  {"id": "comparacao", "t": "06:34", "nota": "Não há explicação para por que Deus escolheu um e não outro: a escolha é dele, e ele escolhe quem quer."},
+  {"id": "sem-resultado", "t": "13:08", "nota": "Deus tem propósito por trás das frustrações, e a pesca que deu errado pode ter guardado espaço para Jesus."},
+  {"id": "decisao", "t": "25:04", "nota": "Apoiar o futuro no que Deus está falando, e não no que a pessoa acha."},
+  {"id": "amizades", "t": "10:34", "nota": "Cuidado com quem só aparece em dias de sol, e valorize quem fica quando não há nada a oferecer."}
+ ],
+ "personagens": ["Pedro", "Jesus"],
+ "passagens": [
+  {"ref": "Lucas 5:1-11", "t": "00:00", "uso": "Texto-base: a pesca maravilhosa e o chamado de Pedro."},
+  {"ref": "João 15:16", "t": "03:59", "uso": "Não fostes vós que escolhestes a mim, mas eu escolhi a vós."},
+  {"ref": "Lucas 5:5", "t": "07:52", "uso": "Pedro diz que trabalharam a noite toda e nada apanharam."},
+  {"ref": "Lucas 5:4", "t": "21:08", "uso": "Jesus manda lançar as redes ao largo e Pedro responde sob a palavra."}
+ ],
+ "achados": [
+  {"t": "03:59", "ref": "Lucas 5:2-3", "observacao": "Havia dois barcos junto à praia, e Jesus entrou no de Simão.", "conclusao": "Foi Jesus quem escolheu o barco de Pedro, que não era a única opção. Deus não escolhe por falta de opção."},
+  {"t": "09:10", "ref": "Lucas 5:5", "observacao": "Pedro diz que trabalharam a noite toda e nada apanharam: o barco em que Jesus entrou estava vazio.", "conclusao": "Deus não escolheu a pessoa pelo que ela poderia oferecer. O barco de Pedro não tinha nada para dar."},
+  {"t": "11:50", "ref": "Lucas 5:3", "observacao": "O barco em que Jesus entrou não tinha peixe.", "conclusao": "Se estivesse cheio, não teria espaço para Jesus. Às vezes Deus usa a frustração para se revelar."},
+  {"t": "15:45", "ref": "Lucas 5:3", "observacao": "Jesus não comprou o barco de Pedro, pegou emprestado, e ele fez o mesmo com o ventre de Maria, o jumentinho, a casa da ceia e o túmulo.", "conclusao": "Não comprou barco, casa nem túmulo, mas comprou a pessoa, com preço de sangue, para habitar com ela."},
+  {"t": "21:08", "ref": "Lucas 5:5", "observacao": "Pedro vivia sobre o barco e o mar, e responde que lançará a rede sob a palavra.", "conclusao": "Submeter-se é pôr a habilidade, a experiência e o que se acha abaixo da palavra de Deus."},
+  {"t": "30:20", "ref": "Lucas 5:7", "observacao": "Eram tantos peixes que o barco quase foi a pique, e Pedro pediu ajuda ao outro barco.", "conclusao": "Há coisas que Deus proporciona para a pessoa não viver sozinha, e sim compartilhar."},
+  {"t": "32:57", "ref": "Lucas 5:11", "observacao": "Pedro volta à praia com o barco cheio e abandona o barco, as redes e os peixes.", "conclusao": "Barco era a empresa, rede era o recurso e peixe era o resultado. Se vale a pena largar tudo por um dia com Jesus, vale mais para viver com ele para sempre."}
+ ],
+ "frases": [
+  {"t": "03:59", "texto": "Deus não te escolheu por falta de opção.", "destaque": true},
+  {"t": "03:59", "texto": "Não foi você que escolheu ser crente. Foi Deus que te escolheu.", "destaque": true},
+  {"t": "05:17", "texto": "Deus escolhe quem quer, quando quer e o senhor sabe porquê quer.", "destaque": false},
+  {"t": "10:34", "texto": "Cuidado com as pessoas que só aparecem na sua vida em dias de sol.", "destaque": false},
+  {"t": "10:34", "texto": "Deus quer te ensinar a valorizar as pessoas que estão ao seu lado quando você não tem nada a oferecer.", "destaque": false},
+  {"t": "10:34", "texto": "Porque Deus te viu quando ninguém conseguia te enxergar.", "destaque": false},
+  {"t": "13:08", "texto": "Que bom que o barco de Pedro naquele dia tava vazio, porque se ele tivesse cheio não teria espaço para Jesus nele.", "destaque": true},
+  {"t": "13:08", "texto": "Se tudo tivesse acontecido como você sempre desejou, talvez você não estaria dentro de uma igreja hoje.", "destaque": false},
+  {"t": "13:08", "texto": "Às vezes Deus usa a minha frustração pra se revelar.", "destaque": false},
+  {"t": "13:08", "texto": "A tua fraqueza é o palco perfeito para manifestação da glória de Deus.", "destaque": false},
+  {"t": "15:45", "texto": "Jesus não comprou o barco de Pedro. Ele pegou emprestado.", "destaque": false},
+  {"t": "23:47", "texto": "Deus está liberando palavras e eles não estão se submetendo.", "destaque": true},
+  {"t": "25:04", "texto": "Hoje eu declaro que nasce em você uma habilidade para apoiar o seu futuro naquilo que Deus está falando e não naquilo que você acha.", "destaque": false},
+  {"t": "27:42", "texto": "Mas e se eu te falar que tem momentos que Deus esconde os peixes.", "destaque": false},
+  {"t": "30:20", "texto": "Tem coisas que Deus te proporciona que não é para você viver sozinho. É para você compartilhar.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:22", "tipo": "testemunho", "titulo": "O choro diante do mar da Galileia", "resumo": "Numa viagem a Israel, hospedado em frente ao mar da Galileia, chorou de madrugada imaginando Pedro andando sobre as águas e Jesus acalmando a tempestade."},
+  {"t": "06:34", "tipo": "testemunho", "titulo": "A inveja de quem canta", "resumo": "Confessa que já quis cantar como outros e perguntou a Deus por que escolheu um e não ele. Usa isso para mostrar que a escolha não tem explicação."}
+ ],
+ "aplicacoes": [
+  "Submeter a própria habilidade e o que se acha à palavra que Deus dá.",
+  "Valorizar quem fica ao lado quando não se tem nada a oferecer.",
+  "Ver o barco vazio e a frustração como lugar onde Jesus pode entrar, sem se envergonhar da fraqueza.",
+  "Compartilhar o que Deus der, em vez de tentar carregar tudo sozinho."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "03:59", "tipo": "doutrina", "nota": "Diz que não foi a pessoa que escolheu ser crente e que a escolha de Deus é soberana e incontestável. É leitura sobre eleição que outras tradições cristãs contestam. O texto que ele usa é João 15:16."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canto, interações com a equipe e a plateia entram no meio da fala, com trechos sem pontuação e algumas falas em eco."}
+}
