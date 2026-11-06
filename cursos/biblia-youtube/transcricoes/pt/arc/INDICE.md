@@ -21,7 +21,7 @@ atualizado: 2026-11-05
 | [2 Samuel](10-2-samuel.md) | A Biblia Completa | 2:12:41 | 18.735 | Legenda automática do YouTube (pt-orig) |
 | [1 Reis](11-1-reis.md) | A Biblia Completa | 2:34:34 | 22.233 | Legenda automática do YouTube (pt-orig) |
 | [2 Reis](12-2-reis.md) | A Biblia Completa | 2:26:48 | 20.846 | Legenda automática do YouTube (pt-orig) |
-| 1 Crônicas | A Biblia Completa | 2:27:10 | na fila | |
+| [1 Crônicas](13-1-cronicas.md) | A Biblia Completa | 2:27:10 | 18.935 | Legenda automática do YouTube (pt-orig) |
 | 2 Crônicas | A Biblia Completa | 2:46:16 | na fila | |
 | Esdras | A Biblia Completa | 49:47 | na fila | |
 | Neemias | A Biblia Completa | 1:11:52 | na fila | |

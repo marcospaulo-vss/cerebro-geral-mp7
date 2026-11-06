@@ -755,7 +755,8 @@
   147,
   148,
   149,
-  150
+  150,
+  151
  ],
  "historico": [
   {
@@ -11270,6 +11271,20 @@
    "bytes_texto": 117147,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/12-2-reis.md",
+   "commit": "90808383"
+  },
+  {
+   "id": 151,
+   "tag": "[BIB-0151]",
+   "titulo": "1 Crônicas — ARC",
+   "fim": "2026-11-05 22:27:49",
+   "segundos": 4.6,
+   "videos": 1,
+   "palavras": 18935,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "bytes_texto": 109028,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/pt/arc/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -11605,13 +11620,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 150,
-  "tag": "[BIB-0150]",
-  "titulo": "2 Reis — ARC",
+  "msg_id": 151,
+  "tag": "[BIB-0151]",
+  "titulo": "1 Crônicas — ARC",
   "modulo": "pt/arc",
   "submodulo": "A Biblia Completa",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:27:29",
+  "inicio": "2026-11-05 22:27:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
