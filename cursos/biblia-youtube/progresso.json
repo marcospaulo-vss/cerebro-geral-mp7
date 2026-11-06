@@ -739,7 +739,8 @@
   792,
   793,
   794,
-  795
+  795,
+  796
  ],
  "historico": [
   {
@@ -11030,6 +11031,20 @@
    "bytes_texto": 14094,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/69-1-joao.md",
+   "commit": "a13a8b3e"
+  },
+  {
+   "id": 796,
+   "tag": "[BIB-0796]",
+   "titulo": "2 João — WEB",
+   "fim": "2026-11-05 22:23:34",
+   "segundos": 5.2,
+   "videos": 1,
+   "palavras": 298,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 2221,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/70-2-joao.md",
    "commit": ""
   }
  ],
@@ -11365,13 +11380,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 795,
-  "tag": "[BIB-0795]",
-  "titulo": "1 João — WEB",
+  "msg_id": 796,
+  "tag": "[BIB-0796]",
+  "titulo": "2 João — WEB",
   "modulo": "en/web",
   "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 22:22:41",
+  "inicio": "2026-11-05 22:23:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
