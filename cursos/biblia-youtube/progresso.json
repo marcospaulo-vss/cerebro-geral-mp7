@@ -692,7 +692,8 @@
   742,
   743,
   744,
-  745
+  745,
+  746
  ],
  "historico": [
   {
@@ -10325,6 +10326,20 @@
    "bytes_texto": 123962,
    "bytes_audio": 0,
    "arquivo": "cursos/biblia-youtube/transcricoes/en/web/12-2-reis.md",
+   "commit": "2d13285d"
+  },
+  {
+   "id": 746,
+   "tag": "[BIB-0746]",
+   "titulo": "1 Crônicas — WEB",
+   "fim": "2026-11-05 21:38:55",
+   "segundos": 231.3,
+   "videos": 29,
+   "palavras": 19139,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "bytes_texto": 113955,
+   "bytes_audio": 0,
+   "arquivo": "cursos/biblia-youtube/transcricoes/en/web/13-1-cronicas.md",
    "commit": ""
   }
  ],
@@ -10657,13 +10672,13 @@
  ],
  "pid": 56847,
  "em_andamento": {
-  "msg_id": 745,
-  "tag": "[BIB-0745]",
-  "titulo": "2 Reis — WEB",
+  "msg_id": 746,
+  "tag": "[BIB-0746]",
+  "titulo": "1 Crônicas — WEB",
   "modulo": "en/web",
   "submodulo": "CISK AudioWorks",
   "size_mb": 0,
-  "inicio": "2026-11-05 21:31:35",
+  "inicio": "2026-11-05 21:35:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
