@@ -1,5 +1,5 @@
-"""Faltam 2 dias do PB (07/11) pelo 2976: "seu acesso ao grupo está pendente" para quem está fora do grupo, VIP (Campanha esperada MQL) e GERAL (o resto), menos quem pediu para sair (n8n). Quem está no grupo (No grupo = Sim) não recebe.
-Pedido do Marcos Paulo em 07/11. Antes do envio: refaz a lista, confere se os templates seguem aprovados como Utilidade e respeita o arquivo PARAR na pasta. Dados dos leads ficam fora do git.
+"""Faltam 2 dias do PB (07/11) pelo 2976: "seu acesso ao grupo está pendente" para todos os inscritos, inclusive quem já está no grupo (decisão do Marcos Paulo, 07/11 18h25), VIP (Campanha esperada MQL) e GERAL (o resto), menos quem pediu para sair (n8n).
+Quem já está numa lista_<pub>*.json da pasta não recebe de novo. Antes do envio: refaz a lista, confere se os templates seguem aprovados como Utilidade e respeita o arquivo PARAR na pasta. Dados dos leads ficam fora do git.
 Uso: python3 -I envia-ct-f2.py --contar | --teste | --envio <pasta fora do git>"""
 import json, os, re, subprocess, sys, time, urllib.request
 IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
@@ -48,7 +48,7 @@ def lista():
         if g(x, 'No grupo') == 'Sim': dentro.add(t)
     out = {'vip': {}, 'geral': {}}
     for t, m in mql.items():
-        if t not in sair and t not in dentro: out['vip' if m else 'geral'][t] = nomes[t]
+        if t not in sair: out['vip' if m else 'geral'][t] = nomes[t]
     return out, {'linhas': len(linhas), 'sem_telefone_valido': sem, 'unicos': len(mql), 'no_grupo': len(dentro), 'pediram_sair': len(set(mql) & sair), 'vip': len(out['vip']), 'geral': len(out['geral'])}
 def conferir():
     d = None
@@ -84,7 +84,14 @@ elif modo == '--envio':
     tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False), flush=True)
     for pub in pubs:
         if not ok[pub]: print('NÃO ENVIADO', pub, 'template fora de Utilidade aprovada:', st, flush=True); continue
-        sel = dict(tels[pub]); sel[TESTE] = 'Marcos'
-        json.dump(sel, open(f'{pasta}/lista_{pub}.json', 'w'), ensure_ascii=False)
+        ja = set()
+        for f in os.listdir(pasta):
+            if f.startswith(f'lista_{pub}') and f.endswith('.json'): ja |= set(json.load(open(f'{pasta}/{f}')))
+        sel = {t: x for t, x in tels[pub].items() if t not in ja}
+        if TESTE not in ja: sel[TESTE] = 'Marcos'
+        k = 1
+        while os.path.exists(f'{pasta}/lista_{pub}{"" if k == 1 else "_" + str(k)}.json'): k += 1
+        json.dump(sel, open(f'{pasta}/lista_{pub}{"" if k == 1 else "_" + str(k)}.json', 'w'), ensure_ascii=False)
+        if not sel: print(pub, 'nada novo para enviar', flush=True); continue
         print(pub, len(sel), flush=True)
         enviar(pub, sel, f'pb-2026-11-ct-f2-{pub}')
