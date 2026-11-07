@@ -1,0 +1,90 @@
+"""Faltam 2 dias do PB (07/11) pelo 2976: "seu acesso ao grupo está pendente" para quem está fora do grupo, VIP (Campanha esperada MQL) e GERAL (o resto), menos quem pediu para sair (n8n). Quem está no grupo (No grupo = Sim) não recebe.
+Pedido do Marcos Paulo em 07/11. Antes do envio: refaz a lista, confere se os templates seguem aprovados como Utilidade e respeita o arquivo PARAR na pasta. Dados dos leads ficam fora do git.
+Uso: python3 -I envia-ct-f2.py --contar | --teste | --envio <pasta fora do git>"""
+import json, os, re, subprocess, sys, time, urllib.request
+IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
+IB = IB if IB.startswith('http') else 'https://' + IB
+NK = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip()
+FROM = open(os.path.expanduser('~/.config/infobip/remetente_2976')).read().strip()
+TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
+IMG = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/pb_cont_2_ig.jpg'
+LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
+PONTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py'))
+H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
+TPL = {'vip': 'pb_2026_11_ct_f2_vip_c', 'geral': 'pb_2026_11_ct_f2_geral_c'}
+def norm(t):
+    t = re.sub(r'\D', '', str(t or '')).lstrip('0')
+    if len(t) in (10, 11): t = '55' + t
+    if len(t) == 12 and t.startswith('55') and t[4] in '6789': t = t[:4] + '9' + t[4:]
+    return t if (len(t) == 13 and t.startswith('55') and t[4] == '9') else None
+def primeiro(nome):
+    p = (nome or '').strip().split(' ')[0].capitalize()
+    return p if p.isalpha() and len(p) > 1 else 'Participante'
+def ler(intervalo):
+    for i in range(5):
+        r = subprocess.run(['python3', '-I', PONTE, 'ler', LEADS, intervalo], capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip(): return json.loads(r.stdout)['r']
+        time.sleep(10)
+    raise RuntimeError('não li a planilha de leads: ' + intervalo)
+def lista():
+    sair, cur = set(), ''
+    while True:
+        d = json.load(urllib.request.urlopen(urllib.request.Request('https://n8n.grupoparticipa.app.br/api/v1/data-tables/WBKD4nFRvMeFJ1dC/rows?limit=250' + (f'&cursor={cur}' if cur else ''), headers={'X-N8N-API-KEY': NK}), timeout=60))
+        sair |= {norm(r.get('telefone')) for r in d['data']}; cur = d.get('nextCursor')
+        if not cur: break
+    cab = ler('Leads!A1:AT1')[0]; ix = {n: i for i, n in reversed(list(enumerate(cab)))}
+    linhas = []
+    for a in range(2, 30000, 5000):
+        b = [x for x in ler(f'Leads!A{a}:AT{a + 4999}') if any(x)]
+        linhas += b
+        if not b: break
+    g = lambda x, n: x[ix[n]] if ix[n] < len(x) else ''
+    mql, nomes, dentro, sem = {}, {}, set(), 0
+    for x in linhas:
+        t = norm(g(x, 'Telefone normalizado') or g(x, 'Telefone'))
+        if not t: sem += 1; continue
+        nomes.setdefault(t, primeiro(g(x, 'Nome')))
+        mql[t] = mql.get(t, False) or g(x, 'Campanha esperada') == 'MQL'
+        if g(x, 'No grupo') == 'Sim': dentro.add(t)
+    out = {'vip': {}, 'geral': {}}
+    for t, m in mql.items():
+        if t not in sair and t not in dentro: out['vip' if m else 'geral'][t] = nomes[t]
+    return out, {'linhas': len(linhas), 'sem_telefone_valido': sem, 'unicos': len(mql), 'no_grupo': len(dentro), 'pediram_sair': len(set(mql) & sair), 'vip': len(out['vip']), 'geral': len(out['geral'])}
+def conferir():
+    d = None
+    for i in range(6):
+        try: d = json.load(urllib.request.urlopen(urllib.request.Request(f'{IB}/whatsapp/2/senders/{FROM}/templates', headers=H), timeout=120)); break
+        except Exception: time.sleep(10)
+    st = {t['name']: (t['status'], t['category']) for t in d['templates']} if d else {}
+    return {p: st.get(n) == ('APPROVED', 'UTILITY') for p, n in TPL.items()}, {n: st.get(n) for n in TPL.values()}
+def enviar(pub, tels, bulk):
+    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
+    ok, rej = 0, {}
+    for i in range(0, len(msgs), 500):
+        req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 500]}).encode(), method='POST', headers=H)
+        try: d = json.load(urllib.request.urlopen(req, timeout=120))
+        except Exception as e: print('PAROU no bloco', i // 500 + 1, 'de', len(msgs), 'mensagens:', e, flush=True); break
+        for m in d.get('messages', []):
+            if m['status']['groupName'] == 'PENDING': ok += 1
+            else: rej[m['status']['name']] = rej.get(m['status']['name'], 0) + 1
+        time.sleep(1)
+    print(time.strftime('%H:%M:%S'), f'{bulk}: {ok} aceitos, rejeitados {rej}', flush=True)
+    return ok, rej
+modo = sys.argv[1]
+if modo == '--contar':
+    tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False)); print(conferir())
+elif modo == '--teste':
+    ok, st = conferir(); print(st)
+    for pub in TPL:
+        if ok[pub]: enviar(pub, {TESTE: 'Marcos'}, f'teste-pb-2026-11-ct-f2-{pub}-pendente')
+elif modo == '--envio':
+    pasta, pubs = sys.argv[2], sys.argv[3:] or list(TPL); os.makedirs(pasta, exist_ok=True)
+    if os.path.exists(f'{pasta}/PARAR'): print('PARADO pelo arquivo PARAR', flush=True); sys.exit()
+    ok, st = conferir()
+    tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False), flush=True)
+    for pub in pubs:
+        if not ok[pub]: print('NÃO ENVIADO', pub, 'template fora de Utilidade aprovada:', st, flush=True); continue
+        sel = dict(tels[pub]); sel[TESTE] = 'Marcos'
+        json.dump(sel, open(f'{pasta}/lista_{pub}.json', 'w'), ensure_ascii=False)
+        print(pub, len(sel), flush=True)
+        enviar(pub, sel, f'pb-2026-11-ct-f2-{pub}')
