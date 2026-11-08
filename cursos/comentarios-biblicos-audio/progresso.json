@@ -224,7 +224,8 @@
   "ibAfRFwOd3Y",
   "aSYOz4KlIxY",
   "CZStXCuZEdw",
-  "8jRjnH_wIB0"
+  "8jRjnH_wIB0",
+  "YWt-f5_5aHY"
  ],
  "historico": [
   {
@@ -2667,6 +2668,17 @@
    "palavras": 526,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/145-salmo-145-comentario-biblico-de-matthew-henry.md",
+   "commit": "95c5cf0e"
+  },
+  {
+   "id": "YWt-f5_5aHY",
+   "tag": "#MHSL146",
+   "titulo": "Salmo 146 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:16:08",
+   "segundos": 7.9,
+   "palavras": 375,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/146-salmo-146-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2823,13 +2835,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "8jRjnH_wIB0",
-  "tag": "#MHSL145",
-  "titulo": "Salmo 145 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "YWt-f5_5aHY",
+  "tag": "#MHSL146",
+  "titulo": "Salmo 146 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.2,
-  "inicio": "2026-11-08 17:15:45",
+  "size_mb": 5.6,
+  "inicio": "2026-11-08 17:16:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
