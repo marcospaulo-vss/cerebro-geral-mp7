@@ -182,7 +182,8 @@
   "3POIEpSH5vg",
   "8EKDp1q4Msw",
   "zsTQwjlXa9g",
-  "WP1kaKj5HCU"
+  "WP1kaKj5HCU",
+  "Pe3qRjqFWDc"
  ],
  "historico": [
   {
@@ -2163,6 +2164,17 @@
    "palavras": 689,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/103-salmo-103-comentario-biblico-de-matthew-henry.md",
+   "commit": "bc36137b"
+  },
+  {
+   "id": "Pe3qRjqFWDc",
+   "tag": "#MHSL104",
+   "titulo": "Salmo 104 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:05:50",
+   "segundos": 8.2,
+   "palavras": 590,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/104-salmo-104-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2319,13 +2331,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "WP1kaKj5HCU",
-  "tag": "#MHSL103",
-  "titulo": "Salmo 103 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "Pe3qRjqFWDc",
+  "tag": "#MHSL104",
+  "titulo": "Salmo 104 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 11.0,
-  "inicio": "2026-11-08 17:05:27",
+  "size_mb": 8.4,
+  "inicio": "2026-11-08 17:05:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
