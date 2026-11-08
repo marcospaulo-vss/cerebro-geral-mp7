@@ -94,7 +94,7 @@ atualizado: 2026-11-08
 | 83 | [Salmo 83 - Comentário Bíblico de Matthew Henry](083-salmo-83-comentario-biblico-de-matthew-henry.md) | 03:19 | 376 | Legenda automática do YouTube (pt-orig) |
 | 84 | [Salmo 84 - Comentário Bíblico de Matthew Henry](084-salmo-84-comentario-biblico-de-matthew-henry.md) | 04:14 | 521 | Legenda automática do YouTube (pt-orig) |
 | 85 | [Salmo 85 - Comentário Bíblico de Matthew Henry](085-salmo-85-comentario-biblico-de-matthew-henry.md) | 03:23 | 384 | Legenda automática do YouTube (pt-orig) |
-| 86 | Salmo 86 - Comentário Bíblico de Matthew Henry | 03:10 | na fila | |
+| 86 | [Salmo 86 - Comentário Bíblico de Matthew Henry](086-salmo-86-comentario-biblico-de-matthew-henry.md) | 03:10 | 363 | Legenda automática do YouTube (pt-orig) |
 | 87 | Salmo 87 - Comentário Bíblico de Matthew Henry | 02:16 | na fila | |
 | 88 | Salmo 88 - Comentário Bíblico de Matthew Henry | 03:44 | na fila | |
 | 89 | Salmo 89 - Comentário Bíblico de Matthew Henry | 07:49 | na fila | |

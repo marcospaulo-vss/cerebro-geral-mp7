@@ -164,7 +164,8 @@
   "yi8hBq69CyA",
   "_A0B8rjNvIE",
   "3YXk9Cy2vBg",
-  "sKA0vC7Gjnk"
+  "sKA0vC7Gjnk",
+  "VchB9JaSJIc"
  ],
  "historico": [
   {
@@ -1947,6 +1948,17 @@
    "palavras": 384,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/085-salmo-85-comentario-biblico-de-matthew-henry.md",
+   "commit": "681c2ad7"
+  },
+  {
+   "id": "VchB9JaSJIc",
+   "tag": "#MHSL086",
+   "titulo": "Salmo 86 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:01:26",
+   "segundos": 7.7,
+   "palavras": 363,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/086-salmo-86-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2103,13 +2115,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "sKA0vC7Gjnk",
-  "tag": "#MHSL085",
-  "titulo": "Salmo 85 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "VchB9JaSJIc",
+  "tag": "#MHSL086",
+  "titulo": "Salmo 86 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.2,
-  "inicio": "2026-11-08 17:01:03",
+  "size_mb": 5.8,
+  "inicio": "2026-11-08 17:01:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
