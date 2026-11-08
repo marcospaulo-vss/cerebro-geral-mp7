@@ -118,7 +118,8 @@
   "0FE4fYX_bWE",
   "Mn865pBZIxo",
   "7HcbRs5XSz8",
-  "7PU2AFn5Hhg"
+  "7PU2AFn5Hhg",
+  "J1oG8Zi_2K4"
  ],
  "historico": [
   {
@@ -1395,6 +1396,17 @@
    "palavras": 597,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/039-salmo-39-comentario-biblico-de-matthew-henry.md",
+   "commit": "c32ab0af"
+  },
+  {
+   "id": "J1oG8Zi_2K4",
+   "tag": "#MHSL040",
+   "titulo": "Salmo 40 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:50:03",
+   "segundos": 8.1,
+   "palavras": 632,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/040-salmo-40-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1551,13 +1563,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "7PU2AFn5Hhg",
-  "tag": "#MHSL039",
-  "titulo": "Salmo 39 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "J1oG8Zi_2K4",
+  "tag": "#MHSL040",
+  "titulo": "Salmo 40 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.9,
-  "inicio": "2026-11-08 16:49:40",
+  "size_mb": 9.2,
+  "inicio": "2026-11-08 16:49:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
