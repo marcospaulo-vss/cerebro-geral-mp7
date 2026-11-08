@@ -161,7 +161,8 @@
   "MzZA5hauYPg",
   "YQWbixUcngo",
   "d9uUBykgqxY",
-  "yi8hBq69CyA"
+  "yi8hBq69CyA",
+  "_A0B8rjNvIE"
  ],
  "historico": [
   {
@@ -1911,6 +1912,17 @@
    "palavras": 262,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/082-salmo-82-comentario-biblico-de-matthew-henry.md",
+   "commit": "90f142c3"
+  },
+  {
+   "id": "_A0B8rjNvIE",
+   "tag": "#MHSL083",
+   "titulo": "Salmo 83 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:00:42",
+   "segundos": 8.3,
+   "palavras": 376,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/083-salmo-83-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2067,13 +2079,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "yi8hBq69CyA",
-  "tag": "#MHSL082",
-  "titulo": "Salmo 82 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "_A0B8rjNvIE",
+  "tag": "#MHSL083",
+  "titulo": "Salmo 83 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.2,
-  "inicio": "2026-11-08 17:00:19",
+  "size_mb": 6.1,
+  "inicio": "2026-11-08 17:00:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
