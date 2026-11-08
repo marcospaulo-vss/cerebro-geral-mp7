@@ -15,7 +15,8 @@
   "BBxhpNO3HlE",
   "d-9ku6rslko",
   "LS3mpQLFqE8",
-  "2yGvZVU3s7s"
+  "2yGvZVU3s7s",
+  "nYq6hOdm7HM"
  ],
  "historico": [
   {
@@ -159,6 +160,17 @@
    "palavras": 2625,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/013-o-jardim-do-eden-gn-2-8-15-matthew-henry-1662-1714.md",
+   "commit": "a1e249e9"
+  },
+  {
+   "id": "nYq6hOdm7HM",
+   "tag": "#MHGN014",
+   "titulo": "A Árvore do Conhecimento é Proibida (Gn 2.16,17) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:05:04",
+   "segundos": 8.4,
+   "palavras": 1078,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/014-a-arvore-do-conhecimento-e-proibida-gn-2-16-17-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -167,13 +179,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "2yGvZVU3s7s",
-  "tag": "#MHGN013",
-  "titulo": "O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714)",
+  "msg_id": "nYq6hOdm7HM",
+  "tag": "#MHGN014",
+  "titulo": "A Árvore do Conhecimento é Proibida (Gn 2.16,17) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 41.4,
-  "inicio": "2026-11-08 15:04:41",
+  "size_mb": 18.2,
+  "inicio": "2026-11-08 15:04:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
