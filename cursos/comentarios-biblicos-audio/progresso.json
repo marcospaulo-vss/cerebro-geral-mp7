@@ -231,7 +231,8 @@
   "tNw3Yc-5qro",
   "_EdcT_9mHAI",
   "dumPR7KDz7k",
-  "tire0rtl1TY"
+  "tire0rtl1TY",
+  "n3zA1K7AymQ"
  ],
  "historico": [
   {
@@ -2751,6 +2752,17 @@
    "palavras": 453,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/002-comentario-biblico-de-matthew-henry-sumario-e-prefacio-a-edicao-brasil.md",
+   "commit": "56da1870"
+  },
+  {
+   "id": "n3zA1K7AymQ",
+   "tag": "#MHDV003",
+   "titulo": "Gênesis 1 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:17:49",
+   "segundos": 8.2,
+   "palavras": 1405,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/003-genesis-1-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2907,13 +2919,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "tire0rtl1TY",
-  "tag": "#MHDV002",
-  "titulo": "Comentário Bíblico de Matthew Henry | Sumário e Prefácio à Edição Brasileira",
+  "msg_id": "n3zA1K7AymQ",
+  "tag": "#MHDV003",
+  "titulo": "Gênesis 1 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.0,
-  "inicio": "2026-11-08 17:17:27",
+  "size_mb": 20.5,
+  "inicio": "2026-11-08 17:17:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
