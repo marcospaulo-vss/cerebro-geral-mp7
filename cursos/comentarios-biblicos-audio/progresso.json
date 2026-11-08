@@ -207,7 +207,8 @@
   "KkApG8qirVM",
   "AfxWgB0uKhQ",
   "OtxidzpfOus",
-  "QthowfwyvGA"
+  "QthowfwyvGA",
+  "5Db6wFOHJRQ"
  ],
  "historico": [
   {
@@ -2463,6 +2464,17 @@
    "palavras": 258,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/128-salmo-128-comentario-biblico-de-matthew-henry.md",
+   "commit": "eb08875f"
+  },
+  {
+   "id": "5Db6wFOHJRQ",
+   "tag": "#MHSL129",
+   "titulo": "Salmo 129 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:11:55",
+   "segundos": 8.1,
+   "palavras": 214,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/129-salmo-129-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2619,13 +2631,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "QthowfwyvGA",
-  "tag": "#MHSL128",
-  "titulo": "Salmo 128 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "5Db6wFOHJRQ",
+  "tag": "#MHSL129",
+  "titulo": "Salmo 129 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.7,
-  "inicio": "2026-11-08 17:11:32",
+  "size_mb": 2.9,
+  "inicio": "2026-11-08 17:11:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
