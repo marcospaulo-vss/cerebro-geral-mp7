@@ -39,7 +39,7 @@ atualizado: 2026-11-08
 | 28 | Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714) | 09:28 | na fila | |
 | 29 | [A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714)](029-a-punicao-de-caim-gn-4-9-12-matthew-henry-1662-1714.md) | 15:27 | 1.797 | Legenda automática do YouTube (pt-orig) |
 | 30 | [A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714)](030-a-queixa-de-caim-gn-4-13-15-matthew-henry-1662-1714.md) | 11:07 | 1.183 | Legenda automática do YouTube (pt-orig) |
-| 31 | A Família de Caim (Gn 4.16 18) - Matthew Henry (1662 - 1714) | 09:29 | na fila | |
+| 31 | [A Família de Caim (Gn 4.16 18) - Matthew Henry (1662 - 1714)](031-a-familia-de-caim-gn-4-16-18-matthew-henry-1662-1714.md) | 09:29 | 1.017 | Legenda automática do YouTube (pt-orig) |
 | 32 | A Família de Lameque (Gn 4.19-22) - Matthew Henry (1662 - 1714) | 06:48 | na fila | |
 | 33 | A Família de Lameque [Continuação] - (Gn 4.23,24) - Matthew Henry (1662 - 1714) | 07:51 | na fila | |
 | 34 | O Nascimento de Sete (Gn 4.25,26) - Matthew Henry (1662 - 1714) | 08:30 | na fila | |
