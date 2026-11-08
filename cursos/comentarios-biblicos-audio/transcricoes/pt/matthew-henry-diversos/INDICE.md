@@ -18,7 +18,7 @@ atualizado: 2026-11-08
 | 7 | [Gênesis 5 · Comentário Bíblico de Matthew Henry](007-genesis-5-comentario-biblico-de-matthew-henry.md) | 08:58 | 973 | Legenda automática do YouTube (pt-orig) |
 | 8 | [Gênesis 6 · Comentário Bíblico de Matthew Henry](008-genesis-6-comentario-biblico-de-matthew-henry.md) | 13:52 | 1.507 | Legenda automática do YouTube (pt-orig) |
 | 9 | [Gênesis 7 · Estevão Daniel](009-genesis-7-estevao-daniel.md) | 11:16 | 1.310 | Legenda automática do YouTube (pt-orig) |
-| 10 | Gênesis 8 · Comentário Bíblico de Matthew Henry | 09:40 | na fila | |
+| 10 | [Gênesis 8 · Comentário Bíblico de Matthew Henry](010-genesis-8-comentario-biblico-de-matthew-henry.md) | 09:40 | 1.146 | Legenda automática do YouTube (pt-orig) |
 | 11 | Capítulo 9 · Comentário Bíblico de Matthew Henry | 13:48 | na fila | |
 | 12 | Gênesis 10 · Comentário Bíblico de Matthew Henry | 06:42 | na fila | |
 | 13 | Gênesis 11 · Comentário Bíblico de Matthew Henry | 08:43 | na fila | |

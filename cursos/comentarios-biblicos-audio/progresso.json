@@ -238,7 +238,8 @@
   "-8STAhREwaw",
   "lKd_5xZHtK0",
   "36pXJn_DZ1E",
-  "zXs2pqAGM2k"
+  "zXs2pqAGM2k",
+  "ptVq-jL-Phw"
  ],
  "historico": [
   {
@@ -2835,6 +2836,17 @@
    "palavras": 1310,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/009-genesis-7-estevao-daniel.md",
+   "commit": "41ba16a3"
+  },
+  {
+   "id": "ptVq-jL-Phw",
+   "tag": "#MHDV010",
+   "titulo": "Gênesis 8 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:19:33",
+   "segundos": 8.5,
+   "palavras": 1146,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/010-genesis-8-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2991,13 +3003,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "zXs2pqAGM2k",
-  "tag": "#MHDV009",
-  "titulo": "Gênesis 7 | Estevão Daniel",
+  "msg_id": "ptVq-jL-Phw",
+  "tag": "#MHDV010",
+  "titulo": "Gênesis 8 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.6,
-  "inicio": "2026-11-08 17:19:10",
+  "size_mb": 17.7,
+  "inicio": "2026-11-08 17:19:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
