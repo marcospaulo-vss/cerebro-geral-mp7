@@ -232,7 +232,8 @@
   "_EdcT_9mHAI",
   "dumPR7KDz7k",
   "tire0rtl1TY",
-  "n3zA1K7AymQ"
+  "n3zA1K7AymQ",
+  "K9dzGl8w95Y"
  ],
  "historico": [
   {
@@ -2763,6 +2764,17 @@
    "palavras": 1405,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/003-genesis-1-comentario-biblico-de-matthew-henry.md",
+   "commit": "2ab170c8"
+  },
+  {
+   "id": "K9dzGl8w95Y",
+   "tag": "#MHDV004",
+   "titulo": "Gênesis 2 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:18:04",
+   "segundos": 7.8,
+   "palavras": 1694,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/004-genesis-2-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2919,13 +2931,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "n3zA1K7AymQ",
-  "tag": "#MHDV003",
-  "titulo": "Gênesis 1 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "K9dzGl8w95Y",
+  "tag": "#MHDV004",
+  "titulo": "Gênesis 2 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.5,
-  "inicio": "2026-11-08 17:17:41",
+  "size_mb": 27.3,
+  "inicio": "2026-11-08 17:17:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
