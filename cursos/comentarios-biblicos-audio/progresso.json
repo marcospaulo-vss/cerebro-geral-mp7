@@ -88,7 +88,8 @@
   "CZjOUZMS56o",
   "vs_yAtNhANc",
   "RHy7Iy6JcY4",
-  "d9B_v3kp8P0"
+  "d9B_v3kp8P0",
+  "MPkaQJKPesg"
  ],
  "historico": [
   {
@@ -1035,6 +1036,17 @@
    "palavras": 664,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/009-salmo-9-comentario-biblico-de-matthew-henry.md",
+   "commit": "96cb8581"
+  },
+  {
+   "id": "MPkaQJKPesg",
+   "tag": "#MHSL010",
+   "titulo": "Salmo 10 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:37:30",
+   "segundos": 8.0,
+   "palavras": 440,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/010-salmo-10-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1191,13 +1203,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "d9B_v3kp8P0",
-  "tag": "#MHSL009",
-  "titulo": "Salmo 9 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "MPkaQJKPesg",
+  "tag": "#MHSL010",
+  "titulo": "Salmo 10 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.6,
-  "inicio": "2026-11-08 16:37:07",
+  "size_mb": 6.6,
+  "inicio": "2026-11-08 16:37:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
