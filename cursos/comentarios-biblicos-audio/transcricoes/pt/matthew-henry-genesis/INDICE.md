@@ -81,7 +81,7 @@ atualizado: 2026-11-08
 | 70 | [A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714)](070-a-confusao-das-linguas-gn-11-1-4-matthew-henry-1662-1714.md) | 13:09 | 1.357 | Legenda automática do YouTube (pt-orig) |
 | 71 | [A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714)](071-a-confusao-das-linguas-gn-11-5-9-matthew-henry-1662-1714.md) | 20:46 | 2.106 | Legenda automática do YouTube (pt-orig) |
 | 72 | Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714) | 06:48 | na fila | |
-| 73 | As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714) | 07:19 | na fila | |
+| 73 | [As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714)](073-as-geracoes-de-tera-gn-11-27-32-matthew-henry-1662-1714.md) | 07:19 | 724 | Legenda automática do YouTube (pt-orig) |
 | 74 | O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714) | 17:53 | na fila | |
 | 75 | A Chegada de Abrão a Canaã (Gn 12.4,5) - Matthew Henry (1662 - 1714) | 08:16 | na fila | |
 | 76 | A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714) | 12:12 | na fila | |

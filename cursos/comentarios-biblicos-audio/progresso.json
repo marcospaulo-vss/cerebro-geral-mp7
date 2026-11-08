@@ -51,7 +51,8 @@
   "CZwNJ5bDDPc",
   "-949lWUb4Pk",
   "Jbo5hV_ONpE",
-  "MZXBFxnd6qU"
+  "MZXBFxnd6qU",
+  "5pLnYkeBy2A"
  ],
  "historico": [
   {
@@ -591,6 +592,17 @@
    "palavras": 2106,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/071-a-confusao-das-linguas-gn-11-5-9-matthew-henry-1662-1714.md",
+   "commit": "b502de57"
+  },
+  {
+   "id": "5pLnYkeBy2A",
+   "tag": "#MHGN073",
+   "titulo": "As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:28:32",
+   "segundos": 7.8,
+   "palavras": 724,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/073-as-geracoes-de-tera-gn-11-27-32-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -616,19 +628,20 @@
   "553-w09znZU": true,
   "w0Ps-i2tc_c": true,
   "IC3Vt8oCSks": true,
-  "MtGQpZcvni4": true
+  "MtGQpZcvni4": true,
+  "PsimyLhDRx8": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "MZXBFxnd6qU",
-  "tag": "#MHGN071",
-  "titulo": "A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714)",
+  "msg_id": "5pLnYkeBy2A",
+  "tag": "#MHGN073",
+  "titulo": "As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 38.0,
-  "inicio": "2026-11-08 15:27:58",
+  "size_mb": 13.4,
+  "inicio": "2026-11-08 15:28:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
