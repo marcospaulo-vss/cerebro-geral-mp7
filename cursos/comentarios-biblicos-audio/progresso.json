@@ -21,7 +21,8 @@
   "kes_pR587gI",
   "ZqatnIp1lLM",
   "5a9d_sELaBA",
-  "scXMRqpQeTk"
+  "scXMRqpQeTk",
+  "3GHvJisweEE"
  ],
  "historico": [
   {
@@ -231,6 +232,17 @@
    "palavras": 535,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/019-a-queda-do-homem-gn-3-9-10-matthew-henry-1662-1714.md",
+   "commit": "7ebaa824"
+  },
+  {
+   "id": "3GHvJisweEE",
+   "tag": "#MHGN020",
+   "titulo": "A Queda do Homem (Gn 3.11-13) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:11:43",
+   "segundos": 8.5,
+   "palavras": 1034,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/020-a-queda-do-homem-gn-3-11-13-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -239,13 +251,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "scXMRqpQeTk",
-  "tag": "#MHGN019",
-  "titulo": "A Queda do Homem (Gn 3.9,10) - Matthew Henry (1662 - 1714)",
+  "msg_id": "3GHvJisweEE",
+  "tag": "#MHGN020",
+  "titulo": "A Queda do Homem (Gn 3.11-13) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 11.2,
-  "inicio": "2026-11-08 15:11:19",
+  "size_mb": 17.5,
+  "inicio": "2026-11-08 15:11:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
