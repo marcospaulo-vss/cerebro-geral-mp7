@@ -84,7 +84,8 @@
   "94pRI3MfdEU",
   "_HLkQZhrJ3M",
   "O6eO8XkxKxw",
-  "fHyF0qTS018"
+  "fHyF0qTS018",
+  "CZjOUZMS56o"
  ],
  "historico": [
   {
@@ -987,6 +988,17 @@
    "palavras": 358,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/005-salmo-5-comentario-biblico-de-matthew-henry.md",
+   "commit": "84a422cf"
+  },
+  {
+   "id": "CZjOUZMS56o",
+   "tag": "#MHSL006",
+   "titulo": "Salmo 6 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:36:32",
+   "segundos": 8.1,
+   "palavras": 389,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/006-salmo-6-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1143,13 +1155,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "fHyF0qTS018",
-  "tag": "#MHSL005",
-  "titulo": "Salmo 5 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "CZjOUZMS56o",
+  "tag": "#MHSL006",
+  "titulo": "Salmo 6 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.2,
-  "inicio": "2026-11-08 16:36:08",
+  "size_mb": 5.7,
+  "inicio": "2026-11-08 16:36:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
