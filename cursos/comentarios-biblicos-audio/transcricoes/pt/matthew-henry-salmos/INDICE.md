@@ -10,7 +10,7 @@ atualizado: 2026-11-08
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [Salmo 1 - Comentário Bíblico de Matthew Henry](001-salmo-1-comentario-biblico-de-matthew-henry.md) | 06:35 | 741 | Legenda automática do YouTube (pt-orig) |
-| 2 | Salmo 2 - Comentário Bíblico de Matthew Henry | 05:18 | na fila | |
+| 2 | [Salmo 2 - Comentário Bíblico de Matthew Henry](002-salmo-2-comentario-biblico-de-matthew-henry.md) | 05:18 | 565 | Legenda automática do YouTube (pt-orig) |
 | 3 | Salmo 3 - Comentário Bíblico de Matthew Henry | 04:20 | na fila | |
 | 4 | Salmo 4 - Comentário Bíblico de Matthew Henry | 04:46 | na fila | |
 | 5 | Salmo 5 - Comentário Bíblico de Matthew Henry | 02:49 | na fila | |

@@ -80,7 +80,8 @@
   "yl1b24IXt6c",
   "gFOrbrZtTUQ",
   "JKQA_AUful8",
-  "Gg59L-YneEw"
+  "Gg59L-YneEw",
+  "94pRI3MfdEU"
  ],
  "historico": [
   {
@@ -939,6 +940,17 @@
    "palavras": 741,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/001-salmo-1-comentario-biblico-de-matthew-henry.md",
+   "commit": "cf8fabd8"
+  },
+  {
+   "id": "94pRI3MfdEU",
+   "tag": "#MHSL002",
+   "titulo": "Salmo 2 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:35:33",
+   "segundos": 8.3,
+   "palavras": 565,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/002-salmo-2-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1095,13 +1107,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Gg59L-YneEw",
-  "tag": "#MHSL001",
-  "titulo": "Salmo 1 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "94pRI3MfdEU",
+  "tag": "#MHSL002",
+  "titulo": "Salmo 2 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 12.1,
-  "inicio": "2026-11-08 16:35:09",
+  "size_mb": 9.7,
+  "inicio": "2026-11-08 16:35:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
