@@ -67,7 +67,7 @@ atualizado: 2026-11-08
 | 56 | [Salmo 56 - Comentário Bíblico de Matthew Henry](056-salmo-56-comentario-biblico-de-matthew-henry.md) | 05:09 | 585 | Legenda automática do YouTube (pt-orig) |
 | 57 | [Salmo 57 - Comentário Bíblico de Matthew Henry](057-salmo-57-comentario-biblico-de-matthew-henry.md) | 04:11 | 476 | Legenda automática do YouTube (pt-orig) |
 | 58 | [Salmo 58 - Comentário Bíblico de Matthew Henry](058-salmo-58-comentario-biblico-de-matthew-henry.md) | 03:03 | 374 | Legenda automática do YouTube (pt-orig) |
-| 59 | Salmo 59 - Comentário Bíblico de Matthew Henry | 03:16 | na fila | |
+| 59 | [Salmo 59 - Comentário Bíblico de Matthew Henry](059-salmo-59-comentario-biblico-de-matthew-henry.md) | 03:16 | 383 | Legenda automática do YouTube (pt-orig) |
 | 60 | Salmo 60 - Comentário Bíblico de Matthew Henry | 03:32 | na fila | |
 | 61 | Salmo 61 - Comentário Bíblico de Matthew Henry | 04:30 | na fila | |
 | 62 | Salmo 62 - Comentário Bíblico de Matthew Henry | 05:22 | na fila | |
