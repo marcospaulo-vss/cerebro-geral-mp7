@@ -53,7 +53,8 @@
   "Jbo5hV_ONpE",
   "MZXBFxnd6qU",
   "5pLnYkeBy2A",
-  "qM91zv84mbs"
+  "qM91zv84mbs",
+  "Hv-8ng-Df2g"
  ],
  "historico": [
   {
@@ -615,6 +616,17 @@
    "palavras": 2002,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/074-o-chamado-de-abrao-gn-12-1-3-matthew-henry-1662-1714.md",
+   "commit": "ec8e1fe4"
+  },
+  {
+   "id": "Hv-8ng-Df2g",
+   "tag": "#MHGN075",
+   "titulo": "A Chegada de Abrão a Canaã (Gn 12.4,5) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:29:02",
+   "segundos": 7.9,
+   "palavras": 800,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/075-a-chegada-de-abrao-a-canaa-gn-12-4-5-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -647,13 +659,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "qM91zv84mbs",
-  "tag": "#MHGN074",
-  "titulo": "O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714)",
+  "msg_id": "Hv-8ng-Df2g",
+  "tag": "#MHGN075",
+  "titulo": "A Chegada de Abrão a Canaã (Gn 12.4,5) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 32.7,
-  "inicio": "2026-11-08 15:28:39",
+  "size_mb": 15.1,
+  "inicio": "2026-11-08 15:28:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
