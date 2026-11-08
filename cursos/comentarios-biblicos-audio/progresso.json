@@ -100,7 +100,8 @@
   "sUdYFeXQxnI",
   "-l7chWy6Spo",
   "3SBIv6XmmUg",
-  "33Jg6Ligfak"
+  "33Jg6Ligfak",
+  "E9yAcztfJAs"
  ],
  "historico": [
   {
@@ -1179,6 +1180,17 @@
    "palavras": 440,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/021-salmo-21-comentario-biblico-de-matthew-henry.md",
+   "commit": "a8b8925a"
+  },
+  {
+   "id": "E9yAcztfJAs",
+   "tag": "#MHSL022",
+   "titulo": "Salmo 22 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:40:28",
+   "segundos": 8.1,
+   "palavras": 1065,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/022-salmo-22-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1335,13 +1347,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "33Jg6Ligfak",
-  "tag": "#MHSL021",
-  "titulo": "Salmo 21 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "E9yAcztfJAs",
+  "tag": "#MHSL022",
+  "titulo": "Salmo 22 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.4,
-  "inicio": "2026-11-08 16:40:05",
+  "size_mb": 17.0,
+  "inicio": "2026-11-08 16:40:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
