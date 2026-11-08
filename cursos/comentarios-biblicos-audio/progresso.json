@@ -32,7 +32,8 @@
   "h3GGzdUgx_0",
   "OkEVCwj9UIU",
   "r8D5A-y7uAc",
-  "46zP47TiQ_c"
+  "46zP47TiQ_c",
+  "jftTvDZNTMk"
  ],
  "historico": [
   {
@@ -363,6 +364,17 @@
    "palavras": 1017,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/031-a-familia-de-caim-gn-4-16-18-matthew-henry-1662-1714.md",
+   "commit": "5705e196"
+  },
+  {
+   "id": "jftTvDZNTMk",
+   "tag": "#MHGN032",
+   "titulo": "A Família de Lameque (Gn 4.19-22) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:14:35",
+   "segundos": 8.0,
+   "palavras": 722,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/032-a-familia-de-lameque-gn-4-19-22-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -373,13 +385,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "46zP47TiQ_c",
-  "tag": "#MHGN031",
-  "titulo": "A Família de Caim (Gn 4.16 18) - Matthew Henry (1662 - 1714)",
+  "msg_id": "jftTvDZNTMk",
+  "tag": "#MHGN032",
+  "titulo": "A Família de Lameque (Gn 4.19-22) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 17.4,
-  "inicio": "2026-11-08 15:14:13",
+  "size_mb": 12.5,
+  "inicio": "2026-11-08 15:14:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
