@@ -1,0 +1,37 @@
+---
+tipo: indice
+atualizado: 2026-11-07
+---
+
+# Comentários bíblicos em áudio: índice
+
+Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
+
+| Obra | Idioma | Canal | Prontos | Horas | Palavras |
+|---|---|---|---|---|---|
+| [Matthew Henry · Comentário de Gênesis](pt/matthew-henry-genesis/INDICE.md) | pt | Pr. Moisés Câmara | 1 / 115 | 20.8 | 2.342 |
+| Matthew Henry · Comentário de Mateus | pt | Pr. Moisés Câmara | 0 / 109 | 48.8 | 0 |
+| Matthew Henry · Comentário de Salmos | pt | Estevão Daniel | 0 / 150 | 11.0 | 0 |
+| Matthew Henry · Comentário (trechos) | pt | Estevão Daniel | 0 / 22 | 3.7 | 0 |
+| Wiersbe · Comentário Expositivo de Jó | pt | Estevão Daniel | 0 / 19 | 7.2 | 0 |
+| Wiersbe · Comentário Expositivo de Salmos | pt | Estevão Daniel | 0 / 152 | 32.3 | 0 |
+| Wiersbe · Comentário Expositivo de Provérbios | pt | Estevão Daniel | 0 / 60 | 8.8 | 0 |
+| Wiersbe · Comentário Expositivo de Eclesiastes | pt | Estevão Daniel | 0 / 51 | 5.6 | 0 |
+| Wiersbe · Comentário Expositivo de Lamentações | pt | Estevão Daniel | 0 / 7 | 1.8 | 0 |
+| Spurgeon · O Tesouro de Davi (Salmos) | pt | Estevão Daniel | 0 / 157 | 63.9 | 0 |
+| Spurgeon · Os Tesouros de Davi (outra leitura) | pt | Pr. Moisés Câmara | 0 / 15 | 5.6 | 0 |
+| Lloyd-Jones · Romanos (sermões) | pt | Pr. Moisés Câmara | 0 / 165 | 109.8 | 0 |
+| Lloyd-Jones · Pregação e Pregadores | pt | Pr. Moisés Câmara | 0 / 15 | 12.8 | 0 |
+| Hernandes Dias Lopes · Comentários Expositivos Hagnos | pt | Maria Alice Stoppa Audiobook | 0 / 28 | 13.0 | 0 |
+| Calvino · Comentário de Salmos (trechos) | pt | Claudio Lima | 0 / 7 | 6.9 | 0 |
+| John Owen · Leituras (A Glória de Cristo) | pt | Pr. Moisés Câmara | 0 / 22 | 4.2 | 0 |
+| Bíblia Thompson · Mateus | pt | Fernanda Reis: Essência | 0 / 28 | 3.5 | 0 |
+| Lloyd-Jones · Romans (sermões originais) | en | MLJ Trust | 0 / 366 | 304.0 | 0 |
+| Lloyd-Jones · Ephesians (sermões originais) | en | MLJ Trust | 0 / 231 | 180.2 | 0 |
+| Lloyd-Jones · Preaching and Preachers (palestras originais) | en | MLJ Trust | 0 / 18 | 16.6 | 0 |
+| Matthew Henry · Concise Commentary | en | God's Pillars | 0 / 3 | 13.6 | 0 |
+| Matthew Henry · Acts e Matthew (LibriVox) | en | LibriVox Audiobooks | 0 / 8 | 52.1 | 0 |
+| Calvino · Romanos. Gálatas. Efésios. Filipenses. Colossenses (LibriVox) | en | LibriVox Audiobooks | 0 / 7 | 35.1 | 0 |
+| Lutero · Gálatas e Gênesis (LibriVox) | en | LibriVox Audiobooks | 0 / 4 | 29.3 | 0 |
+| John Owen · Hebreus 8 (LibriVox) | en | LibriVox Audiobooks | 0 / 2 | 8.4 | 0 |
+| Spurgeon · The Treasury of David (LibriVox) | en | LibriVox Audiobooks | 0 / 15 | 84.4 | 0 |

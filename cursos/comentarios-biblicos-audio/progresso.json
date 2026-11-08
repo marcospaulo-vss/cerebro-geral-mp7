@@ -1,0 +1,40 @@
+{
+ "curso": "Comentários bíblicos em áudio",
+ "especialista": "Henry, Wiersbe, Spurgeon, Lloyd-Jones, Calvino e outros",
+ "inicio_coleta": "2026-11-07 21:13:32",
+ "concluidos": [
+  "K50yB7c4JUU"
+ ],
+ "historico": [
+  {
+   "id": "K50yB7c4JUU",
+   "tag": "#MHGN001",
+   "titulo": "A Criação (Gn 1.1,2) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-07 21:13:42",
+   "segundos": 9.3,
+   "palavras": 2342,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/001-a-criacao-gn-1-1-2-matthew-henry-1662-1714.md",
+   "commit": ""
+  }
+ ],
+ "sem_legenda": {},
+ "indisponiveis": {},
+ "erros_whisper": {},
+ "pid": 58960,
+ "em_andamento": {
+  "msg_id": "K50yB7c4JUU",
+  "tag": "#MHGN001",
+  "titulo": "A Criação (Gn 1.1,2) - Matthew Henry (1662 - 1714)",
+  "modulo": "Matthew Henry · Comentário de Gênesis",
+  "submodulo": "Pr. Moisés Câmara",
+  "size_mb": 36.1,
+  "inicio": "2026-11-07 21:13:32",
+  "etapa": "🚀 Sincronizando Git"
+ },
+ "pausa": null,
+ "fim": null,
+ "total_aulas": 1776,
+ "total_horas": 1083.4,
+ "total_gb": 116.23
+}

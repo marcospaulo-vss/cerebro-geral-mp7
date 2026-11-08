@@ -1,0 +1,126 @@
+---
+tipo: indice
+atualizado: 2026-11-07
+---
+
+# Matthew Henry · Comentário de Gênesis
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [A Criação (Gn 1.1.2) - Matthew Henry (1662 - 1714)](001-a-criacao-gn-1-1-2-matthew-henry-1662-1714.md) | 19:44 | 2.342 | Legenda automática do YouTube (pt-orig) |
+| 2 | A Criação (Gn 1.3-5) - Matthew Henry (1662 - 1714) | 12:39 | na fila | |
+| 3 | A Criação (Gn 1.6-8) - Matthew Henry (1662 - 1714) | 07:44 | na fila | |
+| 4 | A Criação (Gn 1.9-13) - Matthew Henry (1662 - 1714) | 11:28 | na fila | |
+| 5 | A Criação (Gn 1.14-19) - Matthew Henry (1662 - 1714) | 11:40 | na fila | |
+| 6 | A Criação (Gn 1.20-23) - Matthew Henry (1662 - 1714) | 08:03 | na fila | |
+| 7 | A Criação (Gn 1.24,25) - Matthew Henry (1662 - 1714) | 04:15 | na fila | |
+| 8 | A Criação (Gn 1.26-28) - Matthew Henry (1662 - 1714) | 17:38 | na fila | |
+| 9 | A Criação (Gn 1.29,30) - Matthew Henry (1662 - 1714) | 07:02 | na fila | |
+| 10 | A Criação (Gn 1.31) - Matthew Henry (1662 - 1714) | 08:55 | na fila | |
+| 11 | A Criação (Gn 2.1-3) - Matthew Henry (1662 - 1714) | 08:48 | na fila | |
+| 12 | A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714) | 12:47 | na fila | |
+| 13 | O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714) | 22:37 | na fila | |
+| 14 | A Árvore do Conhecimento é Proibida (Gn 2.16,17) - Matthew Henry (1662 - 1714) | 09:57 | na fila | |
+| 15 | Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714) | 11:59 | na fila | |
+| 16 | A Formação de Eva  A Instituição do Casamento (Gn 2.21-25) - Matthew Henry (1662 - 1714) | 14:11 | na fila | |
+| 17 | A Sutileza do Tentador. A Insistência do Tentador (Gn 3.1-5) - Matthew Henry (1662 - 1714) | 26:02 | na fila | |
+| 18 | A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714) | 25:51 | na fila | |
+| 19 | A Queda do Homem (Gn 3.9,10) - Matthew Henry (1662 - 1714) | 06:06 | na fila | |
+| 20 | A Queda do Homem (Gn 3.11-13) - Matthew Henry (1662 - 1714) | 09:32 | na fila | |
+| 21 | A Serpente é Condenada. A Indicação do Messias (Gn 3.14,15) - Matthew Henry (1662 - 1714) | 19:31 | na fila | |
+| 22 | A Sentença de Eva é Proferida (Gn 3.16) - Matthew Henry (1662 - 1714) | 08:39 | na fila | |
+| 23 | A Sentença de Adão É Proferida. As Consequências da Queda (Gn 3.17-21) - Matthew Henry (1662 -1714) | 26:45 | na fila | |
+| 24 | Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714) | 12:12 | na fila | |
+| 25 | Caim e Abel (Gn 4.1,2) - Matthew Henry (1662 - 1714) | 08:42 | na fila | |
+| 26 | Caim e Abel (Gn 4.3-5) - Matthew Henry (1662 - 1714) | 14:21 | na fila | |
+| 27 | Caim e Abel (Gn 4.6,7) - Matthew Henry (1662 - 1714) | 12:40 | na fila | |
+| 28 | Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714) | 09:28 | na fila | |
+| 29 | A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
+| 30 | A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714) | 11:07 | na fila | |
+| 31 | A Família de Caim (Gn 4.16 18) - Matthew Henry (1662 - 1714) | 09:29 | na fila | |
+| 32 | A Família de Lameque (Gn 4.19-22) - Matthew Henry (1662 - 1714) | 06:48 | na fila | |
+| 33 | A Família de Lameque [Continuação] - (Gn 4.23,24) - Matthew Henry (1662 - 1714) | 07:51 | na fila | |
+| 34 | O Nascimento de Sete (Gn 4.25,26) - Matthew Henry (1662 - 1714) | 08:30 | na fila | |
+| 35 | As Genealogias (Gn 5.1-5) - Matthew Henry (1662 - 1714) | 08:46 | na fila | |
+| 36 | Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714) | 10:39 | na fila | |
+| 37 | O Traslado de Enoque (Gn 5.21-24) - Matthew Henry (1662 - 1714) | 12:45 | na fila | |
+| 38 | Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714) | 04:15 | na fila | |
+| 39 | O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714) | 06:00 | na fila | |
+| 40 | A Depravação do Mundo (Gn 6.1,2) - Matthew Henry (1662 - 1714) | 06:28 | na fila | |
+| 41 | A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714) | 05:47 | na fila | |
+| 42 | A Depravação do Mundo (Gn 6.4,5) - Matthew Henry (1662 - 1714) | 08:19 | na fila | |
+| 43 | A Humanidade é Ameaçada com a Destruição (Gn 6.6,7) - Matthew Henry (1662 - 1714) | 09:14 | na fila | |
+| 44 | Noé, um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714) | 07:35 | na fila | |
+| 45 | A Depravação do Mundo (Gn 6.11,12) - Matthew Henry (1662 - 1714) | 05:16 | na fila | |
+| 46 | A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714) | 18:31 | na fila | |
+| 47 | A Previsão do Dilúvio (Gn 6.22) - Matthew Henry (1662 - 1714) | 06:19 | na fila | |
+| 48 | Noé é Convidado a Entrar na Arca (Gn 7.1-4) - Matthew Henry (1662 - 1714) | 12:29 | na fila | |
+| 49 | O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714) | 05:02 | na fila | |
+| 50 | O Dilúvio (Gn 7.11,12) - Matthew Henry (1662 - 1714) | 10:49 | na fila | |
+| 51 | O Dilúvio (Gn 7.13-16) - Matthew Henry (1662 - 1714) | 09:10 | na fila | |
+| 52 | O Dilúvio (Gn 7.17-20) - Matthew Henry (1662 - 1714) | 06:15 | na fila | |
+| 53 | O Dilúvio (Gn 7.21-24) - Matthew Henry (1662 - 1714) | 13:05 | na fila | |
+| 54 | A Terra Torna-se Seca (Gn 8.1-3) - Matthew Henry (1662 - 1714) | 09:34 | na fila | |
+| 55 | A Terra Torna-se Seca (Gn 8.4,5) - Matthew Henry (1662 - 1714) | 03:54 | na fila | |
+| 56 | A Terra Torna-se Seca (Gn 8.6-12) - Matthew Henry (1662 - 1714) | 07:54 | na fila | |
+| 57 | A Terra Torna-se Seca (Gn 8.13,14) - Matthew Henry (1662 - 1714) | 04:19 | na fila | |
+| 58 | O Sacrifício de Noé (Gn 8.20-22) - Matthew Henry (1662 - 1714) | 13:35 | na fila | |
+| 59 | A Terra Torna-se Seca (Gn 8.15-19) - Matthew Henry (1662 - 1714) | 06:29 | na fila | |
+| 60 | A Bênção de Noé e seus Filhos (Gn 9.1-7) - Matthew Henry (1662 - 1714) | 18:59 | na fila | |
+| 61 | A Aliança de Deus com Noé (Gn 9.8-11) - Matthew Henry (1662 - 1714) | 06:57 | na fila | |
+| 62 | A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714) | 07:11 | na fila | |
+| 63 | O Pecado de Cam (Gn 9.18-23) -  Matthew Henry (1662 - 1714) | 12:46 | na fila | |
+| 64 | A Profecia de Noé (Gn 9.24-27) - Matthew Henry (1662 - 1714) | 13:48 | na fila | |
+| 65 | Os Anos de Vida de Noé (Gn 9 28,29) - Matthew Henry (1662 - 1714) | 02:46 | na fila | |
+| 66 | Os Descendentes de Noé (Gn 10.1-5) - Matthew Henry (1662   1714) | 04:07 | na fila | |
+| 67 | Os Descendentes de Noé (Gn 10.6-14) - Matthew Henry (1662 - 1714) | 10:37 | na fila | |
+| 68 | Os Descendentes de Noé (Gn 10.15-20) - Matthew Henry (1662 - 1714) | 04:11 | na fila | |
+| 69 | Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714) | 08:02 | na fila | |
+| 70 | A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714) | 13:09 | na fila | |
+| 71 | A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714) | 20:46 | na fila | |
+| 72 | Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714) | 06:48 | na fila | |
+| 73 | As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714) | 07:19 | na fila | |
+| 74 | O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714) | 17:53 | na fila | |
+| 75 | A Chegada de Abrão a Canaã (Gn 12.4,5) - Matthew Henry (1662 - 1714) | 08:16 | na fila | |
+| 76 | A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714) | 12:12 | na fila | |
+| 77 | A Ida de Abrão ao Egito (Gn 12.10-13) - Matthew Henry (1662 - 1714) | 09:09 | na fila | |
+| 78 | Abrão Nega que Sarai é sua Esposa (Gn 12.14-20) - Matthew Henry (1662 - 1714) | 12:08 | na fila | |
+| 79 | A Mudança de Abrão para Canaã (Gn 13.1-4) - Matthew Henry (1662 - 1714) | 07:39 | na fila | |
+| 80 | A Separação entre Ló e Abrão (Gn 13.5-9) - Matthew Henry (1662 - 1714) | 14:54 | na fila | |
+| 81 | A Ida de Ló a Sodoma (Gn 13.10-13) - Matthew Henry (1662 - 1714) | 09:30 | na fila | |
+| 82 | Deus Confirma a Sua Promessa a Abrão (Gn 13.14-18) - Matthew Henry (1662 - 1714) | 11:28 | na fila | |
+| 83 | Ló é Levado Cativo (Gn 14.1-120 - Matthew Henry (1662 - 1714) | 11:50 | na fila | |
+| 84 | Ló é Levado Cativo e Libertado (Gn 14.13-16) - Matthew Henry (1662 - 1714) | 15:06 | na fila | |
+| 85 | O Encontro de Abrão com Melquisedeque (Gn 14.17-20) - Matthew Henry (1662 - 1714) | 12:11 | na fila | |
+| 86 | O Desinteresse de Abrão (Gn 14.21-24) - Matthew Henry (1662 - 1714) | 11:28 | na fila | |
+| 87 | O Concerto de Deus com Abrão (Gn 15.1) - Parte 1 - Matthew Henry (1662 -  1714) | 08:25 | na fila | |
+| 88 | O Concerto de Deus com Abrão (Gn 15.2-6) - Parte 2 - Matthew Henry (1662 - 1714) | 15:56 | na fila | |
+| 89 | O Concerto de Deus com Abrão (Gn 15.7-11) - Parte 3 - Matthew Henry (1662 - 1714) | 13:56 | na fila | |
+| 90 | Concerto de Deus com Abrão (Gn 15.12-16) -  Parte 4 - Matthew Henry (1662 - 1714) | 21:16 | na fila | |
+| 91 | O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714) | 09:22 | na fila | |
+| 92 | Abrão, Sarai e Agar (Gn 16.1-3) - Matthew Henry (1662 - 1714) | 08:52 | na fila | |
+| 93 | Abrão, Sarai e Agar (Gn 16.4-6) - Matthew Henry (1662 - 1714) | 10:10 | na fila | |
+| 94 | Abrão, Sarai e Agar (Gn 16.7-9) - Matthew Henry (1662 - 1714) | 08:09 | na fila | |
+| 95 | A Promessa a respeito de Ismael (Gn 16.10-14) - Matthew Henry (1662 - 1714) | 17:00 | na fila | |
+| 96 | O Nascimento de Ismael (Gn 16.15,16) - Matthew Henry (1662 - 1714) | 02:26 | na fila | |
+| 97 | O Concerto com Abraão é Renovado (Gn 17.1- 3) - Matthew Henry (1662 - 1714) | 11:59 | na fila | |
+| 98 | O Concerto com Abraão é Renovado (Gn 17.4-6) - Matthew Henry (1662 - 1714) | 06:36 | na fila | |
+| 99 | O Concerto com Abraão é Renovado (Gn 17.7-14) - Matthew Henry (1662 -  1714) | 12:40 | na fila | |
+| 100 | O Concerto com Abraão é Renovado (Gn 17.15-22) - Matthew Henry (1662 - 1714) | 14:14 | na fila | |
+| 101 | A Circuncisão de Abraão e Outros Eventos (Gn 17.23-27) - Matthew Henry (1662 - 1714) | 06:19 | na fila | |
+| 102 | O Encontro de Abraão com os Anjos (Gn 18.1-8) - Matthew Henry (1662 -  1714) | 10:57 | na fila | |
+| 103 | O Encontro de Abraão com os Anjos (Gn 18.9-15) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
+| 104 | A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714) | 14:16 | na fila | |
+| 105 | A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714) | 17:30 | na fila | |
+| 106 | Ló Hospeda Anjos (Gn 19.1-3) - Matthew Henry (1662 - 1714) | 06:29 | na fila | |
+| 107 | O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714) | 12:19 | na fila | |
+| 108 | Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714) | 06:57 | na fila | |
+| 109 | A Saída de Ló de Sodoma (Gn 19.15-23) - Matthew Henry (1662 - 1714) | 10:38 | na fila | |
+| 110 | A Destruição de Sodoma e Gomorra (Gn 19.24,25) - Matthew Henry (1662 - 1714) | 08:11 | na fila | |
+| 111 | A Punição da Mulher de Ló (Gn 19.26) - Matthew Henry (1662 - 1714) | 06:25 | na fila | |
+| 112 | A Consideração de Abraão e a Consideração de Deus (Gn 19.27-29) -   Matthew Henry (1662 - 1714) | 06:32 | na fila | |
+| 113 | A Desgraça de Ló (Gn 19.30-38) - Matthew Henry (1662 - 1714) | 13:50 | na fila | |
+| 114 | Abraão Nega que Sara é sua Esposa (Gn 20.1,2) - Matthew Henry (1662 - 1714) | 06:13 | na fila | |
+| 115 | Deus Fala em Sonhos a Abimeleque (Gn 20.3-7) - Matthew Henry (1662 -  1714) | 10:03 | na fila | |
