@@ -38,7 +38,8 @@
   "8bpvs0-gBsA",
   "1f6MWNzlbBw",
   "WySb_S0RZqY",
-  "l7JVwGCvses"
+  "l7JVwGCvses",
+  "9IXrNJO6qTs"
  ],
  "historico": [
   {
@@ -435,6 +436,17 @@
    "palavras": 1496,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/037-o-traslado-de-enoque-gn-5-21-24-matthew-henry-1662-1714.md",
+   "commit": "53de283e"
+  },
+  {
+   "id": "9IXrNJO6qTs",
+   "tag": "#MHGN038",
+   "titulo": "Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:16:03",
+   "segundos": 8.4,
+   "palavras": 362,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/038-metusalem-gn-5-25-27-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -445,13 +457,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "l7JVwGCvses",
-  "tag": "#MHGN037",
-  "titulo": "O Traslado de Enoque (Gn 5.21-24) - Matthew Henry (1662 - 1714)",
+  "msg_id": "9IXrNJO6qTs",
+  "tag": "#MHGN038",
+  "titulo": "Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 23.3,
-  "inicio": "2026-11-08 15:15:40",
+  "size_mb": 7.8,
+  "inicio": "2026-11-08 15:15:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
