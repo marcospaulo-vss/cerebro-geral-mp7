@@ -69,7 +69,8 @@
   "iW1Ffj5ba_M",
   "VRNewRIpnXY",
   "kwFNK32fajk",
-  "BMe7BrXXqEU"
+  "BMe7BrXXqEU",
+  "gP98bvaDWzU"
  ],
  "historico": [
   {
@@ -807,6 +808,17 @@
    "palavras": 2007,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/090-concerto-de-deus-com-abrao-gn-15-12-16-parte-4-matthew-henry-1662-1714.md",
+   "commit": "efb1aef7"
+  },
+  {
+   "id": "gP98bvaDWzU",
+   "tag": "#MHGN091",
+   "titulo": "O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:53:20",
+   "segundos": 10.5,
+   "palavras": 856,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/091-o-concerto-de-deus-com-abrao-gn-15-17-21-parte-5-matthew-henry-1662-17.md",
    "commit": ""
   }
  ],
@@ -839,13 +851,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "BMe7BrXXqEU",
-  "tag": "#MHGN090",
-  "titulo": "Concerto de Deus com Abrão (Gn 15.12-16) -  Parte 4 - Matthew Henry (1662 - 1714)",
+  "msg_id": "gP98bvaDWzU",
+  "tag": "#MHGN091",
+  "titulo": "O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 38.9,
-  "inicio": "2026-11-08 15:52:55",
+  "size_mb": 17.2,
+  "inicio": "2026-11-08 15:53:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

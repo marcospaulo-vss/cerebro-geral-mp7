@@ -99,7 +99,7 @@ atualizado: 2026-11-08
 | 88 | [O Concerto de Deus com Abrão (Gn 15.2-6) - Parte 2 - Matthew Henry (1662 - 1714)](088-o-concerto-de-deus-com-abrao-gn-15-2-6-parte-2-matthew-henry-1662-1714.md) | 15:56 | 1.673 | Legenda automática do YouTube (pt-orig) |
 | 89 | [O Concerto de Deus com Abrão (Gn 15.7-11) - Parte 3 - Matthew Henry (1662 - 1714)](089-o-concerto-de-deus-com-abrao-gn-15-7-11-parte-3-matthew-henry-1662-171.md) | 13:56 | 1.418 | Legenda automática do YouTube (pt-orig) |
 | 90 | [Concerto de Deus com Abrão (Gn 15.12-16) -  Parte 4 - Matthew Henry (1662 - 1714)](090-concerto-de-deus-com-abrao-gn-15-12-16-parte-4-matthew-henry-1662-1714.md) | 21:16 | 2.007 | Legenda automática do YouTube (pt-orig) |
-| 91 | O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714) | 09:22 | na fila | |
+| 91 | [O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714)](091-o-concerto-de-deus-com-abrao-gn-15-17-21-parte-5-matthew-henry-1662-17.md) | 09:22 | 856 | Legenda automática do YouTube (pt-orig) |
 | 92 | Abrão, Sarai e Agar (Gn 16.1-3) - Matthew Henry (1662 - 1714) | 08:52 | na fila | |
 | 93 | Abrão, Sarai e Agar (Gn 16.4-6) - Matthew Henry (1662 - 1714) | 10:10 | na fila | |
 | 94 | Abrão, Sarai e Agar (Gn 16.7-9) - Matthew Henry (1662 - 1714) | 08:09 | na fila | |
