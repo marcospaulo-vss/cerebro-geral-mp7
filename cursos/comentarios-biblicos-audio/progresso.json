@@ -157,7 +157,8 @@
   "Cfr3YzkO0pc",
   "vEP0vjTt3Ng",
   "-GraV7n6LkY",
-  "WLKQMWLDOjA"
+  "WLKQMWLDOjA",
+  "MzZA5hauYPg"
  ],
  "historico": [
   {
@@ -1863,6 +1864,17 @@
    "palavras": 1036,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/078-salmo-78-comentario-biblico-de-matthew-henry.md",
+   "commit": "c6d6f9aa"
+  },
+  {
+   "id": "MzZA5hauYPg",
+   "tag": "#MHSL079",
+   "titulo": "Salmo 79 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:59:42",
+   "segundos": 7.9,
+   "palavras": 403,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/079-salmo-79-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2019,13 +2031,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "WLKQMWLDOjA",
-  "tag": "#MHSL078",
-  "titulo": "Salmo 78 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "MzZA5hauYPg",
+  "tag": "#MHSL079",
+  "titulo": "Salmo 79 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.7,
-  "inicio": "2026-11-08 16:59:19",
+  "size_mb": 6.1,
+  "inicio": "2026-11-08 16:59:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
