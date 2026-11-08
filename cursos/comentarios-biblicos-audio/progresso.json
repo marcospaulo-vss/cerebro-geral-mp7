@@ -25,7 +25,8 @@
   "3GHvJisweEE",
   "6FWlUQud-Ws",
   "6x6myQSud0s",
-  "hEALNMFlXzM"
+  "hEALNMFlXzM",
+  "gXoSN4q6hR4"
  ],
  "historico": [
   {
@@ -279,6 +280,17 @@
    "palavras": 3139,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/023-a-sentenca-de-adao-e-proferida-as-consequencias-da-queda-gn-3-17-21-ma.md",
+   "commit": "5f63c40d"
+  },
+  {
+   "id": "gXoSN4q6hR4",
+   "tag": "#MHGN024",
+   "titulo": "Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714)",
+   "fim": "2026-11-08 15:12:41",
+   "segundos": 7.8,
+   "palavras": 1385,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/024-adao-e-eva-sao-expulsos-do-eden-gn-3-22-24-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -287,13 +299,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "hEALNMFlXzM",
-  "tag": "#MHGN023",
-  "titulo": "A Sentença de Adão É Proferida. As Consequências da Queda (Gn 3.17-21) - Matthew Henry (1662 -1714)",
+  "msg_id": "gXoSN4q6hR4",
+  "tag": "#MHGN024",
+  "titulo": "Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 49.0,
-  "inicio": "2026-11-08 15:12:19",
+  "size_mb": 22.3,
+  "inicio": "2026-11-08 15:12:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
