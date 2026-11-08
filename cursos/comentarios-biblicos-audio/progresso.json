@@ -201,7 +201,8 @@
   "PwEiaY-BifY",
   "iDa3LP2b78w",
   "-NPqDXJNdSQ",
-  "mg4Nyy0J7zM"
+  "mg4Nyy0J7zM",
+  "qZUUKwBOZOs"
  ],
  "historico": [
   {
@@ -2391,6 +2392,17 @@
    "palavras": 322,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/122-salmo-122-comentario-biblico-de-matthew-henry.md",
+   "commit": "394bfddb"
+  },
+  {
+   "id": "qZUUKwBOZOs",
+   "tag": "#MHSL123",
+   "titulo": "Salmo 123 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:10:28",
+   "segundos": 8.4,
+   "palavras": 339,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/123-salmo-123-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2547,13 +2559,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "mg4Nyy0J7zM",
-  "tag": "#MHSL122",
-  "titulo": "Salmo 122 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "qZUUKwBOZOs",
+  "tag": "#MHSL123",
+  "titulo": "Salmo 123 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.8,
-  "inicio": "2026-11-08 17:10:05",
+  "size_mb": 4.9,
+  "inicio": "2026-11-08 17:10:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
