@@ -44,7 +44,8 @@
   "dC58lP6IIek",
   "EcKZ4u0Sf7w",
   "5GyicFCdw7M",
-  "BAYyzlmTWKM"
+  "BAYyzlmTWKM",
+  "LxybyqdK1og"
  ],
  "historico": [
   {
@@ -507,6 +508,17 @@
    "palavras": 1552,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/064-a-profecia-de-noe-gn-9-24-27-matthew-henry-1662-1714.md",
+   "commit": "3b586f4e"
+  },
+  {
+   "id": "LxybyqdK1og",
+   "tag": "#MHGN065",
+   "titulo": "Os Anos de Vida de Noé (Gn 9 28,29) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:21:35",
+   "segundos": 8.4,
+   "palavras": 183,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/065-os-anos-de-vida-de-noe-gn-9-28-29-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -538,13 +550,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "BAYyzlmTWKM",
-  "tag": "#MHGN064",
-  "titulo": "A Profecia de Noé (Gn 9.24-27) - Matthew Henry (1662 - 1714)",
+  "msg_id": "LxybyqdK1og",
+  "tag": "#MHGN065",
+  "titulo": "Os Anos de Vida de Noé (Gn 9 28,29) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 25.3,
-  "inicio": "2026-11-08 15:21:12",
+  "size_mb": 5.1,
+  "inicio": "2026-11-08 15:21:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
