@@ -24,7 +24,8 @@
   "scXMRqpQeTk",
   "3GHvJisweEE",
   "6FWlUQud-Ws",
-  "6x6myQSud0s"
+  "6x6myQSud0s",
+  "hEALNMFlXzM"
  ],
  "historico": [
   {
@@ -267,6 +268,17 @@
    "palavras": 813,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/022-a-sentenca-de-eva-e-proferida-gn-3-16-matthew-henry-1662-1714.md",
+   "commit": "38d09c60"
+  },
+  {
+   "id": "hEALNMFlXzM",
+   "tag": "#MHGN023",
+   "titulo": "A Sentença de Adão É Proferida. As Consequências da Queda (Gn 3.17-21) - Matthew Henry (1662 -1714)",
+   "fim": "2026-11-08 15:12:27",
+   "segundos": 7.9,
+   "palavras": 3139,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/023-a-sentenca-de-adao-e-proferida-as-consequencias-da-queda-gn-3-17-21-ma.md",
    "commit": ""
   }
  ],
@@ -275,13 +287,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "6x6myQSud0s",
-  "tag": "#MHGN022",
-  "titulo": "A Sentença de Eva é Proferida (Gn 3.16) - Matthew Henry (1662 - 1714)",
+  "msg_id": "hEALNMFlXzM",
+  "tag": "#MHGN023",
+  "titulo": "A Sentença de Adão É Proferida. As Consequências da Queda (Gn 3.17-21) - Matthew Henry (1662 -1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 15.8,
-  "inicio": "2026-11-08 15:12:04",
+  "size_mb": 49.0,
+  "inicio": "2026-11-08 15:12:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
