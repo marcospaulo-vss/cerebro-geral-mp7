@@ -33,7 +33,8 @@
   "OkEVCwj9UIU",
   "r8D5A-y7uAc",
   "46zP47TiQ_c",
-  "jftTvDZNTMk"
+  "jftTvDZNTMk",
+  "d1acUNhiDS0"
  ],
  "historico": [
   {
@@ -375,6 +376,17 @@
    "palavras": 722,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/032-a-familia-de-lameque-gn-4-19-22-matthew-henry-1662-1714.md",
+   "commit": "4fb43431"
+  },
+  {
+   "id": "d1acUNhiDS0",
+   "tag": "#MHGN033",
+   "titulo": "A Família de Lameque [Continuação] - (Gn 4.23,24) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:14:50",
+   "segundos": 7.8,
+   "palavras": 809,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/033-a-familia-de-lameque-continuacao-gn-4-23-24-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -385,13 +397,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "jftTvDZNTMk",
-  "tag": "#MHGN032",
-  "titulo": "A Família de Lameque (Gn 4.19-22) - Matthew Henry (1662 - 1714)",
+  "msg_id": "d1acUNhiDS0",
+  "tag": "#MHGN033",
+  "titulo": "A Família de Lameque [Continuação] - (Gn 4.23,24) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 12.5,
-  "inicio": "2026-11-08 15:14:27",
+  "size_mb": 14.4,
+  "inicio": "2026-11-08 15:14:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
