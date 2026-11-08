@@ -219,7 +219,8 @@
   "efQcBfgyt0A",
   "i-J5Pe-n5CQ",
   "Ecbge7wECnI",
-  "D3ib-Bzl66A"
+  "D3ib-Bzl66A",
+  "zZZ3HC1yoGU"
  ],
  "historico": [
   {
@@ -2607,6 +2608,17 @@
    "palavras": 295,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/140-salmo-140-comentario-biblico-de-matthew-henry.md",
+   "commit": "32cc0ecf"
+  },
+  {
+   "id": "zZZ3HC1yoGU",
+   "tag": "#MHSL141",
+   "titulo": "Salmo 141 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:14:55",
+   "segundos": 8.1,
+   "palavras": 390,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/141-salmo-141-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2763,13 +2775,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "D3ib-Bzl66A",
-  "tag": "#MHSL140",
-  "titulo": "Salmo 140 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "zZZ3HC1yoGU",
+  "tag": "#MHSL141",
+  "titulo": "Salmo 141 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.1,
-  "inicio": "2026-11-08 17:14:32",
+  "size_mb": 6.8,
+  "inicio": "2026-11-08 17:14:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
