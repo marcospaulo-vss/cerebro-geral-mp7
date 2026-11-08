@@ -191,7 +191,8 @@
   "P53lLoeCth0",
   "0WoE8x8q8YM",
   "Pk2VCKP0HpA",
-  "9p51JJ_Z1MI"
+  "9p51JJ_Z1MI",
+  "6BxLFmmgbEs"
  ],
  "historico": [
   {
@@ -2271,6 +2272,17 @@
    "palavras": 403,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/112-salmo-112-comentario-biblico-de-matthew-henry.md",
+   "commit": "d948d39f"
+  },
+  {
+   "id": "6BxLFmmgbEs",
+   "tag": "#MHSL113",
+   "titulo": "Salmo 113 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:08:01",
+   "segundos": 8.2,
+   "palavras": 326,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/113-salmo-113-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2427,13 +2439,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "9p51JJ_Z1MI",
-  "tag": "#MHSL112",
-  "titulo": "Salmo 112 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "6BxLFmmgbEs",
+  "tag": "#MHSL113",
+  "titulo": "Salmo 113 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.8,
-  "inicio": "2026-11-08 17:07:38",
+  "size_mb": 4.9,
+  "inicio": "2026-11-08 17:07:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
