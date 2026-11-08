@@ -257,7 +257,8 @@
   "qKfWRwUD9X4",
   "Z36l8yuaWOw",
   "xvb71pXtE_0",
-  "DG7ZKwA6H_Q"
+  "DG7ZKwA6H_Q",
+  "5vXyhXJR5C4"
  ],
  "historico": [
   {
@@ -3063,6 +3064,17 @@
    "palavras": 3918,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/006-jo-capitulo-11-ao-14-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "3538c3de"
+  },
+  {
+   "id": "5vXyhXJR5C4",
+   "tag": "#WBJO007",
+   "titulo": "Jó - Capítulo 15 até o 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-08 17:24:12",
+   "segundos": 9.3,
+   "palavras": 3356,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/007-jo-capitulo-15-ate-o-17-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -3219,13 +3231,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "DG7ZKwA6H_Q",
-  "tag": "#WBJO006",
-  "titulo": "Jó | Capítulo 11 ao 14 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "5vXyhXJR5C4",
+  "tag": "#WBJO007",
+  "titulo": "Jó - Capítulo 15 até o 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 59.3,
-  "inicio": "2026-11-08 17:23:48",
+  "size_mb": 47.1,
+  "inicio": "2026-11-08 17:24:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
