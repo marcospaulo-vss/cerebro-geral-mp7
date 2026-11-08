@@ -186,7 +186,8 @@
   "Pe3qRjqFWDc",
   "MCoQG11O5Bw",
   "a8xbT8c4N-o",
-  "bZxv7TGbOSs"
+  "bZxv7TGbOSs",
+  "esx7FwIvNNc"
  ],
  "historico": [
   {
@@ -2211,6 +2212,17 @@
    "palavras": 823,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/107-salmo-107-comentario-biblico-de-matthew-henry.md",
+   "commit": "43ac8eaf"
+  },
+  {
+   "id": "esx7FwIvNNc",
+   "tag": "#MHSL108",
+   "titulo": "Salmo 108 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:06:48",
+   "segundos": 8.1,
+   "palavras": 176,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/108-salmo-108-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2367,13 +2379,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "bZxv7TGbOSs",
-  "tag": "#MHSL107",
-  "titulo": "Salmo 107 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "esx7FwIvNNc",
+  "tag": "#MHSL108",
+  "titulo": "Salmo 108 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 12.3,
-  "inicio": "2026-11-08 17:06:25",
+  "size_mb": 3.1,
+  "inicio": "2026-11-08 17:06:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
