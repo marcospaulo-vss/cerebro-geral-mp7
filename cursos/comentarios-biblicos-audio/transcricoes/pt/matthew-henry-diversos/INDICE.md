@@ -1,0 +1,33 @@
+---
+tipo: indice
+atualizado: 2026-11-08
+---
+
+# Matthew Henry · Comentário (trechos)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Comentário Bíblico de Matthew Henry](001-comentario-biblico-de-matthew-henry.md) | 01:55 | 147 | Legenda automática do YouTube (pt-orig) |
+| 2 | Comentário Bíblico de Matthew Henry · Sumário e Prefácio à Edição Brasileira | 04:54 | na fila | |
+| 3 | Gênesis 1 · Comentário Bíblico de Matthew Henry | 11:13 | na fila | |
+| 4 | Gênesis 2 · Comentário Bíblico de Matthew Henry | 14:54 | na fila | |
+| 5 | Gênesis 3 · Comentário Bíblico de Matthew Henry | 33:07 | na fila | |
+| 6 | Gênesis 4 · Comentário Bíblico de Matthew Henry | 15:57 | na fila | |
+| 7 | Gênesis 5 · Comentário Bíblico de Matthew Henry | 08:58 | na fila | |
+| 8 | Gênesis 6 · Comentário Bíblico de Matthew Henry | 13:52 | na fila | |
+| 9 | Gênesis 7 · Estevão Daniel | 11:16 | na fila | |
+| 10 | Gênesis 8 · Comentário Bíblico de Matthew Henry | 09:40 | na fila | |
+| 11 | Capítulo 9 · Comentário Bíblico de Matthew Henry | 13:48 | na fila | |
+| 12 | Gênesis 10 · Comentário Bíblico de Matthew Henry | 06:42 | na fila | |
+| 13 | Gênesis 11 · Comentário Bíblico de Matthew Henry | 08:43 | na fila | |
+| 14 | Gênesis 12 · Comentário Bíblico de Matthew Henry | 10:51 | na fila | |
+| 15 | Gênesis 13 · Comentário Bíblico de Matthew Henry | 10:58 | na fila | |
+| 16 | Gênesis 14 · Comentário Bíblico de Matthew Henry | 07:13 | na fila | |
+| 17 | Gênesis 15 · Comentário Bíblico de Matthew Henry | 08:01 | na fila | |
+| 18 | Gênesis 16 · Comentário Bíblico de Matthew Henry | 06:11 | na fila | |
+| 19 | Gênesis 17 · Comentário Bíblico de Matthew Henry | 06:24 | na fila | |
+| 20 | Gênesis 18 · Comentário Bíblico de Matthew Henry | 09:42 | na fila | |
+| 21 | Gênesis 19 · Comentário Bíblico de Matthew Henry | 05:03 | na fila | |
+| 22 | Gênesis 20 · Comentário Bíblico de Matthew Henry | 05:18 | na fila | |

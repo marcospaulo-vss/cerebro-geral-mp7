@@ -229,7 +229,8 @@
   "Yq_hRV3lwp0",
   "H6QUVPCSmVk",
   "tNw3Yc-5qro",
-  "_EdcT_9mHAI"
+  "_EdcT_9mHAI",
+  "dumPR7KDz7k"
  ],
  "historico": [
   {
@@ -2727,6 +2728,17 @@
    "palavras": 374,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/150-salmo-150-comentario-biblico-de-matthew-henry.md",
+   "commit": "aadcc787"
+  },
+  {
+   "id": "dumPR7KDz7k",
+   "tag": "#MHDV001",
+   "titulo": "Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:17:20",
+   "segundos": 8.3,
+   "palavras": 147,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/001-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2883,13 +2895,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "_EdcT_9mHAI",
-  "tag": "#MHSL150",
-  "titulo": "Salmo 150 - Comentário Bíblico de Matthew Henry",
-  "modulo": "Matthew Henry · Comentário de Salmos",
+  "msg_id": "dumPR7KDz7k",
+  "tag": "#MHDV001",
+  "titulo": "Comentário Bíblico de Matthew Henry",
+  "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.5,
-  "inicio": "2026-11-08 17:16:58",
+  "size_mb": 3.5,
+  "inicio": "2026-11-08 17:17:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
