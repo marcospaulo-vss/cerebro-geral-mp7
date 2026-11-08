@@ -72,7 +72,8 @@
   "BMe7BrXXqEU",
   "gP98bvaDWzU",
   "sRBvuohgGI4",
-  "q9yGfvMoMjM"
+  "q9yGfvMoMjM",
+  "o-O1fFgwOOw"
  ],
  "historico": [
   {
@@ -843,6 +844,17 @@
    "palavras": 882,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/093-abrao-sarai-e-agar-gn-16-4-6-matthew-henry-1662-1714.md",
+   "commit": "a77679ec"
+  },
+  {
+   "id": "o-O1fFgwOOw",
+   "tag": "#MHGN094",
+   "titulo": "Abrão, Sarai e Agar (Gn 16.7-9) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:54:05",
+   "segundos": 8.4,
+   "palavras": 775,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/094-abrao-sarai-e-agar-gn-16-7-9-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -875,13 +887,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "q9yGfvMoMjM",
-  "tag": "#MHGN093",
-  "titulo": "Abrão, Sarai e Agar (Gn 16.4-6) - Matthew Henry (1662 - 1714)",
+  "msg_id": "o-O1fFgwOOw",
+  "tag": "#MHGN094",
+  "titulo": "Abrão, Sarai e Agar (Gn 16.7-9) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 18.6,
-  "inicio": "2026-11-08 15:53:42",
+  "size_mb": 14.9,
+  "inicio": "2026-11-08 15:53:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
