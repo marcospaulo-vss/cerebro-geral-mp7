@@ -56,7 +56,8 @@
   "qM91zv84mbs",
   "Hv-8ng-Df2g",
   "PmIwxxBlZIQ",
-  "aEQQMUIPyGo"
+  "aEQQMUIPyGo",
+  "zOjDP5hKvnM"
  ],
  "historico": [
   {
@@ -651,6 +652,17 @@
    "palavras": 966,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/077-a-ida-de-abrao-ao-egito-gn-12-10-13-matthew-henry-1662-1714.md",
+   "commit": "aff4bbfc"
+  },
+  {
+   "id": "zOjDP5hKvnM",
+   "tag": "#MHGN078",
+   "titulo": "Abrão Nega que Sarai é sua Esposa (Gn 12.14-20) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:29:46",
+   "segundos": 7.9,
+   "palavras": 1305,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/078-abrao-nega-que-sarai-e-sua-esposa-gn-12-14-20-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -683,13 +695,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "aEQQMUIPyGo",
-  "tag": "#MHGN077",
-  "titulo": "A Ida de Abrão ao Egito (Gn 12.10-13) - Matthew Henry (1662 - 1714)",
+  "msg_id": "zOjDP5hKvnM",
+  "tag": "#MHGN078",
+  "titulo": "Abrão Nega que Sarai é sua Esposa (Gn 12.14-20) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 16.8,
-  "inicio": "2026-11-08 15:29:23",
+  "size_mb": 22.2,
+  "inicio": "2026-11-08 15:29:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
