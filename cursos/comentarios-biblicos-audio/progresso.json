@@ -130,7 +130,8 @@
   "A-fE-eKctoM",
   "CQoJLmCYz_A",
   "tMQ6G5wvBVc",
-  "bT_8juxFllI"
+  "bT_8juxFllI",
+  "O-d_Vr-UJmI"
  ],
  "historico": [
   {
@@ -1539,6 +1540,17 @@
    "palavras": 1285,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/051-salmo-51-comentario-biblico-de-matthew-henry.md",
+   "commit": "babe4e3c"
+  },
+  {
+   "id": "O-d_Vr-UJmI",
+   "tag": "#MHSL052",
+   "titulo": "Salmo 52 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:53:00",
+   "segundos": 8.1,
+   "palavras": 405,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/052-salmo-52-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1695,13 +1707,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "bT_8juxFllI",
-  "tag": "#MHSL051",
-  "titulo": "Salmo 51 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "O-d_Vr-UJmI",
+  "tag": "#MHSL052",
+  "titulo": "Salmo 52 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 21.6,
-  "inicio": "2026-11-08 16:52:37",
+  "size_mb": 6.6,
+  "inicio": "2026-11-08 16:52:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
