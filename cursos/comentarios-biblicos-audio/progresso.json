@@ -253,7 +253,8 @@
   "d4zfmDL6F5g",
   "vDup4X3mOPc",
   "fX_IgrHeSnY",
-  "VFiIJg2xhBA"
+  "VFiIJg2xhBA",
+  "qKfWRwUD9X4"
  ],
  "historico": [
   {
@@ -3015,6 +3016,17 @@
    "palavras": 909,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/002-jo-interludio-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "d6969f75"
+  },
+  {
+   "id": "qKfWRwUD9X4",
+   "tag": "#WBJO003",
+   "titulo": "Jó | Capítulo 4 ao 7 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-08 17:23:12",
+   "segundos": 7.7,
+   "palavras": 2906,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/003-jo-capitulo-4-ao-7-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3171,13 +3183,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "VFiIJg2xhBA",
-  "tag": "#WBJO002",
-  "titulo": "Jó | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "qKfWRwUD9X4",
+  "tag": "#WBJO003",
+  "titulo": "Jó | Capítulo 4 ao 7 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.4,
-  "inicio": "2026-11-08 17:22:50",
+  "size_mb": 48.7,
+  "inicio": "2026-11-08 17:23:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

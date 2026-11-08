@@ -11,7 +11,7 @@ atualizado: 2026-11-08
 |---|---|---|---|---|
 | 1 | [Jó · Capítulo 1 ao 3 · Comentário Bíblico Expositivo de Warren W. Wiersbe](001-jo-capitulo-1-ao-3-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 34:54 | 4.409 | Legenda automática do YouTube (pt-orig) |
 | 2 | [Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe](002-jo-interludio-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 08:57 | 909 | Legenda automática do YouTube (pt-orig) |
-| 3 | Jó · Capítulo 4 ao 7 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:36 | na fila | |
+| 3 | [Jó · Capítulo 4 ao 7 · Comentário Bíblico Expositivo de Warren W. Wiersbe](003-jo-capitulo-4-ao-7-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 26:36 | 2.906 | Legenda automática do YouTube (pt-orig) |
 | 4 | Jó · Capítulo 8 ao 10 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:03 | na fila | |
 | 5 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:46 | na fila | |
 | 6 | Jó · Capítulo 11 ao 14 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 32:23 | na fila | |
