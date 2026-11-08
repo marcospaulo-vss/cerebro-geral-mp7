@@ -93,7 +93,8 @@
   "pra4Z65j5i8",
   "ErUGutJAOAk",
   "3yxfyMPy0zQ",
-  "WflWVBgBitM"
+  "WflWVBgBitM",
+  "owSatS4eHc4"
  ],
  "historico": [
   {
@@ -1095,6 +1096,17 @@
    "palavras": 555,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/014-salmo-14-comentario-biblico-de-matthew-henry.md",
+   "commit": "6bcd363e"
+  },
+  {
+   "id": "owSatS4eHc4",
+   "tag": "#MHSL015",
+   "titulo": "Salmo 15 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:38:45",
+   "segundos": 8.2,
+   "palavras": 504,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/015-salmo-15-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1251,13 +1263,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "WflWVBgBitM",
-  "tag": "#MHSL014",
-  "titulo": "Salmo 14 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "owSatS4eHc4",
+  "tag": "#MHSL015",
+  "titulo": "Salmo 15 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.0,
-  "inicio": "2026-11-08 16:38:21",
+  "size_mb": 7.7,
+  "inicio": "2026-11-08 16:38:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
