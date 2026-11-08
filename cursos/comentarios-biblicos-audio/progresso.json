@@ -117,7 +117,8 @@
   "gfqkgfWyqfE",
   "0FE4fYX_bWE",
   "Mn865pBZIxo",
-  "7HcbRs5XSz8"
+  "7HcbRs5XSz8",
+  "7PU2AFn5Hhg"
  ],
  "historico": [
   {
@@ -1383,6 +1384,17 @@
    "palavras": 521,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/038-salmo-38-comentario-biblico-de-matthew-henry.md",
+   "commit": "2499aae0"
+  },
+  {
+   "id": "7PU2AFn5Hhg",
+   "tag": "#MHSL039",
+   "titulo": "Salmo 39 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:49:49",
+   "segundos": 8.2,
+   "palavras": 597,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/039-salmo-39-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1539,13 +1551,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "7HcbRs5XSz8",
-  "tag": "#MHSL038",
-  "titulo": "Salmo 38 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "7PU2AFn5Hhg",
+  "tag": "#MHSL039",
+  "titulo": "Salmo 39 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.7,
-  "inicio": "2026-11-08 16:49:25",
+  "size_mb": 8.9,
+  "inicio": "2026-11-08 16:49:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
