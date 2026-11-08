@@ -73,7 +73,8 @@
   "gP98bvaDWzU",
   "sRBvuohgGI4",
   "q9yGfvMoMjM",
-  "o-O1fFgwOOw"
+  "o-O1fFgwOOw",
+  "DcOUIwO99bQ"
  ],
  "historico": [
   {
@@ -855,6 +856,17 @@
    "palavras": 775,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/094-abrao-sarai-e-agar-gn-16-7-9-matthew-henry-1662-1714.md",
+   "commit": "65d4546b"
+  },
+  {
+   "id": "DcOUIwO99bQ",
+   "tag": "#MHGN095",
+   "titulo": "A Promessa a respeito de Ismael (Gn 16.10-14) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:54:20",
+   "segundos": 8.4,
+   "palavras": 1680,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/095-a-promessa-a-respeito-de-ismael-gn-16-10-14-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -887,13 +899,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "o-O1fFgwOOw",
-  "tag": "#MHGN094",
-  "titulo": "Abrão, Sarai e Agar (Gn 16.7-9) - Matthew Henry (1662 - 1714)",
+  "msg_id": "DcOUIwO99bQ",
+  "tag": "#MHGN095",
+  "titulo": "A Promessa a respeito de Ismael (Gn 16.10-14) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 14.9,
-  "inicio": "2026-11-08 15:53:57",
+  "size_mb": 31.1,
+  "inicio": "2026-11-08 15:54:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

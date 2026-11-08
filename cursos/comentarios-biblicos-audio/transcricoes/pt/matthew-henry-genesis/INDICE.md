@@ -103,7 +103,7 @@ atualizado: 2026-11-08
 | 92 | [Abrão. Sarai e Agar (Gn 16.1-3) - Matthew Henry (1662 - 1714)](092-abrao-sarai-e-agar-gn-16-1-3-matthew-henry-1662-1714.md) | 08:52 | 803 | Legenda automática do YouTube (pt-orig) |
 | 93 | [Abrão. Sarai e Agar (Gn 16.4-6) - Matthew Henry (1662 - 1714)](093-abrao-sarai-e-agar-gn-16-4-6-matthew-henry-1662-1714.md) | 10:10 | 882 | Legenda automática do YouTube (pt-orig) |
 | 94 | [Abrão. Sarai e Agar (Gn 16.7-9) - Matthew Henry (1662 - 1714)](094-abrao-sarai-e-agar-gn-16-7-9-matthew-henry-1662-1714.md) | 08:09 | 775 | Legenda automática do YouTube (pt-orig) |
-| 95 | A Promessa a respeito de Ismael (Gn 16.10-14) - Matthew Henry (1662 - 1714) | 17:00 | na fila | |
+| 95 | [A Promessa a respeito de Ismael (Gn 16.10-14) - Matthew Henry (1662 - 1714)](095-a-promessa-a-respeito-de-ismael-gn-16-10-14-matthew-henry-1662-1714.md) | 17:00 | 1.680 | Legenda automática do YouTube (pt-orig) |
 | 96 | O Nascimento de Ismael (Gn 16.15,16) - Matthew Henry (1662 - 1714) | 02:26 | na fila | |
 | 97 | O Concerto com Abraão é Renovado (Gn 17.1- 3) - Matthew Henry (1662 - 1714) | 11:59 | na fila | |
 | 98 | O Concerto com Abraão é Renovado (Gn 17.4-6) - Matthew Henry (1662 - 1714) | 06:36 | na fila | |
