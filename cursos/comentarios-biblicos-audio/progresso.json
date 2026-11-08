@@ -26,7 +26,8 @@
   "6FWlUQud-Ws",
   "6x6myQSud0s",
   "hEALNMFlXzM",
-  "gXoSN4q6hR4"
+  "gXoSN4q6hR4",
+  "o3qAELz3GaM"
  ],
  "historico": [
   {
@@ -291,6 +292,17 @@
    "palavras": 1385,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/024-adao-e-eva-sao-expulsos-do-eden-gn-3-22-24-matthew-henry-1662-1714.md",
+   "commit": "658ae249"
+  },
+  {
+   "id": "o3qAELz3GaM",
+   "tag": "#MHGN025",
+   "titulo": "Caim e Abel (Gn 4.1,2) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:12:55",
+   "segundos": 7.6,
+   "palavras": 893,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/025-caim-e-abel-gn-4-1-2-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -299,13 +311,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "gXoSN4q6hR4",
-  "tag": "#MHGN024",
-  "titulo": "Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714)",
+  "msg_id": "o3qAELz3GaM",
+  "tag": "#MHGN025",
+  "titulo": "Caim e Abel (Gn 4.1,2) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 22.3,
-  "inicio": "2026-11-08 15:12:33",
+  "size_mb": 15.9,
+  "inicio": "2026-11-08 15:12:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -33,7 +33,7 @@ atualizado: 2026-11-08
 | 22 | [A Sentença de Eva é Proferida (Gn 3.16) - Matthew Henry (1662 - 1714)](022-a-sentenca-de-eva-e-proferida-gn-3-16-matthew-henry-1662-1714.md) | 08:39 | 813 | Legenda automática do YouTube (pt-orig) |
 | 23 | [A Sentença de Adão É Proferida. As Consequências da Queda (Gn 3.17-21) - Matthew Henry (1662 -1714)](023-a-sentenca-de-adao-e-proferida-as-consequencias-da-queda-gn-3-17-21-ma.md) | 26:45 | 3.139 | Legenda automática do YouTube (pt-orig) |
 | 24 | [Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714)](024-adao-e-eva-sao-expulsos-do-eden-gn-3-22-24-matthew-henry-1662-1714.md) | 12:12 | 1.385 | Legenda automática do YouTube (pt-orig) |
-| 25 | Caim e Abel (Gn 4.1,2) - Matthew Henry (1662 - 1714) | 08:42 | na fila | |
+| 25 | [Caim e Abel (Gn 4.1.2) - Matthew Henry (1662 - 1714)](025-caim-e-abel-gn-4-1-2-matthew-henry-1662-1714.md) | 08:42 | 893 | Legenda automática do YouTube (pt-orig) |
 | 26 | Caim e Abel (Gn 4.3-5) - Matthew Henry (1662 - 1714) | 14:21 | na fila | |
 | 27 | Caim e Abel (Gn 4.6,7) - Matthew Henry (1662 - 1714) | 12:40 | na fila | |
 | 28 | Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714) | 09:28 | na fila | |
