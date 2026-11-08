@@ -27,7 +27,7 @@ atualizado: 2026-11-08
 | 16 | [Salmo 16 - Comentário Bíblico de Matthew Henry](016-salmo-16-comentario-biblico-de-matthew-henry.md) | 06:23 | 741 | Legenda automática do YouTube (pt-orig) |
 | 17 | [Salmo 17 - Comentário Bíblico de Matthew Henry](017-salmo-17-comentario-biblico-de-matthew-henry.md) | 07:56 | 903 | Legenda automática do YouTube (pt-orig) |
 | 18 | [Salmo 18 - Comentário Bíblico de Matthew Henry](018-salmo-18-comentario-biblico-de-matthew-henry.md) | 08:32 | 989 | Legenda automática do YouTube (pt-orig) |
-| 19 | Salmo 19 - Comentário Bíblico de Matthew Henry | 07:35 | na fila | |
+| 19 | [Salmo 19 - Comentário Bíblico de Matthew Henry](019-salmo-19-comentario-biblico-de-matthew-henry.md) | 07:35 | 873 | Legenda automática do YouTube (pt-orig) |
 | 20 | Salmo 20 - Comentário Bíblico de Matthew Henry | 03:10 | na fila | |
 | 21 | Salmo 21 - Comentário Bíblico de Matthew Henry | 03:30 | na fila | |
 | 22 | Salmo 22 - Comentário Bíblico de Matthew Henry | 09:17 | na fila | |
