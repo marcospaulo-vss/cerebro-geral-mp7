@@ -195,7 +195,8 @@
   "6BxLFmmgbEs",
   "LvuiFO0gsAk",
   "Sza7uOBs1-c",
-  "6L2bclY9vrc"
+  "6L2bclY9vrc",
+  "xctQya49M_4"
  ],
  "historico": [
   {
@@ -2319,6 +2320,17 @@
    "palavras": 718,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/116-salmo-116-comentario-biblico-de-matthew-henry.md",
+   "commit": "991aacb6"
+  },
+  {
+   "id": "xctQya49M_4",
+   "tag": "#MHSL117",
+   "titulo": "Salmo 117 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:08:59",
+   "segundos": 7.9,
+   "palavras": 234,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/117-salmo-117-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2475,13 +2487,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "6L2bclY9vrc",
-  "tag": "#MHSL116",
-  "titulo": "Salmo 116 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "xctQya49M_4",
+  "tag": "#MHSL117",
+  "titulo": "Salmo 117 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 11.4,
-  "inicio": "2026-11-08 17:08:36",
+  "size_mb": 3.4,
+  "inicio": "2026-11-08 17:08:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
