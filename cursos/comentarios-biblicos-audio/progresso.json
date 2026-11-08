@@ -115,7 +115,8 @@
   "umb3Cs4UdTk",
   "vIJ4fuUzNkg",
   "gfqkgfWyqfE",
-  "0FE4fYX_bWE"
+  "0FE4fYX_bWE",
+  "Mn865pBZIxo"
  ],
  "historico": [
   {
@@ -1359,6 +1360,17 @@
    "palavras": 522,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/036-salmo-36-comentario-biblico-de-matthew-henry.md",
+   "commit": "3504cd48"
+  },
+  {
+   "id": "Mn865pBZIxo",
+   "tag": "#MHSL037",
+   "titulo": "Salmo 37 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:49:19",
+   "segundos": 8.2,
+   "palavras": 1075,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/037-salmo-37-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1515,13 +1527,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "0FE4fYX_bWE",
-  "tag": "#MHSL036",
-  "titulo": "Salmo 36 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "Mn865pBZIxo",
+  "tag": "#MHSL037",
+  "titulo": "Salmo 37 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.8,
-  "inicio": "2026-11-08 16:48:56",
+  "size_mb": 17.4,
+  "inicio": "2026-11-08 16:49:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
