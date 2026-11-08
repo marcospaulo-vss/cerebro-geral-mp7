@@ -91,7 +91,8 @@
   "d9B_v3kp8P0",
   "MPkaQJKPesg",
   "pra4Z65j5i8",
-  "ErUGutJAOAk"
+  "ErUGutJAOAk",
+  "3yxfyMPy0zQ"
  ],
  "historico": [
   {
@@ -1071,6 +1072,17 @@
    "palavras": 425,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/012-salmo-12-comentario-biblico-de-matthew-henry.md",
+   "commit": "f81e9b71"
+  },
+  {
+   "id": "3yxfyMPy0zQ",
+   "tag": "#MHSL013",
+   "titulo": "Salmo 13 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:38:15",
+   "segundos": 8.1,
+   "palavras": 470,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/013-salmo-13-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1227,13 +1239,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "ErUGutJAOAk",
-  "tag": "#MHSL012",
-  "titulo": "Salmo 12 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "3yxfyMPy0zQ",
+  "tag": "#MHSL013",
+  "titulo": "Salmo 13 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.2,
-  "inicio": "2026-11-08 16:37:52",
+  "size_mb": 7.5,
+  "inicio": "2026-11-08 16:38:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
