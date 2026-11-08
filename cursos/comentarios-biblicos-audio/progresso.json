@@ -212,7 +212,8 @@
   "JodNXyKRCDo",
   "QreMY2XDJQM",
   "Rw7FIiUUbA8",
-  "ZC-3HxHKgO0"
+  "ZC-3HxHKgO0",
+  "YpX4xfjuD_0"
  ],
  "historico": [
   {
@@ -2523,6 +2524,17 @@
    "palavras": 238,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/133-salmo-133-comentario-biblico-de-matthew-henry.md",
+   "commit": "59da3a88"
+  },
+  {
+   "id": "YpX4xfjuD_0",
+   "tag": "#MHSL134",
+   "titulo": "Salmo 134 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:13:09",
+   "segundos": 8.0,
+   "palavras": 148,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/134-salmo-134-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2679,13 +2691,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "ZC-3HxHKgO0",
-  "tag": "#MHSL133",
-  "titulo": "Salmo 133 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "YpX4xfjuD_0",
+  "tag": "#MHSL134",
+  "titulo": "Salmo 134 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.2,
-  "inicio": "2026-11-08 17:12:46",
+  "size_mb": 2.4,
+  "inicio": "2026-11-08 17:13:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

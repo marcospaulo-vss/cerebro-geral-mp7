@@ -142,7 +142,7 @@ atualizado: 2026-11-08
 | 131 | [Salmo 131 - Comentário Bíblico de Matthew Henry](131-salmo-131-comentario-biblico-de-matthew-henry.md) | 02:53 | 344 | Legenda automática do YouTube (pt-orig) |
 | 132 | [Salmo 132 - Comentário Bíblico de Matthew Henry](132-salmo-132-comentario-biblico-de-matthew-henry.md) | 03:25 | 461 | Legenda automática do YouTube (pt-orig) |
 | 133 | [Salmo 133 - Comentário Bíblico de Matthew Henry](133-salmo-133-comentario-biblico-de-matthew-henry.md) | 01:46 | 238 | Legenda automática do YouTube (pt-orig) |
-| 134 | Salmo 134 - Comentário Bíblico de Matthew Henry | 01:18 | na fila | |
+| 134 | [Salmo 134 - Comentário Bíblico de Matthew Henry](134-salmo-134-comentario-biblico-de-matthew-henry.md) | 01:18 | 148 | Legenda automática do YouTube (pt-orig) |
 | 135 | Salmo 135 - Comentário Bíblico de Matthew Henry | 02:11 | na fila | |
 | 136 | Salmo 136 - Comentário Bíblico de Matthew Henry | 02:46 | na fila | |
 | 137 | Salmo 137 - Comentário Bíblico de Matthew Henry | 02:14 | na fila | |
