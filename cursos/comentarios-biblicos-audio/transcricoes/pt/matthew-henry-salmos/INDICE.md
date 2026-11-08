@@ -49,7 +49,7 @@ atualizado: 2026-11-08
 | 38 | [Salmo 38 - Comentário Bíblico de Matthew Henry](038-salmo-38-comentario-biblico-de-matthew-henry.md) | 04:13 | 521 | Legenda automática do YouTube (pt-orig) |
 | 39 | [Salmo 39 - Comentário Bíblico de Matthew Henry](039-salmo-39-comentario-biblico-de-matthew-henry.md) | 04:51 | 597 | Legenda automática do YouTube (pt-orig) |
 | 40 | [Salmo 40 - Comentário Bíblico de Matthew Henry](040-salmo-40-comentario-biblico-de-matthew-henry.md) | 05:02 | 632 | Legenda automática do YouTube (pt-orig) |
-| 41 | Salmo 41 - Comentário Bíblico de Matthew Henry | 02:36 | na fila | |
+| 41 | [Salmo 41 - Comentário Bíblico de Matthew Henry](041-salmo-41-comentario-biblico-de-matthew-henry.md) | 02:36 | 314 | Legenda automática do YouTube (pt-orig) |
 | 42 | Salmo 42 - Comentário Bíblico de Matthew Henry | 04:04 | na fila | |
 | 43 | Salmo 43 - Comentário Bíblico de Matthew Henry | 02:29 | na fila | |
 | 44 | Salmo 44 - Comentário Bíblico de Matthew Henry | 04:24 | na fila | |
