@@ -86,7 +86,8 @@
   "O6eO8XkxKxw",
   "fHyF0qTS018",
   "CZjOUZMS56o",
-  "vs_yAtNhANc"
+  "vs_yAtNhANc",
+  "RHy7Iy6JcY4"
  ],
  "historico": [
   {
@@ -1011,6 +1012,17 @@
    "palavras": 424,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/007-salmo-7-comentario-biblico-de-matthew-henry.md",
+   "commit": "6465bbe7"
+  },
+  {
+   "id": "RHy7Iy6JcY4",
+   "tag": "#MHSL008",
+   "titulo": "Salmo 8 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:37:01",
+   "segundos": 7.6,
+   "palavras": 451,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/008-salmo-8-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1167,13 +1179,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "vs_yAtNhANc",
-  "tag": "#MHSL007",
-  "titulo": "Salmo 7 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "RHy7Iy6JcY4",
+  "tag": "#MHSL008",
+  "titulo": "Salmo 8 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.3,
-  "inicio": "2026-11-08 16:36:38",
+  "size_mb": 7.1,
+  "inicio": "2026-11-08 16:36:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
