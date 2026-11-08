@@ -94,7 +94,7 @@ atualizado: 2026-11-08
 | 83 | [Ló é Levado Cativo (Gn 14.1-120 - Matthew Henry (1662 - 1714)](083-lo-e-levado-cativo-gn-14-1-120-matthew-henry-1662-1714.md) | 11:50 | 1.197 | Legenda automática do YouTube (pt-orig) |
 | 84 | [Ló é Levado Cativo e Libertado (Gn 14.13-16) - Matthew Henry (1662 - 1714)](084-lo-e-levado-cativo-e-libertado-gn-14-13-16-matthew-henry-1662-1714.md) | 15:06 | 1.478 | Legenda automática do YouTube (pt-orig) |
 | 85 | [O Encontro de Abrão com Melquisedeque (Gn 14.17-20) - Matthew Henry (1662 - 1714)](085-o-encontro-de-abrao-com-melquisedeque-gn-14-17-20-matthew-henry-1662-1.md) | 12:11 | 1.223 | Legenda automática do YouTube (pt-orig) |
-| 86 | O Desinteresse de Abrão (Gn 14.21-24) - Matthew Henry (1662 - 1714) | 11:28 | na fila | |
+| 86 | [O Desinteresse de Abrão (Gn 14.21-24) - Matthew Henry (1662 - 1714)](086-o-desinteresse-de-abrao-gn-14-21-24-matthew-henry-1662-1714.md) | 11:28 | 1.218 | Legenda automática do YouTube (pt-orig) |
 | 87 | O Concerto de Deus com Abrão (Gn 15.1) - Parte 1 - Matthew Henry (1662 -  1714) | 08:25 | na fila | |
 | 88 | O Concerto de Deus com Abrão (Gn 15.2-6) - Parte 2 - Matthew Henry (1662 - 1714) | 15:56 | na fila | |
 | 89 | O Concerto de Deus com Abrão (Gn 15.7-11) - Parte 3 - Matthew Henry (1662 - 1714) | 13:56 | na fila | |

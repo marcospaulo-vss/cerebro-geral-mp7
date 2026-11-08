@@ -64,7 +64,8 @@
   "6EoxUQgvn3U",
   "EvxNobcIXiM",
   "nIZPRIw8r5M",
-  "3irSP1F1BEs"
+  "3irSP1F1BEs",
+  "ZpY7AW9T0xg"
  ],
  "historico": [
   {
@@ -747,6 +748,17 @@
    "palavras": 1223,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/085-o-encontro-de-abrao-com-melquisedeque-gn-14-17-20-matthew-henry-1662-1.md",
+   "commit": "6d4320e5"
+  },
+  {
+   "id": "ZpY7AW9T0xg",
+   "tag": "#MHGN086",
+   "titulo": "O Desinteresse de Abrão (Gn 14.21-24) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:31:45",
+   "segundos": 7.6,
+   "palavras": 1218,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/086-o-desinteresse-de-abrao-gn-14-21-24-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -779,13 +791,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "3irSP1F1BEs",
-  "tag": "#MHGN085",
-  "titulo": "O Encontro de Abrão com Melquisedeque (Gn 14.17-20) - Matthew Henry (1662 - 1714)",
+  "msg_id": "ZpY7AW9T0xg",
+  "tag": "#MHGN086",
+  "titulo": "O Desinteresse de Abrão (Gn 14.21-24) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 22.3,
-  "inicio": "2026-11-08 15:31:22",
+  "size_mb": 21.0,
+  "inicio": "2026-11-08 15:31:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
