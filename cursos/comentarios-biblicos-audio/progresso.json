@@ -120,7 +120,8 @@
   "7HcbRs5XSz8",
   "7PU2AFn5Hhg",
   "J1oG8Zi_2K4",
-  "Q3Gda4220ns"
+  "Q3Gda4220ns",
+  "qUdj33oYyMs"
  ],
  "historico": [
   {
@@ -1419,6 +1420,17 @@
    "palavras": 314,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/041-salmo-41-comentario-biblico-de-matthew-henry.md",
+   "commit": "bdf917fc"
+  },
+  {
+   "id": "qUdj33oYyMs",
+   "tag": "#MHSL042",
+   "titulo": "Salmo 42 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:50:33",
+   "segundos": 7.9,
+   "palavras": 480,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/042-salmo-42-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1575,13 +1587,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Q3Gda4220ns",
-  "tag": "#MHSL041",
-  "titulo": "Salmo 41 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "qUdj33oYyMs",
+  "tag": "#MHSL042",
+  "titulo": "Salmo 42 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.8,
-  "inicio": "2026-11-08 16:50:10",
+  "size_mb": 7.4,
+  "inicio": "2026-11-08 16:50:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
