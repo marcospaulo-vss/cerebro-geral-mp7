@@ -177,7 +177,8 @@
   "FOKQw0cyqu0",
   "jTusYR2fp4E",
   "qg5PLTSPVFc",
-  "xCUCR8PmMB0"
+  "xCUCR8PmMB0",
+  "kRFlhiNvVVM"
  ],
  "historico": [
   {
@@ -2103,6 +2104,17 @@
    "palavras": 351,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/098-salmo-98-comentario-biblico-de-matthew-henry.md",
+   "commit": "6fd7ee35"
+  },
+  {
+   "id": "kRFlhiNvVVM",
+   "tag": "#MHSL099",
+   "titulo": "Salmo 99 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:04:38",
+   "segundos": 7.9,
+   "palavras": 234,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/099-salmo-99-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2259,13 +2271,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "xCUCR8PmMB0",
-  "tag": "#MHSL098",
-  "titulo": "Salmo 98 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "kRFlhiNvVVM",
+  "tag": "#MHSL099",
+  "titulo": "Salmo 99 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.0,
-  "inicio": "2026-11-08 17:04:15",
+  "size_mb": 3.3,
+  "inicio": "2026-11-08 17:04:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
