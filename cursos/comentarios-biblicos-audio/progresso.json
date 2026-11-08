@@ -240,7 +240,8 @@
   "36pXJn_DZ1E",
   "zXs2pqAGM2k",
   "ptVq-jL-Phw",
-  "Dnp4mDMoPSw"
+  "Dnp4mDMoPSw",
+  "sbGnjw7_aFA"
  ],
  "historico": [
   {
@@ -2859,6 +2860,17 @@
    "palavras": 1569,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/011-capitulo-9-comentario-biblico-de-matthew-henry.md",
+   "commit": "20bc9bfa"
+  },
+  {
+   "id": "sbGnjw7_aFA",
+   "tag": "#MHDV012",
+   "titulo": "Gênesis 10 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:20:03",
+   "segundos": 8.1,
+   "palavras": 756,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/012-genesis-10-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -3015,13 +3027,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Dnp4mDMoPSw",
-  "tag": "#MHDV011",
-  "titulo": "Capítulo 9 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "sbGnjw7_aFA",
+  "tag": "#MHDV012",
+  "titulo": "Gênesis 10 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 25.3,
-  "inicio": "2026-11-08 17:19:40",
+  "size_mb": 12.3,
+  "inicio": "2026-11-08 17:19:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
