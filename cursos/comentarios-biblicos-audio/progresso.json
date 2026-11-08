@@ -152,7 +152,8 @@
   "RRdtMKtrvPQ",
   "iLRRkBHjjp0",
   "3sS0jopO8Q0",
-  "lIlaZ6sjvdk"
+  "lIlaZ6sjvdk",
+  "NQUliIj7ZWo"
  ],
  "historico": [
   {
@@ -1803,6 +1804,17 @@
    "palavras": 1051,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/073-salmo-73-comentario-biblico-de-matthew-henry.md",
+   "commit": "dfba106e"
+  },
+  {
+   "id": "NQUliIj7ZWo",
+   "tag": "#MHSL074",
+   "titulo": "Salmo 74 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:58:28",
+   "segundos": 7.6,
+   "palavras": 509,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/074-salmo-74-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1959,13 +1971,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "lIlaZ6sjvdk",
-  "tag": "#MHSL073",
-  "titulo": "Salmo 73 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "NQUliIj7ZWo",
+  "tag": "#MHSL074",
+  "titulo": "Salmo 74 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.4,
-  "inicio": "2026-11-08 16:58:04",
+  "size_mb": 8.3,
+  "inicio": "2026-11-08 16:58:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
