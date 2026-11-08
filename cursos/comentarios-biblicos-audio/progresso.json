@@ -52,7 +52,8 @@
   "-949lWUb4Pk",
   "Jbo5hV_ONpE",
   "MZXBFxnd6qU",
-  "5pLnYkeBy2A"
+  "5pLnYkeBy2A",
+  "qM91zv84mbs"
  ],
  "historico": [
   {
@@ -603,6 +604,17 @@
    "palavras": 724,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/073-as-geracoes-de-tera-gn-11-27-32-matthew-henry-1662-1714.md",
+   "commit": "236dc9d2"
+  },
+  {
+   "id": "qM91zv84mbs",
+   "tag": "#MHGN074",
+   "titulo": "O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:28:47",
+   "segundos": 8.3,
+   "palavras": 2002,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/074-o-chamado-de-abrao-gn-12-1-3-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -635,13 +647,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "5pLnYkeBy2A",
-  "tag": "#MHGN073",
-  "titulo": "As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714)",
+  "msg_id": "qM91zv84mbs",
+  "tag": "#MHGN074",
+  "titulo": "O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 13.4,
-  "inicio": "2026-11-08 15:28:24",
+  "size_mb": 32.7,
+  "inicio": "2026-11-08 15:28:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
