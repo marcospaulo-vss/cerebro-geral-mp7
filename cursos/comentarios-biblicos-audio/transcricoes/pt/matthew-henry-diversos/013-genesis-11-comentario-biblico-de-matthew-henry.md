@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário (trechos)"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 13
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=SCOGsLhZ_bQ
+duracao: 08:43
+palavras: 1028
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Gênesis 11 | Comentário Bíblico de Matthew Henry
+
+> Matthew Henry · Comentário (trechos), leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=SCOGsLhZ_bQ)
+
+**[00:03](https://youtu.be/SCOGsLhZ_bQ?t=3)** comentário bíblico Matthew Matthew Matthew Henry Gênesis Capítulo 11 Versículo a 4 uma só linguagem em todo mundo a construção de Babel 5 a 9 a confusão das línguas a dispersão dos construtores de Babel 10 a 26 Os descendentes de 100 27 32 Tera o pai de Abraão avô de ló a viagem a Arábia Versículos 1 a 4 com rapidamente os homens Se Esqueceram dos juízes mais graves e voltaram aos seus crimes anteriores mesmo estando a devastação do dilúvio perante os seus olhos ainda que tenham vindo da semente do justo Noé Mesmo durante a sua vida maldade aumenta de forma excessiva Nada Além da Graça santificadora do Espírito Santo é capaz de tirar a Luxúria pecaminosa da vontade humana e a depravação que existe no coração do homem o propósito de Deus era que a humanidade formasse muitas Nações e povoasse toda a terra desprezando a Vontade Divina encontrariando o conselho
+
+**[01:22](https://youtu.be/SCOGsLhZ_bQ?t=82)** de Noé a maioria da humanidade O Nilce para edificar uma cidade uma torre que eles impedisse de serem dispersos a idolatria teve início e Babel chegou a ser uma de suas principais sedes fizeram-se muito mais ousados e decididos entre si aprendamos a estimular nos mutuamente ao amor e as boas obras assim como os pecadores se incitam e alertam uns aos outros para a prática das más obras 5 a 9 existe nesta passagem uma expressão conforme a maneira dos homens desceu o senhor para ver a cidade Deus é justo e bom em tudo que faz contra o pecado e os pecadores e não Condena alguém sem antes ouviu o pio Eber não se encontra neste grupo ímpio Pois tanto ele como seus são chamados filhos de Deus a sua alma não se uniu a assembleia destes Filhos dos Homens o senhor permitiu que eles chegassem a certo
+
+**[02:41](https://youtu.be/SCOGsLhZ_bQ?t=161)** ponto para que as obras de suas mãos pelas quais prometiam a si mesmos uma duradoura para sua própria reprovação eterna Deus tem finalidades sábios e santas ao permitir que os inimigos de sua glória executem grande medida os seus maus projetos e prosperem por um longo período de tempo observe a sabedoria misericórdia de Deus nos métodos que ele empreendeu para desfazer esse projeto de construção observa ainda misericórdia de Deus ao não permitir que o castigo fosse igual a ofensa ele não nos trata conforme merecem os nossos pecados observa a sabedoria do Senhor ao estabelecer uma forma segura de obter os procedimentos deles Se não fossem capazes de entender-se não poderiam ajudar um ao outro este fato os apartamentos do trabalho de edificação Deus possui diversos meios que são eficazes para frustrar e derrotar os projetos de homens orgulhosos que se posicionam ao contrários a ele e em particular dividem nos entre si mesmos
+
+**[04:01](https://youtu.be/SCOGsLhZ_bQ?t=241)** Apesar de sua unidade e obstinação Deus estava acima deles pois quem jamais endureceu contra Ele o seu coração e prosperou a linguagem daqueles homens foi confundida Esta é a razão pela qual todos nós sofremos até hoje as dores e os problemas pertinentes ao aprendizado dos idiomas tudo isto por causa da rebeldia de nossos antepassados ora quantas infelizes disputas e pelejas de palavras surgem porque uns entendem mal as expressões dos outros dos outros e por tudo que sabemos devido a esta confusão de línguas eles deixaram de ficar a cidade a confusão de suas lindas são somente não somente os incapacitou de ajudar-se mutuamente mas também foi uma atitude que veio das mãos do senhor Contra Eles é uma atitude sabe abandonar imediatamente tudo que venhamos a perceber ser contrário é a vontade de Deus o senhor pode destruir e reduzir a nada todas as artes e desígnios dos construtores de Babel
+
+**[05:21](https://youtu.be/SCOGsLhZ_bQ?t=321)** não existe nem sabedoria nem conselho que possam levantar-se contra o senhor os contra os construtores partiram para os países e lugares para eles designados conforme as suas famílias e os idiomas que falavam os filhos os homens jamais tornaram reunir-se até o grande dia em que o filho do homem se assente no trono de sua glória e todas as nações se reúnam diante dele Versículo 10 a 26 aqui está imaginagogia uma lista de nomes que termina em Abraão o amigo de Deus e que assim conduz a Cristo que é a semente Prometida e por isso filho deste Patriarca nada mais está registrado além de seus nomes de idade parece que o Espírito Santo apressou-se a passar deles para história de Abraão com pouco sabemos sobre a história dos que passaram antes de nós por este mundo mesmo sobre os que viveram nos mesmos lugares em que hoje habitamos igualmente daqueles que vivem em lugares distantes
+
+**[06:39](https://youtu.be/SCOGsLhZ_bQ?t=399)** temos muita a fazer para dirigir a nossa própria obra quando a terra começou a ser povoada a vida dos homens começou a ser abreviada esta foi mais uma sábia disposição da providência divina Versículo 27 ao 32 Aqui começa a história de Abraão cujo nome é famoso Em ambos testamentos até mesmo os filhos de Heber tornaram-se Adoradores de falsos Deuses os que pela graça são herdeiros da terra prometida deveriam lembrar-se Qual é a terra de seu nascimento Isto é qual era o seu estado corrupto e pecador por natureza os irmãos de Abraão eram na hora de cuja familiar que Jacó tiveram as suas esposas e a que morreu antes de seu pai eterno e era o pai de lá os filhos não podem ter a certeza de que viverão mais do que os seus genitores Arão morreu antes da feliz saída de sua família deste país idolatra é Nossa responsabilidade apressarmos a sair de nosso estado natural a não ser que a morte nos Surpreenda nele
+
+**[07:58](https://youtu.be/SCOGsLhZ_bQ?t=478)** aqui Lemos sobre a saída de Abraão de ur dos caldeus com seu pai terra o seu sobrinho e o restante de sua família em obediência é a chamada de Deus este Capítulo nos deixa na metade do caminho de uva e Canaã onde morar até a morte de terra muitos chegam Aran e com tudo não entram não estão longe do Reino de Deus porém nunca chegam até ele se Deus quiser amanhã Capítulo 12 de Gênesis comentário bíblico de

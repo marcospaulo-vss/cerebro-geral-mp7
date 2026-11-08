@@ -21,7 +21,7 @@ atualizado: 2026-11-08
 | 10 | [Gênesis 8 · Comentário Bíblico de Matthew Henry](010-genesis-8-comentario-biblico-de-matthew-henry.md) | 09:40 | 1.146 | Legenda automática do YouTube (pt-orig) |
 | 11 | [Capítulo 9 · Comentário Bíblico de Matthew Henry](011-capitulo-9-comentario-biblico-de-matthew-henry.md) | 13:48 | 1.569 | Legenda automática do YouTube (pt-orig) |
 | 12 | [Gênesis 10 · Comentário Bíblico de Matthew Henry](012-genesis-10-comentario-biblico-de-matthew-henry.md) | 06:42 | 756 | Legenda automática do YouTube (pt-orig) |
-| 13 | Gênesis 11 · Comentário Bíblico de Matthew Henry | 08:43 | na fila | |
+| 13 | [Gênesis 11 · Comentário Bíblico de Matthew Henry](013-genesis-11-comentario-biblico-de-matthew-henry.md) | 08:43 | 1.028 | Legenda automática do YouTube (pt-orig) |
 | 14 | Gênesis 12 · Comentário Bíblico de Matthew Henry | 10:51 | na fila | |
 | 15 | Gênesis 13 · Comentário Bíblico de Matthew Henry | 10:58 | na fila | |
 | 16 | Gênesis 14 · Comentário Bíblico de Matthew Henry | 07:13 | na fila | |
