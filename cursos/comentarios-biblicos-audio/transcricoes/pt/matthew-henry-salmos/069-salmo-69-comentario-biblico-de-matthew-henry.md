@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Salmos"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 69
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=O651lnHXyks
+duracao: 09:53
+palavras: 1111
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 69 - Comentário Bíblico de Matthew Henry
+
+> Matthew Henry · Comentário de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=O651lnHXyks)
+
+**[00:00](https://youtu.be/O651lnHXyks?t=0)** E aí o salmo 69 Versículos 1 ao 12 Davi queixa-se de grande angústia três ao 21 Davi pede socorro a Deus 22 a 29 ele declarou juízos de Deus quem TAM 36 conclui com o gozo e Louvor Versículos 1 ao 12 e devemos frequentemente pensar na pessoa que sofre nessa passagem da qual se fala e perguntarmos porque e o que sofreu para quê e ao a meditar nos início sejamos mais humilhados pelo pecado e mais conhecidos do perigo que corremos para que sintamos ainda mais gratidão e amor que nos leve a viver para a glória de Deus que morreu pela nossa salsa e daqui aprendemos que quando estamos Aflitos temos que encomendar o cuidado de nossa alma Deus para que sejamos angustiados pelo descontentamento nem naufragamos meu desespero Davi foi o diabo malignamente mas essas palavras aplicam-se com mais propriedade
+
+**[01:21](https://youtu.be/O651lnHXyks?t=81)** a Cristo e em um mundo onde a injustiça rena tão fortemente Não devemos nos assombrar se nos encontrarmos com a maldade de nossos inimigos e cuidemos para que nunca façamos mal então caso recebamos o mal poderemos turan tolerá-lo melhor e a talvez através da obra que o Senhor Jesus Cristo realizou com derramamento de seu sangue por nossos pecados estar ou o que nos foi retirado pagou a nossa dívida e sofreu Pelas nossas ofensas e ainda que possamos alegar Inocência pelas acusações injustas dos homens diante do Senhor Deus devemos reconhecer nos merecedores de tudo que nos é acarretado a todos os nossos pecados surge a partir de nossas atitudes nessas Ao todo são praticados perante os olhos de Deus o Davi queixa-se da hostilidade de seus inimigos e parentes isso se cumpriu em Cristo cujos irmãos não me deram crédito e foi abandonado por seus discípulos que Cristo fez a expiação por nós não
+
+**[02:42](https://youtu.be/O651lnHXyks?t=162)** somente conhecidas por Joe das honras que aí eles são devidas por serviços mas também quando se submeteu as maiores desonras que poderiam ser feitas a um homem e não tem nem uns que não desanimar se nosso zelo pelas verdades Prefeito seppir adoração a Deus provocar e alguns e fizerem com que outros homens de nossa Santa tristeza de que estejamos mortos para o mundo Versículos 3 e ao 21 não importa com profunda seja as águas de aflição o de Tentação pela quais sejam os atingidos não importa quantos sejam os dilúvios de problemas ou de homem simples que pareçam estar dispostos a bater nos perceberemos em oração diante do Senhor para que Ele nos salve e os sinais do valor de Deus para conosco são suficientes para impedir que o nosso espírito é só sobre nos problemas externos mais profundos e se pensarmos bem em Deus continuarmos assim é que as maiores perdas Não teremos o que temer mas saberemos que
+
+**[04:00](https://youtu.be/O651lnHXyks?t=240)** ele Nos fará bem E se qualquer homem se se a qualquer momento fomos chamados a sofrer censura sem vergonhas por causa de Cristo Isso poderá ser o nosso consolo ele o sábado e os que valorizam um volume sentem-se incomodados pela pressão por causa de um mau um porém Quando pensamos que favorece considerados dignos de sofrer vergonha por causa do nome do Senhor Jesus vemos que não há razões para que isso faça com que o nosso coração se desvanece e aqui o sofrimento de Cristo anunciados detalhadamente o que prova que as escrituras são a palavra de Deus e por essas profecias tem se cumprido exatamente em Jesus Cristo Ficou comprovado e comprovado que ele é o verdadeiro Messias o vinagre e o fel que desespera era uma fraca figura do Cálice Amargo que ele bebeu para que nós receberemos o cálice da salvação podemos esperar pouco dos homens Pois todos são consoladores modestos não podemos esperar muito do Deus de
+
+**[05:19](https://youtu.be/O651lnHXyks?t=319)** todo consolo e bondade Versículos 22 a 29 E essas profecias gosta a destruição dos Perseguidores de Cristo dos versos 22 23 aplicam-se ao juizo de Deus contra os judeus entregue os romanos 11 9 10 quando sustento da vida e o prazer dos Sentidos constitui-se em um metro e combustível para o pecado por causa da corrupção de nossa natureza humana Então a nossa mesa se transforma em um ardil o pecado deles e não foi que vieram mas que fecharam os olhos a luz e amaram mais as trevas um castigo deles não é que não verão é mas que serão entregues às concupiscências de seus próprios corações os responsáveis por colocados nessa situação embaraçosos e e os que rejeitam a grande salvação oferecida por Deus podem ter minha Justamente que a sua indignação seja derramada sobre eles se os homens pecarem o senhor levar a isso em conta e por e mesmos que tem pecado excessivamente
+
+**[06:37](https://youtu.be/O651lnHXyks?t=397)** ainda poderão encontrar misericórdia através da justiça e mediador a Deus é Ninguém exclui essa Justiça o evangelho a Ninguém exclui fazer é possível que as pessoas se excluam por incredulidade os que são orgulhosos e soberbos e que não se encaminham rapidamente a justiça de Deus sofreram a devida à condenação e eles mesmos a escolhe e o que não se alegra por estar em dívida com a salvação não deve esperar tirar algum proveito dela e É melhor estar pobre e triste mas ter a benção do Senhor Do Que rico e de bom humor em contraste sob maldição sobre a maldição dele e isso pode ser aplicada a Cristo quando esteve na terra o Varão de dores que não tinha onde reclinar a cabeça porém Deus o exaltou invoquemos ao Senhor Oi e a sua salvação nos elevará ainda que esteja nos pobres e tristes Opá vc corruptos versus 3036 o Salmo que
+
+**[08:01](https://youtu.be/O651lnHXyks?t=481)** começou com queixas por seu pesar é concluído pelo salmista com santo gozo e Louvor é um grande consolo para nós é que o louvor que os louvores Humildes agradecidos agradam mais a Deus do que os sacrifícios mais dispendiosos e os tentadores o uniu de olhará para o senhor o e alegrar-se-á e os que buscam a Deus através de Jesus Cristo viveram e serão consolados e Deus fará grandes coisas pela igreja nisto devem regozijar todos os que desejam o pé é uma semente e você virar a terra e o seu servos herdarão o reino Celestial e e os que amam o seu nome habitarão na presença dele para sempre é aquele que nem mesmo a seu próprio filho poupou antes o entregou por todos
+
+**[09:23](https://youtu.be/O651lnHXyks?t=563)** nós e como não dará também com ele todas as coisas se levanta de tu grande restaurador dos lugares antigos para evitar meses e a quarta E aí em Piedade de teu corpo E aí E aí
