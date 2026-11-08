@@ -21,7 +21,7 @@ atualizado: 2026-11-08
 | 10 | [A Criação (Gn 1.31) - Matthew Henry (1662 - 1714)](010-a-criacao-gn-1-31-matthew-henry-1662-1714.md) | 08:55 | 931 | Legenda automática do YouTube (pt-orig) |
 | 11 | [A Criação (Gn 2.1-3) - Matthew Henry (1662 - 1714)](011-a-criacao-gn-2-1-3-matthew-henry-1662-1714.md) | 08:48 | 817 | Legenda automática do YouTube (pt-orig) |
 | 12 | [A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714)](012-a-criacao-gn-2-4-7-matthew-henry-1662-1714.md) | 12:47 | 1.429 | Legenda automática do YouTube (pt-orig) |
-| 13 | O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714) | 22:37 | na fila | |
+| 13 | [O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714)](013-o-jardim-do-eden-gn-2-8-15-matthew-henry-1662-1714.md) | 22:37 | 2.625 | Legenda automática do YouTube (pt-orig) |
 | 14 | A Árvore do Conhecimento é Proibida (Gn 2.16,17) - Matthew Henry (1662 - 1714) | 09:57 | na fila | |
 | 15 | Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714) | 11:59 | na fila | |
 | 16 | A Formação de Eva  A Instituição do Casamento (Gn 2.21-25) - Matthew Henry (1662 - 1714) | 14:11 | na fila | |

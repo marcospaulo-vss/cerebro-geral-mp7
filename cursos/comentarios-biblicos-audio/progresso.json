@@ -14,7 +14,8 @@
   "1_rB0Do1Fjo",
   "BBxhpNO3HlE",
   "d-9ku6rslko",
-  "LS3mpQLFqE8"
+  "LS3mpQLFqE8",
+  "2yGvZVU3s7s"
  ],
  "historico": [
   {
@@ -147,6 +148,17 @@
    "palavras": 1429,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/012-a-criacao-gn-2-4-7-matthew-henry-1662-1714.md",
+   "commit": "2f70833b"
+  },
+  {
+   "id": "2yGvZVU3s7s",
+   "tag": "#MHGN013",
+   "titulo": "O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:04:49",
+   "segundos": 8.0,
+   "palavras": 2625,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/013-o-jardim-do-eden-gn-2-8-15-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -155,13 +167,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "LS3mpQLFqE8",
-  "tag": "#MHGN012",
-  "titulo": "A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714)",
+  "msg_id": "2yGvZVU3s7s",
+  "tag": "#MHGN013",
+  "titulo": "O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 23.4,
-  "inicio": "2026-11-08 15:04:26",
+  "size_mb": 41.4,
+  "inicio": "2026-11-08 15:04:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
