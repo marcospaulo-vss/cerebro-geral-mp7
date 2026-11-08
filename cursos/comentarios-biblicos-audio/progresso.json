@@ -111,7 +111,8 @@
   "xuUFXeEn-Ec",
   "fSz1KS0hDB8",
   "lDkewcvfcfc",
-  "3w8j1BHhEN8"
+  "3w8j1BHhEN8",
+  "umb3Cs4UdTk"
  ],
  "historico": [
   {
@@ -1311,6 +1312,17 @@
    "palavras": 551,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/032-salmo-32-comentario-biblico-de-matthew-henry.md",
+   "commit": "782c42c8"
+  },
+  {
+   "id": "umb3Cs4UdTk",
+   "tag": "#MHSL033",
+   "titulo": "Salmo 33 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:43:12",
+   "segundos": 8.3,
+   "palavras": 503,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/033-salmo-33-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1467,13 +1479,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "3w8j1BHhEN8",
-  "tag": "#MHSL032",
-  "titulo": "Salmo 32 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "umb3Cs4UdTk",
+  "tag": "#MHSL033",
+  "titulo": "Salmo 33 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.5,
-  "inicio": "2026-11-08 16:42:49",
+  "size_mb": 7.5,
+  "inicio": "2026-11-08 16:43:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
