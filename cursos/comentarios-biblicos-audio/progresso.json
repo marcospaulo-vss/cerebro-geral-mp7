@@ -6,7 +6,8 @@
   "K50yB7c4JUU",
   "pNplSLp45ys",
   "D7Vvl4GN2PQ",
-  "nb5g8UuGEc8"
+  "nb5g8UuGEc8",
+  "2t1BXzOO9UM"
  ],
  "historico": [
   {
@@ -52,12 +53,23 @@
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/004-a-criacao-gn-1-9-13-matthew-henry-1662-1714.md",
    "commit": ""
+  },
+  {
+   "id": "2t1BXzOO9UM",
+   "tag": "#MHGN005",
+   "titulo": "A Criação (Gn 1.14-19) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:02:51",
+   "segundos": 8.5,
+   "palavras": 1350,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/005-a-criacao-gn-1-14-19-matthew-henry-1662-1714.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {},
  "indisponiveis": {},
  "erros_whisper": {},
- "pid": 58960,
+ "pid": 20504,
  "em_andamento": {
   "msg_id": "2t1BXzOO9UM",
   "tag": "#MHGN005",
@@ -65,8 +77,8 @@
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
   "size_mb": 21.4,
-  "inicio": "2026-11-07 21:14:27",
-  "etapa": "📥 Baixando legenda"
+  "inicio": "2026-11-08 15:02:42",
+  "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,

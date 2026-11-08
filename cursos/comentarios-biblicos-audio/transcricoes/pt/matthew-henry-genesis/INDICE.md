@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-07
+atualizado: 2026-11-08
 ---
 
 # Matthew Henry · Comentário de Gênesis
@@ -13,7 +13,7 @@ atualizado: 2026-11-07
 | 2 | [A Criação (Gn 1.3-5) - Matthew Henry (1662 - 1714)](002-a-criacao-gn-1-3-5-matthew-henry-1662-1714.md) | 12:39 | 1.268 | Legenda automática do YouTube (pt-orig) |
 | 3 | [A Criação (Gn 1.6-8) - Matthew Henry (1662 - 1714)](003-a-criacao-gn-1-6-8-matthew-henry-1662-1714.md) | 07:44 | 787 | Legenda automática do YouTube (pt-orig) |
 | 4 | [A Criação (Gn 1.9-13) - Matthew Henry (1662 - 1714)](004-a-criacao-gn-1-9-13-matthew-henry-1662-1714.md) | 11:28 | 1.196 | Legenda automática do YouTube (pt-orig) |
-| 5 | A Criação (Gn 1.14-19) - Matthew Henry (1662 - 1714) | 11:40 | na fila | |
+| 5 | [A Criação (Gn 1.14-19) - Matthew Henry (1662 - 1714)](005-a-criacao-gn-1-14-19-matthew-henry-1662-1714.md) | 11:40 | 1.350 | Legenda automática do YouTube (pt-orig) |
 | 6 | A Criação (Gn 1.20-23) - Matthew Henry (1662 - 1714) | 08:03 | na fila | |
 | 7 | A Criação (Gn 1.24,25) - Matthew Henry (1662 - 1714) | 04:15 | na fila | |
 | 8 | A Criação (Gn 1.26-28) - Matthew Henry (1662 - 1714) | 17:38 | na fila | |
