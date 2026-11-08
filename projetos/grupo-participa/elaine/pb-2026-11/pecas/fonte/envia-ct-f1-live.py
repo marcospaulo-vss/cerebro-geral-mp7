@@ -60,10 +60,13 @@ def conferir():
 def enviar(pub, tels, bulk):
     msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
     ok, rej = 0, {}
-    for i in range(0, len(msgs), 500):
-        req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 500]}).encode(), method='POST', headers=H)
-        try: d = json.load(urllib.request.urlopen(req, timeout=120))
-        except Exception as e: print('PAROU no bloco', i // 500 + 1, 'de', len(msgs), 'mensagens:', e, flush=True); break
+    for i in range(0, len(msgs), 100):
+        req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
+        try: resp = urllib.request.urlopen(req, timeout=120)
+        except Exception as e: print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
+        try: d = json.loads(resp.read())
+        except Exception as e:  # 08/11: a Infobip aceitou o bloco mas a resposta chegou cortada; não reenviar para não duplicar
+            print('bloco', i // 100 + 1, 'aceito sem confirmação (resposta cortada):', e, flush=True); ok += len(msgs[i:i + 100]); time.sleep(1); continue
         for m in d.get('messages', []):
             if m['status']['groupName'] == 'PENDING': ok += 1
             else: rej[m['status']['name']] = rej.get(m['status']['name'], 0) + 1

@@ -230,3 +230,8 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - Mudança pedida pelo Marcos Paulo: enviar para todos os inscritos com o link da live 1. O final dos textos trocou "o link vem pelo grupo" por "o link da primeira transmissão já está disponível". Fonte: `pecas/fonte/cria-tpl-ct-f1-live.py`.
 - O teste no 1203 sai assim que cada template for aprovado (`pecas/fonte/teste-ct-f1-live.py`).
 - 17h48: decisão do Marcos Paulo. O grupo usa a arte C (linha do tempo). A API usa o template `pb_2026_11_ct_f1_live_a` (Utilidade) com a arte C no cabeçalho, para toda a base de inscritos menos quem pediu para sair. O `_c` foi aprovado como Marketing e não é usado. Teste no 1203 às 17h47; o envio sai às 17h58 (`pecas/fonte/envia-ct-f1-live.py`, bulkIds `pb-2026-11-ct-f1-live-{vip,geral}`). A mensagem do grupo (copy 1) e a arte foram para o Slack do Marcos Paulo.
+- 18h01 às 18h13: Falta 1 enviado para toda a base. VIP 9.004 e GERAL 8.803 aceitos (17.807 no total, contando o 1203), 0 rejeitados, cerca de R$ 1.450.
+  - Às 18h01 a resposta da Infobip chegou cortada (IncompleteRead) e o script parou depois de 1.000 VIP e 500 GERAL. Conferi nos logs: esses blocos foram aceitos e eram os primeiros da lista.
+  - O restante saiu em blocos de 100. Se a resposta vier cortada, o bloco conta como enviado e não é reenviado. Ninguém recebeu duas vezes.
+  - Planilha: linhas 69 a 71 da aba API atualizadas (69 = CANCELADO, porque o envio para toda a base cobre quem está no grupo). Listas subidas no n8n.
+  - Lição: com resposta cortada, conferir nos logs antes de reenviar e usar blocos de 100.
