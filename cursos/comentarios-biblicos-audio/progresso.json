@@ -230,7 +230,8 @@
   "H6QUVPCSmVk",
   "tNw3Yc-5qro",
   "_EdcT_9mHAI",
-  "dumPR7KDz7k"
+  "dumPR7KDz7k",
+  "tire0rtl1TY"
  ],
  "historico": [
   {
@@ -2739,6 +2740,17 @@
    "palavras": 147,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/001-comentario-biblico-de-matthew-henry.md",
+   "commit": "9560ca9f"
+  },
+  {
+   "id": "tire0rtl1TY",
+   "tag": "#MHDV002",
+   "titulo": "Comentário Bíblico de Matthew Henry | Sumário e Prefácio à Edição Brasileira",
+   "fim": "2026-11-08 17:17:35",
+   "segundos": 7.6,
+   "palavras": 453,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/002-comentario-biblico-de-matthew-henry-sumario-e-prefacio-a-edicao-brasil.md",
    "commit": ""
   }
  ],
@@ -2895,13 +2907,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "dumPR7KDz7k",
-  "tag": "#MHDV001",
-  "titulo": "Comentário Bíblico de Matthew Henry",
+  "msg_id": "tire0rtl1TY",
+  "tag": "#MHDV002",
+  "titulo": "Comentário Bíblico de Matthew Henry | Sumário e Prefácio à Edição Brasileira",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.5,
-  "inicio": "2026-11-08 17:17:12",
+  "size_mb": 9.0,
+  "inicio": "2026-11-08 17:17:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

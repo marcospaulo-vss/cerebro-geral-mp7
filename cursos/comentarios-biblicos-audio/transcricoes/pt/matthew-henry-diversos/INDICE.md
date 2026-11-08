@@ -10,7 +10,7 @@ atualizado: 2026-11-08
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [Comentário Bíblico de Matthew Henry](001-comentario-biblico-de-matthew-henry.md) | 01:55 | 147 | Legenda automática do YouTube (pt-orig) |
-| 2 | Comentário Bíblico de Matthew Henry · Sumário e Prefácio à Edição Brasileira | 04:54 | na fila | |
+| 2 | [Comentário Bíblico de Matthew Henry · Sumário e Prefácio à Edição Brasileira](002-comentario-biblico-de-matthew-henry-sumario-e-prefacio-a-edicao-brasil.md) | 04:54 | 453 | Legenda automática do YouTube (pt-orig) |
 | 3 | Gênesis 1 · Comentário Bíblico de Matthew Henry | 11:13 | na fila | |
 | 4 | Gênesis 2 · Comentário Bíblico de Matthew Henry | 14:54 | na fila | |
 | 5 | Gênesis 3 · Comentário Bíblico de Matthew Henry | 33:07 | na fila | |
