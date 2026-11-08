@@ -57,7 +57,7 @@ atualizado: 2026-11-08
 | 46 | [Salmo 46 - Comentário Bíblico de Matthew Henry](046-salmo-46-comentario-biblico-de-matthew-henry.md) | 02:45 | 326 | Legenda automática do YouTube (pt-orig) |
 | 47 | [Salmo 47 - Comentário Bíblico de Matthew Henry](047-salmo-47-comentario-biblico-de-matthew-henry.md) | 03:51 | 417 | Legenda automática do YouTube (pt-orig) |
 | 48 | [Salmo 48 - Comentário Bíblico de Matthew Henry](048-salmo-48-comentario-biblico-de-matthew-henry.md) | 03:52 | 441 | Legenda automática do YouTube (pt-orig) |
-| 49 | Salmo 49 - Comentário Bíblico de Matthew Henry | 07:22 | na fila | |
+| 49 | [Salmo 49 - Comentário Bíblico de Matthew Henry](049-salmo-49-comentario-biblico-de-matthew-henry.md) | 07:22 | 875 | Legenda automática do YouTube (pt-orig) |
 | 50 | Salmo 50 - Comentário Bíblico de Matthew Henry | 06:33 | na fila | |
 | 51 | Salmo 51 - Comentário Bíblico de Matthew Henry | 11:47 | na fila | |
 | 52 | Salmo 52 - Comentário Bíblico de Matthew Henry | 03:36 | na fila | |

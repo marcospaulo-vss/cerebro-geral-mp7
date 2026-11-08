@@ -127,7 +127,8 @@
   "aEed5Id0B0Q",
   "XYifueTo9Pw",
   "Ra0ZC8WQ5zM",
-  "A-fE-eKctoM"
+  "A-fE-eKctoM",
+  "CQoJLmCYz_A"
  ],
  "historico": [
   {
@@ -1503,6 +1504,17 @@
    "palavras": 441,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/048-salmo-48-comentario-biblico-de-matthew-henry.md",
+   "commit": "9b9a543d"
+  },
+  {
+   "id": "CQoJLmCYz_A",
+   "tag": "#MHSL049",
+   "titulo": "Salmo 49 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:52:16",
+   "segundos": 7.8,
+   "palavras": 875,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/049-salmo-49-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1659,13 +1671,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "A-fE-eKctoM",
-  "tag": "#MHSL048",
-  "titulo": "Salmo 48 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "CQoJLmCYz_A",
+  "tag": "#MHSL049",
+  "titulo": "Salmo 49 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.1,
-  "inicio": "2026-11-08 16:51:53",
+  "size_mb": 13.5,
+  "inicio": "2026-11-08 16:52:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
