@@ -29,7 +29,7 @@ atualizado: 2026-11-08
 | 18 | [A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714)](018-a-queda-do-homem-gn-3-6-8-matthew-henry-1662-1714.md) | 25:51 | 3.190 | Legenda automática do YouTube (pt-orig) |
 | 19 | [A Queda do Homem (Gn 3.9.10) - Matthew Henry (1662 - 1714)](019-a-queda-do-homem-gn-3-9-10-matthew-henry-1662-1714.md) | 06:06 | 535 | Legenda automática do YouTube (pt-orig) |
 | 20 | [A Queda do Homem (Gn 3.11-13) - Matthew Henry (1662 - 1714)](020-a-queda-do-homem-gn-3-11-13-matthew-henry-1662-1714.md) | 09:32 | 1.034 | Legenda automática do YouTube (pt-orig) |
-| 21 | A Serpente é Condenada. A Indicação do Messias (Gn 3.14,15) - Matthew Henry (1662 - 1714) | 19:31 | na fila | |
+| 21 | [A Serpente é Condenada. A Indicação do Messias (Gn 3.14.15) - Matthew Henry (1662 - 1714)](021-a-serpente-e-condenada-a-indicacao-do-messias-gn-3-14-15-matthew-henry.md) | 19:31 | 2.347 | Legenda automática do YouTube (pt-orig) |
 | 22 | A Sentença de Eva é Proferida (Gn 3.16) - Matthew Henry (1662 - 1714) | 08:39 | na fila | |
 | 23 | A Sentença de Adão É Proferida. As Consequências da Queda (Gn 3.17-21) - Matthew Henry (1662 -1714) | 26:45 | na fila | |
 | 24 | Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714) | 12:12 | na fila | |

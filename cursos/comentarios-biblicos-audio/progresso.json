@@ -22,7 +22,8 @@
   "ZqatnIp1lLM",
   "5a9d_sELaBA",
   "scXMRqpQeTk",
-  "3GHvJisweEE"
+  "3GHvJisweEE",
+  "6FWlUQud-Ws"
  ],
  "historico": [
   {
@@ -243,6 +244,17 @@
    "palavras": 1034,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/020-a-queda-do-homem-gn-3-11-13-matthew-henry-1662-1714.md",
+   "commit": "c82d8e6f"
+  },
+  {
+   "id": "6FWlUQud-Ws",
+   "tag": "#MHGN021",
+   "titulo": "A Serpente é Condenada. A Indicação do Messias (Gn 3.14,15) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:11:58",
+   "segundos": 8.1,
+   "palavras": 2347,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/021-a-serpente-e-condenada-a-indicacao-do-messias-gn-3-14-15-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -251,13 +263,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "3GHvJisweEE",
-  "tag": "#MHGN020",
-  "titulo": "A Queda do Homem (Gn 3.11-13) - Matthew Henry (1662 - 1714)",
+  "msg_id": "6FWlUQud-Ws",
+  "tag": "#MHGN021",
+  "titulo": "A Serpente é Condenada. A Indicação do Messias (Gn 3.14,15) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 17.5,
-  "inicio": "2026-11-08 15:11:35",
+  "size_mb": 35.7,
+  "inicio": "2026-11-08 15:11:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
