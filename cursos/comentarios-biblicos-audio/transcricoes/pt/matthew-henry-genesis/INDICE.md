@@ -84,7 +84,7 @@ atualizado: 2026-11-08
 | 73 | [As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714)](073-as-geracoes-de-tera-gn-11-27-32-matthew-henry-1662-1714.md) | 07:19 | 724 | Legenda automática do YouTube (pt-orig) |
 | 74 | [O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714)](074-o-chamado-de-abrao-gn-12-1-3-matthew-henry-1662-1714.md) | 17:53 | 2.002 | Legenda automática do YouTube (pt-orig) |
 | 75 | [A Chegada de Abrão a Canaã (Gn 12.4.5) - Matthew Henry (1662 - 1714)](075-a-chegada-de-abrao-a-canaa-gn-12-4-5-matthew-henry-1662-1714.md) | 08:16 | 800 | Legenda automática do YouTube (pt-orig) |
-| 76 | A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714) | 12:12 | na fila | |
+| 76 | [A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714)](076-a-devocao-de-abrao-gn-12-6-9-matthew-henry-1662-1714.md) | 12:12 | 1.262 | Legenda automática do YouTube (pt-orig) |
 | 77 | A Ida de Abrão ao Egito (Gn 12.10-13) - Matthew Henry (1662 - 1714) | 09:09 | na fila | |
 | 78 | Abrão Nega que Sarai é sua Esposa (Gn 12.14-20) - Matthew Henry (1662 - 1714) | 12:08 | na fila | |
 | 79 | A Mudança de Abrão para Canaã (Gn 13.1-4) - Matthew Henry (1662 - 1714) | 07:39 | na fila | |

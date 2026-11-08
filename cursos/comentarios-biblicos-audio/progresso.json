@@ -54,7 +54,8 @@
   "MZXBFxnd6qU",
   "5pLnYkeBy2A",
   "qM91zv84mbs",
-  "Hv-8ng-Df2g"
+  "Hv-8ng-Df2g",
+  "PmIwxxBlZIQ"
  ],
  "historico": [
   {
@@ -627,6 +628,17 @@
    "palavras": 800,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/075-a-chegada-de-abrao-a-canaa-gn-12-4-5-matthew-henry-1662-1714.md",
+   "commit": "06815c2b"
+  },
+  {
+   "id": "PmIwxxBlZIQ",
+   "tag": "#MHGN076",
+   "titulo": "A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:29:16",
+   "segundos": 8.1,
+   "palavras": 1262,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/076-a-devocao-de-abrao-gn-12-6-9-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -659,13 +671,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Hv-8ng-Df2g",
-  "tag": "#MHGN075",
-  "titulo": "A Chegada de Abrão a Canaã (Gn 12.4,5) - Matthew Henry (1662 - 1714)",
+  "msg_id": "PmIwxxBlZIQ",
+  "tag": "#MHGN076",
+  "titulo": "A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 15.1,
-  "inicio": "2026-11-08 15:28:54",
+  "size_mb": 22.3,
+  "inicio": "2026-11-08 15:29:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
