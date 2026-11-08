@@ -175,7 +175,8 @@
   "fu5CbeF8YMs",
   "4rNWiGUMcDI",
   "FOKQw0cyqu0",
-  "jTusYR2fp4E"
+  "jTusYR2fp4E",
+  "qg5PLTSPVFc"
  ],
  "historico": [
   {
@@ -2079,6 +2080,17 @@
    "palavras": 311,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/096-salmo-96-comentario-biblico-de-matthew-henry.md",
+   "commit": "0e1e9330"
+  },
+  {
+   "id": "qg5PLTSPVFc",
+   "tag": "#MHSL097",
+   "titulo": "Salmo 97 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:04:08",
+   "segundos": 8.1,
+   "palavras": 342,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/097-salmo-97-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2235,13 +2247,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "jTusYR2fp4E",
-  "tag": "#MHSL096",
-  "titulo": "Salmo 96 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "qg5PLTSPVFc",
+  "tag": "#MHSL097",
+  "titulo": "Salmo 97 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.3,
-  "inicio": "2026-11-08 17:03:45",
+  "size_mb": 4.6,
+  "inicio": "2026-11-08 17:04:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
