@@ -171,7 +171,8 @@
   "rJogA-JZkFI",
   "1Cncn_KjlK0",
   "Njw8oDMcCN8",
-  "TbVVO5ECV2c"
+  "TbVVO5ECV2c",
+  "fu5CbeF8YMs"
  ],
  "historico": [
   {
@@ -2031,6 +2032,17 @@
    "palavras": 362,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/092-salmo-92-comentario-biblico-de-matthew-henry.md",
+   "commit": "1dab6a4a"
+  },
+  {
+   "id": "fu5CbeF8YMs",
+   "tag": "#MHSL093",
+   "titulo": "Salmo 93 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:03:09",
+   "segundos": 7.9,
+   "palavras": 168,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/093-salmo-93-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2187,13 +2199,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "TbVVO5ECV2c",
-  "tag": "#MHSL092",
-  "titulo": "Salmo 92 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "fu5CbeF8YMs",
+  "tag": "#MHSL093",
+  "titulo": "Salmo 93 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.8,
-  "inicio": "2026-11-08 17:02:47",
+  "size_mb": 3.0,
+  "inicio": "2026-11-08 17:03:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
