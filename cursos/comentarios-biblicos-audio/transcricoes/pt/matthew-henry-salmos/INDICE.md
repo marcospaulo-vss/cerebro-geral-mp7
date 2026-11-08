@@ -157,5 +157,5 @@ atualizado: 2026-11-08
 | 146 | [Salmo 146 - Comentário Bíblico de Matthew Henry](146-salmo-146-comentario-biblico-de-matthew-henry.md) | 03:04 | 375 | Legenda automática do YouTube (pt-orig) |
 | 147 | [Salmo 147 - Comentário Bíblico de Matthew Henry](147-salmo-147-comentario-biblico-de-matthew-henry.md) | 04:02 | 483 | Legenda automática do YouTube (pt-orig) |
 | 148 | [Salmo 148 - Comentário Bíblico de Matthew Henry](148-salmo-148-comentario-biblico-de-matthew-henry.md) | 03:06 | 372 | Legenda automática do YouTube (pt-orig) |
-| 149 | Salmo 149 - Comentário Bíblico de Matthew Henry | 02:54 | na fila | |
+| 149 | [Salmo 149 - Comentário Bíblico de Matthew Henry](149-salmo-149-comentario-biblico-de-matthew-henry.md) | 02:54 | 395 | Legenda automática do YouTube (pt-orig) |
 | 150 | Salmo 150 - Comentário Bíblico de Matthew Henry | 03:01 | na fila | |
