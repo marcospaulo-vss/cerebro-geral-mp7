@@ -150,7 +150,7 @@ atualizado: 2026-11-08
 | 139 | [Salmo 139 - Comentário Bíblico de Matthew Henry](139-salmo-139-comentario-biblico-de-matthew-henry.md) | 06:16 | 803 | Legenda automática do YouTube (pt-orig) |
 | 140 | [Salmo 140 - Comentário Bíblico de Matthew Henry](140-salmo-140-comentario-biblico-de-matthew-henry.md) | 02:14 | 295 | Legenda automática do YouTube (pt-orig) |
 | 141 | [Salmo 141 - Comentário Bíblico de Matthew Henry](141-salmo-141-comentario-biblico-de-matthew-henry.md) | 03:43 | 390 | Legenda automática do YouTube (pt-orig) |
-| 142 | Salmo 142 - Comentário Bíblico de Matthew Henry | 02:30 | na fila | |
+| 142 | [Salmo 142 - Comentário Bíblico de Matthew Henry](142-salmo-142-comentario-biblico-de-matthew-henry.md) | 02:30 | 305 | Legenda automática do YouTube (pt-orig) |
 | 143 | Salmo 143 - Comentário Bíblico de Matthew Henry | 03:29 | na fila | |
 | 144 | Salmo 144 - Comentário Bíblico de Matthew Henry | 04:01 | na fila | |
 | 145 | Salmo 145 - Comentário Bíblico de Matthew Henry | 04:30 | na fila | |
