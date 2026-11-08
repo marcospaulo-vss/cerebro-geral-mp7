@@ -3135,7 +3135,7 @@
    "palavras": 4447,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/012-jo-capitulo-22-ao-24-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
-   "commit": ""
+   "commit": "953021c9"
   }
  ],
  "sem_legenda": {
@@ -3290,17 +3290,11 @@
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
- "em_andamento": {
-  "msg_id": "MCQ1zo3G_ug",
-  "tag": "#WBJO012",
-  "titulo": "Jó | Capítulo 22 ao 24 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
-  "modulo": "Wiersbe · Comentário Expositivo de Jó",
-  "submodulo": "Estevão Daniel",
-  "size_mb": 66.7,
-  "inicio": "2026-11-08 17:25:17",
-  "etapa": "🚀 Sincronizando Git"
+ "em_andamento": null,
+ "pausa": {
+  "motivo": "Pausado pelo usuário",
+  "ate": ""
  },
- "pausa": null,
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
