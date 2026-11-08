@@ -107,7 +107,8 @@
   "c1v_wYcTTuY",
   "vBkkryyaT8U",
   "Zd3lyWy42do",
-  "JCmSpHlhqVY"
+  "JCmSpHlhqVY",
+  "xuUFXeEn-Ec"
  ],
  "historico": [
   {
@@ -1263,6 +1264,17 @@
    "palavras": 539,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/028-salmo-28-comentario-biblico-de-matthew-henry.md",
+   "commit": "47295588"
+  },
+  {
+   "id": "xuUFXeEn-Ec",
+   "tag": "#MHSL029",
+   "titulo": "Salmo 29 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:42:12",
+   "segundos": 8.3,
+   "palavras": 399,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/029-salmo-29-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1419,13 +1431,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "JCmSpHlhqVY",
-  "tag": "#MHSL028",
-  "titulo": "Salmo 28 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "xuUFXeEn-Ec",
+  "tag": "#MHSL029",
+  "titulo": "Salmo 29 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.1,
-  "inicio": "2026-11-08 16:41:49",
+  "size_mb": 7.3,
+  "inicio": "2026-11-08 16:42:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
