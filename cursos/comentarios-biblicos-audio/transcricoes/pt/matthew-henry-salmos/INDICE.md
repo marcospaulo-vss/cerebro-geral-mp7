@@ -102,7 +102,7 @@ atualizado: 2026-11-08
 | 91 | [Salmo 91 - Comentário Bíblico de Matthew Henry](091-salmo-91-comentario-biblico-de-matthew-henry.md) | 03:31 | 438 | Legenda automática do YouTube (pt-orig) |
 | 92 | [Salmo 92 - Comentário Bíblico de Matthew Henry](092-salmo-92-comentario-biblico-de-matthew-henry.md) | 03:09 | 362 | Legenda automática do YouTube (pt-orig) |
 | 93 | [Salmo 93 - Comentário Bíblico de Matthew Henry](093-salmo-93-comentario-biblico-de-matthew-henry.md) | 01:37 | 168 | Legenda automática do YouTube (pt-orig) |
-| 94 | Salmo 94 - Comentário Bíblico de Matthew Henry | 04:20 | na fila | |
+| 94 | [Salmo 94 - Comentário Bíblico de Matthew Henry](094-salmo-94-comentario-biblico-de-matthew-henry.md) | 04:20 | 516 | Legenda automática do YouTube (pt-orig) |
 | 95 | Salmo 95 - Comentário Bíblico de Matthew Henry | 03:22 | na fila | |
 | 96 | Salmo 96 - Comentário Bíblico de Matthew Henry | 02:22 | na fila | |
 | 97 | Salmo 97 - Comentário Bíblico de Matthew Henry | 02:31 | na fila | |
