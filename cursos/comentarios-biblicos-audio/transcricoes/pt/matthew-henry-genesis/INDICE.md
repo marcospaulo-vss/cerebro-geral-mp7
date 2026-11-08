@@ -87,7 +87,7 @@ atualizado: 2026-11-08
 | 76 | [A Devoção de Abrão (Gn 12.6-9) - Matthew Henry (1662 - 1714)](076-a-devocao-de-abrao-gn-12-6-9-matthew-henry-1662-1714.md) | 12:12 | 1.262 | Legenda automática do YouTube (pt-orig) |
 | 77 | [A Ida de Abrão ao Egito (Gn 12.10-13) - Matthew Henry (1662 - 1714)](077-a-ida-de-abrao-ao-egito-gn-12-10-13-matthew-henry-1662-1714.md) | 09:09 | 966 | Legenda automática do YouTube (pt-orig) |
 | 78 | [Abrão Nega que Sarai é sua Esposa (Gn 12.14-20) - Matthew Henry (1662 - 1714)](078-abrao-nega-que-sarai-e-sua-esposa-gn-12-14-20-matthew-henry-1662-1714.md) | 12:08 | 1.305 | Legenda automática do YouTube (pt-orig) |
-| 79 | A Mudança de Abrão para Canaã (Gn 13.1-4) - Matthew Henry (1662 - 1714) | 07:39 | na fila | |
+| 79 | [A Mudança de Abrão para Canaã (Gn 13.1-4) - Matthew Henry (1662 - 1714)](079-a-mudanca-de-abrao-para-canaa-gn-13-1-4-matthew-henry-1662-1714.md) | 07:39 | 717 | Legenda automática do YouTube (pt-orig) |
 | 80 | A Separação entre Ló e Abrão (Gn 13.5-9) - Matthew Henry (1662 - 1714) | 14:54 | na fila | |
 | 81 | A Ida de Ló a Sodoma (Gn 13.10-13) - Matthew Henry (1662 - 1714) | 09:30 | na fila | |
 | 82 | Deus Confirma a Sua Promessa a Abrão (Gn 13.14-18) - Matthew Henry (1662 - 1714) | 11:28 | na fila | |

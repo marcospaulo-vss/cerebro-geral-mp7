@@ -57,7 +57,8 @@
   "Hv-8ng-Df2g",
   "PmIwxxBlZIQ",
   "aEQQMUIPyGo",
-  "zOjDP5hKvnM"
+  "zOjDP5hKvnM",
+  "vJzp9X_delc"
  ],
  "historico": [
   {
@@ -663,6 +664,17 @@
    "palavras": 1305,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/078-abrao-nega-que-sarai-e-sua-esposa-gn-12-14-20-matthew-henry-1662-1714.md",
+   "commit": "c895fb53"
+  },
+  {
+   "id": "vJzp9X_delc",
+   "tag": "#MHGN079",
+   "titulo": "A Mudança de Abrão para Canaã (Gn 13.1-4) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:30:01",
+   "segundos": 8.1,
+   "palavras": 717,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/079-a-mudanca-de-abrao-para-canaa-gn-13-1-4-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -695,13 +707,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "zOjDP5hKvnM",
-  "tag": "#MHGN078",
-  "titulo": "Abrão Nega que Sarai é sua Esposa (Gn 12.14-20) - Matthew Henry (1662 - 1714)",
+  "msg_id": "vJzp9X_delc",
+  "tag": "#MHGN079",
+  "titulo": "A Mudança de Abrão para Canaã (Gn 13.1-4) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 22.2,
-  "inicio": "2026-11-08 15:29:38",
+  "size_mb": 14.0,
+  "inicio": "2026-11-08 15:29:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
