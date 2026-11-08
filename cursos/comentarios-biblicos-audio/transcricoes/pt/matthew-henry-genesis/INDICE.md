@@ -45,7 +45,7 @@ atualizado: 2026-11-08
 | 34 | [O Nascimento de Sete (Gn 4.25.26) - Matthew Henry (1662 - 1714)](034-o-nascimento-de-sete-gn-4-25-26-matthew-henry-1662-1714.md) | 08:30 | 911 | Legenda automática do YouTube (pt-orig) |
 | 35 | [As Genealogias (Gn 5.1-5) - Matthew Henry (1662 - 1714)](035-as-genealogias-gn-5-1-5-matthew-henry-1662-1714.md) | 08:46 | 955 | Legenda automática do YouTube (pt-orig) |
 | 36 | [Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714)](036-os-cinco-patriarcas-anteriores-ao-diluvio-gn-5-6-20-matthew-henry-1662.md) | 10:39 | 1.080 | Legenda automática do YouTube (pt-orig) |
-| 37 | O Traslado de Enoque (Gn 5.21-24) - Matthew Henry (1662 - 1714) | 12:45 | na fila | |
+| 37 | [O Traslado de Enoque (Gn 5.21-24) - Matthew Henry (1662 - 1714)](037-o-traslado-de-enoque-gn-5-21-24-matthew-henry-1662-1714.md) | 12:45 | 1.496 | Legenda automática do YouTube (pt-orig) |
 | 38 | Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714) | 04:15 | na fila | |
 | 39 | O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714) | 06:00 | na fila | |
 | 40 | A Depravação do Mundo (Gn 6.1,2) - Matthew Henry (1662 - 1714) | 06:28 | na fila | |
