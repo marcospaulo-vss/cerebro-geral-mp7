@@ -179,7 +179,8 @@
   "qg5PLTSPVFc",
   "xCUCR8PmMB0",
   "kRFlhiNvVVM",
-  "3POIEpSH5vg"
+  "3POIEpSH5vg",
+  "8EKDp1q4Msw"
  ],
  "historico": [
   {
@@ -2127,6 +2128,17 @@
    "palavras": 244,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/100-salmo-100-comentario-biblico-de-matthew-henry.md",
+   "commit": "7589c03e"
+  },
+  {
+   "id": "8EKDp1q4Msw",
+   "tag": "#MHSL101",
+   "titulo": "Salmo 101 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:05:06",
+   "segundos": 7.8,
+   "palavras": 388,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/101-salmo-101-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2283,13 +2295,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "3POIEpSH5vg",
-  "tag": "#MHSL100",
-  "titulo": "Salmo 100 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "8EKDp1q4Msw",
+  "tag": "#MHSL101",
+  "titulo": "Salmo 101 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.7,
-  "inicio": "2026-11-08 17:04:44",
+  "size_mb": 5.6,
+  "inicio": "2026-11-08 17:04:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
