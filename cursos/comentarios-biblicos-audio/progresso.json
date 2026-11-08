@@ -145,7 +145,8 @@
   "-XeK_0eykB8",
   "frkO53v_5mI",
   "cSLKhVveVEw",
-  "2q2zIGprqlo"
+  "2q2zIGprqlo",
+  "qn9T1t6R-04"
  ],
  "historico": [
   {
@@ -1719,6 +1720,17 @@
    "palavras": 437,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/066-salmo-66-comentario-biblico-de-matthew-henry.md",
+   "commit": "7ee32006"
+  },
+  {
+   "id": "qn9T1t6R-04",
+   "tag": "#MHSL067",
+   "titulo": "Salmo 67 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:56:43",
+   "segundos": 8.1,
+   "palavras": 386,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/067-salmo-67-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1875,13 +1887,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "2q2zIGprqlo",
-  "tag": "#MHSL066",
-  "titulo": "Salmo 66 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "qn9T1t6R-04",
+  "tag": "#MHSL067",
+  "titulo": "Salmo 67 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.9,
-  "inicio": "2026-11-08 16:56:19",
+  "size_mb": 6.6,
+  "inicio": "2026-11-08 16:56:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
