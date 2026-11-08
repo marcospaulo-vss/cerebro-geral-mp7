@@ -198,7 +198,8 @@
   "6L2bclY9vrc",
   "xctQya49M_4",
   "k4hmBbFyxnw",
-  "PwEiaY-BifY"
+  "PwEiaY-BifY",
+  "iDa3LP2b78w"
  ],
  "historico": [
   {
@@ -2355,6 +2356,17 @@
    "palavras": 5256,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/119-salmo-119-comentario-biblico-de-matthew-henry.md",
+   "commit": "6d052bfe"
+  },
+  {
+   "id": "iDa3LP2b78w",
+   "tag": "#MHSL120",
+   "titulo": "Salmo 120 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:09:43",
+   "segundos": 8.1,
+   "palavras": 262,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/120-salmo-120-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2511,13 +2523,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "PwEiaY-BifY",
-  "tag": "#MHSL119",
-  "titulo": "Salmo 119 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "iDa3LP2b78w",
+  "tag": "#MHSL120",
+  "titulo": "Salmo 120 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 75.7,
-  "inicio": "2026-11-08 17:09:20",
+  "size_mb": 4.4,
+  "inicio": "2026-11-08 17:09:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
