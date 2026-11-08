@@ -70,7 +70,8 @@
   "VRNewRIpnXY",
   "kwFNK32fajk",
   "BMe7BrXXqEU",
-  "gP98bvaDWzU"
+  "gP98bvaDWzU",
+  "sRBvuohgGI4"
  ],
  "historico": [
   {
@@ -819,6 +820,17 @@
    "palavras": 856,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/091-o-concerto-de-deus-com-abrao-gn-15-17-21-parte-5-matthew-henry-1662-17.md",
+   "commit": "2647e48d"
+  },
+  {
+   "id": "sRBvuohgGI4",
+   "tag": "#MHGN092",
+   "titulo": "Abrão, Sarai e Agar (Gn 16.1-3) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:53:35",
+   "segundos": 8.0,
+   "palavras": 803,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/092-abrao-sarai-e-agar-gn-16-1-3-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -851,13 +863,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "gP98bvaDWzU",
-  "tag": "#MHGN091",
-  "titulo": "O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714)",
+  "msg_id": "sRBvuohgGI4",
+  "tag": "#MHGN092",
+  "titulo": "Abrão, Sarai e Agar (Gn 16.1-3) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 17.2,
-  "inicio": "2026-11-08 15:53:10",
+  "size_mb": 16.2,
+  "inicio": "2026-11-08 15:53:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
