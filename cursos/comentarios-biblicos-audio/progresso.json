@@ -113,7 +113,8 @@
   "lDkewcvfcfc",
   "3w8j1BHhEN8",
   "umb3Cs4UdTk",
-  "vIJ4fuUzNkg"
+  "vIJ4fuUzNkg",
+  "gfqkgfWyqfE"
  ],
  "historico": [
   {
@@ -1335,6 +1336,17 @@
    "palavras": 651,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/034-salmo-34-comentario-biblico-de-matthew-henry.md",
+   "commit": "ac647ff8"
+  },
+  {
+   "id": "gfqkgfWyqfE",
+   "tag": "#MHSL035",
+   "titulo": "Salmo 35 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:43:43",
+   "segundos": 8.2,
+   "palavras": 677,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/035-salmo-35-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1491,13 +1503,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "vIJ4fuUzNkg",
-  "tag": "#MHSL034",
-  "titulo": "Salmo 34 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "gfqkgfWyqfE",
+  "tag": "#MHSL035",
+  "titulo": "Salmo 35 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.5,
-  "inicio": "2026-11-08 16:43:19",
+  "size_mb": 10.1,
+  "inicio": "2026-11-08 16:43:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
