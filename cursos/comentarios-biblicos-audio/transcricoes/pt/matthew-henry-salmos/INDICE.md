@@ -124,7 +124,7 @@ atualizado: 2026-11-08
 | 113 | [Salmo 113 - Comentário Bíblico de Matthew Henry](113-salmo-113-comentario-biblico-de-matthew-henry.md) | 02:42 | 326 | Legenda automática do YouTube (pt-orig) |
 | 114 | [Salmo 114 - Comentário Bíblico de Matthew Henry](114-salmo-114-comentario-biblico-de-matthew-henry.md) | 02:44 | 354 | Legenda automática do YouTube (pt-orig) |
 | 115 | [Salmo 115 - Comentário Bíblico de Matthew Henry](115-salmo-115-comentario-biblico-de-matthew-henry.md) | 03:52 | 427 | Legenda automática do YouTube (pt-orig) |
-| 116 | Salmo 116 - Comentário Bíblico de Matthew Henry | 06:13 | na fila | |
+| 116 | [Salmo 116 - Comentário Bíblico de Matthew Henry](116-salmo-116-comentario-biblico-de-matthew-henry.md) | 06:13 | 718 | Legenda automática do YouTube (pt-orig) |
 | 117 | Salmo 117 - Comentário Bíblico de Matthew Henry | 01:51 | na fila | |
 | 118 | Salmo 118 - Comentário Bíblico de Matthew Henry | 04:50 | na fila | |
 | 119 | Salmo 119 - Comentário Bíblico de Matthew Henry | 41:19 | na fila | |
