@@ -11,7 +11,8 @@
   "3Sl6Gutf3nQ",
   "B9ohlq40M-M",
   "Am6XlBTXIcA",
-  "1_rB0Do1Fjo"
+  "1_rB0Do1Fjo",
+  "BBxhpNO3HlE"
  ],
  "historico": [
   {
@@ -111,6 +112,17 @@
    "palavras": 701,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/009-a-criacao-gn-1-29-30-matthew-henry-1662-1714.md",
+   "commit": "f771e885"
+  },
+  {
+   "id": "BBxhpNO3HlE",
+   "tag": "#MHGN010",
+   "titulo": "A Criação (Gn 1.31) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:04:05",
+   "segundos": 7.9,
+   "palavras": 931,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/010-a-criacao-gn-1-31-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -119,13 +131,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "1_rB0Do1Fjo",
-  "tag": "#MHGN009",
-  "titulo": "A Criação (Gn 1.29,30) - Matthew Henry (1662 - 1714)",
+  "msg_id": "BBxhpNO3HlE",
+  "tag": "#MHGN010",
+  "titulo": "A Criação (Gn 1.31) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 12.9,
-  "inicio": "2026-11-08 15:03:42",
+  "size_mb": 16.3,
+  "inicio": "2026-11-08 15:03:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

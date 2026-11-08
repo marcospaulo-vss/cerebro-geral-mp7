@@ -18,7 +18,7 @@ atualizado: 2026-11-08
 | 7 | [A Criação (Gn 1.24.25) - Matthew Henry (1662 - 1714)](007-a-criacao-gn-1-24-25-matthew-henry-1662-1714.md) | 04:15 | 323 | Legenda automática do YouTube (pt-orig) |
 | 8 | [A Criação (Gn 1.26-28) - Matthew Henry (1662 - 1714)](008-a-criacao-gn-1-26-28-matthew-henry-1662-1714.md) | 17:38 | 2.045 | Legenda automática do YouTube (pt-orig) |
 | 9 | [A Criação (Gn 1.29.30) - Matthew Henry (1662 - 1714)](009-a-criacao-gn-1-29-30-matthew-henry-1662-1714.md) | 07:02 | 701 | Legenda automática do YouTube (pt-orig) |
-| 10 | A Criação (Gn 1.31) - Matthew Henry (1662 - 1714) | 08:55 | na fila | |
+| 10 | [A Criação (Gn 1.31) - Matthew Henry (1662 - 1714)](010-a-criacao-gn-1-31-matthew-henry-1662-1714.md) | 08:55 | 931 | Legenda automática do YouTube (pt-orig) |
 | 11 | A Criação (Gn 2.1-3) - Matthew Henry (1662 - 1714) | 08:48 | na fila | |
 | 12 | A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714) | 12:47 | na fila | |
 | 13 | O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714) | 22:37 | na fila | |
