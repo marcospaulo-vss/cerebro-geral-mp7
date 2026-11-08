@@ -39,7 +39,8 @@
   "1f6MWNzlbBw",
   "WySb_S0RZqY",
   "l7JVwGCvses",
-  "9IXrNJO6qTs"
+  "9IXrNJO6qTs",
+  "PFhWTOrhtQ8"
  ],
  "historico": [
   {
@@ -447,23 +448,35 @@
    "palavras": 362,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/038-metusalem-gn-5-25-27-matthew-henry-1662-1714.md",
+   "commit": "70fbf9dc"
+  },
+  {
+   "id": "PFhWTOrhtQ8",
+   "tag": "#MHGN040",
+   "titulo": "A Depravação do Mundo (Gn 6.1,2) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:16:30",
+   "segundos": 8.1,
+   "palavras": 615,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/040-a-depravacao-do-mundo-gn-6-1-2-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "5uRnRFHFFgs": true
+  "5uRnRFHFFgs": true,
+  "3-r84uwd5xc": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "9IXrNJO6qTs",
-  "tag": "#MHGN038",
-  "titulo": "Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714)",
+  "msg_id": "PFhWTOrhtQ8",
+  "tag": "#MHGN040",
+  "titulo": "A Depravação do Mundo (Gn 6.1,2) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 7.8,
-  "inicio": "2026-11-08 15:15:55",
+  "size_mb": 11.8,
+  "inicio": "2026-11-08 15:16:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
