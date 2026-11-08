@@ -98,7 +98,8 @@
   "d-_yjc429Sw",
   "t1kcp-Q_4Zs",
   "sUdYFeXQxnI",
-  "-l7chWy6Spo"
+  "-l7chWy6Spo",
+  "3SBIv6XmmUg"
  ],
  "historico": [
   {
@@ -1155,6 +1156,17 @@
    "palavras": 873,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/019-salmo-19-comentario-biblico-de-matthew-henry.md",
+   "commit": "88deee3a"
+  },
+  {
+   "id": "3SBIv6XmmUg",
+   "tag": "#MHSL020",
+   "titulo": "Salmo 20 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:39:59",
+   "segundos": 8.2,
+   "palavras": 377,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/020-salmo-20-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1311,13 +1323,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "-l7chWy6Spo",
-  "tag": "#MHSL019",
-  "titulo": "Salmo 19 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "3SBIv6XmmUg",
+  "tag": "#MHSL020",
+  "titulo": "Salmo 20 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 13.9,
-  "inicio": "2026-11-08 16:39:35",
+  "size_mb": 5.8,
+  "inicio": "2026-11-08 16:39:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
