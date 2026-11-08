@@ -97,7 +97,7 @@ atualizado: 2026-11-08
 | 86 | [O Desinteresse de Abrão (Gn 14.21-24) - Matthew Henry (1662 - 1714)](086-o-desinteresse-de-abrao-gn-14-21-24-matthew-henry-1662-1714.md) | 11:28 | 1.218 | Legenda automática do YouTube (pt-orig) |
 | 87 | [O Concerto de Deus com Abrão (Gn 15.1) - Parte 1 - Matthew Henry (1662 -  1714)](087-o-concerto-de-deus-com-abrao-gn-15-1-parte-1-matthew-henry-1662-1714.md) | 08:25 | 756 | Legenda automática do YouTube (pt-orig) |
 | 88 | [O Concerto de Deus com Abrão (Gn 15.2-6) - Parte 2 - Matthew Henry (1662 - 1714)](088-o-concerto-de-deus-com-abrao-gn-15-2-6-parte-2-matthew-henry-1662-1714.md) | 15:56 | 1.673 | Legenda automática do YouTube (pt-orig) |
-| 89 | O Concerto de Deus com Abrão (Gn 15.7-11) - Parte 3 - Matthew Henry (1662 - 1714) | 13:56 | na fila | |
+| 89 | [O Concerto de Deus com Abrão (Gn 15.7-11) - Parte 3 - Matthew Henry (1662 - 1714)](089-o-concerto-de-deus-com-abrao-gn-15-7-11-parte-3-matthew-henry-1662-171.md) | 13:56 | 1.418 | Legenda automática do YouTube (pt-orig) |
 | 90 | Concerto de Deus com Abrão (Gn 15.12-16) -  Parte 4 - Matthew Henry (1662 - 1714) | 21:16 | na fila | |
 | 91 | O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (1662 - 1714) | 09:22 | na fila | |
 | 92 | Abrão, Sarai e Agar (Gn 16.1-3) - Matthew Henry (1662 - 1714) | 08:52 | na fila | |
