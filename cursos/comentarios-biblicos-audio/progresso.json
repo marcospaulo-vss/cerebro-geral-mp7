@@ -36,7 +36,8 @@
   "jftTvDZNTMk",
   "d1acUNhiDS0",
   "8bpvs0-gBsA",
-  "1f6MWNzlbBw"
+  "1f6MWNzlbBw",
+  "WySb_S0RZqY"
  ],
  "historico": [
   {
@@ -411,6 +412,17 @@
    "palavras": 955,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/035-as-genealogias-gn-5-1-5-matthew-henry-1662-1714.md",
+   "commit": "5f7f66a6"
+  },
+  {
+   "id": "WySb_S0RZqY",
+   "tag": "#MHGN036",
+   "titulo": "Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:15:34",
+   "segundos": 7.9,
+   "palavras": 1080,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/036-os-cinco-patriarcas-anteriores-ao-diluvio-gn-5-6-20-matthew-henry-1662.md",
    "commit": ""
   }
  ],
@@ -421,13 +433,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "1f6MWNzlbBw",
-  "tag": "#MHGN035",
-  "titulo": "As Genealogias (Gn 5.1-5) - Matthew Henry (1662 - 1714)",
+  "msg_id": "WySb_S0RZqY",
+  "tag": "#MHGN036",
+  "titulo": "Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 16.1,
-  "inicio": "2026-11-08 15:15:11",
+  "size_mb": 19.5,
+  "inicio": "2026-11-08 15:15:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
