@@ -103,7 +103,8 @@
   "33Jg6Ligfak",
   "E9yAcztfJAs",
   "Bzt0ohGdsxk",
-  "GpCcD58QZf4"
+  "GpCcD58QZf4",
+  "c1v_wYcTTuY"
  ],
  "historico": [
   {
@@ -1215,6 +1216,17 @@
    "palavras": 462,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/024-salmo-24-comentario-biblico-de-matthew-henry.md",
+   "commit": "57d8841f"
+  },
+  {
+   "id": "c1v_wYcTTuY",
+   "tag": "#MHSL025",
+   "titulo": "Salmo 25 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:41:13",
+   "segundos": 8.0,
+   "palavras": 597,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/025-salmo-25-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1371,13 +1383,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "GpCcD58QZf4",
-  "tag": "#MHSL024",
-  "titulo": "Salmo 24 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "c1v_wYcTTuY",
+  "tag": "#MHSL025",
+  "titulo": "Salmo 25 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.9,
-  "inicio": "2026-11-08 16:40:51",
+  "size_mb": 9.9,
+  "inicio": "2026-11-08 16:41:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
