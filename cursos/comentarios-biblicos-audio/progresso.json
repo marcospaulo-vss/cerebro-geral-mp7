@@ -116,7 +116,8 @@
   "vIJ4fuUzNkg",
   "gfqkgfWyqfE",
   "0FE4fYX_bWE",
-  "Mn865pBZIxo"
+  "Mn865pBZIxo",
+  "7HcbRs5XSz8"
  ],
  "historico": [
   {
@@ -1371,6 +1372,17 @@
    "palavras": 1075,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/037-salmo-37-comentario-biblico-de-matthew-henry.md",
+   "commit": "bb22fdc4"
+  },
+  {
+   "id": "7HcbRs5XSz8",
+   "tag": "#MHSL038",
+   "titulo": "Salmo 38 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:49:34",
+   "segundos": 8.3,
+   "palavras": 521,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/038-salmo-38-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1527,13 +1539,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Mn865pBZIxo",
-  "tag": "#MHSL037",
-  "titulo": "Salmo 37 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "7HcbRs5XSz8",
+  "tag": "#MHSL038",
+  "titulo": "Salmo 38 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.4,
-  "inicio": "2026-11-08 16:49:11",
+  "size_mb": 7.7,
+  "inicio": "2026-11-08 16:49:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
