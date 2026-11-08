@@ -168,7 +168,8 @@
   "VchB9JaSJIc",
   "GhX-UqE4M24",
   "H6A4YaXZpkk",
-  "rJogA-JZkFI"
+  "rJogA-JZkFI",
+  "1Cncn_KjlK0"
  ],
  "historico": [
   {
@@ -1995,6 +1996,17 @@
    "palavras": 996,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/089-salmo-89-comentario-biblico-de-matthew-henry.md",
+   "commit": "7e63691d"
+  },
+  {
+   "id": "1Cncn_KjlK0",
+   "tag": "#MHSL090",
+   "titulo": "Salmo 90 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:02:26",
+   "segundos": 7.9,
+   "palavras": 650,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/090-salmo-90-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2151,13 +2163,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "rJogA-JZkFI",
-  "tag": "#MHSL089",
-  "titulo": "Salmo 89 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "1Cncn_KjlK0",
+  "tag": "#MHSL090",
+  "titulo": "Salmo 90 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 14.3,
-  "inicio": "2026-11-08 17:02:03",
+  "size_mb": 9.5,
+  "inicio": "2026-11-08 17:02:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

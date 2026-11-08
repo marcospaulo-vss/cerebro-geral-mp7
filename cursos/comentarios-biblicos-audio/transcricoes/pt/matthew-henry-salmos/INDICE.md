@@ -98,7 +98,7 @@ atualizado: 2026-11-08
 | 87 | [Salmo 87 - Comentário Bíblico de Matthew Henry](087-salmo-87-comentario-biblico-de-matthew-henry.md) | 02:16 | 278 | Legenda automática do YouTube (pt-orig) |
 | 88 | [Salmo 88 - Comentário Bíblico de Matthew Henry](088-salmo-88-comentario-biblico-de-matthew-henry.md) | 03:44 | 474 | Legenda automática do YouTube (pt-orig) |
 | 89 | [Salmo 89 - Comentário Bíblico de Matthew Henry](089-salmo-89-comentario-biblico-de-matthew-henry.md) | 07:49 | 996 | Legenda automática do YouTube (pt-orig) |
-| 90 | Salmo 90 - Comentário Bíblico de Matthew Henry | 05:10 | na fila | |
+| 90 | [Salmo 90 - Comentário Bíblico de Matthew Henry](090-salmo-90-comentario-biblico-de-matthew-henry.md) | 05:10 | 650 | Legenda automática do YouTube (pt-orig) |
 | 91 | Salmo 91 - Comentário Bíblico de Matthew Henry | 03:31 | na fila | |
 | 92 | Salmo 92 - Comentário Bíblico de Matthew Henry | 03:09 | na fila | |
 | 93 | Salmo 93 - Comentário Bíblico de Matthew Henry | 01:37 | na fila | |
