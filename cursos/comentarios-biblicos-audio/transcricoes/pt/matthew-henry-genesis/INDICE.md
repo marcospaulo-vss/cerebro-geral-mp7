@@ -107,7 +107,7 @@ atualizado: 2026-11-08
 | 96 | O Nascimento de Ismael (Gn 16.15,16) - Matthew Henry (1662 - 1714) | 02:26 | na fila | |
 | 97 | [O Concerto com Abraão é Renovado (Gn 17.1- 3) - Matthew Henry (1662 - 1714)](097-o-concerto-com-abraao-e-renovado-gn-17-1-3-matthew-henry-1662-1714.md) | 11:59 | 1.173 | Legenda automática do YouTube (pt-orig) |
 | 98 | [O Concerto com Abraão é Renovado (Gn 17.4-6) - Matthew Henry (1662 - 1714)](098-o-concerto-com-abraao-e-renovado-gn-17-4-6-matthew-henry-1662-1714.md) | 06:36 | 594 | Legenda automática do YouTube (pt-orig) |
-| 99 | O Concerto com Abraão é Renovado (Gn 17.7-14) - Matthew Henry (1662 -  1714) | 12:40 | na fila | |
+| 99 | [O Concerto com Abraão é Renovado (Gn 17.7-14) - Matthew Henry (1662 -  1714)](099-o-concerto-com-abraao-e-renovado-gn-17-7-14-matthew-henry-1662-1714.md) | 12:40 | 1.323 | Legenda automática do YouTube (pt-orig) |
 | 100 | O Concerto com Abraão é Renovado (Gn 17.15-22) - Matthew Henry (1662 - 1714) | 14:14 | na fila | |
 | 101 | A Circuncisão de Abraão e Outros Eventos (Gn 17.23-27) - Matthew Henry (1662 - 1714) | 06:19 | na fila | |
 | 102 | O Encontro de Abraão com os Anjos (Gn 18.1-8) - Matthew Henry (1662 -  1714) | 10:57 | na fila | |

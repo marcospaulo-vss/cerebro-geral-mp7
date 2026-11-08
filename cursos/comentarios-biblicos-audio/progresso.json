@@ -76,7 +76,8 @@
   "o-O1fFgwOOw",
   "DcOUIwO99bQ",
   "j52X7DLz37Q",
-  "ZflesD84Stw"
+  "ZflesD84Stw",
+  "yl1b24IXt6c"
  ],
  "historico": [
   {
@@ -891,6 +892,17 @@
    "palavras": 594,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/098-o-concerto-com-abraao-e-renovado-gn-17-4-6-matthew-henry-1662-1714.md",
+   "commit": "7bd779c1"
+  },
+  {
+   "id": "yl1b24IXt6c",
+   "tag": "#MHGN099",
+   "titulo": "O Concerto com Abraão é Renovado (Gn 17.7-14) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-08 15:55:16",
+   "segundos": 8.0,
+   "palavras": 1323,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/099-o-concerto-com-abraao-e-renovado-gn-17-7-14-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -924,13 +936,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "ZflesD84Stw",
-  "tag": "#MHGN098",
-  "titulo": "O Concerto com Abraão é Renovado (Gn 17.4-6) - Matthew Henry (1662 - 1714)",
+  "msg_id": "yl1b24IXt6c",
+  "tag": "#MHGN099",
+  "titulo": "O Concerto com Abraão é Renovado (Gn 17.7-14) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 12.1,
-  "inicio": "2026-11-08 15:54:53",
+  "size_mb": 23.2,
+  "inicio": "2026-11-08 15:55:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
