@@ -262,7 +262,8 @@
   "kojBZYDdlIw",
   "JCnBvZmJ65I",
   "lazmG7SFipc",
-  "0buesfcKb54"
+  "0buesfcKb54",
+  "MCQ1zo3G_ug"
  ],
  "historico": [
   {
@@ -3123,6 +3124,17 @@
    "palavras": 160,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/011-jo-interludio-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "f60f2b82"
+  },
+  {
+   "id": "MCQ1zo3G_ug",
+   "tag": "#WBJO012",
+   "titulo": "Jó | Capítulo 22 ao 24 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-08 17:25:24",
+   "segundos": 7.5,
+   "palavras": 4447,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/012-jo-capitulo-22-ao-24-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3279,13 +3291,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "0buesfcKb54",
-  "tag": "#WBJO011",
-  "titulo": "Jó | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "MCQ1zo3G_ug",
+  "tag": "#WBJO012",
+  "titulo": "Jó | Capítulo 22 ao 24 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 2.5,
-  "inicio": "2026-11-08 17:25:03",
+  "size_mb": 66.7,
+  "inicio": "2026-11-08 17:25:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
