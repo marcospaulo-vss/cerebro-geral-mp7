@@ -242,7 +242,8 @@
   "ptVq-jL-Phw",
   "Dnp4mDMoPSw",
   "sbGnjw7_aFA",
-  "SCOGsLhZ_bQ"
+  "SCOGsLhZ_bQ",
+  "18UwV2xPYXc"
  ],
  "historico": [
   {
@@ -2883,6 +2884,17 @@
    "palavras": 1028,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/013-genesis-11-comentario-biblico-de-matthew-henry.md",
+   "commit": "cb866aa6"
+  },
+  {
+   "id": "18UwV2xPYXc",
+   "tag": "#MHDV014",
+   "titulo": "Gênesis 12 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:20:33",
+   "segundos": 7.9,
+   "palavras": 1297,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/014-genesis-12-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -3039,13 +3051,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "SCOGsLhZ_bQ",
-  "tag": "#MHDV013",
-  "titulo": "Gênesis 11 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "18UwV2xPYXc",
+  "tag": "#MHDV014",
+  "titulo": "Gênesis 12 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.0,
-  "inicio": "2026-11-08 17:20:10",
+  "size_mb": 19.9,
+  "inicio": "2026-11-08 17:20:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
