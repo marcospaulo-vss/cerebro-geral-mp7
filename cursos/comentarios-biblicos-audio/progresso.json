@@ -156,7 +156,8 @@
   "NQUliIj7ZWo",
   "Cfr3YzkO0pc",
   "vEP0vjTt3Ng",
-  "-GraV7n6LkY"
+  "-GraV7n6LkY",
+  "WLKQMWLDOjA"
  ],
  "historico": [
   {
@@ -1851,6 +1852,17 @@
    "palavras": 487,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/077-salmo-77-comentario-biblico-de-matthew-henry.md",
+   "commit": "45f8a619"
+  },
+  {
+   "id": "WLKQMWLDOjA",
+   "tag": "#MHSL078",
+   "titulo": "Salmo 78 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:59:27",
+   "segundos": 8.5,
+   "palavras": 1036,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/078-salmo-78-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2007,13 +2019,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "-GraV7n6LkY",
-  "tag": "#MHSL077",
-  "titulo": "Salmo 77 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "WLKQMWLDOjA",
+  "tag": "#MHSL078",
+  "titulo": "Salmo 78 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.4,
-  "inicio": "2026-11-08 16:59:04",
+  "size_mb": 16.7,
+  "inicio": "2026-11-08 16:59:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
