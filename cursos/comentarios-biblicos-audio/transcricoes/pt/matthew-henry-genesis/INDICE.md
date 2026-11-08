@@ -26,7 +26,7 @@ atualizado: 2026-11-08
 | 15 | [Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714)](015-os-dominios-de-adao-gn-2-18-20-matthew-henry-1662-1714.md) | 11:59 | 1.398 | Legenda automática do YouTube (pt-orig) |
 | 16 | [A Formação de Eva  A Instituição do Casamento (Gn 2.21-25) - Matthew Henry (1662 - 1714)](016-a-formacao-de-eva-a-instituicao-do-casamento-gn-2-21-25-matthew-henry-.md) | 14:11 | 1.634 | Legenda automática do YouTube (pt-orig) |
 | 17 | [A Sutileza do Tentador. A Insistência do Tentador (Gn 3.1-5) - Matthew Henry (1662 - 1714)](017-a-sutileza-do-tentador-a-insistencia-do-tentador-gn-3-1-5-matthew-henr.md) | 26:02 | 3.103 | Legenda automática do YouTube (pt-orig) |
-| 18 | A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714) | 25:51 | na fila | |
+| 18 | [A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714)](018-a-queda-do-homem-gn-3-6-8-matthew-henry-1662-1714.md) | 25:51 | 3.190 | Legenda automática do YouTube (pt-orig) |
 | 19 | A Queda do Homem (Gn 3.9,10) - Matthew Henry (1662 - 1714) | 06:06 | na fila | |
 | 20 | A Queda do Homem (Gn 3.11-13) - Matthew Henry (1662 - 1714) | 09:32 | na fila | |
 | 21 | A Serpente é Condenada. A Indicação do Messias (Gn 3.14,15) - Matthew Henry (1662 - 1714) | 19:31 | na fila | |

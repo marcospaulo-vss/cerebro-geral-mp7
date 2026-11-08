@@ -19,7 +19,8 @@
   "nYq6hOdm7HM",
   "I_shbhj-2qI",
   "kes_pR587gI",
-  "ZqatnIp1lLM"
+  "ZqatnIp1lLM",
+  "5a9d_sELaBA"
  ],
  "historico": [
   {
@@ -207,6 +208,17 @@
    "palavras": 3103,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/017-a-sutileza-do-tentador-a-insistencia-do-tentador-gn-3-1-5-matthew-henr.md",
+   "commit": "621939ac"
+  },
+  {
+   "id": "5a9d_sELaBA",
+   "tag": "#MHGN018",
+   "titulo": "A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:11:13",
+   "segundos": 8.4,
+   "palavras": 3190,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/018-a-queda-do-homem-gn-3-6-8-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -215,13 +227,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "ZqatnIp1lLM",
-  "tag": "#MHGN017",
-  "titulo": "A Sutileza do Tentador. A Insistência do Tentador (Gn 3.1-5) - Matthew Henry (1662 - 1714)",
+  "msg_id": "5a9d_sELaBA",
+  "tag": "#MHGN018",
+  "titulo": "A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 47.7,
-  "inicio": "2026-11-08 15:10:50",
+  "size_mb": 47.3,
+  "inicio": "2026-11-08 15:11:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
