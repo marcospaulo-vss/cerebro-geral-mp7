@@ -132,7 +132,8 @@
   "tMQ6G5wvBVc",
   "bT_8juxFllI",
   "O-d_Vr-UJmI",
-  "Rr_fwmPu5GM"
+  "Rr_fwmPu5GM",
+  "OoHV7o9eQ64"
  ],
  "historico": [
   {
@@ -1563,6 +1564,17 @@
    "palavras": 258,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/053-salmo-53-comentario-biblico-de-matthew-henry.md",
+   "commit": "2d87a45d"
+  },
+  {
+   "id": "OoHV7o9eQ64",
+   "tag": "#MHSL054",
+   "titulo": "Salmo 54 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:53:30",
+   "segundos": 7.6,
+   "palavras": 408,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/054-salmo-54-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1719,13 +1731,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Rr_fwmPu5GM",
-  "tag": "#MHSL053",
-  "titulo": "Salmo 53 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "OoHV7o9eQ64",
+  "tag": "#MHSL054",
+  "titulo": "Salmo 54 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.1,
-  "inicio": "2026-11-08 16:53:07",
+  "size_mb": 6.4,
+  "inicio": "2026-11-08 16:53:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
