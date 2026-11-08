@@ -204,7 +204,8 @@
   "mg4Nyy0J7zM",
   "qZUUKwBOZOs",
   "fgYRKwQba0A",
-  "KkApG8qirVM"
+  "KkApG8qirVM",
+  "AfxWgB0uKhQ"
  ],
  "historico": [
   {
@@ -2427,6 +2428,17 @@
    "palavras": 388,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/125-salmo-125-comentario-biblico-de-matthew-henry.md",
+   "commit": "34e4d770"
+  },
+  {
+   "id": "AfxWgB0uKhQ",
+   "tag": "#MHSL126",
+   "titulo": "Salmo 126 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:11:10",
+   "segundos": 7.7,
+   "palavras": 334,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/126-salmo-126-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2583,13 +2595,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "KkApG8qirVM",
-  "tag": "#MHSL125",
-  "titulo": "Salmo 125 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "AfxWgB0uKhQ",
+  "tag": "#MHSL126",
+  "titulo": "Salmo 126 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.4,
-  "inicio": "2026-11-08 17:10:48",
+  "size_mb": 5.0,
+  "inicio": "2026-11-08 17:11:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
