@@ -166,7 +166,8 @@
   "3YXk9Cy2vBg",
   "sKA0vC7Gjnk",
   "VchB9JaSJIc",
-  "GhX-UqE4M24"
+  "GhX-UqE4M24",
+  "H6A4YaXZpkk"
  ],
  "historico": [
   {
@@ -1971,6 +1972,17 @@
    "palavras": 278,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/087-salmo-87-comentario-biblico-de-matthew-henry.md",
+   "commit": "963cac97"
+  },
+  {
+   "id": "H6A4YaXZpkk",
+   "tag": "#MHSL088",
+   "titulo": "Salmo 88 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:01:56",
+   "segundos": 8.1,
+   "palavras": 474,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/088-salmo-88-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2127,13 +2139,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "GhX-UqE4M24",
-  "tag": "#MHSL087",
-  "titulo": "Salmo 87 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "H6A4YaXZpkk",
+  "tag": "#MHSL088",
+  "titulo": "Salmo 88 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.2,
-  "inicio": "2026-11-08 17:01:32",
+  "size_mb": 6.8,
+  "inicio": "2026-11-08 17:01:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
