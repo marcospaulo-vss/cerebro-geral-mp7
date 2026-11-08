@@ -63,7 +63,8 @@
   "sBedPAG0dRM",
   "6EoxUQgvn3U",
   "EvxNobcIXiM",
-  "nIZPRIw8r5M"
+  "nIZPRIw8r5M",
+  "3irSP1F1BEs"
  ],
  "historico": [
   {
@@ -735,6 +736,17 @@
    "palavras": 1478,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/084-lo-e-levado-cativo-e-libertado-gn-14-13-16-matthew-henry-1662-1714.md",
+   "commit": "6e67d96c"
+  },
+  {
+   "id": "3irSP1F1BEs",
+   "tag": "#MHGN085",
+   "titulo": "O Encontro de Abrão com Melquisedeque (Gn 14.17-20) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:31:30",
+   "segundos": 8.5,
+   "palavras": 1223,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/085-o-encontro-de-abrao-com-melquisedeque-gn-14-17-20-matthew-henry-1662-1.md",
    "commit": ""
   }
  ],
@@ -767,13 +779,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "nIZPRIw8r5M",
-  "tag": "#MHGN084",
-  "titulo": "Ló é Levado Cativo e Libertado (Gn 14.13-16) - Matthew Henry (1662 - 1714)",
+  "msg_id": "3irSP1F1BEs",
+  "tag": "#MHGN085",
+  "titulo": "O Encontro de Abrão com Melquisedeque (Gn 14.17-20) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 27.6,
-  "inicio": "2026-11-08 15:31:06",
+  "size_mb": 22.3,
+  "inicio": "2026-11-08 15:31:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
