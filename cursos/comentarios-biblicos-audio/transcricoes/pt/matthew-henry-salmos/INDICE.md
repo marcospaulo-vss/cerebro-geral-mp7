@@ -15,7 +15,7 @@ atualizado: 2026-11-08
 | 4 | [Salmo 4 - Comentário Bíblico de Matthew Henry](004-salmo-4-comentario-biblico-de-matthew-henry.md) | 04:46 | 545 | Legenda automática do YouTube (pt-orig) |
 | 5 | [Salmo 5 - Comentário Bíblico de Matthew Henry](005-salmo-5-comentario-biblico-de-matthew-henry.md) | 02:49 | 358 | Legenda automática do YouTube (pt-orig) |
 | 6 | [Salmo 6 - Comentário Bíblico de Matthew Henry](006-salmo-6-comentario-biblico-de-matthew-henry.md) | 03:07 | 389 | Legenda automática do YouTube (pt-orig) |
-| 7 | Salmo 7 - Comentário Bíblico de Matthew Henry | 03:26 | na fila | |
+| 7 | [Salmo 7 - Comentário Bíblico de Matthew Henry](007-salmo-7-comentario-biblico-de-matthew-henry.md) | 03:26 | 424 | Legenda automática do YouTube (pt-orig) |
 | 8 | Salmo 8 - Comentário Bíblico de Matthew Henry | 03:54 | na fila | |
 | 9 | Salmo 9 - Comentário Bíblico de Matthew Henry | 05:13 | na fila | |
 | 10 | Salmo 10 - Comentário Bíblico de Matthew Henry | 03:36 | na fila | |
