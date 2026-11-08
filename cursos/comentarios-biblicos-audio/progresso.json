@@ -61,7 +61,8 @@
   "vJzp9X_delc",
   "Oe18ulS24rc",
   "sBedPAG0dRM",
-  "6EoxUQgvn3U"
+  "6EoxUQgvn3U",
+  "EvxNobcIXiM"
  ],
  "historico": [
   {
@@ -711,6 +712,17 @@
    "palavras": 1209,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/082-deus-confirma-a-sua-promessa-a-abrao-gn-13-14-18-matthew-henry-1662-17.md",
+   "commit": "751292d5"
+  },
+  {
+   "id": "EvxNobcIXiM",
+   "tag": "#MHGN083",
+   "titulo": "Ló é Levado Cativo (Gn 14.1-120 - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:31:00",
+   "segundos": 8.0,
+   "palavras": 1197,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/083-lo-e-levado-cativo-gn-14-1-120-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -743,13 +755,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "6EoxUQgvn3U",
-  "tag": "#MHGN082",
-  "titulo": "Deus Confirma a Sua Promessa a Abrão (Gn 13.14-18) - Matthew Henry (1662 - 1714)",
+  "msg_id": "EvxNobcIXiM",
+  "tag": "#MHGN083",
+  "titulo": "Ló é Levado Cativo (Gn 14.1-120 - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 21.0,
-  "inicio": "2026-11-08 15:30:37",
+  "size_mb": 21.7,
+  "inicio": "2026-11-08 15:30:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
