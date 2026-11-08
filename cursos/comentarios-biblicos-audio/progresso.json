@@ -189,7 +189,8 @@
   "bZxv7TGbOSs",
   "esx7FwIvNNc",
   "P53lLoeCth0",
-  "0WoE8x8q8YM"
+  "0WoE8x8q8YM",
+  "Pk2VCKP0HpA"
  ],
  "historico": [
   {
@@ -2247,6 +2248,17 @@
    "palavras": 454,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/110-salmo-110-comentario-biblico-de-matthew-henry.md",
+   "commit": "b1a8bc3a"
+  },
+  {
+   "id": "Pk2VCKP0HpA",
+   "tag": "#MHSL111",
+   "titulo": "Salmo 111 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:07:31",
+   "segundos": 7.9,
+   "palavras": 363,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/111-salmo-111-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2403,13 +2415,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "0WoE8x8q8YM",
-  "tag": "#MHSL110",
-  "titulo": "Salmo 110 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "Pk2VCKP0HpA",
+  "tag": "#MHSL111",
+  "titulo": "Salmo 111 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.1,
-  "inicio": "2026-11-08 17:07:09",
+  "size_mb": 5.5,
+  "inicio": "2026-11-08 17:07:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
