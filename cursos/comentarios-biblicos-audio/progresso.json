@@ -249,7 +249,8 @@
   "qCjh4NQuR5E",
   "9n60K3e6SFY",
   "ZvWFPkxCkUs",
-  "a5uFMf0-Cmc"
+  "a5uFMf0-Cmc",
+  "d4zfmDL6F5g"
  ],
  "historico": [
   {
@@ -2967,6 +2968,17 @@
    "palavras": 927,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/020-genesis-18-comentario-biblico-de-matthew-henry.md",
+   "commit": "64ec8b5c"
+  },
+  {
+   "id": "d4zfmDL6F5g",
+   "tag": "#MHDV021",
+   "titulo": "Gênesis 19 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:22:14",
+   "segundos": 7.8,
+   "palavras": 559,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/021-genesis-19-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -3123,13 +3135,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "a5uFMf0-Cmc",
-  "tag": "#MHDV020",
-  "titulo": "Gênesis 18 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "d4zfmDL6F5g",
+  "tag": "#MHDV021",
+  "titulo": "Gênesis 19 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.8,
-  "inicio": "2026-11-08 17:21:52",
+  "size_mb": 9.2,
+  "inicio": "2026-11-08 17:22:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
