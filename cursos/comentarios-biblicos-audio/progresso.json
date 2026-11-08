@@ -261,7 +261,8 @@
   "5vXyhXJR5C4",
   "kojBZYDdlIw",
   "JCnBvZmJ65I",
-  "lazmG7SFipc"
+  "lazmG7SFipc",
+  "0buesfcKb54"
  ],
  "historico": [
   {
@@ -3111,6 +3112,17 @@
    "palavras": 3302,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/010-jo-capitulo-20-ao-21-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "58021f33"
+  },
+  {
+   "id": "0buesfcKb54",
+   "tag": "#WBJO011",
+   "titulo": "Jó | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-08 17:25:10",
+   "segundos": 7.7,
+   "palavras": 160,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/011-jo-interludio-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3267,13 +3279,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "lazmG7SFipc",
-  "tag": "#WBJO010",
-  "titulo": "Jó | Capítulo 20 ao 21 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "0buesfcKb54",
+  "tag": "#WBJO011",
+  "titulo": "Jó | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 47.5,
-  "inicio": "2026-11-08 17:24:48",
+  "size_mb": 2.5,
+  "inicio": "2026-11-08 17:25:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
