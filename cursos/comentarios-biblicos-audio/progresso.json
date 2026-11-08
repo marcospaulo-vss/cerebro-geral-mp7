@@ -215,7 +215,8 @@
   "ZC-3HxHKgO0",
   "YpX4xfjuD_0",
   "7WsrfVy_a60",
-  "Ah-aCLlsifk"
+  "Ah-aCLlsifk",
+  "efQcBfgyt0A"
  ],
  "historico": [
   {
@@ -2559,6 +2560,17 @@
    "palavras": 350,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/136-salmo-136-comentario-biblico-de-matthew-henry.md",
+   "commit": "08fd1785"
+  },
+  {
+   "id": "efQcBfgyt0A",
+   "tag": "#MHSL137",
+   "titulo": "Salmo 137 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:13:57",
+   "segundos": 7.8,
+   "palavras": 282,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/137-salmo-137-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2715,13 +2727,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Ah-aCLlsifk",
-  "tag": "#MHSL136",
-  "titulo": "Salmo 136 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "efQcBfgyt0A",
+  "tag": "#MHSL137",
+  "titulo": "Salmo 137 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.1,
-  "inicio": "2026-11-08 17:13:30",
+  "size_mb": 4.1,
+  "inicio": "2026-11-08 17:13:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
