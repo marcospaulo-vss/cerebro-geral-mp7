@@ -146,7 +146,8 @@
   "frkO53v_5mI",
   "cSLKhVveVEw",
   "2q2zIGprqlo",
-  "qn9T1t6R-04"
+  "qn9T1t6R-04",
+  "FpCGWi7yGL8"
  ],
  "historico": [
   {
@@ -1731,6 +1732,17 @@
    "palavras": 386,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/067-salmo-67-comentario-biblico-de-matthew-henry.md",
+   "commit": "17bb0119"
+  },
+  {
+   "id": "FpCGWi7yGL8",
+   "tag": "#MHSL068",
+   "titulo": "Salmo 68 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:56:57",
+   "segundos": 8.1,
+   "palavras": 934,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/068-salmo-68-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1887,13 +1899,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "qn9T1t6R-04",
-  "tag": "#MHSL067",
-  "titulo": "Salmo 67 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "FpCGWi7yGL8",
+  "tag": "#MHSL068",
+  "titulo": "Salmo 68 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.6,
-  "inicio": "2026-11-08 16:56:35",
+  "size_mb": 15.6,
+  "inicio": "2026-11-08 16:56:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
