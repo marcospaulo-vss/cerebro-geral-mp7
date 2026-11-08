@@ -113,7 +113,7 @@ atualizado: 2026-11-08
 | 102 | O Encontro de Abraão com os Anjos (Gn 18.1-8) - Matthew Henry (1662 -  1714) | 10:57 | na fila | |
 | 103 | O Encontro de Abraão com os Anjos (Gn 18.9-15) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
 | 104 | A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714) | 14:16 | na fila | |
-| 105 | A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714) | 17:30 | na fila | |
+| 105 | [A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714)](105-a-intercessao-de-abraao-por-sodoma-gn-18-23-33-matthew-henry-1662-1714.md) | 17:30 | 1.849 | Legenda automática do YouTube (pt-orig) |
 | 106 | Ló Hospeda Anjos (Gn 19.1-3) - Matthew Henry (1662 - 1714) | 06:29 | na fila | |
 | 107 | O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714) | 12:19 | na fila | |
 | 108 | Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714) | 06:57 | na fila | |

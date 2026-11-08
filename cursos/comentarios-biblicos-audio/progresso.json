@@ -78,7 +78,8 @@
   "j52X7DLz37Q",
   "ZflesD84Stw",
   "yl1b24IXt6c",
-  "gFOrbrZtTUQ"
+  "gFOrbrZtTUQ",
+  "JKQA_AUful8"
  ],
  "historico": [
   {
@@ -915,6 +916,17 @@
    "palavras": 1454,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/100-o-concerto-com-abraao-e-renovado-gn-17-15-22-matthew-henry-1662-1714.md",
+   "commit": "07aab450"
+  },
+  {
+   "id": "JKQA_AUful8",
+   "tag": "#MHGN105",
+   "titulo": "A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-08 15:56:33",
+   "segundos": 8.2,
+   "palavras": 1849,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/105-a-intercessao-de-abraao-por-sodoma-gn-18-23-33-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -942,19 +954,23 @@
   "IC3Vt8oCSks": true,
   "MtGQpZcvni4": true,
   "PsimyLhDRx8": true,
-  "tapdTNFKuKs": true
+  "tapdTNFKuKs": true,
+  "FG60uEe54B8": true,
+  "5sUZmHV-msQ": true,
+  "vmI5cvk9OUo": true,
+  "xyQcOjKmk_E": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "gFOrbrZtTUQ",
-  "tag": "#MHGN100",
-  "titulo": "O Concerto com Abraão é Renovado (Gn 17.15-22) - Matthew Henry (1662 - 1714)",
+  "msg_id": "JKQA_AUful8",
+  "tag": "#MHGN105",
+  "titulo": "A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 26.1,
-  "inicio": "2026-11-08 15:55:22",
+  "size_mb": 32.0,
+  "inicio": "2026-11-08 15:56:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
