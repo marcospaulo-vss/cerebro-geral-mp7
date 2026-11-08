@@ -136,7 +136,8 @@
   "OoHV7o9eQ64",
   "06yOEBeeU3s",
   "zlEtwccTsvM",
-  "C06ASDgewYU"
+  "C06ASDgewYU",
+  "knSHU5uaGH0"
  ],
  "historico": [
   {
@@ -1611,6 +1612,17 @@
    "palavras": 476,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/057-salmo-57-comentario-biblico-de-matthew-henry.md",
+   "commit": "feb870ed"
+  },
+  {
+   "id": "knSHU5uaGH0",
+   "tag": "#MHSL058",
+   "titulo": "Salmo 58 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:54:30",
+   "segundos": 7.6,
+   "palavras": 374,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/058-salmo-58-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1767,13 +1779,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "C06ASDgewYU",
-  "tag": "#MHSL057",
-  "titulo": "Salmo 57 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "knSHU5uaGH0",
+  "tag": "#MHSL058",
+  "titulo": "Salmo 58 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.7,
-  "inicio": "2026-11-08 16:54:06",
+  "size_mb": 5.6,
+  "inicio": "2026-11-08 16:54:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
