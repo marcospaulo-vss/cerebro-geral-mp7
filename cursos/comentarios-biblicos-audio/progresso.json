@@ -13,7 +13,8 @@
   "Am6XlBTXIcA",
   "1_rB0Do1Fjo",
   "BBxhpNO3HlE",
-  "d-9ku6rslko"
+  "d-9ku6rslko",
+  "LS3mpQLFqE8"
  ],
  "historico": [
   {
@@ -135,6 +136,17 @@
    "palavras": 817,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/011-a-criacao-gn-2-1-3-matthew-henry-1662-1714.md",
+   "commit": "e08c105d"
+  },
+  {
+   "id": "LS3mpQLFqE8",
+   "tag": "#MHGN012",
+   "titulo": "A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:04:35",
+   "segundos": 8.2,
+   "palavras": 1429,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/012-a-criacao-gn-2-4-7-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -143,13 +155,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "d-9ku6rslko",
-  "tag": "#MHGN011",
-  "titulo": "A Criação (Gn 2.1-3) - Matthew Henry (1662 - 1714)",
+  "msg_id": "LS3mpQLFqE8",
+  "tag": "#MHGN012",
+  "titulo": "A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 16.1,
-  "inicio": "2026-11-08 15:04:12",
+  "size_mb": 23.4,
+  "inicio": "2026-11-08 15:04:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
