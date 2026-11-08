@@ -96,7 +96,8 @@
   "WflWVBgBitM",
   "owSatS4eHc4",
   "d-_yjc429Sw",
-  "t1kcp-Q_4Zs"
+  "t1kcp-Q_4Zs",
+  "sUdYFeXQxnI"
  ],
  "historico": [
   {
@@ -1131,6 +1132,17 @@
    "palavras": 903,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/017-salmo-17-comentario-biblico-de-matthew-henry.md",
+   "commit": "0a456d49"
+  },
+  {
+   "id": "sUdYFeXQxnI",
+   "tag": "#MHSL018",
+   "titulo": "Salmo 18 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:39:28",
+   "segundos": 8.3,
+   "palavras": 989,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/018-salmo-18-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1287,13 +1299,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "t1kcp-Q_4Zs",
-  "tag": "#MHSL017",
-  "titulo": "Salmo 17 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "sUdYFeXQxnI",
+  "tag": "#MHSL018",
+  "titulo": "Salmo 18 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 14.5,
-  "inicio": "2026-11-08 16:39:06",
+  "size_mb": 15.6,
+  "inicio": "2026-11-08 16:39:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
