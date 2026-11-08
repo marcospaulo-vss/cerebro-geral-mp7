@@ -30,7 +30,8 @@
   "o3qAELz3GaM",
   "qsgp3HBj0I4",
   "h3GGzdUgx_0",
-  "OkEVCwj9UIU"
+  "OkEVCwj9UIU",
+  "r8D5A-y7uAc"
  ],
  "historico": [
   {
@@ -339,6 +340,17 @@
    "palavras": 1797,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/029-a-punicao-de-caim-gn-4-9-12-matthew-henry-1662-1714.md",
+   "commit": "0ebba7b1"
+  },
+  {
+   "id": "r8D5A-y7uAc",
+   "tag": "#MHGN030",
+   "titulo": "A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:14:06",
+   "segundos": 8.5,
+   "palavras": 1183,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/030-a-queixa-de-caim-gn-4-13-15-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -349,13 +361,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "OkEVCwj9UIU",
-  "tag": "#MHGN029",
-  "titulo": "A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714)",
+  "msg_id": "r8D5A-y7uAc",
+  "tag": "#MHGN030",
+  "titulo": "A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 28.3,
-  "inicio": "2026-11-08 15:13:43",
+  "size_mb": 20.4,
+  "inicio": "2026-11-08 15:13:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
