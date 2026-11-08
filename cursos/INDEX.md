@@ -34,6 +34,7 @@ Voltar para [[cursos/CONTEXT]].
 | Reconquista e manipulação no término (YouTube) | lido (100 vídeos, 26,8 h, português e inglês); dossiê em cerebros_referencias/Reconquista_e_Manipulacao | 2026-11-04 | [[cursos/reconquista-e-manipulacao-youtube/CURSO]] |
 | Pregações do Pr. Raique Carmelo (Get Church TV, YouTube) | lido por amostra (108 pregações, 99,5 h); dossiê em cerebros_referencias/Raique_Carmelo | 2026-11-04 | [[cursos/pregacoes-raique-carmelo-youtube/CURSO]] |
 | Bíblia em transcrição (16 edições, YouTube; pt, en, es) | transcrição em andamento; não é texto de referência | 2026-11-05 | [[cursos/biblia-youtube/CURSO]] |
+| Comentários bíblicos em áudio (Henry, Wiersbe, Spurgeon, Lloyd-Jones, Calvino e outros; YouTube; pt, en) | transcrição em andamento; não substitui o livro | 2026-11-07 | [[cursos/comentarios-biblicos-audio/CURSO]] |
 | Excel Inovador Express (Matheus do Excel) | concluído (196 aulas transcritas); cérebro em cerebros_referencias/Matheus_do_Excel | 2026-10-27 | [[cursos/excel-inovador-express-matheus-do-excel/CURSO]] |
 | AI Creator PRO (Luiz Main) | concluído (67 aulas transcritas); cérebro em cerebros_referencias/Luiz_Main | 2026-10-23 | [[cursos/ai-creator-pro-luiz-main/CURSO]] |
 | A Base de Tudo (Pablo Marçal) | concluído (12 blocos, 66 sub-aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/a-base-de-tudo-pablo-marcal/CURSO]] |
