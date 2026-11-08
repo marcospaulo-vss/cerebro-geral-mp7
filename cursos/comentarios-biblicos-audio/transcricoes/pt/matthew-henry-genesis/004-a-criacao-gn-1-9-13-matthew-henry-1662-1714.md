@@ -1,0 +1,37 @@
+---
+tipo: transcricao
+atualizado: 2026-11-07
+obra: "Matthew Henry · Comentário de Gênesis"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 4
+canal: "Pr. Moisés Câmara"
+video: https://www.youtube.com/watch?v=nb5g8UuGEc8
+duracao: 11:28
+palavras: 1196
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# A Criação (Gn 1.9-13) - Matthew Henry (1662 - 1714)
+
+> Matthew Henry · Comentário de Gênesis, leitura do canal Pr. Moisés Câmara. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=nb5g8UuGEc8)
+
+**[00:01](https://youtu.be/nb5g8UuGEc8?t=1)** metel Henry comentário bíblico antigo testamento livro de Gênesis tema desde comentário bíblico a criação firmado no texto de Gênesis Capítulo 1 Versículos 9 a 13 e disse Deus a junte-se às águas debaixo do céu num lugar e Apareça a poção seca e e assim foi e chamou Deus a poção seca terra e ao ajuntamento das águas chamou mares e viu Deus que era bom e disse Deus produz a terra Eva Verde Eva que dê semente árvore frutífera que dê fruto segundo a sua
+
+**[01:20](https://youtu.be/nb5g8UuGEc8?t=80)** espécie cuja semente esteja nela sobre a terra e assim foi e a terra produziu Eva Eva dando semente conforme a sua espécie e árvore frutífera cuja semente está nela conforme a sua espécie e viu Deus que era bom e foi a tarde e a manhã o dia terceiro Gênesis Capítulo 1 versos 9 a 13 a obra do terceiro dia é narrada nestes Versículos sobre a formação do Mar e da terra seca e da formação da Terra frutífera até este ponto O Poder do Criador foi exercido e empregado na parte superior do mundo visível a luz do céu foi acesa e o firmamento do céu foi fixado Mas agora ele desce para o seu mundo inferior a Terra que foi criada para os filhos dos homens criado tanto para sua habitação como para sua manutenção e aqui temos o relato da
+
+**[02:40](https://youtu.be/nb5g8UuGEc8?t=160)** preparação dela para ambos os propósitos e da edificação de sua casa e da colocação de sua mesa Observe ponto número um como a terra foi preparada para ser uma habitação para o homem juntando as águas e fazendo surgir a terra seca desse modo em vez da confusão que havia verso 2 quando a Terra e a água estavam misturadas em uma única grande massa eis agora que a ordem tornando-as úteis para esta separação Deus disse que assim seja e assim foi dito e feito Primeiro as águas que haviam coberto a terra receberam a ordem de recuar e se juntar em um único lugar ou seja naqueles espaços que eram adequados e foram designados para sua recepção e repouso as águas então afastadas então recolhidas E então alojadas em seu lugar
+
+**[04:02](https://youtu.be/nb5g8UuGEc8?t=242)** próprio ele chamou Mares embora eles sejam muitos em regiões distantes e banhando várias praias seja na superfície ou no subterrâneo há uma comunicação entre Uns e Outros e assim são Um só e o Receptáculo comum das águas para o qual todos os rios fluem Eclesiastes 1 ver 7 as águas e os mares frequentemente na escritura significam dificuldades e aflições Salmo 42 verso 7 69 versos 2 14 e 15 o próprio povo de Deus não está isento destas coisas neste mundo mas o seu conforto é que elas são apenas águas que estão debaixo do céu não há estas coisas no céu e que todas elas estão no lugar que deos designou e assim elas devem ficar dentro dos limites que o senhor estabeleceu para elas como as águas foram Reunidas no princípio e como elas ainda permanecem limitadas pelo mesmo poder que as confinou em seu primeiro lugar elas são descritas de um modo elegante
+
+**[05:21](https://youtu.be/nb5g8UuGEc8?t=321)** Salmo 104 verso 6 e 9 e são ali mencionadas como um motivo de louvor a aqueles que descem ao mar em navios deveriam reconhecer diariamente a sabedoria o poder e a bondade do Criador ao fazer as grandes águas úteis para o homem para o comércio e aqueles que permanecem em casa devem se considerar devedores aquele que mantém o mar com bloqueios e portas no lugar decretado e segura as suas ondas orgulhosas Jó 38 versos 10 e 11 segundo a terra seca surgiu e emergiu das águas e foi chamada terra e entreg aos filhos dos homens alguns entendem que parece que a terra já existia antes mas não tinha utilidade porque estava submersa Assim muitos dos dons de Deus são recebidos em vão Porque estão interrados faça-os aparecer e eles se tornarão úteis nós que até hoje desfrutamos o benefício da terra seca embora desde que foi inundada uma vez e então seca outra vez devemos nos considerar Inquilinos e
+
+**[06:42](https://youtu.be/nb5g8UuGEc8?t=402)** dependentes de Deus pois as suas mãos formaram a terra seca Salmo 95 verso 5 Jonas 1 verso 9 ponto número do como a terra foi suprida E adequada para manutenção e sustento do homem versos 11 e 12 uma provisão presente foi feita agora pelos produtos imediatos da terra que em obediência à ordem de Deus foram feitos no mesmo instante em que se tornou frutífera e gerou EVA para gado e para servir ao homem provisão foita Igualmente para temp futa peretu de diversos tipos de vegetais que sosos e todosos eend suente tiem ter os alimentos devem ser tirad da Terra para o seu uso e benefício Senhor o que é o homem para que seja
+
+**[08:02](https://youtu.be/nb5g8UuGEc8?t=482)** assim visitado e considerado como tal cuidado e feita tal provisão para o sustento e a preservação daquelas vidas culpadas e ofensivas que sem dúvida perderam os seus direitos Observe aqui primeiro que não é só a terra que é do senhor mas também a sua plenitude e que ele é o proprietário de direito e o distribuidor soberano não só disto mas de tudo o que a compõe a terra Era Vazia verso 2 mas agora pelo poder da palavra tornou-se repleta da riqueza de Deus e elas são suas seu grão e seu mosto sua lã e seu linho Oseas 2 verso 9 embora o uso de tudo isto nos seja permitido a propriedade permanece sendo dele e tudo deve ser usado para o seu serviço e Honra segundo que a providência comum é uma criação contínua e nela o nosso pai trabalha até agora a terra ainda permanece sob a eficácia de sua ordem para gerar a evva do campo e os seus produtos anuais e embora de acordo com o curso comum da natureza
+
+**[09:22](https://youtu.be/nb5g8UuGEc8?t=562)** estes não sejam Milagres regulares são porém casos constantes do Poder Inc e da Bondade incessante do grande criador e senhor do mundo terceiro que embora Deus regularmente faça uso da instrumentalidade de causas secundárias de acordo com a natureza delas ele não precisa delas nem está preso a elas por embora os frutos preciosos da terra sejam geralmente produzidos pela influência do sol e da lua Deuteronômio 3314 aqui encontramos a terra possuindo uma grande abundância de frutos provavelmente frutos maduros Antes Que o Sol e a Lua fossem criados quarto que é bom pros as coisas necessárias antes de termos a oportunidade de usá-las antes que os animais e o homem fossem feitos havia aqui a erva do campo preparada para eles Deus assim Lou homem de forma sábia e bondosa que o homem não seja portanto tolo e insensato consigo mesmo quto que Deus deve ter a glória de
+
+**[10:42](https://youtu.be/nb5g8UuGEc8?t=642)** todo o benefício que recebemos dos produtos da terra seja como alimento ou remédio é ele que ouve os céus quando eles ouvem a terra osas 2 ver 21 e 22 E se tivermos através da Graça um interesse naquele que é a fonte poderemos nos alegrar nele quando as correntes se secarem e a figueira não florecer

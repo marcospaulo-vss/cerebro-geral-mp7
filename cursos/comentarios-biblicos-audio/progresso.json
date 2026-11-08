@@ -5,7 +5,8 @@
  "concluidos": [
   "K50yB7c4JUU",
   "pNplSLp45ys",
-  "D7Vvl4GN2PQ"
+  "D7Vvl4GN2PQ",
+  "nb5g8UuGEc8"
  ],
  "historico": [
   {
@@ -40,6 +41,17 @@
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/003-a-criacao-gn-1-6-8-matthew-henry-1662-1714.md",
    "commit": ""
+  },
+  {
+   "id": "nb5g8UuGEc8",
+   "tag": "#MHGN004",
+   "titulo": "A Criação (Gn 1.9-13) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-07 21:14:22",
+   "segundos": 7.8,
+   "palavras": 1196,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/004-a-criacao-gn-1-9-13-matthew-henry-1662-1714.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {},
@@ -47,13 +59,13 @@
  "erros_whisper": {},
  "pid": 58960,
  "em_andamento": {
-  "msg_id": "D7Vvl4GN2PQ",
-  "tag": "#MHGN003",
-  "titulo": "A Criação (Gn 1.6-8) - Matthew Henry (1662 - 1714)",
+  "msg_id": "nb5g8UuGEc8",
+  "tag": "#MHGN004",
+  "titulo": "A Criação (Gn 1.9-13) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 14.2,
-  "inicio": "2026-11-07 21:14:02",
+  "size_mb": 21.0,
+  "inicio": "2026-11-07 21:14:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
