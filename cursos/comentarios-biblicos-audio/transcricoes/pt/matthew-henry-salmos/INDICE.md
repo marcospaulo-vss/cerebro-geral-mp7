@@ -61,7 +61,7 @@ atualizado: 2026-11-08
 | 50 | [Salmo 50 - Comentário Bíblico de Matthew Henry](050-salmo-50-comentario-biblico-de-matthew-henry.md) | 06:33 | 722 | Legenda automática do YouTube (pt-orig) |
 | 51 | [Salmo 51 - Comentário Bíblico de Matthew Henry](051-salmo-51-comentario-biblico-de-matthew-henry.md) | 11:47 | 1.285 | Legenda automática do YouTube (pt-orig) |
 | 52 | [Salmo 52 - Comentário Bíblico de Matthew Henry](052-salmo-52-comentario-biblico-de-matthew-henry.md) | 03:36 | 405 | Legenda automática do YouTube (pt-orig) |
-| 53 | Salmo 53 - Comentário Bíblico de Matthew Henry | 02:15 | na fila | |
+| 53 | [Salmo 53 - Comentário Bíblico de Matthew Henry](053-salmo-53-comentario-biblico-de-matthew-henry.md) | 02:15 | 258 | Legenda automática do YouTube (pt-orig) |
 | 54 | Salmo 54 - Comentário Bíblico de Matthew Henry | 03:30 | na fila | |
 | 55 | Salmo 55 - Comentário Bíblico de Matthew Henry | 08:20 | na fila | |
 | 56 | Salmo 56 - Comentário Bíblico de Matthew Henry | 05:09 | na fila | |
