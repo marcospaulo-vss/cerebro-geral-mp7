@@ -239,7 +239,8 @@
   "lKd_5xZHtK0",
   "36pXJn_DZ1E",
   "zXs2pqAGM2k",
-  "ptVq-jL-Phw"
+  "ptVq-jL-Phw",
+  "Dnp4mDMoPSw"
  ],
  "historico": [
   {
@@ -2847,6 +2848,17 @@
    "palavras": 1146,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/010-genesis-8-comentario-biblico-de-matthew-henry.md",
+   "commit": "cbc8e8b8"
+  },
+  {
+   "id": "Dnp4mDMoPSw",
+   "tag": "#MHDV011",
+   "titulo": "Capítulo 9 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:19:48",
+   "segundos": 8.1,
+   "palavras": 1569,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/011-capitulo-9-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -3003,13 +3015,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "ptVq-jL-Phw",
-  "tag": "#MHDV010",
-  "titulo": "Gênesis 8 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "Dnp4mDMoPSw",
+  "tag": "#MHDV011",
+  "titulo": "Capítulo 9 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.7,
-  "inicio": "2026-11-08 17:19:25",
+  "size_mb": 25.3,
+  "inicio": "2026-11-08 17:19:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
