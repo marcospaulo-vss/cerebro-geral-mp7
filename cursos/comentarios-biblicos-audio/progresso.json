@@ -217,7 +217,8 @@
   "7WsrfVy_a60",
   "Ah-aCLlsifk",
   "efQcBfgyt0A",
-  "i-J5Pe-n5CQ"
+  "i-J5Pe-n5CQ",
+  "Ecbge7wECnI"
  ],
  "historico": [
   {
@@ -2583,6 +2584,17 @@
    "palavras": 285,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/138-salmo-138-comentario-biblico-de-matthew-henry.md",
+   "commit": "9390d68d"
+  },
+  {
+   "id": "Ecbge7wECnI",
+   "tag": "#MHSL139",
+   "titulo": "Salmo 139 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:14:25",
+   "segundos": 7.8,
+   "palavras": 803,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/139-salmo-139-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2739,13 +2751,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "i-J5Pe-n5CQ",
-  "tag": "#MHSL138",
-  "titulo": "Salmo 138 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "Ecbge7wECnI",
+  "tag": "#MHSL139",
+  "titulo": "Salmo 139 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.9,
-  "inicio": "2026-11-08 17:14:03",
+  "size_mb": 11.5,
+  "inicio": "2026-11-08 17:14:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
