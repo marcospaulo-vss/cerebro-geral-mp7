@@ -114,7 +114,8 @@
   "3w8j1BHhEN8",
   "umb3Cs4UdTk",
   "vIJ4fuUzNkg",
-  "gfqkgfWyqfE"
+  "gfqkgfWyqfE",
+  "0FE4fYX_bWE"
  ],
  "historico": [
   {
@@ -1347,6 +1348,17 @@
    "palavras": 677,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/035-salmo-35-comentario-biblico-de-matthew-henry.md",
+   "commit": "fd0158b7"
+  },
+  {
+   "id": "0FE4fYX_bWE",
+   "tag": "#MHSL036",
+   "titulo": "Salmo 36 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:49:04",
+   "segundos": 8.1,
+   "palavras": 522,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/036-salmo-36-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1503,13 +1515,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "gfqkgfWyqfE",
-  "tag": "#MHSL035",
-  "titulo": "Salmo 35 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "0FE4fYX_bWE",
+  "tag": "#MHSL036",
+  "titulo": "Salmo 36 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 10.1,
-  "inicio": "2026-11-08 16:43:34",
+  "size_mb": 8.8,
+  "inicio": "2026-11-08 16:48:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
