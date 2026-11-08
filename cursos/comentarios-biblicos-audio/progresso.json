@@ -234,7 +234,8 @@
   "tire0rtl1TY",
   "n3zA1K7AymQ",
   "K9dzGl8w95Y",
-  "Mu_mreBmb5k"
+  "Mu_mreBmb5k",
+  "-8STAhREwaw"
  ],
  "historico": [
   {
@@ -2787,6 +2788,17 @@
    "palavras": 3513,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/005-genesis-3-comentario-biblico-de-matthew-henry.md",
+   "commit": "1a56421e"
+  },
+  {
+   "id": "-8STAhREwaw",
+   "tag": "#MHDV006",
+   "titulo": "Gênesis 4 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:18:34",
+   "segundos": 8.4,
+   "palavras": 1749,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/006-genesis-4-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2943,13 +2955,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Mu_mreBmb5k",
-  "tag": "#MHDV005",
-  "titulo": "Gênesis 3 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "-8STAhREwaw",
+  "tag": "#MHDV006",
+  "titulo": "Gênesis 4 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 60.6,
-  "inicio": "2026-11-08 17:18:11",
+  "size_mb": 29.2,
+  "inicio": "2026-11-08 17:18:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
