@@ -1,0 +1,30 @@
+---
+tipo: indice
+atualizado: 2026-11-08
+---
+
+# Wiersbe · Comentário Expositivo de Jó
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Jó · Capítulo 1 ao 3 · Comentário Bíblico Expositivo de Warren W. Wiersbe](001-jo-capitulo-1-ao-3-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 34:54 | 4.409 | Legenda automática do YouTube (pt-orig) |
+| 2 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:57 | na fila | |
+| 3 | Jó · Capítulo 4 ao 7 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:36 | na fila | |
+| 4 | Jó · Capítulo 8 ao 10 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:03 | na fila | |
+| 5 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:46 | na fila | |
+| 6 | Jó · Capítulo 11 ao 14 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 32:23 | na fila | |
+| 7 | Jó - Capítulo 15 até o 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 25:43 | na fila | |
+| 8 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:06 | na fila | |
+| 9 | Jó · Capítulo 18 ao 19 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 32:20 | na fila | |
+| 10 | Jó · Capítulo 20 ao 21 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 25:57 | na fila | |
+| 11 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:23 | na fila | |
+| 12 | Jó · Capítulo 22 ao 24 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 36:26 | na fila | |
+| 13 | Jó · Capítulo 25 ao 28 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 31:08 | na fila | |
+| 14 | Jó · Capítulo 29 ao 31 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 35:33 | na fila | |
+| 15 | Jó · Capítulo 32 ao 33 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 29:43 | na fila | |
+| 16 | Jó · Capítulo 34 ao 37 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 37:36 | na fila | |
+| 17 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:33 | na fila | |
+| 18 | Jó · Capítulo 38 ao 42 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 35:13 | na fila | |
+| 19 | Jó · Poslúdio · Comentário Bíblico Expositivo de Warren W. Wierbe | 02:26 | na fila | |
