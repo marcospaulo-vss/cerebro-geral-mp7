@@ -135,7 +135,8 @@
   "Rr_fwmPu5GM",
   "OoHV7o9eQ64",
   "06yOEBeeU3s",
-  "zlEtwccTsvM"
+  "zlEtwccTsvM",
+  "C06ASDgewYU"
  ],
  "historico": [
   {
@@ -1599,6 +1600,17 @@
    "palavras": 585,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/056-salmo-56-comentario-biblico-de-matthew-henry.md",
+   "commit": "8ebbe3a7"
+  },
+  {
+   "id": "C06ASDgewYU",
+   "tag": "#MHSL057",
+   "titulo": "Salmo 57 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:54:16",
+   "segundos": 9.5,
+   "palavras": 476,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/057-salmo-57-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1755,13 +1767,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "zlEtwccTsvM",
-  "tag": "#MHSL056",
-  "titulo": "Salmo 56 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "C06ASDgewYU",
+  "tag": "#MHSL057",
+  "titulo": "Salmo 57 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.4,
-  "inicio": "2026-11-08 16:53:51",
+  "size_mb": 7.7,
+  "inicio": "2026-11-08 16:54:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
