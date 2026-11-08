@@ -163,7 +163,8 @@
   "d9uUBykgqxY",
   "yi8hBq69CyA",
   "_A0B8rjNvIE",
-  "3YXk9Cy2vBg"
+  "3YXk9Cy2vBg",
+  "sKA0vC7Gjnk"
  ],
  "historico": [
   {
@@ -1935,6 +1936,17 @@
    "palavras": 521,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/084-salmo-84-comentario-biblico-de-matthew-henry.md",
+   "commit": "8d3f8ad8"
+  },
+  {
+   "id": "sKA0vC7Gjnk",
+   "tag": "#MHSL085",
+   "titulo": "Salmo 85 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:01:11",
+   "segundos": 8.3,
+   "palavras": 384,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/085-salmo-85-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2091,13 +2103,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "3YXk9Cy2vBg",
-  "tag": "#MHSL084",
-  "titulo": "Salmo 84 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "sKA0vC7Gjnk",
+  "tag": "#MHSL085",
+  "titulo": "Salmo 85 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.8,
-  "inicio": "2026-11-08 17:00:48",
+  "size_mb": 6.2,
+  "inicio": "2026-11-08 17:01:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
