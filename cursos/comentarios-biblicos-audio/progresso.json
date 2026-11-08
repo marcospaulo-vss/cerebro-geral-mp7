@@ -259,7 +259,8 @@
   "xvb71pXtE_0",
   "DG7ZKwA6H_Q",
   "5vXyhXJR5C4",
-  "kojBZYDdlIw"
+  "kojBZYDdlIw",
+  "JCnBvZmJ65I"
  ],
  "historico": [
   {
@@ -3087,6 +3088,17 @@
    "palavras": 565,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/008-jo-interludio-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "809dcf3c"
+  },
+  {
+   "id": "JCnBvZmJ65I",
+   "tag": "#WBJO009",
+   "titulo": "Jó | Capítulo 18 ao 19 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-08 17:24:42",
+   "segundos": 8.3,
+   "palavras": 3792,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/009-jo-capitulo-18-ao-19-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3243,13 +3255,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "kojBZYDdlIw",
-  "tag": "#WBJO008",
-  "titulo": "Jó | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "JCnBvZmJ65I",
+  "tag": "#WBJO009",
+  "titulo": "Jó | Capítulo 18 ao 19 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.3,
-  "inicio": "2026-11-08 17:24:19",
+  "size_mb": 59.2,
+  "inicio": "2026-11-08 17:24:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
