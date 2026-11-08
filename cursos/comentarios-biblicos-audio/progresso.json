@@ -159,7 +159,8 @@
   "-GraV7n6LkY",
   "WLKQMWLDOjA",
   "MzZA5hauYPg",
-  "YQWbixUcngo"
+  "YQWbixUcngo",
+  "d9uUBykgqxY"
  ],
  "historico": [
   {
@@ -1887,6 +1888,17 @@
    "palavras": 449,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/080-salmo-80-comentario-biblico-de-matthew-henry.md",
+   "commit": "542d1118"
+  },
+  {
+   "id": "d9uUBykgqxY",
+   "tag": "#MHSL081",
+   "titulo": "Salmo 81 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:00:12",
+   "segundos": 8.5,
+   "palavras": 446,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/081-salmo-81-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2043,13 +2055,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "YQWbixUcngo",
-  "tag": "#MHSL080",
-  "titulo": "Salmo 80 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "d9uUBykgqxY",
+  "tag": "#MHSL081",
+  "titulo": "Salmo 81 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.8,
-  "inicio": "2026-11-08 16:59:49",
+  "size_mb": 6.9,
+  "inicio": "2026-11-08 17:00:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
