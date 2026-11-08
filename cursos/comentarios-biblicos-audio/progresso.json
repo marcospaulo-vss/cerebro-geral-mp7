@@ -169,7 +169,8 @@
   "GhX-UqE4M24",
   "H6A4YaXZpkk",
   "rJogA-JZkFI",
-  "1Cncn_KjlK0"
+  "1Cncn_KjlK0",
+  "Njw8oDMcCN8"
  ],
  "historico": [
   {
@@ -2007,6 +2008,17 @@
    "palavras": 650,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/090-salmo-90-comentario-biblico-de-matthew-henry.md",
+   "commit": "a66ef23a"
+  },
+  {
+   "id": "Njw8oDMcCN8",
+   "tag": "#MHSL091",
+   "titulo": "Salmo 91 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:02:40",
+   "segundos": 8.0,
+   "palavras": 438,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/091-salmo-91-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2163,13 +2175,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "1Cncn_KjlK0",
-  "tag": "#MHSL090",
-  "titulo": "Salmo 90 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "Njw8oDMcCN8",
+  "tag": "#MHSL091",
+  "titulo": "Salmo 91 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.5,
-  "inicio": "2026-11-08 17:02:18",
+  "size_mb": 6.4,
+  "inicio": "2026-11-08 17:02:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
