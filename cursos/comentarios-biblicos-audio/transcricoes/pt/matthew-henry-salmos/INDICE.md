@@ -34,7 +34,7 @@ atualizado: 2026-11-08
 | 23 | [Salmo 23 - Comentário Bíblico de Matthew Henry](023-salmo-23-comentario-biblico-de-matthew-henry.md) | 05:32 | 646 | Legenda automática do YouTube (pt-orig) |
 | 24 | [Salmo 24 - Comentário Bíblico de Matthew Henry](024-salmo-24-comentario-biblico-de-matthew-henry.md) | 03:45 | 462 | Legenda automática do YouTube (pt-orig) |
 | 25 | [Salmo 25 - Comentário Bíblico de Matthew Henry](025-salmo-25-comentario-biblico-de-matthew-henry.md) | 05:25 | 597 | Legenda automática do YouTube (pt-orig) |
-| 26 | Salmo 26 - Comentário Bíblico de Matthew Henry | 02:27 | na fila | |
+| 26 | [Salmo 26 - Comentário Bíblico de Matthew Henry](026-salmo-26-comentario-biblico-de-matthew-henry.md) | 02:27 | 248 | Legenda automática do YouTube (pt-orig) |
 | 27 | Salmo 27 - Comentário Bíblico de Matthew Henry | 04:35 | na fila | |
 | 28 | Salmo 28 - Comentário Bíblico de Matthew Henry | 04:24 | na fila | |
 | 29 | Salmo 29 - Comentário Bíblico de Matthew Henry | 03:58 | na fila | |

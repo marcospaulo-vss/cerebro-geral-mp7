@@ -104,7 +104,8 @@
   "E9yAcztfJAs",
   "Bzt0ohGdsxk",
   "GpCcD58QZf4",
-  "c1v_wYcTTuY"
+  "c1v_wYcTTuY",
+  "vBkkryyaT8U"
  ],
  "historico": [
   {
@@ -1227,6 +1228,17 @@
    "palavras": 597,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/025-salmo-25-comentario-biblico-de-matthew-henry.md",
+   "commit": "3232d89a"
+  },
+  {
+   "id": "vBkkryyaT8U",
+   "tag": "#MHSL026",
+   "titulo": "Salmo 26 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:41:28",
+   "segundos": 8.0,
+   "palavras": 248,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/026-salmo-26-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1383,13 +1395,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "c1v_wYcTTuY",
-  "tag": "#MHSL025",
-  "titulo": "Salmo 25 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "vBkkryyaT8U",
+  "tag": "#MHSL026",
+  "titulo": "Salmo 26 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.9,
-  "inicio": "2026-11-08 16:41:05",
+  "size_mb": 4.5,
+  "inicio": "2026-11-08 16:41:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
