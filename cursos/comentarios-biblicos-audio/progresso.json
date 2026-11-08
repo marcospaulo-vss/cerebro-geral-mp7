@@ -150,7 +150,8 @@
   "FpCGWi7yGL8",
   "O651lnHXyks",
   "RRdtMKtrvPQ",
-  "iLRRkBHjjp0"
+  "iLRRkBHjjp0",
+  "3sS0jopO8Q0"
  ],
  "historico": [
   {
@@ -1779,6 +1780,17 @@
    "palavras": 437,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/071-salmo-71-comentario-biblico-de-matthew-henry.md",
+   "commit": "2d52b303"
+  },
+  {
+   "id": "3sS0jopO8Q0",
+   "tag": "#MHSL072",
+   "titulo": "Salmo 72 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:57:57",
+   "segundos": 8.3,
+   "palavras": 580,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/072-salmo-72-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1935,13 +1947,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "iLRRkBHjjp0",
-  "tag": "#MHSL071",
-  "titulo": "Salmo 71 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "3sS0jopO8Q0",
+  "tag": "#MHSL072",
+  "titulo": "Salmo 72 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.0,
-  "inicio": "2026-11-08 16:57:34",
+  "size_mb": 9.0,
+  "inicio": "2026-11-08 16:57:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
