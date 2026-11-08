@@ -121,7 +121,8 @@
   "7PU2AFn5Hhg",
   "J1oG8Zi_2K4",
   "Q3Gda4220ns",
-  "qUdj33oYyMs"
+  "qUdj33oYyMs",
+  "V-wJb0L9iwo"
  ],
  "historico": [
   {
@@ -1431,6 +1432,17 @@
    "palavras": 480,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/042-salmo-42-comentario-biblico-de-matthew-henry.md",
+   "commit": "03bb2b5b"
+  },
+  {
+   "id": "V-wJb0L9iwo",
+   "tag": "#MHSL043",
+   "titulo": "Salmo 43 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:50:47",
+   "segundos": 8.0,
+   "palavras": 320,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/043-salmo-43-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1587,13 +1599,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "qUdj33oYyMs",
-  "tag": "#MHSL042",
-  "titulo": "Salmo 42 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "V-wJb0L9iwo",
+  "tag": "#MHSL043",
+  "titulo": "Salmo 43 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.4,
-  "inicio": "2026-11-08 16:50:25",
+  "size_mb": 4.5,
+  "inicio": "2026-11-08 16:50:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
