@@ -139,7 +139,8 @@
   "C06ASDgewYU",
   "knSHU5uaGH0",
   "1qeg6Bwjx-k",
-  "YCUU36Pb19k"
+  "YCUU36Pb19k",
+  "s4ved6r6RDg"
  ],
  "historico": [
   {
@@ -1647,6 +1648,17 @@
    "palavras": 439,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/060-salmo-60-comentario-biblico-de-matthew-henry.md",
+   "commit": "5b9e0304"
+  },
+  {
+   "id": "s4ved6r6RDg",
+   "tag": "#MHSL061",
+   "titulo": "Salmo 61 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:55:14",
+   "segundos": 8.0,
+   "palavras": 538,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/061-salmo-61-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1803,13 +1815,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "YCUU36Pb19k",
-  "tag": "#MHSL060",
-  "titulo": "Salmo 60 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "s4ved6r6RDg",
+  "tag": "#MHSL061",
+  "titulo": "Salmo 61 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.5,
-  "inicio": "2026-11-08 16:54:52",
+  "size_mb": 8.2,
+  "inicio": "2026-11-08 16:55:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
