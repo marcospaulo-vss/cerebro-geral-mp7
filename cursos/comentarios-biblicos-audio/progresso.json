@@ -216,7 +216,8 @@
   "YpX4xfjuD_0",
   "7WsrfVy_a60",
   "Ah-aCLlsifk",
-  "efQcBfgyt0A"
+  "efQcBfgyt0A",
+  "i-J5Pe-n5CQ"
  ],
  "historico": [
   {
@@ -2571,6 +2572,17 @@
    "palavras": 282,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/137-salmo-137-comentario-biblico-de-matthew-henry.md",
+   "commit": "e4f412c8"
+  },
+  {
+   "id": "i-J5Pe-n5CQ",
+   "tag": "#MHSL138",
+   "titulo": "Salmo 138 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:14:11",
+   "segundos": 7.7,
+   "palavras": 285,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/138-salmo-138-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2727,13 +2739,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "efQcBfgyt0A",
-  "tag": "#MHSL137",
-  "titulo": "Salmo 137 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "i-J5Pe-n5CQ",
+  "tag": "#MHSL138",
+  "titulo": "Salmo 138 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.1,
-  "inicio": "2026-11-08 17:13:49",
+  "size_mb": 3.9,
+  "inicio": "2026-11-08 17:14:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
