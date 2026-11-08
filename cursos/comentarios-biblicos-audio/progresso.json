@@ -40,7 +40,8 @@
   "WySb_S0RZqY",
   "l7JVwGCvses",
   "9IXrNJO6qTs",
-  "PFhWTOrhtQ8"
+  "PFhWTOrhtQ8",
+  "dC58lP6IIek"
  ],
  "historico": [
   {
@@ -459,24 +460,55 @@
    "palavras": 615,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/040-a-depravacao-do-mundo-gn-6-1-2-matthew-henry-1662-1714.md",
+   "commit": "93a6a22d"
+  },
+  {
+   "id": "dC58lP6IIek",
+   "tag": "#MHGN061",
+   "titulo": "A Aliança de Deus com Noé (Gn 9.8-11) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:20:36",
+   "segundos": 7.6,
+   "palavras": 759,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/061-a-alianca-de-deus-com-noe-gn-9-8-11-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
   "5uRnRFHFFgs": true,
-  "3-r84uwd5xc": true
+  "3-r84uwd5xc": true,
+  "LhecftYi49w": true,
+  "zcTPdWrXV9E": true,
+  "tGWCI3G1evk": true,
+  "G4fe_Z5JKis": true,
+  "pf2Lj-ESHdU": true,
+  "3Go-1tOja6Y": true,
+  "kP95z_3Sg0I": true,
+  "A8L1DI9UsRY": true,
+  "pSRhKev2JgQ": true,
+  "8SdnzofYux0": true,
+  "OYBlu-pP5EI": true,
+  "NpZJj4wSa6E": true,
+  "5_MvTJyhn7E": true,
+  "vwb2Nw4VI9g": true,
+  "QdzJMHrL9m8": true,
+  "z96RI-68GYQ": true,
+  "553-w09znZU": true,
+  "w0Ps-i2tc_c": true,
+  "IC3Vt8oCSks": true,
+  "MtGQpZcvni4": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "PFhWTOrhtQ8",
-  "tag": "#MHGN040",
-  "titulo": "A Depravação do Mundo (Gn 6.1,2) - Matthew Henry (1662 - 1714)",
+  "msg_id": "dC58lP6IIek",
+  "tag": "#MHGN061",
+  "titulo": "A Aliança de Deus com Noé (Gn 9.8-11) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 11.8,
-  "inicio": "2026-11-08 15:16:21",
+  "size_mb": 12.7,
+  "inicio": "2026-11-08 15:20:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
