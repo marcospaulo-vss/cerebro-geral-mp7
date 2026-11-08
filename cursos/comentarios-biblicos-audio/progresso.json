@@ -141,7 +141,8 @@
   "1qeg6Bwjx-k",
   "YCUU36Pb19k",
   "s4ved6r6RDg",
-  "cZh_OQZUFAs"
+  "cZh_OQZUFAs",
+  "-XeK_0eykB8"
  ],
  "historico": [
   {
@@ -1671,6 +1672,17 @@
    "palavras": 637,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/062-salmo-62-comentario-biblico-de-matthew-henry.md",
+   "commit": "b6ffb591"
+  },
+  {
+   "id": "-XeK_0eykB8",
+   "tag": "#MHSL063",
+   "titulo": "Salmo 63 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:55:43",
+   "segundos": 8.0,
+   "palavras": 574,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/063-salmo-63-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1827,13 +1839,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "cZh_OQZUFAs",
-  "tag": "#MHSL062",
-  "titulo": "Salmo 62 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "-XeK_0eykB8",
+  "tag": "#MHSL063",
+  "titulo": "Salmo 63 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.8,
-  "inicio": "2026-11-08 16:55:21",
+  "size_mb": 8.5,
+  "inicio": "2026-11-08 16:55:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
