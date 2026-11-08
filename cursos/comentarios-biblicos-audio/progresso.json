@@ -209,7 +209,8 @@
   "OtxidzpfOus",
   "QthowfwyvGA",
   "5Db6wFOHJRQ",
-  "JodNXyKRCDo"
+  "JodNXyKRCDo",
+  "QreMY2XDJQM"
  ],
  "historico": [
   {
@@ -2487,6 +2488,17 @@
    "palavras": 506,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/130-salmo-130-comentario-biblico-de-matthew-henry.md",
+   "commit": "6b2ff6b4"
+  },
+  {
+   "id": "QreMY2XDJQM",
+   "tag": "#MHSL131",
+   "titulo": "Salmo 131 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:12:24",
+   "segundos": 7.7,
+   "palavras": 344,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/131-salmo-131-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2643,13 +2655,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "JodNXyKRCDo",
-  "tag": "#MHSL130",
-  "titulo": "Salmo 130 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "QreMY2XDJQM",
+  "tag": "#MHSL131",
+  "titulo": "Salmo 131 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.5,
-  "inicio": "2026-11-08 17:12:02",
+  "size_mb": 5.3,
+  "inicio": "2026-11-08 17:12:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
