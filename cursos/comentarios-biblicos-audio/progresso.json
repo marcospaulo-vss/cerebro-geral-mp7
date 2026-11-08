@@ -90,7 +90,8 @@
   "RHy7Iy6JcY4",
   "d9B_v3kp8P0",
   "MPkaQJKPesg",
-  "pra4Z65j5i8"
+  "pra4Z65j5i8",
+  "ErUGutJAOAk"
  ],
  "historico": [
   {
@@ -1059,6 +1060,17 @@
    "palavras": 466,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/011-salmo-11-comentario-biblico-de-matthew-henry.md",
+   "commit": "ae0e8bbd"
+  },
+  {
+   "id": "ErUGutJAOAk",
+   "tag": "#MHSL012",
+   "titulo": "Salmo 12 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:38:00",
+   "segundos": 8.0,
+   "palavras": 425,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/012-salmo-12-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1215,13 +1227,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "pra4Z65j5i8",
-  "tag": "#MHSL011",
-  "titulo": "Salmo 11 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "ErUGutJAOAk",
+  "tag": "#MHSL012",
+  "titulo": "Salmo 12 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.1,
-  "inicio": "2026-11-08 16:37:37",
+  "size_mb": 7.2,
+  "inicio": "2026-11-08 16:37:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
