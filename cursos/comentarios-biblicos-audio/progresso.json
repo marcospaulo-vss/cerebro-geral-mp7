@@ -27,7 +27,8 @@
   "6x6myQSud0s",
   "hEALNMFlXzM",
   "gXoSN4q6hR4",
-  "o3qAELz3GaM"
+  "o3qAELz3GaM",
+  "qsgp3HBj0I4"
  ],
  "historico": [
   {
@@ -303,6 +304,17 @@
    "palavras": 893,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/025-caim-e-abel-gn-4-1-2-matthew-henry-1662-1714.md",
+   "commit": "4a39e837"
+  },
+  {
+   "id": "qsgp3HBj0I4",
+   "tag": "#MHGN026",
+   "titulo": "Caim e Abel (Gn 4.3-5) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:13:10",
+   "segundos": 8.2,
+   "palavras": 1656,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/026-caim-e-abel-gn-4-3-5-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -311,13 +323,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "o3qAELz3GaM",
-  "tag": "#MHGN025",
-  "titulo": "Caim e Abel (Gn 4.1,2) - Matthew Henry (1662 - 1714)",
+  "msg_id": "qsgp3HBj0I4",
+  "tag": "#MHGN026",
+  "titulo": "Caim e Abel (Gn 4.3-5) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 15.9,
-  "inicio": "2026-11-08 15:12:48",
+  "size_mb": 26.3,
+  "inicio": "2026-11-08 15:13:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
