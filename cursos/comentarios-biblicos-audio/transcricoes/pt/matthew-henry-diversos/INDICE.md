@@ -25,7 +25,7 @@ atualizado: 2026-11-08
 | 14 | [Gênesis 12 · Comentário Bíblico de Matthew Henry](014-genesis-12-comentario-biblico-de-matthew-henry.md) | 10:51 | 1.297 | Legenda automática do YouTube (pt-orig) |
 | 15 | [Gênesis 13 · Comentário Bíblico de Matthew Henry](015-genesis-13-comentario-biblico-de-matthew-henry.md) | 10:58 | 1.207 | Legenda automática do YouTube (pt-orig) |
 | 16 | [Gênesis 14 · Comentário Bíblico de Matthew Henry](016-genesis-14-comentario-biblico-de-matthew-henry.md) | 07:13 | 784 | Legenda automática do YouTube (pt-orig) |
-| 17 | Gênesis 15 · Comentário Bíblico de Matthew Henry | 08:01 | na fila | |
+| 17 | [Gênesis 15 · Comentário Bíblico de Matthew Henry](017-genesis-15-comentario-biblico-de-matthew-henry.md) | 08:01 | 882 | Legenda automática do YouTube (pt-orig) |
 | 18 | Gênesis 16 · Comentário Bíblico de Matthew Henry | 06:11 | na fila | |
 | 19 | Gênesis 17 · Comentário Bíblico de Matthew Henry | 06:24 | na fila | |
 | 20 | Gênesis 18 · Comentário Bíblico de Matthew Henry | 09:42 | na fila | |

@@ -245,7 +245,8 @@
   "SCOGsLhZ_bQ",
   "18UwV2xPYXc",
   "0dEPPpfUV_k",
-  "gggoXtB2Bq8"
+  "gggoXtB2Bq8",
+  "qCjh4NQuR5E"
  ],
  "historico": [
   {
@@ -2919,6 +2920,17 @@
    "palavras": 784,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/016-genesis-14-comentario-biblico-de-matthew-henry.md",
+   "commit": "4e9a9272"
+  },
+  {
+   "id": "qCjh4NQuR5E",
+   "tag": "#MHDV017",
+   "titulo": "Gênesis 15 | Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:21:16",
+   "segundos": 8.0,
+   "palavras": 882,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-diversos/017-genesis-15-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -3075,13 +3087,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "gggoXtB2Bq8",
-  "tag": "#MHDV016",
-  "titulo": "Gênesis 14 | Comentário Bíblico de Matthew Henry",
+  "msg_id": "qCjh4NQuR5E",
+  "tag": "#MHDV017",
+  "titulo": "Gênesis 15 | Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário (trechos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 13.2,
-  "inicio": "2026-11-08 17:20:54",
+  "size_mb": 14.7,
+  "inicio": "2026-11-08 17:21:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
