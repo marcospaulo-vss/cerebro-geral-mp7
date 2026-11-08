@@ -77,7 +77,7 @@ atualizado: 2026-11-08
 | 66 | [Os Descendentes de Noé (Gn 10.1-5) - Matthew Henry (1662   1714)](066-os-descendentes-de-noe-gn-10-1-5-matthew-henry-1662-1714.md) | 04:07 | 325 | Legenda automática do YouTube (pt-orig) |
 | 67 | [Os Descendentes de Noé (Gn 10.6-14) - Matthew Henry (1662 - 1714)](067-os-descendentes-de-noe-gn-10-6-14-matthew-henry-1662-1714.md) | 10:37 | 1.076 | Legenda automática do YouTube (pt-orig) |
 | 68 | [Os Descendentes de Noé (Gn 10.15-20) - Matthew Henry (1662 - 1714)](068-os-descendentes-de-noe-gn-10-15-20-matthew-henry-1662-1714.md) | 04:11 | 398 | Legenda automática do YouTube (pt-orig) |
-| 69 | Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714) | 08:02 | na fila | |
+| 69 | [Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714)](069-os-descendentes-de-noe-gn-10-21-32-matthew-henry-1662-1714.md) | 08:02 | 909 | Legenda automática do YouTube (pt-orig) |
 | 70 | A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714) | 13:09 | na fila | |
 | 71 | A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714) | 20:46 | na fila | |
 | 72 | Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714) | 06:48 | na fila | |

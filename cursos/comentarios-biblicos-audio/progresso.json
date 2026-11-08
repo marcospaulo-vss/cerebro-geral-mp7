@@ -48,7 +48,8 @@
   "LxybyqdK1og",
   "_sfV6viX_pA",
   "j9LRixzdGL4",
-  "CZwNJ5bDDPc"
+  "CZwNJ5bDDPc",
+  "-949lWUb4Pk"
  ],
  "historico": [
   {
@@ -555,6 +556,17 @@
    "palavras": 398,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/068-os-descendentes-de-noe-gn-10-15-20-matthew-henry-1662-1714.md",
+   "commit": "e4396ea3"
+  },
+  {
+   "id": "-949lWUb4Pk",
+   "tag": "#MHGN069",
+   "titulo": "Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:27:37",
+   "segundos": 8.0,
+   "palavras": 909,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/069-os-descendentes-de-noe-gn-10-21-32-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -586,13 +598,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "CZwNJ5bDDPc",
-  "tag": "#MHGN068",
-  "titulo": "Os Descendentes de Noé (Gn 10.15-20) - Matthew Henry (1662 - 1714)",
+  "msg_id": "-949lWUb4Pk",
+  "tag": "#MHGN069",
+  "titulo": "Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 7.7,
-  "inicio": "2026-11-08 15:27:14",
+  "size_mb": 14.7,
+  "inicio": "2026-11-08 15:27:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
