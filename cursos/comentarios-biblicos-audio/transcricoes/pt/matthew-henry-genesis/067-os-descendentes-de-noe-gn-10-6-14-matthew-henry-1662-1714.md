@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Gênesis"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 67
+canal: "Pr. Moisés Câmara"
+video: https://www.youtube.com/watch?v=j9LRixzdGL4
+duracao: 10:37
+palavras: 1076
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Os Descendentes de Noé (Gn 10.6-14) - Matthew Henry (1662 - 1714)
+
+> Matthew Henry · Comentário de Gênesis, leitura do canal Pr. Moisés Câmara. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=j9LRixzdGL4)
+
+**[00:00](https://youtu.be/j9LRixzdGL4?t=0)** metel Henry comentário bíblico antigo testamento livro de Gênesis tema deste comentário bíblico Os descendentes de Noé com suporte no texto de Gênesis Capítulo 9 versos 6 a 14 e os filhos de cansam cuch e mim e e Canaã e os fil de c são Sebá e fá e Sabá e ramá e sabtec e os filhos de ramá São Sabá e dedan e cus gerou a nirode este começou a ser poderoso na terra e este foi poderoso Caçador diante da face do
+
+**[01:18](https://youtu.be/j9LRixzdGL4?t=78)** Senhor pelo que se diz como nirode poderoso Caçador diante do Senhor e o princípio do seu reino foi Babel eque e acade e cé terra de siná desta mesma Terra saiu ele a assíria e edificou a nevi e rebir e calá e rezé entre nínive e calá esta é a grande cidade e misim gerou a ludim e a anamim e a leab e a nafit Tuim e a patrin e a caslin deonde saíram os filisteus e a cafim Gênesis Capítulo 9 versos 6 a 14 O que é observável e Improvável nestes Versículos é o relato dado sobre nirode versos 8 a 10 ele é aqui representado como um grande homem em seus dias ele começou a ser poderoso na da terra Isto é enquanto aqueles que foram antes dele ficaram satisfeitos por
+
+**[02:36](https://youtu.be/j9LRixzdGL4?t=156)** ter estado no mesmo nível de seus vizinhos e embora todo homem dominasse em sua própria casa e não desejasse nada mais que isso a mente ambiciosa de nirode não conseguiu descansar aqui ele estava decidido a se sobressair acima do seus vizinhos não só para ser importante entre eles mas para dominá-los o mesmo espírito que agiu nos gigantes antes do dilúvio que se tornaram valentes e varões de fama Gênesis Capítulo 6 verso 4 agora reviveu nele tão logo o tremendo juízo do orgulho e da tirania destes Valentes foi trazido sobre o mundo esquecido Observe que alguns em quem a ambição e afetação de domínio parecem se inatas isto houve e haverá apesar da Ira de Deus frequentemente revelada do céu contra eles nada deste lado do inferno humilhará e quebrará os espíritos orgulhosos de alguns homens como aconteceu com Lúcifer Isaías Capítulo 14 Versículos 14 e 15 agora
+
+**[04:03](https://youtu.be/j9LRixzdGL4?t=243)** pontoo nir foi grande caador isto e Porto pontoo de unir primem caçada servindo o seu país livrando-se dos animais selvagens que o infestavam e assim conseguiu a afeição de seus vizinhos e conseguiu seu príncipe deles aqueles que exercitam autoridade são benfeitores Ou pelo menos são chamados de benfeitores Lucas 22 verso 25 segundo outros acham que soub o pretexto de caçar ele reuniu os homens sob o seu comando procurando um outro jogo que ele tinha que jogar que era fazer-se Senhor do país e trazê-los a sujeição ele era um caçador poderoso isto é ele era um invasor violento dos direitos e propriedades de seus vizinhos e um perseguidor de homens inocentes carregando tudo que estivesse diante de si e tentando se apropriar de tudo pela força e pela violência ele se considerava um príncipe poderoso mas diante do Senhor Isto é no conceito de Deus ele era apenas um
+
+**[05:24](https://youtu.be/j9LRixzdGL4?t=324)** caçador poderoso Observe que os grandes conquistadores não passam e grandes Caçadores Alexandre César não teriam grande importância na história relatada pelas escrituras como tiveram na história secular O primeiro é representado na profecia como um bode que corria Daniel 8 verso 5 nirode era um caçador poderoso contra o senhor assim diz a septo ginta isto é ele estabeleceu a idolatria como feij Jeroboão para confirmação de seu domínio usurpado para que pudesse estabelecer um novo governo ele estabeleceu uma nova religião sobre a ruína da Constituição primitiva de ambos Babel era mãe das meretrizes ou ele continuou com a sua opressão e violência desafiando o próprio Deus desafiando o céu com a sua impiedade como se ele e seus Caçadores pudessem sobrepujar o todo-poderoso em valentia e fossem páo para o senhor dos exércitos e para todos os seus exércitos pouco vos é afad gardes os homens senão que ainda aa digare ao meu Deus Isaías 7 verso
+
+**[06:57](https://youtu.be/j9LRixzdGL4?t=417)** 13 Ponto número dois nirode era um grande Príncipe e o princípio do seu reino foi Babel verso 10 de um modo ou de outro por habilidades ou armas ele assumiu poder sendo escolhido para ele ou forçando o seu caminho até ele e assim estabeleceu os fundamentos de uma monarquia que foi mais tarde uma cabeça de ouro e o terror dos poderosos e que seria Universal parece esse qualquer direito de governar por Nascimento mas as suas atribuições para o governo o recomendavam como pensam alguns para uma eleição ou por força e política ele avançou gradualmente e talvez insensivelmente em direção ao trono Veja a antiguidade do governo civil e particularmente a sua forma que abriga a soberania em uma só pessoa se nirode e seus vizinhos começaram outras Nações logo aprenderam a se organizar sob o controle de um líder em busca de segurança e bem-estar e embora este tipo de organização tivesse apenas começado ela provou ser uma tão grande para o mundo que as
+
+**[08:17](https://youtu.be/j9LRixzdGL4?t=497)** coisas foram consideradas desfavoráveis quando não havia rei em Israel ponto número três nirode foi um grande Construtor ele provavelmente planejou a edificação de Babel e ali começou o seu reino mas quando seu projeto de governar sobre todos os filhos de Noé foi frustrado pela confusão das línguas ele saiu da terra e foi para a Síria assim se lê na anotação de vem em algumas versões da Bíblia Sagrada verso 11 e edificou nínive e outras cidades tendo edificado estas cidades ele poderia comandá-las e governar sobre elas Observe em nirode a natureza da ambição Primeiro ela não tem limites mesmo tendo muito ainda clama dá dá segundo ela não tem descanso mesmo tendo quatro cidades sob o seu comando nirode não ficou satisfeito até que teve mais quatro
+
+**[09:37](https://youtu.be/j9LRixzdGL4?t=577)** terceiro é muito cara nirode não se importa de ser acusado de erguer cidades contando que tenha a honra de governá-las o desejo desenfreado de edificar é o efeito comum de um espírito orgulhoso quarto é usada não se apegar a nada e não se sujeitará a nada o nome nirode significa rebelião e ele realmente Abusou de seu poder para opressão de seus vizinhos o que nos ensina que os homens tiranos são rebeldes em relação a Deus e a sua é como o pecado de feitiçaria
