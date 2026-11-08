@@ -42,7 +42,8 @@
   "9IXrNJO6qTs",
   "PFhWTOrhtQ8",
   "dC58lP6IIek",
-  "EcKZ4u0Sf7w"
+  "EcKZ4u0Sf7w",
+  "5GyicFCdw7M"
  ],
  "historico": [
   {
@@ -483,6 +484,17 @@
    "palavras": 792,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/062-a-alianca-de-deus-com-noe-gn-9-12-17-matthew-henry-1662-1714.md",
+   "commit": "7ebc90c2"
+  },
+  {
+   "id": "5GyicFCdw7M",
+   "tag": "#MHGN063",
+   "titulo": "O Pecado de Cam (Gn 9.18-23) -  Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:21:06",
+   "segundos": 8.2,
+   "palavras": 1445,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/063-o-pecado-de-cam-gn-9-18-23-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -514,13 +526,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "EcKZ4u0Sf7w",
-  "tag": "#MHGN062",
-  "titulo": "A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714)",
+  "msg_id": "5GyicFCdw7M",
+  "tag": "#MHGN063",
+  "titulo": "O Pecado de Cam (Gn 9.18-23) -  Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 13.2,
-  "inicio": "2026-11-08 15:20:43",
+  "size_mb": 23.4,
+  "inicio": "2026-11-08 15:20:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
