@@ -29,7 +29,8 @@
   "gXoSN4q6hR4",
   "o3qAELz3GaM",
   "qsgp3HBj0I4",
-  "h3GGzdUgx_0"
+  "h3GGzdUgx_0",
+  "OkEVCwj9UIU"
  ],
  "historico": [
   {
@@ -327,21 +328,34 @@
    "palavras": 1404,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/027-caim-e-abel-gn-4-6-7-matthew-henry-1662-1714.md",
+   "commit": "2c6de155"
+  },
+  {
+   "id": "OkEVCwj9UIU",
+   "tag": "#MHGN029",
+   "titulo": "A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:13:51",
+   "segundos": 8.1,
+   "palavras": 1797,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/029-a-punicao-de-caim-gn-4-9-12-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
- "sem_legenda": {},
+ "sem_legenda": {
+  "5uRnRFHFFgs": true
+ },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "h3GGzdUgx_0",
-  "tag": "#MHGN027",
-  "titulo": "Caim e Abel (Gn 4.6,7) - Matthew Henry (1662 - 1714)",
+  "msg_id": "OkEVCwj9UIU",
+  "tag": "#MHGN029",
+  "titulo": "A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 23.2,
-  "inicio": "2026-11-08 15:13:16",
+  "size_mb": 28.3,
+  "inicio": "2026-11-08 15:13:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
