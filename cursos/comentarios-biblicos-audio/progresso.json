@@ -16,7 +16,8 @@
   "d-9ku6rslko",
   "LS3mpQLFqE8",
   "2yGvZVU3s7s",
-  "nYq6hOdm7HM"
+  "nYq6hOdm7HM",
+  "I_shbhj-2qI"
  ],
  "historico": [
   {
@@ -171,6 +172,17 @@
    "palavras": 1078,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/014-a-arvore-do-conhecimento-e-proibida-gn-2-16-17-matthew-henry-1662-1714.md",
+   "commit": "87e56fa8"
+  },
+  {
+   "id": "I_shbhj-2qI",
+   "tag": "#MHGN015",
+   "titulo": "Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:10:26",
+   "segundos": 9.1,
+   "palavras": 1398,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/015-os-dominios-de-adao-gn-2-18-20-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -179,13 +191,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "nYq6hOdm7HM",
-  "tag": "#MHGN014",
-  "titulo": "A Árvore do Conhecimento é Proibida (Gn 2.16,17) - Matthew Henry (1662 - 1714)",
+  "msg_id": "I_shbhj-2qI",
+  "tag": "#MHGN015",
+  "titulo": "Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 18.2,
-  "inicio": "2026-11-08 15:04:56",
+  "size_mb": 21.9,
+  "inicio": "2026-11-08 15:10:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

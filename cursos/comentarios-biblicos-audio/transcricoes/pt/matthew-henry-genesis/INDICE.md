@@ -23,7 +23,7 @@ atualizado: 2026-11-08
 | 12 | [A Criação (Gn 2. 4-7) - Matthew Henry (1662 - 1714)](012-a-criacao-gn-2-4-7-matthew-henry-1662-1714.md) | 12:47 | 1.429 | Legenda automática do YouTube (pt-orig) |
 | 13 | [O Jardim do Éden (Gn 2.8-15) - Matthew Henry (1662 - 1714)](013-o-jardim-do-eden-gn-2-8-15-matthew-henry-1662-1714.md) | 22:37 | 2.625 | Legenda automática do YouTube (pt-orig) |
 | 14 | [A Árvore do Conhecimento é Proibida (Gn 2.16.17) - Matthew Henry (1662 - 1714)](014-a-arvore-do-conhecimento-e-proibida-gn-2-16-17-matthew-henry-1662-1714.md) | 09:57 | 1.078 | Legenda automática do YouTube (pt-orig) |
-| 15 | Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714) | 11:59 | na fila | |
+| 15 | [Os Domínios de Adão (Gn 2.18-20) - Matthew Henry (1662 - 1714)](015-os-dominios-de-adao-gn-2-18-20-matthew-henry-1662-1714.md) | 11:59 | 1.398 | Legenda automática do YouTube (pt-orig) |
 | 16 | A Formação de Eva  A Instituição do Casamento (Gn 2.21-25) - Matthew Henry (1662 - 1714) | 14:11 | na fila | |
 | 17 | A Sutileza do Tentador. A Insistência do Tentador (Gn 3.1-5) - Matthew Henry (1662 - 1714) | 26:02 | na fila | |
 | 18 | A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714) | 25:51 | na fila | |
