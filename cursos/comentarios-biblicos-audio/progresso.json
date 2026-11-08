@@ -45,7 +45,8 @@
   "EcKZ4u0Sf7w",
   "5GyicFCdw7M",
   "BAYyzlmTWKM",
-  "LxybyqdK1og"
+  "LxybyqdK1og",
+  "_sfV6viX_pA"
  ],
  "historico": [
   {
@@ -519,6 +520,17 @@
    "palavras": 183,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/065-os-anos-de-vida-de-noe-gn-9-28-29-matthew-henry-1662-1714.md",
+   "commit": "ca3a700b"
+  },
+  {
+   "id": "_sfV6viX_pA",
+   "tag": "#MHGN066",
+   "titulo": "Os Descendentes de Noé (Gn 10.1-5) - Matthew Henry (1662   1714)",
+   "fim": "2026-11-08 15:26:52",
+   "segundos": 8.2,
+   "palavras": 325,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/066-os-descendentes-de-noe-gn-10-1-5-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -550,13 +562,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "LxybyqdK1og",
-  "tag": "#MHGN065",
-  "titulo": "Os Anos de Vida de Noé (Gn 9 28,29) - Matthew Henry (1662 - 1714)",
+  "msg_id": "_sfV6viX_pA",
+  "tag": "#MHGN066",
+  "titulo": "Os Descendentes de Noé (Gn 10.1-5) - Matthew Henry (1662   1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 5.1,
-  "inicio": "2026-11-08 15:21:27",
+  "size_mb": 7.5,
+  "inicio": "2026-11-08 15:26:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

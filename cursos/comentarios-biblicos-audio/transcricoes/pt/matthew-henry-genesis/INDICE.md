@@ -74,7 +74,7 @@ atualizado: 2026-11-08
 | 63 | [O Pecado de Cam (Gn 9.18-23) -  Matthew Henry (1662 - 1714)](063-o-pecado-de-cam-gn-9-18-23-matthew-henry-1662-1714.md) | 12:46 | 1.445 | Legenda automática do YouTube (pt-orig) |
 | 64 | [A Profecia de Noé (Gn 9.24-27) - Matthew Henry (1662 - 1714)](064-a-profecia-de-noe-gn-9-24-27-matthew-henry-1662-1714.md) | 13:48 | 1.552 | Legenda automática do YouTube (pt-orig) |
 | 65 | [Os Anos de Vida de Noé (Gn 9 28.29) - Matthew Henry (1662 - 1714)](065-os-anos-de-vida-de-noe-gn-9-28-29-matthew-henry-1662-1714.md) | 02:46 | 183 | Legenda automática do YouTube (pt-orig) |
-| 66 | Os Descendentes de Noé (Gn 10.1-5) - Matthew Henry (1662   1714) | 04:07 | na fila | |
+| 66 | [Os Descendentes de Noé (Gn 10.1-5) - Matthew Henry (1662   1714)](066-os-descendentes-de-noe-gn-10-1-5-matthew-henry-1662-1714.md) | 04:07 | 325 | Legenda automática do YouTube (pt-orig) |
 | 67 | Os Descendentes de Noé (Gn 10.6-14) - Matthew Henry (1662 - 1714) | 10:37 | na fila | |
 | 68 | Os Descendentes de Noé (Gn 10.15-20) - Matthew Henry (1662 - 1714) | 04:11 | na fila | |
 | 69 | Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714) | 08:02 | na fila | |
