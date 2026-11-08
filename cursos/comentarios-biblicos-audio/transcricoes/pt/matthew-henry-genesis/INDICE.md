@@ -42,7 +42,7 @@ atualizado: 2026-11-08
 | 31 | [A Família de Caim (Gn 4.16 18) - Matthew Henry (1662 - 1714)](031-a-familia-de-caim-gn-4-16-18-matthew-henry-1662-1714.md) | 09:29 | 1.017 | Legenda automática do YouTube (pt-orig) |
 | 32 | [A Família de Lameque (Gn 4.19-22) - Matthew Henry (1662 - 1714)](032-a-familia-de-lameque-gn-4-19-22-matthew-henry-1662-1714.md) | 06:48 | 722 | Legenda automática do YouTube (pt-orig) |
 | 33 | [A Família de Lameque [Continuação] - (Gn 4.23.24) - Matthew Henry (1662 - 1714)](033-a-familia-de-lameque-continuacao-gn-4-23-24-matthew-henry-1662-1714.md) | 07:51 | 809 | Legenda automática do YouTube (pt-orig) |
-| 34 | O Nascimento de Sete (Gn 4.25,26) - Matthew Henry (1662 - 1714) | 08:30 | na fila | |
+| 34 | [O Nascimento de Sete (Gn 4.25.26) - Matthew Henry (1662 - 1714)](034-o-nascimento-de-sete-gn-4-25-26-matthew-henry-1662-1714.md) | 08:30 | 911 | Legenda automática do YouTube (pt-orig) |
 | 35 | As Genealogias (Gn 5.1-5) - Matthew Henry (1662 - 1714) | 08:46 | na fila | |
 | 36 | Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714) | 10:39 | na fila | |
 | 37 | O Traslado de Enoque (Gn 5.21-24) - Matthew Henry (1662 - 1714) | 12:45 | na fila | |
