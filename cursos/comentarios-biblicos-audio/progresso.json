@@ -154,7 +154,8 @@
   "3sS0jopO8Q0",
   "lIlaZ6sjvdk",
   "NQUliIj7ZWo",
-  "Cfr3YzkO0pc"
+  "Cfr3YzkO0pc",
+  "vEP0vjTt3Ng"
  ],
  "historico": [
   {
@@ -1827,6 +1828,17 @@
    "palavras": 313,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/075-salmo-75-comentario-biblico-de-matthew-henry.md",
+   "commit": "809fc303"
+  },
+  {
+   "id": "vEP0vjTt3Ng",
+   "tag": "#MHSL076",
+   "titulo": "Salmo 76 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:58:57",
+   "segundos": 8.3,
+   "palavras": 350,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/076-salmo-76-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1983,13 +1995,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Cfr3YzkO0pc",
-  "tag": "#MHSL075",
-  "titulo": "Salmo 75 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "vEP0vjTt3Ng",
+  "tag": "#MHSL076",
+  "titulo": "Salmo 76 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.9,
-  "inicio": "2026-11-08 16:58:34",
+  "size_mb": 6.1,
+  "inicio": "2026-11-08 16:58:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

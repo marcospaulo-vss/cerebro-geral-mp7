@@ -84,7 +84,7 @@ atualizado: 2026-11-08
 | 73 | [Salmo 73 - Comentário Bíblico de Matthew Henry](073-salmo-73-comentario-biblico-de-matthew-henry.md) | 08:58 | 1.051 | Legenda automática do YouTube (pt-orig) |
 | 74 | [Salmo 74 - Comentário Bíblico de Matthew Henry](074-salmo-74-comentario-biblico-de-matthew-henry.md) | 04:33 | 509 | Legenda automática do YouTube (pt-orig) |
 | 75 | [Salmo 75 - Comentário Bíblico de Matthew Henry](075-salmo-75-comentario-biblico-de-matthew-henry.md) | 02:39 | 313 | Legenda automática do YouTube (pt-orig) |
-| 76 | Salmo 76 - Comentário Bíblico de Matthew Henry | 03:20 | na fila | |
+| 76 | [Salmo 76 - Comentário Bíblico de Matthew Henry](076-salmo-76-comentario-biblico-de-matthew-henry.md) | 03:20 | 350 | Legenda automática do YouTube (pt-orig) |
 | 77 | Salmo 77 - Comentário Bíblico de Matthew Henry | 04:03 | na fila | |
 | 78 | Salmo 78 - Comentário Bíblico de Matthew Henry | 09:06 | na fila | |
 | 79 | Salmo 79 - Comentário Bíblico de Matthew Henry | 03:20 | na fila | |
