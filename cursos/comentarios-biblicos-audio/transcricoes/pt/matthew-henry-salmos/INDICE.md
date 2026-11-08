@@ -115,7 +115,7 @@ atualizado: 2026-11-08
 | 104 | [Salmo 104 - Comentário Bíblico de Matthew Henry](104-salmo-104-comentario-biblico-de-matthew-henry.md) | 04:34 | 590 | Legenda automática do YouTube (pt-orig) |
 | 105 | [Salmo 105 - Comentário Bíblico de Matthew Henry](105-salmo-105-comentario-biblico-de-matthew-henry.md) | 03:51 | 488 | Legenda automática do YouTube (pt-orig) |
 | 106 | [Salmo 106 - Comentário Bíblico de Matthew Henry](106-salmo-106-comentario-biblico-de-matthew-henry.md) | 05:52 | 700 | Legenda automática do YouTube (pt-orig) |
-| 107 | Salmo 107 - Comentário Bíblico de Matthew Henry | 06:43 | na fila | |
+| 107 | [Salmo 107 - Comentário Bíblico de Matthew Henry](107-salmo-107-comentario-biblico-de-matthew-henry.md) | 06:43 | 823 | Legenda automática do YouTube (pt-orig) |
 | 108 | Salmo 108 - Comentário Bíblico de Matthew Henry | 01:42 | na fila | |
 | 109 | Salmo 109 - Comentário Bíblico de Matthew Henry | 03:40 | na fila | |
 | 110 | Salmo 110 - Comentário Bíblico de Matthew Henry | 03:53 | na fila | |
