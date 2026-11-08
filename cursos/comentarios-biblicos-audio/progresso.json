@@ -3,7 +3,8 @@
  "especialista": "Henry, Wiersbe, Spurgeon, Lloyd-Jones, Calvino e outros",
  "inicio_coleta": "2026-11-07 21:13:32",
  "concluidos": [
-  "K50yB7c4JUU"
+  "K50yB7c4JUU",
+  "pNplSLp45ys"
  ],
  "historico": [
   {
@@ -15,6 +16,17 @@
    "palavras": 2342,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/001-a-criacao-gn-1-1-2-matthew-henry-1662-1714.md",
+   "commit": "e9773422"
+  },
+  {
+   "id": "pNplSLp45ys",
+   "tag": "#MHGN002",
+   "titulo": "A Criação (Gn 1.3-5) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-07 21:13:57",
+   "segundos": 7.8,
+   "palavras": 1268,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/002-a-criacao-gn-1-3-5-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -23,13 +35,13 @@
  "erros_whisper": {},
  "pid": 58960,
  "em_andamento": {
-  "msg_id": "K50yB7c4JUU",
-  "tag": "#MHGN001",
-  "titulo": "A Criação (Gn 1.1,2) - Matthew Henry (1662 - 1714)",
+  "msg_id": "pNplSLp45ys",
+  "tag": "#MHGN002",
+  "titulo": "A Criação (Gn 1.3-5) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 36.1,
-  "inicio": "2026-11-07 21:13:32",
+  "size_mb": 23.2,
+  "inicio": "2026-11-07 21:13:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
