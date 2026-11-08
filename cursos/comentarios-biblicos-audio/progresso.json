@@ -50,7 +50,8 @@
   "j9LRixzdGL4",
   "CZwNJ5bDDPc",
   "-949lWUb4Pk",
-  "Jbo5hV_ONpE"
+  "Jbo5hV_ONpE",
+  "MZXBFxnd6qU"
  ],
  "historico": [
   {
@@ -579,6 +580,17 @@
    "palavras": 1357,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/070-a-confusao-das-linguas-gn-11-1-4-matthew-henry-1662-1714.md",
+   "commit": "45550caf"
+  },
+  {
+   "id": "MZXBFxnd6qU",
+   "tag": "#MHGN071",
+   "titulo": "A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:28:06",
+   "segundos": 8.1,
+   "palavras": 2106,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/071-a-confusao-das-linguas-gn-11-5-9-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -610,13 +622,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Jbo5hV_ONpE",
-  "tag": "#MHGN070",
-  "titulo": "A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714)",
+  "msg_id": "MZXBFxnd6qU",
+  "tag": "#MHGN071",
+  "titulo": "A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 24.1,
-  "inicio": "2026-11-08 15:27:43",
+  "size_mb": 38.0,
+  "inicio": "2026-11-08 15:27:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
