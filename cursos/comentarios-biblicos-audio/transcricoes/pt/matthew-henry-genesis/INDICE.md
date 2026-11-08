@@ -11,7 +11,7 @@ atualizado: 2026-11-07
 |---|---|---|---|---|
 | 1 | [A Criação (Gn 1.1.2) - Matthew Henry (1662 - 1714)](001-a-criacao-gn-1-1-2-matthew-henry-1662-1714.md) | 19:44 | 2.342 | Legenda automática do YouTube (pt-orig) |
 | 2 | [A Criação (Gn 1.3-5) - Matthew Henry (1662 - 1714)](002-a-criacao-gn-1-3-5-matthew-henry-1662-1714.md) | 12:39 | 1.268 | Legenda automática do YouTube (pt-orig) |
-| 3 | A Criação (Gn 1.6-8) - Matthew Henry (1662 - 1714) | 07:44 | na fila | |
+| 3 | [A Criação (Gn 1.6-8) - Matthew Henry (1662 - 1714)](003-a-criacao-gn-1-6-8-matthew-henry-1662-1714.md) | 07:44 | 787 | Legenda automática do YouTube (pt-orig) |
 | 4 | A Criação (Gn 1.9-13) - Matthew Henry (1662 - 1714) | 11:28 | na fila | |
 | 5 | A Criação (Gn 1.14-19) - Matthew Henry (1662 - 1714) | 11:40 | na fila | |
 | 6 | A Criação (Gn 1.20-23) - Matthew Henry (1662 - 1714) | 08:03 | na fila | |
