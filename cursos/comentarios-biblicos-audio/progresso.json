@@ -124,7 +124,8 @@
   "qUdj33oYyMs",
   "V-wJb0L9iwo",
   "kiwt6IeeWcM",
-  "aEed5Id0B0Q"
+  "aEed5Id0B0Q",
+  "XYifueTo9Pw"
  ],
  "historico": [
   {
@@ -1467,6 +1468,17 @@
    "palavras": 844,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/045-salmo-45-comentario-biblico-de-matthew-henry.md",
+   "commit": "28cd0ee5"
+  },
+  {
+   "id": "XYifueTo9Pw",
+   "tag": "#MHSL046",
+   "titulo": "Salmo 46 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:51:33",
+   "segundos": 8.1,
+   "palavras": 326,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/046-salmo-46-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1623,13 +1635,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "aEed5Id0B0Q",
-  "tag": "#MHSL045",
-  "titulo": "Salmo 45 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "XYifueTo9Pw",
+  "tag": "#MHSL046",
+  "titulo": "Salmo 46 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 12.9,
-  "inicio": "2026-11-08 16:51:09",
+  "size_mb": 5.0,
+  "inicio": "2026-11-08 16:51:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
