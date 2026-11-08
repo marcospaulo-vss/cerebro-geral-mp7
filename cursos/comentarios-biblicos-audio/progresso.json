@@ -49,7 +49,8 @@
   "_sfV6viX_pA",
   "j9LRixzdGL4",
   "CZwNJ5bDDPc",
-  "-949lWUb4Pk"
+  "-949lWUb4Pk",
+  "Jbo5hV_ONpE"
  ],
  "historico": [
   {
@@ -567,6 +568,17 @@
    "palavras": 909,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/069-os-descendentes-de-noe-gn-10-21-32-matthew-henry-1662-1714.md",
+   "commit": "47762ac0"
+  },
+  {
+   "id": "Jbo5hV_ONpE",
+   "tag": "#MHGN070",
+   "titulo": "A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:27:51",
+   "segundos": 8.0,
+   "palavras": 1357,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/070-a-confusao-das-linguas-gn-11-1-4-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -598,13 +610,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "-949lWUb4Pk",
-  "tag": "#MHGN069",
-  "titulo": "Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714)",
+  "msg_id": "Jbo5hV_ONpE",
+  "tag": "#MHGN070",
+  "titulo": "A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 14.7,
-  "inicio": "2026-11-08 15:27:28",
+  "size_mb": 24.1,
+  "inicio": "2026-11-08 15:27:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
