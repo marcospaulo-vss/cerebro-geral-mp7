@@ -78,7 +78,7 @@ atualizado: 2026-11-08
 | 67 | [Salmo 67 - Comentário Bíblico de Matthew Henry](067-salmo-67-comentario-biblico-de-matthew-henry.md) | 03:37 | 386 | Legenda automática do YouTube (pt-orig) |
 | 68 | [Salmo 68 - Comentário Bíblico de Matthew Henry](068-salmo-68-comentario-biblico-de-matthew-henry.md) | 08:32 | 934 | Legenda automática do YouTube (pt-orig) |
 | 69 | [Salmo 69 - Comentário Bíblico de Matthew Henry](069-salmo-69-comentario-biblico-de-matthew-henry.md) | 09:53 | 1.111 | Legenda automática do YouTube (pt-orig) |
-| 70 | Salmo 70 - Comentário Bíblico de Matthew Henry | 01:13 | na fila | |
+| 70 | [Salmo 70 - Comentário Bíblico de Matthew Henry](070-salmo-70-comentario-biblico-de-matthew-henry.md) | 01:13 | 109 | Legenda automática do YouTube (pt-orig) |
 | 71 | Salmo 71 - Comentário Bíblico de Matthew Henry | 03:51 | na fila | |
 | 72 | Salmo 72 - Comentário Bíblico de Matthew Henry | 04:54 | na fila | |
 | 73 | Salmo 73 - Comentário Bíblico de Matthew Henry | 08:58 | na fila | |

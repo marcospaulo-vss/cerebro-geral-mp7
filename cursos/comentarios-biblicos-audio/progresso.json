@@ -148,7 +148,8 @@
   "2q2zIGprqlo",
   "qn9T1t6R-04",
   "FpCGWi7yGL8",
-  "O651lnHXyks"
+  "O651lnHXyks",
+  "RRdtMKtrvPQ"
  ],
  "historico": [
   {
@@ -1755,6 +1756,17 @@
    "palavras": 1111,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/069-salmo-69-comentario-biblico-de-matthew-henry.md",
+   "commit": "594d1eb0"
+  },
+  {
+   "id": "RRdtMKtrvPQ",
+   "tag": "#MHSL070",
+   "titulo": "Salmo 70 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:57:27",
+   "segundos": 8.1,
+   "palavras": 109,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/070-salmo-70-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1911,13 +1923,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "O651lnHXyks",
-  "tag": "#MHSL069",
-  "titulo": "Salmo 69 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "RRdtMKtrvPQ",
+  "tag": "#MHSL070",
+  "titulo": "Salmo 70 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.1,
-  "inicio": "2026-11-08 16:57:04",
+  "size_mb": 2.2,
+  "inicio": "2026-11-08 16:57:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
