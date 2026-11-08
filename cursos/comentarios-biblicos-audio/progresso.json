@@ -41,7 +41,8 @@
   "l7JVwGCvses",
   "9IXrNJO6qTs",
   "PFhWTOrhtQ8",
-  "dC58lP6IIek"
+  "dC58lP6IIek",
+  "EcKZ4u0Sf7w"
  ],
  "historico": [
   {
@@ -471,6 +472,17 @@
    "palavras": 759,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/061-a-alianca-de-deus-com-noe-gn-9-8-11-matthew-henry-1662-1714.md",
+   "commit": "451fab46"
+  },
+  {
+   "id": "EcKZ4u0Sf7w",
+   "tag": "#MHGN062",
+   "titulo": "A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:20:51",
+   "segundos": 8.2,
+   "palavras": 792,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/062-a-alianca-de-deus-com-noe-gn-9-12-17-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -502,13 +514,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "dC58lP6IIek",
-  "tag": "#MHGN061",
-  "titulo": "A Aliança de Deus com Noé (Gn 9.8-11) - Matthew Henry (1662 - 1714)",
+  "msg_id": "EcKZ4u0Sf7w",
+  "tag": "#MHGN062",
+  "titulo": "A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 12.7,
-  "inicio": "2026-11-08 15:20:28",
+  "size_mb": 13.2,
+  "inicio": "2026-11-08 15:20:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

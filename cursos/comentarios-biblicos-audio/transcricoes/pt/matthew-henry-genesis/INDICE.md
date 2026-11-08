@@ -70,7 +70,7 @@ atualizado: 2026-11-08
 | 59 | A Terra Torna-se Seca (Gn 8.15-19) - Matthew Henry (1662 - 1714) | 06:29 | na fila | |
 | 60 | A Bênção de Noé e seus Filhos (Gn 9.1-7) - Matthew Henry (1662 - 1714) | 18:59 | na fila | |
 | 61 | [A Aliança de Deus com Noé (Gn 9.8-11) - Matthew Henry (1662 - 1714)](061-a-alianca-de-deus-com-noe-gn-9-8-11-matthew-henry-1662-1714.md) | 06:57 | 759 | Legenda automática do YouTube (pt-orig) |
-| 62 | A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714) | 07:11 | na fila | |
+| 62 | [A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714)](062-a-alianca-de-deus-com-noe-gn-9-12-17-matthew-henry-1662-1714.md) | 07:11 | 792 | Legenda automática do YouTube (pt-orig) |
 | 63 | O Pecado de Cam (Gn 9.18-23) -  Matthew Henry (1662 - 1714) | 12:46 | na fila | |
 | 64 | A Profecia de Noé (Gn 9.24-27) - Matthew Henry (1662 - 1714) | 13:48 | na fila | |
 | 65 | Os Anos de Vida de Noé (Gn 9 28,29) - Matthew Henry (1662 - 1714) | 02:46 | na fila | |
