@@ -1,11 +1,11 @@
 // Falta 1 dia (08/11) com a programação dos 3 encontros e os 5 especialistas, no escuro do Instagram oficial. Pedido do Arthur e do Marcos Paulo em 08/11.
-// Pessoas: recorte (Vision, recorta-pessoa.swift) do criativo oficial, mesmo ensaio: referencias/marca-pb/especialistas-recorte.png. Logo: pb_cont_1_ig.jpg.
+// Pessoas: recorte (Vision, recorta-pessoa.swift) do criativo oficial, mesmo ensaio: referencias/marca-pb/especialistas-recorte-hq.png. Logo: pb_cont_1_ig.jpg.
 // a = agenda em caixas (ig_14); b = contagem grande e 3 colunas; c = linha do tempo com brilho laranja.
 // Uso: node gera-arte-falta1-prog.js <pasta-de-saida>
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const saida = process.argv[2];
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const pess = path.resolve(__dirname, '../../../referencias/marca-pb/especialistas-recorte.png');
+const pess = path.resolve(__dirname, '../../../referencias/marca-pb/especialistas-recorte-hq.png');
 const logo = path.resolve(__dirname, '../../copy/api/imagens/pb_cont_1_ig.jpg');
 const D = [['09', 'NOV', 'SEGUNDA', 'Será que a sua família precisa de <span class="o">estruturação patrimonial</span>?', 'Sua família precisa de estruturação?'],
            ['10', 'NOV', 'TERÇA', 'Como evitar o <span class="o">inventário</span> e proteger o seu patrimônio', 'Como evitar o inventário'],
@@ -73,9 +73,9 @@ ${D.map((d, k) => `<div class="abs dot" style="top:${872 + k * 128}px"></div><di
 </body></html>`};
 fs.mkdirSync(saida, { recursive: true }); fs.copyFileSync(pess, path.join(saida, 'pess.png')); fs.copyFileSync(logo, path.join(saida, 'logo.jpg'));
 for (const [k, html] of Object.entries(M)) {
-  const id = `pb_falta1_prog_${k}`, f = path.join(saida, id + '.html'); fs.writeFileSync(f, html);
+  const id = `pb_falta1_prog_${k}_v2`, f = path.join(saida, id + '.html'); fs.writeFileSync(f, html);
   const o2 = path.join(saida, id + '@2x.png'), out = path.join(saida, id + '.jpg');
   execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350', '--force-device-scale-factor=2', '--virtual-time-budget=12000', '--screenshot=' + o2, 'file://' + f], { stdio: 'ignore' });
-  execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', '-z', '1350', '1080', o2, '--out', out], { stdio: 'ignore' });
+  execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '93', '-z', '1350', '1080', o2, '--out', out], { stdio: 'ignore' });
   console.log(out);
 }
