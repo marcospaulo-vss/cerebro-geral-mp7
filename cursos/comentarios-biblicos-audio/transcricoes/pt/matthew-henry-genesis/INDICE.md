@@ -35,7 +35,7 @@ atualizado: 2026-11-08
 | 24 | [Adão e Eva são Expulsos do Éden (Gn 3.22-24) - Matthew Henry (1662 -1714)](024-adao-e-eva-sao-expulsos-do-eden-gn-3-22-24-matthew-henry-1662-1714.md) | 12:12 | 1.385 | Legenda automática do YouTube (pt-orig) |
 | 25 | [Caim e Abel (Gn 4.1.2) - Matthew Henry (1662 - 1714)](025-caim-e-abel-gn-4-1-2-matthew-henry-1662-1714.md) | 08:42 | 893 | Legenda automática do YouTube (pt-orig) |
 | 26 | [Caim e Abel (Gn 4.3-5) - Matthew Henry (1662 - 1714)](026-caim-e-abel-gn-4-3-5-matthew-henry-1662-1714.md) | 14:21 | 1.656 | Legenda automática do YouTube (pt-orig) |
-| 27 | Caim e Abel (Gn 4.6,7) - Matthew Henry (1662 - 1714) | 12:40 | na fila | |
+| 27 | [Caim e Abel (Gn 4.6.7) - Matthew Henry (1662 - 1714)](027-caim-e-abel-gn-4-6-7-matthew-henry-1662-1714.md) | 12:40 | 1.404 | Legenda automática do YouTube (pt-orig) |
 | 28 | Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714) | 09:28 | na fila | |
 | 29 | A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
 | 30 | A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714) | 11:07 | na fila | |
