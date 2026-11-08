@@ -59,7 +59,8 @@
   "aEQQMUIPyGo",
   "zOjDP5hKvnM",
   "vJzp9X_delc",
-  "Oe18ulS24rc"
+  "Oe18ulS24rc",
+  "sBedPAG0dRM"
  ],
  "historico": [
   {
@@ -687,6 +688,17 @@
    "palavras": 1538,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/080-a-separacao-entre-lo-e-abrao-gn-13-5-9-matthew-henry-1662-1714.md",
+   "commit": "6a16c6c3"
+  },
+  {
+   "id": "sBedPAG0dRM",
+   "tag": "#MHGN081",
+   "titulo": "A Ida de Ló a Sodoma (Gn 13.10-13) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:30:30",
+   "segundos": 7.8,
+   "palavras": 904,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/081-a-ida-de-lo-a-sodoma-gn-13-10-13-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -719,13 +731,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "Oe18ulS24rc",
-  "tag": "#MHGN080",
-  "titulo": "A Separação entre Ló e Abrão (Gn 13.5-9) - Matthew Henry (1662 - 1714)",
+  "msg_id": "sBedPAG0dRM",
+  "tag": "#MHGN081",
+  "titulo": "A Ida de Ló a Sodoma (Gn 13.10-13) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 27.3,
-  "inicio": "2026-11-08 15:30:07",
+  "size_mb": 17.4,
+  "inicio": "2026-11-08 15:30:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
