@@ -143,7 +143,8 @@
   "s4ved6r6RDg",
   "cZh_OQZUFAs",
   "-XeK_0eykB8",
-  "frkO53v_5mI"
+  "frkO53v_5mI",
+  "cSLKhVveVEw"
  ],
  "historico": [
   {
@@ -1695,6 +1696,17 @@
    "palavras": 390,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/064-salmo-64-comentario-biblico-de-matthew-henry.md",
+   "commit": "ae747533"
+  },
+  {
+   "id": "cSLKhVveVEw",
+   "tag": "#MHSL065",
+   "titulo": "Salmo 65 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 16:56:13",
+   "segundos": 7.9,
+   "palavras": 634,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/065-salmo-65-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -1851,13 +1863,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "frkO53v_5mI",
-  "tag": "#MHSL064",
-  "titulo": "Salmo 64 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "cSLKhVveVEw",
+  "tag": "#MHSL065",
+  "titulo": "Salmo 65 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.4,
-  "inicio": "2026-11-08 16:55:50",
+  "size_mb": 10.5,
+  "inicio": "2026-11-08 16:56:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

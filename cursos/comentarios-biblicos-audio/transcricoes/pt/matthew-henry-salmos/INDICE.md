@@ -73,7 +73,7 @@ atualizado: 2026-11-08
 | 62 | [Salmo 62 - Comentário Bíblico de Matthew Henry](062-salmo-62-comentario-biblico-de-matthew-henry.md) | 05:22 | 637 | Legenda automática do YouTube (pt-orig) |
 | 63 | [Salmo 63 - Comentário Bíblico de Matthew Henry](063-salmo-63-comentario-biblico-de-matthew-henry.md) | 04:37 | 574 | Legenda automática do YouTube (pt-orig) |
 | 64 | [Salmo 64 - Comentário Bíblico de Matthew Henry](064-salmo-64-comentario-biblico-de-matthew-henry.md) | 02:57 | 390 | Legenda automática do YouTube (pt-orig) |
-| 65 | Salmo 65 - Comentário Bíblico de Matthew Henry | 05:44 | na fila | |
+| 65 | [Salmo 65 - Comentário Bíblico de Matthew Henry](065-salmo-65-comentario-biblico-de-matthew-henry.md) | 05:44 | 634 | Legenda automática do YouTube (pt-orig) |
 | 66 | Salmo 66 - Comentário Bíblico de Matthew Henry | 03:46 | na fila | |
 | 67 | Salmo 67 - Comentário Bíblico de Matthew Henry | 03:37 | na fila | |
 | 68 | Salmo 68 - Comentário Bíblico de Matthew Henry | 08:32 | na fila | |
