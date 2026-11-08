@@ -74,7 +74,8 @@
   "sRBvuohgGI4",
   "q9yGfvMoMjM",
   "o-O1fFgwOOw",
-  "DcOUIwO99bQ"
+  "DcOUIwO99bQ",
+  "j52X7DLz37Q"
  ],
  "historico": [
   {
@@ -867,6 +868,17 @@
    "palavras": 1680,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/095-a-promessa-a-respeito-de-ismael-gn-16-10-14-matthew-henry-1662-1714.md",
+   "commit": "b88ddad1"
+  },
+  {
+   "id": "j52X7DLz37Q",
+   "tag": "#MHGN097",
+   "titulo": "O Concerto com Abraão é Renovado (Gn 17.1- 3) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:54:46",
+   "segundos": 7.9,
+   "palavras": 1173,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/097-o-concerto-com-abraao-e-renovado-gn-17-1-3-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
@@ -893,19 +905,20 @@
   "w0Ps-i2tc_c": true,
   "IC3Vt8oCSks": true,
   "MtGQpZcvni4": true,
-  "PsimyLhDRx8": true
+  "PsimyLhDRx8": true,
+  "tapdTNFKuKs": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "DcOUIwO99bQ",
-  "tag": "#MHGN095",
-  "titulo": "A Promessa a respeito de Ismael (Gn 16.10-14) - Matthew Henry (1662 - 1714)",
+  "msg_id": "j52X7DLz37Q",
+  "tag": "#MHGN097",
+  "titulo": "O Concerto com Abraão é Renovado (Gn 17.1- 3) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 31.1,
-  "inicio": "2026-11-08 15:54:12",
+  "size_mb": 21.9,
+  "inicio": "2026-11-08 15:54:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
