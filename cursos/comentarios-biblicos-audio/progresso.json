@@ -18,7 +18,8 @@
   "2yGvZVU3s7s",
   "nYq6hOdm7HM",
   "I_shbhj-2qI",
-  "kes_pR587gI"
+  "kes_pR587gI",
+  "ZqatnIp1lLM"
  ],
  "historico": [
   {
@@ -195,6 +196,17 @@
    "palavras": 1634,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/016-a-formacao-de-eva-a-instituicao-do-casamento-gn-2-21-25-matthew-henry-.md",
+   "commit": "b4bfaf3f"
+  },
+  {
+   "id": "ZqatnIp1lLM",
+   "tag": "#MHGN017",
+   "titulo": "A Sutileza do Tentador. A Insistência do Tentador (Gn 3.1-5) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-08 15:10:58",
+   "segundos": 8.0,
+   "palavras": 3103,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/017-a-sutileza-do-tentador-a-insistencia-do-tentador-gn-3-1-5-matthew-henr.md",
    "commit": ""
   }
  ],
@@ -203,13 +215,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "kes_pR587gI",
-  "tag": "#MHGN016",
-  "titulo": "A Formação de Eva  A Instituição do Casamento (Gn 2.21-25) - Matthew Henry (1662 - 1714)",
+  "msg_id": "ZqatnIp1lLM",
+  "tag": "#MHGN017",
+  "titulo": "A Sutileza do Tentador. A Insistência do Tentador (Gn 3.1-5) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 26.0,
-  "inicio": "2026-11-08 15:10:33",
+  "size_mb": 47.7,
+  "inicio": "2026-11-08 15:10:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
