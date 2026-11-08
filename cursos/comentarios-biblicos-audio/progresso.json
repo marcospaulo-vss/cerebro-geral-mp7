@@ -213,7 +213,8 @@
   "QreMY2XDJQM",
   "Rw7FIiUUbA8",
   "ZC-3HxHKgO0",
-  "YpX4xfjuD_0"
+  "YpX4xfjuD_0",
+  "7WsrfVy_a60"
  ],
  "historico": [
   {
@@ -2535,6 +2536,17 @@
    "palavras": 148,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/134-salmo-134-comentario-biblico-de-matthew-henry.md",
+   "commit": "b315f4e7"
+  },
+  {
+   "id": "7WsrfVy_a60",
+   "tag": "#MHSL135",
+   "titulo": "Salmo 135 - Comentário Bíblico de Matthew Henry",
+   "fim": "2026-11-08 17:13:23",
+   "segundos": 7.7,
+   "palavras": 282,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-salmos/135-salmo-135-comentario-biblico-de-matthew-henry.md",
    "commit": ""
   }
  ],
@@ -2691,13 +2703,13 @@
  "erros_whisper": {},
  "pid": 20504,
  "em_andamento": {
-  "msg_id": "YpX4xfjuD_0",
-  "tag": "#MHSL134",
-  "titulo": "Salmo 134 - Comentário Bíblico de Matthew Henry",
+  "msg_id": "7WsrfVy_a60",
+  "tag": "#MHSL135",
+  "titulo": "Salmo 135 - Comentário Bíblico de Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 2.4,
-  "inicio": "2026-11-08 17:13:01",
+  "size_mb": 4.0,
+  "inicio": "2026-11-08 17:13:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
