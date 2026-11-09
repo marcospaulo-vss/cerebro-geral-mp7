@@ -369,7 +369,8 @@
   "tUbQQJ2_zqM",
   "ZgDVDipT-c4",
   "tY214Ulyscc",
-  "DzYiRASYRpg"
+  "DzYiRASYRpg",
+  "i_awV8kBpUI"
  ],
  "historico": [
   {
@@ -4407,6 +4408,17 @@
    "palavras": 714,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/100-salmo-54-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "0a31bcd6"
+  },
+  {
+   "id": "i_awV8kBpUI",
+   "tag": "#WBSL101",
+   "titulo": "Salmo 53 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:09:10",
+   "segundos": 8.3,
+   "palavras": 202,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/101-salmo-53-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4564,13 +4576,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "DzYiRASYRpg",
-  "tag": "#WBSL100",
-  "titulo": "Salmo 54 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "i_awV8kBpUI",
+  "tag": "#WBSL101",
+  "titulo": "Salmo 53 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 11.0,
-  "inicio": "2026-11-09 16:08:46",
+  "size_mb": 3.6,
+  "inicio": "2026-11-09 16:09:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
