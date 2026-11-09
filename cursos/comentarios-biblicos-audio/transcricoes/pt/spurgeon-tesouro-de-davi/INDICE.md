@@ -89,7 +89,7 @@ atualizado: 2026-11-09
 | 78 | [Salmo 76 · O tesouro de Davi · Charles H. Spurgeon](078-salmo-76-o-tesouro-de-davi-charles-h-spurgeon.md) | 14:56 | 1.541 | Legenda automática do YouTube (pt-orig) |
 | 79 | [Salmo 77 · O tesouro de Davi · Charles H. Spurgeon](079-salmo-77-o-tesouro-de-davi-charles-h-spurgeon.md) | 23:37 | 2.586 | Legenda automática do YouTube (pt-orig) |
 | 80 | [Salmo 78 · O tesouro de Davi · Charles H. Spurgeon](080-salmo-78-o-tesouro-de-davi-charles-h-spurgeon.md) | 1:05:46 | 6.977 | Legenda automática do YouTube (pt-orig) |
-| 81 | Salmo 79 · O tesouro de Davi · Charles H. Spurgeon | 17:27 | na fila | |
+| 81 | [Salmo 79 · O tesouro de Davi · Charles H. Spurgeon](081-salmo-79-o-tesouro-de-davi-charles-h-spurgeon.md) | 17:27 | 1.863 | Legenda automática do YouTube (pt-orig) |
 | 82 | Salmo 80 · O tesouro de Davi · Charles H. Spurgeon | 19:59 | na fila | |
 | 83 | Salmo 82 · O tesouro de Davi · Charles H. Spurgeon | 10:08 | na fila | |
 | 84 | Salmo 81 · O tesouro de Davi · Charles H. Spurgeon | 17:02 | na fila | |
