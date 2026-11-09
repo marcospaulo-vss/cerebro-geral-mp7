@@ -709,7 +709,8 @@
   "NBI2IhoI1Pc",
   "Uy2jQvkCRpk",
   "TwOCAr5rWug",
-  "Yk7IdD6VMZo"
+  "Yk7IdD6VMZo",
+  "OZftyj2m94Y"
  ],
  "historico": [
   {
@@ -8487,6 +8488,17 @@
    "palavras": 3253,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/014-salmo-14-os-tesouros-de-davi-c-h-spurgeon.md",
+   "commit": "2dd9a291"
+  },
+  {
+   "id": "OZftyj2m94Y",
+   "tag": "#TDMC015",
+   "titulo": "Salmo 15 [Os Tesouros de Davi] - C. H. Spurgeon",
+   "fim": "2026-11-09 18:22:02",
+   "segundos": 8.4,
+   "palavras": 2258,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/015-salmo-15-os-tesouros-de-davi-c-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -8645,13 +8657,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "Yk7IdD6VMZo",
-  "tag": "#TDMC014",
-  "titulo": "Salmo 14 [Os Tesouros de Davi] - C. H. Spurgeon",
+  "msg_id": "OZftyj2m94Y",
+  "tag": "#TDMC015",
+  "titulo": "Salmo 15 [Os Tesouros de Davi] - C. H. Spurgeon",
   "modulo": "Spurgeon · Os Tesouros de Davi (outra leitura)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 47.7,
-  "inicio": "2026-11-09 18:21:38",
+  "size_mb": 33.5,
+  "inicio": "2026-11-09 18:21:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
