@@ -465,7 +465,8 @@
   "3QI7a5hJyjU",
   "YgDuiynkCKo",
   "YsCW9M5i6Ck",
-  "YBy2-RtEFPk"
+  "YBy2-RtEFPk",
+  "AznFEfz9ya0"
  ],
  "historico": [
   {
@@ -5559,6 +5560,17 @@
    "palavras": 530,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/044-proverbios-2-compromisso-comentario-biblico-expositivo-de-warren-w-wie.md",
+   "commit": "7418a21c"
+  },
+  {
+   "id": "AznFEfz9ya0",
+   "tag": "#WBPV045",
+   "titulo": "Provérbios | 3. Instrução | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:53:28",
+   "segundos": 12.2,
+   "palavras": 642,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/045-proverbios-3-instrucao-comentario-biblico-expositivo-de-warren-w-wiers.md",
    "commit": ""
   }
  ],
@@ -5716,13 +5728,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "YBy2-RtEFPk",
-  "tag": "#WBPV044",
-  "titulo": "Provérbios | 2. Compromisso | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "AznFEfz9ya0",
+  "tag": "#WBPV045",
+  "titulo": "Provérbios | 3. Instrução | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.0,
-  "inicio": "2026-11-09 16:52:57",
+  "size_mb": 9.6,
+  "inicio": "2026-11-09 16:53:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
