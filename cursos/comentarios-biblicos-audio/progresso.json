@@ -445,7 +445,8 @@
   "oKfs1DIB-Mg",
   "AL5btsBb4zw",
   "V4kaKfoxSlI",
-  "EsjhsThP8wU"
+  "EsjhsThP8wU",
+  "cV-KHGvmfTQ"
  ],
  "historico": [
   {
@@ -5319,6 +5320,17 @@
    "palavras": 382,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/024-proverbios-notas-de-rodape-comentario-biblico-expositivo-de-warren-w-w.md",
+   "commit": "6964df7c"
+  },
+  {
+   "id": "cV-KHGvmfTQ",
+   "tag": "#WBPV025",
+   "titulo": "Provérbios | Rico, Pobre, Mendigo, Ladrão | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:46:40",
+   "segundos": 14.7,
+   "palavras": 282,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/025-proverbios-rico-pobre-mendigo-ladrao-comentario-biblico-expositivo-de-.md",
    "commit": ""
   }
  ],
@@ -5476,13 +5488,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "EsjhsThP8wU",
-  "tag": "#WBPV024",
-  "titulo": "Provérbios | Notas de Rodapé | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "cV-KHGvmfTQ",
+  "tag": "#WBPV025",
+  "titulo": "Provérbios | Rico, Pobre, Mendigo, Ladrão | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.4,
-  "inicio": "2026-11-09 16:45:46",
+  "size_mb": 4.0,
+  "inicio": "2026-11-09 16:46:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
