@@ -538,7 +538,8 @@
   "OJwAmU2xKU4",
   "b_6806iPX_U",
   "qgccgihOoX4",
-  "c-Yxn2etmTc"
+  "c-Yxn2etmTc",
+  "A6xICQFh8dY"
  ],
  "historico": [
   {
@@ -6435,6 +6436,17 @@
    "palavras": 1524,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/007-contra-os-pregadores-modernos-que-fazem-deus-parecer-um-palhaco-um-pap.md",
+   "commit": "54c70184"
+  },
+  {
+   "id": "A6xICQFh8dY",
+   "tag": "#TDED001",
+   "titulo": "Introdução | Prólogo | Prefácio | Prefácio Condensado - O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:16:19",
+   "segundos": 8.3,
+   "palavras": 1854,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/001-introducao-prologo-prefacio-prefacio-condensado-o-tesouro-de-davi-char.md",
    "commit": ""
   }
  ],
@@ -6593,13 +6605,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "c-Yxn2etmTc",
-  "tag": "#WBLM007",
-  "titulo": "Contra os pregadores modernos que fazem Deus parecer um palhaço, um papai noel, um velhinho senil.",
-  "modulo": "Wiersbe · Comentário Expositivo de Lamentações",
+  "msg_id": "A6xICQFh8dY",
+  "tag": "#TDED001",
+  "titulo": "Introdução | Prólogo | Prefácio | Prefácio Condensado - O tesouro de Davi | Charles H. Spurgeon",
+  "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 30.0,
-  "inicio": "2026-11-09 17:15:55",
+  "size_mb": 32.7,
+  "inicio": "2026-11-09 17:16:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
