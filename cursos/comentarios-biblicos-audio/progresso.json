@@ -274,7 +274,8 @@
   "ayjcSU6jPRM",
   "1naZwnt-74w",
   "vpcjfhs9SIg",
-  "pg8Wz9Whl28"
+  "pg8Wz9Whl28",
+  "P2RrxLp-8IA"
  ],
  "historico": [
   {
@@ -3267,6 +3268,17 @@
    "palavras": 1267,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/004-salmo-147-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "26fdaa92"
+  },
+  {
+   "id": "P2RrxLp-8IA",
+   "tag": "#WBSL005",
+   "titulo": "Salmo 146 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:34:12",
+   "segundos": 8.5,
+   "palavras": 1310,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/005-salmo-146-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3423,13 +3435,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "pg8Wz9Whl28",
-  "tag": "#WBSL004",
-  "titulo": "Salmo 147 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "P2RrxLp-8IA",
+  "tag": "#WBSL005",
+  "titulo": "Salmo 146 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.4,
-  "inicio": "2026-11-09 15:33:48",
+  "size_mb": 19.2,
+  "inicio": "2026-11-09 15:34:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
