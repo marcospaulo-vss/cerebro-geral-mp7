@@ -457,7 +457,8 @@
   "LrQq4rgyWr8",
   "O7zBRXVAkn4",
   "TSZsrEpibV8",
-  "An_2fc0OOeM"
+  "An_2fc0OOeM",
+  "3SWIlWL61XY"
  ],
  "historico": [
   {
@@ -5463,6 +5464,17 @@
    "palavras": 1608,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/036-proverbios-3-as-palavras-podem-ser-usadas-para-fazer-o-mal-comentario-.md",
+   "commit": "86b38e4f"
+  },
+  {
+   "id": "3SWIlWL61XY",
+   "tag": "#WBPV037",
+   "titulo": "Provérbios | 4. Somente Deus pode nos ajudar a usar as palavras para fazer o bem | Warren W. Wiersbe",
+   "fim": "2026-11-09 16:50:56",
+   "segundos": 10.0,
+   "palavras": 1002,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/037-proverbios-4-somente-deus-pode-nos-ajudar-a-usar-as-palavras-para-faze.md",
    "commit": ""
   }
  ],
@@ -5620,13 +5632,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "An_2fc0OOeM",
-  "tag": "#WBPV036",
-  "titulo": "Provérbios | 3. As palavras podem ser usadas para fazer o mal | Comentário Bíblico Warren W. Wiersbe",
+  "msg_id": "3SWIlWL61XY",
+  "tag": "#WBPV037",
+  "titulo": "Provérbios | 4. Somente Deus pode nos ajudar a usar as palavras para fazer o bem | Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 26.3,
-  "inicio": "2026-11-09 16:50:26",
+  "size_mb": 15.6,
+  "inicio": "2026-11-09 16:50:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
