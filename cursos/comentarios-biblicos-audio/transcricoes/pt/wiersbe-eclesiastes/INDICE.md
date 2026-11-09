@@ -18,7 +18,7 @@ atualizado: 2026-11-09
 | 7 | [Eclesiastes · Os ciclos da Vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](007-eclesiastes-os-ciclos-da-vida-comentario-biblico-expositivo-de-warren-.md) | 02:23 | 252 | Legenda automática do YouTube (pt-orig) |
 | 8 | [Eclesiastes · 1. Nada Muda · Comentário Bíblico Expositivo de Warren W. Wiersbe](008-eclesiastes-1-nada-muda-comentario-biblico-expositivo-de-warren-w-wier.md) | 08:58 | 1.004 | Legenda automática do YouTube (pt-orig) |
 | 9 | [Eclesiastes · 2. Nada é novo · Comentário Bíblico Expositivo de Warren W. Wiersbe](009-eclesiastes-2-nada-e-novo-comentario-biblico-expositivo-de-warren-w-wi.md) | 06:53 | 799 | Legenda automática do YouTube (pt-orig) |
-| 10 | Eclesiastes · 3. Nada é compreensível · Comentário Bíblico Expositivo de Warren W. Wiesbe | 12:00 | na fila | |
+| 10 | [Eclesiastes · 3. Nada é compreensível · Comentário Bíblico Expositivo de Warren W. Wiesbe](010-eclesiastes-3-nada-e-compreensivel-comentario-biblico-expositivo-de-wa.md) | 12:00 | 1.439 | Legenda automática do YouTube (pt-orig) |
 | 11 | Eclesiastes · Desgostoso com a vida? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:21 | na fila | |
 | 12 | Eclesiastes · 1. Ele provou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:51 | na fila | |
 | 13 | Eclesiastes · 2. Ele aborreceu a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:59 | na fila | |
