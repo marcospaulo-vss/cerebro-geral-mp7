@@ -65,7 +65,7 @@ atualizado: 2026-11-09
 | 54 | [Salmo 52 · O tesouro de Davi · Charles H. Spurgeon](054-salmo-52-o-tesouro-de-davi-charles-h-spurgeon.md) | 05:34 | 668 | Legenda automática do YouTube (pt-orig) |
 | 55 | [Salmo 53 · O tesouro de Davi · Charles H. Spurgeon](055-salmo-53-o-tesouro-de-davi-charles-h-spurgeon.md) | 12:17 | 1.544 | Legenda automática do YouTube (pt-orig) |
 | 56 | [Salmo 54 · O tesouro de Davi · Charles H. Spurgeon](056-salmo-54-o-tesouro-de-davi-charles-h-spurgeon.md) | 05:57 | 622 | Legenda automática do YouTube (pt-orig) |
-| 57 | Salmo 55 · O tesouro de Davi · Charles H. Spurgeon | 23:59 | na fila | |
+| 57 | [Salmo 55 · O tesouro de Davi · Charles H. Spurgeon](057-salmo-55-o-tesouro-de-davi-charles-h-spurgeon.md) | 23:59 | 2.539 | Legenda automática do YouTube (pt-orig) |
 | 58 | Salmo 56 · O tesouro de Davi · Charles H. Spurgeon | 14:58 | na fila | |
 | 59 | Salmo 57 · O tesouro de Davi · Charles H. Spurgeon | 13:42 | na fila | |
 | 60 | Salmo 58 · O tesouro de Davi · Charles H. Spurgeon | 16:47 | na fila | |

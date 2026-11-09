@@ -594,7 +594,8 @@
   "0SKdVy-ssCo",
   "85NyojVDG3o",
   "uEis9pbYKc4",
-  "er9706EDB58"
+  "er9706EDB58",
+  "dvpyCqrAFd0"
  ],
  "historico": [
   {
@@ -7107,6 +7108,17 @@
    "palavras": 622,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/056-salmo-54-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "17b49fe3"
+  },
+  {
+   "id": "dvpyCqrAFd0",
+   "tag": "#TDED057",
+   "titulo": "Salmo 55 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:41:22",
+   "segundos": 8.4,
+   "palavras": 2539,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/057-salmo-55-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7265,13 +7277,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "er9706EDB58",
-  "tag": "#TDED056",
-  "titulo": "Salmo 54 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "dvpyCqrAFd0",
+  "tag": "#TDED057",
+  "titulo": "Salmo 55 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 10.9,
-  "inicio": "2026-11-09 17:40:59",
+  "size_mb": 43.9,
+  "inicio": "2026-11-09 17:41:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
