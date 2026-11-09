@@ -381,7 +381,8 @@
   "H-wB5-iZomg",
   "Le_NgAHOlkQ",
   "eF2cZTl6oDc",
-  "AjcdxxVxP_s"
+  "AjcdxxVxP_s",
+  "aiO4qWy5kv0"
  ],
  "historico": [
   {
@@ -4551,6 +4552,17 @@
    "palavras": 1388,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/112-salmo-41-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "75123d5c"
+  },
+  {
+   "id": "aiO4qWy5kv0",
+   "tag": "#WBSL113",
+   "titulo": "Salmo 40 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:12:17",
+   "segundos": 8.6,
+   "palavras": 1379,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/113-salmo-40-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4708,13 +4720,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "AjcdxxVxP_s",
-  "tag": "#WBSL112",
-  "titulo": "Salmo 41 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "aiO4qWy5kv0",
+  "tag": "#WBSL113",
+  "titulo": "Salmo 40 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.4,
-  "inicio": "2026-11-09 16:11:53",
+  "size_mb": 20.5,
+  "inicio": "2026-11-09 16:12:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
