@@ -387,7 +387,8 @@
   "ivSYqzWpxpE",
   "rLrXjrqinak",
   "nfu60xmR5lI",
-  "7tP8584H_Sc"
+  "7tP8584H_Sc",
+  "pvP-dp0cA54"
  ],
  "historico": [
   {
@@ -4623,6 +4624,17 @@
    "palavras": 1439,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/118-salmo-35-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "957d8096"
+  },
+  {
+   "id": "pvP-dp0cA54",
+   "tag": "#WBSL119",
+   "titulo": "Salmo 34 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:13:48",
+   "segundos": 8.2,
+   "palavras": 1819,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/119-salmo-34-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4780,13 +4792,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "7tP8584H_Sc",
-  "tag": "#WBSL118",
-  "titulo": "Salmo 35 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "pvP-dp0cA54",
+  "tag": "#WBSL119",
+  "titulo": "Salmo 34 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.3,
-  "inicio": "2026-11-09 16:13:25",
+  "size_mb": 26.3,
+  "inicio": "2026-11-09 16:13:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
