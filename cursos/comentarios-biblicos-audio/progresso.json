@@ -617,7 +617,8 @@
   "XYlSreAubc4",
   "YtTPzlDTXFs",
   "102PCUpjNxE",
-  "IThIfc_vXR0"
+  "IThIfc_vXR0",
+  "nyk0WYctY8g"
  ],
  "historico": [
   {
@@ -7383,6 +7384,17 @@
    "palavras": 2586,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/079-salmo-77-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "4e16c2cf"
+  },
+  {
+   "id": "nyk0WYctY8g",
+   "tag": "#TDED080",
+   "titulo": "Salmo 78 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:47:23",
+   "segundos": 8.7,
+   "palavras": 6977,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/080-salmo-78-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7541,13 +7553,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "IThIfc_vXR0",
-  "tag": "#TDED079",
-  "titulo": "Salmo 77 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "nyk0WYctY8g",
+  "tag": "#TDED080",
+  "titulo": "Salmo 78 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 43.2,
-  "inicio": "2026-11-09 17:46:59",
+  "size_mb": 120.4,
+  "inicio": "2026-11-09 17:47:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
