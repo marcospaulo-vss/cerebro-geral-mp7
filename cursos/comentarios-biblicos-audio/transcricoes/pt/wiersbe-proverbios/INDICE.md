@@ -34,7 +34,7 @@ atualizado: 2026-11-09
 | 23 | [Provérbios · Pessoas Sábias e Pessoas insensatas · 3. Os néscios · Comentário de Warren W. Wiersbe](023-proverbios-pessoas-sabias-e-pessoas-insensatas-3-os-nescios-comentario.md) | 25:30 | 2.946 | Legenda automática do YouTube (pt-orig) |
 | 24 | [Provérbios · Notas de Rodapé · Comentário Bíblico Expositivo de Warren W. Wiersbe](024-proverbios-notas-de-rodape-comentario-biblico-expositivo-de-warren-w-w.md) | 02:57 | 382 | Legenda automática do YouTube (pt-orig) |
 | 25 | [Provérbios · Rico. Pobre. Mendigo. Ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe](025-proverbios-rico-pobre-mendigo-ladrao-comentario-biblico-expositivo-de-.md) | 02:11 | 282 | Legenda automática do YouTube (pt-orig) |
-| 26 | Provérbios · 1. Os Ladrões · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:57 | na fila | |
+| 26 | [Provérbios · 1. Os Ladrões · Comentário Bíblico Expositivo de Warren W. Wiersbe](026-proverbios-1-os-ladroes-comentario-biblico-expositivo-de-warren-w-wier.md) | 11:57 | 1.596 | Legenda automática do YouTube (pt-orig) |
 | 27 | Provérbios · 2. Os pobres e os necessitados · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:25 | na fila | |
 | 28 | Provérbios · 3. Os diligentes · Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:39 | na fila | |
 | 29 | Provérbios · Família, Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:38 | na fila | |
