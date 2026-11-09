@@ -567,7 +567,8 @@
   "0hotdNqNt5Y",
   "tk0FzEdZ5kI",
   "Sc91mtMbMD4",
-  "VjIFOpLE90k"
+  "VjIFOpLE90k",
+  "yPN1NWzfOHw"
  ],
  "historico": [
   {
@@ -6783,6 +6784,17 @@
    "palavras": 2562,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/029-salmo-27-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "783a073f"
+  },
+  {
+   "id": "yPN1NWzfOHw",
+   "tag": "#TDED030",
+   "titulo": "Salmo 28 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:29:20",
+   "segundos": 10.5,
+   "palavras": 1262,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/030-salmo-28-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -6941,13 +6953,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "VjIFOpLE90k",
-  "tag": "#TDED029",
-  "titulo": "Salmo 27 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "yPN1NWzfOHw",
+  "tag": "#TDED030",
+  "titulo": "Salmo 28 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 40.8,
-  "inicio": "2026-11-09 17:28:54",
+  "size_mb": 19.2,
+  "inicio": "2026-11-09 17:29:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
