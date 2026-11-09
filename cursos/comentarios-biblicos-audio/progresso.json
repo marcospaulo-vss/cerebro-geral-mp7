@@ -488,7 +488,8 @@
   "i_0CzIVjndA",
   "huINYcAaZPw",
   "Y9n4-PKW3T4",
-  "2C3klssYoxc"
+  "2C3klssYoxc",
+  "mXwcsRCcPBo"
  ],
  "historico": [
   {
@@ -5835,6 +5836,17 @@
    "palavras": 252,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/007-eclesiastes-os-ciclos-da-vida-comentario-biblico-expositivo-de-warren-.md",
+   "commit": "ab95f89a"
+  },
+  {
+   "id": "mXwcsRCcPBo",
+   "tag": "#WBEC008",
+   "titulo": "Eclesiastes | 1. Nada Muda | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:00:45",
+   "segundos": 13.5,
+   "palavras": 1004,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/008-eclesiastes-1-nada-muda-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -5992,13 +6004,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "2C3klssYoxc",
-  "tag": "#WBEC007",
-  "titulo": "Eclesiastes | Os ciclos da Vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "mXwcsRCcPBo",
+  "tag": "#WBEC008",
+  "titulo": "Eclesiastes | 1. Nada Muda | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.4,
-  "inicio": "2026-11-09 17:00:10",
+  "size_mb": 16.4,
+  "inicio": "2026-11-09 17:00:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

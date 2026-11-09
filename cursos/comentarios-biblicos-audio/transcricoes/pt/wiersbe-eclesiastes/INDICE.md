@@ -16,7 +16,7 @@ atualizado: 2026-11-09
 | 5 | [Eclesiastes · 2. O Objetivo · Comentário Bíblico Expositivo de Warren W. Wiersbe](005-eclesiastes-2-o-objetivo-comentario-biblico-expositivo-de-warren-w-wie.md) | 11:47 | 1.202 | Legenda automática do YouTube (pt-orig) |
 | 6 | [Eclesiastes · 3. A análise · Comentário Bíblico Expositivo de Warren W. Wiersbe](006-eclesiastes-3-a-analise-comentario-biblico-expositivo-de-warren-w-wier.md) | 00:58 | 104 | Legenda automática do YouTube (pt-orig) |
 | 7 | [Eclesiastes · Os ciclos da Vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](007-eclesiastes-os-ciclos-da-vida-comentario-biblico-expositivo-de-warren-.md) | 02:23 | 252 | Legenda automática do YouTube (pt-orig) |
-| 8 | Eclesiastes · 1. Nada Muda · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:58 | na fila | |
+| 8 | [Eclesiastes · 1. Nada Muda · Comentário Bíblico Expositivo de Warren W. Wiersbe](008-eclesiastes-1-nada-muda-comentario-biblico-expositivo-de-warren-w-wier.md) | 08:58 | 1.004 | Legenda automática do YouTube (pt-orig) |
 | 9 | Eclesiastes · 2. Nada é novo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:53 | na fila | |
 | 10 | Eclesiastes · 3. Nada é compreensível · Comentário Bíblico Expositivo de Warren W. Wiesbe | 12:00 | na fila | |
 | 11 | Eclesiastes · Desgostoso com a vida? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:21 | na fila | |
