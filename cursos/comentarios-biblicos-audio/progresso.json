@@ -326,7 +326,8 @@
   "88qZl2wjAPY",
   "2_nIgjKTwT0",
   "1MWaanezd90",
-  "GJWnggt0Dq0"
+  "GJWnggt0Dq0",
+  "XqVnwahVRcE"
  ],
  "historico": [
   {
@@ -3891,6 +3892,17 @@
    "palavras": 837,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/056-salmo-98-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "15de1962"
+  },
+  {
+   "id": "XqVnwahVRcE",
+   "tag": "#WBSL057",
+   "titulo": "Salmo 97 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:47:46",
+   "segundos": 8.8,
+   "palavras": 1276,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/057-salmo-97-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4047,13 +4059,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "GJWnggt0Dq0",
-  "tag": "#WBSL056",
-  "titulo": "Salmo 98 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "XqVnwahVRcE",
+  "tag": "#WBSL057",
+  "titulo": "Salmo 97 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 13.0,
-  "inicio": "2026-11-09 15:47:22",
+  "size_mb": 20.1,
+  "inicio": "2026-11-09 15:47:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
