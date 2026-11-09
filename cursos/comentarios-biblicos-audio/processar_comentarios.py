@@ -11,7 +11,7 @@ OUT = BASE / "transcricoes"
 CACHE = Path.home() / ".cache/comentarios-biblicos-audio"
 MODELO = Path.home() / ".local/share/whisper/ggml-large-v3-turbo-q5_0.bin"
 MIN_PPM = 40          # leitura passa de 100 palavras/min; abaixo disso a legenda não é a leitura
-PAUSA = 4
+PAUSA = 8
 INDISP = re.compile(r"private video|v[ií]deo privado|video unavailable|v[ií]deo indispon|removed|members|membros|not available|"
                     r"n[aã]o est[aá] dispon|terminated|encerrad|confirm your age|confirme sua idade", re.I)
 
@@ -239,6 +239,7 @@ def main():
             d = ler(cache_de(a["id"]), None)
             if not d and a["id"] not in prog["sem_legenda"]:
                 cues, origem = legenda(a)
+                espera = 300   # o YouTube respondeu: a próxima pausa volta ao mínimo
                 if cues:
                     d = {"cues": cues, "origem": origem}
                     gravar(cache_de(a["id"]), d)
