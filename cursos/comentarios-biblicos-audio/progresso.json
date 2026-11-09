@@ -497,7 +497,8 @@
   "7uIgj0AXFV0",
   "rX07Agl8fjs",
   "ojlX-sgLecI",
-  "SaiT-GbGwYU"
+  "SaiT-GbGwYU",
+  "6STl-mZdDm4"
  ],
  "historico": [
   {
@@ -5943,6 +5944,17 @@
    "palavras": 998,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/016-eclesiastes-1-olhar-para-o-alto-deus-ordena-o-tempo-comentario-biblico.md",
+   "commit": "fe92f0a9"
+  },
+  {
+   "id": "6STl-mZdDm4",
+   "tag": "#WBEC017",
+   "titulo": "Eclesiastes | 2. Olhar para dentro: a eternidade em nosso coração | Comentário de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:04:40",
+   "segundos": 16.2,
+   "palavras": 730,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/017-eclesiastes-2-olhar-para-dentro-a-eternidade-em-nosso-coracao-comentar.md",
    "commit": ""
   }
  ],
@@ -6100,13 +6112,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "SaiT-GbGwYU",
-  "tag": "#WBEC016",
-  "titulo": "Eclesiastes | 1. Olhar para o alto: Deus ordena o tempo | Comentário Bíblico de W. W. Wiersbe",
+  "msg_id": "6STl-mZdDm4",
+  "tag": "#WBEC017",
+  "titulo": "Eclesiastes | 2. Olhar para dentro: a eternidade em nosso coração | Comentário de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 15.8,
-  "inicio": "2026-11-09 17:03:55",
+  "size_mb": 13.7,
+  "inicio": "2026-11-09 17:04:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
