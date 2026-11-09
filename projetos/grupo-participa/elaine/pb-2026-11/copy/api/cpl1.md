@@ -23,21 +23,21 @@ Daqui a 1 hora, você pode descobrir com calma o que muitas famílias só descob
 ## CPL1-API-04 · 19h30 · Começou · entre agora ao vivo
 
 - Público: Todos os captados (no grupo + fora do grupo)
-- Template: pb_2026_11_cpl1_aovivo_e
+- Template: pb_2026_11_cpl1_aovivo_f2
 - Arte: pb_cpl1_grupo_aovivo_v3.jpg
-- Botão: Entrar ao vivo agora → https://o.patrimoniobrasil.com.br/cpl1-api-04
+- Botão: Acessar → https://o.patrimoniobrasil.com.br/cpl1-api-04
 
-Atualização da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil começou agora.
+Lembrete da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil já começou (19h30, horário de Brasília).
 
-*Entre agora ao vivo* pelo botão abaixo.
+Para acessar, toque no botão abaixo.
 
 ## CPL1-API-05 · 20h15 · Em andamento · ainda dá tempo
 
 - Público: Todos os captados (no grupo + fora do grupo)
-- Template: pb_2026_11_cpl1_aovivo_e (mesmo texto do das 19h30, com a arte de ainda dá tempo: as 3 versões próprias viraram Marketing)
+- Template: pb_2026_11_cpl1_aovivo_f2 (mesmo texto do das 19h30, com a arte de ainda dá tempo: as 3 versões próprias viraram Marketing)
 - Arte: pb_cpl1_grupo_tempo_v3.jpg
-- Botão: Entrar ao vivo agora → https://o.patrimoniobrasil.com.br/cpl1-api-05
+- Botão: Acessar → https://o.patrimoniobrasil.com.br/cpl1-api-05
 
-Atualização da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil começou agora.
+Lembrete da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil já começou (19h30, horário de Brasília).
 
-*Entre agora ao vivo* pelo botão abaixo.
+Para acessar, toque no botão abaixo.

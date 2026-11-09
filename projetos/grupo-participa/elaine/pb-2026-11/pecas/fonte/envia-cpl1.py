@@ -1,0 +1,106 @@
+"""CPL 1 (09/11) pelo 2976, uma peça por vez, para toda a base de inscritos menos quem pediu para sair (igual ao Falta 1: lista refeita no minuto do envio,
+blocos de 100, sem reenviar bloco aceito). VIP e GERAL vão no mesmo bulkId da peça, que é o da aba API (métricas pelo PAINEL).
+Uso: python3 -I envia-cpl1.py <peça> --contar | --teste | --envio <pasta fora do git>     peça: hoje | 1hora | aovivo | tempo"""
+import json, os, re, subprocess, sys, time, urllib.request
+IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
+IB = IB if IB.startswith('http') else 'https://' + IB
+NK = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip()
+FROM = open(os.path.expanduser('~/.config/infobip/remetente_2976')).read().strip()
+TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
+G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
+PECAS = {'hoje': ('pb_2026_11_cpl1_hoje_e', 'hoje', 'pb-2026-11-cpl1-hoje-vip', 'pb-2026-11-cpl1-hoje-geral'),
+         '1hora': ('pb_2026_11_cpl1_1hora_e', '1hora', 'pb-2026-11-cpl1-1hora', 'pb-2026-11-cpl1-1hora'),
+         'aovivo': (os.environ.get('TPL_AOVIVO', ''), 'aovivo', 'pb-2026-11-cpl1-aovivo', 'pb-2026-11-cpl1-aovivo'),
+         'tempo': (os.environ.get('TPL_AOVIVO', ''), 'tempo', 'pb-2026-11-cpl1-andamento', 'pb-2026-11-cpl1-andamento')}
+PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
+IMG = G + f'pb_cpl1_grupo_{ARTE}_v3.jpg'
+LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
+PONTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py'))
+H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
+TPL = {'vip': NOME, 'geral': NOME}
+def norm(t):
+    t = re.sub(r'\D', '', str(t or '')).lstrip('0')
+    if len(t) in (10, 11): t = '55' + t
+    if len(t) == 12 and t.startswith('55') and t[4] in '6789': t = t[:4] + '9' + t[4:]
+    return t if (len(t) == 13 and t.startswith('55') and t[4] == '9') else None
+def primeiro(nome):
+    p = (nome or '').strip().split(' ')[0].capitalize()
+    return p if p.isalpha() and len(p) > 1 else 'Participante'
+def ler(intervalo):
+    for i in range(5):
+        r = subprocess.run(['python3', '-I', PONTE, 'ler', LEADS, intervalo], capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip(): return json.loads(r.stdout)['r']
+        time.sleep(10)
+    raise RuntimeError('não li a planilha de leads: ' + intervalo)
+def lista():
+    sair, cur = set(), ''
+    while True:
+        d = json.load(urllib.request.urlopen(urllib.request.Request('https://n8n.grupoparticipa.app.br/api/v1/data-tables/WBKD4nFRvMeFJ1dC/rows?limit=250' + (f'&cursor={cur}' if cur else ''), headers={'X-N8N-API-KEY': NK}), timeout=60))
+        sair |= {norm(r.get('telefone')) for r in d['data']}; cur = d.get('nextCursor')
+        if not cur: break
+    cab = ler('Leads!A1:AT1')[0]; ix = {n: i for i, n in reversed(list(enumerate(cab)))}
+    linhas = []
+    for a in range(2, 30000, 5000):
+        b = [x for x in ler(f'Leads!A{a}:AT{a + 4999}') if any(x)]
+        linhas += b
+        if not b: break
+    g = lambda x, n: x[ix[n]] if ix[n] < len(x) else ''
+    mql, nomes, dentro, sem = {}, {}, set(), 0
+    for x in linhas:
+        t = norm(g(x, 'Telefone normalizado') or g(x, 'Telefone'))
+        if not t: sem += 1; continue
+        nomes.setdefault(t, primeiro(g(x, 'Nome')))
+        mql[t] = mql.get(t, False) or g(x, 'Campanha esperada') == 'MQL'
+        if g(x, 'No grupo') == 'Sim': dentro.add(t)
+    out = {'vip': {}, 'geral': {}}
+    for t, m in mql.items():
+        if t not in sair: out['vip' if m else 'geral'][t] = nomes[t]
+    return out, {'linhas': len(linhas), 'sem_telefone_valido': sem, 'unicos': len(mql), 'no_grupo': len(dentro), 'pediram_sair': len(set(mql) & sair), 'vip': len(out['vip']), 'geral': len(out['geral'])}
+def conferir():
+    d = None
+    for i in range(6):
+        try: d = json.load(urllib.request.urlopen(urllib.request.Request(f'{IB}/whatsapp/2/senders/{FROM}/templates', headers=H), timeout=120)); break
+        except Exception: time.sleep(10)
+    st = {t['name']: (t['status'], t['category']) for t in d['templates']} if d else {}
+    return {p: st.get(n) == ('APPROVED', 'UTILITY') for p, n in TPL.items()}, {n: st.get(n) for n in TPL.values()}
+def enviar(pub, tels, bulk):
+    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
+    ok, rej = 0, {}
+    for i in range(0, len(msgs), 100):
+        req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
+        try: resp = urllib.request.urlopen(req, timeout=120)
+        except Exception as e: print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
+        try: d = json.loads(resp.read())
+        except Exception as e:  # 08/11: a Infobip aceitou o bloco mas a resposta chegou cortada; não reenviar para não duplicar
+            print('bloco', i // 100 + 1, 'aceito sem confirmação (resposta cortada):', e, flush=True); ok += len(msgs[i:i + 100]); time.sleep(1); continue
+        for m in d.get('messages', []):
+            if m['status']['groupName'] == 'PENDING': ok += 1
+            else: rej[m['status']['name']] = rej.get(m['status']['name'], 0) + 1
+        time.sleep(1)
+    print(time.strftime('%H:%M:%S'), f'{bulk}: {ok} aceitos, rejeitados {rej}', flush=True)
+    return ok, rej
+modo = sys.argv[2]
+if modo == '--contar':
+    tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False)); print(conferir())
+elif modo == '--teste':
+    ok, st = conferir(); print(st)
+    for pub in ['vip']:
+        if ok[pub]: enviar(pub, {TESTE: 'Marcos'}, f'teste-{BULK[pub]}')
+elif modo == '--envio':
+    pasta, pubs = sys.argv[3], sys.argv[4:] or list(TPL); os.makedirs(pasta, exist_ok=True)
+    if os.path.exists(f'{pasta}/PARAR'): print('PARADO pelo arquivo PARAR', flush=True); sys.exit()
+    ok, st = conferir()
+    tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False), flush=True)
+    for pub in pubs:
+        if not ok[pub]: print('NÃO ENVIADO', pub, 'template fora de Utilidade aprovada:', st, flush=True); continue
+        ja = set()
+        for f in os.listdir(pasta):
+            if f.startswith(f'lista_{pub}') and f.endswith('.json'): ja |= set(json.load(open(f'{pasta}/{f}')))
+        sel = {t: x for t, x in tels[pub].items() if t not in ja}
+        if TESTE not in ja: sel[TESTE] = 'Marcos'
+        k = 1
+        while os.path.exists(f'{pasta}/lista_{pub}{"" if k == 1 else "_" + str(k)}.json'): k += 1
+        json.dump(sel, open(f'{pasta}/lista_{pub}{"" if k == 1 else "_" + str(k)}.json', 'w'), ensure_ascii=False)
+        if not sel: print(pub, 'nada novo para enviar', flush=True); continue
+        print(pub, len(sel), flush=True)
+        enviar(pub, sel, BULK[pub])

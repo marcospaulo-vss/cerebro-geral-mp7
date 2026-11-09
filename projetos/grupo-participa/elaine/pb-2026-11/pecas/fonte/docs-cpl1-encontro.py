@@ -15,13 +15,13 @@ ROD = 'Para parar mensagens, digite SAIR.'
 API_1H = ('Lembrete da sua inscrição: {{1}}, falta 1 hora para o primeiro encontro do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília).\n\n'
           'Daqui a 1 hora, você pode descobrir com calma o que muitas famílias só descobrem no pior momento.\n\n'
           '*Ative agora o lembrete* pelo botão abaixo, para entrar assim que começar.')
-API_AV = ('Atualização da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil começou agora.\n\n'
-          '*Entre agora ao vivo* pelo botão abaixo.')
+API_AV = ('Lembrete da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil já começou (19h30, horário de Brasília).\n\n'
+          'Para acessar, toque no botão abaixo.')  # aovivo_f2 (o _e virou Marketing)
 # (código, linha na planilha, hora, peça, público, arte, link, template, botão, texto)
 API = [
  ('CPL1-API-03', 78, '18h30', 'Falta 1 hora · ative o lembrete', 'Todos os captados (no grupo + fora do grupo)', '1hora', 'cpl1-api-03', 'pb_2026_11_cpl1_1hora_e', 'Ativar o lembrete', API_1H),
- ('CPL1-API-04', 79, '19h30', 'Começou · entre agora ao vivo', 'Todos os captados (no grupo + fora do grupo)', 'aovivo', 'cpl1-api-04', 'pb_2026_11_cpl1_aovivo_e', 'Entrar ao vivo agora', API_AV),
- ('CPL1-API-05', 80, '20h15', 'Em andamento · ainda dá tempo', 'Todos os captados (no grupo + fora do grupo)', 'tempo', 'cpl1-api-05', 'pb_2026_11_cpl1_aovivo_e (mesmo texto do das 19h30, com a arte de ainda dá tempo: as 3 versões próprias viraram Marketing)', 'Entrar ao vivo agora', API_AV),
+ ('CPL1-API-04', 79, '19h30', 'Começou · entre agora ao vivo', 'Todos os captados (no grupo + fora do grupo)', 'aovivo', 'cpl1-api-04', 'pb_2026_11_cpl1_aovivo_f2', 'Acessar', API_AV),
+ ('CPL1-API-05', 80, '20h15', 'Em andamento · ainda dá tempo', 'Todos os captados (no grupo + fora do grupo)', 'tempo', 'cpl1-api-05', 'pb_2026_11_cpl1_aovivo_f2 (mesmo texto do das 19h30, com a arte de ainda dá tempo: as 3 versões próprias viraram Marketing)', 'Acessar', API_AV),
 ]
 G = [
  ('CPL1-GRUPO-00', 21, '07h', 'Nome e descrição do grupo', None, 'cpl1-grupo-00',
