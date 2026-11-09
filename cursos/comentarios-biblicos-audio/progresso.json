@@ -556,7 +556,8 @@
   "h7eiSL1hyEc",
   "2dEuOYMJY7M",
   "6tcToD5asho",
-  "8Dsd2uNYBdM"
+  "8Dsd2uNYBdM",
+  "mIKI1l7fJIM"
  ],
  "historico": [
   {
@@ -6651,6 +6652,17 @@
    "palavras": 3659,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/018-salmo-17-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "92a36997"
+  },
+  {
+   "id": "mIKI1l7fJIM",
+   "tag": "#TDED019",
+   "titulo": "Salmo 18 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:21:22",
+   "segundos": 9.7,
+   "palavras": 4173,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/019-salmo-18-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -6809,13 +6821,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "8Dsd2uNYBdM",
-  "tag": "#TDED018",
-  "titulo": "Salmo 17 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "mIKI1l7fJIM",
+  "tag": "#TDED019",
+  "titulo": "Salmo 18 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 61.9,
-  "inicio": "2026-11-09 17:20:57",
+  "size_mb": 67.4,
+  "inicio": "2026-11-09 17:21:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
