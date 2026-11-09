@@ -440,7 +440,8 @@
   "tSLr1vYeZjw",
   "-oWceKgxmwg",
   "tNC2tIqLPhM",
-  "OCGLwoVQHt4"
+  "OCGLwoVQHt4",
+  "vEfSkB-p8sA"
  ],
  "historico": [
   {
@@ -5259,6 +5260,17 @@
    "palavras": 2223,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/019-proverbios-pessoas-sabias-e-pessoas-insensatas-1-o-sabio-comentario-bi.md",
+   "commit": "e7748339"
+  },
+  {
+   "id": "vEfSkB-p8sA",
+   "tag": "#WBPV020",
+   "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 2. Os perversos | Comentário de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:44:40",
+   "segundos": 9.7,
+   "palavras": 1687,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/020-proverbios-pessoas-sabias-e-pessoas-insensatas-2-os-perversos-comentar.md",
    "commit": ""
   }
  ],
@@ -5416,13 +5428,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "OCGLwoVQHt4",
-  "tag": "#WBPV019",
-  "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 1. O Sábio | Comentário Bíblico Warren W. Wiersbe",
+  "msg_id": "vEfSkB-p8sA",
+  "tag": "#WBPV020",
+  "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 2. Os perversos | Comentário de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 34.1,
-  "inicio": "2026-11-09 16:44:14",
+  "size_mb": 25.2,
+  "inicio": "2026-11-09 16:44:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
