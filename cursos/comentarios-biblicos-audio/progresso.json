@@ -690,7 +690,8 @@
   "yFIQskLGZeQ",
   "04UWeqmTFn8",
   "JIIDlAEiI_I",
-  "mDrJ_W8Bvms"
+  "mDrJ_W8Bvms",
+  "YhnyjzbiYdk"
  ],
  "historico": [
   {
@@ -8259,6 +8260,17 @@
    "palavras": 2527,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/152-salmo-147-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "8dc62052"
+  },
+  {
+   "id": "YhnyjzbiYdk",
+   "tag": "#TDED153",
+   "titulo": "Salmo 146 | O tesouro de Davi | Charles H. Spureé",
+   "fim": "2026-11-09 18:17:01",
+   "segundos": 8.4,
+   "palavras": 2143,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/153-salmo-146-o-tesouro-de-davi-charles-h-spuree.md",
    "commit": ""
   }
  ],
@@ -8417,13 +8429,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "mDrJ_W8Bvms",
-  "tag": "#TDED152",
-  "titulo": "Salmo 147 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "YhnyjzbiYdk",
+  "tag": "#TDED153",
+  "titulo": "Salmo 146 | O tesouro de Davi | Charles H. Spureé",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 40.2,
-  "inicio": "2026-11-09 18:16:37",
+  "size_mb": 43.1,
+  "inicio": "2026-11-09 18:16:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
