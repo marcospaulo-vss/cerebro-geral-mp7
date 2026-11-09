@@ -331,7 +331,8 @@
   "pFt6P55zwBk",
   "DvfBNte4EkA",
   "yRuvJmM4xJU",
-  "rPleiVF3RAc"
+  "rPleiVF3RAc",
+  "2Fsyw6AnjME"
  ],
  "historico": [
   {
@@ -3951,6 +3952,17 @@
    "palavras": 949,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/061-salmo-93-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "12180eff"
+  },
+  {
+   "id": "2Fsyw6AnjME",
+   "tag": "#WBSL062",
+   "titulo": "Salmo 92 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:49:05",
+   "segundos": 8.1,
+   "palavras": 979,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/062-salmo-92-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4107,13 +4119,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "rPleiVF3RAc",
-  "tag": "#WBSL061",
-  "titulo": "Salmo 93 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "2Fsyw6AnjME",
+  "tag": "#WBSL062",
+  "titulo": "Salmo 92 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.5,
-  "inicio": "2026-11-09 15:48:41",
+  "size_mb": 17.0,
+  "inicio": "2026-11-09 15:48:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
