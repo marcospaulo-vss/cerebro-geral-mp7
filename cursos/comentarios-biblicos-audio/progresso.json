@@ -419,7 +419,8 @@
   "UVHkCUBhg2k",
   "AyBo012Udhs",
   "gOmA1Owz8DI",
-  "rQtSscvUjIM"
+  "rQtSscvUjIM",
+  "fWbofnJOupg"
  ],
  "historico": [
   {
@@ -5007,6 +5008,17 @@
    "palavras": 1751,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/150-salmo-3-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "86bb8575"
+  },
+  {
+   "id": "fWbofnJOupg",
+   "tag": "#WBSL151",
+   "titulo": "Salmo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:22:15",
+   "segundos": 17.8,
+   "palavras": 1978,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/151-salmo-2-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -5164,13 +5176,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "rQtSscvUjIM",
-  "tag": "#WBSL150",
-  "titulo": "Salmo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "fWbofnJOupg",
+  "tag": "#WBSL151",
+  "titulo": "Salmo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 24.0,
-  "inicio": "2026-11-09 16:21:41",
+  "size_mb": 29.3,
+  "inicio": "2026-11-09 16:21:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
