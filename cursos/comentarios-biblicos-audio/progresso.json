@@ -429,7 +429,8 @@
   "nS03x015k5s",
   "f8kGMkk9_5A",
   "vfho88VTqng",
-  "UN6q5dkug6U"
+  "UN6q5dkug6U",
+  "gGlGQfgG0Ok"
  ],
  "historico": [
   {
@@ -5127,6 +5128,17 @@
    "palavras": 1252,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/008-proverbios-8-1-36-a-sabedoria-convida-a-verdadeira-riqueza-comentario-.md",
+   "commit": "a68ba7b8"
+  },
+  {
+   "id": "gGlGQfgG0Ok",
+   "tag": "#WBPV009",
+   "titulo": "Provérbios 9:1-18 | A sabedoria convida a viver | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:26:29",
+   "segundos": 8.8,
+   "palavras": 1108,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/009-proverbios-9-1-18-a-sabedoria-convida-a-viver-comentario-biblico-expos.md",
    "commit": ""
   }
  ],
@@ -5284,13 +5296,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "UN6q5dkug6U",
-  "tag": "#WBPV008",
-  "titulo": "Provérbios 8:1-36 | A sabedoria convida à verdadeira riqueza | Comentário Bíblico Warren W. Wiersbe",
+  "msg_id": "gGlGQfgG0Ok",
+  "tag": "#WBPV009",
+  "titulo": "Provérbios 9:1-18 | A sabedoria convida a viver | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 19.4,
-  "inicio": "2026-11-09 16:26:05",
+  "size_mb": 17.3,
+  "inicio": "2026-11-09 16:26:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
