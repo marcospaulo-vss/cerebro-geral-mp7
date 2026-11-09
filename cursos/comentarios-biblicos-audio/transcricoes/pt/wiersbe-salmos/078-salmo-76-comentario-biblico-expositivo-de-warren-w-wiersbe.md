@@ -1,0 +1,41 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 78
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=6fcjS29zxkc
+duracao: 13:55
+palavras: 1375
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 76 - Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=6fcjS29zxkc)
+
+**[00:00](https://youtu.be/6fcjS29zxkc?t=0)** o Salmo 76 comentário bíblico expositivo Walking Dead Redemption e é bem provável que eu compenso deixe Salmo seu julgamento de Deus sobre o exército da Síria e o episódio relatado em Isaías Capítulo 37 ou Cap 38 em Segunda Reis Capítulo 18 até o Capítulo 19 e o Salmos 46 o 4887 126/7 32 e 137 é só os outros salmos de Sião um porém e a inclusive este Salmo É sobre o Deus que conquistou a Vitória e não sobre o milagre sim e os grandes feitos de Deus revelam a grandeza de seu caráter e do seu poder o Salmo 55 Versículo 11 e Os oficiais de senaqueribe se vangloriar vou sim seu rei e de suas
+
+**[01:21](https://youtu.be/6fcjS29zxkc?t=81)** conquistas o Mateus Ídolos mortos não é o Palio Oi para o verdadeiro Deus vivo o Salmo 105 cube 15 versículo 1 até o Versículo 18 o azar fala de quatro verdades fundamentais sobre o Deus Jeová o primeiro a Deus deseja que o conheçamos Salmo 76 versículo 1 até o 31 e quando Israel e o reino do norte o portal lado pelos assírios em 722 antes de Cristo e muitas pessoas têm mente a Deus se mudaram para ajudar e onde o descendente de Davi ocupava o trono e sacerdote de verdade ministravam no tempo estabelecido por Deus a segunda crônicas 11 12 13 a 17 a segunda crônicas 15 nov o asaf cita tanto Israel quanto Judá
+
+**[02:42](https://youtu.be/6fcjS29zxkc?t=162)** Ah pois apesar de os reinos se encontrarem politicamente Divididos bom Aos olhos do senhor ainda era o único povo da Aliança é o nome de Deus era grande e Judá e em Jerusalém os salmos 47 2 nós somos 48 11 10 o Salmo 77 13 é mais bebê mas deveria ser engano esse Deus Nações vizinhas Ah pois essa era vocação de Israel no Versículo 11 do Salmo 76 os genes 12.3 Isaías 49 6 eu ouvi vós os que saem longe e o que que o feito o E vós os cristais perto e conhecer e o meu poder o Isaías 33 13 é jeová havia escolhido Judá aparecer a
+
+**[04:04](https://youtu.be/6fcjS29zxkc?t=244)** tribo de onde viriam os reis Isaías 49 10 a Jerusalém para ser um local de seu Santuário sagrado bom e você 19 da ks321 e quando o exército assírio acampou perto de Jerusalém o e ameaçou atacar e o anjo do Senhor visitou o acampamento e matou 185.000 soldados a todos os equipamentos de guerra que deixaram para trás serviram apenas de monumentos nem ciosos ao poder do Deus de Israel é a salvação vem dos judeus João 4 22 esse desejávamos conhecer o verdadeiro Deus vivo devemos ler a bíblia é um livro de Deus e creio no Senhor Jesus Cristo o filho de Deus que veio pela Nação dos judeus que morreu Pelos Pecados do mundo é o verdadeiro Deus vivo é o Deus de Abraão Isaque Jacó e o Deus e pai de Nosso
+
+**[05:25](https://youtu.be/6fcjS29zxkc?t=325)** Senhor Jesus Cristo segunda Coríntios 13 Efésios 113 em primeira pedro 13 o segundo Deus deseja que confiemos nele Salmo 76 Versículo 4 ao 6 e quando lemos um relato da invasão assíria em Judá em segunda reis Isaías nós vemos como a situação de Ezequias é difícil Ah e quanto a fé precisou ter para confiar que Deus daria a Vitória porém a glória de Deus mas respondesse que a mais brilhante das luzes as imagens majestosa que as montanhas e exterminou os soldados assírios enquanto dormiam e em vez de assíria saquear Jerusalém e por Jerusalém que só que eu a Síria Oi e o leão assírio foi derrotado pelo leão de Judá o Isaías 14:24 2762 do 11 ao 13 é o Deus de Jacó Versículo 6 Salmo 75
+
+**[06:48](https://youtu.be/6fcjS29zxkc?t=408)** 25 love e não apenas de um cabo daqui soldados e dos cavalos de seus carros como também tomou as armas Versículo 3 e colocou o temor do senhor no coração dos seus vídeos nesse ciclo 12 é isso porque o rei Ezequias O Profeta Isaías e os anciãos de Judá e Jerusalém deram ouvidos a palavra de Deus depositar na sua fé no Senhor é porque o definir essa cidade para livrar por amor de mim por amor do meu servo Davi Isaías 37 e 35 E assim a fé vem pela pregação EA pregação pela palavra de Cristo romanos 10:17 o terceiro Deus deseja deseja que o tema luz Salmo 76 do 7 ao 9 e o temor do senhor é um dos temas principais deste salmo Versículo 7 8 11 12 significa evidentemente temor cheio de reverência respeito veneração que pertence somente
+
+**[08:08](https://youtu.be/6fcjS29zxkc?t=488)** a Deus e o povo de Deus o ama e se regozija nele mas também serve ao Senhor com temor bom e Alegre assim nele com tremor em a saos 2 11 e como escreveu A W Tozer o Google de primeiro não tenha conhecido o temor de Deus pode conhecer a verdadeira graça de Deus e o senhor havia sido longânimo para com Os oficiais de ser aquele enquanto blasfemava um contra o seu nome e ameaçar o seu povo Mas então revelou sua Ira e acabou o cerco antes que começasse de fato a pergunta feita no versículo 7 também aparece no Salmo 133 e Apocalipse 16 17 a e é respondida em Hebreus 9 15 regozijamo-nos com fato de que Deus é Amor Primeira João 4 8 16 mas devemos nos lembrar de que o nosso Deus é Fogo Consumidor Hebreus 12:29
+
+**[09:29](https://youtu.be/6fcjS29zxkc?t=569)** e do seu trono no céu o Senhor anunciou o veredito Oi e o julgamento chegou ao fim Versículo 8 e eu poderia haver apelo pois não há curte superior a de Deus e seu julgamento cala os Réus humanos 3 19 tremeu a terra e se aquietou o Versículo 8 de acordo com os versículos 9 10 os julgamentos de Deus cumprem pelo menos três propósitos o glorificam a Deus glorifico a Deus ao revelar sua justiça e santidade e Castiga os perversos por suas maldades e trazem salvação aqueles que confiam no Senhor o Salmo 72 4 e os julgamentos de Deus cumpra em pelo menos três propósitos glorificam a Deus ao revelações Justiça santidade castigam os ímpios perversos por seus maldades e trazem salvação aqueles que confiam no Senhor Salmo 72 4 o quarto Deus deseja que obedeçamos Salmo 76 do 10 ao 12
+
+**[10:49](https://youtu.be/6fcjS29zxkc?t=649)** se comparada com a ira de Deus e a ira dos homens e não é coisa alguma o quanto mais os homens se enfurecem contra ele mas Deus é glorificado e quanto mais o faraó se demonstrava e se de morava com sua recusa de SUS de se sujeitar a Deus e mais o Egito era destruído e mais Deus é glorificado o Êxodo 9 16 ou menos 9 14 ao 18 e os estudiosos encontram dificuldades na tradução da Bíblia da segunda linha no Versículo 10 e os estudiosos encontram dificuldades na tradução da segunda linha no Versículo 10 sendo que algumas traduções acrescentam uma observação de acordo com a qual o significado incerto ou o hebraico não é claro e ao que parece essa passagem expressa a ideia de que o
+
+**[12:08](https://youtu.be/6fcjS29zxkc?t=728)** senhor não é abalado pela ira do ombro mas que a usa como espada um teste e que no devido tempo a empregar a contra os inimigos e o beijo e resistir ao Senhor uma batalha perdida devemos ser gratos a ele por nos salvar Versículo 9 o asaf dirige-se ao povo fiel e diz para cumprir as promessas que fizeram ao Senhor quando Jerusalém estava em perigo e como é fácil fazer votos as promessas e depois deixar de cumprir os Eclesiastes 596 a grande vitória do senhor também deve ter servido de testemunho as nações vizinhas motivado Esses povos a ir a Jerusalém com dádivas e adoração a ele segunda crônicas 3223 o salão comércio em Jerusalém em suas cercanias do Segundo aos seis e passa para todo Israel versículo 7 ao 9 e agora alcançar toda a Terra versículo 12 um dia os governantes da terra
+
+**[13:27](https://youtu.be/6fcjS29zxkc?t=807)** se curvaram diante de Jesus Cristo e o adoraram Como Rei dos Reis o Isaías 2 de 1 a 4 em Isaías Onze um apocalipse 19 do Versículo 11 até o Versículo 16
