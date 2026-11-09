@@ -307,7 +307,8 @@
   "YgPFyx0MFJk",
   "c-SCgWqlgoY",
   "uIakSF1iq8M",
-  "y8xw35aSa3A"
+  "y8xw35aSa3A",
+  "wlxFOZ5Dc7Q"
  ],
  "historico": [
   {
@@ -3663,6 +3664,17 @@
    "palavras": 1031,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/037-salmo-117-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "af01f677"
+  },
+  {
+   "id": "wlxFOZ5Dc7Q",
+   "tag": "#WBSL038",
+   "titulo": "Salmo 116 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:42:49",
+   "segundos": 9.8,
+   "palavras": 1372,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/038-salmo-116-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3819,13 +3831,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "y8xw35aSa3A",
-  "tag": "#WBSL037",
-  "titulo": "Salmo 117 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "wlxFOZ5Dc7Q",
+  "tag": "#WBSL038",
+  "titulo": "Salmo 116 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.5,
-  "inicio": "2026-11-09 15:42:23",
+  "size_mb": 21.9,
+  "inicio": "2026-11-09 15:42:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
