@@ -18,7 +18,7 @@ atualizado: 2026-11-09
 | 7 | [Provérbios 1:8-33 · A sabedoria convida à salvação · Comentário Bíblico Expositivo de W. W. Wiersbe](007-proverbios-1-8-33-a-sabedoria-convida-a-salvacao-comentario-biblico-ex.md) | 10:10 | 1.193 | Legenda automática do YouTube (pt-orig) |
 | 8 | [Provérbios 8:1-36 · A sabedoria convida à verdadeira riqueza · Comentário Bíblico Warren W. Wiersbe](008-proverbios-8-1-36-a-sabedoria-convida-a-verdadeira-riqueza-comentario-.md) | 10:35 | 1.252 | Legenda automática do YouTube (pt-orig) |
 | 9 | [Provérbios 9:1-18 · A sabedoria convida a viver · Comentário Bíblico Expositivo de Warren W. Wiersbe](009-proverbios-9-1-18-a-sabedoria-convida-a-viver-comentario-biblico-expos.md) | 09:28 | 1.108 | Legenda automática do YouTube (pt-orig) |
-| 10 | Provérbios 2 - 4 · O caminho da sabedoria e da vida · Comentário Bíblico Expositivo W. W. Wiersbe | 03:10 | na fila | |
+| 10 | [Provérbios 2 - 4 · O caminho da sabedoria e da vida · Comentário Bíblico Expositivo W. W. Wiersbe](010-proverbios-2-4-o-caminho-da-sabedoria-e-da-vida-comentario-biblico-exp.md) | 03:10 | 359 | Legenda automática do YouTube (pt-orig) |
 | 11 | Provérbios 2 · A sabedoria guarda nosso caminho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:08 | na fila | |
 | 12 | Provérbios 3 · A sabedoria dirige o nosso caminho · Comentário Bíblico Expositivo Warren W. Wiersbe | 11:53 | na fila | |
 | 13 | Provérbios 4 · A sabedoria aperfeiçoa nosso caminho · Comentário Bíblico Expositivo W. W. Wiersbe | 16:19 | na fila | |
