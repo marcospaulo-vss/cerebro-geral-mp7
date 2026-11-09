@@ -66,6 +66,6 @@ atualizado: 2026-11-09
 | 55 | [Provérbios · Esse é o nosso Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe](055-proverbios-esse-e-o-nosso-deus-comentario-biblico-expositivo-de-warren.md) | 03:02 | 305 | Legenda automática do YouTube (pt-orig) |
 | 56 | [Provérbios · 1. Um Deus Santo · Comentário Bíblico Expositivo de Warren W. Wiersbe](056-proverbios-1-um-deus-santo-comentario-biblico-expositivo-de-warren-w-w.md) | 04:13 | 444 | Legenda automática do YouTube (pt-orig) |
 | 57 | [Provérbios · 2. Um Deus Soberano · Comentário Bíblico Expositivo de Warren W. Wiersbe](057-proverbios-2-um-deus-soberano-comentario-biblico-expositivo-de-warren-.md) | 08:33 | 842 | Legenda automática do YouTube (pt-orig) |
-| 58 | Provérbios · 3. Um Deus Compassivo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:19 | na fila | |
+| 58 | [Provérbios · 3. Um Deus Compassivo · Comentário Bíblico Expositivo de Warren W. Wiersbe](058-proverbios-3-um-deus-compassivo-comentario-biblico-expositivo-de-warre.md) | 09:19 | 905 | Legenda automática do YouTube (pt-orig) |
 | 59 | Provérbios · 4. Um Deus Sábio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:50 | na fila | |
 | 60 | Provérbios · 4. Aplicação · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:13 | na fila | |
