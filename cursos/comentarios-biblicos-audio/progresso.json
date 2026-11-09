@@ -431,7 +431,8 @@
   "vfho88VTqng",
   "UN6q5dkug6U",
   "gGlGQfgG0Ok",
-  "R9mE6_MhwoQ"
+  "R9mE6_MhwoQ",
+  "QurDlrbejq8"
  ],
  "historico": [
   {
@@ -5151,6 +5152,17 @@
    "palavras": 359,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/010-proverbios-2-4-o-caminho-da-sabedoria-e-da-vida-comentario-biblico-exp.md",
+   "commit": "6a1c0f59"
+  },
+  {
+   "id": "QurDlrbejq8",
+   "tag": "#WBPV011",
+   "titulo": "Provérbios 2 | A sabedoria guarda nosso caminho | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:32:05",
+   "segundos": 8.1,
+   "palavras": 1044,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/011-proverbios-2-a-sabedoria-guarda-nosso-caminho-comentario-biblico-expos.md",
    "commit": ""
   }
  ],
@@ -5308,13 +5320,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "R9mE6_MhwoQ",
-  "tag": "#WBPV010",
-  "titulo": "Provérbios 2 - 4 | O caminho da sabedoria e da vida | Comentário Bíblico Expositivo W. W. Wiersbe",
+  "msg_id": "QurDlrbejq8",
+  "tag": "#WBPV011",
+  "titulo": "Provérbios 2 | A sabedoria guarda nosso caminho | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.8,
-  "inicio": "2026-11-09 16:26:36",
+  "size_mb": 14.9,
+  "inicio": "2026-11-09 16:31:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
