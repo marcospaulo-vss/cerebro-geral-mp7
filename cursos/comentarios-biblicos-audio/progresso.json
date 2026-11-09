@@ -562,7 +562,8 @@
   "nJFdQRuK9K4",
   "6dv45VH4JzU",
   "Ncv11QijIiA",
-  "hNuROWGkSeo"
+  "hNuROWGkSeo",
+  "YpQEBrjRBXA"
  ],
  "historico": [
   {
@@ -6723,6 +6724,17 @@
    "palavras": 118,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/024-salmo-22-parte-2-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "8920365e"
+  },
+  {
+   "id": "YpQEBrjRBXA",
+   "tag": "#TDED025",
+   "titulo": "Salmo 23 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:22:55",
+   "segundos": 8.9,
+   "palavras": 5132,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/025-salmo-23-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -6881,13 +6893,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "hNuROWGkSeo",
-  "tag": "#TDED024",
-  "titulo": "Salmo 22 [Parte 2] | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "YpQEBrjRBXA",
+  "tag": "#TDED025",
+  "titulo": "Salmo 23 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 2.1,
-  "inicio": "2026-11-09 17:22:31",
+  "size_mb": 79.9,
+  "inicio": "2026-11-09 17:22:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
