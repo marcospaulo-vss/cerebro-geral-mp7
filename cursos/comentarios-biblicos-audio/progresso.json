@@ -444,7 +444,8 @@
   "vEfSkB-p8sA",
   "oKfs1DIB-Mg",
   "AL5btsBb4zw",
-  "V4kaKfoxSlI"
+  "V4kaKfoxSlI",
+  "EsjhsThP8wU"
  ],
  "historico": [
   {
@@ -5307,6 +5308,17 @@
    "palavras": 2946,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/023-proverbios-pessoas-sabias-e-pessoas-insensatas-3-os-nescios-comentario.md",
+   "commit": "283e129f"
+  },
+  {
+   "id": "EsjhsThP8wU",
+   "tag": "#WBPV024",
+   "titulo": "Provérbios | Notas de Rodapé | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:46:04",
+   "segundos": 18.9,
+   "palavras": 382,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/024-proverbios-notas-de-rodape-comentario-biblico-expositivo-de-warren-w-w.md",
    "commit": ""
   }
  ],
@@ -5464,13 +5476,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "V4kaKfoxSlI",
-  "tag": "#WBPV023",
-  "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 3. Os néscios | Comentário de Warren W. Wiersbe",
+  "msg_id": "EsjhsThP8wU",
+  "tag": "#WBPV024",
+  "titulo": "Provérbios | Notas de Rodapé | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 46.7,
-  "inicio": "2026-11-09 16:45:24",
+  "size_mb": 5.4,
+  "inicio": "2026-11-09 16:45:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
