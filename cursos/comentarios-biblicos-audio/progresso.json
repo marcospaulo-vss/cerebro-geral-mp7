@@ -518,7 +518,8 @@
   "hrOzsDb6kkA",
   "1z3u_k_ypsY",
   "GUciWbXYF1U",
-  "5AklLQBGxYE"
+  "5AklLQBGxYE",
+  "cISL79cRmYc"
  ],
  "historico": [
   {
@@ -6195,6 +6196,17 @@
    "palavras": 1321,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/037-eclesiastes-1-autoridade-comentario-biblico-expositivo-de-warren-w-wie.md",
+   "commit": "eaec8ee1"
+  },
+  {
+   "id": "cISL79cRmYc",
+   "tag": "#WBEC038",
+   "titulo": "Eclesiastes | 2. Injustiça | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:10:53",
+   "segundos": 8.4,
+   "palavras": 515,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/038-eclesiastes-2-injustica-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -6352,13 +6364,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "5AklLQBGxYE",
-  "tag": "#WBEC037",
-  "titulo": "Eclesiastes | 1. Autoridade | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "cISL79cRmYc",
+  "tag": "#WBEC038",
+  "titulo": "Eclesiastes | 2. Injustiça | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 19.3,
-  "inicio": "2026-11-09 17:10:27",
+  "size_mb": 7.5,
+  "inicio": "2026-11-09 17:10:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
