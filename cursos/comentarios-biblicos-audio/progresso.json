@@ -527,7 +527,8 @@
   "RtZGOR8yOn0",
   "cT0srmaXsQM",
   "DvXhu9MWNdE",
-  "FGrvnbYt6g0"
+  "FGrvnbYt6g0",
+  "8Sksd5qAZx8"
  ],
  "historico": [
   {
@@ -6303,6 +6304,17 @@
    "palavras": 1016,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/046-4-autoridades-estultas-comentario-biblico-expositivo-de-warren-w-wiers.md",
+   "commit": "ce43d4f6"
+  },
+  {
+   "id": "8Sksd5qAZx8",
+   "tag": "#WBEC047",
+   "titulo": "Eclesiastes | 12. A essência da vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:13:18",
+   "segundos": 8.4,
+   "palavras": 429,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/047-eclesiastes-12-a-essencia-da-vida-comentario-biblico-expositivo-de-war.md",
    "commit": ""
   }
  ],
@@ -6460,13 +6472,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "FGrvnbYt6g0",
-  "tag": "#WBEC046",
-  "titulo": "4. Autoridades estultas | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "8Sksd5qAZx8",
+  "tag": "#WBEC047",
+  "titulo": "Eclesiastes | 12. A essência da vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 15.4,
-  "inicio": "2026-11-09 17:12:53",
+  "size_mb": 7.0,
+  "inicio": "2026-11-09 17:13:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

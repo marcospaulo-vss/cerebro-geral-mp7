@@ -55,7 +55,7 @@ atualizado: 2026-11-09
 | 44 | [2. Trabalhadores estultos · Comentário Bíblico Expositivo de Warren W. Wiesbe](044-2-trabalhadores-estultos-comentario-biblico-expositivo-de-warren-w-wie.md) | 04:28 | 546 | Legenda automática do YouTube (pt-orig) |
 | 45 | [3. Faladores estultos · Comentário Bíblico Expositivo de Warren W. Wiersbe](045-3-faladores-estultos-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 06:13 | 673 | Legenda automática do YouTube (pt-orig) |
 | 46 | [4. Autoridades estultas · Comentário Bíblico Expositivo de Warren W. Wiersbe](046-4-autoridades-estultas-comentario-biblico-expositivo-de-warren-w-wiers.md) | 08:26 | 1.016 | Legenda automática do YouTube (pt-orig) |
-| 47 | Eclesiastes · 12. A essência da vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:49 | na fila | |
+| 47 | [Eclesiastes · 12. A essência da vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](047-eclesiastes-12-a-essencia-da-vida-comentario-biblico-expositivo-de-war.md) | 03:49 | 429 | Legenda automática do YouTube (pt-orig) |
 | 48 | 1. A vida é uma aventura: viva pela fé · Bíblia King James Atualizada (KJA) | 08:27 | na fila | |
 | 49 | 2. A vida é uma dádiva: desfrute-a · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:33 | na fila | |
 | 50 | 3. A vida é uma escola: aprenda suas lições · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:13 | na fila | |
