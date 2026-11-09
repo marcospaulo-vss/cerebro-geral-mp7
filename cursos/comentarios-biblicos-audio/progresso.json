@@ -339,7 +339,8 @@
   "wW0n7g8Tl7k",
   "c3WIndqxe9A",
   "_y9mLS9LmVU",
-  "qsnGNSTjvUc"
+  "qsnGNSTjvUc",
+  "eqPE8zlamks"
  ],
  "historico": [
   {
@@ -4047,6 +4048,17 @@
    "palavras": 1237,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/069-salmo-85-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "f48c855b"
+  },
+  {
+   "id": "eqPE8zlamks",
+   "tag": "#WBSL070",
+   "titulo": "Salmo 84 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:51:09",
+   "segundos": 8.7,
+   "palavras": 1210,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/070-salmo-84-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4203,13 +4215,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "qsnGNSTjvUc",
-  "tag": "#WBSL069",
-  "titulo": "Salmo 85 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "eqPE8zlamks",
+  "tag": "#WBSL070",
+  "titulo": "Salmo 84 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.3,
-  "inicio": "2026-11-09 15:50:44",
+  "size_mb": 18.8,
+  "inicio": "2026-11-09 15:51:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
