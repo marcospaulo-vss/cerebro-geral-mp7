@@ -436,7 +436,8 @@
   "3dDRVeb60RA",
   "K57NLh0Xp6c",
   "b2Q3fDNSsHY",
-  "SsReGQdblS0"
+  "SsReGQdblS0",
+  "tSLr1vYeZjw"
  ],
  "historico": [
   {
@@ -5211,6 +5212,17 @@
    "palavras": 1522,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/015-proverbios-5-mais-cedo-ou-mais-tarde-o-pecado-sexual-causa-decepcao-co.md",
+   "commit": "bb49c1ae"
+  },
+  {
+   "id": "tSLr1vYeZjw",
+   "tag": "#WBPV016",
+   "titulo": "Provérbios 6 | O pecado sexual possui efeito gradativamente destrutivo | Warren W. Wiersbe",
+   "fim": "2026-11-09 16:43:36",
+   "segundos": 9.2,
+   "palavras": 1337,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/016-proverbios-6-o-pecado-sexual-possui-efeito-gradativamente-destrutivo-w.md",
    "commit": ""
   }
  ],
@@ -5368,13 +5380,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "SsReGQdblS0",
-  "tag": "#WBPV015",
-  "titulo": "Provérbios 5 | Mais cedo ou mais tarde, o pecado sexual causa decepção | Comentário W. W. Wiersbe",
+  "msg_id": "tSLr1vYeZjw",
+  "tag": "#WBPV016",
+  "titulo": "Provérbios 6 | O pecado sexual possui efeito gradativamente destrutivo | Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.3,
-  "inicio": "2026-11-09 16:43:11",
+  "size_mb": 21.1,
+  "inicio": "2026-11-09 16:43:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

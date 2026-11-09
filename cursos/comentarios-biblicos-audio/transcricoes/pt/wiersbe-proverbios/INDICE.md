@@ -24,7 +24,7 @@ atualizado: 2026-11-09
 | 13 | [Provérbios 4 · A sabedoria aperfeiçoa nosso caminho · Comentário Bíblico Expositivo W. W. Wiersbe](013-proverbios-4-a-sabedoria-aperfeicoa-nosso-caminho-comentario-biblico-e.md) | 16:19 | 1.989 | Legenda automática do YouTube (pt-orig) |
 | 14 | [Provérbios 5 a 7 · O caminho da loucura e da morte · Comentário Bíblico Expositivo de W. W. Wiersbe](014-proverbios-5-a-7-o-caminho-da-loucura-e-da-morte-comentario-biblico-ex.md) | 03:56 | 458 | Legenda automática do YouTube (pt-orig) |
 | 15 | [Provérbios 5 · Mais cedo ou mais tarde. o pecado sexual causa decepção · Comentário W. W. Wiersbe](015-proverbios-5-mais-cedo-ou-mais-tarde-o-pecado-sexual-causa-decepcao-co.md) | 12:11 | 1.522 | Legenda automática do YouTube (pt-orig) |
-| 16 | Provérbios 6 · O pecado sexual possui efeito gradativamente destrutivo · Warren W. Wiersbe | 11:33 | na fila | |
+| 16 | [Provérbios 6 · O pecado sexual possui efeito gradativamente destrutivo · Warren W. Wiersbe](016-proverbios-6-o-pecado-sexual-possui-efeito-gradativamente-destrutivo-w.md) | 11:33 | 1.337 | Legenda automática do YouTube (pt-orig) |
 | 17 | Provérbios 7 · Por fim, o pecado sexual conduz à morte · Comentário de Warren W. Wiersbe | 16:04 | na fila | |
 | 18 | Provérbios · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:53 | na fila | |
 | 19 | Provérbios · Pessoas Sábias e Pessoas insensatas · 1. O Sábio · Comentário Bíblico Warren W. Wiersbe | 18:38 | na fila | |
