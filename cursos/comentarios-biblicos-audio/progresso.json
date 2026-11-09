@@ -511,7 +511,8 @@
   "wKCLok-hpuA",
   "HTVlvz7Loso",
   "fOhuRP7OwuI",
-  "o0PdMM_TUUA"
+  "o0PdMM_TUUA",
+  "_HRCQrGK-IU"
  ],
  "historico": [
   {
@@ -6111,6 +6112,17 @@
    "palavras": 740,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/030-eclesiastes-2-trabalho-sem-satisfacao-comentario-biblico-expositivo-de.md",
+   "commit": "7868fa84"
+  },
+  {
+   "id": "_HRCQrGK-IU",
+   "tag": "#WBEC031",
+   "titulo": "Eclesiastes | 3. Perguntas sem respostas | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:08:57",
+   "segundos": 8.8,
+   "palavras": 1471,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/031-eclesiastes-3-perguntas-sem-respostas-comentario-biblico-expositivo-de.md",
    "commit": ""
   }
  ],
@@ -6268,13 +6280,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "o0PdMM_TUUA",
-  "tag": "#WBEC030",
-  "titulo": "Eclesiastes | 2. Trabalho sem satisfação | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "_HRCQrGK-IU",
+  "tag": "#WBEC031",
+  "titulo": "Eclesiastes | 3. Perguntas sem respostas | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 10.8,
-  "inicio": "2026-11-09 17:08:31",
+  "size_mb": 20.3,
+  "inicio": "2026-11-09 17:08:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -39,7 +39,7 @@ atualizado: 2026-11-09
 | 28 | [Eclesiastes · A vida é uma rua sem saída? · Comentário Bíblico Expositivo de Warren W. Wiersbe](028-eclesiastes-a-vida-e-uma-rua-sem-saida-comentario-biblico-expositivo-d.md) | 03:10 | 346 | Legenda automática do YouTube (pt-orig) |
 | 29 | [Eclesiastes · 1. Riquezas sem prazer · Comentário Bíblico Expositivo de Warren W. Wiersbe](029-eclesiastes-1-riquezas-sem-prazer-comentario-biblico-expositivo-de-war.md) | 06:41 | 905 | Legenda automática do YouTube (pt-orig) |
 | 30 | [Eclesiastes · 2. Trabalho sem satisfação · Comentário Bíblico Expositivo de Warren W. Wiersbe](030-eclesiastes-2-trabalho-sem-satisfacao-comentario-biblico-expositivo-de.md) | 05:53 | 740 | Legenda automática do YouTube (pt-orig) |
-| 31 | Eclesiastes · 3. Perguntas sem respostas · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:04 | na fila | |
+| 31 | [Eclesiastes · 3. Perguntas sem respostas · Comentário Bíblico Expositivo de Warren W. Wiersbe](031-eclesiastes-3-perguntas-sem-respostas-comentario-biblico-expositivo-de.md) | 11:04 | 1.471 | Legenda automática do YouTube (pt-orig) |
 | 32 | Eclesiastes · Como melhorar de vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:34 | na fila | |
 | 33 | Eclesiastes · 1. A sabedoria pode melhorar a qualidade de vida · Comentário Warren W. Wiersbe | 12:11 | na fila | |
 | 34 | Eclesiastes · 2. sabedoria ajuda a ver a vida com clareza · Comentário Expositivo Warren W. Wiersbe | 09:21 | na fila | |
