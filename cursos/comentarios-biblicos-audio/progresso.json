@@ -358,7 +358,8 @@
   "ybOOX-jSHOk",
   "d8aFdRf0r6Y",
   "ytnqSOpmnzg",
-  "9Gmwi-MZQbg"
+  "9Gmwi-MZQbg",
+  "dr98NEzBWHU"
  ],
  "historico": [
   {
@@ -4275,6 +4276,17 @@
    "palavras": 1162,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/089-salmo-65-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "e7422a56"
+  },
+  {
+   "id": "dr98NEzBWHU",
+   "tag": "#WBSL090",
+   "titulo": "Salmo 64 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:01:13",
+   "segundos": 8.5,
+   "palavras": 973,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/090-salmo-64-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4432,13 +4444,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "9Gmwi-MZQbg",
-  "tag": "#WBSL089",
-  "titulo": "Salmo 65 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "dr98NEzBWHU",
+  "tag": "#WBSL090",
+  "titulo": "Salmo 64 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.0,
-  "inicio": "2026-11-09 16:00:50",
+  "size_mb": 16.8,
+  "inicio": "2026-11-09 16:01:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
