@@ -694,7 +694,8 @@
   "YhnyjzbiYdk",
   "eHDLE53R2AU",
   "dMpFyrs5oIk",
-  "Z9qA287s5ak"
+  "Z9qA287s5ak",
+  "PaqeztKuBn8"
  ],
  "historico": [
   {
@@ -8307,6 +8308,17 @@
    "palavras": 1075,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/156-salmo-150-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "2adc1581"
+  },
+  {
+   "id": "PaqeztKuBn8",
+   "tag": "#TDED157",
+   "titulo": "Índice | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 18:18:04",
+   "segundos": 9.0,
+   "palavras": 4626,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/157-indice-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -8465,13 +8477,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "Z9qA287s5ak",
-  "tag": "#TDED156",
-  "titulo": "Salmo 150 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "PaqeztKuBn8",
+  "tag": "#TDED157",
+  "titulo": "Índice | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 19.4,
-  "inicio": "2026-11-09 18:17:40",
+  "size_mb": 123.6,
+  "inicio": "2026-11-09 18:17:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
