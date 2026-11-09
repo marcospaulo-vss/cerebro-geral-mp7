@@ -5,6 +5,10 @@ const fs = require('fs'), path = require('path'), { execFileSync } = require('ch
 const saida = process.argv[2];
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const pess = path.resolve(__dirname, '../../../referencias/marca-pb/especialistas-recorte-hq.png');
+const RP = path.resolve(__dirname, '../../../referencias/fotos/recortes-pb');
+// Modo pessoas do dia (09/11): só quem participa da noite, rodízio por arte. h = altura da foto no quadro; y = deslocamento; c = recorte do topo (fração) para igualar o enquadramento.
+const GENTE = { deyse: { f: 'deyse_engel.png', h: 470, y: 60 }, anthony: { f: 'anthony_sodre.png', h: 470, y: 60 }, juliano: { f: 'juliano_santos.png', h: 600, y: 48 } };
+const DIA = process.argv[3] ? process.argv[3].split(',') : null;
 const logo = path.resolve(__dirname, '../../copy/api/imagens/pb_cont_1_ig.jpg');
 const css = `*{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden;font-family:Archivo,sans-serif;position:relative;color:#fff;background:#141414}
@@ -27,10 +31,15 @@ const head = `<!doctype html><html><head><meta charset="utf-8"><link href="https
 const P = { loira: .145, careca: .317, centro: .5, jovem: .69, barba: .86 };
 const quem = (nomes, z) => { const f = nomes.reduce((a, n) => a + P[n], 0) / nomes.length; return { f, z }; };
 let ROD = { f: .5, z: 1 };
-const topo = (t = 140, h = 520, g = -40) => { const { f, z } = ROD, w = 1080 * z, x = Math.round(540 - f * w), y = z > 1 ? 14 : 0;
+const topoDia = (t, h, g) => { const n = ROD.gente.length, larg = n == 3 ? 360 : 460, x0 = (1080 - larg * n) / 2;
+  return `<div class="abs glow" style="left:140px;top:${g}px;width:800px;height:800px"></div>
+<div class="abs" style="left:0;top:${t}px;width:1080px;height:${h}px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 97%)">${ROD.gente.map((p, i) => { const q = GENTE[p], cx = x0 + larg * i + larg / 2, ww = n == 3 ? q.h * 0.95 : q.h * 1.1;
+    return `<div class="abs" style="left:${cx - ww / 2}px;top:${q.y + (n == 3 ? 30 : 0)}px;width:${ww}px;height:${q.h}px;background:url(${q.f}) center top/contain no-repeat;filter:contrast(1.05) saturate(.92);-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 99%);z-index:${i == 1 ? 3 : 2}"></div>`; }).join('')}</div><div class="abs logo" style="left:330px;top:24px"></div>`; };
+const topo = (t = 140, h = 520, g = -40) => { if (ROD.gente) return topoDia(t, h, g); const { f, z } = ROD, w = 1080 * z, x = Math.round(540 - f * w), y = z > 1 ? 14 : 0;
   const lado = z > 1 ? ',linear-gradient(to right,transparent 4%,#000 24%,#000 76%,transparent 96%)' : ',linear-gradient(to right,#000 86%,transparent 93%)';
   return `<div class="abs glow" style="left:140px;top:${g}px;width:800px;height:800px"></div>
 <div class="abs" style="left:0;top:${t}px;width:1080px;height:${h}px;background:url(pess.png) ${x}px ${y}px/${w}px auto no-repeat;-webkit-mask-image:linear-gradient(to bottom,#000 ${z > 1 ? 70 : 52}%,transparent ${z > 1 ? 96 : 82}%)${lado};-webkit-mask-composite:source-in"></div><div class="abs logo" style="left:330px;top:24px"></div>`; };
+const DIA_ROD = { hoje: ['deyse', 'anthony', 'juliano'], video: ['deyse', 'juliano'], '1hora': ['anthony', 'deyse'], aovivo: ['juliano', 'deyse', 'anthony'], tempo: ['juliano', 'anthony'], amanha: ['anthony', 'deyse', 'juliano'] };
 const RODIZIO = { hoje: quem(['loira', 'careca'], 1.85), video: quem(['centro', 'jovem'], 1.85), '1hora': quem(['jovem', 'barba'], 1.85), aovivo: quem(['careca', 'centro', 'jovem'], 1.45), tempo: quem(['careca', 'centro'], 1.85), amanha: quem(['loira', 'careca', 'centro', 'jovem', 'barba'], 1) };
 const btn = (txt, top = 1250) => `<div class="abs c" style="top:${top}px"><span class="btn">${txt}</span></div>`;
 const tema1 = 'Será que a sua família precisa de <span class="o">estruturação patrimonial</span>?';
@@ -81,9 +90,10 @@ ${btn('ENTRE AGORA AO VIVO')}</body></html>`,
 <div class="abs c" style="top:1135px;font-weight:600;font-size:27px;color:#bbb">E, ao vivo, você descobre <b style="color:#fff">o número da sua família</b> na nossa calculadora.</div>
 ${btn('ATIVE O LEMBRETE DE AMANHÃ')}</body></html>`};
 fs.mkdirSync(saida, { recursive: true }); fs.copyFileSync(pess, path.join(saida, 'pess.png')); fs.copyFileSync(logo, path.join(saida, 'logo.jpg'));
+for (const q of Object.values(GENTE)) fs.copyFileSync(path.join(RP, q.f), path.join(saida, q.f));
 for (const k of Object.keys(A)) {
-  ROD = RODIZIO[k] || { f: .5, z: 1 }; const html = A[k]();
-  const id = `pb_cpl1_grupo_${k}_r`, f = path.join(saida, id + '.html'); fs.writeFileSync(f, html);
+  ROD = DIA ? { gente: DIA_ROD[k] } : (RODIZIO[k] || { f: .5, z: 1 }); const html = A[k]();
+  const id = `pb_cpl1_grupo_${k}_${DIA ? 'd1' : 'r'}`, f = path.join(saida, id + '.html'); fs.writeFileSync(f, html);
   const o2 = path.join(saida, id + '@2x.png'), out = path.join(saida, id + '.jpg');
   execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350', '--force-device-scale-factor=2', '--virtual-time-budget=12000', '--screenshot=' + o2, 'file://' + f], { stdio: 'ignore' });
   execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '93', '-z', '1350', '1080', o2, '--out', out], { stdio: 'ignore' });
