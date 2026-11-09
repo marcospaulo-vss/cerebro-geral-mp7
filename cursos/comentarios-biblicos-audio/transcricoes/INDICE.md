@@ -19,7 +19,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Wiersbe · Comentário Expositivo de Eclesiastes](pt/wiersbe-eclesiastes/INDICE.md) | pt | Estevão Daniel | 51 / 51 | 5.6 | 39.801 |
 | [Wiersbe · Comentário Expositivo de Lamentações](pt/wiersbe-lamentacoes/INDICE.md) | pt | Estevão Daniel | 6 / 7 | 1.8 | 10.730 |
 | [Spurgeon · O Tesouro de Davi (Salmos)](pt/spurgeon-tesouro-de-davi/INDICE.md) | pt | Estevão Daniel | 157 / 157 | 63.9 | 425.420 |
-| [Spurgeon · Os Tesouros de Davi (outra leitura)](pt/spurgeon-tesouro-de-davi-mc/INDICE.md) | pt | Pr. Moisés Câmara | 4 / 15 | 5.6 | 9.946 |
+| [Spurgeon · Os Tesouros de Davi (outra leitura)](pt/spurgeon-tesouro-de-davi-mc/INDICE.md) | pt | Pr. Moisés Câmara | 5 / 15 | 5.6 | 13.260 |
 | Lloyd-Jones · Romanos (sermões) | pt | Pr. Moisés Câmara | 0 / 165 | 109.8 | 0 |
 | Lloyd-Jones · Pregação e Pregadores | pt | Pr. Moisés Câmara | 0 / 15 | 12.8 | 0 |
 | Hernandes Dias Lopes · Comentários Expositivos Hagnos | pt | Maria Alice Stoppa Audiobook | 0 / 28 | 13.0 | 0 |
