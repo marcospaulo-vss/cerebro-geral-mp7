@@ -400,7 +400,8 @@
   "8jyW2cvHi8c",
   "QRPLjEidzzE",
   "oBAIMtgqVBQ",
-  "defWcxIzIC4"
+  "defWcxIzIC4",
+  "RyYaZ7xX0x0"
  ],
  "historico": [
   {
@@ -4779,6 +4780,17 @@
    "palavras": 1994,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/131-salmo-22-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "7c719548"
+  },
+  {
+   "id": "RyYaZ7xX0x0",
+   "tag": "#WBSL132",
+   "titulo": "Salmo 21 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:17:12",
+   "segundos": 8.2,
+   "palavras": 803,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/132-salmo-21-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4936,13 +4948,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "defWcxIzIC4",
-  "tag": "#WBSL131",
-  "titulo": "Salmo 22 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "RyYaZ7xX0x0",
+  "tag": "#WBSL132",
+  "titulo": "Salmo 21 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 30.8,
-  "inicio": "2026-11-09 16:16:48",
+  "size_mb": 12.8,
+  "inicio": "2026-11-09 16:17:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
