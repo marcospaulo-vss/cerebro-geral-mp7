@@ -58,7 +58,7 @@ atualizado: 2026-11-09
 | 47 | [Provérbios · 5. Planos · Comentário Bíblico Expositivo de Warren W. Wiersbe](047-proverbios-5-planos-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 05:21 | 590 | Legenda automática do YouTube (pt-orig) |
 | 48 | [Provérbios · 6. Obediência · Comentário Bíblico Expositivo de Warren W. Wiersbe](048-proverbios-6-obediencia-comentario-biblico-expositivo-de-warren-w-wier.md) | 04:49 | 455 | Legenda automática do YouTube (pt-orig) |
 | 49 | [Provérbios · Pecados que estão na moda (Embriaguez. desrespeito. ilusão. ganância.orgulho) · Wiersbe](049-proverbios-pecados-que-estao-na-moda-embriaguez-desrespeito-ilusao-gan.md) | 01:39 | 156 | Legenda automática do YouTube (pt-orig) |
-| 50 | Provérbios · 1. Embriaguez · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:59 | na fila | |
+| 50 | [Provérbios · 1. Embriaguez · Comentário Bíblico Expositivo de Warren W. Wiersbe](050-proverbios-1-embriaguez-comentario-biblico-expositivo-de-warren-w-wier.md) | 12:59 | 1.585 | Legenda automática do YouTube (pt-orig) |
 | 51 | Provérbios · 2. Desrespeito · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:50 | na fila | |
 | 52 | Provérbios · 3. Ilusão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:03 | na fila | |
 | 53 | Provérbios · 4. Ganância · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:36 | na fila | |
