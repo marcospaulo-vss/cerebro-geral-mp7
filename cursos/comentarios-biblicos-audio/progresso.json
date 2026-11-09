@@ -469,7 +469,8 @@
   "AznFEfz9ya0",
   "Ps_F5IbA00U",
   "tIF0XdgGj0I",
-  "LGFCAjQIOx8"
+  "LGFCAjQIOx8",
+  "-N7xSM5Ww8c"
  ],
  "historico": [
   {
@@ -5607,6 +5608,17 @@
    "palavras": 455,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/048-proverbios-6-obediencia-comentario-biblico-expositivo-de-warren-w-wier.md",
+   "commit": "f3bbbe78"
+  },
+  {
+   "id": "-N7xSM5Ww8c",
+   "tag": "#WBPV049",
+   "titulo": "Provérbios | Pecados que estão na moda (Embriaguez, desrespeito, ilusão, ganância,orgulho) | Wiersbe",
+   "fim": "2026-11-09 16:54:45",
+   "segundos": 12.7,
+   "palavras": 156,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/049-proverbios-pecados-que-estao-na-moda-embriaguez-desrespeito-ilusao-gan.md",
    "commit": ""
   }
  ],
@@ -5764,13 +5776,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "LGFCAjQIOx8",
-  "tag": "#WBPV048",
-  "titulo": "Provérbios | 6. Obediência | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "-N7xSM5Ww8c",
+  "tag": "#WBPV049",
+  "titulo": "Provérbios | Pecados que estão na moda (Embriaguez, desrespeito, ilusão, ganância,orgulho) | Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.8,
-  "inicio": "2026-11-09 16:54:13",
+  "size_mb": 3.0,
+  "inicio": "2026-11-09 16:54:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
