@@ -393,7 +393,8 @@
   "_i4j2ze6WcM",
   "Y-vU3iZFBXo",
   "X4ma0gYShmo",
-  "F_HbafEkk00"
+  "F_HbafEkk00",
+  "EW-yOr-yy8s"
  ],
  "historico": [
   {
@@ -4695,6 +4696,17 @@
    "palavras": 1081,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/124-salmo-29-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "ab522cbf"
+  },
+  {
+   "id": "EW-yOr-yy8s",
+   "tag": "#WBSL125",
+   "titulo": "Salmo 28 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:15:24",
+   "segundos": 8.3,
+   "palavras": 945,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/125-salmo-28-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4852,13 +4864,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "F_HbafEkk00",
-  "tag": "#WBSL124",
-  "titulo": "Salmo 29 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "EW-yOr-yy8s",
+  "tag": "#WBSL125",
+  "titulo": "Salmo 28 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 15.1,
-  "inicio": "2026-11-09 16:14:59",
+  "size_mb": 14.4,
+  "inicio": "2026-11-09 16:15:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
