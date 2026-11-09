@@ -58,7 +58,7 @@ atualizado: 2026-11-09
 | 47 | [Salmo 107 - Comentário Bíblico Expositivo de Warren W. Wiersbe](047-salmo-107-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 12:20 | 1.275 | Legenda automática do YouTube (pt-orig) |
 | 48 | [Salmo 106 - Comentário Bíblico Expositivo de Warren W. Wiersbe](048-salmo-106-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 26:10 | 2.779 | Legenda automática do YouTube (pt-orig) |
 | 49 | [Salmo 105 - Comentário Bíblico Expositivo de Warren W. Wiersbe](049-salmo-105-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 16:41 | 1.876 | Legenda automática do YouTube (pt-orig) |
-| 50 | Salmo 104 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:32 | na fila | |
+| 50 | [Salmo 104 - Comentário Bíblico Expositivo de Warren W. Wiersbe](050-salmo-104-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 15:32 | 1.669 | Legenda automática do YouTube (pt-orig) |
 | 51 | Salmo 103 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:55 | na fila | |
 | 52 | Salmo 101 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:10 | na fila | |
 | 53 | Salmo 102 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:15 | na fila | |
