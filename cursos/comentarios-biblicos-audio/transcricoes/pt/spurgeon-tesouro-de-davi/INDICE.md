@@ -42,7 +42,7 @@ atualizado: 2026-11-09
 | 31 | [Salmo 29 - O tesouro de Davi · Charles H. Spurgeon](031-salmo-29-o-tesouro-de-davi-charles-h-spurgeon.md) | 14:53 | 1.656 | Legenda automática do YouTube (pt-orig) |
 | 32 | [Salmo 30 · O tesouro de Davi · Charles H. Spurgeon](032-salmo-30-o-tesouro-de-davi-charles-h-spurgeon.md) | 21:24 | 2.514 | Legenda automática do YouTube (pt-orig) |
 | 33 | [Salmo 31 · O tesouro de Davi · Charles H. Spurgeon](033-salmo-31-o-tesouro-de-davi-charles-h-spurgeon.md) | 37:16 | 4.394 | Legenda automática do YouTube (pt-orig) |
-| 34 | Salmo 32 · O tesouro de Davi · Charles H. Spurgeon | 35:21 | na fila | |
+| 34 | [Salmo 32 · O tesouro de Davi · Charles H. Spurgeon](034-salmo-32-o-tesouro-de-davi-charles-h-spurgeon.md) | 35:21 | 3.944 | Legenda automática do YouTube (pt-orig) |
 | 35 | Salmo 33 · O tesouro de Davi · Charles H. Spurgeon | 25:13 | na fila | |
 | 36 | Salmo 34 · O tesouro de Davi · Charles H. Spurgeon | 24:15 | na fila | |
 | 37 | Salmo 35 · O tesouro de Davi · Charles H. Spurgeon | 29:27 | na fila | |
