@@ -47,7 +47,7 @@ atualizado: 2026-11-09
 | 36 | [Provérbios · 3. As palavras podem ser usadas para fazer o mal · Comentário Bíblico Warren W. Wiersbe](036-proverbios-3-as-palavras-podem-ser-usadas-para-fazer-o-mal-comentario-.md) | 14:22 | 1.608 | Legenda automática do YouTube (pt-orig) |
 | 37 | [Provérbios · 4. Somente Deus pode nos ajudar a usar as palavras para fazer o bem · Warren W. Wiersbe](037-proverbios-4-somente-deus-pode-nos-ajudar-a-usar-as-palavras-para-faze.md) | 08:30 | 1.002 | Legenda automática do YouTube (pt-orig) |
 | 38 | [Provérbios · Abram Alas para os Justos · Comentário Bíblico Expositivo de Warren W. Wiersbe](038-proverbios-abram-alas-para-os-justos-comentario-biblico-expositivo-de-.md) | 01:53 | 244 | Legenda automática do YouTube (pt-orig) |
-| 39 | Provérbios · 1. O Deus da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:43 | na fila | |
+| 39 | [Provérbios · 1. O Deus da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](039-proverbios-1-o-deus-da-justica-comentario-biblico-expositivo-de-warren.md) | 10:43 | 1.355 | Legenda automática do YouTube (pt-orig) |
 | 40 | Provérbios · 2. O caminho da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:09 | na fila | |
 | 41 | Provérbios · 3. A influência da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:59 | na fila | |
 | 42 | Provérbios · Desfrutando a Orientação de Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:55 | na fila | |
