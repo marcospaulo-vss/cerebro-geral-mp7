@@ -356,7 +356,8 @@
   "getD1GnA6y8",
   "dTtUpYLkBpg",
   "ybOOX-jSHOk",
-  "d8aFdRf0r6Y"
+  "d8aFdRf0r6Y",
+  "ytnqSOpmnzg"
  ],
  "historico": [
   {
@@ -4251,6 +4252,17 @@
    "palavras": 955,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/087-salmo-67-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "44c7ce6e"
+  },
+  {
+   "id": "ytnqSOpmnzg",
+   "tag": "#WBSL088",
+   "titulo": "Salmo 66 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:00:43",
+   "segundos": 8.1,
+   "palavras": 1038,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/088-salmo-66-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4408,13 +4420,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "d8aFdRf0r6Y",
-  "tag": "#WBSL087",
-  "titulo": "Salmo 67 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "ytnqSOpmnzg",
+  "tag": "#WBSL088",
+  "titulo": "Salmo 66 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 15.8,
-  "inicio": "2026-11-09 16:00:19",
+  "size_mb": 18.7,
+  "inicio": "2026-11-09 16:00:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
