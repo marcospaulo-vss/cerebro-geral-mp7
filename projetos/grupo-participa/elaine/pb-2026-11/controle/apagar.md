@@ -54,3 +54,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 
 **06/11, 11h25:** docs antigos de CT-F3-VIP e CT-F3-GERAL, anteriores à versão pendente, a mover para APAGAR; ids 1QiGYymiuUOdcipRkneNf5Eqjulm6OxDUr9R1mdYq2P8 e 1oiTf75MhlOlzBOxuN3KRYY2oRWcM6qbDIH9qrheV9L8.
 - 09/11: 6 artes pb_cpl1_grupo_*_d1 (Drive) movidas para APAGAR, substituídas pelas _d1b com o trio em todas.
+- 09/11 14h20: 6 artes pb_cpl1_grupo_*_d1b (Drive) movidas para APAGAR, substituídas pelas _v3.
