@@ -26,7 +26,7 @@ atualizado: 2026-11-09
 | 15 | [Provérbios 5 · Mais cedo ou mais tarde. o pecado sexual causa decepção · Comentário W. W. Wiersbe](015-proverbios-5-mais-cedo-ou-mais-tarde-o-pecado-sexual-causa-decepcao-co.md) | 12:11 | 1.522 | Legenda automática do YouTube (pt-orig) |
 | 16 | [Provérbios 6 · O pecado sexual possui efeito gradativamente destrutivo · Warren W. Wiersbe](016-proverbios-6-o-pecado-sexual-possui-efeito-gradativamente-destrutivo-w.md) | 11:33 | 1.337 | Legenda automática do YouTube (pt-orig) |
 | 17 | [Provérbios 7 · Por fim. o pecado sexual conduz à morte · Comentário de Warren W. Wiersbe](017-proverbios-7-por-fim-o-pecado-sexual-conduz-a-morte-comentario-de-warr.md) | 16:04 | 1.699 | Legenda automática do YouTube (pt-orig) |
-| 18 | Provérbios · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:53 | na fila | |
+| 18 | [Provérbios · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe](018-proverbios-interludio-comentario-biblico-expositivo-de-warren-w-wiersb.md) | 01:53 | 231 | Legenda automática do YouTube (pt-orig) |
 | 19 | Provérbios · Pessoas Sábias e Pessoas insensatas · 1. O Sábio · Comentário Bíblico Warren W. Wiersbe | 18:38 | na fila | |
 | 20 | Provérbios · Pessoas Sábias e Pessoas insensatas · 2. Os perversos · Comentário de Warren W. Wiersbe | 13:46 | na fila | |
 | 21 | Provérbios · Pessoas Sábias e Pessoas insensatas · 1. Os simples · Comentário de Warren W. Wiersbe | 05:45 | na fila | |

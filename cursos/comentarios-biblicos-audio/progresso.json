@@ -438,7 +438,8 @@
   "b2Q3fDNSsHY",
   "SsReGQdblS0",
   "tSLr1vYeZjw",
-  "-oWceKgxmwg"
+  "-oWceKgxmwg",
+  "tNC2tIqLPhM"
  ],
  "historico": [
   {
@@ -5235,6 +5236,17 @@
    "palavras": 1699,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/017-proverbios-7-por-fim-o-pecado-sexual-conduz-a-morte-comentario-de-warr.md",
+   "commit": "613c0804"
+  },
+  {
+   "id": "tNC2tIqLPhM",
+   "tag": "#WBPV018",
+   "titulo": "Provérbios | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:44:07",
+   "segundos": 9.0,
+   "palavras": 231,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/018-proverbios-interludio-comentario-biblico-expositivo-de-warren-w-wiersb.md",
    "commit": ""
   }
  ],
@@ -5392,13 +5404,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "-oWceKgxmwg",
-  "tag": "#WBPV017",
-  "titulo": "Provérbios 7 | Por fim, o pecado sexual conduz à morte | Comentário de Warren W. Wiersbe",
+  "msg_id": "tNC2tIqLPhM",
+  "tag": "#WBPV018",
+  "titulo": "Provérbios | Interlúdio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 29.4,
-  "inicio": "2026-11-09 16:43:43",
+  "size_mb": 3.4,
+  "inicio": "2026-11-09 16:43:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
