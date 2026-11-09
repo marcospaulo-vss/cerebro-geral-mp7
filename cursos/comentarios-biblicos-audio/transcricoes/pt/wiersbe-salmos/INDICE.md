@@ -76,7 +76,7 @@ atualizado: 2026-11-09
 | 65 | [Salmo 89 - Comentário Bíblico Expositivo de Warren W. Wiersbe](065-salmo-89-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 20:55 | 2.159 | Legenda automática do YouTube (pt-orig) |
 | 66 | [Salmo 88 - Comentário Bíblico Expositivo de Warren W. Wiersbe](066-salmo-88-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 12:13 | 1.369 | Legenda automática do YouTube (pt-orig) |
 | 67 | [Salmo 87 - Comentário Bíblico Expositivo de Warren W. Wiersbe](067-salmo-87-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 11:45 | 1.307 | Legenda automática do YouTube (pt-orig) |
-| 68 | Salmo 86 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:15 | na fila | |
+| 68 | [Salmo 86 - Comentário Bíblico Expositivo de Warren W. Wiersbe](068-salmo-86-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 12:15 | 1.240 | Legenda automática do YouTube (pt-orig) |
 | 69 | Salmo 85 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:05 | na fila | |
 | 70 | Salmo 84 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:15 | na fila | |
 | 71 | Salmo 83 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:57 | na fila | |
