@@ -10,7 +10,7 @@ atualizado: 2026-11-09
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [Provérbios · INTRODUÇÃO · Qual é o tema central do livro de Provérbios? · Warren W. Wiersbe](001-proverbios-introducao-qual-e-o-tema-central-do-livro-de-proverbios-war.md) | 08:32 | 1.095 | Legenda automática do YouTube (pt-orig) |
-| 2 | Provérbios · INTRODUÇÃO · Quem escreveu esse livro e como ele foi escrito? · W. W. Wiersbe | 14:19 | na fila | |
+| 2 | [Provérbios · INTRODUÇÃO · Quem escreveu esse livro e como ele foi escrito? · W. W. Wiersbe](002-proverbios-introducao-quem-escreveu-esse-livro-e-como-ele-foi-escrito-.md) | 14:19 | 1.970 | Legenda automática do YouTube (pt-orig) |
 | 3 | Provérbios · Qual é o versículo-chave para desvendar a mensagem deste livro? · W. W. Wiersebe | 06:34 | na fila | |
 | 4 | Provérbios · O que este livro diz sobre Jesus Cristo? · Comentário Bíblico Expositivo W. W. Wiersbe | 02:04 | na fila | |
 | 5 | Provérbios · O que devo fazer para tirar o máximo de proveito deste livro? · Warren W. Wiersbe | 12:53 | na fila | |

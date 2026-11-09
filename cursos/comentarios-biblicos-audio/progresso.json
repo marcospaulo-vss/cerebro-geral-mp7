@@ -422,7 +422,8 @@
   "rQtSscvUjIM",
   "fWbofnJOupg",
   "tpE6ciFZ68U",
-  "81G7oN02GUc"
+  "81G7oN02GUc",
+  "6oZ4GisHVwo"
  ],
  "historico": [
   {
@@ -5043,6 +5044,17 @@
    "palavras": 1095,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/001-proverbios-introducao-qual-e-o-tema-central-do-livro-de-proverbios-war.md",
+   "commit": "c4b77a64"
+  },
+  {
+   "id": "6oZ4GisHVwo",
+   "tag": "#WBPV002",
+   "titulo": "Provérbios | INTRODUÇÃO | Quem escreveu esse livro e como ele foi escrito? | W. W. Wiersbe",
+   "fim": "2026-11-09 16:24:07",
+   "segundos": 47.5,
+   "palavras": 1970,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/002-proverbios-introducao-quem-escreveu-esse-livro-e-como-ele-foi-escrito-.md",
    "commit": ""
   }
  ],
@@ -5200,13 +5212,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "81G7oN02GUc",
-  "tag": "#WBPV001",
-  "titulo": "Provérbios | INTRODUÇÃO | Qual é o tema central do livro de Provérbios? | Warren W. Wiersbe",
+  "msg_id": "6oZ4GisHVwo",
+  "tag": "#WBPV002",
+  "titulo": "Provérbios | INTRODUÇÃO | Quem escreveu esse livro e como ele foi escrito? | W. W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 15.6,
-  "inicio": "2026-11-09 16:22:55",
+  "size_mb": 26.2,
+  "inicio": "2026-11-09 16:23:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
