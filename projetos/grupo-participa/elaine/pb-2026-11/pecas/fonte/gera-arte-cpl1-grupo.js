@@ -31,15 +31,21 @@ const head = `<!doctype html><html><head><meta charset="utf-8"><link href="https
 const P = { loira: .145, careca: .317, centro: .5, jovem: .69, barba: .86 };
 const quem = (nomes, z) => { const f = nomes.reduce((a, n) => a + P[n], 0) / nomes.length; return { f, z }; };
 let ROD = { f: .5, z: 1 };
-const topoDia = (t, h, g) => { const n = ROD.gente.length, larg = n == 3 ? 360 : 460, x0 = (1080 - larg * n) / 2;
-  return `<div class="abs glow" style="left:140px;top:${g}px;width:800px;height:800px"></div>
-<div class="abs" style="left:0;top:${t}px;width:1080px;height:${h}px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 97%)">${ROD.gente.map((p, i) => { const q = GENTE[p], cx = x0 + larg * i + larg / 2, ww = n == 3 ? q.h * 0.95 : q.h * 1.1;
-    return `<div class="abs" style="left:${cx - ww / 2}px;top:${q.y + (n == 3 ? 30 : 0)}px;width:${ww}px;height:${q.h}px;background:url(${q.f}) center top/contain no-repeat;filter:contrast(1.05) saturate(.92);-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 99%);z-index:${i == 1 ? 3 : 2}"></div>`; }).join('')}</div><div class="abs logo" style="left:330px;top:24px"></div>`; };
+// Composição por arte (09/11): sempre o trio da noite, cada arte num arranjo (destaque, escada, linha, bloco). x = centro, s = escala, dy = descida, z = camada.
+const topoDia = (t, h, g) => `<div class="abs glow" style="left:140px;top:${g}px;width:800px;height:800px"></div>
+<div class="abs" style="left:0;top:${t}px;width:1080px;height:${h}px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 97%)">${ROD.gente.map(({ p, x, s = 1, dy = 0, z = 2 }) => { const q = GENTE[p], hh = q.h * s, ww = hh * 0.95;
+    return `<div class="abs" style="left:${x - ww / 2}px;top:${q.y + dy}px;width:${ww}px;height:${hh}px;background:url(${q.f}) center top/contain no-repeat;filter:contrast(1.05) saturate(.92);-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 99%);z-index:${z}"></div>`; }).join('')}</div><div class="abs logo" style="left:330px;top:24px"></div>`;
 const topo = (t = 140, h = 520, g = -40) => { if (ROD.gente) return topoDia(t, h, g); const { f, z } = ROD, w = 1080 * z, x = Math.round(540 - f * w), y = z > 1 ? 14 : 0;
   const lado = z > 1 ? ',linear-gradient(to right,transparent 4%,#000 24%,#000 76%,transparent 96%)' : ',linear-gradient(to right,#000 86%,transparent 93%)';
   return `<div class="abs glow" style="left:140px;top:${g}px;width:800px;height:800px"></div>
 <div class="abs" style="left:0;top:${t}px;width:1080px;height:${h}px;background:url(pess.png) ${x}px ${y}px/${w}px auto no-repeat;-webkit-mask-image:linear-gradient(to bottom,#000 ${z > 1 ? 70 : 52}%,transparent ${z > 1 ? 96 : 82}%)${lado};-webkit-mask-composite:source-in"></div><div class="abs logo" style="left:330px;top:24px"></div>`; };
-const DIA_ROD = { hoje: ['deyse', 'anthony', 'juliano'], video: ['deyse', 'juliano'], '1hora': ['anthony', 'deyse'], aovivo: ['juliano', 'deyse', 'anthony'], tempo: ['juliano', 'anthony'], amanha: ['anthony', 'deyse', 'juliano'] };
+const DIA_ROD = {
+  hoje: [{ p: 'anthony', x: 250, s: .9, dy: 50 }, { p: 'juliano', x: 830, s: .9, dy: 50 }, { p: 'deyse', x: 540, s: 1.12, z: 3 }],
+  video: [{ p: 'anthony', x: 290, s: .92, dy: 40 }, { p: 'deyse', x: 790, s: .92, dy: 40 }, { p: 'juliano', x: 540, s: 1.12, z: 3 }],
+  '1hora': [{ p: 'juliano', x: 890, s: .82, dy: 85, z: 1 }, { p: 'deyse', x: 640, s: .95, dy: 45 }, { p: 'anthony', x: 340, s: 1.15, z: 3 }],
+  aovivo: [{ p: 'juliano', x: 220, dy: 30 }, { p: 'deyse', x: 540, dy: 30 }, { p: 'anthony', x: 860, dy: 30 }],
+  tempo: [{ p: 'deyse', x: 210, s: .82, dy: 85, z: 1 }, { p: 'anthony', x: 460, s: .95, dy: 45 }, { p: 'juliano', x: 760, s: 1.15, z: 3 }],
+  amanha: [{ p: 'deyse', x: 360, s: .98, dy: 35 }, { p: 'juliano', x: 720, s: .98, dy: 35 }, { p: 'anthony', x: 540, s: 1.08, z: 3 }] };
 const RODIZIO = { hoje: quem(['loira', 'careca'], 1.85), video: quem(['centro', 'jovem'], 1.85), '1hora': quem(['jovem', 'barba'], 1.85), aovivo: quem(['careca', 'centro', 'jovem'], 1.45), tempo: quem(['careca', 'centro'], 1.85), amanha: quem(['loira', 'careca', 'centro', 'jovem', 'barba'], 1) };
 const btn = (txt, top = 1250) => `<div class="abs c" style="top:${top}px"><span class="btn">${txt}</span></div>`;
 const tema1 = 'Será que a sua família precisa de <span class="o">estruturação patrimonial</span>?';
