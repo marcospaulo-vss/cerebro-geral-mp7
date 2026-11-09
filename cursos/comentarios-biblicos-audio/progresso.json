@@ -317,7 +317,8 @@
   "LCg6y2Qd0j8",
   "SCAuesDwzCc",
   "QNY0rrZwXlE",
-  "0d7VCi3kDNU"
+  "0d7VCi3kDNU",
+  "fM9HXvxD_uI"
  ],
  "historico": [
   {
@@ -3783,6 +3784,17 @@
    "palavras": 1275,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/047-salmo-107-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "3e0120ba"
+  },
+  {
+   "id": "fM9HXvxD_uI",
+   "tag": "#WBSL048",
+   "titulo": "Salmo 106 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:45:22",
+   "segundos": 8.3,
+   "palavras": 2779,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/048-salmo-106-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3939,13 +3951,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "0d7VCi3kDNU",
-  "tag": "#WBSL047",
-  "titulo": "Salmo 107 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "fM9HXvxD_uI",
+  "tag": "#WBSL048",
+  "titulo": "Salmo 106 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.6,
-  "inicio": "2026-11-09 15:44:59",
+  "size_mb": 47.9,
+  "inicio": "2026-11-09 15:45:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
