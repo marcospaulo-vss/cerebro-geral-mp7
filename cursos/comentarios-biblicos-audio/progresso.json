@@ -297,7 +297,8 @@
   "IIaG3nWcWjQ",
   "k-wnJ9CEK2E",
   "BlA3qNSYnfc",
-  "LaxP5Upr0pA"
+  "LaxP5Upr0pA",
+  "WyHMh0duvrQ"
  ],
  "historico": [
   {
@@ -3543,6 +3544,17 @@
    "palavras": 1079,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/027-salmo-123-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "81e5c9f3"
+  },
+  {
+   "id": "WyHMh0duvrQ",
+   "tag": "#WBSL028",
+   "titulo": "Salmo 122 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:40:07",
+   "segundos": 10.8,
+   "palavras": 1672,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/028-salmo-122-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3699,13 +3711,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "LaxP5Upr0pA",
-  "tag": "#WBSL027",
-  "titulo": "Salmo 123 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "WyHMh0duvrQ",
+  "tag": "#WBSL028",
+  "titulo": "Salmo 122 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.4,
-  "inicio": "2026-11-09 15:39:41",
+  "size_mb": 25.5,
+  "inicio": "2026-11-09 15:39:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
