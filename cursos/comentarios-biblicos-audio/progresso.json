@@ -368,7 +368,8 @@
   "UCo-os_YKLY",
   "tUbQQJ2_zqM",
   "ZgDVDipT-c4",
-  "tY214Ulyscc"
+  "tY214Ulyscc",
+  "DzYiRASYRpg"
  ],
  "historico": [
   {
@@ -4395,6 +4396,17 @@
    "palavras": 1487,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/099-salmo-55-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "e0aa07cf"
+  },
+  {
+   "id": "DzYiRASYRpg",
+   "tag": "#WBSL100",
+   "titulo": "Salmo 54 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:08:55",
+   "segundos": 8.5,
+   "palavras": 714,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/100-salmo-54-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4552,13 +4564,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "tY214Ulyscc",
-  "tag": "#WBSL099",
-  "titulo": "Salmo 55 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "DzYiRASYRpg",
+  "tag": "#WBSL100",
+  "titulo": "Salmo 54 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.6,
-  "inicio": "2026-11-09 16:08:30",
+  "size_mb": 11.0,
+  "inicio": "2026-11-09 16:08:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
