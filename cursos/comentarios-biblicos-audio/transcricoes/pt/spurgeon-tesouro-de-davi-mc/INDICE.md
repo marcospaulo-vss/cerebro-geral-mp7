@@ -18,7 +18,7 @@ atualizado: 2026-11-09
 | 7 | [Salmo 7 [Os Tesouros de Davi] - C. H. Spurgeon](007-salmo-7-os-tesouros-de-davi-c-h-spurgeon.md) | 26:48 | 3.590 | Legenda automática do YouTube (pt-orig) |
 | 8 | [Salmo 8 [Os Tesouros de Davi] - C. H. Spurgeon](008-salmo-8-os-tesouros-de-davi-c-h-spurgeon.md) | 22:49 | 2.981 | Legenda automática do YouTube (pt-orig) |
 | 9 | [Salmo 9 [Os Tesouros de Davi] - C. H. Spurgeon](009-salmo-9-os-tesouros-de-davi-c-h-spurgeon.md) | 31:46 | 4.165 | Legenda automática do YouTube (pt-orig) |
-| 10 | Salmo 10 [Os Tesouros de Davi] - C. H. Spurgeon | 29:55 | na fila | |
+| 10 | [Salmo 10 [Os Tesouros de Davi] - C. H. Spurgeon](010-salmo-10-os-tesouros-de-davi-c-h-spurgeon.md) | 29:55 | 3.728 | Legenda automática do YouTube (pt-orig) |
 | 11 | Salmo 11 [Os Tesouros de Davi] - C. H. Spurgeon | 16:57 | na fila | |
 | 12 | Salmo 12 [Os Tesouros de Davi] - C. H. Spurgeon | 20:00 | na fila | |
 | 13 | Salmo 13 [Os Tesouros de Davi] - C. H. Spurgeon | 16:58 | na fila | |
