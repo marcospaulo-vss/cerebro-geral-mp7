@@ -58,6 +58,24 @@ O que uma vida inteira construiu pode ir se perdendo em silêncio, sem que ningu
 
 👉 *Assista e ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl1-grupo-02
 
+## CPL1-GRUPO-02 · versão enviada · 15h13 · Vídeo da Deyse (conta conjunta)
+
+- Vídeo: `DEYSE ENGEL - FINAL.mp4` (2 min), reduzido para 720p, 18 MB, e enviado como vídeo com legenda
+- Link: https://o.patrimoniobrasil.com.br/cpl1-grupo-02
+- Conta: Elaine 2 (final 3994). GERAL às 15h13 e VIP (MQL) agendado para as 16h05
+
+*"Temos conta conjunta, então quem ficar está protegido."* 🚨
+
+A especialista Deyse Engel ouve essa frase quase todo dia no escritório. E ela não protege como o casal imagina.
+
+No dia em que um dos dois faltar, quem ficou só acessa a parte que comprovadamente é dele. A parte de quem partiu vai para o inventário, como qualquer outro bem: com imposto e com espera. Ter o nome dos dois na conta não muda isso.
+
+Assista ao vídeo 👆 São 2 minutos que muitos casais só entendem tarde demais.
+
+É sobre isso que a gente fala *hoje, às 19h30* (Brasília), no *Encontro 1* do Seminário Patrimônio Brasil, ao vivo e de graça no YouTube.
+
+👉 *Ative agora o lembrete:* https://o.patrimoniobrasil.com.br/cpl1-grupo-02
+
 ## CPL1-GRUPO-03 · 17h · Chame quem decide junto
 
 - Arte: sem arte
