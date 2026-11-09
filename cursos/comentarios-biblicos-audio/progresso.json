@@ -303,7 +303,8 @@
   "5ss3mGepi0w",
   "eR0cNBgG77A",
   "gTuVQbLDYEE",
-  "i0ADLiQiJX4"
+  "i0ADLiQiJX4",
+  "YgPFyx0MFJk"
  ],
  "historico": [
   {
@@ -3615,6 +3616,17 @@
    "palavras": 4044,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/033-salmo-119-parte-3-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "264227ac"
+  },
+  {
+   "id": "YgPFyx0MFJk",
+   "tag": "#WBSL034",
+   "titulo": "Salmo 119 [PARTE 2] - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:41:44",
+   "segundos": 8.7,
+   "palavras": 5144,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/034-salmo-119-parte-2-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3771,13 +3783,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "i0ADLiQiJX4",
-  "tag": "#WBSL033",
-  "titulo": "Salmo 119 [PARTE 3] - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "YgPFyx0MFJk",
+  "tag": "#WBSL034",
+  "titulo": "Salmo 119 [PARTE 2] - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 61.6,
-  "inicio": "2026-11-09 15:41:19",
+  "size_mb": 85.6,
+  "inicio": "2026-11-09 15:41:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
