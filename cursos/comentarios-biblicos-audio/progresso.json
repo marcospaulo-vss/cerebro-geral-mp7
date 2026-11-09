@@ -517,7 +517,8 @@
   "WkY8vxAM-GQ",
   "hrOzsDb6kkA",
   "1z3u_k_ypsY",
-  "GUciWbXYF1U"
+  "GUciWbXYF1U",
+  "5AklLQBGxYE"
  ],
  "historico": [
   {
@@ -6183,6 +6184,17 @@
    "palavras": 370,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/036-eclesiastes-e-quanto-aos-perversos-comentario-biblico-expositivo-de-wa.md",
+   "commit": "f635dad3"
+  },
+  {
+   "id": "5AklLQBGxYE",
+   "tag": "#WBEC037",
+   "titulo": "Eclesiastes | 1. Autoridade | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:10:38",
+   "segundos": 10.7,
+   "palavras": 1321,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/037-eclesiastes-1-autoridade-comentario-biblico-expositivo-de-warren-w-wie.md",
    "commit": ""
   }
  ],
@@ -6340,13 +6352,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "GUciWbXYF1U",
-  "tag": "#WBEC036",
-  "titulo": "Eclesiastes | E quanto aos perversos? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "5AklLQBGxYE",
+  "tag": "#WBEC037",
+  "titulo": "Eclesiastes | 1. Autoridade | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.7,
-  "inicio": "2026-11-09 17:10:11",
+  "size_mb": 19.3,
+  "inicio": "2026-11-09 17:10:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
