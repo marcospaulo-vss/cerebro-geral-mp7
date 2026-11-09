@@ -12,7 +12,7 @@ atualizado: 2026-11-09
 | 1 | [Introdução · Prólogo · Prefácio · Prefácio Condensado - O tesouro de Davi · Charles H. Spurgeon](001-introducao-prologo-prefacio-prefacio-condensado-o-tesouro-de-davi-char.md) | 17:53 | 1.854 | Legenda automática do YouTube (pt-orig) |
 | 2 | [Salmo 1 · O tesouro de Davi · Charles H. Spurgeon](002-salmo-1-o-tesouro-de-davi-charles-h-spurgeon.md) | 16:30 | 1.930 | Legenda automática do YouTube (pt-orig) |
 | 3 | [Salmo 2 · O tesouro de Davi · Charles H. Spurgeon](003-salmo-2-o-tesouro-de-davi-charles-h-spurgeon.md) | 21:01 | 2.277 | Legenda automática do YouTube (pt-orig) |
-| 4 | Salmo 3 · O tesouro de Davi · Charles H. Spurgeon | 16:19 | na fila | |
+| 4 | [Salmo 3 · O tesouro de Davi · Charles H. Spurgeon](004-salmo-3-o-tesouro-de-davi-charles-h-spurgeon.md) | 16:19 | 1.697 | Legenda automática do YouTube (pt-orig) |
 | 5 | Salmo 4 · O tesouro de Davi · Charles H. Spurgeon | 14:40 | na fila | |
 | 6 | Salmo 5 · O tesouro de Davi · Charles H. Spurgeon | 25:58 | na fila | |
 | 7 | Salmo 6 · O tesouro de Davi · Charles H. Spurgeon | 19:27 | na fila | |
