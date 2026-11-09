@@ -334,7 +334,8 @@
   "rPleiVF3RAc",
   "2Fsyw6AnjME",
   "PzcGFnxrEoA",
-  "DBvDskw6zhk"
+  "DBvDskw6zhk",
+  "pgf4kqpZnA4"
  ],
  "historico": [
   {
@@ -3987,6 +3988,17 @@
    "palavras": 2183,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/064-salmo-90-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "67293ed5"
+  },
+  {
+   "id": "pgf4kqpZnA4",
+   "tag": "#WBSL065",
+   "titulo": "Salmo 89 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:49:51",
+   "segundos": 8.4,
+   "palavras": 2159,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/065-salmo-89-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4143,13 +4155,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "DBvDskw6zhk",
-  "tag": "#WBSL064",
-  "titulo": "Salmo 90 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "pgf4kqpZnA4",
+  "tag": "#WBSL065",
+  "titulo": "Salmo 89 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 37.2,
-  "inicio": "2026-11-09 15:49:27",
+  "size_mb": 38.3,
+  "inicio": "2026-11-09 15:49:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
