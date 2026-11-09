@@ -373,7 +373,8 @@
   "i_awV8kBpUI",
   "PgMGITyxVAM",
   "azh072-5AUA",
-  "I7hU91iwnWg"
+  "I7hU91iwnWg",
+  "0GV298Yn7Gs"
  ],
  "historico": [
   {
@@ -4455,6 +4456,17 @@
    "palavras": 1350,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/104-salmo-50-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "0d5e8daa"
+  },
+  {
+   "id": "0GV298Yn7Gs",
+   "tag": "#WBSL105",
+   "titulo": "Salmo 49 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:10:12",
+   "segundos": 8.1,
+   "palavras": 1065,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/105-salmo-49-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4612,13 +4624,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "I7hU91iwnWg",
-  "tag": "#WBSL104",
-  "titulo": "Salmo 50 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "0GV298Yn7Gs",
+  "tag": "#WBSL105",
+  "titulo": "Salmo 49 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.6,
-  "inicio": "2026-11-09 16:09:49",
+  "size_mb": 16.3,
+  "inicio": "2026-11-09 16:10:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
