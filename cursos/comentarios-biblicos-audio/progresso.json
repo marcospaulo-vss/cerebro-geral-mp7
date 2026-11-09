@@ -322,7 +322,8 @@
   "jXloF2ZxD2c",
   "tatqk-sBf34",
   "ImFF2cSN3KA",
-  "IL0QG2zjNs8"
+  "IL0QG2zjNs8",
+  "88qZl2wjAPY"
  ],
  "historico": [
   {
@@ -3843,6 +3844,17 @@
    "palavras": 1357,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/052-salmo-101-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "113c95e8"
+  },
+  {
+   "id": "88qZl2wjAPY",
+   "tag": "#WBSL053",
+   "titulo": "Salmo 102 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:46:43",
+   "segundos": 9.1,
+   "palavras": 1457,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/053-salmo-102-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3999,13 +4011,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "IL0QG2zjNs8",
-  "tag": "#WBSL052",
-  "titulo": "Salmo 101 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "88qZl2wjAPY",
+  "tag": "#WBSL053",
+  "titulo": "Salmo 102 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.3,
-  "inicio": "2026-11-09 15:46:17",
+  "size_mb": 24.3,
+  "inicio": "2026-11-09 15:46:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
