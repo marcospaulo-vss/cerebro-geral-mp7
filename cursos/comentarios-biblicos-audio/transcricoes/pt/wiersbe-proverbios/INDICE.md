@@ -68,4 +68,4 @@ atualizado: 2026-11-09
 | 57 | [Provérbios · 2. Um Deus Soberano · Comentário Bíblico Expositivo de Warren W. Wiersbe](057-proverbios-2-um-deus-soberano-comentario-biblico-expositivo-de-warren-.md) | 08:33 | 842 | Legenda automática do YouTube (pt-orig) |
 | 58 | [Provérbios · 3. Um Deus Compassivo · Comentário Bíblico Expositivo de Warren W. Wiersbe](058-proverbios-3-um-deus-compassivo-comentario-biblico-expositivo-de-warre.md) | 09:19 | 905 | Legenda automática do YouTube (pt-orig) |
 | 59 | [Provérbios · 4. Um Deus Sábio · Comentário Bíblico Expositivo de Warren W. Wiersbe](059-proverbios-4-um-deus-sabio-comentario-biblico-expositivo-de-warren-w-w.md) | 13:50 | 1.591 | Legenda automática do YouTube (pt-orig) |
-| 60 | Provérbios · 4. Aplicação · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:13 | na fila | |
+| 60 | [Provérbios · 4. Aplicação · Comentário Bíblico Expositivo de Warren W. Wiersbe](060-proverbios-4-aplicacao-comentario-biblico-expositivo-de-warren-w-wiers.md) | 10:13 | 1.154 | Legenda automática do YouTube (pt-orig) |

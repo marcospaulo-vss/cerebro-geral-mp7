@@ -480,7 +480,8 @@
   "rkBPU7879Yc",
   "Tn4wq4M7Sn4",
   "82MOizIbsXc",
-  "cUwwYtGJ0kg"
+  "cUwwYtGJ0kg",
+  "RxWRmFgGFiU"
  ],
  "historico": [
   {
@@ -5739,6 +5740,17 @@
    "palavras": 1591,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/059-proverbios-4-um-deus-sabio-comentario-biblico-expositivo-de-warren-w-w.md",
+   "commit": "a87031f8"
+  },
+  {
+   "id": "RxWRmFgGFiU",
+   "tag": "#WBPV060",
+   "titulo": "Provérbios | 4. Aplicação | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:58:20",
+   "segundos": 12.3,
+   "palavras": 1154,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/060-proverbios-4-aplicacao-comentario-biblico-expositivo-de-warren-w-wiers.md",
    "commit": ""
   }
  ],
@@ -5896,13 +5908,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "cUwwYtGJ0kg",
-  "tag": "#WBPV059",
-  "titulo": "Provérbios | 4. Um Deus Sábio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "RxWRmFgGFiU",
+  "tag": "#WBPV060",
+  "titulo": "Provérbios | 4. Aplicação | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 25.3,
-  "inicio": "2026-11-09 16:57:43",
+  "size_mb": 18.7,
+  "inicio": "2026-11-09 16:58:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
