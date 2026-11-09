@@ -367,7 +367,8 @@
   "0QZb8Rg0SeU",
   "UCo-os_YKLY",
   "tUbQQJ2_zqM",
-  "ZgDVDipT-c4"
+  "ZgDVDipT-c4",
+  "tY214Ulyscc"
  ],
  "historico": [
   {
@@ -4383,6 +4384,17 @@
    "palavras": 895,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/098-salmo-56-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "0b309e61"
+  },
+  {
+   "id": "tY214Ulyscc",
+   "tag": "#WBSL099",
+   "titulo": "Salmo 55 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:08:40",
+   "segundos": 9.8,
+   "palavras": 1487,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/099-salmo-55-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4540,13 +4552,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "ZgDVDipT-c4",
-  "tag": "#WBSL098",
-  "titulo": "Salmo 56 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "tY214Ulyscc",
+  "tag": "#WBSL099",
+  "titulo": "Salmo 55 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 14.6,
-  "inicio": "2026-11-09 16:08:14",
+  "size_mb": 22.6,
+  "inicio": "2026-11-09 16:08:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
