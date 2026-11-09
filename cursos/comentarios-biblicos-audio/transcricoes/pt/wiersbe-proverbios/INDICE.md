@@ -60,7 +60,7 @@ atualizado: 2026-11-09
 | 49 | [Provérbios · Pecados que estão na moda (Embriaguez. desrespeito. ilusão. ganância.orgulho) · Wiersbe](049-proverbios-pecados-que-estao-na-moda-embriaguez-desrespeito-ilusao-gan.md) | 01:39 | 156 | Legenda automática do YouTube (pt-orig) |
 | 50 | [Provérbios · 1. Embriaguez · Comentário Bíblico Expositivo de Warren W. Wiersbe](050-proverbios-1-embriaguez-comentario-biblico-expositivo-de-warren-w-wier.md) | 12:59 | 1.585 | Legenda automática do YouTube (pt-orig) |
 | 51 | [Provérbios · 2. Desrespeito · Comentário Bíblico Expositivo de Warren W. Wiersbe](051-proverbios-2-desrespeito-comentario-biblico-expositivo-de-warren-w-wie.md) | 02:50 | 320 | Legenda automática do YouTube (pt-orig) |
-| 52 | Provérbios · 3. Ilusão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:03 | na fila | |
+| 52 | [Provérbios · 3. Ilusão · Comentário Bíblico Expositivo de Warren W. Wiersbe](052-proverbios-3-ilusao-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 03:03 | 336 | Legenda automática do YouTube (pt-orig) |
 | 53 | Provérbios · 4. Ganância · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:36 | na fila | |
 | 54 | Provérbios · 5. Orgulho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:33 | na fila | |
 | 55 | Provérbios · Esse é o nosso Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:02 | na fila | |
