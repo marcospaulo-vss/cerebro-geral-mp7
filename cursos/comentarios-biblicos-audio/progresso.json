@@ -529,7 +529,8 @@
   "DvXhu9MWNdE",
   "FGrvnbYt6g0",
   "8Sksd5qAZx8",
-  "vozxbm0py_c"
+  "vozxbm0py_c",
+  "xFNOyL70MoI"
  ],
  "historico": [
   {
@@ -6327,6 +6328,17 @@
    "palavras": 1045,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/048-1-a-vida-e-uma-aventura-viva-pela-fe-biblia-king-james-atualizada-kja.md",
+   "commit": "11ce187a"
+  },
+  {
+   "id": "xFNOyL70MoI",
+   "tag": "#WBEC049",
+   "titulo": "2. A vida é uma dádiva: desfrute-a | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:13:48",
+   "segundos": 8.7,
+   "palavras": 1443,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/049-2-a-vida-e-uma-dadiva-desfrute-a-comentario-biblico-expositivo-de-warr.md",
    "commit": ""
   }
  ],
@@ -6484,13 +6496,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "vozxbm0py_c",
-  "tag": "#WBEC048",
-  "titulo": "1. A vida é uma aventura: viva pela fé | Bíblia King James Atualizada (KJA)",
+  "msg_id": "xFNOyL70MoI",
+  "tag": "#WBEC049",
+  "titulo": "2. A vida é uma dádiva: desfrute-a | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 15.5,
-  "inicio": "2026-11-09 17:13:24",
+  "size_mb": 23.0,
+  "inicio": "2026-11-09 17:13:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
