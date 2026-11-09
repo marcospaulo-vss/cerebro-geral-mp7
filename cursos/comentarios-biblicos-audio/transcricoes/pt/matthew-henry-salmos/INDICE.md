@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-08
+atualizado: 2026-11-09
 ---
 
 # Matthew Henry · Comentário de Salmos

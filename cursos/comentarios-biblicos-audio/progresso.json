@@ -263,7 +263,8 @@
   "JCnBvZmJ65I",
   "lazmG7SFipc",
   "0buesfcKb54",
-  "MCQ1zo3G_ug"
+  "MCQ1zo3G_ug",
+  "UOZn-koOWcM"
  ],
  "historico": [
   {
@@ -3136,6 +3137,17 @@
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/012-jo-capitulo-22-ao-24-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": "953021c9"
+  },
+  {
+   "id": "UOZn-koOWcM",
+   "tag": "#WBJO013",
+   "titulo": "Jó | Capítulo 25 ao 28 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:31:21",
+   "segundos": 10.0,
+   "palavras": 3731,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/013-jo-capitulo-25-ao-28-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -3289,12 +3301,18 @@
  },
  "indisponiveis": {},
  "erros_whisper": {},
- "pid": 20504,
- "em_andamento": null,
- "pausa": {
-  "motivo": "Pausado pelo usuário",
-  "ate": ""
+ "pid": 8425,
+ "em_andamento": {
+  "msg_id": "UOZn-koOWcM",
+  "tag": "#WBJO013",
+  "titulo": "Jó | Capítulo 25 ao 28 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "modulo": "Wiersbe · Comentário Expositivo de Jó",
+  "submodulo": "Estevão Daniel",
+  "size_mb": 57.0,
+  "inicio": "2026-11-09 15:31:11",
+  "etapa": "🚀 Sincronizando Git"
  },
+ "pausa": null,
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
