@@ -698,7 +698,8 @@
   "PaqeztKuBn8",
   "a6Eci2dZ6ug",
   "AGTxlGrkLlE",
-  "Od2kU0BWhzE"
+  "Od2kU0BWhzE",
+  "u1xrQZ1SMmM"
  ],
  "historico": [
   {
@@ -8355,6 +8356,17 @@
    "palavras": 2421,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/003-salmo-3-os-tesouros-de-davi-c-h-spurgeon.md",
+   "commit": "6f0fa8c5"
+  },
+  {
+   "id": "u1xrQZ1SMmM",
+   "tag": "#TDMC004",
+   "titulo": "Salmo 4 [Os Tesouros de Davi] - C. H. Spurgeon",
+   "fim": "2026-11-09 18:19:09",
+   "segundos": 9.0,
+   "palavras": 2656,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/004-salmo-4-os-tesouros-de-davi-c-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -8513,13 +8525,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "Od2kU0BWhzE",
-  "tag": "#TDMC003",
-  "titulo": "Salmo 3 [Os Tesouros de Davi] - C. H. Spurgeon",
+  "msg_id": "u1xrQZ1SMmM",
+  "tag": "#TDMC004",
+  "titulo": "Salmo 4 [Os Tesouros de Davi] - C. H. Spurgeon",
   "modulo": "Spurgeon · Os Tesouros de Davi (outra leitura)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 33.6,
-  "inicio": "2026-11-09 18:18:42",
+  "size_mb": 38.8,
+  "inicio": "2026-11-09 18:19:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
