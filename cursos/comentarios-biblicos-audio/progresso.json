@@ -521,7 +521,8 @@
   "5AklLQBGxYE",
   "cISL79cRmYc",
   "vCFU7tpHiPA",
-  "Uh0DIYsHvyY"
+  "Uh0DIYsHvyY",
+  "sOUXGAkfaQY"
  ],
  "historico": [
   {
@@ -6231,6 +6232,17 @@
    "palavras": 2226,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/040-eclesiastes-1-a-morte-e-inevitavel-comentario-biblico-expositivo-de-wa.md",
+   "commit": "ab55fc23"
+  },
+  {
+   "id": "sOUXGAkfaQY",
+   "tag": "#WBEC041",
+   "titulo": "2. A vida é imprevisível | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:11:43",
+   "segundos": 8.7,
+   "palavras": 820,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/041-2-a-vida-e-imprevisivel-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -6388,13 +6400,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "Uh0DIYsHvyY",
-  "tag": "#WBEC040",
-  "titulo": "Eclesiastes | 1. A morte é inevitável | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "sOUXGAkfaQY",
+  "tag": "#WBEC041",
+  "titulo": "2. A vida é imprevisível | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 31.7,
-  "inicio": "2026-11-09 17:11:19",
+  "size_mb": 11.3,
+  "inicio": "2026-11-09 17:11:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
