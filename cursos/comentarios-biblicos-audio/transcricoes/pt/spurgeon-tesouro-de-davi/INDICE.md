@@ -58,7 +58,7 @@ atualizado: 2026-11-09
 | 47 | [Salmo 45 · O tesouro de Davi · Charles H. Spurgeon](047-salmo-45-o-tesouro-de-davi-charles-h-spurgeon.md) | 26:54 | 3.099 | Legenda automática do YouTube (pt-orig) |
 | 48 | [Salmo 46 · O tesouro de Davi · Charles H. Spurgeon](048-salmo-46-o-tesouro-de-davi-charles-h-spurgeon.md) | 26:37 | 3.213 | Legenda automática do YouTube (pt-orig) |
 | 49 | [Salmo 47 · O tesouro de Davi · Charles H. Spurgeon](049-salmo-47-o-tesouro-de-davi-charles-h-spurgeon.md) | 11:38 | 1.395 | Legenda automática do YouTube (pt-orig) |
-| 50 | Salmo 48 · O tesouro de Davi · Charles H. Spurgeon | 10:02 | na fila | |
+| 50 | [Salmo 48 · O tesouro de Davi · Charles H. Spurgeon](050-salmo-48-o-tesouro-de-davi-charles-h-spurgeon.md) | 10:02 | 1.166 | Legenda automática do YouTube (pt-orig) |
 | 51 | Salmo 49 · O tesouro de Davi · Charles H. Spurgeon | 22:38 | na fila | |
 | 52 | Salmo 50 · O tesouro de Davi · Charles H. Spurgeon | 33:00 | na fila | |
 | 53 | Salmo 51 · O tesouro de Davi · Charles H. Spurgeon | 39:24 | na fila | |
