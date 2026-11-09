@@ -526,7 +526,8 @@
   "KEwd3ZjuvXw",
   "RtZGOR8yOn0",
   "cT0srmaXsQM",
-  "DvXhu9MWNdE"
+  "DvXhu9MWNdE",
+  "FGrvnbYt6g0"
  ],
  "historico": [
   {
@@ -6291,6 +6292,17 @@
    "palavras": 673,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/045-3-faladores-estultos-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "ab3b28af"
+  },
+  {
+   "id": "FGrvnbYt6g0",
+   "tag": "#WBEC046",
+   "titulo": "4. Autoridades estultas | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:13:02",
+   "segundos": 8.7,
+   "palavras": 1016,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/046-4-autoridades-estultas-comentario-biblico-expositivo-de-warren-w-wiers.md",
    "commit": ""
   }
  ],
@@ -6448,13 +6460,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "DvXhu9MWNdE",
-  "tag": "#WBEC045",
-  "titulo": "3. Faladores estultos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "FGrvnbYt6g0",
+  "tag": "#WBEC046",
+  "titulo": "4. Autoridades estultas | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 11.4,
-  "inicio": "2026-11-09 17:12:38",
+  "size_mb": 15.4,
+  "inicio": "2026-11-09 17:12:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
