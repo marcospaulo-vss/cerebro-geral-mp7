@@ -425,7 +425,8 @@
   "81G7oN02GUc",
   "6oZ4GisHVwo",
   "81bbgZ83GNA",
-  "mpq0PvXqdZk"
+  "mpq0PvXqdZk",
+  "nS03x015k5s"
  ],
  "historico": [
   {
@@ -5079,6 +5080,17 @@
    "palavras": 261,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/004-proverbios-o-que-este-livro-diz-sobre-jesus-cristo-comentario-biblico-.md",
+   "commit": "441fc26e"
+  },
+  {
+   "id": "nS03x015k5s",
+   "tag": "#WBPV005",
+   "titulo": "Provérbios | O que devo fazer para tirar o máximo de proveito deste livro? | Warren W. Wiersbe",
+   "fim": "2026-11-09 16:25:27",
+   "segundos": 8.4,
+   "palavras": 1503,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/005-proverbios-o-que-devo-fazer-para-tirar-o-maximo-de-proveito-deste-livr.md",
    "commit": ""
   }
  ],
@@ -5236,13 +5248,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "mpq0PvXqdZk",
-  "tag": "#WBPV004",
-  "titulo": "Provérbios | O que este livro diz sobre Jesus Cristo? | Comentário Bíblico Expositivo W. W. Wiersbe",
+  "msg_id": "nS03x015k5s",
+  "tag": "#WBPV005",
+  "titulo": "Provérbios | O que devo fazer para tirar o máximo de proveito deste livro? | Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.8,
-  "inicio": "2026-11-09 16:24:51",
+  "size_mb": 23.6,
+  "inicio": "2026-11-09 16:25:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

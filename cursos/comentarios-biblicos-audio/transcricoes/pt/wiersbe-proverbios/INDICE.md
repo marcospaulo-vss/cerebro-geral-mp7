@@ -13,7 +13,7 @@ atualizado: 2026-11-09
 | 2 | [Provérbios · INTRODUÇÃO · Quem escreveu esse livro e como ele foi escrito? · W. W. Wiersbe](002-proverbios-introducao-quem-escreveu-esse-livro-e-como-ele-foi-escrito-.md) | 14:19 | 1.970 | Legenda automática do YouTube (pt-orig) |
 | 3 | [Provérbios · Qual é o versículo-chave para desvendar a mensagem deste livro? · W. W. Wiersebe](003-proverbios-qual-e-o-versiculo-chave-para-desvendar-a-mensagem-deste-li.md) | 06:34 | 750 | Legenda automática do YouTube (pt-orig) |
 | 4 | [Provérbios · O que este livro diz sobre Jesus Cristo? · Comentário Bíblico Expositivo W. W. Wiersbe](004-proverbios-o-que-este-livro-diz-sobre-jesus-cristo-comentario-biblico-.md) | 02:04 | 261 | Legenda automática do YouTube (pt-orig) |
-| 5 | Provérbios · O que devo fazer para tirar o máximo de proveito deste livro? · Warren W. Wiersbe | 12:53 | na fila | |
+| 5 | [Provérbios · O que devo fazer para tirar o máximo de proveito deste livro? · Warren W. Wiersbe](005-proverbios-o-que-devo-fazer-para-tirar-o-maximo-de-proveito-deste-livr.md) | 12:53 | 1.503 | Legenda automática do YouTube (pt-orig) |
 | 6 | Provérbios · Alguém está ouvindo? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:52 | na fila | |
 | 7 | Provérbios 1:8-33 · A sabedoria convida à salvação · Comentário Bíblico Expositivo de W. W. Wiersbe | 10:10 | na fila | |
 | 8 | Provérbios 8:1-36 · A sabedoria convida à verdadeira riqueza · Comentário Bíblico Warren W. Wiersbe | 10:35 | na fila | |
