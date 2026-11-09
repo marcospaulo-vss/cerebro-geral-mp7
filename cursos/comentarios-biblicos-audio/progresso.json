@@ -433,7 +433,8 @@
   "gGlGQfgG0Ok",
   "R9mE6_MhwoQ",
   "QurDlrbejq8",
-  "3dDRVeb60RA"
+  "3dDRVeb60RA",
+  "K57NLh0Xp6c"
  ],
  "historico": [
   {
@@ -5175,6 +5176,17 @@
    "palavras": 1588,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/012-proverbios-3-a-sabedoria-dirige-o-nosso-caminho-comentario-biblico-exp.md",
+   "commit": "7f64cbab"
+  },
+  {
+   "id": "K57NLh0Xp6c",
+   "tag": "#WBPV013",
+   "titulo": "Provérbios 4 | A sabedoria aperfeiçoa nosso caminho | Comentário Bíblico Expositivo W. W. Wiersbe",
+   "fim": "2026-11-09 16:37:42",
+   "segundos": 8.8,
+   "palavras": 1989,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/013-proverbios-4-a-sabedoria-aperfeicoa-nosso-caminho-comentario-biblico-e.md",
    "commit": ""
   }
  ],
@@ -5332,13 +5344,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "3dDRVeb60RA",
-  "tag": "#WBPV012",
-  "titulo": "Provérbios 3 | A sabedoria dirige o nosso caminho | Comentário Bíblico Expositivo Warren W. Wiersbe",
+  "msg_id": "K57NLh0Xp6c",
+  "tag": "#WBPV013",
+  "titulo": "Provérbios 4 | A sabedoria aperfeiçoa nosso caminho | Comentário Bíblico Expositivo W. W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 21.8,
-  "inicio": "2026-11-09 16:37:18",
+  "size_mb": 29.9,
+  "inicio": "2026-11-09 16:37:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
