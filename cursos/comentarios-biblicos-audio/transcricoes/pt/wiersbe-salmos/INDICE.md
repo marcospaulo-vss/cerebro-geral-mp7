@@ -40,7 +40,7 @@ atualizado: 2026-11-09
 | 29 | [Salmo 121 - Comentário Bíblico Expositivo de Warren W. Wiersbe](029-salmo-121-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 13:15 | 1.474 | Legenda automática do YouTube (pt-orig) |
 | 30 | [Salmo 120 - Comentário Bíblico Expositivo de Warren W. Wiersbe](030-salmo-120-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 13:08 | 1.532 | Legenda automática do YouTube (pt-orig) |
 | 31 | [Salmo 119 [PARTE 5] - Comentário Bíblico Expositivo de Warren W. Wiersbe](031-salmo-119-parte-5-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 11:30 | 1.456 | Legenda automática do YouTube (pt-orig) |
-| 32 | Salmo 119 [PARTE 4] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 46:45 | na fila | |
+| 32 | [Salmo 119 [PARTE 4] - Comentário Bíblico Expositivo de Warren W. Wiersbe](032-salmo-119-parte-4-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 46:45 | 5.690 | Legenda automática do YouTube (pt-orig) |
 | 33 | Salmo 119 [PARTE 3] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 33:38 | na fila | |
 | 34 | Salmo 119 [PARTE 2] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 46:45 | na fila | |
 | 35 | Salmo 119 [PARTE 1] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 46:45 | na fila | |
