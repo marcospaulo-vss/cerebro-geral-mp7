@@ -41,7 +41,7 @@ atualizado: 2026-11-09
 | 30 | [Provérbios · 1. Maridos e Esposas · Comentário Bíblico Expositivo de Warren W. Wiersbe](030-proverbios-1-maridos-e-esposas-comentario-biblico-expositivo-de-warren.md) | 16:58 | 2.016 | Legenda automática do YouTube (pt-orig) |
 | 31 | [Provérbios · 2. Pais e Filhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](031-proverbios-2-pais-e-filhos-comentario-biblico-expositivo-de-warren-w-w.md) | 12:41 | 1.523 | Legenda automática do YouTube (pt-orig) |
 | 32 | [Provérbios · 3. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](032-proverbios-3-amigos-e-vizinhos-comentario-biblico-expositivo-de-warren.md) | 14:16 | 1.722 | Legenda automática do YouTube (pt-orig) |
-| 33 | Provérbios · Uma questão de vida ou morte · As Palavras · Comentário Bíblico de Warren W. Wiersbe | 01:38 | na fila | |
+| 33 | [Provérbios · Uma questão de vida ou morte · As Palavras · Comentário Bíblico de Warren W. Wiersbe](033-proverbios-uma-questao-de-vida-ou-morte-as-palavras-comentario-biblico.md) | 01:38 | 207 | Legenda automática do YouTube (pt-orig) |
 | 34 | Provérbios · 1. As palavras são uma dádiva extraordinária de Deus · Comentário de Warren W. Wiersbe | 07:43 | na fila | |
 | 35 | Provérbios · 2. As palavras podem ser usadas para fazer o bem · Comentário Bíblico Warren W. Wiersbe | 13:03 | na fila | |
 | 36 | Provérbios · 3. As palavras podem ser usadas para fazer o mal · Comentário Bíblico Warren W. Wiersbe | 14:22 | na fila | |

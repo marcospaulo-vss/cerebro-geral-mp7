@@ -453,7 +453,8 @@
   "bbYQQbG0tmA",
   "eixhnhkn1hA",
   "zX5sexJznaQ",
-  "_oGVZ2HyvoI"
+  "_oGVZ2HyvoI",
+  "LrQq4rgyWr8"
  ],
  "historico": [
   {
@@ -5415,6 +5416,17 @@
    "palavras": 1722,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/032-proverbios-3-amigos-e-vizinhos-comentario-biblico-expositivo-de-warren.md",
+   "commit": "2a1e86df"
+  },
+  {
+   "id": "LrQq4rgyWr8",
+   "tag": "#WBPV033",
+   "titulo": "Provérbios | Uma questão de vida ou morte | As Palavras | Comentário Bíblico de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:49:32",
+   "segundos": 12.1,
+   "palavras": 207,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/033-proverbios-uma-questao-de-vida-ou-morte-as-palavras-comentario-biblico.md",
    "commit": ""
   }
  ],
@@ -5572,13 +5584,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "_oGVZ2HyvoI",
-  "tag": "#WBPV032",
-  "titulo": "Provérbios | 3. Amigos e Vizinhos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "LrQq4rgyWr8",
+  "tag": "#WBPV033",
+  "titulo": "Provérbios | Uma questão de vida ou morte | As Palavras | Comentário Bíblico de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 26.1,
-  "inicio": "2026-11-09 16:48:57",
+  "size_mb": 3.0,
+  "inicio": "2026-11-09 16:49:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
