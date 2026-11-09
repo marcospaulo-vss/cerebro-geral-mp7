@@ -64,7 +64,7 @@ atualizado: 2026-11-09
 | 53 | [Provérbios · 4. Ganância · Comentário Bíblico Expositivo de Warren W. Wiersbe](053-proverbios-4-ganancia-comentario-biblico-expositivo-de-warren-w-wiersb.md) | 05:36 | 540 | Legenda automática do YouTube (pt-orig) |
 | 54 | [Provérbios · 5. Orgulho · Comentário Bíblico Expositivo de Warren W. Wiersbe](054-proverbios-5-orgulho-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 14:33 | 1.496 | Legenda automática do YouTube (pt-orig) |
 | 55 | [Provérbios · Esse é o nosso Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe](055-proverbios-esse-e-o-nosso-deus-comentario-biblico-expositivo-de-warren.md) | 03:02 | 305 | Legenda automática do YouTube (pt-orig) |
-| 56 | Provérbios · 1. Um Deus Santo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:13 | na fila | |
+| 56 | [Provérbios · 1. Um Deus Santo · Comentário Bíblico Expositivo de Warren W. Wiersbe](056-proverbios-1-um-deus-santo-comentario-biblico-expositivo-de-warren-w-w.md) | 04:13 | 444 | Legenda automática do YouTube (pt-orig) |
 | 57 | Provérbios · 2. Um Deus Soberano · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:33 | na fila | |
 | 58 | Provérbios · 3. Um Deus Compassivo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:19 | na fila | |
 | 59 | Provérbios · 4. Um Deus Sábio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:50 | na fila | |

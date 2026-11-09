@@ -476,7 +476,8 @@
   "odn5zZ5hEX8",
   "6hVlFUUc8lA",
   "hr-SdfQU1aE",
-  "8S-NxXQKd0o"
+  "8S-NxXQKd0o",
+  "rkBPU7879Yc"
  ],
  "historico": [
   {
@@ -5691,6 +5692,17 @@
    "palavras": 305,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/055-proverbios-esse-e-o-nosso-deus-comentario-biblico-expositivo-de-warren.md",
+   "commit": "c8599a29"
+  },
+  {
+   "id": "rkBPU7879Yc",
+   "tag": "#WBPV056",
+   "titulo": "Provérbios | 1. Um Deus Santo | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:57:05",
+   "segundos": 11.9,
+   "palavras": 444,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/056-proverbios-1-um-deus-santo-comentario-biblico-expositivo-de-warren-w-w.md",
    "commit": ""
   }
  ],
@@ -5848,13 +5860,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "8S-NxXQKd0o",
-  "tag": "#WBPV055",
-  "titulo": "Provérbios | Esse é o nosso Deus | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "rkBPU7879Yc",
+  "tag": "#WBPV056",
+  "titulo": "Provérbios | 1. Um Deus Santo | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.6,
-  "inicio": "2026-11-09 16:56:36",
+  "size_mb": 7.7,
+  "inicio": "2026-11-09 16:56:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
