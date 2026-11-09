@@ -265,7 +265,8 @@
   "0buesfcKb54",
   "MCQ1zo3G_ug",
   "UOZn-koOWcM",
-  "I0fNY6-TsKA"
+  "I0fNY6-TsKA",
+  "hMr5rFhYsEs"
  ],
  "historico": [
   {
@@ -3159,6 +3160,17 @@
    "palavras": 4146,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/014-jo-capitulo-29-ao-31-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "1983036e"
+  },
+  {
+   "id": "hMr5rFhYsEs",
+   "tag": "#WBJO015",
+   "titulo": "Jó | Capítulo 32 ao 33 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:31:54",
+   "segundos": 9.1,
+   "palavras": 3647,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/015-jo-capitulo-32-ao-33-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3315,13 +3327,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "I0fNY6-TsKA",
-  "tag": "#WBJO014",
-  "titulo": "Jó | Capítulo 29 ao 31 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "hMr5rFhYsEs",
+  "tag": "#WBJO015",
+  "titulo": "Jó | Capítulo 32 ao 33 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 65.1,
-  "inicio": "2026-11-09 15:31:29",
+  "size_mb": 54.4,
+  "inicio": "2026-11-09 15:31:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

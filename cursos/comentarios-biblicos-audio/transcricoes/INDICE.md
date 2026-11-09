@@ -13,7 +13,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | Matthew Henry · Comentário de Mateus | pt | Pr. Moisés Câmara | 0 / 109 | 48.8 | 0 |
 | [Matthew Henry · Comentário de Salmos](pt/matthew-henry-salmos/INDICE.md) | pt | Estevão Daniel | 150 / 150 | 11.0 | 78.643 |
 | [Matthew Henry · Comentário (trechos)](pt/matthew-henry-diversos/INDICE.md) | pt | Estevão Daniel | 22 / 22 | 3.7 | 24.801 |
-| [Wiersbe · Comentário Expositivo de Jó](pt/wiersbe-jo/INDICE.md) | pt | Estevão Daniel | 14 / 19 | 7.2 | 39.028 |
+| [Wiersbe · Comentário Expositivo de Jó](pt/wiersbe-jo/INDICE.md) | pt | Estevão Daniel | 15 / 19 | 7.2 | 42.675 |
 | Wiersbe · Comentário Expositivo de Salmos | pt | Estevão Daniel | 0 / 152 | 32.3 | 0 |
 | Wiersbe · Comentário Expositivo de Provérbios | pt | Estevão Daniel | 0 / 60 | 8.8 | 0 |
 | Wiersbe · Comentário Expositivo de Eclesiastes | pt | Estevão Daniel | 0 / 51 | 5.6 | 0 |
