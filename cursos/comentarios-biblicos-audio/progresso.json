@@ -513,7 +513,8 @@
   "fOhuRP7OwuI",
   "o0PdMM_TUUA",
   "_HRCQrGK-IU",
-  "6A0Nnb7I1lQ"
+  "6A0Nnb7I1lQ",
+  "WkY8vxAM-GQ"
  ],
  "historico": [
   {
@@ -6135,6 +6136,17 @@
    "palavras": 274,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/032-eclesiastes-como-melhorar-de-vida-comentario-biblico-expositivo-de-war.md",
+   "commit": "843eed91"
+  },
+  {
+   "id": "WkY8vxAM-GQ",
+   "tag": "#WBEC033",
+   "titulo": "Eclesiastes | 1. A sabedoria pode melhorar a qualidade de vida | Comentário Warren W. Wiersbe",
+   "fim": "2026-11-09 17:09:29",
+   "segundos": 8.9,
+   "palavras": 1532,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/033-eclesiastes-1-a-sabedoria-pode-melhorar-a-qualidade-de-vida-comentario.md",
    "commit": ""
   }
  ],
@@ -6292,13 +6304,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "6A0Nnb7I1lQ",
-  "tag": "#WBEC032",
-  "titulo": "Eclesiastes | Como melhorar de vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "WkY8vxAM-GQ",
+  "tag": "#WBEC033",
+  "titulo": "Eclesiastes | 1. A sabedoria pode melhorar a qualidade de vida | Comentário Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 4.7,
-  "inicio": "2026-11-09 17:09:05",
+  "size_mb": 22.3,
+  "inicio": "2026-11-09 17:09:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

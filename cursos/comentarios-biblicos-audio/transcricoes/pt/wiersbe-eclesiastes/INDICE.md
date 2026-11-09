@@ -41,7 +41,7 @@ atualizado: 2026-11-09
 | 30 | [Eclesiastes · 2. Trabalho sem satisfação · Comentário Bíblico Expositivo de Warren W. Wiersbe](030-eclesiastes-2-trabalho-sem-satisfacao-comentario-biblico-expositivo-de.md) | 05:53 | 740 | Legenda automática do YouTube (pt-orig) |
 | 31 | [Eclesiastes · 3. Perguntas sem respostas · Comentário Bíblico Expositivo de Warren W. Wiersbe](031-eclesiastes-3-perguntas-sem-respostas-comentario-biblico-expositivo-de.md) | 11:04 | 1.471 | Legenda automática do YouTube (pt-orig) |
 | 32 | [Eclesiastes · Como melhorar de vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](032-eclesiastes-como-melhorar-de-vida-comentario-biblico-expositivo-de-war.md) | 02:34 | 274 | Legenda automática do YouTube (pt-orig) |
-| 33 | Eclesiastes · 1. A sabedoria pode melhorar a qualidade de vida · Comentário Warren W. Wiersbe | 12:11 | na fila | |
+| 33 | [Eclesiastes · 1. A sabedoria pode melhorar a qualidade de vida · Comentário Warren W. Wiersbe](033-eclesiastes-1-a-sabedoria-pode-melhorar-a-qualidade-de-vida-comentario.md) | 12:11 | 1.532 | Legenda automática do YouTube (pt-orig) |
 | 34 | Eclesiastes · 2. sabedoria ajuda a ver a vida com clareza · Comentário Expositivo Warren W. Wiersbe | 09:21 | na fila | |
 | 35 | Eclesiastes · 3. A sabedoria ajuda a encarar a vida com mais poder · Comentário de Warren W. Wiersbe | 06:49 | na fila | |
 | 36 | Eclesiastes · E quanto aos perversos? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:07 | na fila | |
