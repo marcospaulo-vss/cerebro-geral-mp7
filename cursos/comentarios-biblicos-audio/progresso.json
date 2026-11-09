@@ -468,7 +468,8 @@
   "YBy2-RtEFPk",
   "AznFEfz9ya0",
   "Ps_F5IbA00U",
-  "tIF0XdgGj0I"
+  "tIF0XdgGj0I",
+  "LGFCAjQIOx8"
  ],
  "historico": [
   {
@@ -5595,6 +5596,17 @@
    "palavras": 590,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/047-proverbios-5-planos-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "a94463db"
+  },
+  {
+   "id": "LGFCAjQIOx8",
+   "tag": "#WBPV048",
+   "titulo": "Provérbios | 6. Obediência | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:54:24",
+   "segundos": 11.1,
+   "palavras": 455,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/048-proverbios-6-obediencia-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -5752,13 +5764,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "tIF0XdgGj0I",
-  "tag": "#WBPV047",
-  "titulo": "Provérbios | 5. Planos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "LGFCAjQIOx8",
+  "tag": "#WBPV048",
+  "titulo": "Provérbios | 6. Obediência | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.8,
-  "inicio": "2026-11-09 16:53:56",
+  "size_mb": 8.8,
+  "inicio": "2026-11-09 16:54:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
