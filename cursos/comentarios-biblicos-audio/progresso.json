@@ -423,7 +423,8 @@
   "fWbofnJOupg",
   "tpE6ciFZ68U",
   "81G7oN02GUc",
-  "6oZ4GisHVwo"
+  "6oZ4GisHVwo",
+  "81bbgZ83GNA"
  ],
  "historico": [
   {
@@ -5055,6 +5056,17 @@
    "palavras": 1970,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/002-proverbios-introducao-quem-escreveu-esse-livro-e-como-ele-foi-escrito-.md",
+   "commit": "103eac76"
+  },
+  {
+   "id": "81bbgZ83GNA",
+   "tag": "#WBPV003",
+   "titulo": "Provérbios | Qual é o versículo-chave para desvendar a mensagem deste livro? | W. W. Wiersebe",
+   "fim": "2026-11-09 16:24:43",
+   "segundos": 21.7,
+   "palavras": 750,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/003-proverbios-qual-e-o-versiculo-chave-para-desvendar-a-mensagem-deste-li.md",
    "commit": ""
   }
  ],
@@ -5212,13 +5224,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "6oZ4GisHVwo",
-  "tag": "#WBPV002",
-  "titulo": "Provérbios | INTRODUÇÃO | Quem escreveu esse livro e como ele foi escrito? | W. W. Wiersbe",
+  "msg_id": "81bbgZ83GNA",
+  "tag": "#WBPV003",
+  "titulo": "Provérbios | Qual é o versículo-chave para desvendar a mensagem deste livro? | W. W. Wiersebe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 26.2,
-  "inicio": "2026-11-09 16:23:20",
+  "size_mb": 12.0,
+  "inicio": "2026-11-09 16:24:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
