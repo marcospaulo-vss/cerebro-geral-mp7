@@ -426,7 +426,8 @@
   "6oZ4GisHVwo",
   "81bbgZ83GNA",
   "mpq0PvXqdZk",
-  "nS03x015k5s"
+  "nS03x015k5s",
+  "f8kGMkk9_5A"
  ],
  "historico": [
   {
@@ -5091,6 +5092,17 @@
    "palavras": 1503,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/005-proverbios-o-que-devo-fazer-para-tirar-o-maximo-de-proveito-deste-livr.md",
+   "commit": "30079675"
+  },
+  {
+   "id": "f8kGMkk9_5A",
+   "tag": "#WBPV006",
+   "titulo": "Provérbios | Alguém está ouvindo? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:25:42",
+   "segundos": 8.0,
+   "palavras": 433,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/006-proverbios-alguem-esta-ouvindo-comentario-biblico-expositivo-de-warren.md",
    "commit": ""
   }
  ],
@@ -5248,13 +5260,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "nS03x015k5s",
-  "tag": "#WBPV005",
-  "titulo": "Provérbios | O que devo fazer para tirar o máximo de proveito deste livro? | Warren W. Wiersbe",
+  "msg_id": "f8kGMkk9_5A",
+  "tag": "#WBPV006",
+  "titulo": "Provérbios | Alguém está ouvindo? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 23.6,
-  "inicio": "2026-11-09 16:25:19",
+  "size_mb": 7.1,
+  "inicio": "2026-11-09 16:25:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -14,7 +14,7 @@ atualizado: 2026-11-09
 | 3 | [Provérbios · Qual é o versículo-chave para desvendar a mensagem deste livro? · W. W. Wiersebe](003-proverbios-qual-e-o-versiculo-chave-para-desvendar-a-mensagem-deste-li.md) | 06:34 | 750 | Legenda automática do YouTube (pt-orig) |
 | 4 | [Provérbios · O que este livro diz sobre Jesus Cristo? · Comentário Bíblico Expositivo W. W. Wiersbe](004-proverbios-o-que-este-livro-diz-sobre-jesus-cristo-comentario-biblico-.md) | 02:04 | 261 | Legenda automática do YouTube (pt-orig) |
 | 5 | [Provérbios · O que devo fazer para tirar o máximo de proveito deste livro? · Warren W. Wiersbe](005-proverbios-o-que-devo-fazer-para-tirar-o-maximo-de-proveito-deste-livr.md) | 12:53 | 1.503 | Legenda automática do YouTube (pt-orig) |
-| 6 | Provérbios · Alguém está ouvindo? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:52 | na fila | |
+| 6 | [Provérbios · Alguém está ouvindo? · Comentário Bíblico Expositivo de Warren W. Wiersbe](006-proverbios-alguem-esta-ouvindo-comentario-biblico-expositivo-de-warren.md) | 03:52 | 433 | Legenda automática do YouTube (pt-orig) |
 | 7 | Provérbios 1:8-33 · A sabedoria convida à salvação · Comentário Bíblico Expositivo de W. W. Wiersbe | 10:10 | na fila | |
 | 8 | Provérbios 8:1-36 · A sabedoria convida à verdadeira riqueza · Comentário Bíblico Warren W. Wiersbe | 10:35 | na fila | |
 | 9 | Provérbios 9:1-18 · A sabedoria convida a viver · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:28 | na fila | |
