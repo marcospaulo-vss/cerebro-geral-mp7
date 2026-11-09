@@ -498,7 +498,8 @@
   "rX07Agl8fjs",
   "ojlX-sgLecI",
   "SaiT-GbGwYU",
-  "6STl-mZdDm4"
+  "6STl-mZdDm4",
+  "C1ESXJKvIuM"
  ],
  "historico": [
   {
@@ -5955,6 +5956,17 @@
    "palavras": 730,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/017-eclesiastes-2-olhar-para-dentro-a-eternidade-em-nosso-coracao-comentar.md",
+   "commit": "26f5e91a"
+  },
+  {
+   "id": "C1ESXJKvIuM",
+   "tag": "#WBEC018",
+   "titulo": "Eclesiastes | 3. Olhar adiante: a morte é certa para todos | Comentário Expositivo Warren W. Wiersbe",
+   "fim": "2026-11-09 17:05:05",
+   "segundos": 15.9,
+   "palavras": 938,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/018-eclesiastes-3-olhar-adiante-a-morte-e-certa-para-todos-comentario-expo.md",
    "commit": ""
   }
  ],
@@ -6112,13 +6124,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "6STl-mZdDm4",
-  "tag": "#WBEC017",
-  "titulo": "Eclesiastes | 2. Olhar para dentro: a eternidade em nosso coração | Comentário de Warren W. Wiersbe",
+  "msg_id": "C1ESXJKvIuM",
+  "tag": "#WBEC018",
+  "titulo": "Eclesiastes | 3. Olhar adiante: a morte é certa para todos | Comentário Expositivo Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 13.7,
-  "inicio": "2026-11-09 17:04:24",
+  "size_mb": 14.6,
+  "inicio": "2026-11-09 17:04:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
