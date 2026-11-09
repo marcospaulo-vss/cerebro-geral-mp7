@@ -351,7 +351,8 @@
   "6fcjS29zxkc",
   "PiGkEZCuW5g",
   "2RFrux1zFy8",
-  "Evsy4lJ-GAc"
+  "Evsy4lJ-GAc",
+  "W8GL7C0C0i0"
  ],
  "historico": [
   {
@@ -4191,6 +4192,17 @@
    "palavras": 1596,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/081-salmo-73-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "f9a020fd"
+  },
+  {
+   "id": "W8GL7C0C0i0",
+   "tag": "#WBSL082",
+   "titulo": "Salmo 72 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:59:16",
+   "segundos": 8.3,
+   "palavras": 1497,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/082-salmo-72-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4347,13 +4359,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "Evsy4lJ-GAc",
-  "tag": "#WBSL081",
-  "titulo": "Salmo 73 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "W8GL7C0C0i0",
+  "tag": "#WBSL082",
+  "titulo": "Salmo 72 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 25.6,
-  "inicio": "2026-11-09 15:58:52",
+  "size_mb": 22.2,
+  "inicio": "2026-11-09 15:59:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
