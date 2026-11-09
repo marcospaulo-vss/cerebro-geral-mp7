@@ -539,7 +539,8 @@
   "b_6806iPX_U",
   "qgccgihOoX4",
   "c-Yxn2etmTc",
-  "A6xICQFh8dY"
+  "A6xICQFh8dY",
+  "DQAC1NPcg3o"
  ],
  "historico": [
   {
@@ -6447,6 +6448,17 @@
    "palavras": 1854,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/001-introducao-prologo-prefacio-prefacio-condensado-o-tesouro-de-davi-char.md",
+   "commit": "fe5e725b"
+  },
+  {
+   "id": "DQAC1NPcg3o",
+   "tag": "#TDED002",
+   "titulo": "Salmo 1 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:16:36",
+   "segundos": 8.8,
+   "palavras": 1930,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/002-salmo-1-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -6605,13 +6617,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "A6xICQFh8dY",
-  "tag": "#TDED001",
-  "titulo": "Introdução | Prólogo | Prefácio | Prefácio Condensado - O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "DQAC1NPcg3o",
+  "tag": "#TDED002",
+  "titulo": "Salmo 1 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 32.7,
-  "inicio": "2026-11-09 17:16:11",
+  "size_mb": 30.2,
+  "inicio": "2026-11-09 17:16:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
