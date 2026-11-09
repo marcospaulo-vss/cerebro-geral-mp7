@@ -532,7 +532,8 @@
   "vozxbm0py_c",
   "xFNOyL70MoI",
   "61Byao56qHA",
-  "h-O5t3hmSXk"
+  "h-O5t3hmSXk",
+  "5v_-OLpMTLk"
  ],
  "historico": [
   {
@@ -6363,6 +6364,17 @@
    "palavras": 868,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/051-4-a-vida-e-um-exercicio-de-mordomia-tema-a-deus-comentario-biblico-de-.md",
+   "commit": "d6edd872"
+  },
+  {
+   "id": "5v_-OLpMTLk",
+   "tag": "#WBLM001",
+   "titulo": "Lamentações de Jeremias - INTRODUÇÃO - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:14:34",
+   "segundos": 8.4,
+   "palavras": 2058,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/001-lamentacoes-de-jeremias-introducao-comentario-biblico-expositivo-de-wa.md",
    "commit": ""
   }
  ],
@@ -6520,13 +6532,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "h-O5t3hmSXk",
-  "tag": "#WBEC051",
-  "titulo": "4. A vida é um exercício de mordomia: tema a Deus | Comentário Bíblico de Warren W. Wiersbe",
-  "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
+  "msg_id": "5v_-OLpMTLk",
+  "tag": "#WBLM001",
+  "titulo": "Lamentações de Jeremias - INTRODUÇÃO - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "modulo": "Wiersbe · Comentário Expositivo de Lamentações",
   "submodulo": "Estevão Daniel",
-  "size_mb": 13.6,
-  "inicio": "2026-11-09 17:14:10",
+  "size_mb": 33.3,
+  "inicio": "2026-11-09 17:14:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
