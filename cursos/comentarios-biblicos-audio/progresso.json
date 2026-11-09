@@ -577,7 +577,8 @@
   "7sNr-5SV12Y",
   "xwcZ5ocjAMs",
   "Fo4M8tbZwrk",
-  "2YB5BK_b-e0"
+  "2YB5BK_b-e0",
+  "aiQzNvgNCew"
  ],
  "historico": [
   {
@@ -6903,6 +6904,17 @@
    "palavras": 3036,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/039-salmo-37-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "2e16b07e"
+  },
+  {
+   "id": "aiQzNvgNCew",
+   "tag": "#TDED040",
+   "titulo": "Salmo 38 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:31:55",
+   "segundos": 8.7,
+   "palavras": 2746,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/040-salmo-38-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7061,13 +7073,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "2YB5BK_b-e0",
-  "tag": "#TDED039",
-  "titulo": "Salmo 37 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "aiQzNvgNCew",
+  "tag": "#TDED040",
+  "titulo": "Salmo 38 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 47.5,
-  "inicio": "2026-11-09 17:31:31",
+  "size_mb": 43.5,
+  "inicio": "2026-11-09 17:31:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
