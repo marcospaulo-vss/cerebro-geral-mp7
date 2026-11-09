@@ -52,7 +52,7 @@ atualizado: 2026-11-09
 | 41 | [Provérbios · 3. A influência da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](041-proverbios-3-a-influencia-da-justica-comentario-biblico-expositivo-de-.md) | 15:59 | 1.945 | Legenda automática do YouTube (pt-orig) |
 | 42 | [Provérbios · Desfrutando a Orientação de Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe](042-proverbios-desfrutando-a-orientacao-de-deus-comentario-biblico-exposit.md) | 01:55 | 213 | Legenda automática do YouTube (pt-orig) |
 | 43 | [Provérbios · 1. Fé · Comentário Bíblico Expositivo de Warren W. Wiersbe](043-proverbios-1-fe-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 04:58 | 598 | Legenda automática do YouTube (pt-orig) |
-| 44 | Provérbios · 2. Compromisso · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:21 | na fila | |
+| 44 | [Provérbios · 2. Compromisso · Comentário Bíblico Expositivo de Warren W. Wiersbe](044-proverbios-2-compromisso-comentario-biblico-expositivo-de-warren-w-wie.md) | 04:21 | 530 | Legenda automática do YouTube (pt-orig) |
 | 45 | Provérbios · 3. Instrução · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:16 | na fila | |
 | 46 | Provérbios · 4. Conselho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:23 | na fila | |
 | 47 | Provérbios · 5. Planos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:21 | na fila | |
