@@ -516,7 +516,8 @@
   "6A0Nnb7I1lQ",
   "WkY8vxAM-GQ",
   "hrOzsDb6kkA",
-  "1z3u_k_ypsY"
+  "1z3u_k_ypsY",
+  "GUciWbXYF1U"
  ],
  "historico": [
   {
@@ -6171,6 +6172,17 @@
    "palavras": 950,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/035-eclesiastes-3-a-sabedoria-ajuda-a-encarar-a-vida-com-mais-poder-coment.md",
+   "commit": "1fe4d6b7"
+  },
+  {
+   "id": "GUciWbXYF1U",
+   "tag": "#WBEC036",
+   "titulo": "Eclesiastes | E quanto aos perversos? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:10:20",
+   "segundos": 9.3,
+   "palavras": 370,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/036-eclesiastes-e-quanto-aos-perversos-comentario-biblico-expositivo-de-wa.md",
    "commit": ""
   }
  ],
@@ -6328,13 +6340,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "1z3u_k_ypsY",
-  "tag": "#WBEC035",
-  "titulo": "Eclesiastes | 3. A sabedoria ajuda a encarar a vida com mais poder | Comentário de Warren W. Wiersbe",
+  "msg_id": "GUciWbXYF1U",
+  "tag": "#WBEC036",
+  "titulo": "Eclesiastes | E quanto aos perversos? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 12.5,
-  "inicio": "2026-11-09 17:09:55",
+  "size_mb": 5.7,
+  "inicio": "2026-11-09 17:10:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
