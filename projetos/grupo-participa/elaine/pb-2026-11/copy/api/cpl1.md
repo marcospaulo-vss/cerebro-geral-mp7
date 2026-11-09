@@ -1,0 +1,43 @@
+---
+tipo: copy
+atualizado: 2026-11-09
+---
+
+# CPL 1 · API (09/11)
+
+Texto dos templates da Infobip (final 2976), com "encontro" no lugar de "transmissão". {{1}} = primeiro nome. Rodapé: Para parar mensagens, digite SAIR.
+
+## CPL1-API-03 · 18h30 · Falta 1 hora · ative o lembrete
+
+- Público: Todos os captados (no grupo + fora do grupo)
+- Template: pb_2026_11_cpl1_1hora_e
+- Arte: pb_cpl1_grupo_1hora_v3.jpg
+- Botão: Ativar o lembrete → https://o.patrimoniobrasil.com.br/cpl1-api-03
+
+Lembrete da sua inscrição: {{1}}, falta 1 hora para o primeiro encontro do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília).
+
+Daqui a 1 hora, você pode descobrir com calma o que muitas famílias só descobrem no pior momento.
+
+*Ative agora o lembrete* pelo botão abaixo, para entrar assim que começar.
+
+## CPL1-API-04 · 19h30 · Começou · entre agora ao vivo
+
+- Público: Todos os captados (no grupo + fora do grupo)
+- Template: pb_2026_11_cpl1_aovivo_e
+- Arte: pb_cpl1_grupo_aovivo_v3.jpg
+- Botão: Entrar ao vivo agora → https://o.patrimoniobrasil.com.br/cpl1-api-04
+
+Atualização da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil começou agora.
+
+*Entre agora ao vivo* pelo botão abaixo.
+
+## CPL1-API-05 · 20h15 · Em andamento · ainda dá tempo
+
+- Público: Todos os captados (no grupo + fora do grupo)
+- Template: pb_2026_11_cpl1_aovivo_e (mesmo texto do das 19h30, com a arte de ainda dá tempo: as 3 versões próprias viraram Marketing)
+- Arte: pb_cpl1_grupo_tempo_v3.jpg
+- Botão: Entrar ao vivo agora → https://o.patrimoniobrasil.com.br/cpl1-api-05
+
+Atualização da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil começou agora.
+
+*Entre agora ao vivo* pelo botão abaixo.

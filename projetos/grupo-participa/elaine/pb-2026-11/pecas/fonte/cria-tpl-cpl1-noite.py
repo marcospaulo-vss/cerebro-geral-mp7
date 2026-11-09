@@ -2,7 +2,8 @@
 Cria os templates, espera a aprovação e manda um teste de cada no 1203. Não dispara para a base. Uso: python3 -I cria-tpl-cpl1-noite.py
 1ª rodada (12h34): cpl1_1hora Utilidade; cpl1_aovivo e cpl1_andamento Marketing (não usar).
 2ª rodada (13h04): cpl1_aovivo_b Utilidade; cpl1_andamento_b Marketing (não usar).
-3ª rodada (13h30): cpl1_andamento_c Marketing (não usar)."""
+3ª rodada (13h30): cpl1_andamento_c Marketing (não usar).
+4ª rodada (15h): _e com "encontro" no lugar de "transmissão"."""
 import json, os, time, urllib.request, urllib.error
 IB, IK, FROM = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY'], '5521977052976'
 IB = IB if IB.startswith('http') else 'https://' + IB
@@ -11,10 +12,14 @@ H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type':
 TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
 L = 'https://o.patrimoniobrasil.com.br/'
 TPL = {
- # _c: andamento_b virou Marketing ("ainda dá tempo"); molde do aovivo_b, que passou como Utilidade.
- 'pb_2026_11_cpl1_andamento_c': ('pb_cpl1_grupo_tempo_d1b.jpg', L + 'cpl1-api-05', 'Entrar ao vivo agora',
-   'Atualização da sua inscrição: {{1}}, a primeira transmissão do Seminário Patrimônio Brasil está acontecendo agora.\n\n'
-   '*Entre ao vivo* pelo botão abaixo.'),
+ # _e (09/11 15h): "transmissão" trocado por "encontro" (pedido do Marcos Paulo), arte v3. O das 20h15 usa o aovivo_e com a arte de "ainda dá tempo".
+ 'pb_2026_11_cpl1_1hora_e': ('pb_cpl1_grupo_1hora_v3.jpg', L + 'cpl1-api-03', 'Ativar o lembrete',
+   'Lembrete da sua inscrição: {{1}}, falta 1 hora para o primeiro encontro do Seminário Patrimônio Brasil, às 19h30 (horário de Brasília).\n\n'
+   'Daqui a 1 hora, você pode descobrir com calma o que muitas famílias só descobrem no pior momento.\n\n'
+   '*Ative agora o lembrete* pelo botão abaixo, para entrar assim que começar.'),
+ 'pb_2026_11_cpl1_aovivo_e': ('pb_cpl1_grupo_aovivo_v3.jpg', L + 'cpl1-api-04', 'Entrar ao vivo agora',
+   'Atualização da sua inscrição: {{1}}, o primeiro encontro do Seminário Patrimônio Brasil começou agora.\n\n'
+   '*Entre agora ao vivo* pelo botão abaixo.'),
 }
 def req(url, body=None):
     r = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, method='POST' if body else 'GET', headers=H)
