@@ -299,7 +299,8 @@
   "BlA3qNSYnfc",
   "LaxP5Upr0pA",
   "WyHMh0duvrQ",
-  "xO5Gn2KhbC0"
+  "xO5Gn2KhbC0",
+  "5ss3mGepi0w"
  ],
  "historico": [
   {
@@ -3567,6 +3568,17 @@
    "palavras": 1474,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/029-salmo-121-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "d3f5c906"
+  },
+  {
+   "id": "5ss3mGepi0w",
+   "tag": "#WBSL030",
+   "titulo": "Salmo 120 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:40:41",
+   "segundos": 10.1,
+   "palavras": 1532,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/030-salmo-120-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3723,13 +3735,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "xO5Gn2KhbC0",
-  "tag": "#WBSL029",
-  "titulo": "Salmo 121 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "5ss3mGepi0w",
+  "tag": "#WBSL030",
+  "titulo": "Salmo 120 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 24.3,
-  "inicio": "2026-11-09 15:40:14",
+  "size_mb": 24.0,
+  "inicio": "2026-11-09 15:40:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
