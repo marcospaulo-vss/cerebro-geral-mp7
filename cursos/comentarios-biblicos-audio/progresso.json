@@ -626,7 +626,8 @@
   "fmsGZjhN5Hk",
   "vHrbDs3hscU",
   "yoU0X4a7YCM",
-  "OhR2EXY20Sw"
+  "OhR2EXY20Sw",
+  "8rw_-o9gLYc"
  ],
  "historico": [
   {
@@ -7491,6 +7492,17 @@
    "palavras": 1548,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/088-salmo-86-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "74a456ad"
+  },
+  {
+   "id": "8rw_-o9gLYc",
+   "tag": "#TDED089",
+   "titulo": "Salmo 87 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:49:49",
+   "segundos": 8.6,
+   "palavras": 500,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/089-salmo-87-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7649,13 +7661,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "OhR2EXY20Sw",
-  "tag": "#TDED088",
-  "titulo": "Salmo 86 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "8rw_-o9gLYc",
+  "tag": "#TDED089",
+  "titulo": "Salmo 87 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 25.1,
-  "inicio": "2026-11-09 17:49:23",
+  "size_mb": 8.4,
+  "inicio": "2026-11-09 17:49:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
