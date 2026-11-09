@@ -141,7 +141,7 @@ atualizado: 2026-11-09
 | 130 | [Salmo 23 - Comentário Bíblico Expositivo de Warren W. Wiersbe](130-salmo-23-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 18:32 | 2.087 | Legenda automática do YouTube (pt-orig) |
 | 131 | [Salmo 22 - Comentário Bíblico Expositivo de Warren W. Wiersbe](131-salmo-22-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 16:49 | 1.994 | Legenda automática do YouTube (pt-orig) |
 | 132 | [Salmo 21 - Comentário Bíblico Expositivo de Warren W. Wiersbe](132-salmo-21-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 06:59 | 803 | Legenda automática do YouTube (pt-orig) |
-| 133 | Salmo 20 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:14 | na fila | |
+| 133 | [Salmo 20 - Comentário Bíblico Expositivo de Warren W. Wiersbe](133-salmo-20-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 10:14 | 1.303 | Legenda automática do YouTube (pt-orig) |
 | 134 | Salmo 19 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:49 | na fila | |
 | 135 | Salmo 18 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:30 | na fila | |
 | 136 | Salmo 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:02 | na fila | |
