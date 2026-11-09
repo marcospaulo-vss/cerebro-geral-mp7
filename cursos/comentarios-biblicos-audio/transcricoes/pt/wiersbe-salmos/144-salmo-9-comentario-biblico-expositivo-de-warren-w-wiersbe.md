@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 144
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=ihyqtmwbSs0
+duracao: 10:08
+palavras: 1127
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 9 - Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=ihyqtmwbSs0)
+
+**[00:00](https://youtu.be/ihyqtmwbSs0?t=0)** o Salmo 9 comentário bíblico expositivo ordem w-11 E aí fosse deste Salmo sobre o louvor jubiloso Versículos 12 e 11 14 especialmente pelo cuidado de Deus para com Israel e seu julgamento justo das ações que atacaram seu povo e encontramos o tema do julgamento da Justiça dos Versículos 478 16 19 e 20 podemos observar a menção ao Trono de Deus Versículos 4 7 11 para uma passagem para ela ver Isaías 1515 o tema que utilizado parece do original em hebraico quer dizer a morte para o filho e Nós não sabemos De que modo se relaciona a esse sal ou talvez fosse o nome de uma melodia conhecida a qual o Salmo devia ser cantado E desde que o senhor proferiu as palavras registradas em Gênesis 3:15 em Gênesis 12 e 13 o mundo é o campo de batalha em que até hoje as forças de satanás lutam contra as forças de Deus e cujo foco é a nação de Israel ver
+
+**[01:19](https://youtu.be/ihyqtmwbSs0?t=79)** Apocalipse 12 o primeiro louvor pessoal Deus salve o rei Salmos 9 Versículo 1 ao 8 Davi oferece louvores sinceros ao Senhor Mateus 15/8 por livrá-lo e a seu exército das Nações inimigas que atacaram Israel se objetivo não é glorificar a si mesmo mas sim Honrar ao Senhor sua alegria está no senhor não apenas na Grande Vitória que lhe concedeu Filipenses 44 e seu desejo é contar a todos sobre os peitos maravilhosos de Deus ver Versículos 14 e Salmo 103 12 Salmo 117 um Salmo 138 um primeira pedro 29 e fezes 27 é o Deus altíssimo é el Elion ver Salmo 7 8 10 17 salão 1813 sábio 2017 foi esse nome que abram errou depois que Deus lhe deu vitória sobre os reis Gênesis 14 o Davi descreve a vitória no Versículo 3
+
+**[02:39](https://youtu.be/ihyqtmwbSs0?t=159)** e 6 a passagem que deve ser lida no passado pois retrocederam os meus inimigos tropeçaram e sumiram-se observe os repetidos da segunda pessoa no singular nos Versículos 4 e 5 para indicar a ação de Deus sustenta que a sentar-se e julga-se repreende as nações destrói o ímpio desapa gás o nome Deus fez os inimigos recuarem e quando estavam batendo em retirada tropeçaram e pereceram diante do Senhor o que o senhor fez isso e para guardar o direito de Davi rei sobre Israel realizar os propósitos de Deus nesse mundo a repreensão de Deus é uma expressão de sua Ira veia Salmos 25 Salmos 86 apagar um nome significa destruir de todo a pessoa lugar ou nação Salmo 83 quatro Êxodo em 1714 Doutora novinhos em 19 - Samuel 15 Deuteronômio 9 14 de outono 25/19 Deuteronômio 29 e 20 contratos da
+
+**[04:00](https://youtu.be/ihyqtmwbSs0?t=240)** obliteração das Nações o senhor e seu grande nome permanece para sempre seu trono inabalável na verdade na Vitória que recebeu de Deus da viver um retrato do julgamento e Vitória sinais Quando Deus julgará o mundo Paulo faz referência ao Versículo 8 em seu discurso em Atenas Atos dos Apóstolos em Atos do Espírito Santo em 1731 12 louvor Nacional Deus protege o povo Salmo 99 ao 20 atenção volta-se agora para o povo da terra e ao qual Davi se refere como Oprimido Versículos 9 aflito Versículo 12 necessitado Versículo 18 trata-se dos Adoradores fiéis do Deus verdadeiro perseguidos abusados e explorados pelos governantes locais por manterem firmes no Senhor ver Salmos 1017 são os 25 16 Salmos 4017 Salmo 102 um sofonias 2 3 e sofonias 31213 Davi louva ao Senhor por sua
+
+**[05:22](https://youtu.be/ihyqtmwbSs0?t=322)** Fidelidade Ao cuidar de suas ovelhas o refúgio Deus não usa abandonar Versículos 9 e 10 a primeira refúgio refere-se a um lugar alto e seguro e o segundo é uma fortaleza durante os anos do exílio Davi descobriu que as fortalezas do deserto eram lugares de segurança Mas sabia que o senhor é seu refúgio mais seguro Salmos 46 versículo 1 a expressão horas de tribulação significa literalmente momentos de extremidade a extremidade aflição ver Salmos 10 um Salmos 27 5 Salmos 37 39 Salmo 41 Salmos 73 cinco Salmo 107 seis 1319 2628 conhecer o nome de Deus ou amar o nome de Deus significa crer nele ser salvo Salmos 5 anos e salmos 69 36 Salmo 91 14 e Salmo 119 132 Primeiro Samuel 2 1211 e no seu próprio filho Matheus 2746 para que jamais abandonar seu povo O Vingador Deus Não faltará com eles ver
+
+**[06:41](https://youtu.be/ihyqtmwbSs0?t=401)** Versículos 11 ao 17 o Davi chama o remanescente sofredor para cantar louvores à Deus pois ele está a seu lado lutando suas batalhas não deixará de ouvir seus clamores e fazer justiça no seu povo em seu favor é o chamado de Israel é dar testemunhas Nações de que Jeová é o único e verdadeiro Deus vivo Salmos 1849 Salmos 44 anos e salmos 57 9 Salmo 106 27 Isaías 42 seis Isaías 49 6 ar que estava em Jerusalém de modo que Deus encontrava-se em seu trono em Israel requer o sangue quer dizer conduzir uma investigação oficial sobre o homicídio e determinar Quem é o culpado do crime simbolizado pela presença de sangue em sua casa e Deuteronômio 22 8 nas mãos Ezequiel 3 17 21 Ezequiel 33 1 ao 9 ou sobre a cabeça atos 18 6 e jeans 95 de Gênesis 10 três Israel não possui uma força policial
+
+**[07:59](https://youtu.be/ihyqtmwbSs0?t=479)** e faz um parente próximo poderia vingar o homicídio de um membro da família assim Deus separou a 6 cidades de refúgio onde as pessoas que mataram alguém é acidentalmente poderiam se abrigar números 35 porem quando Davi ao Vingador tem todas as evidências de que precisa para encontrar e castigar os pecadores Rebeldes o remanescente sofrido hora o Senhor nos Versículos 13 a 17 pedindo para se livrado das portas da Morte e do inferno Shell o mundo dos mortos ver o Salmo 107 18 Jó 1716 j38 17 Isaías 38 10 e colocados nas portas de Sião Versículo 14 da morte para a vida também pedem a Deus que pegue seus inimigos em suas próprias armadilhas Versículos 15 e 16 versão no set 14 16 e por fim entregue a cova o céu o termo aqui empregado original em hebraico pode significar meditação o ou ainda se uma referência aos o
+
+**[09:19](https://youtu.be/ihyqtmwbSs0?t=559)** solene dos instrumentos de acompanhamento e o conquistador Deus não se esquece deles Versículo 18 ao 20 as palavras levanta-te Senhor e lembram a marcha da Conquista de Israel números 1035 Quando Deus foi adiante de seu povo para derrotar os inimigos o mortal no Versículo 19 é o homem fraco e frágil do original fato que os pecadores recusam-se admitir como Veremos no Salmo 10 um dia o senhor colocará os Rebeldes em seu devido lugar e eles descobriram que não passam de pó
