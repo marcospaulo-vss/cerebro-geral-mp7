@@ -115,7 +115,7 @@ atualizado: 2026-11-09
 | 104 | [Salmo 102 · O tesouro de Davi · Charles H. Spurgeon](104-salmo-102-o-tesouro-de-davi-charles-h-spurgeon.md) | 28:24 | 2.938 | Legenda automática do YouTube (pt-orig) |
 | 105 | [Salmo 103 · O tesouro de Davi · Charles H. Spurgeon](105-salmo-103-o-tesouro-de-davi-charles-h-spurgeon.md) | 31:34 | 4.089 | Legenda automática do YouTube (pt-orig) |
 | 106 | [Salmo 104 · O tesouro de Davi · Charles H. Spurgeon](106-salmo-104-o-tesouro-de-davi-charles-h-spurgeon.md) | 45:35 | 5.256 | Legenda automática do YouTube (pt-orig) |
-| 107 | Salmo 105 · O tesouro de Davi · Charles H. Spurgeon | 1:03:03 | na fila | |
+| 107 | [Salmo 105 · O tesouro de Davi · Charles H. Spurgeon](107-salmo-105-o-tesouro-de-davi-charles-h-spurgeon.md) | 1:03:03 | 7.537 | Legenda automática do YouTube (pt-orig) |
 | 108 | Salmo 106 · O tesouro de Davi · Charles H. Spurgeon | 51:29 | na fila | |
 | 109 | Salmo 107 · O tesouro de Davi · Charles H. Spurgeon | 20:05 | na fila | |
 | 110 | Salmo 108 · O tesouro de Davi · Charles H. Spurgeon | 16:27 | na fila | |
