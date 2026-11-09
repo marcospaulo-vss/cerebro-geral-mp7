@@ -403,7 +403,8 @@
   "defWcxIzIC4",
   "RyYaZ7xX0x0",
   "MgQxm-iUTgM",
-  "gShNUmsftq4"
+  "gShNUmsftq4",
+  "isbUhr9FZz4"
  ],
  "historico": [
   {
@@ -4815,6 +4816,17 @@
    "palavras": 2959,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/134-salmo-19-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "8605fe4b"
+  },
+  {
+   "id": "isbUhr9FZz4",
+   "tag": "#WBSL135",
+   "titulo": "Salmo 18 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:17:58",
+   "segundos": 8.3,
+   "palavras": 1992,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/135-salmo-18-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4972,13 +4984,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "gShNUmsftq4",
-  "tag": "#WBSL134",
-  "titulo": "Salmo 19 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "isbUhr9FZz4",
+  "tag": "#WBSL135",
+  "titulo": "Salmo 18 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 49.1,
-  "inicio": "2026-11-09 16:17:35",
+  "size_mb": 32.0,
+  "inicio": "2026-11-09 16:17:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
