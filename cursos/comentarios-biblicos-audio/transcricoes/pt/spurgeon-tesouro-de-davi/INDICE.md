@@ -17,7 +17,7 @@ atualizado: 2026-11-09
 | 6 | [Salmo 5 · O tesouro de Davi · Charles H. Spurgeon](006-salmo-5-o-tesouro-de-davi-charles-h-spurgeon.md) | 25:58 | 2.906 | Legenda automática do YouTube (pt-orig) |
 | 7 | [Salmo 6 · O tesouro de Davi · Charles H. Spurgeon](007-salmo-6-o-tesouro-de-davi-charles-h-spurgeon.md) | 19:27 | 2.194 | Legenda automática do YouTube (pt-orig) |
 | 8 | [Salmo 7 · O tesouro de Davi · Charles H. Spurgeon](008-salmo-7-o-tesouro-de-davi-charles-h-spurgeon.md) | 13:31 | 1.498 | Legenda automática do YouTube (pt-orig) |
-| 9 | Salmo 8 · O tesouro de Davi · Charles H. Spurgeon | 18:46 | na fila | |
+| 9 | [Salmo 8 · O tesouro de Davi · Charles H. Spurgeon](009-salmo-8-o-tesouro-de-davi-charles-h-spurgeon.md) | 18:46 | 2.083 | Legenda automática do YouTube (pt-orig) |
 | 10 | Salmo 9 · O tesouro de Davi · Charles H. Spurgeon | 21:38 | na fila | |
 | 11 | Salmo 10 · O tesouro de Davi · Charles H. Spurgeon | 25:21 | na fila | |
 | 12 | Salmo 11 · O tesouro de Davi · Charles H. Spurgeon | 24:10 | na fila | |
