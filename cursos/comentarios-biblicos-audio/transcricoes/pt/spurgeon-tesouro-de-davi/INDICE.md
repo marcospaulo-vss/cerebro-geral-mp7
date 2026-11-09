@@ -126,7 +126,7 @@ atualizado: 2026-11-09
 | 115 | [Salmo 113 · O tesouro de Davi · Charles H. Spurgeon](115-salmo-113-o-tesouro-de-davi-charles-h-spurgeon.md) | 16:30 | 1.927 | Legenda automática do YouTube (pt-orig) |
 | 116 | [Salmo 114 · O tesouro de Davi · Charles H. Spurgeon](116-salmo-114-o-tesouro-de-davi-charles-h-spurgeon.md) | 18:53 | 2.326 | Legenda automática do YouTube (pt-orig) |
 | 117 | [Salmo 115 · O tesouro de Davi · Charles H. Spurgeon](117-salmo-115-o-tesouro-de-davi-charles-h-spurgeon.md) | 22:32 | 2.496 | Legenda automática do YouTube (pt-orig) |
-| 118 | Salmo 116 · O tesouro de Davi · Charles H. Spurgeon | 34:27 | na fila | |
+| 118 | [Salmo 116 · O tesouro de Davi · Charles H. Spurgeon](118-salmo-116-o-tesouro-de-davi-charles-h-spurgeon.md) | 34:27 | 4.122 | Legenda automática do YouTube (pt-orig) |
 | 119 | Salmo 117 · O tesouro de Davi · Charles H. Spurgeon | 05:48 | na fila | |
 | 120 | Salmo 118 · O tesouro de Davi · Charles H. Spurgen | 38:33 | na fila | |
 | 121 | Salmo 119:1-32 · O tesouro de Davi  · Charles H. Spurgeon | 1:13:11 | na fila | |

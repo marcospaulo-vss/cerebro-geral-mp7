@@ -655,7 +655,8 @@
   "Ms6goc5Zjas",
   "SEBo9R1eKcg",
   "E9Rj-V4w73U",
-  "zweYcz4I7as"
+  "zweYcz4I7as",
+  "H4zFNjTejYo"
  ],
  "historico": [
   {
@@ -7839,6 +7840,17 @@
    "palavras": 2496,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/117-salmo-115-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "90fde07e"
+  },
+  {
+   "id": "H4zFNjTejYo",
+   "tag": "#TDED118",
+   "titulo": "Salmo 116 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 18:07:47",
+   "segundos": 8.4,
+   "palavras": 4122,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/118-salmo-116-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7997,13 +8009,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "zweYcz4I7as",
-  "tag": "#TDED117",
-  "titulo": "Salmo 115 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "H4zFNjTejYo",
+  "tag": "#TDED118",
+  "titulo": "Salmo 116 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 41.3,
-  "inicio": "2026-11-09 18:07:23",
+  "size_mb": 63.1,
+  "inicio": "2026-11-09 18:07:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
