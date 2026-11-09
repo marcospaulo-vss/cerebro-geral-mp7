@@ -481,7 +481,8 @@
   "Tn4wq4M7Sn4",
   "82MOizIbsXc",
   "cUwwYtGJ0kg",
-  "RxWRmFgGFiU"
+  "RxWRmFgGFiU",
+  "R8KiRDJPUto"
  ],
  "historico": [
   {
@@ -5751,6 +5752,17 @@
    "palavras": 1154,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/060-proverbios-4-aplicacao-comentario-biblico-expositivo-de-warren-w-wiers.md",
+   "commit": "0ff8a72e"
+  },
+  {
+   "id": "R8KiRDJPUto",
+   "tag": "#WBEC001",
+   "titulo": "Eclesiastes | Esboço | Comentário Bíblico Expositivo de Warren W. Wiesbe",
+   "fim": "2026-11-09 16:58:37",
+   "segundos": 9.5,
+   "palavras": 586,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/001-eclesiastes-esboco-comentario-biblico-expositivo-de-warren-w-wiesbe.md",
    "commit": ""
   }
  ],
@@ -5908,13 +5920,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "RxWRmFgGFiU",
-  "tag": "#WBPV060",
-  "titulo": "Provérbios | 4. Aplicação | Comentário Bíblico Expositivo de Warren W. Wiersbe",
-  "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
+  "msg_id": "R8KiRDJPUto",
+  "tag": "#WBEC001",
+  "titulo": "Eclesiastes | Esboço | Comentário Bíblico Expositivo de Warren W. Wiesbe",
+  "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.7,
-  "inicio": "2026-11-09 16:58:08",
+  "size_mb": 9.4,
+  "inicio": "2026-11-09 16:58:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

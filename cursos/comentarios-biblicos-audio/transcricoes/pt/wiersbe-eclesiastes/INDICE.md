@@ -1,0 +1,62 @@
+---
+tipo: indice
+atualizado: 2026-11-09
+---
+
+# Wiersbe · Comentário Expositivo de Eclesiastes
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Eclesiastes · Esboço · Comentário Bíblico Expositivo de Warren W. Wiesbe](001-eclesiastes-esboco-comentario-biblico-expositivo-de-warren-w-wiesbe.md) | 05:08 | 586 | Legenda automática do YouTube (pt-orig) |
+| 2 | Eclesiastes · Introdução · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:19 | na fila | |
+| 3 | Eclesiastes · Vale a pena viver? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:05 | na fila | |
+| 4 | Eclesiastes · 1. O autor · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:38 | na fila | |
+| 5 | Eclesiastes · 2. O Objetivo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:47 | na fila | |
+| 6 | Eclesiastes · 3. A análise · Comentário Bíblico Expositivo de Warren W. Wiersbe | 00:58 | na fila | |
+| 7 | Eclesiastes · Os ciclos da Vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:23 | na fila | |
+| 8 | Eclesiastes · 1. Nada Muda · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:58 | na fila | |
+| 9 | Eclesiastes · 2. Nada é novo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:53 | na fila | |
+| 10 | Eclesiastes · 3. Nada é compreensível · Comentário Bíblico Expositivo de Warren W. Wiesbe | 12:00 | na fila | |
+| 11 | Eclesiastes · Desgostoso com a vida? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:21 | na fila | |
+| 12 | Eclesiastes · 1. Ele provou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:51 | na fila | |
+| 13 | Eclesiastes · 2. Ele aborreceu a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:59 | na fila | |
+| 14 | Eclesiastes · 3. Ele aceitou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:31 | na fila | |
+| 15 | Eclesiastes · Tempo e trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:40 | na fila | |
+| 16 | Eclesiastes · 1. Olhar para o alto: Deus ordena o tempo · Comentário Bíblico de W. W. Wiersbe | 08:39 | na fila | |
+| 17 | Eclesiastes · 2. Olhar para dentro: a eternidade em nosso coração · Comentário de Warren W. Wiersbe | 07:29 | na fila | |
+| 18 | Eclesiastes · 3. Olhar adiante: a morte é certa para todos · Comentário Expositivo Warren W. Wiersbe | 08:00 | na fila | |
+| 19 | Eclesiastes · 1. O tribunal · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:28 | na fila | |
+| 20 | Eclesiastes · A vida não é justa · Comentário Bíblico Expositivo de Warren W. Wiesbe | 02:04 | na fila | |
+| 21 | Eclesiastes · 2. O mercado de trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:53 | na fila | |
+| 22 | Eclesiastes · 3. A estrada · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:29 | na fila | |
+| 23 | Eclesiastes · 4. O palácio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:25 | na fila | |
+| 24 | Eclesiastes · 6. Pega ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 00:46 | na fila | |
+| 25 | Eclesiastes · 1. Não defraudar o Senhor · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:00 | na fila | |
+| 26 | Eclesiastes · 2. Não defraudar a outros · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:53 | na fila | |
+| 27 | Eclesiastes · 3. Não defraudar a si mesmo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:42 | na fila | |
+| 28 | Eclesiastes · A vida é uma rua sem saída? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:10 | na fila | |
+| 29 | Eclesiastes · 1. Riquezas sem prazer · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:41 | na fila | |
+| 30 | Eclesiastes · 2. Trabalho sem satisfação · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:53 | na fila | |
+| 31 | Eclesiastes · 3. Perguntas sem respostas · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:04 | na fila | |
+| 32 | Eclesiastes · Como melhorar de vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:34 | na fila | |
+| 33 | Eclesiastes · 1. A sabedoria pode melhorar a qualidade de vida · Comentário Warren W. Wiersbe | 12:11 | na fila | |
+| 34 | Eclesiastes · 2. sabedoria ajuda a ver a vida com clareza · Comentário Expositivo Warren W. Wiersbe | 09:21 | na fila | |
+| 35 | Eclesiastes · 3. A sabedoria ajuda a encarar a vida com mais poder · Comentário de Warren W. Wiersbe | 06:49 | na fila | |
+| 36 | Eclesiastes · E quanto aos perversos? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:07 | na fila | |
+| 37 | Eclesiastes · 1. Autoridade · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:33 | na fila | |
+| 38 | Eclesiastes · 2. Injustiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:06 | na fila | |
+| 39 | Eclesiastes · 10. O encontro com o último inimigo · Comentário Bíblico de Warren W. Wiesbe | 03:39 | na fila | |
+| 40 | Eclesiastes · 1. A morte é inevitável · Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:20 | na fila | |
+| 41 | 2. A vida é imprevisível · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:10 | na fila | |
+| 42 | Eclesiastes · 11. Um pouco de estultícia, muito perigo · Comentário Expositivo de Warren W. Wiersbe | 02:44 | na fila | |
+| 43 | 1. O governante estulto · Comentário Bíblico Expositivo de Warren W. Wersbe | 03:51 | na fila | |
+| 44 | 2. Trabalhadores estultos · Comentário Bíblico Expositivo de Warren W. Wiesbe | 04:28 | na fila | |
+| 45 | 3. Faladores estultos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:13 | na fila | |
+| 46 | 4. Autoridades estultas · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:26 | na fila | |
+| 47 | Eclesiastes · 12. A essência da vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:49 | na fila | |
+| 48 | 1. A vida é uma aventura: viva pela fé · Bíblia King James Atualizada (KJA) | 08:27 | na fila | |
+| 49 | 2. A vida é uma dádiva: desfrute-a · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:33 | na fila | |
+| 50 | 3. A vida é uma escola: aprenda suas lições · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:13 | na fila | |
+| 51 | 4. A vida é um exercício de mordomia: tema a Deus · Comentário Bíblico de Warren W. Wiersbe | 07:27 | na fila | |
