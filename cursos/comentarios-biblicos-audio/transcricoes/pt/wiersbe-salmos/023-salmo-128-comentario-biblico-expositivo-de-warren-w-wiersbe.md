@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 23
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=hC8QGLRbqs4
+duracao: 10:03
+palavras: 1116
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 128 | Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=hC8QGLRbqs4)
+
+**[00:00](https://youtu.be/hC8QGLRbqs4?t=0)** o Salmo 128 comentário bíblico expositivo o ordem w Jackson Olá Boa Vista que as famílias viajavam juntas para Jerusalém nada mais apropriado do que a vir outro Salmo dedicada aos pais EA seus filhos e o Salmo 127 É trata os fios com uma rica herança e como flechas para derrotar o inimigo Salmo 127 Versículo 3 ao 5 e esse só usa imagens do campo tanto para a esposa quanto para os filhos em quatro ocasiões pode-se encontrar nos Versículos a ideia de benção sendo empregados dois termos hebraicos para esse conceito e nos Versículos 1 e 2 a palavra usada ali acham traduzida frequentemente por com frequência por feliz o bem-aventurado gênesis 30 12 ou 13 nos Versículos 4 e 5 a palavra usada barato que significa abençoado e do Senhor segundo termo é usado pelo Senhor quando abençoa seu povo e o primeiro descreve os benefícios decorrentes do fato de um povo agradar
+
+**[01:20](https://youtu.be/hC8QGLRbqs4?t=80)** ao Senhor e assim como o Salmo 127 Jeremias 29 do 4 ao 7 esse sal vou falar de proteção no ciclo trabalho Versículo dois família versículo 3 4 e 6 e da benção de Deus a Jerusalém Versículo 5 e apesar de o salmista incluir todos os que temem ao Senhor versículo um os alma dirigido especificamente ao homem da casa Versículo 3 vemos um homem e uma mulher felizes ao passar por diversos estágios da Vida primeiro um casal piedoso Salmo 128 no antigo Oriente próximo a maioria dos casamentos eram arranjados pelos pais é mas a história de Jacó Gênesis 28 Capítulo 28 acabe 30 e história de Rute mostram que esses casamentos não era absolutamente desprovido de amor e este Salmo temos um casal de israelitas que temia verdadeiramente ao Senhor e desejava estabelecer um lá que pudesse ser abençoado por Jeová o primeiro ao Senhor significava significa reverenciá-lo e procurar e agradar obedecendo a sua palavra o
+
+**[02:40](https://youtu.be/hC8QGLRbqs4?t=160)** contexto é a aliança de Deus com Israel Levíticos Capítulo 26 e Deuteronômio Capítulo 28 Capítulo 30 seu povo fosse obediente Deus suprirá suas necessidades mas se desobedecesse eles os disciplinaria trata-se da versão do antigo testamento para Mateus 6:33 e para que um casamento seja feliz é preciso haver três pessoas um homem e uma mulher que ama a Deus um homem e uma mulher que ama a Deus e o senhor aquele que fez primeiro casamento aquele que fez o primeiro casamento no Jardim do Éden e para que um casamento seja feliz e é preciso Havia três pessoas um homem e uma mulher que amam a Deus o senhor é aquele que fez o primeiro casamento no Jardim do Éden segundo trabalhadores bem sucedidos Salmo 128 Versículo dois é o senhor outros dá a seu povo força para adquirires riquezas Deuteronômio 18 18 como é fácil nos enganarmos e pensar nos que nosso planejamento
+
+**[03:59](https://youtu.be/hC8QGLRbqs4?t=239)** nossas aptidões e trabalha o ar do foram responsáveis por tudo o que é alisante como vimos o SAMU anterior se a bença do Senhor em todo nosso trabalho em vão a camisa ele tá deveria dar o dízimo ao Senhor Mas o senhor desejava que os trabalhadores compartilhassem uns com os outros o fruto e do seu trabalho e se a nação se voltasse para outros Deuses alguns dos ar o uso do julgamento do Senhor seria o lar e o campo Levítico 26 14 21 28 do 3054 terceiro pais felizes Salmo 128 Versículo 34 as tampas Videiras quando as Oliveiras eram importantes para a economia de Israel sendo que dos frutos da videira produziriam se o vinho e das Oliveiras consumir a seus frutos e se o azeite são 104 Versículo 14 e 15 a videira EA Oliveira são usadas para ilustrar o amor do marido por sua esposa cântico de Salomão Versículo Capítulo 7 Versículo 6 a 9 em Israel os casais
+
+**[05:20](https://youtu.be/hC8QGLRbqs4?t=320)** desejaram desejaram de famílias grandes e consideravam cada filho uma benção do Senhor é a expressão no interior hoje a tua casa é florecer refere-se aos aposentos da esposa na parte posterior da Tenda onde ficava o mais afastado possível da entrada e a esposa fiel não é infeliz em seu próprio Lar cuidando um dos filhos que amam a com tanto carinho e a esposa fiel deixa a segurança EA santidade de seus aposentos e sai em busca de vítimas a esposa infiel deixa a segurança EA santidade de seu seus aposentos da sua casa e sai em busca de vítimas provérbios Capítulo 7 Versículo 10 ao 13 e os brotos os filhos rebentos da Oliveira ao redor da base da árvore são viçosas e cheios de vigor e retratam os filhos ao redor da mesa da família e é preciso paciência para cuidar das crianças enquanto estão crescendo e mais tarde esforços são gratificantes a essas famílias da antiguidade ficariam
+
+**[06:41](https://youtu.be/hC8QGLRbqs4?t=401)** está e Cida se visitasse Olá moderno dos dias de hoje e vi sim Pais e Filhos espalhados pela casa raramente fazendo a refeição juntos e sem pressa o quarto cidadãos produtivos Salmo 128 Versículo 5 e o povo de Israel orgulhava-se de sua herança e desejava que Deus concedesse tudo o que havia de melhor para Jerusalém não sabiam como Sião usa Henrique e Cia Esse é um Anseio era que cada criança não a sua nação e oraste pela paz e prosperidade de Israel e de Jerusalém em vários Salmos terminam com oração pela terra e pela cidade o Salmo 14 7 salmo 25 22 Salmos 72 1819 Salmo 106 48 Salmo 130 versículo 7 8 Salmo 125 por 55 Salmo 121 Versículo 3 sal 134 Versículo 3 Salmos 35 Versículo 21 São 148 este 14 é o verdadeiro patriotismo começa em
+
+**[08:03](https://youtu.be/hC8QGLRbqs4?t=483)** casa e onde o amor a Deus se entrelaça com amor à família e já Pátria 15 a voz satisfeitos Salmo 128 Versículo 6 fim do noivado aos netos e apenas 6 Versículos o ou o tempo voa esse Salmo apresenta Três Gerações todas tementes ao Senhor nossa tendência é lembrar que Deus julga a gerações subsequentes caso imitem os pecados de seus antepassados É mas não podemos esquecer que ele também transmitir bênçãos de uma geração para outra quando os antepassados foram Almir Santos e piedosos o peso 34 6 e 7 números Capítulo 14 Versículo 18 Versículo 19 Deuteronômio Capítulo 5 Deuteronômio Capítulo 5 Versículo 19 Versículo 10 muitas vezes e a terceira geração que abandonam a fé
+
+**[09:21](https://youtu.be/hC8QGLRbqs4?t=561)** juízes Capítulo 2 de modo que devemos orar constantemente por nossos filhos e netos e pedindo ao senhor que mantenha sobre ele sua boa mão abençoando a vida deles para sua glória feliz oração e cujo Deus é o Senhor os salmos 33 o Versículo 12 E aí
