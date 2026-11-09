@@ -50,7 +50,7 @@ atualizado: 2026-11-09
 | 39 | [Eclesiastes · 10. O encontro com o último inimigo · Comentário Bíblico de Warren W. Wiesbe](039-eclesiastes-10-o-encontro-com-o-ultimo-inimigo-comentario-biblico-de-w.md) | 03:39 | 429 | Legenda automática do YouTube (pt-orig) |
 | 40 | [Eclesiastes · 1. A morte é inevitável · Comentário Bíblico Expositivo de Warren W. Wiersbe](040-eclesiastes-1-a-morte-e-inevitavel-comentario-biblico-expositivo-de-wa.md) | 17:20 | 2.226 | Legenda automática do YouTube (pt-orig) |
 | 41 | [2. A vida é imprevisível · Comentário Bíblico Expositivo de Warren W. Wiersbe](041-2-a-vida-e-imprevisivel-comentario-biblico-expositivo-de-warren-w-wier.md) | 06:10 | 820 | Legenda automática do YouTube (pt-orig) |
-| 42 | Eclesiastes · 11. Um pouco de estultícia, muito perigo · Comentário Expositivo de Warren W. Wiersbe | 02:44 | na fila | |
+| 42 | [Eclesiastes · 11. Um pouco de estultícia. muito perigo · Comentário Expositivo de Warren W. Wiersbe](042-eclesiastes-11-um-pouco-de-estulticia-muito-perigo-comentario-expositi.md) | 02:44 | 311 | Legenda automática do YouTube (pt-orig) |
 | 43 | 1. O governante estulto · Comentário Bíblico Expositivo de Warren W. Wersbe | 03:51 | na fila | |
 | 44 | 2. Trabalhadores estultos · Comentário Bíblico Expositivo de Warren W. Wiesbe | 04:28 | na fila | |
 | 45 | 3. Faladores estultos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:13 | na fila | |

@@ -522,7 +522,8 @@
   "cISL79cRmYc",
   "vCFU7tpHiPA",
   "Uh0DIYsHvyY",
-  "sOUXGAkfaQY"
+  "sOUXGAkfaQY",
+  "KEwd3ZjuvXw"
  ],
  "historico": [
   {
@@ -6243,6 +6244,17 @@
    "palavras": 820,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/041-2-a-vida-e-imprevisivel-comentario-biblico-expositivo-de-warren-w-wier.md",
+   "commit": "84826826"
+  },
+  {
+   "id": "KEwd3ZjuvXw",
+   "tag": "#WBEC042",
+   "titulo": "Eclesiastes | 11. Um pouco de estultícia, muito perigo | Comentário Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:11:59",
+   "segundos": 8.6,
+   "palavras": 311,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/042-eclesiastes-11-um-pouco-de-estulticia-muito-perigo-comentario-expositi.md",
    "commit": ""
   }
  ],
@@ -6400,13 +6412,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "sOUXGAkfaQY",
-  "tag": "#WBEC041",
-  "titulo": "2. A vida é imprevisível | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "KEwd3ZjuvXw",
+  "tag": "#WBEC042",
+  "titulo": "Eclesiastes | 11. Um pouco de estultícia, muito perigo | Comentário Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 11.3,
-  "inicio": "2026-11-09 17:11:35",
+  "size_mb": 5.0,
+  "inicio": "2026-11-09 17:11:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
