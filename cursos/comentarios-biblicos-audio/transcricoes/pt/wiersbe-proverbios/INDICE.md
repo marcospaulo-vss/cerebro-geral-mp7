@@ -42,7 +42,7 @@ atualizado: 2026-11-09
 | 31 | [Provérbios · 2. Pais e Filhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](031-proverbios-2-pais-e-filhos-comentario-biblico-expositivo-de-warren-w-w.md) | 12:41 | 1.523 | Legenda automática do YouTube (pt-orig) |
 | 32 | [Provérbios · 3. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](032-proverbios-3-amigos-e-vizinhos-comentario-biblico-expositivo-de-warren.md) | 14:16 | 1.722 | Legenda automática do YouTube (pt-orig) |
 | 33 | [Provérbios · Uma questão de vida ou morte · As Palavras · Comentário Bíblico de Warren W. Wiersbe](033-proverbios-uma-questao-de-vida-ou-morte-as-palavras-comentario-biblico.md) | 01:38 | 207 | Legenda automática do YouTube (pt-orig) |
-| 34 | Provérbios · 1. As palavras são uma dádiva extraordinária de Deus · Comentário de Warren W. Wiersbe | 07:43 | na fila | |
+| 34 | [Provérbios · 1. As palavras são uma dádiva extraordinária de Deus · Comentário de Warren W. Wiersbe](034-proverbios-1-as-palavras-sao-uma-dadiva-extraordinaria-de-deus-comenta.md) | 07:43 | 946 | Legenda automática do YouTube (pt-orig) |
 | 35 | Provérbios · 2. As palavras podem ser usadas para fazer o bem · Comentário Bíblico Warren W. Wiersbe | 13:03 | na fila | |
 | 36 | Provérbios · 3. As palavras podem ser usadas para fazer o mal · Comentário Bíblico Warren W. Wiersbe | 14:22 | na fila | |
 | 37 | Provérbios · 4. Somente Deus pode nos ajudar a usar as palavras para fazer o bem · Warren W. Wiersbe | 08:30 | na fila | |
