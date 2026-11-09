@@ -1,0 +1,31 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Eclesiastes"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 29
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=fOhuRP7OwuI
+duracao: 06:41
+palavras: 905
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Eclesiastes | 1. Riquezas sem prazer | Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Eclesiastes, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=fOhuRP7OwuI)
+
+**[00:00](https://youtu.be/fOhuRP7OwuI?t=0)** Um, riqueza sem prazer, Eclesiastes 6, versículo 1 ao 6. Que tristeza quando alguém possui todos os recursos para ter uma vida de satisfação e, no entanto, por algum motivo, não é capaz de desfrutar tudo isso. Muitos trabalharam arduamente, esperando com ansiedade uma aposentadoria confortável, mas acabaram tendo um ataque cardíaco que provocou invalidez ou morte. Ou talvez a tranquilidade da aposentadoria tenha sido perturbada por uma crise na família que, aos poucos, fez esvair o dinheiro e as forças dos envolvidos. Por que essas coisas acontecem? Salomão menciona esse assunto em Eclesiastes 5:19 ou deixa subentendido em Eclesiastes 3:13. Para ele, havia um princípio básico segundo o qual ninguém é capaz de gozar as dádivas de Deus sem o Deus que concede as dádivas. Desfrutar as dádivas sem o doador é idolatria, algo que nunca satisfaz o coração humano. O prazer sem Deus é apenas entretenimento, não traz satisfação alguma. Porém, o prazer com Deus é enriquecimento e traz verdadeira alegria e satisfação. É possível que o versículo 2 descreva
+
+**[01:18](https://youtu.be/fOhuRP7OwuI?t=78)** uma situação hipotética ou talvez seja algo ocorrido com alguém que Salomão conhecia. O fato de Deus ter dado riquezas, prosperidade e honra a Salomão, 2 Crônicas 1:11, torna esse relato ainda mais significativo para o rei. Feliz é aquele ao qual não falta coisa alguma, mas é infeliz, mas infeliz é aquele que não consegue desfrutar as bênçãos da vida. O que impede essa pessoa de gozar a vida? Talvez problemas em seu lar, Provérbios 15:16, 17, Provérbios 17:1. 1. Enfermidades ou mesmo a morte, Lucas 12, 20. A pessoa descrita no versículo 2 não tem herdeiros, de modo que um desconhecido adquire seus bens e os desfruta. Parece tudo extremamente fútil. O que Salomão está nos dizendo? Desfrute as bençãos de Deus agora e seja agradecido por todas elas. Não planeje viver, comece a viver agora. Contente-se com o que ele lhe dá e use tudo para a glória de Deus. Os versículos 3 a 6 tratam, sem dúvida alguma, de um caso hipotético, pois ninguém vive 2000 anos e nenhum casamento monogâmico gera 100 filhos.
+
+**[02:37](https://youtu.be/fOhuRP7OwuI?t=157)** Roboão, filho de Salomão, teve 88 filhos, mas era casado com 18 mulheres e tinha 60 concubinas. Tal pai, tal filho, 2ª Crônicas 11, 21. Evidente que o pregador está exagerando a fim de deixar sua mensagem clara. Por mais riquezas que uma pessoa tenha, se não puder desfrutá-las, seria melhor que nem houvesse nascido. Vemos aqui um homem com recursos abundantes e uma grande família. Duas coisas que, para os israelitas do Antigo Testamento, eram sinais do favor especial de Deus. Mas sua família não o ama, pois quando morre, nem sequer é pranteado. É isso que significa a oração não tiver sepultura, Jeremias 22, versículo 18, versículo 19. Seus parentes o cercavam apenas para usar seu dinheiro, Eclesiastes 5, 11, e se perguntavam quanto tempo levaria para esse homem idoso morrer. Quando, por fim, ele morre, os parentes mal podem esperar para ler o testamento. Na verdade, esse homem rico era pobre. Por algum motivo, talvez enfermidade, não pode aproveitar seu dinheiro. Não poderia aproveitar seu dinheiro. Também não poderia desfrutar sua grande
+
+**[03:55](https://youtu.be/fOhuRP7OwuI?t=235)** família. Pois não havia amor em seu lar. Seus familiares nem choraram quando o homem morreu. Salomão chega à conclusão de que teria sido melhor se esse homem não tivesse, não houvesse nascido. Ou que houvesse nascido morto. Jó, capítulo 3. Nem sempre os israelitas daquela época davam nome a uma criança natimorta. Assim, ela não era lembrada. Acreditava-se que essa era uma forma de encorajar os pais a superar sua tristeza mais rapidamente. Pois de balde vem o aborto. E em trevas se vai. De trevas se cobre o seu nome. Versículo 4. Em meu ministério pastoral, ouvi pais e avós perguntarem: "Por que Deus permite que uma criança seja concebida se ela não vai sobreviver?" Salomão pergunta: "Por que Deus permite que esse homem tivesse riquezas e uma grande família se não era capaz de desfrutar tudo isso?" Há quem argumente que existir é melhor do que não existir e que uma vida difícil é melhor do que não ter vida alguma. É possível que Salomão concordasse, pois "mais vale um cão vivo do que um leão morto". Eclesiastes 9:6.
+
+**[05:13](https://youtu.be/fOhuRP7OwuI?t=313)** Salomão, porém, não está tratando do problema de a existência ser melhor que a inexistência. Antes, quer saber se existe algum propósito por trás do sistema aparentemente desequilibrado das coisas. Ao examinar a vida debaixo do sol, não encontra motivo algum para uma pessoa receber riquezas e, no entanto, ser privada de gozá-las. A capacidade de desfrutar a vida vem de dentro do ser. É uma questão de caráter, não de circunstâncias. Porque aprendi a viver contente em toda e qualquer situação. Paulo escreve aos Filipenses, Filipenses 4:11. O termo grego autarkes, traduzido por contente, transmite a ideia de completo, adequado, que não precisa de coisa alguma de fora. Paulo trazia dentro de si todos os recursos de que precisava para encarar a vida com coragem e superar as dificuldades. Tudo posso naquele que me fortalece, Filipenses 4:13. O homem de 2.000 anos e o natimorto acabaram no mesmo lugar, a sepultura. Mais uma vez, o pregador confronta seus ouvintes com a certeza da morte e a futilidade da vida sem Deus. Assim, ele os prepara para a conclusão do tema quando encerrar seu sermão
+
+**[06:31](https://youtu.be/fOhuRP7OwuI?t=391)** e os incentivar a confiar em Deus. Eclesiastes 11:9 até Eclesiastes 12: 14.

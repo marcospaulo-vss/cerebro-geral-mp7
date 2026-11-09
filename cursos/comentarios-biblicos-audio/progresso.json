@@ -509,7 +509,8 @@
   "ZzPzEmkNflU",
   "m0ykPhMfii8",
   "wKCLok-hpuA",
-  "HTVlvz7Loso"
+  "HTVlvz7Loso",
+  "fOhuRP7OwuI"
  ],
  "historico": [
   {
@@ -6087,6 +6088,17 @@
    "palavras": 346,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/028-eclesiastes-a-vida-e-uma-rua-sem-saida-comentario-biblico-expositivo-d.md",
+   "commit": "b0fc87f9"
+  },
+  {
+   "id": "fOhuRP7OwuI",
+   "tag": "#WBEC029",
+   "titulo": "Eclesiastes | 1. Riquezas sem prazer | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:08:24",
+   "segundos": 10.2,
+   "palavras": 905,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/029-eclesiastes-1-riquezas-sem-prazer-comentario-biblico-expositivo-de-war.md",
    "commit": ""
   }
  ],
@@ -6244,13 +6256,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "HTVlvz7Loso",
-  "tag": "#WBEC028",
-  "titulo": "Eclesiastes | A vida é uma rua sem saída? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "fOhuRP7OwuI",
+  "tag": "#WBEC029",
+  "titulo": "Eclesiastes | 1. Riquezas sem prazer | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.8,
-  "inicio": "2026-11-09 17:07:59",
+  "size_mb": 12.2,
+  "inicio": "2026-11-09 17:08:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
