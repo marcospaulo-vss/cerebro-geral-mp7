@@ -15,4 +15,4 @@ atualizado: 2026-11-09
 | 4 | [Lamentações de Jeremias - Capítulo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe](004-lamentacoes-de-jeremias-capitulo-3-comentario-biblico-expositivo-de-wa.md) | 20:40 | 2.215 | Legenda automática do YouTube (pt-orig) |
 | 5 | [Lamentações de Jeremias - Capítulo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe](005-lamentacoes-de-jeremias-capitulo-4-comentario-biblico-expositivo-de-wa.md) | 13:00 | 1.431 | Legenda automática do YouTube (pt-orig) |
 | 6 | Lamentações de Jeremias - Capítulo 5 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:44 | na fila | |
-| 7 | Contra os pregadores modernos que fazem Deus parecer um palhaço, um papai noel, um velhinho senil. | 16:22 | na fila | |
+| 7 | [Contra os pregadores modernos que fazem Deus parecer um palhaço. um papai noel. um velhinho senil.](007-contra-os-pregadores-modernos-que-fazem-deus-parecer-um-palhaco-um-pap.md) | 16:22 | 1.524 | Legenda automática do YouTube (pt-orig) |

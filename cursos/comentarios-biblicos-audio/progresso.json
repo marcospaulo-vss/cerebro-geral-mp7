@@ -537,7 +537,8 @@
   "Jsxqvl1J3u4",
   "OJwAmU2xKU4",
   "b_6806iPX_U",
-  "qgccgihOoX4"
+  "qgccgihOoX4",
+  "c-Yxn2etmTc"
  ],
  "historico": [
   {
@@ -6423,6 +6424,17 @@
    "palavras": 1431,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/005-lamentacoes-de-jeremias-capitulo-4-comentario-biblico-expositivo-de-wa.md",
+   "commit": "8c0b8157"
+  },
+  {
+   "id": "c-Yxn2etmTc",
+   "tag": "#WBLM007",
+   "titulo": "Contra os pregadores modernos que fazem Deus parecer um palhaço, um papai noel, um velhinho senil.",
+   "fim": "2026-11-09 17:16:04",
+   "segundos": 9.2,
+   "palavras": 1524,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/007-contra-os-pregadores-modernos-que-fazem-deus-parecer-um-palhaco-um-pap.md",
    "commit": ""
   }
  ],
@@ -6574,19 +6586,20 @@
   "b6dramKgcCI": true,
   "NKE7NSuIdtU": true,
   "Em8U9NqPwd8": true,
-  "kvdVBdMHRzI": true
+  "kvdVBdMHRzI": true,
+  "uiyYcVRuJcY": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "qgccgihOoX4",
-  "tag": "#WBLM005",
-  "titulo": "Lamentações de Jeremias - Capítulo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "c-Yxn2etmTc",
+  "tag": "#WBLM007",
+  "titulo": "Contra os pregadores modernos que fazem Deus parecer um palhaço, um papai noel, um velhinho senil.",
   "modulo": "Wiersbe · Comentário Expositivo de Lamentações",
   "submodulo": "Estevão Daniel",
-  "size_mb": 23.8,
-  "inicio": "2026-11-09 17:15:26",
+  "size_mb": 30.0,
+  "inicio": "2026-11-09 17:15:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
