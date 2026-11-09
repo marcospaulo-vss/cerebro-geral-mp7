@@ -580,7 +580,8 @@
   "2YB5BK_b-e0",
   "aiQzNvgNCew",
   "DTfcPC1xNEc",
-  "oDIs0Aa06uo"
+  "oDIs0Aa06uo",
+  "zlbH3sImPPM"
  ],
  "historico": [
   {
@@ -6939,6 +6940,17 @@
    "palavras": 3230,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/042-salmo-40-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "74d4e3cc"
+  },
+  {
+   "id": "zlbH3sImPPM",
+   "tag": "#TDED043",
+   "titulo": "Salmo 41 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:37:44",
+   "segundos": 8.2,
+   "palavras": 2477,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/043-salmo-41-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7097,13 +7109,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "oDIs0Aa06uo",
-  "tag": "#TDED042",
-  "titulo": "Salmo 40 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "zlbH3sImPPM",
+  "tag": "#TDED043",
+  "titulo": "Salmo 41 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 45.0,
-  "inicio": "2026-11-09 17:37:20",
+  "size_mb": 39.2,
+  "inicio": "2026-11-09 17:37:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
