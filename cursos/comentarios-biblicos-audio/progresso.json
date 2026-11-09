@@ -329,7 +329,8 @@
   "GJWnggt0Dq0",
   "XqVnwahVRcE",
   "pFt6P55zwBk",
-  "DvfBNte4EkA"
+  "DvfBNte4EkA",
+  "yRuvJmM4xJU"
  ],
  "historico": [
   {
@@ -3927,6 +3928,17 @@
    "palavras": 1748,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/059-salmo-95-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "df2906d8"
+  },
+  {
+   "id": "yRuvJmM4xJU",
+   "tag": "#WBSL060",
+   "titulo": "Salmo 94 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:48:35",
+   "segundos": 8.6,
+   "palavras": 1494,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/060-salmo-94-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4083,13 +4095,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "DvfBNte4EkA",
-  "tag": "#WBSL059",
-  "titulo": "Salmo 95 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "yRuvJmM4xJU",
+  "tag": "#WBSL060",
+  "titulo": "Salmo 94 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 29.9,
-  "inicio": "2026-11-09 15:48:09",
+  "size_mb": 26.5,
+  "inicio": "2026-11-09 15:48:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
