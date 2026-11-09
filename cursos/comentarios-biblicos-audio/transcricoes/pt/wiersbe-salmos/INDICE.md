@@ -156,7 +156,7 @@ atualizado: 2026-11-09
 | 145 | [Salmo 8 - Comentário Bíblico Expositivo de Warren W. Wiersbe](145-salmo-8-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 12:57 | 1.508 | Legenda automática do YouTube (pt-orig) |
 | 146 | [Salmo 7 - Comentário Bíblico Expositivo de Warren W. Wiersbe](146-salmo-7-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 13:48 | 1.471 | Legenda automática do YouTube (pt-orig) |
 | 147 | [Salmo 6 - Comentário Bíblico Expositivo de Warren W. Wiersbe](147-salmo-6-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 15:06 | 1.621 | Legenda automática do YouTube (pt-orig) |
-| 148 | Salmo 5 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 19:47 | na fila | |
+| 148 | [Salmo 5 - Comentário Bíblico Expositivo de Warren W. Wiersbe](148-salmo-5-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 19:47 | 2.263 | Legenda automática do YouTube (pt-orig) |
 | 149 | Salmo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:32 | na fila | |
 | 150 | Salmo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:08 | na fila | |
 | 151 | Salmo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:01 | na fila | |
