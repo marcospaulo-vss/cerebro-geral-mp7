@@ -50,7 +50,7 @@ atualizado: 2026-11-09
 | 39 | [Provérbios · 1. O Deus da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](039-proverbios-1-o-deus-da-justica-comentario-biblico-expositivo-de-warren.md) | 10:43 | 1.355 | Legenda automática do YouTube (pt-orig) |
 | 40 | [Provérbios · 2. O caminho da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](040-proverbios-2-o-caminho-da-justica-comentario-biblico-expositivo-de-war.md) | 05:09 | 608 | Legenda automática do YouTube (pt-orig) |
 | 41 | [Provérbios · 3. A influência da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](041-proverbios-3-a-influencia-da-justica-comentario-biblico-expositivo-de-.md) | 15:59 | 1.945 | Legenda automática do YouTube (pt-orig) |
-| 42 | Provérbios · Desfrutando a Orientação de Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:55 | na fila | |
+| 42 | [Provérbios · Desfrutando a Orientação de Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe](042-proverbios-desfrutando-a-orientacao-de-deus-comentario-biblico-exposit.md) | 01:55 | 213 | Legenda automática do YouTube (pt-orig) |
 | 43 | Provérbios · 1. Fé · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:58 | na fila | |
 | 44 | Provérbios · 2. Compromisso · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:21 | na fila | |
 | 45 | Provérbios · 3. Instrução · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:16 | na fila | |
