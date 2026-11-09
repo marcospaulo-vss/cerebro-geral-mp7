@@ -452,7 +452,8 @@
   "t4Ej1iWL_qg",
   "bbYQQbG0tmA",
   "eixhnhkn1hA",
-  "zX5sexJznaQ"
+  "zX5sexJznaQ",
+  "_oGVZ2HyvoI"
  ],
  "historico": [
   {
@@ -5403,6 +5404,17 @@
    "palavras": 1523,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/031-proverbios-2-pais-e-filhos-comentario-biblico-expositivo-de-warren-w-w.md",
+   "commit": "833b036a"
+  },
+  {
+   "id": "_oGVZ2HyvoI",
+   "tag": "#WBPV032",
+   "titulo": "Provérbios | 3. Amigos e Vizinhos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:49:10",
+   "segundos": 13.0,
+   "palavras": 1722,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/032-proverbios-3-amigos-e-vizinhos-comentario-biblico-expositivo-de-warren.md",
    "commit": ""
   }
  ],
@@ -5560,13 +5572,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "zX5sexJznaQ",
-  "tag": "#WBPV031",
-  "titulo": "Provérbios | 2. Pais e Filhos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "_oGVZ2HyvoI",
+  "tag": "#WBPV032",
+  "titulo": "Provérbios | 3. Amigos e Vizinhos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 23.2,
-  "inicio": "2026-11-09 16:48:37",
+  "size_mb": 26.1,
+  "inicio": "2026-11-09 16:48:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
