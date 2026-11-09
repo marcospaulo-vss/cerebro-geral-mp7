@@ -514,7 +514,8 @@
   "o0PdMM_TUUA",
   "_HRCQrGK-IU",
   "6A0Nnb7I1lQ",
-  "WkY8vxAM-GQ"
+  "WkY8vxAM-GQ",
+  "hrOzsDb6kkA"
  ],
  "historico": [
   {
@@ -6147,6 +6148,17 @@
    "palavras": 1532,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/033-eclesiastes-1-a-sabedoria-pode-melhorar-a-qualidade-de-vida-comentario.md",
+   "commit": "d7016b85"
+  },
+  {
+   "id": "hrOzsDb6kkA",
+   "tag": "#WBEC034",
+   "titulo": "Eclesiastes | 2. sabedoria ajuda a ver a vida com clareza | Comentário Expositivo Warren W. Wiersbe",
+   "fim": "2026-11-09 17:09:48",
+   "segundos": 10.8,
+   "palavras": 1177,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/034-eclesiastes-2-sabedoria-ajuda-a-ver-a-vida-com-clareza-comentario-expo.md",
    "commit": ""
   }
  ],
@@ -6304,13 +6316,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "WkY8vxAM-GQ",
-  "tag": "#WBEC033",
-  "titulo": "Eclesiastes | 1. A sabedoria pode melhorar a qualidade de vida | Comentário Warren W. Wiersbe",
+  "msg_id": "hrOzsDb6kkA",
+  "tag": "#WBEC034",
+  "titulo": "Eclesiastes | 2. sabedoria ajuda a ver a vida com clareza | Comentário Expositivo Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.3,
-  "inicio": "2026-11-09 17:09:20",
+  "size_mb": 17.1,
+  "inicio": "2026-11-09 17:09:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
