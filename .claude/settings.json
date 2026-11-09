@@ -139,6 +139,16 @@
             "timeout": 5
           }
         ]
+      },
+      {
+        "matcher": "Bash|mcp__.*(sendflow|Sendflow|Send_Flow|activecampaign|ActiveCampaign|unnichat).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/envio-planilha.js\"",
+            "timeout": 5
+          }
+        ]
       }
     ]
   }
