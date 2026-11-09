@@ -570,7 +570,8 @@
   "VjIFOpLE90k",
   "yPN1NWzfOHw",
   "EdDRRcjjaG4",
-  "uR-Mrb9pEHU"
+  "uR-Mrb9pEHU",
+  "gpuA_libyCs"
  ],
  "historico": [
   {
@@ -6819,6 +6820,17 @@
    "palavras": 2514,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/032-salmo-30-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "b443ebfc"
+  },
+  {
+   "id": "gpuA_libyCs",
+   "tag": "#TDED033",
+   "titulo": "Salmo 31 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:30:05",
+   "segundos": 7.8,
+   "palavras": 4394,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/033-salmo-31-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -6977,13 +6989,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "uR-Mrb9pEHU",
-  "tag": "#TDED032",
-  "titulo": "Salmo 30 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "gpuA_libyCs",
+  "tag": "#TDED033",
+  "titulo": "Salmo 31 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 39.2,
-  "inicio": "2026-11-09 17:29:42",
+  "size_mb": 68.2,
+  "inicio": "2026-11-09 17:29:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
