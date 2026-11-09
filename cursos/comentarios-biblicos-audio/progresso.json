@@ -290,7 +290,8 @@
   "4aChl2rGmXQ",
   "LheBoCNeLZs",
   "p5itA_5hPA8",
-  "h2AMWqyMk-s"
+  "h2AMWqyMk-s",
+  "NPOURXXzZAw"
  ],
  "historico": [
   {
@@ -3459,6 +3460,17 @@
    "palavras": 960,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/020-salmo-131-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "dbdda594"
+  },
+  {
+   "id": "NPOURXXzZAw",
+   "tag": "#WBSL021",
+   "titulo": "Salmo 130 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:38:19",
+   "segundos": 8.3,
+   "palavras": 1022,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/021-salmo-130-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3615,13 +3627,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "h2AMWqyMk-s",
-  "tag": "#WBSL020",
-  "titulo": "Salmo 131 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "NPOURXXzZAw",
+  "tag": "#WBSL021",
+  "titulo": "Salmo 130 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.2,
-  "inicio": "2026-11-09 15:37:55",
+  "size_mb": 17.5,
+  "inicio": "2026-11-09 15:38:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
