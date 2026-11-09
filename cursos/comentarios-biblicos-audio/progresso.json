@@ -421,7 +421,8 @@
   "gOmA1Owz8DI",
   "rQtSscvUjIM",
   "fWbofnJOupg",
-  "tpE6ciFZ68U"
+  "tpE6ciFZ68U",
+  "81G7oN02GUc"
  ],
  "historico": [
   {
@@ -5031,6 +5032,17 @@
    "palavras": 2103,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/152-salmo-1-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "b89cf4c7"
+  },
+  {
+   "id": "81G7oN02GUc",
+   "tag": "#WBPV001",
+   "titulo": "Provérbios | INTRODUÇÃO | Qual é o tema central do livro de Provérbios? | Warren W. Wiersbe",
+   "fim": "2026-11-09 16:23:09",
+   "segundos": 14.6,
+   "palavras": 1095,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/001-proverbios-introducao-qual-e-o-tema-central-do-livro-de-proverbios-war.md",
    "commit": ""
   }
  ],
@@ -5188,13 +5200,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "tpE6ciFZ68U",
-  "tag": "#WBSL152",
-  "titulo": "Salmo 1 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
-  "modulo": "Wiersbe · Comentário Expositivo de Salmos",
+  "msg_id": "81G7oN02GUc",
+  "tag": "#WBPV001",
+  "titulo": "Provérbios | INTRODUÇÃO | Qual é o tema central do livro de Provérbios? | Warren W. Wiersbe",
+  "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 31.2,
-  "inicio": "2026-11-09 16:22:29",
+  "size_mb": 15.6,
+  "inicio": "2026-11-09 16:22:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -1,0 +1,71 @@
+---
+tipo: indice
+atualizado: 2026-11-09
+---
+
+# Wiersbe · Comentário Expositivo de Provérbios
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Provérbios · INTRODUÇÃO · Qual é o tema central do livro de Provérbios? · Warren W. Wiersbe](001-proverbios-introducao-qual-e-o-tema-central-do-livro-de-proverbios-war.md) | 08:32 | 1.095 | Legenda automática do YouTube (pt-orig) |
+| 2 | Provérbios · INTRODUÇÃO · Quem escreveu esse livro e como ele foi escrito? · W. W. Wiersbe | 14:19 | na fila | |
+| 3 | Provérbios · Qual é o versículo-chave para desvendar a mensagem deste livro? · W. W. Wiersebe | 06:34 | na fila | |
+| 4 | Provérbios · O que este livro diz sobre Jesus Cristo? · Comentário Bíblico Expositivo W. W. Wiersbe | 02:04 | na fila | |
+| 5 | Provérbios · O que devo fazer para tirar o máximo de proveito deste livro? · Warren W. Wiersbe | 12:53 | na fila | |
+| 6 | Provérbios · Alguém está ouvindo? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:52 | na fila | |
+| 7 | Provérbios 1:8-33 · A sabedoria convida à salvação · Comentário Bíblico Expositivo de W. W. Wiersbe | 10:10 | na fila | |
+| 8 | Provérbios 8:1-36 · A sabedoria convida à verdadeira riqueza · Comentário Bíblico Warren W. Wiersbe | 10:35 | na fila | |
+| 9 | Provérbios 9:1-18 · A sabedoria convida a viver · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:28 | na fila | |
+| 10 | Provérbios 2 - 4 · O caminho da sabedoria e da vida · Comentário Bíblico Expositivo W. W. Wiersbe | 03:10 | na fila | |
+| 11 | Provérbios 2 · A sabedoria guarda nosso caminho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:08 | na fila | |
+| 12 | Provérbios 3 · A sabedoria dirige o nosso caminho · Comentário Bíblico Expositivo Warren W. Wiersbe | 11:53 | na fila | |
+| 13 | Provérbios 4 · A sabedoria aperfeiçoa nosso caminho · Comentário Bíblico Expositivo W. W. Wiersbe | 16:19 | na fila | |
+| 14 | Provérbios 5 a 7 · O caminho da loucura e da morte · Comentário Bíblico Expositivo de W. W. Wiersbe | 03:56 | na fila | |
+| 15 | Provérbios 5 · Mais cedo ou mais tarde, o pecado sexual causa decepção · Comentário W. W. Wiersbe | 12:11 | na fila | |
+| 16 | Provérbios 6 · O pecado sexual possui efeito gradativamente destrutivo · Warren W. Wiersbe | 11:33 | na fila | |
+| 17 | Provérbios 7 · Por fim, o pecado sexual conduz à morte · Comentário de Warren W. Wiersbe | 16:04 | na fila | |
+| 18 | Provérbios · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:53 | na fila | |
+| 19 | Provérbios · Pessoas Sábias e Pessoas insensatas · 1. O Sábio · Comentário Bíblico Warren W. Wiersbe | 18:38 | na fila | |
+| 20 | Provérbios · Pessoas Sábias e Pessoas insensatas · 2. Os perversos · Comentário de Warren W. Wiersbe | 13:46 | na fila | |
+| 21 | Provérbios · Pessoas Sábias e Pessoas insensatas · 1. Os simples · Comentário de Warren W. Wiersbe | 05:45 | na fila | |
+| 22 | Provérbios · Pessoas Sábias e Pessoas insensatas · 2. Os escarnecedores · Warren W. Wiersbe | 05:11 | na fila | |
+| 23 | Provérbios · Pessoas Sábias e Pessoas insensatas · 3. Os néscios · Comentário de Warren W. Wiersbe | 25:30 | na fila | |
+| 24 | Provérbios · Notas de Rodapé · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:57 | na fila | |
+| 25 | Provérbios · Rico, Pobre, Mendigo, Ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:11 | na fila | |
+| 26 | Provérbios · 1. Os Ladrões · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:57 | na fila | |
+| 27 | Provérbios · 2. Os pobres e os necessitados · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:25 | na fila | |
+| 28 | Provérbios · 3. Os diligentes · Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:39 | na fila | |
+| 29 | Provérbios · Família, Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:38 | na fila | |
+| 30 | Provérbios · 1. Maridos e Esposas · Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:58 | na fila | |
+| 31 | Provérbios · 2. Pais e Filhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:41 | na fila | |
+| 32 | Provérbios · 3. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:16 | na fila | |
+| 33 | Provérbios · Uma questão de vida ou morte · As Palavras · Comentário Bíblico de Warren W. Wiersbe | 01:38 | na fila | |
+| 34 | Provérbios · 1. As palavras são uma dádiva extraordinária de Deus · Comentário de Warren W. Wiersbe | 07:43 | na fila | |
+| 35 | Provérbios · 2. As palavras podem ser usadas para fazer o bem · Comentário Bíblico Warren W. Wiersbe | 13:03 | na fila | |
+| 36 | Provérbios · 3. As palavras podem ser usadas para fazer o mal · Comentário Bíblico Warren W. Wiersbe | 14:22 | na fila | |
+| 37 | Provérbios · 4. Somente Deus pode nos ajudar a usar as palavras para fazer o bem · Warren W. Wiersbe | 08:30 | na fila | |
+| 38 | Provérbios · Abram Alas para os Justos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:53 | na fila | |
+| 39 | Provérbios · 1. O Deus da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:43 | na fila | |
+| 40 | Provérbios · 2. O caminho da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:09 | na fila | |
+| 41 | Provérbios · 3. A influência da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:59 | na fila | |
+| 42 | Provérbios · Desfrutando a Orientação de Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:55 | na fila | |
+| 43 | Provérbios · 1. Fé · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:58 | na fila | |
+| 44 | Provérbios · 2. Compromisso · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:21 | na fila | |
+| 45 | Provérbios · 3. Instrução · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:16 | na fila | |
+| 46 | Provérbios · 4. Conselho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:23 | na fila | |
+| 47 | Provérbios · 5. Planos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:21 | na fila | |
+| 48 | Provérbios · 6. Obediência · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:49 | na fila | |
+| 49 | Provérbios · Pecados que estão na moda (Embriaguez, desrespeito, ilusão, ganância,orgulho) · Wiersbe | 01:39 | na fila | |
+| 50 | Provérbios · 1. Embriaguez · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:59 | na fila | |
+| 51 | Provérbios · 2. Desrespeito · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:50 | na fila | |
+| 52 | Provérbios · 3. Ilusão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:03 | na fila | |
+| 53 | Provérbios · 4. Ganância · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:36 | na fila | |
+| 54 | Provérbios · 5. Orgulho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:33 | na fila | |
+| 55 | Provérbios · Esse é o nosso Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:02 | na fila | |
+| 56 | Provérbios · 1. Um Deus Santo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:13 | na fila | |
+| 57 | Provérbios · 2. Um Deus Soberano · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:33 | na fila | |
+| 58 | Provérbios · 3. Um Deus Compassivo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:19 | na fila | |
+| 59 | Provérbios · 4. Um Deus Sábio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:50 | na fila | |
+| 60 | Provérbios · 4. Aplicação · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:13 | na fila | |
