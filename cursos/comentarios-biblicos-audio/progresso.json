@@ -411,7 +411,8 @@
   "Unmm61I5sgw",
   "2UL5F4BclSk",
   "3GFvol3_-nE",
-  "5HlReRGMbwU"
+  "5HlReRGMbwU",
+  "U6Goz87XBY4"
  ],
  "historico": [
   {
@@ -4911,6 +4912,17 @@
    "palavras": 1277,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/142-salmo-11-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "b0215d90"
+  },
+  {
+   "id": "U6Goz87XBY4",
+   "tag": "#WBSL143",
+   "titulo": "Salmo 10 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:20:02",
+   "segundos": 9.0,
+   "palavras": 1434,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/143-salmo-10-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -5068,13 +5080,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "5HlReRGMbwU",
-  "tag": "#WBSL142",
-  "titulo": "Salmo 11 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "U6Goz87XBY4",
+  "tag": "#WBSL143",
+  "titulo": "Salmo 10 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 19.6,
-  "inicio": "2026-11-09 16:19:38",
+  "size_mb": 24.0,
+  "inicio": "2026-11-09 16:19:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
