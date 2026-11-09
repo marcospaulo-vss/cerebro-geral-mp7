@@ -31,7 +31,7 @@ atualizado: 2026-11-09
 | 20 | [Eclesiastes · A vida não é justa · Comentário Bíblico Expositivo de Warren W. Wiesbe](020-eclesiastes-a-vida-nao-e-justa-comentario-biblico-expositivo-de-warren.md) | 02:04 | 243 | Legenda automática do YouTube (pt-orig) |
 | 21 | [Eclesiastes · 2. O mercado de trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe](021-eclesiastes-2-o-mercado-de-trabalho-comentario-biblico-expositivo-de-w.md) | 09:53 | 1.010 | Legenda automática do YouTube (pt-orig) |
 | 22 | [Eclesiastes · 3. A estrada · Comentário Bíblico Expositivo de Warren W. Wiersbe](022-eclesiastes-3-a-estrada-comentario-biblico-expositivo-de-warren-w-wier.md) | 04:29 | 495 | Legenda automática do YouTube (pt-orig) |
-| 23 | Eclesiastes · 4. O palácio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:25 | na fila | |
+| 23 | [Eclesiastes · 4. O palácio · Comentário Bíblico Expositivo de Warren W. Wiersbe](023-eclesiastes-4-o-palacio-comentario-biblico-expositivo-de-warren-w-wier.md) | 06:25 | 806 | Legenda automática do YouTube (pt-orig) |
 | 24 | Eclesiastes · 6. Pega ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 00:46 | na fila | |
 | 25 | Eclesiastes · 1. Não defraudar o Senhor · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:00 | na fila | |
 | 26 | Eclesiastes · 2. Não defraudar a outros · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:53 | na fila | |

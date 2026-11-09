@@ -503,7 +503,8 @@
   "BQUzvWfl6EY",
   "3WZzIcbz0gA",
   "rFPTG4hagTM",
-  "krweQ71OKhc"
+  "krweQ71OKhc",
+  "wcNHW2kMByc"
  ],
  "historico": [
   {
@@ -6015,6 +6016,17 @@
    "palavras": 495,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/022-eclesiastes-3-a-estrada-comentario-biblico-expositivo-de-warren-w-wier.md",
+   "commit": "95b30c33"
+  },
+  {
+   "id": "wcNHW2kMByc",
+   "tag": "#WBEC023",
+   "titulo": "Eclesiastes | 4. O palácio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:06:46",
+   "segundos": 8.6,
+   "palavras": 806,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/023-eclesiastes-4-o-palacio-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -6172,13 +6184,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "krweQ71OKhc",
-  "tag": "#WBEC022",
-  "titulo": "Eclesiastes | 3. A estrada | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "wcNHW2kMByc",
+  "tag": "#WBEC023",
+  "titulo": "Eclesiastes | 4. O palácio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.2,
-  "inicio": "2026-11-09 17:06:21",
+  "size_mb": 11.7,
+  "inicio": "2026-11-09 17:06:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
