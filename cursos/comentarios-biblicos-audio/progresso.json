@@ -343,7 +343,8 @@
   "eqPE8zlamks",
   "3Ltmidm43GI",
   "56Cb20qnw1I",
-  "uP0XukdyJFA"
+  "uP0XukdyJFA",
+  "8q7XZ6dX664"
  ],
  "historico": [
   {
@@ -4095,6 +4096,17 @@
    "palavras": 1097,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/073-salmo-81-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "359222e6"
+  },
+  {
+   "id": "8q7XZ6dX664",
+   "tag": "#WBSL074",
+   "titulo": "Salmo 80 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:52:09",
+   "segundos": 8.5,
+   "palavras": 1328,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/074-salmo-80-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4251,13 +4263,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "uP0XukdyJFA",
-  "tag": "#WBSL073",
-  "titulo": "Salmo 81 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "8q7XZ6dX664",
+  "tag": "#WBSL074",
+  "titulo": "Salmo 80 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.4,
-  "inicio": "2026-11-09 15:51:46",
+  "size_mb": 22.6,
+  "inicio": "2026-11-09 15:52:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
