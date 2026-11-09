@@ -315,7 +315,8 @@
   "YtQNGA1msKI",
   "WMBvGAdnJcs",
   "LCg6y2Qd0j8",
-  "SCAuesDwzCc"
+  "SCAuesDwzCc",
+  "QNY0rrZwXlE"
  ],
  "historico": [
   {
@@ -3759,6 +3760,17 @@
    "palavras": 1271,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/045-salmo-109-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "1b828cb8"
+  },
+  {
+   "id": "QNY0rrZwXlE",
+   "tag": "#WBSL046",
+   "titulo": "Salmo 108 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:44:52",
+   "segundos": 8.7,
+   "palavras": 168,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/046-salmo-108-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3915,13 +3927,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "SCAuesDwzCc",
-  "tag": "#WBSL045",
-  "titulo": "Salmo 109 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "QNY0rrZwXlE",
+  "tag": "#WBSL046",
+  "titulo": "Salmo 108 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.9,
-  "inicio": "2026-11-09 15:44:28",
+  "size_mb": 3.0,
+  "inicio": "2026-11-09 15:44:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
