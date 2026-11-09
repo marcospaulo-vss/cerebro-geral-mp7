@@ -434,7 +434,8 @@
   "R9mE6_MhwoQ",
   "QurDlrbejq8",
   "3dDRVeb60RA",
-  "K57NLh0Xp6c"
+  "K57NLh0Xp6c",
+  "b2Q3fDNSsHY"
  ],
  "historico": [
   {
@@ -5187,6 +5188,17 @@
    "palavras": 1989,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/013-proverbios-4-a-sabedoria-aperfeicoa-nosso-caminho-comentario-biblico-e.md",
+   "commit": "c3d87234"
+  },
+  {
+   "id": "b2Q3fDNSsHY",
+   "tag": "#WBPV014",
+   "titulo": "Provérbios 5 a 7 | O caminho da loucura e da morte | Comentário Bíblico Expositivo de W. W. Wiersbe",
+   "fim": "2026-11-09 16:43:04",
+   "segundos": 8.7,
+   "palavras": 458,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/014-proverbios-5-a-7-o-caminho-da-loucura-e-da-morte-comentario-biblico-ex.md",
    "commit": ""
   }
  ],
@@ -5344,13 +5356,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "K57NLh0Xp6c",
-  "tag": "#WBPV013",
-  "titulo": "Provérbios 4 | A sabedoria aperfeiçoa nosso caminho | Comentário Bíblico Expositivo W. W. Wiersbe",
+  "msg_id": "b2Q3fDNSsHY",
+  "tag": "#WBPV014",
+  "titulo": "Provérbios 5 a 7 | O caminho da loucura e da morte | Comentário Bíblico Expositivo de W. W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 29.9,
-  "inicio": "2026-11-09 16:37:33",
+  "size_mb": 7.2,
+  "inicio": "2026-11-09 16:42:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

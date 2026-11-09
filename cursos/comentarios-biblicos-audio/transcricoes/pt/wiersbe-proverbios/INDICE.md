@@ -22,7 +22,7 @@ atualizado: 2026-11-09
 | 11 | [Provérbios 2 · A sabedoria guarda nosso caminho · Comentário Bíblico Expositivo de Warren W. Wiersbe](011-proverbios-2-a-sabedoria-guarda-nosso-caminho-comentario-biblico-expos.md) | 08:08 | 1.044 | Legenda automática do YouTube (pt-orig) |
 | 12 | [Provérbios 3 · A sabedoria dirige o nosso caminho · Comentário Bíblico Expositivo Warren W. Wiersbe](012-proverbios-3-a-sabedoria-dirige-o-nosso-caminho-comentario-biblico-exp.md) | 11:53 | 1.588 | Legenda automática do YouTube (pt-orig) |
 | 13 | [Provérbios 4 · A sabedoria aperfeiçoa nosso caminho · Comentário Bíblico Expositivo W. W. Wiersbe](013-proverbios-4-a-sabedoria-aperfeicoa-nosso-caminho-comentario-biblico-e.md) | 16:19 | 1.989 | Legenda automática do YouTube (pt-orig) |
-| 14 | Provérbios 5 a 7 · O caminho da loucura e da morte · Comentário Bíblico Expositivo de W. W. Wiersbe | 03:56 | na fila | |
+| 14 | [Provérbios 5 a 7 · O caminho da loucura e da morte · Comentário Bíblico Expositivo de W. W. Wiersbe](014-proverbios-5-a-7-o-caminho-da-loucura-e-da-morte-comentario-biblico-ex.md) | 03:56 | 458 | Legenda automática do YouTube (pt-orig) |
 | 15 | Provérbios 5 · Mais cedo ou mais tarde, o pecado sexual causa decepção · Comentário W. W. Wiersbe | 12:11 | na fila | |
 | 16 | Provérbios 6 · O pecado sexual possui efeito gradativamente destrutivo · Warren W. Wiersbe | 11:33 | na fila | |
 | 17 | Provérbios 7 · Por fim, o pecado sexual conduz à morte · Comentário de Warren W. Wiersbe | 16:04 | na fila | |
