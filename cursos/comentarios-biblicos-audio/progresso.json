@@ -313,7 +313,8 @@
   "PaN0CFLzD34",
   "cu2OwT4dYfg",
   "YtQNGA1msKI",
-  "WMBvGAdnJcs"
+  "WMBvGAdnJcs",
+  "LCg6y2Qd0j8"
  ],
  "historico": [
   {
@@ -3735,6 +3736,17 @@
    "palavras": 1307,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/043-salmo-111-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "76af4ab8"
+  },
+  {
+   "id": "LCg6y2Qd0j8",
+   "tag": "#WBSL044",
+   "titulo": "Salmo 110 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:44:21",
+   "segundos": 8.4,
+   "palavras": 1775,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/044-salmo-110-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3891,13 +3903,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "WMBvGAdnJcs",
-  "tag": "#WBSL043",
-  "titulo": "Salmo 111 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "LCg6y2Qd0j8",
+  "tag": "#WBSL044",
+  "titulo": "Salmo 110 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.4,
-  "inicio": "2026-11-09 15:43:57",
+  "size_mb": 28.6,
+  "inicio": "2026-11-09 15:44:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
