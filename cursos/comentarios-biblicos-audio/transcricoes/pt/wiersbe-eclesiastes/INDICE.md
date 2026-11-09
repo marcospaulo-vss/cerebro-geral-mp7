@@ -43,7 +43,7 @@ atualizado: 2026-11-09
 | 32 | [Eclesiastes · Como melhorar de vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](032-eclesiastes-como-melhorar-de-vida-comentario-biblico-expositivo-de-war.md) | 02:34 | 274 | Legenda automática do YouTube (pt-orig) |
 | 33 | [Eclesiastes · 1. A sabedoria pode melhorar a qualidade de vida · Comentário Warren W. Wiersbe](033-eclesiastes-1-a-sabedoria-pode-melhorar-a-qualidade-de-vida-comentario.md) | 12:11 | 1.532 | Legenda automática do YouTube (pt-orig) |
 | 34 | [Eclesiastes · 2. sabedoria ajuda a ver a vida com clareza · Comentário Expositivo Warren W. Wiersbe](034-eclesiastes-2-sabedoria-ajuda-a-ver-a-vida-com-clareza-comentario-expo.md) | 09:21 | 1.177 | Legenda automática do YouTube (pt-orig) |
-| 35 | Eclesiastes · 3. A sabedoria ajuda a encarar a vida com mais poder · Comentário de Warren W. Wiersbe | 06:49 | na fila | |
+| 35 | [Eclesiastes · 3. A sabedoria ajuda a encarar a vida com mais poder · Comentário de Warren W. Wiersbe](035-eclesiastes-3-a-sabedoria-ajuda-a-encarar-a-vida-com-mais-poder-coment.md) | 06:49 | 950 | Legenda automática do YouTube (pt-orig) |
 | 36 | Eclesiastes · E quanto aos perversos? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:07 | na fila | |
 | 37 | Eclesiastes · 1. Autoridade · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:33 | na fila | |
 | 38 | Eclesiastes · 2. Injustiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:06 | na fila | |

@@ -515,7 +515,8 @@
   "_HRCQrGK-IU",
   "6A0Nnb7I1lQ",
   "WkY8vxAM-GQ",
-  "hrOzsDb6kkA"
+  "hrOzsDb6kkA",
+  "1z3u_k_ypsY"
  ],
  "historico": [
   {
@@ -6159,6 +6160,17 @@
    "palavras": 1177,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/034-eclesiastes-2-sabedoria-ajuda-a-ver-a-vida-com-clareza-comentario-expo.md",
+   "commit": "660d4676"
+  },
+  {
+   "id": "1z3u_k_ypsY",
+   "tag": "#WBEC035",
+   "titulo": "Eclesiastes | 3. A sabedoria ajuda a encarar a vida com mais poder | Comentário de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:10:03",
+   "segundos": 8.6,
+   "palavras": 950,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/035-eclesiastes-3-a-sabedoria-ajuda-a-encarar-a-vida-com-mais-poder-coment.md",
    "commit": ""
   }
  ],
@@ -6316,13 +6328,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "hrOzsDb6kkA",
-  "tag": "#WBEC034",
-  "titulo": "Eclesiastes | 2. sabedoria ajuda a ver a vida com clareza | Comentário Expositivo Warren W. Wiersbe",
+  "msg_id": "1z3u_k_ypsY",
+  "tag": "#WBEC035",
+  "titulo": "Eclesiastes | 3. A sabedoria ajuda a encarar a vida com mais poder | Comentário de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.1,
-  "inicio": "2026-11-09 17:09:37",
+  "size_mb": 12.5,
+  "inicio": "2026-11-09 17:09:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
