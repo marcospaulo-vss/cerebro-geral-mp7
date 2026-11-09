@@ -622,7 +622,8 @@
   "JSMj7BFicMs",
   "Wmab8YT_nVk",
   "qQ6Q2Hznei4",
-  "oszH8RxwTJA"
+  "oszH8RxwTJA",
+  "fmsGZjhN5Hk"
  ],
  "historico": [
   {
@@ -7443,6 +7444,17 @@
    "palavras": 1855,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/084-salmo-81-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "3495d073"
+  },
+  {
+   "id": "fmsGZjhN5Hk",
+   "tag": "#TDED085",
+   "titulo": "Salmo 83 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:48:43",
+   "segundos": 8.8,
+   "palavras": 1270,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/085-salmo-83-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7601,13 +7613,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "oszH8RxwTJA",
-  "tag": "#TDED084",
-  "titulo": "Salmo 81 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "fmsGZjhN5Hk",
+  "tag": "#TDED085",
+  "titulo": "Salmo 83 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 31.2,
-  "inicio": "2026-11-09 17:48:18",
+  "size_mb": 20.7,
+  "inicio": "2026-11-09 17:48:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
