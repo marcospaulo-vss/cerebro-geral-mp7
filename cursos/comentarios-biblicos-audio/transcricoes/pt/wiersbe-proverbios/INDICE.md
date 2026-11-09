@@ -39,7 +39,7 @@ atualizado: 2026-11-09
 | 28 | [Provérbios · 3. Os diligentes · Comentário Bíblico Expositivo de Warren W. Wiersbe](028-proverbios-3-os-diligentes-comentario-biblico-expositivo-de-warren-w-w.md) | 17:39 | 2.040 | Legenda automática do YouTube (pt-orig) |
 | 29 | [Provérbios · Família. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](029-proverbios-familia-amigos-e-vizinhos-comentario-biblico-expositivo-de-.md) | 01:38 | 178 | Legenda automática do YouTube (pt-orig) |
 | 30 | [Provérbios · 1. Maridos e Esposas · Comentário Bíblico Expositivo de Warren W. Wiersbe](030-proverbios-1-maridos-e-esposas-comentario-biblico-expositivo-de-warren.md) | 16:58 | 2.016 | Legenda automática do YouTube (pt-orig) |
-| 31 | Provérbios · 2. Pais e Filhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:41 | na fila | |
+| 31 | [Provérbios · 2. Pais e Filhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](031-proverbios-2-pais-e-filhos-comentario-biblico-expositivo-de-warren-w-w.md) | 12:41 | 1.523 | Legenda automática do YouTube (pt-orig) |
 | 32 | Provérbios · 3. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:16 | na fila | |
 | 33 | Provérbios · Uma questão de vida ou morte · As Palavras · Comentário Bíblico de Warren W. Wiersbe | 01:38 | na fila | |
 | 34 | Provérbios · 1. As palavras são uma dádiva extraordinária de Deus · Comentário de Warren W. Wiersbe | 07:43 | na fila | |
