@@ -345,7 +345,8 @@
   "56Cb20qnw1I",
   "uP0XukdyJFA",
   "8q7XZ6dX664",
-  "nSzseEMDC7k"
+  "nSzseEMDC7k",
+  "iQHhxbG5_fk"
  ],
  "historico": [
   {
@@ -4119,6 +4120,17 @@
    "palavras": 1316,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/075-salmo-79-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "8c732c9d"
+  },
+  {
+   "id": "iQHhxbG5_fk",
+   "tag": "#WBSL076",
+   "titulo": "Salmo 78 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:57:44",
+   "segundos": 8.4,
+   "palavras": 2446,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/076-salmo-78-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4275,13 +4287,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "nSzseEMDC7k",
-  "tag": "#WBSL075",
-  "titulo": "Salmo 79 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "iQHhxbG5_fk",
+  "tag": "#WBSL076",
+  "titulo": "Salmo 78 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.9,
-  "inicio": "2026-11-09 15:57:19",
+  "size_mb": 41.5,
+  "inicio": "2026-11-09 15:57:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
