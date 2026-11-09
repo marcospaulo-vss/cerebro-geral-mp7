@@ -520,7 +520,8 @@
   "GUciWbXYF1U",
   "5AklLQBGxYE",
   "cISL79cRmYc",
-  "vCFU7tpHiPA"
+  "vCFU7tpHiPA",
+  "Uh0DIYsHvyY"
  ],
  "historico": [
   {
@@ -6219,6 +6220,17 @@
    "palavras": 429,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/039-eclesiastes-10-o-encontro-com-o-ultimo-inimigo-comentario-biblico-de-w.md",
+   "commit": "75c3e73b"
+  },
+  {
+   "id": "Uh0DIYsHvyY",
+   "tag": "#WBEC040",
+   "titulo": "Eclesiastes | 1. A morte é inevitável | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:11:28",
+   "segundos": 8.7,
+   "palavras": 2226,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/040-eclesiastes-1-a-morte-e-inevitavel-comentario-biblico-expositivo-de-wa.md",
    "commit": ""
   }
  ],
@@ -6376,13 +6388,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "vCFU7tpHiPA",
-  "tag": "#WBEC039",
-  "titulo": "Eclesiastes | 10. O encontro com o último inimigo | Comentário Bíblico de Warren W. Wiesbe",
+  "msg_id": "Uh0DIYsHvyY",
+  "tag": "#WBEC040",
+  "titulo": "Eclesiastes | 1. A morte é inevitável | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 6.7,
-  "inicio": "2026-11-09 17:11:01",
+  "size_mb": 31.7,
+  "inicio": "2026-11-09 17:11:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
