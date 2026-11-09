@@ -31,7 +31,7 @@ atualizado: 2026-11-09
 | 20 | [Provérbios · Pessoas Sábias e Pessoas insensatas · 2. Os perversos · Comentário de Warren W. Wiersbe](020-proverbios-pessoas-sabias-e-pessoas-insensatas-2-os-perversos-comentar.md) | 13:46 | 1.687 | Legenda automática do YouTube (pt-orig) |
 | 21 | [Provérbios · Pessoas Sábias e Pessoas insensatas · 1. Os simples · Comentário de Warren W. Wiersbe](021-proverbios-pessoas-sabias-e-pessoas-insensatas-1-os-simples-comentario.md) | 05:45 | 712 | Legenda automática do YouTube (pt-orig) |
 | 22 | [Provérbios · Pessoas Sábias e Pessoas insensatas · 2. Os escarnecedores · Warren W. Wiersbe](022-proverbios-pessoas-sabias-e-pessoas-insensatas-2-os-escarnecedores-war.md) | 05:11 | 655 | Legenda automática do YouTube (pt-orig) |
-| 23 | Provérbios · Pessoas Sábias e Pessoas insensatas · 3. Os néscios · Comentário de Warren W. Wiersbe | 25:30 | na fila | |
+| 23 | [Provérbios · Pessoas Sábias e Pessoas insensatas · 3. Os néscios · Comentário de Warren W. Wiersbe](023-proverbios-pessoas-sabias-e-pessoas-insensatas-3-os-nescios-comentario.md) | 25:30 | 2.946 | Legenda automática do YouTube (pt-orig) |
 | 24 | Provérbios · Notas de Rodapé · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:57 | na fila | |
 | 25 | Provérbios · Rico, Pobre, Mendigo, Ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:11 | na fila | |
 | 26 | Provérbios · 1. Os Ladrões · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:57 | na fila | |

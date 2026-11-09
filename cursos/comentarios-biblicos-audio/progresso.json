@@ -443,7 +443,8 @@
   "OCGLwoVQHt4",
   "vEfSkB-p8sA",
   "oKfs1DIB-Mg",
-  "AL5btsBb4zw"
+  "AL5btsBb4zw",
+  "V4kaKfoxSlI"
  ],
  "historico": [
   {
@@ -5295,6 +5296,17 @@
    "palavras": 655,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/022-proverbios-pessoas-sabias-e-pessoas-insensatas-2-os-escarnecedores-war.md",
+   "commit": "bfb666bf"
+  },
+  {
+   "id": "V4kaKfoxSlI",
+   "tag": "#WBPV023",
+   "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 3. Os néscios | Comentário de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:45:37",
+   "segundos": 13.1,
+   "palavras": 2946,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/023-proverbios-pessoas-sabias-e-pessoas-insensatas-3-os-nescios-comentario.md",
    "commit": ""
   }
  ],
@@ -5452,13 +5464,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "AL5btsBb4zw",
-  "tag": "#WBPV022",
-  "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 2. Os escarnecedores | Warren W. Wiersbe",
+  "msg_id": "V4kaKfoxSlI",
+  "tag": "#WBPV023",
+  "titulo": "Provérbios | Pessoas Sábias e Pessoas insensatas | 3. Os néscios | Comentário de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.5,
-  "inicio": "2026-11-09 16:45:06",
+  "size_mb": 46.7,
+  "inicio": "2026-11-09 16:45:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
