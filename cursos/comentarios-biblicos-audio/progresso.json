@@ -504,7 +504,8 @@
   "3WZzIcbz0gA",
   "rFPTG4hagTM",
   "krweQ71OKhc",
-  "wcNHW2kMByc"
+  "wcNHW2kMByc",
+  "6BLNb5hcHio"
  ],
  "historico": [
   {
@@ -6027,6 +6028,17 @@
    "palavras": 806,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/023-eclesiastes-4-o-palacio-comentario-biblico-expositivo-de-warren-w-wier.md",
+   "commit": "83d90868"
+  },
+  {
+   "id": "6BLNb5hcHio",
+   "tag": "#WBEC024",
+   "titulo": "Eclesiastes | 6. Pega ladrão | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:07:02",
+   "segundos": 8.6,
+   "palavras": 95,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/024-eclesiastes-6-pega-ladrao-comentario-biblico-expositivo-de-warren-w-wi.md",
    "commit": ""
   }
  ],
@@ -6184,13 +6196,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "wcNHW2kMByc",
-  "tag": "#WBEC023",
-  "titulo": "Eclesiastes | 4. O palácio | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "6BLNb5hcHio",
+  "tag": "#WBEC024",
+  "titulo": "Eclesiastes | 6. Pega ladrão | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 11.7,
-  "inicio": "2026-11-09 17:06:37",
+  "size_mb": 1.4,
+  "inicio": "2026-11-09 17:06:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
