@@ -629,7 +629,8 @@
   "OhR2EXY20Sw",
   "8rw_-o9gLYc",
   "xIgZ7zA6H5c",
-  "ZHMPNlceXjk"
+  "ZHMPNlceXjk",
+  "siBznl9Yvz8"
  ],
  "historico": [
   {
@@ -7527,6 +7528,17 @@
    "palavras": 3194,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/091-salmo-89-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "2c61e0c9"
+  },
+  {
+   "id": "siBznl9Yvz8",
+   "tag": "#TDED092",
+   "titulo": "Salmo 90 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:50:36",
+   "segundos": 9.2,
+   "palavras": 4590,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/092-salmo-90-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7685,13 +7697,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "ZHMPNlceXjk",
-  "tag": "#TDED091",
-  "titulo": "Salmo 89 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "siBznl9Yvz8",
+  "tag": "#TDED092",
+  "titulo": "Salmo 90 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 53.8,
-  "inicio": "2026-11-09 17:50:12",
+  "size_mb": 80.4,
+  "inicio": "2026-11-09 17:50:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
