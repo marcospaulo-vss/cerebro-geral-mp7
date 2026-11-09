@@ -390,7 +390,8 @@
   "7tP8584H_Sc",
   "pvP-dp0cA54",
   "3OWuxeK5Ou0",
-  "_i4j2ze6WcM"
+  "_i4j2ze6WcM",
+  "Y-vU3iZFBXo"
  ],
  "historico": [
   {
@@ -4659,6 +4660,17 @@
    "palavras": 1950,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/121-salmo-32-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "b815175c"
+  },
+  {
+   "id": "Y-vU3iZFBXo",
+   "tag": "#WBSL122",
+   "titulo": "Salmo 31 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:14:35",
+   "segundos": 8.3,
+   "palavras": 1449,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/122-salmo-31-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4816,13 +4828,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "_i4j2ze6WcM",
-  "tag": "#WBSL121",
-  "titulo": "Salmo 32 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "Y-vU3iZFBXo",
+  "tag": "#WBSL122",
+  "titulo": "Salmo 31 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 27.5,
-  "inicio": "2026-11-09 16:14:12",
+  "size_mb": 20.5,
+  "inicio": "2026-11-09 16:14:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
