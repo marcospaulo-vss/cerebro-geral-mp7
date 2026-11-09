@@ -43,7 +43,7 @@ atualizado: 2026-11-09
 | 32 | [Provérbios · 3. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](032-proverbios-3-amigos-e-vizinhos-comentario-biblico-expositivo-de-warren.md) | 14:16 | 1.722 | Legenda automática do YouTube (pt-orig) |
 | 33 | [Provérbios · Uma questão de vida ou morte · As Palavras · Comentário Bíblico de Warren W. Wiersbe](033-proverbios-uma-questao-de-vida-ou-morte-as-palavras-comentario-biblico.md) | 01:38 | 207 | Legenda automática do YouTube (pt-orig) |
 | 34 | [Provérbios · 1. As palavras são uma dádiva extraordinária de Deus · Comentário de Warren W. Wiersbe](034-proverbios-1-as-palavras-sao-uma-dadiva-extraordinaria-de-deus-comenta.md) | 07:43 | 946 | Legenda automática do YouTube (pt-orig) |
-| 35 | Provérbios · 2. As palavras podem ser usadas para fazer o bem · Comentário Bíblico Warren W. Wiersbe | 13:03 | na fila | |
+| 35 | [Provérbios · 2. As palavras podem ser usadas para fazer o bem · Comentário Bíblico Warren W. Wiersbe](035-proverbios-2-as-palavras-podem-ser-usadas-para-fazer-o-bem-comentario-.md) | 13:03 | 1.486 | Legenda automática do YouTube (pt-orig) |
 | 36 | Provérbios · 3. As palavras podem ser usadas para fazer o mal · Comentário Bíblico Warren W. Wiersbe | 14:22 | na fila | |
 | 37 | Provérbios · 4. Somente Deus pode nos ajudar a usar as palavras para fazer o bem · Warren W. Wiersbe | 08:30 | na fila | |
 | 38 | Provérbios · Abram Alas para os Justos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:53 | na fila | |

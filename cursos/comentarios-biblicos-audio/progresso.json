@@ -455,7 +455,8 @@
   "zX5sexJznaQ",
   "_oGVZ2HyvoI",
   "LrQq4rgyWr8",
-  "O7zBRXVAkn4"
+  "O7zBRXVAkn4",
+  "TSZsrEpibV8"
  ],
  "historico": [
   {
@@ -5439,6 +5440,17 @@
    "palavras": 946,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/034-proverbios-1-as-palavras-sao-uma-dadiva-extraordinaria-de-deus-comenta.md",
+   "commit": "a30d748d"
+  },
+  {
+   "id": "TSZsrEpibV8",
+   "tag": "#WBPV035",
+   "titulo": "Provérbios | 2. As palavras podem ser usadas para fazer o bem | Comentário Bíblico Warren W. Wiersbe",
+   "fim": "2026-11-09 16:50:18",
+   "segundos": 13.0,
+   "palavras": 1486,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/035-proverbios-2-as-palavras-podem-ser-usadas-para-fazer-o-bem-comentario-.md",
    "commit": ""
   }
  ],
@@ -5596,13 +5608,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "O7zBRXVAkn4",
-  "tag": "#WBPV034",
-  "titulo": "Provérbios | 1. As palavras são uma dádiva extraordinária de Deus | Comentário de Warren W. Wiersbe",
+  "msg_id": "TSZsrEpibV8",
+  "tag": "#WBPV035",
+  "titulo": "Provérbios | 2. As palavras podem ser usadas para fazer o bem | Comentário Bíblico Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 14.1,
-  "inicio": "2026-11-09 16:49:40",
+  "size_mb": 23.9,
+  "inicio": "2026-11-09 16:50:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
