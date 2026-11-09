@@ -365,7 +365,8 @@
   "U_UiypYGGTo",
   "cf5FPC1_Gfo",
   "0QZb8Rg0SeU",
-  "UCo-os_YKLY"
+  "UCo-os_YKLY",
+  "tUbQQJ2_zqM"
  ],
  "historico": [
   {
@@ -4359,6 +4360,17 @@
    "palavras": 981,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/096-salmo-58-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "c5e92d73"
+  },
+  {
+   "id": "tUbQQJ2_zqM",
+   "tag": "#WBSL097",
+   "titulo": "Salmo 57 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:08:08",
+   "segundos": 8.6,
+   "palavras": 1024,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/097-salmo-57-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4516,13 +4528,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "UCo-os_YKLY",
-  "tag": "#WBSL096",
-  "titulo": "Salmo 58 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "tUbQQJ2_zqM",
+  "tag": "#WBSL097",
+  "titulo": "Salmo 57 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.6,
-  "inicio": "2026-11-09 16:07:44",
+  "size_mb": 17.1,
+  "inicio": "2026-11-09 16:07:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
