@@ -505,7 +505,8 @@
   "rFPTG4hagTM",
   "krweQ71OKhc",
   "wcNHW2kMByc",
-  "6BLNb5hcHio"
+  "6BLNb5hcHio",
+  "ZzPzEmkNflU"
  ],
  "historico": [
   {
@@ -6039,6 +6040,17 @@
    "palavras": 95,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/024-eclesiastes-6-pega-ladrao-comentario-biblico-expositivo-de-warren-w-wi.md",
+   "commit": "2ea34683"
+  },
+  {
+   "id": "ZzPzEmkNflU",
+   "tag": "#WBEC025",
+   "titulo": "Eclesiastes | 1. Não defraudar o Senhor | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:07:20",
+   "segundos": 9.1,
+   "palavras": 1084,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/025-eclesiastes-1-nao-defraudar-o-senhor-comentario-biblico-expositivo-de-.md",
    "commit": ""
   }
  ],
@@ -6196,13 +6208,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "6BLNb5hcHio",
-  "tag": "#WBEC024",
-  "titulo": "Eclesiastes | 6. Pega ladrão | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "ZzPzEmkNflU",
+  "tag": "#WBEC025",
+  "titulo": "Eclesiastes | 1. Não defraudar o Senhor | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 1.4,
-  "inicio": "2026-11-09 17:06:53",
+  "size_mb": 16.5,
+  "inicio": "2026-11-09 17:07:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

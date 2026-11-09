@@ -33,7 +33,7 @@ atualizado: 2026-11-09
 | 22 | [Eclesiastes · 3. A estrada · Comentário Bíblico Expositivo de Warren W. Wiersbe](022-eclesiastes-3-a-estrada-comentario-biblico-expositivo-de-warren-w-wier.md) | 04:29 | 495 | Legenda automática do YouTube (pt-orig) |
 | 23 | [Eclesiastes · 4. O palácio · Comentário Bíblico Expositivo de Warren W. Wiersbe](023-eclesiastes-4-o-palacio-comentario-biblico-expositivo-de-warren-w-wier.md) | 06:25 | 806 | Legenda automática do YouTube (pt-orig) |
 | 24 | [Eclesiastes · 6. Pega ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe](024-eclesiastes-6-pega-ladrao-comentario-biblico-expositivo-de-warren-w-wi.md) | 00:46 | 95 | Legenda automática do YouTube (pt-orig) |
-| 25 | Eclesiastes · 1. Não defraudar o Senhor · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:00 | na fila | |
+| 25 | [Eclesiastes · 1. Não defraudar o Senhor · Comentário Bíblico Expositivo de Warren W. Wiersbe](025-eclesiastes-1-nao-defraudar-o-senhor-comentario-biblico-expositivo-de-.md) | 09:00 | 1.084 | Legenda automática do YouTube (pt-orig) |
 | 26 | Eclesiastes · 2. Não defraudar a outros · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:53 | na fila | |
 | 27 | Eclesiastes · 3. Não defraudar a si mesmo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:42 | na fila | |
 | 28 | Eclesiastes · A vida é uma rua sem saída? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:10 | na fila | |
