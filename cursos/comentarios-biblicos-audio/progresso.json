@@ -638,7 +638,8 @@
   "eB-1SxKd4zQ",
   "JSxeDiKDtZY",
   "RY1Ks0YG-PY",
-  "dueWvomOyjk"
+  "dueWvomOyjk",
+  "F-LT90Rg30M"
  ],
  "historico": [
   {
@@ -7635,6 +7636,17 @@
    "palavras": 1224,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/100-salmo-99-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "95d709e2"
+  },
+  {
+   "id": "F-LT90Rg30M",
+   "tag": "#TDED101",
+   "titulo": "Salmo 98 | O tesouro de Davi | Charles H. Spurgeon",
+   "fim": "2026-11-09 17:52:59",
+   "segundos": 8.7,
+   "palavras": 1768,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/101-salmo-98-o-tesouro-de-davi-charles-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -7793,13 +7805,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "dueWvomOyjk",
-  "tag": "#TDED100",
-  "titulo": "Salmo 99 | O tesouro de Davi | Charles H. Spurgeon",
+  "msg_id": "F-LT90Rg30M",
+  "tag": "#TDED101",
+  "titulo": "Salmo 98 | O tesouro de Davi | Charles H. Spurgeon",
   "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
   "submodulo": "Estevão Daniel",
-  "size_mb": 19.0,
-  "inicio": "2026-11-09 17:52:34",
+  "size_mb": 25.3,
+  "inicio": "2026-11-09 17:52:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
