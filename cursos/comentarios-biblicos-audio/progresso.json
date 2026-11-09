@@ -282,7 +282,8 @@
   "_HR0Dgi6Du0",
   "xpmPvjCZ4Zs",
   "eq_3T5r2Crw",
-  "bfna0HgXq-w"
+  "bfna0HgXq-w",
+  "wa_4PQ2Vl4g"
  ],
  "historico": [
   {
@@ -3363,6 +3364,17 @@
    "palavras": 1314,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/012-salmo-139-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "42377031"
+  },
+  {
+   "id": "wa_4PQ2Vl4g",
+   "tag": "#WBSL013",
+   "titulo": "Salmo 138 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:36:15",
+   "segundos": 9.5,
+   "palavras": 878,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/013-salmo-138-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3519,13 +3531,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "bfna0HgXq-w",
-  "tag": "#WBSL012",
-  "titulo": "Salmo 139 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "wa_4PQ2Vl4g",
+  "tag": "#WBSL013",
+  "titulo": "Salmo 138 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.8,
-  "inicio": "2026-11-09 15:35:51",
+  "size_mb": 14.5,
+  "inicio": "2026-11-09 15:36:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
