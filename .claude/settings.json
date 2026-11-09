@@ -139,6 +139,16 @@
             "timeout": 5
           }
         ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/planilha-apos-envio.sh\"",
+            "timeout": 10
+          }
+        ]
       }
     ]
   }
