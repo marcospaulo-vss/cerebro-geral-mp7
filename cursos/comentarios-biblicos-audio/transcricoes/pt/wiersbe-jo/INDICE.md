@@ -24,7 +24,7 @@ atualizado: 2026-11-09
 | 13 | [Jó · Capítulo 25 ao 28 · Comentário Bíblico Expositivo de Warren W. Wiersbe](013-jo-capitulo-25-ao-28-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 31:08 | 3.731 | Legenda automática do YouTube (pt-orig) |
 | 14 | [Jó · Capítulo 29 ao 31 · Comentário Bíblico Expositivo de Warren W. Wiersbe](014-jo-capitulo-29-ao-31-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 35:33 | 4.146 | Legenda automática do YouTube (pt-orig) |
 | 15 | [Jó · Capítulo 32 ao 33 · Comentário Bíblico Expositivo de Warren W. Wiersbe](015-jo-capitulo-32-ao-33-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 29:43 | 3.647 | Legenda automática do YouTube (pt-orig) |
-| 16 | Jó · Capítulo 34 ao 37 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 37:36 | na fila | |
+| 16 | [Jó · Capítulo 34 ao 37 · Comentário Bíblico Expositivo de Warren W. Wiersbe](016-jo-capitulo-34-ao-37-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 37:36 | 4.492 | Legenda automática do YouTube (pt-orig) |
 | 17 | Jó · Interlúdio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:33 | na fila | |
 | 18 | Jó · Capítulo 38 ao 42 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 35:13 | na fila | |
 | 19 | Jó · Poslúdio · Comentário Bíblico Expositivo de Warren W. Wierbe | 02:26 | na fila | |
