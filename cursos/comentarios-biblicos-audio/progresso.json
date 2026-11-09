@@ -449,7 +449,8 @@
   "cV-KHGvmfTQ",
   "jAs5RH5FtUA",
   "bmpPHdBiPzQ",
-  "t4Ej1iWL_qg"
+  "t4Ej1iWL_qg",
+  "bbYQQbG0tmA"
  ],
  "historico": [
   {
@@ -5367,6 +5368,17 @@
    "palavras": 2040,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/028-proverbios-3-os-diligentes-comentario-biblico-expositivo-de-warren-w-w.md",
+   "commit": "233bbfa5"
+  },
+  {
+   "id": "bbYQQbG0tmA",
+   "tag": "#WBPV029",
+   "titulo": "Provérbios | Família, Amigos e Vizinhos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:48:10",
+   "segundos": 11.5,
+   "palavras": 178,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/029-proverbios-familia-amigos-e-vizinhos-comentario-biblico-expositivo-de-.md",
    "commit": ""
   }
  ],
@@ -5524,13 +5536,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "t4Ej1iWL_qg",
-  "tag": "#WBPV028",
-  "titulo": "Provérbios | 3. Os diligentes | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "bbYQQbG0tmA",
+  "tag": "#WBPV029",
+  "titulo": "Provérbios | Família, Amigos e Vizinhos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 32.3,
-  "inicio": "2026-11-09 16:47:38",
+  "size_mb": 3.0,
+  "inicio": "2026-11-09 16:47:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -37,7 +37,7 @@ atualizado: 2026-11-09
 | 26 | [Provérbios · 1. Os Ladrões · Comentário Bíblico Expositivo de Warren W. Wiersbe](026-proverbios-1-os-ladroes-comentario-biblico-expositivo-de-warren-w-wier.md) | 11:57 | 1.596 | Legenda automática do YouTube (pt-orig) |
 | 27 | [Provérbios · 2. Os pobres e os necessitados · Comentário Bíblico Expositivo de Warren W. Wiersbe](027-proverbios-2-os-pobres-e-os-necessitados-comentario-biblico-expositivo.md) | 11:25 | 1.337 | Legenda automática do YouTube (pt-orig) |
 | 28 | [Provérbios · 3. Os diligentes · Comentário Bíblico Expositivo de Warren W. Wiersbe](028-proverbios-3-os-diligentes-comentario-biblico-expositivo-de-warren-w-w.md) | 17:39 | 2.040 | Legenda automática do YouTube (pt-orig) |
-| 29 | Provérbios · Família, Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:38 | na fila | |
+| 29 | [Provérbios · Família. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe](029-proverbios-familia-amigos-e-vizinhos-comentario-biblico-expositivo-de-.md) | 01:38 | 178 | Legenda automática do YouTube (pt-orig) |
 | 30 | Provérbios · 1. Maridos e Esposas · Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:58 | na fila | |
 | 31 | Provérbios · 2. Pais e Filhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:41 | na fila | |
 | 32 | Provérbios · 3. Amigos e Vizinhos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:16 | na fila | |
