@@ -409,7 +409,8 @@
   "cvxmwc4QIfI",
   "hbKGEDZHGZU",
   "Unmm61I5sgw",
-  "2UL5F4BclSk"
+  "2UL5F4BclSk",
+  "3GFvol3_-nE"
  ],
  "historico": [
   {
@@ -4887,6 +4888,17 @@
    "palavras": 1075,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/140-salmo-13-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "6cc17db5"
+  },
+  {
+   "id": "3GFvol3_-nE",
+   "tag": "#WBSL141",
+   "titulo": "Salmo 12 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:19:31",
+   "segundos": 8.0,
+   "palavras": 1492,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/141-salmo-12-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -5044,13 +5056,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "2UL5F4BclSk",
-  "tag": "#WBSL140",
-  "titulo": "Salmo 13 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "3GFvol3_-nE",
+  "tag": "#WBSL141",
+  "titulo": "Salmo 12 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.5,
-  "inicio": "2026-11-09 16:19:08",
+  "size_mb": 22.8,
+  "inicio": "2026-11-09 16:19:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
