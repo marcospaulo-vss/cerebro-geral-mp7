@@ -519,7 +519,8 @@
   "1z3u_k_ypsY",
   "GUciWbXYF1U",
   "5AklLQBGxYE",
-  "cISL79cRmYc"
+  "cISL79cRmYc",
+  "vCFU7tpHiPA"
  ],
  "historico": [
   {
@@ -6207,6 +6208,17 @@
    "palavras": 515,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/038-eclesiastes-2-injustica-comentario-biblico-expositivo-de-warren-w-wier.md",
+   "commit": "025fff26"
+  },
+  {
+   "id": "vCFU7tpHiPA",
+   "tag": "#WBEC039",
+   "titulo": "Eclesiastes | 10. O encontro com o último inimigo | Comentário Bíblico de Warren W. Wiesbe",
+   "fim": "2026-11-09 17:11:11",
+   "segundos": 9.9,
+   "palavras": 429,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/039-eclesiastes-10-o-encontro-com-o-ultimo-inimigo-comentario-biblico-de-w.md",
    "commit": ""
   }
  ],
@@ -6364,13 +6376,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "cISL79cRmYc",
-  "tag": "#WBEC038",
-  "titulo": "Eclesiastes | 2. Injustiça | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "vCFU7tpHiPA",
+  "tag": "#WBEC039",
+  "titulo": "Eclesiastes | 10. O encontro com o último inimigo | Comentário Bíblico de Warren W. Wiesbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.5,
-  "inicio": "2026-11-09 17:10:45",
+  "size_mb": 6.7,
+  "inicio": "2026-11-09 17:11:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

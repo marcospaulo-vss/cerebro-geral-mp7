@@ -47,7 +47,7 @@ atualizado: 2026-11-09
 | 36 | [Eclesiastes · E quanto aos perversos? · Comentário Bíblico Expositivo de Warren W. Wiersbe](036-eclesiastes-e-quanto-aos-perversos-comentario-biblico-expositivo-de-wa.md) | 03:07 | 370 | Legenda automática do YouTube (pt-orig) |
 | 37 | [Eclesiastes · 1. Autoridade · Comentário Bíblico Expositivo de Warren W. Wiersbe](037-eclesiastes-1-autoridade-comentario-biblico-expositivo-de-warren-w-wie.md) | 10:33 | 1.321 | Legenda automática do YouTube (pt-orig) |
 | 38 | [Eclesiastes · 2. Injustiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](038-eclesiastes-2-injustica-comentario-biblico-expositivo-de-warren-w-wier.md) | 04:06 | 515 | Legenda automática do YouTube (pt-orig) |
-| 39 | Eclesiastes · 10. O encontro com o último inimigo · Comentário Bíblico de Warren W. Wiesbe | 03:39 | na fila | |
+| 39 | [Eclesiastes · 10. O encontro com o último inimigo · Comentário Bíblico de Warren W. Wiesbe](039-eclesiastes-10-o-encontro-com-o-ultimo-inimigo-comentario-biblico-de-w.md) | 03:39 | 429 | Legenda automática do YouTube (pt-orig) |
 | 40 | Eclesiastes · 1. A morte é inevitável · Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:20 | na fila | |
 | 41 | 2. A vida é imprevisível · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:10 | na fila | |
 | 42 | Eclesiastes · 11. Um pouco de estultícia, muito perigo · Comentário Expositivo de Warren W. Wiersbe | 02:44 | na fila | |
