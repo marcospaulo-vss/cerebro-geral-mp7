@@ -348,7 +348,8 @@
   "nSzseEMDC7k",
   "iQHhxbG5_fk",
   "tPRdupSA0oI",
-  "6fcjS29zxkc"
+  "6fcjS29zxkc",
+  "PiGkEZCuW5g"
  ],
  "historico": [
   {
@@ -4155,6 +4156,17 @@
    "palavras": 1375,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/078-salmo-76-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "5148c773"
+  },
+  {
+   "id": "PiGkEZCuW5g",
+   "tag": "#WBSL079",
+   "titulo": "Salmo 75 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:58:30",
+   "segundos": 8.8,
+   "palavras": 1138,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/079-salmo-75-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4311,13 +4323,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "6fcjS29zxkc",
-  "tag": "#WBSL078",
-  "titulo": "Salmo 76 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "PiGkEZCuW5g",
+  "tag": "#WBSL079",
+  "titulo": "Salmo 75 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 25.5,
-  "inicio": "2026-11-09 15:58:06",
+  "size_mb": 18.6,
+  "inicio": "2026-11-09 15:58:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
