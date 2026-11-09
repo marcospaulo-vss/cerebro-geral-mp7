@@ -58,5 +58,5 @@ atualizado: 2026-11-09
 | 47 | [Eclesiastes · 12. A essência da vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](047-eclesiastes-12-a-essencia-da-vida-comentario-biblico-expositivo-de-war.md) | 03:49 | 429 | Legenda automática do YouTube (pt-orig) |
 | 48 | [1. A vida é uma aventura: viva pela fé · Bíblia King James Atualizada (KJA)](048-1-a-vida-e-uma-aventura-viva-pela-fe-biblia-king-james-atualizada-kja.md) | 08:27 | 1.045 | Legenda automática do YouTube (pt-orig) |
 | 49 | [2. A vida é uma dádiva: desfrute-a · Comentário Bíblico Expositivo de Warren W. Wiersbe](049-2-a-vida-e-uma-dadiva-desfrute-a-comentario-biblico-expositivo-de-warr.md) | 12:33 | 1.443 | Legenda automática do YouTube (pt-orig) |
-| 50 | 3. A vida é uma escola: aprenda suas lições · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:13 | na fila | |
+| 50 | [3. A vida é uma escola: aprenda suas lições · Comentário Bíblico Expositivo de Warren W. Wiersbe](050-3-a-vida-e-uma-escola-aprenda-suas-licoes-comentario-biblico-expositiv.md) | 05:13 | 608 | Legenda automática do YouTube (pt-orig) |
 | 51 | 4. A vida é um exercício de mordomia: tema a Deus · Comentário Bíblico de Warren W. Wiersbe | 07:27 | na fila | |
