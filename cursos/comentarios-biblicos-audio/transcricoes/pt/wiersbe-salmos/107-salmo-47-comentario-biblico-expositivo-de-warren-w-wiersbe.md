@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 107
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=g0ToW5nTmJA
+duracao: 08:37
+palavras: 1092
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 47 - Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=g0ToW5nTmJA)
+
+**[00:00](https://youtu.be/g0ToW5nTmJA?t=0)** o Salmo 47 conectar o dispositivo hora da agulha hoje a promessa do Salmo 4610 cúmplice no Salmo 47 sou exaltado entre as nações sou exaltado na terra o salmista ordena cinco vezes que o povo louve ao Senhor que Reina Sobre as nações Versículo 8 este Salmo foi escrito para comemorar a derrota de senaqueribe ver Salmos 46 então descreve o povo de Israel proclamando as nações e entre as vizinhas a Vitória gloriosa de seu Deus uma vitória conquistada sem precisar ele tá sequer tivessem de lutar e esse Salmo é usado nas sinagogas e o Ano Novo Jubileu nas igrejas costuma ser lido no dia da sessão Versículo 5 salvo 68/18 Efésios 4 8 e 10 e trata-se também de um Salmo messiânico que não batiza a vinda do reino e a louvar seu Deus diante dos gentios o povo de Israel faz três declarações a respeito do Senhor primeira Nosso Deus é um rei tremendo só nos 47 dominó 4
+
+**[01:17](https://youtu.be/g0ToW5nTmJA?t=77)** nós passamos de aquietai-vos passamos de aquietai-vos dos Salmos 4610 para gritos Palmas e toques de trombeta a adoração do povo de Israel era cheia de entusiasmo mas o povo também sabia como se calar diante do Senhor esperar nele Lamentações 2 10 Habacuque 24 sua família Sunset sacarias dois três uma vez que o tema do Salmo é sobre a minha do Senhor o povo adorou da mesma forma como recebi um novo Rei primeira Samuel 1024 segundo aí é isso segunda reis 11 12 13 e 20 o Senhor seu Deus está com ele seu povo no meio dele se houve aclamações ao seu rei números 23/21 a Igreja Primitiva adotou o modelo de adoração nas sinagogas para seus cultos enfatizando a oração a leitura das escrituras e O cântico dos salvos nos e cânticos espirituais e as palmas e gritos de Israel eram para o senhor em resposta seus feitos maravilhosos não eram aplausos para os que estavam participando no culto de adoração em conhecê-la Deus significa conhecer aquele que a tremendo em seu caráter e
+
+**[02:36](https://youtu.be/g0ToW5nTmJA?t=156)** Suas Obras Sauro 5 CCB 58 Salmo 76 7/12 o livramento de Jerusalém das mãos de senaqueribe provou mais uma vez que o Deus de Israel era maior do que todos os deuses e merecer Todo louvor do seu povo o senhor lhes deu a vitória sobre as nações de Canaã uma terra para ser sua herança são 74 Êxodo 15 17 e 19 5 Drone 4 21 37/38 Salmos 32 8 eu vou vez que os israelitas haviam sido escolhidos pelo Senhor os escolhidos pelo amor de Deus e que haviam recebido a terra pela graça de Deus que direito os assírios tinham de tentar tomar essa terra do povo escolhido segunda crônicas 20 10 12 a terra de Israel extremamente especial para o senhor e a objeto de seu cuidado de outono 87 21-11 1012 segundo nosso Deus é um rei Triunfante Salmos 47 seco Deus está por toda parte nos céus e na terra mas coragem favor do seu povo Às vezes as escrituras os descrevem como se
+
+**[03:55](https://youtu.be/g0ToW5nTmJA?t=235)** ele decência ele desceu para visitar a torre de babel e para julgar os seus construtores Gênesis 11 5 e como também desceu para investigar a cidade perversa de Sodoma e destruindo as gêmeas 1821 na noite em que 185.000 Soldados assírios foram mortos pelo anjo de Deus desceu e executou o seu julgamento usar esse 37 28 29 e 36 e então subiu em grande glória para seu trono Versículo 8 Davi apresenta uma descrição semelhante de Vitória em Salmos 68 18 Versículo citado por Paulo em Efésios 4 do 8 ao 10 é aplicado a ascensão de Jesus Cristo do ponto de vista humano a crucificação de Jesus Cristo foi uma grande derrota e tragédia mas não foi assim que Deus viu o que se passou no Carvalho e seu sacrifício da Cruz as suas conquistou a vitória sobre o mundo e o diabo João 12 tem muito em de dois Colossenses 2 15 e cumprir os preceitos as leis anta de Deus para que os pecadores pudessem crer e ser salvos a grande vitória e em seguida subiu ao céu longe do
+
+**[05:16](https://youtu.be/g0ToW5nTmJA?t=316)** inimigo Efésios 1 1922 Onde está sentado à direita da Majestade nas alturas Hebreus 13 meu ser o nosso Deus é o rei dos reis Salmos 47 do 6 ao 9 é algo extraordinário acontece os governantes de povos das nações em Caxias louvam ao Senhor Jeová com Israel e não apenas o rei de Israel mas o rei de toda a terra E quando Deus chamou Abraão estava em seu plano que Israel serviço de benção para toda a terra gênesis 12 2 ou 3 João 1232 cada 379 porque a salvação vem dos judeus João 4 22 ao longo de sua história Israel tem sido perseguido por muitas Nações e ainda assim Tem abençoado o mundo por meio de Israel que recebemos o conhecimento do verdadeiro Deus culpa e as escrituras de Jesus Cristo salvador do mundo hoje os judeus e os gentios da igreja estão louvando a Deus juntos Efésios 2 anos e 1 dia do reino glorioso judeus e Gentil glorificarão louvarão Salmo 67 nos é só no 72/8 11 ou menos 1583
+
+**[06:38](https://youtu.be/g0ToW5nTmJA?t=398)** o salmista considerou a vitória de Deus sobre os assírios um sinal de sua vitória sobre as nações e do estabelecimento de seu reino glorioso os profetas anunciaram que Gentil se voltariam para o senhor e compartilharia o reino com Israel Isaías 225 Isaías 11 9 10 mks4 do nosso 51 salmista olhou através das eras e vi o cumprimento dessa profecia e os líderes representantes dos povos antigos demonstraram sua sujeição e darão louvores a Jesus Cristo o senhor será Rei sobre toda a terra sacarias 14/9 Paulo faz alusão ao versículo 7 em primeira Coríntios 14 e 15 quando nos admoesta a cantar com a mente os termos escudos pode ser referência aos reis uma vez que estes são considerados protetores do Povo Salmos 89 18 Os Reis Da Terra pertence ao senhor pois ele é o rei dos reis Apocalipse 19:16 a imagem de Deus assentado em seu trono é usada com frequência no livro de Apocalipse Salmos a
+
+**[07:55](https://youtu.be/g0ToW5nTmJA?t=475)** 429 10 o Apocalipse 429 10 por Calypso 5173 é por raio de seis 1647 10 15 Apocalipse 19 4 é por causa disso 2015 para o povo de Deus todo dia é dia de ascensão ao louvarmos e adoravam o senhor exaltado e ascendeu aos servos E aí E aí E aí G1

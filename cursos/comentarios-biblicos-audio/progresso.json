@@ -375,7 +375,8 @@
   "azh072-5AUA",
   "I7hU91iwnWg",
   "0GV298Yn7Gs",
-  "M5O0bCDIghY"
+  "M5O0bCDIghY",
+  "g0ToW5nTmJA"
  ],
  "historico": [
   {
@@ -4479,6 +4480,17 @@
    "palavras": 1108,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/106-salmo-48-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "263a4ea3"
+  },
+  {
+   "id": "g0ToW5nTmJA",
+   "tag": "#WBSL107",
+   "titulo": "Salmo 47 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:10:43",
+   "segundos": 8.5,
+   "palavras": 1092,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/107-salmo-47-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4636,13 +4648,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "M5O0bCDIghY",
-  "tag": "#WBSL106",
-  "titulo": "Salmo 48 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "g0ToW5nTmJA",
+  "tag": "#WBSL107",
+  "titulo": "Salmo 47 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.3,
-  "inicio": "2026-11-09 16:10:19",
+  "size_mb": 15.8,
+  "inicio": "2026-11-09 16:10:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
