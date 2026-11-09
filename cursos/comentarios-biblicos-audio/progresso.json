@@ -399,7 +399,8 @@
   "ymdrEcevQkM",
   "8jyW2cvHi8c",
   "QRPLjEidzzE",
-  "oBAIMtgqVBQ"
+  "oBAIMtgqVBQ",
+  "defWcxIzIC4"
  ],
  "historico": [
   {
@@ -4767,6 +4768,17 @@
    "palavras": 2087,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/130-salmo-23-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "4a0727eb"
+  },
+  {
+   "id": "defWcxIzIC4",
+   "tag": "#WBSL131",
+   "titulo": "Salmo 22 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:16:57",
+   "segundos": 9.6,
+   "palavras": 1994,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/131-salmo-22-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4924,13 +4936,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "oBAIMtgqVBQ",
-  "tag": "#WBSL130",
-  "titulo": "Salmo 23 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "defWcxIzIC4",
+  "tag": "#WBSL131",
+  "titulo": "Salmo 22 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 33.9,
-  "inicio": "2026-11-09 16:16:31",
+  "size_mb": 30.8,
+  "inicio": "2026-11-09 16:16:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
