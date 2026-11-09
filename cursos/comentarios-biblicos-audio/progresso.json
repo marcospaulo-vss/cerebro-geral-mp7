@@ -502,7 +502,8 @@
   "C1ESXJKvIuM",
   "BQUzvWfl6EY",
   "3WZzIcbz0gA",
-  "rFPTG4hagTM"
+  "rFPTG4hagTM",
+  "krweQ71OKhc"
  ],
  "historico": [
   {
@@ -6003,6 +6004,17 @@
    "palavras": 1010,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/021-eclesiastes-2-o-mercado-de-trabalho-comentario-biblico-expositivo-de-w.md",
+   "commit": "e98dc3c3"
+  },
+  {
+   "id": "krweQ71OKhc",
+   "tag": "#WBEC022",
+   "titulo": "Eclesiastes | 3. A estrada | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:06:30",
+   "segundos": 9.5,
+   "palavras": 495,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/022-eclesiastes-3-a-estrada-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -6160,13 +6172,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "rFPTG4hagTM",
-  "tag": "#WBEC021",
-  "titulo": "Eclesiastes | 2. O mercado de trabalho | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "krweQ71OKhc",
+  "tag": "#WBEC022",
+  "titulo": "Eclesiastes | 3. A estrada | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.1,
-  "inicio": "2026-11-09 17:06:01",
+  "size_mb": 8.2,
+  "inicio": "2026-11-09 17:06:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
