@@ -531,7 +531,8 @@
   "8Sksd5qAZx8",
   "vozxbm0py_c",
   "xFNOyL70MoI",
-  "61Byao56qHA"
+  "61Byao56qHA",
+  "h-O5t3hmSXk"
  ],
  "historico": [
   {
@@ -6351,6 +6352,17 @@
    "palavras": 608,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/050-3-a-vida-e-uma-escola-aprenda-suas-licoes-comentario-biblico-expositiv.md",
+   "commit": "23fc3033"
+  },
+  {
+   "id": "h-O5t3hmSXk",
+   "tag": "#WBEC051",
+   "titulo": "4. A vida é um exercício de mordomia: tema a Deus | Comentário Bíblico de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:14:19",
+   "segundos": 8.5,
+   "palavras": 868,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/051-4-a-vida-e-um-exercicio-de-mordomia-tema-a-deus-comentario-biblico-de-.md",
    "commit": ""
   }
  ],
@@ -6508,13 +6520,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "61Byao56qHA",
-  "tag": "#WBEC050",
-  "titulo": "3. A vida é uma escola: aprenda suas lições | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "h-O5t3hmSXk",
+  "tag": "#WBEC051",
+  "titulo": "4. A vida é um exercício de mordomia: tema a Deus | Comentário Bíblico de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.6,
-  "inicio": "2026-11-09 17:13:55",
+  "size_mb": 13.6,
+  "inicio": "2026-11-09 17:14:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
