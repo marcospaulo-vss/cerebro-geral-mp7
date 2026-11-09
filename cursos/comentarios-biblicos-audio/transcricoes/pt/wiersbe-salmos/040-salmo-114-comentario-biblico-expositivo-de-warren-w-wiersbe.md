@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 40
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=PaN0CFLzD34
+duracao: 10:06
+palavras: 1116
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 114 - Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=PaN0CFLzD34)
+
+**[00:00](https://youtu.be/PaN0CFLzD34?t=0)** comentário bíblico expositivo usando uma bela linguagem poética este Salmo descreve o Êxodo de Israel do Egito a provisão do Senhor na jornada do Povo pelo Deserto sua entrada na Terra Prometida e a conquista de seus inimigos o salmista usa metáforas poéticas intensas para ensinar histórias história e teologia uma abordagem que estimula a imaginação e que toca o coração quando as famílias judias cantam esse Salmo na Páscoa deve ter um significado profundo para elas é um Salmo sobre Deus e revela seu relacionamento cheio de graça para com seu público primeiro Deus é por nós Salmo 114 Versículo 1 o Êxodo emocionado com frequência no Salmos salmo 74:13 salmo 77 do 17 ao 20 Salmo 78 do Versículo 12 ao 16 Salmo 78 Versículo 52 53 Salmo 106 Versículo 9 ao 12 Salmo 136 Versículo 10 ao 15
+
+**[01:23](https://youtu.be/PaN0CFLzD34?t=83)** pois o livramento de Israel do Egito marcava seu nascimento como nação o povo estava livre para servir a Deus e realizar as tarefas importantes das quais ele os haviam cuido da testemunho do verdadeiro Deus vivo registrar as escrituras e trazer ao mundo Salvador em termos de geografia bíblica o Egito representa o mundo e a escravidão dos pecados a escravidão dos pecadores sobre o jugo das forças do mal Efésios 2 do 1 ao 3 foi o sangue do cordeiro colocado nas portas que protegeu os primogênitos de Israel da morte da mesma forma que o sangue de Cristo o cordeiro de Deus nos salva do pecado e da morte o poder de Deus a abrir o mar vermelho libertou Israel e separou de seus capatazes cruéis trata-se de um retrato da Ressurreição de Cristo e da participação dos cristãos nesta ressurreição Efésios 2 do 4 ao 10
+
+**[02:41](https://youtu.be/PaN0CFLzD34?t=161)** Colossenses 3 1 os séculos subsequentes cada celebração anual da páscoa lembrava o povo de Israel de que Jeová era seu Deus e de que era por eles Se Deus é por nós quem será contra nós com humanos 8:31 O Profeta Isaías considerou O Livramento dos exilados Judeus do cativeiro na Babilônia como um segundo Êxodo Isaías 43 do 14 ao 21 que grande estímulo para o remanescente judeus saber que o Deus Jeová era por eles segundo Deus está conosco Salmo 114 2 a o senhor não apenas separou o povo de Israel do Egito como também os separou para si eram seu povo seu Tesouro e sua herança as designações judais Israel referenciar a nação como um todo e não aos dois reinos que se formaram depois da morte de Salomão depois que as tribos conquistaram a
+
+**[03:59](https://youtu.be/PaN0CFLzD34?t=239)** terra de Canaã o Santuário foi colocado em Judá Êxodo 15:17 onde o Rei Salomão posteriormente construiu o templo as nações ao redor de Israel tinham seus templos mas eram vazios a presença gloriosa de Deus habitou no Tabernáculo êxodo Capítulo 40 e mais tarde no templo primeira reis 8 do 1 ao 11 nos dias de hoje Deus não habita em edifícios feitos por mãos humanas Atos Capítulo 7 do Versículo 48 ao 50 antes habita com seu povo pois nosso corpo é templo do Senhor e a igreja é seu Santuário primeira Coríntios 3 16 17 Primeira Coríntios 6 19 20 segunda Coríntios 6:14 ao 18 Efésios 2 do 19 a 22 Jesus é Emanuel deus conosco Mateus 1:23 Mateus 28 19 e 20 Que privilégio maravilhoso fazer parte da família de Deus terceiro Deus está acima de nós Salmo
+
+**[05:19](https://youtu.be/PaN0CFLzD34?t=319)** 114 2B ajudaram a lugar onde ficavam apenas o santuário de Deus mas também seu trono Êxodo 19 6 Davi e seus descendentes eram os governantes Escolhidos por Deus eram portanto representantes de Deus e deveriam obedecer a sua lei Deus fez uma aliança com Davi na qual lhe prometeu um Trono eterno e um herdeiro que ocuparia esse Trono para sempre segunda Samuel 7 O Trono de Davi não existe mais Oséias 3:45 mas essa aliança cumpriu-se em Jesus Cristo Lucas Capítulo 1 do Versículo 30 ao 33 Lucas Capítulo 1 do versículo 68 ao 73 um dia ele se assentará no trono de Davi e governará sobre seu reino se o povo de Israel tivesse obedecido ao Senhor e permitido que Deus exercesse domínio sobre ele teria sido um testemunho extraordinário para as nações gentias ao seu redor em vez disso
+
+**[06:38](https://youtu.be/PaN0CFLzD34?t=398)** porém eles assimilaram os costumes dessas ações e abandonaram falsos Deuses e adoraram os falsos Deuses em lugar do verdadeiro Deus vivo quarto Deus está diante de nós Salmo 114 no Versículo 3 ao 8 grande parte do Salmo descreve os milagres realizados por Deus em favor de Israel quando o povo saiu do Egito que arrumou para Canaã a ideia Central é a de que Deus foi adiante de seu povo e tudo na natureza estremeceu com sua presença e obedeceu a sua vontade Versículo 7 Mar Vermelho abriu-se Israel machou através da Terra Seca 40 anos depois o Rio Jordão se abriu e o povo de Israel machou para a terra prometida durante essa longa jornada essa longa marcha Deus proveu o pão e carne para comer e água para beber no Versículo 8 dois termos hebraicos diferentes são usados para Rocha primeiro se refere a Êxodo 17 do 1 ao 7 e o segundo seixo a números 20 do 1 ao 13
+
+**[08:01](https://youtu.be/PaN0CFLzD34?t=481)** no começo da jornada e outro próximo do fim é bem provável que os montes e as colinas mencionados no Versículo 4 e 6 ficar sem Canaã e que se trata de uma imagem de Deus removendo todos os obstáculos que se encontrava diante de Josué e do exército vitorioso de Israel Deus vai adiante de seu povo e os conduz por lugares impossíveis Mar Vermelho e o Jordão e difíceis Montes Colinas e até provei a água fazendo a jorrar de rochas também pode prover Mel ver Salmos 81 16 a doçura extraída da dureza o senhor só é mencionado pelo nome no versículo 7 e em seguida o salmista convoca o mundo todo para estremecer diante da presença do Senhor o Êxodo poderia ser parte da história mas a presença do Deus de Jacó é uma realidade atual para os que crê em
+
+**[09:20](https://youtu.be/PaN0CFLzD34?t=560)** Cristo e que permitem que o senhor os conduza João 10:4 lembre-se de que os judeus usaram esse Salmo naqueles dias difíceis depois do exílio quando o trabalho era árduo os perigos eram muitos a imagem vivida de Deus ainda diante de seu povo ajudou-os a crescer na fé e a confiar que o Senhor supriria todas as suas necessidades e também pode nos ajudar nos dias de hoje Se Deus é por nós se está conosco acima de nós e se vai adiante de nós quem será contra nós
