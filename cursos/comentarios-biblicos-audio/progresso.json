@@ -383,7 +383,8 @@
   "eF2cZTl6oDc",
   "AjcdxxVxP_s",
   "aiO4qWy5kv0",
-  "xtiYay-9uTg"
+  "xtiYay-9uTg",
+  "ivSYqzWpxpE"
  ],
  "historico": [
   {
@@ -4575,6 +4576,17 @@
    "palavras": 1438,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/114-salmo-39-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "f7fef093"
+  },
+  {
+   "id": "ivSYqzWpxpE",
+   "tag": "#WBSL115",
+   "titulo": "Salmo 38 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:12:48",
+   "segundos": 8.1,
+   "palavras": 1448,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/115-salmo-38-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4732,13 +4744,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "xtiYay-9uTg",
-  "tag": "#WBSL114",
-  "titulo": "Salmo 39 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "ivSYqzWpxpE",
+  "tag": "#WBSL115",
+  "titulo": "Salmo 38 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 21.9,
-  "inicio": "2026-11-09 16:12:25",
+  "size_mb": 24.7,
+  "inicio": "2026-11-09 16:12:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
