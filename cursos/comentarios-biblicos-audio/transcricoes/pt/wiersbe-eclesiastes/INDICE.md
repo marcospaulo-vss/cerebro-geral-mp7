@@ -20,7 +20,7 @@ atualizado: 2026-11-09
 | 9 | [Eclesiastes · 2. Nada é novo · Comentário Bíblico Expositivo de Warren W. Wiersbe](009-eclesiastes-2-nada-e-novo-comentario-biblico-expositivo-de-warren-w-wi.md) | 06:53 | 799 | Legenda automática do YouTube (pt-orig) |
 | 10 | [Eclesiastes · 3. Nada é compreensível · Comentário Bíblico Expositivo de Warren W. Wiesbe](010-eclesiastes-3-nada-e-compreensivel-comentario-biblico-expositivo-de-wa.md) | 12:00 | 1.439 | Legenda automática do YouTube (pt-orig) |
 | 11 | [Eclesiastes · Desgostoso com a vida? · Comentário Bíblico Expositivo de Warren W. Wiersbe](011-eclesiastes-desgostoso-com-a-vida-comentario-biblico-expositivo-de-war.md) | 01:21 | 126 | Legenda automática do YouTube (pt-orig) |
-| 12 | Eclesiastes · 1. Ele provou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:51 | na fila | |
+| 12 | [Eclesiastes · 1. Ele provou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](012-eclesiastes-1-ele-provou-a-vida-comentario-biblico-expositivo-de-warre.md) | 09:51 | 1.159 | Legenda automática do YouTube (pt-orig) |
 | 13 | Eclesiastes · 2. Ele aborreceu a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:59 | na fila | |
 | 14 | Eclesiastes · 3. Ele aceitou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:31 | na fila | |
 | 15 | Eclesiastes · Tempo e trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:40 | na fila | |
