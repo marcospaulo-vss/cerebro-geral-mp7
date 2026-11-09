@@ -496,7 +496,8 @@
   "WxRA-q8bvlM",
   "7uIgj0AXFV0",
   "rX07Agl8fjs",
-  "ojlX-sgLecI"
+  "ojlX-sgLecI",
+  "SaiT-GbGwYU"
  ],
  "historico": [
   {
@@ -5931,6 +5932,17 @@
    "palavras": 518,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/015-eclesiastes-tempo-e-trabalho-comentario-biblico-expositivo-de-warren-w.md",
+   "commit": "6ec911a7"
+  },
+  {
+   "id": "SaiT-GbGwYU",
+   "tag": "#WBEC016",
+   "titulo": "Eclesiastes | 1. Olhar para o alto: Deus ordena o tempo | Comentário Bíblico de W. W. Wiersbe",
+   "fim": "2026-11-09 17:04:11",
+   "segundos": 16.0,
+   "palavras": 998,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/016-eclesiastes-1-olhar-para-o-alto-deus-ordena-o-tempo-comentario-biblico.md",
    "commit": ""
   }
  ],
@@ -6088,13 +6100,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "ojlX-sgLecI",
-  "tag": "#WBEC015",
-  "titulo": "Eclesiastes | Tempo e trabalho | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "SaiT-GbGwYU",
+  "tag": "#WBEC016",
+  "titulo": "Eclesiastes | 1. Olhar para o alto: Deus ordena o tempo | Comentário Bíblico de W. W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.5,
-  "inicio": "2026-11-09 17:03:35",
+  "size_mb": 15.8,
+  "inicio": "2026-11-09 17:03:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

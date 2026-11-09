@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Eclesiastes"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 16
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=SaiT-GbGwYU
+duracao: 08:39
+palavras: 998
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Eclesiastes | 1. Olhar para o alto: Deus ordena o tempo | Comentário Bíblico de W. W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Eclesiastes, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=SaiT-GbGwYU)
+
+**[00:00](https://youtu.be/SaiT-GbGwYU?t=0)** olhar para o alto Deus ordena o tempo Eclesiastes Capítulo 3 versículo 1 ao Versículo 8 não é preciso ser filósofo para saber que o tempo as estações são a parte normal da vida onde quer que a pessoa se encontre se as leis naturais determinadas por Deus não fossem confiáveis a ciência a vida diária seria um caóticas Para Não Dizer impossíveis não apenas este mundo possui tempos Estações como também há uma Providência que prevalece em nossa vida desde antes de nosso Nascimento até o momento de nossa morte Deus está realizando seus propósitos mesmo que nem sempre sejamos capazes de entender o que está fazendo Salomão afirma em 14 declarações que Deus trabalha na vida de cada indivíduo procurando Realizar sua vontade todos esses acontecimentos vem de Deus e são bons em seu devido tempo a inferência é Clara se cooperarmos com o tempo de Deus a vida
+
+**[01:20](https://youtu.be/SaiT-GbGwYU?t=80)** terá sentido tudo será Formoso no seu devido tempo Versículo 11 até mesmo as experiências mais difíceis a maioria dessas declarações é fácil de compreender de modo que trataremos apenas daqueles que precisam de uma explicação mais específica nascer e morrer Versículo 2 coisas como aborto controle de natalidade e eutanásia e uso de espermatozóides e de óvulos de desconhecidos para fertilização in vitro dá uma impressão de que o ser humano está no controle do Nascimento e da morte mas Salomão afirma exatamente o oposto o nascimento e a morte não são contingências humanas mas sim determinações divinas Pois é Deus quem está no controle ler Gênesis 29 31 até genes 30 Versículo 24 Gênesis 33 5 Josué 243 primeira Samuel Capítulo 1 do Versículo 9 Versículo 20 Salmo 113 Versículo 9
+
+**[02:39](https://youtu.be/SaiT-GbGwYU?t=159)** e Salmo 127 Jeremias Capítulo 1 Versículo 4 Versículo 5 Lucas Capítulo 1 do Versículo 5 ao Versículo 25 Gálatas Capítulo 1 Versículo 15 Gálatas 4 4 o Salmo 139 do Versículo 3 ao 16 afirma que fomos tecidos por Deus no ventre de nossa mãe de tal modo que nossa estrutura Genética é perfeita para aquilo que ele tem preparado para fazermos Efésios 2 10 podemos apressar a morte com nossa insensatez mas não podemos evitá-la quando chegar a hora a menos que Deus é sim o desejo Isaías Capítulo 38 no teu livro foram escritos todos os meus dias Salmo 139 Versículo 16 plantar e arrancar Versículo 2 como povo Rural os israelitas davam grande valor às estações do ano na verdade se o calendário religioso se baseava do ano agrícola Levíticos Capítulo 23 os homens folhear e Semear mas somente Deus pode fazer as lavouras
+
+**[03:58](https://youtu.be/SaiT-GbGwYU?t=238)** crescerem Salmo 65 do Versículo 9 ao 13 a arrancar pode ser uma referência a remoção de plantas improdutivas um bom agricultor sabe que a natureza só trabalha em seu favor se ele trabalhar junto com ela esse também é o segredo de uma vida bem sucedida aprender os princípios de Deus e cooperar com eles matar e curar Versículo 3 é provável que não se trate de uma referência à guerra Versículo 8 ou a autodefesa mas sim aos resultados de uma peste na terra primeira Samuel 2 Versículo 6 Deus permite que alguns morram e que outros sejam curados isso não significa que devemos recusar cuidados médicos pois Deus pode usar os meios humanos e também os milagres para realizar seus propósitos Isaías Capítulo 38 espalhar pedras e ajuntar pedras Versículo 5 Os guias turísticos em Israel dizem que Deus deu pedras a um anjo ordenou que a distribuir-se por todo mundo e o Anjo tropeçou bem em cima na Palestina da Palestina de fato é uma terra pedregosa e os agricultores
+
+**[05:19](https://youtu.be/SaiT-GbGwYU?t=319)** precisam limpar seus Campos antes de arar e Plantar para fazer mal a um inimigo bastava espalhar Pedras em seu campo segunda reis 3:19 Versículo 25 as pessoas também ajuntavam pedras para construir Muros e casas as pedras Não são boas nem ruins tudo depende do que se faz com elas se seu inimigo encher a terra de pedras Não há jogo de volta construa alguma coisa com elas abraçar e afastar-se de abraçar Versículo 5 no Oriente próximo as pessoas demonstram sua feição abertamente se beijando e abraçando quando se encontram e quando partem assim poderíamos parafrasear Essa oração como tempo de dizer olá hello e tempo de dizer adeus Goodbye também pode ser uma referência um relacionamento conjugal Levíticos Capítulo 15 do versículo 19 a 31 primeira Coríntios 7 5 buscar e perder Versículo 6 Essa oração também pode ser traduzida por tempo de procurar e tempo de dar por perdido a frase seguinte da autoridade
+
+**[06:39](https://youtu.be/SaiT-GbGwYU?t=399)** bíblica aos brechós tempo de guardar e tempo de limpar a casa e de passar as bugigangas para frente tempo de rasgar e tempo de cozer Versículo 7 trata-se provavelmente de uma referência ao costume dos israelitas de rasgar as vestes em ocasião de luto ou arrependimento segunda Samuel 13:31 Esdras 9:5 Deus espera que nos entristeçamos ao perderem entes queridos mas que não façamos como os incrédulos primeira Tessalonicenses 4 do Versículo 3 ao 18 chega o momento em que devemos pegar linha e agulha e começar a remendar o que é preciso uma área aborrecer Versículo 8 Deus permite que seu povo sinta ódio o fato de a frase seguinte mencionar Guerra e Paz indica que talvez Salomão estivesse pensando Mais especificamente em sua nação porém As certas coisas que até os cristãos devem aborrecer segunda crônicas 19 2 Salmo 97 10 provérbios 6 do Versículo 16 ao 19 Apocalipse 2 Versículo 6 Versículo
+
+**[07:57](https://youtu.be/SaiT-GbGwYU?t=477)** 15 a vida é parecida com medicamento se tomamos em separado os ingredientes podem ser letais mas se devidamente misturados promovem a cura em sua soberania Deus está no controle tem um tempo e um propósito para todas as coisas Romanos 8:28 não se trata de fatalismo nem de uma ideia que nos priva de nossa liberdade ou responsabilidade trata-se da Providência sábia de um pai amoroso que não erra e promete que tudo cooperará para o bem
