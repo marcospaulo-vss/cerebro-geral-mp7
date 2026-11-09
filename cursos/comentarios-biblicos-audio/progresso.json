@@ -327,7 +327,8 @@
   "2_nIgjKTwT0",
   "1MWaanezd90",
   "GJWnggt0Dq0",
-  "XqVnwahVRcE"
+  "XqVnwahVRcE",
+  "pFt6P55zwBk"
  ],
  "historico": [
   {
@@ -3903,6 +3904,17 @@
    "palavras": 1276,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/057-salmo-97-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "84c37913"
+  },
+  {
+   "id": "pFt6P55zwBk",
+   "tag": "#WBSL058",
+   "titulo": "Salmo 96 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:48:01",
+   "segundos": 8.3,
+   "palavras": 1014,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/058-salmo-96-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4059,13 +4071,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "XqVnwahVRcE",
-  "tag": "#WBSL057",
-  "titulo": "Salmo 97 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "pFt6P55zwBk",
+  "tag": "#WBSL058",
+  "titulo": "Salmo 96 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.1,
-  "inicio": "2026-11-09 15:47:37",
+  "size_mb": 17.3,
+  "inicio": "2026-11-09 15:47:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

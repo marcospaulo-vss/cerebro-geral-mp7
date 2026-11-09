@@ -66,7 +66,7 @@ atualizado: 2026-11-09
 | 55 | [Salmo 99 - Comentário Bíblico Expositivo de Warren W. Wiersbe](055-salmo-99-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 08:52 | 977 | Legenda automática do YouTube (pt-orig) |
 | 56 | [Salmo 98 - Comentário Bíblico Expositivo de Warren W. Wiersbe](056-salmo-98-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 07:06 | 837 | Legenda automática do YouTube (pt-orig) |
 | 57 | [Salmo 97 - Comentário Bíblico Expositivo de Warren W. Wiersbe](057-salmo-97-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 10:58 | 1.276 | Legenda automática do YouTube (pt-orig) |
-| 58 | Salmo 96 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:27 | na fila | |
+| 58 | [Salmo 96 - Comentário Bíblico Expositivo de Warren W. Wiersbe](058-salmo-96-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 09:27 | 1.014 | Legenda automática do YouTube (pt-orig) |
 | 59 | Salmo 95 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:20 | na fila | |
 | 60 | Salmo 94 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:27 | na fila | |
 | 61 | Salmo 93 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:00 | na fila | |
