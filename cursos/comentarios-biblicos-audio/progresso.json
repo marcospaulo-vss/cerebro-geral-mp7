@@ -695,7 +695,8 @@
   "eHDLE53R2AU",
   "dMpFyrs5oIk",
   "Z9qA287s5ak",
-  "PaqeztKuBn8"
+  "PaqeztKuBn8",
+  "a6Eci2dZ6ug"
  ],
  "historico": [
   {
@@ -8319,6 +8320,17 @@
    "palavras": 4626,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/157-indice-o-tesouro-de-davi-charles-h-spurgeon.md",
+   "commit": "b29f5ff6"
+  },
+  {
+   "id": "a6Eci2dZ6ug",
+   "tag": "#TDMC001",
+   "titulo": "Salmo 1 [Os Tesouros de Davi] - C. H. Spurgeon",
+   "fim": "2026-11-09 18:18:19",
+   "segundos": 8.3,
+   "palavras": 2145,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/001-salmo-1-os-tesouros-de-davi-c-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -8477,13 +8489,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "PaqeztKuBn8",
-  "tag": "#TDED157",
-  "titulo": "Índice | O tesouro de Davi | Charles H. Spurgeon",
-  "modulo": "Spurgeon · O Tesouro de Davi (Salmos)",
-  "submodulo": "Estevão Daniel",
-  "size_mb": 123.6,
-  "inicio": "2026-11-09 18:17:55",
+  "msg_id": "a6Eci2dZ6ug",
+  "tag": "#TDMC001",
+  "titulo": "Salmo 1 [Os Tesouros de Davi] - C. H. Spurgeon",
+  "modulo": "Spurgeon · Os Tesouros de Davi (outra leitura)",
+  "submodulo": "Pr. Moisés Câmara",
+  "size_mb": 29.1,
+  "inicio": "2026-11-09 18:18:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

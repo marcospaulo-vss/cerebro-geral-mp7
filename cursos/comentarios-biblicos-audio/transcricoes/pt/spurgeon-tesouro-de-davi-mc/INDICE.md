@@ -1,0 +1,26 @@
+---
+tipo: indice
+atualizado: 2026-11-09
+---
+
+# Spurgeon · Os Tesouros de Davi (outra leitura)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Salmo 1 [Os Tesouros de Davi] - C. H. Spurgeon](001-salmo-1-os-tesouros-de-davi-c-h-spurgeon.md) | 15:54 | 2.145 | Legenda automática do YouTube (pt-orig) |
+| 2 | Salmo 2 [Os Tesouros de Davi] - C. H. Spurgeon | 20:44 | na fila | |
+| 3 | Salmo 3 [Os Tesouros de Davi] - C. H. Spurgeon | 18:20 | na fila | |
+| 4 | Salmo 4 [Os Tesouros de Davi] - C. H. Spurgeon | 21:10 | na fila | |
+| 5 | Salmo 5 [Os Tesouros de Davi] - C. H. Spurgeon | 27:27 | na fila | |
+| 6 | Salmo 6 [Os Tesouros de Davi] - C. H. Spurgeon | 21:10 | na fila | |
+| 7 | Salmo 7 [Os Tesouros de Davi] - C. H. Spurgeon | 26:48 | na fila | |
+| 8 | Salmo 8 [Os Tesouros de Davi] - C. H. Spurgeon | 22:49 | na fila | |
+| 9 | Salmo 9 [Os Tesouros de Davi] - C. H. Spurgeon | 31:46 | na fila | |
+| 10 | Salmo 10 [Os Tesouros de Davi] - C. H. Spurgeon | 29:55 | na fila | |
+| 11 | Salmo 11 [Os Tesouros de Davi] - C. H. Spurgeon | 16:57 | na fila | |
+| 12 | Salmo 12 [Os Tesouros de Davi] - C. H. Spurgeon | 20:00 | na fila | |
+| 13 | Salmo 13 [Os Tesouros de Davi] - C. H. Spurgeon | 16:58 | na fila | |
+| 14 | Salmo 14 [Os Tesouros de Davi] - C. H. Spurgeon | 26:02 | na fila | |
+| 15 | Salmo 15 [Os Tesouros de Davi] - C. H. Spurgeon | 18:17 | na fila | |
