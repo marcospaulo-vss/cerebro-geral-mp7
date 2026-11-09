@@ -266,3 +266,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 09/11 20h12: print da live (pergunta das mudanças do ano, 1.506 assistindo) enviado na hora nos grupos PB VIP e GERAL e nos grupos antigos (4 campanhas), a pedido do Marcos Paulo. Legenda curta com chamada para o chat e o link da live.
 - 09/11 20h15: as ações do erro das 19h49 seguiam entregando por subações; canceladas (28 ações + subações) e mensagens apagadas de novo, inclusive todas as do Juliano. Nada de grupo agendado.
 - 09/11 20h29: regra do Marcos Paulo para a live: o que sai nos grupos PB sai também nos grupos antigos. Juliano (arte 20h10) enviado nos antigos pela Elaine Antigos. API ainda dá tempo 2ª vez: 18.320 (20h16 a 20h23).
+- 09/11 20h35: print da live (Juliano, tem como evitar o inventário) nos grupos PB e antigos, pela Elaine Antigos.
