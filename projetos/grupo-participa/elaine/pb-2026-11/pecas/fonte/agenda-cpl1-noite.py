@@ -1,5 +1,5 @@
 """Agendador das APIs da noite da CPL 1 (09/11), autorizado pelo Marcos Paulo ("agende tudo para ser mandado no horário").
-Para cada peça: teste no 1203 15 min antes, confere o saldo da Infobip, dispara no horário e grava na aba API (horário real, teste, status, aceitos).
+Para cada peça: teste no 1203 5 min antes (pedido do Marcos Paulo), confere o saldo da Infobip, dispara no horário e grava na aba API (horário real, teste, status, aceitos).
 Arquivo PARAR na pasta da peça cancela. O Mac precisa ficar ligado. Uso: python3 -I agenda-cpl1-noite.py"""
 import json, os, re, subprocess, time, datetime, urllib.request
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -12,7 +12,7 @@ def ate(hm):
     alvo = datetime.datetime.combine(datetime.date.today(), datetime.time(*map(int, hm.split(':'))))
     while (s := (alvo - datetime.datetime.now()).total_seconds()) > 0: time.sleep(min(s, 30))
 def menos15(hm):
-    h, m = map(int, hm.split(':')); t = h * 60 + m - 15; return f'{t // 60:02d}:{t % 60:02d}'
+    h, m = map(int, hm.split(':')); t = h * 60 + m - 5; return f'{t // 60:02d}:{t % 60:02d}'
 def ponte(*a):
     for _ in range(4):
         try:
