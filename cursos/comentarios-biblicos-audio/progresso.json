@@ -493,7 +493,8 @@
   "krMU1PZiDnc",
   "9X45wQfT88M",
   "GV0P_9wnIns",
-  "WxRA-q8bvlM"
+  "WxRA-q8bvlM",
+  "7uIgj0AXFV0"
  ],
  "historico": [
   {
@@ -5895,6 +5896,17 @@
    "palavras": 1159,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/012-eclesiastes-1-ele-provou-a-vida-comentario-biblico-expositivo-de-warre.md",
+   "commit": "1d65f6ef"
+  },
+  {
+   "id": "7uIgj0AXFV0",
+   "tag": "#WBEC013",
+   "titulo": "Eclesiastes | 2. Ele aborreceu a vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:02:59",
+   "segundos": 13.6,
+   "palavras": 1237,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/013-eclesiastes-2-ele-aborreceu-a-vida-comentario-biblico-expositivo-de-wa.md",
    "commit": ""
   }
  ],
@@ -6052,13 +6064,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "WxRA-q8bvlM",
-  "tag": "#WBEC012",
-  "titulo": "Eclesiastes | 1. Ele provou a vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "7uIgj0AXFV0",
+  "tag": "#WBEC013",
+  "titulo": "Eclesiastes | 2. Ele aborreceu a vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.0,
-  "inicio": "2026-11-09 17:02:27",
+  "size_mb": 20.1,
+  "inicio": "2026-11-09 17:02:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
