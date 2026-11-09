@@ -360,7 +360,8 @@
   "ytnqSOpmnzg",
   "9Gmwi-MZQbg",
   "dr98NEzBWHU",
-  "X5EBnb5f_6M"
+  "X5EBnb5f_6M",
+  "5mrV1eGswpU"
  ],
  "historico": [
   {
@@ -4299,6 +4300,17 @@
    "palavras": 1437,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/091-salmo-63-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "95f57a17"
+  },
+  {
+   "id": "5mrV1eGswpU",
+   "tag": "#WBSL092",
+   "titulo": "Salmo 62 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:06:51",
+   "segundos": 8.2,
+   "palavras": 934,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/092-salmo-62-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4456,13 +4468,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "X5EBnb5f_6M",
-  "tag": "#WBSL091",
-  "titulo": "Salmo 63 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "5mrV1eGswpU",
+  "tag": "#WBSL092",
+  "titulo": "Salmo 62 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 25.3,
-  "inicio": "2026-11-09 16:01:21",
+  "size_mb": 17.8,
+  "inicio": "2026-11-09 16:06:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
