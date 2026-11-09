@@ -104,7 +104,7 @@ atualizado: 2026-11-09
 | 93 | [Salmo 91 · O tesouro de Davi · Charles H. Spurgeon](093-salmo-91-o-tesouro-de-davi-charles-h-spurgeon.md) | 30:22 | 3.189 | Legenda automática do YouTube (pt-orig) |
 | 94 | [Salmo 92 · O tesouro de Davi · Charles H. Spurgeon](094-salmo-92-o-tesouro-de-davi-charles-h-spurgeon.md) | 21:28 | 2.347 | Legenda automática do YouTube (pt-orig) |
 | 95 | [Salmo 93 · O tesouro de Davi · Charles H. Spurgeon](095-salmo-93-o-tesouro-de-davi-charles-h-spurgeon.md) | 05:29 | 551 | Legenda automática do YouTube (pt-orig) |
-| 96 | Salmo 94 · O tesouro de Davi · Charles H. Spurgeon | 22:51 | na fila | |
+| 96 | [Salmo 94 · O tesouro de Davi · Charles H. Spurgeon](096-salmo-94-o-tesouro-de-davi-charles-h-spurgeon.md) | 22:51 | 2.844 | Legenda automática do YouTube (pt-orig) |
 | 97 | Salmo 95 · O tesouro de Davi · Charles H. Spurgeon | 21:28 | na fila | |
 | 98 | Salmo 96 · O tesouro de Davi · Charles H. Spurgeon | 18:18 | na fila | |
 | 99 | Salmo 97 · O tesouro de Davi · Charles H. Spurgeon | 18:54 | na fila | |
