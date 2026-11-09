@@ -435,7 +435,8 @@
   "QurDlrbejq8",
   "3dDRVeb60RA",
   "K57NLh0Xp6c",
-  "b2Q3fDNSsHY"
+  "b2Q3fDNSsHY",
+  "SsReGQdblS0"
  ],
  "historico": [
   {
@@ -5199,6 +5200,17 @@
    "palavras": 458,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/014-proverbios-5-a-7-o-caminho-da-loucura-e-da-morte-comentario-biblico-ex.md",
+   "commit": "91242a49"
+  },
+  {
+   "id": "SsReGQdblS0",
+   "tag": "#WBPV015",
+   "titulo": "Provérbios 5 | Mais cedo ou mais tarde, o pecado sexual causa decepção | Comentário W. W. Wiersbe",
+   "fim": "2026-11-09 16:43:20",
+   "segundos": 8.1,
+   "palavras": 1522,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/015-proverbios-5-mais-cedo-ou-mais-tarde-o-pecado-sexual-causa-decepcao-co.md",
    "commit": ""
   }
  ],
@@ -5356,13 +5368,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "b2Q3fDNSsHY",
-  "tag": "#WBPV014",
-  "titulo": "Provérbios 5 a 7 | O caminho da loucura e da morte | Comentário Bíblico Expositivo de W. W. Wiersbe",
+  "msg_id": "SsReGQdblS0",
+  "tag": "#WBPV015",
+  "titulo": "Provérbios 5 | Mais cedo ou mais tarde, o pecado sexual causa decepção | Comentário W. W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.2,
-  "inicio": "2026-11-09 16:42:55",
+  "size_mb": 22.3,
+  "inicio": "2026-11-09 16:43:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
