@@ -482,7 +482,8 @@
   "82MOizIbsXc",
   "cUwwYtGJ0kg",
   "RxWRmFgGFiU",
-  "R8KiRDJPUto"
+  "R8KiRDJPUto",
+  "6H4vWu-mOeE"
  ],
  "historico": [
   {
@@ -5763,6 +5764,17 @@
    "palavras": 586,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/001-eclesiastes-esboco-comentario-biblico-expositivo-de-warren-w-wiesbe.md",
+   "commit": "651b7475"
+  },
+  {
+   "id": "6H4vWu-mOeE",
+   "tag": "#WBEC002",
+   "titulo": "Eclesiastes | Introdução | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:58:53",
+   "segundos": 9.5,
+   "palavras": 271,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/002-eclesiastes-introducao-comentario-biblico-expositivo-de-warren-w-wiers.md",
    "commit": ""
   }
  ],
@@ -5920,13 +5932,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "R8KiRDJPUto",
-  "tag": "#WBEC001",
-  "titulo": "Eclesiastes | Esboço | Comentário Bíblico Expositivo de Warren W. Wiesbe",
+  "msg_id": "6H4vWu-mOeE",
+  "tag": "#WBEC002",
+  "titulo": "Eclesiastes | Introdução | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 9.4,
-  "inicio": "2026-11-09 16:58:28",
+  "size_mb": 4.2,
+  "inicio": "2026-11-09 16:58:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
