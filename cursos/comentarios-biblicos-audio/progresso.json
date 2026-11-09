@@ -536,7 +536,8 @@
   "5v_-OLpMTLk",
   "Jsxqvl1J3u4",
   "OJwAmU2xKU4",
-  "b_6806iPX_U"
+  "b_6806iPX_U",
+  "qgccgihOoX4"
  ],
  "historico": [
   {
@@ -6411,6 +6412,17 @@
    "palavras": 2215,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/004-lamentacoes-de-jeremias-capitulo-3-comentario-biblico-expositivo-de-wa.md",
+   "commit": "2a895284"
+  },
+  {
+   "id": "qgccgihOoX4",
+   "tag": "#WBLM005",
+   "titulo": "Lamentações de Jeremias - Capítulo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:15:36",
+   "segundos": 10.0,
+   "palavras": 1431,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/005-lamentacoes-de-jeremias-capitulo-4-comentario-biblico-expositivo-de-wa.md",
    "commit": ""
   }
  ],
@@ -6568,13 +6580,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "b_6806iPX_U",
-  "tag": "#WBLM004",
-  "titulo": "Lamentações de Jeremias - Capítulo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "qgccgihOoX4",
+  "tag": "#WBLM005",
+  "titulo": "Lamentações de Jeremias - Capítulo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Lamentações",
   "submodulo": "Estevão Daniel",
-  "size_mb": 37.8,
-  "inicio": "2026-11-09 17:15:11",
+  "size_mb": 23.8,
+  "inicio": "2026-11-09 17:15:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
