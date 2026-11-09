@@ -413,7 +413,8 @@
   "3GFvol3_-nE",
   "5HlReRGMbwU",
   "U6Goz87XBY4",
-  "ihyqtmwbSs0"
+  "ihyqtmwbSs0",
+  "HYSdR7_TTjU"
  ],
  "historico": [
   {
@@ -4935,6 +4936,17 @@
    "palavras": 1127,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/144-salmo-9-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "f00b69d2"
+  },
+  {
+   "id": "HYSdR7_TTjU",
+   "tag": "#WBSL145",
+   "titulo": "Salmo 8 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:20:33",
+   "segundos": 8.5,
+   "palavras": 1508,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/145-salmo-8-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -5092,13 +5104,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "ihyqtmwbSs0",
-  "tag": "#WBSL144",
-  "titulo": "Salmo 9 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "HYSdR7_TTjU",
+  "tag": "#WBSL145",
+  "titulo": "Salmo 8 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 18.6,
-  "inicio": "2026-11-09 16:20:09",
+  "size_mb": 23.7,
+  "inicio": "2026-11-09 16:20:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
