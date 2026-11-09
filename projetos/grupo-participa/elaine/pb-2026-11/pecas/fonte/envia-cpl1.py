@@ -11,7 +11,8 @@ G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d9
 PECAS = {'hoje': ('pb_2026_11_cpl1_hoje_e', 'hoje', 'pb-2026-11-cpl1-hoje-vip', 'pb-2026-11-cpl1-hoje-geral'),
          '1hora': ('pb_2026_11_cpl1_1hora_e', '1hora', 'pb-2026-11-cpl1-1hora', 'pb-2026-11-cpl1-1hora'),
          'aovivo': ('pb_2026_11_cpl1_aovivo_f1', 'aovivo', 'pb-2026-11-cpl1-aovivo', 'pb-2026-11-cpl1-aovivo'),
-         'tempo': ('pb_2026_11_cpl1_aovivo_f2', 'tempo', 'pb-2026-11-cpl1-andamento', 'pb-2026-11-cpl1-andamento')}
+         'tempo': ('pb_2026_11_cpl1_aovivo_f2', 'tempo', 'pb-2026-11-cpl1-andamento', 'pb-2026-11-cpl1-andamento'),
+         'tempo2': ('pb_2026_11_cpl1_aovivo_f2', 'tempo', 'pb-2026-11-cpl1-andamento2', 'pb-2026-11-cpl1-andamento2')}  # 2ª vez, pedido do Marcos Paulo 09/11 20h
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
 IMG = G + f'pb_cpl1_grupo_{ARTE}_v3.jpg'
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
