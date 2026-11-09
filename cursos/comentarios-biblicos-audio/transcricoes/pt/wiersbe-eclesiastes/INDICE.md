@@ -29,7 +29,7 @@ atualizado: 2026-11-09
 | 18 | [Eclesiastes · 3. Olhar adiante: a morte é certa para todos · Comentário Expositivo Warren W. Wiersbe](018-eclesiastes-3-olhar-adiante-a-morte-e-certa-para-todos-comentario-expo.md) | 08:00 | 938 | Legenda automática do YouTube (pt-orig) |
 | 19 | [Eclesiastes · 1. O tribunal · Comentário Bíblico Expositivo de Warren W. Wiersbe](019-eclesiastes-1-o-tribunal-comentario-biblico-expositivo-de-warren-w-wie.md) | 04:28 | 487 | Legenda automática do YouTube (pt-orig) |
 | 20 | [Eclesiastes · A vida não é justa · Comentário Bíblico Expositivo de Warren W. Wiesbe](020-eclesiastes-a-vida-nao-e-justa-comentario-biblico-expositivo-de-warren.md) | 02:04 | 243 | Legenda automática do YouTube (pt-orig) |
-| 21 | Eclesiastes · 2. O mercado de trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:53 | na fila | |
+| 21 | [Eclesiastes · 2. O mercado de trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe](021-eclesiastes-2-o-mercado-de-trabalho-comentario-biblico-expositivo-de-w.md) | 09:53 | 1.010 | Legenda automática do YouTube (pt-orig) |
 | 22 | Eclesiastes · 3. A estrada · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:29 | na fila | |
 | 23 | Eclesiastes · 4. O palácio · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:25 | na fila | |
 | 24 | Eclesiastes · 6. Pega ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe | 00:46 | na fila | |

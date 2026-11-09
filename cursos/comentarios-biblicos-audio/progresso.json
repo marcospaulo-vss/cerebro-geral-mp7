@@ -501,7 +501,8 @@
   "6STl-mZdDm4",
   "C1ESXJKvIuM",
   "BQUzvWfl6EY",
-  "3WZzIcbz0gA"
+  "3WZzIcbz0gA",
+  "rFPTG4hagTM"
  ],
  "historico": [
   {
@@ -5991,6 +5992,17 @@
    "palavras": 243,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/020-eclesiastes-a-vida-nao-e-justa-comentario-biblico-expositivo-de-warren.md",
+   "commit": "22770199"
+  },
+  {
+   "id": "rFPTG4hagTM",
+   "tag": "#WBEC021",
+   "titulo": "Eclesiastes | 2. O mercado de trabalho | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:06:12",
+   "segundos": 11.8,
+   "palavras": 1010,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/021-eclesiastes-2-o-mercado-de-trabalho-comentario-biblico-expositivo-de-w.md",
    "commit": ""
   }
  ],
@@ -6148,13 +6160,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "3WZzIcbz0gA",
-  "tag": "#WBEC020",
-  "titulo": "Eclesiastes | A vida não é justa | Comentário Bíblico Expositivo de Warren W. Wiesbe",
+  "msg_id": "rFPTG4hagTM",
+  "tag": "#WBEC021",
+  "titulo": "Eclesiastes | 2. O mercado de trabalho | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.8,
-  "inicio": "2026-11-09 17:05:41",
+  "size_mb": 18.1,
+  "inicio": "2026-11-09 17:06:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
