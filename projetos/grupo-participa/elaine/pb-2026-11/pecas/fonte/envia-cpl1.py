@@ -10,8 +10,8 @@ TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 PECAS = {'hoje': ('pb_2026_11_cpl1_hoje_e', 'hoje', 'pb-2026-11-cpl1-hoje-vip', 'pb-2026-11-cpl1-hoje-geral'),
          '1hora': ('pb_2026_11_cpl1_1hora_e', '1hora', 'pb-2026-11-cpl1-1hora', 'pb-2026-11-cpl1-1hora'),
-         'aovivo': (os.environ.get('TPL_AOVIVO', ''), 'aovivo', 'pb-2026-11-cpl1-aovivo', 'pb-2026-11-cpl1-aovivo'),
-         'tempo': (os.environ.get('TPL_AOVIVO', ''), 'tempo', 'pb-2026-11-cpl1-andamento', 'pb-2026-11-cpl1-andamento')}
+         'aovivo': ('pb_2026_11_cpl1_aovivo_f1', 'aovivo', 'pb-2026-11-cpl1-aovivo', 'pb-2026-11-cpl1-aovivo'),
+         'tempo': ('pb_2026_11_cpl1_aovivo_f2', 'tempo', 'pb-2026-11-cpl1-andamento', 'pb-2026-11-cpl1-andamento')}
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
 IMG = G + f'pb_cpl1_grupo_{ARTE}_v3.jpg'
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
@@ -65,7 +65,7 @@ def conferir():
     return {p: st.get(n) == ('APPROVED', 'UTILITY') for p, n in TPL.items()}, {n: st.get(n) for n in TPL.values()}
 def enviar(pub, tels, bulk):
     msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
-    ok, rej = 0, {}
+    ok, rej, aceitos = 0, {}, []
     for i in range(0, len(msgs), 100):
         req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
         try: resp = urllib.request.urlopen(req, timeout=120)
@@ -76,13 +76,14 @@ def enviar(pub, tels, bulk):
         except Exception as e: print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
         try: d = json.loads(resp.read())
         except Exception as e:  # 08/11: a Infobip aceitou o bloco mas a resposta chegou cortada; não reenviar para não duplicar
-            print('bloco', i // 100 + 1, 'aceito sem confirmação (resposta cortada):', e, flush=True); ok += len(msgs[i:i + 100]); time.sleep(1); continue
+            print('bloco', i // 100 + 1, 'aceito sem confirmação (resposta cortada):', e, flush=True); ok += len(msgs[i:i + 100]); aceitos += [m['to'] for m in msgs[i:i + 100]]; time.sleep(1); continue
+        aceitos += [m['to'] for m in msgs[i:i + 100]]
         for m in d.get('messages', []):
             if m['status']['groupName'] == 'PENDING': ok += 1
             else: rej[m['status']['name']] = rej.get(m['status']['name'], 0) + 1
         time.sleep(1)
     print(time.strftime('%H:%M:%S'), f'{bulk}: {ok} aceitos, rejeitados {rej}', flush=True)
-    return ok, rej
+    return ok, rej, aceitos
 modo = sys.argv[2]
 if modo == '--contar':
     tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False)); print(conferir())
@@ -107,4 +108,6 @@ elif modo == '--envio':
         json.dump(sel, open(f'{pasta}/lista_{pub}{"" if k == 1 else "_" + str(k)}.json', 'w'), ensure_ascii=False)
         if not sel: print(pub, 'nada novo para enviar', flush=True); continue
         print(pub, len(sel), flush=True)
-        enviar(pub, sel, BULK[pub])
+        _, _, aceitos = enviar(pub, sel, BULK[pub])
+        f = f'{pasta}/lista_{pub}{"" if k == 1 else "_" + str(k)}.json'; a = set(aceitos)  # só fica marcado quem a Infobip aceitou; o resto sai na próxima rodada
+        json.dump({t: x for t, x in sel.items() if t in a}, open(f, 'w'), ensure_ascii=False)
