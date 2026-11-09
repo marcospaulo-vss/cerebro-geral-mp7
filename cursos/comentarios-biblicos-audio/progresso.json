@@ -396,7 +396,8 @@
   "F_HbafEkk00",
   "EW-yOr-yy8s",
   "jE-oQhNQXOg",
-  "ymdrEcevQkM"
+  "ymdrEcevQkM",
+  "8jyW2cvHi8c"
  ],
  "historico": [
   {
@@ -4731,6 +4732,17 @@
    "palavras": 1326,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/127-salmo-26-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "501b71e3"
+  },
+  {
+   "id": "8jyW2cvHi8c",
+   "tag": "#WBSL128",
+   "titulo": "Salmo 25 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:16:09",
+   "segundos": 8.0,
+   "palavras": 1570,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/128-salmo-25-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4888,13 +4900,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "ymdrEcevQkM",
-  "tag": "#WBSL127",
-  "titulo": "Salmo 26 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "8jyW2cvHi8c",
+  "tag": "#WBSL128",
+  "titulo": "Salmo 25 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 19.3,
-  "inicio": "2026-11-09 16:15:45",
+  "size_mb": 23.7,
+  "inicio": "2026-11-09 16:16:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
