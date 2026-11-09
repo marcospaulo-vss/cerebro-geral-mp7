@@ -27,7 +27,7 @@ atualizado: 2026-11-09
 | 16 | [Eclesiastes · 1. Olhar para o alto: Deus ordena o tempo · Comentário Bíblico de W. W. Wiersbe](016-eclesiastes-1-olhar-para-o-alto-deus-ordena-o-tempo-comentario-biblico.md) | 08:39 | 998 | Legenda automática do YouTube (pt-orig) |
 | 17 | [Eclesiastes · 2. Olhar para dentro: a eternidade em nosso coração · Comentário de Warren W. Wiersbe](017-eclesiastes-2-olhar-para-dentro-a-eternidade-em-nosso-coracao-comentar.md) | 07:29 | 730 | Legenda automática do YouTube (pt-orig) |
 | 18 | [Eclesiastes · 3. Olhar adiante: a morte é certa para todos · Comentário Expositivo Warren W. Wiersbe](018-eclesiastes-3-olhar-adiante-a-morte-e-certa-para-todos-comentario-expo.md) | 08:00 | 938 | Legenda automática do YouTube (pt-orig) |
-| 19 | Eclesiastes · 1. O tribunal · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:28 | na fila | |
+| 19 | [Eclesiastes · 1. O tribunal · Comentário Bíblico Expositivo de Warren W. Wiersbe](019-eclesiastes-1-o-tribunal-comentario-biblico-expositivo-de-warren-w-wie.md) | 04:28 | 487 | Legenda automática do YouTube (pt-orig) |
 | 20 | Eclesiastes · A vida não é justa · Comentário Bíblico Expositivo de Warren W. Wiesbe | 02:04 | na fila | |
 | 21 | Eclesiastes · 2. O mercado de trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:53 | na fila | |
 | 22 | Eclesiastes · 3. A estrada · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:29 | na fila | |

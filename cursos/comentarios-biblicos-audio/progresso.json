@@ -499,7 +499,8 @@
   "ojlX-sgLecI",
   "SaiT-GbGwYU",
   "6STl-mZdDm4",
-  "C1ESXJKvIuM"
+  "C1ESXJKvIuM",
+  "BQUzvWfl6EY"
  ],
  "historico": [
   {
@@ -5967,6 +5968,17 @@
    "palavras": 938,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/018-eclesiastes-3-olhar-adiante-a-morte-e-certa-para-todos-comentario-expo.md",
+   "commit": "2a16f36f"
+  },
+  {
+   "id": "BQUzvWfl6EY",
+   "tag": "#WBEC019",
+   "titulo": "Eclesiastes | 1. O tribunal | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:05:29",
+   "segundos": 12.9,
+   "palavras": 487,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/019-eclesiastes-1-o-tribunal-comentario-biblico-expositivo-de-warren-w-wie.md",
    "commit": ""
   }
  ],
@@ -6124,13 +6136,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "C1ESXJKvIuM",
-  "tag": "#WBEC018",
-  "titulo": "Eclesiastes | 3. Olhar adiante: a morte é certa para todos | Comentário Expositivo Warren W. Wiersbe",
+  "msg_id": "BQUzvWfl6EY",
+  "tag": "#WBEC019",
+  "titulo": "Eclesiastes | 1. O tribunal | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 14.6,
-  "inicio": "2026-11-09 17:04:49",
+  "size_mb": 8.2,
+  "inicio": "2026-11-09 17:05:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
