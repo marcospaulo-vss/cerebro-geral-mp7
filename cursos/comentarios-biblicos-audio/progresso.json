@@ -463,7 +463,8 @@
   "ve9ieExPh1E",
   "kBSv8pfWq2k",
   "3QI7a5hJyjU",
-  "YgDuiynkCKo"
+  "YgDuiynkCKo",
+  "YsCW9M5i6Ck"
  ],
  "historico": [
   {
@@ -5535,6 +5536,17 @@
    "palavras": 213,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/042-proverbios-desfrutando-a-orientacao-de-deus-comentario-biblico-exposit.md",
+   "commit": "75b3d9af"
+  },
+  {
+   "id": "YsCW9M5i6Ck",
+   "tag": "#WBPV043",
+   "titulo": "Provérbios | 1. Fé | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:52:50",
+   "segundos": 12.1,
+   "palavras": 598,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/043-proverbios-1-fe-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -5692,13 +5704,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "YgDuiynkCKo",
-  "tag": "#WBPV042",
-  "titulo": "Provérbios | Desfrutando a Orientação de Deus | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "YsCW9M5i6Ck",
+  "tag": "#WBPV043",
+  "titulo": "Provérbios | 1. Fé | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 3.5,
-  "inicio": "2026-11-09 16:52:19",
+  "size_mb": 9.1,
+  "inicio": "2026-11-09 16:52:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
