@@ -525,7 +525,8 @@
   "sOUXGAkfaQY",
   "KEwd3ZjuvXw",
   "RtZGOR8yOn0",
-  "cT0srmaXsQM"
+  "cT0srmaXsQM",
+  "DvXhu9MWNdE"
  ],
  "historico": [
   {
@@ -6279,6 +6280,17 @@
    "palavras": 546,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/044-2-trabalhadores-estultos-comentario-biblico-expositivo-de-warren-w-wie.md",
+   "commit": "3a61b9b3"
+  },
+  {
+   "id": "DvXhu9MWNdE",
+   "tag": "#WBEC045",
+   "titulo": "3. Faladores estultos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:12:46",
+   "segundos": 8.8,
+   "palavras": 673,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/045-3-faladores-estultos-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -6436,13 +6448,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "cT0srmaXsQM",
-  "tag": "#WBEC044",
-  "titulo": "2. Trabalhadores estultos | Comentário Bíblico Expositivo de Warren W. Wiesbe",
+  "msg_id": "DvXhu9MWNdE",
+  "tag": "#WBEC045",
+  "titulo": "3. Faladores estultos | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 8.2,
-  "inicio": "2026-11-09 17:12:22",
+  "size_mb": 11.4,
+  "inicio": "2026-11-09 17:12:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

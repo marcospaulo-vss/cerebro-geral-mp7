@@ -53,7 +53,7 @@ atualizado: 2026-11-09
 | 42 | [Eclesiastes · 11. Um pouco de estultícia. muito perigo · Comentário Expositivo de Warren W. Wiersbe](042-eclesiastes-11-um-pouco-de-estulticia-muito-perigo-comentario-expositi.md) | 02:44 | 311 | Legenda automática do YouTube (pt-orig) |
 | 43 | [1. O governante estulto · Comentário Bíblico Expositivo de Warren W. Wersbe](043-1-o-governante-estulto-comentario-biblico-expositivo-de-warren-w-wersb.md) | 03:51 | 493 | Legenda automática do YouTube (pt-orig) |
 | 44 | [2. Trabalhadores estultos · Comentário Bíblico Expositivo de Warren W. Wiesbe](044-2-trabalhadores-estultos-comentario-biblico-expositivo-de-warren-w-wie.md) | 04:28 | 546 | Legenda automática do YouTube (pt-orig) |
-| 45 | 3. Faladores estultos · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:13 | na fila | |
+| 45 | [3. Faladores estultos · Comentário Bíblico Expositivo de Warren W. Wiersbe](045-3-faladores-estultos-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 06:13 | 673 | Legenda automática do YouTube (pt-orig) |
 | 46 | 4. Autoridades estultas · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:26 | na fila | |
 | 47 | Eclesiastes · 12. A essência da vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:49 | na fila | |
 | 48 | 1. A vida é uma aventura: viva pela fé · Bíblia King James Atualizada (KJA) | 08:27 | na fila | |
