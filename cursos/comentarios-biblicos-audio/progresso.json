@@ -277,7 +277,8 @@
   "pg8Wz9Whl28",
   "P2RrxLp-8IA",
   "7tqOXk2FnvM",
-  "0UHA0yEH9oc"
+  "0UHA0yEH9oc",
+  "VAMeig6P76M"
  ],
  "historico": [
   {
@@ -3303,6 +3304,17 @@
    "palavras": 1091,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/007-salmo-144-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "7e7df06a"
+  },
+  {
+   "id": "VAMeig6P76M",
+   "tag": "#WBSL008",
+   "titulo": "Salmo 143 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:34:58",
+   "segundos": 8.1,
+   "palavras": 1223,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/008-salmo-143-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3459,13 +3471,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "0UHA0yEH9oc",
-  "tag": "#WBSL007",
-  "titulo": "Salmo 144 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "VAMeig6P76M",
+  "tag": "#WBSL008",
+  "titulo": "Salmo 143 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 17.8,
-  "inicio": "2026-11-09 15:34:34",
+  "size_mb": 18.2,
+  "inicio": "2026-11-09 15:34:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
