@@ -11,7 +11,7 @@ atualizado: 2026-11-09
 |---|---|---|---|---|
 | 1 | [Lamentações de Jeremias - INTRODUÇÃO - Comentário Bíblico Expositivo de Warren W. Wiersbe](001-lamentacoes-de-jeremias-introducao-comentario-biblico-expositivo-de-wa.md) | 18:10 | 2.058 | Legenda automática do YouTube (pt-orig) |
 | 2 | [Lamentações de Jeremias - Capítulo 1 - Comentário Bíblico Expositivo de Warren W. Wiersbe](002-lamentacoes-de-jeremias-capitulo-1-comentario-biblico-expositivo-de-wa.md) | 16:28 | 1.791 | Legenda automática do YouTube (pt-orig) |
-| 3 | Lamentações de Jeremias - Capítulo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:10 | na fila | |
+| 3 | [Lamentações de Jeremias - Capítulo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe](003-lamentacoes-de-jeremias-capitulo-2-comentario-biblico-expositivo-de-wa.md) | 15:10 | 1.711 | Legenda automática do YouTube (pt-orig) |
 | 4 | Lamentações de Jeremias - Capítulo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 20:40 | na fila | |
 | 5 | Lamentações de Jeremias - Capítulo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:00 | na fila | |
 | 6 | Lamentações de Jeremias - Capítulo 5 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:44 | na fila | |

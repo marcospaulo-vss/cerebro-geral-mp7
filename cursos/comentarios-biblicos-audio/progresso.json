@@ -534,7 +534,8 @@
   "61Byao56qHA",
   "h-O5t3hmSXk",
   "5v_-OLpMTLk",
-  "Jsxqvl1J3u4"
+  "Jsxqvl1J3u4",
+  "OJwAmU2xKU4"
  ],
  "historico": [
   {
@@ -6387,6 +6388,17 @@
    "palavras": 1791,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/002-lamentacoes-de-jeremias-capitulo-1-comentario-biblico-expositivo-de-wa.md",
+   "commit": "99198e12"
+  },
+  {
+   "id": "OJwAmU2xKU4",
+   "tag": "#WBLM003",
+   "titulo": "Lamentações de Jeremias - Capítulo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:15:04",
+   "segundos": 8.1,
+   "palavras": 1711,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/003-lamentacoes-de-jeremias-capitulo-2-comentario-biblico-expositivo-de-wa.md",
    "commit": ""
   }
  ],
@@ -6544,13 +6556,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "Jsxqvl1J3u4",
-  "tag": "#WBLM002",
-  "titulo": "Lamentações de Jeremias - Capítulo 1 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "OJwAmU2xKU4",
+  "tag": "#WBLM003",
+  "titulo": "Lamentações de Jeremias - Capítulo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Lamentações",
   "submodulo": "Estevão Daniel",
-  "size_mb": 30.2,
-  "inicio": "2026-11-09 17:14:41",
+  "size_mb": 27.8,
+  "inicio": "2026-11-09 17:14:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
