@@ -703,7 +703,8 @@
   "pH4BlSEXfYU",
   "NMrBsxSyvq8",
   "36VCf5q1weo",
-  "ty3vhYqbP_g"
+  "ty3vhYqbP_g",
+  "CviTJxAQ4KQ"
  ],
  "historico": [
   {
@@ -8415,6 +8416,17 @@
    "palavras": 2981,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/008-salmo-8-os-tesouros-de-davi-c-h-spurgeon.md",
+   "commit": "a9777aee"
+  },
+  {
+   "id": "CviTJxAQ4KQ",
+   "tag": "#TDMC009",
+   "titulo": "Salmo 9 [Os Tesouros de Davi] - C. H. Spurgeon",
+   "fim": "2026-11-09 18:20:28",
+   "segundos": 8.7,
+   "palavras": 4165,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/009-salmo-9-os-tesouros-de-davi-c-h-spurgeon.md",
    "commit": ""
   }
  ],
@@ -8573,13 +8585,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "ty3vhYqbP_g",
-  "tag": "#TDMC008",
-  "titulo": "Salmo 8 [Os Tesouros de Davi] - C. H. Spurgeon",
+  "msg_id": "CviTJxAQ4KQ",
+  "tag": "#TDMC009",
+  "titulo": "Salmo 9 [Os Tesouros de Davi] - C. H. Spurgeon",
   "modulo": "Spurgeon · Os Tesouros de Davi (outra leitura)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 41.8,
-  "inicio": "2026-11-09 18:20:04",
+  "size_mb": 58.2,
+  "inicio": "2026-11-09 18:20:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
