@@ -1,0 +1,163 @@
+---
+tipo: indice
+atualizado: 2026-11-09
+---
+
+# Wiersbe · Comentário Expositivo de Salmos
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Salmo 150 · Comentário Bíblico Expositivo de Warren W. Wiersbe](001-salmo-150-comentario-biblico-expositivo-de-warren-w-wiersbe.md) | 10:08 | 1.157 | Legenda automática do YouTube (pt-orig) |
+| 2 | Salmo 149 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:03 | na fila | |
+| 3 | Salmo 148 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:41 | na fila | |
+| 4 | Salmo 147 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:08 | na fila | |
+| 5 | Salmo 146 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:29 | na fila | |
+| 6 | Salmo 145 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:36 | na fila | |
+| 7 | Salmo 144 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:44 | na fila | |
+| 8 | Salmo 143 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:56 | na fila | |
+| 9 | Salmo 142 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:40 | na fila | |
+| 10 | Salmo 141 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:24 | na fila | |
+| 11 | Salmo 140 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:22 | na fila | |
+| 12 | Salmo 139 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:28 | na fila | |
+| 13 | Salmo 138 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:54 | na fila | |
+| 14 | Salmo 137 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:00 | na fila | |
+| 15 | Salmo 136 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:32 | na fila | |
+| 16 | Salmo 135 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:46 | na fila | |
+| 17 | Salmo 134 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:19 | na fila | |
+| 18 | Salmo 133 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:15 | na fila | |
+| 19 | Salmo 132 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:11 | na fila | |
+| 20 | Salmo 131 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:55 | na fila | |
+| 21 | Salmo 130 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:33 | na fila | |
+| 22 | Salmo 129 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:32 | na fila | |
+| 23 | Salmo 128 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:03 | na fila | |
+| 24 | Salmo 127 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:41 | na fila | |
+| 25 | Salmo 125 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:20 | na fila | |
+| 26 | Salmo 124 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:00 | na fila | |
+| 27 | Salmo 123 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:56 | na fila | |
+| 28 | Salmo 122 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:57 | na fila | |
+| 29 | Salmo 121 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:15 | na fila | |
+| 30 | Salmo 120 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:08 | na fila | |
+| 31 | Salmo 119 [PARTE 5] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:30 | na fila | |
+| 32 | Salmo 119 [PARTE 4] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 46:45 | na fila | |
+| 33 | Salmo 119 [PARTE 3] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 33:38 | na fila | |
+| 34 | Salmo 119 [PARTE 2] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 46:45 | na fila | |
+| 35 | Salmo 119 [PARTE 1] - Comentário Bíblico Expositivo de Warren W. Wiersbe | 46:45 | na fila | |
+| 36 | Salmo 118 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:18 | na fila | |
+| 37 | Salmo 117 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:35 | na fila | |
+| 38 | Salmo 116 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:57 | na fila | |
+| 39 | Salmo 115 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:53 | na fila | |
+| 40 | Salmo 114 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:06 | na fila | |
+| 41 | Salmo 113 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:21 | na fila | |
+| 42 | Salmo 112 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:58 | na fila | |
+| 43 | Salmo 111 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:07 | na fila | |
+| 44 | Salmo 110 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:38 | na fila | |
+| 45 | Salmo 109 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:31 | na fila | |
+| 46 | Salmo 108 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:39 | na fila | |
+| 47 | Salmo 107 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:20 | na fila | |
+| 48 | Salmo 106 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:10 | na fila | |
+| 49 | Salmo 105 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:41 | na fila | |
+| 50 | Salmo 104 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:32 | na fila | |
+| 51 | Salmo 103 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:55 | na fila | |
+| 52 | Salmo 101 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:10 | na fila | |
+| 53 | Salmo 102 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:15 | na fila | |
+| 54 | Salmo 100 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:09 | na fila | |
+| 55 | Salmo 99 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:52 | na fila | |
+| 56 | Salmo 98 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:06 | na fila | |
+| 57 | Salmo 97 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:58 | na fila | |
+| 58 | Salmo 96 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:27 | na fila | |
+| 59 | Salmo 95 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:20 | na fila | |
+| 60 | Salmo 94 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:27 | na fila | |
+| 61 | Salmo 93 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:00 | na fila | |
+| 62 | Salmo 92 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:16 | na fila | |
+| 63 | Salmo 91 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:26 | na fila | |
+| 64 | Salmo 90 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 20:19 | na fila | |
+| 65 | Salmo 89 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 20:55 | na fila | |
+| 66 | Salmo 88 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:13 | na fila | |
+| 67 | Salmo 87 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:45 | na fila | |
+| 68 | Salmo 86 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:15 | na fila | |
+| 69 | Salmo 85 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:05 | na fila | |
+| 70 | Salmo 84 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:15 | na fila | |
+| 71 | Salmo 83 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:57 | na fila | |
+| 72 | Salmo 82 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:19 | na fila | |
+| 73 | Salmo 81 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:04 | na fila | |
+| 74 | Salmo 80 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:19 | na fila | |
+| 75 | Salmo 79 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:29 | na fila | |
+| 76 | Salmo 78 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 22:41 | na fila | |
+| 77 | Salmo 77 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:57 | na fila | |
+| 78 | Salmo 76 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:55 | na fila | |
+| 79 | Salmo 75 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:11 | na fila | |
+| 80 | Salmo 74 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:49 | na fila | |
+| 81 | Salmo 73 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:58 | na fila | |
+| 82 | Salmo 72 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:09 | na fila | |
+| 83 | Salmo 71 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:18 | na fila | |
+| 84 | Salmo 70 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 00:24 | na fila | |
+| 85 | Salmo 69 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:35 | na fila | |
+| 86 | Salmo 68 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:34 | na fila | |
+| 87 | Salmo 67 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:37 | na fila | |
+| 88 | Salmo 66 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:14 | na fila | |
+| 89 | Salmo 65 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:01 | na fila | |
+| 90 | Salmo 64 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:09 | na fila | |
+| 91 | Salmo 63 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:48 | na fila | |
+| 92 | Salmo 62 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:44 | na fila | |
+| 93 | Salmo 61 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:43 | na fila | |
+| 94 | Salmo 60 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:14 | na fila | |
+| 95 | Salmo 59 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:50 | na fila | |
+| 96 | Salmo 58 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:36 | na fila | |
+| 97 | Salmo 57 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:19 | na fila | |
+| 98 | Salmo 56 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:00 | na fila | |
+| 99 | Salmo 55 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:22 | na fila | |
+| 100 | Salmo 54 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:00 | na fila | |
+| 101 | Salmo 53 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:59 | na fila | |
+| 102 | Salmo 52 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:52 | na fila | |
+| 103 | Salmo 51 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:49 | na fila | |
+| 104 | Salmo 50 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:22 | na fila | |
+| 105 | Salmo 49 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:55 | na fila | |
+| 106 | Salmo 48 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:27 | na fila | |
+| 107 | Salmo 47 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:37 | na fila | |
+| 108 | Salmo 46 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:10 | na fila | |
+| 109 | Salmo 45 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:13 | na fila | |
+| 110 | Salmo 44 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:04 | na fila | |
+| 111 | Salmo 42 e 43 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:25 | na fila | |
+| 112 | Salmo 41 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:10 | na fila | |
+| 113 | Salmo 40 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:12 | na fila | |
+| 114 | Salmo 39 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:57 | na fila | |
+| 115 | Salmo 38 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:29 | na fila | |
+| 116 | Salmo 37 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 20:38 | na fila | |
+| 117 | Salmo 36 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:43 | na fila | |
+| 118 | Salmo 35 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:10 | na fila | |
+| 119 | Salmo 34 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:23 | na fila | |
+| 120 | Salmo 33 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:53 | na fila | |
+| 121 | Salmo 32 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:00 | na fila | |
+| 122 | Salmo 31 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:13 | na fila | |
+| 123 | Salmo 30 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:22 | na fila | |
+| 124 | Salmo 29 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 08:16 | na fila | |
+| 125 | Salmo 28 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 07:53 | na fila | |
+| 126 | Salmo 27 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:10 | na fila | |
+| 127 | Salmo 26 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:33 | na fila | |
+| 128 | Salmo 25 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:58 | na fila | |
+| 129 | Salmo 24 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:35 | na fila | |
+| 130 | Salmo 23 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 18:32 | na fila | |
+| 131 | Salmo 22 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:49 | na fila | |
+| 132 | Salmo 21 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:59 | na fila | |
+| 133 | Salmo 20 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:14 | na fila | |
+| 134 | Salmo 19 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 26:49 | na fila | |
+| 135 | Salmo 18 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:30 | na fila | |
+| 136 | Salmo 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:02 | na fila | |
+| 137 | Salmo 16 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:52 | na fila | |
+| 138 | Salmo 15 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:03 | na fila | |
+| 139 | Salmo 14 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:44 | na fila | |
+| 140 | Salmo 13 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 09:33 | na fila | |
+| 141 | Salmo 12 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:28 | na fila | |
+| 142 | Salmo 11 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:43 | na fila | |
+| 143 | Salmo 10 · Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:06 | na fila | |
+| 144 | Salmo 9 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 10:08 | na fila | |
+| 145 | Salmo 8 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:57 | na fila | |
+| 146 | Salmo 7 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:48 | na fila | |
+| 147 | Salmo 6 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:06 | na fila | |
+| 148 | Salmo 5 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 19:47 | na fila | |
+| 149 | Salmo 4 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 12:32 | na fila | |
+| 150 | Salmo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 13:08 | na fila | |
+| 151 | Salmo 2 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 16:01 | na fila | |
+| 152 | Salmo 1 - Comentário Bíblico Expositivo de Warren W. Wiersbe | 17:04 | na fila | |
