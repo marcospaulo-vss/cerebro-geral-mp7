@@ -378,7 +378,8 @@
   "M5O0bCDIghY",
   "g0ToW5nTmJA",
   "z9_zlebtsp8",
-  "H-wB5-iZomg"
+  "H-wB5-iZomg",
+  "Le_NgAHOlkQ"
  ],
  "historico": [
   {
@@ -4515,6 +4516,17 @@
    "palavras": 1840,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/109-salmo-45-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "45449c9c"
+  },
+  {
+   "id": "Le_NgAHOlkQ",
+   "tag": "#WBSL110",
+   "titulo": "Salmo 44 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:11:31",
+   "segundos": 8.2,
+   "palavras": 1378,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/110-salmo-44-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4672,13 +4684,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "H-wB5-iZomg",
-  "tag": "#WBSL109",
-  "titulo": "Salmo 45 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "Le_NgAHOlkQ",
+  "tag": "#WBSL110",
+  "titulo": "Salmo 44 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 26.0,
-  "inicio": "2026-11-09 16:11:06",
+  "size_mb": 20.3,
+  "inicio": "2026-11-09 16:11:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
