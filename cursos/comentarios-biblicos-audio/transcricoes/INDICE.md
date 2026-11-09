@@ -17,7 +17,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Wiersbe · Comentário Expositivo de Salmos](pt/wiersbe-salmos/INDICE.md) | pt | Estevão Daniel | 151 / 152 | 32.3 | 220.309 |
 | [Wiersbe · Comentário Expositivo de Provérbios](pt/wiersbe-proverbios/INDICE.md) | pt | Estevão Daniel | 60 / 60 | 8.8 | 62.033 |
 | [Wiersbe · Comentário Expositivo de Eclesiastes](pt/wiersbe-eclesiastes/INDICE.md) | pt | Estevão Daniel | 51 / 51 | 5.6 | 39.801 |
-| [Wiersbe · Comentário Expositivo de Lamentações](pt/wiersbe-lamentacoes/INDICE.md) | pt | Estevão Daniel | 3 / 7 | 1.8 | 5.560 |
+| [Wiersbe · Comentário Expositivo de Lamentações](pt/wiersbe-lamentacoes/INDICE.md) | pt | Estevão Daniel | 4 / 7 | 1.8 | 7.775 |
 | Spurgeon · O Tesouro de Davi (Salmos) | pt | Estevão Daniel | 0 / 157 | 63.9 | 0 |
 | Spurgeon · Os Tesouros de Davi (outra leitura) | pt | Pr. Moisés Câmara | 0 / 15 | 5.6 | 0 |
 | Lloyd-Jones · Romanos (sermões) | pt | Pr. Moisés Câmara | 0 / 165 | 109.8 | 0 |
