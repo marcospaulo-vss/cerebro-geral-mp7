@@ -491,7 +491,8 @@
   "2C3klssYoxc",
   "mXwcsRCcPBo",
   "krMU1PZiDnc",
-  "9X45wQfT88M"
+  "9X45wQfT88M",
+  "GV0P_9wnIns"
  ],
  "historico": [
   {
@@ -5871,6 +5872,17 @@
    "palavras": 1439,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/010-eclesiastes-3-nada-e-compreensivel-comentario-biblico-expositivo-de-wa.md",
+   "commit": "5aee3f7d"
+  },
+  {
+   "id": "GV0P_9wnIns",
+   "tag": "#WBEC011",
+   "titulo": "Eclesiastes | Desgostoso com a vida? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:02:19",
+   "segundos": 10.9,
+   "palavras": 126,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/011-eclesiastes-desgostoso-com-a-vida-comentario-biblico-expositivo-de-war.md",
    "commit": ""
   }
  ],
@@ -6028,13 +6040,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "9X45wQfT88M",
-  "tag": "#WBEC010",
-  "titulo": "Eclesiastes | 3. Nada é compreensível | Comentário Bíblico Expositivo de Warren W. Wiesbe",
+  "msg_id": "GV0P_9wnIns",
+  "tag": "#WBEC011",
+  "titulo": "Eclesiastes | Desgostoso com a vida? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 22.0,
-  "inicio": "2026-11-09 17:01:39",
+  "size_mb": 2.5,
+  "inicio": "2026-11-09 17:02:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
