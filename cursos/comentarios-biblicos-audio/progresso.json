@@ -269,7 +269,8 @@
   "hMr5rFhYsEs",
   "Dd4TVSL1IMk",
   "_5QwNMjWfqI",
-  "51P9nS2dQ6Q"
+  "51P9nS2dQ6Q",
+  "O908WoKV9Rk"
  ],
  "historico": [
   {
@@ -3207,6 +3208,17 @@
    "palavras": 4278,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/018-jo-capitulo-38-ao-42-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "0e0f7ff5"
+  },
+  {
+   "id": "O908WoKV9Rk",
+   "tag": "#WBJO019",
+   "titulo": "Jó | Poslúdio | Comentário Bíblico Expositivo de Warren W. Wierbe",
+   "fim": "2026-11-09 15:32:55",
+   "segundos": 8.1,
+   "palavras": 280,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/019-jo-posludio-comentario-biblico-expositivo-de-warren-w-wierbe.md",
    "commit": ""
   }
  ],
@@ -3363,13 +3375,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "51P9nS2dQ6Q",
-  "tag": "#WBJO018",
-  "titulo": "Jó | Capítulo 38 ao 42 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "O908WoKV9Rk",
+  "tag": "#WBJO019",
+  "titulo": "Jó | Poslúdio | Comentário Bíblico Expositivo de Warren W. Wierbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 64.5,
-  "inicio": "2026-11-09 15:32:32",
+  "size_mb": 4.5,
+  "inicio": "2026-11-09 15:32:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
