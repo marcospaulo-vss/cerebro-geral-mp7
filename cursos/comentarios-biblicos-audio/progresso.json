@@ -477,7 +477,8 @@
   "6hVlFUUc8lA",
   "hr-SdfQU1aE",
   "8S-NxXQKd0o",
-  "rkBPU7879Yc"
+  "rkBPU7879Yc",
+  "Tn4wq4M7Sn4"
  ],
  "historico": [
   {
@@ -5703,6 +5704,17 @@
    "palavras": 444,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/056-proverbios-1-um-deus-santo-comentario-biblico-expositivo-de-warren-w-w.md",
+   "commit": "8af8d722"
+  },
+  {
+   "id": "Tn4wq4M7Sn4",
+   "tag": "#WBPV057",
+   "titulo": "Provérbios | 2. Um Deus Soberano | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:57:21",
+   "segundos": 8.8,
+   "palavras": 842,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/057-proverbios-2-um-deus-soberano-comentario-biblico-expositivo-de-warren-.md",
    "commit": ""
   }
  ],
@@ -5860,13 +5872,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "rkBPU7879Yc",
-  "tag": "#WBPV056",
-  "titulo": "Provérbios | 1. Um Deus Santo | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "Tn4wq4M7Sn4",
+  "tag": "#WBPV057",
+  "titulo": "Provérbios | 2. Um Deus Soberano | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.7,
-  "inicio": "2026-11-09 16:56:53",
+  "size_mb": 15.7,
+  "inicio": "2026-11-09 16:57:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
