@@ -284,7 +284,8 @@
   "eq_3T5r2Crw",
   "bfna0HgXq-w",
   "wa_4PQ2Vl4g",
-  "2Qkb5UtaaQI"
+  "2Qkb5UtaaQI",
+  "y0kkjPt3vHM"
  ],
  "historico": [
   {
@@ -3387,6 +3388,17 @@
    "palavras": 1650,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/014-salmo-137-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "4ae29853"
+  },
+  {
+   "id": "y0kkjPt3vHM",
+   "tag": "#WBSL015",
+   "titulo": "Salmo 136 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:36:48",
+   "segundos": 8.2,
+   "palavras": 1540,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/015-salmo-136-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3543,13 +3555,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "2Qkb5UtaaQI",
-  "tag": "#WBSL014",
-  "titulo": "Salmo 137 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "y0kkjPt3vHM",
+  "tag": "#WBSL015",
+  "titulo": "Salmo 136 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 27.5,
-  "inicio": "2026-11-09 15:36:23",
+  "size_mb": 24.8,
+  "inicio": "2026-11-09 15:36:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
