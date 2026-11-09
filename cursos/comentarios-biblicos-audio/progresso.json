@@ -324,7 +324,8 @@
   "ImFF2cSN3KA",
   "IL0QG2zjNs8",
   "88qZl2wjAPY",
-  "2_nIgjKTwT0"
+  "2_nIgjKTwT0",
+  "1MWaanezd90"
  ],
  "historico": [
   {
@@ -3867,6 +3868,17 @@
    "palavras": 969,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/054-salmo-100-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "d619b033"
+  },
+  {
+   "id": "1MWaanezd90",
+   "tag": "#WBSL055",
+   "titulo": "Salmo 99 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:47:15",
+   "segundos": 9.0,
+   "palavras": 977,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/055-salmo-99-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4023,13 +4035,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "2_nIgjKTwT0",
-  "tag": "#WBSL054",
-  "titulo": "Salmo 100 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "1MWaanezd90",
+  "tag": "#WBSL055",
+  "titulo": "Salmo 99 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 16.8,
-  "inicio": "2026-11-09 15:46:50",
+  "size_mb": 16.2,
+  "inicio": "2026-11-09 15:47:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
