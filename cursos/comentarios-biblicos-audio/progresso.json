@@ -406,7 +406,8 @@
   "gShNUmsftq4",
   "isbUhr9FZz4",
   "QLKRspsnU9s",
-  "cvxmwc4QIfI"
+  "cvxmwc4QIfI",
+  "hbKGEDZHGZU"
  ],
  "historico": [
   {
@@ -4851,6 +4852,17 @@
    "palavras": 1858,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/137-salmo-16-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "43f7d3b0"
+  },
+  {
+   "id": "hbKGEDZHGZU",
+   "tag": "#WBSL138",
+   "titulo": "Salmo 15 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:18:44",
+   "segundos": 8.7,
+   "palavras": 1666,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/138-salmo-15-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -5008,13 +5020,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "cvxmwc4QIfI",
-  "tag": "#WBSL137",
-  "titulo": "Salmo 16 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "hbKGEDZHGZU",
+  "tag": "#WBSL138",
+  "titulo": "Salmo 15 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 29.1,
-  "inicio": "2026-11-09 16:18:20",
+  "size_mb": 25.7,
+  "inicio": "2026-11-09 16:18:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
