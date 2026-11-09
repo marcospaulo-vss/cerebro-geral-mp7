@@ -486,7 +486,8 @@
   "6H4vWu-mOeE",
   "CoB-0kInM0E",
   "i_0CzIVjndA",
-  "huINYcAaZPw"
+  "huINYcAaZPw",
+  "Y9n4-PKW3T4"
  ],
  "historico": [
   {
@@ -5811,6 +5812,17 @@
    "palavras": 1202,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/005-eclesiastes-2-o-objetivo-comentario-biblico-expositivo-de-warren-w-wie.md",
+   "commit": "c40c9ec9"
+  },
+  {
+   "id": "Y9n4-PKW3T4",
+   "tag": "#WBEC006",
+   "titulo": "Eclesiastes | 3. A análise | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:00:02",
+   "segundos": 10.6,
+   "palavras": 104,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/006-eclesiastes-3-a-analise-comentario-biblico-expositivo-de-warren-w-wier.md",
    "commit": ""
   }
  ],
@@ -5968,13 +5980,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "huINYcAaZPw",
-  "tag": "#WBEC005",
-  "titulo": "Eclesiastes | 2. O Objetivo | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "Y9n4-PKW3T4",
+  "tag": "#WBEC006",
+  "titulo": "Eclesiastes | 3. A análise | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 21.6,
-  "inicio": "2026-11-09 16:59:32",
+  "size_mb": 1.8,
+  "inicio": "2026-11-09 16:59:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
