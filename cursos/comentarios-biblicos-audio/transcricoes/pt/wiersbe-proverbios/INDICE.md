@@ -49,7 +49,7 @@ atualizado: 2026-11-09
 | 38 | [Provérbios · Abram Alas para os Justos · Comentário Bíblico Expositivo de Warren W. Wiersbe](038-proverbios-abram-alas-para-os-justos-comentario-biblico-expositivo-de-.md) | 01:53 | 244 | Legenda automática do YouTube (pt-orig) |
 | 39 | [Provérbios · 1. O Deus da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](039-proverbios-1-o-deus-da-justica-comentario-biblico-expositivo-de-warren.md) | 10:43 | 1.355 | Legenda automática do YouTube (pt-orig) |
 | 40 | [Provérbios · 2. O caminho da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](040-proverbios-2-o-caminho-da-justica-comentario-biblico-expositivo-de-war.md) | 05:09 | 608 | Legenda automática do YouTube (pt-orig) |
-| 41 | Provérbios · 3. A influência da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe | 15:59 | na fila | |
+| 41 | [Provérbios · 3. A influência da Justiça · Comentário Bíblico Expositivo de Warren W. Wiersbe](041-proverbios-3-a-influencia-da-justica-comentario-biblico-expositivo-de-.md) | 15:59 | 1.945 | Legenda automática do YouTube (pt-orig) |
 | 42 | Provérbios · Desfrutando a Orientação de Deus · Comentário Bíblico Expositivo de Warren W. Wiersbe | 01:55 | na fila | |
 | 43 | Provérbios · 1. Fé · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:58 | na fila | |
 | 44 | Provérbios · 2. Compromisso · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:21 | na fila | |
