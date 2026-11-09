@@ -528,7 +528,8 @@
   "cT0srmaXsQM",
   "DvXhu9MWNdE",
   "FGrvnbYt6g0",
-  "8Sksd5qAZx8"
+  "8Sksd5qAZx8",
+  "vozxbm0py_c"
  ],
  "historico": [
   {
@@ -6315,6 +6316,17 @@
    "palavras": 429,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/047-eclesiastes-12-a-essencia-da-vida-comentario-biblico-expositivo-de-war.md",
+   "commit": "0f1d9b94"
+  },
+  {
+   "id": "vozxbm0py_c",
+   "tag": "#WBEC048",
+   "titulo": "1. A vida é uma aventura: viva pela fé | Bíblia King James Atualizada (KJA)",
+   "fim": "2026-11-09 17:13:33",
+   "segundos": 8.5,
+   "palavras": 1045,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/048-1-a-vida-e-uma-aventura-viva-pela-fe-biblia-king-james-atualizada-kja.md",
    "commit": ""
   }
  ],
@@ -6472,13 +6484,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "8Sksd5qAZx8",
-  "tag": "#WBEC047",
-  "titulo": "Eclesiastes | 12. A essência da vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "vozxbm0py_c",
+  "tag": "#WBEC048",
+  "titulo": "1. A vida é uma aventura: viva pela fé | Bíblia King James Atualizada (KJA)",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 7.0,
-  "inicio": "2026-11-09 17:13:09",
+  "size_mb": 15.5,
+  "inicio": "2026-11-09 17:13:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
