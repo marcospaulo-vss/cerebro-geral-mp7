@@ -353,7 +353,8 @@
   "2RFrux1zFy8",
   "Evsy4lJ-GAc",
   "W8GL7C0C0i0",
-  "getD1GnA6y8"
+  "getD1GnA6y8",
+  "dTtUpYLkBpg"
  ],
  "historico": [
   {
@@ -4215,6 +4216,17 @@
    "palavras": 1509,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/083-salmo-71-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "21f6d784"
+  },
+  {
+   "id": "dTtUpYLkBpg",
+   "tag": "#WBSL085",
+   "titulo": "Salmo 69 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:59:57",
+   "segundos": 8.5,
+   "palavras": 1250,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/085-salmo-69-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4365,19 +4377,20 @@
   "MOSfvUp0OZc": true,
   "b6dramKgcCI": true,
   "NKE7NSuIdtU": true,
-  "Em8U9NqPwd8": true
+  "Em8U9NqPwd8": true,
+  "kvdVBdMHRzI": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "getD1GnA6y8",
-  "tag": "#WBSL083",
-  "titulo": "Salmo 71 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "dTtUpYLkBpg",
+  "tag": "#WBSL085",
+  "titulo": "Salmo 69 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 24.4,
-  "inicio": "2026-11-09 15:59:22",
+  "size_mb": 21.2,
+  "inicio": "2026-11-09 15:59:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
