@@ -22,7 +22,7 @@ atualizado: 2026-11-09
 | 11 | [Eclesiastes · Desgostoso com a vida? · Comentário Bíblico Expositivo de Warren W. Wiersbe](011-eclesiastes-desgostoso-com-a-vida-comentario-biblico-expositivo-de-war.md) | 01:21 | 126 | Legenda automática do YouTube (pt-orig) |
 | 12 | [Eclesiastes · 1. Ele provou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](012-eclesiastes-1-ele-provou-a-vida-comentario-biblico-expositivo-de-warre.md) | 09:51 | 1.159 | Legenda automática do YouTube (pt-orig) |
 | 13 | [Eclesiastes · 2. Ele aborreceu a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](013-eclesiastes-2-ele-aborreceu-a-vida-comentario-biblico-expositivo-de-wa.md) | 10:59 | 1.237 | Legenda automática do YouTube (pt-orig) |
-| 14 | Eclesiastes · 3. Ele aceitou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:31 | na fila | |
+| 14 | [Eclesiastes · 3. Ele aceitou a vida · Comentário Bíblico Expositivo de Warren W. Wiersbe](014-eclesiastes-3-ele-aceitou-a-vida-comentario-biblico-expositivo-de-warr.md) | 06:31 | 872 | Legenda automática do YouTube (pt-orig) |
 | 15 | Eclesiastes · Tempo e trabalho · Comentário Bíblico Expositivo de Warren W. Wiersbe | 04:40 | na fila | |
 | 16 | Eclesiastes · 1. Olhar para o alto: Deus ordena o tempo · Comentário Bíblico de W. W. Wiersbe | 08:39 | na fila | |
 | 17 | Eclesiastes · 2. Olhar para dentro: a eternidade em nosso coração · Comentário de Warren W. Wiersbe | 07:29 | na fila | |

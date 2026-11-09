@@ -1,0 +1,29 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Eclesiastes"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 14
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=rX07Agl8fjs
+duracao: 06:31
+palavras: 872
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Eclesiastes | 3. Ele aceitou a vida | Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Eclesiastes, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=rX07Agl8fjs)
+
+**[00:00](https://youtu.be/rX07Agl8fjs?t=0)** três ele aceitou a vida Eclesiastes Capítulo 2 Versículo 24 ao 26 essa é a primeira de seis conclusões do livro de Eclesiastes sendo que cada uma delas enfatiza a importância de aceitar a vida como a dádiva de Deus e de desfrutar lá dentro da sua vontade Eclesiastes 3 Versículo 12 ao 15 versículo 22 Eclesiastes 5 do 18 ao 20 Eclesiastes 8 15 Eclesiastes 9 do versículo 7 ao 10 Eclesiastes 11 Versículo 9 Versículo 10 com isso Salomão não está defendendo a filosofia do tipo comamos levamos e nos alegremos pois amanhã morreremos Não essa é a filosofia do fatalismo não da Fé antes o rei está dizendo agradeçam agradeçam agradeçam agradeçam agradeçam agradeço agradeço a Deus por tudo o que vocês têm e desfrutem todas essas coisas para a glória de Deus Paulo endossou essa atitude quando nos exortou a confiar em Deus que tudo nos proporciona ricamente para nossa paz 6:17 Salomão deixou claro que não apenas as bençãos venham de Deus mas também a capacidade de desfrutá-las é uma dádiva de Deus para nós
+
+**[01:17](https://youtu.be/rX07Agl8fjs?t=77)** Versículo 24 ele considerou um mal receber todas as bençãos da vida e não poder desfrutá-las é fácil entender porque os judeus leem Eclesiastes na festa dos tabernáculos pois esse é seu tempo de dar graças e disse regozijar com as provisões abundante de Deus para suas necessidades Eclesiastes 2:25 diz pois separando deste de Deus quem pode comer ou quem pode alegrar quem pode o fazendeiro que orava a mesa Obrigado Senhor por este alimento e pela boa digestão sabia aqui Salomão estava se referindo no Versículo 25 o mais importante é procurar agradar ao Senhor Versículo 26 e confiar que ele suprirá nossas necessidades Deus deseja nos dar sabedoria conhecimento e alegria com essas três dádivas podemos apreciar as bençãos de Deus e experimentar o prazer que elas oferecem não basta ter coisas também devemos ter o tipo de caráter que nos permita usar as coisas com sabedorias desfrutá-las corretamente não é o que acontece com o pecador o termo hebraico para pecar significa raro alvo o pecador
+
+**[02:36](https://youtu.be/rX07Agl8fjs?t=156)** pode acumular todo tipo de riqueza mas não é capaz de desfrutar seus bens pois deixou Deus de fora da sua vida aliás suas riquezas podem ir parar nas mãos dos justos Nem sempre é isso o que acontece mas por vezes Deus faz com que a riqueza do pecador seja depositada para o justo provérbios 3:22 ao deixarem o Egito os hebreus levaram as riquezas de seus senhores egípcios êxodo 3:22 êxodo 12:36 e ao longo de toda a história de Israel seus exércitos tomaram parecendo armas espólios em suas inúmeras conquistas aliás grande parte da riqueza usada para a construção do Templo veio dos grandes feitos militares de Davi é vaidade e correr atrás do vento o pecadora acumula riquezas ignorar Deus sem Deus não se pode encontrar prazer verdadeiro nos bens nem riqueza de vida é bom ter as coisas que o dinheiro pode comprar desde que não se percam as coisas que o dinheiro não compra encerra-se aqui a primeira sessão de Eclesiastes o problema é declarado Salomão apresentou quatro argumentos que parecem provar Como de fato não vale a pena viver a monotonia da vida Eclesiastes Capítulo 1 do Versículo 4
+
+**[03:55](https://youtu.be/rX07Agl8fjs?t=235)** até o Versículo 11 a vaidade da sabedoria Eclesiastes Capítulo 1 do Versículo 12 ao 18 a futilidade da riqueza Eclesiastes 2 do 1 ao 11 e a certeza da Morte Eclesiastes 2 do Versículo 12 ao 23 sua argumentação parece verdadeira se considerarmos a vida debaixo do sol ou seja somente do ponto de vista humano Porém quando levamos Deus em consideração todo muda Observe que Deus não mencionado de Eclesiastes Capítulo 1 Versículo 14 23 a vida e a morte a sabedoria riqueza tudo está nas mãos de Deus e ele deseja que desfrutemos suas bênçãos e agradamos seu coração se nos alegrarmos com as dádivas mas nos esquecemos do doador não passaremos de idólatras ingratos nos Capítulos nos oito capítulos seguintes Salomão considera cada um desses quatro argumentos e os refuta no final de cada argumento ele declara goze a vida e seja grata ao Senhor deixa ver o esboço no início do estudo deste livro de Eclesiastes em suas discussões encara com honestidade atribulações e injustiças da vida as coisas que nos
+
+**[05:13](https://youtu.be/rX07Agl8fjs?t=313)** fazem Clamar porque Senhor mas Salomão não é um o superficial enxergando tudo por um prisma cor-de-rosa assim como também não é um pessimista cético e tacanho antes opta por uma visão equilibrada da vida e da Morte ajuda a enxergar ambas do ponto de vista eterno de Deus a vida não é como um livro diz Chucky callson fundador do ministério com presídio um presidiários a vida não é como um livro diz Chucky colson calson fundador do ministério com presidiários a vida não é lógica nem sensata também não é metodicamente ordenada em grande parte do tempo a vida é uma bagunça e a teologia deve ser vivida no meio no meio dessa bagunça Essa é a teologia que Salomão oferece E cabe a nós vivê-la encontrar contentamento em grande parte do tempo a vida é uma bagunça e a teologia deve ser vivida no meio dessa bagunça
