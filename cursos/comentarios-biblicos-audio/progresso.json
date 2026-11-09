@@ -456,7 +456,8 @@
   "_oGVZ2HyvoI",
   "LrQq4rgyWr8",
   "O7zBRXVAkn4",
-  "TSZsrEpibV8"
+  "TSZsrEpibV8",
+  "An_2fc0OOeM"
  ],
  "historico": [
   {
@@ -5451,6 +5452,17 @@
    "palavras": 1486,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/035-proverbios-2-as-palavras-podem-ser-usadas-para-fazer-o-bem-comentario-.md",
+   "commit": "213d071a"
+  },
+  {
+   "id": "An_2fc0OOeM",
+   "tag": "#WBPV036",
+   "titulo": "Provérbios | 3. As palavras podem ser usadas para fazer o mal | Comentário Bíblico Warren W. Wiersbe",
+   "fim": "2026-11-09 16:50:38",
+   "segundos": 12.0,
+   "palavras": 1608,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/036-proverbios-3-as-palavras-podem-ser-usadas-para-fazer-o-mal-comentario-.md",
    "commit": ""
   }
  ],
@@ -5608,13 +5620,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "TSZsrEpibV8",
-  "tag": "#WBPV035",
-  "titulo": "Provérbios | 2. As palavras podem ser usadas para fazer o bem | Comentário Bíblico Warren W. Wiersbe",
+  "msg_id": "An_2fc0OOeM",
+  "tag": "#WBPV036",
+  "titulo": "Provérbios | 3. As palavras podem ser usadas para fazer o mal | Comentário Bíblico Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Provérbios",
   "submodulo": "Estevão Daniel",
-  "size_mb": 23.9,
-  "inicio": "2026-11-09 16:50:05",
+  "size_mb": 26.3,
+  "inicio": "2026-11-09 16:50:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
