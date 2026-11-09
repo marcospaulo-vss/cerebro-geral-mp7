@@ -404,7 +404,8 @@
   "RyYaZ7xX0x0",
   "MgQxm-iUTgM",
   "gShNUmsftq4",
-  "isbUhr9FZz4"
+  "isbUhr9FZz4",
+  "QLKRspsnU9s"
  ],
  "historico": [
   {
@@ -4827,6 +4828,17 @@
    "palavras": 1992,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/135-salmo-18-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "9d3fd8a0"
+  },
+  {
+   "id": "QLKRspsnU9s",
+   "tag": "#WBSL136",
+   "titulo": "Salmo 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:18:13",
+   "segundos": 8.7,
+   "palavras": 1585,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/136-salmo-17-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4984,13 +4996,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "isbUhr9FZz4",
-  "tag": "#WBSL135",
-  "titulo": "Salmo 18 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "QLKRspsnU9s",
+  "tag": "#WBSL136",
+  "titulo": "Salmo 17 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 32.0,
-  "inicio": "2026-11-09 16:17:50",
+  "size_mb": 23.9,
+  "inicio": "2026-11-09 16:18:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
