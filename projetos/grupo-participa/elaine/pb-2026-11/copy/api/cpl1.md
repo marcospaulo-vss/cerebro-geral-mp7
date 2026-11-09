@@ -5,6 +5,17 @@ atualizado: 2026-11-09
 
 # CPL 1 · API (09/11)
 
+## CPL1-API-01 · é hoje · link da live (enviado 15h32 a 15h56)
+
+- Público: toda a base
+- Template: pb_2026_11_cpl1_hoje_e
+- Arte: pb_cpl1_grupo_hoje_v3.jpg
+- Botão: Ver → https://o.patrimoniobrasil.com.br/cpl1-api-01
+
+Lembrete da sua inscrição: {{1}}, o Seminário Patrimônio Brasil começa hoje, segunda, 09/11, às 19h30 (horário de Brasília).
+
+O link do primeiro encontro já está disponível. Para acessar, toque no botão abaixo.
+
 Texto dos templates da Infobip (final 2976), com "encontro" no lugar de "transmissão". {{1}} = primeiro nome. Rodapé: Para parar mensagens, digite SAIR.
 
 ## CPL1-API-03 · 18h30 · Falta 1 hora · ative o lembrete

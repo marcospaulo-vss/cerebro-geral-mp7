@@ -1,7 +1,7 @@
 """CPL 1 (09/11) pelo 2976, uma peça por vez, para toda a base de inscritos menos quem pediu para sair (igual ao Falta 1: lista refeita no minuto do envio,
 blocos de 100, sem reenviar bloco aceito). VIP e GERAL vão no mesmo bulkId da peça, que é o da aba API (métricas pelo PAINEL).
 Uso: python3 -I envia-cpl1.py <peça> --contar | --teste | --envio <pasta fora do git>     peça: hoje | 1hora | aovivo | tempo"""
-import json, os, re, subprocess, sys, time, urllib.request
+import json, os, re, subprocess, sys, time, urllib.request, urllib.error
 IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
 IB = IB if IB.startswith('http') else 'https://' + IB
 NK = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip()
@@ -69,6 +69,10 @@ def enviar(pub, tels, bulk):
     for i in range(0, len(msgs), 100):
         req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
         try: resp = urllib.request.urlopen(req, timeout=120)
+        except urllib.error.HTTPError as e:
+            if e.code == 400:  # bloco recusado inteiro (nada saiu): pula e segue; os números ficam no log para conferir
+                print('bloco', i // 100 + 1, 'recusado (400), pulado:', e.read()[:200], flush=True); time.sleep(1); continue
+            print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
         except Exception as e: print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
         try: d = json.loads(resp.read())
         except Exception as e:  # 08/11: a Infobip aceitou o bloco mas a resposta chegou cortada; não reenviar para não duplicar
