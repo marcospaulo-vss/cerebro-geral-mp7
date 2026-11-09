@@ -264,7 +264,8 @@
   "lazmG7SFipc",
   "0buesfcKb54",
   "MCQ1zo3G_ug",
-  "UOZn-koOWcM"
+  "UOZn-koOWcM",
+  "I0fNY6-TsKA"
  ],
  "historico": [
   {
@@ -3147,6 +3148,17 @@
    "palavras": 3731,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/013-jo-capitulo-25-ao-28-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "5a723e37"
+  },
+  {
+   "id": "I0fNY6-TsKA",
+   "tag": "#WBJO014",
+   "titulo": "Jó | Capítulo 29 ao 31 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 15:31:38",
+   "segundos": 9.0,
+   "palavras": 4146,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/014-jo-capitulo-29-ao-31-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -3303,13 +3315,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "UOZn-koOWcM",
-  "tag": "#WBJO013",
-  "titulo": "Jó | Capítulo 25 ao 28 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "I0fNY6-TsKA",
+  "tag": "#WBJO014",
+  "titulo": "Jó | Capítulo 29 ao 31 | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Jó",
   "submodulo": "Estevão Daniel",
-  "size_mb": 57.0,
-  "inicio": "2026-11-09 15:31:11",
+  "size_mb": 65.1,
+  "inicio": "2026-11-09 15:31:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
