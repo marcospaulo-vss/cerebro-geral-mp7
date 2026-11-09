@@ -45,4 +45,4 @@ Busca feita em 2026-11-07 no YouTube, em português e inglês, por cada obra da 
 - Legenda manual ou automática original do YouTube, só no idioma falado; nunca tradução automática.
 - Sem legenda: Whisper local (large-v3-turbo), depois de terminar tudo que tem legenda. Português antes do inglês.
 - Custo zero. Um commit por vídeo. Cache em `~/.cache/comentarios-biblicos-audio`, fora do git, para retomar sem refazer.
-- Catálogo: `python3 varrer.py`. Worker: `python3 processar_comentarios.py`. Painel: `python3 .claude/skills/transcritor-e-monitor-de-cursos/terminal_dashboard.py --curso comentarios-biblicos-audio`.
+- Catálogo: `python3 varrer.py`. Worker: `python3 processar_comentarios.py`. Painel web: `python3 painel.py` em http://localhost:8879 (2 s). Painel no terminal: `python3 .claude/skills/transcritor-e-monitor-de-cursos/terminal_dashboard.py --curso comentarios-biblicos-audio`.
