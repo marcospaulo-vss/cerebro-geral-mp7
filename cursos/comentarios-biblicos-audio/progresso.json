@@ -385,7 +385,8 @@
   "aiO4qWy5kv0",
   "xtiYay-9uTg",
   "ivSYqzWpxpE",
-  "rLrXjrqinak"
+  "rLrXjrqinak",
+  "nfu60xmR5lI"
  ],
  "historico": [
   {
@@ -4599,6 +4600,17 @@
    "palavras": 2369,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/116-salmo-37-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
+   "commit": "b2df44d9"
+  },
+  {
+   "id": "nfu60xmR5lI",
+   "tag": "#WBSL117",
+   "titulo": "Salmo 36 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:13:18",
+   "segundos": 8.4,
+   "palavras": 1333,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/117-salmo-36-comentario-biblico-expositivo-de-warren-w-wiersbe.md",
    "commit": ""
   }
  ],
@@ -4756,13 +4768,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "rLrXjrqinak",
-  "tag": "#WBSL116",
-  "titulo": "Salmo 37 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "nfu60xmR5lI",
+  "tag": "#WBSL117",
+  "titulo": "Salmo 36 - Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Salmos",
   "submodulo": "Estevão Daniel",
-  "size_mb": 37.8,
-  "inicio": "2026-11-09 16:12:55",
+  "size_mb": 23.3,
+  "inicio": "2026-11-09 16:13:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
