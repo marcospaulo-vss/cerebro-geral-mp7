@@ -512,7 +512,8 @@
   "HTVlvz7Loso",
   "fOhuRP7OwuI",
   "o0PdMM_TUUA",
-  "_HRCQrGK-IU"
+  "_HRCQrGK-IU",
+  "6A0Nnb7I1lQ"
  ],
  "historico": [
   {
@@ -6123,6 +6124,17 @@
    "palavras": 1471,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/031-eclesiastes-3-perguntas-sem-respostas-comentario-biblico-expositivo-de.md",
+   "commit": "2e04ca2b"
+  },
+  {
+   "id": "6A0Nnb7I1lQ",
+   "tag": "#WBEC032",
+   "titulo": "Eclesiastes | Como melhorar de vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:09:13",
+   "segundos": 8.5,
+   "palavras": 274,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/032-eclesiastes-como-melhorar-de-vida-comentario-biblico-expositivo-de-war.md",
    "commit": ""
   }
  ],
@@ -6280,13 +6292,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "_HRCQrGK-IU",
-  "tag": "#WBEC031",
-  "titulo": "Eclesiastes | 3. Perguntas sem respostas | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "6A0Nnb7I1lQ",
+  "tag": "#WBEC032",
+  "titulo": "Eclesiastes | Como melhorar de vida | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 20.3,
-  "inicio": "2026-11-09 17:08:48",
+  "size_mb": 4.7,
+  "inicio": "2026-11-09 17:09:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
