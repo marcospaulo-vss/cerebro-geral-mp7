@@ -484,7 +484,8 @@
   "RxWRmFgGFiU",
   "R8KiRDJPUto",
   "6H4vWu-mOeE",
-  "CoB-0kInM0E"
+  "CoB-0kInM0E",
+  "i_0CzIVjndA"
  ],
  "historico": [
   {
@@ -5787,6 +5788,17 @@
    "palavras": 354,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/003-eclesiastes-vale-a-pena-viver-comentario-biblico-expositivo-de-warren-.md",
+   "commit": "e4acbc5d"
+  },
+  {
+   "id": "i_0CzIVjndA",
+   "tag": "#WBEC004",
+   "titulo": "Eclesiastes | 1. O autor | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 16:59:25",
+   "segundos": 8.4,
+   "palavras": 778,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/004-eclesiastes-1-o-autor-comentario-biblico-expositivo-de-warren-w-wiersb.md",
    "commit": ""
   }
  ],
@@ -5944,13 +5956,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "CoB-0kInM0E",
-  "tag": "#WBEC003",
-  "titulo": "Eclesiastes | Vale a pena viver? | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "i_0CzIVjndA",
+  "tag": "#WBEC004",
+  "titulo": "Eclesiastes | 1. O autor | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.6,
-  "inicio": "2026-11-09 16:59:01",
+  "size_mb": 12.1,
+  "inicio": "2026-11-09 16:59:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

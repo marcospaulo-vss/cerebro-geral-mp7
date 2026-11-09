@@ -12,7 +12,7 @@ atualizado: 2026-11-09
 | 1 | [Eclesiastes · Esboço · Comentário Bíblico Expositivo de Warren W. Wiesbe](001-eclesiastes-esboco-comentario-biblico-expositivo-de-warren-w-wiesbe.md) | 05:08 | 586 | Legenda automática do YouTube (pt-orig) |
 | 2 | [Eclesiastes · Introdução · Comentário Bíblico Expositivo de Warren W. Wiersbe](002-eclesiastes-introducao-comentario-biblico-expositivo-de-warren-w-wiers.md) | 02:19 | 271 | Legenda automática do YouTube (pt-orig) |
 | 3 | [Eclesiastes · Vale a pena viver? · Comentário Bíblico Expositivo de Warren W. Wiersbe](003-eclesiastes-vale-a-pena-viver-comentario-biblico-expositivo-de-warren-.md) | 03:05 | 354 | Legenda automática do YouTube (pt-orig) |
-| 4 | Eclesiastes · 1. O autor · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:38 | na fila | |
+| 4 | [Eclesiastes · 1. O autor · Comentário Bíblico Expositivo de Warren W. Wiersbe](004-eclesiastes-1-o-autor-comentario-biblico-expositivo-de-warren-w-wiersb.md) | 06:38 | 778 | Legenda automática do YouTube (pt-orig) |
 | 5 | Eclesiastes · 2. O Objetivo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 11:47 | na fila | |
 | 6 | Eclesiastes · 3. A análise · Comentário Bíblico Expositivo de Warren W. Wiersbe | 00:58 | na fila | |
 | 7 | Eclesiastes · Os ciclos da Vida · Comentário Bíblico Expositivo de Warren W. Wiersbe | 02:23 | na fila | |
