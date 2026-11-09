@@ -239,3 +239,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 ## 2026-11-09 · Artes do grupo da CPL 1
 
 - 6 artes no estilo da linha do tempo do Falta 1, feitas a partir das copies aprovadas na aba GRUPO: 09h é hoje, 14h vídeo do dia (reserva, caso o vídeo não chegue), 18h30 falta 1 hora, 19h30 ao vivo, 20h15 ainda dá tempo e 21h45 obrigado por hoje / amanhã. Script: `pecas/fonte/gera-arte-cpl1-grupo.js`; imagens: `copy/api/imagens/pb_cpl1_grupo_*.jpg`.
+- Artes no Drive (pasta das artes do PB) e na coluna W da aba GRUPO: linhas 22, 23, 25, 27, 28 e 29 da CPL 1, e a linha 17 (Falta 1) trocada pela arte da linha do tempo que foi usada.
