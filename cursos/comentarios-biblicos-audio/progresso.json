@@ -507,7 +507,8 @@
   "wcNHW2kMByc",
   "6BLNb5hcHio",
   "ZzPzEmkNflU",
-  "m0ykPhMfii8"
+  "m0ykPhMfii8",
+  "wKCLok-hpuA"
  ],
  "historico": [
   {
@@ -6063,6 +6064,17 @@
    "palavras": 287,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/026-eclesiastes-2-nao-defraudar-a-outros-comentario-biblico-expositivo-de-.md",
+   "commit": "356abd83"
+  },
+  {
+   "id": "wKCLok-hpuA",
+   "tag": "#WBEC027",
+   "titulo": "Eclesiastes | 3. Não defraudar a si mesmo | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+   "fim": "2026-11-09 17:07:52",
+   "segundos": 9.0,
+   "palavras": 1419,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/027-eclesiastes-3-nao-defraudar-a-si-mesmo-comentario-biblico-expositivo-d.md",
    "commit": ""
   }
  ],
@@ -6220,13 +6232,13 @@
  "erros_whisper": {},
  "pid": 8425,
  "em_andamento": {
-  "msg_id": "m0ykPhMfii8",
-  "tag": "#WBEC026",
-  "titulo": "Eclesiastes | 2. Não defraudar a outros | Comentário Bíblico Expositivo de Warren W. Wiersbe",
+  "msg_id": "wKCLok-hpuA",
+  "tag": "#WBEC027",
+  "titulo": "Eclesiastes | 3. Não defraudar a si mesmo | Comentário Bíblico Expositivo de Warren W. Wiersbe",
   "modulo": "Wiersbe · Comentário Expositivo de Eclesiastes",
   "submodulo": "Estevão Daniel",
-  "size_mb": 5.3,
-  "inicio": "2026-11-09 17:07:26",
+  "size_mb": 26.9,
+  "inicio": "2026-11-09 17:07:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

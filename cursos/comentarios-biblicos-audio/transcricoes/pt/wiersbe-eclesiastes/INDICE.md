@@ -35,7 +35,7 @@ atualizado: 2026-11-09
 | 24 | [Eclesiastes · 6. Pega ladrão · Comentário Bíblico Expositivo de Warren W. Wiersbe](024-eclesiastes-6-pega-ladrao-comentario-biblico-expositivo-de-warren-w-wi.md) | 00:46 | 95 | Legenda automática do YouTube (pt-orig) |
 | 25 | [Eclesiastes · 1. Não defraudar o Senhor · Comentário Bíblico Expositivo de Warren W. Wiersbe](025-eclesiastes-1-nao-defraudar-o-senhor-comentario-biblico-expositivo-de-.md) | 09:00 | 1.084 | Legenda automática do YouTube (pt-orig) |
 | 26 | [Eclesiastes · 2. Não defraudar a outros · Comentário Bíblico Expositivo de Warren W. Wiersbe](026-eclesiastes-2-nao-defraudar-a-outros-comentario-biblico-expositivo-de-.md) | 02:53 | 287 | Legenda automática do YouTube (pt-orig) |
-| 27 | Eclesiastes · 3. Não defraudar a si mesmo · Comentário Bíblico Expositivo de Warren W. Wiersbe | 14:42 | na fila | |
+| 27 | [Eclesiastes · 3. Não defraudar a si mesmo · Comentário Bíblico Expositivo de Warren W. Wiersbe](027-eclesiastes-3-nao-defraudar-a-si-mesmo-comentario-biblico-expositivo-d.md) | 14:42 | 1.419 | Legenda automática do YouTube (pt-orig) |
 | 28 | Eclesiastes · A vida é uma rua sem saída? · Comentário Bíblico Expositivo de Warren W. Wiersbe | 03:10 | na fila | |
 | 29 | Eclesiastes · 1. Riquezas sem prazer · Comentário Bíblico Expositivo de Warren W. Wiersbe | 06:41 | na fila | |
 | 30 | Eclesiastes · 2. Trabalho sem satisfação · Comentário Bíblico Expositivo de Warren W. Wiersbe | 05:53 | na fila | |
