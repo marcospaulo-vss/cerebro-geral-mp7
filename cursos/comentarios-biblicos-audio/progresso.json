@@ -722,7 +722,8 @@
   "9KciUcZ03tA",
   "jkNeofMuLM4",
   "1G0jrkzswz8",
-  "J6a_Yhq2apQ"
+  "J6a_Yhq2apQ",
+  "KHEVju59i5A"
  ],
  "historico": [
   {
@@ -8643,6 +8644,17 @@
    "palavras": 7315,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/011-a-estrutura-do-sermao-capitulo-11-d-martyn-lloyd-jones.md",
+   "commit": "1e5f5f53"
+  },
+  {
+   "id": "KHEVju59i5A",
+   "tag": "#LJPP012",
+   "titulo": "Ilustrações, Eloquência, Humor (Capítulo 12) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:55:08",
+   "segundos": 8.8,
+   "palavras": 7722,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/012-ilustracoes-eloquencia-humor-capitulo-12-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8965,13 +8977,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "J6a_Yhq2apQ",
-  "tag": "#LJPP011",
-  "titulo": "A Estrutura do Sermão (Capítulo 11) - D. Martyn Lloyd-Jones",
+  "msg_id": "KHEVju59i5A",
+  "tag": "#LJPP012",
+  "titulo": "Ilustrações, Eloquência, Humor (Capítulo 12) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 94.9,
-  "inicio": "2026-11-10 09:54:40",
+  "size_mb": 99.9,
+  "inicio": "2026-11-10 09:54:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
