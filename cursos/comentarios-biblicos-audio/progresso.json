@@ -812,7 +812,8 @@
   "mPzmj0V66F4",
   "Y_p5vAvUbmw",
   "A_1t2zkuRfU",
-  "6RoQrELani8"
+  "6RoQrELani8",
+  "YZLPRvKN-b8"
  ],
  "historico": [
   {
@@ -9723,6 +9724,17 @@
    "palavras": 7091,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/001-a-man-called-paul-a-sermon-on-romans-1-1.md",
+   "commit": "f1bd933c"
+  },
+  {
+   "id": "YZLPRvKN-b8",
+   "tag": "#LJRE002",
+   "titulo": "Analysis - A Sermon on Romans 1:1",
+   "fim": "2026-11-10 10:35:28",
+   "segundos": 10.3,
+   "palavras": 7386,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/002-analysis-a-sermon-on-romans-1-1.md",
    "commit": ""
   }
  ],
@@ -10045,13 +10057,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6RoQrELani8",
-  "tag": "#LJRE001",
-  "titulo": "A Man Called Paul - A Sermon on Romans 1:1",
+  "msg_id": "YZLPRvKN-b8",
+  "tag": "#LJRE002",
+  "titulo": "Analysis - A Sermon on Romans 1:1",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.1,
-  "inicio": "2026-11-10 10:34:57",
+  "size_mb": 92.8,
+  "inicio": "2026-11-10 10:35:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
