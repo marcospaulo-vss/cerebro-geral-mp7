@@ -96,7 +96,7 @@ atualizado: 2026-11-10
 | 85 | [An Introduction - A Sermon on Romans 6:1-2](085-an-introduction-a-sermon-on-romans-6-1-2.md) | 43:11 | 6.065 | Legenda automática do YouTube (en-orig) |
 | 86 | [Transferred to The Reign of Grace - A Sermon on Romans 6:1-2](086-transferred-to-the-reign-of-grace-a-sermon-on-romans-6-1-2.md) | 57:11 | 8.376 | Legenda automática do YouTube (en-orig) |
 | 87 | [Union with Christ  - A Sermon on Romans 6:3](087-union-with-christ-a-sermon-on-romans-6-3.md) | 47:17 | 6.716 | Legenda automática do YouTube (en-orig) |
-| 88 | New Life - A Sermon on Romans 6:3-4 | 50:37 | na fila | |
+| 88 | [New Life - A Sermon on Romans 6:3-4](088-new-life-a-sermon-on-romans-6-3-4.md) | 50:37 | 7.100 | Legenda automática do YouTube (en-orig) |
 | 89 | The Old Man Was Crucified - A Sermon on Romans 6:5-6 | 48:05 | na fila | |
 | 90 | Freed from Sin - A Sermon on Romans 6:6-7 | 53:09 | na fila | |
 | 91 | Freed from the Tyranny of Sin - A Sermon on Romans 6:7 | 55:53 | na fila | |

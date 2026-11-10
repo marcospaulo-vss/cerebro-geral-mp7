@@ -898,7 +898,8 @@
   "THdGlJYWppo",
   "_ukvKrsUBHg",
   "LVWu2Iyzv_8",
-  "k0pW4PdMM8E"
+  "k0pW4PdMM8E",
+  "x5k4evGLya8"
  ],
  "historico": [
   {
@@ -10755,6 +10756,17 @@
    "palavras": 6716,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/087-union-with-christ-a-sermon-on-romans-6-3.md",
+   "commit": "28a4296f"
+  },
+  {
+   "id": "x5k4evGLya8",
+   "tag": "#LJRE088",
+   "titulo": "New Life - A Sermon on Romans 6:3-4",
+   "fim": "2026-11-10 11:15:10",
+   "segundos": 11.5,
+   "palavras": 7100,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/088-new-life-a-sermon-on-romans-6-3-4.md",
    "commit": ""
   }
  ],
@@ -11077,13 +11089,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "k0pW4PdMM8E",
-  "tag": "#LJRE087",
-  "titulo": "Union with Christ  - A Sermon on Romans 6:3",
+  "msg_id": "x5k4evGLya8",
+  "tag": "#LJRE088",
+  "titulo": "New Life - A Sermon on Romans 6:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.6,
-  "inicio": "2026-11-10 11:14:39",
+  "size_mb": 92.7,
+  "inicio": "2026-11-10 11:14:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
