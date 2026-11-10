@@ -124,7 +124,7 @@ atualizado: 2026-11-10
 | 113 | [The Wiles of the Devil - A Sermon on Ephesians 4:14](113-the-wiles-of-the-devil-a-sermon-on-ephesians-4-14.md) | 47:13 | 6.767 | Legenda automática do YouTube (en-orig) |
 | 114 | [Speaking the Truth in Love - A Sermon on Ephesians 4:15](114-speaking-the-truth-in-love-a-sermon-on-ephesians-4-15.md) | 48:19 | 7.235 | Legenda automática do YouTube (en-orig) |
 | 115 | [Growing Up - A Sermon on Ephesians 4:14-16](115-growing-up-a-sermon-on-ephesians-4-14-16.md) | 46:29 | 6.661 | Legenda automática do YouTube (en-orig) |
-| 116 | Activities and Life - A Sermon on Ephesians 4:14-16 | 43:09 | na fila | |
+| 116 | [Activities and Life - A Sermon on Ephesians 4:14-16](116-activities-and-life-a-sermon-on-ephesians-4-14-16.md) | 43:09 | 6.791 | Legenda automática do YouTube (en-orig) |
 | 117 | Practice Rooted in Doctrine - A Sermon on Ephesians 4:17 | 44:03 | na fila | |
 | 118 | The Emptiness of the Christless Life - A Sermon on Ephesians 4:17-19 | 43:29 | na fila | |
 | 119 | Darkness and Light - A Sermon on Ephesians 4:17-19 | 47:57 | na fila | |

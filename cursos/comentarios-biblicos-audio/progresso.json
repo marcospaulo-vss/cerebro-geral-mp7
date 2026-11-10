@@ -1286,7 +1286,8 @@
   "LysValUBHb4",
   "1jdmVXFDCuQ",
   "jR2DLAAYSPg",
-  "BXswdCXbb-c"
+  "BXswdCXbb-c",
+  "kpkENXiFsC0"
  ],
  "historico": [
   {
@@ -15411,6 +15412,17 @@
    "palavras": 6661,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/115-growing-up-a-sermon-on-ephesians-4-14-16.md",
+   "commit": "58bce567"
+  },
+  {
+   "id": "kpkENXiFsC0",
+   "tag": "#LJEE116",
+   "titulo": "Activities and Life - A Sermon on Ephesians 4:14-16",
+   "fim": "2026-11-10 13:48:11",
+   "segundos": 8.8,
+   "palavras": 6791,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/116-activities-and-life-a-sermon-on-ephesians-4-14-16.md",
    "commit": ""
   }
  ],
@@ -15739,13 +15751,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BXswdCXbb-c",
-  "tag": "#LJEE115",
-  "titulo": "Growing Up - A Sermon on Ephesians 4:14-16",
+  "msg_id": "kpkENXiFsC0",
+  "tag": "#LJEE116",
+  "titulo": "Activities and Life - A Sermon on Ephesians 4:14-16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.1,
-  "inicio": "2026-11-10 13:47:41",
+  "size_mb": 79.0,
+  "inicio": "2026-11-10 13:48:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
