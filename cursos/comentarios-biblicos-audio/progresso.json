@@ -925,7 +925,8 @@
   "HsavoeTm2LM",
   "k4hTK8OS0Vk",
   "7VXuqyKoAZs",
-  "-JBxHUW_AOU"
+  "-JBxHUW_AOU",
+  "YgTBE4l8rQo"
  ],
  "historico": [
   {
@@ -11079,6 +11080,17 @@
    "palavras": 7694,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/115-sin-uses-law-to-produce-death-a-sermon-on-romans-7-12-13.md",
+   "commit": "34005407"
+  },
+  {
+   "id": "YgTBE4l8rQo",
+   "tag": "#LJRE116",
+   "titulo": "Introduction to Verses 14-25 - A Sermon on Romans 7:14",
+   "fim": "2026-11-10 11:24:53",
+   "segundos": 9.7,
+   "palavras": 7511,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/116-introduction-to-verses-14-25-a-sermon-on-romans-7-14.md",
    "commit": ""
   }
  ],
@@ -11402,13 +11414,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-JBxHUW_AOU",
-  "tag": "#LJRE115",
-  "titulo": "Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13",
+  "msg_id": "YgTBE4l8rQo",
+  "tag": "#LJRE116",
+  "titulo": "Introduction to Verses 14-25 - A Sermon on Romans 7:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.2,
-  "inicio": "2026-11-10 11:24:20",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 11:24:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
