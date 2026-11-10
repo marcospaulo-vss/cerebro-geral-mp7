@@ -1317,7 +1317,8 @@
   "GbOrwQSuBNA",
   "bzKa_yDEI78",
   "_S4q9z74g-8",
-  "ePsFxWeiK2I"
+  "ePsFxWeiK2I",
+  "RrpAQeuwV3U"
  ],
  "historico": [
   {
@@ -15783,6 +15784,17 @@
    "palavras": 7106,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/147-giving-thanks-always-unto-god-a-sermon-on-ephesians-5-20.md",
+   "commit": "d69cf438"
+  },
+  {
+   "id": "RrpAQeuwV3U",
+   "tag": "#LJEE148",
+   "titulo": "Submission in the Spirit - A Sermon on Ephesians 5:21",
+   "fim": "2026-11-10 13:59:16",
+   "segundos": 10.3,
+   "palavras": 7466,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/148-submission-in-the-spirit-a-sermon-on-ephesians-5-21.md",
    "commit": ""
   }
  ],
@@ -16112,13 +16124,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ePsFxWeiK2I",
-  "tag": "#LJEE147",
-  "titulo": "Giving Thanks Always Unto God - A Sermon on Ephesians 5:20",
+  "msg_id": "RrpAQeuwV3U",
+  "tag": "#LJEE148",
+  "titulo": "Submission in the Spirit - A Sermon on Ephesians 5:21",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.9,
-  "inicio": "2026-11-10 13:58:47",
+  "size_mb": 91.2,
+  "inicio": "2026-11-10 13:59:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
