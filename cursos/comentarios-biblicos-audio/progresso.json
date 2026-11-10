@@ -1063,7 +1063,8 @@
   "EyUZBSY5mok",
   "gYlSEHf5o88",
   "_dcBAOYVL1Q",
-  "MNFKFZPja1Q"
+  "MNFKFZPja1Q",
+  "04qE997y0DI"
  ],
  "historico": [
   {
@@ -12735,6 +12736,17 @@
    "palavras": 7571,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/253-faith-and-joy-a-sermon-on-romans-10-16-17.md",
+   "commit": "ff8e72ef"
+  },
+  {
+   "id": "04qE997y0DI",
+   "tag": "#LJRE254",
+   "titulo": "The Case of the Jews - A Sermon on Romans 10:18-21",
+   "fim": "2026-11-10 12:24:52",
+   "segundos": 9.4,
+   "palavras": 6674,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/254-the-case-of-the-jews-a-sermon-on-romans-10-18-21.md",
    "commit": ""
   }
  ],
@@ -13058,13 +13070,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MNFKFZPja1Q",
-  "tag": "#LJRE253",
-  "titulo": "Faith and Joy - A Sermon on Romans 10:16-17",
+  "msg_id": "04qE997y0DI",
+  "tag": "#LJRE254",
+  "titulo": "The Case of the Jews - A Sermon on Romans 10:18-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.9,
-  "inicio": "2026-11-10 12:24:24",
+  "size_mb": 80.2,
+  "inicio": "2026-11-10 12:24:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -262,7 +262,7 @@ atualizado: 2026-11-10
 | 251 | [Hearing of Faith - A Sermon on Romans 10:16-17](251-hearing-of-faith-a-sermon-on-romans-10-16-17.md) | 50:47 | 7.424 | Legenda automática do YouTube (en-orig) |
 | 252 | [Faith and Obedience - A Sermon on Romans 10:16-17](252-faith-and-obedience-a-sermon-on-romans-10-16-17.md) | 46:27 | 7.248 | Legenda automática do YouTube (en-orig) |
 | 253 | [Faith and Joy - A Sermon on Romans 10:16-17](253-faith-and-joy-a-sermon-on-romans-10-16-17.md) | 47:59 | 7.571 | Legenda automática do YouTube (en-orig) |
-| 254 | The Case of the Jews - A Sermon on Romans 10:18-21 | 43:47 | na fila | |
+| 254 | [The Case of the Jews - A Sermon on Romans 10:18-21](254-the-case-of-the-jews-a-sermon-on-romans-10-18-21.md) | 43:47 | 6.674 | Legenda automática do YouTube (en-orig) |
 | 255 | The Gospel and the Jews - A Sermon on Romans 10:18-21 | 44:05 | na fila | |
 | 256 | Tragedy of the Jews - A Sermon on Romans 10:18-21 | 53:23 | na fila | |
 | 257 | Learning the Lessons - A Sermon on Romans 10:18-21 | 50:49 | na fila | |
