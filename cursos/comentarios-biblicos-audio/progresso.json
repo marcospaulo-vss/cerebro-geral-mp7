@@ -1067,7 +1067,8 @@
   "04qE997y0DI",
   "ttq3OIk7FEU",
   "aQR1XBCpOSY",
-  "T36LFDmes_U"
+  "T36LFDmes_U",
+  "ashQZc9kzL8"
  ],
  "historico": [
   {
@@ -12783,6 +12784,17 @@
    "palavras": 7643,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/257-learning-the-lessons-a-sermon-on-romans-10-18-21.md",
+   "commit": "ca7d988a"
+  },
+  {
+   "id": "ashQZc9kzL8",
+   "tag": "#LJRE258",
+   "titulo": "The Gospel of Peace – A Sermon on Romans 10:15",
+   "fim": "2026-11-10 12:26:15",
+   "segundos": 9.1,
+   "palavras": 9479,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/258-the-gospel-of-peace-a-sermon-on-romans-10-15.md",
    "commit": ""
   }
  ],
@@ -13106,13 +13118,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "T36LFDmes_U",
-  "tag": "#LJRE257",
-  "titulo": "Learning the Lessons - A Sermon on Romans 10:18-21",
+  "msg_id": "ashQZc9kzL8",
+  "tag": "#LJRE258",
+  "titulo": "The Gospel of Peace – A Sermon on Romans 10:15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 12:25:46",
+  "size_mb": 110.8,
+  "inicio": "2026-11-10 12:26:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

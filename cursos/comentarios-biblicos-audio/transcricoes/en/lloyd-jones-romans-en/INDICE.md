@@ -266,7 +266,7 @@ atualizado: 2026-11-10
 | 255 | [The Gospel and the Jews - A Sermon on Romans 10:18-21](255-the-gospel-and-the-jews-a-sermon-on-romans-10-18-21.md) | 44:05 | 6.686 | Legenda automática do YouTube (en-orig) |
 | 256 | [Tragedy of the Jews - A Sermon on Romans 10:18-21](256-tragedy-of-the-jews-a-sermon-on-romans-10-18-21.md) | 53:23 | 8.024 | Legenda automática do YouTube (en-orig) |
 | 257 | [Learning the Lessons - A Sermon on Romans 10:18-21](257-learning-the-lessons-a-sermon-on-romans-10-18-21.md) | 50:49 | 7.643 | Legenda automática do YouTube (en-orig) |
-| 258 | The Gospel of Peace – A Sermon on Romans 10:15 | 1:00:31 | na fila | |
+| 258 | [The Gospel of Peace – A Sermon on Romans 10:15](258-the-gospel-of-peace-a-sermon-on-romans-10-15.md) | 1:00:31 | 9.479 | Legenda automática do YouTube (en-orig) |
 | 259 | Introduction - A Sermon on Romans 11:1-36 | 45:29 | na fila | |
 | 260 | Did God Reject His People? - A Sermon on Romans 11:1-4 | 50:39 | na fila | |
 | 261 | According to Grace - A Sermon on Romans 11:1-6 | 52:31 | na fila | |
