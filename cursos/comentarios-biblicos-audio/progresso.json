@@ -792,7 +792,8 @@
   "ar6KT1zVubA",
   "oVMq3o5GbXo",
   "TYhqLQ8skyQ",
-  "x9OPjrUyhbQ"
+  "x9OPjrUyhbQ",
+  "A3yf2si4pPs"
  ],
  "historico": [
   {
@@ -9483,6 +9484,17 @@
    "palavras": 729,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/009-biblia-em-audio-thompson-mateus-capitulo-9.md",
+   "commit": "d1423a6b"
+  },
+  {
+   "id": "A3yf2si4pPs",
+   "tag": "#BTMT010",
+   "titulo": "Biblia em Áudio - Thompson - Mateus: Capítulo 10",
+   "fim": "2026-11-10 10:28:48",
+   "segundos": 12.3,
+   "palavras": 822,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/010-biblia-em-audio-thompson-mateus-capitulo-10.md",
    "commit": ""
   }
  ],
@@ -9805,13 +9817,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "x9OPjrUyhbQ",
-  "tag": "#BTMT009",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 9",
+  "msg_id": "A3yf2si4pPs",
+  "tag": "#BTMT010",
+  "titulo": "Biblia em Áudio - Thompson - Mateus: Capítulo 10",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 14.0,
-  "inicio": "2026-11-10 10:28:11",
+  "size_mb": 14.1,
+  "inicio": "2026-11-10 10:28:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
