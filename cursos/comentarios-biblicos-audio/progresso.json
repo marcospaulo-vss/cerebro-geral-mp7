@@ -991,7 +991,8 @@
   "N12Bt31DMG4",
   "Ql5QZ4UzWQs",
   "SH9yN2Noi4w",
-  "5Py1sGLFkZk"
+  "5Py1sGLFkZk",
+  "O6asRRsPE6o"
  ],
  "historico": [
   {
@@ -11871,6 +11872,17 @@
    "palavras": 7506,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/181-applying-the-principles-a-sermon-on-romans-8-28-30.md",
+   "commit": "0687896a"
+  },
+  {
+   "id": "O6asRRsPE6o",
+   "tag": "#LJRE182",
+   "titulo": "Warning Passages - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:53:02",
+   "segundos": 9.9,
+   "palavras": 8174,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/182-warning-passages-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12194,13 +12206,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "5Py1sGLFkZk",
-  "tag": "#LJRE181",
-  "titulo": "Applying the Principles - A Sermon on Romans 8:28-30",
+  "msg_id": "O6asRRsPE6o",
+  "tag": "#LJRE182",
+  "titulo": "Warning Passages - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.6,
-  "inicio": "2026-11-10 11:52:31",
+  "size_mb": 97.7,
+  "inicio": "2026-11-10 11:52:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
