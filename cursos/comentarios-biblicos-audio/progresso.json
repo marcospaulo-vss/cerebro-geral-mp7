@@ -869,7 +869,8 @@
   "4NEB6GJcogI",
   "i5Ua95LjcXQ",
   "qy3Fd7SBrKc",
-  "QWYqdSFwKMI"
+  "QWYqdSFwKMI",
+  "8j-hrpHY_10"
  ],
  "historico": [
   {
@@ -10407,6 +10408,17 @@
    "palavras": 5715,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/058-justifying-the-ungodly-a-sermon-on-romans-4-4-8.md",
+   "commit": "522b1fc2"
+  },
+  {
+   "id": "8j-hrpHY_10",
+   "tag": "#LJRE059",
+   "titulo": "Faith Only - A Sermon on Romans 4:9-16",
+   "fim": "2026-11-10 11:00:06",
+   "segundos": 8.5,
+   "palavras": 6706,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/059-faith-only-a-sermon-on-romans-4-9-16.md",
    "commit": ""
   }
  ],
@@ -10729,13 +10741,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "QWYqdSFwKMI",
-  "tag": "#LJRE058",
-  "titulo": "Justifying the Ungodly - A Sermon on Romans 4:4-8",
+  "msg_id": "8j-hrpHY_10",
+  "tag": "#LJRE059",
+  "titulo": "Faith Only - A Sermon on Romans 4:9-16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 76.9,
-  "inicio": "2026-11-10 10:59:38",
+  "size_mb": 90.3,
+  "inicio": "2026-11-10 10:59:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

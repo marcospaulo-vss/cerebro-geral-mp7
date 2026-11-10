@@ -67,7 +67,7 @@ atualizado: 2026-11-10
 | 56 | [The Law Established - A Sermon on Romans 3:31](056-the-law-established-a-sermon-on-romans-3-31.md) | 49:09 | 6.983 | Legenda automática do YouTube (en-orig) |
 | 57 | [Abraham Justified By Faith - A Sermon on Romans 4:1-3](057-abraham-justified-by-faith-a-sermon-on-romans-4-1-3.md) | 50:53 | 7.365 | Legenda automática do YouTube (en-orig) |
 | 58 | [Justifying the Ungodly - A Sermon on Romans 4:4-8](058-justifying-the-ungodly-a-sermon-on-romans-4-4-8.md) | 42:01 | 5.715 | Legenda automática do YouTube (en-orig) |
-| 59 | Faith Only - A Sermon on Romans 4:9-16 | 49:19 | na fila | |
+| 59 | [Faith Only - A Sermon on Romans 4:9-16](059-faith-only-a-sermon-on-romans-4-9-16.md) | 49:19 | 6.706 | Legenda automática do YouTube (en-orig) |
 | 60 | Salvation Guaranteed by Grace - A Sermon on Romans 4:13-17 | 52:35 | na fila | |
 | 61 | The Nature of Faith - A Sermon on Romans 4:18 | 46:39 | na fila | |
 | 62 | Faith Glorifying God - A Sermon on Romans 4:18-22 | 52:57 | na fila | |
