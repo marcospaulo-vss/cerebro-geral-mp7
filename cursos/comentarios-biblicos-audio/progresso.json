@@ -843,7 +843,8 @@
   "UV4VmcOr4yY",
   "9Lbeb7Kj5JY",
   "ztviaGCqd5A",
-  "5jEtzrMR_ac"
+  "5jEtzrMR_ac",
+  "sz2OEiIVXTU"
  ],
  "historico": [
   {
@@ -10095,6 +10096,17 @@
    "palavras": 6796,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/032-judged-according-to-truth-a-sermon-on-romans-2-1.md",
+   "commit": "64495c14"
+  },
+  {
+   "id": "sz2OEiIVXTU",
+   "tag": "#LJRE033",
+   "titulo": "The Longsuffering of God - A Sermon on Romans 2:2-3",
+   "fim": "2026-11-10 10:46:24",
+   "segundos": 12.7,
+   "palavras": 7497,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/033-the-longsuffering-of-god-a-sermon-on-romans-2-2-3.md",
    "commit": ""
   }
  ],
@@ -10417,13 +10429,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "5jEtzrMR_ac",
-  "tag": "#LJRE032",
-  "titulo": "Judged According to Truth - A Sermon on Romans 2:1",
+  "msg_id": "sz2OEiIVXTU",
+  "tag": "#LJRE033",
+  "titulo": "The Longsuffering of God - A Sermon on Romans 2:2-3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.0,
-  "inicio": "2026-11-10 10:45:49",
+  "size_mb": 88.6,
+  "inicio": "2026-11-10 10:46:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
