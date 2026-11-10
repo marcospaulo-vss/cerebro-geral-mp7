@@ -65,7 +65,7 @@ atualizado: 2026-11-10
 | 54 | [A Terra Torna-se Seca (Gn 8.1-3) - Matthew Henry (1662 - 1714)](054-a-terra-torna-se-seca-gn-8-1-3-matthew-henry-1662-1714.md) | 09:34 | 1.086 | Whisper local (large-v3-turbo) |
 | 55 | [A Terra Torna-se Seca (Gn 8.4.5) - Matthew Henry (1662 - 1714)](055-a-terra-torna-se-seca-gn-8-4-5-matthew-henry-1662-1714.md) | 03:54 | 342 | Whisper local (large-v3-turbo) |
 | 56 | [A Terra Torna-se Seca (Gn 8.6-12) - Matthew Henry (1662 - 1714)](056-a-terra-torna-se-seca-gn-8-6-12-matthew-henry-1662-1714.md) | 07:54 | 874 | Whisper local (large-v3-turbo) |
-| 57 | A Terra Torna-se Seca (Gn 8.13,14) - Matthew Henry (1662 - 1714) | 04:19 | na fila | |
+| 57 | [A Terra Torna-se Seca (Gn 8.13.14) - Matthew Henry (1662 - 1714)](057-a-terra-torna-se-seca-gn-8-13-14-matthew-henry-1662-1714.md) | 04:19 | 435 | Whisper local (large-v3-turbo) |
 | 58 | O Sacrifício de Noé (Gn 8.20-22) - Matthew Henry (1662 - 1714) | 13:35 | na fila | |
 | 59 | A Terra Torna-se Seca (Gn 8.15-19) - Matthew Henry (1662 - 1714) | 06:29 | na fila | |
 | 60 | A Bênção de Noé e seus Filhos (Gn 9.1-7) - Matthew Henry (1662 - 1714) | 18:59 | na fila | |

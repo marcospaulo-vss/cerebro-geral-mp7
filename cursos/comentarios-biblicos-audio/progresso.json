@@ -1471,7 +1471,8 @@
   "5_MvTJyhn7E",
   "vwb2Nw4VI9g",
   "QdzJMHrL9m8",
-  "z96RI-68GYQ"
+  "z96RI-68GYQ",
+  "553-w09znZU"
  ],
  "historico": [
   {
@@ -17631,11 +17632,21 @@
    "palavras": 874,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/056-a-terra-torna-se-seca-gn-8-6-12-matthew-henry-1662-1714.md",
+   "commit": "6852075a"
+  },
+  {
+   "id": "553-w09znZU",
+   "tag": "#MHGN057",
+   "titulo": "A Terra Torna-se Seca (Gn 8.13,14) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:37:28",
+   "segundos": 43.5,
+   "palavras": 435,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/057-a-terra-torna-se-seca-gn-8-13-14-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "553-w09znZU": true,
   "w0Ps-i2tc_c": true,
   "IC3Vt8oCSks": true,
   "MtGQpZcvni4": true,
@@ -17947,13 +17958,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "z96RI-68GYQ",
-  "tag": "#MHGN056",
-  "titulo": "A Terra Torna-se Seca (Gn 8.6-12) - Matthew Henry (1662 - 1714)",
+  "msg_id": "553-w09znZU",
+  "tag": "#MHGN057",
+  "titulo": "A Terra Torna-se Seca (Gn 8.13,14) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 14.4,
-  "inicio": "2026-11-10 15:34:58",
+  "size_mb": 7.9,
+  "inicio": "2026-11-10 15:36:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17961,6 +17972,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 9281,
- "whisper_proc_s": 2023
+ "whisper_audio_s": 9540,
+ "whisper_proc_s": 2062
 }
