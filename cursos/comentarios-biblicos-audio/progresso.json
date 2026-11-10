@@ -1394,7 +1394,8 @@
   "j0X_FWbynfk",
   "ObYXf6_MGLw",
   "HHndBHggZv0",
-  "hgVYXxNqOuI"
+  "hgVYXxNqOuI",
+  "64CDU1Tsl8w"
  ],
  "historico": [
   {
@@ -16707,6 +16708,17 @@
    "palavras": 7221,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/224-marching-orders-a-sermon-on-ephesians-6-14.md",
+   "commit": "e225bc39"
+  },
+  {
+   "id": "64CDU1Tsl8w",
+   "tag": "#LJEE225",
+   "titulo": "Stand Fast - A Sermon on Ephesians 6:15",
+   "fim": "2026-11-10 14:30:42",
+   "segundos": 8.9,
+   "palavras": 7320,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/225-stand-fast-a-sermon-on-ephesians-6-15.md",
    "commit": ""
   }
  ],
@@ -17036,13 +17048,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hgVYXxNqOuI",
-  "tag": "#LJEE224",
-  "titulo": "Marching Orders - A Sermon on Ephesians 6:14",
+  "msg_id": "64CDU1Tsl8w",
+  "tag": "#LJEE225",
+  "titulo": "Stand Fast - A Sermon on Ephesians 6:15",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.7,
-  "inicio": "2026-11-10 14:30:14",
+  "size_mb": 100.0,
+  "inicio": "2026-11-10 14:30:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
