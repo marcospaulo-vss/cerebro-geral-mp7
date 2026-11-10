@@ -29,7 +29,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Lloyd-Jones · Romans (sermões originais)](en/lloyd-jones-romans-en/INDICE.md) | en | MLJ Trust | 361 / 366 | 304.0 | 2.675.548 |
 | [Lloyd-Jones · Ephesians (sermões originais)](en/lloyd-jones-ephesians-en/INDICE.md) | en | MLJ Trust | 229 / 231 | 180.2 | 1.574.782 |
 | [Lloyd-Jones · Preaching and Preachers (palestras originais)](en/lloyd-jones-preaching-en/INDICE.md) | en | MLJ Trust | 18 / 18 | 16.6 | 151.105 |
-| Matthew Henry · Concise Commentary | en | God's Pillars | 0 / 3 | 13.6 | 0 |
+| [Matthew Henry · Concise Commentary](en/matthew-henry-concise-en/INDICE.md) | en | God's Pillars | 1 / 3 | 13.6 | 38.689 |
 | Matthew Henry · Acts e Matthew (LibriVox) | en | LibriVox Audiobooks | 0 / 8 | 52.1 | 0 |
 | Calvino · Romanos. Gálatas. Efésios. Filipenses. Colossenses (LibriVox) | en | LibriVox Audiobooks | 0 / 7 | 35.1 | 0 |
 | Lutero · Gálatas e Gênesis (LibriVox) | en | LibriVox Audiobooks | 0 / 4 | 29.3 | 0 |

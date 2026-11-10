@@ -1419,7 +1419,8 @@
   "DR57OSltb_k",
   "6sbDMpnoDUc",
   "yxtiuYi1t98",
-  "QvtCKeNDat8"
+  "QvtCKeNDat8",
+  "Wp_MC-cAkoM"
  ],
  "historico": [
   {
@@ -17007,6 +17008,17 @@
    "palavras": 9326,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/018-questions-answers-2-with-students-at-westminster-theological-seminary.md",
+   "commit": "2c95a90e"
+  },
+  {
+   "id": "Wp_MC-cAkoM",
+   "tag": "#MHCE001",
+   "titulo": "Matthew Henry’s Concise Commentary on the Whole Bible | Christian Audiobook",
+   "fim": "2026-11-10 14:39:06",
+   "segundos": 9.5,
+   "palavras": 38689,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/001-matthew-henrys-concise-commentary-on-the-whole-bible-christian-audiobo.md",
    "commit": ""
   }
  ],
@@ -17336,13 +17348,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "QvtCKeNDat8",
-  "tag": "#LJPE018",
-  "titulo": "Questions & Answers (2) - with Students at Westminster Theological Seminary",
-  "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
-  "submodulo": "MLJ Trust",
-  "size_mb": 110.9,
-  "inicio": "2026-11-10 14:38:37",
+  "msg_id": "Wp_MC-cAkoM",
+  "tag": "#MHCE001",
+  "titulo": "Matthew Henry’s Concise Commentary on the Whole Bible | Christian Audiobook",
+  "modulo": "Matthew Henry · Concise Commentary",
+  "submodulo": "God's Pillars",
+  "size_mb": 477.6,
+  "inicio": "2026-11-10 14:38:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
