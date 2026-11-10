@@ -939,7 +939,8 @@
   "A5YzqXaLU3E",
   "rwbBKYBrCfg",
   "LmcHBSFuCHQ",
-  "bV5iKAOsbQE"
+  "bV5iKAOsbQE",
+  "z3vj1_ymC4s"
  ],
  "historico": [
   {
@@ -11247,6 +11248,17 @@
    "palavras": 6393,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/129-real-christianity-the-test-a-sermon-on-romans-8-5-8.md",
+   "commit": "80bb4ae8"
+  },
+  {
+   "id": "z3vj1_ymC4s",
+   "tag": "#LJRE130",
+   "titulo": "At Peace with God - A Sermon on Romans 8:5-8",
+   "fim": "2026-11-10 11:35:06",
+   "segundos": 11.3,
+   "palavras": 7055,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/130-at-peace-with-god-a-sermon-on-romans-8-5-8.md",
    "commit": ""
   }
  ],
@@ -11570,13 +11582,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "bV5iKAOsbQE",
-  "tag": "#LJRE129",
-  "titulo": "Real Christianity? - The Test - A Sermon on Romans 8:5-8",
+  "msg_id": "z3vj1_ymC4s",
+  "tag": "#LJRE130",
+  "titulo": "At Peace with God - A Sermon on Romans 8:5-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.4,
-  "inicio": "2026-11-10 11:34:32",
+  "size_mb": 85.1,
+  "inicio": "2026-11-10 11:34:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
