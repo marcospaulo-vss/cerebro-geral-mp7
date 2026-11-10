@@ -888,7 +888,8 @@
   "swCOcpTF1l4",
   "fMqb9Ac7yxo",
   "lU4vfNkMhO4",
-  "FYAWAGTdb70"
+  "FYAWAGTdb70",
+  "JTqMKDVuStU"
  ],
  "historico": [
   {
@@ -10635,6 +10636,17 @@
    "palavras": 7311,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/077-glorying-in-god-a-sermon-on-romans-5-10-11.md",
+   "commit": "37fb846a"
+  },
+  {
+   "id": "JTqMKDVuStU",
+   "tag": "#LJRE078",
+   "titulo": "The Mechanics of Interpretation - A Sermon on Romans 5:12",
+   "fim": "2026-11-10 11:06:37",
+   "segundos": 11.3,
+   "palavras": 6659,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/078-the-mechanics-of-interpretation-a-sermon-on-romans-5-12.md",
    "commit": ""
   }
  ],
@@ -10957,13 +10969,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FYAWAGTdb70",
-  "tag": "#LJRE077",
-  "titulo": "Glorying in God - A Sermon on Romans 5:10-11",
+  "msg_id": "JTqMKDVuStU",
+  "tag": "#LJRE078",
+  "titulo": "The Mechanics of Interpretation - A Sermon on Romans 5:12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.9,
-  "inicio": "2026-11-10 11:06:06",
+  "size_mb": 86.4,
+  "inicio": "2026-11-10 11:06:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
