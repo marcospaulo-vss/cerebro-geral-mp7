@@ -56,7 +56,7 @@ atualizado: 2026-11-10
 | 45 | [A Depravação do Mundo (Gn 6.11.12) - Matthew Henry (1662 - 1714)](045-a-depravacao-do-mundo-gn-6-11-12-matthew-henry-1662-1714.md) | 05:16 | 518 | Whisper local (large-v3-turbo) |
 | 46 | [A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714)](046-a-previsao-do-diluvio-gn-6-13-21-matthew-henry-1662-1714.md) | 18:31 | 2.297 | Whisper local (large-v3-turbo) |
 | 47 | [A Previsão do Dilúvio (Gn 6.22) - Matthew Henry (1662 - 1714)](047-a-previsao-do-diluvio-gn-6-22-matthew-henry-1662-1714.md) | 06:19 | 635 | Whisper local (large-v3-turbo) |
-| 48 | Noé é Convidado a Entrar na Arca (Gn 7.1-4) - Matthew Henry (1662 - 1714) | 12:29 | na fila | |
+| 48 | [Noé é Convidado a Entrar na Arca (Gn 7.1-4) - Matthew Henry (1662 - 1714)](048-noe-e-convidado-a-entrar-na-arca-gn-7-1-4-matthew-henry-1662-1714.md) | 12:29 | 1.547 | Whisper local (large-v3-turbo) |
 | 49 | O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714) | 05:02 | na fila | |
 | 50 | O Dilúvio (Gn 7.11,12) - Matthew Henry (1662 - 1714) | 10:49 | na fila | |
 | 51 | O Dilúvio (Gn 7.13-16) - Matthew Henry (1662 - 1714) | 09:10 | na fila | |
