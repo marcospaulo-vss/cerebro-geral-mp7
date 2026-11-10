@@ -1392,7 +1392,8 @@
   "SxnuWOoyS3s",
   "fWrmkHZsO6g",
   "j0X_FWbynfk",
-  "ObYXf6_MGLw"
+  "ObYXf6_MGLw",
+  "HHndBHggZv0"
  ],
  "historico": [
   {
@@ -16683,6 +16684,17 @@
    "palavras": 6525,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/222-looking-unto-jesus-a-sermon-on-ephesians-6-14.md",
+   "commit": "d6866d8a"
+  },
+  {
+   "id": "HHndBHggZv0",
+   "tag": "#LJEE223",
+   "titulo": "Slaves of Christ - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:30:03",
+   "segundos": 9.1,
+   "palavras": 6651,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/223-slaves-of-christ-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -17012,13 +17024,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ObYXf6_MGLw",
-  "tag": "#LJEE222",
-  "titulo": "Looking Unto Jesus - A Sermon on Ephesians 6:14",
+  "msg_id": "HHndBHggZv0",
+  "tag": "#LJEE223",
+  "titulo": "Slaves of Christ - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.7,
-  "inicio": "2026-11-10 14:29:34",
+  "size_mb": 80.8,
+  "inicio": "2026-11-10 14:29:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

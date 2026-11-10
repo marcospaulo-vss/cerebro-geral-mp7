@@ -231,7 +231,7 @@ atualizado: 2026-11-10
 | 220 | [Citizens of Heaven - A Sermon on Ephesians 6:14](220-citizens-of-heaven-a-sermon-on-ephesians-6-14.md) | 43:47 | 6.196 | Legenda automática do YouTube (en-orig) |
 | 221 | [Resisting the Devil - A Sermon on Ephesians 6:14](221-resisting-the-devil-a-sermon-on-ephesians-6-14.md) | 44:03 | 6.872 | Legenda automática do YouTube (en-orig) |
 | 222 | [Looking Unto Jesus - A Sermon on Ephesians 6:14](222-looking-unto-jesus-a-sermon-on-ephesians-6-14.md) | 47:21 | 6.525 | Legenda automática do YouTube (en-orig) |
-| 223 | Slaves of Christ - A Sermon on Ephesians 6:14 | 44:09 | na fila | |
+| 223 | [Slaves of Christ - A Sermon on Ephesians 6:14](223-slaves-of-christ-a-sermon-on-ephesians-6-14.md) | 44:09 | 6.651 | Legenda automática do YouTube (en-orig) |
 | 224 | Marching Orders - A Sermon on Ephesians 6:14 | 52:15 | na fila | |
 | 225 | Stand Fast - A Sermon on Ephesians 6:15 | 54:37 | na fila | |
 | 226 | Mobility - A Sermon on Ephesians 6:15 | 49:47 | na fila | |
