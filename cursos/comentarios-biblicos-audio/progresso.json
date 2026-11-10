@@ -1084,7 +1084,8 @@
   "NG3OTMHm0mI",
   "BeA3X8h28hY",
   "-cBGiikfnMo",
-  "maYWFxwayB0"
+  "maYWFxwayB0",
+  "J78Z9cdQJNU"
  ],
  "historico": [
   {
@@ -12987,6 +12988,17 @@
    "palavras": 7594,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/274-god-s-goodness-and-severity-a-sermon-on-romans-11-18-22.md",
+   "commit": "15799152"
+  },
+  {
+   "id": "J78Z9cdQJNU",
+   "tag": "#LJRE275",
+   "titulo": "Final Perseverance - A Sermon on Romans 11:16-22",
+   "fim": "2026-11-10 12:32:10",
+   "segundos": 9.4,
+   "palavras": 7768,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/275-final-perseverance-a-sermon-on-romans-11-16-22.md",
    "commit": ""
   }
  ],
@@ -13310,13 +13322,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "maYWFxwayB0",
-  "tag": "#LJRE274",
-  "titulo": "God's Goodness and Severity - A Sermon on Romans 11:18-22",
+  "msg_id": "J78Z9cdQJNU",
+  "tag": "#LJRE275",
+  "titulo": "Final Perseverance - A Sermon on Romans 11:16-22",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.8,
-  "inicio": "2026-11-10 12:31:40",
+  "size_mb": 94.6,
+  "inicio": "2026-11-10 12:32:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
