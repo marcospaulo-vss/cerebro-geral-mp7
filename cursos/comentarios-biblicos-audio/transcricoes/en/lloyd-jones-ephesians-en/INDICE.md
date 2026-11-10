@@ -38,7 +38,7 @@ atualizado: 2026-11-10
 | 27 | [The Father of Glory - Ephesians 1:17](027-the-father-of-glory-ephesians-1-17.md) | 42:47 | 6.309 | Legenda automática do YouTube (en-orig) |
 | 28 | [The Christian's Knowledge of God - Ephesians 1:17](028-the-christian-s-knowledge-of-god-ephesians-1-17.md) | 45:57 | 6.543 | Legenda automática do YouTube (en-orig) |
 | 29 | [The Hope of His Calling - Ephesians 1:18](029-the-hope-of-his-calling-ephesians-1-18.md) | 49:45 | 7.061 | Legenda automática do YouTube (en-orig) |
-| 30 | Riches of His Inheritance - Ephesians 1:18 | 46:49 | na fila | |
+| 30 | [Riches of His Inheritance - Ephesians 1:18](030-riches-of-his-inheritance-ephesians-1-18.md) | 46:49 | 6.901 | Legenda automática do YouTube (en-orig) |
 | 31 | The Greatness of His Power - Ephesians 1:19-20 | 44:51 | na fila | |
 | 32 | Power to us-ward Who Believe - Ephesians 1:19-23 | 44:05 | na fila | |
 | 33 | His Power from Beginning to End - Ephesians 1:19 | 42:51 | na fila | |

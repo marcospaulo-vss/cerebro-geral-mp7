@@ -1201,7 +1201,8 @@
   "lX166fKp_Js",
   "Q3uxwL971_c",
   "Fha7JGhJb4U",
-  "FdxPV9tIwZI"
+  "FdxPV9tIwZI",
+  "dKvc6r_-yKo"
  ],
  "historico": [
   {
@@ -14391,6 +14392,17 @@
    "palavras": 7061,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/029-the-hope-of-his-calling-ephesians-1-18.md",
+   "commit": "9a0888bf"
+  },
+  {
+   "id": "dKvc6r_-yKo",
+   "tag": "#LJEE030",
+   "titulo": "Riches of His Inheritance - Ephesians 1:18",
+   "fim": "2026-11-10 13:18:25",
+   "segundos": 10.5,
+   "palavras": 6901,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/030-riches-of-his-inheritance-ephesians-1-18.md",
    "commit": ""
   }
  ],
@@ -14718,13 +14730,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FdxPV9tIwZI",
-  "tag": "#LJEE029",
-  "titulo": "The Hope of His Calling - Ephesians 1:18",
+  "msg_id": "dKvc6r_-yKo",
+  "tag": "#LJEE030",
+  "titulo": "Riches of His Inheritance - Ephesians 1:18",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.1,
-  "inicio": "2026-11-10 13:17:54",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 13:18:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
