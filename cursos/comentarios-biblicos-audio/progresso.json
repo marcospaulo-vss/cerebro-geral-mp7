@@ -1256,7 +1256,8 @@
   "Imq_QiVE9LQ",
   "UWeq42YIk4s",
   "TTOC2VnMxZk",
-  "_mDRDOUdWow"
+  "_mDRDOUdWow",
+  "msUfyXFlbxk"
  ],
  "historico": [
   {
@@ -15051,6 +15052,17 @@
    "palavras": 6909,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/085-the-heart-prepared-a-sermon-on-ephesians-3-17.md",
+   "commit": "42ed1963"
+  },
+  {
+   "id": "msUfyXFlbxk",
+   "tag": "#LJEE086",
+   "titulo": "Rooted in Love - A Sermon on Ephesians 3:17",
+   "fim": "2026-11-10 13:37:39",
+   "segundos": 4.2,
+   "palavras": 6262,
+   "origem": "Legenda manual do YouTube (en)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/086-rooted-in-love-a-sermon-on-ephesians-3-17.md",
    "commit": ""
   }
  ],
@@ -15379,13 +15391,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_mDRDOUdWow",
-  "tag": "#LJEE085",
-  "titulo": "The Heart Prepared - A Sermon on Ephesians 3:17",
+  "msg_id": "msUfyXFlbxk",
+  "tag": "#LJEE086",
+  "titulo": "Rooted in Love - A Sermon on Ephesians 3:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.8,
-  "inicio": "2026-11-10 13:37:16",
+  "size_mb": 81.5,
+  "inicio": "2026-11-10 13:37:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

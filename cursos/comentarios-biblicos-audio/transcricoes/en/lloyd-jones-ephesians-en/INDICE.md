@@ -94,7 +94,7 @@ atualizado: 2026-11-10
 | 83 | [Christ in the Heart - A Sermon on Ephesians 3:17](083-christ-in-the-heart-a-sermon-on-ephesians-3-17.md) | 44:55 | 6.622 | Legenda automática do YouTube (en-orig) |
 | 84 | [The Indwelling Christ - A Sermon on Ephesians 3:17](084-the-indwelling-christ-a-sermon-on-ephesians-3-17.md) | 42:57 | 6.368 | Legenda automática do YouTube (en-orig) |
 | 85 | [The Heart Prepared - A Sermon on Ephesians 3:17](085-the-heart-prepared-a-sermon-on-ephesians-3-17.md) | 46:51 | 6.909 | Legenda automática do YouTube (en-orig) |
-| 86 | Rooted in Love - A Sermon on Ephesians 3:17 | 44:29 | na fila | |
+| 86 | [Rooted in Love - A Sermon on Ephesians 3:17](086-rooted-in-love-a-sermon-on-ephesians-3-17.md) | 44:29 | 6.262 | Legenda manual do YouTube (en) |
 | 87 | Grounded in Love - A Sermon on Ephesians 3:17 | 44:21 | na fila | |
 | 88 | Able to Comprehend - A Sermon on Ephesians 3:18-19 | 47:05 | na fila | |
 | 89 | Breadth, Length, Depth, Height - A Sermon on Ephesians 3:18-19 | 46:17 | na fila | |
