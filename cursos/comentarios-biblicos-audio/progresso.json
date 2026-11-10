@@ -1353,7 +1353,8 @@
   "58w9348TOwE",
   "GilGWKnlNNM",
   "-8jV7344nhc",
-  "dWY_Y9wq21U"
+  "dWY_Y9wq21U",
+  "GhWAyz18Qy4"
  ],
  "historico": [
   {
@@ -16215,6 +16216,17 @@
    "palavras": 7002,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/183-knowledge-puffs-up-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "319d4e14"
+  },
+  {
+   "id": "GhWAyz18Qy4",
+   "tag": "#LJEE184",
+   "titulo": "God in the Flesh - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:11:40",
+   "segundos": 8.5,
+   "palavras": 7283,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/184-god-in-the-flesh-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16544,13 +16556,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dWY_Y9wq21U",
-  "tag": "#LJEE183",
-  "titulo": "Knowledge Puffs Up - A Sermon on Ephesians 6:10-13",
+  "msg_id": "GhWAyz18Qy4",
+  "tag": "#LJEE184",
+  "titulo": "God in the Flesh - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.3,
-  "inicio": "2026-11-10 14:11:11",
+  "size_mb": 87.6,
+  "inicio": "2026-11-10 14:11:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -192,7 +192,7 @@ atualizado: 2026-11-10
 | 181 | [Watchfulness - A Sermon on Ephesians 6:10-13](181-watchfulness-a-sermon-on-ephesians-6-10-13.md) | 47:03 | 7.242 | Legenda automática do YouTube (en-orig) |
 | 182 | [Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13](182-philosophy-and-vain-deceit-a-sermon-on-ephesians-6-10-13.md) | 47:07 | 7.411 | Legenda automática do YouTube (en-orig) |
 | 183 | [Knowledge Puffs Up - A Sermon on Ephesians 6:10-13](183-knowledge-puffs-up-a-sermon-on-ephesians-6-10-13.md) | 44:23 | 7.002 | Legenda automática do YouTube (en-orig) |
-| 184 | God in the Flesh - A Sermon on Ephesians 6:10-13 | 47:49 | na fila | |
+| 184 | [God in the Flesh - A Sermon on Ephesians 6:10-13](184-god-in-the-flesh-a-sermon-on-ephesians-6-10-13.md) | 47:49 | 7.283 | Legenda automática do YouTube (en-orig) |
 | 185 | Faith and Experience - A Sermon on Ephesians 6:10-13 | 50:17 | na fila | |
 | 186 | Physical, Psychological, Spiritual - A Sermon on Ephesians 6:10-13 | 53:11 | na fila | |
 | 187 | True and False Assurance - A Sermon on Ephesians 6:10-13 | 46:27 | na fila | |
