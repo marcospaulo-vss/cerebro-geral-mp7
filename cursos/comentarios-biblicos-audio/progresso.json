@@ -1050,7 +1050,8 @@
   "nSeI44ylU0E",
   "N1qfu1J9e3Y",
   "DEJ4j0Q3-QM",
-  "tJY4actojzs"
+  "tJY4actojzs",
+  "habygQQe3H8"
  ],
  "historico": [
   {
@@ -12579,6 +12580,17 @@
    "palavras": 7468,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/240-confessing-the-lord-jesus-christ-a-sermon-on-romans-10-9-10.md",
+   "commit": "c2435ccc"
+  },
+  {
+   "id": "habygQQe3H8",
+   "tag": "#LJRE241",
+   "titulo": "This Great Salvation - A Sermon on Romans 10:11-13",
+   "fim": "2026-11-10 12:20:17",
+   "segundos": 9.6,
+   "palavras": 6112,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/241-this-great-salvation-a-sermon-on-romans-10-11-13.md",
    "commit": ""
   }
  ],
@@ -12902,13 +12914,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "tJY4actojzs",
-  "tag": "#LJRE240",
-  "titulo": "Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10",
+  "msg_id": "habygQQe3H8",
+  "tag": "#LJRE241",
+  "titulo": "This Great Salvation - A Sermon on Romans 10:11-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.7,
-  "inicio": "2026-11-10 12:19:47",
+  "size_mb": 77.4,
+  "inicio": "2026-11-10 12:20:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

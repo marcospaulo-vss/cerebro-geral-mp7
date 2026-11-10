@@ -249,7 +249,7 @@ atualizado: 2026-11-10
 | 238 | [Assurance of Salvation - A Sermon on Romans 10:9-10](238-assurance-of-salvation-a-sermon-on-romans-10-9-10.md) | 48:41 | 6.934 | Legenda automática do YouTube (en-orig) |
 | 239 | [A Right Confession - A Sermon on Romans 10:9-10](239-a-right-confession-a-sermon-on-romans-10-9-10.md) | 45:35 | 6.869 | Legenda automática do YouTube (en-orig) |
 | 240 | [Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10](240-confessing-the-lord-jesus-christ-a-sermon-on-romans-10-9-10.md) | 48:25 | 7.468 | Legenda automática do YouTube (en-orig) |
-| 241 | This Great Salvation - A Sermon on Romans 10:11-13 | 42:15 | na fila | |
+| 241 | [This Great Salvation - A Sermon on Romans 10:11-13](241-this-great-salvation-a-sermon-on-romans-10-11-13.md) | 42:15 | 6.112 | Legenda automática do YouTube (en-orig) |
 | 242 | God of Jew and Gentile - A Sermon on Romans 10:11-13 | 48:29 | na fila | |
 | 243 | The Riches of His Grace - A Sermon on Romans 10:11-13 | 50:25 | na fila | |
 | 244 | Jew and Gentile, No Difference - A Sermon on Romans 10:11-13 | 57:05 | na fila | |
