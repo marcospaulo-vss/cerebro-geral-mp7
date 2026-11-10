@@ -1315,7 +1315,8 @@
   "BKMDC9Wx89k",
   "rGxsaNYc4Tg",
   "GbOrwQSuBNA",
-  "bzKa_yDEI78"
+  "bzKa_yDEI78",
+  "_S4q9z74g-8"
  ],
  "historico": [
   {
@@ -15759,6 +15760,17 @@
    "palavras": 7001,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/145-true-melody-a-sermon-on-ephesians-5-19.md",
+   "commit": "d3c58e5c"
+  },
+  {
+   "id": "_S4q9z74g-8",
+   "tag": "#LJEE146",
+   "titulo": "Singing to the Lord - A Sermon on Ephesians 5:19",
+   "fim": "2026-11-10 13:58:36",
+   "segundos": 8.5,
+   "palavras": 7066,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/146-singing-to-the-lord-a-sermon-on-ephesians-5-19.md",
    "commit": ""
   }
  ],
@@ -16088,13 +16100,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "bzKa_yDEI78",
-  "tag": "#LJEE145",
-  "titulo": "True Melody - A Sermon on Ephesians 5:19",
+  "msg_id": "_S4q9z74g-8",
+  "tag": "#LJEE146",
+  "titulo": "Singing to the Lord - A Sermon on Ephesians 5:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.0,
-  "inicio": "2026-11-10 13:58:08",
+  "size_mb": 87.7,
+  "inicio": "2026-11-10 13:58:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
