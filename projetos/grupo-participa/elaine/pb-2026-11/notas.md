@@ -269,3 +269,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 09/11 20h35: print da live (Juliano, tem como evitar o inventário) nos grupos PB e antigos, pela Elaine Antigos.
 - 09/11 20h48: obrigado por hoje (live encerrada) enviado nos grupos PB e antigos, pela Elaine Antigos.
 - 09/11 21h25: todos os envios de grupo cancelados a pedido do Marcos Paulo; fila vazia nas 6 campanhas.
+- 10/11 08h46: **nome dos grupos PB agendado para 11h59** (pedido do Marcos Paulo), conta Elaine 2 (final 3994), todos os grupos VIP e GERAL: "🔴 HOJE DIA 2 ÀS 19H30 | Patrimônio Brasil" (VIP com "VIP" no fim). Antes: "🔴 AO VIVO AGORA | Patrimônio Brasil". Aba GRUPO linha 46 como AGENDADO.
