@@ -992,7 +992,8 @@
   "Ql5QZ4UzWQs",
   "SH9yN2Noi4w",
   "5Py1sGLFkZk",
-  "O6asRRsPE6o"
+  "O6asRRsPE6o",
+  "uciDHX2uBQU"
  ],
  "historico": [
   {
@@ -11883,6 +11884,17 @@
    "palavras": 8174,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/182-warning-passages-a-sermon-on-romans-8-28-30.md",
+   "commit": "3b938ffd"
+  },
+  {
+   "id": "uciDHX2uBQU",
+   "tag": "#LJRE183",
+   "titulo": "The Threefold Purpose - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:53:22",
+   "segundos": 9.2,
+   "palavras": 9588,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/183-the-threefold-purpose-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12206,13 +12218,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "O6asRRsPE6o",
-  "tag": "#LJRE182",
-  "titulo": "Warning Passages - A Sermon on Romans 8:28-30",
+  "msg_id": "uciDHX2uBQU",
+  "tag": "#LJRE183",
+  "titulo": "The Threefold Purpose - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.7,
-  "inicio": "2026-11-10 11:52:52",
+  "size_mb": 114.2,
+  "inicio": "2026-11-10 11:53:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
