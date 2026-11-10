@@ -1052,7 +1052,8 @@
   "DEJ4j0Q3-QM",
   "tJY4actojzs",
   "habygQQe3H8",
-  "Usr8HgHUaDs"
+  "Usr8HgHUaDs",
+  "ZM1y8IwGJs4"
  ],
  "historico": [
   {
@@ -12603,6 +12604,17 @@
    "palavras": 7269,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/242-god-of-jew-and-gentile-a-sermon-on-romans-10-11-13.md",
+   "commit": "093ebffb"
+  },
+  {
+   "id": "ZM1y8IwGJs4",
+   "tag": "#LJRE243",
+   "titulo": "The Riches of His Grace - A Sermon on Romans 10:11-13",
+   "fim": "2026-11-10 12:20:58",
+   "segundos": 9.8,
+   "palavras": 7876,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/243-the-riches-of-his-grace-a-sermon-on-romans-10-11-13.md",
    "commit": ""
   }
  ],
@@ -12926,13 +12938,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Usr8HgHUaDs",
-  "tag": "#LJRE242",
-  "titulo": "God of Jew and Gentile - A Sermon on Romans 10:11-13",
+  "msg_id": "ZM1y8IwGJs4",
+  "tag": "#LJRE243",
+  "titulo": "The Riches of His Grace - A Sermon on Romans 10:11-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.8,
-  "inicio": "2026-11-10 12:20:28",
+  "size_mb": 92.3,
+  "inicio": "2026-11-10 12:20:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
