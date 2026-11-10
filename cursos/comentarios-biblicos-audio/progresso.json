@@ -1345,7 +1345,8 @@
   "l2KVuiD0tT0",
   "RyTN_A7PqSE",
   "7icERydWieY",
-  "i-JhMZd5dy0"
+  "i-JhMZd5dy0",
+  "Pjw7O-6oWzg"
  ],
  "historico": [
   {
@@ -16119,6 +16120,17 @@
    "palavras": 6229,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/175-the-strong-man-disarmed-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "aa2a125a"
+  },
+  {
+   "id": "Pjw7O-6oWzg",
+   "tag": "#LJEE176",
+   "titulo": "The Christian and the Devil - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:09:01",
+   "segundos": 7.9,
+   "palavras": 6870,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/176-the-christian-and-the-devil-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16448,13 +16460,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "i-JhMZd5dy0",
-  "tag": "#LJEE175",
-  "titulo": "The Strong Man Disarmed - A Sermon on Ephesians 6:10-13",
+  "msg_id": "Pjw7O-6oWzg",
+  "tag": "#LJEE176",
+  "titulo": "The Christian and the Devil - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.5,
-  "inicio": "2026-11-10 14:08:32",
+  "size_mb": 83.5,
+  "inicio": "2026-11-10 14:08:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
