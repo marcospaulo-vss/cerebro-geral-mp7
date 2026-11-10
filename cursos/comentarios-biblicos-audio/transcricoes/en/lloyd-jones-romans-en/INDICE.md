@@ -174,7 +174,7 @@ atualizado: 2026-11-10
 | 163 | [Paradise Regained - A Sermon on Romans 8:18-23](163-paradise-regained-a-sermon-on-romans-8-18-23.md) | 54:59 | 8.372 | Legenda automática do YouTube (en-orig) |
 | 164 | [Death and Heaven - A Sermon on Romans 8:18-23](164-death-and-heaven-a-sermon-on-romans-8-18-23.md) | 54:01 | 7.834 | Legenda automática do YouTube (en-orig) |
 | 165 | [The Sphere of Hope - A Sermon on Romans 8:24-25](165-the-sphere-of-hope-a-sermon-on-romans-8-24-25.md) | 51:39 | 7.664 | Legenda automática do YouTube (en-orig) |
-| 166 | Hope in Practice - A Sermon on Romans 8:24-25 | 56:09 | na fila | |
+| 166 | [Hope in Practice - A Sermon on Romans 8:24-25](166-hope-in-practice-a-sermon-on-romans-8-24-25.md) | 56:09 | 8.619 | Legenda automática do YouTube (en-orig) |
 | 167 | A Further Work of the Spirit - A Sermon on Romans 8:26-27 | 48:35 | na fila | |
 | 168 | The Spirit's Help - A Sermon on Romans 8:26-27 | 49:15 | na fila | |
 | 169 | The Mystery of Prayer - A Sermon on Romans 8:26-27 | 55:31 | na fila | |

@@ -975,7 +975,8 @@
   "WOLDn0tyWJ4",
   "BahVlnGJOqM",
   "zXRphxVdkjA",
-  "6COukbX9dN0"
+  "6COukbX9dN0",
+  "C2TiueJR3wo"
  ],
  "historico": [
   {
@@ -11679,6 +11680,17 @@
    "palavras": 7664,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/165-the-sphere-of-hope-a-sermon-on-romans-8-24-25.md",
+   "commit": "9e8d5fb5"
+  },
+  {
+   "id": "C2TiueJR3wo",
+   "tag": "#LJRE166",
+   "titulo": "Hope in Practice - A Sermon on Romans 8:24-25",
+   "fim": "2026-11-10 11:47:25",
+   "segundos": 9.9,
+   "palavras": 8619,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/166-hope-in-practice-a-sermon-on-romans-8-24-25.md",
    "commit": ""
   }
  ],
@@ -12002,13 +12014,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6COukbX9dN0",
-  "tag": "#LJRE165",
-  "titulo": "The Sphere of Hope - A Sermon on Romans 8:24-25",
+  "msg_id": "C2TiueJR3wo",
+  "tag": "#LJRE166",
+  "titulo": "Hope in Practice - A Sermon on Romans 8:24-25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.6,
-  "inicio": "2026-11-10 11:46:55",
+  "size_mb": 102.8,
+  "inicio": "2026-11-10 11:47:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
