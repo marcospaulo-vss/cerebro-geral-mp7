@@ -126,7 +126,7 @@ atualizado: 2026-11-10
 | 115 | [Growing Up - A Sermon on Ephesians 4:14-16](115-growing-up-a-sermon-on-ephesians-4-14-16.md) | 46:29 | 6.661 | Legenda automática do YouTube (en-orig) |
 | 116 | [Activities and Life - A Sermon on Ephesians 4:14-16](116-activities-and-life-a-sermon-on-ephesians-4-14-16.md) | 43:09 | 6.791 | Legenda automática do YouTube (en-orig) |
 | 117 | [Practice Rooted in Doctrine - A Sermon on Ephesians 4:17](117-practice-rooted-in-doctrine-a-sermon-on-ephesians-4-17.md) | 44:03 | 6.441 | Legenda automática do YouTube (en-orig) |
-| 118 | The Emptiness of the Christless Life - A Sermon on Ephesians 4:17-19 | 43:29 | na fila | |
+| 118 | [The Emptiness of the Christless Life - A Sermon on Ephesians 4:17-19](118-the-emptiness-of-the-christless-life-a-sermon-on-ephesians-4-17-19.md) | 43:29 | 5.950 | Legenda automática do YouTube (en-orig) |
 | 119 | Darkness and Light - A Sermon on Ephesians 4:17-19 | 47:57 | na fila | |
 | 120 | Hearing and Learning Christ - A Sermon on Ephesians 4:20-21 | 47:45 | na fila | |
 | 121 | Holiness and Sanctification - A Sermon on Ephesians 4:22-24 | 41:39 | na fila | |

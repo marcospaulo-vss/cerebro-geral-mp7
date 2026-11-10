@@ -1288,7 +1288,8 @@
   "jR2DLAAYSPg",
   "BXswdCXbb-c",
   "kpkENXiFsC0",
-  "P14P8FHU3cY"
+  "P14P8FHU3cY",
+  "07kGhe3S-aA"
  ],
  "historico": [
   {
@@ -15435,6 +15436,17 @@
    "palavras": 6441,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/117-practice-rooted-in-doctrine-a-sermon-on-ephesians-4-17.md",
+   "commit": "ec4f94c6"
+  },
+  {
+   "id": "07kGhe3S-aA",
+   "tag": "#LJEE118",
+   "titulo": "The Emptiness of the Christless Life - A Sermon on Ephesians 4:17-19",
+   "fim": "2026-11-10 13:48:52",
+   "segundos": 8.9,
+   "palavras": 5950,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/118-the-emptiness-of-the-christless-life-a-sermon-on-ephesians-4-17-19.md",
    "commit": ""
   }
  ],
@@ -15763,13 +15775,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "P14P8FHU3cY",
-  "tag": "#LJEE117",
-  "titulo": "Practice Rooted in Doctrine - A Sermon on Ephesians 4:17",
+  "msg_id": "07kGhe3S-aA",
+  "tag": "#LJEE118",
+  "titulo": "The Emptiness of the Christless Life - A Sermon on Ephesians 4:17-19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.7,
-  "inicio": "2026-11-10 13:48:22",
+  "size_mb": 79.6,
+  "inicio": "2026-11-10 13:48:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
