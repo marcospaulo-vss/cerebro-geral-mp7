@@ -14,7 +14,7 @@ atualizado: 2026-11-10
 | 3 | [A Glória e Cristo (Capítulo 2) - John Owen](003-a-gloria-e-cristo-capitulo-2-john-owen.md) | 18:04 | 2.618 | Legenda automática do YouTube (pt-orig) |
 | 4 | [A Glória de Cristo (Capítulo 3) - John Owen](004-a-gloria-de-cristo-capitulo-3-john-owen.md) | 13:25 | 1.961 | Legenda automática do YouTube (pt-orig) |
 | 5 | [A Glória de Cristo (Capítulo 4) - John Owen](005-a-gloria-de-cristo-capitulo-4-john-owen.md) | 07:44 | 1.124 | Legenda automática do YouTube (pt-orig) |
-| 6 | A Glória de Cristo (Capítulo 5) - John Owen | 05:30 | na fila | |
+| 6 | [A Glória de Cristo (Capítulo 5) - John Owen](006-a-gloria-de-cristo-capitulo-5-john-owen.md) | 05:30 | 835 | Legenda automática do YouTube (pt-orig) |
 | 7 | A Glória de Cristo (Capítulo 6) - John Owen | 04:26 | na fila | |
 | 8 | A Glória de Cristo (Capítulo 7) - John Owen | 04:30 | na fila | |
 | 9 | A Glória de Cristo (Capítulo 8) - John Owen | 04:43 | na fila | |
