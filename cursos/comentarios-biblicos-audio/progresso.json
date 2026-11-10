@@ -873,7 +873,8 @@
   "8j-hrpHY_10",
   "SwxeYwvBIMY",
   "6Yi_a6sdPVs",
-  "iu3LztiH1Cs"
+  "iu3LztiH1Cs",
+  "TsI87Vw5pqE"
  ],
  "historico": [
   {
@@ -10455,6 +10456,17 @@
    "palavras": 7951,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/062-faith-glorifying-god-a-sermon-on-romans-4-18-22.md",
+   "commit": "0a899085"
+  },
+  {
+   "id": "TsI87Vw5pqE",
+   "tag": "#LJRE063",
+   "titulo": "Raised for Our Justification - A Sermon on Romans 4:22-25",
+   "fim": "2026-11-10 11:01:27",
+   "segundos": 8.1,
+   "palavras": 7137,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/063-raised-for-our-justification-a-sermon-on-romans-4-22-25.md",
    "commit": ""
   }
  ],
@@ -10777,13 +10789,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iu3LztiH1Cs",
-  "tag": "#LJRE062",
-  "titulo": "Faith Glorifying God - A Sermon on Romans 4:18-22",
+  "msg_id": "TsI87Vw5pqE",
+  "tag": "#LJRE063",
+  "titulo": "Raised for Our Justification - A Sermon on Romans 4:22-25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.0,
-  "inicio": "2026-11-10 11:00:59",
+  "size_mb": 92.5,
+  "inicio": "2026-11-10 11:01:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
