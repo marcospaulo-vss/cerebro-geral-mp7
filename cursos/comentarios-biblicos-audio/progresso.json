@@ -774,7 +774,8 @@
   "nJNappAKqb8",
   "K-AM8iEj5-s",
   "BDh-4YPybBM",
-  "QILBvUpU3nI"
+  "QILBvUpU3nI",
+  "yLsTZMZqiXg"
  ],
  "historico": [
   {
@@ -9267,6 +9268,17 @@
    "palavras": 1960,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/013-a-gloria-de-cristo-capitulo-13-john-owen.md",
+   "commit": "d0c803ac"
+  },
+  {
+   "id": "yLsTZMZqiXg",
+   "tag": "#JOPT014",
+   "titulo": "A Glória de Cristo (Capítulo 14) - John Owen",
+   "fim": "2026-11-10 10:22:43",
+   "segundos": 8.5,
+   "palavras": 854,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/014-a-gloria-de-cristo-capitulo-14-john-owen.md",
    "commit": ""
   }
  ],
@@ -9589,13 +9601,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "QILBvUpU3nI",
-  "tag": "#JOPT013",
-  "titulo": "A Glória de Cristo (Capítulo 13) - John Owen",
+  "msg_id": "yLsTZMZqiXg",
+  "tag": "#JOPT014",
+  "titulo": "A Glória de Cristo (Capítulo 14) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 24.7,
-  "inicio": "2026-11-10 10:22:15",
+  "size_mb": 11.1,
+  "inicio": "2026-11-10 10:22:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
