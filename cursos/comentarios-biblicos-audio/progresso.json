@@ -893,7 +893,8 @@
   "a9kgJVENIrA",
   "aQ0OCkDn2iQ",
   "nMXQ6uumV0s",
-  "rk90OJw3roE"
+  "rk90OJw3roE",
+  "pkE9ZlTY3mY"
  ],
  "historico": [
   {
@@ -10695,6 +10696,17 @@
    "palavras": 6682,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/082-the-gift-of-righteousness-a-sermon-on-romans-5-16-17.md",
+   "commit": "e5212ace"
+  },
+  {
+   "id": "pkE9ZlTY3mY",
+   "tag": "#LJRE083",
+   "titulo": "The Obedience of Christ - A Sermon on Romans 5:18-19",
+   "fim": "2026-11-10 11:13:28",
+   "segundos": 11.5,
+   "palavras": 6838,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/083-the-obedience-of-christ-a-sermon-on-romans-5-18-19.md",
    "commit": ""
   }
  ],
@@ -11017,13 +11029,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rk90OJw3roE",
-  "tag": "#LJRE082",
-  "titulo": "The Gift of Righteousness - A Sermon on Romans 5:16-17",
+  "msg_id": "pkE9ZlTY3mY",
+  "tag": "#LJRE083",
+  "titulo": "The Obedience of Christ - A Sermon on Romans 5:18-19",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 11:07:48",
+  "size_mb": 91.0,
+  "inicio": "2026-11-10 11:13:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
