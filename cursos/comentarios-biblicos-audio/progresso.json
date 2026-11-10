@@ -1149,7 +1149,8 @@
   "x6ukUJErVg4",
   "sNZO4bKtDjU",
   "rDoOClBwvRk",
-  "th3p61L2XD0"
+  "th3p61L2XD0",
+  "UjbvEnOdmts"
  ],
  "historico": [
   {
@@ -13767,6 +13768,17 @@
    "palavras": 7457,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/341-the-christian-s-future-a-sermon-on-romans-13-11-14.md",
+   "commit": "9fa68297"
+  },
+  {
+   "id": "UjbvEnOdmts",
+   "tag": "#LJRE342",
+   "titulo": "Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14",
+   "fim": "2026-11-10 12:59:56",
+   "segundos": 8.8,
+   "palavras": 7325,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/342-strangers-and-pilgrims-1-a-sermon-on-romans-13-11-14.md",
    "commit": ""
   }
  ],
@@ -14092,13 +14104,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "th3p61L2XD0",
-  "tag": "#LJRE341",
-  "titulo": "The Christian's Future - A Sermon on Romans 13:11-14",
+  "msg_id": "UjbvEnOdmts",
+  "tag": "#LJRE342",
+  "titulo": "Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.3,
-  "inicio": "2026-11-10 12:59:27",
+  "size_mb": 87.1,
+  "inicio": "2026-11-10 12:59:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
