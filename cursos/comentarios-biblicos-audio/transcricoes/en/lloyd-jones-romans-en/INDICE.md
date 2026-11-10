@@ -353,7 +353,7 @@ atualizado: 2026-11-10
 | 342 | [Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14](342-strangers-and-pilgrims-1-a-sermon-on-romans-13-11-14.md) | 47:33 | 7.325 | Legenda automática do YouTube (en-orig) |
 | 343 | [Strangers and Pilgrims (2) - A Sermon on Romans 13:11-14](343-strangers-and-pilgrims-2-a-sermon-on-romans-13-11-14.md) | 47:43 | 7.533 | Legenda automática do YouTube (en-orig) |
 | 344 | [Christ's Return - A Sermon on Romans 13:11-14](344-christ-s-return-a-sermon-on-romans-13-11-14.md) | 46:15 | 7.513 | Legenda automática do YouTube (en-orig) |
-| 345 | The Armour of Light - A Sermon on Romans 13:11-14 | 47:53 | na fila | |
+| 345 | [The Armour of Light - A Sermon on Romans 13:11-14](345-the-armour-of-light-a-sermon-on-romans-13-11-14.md) | 47:53 | 7.381 | Legenda automática do YouTube (en-orig) |
 | 346 | Weak in the Faith (1) - A Sermon on Romans 14:1 | 49:29 | na fila | |
 | 347 | Weak in the Faith (2) - A Sermon on Romans 14:1-4 | 51:23 | na fila | |
 | 348 | Food and Drink - A Sermon on Romans 14:1-4 | 44:35 | na fila | |

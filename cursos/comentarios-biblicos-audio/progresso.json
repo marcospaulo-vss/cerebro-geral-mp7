@@ -1152,7 +1152,8 @@
   "th3p61L2XD0",
   "UjbvEnOdmts",
   "5T2b5QcUq-o",
-  "K3AwnWcvtzQ"
+  "K3AwnWcvtzQ",
+  "4ciKSEmPaH8"
  ],
  "historico": [
   {
@@ -13803,6 +13804,17 @@
    "palavras": 7513,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/344-christ-s-return-a-sermon-on-romans-13-11-14.md",
+   "commit": "b0ff43f9"
+  },
+  {
+   "id": "4ciKSEmPaH8",
+   "tag": "#LJRE345",
+   "titulo": "The Armour of Light - A Sermon on Romans 13:11-14",
+   "fim": "2026-11-10 13:00:57",
+   "segundos": 9.4,
+   "palavras": 7381,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/345-the-armour-of-light-a-sermon-on-romans-13-11-14.md",
    "commit": ""
   }
  ],
@@ -14128,13 +14140,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "K3AwnWcvtzQ",
-  "tag": "#LJRE344",
-  "titulo": "Christ's Return - A Sermon on Romans 13:11-14",
+  "msg_id": "4ciKSEmPaH8",
+  "tag": "#LJRE345",
+  "titulo": "The Armour of Light - A Sermon on Romans 13:11-14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.7,
-  "inicio": "2026-11-10 13:00:26",
+  "size_mb": 87.7,
+  "inicio": "2026-11-10 13:00:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
