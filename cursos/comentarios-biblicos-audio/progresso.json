@@ -1308,7 +1308,8 @@
   "1_Xgy_xStiI",
   "s0IJ7clSg8w",
   "WdcheXBrPFE",
-  "_VnpLh-rLrc"
+  "_VnpLh-rLrc",
+  "MyGBqMnXLCA"
  ],
  "historico": [
   {
@@ -15675,6 +15676,17 @@
    "palavras": 6792,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/138-children-of-light-a-sermon-on-ephesians-5-7-8.md",
+   "commit": "9da40fdb"
+  },
+  {
+   "id": "MyGBqMnXLCA",
+   "tag": "#LJEE139",
+   "titulo": "Unfruitful Works of Darkness - A Sermon on Ephesians 5:8-13",
+   "fim": "2026-11-10 13:56:15",
+   "segundos": 8.4,
+   "palavras": 6692,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/139-unfruitful-works-of-darkness-a-sermon-on-ephesians-5-8-13.md",
    "commit": ""
   }
  ],
@@ -16004,13 +16016,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_VnpLh-rLrc",
-  "tag": "#LJEE138",
-  "titulo": "Children of Light - A Sermon on Ephesians 5:7-8",
+  "msg_id": "MyGBqMnXLCA",
+  "tag": "#LJEE139",
+  "titulo": "Unfruitful Works of Darkness - A Sermon on Ephesians 5:8-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.2,
-  "inicio": "2026-11-10 13:55:44",
+  "size_mb": 84.9,
+  "inicio": "2026-11-10 13:56:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
