@@ -1110,7 +1110,8 @@
   "ry67_DnG9gI",
   "fHSJBOlzyTg",
   "mJGNbJ4lR00",
-  "AmEpqe8VXaE"
+  "AmEpqe8VXaE",
+  "ZeYFiYeDlOc"
  ],
  "historico": [
   {
@@ -13299,6 +13300,17 @@
    "palavras": 7454,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/300-gifts-in-the-church-a-sermon-on-romans-12-3-5.md",
+   "commit": "aa50b0d6"
+  },
+  {
+   "id": "ZeYFiYeDlOc",
+   "tag": "#LJRE301",
+   "titulo": "The Body of Christ - A Sermon on Romans 12:3-5",
+   "fim": "2026-11-10 12:41:03",
+   "segundos": 8.3,
+   "palavras": 7514,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/301-the-body-of-christ-a-sermon-on-romans-12-3-5.md",
    "commit": ""
   }
  ],
@@ -13622,13 +13634,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "AmEpqe8VXaE",
-  "tag": "#LJRE300",
-  "titulo": "Gifts in the Church - A Sermon on Romans 12:3-5",
+  "msg_id": "ZeYFiYeDlOc",
+  "tag": "#LJRE301",
+  "titulo": "The Body of Christ - A Sermon on Romans 12:3-5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.0,
-  "inicio": "2026-11-10 12:40:35",
+  "size_mb": 90.9,
+  "inicio": "2026-11-10 12:40:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
