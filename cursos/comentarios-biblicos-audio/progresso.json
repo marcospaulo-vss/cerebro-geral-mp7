@@ -721,7 +721,8 @@
   "V12hAT5EqGs",
   "9KciUcZ03tA",
   "jkNeofMuLM4",
-  "1G0jrkzswz8"
+  "1G0jrkzswz8",
+  "J6a_Yhq2apQ"
  ],
  "historico": [
   {
@@ -8631,6 +8632,17 @@
    "palavras": 7511,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/010-a-preparacao-do-sermao-capitulo-10-d-martyn-lloyd-jones.md",
+   "commit": "b105cf6b"
+  },
+  {
+   "id": "J6a_Yhq2apQ",
+   "tag": "#LJPP011",
+   "titulo": "A Estrutura do Sermão (Capítulo 11) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:54:48",
+   "segundos": 7.9,
+   "palavras": 7315,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/011-a-estrutura-do-sermao-capitulo-11-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8953,13 +8965,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1G0jrkzswz8",
-  "tag": "#LJPP010",
-  "titulo": "A Preparação do Sermão (Capítulo 10) - D. Martyn Lloyd-Jones",
+  "msg_id": "J6a_Yhq2apQ",
+  "tag": "#LJPP011",
+  "titulo": "A Estrutura do Sermão (Capítulo 11) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 92.9,
-  "inicio": "2026-11-10 09:54:21",
+  "size_mb": 94.9,
+  "inicio": "2026-11-10 09:54:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
