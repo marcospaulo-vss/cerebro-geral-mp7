@@ -1065,7 +1065,8 @@
   "_dcBAOYVL1Q",
   "MNFKFZPja1Q",
   "04qE997y0DI",
-  "ttq3OIk7FEU"
+  "ttq3OIk7FEU",
+  "aQR1XBCpOSY"
  ],
  "historico": [
   {
@@ -12759,6 +12760,17 @@
    "palavras": 6686,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/255-the-gospel-and-the-jews-a-sermon-on-romans-10-18-21.md",
+   "commit": "45751ea9"
+  },
+  {
+   "id": "aQR1XBCpOSY",
+   "tag": "#LJRE256",
+   "titulo": "Tragedy of the Jews - A Sermon on Romans 10:18-21",
+   "fim": "2026-11-10 12:25:33",
+   "segundos": 10.4,
+   "palavras": 8024,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/256-tragedy-of-the-jews-a-sermon-on-romans-10-18-21.md",
    "commit": ""
   }
  ],
@@ -13082,13 +13094,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ttq3OIk7FEU",
-  "tag": "#LJRE255",
-  "titulo": "The Gospel and the Jews - A Sermon on Romans 10:18-21",
+  "msg_id": "aQR1XBCpOSY",
+  "tag": "#LJRE256",
+  "titulo": "Tragedy of the Jews - A Sermon on Romans 10:18-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.7,
-  "inicio": "2026-11-10 12:25:03",
+  "size_mb": 97.7,
+  "inicio": "2026-11-10 12:25:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

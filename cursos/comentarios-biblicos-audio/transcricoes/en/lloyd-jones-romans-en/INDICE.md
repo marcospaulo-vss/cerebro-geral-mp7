@@ -264,7 +264,7 @@ atualizado: 2026-11-10
 | 253 | [Faith and Joy - A Sermon on Romans 10:16-17](253-faith-and-joy-a-sermon-on-romans-10-16-17.md) | 47:59 | 7.571 | Legenda automática do YouTube (en-orig) |
 | 254 | [The Case of the Jews - A Sermon on Romans 10:18-21](254-the-case-of-the-jews-a-sermon-on-romans-10-18-21.md) | 43:47 | 6.674 | Legenda automática do YouTube (en-orig) |
 | 255 | [The Gospel and the Jews - A Sermon on Romans 10:18-21](255-the-gospel-and-the-jews-a-sermon-on-romans-10-18-21.md) | 44:05 | 6.686 | Legenda automática do YouTube (en-orig) |
-| 256 | Tragedy of the Jews - A Sermon on Romans 10:18-21 | 53:23 | na fila | |
+| 256 | [Tragedy of the Jews - A Sermon on Romans 10:18-21](256-tragedy-of-the-jews-a-sermon-on-romans-10-18-21.md) | 53:23 | 8.024 | Legenda automática do YouTube (en-orig) |
 | 257 | Learning the Lessons - A Sermon on Romans 10:18-21 | 50:49 | na fila | |
 | 258 | The Gospel of Peace – A Sermon on Romans 10:15 | 1:00:31 | na fila | |
 | 259 | Introduction - A Sermon on Romans 11:1-36 | 45:29 | na fila | |
