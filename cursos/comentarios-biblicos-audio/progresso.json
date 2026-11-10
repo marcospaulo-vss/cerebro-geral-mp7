@@ -1120,7 +1120,8 @@
   "m-IKwpOyGAM",
   "xrqvFvEJDpc",
   "vDYnaonF6B8",
-  "ZqSGypBYUWU"
+  "ZqSGypBYUWU",
+  "8yD_k-qMlDI"
  ],
  "historico": [
   {
@@ -13419,6 +13420,17 @@
    "palavras": 8121,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/310-worship-ancient-and-modern-a-sermon-on-romans-12-6-8.md",
+   "commit": "58d38c42"
+  },
+  {
+   "id": "8yD_k-qMlDI",
+   "tag": "#LJRE311",
+   "titulo": "Worship, the Old and the New - A Sermon on Romans 12:6-8",
+   "fim": "2026-11-10 12:44:22",
+   "segundos": 7.9,
+   "palavras": 7609,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/311-worship-the-old-and-the-new-a-sermon-on-romans-12-6-8.md",
    "commit": ""
   }
  ],
@@ -13742,13 +13754,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZqSGypBYUWU",
-  "tag": "#LJRE310",
-  "titulo": "Worship, Ancient and Modern - A Sermon on Romans 12:6-8",
+  "msg_id": "8yD_k-qMlDI",
+  "tag": "#LJRE311",
+  "titulo": "Worship, the Old and the New - A Sermon on Romans 12:6-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.2,
-  "inicio": "2026-11-10 12:43:54",
+  "size_mb": 87.9,
+  "inicio": "2026-11-10 12:44:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
