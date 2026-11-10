@@ -1356,7 +1356,8 @@
   "dWY_Y9wq21U",
   "GhWAyz18Qy4",
   "cWp8mOWLC0k",
-  "vcTrVRi7RNs"
+  "vcTrVRi7RNs",
+  "MTIWQLKtRhY"
  ],
  "historico": [
   {
@@ -16251,6 +16252,17 @@
    "palavras": 8443,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/186-physical-psychological-spiritual-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "fe33163a"
+  },
+  {
+   "id": "MTIWQLKtRhY",
+   "tag": "#LJEE187",
+   "titulo": "True and False Assurance - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:12:48",
+   "segundos": 11.4,
+   "palavras": 7279,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/187-true-and-false-assurance-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16580,13 +16592,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vcTrVRi7RNs",
-  "tag": "#LJEE186",
-  "titulo": "Physical, Psychological, Spiritual - A Sermon on Ephesians 6:10-13",
+  "msg_id": "MTIWQLKtRhY",
+  "tag": "#LJEE187",
+  "titulo": "True and False Assurance - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.4,
-  "inicio": "2026-11-10 14:12:12",
+  "size_mb": 85.1,
+  "inicio": "2026-11-10 14:12:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

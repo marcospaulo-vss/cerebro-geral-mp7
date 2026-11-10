@@ -195,7 +195,7 @@ atualizado: 2026-11-10
 | 184 | [God in the Flesh - A Sermon on Ephesians 6:10-13](184-god-in-the-flesh-a-sermon-on-ephesians-6-10-13.md) | 47:49 | 7.283 | Legenda automática do YouTube (en-orig) |
 | 185 | [Faith and Experience - A Sermon on Ephesians 6:10-13](185-faith-and-experience-a-sermon-on-ephesians-6-10-13.md) | 50:17 | 7.597 | Legenda automática do YouTube (en-orig) |
 | 186 | [Physical. Psychological. Spiritual - A Sermon on Ephesians 6:10-13](186-physical-psychological-spiritual-a-sermon-on-ephesians-6-10-13.md) | 53:11 | 8.443 | Legenda automática do YouTube (en-orig) |
-| 187 | True and False Assurance - A Sermon on Ephesians 6:10-13 | 46:27 | na fila | |
+| 187 | [True and False Assurance - A Sermon on Ephesians 6:10-13](187-true-and-false-assurance-a-sermon-on-ephesians-6-10-13.md) | 46:27 | 7.279 | Legenda automática do YouTube (en-orig) |
 | 188 | Attacks on Assurance (1) - A Sermon on Ephesians 6:10-13 | 42:43 | na fila | |
 | 189 | Attacks on Assurance (2) - A Sermon on Ephesians 6:10-13 | 47:37 | na fila | |
 | 190 | Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13 | 46:43 | na fila | |
