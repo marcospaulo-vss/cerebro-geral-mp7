@@ -1333,7 +1333,8 @@
   "hcIRcd8NW2I",
   "APXs0tR-GF4",
   "UGZCSBYTYd8",
-  "NJxAXyd8tHc"
+  "NJxAXyd8tHc",
+  "nE7h3tSmg_E"
  ],
  "historico": [
   {
@@ -15975,6 +15976,17 @@
    "palavras": 7275,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/163-our-master-in-heaven-a-sermon-on-ephesians-6-5-9.md",
+   "commit": "d01e823a"
+  },
+  {
+   "id": "nE7h3tSmg_E",
+   "tag": "#LJEE164",
+   "titulo": "Introduction - A Sermon on Ephesians 6:10",
+   "fim": "2026-11-10 14:04:46",
+   "segundos": 8.3,
+   "palavras": 7312,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/164-introduction-a-sermon-on-ephesians-6-10.md",
    "commit": ""
   }
  ],
@@ -16304,13 +16316,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "NJxAXyd8tHc",
-  "tag": "#LJEE163",
-  "titulo": "Our Master in Heaven - A Sermon on Ephesians 6:5-9",
+  "msg_id": "nE7h3tSmg_E",
+  "tag": "#LJEE164",
+  "titulo": "Introduction - A Sermon on Ephesians 6:10",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.5,
-  "inicio": "2026-11-10 14:04:18",
+  "size_mb": 86.1,
+  "inicio": "2026-11-10 14:04:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
