@@ -1199,7 +1199,8 @@
   "72fEghxsf4c",
   "2ZoMWROAdRk",
   "lX166fKp_Js",
-  "Q3uxwL971_c"
+  "Q3uxwL971_c",
+  "Fha7JGhJb4U"
  ],
  "historico": [
   {
@@ -14367,6 +14368,17 @@
    "palavras": 6309,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/027-the-father-of-glory-ephesians-1-17.md",
+   "commit": "388851f2"
+  },
+  {
+   "id": "Fha7JGhJb4U",
+   "tag": "#LJEE028",
+   "titulo": "The Christian's Knowledge of God - Ephesians 1:17",
+   "fim": "2026-11-10 13:17:43",
+   "segundos": 8.8,
+   "palavras": 6543,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/028-the-christian-s-knowledge-of-god-ephesians-1-17.md",
    "commit": ""
   }
  ],
@@ -14694,13 +14706,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Q3uxwL971_c",
-  "tag": "#LJEE027",
-  "titulo": "The Father of Glory - Ephesians 1:17",
+  "msg_id": "Fha7JGhJb4U",
+  "tag": "#LJEE028",
+  "titulo": "The Christian's Knowledge of God - Ephesians 1:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.3,
-  "inicio": "2026-11-10 13:17:14",
+  "size_mb": 84.1,
+  "inicio": "2026-11-10 13:17:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
