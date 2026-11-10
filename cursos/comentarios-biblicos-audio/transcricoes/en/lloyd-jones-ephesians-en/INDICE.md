@@ -153,7 +153,7 @@ atualizado: 2026-11-10
 | 142 | [Exposed by the Light - A Sermon on Ephesians 5:7-14](142-exposed-by-the-light-a-sermon-on-ephesians-5-7-14.md) | 45:25 | 6.735 | Legenda automática do YouTube (en-orig) |
 | 143 | [From Darkness to Light - A Sermon on Ephesians 5:14](143-from-darkness-to-light-a-sermon-on-ephesians-5-14.md) | 44:47 | 6.771 | Legenda automática do YouTube (en-orig) |
 | 144 | [Worship in the Spirit - A Sermon on Ephesians 5:19](144-worship-in-the-spirit-a-sermon-on-ephesians-5-19.md) | 51:51 | 7.468 | Legenda automática do YouTube (en-orig) |
-| 145 | True Melody - A Sermon on Ephesians 5:19 | 48:03 | na fila | |
+| 145 | [True Melody - A Sermon on Ephesians 5:19](145-true-melody-a-sermon-on-ephesians-5-19.md) | 48:03 | 7.001 | Legenda automática do YouTube (en-orig) |
 | 146 | Singing to the Lord - A Sermon on Ephesians 5:19 | 47:53 | na fila | |
 | 147 | Giving Thanks Always Unto God - A Sermon on Ephesians 5:20 | 47:29 | na fila | |
 | 148 | Submission in the Spirit - A Sermon on Ephesians 5:21 | 49:49 | na fila | |

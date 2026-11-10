@@ -1314,7 +1314,8 @@
   "dC4jkIcQfQA",
   "BKMDC9Wx89k",
   "rGxsaNYc4Tg",
-  "GbOrwQSuBNA"
+  "GbOrwQSuBNA",
+  "bzKa_yDEI78"
  ],
  "historico": [
   {
@@ -15747,6 +15748,17 @@
    "palavras": 7468,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/144-worship-in-the-spirit-a-sermon-on-ephesians-5-19.md",
+   "commit": "e87bf81a"
+  },
+  {
+   "id": "bzKa_yDEI78",
+   "tag": "#LJEE145",
+   "titulo": "True Melody - A Sermon on Ephesians 5:19",
+   "fim": "2026-11-10 13:58:16",
+   "segundos": 8.6,
+   "palavras": 7001,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/145-true-melody-a-sermon-on-ephesians-5-19.md",
    "commit": ""
   }
  ],
@@ -16076,13 +16088,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GbOrwQSuBNA",
-  "tag": "#LJEE144",
-  "titulo": "Worship in the Spirit - A Sermon on Ephesians 5:19",
+  "msg_id": "bzKa_yDEI78",
+  "tag": "#LJEE145",
+  "titulo": "True Melody - A Sermon on Ephesians 5:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.9,
-  "inicio": "2026-11-10 13:57:48",
+  "size_mb": 88.0,
+  "inicio": "2026-11-10 13:58:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
