@@ -1211,7 +1211,8 @@
   "tJksY8GMcCA",
   "KMnBZmquUpk",
   "ZgWPFR8s8Nc",
-  "RyTJbDCUlIQ"
+  "RyTJbDCUlIQ",
+  "Oq8Q479SJ9s"
  ],
  "historico": [
   {
@@ -14511,6 +14512,17 @@
    "palavras": 6998,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/039-life-without-god-ephesians-2-1-3.md",
+   "commit": "840d229a"
+  },
+  {
+   "id": "Oq8Q479SJ9s",
+   "tag": "#LJEE041",
+   "titulo": "'But God ...' (2) - Ephesians 2:4",
+   "fim": "2026-11-10 13:22:07",
+   "segundos": 8.5,
+   "palavras": 6083,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/041-but-god-2-ephesians-2-4.md",
    "commit": ""
   }
  ],
@@ -14832,19 +14844,20 @@
   "_D1mlKujEAE": true,
   "XjiythjYhPo": true,
   "ZkRklXYn_Xw": true,
-  "AeVqdmx8cPE": true
+  "AeVqdmx8cPE": true,
+  "EiJCRuH16xQ": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "RyTJbDCUlIQ",
-  "tag": "#LJEE039",
-  "titulo": "Life Without God - Ephesians 2:1-3",
+  "msg_id": "Oq8Q479SJ9s",
+  "tag": "#LJEE041",
+  "titulo": "'But God ...' (2) - Ephesians 2:4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.1,
-  "inicio": "2026-11-10 13:21:24",
+  "size_mb": 79.9,
+  "inicio": "2026-11-10 13:21:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
