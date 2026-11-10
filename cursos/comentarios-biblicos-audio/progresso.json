@@ -802,7 +802,8 @@
   "pIHw4QCRiVI",
   "pyi3PYHtp7w",
   "lsbajAEPsXg",
-  "iJa5rAjIEtQ"
+  "iJa5rAjIEtQ",
+  "en32jfa-BiI"
  ],
  "historico": [
   {
@@ -9603,6 +9604,17 @@
    "palavras": 617,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/019-biblia-em-audio-thompson-mateus-capitulo-19.md",
+   "commit": "ee20b16d"
+  },
+  {
+   "id": "en32jfa-BiI",
+   "tag": "#BTMT020",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 20",
+   "fim": "2026-11-10 10:32:06",
+   "segundos": 8.7,
+   "palavras": 671,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/020-biblia-em-audio-thompson-mateus-capitulo-20.md",
    "commit": ""
   }
  ],
@@ -9925,13 +9937,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iJa5rAjIEtQ",
-  "tag": "#BTMT019",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 19",
+  "msg_id": "en32jfa-BiI",
+  "tag": "#BTMT020",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 20",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 11.4,
-  "inicio": "2026-11-10 10:31:38",
+  "size_mb": 12.3,
+  "inicio": "2026-11-10 10:31:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -28,7 +28,7 @@ atualizado: 2026-11-10
 | 17 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 17](017-biblia-em-audio-thompson-mateus-capitulo-17.md) | 05:23 | 548 | Legenda automática do YouTube (pt-orig) |
 | 18 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 18](018-biblia-em-audio-thompson-mateus-capitulo-18.md) | 07:01 | 769 | Legenda automática do YouTube (pt-orig) |
 | 19 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 19](019-biblia-em-audio-thompson-mateus-capitulo-19.md) | 06:14 | 617 | Legenda automática do YouTube (pt-orig) |
-| 20 | Bíblia em Áudio - Thompson - Mateus: Capítulo 20 | 06:43 | na fila | |
+| 20 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 20](020-biblia-em-audio-thompson-mateus-capitulo-20.md) | 06:43 | 671 | Legenda automática do YouTube (pt-orig) |
 | 21 | Bíblia em Áudio - Thompson - Mateus: Capítulo 21 | 09:35 | na fila | |
 | 22 | Bíblia em Áudio - Thompson - Mateus: Capítulo 22 | 07:07 | na fila | |
 | 23 | Bíblia em Áudio - Thompson - Mateus: Capítulo 23 | 07:05 | na fila | |
