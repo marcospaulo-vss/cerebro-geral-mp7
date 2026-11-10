@@ -20,7 +20,7 @@ atualizado: 2026-11-10
 | 9 | [Holy and ... before Him in Love - Ephesians 1:4](009-holy-and-before-him-in-love-ephesians-1-4.md) | 50:31 | 7.296 | Legenda automática do YouTube (en-orig) |
 | 10 | [Higher than Adam - Ephesians 1:5-6](010-higher-than-adam-ephesians-1-5-6.md) | 44:09 | 6.167 | Legenda automática do YouTube (en-orig) |
 | 11 | [The Glory of God – A Sermon on Ephesians 1:6](011-the-glory-of-god-a-sermon-on-ephesians-1-6.md) | 43:45 | 6.142 | Legenda automática do YouTube (en-orig) |
-| 12 | In the Beloved - Ephesians 1:6 | 43:25 | na fila | |
+| 12 | [In the Beloved - Ephesians 1:6](012-in-the-beloved-ephesians-1-6.md) | 43:25 | 5.933 | Legenda automática do YouTube (en-orig) |
 | 13 | Redemption - Ephesians 1:7 | 45:33 | na fila | |
 | 14 | Through His Blood - Ephesians 1:7 | 45:29 | na fila | |
 | 15 | The Riches of His Grace (1) - Ephesians 1:7 | 44:27 | na fila | |
