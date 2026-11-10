@@ -847,7 +847,8 @@
   "sz2OEiIVXTU",
   "jnDXyuNvfWs",
   "dWqzTaTbuT4",
-  "qv83moeeIVQ"
+  "qv83moeeIVQ",
+  "EipBW082Vek"
  ],
  "historico": [
   {
@@ -10143,6 +10144,17 @@
    "palavras": 6819,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/036-the-day-of-judgement-a-sermon-on-romans-2-6-10.md",
+   "commit": "c5704610"
+  },
+  {
+   "id": "EipBW082Vek",
+   "tag": "#LJRE037",
+   "titulo": "... To ... Man that Worketh Good - A Sermon on Romans 2:6-10",
+   "fim": "2026-11-10 10:47:47",
+   "segundos": 9.5,
+   "palavras": 5783,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/037-to-man-that-worketh-good-a-sermon-on-romans-2-6-10.md",
    "commit": ""
   }
  ],
@@ -10465,13 +10477,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "qv83moeeIVQ",
-  "tag": "#LJRE036",
-  "titulo": "The Day of Judgement - A Sermon on Romans 2:6-10",
+  "msg_id": "EipBW082Vek",
+  "tag": "#LJRE037",
+  "titulo": "... To ... Man that Worketh Good - A Sermon on Romans 2:6-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.2,
-  "inicio": "2026-11-10 10:47:17",
+  "size_mb": 74.7,
+  "inicio": "2026-11-10 10:47:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
