@@ -845,7 +845,8 @@
   "ztviaGCqd5A",
   "5jEtzrMR_ac",
   "sz2OEiIVXTU",
-  "jnDXyuNvfWs"
+  "jnDXyuNvfWs",
+  "dWqzTaTbuT4"
  ],
  "historico": [
   {
@@ -10119,6 +10120,17 @@
    "palavras": 6927,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/034-repentance-and-god-s-goodness-a-sermon-on-romans-2-2-4.md",
+   "commit": "68d01036"
+  },
+  {
+   "id": "dWqzTaTbuT4",
+   "tag": "#LJRE035",
+   "titulo": "The Heart and Mind of Man - A Sermon on Romans 2:4-5",
+   "fim": "2026-11-10 10:47:05",
+   "segundos": 10.6,
+   "palavras": 7296,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/035-the-heart-and-mind-of-man-a-sermon-on-romans-2-4-5.md",
    "commit": ""
   }
  ],
@@ -10441,13 +10453,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jnDXyuNvfWs",
-  "tag": "#LJRE034",
-  "titulo": "Repentance and God's Goodness - A Sermon on Romans 2:2-4",
+  "msg_id": "dWqzTaTbuT4",
+  "tag": "#LJRE035",
+  "titulo": "The Heart and Mind of Man - A Sermon on Romans 2:4-5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.2,
-  "inicio": "2026-11-10 10:46:35",
+  "size_mb": 89.4,
+  "inicio": "2026-11-10 10:46:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

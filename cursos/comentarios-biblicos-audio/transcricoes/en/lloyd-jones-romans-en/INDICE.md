@@ -43,7 +43,7 @@ atualizado: 2026-11-10
 | 32 | [Judged According to Truth - A Sermon on Romans 2:1](032-judged-according-to-truth-a-sermon-on-romans-2-1.md) | 45:19 | 6.796 | Legenda automática do YouTube (en-orig) |
 | 33 | [The Longsuffering of God - A Sermon on Romans 2:2-3](033-the-longsuffering-of-god-a-sermon-on-romans-2-2-3.md) | 48:23 | 7.497 | Legenda automática do YouTube (en-orig) |
 | 34 | [Repentance and God's Goodness - A Sermon on Romans 2:2-4](034-repentance-and-god-s-goodness-a-sermon-on-romans-2-2-4.md) | 46:31 | 6.927 | Legenda automática do YouTube (en-orig) |
-| 35 | The Heart and Mind of Man - A Sermon on Romans 2:4-5 | 48:49 | na fila | |
+| 35 | [The Heart and Mind of Man - A Sermon on Romans 2:4-5](035-the-heart-and-mind-of-man-a-sermon-on-romans-2-4-5.md) | 48:49 | 7.296 | Legenda automática do YouTube (en-orig) |
 | 36 | The Day of Judgement - A Sermon on Romans 2:6-10 | 47:05 | na fila | |
 | 37 | ... To ... Man that Worketh Good - A Sermon on Romans 2:6-10 | 40:47 | na fila | |
 | 38 | The Judgement Throne of Christ - A Sermon on Romans 2:11-16 | 50:17 | na fila | |
