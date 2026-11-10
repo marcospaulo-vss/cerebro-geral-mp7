@@ -1383,7 +1383,8 @@
   "t_k2Epa8GPo",
   "kSxHN-QHMsk",
   "RiS4uCvB7Do",
-  "3TkAeyzi0Tc"
+  "3TkAeyzi0Tc",
+  "6mbcmugMC8I"
  ],
  "historico": [
   {
@@ -16575,6 +16576,17 @@
    "palavras": 7804,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/213-the-truth-of-god-a-sermon-on-ephesians-6-14.md",
+   "commit": "b4ec2eb3"
+  },
+  {
+   "id": "6mbcmugMC8I",
+   "tag": "#LJEE214",
+   "titulo": "The Faith of the Gospel - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:27:02",
+   "segundos": 8.4,
+   "palavras": 7845,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/214-the-faith-of-the-gospel-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16904,13 +16916,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3TkAeyzi0Tc",
-  "tag": "#LJEE213",
-  "titulo": "The Truth of God - A Sermon on Ephesians 6:14",
+  "msg_id": "6mbcmugMC8I",
+  "tag": "#LJEE214",
+  "titulo": "The Faith of the Gospel - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.1,
-  "inicio": "2026-11-10 14:26:33",
+  "size_mb": 90.4,
+  "inicio": "2026-11-10 14:26:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
