@@ -1329,7 +1329,8 @@
   "_ELuIZcPR9c",
   "GyETEkNy-uk",
   "H6SwscUYPM0",
-  "U4v8J01cKws"
+  "U4v8J01cKws",
+  "hcIRcd8NW2I"
  ],
  "historico": [
   {
@@ -15927,6 +15928,17 @@
    "palavras": 6816,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/159-balanced-discipline-a-sermon-on-ephesians-6-1-4.md",
+   "commit": "0fde23d5"
+  },
+  {
+   "id": "hcIRcd8NW2I",
+   "tag": "#LJEE160",
+   "titulo": "Godly Upbringing - A Sermon on Ephesians 6:1-4",
+   "fim": "2026-11-10 14:03:27",
+   "segundos": 8.7,
+   "palavras": 7006,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/160-godly-upbringing-a-sermon-on-ephesians-6-1-4.md",
    "commit": ""
   }
  ],
@@ -16256,13 +16268,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "U4v8J01cKws",
-  "tag": "#LJEE159",
-  "titulo": "Balanced Discipline - A Sermon on Ephesians 6:1-4",
+  "msg_id": "hcIRcd8NW2I",
+  "tag": "#LJEE160",
+  "titulo": "Godly Upbringing - A Sermon on Ephesians 6:1-4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.0,
-  "inicio": "2026-11-10 14:02:57",
+  "size_mb": 79.9,
+  "inicio": "2026-11-10 14:03:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

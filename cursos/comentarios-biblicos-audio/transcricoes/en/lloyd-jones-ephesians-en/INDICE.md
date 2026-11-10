@@ -168,7 +168,7 @@ atualizado: 2026-11-10
 | 157 | [The Husband's Duties - A Sermon from Ephesians 5:25-33](157-the-husband-s-duties-a-sermon-from-ephesians-5-25-33.md) | 44:27 | 6.979 | Legenda automática do YouTube (en-orig) |
 | 158 | [Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4](158-discipline-and-the-modern-mind-a-sermon-on-ephesians-6-1-4.md) | 44:47 | 6.884 | Legenda automática do YouTube (en-orig) |
 | 159 | [Balanced Discipline - A Sermon on Ephesians 6:1-4](159-balanced-discipline-a-sermon-on-ephesians-6-1-4.md) | 44:47 | 6.816 | Legenda automática do YouTube (en-orig) |
-| 160 | Godly Upbringing - A Sermon on Ephesians 6:1-4 | 43:39 | na fila | |
+| 160 | [Godly Upbringing - A Sermon on Ephesians 6:1-4](160-godly-upbringing-a-sermon-on-ephesians-6-1-4.md) | 43:39 | 7.006 | Legenda automática do YouTube (en-orig) |
 | 161 | Things that are God's - A Sermon on Ephesians 6:5-9 | 48:07 | na fila | |
 | 162 | The Christian's Priorities - A Sermon on Ephesians 6:5-9 | 51:23 | na fila | |
 | 163 | Our Master in Heaven - A Sermon on Ephesians 6:5-9 | 48:21 | na fila | |
