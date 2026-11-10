@@ -1158,7 +1158,8 @@
   "ik5ANCaMwKg",
   "x5gOTvZGyQ0",
   "BGWg73mtzLE",
-  "dWOuOzLYTag"
+  "dWOuOzLYTag",
+  "vBu2WQmGKZ4"
  ],
  "historico": [
   {
@@ -13875,6 +13876,17 @@
    "palavras": 6966,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/350-saved-for-eternity-a-sermon-on-romans-14-1-4.md",
+   "commit": "b776bb28"
+  },
+  {
+   "id": "vBu2WQmGKZ4",
+   "tag": "#LJRE351",
+   "titulo": "Sabbath and Special Days - A Sermon on Romans 14:1-6",
+   "fim": "2026-11-10 13:03:02",
+   "segundos": 10.0,
+   "palavras": 7376,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/351-sabbath-and-special-days-a-sermon-on-romans-14-1-6.md",
    "commit": ""
   }
  ],
@@ -14200,13 +14212,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dWOuOzLYTag",
-  "tag": "#LJRE350",
-  "titulo": "Saved for Eternity - A Sermon on Romans 14:1-4",
+  "msg_id": "vBu2WQmGKZ4",
+  "tag": "#LJRE351",
+  "titulo": "Sabbath and Special Days - A Sermon on Romans 14:1-6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.5,
-  "inicio": "2026-11-10 13:02:31",
+  "size_mb": 86.6,
+  "inicio": "2026-11-10 13:02:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

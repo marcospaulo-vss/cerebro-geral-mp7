@@ -359,7 +359,7 @@ atualizado: 2026-11-10
 | 348 | [Food and Drink - A Sermon on Romans 14:1-4](348-food-and-drink-a-sermon-on-romans-14-1-4.md) | 44:35 | 7.125 | Legenda automática do YouTube (en-orig) |
 | 349 | [God Has Received Him - A Sermon on Romans 14:1-4](349-god-has-received-him-a-sermon-on-romans-14-1-4.md) | 43:41 | 7.075 | Legenda automática do YouTube (en-orig) |
 | 350 | [Saved for Eternity - A Sermon on Romans 14:1-4](350-saved-for-eternity-a-sermon-on-romans-14-1-4.md) | 45:37 | 6.966 | Legenda automática do YouTube (en-orig) |
-| 351 | Sabbath and Special Days - A Sermon on Romans 14:1-6 | 47:19 | na fila | |
+| 351 | [Sabbath and Special Days - A Sermon on Romans 14:1-6](351-sabbath-and-special-days-a-sermon-on-romans-14-1-6.md) | 47:19 | 7.376 | Legenda automática do YouTube (en-orig) |
 | 352 | Live and Die to the Lord - A Sermon on Romans 14:5-9 | 54:09 | na fila | |
 | 353 | Lord of the Dead - A Sermon on Romans 14:6-12 | 53:09 | na fila | |
 | 354 | Jesus Christ, the Judge - A Sermon on Romans 14:10-12 | 49:33 | na fila | |
