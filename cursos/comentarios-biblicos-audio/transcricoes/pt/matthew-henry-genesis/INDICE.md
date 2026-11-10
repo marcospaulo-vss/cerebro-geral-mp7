@@ -112,7 +112,7 @@ atualizado: 2026-11-10
 | 101 | [A Circuncisão de Abraão e Outros Eventos (Gn 17.23-27) - Matthew Henry (1662 - 1714)](101-a-circuncisao-de-abraao-e-outros-eventos-gn-17-23-27-matthew-henry-166.md) | 06:19 | 546 | Whisper local (large-v3-turbo) |
 | 102 | [O Encontro de Abraão com os Anjos (Gn 18.1-8) - Matthew Henry (1662 -  1714)](102-o-encontro-de-abraao-com-os-anjos-gn-18-1-8-matthew-henry-1662-1714.md) | 10:57 | 1.067 | Whisper local (large-v3-turbo) |
 | 103 | [O Encontro de Abraão com os Anjos (Gn 18.9-15) - Matthew Henry (1662 - 1714)](103-o-encontro-de-abraao-com-os-anjos-gn-18-9-15-matthew-henry-1662-1714.md) | 15:27 | 1.536 | Whisper local (large-v3-turbo) |
-| 104 | A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714) | 14:16 | na fila | |
+| 104 | [A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714)](104-a-conversa-de-abraao-com-deus-gn-18-16-22-matthew-henry-1662-1714.md) | 14:16 | 1.525 | Whisper local (large-v3-turbo) |
 | 105 | [A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714)](105-a-intercessao-de-abraao-por-sodoma-gn-18-23-33-matthew-henry-1662-1714.md) | 17:30 | 1.849 | Legenda automática do YouTube (pt-orig) |
 | 106 | Ló Hospeda Anjos (Gn 19.1-3) - Matthew Henry (1662 - 1714) | 06:29 | na fila | |
 | 107 | O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714) | 12:19 | na fila | |

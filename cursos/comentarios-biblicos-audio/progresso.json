@@ -1480,7 +1480,8 @@
   "tapdTNFKuKs",
   "FG60uEe54B8",
   "5sUZmHV-msQ",
-  "vmI5cvk9OUo"
+  "vmI5cvk9OUo",
+  "xyQcOjKmk_E"
  ],
  "historico": [
   {
@@ -17739,11 +17740,21 @@
    "palavras": 1536,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/103-o-encontro-de-abraao-com-os-anjos-gn-18-9-15-matthew-henry-1662-1714.md",
+   "commit": "644624da"
+  },
+  {
+   "id": "xyQcOjKmk_E",
+   "tag": "#MHGN104",
+   "titulo": "A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:57:38",
+   "segundos": 191.9,
+   "palavras": 1525,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/104-a-conversa-de-abraao-com-deus-gn-18-16-22-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "xyQcOjKmk_E": true,
   "A6A4ypwd7pk": true,
   "ASzc_aA3ESI": true,
   "bWF3Kt7tPxM": true,
@@ -18046,13 +18057,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vmI5cvk9OUo",
-  "tag": "#MHGN103",
-  "titulo": "O Encontro de Abraão com os Anjos (Gn 18.9-15) - Matthew Henry (1662 - 1714)",
+  "msg_id": "xyQcOjKmk_E",
+  "tag": "#MHGN104",
+  "titulo": "A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 28.3,
-  "inicio": "2026-11-10 15:51:08",
+  "size_mb": 26.1,
+  "inicio": "2026-11-10 15:54:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18060,6 +18071,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 14400,
- "whisper_proc_s": 2929
+ "whisper_audio_s": 15256,
+ "whisper_proc_s": 3114
 }
