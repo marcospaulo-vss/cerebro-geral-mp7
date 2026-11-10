@@ -1291,7 +1291,8 @@
   "P14P8FHU3cY",
   "07kGhe3S-aA",
   "rpejtwgxYGE",
-  "pcQbqeSfwE4"
+  "pcQbqeSfwE4",
+  "GUOHR1yUBG0"
  ],
  "historico": [
   {
@@ -15471,6 +15472,17 @@
    "palavras": 6634,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/120-hearing-and-learning-christ-a-sermon-on-ephesians-4-20-21.md",
+   "commit": "742421e9"
+  },
+  {
+   "id": "GUOHR1yUBG0",
+   "tag": "#LJEE121",
+   "titulo": "Holiness and Sanctification - A Sermon on Ephesians 4:22-24",
+   "fim": "2026-11-10 13:49:59",
+   "segundos": 11.0,
+   "palavras": 5959,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/121-holiness-and-sanctification-a-sermon-on-ephesians-4-22-24.md",
    "commit": ""
   }
  ],
@@ -15799,13 +15811,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pcQbqeSfwE4",
-  "tag": "#LJEE120",
-  "titulo": "Hearing and Learning Christ - A Sermon on Ephesians 4:20-21",
+  "msg_id": "GUOHR1yUBG0",
+  "tag": "#LJEE121",
+  "titulo": "Holiness and Sanctification - A Sermon on Ephesians 4:22-24",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.4,
-  "inicio": "2026-11-10 13:49:25",
+  "size_mb": 76.3,
+  "inicio": "2026-11-10 13:49:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
