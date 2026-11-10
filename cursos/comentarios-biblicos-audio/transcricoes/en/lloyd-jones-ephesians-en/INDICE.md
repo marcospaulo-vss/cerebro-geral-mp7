@@ -194,7 +194,7 @@ atualizado: 2026-11-10
 | 183 | [Knowledge Puffs Up - A Sermon on Ephesians 6:10-13](183-knowledge-puffs-up-a-sermon-on-ephesians-6-10-13.md) | 44:23 | 7.002 | Legenda automática do YouTube (en-orig) |
 | 184 | [God in the Flesh - A Sermon on Ephesians 6:10-13](184-god-in-the-flesh-a-sermon-on-ephesians-6-10-13.md) | 47:49 | 7.283 | Legenda automática do YouTube (en-orig) |
 | 185 | [Faith and Experience - A Sermon on Ephesians 6:10-13](185-faith-and-experience-a-sermon-on-ephesians-6-10-13.md) | 50:17 | 7.597 | Legenda automática do YouTube (en-orig) |
-| 186 | Physical, Psychological, Spiritual - A Sermon on Ephesians 6:10-13 | 53:11 | na fila | |
+| 186 | [Physical. Psychological. Spiritual - A Sermon on Ephesians 6:10-13](186-physical-psychological-spiritual-a-sermon-on-ephesians-6-10-13.md) | 53:11 | 8.443 | Legenda automática do YouTube (en-orig) |
 | 187 | True and False Assurance - A Sermon on Ephesians 6:10-13 | 46:27 | na fila | |
 | 188 | Attacks on Assurance (1) - A Sermon on Ephesians 6:10-13 | 42:43 | na fila | |
 | 189 | Attacks on Assurance (2) - A Sermon on Ephesians 6:10-13 | 47:37 | na fila | |

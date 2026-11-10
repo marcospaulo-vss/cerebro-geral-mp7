@@ -1355,7 +1355,8 @@
   "-8jV7344nhc",
   "dWY_Y9wq21U",
   "GhWAyz18Qy4",
-  "cWp8mOWLC0k"
+  "cWp8mOWLC0k",
+  "vcTrVRi7RNs"
  ],
  "historico": [
   {
@@ -16239,6 +16240,17 @@
    "palavras": 7597,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/185-faith-and-experience-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "c5447e01"
+  },
+  {
+   "id": "vcTrVRi7RNs",
+   "tag": "#LJEE186",
+   "titulo": "Physical, Psychological, Spiritual - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:12:25",
+   "segundos": 13.3,
+   "palavras": 8443,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/186-physical-psychological-spiritual-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16568,13 +16580,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "cWp8mOWLC0k",
-  "tag": "#LJEE185",
-  "titulo": "Faith and Experience - A Sermon on Ephesians 6:10-13",
+  "msg_id": "vcTrVRi7RNs",
+  "tag": "#LJEE186",
+  "titulo": "Physical, Psychological, Spiritual - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.1,
-  "inicio": "2026-11-10 14:11:51",
+  "size_mb": 97.4,
+  "inicio": "2026-11-10 14:12:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
