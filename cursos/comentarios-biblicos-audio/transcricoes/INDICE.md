@@ -27,7 +27,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [John Owen · Leituras (A Glória de Cristo)](pt/john-owen-pt/INDICE.md) | pt | Pr. Moisés Câmara | 22 / 22 | 4.2 | 37.407 |
 | [Bíblia Thompson · Mateus](pt/biblia-thompson-mateus/INDICE.md) | pt | Fernanda Reis: Essência | 28 / 28 | 3.5 | 20.926 |
 | [Lloyd-Jones · Romans (sermões originais)](en/lloyd-jones-romans-en/INDICE.md) | en | MLJ Trust | 361 / 366 | 304.0 | 2.675.548 |
-| [Lloyd-Jones · Ephesians (sermões originais)](en/lloyd-jones-ephesians-en/INDICE.md) | en | MLJ Trust | 53 / 231 | 180.2 | 352.579 |
+| [Lloyd-Jones · Ephesians (sermões originais)](en/lloyd-jones-ephesians-en/INDICE.md) | en | MLJ Trust | 54 / 231 | 180.2 | 359.439 |
 | Lloyd-Jones · Preaching and Preachers (palestras originais) | en | MLJ Trust | 0 / 18 | 16.6 | 0 |
 | Matthew Henry · Concise Commentary | en | God's Pillars | 0 / 3 | 13.6 | 0 |
 | Matthew Henry · Acts e Matthew (LibriVox) | en | LibriVox Audiobooks | 0 / 8 | 52.1 | 0 |

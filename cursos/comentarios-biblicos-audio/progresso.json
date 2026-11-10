@@ -1225,7 +1225,8 @@
   "RMcaXEiK8O8",
   "CZM3eV_UVUY",
   "O2t0lflIzDs",
-  "CCGCcq7SPeU"
+  "CCGCcq7SPeU",
+  "86zmsO7i25w"
  ],
  "historico": [
   {
@@ -14679,6 +14680,17 @@
    "palavras": 6676,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/054-he-is-our-peace-ephesians-2-14-16.md",
+   "commit": "2f93ab44"
+  },
+  {
+   "id": "86zmsO7i25w",
+   "tag": "#LJEE055",
+   "titulo": "Christ's Way of Making Peace - Ephesians 2:15",
+   "fim": "2026-11-10 13:27:07",
+   "segundos": 8.5,
+   "palavras": 6860,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/055-christ-s-way-of-making-peace-ephesians-2-15.md",
    "commit": ""
   }
  ],
@@ -15007,13 +15019,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "CCGCcq7SPeU",
-  "tag": "#LJEE054",
-  "titulo": "He is Our Peace - Ephesians 2:14-16",
+  "msg_id": "86zmsO7i25w",
+  "tag": "#LJEE055",
+  "titulo": "Christ's Way of Making Peace - Ephesians 2:15",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.4,
-  "inicio": "2026-11-10 13:26:39",
+  "size_mb": 87.7,
+  "inicio": "2026-11-10 13:26:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
