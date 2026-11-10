@@ -882,7 +882,8 @@
   "nl5SrwD6ZlA",
   "TKbjQSfLF-Q",
   "NPLP0WkNxHU",
-  "TKEbjZoDe2I"
+  "TKEbjZoDe2I",
+  "P8osY1-S8gE"
  ],
  "historico": [
   {
@@ -10563,6 +10564,17 @@
    "palavras": 7215,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/071-glory-in-tribulation-a-sermon-on-romans-5-5.md",
+   "commit": "bc10f7dd"
+  },
+  {
+   "id": "P8osY1-S8gE",
+   "tag": "#LJRE072",
+   "titulo": "The Holy Spirit and Assurance - A Sermon on Romans 5:5",
+   "fim": "2026-11-10 11:04:33",
+   "segundos": 8.7,
+   "palavras": 6857,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/072-the-holy-spirit-and-assurance-a-sermon-on-romans-5-5.md",
    "commit": ""
   }
  ],
@@ -10885,13 +10897,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TKEbjZoDe2I",
-  "tag": "#LJRE071",
-  "titulo": "Glory in Tribulation - A Sermon on Romans 5:5",
+  "msg_id": "P8osY1-S8gE",
+  "tag": "#LJRE072",
+  "titulo": "The Holy Spirit and Assurance - A Sermon on Romans 5:5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.6,
-  "inicio": "2026-11-10 11:04:03",
+  "size_mb": 85.8,
+  "inicio": "2026-11-10 11:04:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

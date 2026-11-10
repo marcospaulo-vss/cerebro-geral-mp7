@@ -80,7 +80,7 @@ atualizado: 2026-11-10
 | 69 | [Glory Begun Below - A Sermon on Romans 5:1-2](069-glory-begun-below-a-sermon-on-romans-5-1-2.md) | 49:31 | 7.081 | Legenda automática do YouTube (en-orig) |
 | 70 | [Times of Trial - A Sermon on Romans 5:3-5](070-times-of-trial-a-sermon-on-romans-5-3-5.md) | 46:13 | 6.408 | Legenda automática do YouTube (en-orig) |
 | 71 | [Glory in Tribulation - A Sermon on Romans 5:5](071-glory-in-tribulation-a-sermon-on-romans-5-5.md) | 48:57 | 7.215 | Legenda automática do YouTube (en-orig) |
-| 72 | The Holy Spirit and Assurance - A Sermon on Romans 5:5 | 46:53 | na fila | |
+| 72 | [The Holy Spirit and Assurance - A Sermon on Romans 5:5](072-the-holy-spirit-and-assurance-a-sermon-on-romans-5-5.md) | 46:53 | 6.857 | Legenda automática do YouTube (en-orig) |
 | 73 | Love That Produces Salvation - A Sermon on Romans 5:6-8 | 49:01 | na fila | |
 | 74 | Grace; So Rich and Free - A Sermon on Romans 5:6-11 | 39:35 | na fila | |
 | 75 | Justified by God - A Sermon on Romans 5:9-10 | 45:17 | na fila | |
