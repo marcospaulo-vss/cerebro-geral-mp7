@@ -856,7 +856,8 @@
   "AJ5r0OsnLZ8",
   "fj9Mz26pLzI",
   "vu-yAawJbTw",
-  "JnyHG1VfLE8"
+  "JnyHG1VfLE8",
+  "oj7rmovwFmM"
  ],
  "historico": [
   {
@@ -10251,6 +10252,17 @@
    "palavras": 7064,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/045-man-under-sin-a-sermon-on-romans-3-10-12.md",
+   "commit": "418ad08e"
+  },
+  {
+   "id": "oj7rmovwFmM",
+   "tag": "#LJRE046",
+   "titulo": "The Fear of the Lord - A Sermon on Romans 3:18-20",
+   "fim": "2026-11-10 10:55:48",
+   "segundos": 10.5,
+   "palavras": 6702,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/046-the-fear-of-the-lord-a-sermon-on-romans-3-18-20.md",
    "commit": ""
   }
  ],
@@ -10573,13 +10585,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JnyHG1VfLE8",
-  "tag": "#LJRE045",
-  "titulo": "Man Under Sin - A Sermon on Romans 3:10-12",
+  "msg_id": "oj7rmovwFmM",
+  "tag": "#LJRE046",
+  "titulo": "The Fear of the Lord - A Sermon on Romans 3:18-20",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.7,
-  "inicio": "2026-11-10 10:55:18",
+  "size_mb": 88.2,
+  "inicio": "2026-11-10 10:55:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

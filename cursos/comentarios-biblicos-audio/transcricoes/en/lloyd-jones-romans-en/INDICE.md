@@ -54,7 +54,7 @@ atualizado: 2026-11-10
 | 43 | [The Faith of God Without Effect? - A Sermon on Romans 3:3](043-the-faith-of-god-without-effect-a-sermon-on-romans-3-3.md) | 51:19 | 7.357 | Legenda automática do YouTube (en-orig) |
 | 44 | [There is None Righteous - A Sermon on Romans 3:9-20](044-there-is-none-righteous-a-sermon-on-romans-3-9-20.md) | 48:29 | 6.789 | Legenda automática do YouTube (en-orig) |
 | 45 | [Man Under Sin - A Sermon on Romans 3:10-12](045-man-under-sin-a-sermon-on-romans-3-10-12.md) | 50:05 | 7.064 | Legenda automática do YouTube (en-orig) |
-| 46 | The Fear of the Lord - A Sermon on Romans 3:18-20 | 48:09 | na fila | |
+| 46 | [The Fear of the Lord - A Sermon on Romans 3:18-20](046-the-fear-of-the-lord-a-sermon-on-romans-3-18-20.md) | 48:09 | 6.702 | Legenda automática do YouTube (en-orig) |
 | 47 | Justification Explained - A Sermon on Romans 3:20 | 49:31 | na fila | |
 | 48 | The Turning Point: But Now - A Sermon on Romans 3:21-31 | 46:35 | na fila | |
 | 49 | More than Forgiveness - A Sermon on Romans 3:21-31 | 50:31 | na fila | |
