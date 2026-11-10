@@ -257,7 +257,7 @@ atualizado: 2026-11-10
 | 246 | [Why Preaching? - A Sermon on Romans 10:14-17](246-why-preaching-a-sermon-on-romans-10-14-17.md) | 47:29 | 7.165 | Legenda automática do YouTube (en-orig) |
 | 247 | [Called to Preach (1) - A Sermon on Romans 10:14-17](247-called-to-preach-1-a-sermon-on-romans-10-14-17.md) | 48:29 | 7.523 | Legenda automática do YouTube (en-orig) |
 | 248 | [Called to Preach (2) - A Sermon on Romans 10:14-17](248-called-to-preach-2-a-sermon-on-romans-10-14-17.md) | 45:51 | 7.201 | Legenda automática do YouTube (en-orig) |
-| 249 | The Preacher's Message (1) - A Sermon on Romans 10:14-17 | 45:07 | na fila | |
+| 249 | [The Preacher's Message (1) - A Sermon on Romans 10:14-17](249-the-preacher-s-message-1-a-sermon-on-romans-10-14-17.md) | 45:07 | 7.254 | Legenda automática do YouTube (en-orig) |
 | 250 | The Preacher's Message (2) - A Sermon on Romans 10:14-17 | 48:47 | na fila | |
 | 251 | Hearing of Faith - A Sermon on Romans 10:16-17 | 50:47 | na fila | |
 | 252 | Faith and Obedience - A Sermon on Romans 10:16-17 | 46:27 | na fila | |

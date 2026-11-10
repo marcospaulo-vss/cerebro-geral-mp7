@@ -1058,7 +1058,8 @@
   "DyBcqCucWDI",
   "CyGPu7vaRZ0",
   "w5-atFNBSM0",
-  "EmeWYntvXcY"
+  "EmeWYntvXcY",
+  "y1iO27irNaI"
  ],
  "historico": [
   {
@@ -12675,6 +12676,17 @@
    "palavras": 7201,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/248-called-to-preach-2-a-sermon-on-romans-10-14-17.md",
+   "commit": "ac1ff392"
+  },
+  {
+   "id": "y1iO27irNaI",
+   "tag": "#LJRE249",
+   "titulo": "The Preacher's Message (1) - A Sermon on Romans 10:14-17",
+   "fim": "2026-11-10 12:23:10",
+   "segundos": 12.0,
+   "palavras": 7254,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/249-the-preacher-s-message-1-a-sermon-on-romans-10-14-17.md",
    "commit": ""
   }
  ],
@@ -12998,13 +13010,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "EmeWYntvXcY",
-  "tag": "#LJRE248",
-  "titulo": "Called to Preach (2) - A Sermon on Romans 10:14-17",
+  "msg_id": "y1iO27irNaI",
+  "tag": "#LJRE249",
+  "titulo": "The Preacher's Message (1) - A Sermon on Romans 10:14-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.0,
-  "inicio": "2026-11-10 12:22:38",
+  "size_mb": 82.6,
+  "inicio": "2026-11-10 12:22:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
