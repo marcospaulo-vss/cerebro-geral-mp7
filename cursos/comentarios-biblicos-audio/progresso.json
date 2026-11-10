@@ -912,7 +912,8 @@
   "UawmjkoM6-4",
   "HT8X1Mo1d0w",
   "C5xw-VLjfBs",
-  "8d9VVW_MxI4"
+  "8d9VVW_MxI4",
+  "4d1hVGhRiX0"
  ],
  "historico": [
   {
@@ -10923,6 +10924,17 @@
    "palavras": 7352,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/102-biblical-accountancy-a-sermon-on-romans-6-21.md",
+   "commit": "cc809562"
+  },
+  {
+   "id": "4d1hVGhRiX0",
+   "tag": "#LJRE103",
+   "titulo": "The Christian and God's Law - A Sermon on Romans 7:1",
+   "fim": "2026-11-10 11:20:11",
+   "segundos": 8.8,
+   "palavras": 6505,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/103-the-christian-and-god-s-law-a-sermon-on-romans-7-1.md",
    "commit": ""
   }
  ],
@@ -11246,13 +11258,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8d9VVW_MxI4",
-  "tag": "#LJRE102",
-  "titulo": "Biblical Accountancy – A Sermon on Romans 6:21",
+  "msg_id": "4d1hVGhRiX0",
+  "tag": "#LJRE103",
+  "titulo": "The Christian and God's Law - A Sermon on Romans 7:1",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.9,
-  "inicio": "2026-11-10 11:19:43",
+  "size_mb": 79.2,
+  "inicio": "2026-11-10 11:20:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
