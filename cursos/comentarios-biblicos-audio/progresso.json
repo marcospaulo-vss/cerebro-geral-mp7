@@ -836,7 +836,8 @@
   "tlIZnPOt6r0",
   "73mcm2NAuC4",
   "LEuyLXzR1Zs",
-  "g2UId5rWeH4"
+  "g2UId5rWeH4",
+  "KaHP2cggNlA"
  ],
  "historico": [
   {
@@ -10011,6 +10012,17 @@
    "palavras": 7139,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/025-the-wrath-of-god-a-sermon-on-romans-1-18.md",
+   "commit": "332207b8"
+  },
+  {
+   "id": "KaHP2cggNlA",
+   "tag": "#LJRE026",
+   "titulo": "The Wrath of God Revealed - A Sermon on Romans 1:18",
+   "fim": "2026-11-10 10:43:44",
+   "segundos": 9.1,
+   "palavras": 6154,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/026-the-wrath-of-god-revealed-a-sermon-on-romans-1-18.md",
    "commit": ""
   }
  ],
@@ -10333,13 +10345,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "g2UId5rWeH4",
-  "tag": "#LJRE025",
-  "titulo": "The Wrath of God - A Sermon on Romans 1:18",
+  "msg_id": "KaHP2cggNlA",
+  "tag": "#LJRE026",
+  "titulo": "The Wrath of God Revealed - A Sermon on Romans 1:18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.9,
-  "inicio": "2026-11-10 10:43:15",
+  "size_mb": 80.5,
+  "inicio": "2026-11-10 10:43:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
