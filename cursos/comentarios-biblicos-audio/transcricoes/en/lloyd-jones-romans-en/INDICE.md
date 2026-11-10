@@ -177,7 +177,7 @@ atualizado: 2026-11-10
 | 166 | [Hope in Practice - A Sermon on Romans 8:24-25](166-hope-in-practice-a-sermon-on-romans-8-24-25.md) | 56:09 | 8.619 | Legenda automática do YouTube (en-orig) |
 | 167 | [A Further Work of the Spirit - A Sermon on Romans 8:26-27](167-a-further-work-of-the-spirit-a-sermon-on-romans-8-26-27.md) | 48:35 | 7.062 | Legenda automática do YouTube (en-orig) |
 | 168 | [The Spirit's Help - A Sermon on Romans 8:26-27](168-the-spirit-s-help-a-sermon-on-romans-8-26-27.md) | 49:15 | 7.810 | Legenda automática do YouTube (en-orig) |
-| 169 | The Mystery of Prayer - A Sermon on Romans 8:26-27 | 55:31 | na fila | |
+| 169 | [The Mystery of Prayer - A Sermon on Romans 8:26-27](169-the-mystery-of-prayer-a-sermon-on-romans-8-26-27.md) | 55:31 | 8.915 | Legenda automática do YouTube (en-orig) |
 | 170 | Working for Our Good - A Sermon on Romans 8:28-30 | 49:31 | na fila | |
 | 171 | God in Control - A Sermon on Romans 8:28-30 | 46:47 | na fila | |
 | 172 | Loving God: the Test - A Sermon on Romans 8:28-30 | 49:11 | na fila | |

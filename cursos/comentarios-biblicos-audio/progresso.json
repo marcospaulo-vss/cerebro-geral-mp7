@@ -978,7 +978,8 @@
   "6COukbX9dN0",
   "C2TiueJR3wo",
   "LVaPku-PX8g",
-  "s_4OBJ_rrmI"
+  "s_4OBJ_rrmI",
+  "ASc-3sRKZh0"
  ],
  "historico": [
   {
@@ -11715,6 +11716,17 @@
    "palavras": 7810,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/168-the-spirit-s-help-a-sermon-on-romans-8-26-27.md",
+   "commit": "de7e4946"
+  },
+  {
+   "id": "ASc-3sRKZh0",
+   "tag": "#LJRE169",
+   "titulo": "The Mystery of Prayer - A Sermon on Romans 8:26-27",
+   "fim": "2026-11-10 11:48:28",
+   "segundos": 8.7,
+   "palavras": 8915,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/169-the-mystery-of-prayer-a-sermon-on-romans-8-26-27.md",
    "commit": ""
   }
  ],
@@ -12038,13 +12050,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "s_4OBJ_rrmI",
-  "tag": "#LJRE168",
-  "titulo": "The Spirit's Help - A Sermon on Romans 8:26-27",
+  "msg_id": "ASc-3sRKZh0",
+  "tag": "#LJRE169",
+  "titulo": "The Mystery of Prayer - A Sermon on Romans 8:26-27",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.2,
-  "inicio": "2026-11-10 11:47:56",
+  "size_mb": 101.7,
+  "inicio": "2026-11-10 11:48:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
