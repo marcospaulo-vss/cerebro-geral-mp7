@@ -12,7 +12,7 @@ atualizado: 2026-11-10
 | 1 | [A Glória de Cristo (Prefácio) - John Owen](001-a-gloria-de-cristo-prefacio-john-owen.md) | 12:57 | 1.845 | Legenda automática do YouTube (pt-orig) |
 | 2 | [A Glória de Cristo (Capítulo 1) - John Owen](002-a-gloria-de-cristo-capitulo-1-john-owen.md) | 10:18 | 1.486 | Legenda automática do YouTube (pt-orig) |
 | 3 | [A Glória e Cristo (Capítulo 2) - John Owen](003-a-gloria-e-cristo-capitulo-2-john-owen.md) | 18:04 | 2.618 | Legenda automática do YouTube (pt-orig) |
-| 4 | A Glória de Cristo (Capítulo 3) - John Owen | 13:25 | na fila | |
+| 4 | [A Glória de Cristo (Capítulo 3) - John Owen](004-a-gloria-de-cristo-capitulo-3-john-owen.md) | 13:25 | 1.961 | Legenda automática do YouTube (pt-orig) |
 | 5 | A Glória de Cristo (Capítulo 4) - John Owen | 07:44 | na fila | |
 | 6 | A Glória de Cristo (Capítulo 5) - John Owen | 05:30 | na fila | |
 | 7 | A Glória de Cristo (Capítulo 6) - John Owen | 04:26 | na fila | |
