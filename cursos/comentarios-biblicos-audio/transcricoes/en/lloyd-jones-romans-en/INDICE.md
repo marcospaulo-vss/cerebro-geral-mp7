@@ -40,7 +40,7 @@ atualizado: 2026-11-10
 | 29 | [They Became Fools - A Sermon on Romans 1:18-32](029-they-became-fools-a-sermon-on-romans-1-18-32.md) | 49:19 | 6.516 | Legenda automática do YouTube (en-orig) |
 | 30 | [Declared with Power – A Sermon on Romans 1:1-4](030-declared-with-power-a-sermon-on-romans-1-1-4.md) | 47:11 | 6.473 | Legenda automática do YouTube (en-orig) |
 | 31 | [Thou Art Inexcusable. O Man - A Sermon on Romans 2:1](031-thou-art-inexcusable-o-man-a-sermon-on-romans-2-1.md) | 41:41 | 6.730 | Legenda automática do YouTube (en-orig) |
-| 32 | Judged According to Truth - A Sermon on Romans 2:1 | 45:19 | na fila | |
+| 32 | [Judged According to Truth - A Sermon on Romans 2:1](032-judged-according-to-truth-a-sermon-on-romans-2-1.md) | 45:19 | 6.796 | Legenda automática do YouTube (en-orig) |
 | 33 | The Longsuffering of God - A Sermon on Romans 2:2-3 | 48:23 | na fila | |
 | 34 | Repentance and God's Goodness - A Sermon on Romans 2:2-4 | 46:31 | na fila | |
 | 35 | The Heart and Mind of Man - A Sermon on Romans 2:4-5 | 48:49 | na fila | |

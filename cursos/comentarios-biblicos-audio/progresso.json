@@ -842,7 +842,8 @@
   "WdWrHOD_QeI",
   "UV4VmcOr4yY",
   "9Lbeb7Kj5JY",
-  "ztviaGCqd5A"
+  "ztviaGCqd5A",
+  "5jEtzrMR_ac"
  ],
  "historico": [
   {
@@ -10083,6 +10084,17 @@
    "palavras": 6730,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/031-thou-art-inexcusable-o-man-a-sermon-on-romans-2-1.md",
+   "commit": "d27bc89a"
+  },
+  {
+   "id": "5jEtzrMR_ac",
+   "tag": "#LJRE032",
+   "titulo": "Judged According to Truth - A Sermon on Romans 2:1",
+   "fim": "2026-11-10 10:45:59",
+   "segundos": 10.0,
+   "palavras": 6796,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/032-judged-according-to-truth-a-sermon-on-romans-2-1.md",
    "commit": ""
   }
  ],
@@ -10405,13 +10417,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ztviaGCqd5A",
-  "tag": "#LJRE031",
-  "titulo": "Thou Art Inexcusable, O Man - A Sermon on Romans 2:1",
+  "msg_id": "5jEtzrMR_ac",
+  "tag": "#LJRE032",
+  "titulo": "Judged According to Truth - A Sermon on Romans 2:1",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 76.3,
-  "inicio": "2026-11-10 10:45:27",
+  "size_mb": 83.0,
+  "inicio": "2026-11-10 10:45:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
