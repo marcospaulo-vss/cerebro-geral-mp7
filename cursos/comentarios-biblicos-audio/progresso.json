@@ -913,7 +913,8 @@
   "HT8X1Mo1d0w",
   "C5xw-VLjfBs",
   "8d9VVW_MxI4",
-  "4d1hVGhRiX0"
+  "4d1hVGhRiX0",
+  "Kl_ZXjFZTEc"
  ],
  "historico": [
   {
@@ -10935,6 +10936,17 @@
    "palavras": 6505,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/103-the-christian-and-god-s-law-a-sermon-on-romans-7-1.md",
+   "commit": "993b766c"
+  },
+  {
+   "id": "Kl_ZXjFZTEc",
+   "tag": "#LJRE104",
+   "titulo": "Not Subject to the Law - A Sermon on Romans 7:1-4",
+   "fim": "2026-11-10 11:20:31",
+   "segundos": 8.4,
+   "palavras": 8015,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/104-not-subject-to-the-law-a-sermon-on-romans-7-1-4.md",
    "commit": ""
   }
  ],
@@ -11258,13 +11270,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4d1hVGhRiX0",
-  "tag": "#LJRE103",
-  "titulo": "The Christian and God's Law - A Sermon on Romans 7:1",
+  "msg_id": "Kl_ZXjFZTEc",
+  "tag": "#LJRE104",
+  "titulo": "Not Subject to the Law - A Sermon on Romans 7:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.2,
-  "inicio": "2026-11-10 11:20:02",
+  "size_mb": 95.6,
+  "inicio": "2026-11-10 11:20:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
