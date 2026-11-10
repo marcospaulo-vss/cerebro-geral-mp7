@@ -196,7 +196,7 @@ atualizado: 2026-11-10
 | 185 | [Eternally Secure (1) - A Sermon on Romans 8:28-30](185-eternally-secure-1-a-sermon-on-romans-8-28-30.md) | 48:39 | 6.927 | Legenda automática do YouTube (en-orig) |
 | 186 | [Eternally Secure (2) - A Sermon on Romans 8:28-30](186-eternally-secure-2-a-sermon-on-romans-8-28-30.md) | 49:21 | 6.566 | Legenda automática do YouTube (en-orig) |
 | 187 | [God is for Us - A Sermon on Romans 8:31](187-god-is-for-us-a-sermon-on-romans-8-31.md) | 51:55 | 7.768 | Legenda automática do YouTube (en-orig) |
-| 188 | God's Work is Certain - A Sermon on Romans 8:32 | 47:31 | na fila | |
+| 188 | [God's Work is Certain - A Sermon on Romans 8:32](188-god-s-work-is-certain-a-sermon-on-romans-8-32.md) | 47:31 | 6.756 | Legenda automática do YouTube (en-orig) |
 | 189 | The Sufferings of Christ - A Sermon on Romans 8:32 | 48:35 | na fila | |
 | 190 | Justified by God - A Sermon on Romans 8:33-34 | 56:49 | na fila | |
 | 191 | Christ, Our Security - A Sermon on Romans 8:34 | 51:45 | na fila | |

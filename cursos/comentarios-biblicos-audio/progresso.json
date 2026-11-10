@@ -997,7 +997,8 @@
   "Q23EIsQ2Kqo",
   "q1qDhX7lR-s",
   "zlaTZYEcfoY",
-  "AmuvVYpElV0"
+  "AmuvVYpElV0",
+  "saUCsO6QlJQ"
  ],
  "historico": [
   {
@@ -11943,6 +11944,17 @@
    "palavras": 7768,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/187-god-is-for-us-a-sermon-on-romans-8-31.md",
+   "commit": "c11e113e"
+  },
+  {
+   "id": "saUCsO6QlJQ",
+   "tag": "#LJRE188",
+   "titulo": "God's Work is Certain - A Sermon on Romans 8:32",
+   "fim": "2026-11-10 11:55:05",
+   "segundos": 11.1,
+   "palavras": 6756,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/188-god-s-work-is-certain-a-sermon-on-romans-8-32.md",
    "commit": ""
   }
  ],
@@ -12266,13 +12278,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "AmuvVYpElV0",
-  "tag": "#LJRE187",
-  "titulo": "God is for Us - A Sermon on Romans 8:31",
+  "msg_id": "saUCsO6QlJQ",
+  "tag": "#LJRE188",
+  "titulo": "God's Work is Certain - A Sermon on Romans 8:32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.1,
-  "inicio": "2026-11-10 11:54:34",
+  "size_mb": 87.0,
+  "inicio": "2026-11-10 11:54:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
