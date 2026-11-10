@@ -976,7 +976,8 @@
   "BahVlnGJOqM",
   "zXRphxVdkjA",
   "6COukbX9dN0",
-  "C2TiueJR3wo"
+  "C2TiueJR3wo",
+  "LVaPku-PX8g"
  ],
  "historico": [
   {
@@ -11691,6 +11692,17 @@
    "palavras": 8619,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/166-hope-in-practice-a-sermon-on-romans-8-24-25.md",
+   "commit": "b3f3a008"
+  },
+  {
+   "id": "LVaPku-PX8g",
+   "tag": "#LJRE167",
+   "titulo": "A Further Work of the Spirit - A Sermon on Romans 8:26-27",
+   "fim": "2026-11-10 11:47:46",
+   "segundos": 9.2,
+   "palavras": 7062,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/167-a-further-work-of-the-spirit-a-sermon-on-romans-8-26-27.md",
    "commit": ""
   }
  ],
@@ -12014,13 +12026,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "C2TiueJR3wo",
-  "tag": "#LJRE166",
-  "titulo": "Hope in Practice - A Sermon on Romans 8:24-25",
+  "msg_id": "LVaPku-PX8g",
+  "tag": "#LJRE167",
+  "titulo": "A Further Work of the Spirit - A Sermon on Romans 8:26-27",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 102.8,
-  "inicio": "2026-11-10 11:47:16",
+  "size_mb": 89.0,
+  "inicio": "2026-11-10 11:47:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
