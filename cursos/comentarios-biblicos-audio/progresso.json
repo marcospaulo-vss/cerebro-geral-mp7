@@ -1143,7 +1143,8 @@
   "K4nsk3JFixQ",
   "9E6XonOv0y8",
   "OMzdgHO5Yno",
-  "JdLtGXr05hE"
+  "JdLtGXr05hE",
+  "qQs8Gpv_ufE"
  ],
  "historico": [
   {
@@ -13695,6 +13696,17 @@
    "palavras": 7638,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/335-love-fulfills-the-law-a-sermon-on-romans-13-8-10.md",
+   "commit": "f3f7e37d"
+  },
+  {
+   "id": "qQs8Gpv_ufE",
+   "tag": "#LJRE336",
+   "titulo": "Love Your Neighbour - A Sermon on Romans 13:8-10",
+   "fim": "2026-11-10 12:57:47",
+   "segundos": 8.8,
+   "palavras": 7542,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/336-love-your-neighbour-a-sermon-on-romans-13-8-10.md",
    "commit": ""
   }
  ],
@@ -14020,13 +14032,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JdLtGXr05hE",
-  "tag": "#LJRE335",
-  "titulo": "Love Fulfills the Law - A Sermon on Romans 13:8-10",
+  "msg_id": "qQs8Gpv_ufE",
+  "tag": "#LJRE336",
+  "titulo": "Love Your Neighbour - A Sermon on Romans 13:8-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.0,
-  "inicio": "2026-11-10 12:57:17",
+  "size_mb": 90.4,
+  "inicio": "2026-11-10 12:57:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
