@@ -1219,7 +1219,8 @@
   "Kal9f_iE8ic",
   "pHFrURuExSk",
   "txsr2LZJY3k",
-  "P6w3HtOx554"
+  "P6w3HtOx554",
+  "A2vAxKlBhro"
  ],
  "historico": [
   {
@@ -14607,6 +14608,17 @@
    "palavras": 7016,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/048-by-grace-through-faith-ephesians-2-8-10.md",
+   "commit": "d4d6ca6f"
+  },
+  {
+   "id": "A2vAxKlBhro",
+   "tag": "#LJEE049",
+   "titulo": "His Workmanship - Ephesians 2:10",
+   "fim": "2026-11-10 13:25:00",
+   "segundos": 8.2,
+   "palavras": 6719,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/049-his-workmanship-ephesians-2-10.md",
    "commit": ""
   }
  ],
@@ -14935,13 +14947,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "P6w3HtOx554",
-  "tag": "#LJEE048",
-  "titulo": "By Grace Through Faith - Ephesians 2:8-10",
+  "msg_id": "A2vAxKlBhro",
+  "tag": "#LJEE049",
+  "titulo": "His Workmanship - Ephesians 2:10",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.7,
-  "inicio": "2026-11-10 13:24:29",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 13:24:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
