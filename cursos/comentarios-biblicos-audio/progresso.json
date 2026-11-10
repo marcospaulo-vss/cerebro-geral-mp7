@@ -1002,7 +1002,8 @@
   "x0eOfP7q74Q",
   "MgddHfMIWA0",
   "BsLZmDEt0IQ",
-  "GaVFxirriE8"
+  "GaVFxirriE8",
+  "weSHMziQQrY"
  ],
  "historico": [
   {
@@ -12003,6 +12004,17 @@
    "palavras": 8002,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/192-christ-s-work-complete-a-sermon-on-romans-8-35.md",
+   "commit": "303b43f2"
+  },
+  {
+   "id": "weSHMziQQrY",
+   "tag": "#LJRE193",
+   "titulo": "More than Conquerors - A Sermon on Romans 8:35-39",
+   "fim": "2026-11-10 11:56:57",
+   "segundos": 8.8,
+   "palavras": 9034,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/193-more-than-conquerors-a-sermon-on-romans-8-35-39.md",
    "commit": ""
   }
  ],
@@ -12326,13 +12338,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GaVFxirriE8",
-  "tag": "#LJRE192",
-  "titulo": "Christ's Work Complete - A Sermon on Romans 8:35",
+  "msg_id": "weSHMziQQrY",
+  "tag": "#LJRE193",
+  "titulo": "More than Conquerors - A Sermon on Romans 8:35-39",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 100.3,
-  "inicio": "2026-11-10 11:56:26",
+  "size_mb": 109.2,
+  "inicio": "2026-11-10 11:56:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -201,7 +201,7 @@ atualizado: 2026-11-10
 | 190 | [Justified by God - A Sermon on Romans 8:33-34](190-justified-by-god-a-sermon-on-romans-8-33-34.md) | 56:49 | 8.036 | Legenda automática do YouTube (en-orig) |
 | 191 | [Christ. Our Security - A Sermon on Romans 8:34](191-christ-our-security-a-sermon-on-romans-8-34.md) | 51:45 | 7.354 | Legenda automática do YouTube (en-orig) |
 | 192 | [Christ's Work Complete - A Sermon on Romans 8:35](192-christ-s-work-complete-a-sermon-on-romans-8-35.md) | 54:47 | 8.002 | Legenda automática do YouTube (en-orig) |
-| 193 | More than Conquerors - A Sermon on Romans 8:35-39 | 59:39 | na fila | |
+| 193 | [More than Conquerors - A Sermon on Romans 8:35-39](193-more-than-conquerors-a-sermon-on-romans-8-35-39.md) | 59:39 | 9.034 | Legenda automática do YouTube (en-orig) |
 | 194 | What is Christianity? – A Sermon on Romans 8:3-4 | 53:29 | na fila | |
 | 195 | Modern Pharisees – A Sermon on Romans 8:3-4 | 58:37 | na fila | |
 | 196 | We Shall Be Like Him – A Sermon on Romans 8:18 | 52:33 | na fila | |
