@@ -1487,7 +1487,8 @@
   "bWF3Kt7tPxM",
   "TF10m-UveW8",
   "b1SwVjc5TRM",
-  "KFMkAEb7asY"
+  "KFMkAEb7asY",
+  "SHi3UxzV9us"
  ],
  "historico": [
   {
@@ -17823,11 +17824,21 @@
    "palavras": 551,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/111-a-punicao-da-mulher-de-lo-gn-19-26-matthew-henry-1662-1714.md",
+   "commit": "2d6a27cc"
+  },
+  {
+   "id": "SHi3UxzV9us",
+   "tag": "#MHGN112",
+   "titulo": "A Consideração de Abraão e a Consideração de Deus (Gn 19.27-29) -   Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:12:14",
+   "segundos": 113.7,
+   "palavras": 556,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/112-a-consideracao-de-abraao-e-a-consideracao-de-deus-gn-19-27-29-matthew-.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "SHi3UxzV9us": true,
   "F_gqsg_5Nzg": true,
   "GkqYUaJzBbI": true,
   "hjkLNGc4WAQ": true,
@@ -18123,13 +18134,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "KFMkAEb7asY",
-  "tag": "#MHGN111",
-  "titulo": "A Punição da Mulher de Ló (Gn 19.26) - Matthew Henry (1662 - 1714)",
+  "msg_id": "SHi3UxzV9us",
+  "tag": "#MHGN112",
+  "titulo": "A Consideração de Abraão e a Consideração de Deus (Gn 19.27-29) -   Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 11.7,
-  "inicio": "2026-11-10 16:07:46",
+  "size_mb": 12.0,
+  "inicio": "2026-11-10 16:10:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18137,6 +18148,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 18315,
- "whisper_proc_s": 3769
+ "whisper_audio_s": 18707,
+ "whisper_proc_s": 3879
 }
