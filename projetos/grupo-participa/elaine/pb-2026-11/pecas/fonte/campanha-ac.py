@@ -10,7 +10,7 @@ def v1(action, data, metodo='POST'):
     req = urllib.request.Request(f'{U}/admin/api.php?{q}', data=urllib.parse.urlencode(data).encode() if metodo == 'POST' else None, method=metodo)
     return json.load(urllib.request.urlopen(req))
 
-d = {'format': 'html', 'subject': assunto, 'preheader_text': pre, 'fromemail': 'apoio@advmais.com', 'fromname': 'Elaine Montenegro',
+d = {'format': 'html', 'subject': assunto, 'preheader_text': pre, 'fromemail': 'apoio@advmais.com', 'fromname': os.environ.get('FROMNAME', 'Elaine Montenegro'),
      'reply2': 'apoio@advmais.com', 'priority': '3', 'charset': 'utf-8', 'encoding': 'quoted-printable', 'htmlconstructor': 'editor',
      'html': open(htmlf).read(), 'textconstructor': 'external'}
 for l in listas.split(','): d[f'p[{l}]'] = l
