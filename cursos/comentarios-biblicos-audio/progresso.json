@@ -1090,7 +1090,8 @@
   "w9htDntpesk",
   "7fWVwnY5TDg",
   "2RJwL5bayKg",
-  "Usbwg8WmDaU"
+  "Usbwg8WmDaU",
+  "XHqUaC_Afyg"
  ],
  "historico": [
   {
@@ -13059,6 +13060,17 @@
    "palavras": 6773,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/280-collecting-the-evidence-2-a-sermon-on-romans-11-25-32.md",
+   "commit": "1d189a4b"
+  },
+  {
+   "id": "XHqUaC_Afyg",
+   "tag": "#LJRE281",
+   "titulo": "All Israel Shall be Saved - A Sermon on Romans 11:25-32",
+   "fim": "2026-11-10 12:34:13",
+   "segundos": 8.7,
+   "palavras": 6702,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/281-all-israel-shall-be-saved-a-sermon-on-romans-11-25-32.md",
    "commit": ""
   }
  ],
@@ -13382,13 +13394,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Usbwg8WmDaU",
-  "tag": "#LJRE280",
-  "titulo": "Collecting the Evidence (2) - A Sermon on Romans 11:25-32",
+  "msg_id": "XHqUaC_Afyg",
+  "tag": "#LJRE281",
+  "titulo": "All Israel Shall be Saved - A Sermon on Romans 11:25-32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.5,
-  "inicio": "2026-11-10 12:33:44",
+  "size_mb": 82.6,
+  "inicio": "2026-11-10 12:34:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
