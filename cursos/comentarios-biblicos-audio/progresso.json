@@ -1304,7 +1304,8 @@
   "Nf0DETtX9no",
   "hlt4CJyoIg0",
   "VB8yISPkaoI",
-  "t-IBg34cMLY"
+  "t-IBg34cMLY",
+  "1_Xgy_xStiI"
  ],
  "historico": [
   {
@@ -15627,6 +15628,17 @@
    "palavras": 7772,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/134-distinct-roles-of-church-and-state-a-sermon-on-ephesians-5-3-5.md",
+   "commit": "55f2a770"
+  },
+  {
+   "id": "1_Xgy_xStiI",
+   "tag": "#LJEE135",
+   "titulo": "Evils Not ... Among Saints - A Sermon on Ephesians 5:3-5",
+   "fim": "2026-11-10 13:54:53",
+   "segundos": 8.7,
+   "palavras": 6960,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/135-evils-not-among-saints-a-sermon-on-ephesians-5-3-5.md",
    "commit": ""
   }
  ],
@@ -15956,13 +15968,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "t-IBg34cMLY",
-  "tag": "#LJEE134",
-  "titulo": "Distinct Roles of Church and State - A Sermon on Ephesians 5:3-5",
+  "msg_id": "1_Xgy_xStiI",
+  "tag": "#LJEE135",
+  "titulo": "Evils Not ... Among Saints - A Sermon on Ephesians 5:3-5",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.4,
-  "inicio": "2026-11-10 13:54:21",
+  "size_mb": 87.8,
+  "inicio": "2026-11-10 13:54:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
