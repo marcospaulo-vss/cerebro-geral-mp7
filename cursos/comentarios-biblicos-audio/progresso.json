@@ -999,7 +999,8 @@
   "zlaTZYEcfoY",
   "AmuvVYpElV0",
   "saUCsO6QlJQ",
-  "x0eOfP7q74Q"
+  "x0eOfP7q74Q",
+  "MgddHfMIWA0"
  ],
  "historico": [
   {
@@ -11967,6 +11968,17 @@
    "palavras": 6847,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/189-the-sufferings-of-christ-a-sermon-on-romans-8-32.md",
+   "commit": "4e534b7a"
+  },
+  {
+   "id": "MgddHfMIWA0",
+   "tag": "#LJRE190",
+   "titulo": "Justified by God - A Sermon on Romans 8:33-34",
+   "fim": "2026-11-10 11:55:49",
+   "segundos": 9.9,
+   "palavras": 8036,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/190-justified-by-god-a-sermon-on-romans-8-33-34.md",
    "commit": ""
   }
  ],
@@ -12290,13 +12302,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "x0eOfP7q74Q",
-  "tag": "#LJRE189",
-  "titulo": "The Sufferings of Christ - A Sermon on Romans 8:32",
+  "msg_id": "MgddHfMIWA0",
+  "tag": "#LJRE190",
+  "titulo": "Justified by God - A Sermon on Romans 8:33-34",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.0,
-  "inicio": "2026-11-10 11:55:16",
+  "size_mb": 104.0,
+  "inicio": "2026-11-10 11:55:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
