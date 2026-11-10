@@ -1178,7 +1178,8 @@
   "XWNKkk5ONIE",
   "ju2WyZDFOfo",
   "d4IdszRqDm8",
-  "akZIpAfRGYo"
+  "akZIpAfRGYo",
+  "zIYGRdLFRbw"
  ],
  "historico": [
   {
@@ -14115,6 +14116,17 @@
    "palavras": 7521,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/006-in-heavenly-places-ephesians-1-3.md",
+   "commit": "140bb0e0"
+  },
+  {
+   "id": "zIYGRdLFRbw",
+   "tag": "#LJEE007",
+   "titulo": "Chosen in Him - Ephesians 1:4",
+   "fim": "2026-11-10 13:10:35",
+   "segundos": 10.2,
+   "palavras": 7039,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/007-chosen-in-him-ephesians-1-4.md",
    "commit": ""
   }
  ],
@@ -14442,13 +14454,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "akZIpAfRGYo",
-  "tag": "#LJEE006",
-  "titulo": "In Heavenly Places - Ephesians 1:3",
+  "msg_id": "zIYGRdLFRbw",
+  "tag": "#LJEE007",
+  "titulo": "Chosen in Him - Ephesians 1:4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.6,
-  "inicio": "2026-11-10 13:10:05",
+  "size_mb": 84.2,
+  "inicio": "2026-11-10 13:10:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
