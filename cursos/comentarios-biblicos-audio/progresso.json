@@ -771,7 +771,8 @@
   "vRcVQoeXgLw",
   "irZlQ9DWCiY",
   "colRkjdsUP8",
-  "nJNappAKqb8"
+  "nJNappAKqb8",
+  "K-AM8iEj5-s"
  ],
  "historico": [
   {
@@ -9231,6 +9232,17 @@
    "palavras": 1345,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/010-a-gloria-de-cristo-capitulo-9-john-owen.md",
+   "commit": "c25b8199"
+  },
+  {
+   "id": "K-AM8iEj5-s",
+   "tag": "#JOPT011",
+   "titulo": "A Glória de Cristo (Capítulo 10) - John Owen",
+   "fim": "2026-11-10 10:21:41",
+   "segundos": 8.9,
+   "palavras": 1802,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/011-a-gloria-de-cristo-capitulo-10-john-owen.md",
    "commit": ""
   }
  ],
@@ -9553,13 +9565,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nJNappAKqb8",
-  "tag": "#JOPT010",
-  "titulo": "A Glória de Cristo (Capítulo 9) - John Owen",
+  "msg_id": "K-AM8iEj5-s",
+  "tag": "#JOPT011",
+  "titulo": "A Glória de Cristo (Capítulo 10) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 16.4,
-  "inicio": "2026-11-10 10:21:12",
+  "size_mb": 22.2,
+  "inicio": "2026-11-10 10:21:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
