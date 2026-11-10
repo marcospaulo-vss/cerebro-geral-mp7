@@ -1042,7 +1042,8 @@
   "RjtMgf3sCDM",
   "a5yRZGA2GUQ",
   "P3QYcUMUfoM",
-  "HHnXJyCjZLM"
+  "HHnXJyCjZLM",
+  "x5M4Dy3navc"
  ],
  "historico": [
   {
@@ -12483,6 +12484,17 @@
    "palavras": 7424,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/232-why-christ-died-a-sermon-on-romans-10-9-10.md",
+   "commit": "97af9b53"
+  },
+  {
+   "id": "x5M4Dy3navc",
+   "tag": "#LJRE233",
+   "titulo": "Results of the Resurrection - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:12:22",
+   "segundos": 10.7,
+   "palavras": 8446,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/233-results-of-the-resurrection-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12806,13 +12818,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "HHnXJyCjZLM",
-  "tag": "#LJRE232",
-  "titulo": "Why Christ Died - A Sermon on Romans 10:9-10",
+  "msg_id": "x5M4Dy3navc",
+  "tag": "#LJRE233",
+  "titulo": "Results of the Resurrection - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.5,
-  "inicio": "2026-11-10 12:11:50",
+  "size_mb": 101.0,
+  "inicio": "2026-11-10 12:12:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
