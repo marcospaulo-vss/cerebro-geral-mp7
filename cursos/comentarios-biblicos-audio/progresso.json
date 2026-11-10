@@ -1113,7 +1113,8 @@
   "AmEpqe8VXaE",
   "ZeYFiYeDlOc",
   "gBoktOtSdV0",
-  "mcZ7U7w_Zbs"
+  "mcZ7U7w_Zbs",
+  "jiwzOupsVMo"
  ],
  "historico": [
   {
@@ -13335,6 +13336,17 @@
    "palavras": 7165,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/303-character-of-unity-a-sermon-on-romans-12-5-6.md",
+   "commit": "54befb30"
+  },
+  {
+   "id": "jiwzOupsVMo",
+   "tag": "#LJRE304",
+   "titulo": "Spiritual Gifts (1) - A Sermon on Romans 12:6",
+   "fim": "2026-11-10 12:42:04",
+   "segundos": 7.8,
+   "palavras": 8154,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/304-spiritual-gifts-1-a-sermon-on-romans-12-6.md",
    "commit": ""
   }
  ],
@@ -13658,13 +13670,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mcZ7U7w_Zbs",
-  "tag": "#LJRE303",
-  "titulo": "Character of Unity - A Sermon on Romans 12:5-6",
+  "msg_id": "jiwzOupsVMo",
+  "tag": "#LJRE304",
+  "titulo": "Spiritual Gifts (1) - A Sermon on Romans 12:6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.1,
-  "inicio": "2026-11-10 12:41:35",
+  "size_mb": 94.3,
+  "inicio": "2026-11-10 12:41:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

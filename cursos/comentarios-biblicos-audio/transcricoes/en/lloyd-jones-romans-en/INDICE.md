@@ -312,7 +312,7 @@ atualizado: 2026-11-10
 | 301 | [The Body of Christ - A Sermon on Romans 12:3-5](301-the-body-of-christ-a-sermon-on-romans-12-3-5.md) | 49:39 | 7.514 | Legenda automática do YouTube (en-orig) |
 | 302 | [One Body - A Sermon on Romans 12:4-5](302-one-body-a-sermon-on-romans-12-4-5.md) | 52:11 | 7.991 | Legenda automática do YouTube (en-orig) |
 | 303 | [Character of Unity - A Sermon on Romans 12:5-6](303-character-of-unity-a-sermon-on-romans-12-5-6.md) | 49:11 | 7.165 | Legenda automática do YouTube (en-orig) |
-| 304 | Spiritual Gifts (1) - A Sermon on Romans 12:6 | 51:29 | na fila | |
+| 304 | [Spiritual Gifts (1) - A Sermon on Romans 12:6](304-spiritual-gifts-1-a-sermon-on-romans-12-6.md) | 51:29 | 8.154 | Legenda automática do YouTube (en-orig) |
 | 305 | Spiritual Gifts (2) - A Sermon on Romans 12:6 | 48:55 | na fila | |
 | 306 | Spiritual Gifts (3) - A Sermon on Romans 12:6 | 54:01 | na fila | |
 | 307 | Spiritual Gifts (4) - A Sermon on Romans 12:7-8 | 54:25 | na fila | |
