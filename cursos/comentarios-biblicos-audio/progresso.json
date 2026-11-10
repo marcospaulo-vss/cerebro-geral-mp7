@@ -710,7 +710,8 @@
   "Uy2jQvkCRpk",
   "TwOCAr5rWug",
   "Yk7IdD6VMZo",
-  "OZftyj2m94Y"
+  "OZftyj2m94Y",
+  "wETSOjZ42To"
  ],
  "historico": [
   {
@@ -8500,6 +8501,17 @@
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi-mc/015-salmo-15-os-tesouros-de-davi-c-h-spurgeon.md",
    "commit": "8b9c9457"
+  },
+  {
+   "id": "wETSOjZ42To",
+   "tag": "#LJRM144",
+   "titulo": "Romanos 8.9-11 (Sermão 142 - O Espírito Santo e Todos os Cristãos...) - D.  Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:40:33",
+   "segundos": 8.4,
+   "palavras": 5425,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-romanos/144-romanos-8-9-11-sermao-142-o-espirito-santo-e-todos-os-cristaos-d-marty.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -8780,25 +8792,36 @@
   "liOxAu6LG7I": true,
   "85p9p2DWckY": true,
   "vfogi3u7jJA": true,
-  "U7zgeCwraXM": true
+  "U7zgeCwraXM": true,
+  "wJEZ0p_iJs4": true,
+  "50Vl455EP-M": true,
+  "xNdrejgRUGo": true,
+  "UCCzJZkRmMk": true,
+  "D1jOzvg_-v0": true,
+  "2IhNlZy6F4c": true,
+  "DMdHXQHm3Jc": true,
+  "SwUUuIU6-x0": true,
+  "vjq_DKOpBvE": true,
+  "Kw573rNQthA": true,
+  "pG5I6UCQT-Q": true,
+  "2BQRrrtc35c": true,
+  "fr8rCUfiMbQ": true,
+  "3xP868tiC3k": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
- "pid": 76758,
+ "pid": 60607,
  "em_andamento": {
-  "msg_id": "wJEZ0p_iJs4",
-  "tag": "#LJRM130",
-  "titulo": "Romanos 7.13-25 (Sermão 129 - A Descrição que Paulo faz do Homem Regenerado..) D. Martyn Lloyd-Jones",
+  "msg_id": "wETSOjZ42To",
+  "tag": "#LJRM144",
+  "titulo": "Romanos 8.9-11 (Sermão 142 - O Espírito Santo e Todos os Cristãos...) - D.  Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Romanos (sermões)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 125.0,
-  "inicio": "2026-11-09 19:58:18",
-  "etapa": "⏸️ Pausado pelo Usuário"
+  "size_mb": 75.7,
+  "inicio": "2026-11-10 09:40:25",
+  "etapa": "🚀 Sincronizando Git"
  },
- "pausa": {
-  "motivo": "Pausado pelo usuário",
-  "ate": ""
- },
+ "pausa": null,
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,

@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-09
+atualizado: 2026-11-10
 ---
 
 # Matthew Henry · Comentário (trechos)
