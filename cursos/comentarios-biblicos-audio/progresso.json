@@ -1436,7 +1436,8 @@
   "GBQrgXy-Ato",
   "3q0GVFlam9Y",
   "wqvN2dMrUgs",
-  "4ge1n4xsPSQ"
+  "4ge1n4xsPSQ",
+  "QRYryvXm42Q"
  ],
  "historico": [
   {
@@ -17211,6 +17212,17 @@
    "palavras": 38743,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/006-commentary-on-the-epistle-to-the-philippians-by-john-calvin-read-by-da.md",
+   "commit": "d46fdc66"
+  },
+  {
+   "id": "QRYryvXm42Q",
+   "tag": "#LVCV007",
+   "titulo": "Commentary on the Epistle to the Colossians by John Calvin read by David Ronald | Full Audio Book",
+   "fim": "2026-11-10 14:50:03",
+   "segundos": 8.4,
+   "palavras": 35360,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/007-commentary-on-the-epistle-to-the-colossians-by-john-calvin-read-by-dav.md",
    "commit": ""
   }
  ],
@@ -17540,13 +17552,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4ge1n4xsPSQ",
-  "tag": "#LVCV006",
-  "titulo": "Commentary on the Epistle to the Philippians by John Calvin read by David Ronald | Full Audio Book",
+  "msg_id": "QRYryvXm42Q",
+  "tag": "#LVCV007",
+  "titulo": "Commentary on the Epistle to the Colossians by John Calvin read by David Ronald | Full Audio Book",
   "modulo": "Calvino · Romanos, Gálatas, Efésios, Filipenses, Colossenses (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 451.8,
-  "inicio": "2026-11-10 14:49:35",
+  "size_mb": 406.2,
+  "inicio": "2026-11-10 14:49:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
