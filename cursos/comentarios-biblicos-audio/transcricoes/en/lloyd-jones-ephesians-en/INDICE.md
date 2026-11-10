@@ -196,7 +196,7 @@ atualizado: 2026-11-10
 | 185 | [Faith and Experience - A Sermon on Ephesians 6:10-13](185-faith-and-experience-a-sermon-on-ephesians-6-10-13.md) | 50:17 | 7.597 | Legenda automática do YouTube (en-orig) |
 | 186 | [Physical. Psychological. Spiritual - A Sermon on Ephesians 6:10-13](186-physical-psychological-spiritual-a-sermon-on-ephesians-6-10-13.md) | 53:11 | 8.443 | Legenda automática do YouTube (en-orig) |
 | 187 | [True and False Assurance - A Sermon on Ephesians 6:10-13](187-true-and-false-assurance-a-sermon-on-ephesians-6-10-13.md) | 46:27 | 7.279 | Legenda automática do YouTube (en-orig) |
-| 188 | Attacks on Assurance (1) - A Sermon on Ephesians 6:10-13 | 42:43 | na fila | |
+| 188 | [Attacks on Assurance (1) - A Sermon on Ephesians 6:10-13](188-attacks-on-assurance-1-a-sermon-on-ephesians-6-10-13.md) | 42:43 | 6.868 | Legenda automática do YouTube (en-orig) |
 | 189 | Attacks on Assurance (2) - A Sermon on Ephesians 6:10-13 | 47:37 | na fila | |
 | 190 | Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13 | 46:43 | na fila | |
 | 191 | Quenching The Spirit (2) - A Sermon on Ephesians 6:10-13 | 48:49 | na fila | |
