@@ -865,7 +865,8 @@
   "C4eK-dCYxkg",
   "pOwWNHlnwuo",
   "Vk0w1WHDPbc",
-  "BBErO6LfyZ8"
+  "BBErO6LfyZ8",
+  "4NEB6GJcogI"
  ],
  "historico": [
   {
@@ -10359,6 +10360,17 @@
    "palavras": 7763,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/054-boasting-excluded-a-sermon-on-romans-3-27-31.md",
+   "commit": "2ad622ed"
+  },
+  {
+   "id": "4NEB6GJcogI",
+   "tag": "#LJRE055",
+   "titulo": "Distinctions Abolished - A Sermon on Romans 3:29-31",
+   "fim": "2026-11-10 10:58:48",
+   "segundos": 9.5,
+   "palavras": 6144,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/055-distinctions-abolished-a-sermon-on-romans-3-29-31.md",
    "commit": ""
   }
  ],
@@ -10681,13 +10693,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BBErO6LfyZ8",
-  "tag": "#LJRE054",
-  "titulo": "Boasting Excluded - A Sermon on Romans 3:27-31",
+  "msg_id": "4NEB6GJcogI",
+  "tag": "#LJRE055",
+  "titulo": "Distinctions Abolished - A Sermon on Romans 3:29-31",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.2,
-  "inicio": "2026-11-10 10:58:18",
+  "size_mb": 80.6,
+  "inicio": "2026-11-10 10:58:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
