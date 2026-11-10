@@ -1056,7 +1056,8 @@
   "ZM1y8IwGJs4",
   "Nlf_QVfh_Y4",
   "DyBcqCucWDI",
-  "CyGPu7vaRZ0"
+  "CyGPu7vaRZ0",
+  "w5-atFNBSM0"
  ],
  "historico": [
   {
@@ -12651,6 +12652,17 @@
    "palavras": 7165,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/246-why-preaching-a-sermon-on-romans-10-14-17.md",
+   "commit": "15c71fdf"
+  },
+  {
+   "id": "w5-atFNBSM0",
+   "tag": "#LJRE247",
+   "titulo": "Called to Preach (1) - A Sermon on Romans 10:14-17",
+   "fim": "2026-11-10 12:22:22",
+   "segundos": 9.7,
+   "palavras": 7523,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/247-called-to-preach-1-a-sermon-on-romans-10-14-17.md",
    "commit": ""
   }
  ],
@@ -12974,13 +12986,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "CyGPu7vaRZ0",
-  "tag": "#LJRE246",
-  "titulo": "Why Preaching? - A Sermon on Romans 10:14-17",
+  "msg_id": "w5-atFNBSM0",
+  "tag": "#LJRE247",
+  "titulo": "Called to Preach (1) - A Sermon on Romans 10:14-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.9,
-  "inicio": "2026-11-10 12:21:52",
+  "size_mb": 88.8,
+  "inicio": "2026-11-10 12:22:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
