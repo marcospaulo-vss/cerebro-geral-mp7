@@ -1245,7 +1245,8 @@
   "SBZjuI636hk",
   "eCiLCp_HEnw",
   "36PyWe2RgyY",
-  "dRpGlXSi9xw"
+  "dRpGlXSi9xw",
+  "WSPzbOYfJRc"
  ],
  "historico": [
   {
@@ -14919,6 +14920,17 @@
    "palavras": 6635,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/074-the-mystery-of-christ-a-sermon-on-ephesians-3-2-7.md",
+   "commit": "7251d069"
+  },
+  {
+   "id": "WSPzbOYfJRc",
+   "tag": "#LJEE075",
+   "titulo": "Two Mysteries – Jew, Gentile - A Sermon on Ephesians 3:2-7",
+   "fim": "2026-11-10 13:33:58",
+   "segundos": 8.4,
+   "palavras": 7107,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/075-two-mysteries-jew-gentile-a-sermon-on-ephesians-3-2-7.md",
    "commit": ""
   }
  ],
@@ -15247,13 +15259,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dRpGlXSi9xw",
-  "tag": "#LJEE074",
-  "titulo": "The Mystery of Christ - A Sermon on Ephesians 3:2-7",
+  "msg_id": "WSPzbOYfJRc",
+  "tag": "#LJEE075",
+  "titulo": "Two Mysteries – Jew, Gentile - A Sermon on Ephesians 3:2-7",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.8,
-  "inicio": "2026-11-10 13:33:28",
+  "size_mb": 89.0,
+  "inicio": "2026-11-10 13:33:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
