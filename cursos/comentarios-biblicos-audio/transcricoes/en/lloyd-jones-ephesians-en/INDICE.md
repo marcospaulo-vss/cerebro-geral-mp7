@@ -23,7 +23,7 @@ atualizado: 2026-11-10
 | 12 | [In the Beloved - Ephesians 1:6](012-in-the-beloved-ephesians-1-6.md) | 43:25 | 5.933 | Legenda automática do YouTube (en-orig) |
 | 13 | [Redemption - Ephesians 1:7](013-redemption-ephesians-1-7.md) | 45:33 | 6.432 | Legenda automática do YouTube (en-orig) |
 | 14 | [Through His Blood - Ephesians 1:7](014-through-his-blood-ephesians-1-7.md) | 45:29 | 6.448 | Legenda automática do YouTube (en-orig) |
-| 15 | The Riches of His Grace (1) - Ephesians 1:7 | 44:27 | na fila | |
+| 15 | [The Riches of His Grace (1) - Ephesians 1:7](015-the-riches-of-his-grace-1-ephesians-1-7.md) | 44:27 | 6.630 | Legenda automática do YouTube (en-orig) |
 | 16 | The Mystery of His Will - Ephesians 1:8-9 | 44:39 | na fila | |
 | 17 | All Things Reunited in Christ - Ephesians 1:10 | 49:41 | na fila | |
 | 18 | We ... Ye Also - Ephesians 1:11 | 47:43 | na fila | |

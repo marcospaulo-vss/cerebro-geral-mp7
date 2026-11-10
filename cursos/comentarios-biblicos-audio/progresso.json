@@ -1186,7 +1186,8 @@
   "_tJzMf6B47U",
   "MiIkxoO6hy8",
   "ZSJlLNuqCH4",
-  "-I2dmx7o9QM"
+  "-I2dmx7o9QM",
+  "kYJB1ULtnMs"
  ],
  "historico": [
   {
@@ -14211,6 +14212,17 @@
    "palavras": 6448,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/014-through-his-blood-ephesians-1-7.md",
+   "commit": "640e10cb"
+  },
+  {
+   "id": "kYJB1ULtnMs",
+   "tag": "#LJEE015",
+   "titulo": "The Riches of His Grace (1) - Ephesians 1:7",
+   "fim": "2026-11-10 13:13:18",
+   "segundos": 8.6,
+   "palavras": 6630,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/015-the-riches-of-his-grace-1-ephesians-1-7.md",
    "commit": ""
   }
  ],
@@ -14538,13 +14550,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-I2dmx7o9QM",
-  "tag": "#LJEE014",
-  "titulo": "Through His Blood - Ephesians 1:7",
+  "msg_id": "kYJB1ULtnMs",
+  "tag": "#LJEE015",
+  "titulo": "The Riches of His Grace (1) - Ephesians 1:7",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.3,
-  "inicio": "2026-11-10 13:12:50",
+  "size_mb": 81.4,
+  "inicio": "2026-11-10 13:13:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
