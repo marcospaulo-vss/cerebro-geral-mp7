@@ -979,7 +979,8 @@
   "C2TiueJR3wo",
   "LVaPku-PX8g",
   "s_4OBJ_rrmI",
-  "ASc-3sRKZh0"
+  "ASc-3sRKZh0",
+  "IbVsiJOD-lc"
  ],
  "historico": [
   {
@@ -11727,6 +11728,17 @@
    "palavras": 8915,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/169-the-mystery-of-prayer-a-sermon-on-romans-8-26-27.md",
+   "commit": "295762d8"
+  },
+  {
+   "id": "IbVsiJOD-lc",
+   "tag": "#LJRE170",
+   "titulo": "Working for Our Good - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:48:50",
+   "segundos": 11.2,
+   "palavras": 7676,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/170-working-for-our-good-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12050,13 +12062,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ASc-3sRKZh0",
-  "tag": "#LJRE169",
-  "titulo": "The Mystery of Prayer - A Sermon on Romans 8:26-27",
+  "msg_id": "IbVsiJOD-lc",
+  "tag": "#LJRE170",
+  "titulo": "Working for Our Good - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 101.7,
-  "inicio": "2026-11-10 11:48:19",
+  "size_mb": 90.7,
+  "inicio": "2026-11-10 11:48:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
