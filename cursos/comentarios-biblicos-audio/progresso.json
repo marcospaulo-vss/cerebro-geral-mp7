@@ -1129,7 +1129,8 @@
   "Hx2-ZXnDUek",
   "ffm_yKv9FgE",
   "g6Sd8yC7mQc",
-  "ULyhlTEXVoU"
+  "ULyhlTEXVoU",
+  "PXXn_GHWlcU"
  ],
  "historico": [
   {
@@ -13527,6 +13528,17 @@
    "palavras": 7664,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/320-wisdom-and-knowledge-a-sermon-on-romans-12-16.md",
+   "commit": "82acb88c"
+  },
+  {
+   "id": "PXXn_GHWlcU",
+   "tag": "#LJRE321",
+   "titulo": "Be Different - A Sermon on Romans 12:17-18",
+   "fim": "2026-11-10 12:52:47",
+   "segundos": 8.9,
+   "palavras": 8025,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/321-be-different-a-sermon-on-romans-12-17-18.md",
    "commit": ""
   }
  ],
@@ -13851,13 +13863,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ULyhlTEXVoU",
-  "tag": "#LJRE320",
-  "titulo": "Wisdom and Knowledge - A Sermon on Romans 12:16",
+  "msg_id": "PXXn_GHWlcU",
+  "tag": "#LJRE321",
+  "titulo": "Be Different - A Sermon on Romans 12:17-18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.0,
-  "inicio": "2026-11-10 12:52:19",
+  "size_mb": 91.6,
+  "inicio": "2026-11-10 12:52:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

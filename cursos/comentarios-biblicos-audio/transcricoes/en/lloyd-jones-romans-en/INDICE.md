@@ -329,7 +329,7 @@ atualizado: 2026-11-10
 | 318 | [Practical Christianity (1) - A Sermon on Romans 12:14-15](318-practical-christianity-1-a-sermon-on-romans-12-14-15.md) | 48:53 | 7.735 | Legenda automática do YouTube (en-orig) |
 | 319 | [Practical Christianity (2) - A Sermon on Romans 12:15-16](319-practical-christianity-2-a-sermon-on-romans-12-15-16.md) | 51:03 | 7.974 | Legenda automática do YouTube (en-orig) |
 | 320 | [Wisdom and Knowledge - A Sermon on Romans 12:16](320-wisdom-and-knowledge-a-sermon-on-romans-12-16.md) | 49:41 | 7.664 | Legenda automática do YouTube (en-orig) |
-| 321 | Be Different - A Sermon on Romans 12:17-18 | 50:01 | na fila | |
+| 321 | [Be Different - A Sermon on Romans 12:17-18](321-be-different-a-sermon-on-romans-12-17-18.md) | 50:01 | 8.025 | Legenda automática do YouTube (en-orig) |
 | 322 | God's Wrath, Not Man's - A Sermon on Romans 12:19-20 | 53:55 | na fila | |
 | 323 | Overcoming Evil - A Sermon on Romans 12:20-21 | 54:51 | na fila | |
 | 324 | Relationships - A Sermon on Romans 13:1-7 | 46:47 | na fila | |
