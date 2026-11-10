@@ -1296,7 +1296,8 @@
   "fOaX3BeRASI",
   "J3SD-FMflnE",
   "u_qIw2OMfZ8",
-  "hqnUEXjwKTc"
+  "hqnUEXjwKTc",
+  "07sU1BmNzkY"
  ],
  "historico": [
   {
@@ -15531,6 +15532,17 @@
    "palavras": 6854,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/126-putting-on-the-new-man-a-sermon-on-ephesians-4-25.md",
+   "commit": "1b37cdf7"
+  },
+  {
+   "id": "07sU1BmNzkY",
+   "tag": "#LJEE127",
+   "titulo": "Putting Away Lying - A Sermon on Ephesians 4:25",
+   "fim": "2026-11-10 13:51:57",
+   "segundos": 10.4,
+   "palavras": 6369,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/127-putting-away-lying-a-sermon-on-ephesians-4-25.md",
    "commit": ""
   }
  ],
@@ -15860,13 +15872,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hqnUEXjwKTc",
-  "tag": "#LJEE126",
-  "titulo": "Putting on the New Man - A Sermon on Ephesians 4:25",
+  "msg_id": "07sU1BmNzkY",
+  "tag": "#LJEE127",
+  "titulo": "Putting Away Lying - A Sermon on Ephesians 4:25",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.6,
-  "inicio": "2026-11-10 13:51:26",
+  "size_mb": 84.1,
+  "inicio": "2026-11-10 13:51:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
