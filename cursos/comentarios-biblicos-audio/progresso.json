@@ -1238,7 +1238,8 @@
   "6RNETZBhOYI",
   "nx6RcH1i7Io",
   "sbhX-A7GQv8",
-  "hZqn_NGsorE"
+  "hZqn_NGsorE",
+  "cT5yu0zUS4Q"
  ],
  "historico": [
   {
@@ -14835,6 +14836,17 @@
    "palavras": 6264,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/067-the-only-foundation-ephesians-2-20-22.md",
+   "commit": "8cc5864c"
+  },
+  {
+   "id": "cT5yu0zUS4Q",
+   "tag": "#LJEE068",
+   "titulo": "Fitly Framed Together - A Sermon on Ephesians 2:20-22",
+   "fim": "2026-11-10 13:31:34",
+   "segundos": 8.6,
+   "palavras": 6628,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/068-fitly-framed-together-a-sermon-on-ephesians-2-20-22.md",
    "commit": ""
   }
  ],
@@ -15163,13 +15175,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hZqn_NGsorE",
-  "tag": "#LJEE067",
-  "titulo": "The Only Foundation - Ephesians 2:20-22",
+  "msg_id": "cT5yu0zUS4Q",
+  "tag": "#LJEE068",
+  "titulo": "Fitly Framed Together - A Sermon on Ephesians 2:20-22",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.7,
-  "inicio": "2026-11-10 13:31:00",
+  "size_mb": 86.5,
+  "inicio": "2026-11-10 13:31:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
