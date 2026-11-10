@@ -13,7 +13,7 @@ atualizado: 2026-11-10
 | 2 | [Saints ... and Faithful in Christ Jesus - Ephesians 1:1](002-saints-and-faithful-in-christ-jesus-ephesians-1-1.md) | 45:57 | 6.923 | Legenda automática do YouTube (en-orig) |
 | 3 | [Grace; Peace; Glory - Ephesians 1:2](003-grace-peace-glory-ephesians-1-2.md) | 45:23 | 6.749 | Legenda automática do YouTube (en-orig) |
 | 4 | [The Everlasting Covenant - Ephesians 1:3](004-the-everlasting-covenant-ephesians-1-3.md) | 46:45 | 6.933 | Legenda automática do YouTube (en-orig) |
-| 5 | All Spiritual blessings ... - Ephesians 1:3 | 45:17 | na fila | |
+| 5 | [All Spiritual blessings ... - Ephesians 1:3](005-all-spiritual-blessings-ephesians-1-3.md) | 45:17 | 6.863 | Legenda automática do YouTube (en-orig) |
 | 6 | In Heavenly Places - Ephesians 1:3 | 47:19 | na fila | |
 | 7 | Chosen in Him - Ephesians 1:4 | 45:59 | na fila | |
 | 8 | Adoption – A Sermon on Ephesians 1:5 | 46:15 | na fila | |
