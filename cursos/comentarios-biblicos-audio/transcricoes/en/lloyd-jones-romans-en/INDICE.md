@@ -143,7 +143,7 @@ atualizado: 2026-11-10
 | 132 | [A Call for Action - A Sermon on Romans 8:12-13](132-a-call-for-action-a-sermon-on-romans-8-12-13.md) | 44:45 | 6.761 | Legenda automática do YouTube (en-orig) |
 | 133 | [The Way of Sanctification - A Sermon on Romans 8:12-13](133-the-way-of-sanctification-a-sermon-on-romans-8-12-13.md) | 1:00:35 | 9.736 | Legenda automática do YouTube (en-orig) |
 | 134 | [Sin and the Christian - A Sermon on Romans 8:12-13](134-sin-and-the-christian-a-sermon-on-romans-8-12-13.md) | 55:51 | 8.876 | Legenda automática do YouTube (en-orig) |
-| 135 | Sin and the Body - A Sermon on Romans 8:12-13 | 59:09 | na fila | |
+| 135 | [Sin and the Body - A Sermon on Romans 8:12-13](135-sin-and-the-body-a-sermon-on-romans-8-12-13.md) | 59:09 | 9.307 | Legenda automática do YouTube (en-orig) |
 | 136 | Sons of The Living God - A Sermon on Romans 8:14 | 46:17 | na fila | |
 | 137 | The Father's Children - A Sermon on Romans 8:14 | 45:05 | na fila | |
 | 138 | Leading and Guidance - A Sermon on Romans 8:14 | 50:01 | na fila | |

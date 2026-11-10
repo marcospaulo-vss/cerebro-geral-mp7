@@ -944,7 +944,8 @@
   "ZD-LP8o9sy0",
   "WCbFkJ4Hso8",
   "FI4995bWGrA",
-  "8jocyWjIpWs"
+  "8jocyWjIpWs",
+  "GwpvUIsQn04"
  ],
  "historico": [
   {
@@ -11307,6 +11308,17 @@
    "palavras": 8876,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/134-sin-and-the-christian-a-sermon-on-romans-8-12-13.md",
+   "commit": "9887e887"
+  },
+  {
+   "id": "GwpvUIsQn04",
+   "tag": "#LJRE135",
+   "titulo": "Sin and the Body - A Sermon on Romans 8:12-13",
+   "fim": "2026-11-10 11:36:46",
+   "segundos": 8.4,
+   "palavras": 9307,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/135-sin-and-the-body-a-sermon-on-romans-8-12-13.md",
    "commit": ""
   }
  ],
@@ -11630,13 +11642,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8jocyWjIpWs",
-  "tag": "#LJRE134",
-  "titulo": "Sin and the Christian - A Sermon on Romans 8:12-13",
+  "msg_id": "GwpvUIsQn04",
+  "tag": "#LJRE135",
+  "titulo": "Sin and the Body - A Sermon on Romans 8:12-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 102.3,
-  "inicio": "2026-11-10 11:36:19",
+  "size_mb": 108.3,
+  "inicio": "2026-11-10 11:36:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
