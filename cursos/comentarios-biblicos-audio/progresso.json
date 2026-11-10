@@ -1499,7 +1499,8 @@
   "9DHNBRdm6mY",
   "WB898UWPyIA",
   "Pc7lsSAYSCQ",
-  "OdjwfDGwfTM"
+  "OdjwfDGwfTM",
+  "viMD5s09FsM"
  ],
  "historico": [
   {
@@ -17967,11 +17968,21 @@
    "palavras": 4359,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/008-joao-batista-mt-3-1-6-matthew-henry-1662-1714.md",
+   "commit": "96b7c7e3"
+  },
+  {
+   "id": "viMD5s09FsM",
+   "tag": "#MHMT009",
+   "titulo": "A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 17:18:10",
+   "segundos": 390.5,
+   "palavras": 3299,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/009-a-pregacao-de-joao-batista-mt-3-7-12-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "viMD5s09FsM": true,
   "S8eXyrdHlMQ": true,
   "zzdQ0P9sk7c": true,
   "OqhN-7R52SA": true,
@@ -18255,13 +18266,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "OdjwfDGwfTM",
-  "tag": "#MHMT008",
-  "titulo": "João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714)",
+  "msg_id": "viMD5s09FsM",
+  "tag": "#MHMT009",
+  "titulo": "A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 57.5,
-  "inicio": "2026-11-10 17:00:47",
+  "size_mb": 45.3,
+  "inicio": "2026-11-10 17:11:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18269,6 +18280,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 30415,
- "whisper_proc_s": 7225
+ "whisper_audio_s": 31901,
+ "whisper_proc_s": 7607
 }
