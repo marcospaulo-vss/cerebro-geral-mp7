@@ -1104,7 +1104,8 @@
   "bd1sclaf-d4",
   "atU5-RGYurc",
   "mlCRQKWVMNg",
-  "-pRjSG0e_KI"
+  "-pRjSG0e_KI",
+  "y1-s17M6_ds"
  ],
  "historico": [
   {
@@ -13227,6 +13228,17 @@
    "palavras": 7448,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/294-the-world-1-a-sermon-on-romans-12-1-2.md",
+   "commit": "d6b5dafa"
+  },
+  {
+   "id": "y1-s17M6_ds",
+   "tag": "#LJRE295",
+   "titulo": "The World (2) - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:38:59",
+   "segundos": 8.5,
+   "palavras": 9152,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/295-the-world-2-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13550,13 +13562,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-pRjSG0e_KI",
-  "tag": "#LJRE294",
-  "titulo": "The World (1) - A Sermon on Romans 12:1-2",
+  "msg_id": "y1-s17M6_ds",
+  "tag": "#LJRE295",
+  "titulo": "The World (2) - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.8,
-  "inicio": "2026-11-10 12:38:28",
+  "size_mb": 104.2,
+  "inicio": "2026-11-10 12:38:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

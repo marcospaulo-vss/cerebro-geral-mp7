@@ -303,7 +303,7 @@ atualizado: 2026-11-10
 | 292 | [A Living Sacrifice - A Sermon on Romans 12:1-2](292-a-living-sacrifice-a-sermon-on-romans-12-1-2.md) | 49:59 | 7.563 | Legenda automática do YouTube (en-orig) |
 | 293 | [Spiritual Worship - A Sermon on Romans 12:1-2](293-spiritual-worship-a-sermon-on-romans-12-1-2.md) | 50:45 | 7.763 | Legenda automática do YouTube (en-orig) |
 | 294 | [The World (1) - A Sermon on Romans 12:1-2](294-the-world-1-a-sermon-on-romans-12-1-2.md) | 49:03 | 7.448 | Legenda automática do YouTube (en-orig) |
-| 295 | The World (2) - A Sermon on Romans 12:1-2 | 56:53 | na fila | |
+| 295 | [The World (2) - A Sermon on Romans 12:1-2](295-the-world-2-a-sermon-on-romans-12-1-2.md) | 56:53 | 9.152 | Legenda automática do YouTube (en-orig) |
 | 296 | Renewal of the Mind (1) - A Sermon on Romans 12:1-2 | 50:37 | na fila | |
 | 297 | Renewal of the Mind (2) - A Sermon on Romans 12:1-2 | 50:25 | na fila | |
 | 298 | Renewal of the Mind (3) - A Sermon on Romans 12:1-2 | 55:55 | na fila | |
