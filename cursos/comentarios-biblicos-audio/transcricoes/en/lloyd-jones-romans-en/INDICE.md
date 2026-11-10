@@ -237,7 +237,7 @@ atualizado: 2026-11-10
 | 226 | [Submit to God's Righteousness - A Sermon on Romans 10:1-3](226-submit-to-god-s-righteousness-a-sermon-on-romans-10-1-3.md) | 1:00:15 | 8.816 | Legenda automática do YouTube (en-orig) |
 | 227 | [Christ. the End of the Law - A Sermon on Romans 10:4](227-christ-the-end-of-the-law-a-sermon-on-romans-10-4.md) | 50:17 | 7.413 | Legenda automática do YouTube (en-orig) |
 | 228 | [Righteousness by Law - A Sermon on Romans 10:5](228-righteousness-by-law-a-sermon-on-romans-10-5.md) | 49:09 | 7.632 | Legenda automática do YouTube (en-orig) |
-| 229 | Righteousness by Faith - A Sermon on Romans 10:5-8 | 50:33 | na fila | |
+| 229 | [Righteousness by Faith - A Sermon on Romans 10:5-8](229-righteousness-by-faith-a-sermon-on-romans-10-5-8.md) | 50:33 | 8.177 | Legenda automática do YouTube (en-orig) |
 | 230 | Jesus is Lord (1) - A Sermon on Romans 10:9-10 | 51:33 | na fila | |
 | 231 | Jesus is Lord (2) - A Sermon on Romans 10:9-10 | 49:45 | na fila | |
 | 232 | Why Christ Died - A Sermon on Romans 10:9-10 | 46:41 | na fila | |

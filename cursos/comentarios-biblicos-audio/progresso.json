@@ -1038,7 +1038,8 @@
   "NneOR-xWzWk",
   "NUoQ-3RMmeI",
   "yP7UdHjbW14",
-  "3XHjJJmYynw"
+  "3XHjJJmYynw",
+  "RjtMgf3sCDM"
  ],
  "historico": [
   {
@@ -12435,6 +12436,17 @@
    "palavras": 7632,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/228-righteousness-by-law-a-sermon-on-romans-10-5.md",
+   "commit": "f6c86ad7"
+  },
+  {
+   "id": "RjtMgf3sCDM",
+   "tag": "#LJRE229",
+   "titulo": "Righteousness by Faith - A Sermon on Romans 10:5-8",
+   "fim": "2026-11-10 12:10:54",
+   "segundos": 9.1,
+   "palavras": 8177,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/229-righteousness-by-faith-a-sermon-on-romans-10-5-8.md",
    "commit": ""
   }
  ],
@@ -12758,13 +12770,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3XHjJJmYynw",
-  "tag": "#LJRE228",
-  "titulo": "Righteousness by Law - A Sermon on Romans 10:5",
+  "msg_id": "RjtMgf3sCDM",
+  "tag": "#LJRE229",
+  "titulo": "Righteousness by Faith - A Sermon on Romans 10:5-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.0,
-  "inicio": "2026-11-10 12:10:22",
+  "size_mb": 92.6,
+  "inicio": "2026-11-10 12:10:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
