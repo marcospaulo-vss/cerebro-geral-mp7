@@ -1041,7 +1041,8 @@
   "3XHjJJmYynw",
   "RjtMgf3sCDM",
   "a5yRZGA2GUQ",
-  "P3QYcUMUfoM"
+  "P3QYcUMUfoM",
+  "HHnXJyCjZLM"
  ],
  "historico": [
   {
@@ -12471,6 +12472,17 @@
    "palavras": 7831,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/231-jesus-is-lord-2-a-sermon-on-romans-10-9-10.md",
+   "commit": "a9ea389c"
+  },
+  {
+   "id": "HHnXJyCjZLM",
+   "tag": "#LJRE232",
+   "titulo": "Why Christ Died - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:12:00",
+   "segundos": 10.0,
+   "palavras": 7424,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/232-why-christ-died-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12794,13 +12806,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "P3QYcUMUfoM",
-  "tag": "#LJRE231",
-  "titulo": "Jesus is Lord (2) - A Sermon on Romans 10:9-10",
+  "msg_id": "HHnXJyCjZLM",
+  "tag": "#LJRE232",
+  "titulo": "Why Christ Died - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.1,
-  "inicio": "2026-11-10 12:11:26",
+  "size_mb": 85.5,
+  "inicio": "2026-11-10 12:11:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
