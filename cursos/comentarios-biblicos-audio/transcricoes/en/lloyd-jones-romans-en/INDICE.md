@@ -352,7 +352,7 @@ atualizado: 2026-11-10
 | 341 | [The Christian's Future - A Sermon on Romans 13:11-14](341-the-christian-s-future-a-sermon-on-romans-13-11-14.md) | 49:51 | 7.457 | Legenda automática do YouTube (en-orig) |
 | 342 | [Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14](342-strangers-and-pilgrims-1-a-sermon-on-romans-13-11-14.md) | 47:33 | 7.325 | Legenda automática do YouTube (en-orig) |
 | 343 | [Strangers and Pilgrims (2) - A Sermon on Romans 13:11-14](343-strangers-and-pilgrims-2-a-sermon-on-romans-13-11-14.md) | 47:43 | 7.533 | Legenda automática do YouTube (en-orig) |
-| 344 | Christ's Return - A Sermon on Romans 13:11-14 | 46:15 | na fila | |
+| 344 | [Christ's Return - A Sermon on Romans 13:11-14](344-christ-s-return-a-sermon-on-romans-13-11-14.md) | 46:15 | 7.513 | Legenda automática do YouTube (en-orig) |
 | 345 | The Armour of Light - A Sermon on Romans 13:11-14 | 47:53 | na fila | |
 | 346 | Weak in the Faith (1) - A Sermon on Romans 14:1 | 49:29 | na fila | |
 | 347 | Weak in the Faith (2) - A Sermon on Romans 14:1-4 | 51:23 | na fila | |
