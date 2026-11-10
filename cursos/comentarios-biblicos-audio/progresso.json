@@ -892,7 +892,8 @@
   "JTqMKDVuStU",
   "a9kgJVENIrA",
   "aQ0OCkDn2iQ",
-  "nMXQ6uumV0s"
+  "nMXQ6uumV0s",
+  "rk90OJw3roE"
  ],
  "historico": [
   {
@@ -10683,6 +10684,17 @@
    "palavras": 5706,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/081-made-alive-in-christ-a-sermon-on-romans-5-12.md",
+   "commit": "d8097609"
+  },
+  {
+   "id": "rk90OJw3roE",
+   "tag": "#LJRE082",
+   "titulo": "The Gift of Righteousness - A Sermon on Romans 5:16-17",
+   "fim": "2026-11-10 11:07:56",
+   "segundos": 8.7,
+   "palavras": 6682,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/082-the-gift-of-righteousness-a-sermon-on-romans-5-16-17.md",
    "commit": ""
   }
  ],
@@ -11005,13 +11017,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nMXQ6uumV0s",
-  "tag": "#LJRE081",
-  "titulo": "Made Alive in Christ - A Sermon on Romans 5:12",
+  "msg_id": "rk90OJw3roE",
+  "tag": "#LJRE082",
+  "titulo": "The Gift of Righteousness - A Sermon on Romans 5:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 74.2,
-  "inicio": "2026-11-10 11:07:28",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 11:07:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
