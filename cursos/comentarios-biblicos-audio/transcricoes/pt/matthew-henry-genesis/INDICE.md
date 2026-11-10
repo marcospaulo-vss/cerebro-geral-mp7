@@ -47,7 +47,7 @@ atualizado: 2026-11-10
 | 36 | [Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714)](036-os-cinco-patriarcas-anteriores-ao-diluvio-gn-5-6-20-matthew-henry-1662.md) | 10:39 | 1.080 | Legenda automática do YouTube (pt-orig) |
 | 37 | [O Traslado de Enoque (Gn 5.21-24) - Matthew Henry (1662 - 1714)](037-o-traslado-de-enoque-gn-5-21-24-matthew-henry-1662-1714.md) | 12:45 | 1.496 | Legenda automática do YouTube (pt-orig) |
 | 38 | [Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714)](038-metusalem-gn-5-25-27-matthew-henry-1662-1714.md) | 04:15 | 362 | Legenda automática do YouTube (pt-orig) |
-| 39 | O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714) | 06:00 | na fila | |
+| 39 | [O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714)](039-o-relato-de-noe-gn-5-28-32-matthew-henry-1662-1714.md) | 06:00 | 606 | Whisper local (large-v3-turbo) |
 | 40 | [A Depravação do Mundo (Gn 6.1.2) - Matthew Henry (1662 - 1714)](040-a-depravacao-do-mundo-gn-6-1-2-matthew-henry-1662-1714.md) | 06:28 | 615 | Legenda automática do YouTube (pt-orig) |
 | 41 | A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714) | 05:47 | na fila | |
 | 42 | A Depravação do Mundo (Gn 6.4,5) - Matthew Henry (1662 - 1714) | 08:19 | na fila | |

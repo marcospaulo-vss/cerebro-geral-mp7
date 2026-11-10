@@ -1454,7 +1454,8 @@
   "bJuAEVM6NyE",
   "1vBdqWokKSQ",
   "rvr1MVGl-fA",
-  "5uRnRFHFFgs"
+  "5uRnRFHFFgs",
+  "3-r84uwd5xc"
  ],
  "historico": [
   {
@@ -17427,11 +17428,21 @@
    "palavras": 1101,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/028-caim-e-abel-gn-4-8-matthew-henry-1662-1714.md",
+   "commit": "17e4dbac"
+  },
+  {
+   "id": "3-r84uwd5xc",
+   "tag": "#MHGN039",
+   "titulo": "O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 14:59:41",
+   "segundos": 52.8,
+   "palavras": 606,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/039-o-relato-de-noe-gn-5-28-32-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "3-r84uwd5xc": true,
   "LhecftYi49w": true,
   "zcTPdWrXV9E": true,
   "tGWCI3G1evk": true,
@@ -17760,13 +17771,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "5uRnRFHFFgs",
-  "tag": "#MHGN028",
-  "titulo": "Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714)",
+  "msg_id": "3-r84uwd5xc",
+  "tag": "#MHGN039",
+  "titulo": "O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 17.3,
-  "inicio": "2026-11-10 14:57:11",
+  "size_mb": 11.0,
+  "inicio": "2026-11-10 14:58:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17774,6 +17785,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 568,
- "whisper_proc_s": 77
+ "whisper_audio_s": 928,
+ "whisper_proc_s": 125
 }
