@@ -1189,7 +1189,8 @@
   "-I2dmx7o9QM",
   "kYJB1ULtnMs",
   "sKzS8sqRW5g",
-  "FJ3vSBe0-1Q"
+  "FJ3vSBe0-1Q",
+  "dri_43M0fuQ"
  ],
  "historico": [
   {
@@ -14247,6 +14248,17 @@
    "palavras": 7232,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/017-all-things-reunited-in-christ-ephesians-1-10.md",
+   "commit": "2f8c43d4"
+  },
+  {
+   "id": "dri_43M0fuQ",
+   "tag": "#LJEE018",
+   "titulo": "We ... Ye Also - Ephesians 1:11",
+   "fim": "2026-11-10 13:14:19",
+   "segundos": 8.5,
+   "palavras": 6887,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/018-we-ye-also-ephesians-1-11.md",
    "commit": ""
   }
  ],
@@ -14574,13 +14586,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FJ3vSBe0-1Q",
-  "tag": "#LJEE017",
-  "titulo": "All Things Reunited in Christ - Ephesians 1:10",
+  "msg_id": "dri_43M0fuQ",
+  "tag": "#LJEE018",
+  "titulo": "We ... Ye Also - Ephesians 1:11",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.0,
-  "inicio": "2026-11-10 13:13:49",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 13:14:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

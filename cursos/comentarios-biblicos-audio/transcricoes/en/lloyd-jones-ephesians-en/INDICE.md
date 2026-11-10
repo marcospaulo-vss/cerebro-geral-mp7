@@ -26,7 +26,7 @@ atualizado: 2026-11-10
 | 15 | [The Riches of His Grace (1) - Ephesians 1:7](015-the-riches-of-his-grace-1-ephesians-1-7.md) | 44:27 | 6.630 | Legenda automática do YouTube (en-orig) |
 | 16 | [The Mystery of His Will - Ephesians 1:8-9](016-the-mystery-of-his-will-ephesians-1-8-9.md) | 44:39 | 6.410 | Legenda automática do YouTube (en-orig) |
 | 17 | [All Things Reunited in Christ - Ephesians 1:10](017-all-things-reunited-in-christ-ephesians-1-10.md) | 49:41 | 7.232 | Legenda automática do YouTube (en-orig) |
-| 18 | We ... Ye Also - Ephesians 1:11 | 47:43 | na fila | |
+| 18 | [We ... Ye Also - Ephesians 1:11](018-we-ye-also-ephesians-1-11.md) | 47:43 | 6.887 | Legenda automática do YouTube (en-orig) |
 | 19 | The Counsel of His Own Will - Ephesians 1:11-14 | 45:27 | na fila | |
 | 20 | Heard. Believed. Trusted - Ephesians 1:11-14 | 43:45 | na fila | |
 | 21 | Sealed with the Spirit - Ephesians 1:13 | 45:59 | na fila | |
