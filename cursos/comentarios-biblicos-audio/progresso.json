@@ -1275,7 +1275,8 @@
   "qEI2mqUgNo8",
   "3Ea3xbrCXKI",
   "IH6GzPH7hyE",
-  "OgIi2ip7gRQ"
+  "OgIi2ip7gRQ",
+  "cFA0bkawVwc"
  ],
  "historico": [
   {
@@ -15279,6 +15280,17 @@
    "palavras": 6244,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/104-one-lord-a-sermon-on-ephesians-4-5.md",
+   "commit": "58c4752d"
+  },
+  {
+   "id": "cFA0bkawVwc",
+   "tag": "#LJEE105",
+   "titulo": "One Faith - A Sermon on Ephesians 4:5",
+   "fim": "2026-11-10 13:44:25",
+   "segundos": 9.1,
+   "palavras": 6767,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/105-one-faith-a-sermon-on-ephesians-4-5.md",
    "commit": ""
   }
  ],
@@ -15607,13 +15619,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "OgIi2ip7gRQ",
-  "tag": "#LJEE104",
-  "titulo": "One Lord - A Sermon on Ephesians 4:5",
+  "msg_id": "cFA0bkawVwc",
+  "tag": "#LJEE105",
+  "titulo": "One Faith - A Sermon on Ephesians 4:5",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.5,
-  "inicio": "2026-11-10 13:43:56",
+  "size_mb": 90.4,
+  "inicio": "2026-11-10 13:44:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
