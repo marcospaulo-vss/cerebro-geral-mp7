@@ -1472,7 +1472,8 @@
   "vwb2Nw4VI9g",
   "QdzJMHrL9m8",
   "z96RI-68GYQ",
-  "553-w09znZU"
+  "553-w09znZU",
+  "w0Ps-i2tc_c"
  ],
  "historico": [
   {
@@ -17643,11 +17644,21 @@
    "palavras": 435,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/057-a-terra-torna-se-seca-gn-8-13-14-matthew-henry-1662-1714.md",
+   "commit": "acafbae6"
+  },
+  {
+   "id": "w0Ps-i2tc_c",
+   "tag": "#MHGN058",
+   "titulo": "O Sacrifício de Noé (Gn 8.20-22) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:40:22",
+   "segundos": 163.4,
+   "palavras": 1609,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/058-o-sacrificio-de-noe-gn-8-20-22-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "w0Ps-i2tc_c": true,
   "IC3Vt8oCSks": true,
   "MtGQpZcvni4": true,
   "PsimyLhDRx8": true,
@@ -17958,13 +17969,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "553-w09znZU",
-  "tag": "#MHGN057",
-  "titulo": "A Terra Torna-se Seca (Gn 8.13,14) - Matthew Henry (1662 - 1714)",
+  "msg_id": "w0Ps-i2tc_c",
+  "tag": "#MHGN058",
+  "titulo": "O Sacrifício de Noé (Gn 8.20-22) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 7.9,
-  "inicio": "2026-11-10 15:36:44",
+  "size_mb": 24.8,
+  "inicio": "2026-11-10 15:37:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17972,6 +17983,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 9540,
- "whisper_proc_s": 2062
+ "whisper_audio_s": 10355,
+ "whisper_proc_s": 2218
 }
