@@ -1118,7 +1118,8 @@
   "3xfQm5nHD0U",
   "UbiPf_xOz0U",
   "m-IKwpOyGAM",
-  "xrqvFvEJDpc"
+  "xrqvFvEJDpc",
+  "vDYnaonF6B8"
  ],
  "historico": [
   {
@@ -13395,6 +13396,17 @@
    "palavras": 7606,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/308-lessons-from-the-early-church-a-sermon-on-romans-12-6-8.md",
+   "commit": "7883ae93"
+  },
+  {
+   "id": "vDYnaonF6B8",
+   "tag": "#LJRE309",
+   "titulo": "Lessons From Church History - A Sermon on Romans 12:6-8",
+   "fim": "2026-11-10 12:43:43",
+   "segundos": 8.3,
+   "palavras": 9076,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/309-lessons-from-church-history-a-sermon-on-romans-12-6-8.md",
    "commit": ""
   }
  ],
@@ -13718,13 +13730,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "xrqvFvEJDpc",
-  "tag": "#LJRE308",
-  "titulo": "Lessons From the Early Church - A Sermon on Romans 12:6-8",
+  "msg_id": "vDYnaonF6B8",
+  "tag": "#LJRE309",
+  "titulo": "Lessons From Church History - A Sermon on Romans 12:6-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.2,
-  "inicio": "2026-11-10 12:43:14",
+  "size_mb": 103.0,
+  "inicio": "2026-11-10 12:43:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
