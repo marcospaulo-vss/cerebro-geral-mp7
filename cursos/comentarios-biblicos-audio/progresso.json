@@ -1101,7 +1101,8 @@
   "F_WCJ4i25xo",
   "DO9I6OSwaZQ",
   "Uuz4w3sdT0I",
-  "bd1sclaf-d4"
+  "bd1sclaf-d4",
+  "atU5-RGYurc"
  ],
  "historico": [
   {
@@ -13191,6 +13192,17 @@
    "palavras": 6664,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/291-present-your-bodies-a-sermon-on-romans-12-1-2.md",
+   "commit": "5da921eb"
+  },
+  {
+   "id": "atU5-RGYurc",
+   "tag": "#LJRE292",
+   "titulo": "A Living Sacrifice - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:37:53",
+   "segundos": 8.4,
+   "palavras": 7563,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/292-a-living-sacrifice-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13514,13 +13526,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "bd1sclaf-d4",
-  "tag": "#LJRE291",
-  "titulo": "Present Your Bodies - A Sermon on Romans 12:1-2",
+  "msg_id": "atU5-RGYurc",
+  "tag": "#LJRE292",
+  "titulo": "A Living Sacrifice - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.6,
-  "inicio": "2026-11-10 12:37:25",
+  "size_mb": 91.5,
+  "inicio": "2026-11-10 12:37:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
