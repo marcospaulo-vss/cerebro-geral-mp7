@@ -1047,7 +1047,8 @@
   "GSfWKH-myLE",
   "Gxqq5XlOhys",
   "KAX8x-RoZXg",
-  "nSeI44ylU0E"
+  "nSeI44ylU0E",
+  "N1qfu1J9e3Y"
  ],
  "historico": [
   {
@@ -12543,6 +12544,17 @@
    "palavras": 7268,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/237-saving-faith-a-sermon-on-romans-10-9-10.md",
+   "commit": "61b25c11"
+  },
+  {
+   "id": "N1qfu1J9e3Y",
+   "tag": "#LJRE238",
+   "titulo": "Assurance of Salvation - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:19:14",
+   "segundos": 10.3,
+   "palavras": 6934,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/238-assurance-of-salvation-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12866,13 +12878,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nSeI44ylU0E",
-  "tag": "#LJRE237",
-  "titulo": "Saving Faith - A Sermon on Romans 10:9-10",
+  "msg_id": "N1qfu1J9e3Y",
+  "tag": "#LJRE238",
+  "titulo": "Assurance of Salvation - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.0,
-  "inicio": "2026-11-10 12:18:42",
+  "size_mb": 89.1,
+  "inicio": "2026-11-10 12:19:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
