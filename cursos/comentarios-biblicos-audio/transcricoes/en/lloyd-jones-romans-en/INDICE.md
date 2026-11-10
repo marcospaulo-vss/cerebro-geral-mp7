@@ -78,7 +78,7 @@ atualizado: 2026-11-10
 | 67 | [Having Peace with God - A Sermon on Romans 5:1-2](067-having-peace-with-god-a-sermon-on-romans-5-1-2.md) | 48:53 | 7.698 | Legenda automática do YouTube (en-orig) |
 | 68 | [Standing in Grace - A Sermon on Romans 5:1-2](068-standing-in-grace-a-sermon-on-romans-5-1-2.md) | 43:17 | 6.166 | Legenda automática do YouTube (en-orig) |
 | 69 | [Glory Begun Below - A Sermon on Romans 5:1-2](069-glory-begun-below-a-sermon-on-romans-5-1-2.md) | 49:31 | 7.081 | Legenda automática do YouTube (en-orig) |
-| 70 | Times of Trial - A Sermon on Romans 5:3-5 | 46:13 | na fila | |
+| 70 | [Times of Trial - A Sermon on Romans 5:3-5](070-times-of-trial-a-sermon-on-romans-5-3-5.md) | 46:13 | 6.408 | Legenda automática do YouTube (en-orig) |
 | 71 | Glory in Tribulation - A Sermon on Romans 5:5 | 48:57 | na fila | |
 | 72 | The Holy Spirit and Assurance - A Sermon on Romans 5:5 | 46:53 | na fila | |
 | 73 | Love That Produces Salvation - A Sermon on Romans 5:6-8 | 49:01 | na fila | |

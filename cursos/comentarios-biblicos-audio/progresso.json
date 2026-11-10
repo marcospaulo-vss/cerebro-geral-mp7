@@ -880,7 +880,8 @@
   "P0e2YowUhQo",
   "Lt5OqNWJEwM",
   "nl5SrwD6ZlA",
-  "TKbjQSfLF-Q"
+  "TKbjQSfLF-Q",
+  "NPLP0WkNxHU"
  ],
  "historico": [
   {
@@ -10539,6 +10540,17 @@
    "palavras": 7081,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/069-glory-begun-below-a-sermon-on-romans-5-1-2.md",
+   "commit": "56271f13"
+  },
+  {
+   "id": "NPLP0WkNxHU",
+   "tag": "#LJRE070",
+   "titulo": "Times of Trial - A Sermon on Romans 5:3-5",
+   "fim": "2026-11-10 11:03:52",
+   "segundos": 8.7,
+   "palavras": 6408,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/070-times-of-trial-a-sermon-on-romans-5-3-5.md",
    "commit": ""
   }
  ],
@@ -10861,13 +10873,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TKbjQSfLF-Q",
-  "tag": "#LJRE069",
-  "titulo": "Glory Begun Below - A Sermon on Romans 5:1-2",
+  "msg_id": "NPLP0WkNxHU",
+  "tag": "#LJRE070",
+  "titulo": "Times of Trial - A Sermon on Romans 5:3-5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 11:03:23",
+  "size_mb": 84.6,
+  "inicio": "2026-11-10 11:03:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
