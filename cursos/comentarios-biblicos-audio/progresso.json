@@ -848,7 +848,8 @@
   "jnDXyuNvfWs",
   "dWqzTaTbuT4",
   "qv83moeeIVQ",
-  "EipBW082Vek"
+  "EipBW082Vek",
+  "fXZvuiZiaEo"
  ],
  "historico": [
   {
@@ -10155,6 +10156,17 @@
    "palavras": 5783,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/037-to-man-that-worketh-good-a-sermon-on-romans-2-6-10.md",
+   "commit": "0529a889"
+  },
+  {
+   "id": "fXZvuiZiaEo",
+   "tag": "#LJRE038",
+   "titulo": "The Judgement Throne of Christ - A Sermon on Romans 2:11-16",
+   "fim": "2026-11-10 10:53:09",
+   "segundos": 8.3,
+   "palavras": 7040,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/038-the-judgement-throne-of-christ-a-sermon-on-romans-2-11-16.md",
    "commit": ""
   }
  ],
@@ -10477,13 +10489,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "EipBW082Vek",
-  "tag": "#LJRE037",
-  "titulo": "... To ... Man that Worketh Good - A Sermon on Romans 2:6-10",
+  "msg_id": "fXZvuiZiaEo",
+  "tag": "#LJRE038",
+  "titulo": "The Judgement Throne of Christ - A Sermon on Romans 2:11-16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 74.7,
-  "inicio": "2026-11-10 10:47:37",
+  "size_mb": 92.1,
+  "inicio": "2026-11-10 10:53:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

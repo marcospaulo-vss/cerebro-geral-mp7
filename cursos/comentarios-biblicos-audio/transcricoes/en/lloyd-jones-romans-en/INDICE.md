@@ -46,7 +46,7 @@ atualizado: 2026-11-10
 | 35 | [The Heart and Mind of Man - A Sermon on Romans 2:4-5](035-the-heart-and-mind-of-man-a-sermon-on-romans-2-4-5.md) | 48:49 | 7.296 | Legenda automática do YouTube (en-orig) |
 | 36 | [The Day of Judgement - A Sermon on Romans 2:6-10](036-the-day-of-judgement-a-sermon-on-romans-2-6-10.md) | 47:05 | 6.819 | Legenda automática do YouTube (en-orig) |
 | 37 | [... To ... Man that Worketh Good - A Sermon on Romans 2:6-10](037-to-man-that-worketh-good-a-sermon-on-romans-2-6-10.md) | 40:47 | 5.783 | Legenda automática do YouTube (en-orig) |
-| 38 | The Judgement Throne of Christ - A Sermon on Romans 2:11-16 | 50:17 | na fila | |
+| 38 | [The Judgement Throne of Christ - A Sermon on Romans 2:11-16](038-the-judgement-throne-of-christ-a-sermon-on-romans-2-11-16.md) | 50:17 | 7.040 | Legenda automática do YouTube (en-orig) |
 | 39 | Written in their Hearts - A Sermon on Romans 2:13-15 | 44:37 | na fila | |
 | 40 | None Righteous - A Sermon on Romans 2:13-15 | 49:31 | na fila | |
 | 41 | Hypocrisy - A Sermon on Romans 2:17-24 | 58:35 | na fila | |
