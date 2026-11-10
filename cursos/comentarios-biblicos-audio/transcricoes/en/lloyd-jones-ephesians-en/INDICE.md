@@ -213,7 +213,7 @@ atualizado: 2026-11-10
 | 202 | [Food and Drink - A Sermon on Ephesians 6:10-13](202-food-and-drink-a-sermon-on-ephesians-6-10-13.md) | 48:25 | 8.113 | Legenda automática do YouTube (en-orig) |
 | 203 | [Exercise - A Sermon on Ephesians 6:10-13](203-exercise-a-sermon-on-ephesians-6-10-13.md) | 43:25 | 7.273 | Legenda automática do YouTube (en-orig) |
 | 204 | [Discipline - A Sermon on Ephesians 6:10-13](204-discipline-a-sermon-on-ephesians-6-10-13.md) | 47:21 | 8.197 | Legenda automática do YouTube (en-orig) |
-| 205 | The Promises - A Sermon on Ephesians 6:10-13 | 50:27 | na fila | |
+| 205 | [The Promises - A Sermon on Ephesians 6:10-13](205-the-promises-a-sermon-on-ephesians-6-10-13.md) | 50:27 | 7.931 | Legenda automática do YouTube (en-orig) |
 | 206 | Trust in God and ... - A Sermon on Ephesians 6:10-13 | 46:49 | na fila | |
 | 207 | Things to Avoid - A Sermon on Ephesians 6:10-13 | 49:33 | na fila | |
 | 208 | Stand Therefore - A Sermon on Ephesians 6:10-13 | 53:15 | na fila | |

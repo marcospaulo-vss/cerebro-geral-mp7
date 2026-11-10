@@ -1374,7 +1374,8 @@
   "g_0U4k97NVU",
   "YWCoZKmuk-8",
   "Gc8eq2ik76U",
-  "akjWTKQFZW8"
+  "akjWTKQFZW8",
+  "mEVwIdIhi8E"
  ],
  "historico": [
   {
@@ -16467,6 +16468,17 @@
    "palavras": 8197,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/204-discipline-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "f1501128"
+  },
+  {
+   "id": "mEVwIdIhi8E",
+   "tag": "#LJEE205",
+   "titulo": "The Promises - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:24:01",
+   "segundos": 9.0,
+   "palavras": 7931,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/205-the-promises-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16796,13 +16808,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "akjWTKQFZW8",
-  "tag": "#LJEE204",
-  "titulo": "Discipline - A Sermon on Ephesians 6:10-13",
+  "msg_id": "mEVwIdIhi8E",
+  "tag": "#LJEE205",
+  "titulo": "The Promises - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.7,
-  "inicio": "2026-11-10 14:18:24",
+  "size_mb": 92.4,
+  "inicio": "2026-11-10 14:23:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
