@@ -217,7 +217,7 @@ atualizado: 2026-11-10
 | 206 | [Trust in God and ... - A Sermon on Ephesians 6:10-13](206-trust-in-god-and-a-sermon-on-ephesians-6-10-13.md) | 46:49 | 7.514 | Legenda automática do YouTube (en-orig) |
 | 207 | [Things to Avoid - A Sermon on Ephesians 6:10-13](207-things-to-avoid-a-sermon-on-ephesians-6-10-13.md) | 49:33 | 7.491 | Legenda automática do YouTube (en-orig) |
 | 208 | [Stand Therefore - A Sermon on Ephesians 6:10-13](208-stand-therefore-a-sermon-on-ephesians-6-10-13.md) | 53:15 | 7.687 | Legenda automática do YouTube (en-orig) |
-| 209 | The Whole Armour of God - A Sermon on Ephesians 6:13-15 | 46:39 | na fila | |
+| 209 | [The Whole Armour of God - A Sermon on Ephesians 6:13-15](209-the-whole-armour-of-god-a-sermon-on-ephesians-6-13-15.md) | 46:39 | 7.084 | Legenda automática do YouTube (en-orig) |
 | 210 | Loins Girt About with Truth - A Sermon on Ephesians 6:14 | 44:57 | na fila | |
 | 211 | The Only Authority - A Sermon on Ephesians 6:14 | 44:07 | na fila | |
 | 212 | The Scripture of Truth - A Sermon on Ephesians 6:14 | 47:19 | na fila | |

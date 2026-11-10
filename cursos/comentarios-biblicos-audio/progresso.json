@@ -1378,7 +1378,8 @@
   "mEVwIdIhi8E",
   "3lrQ1SAK57c",
   "BquWGlykDo0",
-  "SRXeQR_Sz4A"
+  "SRXeQR_Sz4A",
+  "QBlM7PlGmG4"
  ],
  "historico": [
   {
@@ -16515,6 +16516,17 @@
    "palavras": 7687,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/208-stand-therefore-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "b1989fb5"
+  },
+  {
+   "id": "QBlM7PlGmG4",
+   "tag": "#LJEE209",
+   "titulo": "The Whole Armour of God - A Sermon on Ephesians 6:13-15",
+   "fim": "2026-11-10 14:25:22",
+   "segundos": 8.8,
+   "palavras": 7084,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/209-the-whole-armour-of-god-a-sermon-on-ephesians-6-13-15.md",
    "commit": ""
   }
  ],
@@ -16844,13 +16856,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "SRXeQR_Sz4A",
-  "tag": "#LJEE208",
-  "titulo": "Stand Therefore - A Sermon on Ephesians 6:10-13",
+  "msg_id": "QBlM7PlGmG4",
+  "tag": "#LJEE209",
+  "titulo": "The Whole Armour of God - A Sermon on Ephesians 6:13-15",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.5,
-  "inicio": "2026-11-10 14:24:54",
+  "size_mb": 85.4,
+  "inicio": "2026-11-10 14:25:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
