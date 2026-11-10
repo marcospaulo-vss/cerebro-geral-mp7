@@ -1386,7 +1386,8 @@
   "3TkAeyzi0Tc",
   "6mbcmugMC8I",
   "ZN8siw4wmSc",
-  "xfVe5qCDoX8"
+  "xfVe5qCDoX8",
+  "nYFWT1KPqj0"
  ],
  "historico": [
   {
@@ -16611,6 +16612,17 @@
    "palavras": 7973,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/216-girded-with-truth-a-sermon-on-ephesians-6-14.md",
+   "commit": "7532b3c8"
+  },
+  {
+   "id": "nYFWT1KPqj0",
+   "tag": "#LJEE217",
+   "titulo": "The Breastplate of Righteousness - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:28:02",
+   "segundos": 9.3,
+   "palavras": 6731,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/217-the-breastplate-of-righteousness-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16940,13 +16952,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "xfVe5qCDoX8",
-  "tag": "#LJEE216",
-  "titulo": "Girded with Truth - A Sermon on Ephesians 6:14",
+  "msg_id": "nYFWT1KPqj0",
+  "tag": "#LJEE217",
+  "titulo": "The Breastplate of Righteousness - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.8,
-  "inicio": "2026-11-10 14:27:33",
+  "size_mb": 79.9,
+  "inicio": "2026-11-10 14:27:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

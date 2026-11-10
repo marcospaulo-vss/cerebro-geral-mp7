@@ -225,7 +225,7 @@ atualizado: 2026-11-10
 | 214 | [The Faith of the Gospel - A Sermon on Ephesians 6:14](214-the-faith-of-the-gospel-a-sermon-on-ephesians-6-14.md) | 49:21 | 7.845 | Legenda automática do YouTube (en-orig) |
 | 215 | [The Truth Revealed in Scripture - A Sermon on Ephesians 6:14](215-the-truth-revealed-in-scripture-a-sermon-on-ephesians-6-14.md) | 51:09 | 8.289 | Legenda automática do YouTube (en-orig) |
 | 216 | [Girded with Truth - A Sermon on Ephesians 6:14](216-girded-with-truth-a-sermon-on-ephesians-6-14.md) | 51:13 | 7.973 | Legenda automática do YouTube (en-orig) |
-| 217 | The Breastplate of Righteousness - A Sermon on Ephesians 6:14 | 43:37 | na fila | |
+| 217 | [The Breastplate of Righteousness - A Sermon on Ephesians 6:14](217-the-breastplate-of-righteousness-a-sermon-on-ephesians-6-14.md) | 43:37 | 6.731 | Legenda automática do YouTube (en-orig) |
 | 218 | Righteousness of God by Faith - A Sermon on Ephesians 6:14 | 46:07 | na fila | |
 | 219 | Putting on the Breastplate - A Sermon on Ephesians 6:14 | 42:43 | na fila | |
 | 220 | Citizens of Heaven - A Sermon on Ephesians 6:14 | 43:47 | na fila | |
