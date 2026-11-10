@@ -887,7 +887,8 @@
   "sjCWY3cKEw0",
   "swCOcpTF1l4",
   "fMqb9Ac7yxo",
-  "lU4vfNkMhO4"
+  "lU4vfNkMhO4",
+  "FYAWAGTdb70"
  ],
  "historico": [
   {
@@ -10623,6 +10624,17 @@
    "palavras": 6920,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/076-security-in-christ-a-sermon-on-romans-5-10.md",
+   "commit": "00576987"
+  },
+  {
+   "id": "FYAWAGTdb70",
+   "tag": "#LJRE077",
+   "titulo": "Glorying in God - A Sermon on Romans 5:10-11",
+   "fim": "2026-11-10 11:06:15",
+   "segundos": 8.5,
+   "palavras": 7311,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/077-glorying-in-god-a-sermon-on-romans-5-10-11.md",
    "commit": ""
   }
  ],
@@ -10945,13 +10957,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "lU4vfNkMhO4",
-  "tag": "#LJRE076",
-  "titulo": "Security in Christ - A Sermon on Romans 5:10",
+  "msg_id": "FYAWAGTdb70",
+  "tag": "#LJRE077",
+  "titulo": "Glorying in God - A Sermon on Romans 5:10-11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.7,
-  "inicio": "2026-11-10 11:05:46",
+  "size_mb": 97.9,
+  "inicio": "2026-11-10 11:06:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
