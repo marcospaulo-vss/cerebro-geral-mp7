@@ -996,7 +996,8 @@
   "uciDHX2uBQU",
   "Q23EIsQ2Kqo",
   "q1qDhX7lR-s",
-  "zlaTZYEcfoY"
+  "zlaTZYEcfoY",
+  "AmuvVYpElV0"
  ],
  "historico": [
   {
@@ -11931,6 +11932,17 @@
    "palavras": 6566,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/186-eternally-secure-2-a-sermon-on-romans-8-28-30.md",
+   "commit": "84471b1e"
+  },
+  {
+   "id": "AmuvVYpElV0",
+   "tag": "#LJRE187",
+   "titulo": "God is for Us - A Sermon on Romans 8:31",
+   "fim": "2026-11-10 11:54:43",
+   "segundos": 8.6,
+   "palavras": 7768,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/187-god-is-for-us-a-sermon-on-romans-8-31.md",
    "commit": ""
   }
  ],
@@ -12254,13 +12266,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zlaTZYEcfoY",
-  "tag": "#LJRE186",
-  "titulo": "Eternally Secure (2) - A Sermon on Romans 8:28-30",
+  "msg_id": "AmuvVYpElV0",
+  "tag": "#LJRE187",
+  "titulo": "God is for Us - A Sermon on Romans 8:31",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.4,
-  "inicio": "2026-11-10 11:54:15",
+  "size_mb": 95.1,
+  "inicio": "2026-11-10 11:54:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
