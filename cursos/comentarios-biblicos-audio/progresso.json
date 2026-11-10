@@ -969,7 +969,8 @@
   "cdrRZI6FeAE",
   "c1yP68VBNqQ",
   "vYHgY8VOtMY",
-  "pP02HIfrX8M"
+  "pP02HIfrX8M",
+  "_dAXiiTpKu4"
  ],
  "historico": [
   {
@@ -11607,6 +11608,17 @@
    "palavras": 7228,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/159-reactions-to-suffering-a-sermon-on-romans-8-18.md",
+   "commit": "0cd82dca"
+  },
+  {
+   "id": "_dAXiiTpKu4",
+   "tag": "#LJRE160",
+   "titulo": "A Share in the Glory - A Sermon on Romans 8:18",
+   "fim": "2026-11-10 11:45:25",
+   "segundos": 9.3,
+   "palavras": 7974,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/160-a-share-in-the-glory-a-sermon-on-romans-8-18.md",
    "commit": ""
   }
  ],
@@ -11930,13 +11942,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pP02HIfrX8M",
-  "tag": "#LJRE159",
-  "titulo": "Reactions to Suffering - A Sermon on Romans 8:18",
+  "msg_id": "_dAXiiTpKu4",
+  "tag": "#LJRE160",
+  "titulo": "A Share in the Glory - A Sermon on Romans 8:18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.1,
-  "inicio": "2026-11-10 11:44:55",
+  "size_mb": 96.5,
+  "inicio": "2026-11-10 11:45:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -168,7 +168,7 @@ atualizado: 2026-11-10
 | 157 | [The Problem of Suffering - A Sermon on Romans 8:17](157-the-problem-of-suffering-a-sermon-on-romans-8-17.md) | 55:01 | 8.440 | Legenda automática do YouTube (en-orig) |
 | 158 | [Purpose of Salvation - A Sermon on Romans 8:17-18](158-purpose-of-salvation-a-sermon-on-romans-8-17-18.md) | 47:33 | 6.911 | Legenda automática do YouTube (en-orig) |
 | 159 | [Reactions to Suffering - A Sermon on Romans 8:18](159-reactions-to-suffering-a-sermon-on-romans-8-18.md) | 48:41 | 7.228 | Legenda automática do YouTube (en-orig) |
-| 160 | A Share in the Glory - A Sermon on Romans 8:18 | 52:41 | na fila | |
+| 160 | [A Share in the Glory - A Sermon on Romans 8:18](160-a-share-in-the-glory-a-sermon-on-romans-8-18.md) | 52:41 | 7.974 | Legenda automática do YouTube (en-orig) |
 | 161 | Minimising Suffering - A Sermon on Romans 8:18-23 | 48:31 | na fila | |
 | 162 | Creation Delivered - A Sermon on Romans 8:18-23 | 47:59 | na fila | |
 | 163 | Paradise Regained - A Sermon on Romans 8:18-23 | 54:59 | na fila | |
