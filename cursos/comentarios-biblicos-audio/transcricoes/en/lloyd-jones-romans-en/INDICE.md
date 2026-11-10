@@ -131,7 +131,7 @@ atualizado: 2026-11-10
 | 120 | [The Wretched Man Identity (1) - A Sermon on Romans 7:25](120-the-wretched-man-identity-1-a-sermon-on-romans-7-25.md) | 49:49 | 7.246 | Legenda automática do YouTube (en-orig) |
 | 121 | [The Wretched Man Identity (2) - A Sermon on Romans 7:13-25](121-the-wretched-man-identity-2-a-sermon-on-romans-7-13-25.md) | 1:02:09 | 9.933 | Legenda automática do YouTube (en-orig) |
 | 122 | [Science. Morality. and God – A Sermon on Romans 7:22-25](122-science-morality-and-god-a-sermon-on-romans-7-22-25.md) | 57:09 | 8.047 | Legenda automática do YouTube (en-orig) |
-| 123 | Salvation of God through Christ - A Sermon on Romans 8:3-4 | 43:31 | na fila | |
+| 123 | [Salvation of God through Christ - A Sermon on Romans 8:3-4](123-salvation-of-god-through-christ-a-sermon-on-romans-8-3-4.md) | 43:31 | 6.401 | Legenda automática do YouTube (en-orig) |
 | 124 | Jesus: Our Sinless Saviour - A Sermon on Romans 8:3-4 | 54:47 | na fila | |
 | 125 | Christ's Sacrifice Condemns Sin - A Sermon on Romans 8:3-4 | 53:37 | na fila | |
 | 126 | The Christian's Way of Life - A Sermon on Romans 8:3-4 | 49:07 | na fila | |

@@ -932,7 +932,8 @@
   "mzlOnm9LmlA",
   "7iOH9NlU_sM",
   "9oKyWVyED54",
-  "cgq64M-tQoU"
+  "cgq64M-tQoU",
+  "ADeZZ1kSsmg"
  ],
  "historico": [
   {
@@ -11163,6 +11164,17 @@
    "palavras": 8047,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/122-science-morality-and-god-a-sermon-on-romans-7-22-25.md",
+   "commit": "f161267e"
+  },
+  {
+   "id": "ADeZZ1kSsmg",
+   "tag": "#LJRE123",
+   "titulo": "Salvation of God through Christ - A Sermon on Romans 8:3-4",
+   "fim": "2026-11-10 11:32:36",
+   "segundos": 9.4,
+   "palavras": 6401,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/123-salvation-of-god-through-christ-a-sermon-on-romans-8-3-4.md",
    "commit": ""
   }
  ],
@@ -11486,13 +11498,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "cgq64M-tQoU",
-  "tag": "#LJRE122",
-  "titulo": "Science, Morality, and God – A Sermon on Romans 7:22-25",
+  "msg_id": "ADeZZ1kSsmg",
+  "tag": "#LJRE123",
+  "titulo": "Salvation of God through Christ - A Sermon on Romans 8:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.6,
-  "inicio": "2026-11-10 11:32:06",
+  "size_mb": 79.7,
+  "inicio": "2026-11-10 11:32:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
