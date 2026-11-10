@@ -213,7 +213,7 @@ atualizado: 2026-11-10
 | 202 | [God's Covenants - A Sermon on Romans 9:4-5](202-god-s-covenants-a-sermon-on-romans-9-4-5.md) | 47:59 | 7.656 | Legenda automática do YouTube (en-orig) |
 | 203 | [Children of the Promise - A Sermon on Romans 9:4-5](203-children-of-the-promise-a-sermon-on-romans-9-4-5.md) | 52:39 | 7.968 | Legenda automática do YouTube (en-orig) |
 | 204 | [Christ ... Who is ... God - A Sermon on Romans 9:4-5](204-christ-who-is-god-a-sermon-on-romans-9-4-5.md) | 52:35 | 7.203 | Legenda automática do YouTube (en-orig) |
-| 205 | The True Israel - A Sermon on Romans 9:6-7 | 46:09 | na fila | |
+| 205 | [The True Israel - A Sermon on Romans 9:6-7](205-the-true-israel-a-sermon-on-romans-9-6-7.md) | 46:09 | 6.822 | Legenda automática do YouTube (en-orig) |
 | 206 | Child of the Promise - A Sermon on Romans 9:6-9 | 53:17 | na fila | |
 | 207 | God's Purpose Made Sure - A Sermon on Romans 9:10-13 | 48:43 | na fila | |
 | 208 | God's New Humanity - A Sermon on Romans 9:10-13 | 48:25 | na fila | |

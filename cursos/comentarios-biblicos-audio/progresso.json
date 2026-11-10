@@ -1014,7 +1014,8 @@
   "Szyh1ViCzQI",
   "GFAuphbi2CI",
   "eRXqBwXUitY",
-  "ZV9B8QU6qLg"
+  "ZV9B8QU6qLg",
+  "0ede-uGztjM"
  ],
  "historico": [
   {
@@ -12147,6 +12148,17 @@
    "palavras": 7203,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/204-christ-who-is-god-a-sermon-on-romans-9-4-5.md",
+   "commit": "83409d8f"
+  },
+  {
+   "id": "0ede-uGztjM",
+   "tag": "#LJRE205",
+   "titulo": "The True Israel - A Sermon on Romans 9:6-7",
+   "fim": "2026-11-10 12:01:00",
+   "segundos": 10.8,
+   "palavras": 6822,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/205-the-true-israel-a-sermon-on-romans-9-6-7.md",
    "commit": ""
   }
  ],
@@ -12470,13 +12482,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZV9B8QU6qLg",
-  "tag": "#LJRE204",
-  "titulo": "Christ ... Who is ... God - A Sermon on Romans 9:4-5",
+  "msg_id": "0ede-uGztjM",
+  "tag": "#LJRE205",
+  "titulo": "The True Israel - A Sermon on Romans 9:6-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.3,
-  "inicio": "2026-11-10 12:00:29",
+  "size_mb": 84.5,
+  "inicio": "2026-11-10 12:00:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
