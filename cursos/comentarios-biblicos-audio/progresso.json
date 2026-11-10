@@ -1161,7 +1161,8 @@
   "dWOuOzLYTag",
   "vBu2WQmGKZ4",
   "GvU8QYnsHEU",
-  "rbbvzvO43NU"
+  "rbbvzvO43NU",
+  "IFSnL83wJcE"
  ],
  "historico": [
   {
@@ -13911,6 +13912,17 @@
    "palavras": 8466,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/353-lord-of-the-dead-a-sermon-on-romans-14-6-12.md",
+   "commit": "2d3553ea"
+  },
+  {
+   "id": "IFSnL83wJcE",
+   "tag": "#LJRE354",
+   "titulo": "Jesus Christ, the Judge - A Sermon on Romans 14:10-12",
+   "fim": "2026-11-10 13:04:02",
+   "segundos": 9.0,
+   "palavras": 7778,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/354-jesus-christ-the-judge-a-sermon-on-romans-14-10-12.md",
    "commit": ""
   }
  ],
@@ -14236,13 +14248,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rbbvzvO43NU",
-  "tag": "#LJRE353",
-  "titulo": "Lord of the Dead - A Sermon on Romans 14:6-12",
+  "msg_id": "IFSnL83wJcE",
+  "tag": "#LJRE354",
+  "titulo": "Jesus Christ, the Judge - A Sermon on Romans 14:10-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.3,
-  "inicio": "2026-11-10 13:03:33",
+  "size_mb": 90.7,
+  "inicio": "2026-11-10 13:03:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
