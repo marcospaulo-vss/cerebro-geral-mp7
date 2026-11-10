@@ -831,7 +831,8 @@
   "Dyf034oNhR4",
   "zK9bAAWVv10",
   "kWUkl7O4Vgc",
-  "aacQz-6lZYE"
+  "aacQz-6lZYE",
+  "EyEvGaH8vB4"
  ],
  "historico": [
   {
@@ -9951,6 +9952,17 @@
    "palavras": 6683,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/020-not-ashamed-of-the-gospel-a-sermon-on-romans-1-16-17.md",
+   "commit": "9abf857f"
+  },
+  {
+   "id": "EyEvGaH8vB4",
+   "tag": "#LJRE021",
+   "titulo": "God's Great Plan of Salvation - A Sermon on Romans 1:16-17",
+   "fim": "2026-11-10 10:41:59",
+   "segundos": 8.2,
+   "palavras": 5017,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/021-god-s-great-plan-of-salvation-a-sermon-on-romans-1-16-17.md",
    "commit": ""
   }
  ],
@@ -10273,13 +10285,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "aacQz-6lZYE",
-  "tag": "#LJRE020",
-  "titulo": "Not Ashamed of the Gospel - A Sermon on Romans 1:16-17",
+  "msg_id": "EyEvGaH8vB4",
+  "tag": "#LJRE021",
+  "titulo": "God's Great Plan of Salvation - A Sermon on Romans 1:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.1,
-  "inicio": "2026-11-10 10:41:32",
+  "size_mb": 70.5,
+  "inicio": "2026-11-10 10:41:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
