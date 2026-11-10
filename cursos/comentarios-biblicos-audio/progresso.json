@@ -1439,7 +1439,8 @@
   "4ge1n4xsPSQ",
   "QRYryvXm42Q",
   "gEpsXC2LM1Y",
-  "QMQESKN2M1w"
+  "QMQESKN2M1w",
+  "17C6cYT4cUE"
  ],
  "historico": [
   {
@@ -17247,6 +17248,17 @@
    "palavras": 37923,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-luther-en/004-commentary-on-genesis-volume-1-by-martin-luther-read-by-gillian-hendri.md",
+   "commit": "7f565435"
+  },
+  {
+   "id": "17C6cYT4cUE",
+   "tag": "#LVOW001",
+   "titulo": "Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part 1/2 | Full Audio Book",
+   "fim": "2026-11-10 14:51:35",
+   "segundos": 9.7,
+   "palavras": 76692,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-.md",
    "commit": ""
   }
  ],
@@ -17578,13 +17590,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "QMQESKN2M1w",
-  "tag": "#LVLT004",
-  "titulo": "Commentary on Genesis, Volume 1 by Martin Luther read by Gillian Hendrie Part 3/3 | Full Audio Book",
-  "modulo": "Lutero · Gálatas e Gênesis (LibriVox)",
+  "msg_id": "17C6cYT4cUE",
+  "tag": "#LVOW001",
+  "titulo": "Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part 1/2 | Full Audio Book",
+  "modulo": "John Owen · Hebreus 8 (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 420.7,
-  "inicio": "2026-11-10 14:51:06",
+  "size_mb": 810.8,
+  "inicio": "2026-11-10 14:51:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
