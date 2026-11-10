@@ -1242,7 +1242,8 @@
   "cT5yu0zUS4Q",
   "3lnmmht8HoI",
   "bTzIyhJ2KJ0",
-  "SBZjuI636hk"
+  "SBZjuI636hk",
+  "eCiLCp_HEnw"
  ],
  "historico": [
   {
@@ -14883,6 +14884,17 @@
    "palavras": 6742,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/071-parts-of-the-whole-a-sermon-on-ephesians-2-20-22.md",
+   "commit": "2721c697"
+  },
+  {
+   "id": "eCiLCp_HEnw",
+   "tag": "#LJEE072",
+   "titulo": "Personal Evangelism - A Sermon on Ephesians 2:20-22",
+   "fim": "2026-11-10 13:32:53",
+   "segundos": 8.1,
+   "palavras": 6868,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/072-personal-evangelism-a-sermon-on-ephesians-2-20-22.md",
    "commit": ""
   }
  ],
@@ -15211,13 +15223,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "SBZjuI636hk",
-  "tag": "#LJEE071",
-  "titulo": "Parts of the Whole - A Sermon on Ephesians 2:20-22",
+  "msg_id": "eCiLCp_HEnw",
+  "tag": "#LJEE072",
+  "titulo": "Personal Evangelism - A Sermon on Ephesians 2:20-22",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.6,
-  "inicio": "2026-11-10 13:32:25",
+  "size_mb": 82.9,
+  "inicio": "2026-11-10 13:32:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
