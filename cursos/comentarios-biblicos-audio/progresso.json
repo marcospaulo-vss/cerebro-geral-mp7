@@ -1185,7 +1185,8 @@
   "mYhZBENcjng",
   "_tJzMf6B47U",
   "MiIkxoO6hy8",
-  "ZSJlLNuqCH4"
+  "ZSJlLNuqCH4",
+  "-I2dmx7o9QM"
  ],
  "historico": [
   {
@@ -14199,6 +14200,17 @@
    "palavras": 6432,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/013-redemption-ephesians-1-7.md",
+   "commit": "5dceed57"
+  },
+  {
+   "id": "-I2dmx7o9QM",
+   "tag": "#LJEE014",
+   "titulo": "Through His Blood - Ephesians 1:7",
+   "fim": "2026-11-10 13:12:58",
+   "segundos": 8.3,
+   "palavras": 6448,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/014-through-his-blood-ephesians-1-7.md",
    "commit": ""
   }
  ],
@@ -14526,13 +14538,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZSJlLNuqCH4",
-  "tag": "#LJEE013",
-  "titulo": "Redemption - Ephesians 1:7",
+  "msg_id": "-I2dmx7o9QM",
+  "tag": "#LJEE014",
+  "titulo": "Through His Blood - Ephesians 1:7",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.4,
-  "inicio": "2026-11-10 13:12:30",
+  "size_mb": 83.3,
+  "inicio": "2026-11-10 13:12:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
