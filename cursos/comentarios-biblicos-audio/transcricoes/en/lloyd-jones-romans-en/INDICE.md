@@ -117,7 +117,7 @@ atualizado: 2026-11-10
 | 106 | [Union with Christ: Its Nature - A Sermon on Romans 7:4](106-union-with-christ-its-nature-a-sermon-on-romans-7-4.md) | 48:29 | 7.037 | Legenda automática do YouTube (en-orig) |
 | 107 | [Union – Its Privileges and Purpose - A Sermon on Romans 7:4](107-union-its-privileges-and-purpose-a-sermon-on-romans-7-4.md) | 48:59 | 7.022 | Legenda automática do YouTube (en-orig) |
 | 108 | [The Nature of Sin - A Sermon on Romans 7:5-6](108-the-nature-of-sin-a-sermon-on-romans-7-5-6.md) | 52:55 | 7.560 | Legenda automática do YouTube (en-orig) |
-| 109 | Life in the Spirit - A Sermon on Romans 7:6 | 49:31 | na fila | |
+| 109 | [Life in the Spirit - A Sermon on Romans 7:6](109-life-in-the-spirit-a-sermon-on-romans-7-6.md) | 49:31 | 7.137 | Legenda automática do YouTube (en-orig) |
 | 110 | In the Spirit or in the Flesh? - A Sermon on Romans 7:6 | 50:19 | na fila | |
 | 111 | The Purpose of the Law - A Sermon on Romans 7:7 | 42:51 | na fila | |
 | 112 | Sin's Nature and Character - A Sermon on Romans 7:8 | 48:31 | na fila | |
