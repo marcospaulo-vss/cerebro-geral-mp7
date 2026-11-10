@@ -331,7 +331,7 @@ atualizado: 2026-11-10
 | 320 | [Wisdom and Knowledge - A Sermon on Romans 12:16](320-wisdom-and-knowledge-a-sermon-on-romans-12-16.md) | 49:41 | 7.664 | Legenda automática do YouTube (en-orig) |
 | 321 | [Be Different - A Sermon on Romans 12:17-18](321-be-different-a-sermon-on-romans-12-17-18.md) | 50:01 | 8.025 | Legenda automática do YouTube (en-orig) |
 | 322 | [God's Wrath. Not Man's - A Sermon on Romans 12:19-20](322-god-s-wrath-not-man-s-a-sermon-on-romans-12-19-20.md) | 53:55 | 8.208 | Legenda automática do YouTube (en-orig) |
-| 323 | Overcoming Evil - A Sermon on Romans 12:20-21 | 54:51 | na fila | |
+| 323 | [Overcoming Evil - A Sermon on Romans 12:20-21](323-overcoming-evil-a-sermon-on-romans-12-20-21.md) | 54:51 | 8.423 | Legenda automática do YouTube (en-orig) |
 | 324 | Relationships - A Sermon on Romans 13:1-7 | 46:47 | na fila | |
 | 325 | Subject to Government - A Sermon on Romans 13:1-7 | 52:15 | na fila | |
 | 326 | Christian and The State (1) - A Sermon on Romans 13:1-7 | 48:21 | na fila | |

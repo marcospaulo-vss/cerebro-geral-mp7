@@ -1131,7 +1131,8 @@
   "g6Sd8yC7mQc",
   "ULyhlTEXVoU",
   "PXXn_GHWlcU",
-  "KWzOR0J522U"
+  "KWzOR0J522U",
+  "5j01jU6alVM"
  ],
  "historico": [
   {
@@ -13551,6 +13552,17 @@
    "palavras": 8208,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/322-god-s-wrath-not-man-s-a-sermon-on-romans-12-19-20.md",
+   "commit": "f7b72dc3"
+  },
+  {
+   "id": "5j01jU6alVM",
+   "tag": "#LJRE323",
+   "titulo": "Overcoming Evil - A Sermon on Romans 12:20-21",
+   "fim": "2026-11-10 12:53:29",
+   "segundos": 9.2,
+   "palavras": 8423,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/323-overcoming-evil-a-sermon-on-romans-12-20-21.md",
    "commit": ""
   }
  ],
@@ -13875,13 +13887,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "KWzOR0J522U",
-  "tag": "#LJRE322",
-  "titulo": "God's Wrath, Not Man's - A Sermon on Romans 12:19-20",
+  "msg_id": "5j01jU6alVM",
+  "tag": "#LJRE323",
+  "titulo": "Overcoming Evil - A Sermon on Romans 12:20-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.7,
-  "inicio": "2026-11-10 12:52:58",
+  "size_mb": 100.4,
+  "inicio": "2026-11-10 12:53:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
