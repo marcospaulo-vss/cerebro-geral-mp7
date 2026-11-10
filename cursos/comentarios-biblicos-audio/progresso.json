@@ -1081,7 +1081,8 @@
   "MmCLpw7EdF0",
   "JbPh83Ih6xA",
   "YjZOqg2-Veo",
-  "NG3OTMHm0mI"
+  "NG3OTMHm0mI",
+  "BeA3X8h28hY"
  ],
  "historico": [
   {
@@ -12951,6 +12952,17 @@
    "palavras": 7621,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/271-the-olive-tree-a-sermon-on-romans-11-16-17.md",
+   "commit": "16ada696"
+  },
+  {
+   "id": "BeA3X8h28hY",
+   "tag": "#LJRE272",
+   "titulo": "None Should Boast - A Sermon on Romans 11:18-22",
+   "fim": "2026-11-10 12:31:07",
+   "segundos": 9.2,
+   "palavras": 6436,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/272-none-should-boast-a-sermon-on-romans-11-18-22.md",
    "commit": ""
   }
  ],
@@ -13274,13 +13286,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "NG3OTMHm0mI",
-  "tag": "#LJRE271",
-  "titulo": "The Olive Tree - A Sermon on Romans 11:16-17",
+  "msg_id": "BeA3X8h28hY",
+  "tag": "#LJRE272",
+  "titulo": "None Should Boast - A Sermon on Romans 11:18-22",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.4,
-  "inicio": "2026-11-10 12:30:37",
+  "size_mb": 82.6,
+  "inicio": "2026-11-10 12:30:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
