@@ -20,7 +20,7 @@ atualizado: 2026-11-10
 | 9 | [A Glória de Cristo (Capítulo 8) - John Owen](009-a-gloria-de-cristo-capitulo-8-john-owen.md) | 04:43 | 715 | Legenda automática do YouTube (pt-orig) |
 | 10 | [A Glória de Cristo (Capítulo 9) - John Owen](010-a-gloria-de-cristo-capitulo-9-john-owen.md) | 08:58 | 1.345 | Legenda automática do YouTube (pt-orig) |
 | 11 | [A Glória de Cristo (Capítulo 10) - John Owen](011-a-gloria-de-cristo-capitulo-10-john-owen.md) | 12:08 | 1.802 | Legenda automática do YouTube (pt-orig) |
-| 12 | A Glória de Cristo (Capítulo 11) - John Owen | 09:05 | na fila | |
+| 12 | [A Glória de Cristo (Capítulo 11) - John Owen](012-a-gloria-de-cristo-capitulo-11-john-owen.md) | 09:05 | 1.347 | Legenda automática do YouTube (pt-orig) |
 | 13 | A Glória de Cristo (Capítulo 13) - John Owen | 13:29 | na fila | |
 | 14 | A Glória de Cristo (Capítulo 14) - John Owen | 06:03 | na fila | |
 | 15 | A Glória de Cristo (Capítulo 15) - John Owen | 13:09 | na fila | |
