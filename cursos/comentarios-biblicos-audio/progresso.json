@@ -1258,7 +1258,8 @@
   "TTOC2VnMxZk",
   "_mDRDOUdWow",
   "msUfyXFlbxk",
-  "7G1ffpgeQM0"
+  "7G1ffpgeQM0",
+  "Jvsimvtd2UM"
  ],
  "historico": [
   {
@@ -15075,6 +15076,17 @@
    "palavras": 6318,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/087-grounded-in-love-a-sermon-on-ephesians-3-17.md",
+   "commit": "2e05a4b5"
+  },
+  {
+   "id": "Jvsimvtd2UM",
+   "tag": "#LJEE088",
+   "titulo": "Able to Comprehend - A Sermon on Ephesians 3:18-19",
+   "fim": "2026-11-10 13:38:21",
+   "segundos": 10.9,
+   "palavras": 6644,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/088-able-to-comprehend-a-sermon-on-ephesians-3-18-19.md",
    "commit": ""
   }
  ],
@@ -15403,13 +15415,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "7G1ffpgeQM0",
-  "tag": "#LJEE087",
-  "titulo": "Grounded in Love - A Sermon on Ephesians 3:17",
+  "msg_id": "Jvsimvtd2UM",
+  "tag": "#LJEE088",
+  "titulo": "Able to Comprehend - A Sermon on Ephesians 3:18-19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.2,
-  "inicio": "2026-11-10 13:37:50",
+  "size_mb": 86.2,
+  "inicio": "2026-11-10 13:38:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

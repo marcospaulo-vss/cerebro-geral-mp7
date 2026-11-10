@@ -96,7 +96,7 @@ atualizado: 2026-11-10
 | 85 | [The Heart Prepared - A Sermon on Ephesians 3:17](085-the-heart-prepared-a-sermon-on-ephesians-3-17.md) | 46:51 | 6.909 | Legenda automática do YouTube (en-orig) |
 | 86 | [Rooted in Love - A Sermon on Ephesians 3:17](086-rooted-in-love-a-sermon-on-ephesians-3-17.md) | 44:29 | 6.262 | Legenda manual do YouTube (en) |
 | 87 | [Grounded in Love - A Sermon on Ephesians 3:17](087-grounded-in-love-a-sermon-on-ephesians-3-17.md) | 44:21 | 6.318 | Legenda automática do YouTube (en-orig) |
-| 88 | Able to Comprehend - A Sermon on Ephesians 3:18-19 | 47:05 | na fila | |
+| 88 | [Able to Comprehend - A Sermon on Ephesians 3:18-19](088-able-to-comprehend-a-sermon-on-ephesians-3-18-19.md) | 47:05 | 6.644 | Legenda automática do YouTube (en-orig) |
 | 89 | Breadth, Length, Depth, Height - A Sermon on Ephesians 3:18-19 | 46:17 | na fila | |
 | 90 | Knowing the Love of Christ - A Sermon on Ephesians 3:18-19 | 48:57 | na fila | |
 | 91 | Experimental Christianity - A Sermon on Ephesians 3:18-19 | 44:59 | na fila | |
