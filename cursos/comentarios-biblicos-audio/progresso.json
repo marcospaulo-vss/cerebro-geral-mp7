@@ -995,7 +995,8 @@
   "O6asRRsPE6o",
   "uciDHX2uBQU",
   "Q23EIsQ2Kqo",
-  "q1qDhX7lR-s"
+  "q1qDhX7lR-s",
+  "zlaTZYEcfoY"
  ],
  "historico": [
   {
@@ -11919,6 +11920,17 @@
    "palavras": 6927,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/185-eternally-secure-1-a-sermon-on-romans-8-28-30.md",
+   "commit": "81eb91f8"
+  },
+  {
+   "id": "zlaTZYEcfoY",
+   "tag": "#LJRE186",
+   "titulo": "Eternally Secure (2) - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:54:23",
+   "segundos": 8.1,
+   "palavras": 6566,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/186-eternally-secure-2-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12242,13 +12254,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "q1qDhX7lR-s",
-  "tag": "#LJRE185",
-  "titulo": "Eternally Secure (1) - A Sermon on Romans 8:28-30",
+  "msg_id": "zlaTZYEcfoY",
+  "tag": "#LJRE186",
+  "titulo": "Eternally Secure (2) - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.1,
-  "inicio": "2026-11-10 11:53:55",
+  "size_mb": 90.4,
+  "inicio": "2026-11-10 11:54:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
