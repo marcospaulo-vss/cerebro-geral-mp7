@@ -840,7 +840,8 @@
   "KaHP2cggNlA",
   "9X2G2XpApIQ",
   "WdWrHOD_QeI",
-  "UV4VmcOr4yY"
+  "UV4VmcOr4yY",
+  "9Lbeb7Kj5JY"
  ],
  "historico": [
   {
@@ -10059,6 +10060,17 @@
    "palavras": 6516,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/029-they-became-fools-a-sermon-on-romans-1-18-32.md",
+   "commit": "2862862b"
+  },
+  {
+   "id": "9Lbeb7Kj5JY",
+   "tag": "#LJRE030",
+   "titulo": "Declared with Power – A Sermon on Romans 1:1-4",
+   "fim": "2026-11-10 10:45:15",
+   "segundos": 10.2,
+   "palavras": 6473,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/030-declared-with-power-a-sermon-on-romans-1-1-4.md",
    "commit": ""
   }
  ],
@@ -10381,13 +10393,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "UV4VmcOr4yY",
-  "tag": "#LJRE029",
-  "titulo": "They Became Fools - A Sermon on Romans 1:18-32",
+  "msg_id": "9Lbeb7Kj5JY",
+  "tag": "#LJRE030",
+  "titulo": "Declared with Power – A Sermon on Romans 1:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.3,
-  "inicio": "2026-11-10 10:44:40",
+  "size_mb": 86.4,
+  "inicio": "2026-11-10 10:45:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

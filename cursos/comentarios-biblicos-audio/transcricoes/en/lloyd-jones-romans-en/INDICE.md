@@ -38,7 +38,7 @@ atualizado: 2026-11-10
 | 27 | [Ungodliness - A Sermon on Romans 1:18](027-ungodliness-a-sermon-on-romans-1-18.md) | 43:19 | 5.951 | Legenda automática do YouTube (en-orig) |
 | 28 | [Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20](028-their-foolish-heart-was-darkened-a-sermon-on-romans-1-18-20.md) | 50:51 | 6.775 | Legenda automática do YouTube (en-orig) |
 | 29 | [They Became Fools - A Sermon on Romans 1:18-32](029-they-became-fools-a-sermon-on-romans-1-18-32.md) | 49:19 | 6.516 | Legenda automática do YouTube (en-orig) |
-| 30 | Declared with Power – A Sermon on Romans 1:1-4 | 47:11 | na fila | |
+| 30 | [Declared with Power – A Sermon on Romans 1:1-4](030-declared-with-power-a-sermon-on-romans-1-1-4.md) | 47:11 | 6.473 | Legenda automática do YouTube (en-orig) |
 | 31 | Thou Art Inexcusable, O Man - A Sermon on Romans 2:1 | 41:41 | na fila | |
 | 32 | Judged According to Truth - A Sermon on Romans 2:1 | 45:19 | na fila | |
 | 33 | The Longsuffering of God - A Sermon on Romans 2:2-3 | 48:23 | na fila | |
