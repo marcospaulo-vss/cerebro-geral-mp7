@@ -890,7 +890,8 @@
   "lU4vfNkMhO4",
   "FYAWAGTdb70",
   "JTqMKDVuStU",
-  "a9kgJVENIrA"
+  "a9kgJVENIrA",
+  "aQ0OCkDn2iQ"
  ],
  "historico": [
   {
@@ -10659,6 +10660,17 @@
    "palavras": 6906,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/079-as-in-adam-so-in-christ-a-sermon-on-romans-5-12-21.md",
+   "commit": "4398bec4"
+  },
+  {
+   "id": "aQ0OCkDn2iQ",
+   "tag": "#LJRE080",
+   "titulo": "For All Sinned - A Sermon on Romans 5:12-21",
+   "fim": "2026-11-10 11:07:17",
+   "segundos": 9.3,
+   "palavras": 7122,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/080-for-all-sinned-a-sermon-on-romans-5-12-21.md",
    "commit": ""
   }
  ],
@@ -10981,13 +10993,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "a9kgJVENIrA",
-  "tag": "#LJRE079",
-  "titulo": "As in Adam, So in Christ - A Sermon on Romans 5:12-21",
+  "msg_id": "aQ0OCkDn2iQ",
+  "tag": "#LJRE080",
+  "titulo": "For All Sinned - A Sermon on Romans 5:12-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.9,
-  "inicio": "2026-11-10 11:06:48",
+  "size_mb": 96.3,
+  "inicio": "2026-11-10 11:07:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
