@@ -851,7 +851,8 @@
   "EipBW082Vek",
   "fXZvuiZiaEo",
   "nyxhs2oSUn0",
-  "lBXxY6vdHuQ"
+  "lBXxY6vdHuQ",
+  "V6ghFuJpnGg"
  ],
  "historico": [
   {
@@ -10191,6 +10192,17 @@
    "palavras": 7057,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/040-none-righteous-a-sermon-on-romans-2-13-15.md",
+   "commit": "168900cc"
+  },
+  {
+   "id": "V6ghFuJpnGg",
+   "tag": "#LJRE041",
+   "titulo": "Hypocrisy - A Sermon on Romans 2:17-24",
+   "fim": "2026-11-10 10:54:09",
+   "segundos": 8.5,
+   "palavras": 8497,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/041-hypocrisy-a-sermon-on-romans-2-17-24.md",
    "commit": ""
   }
  ],
@@ -10513,13 +10525,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "lBXxY6vdHuQ",
-  "tag": "#LJRE040",
-  "titulo": "None Righteous - A Sermon on Romans 2:13-15",
+  "msg_id": "V6ghFuJpnGg",
+  "tag": "#LJRE041",
+  "titulo": "Hypocrisy - A Sermon on Romans 2:17-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 10:53:40",
+  "size_mb": 107.3,
+  "inicio": "2026-11-10 10:54:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
