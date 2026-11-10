@@ -762,7 +762,8 @@
   "C8Kxku_efik",
   "ggfPq_Hc7uM",
   "mSdSYf6q4_M",
-  "Z-iZV5SuwAw"
+  "Z-iZV5SuwAw",
+  "1kLvjDYiPnA"
  ],
  "historico": [
   {
@@ -9123,6 +9124,17 @@
    "palavras": 1845,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/001-a-gloria-de-cristo-prefacio-john-owen.md",
+   "commit": "63e09fc8"
+  },
+  {
+   "id": "1kLvjDYiPnA",
+   "tag": "#JOPT002",
+   "titulo": "A Glória de Cristo (Capítulo 1) - John Owen",
+   "fim": "2026-11-10 10:18:37",
+   "segundos": 10.9,
+   "palavras": 1486,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/002-a-gloria-de-cristo-capitulo-1-john-owen.md",
    "commit": ""
   }
  ],
@@ -9445,13 +9457,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Z-iZV5SuwAw",
-  "tag": "#JOPT001",
-  "titulo": "A Glória de Cristo (Prefácio) - John Owen",
+  "msg_id": "1kLvjDYiPnA",
+  "tag": "#JOPT002",
+  "titulo": "A Glória de Cristo (Capítulo 1) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 23.7,
-  "inicio": "2026-11-10 10:18:05",
+  "size_mb": 18.9,
+  "inicio": "2026-11-10 10:18:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
