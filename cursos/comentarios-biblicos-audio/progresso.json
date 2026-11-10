@@ -1249,7 +1249,8 @@
   "WSPzbOYfJRc",
   "Y3U3452lMLo",
   "MtuVpinzp7U",
-  "i2_Ie9DZG7k"
+  "i2_Ie9DZG7k",
+  "JA_m5DTuLYw"
  ],
  "historico": [
   {
@@ -14967,6 +14968,17 @@
    "palavras": 7133,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/078-the-wisdom-of-god-a-sermon-on-ephesians-3-10.md",
+   "commit": "f9de72a3"
+  },
+  {
+   "id": "JA_m5DTuLYw",
+   "tag": "#LJEE079",
+   "titulo": "Prayer: Boldness and Access - A Sermon on Ephesians 3:12",
+   "fim": "2026-11-10 13:35:20",
+   "segundos": 8.2,
+   "palavras": 6664,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/079-prayer-boldness-and-access-a-sermon-on-ephesians-3-12.md",
    "commit": ""
   }
  ],
@@ -15295,13 +15307,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "i2_Ie9DZG7k",
-  "tag": "#LJEE078",
-  "titulo": "The Wisdom of God - A Sermon on Ephesians 3:10",
+  "msg_id": "JA_m5DTuLYw",
+  "tag": "#LJEE079",
+  "titulo": "Prayer: Boldness and Access - A Sermon on Ephesians 3:12",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.4,
-  "inicio": "2026-11-10 13:34:52",
+  "size_mb": 81.5,
+  "inicio": "2026-11-10 13:35:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
