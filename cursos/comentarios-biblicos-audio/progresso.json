@@ -1391,7 +1391,8 @@
   "X-fU9kVvE_I",
   "SxnuWOoyS3s",
   "fWrmkHZsO6g",
-  "j0X_FWbynfk"
+  "j0X_FWbynfk",
+  "ObYXf6_MGLw"
  ],
  "historico": [
   {
@@ -16671,6 +16672,17 @@
    "palavras": 6872,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/221-resisting-the-devil-a-sermon-on-ephesians-6-14.md",
+   "commit": "30b49038"
+  },
+  {
+   "id": "ObYXf6_MGLw",
+   "tag": "#LJEE222",
+   "titulo": "Looking Unto Jesus - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:29:43",
+   "segundos": 8.8,
+   "palavras": 6525,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/222-looking-unto-jesus-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -17000,13 +17012,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "j0X_FWbynfk",
-  "tag": "#LJEE221",
-  "titulo": "Resisting the Devil - A Sermon on Ephesians 6:14",
+  "msg_id": "ObYXf6_MGLw",
+  "tag": "#LJEE222",
+  "titulo": "Looking Unto Jesus - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.7,
-  "inicio": "2026-11-10 14:29:14",
+  "size_mb": 86.7,
+  "inicio": "2026-11-10 14:29:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
