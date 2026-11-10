@@ -135,7 +135,7 @@ atualizado: 2026-11-10
 | 124 | [Jesus: Our Sinless Saviour - A Sermon on Romans 8:3-4](124-jesus-our-sinless-saviour-a-sermon-on-romans-8-3-4.md) | 54:47 | 7.960 | Legenda automática do YouTube (en-orig) |
 | 125 | [Christ's Sacrifice Condemns Sin - A Sermon on Romans 8:3-4](125-christ-s-sacrifice-condemns-sin-a-sermon-on-romans-8-3-4.md) | 53:37 | 8.207 | Legenda automática do YouTube (en-orig) |
 | 126 | [The Christian's Way of Life - A Sermon on Romans 8:3-4](126-the-christian-s-way-of-life-a-sermon-on-romans-8-3-4.md) | 49:07 | 7.328 | Legenda automática do YouTube (en-orig) |
-| 127 | Carnal or Christian? - A Sermon on Romans 8:5-8 | 54:19 | na fila | |
+| 127 | [Carnal or Christian? - A Sermon on Romans 8:5-8](127-carnal-or-christian-a-sermon-on-romans-8-5-8.md) | 54:19 | 7.896 | Legenda automática do YouTube (en-orig) |
 | 128 | Controlled by the Spirit - A Sermon on Romans 8:5-8 | 51:09 | na fila | |
 | 129 | Real Christianity? - The Test - A Sermon on Romans 8:5-8 | 45:33 | na fila | |
 | 130 | At Peace with God - A Sermon on Romans 8:5-8 | 46:27 | na fila | |
