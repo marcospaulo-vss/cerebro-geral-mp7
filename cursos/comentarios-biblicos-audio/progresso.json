@@ -1262,7 +1262,8 @@
   "Jvsimvtd2UM",
   "VATU20BPB7o",
   "Rv_KBhMq6o8",
-  "4oZppS9fYfA"
+  "4oZppS9fYfA",
+  "eKDLho5mU7o"
  ],
  "historico": [
   {
@@ -15123,6 +15124,17 @@
    "palavras": 6400,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/091-experimental-christianity-a-sermon-on-ephesians-3-18-19.md",
+   "commit": "32001314"
+  },
+  {
+   "id": "eKDLho5mU7o",
+   "tag": "#LJEE092",
+   "titulo": "Seeking to Comprehend - A Sermon on Ephesians 3:19",
+   "fim": "2026-11-10 13:39:48",
+   "segundos": 11.1,
+   "palavras": 6236,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/092-seeking-to-comprehend-a-sermon-on-ephesians-3-19.md",
    "commit": ""
   }
  ],
@@ -15451,13 +15463,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4oZppS9fYfA",
-  "tag": "#LJEE091",
-  "titulo": "Experimental Christianity - A Sermon on Ephesians 3:18-19",
+  "msg_id": "eKDLho5mU7o",
+  "tag": "#LJEE092",
+  "titulo": "Seeking to Comprehend - A Sermon on Ephesians 3:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.4,
-  "inicio": "2026-11-10 13:39:17",
+  "size_mb": 79.4,
+  "inicio": "2026-11-10 13:39:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
