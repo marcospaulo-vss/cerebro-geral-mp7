@@ -765,7 +765,8 @@
   "Z-iZV5SuwAw",
   "1kLvjDYiPnA",
   "dCr85uhIoCk",
-  "fNU4eb4Fp70"
+  "fNU4eb4Fp70",
+  "La-Bn73Z_1k"
  ],
  "historico": [
   {
@@ -9159,6 +9160,17 @@
    "palavras": 1961,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/004-a-gloria-de-cristo-capitulo-3-john-owen.md",
+   "commit": "1c91a08b"
+  },
+  {
+   "id": "La-Bn73Z_1k",
+   "tag": "#JOPT005",
+   "titulo": "A Glória de Cristo (Capítulo 4) - John Owen",
+   "fim": "2026-11-10 10:19:41",
+   "segundos": 8.9,
+   "palavras": 1124,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/005-a-gloria-de-cristo-capitulo-4-john-owen.md",
    "commit": ""
   }
  ],
@@ -9481,13 +9493,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fNU4eb4Fp70",
-  "tag": "#JOPT004",
-  "titulo": "A Glória de Cristo (Capítulo 3) - John Owen",
+  "msg_id": "La-Bn73Z_1k",
+  "tag": "#JOPT005",
+  "titulo": "A Glória de Cristo (Capítulo 4) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 24.6,
-  "inicio": "2026-11-10 10:19:10",
+  "size_mb": 14.2,
+  "inicio": "2026-11-10 10:19:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
