@@ -272,7 +272,7 @@ atualizado: 2026-11-10
 | 261 | [According to Grace - A Sermon on Romans 11:1-6](261-according-to-grace-a-sermon-on-romans-11-1-6.md) | 52:31 | 8.239 | Legenda automática do YouTube (en-orig) |
 | 262 | [Blessings Become a Curse - A Sermon on Romans 11:7-10](262-blessings-become-a-curse-a-sermon-on-romans-11-7-10.md) | 50:11 | 7.509 | Legenda automática do YouTube (en-orig) |
 | 263 | [Judicial Blindness - A Sermon on Romans 11:7-10](263-judicial-blindness-a-sermon-on-romans-11-7-10.md) | 47:49 | 7.402 | Legenda automática do YouTube (en-orig) |
-| 264 | Psalms - A Sermon on Romans 11:7-10 | 51:05 | na fila | |
+| 264 | [Psalms - A Sermon on Romans 11:7-10](264-psalms-a-sermon-on-romans-11-7-10.md) | 51:05 | 7.603 | Legenda automática do YouTube (en-orig) |
 | 265 | Stumbling of the Jews - A Sermon on Romans 11:11-12 | 48:49 | na fila | |
 | 266 | Riches of the Gentiles - A Sermon on Romans 11:11-12 | 49:35 | na fila | |
 | 267 | Lessons from the Jews - A Sermon on Romans 11:11-12 | 46:39 | na fila | |

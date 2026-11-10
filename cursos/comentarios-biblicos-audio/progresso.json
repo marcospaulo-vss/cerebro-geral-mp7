@@ -1073,7 +1073,8 @@
   "yzx7n_oPUB8",
   "_LQHmJfa9FU",
   "NhUSut9ilao",
-  "gfBpUAi7tJc"
+  "gfBpUAi7tJc",
+  "Z-2Vx34kt04"
  ],
  "historico": [
   {
@@ -12855,6 +12856,17 @@
    "palavras": 7402,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/263-judicial-blindness-a-sermon-on-romans-11-7-10.md",
+   "commit": "5b99c835"
+  },
+  {
+   "id": "Z-2Vx34kt04",
+   "tag": "#LJRE264",
+   "titulo": "Psalms - A Sermon on Romans 11:7-10",
+   "fim": "2026-11-10 12:28:20",
+   "segundos": 9.2,
+   "palavras": 7603,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/264-psalms-a-sermon-on-romans-11-7-10.md",
    "commit": ""
   }
  ],
@@ -13178,13 +13190,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "gfBpUAi7tJc",
-  "tag": "#LJRE263",
-  "titulo": "Judicial Blindness - A Sermon on Romans 11:7-10",
+  "msg_id": "Z-2Vx34kt04",
+  "tag": "#LJRE264",
+  "titulo": "Psalms - A Sermon on Romans 11:7-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.6,
-  "inicio": "2026-11-10 12:27:50",
+  "size_mb": 93.5,
+  "inicio": "2026-11-10 12:28:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
