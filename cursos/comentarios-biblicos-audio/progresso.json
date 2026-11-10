@@ -1313,7 +1313,8 @@
   "gwlSsQeLPbU",
   "dC4jkIcQfQA",
   "BKMDC9Wx89k",
-  "rGxsaNYc4Tg"
+  "rGxsaNYc4Tg",
+  "GbOrwQSuBNA"
  ],
  "historico": [
   {
@@ -15735,6 +15736,17 @@
    "palavras": 6771,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/143-from-darkness-to-light-a-sermon-on-ephesians-5-14.md",
+   "commit": "6d690055"
+  },
+  {
+   "id": "GbOrwQSuBNA",
+   "tag": "#LJEE144",
+   "titulo": "Worship in the Spirit - A Sermon on Ephesians 5:19",
+   "fim": "2026-11-10 13:57:57",
+   "segundos": 8.6,
+   "palavras": 7468,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/144-worship-in-the-spirit-a-sermon-on-ephesians-5-19.md",
    "commit": ""
   }
  ],
@@ -16064,13 +16076,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rGxsaNYc4Tg",
-  "tag": "#LJEE143",
-  "titulo": "From Darkness to Light - A Sermon on Ephesians 5:14",
+  "msg_id": "GbOrwQSuBNA",
+  "tag": "#LJEE144",
+  "titulo": "Worship in the Spirit - A Sermon on Ephesians 5:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.0,
-  "inicio": "2026-11-10 13:57:28",
+  "size_mb": 94.9,
+  "inicio": "2026-11-10 13:57:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
