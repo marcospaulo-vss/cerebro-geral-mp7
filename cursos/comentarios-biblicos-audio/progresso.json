@@ -1163,7 +1163,8 @@
   "GvU8QYnsHEU",
   "rbbvzvO43NU",
   "IFSnL83wJcE",
-  "4S8SiX36l9I"
+  "4S8SiX36l9I",
+  "_Dc84-4pMO4"
  ],
  "historico": [
   {
@@ -13935,6 +13936,17 @@
    "palavras": 7898,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/355-clean-or-unclean-a-sermon-on-romans-14-13-15.md",
+   "commit": "9c1791f2"
+  },
+  {
+   "id": "_Dc84-4pMO4",
+   "tag": "#LJRE356",
+   "titulo": "Consider Others - A Sermon on Romans 14:13-16",
+   "fim": "2026-11-10 13:04:45",
+   "segundos": 8.6,
+   "palavras": 7098,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/356-consider-others-a-sermon-on-romans-14-13-16.md",
    "commit": ""
   }
  ],
@@ -14260,13 +14272,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4S8SiX36l9I",
-  "tag": "#LJRE355",
-  "titulo": "Clean or Unclean? - A Sermon on Romans 14:13-15",
+  "msg_id": "_Dc84-4pMO4",
+  "tag": "#LJRE356",
+  "titulo": "Consider Others - A Sermon on Romans 14:13-16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.4,
-  "inicio": "2026-11-10 13:04:14",
+  "size_mb": 84.3,
+  "inicio": "2026-11-10 13:04:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
