@@ -1128,7 +1128,8 @@
   "qBGbl7jmO24",
   "Hx2-ZXnDUek",
   "ffm_yKv9FgE",
-  "g6Sd8yC7mQc"
+  "g6Sd8yC7mQc",
+  "ULyhlTEXVoU"
  ],
  "historico": [
   {
@@ -13515,6 +13516,17 @@
    "palavras": 7974,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/319-practical-christianity-2-a-sermon-on-romans-12-15-16.md",
+   "commit": "fc2bc9f9"
+  },
+  {
+   "id": "ULyhlTEXVoU",
+   "tag": "#LJRE320",
+   "titulo": "Wisdom and Knowledge - A Sermon on Romans 12:16",
+   "fim": "2026-11-10 12:52:28",
+   "segundos": 8.2,
+   "palavras": 7664,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/320-wisdom-and-knowledge-a-sermon-on-romans-12-16.md",
    "commit": ""
   }
  ],
@@ -13839,13 +13851,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "g6Sd8yC7mQc",
-  "tag": "#LJRE319",
-  "titulo": "Practical Christianity (2) - A Sermon on Romans 12:15-16",
+  "msg_id": "ULyhlTEXVoU",
+  "tag": "#LJRE320",
+  "titulo": "Wisdom and Knowledge - A Sermon on Romans 12:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.5,
-  "inicio": "2026-11-10 12:51:59",
+  "size_mb": 91.0,
+  "inicio": "2026-11-10 12:52:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
