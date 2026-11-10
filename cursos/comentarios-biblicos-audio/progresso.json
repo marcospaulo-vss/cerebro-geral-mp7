@@ -1141,7 +1141,8 @@
   "LTjCr_q8XBo",
   "DlphsXhpHXg",
   "K4nsk3JFixQ",
-  "9E6XonOv0y8"
+  "9E6XonOv0y8",
+  "OMzdgHO5Yno"
  ],
  "historico": [
   {
@@ -13671,6 +13672,17 @@
    "palavras": 7899,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/333-church-and-the-state-5-a-sermon-on-romans-13-1-7.md",
+   "commit": "6a7b7a37"
+  },
+  {
+   "id": "OMzdgHO5Yno",
+   "tag": "#LJRE334",
+   "titulo": "Church and The State (6) - A Sermon on Romans 13:1-7",
+   "fim": "2026-11-10 12:57:06",
+   "segundos": 9.5,
+   "palavras": 8108,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/334-church-and-the-state-6-a-sermon-on-romans-13-1-7.md",
    "commit": ""
   }
  ],
@@ -13996,13 +14008,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "9E6XonOv0y8",
-  "tag": "#LJRE333",
-  "titulo": "Church and The State (5) - A Sermon on Romans 13:1-7",
+  "msg_id": "OMzdgHO5Yno",
+  "tag": "#LJRE334",
+  "titulo": "Church and The State (6) - A Sermon on Romans 13:1-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.2,
-  "inicio": "2026-11-10 12:56:37",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 12:56:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
