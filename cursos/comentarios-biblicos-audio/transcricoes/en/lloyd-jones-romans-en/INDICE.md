@@ -33,7 +33,7 @@ atualizado: 2026-11-10
 | 22 | [The Power ... unto Salvation - A Sermon on Romans 1:16-17](022-the-power-unto-salvation-a-sermon-on-romans-1-16-17.md) | 46:41 | 7.037 | Legenda automática do YouTube (en-orig) |
 | 23 | [Righteousness of God Revealed - A Sermon on Righteousness from Romans 1:16-17](023-righteousness-of-god-revealed-a-sermon-on-righteousness-from-romans-1-.md) | 51:29 | 7.015 | Legenda automática do YouTube (en-orig) |
 | 24 | [The Just Shall Live By Faith - A Sermon on Romans 1:16-17](024-the-just-shall-live-by-faith-a-sermon-on-romans-1-16-17.md) | 44:11 | 6.141 | Legenda automática do YouTube (en-orig) |
-| 25 | The Wrath of God - A Sermon on Romans 1:18 | 49:37 | na fila | |
+| 25 | [The Wrath of God - A Sermon on Romans 1:18](025-the-wrath-of-god-a-sermon-on-romans-1-18.md) | 49:37 | 7.139 | Legenda automática do YouTube (en-orig) |
 | 26 | The Wrath of God Revealed - A Sermon on Romans 1:18 | 43:59 | na fila | |
 | 27 | Ungodliness - A Sermon on Romans 1:18 | 43:19 | na fila | |
 | 28 | Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20 | 50:51 | na fila | |
