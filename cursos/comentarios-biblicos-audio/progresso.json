@@ -813,7 +813,8 @@
   "Y_p5vAvUbmw",
   "A_1t2zkuRfU",
   "6RoQrELani8",
-  "YZLPRvKN-b8"
+  "YZLPRvKN-b8",
+  "S5npgUjr57M"
  ],
  "historico": [
   {
@@ -9735,6 +9736,17 @@
    "palavras": 7386,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/002-analysis-a-sermon-on-romans-1-1.md",
+   "commit": "41d71e38"
+  },
+  {
+   "id": "S5npgUjr57M",
+   "tag": "#LJRE003",
+   "titulo": "Paul: A Servant of Jesus Christ - A Sermon on Romans 1:1",
+   "fim": "2026-11-10 10:35:49",
+   "segundos": 10.3,
+   "palavras": 6642,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/003-paul-a-servant-of-jesus-christ-a-sermon-on-romans-1-1.md",
    "commit": ""
   }
  ],
@@ -10057,13 +10069,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "YZLPRvKN-b8",
-  "tag": "#LJRE002",
-  "titulo": "Analysis - A Sermon on Romans 1:1",
+  "msg_id": "S5npgUjr57M",
+  "tag": "#LJRE003",
+  "titulo": "Paul: A Servant of Jesus Christ - A Sermon on Romans 1:1",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.8,
-  "inicio": "2026-11-10 10:35:17",
+  "size_mb": 90.4,
+  "inicio": "2026-11-10 10:35:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

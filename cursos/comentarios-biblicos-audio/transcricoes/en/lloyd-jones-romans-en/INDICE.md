@@ -11,7 +11,7 @@ atualizado: 2026-11-10
 |---|---|---|---|---|
 | 1 | [A Man Called Paul - A Sermon on Romans 1:1](001-a-man-called-paul-a-sermon-on-romans-1-1.md) | 49:11 | 7.091 | Legenda automática do YouTube (en-orig) |
 | 2 | [Analysis - A Sermon on Romans 1:1](002-analysis-a-sermon-on-romans-1-1.md) | 50:41 | 7.386 | Legenda automática do YouTube (en-orig) |
-| 3 | Paul: A Servant of Jesus Christ - A Sermon on Romans 1:1 | 49:23 | na fila | |
+| 3 | [Paul: A Servant of Jesus Christ - A Sermon on Romans 1:1](003-paul-a-servant-of-jesus-christ-a-sermon-on-romans-1-1.md) | 49:23 | 6.642 | Legenda automática do YouTube (en-orig) |
 | 4 | Paul: An Apostle of Jesus Christ - A Sermon on Romans 1:1 | 46:01 | na fila | |
 | 5 | The Gospel of God - A Sermon on Romans 1:1 | 47:41 | na fila | |
 | 6 | Promised by His Prophets - A Sermon on Romans 1:2 | 47:43 | na fila | |
