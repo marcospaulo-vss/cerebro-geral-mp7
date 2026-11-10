@@ -25,7 +25,7 @@ atualizado: 2026-11-10
 | 14 | [Through His Blood - Ephesians 1:7](014-through-his-blood-ephesians-1-7.md) | 45:29 | 6.448 | Legenda automática do YouTube (en-orig) |
 | 15 | [The Riches of His Grace (1) - Ephesians 1:7](015-the-riches-of-his-grace-1-ephesians-1-7.md) | 44:27 | 6.630 | Legenda automática do YouTube (en-orig) |
 | 16 | [The Mystery of His Will - Ephesians 1:8-9](016-the-mystery-of-his-will-ephesians-1-8-9.md) | 44:39 | 6.410 | Legenda automática do YouTube (en-orig) |
-| 17 | All Things Reunited in Christ - Ephesians 1:10 | 49:41 | na fila | |
+| 17 | [All Things Reunited in Christ - Ephesians 1:10](017-all-things-reunited-in-christ-ephesians-1-10.md) | 49:41 | 7.232 | Legenda automática do YouTube (en-orig) |
 | 18 | We ... Ye Also - Ephesians 1:11 | 47:43 | na fila | |
 | 19 | The Counsel of His Own Will - Ephesians 1:11-14 | 45:27 | na fila | |
 | 20 | Heard. Believed. Trusted - Ephesians 1:11-14 | 43:45 | na fila | |

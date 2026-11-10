@@ -1188,7 +1188,8 @@
   "ZSJlLNuqCH4",
   "-I2dmx7o9QM",
   "kYJB1ULtnMs",
-  "sKzS8sqRW5g"
+  "sKzS8sqRW5g",
+  "FJ3vSBe0-1Q"
  ],
  "historico": [
   {
@@ -14235,6 +14236,17 @@
    "palavras": 6410,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/016-the-mystery-of-his-will-ephesians-1-8-9.md",
+   "commit": "3fa30aae"
+  },
+  {
+   "id": "FJ3vSBe0-1Q",
+   "tag": "#LJEE017",
+   "titulo": "All Things Reunited in Christ - Ephesians 1:10",
+   "fim": "2026-11-10 13:13:58",
+   "segundos": 8.7,
+   "palavras": 7232,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/017-all-things-reunited-in-christ-ephesians-1-10.md",
    "commit": ""
   }
  ],
@@ -14562,13 +14574,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "sKzS8sqRW5g",
-  "tag": "#LJEE016",
-  "titulo": "The Mystery of His Will - Ephesians 1:8-9",
+  "msg_id": "FJ3vSBe0-1Q",
+  "tag": "#LJEE017",
+  "titulo": "All Things Reunited in Christ - Ephesians 1:10",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.8,
-  "inicio": "2026-11-10 13:13:29",
+  "size_mb": 91.0,
+  "inicio": "2026-11-10 13:13:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
