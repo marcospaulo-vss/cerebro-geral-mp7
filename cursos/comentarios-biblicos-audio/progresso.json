@@ -1413,7 +1413,8 @@
   "onMbhIsL8aE",
   "h7rb4Vxjh2w",
   "IpSkklf7-hM",
-  "S8-iYVxq6YY"
+  "S8-iYVxq6YY",
+  "X1830yBTOAI"
  ],
  "historico": [
   {
@@ -16935,6 +16936,17 @@
    "palavras": 8446,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/012-illustrations-eloquence-and-humour-a-lecture-on-the-freedom-and-respon.md",
+   "commit": "3bff795b"
+  },
+  {
+   "id": "X1830yBTOAI",
+   "tag": "#LJPE013",
+   "titulo": "What to Avoid – A Lecture on Preaching Pitfalls",
+   "fim": "2026-11-10 14:37:07",
+   "segundos": 8.7,
+   "palavras": 9164,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/013-what-to-avoid-a-lecture-on-preaching-pitfalls.md",
    "commit": ""
   }
  ],
@@ -17264,13 +17276,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "S8-iYVxq6YY",
-  "tag": "#LJPE012",
-  "titulo": "Illustrations, Eloquence, and Humour - A Lecture on the Freedom and Responsibility of the Preacher",
+  "msg_id": "X1830yBTOAI",
+  "tag": "#LJPE013",
+  "titulo": "What to Avoid – A Lecture on Preaching Pitfalls",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.1,
-  "inicio": "2026-11-10 14:36:39",
+  "size_mb": 104.9,
+  "inicio": "2026-11-10 14:36:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
