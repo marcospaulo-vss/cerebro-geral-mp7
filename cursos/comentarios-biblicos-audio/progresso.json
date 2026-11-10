@@ -1070,7 +1070,8 @@
   "T36LFDmes_U",
   "ashQZc9kzL8",
   "uq0jeWJZqag",
-  "yzx7n_oPUB8"
+  "yzx7n_oPUB8",
+  "_LQHmJfa9FU"
  ],
  "historico": [
   {
@@ -12819,6 +12820,17 @@
    "palavras": 7598,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/260-did-god-reject-his-people-a-sermon-on-romans-11-1-4.md",
+   "commit": "01339e38"
+  },
+  {
+   "id": "_LQHmJfa9FU",
+   "tag": "#LJRE261",
+   "titulo": "According to Grace - A Sermon on Romans 11:1-6",
+   "fim": "2026-11-10 12:27:16",
+   "segundos": 9.4,
+   "palavras": 8239,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/261-according-to-grace-a-sermon-on-romans-11-1-6.md",
    "commit": ""
   }
  ],
@@ -13142,13 +13154,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "yzx7n_oPUB8",
-  "tag": "#LJRE260",
-  "titulo": "Did God Reject His People? - A Sermon on Romans 11:1-4",
+  "msg_id": "_LQHmJfa9FU",
+  "tag": "#LJRE261",
+  "titulo": "According to Grace - A Sermon on Romans 11:1-6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.7,
-  "inicio": "2026-11-10 12:26:47",
+  "size_mb": 96.2,
+  "inicio": "2026-11-10 12:27:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
