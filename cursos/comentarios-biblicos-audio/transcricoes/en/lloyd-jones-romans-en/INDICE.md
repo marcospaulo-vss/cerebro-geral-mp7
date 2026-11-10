@@ -27,7 +27,7 @@ atualizado: 2026-11-10
 | 16 | [Called to Preach - A Sermon on Romans 1:7-15](016-called-to-preach-a-sermon-on-romans-1-7-15.md) | 42:53 | 5.920 | Legenda automática do YouTube (en-orig) |
 | 17 | [Serving God - A Sermon on Romans 1:7-15](017-serving-god-a-sermon-on-romans-1-7-15.md) | 46:47 | 6.577 | Legenda automática do YouTube (en-orig) |
 | 18 | [The Fellowship of Believers - A Sermon on Romans 1:7-15](018-the-fellowship-of-believers-a-sermon-on-romans-1-7-15.md) | 47:59 | 6.538 | Legenda automática do YouTube (en-orig) |
-| 19 | The Whole Counsel of God - A Sermon on Romans 1:14 | 46:09 | na fila | |
+| 19 | [The Whole Counsel of God - A Sermon on Romans 1:14](019-the-whole-counsel-of-god-a-sermon-on-romans-1-14.md) | 46:09 | 6.722 | Legenda automática do YouTube (en-orig) |
 | 20 | Not Ashamed of the Gospel - A Sermon on Romans 1:16-17 | 45:23 | na fila | |
 | 21 | God's Great Plan of Salvation - A Sermon on Romans 1:16-17 | 38:29 | na fila | |
 | 22 | The Power ... unto Salvation - A Sermon on Romans 1:16-17 | 46:41 | na fila | |

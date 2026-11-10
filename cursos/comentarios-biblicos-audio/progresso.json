@@ -829,7 +829,8 @@
   "Z4-O4dRRpFI",
   "TRoTkQn1nEg",
   "Dyf034oNhR4",
-  "zK9bAAWVv10"
+  "zK9bAAWVv10",
+  "kWUkl7O4Vgc"
  ],
  "historico": [
   {
@@ -9927,6 +9928,17 @@
    "palavras": 6538,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/018-the-fellowship-of-believers-a-sermon-on-romans-1-7-15.md",
+   "commit": "1f50fcd8"
+  },
+  {
+   "id": "kWUkl7O4Vgc",
+   "tag": "#LJRE019",
+   "titulo": "The Whole Counsel of God - A Sermon on Romans 1:14",
+   "fim": "2026-11-10 10:41:21",
+   "segundos": 11.1,
+   "palavras": 6722,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/019-the-whole-counsel-of-god-a-sermon-on-romans-1-14.md",
    "commit": ""
   }
  ],
@@ -10249,13 +10261,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zK9bAAWVv10",
-  "tag": "#LJRE018",
-  "titulo": "The Fellowship of Believers - A Sermon on Romans 1:7-15",
+  "msg_id": "kWUkl7O4Vgc",
+  "tag": "#LJRE019",
+  "titulo": "The Whole Counsel of God - A Sermon on Romans 1:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.9,
-  "inicio": "2026-11-10 10:40:47",
+  "size_mb": 84.5,
+  "inicio": "2026-11-10 10:41:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
