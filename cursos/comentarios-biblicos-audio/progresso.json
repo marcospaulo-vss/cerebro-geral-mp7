@@ -1088,7 +1088,8 @@
   "J78Z9cdQJNU",
   "qs49T_uAraM",
   "w9htDntpesk",
-  "7fWVwnY5TDg"
+  "7fWVwnY5TDg",
+  "2RJwL5bayKg"
  ],
  "historico": [
   {
@@ -13035,6 +13036,17 @@
    "palavras": 6822,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/278-the-mystery-revealed-a-sermon-on-romans-11-23-24.md",
+   "commit": "4f1eb7ca"
+  },
+  {
+   "id": "2RJwL5bayKg",
+   "tag": "#LJRE279",
+   "titulo": "Collecting the Evidence (1) - A Sermon on Romans 11:25-27",
+   "fim": "2026-11-10 12:33:32",
+   "segundos": 8.6,
+   "palavras": 7169,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/279-collecting-the-evidence-1-a-sermon-on-romans-11-25-27.md",
    "commit": ""
   }
  ],
@@ -13358,13 +13370,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "7fWVwnY5TDg",
-  "tag": "#LJRE278",
-  "titulo": "The Mystery Revealed - A Sermon on Romans 11:23-24",
+  "msg_id": "2RJwL5bayKg",
+  "tag": "#LJRE279",
+  "titulo": "Collecting the Evidence (1) - A Sermon on Romans 11:25-27",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.4,
-  "inicio": "2026-11-10 12:33:02",
+  "size_mb": 84.5,
+  "inicio": "2026-11-10 12:33:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
