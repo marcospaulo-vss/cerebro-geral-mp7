@@ -1327,7 +1327,8 @@
   "fkqKuTxM_U0",
   "W3l4OEzrsi8",
   "_ELuIZcPR9c",
-  "GyETEkNy-uk"
+  "GyETEkNy-uk",
+  "H6SwscUYPM0"
  ],
  "historico": [
   {
@@ -15903,6 +15904,17 @@
    "palavras": 6979,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/157-the-husband-s-duties-a-sermon-from-ephesians-5-25-33.md",
+   "commit": "e918382a"
+  },
+  {
+   "id": "H6SwscUYPM0",
+   "tag": "#LJEE158",
+   "titulo": "Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4",
+   "fim": "2026-11-10 14:02:46",
+   "segundos": 11.2,
+   "palavras": 6884,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/158-discipline-and-the-modern-mind-a-sermon-on-ephesians-6-1-4.md",
    "commit": ""
   }
  ],
@@ -16232,13 +16244,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GyETEkNy-uk",
-  "tag": "#LJEE157",
-  "titulo": "The Husband's Duties - A Sermon from Ephesians 5:25-33",
+  "msg_id": "H6SwscUYPM0",
+  "tag": "#LJEE158",
+  "titulo": "Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.4,
-  "inicio": "2026-11-10 14:02:15",
+  "size_mb": 82.0,
+  "inicio": "2026-11-10 14:02:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
