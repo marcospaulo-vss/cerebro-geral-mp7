@@ -839,7 +839,8 @@
   "g2UId5rWeH4",
   "KaHP2cggNlA",
   "9X2G2XpApIQ",
-  "WdWrHOD_QeI"
+  "WdWrHOD_QeI",
+  "UV4VmcOr4yY"
  ],
  "historico": [
   {
@@ -10047,6 +10048,17 @@
    "palavras": 6775,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/028-their-foolish-heart-was-darkened-a-sermon-on-romans-1-18-20.md",
+   "commit": "1f7f038b"
+  },
+  {
+   "id": "UV4VmcOr4yY",
+   "tag": "#LJRE029",
+   "titulo": "They Became Fools - A Sermon on Romans 1:18-32",
+   "fim": "2026-11-10 10:44:54",
+   "segundos": 14.3,
+   "palavras": 6516,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/029-they-became-fools-a-sermon-on-romans-1-18-32.md",
    "commit": ""
   }
  ],
@@ -10369,13 +10381,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WdWrHOD_QeI",
-  "tag": "#LJRE028",
-  "titulo": "Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20",
+  "msg_id": "UV4VmcOr4yY",
+  "tag": "#LJRE029",
+  "titulo": "They Became Fools - A Sermon on Romans 1:18-32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.1,
-  "inicio": "2026-11-10 10:44:17",
+  "size_mb": 90.3,
+  "inicio": "2026-11-10 10:44:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
