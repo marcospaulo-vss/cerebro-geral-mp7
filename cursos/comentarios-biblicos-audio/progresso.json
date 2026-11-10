@@ -1498,7 +1498,8 @@
   "_jjzxZJ3tPY",
   "9DHNBRdm6mY",
   "WB898UWPyIA",
-  "Pc7lsSAYSCQ"
+  "Pc7lsSAYSCQ",
+  "OdjwfDGwfTM"
  ],
  "historico": [
   {
@@ -17955,11 +17956,21 @@
    "palavras": 1746,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/007-a-volta-do-egito-mt-2-19-23-matthew-henry-1662-1714.md",
+   "commit": "9e95a932"
+  },
+  {
+   "id": "OdjwfDGwfTM",
+   "tag": "#MHMT008",
+   "titulo": "João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 17:11:29",
+   "segundos": 642.0,
+   "palavras": 4359,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/008-joao-batista-mt-3-1-6-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "OdjwfDGwfTM": true,
   "viMD5s09FsM": true,
   "S8eXyrdHlMQ": true,
   "zzdQ0P9sk7c": true,
@@ -18244,13 +18255,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Pc7lsSAYSCQ",
-  "tag": "#MHMT007",
-  "titulo": "A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714)",
+  "msg_id": "OdjwfDGwfTM",
+  "tag": "#MHMT008",
+  "titulo": "João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 24.0,
-  "inicio": "2026-11-10 16:57:39",
+  "size_mb": 57.5,
+  "inicio": "2026-11-10 17:00:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18258,6 +18269,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 28531,
- "whisper_proc_s": 6595
+ "whisper_audio_s": 30415,
+ "whisper_proc_s": 7225
 }

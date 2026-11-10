@@ -16,7 +16,7 @@ atualizado: 2026-11-10
 | 5 | [A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714)](005-a-fuga-para-o-egito-mt-2-13-15-matthew-henry-1662-1714.md) | 14:19 | 1.878 | Whisper local (large-v3-turbo) |
 | 6 | [A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714)](006-a-matanca-dos-inocentes-mt-2-16-18-matthew-henry-1662-1714.md) | 15:10 | 1.917 | Whisper local (large-v3-turbo) |
 | 7 | [A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714)](007-a-volta-do-egito-mt-2-19-23-matthew-henry-1662-1714.md) | 13:07 | 1.746 | Whisper local (large-v3-turbo) |
-| 8 | João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714) | 31:24 | na fila | |
+| 8 | [João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714)](008-joao-batista-mt-3-1-6-matthew-henry-1662-1714.md) | 31:24 | 4.359 | Whisper local (large-v3-turbo) |
 | 9 | A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714) | 24:46 | na fila | |
 | 10 | O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714) | 25:34 | na fila | |
 | 11 | A Tentação de Jesus (Mt 4.1-11) - Matthew Henry (1662 - 1714) | 1:05:11 | na fila | |
