@@ -1372,7 +1372,8 @@
   "o6Ma_7w7NHM",
   "KKRQvFe9OfM",
   "g_0U4k97NVU",
-  "YWCoZKmuk-8"
+  "YWCoZKmuk-8",
+  "Gc8eq2ik76U"
  ],
  "historico": [
   {
@@ -16443,6 +16444,17 @@
    "palavras": 8113,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/202-food-and-drink-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "688091ea"
+  },
+  {
+   "id": "Gc8eq2ik76U",
+   "tag": "#LJEE203",
+   "titulo": "Exercise - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:18:12",
+   "segundos": 8.5,
+   "palavras": 7273,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/203-exercise-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16772,13 +16784,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "YWCoZKmuk-8",
-  "tag": "#LJEE202",
-  "titulo": "Food and Drink - A Sermon on Ephesians 6:10-13",
+  "msg_id": "Gc8eq2ik76U",
+  "tag": "#LJEE203",
+  "titulo": "Exercise - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.7,
-  "inicio": "2026-11-10 14:17:44",
+  "size_mb": 79.5,
+  "inicio": "2026-11-10 14:18:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
