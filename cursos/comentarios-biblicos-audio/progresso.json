@@ -935,7 +935,8 @@
   "cgq64M-tQoU",
   "ADeZZ1kSsmg",
   "4UIjMF7C18Q",
-  "_Xh5CgSyAd0"
+  "_Xh5CgSyAd0",
+  "A5YzqXaLU3E"
  ],
  "historico": [
   {
@@ -11199,6 +11200,17 @@
    "palavras": 8207,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/125-christ-s-sacrifice-condemns-sin-a-sermon-on-romans-8-3-4.md",
+   "commit": "28c451ef"
+  },
+  {
+   "id": "A5YzqXaLU3E",
+   "tag": "#LJRE126",
+   "titulo": "The Christian's Way of Life - A Sermon on Romans 8:3-4",
+   "fim": "2026-11-10 11:33:38",
+   "segundos": 9.1,
+   "palavras": 7328,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/126-the-christian-s-way-of-life-a-sermon-on-romans-8-3-4.md",
    "commit": ""
   }
  ],
@@ -11522,13 +11534,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_Xh5CgSyAd0",
-  "tag": "#LJRE125",
-  "titulo": "Christ's Sacrifice Condemns Sin - A Sermon on Romans 8:3-4",
+  "msg_id": "A5YzqXaLU3E",
+  "tag": "#LJRE126",
+  "titulo": "The Christian's Way of Life - A Sermon on Romans 8:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.2,
-  "inicio": "2026-11-10 11:33:09",
+  "size_mb": 89.9,
+  "inicio": "2026-11-10 11:33:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
