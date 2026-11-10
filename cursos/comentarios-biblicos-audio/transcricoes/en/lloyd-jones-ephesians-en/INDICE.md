@@ -190,7 +190,7 @@ atualizado: 2026-11-10
 | 179 | [Cults - A Sermon on Ephesians 6:10-13](179-cults-a-sermon-on-ephesians-6-10-13.md) | 43:29 | 6.624 | Legenda automática do YouTube (en-orig) |
 | 180 | [Counterfeits - A Sermon on Ephesians 6:10-13](180-counterfeits-a-sermon-on-ephesians-6-10-13.md) | 50:27 | 7.540 | Legenda automática do YouTube (en-orig) |
 | 181 | [Watchfulness - A Sermon on Ephesians 6:10-13](181-watchfulness-a-sermon-on-ephesians-6-10-13.md) | 47:03 | 7.242 | Legenda automática do YouTube (en-orig) |
-| 182 | Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13 | 47:07 | na fila | |
+| 182 | [Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13](182-philosophy-and-vain-deceit-a-sermon-on-ephesians-6-10-13.md) | 47:07 | 7.411 | Legenda automática do YouTube (en-orig) |
 | 183 | Knowledge Puffs Up - A Sermon on Ephesians 6:10-13 | 44:23 | na fila | |
 | 184 | God in the Flesh - A Sermon on Ephesians 6:10-13 | 47:49 | na fila | |
 | 185 | Faith and Experience - A Sermon on Ephesians 6:10-13 | 50:17 | na fila | |

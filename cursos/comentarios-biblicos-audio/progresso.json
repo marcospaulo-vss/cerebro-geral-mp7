@@ -1351,7 +1351,8 @@
   "2zYFVjZtC08",
   "2WyRuQ6vY8s",
   "58w9348TOwE",
-  "GilGWKnlNNM"
+  "GilGWKnlNNM",
+  "-8jV7344nhc"
  ],
  "historico": [
   {
@@ -16191,6 +16192,17 @@
    "palavras": 7242,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/181-watchfulness-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "2bf7ad8e"
+  },
+  {
+   "id": "-8jV7344nhc",
+   "tag": "#LJEE182",
+   "titulo": "Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:11:00",
+   "segundos": 8.4,
+   "palavras": 7411,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/182-philosophy-and-vain-deceit-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16520,13 +16532,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GilGWKnlNNM",
-  "tag": "#LJEE181",
-  "titulo": "Watchfulness - A Sermon on Ephesians 6:10-13",
+  "msg_id": "-8jV7344nhc",
+  "tag": "#LJEE182",
+  "titulo": "Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.2,
-  "inicio": "2026-11-10 14:10:33",
+  "size_mb": 86.3,
+  "inicio": "2026-11-10 14:10:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
