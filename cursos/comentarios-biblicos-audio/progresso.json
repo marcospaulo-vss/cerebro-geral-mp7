@@ -1169,7 +1169,8 @@
   "hUPwVObroUs",
   "PDnFktTRhZE",
   "zKIqV-O3-gg",
-  "PeMNGO9cgK8"
+  "PeMNGO9cgK8",
+  "i0pr51rivpw"
  ],
  "historico": [
   {
@@ -14007,6 +14008,17 @@
    "palavras": 6605,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/362-the-realm-of-righteousness-a-sermon-on-romans-14-17.md",
+   "commit": "a2659489"
+  },
+  {
+   "id": "i0pr51rivpw",
+   "tag": "#LJRE363",
+   "titulo": "Peace in the Holy Spirit - A Sermon on Romans 14:17",
+   "fim": "2026-11-10 13:07:08",
+   "segundos": 8.2,
+   "palavras": 7658,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/363-peace-in-the-holy-spirit-a-sermon-on-romans-14-17.md",
    "commit": ""
   }
  ],
@@ -14333,13 +14345,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "PeMNGO9cgK8",
-  "tag": "#LJRE362",
-  "titulo": "The Realm of Righteousness - A Sermon on Romans 14:17",
+  "msg_id": "i0pr51rivpw",
+  "tag": "#LJRE363",
+  "titulo": "Peace in the Holy Spirit - A Sermon on Romans 14:17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 77.5,
-  "inicio": "2026-11-10 13:06:41",
+  "size_mb": 91.3,
+  "inicio": "2026-11-10 13:07:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
