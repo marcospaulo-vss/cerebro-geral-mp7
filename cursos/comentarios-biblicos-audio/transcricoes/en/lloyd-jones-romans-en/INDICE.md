@@ -128,7 +128,7 @@ atualizado: 2026-11-10
 | 117 | [Carnal Man: 1) Situation - A Sermon on Romans 7:14-15](117-carnal-man-1-situation-a-sermon-on-romans-7-14-15.md) | 50:07 | 7.195 | Legenda automática do YouTube (en-orig) |
 | 118 | [Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20](118-carnal-man-2-dual-personality-a-sermon-on-romans-7-16-20.md) | 45:45 | 6.829 | Legenda automática do YouTube (en-orig) |
 | 119 | [Carnal Man: 3) The Battle Within - A Sermon on Romans 7:21-23](119-carnal-man-3-the-battle-within-a-sermon-on-romans-7-21-23.md) | 46:33 | 7.021 | Legenda automática do YouTube (en-orig) |
-| 120 | The Wretched Man Identity (1) - A Sermon on Romans 7:25 | 49:49 | na fila | |
+| 120 | [The Wretched Man Identity (1) - A Sermon on Romans 7:25](120-the-wretched-man-identity-1-a-sermon-on-romans-7-25.md) | 49:49 | 7.246 | Legenda automática do YouTube (en-orig) |
 | 121 | The Wretched Man Identity (2) - A Sermon on Romans 7:13-25 | 1:02:09 | na fila | |
 | 122 | Science, Morality, and God – A Sermon on Romans 7:22-25 | 57:09 | na fila | |
 | 123 | Salvation of God through Christ - A Sermon on Romans 8:3-4 | 43:31 | na fila | |

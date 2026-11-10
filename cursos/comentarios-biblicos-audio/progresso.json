@@ -929,7 +929,8 @@
   "YgTBE4l8rQo",
   "SdL_LjsUmlI",
   "q7A_acG_onA",
-  "mzlOnm9LmlA"
+  "mzlOnm9LmlA",
+  "7iOH9NlU_sM"
  ],
  "historico": [
   {
@@ -11127,6 +11128,17 @@
    "palavras": 7021,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/119-carnal-man-3-the-battle-within-a-sermon-on-romans-7-21-23.md",
+   "commit": "3918fe8f"
+  },
+  {
+   "id": "7iOH9NlU_sM",
+   "tag": "#LJRE120",
+   "titulo": "The Wretched Man Identity (1) - A Sermon on Romans 7:25",
+   "fim": "2026-11-10 11:31:30",
+   "segundos": 19.8,
+   "palavras": 7246,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/120-the-wretched-man-identity-1-a-sermon-on-romans-7-25.md",
    "commit": ""
   }
  ],
@@ -11450,13 +11462,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mzlOnm9LmlA",
-  "tag": "#LJRE119",
-  "titulo": "Carnal Man: 3) The Battle Within - A Sermon on Romans 7:21-23",
+  "msg_id": "7iOH9NlU_sM",
+  "tag": "#LJRE120",
+  "titulo": "The Wretched Man Identity (1) - A Sermon on Romans 7:25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.2,
-  "inicio": "2026-11-10 11:30:48",
+  "size_mb": 91.2,
+  "inicio": "2026-11-10 11:31:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
