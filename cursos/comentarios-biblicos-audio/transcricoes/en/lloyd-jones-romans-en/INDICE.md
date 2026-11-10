@@ -355,7 +355,7 @@ atualizado: 2026-11-10
 | 344 | [Christ's Return - A Sermon on Romans 13:11-14](344-christ-s-return-a-sermon-on-romans-13-11-14.md) | 46:15 | 7.513 | Legenda automática do YouTube (en-orig) |
 | 345 | [The Armour of Light - A Sermon on Romans 13:11-14](345-the-armour-of-light-a-sermon-on-romans-13-11-14.md) | 47:53 | 7.381 | Legenda automática do YouTube (en-orig) |
 | 346 | [Weak in the Faith (1) - A Sermon on Romans 14:1](346-weak-in-the-faith-1-a-sermon-on-romans-14-1.md) | 49:29 | 8.009 | Legenda automática do YouTube (en-orig) |
-| 347 | Weak in the Faith (2) - A Sermon on Romans 14:1-4 | 51:23 | na fila | |
+| 347 | [Weak in the Faith (2) - A Sermon on Romans 14:1-4](347-weak-in-the-faith-2-a-sermon-on-romans-14-1-4.md) | 51:23 | 8.430 | Legenda automática do YouTube (en-orig) |
 | 348 | Food and Drink - A Sermon on Romans 14:1-4 | 44:35 | na fila | |
 | 349 | God Has Received Him - A Sermon on Romans 14:1-4 | 43:41 | na fila | |
 | 350 | Saved for Eternity - A Sermon on Romans 14:1-4 | 45:37 | na fila | |

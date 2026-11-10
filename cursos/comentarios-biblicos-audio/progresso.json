@@ -1154,7 +1154,8 @@
   "5T2b5QcUq-o",
   "K3AwnWcvtzQ",
   "4ciKSEmPaH8",
-  "-vhxTZOfXkk"
+  "-vhxTZOfXkk",
+  "ik5ANCaMwKg"
  ],
  "historico": [
   {
@@ -13827,6 +13828,17 @@
    "palavras": 8009,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/346-weak-in-the-faith-1-a-sermon-on-romans-14-1.md",
+   "commit": "879c29b8"
+  },
+  {
+   "id": "ik5ANCaMwKg",
+   "tag": "#LJRE347",
+   "titulo": "Weak in the Faith (2) - A Sermon on Romans 14:1-4",
+   "fim": "2026-11-10 13:01:40",
+   "segundos": 8.6,
+   "palavras": 8430,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/347-weak-in-the-faith-2-a-sermon-on-romans-14-1-4.md",
    "commit": ""
   }
  ],
@@ -14152,13 +14164,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-vhxTZOfXkk",
-  "tag": "#LJRE346",
-  "titulo": "Weak in the Faith (1) - A Sermon on Romans 14:1",
+  "msg_id": "ik5ANCaMwKg",
+  "tag": "#LJRE347",
+  "titulo": "Weak in the Faith (2) - A Sermon on Romans 14:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.6,
-  "inicio": "2026-11-10 13:01:12",
+  "size_mb": 94.1,
+  "inicio": "2026-11-10 13:01:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
