@@ -993,7 +993,8 @@
   "SH9yN2Noi4w",
   "5Py1sGLFkZk",
   "O6asRRsPE6o",
-  "uciDHX2uBQU"
+  "uciDHX2uBQU",
+  "Q23EIsQ2Kqo"
  ],
  "historico": [
   {
@@ -11895,6 +11896,17 @@
    "palavras": 9588,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/183-the-threefold-purpose-a-sermon-on-romans-8-28-30.md",
+   "commit": "9fe8d756"
+  },
+  {
+   "id": "Q23EIsQ2Kqo",
+   "tag": "#LJRE184",
+   "titulo": "The Unbreakable Chain - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:53:44",
+   "segundos": 10.6,
+   "palavras": 7265,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/184-the-unbreakable-chain-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12218,13 +12230,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "uciDHX2uBQU",
-  "tag": "#LJRE183",
-  "titulo": "The Threefold Purpose - A Sermon on Romans 8:28-30",
+  "msg_id": "Q23EIsQ2Kqo",
+  "tag": "#LJRE184",
+  "titulo": "The Unbreakable Chain - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 114.2,
-  "inicio": "2026-11-10 11:53:13",
+  "size_mb": 92.1,
+  "inicio": "2026-11-10 11:53:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
