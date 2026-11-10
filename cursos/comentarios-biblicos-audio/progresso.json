@@ -1153,7 +1153,8 @@
   "UjbvEnOdmts",
   "5T2b5QcUq-o",
   "K3AwnWcvtzQ",
-  "4ciKSEmPaH8"
+  "4ciKSEmPaH8",
+  "-vhxTZOfXkk"
  ],
  "historico": [
   {
@@ -13815,6 +13816,17 @@
    "palavras": 7381,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/345-the-armour-of-light-a-sermon-on-romans-13-11-14.md",
+   "commit": "a8023859"
+  },
+  {
+   "id": "-vhxTZOfXkk",
+   "tag": "#LJRE346",
+   "titulo": "Weak in the Faith (1) - A Sermon on Romans 14:1",
+   "fim": "2026-11-10 13:01:21",
+   "segundos": 8.7,
+   "palavras": 8009,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/346-weak-in-the-faith-1-a-sermon-on-romans-14-1.md",
    "commit": ""
   }
  ],
@@ -14140,13 +14152,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4ciKSEmPaH8",
-  "tag": "#LJRE345",
-  "titulo": "The Armour of Light - A Sermon on Romans 13:11-14",
+  "msg_id": "-vhxTZOfXkk",
+  "tag": "#LJRE346",
+  "titulo": "Weak in the Faith (1) - A Sermon on Romans 14:1",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.7,
-  "inicio": "2026-11-10 13:00:48",
+  "size_mb": 90.6,
+  "inicio": "2026-11-10 13:01:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
