@@ -1401,7 +1401,8 @@
   "b7bpsHHfGbs",
   "cx7Ix7x5VAs",
   "ewmfKCxtc-E",
-  "b1ybbht8Lco"
+  "b1ybbht8Lco",
+  "zBwrCqrdZHQ"
  ],
  "historico": [
   {
@@ -16791,6 +16792,17 @@
    "palavras": 7005,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/231-praying-for-all-the-saints-a-sermon-on-ephesians-6-18-20.md",
+   "commit": "bc03a588"
+  },
+  {
+   "id": "zBwrCqrdZHQ",
+   "tag": "#LJPE001",
+   "titulo": "Primacy of Preaching - A Sermon on Preaching",
+   "fim": "2026-11-10 14:33:03",
+   "segundos": 8.8,
+   "palavras": 7325,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/001-primacy-of-preaching-a-sermon-on-preaching.md",
    "commit": ""
   }
  ],
@@ -17120,13 +17132,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "b1ybbht8Lco",
-  "tag": "#LJEE231",
-  "titulo": "Praying for All the Saints - A Sermon on Ephesians 6:18-20",
-  "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
+  "msg_id": "zBwrCqrdZHQ",
+  "tag": "#LJPE001",
+  "titulo": "Primacy of Preaching - A Sermon on Preaching",
+  "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.6,
-  "inicio": "2026-11-10 14:32:35",
+  "size_mb": 95.3,
+  "inicio": "2026-11-10 14:32:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

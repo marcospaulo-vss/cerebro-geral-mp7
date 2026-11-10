@@ -1,0 +1,29 @@
+---
+tipo: indice
+atualizado: 2026-11-10
+---
+
+# Lloyd-Jones · Preaching and Preachers (palestras originais)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [Primacy of Preaching - A Sermon on Preaching](001-primacy-of-preaching-a-sermon-on-preaching.md) | 52:03 | 7.325 | Legenda automática do YouTube (en-orig) |
+| 2 | No Substitute - A Sermon on the Importance of Preaching | 56:17 | na fila | |
+| 3 | The Sermon and Preaching - A Sermon on Sermons and Preaching | 57:49 | na fila | |
+| 4 | Form of The Sermon - A Lecture on Building a Sermon | 54:15 | na fila | |
+| 5 | Preaching - A Lecture on Preaching | 52:21 | na fila | |
+| 6 | Preacher – A Sermon on the Call to Ministry | 57:45 | na fila | |
+| 7 | The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation | 54:17 | na fila | |
+| 8 | Character of the Message - A Lecture on Evangelistic Preaching | 57:23 | na fila | |
+| 9 | Preparation of The Preacher - A Lecture on Preparing to Preach | 57:45 | na fila | |
+| 10 | Preparation of the Sermon - A Lecture on Preparing a Sermon | 52:59 | na fila | |
+| 11 | Shape of the Sermon – A Lecture on Sermon Structure | 54:05 | na fila | |
+| 12 | Illustrations, Eloquence, and Humour - A Lecture on the Freedom and Responsibility of the Preacher | 53:35 | na fila | |
+| 13 | What to Avoid – A Lecture on Preaching Pitfalls | 57:19 | na fila | |
+| 14 | Decisions – A Lecture on Church Music and Altar Calls | 52:43 | na fila | |
+| 15 | Pitfalls and Romance – A Lecture on the Romance of Preaching | 54:03 | na fila | |
+| 16 | The Spirit and The Power – A Lecture on Preaching in the Power of the Holy Spirit | 57:15 | na fila | |
+| 17 | Questions & Answers (1) - with Students at Westminster Theological Seminary | 54:09 | na fila | |
+| 18 | Questions & Answers (2) - with Students at Westminster Theological Seminary | 1:00:33 | na fila | |
