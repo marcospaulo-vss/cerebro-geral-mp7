@@ -994,7 +994,8 @@
   "5Py1sGLFkZk",
   "O6asRRsPE6o",
   "uciDHX2uBQU",
-  "Q23EIsQ2Kqo"
+  "Q23EIsQ2Kqo",
+  "q1qDhX7lR-s"
  ],
  "historico": [
   {
@@ -11907,6 +11908,17 @@
    "palavras": 7265,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/184-the-unbreakable-chain-a-sermon-on-romans-8-28-30.md",
+   "commit": "9b454622"
+  },
+  {
+   "id": "q1qDhX7lR-s",
+   "tag": "#LJRE185",
+   "titulo": "Eternally Secure (1) - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:54:04",
+   "segundos": 8.8,
+   "palavras": 6927,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/185-eternally-secure-1-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12230,13 +12242,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Q23EIsQ2Kqo",
-  "tag": "#LJRE184",
-  "titulo": "The Unbreakable Chain - A Sermon on Romans 8:28-30",
+  "msg_id": "q1qDhX7lR-s",
+  "tag": "#LJRE185",
+  "titulo": "Eternally Secure (1) - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.1,
-  "inicio": "2026-11-10 11:53:33",
+  "size_mb": 89.1,
+  "inicio": "2026-11-10 11:53:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

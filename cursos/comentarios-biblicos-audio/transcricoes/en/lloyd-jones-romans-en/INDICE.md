@@ -193,7 +193,7 @@ atualizado: 2026-11-10
 | 182 | [Warning Passages - A Sermon on Romans 8:28-30](182-warning-passages-a-sermon-on-romans-8-28-30.md) | 53:23 | 8.174 | Legenda automática do YouTube (en-orig) |
 | 183 | [The Threefold Purpose - A Sermon on Romans 8:28-30](183-the-threefold-purpose-a-sermon-on-romans-8-28-30.md) | 1:02:23 | 9.588 | Legenda automática do YouTube (en-orig) |
 | 184 | [The Unbreakable Chain - A Sermon on Romans 8:28-30](184-the-unbreakable-chain-a-sermon-on-romans-8-28-30.md) | 50:19 | 7.265 | Legenda automática do YouTube (en-orig) |
-| 185 | Eternally Secure (1) - A Sermon on Romans 8:28-30 | 48:39 | na fila | |
+| 185 | [Eternally Secure (1) - A Sermon on Romans 8:28-30](185-eternally-secure-1-a-sermon-on-romans-8-28-30.md) | 48:39 | 6.927 | Legenda automática do YouTube (en-orig) |
 | 186 | Eternally Secure (2) - A Sermon on Romans 8:28-30 | 49:21 | na fila | |
 | 187 | God is for Us - A Sermon on Romans 8:31 | 51:55 | na fila | |
 | 188 | God's Work is Certain - A Sermon on Romans 8:32 | 47:31 | na fila | |
