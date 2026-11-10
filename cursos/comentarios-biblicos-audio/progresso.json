@@ -889,7 +889,8 @@
   "fMqb9Ac7yxo",
   "lU4vfNkMhO4",
   "FYAWAGTdb70",
-  "JTqMKDVuStU"
+  "JTqMKDVuStU",
+  "a9kgJVENIrA"
  ],
  "historico": [
   {
@@ -10647,6 +10648,17 @@
    "palavras": 6659,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/078-the-mechanics-of-interpretation-a-sermon-on-romans-5-12.md",
+   "commit": "54a57bd6"
+  },
+  {
+   "id": "a9kgJVENIrA",
+   "tag": "#LJRE079",
+   "titulo": "As in Adam, So in Christ - A Sermon on Romans 5:12-21",
+   "fim": "2026-11-10 11:06:57",
+   "segundos": 8.7,
+   "palavras": 6906,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/079-as-in-adam-so-in-christ-a-sermon-on-romans-5-12-21.md",
    "commit": ""
   }
  ],
@@ -10969,13 +10981,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JTqMKDVuStU",
-  "tag": "#LJRE078",
-  "titulo": "The Mechanics of Interpretation - A Sermon on Romans 5:12",
+  "msg_id": "a9kgJVENIrA",
+  "tag": "#LJRE079",
+  "titulo": "As in Adam, So in Christ - A Sermon on Romans 5:12-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.4,
-  "inicio": "2026-11-10 11:06:26",
+  "size_mb": 91.9,
+  "inicio": "2026-11-10 11:06:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

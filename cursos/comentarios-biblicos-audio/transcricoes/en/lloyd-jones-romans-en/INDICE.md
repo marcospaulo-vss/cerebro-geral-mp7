@@ -87,7 +87,7 @@ atualizado: 2026-11-10
 | 76 | [Security in Christ - A Sermon on Romans 5:10](076-security-in-christ-a-sermon-on-romans-5-10.md) | 48:27 | 6.920 | Legenda automática do YouTube (en-orig) |
 | 77 | [Glorying in God - A Sermon on Romans 5:10-11](077-glorying-in-god-a-sermon-on-romans-5-10-11.md) | 53:27 | 7.311 | Legenda automática do YouTube (en-orig) |
 | 78 | [The Mechanics of Interpretation - A Sermon on Romans 5:12](078-the-mechanics-of-interpretation-a-sermon-on-romans-5-12.md) | 47:11 | 6.659 | Legenda automática do YouTube (en-orig) |
-| 79 | As in Adam, So in Christ - A Sermon on Romans 5:12-21 | 50:11 | na fila | |
+| 79 | [As in Adam. So in Christ - A Sermon on Romans 5:12-21](079-as-in-adam-so-in-christ-a-sermon-on-romans-5-12-21.md) | 50:11 | 6.906 | Legenda automática do YouTube (en-orig) |
 | 80 | For All Sinned - A Sermon on Romans 5:12-21 | 52:37 | na fila | |
 | 81 | Made Alive in Christ - A Sermon on Romans 5:12 | 40:31 | na fila | |
 | 82 | The Gift of Righteousness - A Sermon on Romans 5:16-17 | 50:47 | na fila | |
