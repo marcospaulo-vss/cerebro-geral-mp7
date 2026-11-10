@@ -891,7 +891,8 @@
   "FYAWAGTdb70",
   "JTqMKDVuStU",
   "a9kgJVENIrA",
-  "aQ0OCkDn2iQ"
+  "aQ0OCkDn2iQ",
+  "nMXQ6uumV0s"
  ],
  "historico": [
   {
@@ -10671,6 +10672,17 @@
    "palavras": 7122,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/080-for-all-sinned-a-sermon-on-romans-5-12-21.md",
+   "commit": "bc6667bd"
+  },
+  {
+   "id": "nMXQ6uumV0s",
+   "tag": "#LJRE081",
+   "titulo": "Made Alive in Christ - A Sermon on Romans 5:12",
+   "fim": "2026-11-10 11:07:37",
+   "segundos": 8.3,
+   "palavras": 5706,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/081-made-alive-in-christ-a-sermon-on-romans-5-12.md",
    "commit": ""
   }
  ],
@@ -10993,13 +11005,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "aQ0OCkDn2iQ",
-  "tag": "#LJRE080",
-  "titulo": "For All Sinned - A Sermon on Romans 5:12-21",
+  "msg_id": "nMXQ6uumV0s",
+  "tag": "#LJRE081",
+  "titulo": "Made Alive in Christ - A Sermon on Romans 5:12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.3,
-  "inicio": "2026-11-10 11:07:08",
+  "size_mb": 74.2,
+  "inicio": "2026-11-10 11:07:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
