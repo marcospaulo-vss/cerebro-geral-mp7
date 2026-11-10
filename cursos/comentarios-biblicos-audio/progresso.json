@@ -1134,7 +1134,8 @@
   "KWzOR0J522U",
   "5j01jU6alVM",
   "SkDfKFmAfcE",
-  "xBr2bAmB9pE"
+  "xBr2bAmB9pE",
+  "N7t2ZbIFQlQ"
  ],
  "historico": [
   {
@@ -13587,6 +13588,17 @@
    "palavras": 8010,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/325-subject-to-government-a-sermon-on-romans-13-1-7.md",
+   "commit": "009a2771"
+  },
+  {
+   "id": "N7t2ZbIFQlQ",
+   "tag": "#LJRE326",
+   "titulo": "Christian and The State (1) - A Sermon on Romans 13:1-7",
+   "fim": "2026-11-10 12:54:29",
+   "segundos": 9.4,
+   "palavras": 7791,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/326-christian-and-the-state-1-a-sermon-on-romans-13-1-7.md",
    "commit": ""
   }
  ],
@@ -13911,13 +13923,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "xBr2bAmB9pE",
-  "tag": "#LJRE325",
-  "titulo": "Subject to Government - A Sermon on Romans 13:1-7",
+  "msg_id": "N7t2ZbIFQlQ",
+  "tag": "#LJRE326",
+  "titulo": "Christian and The State (1) - A Sermon on Romans 13:1-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.7,
-  "inicio": "2026-11-10 12:54:00",
+  "size_mb": 88.5,
+  "inicio": "2026-11-10 12:54:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
