@@ -217,7 +217,7 @@ atualizado: 2026-11-10
 | 206 | [Child of the Promise - A Sermon on Romans 9:6-9](206-child-of-the-promise-a-sermon-on-romans-9-6-9.md) | 53:17 | 8.118 | Legenda automática do YouTube (en-orig) |
 | 207 | [God's Purpose Made Sure - A Sermon on Romans 9:10-13](207-god-s-purpose-made-sure-a-sermon-on-romans-9-10-13.md) | 48:43 | 7.401 | Legenda automática do YouTube (en-orig) |
 | 208 | [God's New Humanity - A Sermon on Romans 9:10-13](208-god-s-new-humanity-a-sermon-on-romans-9-10-13.md) | 48:25 | 7.173 | Legenda automática do YouTube (en-orig) |
-| 209 | A Right Approach - A Sermon on Romans 9:14 | 51:41 | na fila | |
+| 209 | [A Right Approach - A Sermon on Romans 9:14](209-a-right-approach-a-sermon-on-romans-9-14.md) | 51:41 | 7.652 | Legenda automática do YouTube (en-orig) |
 | 210 | God's Mercy - A Sermon on Romans 9:14-18 | 50:29 | na fila | |
 | 211 | Hardening of Pharaoh's Heart - A Sermon on Romans 9:17-18 | 54:47 | na fila | |
 | 212 | Who Art Thou O Man? - A Sermon on Romans 9:18-24 | 51:29 | na fila | |

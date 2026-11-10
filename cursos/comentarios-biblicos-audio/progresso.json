@@ -1018,7 +1018,8 @@
   "0ede-uGztjM",
   "Hm3y299y8jY",
   "39qPirj12uE",
-  "-UfR-aXmGYw"
+  "-UfR-aXmGYw",
+  "jgdJ96ekpa4"
  ],
  "historico": [
   {
@@ -12195,6 +12196,17 @@
    "palavras": 7173,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/208-god-s-new-humanity-a-sermon-on-romans-9-10-13.md",
+   "commit": "5dd0c9a1"
+  },
+  {
+   "id": "jgdJ96ekpa4",
+   "tag": "#LJRE209",
+   "titulo": "A Right Approach - A Sermon on Romans 9:14",
+   "fim": "2026-11-10 12:02:38",
+   "segundos": 12.4,
+   "palavras": 7652,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/209-a-right-approach-a-sermon-on-romans-9-14.md",
    "commit": ""
   }
  ],
@@ -12518,13 +12530,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-UfR-aXmGYw",
-  "tag": "#LJRE208",
-  "titulo": "God's New Humanity - A Sermon on Romans 9:10-13",
+  "msg_id": "jgdJ96ekpa4",
+  "tag": "#LJRE209",
+  "titulo": "A Right Approach - A Sermon on Romans 9:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.7,
-  "inicio": "2026-11-10 12:01:55",
+  "size_mb": 94.6,
+  "inicio": "2026-11-10 12:02:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
