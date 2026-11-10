@@ -982,7 +982,8 @@
   "ASc-3sRKZh0",
   "IbVsiJOD-lc",
   "iK3xA6fWvxs",
-  "0Jh9U-zyIgc"
+  "0Jh9U-zyIgc",
+  "lP_cJxRBM1Y"
  ],
  "historico": [
   {
@@ -11763,6 +11764,17 @@
    "palavras": 7580,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/172-loving-god-the-test-a-sermon-on-romans-8-28-30.md",
+   "commit": "dddfa334"
+  },
+  {
+   "id": "lP_cJxRBM1Y",
+   "tag": "#LJRE173",
+   "titulo": "God's Plan is Certain - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:49:51",
+   "segundos": 9.0,
+   "palavras": 7186,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/173-god-s-plan-is-certain-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12086,13 +12098,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "0Jh9U-zyIgc",
-  "tag": "#LJRE172",
-  "titulo": "Loving God: the Test - A Sermon on Romans 8:28-30",
+  "msg_id": "lP_cJxRBM1Y",
+  "tag": "#LJRE173",
+  "titulo": "God's Plan is Certain - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.1,
-  "inicio": "2026-11-10 11:49:20",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 11:49:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
