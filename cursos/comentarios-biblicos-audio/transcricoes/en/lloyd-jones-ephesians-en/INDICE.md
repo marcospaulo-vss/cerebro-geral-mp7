@@ -162,7 +162,7 @@ atualizado: 2026-11-10
 | 151 | [The Order of Creation - A Sermon on Ephesians 5:22-24](151-the-order-of-creation-a-sermon-on-ephesians-5-22-24.md) | 48:23 | 7.520 | Legenda automática do YouTube (en-orig) |
 | 152 | [The Analogy of the Body - A Sermon on Ephesians 5:22-24](152-the-analogy-of-the-body-a-sermon-on-ephesians-5-22-24.md) | 50:01 | 7.723 | Legenda automática do YouTube (en-orig) |
 | 153 | [True Love - A Sermon on Ephesians 5:25-33](153-true-love-a-sermon-on-ephesians-5-25-33.md) | 44:29 | 6.417 | Legenda automática do YouTube (en-orig) |
-| 154 | The Bride of Christ - A Sermon on Ephesians 5:25-27 | 45:55 | na fila | |
+| 154 | [The Bride of Christ - A Sermon on Ephesians 5:25-27](154-the-bride-of-christ-a-sermon-on-ephesians-5-25-27.md) | 45:55 | 6.898 | Legenda automática do YouTube (en-orig) |
 | 155 | Purification of the Bride - A Sermon on Ephesians 5:25-27 | 51:53 | na fila | |
 | 156 | The Bride's Privileges - A Sermon on Ephesians 5:25-33 | 44:11 | na fila | |
 | 157 | The Husband's Duties - A Sermon from Ephesians 5:25-33 | 44:27 | na fila | |

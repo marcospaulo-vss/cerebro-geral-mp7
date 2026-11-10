@@ -1323,7 +1323,8 @@
   "5DPPnwwnylc",
   "iwXTuUQCL2A",
   "4bm-17tWKWk",
-  "zvpohtweIyk"
+  "zvpohtweIyk",
+  "fkqKuTxM_U0"
  ],
  "historico": [
   {
@@ -15855,6 +15856,17 @@
    "palavras": 6417,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/153-true-love-a-sermon-on-ephesians-5-25-33.md",
+   "commit": "2482ee9a"
+  },
+  {
+   "id": "fkqKuTxM_U0",
+   "tag": "#LJEE154",
+   "titulo": "The Bride of Christ - A Sermon on Ephesians 5:25-27",
+   "fim": "2026-11-10 14:01:21",
+   "segundos": 8.4,
+   "palavras": 6898,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/154-the-bride-of-christ-a-sermon-on-ephesians-5-25-27.md",
    "commit": ""
   }
  ],
@@ -16184,13 +16196,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zvpohtweIyk",
-  "tag": "#LJEE153",
-  "titulo": "True Love - A Sermon on Ephesians 5:25-33",
+  "msg_id": "fkqKuTxM_U0",
+  "tag": "#LJEE154",
+  "titulo": "The Bride of Christ - A Sermon on Ephesians 5:25-27",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.5,
-  "inicio": "2026-11-10 14:00:52",
+  "size_mb": 84.1,
+  "inicio": "2026-11-10 14:01:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
