@@ -1252,7 +1252,8 @@
   "i2_Ie9DZG7k",
   "JA_m5DTuLYw",
   "bYnsiXrYF6c",
-  "jVrTdEghtV0"
+  "jVrTdEghtV0",
+  "Imq_QiVE9LQ"
  ],
  "historico": [
   {
@@ -15003,6 +15004,17 @@
    "palavras": 6495,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/081-the-inner-man-a-sermon-on-ephesians-3-16.md",
+   "commit": "1d070599"
+  },
+  {
+   "id": "Imq_QiVE9LQ",
+   "tag": "#LJEE082",
+   "titulo": "The Importance of Spiritual Growth - A Sermon on Ephesians 3:16",
+   "fim": "2026-11-10 13:36:23",
+   "segundos": 8.1,
+   "palavras": 6861,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/082-the-importance-of-spiritual-growth-a-sermon-on-ephesians-3-16.md",
    "commit": ""
   }
  ],
@@ -15331,13 +15343,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jVrTdEghtV0",
-  "tag": "#LJEE081",
-  "titulo": "The Inner Man - A Sermon on Ephesians 3:16",
+  "msg_id": "Imq_QiVE9LQ",
+  "tag": "#LJEE082",
+  "titulo": "The Importance of Spiritual Growth - A Sermon on Ephesians 3:16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.9,
-  "inicio": "2026-11-10 13:35:56",
+  "size_mb": 85.4,
+  "inicio": "2026-11-10 13:36:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
