@@ -1007,7 +1007,8 @@
   "HpF7cUzsRZI",
   "aE9sCF4Y9h4",
   "jHwE1wFmSdI",
-  "JO-wQVvB0O4"
+  "JO-wQVvB0O4",
+  "XEQmkNX6yrk"
  ],
  "historico": [
   {
@@ -12063,6 +12064,17 @@
    "palavras": 6044,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/197-the-wonder-of-the-resurrection-a-sermon-on-romans-8-34.md",
+   "commit": "ee9bcdac"
+  },
+  {
+   "id": "XEQmkNX6yrk",
+   "tag": "#LJRE198",
+   "titulo": "Introduction - A Sermon on Romans 9:1-33",
+   "fim": "2026-11-10 11:58:37",
+   "segundos": 9.7,
+   "palavras": 6887,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/198-introduction-a-sermon-on-romans-9-1-33.md",
    "commit": ""
   }
  ],
@@ -12386,13 +12398,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JO-wQVvB0O4",
-  "tag": "#LJRE197",
-  "titulo": "The Wonder of the Resurrection – A Sermon on Romans 8:34",
+  "msg_id": "XEQmkNX6yrk",
+  "tag": "#LJRE198",
+  "titulo": "Introduction - A Sermon on Romans 9:1-33",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 75.5,
-  "inicio": "2026-11-10 11:58:08",
+  "size_mb": 84.3,
+  "inicio": "2026-11-10 11:58:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
