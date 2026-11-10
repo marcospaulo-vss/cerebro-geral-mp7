@@ -1196,7 +1196,8 @@
   "YEfLoKrBCVE",
   "E8TIyB04Blo",
   "WI8_I4-wMSg",
-  "72fEghxsf4c"
+  "72fEghxsf4c",
+  "2ZoMWROAdRk"
  ],
  "historico": [
   {
@@ -14331,6 +14332,17 @@
    "palavras": 7043,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/024-the-earnest-of-our-inheritance-ephesians-1-14.md",
+   "commit": "d1e55072"
+  },
+  {
+   "id": "2ZoMWROAdRk",
+   "tag": "#LJEE025",
+   "titulo": "To the Praise of His Glory - Ephesians 1:14",
+   "fim": "2026-11-10 13:16:43",
+   "segundos": 10.2,
+   "palavras": 6437,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/025-to-the-praise-of-his-glory-ephesians-1-14.md",
    "commit": ""
   }
  ],
@@ -14658,13 +14670,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "72fEghxsf4c",
-  "tag": "#LJEE024",
-  "titulo": "The Earnest of Our Inheritance - Ephesians 1:14",
+  "msg_id": "2ZoMWROAdRk",
+  "tag": "#LJEE025",
+  "titulo": "To the Praise of His Glory - Ephesians 1:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.2,
-  "inicio": "2026-11-10 13:16:13",
+  "size_mb": 80.7,
+  "inicio": "2026-11-10 13:16:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
