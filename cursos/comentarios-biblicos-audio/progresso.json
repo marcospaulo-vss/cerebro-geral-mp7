@@ -920,7 +920,8 @@
   "nojNJUpZDrg",
   "eV4lLl9Jc_Y",
   "jpTYjQ6AINM",
-  "hI0cik8gRVw"
+  "hI0cik8gRVw",
+  "3Af2FZoZxuY"
  ],
  "historico": [
   {
@@ -11019,6 +11020,17 @@
    "palavras": 7485,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/110-in-the-spirit-or-in-the-flesh-a-sermon-on-romans-7-6.md",
+   "commit": "830ce21f"
+  },
+  {
+   "id": "3Af2FZoZxuY",
+   "tag": "#LJRE111",
+   "titulo": "The Purpose of the Law - A Sermon on Romans 7:7",
+   "fim": "2026-11-10 11:23:05",
+   "segundos": 13.1,
+   "palavras": 6191,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/111-the-purpose-of-the-law-a-sermon-on-romans-7-7.md",
    "commit": ""
   }
  ],
@@ -11342,13 +11354,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hI0cik8gRVw",
-  "tag": "#LJRE110",
-  "titulo": "In the Spirit or in the Flesh? - A Sermon on Romans 7:6",
+  "msg_id": "3Af2FZoZxuY",
+  "tag": "#LJRE111",
+  "titulo": "The Purpose of the Law - A Sermon on Romans 7:7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.1,
-  "inicio": "2026-11-10 11:22:32",
+  "size_mb": 78.5,
+  "inicio": "2026-11-10 11:22:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -119,7 +119,7 @@ atualizado: 2026-11-10
 | 108 | [The Nature of Sin - A Sermon on Romans 7:5-6](108-the-nature-of-sin-a-sermon-on-romans-7-5-6.md) | 52:55 | 7.560 | Legenda automática do YouTube (en-orig) |
 | 109 | [Life in the Spirit - A Sermon on Romans 7:6](109-life-in-the-spirit-a-sermon-on-romans-7-6.md) | 49:31 | 7.137 | Legenda automática do YouTube (en-orig) |
 | 110 | [In the Spirit or in the Flesh? - A Sermon on Romans 7:6](110-in-the-spirit-or-in-the-flesh-a-sermon-on-romans-7-6.md) | 50:19 | 7.485 | Legenda automática do YouTube (en-orig) |
-| 111 | The Purpose of the Law - A Sermon on Romans 7:7 | 42:51 | na fila | |
+| 111 | [The Purpose of the Law - A Sermon on Romans 7:7](111-the-purpose-of-the-law-a-sermon-on-romans-7-7.md) | 42:51 | 6.191 | Legenda automática do YouTube (en-orig) |
 | 112 | Sin's Nature and Character - A Sermon on Romans 7:8 | 48:31 | na fila | |
 | 113 | Sin Revealed By the Law - A Sermon on Romans 7:9 | 50:33 | na fila | |
 | 114 | The Deceitfulness of Sin - A Sermon on Romans 7:10-11 | 50:47 | na fila | |
