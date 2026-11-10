@@ -1119,7 +1119,8 @@
   "UbiPf_xOz0U",
   "m-IKwpOyGAM",
   "xrqvFvEJDpc",
-  "vDYnaonF6B8"
+  "vDYnaonF6B8",
+  "ZqSGypBYUWU"
  ],
  "historico": [
   {
@@ -13407,6 +13408,17 @@
    "palavras": 9076,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/309-lessons-from-church-history-a-sermon-on-romans-12-6-8.md",
+   "commit": "a9c3b04a"
+  },
+  {
+   "id": "ZqSGypBYUWU",
+   "tag": "#LJRE310",
+   "titulo": "Worship, Ancient and Modern - A Sermon on Romans 12:6-8",
+   "fim": "2026-11-10 12:44:03",
+   "segundos": 9.1,
+   "palavras": 8121,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/310-worship-ancient-and-modern-a-sermon-on-romans-12-6-8.md",
    "commit": ""
   }
  ],
@@ -13730,13 +13742,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vDYnaonF6B8",
-  "tag": "#LJRE309",
-  "titulo": "Lessons From Church History - A Sermon on Romans 12:6-8",
+  "msg_id": "ZqSGypBYUWU",
+  "tag": "#LJRE310",
+  "titulo": "Worship, Ancient and Modern - A Sermon on Romans 12:6-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 103.0,
-  "inicio": "2026-11-10 12:43:35",
+  "size_mb": 98.2,
+  "inicio": "2026-11-10 12:43:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
