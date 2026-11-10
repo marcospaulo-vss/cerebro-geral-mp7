@@ -1049,7 +1049,8 @@
   "KAX8x-RoZXg",
   "nSeI44ylU0E",
   "N1qfu1J9e3Y",
-  "DEJ4j0Q3-QM"
+  "DEJ4j0Q3-QM",
+  "tJY4actojzs"
  ],
  "historico": [
   {
@@ -12567,6 +12568,17 @@
    "palavras": 6869,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/239-a-right-confession-a-sermon-on-romans-10-9-10.md",
+   "commit": "2b41bd2a"
+  },
+  {
+   "id": "tJY4actojzs",
+   "tag": "#LJRE240",
+   "titulo": "Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:19:56",
+   "segundos": 8.8,
+   "palavras": 7468,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/240-confessing-the-lord-jesus-christ-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12890,13 +12902,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "DEJ4j0Q3-QM",
-  "tag": "#LJRE239",
-  "titulo": "A Right Confession - A Sermon on Romans 10:9-10",
+  "msg_id": "tJY4actojzs",
+  "tag": "#LJRE240",
+  "titulo": "Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.5,
-  "inicio": "2026-11-10 12:19:25",
+  "size_mb": 88.7,
+  "inicio": "2026-11-10 12:19:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
