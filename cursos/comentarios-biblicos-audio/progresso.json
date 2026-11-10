@@ -884,7 +884,8 @@
   "NPLP0WkNxHU",
   "TKEbjZoDe2I",
   "P8osY1-S8gE",
-  "sjCWY3cKEw0"
+  "sjCWY3cKEw0",
+  "swCOcpTF1l4"
  ],
  "historico": [
   {
@@ -10587,6 +10588,17 @@
    "palavras": 6407,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/073-love-that-produces-salvation-a-sermon-on-romans-5-6-8.md",
+   "commit": "109954a4"
+  },
+  {
+   "id": "swCOcpTF1l4",
+   "tag": "#LJRE074",
+   "titulo": "Grace; So Rich and Free - A Sermon on Romans 5:6-11",
+   "fim": "2026-11-10 11:05:15",
+   "segundos": 8.3,
+   "palavras": 5587,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/074-grace-so-rich-and-free-a-sermon-on-romans-5-6-11.md",
    "commit": ""
   }
  ],
@@ -10909,13 +10921,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "sjCWY3cKEw0",
-  "tag": "#LJRE073",
-  "titulo": "Love That Produces Salvation - A Sermon on Romans 5:6-8",
+  "msg_id": "swCOcpTF1l4",
+  "tag": "#LJRE074",
+  "titulo": "Grace; So Rich and Free - A Sermon on Romans 5:6-11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.8,
-  "inicio": "2026-11-10 11:04:44",
+  "size_mb": 72.5,
+  "inicio": "2026-11-10 11:05:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
