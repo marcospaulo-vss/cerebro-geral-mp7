@@ -1464,7 +1464,8 @@
   "3Go-1tOja6Y",
   "kP95z_3Sg0I",
   "A8L1DI9UsRY",
-  "pSRhKev2JgQ"
+  "pSRhKev2JgQ",
+  "8SdnzofYux0"
  ],
  "historico": [
   {
@@ -17547,11 +17548,21 @@
    "palavras": 546,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/049-o-diluvio-gn-7-5-10-matthew-henry-1662-1714.md",
+   "commit": "11ae29ea"
+  },
+  {
+   "id": "8SdnzofYux0",
+   "tag": "#MHGN050",
+   "titulo": "O Dilúvio (Gn 7.11,12) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:25:03",
+   "segundos": 139.7,
+   "palavras": 1287,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/050-o-diluvio-gn-7-11-12-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "8SdnzofYux0": true,
   "OYBlu-pP5EI": true,
   "NpZJj4wSa6E": true,
   "5_MvTJyhn7E": true,
@@ -17870,13 +17881,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pSRhKev2JgQ",
-  "tag": "#MHGN049",
-  "titulo": "O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714)",
+  "msg_id": "8SdnzofYux0",
+  "tag": "#MHGN050",
+  "titulo": "O Dilúvio (Gn 7.11,12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 9.2,
-  "inicio": "2026-11-10 15:21:36",
+  "size_mb": 19.8,
+  "inicio": "2026-11-10 15:22:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17884,6 +17895,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 5640,
- "whisper_proc_s": 1300
+ "whisper_audio_s": 6289,
+ "whisper_proc_s": 1433
 }
