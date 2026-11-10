@@ -1339,7 +1339,8 @@
   "1DCWuc28cow",
   "oTBdE1xPses",
   "MWxq0EKVp0w",
-  "TEqKPiNyZhE"
+  "TEqKPiNyZhE",
+  "JCB_UQ3A81M"
  ],
  "historico": [
   {
@@ -16047,6 +16048,17 @@
    "palavras": 7605,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/169-the-wiles-of-the-devil-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "ee3ecd2e"
+  },
+  {
+   "id": "JCB_UQ3A81M",
+   "tag": "#LJEE170",
+   "titulo": "The Devil and the Nations - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:06:50",
+   "segundos": 8.6,
+   "palavras": 7190,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/170-the-devil-and-the-nations-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16376,13 +16388,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TEqKPiNyZhE",
-  "tag": "#LJEE169",
-  "titulo": "The Wiles of the Devil - A Sermon on Ephesians 6:10-13",
+  "msg_id": "JCB_UQ3A81M",
+  "tag": "#LJEE170",
+  "titulo": "The Devil and the Nations - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.4,
-  "inicio": "2026-11-10 14:06:21",
+  "size_mb": 85.5,
+  "inicio": "2026-11-10 14:06:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
