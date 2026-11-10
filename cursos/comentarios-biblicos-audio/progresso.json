@@ -870,7 +870,8 @@
   "i5Ua95LjcXQ",
   "qy3Fd7SBrKc",
   "QWYqdSFwKMI",
-  "8j-hrpHY_10"
+  "8j-hrpHY_10",
+  "SwxeYwvBIMY"
  ],
  "historico": [
   {
@@ -10419,6 +10420,17 @@
    "palavras": 6706,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/059-faith-only-a-sermon-on-romans-4-9-16.md",
+   "commit": "623cc697"
+  },
+  {
+   "id": "SwxeYwvBIMY",
+   "tag": "#LJRE060",
+   "titulo": "Salvation Guaranteed by Grace - A Sermon on Romans 4:13-17",
+   "fim": "2026-11-10 11:00:27",
+   "segundos": 9.7,
+   "palavras": 7349,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/060-salvation-guaranteed-by-grace-a-sermon-on-romans-4-13-17.md",
    "commit": ""
   }
  ],
@@ -10741,13 +10753,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8j-hrpHY_10",
-  "tag": "#LJRE059",
-  "titulo": "Faith Only - A Sermon on Romans 4:9-16",
+  "msg_id": "SwxeYwvBIMY",
+  "tag": "#LJRE060",
+  "titulo": "Salvation Guaranteed by Grace - A Sermon on Romans 4:13-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.3,
-  "inicio": "2026-11-10 10:59:57",
+  "size_mb": 96.3,
+  "inicio": "2026-11-10 11:00:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
