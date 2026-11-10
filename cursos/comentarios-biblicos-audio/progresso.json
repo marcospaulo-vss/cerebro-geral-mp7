@@ -723,7 +723,8 @@
   "jkNeofMuLM4",
   "1G0jrkzswz8",
   "J6a_Yhq2apQ",
-  "KHEVju59i5A"
+  "KHEVju59i5A",
+  "RFnFQMO_iWU"
  ],
  "historico": [
   {
@@ -8655,6 +8656,17 @@
    "palavras": 7722,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/012-ilustracoes-eloquencia-humor-capitulo-12-d-martyn-lloyd-jones.md",
+   "commit": "7f6ad8f1"
+  },
+  {
+   "id": "RFnFQMO_iWU",
+   "tag": "#LJPP013",
+   "titulo": "O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:55:27",
+   "segundos": 8.3,
+   "palavras": 8367,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/013-o-que-evitar-capitulo-13-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8977,13 +8989,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "KHEVju59i5A",
-  "tag": "#LJPP012",
-  "titulo": "Ilustrações, Eloquência, Humor (Capítulo 12) - D. Martyn Lloyd-Jones",
+  "msg_id": "RFnFQMO_iWU",
+  "tag": "#LJPP013",
+  "titulo": "O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 99.9,
-  "inicio": "2026-11-10 09:54:59",
+  "size_mb": 104.4,
+  "inicio": "2026-11-10 09:55:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -21,6 +21,6 @@ atualizado: 2026-11-10
 | 10 | [A Preparação do Sermão (Capítulo 10) - D. Martyn Lloyd-Jones](010-a-preparacao-do-sermao-capitulo-10-d-martyn-lloyd-jones.md) | 50:44 | 7.511 | Legenda automática do YouTube (pt-orig) |
 | 11 | [A Estrutura do Sermão (Capítulo 11) - D. Martyn Lloyd-Jones](011-a-estrutura-do-sermao-capitulo-11-d-martyn-lloyd-jones.md) | 51:50 | 7.315 | Legenda automática do YouTube (pt-orig) |
 | 12 | [Ilustrações. Eloquência. Humor (Capítulo 12) - D. Martyn Lloyd-Jones](012-ilustracoes-eloquencia-humor-capitulo-12-d-martyn-lloyd-jones.md) | 54:32 | 7.722 | Legenda automática do YouTube (pt-orig) |
-| 13 | O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones | 57:02 | na fila | |
+| 13 | [O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones](013-o-que-evitar-capitulo-13-d-martyn-lloyd-jones.md) | 57:02 | 8.367 | Legenda automática do YouTube (pt-orig) |
 | 14 | Apelando por Decisões (Capítulo 14) - D. Martyn Lloyd-Jones | 49:28 | na fila | |
 | 15 | Os Ardis e o Romance (Capítulo 15) - D. Martyn Lloyd-Jones | 53:59 | na fila | |
