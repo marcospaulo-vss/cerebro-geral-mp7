@@ -1146,7 +1146,8 @@
   "JdLtGXr05hE",
   "qQs8Gpv_ufE",
   "mWlj4M6qmUI",
-  "x6ukUJErVg4"
+  "x6ukUJErVg4",
+  "sNZO4bKtDjU"
  ],
  "historico": [
   {
@@ -13731,6 +13732,17 @@
    "palavras": 6845,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/338-sanctification-a-sermon-on-romans-13-11-14.md",
+   "commit": "be9d3ad0"
+  },
+  {
+   "id": "sNZO4bKtDjU",
+   "tag": "#LJRE339",
+   "titulo": "Redemption History - A Sermon on Romans 13:11-14",
+   "fim": "2026-11-10 12:58:54",
+   "segundos": 12.5,
+   "palavras": 7068,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/339-redemption-history-a-sermon-on-romans-13-11-14.md",
    "commit": ""
   }
  ],
@@ -14056,13 +14068,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "x6ukUJErVg4",
-  "tag": "#LJRE338",
-  "titulo": "Sanctification - A Sermon on Romans 13:11-14",
+  "msg_id": "sNZO4bKtDjU",
+  "tag": "#LJRE339",
+  "titulo": "Redemption History - A Sermon on Romans 13:11-14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.4,
-  "inicio": "2026-11-10 12:58:19",
+  "size_mb": 87.6,
+  "inicio": "2026-11-10 12:58:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

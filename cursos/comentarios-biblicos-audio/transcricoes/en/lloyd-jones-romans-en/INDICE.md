@@ -347,7 +347,7 @@ atualizado: 2026-11-10
 | 336 | [Love Your Neighbour - A Sermon on Romans 13:8-10](336-love-your-neighbour-a-sermon-on-romans-13-8-10.md) | 49:23 | 7.542 | Legenda automática do YouTube (en-orig) |
 | 337 | [Scriptural Love - A Sermon on Romans 13:8-10](337-scriptural-love-a-sermon-on-romans-13-8-10.md) | 51:23 | 8.400 | Legenda automática do YouTube (en-orig) |
 | 338 | [Sanctification - A Sermon on Romans 13:11-14](338-sanctification-a-sermon-on-romans-13-11-14.md) | 45:01 | 6.845 | Legenda automática do YouTube (en-orig) |
-| 339 | Redemption History - A Sermon on Romans 13:11-14 | 47:51 | na fila | |
+| 339 | [Redemption History - A Sermon on Romans 13:11-14](339-redemption-history-a-sermon-on-romans-13-11-14.md) | 47:51 | 7.068 | Legenda automática do YouTube (en-orig) |
 | 340 | A World in Darkness - A Sermon on Romans 13:11-14 | 49:49 | na fila | |
 | 341 | The Christian's Future - A Sermon on Romans 13:11-14 | 49:51 | na fila | |
 | 342 | Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14 | 47:33 | na fila | |
