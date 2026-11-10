@@ -1022,7 +1022,8 @@
   "jgdJ96ekpa4",
   "aykQeTIYgD4",
   "si1Re6_oTbI",
-  "L8hfmaqbrXM"
+  "L8hfmaqbrXM",
+  "8eyf11TK4xs"
  ],
  "historico": [
   {
@@ -12243,6 +12244,17 @@
    "palavras": 7449,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/212-who-art-thou-o-man-a-sermon-on-romans-9-18-24.md",
+   "commit": "17fb77be"
+  },
+  {
+   "id": "8eyf11TK4xs",
+   "tag": "#LJRE213",
+   "titulo": "Holy God, Fallen Man - A Sermon on Romans 9:19-24",
+   "fim": "2026-11-10 12:04:11",
+   "segundos": 8.6,
+   "palavras": 8453,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/213-holy-god-fallen-man-a-sermon-on-romans-9-19-24.md",
    "commit": ""
   }
  ],
@@ -12566,13 +12578,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "L8hfmaqbrXM",
-  "tag": "#LJRE212",
-  "titulo": "Who Art Thou O Man? - A Sermon on Romans 9:18-24",
+  "msg_id": "8eyf11TK4xs",
+  "tag": "#LJRE213",
+  "titulo": "Holy God, Fallen Man - A Sermon on Romans 9:19-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.3,
-  "inicio": "2026-11-10 12:03:38",
+  "size_mb": 103.4,
+  "inicio": "2026-11-10 12:04:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

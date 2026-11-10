@@ -221,7 +221,7 @@ atualizado: 2026-11-10
 | 210 | [God's Mercy - A Sermon on Romans 9:14-18](210-god-s-mercy-a-sermon-on-romans-9-14-18.md) | 50:29 | 7.655 | Legenda automática do YouTube (en-orig) |
 | 211 | [Hardening of Pharaoh's Heart - A Sermon on Romans 9:17-18](211-hardening-of-pharaoh-s-heart-a-sermon-on-romans-9-17-18.md) | 54:47 | 8.737 | Legenda automática do YouTube (en-orig) |
 | 212 | [Who Art Thou O Man? - A Sermon on Romans 9:18-24](212-who-art-thou-o-man-a-sermon-on-romans-9-18-24.md) | 51:29 | 7.449 | Legenda automática do YouTube (en-orig) |
-| 213 | Holy God, Fallen Man - A Sermon on Romans 9:19-24 | 56:29 | na fila | |
+| 213 | [Holy God. Fallen Man - A Sermon on Romans 9:19-24](213-holy-god-fallen-man-a-sermon-on-romans-9-19-24.md) | 56:29 | 8.453 | Legenda automática do YouTube (en-orig) |
 | 214 | God's Wrath - A Sermon on Romans 9:19-24 | 45:35 | na fila | |
 | 215 | God's Glory Revealed (1) - A Sermon on Romans 9:19-24 | 45:39 | na fila | |
 | 216 | God's Glory Revealed (2) - A Sermon on Romans 9:19-24 | 52:45 | na fila | |
