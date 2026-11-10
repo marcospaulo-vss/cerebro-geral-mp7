@@ -19,7 +19,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 >
 > Você sabe quanto a sua família perderia num inventário? Não uma média: o valor da sua família, no centavo.
 >
-> Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse número quando já não dá mais para mudar nada.
+> Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse valor quando já não dá mais para mudar nada.
 >
 > Hoje, às 19h30 (horário de Brasília), no segundo encontro do Seminário Patrimônio Brasil, Elaine Montenegro, Bruno Couto e Rafael Maione mostram **como evitar o inventário e proteger o seu patrimônio**. E liberam o presente de hoje: a **calculadora do inventário**, que mostra exatamente quanto ficaria pelo caminho, dentro da sua realidade.
 >

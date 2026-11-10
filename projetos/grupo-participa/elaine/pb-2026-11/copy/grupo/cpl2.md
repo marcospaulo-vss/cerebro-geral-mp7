@@ -57,7 +57,7 @@ Faça duas coisas agora 👇
 
 Imposto, custas, honorários, avaliação dos bens… Somando tudo, quanto do que você construiu ficaria no inventário? 🤔
 
-A maioria das famílias só descobre esse número quando já não dá mais para mudar nada.
+A maioria das famílias só descobre esse valor quando já não dá mais para mudar nada.
 
 Hoje, às 19h30, quem estiver ao vivo recebe a *calculadora do inventário* 🧮 e vê esse valor no centavo, dentro da realidade da sua família.
 
@@ -87,7 +87,7 @@ Existe um número que quase ninguém conta antes da hora: quanto o inventário t
 **Roteiro sugerido para o vídeo (30 a 45 s, quem grava fala para a câmera):**
 
 1. Gancho (0 a 5 s): "Você sabe quanto a sua família perderia se precisasse fazer um inventário amanhã?"
-2. Problema (5 a 15 s): "Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse número no pior momento, quando não dá mais para mudar nada."
+2. Problema (5 a 15 s): "Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse valor no pior momento, quando não dá mais para mudar nada."
 3. A calculadora (15 a 30 s): "Hoje, às 19h30, no segundo encontro do Seminário Patrimônio Brasil, a gente libera a calculadora do inventário. Ela mostra, no centavo, quanto ficaria pelo caminho na realidade da sua família."
 4. Condição (30 a 38 s): "Mas ela só é liberada dentro do encontro, para quem estiver ao vivo."
 5. Ação (38 a 45 s): "Ative o lembrete agora e já comente no chat: QUE NÚMERO É ESSE?"

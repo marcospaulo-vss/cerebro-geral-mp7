@@ -17,7 +17,7 @@ const icone = { url: '↗', reply: '↩' };
 const src = (img) => img && (img.startsWith('http') ? img : 'file://' + path.resolve(img));
 
 const base = `*{box-sizing:border-box;margin:0;padding:0}html,body{background:#010203;font-family:-apple-system,'Helvetica Neue',Helvetica,Arial,sans-serif}`;
-const tela = (titulo, sub, corpo) => `<div class="tela"><div class="barra"><div class="av">${titulo[0]}</div><div><div class="nome">${esc(titulo)}</div><div class="sub">${esc(sub)}</div></div></div>
+const tela = (titulo, sub, corpo) => `<div class="tela"><div class="barra"><div class="av">${(titulo.match(/[A-Za-zÀ-ú]/) || ["P"])[0]}</div><div><div class="nome">${esc(titulo)}</div><div class="sub">${esc(sub)}</div></div></div>
 <div class="chat">${corpo}</div></div>`;
 const cssWpp = `${base}
 .tela{width:430px;background:#efeae2}

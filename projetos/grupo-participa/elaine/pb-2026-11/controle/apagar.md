@@ -60,3 +60,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 10/11 13h05: 10 docs do CPL 2 da versão das 11h movidos para APAGAR (02B, 03, 04, 04B, 05, 05B, 06, API-03, API-04/05/06, EMAIL-02), substituídos pela versão com a calculadora.
 
 - 10/11 13h20 (Drive): 7 docs de grupo do CPL 2 com "seu número" (01B, 02B, 03, 04, 05, 05B, 06) e 7 cópias com HTML quebrado, substituídos pelos docs em texto puro. Nada na planilha aponta para eles.
+- 10/11 13h55: 33 docs do CPL 2 para APAGAR (versões 12h59 e 13h20 em texto puro, a 1ª rodada do padrão com emoji quebrado e um doc de teste), substituídos pelos docs no padrão (ficha, prévia, arte e copy).
