@@ -274,7 +274,7 @@ atualizado: 2026-11-10
 | 263 | [Judicial Blindness - A Sermon on Romans 11:7-10](263-judicial-blindness-a-sermon-on-romans-11-7-10.md) | 47:49 | 7.402 | Legenda automática do YouTube (en-orig) |
 | 264 | [Psalms - A Sermon on Romans 11:7-10](264-psalms-a-sermon-on-romans-11-7-10.md) | 51:05 | 7.603 | Legenda automática do YouTube (en-orig) |
 | 265 | [Stumbling of the Jews - A Sermon on Romans 11:11-12](265-stumbling-of-the-jews-a-sermon-on-romans-11-11-12.md) | 48:49 | 7.085 | Legenda automática do YouTube (en-orig) |
-| 266 | Riches of the Gentiles - A Sermon on Romans 11:11-12 | 49:35 | na fila | |
+| 266 | [Riches of the Gentiles - A Sermon on Romans 11:11-12](266-riches-of-the-gentiles-a-sermon-on-romans-11-11-12.md) | 49:35 | 7.616 | Legenda automática do YouTube (en-orig) |
 | 267 | Lessons from the Jews - A Sermon on Romans 11:11-12 | 46:39 | na fila | |
 | 268 | Apostle to the Gentiles - A Sermon on Romans 11:13-15 | 46:49 | na fila | |
 | 269 | Life From the Dead - A Sermon on Romans 11:13-15 | 44:17 | na fila | |

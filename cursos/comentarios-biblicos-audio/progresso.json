@@ -1075,7 +1075,8 @@
   "NhUSut9ilao",
   "gfBpUAi7tJc",
   "Z-2Vx34kt04",
-  "IihF2LlIhY4"
+  "IihF2LlIhY4",
+  "FLHlZ7kE2UE"
  ],
  "historico": [
   {
@@ -12879,6 +12880,17 @@
    "palavras": 7085,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/265-stumbling-of-the-jews-a-sermon-on-romans-11-11-12.md",
+   "commit": "9b2deb87"
+  },
+  {
+   "id": "FLHlZ7kE2UE",
+   "tag": "#LJRE266",
+   "titulo": "Riches of the Gentiles - A Sermon on Romans 11:11-12",
+   "fim": "2026-11-10 12:29:03",
+   "segundos": 10.9,
+   "palavras": 7616,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/266-riches-of-the-gentiles-a-sermon-on-romans-11-11-12.md",
    "commit": ""
   }
  ],
@@ -13202,13 +13214,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "IihF2LlIhY4",
-  "tag": "#LJRE265",
-  "titulo": "Stumbling of the Jews - A Sermon on Romans 11:11-12",
+  "msg_id": "FLHlZ7kE2UE",
+  "tag": "#LJRE266",
+  "titulo": "Riches of the Gentiles - A Sermon on Romans 11:11-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.4,
-  "inicio": "2026-11-10 12:28:32",
+  "size_mb": 90.8,
+  "inicio": "2026-11-10 12:28:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
