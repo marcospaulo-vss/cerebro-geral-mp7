@@ -1255,7 +1255,8 @@
   "jVrTdEghtV0",
   "Imq_QiVE9LQ",
   "UWeq42YIk4s",
-  "TTOC2VnMxZk"
+  "TTOC2VnMxZk",
+  "_mDRDOUdWow"
  ],
  "historico": [
   {
@@ -15039,6 +15040,17 @@
    "palavras": 6368,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/084-the-indwelling-christ-a-sermon-on-ephesians-3-17.md",
+   "commit": "1ebb7e3e"
+  },
+  {
+   "id": "_mDRDOUdWow",
+   "tag": "#LJEE085",
+   "titulo": "The Heart Prepared - A Sermon on Ephesians 3:17",
+   "fim": "2026-11-10 13:37:24",
+   "segundos": 8.2,
+   "palavras": 6909,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/085-the-heart-prepared-a-sermon-on-ephesians-3-17.md",
    "commit": ""
   }
  ],
@@ -15367,13 +15379,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TTOC2VnMxZk",
-  "tag": "#LJEE084",
-  "titulo": "The Indwelling Christ - A Sermon on Ephesians 3:17",
+  "msg_id": "_mDRDOUdWow",
+  "tag": "#LJEE085",
+  "titulo": "The Heart Prepared - A Sermon on Ephesians 3:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.6,
-  "inicio": "2026-11-10 13:36:56",
+  "size_mb": 85.8,
+  "inicio": "2026-11-10 13:37:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
