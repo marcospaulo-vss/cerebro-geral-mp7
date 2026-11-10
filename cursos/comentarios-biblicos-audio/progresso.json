@@ -1461,7 +1461,8 @@
   "tGWCI3G1evk",
   "G4fe_Z5JKis",
   "pf2Lj-ESHdU",
-  "3Go-1tOja6Y"
+  "3Go-1tOja6Y",
+  "kP95z_3Sg0I"
  ],
  "historico": [
   {
@@ -17511,11 +17512,21 @@
    "palavras": 2297,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/046-a-previsao-do-diluvio-gn-6-13-21-matthew-henry-1662-1714.md",
+   "commit": "047b7763"
+  },
+  {
+   "id": "kP95z_3Sg0I",
+   "tag": "#MHGN047",
+   "titulo": "A Previsão do Dilúvio (Gn 6.22) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:17:44",
+   "segundos": 152.2,
+   "palavras": 635,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/047-a-previsao-do-diluvio-gn-6-22-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "kP95z_3Sg0I": true,
   "A8L1DI9UsRY": true,
   "pSRhKev2JgQ": true,
   "8SdnzofYux0": true,
@@ -17837,13 +17848,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3Go-1tOja6Y",
-  "tag": "#MHGN046",
-  "titulo": "A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714)",
+  "msg_id": "kP95z_3Sg0I",
+  "tag": "#MHGN047",
+  "titulo": "A Previsão do Dilúvio (Gn 6.22) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 33.9,
-  "inicio": "2026-11-10 15:07:43",
+  "size_mb": 11.5,
+  "inicio": "2026-11-10 15:15:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17851,6 +17862,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 4210,
- "whisper_proc_s": 929
+ "whisper_audio_s": 4589,
+ "whisper_proc_s": 1047
 }
