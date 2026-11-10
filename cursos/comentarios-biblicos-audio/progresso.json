@@ -1094,7 +1094,8 @@
   "XHqUaC_Afyg",
   "gTaHEyA3f3g",
   "-o_vYir7U_I",
-  "Ueev3JebBWY"
+  "Ueev3JebBWY",
+  "ODlrfaReIG8"
  ],
  "historico": [
   {
@@ -13107,6 +13108,17 @@
    "palavras": 7616,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/284-conversion-of-the-jews-a-sermon-on-romans-11-28-32.md",
+   "commit": "92a214cc"
+  },
+  {
+   "id": "ODlrfaReIG8",
+   "tag": "#LJRE285",
+   "titulo": "God in Control - A Sermon on Romans 11:28-32",
+   "fim": "2026-11-10 12:35:36",
+   "segundos": 10.8,
+   "palavras": 7982,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/285-god-in-control-a-sermon-on-romans-11-28-32.md",
    "commit": ""
   }
  ],
@@ -13430,13 +13442,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Ueev3JebBWY",
-  "tag": "#LJRE284",
-  "titulo": "Conversion of the Jews - A Sermon on Romans 11:28-32",
+  "msg_id": "ODlrfaReIG8",
+  "tag": "#LJRE285",
+  "titulo": "God in Control - A Sermon on Romans 11:28-32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 12:35:05",
+  "size_mb": 96.4,
+  "inicio": "2026-11-10 12:35:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
