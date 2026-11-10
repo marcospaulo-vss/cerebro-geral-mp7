@@ -209,7 +209,7 @@ atualizado: 2026-11-10
 | 198 | [Introduction - A Sermon on Romans 9:1-33](198-introduction-a-sermon-on-romans-9-1-33.md) | 46:01 | 6.887 | Legenda automática do YouTube (en-orig) |
 | 199 | [Paul's Great Concern - A Sermon on Romans 9:1-3](199-paul-s-great-concern-a-sermon-on-romans-9-1-3.md) | 46:47 | 7.181 | Legenda automática do YouTube (en-orig) |
 | 200 | [Relationships and God's Purposes - A Sermon on Romans 9:1-3](200-relationships-and-god-s-purposes-a-sermon-on-romans-9-1-3.md) | 51:27 | 8.187 | Legenda automática do YouTube (en-orig) |
-| 201 | Who are The Israelites? - A Sermon on Romans 9:4-5 | 47:47 | na fila | |
+| 201 | [Who are The Israelites? - A Sermon on Romans 9:4-5](201-who-are-the-israelites-a-sermon-on-romans-9-4-5.md) | 47:47 | 7.103 | Legenda automática do YouTube (en-orig) |
 | 202 | God's Covenants - A Sermon on Romans 9:4-5 | 47:59 | na fila | |
 | 203 | Children of the Promise - A Sermon on Romans 9:4-5 | 52:39 | na fila | |
 | 204 | Christ ... Who is ... God - A Sermon on Romans 9:4-5 | 52:35 | na fila | |
