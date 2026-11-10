@@ -36,7 +36,7 @@ atualizado: 2026-11-10
 | 25 | [Caim e Abel (Gn 4.1.2) - Matthew Henry (1662 - 1714)](025-caim-e-abel-gn-4-1-2-matthew-henry-1662-1714.md) | 08:42 | 893 | Legenda automática do YouTube (pt-orig) |
 | 26 | [Caim e Abel (Gn 4.3-5) - Matthew Henry (1662 - 1714)](026-caim-e-abel-gn-4-3-5-matthew-henry-1662-1714.md) | 14:21 | 1.656 | Legenda automática do YouTube (pt-orig) |
 | 27 | [Caim e Abel (Gn 4.6.7) - Matthew Henry (1662 - 1714)](027-caim-e-abel-gn-4-6-7-matthew-henry-1662-1714.md) | 12:40 | 1.404 | Legenda automática do YouTube (pt-orig) |
-| 28 | Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714) | 09:28 | na fila | |
+| 28 | [Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714)](028-caim-e-abel-gn-4-8-matthew-henry-1662-1714.md) | 09:28 | 1.101 | Whisper local (large-v3-turbo) |
 | 29 | [A Punição de Caim (Gn 4.9-12) - Matthew Henry (1662 - 1714)](029-a-punicao-de-caim-gn-4-9-12-matthew-henry-1662-1714.md) | 15:27 | 1.797 | Legenda automática do YouTube (pt-orig) |
 | 30 | [A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714)](030-a-queixa-de-caim-gn-4-13-15-matthew-henry-1662-1714.md) | 11:07 | 1.183 | Legenda automática do YouTube (pt-orig) |
 | 31 | [A Família de Caim (Gn 4.16 18) - Matthew Henry (1662 - 1714)](031-a-familia-de-caim-gn-4-16-18-matthew-henry-1662-1714.md) | 09:29 | 1.017 | Legenda automática do YouTube (pt-orig) |

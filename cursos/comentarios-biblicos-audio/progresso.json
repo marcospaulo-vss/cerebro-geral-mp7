@@ -1453,7 +1453,8 @@
   "ojC9PXDw2Qk",
   "bJuAEVM6NyE",
   "1vBdqWokKSQ",
-  "rvr1MVGl-fA"
+  "rvr1MVGl-fA",
+  "5uRnRFHFFgs"
  ],
  "historico": [
   {
@@ -17415,11 +17416,21 @@
    "palavras": 62117,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-treasury-en/015-the-treasury-of-david-vol-7-abridged-by-charles-h-spurgeon-part-1-2-fu.md",
+   "commit": "4c3ad0f7"
+  },
+  {
+   "id": "5uRnRFHFFgs",
+   "tag": "#MHGN028",
+   "titulo": "Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 14:58:37",
+   "segundos": 85.8,
+   "palavras": 1101,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/028-caim-e-abel-gn-4-8-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "5uRnRFHFFgs": true,
   "3-r84uwd5xc": true,
   "LhecftYi49w": true,
   "zcTPdWrXV9E": true,
@@ -17749,18 +17760,20 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rvr1MVGl-fA",
-  "tag": "#LVTD015",
-  "titulo": "The Treasury of David, Vol. 7 (Abridged) by Charles H. Spurgeon Part 1/2 | Full Audio Book",
-  "modulo": "Spurgeon · The Treasury of David (LibriVox)",
-  "submodulo": "LibriVox Audiobooks",
-  "size_mb": 784.2,
-  "inicio": "2026-11-10 14:56:47",
+  "msg_id": "5uRnRFHFFgs",
+  "tag": "#MHGN028",
+  "titulo": "Caim e Abel (Gn 4.8) - Matthew Henry (1662 - 1714)",
+  "modulo": "Matthew Henry · Comentário de Gênesis",
+  "submodulo": "Pr. Moisés Câmara",
+  "size_mb": 17.3,
+  "inicio": "2026-11-10 14:57:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
- "total_gb": 116.23
+ "total_gb": 116.23,
+ "whisper_audio_s": 568,
+ "whisper_proc_s": 77
 }
