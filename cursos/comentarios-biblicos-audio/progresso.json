@@ -980,7 +980,8 @@
   "LVaPku-PX8g",
   "s_4OBJ_rrmI",
   "ASc-3sRKZh0",
-  "IbVsiJOD-lc"
+  "IbVsiJOD-lc",
+  "iK3xA6fWvxs"
  ],
  "historico": [
   {
@@ -11739,6 +11740,17 @@
    "palavras": 7676,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/170-working-for-our-good-a-sermon-on-romans-8-28-30.md",
+   "commit": "21964f6c"
+  },
+  {
+   "id": "iK3xA6fWvxs",
+   "tag": "#LJRE171",
+   "titulo": "God in Control - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:49:09",
+   "segundos": 8.3,
+   "palavras": 7430,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/171-god-in-control-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12062,13 +12074,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "IbVsiJOD-lc",
-  "tag": "#LJRE170",
-  "titulo": "Working for Our Good - A Sermon on Romans 8:28-30",
+  "msg_id": "iK3xA6fWvxs",
+  "tag": "#LJRE171",
+  "titulo": "God in Control - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 11:48:39",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 11:49:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

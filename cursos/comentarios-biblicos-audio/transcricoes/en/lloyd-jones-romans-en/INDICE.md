@@ -179,7 +179,7 @@ atualizado: 2026-11-10
 | 168 | [The Spirit's Help - A Sermon on Romans 8:26-27](168-the-spirit-s-help-a-sermon-on-romans-8-26-27.md) | 49:15 | 7.810 | Legenda automática do YouTube (en-orig) |
 | 169 | [The Mystery of Prayer - A Sermon on Romans 8:26-27](169-the-mystery-of-prayer-a-sermon-on-romans-8-26-27.md) | 55:31 | 8.915 | Legenda automática do YouTube (en-orig) |
 | 170 | [Working for Our Good - A Sermon on Romans 8:28-30](170-working-for-our-good-a-sermon-on-romans-8-28-30.md) | 49:31 | 7.676 | Legenda automática do YouTube (en-orig) |
-| 171 | God in Control - A Sermon on Romans 8:28-30 | 46:47 | na fila | |
+| 171 | [God in Control - A Sermon on Romans 8:28-30](171-god-in-control-a-sermon-on-romans-8-28-30.md) | 46:47 | 7.430 | Legenda automática do YouTube (en-orig) |
 | 172 | Loving God: the Test - A Sermon on Romans 8:28-30 | 49:11 | na fila | |
 | 173 | God's Plan is Certain - A Sermon on Romans 8:28-30 | 46:49 | na fila | |
 | 174 | The Believer's Security - A Sermon on Romans 8:28-30 | 48:19 | na fila | |
