@@ -1021,7 +1021,8 @@
   "-UfR-aXmGYw",
   "jgdJ96ekpa4",
   "aykQeTIYgD4",
-  "si1Re6_oTbI"
+  "si1Re6_oTbI",
+  "L8hfmaqbrXM"
  ],
  "historico": [
   {
@@ -12231,6 +12232,17 @@
    "palavras": 8737,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/211-hardening-of-pharaoh-s-heart-a-sermon-on-romans-9-17-18.md",
+   "commit": "c526a9c0"
+  },
+  {
+   "id": "L8hfmaqbrXM",
+   "tag": "#LJRE212",
+   "titulo": "Who Art Thou O Man? - A Sermon on Romans 9:18-24",
+   "fim": "2026-11-10 12:03:49",
+   "segundos": 10.7,
+   "palavras": 7449,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/212-who-art-thou-o-man-a-sermon-on-romans-9-18-24.md",
    "commit": ""
   }
  ],
@@ -12554,13 +12566,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "si1Re6_oTbI",
-  "tag": "#LJRE211",
-  "titulo": "Hardening of Pharaoh's Heart - A Sermon on Romans 9:17-18",
+  "msg_id": "L8hfmaqbrXM",
+  "tag": "#LJRE212",
+  "titulo": "Who Art Thou O Man? - A Sermon on Romans 9:18-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 100.3,
-  "inicio": "2026-11-10 12:03:13",
+  "size_mb": 94.3,
+  "inicio": "2026-11-10 12:03:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
