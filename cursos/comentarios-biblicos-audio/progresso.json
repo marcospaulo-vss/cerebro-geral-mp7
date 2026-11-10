@@ -1173,7 +1173,8 @@
   "i0pr51rivpw",
   "pfpCp9M2o4U",
   "wziqLVnbpig",
-  "iboSZx66yqI"
+  "iboSZx66yqI",
+  "QgGyPa6HNq0"
  ],
  "historico": [
   {
@@ -14055,6 +14056,17 @@
    "palavras": 6060,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/001-the-mystery-of-god-ephesians-1-1.md",
+   "commit": "e8c553e3"
+  },
+  {
+   "id": "QgGyPa6HNq0",
+   "tag": "#LJEE002",
+   "titulo": "Saints ... and Faithful in Christ Jesus - Ephesians 1:1",
+   "fim": "2026-11-10 13:08:52",
+   "segundos": 8.6,
+   "palavras": 6923,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/002-saints-and-faithful-in-christ-jesus-ephesians-1-1.md",
    "commit": ""
   }
  ],
@@ -14382,13 +14394,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iboSZx66yqI",
-  "tag": "#LJEE001",
-  "titulo": "The Mystery of God - Ephesians 1:1",
+  "msg_id": "QgGyPa6HNq0",
+  "tag": "#LJEE002",
+  "titulo": "Saints ... and Faithful in Christ Jesus - Ephesians 1:1",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 77.9,
-  "inicio": "2026-11-10 13:08:22",
+  "size_mb": 84.1,
+  "inicio": "2026-11-10 13:08:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
