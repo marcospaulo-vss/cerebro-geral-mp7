@@ -54,7 +54,7 @@ atualizado: 2026-11-10
 | 43 | [In Christ Jesus - Ephesians 2:4-7](043-in-christ-jesus-ephesians-2-4-7.md) | 46:41 | 6.626 | Legenda automática do YouTube (en-orig) |
 | 44 | [Risen in Christ - Ephesians 2:4-7](044-risen-in-christ-ephesians-2-4-7.md) | 46:27 | 6.861 | Legenda automática do YouTube (en-orig) |
 | 45 | [In the Heavenly Places - Ephesians 2:4-7](045-in-the-heavenly-places-ephesians-2-4-7.md) | 47:53 | 6.861 | Legenda automática do YouTube (en-orig) |
-| 46 | The Exceeding Riches of His Grace - Ephesians 2:7 | 44:43 | na fila | |
+| 46 | [The Exceeding Riches of His Grace - Ephesians 2:7](046-the-exceeding-riches-of-his-grace-ephesians-2-7.md) | 44:43 | 6.167 | Legenda automática do YouTube (en-orig) |
 | 47 | Through Christ Jesus - Ephesians 2:7 | 46:39 | na fila | |
 | 48 | By Grace Through Faith - Ephesians 2:8-10 | 51:09 | na fila | |
 | 49 | His Workmanship - Ephesians 2:10 | 49:11 | na fila | |
