@@ -1136,7 +1136,8 @@
   "SkDfKFmAfcE",
   "xBr2bAmB9pE",
   "N7t2ZbIFQlQ",
-  "byRq-1PRrWE"
+  "byRq-1PRrWE",
+  "zwLBmn9a9tw"
  ],
  "historico": [
   {
@@ -13611,6 +13612,17 @@
    "palavras": 7638,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/327-christian-and-the-state-2-a-sermon-on-romans-13-1-7.md",
+   "commit": "1ef8c331"
+  },
+  {
+   "id": "zwLBmn9a9tw",
+   "tag": "#LJRE328",
+   "titulo": "Christian and The State (3) - The Christian & War - A Sermon on Romans 13:1-7",
+   "fim": "2026-11-10 12:55:10",
+   "segundos": 10.5,
+   "palavras": 7445,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/328-christian-and-the-state-3-the-christian-war-a-sermon-on-romans-13-1-7.md",
    "commit": ""
   }
  ],
@@ -13935,13 +13947,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "byRq-1PRrWE",
-  "tag": "#LJRE327",
-  "titulo": "Christian and The State (2) - A Sermon on Romans 13:1-7",
+  "msg_id": "zwLBmn9a9tw",
+  "tag": "#LJRE328",
+  "titulo": "Christian and The State (3) - The Christian & War - A Sermon on Romans 13:1-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.3,
-  "inicio": "2026-11-10 12:54:40",
+  "size_mb": 88.7,
+  "inicio": "2026-11-10 12:55:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
