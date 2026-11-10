@@ -1363,7 +1363,8 @@
   "brg3mQrgiAU",
   "XLHYtawiDtQ",
   "Lb1K5PJ38Uo",
-  "4nrKCFxW8NQ"
+  "4nrKCFxW8NQ",
+  "J5U_xgztfu4"
  ],
  "historico": [
   {
@@ -16335,6 +16336,17 @@
    "palavras": 7788,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/193-discouragement-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "7074072c"
+  },
+  {
+   "id": "J5U_xgztfu4",
+   "tag": "#LJEE194",
+   "titulo": "Worry and Anxiety - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:15:08",
+   "segundos": 9.3,
+   "palavras": 8480,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/194-worry-and-anxiety-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16664,13 +16676,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4nrKCFxW8NQ",
-  "tag": "#LJEE193",
-  "titulo": "Discouragement - A Sermon on Ephesians 6:10-13",
+  "msg_id": "J5U_xgztfu4",
+  "tag": "#LJEE194",
+  "titulo": "Worry and Anxiety - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.3,
-  "inicio": "2026-11-10 14:14:39",
+  "size_mb": 104.7,
+  "inicio": "2026-11-10 14:14:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
