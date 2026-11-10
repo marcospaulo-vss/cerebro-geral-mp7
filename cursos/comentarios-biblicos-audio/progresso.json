@@ -1008,7 +1008,8 @@
   "aE9sCF4Y9h4",
   "jHwE1wFmSdI",
   "JO-wQVvB0O4",
-  "XEQmkNX6yrk"
+  "XEQmkNX6yrk",
+  "0Knzzvrozy8"
  ],
  "historico": [
   {
@@ -12075,6 +12076,17 @@
    "palavras": 6887,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/198-introduction-a-sermon-on-romans-9-1-33.md",
+   "commit": "696ef541"
+  },
+  {
+   "id": "0Knzzvrozy8",
+   "tag": "#LJRE199",
+   "titulo": "Paul's Great Concern - A Sermon on Romans 9:1-3",
+   "fim": "2026-11-10 11:58:57",
+   "segundos": 9.0,
+   "palavras": 7181,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/199-paul-s-great-concern-a-sermon-on-romans-9-1-3.md",
    "commit": ""
   }
  ],
@@ -12398,13 +12410,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "XEQmkNX6yrk",
-  "tag": "#LJRE198",
-  "titulo": "Introduction - A Sermon on Romans 9:1-33",
+  "msg_id": "0Knzzvrozy8",
+  "tag": "#LJRE199",
+  "titulo": "Paul's Great Concern - A Sermon on Romans 9:1-3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.3,
-  "inicio": "2026-11-10 11:58:27",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 11:58:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

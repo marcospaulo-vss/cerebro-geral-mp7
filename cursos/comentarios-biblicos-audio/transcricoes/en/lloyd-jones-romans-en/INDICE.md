@@ -207,7 +207,7 @@ atualizado: 2026-11-10
 | 196 | [We Shall Be Like Him – A Sermon on Romans 8:18](196-we-shall-be-like-him-a-sermon-on-romans-8-18.md) | 52:33 | 7.954 | Legenda automática do YouTube (en-orig) |
 | 197 | [The Wonder of the Resurrection – A Sermon on Romans 8:34](197-the-wonder-of-the-resurrection-a-sermon-on-romans-8-34.md) | 41:13 | 6.044 | Legenda automática do YouTube (en-orig) |
 | 198 | [Introduction - A Sermon on Romans 9:1-33](198-introduction-a-sermon-on-romans-9-1-33.md) | 46:01 | 6.887 | Legenda automática do YouTube (en-orig) |
-| 199 | Paul's Great Concern - A Sermon on Romans 9:1-3 | 46:47 | na fila | |
+| 199 | [Paul's Great Concern - A Sermon on Romans 9:1-3](199-paul-s-great-concern-a-sermon-on-romans-9-1-3.md) | 46:47 | 7.181 | Legenda automática do YouTube (en-orig) |
 | 200 | Relationships and God's Purposes - A Sermon on Romans 9:1-3 | 51:27 | na fila | |
 | 201 | Who are The Israelites? - A Sermon on Romans 9:4-5 | 47:47 | na fila | |
 | 202 | God's Covenants - A Sermon on Romans 9:4-5 | 47:59 | na fila | |
