@@ -1155,7 +1155,8 @@
   "K3AwnWcvtzQ",
   "4ciKSEmPaH8",
   "-vhxTZOfXkk",
-  "ik5ANCaMwKg"
+  "ik5ANCaMwKg",
+  "x5gOTvZGyQ0"
  ],
  "historico": [
   {
@@ -13839,6 +13840,17 @@
    "palavras": 8430,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/347-weak-in-the-faith-2-a-sermon-on-romans-14-1-4.md",
+   "commit": "44091687"
+  },
+  {
+   "id": "x5gOTvZGyQ0",
+   "tag": "#LJRE348",
+   "titulo": "Food and Drink - A Sermon on Romans 14:1-4",
+   "fim": "2026-11-10 13:02:00",
+   "segundos": 8.6,
+   "palavras": 7125,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/348-food-and-drink-a-sermon-on-romans-14-1-4.md",
    "commit": ""
   }
  ],
@@ -14164,13 +14176,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ik5ANCaMwKg",
-  "tag": "#LJRE347",
-  "titulo": "Weak in the Faith (2) - A Sermon on Romans 14:1-4",
+  "msg_id": "x5gOTvZGyQ0",
+  "tag": "#LJRE348",
+  "titulo": "Food and Drink - A Sermon on Romans 14:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.1,
-  "inicio": "2026-11-10 13:01:32",
+  "size_mb": 81.6,
+  "inicio": "2026-11-10 13:01:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
