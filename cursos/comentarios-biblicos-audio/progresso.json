@@ -1287,7 +1287,8 @@
   "1jdmVXFDCuQ",
   "jR2DLAAYSPg",
   "BXswdCXbb-c",
-  "kpkENXiFsC0"
+  "kpkENXiFsC0",
+  "P14P8FHU3cY"
  ],
  "historico": [
   {
@@ -15423,6 +15424,17 @@
    "palavras": 6791,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/116-activities-and-life-a-sermon-on-ephesians-4-14-16.md",
+   "commit": "8b799f49"
+  },
+  {
+   "id": "P14P8FHU3cY",
+   "tag": "#LJEE117",
+   "titulo": "Practice Rooted in Doctrine - A Sermon on Ephesians 4:17",
+   "fim": "2026-11-10 13:48:30",
+   "segundos": 8.2,
+   "palavras": 6441,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/117-practice-rooted-in-doctrine-a-sermon-on-ephesians-4-17.md",
    "commit": ""
   }
  ],
@@ -15751,13 +15763,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "kpkENXiFsC0",
-  "tag": "#LJEE116",
-  "titulo": "Activities and Life - A Sermon on Ephesians 4:14-16",
+  "msg_id": "P14P8FHU3cY",
+  "tag": "#LJEE117",
+  "titulo": "Practice Rooted in Doctrine - A Sermon on Ephesians 4:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.0,
-  "inicio": "2026-11-10 13:48:02",
+  "size_mb": 80.7,
+  "inicio": "2026-11-10 13:48:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
