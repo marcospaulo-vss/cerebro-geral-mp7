@@ -1476,7 +1476,8 @@
   "w0Ps-i2tc_c",
   "IC3Vt8oCSks",
   "MtGQpZcvni4",
-  "PsimyLhDRx8"
+  "PsimyLhDRx8",
+  "tapdTNFKuKs"
  ],
  "historico": [
   {
@@ -17691,11 +17692,21 @@
    "palavras": 686,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/072-os-descendentes-de-sem-ate-adao-gn-11-10-26-matthew-henry-1662-1714.md",
+   "commit": "ac751e63"
+  },
+  {
+   "id": "tapdTNFKuKs",
+   "tag": "#MHGN096",
+   "titulo": "O Nascimento de Ismael (Gn 16.15,16) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:47:22",
+   "segundos": 27.7,
+   "palavras": 193,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/096-o-nascimento-de-ismael-gn-16-15-16-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "tapdTNFKuKs": true,
   "FG60uEe54B8": true,
   "5sUZmHV-msQ": true,
   "vmI5cvk9OUo": true,
@@ -18002,13 +18013,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "PsimyLhDRx8",
-  "tag": "#MHGN072",
-  "titulo": "Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714)",
+  "msg_id": "tapdTNFKuKs",
+  "tag": "#MHGN096",
+  "titulo": "O Nascimento de Ismael (Gn 16.15,16) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 12.4,
-  "inicio": "2026-11-10 15:45:33",
+  "size_mb": 4.4,
+  "inicio": "2026-11-10 15:46:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18016,6 +18027,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 12291,
- "whisper_proc_s": 2546
+ "whisper_audio_s": 12437,
+ "whisper_proc_s": 2570
 }
