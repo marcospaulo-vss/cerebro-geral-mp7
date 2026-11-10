@@ -775,7 +775,8 @@
   "K-AM8iEj5-s",
   "BDh-4YPybBM",
   "QILBvUpU3nI",
-  "yLsTZMZqiXg"
+  "yLsTZMZqiXg",
+  "z69dCr7FVWI"
  ],
  "historico": [
   {
@@ -9279,6 +9280,17 @@
    "palavras": 854,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/014-a-gloria-de-cristo-capitulo-14-john-owen.md",
+   "commit": "1ee58f42"
+  },
+  {
+   "id": "z69dCr7FVWI",
+   "tag": "#JOPT015",
+   "titulo": "A Glória de Cristo (Capítulo 15) - John Owen",
+   "fim": "2026-11-10 10:23:04",
+   "segundos": 9.6,
+   "palavras": 1946,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/015-a-gloria-de-cristo-capitulo-15-john-owen.md",
    "commit": ""
   }
  ],
@@ -9601,13 +9613,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "yLsTZMZqiXg",
-  "tag": "#JOPT014",
-  "titulo": "A Glória de Cristo (Capítulo 14) - John Owen",
+  "msg_id": "z69dCr7FVWI",
+  "tag": "#JOPT015",
+  "titulo": "A Glória de Cristo (Capítulo 15) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 11.1,
-  "inicio": "2026-11-10 10:22:35",
+  "size_mb": 24.1,
+  "inicio": "2026-11-10 10:22:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
