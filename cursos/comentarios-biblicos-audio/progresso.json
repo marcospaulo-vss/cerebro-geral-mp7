@@ -946,7 +946,8 @@
   "FI4995bWGrA",
   "8jocyWjIpWs",
   "GwpvUIsQn04",
-  "CiGpFxXVbQk"
+  "CiGpFxXVbQk",
+  "16gmH2Hlojk"
  ],
  "historico": [
   {
@@ -11331,6 +11332,17 @@
    "palavras": 6765,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/136-sons-of-the-living-god-a-sermon-on-romans-8-14.md",
+   "commit": "175b9dea"
+  },
+  {
+   "id": "16gmH2Hlojk",
+   "tag": "#LJRE137",
+   "titulo": "The Father's Children - A Sermon on Romans 8:14",
+   "fim": "2026-11-10 11:37:27",
+   "segundos": 8.7,
+   "palavras": 6717,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/137-the-father-s-children-a-sermon-on-romans-8-14.md",
    "commit": ""
   }
  ],
@@ -11654,13 +11666,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "CiGpFxXVbQk",
-  "tag": "#LJRE136",
-  "titulo": "Sons of The Living God - A Sermon on Romans 8:14",
+  "msg_id": "16gmH2Hlojk",
+  "tag": "#LJRE137",
+  "titulo": "The Father's Children - A Sermon on Romans 8:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.7,
-  "inicio": "2026-11-10 11:36:57",
+  "size_mb": 82.6,
+  "inicio": "2026-11-10 11:37:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

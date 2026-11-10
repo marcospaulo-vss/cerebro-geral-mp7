@@ -145,7 +145,7 @@ atualizado: 2026-11-10
 | 134 | [Sin and the Christian - A Sermon on Romans 8:12-13](134-sin-and-the-christian-a-sermon-on-romans-8-12-13.md) | 55:51 | 8.876 | Legenda automática do YouTube (en-orig) |
 | 135 | [Sin and the Body - A Sermon on Romans 8:12-13](135-sin-and-the-body-a-sermon-on-romans-8-12-13.md) | 59:09 | 9.307 | Legenda automática do YouTube (en-orig) |
 | 136 | [Sons of The Living God - A Sermon on Romans 8:14](136-sons-of-the-living-god-a-sermon-on-romans-8-14.md) | 46:17 | 6.765 | Legenda automática do YouTube (en-orig) |
-| 137 | The Father's Children - A Sermon on Romans 8:14 | 45:05 | na fila | |
+| 137 | [The Father's Children - A Sermon on Romans 8:14](137-the-father-s-children-a-sermon-on-romans-8-14.md) | 45:05 | 6.717 | Legenda automática do YouTube (en-orig) |
 | 138 | Leading and Guidance - A Sermon on Romans 8:14 | 50:01 | na fila | |
 | 139 | The Spiritual Outlook - A Sermon on Romans 8:14 | 50:03 | na fila | |
 | 140 | The Spirit and The Law - A Sermon on Romans 8:14-15 | 46:45 | na fila | |
