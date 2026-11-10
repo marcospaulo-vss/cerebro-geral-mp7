@@ -12,7 +12,7 @@ atualizado: 2026-11-10
 | 1 | [Primacy of Preaching - A Sermon on Preaching](001-primacy-of-preaching-a-sermon-on-preaching.md) | 52:03 | 7.325 | Legenda automática do YouTube (en-orig) |
 | 2 | [No Substitute - A Sermon on the Importance of Preaching](002-no-substitute-a-sermon-on-the-importance-of-preaching.md) | 56:17 | 8.256 | Legenda automática do YouTube (en-orig) |
 | 3 | [The Sermon and Preaching - A Sermon on Sermons and Preaching](003-the-sermon-and-preaching-a-sermon-on-sermons-and-preaching.md) | 57:49 | 7.932 | Legenda automática do YouTube (en-orig) |
-| 4 | Form of The Sermon - A Lecture on Building a Sermon | 54:15 | na fila | |
+| 4 | [Form of The Sermon - A Lecture on Building a Sermon](004-form-of-the-sermon-a-lecture-on-building-a-sermon.md) | 54:15 | 7.485 | Legenda automática do YouTube (en-orig) |
 | 5 | Preaching - A Lecture on Preaching | 52:21 | na fila | |
 | 6 | Preacher – A Sermon on the Call to Ministry | 57:45 | na fila | |
 | 7 | The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation | 54:17 | na fila | |
