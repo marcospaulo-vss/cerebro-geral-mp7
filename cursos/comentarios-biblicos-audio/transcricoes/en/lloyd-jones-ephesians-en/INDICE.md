@@ -223,7 +223,7 @@ atualizado: 2026-11-10
 | 212 | [The Scripture of Truth - A Sermon on Ephesians 6:14](212-the-scripture-of-truth-a-sermon-on-ephesians-6-14.md) | 47:19 | 7.590 | Legenda automática do YouTube (en-orig) |
 | 213 | [The Truth of God - A Sermon on Ephesians 6:14](213-the-truth-of-god-a-sermon-on-ephesians-6-14.md) | 50:19 | 7.804 | Legenda automática do YouTube (en-orig) |
 | 214 | [The Faith of the Gospel - A Sermon on Ephesians 6:14](214-the-faith-of-the-gospel-a-sermon-on-ephesians-6-14.md) | 49:21 | 7.845 | Legenda automática do YouTube (en-orig) |
-| 215 | The Truth Revealed in Scripture - A Sermon on Ephesians 6:14 | 51:09 | na fila | |
+| 215 | [The Truth Revealed in Scripture - A Sermon on Ephesians 6:14](215-the-truth-revealed-in-scripture-a-sermon-on-ephesians-6-14.md) | 51:09 | 8.289 | Legenda automática do YouTube (en-orig) |
 | 216 | Girded with Truth - A Sermon on Ephesians 6:14 | 51:13 | na fila | |
 | 217 | The Breastplate of Righteousness - A Sermon on Ephesians 6:14 | 43:37 | na fila | |
 | 218 | Righteousness of God by Faith - A Sermon on Ephesians 6:14 | 46:07 | na fila | |

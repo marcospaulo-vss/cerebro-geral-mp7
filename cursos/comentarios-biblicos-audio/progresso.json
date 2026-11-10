@@ -1384,7 +1384,8 @@
   "kSxHN-QHMsk",
   "RiS4uCvB7Do",
   "3TkAeyzi0Tc",
-  "6mbcmugMC8I"
+  "6mbcmugMC8I",
+  "ZN8siw4wmSc"
  ],
  "historico": [
   {
@@ -16587,6 +16588,17 @@
    "palavras": 7845,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/214-the-faith-of-the-gospel-a-sermon-on-ephesians-6-14.md",
+   "commit": "4ce33e59"
+  },
+  {
+   "id": "ZN8siw4wmSc",
+   "tag": "#LJEE215",
+   "titulo": "The Truth Revealed in Scripture - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:27:21",
+   "segundos": 8.8,
+   "palavras": 8289,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/215-the-truth-revealed-in-scripture-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16916,13 +16928,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6mbcmugMC8I",
-  "tag": "#LJEE214",
-  "titulo": "The Faith of the Gospel - A Sermon on Ephesians 6:14",
+  "msg_id": "ZN8siw4wmSc",
+  "tag": "#LJEE215",
+  "titulo": "The Truth Revealed in Scripture - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.4,
-  "inicio": "2026-11-10 14:26:53",
+  "size_mb": 93.7,
+  "inicio": "2026-11-10 14:27:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
