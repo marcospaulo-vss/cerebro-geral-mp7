@@ -1204,7 +1204,8 @@
   "FdxPV9tIwZI",
   "dKvc6r_-yKo",
   "Zr_GxJ8-SdA",
-  "LK9ykyvrnMM"
+  "LK9ykyvrnMM",
+  "Nif9Fc2IjAg"
  ],
  "historico": [
   {
@@ -14427,6 +14428,17 @@
    "palavras": 6250,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/032-power-to-us-ward-who-believe-ephesians-1-19-23.md",
+   "commit": "c6cf4b6f"
+  },
+  {
+   "id": "Nif9Fc2IjAg",
+   "tag": "#LJEE033",
+   "titulo": "His Power from Beginning to End - Ephesians 1:19",
+   "fim": "2026-11-10 13:19:32",
+   "segundos": 10.4,
+   "palavras": 6471,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/033-his-power-from-beginning-to-end-ephesians-1-19.md",
    "commit": ""
   }
  ],
@@ -14754,13 +14766,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "LK9ykyvrnMM",
-  "tag": "#LJEE032",
-  "titulo": "Power to us-ward Who Believe - Ephesians 1:19-23",
+  "msg_id": "Nif9Fc2IjAg",
+  "tag": "#LJEE033",
+  "titulo": "His Power from Beginning to End - Ephesians 1:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.7,
-  "inicio": "2026-11-10 13:18:58",
+  "size_mb": 78.5,
+  "inicio": "2026-11-10 13:19:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
