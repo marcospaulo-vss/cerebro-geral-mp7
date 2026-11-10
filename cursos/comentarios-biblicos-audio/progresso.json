@@ -1214,7 +1214,8 @@
   "RyTJbDCUlIQ",
   "Oq8Q479SJ9s",
   "67przaXLEEk",
-  "2u65252x2dk"
+  "2u65252x2dk",
+  "zLorNYDQvws"
  ],
  "historico": [
   {
@@ -14547,6 +14548,17 @@
    "palavras": 6626,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/043-in-christ-jesus-ephesians-2-4-7.md",
+   "commit": "f7a9d8ae"
+  },
+  {
+   "id": "zLorNYDQvws",
+   "tag": "#LJEE044",
+   "titulo": "Risen in Christ - Ephesians 2:4-7",
+   "fim": "2026-11-10 13:23:15",
+   "segundos": 8.6,
+   "palavras": 6861,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/044-risen-in-christ-ephesians-2-4-7.md",
    "commit": ""
   }
  ],
@@ -14875,13 +14887,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "2u65252x2dk",
-  "tag": "#LJEE043",
-  "titulo": "In Christ Jesus - Ephesians 2:4-7",
+  "msg_id": "zLorNYDQvws",
+  "tag": "#LJEE044",
+  "titulo": "Risen in Christ - Ephesians 2:4-7",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.5,
-  "inicio": "2026-11-10 13:22:44",
+  "size_mb": 85.1,
+  "inicio": "2026-11-10 13:23:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
