@@ -19,7 +19,7 @@ atualizado: 2026-11-10
 | 8 | [Concerning His Son - A Sermon on Romans 1:3-4](008-concerning-his-son-a-sermon-on-romans-1-3-4.md) | 51:49 | 7.232 | Legenda automática do YouTube (en-orig) |
 | 9 | [Declared to Be the Son of God - A Sermon on Romans 1:3-4](009-declared-to-be-the-son-of-god-a-sermon-on-romans-1-3-4.md) | 52:51 | 7.569 | Legenda automática do YouTube (en-orig) |
 | 10 | [Jesus Christ. Our Lord - A Sermon on Romans 1:3-5](010-jesus-christ-our-lord-a-sermon-on-romans-1-3-5.md) | 52:13 | 7.363 | Legenda automática do YouTube (en-orig) |
-| 11 | Saviour of the World - A Sermon on Romans 1:3-5 | 28:41 | na fila | |
+| 11 | [Saviour of the World - A Sermon on Romans 1:3-5](011-saviour-of-the-world-a-sermon-on-romans-1-3-5.md) | 28:41 | 4.064 | Legenda automática do YouTube (en-orig) |
 | 12 | The Called of Jesus Christ - A Sermon on Romans 1:6-7 | 44:25 | na fila | |
 | 13 | Grace and Truth ... by Jesus Christ - A Sermon on Romans 1:6-7 | 45:59 | na fila | |
 | 14 | My God, Through Jesus Christ - A Sermon on Romans 1:7-15 | 40:55 | na fila | |
