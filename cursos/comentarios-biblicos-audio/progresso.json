@@ -1123,7 +1123,8 @@
   "ZqSGypBYUWU",
   "8yD_k-qMlDI",
   "wX70bF0PPUk",
-  "o7zI3RUo-8M"
+  "o7zI3RUo-8M",
+  "V1H2pQvq4Hs"
  ],
  "historico": [
   {
@@ -13455,6 +13456,17 @@
    "palavras": 7638,
    "origem": "Legenda manual do YouTube (en)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/313-love-2-a-sermon-on-romans-12-9-11.md",
+   "commit": "48e82ba7"
+  },
+  {
+   "id": "V1H2pQvq4Hs",
+   "tag": "#LJRE314",
+   "titulo": "Stir Yourselves - A Sermon on Romans 12:11",
+   "fim": "2026-11-10 12:45:20",
+   "segundos": 8.2,
+   "palavras": 8334,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/314-stir-yourselves-a-sermon-on-romans-12-11.md",
    "commit": ""
   }
  ],
@@ -13778,13 +13790,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "o7zI3RUo-8M",
-  "tag": "#LJRE313",
-  "titulo": "Love (2) - A Sermon on Romans 12:9-11",
+  "msg_id": "V1H2pQvq4Hs",
+  "tag": "#LJRE314",
+  "titulo": "Stir Yourselves - A Sermon on Romans 12:11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.1,
-  "inicio": "2026-11-10 12:44:56",
+  "size_mb": 94.5,
+  "inicio": "2026-11-10 12:45:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

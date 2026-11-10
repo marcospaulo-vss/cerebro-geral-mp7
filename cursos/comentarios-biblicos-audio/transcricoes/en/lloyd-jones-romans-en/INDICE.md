@@ -322,7 +322,7 @@ atualizado: 2026-11-10
 | 311 | [Worship. the Old and the New - A Sermon on Romans 12:6-8](311-worship-the-old-and-the-new-a-sermon-on-romans-12-6-8.md) | 47:59 | 7.609 | Legenda automática do YouTube (en-orig) |
 | 312 | [Love (1) - A Sermon on Romans 12:9-21](312-love-1-a-sermon-on-romans-12-9-21.md) | 52:39 | 8.013 | Legenda automática do YouTube (en-orig) |
 | 313 | [Love (2) - A Sermon on Romans 12:9-11](313-love-2-a-sermon-on-romans-12-9-11.md) | 49:11 | 7.638 | Legenda manual do YouTube (en) |
-| 314 | Stir Yourselves - A Sermon on Romans 12:11 | 51:37 | na fila | |
+| 314 | [Stir Yourselves - A Sermon on Romans 12:11](314-stir-yourselves-a-sermon-on-romans-12-11.md) | 51:37 | 8.334 | Legenda automática do YouTube (en-orig) |
 | 315 | Serving the Lord - A Sermon on Romans 12:11-12 | 49:49 | na fila | |
 | 316 | Patient in Tribulation - A Sermon on Romans 12:12 | 49:49 | na fila | |
 | 317 | Fellowship of Saints - A Sermon on Romans 12:13 | 58:29 | na fila | |
