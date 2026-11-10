@@ -1100,7 +1100,8 @@
   "8NJdFxUylkk",
   "F_WCJ4i25xo",
   "DO9I6OSwaZQ",
-  "Uuz4w3sdT0I"
+  "Uuz4w3sdT0I",
+  "bd1sclaf-d4"
  ],
  "historico": [
   {
@@ -13179,6 +13180,17 @@
    "palavras": 7443,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/290-the-christian-life-a-sermon-on-romans-12-1-2.md",
+   "commit": "ba28a1d2"
+  },
+  {
+   "id": "bd1sclaf-d4",
+   "tag": "#LJRE291",
+   "titulo": "Present Your Bodies - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:37:33",
+   "segundos": 8.6,
+   "palavras": 6664,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/291-present-your-bodies-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13502,13 +13514,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Uuz4w3sdT0I",
-  "tag": "#LJRE290",
-  "titulo": "The Christian Life - A Sermon on Romans 12:1-2",
+  "msg_id": "bd1sclaf-d4",
+  "tag": "#LJRE291",
+  "titulo": "Present Your Bodies - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.8,
-  "inicio": "2026-11-10 12:37:06",
+  "size_mb": 80.6,
+  "inicio": "2026-11-10 12:37:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
