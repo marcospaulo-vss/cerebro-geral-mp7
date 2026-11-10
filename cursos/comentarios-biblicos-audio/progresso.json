@@ -1250,7 +1250,8 @@
   "Y3U3452lMLo",
   "MtuVpinzp7U",
   "i2_Ie9DZG7k",
-  "JA_m5DTuLYw"
+  "JA_m5DTuLYw",
+  "bYnsiXrYF6c"
  ],
  "historico": [
   {
@@ -14979,6 +14980,17 @@
    "palavras": 6664,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/079-prayer-boldness-and-access-a-sermon-on-ephesians-3-12.md",
+   "commit": "f4f1e912"
+  },
+  {
+   "id": "bYnsiXrYF6c",
+   "tag": "#LJEE080",
+   "titulo": "Praying to the Father - A Sermon on Ephesians 3:14-15",
+   "fim": "2026-11-10 13:35:41",
+   "segundos": 8.7,
+   "palavras": 6433,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/080-praying-to-the-father-a-sermon-on-ephesians-3-14-15.md",
    "commit": ""
   }
  ],
@@ -15307,13 +15319,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JA_m5DTuLYw",
-  "tag": "#LJEE079",
-  "titulo": "Prayer: Boldness and Access - A Sermon on Ephesians 3:12",
+  "msg_id": "bYnsiXrYF6c",
+  "tag": "#LJEE080",
+  "titulo": "Praying to the Father - A Sermon on Ephesians 3:14-15",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.5,
-  "inicio": "2026-11-10 13:35:12",
+  "size_mb": 82.6,
+  "inicio": "2026-11-10 13:35:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
