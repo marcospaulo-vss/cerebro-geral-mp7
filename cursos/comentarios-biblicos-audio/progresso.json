@@ -974,7 +974,8 @@
   "RMA4xXLOeDw",
   "WOLDn0tyWJ4",
   "BahVlnGJOqM",
-  "zXRphxVdkjA"
+  "zXRphxVdkjA",
+  "6COukbX9dN0"
  ],
  "historico": [
   {
@@ -11667,6 +11668,17 @@
    "palavras": 7834,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/164-death-and-heaven-a-sermon-on-romans-8-18-23.md",
+   "commit": "6387df32"
+  },
+  {
+   "id": "6COukbX9dN0",
+   "tag": "#LJRE165",
+   "titulo": "The Sphere of Hope - A Sermon on Romans 8:24-25",
+   "fim": "2026-11-10 11:47:04",
+   "segundos": 9.2,
+   "palavras": 7664,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/165-the-sphere-of-hope-a-sermon-on-romans-8-24-25.md",
    "commit": ""
   }
  ],
@@ -11990,13 +12002,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zXRphxVdkjA",
-  "tag": "#LJRE164",
-  "titulo": "Death and Heaven - A Sermon on Romans 8:18-23",
+  "msg_id": "6COukbX9dN0",
+  "tag": "#LJRE165",
+  "titulo": "The Sphere of Hope - A Sermon on Romans 8:24-25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.9,
-  "inicio": "2026-11-10 11:46:36",
+  "size_mb": 94.6,
+  "inicio": "2026-11-10 11:46:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
