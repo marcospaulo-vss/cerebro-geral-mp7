@@ -1004,7 +1004,8 @@
   "BsLZmDEt0IQ",
   "GaVFxirriE8",
   "weSHMziQQrY",
-  "HpF7cUzsRZI"
+  "HpF7cUzsRZI",
+  "aE9sCF4Y9h4"
  ],
  "historico": [
   {
@@ -12027,6 +12028,17 @@
    "palavras": 7260,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/194-what-is-christianity-a-sermon-on-romans-8-3-4.md",
+   "commit": "6a7ebf3f"
+  },
+  {
+   "id": "aE9sCF4Y9h4",
+   "tag": "#LJRE195",
+   "titulo": "Modern Pharisees – A Sermon on Romans 8:3-4",
+   "fim": "2026-11-10 11:57:38",
+   "segundos": 8.3,
+   "palavras": 8509,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/195-modern-pharisees-a-sermon-on-romans-8-3-4.md",
    "commit": ""
   }
  ],
@@ -12350,13 +12362,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "HpF7cUzsRZI",
-  "tag": "#LJRE194",
-  "titulo": "What is Christianity? – A Sermon on Romans 8:3-4",
+  "msg_id": "aE9sCF4Y9h4",
+  "tag": "#LJRE195",
+  "titulo": "Modern Pharisees – A Sermon on Romans 8:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.9,
-  "inicio": "2026-11-10 11:57:08",
+  "size_mb": 107.3,
+  "inicio": "2026-11-10 11:57:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
