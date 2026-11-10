@@ -1440,7 +1440,8 @@
   "QRYryvXm42Q",
   "gEpsXC2LM1Y",
   "QMQESKN2M1w",
-  "17C6cYT4cUE"
+  "17C6cYT4cUE",
+  "jrUEHdZ3cgM"
  ],
  "historico": [
   {
@@ -17259,6 +17260,17 @@
    "palavras": 76692,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-.md",
+   "commit": "5d154bc0"
+  },
+  {
+   "id": "jrUEHdZ3cgM",
+   "tag": "#LVOW002",
+   "titulo": "Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part 2/2 | Full Audio Book",
+   "fim": "2026-11-10 14:51:56",
+   "segundos": 9.7,
+   "palavras": 10437,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/002-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-.md",
    "commit": ""
   }
  ],
@@ -17590,13 +17602,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "17C6cYT4cUE",
-  "tag": "#LVOW001",
-  "titulo": "Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part 1/2 | Full Audio Book",
+  "msg_id": "jrUEHdZ3cgM",
+  "tag": "#LVOW002",
+  "titulo": "Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part 2/2 | Full Audio Book",
   "modulo": "John Owen · Hebreus 8 (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 810.8,
-  "inicio": "2026-11-10 14:51:26",
+  "size_mb": 107.7,
+  "inicio": "2026-11-10 14:51:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
