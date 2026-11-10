@@ -16,7 +16,7 @@ atualizado: 2026-11-10
 | 5 | [Bíblia em áudio - Thompson - Mateus: Capítulo 5](005-biblia-em-audio-thompson-mateus-capitulo-5.md) | 10:21 | 969 | Legenda automática do YouTube (pt-orig) |
 | 6 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 6](006-biblia-em-audio-thompson-mateus-capitulo-6.md) | 08:19 | 786 | Legenda automática do YouTube (pt-orig) |
 | 7 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 7](007-biblia-em-audio-thompson-mateus-capitulo-7.md) | 05:31 | 561 | Legenda automática do YouTube (pt-orig) |
-| 8 | Bíblia em Áudio - Thompson - Mateus: Capítulo 8 | 06:53 | na fila | |
+| 8 | [Bíblia em Áudio - Thompson - Mateus: Capítulo 8](008-biblia-em-audio-thompson-mateus-capitulo-8.md) | 06:53 | 622 | Legenda automática do YouTube (pt-orig) |
 | 9 | Bíblia em Áudio - Thompson - Mateus: Capítulo 9 | 07:40 | na fila | |
 | 10 | Biblia em Áudio - Thompson - Mateus: Capítulo 10 | 07:42 | na fila | |
 | 11 | Bíblia em Áudio - Thompson - Mateus : Capítulo 11 | 06:02 | na fila | |
