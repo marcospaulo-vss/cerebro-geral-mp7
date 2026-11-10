@@ -1033,7 +1033,8 @@
   "ktoNe1CWl1Y",
   "a3aItDrwrt8",
   "3gJFdZkyM1Q",
-  "622DwdNZK_k"
+  "622DwdNZK_k",
+  "y60JaZLWXMo"
  ],
  "historico": [
   {
@@ -12375,6 +12376,17 @@
    "palavras": 7491,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/223-doctrine-and-practice-a-sermon-on-romans-10-1-21.md",
+   "commit": "4b03b128"
+  },
+  {
+   "id": "y60JaZLWXMo",
+   "tag": "#LJRE224",
+   "titulo": "True and False Zeal - A Sermon on Romans 10:1-2",
+   "fim": "2026-11-10 12:09:09",
+   "segundos": 10.8,
+   "palavras": 8891,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/224-true-and-false-zeal-a-sermon-on-romans-10-1-2.md",
    "commit": ""
   }
  ],
@@ -12698,13 +12710,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "622DwdNZK_k",
-  "tag": "#LJRE223",
-  "titulo": "Doctrine and Practice - A Sermon on Romans 10:1-21",
+  "msg_id": "y60JaZLWXMo",
+  "tag": "#LJRE224",
+  "titulo": "True and False Zeal - A Sermon on Romans 10:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.5,
-  "inicio": "2026-11-10 12:08:37",
+  "size_mb": 105.4,
+  "inicio": "2026-11-10 12:08:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
