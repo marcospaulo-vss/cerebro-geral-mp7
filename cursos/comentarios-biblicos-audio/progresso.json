@@ -1354,7 +1354,8 @@
   "GilGWKnlNNM",
   "-8jV7344nhc",
   "dWY_Y9wq21U",
-  "GhWAyz18Qy4"
+  "GhWAyz18Qy4",
+  "cWp8mOWLC0k"
  ],
  "historico": [
   {
@@ -16227,6 +16228,17 @@
    "palavras": 7283,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/184-god-in-the-flesh-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "668eca8d"
+  },
+  {
+   "id": "cWp8mOWLC0k",
+   "tag": "#LJEE185",
+   "titulo": "Faith and Experience - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:12:01",
+   "segundos": 9.9,
+   "palavras": 7597,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/185-faith-and-experience-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16556,13 +16568,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GhWAyz18Qy4",
-  "tag": "#LJEE184",
-  "titulo": "God in the Flesh - A Sermon on Ephesians 6:10-13",
+  "msg_id": "cWp8mOWLC0k",
+  "tag": "#LJEE185",
+  "titulo": "Faith and Experience - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.6,
-  "inicio": "2026-11-10 14:11:31",
+  "size_mb": 92.1,
+  "inicio": "2026-11-10 14:11:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
