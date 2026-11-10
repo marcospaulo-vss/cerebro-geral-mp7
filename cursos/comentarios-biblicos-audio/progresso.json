@@ -881,7 +881,8 @@
   "Lt5OqNWJEwM",
   "nl5SrwD6ZlA",
   "TKbjQSfLF-Q",
-  "NPLP0WkNxHU"
+  "NPLP0WkNxHU",
+  "TKEbjZoDe2I"
  ],
  "historico": [
   {
@@ -10551,6 +10552,17 @@
    "palavras": 6408,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/070-times-of-trial-a-sermon-on-romans-5-3-5.md",
+   "commit": "89505ffd"
+  },
+  {
+   "id": "TKEbjZoDe2I",
+   "tag": "#LJRE071",
+   "titulo": "Glory in Tribulation - A Sermon on Romans 5:5",
+   "fim": "2026-11-10 11:04:13",
+   "segundos": 10.2,
+   "palavras": 7215,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/071-glory-in-tribulation-a-sermon-on-romans-5-5.md",
    "commit": ""
   }
  ],
@@ -10873,13 +10885,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "NPLP0WkNxHU",
-  "tag": "#LJRE070",
-  "titulo": "Times of Trial - A Sermon on Romans 5:3-5",
+  "msg_id": "TKEbjZoDe2I",
+  "tag": "#LJRE071",
+  "titulo": "Glory in Tribulation - A Sermon on Romans 5:5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.6,
-  "inicio": "2026-11-10 11:03:43",
+  "size_mb": 89.6,
+  "inicio": "2026-11-10 11:04:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
