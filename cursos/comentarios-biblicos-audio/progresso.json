@@ -719,7 +719,8 @@
   "tq612xopD5k",
   "xUJ2xIjZk1k",
   "V12hAT5EqGs",
-  "9KciUcZ03tA"
+  "9KciUcZ03tA",
+  "jkNeofMuLM4"
  ],
  "historico": [
   {
@@ -8607,6 +8608,17 @@
    "palavras": 8059,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/008-o-carater-da-mensagem-capitulo-8-d-martyn-lloyd-jones.md",
+   "commit": "133571f5"
+  },
+  {
+   "id": "jkNeofMuLM4",
+   "tag": "#LJPP009",
+   "titulo": "O Preparo do Pregador (Capítulo 9) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:54:10",
+   "segundos": 8.6,
+   "palavras": 7279,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/009-o-preparo-do-pregador-capitulo-9-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8929,13 +8941,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "9KciUcZ03tA",
-  "tag": "#LJPP008",
-  "titulo": "O Caráter da Mensagem (Capítulo 8) - D. Martyn Lloyd-Jones",
+  "msg_id": "jkNeofMuLM4",
+  "tag": "#LJPP009",
+  "titulo": "O Preparo do Pregador (Capítulo 9) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 105.3,
-  "inicio": "2026-11-10 09:53:43",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 09:54:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
