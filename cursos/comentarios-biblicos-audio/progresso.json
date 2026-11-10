@@ -1376,7 +1376,8 @@
   "Gc8eq2ik76U",
   "akjWTKQFZW8",
   "mEVwIdIhi8E",
-  "3lrQ1SAK57c"
+  "3lrQ1SAK57c",
+  "BquWGlykDo0"
  ],
  "historico": [
   {
@@ -16491,6 +16492,17 @@
    "palavras": 7514,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/206-trust-in-god-and-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "385fd022"
+  },
+  {
+   "id": "BquWGlykDo0",
+   "tag": "#LJEE207",
+   "titulo": "Things to Avoid - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:24:42",
+   "segundos": 9.4,
+   "palavras": 7491,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/207-things-to-avoid-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16820,13 +16832,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3lrQ1SAK57c",
-  "tag": "#LJEE206",
-  "titulo": "Trust in God and ... - A Sermon on Ephesians 6:10-13",
+  "msg_id": "BquWGlykDo0",
+  "tag": "#LJEE207",
+  "titulo": "Things to Avoid - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.7,
-  "inicio": "2026-11-10 14:24:12",
+  "size_mb": 90.7,
+  "inicio": "2026-11-10 14:24:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
