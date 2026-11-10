@@ -7,12 +7,14 @@ atualizado: 2026-11-10
 
 Plano de 10/11 (Marcos Paulo): 5 disparos de API por dia até o CPL 3, para toda a base (~18,3 mil), menos quem pediu para sair. ~R$ 1.405 por disparo.
 
+O presente de hoje (exclusivo e gratuito, liberado só para quem estiver ao vivo) e a calculadora do inventário entram **na arte**: "presente" e "gratuito" no texto do template viram Marketing.
+
 Texto dos templates no molde dos que passaram como **Utilidade** em 09/11 (hoje_e, 1hora_e, aovivo_f2), com "segundo encontro". O pedido de engajamento (comentar ESTOU INDO / AGUARDANDO) vai **na arte**, não no texto: comentário e reação no texto fazem a Meta reclassificar como Marketing (~R$ 0,35 por envio, cerca de R$ 6.400 por disparo).
 
 | Hora | Peça | Template | Botão | Link | Arte (CTAs na imagem) |
 |---|---|---|---|---|---|
-| 12h | É hoje · quem está hoje | pb_2026_11_cpl2_hoje | Ativar o lembrete | cpl2-api-01 | 3 pessoas + "ative o lembrete" + "comente ESTOU INDO" |
-| 18h30 | Falta 1 hora | pb_2026_11_cpl2_1hora | Ativar o lembrete | cpl2-api-03 | falta 1 hora + "comente AGUARDANDO" |
+| 12h | É hoje · quem está hoje | pb_2026_11_cpl2_hoje | Ativar o lembrete | cpl2-api-01 | 3 pessoas + 🎁 presente ao vivo + "ative o lembrete" + "comente ESTOU INDO" |
+| 18h30 | Falta 1 hora | pb_2026_11_cpl2_1hora | Ativar o lembrete | cpl2-api-03 | falta 1 hora + 🎁 presente ao vivo + "comente AGUARDANDO" |
 | 19h30 | Começou | pb_2026_11_cpl2_aovivo | Acessar | cpl2-api-04 | ao vivo |
 | 20h | Ainda dá tempo | pb_2026_11_cpl2_tempo | Acessar | cpl2-api-05 | ainda dá tempo |
 | 20h15 | Ainda dá tempo · 2ª vez | pb_2026_11_cpl2_tempo2 | Acessar | cpl2-api-06 | ainda dá tempo |

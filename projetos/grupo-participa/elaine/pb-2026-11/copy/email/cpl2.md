@@ -12,8 +12,8 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 - Link: https://o.patrimoniobrasil.com.br/cpl2-email-01
 - Arte: a mesma do grupo das 12h (as 3 pessoas da noite)
 
-**Assunto:** Hoje, 19h30: como evitar o inventário e proteger o seu patrimônio
-**Pré-cabeçalho:** Encontro 2, ao vivo no YouTube. Faça duas coisas agora.
+**Assunto:** 🎁 Hoje, 19h30: um presente só para quem estiver ao vivo
+**Pré-cabeçalho:** Encontro 2: como evitar o inventário e proteger o seu patrimônio.
 
 > %FIRSTNAME%,
 >
@@ -21,7 +21,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 >
 > Às 19h30 (horário de Brasília), três especialistas do Patrimônio Brasil mostram, ao vivo, **como evitar o inventário e proteger o seu patrimônio**, sem que você perca o controle do que levou uma vida para construir.
 >
-> E, durante o encontro, a calculadora O Número é liberada: você descobre o número da sua família.
+> E hoje tem presente: **quem estiver ao vivo recebe um presente exclusivo e gratuito**, liberado só durante o encontro. Também é liberada a **calculadora do inventário**, para você ver o número da sua família.
 >
 > Faça duas coisas agora:
 >
@@ -44,7 +44,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 >
 > Começou. O segundo encontro do Seminário Patrimônio Brasil está no ar.
 >
-> A gente está mostrando agora o caminho para proteger a família com você no controle. Daqui a pouco, a calculadora O Número é liberada, e aí a conversa passa a ser sobre a sua família.
+> A gente está mostrando agora o caminho para proteger a família com você no controle. Daqui a pouco, a calculadora do inventário e o presente de quem está ao vivo são liberados. 🎁
 >
 > **[Entrar ao vivo agora]**
 >
