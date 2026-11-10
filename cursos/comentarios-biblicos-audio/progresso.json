@@ -962,7 +962,8 @@
   "ZHfdvcGn8vY",
   "JP1MxlD06H0",
   "NdAyoFDSl3U",
-  "nrzcyCP9xAM"
+  "nrzcyCP9xAM",
+  "da5vFrRtAj4"
  ],
  "historico": [
   {
@@ -11523,6 +11524,17 @@
    "palavras": 7566,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/152-the-true-and-the-false-a-sermon-on-romans-8-16.md",
+   "commit": "c2be346d"
+  },
+  {
+   "id": "da5vFrRtAj4",
+   "tag": "#LJRE153",
+   "titulo": "The Spirit and Sanctification - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:43:00",
+   "segundos": 10.7,
+   "palavras": 7659,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/153-the-spirit-and-sanctification-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11846,13 +11858,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nrzcyCP9xAM",
-  "tag": "#LJRE152",
-  "titulo": "The True and the False - A Sermon on Romans 8:16",
+  "msg_id": "da5vFrRtAj4",
+  "tag": "#LJRE153",
+  "titulo": "The Spirit and Sanctification - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.0,
-  "inicio": "2026-11-10 11:42:29",
+  "size_mb": 96.8,
+  "inicio": "2026-11-10 11:42:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
