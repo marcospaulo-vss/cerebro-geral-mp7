@@ -1164,7 +1164,8 @@
   "rbbvzvO43NU",
   "IFSnL83wJcE",
   "4S8SiX36l9I",
-  "_Dc84-4pMO4"
+  "_Dc84-4pMO4",
+  "CHNStjJCK90"
  ],
  "historico": [
   {
@@ -13947,6 +13948,17 @@
    "palavras": 7098,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/356-consider-others-a-sermon-on-romans-14-13-16.md",
+   "commit": "c89f4286"
+  },
+  {
+   "id": "CHNStjJCK90",
+   "tag": "#LJRE357",
+   "titulo": "Conscience - A Sermon on Romans 14:14-16",
+   "fim": "2026-11-10 13:05:05",
+   "segundos": 9.0,
+   "palavras": 7216,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/357-conscience-a-sermon-on-romans-14-14-16.md",
    "commit": ""
   }
  ],
@@ -14272,13 +14284,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_Dc84-4pMO4",
-  "tag": "#LJRE356",
-  "titulo": "Consider Others - A Sermon on Romans 14:13-16",
+  "msg_id": "CHNStjJCK90",
+  "tag": "#LJRE357",
+  "titulo": "Conscience - A Sermon on Romans 14:14-16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.3,
-  "inicio": "2026-11-10 13:04:37",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 13:04:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

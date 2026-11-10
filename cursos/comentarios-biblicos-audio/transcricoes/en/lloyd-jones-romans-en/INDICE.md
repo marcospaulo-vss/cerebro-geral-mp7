@@ -365,7 +365,7 @@ atualizado: 2026-11-10
 | 354 | [Jesus Christ. the Judge - A Sermon on Romans 14:10-12](354-jesus-christ-the-judge-a-sermon-on-romans-14-10-12.md) | 49:33 | 7.778 | Legenda automática do YouTube (en-orig) |
 | 355 | [Clean or Unclean? - A Sermon on Romans 14:13-15](355-clean-or-unclean-a-sermon-on-romans-14-13-15.md) | 50:59 | 7.898 | Legenda automática do YouTube (en-orig) |
 | 356 | [Consider Others - A Sermon on Romans 14:13-16](356-consider-others-a-sermon-on-romans-14-13-16.md) | 46:03 | 7.098 | Legenda automática do YouTube (en-orig) |
-| 357 | Conscience - A Sermon on Romans 14:14-16 | 47:43 | na fila | |
+| 357 | [Conscience - A Sermon on Romans 14:14-16](357-conscience-a-sermon-on-romans-14-14-16.md) | 47:43 | 7.216 | Legenda automática do YouTube (en-orig) |
 | 358 | Once Saved, Always Saved? - A Sermon on Romans 14:14-16 | 47:41 | na fila | |
 | 359 | A Sense of Balance (1) - A Sermon on Romans 14:17 | 46:15 | na fila | |
 | 360 | A Sense of Balance (2) - A Sermon on Romans 14:17 | 44:29 | na fila | |
