@@ -1400,7 +1400,8 @@
   "AAzjrS5ZbnE",
   "b7bpsHHfGbs",
   "cx7Ix7x5VAs",
-  "ewmfKCxtc-E"
+  "ewmfKCxtc-E",
+  "b1ybbht8Lco"
  ],
  "historico": [
   {
@@ -16779,6 +16780,17 @@
    "palavras": 7923,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/230-praying-in-the-spirit-a-sermon-on-ephesians-6-18.md",
+   "commit": "1c8744b2"
+  },
+  {
+   "id": "b1ybbht8Lco",
+   "tag": "#LJEE231",
+   "titulo": "Praying for All the Saints - A Sermon on Ephesians 6:18-20",
+   "fim": "2026-11-10 14:32:43",
+   "segundos": 8.1,
+   "palavras": 7005,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/231-praying-for-all-the-saints-a-sermon-on-ephesians-6-18-20.md",
    "commit": ""
   }
  ],
@@ -17108,13 +17120,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ewmfKCxtc-E",
-  "tag": "#LJEE230",
-  "titulo": "Praying in the Spirit - A Sermon on Ephesians 6:18",
+  "msg_id": "b1ybbht8Lco",
+  "tag": "#LJEE231",
+  "titulo": "Praying for All the Saints - A Sermon on Ephesians 6:18-20",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.9,
-  "inicio": "2026-11-10 14:32:16",
+  "size_mb": 89.6,
+  "inicio": "2026-11-10 14:32:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
