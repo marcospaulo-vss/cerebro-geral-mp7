@@ -858,7 +858,8 @@
   "vu-yAawJbTw",
   "JnyHG1VfLE8",
   "oj7rmovwFmM",
-  "BxwAJKvd9kQ"
+  "BxwAJKvd9kQ",
+  "8LjndxqQROI"
  ],
  "historico": [
   {
@@ -10275,6 +10276,17 @@
    "palavras": 7009,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/047-justification-explained-a-sermon-on-romans-3-20.md",
+   "commit": "780d467c"
+  },
+  {
+   "id": "8LjndxqQROI",
+   "tag": "#LJRE048",
+   "titulo": "The Turning Point: But Now - A Sermon on Romans 3:21-31",
+   "fim": "2026-11-10 10:56:29",
+   "segundos": 8.6,
+   "palavras": 6697,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/048-the-turning-point-but-now-a-sermon-on-romans-3-21-31.md",
    "commit": ""
   }
  ],
@@ -10597,13 +10609,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BxwAJKvd9kQ",
-  "tag": "#LJRE047",
-  "titulo": "Justification Explained - A Sermon on Romans 3:20",
+  "msg_id": "8LjndxqQROI",
+  "tag": "#LJRE048",
+  "titulo": "The Turning Point: But Now - A Sermon on Romans 3:21-31",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 10:55:59",
+  "size_mb": 85.3,
+  "inicio": "2026-11-10 10:56:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

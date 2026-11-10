@@ -56,7 +56,7 @@ atualizado: 2026-11-10
 | 45 | [Man Under Sin - A Sermon on Romans 3:10-12](045-man-under-sin-a-sermon-on-romans-3-10-12.md) | 50:05 | 7.064 | Legenda automática do YouTube (en-orig) |
 | 46 | [The Fear of the Lord - A Sermon on Romans 3:18-20](046-the-fear-of-the-lord-a-sermon-on-romans-3-18-20.md) | 48:09 | 6.702 | Legenda automática do YouTube (en-orig) |
 | 47 | [Justification Explained - A Sermon on Romans 3:20](047-justification-explained-a-sermon-on-romans-3-20.md) | 49:31 | 7.009 | Legenda automática do YouTube (en-orig) |
-| 48 | The Turning Point: But Now - A Sermon on Romans 3:21-31 | 46:35 | na fila | |
+| 48 | [The Turning Point: But Now - A Sermon on Romans 3:21-31](048-the-turning-point-but-now-a-sermon-on-romans-3-21-31.md) | 46:35 | 6.697 | Legenda automática do YouTube (en-orig) |
 | 49 | More than Forgiveness - A Sermon on Romans 3:21-31 | 50:31 | na fila | |
 | 50 | By Free Grace Alone - A Sermon on Romans 3:24 | 51:57 | na fila | |
 | 51 | Propitiation - A Sermon on Romans 3:25 | 52:19 | na fila | |
