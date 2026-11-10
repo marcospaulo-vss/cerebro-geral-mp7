@@ -853,7 +853,8 @@
   "nyxhs2oSUn0",
   "lBXxY6vdHuQ",
   "V6ghFuJpnGg",
-  "AJ5r0OsnLZ8"
+  "AJ5r0OsnLZ8",
+  "fj9Mz26pLzI"
  ],
  "historico": [
   {
@@ -10215,6 +10216,17 @@
    "palavras": 6750,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/042-stewards-of-the-mysteries-a-sermon-on-romans-3-1-2.md",
+   "commit": "a2fb7d05"
+  },
+  {
+   "id": "fj9Mz26pLzI",
+   "tag": "#LJRE043",
+   "titulo": "The Faith of God Without Effect? - A Sermon on Romans 3:3",
+   "fim": "2026-11-10 10:54:48",
+   "segundos": 8.8,
+   "palavras": 7357,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/043-the-faith-of-god-without-effect-a-sermon-on-romans-3-3.md",
    "commit": ""
   }
  ],
@@ -10537,13 +10549,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "AJ5r0OsnLZ8",
-  "tag": "#LJRE042",
-  "titulo": "Stewards of the Mysteries - A Sermon on Romans 3:1-2",
+  "msg_id": "fj9Mz26pLzI",
+  "tag": "#LJRE043",
+  "titulo": "The Faith of God Without Effect? - A Sermon on Romans 3:3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.8,
-  "inicio": "2026-11-10 10:54:20",
+  "size_mb": 94.0,
+  "inicio": "2026-11-10 10:54:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
