@@ -951,7 +951,8 @@
   "SVsEvfeT7C0",
   "KZmUSd-Qzis",
   "rWuZrwb-NiE",
-  "UGcvVJYAJBc"
+  "UGcvVJYAJBc",
+  "E4X4z0RPzwY"
  ],
  "historico": [
   {
@@ -11391,6 +11392,17 @@
    "palavras": 6818,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/141-the-spirit-of-bondage-a-sermon-on-romans-8-15.md",
+   "commit": "c05e604e"
+  },
+  {
+   "id": "E4X4z0RPzwY",
+   "tag": "#LJRE142",
+   "titulo": "Freedom from Fear - A Sermon on Romans 8:15",
+   "fim": "2026-11-10 11:39:11",
+   "segundos": 8.5,
+   "palavras": 8094,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/142-freedom-from-fear-a-sermon-on-romans-8-15.md",
    "commit": ""
   }
  ],
@@ -11714,13 +11726,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "UGcvVJYAJBc",
-  "tag": "#LJRE141",
-  "titulo": "The Spirit of Bondage - A Sermon on Romans 8:15",
+  "msg_id": "E4X4z0RPzwY",
+  "tag": "#LJRE142",
+  "titulo": "Freedom from Fear - A Sermon on Romans 8:15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.8,
-  "inicio": "2026-11-10 11:38:39",
+  "size_mb": 91.2,
+  "inicio": "2026-11-10 11:39:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
