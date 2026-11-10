@@ -9,7 +9,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 
 | Obra | Idioma | Canal | Prontos | Horas | Palavras |
 |---|---|---|---|---|---|
-| [Matthew Henry · Comentário de Gênesis](pt/matthew-henry-genesis/INDICE.md) | pt | Pr. Moisés Câmara | 91 / 115 | 20.8 | 109.403 |
+| [Matthew Henry · Comentário de Gênesis](pt/matthew-henry-genesis/INDICE.md) | pt | Pr. Moisés Câmara | 92 / 115 | 20.8 | 110.946 |
 | Matthew Henry · Comentário de Mateus | pt | Pr. Moisés Câmara | 0 / 109 | 48.8 | 0 |
 | [Matthew Henry · Comentário de Salmos](pt/matthew-henry-salmos/INDICE.md) | pt | Estevão Daniel | 150 / 150 | 11.0 | 78.643 |
 | [Matthew Henry · Comentário (trechos)](pt/matthew-henry-diversos/INDICE.md) | pt | Estevão Daniel | 22 / 22 | 3.7 | 24.801 |
