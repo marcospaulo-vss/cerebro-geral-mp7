@@ -10,7 +10,7 @@ atualizado: 2026-11-10
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [Commentary on the Epistle of Paul the Apostle to the Ephesians by John CALVIN · Full Audio Book](001-commentary-on-the-epistle-of-paul-the-apostle-to-the-ephesians-by-john.md) | 5:07:56 | 53.676 | Legenda automática do YouTube (en-orig) |
-| 2 | A Commentary on the Epistle to the Romans by John Calvin Part 2/3 · Full Audio Book | 7:18:47 | na fila | |
+| 2 | [A Commentary on the Epistle to the Romans by John Calvin Part 2/3 · Full Audio Book](002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full.md) | 7:18:47 | 79.765 | Legenda automática do YouTube (en-orig) |
 | 3 | A Commentary on the Epistle to the Romans by John Calvin Part 3/3 · Full Audio Book | 24:42 | na fila | |
 | 4 | A Commentary on the Epistle to the Romans by John Calvin Part 1/3 · Full Audio Book | 7:42:48 | na fila | |
 | 5 | Commentary on the Epistle of Paul the Apostle to the Galatians by John Calvin · Full Audio Book | 6:44:41 | na fila | |
