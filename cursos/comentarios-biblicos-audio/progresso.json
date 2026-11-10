@@ -1095,7 +1095,8 @@
   "gTaHEyA3f3g",
   "-o_vYir7U_I",
   "Ueev3JebBWY",
-  "ODlrfaReIG8"
+  "ODlrfaReIG8",
+  "__DU-73r6Uw"
  ],
  "historico": [
   {
@@ -13119,6 +13120,17 @@
    "palavras": 7982,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/285-god-in-control-a-sermon-on-romans-11-28-32.md",
+   "commit": "0359566d"
+  },
+  {
+   "id": "__DU-73r6Uw",
+   "tag": "#LJRE286",
+   "titulo": "The Great Doxology - A Sermon on Romans 11:33-36",
+   "fim": "2026-11-10 12:35:56",
+   "segundos": 8.3,
+   "palavras": 8558,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/286-the-great-doxology-a-sermon-on-romans-11-33-36.md",
    "commit": ""
   }
  ],
@@ -13442,13 +13454,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ODlrfaReIG8",
-  "tag": "#LJRE285",
-  "titulo": "God in Control - A Sermon on Romans 11:28-32",
+  "msg_id": "__DU-73r6Uw",
+  "tag": "#LJRE286",
+  "titulo": "The Great Doxology - A Sermon on Romans 11:33-36",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.4,
-  "inicio": "2026-11-10 12:35:25",
+  "size_mb": 108.2,
+  "inicio": "2026-11-10 12:35:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
