@@ -938,7 +938,8 @@
   "_Xh5CgSyAd0",
   "A5YzqXaLU3E",
   "rwbBKYBrCfg",
-  "LmcHBSFuCHQ"
+  "LmcHBSFuCHQ",
+  "bV5iKAOsbQE"
  ],
  "historico": [
   {
@@ -11235,6 +11236,17 @@
    "palavras": 7751,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/128-controlled-by-the-spirit-a-sermon-on-romans-8-5-8.md",
+   "commit": "4140abb5"
+  },
+  {
+   "id": "bV5iKAOsbQE",
+   "tag": "#LJRE129",
+   "titulo": "Real Christianity? - The Test - A Sermon on Romans 8:5-8",
+   "fim": "2026-11-10 11:34:43",
+   "segundos": 10.5,
+   "palavras": 6393,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/129-real-christianity-the-test-a-sermon-on-romans-8-5-8.md",
    "commit": ""
   }
  ],
@@ -11558,13 +11570,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "LmcHBSFuCHQ",
-  "tag": "#LJRE128",
-  "titulo": "Controlled by the Spirit - A Sermon on Romans 8:5-8",
+  "msg_id": "bV5iKAOsbQE",
+  "tag": "#LJRE129",
+  "titulo": "Real Christianity? - The Test - A Sermon on Romans 8:5-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.7,
-  "inicio": "2026-11-10 11:34:11",
+  "size_mb": 83.4,
+  "inicio": "2026-11-10 11:34:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
