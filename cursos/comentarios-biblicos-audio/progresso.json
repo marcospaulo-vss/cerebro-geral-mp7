@@ -782,7 +782,8 @@
   "TCox4D8cFXw",
   "ioVLllETbSQ",
   "4JUi3m17Z-k",
-  "hU3g_KTrXBY"
+  "hU3g_KTrXBY",
+  "tjHypqyf6e0"
  ],
  "historico": [
   {
@@ -9363,6 +9364,17 @@
    "palavras": 4564,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/021-por-quem-cristo-morreu-terceira-parte-john-owen.md",
+   "commit": "0e6ceef3"
+  },
+  {
+   "id": "tjHypqyf6e0",
+   "tag": "#JOPT022",
+   "titulo": "A Glória de Cristo (Capítulo 12) - John Owen",
+   "fim": "2026-11-10 10:25:23",
+   "segundos": 8.6,
+   "palavras": 2074,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/022-a-gloria-de-cristo-capitulo-12-john-owen.md",
    "commit": ""
   }
  ],
@@ -9685,13 +9697,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hU3g_KTrXBY",
-  "tag": "#JOPT021",
-  "titulo": "Por quem Cristo Morreu? Terceira Parte) - John Owen",
+  "msg_id": "tjHypqyf6e0",
+  "tag": "#JOPT022",
+  "titulo": "A Glória de Cristo (Capítulo 12) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 53.8,
-  "inicio": "2026-11-10 10:24:55",
+  "size_mb": 25.5,
+  "inicio": "2026-11-10 10:25:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
