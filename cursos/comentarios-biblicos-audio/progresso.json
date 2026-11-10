@@ -1133,7 +1133,8 @@
   "PXXn_GHWlcU",
   "KWzOR0J522U",
   "5j01jU6alVM",
-  "SkDfKFmAfcE"
+  "SkDfKFmAfcE",
+  "xBr2bAmB9pE"
  ],
  "historico": [
   {
@@ -13575,6 +13576,17 @@
    "palavras": 7172,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/324-relationships-a-sermon-on-romans-13-1-7.md",
+   "commit": "fb1e78db"
+  },
+  {
+   "id": "xBr2bAmB9pE",
+   "tag": "#LJRE325",
+   "titulo": "Subject to Government - A Sermon on Romans 13:1-7",
+   "fim": "2026-11-10 12:54:09",
+   "segundos": 8.1,
+   "palavras": 8010,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/325-subject-to-government-a-sermon-on-romans-13-1-7.md",
    "commit": ""
   }
  ],
@@ -13899,13 +13911,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "SkDfKFmAfcE",
-  "tag": "#LJRE324",
-  "titulo": "Relationships - A Sermon on Romans 13:1-7",
+  "msg_id": "xBr2bAmB9pE",
+  "tag": "#LJRE325",
+  "titulo": "Subject to Government - A Sermon on Romans 13:1-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.7,
-  "inicio": "2026-11-10 12:53:41",
+  "size_mb": 95.7,
+  "inicio": "2026-11-10 12:54:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

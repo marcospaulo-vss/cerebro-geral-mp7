@@ -333,7 +333,7 @@ atualizado: 2026-11-10
 | 322 | [God's Wrath. Not Man's - A Sermon on Romans 12:19-20](322-god-s-wrath-not-man-s-a-sermon-on-romans-12-19-20.md) | 53:55 | 8.208 | Legenda automática do YouTube (en-orig) |
 | 323 | [Overcoming Evil - A Sermon on Romans 12:20-21](323-overcoming-evil-a-sermon-on-romans-12-20-21.md) | 54:51 | 8.423 | Legenda automática do YouTube (en-orig) |
 | 324 | [Relationships - A Sermon on Romans 13:1-7](324-relationships-a-sermon-on-romans-13-1-7.md) | 46:47 | 7.172 | Legenda automática do YouTube (en-orig) |
-| 325 | Subject to Government - A Sermon on Romans 13:1-7 | 52:15 | na fila | |
+| 325 | [Subject to Government - A Sermon on Romans 13:1-7](325-subject-to-government-a-sermon-on-romans-13-1-7.md) | 52:15 | 8.010 | Legenda automática do YouTube (en-orig) |
 | 326 | Christian and The State (1) - A Sermon on Romans 13:1-7 | 48:21 | na fila | |
 | 327 | Christian and The State (2) - A Sermon on Romans 13:1-7 | 48:45 | na fila | |
 | 328 | Christian and The State (3) - The Christian & War - A Sermon on Romans 13:1-7 | 48:25 | na fila | |
