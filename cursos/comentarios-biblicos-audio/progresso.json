@@ -1001,7 +1001,8 @@
   "saUCsO6QlJQ",
   "x0eOfP7q74Q",
   "MgddHfMIWA0",
-  "BsLZmDEt0IQ"
+  "BsLZmDEt0IQ",
+  "GaVFxirriE8"
  ],
  "historico": [
   {
@@ -11991,6 +11992,17 @@
    "palavras": 7354,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/191-christ-our-security-a-sermon-on-romans-8-34.md",
+   "commit": "f1f226cf"
+  },
+  {
+   "id": "GaVFxirriE8",
+   "tag": "#LJRE192",
+   "titulo": "Christ's Work Complete - A Sermon on Romans 8:35",
+   "fim": "2026-11-10 11:56:37",
+   "segundos": 11.1,
+   "palavras": 8002,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/192-christ-s-work-complete-a-sermon-on-romans-8-35.md",
    "commit": ""
   }
  ],
@@ -12314,13 +12326,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BsLZmDEt0IQ",
-  "tag": "#LJRE191",
-  "titulo": "Christ, Our Security - A Sermon on Romans 8:34",
+  "msg_id": "GaVFxirriE8",
+  "tag": "#LJRE192",
+  "titulo": "Christ's Work Complete - A Sermon on Romans 8:35",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.8,
-  "inicio": "2026-11-10 11:56:02",
+  "size_mb": 100.3,
+  "inicio": "2026-11-10 11:56:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
