@@ -22,7 +22,7 @@ atualizado: 2026-11-10
 | 11 | [Saviour of the World - A Sermon on Romans 1:3-5](011-saviour-of-the-world-a-sermon-on-romans-1-3-5.md) | 28:41 | 4.064 | Legenda automática do YouTube (en-orig) |
 | 12 | [The Called of Jesus Christ - A Sermon on Romans 1:6-7](012-the-called-of-jesus-christ-a-sermon-on-romans-1-6-7.md) | 44:25 | 6.249 | Legenda automática do YouTube (en-orig) |
 | 13 | [Grace and Truth ... by Jesus Christ - A Sermon on Romans 1:6-7](013-grace-and-truth-by-jesus-christ-a-sermon-on-romans-1-6-7.md) | 45:59 | 6.416 | Legenda automática do YouTube (en-orig) |
-| 14 | My God, Through Jesus Christ - A Sermon on Romans 1:7-15 | 40:55 | na fila | |
+| 14 | [My God. Through Jesus Christ - A Sermon on Romans 1:7-15](014-my-god-through-jesus-christ-a-sermon-on-romans-1-7-15.md) | 40:55 | 6.083 | Legenda automática do YouTube (en-orig) |
 | 15 | Submitted to the Will of God - A Sermon on Romans 1:7-15 | 45:01 | na fila | |
 | 16 | Called to Preach - A Sermon on Romans 1:7-15 | 42:53 | na fila | |
 | 17 | Serving God - A Sermon on Romans 1:7-15 | 46:47 | na fila | |

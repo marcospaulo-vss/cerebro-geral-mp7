@@ -824,7 +824,8 @@
   "AxBW45kgom4",
   "DRzMsz-vIac",
   "REgoSe52kDk",
-  "JpiPxB9ceJQ"
+  "JpiPxB9ceJQ",
+  "8vDi9oTqTgQ"
  ],
  "historico": [
   {
@@ -9867,6 +9868,17 @@
    "palavras": 6416,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/013-grace-and-truth-by-jesus-christ-a-sermon-on-romans-1-6-7.md",
+   "commit": "414b7979"
+  },
+  {
+   "id": "8vDi9oTqTgQ",
+   "tag": "#LJRE014",
+   "titulo": "My God, Through Jesus Christ - A Sermon on Romans 1:7-15",
+   "fim": "2026-11-10 10:39:34",
+   "segundos": 10.6,
+   "palavras": 6083,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/014-my-god-through-jesus-christ-a-sermon-on-romans-1-7-15.md",
    "commit": ""
   }
  ],
@@ -10189,13 +10201,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JpiPxB9ceJQ",
-  "tag": "#LJRE013",
-  "titulo": "Grace and Truth ... by Jesus Christ - A Sermon on Romans 1:6-7",
+  "msg_id": "8vDi9oTqTgQ",
+  "tag": "#LJRE014",
+  "titulo": "My God, Through Jesus Christ - A Sermon on Romans 1:7-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.2,
-  "inicio": "2026-11-10 10:39:03",
+  "size_mb": 74.9,
+  "inicio": "2026-11-10 10:39:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
