@@ -879,7 +879,8 @@
   "-fSriINcYck",
   "P0e2YowUhQo",
   "Lt5OqNWJEwM",
-  "nl5SrwD6ZlA"
+  "nl5SrwD6ZlA",
+  "TKbjQSfLF-Q"
  ],
  "historico": [
   {
@@ -10527,6 +10528,17 @@
    "palavras": 6166,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/068-standing-in-grace-a-sermon-on-romans-5-1-2.md",
+   "commit": "9707008a"
+  },
+  {
+   "id": "TKbjQSfLF-Q",
+   "tag": "#LJRE069",
+   "titulo": "Glory Begun Below - A Sermon on Romans 5:1-2",
+   "fim": "2026-11-10 11:03:32",
+   "segundos": 9.3,
+   "palavras": 7081,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/069-glory-begun-below-a-sermon-on-romans-5-1-2.md",
    "commit": ""
   }
  ],
@@ -10849,13 +10861,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nl5SrwD6ZlA",
-  "tag": "#LJRE068",
-  "titulo": "Standing in Grace - A Sermon on Romans 5:1-2",
+  "msg_id": "TKbjQSfLF-Q",
+  "tag": "#LJRE069",
+  "titulo": "Glory Begun Below - A Sermon on Romans 5:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.3,
-  "inicio": "2026-11-10 11:03:01",
+  "size_mb": 90.7,
+  "inicio": "2026-11-10 11:03:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
