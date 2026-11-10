@@ -1381,7 +1381,8 @@
   "SRXeQR_Sz4A",
   "QBlM7PlGmG4",
   "t_k2Epa8GPo",
-  "kSxHN-QHMsk"
+  "kSxHN-QHMsk",
+  "RiS4uCvB7Do"
  ],
  "historico": [
   {
@@ -16551,6 +16552,17 @@
    "palavras": 6931,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/211-the-only-authority-a-sermon-on-ephesians-6-14.md",
+   "commit": "7e97d6e0"
+  },
+  {
+   "id": "RiS4uCvB7Do",
+   "tag": "#LJEE212",
+   "titulo": "The Scripture of Truth - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:26:22",
+   "segundos": 9.1,
+   "palavras": 7590,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/212-the-scripture-of-truth-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16880,13 +16892,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "kSxHN-QHMsk",
-  "tag": "#LJEE211",
-  "titulo": "The Only Authority - A Sermon on Ephesians 6:14",
+  "msg_id": "RiS4uCvB7Do",
+  "tag": "#LJEE212",
+  "titulo": "The Scripture of Truth - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.8,
-  "inicio": "2026-11-10 14:25:54",
+  "size_mb": 86.6,
+  "inicio": "2026-11-10 14:26:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
