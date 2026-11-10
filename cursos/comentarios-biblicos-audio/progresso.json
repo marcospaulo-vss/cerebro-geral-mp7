@@ -1087,7 +1087,8 @@
   "maYWFxwayB0",
   "J78Z9cdQJNU",
   "qs49T_uAraM",
-  "w9htDntpesk"
+  "w9htDntpesk",
+  "7fWVwnY5TDg"
  ],
  "historico": [
   {
@@ -13023,6 +13024,17 @@
    "palavras": 6808,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/277-regrafting-of-the-jews-a-sermon-on-romans-11-23-24.md",
+   "commit": "b0352a99"
+  },
+  {
+   "id": "7fWVwnY5TDg",
+   "tag": "#LJRE278",
+   "titulo": "The Mystery Revealed - A Sermon on Romans 11:23-24",
+   "fim": "2026-11-10 12:33:12",
+   "segundos": 9.8,
+   "palavras": 6822,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/278-the-mystery-revealed-a-sermon-on-romans-11-23-24.md",
    "commit": ""
   }
  ],
@@ -13346,13 +13358,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "w9htDntpesk",
-  "tag": "#LJRE277",
-  "titulo": "Regrafting of the Jews - A Sermon on Romans 11:23-24",
+  "msg_id": "7fWVwnY5TDg",
+  "tag": "#LJRE278",
+  "titulo": "The Mystery Revealed - A Sermon on Romans 11:23-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
   "size_mb": 84.4,
-  "inicio": "2026-11-10 12:32:42",
+  "inicio": "2026-11-10 12:33:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

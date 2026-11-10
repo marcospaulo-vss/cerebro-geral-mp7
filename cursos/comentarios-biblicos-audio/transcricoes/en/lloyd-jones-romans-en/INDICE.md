@@ -286,7 +286,7 @@ atualizado: 2026-11-10
 | 275 | [Final Perseverance - A Sermon on Romans 11:16-22](275-final-perseverance-a-sermon-on-romans-11-16-22.md) | 51:39 | 7.768 | Legenda automática do YouTube (en-orig) |
 | 276 | [Vital Principles - A Sermon on Romans 11:18-22](276-vital-principles-a-sermon-on-romans-11-18-22.md) | 53:15 | 8.376 | Legenda automática do YouTube (en-orig) |
 | 277 | [Regrafting of the Jews - A Sermon on Romans 11:23-24](277-regrafting-of-the-jews-a-sermon-on-romans-11-23-24.md) | 46:05 | 6.808 | Legenda automática do YouTube (en-orig) |
-| 278 | The Mystery Revealed - A Sermon on Romans 11:23-24 | 46:07 | na fila | |
+| 278 | [The Mystery Revealed - A Sermon on Romans 11:23-24](278-the-mystery-revealed-a-sermon-on-romans-11-23-24.md) | 46:07 | 6.822 | Legenda automática do YouTube (en-orig) |
 | 279 | Collecting the Evidence (1) - A Sermon on Romans 11:25-27 | 46:09 | na fila | |
 | 280 | Collecting the Evidence (2) - A Sermon on Romans 11:25-32 | 46:09 | na fila | |
 | 281 | All Israel Shall be Saved - A Sermon on Romans 11:25-32 | 45:07 | na fila | |
