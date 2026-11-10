@@ -761,7 +761,8 @@
   "iRlPXMa6BA4",
   "C8Kxku_efik",
   "ggfPq_Hc7uM",
-  "mSdSYf6q4_M"
+  "mSdSYf6q4_M",
+  "Z-iZV5SuwAw"
  ],
  "historico": [
   {
@@ -9111,6 +9112,17 @@
    "palavras": 4328,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/007-salmo-21-comentario-de-joao-calvino.md",
+   "commit": "d2e23646"
+  },
+  {
+   "id": "Z-iZV5SuwAw",
+   "tag": "#JOPT001",
+   "titulo": "A Glória de Cristo (Prefácio) - John Owen",
+   "fim": "2026-11-10 10:18:15",
+   "segundos": 10.1,
+   "palavras": 1845,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/001-a-gloria-de-cristo-prefacio-john-owen.md",
    "commit": ""
   }
  ],
@@ -9433,13 +9445,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mSdSYf6q4_M",
-  "tag": "#CVSL007",
-  "titulo": "Salmo 21 Comentário de João Calvino",
-  "modulo": "Calvino · Comentário de Salmos (trechos)",
-  "submodulo": "Claudio Lima",
-  "size_mb": 78.2,
-  "inicio": "2026-11-10 10:17:45",
+  "msg_id": "Z-iZV5SuwAw",
+  "tag": "#JOPT001",
+  "titulo": "A Glória de Cristo (Prefácio) - John Owen",
+  "modulo": "John Owen · Leituras (A Glória de Cristo)",
+  "submodulo": "Pr. Moisés Câmara",
+  "size_mb": 23.7,
+  "inicio": "2026-11-10 10:18:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
