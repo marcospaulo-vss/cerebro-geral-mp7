@@ -874,7 +874,8 @@
   "SwxeYwvBIMY",
   "6Yi_a6sdPVs",
   "iu3LztiH1Cs",
-  "TsI87Vw5pqE"
+  "TsI87Vw5pqE",
+  "tAW8HkDbRD8"
  ],
  "historico": [
   {
@@ -10467,6 +10468,17 @@
    "palavras": 7137,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/063-raised-for-our-justification-a-sermon-on-romans-4-22-25.md",
+   "commit": "6693b4c8"
+  },
+  {
+   "id": "tAW8HkDbRD8",
+   "tag": "#LJRE064",
+   "titulo": "Delivered for Our Offences – A Sermon on Romans 4:23-25",
+   "fim": "2026-11-10 11:01:46",
+   "segundos": 8.6,
+   "palavras": 8104,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/064-delivered-for-our-offences-a-sermon-on-romans-4-23-25.md",
    "commit": ""
   }
  ],
@@ -10789,13 +10801,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TsI87Vw5pqE",
-  "tag": "#LJRE063",
-  "titulo": "Raised for Our Justification - A Sermon on Romans 4:22-25",
+  "msg_id": "tAW8HkDbRD8",
+  "tag": "#LJRE064",
+  "titulo": "Delivered for Our Offences – A Sermon on Romans 4:23-25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.5,
-  "inicio": "2026-11-10 11:01:19",
+  "size_mb": 98.5,
+  "inicio": "2026-11-10 11:01:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
