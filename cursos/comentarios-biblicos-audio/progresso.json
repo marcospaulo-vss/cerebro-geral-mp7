@@ -1054,7 +1054,8 @@
   "habygQQe3H8",
   "Usr8HgHUaDs",
   "ZM1y8IwGJs4",
-  "Nlf_QVfh_Y4"
+  "Nlf_QVfh_Y4",
+  "DyBcqCucWDI"
  ],
  "historico": [
   {
@@ -12627,6 +12628,17 @@
    "palavras": 8931,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/244-jew-and-gentile-no-difference-a-sermon-on-romans-10-11-13.md",
+   "commit": "5781fff0"
+  },
+  {
+   "id": "DyBcqCucWDI",
+   "tag": "#LJRE245",
+   "titulo": "Preaching and Salvation - A Sermon on Romans 10:14-17",
+   "fim": "2026-11-10 12:21:41",
+   "segundos": 11.3,
+   "palavras": 7179,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/245-preaching-and-salvation-a-sermon-on-romans-10-14-17.md",
    "commit": ""
   }
  ],
@@ -12950,13 +12962,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Nlf_QVfh_Y4",
-  "tag": "#LJRE244",
-  "titulo": "Jew and Gentile, No Difference - A Sermon on Romans 10:11-13",
+  "msg_id": "DyBcqCucWDI",
+  "tag": "#LJRE245",
+  "titulo": "Preaching and Salvation - A Sermon on Romans 10:14-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.5,
-  "inicio": "2026-11-10 12:21:09",
+  "size_mb": 85.9,
+  "inicio": "2026-11-10 12:21:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
