@@ -61,7 +61,7 @@ atualizado: 2026-11-10
 | 50 | [By Free Grace Alone - A Sermon on Romans 3:24](050-by-free-grace-alone-a-sermon-on-romans-3-24.md) | 51:57 | 6.861 | Legenda automática do YouTube (en-orig) |
 | 51 | [Propitiation - A Sermon on Romans 3:25](051-propitiation-a-sermon-on-romans-3-25.md) | 52:19 | 7.428 | Legenda automática do YouTube (en-orig) |
 | 52 | [The Blood of Jesus Christ - A Sermon on Romans 3:25](052-the-blood-of-jesus-christ-a-sermon-on-romans-3-25.md) | 48:11 | 6.608 | Legenda automática do YouTube (en-orig) |
-| 53 | The Vindication of God - A Sermon on Romans 3:25-26 | 46:53 | na fila | |
+| 53 | [The Vindication of God - A Sermon on Romans 3:25-26](053-the-vindication-of-god-a-sermon-on-romans-3-25-26.md) | 46:53 | 6.521 | Legenda automática do YouTube (en-orig) |
 | 54 | Boasting Excluded - A Sermon on Romans 3:27-31 | 53:05 | na fila | |
 | 55 | Distinctions Abolished - A Sermon on Romans 3:29-31 | 44:01 | na fila | |
 | 56 | The Law Established - A Sermon on Romans 3:31 | 49:09 | na fila | |
