@@ -1367,7 +1367,8 @@
   "J5U_xgztfu4",
   "WsNxVR6-V5I",
   "jS8k53I3Jmg",
-  "PbrH3FMrPc0"
+  "PbrH3FMrPc0",
+  "whoKX_C1Bhc"
  ],
  "historico": [
   {
@@ -16383,6 +16384,17 @@
    "palavras": 7179,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/197-worldliness-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "85a32a66"
+  },
+  {
+   "id": "whoKX_C1Bhc",
+   "tag": "#LJEE198",
+   "titulo": "The Call to Battle - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:16:30",
+   "segundos": 9.2,
+   "palavras": 7238,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/198-the-call-to-battle-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16712,13 +16724,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "PbrH3FMrPc0",
-  "tag": "#LJEE197",
-  "titulo": "Worldliness - A Sermon on Ephesians 6:10-13",
+  "msg_id": "whoKX_C1Bhc",
+  "tag": "#LJEE198",
+  "titulo": "The Call to Battle - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.6,
-  "inicio": "2026-11-10 14:16:01",
+  "size_mb": 84.5,
+  "inicio": "2026-11-10 14:16:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
