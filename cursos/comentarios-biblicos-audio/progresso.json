@@ -1048,7 +1048,8 @@
   "Gxqq5XlOhys",
   "KAX8x-RoZXg",
   "nSeI44ylU0E",
-  "N1qfu1J9e3Y"
+  "N1qfu1J9e3Y",
+  "DEJ4j0Q3-QM"
  ],
  "historico": [
   {
@@ -12555,6 +12556,17 @@
    "palavras": 6934,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/238-assurance-of-salvation-a-sermon-on-romans-10-9-10.md",
+   "commit": "5a602587"
+  },
+  {
+   "id": "DEJ4j0Q3-QM",
+   "tag": "#LJRE239",
+   "titulo": "A Right Confession - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:19:36",
+   "segundos": 11.2,
+   "palavras": 6869,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/239-a-right-confession-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12878,13 +12890,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "N1qfu1J9e3Y",
-  "tag": "#LJRE238",
-  "titulo": "Assurance of Salvation - A Sermon on Romans 10:9-10",
+  "msg_id": "DEJ4j0Q3-QM",
+  "tag": "#LJRE239",
+  "titulo": "A Right Confession - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.1,
-  "inicio": "2026-11-10 12:19:03",
+  "size_mb": 83.5,
+  "inicio": "2026-11-10 12:19:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

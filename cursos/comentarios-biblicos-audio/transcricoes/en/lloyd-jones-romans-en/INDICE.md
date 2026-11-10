@@ -247,7 +247,7 @@ atualizado: 2026-11-10
 | 236 | [A Change of Heart - A Sermon on Romans 10:9-10](236-a-change-of-heart-a-sermon-on-romans-10-9-10.md) | 48:23 | 7.327 | Legenda automática do YouTube (en-orig) |
 | 237 | [Saving Faith - A Sermon on Romans 10:9-10](237-saving-faith-a-sermon-on-romans-10-9-10.md) | 48:35 | 7.268 | Legenda automática do YouTube (en-orig) |
 | 238 | [Assurance of Salvation - A Sermon on Romans 10:9-10](238-assurance-of-salvation-a-sermon-on-romans-10-9-10.md) | 48:41 | 6.934 | Legenda automática do YouTube (en-orig) |
-| 239 | A Right Confession - A Sermon on Romans 10:9-10 | 45:35 | na fila | |
+| 239 | [A Right Confession - A Sermon on Romans 10:9-10](239-a-right-confession-a-sermon-on-romans-10-9-10.md) | 45:35 | 6.869 | Legenda automática do YouTube (en-orig) |
 | 240 | Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10 | 48:25 | na fila | |
 | 241 | This Great Salvation - A Sermon on Romans 10:11-13 | 42:15 | na fila | |
 | 242 | God of Jew and Gentile - A Sermon on Romans 10:11-13 | 48:29 | na fila | |
