@@ -1069,7 +1069,8 @@
   "aQR1XBCpOSY",
   "T36LFDmes_U",
   "ashQZc9kzL8",
-  "uq0jeWJZqag"
+  "uq0jeWJZqag",
+  "yzx7n_oPUB8"
  ],
  "historico": [
   {
@@ -12807,6 +12808,17 @@
    "palavras": 6885,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/259-introduction-a-sermon-on-romans-11-1-36.md",
+   "commit": "66be901f"
+  },
+  {
+   "id": "yzx7n_oPUB8",
+   "tag": "#LJRE260",
+   "titulo": "Did God Reject His People? - A Sermon on Romans 11:1-4",
+   "fim": "2026-11-10 12:26:56",
+   "segundos": 9.1,
+   "palavras": 7598,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/260-did-god-reject-his-people-a-sermon-on-romans-11-1-4.md",
    "commit": ""
   }
  ],
@@ -13130,13 +13142,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "uq0jeWJZqag",
-  "tag": "#LJRE259",
-  "titulo": "Introduction - A Sermon on Romans 11:1-36",
+  "msg_id": "yzx7n_oPUB8",
+  "tag": "#LJRE260",
+  "titulo": "Did God Reject His People? - A Sermon on Romans 11:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.3,
-  "inicio": "2026-11-10 12:26:26",
+  "size_mb": 92.7,
+  "inicio": "2026-11-10 12:26:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

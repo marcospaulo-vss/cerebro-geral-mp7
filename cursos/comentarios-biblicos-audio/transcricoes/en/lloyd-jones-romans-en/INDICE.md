@@ -268,7 +268,7 @@ atualizado: 2026-11-10
 | 257 | [Learning the Lessons - A Sermon on Romans 10:18-21](257-learning-the-lessons-a-sermon-on-romans-10-18-21.md) | 50:49 | 7.643 | Legenda automática do YouTube (en-orig) |
 | 258 | [The Gospel of Peace – A Sermon on Romans 10:15](258-the-gospel-of-peace-a-sermon-on-romans-10-15.md) | 1:00:31 | 9.479 | Legenda automática do YouTube (en-orig) |
 | 259 | [Introduction - A Sermon on Romans 11:1-36](259-introduction-a-sermon-on-romans-11-1-36.md) | 45:29 | 6.885 | Legenda automática do YouTube (en-orig) |
-| 260 | Did God Reject His People? - A Sermon on Romans 11:1-4 | 50:39 | na fila | |
+| 260 | [Did God Reject His People? - A Sermon on Romans 11:1-4](260-did-god-reject-his-people-a-sermon-on-romans-11-1-4.md) | 50:39 | 7.598 | Legenda automática do YouTube (en-orig) |
 | 261 | According to Grace - A Sermon on Romans 11:1-6 | 52:31 | na fila | |
 | 262 | Blessings Become a Curse - A Sermon on Romans 11:7-10 | 50:11 | na fila | |
 | 263 | Judicial Blindness - A Sermon on Romans 11:7-10 | 47:49 | na fila | |
