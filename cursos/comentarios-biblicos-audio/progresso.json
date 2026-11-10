@@ -1375,7 +1375,8 @@
   "YWCoZKmuk-8",
   "Gc8eq2ik76U",
   "akjWTKQFZW8",
-  "mEVwIdIhi8E"
+  "mEVwIdIhi8E",
+  "3lrQ1SAK57c"
  ],
  "historico": [
   {
@@ -16479,6 +16480,17 @@
    "palavras": 7931,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/205-the-promises-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "ad0fb618"
+  },
+  {
+   "id": "3lrQ1SAK57c",
+   "tag": "#LJEE206",
+   "titulo": "Trust in God and ... - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:24:22",
+   "segundos": 9.6,
+   "palavras": 7514,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/206-trust-in-god-and-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16808,13 +16820,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mEVwIdIhi8E",
-  "tag": "#LJEE205",
-  "titulo": "The Promises - A Sermon on Ephesians 6:10-13",
+  "msg_id": "3lrQ1SAK57c",
+  "tag": "#LJEE206",
+  "titulo": "Trust in God and ... - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.4,
-  "inicio": "2026-11-10 14:23:52",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 14:24:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
