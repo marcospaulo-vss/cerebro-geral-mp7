@@ -99,7 +99,7 @@ atualizado: 2026-11-10
 | 88 | [New Life - A Sermon on Romans 6:3-4](088-new-life-a-sermon-on-romans-6-3-4.md) | 50:37 | 7.100 | Legenda automática do YouTube (en-orig) |
 | 89 | [The Old Man Was Crucified - A Sermon on Romans 6:5-6](089-the-old-man-was-crucified-a-sermon-on-romans-6-5-6.md) | 48:05 | 7.065 | Legenda automática do YouTube (en-orig) |
 | 90 | [Freed from Sin - A Sermon on Romans 6:6-7](090-freed-from-sin-a-sermon-on-romans-6-6-7.md) | 53:09 | 7.595 | Legenda automática do YouTube (en-orig) |
-| 91 | Freed from the Tyranny of Sin - A Sermon on Romans 6:7 | 55:53 | na fila | |
+| 91 | [Freed from the Tyranny of Sin - A Sermon on Romans 6:7](091-freed-from-the-tyranny-of-sin-a-sermon-on-romans-6-7.md) | 55:53 | 8.099 | Legenda automática do YouTube (en-orig) |
 | 92 | Christ's Death Unto Sin - A Sermon on Romans 6:8-10 | 51:25 | na fila | |
 | 93 | No More in Realm of Sin and Death - A Sermon on Romans 6:10-11 | 53:53 | na fila | |
 | 94 | Free in Christ Jesus - A Sermon on Romans 6:11 | 44:47 | na fila | |

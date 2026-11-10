@@ -901,7 +901,8 @@
   "k0pW4PdMM8E",
   "x5k4evGLya8",
   "offVNElXDwE",
-  "5mba5DayFbA"
+  "5mba5DayFbA",
+  "auSe03DTL54"
  ],
  "historico": [
   {
@@ -10791,6 +10792,17 @@
    "palavras": 7595,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/090-freed-from-sin-a-sermon-on-romans-6-6-7.md",
+   "commit": "7848b0d2"
+  },
+  {
+   "id": "auSe03DTL54",
+   "tag": "#LJRE091",
+   "titulo": "Freed from the Tyranny of Sin - A Sermon on Romans 6:7",
+   "fim": "2026-11-10 11:16:10",
+   "segundos": 9.0,
+   "palavras": 8099,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/091-freed-from-the-tyranny-of-sin-a-sermon-on-romans-6-7.md",
    "commit": ""
   }
  ],
@@ -11113,13 +11125,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "5mba5DayFbA",
-  "tag": "#LJRE090",
-  "titulo": "Freed from Sin - A Sermon on Romans 6:6-7",
+  "msg_id": "auSe03DTL54",
+  "tag": "#LJRE091",
+  "titulo": "Freed from the Tyranny of Sin - A Sermon on Romans 6:7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.3,
-  "inicio": "2026-11-10 11:15:42",
+  "size_mb": 102.3,
+  "inicio": "2026-11-10 11:16:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
