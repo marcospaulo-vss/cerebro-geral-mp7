@@ -1230,7 +1230,8 @@
   "bCcuAtBGXwA",
   "6JyKG38OSJM",
   "pC_CNRtNleQ",
-  "4ZUb3M_uf_A"
+  "4ZUb3M_uf_A",
+  "lv4X_Y4BJ7Q"
  ],
  "historico": [
   {
@@ -14739,6 +14740,17 @@
    "palavras": 6386,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/059-lord-teach-us-to-pray-ephesians-2-18.md",
+   "commit": "2e2eb787"
+  },
+  {
+   "id": "lv4X_Y4BJ7Q",
+   "tag": "#LJEE060",
+   "titulo": "Praying in the Spirit - Ephesians 2:18",
+   "fim": "2026-11-10 13:28:47",
+   "segundos": 8.2,
+   "palavras": 6281,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/060-praying-in-the-spirit-ephesians-2-18.md",
    "commit": ""
   }
  ],
@@ -15067,13 +15079,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4ZUb3M_uf_A",
-  "tag": "#LJEE059",
-  "titulo": "Lord, Teach Us to Pray - Ephesians 2:18",
+  "msg_id": "lv4X_Y4BJ7Q",
+  "tag": "#LJEE060",
+  "titulo": "Praying in the Spirit - Ephesians 2:18",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.3,
-  "inicio": "2026-11-10 13:28:18",
+  "size_mb": 84.3,
+  "inicio": "2026-11-10 13:28:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
