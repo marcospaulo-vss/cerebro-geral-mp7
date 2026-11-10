@@ -1203,7 +1203,8 @@
   "Fha7JGhJb4U",
   "FdxPV9tIwZI",
   "dKvc6r_-yKo",
-  "Zr_GxJ8-SdA"
+  "Zr_GxJ8-SdA",
+  "LK9ykyvrnMM"
  ],
  "historico": [
   {
@@ -14415,6 +14416,17 @@
    "palavras": 6278,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/031-the-greatness-of-his-power-ephesians-1-19-20.md",
+   "commit": "d2e7d015"
+  },
+  {
+   "id": "LK9ykyvrnMM",
+   "tag": "#LJEE032",
+   "titulo": "Power to us-ward Who Believe - Ephesians 1:19-23",
+   "fim": "2026-11-10 13:19:09",
+   "segundos": 10.3,
+   "palavras": 6250,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/032-power-to-us-ward-who-believe-ephesians-1-19-23.md",
    "commit": ""
   }
  ],
@@ -14742,13 +14754,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Zr_GxJ8-SdA",
-  "tag": "#LJEE031",
-  "titulo": "The Greatness of His Power - Ephesians 1:19-20",
+  "msg_id": "LK9ykyvrnMM",
+  "tag": "#LJEE032",
+  "titulo": "Power to us-ward Who Believe - Ephesians 1:19-23",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.1,
-  "inicio": "2026-11-10 13:18:36",
+  "size_mb": 80.7,
+  "inicio": "2026-11-10 13:18:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
