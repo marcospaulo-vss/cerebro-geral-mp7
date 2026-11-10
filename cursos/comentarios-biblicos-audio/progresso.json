@@ -795,7 +795,8 @@
   "x9OPjrUyhbQ",
   "A3yf2si4pPs",
   "MdReSLSYiDw",
-  "oSaZnZ-Co3M"
+  "oSaZnZ-Co3M",
+  "jPm7tZ5fRAQ"
  ],
  "historico": [
   {
@@ -9519,6 +9520,17 @@
    "palavras": 1049,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/012-biblia-em-audio-thompson-mateus-capitulo-12.md",
+   "commit": "f4be48bc"
+  },
+  {
+   "id": "jPm7tZ5fRAQ",
+   "tag": "#BTMT013",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 13",
+   "fim": "2026-11-10 10:29:48",
+   "segundos": 8.4,
+   "palavras": 1217,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/013-biblia-em-audio-thompson-mateus-capitulo-13.md",
    "commit": ""
   }
  ],
@@ -9841,13 +9853,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "oSaZnZ-Co3M",
-  "tag": "#BTMT012",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 12",
+  "msg_id": "jPm7tZ5fRAQ",
+  "tag": "#BTMT013",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 13",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 17.7,
-  "inicio": "2026-11-10 10:29:21",
+  "size_mb": 20.6,
+  "inicio": "2026-11-10 10:29:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
