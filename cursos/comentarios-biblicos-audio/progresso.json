@@ -1202,7 +1202,8 @@
   "Q3uxwL971_c",
   "Fha7JGhJb4U",
   "FdxPV9tIwZI",
-  "dKvc6r_-yKo"
+  "dKvc6r_-yKo",
+  "Zr_GxJ8-SdA"
  ],
  "historico": [
   {
@@ -14403,6 +14404,17 @@
    "palavras": 6901,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/030-riches-of-his-inheritance-ephesians-1-18.md",
+   "commit": "a02d0eed"
+  },
+  {
+   "id": "Zr_GxJ8-SdA",
+   "tag": "#LJEE031",
+   "titulo": "The Greatness of His Power - Ephesians 1:19-20",
+   "fim": "2026-11-10 13:18:47",
+   "segundos": 10.5,
+   "palavras": 6278,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/031-the-greatness-of-his-power-ephesians-1-19-20.md",
    "commit": ""
   }
  ],
@@ -14730,13 +14742,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dKvc6r_-yKo",
-  "tag": "#LJEE030",
-  "titulo": "Riches of His Inheritance - Ephesians 1:18",
+  "msg_id": "Zr_GxJ8-SdA",
+  "tag": "#LJEE031",
+  "titulo": "The Greatness of His Power - Ephesians 1:19-20",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.7,
-  "inicio": "2026-11-10 13:18:14",
+  "size_mb": 82.1,
+  "inicio": "2026-11-10 13:18:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

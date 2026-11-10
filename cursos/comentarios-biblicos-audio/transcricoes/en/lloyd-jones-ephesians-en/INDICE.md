@@ -39,7 +39,7 @@ atualizado: 2026-11-10
 | 28 | [The Christian's Knowledge of God - Ephesians 1:17](028-the-christian-s-knowledge-of-god-ephesians-1-17.md) | 45:57 | 6.543 | Legenda automática do YouTube (en-orig) |
 | 29 | [The Hope of His Calling - Ephesians 1:18](029-the-hope-of-his-calling-ephesians-1-18.md) | 49:45 | 7.061 | Legenda automática do YouTube (en-orig) |
 | 30 | [Riches of His Inheritance - Ephesians 1:18](030-riches-of-his-inheritance-ephesians-1-18.md) | 46:49 | 6.901 | Legenda automática do YouTube (en-orig) |
-| 31 | The Greatness of His Power - Ephesians 1:19-20 | 44:51 | na fila | |
+| 31 | [The Greatness of His Power - Ephesians 1:19-20](031-the-greatness-of-his-power-ephesians-1-19-20.md) | 44:51 | 6.278 | Legenda automática do YouTube (en-orig) |
 | 32 | Power to us-ward Who Believe - Ephesians 1:19-23 | 44:05 | na fila | |
 | 33 | His Power from Beginning to End - Ephesians 1:19 | 42:51 | na fila | |
 | 34 | The Church which is His Body - Ephesians 1:20-23 | 47:01 | na fila | |
