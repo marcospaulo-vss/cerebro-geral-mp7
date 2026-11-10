@@ -940,7 +940,8 @@
   "rwbBKYBrCfg",
   "LmcHBSFuCHQ",
   "bV5iKAOsbQE",
-  "z3vj1_ymC4s"
+  "z3vj1_ymC4s",
+  "ZD-LP8o9sy0"
  ],
  "historico": [
   {
@@ -11259,6 +11260,17 @@
    "palavras": 7055,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/130-at-peace-with-god-a-sermon-on-romans-8-5-8.md",
+   "commit": "f3fec99e"
+  },
+  {
+   "id": "ZD-LP8o9sy0",
+   "tag": "#LJRE131",
+   "titulo": "Complete Salvation - A Sermon on Romans 8:8-11",
+   "fim": "2026-11-10 11:35:27",
+   "segundos": 10.3,
+   "palavras": 7367,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/131-complete-salvation-a-sermon-on-romans-8-8-11.md",
    "commit": ""
   }
  ],
@@ -11582,13 +11594,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "z3vj1_ymC4s",
-  "tag": "#LJRE130",
-  "titulo": "At Peace with God - A Sermon on Romans 8:5-8",
+  "msg_id": "ZD-LP8o9sy0",
+  "tag": "#LJRE131",
+  "titulo": "Complete Salvation - A Sermon on Romans 8:8-11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.1,
-  "inicio": "2026-11-10 11:34:54",
+  "size_mb": 87.8,
+  "inicio": "2026-11-10 11:35:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
