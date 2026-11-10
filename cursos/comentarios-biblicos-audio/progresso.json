@@ -1266,7 +1266,8 @@
   "eKDLho5mU7o",
   "GwpkqjYxlmw",
   "P4uxpS287qI",
-  "Is04mbYi1t8"
+  "Is04mbYi1t8",
+  "4YUIok4SvmQ"
  ],
  "historico": [
   {
@@ -15171,6 +15172,17 @@
    "palavras": 6720,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/095-the-fullness-experienced-a-sermon-on-ephesians-3-19.md",
+   "commit": "8429a264"
+  },
+  {
+   "id": "4YUIok4SvmQ",
+   "tag": "#LJEE096",
+   "titulo": "The Greatness and Power of God - A Sermon on Ephesians 3:20-21",
+   "fim": "2026-11-10 13:41:18",
+   "segundos": 8.0,
+   "palavras": 6807,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/096-the-greatness-and-power-of-god-a-sermon-on-ephesians-3-20-21.md",
    "commit": ""
   }
  ],
@@ -15499,13 +15511,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Is04mbYi1t8",
-  "tag": "#LJEE095",
-  "titulo": "The Fullness Experienced - A Sermon on Ephesians 3:19",
+  "msg_id": "4YUIok4SvmQ",
+  "tag": "#LJEE096",
+  "titulo": "The Greatness and Power of God - A Sermon on Ephesians 3:20-21",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.5,
-  "inicio": "2026-11-10 13:40:49",
+  "size_mb": 89.0,
+  "inicio": "2026-11-10 13:41:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
