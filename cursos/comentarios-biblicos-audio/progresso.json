@@ -1236,7 +1236,8 @@
   "99_B3Zv1vik",
   "4x19Yx_w8gg",
   "6RNETZBhOYI",
-  "nx6RcH1i7Io"
+  "nx6RcH1i7Io",
+  "sbhX-A7GQv8"
  ],
  "historico": [
   {
@@ -14811,6 +14812,17 @@
    "palavras": 6383,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/065-of-the-household-of-god-ephesians-2-19.md",
+   "commit": "dd51b591"
+  },
+  {
+   "id": "sbhX-A7GQv8",
+   "tag": "#LJEE066",
+   "titulo": "A Habitation of God - Ephesians 2:20-22",
+   "fim": "2026-11-10 13:30:49",
+   "segundos": 8.5,
+   "palavras": 6405,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/066-a-habitation-of-god-ephesians-2-20-22.md",
    "commit": ""
   }
  ],
@@ -15139,13 +15151,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nx6RcH1i7Io",
-  "tag": "#LJEE065",
-  "titulo": "Of the Household of God - Ephesians 2:19",
+  "msg_id": "sbhX-A7GQv8",
+  "tag": "#LJEE066",
+  "titulo": "A Habitation of God - Ephesians 2:20-22",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.0,
-  "inicio": "2026-11-10 13:30:21",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 13:30:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
