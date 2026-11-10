@@ -1340,7 +1340,8 @@
   "oTBdE1xPses",
   "MWxq0EKVp0w",
   "TEqKPiNyZhE",
-  "JCB_UQ3A81M"
+  "JCB_UQ3A81M",
+  "yrz3QB7HVm4"
  ],
  "historico": [
   {
@@ -16059,6 +16060,17 @@
    "palavras": 7190,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/170-the-devil-and-the-nations-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "279b9689"
+  },
+  {
+   "id": "yrz3QB7HVm4",
+   "tag": "#LJEE171",
+   "titulo": "Spiritism - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:07:10",
+   "segundos": 8.6,
+   "palavras": 7087,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/171-spiritism-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16388,13 +16400,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JCB_UQ3A81M",
-  "tag": "#LJEE170",
-  "titulo": "The Devil and the Nations - A Sermon on Ephesians 6:10-13",
+  "msg_id": "yrz3QB7HVm4",
+  "tag": "#LJEE171",
+  "titulo": "Spiritism - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.5,
-  "inicio": "2026-11-10 14:06:42",
+  "size_mb": 87.1,
+  "inicio": "2026-11-10 14:07:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
