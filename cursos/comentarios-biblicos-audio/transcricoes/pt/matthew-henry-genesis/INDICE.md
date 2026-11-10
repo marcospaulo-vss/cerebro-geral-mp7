@@ -68,7 +68,7 @@ atualizado: 2026-11-10
 | 57 | [A Terra Torna-se Seca (Gn 8.13.14) - Matthew Henry (1662 - 1714)](057-a-terra-torna-se-seca-gn-8-13-14-matthew-henry-1662-1714.md) | 04:19 | 435 | Whisper local (large-v3-turbo) |
 | 58 | [O Sacrifício de Noé (Gn 8.20-22) - Matthew Henry (1662 - 1714)](058-o-sacrificio-de-noe-gn-8-20-22-matthew-henry-1662-1714.md) | 13:35 | 1.609 | Whisper local (large-v3-turbo) |
 | 59 | [A Terra Torna-se Seca (Gn 8.15-19) - Matthew Henry (1662 - 1714)](059-a-terra-torna-se-seca-gn-8-15-19-matthew-henry-1662-1714.md) | 06:29 | 671 | Whisper local (large-v3-turbo) |
-| 60 | A Bênção de Noé e seus Filhos (Gn 9.1-7) - Matthew Henry (1662 - 1714) | 18:59 | na fila | |
+| 60 | [A Bênção de Noé e seus Filhos (Gn 9.1-7) - Matthew Henry (1662 - 1714)](060-a-bencao-de-noe-e-seus-filhos-gn-9-1-7-matthew-henry-1662-1714.md) | 18:59 | 2.213 | Whisper local (large-v3-turbo) |
 | 61 | [A Aliança de Deus com Noé (Gn 9.8-11) - Matthew Henry (1662 - 1714)](061-a-alianca-de-deus-com-noe-gn-9-8-11-matthew-henry-1662-1714.md) | 06:57 | 759 | Legenda automática do YouTube (pt-orig) |
 | 62 | [A Aliança de Deus com Noé (Gn 9.12-17) - Matthew Henry (1662 - 1714)](062-a-alianca-de-deus-com-noe-gn-9-12-17-matthew-henry-1662-1714.md) | 07:11 | 792 | Legenda automática do YouTube (pt-orig) |
 | 63 | [O Pecado de Cam (Gn 9.18-23) -  Matthew Henry (1662 - 1714)](063-o-pecado-de-cam-gn-9-18-23-matthew-henry-1662-1714.md) | 12:46 | 1.445 | Legenda automática do YouTube (pt-orig) |
