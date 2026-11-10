@@ -726,7 +726,8 @@
   "KHEVju59i5A",
   "RFnFQMO_iWU",
   "k2BBU5DSy5w",
-  "WDiceuIXJV0"
+  "WDiceuIXJV0",
+  "cfxSiTzlbSY"
  ],
  "historico": [
   {
@@ -8691,6 +8692,17 @@
    "palavras": 8147,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/015-os-ardis-e-o-romance-capitulo-15-d-martyn-lloyd-jones.md",
+   "commit": "ad34ff1c"
+  },
+  {
+   "id": "cfxSiTzlbSY",
+   "tag": "#HDLC001",
+   "titulo": "Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes | Parte 28",
+   "fim": "2026-11-10 09:56:26",
+   "segundos": 8.1,
+   "palavras": 3529,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/001-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md",
    "commit": ""
   }
  ],
@@ -9013,13 +9025,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WDiceuIXJV0",
-  "tag": "#LJPP015",
-  "titulo": "Os Ardis e o Romance (Capítulo 15) - D. Martyn Lloyd-Jones",
-  "modulo": "Lloyd-Jones · Pregação e Pregadores",
-  "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 98.8,
-  "inicio": "2026-11-10 09:55:58",
+  "msg_id": "cfxSiTzlbSY",
+  "tag": "#HDLC001",
+  "titulo": "Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes | Parte 28",
+  "modulo": "Hernandes Dias Lopes · Comentários Expositivos Hagnos",
+  "submodulo": "Maria Alice Stoppa Audiobook",
+  "size_mb": 48.9,
+  "inicio": "2026-11-10 09:56:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
