@@ -819,7 +819,8 @@
   "c9zQdG_MzFE",
   "9n4kBTyYzUQ",
   "kGxj55Hql8s",
-  "xsSzA0CBTok"
+  "xsSzA0CBTok",
+  "ye__kn6UFz0"
  ],
  "historico": [
   {
@@ -9807,6 +9808,17 @@
    "palavras": 7232,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/008-concerning-his-son-a-sermon-on-romans-1-3-4.md",
+   "commit": "77670b3d"
+  },
+  {
+   "id": "ye__kn6UFz0",
+   "tag": "#LJRE009",
+   "titulo": "Declared to Be the Son of God - A Sermon on Romans 1:3-4",
+   "fim": "2026-11-10 10:37:53",
+   "segundos": 9.7,
+   "palavras": 7569,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/009-declared-to-be-the-son-of-god-a-sermon-on-romans-1-3-4.md",
    "commit": ""
   }
  ],
@@ -10129,13 +10141,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "xsSzA0CBTok",
-  "tag": "#LJRE008",
-  "titulo": "Concerning His Son - A Sermon on Romans 1:3-4",
+  "msg_id": "ye__kn6UFz0",
+  "tag": "#LJRE009",
+  "titulo": "Declared to Be the Son of God - A Sermon on Romans 1:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.9,
-  "inicio": "2026-11-10 10:37:23",
+  "size_mb": 96.8,
+  "inicio": "2026-11-10 10:37:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

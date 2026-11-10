@@ -17,7 +17,7 @@ atualizado: 2026-11-10
 | 6 | [Promised by His Prophets - A Sermon on Romans 1:2](006-promised-by-his-prophets-a-sermon-on-romans-1-2.md) | 47:43 | 6.668 | Legenda automática do YouTube (en-orig) |
 | 7 | [The Holy Scriptures - A Sermon on Romans 1:2](007-the-holy-scriptures-a-sermon-on-romans-1-2.md) | 54:09 | 7.705 | Legenda automática do YouTube (en-orig) |
 | 8 | [Concerning His Son - A Sermon on Romans 1:3-4](008-concerning-his-son-a-sermon-on-romans-1-3-4.md) | 51:49 | 7.232 | Legenda automática do YouTube (en-orig) |
-| 9 | Declared to Be the Son of God - A Sermon on Romans 1:3-4 | 52:51 | na fila | |
+| 9 | [Declared to Be the Son of God - A Sermon on Romans 1:3-4](009-declared-to-be-the-son-of-god-a-sermon-on-romans-1-3-4.md) | 52:51 | 7.569 | Legenda automática do YouTube (en-orig) |
 | 10 | Jesus Christ, Our Lord - A Sermon on Romans 1:3-5 | 52:13 | na fila | |
 | 11 | Saviour of the World - A Sermon on Romans 1:3-5 | 28:41 | na fila | |
 | 12 | The Called of Jesus Christ - A Sermon on Romans 1:6-7 | 44:25 | na fila | |
