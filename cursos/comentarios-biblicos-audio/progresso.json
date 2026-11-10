@@ -1015,7 +1015,8 @@
   "GFAuphbi2CI",
   "eRXqBwXUitY",
   "ZV9B8QU6qLg",
-  "0ede-uGztjM"
+  "0ede-uGztjM",
+  "Hm3y299y8jY"
  ],
  "historico": [
   {
@@ -12159,6 +12160,17 @@
    "palavras": 6822,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/205-the-true-israel-a-sermon-on-romans-9-6-7.md",
+   "commit": "a81b6f7f"
+  },
+  {
+   "id": "Hm3y299y8jY",
+   "tag": "#LJRE206",
+   "titulo": "Child of the Promise - A Sermon on Romans 9:6-9",
+   "fim": "2026-11-10 12:01:21",
+   "segundos": 9.6,
+   "palavras": 8118,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/206-child-of-the-promise-a-sermon-on-romans-9-6-9.md",
    "commit": ""
   }
  ],
@@ -12482,13 +12494,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "0ede-uGztjM",
-  "tag": "#LJRE205",
-  "titulo": "The True Israel - A Sermon on Romans 9:6-7",
+  "msg_id": "Hm3y299y8jY",
+  "tag": "#LJRE206",
+  "titulo": "Child of the Promise - A Sermon on Romans 9:6-9",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.5,
-  "inicio": "2026-11-10 12:00:49",
+  "size_mb": 97.6,
+  "inicio": "2026-11-10 12:01:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
