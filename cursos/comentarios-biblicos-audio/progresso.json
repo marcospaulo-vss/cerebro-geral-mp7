@@ -1145,7 +1145,8 @@
   "OMzdgHO5Yno",
   "JdLtGXr05hE",
   "qQs8Gpv_ufE",
-  "mWlj4M6qmUI"
+  "mWlj4M6qmUI",
+  "x6ukUJErVg4"
  ],
  "historico": [
   {
@@ -13719,6 +13720,17 @@
    "palavras": 8400,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/337-scriptural-love-a-sermon-on-romans-13-8-10.md",
+   "commit": "f98d7ed4"
+  },
+  {
+   "id": "x6ukUJErVg4",
+   "tag": "#LJRE338",
+   "titulo": "Sanctification - A Sermon on Romans 13:11-14",
+   "fim": "2026-11-10 12:58:31",
+   "segundos": 11.6,
+   "palavras": 6845,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/338-sanctification-a-sermon-on-romans-13-11-14.md",
    "commit": ""
   }
  ],
@@ -14044,13 +14056,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mWlj4M6qmUI",
-  "tag": "#LJRE337",
-  "titulo": "Scriptural Love - A Sermon on Romans 13:8-10",
+  "msg_id": "x6ukUJErVg4",
+  "tag": "#LJRE338",
+  "titulo": "Sanctification - A Sermon on Romans 13:11-14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.1,
-  "inicio": "2026-11-10 12:57:59",
+  "size_mb": 82.4,
+  "inicio": "2026-11-10 12:58:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
