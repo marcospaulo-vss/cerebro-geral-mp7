@@ -1341,7 +1341,8 @@
   "MWxq0EKVp0w",
   "TEqKPiNyZhE",
   "JCB_UQ3A81M",
-  "yrz3QB7HVm4"
+  "yrz3QB7HVm4",
+  "l2KVuiD0tT0"
  ],
  "historico": [
   {
@@ -16071,6 +16072,17 @@
    "palavras": 7087,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/171-spiritism-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "552e5054"
+  },
+  {
+   "id": "l2KVuiD0tT0",
+   "tag": "#LJEE172",
+   "titulo": "Spiritism and the Christian - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:07:33",
+   "segundos": 8.3,
+   "palavras": 7437,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/172-spiritism-and-the-christian-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16400,13 +16412,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "yrz3QB7HVm4",
-  "tag": "#LJEE171",
-  "titulo": "Spiritism - A Sermon on Ephesians 6:10-13",
+  "msg_id": "l2KVuiD0tT0",
+  "tag": "#LJEE172",
+  "titulo": "Spiritism and the Christian - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.1,
-  "inicio": "2026-11-10 14:07:02",
+  "size_mb": 88.2,
+  "inicio": "2026-11-10 14:07:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
