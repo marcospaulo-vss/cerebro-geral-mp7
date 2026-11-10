@@ -899,7 +899,8 @@
   "_ukvKrsUBHg",
   "LVWu2Iyzv_8",
   "k0pW4PdMM8E",
-  "x5k4evGLya8"
+  "x5k4evGLya8",
+  "offVNElXDwE"
  ],
  "historico": [
   {
@@ -10767,6 +10768,17 @@
    "palavras": 7100,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/088-new-life-a-sermon-on-romans-6-3-4.md",
+   "commit": "19d330aa"
+  },
+  {
+   "id": "offVNElXDwE",
+   "tag": "#LJRE089",
+   "titulo": "The Old Man Was Crucified - A Sermon on Romans 6:5-6",
+   "fim": "2026-11-10 11:15:30",
+   "segundos": 8.8,
+   "palavras": 7065,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/089-the-old-man-was-crucified-a-sermon-on-romans-6-5-6.md",
    "commit": ""
   }
  ],
@@ -11089,13 +11101,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "x5k4evGLya8",
-  "tag": "#LJRE088",
-  "titulo": "New Life - A Sermon on Romans 6:3-4",
+  "msg_id": "offVNElXDwE",
+  "tag": "#LJRE089",
+  "titulo": "The Old Man Was Crucified - A Sermon on Romans 6:5-6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.7,
-  "inicio": "2026-11-10 11:14:59",
+  "size_mb": 88.0,
+  "inicio": "2026-11-10 11:15:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
