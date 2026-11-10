@@ -1312,7 +1312,8 @@
   "MyGBqMnXLCA",
   "gwlSsQeLPbU",
   "dC4jkIcQfQA",
-  "BKMDC9Wx89k"
+  "BKMDC9Wx89k",
+  "rGxsaNYc4Tg"
  ],
  "historico": [
   {
@@ -15723,6 +15724,17 @@
    "palavras": 6735,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/142-exposed-by-the-light-a-sermon-on-ephesians-5-7-14.md",
+   "commit": "46fa35ac"
+  },
+  {
+   "id": "rGxsaNYc4Tg",
+   "tag": "#LJEE143",
+   "titulo": "From Darkness to Light - A Sermon on Ephesians 5:14",
+   "fim": "2026-11-10 13:57:37",
+   "segundos": 9.4,
+   "palavras": 6771,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/143-from-darkness-to-light-a-sermon-on-ephesians-5-14.md",
    "commit": ""
   }
  ],
@@ -16052,13 +16064,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BKMDC9Wx89k",
-  "tag": "#LJEE142",
-  "titulo": "Exposed by the Light - A Sermon on Ephesians 5:7-14",
+  "msg_id": "rGxsaNYc4Tg",
+  "tag": "#LJEE143",
+  "titulo": "From Darkness to Light - A Sermon on Ephesians 5:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.2,
-  "inicio": "2026-11-10 13:57:05",
+  "size_mb": 82.0,
+  "inicio": "2026-11-10 13:57:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

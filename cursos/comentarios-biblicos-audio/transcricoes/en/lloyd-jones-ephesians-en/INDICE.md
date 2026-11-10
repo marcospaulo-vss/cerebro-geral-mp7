@@ -151,7 +151,7 @@ atualizado: 2026-11-10
 | 140 | [The Fruit of Light - A Sermon on Ephesians 5:9-10](140-the-fruit-of-light-a-sermon-on-ephesians-5-9-10.md) | 44:27 | 6.390 | Legenda automática do YouTube (en-orig) |
 | 141 | [Acceptable Unto the Lord - A Sermon on Ephesians 5:8-10](141-acceptable-unto-the-lord-a-sermon-on-ephesians-5-8-10.md) | 45:43 | 6.384 | Legenda automática do YouTube (en-orig) |
 | 142 | [Exposed by the Light - A Sermon on Ephesians 5:7-14](142-exposed-by-the-light-a-sermon-on-ephesians-5-7-14.md) | 45:25 | 6.735 | Legenda automática do YouTube (en-orig) |
-| 143 | From Darkness to Light - A Sermon on Ephesians 5:14 | 44:47 | na fila | |
+| 143 | [From Darkness to Light - A Sermon on Ephesians 5:14](143-from-darkness-to-light-a-sermon-on-ephesians-5-14.md) | 44:47 | 6.771 | Legenda automática do YouTube (en-orig) |
 | 144 | Worship in the Spirit - A Sermon on Ephesians 5:19 | 51:51 | na fila | |
 | 145 | True Melody - A Sermon on Ephesians 5:19 | 48:03 | na fila | |
 | 146 | Singing to the Lord - A Sermon on Ephesians 5:19 | 47:53 | na fila | |
