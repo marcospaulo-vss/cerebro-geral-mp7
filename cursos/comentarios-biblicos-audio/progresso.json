@@ -1103,7 +1103,8 @@
   "Uuz4w3sdT0I",
   "bd1sclaf-d4",
   "atU5-RGYurc",
-  "mlCRQKWVMNg"
+  "mlCRQKWVMNg",
+  "-pRjSG0e_KI"
  ],
  "historico": [
   {
@@ -13215,6 +13216,17 @@
    "palavras": 7763,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/293-spiritual-worship-a-sermon-on-romans-12-1-2.md",
+   "commit": "16eccffa"
+  },
+  {
+   "id": "-pRjSG0e_KI",
+   "tag": "#LJRE294",
+   "titulo": "The World (1) - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:38:40",
+   "segundos": 11.5,
+   "palavras": 7448,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/294-the-world-1-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13538,13 +13550,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mlCRQKWVMNg",
-  "tag": "#LJRE293",
-  "titulo": "Spiritual Worship - A Sermon on Romans 12:1-2",
+  "msg_id": "-pRjSG0e_KI",
+  "tag": "#LJRE294",
+  "titulo": "The World (1) - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.9,
-  "inicio": "2026-11-10 12:38:04",
+  "size_mb": 89.8,
+  "inicio": "2026-11-10 12:38:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
