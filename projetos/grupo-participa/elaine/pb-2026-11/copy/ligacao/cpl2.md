@@ -18,3 +18,19 @@ E hoje tem um presente para quem estiver ao vivo: a calculadora do inventário. 
 Então faz assim: dá uma olhada agora no seu WhatsApp e no grupo do Patrimônio Brasil. O link do encontro já está lá. Ativa o lembrete e, se puder, já deixa no chat que você está indo.
 
 Hoje, sete e meia. Te vejo lá.
+
+## Versão da Elaine Montenegro (~1 min)
+
+Pedido do Marcos Paulo em 10/11: mesma ideia, na voz da Elaine (ela está no encontro de hoje). Ela se apresenta pelo nome; a regra de não citar a Dra. Elaine vale para as copies escritas do PB.
+
+Oi, tudo bem? Aqui é a Elaine Montenegro, do Seminário Patrimônio Brasil.
+
+Hoje, às sete e meia da noite, é o nosso segundo encontro, ao vivo no YouTube, e eu vou estar lá com você.
+
+Ontem a gente olhou para o problema de frente: o que o inventário tira de uma família. Hoje eu quero te mostrar o caminho: como evitar o inventário e proteger o que você construiu, sem perder o controle de nada.
+
+E hoje tem um presente para quem estiver ao vivo: a calculadora do inventário. Ela mostra, no centavo, quanto a sua família perderia num inventário, dentro da sua realidade. Ela só é liberada durante o encontro, para quem estiver com a gente.
+
+Então dá uma olhada agora no seu WhatsApp e no grupo do Patrimônio Brasil. O link já está lá. Ativa o lembrete e já me conta no chat que você está indo.
+
+Hoje, sete e meia. Te espero lá.
