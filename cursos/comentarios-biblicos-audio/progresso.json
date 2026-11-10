@@ -801,7 +801,8 @@
   "fcaaD79HmCQ",
   "pIHw4QCRiVI",
   "pyi3PYHtp7w",
-  "lsbajAEPsXg"
+  "lsbajAEPsXg",
+  "iJa5rAjIEtQ"
  ],
  "historico": [
   {
@@ -9591,6 +9592,17 @@
    "palavras": 769,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/018-biblia-em-audio-thompson-mateus-capitulo-18.md",
+   "commit": "17d6c80e"
+  },
+  {
+   "id": "iJa5rAjIEtQ",
+   "tag": "#BTMT019",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 19",
+   "fim": "2026-11-10 10:31:47",
+   "segundos": 8.9,
+   "palavras": 617,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/019-biblia-em-audio-thompson-mateus-capitulo-19.md",
    "commit": ""
   }
  ],
@@ -9913,13 +9925,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "lsbajAEPsXg",
-  "tag": "#BTMT018",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 18",
+  "msg_id": "iJa5rAjIEtQ",
+  "tag": "#BTMT019",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 19",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 12.8,
-  "inicio": "2026-11-10 10:31:18",
+  "size_mb": 11.4,
+  "inicio": "2026-11-10 10:31:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
