@@ -820,7 +820,8 @@
   "9n4kBTyYzUQ",
   "kGxj55Hql8s",
   "xsSzA0CBTok",
-  "ye__kn6UFz0"
+  "ye__kn6UFz0",
+  "AxBW45kgom4"
  ],
  "historico": [
   {
@@ -9819,6 +9820,17 @@
    "palavras": 7569,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/009-declared-to-be-the-son-of-god-a-sermon-on-romans-1-3-4.md",
+   "commit": "69d118c6"
+  },
+  {
+   "id": "AxBW45kgom4",
+   "tag": "#LJRE010",
+   "titulo": "Jesus Christ, Our Lord - A Sermon on Romans 1:3-5",
+   "fim": "2026-11-10 10:38:12",
+   "segundos": 8.3,
+   "palavras": 7363,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/010-jesus-christ-our-lord-a-sermon-on-romans-1-3-5.md",
    "commit": ""
   }
  ],
@@ -10141,13 +10153,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ye__kn6UFz0",
-  "tag": "#LJRE009",
-  "titulo": "Declared to Be the Son of God - A Sermon on Romans 1:3-4",
+  "msg_id": "AxBW45kgom4",
+  "tag": "#LJRE010",
+  "titulo": "Jesus Christ, Our Lord - A Sermon on Romans 1:3-5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.8,
-  "inicio": "2026-11-10 10:37:43",
+  "size_mb": 95.6,
+  "inicio": "2026-11-10 10:38:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
