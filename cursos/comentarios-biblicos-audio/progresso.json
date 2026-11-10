@@ -1277,7 +1277,8 @@
   "IH6GzPH7hyE",
   "OgIi2ip7gRQ",
   "cFA0bkawVwc",
-  "Sy4iFLyLrNA"
+  "Sy4iFLyLrNA",
+  "XAb7yXEQjaM"
  ],
  "historico": [
   {
@@ -15303,6 +15304,17 @@
    "palavras": 5858,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/106-one-baptism-a-sermon-on-ephesians-4-5.md",
+   "commit": "2d549195"
+  },
+  {
+   "id": "XAb7yXEQjaM",
+   "tag": "#LJEE107",
+   "titulo": "One God - A Sermon on Ephesians 4:6",
+   "fim": "2026-11-10 13:45:07",
+   "segundos": 8.5,
+   "palavras": 6586,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/107-one-god-a-sermon-on-ephesians-4-6.md",
    "commit": ""
   }
  ],
@@ -15631,13 +15643,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Sy4iFLyLrNA",
-  "tag": "#LJEE106",
-  "titulo": "One Baptism - A Sermon on Ephesians 4:5",
+  "msg_id": "XAb7yXEQjaM",
+  "tag": "#LJEE107",
+  "titulo": "One God - A Sermon on Ephesians 4:6",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.3,
-  "inicio": "2026-11-10 13:44:37",
+  "size_mb": 86.8,
+  "inicio": "2026-11-10 13:44:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
