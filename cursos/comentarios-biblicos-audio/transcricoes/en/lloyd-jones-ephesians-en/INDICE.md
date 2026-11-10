@@ -82,7 +82,7 @@ atualizado: 2026-11-10
 | 71 | [Parts of the Whole - A Sermon on Ephesians 2:20-22](071-parts-of-the-whole-a-sermon-on-ephesians-2-20-22.md) | 46:13 | 6.742 | Legenda automática do YouTube (en-orig) |
 | 72 | [Personal Evangelism - A Sermon on Ephesians 2:20-22](072-personal-evangelism-a-sermon-on-ephesians-2-20-22.md) | 45:15 | 6.868 | Legenda automática do YouTube (en-orig) |
 | 73 | [Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1](073-suffering-as-christ-s-prisoner-a-sermon-on-ephesians-3-1.md) | 46:49 | 7.166 | Legenda automática do YouTube (en-orig) |
-| 74 | The Mystery of Christ - A Sermon on Ephesians 3:2-7 | 45:13 | na fila | |
+| 74 | [The Mystery of Christ - A Sermon on Ephesians 3:2-7](074-the-mystery-of-christ-a-sermon-on-ephesians-3-2-7.md) | 45:13 | 6.635 | Legenda automática do YouTube (en-orig) |
 | 75 | Two Mysteries – Jew, Gentile - A Sermon on Ephesians 3:2-7 | 48:37 | na fila | |
 | 76 | The Minister - Task and Calling - A Sermon on Ephesians 3:7-8 | 48:43 | na fila | |
 | 77 | Hope for the World - A Sermon on Ephesians 3:9-11 | 47:07 | na fila | |
