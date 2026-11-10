@@ -1023,7 +1023,8 @@
   "aykQeTIYgD4",
   "si1Re6_oTbI",
   "L8hfmaqbrXM",
-  "8eyf11TK4xs"
+  "8eyf11TK4xs",
+  "ugt4lUCuzLw"
  ],
  "historico": [
   {
@@ -12255,6 +12256,17 @@
    "palavras": 8453,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/213-holy-god-fallen-man-a-sermon-on-romans-9-19-24.md",
+   "commit": "9338b107"
+  },
+  {
+   "id": "ugt4lUCuzLw",
+   "tag": "#LJRE214",
+   "titulo": "God's Wrath - A Sermon on Romans 9:19-24",
+   "fim": "2026-11-10 12:04:32",
+   "segundos": 9.8,
+   "palavras": 6567,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/214-god-s-wrath-a-sermon-on-romans-9-19-24.md",
    "commit": ""
   }
  ],
@@ -12578,13 +12590,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8eyf11TK4xs",
-  "tag": "#LJRE213",
-  "titulo": "Holy God, Fallen Man - A Sermon on Romans 9:19-24",
+  "msg_id": "ugt4lUCuzLw",
+  "tag": "#LJRE214",
+  "titulo": "God's Wrath - A Sermon on Romans 9:19-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 103.4,
-  "inicio": "2026-11-10 12:04:02",
+  "size_mb": 83.5,
+  "inicio": "2026-11-10 12:04:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
