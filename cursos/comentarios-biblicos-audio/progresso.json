@@ -1456,7 +1456,8 @@
   "rvr1MVGl-fA",
   "5uRnRFHFFgs",
   "3-r84uwd5xc",
-  "LhecftYi49w"
+  "LhecftYi49w",
+  "zcTPdWrXV9E"
  ],
  "historico": [
   {
@@ -17451,11 +17452,21 @@
    "palavras": 584,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/041-a-depravacao-do-mundo-gn-6-3-matthew-henry-1662-1714.md",
+   "commit": "015a6037"
+  },
+  {
+   "id": "zcTPdWrXV9E",
+   "tag": "#MHGN042",
+   "titulo": "A Depravação do Mundo (Gn 6.4,5) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:02:17",
+   "segundos": 80.1,
+   "palavras": 936,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/042-a-depravacao-do-mundo-gn-6-4-5-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "zcTPdWrXV9E": true,
   "tGWCI3G1evk": true,
   "G4fe_Z5JKis": true,
   "pf2Lj-ESHdU": true,
@@ -17782,13 +17793,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "LhecftYi49w",
-  "tag": "#MHGN041",
-  "titulo": "A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714)",
+  "msg_id": "zcTPdWrXV9E",
+  "tag": "#MHGN042",
+  "titulo": "A Depravação do Mundo (Gn 6.4,5) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 10.6,
-  "inicio": "2026-11-10 14:59:51",
+  "size_mb": 15.2,
+  "inicio": "2026-11-10 15:00:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17796,6 +17807,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 1275,
- "whisper_proc_s": 175
+ "whisper_audio_s": 1774,
+ "whisper_proc_s": 250
 }
