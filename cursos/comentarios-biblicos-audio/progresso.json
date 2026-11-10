@@ -985,7 +985,8 @@
   "0Jh9U-zyIgc",
   "lP_cJxRBM1Y",
   "PmiNj6gHdJQ",
-  "q4cUPBpiW9Y"
+  "q4cUPBpiW9Y",
+  "HUnMs3UjRok"
  ],
  "historico": [
   {
@@ -11799,6 +11800,17 @@
    "palavras": 7674,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/175-conformed-to-christ-a-sermon-on-romans-8-28-30.md",
+   "commit": "55043174"
+  },
+  {
+   "id": "HUnMs3UjRok",
+   "tag": "#LJRE176",
+   "titulo": "To Glorify Christ - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:50:57",
+   "segundos": 9.7,
+   "palavras": 6944,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/176-to-glorify-christ-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12122,13 +12134,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "q4cUPBpiW9Y",
-  "tag": "#LJRE175",
-  "titulo": "Conformed to Christ - A Sermon on Romans 8:28-30",
+  "msg_id": "HUnMs3UjRok",
+  "tag": "#LJRE176",
+  "titulo": "To Glorify Christ - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.9,
-  "inicio": "2026-11-10 11:50:23",
+  "size_mb": 88.8,
+  "inicio": "2026-11-10 11:50:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
