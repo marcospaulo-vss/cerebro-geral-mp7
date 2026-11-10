@@ -866,7 +866,8 @@
   "pOwWNHlnwuo",
   "Vk0w1WHDPbc",
   "BBErO6LfyZ8",
-  "4NEB6GJcogI"
+  "4NEB6GJcogI",
+  "i5Ua95LjcXQ"
  ],
  "historico": [
   {
@@ -10371,6 +10372,17 @@
    "palavras": 6144,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/055-distinctions-abolished-a-sermon-on-romans-3-29-31.md",
+   "commit": "21bcf38e"
+  },
+  {
+   "id": "i5Ua95LjcXQ",
+   "tag": "#LJRE056",
+   "titulo": "The Law Established - A Sermon on Romans 3:31",
+   "fim": "2026-11-10 10:59:08",
+   "segundos": 8.7,
+   "palavras": 6983,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/056-the-law-established-a-sermon-on-romans-3-31.md",
    "commit": ""
   }
  ],
@@ -10693,13 +10705,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4NEB6GJcogI",
-  "tag": "#LJRE055",
-  "titulo": "Distinctions Abolished - A Sermon on Romans 3:29-31",
+  "msg_id": "i5Ua95LjcXQ",
+  "tag": "#LJRE056",
+  "titulo": "The Law Established - A Sermon on Romans 3:31",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.6,
-  "inicio": "2026-11-10 10:58:39",
+  "size_mb": 90.0,
+  "inicio": "2026-11-10 10:58:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
