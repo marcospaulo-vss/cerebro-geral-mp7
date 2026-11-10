@@ -271,7 +271,7 @@ atualizado: 2026-11-10
 | 260 | [Did God Reject His People? - A Sermon on Romans 11:1-4](260-did-god-reject-his-people-a-sermon-on-romans-11-1-4.md) | 50:39 | 7.598 | Legenda automática do YouTube (en-orig) |
 | 261 | [According to Grace - A Sermon on Romans 11:1-6](261-according-to-grace-a-sermon-on-romans-11-1-6.md) | 52:31 | 8.239 | Legenda automática do YouTube (en-orig) |
 | 262 | [Blessings Become a Curse - A Sermon on Romans 11:7-10](262-blessings-become-a-curse-a-sermon-on-romans-11-7-10.md) | 50:11 | 7.509 | Legenda automática do YouTube (en-orig) |
-| 263 | Judicial Blindness - A Sermon on Romans 11:7-10 | 47:49 | na fila | |
+| 263 | [Judicial Blindness - A Sermon on Romans 11:7-10](263-judicial-blindness-a-sermon-on-romans-11-7-10.md) | 47:49 | 7.402 | Legenda automática do YouTube (en-orig) |
 | 264 | Psalms - A Sermon on Romans 11:7-10 | 51:05 | na fila | |
 | 265 | Stumbling of the Jews - A Sermon on Romans 11:11-12 | 48:49 | na fila | |
 | 266 | Riches of the Gentiles - A Sermon on Romans 11:11-12 | 49:35 | na fila | |

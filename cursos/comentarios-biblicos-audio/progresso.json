@@ -1072,7 +1072,8 @@
   "uq0jeWJZqag",
   "yzx7n_oPUB8",
   "_LQHmJfa9FU",
-  "NhUSut9ilao"
+  "NhUSut9ilao",
+  "gfBpUAi7tJc"
  ],
  "historico": [
   {
@@ -12843,6 +12844,17 @@
    "palavras": 7509,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/262-blessings-become-a-curse-a-sermon-on-romans-11-7-10.md",
+   "commit": "a5f93ced"
+  },
+  {
+   "id": "gfBpUAi7tJc",
+   "tag": "#LJRE263",
+   "titulo": "Judicial Blindness - A Sermon on Romans 11:7-10",
+   "fim": "2026-11-10 12:27:58",
+   "segundos": 8.8,
+   "palavras": 7402,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/263-judicial-blindness-a-sermon-on-romans-11-7-10.md",
    "commit": ""
   }
  ],
@@ -13166,13 +13178,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "NhUSut9ilao",
-  "tag": "#LJRE262",
-  "titulo": "Blessings Become a Curse - A Sermon on Romans 11:7-10",
+  "msg_id": "gfBpUAi7tJc",
+  "tag": "#LJRE263",
+  "titulo": "Judicial Blindness - A Sermon on Romans 11:7-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.9,
-  "inicio": "2026-11-10 12:27:29",
+  "size_mb": 87.6,
+  "inicio": "2026-11-10 12:27:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
