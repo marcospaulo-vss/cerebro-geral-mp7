@@ -927,7 +927,8 @@
   "7VXuqyKoAZs",
   "-JBxHUW_AOU",
   "YgTBE4l8rQo",
-  "SdL_LjsUmlI"
+  "SdL_LjsUmlI",
+  "q7A_acG_onA"
  ],
  "historico": [
   {
@@ -11103,6 +11104,17 @@
    "palavras": 7195,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/117-carnal-man-1-situation-a-sermon-on-romans-7-14-15.md",
+   "commit": "b168acd3"
+  },
+  {
+   "id": "q7A_acG_onA",
+   "tag": "#LJRE118",
+   "titulo": "Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20",
+   "fim": "2026-11-10 11:25:34",
+   "segundos": 9.8,
+   "palavras": 6829,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/118-carnal-man-2-dual-personality-a-sermon-on-romans-7-16-20.md",
    "commit": ""
   }
  ],
@@ -11426,13 +11438,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "SdL_LjsUmlI",
-  "tag": "#LJRE117",
-  "titulo": "Carnal Man: 1) Situation - A Sermon on Romans 7:14-15",
+  "msg_id": "q7A_acG_onA",
+  "tag": "#LJRE118",
+  "titulo": "Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.8,
-  "inicio": "2026-11-10 11:25:05",
+  "size_mb": 83.8,
+  "inicio": "2026-11-10 11:25:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

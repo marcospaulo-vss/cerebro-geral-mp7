@@ -126,7 +126,7 @@ atualizado: 2026-11-10
 | 115 | [Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13](115-sin-uses-law-to-produce-death-a-sermon-on-romans-7-12-13.md) | 52:31 | 7.694 | Legenda automática do YouTube (en-orig) |
 | 116 | [Introduction to Verses 14-25 - A Sermon on Romans 7:14](116-introduction-to-verses-14-25-a-sermon-on-romans-7-14.md) | 50:49 | 7.511 | Legenda automática do YouTube (en-orig) |
 | 117 | [Carnal Man: 1) Situation - A Sermon on Romans 7:14-15](117-carnal-man-1-situation-a-sermon-on-romans-7-14-15.md) | 50:07 | 7.195 | Legenda automática do YouTube (en-orig) |
-| 118 | Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20 | 45:45 | na fila | |
+| 118 | [Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20](118-carnal-man-2-dual-personality-a-sermon-on-romans-7-16-20.md) | 45:45 | 6.829 | Legenda automática do YouTube (en-orig) |
 | 119 | Carnal Man: 3) The Battle Within - A Sermon on Romans 7:21-23 | 46:33 | na fila | |
 | 120 | The Wretched Man Identity (1) - A Sermon on Romans 7:25 | 49:49 | na fila | |
 | 121 | The Wretched Man Identity (2) - A Sermon on Romans 7:13-25 | 1:02:09 | na fila | |
