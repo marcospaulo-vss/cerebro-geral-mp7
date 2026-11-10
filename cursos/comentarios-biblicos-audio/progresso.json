@@ -807,7 +807,8 @@
   "a1FG51c2ddM",
   "ko1CMNu8SpI",
   "_UMt8hf3RJw",
-  "1Ua3Hiqg0z0"
+  "1Ua3Hiqg0z0",
+  "BvjdjyuChCM"
  ],
  "historico": [
   {
@@ -9663,6 +9664,17 @@
    "palavras": 905,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/024-biblia-em-audio-thompson-mateus-capitulo-24.md",
+   "commit": "c634faac"
+  },
+  {
+   "id": "BvjdjyuChCM",
+   "tag": "#BTMT025",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 25",
+   "fim": "2026-11-10 10:33:45",
+   "segundos": 9.2,
+   "palavras": 874,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/025-biblia-em-audio-thompson-mateus-capitulo-25.md",
    "commit": ""
   }
  ],
@@ -9985,13 +9997,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1Ua3Hiqg0z0",
-  "tag": "#BTMT024",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 24",
+  "msg_id": "BvjdjyuChCM",
+  "tag": "#BTMT025",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 25",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 15.7,
-  "inicio": "2026-11-10 10:33:16",
+  "size_mb": 14.7,
+  "inicio": "2026-11-10 10:33:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
