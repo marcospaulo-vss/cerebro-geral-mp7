@@ -758,7 +758,8 @@
   "nzhusVhBPtA",
   "fD3jMjTXEMo",
   "JefcIXh9vYw",
-  "iRlPXMa6BA4"
+  "iRlPXMa6BA4",
+  "C8Kxku_efik"
  ],
  "historico": [
   {
@@ -9075,6 +9076,17 @@
    "palavras": 5424,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/004-salmo-27-comentario-de-joao-calvino.md",
+   "commit": "7a32f376"
+  },
+  {
+   "id": "C8Kxku_efik",
+   "tag": "#CVSL005",
+   "titulo": "Salmo 26 Comentário de João Calvino",
+   "fim": "2026-11-10 10:17:15",
+   "segundos": 9.1,
+   "palavras": 4411,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/005-salmo-26-comentario-de-joao-calvino.md",
    "commit": ""
   }
  ],
@@ -9397,13 +9409,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iRlPXMa6BA4",
-  "tag": "#CVSL004",
-  "titulo": "Salmo 27 Comentário de João Calvino",
+  "msg_id": "C8Kxku_efik",
+  "tag": "#CVSL005",
+  "titulo": "Salmo 26 Comentário de João Calvino",
   "modulo": "Calvino · Comentário de Salmos (trechos)",
   "submodulo": "Claudio Lima",
-  "size_mb": 96.8,
-  "inicio": "2026-11-10 10:16:44",
+  "size_mb": 80.8,
+  "inicio": "2026-11-10 10:17:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
