@@ -1292,7 +1292,8 @@
   "07kGhe3S-aA",
   "rpejtwgxYGE",
   "pcQbqeSfwE4",
-  "GUOHR1yUBG0"
+  "GUOHR1yUBG0",
+  "fOaX3BeRASI"
  ],
  "historico": [
   {
@@ -15483,6 +15484,17 @@
    "palavras": 5959,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/121-holiness-and-sanctification-a-sermon-on-ephesians-4-22-24.md",
+   "commit": "9fa7341d"
+  },
+  {
+   "id": "fOaX3BeRASI",
+   "tag": "#LJEE123",
+   "titulo": "When Not to Pray, but to Act - A Sermon on Ephesians 4:22-24",
+   "fim": "2026-11-10 13:50:34",
+   "segundos": 8.1,
+   "palavras": 6960,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/123-when-not-to-pray-but-to-act-a-sermon-on-ephesians-4-22-24.md",
    "commit": ""
   }
  ],
@@ -15805,19 +15817,20 @@
   "XjiythjYhPo": true,
   "ZkRklXYn_Xw": true,
   "AeVqdmx8cPE": true,
-  "EiJCRuH16xQ": true
+  "EiJCRuH16xQ": true,
+  "_LE2Txg06L4": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GUOHR1yUBG0",
-  "tag": "#LJEE121",
-  "titulo": "Holiness and Sanctification - A Sermon on Ephesians 4:22-24",
+  "msg_id": "fOaX3BeRASI",
+  "tag": "#LJEE123",
+  "titulo": "When Not to Pray, but to Act - A Sermon on Ephesians 4:22-24",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 76.3,
-  "inicio": "2026-11-10 13:49:48",
+  "size_mb": 84.5,
+  "inicio": "2026-11-10 13:50:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

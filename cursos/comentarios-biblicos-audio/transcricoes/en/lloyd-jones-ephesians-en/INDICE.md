@@ -131,7 +131,7 @@ atualizado: 2026-11-10
 | 120 | [Hearing and Learning Christ - A Sermon on Ephesians 4:20-21](120-hearing-and-learning-christ-a-sermon-on-ephesians-4-20-21.md) | 47:45 | 6.634 | Legenda automática do YouTube (en-orig) |
 | 121 | [Holiness and Sanctification - A Sermon on Ephesians 4:22-24](121-holiness-and-sanctification-a-sermon-on-ephesians-4-22-24.md) | 41:39 | 5.959 | Legenda automática do YouTube (en-orig) |
 | 122 | Corruption, Lusts, Deceits - A Sermon on Ephesians 4:22-24 | 48:59 | na fila | |
-| 123 | When Not to Pray, but to Act - A Sermon on Ephesians 4:22-24 | 46:09 | na fila | |
+| 123 | [When Not to Pray. but to Act - A Sermon on Ephesians 4:22-24](123-when-not-to-pray-but-to-act-a-sermon-on-ephesians-4-22-24.md) | 46:09 | 6.960 | Legenda automática do YouTube (en-orig) |
 | 124 | Renewed in the Spirit of the Mind - A Sermon on Ephesians 4:23 | 46:05 | na fila | |
 | 125 | Be Up and Doing! - A Sermon on Ephesians 4:24 | 43:51 | na fila | |
 | 126 | Putting on the New Man - A Sermon on Ephesians 4:25 | 48:55 | na fila | |
