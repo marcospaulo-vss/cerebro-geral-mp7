@@ -1206,7 +1206,8 @@
   "Zr_GxJ8-SdA",
   "LK9ykyvrnMM",
   "Nif9Fc2IjAg",
-  "M8NUp-z63TU"
+  "M8NUp-z63TU",
+  "8_yNFDphBBQ"
  ],
  "historico": [
   {
@@ -14451,6 +14452,17 @@
    "palavras": 6981,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/034-the-church-which-is-his-body-ephesians-1-20-23.md",
+   "commit": "1f8c79cd"
+  },
+  {
+   "id": "8_yNFDphBBQ",
+   "tag": "#LJEE035",
+   "titulo": "The Final Consummation - Ephesians 1:19-23",
+   "fim": "2026-11-10 13:20:11",
+   "segundos": 9.0,
+   "palavras": 6505,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/035-the-final-consummation-ephesians-1-19-23.md",
    "commit": ""
   }
  ],
@@ -14778,13 +14790,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "M8NUp-z63TU",
-  "tag": "#LJEE034",
-  "titulo": "The Church which is His Body - Ephesians 1:20-23",
+  "msg_id": "8_yNFDphBBQ",
+  "tag": "#LJEE035",
+  "titulo": "The Final Consummation - Ephesians 1:19-23",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.1,
-  "inicio": "2026-11-10 13:19:42",
+  "size_mb": 85.4,
+  "inicio": "2026-11-10 13:20:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
