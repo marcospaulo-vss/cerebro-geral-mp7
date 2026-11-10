@@ -1459,7 +1459,8 @@
   "LhecftYi49w",
   "zcTPdWrXV9E",
   "tGWCI3G1evk",
-  "G4fe_Z5JKis"
+  "G4fe_Z5JKis",
+  "pf2Lj-ESHdU"
  ],
  "historico": [
   {
@@ -17487,11 +17488,21 @@
    "palavras": 855,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/044-noe-um-herdeiro-da-justica-gn-6-8-10-matthew-henry-1662-1714.md",
+   "commit": "148cc5c9"
+  },
+  {
+   "id": "pf2Lj-ESHdU",
+   "tag": "#MHGN045",
+   "titulo": "A Depravação do Mundo (Gn 6.11,12) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:07:32",
+   "segundos": 74.0,
+   "palavras": 518,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/045-a-depravacao-do-mundo-gn-6-11-12-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "pf2Lj-ESHdU": true,
   "3Go-1tOja6Y": true,
   "kP95z_3Sg0I": true,
   "A8L1DI9UsRY": true,
@@ -17815,13 +17826,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "G4fe_Z5JKis",
-  "tag": "#MHGN044",
-  "titulo": "Noé, um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714)",
+  "msg_id": "pf2Lj-ESHdU",
+  "tag": "#MHGN045",
+  "titulo": "A Depravação do Mundo (Gn 6.11,12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 13.9,
-  "inicio": "2026-11-10 15:04:27",
+  "size_mb": 9.6,
+  "inicio": "2026-11-10 15:06:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17829,6 +17840,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 2783,
- "whisper_proc_s": 443
+ "whisper_audio_s": 3099,
+ "whisper_proc_s": 511
 }
