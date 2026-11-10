@@ -809,7 +809,8 @@
   "_UMt8hf3RJw",
   "1Ua3Hiqg0z0",
   "BvjdjyuChCM",
-  "mPzmj0V66F4"
+  "mPzmj0V66F4",
+  "Y_p5vAvUbmw"
  ],
  "historico": [
   {
@@ -9687,6 +9688,17 @@
    "palavras": 1416,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/026-biblia-em-audio-thompson-mateus-capitulo-26.md",
+   "commit": "434a2bbf"
+  },
+  {
+   "id": "Y_p5vAvUbmw",
+   "tag": "#BTMT027",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 27",
+   "fim": "2026-11-10 10:34:25",
+   "segundos": 9.1,
+   "palavras": 1179,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/027-biblia-em-audio-thompson-mateus-capitulo-27.md",
    "commit": ""
   }
  ],
@@ -10009,13 +10021,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mPzmj0V66F4",
-  "tag": "#BTMT026",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 26",
+  "msg_id": "Y_p5vAvUbmw",
+  "tag": "#BTMT027",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 27",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 25.1,
-  "inicio": "2026-11-10 10:33:56",
+  "size_mb": 21.7,
+  "inicio": "2026-11-10 10:34:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
