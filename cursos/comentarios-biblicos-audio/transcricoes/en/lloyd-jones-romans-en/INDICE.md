@@ -339,7 +339,7 @@ atualizado: 2026-11-10
 | 328 | [Christian and The State (3) - The Christian & War - A Sermon on Romans 13:1-7](328-christian-and-the-state-3-the-christian-war-a-sermon-on-romans-13-1-7.md) | 48:25 | 7.445 | Legenda automática do YouTube (en-orig) |
 | 329 | [Church and The State (1) - A Sermon on Romans 13:1-7](329-church-and-the-state-1-a-sermon-on-romans-13-1-7.md) | 46:07 | 6.777 | Legenda automática do YouTube (en-orig) |
 | 330 | Church and The State (2) - A Sermon on Romans 13:1-7 | 47:51 | na fila | |
-| 331 | Church and The State (3) - A Sermon on Romans 13:1-7 | 49:57 | na fila | |
+| 331 | [Church and The State (3) - A Sermon on Romans 13:1-7](331-church-and-the-state-3-a-sermon-on-romans-13-1-7.md) | 49:57 | 7.676 | Legenda automática do YouTube (en-orig) |
 | 332 | Church and The State (4) - A Sermon on Romans 13:1-7 | 47:01 | na fila | |
 | 333 | Church and The State (5) - A Sermon on Romans 13:1-7 | 50:55 | na fila | |
 | 334 | Church and The State (6) - A Sermon on Romans 13:1-7 | 50:47 | na fila | |
