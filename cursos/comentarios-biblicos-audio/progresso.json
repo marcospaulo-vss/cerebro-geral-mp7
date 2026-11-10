@@ -972,7 +972,8 @@
   "pP02HIfrX8M",
   "_dAXiiTpKu4",
   "RMA4xXLOeDw",
-  "WOLDn0tyWJ4"
+  "WOLDn0tyWJ4",
+  "BahVlnGJOqM"
  ],
  "historico": [
   {
@@ -11643,6 +11644,17 @@
    "palavras": 7113,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/162-creation-delivered-a-sermon-on-romans-8-18-23.md",
+   "commit": "5d95c299"
+  },
+  {
+   "id": "BahVlnGJOqM",
+   "tag": "#LJRE163",
+   "titulo": "Paradise Regained - A Sermon on Romans 8:18-23",
+   "fim": "2026-11-10 11:46:24",
+   "segundos": 8.7,
+   "palavras": 8372,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/163-paradise-regained-a-sermon-on-romans-8-18-23.md",
    "commit": ""
   }
  ],
@@ -11966,13 +11978,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WOLDn0tyWJ4",
-  "tag": "#LJRE162",
-  "titulo": "Creation Delivered - A Sermon on Romans 8:18-23",
+  "msg_id": "BahVlnGJOqM",
+  "tag": "#LJRE163",
+  "titulo": "Paradise Regained - A Sermon on Romans 8:18-23",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.9,
-  "inicio": "2026-11-10 11:45:55",
+  "size_mb": 100.7,
+  "inicio": "2026-11-10 11:46:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
