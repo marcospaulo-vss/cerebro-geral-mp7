@@ -1380,7 +1380,8 @@
   "BquWGlykDo0",
   "SRXeQR_Sz4A",
   "QBlM7PlGmG4",
-  "t_k2Epa8GPo"
+  "t_k2Epa8GPo",
+  "kSxHN-QHMsk"
  ],
  "historico": [
   {
@@ -16539,6 +16540,17 @@
    "palavras": 6787,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/210-loins-girt-about-with-truth-a-sermon-on-ephesians-6-14.md",
+   "commit": "e4a0a928"
+  },
+  {
+   "id": "kSxHN-QHMsk",
+   "tag": "#LJEE211",
+   "titulo": "The Only Authority - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:26:02",
+   "segundos": 8.6,
+   "palavras": 6931,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/211-the-only-authority-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16868,13 +16880,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "t_k2Epa8GPo",
-  "tag": "#LJEE210",
-  "titulo": "Loins Girt About with Truth - A Sermon on Ephesians 6:14",
+  "msg_id": "kSxHN-QHMsk",
+  "tag": "#LJEE211",
+  "titulo": "The Only Authority - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.3,
-  "inicio": "2026-11-10 14:25:34",
+  "size_mb": 80.8,
+  "inicio": "2026-11-10 14:25:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
