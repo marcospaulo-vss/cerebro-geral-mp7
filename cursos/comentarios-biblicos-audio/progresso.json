@@ -1360,7 +1360,8 @@
   "MTIWQLKtRhY",
   "9jyvcT5RNZA",
   "a2vyC2TrpyU",
-  "brg3mQrgiAU"
+  "brg3mQrgiAU",
+  "XLHYtawiDtQ"
  ],
  "historico": [
   {
@@ -16299,6 +16300,17 @@
    "palavras": 7134,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/190-quenching-the-spirit-1-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "06d750de"
+  },
+  {
+   "id": "XLHYtawiDtQ",
+   "tag": "#LJEE191",
+   "titulo": "Quenching The Spirit (2) - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:14:08",
+   "segundos": 8.6,
+   "palavras": 7807,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/191-quenching-the-spirit-2-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16628,13 +16640,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "brg3mQrgiAU",
-  "tag": "#LJEE190",
-  "titulo": "Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13",
+  "msg_id": "XLHYtawiDtQ",
+  "tag": "#LJEE191",
+  "titulo": "Quenching The Spirit (2) - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.5,
-  "inicio": "2026-11-10 14:13:39",
+  "size_mb": 89.4,
+  "inicio": "2026-11-10 14:13:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
