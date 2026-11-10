@@ -1432,7 +1432,8 @@
   "wAaT-Qne3Bg",
   "DHY7h2OB64M",
   "BRoAWIpFJhA",
-  "MvMMyRFyBhg"
+  "MvMMyRFyBhg",
+  "GBQrgXy-Ato"
  ],
  "historico": [
   {
@@ -17163,6 +17164,17 @@
    "palavras": 79765,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full.md",
+   "commit": "ea45875f"
+  },
+  {
+   "id": "GBQrgXy-Ato",
+   "tag": "#LVCV003",
+   "titulo": "A Commentary on the Epistle to the Romans by John Calvin Part 3/3 | Full Audio Book",
+   "fim": "2026-11-10 14:48:40",
+   "segundos": 8.3,
+   "palavras": 4479,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/003-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-3-3-full.md",
    "commit": ""
   }
  ],
@@ -17492,13 +17504,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MvMMyRFyBhg",
-  "tag": "#LVCV002",
-  "titulo": "A Commentary on the Epistle to the Romans by John Calvin Part 2/3 | Full Audio Book",
+  "msg_id": "GBQrgXy-Ato",
+  "tag": "#LVCV003",
+  "titulo": "A Commentary on the Epistle to the Romans by John Calvin Part 3/3 | Full Audio Book",
   "modulo": "Calvino · Romanos, Gálatas, Efésios, Filipenses, Colossenses (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 803.4,
-  "inicio": "2026-11-10 14:48:11",
+  "size_mb": 45.2,
+  "inicio": "2026-11-10 14:48:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
