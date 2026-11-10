@@ -1496,7 +1496,8 @@
   "1uD0axkLRTM",
   "DHHXhYX19dg",
   "_jjzxZJ3tPY",
-  "9DHNBRdm6mY"
+  "9DHNBRdm6mY",
+  "WB898UWPyIA"
  ],
  "historico": [
   {
@@ -17931,11 +17932,21 @@
    "palavras": 1878,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/005-a-fuga-para-o-egito-mt-2-13-15-matthew-henry-1662-1714.md",
+   "commit": "9ba22d45"
+  },
+  {
+   "id": "WB898UWPyIA",
+   "tag": "#MHMT006",
+   "titulo": "A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:57:28",
+   "segundos": 235.7,
+   "palavras": 1917,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/006-a-matanca-dos-inocentes-mt-2-16-18-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "WB898UWPyIA": true,
   "Pc7lsSAYSCQ": true,
   "OdjwfDGwfTM": true,
   "viMD5s09FsM": true,
@@ -18222,13 +18233,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "9DHNBRdm6mY",
-  "tag": "#MHMT005",
-  "titulo": "A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714)",
+  "msg_id": "WB898UWPyIA",
+  "tag": "#MHMT006",
+  "titulo": "A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 26.2,
-  "inicio": "2026-11-10 16:49:17",
+  "size_mb": 27.7,
+  "inicio": "2026-11-10 16:53:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18236,6 +18247,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 26834,
- "whisper_proc_s": 6194
+ "whisper_audio_s": 27744,
+ "whisper_proc_s": 6424
 }

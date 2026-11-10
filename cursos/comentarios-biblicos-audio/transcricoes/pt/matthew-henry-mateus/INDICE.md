@@ -14,7 +14,7 @@ atualizado: 2026-11-10
 | 3 | [Os Magos do Oriente (Mt 2.1-8) - Matthew Henry (1662 - 1714)](003-os-magos-do-oriente-mt-2-1-8-matthew-henry-1662-1714.md) | 24:13 | 3.234 | Whisper local (large-v3-turbo) |
 | 4 | [Os Magos Adoram a Cristo (Mt 2.9-12) - Matthew Henry (1662 - 1714)](004-os-magos-adoram-a-cristo-mt-2-9-12-matthew-henry-1662-1714.md) | 14:13 | 1.767 | Whisper local (large-v3-turbo) |
 | 5 | [A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714)](005-a-fuga-para-o-egito-mt-2-13-15-matthew-henry-1662-1714.md) | 14:19 | 1.878 | Whisper local (large-v3-turbo) |
-| 6 | A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714) | 15:10 | na fila | |
+| 6 | [A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714)](006-a-matanca-dos-inocentes-mt-2-16-18-matthew-henry-1662-1714.md) | 15:10 | 1.917 | Whisper local (large-v3-turbo) |
 | 7 | A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714) | 13:07 | na fila | |
 | 8 | João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714) | 31:24 | na fila | |
 | 9 | A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714) | 24:46 | na fila | |
