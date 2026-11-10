@@ -827,7 +827,8 @@
   "JpiPxB9ceJQ",
   "8vDi9oTqTgQ",
   "Z4-O4dRRpFI",
-  "TRoTkQn1nEg"
+  "TRoTkQn1nEg",
+  "Dyf034oNhR4"
  ],
  "historico": [
   {
@@ -9903,6 +9904,17 @@
    "palavras": 5920,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/016-called-to-preach-a-sermon-on-romans-1-7-15.md",
+   "commit": "e502f7f2"
+  },
+  {
+   "id": "Dyf034oNhR4",
+   "tag": "#LJRE017",
+   "titulo": "Serving God - A Sermon on Romans 1:7-15",
+   "fim": "2026-11-10 10:40:36",
+   "segundos": 8.6,
+   "palavras": 6577,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/017-serving-god-a-sermon-on-romans-1-7-15.md",
    "commit": ""
   }
  ],
@@ -10225,13 +10237,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TRoTkQn1nEg",
-  "tag": "#LJRE016",
-  "titulo": "Called to Preach - A Sermon on Romans 1:7-15",
+  "msg_id": "Dyf034oNhR4",
+  "tag": "#LJRE017",
+  "titulo": "Serving God - A Sermon on Romans 1:7-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.5,
-  "inicio": "2026-11-10 10:40:06",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 10:40:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
