@@ -1025,7 +1025,8 @@
   "L8hfmaqbrXM",
   "8eyf11TK4xs",
   "ugt4lUCuzLw",
-  "RB7tflgC_1s"
+  "RB7tflgC_1s",
+  "msbxoYq57b0"
  ],
  "historico": [
   {
@@ -12279,6 +12280,17 @@
    "palavras": 6300,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/215-god-s-glory-revealed-1-a-sermon-on-romans-9-19-24.md",
+   "commit": "f51b36ef"
+  },
+  {
+   "id": "msbxoYq57b0",
+   "tag": "#LJRE216",
+   "titulo": "God's Glory Revealed (2) - A Sermon on Romans 9:19-24",
+   "fim": "2026-11-10 12:05:15",
+   "segundos": 9.4,
+   "palavras": 7573,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/216-god-s-glory-revealed-2-a-sermon-on-romans-9-19-24.md",
    "commit": ""
   }
  ],
@@ -12602,13 +12614,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "RB7tflgC_1s",
-  "tag": "#LJRE215",
-  "titulo": "God's Glory Revealed (1) - A Sermon on Romans 9:19-24",
+  "msg_id": "msbxoYq57b0",
+  "tag": "#LJRE216",
+  "titulo": "God's Glory Revealed (2) - A Sermon on Romans 9:19-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.6,
-  "inicio": "2026-11-10 12:04:44",
+  "size_mb": 96.6,
+  "inicio": "2026-11-10 12:05:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
