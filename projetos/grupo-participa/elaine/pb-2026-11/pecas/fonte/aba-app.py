@@ -25,24 +25,29 @@ for p in pecas:
     h = (f'<h1>{html.escape(p["tit"])}</h1><p><b>Canal:</b> app do Patrimônio Brasil (notificação, só texto). Envio pelo painel do app.</p>'
          '<table cellpadding="14" style="width:100%"><tr><td style="background:#f6f6f6;border-left:4px solid #EF7D00">'
          f'<p><b>Título:</b> {html.escape(p["titulo"])}</p><p><b>Texto:</b> {html.escape(p["texto"])}</p><p><b>Botão:</b> {html.escape(p["botao"])} → {p["link"]}</p></td></tr></table>')
+    foto = re.search(r'imagens/(pb_[\w]+\.jpg)`(?: \(Drive ([\w-]+)\))?', p['corpo'])
+    if foto:
+        h += f'<h2>Prévia da foto do aviso</h2><p><img src="https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/{foto.group(1)}" width="480"></p>'
+        if foto.group(2): h += f'<p><a href="https://drive.google.com/file/d/{foto.group(2)}/view">Abrir a foto no Drive</a> (1600 × 900)</p>'
+    else: h += '<p>Sem foto.</p>'
     f = os.path.join(tmp, p['cod'] + '.html'); open(f, 'w').write(f'<html><head><meta charset="utf-8"></head><body>{ent(h)}</body></html>')
     p['doc'] = ponte('doc_html', PASTA, f'{p["tit"]} · app', f)['id']; print(p['cod'], p['doc'], flush=True)
 DATA = {'1': ('CPL 1', '09/11/2026'), '2': ('CPL 2', '10/11/2026'), '3': ('CPL 3', '11/11/2026')}
 CAB = ['ETAPA', 'DATA', 'HORÁRIO', 'PEÇA / CAMPANHA', 'LINK', 'PÚBLICO / LISTA', 'COPY', 'HORÁRIO REAL', 'TESTE', 'STATUS', 'ENVIADOS', 'ENTREGUES', '% ENTREGA', 'ABERTOS', '% ABERTURA', 'CLIQUES', '% CLIQUE', 'FALHAS', '% FALHAS', 'CUSTO (R$)', 'OBSERVAÇÃO']
 ST = {'CPL1-APP-01': ('17:05', 'ENVIADO', 'Enviado pelo painel do app pelo Marcos Paulo (horário do envio a confirmar). Com a arte horizontal pb_cpl1_app_hoje.jpg.'),
-      'CPL2-APP-01': ('', 'APROVADO', 'Texto pronto (pedido do Marcos Paulo, 10/11, sem imagem); envio pelo painel do app com o Marcos Paulo.')}
+      'CPL2-APP-01': ('', 'REVISÃO', 'Refeito às 15h20 (foto de calculadora, mais sobre o evento); envio pelo painel do app com o Marcos Paulo.')}
 linhas = [['📱 APP · Seminário Patrimônio Brasil'] + [''] * 20,
           ['Como ler: uma linha por aviso no app do PB (notificação no celular, só texto) · envio pelo painel do app, com o Marcos Paulo · título, texto e botão no Google Doc da coluna COPY · STATUS: escolha no menu da coluna J'] + [''] * 20,
           ['="📱 APP: "&COUNTIF(J7:J60;"ENVIADO")&" enviados · "&COUNTIF(J7:J60;"REVISÃO")&" em revisão · "&COUNTIF(J7:J60;"APROVADO")&" aprovados"'] + [''] * 20, [''] * 21,
           ['🟣 1 · ENCONTROS · 09, 10 e 11/11'] + [''] * 20, CAB]
 for p in pecas:
     l = len(linhas) + 1; real, st, obs = ST.get(p['cod'], ('', 'REVISÃO', 'Copy em revisão (padrão do CPL 2). Envio pelo painel do app.'))
-    linhas.append([DATA[p['n']][0], DATA[p['n']][1], p['hora'], p['peca'], f'=HYPERLINK("{p["link"]}";"🔗 {DATA[p["n"]][0]} · YouTube")', 'Quem tem o app do PB',
-                   f'=HYPERLINK("https://docs.google.com/document/d/{p["doc"]}/edit";"📄 abrir copy")', real, '', st, '', '', '', '', '',
+    linhas.append([DATA[p['n']][0], "'" + DATA[p['n']][1], "'" + (real if p['cod'] == 'CPL1-APP-01' else p['hora']), p['peca'] if p['cod'] != 'CPL1-APP-01' else 'É hoje', f'=HYPERLINK("{p["link"]}";"🔗 {DATA[p["n"]][0]} · YouTube")', 'Quem tem o app do PB',
+                   f'=HYPERLINK("https://docs.google.com/document/d/{p["doc"]}/edit";"📄 abrir copy")', ("'" + real + ' (a confirmar)') if real else '', '', st, '', '', '', '', '',
                    f'=IFERROR(VALUE(VLOOKUP("{p["link"].rsplit("/", 1)[1]}";PAINEL!$Y:$Z;2;0));"")', '', '', '', 'R$ 0,00', f'Título: {p["titulo"]} · {obs}'])
 linhas += [[''] * 21, ['⚪ 2 · REPLAY E TREPLAY · 12 e 13/11 (a definir com o time)'] + [''] * 20, CAB,
-           ['REPLAY', '12/11/2026', 'a definir', 'Replay no ar · assista enquanto está disponível', '[LINK_REPLAY]', 'Quem tem o app do PB', 'A ESCREVER', '', '', 'PENDENTE', '', '', '', '', '', '', '', '', '', 'R$ 0,00', 'Falta o link do replay e o horário.'],
-           ['TREPLAY', '13/11/2026', 'a definir', 'Última chance de assistir', '[LINK_TREPLAY]', 'Quem tem o app do PB', 'A ESCREVER', '', '', 'PENDENTE', '', '', '', '', '', '', '', '', '', 'R$ 0,00', 'Falta o link e o horário.']]
+           ['REPLAY', "'12/11/2026", 'a definir', 'Replay no ar · assista enquanto está disponível', '[LINK_REPLAY]', 'Quem tem o app do PB', 'A ESCREVER', '', '', 'PENDENTE', '', '', '', '', '', '', '', '', '', 'R$ 0,00', 'Falta o link do replay e o horário.'],
+           ['TREPLAY', "'13/11/2026", 'a definir', 'Última chance de assistir', '[LINK_TREPLAY]', 'Quem tem o app do PB', 'A ESCREVER', '', '', 'PENDENTE', '', '', '', '', '', '', '', '', '', 'R$ 0,00', 'Falta o link e o horário.']]
 ponte('limpar', PLAN, 'APP!A1:U60')
 ponte('gravar', PLAN, f'APP!A1:U{len(linhas)}', json.dumps(linhas, ensure_ascii=False))
 print('aba ok', len(linhas))
