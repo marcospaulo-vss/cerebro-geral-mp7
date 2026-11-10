@@ -1127,7 +1127,8 @@
   "V1H2pQvq4Hs",
   "qBGbl7jmO24",
   "Hx2-ZXnDUek",
-  "ffm_yKv9FgE"
+  "ffm_yKv9FgE",
+  "g6Sd8yC7mQc"
  ],
  "historico": [
   {
@@ -13503,6 +13504,17 @@
    "palavras": 7735,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/318-practical-christianity-1-a-sermon-on-romans-12-14-15.md",
+   "commit": "18bfa2f5"
+  },
+  {
+   "id": "g6Sd8yC7mQc",
+   "tag": "#LJRE319",
+   "titulo": "Practical Christianity (2) - A Sermon on Romans 12:15-16",
+   "fim": "2026-11-10 12:52:08",
+   "segundos": 9.1,
+   "palavras": 7974,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/319-practical-christianity-2-a-sermon-on-romans-12-15-16.md",
    "commit": ""
   }
  ],
@@ -13827,13 +13839,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ffm_yKv9FgE",
-  "tag": "#LJRE318",
-  "titulo": "Practical Christianity (1) - A Sermon on Romans 12:14-15",
+  "msg_id": "g6Sd8yC7mQc",
+  "tag": "#LJRE319",
+  "titulo": "Practical Christianity (2) - A Sermon on Romans 12:15-16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.5,
-  "inicio": "2026-11-10 12:51:36",
+  "size_mb": 93.5,
+  "inicio": "2026-11-10 12:51:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
