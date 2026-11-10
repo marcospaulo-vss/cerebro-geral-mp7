@@ -965,7 +965,8 @@
   "nrzcyCP9xAM",
   "da5vFrRtAj4",
   "6sGqJhIBNHY",
-  "n2mXLK4F4xo"
+  "n2mXLK4F4xo",
+  "cdrRZI6FeAE"
  ],
  "historico": [
   {
@@ -11559,6 +11560,17 @@
    "palavras": 7435,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/155-heirs-according-to-the-promise-a-sermon-on-romans-8-17.md",
+   "commit": "d651ae18"
+  },
+  {
+   "id": "cdrRZI6FeAE",
+   "tag": "#LJRE156",
+   "titulo": "Heirs of God - A Sermon on Romans 8:17",
+   "fim": "2026-11-10 11:44:04",
+   "segundos": 9.5,
+   "palavras": 7004,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/156-heirs-of-god-a-sermon-on-romans-8-17.md",
    "commit": ""
   }
  ],
@@ -11882,13 +11894,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "n2mXLK4F4xo",
-  "tag": "#LJRE155",
-  "titulo": "Heirs According to the Promise - A Sermon on Romans 8:17",
+  "msg_id": "cdrRZI6FeAE",
+  "tag": "#LJRE156",
+  "titulo": "Heirs of God - A Sermon on Romans 8:17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.4,
-  "inicio": "2026-11-10 11:43:35",
+  "size_mb": 84.4,
+  "inicio": "2026-11-10 11:43:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
