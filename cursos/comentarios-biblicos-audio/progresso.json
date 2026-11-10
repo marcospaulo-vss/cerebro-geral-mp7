@@ -934,7 +934,8 @@
   "9oKyWVyED54",
   "cgq64M-tQoU",
   "ADeZZ1kSsmg",
-  "4UIjMF7C18Q"
+  "4UIjMF7C18Q",
+  "_Xh5CgSyAd0"
  ],
  "historico": [
   {
@@ -11187,6 +11188,17 @@
    "palavras": 7960,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/124-jesus-our-sinless-saviour-a-sermon-on-romans-8-3-4.md",
+   "commit": "c9bef5c6"
+  },
+  {
+   "id": "_Xh5CgSyAd0",
+   "tag": "#LJRE125",
+   "titulo": "Christ's Sacrifice Condemns Sin - A Sermon on Romans 8:3-4",
+   "fim": "2026-11-10 11:33:18",
+   "segundos": 9.4,
+   "palavras": 8207,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/125-christ-s-sacrifice-condemns-sin-a-sermon-on-romans-8-3-4.md",
    "commit": ""
   }
  ],
@@ -11510,13 +11522,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4UIjMF7C18Q",
-  "tag": "#LJRE124",
-  "titulo": "Jesus: Our Sinless Saviour - A Sermon on Romans 8:3-4",
+  "msg_id": "_Xh5CgSyAd0",
+  "tag": "#LJRE125",
+  "titulo": "Christ's Sacrifice Condemns Sin - A Sermon on Romans 8:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 100.3,
-  "inicio": "2026-11-10 11:32:47",
+  "size_mb": 98.2,
+  "inicio": "2026-11-10 11:33:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
