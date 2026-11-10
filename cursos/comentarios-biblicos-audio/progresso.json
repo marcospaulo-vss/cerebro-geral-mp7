@@ -1322,7 +1322,8 @@
   "7uXpm7WSTR0",
   "5DPPnwwnylc",
   "iwXTuUQCL2A",
-  "4bm-17tWKWk"
+  "4bm-17tWKWk",
+  "zvpohtweIyk"
  ],
  "historico": [
   {
@@ -15843,6 +15844,17 @@
    "palavras": 7723,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/152-the-analogy-of-the-body-a-sermon-on-ephesians-5-22-24.md",
+   "commit": "5382bf9e"
+  },
+  {
+   "id": "zvpohtweIyk",
+   "tag": "#LJEE153",
+   "titulo": "True Love - A Sermon on Ephesians 5:25-33",
+   "fim": "2026-11-10 14:01:01",
+   "segundos": 9.0,
+   "palavras": 6417,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/153-true-love-a-sermon-on-ephesians-5-25-33.md",
    "commit": ""
   }
  ],
@@ -16172,13 +16184,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4bm-17tWKWk",
-  "tag": "#LJEE152",
-  "titulo": "The Analogy of the Body - A Sermon on Ephesians 5:22-24",
+  "msg_id": "zvpohtweIyk",
+  "tag": "#LJEE153",
+  "titulo": "True Love - A Sermon on Ephesians 5:25-33",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.6,
-  "inicio": "2026-11-10 14:00:30",
+  "size_mb": 81.5,
+  "inicio": "2026-11-10 14:00:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
