@@ -1412,7 +1412,8 @@
   "wmu_skEQeNA",
   "onMbhIsL8aE",
   "h7rb4Vxjh2w",
-  "IpSkklf7-hM"
+  "IpSkklf7-hM",
+  "S8-iYVxq6YY"
  ],
  "historico": [
   {
@@ -16923,6 +16924,17 @@
    "palavras": 8270,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/011-shape-of-the-sermon-a-lecture-on-sermon-structure.md",
+   "commit": "5d1dd670"
+  },
+  {
+   "id": "S8-iYVxq6YY",
+   "tag": "#LJPE012",
+   "titulo": "Illustrations, Eloquence, and Humour - A Lecture on the Freedom and Responsibility of the Preacher",
+   "fim": "2026-11-10 14:36:47",
+   "segundos": 8.7,
+   "palavras": 8446,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/012-illustrations-eloquence-and-humour-a-lecture-on-the-freedom-and-respon.md",
    "commit": ""
   }
  ],
@@ -17252,13 +17264,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "IpSkklf7-hM",
-  "tag": "#LJPE011",
-  "titulo": "Shape of the Sermon – A Lecture on Sermon Structure",
+  "msg_id": "S8-iYVxq6YY",
+  "tag": "#LJPE012",
+  "titulo": "Illustrations, Eloquence, and Humour - A Lecture on the Freedom and Responsibility of the Preacher",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.0,
-  "inicio": "2026-11-10 14:36:20",
+  "size_mb": 98.1,
+  "inicio": "2026-11-10 14:36:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
