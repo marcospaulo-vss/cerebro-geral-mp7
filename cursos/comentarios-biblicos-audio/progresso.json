@@ -885,7 +885,8 @@
   "TKEbjZoDe2I",
   "P8osY1-S8gE",
   "sjCWY3cKEw0",
-  "swCOcpTF1l4"
+  "swCOcpTF1l4",
+  "fMqb9Ac7yxo"
  ],
  "historico": [
   {
@@ -10599,6 +10600,17 @@
    "palavras": 5587,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/074-grace-so-rich-and-free-a-sermon-on-romans-5-6-11.md",
+   "commit": "fd9f9ada"
+  },
+  {
+   "id": "fMqb9Ac7yxo",
+   "tag": "#LJRE075",
+   "titulo": "Justified by God - A Sermon on Romans 5:9-10",
+   "fim": "2026-11-10 11:05:35",
+   "segundos": 8.9,
+   "palavras": 6202,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/075-justified-by-god-a-sermon-on-romans-5-9-10.md",
    "commit": ""
   }
  ],
@@ -10921,13 +10933,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "swCOcpTF1l4",
-  "tag": "#LJRE074",
-  "titulo": "Grace; So Rich and Free - A Sermon on Romans 5:6-11",
+  "msg_id": "fMqb9Ac7yxo",
+  "tag": "#LJRE075",
+  "titulo": "Justified by God - A Sermon on Romans 5:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 72.5,
-  "inicio": "2026-11-10 11:05:07",
+  "size_mb": 82.9,
+  "inicio": "2026-11-10 11:05:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
