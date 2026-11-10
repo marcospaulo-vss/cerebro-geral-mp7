@@ -235,7 +235,7 @@ atualizado: 2026-11-10
 | 224 | [True and False Zeal - A Sermon on Romans 10:1-2](224-true-and-false-zeal-a-sermon-on-romans-10-1-2.md) | 57:35 | 8.891 | Legenda automática do YouTube (en-orig) |
 | 225 | [Knowledge of the Truth - A Sermon on Romans 10:3](225-knowledge-of-the-truth-a-sermon-on-romans-10-3.md) | 51:13 | 7.790 | Legenda automática do YouTube (en-orig) |
 | 226 | [Submit to God's Righteousness - A Sermon on Romans 10:1-3](226-submit-to-god-s-righteousness-a-sermon-on-romans-10-1-3.md) | 1:00:15 | 8.816 | Legenda automática do YouTube (en-orig) |
-| 227 | Christ, the End of the Law - A Sermon on Romans 10:4 | 50:17 | na fila | |
+| 227 | [Christ. the End of the Law - A Sermon on Romans 10:4](227-christ-the-end-of-the-law-a-sermon-on-romans-10-4.md) | 50:17 | 7.413 | Legenda automática do YouTube (en-orig) |
 | 228 | Righteousness by Law - A Sermon on Romans 10:5 | 49:09 | na fila | |
 | 229 | Righteousness by Faith - A Sermon on Romans 10:5-8 | 50:33 | na fila | |
 | 230 | Jesus is Lord (1) - A Sermon on Romans 10:9-10 | 51:33 | na fila | |
