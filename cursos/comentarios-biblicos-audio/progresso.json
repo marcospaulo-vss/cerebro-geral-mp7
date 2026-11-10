@@ -953,7 +953,8 @@
   "rWuZrwb-NiE",
   "UGcvVJYAJBc",
   "E4X4z0RPzwY",
-  "OnPFpmu53ug"
+  "OnPFpmu53ug",
+  "fMyzC4GWLb8"
  ],
  "historico": [
   {
@@ -11415,6 +11416,17 @@
    "palavras": 7301,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/143-sons-of-god-a-sermon-on-romans-8-15.md",
+   "commit": "a20eac3d"
+  },
+  {
+   "id": "fMyzC4GWLb8",
+   "tag": "#LJRE144",
+   "titulo": "The Spirit of Adoption - A Sermon on Romans 8:15",
+   "fim": "2026-11-10 11:39:53",
+   "segundos": 8.7,
+   "palavras": 8016,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/144-the-spirit-of-adoption-a-sermon-on-romans-8-15.md",
    "commit": ""
   }
  ],
@@ -11738,13 +11750,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "OnPFpmu53ug",
-  "tag": "#LJRE143",
-  "titulo": "Sons of God - A Sermon on Romans 8:15",
+  "msg_id": "fMyzC4GWLb8",
+  "tag": "#LJRE144",
+  "titulo": "The Spirit of Adoption - A Sermon on Romans 8:15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.5,
-  "inicio": "2026-11-10 11:39:22",
+  "size_mb": 101.0,
+  "inicio": "2026-11-10 11:39:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
