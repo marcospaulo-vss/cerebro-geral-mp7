@@ -13,7 +13,7 @@ atualizado: 2026-11-10
 | 2 | The Treasury of David, Vol. 3 (Abridged) by Charles H. SPURGEON Part 2/2 · Full Audio Book | 5:11:29 | na fila | |
 | 3 | The Treasury of David, Vol. 1 (Abridged) by Charles H. SPURGEON Part 2/2 · Full Audio Book | 5:01:16 | na fila | |
 | 4 | [The Treasury of David. Vol. 6 (Abridged) by Charles H. SPURGEON Part 2/2 · Full Audio Book](004-the-treasury-of-david-vol-6-abridged-by-charles-h-spurgeon-part-2-2-fu.md) | 2:25:33 | 21.839 | Legenda automática do YouTube (en-orig) |
-| 5 | The Treasury of David, Vol. 2 (Abridged) by Charles H. SPURGEON Part 2/3 · Full Audio Book | 7:36:26 | na fila | |
+| 5 | [The Treasury of David. Vol. 2 (Abridged) by Charles H. SPURGEON Part 2/3 · Full Audio Book](005-the-treasury-of-david-vol-2-abridged-by-charles-h-spurgeon-part-2-3-fu.md) | 7:36:26 | 56.076 | Legenda automática do YouTube (en-orig) |
 | 6 | The Treasury of David, Vol. 6 (Abridged) by Charles H. SPURGEON Part 1/2 · Full Audio Book | 7:16:26 | na fila | |
 | 7 | The Treasury of David, Vol. 2 (Abridged) by Charles H. SPURGEON Part 3/3 · Full Audio Book | 18:04 | na fila | |
 | 8 | The Treasury of David, Vol. 2 (Abridged) by Charles H. SPURGEON Part 1/3 · Full Audio Book | 7:24:06 | na fila | |
