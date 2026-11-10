@@ -1037,7 +1037,8 @@
   "y60JaZLWXMo",
   "NneOR-xWzWk",
   "NUoQ-3RMmeI",
-  "yP7UdHjbW14"
+  "yP7UdHjbW14",
+  "3XHjJJmYynw"
  ],
  "historico": [
   {
@@ -12423,6 +12424,17 @@
    "palavras": 7413,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/227-christ-the-end-of-the-law-a-sermon-on-romans-10-4.md",
+   "commit": "2561d405"
+  },
+  {
+   "id": "3XHjJJmYynw",
+   "tag": "#LJRE228",
+   "titulo": "Righteousness by Law - A Sermon on Romans 10:5",
+   "fim": "2026-11-10 12:10:33",
+   "segundos": 10.7,
+   "palavras": 7632,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/228-righteousness-by-law-a-sermon-on-romans-10-5.md",
    "commit": ""
   }
  ],
@@ -12746,13 +12758,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "yP7UdHjbW14",
-  "tag": "#LJRE227",
-  "titulo": "Christ, the End of the Law - A Sermon on Romans 10:4",
+  "msg_id": "3XHjJJmYynw",
+  "tag": "#LJRE228",
+  "titulo": "Righteousness by Law - A Sermon on Romans 10:5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.1,
-  "inicio": "2026-11-10 12:10:02",
+  "size_mb": 90.0,
+  "inicio": "2026-11-10 12:10:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
