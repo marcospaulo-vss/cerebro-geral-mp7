@@ -20,6 +20,9 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 | Fluxo n8n de entrada | [holding-total-2026-11] ONBOARDING · COMPRADOR → TEMPLATE · Infobip 7946, webhook /webhook/ht33-on-entrada-78d4fe0314e3 | Ativo. Normaliza o telefone, respeita quem saiu e quem já recebeu, e só marca como enviado quando a Infobip aceita |
 | Fluxo n8n dos botões | [holding-total-2026-11] ONBOARDING · BOTÕES · Infobip 7946, webhook /webhook/ht33-on-botoes-7cf025a21398 | Ativo. HT33_GRUPO manda as informações e o botão do grupo. HT33_SAIR confirma a saída e guarda o número |
 | Roteador da Infobip | [infobip] ROTEADOR · botões 7946: os botões HT33_ vão para o fluxo dos botões | Atualizado em 10/11. Os MP0911_ e o porteiro continuam como estavam |
+| Planilha de mensageria | [holding-total-2026-11] MENSAGERIA · Imersão Online Holding Total (1z8TQ50Kv2KgT8aH_fbNBwzWPfBSErAclUk2i6l37UZg) | Criada a partir da live 09/11, limpa e preenchida com o HT33 |
+| Planilha de onboarding | [holding-total-2026-11] ONBOARDING · compradores, API e grupo (1DjN7qa2EeW90I-WUMQ2yGd1fvhYm4yGD65ZxL6M1Kfo) | Atualizada pelo n8n I4Mo5Z3pgp9tkboI a cada 15 min (:07, :22, :37, :52) |
+| Compradores | [HT 33] VENDAS HOLDING TOTAL (Victor Hugo, só leitura), aba Vendas Aprovadas; entradas no grupo na aba Ingressos Whatsapp | Fonte do onboarding |
 | Tabelas n8n | ht33_onboarding_enviados, ht33_onboarding_cliques e ht33_saida | Criadas |
 
 ## Diário
@@ -30,9 +33,12 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 - 10/11, 16h13: pedido dele: foto com "20/11" e nome "Imersão Online Holding Total", pelo 1410.
 - 10/11, 15h20: onboarding por API montado (lista, template, link, fluxos, roteador e automação). Teste do clique em Entrar no grupo simulado para o 1203: a Infobip aceitou a mensagem livre.
 
+- 10/11, 16h36: planilhas de mensageria e de onboarding criadas; painel do onboarding no ar. Envio automático a compradores novos desligado (ENVIO_LIGADO = false) até aprovar o template.
+
 ## Pendências
 
 - Aprovação do template ht33_on_u1. Depois dela, teste completo no 1203 e ativação da automação 650.
 - Hotmart → lista 709: falta a integração dos compradores (Victor Hugo).
 - Confirmar o horário dos três dias e a plataforma (Zoom ou Óbvio). A mensagem 2 ainda não traz horário.
+- Ligar ENVIO_LIGADO no nó Compradores novos (I4Mo5Z3pgp9tkboI) depois da aprovação do template e do teste no 1203.
 - Admins do grupo que faltam: 0541, 5975 e 6209.
