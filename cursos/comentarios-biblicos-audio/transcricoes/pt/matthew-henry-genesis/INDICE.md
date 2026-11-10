@@ -60,7 +60,7 @@ atualizado: 2026-11-10
 | 49 | [O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714)](049-o-diluvio-gn-7-5-10-matthew-henry-1662-1714.md) | 05:02 | 546 | Whisper local (large-v3-turbo) |
 | 50 | [O Dilúvio (Gn 7.11.12) - Matthew Henry (1662 - 1714)](050-o-diluvio-gn-7-11-12-matthew-henry-1662-1714.md) | 10:49 | 1.287 | Whisper local (large-v3-turbo) |
 | 51 | [O Dilúvio (Gn 7.13-16) - Matthew Henry (1662 - 1714)](051-o-diluvio-gn-7-13-16-matthew-henry-1662-1714.md) | 09:10 | 966 | Whisper local (large-v3-turbo) |
-| 52 | O Dilúvio (Gn 7.17-20) - Matthew Henry (1662 - 1714) | 06:15 | na fila | |
+| 52 | [O Dilúvio (Gn 7.17-20) - Matthew Henry (1662 - 1714)](052-o-diluvio-gn-7-17-20-matthew-henry-1662-1714.md) | 06:15 | 625 | Whisper local (large-v3-turbo) |
 | 53 | O Dilúvio (Gn 7.21-24) - Matthew Henry (1662 - 1714) | 13:05 | na fila | |
 | 54 | A Terra Torna-se Seca (Gn 8.1-3) - Matthew Henry (1662 - 1714) | 09:34 | na fila | |
 | 55 | A Terra Torna-se Seca (Gn 8.4,5) - Matthew Henry (1662 - 1714) | 03:54 | na fila | |
