@@ -1212,7 +1212,8 @@
   "KMnBZmquUpk",
   "ZgWPFR8s8Nc",
   "RyTJbDCUlIQ",
-  "Oq8Q479SJ9s"
+  "Oq8Q479SJ9s",
+  "67przaXLEEk"
  ],
  "historico": [
   {
@@ -14523,6 +14524,17 @@
    "palavras": 6083,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/041-but-god-2-ephesians-2-4.md",
+   "commit": "4eff548e"
+  },
+  {
+   "id": "67przaXLEEk",
+   "tag": "#LJEE042",
+   "titulo": "'But God': The Christian Message to the World - Ephesians 2:4",
+   "fim": "2026-11-10 13:22:27",
+   "segundos": 8.5,
+   "palavras": 6931,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/042-but-god-the-christian-message-to-the-world-ephesians-2-4.md",
    "commit": ""
   }
  ],
@@ -14851,13 +14863,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Oq8Q479SJ9s",
-  "tag": "#LJEE041",
-  "titulo": "'But God ...' (2) - Ephesians 2:4",
+  "msg_id": "67przaXLEEk",
+  "tag": "#LJEE042",
+  "titulo": "'But God': The Christian Message to the World - Ephesians 2:4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.9,
-  "inicio": "2026-11-10 13:21:59",
+  "size_mb": 90.5,
+  "inicio": "2026-11-10 13:22:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
