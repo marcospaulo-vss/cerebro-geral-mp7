@@ -1200,7 +1200,8 @@
   "2ZoMWROAdRk",
   "lX166fKp_Js",
   "Q3uxwL971_c",
-  "Fha7JGhJb4U"
+  "Fha7JGhJb4U",
+  "FdxPV9tIwZI"
  ],
  "historico": [
   {
@@ -14380,6 +14381,17 @@
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/028-the-christian-s-knowledge-of-god-ephesians-1-17.md",
    "commit": ""
+  },
+  {
+   "id": "FdxPV9tIwZI",
+   "tag": "#LJEE029",
+   "titulo": "The Hope of His Calling - Ephesians 1:18",
+   "fim": "2026-11-10 13:18:03",
+   "segundos": 9.0,
+   "palavras": 7061,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/029-the-hope-of-his-calling-ephesians-1-18.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -14706,13 +14718,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Fha7JGhJb4U",
-  "tag": "#LJEE028",
-  "titulo": "The Christian's Knowledge of God - Ephesians 1:17",
+  "msg_id": "FdxPV9tIwZI",
+  "tag": "#LJEE029",
+  "titulo": "The Hope of His Calling - Ephesians 1:18",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.1,
-  "inicio": "2026-11-10 13:17:34",
+  "size_mb": 91.1,
+  "inicio": "2026-11-10 13:17:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

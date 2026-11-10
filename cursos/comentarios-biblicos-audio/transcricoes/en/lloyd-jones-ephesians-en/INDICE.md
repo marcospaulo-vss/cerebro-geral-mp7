@@ -37,7 +37,7 @@ atualizado: 2026-11-10
 | 26 | [Tests of Christian Profession - Ephesians 1:15-16](026-tests-of-christian-profession-ephesians-1-15-16.md) | 46:15 | 7.158 | Legenda automática do YouTube (en-orig) |
 | 27 | [The Father of Glory - Ephesians 1:17](027-the-father-of-glory-ephesians-1-17.md) | 42:47 | 6.309 | Legenda automática do YouTube (en-orig) |
 | 28 | [The Christian's Knowledge of God - Ephesians 1:17](028-the-christian-s-knowledge-of-god-ephesians-1-17.md) | 45:57 | 6.543 | Legenda automática do YouTube (en-orig) |
-| 29 | The Hope of His Calling - Ephesians 1:18 | 49:45 | na fila | |
+| 29 | [The Hope of His Calling - Ephesians 1:18](029-the-hope-of-his-calling-ephesians-1-18.md) | 49:45 | 7.061 | Legenda automática do YouTube (en-orig) |
 | 30 | Riches of His Inheritance - Ephesians 1:18 | 46:49 | na fila | |
 | 31 | The Greatness of His Power - Ephesians 1:19-20 | 44:51 | na fila | |
 | 32 | Power to us-ward Who Believe - Ephesians 1:19-23 | 44:05 | na fila | |
