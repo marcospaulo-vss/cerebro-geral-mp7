@@ -970,7 +970,8 @@
   "c1yP68VBNqQ",
   "vYHgY8VOtMY",
   "pP02HIfrX8M",
-  "_dAXiiTpKu4"
+  "_dAXiiTpKu4",
+  "RMA4xXLOeDw"
  ],
  "historico": [
   {
@@ -11619,6 +11620,17 @@
    "palavras": 7974,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/160-a-share-in-the-glory-a-sermon-on-romans-8-18.md",
+   "commit": "22949fa2"
+  },
+  {
+   "id": "RMA4xXLOeDw",
+   "tag": "#LJRE161",
+   "titulo": "Minimising Suffering - A Sermon on Romans 8:18-23",
+   "fim": "2026-11-10 11:45:44",
+   "segundos": 8.3,
+   "palavras": 7539,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/161-minimising-suffering-a-sermon-on-romans-8-18-23.md",
    "commit": ""
   }
  ],
@@ -11942,13 +11954,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_dAXiiTpKu4",
-  "tag": "#LJRE160",
-  "titulo": "A Share in the Glory - A Sermon on Romans 8:18",
+  "msg_id": "RMA4xXLOeDw",
+  "tag": "#LJRE161",
+  "titulo": "Minimising Suffering - A Sermon on Romans 8:18-23",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.5,
-  "inicio": "2026-11-10 11:45:16",
+  "size_mb": 88.8,
+  "inicio": "2026-11-10 11:45:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
