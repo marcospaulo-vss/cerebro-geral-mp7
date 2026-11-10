@@ -1290,7 +1290,8 @@
   "kpkENXiFsC0",
   "P14P8FHU3cY",
   "07kGhe3S-aA",
-  "rpejtwgxYGE"
+  "rpejtwgxYGE",
+  "pcQbqeSfwE4"
  ],
  "historico": [
   {
@@ -15459,6 +15460,17 @@
    "palavras": 6719,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/119-darkness-and-light-a-sermon-on-ephesians-4-17-19.md",
+   "commit": "cd9c943e"
+  },
+  {
+   "id": "pcQbqeSfwE4",
+   "tag": "#LJEE120",
+   "titulo": "Hearing and Learning Christ - A Sermon on Ephesians 4:20-21",
+   "fim": "2026-11-10 13:49:36",
+   "segundos": 10.3,
+   "palavras": 6634,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/120-hearing-and-learning-christ-a-sermon-on-ephesians-4-20-21.md",
    "commit": ""
   }
  ],
@@ -15787,13 +15799,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rpejtwgxYGE",
-  "tag": "#LJEE119",
-  "titulo": "Darkness and Light - A Sermon on Ephesians 4:17-19",
+  "msg_id": "pcQbqeSfwE4",
+  "tag": "#LJEE120",
+  "titulo": "Hearing and Learning Christ - A Sermon on Ephesians 4:20-21",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.8,
-  "inicio": "2026-11-10 13:49:03",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 13:49:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
