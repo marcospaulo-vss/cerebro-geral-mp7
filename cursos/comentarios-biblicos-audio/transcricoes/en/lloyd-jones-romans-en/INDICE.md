@@ -370,7 +370,7 @@ atualizado: 2026-11-10
 | 359 | [A Sense of Balance (1) - A Sermon on Romans 14:17](359-a-sense-of-balance-1-a-sermon-on-romans-14-17.md) | 46:15 | 6.832 | Legenda automática do YouTube (en-orig) |
 | 360 | [A Sense of Balance (2) - A Sermon on Romans 14:17](360-a-sense-of-balance-2-a-sermon-on-romans-14-17.md) | 44:29 | 6.781 | Legenda automática do YouTube (en-orig) |
 | 361 | [The Kingdom of God - A Sermon on Romans 14:17](361-the-kingdom-of-god-a-sermon-on-romans-14-17.md) | 50:41 | 7.393 | Legenda automática do YouTube (en-orig) |
-| 362 | The Realm of Righteousness - A Sermon on Romans 14:17 | 42:19 | na fila | |
+| 362 | [The Realm of Righteousness - A Sermon on Romans 14:17](362-the-realm-of-righteousness-a-sermon-on-romans-14-17.md) | 42:19 | 6.605 | Legenda automática do YouTube (en-orig) |
 | 363 | Peace in the Holy Spirit - A Sermon on Romans 14:17 | 49:51 | na fila | |
 | 364 | The Principles of The Faith – A Sermon on Romans 14:17 | 42:49 | na fila | |
 | 365 | Kingdom of Righteousness – A Sermon on Romans 14:17 | 58:01 | na fila | |

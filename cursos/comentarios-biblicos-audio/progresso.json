@@ -1168,7 +1168,8 @@
   "CHNStjJCK90",
   "hUPwVObroUs",
   "PDnFktTRhZE",
-  "zKIqV-O3-gg"
+  "zKIqV-O3-gg",
+  "PeMNGO9cgK8"
  ],
  "historico": [
   {
@@ -13995,6 +13996,17 @@
    "palavras": 7393,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/361-the-kingdom-of-god-a-sermon-on-romans-14-17.md",
+   "commit": "9c120394"
+  },
+  {
+   "id": "PeMNGO9cgK8",
+   "tag": "#LJRE362",
+   "titulo": "The Realm of Righteousness - A Sermon on Romans 14:17",
+   "fim": "2026-11-10 13:06:49",
+   "segundos": 8.4,
+   "palavras": 6605,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/362-the-realm-of-righteousness-a-sermon-on-romans-14-17.md",
    "commit": ""
   }
  ],
@@ -14321,13 +14333,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zKIqV-O3-gg",
-  "tag": "#LJRE361",
-  "titulo": "The Kingdom of God - A Sermon on Romans 14:17",
+  "msg_id": "PeMNGO9cgK8",
+  "tag": "#LJRE362",
+  "titulo": "The Realm of Righteousness - A Sermon on Romans 14:17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.8,
-  "inicio": "2026-11-10 13:06:21",
+  "size_mb": 77.5,
+  "inicio": "2026-11-10 13:06:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
