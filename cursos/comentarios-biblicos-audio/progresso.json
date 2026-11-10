@@ -778,7 +778,8 @@
   "yLsTZMZqiXg",
   "z69dCr7FVWI",
   "oH17VACkCB4",
-  "Th3-d5eefVA"
+  "Th3-d5eefVA",
+  "TCox4D8cFXw"
  ],
  "historico": [
   {
@@ -9315,6 +9316,17 @@
    "palavras": 287,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/017-por-quem-cristo-morreu-prefacio-john-owen.md",
+   "commit": "8d4db6f8"
+  },
+  {
+   "id": "TCox4D8cFXw",
+   "tag": "#JOPT018",
+   "titulo": "Por quem Cristo Morreu? (Introdução) - John Owen",
+   "fim": "2026-11-10 10:24:03",
+   "segundos": 9.2,
+   "palavras": 431,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/018-por-quem-cristo-morreu-introducao-john-owen.md",
    "commit": ""
   }
  ],
@@ -9637,13 +9649,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Th3-d5eefVA",
-  "tag": "#JOPT017",
-  "titulo": "Por quem Cristo Morreu? (Prefácio) - John Owen",
+  "msg_id": "TCox4D8cFXw",
+  "tag": "#JOPT018",
+  "titulo": "Por quem Cristo Morreu? (Introdução) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 3.6,
-  "inicio": "2026-11-10 10:23:35",
+  "size_mb": 5.1,
+  "inicio": "2026-11-10 10:23:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
