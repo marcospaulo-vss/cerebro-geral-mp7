@@ -850,7 +850,8 @@
   "qv83moeeIVQ",
   "EipBW082Vek",
   "fXZvuiZiaEo",
-  "nyxhs2oSUn0"
+  "nyxhs2oSUn0",
+  "lBXxY6vdHuQ"
  ],
  "historico": [
   {
@@ -10179,6 +10180,17 @@
    "palavras": 6860,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/039-written-in-their-hearts-a-sermon-on-romans-2-13-15.md",
+   "commit": "7fa65001"
+  },
+  {
+   "id": "lBXxY6vdHuQ",
+   "tag": "#LJRE040",
+   "titulo": "None Righteous - A Sermon on Romans 2:13-15",
+   "fim": "2026-11-10 10:53:49",
+   "segundos": 9.3,
+   "palavras": 7057,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/040-none-righteous-a-sermon-on-romans-2-13-15.md",
    "commit": ""
   }
  ],
@@ -10501,13 +10513,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nyxhs2oSUn0",
-  "tag": "#LJRE039",
-  "titulo": "Written in their Hearts - A Sermon on Romans 2:13-15",
+  "msg_id": "lBXxY6vdHuQ",
+  "tag": "#LJRE040",
+  "titulo": "None Righteous - A Sermon on Romans 2:13-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.7,
-  "inicio": "2026-11-10 10:53:20",
+  "size_mb": 90.7,
+  "inicio": "2026-11-10 10:53:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
