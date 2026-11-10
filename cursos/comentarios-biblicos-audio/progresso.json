@@ -968,7 +968,8 @@
   "n2mXLK4F4xo",
   "cdrRZI6FeAE",
   "c1yP68VBNqQ",
-  "vYHgY8VOtMY"
+  "vYHgY8VOtMY",
+  "pP02HIfrX8M"
  ],
  "historico": [
   {
@@ -11595,6 +11596,17 @@
    "palavras": 6911,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/158-purpose-of-salvation-a-sermon-on-romans-8-17-18.md",
+   "commit": "be452854"
+  },
+  {
+   "id": "pP02HIfrX8M",
+   "tag": "#LJRE159",
+   "titulo": "Reactions to Suffering - A Sermon on Romans 8:18",
+   "fim": "2026-11-10 11:45:04",
+   "segundos": 9.2,
+   "palavras": 7228,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/159-reactions-to-suffering-a-sermon-on-romans-8-18.md",
    "commit": ""
   }
  ],
@@ -11918,13 +11930,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vYHgY8VOtMY",
-  "tag": "#LJRE158",
-  "titulo": "Purpose of Salvation - A Sermon on Romans 8:17-18",
+  "msg_id": "pP02HIfrX8M",
+  "tag": "#LJRE159",
+  "titulo": "Reactions to Suffering - A Sermon on Romans 8:18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.1,
-  "inicio": "2026-11-10 11:44:35",
+  "size_mb": 89.1,
+  "inicio": "2026-11-10 11:44:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
