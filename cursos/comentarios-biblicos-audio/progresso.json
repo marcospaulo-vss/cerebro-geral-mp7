@@ -1411,7 +1411,8 @@
   "k5wUYzWgYEk",
   "wmu_skEQeNA",
   "onMbhIsL8aE",
-  "h7rb4Vxjh2w"
+  "h7rb4Vxjh2w",
+  "IpSkklf7-hM"
  ],
  "historico": [
   {
@@ -16911,6 +16912,17 @@
    "palavras": 8146,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/010-preparation-of-the-sermon-a-lecture-on-preparing-a-sermon.md",
+   "commit": "7992b3ec"
+  },
+  {
+   "id": "IpSkklf7-hM",
+   "tag": "#LJPE011",
+   "titulo": "Shape of the Sermon – A Lecture on Sermon Structure",
+   "fim": "2026-11-10 14:36:28",
+   "segundos": 8.0,
+   "palavras": 8270,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/011-shape-of-the-sermon-a-lecture-on-sermon-structure.md",
    "commit": ""
   }
  ],
@@ -17240,13 +17252,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "h7rb4Vxjh2w",
-  "tag": "#LJPE010",
-  "titulo": "Preparation of the Sermon - A Lecture on Preparing a Sermon",
+  "msg_id": "IpSkklf7-hM",
+  "tag": "#LJPE011",
+  "titulo": "Shape of the Sermon – A Lecture on Sermon Structure",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.0,
-  "inicio": "2026-11-10 14:36:00",
+  "size_mb": 99.0,
+  "inicio": "2026-11-10 14:36:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

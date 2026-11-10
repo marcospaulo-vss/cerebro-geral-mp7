@@ -19,7 +19,7 @@ atualizado: 2026-11-10
 | 8 | [Character of the Message - A Lecture on Evangelistic Preaching](008-character-of-the-message-a-lecture-on-evangelistic-preaching.md) | 57:23 | 9.248 | Legenda automática do YouTube (en-orig) |
 | 9 | [Preparation of The Preacher - A Lecture on Preparing to Preach](009-preparation-of-the-preacher-a-lecture-on-preparing-to-preach.md) | 57:45 | 8.654 | Legenda automática do YouTube (en-orig) |
 | 10 | [Preparation of the Sermon - A Lecture on Preparing a Sermon](010-preparation-of-the-sermon-a-lecture-on-preparing-a-sermon.md) | 52:59 | 8.146 | Legenda automática do YouTube (en-orig) |
-| 11 | Shape of the Sermon – A Lecture on Sermon Structure | 54:05 | na fila | |
+| 11 | [Shape of the Sermon – A Lecture on Sermon Structure](011-shape-of-the-sermon-a-lecture-on-sermon-structure.md) | 54:05 | 8.270 | Legenda automática do YouTube (en-orig) |
 | 12 | Illustrations, Eloquence, and Humour - A Lecture on the Freedom and Responsibility of the Preacher | 53:35 | na fila | |
 | 13 | What to Avoid – A Lecture on Preaching Pitfalls | 57:19 | na fila | |
 | 14 | Decisions – A Lecture on Church Music and Altar Calls | 52:43 | na fila | |
