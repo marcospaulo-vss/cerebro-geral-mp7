@@ -1455,7 +1455,8 @@
   "1vBdqWokKSQ",
   "rvr1MVGl-fA",
   "5uRnRFHFFgs",
-  "3-r84uwd5xc"
+  "3-r84uwd5xc",
+  "LhecftYi49w"
  ],
  "historico": [
   {
@@ -17439,11 +17440,21 @@
    "palavras": 606,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/039-o-relato-de-noe-gn-5-28-32-matthew-henry-1662-1714.md",
+   "commit": "e9fada2d"
+  },
+  {
+   "id": "LhecftYi49w",
+   "tag": "#MHGN041",
+   "titulo": "A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:00:46",
+   "segundos": 54.4,
+   "palavras": 584,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/041-a-depravacao-do-mundo-gn-6-3-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "LhecftYi49w": true,
   "zcTPdWrXV9E": true,
   "tGWCI3G1evk": true,
   "G4fe_Z5JKis": true,
@@ -17771,13 +17782,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3-r84uwd5xc",
-  "tag": "#MHGN039",
-  "titulo": "O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714)",
+  "msg_id": "LhecftYi49w",
+  "tag": "#MHGN041",
+  "titulo": "A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 11.0,
-  "inicio": "2026-11-10 14:58:48",
+  "size_mb": 10.6,
+  "inicio": "2026-11-10 14:59:51",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17785,6 +17796,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 928,
- "whisper_proc_s": 125
+ "whisper_audio_s": 1275,
+ "whisper_proc_s": 175
 }

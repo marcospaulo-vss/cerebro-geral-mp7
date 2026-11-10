@@ -49,7 +49,7 @@ atualizado: 2026-11-10
 | 38 | [Metusalém (Gn 5.25-27) - Matthew Henry (1662 - 1714)](038-metusalem-gn-5-25-27-matthew-henry-1662-1714.md) | 04:15 | 362 | Legenda automática do YouTube (pt-orig) |
 | 39 | [O Relato de Noé (Gn 5.28-32) - Matthew Henry (1662 - 1714)](039-o-relato-de-noe-gn-5-28-32-matthew-henry-1662-1714.md) | 06:00 | 606 | Whisper local (large-v3-turbo) |
 | 40 | [A Depravação do Mundo (Gn 6.1.2) - Matthew Henry (1662 - 1714)](040-a-depravacao-do-mundo-gn-6-1-2-matthew-henry-1662-1714.md) | 06:28 | 615 | Legenda automática do YouTube (pt-orig) |
-| 41 | A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714) | 05:47 | na fila | |
+| 41 | [A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714)](041-a-depravacao-do-mundo-gn-6-3-matthew-henry-1662-1714.md) | 05:47 | 584 | Whisper local (large-v3-turbo) |
 | 42 | A Depravação do Mundo (Gn 6.4,5) - Matthew Henry (1662 - 1714) | 08:19 | na fila | |
 | 43 | A Humanidade é Ameaçada com a Destruição (Gn 6.6,7) - Matthew Henry (1662 - 1714) | 09:14 | na fila | |
 | 44 | Noé, um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714) | 07:35 | na fila | |
