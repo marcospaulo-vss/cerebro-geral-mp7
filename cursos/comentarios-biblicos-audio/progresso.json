@@ -906,7 +906,8 @@
   "R0Oh0u3v4KM",
   "B-egG1xV7p0",
   "FEEO3QUyPWw",
-  "ASSlFowm1Ls"
+  "ASSlFowm1Ls",
+  "Er42cmCzHGk"
  ],
  "historico": [
   {
@@ -10851,6 +10852,17 @@
    "palavras": 7424,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/096-let-not-sin-reign-a-sermon-on-romans-6-12-14.md",
+   "commit": "ef162b49"
+  },
+  {
+   "id": "Er42cmCzHGk",
+   "tag": "#LJRE097",
+   "titulo": "Servants of Righteousness - A Sermon on Romans 6:18",
+   "fim": "2026-11-10 11:18:12",
+   "segundos": 12.0,
+   "palavras": 9891,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/097-servants-of-righteousness-a-sermon-on-romans-6-18.md",
    "commit": ""
   }
  ],
@@ -11174,13 +11186,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ASSlFowm1Ls",
-  "tag": "#LJRE096",
-  "titulo": "Let Not Sin Reign - A Sermon on Romans 6:12-14",
+  "msg_id": "Er42cmCzHGk",
+  "tag": "#LJRE097",
+  "titulo": "Servants of Righteousness - A Sermon on Romans 6:18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.5,
-  "inicio": "2026-11-10 11:17:41",
+  "size_mb": 123.3,
+  "inicio": "2026-11-10 11:18:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
