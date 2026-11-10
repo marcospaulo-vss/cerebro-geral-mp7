@@ -349,7 +349,7 @@ atualizado: 2026-11-10
 | 338 | [Sanctification - A Sermon on Romans 13:11-14](338-sanctification-a-sermon-on-romans-13-11-14.md) | 45:01 | 6.845 | Legenda automática do YouTube (en-orig) |
 | 339 | [Redemption History - A Sermon on Romans 13:11-14](339-redemption-history-a-sermon-on-romans-13-11-14.md) | 47:51 | 7.068 | Legenda automática do YouTube (en-orig) |
 | 340 | [A World in Darkness - A Sermon on Romans 13:11-14](340-a-world-in-darkness-a-sermon-on-romans-13-11-14.md) | 49:49 | 7.530 | Legenda automática do YouTube (en-orig) |
-| 341 | The Christian's Future - A Sermon on Romans 13:11-14 | 49:51 | na fila | |
+| 341 | [The Christian's Future - A Sermon on Romans 13:11-14](341-the-christian-s-future-a-sermon-on-romans-13-11-14.md) | 49:51 | 7.457 | Legenda automática do YouTube (en-orig) |
 | 342 | Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14 | 47:33 | na fila | |
 | 343 | Strangers and Pilgrims (2) - A Sermon on Romans 13:11-14 | 47:43 | na fila | |
 | 344 | Christ's Return - A Sermon on Romans 13:11-14 | 46:15 | na fila | |
