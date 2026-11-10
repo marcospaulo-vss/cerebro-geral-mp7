@@ -205,7 +205,7 @@ atualizado: 2026-11-10
 | 194 | [Worry and Anxiety - A Sermon on Ephesians 6:10-13](194-worry-and-anxiety-a-sermon-on-ephesians-6-10-13.md) | 57:11 | 8.480 | Legenda automática do YouTube (en-orig) |
 | 195 | [Man's Greatest Problem: Self - A Sermon on Ephesians 6:10-13](195-man-s-greatest-problem-self-a-sermon-on-ephesians-6-10-13.md) | 48:53 | 7.504 | Legenda automática do YouTube (en-orig) |
 | 196 | [True and False Zeal - A Sermon on Ephesians 6:10-13](196-true-and-false-zeal-a-sermon-on-ephesians-6-10-13.md) | 48:35 | 7.500 | Legenda automática do YouTube (en-orig) |
-| 197 | Worldliness - A Sermon on Ephesians 6:10-13 | 45:39 | na fila | |
+| 197 | [Worldliness - A Sermon on Ephesians 6:10-13](197-worldliness-a-sermon-on-ephesians-6-10-13.md) | 45:39 | 7.179 | Legenda automática do YouTube (en-orig) |
 | 198 | The Call to Battle - A Sermon on Ephesians 6:10-13 | 46:09 | na fila | |
 | 199 | God's Battle, not Ours - A Sermon on Ephesians 6:10-13 | 51:39 | na fila | |
 | 200 | Who Does the Fighting? - A Sermon on Ephesians 6:10-13 | 47:57 | na fila | |

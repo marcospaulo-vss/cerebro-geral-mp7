@@ -1366,7 +1366,8 @@
   "4nrKCFxW8NQ",
   "J5U_xgztfu4",
   "WsNxVR6-V5I",
-  "jS8k53I3Jmg"
+  "jS8k53I3Jmg",
+  "PbrH3FMrPc0"
  ],
  "historico": [
   {
@@ -16371,6 +16372,17 @@
    "palavras": 7500,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/196-true-and-false-zeal-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "336edbc0"
+  },
+  {
+   "id": "PbrH3FMrPc0",
+   "tag": "#LJEE197",
+   "titulo": "Worldliness - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:16:09",
+   "segundos": 8.9,
+   "palavras": 7179,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/197-worldliness-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16700,13 +16712,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jS8k53I3Jmg",
-  "tag": "#LJEE196",
-  "titulo": "True and False Zeal - A Sermon on Ephesians 6:10-13",
+  "msg_id": "PbrH3FMrPc0",
+  "tag": "#LJEE197",
+  "titulo": "Worldliness - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.0,
-  "inicio": "2026-11-10 14:15:40",
+  "size_mb": 83.6,
+  "inicio": "2026-11-10 14:16:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
