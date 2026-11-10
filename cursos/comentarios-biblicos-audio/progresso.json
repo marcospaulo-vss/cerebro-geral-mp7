@@ -917,7 +917,8 @@
   "Kl_ZXjFZTEc",
   "yT8z-XsAc8U",
   "UyeNU-_ZQOk",
-  "nojNJUpZDrg"
+  "nojNJUpZDrg",
+  "eV4lLl9Jc_Y"
  ],
  "historico": [
   {
@@ -10983,6 +10984,17 @@
    "palavras": 7022,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/107-union-its-privileges-and-purpose-a-sermon-on-romans-7-4.md",
+   "commit": "9914251e"
+  },
+  {
+   "id": "eV4lLl9Jc_Y",
+   "tag": "#LJRE108",
+   "titulo": "The Nature of Sin - A Sermon on Romans 7:5-6",
+   "fim": "2026-11-10 11:21:58",
+   "segundos": 11.1,
+   "palavras": 7560,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/108-the-nature-of-sin-a-sermon-on-romans-7-5-6.md",
    "commit": ""
   }
  ],
@@ -11306,13 +11318,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nojNJUpZDrg",
-  "tag": "#LJRE107",
-  "titulo": "Union – Its Privileges and Purpose - A Sermon on Romans 7:4",
+  "msg_id": "eV4lLl9Jc_Y",
+  "tag": "#LJRE108",
+  "titulo": "The Nature of Sin - A Sermon on Romans 7:5-6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.7,
-  "inicio": "2026-11-10 11:21:27",
+  "size_mb": 96.9,
+  "inicio": "2026-11-10 11:21:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
