@@ -947,7 +947,8 @@
   "8jocyWjIpWs",
   "GwpvUIsQn04",
   "CiGpFxXVbQk",
-  "16gmH2Hlojk"
+  "16gmH2Hlojk",
+  "SVsEvfeT7C0"
  ],
  "historico": [
   {
@@ -11343,6 +11344,17 @@
    "palavras": 6717,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/137-the-father-s-children-a-sermon-on-romans-8-14.md",
+   "commit": "478d7c59"
+  },
+  {
+   "id": "SVsEvfeT7C0",
+   "tag": "#LJRE138",
+   "titulo": "Leading and Guidance - A Sermon on Romans 8:14",
+   "fim": "2026-11-10 11:37:48",
+   "segundos": 9.8,
+   "palavras": 7587,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/138-leading-and-guidance-a-sermon-on-romans-8-14.md",
    "commit": ""
   }
  ],
@@ -11666,13 +11678,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "16gmH2Hlojk",
-  "tag": "#LJRE137",
-  "titulo": "The Father's Children - A Sermon on Romans 8:14",
+  "msg_id": "SVsEvfeT7C0",
+  "tag": "#LJRE138",
+  "titulo": "Leading and Guidance - A Sermon on Romans 8:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.6,
-  "inicio": "2026-11-10 11:37:18",
+  "size_mb": 91.6,
+  "inicio": "2026-11-10 11:37:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
