@@ -822,7 +822,8 @@
   "xsSzA0CBTok",
   "ye__kn6UFz0",
   "AxBW45kgom4",
-  "DRzMsz-vIac"
+  "DRzMsz-vIac",
+  "REgoSe52kDk"
  ],
  "historico": [
   {
@@ -9843,6 +9844,17 @@
    "palavras": 4064,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/011-saviour-of-the-world-a-sermon-on-romans-1-3-5.md",
+   "commit": "ef6751b3"
+  },
+  {
+   "id": "REgoSe52kDk",
+   "tag": "#LJRE012",
+   "titulo": "The Called of Jesus Christ - A Sermon on Romans 1:6-7",
+   "fim": "2026-11-10 10:38:52",
+   "segundos": 9.1,
+   "palavras": 6249,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/012-the-called-of-jesus-christ-a-sermon-on-romans-1-6-7.md",
    "commit": ""
   }
  ],
@@ -10165,13 +10177,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "DRzMsz-vIac",
-  "tag": "#LJRE011",
-  "titulo": "Saviour of the World - A Sermon on Romans 1:3-5",
+  "msg_id": "REgoSe52kDk",
+  "tag": "#LJRE012",
+  "titulo": "The Called of Jesus Christ - A Sermon on Romans 1:6-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 52.5,
-  "inicio": "2026-11-10 10:38:23",
+  "size_mb": 81.3,
+  "inicio": "2026-11-10 10:38:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
