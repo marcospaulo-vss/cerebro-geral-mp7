@@ -231,7 +231,7 @@ atualizado: 2026-11-10
 | 220 | [Choice. not Belief - A Sermon on Romans 9:30-33](220-choice-not-belief-a-sermon-on-romans-9-30-33.md) | 46:27 | 6.776 | Legenda automática do YouTube (en-orig) |
 | 221 | [A Rock of Offence - A Sermon on Romans 9:30-33](221-a-rock-of-offence-a-sermon-on-romans-9-30-33.md) | 55:21 | 7.723 | Legenda automática do YouTube (en-orig) |
 | 222 | [Learning the Lesson - A Sermon on Romans 9:1-33](222-learning-the-lesson-a-sermon-on-romans-9-1-33.md) | 51:57 | 7.704 | Legenda automática do YouTube (en-orig) |
-| 223 | Doctrine and Practice - A Sermon on Romans 10:1-21 | 51:35 | na fila | |
+| 223 | [Doctrine and Practice - A Sermon on Romans 10:1-21](223-doctrine-and-practice-a-sermon-on-romans-10-1-21.md) | 51:35 | 7.491 | Legenda automática do YouTube (en-orig) |
 | 224 | True and False Zeal - A Sermon on Romans 10:1-2 | 57:35 | na fila | |
 | 225 | Knowledge of the Truth - A Sermon on Romans 10:3 | 51:13 | na fila | |
 | 226 | Submit to God's Righteousness - A Sermon on Romans 10:1-3 | 1:00:15 | na fila | |
