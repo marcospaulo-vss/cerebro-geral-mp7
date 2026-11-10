@@ -717,7 +717,8 @@
   "ijnh0Nf7938",
   "stn6x-kUo40",
   "tq612xopD5k",
-  "xUJ2xIjZk1k"
+  "xUJ2xIjZk1k",
+  "V12hAT5EqGs"
  ],
  "historico": [
   {
@@ -8583,6 +8584,17 @@
    "palavras": 7606,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/006-o-pregador-capitulo-6-d-martyn-lloyd-jones.md",
+   "commit": "03682410"
+  },
+  {
+   "id": "V12hAT5EqGs",
+   "tag": "#LJPP007",
+   "titulo": "A Congregação - (Capítulo 7) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:53:32",
+   "segundos": 8.6,
+   "palavras": 7995,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/007-a-congregacao-capitulo-7-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8905,13 +8917,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "xUJ2xIjZk1k",
-  "tag": "#LJPP006",
-  "titulo": "O Pregador - (Capítulo 6) - D. Martyn Lloyd-Jones",
+  "msg_id": "V12hAT5EqGs",
+  "tag": "#LJPP007",
+  "titulo": "A Congregação - (Capítulo 7) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 95.2,
-  "inicio": "2026-11-10 09:53:04",
+  "size_mb": 99.7,
+  "inicio": "2026-11-10 09:53:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
