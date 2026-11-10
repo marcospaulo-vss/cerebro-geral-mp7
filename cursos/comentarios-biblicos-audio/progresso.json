@@ -941,7 +941,8 @@
   "LmcHBSFuCHQ",
   "bV5iKAOsbQE",
   "z3vj1_ymC4s",
-  "ZD-LP8o9sy0"
+  "ZD-LP8o9sy0",
+  "WCbFkJ4Hso8"
  ],
  "historico": [
   {
@@ -11271,6 +11272,17 @@
    "palavras": 7367,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/131-complete-salvation-a-sermon-on-romans-8-8-11.md",
+   "commit": "3b56ad75"
+  },
+  {
+   "id": "WCbFkJ4Hso8",
+   "tag": "#LJRE132",
+   "titulo": "A Call for Action - A Sermon on Romans 8:12-13",
+   "fim": "2026-11-10 11:35:48",
+   "segundos": 10.6,
+   "palavras": 6761,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/132-a-call-for-action-a-sermon-on-romans-8-12-13.md",
    "commit": ""
   }
  ],
@@ -11594,13 +11606,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZD-LP8o9sy0",
-  "tag": "#LJRE131",
-  "titulo": "Complete Salvation - A Sermon on Romans 8:8-11",
+  "msg_id": "WCbFkJ4Hso8",
+  "tag": "#LJRE132",
+  "titulo": "A Call for Action - A Sermon on Romans 8:12-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.8,
-  "inicio": "2026-11-10 11:35:16",
+  "size_mb": 81.9,
+  "inicio": "2026-11-10 11:35:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

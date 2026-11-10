@@ -140,7 +140,7 @@ atualizado: 2026-11-10
 | 129 | [Real Christianity? - The Test - A Sermon on Romans 8:5-8](129-real-christianity-the-test-a-sermon-on-romans-8-5-8.md) | 45:33 | 6.393 | Legenda automática do YouTube (en-orig) |
 | 130 | [At Peace with God - A Sermon on Romans 8:5-8](130-at-peace-with-god-a-sermon-on-romans-8-5-8.md) | 46:27 | 7.055 | Legenda automática do YouTube (en-orig) |
 | 131 | [Complete Salvation - A Sermon on Romans 8:8-11](131-complete-salvation-a-sermon-on-romans-8-8-11.md) | 47:57 | 7.367 | Legenda automática do YouTube (en-orig) |
-| 132 | A Call for Action - A Sermon on Romans 8:12-13 | 44:45 | na fila | |
+| 132 | [A Call for Action - A Sermon on Romans 8:12-13](132-a-call-for-action-a-sermon-on-romans-8-12-13.md) | 44:45 | 6.761 | Legenda automática do YouTube (en-orig) |
 | 133 | The Way of Sanctification - A Sermon on Romans 8:12-13 | 1:00:35 | na fila | |
 | 134 | Sin and the Christian - A Sermon on Romans 8:12-13 | 55:51 | na fila | |
 | 135 | Sin and the Body - A Sermon on Romans 8:12-13 | 59:09 | na fila | |
