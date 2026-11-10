@@ -1328,7 +1328,8 @@
   "W3l4OEzrsi8",
   "_ELuIZcPR9c",
   "GyETEkNy-uk",
-  "H6SwscUYPM0"
+  "H6SwscUYPM0",
+  "U4v8J01cKws"
  ],
  "historico": [
   {
@@ -15915,6 +15916,17 @@
    "palavras": 6884,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/158-discipline-and-the-modern-mind-a-sermon-on-ephesians-6-1-4.md",
+   "commit": "e90d8398"
+  },
+  {
+   "id": "U4v8J01cKws",
+   "tag": "#LJEE159",
+   "titulo": "Balanced Discipline - A Sermon on Ephesians 6:1-4",
+   "fim": "2026-11-10 14:03:07",
+   "segundos": 10.3,
+   "palavras": 6816,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/159-balanced-discipline-a-sermon-on-ephesians-6-1-4.md",
    "commit": ""
   }
  ],
@@ -16244,13 +16256,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "H6SwscUYPM0",
-  "tag": "#LJEE158",
-  "titulo": "Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4",
+  "msg_id": "U4v8J01cKws",
+  "tag": "#LJEE159",
+  "titulo": "Balanced Discipline - A Sermon on Ephesians 6:1-4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
   "size_mb": 82.0,
-  "inicio": "2026-11-10 14:02:34",
+  "inicio": "2026-11-10 14:02:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
