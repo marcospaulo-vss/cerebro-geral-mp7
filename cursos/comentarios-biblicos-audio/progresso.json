@@ -907,7 +907,8 @@
   "B-egG1xV7p0",
   "FEEO3QUyPWw",
   "ASSlFowm1Ls",
-  "Er42cmCzHGk"
+  "Er42cmCzHGk",
+  "06Pn0vFeGhk"
  ],
  "historico": [
   {
@@ -10863,6 +10864,17 @@
    "palavras": 9891,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/097-servants-of-righteousness-a-sermon-on-romans-6-18.md",
+   "commit": "b742321a"
+  },
+  {
+   "id": "06Pn0vFeGhk",
+   "tag": "#LJRE098",
+   "titulo": "The Infirmity of the Flesh - A Sermon on Romans 6:19",
+   "fim": "2026-11-10 11:18:32",
+   "segundos": 8.9,
+   "palavras": 7588,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/098-the-infirmity-of-the-flesh-a-sermon-on-romans-6-19.md",
    "commit": ""
   }
  ],
@@ -11186,13 +11198,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Er42cmCzHGk",
-  "tag": "#LJRE097",
-  "titulo": "Servants of Righteousness - A Sermon on Romans 6:18",
+  "msg_id": "06Pn0vFeGhk",
+  "tag": "#LJRE098",
+  "titulo": "The Infirmity of the Flesh - A Sermon on Romans 6:19",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 123.3,
-  "inicio": "2026-11-10 11:18:00",
+  "size_mb": 99.7,
+  "inicio": "2026-11-10 11:18:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

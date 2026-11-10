@@ -106,7 +106,7 @@ atualizado: 2026-11-10
 | 95 | Dead to Sin; Alive to God - A Sermon on Romans 6:11 | 56:59 | na fila | |
 | 96 | [Let Not Sin Reign - A Sermon on Romans 6:12-14](096-let-not-sin-reign-a-sermon-on-romans-6-12-14.md) | 51:35 | 7.424 | Legenda automática do YouTube (en-orig) |
 | 97 | [Servants of Righteousness - A Sermon on Romans 6:18](097-servants-of-righteousness-a-sermon-on-romans-6-18.md) | 1:07:21 | 9.891 | Legenda automática do YouTube (en-orig) |
-| 98 | The Infirmity of the Flesh - A Sermon on Romans 6:19 | 54:27 | na fila | |
+| 98 | [The Infirmity of the Flesh - A Sermon on Romans 6:19](098-the-infirmity-of-the-flesh-a-sermon-on-romans-6-19.md) | 54:27 | 7.588 | Legenda automática do YouTube (en-orig) |
 | 99 | Servants of Sin - A Sermon on Romans 6:20-21 | 51:41 | na fila | |
 | 100 | Changed from Glory into Glory - A Sermon on Romans 6:22 | 49:11 | na fila | |
 | 101 | The Gift of God - A Sermon on Romans 6:23 | 53:23 | na fila | |
