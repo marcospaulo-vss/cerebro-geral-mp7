@@ -886,7 +886,8 @@
   "P8osY1-S8gE",
   "sjCWY3cKEw0",
   "swCOcpTF1l4",
-  "fMqb9Ac7yxo"
+  "fMqb9Ac7yxo",
+  "lU4vfNkMhO4"
  ],
  "historico": [
   {
@@ -10611,6 +10612,17 @@
    "palavras": 6202,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/075-justified-by-god-a-sermon-on-romans-5-9-10.md",
+   "commit": "75e3ff17"
+  },
+  {
+   "id": "lU4vfNkMhO4",
+   "tag": "#LJRE076",
+   "titulo": "Security in Christ - A Sermon on Romans 5:10",
+   "fim": "2026-11-10 11:05:55",
+   "segundos": 9.1,
+   "palavras": 6920,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/076-security-in-christ-a-sermon-on-romans-5-10.md",
    "commit": ""
   }
  ],
@@ -10933,13 +10945,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fMqb9Ac7yxo",
-  "tag": "#LJRE075",
-  "titulo": "Justified by God - A Sermon on Romans 5:9-10",
+  "msg_id": "lU4vfNkMhO4",
+  "tag": "#LJRE076",
+  "titulo": "Security in Christ - A Sermon on Romans 5:10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.9,
-  "inicio": "2026-11-10 11:05:26",
+  "size_mb": 88.7,
+  "inicio": "2026-11-10 11:05:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
