@@ -957,7 +957,8 @@
   "fMyzC4GWLb8",
   "qObzy-BzLXM",
   "XktfpgBe3hU",
-  "0gX-nYu9DSo"
+  "0gX-nYu9DSo",
+  "TtOEsnuuiys"
  ],
  "historico": [
   {
@@ -11463,6 +11464,17 @@
    "palavras": 7032,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/147-sealing-with-the-spirit-a-sermon-on-romans-8-16.md",
+   "commit": "8cbef8ff"
+  },
+  {
+   "id": "TtOEsnuuiys",
+   "tag": "#LJRE148",
+   "titulo": "The Witness of the Spirit - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:41:15",
+   "segundos": 10.1,
+   "palavras": 8014,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/148-the-witness-of-the-spirit-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11786,13 +11798,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "0gX-nYu9DSo",
-  "tag": "#LJRE147",
-  "titulo": "Sealing with the Spirit - A Sermon on Romans 8:16",
+  "msg_id": "TtOEsnuuiys",
+  "tag": "#LJRE148",
+  "titulo": "The Witness of the Spirit - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.5,
-  "inicio": "2026-11-10 11:40:44",
+  "size_mb": 97.5,
+  "inicio": "2026-11-10 11:41:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
