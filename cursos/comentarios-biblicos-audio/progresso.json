@@ -911,7 +911,8 @@
   "06Pn0vFeGhk",
   "UawmjkoM6-4",
   "HT8X1Mo1d0w",
-  "C5xw-VLjfBs"
+  "C5xw-VLjfBs",
+  "8d9VVW_MxI4"
  ],
  "historico": [
   {
@@ -10911,6 +10912,17 @@
    "palavras": 7738,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/101-the-gift-of-god-a-sermon-on-romans-6-23.md",
+   "commit": "ade1857a"
+  },
+  {
+   "id": "8d9VVW_MxI4",
+   "tag": "#LJRE102",
+   "titulo": "Biblical Accountancy – A Sermon on Romans 6:21",
+   "fim": "2026-11-10 11:19:52",
+   "segundos": 8.3,
+   "palavras": 7352,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/102-biblical-accountancy-a-sermon-on-romans-6-21.md",
    "commit": ""
   }
  ],
@@ -11234,13 +11246,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "C5xw-VLjfBs",
-  "tag": "#LJRE101",
-  "titulo": "The Gift of God - A Sermon on Romans 6:23",
+  "msg_id": "8d9VVW_MxI4",
+  "tag": "#LJRE102",
+  "titulo": "Biblical Accountancy – A Sermon on Romans 6:21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.7,
-  "inicio": "2026-11-10 11:19:24",
+  "size_mb": 99.9,
+  "inicio": "2026-11-10 11:19:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
