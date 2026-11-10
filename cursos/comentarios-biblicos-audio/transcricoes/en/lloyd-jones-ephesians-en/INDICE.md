@@ -148,7 +148,7 @@ atualizado: 2026-11-10
 | 137 | [The Wrath of God - A Sermon on Ephesians 5:6](137-the-wrath-of-god-a-sermon-on-ephesians-5-6.md) | 52:23 | 7.537 | Legenda automática do YouTube (en-orig) |
 | 138 | [Children of Light - A Sermon on Ephesians 5:7-8](138-children-of-light-a-sermon-on-ephesians-5-7-8.md) | 46:31 | 6.792 | Legenda automática do YouTube (en-orig) |
 | 139 | [Unfruitful Works of Darkness - A Sermon on Ephesians 5:8-13](139-unfruitful-works-of-darkness-a-sermon-on-ephesians-5-8-13.md) | 46:23 | 6.692 | Legenda automática do YouTube (en-orig) |
-| 140 | The Fruit of Light - A Sermon on Ephesians 5:9-10 | 44:27 | na fila | |
+| 140 | [The Fruit of Light - A Sermon on Ephesians 5:9-10](140-the-fruit-of-light-a-sermon-on-ephesians-5-9-10.md) | 44:27 | 6.390 | Legenda automática do YouTube (en-orig) |
 | 141 | Acceptable Unto the Lord - A Sermon on Ephesians 5:8-10 | 45:43 | na fila | |
 | 142 | Exposed by the Light - A Sermon on Ephesians 5:7-14 | 45:25 | na fila | |
 | 143 | From Darkness to Light - A Sermon on Ephesians 5:14 | 44:47 | na fila | |
