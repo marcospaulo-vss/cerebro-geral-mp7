@@ -1019,7 +1019,8 @@
   "Hm3y299y8jY",
   "39qPirj12uE",
   "-UfR-aXmGYw",
-  "jgdJ96ekpa4"
+  "jgdJ96ekpa4",
+  "aykQeTIYgD4"
  ],
  "historico": [
   {
@@ -12207,6 +12208,17 @@
    "palavras": 7652,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/209-a-right-approach-a-sermon-on-romans-9-14.md",
+   "commit": "2cf31501"
+  },
+  {
+   "id": "aykQeTIYgD4",
+   "tag": "#LJRE210",
+   "titulo": "God's Mercy - A Sermon on Romans 9:14-18",
+   "fim": "2026-11-10 12:03:01",
+   "segundos": 11.6,
+   "palavras": 7655,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/210-god-s-mercy-a-sermon-on-romans-9-14-18.md",
    "commit": ""
   }
  ],
@@ -12530,13 +12542,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jgdJ96ekpa4",
-  "tag": "#LJRE209",
-  "titulo": "A Right Approach - A Sermon on Romans 9:14",
+  "msg_id": "aykQeTIYgD4",
+  "tag": "#LJRE210",
+  "titulo": "God's Mercy - A Sermon on Romans 9:14-18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.6,
-  "inicio": "2026-11-10 12:02:25",
+  "size_mb": 92.4,
+  "inicio": "2026-11-10 12:02:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
