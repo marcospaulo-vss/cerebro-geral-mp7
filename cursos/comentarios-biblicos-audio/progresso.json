@@ -1195,7 +1195,8 @@
   "pU7dusxBvXA",
   "YEfLoKrBCVE",
   "E8TIyB04Blo",
-  "WI8_I4-wMSg"
+  "WI8_I4-wMSg",
+  "72fEghxsf4c"
  ],
  "historico": [
   {
@@ -14319,6 +14320,17 @@
    "palavras": 7016,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/023-sealing-problems-and-difficulties-ephesians-1-13.md",
+   "commit": "1838ee1a"
+  },
+  {
+   "id": "72fEghxsf4c",
+   "tag": "#LJEE024",
+   "titulo": "The Earnest of Our Inheritance - Ephesians 1:14",
+   "fim": "2026-11-10 13:16:21",
+   "segundos": 8.6,
+   "palavras": 7043,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/024-the-earnest-of-our-inheritance-ephesians-1-14.md",
    "commit": ""
   }
  ],
@@ -14646,13 +14658,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WI8_I4-wMSg",
-  "tag": "#LJEE023",
-  "titulo": "Sealing: Problems and Difficulties - Ephesians 1:13",
+  "msg_id": "72fEghxsf4c",
+  "tag": "#LJEE024",
+  "titulo": "The Earnest of Our Inheritance - Ephesians 1:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.8,
-  "inicio": "2026-11-10 13:15:52",
+  "size_mb": 87.2,
+  "inicio": "2026-11-10 13:16:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
