@@ -1156,7 +1156,8 @@
   "4ciKSEmPaH8",
   "-vhxTZOfXkk",
   "ik5ANCaMwKg",
-  "x5gOTvZGyQ0"
+  "x5gOTvZGyQ0",
+  "BGWg73mtzLE"
  ],
  "historico": [
   {
@@ -13851,6 +13852,17 @@
    "palavras": 7125,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/348-food-and-drink-a-sermon-on-romans-14-1-4.md",
+   "commit": "022c6efa"
+  },
+  {
+   "id": "BGWg73mtzLE",
+   "tag": "#LJRE349",
+   "titulo": "God Has Received Him - A Sermon on Romans 14:1-4",
+   "fim": "2026-11-10 13:02:20",
+   "segundos": 8.9,
+   "palavras": 7075,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/349-god-has-received-him-a-sermon-on-romans-14-1-4.md",
    "commit": ""
   }
  ],
@@ -14176,13 +14188,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "x5gOTvZGyQ0",
-  "tag": "#LJRE348",
-  "titulo": "Food and Drink - A Sermon on Romans 14:1-4",
+  "msg_id": "BGWg73mtzLE",
+  "tag": "#LJRE349",
+  "titulo": "God Has Received Him - A Sermon on Romans 14:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.6,
-  "inicio": "2026-11-10 13:01:52",
+  "size_mb": 80.0,
+  "inicio": "2026-11-10 13:02:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
