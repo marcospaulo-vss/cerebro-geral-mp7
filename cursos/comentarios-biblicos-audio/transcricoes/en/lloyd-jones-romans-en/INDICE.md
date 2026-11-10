@@ -215,7 +215,7 @@ atualizado: 2026-11-10
 | 204 | [Christ ... Who is ... God - A Sermon on Romans 9:4-5](204-christ-who-is-god-a-sermon-on-romans-9-4-5.md) | 52:35 | 7.203 | Legenda automática do YouTube (en-orig) |
 | 205 | [The True Israel - A Sermon on Romans 9:6-7](205-the-true-israel-a-sermon-on-romans-9-6-7.md) | 46:09 | 6.822 | Legenda automática do YouTube (en-orig) |
 | 206 | [Child of the Promise - A Sermon on Romans 9:6-9](206-child-of-the-promise-a-sermon-on-romans-9-6-9.md) | 53:17 | 8.118 | Legenda automática do YouTube (en-orig) |
-| 207 | God's Purpose Made Sure - A Sermon on Romans 9:10-13 | 48:43 | na fila | |
+| 207 | [God's Purpose Made Sure - A Sermon on Romans 9:10-13](207-god-s-purpose-made-sure-a-sermon-on-romans-9-10-13.md) | 48:43 | 7.401 | Legenda automática do YouTube (en-orig) |
 | 208 | God's New Humanity - A Sermon on Romans 9:10-13 | 48:25 | na fila | |
 | 209 | A Right Approach - A Sermon on Romans 9:14 | 51:41 | na fila | |
 | 210 | God's Mercy - A Sermon on Romans 9:14-18 | 50:29 | na fila | |

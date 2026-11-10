@@ -1016,7 +1016,8 @@
   "eRXqBwXUitY",
   "ZV9B8QU6qLg",
   "0ede-uGztjM",
-  "Hm3y299y8jY"
+  "Hm3y299y8jY",
+  "39qPirj12uE"
  ],
  "historico": [
   {
@@ -12171,6 +12172,17 @@
    "palavras": 8118,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/206-child-of-the-promise-a-sermon-on-romans-9-6-9.md",
+   "commit": "a5c3e4de"
+  },
+  {
+   "id": "39qPirj12uE",
+   "tag": "#LJRE207",
+   "titulo": "God's Purpose Made Sure - A Sermon on Romans 9:10-13",
+   "fim": "2026-11-10 12:01:42",
+   "segundos": 9.6,
+   "palavras": 7401,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/207-god-s-purpose-made-sure-a-sermon-on-romans-9-10-13.md",
    "commit": ""
   }
  ],
@@ -12494,13 +12506,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Hm3y299y8jY",
-  "tag": "#LJRE206",
-  "titulo": "Child of the Promise - A Sermon on Romans 9:6-9",
+  "msg_id": "39qPirj12uE",
+  "tag": "#LJRE207",
+  "titulo": "God's Purpose Made Sure - A Sermon on Romans 9:10-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.6,
-  "inicio": "2026-11-10 12:01:11",
+  "size_mb": 89.2,
+  "inicio": "2026-11-10 12:01:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
