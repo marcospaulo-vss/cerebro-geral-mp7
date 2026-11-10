@@ -1458,7 +1458,8 @@
   "3-r84uwd5xc",
   "LhecftYi49w",
   "zcTPdWrXV9E",
-  "tGWCI3G1evk"
+  "tGWCI3G1evk",
+  "G4fe_Z5JKis"
  ],
  "historico": [
   {
@@ -17475,11 +17476,21 @@
    "palavras": 1060,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/043-a-humanidade-e-ameacada-com-a-destruicao-gn-6-6-7-matthew-henry-1662-1.md",
+   "commit": "2cf6f5de"
+  },
+  {
+   "id": "G4fe_Z5JKis",
+   "tag": "#MHGN044",
+   "titulo": "Noé, um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:06:07",
+   "segundos": 100.3,
+   "palavras": 855,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/044-noe-um-herdeiro-da-justica-gn-6-8-10-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "G4fe_Z5JKis": true,
   "pf2Lj-ESHdU": true,
   "3Go-1tOja6Y": true,
   "kP95z_3Sg0I": true,
@@ -17804,13 +17815,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "tGWCI3G1evk",
-  "tag": "#MHGN043",
-  "titulo": "A Humanidade é Ameaçada com a Destruição (Gn 6.6,7) - Matthew Henry (1662 - 1714)",
+  "msg_id": "G4fe_Z5JKis",
+  "tag": "#MHGN044",
+  "titulo": "Noé, um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 16.9,
-  "inicio": "2026-11-10 15:02:28",
+  "size_mb": 13.9,
+  "inicio": "2026-11-10 15:04:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17818,6 +17829,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 2328,
- "whisper_proc_s": 351
+ "whisper_audio_s": 2783,
+ "whisper_proc_s": 443
 }
