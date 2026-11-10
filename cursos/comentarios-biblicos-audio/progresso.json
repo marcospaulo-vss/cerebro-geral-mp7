@@ -989,7 +989,8 @@
   "HUnMs3UjRok",
   "nLR_61CujPs",
   "N12Bt31DMG4",
-  "Ql5QZ4UzWQs"
+  "Ql5QZ4UzWQs",
+  "SH9yN2Noi4w"
  ],
  "historico": [
   {
@@ -11847,6 +11848,17 @@
    "palavras": 7847,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/179-helping-the-perplexed-a-sermon-on-romans-8-28-30.md",
+   "commit": "ea555163"
+  },
+  {
+   "id": "SH9yN2Noi4w",
+   "tag": "#LJRE180",
+   "titulo": "The Biblical Way - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:52:19",
+   "segundos": 8.7,
+   "palavras": 9389,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/180-the-biblical-way-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12170,13 +12182,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Ql5QZ4UzWQs",
-  "tag": "#LJRE179",
-  "titulo": "Helping the Perplexed - A Sermon on Romans 8:28-30",
+  "msg_id": "SH9yN2Noi4w",
+  "tag": "#LJRE180",
+  "titulo": "The Biblical Way - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.2,
-  "inicio": "2026-11-10 11:51:50",
+  "size_mb": 110.5,
+  "inicio": "2026-11-10 11:52:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
