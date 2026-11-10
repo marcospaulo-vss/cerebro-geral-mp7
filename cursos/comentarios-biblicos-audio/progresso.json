@@ -1497,7 +1497,8 @@
   "DHHXhYX19dg",
   "_jjzxZJ3tPY",
   "9DHNBRdm6mY",
-  "WB898UWPyIA"
+  "WB898UWPyIA",
+  "Pc7lsSAYSCQ"
  ],
  "historico": [
   {
@@ -17943,11 +17944,21 @@
    "palavras": 1917,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/006-a-matanca-dos-inocentes-mt-2-16-18-matthew-henry-1662-1714.md",
+   "commit": "9904b45d"
+  },
+  {
+   "id": "Pc7lsSAYSCQ",
+   "tag": "#MHMT007",
+   "titulo": "A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 17:00:36",
+   "segundos": 176.6,
+   "palavras": 1746,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/007-a-volta-do-egito-mt-2-19-23-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "Pc7lsSAYSCQ": true,
   "OdjwfDGwfTM": true,
   "viMD5s09FsM": true,
   "S8eXyrdHlMQ": true,
@@ -18233,13 +18244,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WB898UWPyIA",
-  "tag": "#MHMT006",
-  "titulo": "A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714)",
+  "msg_id": "Pc7lsSAYSCQ",
+  "tag": "#MHMT007",
+  "titulo": "A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 27.7,
-  "inicio": "2026-11-10 16:53:33",
+  "size_mb": 24.0,
+  "inicio": "2026-11-10 16:57:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18247,6 +18258,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 27744,
- "whisper_proc_s": 6424
+ "whisper_audio_s": 28531,
+ "whisper_proc_s": 6595
 }
