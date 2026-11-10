@@ -1368,7 +1368,8 @@
   "WsNxVR6-V5I",
   "jS8k53I3Jmg",
   "PbrH3FMrPc0",
-  "whoKX_C1Bhc"
+  "whoKX_C1Bhc",
+  "o6Ma_7w7NHM"
  ],
  "historico": [
   {
@@ -16395,6 +16396,17 @@
    "palavras": 7238,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/198-the-call-to-battle-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "faa98e93"
+  },
+  {
+   "id": "o6Ma_7w7NHM",
+   "tag": "#LJEE199",
+   "titulo": "God's Battle, not Ours - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:16:50",
+   "segundos": 8.7,
+   "palavras": 7552,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/199-god-s-battle-not-ours-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16724,13 +16736,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "whoKX_C1Bhc",
-  "tag": "#LJEE198",
-  "titulo": "The Call to Battle - A Sermon on Ephesians 6:10-13",
+  "msg_id": "o6Ma_7w7NHM",
+  "tag": "#LJEE199",
+  "titulo": "God's Battle, not Ours - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.5,
-  "inicio": "2026-11-10 14:16:21",
+  "size_mb": 94.6,
+  "inicio": "2026-11-10 14:16:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
