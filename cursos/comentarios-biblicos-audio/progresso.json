@@ -1447,7 +1447,8 @@
   "_YU0UjWoVWA",
   "NiBxxS2NAOw",
   "jJUGtl2FxVI",
-  "22fRi5he9WQ"
+  "22fRi5he9WQ",
+  "kLlB53ip7y8"
  ],
  "historico": [
   {
@@ -17343,6 +17344,17 @@
    "palavras": 61041,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-treasury-en/009-the-treasury-of-david-vol-1-abridged-by-charles-h-spurgeon-part-1-2-fu.md",
+   "commit": "e2844995"
+  },
+  {
+   "id": "kLlB53ip7y8",
+   "tag": "#LVTD010",
+   "titulo": "The Treasury of David, Volume 4 by Charles H. Spurgeon Part 2/2 | Full Audio Book",
+   "fim": "2026-11-10 14:55:12",
+   "segundos": 10.7,
+   "palavras": 44883,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-treasury-en/010-the-treasury-of-david-volume-4-by-charles-h-spurgeon-part-2-2-full-aud.md",
    "commit": ""
   }
  ],
@@ -17677,13 +17689,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "22fRi5he9WQ",
-  "tag": "#LVTD009",
-  "titulo": "The Treasury of David, Vol. 1 (Abridged) by Charles H. SPURGEON Part 1/2 | Full Audio Book",
+  "msg_id": "kLlB53ip7y8",
+  "tag": "#LVTD010",
+  "titulo": "The Treasury of David, Volume 4 by Charles H. Spurgeon Part 2/2 | Full Audio Book",
   "modulo": "Spurgeon · The Treasury of David (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 788.8,
-  "inicio": "2026-11-10 14:54:41",
+  "size_mb": 563.4,
+  "inicio": "2026-11-10 14:55:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
