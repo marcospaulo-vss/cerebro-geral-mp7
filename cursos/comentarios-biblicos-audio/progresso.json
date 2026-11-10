@@ -1091,7 +1091,8 @@
   "7fWVwnY5TDg",
   "2RJwL5bayKg",
   "Usbwg8WmDaU",
-  "XHqUaC_Afyg"
+  "XHqUaC_Afyg",
+  "gTaHEyA3f3g"
  ],
  "historico": [
   {
@@ -13071,6 +13072,17 @@
    "palavras": 6702,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/281-all-israel-shall-be-saved-a-sermon-on-romans-11-25-32.md",
+   "commit": "4a6e85d0"
+  },
+  {
+   "id": "gTaHEyA3f3g",
+   "tag": "#LJRE282",
+   "titulo": "Dependent on God's Mercy - A Sermon on Romans 11:28-32",
+   "fim": "2026-11-10 12:34:32",
+   "segundos": 8.7,
+   "palavras": 7248,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/282-dependent-on-god-s-mercy-a-sermon-on-romans-11-28-32.md",
    "commit": ""
   }
  ],
@@ -13394,13 +13406,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "XHqUaC_Afyg",
-  "tag": "#LJRE281",
-  "titulo": "All Israel Shall be Saved - A Sermon on Romans 11:25-32",
+  "msg_id": "gTaHEyA3f3g",
+  "tag": "#LJRE282",
+  "titulo": "Dependent on God's Mercy - A Sermon on Romans 11:28-32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.6,
-  "inicio": "2026-11-10 12:34:04",
+  "size_mb": 89.7,
+  "inicio": "2026-11-10 12:34:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
