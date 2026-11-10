@@ -159,7 +159,7 @@ atualizado: 2026-11-10
 | 148 | [Submission in the Spirit - A Sermon on Ephesians 5:21](148-submission-in-the-spirit-a-sermon-on-ephesians-5-21.md) | 49:49 | 7.466 | Legenda automática do YouTube (en-orig) |
 | 149 | [The Spirit of Christ - A Sermon on Ephesians 5:21](149-the-spirit-of-christ-a-sermon-on-ephesians-5-21.md) | 45:50 | 6.787 | Legenda automática do YouTube (en-orig) |
 | 150 | [Basic Principles - A Sermon on Ephesians 5:22-23](150-basic-principles-a-sermon-on-ephesians-5-22-23.md) | 46:47 | 7.010 | Legenda automática do YouTube (en-orig) |
-| 151 | The Order of Creation - A Sermon on Ephesians 5:22-24 | 48:23 | na fila | |
+| 151 | [The Order of Creation - A Sermon on Ephesians 5:22-24](151-the-order-of-creation-a-sermon-on-ephesians-5-22-24.md) | 48:23 | 7.520 | Legenda automática do YouTube (en-orig) |
 | 152 | The Analogy of the Body - A Sermon on Ephesians 5:22-24 | 50:01 | na fila | |
 | 153 | True Love - A Sermon on Ephesians 5:25-33 | 44:29 | na fila | |
 | 154 | The Bride of Christ - A Sermon on Ephesians 5:25-27 | 45:55 | na fila | |
