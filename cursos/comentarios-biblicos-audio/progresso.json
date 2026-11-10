@@ -1280,7 +1280,8 @@
   "Sy4iFLyLrNA",
   "XAb7yXEQjaM",
   "H2nsFRDckMk",
-  "AwlNSX9W26U"
+  "AwlNSX9W26U",
+  "650zV30FmpU"
  ],
  "historico": [
   {
@@ -15339,6 +15340,17 @@
    "palavras": 7305,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/109-the-drama-of-redemption-a-sermon-on-ephesians-4-9-10.md",
+   "commit": "90886f28"
+  },
+  {
+   "id": "650zV30FmpU",
+   "tag": "#LJEE110",
+   "titulo": "The Church and the World - A Sermon on Ephesians 4:13",
+   "fim": "2026-11-10 13:46:08",
+   "segundos": 8.8,
+   "palavras": 6029,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/110-the-church-and-the-world-a-sermon-on-ephesians-4-13.md",
    "commit": ""
   }
  ],
@@ -15667,13 +15679,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "AwlNSX9W26U",
-  "tag": "#LJEE109",
-  "titulo": "The Drama of Redemption - A Sermon on Ephesians 4:9-10",
+  "msg_id": "650zV30FmpU",
+  "tag": "#LJEE110",
+  "titulo": "The Church and the World - A Sermon on Ephesians 4:13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.2,
-  "inicio": "2026-11-10 13:45:39",
+  "size_mb": 75.2,
+  "inicio": "2026-11-10 13:45:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
