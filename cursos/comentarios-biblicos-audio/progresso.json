@@ -830,7 +830,8 @@
   "TRoTkQn1nEg",
   "Dyf034oNhR4",
   "zK9bAAWVv10",
-  "kWUkl7O4Vgc"
+  "kWUkl7O4Vgc",
+  "aacQz-6lZYE"
  ],
  "historico": [
   {
@@ -9939,6 +9940,17 @@
    "palavras": 6722,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/019-the-whole-counsel-of-god-a-sermon-on-romans-1-14.md",
+   "commit": "e51536b1"
+  },
+  {
+   "id": "aacQz-6lZYE",
+   "tag": "#LJRE020",
+   "titulo": "Not Ashamed of the Gospel - A Sermon on Romans 1:16-17",
+   "fim": "2026-11-10 10:41:40",
+   "segundos": 8.5,
+   "palavras": 6683,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/020-not-ashamed-of-the-gospel-a-sermon-on-romans-1-16-17.md",
    "commit": ""
   }
  ],
@@ -10261,13 +10273,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "kWUkl7O4Vgc",
-  "tag": "#LJRE019",
-  "titulo": "The Whole Counsel of God - A Sermon on Romans 1:14",
+  "msg_id": "aacQz-6lZYE",
+  "tag": "#LJRE020",
+  "titulo": "Not Ashamed of the Gospel - A Sermon on Romans 1:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.5,
-  "inicio": "2026-11-10 10:41:10",
+  "size_mb": 83.1,
+  "inicio": "2026-11-10 10:41:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
