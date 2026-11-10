@@ -297,7 +297,7 @@ atualizado: 2026-11-10
 | 286 | [The Great Doxology - A Sermon on Romans 11:33-36](286-the-great-doxology-a-sermon-on-romans-11-33-36.md) | 59:07 | 8.558 | Legenda automática do YouTube (en-orig) |
 | 287 | [The Only Hope - A Sermon on Romans 11:33-36](287-the-only-hope-a-sermon-on-romans-11-33-36.md) | 58:45 | 8.707 | Legenda automática do YouTube (en-orig) |
 | 288 | [All of God - A Sermon on Romans 11:33-36](288-all-of-god-a-sermon-on-romans-11-33-36.md) | 53:31 | 7.324 | Legenda automática do YouTube (en-orig) |
-| 289 | Introduction - A Sermon on Romans 12:1-21 | 43:37 | na fila | |
+| 289 | [Introduction - A Sermon on Romans 12:1-21](289-introduction-a-sermon-on-romans-12-1-21.md) | 43:37 | 6.765 | Legenda automática do YouTube (en-orig) |
 | 290 | The Christian Life - A Sermon on Romans 12:1-2 | 47:25 | na fila | |
 | 291 | Present Your Bodies - A Sermon on Romans 12:1-2 | 44:01 | na fila | |
 | 292 | A Living Sacrifice - A Sermon on Romans 12:1-2 | 49:59 | na fila | |

@@ -1098,7 +1098,8 @@
   "ODlrfaReIG8",
   "__DU-73r6Uw",
   "8NJdFxUylkk",
-  "F_WCJ4i25xo"
+  "F_WCJ4i25xo",
+  "DO9I6OSwaZQ"
  ],
  "historico": [
   {
@@ -13155,6 +13156,17 @@
    "palavras": 7324,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/288-all-of-god-a-sermon-on-romans-11-33-36.md",
+   "commit": "3260d22c"
+  },
+  {
+   "id": "DO9I6OSwaZQ",
+   "tag": "#LJRE289",
+   "titulo": "Introduction - A Sermon on Romans 12:1-21",
+   "fim": "2026-11-10 12:36:54",
+   "segundos": 8.3,
+   "palavras": 6765,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/289-introduction-a-sermon-on-romans-12-1-21.md",
    "commit": ""
   }
  ],
@@ -13478,13 +13490,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "F_WCJ4i25xo",
-  "tag": "#LJRE288",
-  "titulo": "All of God - A Sermon on Romans 11:33-36",
+  "msg_id": "DO9I6OSwaZQ",
+  "tag": "#LJRE289",
+  "titulo": "Introduction - A Sermon on Romans 12:1-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.0,
-  "inicio": "2026-11-10 12:36:27",
+  "size_mb": 79.9,
+  "inicio": "2026-11-10 12:36:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
