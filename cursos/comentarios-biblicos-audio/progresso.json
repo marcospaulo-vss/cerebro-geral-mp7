@@ -796,7 +796,8 @@
   "A3yf2si4pPs",
   "MdReSLSYiDw",
   "oSaZnZ-Co3M",
-  "jPm7tZ5fRAQ"
+  "jPm7tZ5fRAQ",
+  "_AHOBa8ziz8"
  ],
  "historico": [
   {
@@ -9531,6 +9532,17 @@
    "palavras": 1217,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/013-biblia-em-audio-thompson-mateus-capitulo-13.md",
+   "commit": "7b2678da"
+  },
+  {
+   "id": "_AHOBa8ziz8",
+   "tag": "#BTMT014",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 14",
+   "fim": "2026-11-10 10:30:08",
+   "segundos": 8.3,
+   "palavras": 633,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/014-biblia-em-audio-thompson-mateus-capitulo-14.md",
    "commit": ""
   }
  ],
@@ -9853,13 +9865,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jPm7tZ5fRAQ",
-  "tag": "#BTMT013",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 13",
+  "msg_id": "_AHOBa8ziz8",
+  "tag": "#BTMT014",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 14",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 20.6,
-  "inicio": "2026-11-10 10:29:40",
+  "size_mb": 11.1,
+  "inicio": "2026-11-10 10:29:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
