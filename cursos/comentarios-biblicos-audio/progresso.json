@@ -1318,7 +1318,8 @@
   "bzKa_yDEI78",
   "_S4q9z74g-8",
   "ePsFxWeiK2I",
-  "RrpAQeuwV3U"
+  "RrpAQeuwV3U",
+  "7uXpm7WSTR0"
  ],
  "historico": [
   {
@@ -15795,6 +15796,17 @@
    "palavras": 7466,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/148-submission-in-the-spirit-a-sermon-on-ephesians-5-21.md",
+   "commit": "68ac49ae"
+  },
+  {
+   "id": "7uXpm7WSTR0",
+   "tag": "#LJEE149",
+   "titulo": "The Spirit of Christ - A Sermon on Ephesians 5:21",
+   "fim": "2026-11-10 13:59:36",
+   "segundos": 8.3,
+   "palavras": 6787,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/149-the-spirit-of-christ-a-sermon-on-ephesians-5-21.md",
    "commit": ""
   }
  ],
@@ -16124,13 +16136,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "RrpAQeuwV3U",
-  "tag": "#LJEE148",
-  "titulo": "Submission in the Spirit - A Sermon on Ephesians 5:21",
+  "msg_id": "7uXpm7WSTR0",
+  "tag": "#LJEE149",
+  "titulo": "The Spirit of Christ - A Sermon on Ephesians 5:21",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.2,
-  "inicio": "2026-11-10 13:59:06",
+  "size_mb": 83.9,
+  "inicio": "2026-11-10 13:59:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
