@@ -1337,7 +1337,8 @@
   "nE7h3tSmg_E",
   "3fVQFc8dWsM",
   "1DCWuc28cow",
-  "oTBdE1xPses"
+  "oTBdE1xPses",
+  "MWxq0EKVp0w"
  ],
  "historico": [
   {
@@ -16023,6 +16024,17 @@
    "palavras": 6523,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/167-the-enemy-described-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "a17ed130"
+  },
+  {
+   "id": "MWxq0EKVp0w",
+   "tag": "#LJEE168",
+   "titulo": "The Origin of Evil - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:06:08",
+   "segundos": 9.2,
+   "palavras": 6877,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/168-the-origin-of-evil-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16352,13 +16364,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "oTBdE1xPses",
-  "tag": "#LJEE167",
-  "titulo": "The Enemy Described - A Sermon on Ephesians 6:10-13",
+  "msg_id": "MWxq0EKVp0w",
+  "tag": "#LJEE168",
+  "titulo": "The Origin of Evil - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.9,
-  "inicio": "2026-11-10 14:05:40",
+  "size_mb": 87.6,
+  "inicio": "2026-11-10 14:05:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
