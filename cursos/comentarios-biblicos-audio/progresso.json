@@ -1283,7 +1283,8 @@
   "AwlNSX9W26U",
   "650zV30FmpU",
   "dtMEiwsWRpc",
-  "LysValUBHb4"
+  "LysValUBHb4",
+  "1jdmVXFDCuQ"
  ],
  "historico": [
   {
@@ -15375,6 +15376,17 @@
    "palavras": 6068,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/112-no-longer-children-a-sermon-on-ephesians-4-14.md",
+   "commit": "ab3c4af4"
+  },
+  {
+   "id": "1jdmVXFDCuQ",
+   "tag": "#LJEE113",
+   "titulo": "The Wiles of the Devil - A Sermon on Ephesians 4:14",
+   "fim": "2026-11-10 13:47:10",
+   "segundos": 8.5,
+   "palavras": 6767,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/113-the-wiles-of-the-devil-a-sermon-on-ephesians-4-14.md",
    "commit": ""
   }
  ],
@@ -15703,13 +15715,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "LysValUBHb4",
-  "tag": "#LJEE112",
-  "titulo": "No Longer Children - A Sermon on Ephesians 4:14",
+  "msg_id": "1jdmVXFDCuQ",
+  "tag": "#LJEE113",
+  "titulo": "The Wiles of the Devil - A Sermon on Ephesians 4:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.8,
-  "inicio": "2026-11-10 13:46:39",
+  "size_mb": 86.5,
+  "inicio": "2026-11-10 13:47:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

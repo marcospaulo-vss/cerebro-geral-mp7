@@ -121,7 +121,7 @@ atualizado: 2026-11-10
 | 110 | [The Church and the World - A Sermon on Ephesians 4:13](110-the-church-and-the-world-a-sermon-on-ephesians-4-13.md) | 41:03 | 6.029 | Legenda automática do YouTube (en-orig) |
 | 111 | [Faith and Knowledge - A Sermon on Ephesians 4:13](111-faith-and-knowledge-a-sermon-on-ephesians-4-13.md) | 44:03 | 6.435 | Legenda automática do YouTube (en-orig) |
 | 112 | [No Longer Children - A Sermon on Ephesians 4:14](112-no-longer-children-a-sermon-on-ephesians-4-14.md) | 46:53 | 6.068 | Legenda automática do YouTube (en-orig) |
-| 113 | The Wiles of the Devil - A Sermon on Ephesians 4:14 | 47:13 | na fila | |
+| 113 | [The Wiles of the Devil - A Sermon on Ephesians 4:14](113-the-wiles-of-the-devil-a-sermon-on-ephesians-4-14.md) | 47:13 | 6.767 | Legenda automática do YouTube (en-orig) |
 | 114 | Speaking the Truth in Love - A Sermon on Ephesians 4:15 | 48:19 | na fila | |
 | 115 | Growing Up - A Sermon on Ephesians 4:14-16 | 46:29 | na fila | |
 | 116 | Activities and Life - A Sermon on Ephesians 4:14-16 | 43:09 | na fila | |
