@@ -1122,7 +1122,8 @@
   "vDYnaonF6B8",
   "ZqSGypBYUWU",
   "8yD_k-qMlDI",
-  "wX70bF0PPUk"
+  "wX70bF0PPUk",
+  "o7zI3RUo-8M"
  ],
  "historico": [
   {
@@ -13443,6 +13444,17 @@
    "palavras": 8013,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/312-love-1-a-sermon-on-romans-12-9-21.md",
+   "commit": "1bbb5245"
+  },
+  {
+   "id": "o7zI3RUo-8M",
+   "tag": "#LJRE313",
+   "titulo": "Love (2) - A Sermon on Romans 12:9-11",
+   "fim": "2026-11-10 12:45:01",
+   "segundos": 4.6,
+   "palavras": 7638,
+   "origem": "Legenda manual do YouTube (en)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/313-love-2-a-sermon-on-romans-12-9-11.md",
    "commit": ""
   }
  ],
@@ -13766,13 +13778,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "wX70bF0PPUk",
-  "tag": "#LJRE312",
-  "titulo": "Love (1) - A Sermon on Romans 12:9-21",
+  "msg_id": "o7zI3RUo-8M",
+  "tag": "#LJRE313",
+  "titulo": "Love (2) - A Sermon on Romans 12:9-11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.4,
-  "inicio": "2026-11-10 12:44:33",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 12:44:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
