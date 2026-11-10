@@ -1226,7 +1226,8 @@
   "CZM3eV_UVUY",
   "O2t0lflIzDs",
   "CCGCcq7SPeU",
-  "86zmsO7i25w"
+  "86zmsO7i25w",
+  "bCcuAtBGXwA"
  ],
  "historico": [
   {
@@ -14691,6 +14692,17 @@
    "palavras": 6860,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/055-christ-s-way-of-making-peace-ephesians-2-15.md",
+   "commit": "f3279a38"
+  },
+  {
+   "id": "bCcuAtBGXwA",
+   "tag": "#LJEE056",
+   "titulo": "The One Mediator - Ephesians 2:16",
+   "fim": "2026-11-10 13:27:26",
+   "segundos": 8.4,
+   "palavras": 5915,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/056-the-one-mediator-ephesians-2-16.md",
    "commit": ""
   }
  ],
@@ -15019,13 +15031,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "86zmsO7i25w",
-  "tag": "#LJEE055",
-  "titulo": "Christ's Way of Making Peace - Ephesians 2:15",
+  "msg_id": "bCcuAtBGXwA",
+  "tag": "#LJEE056",
+  "titulo": "The One Mediator - Ephesians 2:16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.7,
-  "inicio": "2026-11-10 13:26:58",
+  "size_mb": 80.1,
+  "inicio": "2026-11-10 13:27:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
