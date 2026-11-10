@@ -781,7 +781,8 @@
   "Th3-d5eefVA",
   "TCox4D8cFXw",
   "ioVLllETbSQ",
-  "4JUi3m17Z-k"
+  "4JUi3m17Z-k",
+  "hU3g_KTrXBY"
  ],
  "historico": [
   {
@@ -9351,6 +9352,17 @@
    "palavras": 3272,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/020-por-quem-cristo-morreu-segunda-parte-john-owen.md",
+   "commit": "9c3d75f1"
+  },
+  {
+   "id": "hU3g_KTrXBY",
+   "tag": "#JOPT021",
+   "titulo": "Por quem Cristo Morreu? Terceira Parte) - John Owen",
+   "fim": "2026-11-10 10:25:03",
+   "segundos": 8.3,
+   "palavras": 4564,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/021-por-quem-cristo-morreu-terceira-parte-john-owen.md",
    "commit": ""
   }
  ],
@@ -9673,13 +9685,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4JUi3m17Z-k",
-  "tag": "#JOPT020",
-  "titulo": "Por quem Cristo Morreu? (Segunda Parte) - John Owen",
+  "msg_id": "hU3g_KTrXBY",
+  "tag": "#JOPT021",
+  "titulo": "Por quem Cristo Morreu? Terceira Parte) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 40.4,
-  "inicio": "2026-11-10 10:24:35",
+  "size_mb": 53.8,
+  "inicio": "2026-11-10 10:24:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

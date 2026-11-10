@@ -29,5 +29,5 @@ atualizado: 2026-11-10
 | 18 | [Por quem Cristo Morreu? (Introdução) - John Owen](018-por-quem-cristo-morreu-introducao-john-owen.md) | 02:48 | 431 | Legenda automática do YouTube (pt-orig) |
 | 19 | [Por quem Cristo Morreu? (Primeira Parte) - John Owen](019-por-quem-cristo-morreu-primeira-parte-john-owen.md) | 16:27 | 2.510 | Legenda automática do YouTube (pt-orig) |
 | 20 | [Por quem Cristo Morreu? (Segunda Parte) - John Owen](020-por-quem-cristo-morreu-segunda-parte-john-owen.md) | 22:04 | 3.272 | Legenda automática do YouTube (pt-orig) |
-| 21 | Por quem Cristo Morreu? Terceira Parte) - John Owen | 29:23 | na fila | |
+| 21 | [Por quem Cristo Morreu? Terceira Parte) - John Owen](021-por-quem-cristo-morreu-terceira-parte-john-owen.md) | 29:23 | 4.564 | Legenda automática do YouTube (pt-orig) |
 | 22 | A Glória de Cristo (Capítulo 12) - John Owen | 13:57 | na fila | |
