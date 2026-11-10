@@ -199,7 +199,7 @@ atualizado: 2026-11-10
 | 188 | [God's Work is Certain - A Sermon on Romans 8:32](188-god-s-work-is-certain-a-sermon-on-romans-8-32.md) | 47:31 | 6.756 | Legenda automática do YouTube (en-orig) |
 | 189 | [The Sufferings of Christ - A Sermon on Romans 8:32](189-the-sufferings-of-christ-a-sermon-on-romans-8-32.md) | 48:35 | 6.847 | Legenda automática do YouTube (en-orig) |
 | 190 | [Justified by God - A Sermon on Romans 8:33-34](190-justified-by-god-a-sermon-on-romans-8-33-34.md) | 56:49 | 8.036 | Legenda automática do YouTube (en-orig) |
-| 191 | Christ, Our Security - A Sermon on Romans 8:34 | 51:45 | na fila | |
+| 191 | [Christ. Our Security - A Sermon on Romans 8:34](191-christ-our-security-a-sermon-on-romans-8-34.md) | 51:45 | 7.354 | Legenda automática do YouTube (en-orig) |
 | 192 | Christ's Work Complete - A Sermon on Romans 8:35 | 54:47 | na fila | |
 | 193 | More than Conquerors - A Sermon on Romans 8:35-39 | 59:39 | na fila | |
 | 194 | What is Christianity? – A Sermon on Romans 8:3-4 | 53:29 | na fila | |

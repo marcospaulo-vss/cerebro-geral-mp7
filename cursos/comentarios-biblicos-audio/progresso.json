@@ -1000,7 +1000,8 @@
   "AmuvVYpElV0",
   "saUCsO6QlJQ",
   "x0eOfP7q74Q",
-  "MgddHfMIWA0"
+  "MgddHfMIWA0",
+  "BsLZmDEt0IQ"
  ],
  "historico": [
   {
@@ -11979,6 +11980,17 @@
    "palavras": 8036,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/190-justified-by-god-a-sermon-on-romans-8-33-34.md",
+   "commit": "ff632dce"
+  },
+  {
+   "id": "BsLZmDEt0IQ",
+   "tag": "#LJRE191",
+   "titulo": "Christ, Our Security - A Sermon on Romans 8:34",
+   "fim": "2026-11-10 11:56:14",
+   "segundos": 12.5,
+   "palavras": 7354,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/191-christ-our-security-a-sermon-on-romans-8-34.md",
    "commit": ""
   }
  ],
@@ -12302,13 +12314,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MgddHfMIWA0",
-  "tag": "#LJRE190",
-  "titulo": "Justified by God - A Sermon on Romans 8:33-34",
+  "msg_id": "BsLZmDEt0IQ",
+  "tag": "#LJRE191",
+  "titulo": "Christ, Our Security - A Sermon on Romans 8:34",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.0,
-  "inicio": "2026-11-10 11:55:39",
+  "size_mb": 94.8,
+  "inicio": "2026-11-10 11:56:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
