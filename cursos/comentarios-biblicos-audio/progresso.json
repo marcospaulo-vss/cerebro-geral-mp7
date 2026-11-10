@@ -1093,7 +1093,8 @@
   "Usbwg8WmDaU",
   "XHqUaC_Afyg",
   "gTaHEyA3f3g",
-  "-o_vYir7U_I"
+  "-o_vYir7U_I",
+  "Ueev3JebBWY"
  ],
  "historico": [
   {
@@ -13095,6 +13096,17 @@
    "palavras": 8347,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/283-future-of-the-jews-a-sermon-on-romans-11-28-32.md",
+   "commit": "6a6f40da"
+  },
+  {
+   "id": "Ueev3JebBWY",
+   "tag": "#LJRE284",
+   "titulo": "Conversion of the Jews - A Sermon on Romans 11:28-32",
+   "fim": "2026-11-10 12:35:14",
+   "segundos": 9.3,
+   "palavras": 7616,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/284-conversion-of-the-jews-a-sermon-on-romans-11-28-32.md",
    "commit": ""
   }
  ],
@@ -13418,13 +13430,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-o_vYir7U_I",
-  "tag": "#LJRE283",
-  "titulo": "Future of the Jews - A Sermon on Romans 11:28-32",
+  "msg_id": "Ueev3JebBWY",
+  "tag": "#LJRE284",
+  "titulo": "Conversion of the Jews - A Sermon on Romans 11:28-32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 102.6,
-  "inicio": "2026-11-10 12:34:43",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 12:35:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

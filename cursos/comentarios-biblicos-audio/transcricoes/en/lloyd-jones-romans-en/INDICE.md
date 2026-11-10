@@ -292,7 +292,7 @@ atualizado: 2026-11-10
 | 281 | [All Israel Shall be Saved - A Sermon on Romans 11:25-32](281-all-israel-shall-be-saved-a-sermon-on-romans-11-25-32.md) | 45:07 | 6.702 | Legenda automática do YouTube (en-orig) |
 | 282 | [Dependent on God's Mercy - A Sermon on Romans 11:28-32](282-dependent-on-god-s-mercy-a-sermon-on-romans-11-28-32.md) | 48:59 | 7.248 | Legenda automática do YouTube (en-orig) |
 | 283 | [Future of the Jews - A Sermon on Romans 11:28-32](283-future-of-the-jews-a-sermon-on-romans-11-28-32.md) | 56:01 | 8.347 | Legenda automática do YouTube (en-orig) |
-| 284 | Conversion of the Jews - A Sermon on Romans 11:28-32 | 50:47 | na fila | |
+| 284 | [Conversion of the Jews - A Sermon on Romans 11:28-32](284-conversion-of-the-jews-a-sermon-on-romans-11-28-32.md) | 50:47 | 7.616 | Legenda automática do YouTube (en-orig) |
 | 285 | God in Control - A Sermon on Romans 11:28-32 | 52:39 | na fila | |
 | 286 | The Great Doxology - A Sermon on Romans 11:33-36 | 59:07 | na fila | |
 | 287 | The Only Hope - A Sermon on Romans 11:33-36 | 58:45 | na fila | |
