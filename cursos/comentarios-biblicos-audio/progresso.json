@@ -960,7 +960,8 @@
   "0gX-nYu9DSo",
   "TtOEsnuuiys",
   "ZHfdvcGn8vY",
-  "JP1MxlD06H0"
+  "JP1MxlD06H0",
+  "NdAyoFDSl3U"
  ],
  "historico": [
   {
@@ -11499,6 +11500,17 @@
    "palavras": 8434,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/150-nature-of-the-spirit-s-witness-a-sermon-on-romans-8-16.md",
+   "commit": "de9f6f98"
+  },
+  {
+   "id": "NdAyoFDSl3U",
+   "tag": "#LJRE151",
+   "titulo": "The Witness of History - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:42:18",
+   "segundos": 9.0,
+   "palavras": 8563,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/151-the-witness-of-history-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11822,13 +11834,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JP1MxlD06H0",
-  "tag": "#LJRE150",
-  "titulo": "Nature of the Spirit's Witness - A Sermon on Romans 8:16",
+  "msg_id": "NdAyoFDSl3U",
+  "tag": "#LJRE151",
+  "titulo": "The Witness of History - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.3,
-  "inicio": "2026-11-10 11:41:49",
+  "size_mb": 106.5,
+  "inicio": "2026-11-10 11:42:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
