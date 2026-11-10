@@ -1361,7 +1361,8 @@
   "9jyvcT5RNZA",
   "a2vyC2TrpyU",
   "brg3mQrgiAU",
-  "XLHYtawiDtQ"
+  "XLHYtawiDtQ",
+  "Lb1K5PJ38Uo"
  ],
  "historico": [
   {
@@ -16311,6 +16312,17 @@
    "palavras": 7807,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/191-quenching-the-spirit-2-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "6a3a8888"
+  },
+  {
+   "id": "Lb1K5PJ38Uo",
+   "tag": "#LJEE192",
+   "titulo": "Temptation and Sin - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:14:28",
+   "segundos": 8.8,
+   "palavras": 7398,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/192-temptation-and-sin-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16640,13 +16652,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "XLHYtawiDtQ",
-  "tag": "#LJEE191",
-  "titulo": "Quenching The Spirit (2) - A Sermon on Ephesians 6:10-13",
+  "msg_id": "Lb1K5PJ38Uo",
+  "tag": "#LJEE192",
+  "titulo": "Temptation and Sin - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.4,
-  "inicio": "2026-11-10 14:13:59",
+  "size_mb": 84.6,
+  "inicio": "2026-11-10 14:14:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

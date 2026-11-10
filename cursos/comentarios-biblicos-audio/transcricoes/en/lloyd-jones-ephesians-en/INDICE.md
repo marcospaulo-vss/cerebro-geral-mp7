@@ -200,7 +200,7 @@ atualizado: 2026-11-10
 | 189 | [Attacks on Assurance (2) - A Sermon on Ephesians 6:10-13](189-attacks-on-assurance-2-a-sermon-on-ephesians-6-10-13.md) | 47:37 | 7.832 | Legenda automática do YouTube (en-orig) |
 | 190 | [Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13](190-quenching-the-spirit-1-a-sermon-on-ephesians-6-10-13.md) | 46:43 | 7.134 | Legenda automática do YouTube (en-orig) |
 | 191 | [Quenching The Spirit (2) - A Sermon on Ephesians 6:10-13](191-quenching-the-spirit-2-a-sermon-on-ephesians-6-10-13.md) | 48:49 | 7.807 | Legenda automática do YouTube (en-orig) |
-| 192 | Temptation and Sin - A Sermon on Ephesians 6:10-13 | 46:13 | na fila | |
+| 192 | [Temptation and Sin - A Sermon on Ephesians 6:10-13](192-temptation-and-sin-a-sermon-on-ephesians-6-10-13.md) | 46:13 | 7.398 | Legenda automática do YouTube (en-orig) |
 | 193 | Discouragement - A Sermon on Ephesians 6:10-13 | 48:47 | na fila | |
 | 194 | Worry and Anxiety - A Sermon on Ephesians 6:10-13 | 57:11 | na fila | |
 | 195 | Man's Greatest Problem: Self - A Sermon on Ephesians 6:10-13 | 48:53 | na fila | |
