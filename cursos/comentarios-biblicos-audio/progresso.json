@@ -832,7 +832,8 @@
   "zK9bAAWVv10",
   "kWUkl7O4Vgc",
   "aacQz-6lZYE",
-  "EyEvGaH8vB4"
+  "EyEvGaH8vB4",
+  "tlIZnPOt6r0"
  ],
  "historico": [
   {
@@ -9963,6 +9964,17 @@
    "palavras": 5017,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/021-god-s-great-plan-of-salvation-a-sermon-on-romans-1-16-17.md",
+   "commit": "4fd5b087"
+  },
+  {
+   "id": "tlIZnPOt6r0",
+   "tag": "#LJRE022",
+   "titulo": "The Power ... unto Salvation - A Sermon on Romans 1:16-17",
+   "fim": "2026-11-10 10:42:23",
+   "segundos": 12.7,
+   "palavras": 7037,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/022-the-power-unto-salvation-a-sermon-on-romans-1-16-17.md",
    "commit": ""
   }
  ],
@@ -10285,13 +10297,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "EyEvGaH8vB4",
-  "tag": "#LJRE021",
-  "titulo": "God's Great Plan of Salvation - A Sermon on Romans 1:16-17",
+  "msg_id": "tlIZnPOt6r0",
+  "tag": "#LJRE022",
+  "titulo": "The Power ... unto Salvation - A Sermon on Romans 1:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 70.5,
-  "inicio": "2026-11-10 10:41:51",
+  "size_mb": 85.5,
+  "inicio": "2026-11-10 10:42:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
