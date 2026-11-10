@@ -1414,7 +1414,8 @@
   "h7rb4Vxjh2w",
   "IpSkklf7-hM",
   "S8-iYVxq6YY",
-  "X1830yBTOAI"
+  "X1830yBTOAI",
+  "uCfPoDjifjM"
  ],
  "historico": [
   {
@@ -16947,6 +16948,17 @@
    "palavras": 9164,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/013-what-to-avoid-a-lecture-on-preaching-pitfalls.md",
+   "commit": "fdda6956"
+  },
+  {
+   "id": "uCfPoDjifjM",
+   "tag": "#LJPE014",
+   "titulo": "Decisions – A Lecture on Church Music and Altar Calls",
+   "fim": "2026-11-10 14:37:26",
+   "segundos": 8.1,
+   "palavras": 8008,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/014-decisions-a-lecture-on-church-music-and-altar-calls.md",
    "commit": ""
   }
  ],
@@ -17276,13 +17288,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "X1830yBTOAI",
-  "tag": "#LJPE013",
-  "titulo": "What to Avoid – A Lecture on Preaching Pitfalls",
+  "msg_id": "uCfPoDjifjM",
+  "tag": "#LJPE014",
+  "titulo": "Decisions – A Lecture on Church Music and Altar Calls",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.9,
-  "inicio": "2026-11-10 14:36:58",
+  "size_mb": 96.5,
+  "inicio": "2026-11-10 14:37:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
