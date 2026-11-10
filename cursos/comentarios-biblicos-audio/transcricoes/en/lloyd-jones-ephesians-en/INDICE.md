@@ -164,7 +164,7 @@ atualizado: 2026-11-10
 | 153 | [True Love - A Sermon on Ephesians 5:25-33](153-true-love-a-sermon-on-ephesians-5-25-33.md) | 44:29 | 6.417 | Legenda automática do YouTube (en-orig) |
 | 154 | [The Bride of Christ - A Sermon on Ephesians 5:25-27](154-the-bride-of-christ-a-sermon-on-ephesians-5-25-27.md) | 45:55 | 6.898 | Legenda automática do YouTube (en-orig) |
 | 155 | [Purification of the Bride - A Sermon on Ephesians 5:25-27](155-purification-of-the-bride-a-sermon-on-ephesians-5-25-27.md) | 51:53 | 7.393 | Legenda automática do YouTube (en-orig) |
-| 156 | The Bride's Privileges - A Sermon on Ephesians 5:25-33 | 44:11 | na fila | |
+| 156 | [The Bride's Privileges - A Sermon on Ephesians 5:25-33](156-the-bride-s-privileges-a-sermon-on-ephesians-5-25-33.md) | 44:11 | 6.801 | Legenda automática do YouTube (en-orig) |
 | 157 | The Husband's Duties - A Sermon from Ephesians 5:25-33 | 44:27 | na fila | |
 | 158 | Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4 | 44:47 | na fila | |
 | 159 | Balanced Discipline - A Sermon on Ephesians 6:1-4 | 44:47 | na fila | |

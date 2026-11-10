@@ -1325,7 +1325,8 @@
   "4bm-17tWKWk",
   "zvpohtweIyk",
   "fkqKuTxM_U0",
-  "W3l4OEzrsi8"
+  "W3l4OEzrsi8",
+  "_ELuIZcPR9c"
  ],
  "historico": [
   {
@@ -15879,6 +15880,17 @@
    "palavras": 7393,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/155-purification-of-the-bride-a-sermon-on-ephesians-5-25-27.md",
+   "commit": "e42c913d"
+  },
+  {
+   "id": "_ELuIZcPR9c",
+   "tag": "#LJEE156",
+   "titulo": "The Bride's Privileges - A Sermon on Ephesians 5:25-33",
+   "fim": "2026-11-10 14:02:03",
+   "segundos": 8.3,
+   "palavras": 6801,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/156-the-bride-s-privileges-a-sermon-on-ephesians-5-25-33.md",
    "commit": ""
   }
  ],
@@ -16208,13 +16220,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "W3l4OEzrsi8",
-  "tag": "#LJEE155",
-  "titulo": "Purification of the Bride - A Sermon on Ephesians 5:25-27",
+  "msg_id": "_ELuIZcPR9c",
+  "tag": "#LJEE156",
+  "titulo": "The Bride's Privileges - A Sermon on Ephesians 5:25-33",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.0,
-  "inicio": "2026-11-10 14:01:35",
+  "size_mb": 80.9,
+  "inicio": "2026-11-10 14:01:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
