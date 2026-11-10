@@ -1182,7 +1182,8 @@
   "zIYGRdLFRbw",
   "8e5AEF43hZk",
   "fPkxhP8ZAyc",
-  "mYhZBENcjng"
+  "mYhZBENcjng",
+  "_tJzMf6B47U"
  ],
  "historico": [
   {
@@ -14163,6 +14164,17 @@
    "palavras": 6167,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/010-higher-than-adam-ephesians-1-5-6.md",
+   "commit": "99726ae2"
+  },
+  {
+   "id": "_tJzMf6B47U",
+   "tag": "#LJEE011",
+   "titulo": "The Glory of God – A Sermon on Ephesians 1:6",
+   "fim": "2026-11-10 13:11:56",
+   "segundos": 8.4,
+   "palavras": 6142,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/011-the-glory-of-god-a-sermon-on-ephesians-1-6.md",
    "commit": ""
   }
  ],
@@ -14490,13 +14502,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mYhZBENcjng",
-  "tag": "#LJEE010",
-  "titulo": "Higher than Adam - Ephesians 1:5-6",
+  "msg_id": "_tJzMf6B47U",
+  "tag": "#LJEE011",
+  "titulo": "The Glory of God – A Sermon on Ephesians 1:6",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.8,
-  "inicio": "2026-11-10 13:11:27",
+  "size_mb": 80.1,
+  "inicio": "2026-11-10 13:11:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

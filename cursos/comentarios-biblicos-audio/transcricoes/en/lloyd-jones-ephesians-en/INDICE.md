@@ -19,7 +19,7 @@ atualizado: 2026-11-10
 | 8 | [Adoption – A Sermon on Ephesians 1:5](008-adoption-a-sermon-on-ephesians-1-5.md) | 46:15 | 6.519 | Legenda automática do YouTube (en-orig) |
 | 9 | [Holy and ... before Him in Love - Ephesians 1:4](009-holy-and-before-him-in-love-ephesians-1-4.md) | 50:31 | 7.296 | Legenda automática do YouTube (en-orig) |
 | 10 | [Higher than Adam - Ephesians 1:5-6](010-higher-than-adam-ephesians-1-5-6.md) | 44:09 | 6.167 | Legenda automática do YouTube (en-orig) |
-| 11 | The Glory of God – A Sermon on Ephesians 1:6 | 43:45 | na fila | |
+| 11 | [The Glory of God – A Sermon on Ephesians 1:6](011-the-glory-of-god-a-sermon-on-ephesians-1-6.md) | 43:45 | 6.142 | Legenda automática do YouTube (en-orig) |
 | 12 | In the Beloved - Ephesians 1:6 | 43:25 | na fila | |
 | 13 | Redemption - Ephesians 1:7 | 45:33 | na fila | |
 | 14 | Through His Blood - Ephesians 1:7 | 45:29 | na fila | |
