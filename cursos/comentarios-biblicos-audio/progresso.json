@@ -826,7 +826,8 @@
   "REgoSe52kDk",
   "JpiPxB9ceJQ",
   "8vDi9oTqTgQ",
-  "Z4-O4dRRpFI"
+  "Z4-O4dRRpFI",
+  "TRoTkQn1nEg"
  ],
  "historico": [
   {
@@ -9891,6 +9892,17 @@
    "palavras": 6315,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/015-submitted-to-the-will-of-god-a-sermon-on-romans-1-7-15.md",
+   "commit": "0c0b8e85"
+  },
+  {
+   "id": "TRoTkQn1nEg",
+   "tag": "#LJRE016",
+   "titulo": "Called to Preach - A Sermon on Romans 1:7-15",
+   "fim": "2026-11-10 10:40:16",
+   "segundos": 9.8,
+   "palavras": 5920,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/016-called-to-preach-a-sermon-on-romans-1-7-15.md",
    "commit": ""
   }
  ],
@@ -10213,13 +10225,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Z4-O4dRRpFI",
-  "tag": "#LJRE015",
-  "titulo": "Submitted to the Will of God - A Sermon on Romans 1:7-15",
+  "msg_id": "TRoTkQn1nEg",
+  "tag": "#LJRE016",
+  "titulo": "Called to Preach - A Sermon on Romans 1:7-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.4,
-  "inicio": "2026-11-10 10:39:45",
+  "size_mb": 78.5,
+  "inicio": "2026-11-10 10:40:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

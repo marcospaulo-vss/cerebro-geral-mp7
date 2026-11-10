@@ -24,7 +24,7 @@ atualizado: 2026-11-10
 | 13 | [Grace and Truth ... by Jesus Christ - A Sermon on Romans 1:6-7](013-grace-and-truth-by-jesus-christ-a-sermon-on-romans-1-6-7.md) | 45:59 | 6.416 | Legenda automática do YouTube (en-orig) |
 | 14 | [My God. Through Jesus Christ - A Sermon on Romans 1:7-15](014-my-god-through-jesus-christ-a-sermon-on-romans-1-7-15.md) | 40:55 | 6.083 | Legenda automática do YouTube (en-orig) |
 | 15 | [Submitted to the Will of God - A Sermon on Romans 1:7-15](015-submitted-to-the-will-of-god-a-sermon-on-romans-1-7-15.md) | 45:01 | 6.315 | Legenda automática do YouTube (en-orig) |
-| 16 | Called to Preach - A Sermon on Romans 1:7-15 | 42:53 | na fila | |
+| 16 | [Called to Preach - A Sermon on Romans 1:7-15](016-called-to-preach-a-sermon-on-romans-1-7-15.md) | 42:53 | 5.920 | Legenda automática do YouTube (en-orig) |
 | 17 | Serving God - A Sermon on Romans 1:7-15 | 46:47 | na fila | |
 | 18 | The Fellowship of Believers - A Sermon on Romans 1:7-15 | 47:59 | na fila | |
 | 19 | The Whole Counsel of God - A Sermon on Romans 1:14 | 46:09 | na fila | |
