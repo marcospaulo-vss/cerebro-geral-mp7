@@ -153,7 +153,7 @@ atualizado: 2026-11-10
 | 142 | [Freedom from Fear - A Sermon on Romans 8:15](142-freedom-from-fear-a-sermon-on-romans-8-15.md) | 49:49 | 8.094 | Legenda automática do YouTube (en-orig) |
 | 143 | [Sons of God - A Sermon on Romans 8:15](143-sons-of-god-a-sermon-on-romans-8-15.md) | 51:05 | 7.301 | Legenda automática do YouTube (en-orig) |
 | 144 | [The Spirit of Adoption - A Sermon on Romans 8:15](144-the-spirit-of-adoption-a-sermon-on-romans-8-15.md) | 55:09 | 8.016 | Legenda automática do YouTube (en-orig) |
-| 145 | Knowing You Have Received - A Sermon on Romans 8:15 | 53:49 | na fila | |
+| 145 | [Knowing You Have Received - A Sermon on Romans 8:15](145-knowing-you-have-received-a-sermon-on-romans-8-15.md) | 53:49 | 8.295 | Legenda automática do YouTube (en-orig) |
 | 146 | Spirit Baptism and Fullness - A Sermon on Romans 8:15 | 50:27 | na fila | |
 | 147 | Sealing with the Spirit - A Sermon on Romans 8:16 | 52:09 | na fila | |
 | 148 | The Witness of the Spirit - A Sermon on Romans 8:16 | 53:15 | na fila | |

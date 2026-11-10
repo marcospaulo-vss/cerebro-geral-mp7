@@ -954,7 +954,8 @@
   "UGcvVJYAJBc",
   "E4X4z0RPzwY",
   "OnPFpmu53ug",
-  "fMyzC4GWLb8"
+  "fMyzC4GWLb8",
+  "qObzy-BzLXM"
  ],
  "historico": [
   {
@@ -11427,6 +11428,17 @@
    "palavras": 8016,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/144-the-spirit-of-adoption-a-sermon-on-romans-8-15.md",
+   "commit": "60a40eca"
+  },
+  {
+   "id": "qObzy-BzLXM",
+   "tag": "#LJRE145",
+   "titulo": "Knowing You Have Received - A Sermon on Romans 8:15",
+   "fim": "2026-11-10 11:40:13",
+   "segundos": 9.6,
+   "palavras": 8295,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/145-knowing-you-have-received-a-sermon-on-romans-8-15.md",
    "commit": ""
   }
  ],
@@ -11750,13 +11762,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fMyzC4GWLb8",
-  "tag": "#LJRE144",
-  "titulo": "The Spirit of Adoption - A Sermon on Romans 8:15",
+  "msg_id": "qObzy-BzLXM",
+  "tag": "#LJRE145",
+  "titulo": "Knowing You Have Received - A Sermon on Romans 8:15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 101.0,
-  "inicio": "2026-11-10 11:39:44",
+  "size_mb": 98.5,
+  "inicio": "2026-11-10 11:40:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
