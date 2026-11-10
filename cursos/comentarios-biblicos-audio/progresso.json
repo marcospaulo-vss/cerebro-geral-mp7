@@ -1301,7 +1301,8 @@
   "goLwR87HADo",
   "AirdCxH9XHA",
   "tM4cPlx9f3w",
-  "Nf0DETtX9no"
+  "Nf0DETtX9no",
+  "hlt4CJyoIg0"
  ],
  "historico": [
   {
@@ -15591,6 +15592,17 @@
    "palavras": 6615,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/131-grieve-not-the-holy-spirit-a-sermon-on-ephesians-4-30.md",
+   "commit": "bfbdddf2"
+  },
+  {
+   "id": "hlt4CJyoIg0",
+   "tag": "#LJEE132",
+   "titulo": "Imitators of God - A Sermon on Ephesians 5:1-2",
+   "fim": "2026-11-10 13:53:51",
+   "segundos": 10.3,
+   "palavras": 6639,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/132-imitators-of-god-a-sermon-on-ephesians-5-1-2.md",
    "commit": ""
   }
  ],
@@ -15920,13 +15932,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Nf0DETtX9no",
-  "tag": "#LJEE131",
-  "titulo": "Grieve Not the Holy Spirit - A Sermon on Ephesians 4:30",
+  "msg_id": "hlt4CJyoIg0",
+  "tag": "#LJEE132",
+  "titulo": "Imitators of God - A Sermon on Ephesians 5:1-2",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.5,
-  "inicio": "2026-11-10 13:53:10",
+  "size_mb": 83.0,
+  "inicio": "2026-11-10 13:53:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
