@@ -760,7 +760,8 @@
   "JefcIXh9vYw",
   "iRlPXMa6BA4",
   "C8Kxku_efik",
-  "ggfPq_Hc7uM"
+  "ggfPq_Hc7uM",
+  "mSdSYf6q4_M"
  ],
  "historico": [
   {
@@ -9099,6 +9100,17 @@
    "palavras": 3577,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/006-salmo-23-comentario-de-joao-calvino.md",
+   "commit": "07192546"
+  },
+  {
+   "id": "mSdSYf6q4_M",
+   "tag": "#CVSL007",
+   "titulo": "Salmo 21 Comentário de João Calvino",
+   "fim": "2026-11-10 10:17:54",
+   "segundos": 8.8,
+   "palavras": 4328,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/007-salmo-21-comentario-de-joao-calvino.md",
    "commit": ""
   }
  ],
@@ -9421,13 +9433,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ggfPq_Hc7uM",
-  "tag": "#CVSL006",
-  "titulo": "Salmo 23 Comentário de João Calvino",
+  "msg_id": "mSdSYf6q4_M",
+  "tag": "#CVSL007",
+  "titulo": "Salmo 21 Comentário de João Calvino",
   "modulo": "Calvino · Comentário de Salmos (trechos)",
   "submodulo": "Claudio Lima",
-  "size_mb": 62.6,
-  "inicio": "2026-11-10 10:17:26",
+  "size_mb": 78.2,
+  "inicio": "2026-11-10 10:17:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
