@@ -123,7 +123,7 @@ atualizado: 2026-11-10
 | 112 | [Sin's Nature and Character - A Sermon on Romans 7:8](112-sin-s-nature-and-character-a-sermon-on-romans-7-8.md) | 48:31 | 7.120 | Legenda automática do YouTube (en-orig) |
 | 113 | [Sin Revealed By the Law - A Sermon on Romans 7:9](113-sin-revealed-by-the-law-a-sermon-on-romans-7-9.md) | 50:33 | 8.009 | Legenda automática do YouTube (en-orig) |
 | 114 | [The Deceitfulness of Sin - A Sermon on Romans 7:10-11](114-the-deceitfulness-of-sin-a-sermon-on-romans-7-10-11.md) | 50:47 | 7.347 | Legenda automática do YouTube (en-orig) |
-| 115 | Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13 | 52:31 | na fila | |
+| 115 | [Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13](115-sin-uses-law-to-produce-death-a-sermon-on-romans-7-12-13.md) | 52:31 | 7.694 | Legenda automática do YouTube (en-orig) |
 | 116 | Introduction to Verses 14-25 - A Sermon on Romans 7:14 | 50:49 | na fila | |
 | 117 | Carnal Man: 1) Situation - A Sermon on Romans 7:14-15 | 50:07 | na fila | |
 | 118 | Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20 | 45:45 | na fila | |

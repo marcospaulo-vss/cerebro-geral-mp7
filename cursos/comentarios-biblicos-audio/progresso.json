@@ -924,7 +924,8 @@
   "3Af2FZoZxuY",
   "HsavoeTm2LM",
   "k4hTK8OS0Vk",
-  "7VXuqyKoAZs"
+  "7VXuqyKoAZs",
+  "-JBxHUW_AOU"
  ],
  "historico": [
   {
@@ -11067,6 +11068,17 @@
    "palavras": 7347,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/114-the-deceitfulness-of-sin-a-sermon-on-romans-7-10-11.md",
+   "commit": "22a9cc7b"
+  },
+  {
+   "id": "-JBxHUW_AOU",
+   "tag": "#LJRE115",
+   "titulo": "Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13",
+   "fim": "2026-11-10 11:24:31",
+   "segundos": 11.9,
+   "palavras": 7694,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/115-sin-uses-law-to-produce-death-a-sermon-on-romans-7-12-13.md",
    "commit": ""
   }
  ],
@@ -11390,13 +11402,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "7VXuqyKoAZs",
-  "tag": "#LJRE114",
-  "titulo": "The Deceitfulness of Sin - A Sermon on Romans 7:10-11",
+  "msg_id": "-JBxHUW_AOU",
+  "tag": "#LJRE115",
+  "titulo": "Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 11:23:59",
+  "size_mb": 96.2,
+  "inicio": "2026-11-10 11:24:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
