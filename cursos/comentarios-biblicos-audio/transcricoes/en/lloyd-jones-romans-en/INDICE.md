@@ -172,7 +172,7 @@ atualizado: 2026-11-10
 | 161 | [Minimising Suffering - A Sermon on Romans 8:18-23](161-minimising-suffering-a-sermon-on-romans-8-18-23.md) | 48:31 | 7.539 | Legenda automática do YouTube (en-orig) |
 | 162 | [Creation Delivered - A Sermon on Romans 8:18-23](162-creation-delivered-a-sermon-on-romans-8-18-23.md) | 47:59 | 7.113 | Legenda automática do YouTube (en-orig) |
 | 163 | [Paradise Regained - A Sermon on Romans 8:18-23](163-paradise-regained-a-sermon-on-romans-8-18-23.md) | 54:59 | 8.372 | Legenda automática do YouTube (en-orig) |
-| 164 | Death and Heaven - A Sermon on Romans 8:18-23 | 54:01 | na fila | |
+| 164 | [Death and Heaven - A Sermon on Romans 8:18-23](164-death-and-heaven-a-sermon-on-romans-8-18-23.md) | 54:01 | 7.834 | Legenda automática do YouTube (en-orig) |
 | 165 | The Sphere of Hope - A Sermon on Romans 8:24-25 | 51:39 | na fila | |
 | 166 | Hope in Practice - A Sermon on Romans 8:24-25 | 56:09 | na fila | |
 | 167 | A Further Work of the Spirit - A Sermon on Romans 8:26-27 | 48:35 | na fila | |

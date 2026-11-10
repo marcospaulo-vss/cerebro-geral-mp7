@@ -973,7 +973,8 @@
   "_dAXiiTpKu4",
   "RMA4xXLOeDw",
   "WOLDn0tyWJ4",
-  "BahVlnGJOqM"
+  "BahVlnGJOqM",
+  "zXRphxVdkjA"
  ],
  "historico": [
   {
@@ -11655,6 +11656,17 @@
    "palavras": 8372,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/163-paradise-regained-a-sermon-on-romans-8-18-23.md",
+   "commit": "33e1a3df"
+  },
+  {
+   "id": "zXRphxVdkjA",
+   "tag": "#LJRE164",
+   "titulo": "Death and Heaven - A Sermon on Romans 8:18-23",
+   "fim": "2026-11-10 11:46:44",
+   "segundos": 8.8,
+   "palavras": 7834,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/164-death-and-heaven-a-sermon-on-romans-8-18-23.md",
    "commit": ""
   }
  ],
@@ -11978,13 +11990,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BahVlnGJOqM",
-  "tag": "#LJRE163",
-  "titulo": "Paradise Regained - A Sermon on Romans 8:18-23",
+  "msg_id": "zXRphxVdkjA",
+  "tag": "#LJRE164",
+  "titulo": "Death and Heaven - A Sermon on Romans 8:18-23",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 100.7,
-  "inicio": "2026-11-10 11:46:15",
+  "size_mb": 98.9,
+  "inicio": "2026-11-10 11:46:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
