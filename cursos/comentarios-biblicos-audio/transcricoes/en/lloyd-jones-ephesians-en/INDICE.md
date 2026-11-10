@@ -221,7 +221,7 @@ atualizado: 2026-11-10
 | 210 | [Loins Girt About with Truth - A Sermon on Ephesians 6:14](210-loins-girt-about-with-truth-a-sermon-on-ephesians-6-14.md) | 44:57 | 6.787 | Legenda automática do YouTube (en-orig) |
 | 211 | [The Only Authority - A Sermon on Ephesians 6:14](211-the-only-authority-a-sermon-on-ephesians-6-14.md) | 44:07 | 6.931 | Legenda automática do YouTube (en-orig) |
 | 212 | [The Scripture of Truth - A Sermon on Ephesians 6:14](212-the-scripture-of-truth-a-sermon-on-ephesians-6-14.md) | 47:19 | 7.590 | Legenda automática do YouTube (en-orig) |
-| 213 | The Truth of God - A Sermon on Ephesians 6:14 | 50:19 | na fila | |
+| 213 | [The Truth of God - A Sermon on Ephesians 6:14](213-the-truth-of-god-a-sermon-on-ephesians-6-14.md) | 50:19 | 7.804 | Legenda automática do YouTube (en-orig) |
 | 214 | The Faith of the Gospel - A Sermon on Ephesians 6:14 | 49:21 | na fila | |
 | 215 | The Truth Revealed in Scripture - A Sermon on Ephesians 6:14 | 51:09 | na fila | |
 | 216 | Girded with Truth - A Sermon on Ephesians 6:14 | 51:13 | na fila | |
