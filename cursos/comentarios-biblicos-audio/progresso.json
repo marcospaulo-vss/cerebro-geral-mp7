@@ -1045,7 +1045,8 @@
   "HHnXJyCjZLM",
   "x5M4Dy3navc",
   "GSfWKH-myLE",
-  "Gxqq5XlOhys"
+  "Gxqq5XlOhys",
+  "KAX8x-RoZXg"
  ],
  "historico": [
   {
@@ -12519,6 +12520,17 @@
    "palavras": 7141,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/235-the-condition-of-the-heart-a-sermon-on-romans-10-9-10.md",
+   "commit": "2246a56b"
+  },
+  {
+   "id": "KAX8x-RoZXg",
+   "tag": "#LJRE236",
+   "titulo": "A Change of Heart - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:18:32",
+   "segundos": 10.2,
+   "palavras": 7327,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/236-a-change-of-heart-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12842,13 +12854,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Gxqq5XlOhys",
-  "tag": "#LJRE235",
-  "titulo": "The Condition of The Heart - A Sermon on Romans 10:9-10",
+  "msg_id": "KAX8x-RoZXg",
+  "tag": "#LJRE236",
+  "titulo": "A Change of Heart - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.7,
-  "inicio": "2026-11-10 12:18:01",
+  "size_mb": 88.6,
+  "inicio": "2026-11-10 12:18:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
