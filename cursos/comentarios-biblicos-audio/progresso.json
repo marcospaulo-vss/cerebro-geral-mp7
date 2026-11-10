@@ -1074,7 +1074,8 @@
   "_LQHmJfa9FU",
   "NhUSut9ilao",
   "gfBpUAi7tJc",
-  "Z-2Vx34kt04"
+  "Z-2Vx34kt04",
+  "IihF2LlIhY4"
  ],
  "historico": [
   {
@@ -12867,6 +12868,17 @@
    "palavras": 7603,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/264-psalms-a-sermon-on-romans-11-7-10.md",
+   "commit": "38838078"
+  },
+  {
+   "id": "IihF2LlIhY4",
+   "tag": "#LJRE265",
+   "titulo": "Stumbling of the Jews - A Sermon on Romans 11:11-12",
+   "fim": "2026-11-10 12:28:41",
+   "segundos": 9.6,
+   "palavras": 7085,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/265-stumbling-of-the-jews-a-sermon-on-romans-11-11-12.md",
    "commit": ""
   }
  ],
@@ -13190,13 +13202,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Z-2Vx34kt04",
-  "tag": "#LJRE264",
-  "titulo": "Psalms - A Sermon on Romans 11:7-10",
+  "msg_id": "IihF2LlIhY4",
+  "tag": "#LJRE265",
+  "titulo": "Stumbling of the Jews - A Sermon on Romans 11:11-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.5,
-  "inicio": "2026-11-10 12:28:11",
+  "size_mb": 89.4,
+  "inicio": "2026-11-10 12:28:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
