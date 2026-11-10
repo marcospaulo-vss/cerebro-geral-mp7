@@ -46,7 +46,7 @@ atualizado: 2026-11-10
 | 35 | [The Final Consummation - Ephesians 1:19-23](035-the-final-consummation-ephesians-1-19-23.md) | 46:37 | 6.505 | Legenda automática do YouTube (en-orig) |
 | 36 | [Dead in Trespasses and Sins - Ephesians 2:1](036-dead-in-trespasses-and-sins-ephesians-2-1.md) | 42:41 | 6.465 | Legenda automática do YouTube (en-orig) |
 | 37 | [Man in Sin - Ephesians 2:1-3](037-man-in-sin-ephesians-2-1-3.md) | 47:53 | 6.910 | Legenda automática do YouTube (en-orig) |
-| 38 | Original Sin - Ephesians 2:1-3 | 45:45 | na fila | |
+| 38 | [Original Sin - Ephesians 2:1-3](038-original-sin-ephesians-2-1-3.md) | 45:45 | 6.296 | Legenda automática do YouTube (en-orig) |
 | 39 | Life Without God - Ephesians 2:1-3 | 49:11 | na fila | |
 | 40 | The Wrath of God (2) - Ephesians 2:1-3 | 43:35 | na fila | |
 | 41 | 'But God ...' (2) - Ephesians 2:4 | 43:37 | na fila | |
