@@ -1175,7 +1175,8 @@
   "wziqLVnbpig",
   "iboSZx66yqI",
   "QgGyPa6HNq0",
-  "XWNKkk5ONIE"
+  "XWNKkk5ONIE",
+  "ju2WyZDFOfo"
  ],
  "historico": [
   {
@@ -14079,6 +14080,17 @@
    "palavras": 6749,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/003-grace-peace-glory-ephesians-1-2.md",
+   "commit": "fd9c624e"
+  },
+  {
+   "id": "ju2WyZDFOfo",
+   "tag": "#LJEE004",
+   "titulo": "The Everlasting Covenant - Ephesians 1:3",
+   "fim": "2026-11-10 13:09:34",
+   "segundos": 8.7,
+   "palavras": 6933,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/004-the-everlasting-covenant-ephesians-1-3.md",
    "commit": ""
   }
  ],
@@ -14406,13 +14418,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "XWNKkk5ONIE",
-  "tag": "#LJEE003",
-  "titulo": "Grace; Peace; Glory - Ephesians 1:2",
+  "msg_id": "ju2WyZDFOfo",
+  "tag": "#LJEE004",
+  "titulo": "The Everlasting Covenant - Ephesians 1:3",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.1,
-  "inicio": "2026-11-10 13:09:04",
+  "size_mb": 85.6,
+  "inicio": "2026-11-10 13:09:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
