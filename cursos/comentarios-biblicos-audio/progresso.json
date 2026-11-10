@@ -1035,7 +1035,8 @@
   "3gJFdZkyM1Q",
   "622DwdNZK_k",
   "y60JaZLWXMo",
-  "NneOR-xWzWk"
+  "NneOR-xWzWk",
+  "NUoQ-3RMmeI"
  ],
  "historico": [
   {
@@ -12399,6 +12400,17 @@
    "palavras": 7790,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/225-knowledge-of-the-truth-a-sermon-on-romans-10-3.md",
+   "commit": "6b569b28"
+  },
+  {
+   "id": "NUoQ-3RMmeI",
+   "tag": "#LJRE226",
+   "titulo": "Submit to God's Righteousness - A Sermon on Romans 10:1-3",
+   "fim": "2026-11-10 12:09:50",
+   "segundos": 9.9,
+   "palavras": 8816,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/226-submit-to-god-s-righteousness-a-sermon-on-romans-10-1-3.md",
    "commit": ""
   }
  ],
@@ -12722,13 +12734,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "NneOR-xWzWk",
-  "tag": "#LJRE225",
-  "titulo": "Knowledge of the Truth - A Sermon on Romans 10:3",
+  "msg_id": "NUoQ-3RMmeI",
+  "tag": "#LJRE226",
+  "titulo": "Submit to God's Righteousness - A Sermon on Romans 10:1-3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.8,
-  "inicio": "2026-11-10 12:09:20",
+  "size_mb": 110.3,
+  "inicio": "2026-11-10 12:09:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
