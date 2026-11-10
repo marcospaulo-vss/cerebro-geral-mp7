@@ -1191,7 +1191,8 @@
   "sKzS8sqRW5g",
   "FJ3vSBe0-1Q",
   "dri_43M0fuQ",
-  "PiefKbrKSTI"
+  "PiefKbrKSTI",
+  "pU7dusxBvXA"
  ],
  "historico": [
   {
@@ -14271,6 +14272,17 @@
    "palavras": 6307,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/019-the-counsel-of-his-own-will-ephesians-1-11-14.md",
+   "commit": "51be76f0"
+  },
+  {
+   "id": "pU7dusxBvXA",
+   "tag": "#LJEE020",
+   "titulo": "Heard. Believed. Trusted - Ephesians 1:11-14",
+   "fim": "2026-11-10 13:15:00",
+   "segundos": 10.1,
+   "palavras": 6505,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/020-heard-believed-trusted-ephesians-1-11-14.md",
    "commit": ""
   }
  ],
@@ -14598,13 +14610,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "PiefKbrKSTI",
-  "tag": "#LJEE019",
-  "titulo": "The Counsel of His Own Will - Ephesians 1:11-14",
+  "msg_id": "pU7dusxBvXA",
+  "tag": "#LJEE020",
+  "titulo": "Heard. Believed. Trusted - Ephesians 1:11-14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.2,
-  "inicio": "2026-11-10 13:14:30",
+  "size_mb": 80.1,
+  "inicio": "2026-11-10 13:14:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

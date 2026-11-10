@@ -28,7 +28,7 @@ atualizado: 2026-11-10
 | 17 | [All Things Reunited in Christ - Ephesians 1:10](017-all-things-reunited-in-christ-ephesians-1-10.md) | 49:41 | 7.232 | Legenda automática do YouTube (en-orig) |
 | 18 | [We ... Ye Also - Ephesians 1:11](018-we-ye-also-ephesians-1-11.md) | 47:43 | 6.887 | Legenda automática do YouTube (en-orig) |
 | 19 | [The Counsel of His Own Will - Ephesians 1:11-14](019-the-counsel-of-his-own-will-ephesians-1-11-14.md) | 45:27 | 6.307 | Legenda automática do YouTube (en-orig) |
-| 20 | Heard. Believed. Trusted - Ephesians 1:11-14 | 43:45 | na fila | |
+| 20 | [Heard. Believed. Trusted - Ephesians 1:11-14](020-heard-believed-trusted-ephesians-1-11-14.md) | 43:45 | 6.505 | Legenda automática do YouTube (en-orig) |
 | 21 | Sealed with the Spirit - Ephesians 1:13 | 45:59 | na fila | |
 | 22 | The Nature of Sealing - Ephesians 1:13 | 43:05 | na fila | |
 | 23 | Sealing: Problems and Difficulties - Ephesians 1:13 | 46:19 | na fila | |
