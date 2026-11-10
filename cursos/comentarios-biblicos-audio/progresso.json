@@ -1379,7 +1379,8 @@
   "3lrQ1SAK57c",
   "BquWGlykDo0",
   "SRXeQR_Sz4A",
-  "QBlM7PlGmG4"
+  "QBlM7PlGmG4",
+  "t_k2Epa8GPo"
  ],
  "historico": [
   {
@@ -16527,6 +16528,17 @@
    "palavras": 7084,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/209-the-whole-armour-of-god-a-sermon-on-ephesians-6-13-15.md",
+   "commit": "05384a61"
+  },
+  {
+   "id": "t_k2Epa8GPo",
+   "tag": "#LJEE210",
+   "titulo": "Loins Girt About with Truth - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:25:42",
+   "segundos": 8.8,
+   "palavras": 6787,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/210-loins-girt-about-with-truth-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16856,13 +16868,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "QBlM7PlGmG4",
-  "tag": "#LJEE209",
-  "titulo": "The Whole Armour of God - A Sermon on Ephesians 6:13-15",
+  "msg_id": "t_k2Epa8GPo",
+  "tag": "#LJEE210",
+  "titulo": "Loins Girt About with Truth - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.4,
-  "inicio": "2026-11-10 14:25:13",
+  "size_mb": 82.3,
+  "inicio": "2026-11-10 14:25:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
