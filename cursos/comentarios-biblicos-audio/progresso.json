@@ -1184,7 +1184,8 @@
   "fPkxhP8ZAyc",
   "mYhZBENcjng",
   "_tJzMf6B47U",
-  "MiIkxoO6hy8"
+  "MiIkxoO6hy8",
+  "ZSJlLNuqCH4"
  ],
  "historico": [
   {
@@ -14187,6 +14188,17 @@
    "palavras": 5933,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/012-in-the-beloved-ephesians-1-6.md",
+   "commit": "665a736c"
+  },
+  {
+   "id": "ZSJlLNuqCH4",
+   "tag": "#LJEE013",
+   "titulo": "Redemption - Ephesians 1:7",
+   "fim": "2026-11-10 13:12:39",
+   "segundos": 9.0,
+   "palavras": 6432,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/013-redemption-ephesians-1-7.md",
    "commit": ""
   }
  ],
@@ -14514,13 +14526,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MiIkxoO6hy8",
-  "tag": "#LJEE012",
-  "titulo": "In the Beloved - Ephesians 1:6",
+  "msg_id": "ZSJlLNuqCH4",
+  "tag": "#LJEE013",
+  "titulo": "Redemption - Ephesians 1:7",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.5,
-  "inicio": "2026-11-10 13:12:07",
+  "size_mb": 83.4,
+  "inicio": "2026-11-10 13:12:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
