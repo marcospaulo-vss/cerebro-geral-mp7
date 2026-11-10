@@ -1409,7 +1409,8 @@
   "mbocEmj7j8Y",
   "31Ea3ZFKGNY",
   "k5wUYzWgYEk",
-  "wmu_skEQeNA"
+  "wmu_skEQeNA",
+  "onMbhIsL8aE"
  ],
  "historico": [
   {
@@ -16887,6 +16888,17 @@
    "palavras": 9248,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/008-character-of-the-message-a-lecture-on-evangelistic-preaching.md",
+   "commit": "64c86f13"
+  },
+  {
+   "id": "onMbhIsL8aE",
+   "tag": "#LJPE009",
+   "titulo": "Preparation of The Preacher - A Lecture on Preparing to Preach",
+   "fim": "2026-11-10 14:35:49",
+   "segundos": 8.0,
+   "palavras": 8654,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/009-preparation-of-the-preacher-a-lecture-on-preparing-to-preach.md",
    "commit": ""
   }
  ],
@@ -17216,13 +17228,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "wmu_skEQeNA",
-  "tag": "#LJPE008",
-  "titulo": "Character of the Message - A Lecture on Evangelistic Preaching",
+  "msg_id": "onMbhIsL8aE",
+  "tag": "#LJPE009",
+  "titulo": "Preparation of The Preacher - A Lecture on Preparing to Preach",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 105.1,
-  "inicio": "2026-11-10 14:35:20",
+  "size_mb": 105.7,
+  "inicio": "2026-11-10 14:35:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
