@@ -1197,7 +1197,8 @@
   "E8TIyB04Blo",
   "WI8_I4-wMSg",
   "72fEghxsf4c",
-  "2ZoMWROAdRk"
+  "2ZoMWROAdRk",
+  "lX166fKp_Js"
  ],
  "historico": [
   {
@@ -14343,6 +14344,17 @@
    "palavras": 6437,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/025-to-the-praise-of-his-glory-ephesians-1-14.md",
+   "commit": "67411864"
+  },
+  {
+   "id": "lX166fKp_Js",
+   "tag": "#LJEE026",
+   "titulo": "Tests of Christian Profession - Ephesians 1:15-16",
+   "fim": "2026-11-10 13:17:03",
+   "segundos": 8.5,
+   "palavras": 7158,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/026-tests-of-christian-profession-ephesians-1-15-16.md",
    "commit": ""
   }
  ],
@@ -14670,13 +14682,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "2ZoMWROAdRk",
-  "tag": "#LJEE025",
-  "titulo": "To the Praise of His Glory - Ephesians 1:14",
+  "msg_id": "lX166fKp_Js",
+  "tag": "#LJEE026",
+  "titulo": "Tests of Christian Profession - Ephesians 1:15-16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.7,
-  "inicio": "2026-11-10 13:16:33",
+  "size_mb": 84.7,
+  "inicio": "2026-11-10 13:16:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
