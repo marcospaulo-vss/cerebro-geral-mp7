@@ -35,10 +35,14 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 
 - 10/11, 16h36: planilhas de mensageria e de onboarding criadas; painel do onboarding no ar. Envio automático a compradores novos desligado (ENVIO_LIGADO = false) até aprovar o template.
 
+- 10/11, 16h55: template ht33_on_u2 (com imagem) enviado à Meta; imagem na mensagem do grupo; fluxo do formulário BVeN7p4UiJjP4r1z criado e desligado (falta o link do Victor); MCP planilhas-mp7 conectado.
+
 ## Pendências
 
 - Aprovação do template ht33_on_u1. Depois dela, teste completo no 1203 e ativação da automação 650.
 - Hotmart → lista 709: falta a integração dos compradores (Victor Hugo).
 - Confirmar o horário dos três dias e a plataforma (Zoom ou Óbvio). A mensagem 2 ainda não traz horário.
 - Ligar ENVIO_LIGADO no nó Compradores novos (I4Mo5Z3pgp9tkboI) depois da aprovação do template e do teste no 1203.
+- Trocar o fluxo de entrada para ht33_on_u2 quando a Meta aprovar.
+- Formulário: link do Victor Hugo → FORM_URL e ENVIO_LIGADO no fluxo BVeN7p4UiJjP4r1z, e publicar. Para quem já fechou a janela de 24 h, falta um template com o botão do formulário.
 - Admins do grupo que faltam: 0541, 5975 e 6209.
