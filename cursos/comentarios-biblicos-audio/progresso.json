@@ -1126,7 +1126,8 @@
   "o7zI3RUo-8M",
   "V1H2pQvq4Hs",
   "qBGbl7jmO24",
-  "Hx2-ZXnDUek"
+  "Hx2-ZXnDUek",
+  "ffm_yKv9FgE"
  ],
  "historico": [
   {
@@ -13491,6 +13492,17 @@
    "palavras": 9345,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/317-fellowship-of-saints-a-sermon-on-romans-12-13.md",
+   "commit": "72d999c1"
+  },
+  {
+   "id": "ffm_yKv9FgE",
+   "tag": "#LJRE318",
+   "titulo": "Practical Christianity (1) - A Sermon on Romans 12:14-15",
+   "fim": "2026-11-10 12:51:48",
+   "segundos": 11.1,
+   "palavras": 7735,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/318-practical-christianity-1-a-sermon-on-romans-12-14-15.md",
    "commit": ""
   }
  ],
@@ -13815,13 +13827,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Hx2-ZXnDUek",
-  "tag": "#LJRE317",
-  "titulo": "Fellowship of Saints - A Sermon on Romans 12:13",
+  "msg_id": "ffm_yKv9FgE",
+  "tag": "#LJRE318",
+  "titulo": "Practical Christianity (1) - A Sermon on Romans 12:14-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 107.1,
-  "inicio": "2026-11-10 12:51:10",
+  "size_mb": 89.5,
+  "inicio": "2026-11-10 12:51:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

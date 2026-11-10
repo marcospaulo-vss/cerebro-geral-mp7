@@ -326,7 +326,7 @@ atualizado: 2026-11-10
 | 315 | [Serving the Lord - A Sermon on Romans 12:11-12](315-serving-the-lord-a-sermon-on-romans-12-11-12.md) | 49:49 | 7.903 | Legenda automática do YouTube (en-orig) |
 | 316 | Patient in Tribulation - A Sermon on Romans 12:12 | 49:49 | na fila | |
 | 317 | [Fellowship of Saints - A Sermon on Romans 12:13](317-fellowship-of-saints-a-sermon-on-romans-12-13.md) | 58:29 | 9.345 | Legenda automática do YouTube (en-orig) |
-| 318 | Practical Christianity (1) - A Sermon on Romans 12:14-15 | 48:53 | na fila | |
+| 318 | [Practical Christianity (1) - A Sermon on Romans 12:14-15](318-practical-christianity-1-a-sermon-on-romans-12-14-15.md) | 48:53 | 7.735 | Legenda automática do YouTube (en-orig) |
 | 319 | Practical Christianity (2) - A Sermon on Romans 12:15-16 | 51:03 | na fila | |
 | 320 | Wisdom and Knowledge - A Sermon on Romans 12:16 | 49:41 | na fila | |
 | 321 | Be Different - A Sermon on Romans 12:17-18 | 50:01 | na fila | |
