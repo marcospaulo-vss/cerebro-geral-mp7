@@ -861,7 +861,8 @@
   "BxwAJKvd9kQ",
   "8LjndxqQROI",
   "6GfMhZB1o38",
-  "mD4izpD60MM"
+  "mD4izpD60MM",
+  "C4eK-dCYxkg"
  ],
  "historico": [
   {
@@ -10311,6 +10312,17 @@
    "palavras": 6861,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/050-by-free-grace-alone-a-sermon-on-romans-3-24.md",
+   "commit": "e4cac06f"
+  },
+  {
+   "id": "C4eK-dCYxkg",
+   "tag": "#LJRE051",
+   "titulo": "Propitiation - A Sermon on Romans 3:25",
+   "fim": "2026-11-10 10:57:27",
+   "segundos": 9.0,
+   "palavras": 7428,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/051-propitiation-a-sermon-on-romans-3-25.md",
    "commit": ""
   }
  ],
@@ -10633,13 +10645,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mD4izpD60MM",
-  "tag": "#LJRE050",
-  "titulo": "By Free Grace Alone - A Sermon on Romans 3:24",
+  "msg_id": "C4eK-dCYxkg",
+  "tag": "#LJRE051",
+  "titulo": "Propitiation - A Sermon on Romans 3:25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.1,
-  "inicio": "2026-11-10 10:56:59",
+  "size_mb": 95.8,
+  "inicio": "2026-11-10 10:57:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
