@@ -17,7 +17,7 @@ atualizado: 2026-11-10
 | 6 | [In Heavenly Places - Ephesians 1:3](006-in-heavenly-places-ephesians-1-3.md) | 47:19 | 7.521 | Legenda automática do YouTube (en-orig) |
 | 7 | [Chosen in Him - Ephesians 1:4](007-chosen-in-him-ephesians-1-4.md) | 45:59 | 7.039 | Legenda automática do YouTube (en-orig) |
 | 8 | [Adoption – A Sermon on Ephesians 1:5](008-adoption-a-sermon-on-ephesians-1-5.md) | 46:15 | 6.519 | Legenda automática do YouTube (en-orig) |
-| 9 | Holy and ... before Him in Love - Ephesians 1:4 | 50:31 | na fila | |
+| 9 | [Holy and ... before Him in Love - Ephesians 1:4](009-holy-and-before-him-in-love-ephesians-1-4.md) | 50:31 | 7.296 | Legenda automática do YouTube (en-orig) |
 | 10 | Higher than Adam - Ephesians 1:5-6 | 44:09 | na fila | |
 | 11 | The Glory of God – A Sermon on Ephesians 1:6 | 43:45 | na fila | |
 | 12 | In the Beloved - Ephesians 1:6 | 43:25 | na fila | |

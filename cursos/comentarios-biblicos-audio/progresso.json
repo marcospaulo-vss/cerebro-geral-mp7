@@ -1180,7 +1180,8 @@
   "d4IdszRqDm8",
   "akZIpAfRGYo",
   "zIYGRdLFRbw",
-  "8e5AEF43hZk"
+  "8e5AEF43hZk",
+  "fPkxhP8ZAyc"
  ],
  "historico": [
   {
@@ -14139,6 +14140,17 @@
    "palavras": 6519,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/008-adoption-a-sermon-on-ephesians-1-5.md",
+   "commit": "988b229b"
+  },
+  {
+   "id": "fPkxhP8ZAyc",
+   "tag": "#LJEE009",
+   "titulo": "Holy and ... before Him in Love - Ephesians 1:4",
+   "fim": "2026-11-10 13:11:16",
+   "segundos": 8.5,
+   "palavras": 7296,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/009-holy-and-before-him-in-love-ephesians-1-4.md",
    "commit": ""
   }
  ],
@@ -14466,13 +14478,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8e5AEF43hZk",
-  "tag": "#LJEE008",
-  "titulo": "Adoption – A Sermon on Ephesians 1:5",
+  "msg_id": "fPkxhP8ZAyc",
+  "tag": "#LJEE009",
+  "titulo": "Holy and ... before Him in Love - Ephesians 1:4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.7,
-  "inicio": "2026-11-10 13:10:46",
+  "size_mb": 92.5,
+  "inicio": "2026-11-10 13:11:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
