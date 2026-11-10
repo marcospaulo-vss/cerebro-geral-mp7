@@ -1,0 +1,120 @@
+---
+tipo: indice
+atualizado: 2026-11-10
+---
+
+# Matthew Henry · Comentário de Mateus
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [A Genealogia de Cristo (Mt 1.1-17) - Matthew Henry (1662 - 1714)](001-a-genealogia-de-cristo-mt-1-1-17-matthew-henry-1662-1714.md) | 21:21 | 2.894 | Whisper local (large-v3-turbo) |
+| 2 | O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714) | 31:15 | na fila | |
+| 3 | Os Magos do Oriente (Mt 2.1-8) - Matthew Henry (1662 - 1714) | 24:13 | na fila | |
+| 4 | Os Magos Adoram a Cristo (Mt 2.9-12) - Matthew Henry (1662 - 1714) | 14:13 | na fila | |
+| 5 | A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714) | 14:19 | na fila | |
+| 6 | A Matança dos Inocentes (Mt 2.16-18) - Matthew Henry (1662 - 1714) | 15:10 | na fila | |
+| 7 | A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714) | 13:07 | na fila | |
+| 8 | João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714) | 31:24 | na fila | |
+| 9 | A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714) | 24:46 | na fila | |
+| 10 | O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714) | 25:34 | na fila | |
+| 11 | A Tentação de Jesus (Mt 4.1-11) - Matthew Henry (1662 - 1714) | 1:05:11 | na fila | |
+| 12 | O Início do Ministério de Cristo (Mt 4.12-17) - Matthew Henry (1662 - 1714) | 20:55 | na fila | |
+| 13 | Cristo Chama Pedro, André, Tiago e João (Mt 4.18-22) - Matthew Henry (1662 - 1714) | 17:02 | na fila | |
+| 14 | Cristo Prega na Galileia (Mt 4.23-25) - Matthew Henry (1662 - 1714) | 13:31 | na fila | |
+| 15 | O Sermão da Montanha (Mt 5.1,2) - Matthew Henry (1662 - 1714) | 10:22 | na fila | |
+| 16 | O Sermão da Montanha (Mt 5.3-12) - Matthew Henry (1662 - 1714) | 48:18 | na fila | |
+| 17 | Continuação do Sermão da Montanha (Mt 5.13-16) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
+| 18 | Continuação do Sermão da Montanha (Mt 5.17-20) - Matthew Henry (1662 -  1714) | 14:57 | na fila | |
+| 19 | Continuação do Sermão da Montanha (Mt 5.21-26) - Matthew Henry (1662 - 1714) | 23:12 | na fila | |
+| 20 | Continuação do Sermão da Montanha (Mt 5.27-32) - Matthew Henry (1662 - 1714) | 15:20 | na fila | |
+| 21 | Continuação do Sermão da Montanha (Mt 5.33-37) - Matthew Henry (1662 - 1714) | 12:56 | na fila | |
+| 22 | Continuação do Sermão da Montanha (Mt 5.38-42 -  Matthew Henry (1662 - 1714) | 14:57 | na fila | |
+| 23 | Continuação do Sermão da Montanha (Mt 5.43-48) - Matthew Henry (1662 -  1714) | 15:17 | na fila | |
+| 24 | Continuação do Sermão da Montanha (Mt 6.1-4) - Matthew Henry (1662   1714) | 15:30 | na fila | |
+| 25 | Continuação do Sermão da Montanha (Mt 6.5-8) - Matthew Henry (1662 - 1714) | 22:56 | na fila | |
+| 26 | Continuação do Sermão da Montanha (Mt 6.9-15) - Matthew Henry (1662 -  1714) | 38:58 | na fila | |
+| 27 | Continuação do Sermão da Montanha (Mt 6.16-18) - Matthew Henry (1662 - 1714) | 09:14 | na fila | |
+| 28 | Continuação do Sermão da Montanha (Mt 6.19-24) - Matthew Henry (1662 -  1714) | 28:32 | na fila | |
+| 29 | Continuação do Sermão da Montanha (Mt 6.25-34) - Matthew Henry (1662 - 1714 | 43:03 | na fila | |
+| 30 | Continuação do Sermão da Montanha (Mt 7.1-6) - Matthew Henry (1662 -  1714) | 20:28 | na fila | |
+| 31 | Continuação do Sermão da Montanha (Mt 7.7-11) - Matthew Henry (1662 -  1714) | 16:52 | na fila | |
+| 32 | Continuação do Sermão da Montanha (Mt 7.12-14) - Matthew Henry (1662 -  1714) | 18:16 | na fila | |
+| 33 | Continuação do Sermão da Montanha (Mt 7.15-20) - Matthew Henry (1662 - 1714) | 15:56 | na fila | |
+| 34 | Continuação do Sermão da Montanha (Mt 7.21-29) - Matthew Henry (1662 -  1714) | 33:07 | na fila | |
+| 35 | O Leproso Curado (Mt 8.1-4) - Matthew Henry (1662 - 1714) | 16:41 | na fila | |
+| 36 | Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714) | 37:55 | na fila | |
+| 37 | A Cura da Sogra de Pedro (Mt 8.14-17) - Matthew Henry (1662 - 1714) | 11:00 | na fila | |
+| 38 | A Resposta de Cristo a um Escriba e a outro Homem (Mt 8.18-22) - Matthew Henry (1662 - 1714) | 18:28 | na fila | |
+| 39 | Jesus Apazigua uma Tempestade (Mt 8.23-27) - Matthew Henry (1662 -  1714) | 15:05 | na fila | |
+| 40 | Os Demônios Expulsos de Dois Homens (Mt 8.28-34) - Matthew Henry (1662 - 1714) | 24:31 | na fila | |
+| 41 | Cristo Cura um Paralítico (Mt 9.1-8) - Matthew Henry (1662 - 1714) | 18:22 | na fila | |
+| 42 | O Chamado de Mateus (Mt 9.9-13) - Matthew Henry (1662 - 1714) | 21:56 | na fila | |
+| 43 | A Resposta de Cristo aos Discípulos de João (Mt 9.14-17) - Matthew Henry (1662 - 1714) | 18:21 | na fila | |
+| 44 | A Ressurreição da Filha de um Chefe (Mt 9.18-26) - Matthew Henry (1662 -  1714) | 25:59 | na fila | |
+| 45 | Dois Cegos e Um Mudo são Curados (Mt 9.27-34) - Matthew Henry (1662 - 1714) | 20:45 | na fila | |
+| 46 | Jesus Prega por todo o País (Mt 9.35-38) - Matthew Henry (1662 - 1714) | 16:29 | na fila | |
+| 47 | Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714) | 17:30 | na fila | |
+| 48 | Instruções aos Apóstolos (Mt 10.5-15) - Matthew Henry (1662 - 1714) | 30:46 | na fila | |
+| 49 | Instruções aos Apóstolos (Mt 10.16-42) - Matthew Henry (1662 - 1714) | 1:17:14 | na fila | |
+| 50 | Os Discípulos de João vão a Cristo (Mt 11.1-6) - Matthew Henry (1662 - 1714) | 22:55 | na fila | |
+| 51 | O Testemunho que Cristo dá de João (Mt 11.7-15) - Matthew Henry (1662 - 1714) | 32:59 | na fila | |
+| 52 | Cristo Repreende Corazim e Outras Cidades (Mt 11.16-24) - Matthew Henry (1662 - 1714) | 35:39 | na fila | |
+| 53 | O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714) | 33:57 | na fila | |
+| 54 | Cristo Defende os Seus Discípulos (Mt 12.1-13) - Matthew Henry (1662 - 1714) | 26:18 | na fila | |
+| 55 | A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714) | 24:11 | na fila | |
+| 56 | O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714) | 43:46 | na fila | |
+| 57 | Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714) | 20:20 | na fila | |
+| 58 | Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714) | 11:56 | na fila | |
+| 59 | As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714) | 56:56 | na fila | |
+| 60 | A Parábola do Trigo e do Joio, do Grão de Mostarda, e do Fermento (Mt 13. 24-43) - Matthew Henry | 44:45 | na fila | |
+| 61 | Várias Parábolas (Mt 13.44-52) - Matthew Henry (1662 - 1714) | 20:06 | na fila | |
+| 62 | Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714) | 10:06 | na fila | |
+| 63 | A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714) | 37:37 | na fila | |
+| 64 | Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714) | 22:08 | na fila | |
+| 65 | Jesus Caminha até os Seus Discípulos sobre o Mar (Mt 14.22-33) - Matthew Henry (1662 - 1714) | 38:35 | na fila | |
+| 66 | O Povo de Genezaré Aflui a Cristo (Mt 14.34-36) - Matthew Henry (1662 -  1714) | 11:33 | na fila | |
+| 67 | Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714) | 25:30 | na fila | |
+| 68 | O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714) | 33:34 | na fila | |
+| 69 | A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714) | 38:39 | na fila | |
+| 70 | Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714) | 24:38 | na fila | |
+| 71 | O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714) | 12:43 | na fila | |
+| 72 | Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714) | 13:40 | na fila | |
+| 73 | O Discurso de Cristo aos seus Discípulos (Mt 16.13-20) - Matthew Henry (1662 - 1714) | 50:12 | na fila | |
+| 74 | Cristo Repreende Pedro (Mt 16. 21-23) - Matthew Henry (1662 - 1714) | 19:55 | na fila | |
+| 75 | O Valor da Alma (Mt 16.24-28) - Matthew Henry (1662 - 1714) | 30:51 | na fila | |
+| 76 | A Transfiguração de Cristo (Mt 17.1-13) - Matthew Henry (1662 - 1714) | 47:10 | na fila | |
+| 77 | A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714) | 21:06 | na fila | |
+| 78 | Os Sofrimentos de Cristo São Preditos (Mt 17.22,23) - Matthew Henry (1662 - 1714) | 04:53 | na fila | |
+| 79 | O Nosso Senhor Paga o Tributo (Mt 17.24-27) - Matthew Henry (1662 - 1714) | 16:11 | na fila | |
+| 80 | A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714) | 20:51 | na fila | |
+| 81 | Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714) | 27:39 | na fila | |
+| 82 | A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714) | 35:24 | na fila | |
+| 83 | O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714) | 35:17 | na fila | |
+| 84 | Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714) | 05:45 | na fila | |
+| 85 | A Lei do Divórcio (Mt 19.3-12) - Matthew Henry (1662 - 1714) | 32:15 | na fila | |
+| 86 | A Ternura de Cristo para com as Crianças (Mt 19.13-15) - Matthew Henry (1662 - 1714) | 11:16 | na fila | |
+| 87 | A Consulta e a Decepção do Jovem Rico (Mt 19.16-22) - Matthew Henry (1662 - 1714) | 34:29 | na fila | |
+| 88 | A Recompensa dos Seguidores de Cristo (Mt 19.23-30) - Matthew Henry (1662 - 1714) | 37:07 | na fila | |
+| 89 | A Parábola dos Trabalhadores na Vinha (Mt 20.1-16) - Matthew Henry (1662 - 1714) | 43:44 | na fila | |
+| 90 | Os Sofrimentos de Cristo São Preditos (Mt 20.17-19) - Matthew Henry (1662 - 1714) | 09:38 | na fila | |
+| 91 | A Ambição é Corrigida (Mt 20.20-28) - Matthew Henry (1662 - 1714) | 38:49 | na fila | |
+| 92 | A Vista é Dada aos Cegos (Mt 20.29-34) - Matthew Henry (1662 - 1714) | 17:16 | na fila | |
+| 93 | A Entrada de Cristo em Jerusalém (Mt 21.1-11) - Matthew Henry (1662 - 1714) | 31:25 | na fila | |
+| 94 | Os Profanadores do Templo São Castigados (Mt 21.12-17) - Matthew Henry (1662 - 1714) | 20:28 | na fila | |
+| 95 | A Maldição Sobre a Figueira Estéril (Mt 21.18-22) - Matthew Henry (1662  1714) | 15:09 | na fila | |
+| 96 | Cristo é Questionado quanto à Sua Autoridade (Mt 21.23-27) - Matthew Henry (1662 - 1714) | 21:23 | na fila | |
+| 97 | A Parábola dos Dois Filhos (Mt 21.28-32) - Matthew Henry (1662 - 1714) | 22:49 | na fila | |
+| 98 | A Parábola dos Lavradores Maus (Mt 21.33-46) - Matthew Henry (1662 -  1714) | 39:59 | na fila | |
+| 99 | A Parábola da Ceia das Bodas (Mt 22 1-14) - Matthew Henry (1662 - 1714) | 42:05 | na fila | |
+| 100 | A Pergunta sobre os Tributos (Mt 22.15-22) - Matthew Henry (1662 - 1714) | 30:45 | na fila | |
+| 101 | A Questão a Respeito do Casamento (Mt 22.23-33) - Matthew Henry (1662 -  1714) | 32:12 | na fila | |
+| 102 | O Significado dos Mandamentos (Mt 22.34-40) - Matthew Henry (1662 - 1714) | 17:51 | na fila | |
+| 103 | Os Fariseus são Silenciados (Mt 22.41-46) - Matthew Henry (1662 - 1714) | 13:44 | na fila | |
+| 104 | Os Escribas e os Fariseus são Condenados (Mt 23.1-12) - Matthew Henry (1662 - 1714) | 37:13 | na fila | |
+| 105 | Os Crimes dos Fariseus (Mt 23.13-33) - Matthew Henry (1662 - 1714) | 1:05:12 | na fila | |
+| 106 | A Culpa e a Destruição de Jerusalém (Mt 23.34-39) - Matthew Henry (1662 -  1714) | 27:58 | na fila | |
+| 107 | Predições Terríveis (Mt 24.1-3) - Matthew Henry (1662 - 1714) | 16:30 | na fila | |
+| 108 | Predições Terríveis (Mt 24.4-31) - Matthew Henry (1662 - 1714) | 1:49:35 | na fila | |
+| 109 | A Parábola da Figueira  Predições Terríveis...  (Mt 24.32-51) - Matthew Henry (1662 - 1714) | 1:05:11 | na fila | |

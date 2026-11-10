@@ -1491,7 +1491,8 @@
   "SHi3UxzV9us",
   "F_gqsg_5Nzg",
   "GkqYUaJzBbI",
-  "hjkLNGc4WAQ"
+  "hjkLNGc4WAQ",
+  "B8Yj-hdl1dE"
  ],
  "historico": [
   {
@@ -17871,11 +17872,21 @@
    "palavras": 1016,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/115-deus-fala-em-sonhos-a-abimeleque-gn-20-3-7-matthew-henry-1662-1714.md",
+   "commit": "90eeafb8"
+  },
+  {
+   "id": "B8Yj-hdl1dE",
+   "tag": "#MHMT001",
+   "titulo": "A Genealogia de Cristo (Mt 1.1-17) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:28:07",
+   "segundos": 406.0,
+   "palavras": 2894,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/001-a-genealogia-de-cristo-mt-1-1-17-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "B8Yj-hdl1dE": true,
   "1uD0axkLRTM": true,
   "DHHXhYX19dg": true,
   "_jjzxZJ3tPY": true,
@@ -18167,13 +18178,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hjkLNGc4WAQ",
-  "tag": "#MHGN115",
-  "titulo": "Deus Fala em Sonhos a Abimeleque (Gn 20.3-7) - Matthew Henry (1662 -  1714)",
-  "modulo": "Matthew Henry · Comentário de Gênesis",
+  "msg_id": "B8Yj-hdl1dE",
+  "tag": "#MHMT001",
+  "titulo": "A Genealogia de Cristo (Mt 1.1-17) - Matthew Henry (1662 - 1714)",
+  "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 18.4,
-  "inicio": "2026-11-10 16:17:55",
+  "size_mb": 39.1,
+  "inicio": "2026-11-10 16:21:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18181,6 +18192,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 20513,
- "whisper_proc_s": 4366
+ "whisper_audio_s": 21794,
+ "whisper_proc_s": 4759
 }
