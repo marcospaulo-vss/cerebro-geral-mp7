@@ -1417,7 +1417,8 @@
   "X1830yBTOAI",
   "uCfPoDjifjM",
   "DR57OSltb_k",
-  "6sbDMpnoDUc"
+  "6sbDMpnoDUc",
+  "yxtiuYi1t98"
  ],
  "historico": [
   {
@@ -16983,6 +16984,17 @@
    "palavras": 9072,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/016-the-spirit-and-the-power-a-lecture-on-preaching-in-the-power-of-the-ho.md",
+   "commit": "897affcb"
+  },
+  {
+   "id": "yxtiuYi1t98",
+   "tag": "#LJPE017",
+   "titulo": "Questions & Answers (1) - with Students at Westminster Theological Seminary",
+   "fim": "2026-11-10 14:38:26",
+   "segundos": 8.5,
+   "palavras": 8093,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/017-questions-answers-1-with-students-at-westminster-theological-seminary.md",
    "commit": ""
   }
  ],
@@ -17312,13 +17324,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6sbDMpnoDUc",
-  "tag": "#LJPE016",
-  "titulo": "The Spirit and The Power – A Lecture on Preaching in the Power of the Holy Spirit",
+  "msg_id": "yxtiuYi1t98",
+  "tag": "#LJPE017",
+  "titulo": "Questions & Answers (1) - with Students at Westminster Theological Seminary",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.8,
-  "inicio": "2026-11-10 14:37:58",
+  "size_mb": 99.2,
+  "inicio": "2026-11-10 14:38:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
