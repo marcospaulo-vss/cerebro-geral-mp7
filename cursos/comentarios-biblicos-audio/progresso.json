@@ -1187,7 +1187,8 @@
   "MiIkxoO6hy8",
   "ZSJlLNuqCH4",
   "-I2dmx7o9QM",
-  "kYJB1ULtnMs"
+  "kYJB1ULtnMs",
+  "sKzS8sqRW5g"
  ],
  "historico": [
   {
@@ -14223,6 +14224,17 @@
    "palavras": 6630,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/015-the-riches-of-his-grace-1-ephesians-1-7.md",
+   "commit": "7c36f4a8"
+  },
+  {
+   "id": "sKzS8sqRW5g",
+   "tag": "#LJEE016",
+   "titulo": "The Mystery of His Will - Ephesians 1:8-9",
+   "fim": "2026-11-10 13:13:38",
+   "segundos": 8.7,
+   "palavras": 6410,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/016-the-mystery-of-his-will-ephesians-1-8-9.md",
    "commit": ""
   }
  ],
@@ -14550,13 +14562,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "kYJB1ULtnMs",
-  "tag": "#LJEE015",
-  "titulo": "The Riches of His Grace (1) - Ephesians 1:7",
+  "msg_id": "sKzS8sqRW5g",
+  "tag": "#LJEE016",
+  "titulo": "The Mystery of His Will - Ephesians 1:8-9",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.4,
-  "inicio": "2026-11-10 13:13:10",
+  "size_mb": 81.8,
+  "inicio": "2026-11-10 13:13:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
