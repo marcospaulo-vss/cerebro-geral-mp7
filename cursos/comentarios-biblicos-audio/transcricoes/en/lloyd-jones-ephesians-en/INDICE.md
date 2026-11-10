@@ -44,7 +44,7 @@ atualizado: 2026-11-10
 | 33 | [His Power from Beginning to End - Ephesians 1:19](033-his-power-from-beginning-to-end-ephesians-1-19.md) | 42:51 | 6.471 | Legenda automática do YouTube (en-orig) |
 | 34 | [The Church which is His Body - Ephesians 1:20-23](034-the-church-which-is-his-body-ephesians-1-20-23.md) | 47:01 | 6.981 | Legenda automática do YouTube (en-orig) |
 | 35 | [The Final Consummation - Ephesians 1:19-23](035-the-final-consummation-ephesians-1-19-23.md) | 46:37 | 6.505 | Legenda automática do YouTube (en-orig) |
-| 36 | Dead in Trespasses and Sins - Ephesians 2:1 | 42:41 | na fila | |
+| 36 | [Dead in Trespasses and Sins - Ephesians 2:1](036-dead-in-trespasses-and-sins-ephesians-2-1.md) | 42:41 | 6.465 | Legenda automática do YouTube (en-orig) |
 | 37 | Man in Sin - Ephesians 2:1-3 | 47:53 | na fila | |
 | 38 | Original Sin - Ephesians 2:1-3 | 45:45 | na fila | |
 | 39 | Life Without God - Ephesians 2:1-3 | 49:11 | na fila | |

@@ -1207,7 +1207,8 @@
   "LK9ykyvrnMM",
   "Nif9Fc2IjAg",
   "M8NUp-z63TU",
-  "8_yNFDphBBQ"
+  "8_yNFDphBBQ",
+  "tJksY8GMcCA"
  ],
  "historico": [
   {
@@ -14463,6 +14464,17 @@
    "palavras": 6505,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/035-the-final-consummation-ephesians-1-19-23.md",
+   "commit": "31aeb708"
+  },
+  {
+   "id": "tJksY8GMcCA",
+   "tag": "#LJEE036",
+   "titulo": "Dead in Trespasses and Sins - Ephesians 2:1",
+   "fim": "2026-11-10 13:20:32",
+   "segundos": 9.2,
+   "palavras": 6465,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/036-dead-in-trespasses-and-sins-ephesians-2-1.md",
    "commit": ""
   }
  ],
@@ -14790,13 +14802,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8_yNFDphBBQ",
-  "tag": "#LJEE035",
-  "titulo": "The Final Consummation - Ephesians 1:19-23",
+  "msg_id": "tJksY8GMcCA",
+  "tag": "#LJEE036",
+  "titulo": "Dead in Trespasses and Sins - Ephesians 2:1",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.4,
-  "inicio": "2026-11-10 13:20:02",
+  "size_mb": 78.2,
+  "inicio": "2026-11-10 13:20:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
