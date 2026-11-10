@@ -876,7 +876,8 @@
   "iu3LztiH1Cs",
   "TsI87Vw5pqE",
   "tAW8HkDbRD8",
-  "-fSriINcYck"
+  "-fSriINcYck",
+  "P0e2YowUhQo"
  ],
  "historico": [
   {
@@ -10491,6 +10492,17 @@
    "palavras": 8161,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/065-believe-god-a-sermon-on-romans-4-18-25.md",
+   "commit": "91746494"
+  },
+  {
+   "id": "P0e2YowUhQo",
+   "tag": "#LJRE066",
+   "titulo": "Certainty of Salvation - A Sermon on Romans 5:1-2",
+   "fim": "2026-11-10 11:02:28",
+   "segundos": 10.6,
+   "palavras": 5893,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/066-certainty-of-salvation-a-sermon-on-romans-5-1-2.md",
    "commit": ""
   }
  ],
@@ -10813,13 +10825,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "-fSriINcYck",
-  "tag": "#LJRE065",
-  "titulo": "Believe God – A Sermon on Romans 4:18-25",
+  "msg_id": "P0e2YowUhQo",
+  "tag": "#LJRE066",
+  "titulo": "Certainty of Salvation - A Sermon on Romans 5:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.4,
-  "inicio": "2026-11-10 11:01:57",
+  "size_mb": 74.4,
+  "inicio": "2026-11-10 11:02:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
