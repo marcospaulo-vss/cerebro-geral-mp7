@@ -1124,7 +1124,8 @@
   "8yD_k-qMlDI",
   "wX70bF0PPUk",
   "o7zI3RUo-8M",
-  "V1H2pQvq4Hs"
+  "V1H2pQvq4Hs",
+  "qBGbl7jmO24"
  ],
  "historico": [
   {
@@ -13467,6 +13468,17 @@
    "palavras": 8334,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/314-stir-yourselves-a-sermon-on-romans-12-11.md",
+   "commit": "79ccba63"
+  },
+  {
+   "id": "qBGbl7jmO24",
+   "tag": "#LJRE315",
+   "titulo": "Serving the Lord - A Sermon on Romans 12:11-12",
+   "fim": "2026-11-10 12:50:43",
+   "segundos": 8.8,
+   "palavras": 7903,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/315-serving-the-lord-a-sermon-on-romans-12-11-12.md",
    "commit": ""
   }
  ],
@@ -13790,13 +13802,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "V1H2pQvq4Hs",
-  "tag": "#LJRE314",
-  "titulo": "Stir Yourselves - A Sermon on Romans 12:11",
+  "msg_id": "qBGbl7jmO24",
+  "tag": "#LJRE315",
+  "titulo": "Serving the Lord - A Sermon on Romans 12:11-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.5,
-  "inicio": "2026-11-10 12:45:12",
+  "size_mb": 91.2,
+  "inicio": "2026-11-10 12:50:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

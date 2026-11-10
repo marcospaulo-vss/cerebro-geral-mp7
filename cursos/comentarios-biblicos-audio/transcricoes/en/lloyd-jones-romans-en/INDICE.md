@@ -323,7 +323,7 @@ atualizado: 2026-11-10
 | 312 | [Love (1) - A Sermon on Romans 12:9-21](312-love-1-a-sermon-on-romans-12-9-21.md) | 52:39 | 8.013 | Legenda automática do YouTube (en-orig) |
 | 313 | [Love (2) - A Sermon on Romans 12:9-11](313-love-2-a-sermon-on-romans-12-9-11.md) | 49:11 | 7.638 | Legenda manual do YouTube (en) |
 | 314 | [Stir Yourselves - A Sermon on Romans 12:11](314-stir-yourselves-a-sermon-on-romans-12-11.md) | 51:37 | 8.334 | Legenda automática do YouTube (en-orig) |
-| 315 | Serving the Lord - A Sermon on Romans 12:11-12 | 49:49 | na fila | |
+| 315 | [Serving the Lord - A Sermon on Romans 12:11-12](315-serving-the-lord-a-sermon-on-romans-12-11-12.md) | 49:49 | 7.903 | Legenda automática do YouTube (en-orig) |
 | 316 | Patient in Tribulation - A Sermon on Romans 12:12 | 49:49 | na fila | |
 | 317 | Fellowship of Saints - A Sermon on Romans 12:13 | 58:29 | na fila | |
 | 318 | Practical Christianity (1) - A Sermon on Romans 12:14-15 | 48:53 | na fila | |
