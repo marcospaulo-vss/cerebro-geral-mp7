@@ -187,7 +187,7 @@ atualizado: 2026-11-10
 | 176 | [To Glorify Christ - A Sermon on Romans 8:28-30](176-to-glorify-christ-a-sermon-on-romans-8-28-30.md) | 48:29 | 6.944 | Legenda automática do YouTube (en-orig) |
 | 177 | [Justified and Glorified - A Sermon on Romans 8:28-30](177-justified-and-glorified-a-sermon-on-romans-8-28-30.md) | 50:39 | 7.424 | Legenda automática do YouTube (en-orig) |
 | 178 | [Calling: the Middle Link - A Sermon on Romans 8:28-30](178-calling-the-middle-link-a-sermon-on-romans-8-28-30.md) | 50:55 | 7.418 | Legenda automática do YouTube (en-orig) |
-| 179 | Helping the Perplexed - A Sermon on Romans 8:28-30 | 50:53 | na fila | |
+| 179 | [Helping the Perplexed - A Sermon on Romans 8:28-30](179-helping-the-perplexed-a-sermon-on-romans-8-28-30.md) | 50:53 | 7.847 | Legenda automática do YouTube (en-orig) |
 | 180 | The Biblical Way - A Sermon on Romans 8:28-30 | 1:00:21 | na fila | |
 | 181 | Applying the Principles - A Sermon on Romans 8:28-30 | 50:35 | na fila | |
 | 182 | Warning Passages - A Sermon on Romans 8:28-30 | 53:23 | na fila | |

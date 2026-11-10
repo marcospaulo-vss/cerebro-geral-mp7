@@ -988,7 +988,8 @@
   "q4cUPBpiW9Y",
   "HUnMs3UjRok",
   "nLR_61CujPs",
-  "N12Bt31DMG4"
+  "N12Bt31DMG4",
+  "Ql5QZ4UzWQs"
  ],
  "historico": [
   {
@@ -11835,6 +11836,17 @@
    "palavras": 7418,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/178-calling-the-middle-link-a-sermon-on-romans-8-28-30.md",
+   "commit": "97a1df08"
+  },
+  {
+   "id": "Ql5QZ4UzWQs",
+   "tag": "#LJRE179",
+   "titulo": "Helping the Perplexed - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:52:00",
+   "segundos": 9.1,
+   "palavras": 7847,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/179-helping-the-perplexed-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12158,13 +12170,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "N12Bt31DMG4",
-  "tag": "#LJRE178",
-  "titulo": "Calling: the Middle Link - A Sermon on Romans 8:28-30",
+  "msg_id": "Ql5QZ4UzWQs",
+  "tag": "#LJRE179",
+  "titulo": "Helping the Perplexed - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
   "size_mb": 93.2,
-  "inicio": "2026-11-10 11:51:31",
+  "inicio": "2026-11-10 11:51:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
