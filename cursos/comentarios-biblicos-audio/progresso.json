@@ -1132,7 +1132,8 @@
   "ULyhlTEXVoU",
   "PXXn_GHWlcU",
   "KWzOR0J522U",
-  "5j01jU6alVM"
+  "5j01jU6alVM",
+  "SkDfKFmAfcE"
  ],
  "historico": [
   {
@@ -13563,6 +13564,17 @@
    "palavras": 8423,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/323-overcoming-evil-a-sermon-on-romans-12-20-21.md",
+   "commit": "4bf895de"
+  },
+  {
+   "id": "SkDfKFmAfcE",
+   "tag": "#LJRE324",
+   "titulo": "Relationships - A Sermon on Romans 13:1-7",
+   "fim": "2026-11-10 12:53:50",
+   "segundos": 8.3,
+   "palavras": 7172,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/324-relationships-a-sermon-on-romans-13-1-7.md",
    "commit": ""
   }
  ],
@@ -13887,13 +13899,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "5j01jU6alVM",
-  "tag": "#LJRE323",
-  "titulo": "Overcoming Evil - A Sermon on Romans 12:20-21",
+  "msg_id": "SkDfKFmAfcE",
+  "tag": "#LJRE324",
+  "titulo": "Relationships - A Sermon on Romans 13:1-7",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 100.4,
-  "inicio": "2026-11-10 12:53:20",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 12:53:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
