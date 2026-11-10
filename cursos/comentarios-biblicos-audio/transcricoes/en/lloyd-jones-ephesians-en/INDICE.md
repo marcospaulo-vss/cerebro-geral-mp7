@@ -208,7 +208,7 @@ atualizado: 2026-11-10
 | 197 | [Worldliness - A Sermon on Ephesians 6:10-13](197-worldliness-a-sermon-on-ephesians-6-10-13.md) | 45:39 | 7.179 | Legenda automática do YouTube (en-orig) |
 | 198 | [The Call to Battle - A Sermon on Ephesians 6:10-13](198-the-call-to-battle-a-sermon-on-ephesians-6-10-13.md) | 46:09 | 7.238 | Legenda automática do YouTube (en-orig) |
 | 199 | [God's Battle. not Ours - A Sermon on Ephesians 6:10-13](199-god-s-battle-not-ours-a-sermon-on-ephesians-6-10-13.md) | 51:39 | 7.552 | Legenda automática do YouTube (en-orig) |
-| 200 | Who Does the Fighting? - A Sermon on Ephesians 6:10-13 | 47:57 | na fila | |
+| 200 | [Who Does the Fighting? - A Sermon on Ephesians 6:10-13](200-who-does-the-fighting-a-sermon-on-ephesians-6-10-13.md) | 47:57 | 7.445 | Legenda automática do YouTube (en-orig) |
 | 201 | Morale - A Sermon on Ephesians 6:10-13 | 49:21 | na fila | |
 | 202 | Food and Drink - A Sermon on Ephesians 6:10-13 | 48:25 | na fila | |
 | 203 | Exercise - A Sermon on Ephesians 6:10-13 | 43:25 | na fila | |

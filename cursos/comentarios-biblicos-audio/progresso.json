@@ -1369,7 +1369,8 @@
   "jS8k53I3Jmg",
   "PbrH3FMrPc0",
   "whoKX_C1Bhc",
-  "o6Ma_7w7NHM"
+  "o6Ma_7w7NHM",
+  "KKRQvFe9OfM"
  ],
  "historico": [
   {
@@ -16407,6 +16408,17 @@
    "palavras": 7552,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/199-god-s-battle-not-ours-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "79c8bb68"
+  },
+  {
+   "id": "KKRQvFe9OfM",
+   "tag": "#LJEE200",
+   "titulo": "Who Does the Fighting? - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:17:12",
+   "segundos": 10.1,
+   "palavras": 7445,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/200-who-does-the-fighting-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16736,13 +16748,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "o6Ma_7w7NHM",
-  "tag": "#LJEE199",
-  "titulo": "God's Battle, not Ours - A Sermon on Ephesians 6:10-13",
+  "msg_id": "KKRQvFe9OfM",
+  "tag": "#LJEE200",
+  "titulo": "Who Does the Fighting? - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.6,
-  "inicio": "2026-11-10 14:16:41",
+  "size_mb": 87.8,
+  "inicio": "2026-11-10 14:17:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
