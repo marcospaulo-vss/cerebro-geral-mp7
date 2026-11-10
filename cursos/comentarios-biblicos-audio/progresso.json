@@ -1142,7 +1142,8 @@
   "DlphsXhpHXg",
   "K4nsk3JFixQ",
   "9E6XonOv0y8",
-  "OMzdgHO5Yno"
+  "OMzdgHO5Yno",
+  "JdLtGXr05hE"
  ],
  "historico": [
   {
@@ -13683,6 +13684,17 @@
    "palavras": 8108,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/334-church-and-the-state-6-a-sermon-on-romans-13-1-7.md",
+   "commit": "ed157135"
+  },
+  {
+   "id": "JdLtGXr05hE",
+   "tag": "#LJRE335",
+   "titulo": "Love Fulfills the Law - A Sermon on Romans 13:8-10",
+   "fim": "2026-11-10 12:57:27",
+   "segundos": 9.2,
+   "palavras": 7638,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/335-love-fulfills-the-law-a-sermon-on-romans-13-8-10.md",
    "commit": ""
   }
  ],
@@ -14008,13 +14020,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "OMzdgHO5Yno",
-  "tag": "#LJRE334",
-  "titulo": "Church and The State (6) - A Sermon on Romans 13:1-7",
+  "msg_id": "JdLtGXr05hE",
+  "tag": "#LJRE335",
+  "titulo": "Love Fulfills the Law - A Sermon on Romans 13:8-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 12:56:57",
+  "size_mb": 90.0,
+  "inicio": "2026-11-10 12:57:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -343,7 +343,7 @@ atualizado: 2026-11-10
 | 332 | [Church and The State (4) - A Sermon on Romans 13:1-7](332-church-and-the-state-4-a-sermon-on-romans-13-1-7.md) | 47:01 | 7.058 | Legenda automática do YouTube (en-orig) |
 | 333 | [Church and The State (5) - A Sermon on Romans 13:1-7](333-church-and-the-state-5-a-sermon-on-romans-13-1-7.md) | 50:55 | 7.899 | Legenda automática do YouTube (en-orig) |
 | 334 | [Church and The State (6) - A Sermon on Romans 13:1-7](334-church-and-the-state-6-a-sermon-on-romans-13-1-7.md) | 50:47 | 8.108 | Legenda automática do YouTube (en-orig) |
-| 335 | Love Fulfills the Law - A Sermon on Romans 13:8-10 | 49:09 | na fila | |
+| 335 | [Love Fulfills the Law - A Sermon on Romans 13:8-10](335-love-fulfills-the-law-a-sermon-on-romans-13-8-10.md) | 49:09 | 7.638 | Legenda automática do YouTube (en-orig) |
 | 336 | Love Your Neighbour - A Sermon on Romans 13:8-10 | 49:23 | na fila | |
 | 337 | Scriptural Love - A Sermon on Romans 13:8-10 | 51:23 | na fila | |
 | 338 | Sanctification - A Sermon on Romans 13:11-14 | 45:01 | na fila | |
