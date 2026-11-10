@@ -114,7 +114,7 @@ atualizado: 2026-11-10
 | 103 | [Divisions in the Church - A Sermon on Ephesians 4:4](103-divisions-in-the-church-a-sermon-on-ephesians-4-4.md) | 46:01 | 6.441 | Legenda automática do YouTube (en-orig) |
 | 104 | [One Lord - A Sermon on Ephesians 4:5](104-one-lord-a-sermon-on-ephesians-4-5.md) | 45:03 | 6.244 | Legenda automática do YouTube (en-orig) |
 | 105 | [One Faith - A Sermon on Ephesians 4:5](105-one-faith-a-sermon-on-ephesians-4-5.md) | 49:21 | 6.767 | Legenda automática do YouTube (en-orig) |
-| 106 | One Baptism - A Sermon on Ephesians 4:5 | 43:51 | na fila | |
+| 106 | [One Baptism - A Sermon on Ephesians 4:5](106-one-baptism-a-sermon-on-ephesians-4-5.md) | 43:51 | 5.858 | Legenda automática do YouTube (en-orig) |
 | 107 | One God - A Sermon on Ephesians 4:6 | 47:23 | na fila | |
 | 108 | Differing Gifts - A Sermon on Ephesians 4:7-11 | 48:19 | na fila | |
 | 109 | The Drama of Redemption - A Sermon on Ephesians 4:9-10 | 49:49 | na fila | |
