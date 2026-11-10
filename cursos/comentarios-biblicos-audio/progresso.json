@@ -1220,7 +1220,8 @@
   "pHFrURuExSk",
   "txsr2LZJY3k",
   "P6w3HtOx554",
-  "A2vAxKlBhro"
+  "A2vAxKlBhro",
+  "d7h8vWPmOB4"
  ],
  "historico": [
   {
@@ -14619,6 +14620,17 @@
    "palavras": 6719,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/049-his-workmanship-ephesians-2-10.md",
+   "commit": "93abdc9a"
+  },
+  {
+   "id": "d7h8vWPmOB4",
+   "tag": "#LJEE050",
+   "titulo": "Jew and Gentile - Ephesians 2:11",
+   "fim": "2026-11-10 13:25:20",
+   "segundos": 8.8,
+   "palavras": 6559,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/050-jew-and-gentile-ephesians-2-11.md",
    "commit": ""
   }
  ],
@@ -14947,13 +14959,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "A2vAxKlBhro",
-  "tag": "#LJEE049",
-  "titulo": "His Workmanship - Ephesians 2:10",
+  "msg_id": "d7h8vWPmOB4",
+  "tag": "#LJEE050",
+  "titulo": "Jew and Gentile - Ephesians 2:11",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.1,
-  "inicio": "2026-11-10 13:24:51",
+  "size_mb": 87.2,
+  "inicio": "2026-11-10 13:25:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

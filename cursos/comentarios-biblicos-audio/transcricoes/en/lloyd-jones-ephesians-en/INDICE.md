@@ -58,7 +58,7 @@ atualizado: 2026-11-10
 | 47 | [Through Christ Jesus - Ephesians 2:7](047-through-christ-jesus-ephesians-2-7.md) | 46:39 | 6.299 | Legenda automática do YouTube (en-orig) |
 | 48 | [By Grace Through Faith - Ephesians 2:8-10](048-by-grace-through-faith-ephesians-2-8-10.md) | 51:09 | 7.016 | Legenda automática do YouTube (en-orig) |
 | 49 | [His Workmanship - Ephesians 2:10](049-his-workmanship-ephesians-2-10.md) | 49:11 | 6.719 | Legenda automática do YouTube (en-orig) |
-| 50 | Jew and Gentile - Ephesians 2:11 | 47:39 | na fila | |
+| 50 | [Jew and Gentile - Ephesians 2:11](050-jew-and-gentile-ephesians-2-11.md) | 47:39 | 6.559 | Legenda automática do YouTube (en-orig) |
 | 51 | Without Christ - Ephesians 2:12 | 45:19 | na fila | |
 | 52 | Made Nigh - Ephesians 2:13 | 48:05 | na fila | |
 | 53 | The Blood of Christ - Ephesians 2:13 | 48:49 | na fila | |
