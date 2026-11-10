@@ -990,7 +990,8 @@
   "nLR_61CujPs",
   "N12Bt31DMG4",
   "Ql5QZ4UzWQs",
-  "SH9yN2Noi4w"
+  "SH9yN2Noi4w",
+  "5Py1sGLFkZk"
  ],
  "historico": [
   {
@@ -11859,6 +11860,17 @@
    "palavras": 9389,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/180-the-biblical-way-a-sermon-on-romans-8-28-30.md",
+   "commit": "1560772e"
+  },
+  {
+   "id": "5Py1sGLFkZk",
+   "tag": "#LJRE181",
+   "titulo": "Applying the Principles - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:52:41",
+   "segundos": 9.6,
+   "palavras": 7506,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/181-applying-the-principles-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12182,13 +12194,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "SH9yN2Noi4w",
-  "tag": "#LJRE180",
-  "titulo": "The Biblical Way - A Sermon on Romans 8:28-30",
+  "msg_id": "5Py1sGLFkZk",
+  "tag": "#LJRE181",
+  "titulo": "Applying the Principles - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 110.5,
-  "inicio": "2026-11-10 11:52:11",
+  "size_mb": 92.6,
+  "inicio": "2026-11-10 11:52:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

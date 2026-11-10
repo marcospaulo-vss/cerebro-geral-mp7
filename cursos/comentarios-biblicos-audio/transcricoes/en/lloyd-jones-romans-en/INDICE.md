@@ -189,7 +189,7 @@ atualizado: 2026-11-10
 | 178 | [Calling: the Middle Link - A Sermon on Romans 8:28-30](178-calling-the-middle-link-a-sermon-on-romans-8-28-30.md) | 50:55 | 7.418 | Legenda automática do YouTube (en-orig) |
 | 179 | [Helping the Perplexed - A Sermon on Romans 8:28-30](179-helping-the-perplexed-a-sermon-on-romans-8-28-30.md) | 50:53 | 7.847 | Legenda automática do YouTube (en-orig) |
 | 180 | [The Biblical Way - A Sermon on Romans 8:28-30](180-the-biblical-way-a-sermon-on-romans-8-28-30.md) | 1:00:21 | 9.389 | Legenda automática do YouTube (en-orig) |
-| 181 | Applying the Principles - A Sermon on Romans 8:28-30 | 50:35 | na fila | |
+| 181 | [Applying the Principles - A Sermon on Romans 8:28-30](181-applying-the-principles-a-sermon-on-romans-8-28-30.md) | 50:35 | 7.506 | Legenda automática do YouTube (en-orig) |
 | 182 | Warning Passages - A Sermon on Romans 8:28-30 | 53:23 | na fila | |
 | 183 | The Threefold Purpose - A Sermon on Romans 8:28-30 | 1:02:23 | na fila | |
 | 184 | The Unbreakable Chain - A Sermon on Romans 8:28-30 | 50:19 | na fila | |
