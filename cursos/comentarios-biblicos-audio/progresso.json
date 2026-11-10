@@ -897,7 +897,8 @@
   "pkE9ZlTY3mY",
   "THdGlJYWppo",
   "_ukvKrsUBHg",
-  "LVWu2Iyzv_8"
+  "LVWu2Iyzv_8",
+  "k0pW4PdMM8E"
  ],
  "historico": [
   {
@@ -10743,6 +10744,17 @@
    "palavras": 8376,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/086-transferred-to-the-reign-of-grace-a-sermon-on-romans-6-1-2.md",
+   "commit": "d4aae051"
+  },
+  {
+   "id": "k0pW4PdMM8E",
+   "tag": "#LJRE087",
+   "titulo": "Union with Christ  - A Sermon on Romans 6:3",
+   "fim": "2026-11-10 11:14:47",
+   "segundos": 8.6,
+   "palavras": 6716,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/087-union-with-christ-a-sermon-on-romans-6-3.md",
    "commit": ""
   }
  ],
@@ -11065,13 +11077,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "LVWu2Iyzv_8",
-  "tag": "#LJRE086",
-  "titulo": "Transferred to The Reign of Grace - A Sermon on Romans 6:1-2",
+  "msg_id": "k0pW4PdMM8E",
+  "tag": "#LJRE087",
+  "titulo": "Union with Christ  - A Sermon on Romans 6:3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.7,
-  "inicio": "2026-11-10 11:14:19",
+  "size_mb": 86.6,
+  "inicio": "2026-11-10 11:14:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
