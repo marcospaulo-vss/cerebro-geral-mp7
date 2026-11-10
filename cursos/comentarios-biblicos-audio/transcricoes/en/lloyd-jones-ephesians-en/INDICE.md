@@ -108,7 +108,7 @@ atualizado: 2026-11-10
 | 97 | [Practical Application of Doctrine - A Sermon on Ephesians 4:1](097-practical-application-of-doctrine-a-sermon-on-ephesians-4-1.md) | 42:19 | 6.157 | Legenda automática do YouTube (en-orig) |
 | 98 | [Worthy of Our Calling - A Sermon on Ephesians 4:1-3](098-worthy-of-our-calling-a-sermon-on-ephesians-4-1-3.md) | 46:11 | 6.428 | Legenda automática do YouTube (en-orig) |
 | 99 | [Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3](099-keeping-the-unity-of-the-spirit-a-sermon-on-ephesians-4-2-3.md) | 47:45 | 6.747 | Legenda automática do YouTube (en-orig) |
-| 100 | The Body of Christ - A Sermon on Ephesians 4:4-6 | 44:35 | na fila | |
+| 100 | [The Body of Christ - A Sermon on Ephesians 4:4-6](100-the-body-of-christ-a-sermon-on-ephesians-4-4-6.md) | 44:35 | 6.440 | Legenda automática do YouTube (en-orig) |
 | 101 | The Work of the Spirit in the Church - A Sermon on Ephesians 4:4-6 | 43:29 | na fila | |
 | 102 | Revival - A Sermon on Ephesians 4:4-6 | 45:49 | na fila | |
 | 103 | Divisions in the Church - A Sermon on Ephesians 4:4 | 46:01 | na fila | |

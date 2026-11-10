@@ -1270,7 +1270,8 @@
   "4YUIok4SvmQ",
   "gIm8ljyAW6U",
   "hvfmJV3yH8c",
-  "eHmDaqLP4s8"
+  "eHmDaqLP4s8",
+  "0yjUyjg-GrM"
  ],
  "historico": [
   {
@@ -15219,6 +15220,17 @@
    "palavras": 6747,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/099-keeping-the-unity-of-the-spirit-a-sermon-on-ephesians-4-2-3.md",
+   "commit": "6b9008e6"
+  },
+  {
+   "id": "0yjUyjg-GrM",
+   "tag": "#LJEE100",
+   "titulo": "The Body of Christ - A Sermon on Ephesians 4:4-6",
+   "fim": "2026-11-10 13:42:44",
+   "segundos": 8.9,
+   "palavras": 6440,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/100-the-body-of-christ-a-sermon-on-ephesians-4-4-6.md",
    "commit": ""
   }
  ],
@@ -15547,13 +15559,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "eHmDaqLP4s8",
-  "tag": "#LJEE099",
-  "titulo": "Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3",
+  "msg_id": "0yjUyjg-GrM",
+  "tag": "#LJEE100",
+  "titulo": "The Body of Christ - A Sermon on Ephesians 4:4-6",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.4,
-  "inicio": "2026-11-10 13:42:12",
+  "size_mb": 81.6,
+  "inicio": "2026-11-10 13:42:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
