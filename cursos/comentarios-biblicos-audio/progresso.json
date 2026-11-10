@@ -1106,7 +1106,8 @@
   "mlCRQKWVMNg",
   "-pRjSG0e_KI",
   "y1-s17M6_ds",
-  "T_vtUmc2PNw"
+  "T_vtUmc2PNw",
+  "ry67_DnG9gI"
  ],
  "historico": [
   {
@@ -13251,6 +13252,17 @@
    "palavras": 7488,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/296-renewal-of-the-mind-1-a-sermon-on-romans-12-1-2.md",
+   "commit": "7f57b217"
+  },
+  {
+   "id": "ry67_DnG9gI",
+   "tag": "#LJRE297",
+   "titulo": "Renewal of the Mind (2) - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:39:43",
+   "segundos": 10.8,
+   "palavras": 7722,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/297-renewal-of-the-mind-2-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13574,13 +13586,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "T_vtUmc2PNw",
-  "tag": "#LJRE296",
-  "titulo": "Renewal of the Mind (1) - A Sermon on Romans 12:1-2",
+  "msg_id": "ry67_DnG9gI",
+  "tag": "#LJRE297",
+  "titulo": "Renewal of the Mind (2) - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.7,
-  "inicio": "2026-11-10 12:39:12",
+  "size_mb": 92.3,
+  "inicio": "2026-11-10 12:39:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
