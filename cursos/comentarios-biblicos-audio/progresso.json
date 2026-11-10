@@ -1237,7 +1237,8 @@
   "4x19Yx_w8gg",
   "6RNETZBhOYI",
   "nx6RcH1i7Io",
-  "sbhX-A7GQv8"
+  "sbhX-A7GQv8",
+  "hZqn_NGsorE"
  ],
  "historico": [
   {
@@ -14823,6 +14824,17 @@
    "palavras": 6405,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/066-a-habitation-of-god-ephesians-2-20-22.md",
+   "commit": "d516188a"
+  },
+  {
+   "id": "hZqn_NGsorE",
+   "tag": "#LJEE067",
+   "titulo": "The Only Foundation - Ephesians 2:20-22",
+   "fim": "2026-11-10 13:31:11",
+   "segundos": 10.5,
+   "palavras": 6264,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/067-the-only-foundation-ephesians-2-20-22.md",
    "commit": ""
   }
  ],
@@ -15151,13 +15163,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "sbhX-A7GQv8",
-  "tag": "#LJEE066",
-  "titulo": "A Habitation of God - Ephesians 2:20-22",
+  "msg_id": "hZqn_NGsorE",
+  "tag": "#LJEE067",
+  "titulo": "The Only Foundation - Ephesians 2:20-22",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.4,
-  "inicio": "2026-11-10 13:30:41",
+  "size_mb": 82.7,
+  "inicio": "2026-11-10 13:31:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

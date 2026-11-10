@@ -75,7 +75,7 @@ atualizado: 2026-11-10
 | 64 | [Privileges and Responsibilities - Ephesians 2:19](064-privileges-and-responsibilities-ephesians-2-19.md) | 45:03 | 6.509 | Legenda automática do YouTube (en-orig) |
 | 65 | [Of the Household of God - Ephesians 2:19](065-of-the-household-of-god-ephesians-2-19.md) | 47:31 | 6.383 | Legenda automática do YouTube (en-orig) |
 | 66 | [A Habitation of God - Ephesians 2:20-22](066-a-habitation-of-god-ephesians-2-20-22.md) | 47:45 | 6.405 | Legenda automática do YouTube (en-orig) |
-| 67 | The Only Foundation - Ephesians 2:20-22 | 45:11 | na fila | |
+| 67 | [The Only Foundation - Ephesians 2:20-22](067-the-only-foundation-ephesians-2-20-22.md) | 45:11 | 6.264 | Legenda automática do YouTube (en-orig) |
 | 68 | Fitly Framed Together - A Sermon on Ephesians 2:20-22 | 47:13 | na fila | |
 | 69 | The Growth of the Church - A Sermon on Ephesians 2:20-22 | 48:15 | na fila | |
 | 70 | Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22 | 46:01 | na fila | |
