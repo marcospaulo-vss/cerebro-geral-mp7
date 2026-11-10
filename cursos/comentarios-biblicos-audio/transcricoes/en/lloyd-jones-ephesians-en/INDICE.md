@@ -56,7 +56,7 @@ atualizado: 2026-11-10
 | 45 | [In the Heavenly Places - Ephesians 2:4-7](045-in-the-heavenly-places-ephesians-2-4-7.md) | 47:53 | 6.861 | Legenda automática do YouTube (en-orig) |
 | 46 | [The Exceeding Riches of His Grace - Ephesians 2:7](046-the-exceeding-riches-of-his-grace-ephesians-2-7.md) | 44:43 | 6.167 | Legenda automática do YouTube (en-orig) |
 | 47 | [Through Christ Jesus - Ephesians 2:7](047-through-christ-jesus-ephesians-2-7.md) | 46:39 | 6.299 | Legenda automática do YouTube (en-orig) |
-| 48 | By Grace Through Faith - Ephesians 2:8-10 | 51:09 | na fila | |
+| 48 | [By Grace Through Faith - Ephesians 2:8-10](048-by-grace-through-faith-ephesians-2-8-10.md) | 51:09 | 7.016 | Legenda automática do YouTube (en-orig) |
 | 49 | His Workmanship - Ephesians 2:10 | 49:11 | na fila | |
 | 50 | Jew and Gentile - Ephesians 2:11 | 47:39 | na fila | |
 | 51 | Without Christ - Ephesians 2:12 | 45:19 | na fila | |

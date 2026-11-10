@@ -1218,7 +1218,8 @@
   "zLorNYDQvws",
   "Kal9f_iE8ic",
   "pHFrURuExSk",
-  "txsr2LZJY3k"
+  "txsr2LZJY3k",
+  "P6w3HtOx554"
  ],
  "historico": [
   {
@@ -14595,6 +14596,17 @@
    "palavras": 6299,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/047-through-christ-jesus-ephesians-2-7.md",
+   "commit": "b953cd51"
+  },
+  {
+   "id": "P6w3HtOx554",
+   "tag": "#LJEE048",
+   "titulo": "By Grace Through Faith - Ephesians 2:8-10",
+   "fim": "2026-11-10 13:24:40",
+   "segundos": 10.8,
+   "palavras": 7016,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/048-by-grace-through-faith-ephesians-2-8-10.md",
    "commit": ""
   }
  ],
@@ -14923,13 +14935,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "txsr2LZJY3k",
-  "tag": "#LJEE047",
-  "titulo": "Through Christ Jesus - Ephesians 2:7",
+  "msg_id": "P6w3HtOx554",
+  "tag": "#LJEE048",
+  "titulo": "By Grace Through Faith - Ephesians 2:8-10",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.4,
-  "inicio": "2026-11-10 13:24:08",
+  "size_mb": 93.7,
+  "inicio": "2026-11-10 13:24:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
