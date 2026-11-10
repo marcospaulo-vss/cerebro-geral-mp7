@@ -165,3 +165,131 @@ Agora você sabe que número é esse. Amanhã, às 19h30, no *Encontro 3* do Pat
 👉 *Ative agora o lembrete do encontro de amanhã:* https://o.patrimoniobrasil.com.br/cpl2-grupo-06
 
 E reaja com 🔥 se você vai estar com a gente amanhã.
+
+
+## 10 em 10 · durante o Encontro 2 (pedido do Marcos Paulo, 10/11 17h40)
+
+Foto + legenda. Grupos atuais (VIP e GERAL) de 10 em 10 min, de 19h40 a 20h50; grupos antigos de 25 em 25 min (19h55, 20h20, 20h45), mesma arte e copy com link próprio. Trechos pelos slides (Âncora Elaine Montenegro, Parte 1 Bruno Couto, Parte 2 Rafael Maione) e pelo roteiro da noite. O 19h30 (ao vivo) e o 20h15 (ainda dá tempo) já agendados continuam. Artes `pb_cpl2_10m_HHMM.jpg` (`pecas/fonte/gera-arte-cpl2-10em10.js`).
+
+## CPL2-10M-1940 · 19h40 · Elaine Montenegro · Hoje, o tamanho da solução
+
+- Arte: pb_cpl2_10m_1940.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-1940
+
+🔴 *Estamos ao vivo* no Encontro 2 do Patrimônio Brasil.
+
+Ontem você viu o tamanho do problema. Hoje, o tamanho da solução: como evitar o inventário e continuar no controle de tudo o que você construiu.
+
+E fique até o fim: tem um presente só para quem estiver ao vivo. 🎁
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-10m-1940
+
+## CPL2-10M-1950 · 19h50 · Bruno Couto · Um imóvel, R$ 220 mil de inventário
+
+- Arte: pb_cpl2_10m_1950.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-1950
+
+🔴 Agora, ao vivo, o Bruno Couto está mostrando um caso real: um apartamento de R$ 1,5 milhão e *R$ 220 mil só de inventário*.
+
+Número por número, do jeito que acontece com tantas famílias.
+
+👉 *Assista agora:* https://o.patrimoniobrasil.com.br/cpl2-10m-1950
+
+## CPL2-10M-2000 · 20h00 · Bruno Couto · 44% do patrimônio perdido
+
+- Arte: pb_cpl2_10m_2000.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-2000
+
+🔴 *44% do patrimônio perdido.*
+
+Que número é esse? Está sendo revelado agora, ao vivo, no Encontro 2 do Patrimônio Brasil.
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-10m-2000
+
+## CPL2-10M-2010 · 20h10 · Rafael Maione · O cofre da família
+
+- Arte: pb_cpl2_10m_2010.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-2010
+
+🔴 Agora o Rafael Maione está mostrando como a família evita o inventário: *o cofre da família*.
+
+Os filhos entram, mas não decidem nada enquanto você estiver aqui.
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-10m-2010
+
+## CPL2-10M-2020 · 20h20 · Rafael Maione · E eu perco o controle? Não.
+
+- Arte: pb_cpl2_10m_2020.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-2020
+
+🔴 *"E eu perco o controle?"* Não.
+
+Você continua comprando, vendendo, administrando e alugando. A palavra final continua sendo sua. É isso que está sendo mostrado agora, ao vivo.
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-10m-2020
+
+## CPL2-10M-2030 · 20h30 · Elaine Montenegro · Suas dúvidas, ao vivo
+
+- Arte: pb_cpl2_10m_2030.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-2030
+
+🔴 Agora é a hora das *suas dúvidas*: as perguntas do chat estão sendo respondidas ao vivo.
+
+Se você tem uma, este é o momento.
+
+👉 *Entre e escreva no chat:* https://o.patrimoniobrasil.com.br/cpl2-10m-2030
+
+## CPL2-10M-2040 · 20h40 · Elaine Montenegro · O presente: a calculadora
+
+- Arte: pb_cpl2_10m_2040.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-2040
+
+🎁 *Começou o presente da noite:* a calculadora do inventário, que mostra no centavo quanto a sua família perderia.
+
+Ela está sendo liberada agora, só para quem está ao vivo. 🧮
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-10m-2040
+
+## CPL2-10M-2050 · 20h50 · Elaine Montenegro · Perdeu algo? Volte ao início
+
+- Arte: pb_cpl2_10m_2050.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-10m-2050
+
+🔴 O Encontro 2 está terminando.
+
+Perdeu alguma parte? Volte ao início pelo mesmo link: a calculadora do inventário está lá também. E amanhã, quarta, às 19h30, é o Encontro 3.
+
+👉 *Assista:* https://o.patrimoniobrasil.com.br/cpl2-10m-2050
+
+## CPL2-GA-10M-1955 · 19h55 · grupos antigos · 44% do patrimônio perdido
+
+- Arte: pb_cpl2_10m_2000.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-ga-10m-1955
+
+🔴 *44% do patrimônio perdido.*
+
+Que número é esse? Está sendo revelado agora, ao vivo, no Encontro 2 do Patrimônio Brasil.
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-ga-10m-1955
+
+## CPL2-GA-10M-2020 · 20h20 · grupos antigos · E eu perco o controle? Não.
+
+- Arte: pb_cpl2_10m_2020.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-ga-10m-2020
+
+🔴 *"E eu perco o controle?"* Não.
+
+Você continua comprando, vendendo, administrando e alugando. A palavra final continua sendo sua. É isso que está sendo mostrado agora, ao vivo.
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-ga-10m-2020
+
+## CPL2-GA-10M-2045 · 20h45 · grupos antigos · O presente: a calculadora
+
+- Arte: pb_cpl2_10m_2040.jpg
+- Link: https://o.patrimoniobrasil.com.br/cpl2-ga-10m-2045
+
+🎁 *Começou o presente da noite:* a calculadora do inventário, que mostra no centavo quanto a sua família perderia.
+
+Ela está sendo liberada agora, só para quem está ao vivo. 🧮
+
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-ga-10m-2045
