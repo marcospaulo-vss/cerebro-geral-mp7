@@ -1299,7 +1299,8 @@
   "hqnUEXjwKTc",
   "07sU1BmNzkY",
   "goLwR87HADo",
-  "AirdCxH9XHA"
+  "AirdCxH9XHA",
+  "tM4cPlx9f3w"
  ],
  "historico": [
   {
@@ -15567,6 +15568,17 @@
    "palavras": 6863,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/129-not-stealing-but-labouring-a-sermon-on-ephesians-4-28.md",
+   "commit": "e2e726d4"
+  },
+  {
+   "id": "tM4cPlx9f3w",
+   "tag": "#LJEE130",
+   "titulo": "Communicating with Others - A Sermon on Ephesians 4:29",
+   "fim": "2026-11-10 13:52:59",
+   "segundos": 10.2,
+   "palavras": 5869,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/130-communicating-with-others-a-sermon-on-ephesians-4-29.md",
    "commit": ""
   }
  ],
@@ -15896,13 +15908,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "AirdCxH9XHA",
-  "tag": "#LJEE129",
-  "titulo": "Not Stealing, but Labouring - A Sermon on Ephesians 4:28",
+  "msg_id": "tM4cPlx9f3w",
+  "tag": "#LJEE130",
+  "titulo": "Communicating with Others - A Sermon on Ephesians 4:29",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.2,
-  "inicio": "2026-11-10 13:52:28",
+  "size_mb": 86.9,
+  "inicio": "2026-11-10 13:52:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

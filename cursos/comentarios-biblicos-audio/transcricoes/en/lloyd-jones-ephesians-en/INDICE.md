@@ -138,7 +138,7 @@ atualizado: 2026-11-10
 | 127 | [Putting Away Lying - A Sermon on Ephesians 4:25](127-putting-away-lying-a-sermon-on-ephesians-4-25.md) | 45:57 | 6.369 | Legenda automática do YouTube (en-orig) |
 | 128 | [Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27](128-sinful-and-righteous-anger-a-sermon-on-ephesians-4-20-27.md) | 46:25 | 6.952 | Legenda automática do YouTube (en-orig) |
 | 129 | [Not Stealing. but Labouring - A Sermon on Ephesians 4:28](129-not-stealing-but-labouring-a-sermon-on-ephesians-4-28.md) | 48:11 | 6.863 | Legenda automática do YouTube (en-orig) |
-| 130 | Communicating with Others - A Sermon on Ephesians 4:29 | 47:29 | na fila | |
+| 130 | [Communicating with Others - A Sermon on Ephesians 4:29](130-communicating-with-others-a-sermon-on-ephesians-4-29.md) | 47:29 | 5.869 | Legenda automática do YouTube (en-orig) |
 | 131 | Grieve Not the Holy Spirit - A Sermon on Ephesians 4:30 | 47:47 | na fila | |
 | 132 | Imitators of God - A Sermon on Ephesians 5:1-2 | 45:21 | na fila | |
 | 133 | The Atoning Work of Christ - A Sermon on Ephesians 5:2 | 49:03 | na fila | |
