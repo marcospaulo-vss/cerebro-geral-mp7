@@ -1221,7 +1221,8 @@
   "txsr2LZJY3k",
   "P6w3HtOx554",
   "A2vAxKlBhro",
-  "d7h8vWPmOB4"
+  "d7h8vWPmOB4",
+  "RMcaXEiK8O8"
  ],
  "historico": [
   {
@@ -14631,6 +14632,17 @@
    "palavras": 6559,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/050-jew-and-gentile-ephesians-2-11.md",
+   "commit": "d7880cbd"
+  },
+  {
+   "id": "RMcaXEiK8O8",
+   "tag": "#LJEE051",
+   "titulo": "Without Christ - Ephesians 2:12",
+   "fim": "2026-11-10 13:25:39",
+   "segundos": 8.5,
+   "palavras": 6492,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/051-without-christ-ephesians-2-12.md",
    "commit": ""
   }
  ],
@@ -14959,13 +14971,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "d7h8vWPmOB4",
-  "tag": "#LJEE050",
-  "titulo": "Jew and Gentile - Ephesians 2:11",
+  "msg_id": "RMcaXEiK8O8",
+  "tag": "#LJEE051",
+  "titulo": "Without Christ - Ephesians 2:12",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.2,
-  "inicio": "2026-11-10 13:25:11",
+  "size_mb": 83.0,
+  "inicio": "2026-11-10 13:25:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
