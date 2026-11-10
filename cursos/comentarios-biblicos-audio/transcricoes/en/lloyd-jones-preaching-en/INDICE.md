@@ -24,6 +24,6 @@ atualizado: 2026-11-10
 | 13 | [What to Avoid – A Lecture on Preaching Pitfalls](013-what-to-avoid-a-lecture-on-preaching-pitfalls.md) | 57:19 | 9.164 | Legenda automática do YouTube (en-orig) |
 | 14 | [Decisions – A Lecture on Church Music and Altar Calls](014-decisions-a-lecture-on-church-music-and-altar-calls.md) | 52:43 | 8.008 | Legenda automática do YouTube (en-orig) |
 | 15 | [Pitfalls and Romance – A Lecture on the Romance of Preaching](015-pitfalls-and-romance-a-lecture-on-the-romance-of-preaching.md) | 54:03 | 8.845 | Legenda automática do YouTube (en-orig) |
-| 16 | The Spirit and The Power – A Lecture on Preaching in the Power of the Holy Spirit | 57:15 | na fila | |
+| 16 | [The Spirit and The Power – A Lecture on Preaching in the Power of the Holy Spirit](016-the-spirit-and-the-power-a-lecture-on-preaching-in-the-power-of-the-ho.md) | 57:15 | 9.072 | Legenda automática do YouTube (en-orig) |
 | 17 | Questions & Answers (1) - with Students at Westminster Theological Seminary | 54:09 | na fila | |
 | 18 | Questions & Answers (2) - with Students at Westminster Theological Seminary | 1:00:33 | na fila | |

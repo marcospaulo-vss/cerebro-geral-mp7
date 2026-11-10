@@ -1416,7 +1416,8 @@
   "S8-iYVxq6YY",
   "X1830yBTOAI",
   "uCfPoDjifjM",
-  "DR57OSltb_k"
+  "DR57OSltb_k",
+  "6sbDMpnoDUc"
  ],
  "historico": [
   {
@@ -16971,6 +16972,17 @@
    "palavras": 8845,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/015-pitfalls-and-romance-a-lecture-on-the-romance-of-preaching.md",
+   "commit": "71b60eae"
+  },
+  {
+   "id": "6sbDMpnoDUc",
+   "tag": "#LJPE016",
+   "titulo": "The Spirit and The Power – A Lecture on Preaching in the Power of the Holy Spirit",
+   "fim": "2026-11-10 14:38:06",
+   "segundos": 8.6,
+   "palavras": 9072,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/016-the-spirit-and-the-power-a-lecture-on-preaching-in-the-power-of-the-ho.md",
    "commit": ""
   }
  ],
@@ -17300,13 +17312,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "DR57OSltb_k",
-  "tag": "#LJPE015",
-  "titulo": "Pitfalls and Romance – A Lecture on the Romance of Preaching",
+  "msg_id": "6sbDMpnoDUc",
+  "tag": "#LJPE016",
+  "titulo": "The Spirit and The Power – A Lecture on Preaching in the Power of the Holy Spirit",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.0,
-  "inicio": "2026-11-10 14:37:37",
+  "size_mb": 104.8,
+  "inicio": "2026-11-10 14:37:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
