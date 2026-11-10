@@ -1406,7 +1406,8 @@
   "dV7wbLU9g2I",
   "O7dSKy4t6bQ",
   "WLxTg5krzH0",
-  "mbocEmj7j8Y"
+  "mbocEmj7j8Y",
+  "31Ea3ZFKGNY"
  ],
  "historico": [
   {
@@ -16851,6 +16852,17 @@
    "palavras": 7658,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/005-preaching-a-lecture-on-preaching.md",
+   "commit": "d0ef2b76"
+  },
+  {
+   "id": "31Ea3ZFKGNY",
+   "tag": "#LJPE006",
+   "titulo": "Preacher – A Sermon on the Call to Ministry",
+   "fim": "2026-11-10 14:34:47",
+   "segundos": 10.1,
+   "palavras": 8712,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/006-preacher-a-sermon-on-the-call-to-ministry.md",
    "commit": ""
   }
  ],
@@ -17180,13 +17192,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mbocEmj7j8Y",
-  "tag": "#LJPE005",
-  "titulo": "Preaching - A Lecture on Preaching",
+  "msg_id": "31Ea3ZFKGNY",
+  "tag": "#LJPE006",
+  "titulo": "Preacher – A Sermon on the Call to Ministry",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.9,
-  "inicio": "2026-11-10 14:34:15",
+  "size_mb": 105.7,
+  "inicio": "2026-11-10 14:34:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
