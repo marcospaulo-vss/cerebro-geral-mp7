@@ -174,7 +174,7 @@ atualizado: 2026-11-10
 | 163 | [Our Master in Heaven - A Sermon on Ephesians 6:5-9](163-our-master-in-heaven-a-sermon-on-ephesians-6-5-9.md) | 48:21 | 7.275 | Legenda automática do YouTube (en-orig) |
 | 164 | [Introduction - A Sermon on Ephesians 6:10](164-introduction-a-sermon-on-ephesians-6-10.md) | 47:01 | 7.312 | Legenda automática do YouTube (en-orig) |
 | 165 | [The Only Way - A Sermon on Ephesians 6:10-11](165-the-only-way-a-sermon-on-ephesians-6-10-11.md) | 48:21 | 7.245 | Legenda automática do YouTube (en-orig) |
-| 166 | The Enemy - A Sermon on Ephesians 6:11-12 | 46:53 | na fila | |
+| 166 | [The Enemy - A Sermon on Ephesians 6:11-12](166-the-enemy-a-sermon-on-ephesians-6-11-12.md) | 46:53 | 7.044 | Legenda automática do YouTube (en-orig) |
 | 167 | The Enemy Described - A Sermon on Ephesians 6:10-13 | 43:39 | na fila | |
 | 168 | The Origin of Evil - A Sermon on Ephesians 6:10-13 | 47:51 | na fila | |
 | 169 | The Wiles of the Devil - A Sermon on Ephesians 6:10-13 | 47:43 | na fila | |

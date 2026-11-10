@@ -1335,7 +1335,8 @@
   "UGZCSBYTYd8",
   "NJxAXyd8tHc",
   "nE7h3tSmg_E",
-  "3fVQFc8dWsM"
+  "3fVQFc8dWsM",
+  "1DCWuc28cow"
  ],
  "historico": [
   {
@@ -15999,6 +16000,17 @@
    "palavras": 7245,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/165-the-only-way-a-sermon-on-ephesians-6-10-11.md",
+   "commit": "f64c07ee"
+  },
+  {
+   "id": "1DCWuc28cow",
+   "tag": "#LJEE166",
+   "titulo": "The Enemy - A Sermon on Ephesians 6:11-12",
+   "fim": "2026-11-10 14:05:29",
+   "segundos": 9.8,
+   "palavras": 7044,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/166-the-enemy-a-sermon-on-ephesians-6-11-12.md",
    "commit": ""
   }
  ],
@@ -16328,13 +16340,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3fVQFc8dWsM",
-  "tag": "#LJEE165",
-  "titulo": "The Only Way - A Sermon on Ephesians 6:10-11",
+  "msg_id": "1DCWuc28cow",
+  "tag": "#LJEE166",
+  "titulo": "The Enemy - A Sermon on Ephesians 6:11-12",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.5,
-  "inicio": "2026-11-10 14:04:57",
+  "size_mb": 85.8,
+  "inicio": "2026-11-10 14:05:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
