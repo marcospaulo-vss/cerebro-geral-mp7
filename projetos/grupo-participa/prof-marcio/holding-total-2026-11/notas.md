@@ -26,6 +26,7 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 
 - 10/11, 11h10: grupo criado pelo 9725, depois que o 2536 foi banido. Ver [[mensageria/sendflow-contas-e-admins]].
 - 10/11, 12h40: nome "Holding Total 21/11", foto do Marcio com 21/11 e descrição. O link da campanha foi enviado ao Jonathan pelo Slack.
+- 10/11, 16h05: foto do grupo trocada para "20 A 22/11" pelo 1410. O 9725 tinha saído das contas associadas desta campanha, fora daqui.
 - 10/11, 15h20: onboarding por API montado (lista, template, link, fluxos, roteador e automação). Teste do clique em Entrar no grupo simulado para o 1203: a Infobip aceitou a mensagem livre.
 
 ## Pendências
@@ -33,5 +34,5 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 - Aprovação do template ht33_on_u1. Depois dela, teste completo no 1203 e ativação da automação 650.
 - Hotmart → lista 709: falta a integração dos compradores (Victor Hugo).
 - Confirmar o horário dos três dias e a plataforma (Zoom ou Óbvio). A mensagem 2 ainda não traz horário.
-- O nome e a foto do grupo dizem 21/11, mas o evento vai de 20 a 22/11. Confirmar com o Marcos.
+- A foto já foi corrigida para 20 a 22/11. O nome do grupo ainda é "Holding Total 21/11".
 - Admins do grupo que faltam: 0541, 5975 e 6209.
