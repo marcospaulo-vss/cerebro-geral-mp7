@@ -58,3 +58,5 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 09/11 15h: 12 docs da CPL 1 (API 03 a 05 e GRUPO 00 a 06) movidos para APAGAR, substituídos pelos docs com "encontro".
 - 10/11 11h: 15 docs antigos do CPL 2 (de 05/11) movidos para APAGAR no Drive, substituídos pelos docs novos do movimento de engajamento + presente: CPL2-API-01, 01G, 03, 04, 05; CPL2-EMAIL-01, 02; CPL2-GRUPO-01, 02, 03, 04, 04B, 05, 05B, 06. Ficaram onde estavam: CPL2-GRUPO-00 (nome e descrição), CPL2-API-02, CPL2-EMAIL-03 e 04, CPL2-LIG-01.
 - 10/11 13h05: 10 docs do CPL 2 da versão das 11h movidos para APAGAR (02B, 03, 04, 04B, 05, 05B, 06, API-03, API-04/05/06, EMAIL-02), substituídos pela versão com a calculadora.
+
+- 10/11 13h20 (Drive): 7 docs de grupo do CPL 2 com "seu número" (01B, 02B, 03, 04, 05, 05B, 06) e 7 cópias com HTML quebrado, substituídos pelos docs em texto puro. Nada na planilha aponta para eles.

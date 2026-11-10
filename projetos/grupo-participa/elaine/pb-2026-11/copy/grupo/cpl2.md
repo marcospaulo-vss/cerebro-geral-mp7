@@ -22,7 +22,7 @@ Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTub
 |---|---|---|---|---|
 | 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | pb_cpl2_hoje_gente |
 | 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | pb_cpl2_enquete_gente |
-| 15h | Vídeo: o número revelado hoje | comente **QUERO MEU NÚMERO** | cpl2-grupo-02b | vídeo (ou pb_cpl2_numero_gente) |
+| 15h | Vídeo: o número revelado hoje | comente **QUE NÚMERO É ESSE?** | cpl2-grupo-02b | vídeo (ou pb_cpl2_numero_gente) |
 | 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | pb_cpl2_familia_gente |
 | 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | pb_cpl2_1hora_gente |
 | 19h | A sala está aberta | escreva **CHEGUEI** no chat | cpl2-grupo-04b | pb_cpl2_sala_gente |
@@ -71,18 +71,18 @@ Antes, responda na enquete aqui embaixo 👇
 - Sei mais ou menos
 - Nunca tinha pensado nisso
 
-## CPL2-GRUPO-02B · 15h · Vídeo: o número que vai ser revelado · QUERO MEU NÚMERO
+## CPL2-GRUPO-02B · 15h · Vídeo: o número que vai ser revelado · QUE NÚMERO É ESSE?
 
 - Vídeo do time sobre a calculadora (o Marcos Paulo manda); sem vídeo, vai com a arte da calculadora
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-02b
 
 Dá o play 🎥
 
-Toda família tem um número: quanto o inventário tiraria do que você construiu. Hoje à noite, a calculadora do inventário mostra esse número no centavo, e ela só é liberada para quem estiver ao vivo. 🧮
+Existe um número que quase ninguém conta antes da hora: quanto o inventário tira do que uma família construiu. Hoje à noite a gente revela que número é esse, com a calculadora do inventário, e ela só é liberada para quem estiver ao vivo. 🧮
 
 1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl2-grupo-02b
 
-2️⃣ No chat do vídeo, comente *QUERO MEU NÚMERO*
+2️⃣ No chat do vídeo, comente *QUE NÚMERO É ESSE?*
 
 **Roteiro sugerido para o vídeo (30 a 45 s, quem grava fala para a câmera):**
 
@@ -90,7 +90,7 @@ Toda família tem um número: quanto o inventário tiraria do que você construi
 2. Problema (5 a 15 s): "Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse número no pior momento, quando não dá mais para mudar nada."
 3. A calculadora (15 a 30 s): "Hoje, às 19h30, no segundo encontro do Seminário Patrimônio Brasil, a gente libera a calculadora do inventário. Ela mostra, no centavo, quanto ficaria pelo caminho na realidade da sua família."
 4. Condição (30 a 38 s): "Mas ela só é liberada dentro do encontro, para quem estiver ao vivo."
-5. Ação (38 a 45 s): "Ative o lembrete agora e já comente no chat: QUERO MEU NÚMERO."
+5. Ação (38 a 45 s): "Ative o lembrete agora e já comente no chat: QUE NÚMERO É ESSE?"
 
 ## CPL2-GRUPO-03 · 17h · Chame quem decide junto · 🔥
 
@@ -99,7 +99,7 @@ Toda família tem um número: quanto o inventário tiraria do que você construi
 
 Faltam 2h30 para o *Encontro 2* ⏰
 
-O número que a calculadora do inventário mostra hoje não é só seu: é de quem vai ficar. ❤️
+O número que a gente revela hoje importa, principalmente, para quem vai ficar. ❤️
 
 Marido, esposa, filhos: quem decide junto com você precisa ver esse número também. E a calculadora só é liberada para quem estiver ao vivo. 🧮
 
@@ -155,7 +155,7 @@ A calculadora do inventário é liberada durante o encontro, só para quem está
 
 Ainda dá tempo ⏱️
 
-A calculadora do inventário ainda vai ser liberada, e ela só sai para quem está ao vivo. É quando essa conversa passa a ser sobre o número da sua família. 🧮
+A calculadora do inventário ainda vai ser liberada, e ela só sai para quem está ao vivo. É quando a gente revela que número é esse. 🧮
 
 👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-grupo-05b
 
@@ -166,7 +166,7 @@ A calculadora do inventário ainda vai ser liberada, e ela só sai para quem est
 
 Obrigado por ter ficado com a gente hoje 🙏
 
-Agora você sabe o tamanho do número. Amanhã, às 19h30, no *Encontro 3*, a gente mostra a ferramenta que protege o seu patrimônio de vez.
+Agora você sabe que número é esse. Amanhã, às 19h30, no *Encontro 3*, a gente mostra a ferramenta que protege o seu patrimônio de vez.
 
 👉 *Ative agora o lembrete do encontro de amanhã:* https://o.patrimoniobrasil.com.br/cpl2-grupo-06
 
