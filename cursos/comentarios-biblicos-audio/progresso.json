@@ -844,7 +844,8 @@
   "9Lbeb7Kj5JY",
   "ztviaGCqd5A",
   "5jEtzrMR_ac",
-  "sz2OEiIVXTU"
+  "sz2OEiIVXTU",
+  "jnDXyuNvfWs"
  ],
  "historico": [
   {
@@ -10107,6 +10108,17 @@
    "palavras": 7497,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/033-the-longsuffering-of-god-a-sermon-on-romans-2-2-3.md",
+   "commit": "5e0d2248"
+  },
+  {
+   "id": "jnDXyuNvfWs",
+   "tag": "#LJRE034",
+   "titulo": "Repentance and God's Goodness - A Sermon on Romans 2:2-4",
+   "fim": "2026-11-10 10:46:44",
+   "segundos": 8.7,
+   "palavras": 6927,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/034-repentance-and-god-s-goodness-a-sermon-on-romans-2-2-4.md",
    "commit": ""
   }
  ],
@@ -10429,13 +10441,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "sz2OEiIVXTU",
-  "tag": "#LJRE033",
-  "titulo": "The Longsuffering of God - A Sermon on Romans 2:2-3",
+  "msg_id": "jnDXyuNvfWs",
+  "tag": "#LJRE034",
+  "titulo": "Repentance and God's Goodness - A Sermon on Romans 2:2-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.6,
-  "inicio": "2026-11-10 10:46:11",
+  "size_mb": 85.2,
+  "inicio": "2026-11-10 10:46:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
