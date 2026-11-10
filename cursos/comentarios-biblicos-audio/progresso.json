@@ -1210,7 +1210,8 @@
   "8_yNFDphBBQ",
   "tJksY8GMcCA",
   "KMnBZmquUpk",
-  "ZgWPFR8s8Nc"
+  "ZgWPFR8s8Nc",
+  "RyTJbDCUlIQ"
  ],
  "historico": [
   {
@@ -14499,6 +14500,17 @@
    "palavras": 6296,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/038-original-sin-ephesians-2-1-3.md",
+   "commit": "c2e83a2f"
+  },
+  {
+   "id": "RyTJbDCUlIQ",
+   "tag": "#LJEE039",
+   "titulo": "Life Without God - Ephesians 2:1-3",
+   "fim": "2026-11-10 13:21:31",
+   "segundos": 7.6,
+   "palavras": 6998,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/039-life-without-god-ephesians-2-1-3.md",
    "commit": ""
   }
  ],
@@ -14826,13 +14838,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZgWPFR8s8Nc",
-  "tag": "#LJEE038",
-  "titulo": "Original Sin - Ephesians 2:1-3",
+  "msg_id": "RyTJbDCUlIQ",
+  "tag": "#LJEE039",
+  "titulo": "Life Without God - Ephesians 2:1-3",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.8,
-  "inicio": "2026-11-10 13:21:05",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 13:21:24",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

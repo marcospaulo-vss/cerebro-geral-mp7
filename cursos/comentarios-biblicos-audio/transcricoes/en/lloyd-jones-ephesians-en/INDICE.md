@@ -47,7 +47,7 @@ atualizado: 2026-11-10
 | 36 | [Dead in Trespasses and Sins - Ephesians 2:1](036-dead-in-trespasses-and-sins-ephesians-2-1.md) | 42:41 | 6.465 | Legenda automática do YouTube (en-orig) |
 | 37 | [Man in Sin - Ephesians 2:1-3](037-man-in-sin-ephesians-2-1-3.md) | 47:53 | 6.910 | Legenda automática do YouTube (en-orig) |
 | 38 | [Original Sin - Ephesians 2:1-3](038-original-sin-ephesians-2-1-3.md) | 45:45 | 6.296 | Legenda automática do YouTube (en-orig) |
-| 39 | Life Without God - Ephesians 2:1-3 | 49:11 | na fila | |
+| 39 | [Life Without God - Ephesians 2:1-3](039-life-without-god-ephesians-2-1-3.md) | 49:11 | 6.998 | Legenda automática do YouTube (en-orig) |
 | 40 | The Wrath of God (2) - Ephesians 2:1-3 | 43:35 | na fila | |
 | 41 | 'But God ...' (2) - Ephesians 2:4 | 43:37 | na fila | |
 | 42 | 'But God': The Christian Message to the World - Ephesians 2:4 | 49:25 | na fila | |
