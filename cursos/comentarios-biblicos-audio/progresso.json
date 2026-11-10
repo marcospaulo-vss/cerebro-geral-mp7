@@ -805,7 +805,8 @@
   "iJa5rAjIEtQ",
   "en32jfa-BiI",
   "a1FG51c2ddM",
-  "ko1CMNu8SpI"
+  "ko1CMNu8SpI",
+  "_UMt8hf3RJw"
  ],
  "historico": [
   {
@@ -9639,6 +9640,17 @@
    "palavras": 743,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/022-biblia-em-audio-thompson-mateus-capitulo-22.md",
+   "commit": "3d712ee5"
+  },
+  {
+   "id": "_UMt8hf3RJw",
+   "tag": "#BTMT023",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 23",
+   "fim": "2026-11-10 10:33:05",
+   "segundos": 8.3,
+   "palavras": 790,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/023-biblia-em-audio-thompson-mateus-capitulo-23.md",
    "commit": ""
   }
  ],
@@ -9961,13 +9973,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ko1CMNu8SpI",
-  "tag": "#BTMT022",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 22",
+  "msg_id": "_UMt8hf3RJw",
+  "tag": "#BTMT023",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 23",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
   "size_mb": 13.0,
-  "inicio": "2026-11-10 10:32:36",
+  "inicio": "2026-11-10 10:32:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
