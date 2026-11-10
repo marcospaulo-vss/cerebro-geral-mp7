@@ -1407,7 +1407,8 @@
   "O7dSKy4t6bQ",
   "WLxTg5krzH0",
   "mbocEmj7j8Y",
-  "31Ea3ZFKGNY"
+  "31Ea3ZFKGNY",
+  "k5wUYzWgYEk"
  ],
  "historico": [
   {
@@ -16863,6 +16864,17 @@
    "palavras": 8712,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/006-preacher-a-sermon-on-the-call-to-ministry.md",
+   "commit": "135e6d95"
+  },
+  {
+   "id": "k5wUYzWgYEk",
+   "tag": "#LJPE007",
+   "titulo": "The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation",
+   "fim": "2026-11-10 14:35:09",
+   "segundos": 10.6,
+   "palavras": 8465,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/007-the-congregation-a-lecture-on-a-balanced-approach-to-preaching-to-a-mo.md",
    "commit": ""
   }
  ],
@@ -17192,13 +17204,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "31Ea3ZFKGNY",
-  "tag": "#LJPE006",
-  "titulo": "Preacher – A Sermon on the Call to Ministry",
+  "msg_id": "k5wUYzWgYEk",
+  "tag": "#LJPE007",
+  "titulo": "The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 105.7,
-  "inicio": "2026-11-10 14:34:37",
+  "size_mb": 99.4,
+  "inicio": "2026-11-10 14:34:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
