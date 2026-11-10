@@ -909,7 +909,8 @@
   "ASSlFowm1Ls",
   "Er42cmCzHGk",
   "06Pn0vFeGhk",
-  "UawmjkoM6-4"
+  "UawmjkoM6-4",
+  "HT8X1Mo1d0w"
  ],
  "historico": [
   {
@@ -10887,6 +10888,17 @@
    "palavras": 7346,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/099-servants-of-sin-a-sermon-on-romans-6-20-21.md",
+   "commit": "43f571fd"
+  },
+  {
+   "id": "HT8X1Mo1d0w",
+   "tag": "#LJRE100",
+   "titulo": "Changed from Glory into Glory - A Sermon on Romans 6:22",
+   "fim": "2026-11-10 11:19:13",
+   "segundos": 9.4,
+   "palavras": 7447,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/100-changed-from-glory-into-glory-a-sermon-on-romans-6-22.md",
    "commit": ""
   }
  ],
@@ -11210,13 +11222,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "UawmjkoM6-4",
-  "tag": "#LJRE099",
-  "titulo": "Servants of Sin - A Sermon on Romans 6:20-21",
+  "msg_id": "HT8X1Mo1d0w",
+  "tag": "#LJRE100",
+  "titulo": "Changed from Glory into Glory - A Sermon on Romans 6:22",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.6,
-  "inicio": "2026-11-10 11:18:43",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 11:19:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

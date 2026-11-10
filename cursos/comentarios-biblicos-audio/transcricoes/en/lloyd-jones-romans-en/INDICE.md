@@ -108,7 +108,7 @@ atualizado: 2026-11-10
 | 97 | [Servants of Righteousness - A Sermon on Romans 6:18](097-servants-of-righteousness-a-sermon-on-romans-6-18.md) | 1:07:21 | 9.891 | Legenda automática do YouTube (en-orig) |
 | 98 | [The Infirmity of the Flesh - A Sermon on Romans 6:19](098-the-infirmity-of-the-flesh-a-sermon-on-romans-6-19.md) | 54:27 | 7.588 | Legenda automática do YouTube (en-orig) |
 | 99 | [Servants of Sin - A Sermon on Romans 6:20-21](099-servants-of-sin-a-sermon-on-romans-6-20-21.md) | 51:41 | 7.346 | Legenda automática do YouTube (en-orig) |
-| 100 | Changed from Glory into Glory - A Sermon on Romans 6:22 | 49:11 | na fila | |
+| 100 | [Changed from Glory into Glory - A Sermon on Romans 6:22](100-changed-from-glory-into-glory-a-sermon-on-romans-6-22.md) | 49:11 | 7.447 | Legenda automática do YouTube (en-orig) |
 | 101 | The Gift of God - A Sermon on Romans 6:23 | 53:23 | na fila | |
 | 102 | Biblical Accountancy – A Sermon on Romans 6:21 | 54:35 | na fila | |
 | 103 | The Christian and God's Law - A Sermon on Romans 7:1 | 43:15 | na fila | |
