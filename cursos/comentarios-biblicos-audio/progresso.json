@@ -896,7 +896,8 @@
   "rk90OJw3roE",
   "pkE9ZlTY3mY",
   "THdGlJYWppo",
-  "_ukvKrsUBHg"
+  "_ukvKrsUBHg",
+  "LVWu2Iyzv_8"
  ],
  "historico": [
   {
@@ -10731,6 +10732,17 @@
    "palavras": 6065,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/085-an-introduction-a-sermon-on-romans-6-1-2.md",
+   "commit": "a4c4c85f"
+  },
+  {
+   "id": "LVWu2Iyzv_8",
+   "tag": "#LJRE086",
+   "titulo": "Transferred to The Reign of Grace - A Sermon on Romans 6:1-2",
+   "fim": "2026-11-10 11:14:28",
+   "segundos": 8.7,
+   "palavras": 8376,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/086-transferred-to-the-reign-of-grace-a-sermon-on-romans-6-1-2.md",
    "commit": ""
   }
  ],
@@ -11053,13 +11065,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_ukvKrsUBHg",
-  "tag": "#LJRE085",
-  "titulo": "An Introduction - A Sermon on Romans 6:1-2",
+  "msg_id": "LVWu2Iyzv_8",
+  "tag": "#LJRE086",
+  "titulo": "Transferred to The Reign of Grace - A Sermon on Romans 6:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.1,
-  "inicio": "2026-11-10 11:13:59",
+  "size_mb": 104.7,
+  "inicio": "2026-11-10 11:14:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
