@@ -226,7 +226,7 @@ atualizado: 2026-11-10
 | 215 | [God's Glory Revealed (1) - A Sermon on Romans 9:19-24](215-god-s-glory-revealed-1-a-sermon-on-romans-9-19-24.md) | 45:39 | 6.300 | Legenda automática do YouTube (en-orig) |
 | 216 | [God's Glory Revealed (2) - A Sermon on Romans 9:19-24](216-god-s-glory-revealed-2-a-sermon-on-romans-9-19-24.md) | 52:45 | 7.573 | Legenda automática do YouTube (en-orig) |
 | 217 | [Jew and Gentile - A Sermon on Romans 9:25-26](217-jew-and-gentile-a-sermon-on-romans-9-25-26.md) | 48:53 | 6.982 | Legenda automática do YouTube (en-orig) |
-| 218 | Rejection of the Jews - A Sermon on Romans 9:25-29 | 51:13 | na fila | |
+| 218 | [Rejection of the Jews - A Sermon on Romans 9:25-29](218-rejection-of-the-jews-a-sermon-on-romans-9-25-29.md) | 51:13 | 7.047 | Legenda automática do YouTube (en-orig) |
 | 219 | Faith, not Works - A Sermon on Romans 9:30-33 | 49:11 | na fila | |
 | 220 | Choice, not Belief - A Sermon on Romans 9:30-33 | 46:27 | na fila | |
 | 221 | A Rock of Offence - A Sermon on Romans 9:30-33 | 55:21 | na fila | |

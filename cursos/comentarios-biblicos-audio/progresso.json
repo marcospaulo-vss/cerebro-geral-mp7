@@ -1027,7 +1027,8 @@
   "ugt4lUCuzLw",
   "RB7tflgC_1s",
   "msbxoYq57b0",
-  "jx3txPyL0JY"
+  "jx3txPyL0JY",
+  "31Iwh2uP1bk"
  ],
  "historico": [
   {
@@ -12303,6 +12304,17 @@
    "palavras": 6982,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/217-jew-and-gentile-a-sermon-on-romans-9-25-26.md",
+   "commit": "1dbf2431"
+  },
+  {
+   "id": "31Iwh2uP1bk",
+   "tag": "#LJRE218",
+   "titulo": "Rejection of the Jews - A Sermon on Romans 9:25-29",
+   "fim": "2026-11-10 12:05:55",
+   "segundos": 8.6,
+   "palavras": 7047,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/218-rejection-of-the-jews-a-sermon-on-romans-9-25-29.md",
    "commit": ""
   }
  ],
@@ -12626,13 +12638,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jx3txPyL0JY",
-  "tag": "#LJRE217",
-  "titulo": "Jew and Gentile - A Sermon on Romans 9:25-26",
+  "msg_id": "31Iwh2uP1bk",
+  "tag": "#LJRE218",
+  "titulo": "Rejection of the Jews - A Sermon on Romans 9:25-29",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.5,
-  "inicio": "2026-11-10 12:05:26",
+  "size_mb": 93.8,
+  "inicio": "2026-11-10 12:05:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
