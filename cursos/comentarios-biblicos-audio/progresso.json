@@ -987,7 +987,8 @@
   "PmiNj6gHdJQ",
   "q4cUPBpiW9Y",
   "HUnMs3UjRok",
-  "nLR_61CujPs"
+  "nLR_61CujPs",
+  "N12Bt31DMG4"
  ],
  "historico": [
   {
@@ -11823,6 +11824,17 @@
    "palavras": 7424,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/177-justified-and-glorified-a-sermon-on-romans-8-28-30.md",
+   "commit": "42412c7d"
+  },
+  {
+   "id": "N12Bt31DMG4",
+   "tag": "#LJRE178",
+   "titulo": "Calling: the Middle Link - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:51:39",
+   "segundos": 8.3,
+   "palavras": 7418,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/178-calling-the-middle-link-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12146,13 +12158,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nLR_61CujPs",
-  "tag": "#LJRE177",
-  "titulo": "Justified and Glorified - A Sermon on Romans 8:28-30",
+  "msg_id": "N12Bt31DMG4",
+  "tag": "#LJRE178",
+  "titulo": "Calling: the Middle Link - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.7,
-  "inicio": "2026-11-10 11:51:08",
+  "size_mb": 93.2,
+  "inicio": "2026-11-10 11:51:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
