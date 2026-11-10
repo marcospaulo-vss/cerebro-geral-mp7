@@ -905,7 +905,8 @@
   "auSe03DTL54",
   "R0Oh0u3v4KM",
   "B-egG1xV7p0",
-  "FEEO3QUyPWw"
+  "FEEO3QUyPWw",
+  "ASSlFowm1Ls"
  ],
  "historico": [
   {
@@ -10839,6 +10840,17 @@
    "palavras": 6471,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/094-free-in-christ-jesus-a-sermon-on-romans-6-11.md",
+   "commit": "8fb5a310"
+  },
+  {
+   "id": "ASSlFowm1Ls",
+   "tag": "#LJRE096",
+   "titulo": "Let Not Sin Reign - A Sermon on Romans 6:12-14",
+   "fim": "2026-11-10 11:17:49",
+   "segundos": 8.6,
+   "palavras": 7424,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/096-let-not-sin-reign-a-sermon-on-romans-6-12-14.md",
    "commit": ""
   }
  ],
@@ -11155,19 +11167,20 @@
   "ZIVSjqubzcc": true,
   "hHc_J7xe0RM": true,
   "-dtrPMa3A4I": true,
-  "d8sTd9FS1A8": true
+  "d8sTd9FS1A8": true,
+  "YGI_-ZTGnBs": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FEEO3QUyPWw",
-  "tag": "#LJRE094",
-  "titulo": "Free in Christ Jesus - A Sermon on Romans 6:11",
+  "msg_id": "ASSlFowm1Ls",
+  "tag": "#LJRE096",
+  "titulo": "Let Not Sin Reign - A Sermon on Romans 6:12-14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.0,
-  "inicio": "2026-11-10 11:17:05",
+  "size_mb": 94.5,
+  "inicio": "2026-11-10 11:17:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

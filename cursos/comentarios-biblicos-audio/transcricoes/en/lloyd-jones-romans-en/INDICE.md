@@ -104,7 +104,7 @@ atualizado: 2026-11-10
 | 93 | [No More in Realm of Sin and Death - A Sermon on Romans 6:10-11](093-no-more-in-realm-of-sin-and-death-a-sermon-on-romans-6-10-11.md) | 53:53 | 7.524 | Legenda automática do YouTube (en-orig) |
 | 94 | [Free in Christ Jesus - A Sermon on Romans 6:11](094-free-in-christ-jesus-a-sermon-on-romans-6-11.md) | 44:47 | 6.471 | Legenda automática do YouTube (en-orig) |
 | 95 | Dead to Sin; Alive to God - A Sermon on Romans 6:11 | 56:59 | na fila | |
-| 96 | Let Not Sin Reign - A Sermon on Romans 6:12-14 | 51:35 | na fila | |
+| 96 | [Let Not Sin Reign - A Sermon on Romans 6:12-14](096-let-not-sin-reign-a-sermon-on-romans-6-12-14.md) | 51:35 | 7.424 | Legenda automática do YouTube (en-orig) |
 | 97 | Servants of Righteousness - A Sermon on Romans 6:18 | 1:07:21 | na fila | |
 | 98 | The Infirmity of the Flesh - A Sermon on Romans 6:19 | 54:27 | na fila | |
 | 99 | Servants of Sin - A Sermon on Romans 6:20-21 | 51:41 | na fila | |
