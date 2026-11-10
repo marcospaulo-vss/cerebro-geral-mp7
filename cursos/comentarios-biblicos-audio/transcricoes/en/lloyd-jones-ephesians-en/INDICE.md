@@ -84,7 +84,7 @@ atualizado: 2026-11-10
 | 73 | [Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1](073-suffering-as-christ-s-prisoner-a-sermon-on-ephesians-3-1.md) | 46:49 | 7.166 | Legenda automática do YouTube (en-orig) |
 | 74 | [The Mystery of Christ - A Sermon on Ephesians 3:2-7](074-the-mystery-of-christ-a-sermon-on-ephesians-3-2-7.md) | 45:13 | 6.635 | Legenda automática do YouTube (en-orig) |
 | 75 | [Two Mysteries – Jew. Gentile - A Sermon on Ephesians 3:2-7](075-two-mysteries-jew-gentile-a-sermon-on-ephesians-3-2-7.md) | 48:37 | 7.107 | Legenda automática do YouTube (en-orig) |
-| 76 | The Minister - Task and Calling - A Sermon on Ephesians 3:7-8 | 48:43 | na fila | |
+| 76 | [The Minister - Task and Calling - A Sermon on Ephesians 3:7-8](076-the-minister-task-and-calling-a-sermon-on-ephesians-3-7-8.md) | 48:43 | 7.539 | Legenda automática do YouTube (en-orig) |
 | 77 | Hope for the World - A Sermon on Ephesians 3:9-11 | 47:07 | na fila | |
 | 78 | The Wisdom of God - A Sermon on Ephesians 3:10 | 48:17 | na fila | |
 | 79 | Prayer: Boldness and Access - A Sermon on Ephesians 3:12 | 44:31 | na fila | |
