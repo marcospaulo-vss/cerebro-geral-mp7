@@ -1305,7 +1305,8 @@
   "hlt4CJyoIg0",
   "VB8yISPkaoI",
   "t-IBg34cMLY",
-  "1_Xgy_xStiI"
+  "1_Xgy_xStiI",
+  "s0IJ7clSg8w"
  ],
  "historico": [
   {
@@ -15639,6 +15640,17 @@
    "palavras": 6960,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/135-evils-not-among-saints-a-sermon-on-ephesians-5-3-5.md",
+   "commit": "d7845800"
+  },
+  {
+   "id": "s0IJ7clSg8w",
+   "tag": "#LJEE136",
+   "titulo": "The Kingdom of Christ and God - A Sermon on Ephesians 5:5",
+   "fim": "2026-11-10 13:55:14",
+   "segundos": 10.1,
+   "palavras": 6553,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/136-the-kingdom-of-christ-and-god-a-sermon-on-ephesians-5-5.md",
    "commit": ""
   }
  ],
@@ -15968,13 +15980,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1_Xgy_xStiI",
-  "tag": "#LJEE135",
-  "titulo": "Evils Not ... Among Saints - A Sermon on Ephesians 5:3-5",
+  "msg_id": "s0IJ7clSg8w",
+  "tag": "#LJEE136",
+  "titulo": "The Kingdom of Christ and God - A Sermon on Ephesians 5:5",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.8,
-  "inicio": "2026-11-10 13:54:44",
+  "size_mb": 81.3,
+  "inicio": "2026-11-10 13:55:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
