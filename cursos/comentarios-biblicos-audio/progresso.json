@@ -837,7 +837,8 @@
   "73mcm2NAuC4",
   "LEuyLXzR1Zs",
   "g2UId5rWeH4",
-  "KaHP2cggNlA"
+  "KaHP2cggNlA",
+  "9X2G2XpApIQ"
  ],
  "historico": [
   {
@@ -10023,6 +10024,17 @@
    "palavras": 6154,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/026-the-wrath-of-god-revealed-a-sermon-on-romans-1-18.md",
+   "commit": "02cd3b37"
+  },
+  {
+   "id": "9X2G2XpApIQ",
+   "tag": "#LJRE027",
+   "titulo": "Ungodliness - A Sermon on Romans 1:18",
+   "fim": "2026-11-10 10:44:04",
+   "segundos": 9.3,
+   "palavras": 5951,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/027-ungodliness-a-sermon-on-romans-1-18.md",
    "commit": ""
   }
  ],
@@ -10345,13 +10357,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "KaHP2cggNlA",
-  "tag": "#LJRE026",
-  "titulo": "The Wrath of God Revealed - A Sermon on Romans 1:18",
+  "msg_id": "9X2G2XpApIQ",
+  "tag": "#LJRE027",
+  "titulo": "Ungodliness - A Sermon on Romans 1:18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.5,
-  "inicio": "2026-11-10 10:43:35",
+  "size_mb": 79.3,
+  "inicio": "2026-11-10 10:43:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
