@@ -1420,7 +1420,8 @@
   "6sbDMpnoDUc",
   "yxtiuYi1t98",
   "QvtCKeNDat8",
-  "Wp_MC-cAkoM"
+  "Wp_MC-cAkoM",
+  "nBSI6YWJYf8"
  ],
  "historico": [
   {
@@ -17019,6 +17020,17 @@
    "palavras": 38689,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/001-matthew-henrys-concise-commentary-on-the-whole-bible-christian-audiobo.md",
+   "commit": "fb91fc5b"
+  },
+  {
+   "id": "nBSI6YWJYf8",
+   "tag": "#MHCE002",
+   "titulo": "Matthew Henry’s Concise Commentary on Exodus & Leviticus | Christian Audiobook",
+   "fim": "2026-11-10 14:39:27",
+   "segundos": 9.6,
+   "palavras": 39068,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/002-matthew-henrys-concise-commentary-on-exodus-leviticus-christian-audiob.md",
    "commit": ""
   }
  ],
@@ -17348,13 +17360,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Wp_MC-cAkoM",
-  "tag": "#MHCE001",
-  "titulo": "Matthew Henry’s Concise Commentary on the Whole Bible | Christian Audiobook",
+  "msg_id": "nBSI6YWJYf8",
+  "tag": "#MHCE002",
+  "titulo": "Matthew Henry’s Concise Commentary on Exodus & Leviticus | Christian Audiobook",
   "modulo": "Matthew Henry · Concise Commentary",
   "submodulo": "God's Pillars",
-  "size_mb": 477.6,
-  "inicio": "2026-11-10 14:38:56",
+  "size_mb": 482.2,
+  "inicio": "2026-11-10 14:39:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
