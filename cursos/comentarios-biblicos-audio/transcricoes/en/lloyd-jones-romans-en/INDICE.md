@@ -219,7 +219,7 @@ atualizado: 2026-11-10
 | 208 | [God's New Humanity - A Sermon on Romans 9:10-13](208-god-s-new-humanity-a-sermon-on-romans-9-10-13.md) | 48:25 | 7.173 | Legenda automática do YouTube (en-orig) |
 | 209 | [A Right Approach - A Sermon on Romans 9:14](209-a-right-approach-a-sermon-on-romans-9-14.md) | 51:41 | 7.652 | Legenda automática do YouTube (en-orig) |
 | 210 | [God's Mercy - A Sermon on Romans 9:14-18](210-god-s-mercy-a-sermon-on-romans-9-14-18.md) | 50:29 | 7.655 | Legenda automática do YouTube (en-orig) |
-| 211 | Hardening of Pharaoh's Heart - A Sermon on Romans 9:17-18 | 54:47 | na fila | |
+| 211 | [Hardening of Pharaoh's Heart - A Sermon on Romans 9:17-18](211-hardening-of-pharaoh-s-heart-a-sermon-on-romans-9-17-18.md) | 54:47 | 8.737 | Legenda automática do YouTube (en-orig) |
 | 212 | Who Art Thou O Man? - A Sermon on Romans 9:18-24 | 51:29 | na fila | |
 | 213 | Holy God, Fallen Man - A Sermon on Romans 9:19-24 | 56:29 | na fila | |
 | 214 | God's Wrath - A Sermon on Romans 9:19-24 | 45:35 | na fila | |
