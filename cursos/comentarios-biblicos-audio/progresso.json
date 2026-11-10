@@ -798,7 +798,8 @@
   "oSaZnZ-Co3M",
   "jPm7tZ5fRAQ",
   "_AHOBa8ziz8",
-  "fcaaD79HmCQ"
+  "fcaaD79HmCQ",
+  "pIHw4QCRiVI"
  ],
  "historico": [
   {
@@ -9555,6 +9556,17 @@
    "palavras": 667,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/015-biblia-em-audio-thompson-mateus-capitulo-15.md",
+   "commit": "0c5cba2c"
+  },
+  {
+   "id": "pIHw4QCRiVI",
+   "tag": "#BTMT016",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 16",
+   "fim": "2026-11-10 10:30:48",
+   "segundos": 8.9,
+   "palavras": 610,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/016-biblia-em-audio-thompson-mateus-capitulo-16.md",
    "commit": ""
   }
  ],
@@ -9877,13 +9889,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fcaaD79HmCQ",
-  "tag": "#BTMT015",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 15",
+  "msg_id": "pIHw4QCRiVI",
+  "tag": "#BTMT016",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 16",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 11.9,
-  "inicio": "2026-11-10 10:30:19",
+  "size_mb": 10.3,
+  "inicio": "2026-11-10 10:30:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
