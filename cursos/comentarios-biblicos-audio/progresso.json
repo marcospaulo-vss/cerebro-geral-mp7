@@ -872,7 +872,8 @@
   "QWYqdSFwKMI",
   "8j-hrpHY_10",
   "SwxeYwvBIMY",
-  "6Yi_a6sdPVs"
+  "6Yi_a6sdPVs",
+  "iu3LztiH1Cs"
  ],
  "historico": [
   {
@@ -10443,6 +10444,17 @@
    "palavras": 6735,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/061-the-nature-of-faith-a-sermon-on-romans-4-18.md",
+   "commit": "65a8f1f1"
+  },
+  {
+   "id": "iu3LztiH1Cs",
+   "tag": "#LJRE062",
+   "titulo": "Faith Glorifying God - A Sermon on Romans 4:18-22",
+   "fim": "2026-11-10 11:01:07",
+   "segundos": 8.6,
+   "palavras": 7951,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/062-faith-glorifying-god-a-sermon-on-romans-4-18-22.md",
    "commit": ""
   }
  ],
@@ -10765,13 +10777,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6Yi_a6sdPVs",
-  "tag": "#LJRE061",
-  "titulo": "The Nature of Faith - A Sermon on Romans 4:18",
+  "msg_id": "iu3LztiH1Cs",
+  "tag": "#LJRE062",
+  "titulo": "Faith Glorifying God - A Sermon on Romans 4:18-22",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.4,
-  "inicio": "2026-11-10 11:00:38",
+  "size_mb": 97.0,
+  "inicio": "2026-11-10 11:00:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

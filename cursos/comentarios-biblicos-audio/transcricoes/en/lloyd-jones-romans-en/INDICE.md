@@ -70,7 +70,7 @@ atualizado: 2026-11-10
 | 59 | [Faith Only - A Sermon on Romans 4:9-16](059-faith-only-a-sermon-on-romans-4-9-16.md) | 49:19 | 6.706 | Legenda automática do YouTube (en-orig) |
 | 60 | [Salvation Guaranteed by Grace - A Sermon on Romans 4:13-17](060-salvation-guaranteed-by-grace-a-sermon-on-romans-4-13-17.md) | 52:35 | 7.349 | Legenda automática do YouTube (en-orig) |
 | 61 | [The Nature of Faith - A Sermon on Romans 4:18](061-the-nature-of-faith-a-sermon-on-romans-4-18.md) | 46:39 | 6.735 | Legenda automática do YouTube (en-orig) |
-| 62 | Faith Glorifying God - A Sermon on Romans 4:18-22 | 52:57 | na fila | |
+| 62 | [Faith Glorifying God - A Sermon on Romans 4:18-22](062-faith-glorifying-god-a-sermon-on-romans-4-18-22.md) | 52:57 | 7.951 | Legenda automática do YouTube (en-orig) |
 | 63 | Raised for Our Justification - A Sermon on Romans 4:22-25 | 50:31 | na fila | |
 | 64 | Delivered for Our Offences – A Sermon on Romans 4:23-25 | 53:49 | na fila | |
 | 65 | Believe God – A Sermon on Romans 4:18-25 | 52:39 | na fila | |
