@@ -768,7 +768,8 @@
   "fNU4eb4Fp70",
   "La-Bn73Z_1k",
   "toxKK71XSdk",
-  "vRcVQoeXgLw"
+  "vRcVQoeXgLw",
+  "irZlQ9DWCiY"
  ],
  "historico": [
   {
@@ -9195,6 +9196,17 @@
    "palavras": 652,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/007-a-gloria-de-cristo-capitulo-6-john-owen.md",
+   "commit": "f1e15fcc"
+  },
+  {
+   "id": "irZlQ9DWCiY",
+   "tag": "#JOPT008",
+   "titulo": "A Glória de Cristo (Capítulo 7) - John Owen",
+   "fim": "2026-11-10 10:20:40",
+   "segundos": 9.4,
+   "palavras": 678,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/008-a-gloria-de-cristo-capitulo-7-john-owen.md",
    "commit": ""
   }
  ],
@@ -9517,13 +9529,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vRcVQoeXgLw",
-  "tag": "#JOPT007",
-  "titulo": "A Glória de Cristo (Capítulo 6) - John Owen",
+  "msg_id": "irZlQ9DWCiY",
+  "tag": "#JOPT008",
+  "titulo": "A Glória de Cristo (Capítulo 7) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 8.1,
-  "inicio": "2026-11-10 10:20:11",
+  "size_mb": 8.2,
+  "inicio": "2026-11-10 10:20:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
