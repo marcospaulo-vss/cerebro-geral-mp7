@@ -1066,7 +1066,8 @@
   "MNFKFZPja1Q",
   "04qE997y0DI",
   "ttq3OIk7FEU",
-  "aQR1XBCpOSY"
+  "aQR1XBCpOSY",
+  "T36LFDmes_U"
  ],
  "historico": [
   {
@@ -12771,6 +12772,17 @@
    "palavras": 8024,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/256-tragedy-of-the-jews-a-sermon-on-romans-10-18-21.md",
+   "commit": "0b771e1e"
+  },
+  {
+   "id": "T36LFDmes_U",
+   "tag": "#LJRE257",
+   "titulo": "Learning the Lessons - A Sermon on Romans 10:18-21",
+   "fim": "2026-11-10 12:25:55",
+   "segundos": 9.4,
+   "palavras": 7643,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/257-learning-the-lessons-a-sermon-on-romans-10-18-21.md",
    "commit": ""
   }
  ],
@@ -13094,13 +13106,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "aQR1XBCpOSY",
-  "tag": "#LJRE256",
-  "titulo": "Tragedy of the Jews - A Sermon on Romans 10:18-21",
+  "msg_id": "T36LFDmes_U",
+  "tag": "#LJRE257",
+  "titulo": "Learning the Lessons - A Sermon on Romans 10:18-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.7,
-  "inicio": "2026-11-10 12:25:23",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 12:25:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
