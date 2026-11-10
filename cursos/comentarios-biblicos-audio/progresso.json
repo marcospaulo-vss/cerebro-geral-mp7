@@ -1223,7 +1223,8 @@
   "A2vAxKlBhro",
   "d7h8vWPmOB4",
   "RMcaXEiK8O8",
-  "CZM3eV_UVUY"
+  "CZM3eV_UVUY",
+  "O2t0lflIzDs"
  ],
  "historico": [
   {
@@ -14655,6 +14656,17 @@
    "palavras": 6183,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/052-made-nigh-ephesians-2-13.md",
+   "commit": "b7b89aa5"
+  },
+  {
+   "id": "O2t0lflIzDs",
+   "tag": "#LJEE053",
+   "titulo": "The Blood of Christ - Ephesians 2:13",
+   "fim": "2026-11-10 13:26:28",
+   "segundos": 8.6,
+   "palavras": 6942,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/053-the-blood-of-christ-ephesians-2-13.md",
    "commit": ""
   }
  ],
@@ -14983,13 +14995,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "CZM3eV_UVUY",
-  "tag": "#LJEE052",
-  "titulo": "Made Nigh - Ephesians 2:13",
+  "msg_id": "O2t0lflIzDs",
+  "tag": "#LJEE053",
+  "titulo": "The Blood of Christ - Ephesians 2:13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.0,
-  "inicio": "2026-11-10 13:25:50",
+  "size_mb": 89.4,
+  "inicio": "2026-11-10 13:26:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

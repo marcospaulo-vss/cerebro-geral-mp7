@@ -61,7 +61,7 @@ atualizado: 2026-11-10
 | 50 | [Jew and Gentile - Ephesians 2:11](050-jew-and-gentile-ephesians-2-11.md) | 47:39 | 6.559 | Legenda automática do YouTube (en-orig) |
 | 51 | [Without Christ - Ephesians 2:12](051-without-christ-ephesians-2-12.md) | 45:19 | 6.492 | Legenda automática do YouTube (en-orig) |
 | 52 | [Made Nigh - Ephesians 2:13](052-made-nigh-ephesians-2-13.md) | 48:05 | 6.183 | Legenda automática do YouTube (en-orig) |
-| 53 | The Blood of Christ - Ephesians 2:13 | 48:49 | na fila | |
+| 53 | [The Blood of Christ - Ephesians 2:13](053-the-blood-of-christ-ephesians-2-13.md) | 48:49 | 6.942 | Legenda automática do YouTube (en-orig) |
 | 54 | He is Our Peace - Ephesians 2:14-16 | 47:11 | na fila | |
 | 55 | Christ's Way of Making Peace - Ephesians 2:15 | 47:53 | na fila | |
 | 56 | The One Mediator - Ephesians 2:16 | 43:45 | na fila | |
