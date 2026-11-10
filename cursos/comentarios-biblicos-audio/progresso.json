@@ -1248,7 +1248,8 @@
   "dRpGlXSi9xw",
   "WSPzbOYfJRc",
   "Y3U3452lMLo",
-  "MtuVpinzp7U"
+  "MtuVpinzp7U",
+  "i2_Ie9DZG7k"
  ],
  "historico": [
   {
@@ -14955,6 +14956,17 @@
    "palavras": 6662,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/077-hope-for-the-world-a-sermon-on-ephesians-3-9-11.md",
+   "commit": "f626a7fb"
+  },
+  {
+   "id": "i2_Ie9DZG7k",
+   "tag": "#LJEE078",
+   "titulo": "The Wisdom of God - A Sermon on Ephesians 3:10",
+   "fim": "2026-11-10 13:35:01",
+   "segundos": 9.0,
+   "palavras": 7133,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/078-the-wisdom-of-god-a-sermon-on-ephesians-3-10.md",
    "commit": ""
   }
  ],
@@ -15283,13 +15295,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MtuVpinzp7U",
-  "tag": "#LJEE077",
-  "titulo": "Hope for the World - A Sermon on Ephesians 3:9-11",
+  "msg_id": "i2_Ie9DZG7k",
+  "tag": "#LJEE078",
+  "titulo": "The Wisdom of God - A Sermon on Ephesians 3:10",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.3,
-  "inicio": "2026-11-10 13:34:30",
+  "size_mb": 88.4,
+  "inicio": "2026-11-10 13:34:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

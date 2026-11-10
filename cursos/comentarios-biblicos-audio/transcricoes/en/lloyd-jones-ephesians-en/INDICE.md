@@ -86,7 +86,7 @@ atualizado: 2026-11-10
 | 75 | [Two Mysteries – Jew. Gentile - A Sermon on Ephesians 3:2-7](075-two-mysteries-jew-gentile-a-sermon-on-ephesians-3-2-7.md) | 48:37 | 7.107 | Legenda automática do YouTube (en-orig) |
 | 76 | [The Minister - Task and Calling - A Sermon on Ephesians 3:7-8](076-the-minister-task-and-calling-a-sermon-on-ephesians-3-7-8.md) | 48:43 | 7.539 | Legenda automática do YouTube (en-orig) |
 | 77 | [Hope for the World - A Sermon on Ephesians 3:9-11](077-hope-for-the-world-a-sermon-on-ephesians-3-9-11.md) | 47:07 | 6.662 | Legenda automática do YouTube (en-orig) |
-| 78 | The Wisdom of God - A Sermon on Ephesians 3:10 | 48:17 | na fila | |
+| 78 | [The Wisdom of God - A Sermon on Ephesians 3:10](078-the-wisdom-of-god-a-sermon-on-ephesians-3-10.md) | 48:17 | 7.133 | Legenda automática do YouTube (en-orig) |
 | 79 | Prayer: Boldness and Access - A Sermon on Ephesians 3:12 | 44:31 | na fila | |
 | 80 | Praying to the Father - A Sermon on Ephesians 3:14-15 | 45:05 | na fila | |
 | 81 | The Inner Man - A Sermon on Ephesians 3:16 | 44:11 | na fila | |
