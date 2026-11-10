@@ -89,7 +89,7 @@ atualizado: 2026-11-10
 | 78 | [The Wisdom of God - A Sermon on Ephesians 3:10](078-the-wisdom-of-god-a-sermon-on-ephesians-3-10.md) | 48:17 | 7.133 | Legenda automática do YouTube (en-orig) |
 | 79 | [Prayer: Boldness and Access - A Sermon on Ephesians 3:12](079-prayer-boldness-and-access-a-sermon-on-ephesians-3-12.md) | 44:31 | 6.664 | Legenda automática do YouTube (en-orig) |
 | 80 | [Praying to the Father - A Sermon on Ephesians 3:14-15](080-praying-to-the-father-a-sermon-on-ephesians-3-14-15.md) | 45:05 | 6.433 | Legenda automática do YouTube (en-orig) |
-| 81 | The Inner Man - A Sermon on Ephesians 3:16 | 44:11 | na fila | |
+| 81 | [The Inner Man - A Sermon on Ephesians 3:16](081-the-inner-man-a-sermon-on-ephesians-3-16.md) | 44:11 | 6.495 | Legenda automática do YouTube (en-orig) |
 | 82 | The Importance of Spiritual Growth - A Sermon on Ephesians 3:16 | 46:39 | na fila | |
 | 83 | Christ in the Heart - A Sermon on Ephesians 3:17 | 44:55 | na fila | |
 | 84 | The Indwelling Christ - A Sermon on Ephesians 3:17 | 42:57 | na fila | |
