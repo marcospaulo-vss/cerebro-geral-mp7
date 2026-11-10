@@ -1046,7 +1046,8 @@
   "x5M4Dy3navc",
   "GSfWKH-myLE",
   "Gxqq5XlOhys",
-  "KAX8x-RoZXg"
+  "KAX8x-RoZXg",
+  "nSeI44ylU0E"
  ],
  "historico": [
   {
@@ -12531,6 +12532,17 @@
    "palavras": 7327,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/236-a-change-of-heart-a-sermon-on-romans-10-9-10.md",
+   "commit": "acc3ed42"
+  },
+  {
+   "id": "nSeI44ylU0E",
+   "tag": "#LJRE237",
+   "titulo": "Saving Faith - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:18:52",
+   "segundos": 9.9,
+   "palavras": 7268,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/237-saving-faith-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12854,13 +12866,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "KAX8x-RoZXg",
-  "tag": "#LJRE236",
-  "titulo": "A Change of Heart - A Sermon on Romans 10:9-10",
+  "msg_id": "nSeI44ylU0E",
+  "tag": "#LJRE237",
+  "titulo": "Saving Faith - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.6,
-  "inicio": "2026-11-10 12:18:21",
+  "size_mb": 89.0,
+  "inicio": "2026-11-10 12:18:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -245,7 +245,7 @@ atualizado: 2026-11-10
 | 234 | [Essential for Salvation - A Sermon on Romans 10:9-10](234-essential-for-salvation-a-sermon-on-romans-10-9-10.md) | 56:35 | 9.290 | Legenda automática do YouTube (en-orig) |
 | 235 | [The Condition of The Heart - A Sermon on Romans 10:9-10](235-the-condition-of-the-heart-a-sermon-on-romans-10-9-10.md) | 47:21 | 7.141 | Legenda automática do YouTube (en-orig) |
 | 236 | [A Change of Heart - A Sermon on Romans 10:9-10](236-a-change-of-heart-a-sermon-on-romans-10-9-10.md) | 48:23 | 7.327 | Legenda automática do YouTube (en-orig) |
-| 237 | Saving Faith - A Sermon on Romans 10:9-10 | 48:35 | na fila | |
+| 237 | [Saving Faith - A Sermon on Romans 10:9-10](237-saving-faith-a-sermon-on-romans-10-9-10.md) | 48:35 | 7.268 | Legenda automática do YouTube (en-orig) |
 | 238 | Assurance of Salvation - A Sermon on Romans 10:9-10 | 48:41 | na fila | |
 | 239 | A Right Confession - A Sermon on Romans 10:9-10 | 45:35 | na fila | |
 | 240 | Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10 | 48:25 | na fila | |
