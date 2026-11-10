@@ -1096,7 +1096,8 @@
   "-o_vYir7U_I",
   "Ueev3JebBWY",
   "ODlrfaReIG8",
-  "__DU-73r6Uw"
+  "__DU-73r6Uw",
+  "8NJdFxUylkk"
  ],
  "historico": [
   {
@@ -13131,6 +13132,17 @@
    "palavras": 8558,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/286-the-great-doxology-a-sermon-on-romans-11-33-36.md",
+   "commit": "23384f38"
+  },
+  {
+   "id": "8NJdFxUylkk",
+   "tag": "#LJRE287",
+   "titulo": "The Only Hope - A Sermon on Romans 11:33-36",
+   "fim": "2026-11-10 12:36:15",
+   "segundos": 8.3,
+   "palavras": 8707,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/287-the-only-hope-a-sermon-on-romans-11-33-36.md",
    "commit": ""
   }
  ],
@@ -13454,13 +13466,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "__DU-73r6Uw",
-  "tag": "#LJRE286",
-  "titulo": "The Great Doxology - A Sermon on Romans 11:33-36",
+  "msg_id": "8NJdFxUylkk",
+  "tag": "#LJRE287",
+  "titulo": "The Only Hope - A Sermon on Romans 11:33-36",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 108.2,
-  "inicio": "2026-11-10 12:35:48",
+  "size_mb": 107.6,
+  "inicio": "2026-11-10 12:36:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

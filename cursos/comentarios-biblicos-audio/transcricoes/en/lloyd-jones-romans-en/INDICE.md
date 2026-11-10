@@ -295,7 +295,7 @@ atualizado: 2026-11-10
 | 284 | [Conversion of the Jews - A Sermon on Romans 11:28-32](284-conversion-of-the-jews-a-sermon-on-romans-11-28-32.md) | 50:47 | 7.616 | Legenda automática do YouTube (en-orig) |
 | 285 | [God in Control - A Sermon on Romans 11:28-32](285-god-in-control-a-sermon-on-romans-11-28-32.md) | 52:39 | 7.982 | Legenda automática do YouTube (en-orig) |
 | 286 | [The Great Doxology - A Sermon on Romans 11:33-36](286-the-great-doxology-a-sermon-on-romans-11-33-36.md) | 59:07 | 8.558 | Legenda automática do YouTube (en-orig) |
-| 287 | The Only Hope - A Sermon on Romans 11:33-36 | 58:45 | na fila | |
+| 287 | [The Only Hope - A Sermon on Romans 11:33-36](287-the-only-hope-a-sermon-on-romans-11-33-36.md) | 58:45 | 8.707 | Legenda automática do YouTube (en-orig) |
 | 288 | All of God - A Sermon on Romans 11:33-36 | 53:31 | na fila | |
 | 289 | Introduction - A Sermon on Romans 12:1-21 | 43:37 | na fila | |
 | 290 | The Christian Life - A Sermon on Romans 12:1-2 | 47:25 | na fila | |
