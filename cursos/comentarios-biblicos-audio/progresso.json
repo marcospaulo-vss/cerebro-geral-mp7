@@ -981,7 +981,8 @@
   "s_4OBJ_rrmI",
   "ASc-3sRKZh0",
   "IbVsiJOD-lc",
-  "iK3xA6fWvxs"
+  "iK3xA6fWvxs",
+  "0Jh9U-zyIgc"
  ],
  "historico": [
   {
@@ -11751,6 +11752,17 @@
    "palavras": 7430,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/171-god-in-control-a-sermon-on-romans-8-28-30.md",
+   "commit": "b82b1a19"
+  },
+  {
+   "id": "0Jh9U-zyIgc",
+   "tag": "#LJRE172",
+   "titulo": "Loving God: the Test - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:49:30",
+   "segundos": 10.0,
+   "palavras": 7580,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/172-loving-god-the-test-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12074,13 +12086,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iK3xA6fWvxs",
-  "tag": "#LJRE171",
-  "titulo": "God in Control - A Sermon on Romans 8:28-30",
+  "msg_id": "0Jh9U-zyIgc",
+  "tag": "#LJRE172",
+  "titulo": "Loving God: the Test - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.7,
-  "inicio": "2026-11-10 11:49:01",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 11:49:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
