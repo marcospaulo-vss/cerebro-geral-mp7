@@ -846,7 +846,8 @@
   "5jEtzrMR_ac",
   "sz2OEiIVXTU",
   "jnDXyuNvfWs",
-  "dWqzTaTbuT4"
+  "dWqzTaTbuT4",
+  "qv83moeeIVQ"
  ],
  "historico": [
   {
@@ -10131,6 +10132,17 @@
    "palavras": 7296,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/035-the-heart-and-mind-of-man-a-sermon-on-romans-2-4-5.md",
+   "commit": "3219339a"
+  },
+  {
+   "id": "qv83moeeIVQ",
+   "tag": "#LJRE036",
+   "titulo": "The Day of Judgement - A Sermon on Romans 2:6-10",
+   "fim": "2026-11-10 10:47:26",
+   "segundos": 9.2,
+   "palavras": 6819,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/036-the-day-of-judgement-a-sermon-on-romans-2-6-10.md",
    "commit": ""
   }
  ],
@@ -10453,13 +10465,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dWqzTaTbuT4",
-  "tag": "#LJRE035",
-  "titulo": "The Heart and Mind of Man - A Sermon on Romans 2:4-5",
+  "msg_id": "qv83moeeIVQ",
+  "tag": "#LJRE036",
+  "titulo": "The Day of Judgement - A Sermon on Romans 2:6-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.4,
-  "inicio": "2026-11-10 10:46:55",
+  "size_mb": 86.2,
+  "inicio": "2026-11-10 10:47:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
