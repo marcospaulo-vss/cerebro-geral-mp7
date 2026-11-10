@@ -320,7 +320,7 @@ atualizado: 2026-11-10
 | 309 | [Lessons From Church History - A Sermon on Romans 12:6-8](309-lessons-from-church-history-a-sermon-on-romans-12-6-8.md) | 56:15 | 9.076 | Legenda automática do YouTube (en-orig) |
 | 310 | [Worship. Ancient and Modern - A Sermon on Romans 12:6-8](310-worship-ancient-and-modern-a-sermon-on-romans-12-6-8.md) | 53:39 | 8.121 | Legenda automática do YouTube (en-orig) |
 | 311 | [Worship. the Old and the New - A Sermon on Romans 12:6-8](311-worship-the-old-and-the-new-a-sermon-on-romans-12-6-8.md) | 47:59 | 7.609 | Legenda automática do YouTube (en-orig) |
-| 312 | Love (1) - A Sermon on Romans 12:9-21 | 52:39 | na fila | |
+| 312 | [Love (1) - A Sermon on Romans 12:9-21](312-love-1-a-sermon-on-romans-12-9-21.md) | 52:39 | 8.013 | Legenda automática do YouTube (en-orig) |
 | 313 | Love (2) - A Sermon on Romans 12:9-11 | 49:11 | na fila | |
 | 314 | Stir Yourselves - A Sermon on Romans 12:11 | 51:37 | na fila | |
 | 315 | Serving the Lord - A Sermon on Romans 12:11-12 | 49:49 | na fila | |

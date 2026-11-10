@@ -1121,7 +1121,8 @@
   "xrqvFvEJDpc",
   "vDYnaonF6B8",
   "ZqSGypBYUWU",
-  "8yD_k-qMlDI"
+  "8yD_k-qMlDI",
+  "wX70bF0PPUk"
  ],
  "historico": [
   {
@@ -13431,6 +13432,17 @@
    "palavras": 7609,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/311-worship-the-old-and-the-new-a-sermon-on-romans-12-6-8.md",
+   "commit": "a171e4d6"
+  },
+  {
+   "id": "wX70bF0PPUk",
+   "tag": "#LJRE312",
+   "titulo": "Love (1) - A Sermon on Romans 12:9-21",
+   "fim": "2026-11-10 12:44:42",
+   "segundos": 8.4,
+   "palavras": 8013,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/312-love-1-a-sermon-on-romans-12-9-21.md",
    "commit": ""
   }
  ],
@@ -13754,13 +13766,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8yD_k-qMlDI",
-  "tag": "#LJRE311",
-  "titulo": "Worship, the Old and the New - A Sermon on Romans 12:6-8",
+  "msg_id": "wX70bF0PPUk",
+  "tag": "#LJRE312",
+  "titulo": "Love (1) - A Sermon on Romans 12:9-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.9,
-  "inicio": "2026-11-10 12:44:14",
+  "size_mb": 96.4,
+  "inicio": "2026-11-10 12:44:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
