@@ -1099,7 +1099,8 @@
   "__DU-73r6Uw",
   "8NJdFxUylkk",
   "F_WCJ4i25xo",
-  "DO9I6OSwaZQ"
+  "DO9I6OSwaZQ",
+  "Uuz4w3sdT0I"
  ],
  "historico": [
   {
@@ -13167,6 +13168,17 @@
    "palavras": 6765,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/289-introduction-a-sermon-on-romans-12-1-21.md",
+   "commit": "e40fc30a"
+  },
+  {
+   "id": "Uuz4w3sdT0I",
+   "tag": "#LJRE290",
+   "titulo": "The Christian Life - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:37:14",
+   "segundos": 8.0,
+   "palavras": 7443,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/290-the-christian-life-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13490,13 +13502,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "DO9I6OSwaZQ",
-  "tag": "#LJRE289",
-  "titulo": "Introduction - A Sermon on Romans 12:1-21",
+  "msg_id": "Uuz4w3sdT0I",
+  "tag": "#LJRE290",
+  "titulo": "The Christian Life - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.9,
-  "inicio": "2026-11-10 12:36:46",
+  "size_mb": 86.8,
+  "inicio": "2026-11-10 12:37:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
