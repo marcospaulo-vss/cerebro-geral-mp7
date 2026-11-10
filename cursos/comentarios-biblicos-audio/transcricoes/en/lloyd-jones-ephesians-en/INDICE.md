@@ -69,7 +69,7 @@ atualizado: 2026-11-10
 | 58 | [Access to the Father - Ephesians 2:18](058-access-to-the-father-ephesians-2-18.md) | 46:35 | 6.082 | Legenda automática do YouTube (en-orig) |
 | 59 | [Lord. Teach Us to Pray - Ephesians 2:18](059-lord-teach-us-to-pray-ephesians-2-18.md) | 45:31 | 6.386 | Legenda automática do YouTube (en-orig) |
 | 60 | [Praying in the Spirit - Ephesians 2:18](060-praying-in-the-spirit-ephesians-2-18.md) | 46:01 | 6.281 | Legenda automática do YouTube (en-orig) |
-| 61 | Christian Unity - Ephesians 2:19 | 46:29 | na fila | |
+| 61 | [Christian Unity - Ephesians 2:19](061-christian-unity-ephesians-2-19.md) | 46:29 | 6.367 | Legenda automática do YouTube (en-orig) |
 | 62 | Heavenly Citizenship - Ephesians 2:19 | 47:31 | na fila | |
 | 63 | No Longer Strangers - Ephesians 2:19 | 45:23 | na fila | |
 | 64 | Privileges and Responsibilities - Ephesians 2:19 | 45:03 | na fila | |
