@@ -155,7 +155,7 @@ atualizado: 2026-11-10
 | 144 | [Worship in the Spirit - A Sermon on Ephesians 5:19](144-worship-in-the-spirit-a-sermon-on-ephesians-5-19.md) | 51:51 | 7.468 | Legenda automática do YouTube (en-orig) |
 | 145 | [True Melody - A Sermon on Ephesians 5:19](145-true-melody-a-sermon-on-ephesians-5-19.md) | 48:03 | 7.001 | Legenda automática do YouTube (en-orig) |
 | 146 | [Singing to the Lord - A Sermon on Ephesians 5:19](146-singing-to-the-lord-a-sermon-on-ephesians-5-19.md) | 47:53 | 7.066 | Legenda automática do YouTube (en-orig) |
-| 147 | Giving Thanks Always Unto God - A Sermon on Ephesians 5:20 | 47:29 | na fila | |
+| 147 | [Giving Thanks Always Unto God - A Sermon on Ephesians 5:20](147-giving-thanks-always-unto-god-a-sermon-on-ephesians-5-20.md) | 47:29 | 7.106 | Legenda automática do YouTube (en-orig) |
 | 148 | Submission in the Spirit - A Sermon on Ephesians 5:21 | 49:49 | na fila | |
 | 149 | The Spirit of Christ - A Sermon on Ephesians 5:21 | 45:50 | na fila | |
 | 150 | Basic Principles - A Sermon on Ephesians 5:22-23 | 46:47 | na fila | |

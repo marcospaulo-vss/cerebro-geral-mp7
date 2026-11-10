@@ -1316,7 +1316,8 @@
   "rGxsaNYc4Tg",
   "GbOrwQSuBNA",
   "bzKa_yDEI78",
-  "_S4q9z74g-8"
+  "_S4q9z74g-8",
+  "ePsFxWeiK2I"
  ],
  "historico": [
   {
@@ -15771,6 +15772,17 @@
    "palavras": 7066,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/146-singing-to-the-lord-a-sermon-on-ephesians-5-19.md",
+   "commit": "61ed7549"
+  },
+  {
+   "id": "ePsFxWeiK2I",
+   "tag": "#LJEE147",
+   "titulo": "Giving Thanks Always Unto God - A Sermon on Ephesians 5:20",
+   "fim": "2026-11-10 13:58:55",
+   "segundos": 7.8,
+   "palavras": 7106,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/147-giving-thanks-always-unto-god-a-sermon-on-ephesians-5-20.md",
    "commit": ""
   }
  ],
@@ -16100,13 +16112,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_S4q9z74g-8",
-  "tag": "#LJEE146",
-  "titulo": "Singing to the Lord - A Sermon on Ephesians 5:19",
+  "msg_id": "ePsFxWeiK2I",
+  "tag": "#LJEE147",
+  "titulo": "Giving Thanks Always Unto God - A Sermon on Ephesians 5:20",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.7,
-  "inicio": "2026-11-10 13:58:28",
+  "size_mb": 86.9,
+  "inicio": "2026-11-10 13:58:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
