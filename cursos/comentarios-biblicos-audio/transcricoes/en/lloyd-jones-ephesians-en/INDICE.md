@@ -35,7 +35,7 @@ atualizado: 2026-11-10
 | 24 | [The Earnest of Our Inheritance - Ephesians 1:14](024-the-earnest-of-our-inheritance-ephesians-1-14.md) | 47:37 | 7.043 | Legenda automática do YouTube (en-orig) |
 | 25 | [To the Praise of His Glory - Ephesians 1:14](025-to-the-praise-of-his-glory-ephesians-1-14.md) | 44:03 | 6.437 | Legenda automática do YouTube (en-orig) |
 | 26 | [Tests of Christian Profession - Ephesians 1:15-16](026-tests-of-christian-profession-ephesians-1-15-16.md) | 46:15 | 7.158 | Legenda automática do YouTube (en-orig) |
-| 27 | The Father of Glory - Ephesians 1:17 | 42:47 | na fila | |
+| 27 | [The Father of Glory - Ephesians 1:17](027-the-father-of-glory-ephesians-1-17.md) | 42:47 | 6.309 | Legenda automática do YouTube (en-orig) |
 | 28 | The Christian's Knowledge of God - Ephesians 1:17 | 45:57 | na fila | |
 | 29 | The Hope of His Calling - Ephesians 1:18 | 49:45 | na fila | |
 | 30 | Riches of His Inheritance - Ephesians 1:18 | 46:49 | na fila | |

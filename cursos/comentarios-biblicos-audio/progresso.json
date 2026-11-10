@@ -1198,7 +1198,8 @@
   "WI8_I4-wMSg",
   "72fEghxsf4c",
   "2ZoMWROAdRk",
-  "lX166fKp_Js"
+  "lX166fKp_Js",
+  "Q3uxwL971_c"
  ],
  "historico": [
   {
@@ -14355,6 +14356,17 @@
    "palavras": 7158,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/026-tests-of-christian-profession-ephesians-1-15-16.md",
+   "commit": "06e40520"
+  },
+  {
+   "id": "Q3uxwL971_c",
+   "tag": "#LJEE027",
+   "titulo": "The Father of Glory - Ephesians 1:17",
+   "fim": "2026-11-10 13:17:22",
+   "segundos": 8.7,
+   "palavras": 6309,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/027-the-father-of-glory-ephesians-1-17.md",
    "commit": ""
   }
  ],
@@ -14682,13 +14694,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "lX166fKp_Js",
-  "tag": "#LJEE026",
-  "titulo": "Tests of Christian Profession - Ephesians 1:15-16",
+  "msg_id": "Q3uxwL971_c",
+  "tag": "#LJEE027",
+  "titulo": "The Father of Glory - Ephesians 1:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.7,
-  "inicio": "2026-11-10 13:16:54",
+  "size_mb": 78.3,
+  "inicio": "2026-11-10 13:17:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
