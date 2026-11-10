@@ -720,7 +720,8 @@
   "xUJ2xIjZk1k",
   "V12hAT5EqGs",
   "9KciUcZ03tA",
-  "jkNeofMuLM4"
+  "jkNeofMuLM4",
+  "1G0jrkzswz8"
  ],
  "historico": [
   {
@@ -8619,6 +8620,17 @@
    "palavras": 7279,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/009-o-preparo-do-pregador-capitulo-9-d-martyn-lloyd-jones.md",
+   "commit": "8db0cba8"
+  },
+  {
+   "id": "1G0jrkzswz8",
+   "tag": "#LJPP010",
+   "titulo": "A Preparação do Sermão (Capítulo 10) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:54:29",
+   "segundos": 8.6,
+   "palavras": 7511,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/010-a-preparacao-do-sermao-capitulo-10-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8941,13 +8953,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jkNeofMuLM4",
-  "tag": "#LJPP009",
-  "titulo": "O Preparo do Pregador (Capítulo 9) - D. Martyn Lloyd-Jones",
+  "msg_id": "1G0jrkzswz8",
+  "tag": "#LJPP010",
+  "titulo": "A Preparação do Sermão (Capítulo 10) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 09:54:01",
+  "size_mb": 92.9,
+  "inicio": "2026-11-10 09:54:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

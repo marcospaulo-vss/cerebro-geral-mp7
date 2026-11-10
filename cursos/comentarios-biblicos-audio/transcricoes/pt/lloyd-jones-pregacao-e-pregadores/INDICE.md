@@ -18,7 +18,7 @@ atualizado: 2026-11-10
 | 7 | [A Congregação - (Capítulo 7) - D. Martyn Lloyd-Jones](007-a-congregacao-capitulo-7-d-martyn-lloyd-jones.md) | 54:27 | 7.995 | Legenda automática do YouTube (pt-orig) |
 | 8 | [O Caráter da Mensagem (Capítulo 8) - D. Martyn Lloyd-Jones](008-o-carater-da-mensagem-capitulo-8-d-martyn-lloyd-jones.md) | 57:30 | 8.059 | Legenda automática do YouTube (pt-orig) |
 | 9 | [O Preparo do Pregador (Capítulo 9) - D. Martyn Lloyd-Jones](009-o-preparo-do-pregador-capitulo-9-d-martyn-lloyd-jones.md) | 50:48 | 7.279 | Legenda automática do YouTube (pt-orig) |
-| 10 | A Preparação do Sermão (Capítulo 10) - D. Martyn Lloyd-Jones | 50:44 | na fila | |
+| 10 | [A Preparação do Sermão (Capítulo 10) - D. Martyn Lloyd-Jones](010-a-preparacao-do-sermao-capitulo-10-d-martyn-lloyd-jones.md) | 50:44 | 7.511 | Legenda automática do YouTube (pt-orig) |
 | 11 | A Estrutura do Sermão (Capítulo 11) - D. Martyn Lloyd-Jones | 51:50 | na fila | |
 | 12 | Ilustrações, Eloquência, Humor (Capítulo 12) - D. Martyn Lloyd-Jones | 54:32 | na fila | |
 | 13 | O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones | 57:02 | na fila | |
