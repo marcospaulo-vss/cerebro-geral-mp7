@@ -1338,7 +1338,8 @@
   "3fVQFc8dWsM",
   "1DCWuc28cow",
   "oTBdE1xPses",
-  "MWxq0EKVp0w"
+  "MWxq0EKVp0w",
+  "TEqKPiNyZhE"
  ],
  "historico": [
   {
@@ -16035,6 +16036,17 @@
    "palavras": 6877,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/168-the-origin-of-evil-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "a83deef7"
+  },
+  {
+   "id": "TEqKPiNyZhE",
+   "tag": "#LJEE169",
+   "titulo": "The Wiles of the Devil - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:06:30",
+   "segundos": 8.9,
+   "palavras": 7605,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/169-the-wiles-of-the-devil-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16364,13 +16376,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MWxq0EKVp0w",
-  "tag": "#LJEE168",
-  "titulo": "The Origin of Evil - A Sermon on Ephesians 6:10-13",
+  "msg_id": "TEqKPiNyZhE",
+  "tag": "#LJEE169",
+  "titulo": "The Wiles of the Devil - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.6,
-  "inicio": "2026-11-10 14:05:59",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 14:06:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

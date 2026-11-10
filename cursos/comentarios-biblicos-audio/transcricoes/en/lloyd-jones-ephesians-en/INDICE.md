@@ -177,7 +177,7 @@ atualizado: 2026-11-10
 | 166 | [The Enemy - A Sermon on Ephesians 6:11-12](166-the-enemy-a-sermon-on-ephesians-6-11-12.md) | 46:53 | 7.044 | Legenda automática do YouTube (en-orig) |
 | 167 | [The Enemy Described - A Sermon on Ephesians 6:10-13](167-the-enemy-described-a-sermon-on-ephesians-6-10-13.md) | 43:39 | 6.523 | Legenda automática do YouTube (en-orig) |
 | 168 | [The Origin of Evil - A Sermon on Ephesians 6:10-13](168-the-origin-of-evil-a-sermon-on-ephesians-6-10-13.md) | 47:51 | 6.877 | Legenda automática do YouTube (en-orig) |
-| 169 | The Wiles of the Devil - A Sermon on Ephesians 6:10-13 | 47:43 | na fila | |
+| 169 | [The Wiles of the Devil - A Sermon on Ephesians 6:10-13](169-the-wiles-of-the-devil-a-sermon-on-ephesians-6-10-13.md) | 47:43 | 7.605 | Legenda automática do YouTube (en-orig) |
 | 170 | The Devil and the Nations - A Sermon on Ephesians 6:10-13 | 46:41 | na fila | |
 | 171 | Spiritism - A Sermon on Ephesians 6:10-13 | 47:35 | na fila | |
 | 172 | Spiritism and the Christian - A Sermon on Ephesians 6:10-13 | 48:09 | na fila | |
