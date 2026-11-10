@@ -963,7 +963,8 @@
   "JP1MxlD06H0",
   "NdAyoFDSl3U",
   "nrzcyCP9xAM",
-  "da5vFrRtAj4"
+  "da5vFrRtAj4",
+  "6sGqJhIBNHY"
  ],
  "historico": [
   {
@@ -11535,6 +11536,17 @@
    "palavras": 7659,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/153-the-spirit-and-sanctification-a-sermon-on-romans-8-16.md",
+   "commit": "8e99e4b2"
+  },
+  {
+   "id": "6sGqJhIBNHY",
+   "tag": "#LJRE154",
+   "titulo": "Seeking the Spirit - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:43:24",
+   "segundos": 11.6,
+   "palavras": 8556,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/154-seeking-the-spirit-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11858,13 +11870,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "da5vFrRtAj4",
-  "tag": "#LJRE153",
-  "titulo": "The Spirit and Sanctification - A Sermon on Romans 8:16",
+  "msg_id": "6sGqJhIBNHY",
+  "tag": "#LJRE154",
+  "titulo": "Seeking the Spirit - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.8,
-  "inicio": "2026-11-10 11:42:49",
+  "size_mb": 101.4,
+  "inicio": "2026-11-10 11:43:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
