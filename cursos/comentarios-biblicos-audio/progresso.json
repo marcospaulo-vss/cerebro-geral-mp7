@@ -1324,7 +1324,8 @@
   "iwXTuUQCL2A",
   "4bm-17tWKWk",
   "zvpohtweIyk",
-  "fkqKuTxM_U0"
+  "fkqKuTxM_U0",
+  "W3l4OEzrsi8"
  ],
  "historico": [
   {
@@ -15867,6 +15868,17 @@
    "palavras": 6898,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/154-the-bride-of-christ-a-sermon-on-ephesians-5-25-27.md",
+   "commit": "725c22e3"
+  },
+  {
+   "id": "W3l4OEzrsi8",
+   "tag": "#LJEE155",
+   "titulo": "Purification of the Bride - A Sermon on Ephesians 5:25-27",
+   "fim": "2026-11-10 14:01:44",
+   "segundos": 8.7,
+   "palavras": 7393,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/155-purification-of-the-bride-a-sermon-on-ephesians-5-25-27.md",
    "commit": ""
   }
  ],
@@ -16196,13 +16208,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fkqKuTxM_U0",
-  "tag": "#LJEE154",
-  "titulo": "The Bride of Christ - A Sermon on Ephesians 5:25-27",
+  "msg_id": "W3l4OEzrsi8",
+  "tag": "#LJEE155",
+  "titulo": "Purification of the Bride - A Sermon on Ephesians 5:25-27",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.1,
-  "inicio": "2026-11-10 14:01:12",
+  "size_mb": 95.0,
+  "inicio": "2026-11-10 14:01:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

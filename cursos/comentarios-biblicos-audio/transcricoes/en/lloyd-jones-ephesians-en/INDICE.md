@@ -163,7 +163,7 @@ atualizado: 2026-11-10
 | 152 | [The Analogy of the Body - A Sermon on Ephesians 5:22-24](152-the-analogy-of-the-body-a-sermon-on-ephesians-5-22-24.md) | 50:01 | 7.723 | Legenda automática do YouTube (en-orig) |
 | 153 | [True Love - A Sermon on Ephesians 5:25-33](153-true-love-a-sermon-on-ephesians-5-25-33.md) | 44:29 | 6.417 | Legenda automática do YouTube (en-orig) |
 | 154 | [The Bride of Christ - A Sermon on Ephesians 5:25-27](154-the-bride-of-christ-a-sermon-on-ephesians-5-25-27.md) | 45:55 | 6.898 | Legenda automática do YouTube (en-orig) |
-| 155 | Purification of the Bride - A Sermon on Ephesians 5:25-27 | 51:53 | na fila | |
+| 155 | [Purification of the Bride - A Sermon on Ephesians 5:25-27](155-purification-of-the-bride-a-sermon-on-ephesians-5-25-27.md) | 51:53 | 7.393 | Legenda automática do YouTube (en-orig) |
 | 156 | The Bride's Privileges - A Sermon on Ephesians 5:25-33 | 44:11 | na fila | |
 | 157 | The Husband's Duties - A Sermon from Ephesians 5:25-33 | 44:27 | na fila | |
 | 158 | Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4 | 44:47 | na fila | |
