@@ -1097,7 +1097,8 @@
   "Ueev3JebBWY",
   "ODlrfaReIG8",
   "__DU-73r6Uw",
-  "8NJdFxUylkk"
+  "8NJdFxUylkk",
+  "F_WCJ4i25xo"
  ],
  "historico": [
   {
@@ -13143,6 +13144,17 @@
    "palavras": 8707,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/287-the-only-hope-a-sermon-on-romans-11-33-36.md",
+   "commit": "6070b236"
+  },
+  {
+   "id": "F_WCJ4i25xo",
+   "tag": "#LJRE288",
+   "titulo": "All of God - A Sermon on Romans 11:33-36",
+   "fim": "2026-11-10 12:36:35",
+   "segundos": 8.4,
+   "palavras": 7324,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/288-all-of-god-a-sermon-on-romans-11-33-36.md",
    "commit": ""
   }
  ],
@@ -13466,13 +13478,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8NJdFxUylkk",
-  "tag": "#LJRE287",
-  "titulo": "The Only Hope - A Sermon on Romans 11:33-36",
+  "msg_id": "F_WCJ4i25xo",
+  "tag": "#LJRE288",
+  "titulo": "All of God - A Sermon on Romans 11:33-36",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 107.6,
-  "inicio": "2026-11-10 12:36:07",
+  "size_mb": 98.0,
+  "inicio": "2026-11-10 12:36:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
