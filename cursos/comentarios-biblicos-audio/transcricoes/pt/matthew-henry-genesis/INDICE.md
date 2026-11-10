@@ -121,6 +121,6 @@ atualizado: 2026-11-10
 | 110 | [A Destruição de Sodoma e Gomorra (Gn 19.24.25) - Matthew Henry (1662 - 1714)](110-a-destruicao-de-sodoma-e-gomorra-gn-19-24-25-matthew-henry-1662-1714.md) | 08:11 | 649 | Whisper local (large-v3-turbo) |
 | 111 | [A Punição da Mulher de Ló (Gn 19.26) - Matthew Henry (1662 - 1714)](111-a-punicao-da-mulher-de-lo-gn-19-26-matthew-henry-1662-1714.md) | 06:25 | 551 | Whisper local (large-v3-turbo) |
 | 112 | [A Consideração de Abraão e a Consideração de Deus (Gn 19.27-29) -   Matthew Henry (1662 - 1714)](112-a-consideracao-de-abraao-e-a-consideracao-de-deus-gn-19-27-29-matthew-.md) | 06:32 | 556 | Whisper local (large-v3-turbo) |
-| 113 | A Desgraça de Ló (Gn 19.30-38) - Matthew Henry (1662 - 1714) | 13:50 | na fila | |
+| 113 | [A Desgraça de Ló (Gn 19.30-38) - Matthew Henry (1662 - 1714)](113-a-desgraca-de-lo-gn-19-30-38-matthew-henry-1662-1714.md) | 13:50 | 1.541 | Whisper local (large-v3-turbo) |
 | 114 | Abraão Nega que Sara é sua Esposa (Gn 20.1,2) - Matthew Henry (1662 - 1714) | 06:13 | na fila | |
 | 115 | Deus Fala em Sonhos a Abimeleque (Gn 20.3-7) - Matthew Henry (1662 -  1714) | 10:03 | na fila | |
