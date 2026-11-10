@@ -73,7 +73,7 @@ atualizado: 2026-11-10
 | 62 | [Faith Glorifying God - A Sermon on Romans 4:18-22](062-faith-glorifying-god-a-sermon-on-romans-4-18-22.md) | 52:57 | 7.951 | Legenda automática do YouTube (en-orig) |
 | 63 | [Raised for Our Justification - A Sermon on Romans 4:22-25](063-raised-for-our-justification-a-sermon-on-romans-4-22-25.md) | 50:31 | 7.137 | Legenda automática do YouTube (en-orig) |
 | 64 | [Delivered for Our Offences – A Sermon on Romans 4:23-25](064-delivered-for-our-offences-a-sermon-on-romans-4-23-25.md) | 53:49 | 8.104 | Legenda automática do YouTube (en-orig) |
-| 65 | Believe God – A Sermon on Romans 4:18-25 | 52:39 | na fila | |
+| 65 | [Believe God – A Sermon on Romans 4:18-25](065-believe-god-a-sermon-on-romans-4-18-25.md) | 52:39 | 8.161 | Legenda automática do YouTube (en-orig) |
 | 66 | Certainty of Salvation - A Sermon on Romans 5:1-2 | 40:37 | na fila | |
 | 67 | Having Peace with God - A Sermon on Romans 5:1-2 | 48:53 | na fila | |
 | 68 | Standing in Grace - A Sermon on Romans 5:1-2 | 43:17 | na fila | |

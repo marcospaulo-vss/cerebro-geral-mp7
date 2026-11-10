@@ -875,7 +875,8 @@
   "6Yi_a6sdPVs",
   "iu3LztiH1Cs",
   "TsI87Vw5pqE",
-  "tAW8HkDbRD8"
+  "tAW8HkDbRD8",
+  "-fSriINcYck"
  ],
  "historico": [
   {
@@ -10479,6 +10480,17 @@
    "palavras": 8104,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/064-delivered-for-our-offences-a-sermon-on-romans-4-23-25.md",
+   "commit": "f6cb13d4"
+  },
+  {
+   "id": "-fSriINcYck",
+   "tag": "#LJRE065",
+   "titulo": "Believe God – A Sermon on Romans 4:18-25",
+   "fim": "2026-11-10 11:02:06",
+   "segundos": 8.8,
+   "palavras": 8161,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/065-believe-god-a-sermon-on-romans-4-18-25.md",
    "commit": ""
   }
  ],
@@ -10801,13 +10813,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "tAW8HkDbRD8",
-  "tag": "#LJRE064",
-  "titulo": "Delivered for Our Offences – A Sermon on Romans 4:23-25",
+  "msg_id": "-fSriINcYck",
+  "tag": "#LJRE065",
+  "titulo": "Believe God – A Sermon on Romans 4:18-25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.5,
-  "inicio": "2026-11-10 11:01:38",
+  "size_mb": 96.4,
+  "inicio": "2026-11-10 11:01:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
