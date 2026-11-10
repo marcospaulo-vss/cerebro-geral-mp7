@@ -1157,7 +1157,8 @@
   "-vhxTZOfXkk",
   "ik5ANCaMwKg",
   "x5gOTvZGyQ0",
-  "BGWg73mtzLE"
+  "BGWg73mtzLE",
+  "dWOuOzLYTag"
  ],
  "historico": [
   {
@@ -13863,6 +13864,17 @@
    "palavras": 7075,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/349-god-has-received-him-a-sermon-on-romans-14-1-4.md",
+   "commit": "73689f8d"
+  },
+  {
+   "id": "dWOuOzLYTag",
+   "tag": "#LJRE350",
+   "titulo": "Saved for Eternity - A Sermon on Romans 14:1-4",
+   "fim": "2026-11-10 13:02:40",
+   "segundos": 8.5,
+   "palavras": 6966,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/350-saved-for-eternity-a-sermon-on-romans-14-1-4.md",
    "commit": ""
   }
  ],
@@ -14188,13 +14200,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BGWg73mtzLE",
-  "tag": "#LJRE349",
-  "titulo": "God Has Received Him - A Sermon on Romans 14:1-4",
+  "msg_id": "dWOuOzLYTag",
+  "tag": "#LJRE350",
+  "titulo": "Saved for Eternity - A Sermon on Romans 14:1-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.0,
-  "inicio": "2026-11-10 13:02:11",
+  "size_mb": 83.5,
+  "inicio": "2026-11-10 13:02:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

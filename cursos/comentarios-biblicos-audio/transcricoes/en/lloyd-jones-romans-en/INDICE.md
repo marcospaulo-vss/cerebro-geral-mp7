@@ -358,7 +358,7 @@ atualizado: 2026-11-10
 | 347 | [Weak in the Faith (2) - A Sermon on Romans 14:1-4](347-weak-in-the-faith-2-a-sermon-on-romans-14-1-4.md) | 51:23 | 8.430 | Legenda automática do YouTube (en-orig) |
 | 348 | [Food and Drink - A Sermon on Romans 14:1-4](348-food-and-drink-a-sermon-on-romans-14-1-4.md) | 44:35 | 7.125 | Legenda automática do YouTube (en-orig) |
 | 349 | [God Has Received Him - A Sermon on Romans 14:1-4](349-god-has-received-him-a-sermon-on-romans-14-1-4.md) | 43:41 | 7.075 | Legenda automática do YouTube (en-orig) |
-| 350 | Saved for Eternity - A Sermon on Romans 14:1-4 | 45:37 | na fila | |
+| 350 | [Saved for Eternity - A Sermon on Romans 14:1-4](350-saved-for-eternity-a-sermon-on-romans-14-1-4.md) | 45:37 | 6.966 | Legenda automática do YouTube (en-orig) |
 | 351 | Sabbath and Special Days - A Sermon on Romans 14:1-6 | 47:19 | na fila | |
 | 352 | Live and Die to the Lord - A Sermon on Romans 14:5-9 | 54:09 | na fila | |
 | 353 | Lord of the Dead - A Sermon on Romans 14:6-12 | 53:09 | na fila | |
