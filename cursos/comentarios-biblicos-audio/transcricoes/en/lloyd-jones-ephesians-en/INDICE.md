@@ -119,7 +119,7 @@ atualizado: 2026-11-10
 | 108 | [Differing Gifts - A Sermon on Ephesians 4:7-11](108-differing-gifts-a-sermon-on-ephesians-4-7-11.md) | 48:19 | 7.412 | Legenda automática do YouTube (en-orig) |
 | 109 | [The Drama of Redemption - A Sermon on Ephesians 4:9-10](109-the-drama-of-redemption-a-sermon-on-ephesians-4-9-10.md) | 49:49 | 7.305 | Legenda automática do YouTube (en-orig) |
 | 110 | [The Church and the World - A Sermon on Ephesians 4:13](110-the-church-and-the-world-a-sermon-on-ephesians-4-13.md) | 41:03 | 6.029 | Legenda automática do YouTube (en-orig) |
-| 111 | Faith and Knowledge - A Sermon on Ephesians 4:13 | 44:03 | na fila | |
+| 111 | [Faith and Knowledge - A Sermon on Ephesians 4:13](111-faith-and-knowledge-a-sermon-on-ephesians-4-13.md) | 44:03 | 6.435 | Legenda automática do YouTube (en-orig) |
 | 112 | No Longer Children - A Sermon on Ephesians 4:14 | 46:53 | na fila | |
 | 113 | The Wiles of the Devil - A Sermon on Ephesians 4:14 | 47:13 | na fila | |
 | 114 | Speaking the Truth in Love - A Sermon on Ephesians 4:15 | 48:19 | na fila | |

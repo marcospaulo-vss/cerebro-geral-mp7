@@ -1281,7 +1281,8 @@
   "XAb7yXEQjaM",
   "H2nsFRDckMk",
   "AwlNSX9W26U",
-  "650zV30FmpU"
+  "650zV30FmpU",
+  "dtMEiwsWRpc"
  ],
  "historico": [
   {
@@ -15351,6 +15352,17 @@
    "palavras": 6029,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/110-the-church-and-the-world-a-sermon-on-ephesians-4-13.md",
+   "commit": "e0c4f66d"
+  },
+  {
+   "id": "dtMEiwsWRpc",
+   "tag": "#LJEE111",
+   "titulo": "Faith and Knowledge - A Sermon on Ephesians 4:13",
+   "fim": "2026-11-10 13:46:28",
+   "segundos": 9.0,
+   "palavras": 6435,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/111-faith-and-knowledge-a-sermon-on-ephesians-4-13.md",
    "commit": ""
   }
  ],
@@ -15679,13 +15691,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "650zV30FmpU",
-  "tag": "#LJEE110",
-  "titulo": "The Church and the World - A Sermon on Ephesians 4:13",
+  "msg_id": "dtMEiwsWRpc",
+  "tag": "#LJEE111",
+  "titulo": "Faith and Knowledge - A Sermon on Ephesians 4:13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 75.2,
-  "inicio": "2026-11-10 13:45:59",
+  "size_mb": 80.7,
+  "inicio": "2026-11-10 13:46:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
