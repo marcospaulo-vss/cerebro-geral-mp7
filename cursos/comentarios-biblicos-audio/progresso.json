@@ -1486,7 +1486,8 @@
   "ASzc_aA3ESI",
   "bWF3Kt7tPxM",
   "TF10m-UveW8",
-  "b1SwVjc5TRM"
+  "b1SwVjc5TRM",
+  "KFMkAEb7asY"
  ],
  "historico": [
   {
@@ -17811,11 +17812,21 @@
    "palavras": 649,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/110-a-destruicao-de-sodoma-e-gomorra-gn-19-24-25-matthew-henry-1662-1714.md",
+   "commit": "c59fd6a5"
+  },
+  {
+   "id": "KFMkAEb7asY",
+   "tag": "#MHGN111",
+   "titulo": "A Punição da Mulher de Ló (Gn 19.26) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:10:08",
+   "segundos": 141.7,
+   "palavras": 551,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/111-a-punicao-da-mulher-de-lo-gn-19-26-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "KFMkAEb7asY": true,
   "SHi3UxzV9us": true,
   "F_gqsg_5Nzg": true,
   "GkqYUaJzBbI": true,
@@ -18112,13 +18123,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "b1SwVjc5TRM",
-  "tag": "#MHGN110",
-  "titulo": "A Destruição de Sodoma e Gomorra (Gn 19.24,25) - Matthew Henry (1662 - 1714)",
+  "msg_id": "KFMkAEb7asY",
+  "tag": "#MHGN111",
+  "titulo": "A Punição da Mulher de Ló (Gn 19.26) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 15.0,
-  "inicio": "2026-11-10 16:05:48",
+  "size_mb": 11.7,
+  "inicio": "2026-11-10 16:07:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18126,6 +18137,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 17930,
- "whisper_proc_s": 3631
+ "whisper_audio_s": 18315,
+ "whisper_proc_s": 3769
 }
