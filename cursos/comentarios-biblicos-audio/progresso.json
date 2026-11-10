@@ -737,7 +737,8 @@
   "EnY3-PjkmHA",
   "RMbsXs7abRk",
   "30_O58B5tw4",
-  "Cv-xLMIKSZM"
+  "Cv-xLMIKSZM",
+  "m9wU5sSWZ08"
  ],
  "historico": [
   {
@@ -8823,6 +8824,17 @@
    "palavras": 3670,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/011-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md",
+   "commit": "f0832dba"
+  },
+  {
+   "id": "m9wU5sSWZ08",
+   "tag": "#HDLC012",
+   "titulo": "Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes | Parte 17",
+   "fim": "2026-11-10 09:59:59",
+   "segundos": 10.3,
+   "palavras": 4013,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/012-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md",
    "commit": ""
   }
  ],
@@ -9145,13 +9157,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Cv-xLMIKSZM",
-  "tag": "#HDLC011",
-  "titulo": "Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes | Parte 18",
+  "msg_id": "m9wU5sSWZ08",
+  "tag": "#HDLC012",
+  "titulo": "Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes | Parte 17",
   "modulo": "Hernandes Dias Lopes · Comentários Expositivos Hagnos",
   "submodulo": "Maria Alice Stoppa Audiobook",
-  "size_mb": 47.1,
-  "inicio": "2026-11-10 09:59:30",
+  "size_mb": 48.9,
+  "inicio": "2026-11-10 09:59:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

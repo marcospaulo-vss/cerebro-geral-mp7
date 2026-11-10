@@ -20,7 +20,7 @@ atualizado: 2026-11-10
 | 9 | [Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 20](009-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md) | 27:36 | 3.814 | Legenda automática do YouTube (pt-orig) |
 | 10 | [Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 19](010-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md) | 28:36 | 3.963 | Legenda automática do YouTube (pt-orig) |
 | 11 | [Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 18](011-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md) | 25:45 | 3.670 | Legenda automática do YouTube (pt-orig) |
-| 12 | Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 17 | 26:41 | na fila | |
+| 12 | [Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 17](012-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md) | 26:41 | 4.013 | Legenda automática do YouTube (pt-orig) |
 | 13 | Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 16 | 28:11 | na fila | |
 | 14 | Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 15 | 28:19 | na fila | |
 | 15 | Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes · Parte 14 | 27:13 | na fila | |
