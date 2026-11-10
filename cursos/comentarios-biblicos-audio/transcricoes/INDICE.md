@@ -34,4 +34,4 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Calvino · Romanos. Gálatas. Efésios. Filipenses. Colossenses (LibriVox)](en/librivox-calvin-en/INDICE.md) | en | LibriVox Audiobooks | 7 / 7 | 35.1 | 360.514 |
 | [Lutero · Gálatas e Gênesis (LibriVox)](en/librivox-luther-en/INDICE.md) | en | LibriVox Audiobooks | 2 / 4 | 29.3 | 103.734 |
 | [John Owen · Hebreus 8 (LibriVox)](en/librivox-owen-en/INDICE.md) | en | LibriVox Audiobooks | 2 / 2 | 8.4 | 87.129 |
-| [Spurgeon · The Treasury of David (LibriVox)](en/librivox-treasury-en/INDICE.md) | en | LibriVox Audiobooks | 8 / 15 | 84.4 | 388.025 |
+| [Spurgeon · The Treasury of David (LibriVox)](en/librivox-treasury-en/INDICE.md) | en | LibriVox Audiobooks | 9 / 15 | 84.4 | 451.287 |
