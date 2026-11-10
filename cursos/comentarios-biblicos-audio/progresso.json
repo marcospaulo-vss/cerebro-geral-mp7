@@ -1396,7 +1396,8 @@
   "HHndBHggZv0",
   "hgVYXxNqOuI",
   "64CDU1Tsl8w",
-  "kofjLHsJM8A"
+  "kofjLHsJM8A",
+  "AAzjrS5ZbnE"
  ],
  "historico": [
   {
@@ -16731,6 +16732,17 @@
    "palavras": 7722,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/226-mobility-a-sermon-on-ephesians-6-15.md",
+   "commit": "73351925"
+  },
+  {
+   "id": "AAzjrS5ZbnE",
+   "tag": "#LJEE227",
+   "titulo": "The Shield of Faith - A Sermon on Ephesians 6:16",
+   "fim": "2026-11-10 14:31:24",
+   "segundos": 10.6,
+   "palavras": 7532,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/227-the-shield-of-faith-a-sermon-on-ephesians-6-16.md",
    "commit": ""
   }
  ],
@@ -17060,13 +17072,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "kofjLHsJM8A",
-  "tag": "#LJEE226",
-  "titulo": "Mobility - A Sermon on Ephesians 6:15",
+  "msg_id": "AAzjrS5ZbnE",
+  "tag": "#LJEE227",
+  "titulo": "The Shield of Faith - A Sermon on Ephesians 6:16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.2,
-  "inicio": "2026-11-10 14:30:53",
+  "size_mb": 87.7,
+  "inicio": "2026-11-10 14:31:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
