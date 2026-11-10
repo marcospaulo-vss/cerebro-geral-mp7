@@ -10,18 +10,20 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 ## CPL2-EMAIL-01 · 12h · É hoje · quem está hoje · ESTOU INDO
 
 - Link: https://o.patrimoniobrasil.com.br/cpl2-email-01
-- Arte: a mesma do grupo das 12h (as 3 pessoas da noite)
+- Arte: a mesma do grupo das 12h (calculadora do inventário)
 
-**Assunto:** 🎁 Hoje, 19h30: um presente só para quem estiver ao vivo
-**Pré-cabeçalho:** Encontro 2: como evitar o inventário e proteger o seu patrimônio.
+**Assunto:** Quanto a sua família perderia no inventário? Hoje você descobre (no centavo)
+**Pré-cabeçalho:** A calculadora do inventário é liberada hoje, 19h30, só para quem estiver ao vivo.
 
 > %FIRSTNAME%,
 >
-> Ontem a conversa foi difícil, e a gente sabe disso. Hoje é o outro lado dessa história.
+> Você sabe quanto a sua família perderia num inventário? Não uma média: o valor da sua família, no centavo.
 >
-> Às 19h30 (horário de Brasília), três especialistas do Patrimônio Brasil mostram, ao vivo, **como evitar o inventário e proteger o seu patrimônio**, sem que você perca o controle do que levou uma vida para construir.
+> Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse número quando já não dá mais para mudar nada.
 >
-> E hoje tem presente: **quem estiver ao vivo recebe um presente exclusivo e gratuito**, liberado só durante o encontro. Também é liberada a **calculadora do inventário**, para você ver o número da sua família.
+> Hoje, às 19h30 (horário de Brasília), no segundo encontro do Seminário Patrimônio Brasil, três especialistas mostram **como evitar o inventário e proteger o seu patrimônio**. E liberam o presente de hoje: a **calculadora do inventário**, que mostra exatamente quanto ficaria pelo caminho, dentro da sua realidade.
+>
+> Ela só é liberada dentro do encontro, para quem estiver ao vivo.
 >
 > Faça duas coisas agora:
 >

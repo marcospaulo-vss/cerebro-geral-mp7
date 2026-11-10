@@ -8,10 +8,9 @@ atualizado: 2026-11-10
 Pedido do Marcos Paulo em 10/11:
 - Antes da live, toda mensagem leva **2 CTAs**: ativar o lembrete no YouTube e uma ação de engajamento, com **palavra-chave diferente em cada uma**.
 - A primeira mostra quem faz o encontro de hoje.
-- **Tudo bate no presente**: um presente exclusivo e gratuito, liberado durante a live, só para quem estiver ao vivo.
-- A **calculadora do inventário** também é liberada durante a live.
+- **O motivo de hoje é a calculadora** (ditado das 11h05): o presente exclusivo e gratuito de quem estiver ao vivo é a **calculadora do inventário**, que mostra no centavo quanto a família perderia no inventário, dentro da realidade dela. Só é liberada dentro da live.
+- Imagem: calculadora e pessoa preocupada fazendo contas. Estimular sempre o chat.
 - À tarde sai um **vídeo sobre O Número**, o número que é revelado na live.
-- O presente não é descrito na copy, para guardar a surpresa; a calculadora é citada à parte.
 
 Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTube (`M0UcF-x3Oy4`), 19h30.
 
@@ -21,8 +20,8 @@ Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTub
 
 | Hora | Peça | CTA de engajamento | Link PB | Link antigos |
 |---|---|---|---|---|
-| 12h | Quem está hoje + o presente | comente **ESTOU INDO** | cpl2-grupo-01 | cpl2-ga-01 |
-| 13h30 | O presente + enquete | responda a **enquete** | cpl2-grupo-01b | cpl2-ga-02 |
+| 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | cpl2-ga-01 |
+| 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | cpl2-ga-02 |
 | 15h | Vídeo: o número que vai ser revelado | comente **QUERO MEU NÚMERO** | cpl2-grupo-02b | cpl2-ga-03 |
 | 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | cpl2-ga-04 |
 | 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | cpl2-ga-05 |
@@ -31,57 +30,67 @@ Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTub
 | 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl2-grupo-05b | |
 | 21h45 | Depois do encontro | lembrete de amanhã | cpl2-grupo-06 (CPL 3) | |
 
-## CPL2-GRUPO-01 · 12h · Quem está hoje + o presente · ESTOU INDO
+## CPL2-GRUPO-01 · 12h · Quem está hoje + a calculadora · ESTOU INDO
 
-- Arte: as 3 pessoas da noite (Elaine, Bruno e Maione), nomes na arte, selo "presente ao vivo"
+- Arte: calculadora do inventário com o visor "R$ ?" + quem faz o encontro hoje (Elaine Montenegro, Bruno Couto e Maione) + os 2 CTAs
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-01
 
 🔴 *HOJE, 19H30 · ENCONTRO 2*
 
-Hoje são três especialistas com você, ao vivo, para mostrar *como evitar o inventário e proteger o seu patrimônio*.
+Você sabe quanto a sua família perderia no inventário? Não uma média: o valor da *sua* família, no centavo. 🧮
 
-E tem mais: 🎁 *quem estiver ao vivo recebe um presente exclusivo e gratuito*. Ele só é liberado durante o encontro, para quem estiver lá.
+Hoje, ao vivo, três especialistas do Patrimônio Brasil mostram como evitar o inventário e proteger o seu patrimônio. E liberam o presente de hoje: a *calculadora do inventário*, que mostra exatamente quanto ficaria pelo caminho.
+
+🎁 Ela só é liberada dentro do encontro, para quem estiver ao vivo.
 
 Faça duas coisas agora 👇
 
-1️⃣ *Ative o lembrete* no YouTube, para não perder a hora: {link}
+1️⃣ *Ative o lembrete* no YouTube: {link}
 
 2️⃣ No chat do vídeo, comente *ESTOU INDO* 🙋
 
-## CPL2-GRUPO-01B · 13h30 · O presente + enquete
+## CPL2-GRUPO-01B · 13h30 · A calculadora + enquete
 
-- Arte: o presente de hoje (caixa de presente + "só para quem estiver ao vivo")
+- Arte: pessoa fazendo contas com a calculadora (visor "R$ ?") + "você sabe o seu número?" + CTA da enquete
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-01b
 - Logo depois da arte, a enquete
 
-🎁 Hoje tem presente, e ele é só de quem estiver ao vivo.
+Imposto, custas, honorários, avaliação dos bens… Somando tudo, quanto do que você construiu ficaria no inventário? 🤔
 
-Durante o encontro, às 19h30, a gente libera um *presente exclusivo e gratuito* e também a *calculadora do inventário*, para você ver quanto o inventário custaria para a sua família.
+A maioria das famílias só descobre esse número quando já não dá mais para mudar nada.
 
-Antes, uma pergunta 👇 responda na enquete aqui embaixo.
+Hoje, às 19h30, quem estiver ao vivo recebe a *calculadora do inventário* 🧮 e vê esse valor no centavo, dentro da realidade da sua família.
 
-👉 *Ative o lembrete para não perder o presente:* {link}
+Antes, responda na enquete aqui embaixo 👇
 
-**Enquete:** Na sua família, já teve inventário?
-- Sim, e foi difícil
-- Sim, e ainda não terminou
-- Ainda não
-- Não sei
+👉 *Ative o lembrete para não perder a calculadora:* {link}
+
+**Enquete:** Você sabe quanto a sua família perderia num inventário?
+- Não faço ideia
+- Tenho uma noção
+- Sei mais ou menos
+- Nunca tinha pensado nisso
 
 ## CPL2-GRUPO-02B · 15h · Vídeo: o número que vai ser revelado · QUERO MEU NÚMERO
 
-- Vídeo do time sobre O Número (o Marcos Paulo manda); sem vídeo, vai com a arte de O Número
+- Vídeo do time sobre a calculadora (o Marcos Paulo manda); sem vídeo, vai com a arte da calculadora
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-02b
 
 Dá o play 🎥
 
-Toda família tem um número: quanto o inventário tiraria do que você construiu. Hoje à noite, ao vivo, esse número é revelado.
-
-Durante o encontro, a *calculadora do inventário* é liberada, e quem estiver ao vivo ainda recebe um 🎁 *presente exclusivo*.
+Toda família tem um número: quanto o inventário tiraria do que você construiu. Hoje à noite, a calculadora do inventário mostra esse número no centavo, e ela só é liberada para quem estiver ao vivo. 🧮
 
 1️⃣ *Ative o lembrete:* {link}
 
 2️⃣ No chat do vídeo, comente *QUERO MEU NÚMERO*
+
+**Roteiro sugerido para o vídeo (30 a 45 s, quem grava fala para a câmera):**
+
+1. Gancho (0 a 5 s): "Você sabe quanto a sua família perderia se precisasse fazer um inventário amanhã?"
+2. Problema (5 a 15 s): "Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse número no pior momento, quando não dá mais para mudar nada."
+3. A calculadora (15 a 30 s): "Hoje, às 19h30, no segundo encontro do Seminário Patrimônio Brasil, a gente libera a calculadora do inventário. Ela mostra, no centavo, quanto ficaria pelo caminho na realidade da sua família."
+4. Condição (30 a 38 s): "Mas ela só é liberada dentro do encontro, para quem estiver ao vivo."
+5. Ação (38 a 45 s): "Ative o lembrete agora e já comente no chat: QUERO MEU NÚMERO."
 
 ## CPL2-GRUPO-03 · 17h · Chame quem decide junto · 🔥
 

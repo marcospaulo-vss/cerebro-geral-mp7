@@ -9,6 +9,10 @@ LINHAS = {'CPL2-GRUPO-01': ('GRUPO', [52, 62]), 'CPL2-GRUPO-01B': ('GRUPO', [53,
           'CPL2-GRUPO-04': ('GRUPO', [57, 66]), 'CPL2-GRUPO-04B': ('GRUPO', [58, 67]), 'CPL2-GRUPO-05': ('GRUPO', [59, 68]), 'CPL2-GRUPO-05B': ('GRUPO', [60]),
           'CPL2-GRUPO-06': ('GRUPO', [61]), 'CPL2-API-01': ('API', [86, 87]), 'CPL2-API-03': ('API', [88]), 'CPL2-API-04, 05 e 06': ('API', [89, 90, 91]),
           'CPL2-EMAIL-01': ("'E-MAIL'", [25]), 'CPL2-EMAIL-02': ("'E-MAIL'", [26])}
+GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
+ARTE = {'CPL2-GRUPO-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-API-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'),
+        'CPL2-EMAIL-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-GRUPO-01B': ('pb_cpl2_enquete_calc.jpg', '1r48Bx0w86MT6-frJdM07_NAztBsens7A')}
+SO = set(sys.argv[2:])  # códigos a refazer; vazio = todos
 ent = lambda s: ''.join(c if ord(c) < 0x10000 else f'&#{ord(c)};' for c in s)
 def ponte(*a):
     d = json.loads(subprocess.run(['python3', '-I', PONTE, *a], capture_output=True, text=True, timeout=240).stdout)
@@ -28,8 +32,8 @@ for canal in ('grupo', 'api', 'email'):
     cab = s.split('\n## ')[0].split('---', 2)[2]
     for sec in s.split('\n## ')[1:]:
         tit, corpo = sec.split('\n', 1); cod = tit.split(' · ')[0].strip()
-        if cod not in LINHAS: continue
-        h = (f'<h1>{html.escape(tit)}</h1><p><b>Status:</b> em revisão (10/11). Arte: em preparo, entra neste doc quando ficar pronta.</p>'
+        if cod not in LINHAS or (SO and cod not in SO): continue
+        h = (f'<h1>{html.escape(tit)}</h1><p><b>Status:</b> em revisão (10/11).</p>' + (f'<h2>Arte</h2><p><img src="{GIST}{ARTE[cod][0]}" width="320"></p><p><a href="https://drive.google.com/file/d/{ARTE[cod][1]}/view">Abrir a arte no Drive</a></p>' if cod in ARTE else '<p>Arte: em preparo.</p>') +
              f'<p><b>Contexto do dia:</b></p>{md2html(cab)}<h2>Peça</h2>'
              '<table cellpadding="14" style="border-collapse:collapse;width:100%"><tr><td style="background:#f6f6f6;border-left:4px solid #EF7D00">'
              f'{md2html(corpo)}</td></tr></table>')
@@ -37,5 +41,6 @@ for canal in ('grupo', 'api', 'email'):
         novos[cod] = ponte('doc_html', PASTA[canal], f'{tit} · 10-11', f)['id']; print(cod, novos[cod], flush=True)
 hl = lambda i: f'=HYPERLINK("https://docs.google.com/document/d/{i}/edit";"📄 abrir copy")'
 for cod, (aba, ls) in LINHAS.items():
+    if cod not in novos: continue
     for l in ls: ponte('gravar', PLAN, f'{aba}!G{l}', json.dumps([[hl(novos[cod])]]))
 json.dump(novos, open(os.path.join(tmp, 'novos.json'), 'w'), indent=1); print('planilha ok')
