@@ -278,7 +278,7 @@ atualizado: 2026-11-10
 | 267 | [Lessons from the Jews - A Sermon on Romans 11:11-12](267-lessons-from-the-jews-a-sermon-on-romans-11-11-12.md) | 46:39 | 7.251 | Legenda automática do YouTube (en-orig) |
 | 268 | [Apostle to the Gentiles - A Sermon on Romans 11:13-15](268-apostle-to-the-gentiles-a-sermon-on-romans-11-13-15.md) | 46:49 | 7.068 | Legenda automática do YouTube (en-orig) |
 | 269 | [Life From the Dead - A Sermon on Romans 11:13-15](269-life-from-the-dead-a-sermon-on-romans-11-13-15.md) | 44:17 | 6.433 | Legenda automática do YouTube (en-orig) |
-| 270 | The Terms Defined - A Sermon on Romans 11:16-17 | 43:59 | na fila | |
+| 270 | [The Terms Defined - A Sermon on Romans 11:16-17](270-the-terms-defined-a-sermon-on-romans-11-16-17.md) | 43:59 | 6.299 | Legenda automática do YouTube (en-orig) |
 | 271 | The Olive Tree - A Sermon on Romans 11:16-17 | 50:59 | na fila | |
 | 272 | None Should Boast - A Sermon on Romans 11:18-22 | 45:05 | na fila | |
 | 273 | Pride - A Sermon on Romans 11:18-22 | 49:41 | na fila | |
