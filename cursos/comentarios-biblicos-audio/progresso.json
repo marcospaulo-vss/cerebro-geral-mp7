@@ -908,7 +908,8 @@
   "FEEO3QUyPWw",
   "ASSlFowm1Ls",
   "Er42cmCzHGk",
-  "06Pn0vFeGhk"
+  "06Pn0vFeGhk",
+  "UawmjkoM6-4"
  ],
  "historico": [
   {
@@ -10875,6 +10876,17 @@
    "palavras": 7588,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/098-the-infirmity-of-the-flesh-a-sermon-on-romans-6-19.md",
+   "commit": "7d99b426"
+  },
+  {
+   "id": "UawmjkoM6-4",
+   "tag": "#LJRE099",
+   "titulo": "Servants of Sin - A Sermon on Romans 6:20-21",
+   "fim": "2026-11-10 11:18:53",
+   "segundos": 9.2,
+   "palavras": 7346,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/099-servants-of-sin-a-sermon-on-romans-6-20-21.md",
    "commit": ""
   }
  ],
@@ -11198,13 +11210,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "06Pn0vFeGhk",
-  "tag": "#LJRE098",
-  "titulo": "The Infirmity of the Flesh - A Sermon on Romans 6:19",
+  "msg_id": "UawmjkoM6-4",
+  "tag": "#LJRE099",
+  "titulo": "Servants of Sin - A Sermon on Romans 6:20-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.7,
-  "inicio": "2026-11-10 11:18:23",
+  "size_mb": 94.6,
+  "inicio": "2026-11-10 11:18:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
