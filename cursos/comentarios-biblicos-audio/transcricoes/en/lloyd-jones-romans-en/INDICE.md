@@ -76,7 +76,7 @@ atualizado: 2026-11-10
 | 65 | [Believe God – A Sermon on Romans 4:18-25](065-believe-god-a-sermon-on-romans-4-18-25.md) | 52:39 | 8.161 | Legenda automática do YouTube (en-orig) |
 | 66 | [Certainty of Salvation - A Sermon on Romans 5:1-2](066-certainty-of-salvation-a-sermon-on-romans-5-1-2.md) | 40:37 | 5.893 | Legenda automática do YouTube (en-orig) |
 | 67 | [Having Peace with God - A Sermon on Romans 5:1-2](067-having-peace-with-god-a-sermon-on-romans-5-1-2.md) | 48:53 | 7.698 | Legenda automática do YouTube (en-orig) |
-| 68 | Standing in Grace - A Sermon on Romans 5:1-2 | 43:17 | na fila | |
+| 68 | [Standing in Grace - A Sermon on Romans 5:1-2](068-standing-in-grace-a-sermon-on-romans-5-1-2.md) | 43:17 | 6.166 | Legenda automática do YouTube (en-orig) |
 | 69 | Glory Begun Below - A Sermon on Romans 5:1-2 | 49:31 | na fila | |
 | 70 | Times of Trial - A Sermon on Romans 5:3-5 | 46:13 | na fila | |
 | 71 | Glory in Tribulation - A Sermon on Romans 5:5 | 48:57 | na fila | |

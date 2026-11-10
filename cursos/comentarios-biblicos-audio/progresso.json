@@ -878,7 +878,8 @@
   "tAW8HkDbRD8",
   "-fSriINcYck",
   "P0e2YowUhQo",
-  "Lt5OqNWJEwM"
+  "Lt5OqNWJEwM",
+  "nl5SrwD6ZlA"
  ],
  "historico": [
   {
@@ -10515,6 +10516,17 @@
    "palavras": 7698,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/067-having-peace-with-god-a-sermon-on-romans-5-1-2.md",
+   "commit": "36c866ca"
+  },
+  {
+   "id": "nl5SrwD6ZlA",
+   "tag": "#LJRE068",
+   "titulo": "Standing in Grace - A Sermon on Romans 5:1-2",
+   "fim": "2026-11-10 11:03:12",
+   "segundos": 11.1,
+   "palavras": 6166,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/068-standing-in-grace-a-sermon-on-romans-5-1-2.md",
    "commit": ""
   }
  ],
@@ -10837,13 +10849,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Lt5OqNWJEwM",
-  "tag": "#LJRE067",
-  "titulo": "Having Peace with God - A Sermon on Romans 5:1-2",
+  "msg_id": "nl5SrwD6ZlA",
+  "tag": "#LJRE068",
+  "titulo": "Standing in Grace - A Sermon on Romans 5:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.5,
-  "inicio": "2026-11-10 11:02:39",
+  "size_mb": 79.3,
+  "inicio": "2026-11-10 11:03:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
