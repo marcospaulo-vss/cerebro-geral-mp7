@@ -855,7 +855,8 @@
   "V6ghFuJpnGg",
   "AJ5r0OsnLZ8",
   "fj9Mz26pLzI",
-  "vu-yAawJbTw"
+  "vu-yAawJbTw",
+  "JnyHG1VfLE8"
  ],
  "historico": [
   {
@@ -10239,6 +10240,17 @@
    "palavras": 6789,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/044-there-is-none-righteous-a-sermon-on-romans-3-9-20.md",
+   "commit": "6c5e8fe6"
+  },
+  {
+   "id": "JnyHG1VfLE8",
+   "tag": "#LJRE045",
+   "titulo": "Man Under Sin - A Sermon on Romans 3:10-12",
+   "fim": "2026-11-10 10:55:27",
+   "segundos": 8.7,
+   "palavras": 7064,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/045-man-under-sin-a-sermon-on-romans-3-10-12.md",
    "commit": ""
   }
  ],
@@ -10561,13 +10573,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vu-yAawJbTw",
-  "tag": "#LJRE044",
-  "titulo": "There is None Righteous - A Sermon on Romans 3:9-20",
+  "msg_id": "JnyHG1VfLE8",
+  "tag": "#LJRE045",
+  "titulo": "Man Under Sin - A Sermon on Romans 3:10-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.8,
-  "inicio": "2026-11-10 10:54:59",
+  "size_mb": 91.7,
+  "inicio": "2026-11-10 10:55:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
