@@ -51,7 +51,7 @@ atualizado: 2026-11-10
 | 40 | [A Depravação do Mundo (Gn 6.1.2) - Matthew Henry (1662 - 1714)](040-a-depravacao-do-mundo-gn-6-1-2-matthew-henry-1662-1714.md) | 06:28 | 615 | Legenda automática do YouTube (pt-orig) |
 | 41 | [A Depravação do Mundo (Gn 6.3) - Matthew Henry (1662 - 1714)](041-a-depravacao-do-mundo-gn-6-3-matthew-henry-1662-1714.md) | 05:47 | 584 | Whisper local (large-v3-turbo) |
 | 42 | [A Depravação do Mundo (Gn 6.4.5) - Matthew Henry (1662 - 1714)](042-a-depravacao-do-mundo-gn-6-4-5-matthew-henry-1662-1714.md) | 08:19 | 936 | Whisper local (large-v3-turbo) |
-| 43 | A Humanidade é Ameaçada com a Destruição (Gn 6.6,7) - Matthew Henry (1662 - 1714) | 09:14 | na fila | |
+| 43 | [A Humanidade é Ameaçada com a Destruição (Gn 6.6.7) - Matthew Henry (1662 - 1714)](043-a-humanidade-e-ameacada-com-a-destruicao-gn-6-6-7-matthew-henry-1662-1.md) | 09:14 | 1.060 | Whisper local (large-v3-turbo) |
 | 44 | Noé, um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714) | 07:35 | na fila | |
 | 45 | A Depravação do Mundo (Gn 6.11,12) - Matthew Henry (1662 - 1714) | 05:16 | na fila | |
 | 46 | A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714) | 18:31 | na fila | |
