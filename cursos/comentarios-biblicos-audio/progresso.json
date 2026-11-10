@@ -1362,7 +1362,8 @@
   "a2vyC2TrpyU",
   "brg3mQrgiAU",
   "XLHYtawiDtQ",
-  "Lb1K5PJ38Uo"
+  "Lb1K5PJ38Uo",
+  "4nrKCFxW8NQ"
  ],
  "historico": [
   {
@@ -16323,6 +16324,17 @@
    "palavras": 7398,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/192-temptation-and-sin-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "cbdf2f1f"
+  },
+  {
+   "id": "4nrKCFxW8NQ",
+   "tag": "#LJEE193",
+   "titulo": "Discouragement - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:14:48",
+   "segundos": 9.1,
+   "palavras": 7788,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/193-discouragement-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16652,13 +16664,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Lb1K5PJ38Uo",
-  "tag": "#LJEE192",
-  "titulo": "Temptation and Sin - A Sermon on Ephesians 6:10-13",
+  "msg_id": "4nrKCFxW8NQ",
+  "tag": "#LJEE193",
+  "titulo": "Discouragement - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.6,
-  "inicio": "2026-11-10 14:14:19",
+  "size_mb": 89.3,
+  "inicio": "2026-11-10 14:14:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
