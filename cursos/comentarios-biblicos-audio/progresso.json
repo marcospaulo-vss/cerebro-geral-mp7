@@ -1359,7 +1359,8 @@
   "vcTrVRi7RNs",
   "MTIWQLKtRhY",
   "9jyvcT5RNZA",
-  "a2vyC2TrpyU"
+  "a2vyC2TrpyU",
+  "brg3mQrgiAU"
  ],
  "historico": [
   {
@@ -16287,6 +16288,17 @@
    "palavras": 7832,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/189-attacks-on-assurance-2-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "632ce1d4"
+  },
+  {
+   "id": "brg3mQrgiAU",
+   "tag": "#LJEE190",
+   "titulo": "Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:13:48",
+   "segundos": 9.4,
+   "palavras": 7134,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/190-quenching-the-spirit-1-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16616,13 +16628,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "a2vyC2TrpyU",
-  "tag": "#LJEE189",
-  "titulo": "Attacks on Assurance (2) - A Sermon on Ephesians 6:10-13",
+  "msg_id": "brg3mQrgiAU",
+  "tag": "#LJEE190",
+  "titulo": "Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.2,
-  "inicio": "2026-11-10 14:13:19",
+  "size_mb": 85.5,
+  "inicio": "2026-11-10 14:13:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
