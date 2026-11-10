@@ -36,7 +36,7 @@ atualizado: 2026-11-10
 | 25 | [The Wrath of God - A Sermon on Romans 1:18](025-the-wrath-of-god-a-sermon-on-romans-1-18.md) | 49:37 | 7.139 | Legenda automática do YouTube (en-orig) |
 | 26 | [The Wrath of God Revealed - A Sermon on Romans 1:18](026-the-wrath-of-god-revealed-a-sermon-on-romans-1-18.md) | 43:59 | 6.154 | Legenda automática do YouTube (en-orig) |
 | 27 | [Ungodliness - A Sermon on Romans 1:18](027-ungodliness-a-sermon-on-romans-1-18.md) | 43:19 | 5.951 | Legenda automática do YouTube (en-orig) |
-| 28 | Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20 | 50:51 | na fila | |
+| 28 | [Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20](028-their-foolish-heart-was-darkened-a-sermon-on-romans-1-18-20.md) | 50:51 | 6.775 | Legenda automática do YouTube (en-orig) |
 | 29 | They Became Fools - A Sermon on Romans 1:18-32 | 49:19 | na fila | |
 | 30 | Declared with Power – A Sermon on Romans 1:1-4 | 47:11 | na fila | |
 | 31 | Thou Art Inexcusable, O Man - A Sermon on Romans 2:1 | 41:41 | na fila | |

@@ -838,7 +838,8 @@
   "LEuyLXzR1Zs",
   "g2UId5rWeH4",
   "KaHP2cggNlA",
-  "9X2G2XpApIQ"
+  "9X2G2XpApIQ",
+  "WdWrHOD_QeI"
  ],
  "historico": [
   {
@@ -10035,6 +10036,17 @@
    "palavras": 5951,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/027-ungodliness-a-sermon-on-romans-1-18.md",
+   "commit": "4cd35484"
+  },
+  {
+   "id": "WdWrHOD_QeI",
+   "tag": "#LJRE028",
+   "titulo": "Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20",
+   "fim": "2026-11-10 10:44:27",
+   "segundos": 10.8,
+   "palavras": 6775,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/028-their-foolish-heart-was-darkened-a-sermon-on-romans-1-18-20.md",
    "commit": ""
   }
  ],
@@ -10357,13 +10369,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "9X2G2XpApIQ",
-  "tag": "#LJRE027",
-  "titulo": "Ungodliness - A Sermon on Romans 1:18",
+  "msg_id": "WdWrHOD_QeI",
+  "tag": "#LJRE028",
+  "titulo": "Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.3,
-  "inicio": "2026-11-10 10:43:55",
+  "size_mb": 93.1,
+  "inicio": "2026-11-10 10:44:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
