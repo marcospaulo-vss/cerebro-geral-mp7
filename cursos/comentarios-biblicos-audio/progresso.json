@@ -1271,7 +1271,8 @@
   "gIm8ljyAW6U",
   "hvfmJV3yH8c",
   "eHmDaqLP4s8",
-  "0yjUyjg-GrM"
+  "0yjUyjg-GrM",
+  "qEI2mqUgNo8"
  ],
  "historico": [
   {
@@ -15231,6 +15232,17 @@
    "palavras": 6440,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/100-the-body-of-christ-a-sermon-on-ephesians-4-4-6.md",
+   "commit": "731932bc"
+  },
+  {
+   "id": "qEI2mqUgNo8",
+   "tag": "#LJEE101",
+   "titulo": "The Work of the Spirit in the Church - A Sermon on Ephesians 4:4-6",
+   "fim": "2026-11-10 13:43:05",
+   "segundos": 10.1,
+   "palavras": 6117,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/101-the-work-of-the-spirit-in-the-church-a-sermon-on-ephesians-4-4-6.md",
    "commit": ""
   }
  ],
@@ -15559,13 +15571,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "0yjUyjg-GrM",
-  "tag": "#LJEE100",
-  "titulo": "The Body of Christ - A Sermon on Ephesians 4:4-6",
+  "msg_id": "qEI2mqUgNo8",
+  "tag": "#LJEE101",
+  "titulo": "The Work of the Spirit in the Church - A Sermon on Ephesians 4:4-6",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.6,
-  "inicio": "2026-11-10 13:42:35",
+  "size_mb": 79.6,
+  "inicio": "2026-11-10 13:42:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
