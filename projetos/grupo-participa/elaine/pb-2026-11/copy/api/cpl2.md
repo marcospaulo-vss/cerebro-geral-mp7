@@ -13,11 +13,11 @@ Texto dos templates no molde dos que passaram como **Utilidade** em 09/11 (hoje_
 
 | Hora | Peça | Template | Botão | Link | Arte (CTAs na imagem) |
 |---|---|---|---|---|---|
-| 12h | É hoje · quem está hoje | pb_2026_11_cpl2_hoje | Ativar o lembrete | cpl2-api-01 | calculadora do inventário ("quanto a sua família perderia?") + "só ao vivo" + "ative o lembrete" + "comente ESTOU INDO" |
-| 18h30 | Falta 1 hora | pb_2026_11_cpl2_1hora | Ativar o lembrete | cpl2-api-03 | falta 1 hora + 🎁 presente ao vivo + "comente AGUARDANDO" |
-| 19h30 | Começou | pb_2026_11_cpl2_aovivo | Acessar | cpl2-api-04 | ao vivo |
-| 20h | Ainda dá tempo | pb_2026_11_cpl2_tempo | Acessar | cpl2-api-05 | ainda dá tempo |
-| 20h15 | Ainda dá tempo · 2ª vez | pb_2026_11_cpl2_tempo2 | Acessar | cpl2-api-06 | ainda dá tempo |
+| 12h | É hoje · quem está hoje | pb_2026_11_cpl2_hoje | Ativar o lembrete | cpl2-api-01 | pb_cpl2_hoje_calc (enviada às 12h10) |
+| 18h30 | Falta 1 hora | pb_2026_11_cpl2_1hora | Ativar o lembrete | cpl2-api-03 | pb_cpl2_1hora_gente (3 pessoas + falta 1 hora + comente AGUARDANDO) |
+| 19h30 | Começou | pb_2026_11_cpl2_aovivo | Acessar | cpl2-api-04 | pb_cpl2_aovivo_gente |
+| 20h | Ainda dá tempo | pb_2026_11_cpl2_tempo | Acessar | cpl2-api-05 | pb_cpl2_tempo_gente |
+| 20h15 | Ainda dá tempo · 2ª vez | pb_2026_11_cpl2_tempo2 | Acessar | cpl2-api-06 | pb_cpl2_tempo_gente |
 
 ## CPL2-API-01 · 12h · É hoje · pb_2026_11_cpl2_hoje
 

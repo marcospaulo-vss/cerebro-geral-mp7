@@ -20,38 +20,38 @@ Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTub
 
 | Hora | Peça | CTA de engajamento | Link | Arte |
 |---|---|---|---|---|
-| 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | pb_cpl2_hoje_calc |
-| 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | pb_cpl2_enquete_calc |
-| 15h | Vídeo: o número revelado hoje | comente **QUERO MEU NÚMERO** | cpl2-grupo-02b | vídeo (ou pb_cpl2_numero_calc) |
-| 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | pb_cpl2_familia_calc |
-| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | pb_cpl2_1hora_calc |
-| 19h | A sala está aberta | escreva **CHEGUEI** no chat | cpl2-grupo-04b | pb_cpl2_sala_calc |
-| 19h30 | Estamos ao vivo | só entrar | cpl2-grupo-05 | pb_cpl2_aovivo_calc |
-| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl2-grupo-05b | pb_cpl2_tempo_calc |
-| 21h45 | Depois do encontro | lembrete de amanhã | cpl2-grupo-06 (CPL 3) | pb_cpl2_amanha |
+| 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | pb_cpl2_hoje_gente |
+| 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | pb_cpl2_enquete_gente |
+| 15h | Vídeo: o número revelado hoje | comente **QUERO MEU NÚMERO** | cpl2-grupo-02b | vídeo (ou pb_cpl2_numero_gente) |
+| 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | pb_cpl2_familia_gente |
+| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | pb_cpl2_1hora_gente |
+| 19h | A sala está aberta | escreva **CHEGUEI** no chat | cpl2-grupo-04b | pb_cpl2_sala_gente |
+| 19h30 | Estamos ao vivo | só entrar | cpl2-grupo-05 | pb_cpl2_aovivo_gente |
+| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl2-grupo-05b | pb_cpl2_tempo_gente |
+| 21h45 | Depois do encontro | lembrete de amanhã | cpl2-grupo-06 (CPL 3) | pb_cpl2_amanha_gente |
 
 ## CPL2-GRUPO-01 · 12h · Quem está hoje + a calculadora · ESTOU INDO
 
-- Arte: calculadora do inventário com o visor "R$ ?" + quem faz o encontro hoje (Elaine Montenegro, Bruno Couto e Maione) + os 2 CTAs
+- Arte: pb_cpl2_hoje_calc.jpg (enviada às 12h14; a versão com as pessoas, pb_cpl2_hoje_gente.jpg, fica para reenvio)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-01
 
 🔴 *HOJE, 19H30 · ENCONTRO 2*
 
 Você sabe quanto a sua família perderia no inventário? Não uma média: o valor da *sua* família, no centavo. 🧮
 
-Hoje, ao vivo, três especialistas do Patrimônio Brasil mostram como evitar o inventário e proteger o seu patrimônio. E liberam o presente de hoje: a *calculadora do inventário*, que mostra exatamente quanto ficaria pelo caminho.
+Hoje, ao vivo, Elaine Montenegro, Bruno Couto e Rafael Maione mostram como evitar o inventário e proteger o seu patrimônio. E liberam o presente de hoje: a *calculadora do inventário*, que mostra exatamente quanto ficaria pelo caminho.
 
 🎁 Ela só é liberada dentro do encontro, para quem estiver ao vivo.
 
 Faça duas coisas agora 👇
 
-1️⃣ *Ative o lembrete* no YouTube: {link}
+1️⃣ *Ative o lembrete* no YouTube: https://o.patrimoniobrasil.com.br/cpl2-grupo-01
 
 2️⃣ No chat do vídeo, comente *ESTOU INDO* 🙋
 
 ## CPL2-GRUPO-01B · 13h30 · A calculadora + enquete
 
-- Arte: pessoa fazendo contas com a calculadora (visor "R$ ?") + "você sabe o seu número?" + CTA da enquete
+- Arte: pb_cpl2_enquete_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-01b
 - Logo depois da arte, a enquete
 
@@ -63,7 +63,7 @@ Hoje, às 19h30, quem estiver ao vivo recebe a *calculadora do inventário* 🧮
 
 Antes, responda na enquete aqui embaixo 👇
 
-👉 *Ative o lembrete para não perder a calculadora:* {link}
+👉 *Ative o lembrete para não perder a calculadora:* https://o.patrimoniobrasil.com.br/cpl2-grupo-01b
 
 **Enquete:** Você sabe quanto a sua família perderia num inventário?
 - Não faço ideia
@@ -80,7 +80,7 @@ Dá o play 🎥
 
 Toda família tem um número: quanto o inventário tiraria do que você construiu. Hoje à noite, a calculadora do inventário mostra esse número no centavo, e ela só é liberada para quem estiver ao vivo. 🧮
 
-1️⃣ *Ative o lembrete:* {link}
+1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl2-grupo-02b
 
 2️⃣ No chat do vídeo, comente *QUERO MEU NÚMERO*
 
@@ -94,7 +94,7 @@ Toda família tem um número: quanto o inventário tiraria do que você construi
 
 ## CPL2-GRUPO-03 · 17h · Chame quem decide junto · 🔥
 
-- Arte: pb_cpl2_familia_calc (família diante da calculadora + "chame quem decide junto")
+- Arte: pb_cpl2_familia_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-03
 
 Faltam 2h30 para o *Encontro 2* ⏰
@@ -103,13 +103,13 @@ O número que a calculadora do inventário mostra hoje não é só seu: é de qu
 
 Marido, esposa, filhos: quem decide junto com você precisa ver esse número também. E a calculadora só é liberada para quem estiver ao vivo. 🧮
 
-👉 *Mande este link para essa pessoa:* {link}
+👉 *Mande este link para essa pessoa:* https://o.patrimoniobrasil.com.br/cpl2-grupo-03
 
 E reaja com 🔥 nesta mensagem se vocês vão assistir juntos hoje.
 
 ## CPL2-GRUPO-04 · 18h30 · Falta 1 hora · AGUARDANDO
 
-- Arte: pb_cpl2_1hora_calc (falta 1 hora + calculadora)
+- Arte: pb_cpl2_1hora_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-04
 
 *Falta 1 hora* ⏳
@@ -118,13 +118,13 @@ Daqui a pouco você descobre quanto a sua família perderia no inventário, no c
 
 A calculadora do inventário é liberada durante o encontro, só para quem estiver ao vivo.
 
-1️⃣ *Ative o lembrete:* {link}
+1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl2-grupo-04
 
 2️⃣ Já deixe no chat do vídeo: *AGUARDANDO* ⏳
 
 ## CPL2-GRUPO-04B · 19h · A sala está aberta · CHEGUEI
 
-- Arte: pb_cpl2_sala_calc (sala aberta + calculadora)
+- Arte: pb_cpl2_sala_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-04b
 
 A sala do *Encontro 2* já está aberta 🪑
@@ -133,41 +133,41 @@ Entre agora para garantir o seu lugar: a calculadora do inventário só é liber
 
 Escreva *CHEGUEI* no chat da live, para a gente saber que você está aqui.
 
-👉 *Entre agora:* {link}
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-grupo-04b
 
 ## CPL2-GRUPO-05 · 19h30 · Estamos ao vivo
 
-- Arte: pb_cpl2_aovivo_calc
+- Arte: pb_cpl2_aovivo_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-05
 
 🔴 *ESTAMOS AO VIVO*
 
-Começou o Encontro 2: como evitar o inventário e proteger o seu patrimônio.
+Começou o Encontro 2, com Elaine Montenegro, Bruno Couto e Rafael Maione: como evitar o inventário e proteger o seu patrimônio.
 
 A calculadora do inventário é liberada durante o encontro, só para quem está ao vivo. 🧮
 
-👉 *Entre agora:* {link}
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-grupo-05
 
 ## CPL2-GRUPO-05B · 20h15 · Ainda dá tempo (só com ordem do Marcos Paulo)
 
-- Arte: pb_cpl2_tempo_calc
+- Arte: pb_cpl2_tempo_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-05b
 
 Ainda dá tempo ⏱️
 
 A calculadora do inventário ainda vai ser liberada, e ela só sai para quem está ao vivo. É quando essa conversa passa a ser sobre o número da sua família. 🧮
 
-👉 *Entre agora:* {link}
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl2-grupo-05b
 
 ## CPL2-GRUPO-06 · 21h45 · Depois do encontro
 
-- Arte: pb_cpl2_amanha
+- Arte: pb_cpl2_amanha_gente.jpg (Elaine Montenegro, Bruno Couto e Rafael Maione + o tema da peça)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-06 (live do CPL 3)
 
 Obrigado por ter ficado com a gente hoje 🙏
 
 Agora você sabe o tamanho do número. Amanhã, às 19h30, no *Encontro 3*, a gente mostra a ferramenta que protege o seu patrimônio de vez.
 
-👉 *Ative agora o lembrete do encontro de amanhã:* {link}
+👉 *Ative agora o lembrete do encontro de amanhã:* https://o.patrimoniobrasil.com.br/cpl2-grupo-06
 
 E reaja com 🔥 se você vai estar com a gente amanhã.

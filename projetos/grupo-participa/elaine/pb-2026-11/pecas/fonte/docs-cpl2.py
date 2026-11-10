@@ -10,13 +10,7 @@ LINHAS = {'CPL2-GRUPO-01': ('GRUPO', [52]), 'CPL2-GRUPO-01B': ('GRUPO', [53]), '
           'CPL2-GRUPO-06': ('GRUPO', [61]), 'CPL2-API-01': ('API', [86, 87]), 'CPL2-API-03': ('API', [88]), 'CPL2-API-04, 05 e 06': ('API', [89, 90, 91]),
           'CPL2-EMAIL-01': ("'E-MAIL'", [25]), 'CPL2-EMAIL-02': ("'E-MAIL'", [26])}
 GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
-ARTE = {'CPL2-GRUPO-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-API-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'),
-        'CPL2-EMAIL-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-GRUPO-01B': ('pb_cpl2_enquete_calc.jpg', '1r48Bx0w86MT6-frJdM07_NAztBsens7A'),
-        'CPL2-GRUPO-02B': ('pb_cpl2_numero_calc.jpg', '12uIHPYGnykQTCMyxKu0QgDa1T6fvFquE'), 'CPL2-GRUPO-03': ('pb_cpl2_familia_calc.jpg', '1D1riovmEr-Bq0P4tJabVRO-GQWP84y5c'),
-        'CPL2-GRUPO-04': ('pb_cpl2_1hora_calc.jpg', '1v5T6R9ISO0eUXvNAakjGUIL9mGxosig8'), 'CPL2-API-03': ('pb_cpl2_1hora_calc.jpg', '1v5T6R9ISO0eUXvNAakjGUIL9mGxosig8'),
-        'CPL2-GRUPO-04B': ('pb_cpl2_sala_calc.jpg', '1bZ7DC-pwYKesx8aaXsHQ0GOjjeFIkXED'), 'CPL2-GRUPO-05': ('pb_cpl2_aovivo_calc.jpg', '17lAdrX5TTd9JBzVTvIhrYlQQDVCmOkXi'),
-        'CPL2-API-04, 05 e 06': ('pb_cpl2_aovivo_calc.jpg', '17lAdrX5TTd9JBzVTvIhrYlQQDVCmOkXi'), 'CPL2-EMAIL-02': ('pb_cpl2_aovivo_calc.jpg', '17lAdrX5TTd9JBzVTvIhrYlQQDVCmOkXi'),
-        'CPL2-GRUPO-05B': ('pb_cpl2_tempo_calc.jpg', '152H-BY8_3JrTpxvtAe73RYke883u4CqO'), 'CPL2-GRUPO-06': ('pb_cpl2_amanha_calc.jpg', '1jkYYuuGAX8YrqyzluWVtkZZXGaOhxPif')}
+ARTE = {'CPL2-GRUPO-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-API-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-EMAIL-01': ('pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF'), 'CPL2-GRUPO-01B': ('pb_cpl2_enquete_gente.jpg', '1xljk8Qeq0PVCQC6Ed4dOpEOMDGHjFhYa'), 'CPL2-GRUPO-02B': ('pb_cpl2_numero_gente.jpg', '1KOeR4NGuL9sT3XL40LSOYiFEPVDSd4zW'), 'CPL2-GRUPO-03': ('pb_cpl2_familia_gente.jpg', '18VFlF2DNOC2ulO6gZIo_iXe6dtjEIZ8W'), 'CPL2-GRUPO-04': ('pb_cpl2_1hora_gente.jpg', '1qtqoIVwm-OI6oqYsqb8NIPt1xiCe4HGc'), 'CPL2-API-03': ('pb_cpl2_1hora_gente.jpg', '1qtqoIVwm-OI6oqYsqb8NIPt1xiCe4HGc'), 'CPL2-GRUPO-04B': ('pb_cpl2_sala_gente.jpg', '1mm7ZIgkXH0k4HuEsj6ExlC2QUwpk-ENq'), 'CPL2-GRUPO-05': ('pb_cpl2_aovivo_gente.jpg', '1NVm8OzVJujOEHdYXQMBTwDWyfBCTuPwb'), 'CPL2-API-04, 05 e 06': ('pb_cpl2_aovivo_gente.jpg', '1NVm8OzVJujOEHdYXQMBTwDWyfBCTuPwb'), 'CPL2-EMAIL-02': ('pb_cpl2_aovivo_gente.jpg', '1NVm8OzVJujOEHdYXQMBTwDWyfBCTuPwb'), 'CPL2-GRUPO-05B': ('pb_cpl2_tempo_gente.jpg', '1giNk-NuRMVnCN-FFf_MmBKGl4aQcbUoZ'), 'CPL2-GRUPO-06': ('pb_cpl2_amanha_gente.jpg', '1B4xeE6mgDRAXCZxOETMATLV-_52vlEGh')}
 SO = set(sys.argv[2:])  # códigos a refazer; vazio = todos
 ent = lambda s: ''.join(c if ord(c) < 0x10000 else f'&#{ord(c)};' for c in s)
 def ponte(*a):

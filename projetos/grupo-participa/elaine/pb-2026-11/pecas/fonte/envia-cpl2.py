@@ -9,10 +9,10 @@ FROM = open(os.path.expanduser('~/.config/infobip/remetente_2976')).read().strip
 TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 PECAS = {'hoje': ('pb_2026_11_cpl2_hoje', 'pb_cpl2_hoje_calc.jpg', 'pb-2026-11-cpl2-hoje', 'pb-2026-11-cpl2-hoje'),
-         '1hora': ('pb_2026_11_cpl2_1hora', 'pb_cpl2_1hora_calc.jpg', 'pb-2026-11-cpl2-1hora', 'pb-2026-11-cpl2-1hora'),
-         'aovivo': ('pb_2026_11_cpl2_aovivo', 'pb_cpl2_aovivo_calc.jpg', 'pb-2026-11-cpl2-aovivo', 'pb-2026-11-cpl2-aovivo'),
-         'tempo': ('pb_2026_11_cpl2_tempo', 'pb_cpl2_tempo_calc.jpg', 'pb-2026-11-cpl2-tempo', 'pb-2026-11-cpl2-tempo'),
-         'tempo2': ('pb_2026_11_cpl2_tempo2', 'pb_cpl2_tempo_calc.jpg', 'pb-2026-11-cpl2-tempo2', 'pb-2026-11-cpl2-tempo2')}
+         '1hora': ('pb_2026_11_cpl2_1hora', 'pb_cpl2_1hora_gente.jpg', 'pb-2026-11-cpl2-1hora', 'pb-2026-11-cpl2-1hora'),
+         'aovivo': ('pb_2026_11_cpl2_aovivo', 'pb_cpl2_aovivo_gente.jpg', 'pb-2026-11-cpl2-aovivo', 'pb-2026-11-cpl2-aovivo'),
+         'tempo': ('pb_2026_11_cpl2_tempo', 'pb_cpl2_tempo_gente.jpg', 'pb-2026-11-cpl2-tempo', 'pb-2026-11-cpl2-tempo'),
+         'tempo2': ('pb_2026_11_cpl2_tempo2', 'pb_cpl2_tempo_gente.jpg', 'pb-2026-11-cpl2-tempo2', 'pb-2026-11-cpl2-tempo2')}
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
 IMG = G + ARTE
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
