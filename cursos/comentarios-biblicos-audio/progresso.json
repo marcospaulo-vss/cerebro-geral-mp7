@@ -1495,7 +1495,8 @@
   "B8Yj-hdl1dE",
   "1uD0axkLRTM",
   "DHHXhYX19dg",
-  "_jjzxZJ3tPY"
+  "_jjzxZJ3tPY",
+  "9DHNBRdm6mY"
  ],
  "historico": [
   {
@@ -17919,11 +17920,21 @@
    "palavras": 1767,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/004-os-magos-adoram-a-cristo-mt-2-9-12-matthew-henry-1662-1714.md",
+   "commit": "242e1b72"
+  },
+  {
+   "id": "9DHNBRdm6mY",
+   "tag": "#MHMT005",
+   "titulo": "A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:53:22",
+   "segundos": 244.3,
+   "palavras": 1878,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/005-a-fuga-para-o-egito-mt-2-13-15-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "9DHNBRdm6mY": true,
   "WB898UWPyIA": true,
   "Pc7lsSAYSCQ": true,
   "OdjwfDGwfTM": true,
@@ -18211,13 +18222,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_jjzxZJ3tPY",
-  "tag": "#MHMT004",
-  "titulo": "Os Magos Adoram a Cristo (Mt 2.9-12) - Matthew Henry (1662 - 1714)",
+  "msg_id": "9DHNBRdm6mY",
+  "tag": "#MHMT005",
+  "titulo": "A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 26.0,
-  "inicio": "2026-11-10 16:45:26",
+  "size_mb": 26.2,
+  "inicio": "2026-11-10 16:49:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18225,6 +18236,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 25975,
- "whisper_proc_s": 5958
+ "whisper_audio_s": 26834,
+ "whisper_proc_s": 6194
 }
