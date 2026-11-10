@@ -713,7 +713,8 @@
   "OZftyj2m94Y",
   "wETSOjZ42To",
   "TnQ__kRdqDM",
-  "f8brEVfXNSg"
+  "f8brEVfXNSg",
+  "ijnh0Nf7938"
  ],
  "historico": [
   {
@@ -8535,6 +8536,17 @@
    "palavras": 7519,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/002-nao-ha-substitutos-capitulo-2-d-martyn-lloyd-jones.md",
+   "commit": "939f9a53"
+  },
+  {
+   "id": "ijnh0Nf7938",
+   "tag": "#LJPP003",
+   "titulo": "O Sermão e a Pregação - (Capítulo 3) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:52:12",
+   "segundos": 8.6,
+   "palavras": 7446,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/003-o-sermao-e-a-pregacao-capitulo-3-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8857,13 +8869,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "f8brEVfXNSg",
-  "tag": "#LJPP002",
-  "titulo": "Não há Substitutos - (Capítulo 2) - D. Martyn Lloyd-Jones",
+  "msg_id": "ijnh0Nf7938",
+  "tag": "#LJPP003",
+  "titulo": "O Sermão e a Pregação - (Capítulo 3) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 90.8,
-  "inicio": "2026-11-10 09:51:44",
+  "size_mb": 91.7,
+  "inicio": "2026-11-10 09:52:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
