@@ -945,7 +945,8 @@
   "WCbFkJ4Hso8",
   "FI4995bWGrA",
   "8jocyWjIpWs",
-  "GwpvUIsQn04"
+  "GwpvUIsQn04",
+  "CiGpFxXVbQk"
  ],
  "historico": [
   {
@@ -11319,6 +11320,17 @@
    "palavras": 9307,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/135-sin-and-the-body-a-sermon-on-romans-8-12-13.md",
+   "commit": "d118eb1a"
+  },
+  {
+   "id": "CiGpFxXVbQk",
+   "tag": "#LJRE136",
+   "titulo": "Sons of The Living God - A Sermon on Romans 8:14",
+   "fim": "2026-11-10 11:37:07",
+   "segundos": 9.5,
+   "palavras": 6765,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/136-sons-of-the-living-god-a-sermon-on-romans-8-14.md",
    "commit": ""
   }
  ],
@@ -11642,13 +11654,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GwpvUIsQn04",
-  "tag": "#LJRE135",
-  "titulo": "Sin and the Body - A Sermon on Romans 8:12-13",
+  "msg_id": "CiGpFxXVbQk",
+  "tag": "#LJRE136",
+  "titulo": "Sons of The Living God - A Sermon on Romans 8:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 108.3,
-  "inicio": "2026-11-10 11:36:38",
+  "size_mb": 84.7,
+  "inicio": "2026-11-10 11:36:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
