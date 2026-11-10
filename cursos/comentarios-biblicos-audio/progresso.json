@@ -797,7 +797,8 @@
   "MdReSLSYiDw",
   "oSaZnZ-Co3M",
   "jPm7tZ5fRAQ",
-  "_AHOBa8ziz8"
+  "_AHOBa8ziz8",
+  "fcaaD79HmCQ"
  ],
  "historico": [
   {
@@ -9543,6 +9544,17 @@
    "palavras": 633,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/014-biblia-em-audio-thompson-mateus-capitulo-14.md",
+   "commit": "0d1a3111"
+  },
+  {
+   "id": "fcaaD79HmCQ",
+   "tag": "#BTMT015",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 15",
+   "fim": "2026-11-10 10:30:28",
+   "segundos": 8.9,
+   "palavras": 667,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/015-biblia-em-audio-thompson-mateus-capitulo-15.md",
    "commit": ""
   }
  ],
@@ -9865,13 +9877,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_AHOBa8ziz8",
-  "tag": "#BTMT014",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 14",
+  "msg_id": "fcaaD79HmCQ",
+  "tag": "#BTMT015",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 15",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 11.1,
-  "inicio": "2026-11-10 10:29:59",
+  "size_mb": 11.9,
+  "inicio": "2026-11-10 10:30:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
