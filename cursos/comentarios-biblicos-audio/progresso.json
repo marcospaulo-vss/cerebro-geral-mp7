@@ -914,7 +914,8 @@
   "C5xw-VLjfBs",
   "8d9VVW_MxI4",
   "4d1hVGhRiX0",
-  "Kl_ZXjFZTEc"
+  "Kl_ZXjFZTEc",
+  "yT8z-XsAc8U"
  ],
  "historico": [
   {
@@ -10947,6 +10948,17 @@
    "palavras": 8015,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/104-not-subject-to-the-law-a-sermon-on-romans-7-1-4.md",
+   "commit": "46b6bcfe"
+  },
+  {
+   "id": "yT8z-XsAc8U",
+   "tag": "#LJRE105",
+   "titulo": "The Essentials of Salvation - A Sermon on Romans 7:4",
+   "fim": "2026-11-10 11:20:50",
+   "segundos": 8.7,
+   "palavras": 7034,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/105-the-essentials-of-salvation-a-sermon-on-romans-7-4.md",
    "commit": ""
   }
  ],
@@ -11270,13 +11282,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Kl_ZXjFZTEc",
-  "tag": "#LJRE104",
-  "titulo": "Not Subject to the Law - A Sermon on Romans 7:1-4",
+  "msg_id": "yT8z-XsAc8U",
+  "tag": "#LJRE105",
+  "titulo": "The Essentials of Salvation - A Sermon on Romans 7:4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.6,
-  "inicio": "2026-11-10 11:20:22",
+  "size_mb": 89.8,
+  "inicio": "2026-11-10 11:20:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

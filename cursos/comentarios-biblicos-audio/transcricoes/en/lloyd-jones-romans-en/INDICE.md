@@ -113,7 +113,7 @@ atualizado: 2026-11-10
 | 102 | [Biblical Accountancy – A Sermon on Romans 6:21](102-biblical-accountancy-a-sermon-on-romans-6-21.md) | 54:35 | 7.352 | Legenda automática do YouTube (en-orig) |
 | 103 | [The Christian and God's Law - A Sermon on Romans 7:1](103-the-christian-and-god-s-law-a-sermon-on-romans-7-1.md) | 43:15 | 6.505 | Legenda automática do YouTube (en-orig) |
 | 104 | [Not Subject to the Law - A Sermon on Romans 7:1-4](104-not-subject-to-the-law-a-sermon-on-romans-7-1-4.md) | 52:13 | 8.015 | Legenda automática do YouTube (en-orig) |
-| 105 | The Essentials of Salvation - A Sermon on Romans 7:4 | 49:01 | na fila | |
+| 105 | [The Essentials of Salvation - A Sermon on Romans 7:4](105-the-essentials-of-salvation-a-sermon-on-romans-7-4.md) | 49:01 | 7.034 | Legenda automática do YouTube (en-orig) |
 | 106 | Union with Christ: Its Nature - A Sermon on Romans 7:4 | 48:29 | na fila | |
 | 107 | Union – Its Privileges and Purpose - A Sermon on Romans 7:4 | 48:59 | na fila | |
 | 108 | The Nature of Sin - A Sermon on Romans 7:5-6 | 52:55 | na fila | |
