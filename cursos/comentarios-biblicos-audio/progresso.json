@@ -834,7 +834,8 @@
   "aacQz-6lZYE",
   "EyEvGaH8vB4",
   "tlIZnPOt6r0",
-  "73mcm2NAuC4"
+  "73mcm2NAuC4",
+  "LEuyLXzR1Zs"
  ],
  "historico": [
   {
@@ -9987,6 +9988,17 @@
    "palavras": 7015,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/023-righteousness-of-god-revealed-a-sermon-on-righteousness-from-romans-1-.md",
+   "commit": "f565bf8f"
+  },
+  {
+   "id": "LEuyLXzR1Zs",
+   "tag": "#LJRE024",
+   "titulo": "The Just Shall Live By Faith - A Sermon on Romans 1:16-17",
+   "fim": "2026-11-10 10:43:04",
+   "segundos": 8.3,
+   "palavras": 6141,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/024-the-just-shall-live-by-faith-a-sermon-on-romans-1-16-17.md",
    "commit": ""
   }
  ],
@@ -10309,13 +10321,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "73mcm2NAuC4",
-  "tag": "#LJRE023",
-  "titulo": "Righteousness of God Revealed - A Sermon on Righteousness from Romans 1:16-17",
+  "msg_id": "LEuyLXzR1Zs",
+  "tag": "#LJRE024",
+  "titulo": "The Just Shall Live By Faith - A Sermon on Romans 1:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.3,
-  "inicio": "2026-11-10 10:42:35",
+  "size_mb": 80.9,
+  "inicio": "2026-11-10 10:42:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
