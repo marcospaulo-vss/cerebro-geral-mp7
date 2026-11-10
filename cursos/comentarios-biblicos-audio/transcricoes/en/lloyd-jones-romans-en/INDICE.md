@@ -50,7 +50,7 @@ atualizado: 2026-11-10
 | 39 | [Written in their Hearts - A Sermon on Romans 2:13-15](039-written-in-their-hearts-a-sermon-on-romans-2-13-15.md) | 44:37 | 6.860 | Legenda automática do YouTube (en-orig) |
 | 40 | [None Righteous - A Sermon on Romans 2:13-15](040-none-righteous-a-sermon-on-romans-2-13-15.md) | 49:31 | 7.057 | Legenda automática do YouTube (en-orig) |
 | 41 | [Hypocrisy - A Sermon on Romans 2:17-24](041-hypocrisy-a-sermon-on-romans-2-17-24.md) | 58:35 | 8.497 | Legenda automática do YouTube (en-orig) |
-| 42 | Stewards of the Mysteries - A Sermon on Romans 3:1-2 | 47:25 | na fila | |
+| 42 | [Stewards of the Mysteries - A Sermon on Romans 3:1-2](042-stewards-of-the-mysteries-a-sermon-on-romans-3-1-2.md) | 47:25 | 6.750 | Legenda automática do YouTube (en-orig) |
 | 43 | The Faith of God Without Effect? - A Sermon on Romans 3:3 | 51:19 | na fila | |
 | 44 | There is None Righteous - A Sermon on Romans 3:9-20 | 48:29 | na fila | |
 | 45 | Man Under Sin - A Sermon on Romans 3:10-12 | 50:05 | na fila | |

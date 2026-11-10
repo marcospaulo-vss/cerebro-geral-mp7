@@ -852,7 +852,8 @@
   "fXZvuiZiaEo",
   "nyxhs2oSUn0",
   "lBXxY6vdHuQ",
-  "V6ghFuJpnGg"
+  "V6ghFuJpnGg",
+  "AJ5r0OsnLZ8"
  ],
  "historico": [
   {
@@ -10203,6 +10204,17 @@
    "palavras": 8497,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/041-hypocrisy-a-sermon-on-romans-2-17-24.md",
+   "commit": "574e1bb9"
+  },
+  {
+   "id": "AJ5r0OsnLZ8",
+   "tag": "#LJRE042",
+   "titulo": "Stewards of the Mysteries - A Sermon on Romans 3:1-2",
+   "fim": "2026-11-10 10:54:28",
+   "segundos": 8.6,
+   "palavras": 6750,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/042-stewards-of-the-mysteries-a-sermon-on-romans-3-1-2.md",
    "commit": ""
   }
  ],
@@ -10525,13 +10537,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "V6ghFuJpnGg",
-  "tag": "#LJRE041",
-  "titulo": "Hypocrisy - A Sermon on Romans 2:17-24",
+  "msg_id": "AJ5r0OsnLZ8",
+  "tag": "#LJRE042",
+  "titulo": "Stewards of the Mysteries - A Sermon on Romans 3:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 107.3,
-  "inicio": "2026-11-10 10:54:00",
+  "size_mb": 86.8,
+  "inicio": "2026-11-10 10:54:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
