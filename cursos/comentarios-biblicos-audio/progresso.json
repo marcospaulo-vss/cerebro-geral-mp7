@@ -1144,7 +1144,8 @@
   "9E6XonOv0y8",
   "OMzdgHO5Yno",
   "JdLtGXr05hE",
-  "qQs8Gpv_ufE"
+  "qQs8Gpv_ufE",
+  "mWlj4M6qmUI"
  ],
  "historico": [
   {
@@ -13707,6 +13708,17 @@
    "palavras": 7542,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/336-love-your-neighbour-a-sermon-on-romans-13-8-10.md",
+   "commit": "ae68de13"
+  },
+  {
+   "id": "mWlj4M6qmUI",
+   "tag": "#LJRE337",
+   "titulo": "Scriptural Love - A Sermon on Romans 13:8-10",
+   "fim": "2026-11-10 12:58:08",
+   "segundos": 9.1,
+   "palavras": 8400,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/337-scriptural-love-a-sermon-on-romans-13-8-10.md",
    "commit": ""
   }
  ],
@@ -14032,13 +14044,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "qQs8Gpv_ufE",
-  "tag": "#LJRE336",
-  "titulo": "Love Your Neighbour - A Sermon on Romans 13:8-10",
+  "msg_id": "mWlj4M6qmUI",
+  "tag": "#LJRE337",
+  "titulo": "Scriptural Love - A Sermon on Romans 13:8-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.4,
-  "inicio": "2026-11-10 12:57:38",
+  "size_mb": 94.1,
+  "inicio": "2026-11-10 12:57:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
