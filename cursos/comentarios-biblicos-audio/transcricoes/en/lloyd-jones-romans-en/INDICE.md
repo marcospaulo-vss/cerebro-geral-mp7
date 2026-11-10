@@ -115,7 +115,7 @@ atualizado: 2026-11-10
 | 104 | [Not Subject to the Law - A Sermon on Romans 7:1-4](104-not-subject-to-the-law-a-sermon-on-romans-7-1-4.md) | 52:13 | 8.015 | Legenda automática do YouTube (en-orig) |
 | 105 | [The Essentials of Salvation - A Sermon on Romans 7:4](105-the-essentials-of-salvation-a-sermon-on-romans-7-4.md) | 49:01 | 7.034 | Legenda automática do YouTube (en-orig) |
 | 106 | [Union with Christ: Its Nature - A Sermon on Romans 7:4](106-union-with-christ-its-nature-a-sermon-on-romans-7-4.md) | 48:29 | 7.037 | Legenda automática do YouTube (en-orig) |
-| 107 | Union – Its Privileges and Purpose - A Sermon on Romans 7:4 | 48:59 | na fila | |
+| 107 | [Union – Its Privileges and Purpose - A Sermon on Romans 7:4](107-union-its-privileges-and-purpose-a-sermon-on-romans-7-4.md) | 48:59 | 7.022 | Legenda automática do YouTube (en-orig) |
 | 108 | The Nature of Sin - A Sermon on Romans 7:5-6 | 52:55 | na fila | |
 | 109 | Life in the Spirit - A Sermon on Romans 7:6 | 49:31 | na fila | |
 | 110 | In the Spirit or in the Flesh? - A Sermon on Romans 7:6 | 50:19 | na fila | |

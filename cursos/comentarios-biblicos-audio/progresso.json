@@ -916,7 +916,8 @@
   "4d1hVGhRiX0",
   "Kl_ZXjFZTEc",
   "yT8z-XsAc8U",
-  "UyeNU-_ZQOk"
+  "UyeNU-_ZQOk",
+  "nojNJUpZDrg"
  ],
  "historico": [
   {
@@ -10971,6 +10972,17 @@
    "palavras": 7037,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/106-union-with-christ-its-nature-a-sermon-on-romans-7-4.md",
+   "commit": "e81602bb"
+  },
+  {
+   "id": "nojNJUpZDrg",
+   "tag": "#LJRE107",
+   "titulo": "Union – Its Privileges and Purpose - A Sermon on Romans 7:4",
+   "fim": "2026-11-10 11:21:35",
+   "segundos": 8.1,
+   "palavras": 7022,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/107-union-its-privileges-and-purpose-a-sermon-on-romans-7-4.md",
    "commit": ""
   }
  ],
@@ -11294,13 +11306,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "UyeNU-_ZQOk",
-  "tag": "#LJRE106",
-  "titulo": "Union with Christ: Its Nature - A Sermon on Romans 7:4",
+  "msg_id": "nojNJUpZDrg",
+  "tag": "#LJRE107",
+  "titulo": "Union – Its Privileges and Purpose - A Sermon on Romans 7:4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.8,
-  "inicio": "2026-11-10 11:21:03",
+  "size_mb": 89.7,
+  "inicio": "2026-11-10 11:21:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
