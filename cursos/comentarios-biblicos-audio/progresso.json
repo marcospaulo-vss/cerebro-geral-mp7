@@ -998,7 +998,8 @@
   "q1qDhX7lR-s",
   "zlaTZYEcfoY",
   "AmuvVYpElV0",
-  "saUCsO6QlJQ"
+  "saUCsO6QlJQ",
+  "x0eOfP7q74Q"
  ],
  "historico": [
   {
@@ -11955,6 +11956,17 @@
    "palavras": 6756,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/188-god-s-work-is-certain-a-sermon-on-romans-8-32.md",
+   "commit": "c348a530"
+  },
+  {
+   "id": "x0eOfP7q74Q",
+   "tag": "#LJRE189",
+   "titulo": "The Sufferings of Christ - A Sermon on Romans 8:32",
+   "fim": "2026-11-10 11:55:27",
+   "segundos": 11.6,
+   "palavras": 6847,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/189-the-sufferings-of-christ-a-sermon-on-romans-8-32.md",
    "commit": ""
   }
  ],
@@ -12278,13 +12290,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "saUCsO6QlJQ",
-  "tag": "#LJRE188",
-  "titulo": "God's Work is Certain - A Sermon on Romans 8:32",
+  "msg_id": "x0eOfP7q74Q",
+  "tag": "#LJRE189",
+  "titulo": "The Sufferings of Christ - A Sermon on Romans 8:32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.0,
-  "inicio": "2026-11-10 11:54:54",
+  "size_mb": 89.0,
+  "inicio": "2026-11-10 11:55:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
