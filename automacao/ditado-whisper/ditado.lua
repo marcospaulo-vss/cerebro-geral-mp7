@@ -509,68 +509,9 @@ local function estiloAtual()
   return M.estiloDe(app and app:name(), janela and janela:title())
 end
 
--- ───── Organizador local: listas por regra e limpeza com modelo, tudo no Mac ─────
-local org = { tarefa = nil, ultimoUso = 0, ultimoMotivo = nil }
--- Um servidor que sobrou de antes do Reload Config impediria o novo de abrir a porta
+-- Organizador removido em 10/11/2026 (deixava o ditado lento): o texto cola direto, já com dicionário e regras
 hs.execute("/usr/bin/pkill -f 'llama-server.*--port " .. LLAMA_PORTA .. "'")
-
-local function organizadorDisponivel()
-  return iaLigada and hs.fs.attributes(LLAMA_MODELO) ~= nil
-end
-
-function M.organizadorIniciar()
-  org.ultimoUso = hs.timer.secondsSinceEpoch()
-  if not organizadorDisponivel() or (org.tarefa and org.tarefa:isRunning()) then return end
-  log("organizador iniciar")
-  local minha
-  minha = hs.task.new(LLAMA, function(codigo, _, erro)
-    log("organizador saiu codigo", codigo, (erro or ""):sub(-200))
-    if org.tarefa == minha then org.tarefa = nil end
-  end, { "-m", LLAMA_MODELO, "--host", "127.0.0.1", "--port", tostring(LLAMA_PORTA), "--jinja",
-         "-c", "2048", "-np", "1", "-ngl", "99", "--no-webui" })
-  org.tarefa = minha
-  minha:start()
-end
-
-function M.organizadorParar(motivo)
-  log("organizador parar:", motivo)
-  if org.tarefa then org.tarefa:terminate() end
-  org.tarefa = nil
-end
-
--- Organiza o ditado. Qualquer falha cola o texto como veio: o ditado nunca trava. cb(texto, info)
-function M.refinar(texto, cb)
-  local temIA = organizadorDisponivel()
-  if temIA then M.organizadorIniciar(); mostrar("Organizando…", COR.pensa) end
-  local limite = math.min(25, 8 + #texto / 25)
-  local concluido = false
-  local function fim(novo, motivo)
-    if concluido then return end
-    concluido = true
-    org.ultimoMotivo = motivo
-    if motivo and motivo ~= "" then log("organizador:", motivo) end
-    if novo and novo ~= "" and novo ~= texto then return cb(novo, { bruto = texto }) end
-    cb(texto, {})
-  end
-  local args = { ORGANIZAR, "--termos", listaTermos, "--porta", tostring(LLAMA_PORTA), "--limite", tostring(limite) }
-  if not temIA then table.insert(args, "--sem-ia") end
-  local estilo = estiloAtual()
-  if estilo then table.insert(args, "--estilo"); table.insert(args, estilo) end
-  local tarefa = hs.task.new(PYTHON, function(codigo, saida, erro)
-    if M.timerOrganizar then M.timerOrganizar:stop(); M.timerOrganizar = nil end
-    local ok, r = pcall(hs.json.decode, saida or "")
-    if codigo ~= 0 or not ok or type(r) ~= "table" then return fim(nil, "organizar.py falhou: " .. (erro or ""):sub(-200)) end
-    log("organizador", r.origem, r.ms, "ms")
-    fim(r.texto, r.motivo)
-  end, args)
-  tarefa:setInput(texto)
-  M.tarefaOrganizar = tarefa
-  M.timerOrganizar = hs.timer.doAfter(limite + 2, function()
-    tarefa:terminate()
-    fim(nil, "demorou mais de " .. math.floor(limite + 2) .. " s")
-  end)
-  tarefa:start()
-end
+function M.refinar(texto, cb) cb(texto, {}) end
 
 -- ───── Sessão de ditado ─────
 local sessao = nil
@@ -780,7 +721,6 @@ end
 local function gravar(comando)
   if sessao then return end
   motorIniciar()
-  if not comando then M.organizadorIniciar() end -- adianta a carga do modelo enquanto a pessoa fala
   contador = contador + 1
   local arq = TMP .. "ditado-" .. contador .. ".pcm"
   if ultimoAudio then os.remove(ultimoAudio); ultimoAudio = nil end
@@ -1060,22 +1000,8 @@ function M.escolherMotor(nome)
   hs.alert.show(nome == "whisper" and "Motor: Whisper" or "Motor: Parakeet", 1.5)
 end
 
-function M.alternarIA()
-  iaLigada = not iaLigada
-  hs.settings.set("ditado.ia", iaLigada)
-  if not iaLigada then M.organizadorParar("desligado no menu") end
-  hs.alert.show(iaLigada and "Organizar com IA local: ligado" or "Organizar com IA local: desligado, só listas por regra", 2)
-end
-
 function M.colarUltimoBruto()
   if ultimoBruto then colar(ultimoBruto) end
-end
-
-local function linhaIA()
-  if not iaLigada then return "IA local desligada: só listas e regras" end
-  if hs.fs.attributes(LLAMA_MODELO) == nil then return "IA local: falta o modelo, só listas e regras" end
-  if org.ultimoMotivo and org.ultimoMotivo ~= "" then return "IA local, último ditado sem ela: " .. encurtar(org.ultimoMotivo) end
-  return org.tarefa and "IA local pronta" or "IA local em espera, sobe no próximo ditado"
 end
 
 local function menuItens()
@@ -1084,10 +1010,8 @@ local function menuItens()
         or (motor.pronto and "Whisper pronto" or (motor.tarefa and "Whisper carregando…" or "Whisper em espera, sobe no próximo ditado")), disabled = true },
     { title = "Segure ⌥ esquerdo · dois toques: mãos livres · Esc cancela", disabled = true },
     { title = "Selecione um texto e segure ⌥ direito: comando de voz", disabled = true },
-    { title = linhaIA(), disabled = true },
     { title = "-" },
     { title = "Colar o último ditado (⌃⌥V)", fn = M.colarUltimo, disabled = ultimoTexto == nil },
-    { title = "Colar o último sem organizar", fn = M.colarUltimoBruto, disabled = ultimoBruto == nil },
     { title = "Transcrever de novo o último áudio", fn = M.retranscrever, disabled = ultimoAudio == nil },
     { title = "Recuperar o ditado cancelado (até 10 min)", fn = M.recuperarCancelado, disabled = cancelado == nil },
   }
@@ -1102,7 +1026,6 @@ local function menuItens()
     { title = "-" },
     { title = "Motor: Parakeet", checked = usaParakeet(), fn = function() M.escolherMotor("parakeet") end, disabled = hs.fs.attributes(PARAKEET) == nil },
     { title = "Motor: Whisper", checked = not usaParakeet(), fn = function() M.escolherMotor("whisper") end },
-    { title = "Organizar com IA local", checked = iaLigada, fn = M.alternarIA },
     { title = iaChave() and "Trocar a chave do comando de voz (copie a nova antes)" or "Ativar o comando de voz na nuvem (copie a chave antes)", fn = M.salvarChaveCopiada },
     { title = "Abrir o histórico de hoje", fn = function() abrirArquivo(HISTORICO .. os.date("%Y-%m-%d") .. ".md") end },
     { title = "Adicionar correção", fn = M.adicionarCorrecao },
@@ -1160,9 +1083,6 @@ M.vigia = hs.timer.doEvery(5, function()
   if not M.outrasTap:isEnabled() then M.outrasTap:start() end
   if motor.tarefa and not sessao and not emAndamento and hs.timer.secondsSinceEpoch() - motor.ultimoUso > MOTOR_OCIOSO then
     motorParar("ocioso")
-  end
-  if org.tarefa and not sessao and hs.timer.secondsSinceEpoch() - org.ultimoUso > MOTOR_OCIOSO then
-    M.organizadorParar("ocioso")
   end
 end)
 
