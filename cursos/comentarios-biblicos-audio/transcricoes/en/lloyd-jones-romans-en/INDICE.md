@@ -304,7 +304,7 @@ atualizado: 2026-11-10
 | 293 | [Spiritual Worship - A Sermon on Romans 12:1-2](293-spiritual-worship-a-sermon-on-romans-12-1-2.md) | 50:45 | 7.763 | Legenda automática do YouTube (en-orig) |
 | 294 | [The World (1) - A Sermon on Romans 12:1-2](294-the-world-1-a-sermon-on-romans-12-1-2.md) | 49:03 | 7.448 | Legenda automática do YouTube (en-orig) |
 | 295 | [The World (2) - A Sermon on Romans 12:1-2](295-the-world-2-a-sermon-on-romans-12-1-2.md) | 56:53 | 9.152 | Legenda automática do YouTube (en-orig) |
-| 296 | Renewal of the Mind (1) - A Sermon on Romans 12:1-2 | 50:37 | na fila | |
+| 296 | [Renewal of the Mind (1) - A Sermon on Romans 12:1-2](296-renewal-of-the-mind-1-a-sermon-on-romans-12-1-2.md) | 50:37 | 7.488 | Legenda automática do YouTube (en-orig) |
 | 297 | Renewal of the Mind (2) - A Sermon on Romans 12:1-2 | 50:25 | na fila | |
 | 298 | Renewal of the Mind (3) - A Sermon on Romans 12:1-2 | 55:55 | na fila | |
 | 299 | All By Grace - A Sermon on Romans 12:3 | 53:05 | na fila | |
