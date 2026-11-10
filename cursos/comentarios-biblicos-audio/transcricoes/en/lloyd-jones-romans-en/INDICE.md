@@ -223,7 +223,7 @@ atualizado: 2026-11-10
 | 212 | [Who Art Thou O Man? - A Sermon on Romans 9:18-24](212-who-art-thou-o-man-a-sermon-on-romans-9-18-24.md) | 51:29 | 7.449 | Legenda automática do YouTube (en-orig) |
 | 213 | [Holy God. Fallen Man - A Sermon on Romans 9:19-24](213-holy-god-fallen-man-a-sermon-on-romans-9-19-24.md) | 56:29 | 8.453 | Legenda automática do YouTube (en-orig) |
 | 214 | [God's Wrath - A Sermon on Romans 9:19-24](214-god-s-wrath-a-sermon-on-romans-9-19-24.md) | 45:35 | 6.567 | Legenda automática do YouTube (en-orig) |
-| 215 | God's Glory Revealed (1) - A Sermon on Romans 9:19-24 | 45:39 | na fila | |
+| 215 | [God's Glory Revealed (1) - A Sermon on Romans 9:19-24](215-god-s-glory-revealed-1-a-sermon-on-romans-9-19-24.md) | 45:39 | 6.300 | Legenda automática do YouTube (en-orig) |
 | 216 | God's Glory Revealed (2) - A Sermon on Romans 9:19-24 | 52:45 | na fila | |
 | 217 | Jew and Gentile - A Sermon on Romans 9:25-26 | 48:53 | na fila | |
 | 218 | Rejection of the Jews - A Sermon on Romans 9:25-29 | 51:13 | na fila | |
