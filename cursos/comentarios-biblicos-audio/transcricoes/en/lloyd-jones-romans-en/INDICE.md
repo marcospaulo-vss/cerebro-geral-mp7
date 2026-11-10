@@ -151,7 +151,7 @@ atualizado: 2026-11-10
 | 140 | [The Spirit and The Law - A Sermon on Romans 8:14-15](140-the-spirit-and-the-law-a-sermon-on-romans-8-14-15.md) | 46:45 | 7.125 | Legenda automática do YouTube (en-orig) |
 | 141 | [The Spirit of Bondage - A Sermon on Romans 8:15](141-the-spirit-of-bondage-a-sermon-on-romans-8-15.md) | 46:19 | 6.818 | Legenda automática do YouTube (en-orig) |
 | 142 | [Freedom from Fear - A Sermon on Romans 8:15](142-freedom-from-fear-a-sermon-on-romans-8-15.md) | 49:49 | 8.094 | Legenda automática do YouTube (en-orig) |
-| 143 | Sons of God - A Sermon on Romans 8:15 | 51:05 | na fila | |
+| 143 | [Sons of God - A Sermon on Romans 8:15](143-sons-of-god-a-sermon-on-romans-8-15.md) | 51:05 | 7.301 | Legenda automática do YouTube (en-orig) |
 | 144 | The Spirit of Adoption - A Sermon on Romans 8:15 | 55:09 | na fila | |
 | 145 | Knowing You Have Received - A Sermon on Romans 8:15 | 53:49 | na fila | |
 | 146 | Spirit Baptism and Fullness - A Sermon on Romans 8:15 | 50:27 | na fila | |

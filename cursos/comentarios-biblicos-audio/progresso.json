@@ -952,7 +952,8 @@
   "KZmUSd-Qzis",
   "rWuZrwb-NiE",
   "UGcvVJYAJBc",
-  "E4X4z0RPzwY"
+  "E4X4z0RPzwY",
+  "OnPFpmu53ug"
  ],
  "historico": [
   {
@@ -11403,6 +11404,17 @@
    "palavras": 8094,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/142-freedom-from-fear-a-sermon-on-romans-8-15.md",
+   "commit": "b98cab22"
+  },
+  {
+   "id": "OnPFpmu53ug",
+   "tag": "#LJRE143",
+   "titulo": "Sons of God - A Sermon on Romans 8:15",
+   "fim": "2026-11-10 11:39:33",
+   "segundos": 10.6,
+   "palavras": 7301,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/143-sons-of-god-a-sermon-on-romans-8-15.md",
    "commit": ""
   }
  ],
@@ -11726,13 +11738,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "E4X4z0RPzwY",
-  "tag": "#LJRE142",
-  "titulo": "Freedom from Fear - A Sermon on Romans 8:15",
+  "msg_id": "OnPFpmu53ug",
+  "tag": "#LJRE143",
+  "titulo": "Sons of God - A Sermon on Romans 8:15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.2,
-  "inicio": "2026-11-10 11:39:02",
+  "size_mb": 93.5,
+  "inicio": "2026-11-10 11:39:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
