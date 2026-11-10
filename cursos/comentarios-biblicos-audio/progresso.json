@@ -1026,7 +1026,8 @@
   "8eyf11TK4xs",
   "ugt4lUCuzLw",
   "RB7tflgC_1s",
-  "msbxoYq57b0"
+  "msbxoYq57b0",
+  "jx3txPyL0JY"
  ],
  "historico": [
   {
@@ -12291,6 +12292,17 @@
    "palavras": 7573,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/216-god-s-glory-revealed-2-a-sermon-on-romans-9-19-24.md",
+   "commit": "c9cb7560"
+  },
+  {
+   "id": "jx3txPyL0JY",
+   "tag": "#LJRE217",
+   "titulo": "Jew and Gentile - A Sermon on Romans 9:25-26",
+   "fim": "2026-11-10 12:05:35",
+   "segundos": 8.5,
+   "palavras": 6982,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/217-jew-and-gentile-a-sermon-on-romans-9-25-26.md",
    "commit": ""
   }
  ],
@@ -12614,13 +12626,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "msbxoYq57b0",
-  "tag": "#LJRE216",
-  "titulo": "God's Glory Revealed (2) - A Sermon on Romans 9:19-24",
+  "msg_id": "jx3txPyL0JY",
+  "tag": "#LJRE217",
+  "titulo": "Jew and Gentile - A Sermon on Romans 9:25-26",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 96.6,
-  "inicio": "2026-11-10 12:05:06",
+  "size_mb": 89.5,
+  "inicio": "2026-11-10 12:05:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
