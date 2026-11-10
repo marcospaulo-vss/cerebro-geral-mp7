@@ -931,7 +931,8 @@
   "q7A_acG_onA",
   "mzlOnm9LmlA",
   "7iOH9NlU_sM",
-  "9oKyWVyED54"
+  "9oKyWVyED54",
+  "cgq64M-tQoU"
  ],
  "historico": [
   {
@@ -11151,6 +11152,17 @@
    "palavras": 9933,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/121-the-wretched-man-identity-2-a-sermon-on-romans-7-13-25.md",
+   "commit": "1ac95cb2"
+  },
+  {
+   "id": "cgq64M-tQoU",
+   "tag": "#LJRE122",
+   "titulo": "Science, Morality, and God – A Sermon on Romans 7:22-25",
+   "fim": "2026-11-10 11:32:16",
+   "segundos": 9.6,
+   "palavras": 8047,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/122-science-morality-and-god-a-sermon-on-romans-7-22-25.md",
    "commit": ""
   }
  ],
@@ -11474,13 +11486,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "9oKyWVyED54",
-  "tag": "#LJRE121",
-  "titulo": "The Wretched Man Identity (2) - A Sermon on Romans 7:13-25",
+  "msg_id": "cgq64M-tQoU",
+  "tag": "#LJRE122",
+  "titulo": "Science, Morality, and God – A Sermon on Romans 7:22-25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 113.8,
-  "inicio": "2026-11-10 11:31:43",
+  "size_mb": 104.6,
+  "inicio": "2026-11-10 11:32:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
