@@ -239,7 +239,7 @@ atualizado: 2026-11-10
 | 228 | [Righteousness by Law - A Sermon on Romans 10:5](228-righteousness-by-law-a-sermon-on-romans-10-5.md) | 49:09 | 7.632 | Legenda automática do YouTube (en-orig) |
 | 229 | [Righteousness by Faith - A Sermon on Romans 10:5-8](229-righteousness-by-faith-a-sermon-on-romans-10-5-8.md) | 50:33 | 8.177 | Legenda automática do YouTube (en-orig) |
 | 230 | [Jesus is Lord (1) - A Sermon on Romans 10:9-10](230-jesus-is-lord-1-a-sermon-on-romans-10-9-10.md) | 51:33 | 7.957 | Legenda automática do YouTube (en-orig) |
-| 231 | Jesus is Lord (2) - A Sermon on Romans 10:9-10 | 49:45 | na fila | |
+| 231 | [Jesus is Lord (2) - A Sermon on Romans 10:9-10](231-jesus-is-lord-2-a-sermon-on-romans-10-9-10.md) | 49:45 | 7.831 | Legenda automática do YouTube (en-orig) |
 | 232 | Why Christ Died - A Sermon on Romans 10:9-10 | 46:41 | na fila | |
 | 233 | Results of the Resurrection - A Sermon on Romans 10:9-10 | 55:11 | na fila | |
 | 234 | Essential for Salvation - A Sermon on Romans 10:9-10 | 56:35 | na fila | |
