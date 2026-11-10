@@ -859,7 +859,8 @@
   "JnyHG1VfLE8",
   "oj7rmovwFmM",
   "BxwAJKvd9kQ",
-  "8LjndxqQROI"
+  "8LjndxqQROI",
+  "6GfMhZB1o38"
  ],
  "historico": [
   {
@@ -10287,6 +10288,17 @@
    "palavras": 6697,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/048-the-turning-point-but-now-a-sermon-on-romans-3-21-31.md",
+   "commit": "7ce315c9"
+  },
+  {
+   "id": "6GfMhZB1o38",
+   "tag": "#LJRE049",
+   "titulo": "More than Forgiveness - A Sermon on Romans 3:21-31",
+   "fim": "2026-11-10 10:56:48",
+   "segundos": 8.0,
+   "palavras": 6930,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/049-more-than-forgiveness-a-sermon-on-romans-3-21-31.md",
    "commit": ""
   }
  ],
@@ -10609,13 +10621,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "8LjndxqQROI",
-  "tag": "#LJRE048",
-  "titulo": "The Turning Point: But Now - A Sermon on Romans 3:21-31",
+  "msg_id": "6GfMhZB1o38",
+  "tag": "#LJRE049",
+  "titulo": "More than Forgiveness - A Sermon on Romans 3:21-31",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.3,
-  "inicio": "2026-11-10 10:56:20",
+  "size_mb": 92.5,
+  "inicio": "2026-11-10 10:56:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

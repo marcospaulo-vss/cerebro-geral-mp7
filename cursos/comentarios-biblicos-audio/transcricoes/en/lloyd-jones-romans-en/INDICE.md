@@ -57,7 +57,7 @@ atualizado: 2026-11-10
 | 46 | [The Fear of the Lord - A Sermon on Romans 3:18-20](046-the-fear-of-the-lord-a-sermon-on-romans-3-18-20.md) | 48:09 | 6.702 | Legenda automática do YouTube (en-orig) |
 | 47 | [Justification Explained - A Sermon on Romans 3:20](047-justification-explained-a-sermon-on-romans-3-20.md) | 49:31 | 7.009 | Legenda automática do YouTube (en-orig) |
 | 48 | [The Turning Point: But Now - A Sermon on Romans 3:21-31](048-the-turning-point-but-now-a-sermon-on-romans-3-21-31.md) | 46:35 | 6.697 | Legenda automática do YouTube (en-orig) |
-| 49 | More than Forgiveness - A Sermon on Romans 3:21-31 | 50:31 | na fila | |
+| 49 | [More than Forgiveness - A Sermon on Romans 3:21-31](049-more-than-forgiveness-a-sermon-on-romans-3-21-31.md) | 50:31 | 6.930 | Legenda automática do YouTube (en-orig) |
 | 50 | By Free Grace Alone - A Sermon on Romans 3:24 | 51:57 | na fila | |
 | 51 | Propitiation - A Sermon on Romans 3:25 | 52:19 | na fila | |
 | 52 | The Blood of Jesus Christ - A Sermon on Romans 3:25 | 48:11 | na fila | |
