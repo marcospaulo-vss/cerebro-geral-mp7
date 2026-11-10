@@ -340,7 +340,7 @@ atualizado: 2026-11-10
 | 329 | [Church and The State (1) - A Sermon on Romans 13:1-7](329-church-and-the-state-1-a-sermon-on-romans-13-1-7.md) | 46:07 | 6.777 | Legenda automática do YouTube (en-orig) |
 | 330 | Church and The State (2) - A Sermon on Romans 13:1-7 | 47:51 | na fila | |
 | 331 | [Church and The State (3) - A Sermon on Romans 13:1-7](331-church-and-the-state-3-a-sermon-on-romans-13-1-7.md) | 49:57 | 7.676 | Legenda automática do YouTube (en-orig) |
-| 332 | Church and The State (4) - A Sermon on Romans 13:1-7 | 47:01 | na fila | |
+| 332 | [Church and The State (4) - A Sermon on Romans 13:1-7](332-church-and-the-state-4-a-sermon-on-romans-13-1-7.md) | 47:01 | 7.058 | Legenda automática do YouTube (en-orig) |
 | 333 | Church and The State (5) - A Sermon on Romans 13:1-7 | 50:55 | na fila | |
 | 334 | Church and The State (6) - A Sermon on Romans 13:1-7 | 50:47 | na fila | |
 | 335 | Love Fulfills the Law - A Sermon on Romans 13:8-10 | 49:09 | na fila | |
