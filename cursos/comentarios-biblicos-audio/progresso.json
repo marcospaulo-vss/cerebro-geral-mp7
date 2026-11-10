@@ -1278,7 +1278,8 @@
   "OgIi2ip7gRQ",
   "cFA0bkawVwc",
   "Sy4iFLyLrNA",
-  "XAb7yXEQjaM"
+  "XAb7yXEQjaM",
+  "H2nsFRDckMk"
  ],
  "historico": [
   {
@@ -15315,6 +15316,17 @@
    "palavras": 6586,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/107-one-god-a-sermon-on-ephesians-4-6.md",
+   "commit": "5c2d20c9"
+  },
+  {
+   "id": "H2nsFRDckMk",
+   "tag": "#LJEE108",
+   "titulo": "Differing Gifts - A Sermon on Ephesians 4:7-11",
+   "fim": "2026-11-10 13:45:27",
+   "segundos": 8.7,
+   "palavras": 7412,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/108-differing-gifts-a-sermon-on-ephesians-4-7-11.md",
    "commit": ""
   }
  ],
@@ -15643,13 +15655,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "XAb7yXEQjaM",
-  "tag": "#LJEE107",
-  "titulo": "One God - A Sermon on Ephesians 4:6",
+  "msg_id": "H2nsFRDckMk",
+  "tag": "#LJEE108",
+  "titulo": "Differing Gifts - A Sermon on Ephesians 4:7-11",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.8,
-  "inicio": "2026-11-10 13:44:58",
+  "size_mb": 88.5,
+  "inicio": "2026-11-10 13:45:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
