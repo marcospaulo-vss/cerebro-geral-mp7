@@ -800,7 +800,8 @@
   "_AHOBa8ziz8",
   "fcaaD79HmCQ",
   "pIHw4QCRiVI",
-  "pyi3PYHtp7w"
+  "pyi3PYHtp7w",
+  "lsbajAEPsXg"
  ],
  "historico": [
   {
@@ -9579,6 +9580,17 @@
    "palavras": 548,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/017-biblia-em-audio-thompson-mateus-capitulo-17.md",
+   "commit": "6d663c1a"
+  },
+  {
+   "id": "lsbajAEPsXg",
+   "tag": "#BTMT018",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 18",
+   "fim": "2026-11-10 10:31:26",
+   "segundos": 8.7,
+   "palavras": 769,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/018-biblia-em-audio-thompson-mateus-capitulo-18.md",
    "commit": ""
   }
  ],
@@ -9901,13 +9913,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pyi3PYHtp7w",
-  "tag": "#BTMT017",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 17",
+  "msg_id": "lsbajAEPsXg",
+  "tag": "#BTMT018",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 18",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 9.9,
-  "inicio": "2026-11-10 10:30:59",
+  "size_mb": 12.8,
+  "inicio": "2026-11-10 10:31:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
