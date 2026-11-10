@@ -1076,7 +1076,8 @@
   "gfBpUAi7tJc",
   "Z-2Vx34kt04",
   "IihF2LlIhY4",
-  "FLHlZ7kE2UE"
+  "FLHlZ7kE2UE",
+  "FWoMPGMXHwI"
  ],
  "historico": [
   {
@@ -12891,6 +12892,17 @@
    "palavras": 7616,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/266-riches-of-the-gentiles-a-sermon-on-romans-11-11-12.md",
+   "commit": "8e623cb0"
+  },
+  {
+   "id": "FWoMPGMXHwI",
+   "tag": "#LJRE267",
+   "titulo": "Lessons from the Jews - A Sermon on Romans 11:11-12",
+   "fim": "2026-11-10 12:29:24",
+   "segundos": 9.4,
+   "palavras": 7251,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/267-lessons-from-the-jews-a-sermon-on-romans-11-11-12.md",
    "commit": ""
   }
  ],
@@ -13214,13 +13226,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FLHlZ7kE2UE",
-  "tag": "#LJRE266",
-  "titulo": "Riches of the Gentiles - A Sermon on Romans 11:11-12",
+  "msg_id": "FWoMPGMXHwI",
+  "tag": "#LJRE267",
+  "titulo": "Lessons from the Jews - A Sermon on Romans 11:11-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.8,
-  "inicio": "2026-11-10 12:28:52",
+  "size_mb": 85.4,
+  "inicio": "2026-11-10 12:29:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

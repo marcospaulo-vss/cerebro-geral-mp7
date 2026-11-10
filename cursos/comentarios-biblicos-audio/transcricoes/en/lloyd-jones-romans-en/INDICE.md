@@ -275,7 +275,7 @@ atualizado: 2026-11-10
 | 264 | [Psalms - A Sermon on Romans 11:7-10](264-psalms-a-sermon-on-romans-11-7-10.md) | 51:05 | 7.603 | Legenda automática do YouTube (en-orig) |
 | 265 | [Stumbling of the Jews - A Sermon on Romans 11:11-12](265-stumbling-of-the-jews-a-sermon-on-romans-11-11-12.md) | 48:49 | 7.085 | Legenda automática do YouTube (en-orig) |
 | 266 | [Riches of the Gentiles - A Sermon on Romans 11:11-12](266-riches-of-the-gentiles-a-sermon-on-romans-11-11-12.md) | 49:35 | 7.616 | Legenda automática do YouTube (en-orig) |
-| 267 | Lessons from the Jews - A Sermon on Romans 11:11-12 | 46:39 | na fila | |
+| 267 | [Lessons from the Jews - A Sermon on Romans 11:11-12](267-lessons-from-the-jews-a-sermon-on-romans-11-11-12.md) | 46:39 | 7.251 | Legenda automática do YouTube (en-orig) |
 | 268 | Apostle to the Gentiles - A Sermon on Romans 11:13-15 | 46:49 | na fila | |
 | 269 | Life From the Dead - A Sermon on Romans 11:13-15 | 44:17 | na fila | |
 | 270 | The Terms Defined - A Sermon on Romans 11:16-17 | 43:59 | na fila | |
