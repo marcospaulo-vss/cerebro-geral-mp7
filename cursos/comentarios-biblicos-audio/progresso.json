@@ -895,7 +895,8 @@
   "nMXQ6uumV0s",
   "rk90OJw3roE",
   "pkE9ZlTY3mY",
-  "THdGlJYWppo"
+  "THdGlJYWppo",
+  "_ukvKrsUBHg"
  ],
  "historico": [
   {
@@ -10719,6 +10720,17 @@
    "palavras": 7281,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/084-the-law-came-in-a-sermon-on-romans-5-20-21.md",
+   "commit": "f90f6dbb"
+  },
+  {
+   "id": "_ukvKrsUBHg",
+   "tag": "#LJRE085",
+   "titulo": "An Introduction - A Sermon on Romans 6:1-2",
+   "fim": "2026-11-10 11:14:08",
+   "segundos": 9.1,
+   "palavras": 6065,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/085-an-introduction-a-sermon-on-romans-6-1-2.md",
    "commit": ""
   }
  ],
@@ -11041,13 +11053,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "THdGlJYWppo",
-  "tag": "#LJRE084",
-  "titulo": "The Law Came In - A Sermon on Romans 5:20-21",
+  "msg_id": "_ukvKrsUBHg",
+  "tag": "#LJRE085",
+  "titulo": "An Introduction - A Sermon on Romans 6:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.0,
-  "inicio": "2026-11-10 11:13:39",
+  "size_mb": 79.1,
+  "inicio": "2026-11-10 11:13:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
