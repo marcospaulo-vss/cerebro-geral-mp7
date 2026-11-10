@@ -62,7 +62,7 @@ atualizado: 2026-11-10
 | 51 | [Propitiation - A Sermon on Romans 3:25](051-propitiation-a-sermon-on-romans-3-25.md) | 52:19 | 7.428 | Legenda automática do YouTube (en-orig) |
 | 52 | [The Blood of Jesus Christ - A Sermon on Romans 3:25](052-the-blood-of-jesus-christ-a-sermon-on-romans-3-25.md) | 48:11 | 6.608 | Legenda automática do YouTube (en-orig) |
 | 53 | [The Vindication of God - A Sermon on Romans 3:25-26](053-the-vindication-of-god-a-sermon-on-romans-3-25-26.md) | 46:53 | 6.521 | Legenda automática do YouTube (en-orig) |
-| 54 | Boasting Excluded - A Sermon on Romans 3:27-31 | 53:05 | na fila | |
+| 54 | [Boasting Excluded - A Sermon on Romans 3:27-31](054-boasting-excluded-a-sermon-on-romans-3-27-31.md) | 53:05 | 7.763 | Legenda automática do YouTube (en-orig) |
 | 55 | Distinctions Abolished - A Sermon on Romans 3:29-31 | 44:01 | na fila | |
 | 56 | The Law Established - A Sermon on Romans 3:31 | 49:09 | na fila | |
 | 57 | Abraham Justified By Faith - A Sermon on Romans 4:1-3 | 50:53 | na fila | |
