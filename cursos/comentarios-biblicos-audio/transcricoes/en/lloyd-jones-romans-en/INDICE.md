@@ -1,0 +1,377 @@
+---
+tipo: indice
+atualizado: 2026-11-10
+---
+
+# Lloyd-Jones · Romans (sermões originais)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [A Man Called Paul - A Sermon on Romans 1:1](001-a-man-called-paul-a-sermon-on-romans-1-1.md) | 49:11 | 7.091 | Legenda automática do YouTube (en-orig) |
+| 2 | Analysis - A Sermon on Romans 1:1 | 50:41 | na fila | |
+| 3 | Paul: A Servant of Jesus Christ - A Sermon on Romans 1:1 | 49:23 | na fila | |
+| 4 | Paul: An Apostle of Jesus Christ - A Sermon on Romans 1:1 | 46:01 | na fila | |
+| 5 | The Gospel of God - A Sermon on Romans 1:1 | 47:41 | na fila | |
+| 6 | Promised by His Prophets - A Sermon on Romans 1:2 | 47:43 | na fila | |
+| 7 | The Holy Scriptures - A Sermon on Romans 1:2 | 54:09 | na fila | |
+| 8 | Concerning His Son - A Sermon on Romans 1:3-4 | 51:49 | na fila | |
+| 9 | Declared to Be the Son of God - A Sermon on Romans 1:3-4 | 52:51 | na fila | |
+| 10 | Jesus Christ, Our Lord - A Sermon on Romans 1:3-5 | 52:13 | na fila | |
+| 11 | Saviour of the World - A Sermon on Romans 1:3-5 | 28:41 | na fila | |
+| 12 | The Called of Jesus Christ - A Sermon on Romans 1:6-7 | 44:25 | na fila | |
+| 13 | Grace and Truth ... by Jesus Christ - A Sermon on Romans 1:6-7 | 45:59 | na fila | |
+| 14 | My God, Through Jesus Christ - A Sermon on Romans 1:7-15 | 40:55 | na fila | |
+| 15 | Submitted to the Will of God - A Sermon on Romans 1:7-15 | 45:01 | na fila | |
+| 16 | Called to Preach - A Sermon on Romans 1:7-15 | 42:53 | na fila | |
+| 17 | Serving God - A Sermon on Romans 1:7-15 | 46:47 | na fila | |
+| 18 | The Fellowship of Believers - A Sermon on Romans 1:7-15 | 47:59 | na fila | |
+| 19 | The Whole Counsel of God - A Sermon on Romans 1:14 | 46:09 | na fila | |
+| 20 | Not Ashamed of the Gospel - A Sermon on Romans 1:16-17 | 45:23 | na fila | |
+| 21 | God's Great Plan of Salvation - A Sermon on Romans 1:16-17 | 38:29 | na fila | |
+| 22 | The Power ... unto Salvation - A Sermon on Romans 1:16-17 | 46:41 | na fila | |
+| 23 | Righteousness of God Revealed - A Sermon on Righteousness from Romans 1:16-17 | 51:29 | na fila | |
+| 24 | The Just Shall Live By Faith - A Sermon on Romans 1:16-17 | 44:11 | na fila | |
+| 25 | The Wrath of God - A Sermon on Romans 1:18 | 49:37 | na fila | |
+| 26 | The Wrath of God Revealed - A Sermon on Romans 1:18 | 43:59 | na fila | |
+| 27 | Ungodliness - A Sermon on Romans 1:18 | 43:19 | na fila | |
+| 28 | Their Foolish Heart was Darkened - A Sermon on Romans 1:18-20 | 50:51 | na fila | |
+| 29 | They Became Fools - A Sermon on Romans 1:18-32 | 49:19 | na fila | |
+| 30 | Declared with Power – A Sermon on Romans 1:1-4 | 47:11 | na fila | |
+| 31 | Thou Art Inexcusable, O Man - A Sermon on Romans 2:1 | 41:41 | na fila | |
+| 32 | Judged According to Truth - A Sermon on Romans 2:1 | 45:19 | na fila | |
+| 33 | The Longsuffering of God - A Sermon on Romans 2:2-3 | 48:23 | na fila | |
+| 34 | Repentance and God's Goodness - A Sermon on Romans 2:2-4 | 46:31 | na fila | |
+| 35 | The Heart and Mind of Man - A Sermon on Romans 2:4-5 | 48:49 | na fila | |
+| 36 | The Day of Judgement - A Sermon on Romans 2:6-10 | 47:05 | na fila | |
+| 37 | ... To ... Man that Worketh Good - A Sermon on Romans 2:6-10 | 40:47 | na fila | |
+| 38 | The Judgement Throne of Christ - A Sermon on Romans 2:11-16 | 50:17 | na fila | |
+| 39 | Written in their Hearts - A Sermon on Romans 2:13-15 | 44:37 | na fila | |
+| 40 | None Righteous - A Sermon on Romans 2:13-15 | 49:31 | na fila | |
+| 41 | Hypocrisy - A Sermon on Romans 2:17-24 | 58:35 | na fila | |
+| 42 | Stewards of the Mysteries - A Sermon on Romans 3:1-2 | 47:25 | na fila | |
+| 43 | The Faith of God Without Effect? - A Sermon on Romans 3:3 | 51:19 | na fila | |
+| 44 | There is None Righteous - A Sermon on Romans 3:9-20 | 48:29 | na fila | |
+| 45 | Man Under Sin - A Sermon on Romans 3:10-12 | 50:05 | na fila | |
+| 46 | The Fear of the Lord - A Sermon on Romans 3:18-20 | 48:09 | na fila | |
+| 47 | Justification Explained - A Sermon on Romans 3:20 | 49:31 | na fila | |
+| 48 | The Turning Point: But Now - A Sermon on Romans 3:21-31 | 46:35 | na fila | |
+| 49 | More than Forgiveness - A Sermon on Romans 3:21-31 | 50:31 | na fila | |
+| 50 | By Free Grace Alone - A Sermon on Romans 3:24 | 51:57 | na fila | |
+| 51 | Propitiation - A Sermon on Romans 3:25 | 52:19 | na fila | |
+| 52 | The Blood of Jesus Christ - A Sermon on Romans 3:25 | 48:11 | na fila | |
+| 53 | The Vindication of God - A Sermon on Romans 3:25-26 | 46:53 | na fila | |
+| 54 | Boasting Excluded - A Sermon on Romans 3:27-31 | 53:05 | na fila | |
+| 55 | Distinctions Abolished - A Sermon on Romans 3:29-31 | 44:01 | na fila | |
+| 56 | The Law Established - A Sermon on Romans 3:31 | 49:09 | na fila | |
+| 57 | Abraham Justified By Faith - A Sermon on Romans 4:1-3 | 50:53 | na fila | |
+| 58 | Justifying the Ungodly - A Sermon on Romans 4:4-8 | 42:01 | na fila | |
+| 59 | Faith Only - A Sermon on Romans 4:9-16 | 49:19 | na fila | |
+| 60 | Salvation Guaranteed by Grace - A Sermon on Romans 4:13-17 | 52:35 | na fila | |
+| 61 | The Nature of Faith - A Sermon on Romans 4:18 | 46:39 | na fila | |
+| 62 | Faith Glorifying God - A Sermon on Romans 4:18-22 | 52:57 | na fila | |
+| 63 | Raised for Our Justification - A Sermon on Romans 4:22-25 | 50:31 | na fila | |
+| 64 | Delivered for Our Offences – A Sermon on Romans 4:23-25 | 53:49 | na fila | |
+| 65 | Believe God – A Sermon on Romans 4:18-25 | 52:39 | na fila | |
+| 66 | Certainty of Salvation - A Sermon on Romans 5:1-2 | 40:37 | na fila | |
+| 67 | Having Peace with God - A Sermon on Romans 5:1-2 | 48:53 | na fila | |
+| 68 | Standing in Grace - A Sermon on Romans 5:1-2 | 43:17 | na fila | |
+| 69 | Glory Begun Below - A Sermon on Romans 5:1-2 | 49:31 | na fila | |
+| 70 | Times of Trial - A Sermon on Romans 5:3-5 | 46:13 | na fila | |
+| 71 | Glory in Tribulation - A Sermon on Romans 5:5 | 48:57 | na fila | |
+| 72 | The Holy Spirit and Assurance - A Sermon on Romans 5:5 | 46:53 | na fila | |
+| 73 | Love That Produces Salvation - A Sermon on Romans 5:6-8 | 49:01 | na fila | |
+| 74 | Grace; So Rich and Free - A Sermon on Romans 5:6-11 | 39:35 | na fila | |
+| 75 | Justified by God - A Sermon on Romans 5:9-10 | 45:17 | na fila | |
+| 76 | Security in Christ - A Sermon on Romans 5:10 | 48:27 | na fila | |
+| 77 | Glorying in God - A Sermon on Romans 5:10-11 | 53:27 | na fila | |
+| 78 | The Mechanics of Interpretation - A Sermon on Romans 5:12 | 47:11 | na fila | |
+| 79 | As in Adam, So in Christ - A Sermon on Romans 5:12-21 | 50:11 | na fila | |
+| 80 | For All Sinned - A Sermon on Romans 5:12-21 | 52:37 | na fila | |
+| 81 | Made Alive in Christ - A Sermon on Romans 5:12 | 40:31 | na fila | |
+| 82 | The Gift of Righteousness - A Sermon on Romans 5:16-17 | 50:47 | na fila | |
+| 83 | The Obedience of Christ - A Sermon on Romans 5:18-19 | 49:41 | na fila | |
+| 84 | The Law Came In - A Sermon on Romans 5:20-21 | 50:15 | na fila | |
+| 85 | An Introduction - A Sermon on Romans 6:1-2 | 43:11 | na fila | |
+| 86 | Transferred to The Reign of Grace - A Sermon on Romans 6:1-2 | 57:11 | na fila | |
+| 87 | Union with Christ  - A Sermon on Romans 6:3 | 47:17 | na fila | |
+| 88 | New Life - A Sermon on Romans 6:3-4 | 50:37 | na fila | |
+| 89 | The Old Man Was Crucified - A Sermon on Romans 6:5-6 | 48:05 | na fila | |
+| 90 | Freed from Sin - A Sermon on Romans 6:6-7 | 53:09 | na fila | |
+| 91 | Freed from the Tyranny of Sin - A Sermon on Romans 6:7 | 55:53 | na fila | |
+| 92 | Christ's Death Unto Sin - A Sermon on Romans 6:8-10 | 51:25 | na fila | |
+| 93 | No More in Realm of Sin and Death - A Sermon on Romans 6:10-11 | 53:53 | na fila | |
+| 94 | Free in Christ Jesus - A Sermon on Romans 6:11 | 44:47 | na fila | |
+| 95 | Dead to Sin; Alive to God - A Sermon on Romans 6:11 | 56:59 | na fila | |
+| 96 | Let Not Sin Reign - A Sermon on Romans 6:12-14 | 51:35 | na fila | |
+| 97 | Servants of Righteousness - A Sermon on Romans 6:18 | 1:07:21 | na fila | |
+| 98 | The Infirmity of the Flesh - A Sermon on Romans 6:19 | 54:27 | na fila | |
+| 99 | Servants of Sin - A Sermon on Romans 6:20-21 | 51:41 | na fila | |
+| 100 | Changed from Glory into Glory - A Sermon on Romans 6:22 | 49:11 | na fila | |
+| 101 | The Gift of God - A Sermon on Romans 6:23 | 53:23 | na fila | |
+| 102 | Biblical Accountancy – A Sermon on Romans 6:21 | 54:35 | na fila | |
+| 103 | The Christian and God's Law - A Sermon on Romans 7:1 | 43:15 | na fila | |
+| 104 | Not Subject to the Law - A Sermon on Romans 7:1-4 | 52:13 | na fila | |
+| 105 | The Essentials of Salvation - A Sermon on Romans 7:4 | 49:01 | na fila | |
+| 106 | Union with Christ: Its Nature - A Sermon on Romans 7:4 | 48:29 | na fila | |
+| 107 | Union – Its Privileges and Purpose - A Sermon on Romans 7:4 | 48:59 | na fila | |
+| 108 | The Nature of Sin - A Sermon on Romans 7:5-6 | 52:55 | na fila | |
+| 109 | Life in the Spirit - A Sermon on Romans 7:6 | 49:31 | na fila | |
+| 110 | In the Spirit or in the Flesh? - A Sermon on Romans 7:6 | 50:19 | na fila | |
+| 111 | The Purpose of the Law - A Sermon on Romans 7:7 | 42:51 | na fila | |
+| 112 | Sin's Nature and Character - A Sermon on Romans 7:8 | 48:31 | na fila | |
+| 113 | Sin Revealed By the Law - A Sermon on Romans 7:9 | 50:33 | na fila | |
+| 114 | The Deceitfulness of Sin - A Sermon on Romans 7:10-11 | 50:47 | na fila | |
+| 115 | Sin Uses Law to Produce Death - A Sermon on Romans 7:12-13 | 52:31 | na fila | |
+| 116 | Introduction to Verses 14-25 - A Sermon on Romans 7:14 | 50:49 | na fila | |
+| 117 | Carnal Man: 1) Situation - A Sermon on Romans 7:14-15 | 50:07 | na fila | |
+| 118 | Carnal Man: 2) Dual Personality - A Sermon on Romans 7:16-20 | 45:45 | na fila | |
+| 119 | Carnal Man: 3) The Battle Within - A Sermon on Romans 7:21-23 | 46:33 | na fila | |
+| 120 | The Wretched Man Identity (1) - A Sermon on Romans 7:25 | 49:49 | na fila | |
+| 121 | The Wretched Man Identity (2) - A Sermon on Romans 7:13-25 | 1:02:09 | na fila | |
+| 122 | Science, Morality, and God – A Sermon on Romans 7:22-25 | 57:09 | na fila | |
+| 123 | Salvation of God through Christ - A Sermon on Romans 8:3-4 | 43:31 | na fila | |
+| 124 | Jesus: Our Sinless Saviour - A Sermon on Romans 8:3-4 | 54:47 | na fila | |
+| 125 | Christ's Sacrifice Condemns Sin - A Sermon on Romans 8:3-4 | 53:37 | na fila | |
+| 126 | The Christian's Way of Life - A Sermon on Romans 8:3-4 | 49:07 | na fila | |
+| 127 | Carnal or Christian? - A Sermon on Romans 8:5-8 | 54:19 | na fila | |
+| 128 | Controlled by the Spirit - A Sermon on Romans 8:5-8 | 51:09 | na fila | |
+| 129 | Real Christianity? - The Test - A Sermon on Romans 8:5-8 | 45:33 | na fila | |
+| 130 | At Peace with God - A Sermon on Romans 8:5-8 | 46:27 | na fila | |
+| 131 | Complete Salvation - A Sermon on Romans 8:8-11 | 47:57 | na fila | |
+| 132 | A Call for Action - A Sermon on Romans 8:12-13 | 44:45 | na fila | |
+| 133 | The Way of Sanctification - A Sermon on Romans 8:12-13 | 1:00:35 | na fila | |
+| 134 | Sin and the Christian - A Sermon on Romans 8:12-13 | 55:51 | na fila | |
+| 135 | Sin and the Body - A Sermon on Romans 8:12-13 | 59:09 | na fila | |
+| 136 | Sons of The Living God - A Sermon on Romans 8:14 | 46:17 | na fila | |
+| 137 | The Father's Children - A Sermon on Romans 8:14 | 45:05 | na fila | |
+| 138 | Leading and Guidance - A Sermon on Romans 8:14 | 50:01 | na fila | |
+| 139 | The Spiritual Outlook - A Sermon on Romans 8:14 | 50:03 | na fila | |
+| 140 | The Spirit and The Law - A Sermon on Romans 8:14-15 | 46:45 | na fila | |
+| 141 | The Spirit of Bondage - A Sermon on Romans 8:15 | 46:19 | na fila | |
+| 142 | Freedom from Fear - A Sermon on Romans 8:15 | 49:49 | na fila | |
+| 143 | Sons of God - A Sermon on Romans 8:15 | 51:05 | na fila | |
+| 144 | The Spirit of Adoption - A Sermon on Romans 8:15 | 55:09 | na fila | |
+| 145 | Knowing You Have Received - A Sermon on Romans 8:15 | 53:49 | na fila | |
+| 146 | Spirit Baptism and Fullness - A Sermon on Romans 8:15 | 50:27 | na fila | |
+| 147 | Sealing with the Spirit - A Sermon on Romans 8:16 | 52:09 | na fila | |
+| 148 | The Witness of the Spirit - A Sermon on Romans 8:16 | 53:15 | na fila | |
+| 149 | Faith and Experience - A Sermon on Romans 8:16 | 1:00:39 | na fila | |
+| 150 | Nature of the Spirit's Witness - A Sermon on Romans 8:16 | 54:15 | na fila | |
+| 151 | The Witness of History - A Sermon on Romans 8:16 | 58:11 | na fila | |
+| 152 | The True and the False - A Sermon on Romans 8:16 | 51:21 | na fila | |
+| 153 | The Spirit and Sanctification - A Sermon on Romans 8:16 | 52:53 | na fila | |
+| 154 | Seeking the Spirit - A Sermon on Romans 8:16 | 55:23 | na fila | |
+| 155 | Heirs According to the Promise - A Sermon on Romans 8:17 | 51:01 | na fila | |
+| 156 | Heirs of God - A Sermon on Romans 8:17 | 46:05 | na fila | |
+| 157 | The Problem of Suffering - A Sermon on Romans 8:17 | 55:01 | na fila | |
+| 158 | Purpose of Salvation - A Sermon on Romans 8:17-18 | 47:33 | na fila | |
+| 159 | Reactions to Suffering - A Sermon on Romans 8:18 | 48:41 | na fila | |
+| 160 | A Share in the Glory - A Sermon on Romans 8:18 | 52:41 | na fila | |
+| 161 | Minimising Suffering - A Sermon on Romans 8:18-23 | 48:31 | na fila | |
+| 162 | Creation Delivered - A Sermon on Romans 8:18-23 | 47:59 | na fila | |
+| 163 | Paradise Regained - A Sermon on Romans 8:18-23 | 54:59 | na fila | |
+| 164 | Death and Heaven - A Sermon on Romans 8:18-23 | 54:01 | na fila | |
+| 165 | The Sphere of Hope - A Sermon on Romans 8:24-25 | 51:39 | na fila | |
+| 166 | Hope in Practice - A Sermon on Romans 8:24-25 | 56:09 | na fila | |
+| 167 | A Further Work of the Spirit - A Sermon on Romans 8:26-27 | 48:35 | na fila | |
+| 168 | The Spirit's Help - A Sermon on Romans 8:26-27 | 49:15 | na fila | |
+| 169 | The Mystery of Prayer - A Sermon on Romans 8:26-27 | 55:31 | na fila | |
+| 170 | Working for Our Good - A Sermon on Romans 8:28-30 | 49:31 | na fila | |
+| 171 | God in Control - A Sermon on Romans 8:28-30 | 46:47 | na fila | |
+| 172 | Loving God: the Test - A Sermon on Romans 8:28-30 | 49:11 | na fila | |
+| 173 | God's Plan is Certain - A Sermon on Romans 8:28-30 | 46:49 | na fila | |
+| 174 | The Believer's Security - A Sermon on Romans 8:28-30 | 48:19 | na fila | |
+| 175 | Conformed to Christ - A Sermon on Romans 8:28-30 | 48:01 | na fila | |
+| 176 | To Glorify Christ - A Sermon on Romans 8:28-30 | 48:29 | na fila | |
+| 177 | Justified and Glorified - A Sermon on Romans 8:28-30 | 50:39 | na fila | |
+| 178 | Calling: the Middle Link - A Sermon on Romans 8:28-30 | 50:55 | na fila | |
+| 179 | Helping the Perplexed - A Sermon on Romans 8:28-30 | 50:53 | na fila | |
+| 180 | The Biblical Way - A Sermon on Romans 8:28-30 | 1:00:21 | na fila | |
+| 181 | Applying the Principles - A Sermon on Romans 8:28-30 | 50:35 | na fila | |
+| 182 | Warning Passages - A Sermon on Romans 8:28-30 | 53:23 | na fila | |
+| 183 | The Threefold Purpose - A Sermon on Romans 8:28-30 | 1:02:23 | na fila | |
+| 184 | The Unbreakable Chain - A Sermon on Romans 8:28-30 | 50:19 | na fila | |
+| 185 | Eternally Secure (1) - A Sermon on Romans 8:28-30 | 48:39 | na fila | |
+| 186 | Eternally Secure (2) - A Sermon on Romans 8:28-30 | 49:21 | na fila | |
+| 187 | God is for Us - A Sermon on Romans 8:31 | 51:55 | na fila | |
+| 188 | God's Work is Certain - A Sermon on Romans 8:32 | 47:31 | na fila | |
+| 189 | The Sufferings of Christ - A Sermon on Romans 8:32 | 48:35 | na fila | |
+| 190 | Justified by God - A Sermon on Romans 8:33-34 | 56:49 | na fila | |
+| 191 | Christ, Our Security - A Sermon on Romans 8:34 | 51:45 | na fila | |
+| 192 | Christ's Work Complete - A Sermon on Romans 8:35 | 54:47 | na fila | |
+| 193 | More than Conquerors - A Sermon on Romans 8:35-39 | 59:39 | na fila | |
+| 194 | What is Christianity? – A Sermon on Romans 8:3-4 | 53:29 | na fila | |
+| 195 | Modern Pharisees – A Sermon on Romans 8:3-4 | 58:37 | na fila | |
+| 196 | We Shall Be Like Him – A Sermon on Romans 8:18 | 52:33 | na fila | |
+| 197 | The Wonder of the Resurrection – A Sermon on Romans 8:34 | 41:13 | na fila | |
+| 198 | Introduction - A Sermon on Romans 9:1-33 | 46:01 | na fila | |
+| 199 | Paul's Great Concern - A Sermon on Romans 9:1-3 | 46:47 | na fila | |
+| 200 | Relationships and God's Purposes - A Sermon on Romans 9:1-3 | 51:27 | na fila | |
+| 201 | Who are The Israelites? - A Sermon on Romans 9:4-5 | 47:47 | na fila | |
+| 202 | God's Covenants - A Sermon on Romans 9:4-5 | 47:59 | na fila | |
+| 203 | Children of the Promise - A Sermon on Romans 9:4-5 | 52:39 | na fila | |
+| 204 | Christ ... Who is ... God - A Sermon on Romans 9:4-5 | 52:35 | na fila | |
+| 205 | The True Israel - A Sermon on Romans 9:6-7 | 46:09 | na fila | |
+| 206 | Child of the Promise - A Sermon on Romans 9:6-9 | 53:17 | na fila | |
+| 207 | God's Purpose Made Sure - A Sermon on Romans 9:10-13 | 48:43 | na fila | |
+| 208 | God's New Humanity - A Sermon on Romans 9:10-13 | 48:25 | na fila | |
+| 209 | A Right Approach - A Sermon on Romans 9:14 | 51:41 | na fila | |
+| 210 | God's Mercy - A Sermon on Romans 9:14-18 | 50:29 | na fila | |
+| 211 | Hardening of Pharaoh's Heart - A Sermon on Romans 9:17-18 | 54:47 | na fila | |
+| 212 | Who Art Thou O Man? - A Sermon on Romans 9:18-24 | 51:29 | na fila | |
+| 213 | Holy God, Fallen Man - A Sermon on Romans 9:19-24 | 56:29 | na fila | |
+| 214 | God's Wrath - A Sermon on Romans 9:19-24 | 45:35 | na fila | |
+| 215 | God's Glory Revealed (1) - A Sermon on Romans 9:19-24 | 45:39 | na fila | |
+| 216 | God's Glory Revealed (2) - A Sermon on Romans 9:19-24 | 52:45 | na fila | |
+| 217 | Jew and Gentile - A Sermon on Romans 9:25-26 | 48:53 | na fila | |
+| 218 | Rejection of the Jews - A Sermon on Romans 9:25-29 | 51:13 | na fila | |
+| 219 | Faith, not Works - A Sermon on Romans 9:30-33 | 49:11 | na fila | |
+| 220 | Choice, not Belief - A Sermon on Romans 9:30-33 | 46:27 | na fila | |
+| 221 | A Rock of Offence - A Sermon on Romans 9:30-33 | 55:21 | na fila | |
+| 222 | Learning the Lesson - A Sermon on Romans 9:1-33 | 51:57 | na fila | |
+| 223 | Doctrine and Practice - A Sermon on Romans 10:1-21 | 51:35 | na fila | |
+| 224 | True and False Zeal - A Sermon on Romans 10:1-2 | 57:35 | na fila | |
+| 225 | Knowledge of the Truth - A Sermon on Romans 10:3 | 51:13 | na fila | |
+| 226 | Submit to God's Righteousness - A Sermon on Romans 10:1-3 | 1:00:15 | na fila | |
+| 227 | Christ, the End of the Law - A Sermon on Romans 10:4 | 50:17 | na fila | |
+| 228 | Righteousness by Law - A Sermon on Romans 10:5 | 49:09 | na fila | |
+| 229 | Righteousness by Faith - A Sermon on Romans 10:5-8 | 50:33 | na fila | |
+| 230 | Jesus is Lord (1) - A Sermon on Romans 10:9-10 | 51:33 | na fila | |
+| 231 | Jesus is Lord (2) - A Sermon on Romans 10:9-10 | 49:45 | na fila | |
+| 232 | Why Christ Died - A Sermon on Romans 10:9-10 | 46:41 | na fila | |
+| 233 | Results of the Resurrection - A Sermon on Romans 10:9-10 | 55:11 | na fila | |
+| 234 | Essential for Salvation - A Sermon on Romans 10:9-10 | 56:35 | na fila | |
+| 235 | The Condition of The Heart - A Sermon on Romans 10:9-10 | 47:21 | na fila | |
+| 236 | A Change of Heart - A Sermon on Romans 10:9-10 | 48:23 | na fila | |
+| 237 | Saving Faith - A Sermon on Romans 10:9-10 | 48:35 | na fila | |
+| 238 | Assurance of Salvation - A Sermon on Romans 10:9-10 | 48:41 | na fila | |
+| 239 | A Right Confession - A Sermon on Romans 10:9-10 | 45:35 | na fila | |
+| 240 | Confessing the Lord Jesus Christ - A Sermon on Romans 10:9-10 | 48:25 | na fila | |
+| 241 | This Great Salvation - A Sermon on Romans 10:11-13 | 42:15 | na fila | |
+| 242 | God of Jew and Gentile - A Sermon on Romans 10:11-13 | 48:29 | na fila | |
+| 243 | The Riches of His Grace - A Sermon on Romans 10:11-13 | 50:25 | na fila | |
+| 244 | Jew and Gentile, No Difference - A Sermon on Romans 10:11-13 | 57:05 | na fila | |
+| 245 | Preaching and Salvation - A Sermon on Romans 10:14-17 | 46:55 | na fila | |
+| 246 | Why Preaching? - A Sermon on Romans 10:14-17 | 47:29 | na fila | |
+| 247 | Called to Preach (1) - A Sermon on Romans 10:14-17 | 48:29 | na fila | |
+| 248 | Called to Preach (2) - A Sermon on Romans 10:14-17 | 45:51 | na fila | |
+| 249 | The Preacher's Message (1) - A Sermon on Romans 10:14-17 | 45:07 | na fila | |
+| 250 | The Preacher's Message (2) - A Sermon on Romans 10:14-17 | 48:47 | na fila | |
+| 251 | Hearing of Faith - A Sermon on Romans 10:16-17 | 50:47 | na fila | |
+| 252 | Faith and Obedience - A Sermon on Romans 10:16-17 | 46:27 | na fila | |
+| 253 | Faith and Joy - A Sermon on Romans 10:16-17 | 47:59 | na fila | |
+| 254 | The Case of the Jews - A Sermon on Romans 10:18-21 | 43:47 | na fila | |
+| 255 | The Gospel and the Jews - A Sermon on Romans 10:18-21 | 44:05 | na fila | |
+| 256 | Tragedy of the Jews - A Sermon on Romans 10:18-21 | 53:23 | na fila | |
+| 257 | Learning the Lessons - A Sermon on Romans 10:18-21 | 50:49 | na fila | |
+| 258 | The Gospel of Peace – A Sermon on Romans 10:15 | 1:00:31 | na fila | |
+| 259 | Introduction - A Sermon on Romans 11:1-36 | 45:29 | na fila | |
+| 260 | Did God Reject His People? - A Sermon on Romans 11:1-4 | 50:39 | na fila | |
+| 261 | According to Grace - A Sermon on Romans 11:1-6 | 52:31 | na fila | |
+| 262 | Blessings Become a Curse - A Sermon on Romans 11:7-10 | 50:11 | na fila | |
+| 263 | Judicial Blindness - A Sermon on Romans 11:7-10 | 47:49 | na fila | |
+| 264 | Psalms - A Sermon on Romans 11:7-10 | 51:05 | na fila | |
+| 265 | Stumbling of the Jews - A Sermon on Romans 11:11-12 | 48:49 | na fila | |
+| 266 | Riches of the Gentiles - A Sermon on Romans 11:11-12 | 49:35 | na fila | |
+| 267 | Lessons from the Jews - A Sermon on Romans 11:11-12 | 46:39 | na fila | |
+| 268 | Apostle to the Gentiles - A Sermon on Romans 11:13-15 | 46:49 | na fila | |
+| 269 | Life From the Dead - A Sermon on Romans 11:13-15 | 44:17 | na fila | |
+| 270 | The Terms Defined - A Sermon on Romans 11:16-17 | 43:59 | na fila | |
+| 271 | The Olive Tree - A Sermon on Romans 11:16-17 | 50:59 | na fila | |
+| 272 | None Should Boast - A Sermon on Romans 11:18-22 | 45:05 | na fila | |
+| 273 | Pride - A Sermon on Romans 11:18-22 | 49:41 | na fila | |
+| 274 | God's Goodness and Severity - A Sermon on Romans 11:18-22 | 51:15 | na fila | |
+| 275 | Final Perseverance - A Sermon on Romans 11:16-22 | 51:39 | na fila | |
+| 276 | Vital Principles - A Sermon on Romans 11:18-22 | 53:15 | na fila | |
+| 277 | Regrafting of the Jews - A Sermon on Romans 11:23-24 | 46:05 | na fila | |
+| 278 | The Mystery Revealed - A Sermon on Romans 11:23-24 | 46:07 | na fila | |
+| 279 | Collecting the Evidence (1) - A Sermon on Romans 11:25-27 | 46:09 | na fila | |
+| 280 | Collecting the Evidence (2) - A Sermon on Romans 11:25-32 | 46:09 | na fila | |
+| 281 | All Israel Shall be Saved - A Sermon on Romans 11:25-32 | 45:07 | na fila | |
+| 282 | Dependent on God's Mercy - A Sermon on Romans 11:28-32 | 48:59 | na fila | |
+| 283 | Future of the Jews - A Sermon on Romans 11:28-32 | 56:01 | na fila | |
+| 284 | Conversion of the Jews - A Sermon on Romans 11:28-32 | 50:47 | na fila | |
+| 285 | God in Control - A Sermon on Romans 11:28-32 | 52:39 | na fila | |
+| 286 | The Great Doxology - A Sermon on Romans 11:33-36 | 59:07 | na fila | |
+| 287 | The Only Hope - A Sermon on Romans 11:33-36 | 58:45 | na fila | |
+| 288 | All of God - A Sermon on Romans 11:33-36 | 53:31 | na fila | |
+| 289 | Introduction - A Sermon on Romans 12:1-21 | 43:37 | na fila | |
+| 290 | The Christian Life - A Sermon on Romans 12:1-2 | 47:25 | na fila | |
+| 291 | Present Your Bodies - A Sermon on Romans 12:1-2 | 44:01 | na fila | |
+| 292 | A Living Sacrifice - A Sermon on Romans 12:1-2 | 49:59 | na fila | |
+| 293 | Spiritual Worship - A Sermon on Romans 12:1-2 | 50:45 | na fila | |
+| 294 | The World (1) - A Sermon on Romans 12:1-2 | 49:03 | na fila | |
+| 295 | The World (2) - A Sermon on Romans 12:1-2 | 56:53 | na fila | |
+| 296 | Renewal of the Mind (1) - A Sermon on Romans 12:1-2 | 50:37 | na fila | |
+| 297 | Renewal of the Mind (2) - A Sermon on Romans 12:1-2 | 50:25 | na fila | |
+| 298 | Renewal of the Mind (3) - A Sermon on Romans 12:1-2 | 55:55 | na fila | |
+| 299 | All By Grace - A Sermon on Romans 12:3 | 53:05 | na fila | |
+| 300 | Gifts in the Church - A Sermon on Romans 12:3-5 | 49:41 | na fila | |
+| 301 | The Body of Christ - A Sermon on Romans 12:3-5 | 49:39 | na fila | |
+| 302 | One Body - A Sermon on Romans 12:4-5 | 52:11 | na fila | |
+| 303 | Character of Unity - A Sermon on Romans 12:5-6 | 49:11 | na fila | |
+| 304 | Spiritual Gifts (1) - A Sermon on Romans 12:6 | 51:29 | na fila | |
+| 305 | Spiritual Gifts (2) - A Sermon on Romans 12:6 | 48:55 | na fila | |
+| 306 | Spiritual Gifts (3) - A Sermon on Romans 12:6 | 54:01 | na fila | |
+| 307 | Spiritual Gifts (4) - A Sermon on Romans 12:7-8 | 54:25 | na fila | |
+| 308 | Lessons From the Early Church - A Sermon on Romans 12:6-8 | 48:43 | na fila | |
+| 309 | Lessons From Church History - A Sermon on Romans 12:6-8 | 56:15 | na fila | |
+| 310 | Worship, Ancient and Modern - A Sermon on Romans 12:6-8 | 53:39 | na fila | |
+| 311 | Worship, the Old and the New - A Sermon on Romans 12:6-8 | 47:59 | na fila | |
+| 312 | Love (1) - A Sermon on Romans 12:9-21 | 52:39 | na fila | |
+| 313 | Love (2) - A Sermon on Romans 12:9-11 | 49:11 | na fila | |
+| 314 | Stir Yourselves - A Sermon on Romans 12:11 | 51:37 | na fila | |
+| 315 | Serving the Lord - A Sermon on Romans 12:11-12 | 49:49 | na fila | |
+| 316 | Patient in Tribulation - A Sermon on Romans 12:12 | 49:49 | na fila | |
+| 317 | Fellowship of Saints - A Sermon on Romans 12:13 | 58:29 | na fila | |
+| 318 | Practical Christianity (1) - A Sermon on Romans 12:14-15 | 48:53 | na fila | |
+| 319 | Practical Christianity (2) - A Sermon on Romans 12:15-16 | 51:03 | na fila | |
+| 320 | Wisdom and Knowledge - A Sermon on Romans 12:16 | 49:41 | na fila | |
+| 321 | Be Different - A Sermon on Romans 12:17-18 | 50:01 | na fila | |
+| 322 | God's Wrath, Not Man's - A Sermon on Romans 12:19-20 | 53:55 | na fila | |
+| 323 | Overcoming Evil - A Sermon on Romans 12:20-21 | 54:51 | na fila | |
+| 324 | Relationships - A Sermon on Romans 13:1-7 | 46:47 | na fila | |
+| 325 | Subject to Government - A Sermon on Romans 13:1-7 | 52:15 | na fila | |
+| 326 | Christian and The State (1) - A Sermon on Romans 13:1-7 | 48:21 | na fila | |
+| 327 | Christian and The State (2) - A Sermon on Romans 13:1-7 | 48:45 | na fila | |
+| 328 | Christian and The State (3) - The Christian & War - A Sermon on Romans 13:1-7 | 48:25 | na fila | |
+| 329 | Church and The State (1) - A Sermon on Romans 13:1-7 | 46:07 | na fila | |
+| 330 | Church and The State (2) - A Sermon on Romans 13:1-7 | 47:51 | na fila | |
+| 331 | Church and The State (3) - A Sermon on Romans 13:1-7 | 49:57 | na fila | |
+| 332 | Church and The State (4) - A Sermon on Romans 13:1-7 | 47:01 | na fila | |
+| 333 | Church and The State (5) - A Sermon on Romans 13:1-7 | 50:55 | na fila | |
+| 334 | Church and The State (6) - A Sermon on Romans 13:1-7 | 50:47 | na fila | |
+| 335 | Love Fulfills the Law - A Sermon on Romans 13:8-10 | 49:09 | na fila | |
+| 336 | Love Your Neighbour - A Sermon on Romans 13:8-10 | 49:23 | na fila | |
+| 337 | Scriptural Love - A Sermon on Romans 13:8-10 | 51:23 | na fila | |
+| 338 | Sanctification - A Sermon on Romans 13:11-14 | 45:01 | na fila | |
+| 339 | Redemption History - A Sermon on Romans 13:11-14 | 47:51 | na fila | |
+| 340 | A World in Darkness - A Sermon on Romans 13:11-14 | 49:49 | na fila | |
+| 341 | The Christian's Future - A Sermon on Romans 13:11-14 | 49:51 | na fila | |
+| 342 | Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14 | 47:33 | na fila | |
+| 343 | Strangers and Pilgrims (2) - A Sermon on Romans 13:11-14 | 47:43 | na fila | |
+| 344 | Christ's Return - A Sermon on Romans 13:11-14 | 46:15 | na fila | |
+| 345 | The Armour of Light - A Sermon on Romans 13:11-14 | 47:53 | na fila | |
+| 346 | Weak in the Faith (1) - A Sermon on Romans 14:1 | 49:29 | na fila | |
+| 347 | Weak in the Faith (2) - A Sermon on Romans 14:1-4 | 51:23 | na fila | |
+| 348 | Food and Drink - A Sermon on Romans 14:1-4 | 44:35 | na fila | |
+| 349 | God Has Received Him - A Sermon on Romans 14:1-4 | 43:41 | na fila | |
+| 350 | Saved for Eternity - A Sermon on Romans 14:1-4 | 45:37 | na fila | |
+| 351 | Sabbath and Special Days - A Sermon on Romans 14:1-6 | 47:19 | na fila | |
+| 352 | Live and Die to the Lord - A Sermon on Romans 14:5-9 | 54:09 | na fila | |
+| 353 | Lord of the Dead - A Sermon on Romans 14:6-12 | 53:09 | na fila | |
+| 354 | Jesus Christ, the Judge - A Sermon on Romans 14:10-12 | 49:33 | na fila | |
+| 355 | Clean or Unclean? - A Sermon on Romans 14:13-15 | 50:59 | na fila | |
+| 356 | Consider Others - A Sermon on Romans 14:13-16 | 46:03 | na fila | |
+| 357 | Conscience - A Sermon on Romans 14:14-16 | 47:43 | na fila | |
+| 358 | Once Saved, Always Saved? - A Sermon on Romans 14:14-16 | 47:41 | na fila | |
+| 359 | A Sense of Balance (1) - A Sermon on Romans 14:17 | 46:15 | na fila | |
+| 360 | A Sense of Balance (2) - A Sermon on Romans 14:17 | 44:29 | na fila | |
+| 361 | The Kingdom of God - A Sermon on Romans 14:17 | 50:41 | na fila | |
+| 362 | The Realm of Righteousness - A Sermon on Romans 14:17 | 42:19 | na fila | |
+| 363 | Peace in the Holy Spirit - A Sermon on Romans 14:17 | 49:51 | na fila | |
+| 364 | The Principles of The Faith – A Sermon on Romans 14:17 | 42:49 | na fila | |
+| 365 | Kingdom of Righteousness – A Sermon on Romans 14:17 | 58:01 | na fila | |
+| 366 | The Message of the Bible – A Sermon on Romans 15:4 | 58:47 | na fila | |

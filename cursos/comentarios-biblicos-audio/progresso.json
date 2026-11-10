@@ -811,7 +811,8 @@
   "BvjdjyuChCM",
   "mPzmj0V66F4",
   "Y_p5vAvUbmw",
-  "A_1t2zkuRfU"
+  "A_1t2zkuRfU",
+  "6RoQrELani8"
  ],
  "historico": [
   {
@@ -9711,6 +9712,17 @@
    "palavras": 380,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/028-biblia-em-audio-thompson-mateus-capitulo-28.md",
+   "commit": "0daf9dc3"
+  },
+  {
+   "id": "6RoQrELani8",
+   "tag": "#LJRE001",
+   "titulo": "A Man Called Paul - A Sermon on Romans 1:1",
+   "fim": "2026-11-10 10:35:06",
+   "segundos": 9.4,
+   "palavras": 7091,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/001-a-man-called-paul-a-sermon-on-romans-1-1.md",
    "commit": ""
   }
  ],
@@ -10033,13 +10045,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "A_1t2zkuRfU",
-  "tag": "#BTMT028",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 28",
-  "modulo": "Bíblia Thompson · Mateus",
-  "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 7.5,
-  "inicio": "2026-11-10 10:34:36",
+  "msg_id": "6RoQrELani8",
+  "tag": "#LJRE001",
+  "titulo": "A Man Called Paul - A Sermon on Romans 1:1",
+  "modulo": "Lloyd-Jones · Romans (sermões originais)",
+  "submodulo": "MLJ Trust",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 10:34:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
