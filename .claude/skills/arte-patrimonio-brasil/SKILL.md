@@ -13,7 +13,8 @@ Padrão escolhido pelo Marcos Paulo em 04/11/2026, depois de recusar as versões
 2. **Comece pela thumb oficial do tema**, no Drive (autor Guilherme). Salve em `marca/patrimonio-brasil/thumbs/`. Sem thumb, peça.
 3. **Sem poluição:** logo, tema, horário, faixa e botão. Sem rodapé explicativo.
 4. **Chamada forte no botão da arte** (ENTRE NO GRUPO AGORA, ASSISTA AO VIVO, ENTRE NA LIVE AGORA), adequada ao público. A urgência fica na arte, porque a copy precisa passar como Utilidade.
-5. Pessoas só com foto de boa qualidade e do mesmo ensaio; recortes de ensaios diferentes ficaram ruins em 04/11.
+5. **Foto da Elaine ou do Marcio: sempre do banco oficial** (`marca/banco-de-fotos.md`, Drive BANCO DE FOTOS), em todo evento deles.
+6. Pessoas só com foto de boa qualidade e do mesmo ensaio; recortes de ensaios diferentes ficaram ruins em 04/11.
 
 ## Gerar
 

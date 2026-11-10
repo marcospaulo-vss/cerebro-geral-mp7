@@ -27,3 +27,5 @@ Identidade do Instagram oficial (@timeholdingbrasil), apontada pelo Marcos Paulo
 | Carrossel | `#TIMEHOLDINGBRASIL`, numeração, foto no alto, texto grande; laranja chapado para a virada | `ig_02.jpg` a `ig_09.jpg`, `ig_18.jpg` a `ig_24.jpg` |
 
 As thumbs oficiais ficam no Drive (autor: Guilherme), por exemplo "Thumbnail - Reforma Tributária".
+
+**Fotos da Elaine e do Marcio:** use sempre o banco oficial, ver [[../banco-de-fotos]] (`marca/banco-de-fotos.md`).
