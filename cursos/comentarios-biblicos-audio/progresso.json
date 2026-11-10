@@ -1061,7 +1061,8 @@
   "EmeWYntvXcY",
   "y1iO27irNaI",
   "EyUZBSY5mok",
-  "gYlSEHf5o88"
+  "gYlSEHf5o88",
+  "_dcBAOYVL1Q"
  ],
  "historico": [
   {
@@ -12711,6 +12712,17 @@
    "palavras": 7424,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/251-hearing-of-faith-a-sermon-on-romans-10-16-17.md",
+   "commit": "38b77dde"
+  },
+  {
+   "id": "_dcBAOYVL1Q",
+   "tag": "#LJRE252",
+   "titulo": "Faith and Obedience - A Sermon on Romans 10:16-17",
+   "fim": "2026-11-10 12:24:11",
+   "segundos": 8.8,
+   "palavras": 7248,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/252-faith-and-obedience-a-sermon-on-romans-10-16-17.md",
    "commit": ""
   }
  ],
@@ -13034,13 +13046,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "gYlSEHf5o88",
-  "tag": "#LJRE251",
-  "titulo": "Hearing of Faith - A Sermon on Romans 10:16-17",
+  "msg_id": "_dcBAOYVL1Q",
+  "tag": "#LJRE252",
+  "titulo": "Faith and Obedience - A Sermon on Romans 10:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 12:23:41",
+  "size_mb": 85.1,
+  "inicio": "2026-11-10 12:24:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
