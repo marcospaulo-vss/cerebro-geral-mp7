@@ -189,7 +189,7 @@ atualizado: 2026-11-10
 | 178 | [Schism in the Church (2) - A Sermon on Ephesians 6:10-13](178-schism-in-the-church-2-a-sermon-on-ephesians-6-10-13.md) | 47:59 | 7.646 | Legenda automática do YouTube (en-orig) |
 | 179 | [Cults - A Sermon on Ephesians 6:10-13](179-cults-a-sermon-on-ephesians-6-10-13.md) | 43:29 | 6.624 | Legenda automática do YouTube (en-orig) |
 | 180 | [Counterfeits - A Sermon on Ephesians 6:10-13](180-counterfeits-a-sermon-on-ephesians-6-10-13.md) | 50:27 | 7.540 | Legenda automática do YouTube (en-orig) |
-| 181 | Watchfulness - A Sermon on Ephesians 6:10-13 | 47:03 | na fila | |
+| 181 | [Watchfulness - A Sermon on Ephesians 6:10-13](181-watchfulness-a-sermon-on-ephesians-6-10-13.md) | 47:03 | 7.242 | Legenda automática do YouTube (en-orig) |
 | 182 | Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13 | 47:07 | na fila | |
 | 183 | Knowledge Puffs Up - A Sermon on Ephesians 6:10-13 | 44:23 | na fila | |
 | 184 | God in the Flesh - A Sermon on Ephesians 6:10-13 | 47:49 | na fila | |

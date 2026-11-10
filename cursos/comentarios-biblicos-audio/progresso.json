@@ -1350,7 +1350,8 @@
   "1Hx7-4DTsUw",
   "2zYFVjZtC08",
   "2WyRuQ6vY8s",
-  "58w9348TOwE"
+  "58w9348TOwE",
+  "GilGWKnlNNM"
  ],
  "historico": [
   {
@@ -16179,6 +16180,17 @@
    "palavras": 7540,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/180-counterfeits-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "1aa0549d"
+  },
+  {
+   "id": "GilGWKnlNNM",
+   "tag": "#LJEE181",
+   "titulo": "Watchfulness - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:10:41",
+   "segundos": 7.9,
+   "palavras": 7242,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/181-watchfulness-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16508,13 +16520,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "58w9348TOwE",
-  "tag": "#LJEE180",
-  "titulo": "Counterfeits - A Sermon on Ephesians 6:10-13",
+  "msg_id": "GilGWKnlNNM",
+  "tag": "#LJEE181",
+  "titulo": "Watchfulness - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.4,
-  "inicio": "2026-11-10 14:10:13",
+  "size_mb": 86.2,
+  "inicio": "2026-11-10 14:10:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
