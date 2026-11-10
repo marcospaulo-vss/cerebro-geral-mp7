@@ -1030,7 +1030,8 @@
   "jx3txPyL0JY",
   "31Iwh2uP1bk",
   "XqsMOr7WiE8",
-  "ktoNe1CWl1Y"
+  "ktoNe1CWl1Y",
+  "a3aItDrwrt8"
  ],
  "historico": [
   {
@@ -12339,6 +12340,17 @@
    "palavras": 6776,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/220-choice-not-belief-a-sermon-on-romans-9-30-33.md",
+   "commit": "1964b4b9"
+  },
+  {
+   "id": "a3aItDrwrt8",
+   "tag": "#LJRE221",
+   "titulo": "A Rock of Offence - A Sermon on Romans 9:30-33",
+   "fim": "2026-11-10 12:08:04",
+   "segundos": 11.4,
+   "palavras": 7723,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/221-a-rock-of-offence-a-sermon-on-romans-9-30-33.md",
    "commit": ""
   }
  ],
@@ -12662,13 +12674,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ktoNe1CWl1Y",
-  "tag": "#LJRE220",
-  "titulo": "Choice, not Belief - A Sermon on Romans 9:30-33",
+  "msg_id": "a3aItDrwrt8",
+  "tag": "#LJRE221",
+  "titulo": "A Rock of Offence - A Sermon on Romans 9:30-33",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.1,
-  "inicio": "2026-11-10 12:06:38",
+  "size_mb": 101.3,
+  "inicio": "2026-11-10 12:07:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
