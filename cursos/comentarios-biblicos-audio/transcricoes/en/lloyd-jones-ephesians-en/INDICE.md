@@ -42,7 +42,7 @@ atualizado: 2026-11-10
 | 31 | [The Greatness of His Power - Ephesians 1:19-20](031-the-greatness-of-his-power-ephesians-1-19-20.md) | 44:51 | 6.278 | Legenda automática do YouTube (en-orig) |
 | 32 | [Power to us-ward Who Believe - Ephesians 1:19-23](032-power-to-us-ward-who-believe-ephesians-1-19-23.md) | 44:05 | 6.250 | Legenda automática do YouTube (en-orig) |
 | 33 | [His Power from Beginning to End - Ephesians 1:19](033-his-power-from-beginning-to-end-ephesians-1-19.md) | 42:51 | 6.471 | Legenda automática do YouTube (en-orig) |
-| 34 | The Church which is His Body - Ephesians 1:20-23 | 47:01 | na fila | |
+| 34 | [The Church which is His Body - Ephesians 1:20-23](034-the-church-which-is-his-body-ephesians-1-20-23.md) | 47:01 | 6.981 | Legenda automática do YouTube (en-orig) |
 | 35 | The Final Consummation - Ephesians 1:19-23 | 46:37 | na fila | |
 | 36 | Dead in Trespasses and Sins - Ephesians 2:1 | 42:41 | na fila | |
 | 37 | Man in Sin - Ephesians 2:1-3 | 47:53 | na fila | |

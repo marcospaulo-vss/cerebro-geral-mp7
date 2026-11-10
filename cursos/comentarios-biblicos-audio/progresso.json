@@ -1205,7 +1205,8 @@
   "dKvc6r_-yKo",
   "Zr_GxJ8-SdA",
   "LK9ykyvrnMM",
-  "Nif9Fc2IjAg"
+  "Nif9Fc2IjAg",
+  "M8NUp-z63TU"
  ],
  "historico": [
   {
@@ -14439,6 +14440,17 @@
    "palavras": 6471,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/033-his-power-from-beginning-to-end-ephesians-1-19.md",
+   "commit": "277fa506"
+  },
+  {
+   "id": "M8NUp-z63TU",
+   "tag": "#LJEE034",
+   "titulo": "The Church which is His Body - Ephesians 1:20-23",
+   "fim": "2026-11-10 13:19:51",
+   "segundos": 8.7,
+   "palavras": 6981,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/034-the-church-which-is-his-body-ephesians-1-20-23.md",
    "commit": ""
   }
  ],
@@ -14766,13 +14778,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Nif9Fc2IjAg",
-  "tag": "#LJEE033",
-  "titulo": "His Power from Beginning to End - Ephesians 1:19",
+  "msg_id": "M8NUp-z63TU",
+  "tag": "#LJEE034",
+  "titulo": "The Church which is His Body - Ephesians 1:20-23",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.5,
-  "inicio": "2026-11-10 13:19:21",
+  "size_mb": 86.1,
+  "inicio": "2026-11-10 13:19:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
