@@ -783,7 +783,8 @@
   "ioVLllETbSQ",
   "4JUi3m17Z-k",
   "hU3g_KTrXBY",
-  "tjHypqyf6e0"
+  "tjHypqyf6e0",
+  "mr1vBuMlZPk"
  ],
  "historico": [
   {
@@ -9375,6 +9376,17 @@
    "palavras": 2074,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/022-a-gloria-de-cristo-capitulo-12-john-owen.md",
+   "commit": "11bc9fd3"
+  },
+  {
+   "id": "mr1vBuMlZPk",
+   "tag": "#BTMT001",
+   "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 1",
+   "fim": "2026-11-10 10:25:42",
+   "segundos": 8.8,
+   "palavras": 410,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/001-biblia-em-audio-thompson-mateus-capitulo-1.md",
    "commit": ""
   }
  ],
@@ -9697,13 +9709,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "tjHypqyf6e0",
-  "tag": "#JOPT022",
-  "titulo": "A Glória de Cristo (Capítulo 12) - John Owen",
-  "modulo": "John Owen · Leituras (A Glória de Cristo)",
-  "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 25.5,
-  "inicio": "2026-11-10 10:25:14",
+  "msg_id": "mr1vBuMlZPk",
+  "tag": "#BTMT001",
+  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 1",
+  "modulo": "Bíblia Thompson · Mateus",
+  "submodulo": "Fernanda Reis: Essência",
+  "size_mb": 9.4,
+  "inicio": "2026-11-10 10:25:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
