@@ -923,7 +923,8 @@
   "hI0cik8gRVw",
   "3Af2FZoZxuY",
   "HsavoeTm2LM",
-  "k4hTK8OS0Vk"
+  "k4hTK8OS0Vk",
+  "7VXuqyKoAZs"
  ],
  "historico": [
   {
@@ -11055,6 +11056,17 @@
    "palavras": 8009,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/113-sin-revealed-by-the-law-a-sermon-on-romans-7-9.md",
+   "commit": "b88b831c"
+  },
+  {
+   "id": "7VXuqyKoAZs",
+   "tag": "#LJRE114",
+   "titulo": "The Deceitfulness of Sin - A Sermon on Romans 7:10-11",
+   "fim": "2026-11-10 11:24:08",
+   "segundos": 8.9,
+   "palavras": 7347,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/114-the-deceitfulness-of-sin-a-sermon-on-romans-7-10-11.md",
    "commit": ""
   }
  ],
@@ -11378,13 +11390,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "k4hTK8OS0Vk",
-  "tag": "#LJRE113",
-  "titulo": "Sin Revealed By the Law - A Sermon on Romans 7:9",
+  "msg_id": "7VXuqyKoAZs",
+  "tag": "#LJRE114",
+  "titulo": "The Deceitfulness of Sin - A Sermon on Romans 7:10-11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.6,
-  "inicio": "2026-11-10 11:23:38",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 11:23:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
