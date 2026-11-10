@@ -1125,7 +1125,8 @@
   "wX70bF0PPUk",
   "o7zI3RUo-8M",
   "V1H2pQvq4Hs",
-  "qBGbl7jmO24"
+  "qBGbl7jmO24",
+  "Hx2-ZXnDUek"
  ],
  "historico": [
   {
@@ -13479,6 +13480,17 @@
    "palavras": 7903,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/315-serving-the-lord-a-sermon-on-romans-12-11-12.md",
+   "commit": "b88733b9"
+  },
+  {
+   "id": "Hx2-ZXnDUek",
+   "tag": "#LJRE317",
+   "titulo": "Fellowship of Saints - A Sermon on Romans 12:13",
+   "fim": "2026-11-10 12:51:20",
+   "segundos": 10.6,
+   "palavras": 9345,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/317-fellowship-of-saints-a-sermon-on-romans-12-13.md",
    "commit": ""
   }
  ],
@@ -13796,19 +13808,20 @@
   "hHc_J7xe0RM": true,
   "-dtrPMa3A4I": true,
   "d8sTd9FS1A8": true,
-  "YGI_-ZTGnBs": true
+  "YGI_-ZTGnBs": true,
+  "_D1mlKujEAE": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "qBGbl7jmO24",
-  "tag": "#LJRE315",
-  "titulo": "Serving the Lord - A Sermon on Romans 12:11-12",
+  "msg_id": "Hx2-ZXnDUek",
+  "tag": "#LJRE317",
+  "titulo": "Fellowship of Saints - A Sermon on Romans 12:13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.2,
-  "inicio": "2026-11-10 12:50:34",
+  "size_mb": 107.1,
+  "inicio": "2026-11-10 12:51:10",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
