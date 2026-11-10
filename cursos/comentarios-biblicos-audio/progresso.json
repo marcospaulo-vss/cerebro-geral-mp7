@@ -785,7 +785,8 @@
   "hU3g_KTrXBY",
   "tjHypqyf6e0",
   "mr1vBuMlZPk",
-  "i3u-rmSHeD4"
+  "i3u-rmSHeD4",
+  "vG3Ko86to2s"
  ],
  "historico": [
   {
@@ -9399,6 +9400,17 @@
    "palavras": 529,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/002-biblia-em-audio-thompson-mateus-capitulo-2.md",
+   "commit": "8e21dd63"
+  },
+  {
+   "id": "vG3Ko86to2s",
+   "tag": "#BTMT003",
+   "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 3",
+   "fim": "2026-11-10 10:26:22",
+   "segundos": 8.7,
+   "palavras": 365,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/003-biblia-em-audio-thompson-mateus-capitulo-3.md",
    "commit": ""
   }
  ],
@@ -9721,13 +9733,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "i3u-rmSHeD4",
-  "tag": "#BTMT002",
-  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 2",
+  "msg_id": "vG3Ko86to2s",
+  "tag": "#BTMT003",
+  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 3",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 10.4,
-  "inicio": "2026-11-10 10:25:54",
+  "size_mb": 7.4,
+  "inicio": "2026-11-10 10:26:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
