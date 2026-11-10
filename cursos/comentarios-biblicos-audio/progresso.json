@@ -833,7 +833,8 @@
   "kWUkl7O4Vgc",
   "aacQz-6lZYE",
   "EyEvGaH8vB4",
-  "tlIZnPOt6r0"
+  "tlIZnPOt6r0",
+  "73mcm2NAuC4"
  ],
  "historico": [
   {
@@ -9975,6 +9976,17 @@
    "palavras": 7037,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/022-the-power-unto-salvation-a-sermon-on-romans-1-16-17.md",
+   "commit": "e1550bff"
+  },
+  {
+   "id": "73mcm2NAuC4",
+   "tag": "#LJRE023",
+   "titulo": "Righteousness of God Revealed - A Sermon on Righteousness from Romans 1:16-17",
+   "fim": "2026-11-10 10:42:44",
+   "segundos": 9.0,
+   "palavras": 7015,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/023-righteousness-of-god-revealed-a-sermon-on-righteousness-from-romans-1-.md",
    "commit": ""
   }
  ],
@@ -10297,13 +10309,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "tlIZnPOt6r0",
-  "tag": "#LJRE022",
-  "titulo": "The Power ... unto Salvation - A Sermon on Romans 1:16-17",
+  "msg_id": "73mcm2NAuC4",
+  "tag": "#LJRE023",
+  "titulo": "Righteousness of God Revealed - A Sermon on Righteousness from Romans 1:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.5,
-  "inicio": "2026-11-10 10:42:10",
+  "size_mb": 94.3,
+  "inicio": "2026-11-10 10:42:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
