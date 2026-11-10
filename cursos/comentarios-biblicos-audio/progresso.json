@@ -1326,7 +1326,8 @@
   "zvpohtweIyk",
   "fkqKuTxM_U0",
   "W3l4OEzrsi8",
-  "_ELuIZcPR9c"
+  "_ELuIZcPR9c",
+  "GyETEkNy-uk"
  ],
  "historico": [
   {
@@ -15891,6 +15892,17 @@
    "palavras": 6801,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/156-the-bride-s-privileges-a-sermon-on-ephesians-5-25-33.md",
+   "commit": "01625ebf"
+  },
+  {
+   "id": "GyETEkNy-uk",
+   "tag": "#LJEE157",
+   "titulo": "The Husband's Duties - A Sermon from Ephesians 5:25-33",
+   "fim": "2026-11-10 14:02:24",
+   "segundos": 8.6,
+   "palavras": 6979,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/157-the-husband-s-duties-a-sermon-from-ephesians-5-25-33.md",
    "commit": ""
   }
  ],
@@ -16220,13 +16232,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "_ELuIZcPR9c",
-  "tag": "#LJEE156",
-  "titulo": "The Bride's Privileges - A Sermon on Ephesians 5:25-33",
+  "msg_id": "GyETEkNy-uk",
+  "tag": "#LJEE157",
+  "titulo": "The Husband's Duties - A Sermon from Ephesians 5:25-33",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.9,
-  "inicio": "2026-11-10 14:01:55",
+  "size_mb": 81.4,
+  "inicio": "2026-11-10 14:02:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
