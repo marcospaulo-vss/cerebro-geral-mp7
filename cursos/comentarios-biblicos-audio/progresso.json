@@ -1064,7 +1064,8 @@
   "gYlSEHf5o88",
   "_dcBAOYVL1Q",
   "MNFKFZPja1Q",
-  "04qE997y0DI"
+  "04qE997y0DI",
+  "ttq3OIk7FEU"
  ],
  "historico": [
   {
@@ -12747,6 +12748,17 @@
    "palavras": 6674,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/254-the-case-of-the-jews-a-sermon-on-romans-10-18-21.md",
+   "commit": "35048bab"
+  },
+  {
+   "id": "ttq3OIk7FEU",
+   "tag": "#LJRE255",
+   "titulo": "The Gospel and the Jews - A Sermon on Romans 10:18-21",
+   "fim": "2026-11-10 12:25:12",
+   "segundos": 9.0,
+   "palavras": 6686,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/255-the-gospel-and-the-jews-a-sermon-on-romans-10-18-21.md",
    "commit": ""
   }
  ],
@@ -13070,13 +13082,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "04qE997y0DI",
-  "tag": "#LJRE254",
-  "titulo": "The Case of the Jews - A Sermon on Romans 10:18-21",
+  "msg_id": "ttq3OIk7FEU",
+  "tag": "#LJRE255",
+  "titulo": "The Gospel and the Jews - A Sermon on Romans 10:18-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.2,
-  "inicio": "2026-11-10 12:24:43",
+  "size_mb": 80.7,
+  "inicio": "2026-11-10 12:25:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
