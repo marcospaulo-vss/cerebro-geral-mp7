@@ -15,5 +15,5 @@ atualizado: 2026-11-10
 | 4 | [Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 2/7 · Full Audio Book](004-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md) | 7:26:50 | 57.856 | Legenda automática do YouTube (en-orig) |
 | 5 | [Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 5/7 · Full Audio Book](005-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md) | 7:01:29 | 57.382 | Legenda automática do YouTube (en-orig) |
 | 6 | [Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 6/7 · Full Audio Book](006-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md) | 7:00:50 | 56.846 | Legenda automática do YouTube (en-orig) |
-| 7 | Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 7/7 · Full Audio Book | 3:41:49 | na fila | |
+| 7 | [Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 7/7 · Full Audio Book](007-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md) | 3:41:49 | 30.766 | Legenda automática do YouTube (en-orig) |
 | 8 | Concise Commentary on the Bible - Book of Matthew by Matthew HENRY read by Various · Full Audio Book | 4:07:48 | na fila | |

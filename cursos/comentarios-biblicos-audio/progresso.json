@@ -1428,7 +1428,8 @@
   "gwC-42aqoHg",
   "EZsQyuv0uMk",
   "07Ug6O7tL6o",
-  "dNhhiUSTuII"
+  "dNhhiUSTuII",
+  "wAaT-Qne3Bg"
  ],
  "historico": [
   {
@@ -17115,6 +17116,17 @@
    "palavras": 56846,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/006-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md",
+   "commit": "96ce1e48"
+  },
+  {
+   "id": "wAaT-Qne3Bg",
+   "tag": "#LVMH007",
+   "titulo": "Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 7/7 | Full Audio Book",
+   "fim": "2026-11-10 14:47:18",
+   "segundos": 8.6,
+   "palavras": 30766,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/007-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md",
    "commit": ""
   }
  ],
@@ -17444,13 +17456,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dNhhiUSTuII",
-  "tag": "#LVMH006",
-  "titulo": "Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 6/7 | Full Audio Book",
+  "msg_id": "wAaT-Qne3Bg",
+  "tag": "#LVMH007",
+  "titulo": "Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 7/7 | Full Audio Book",
   "modulo": "Matthew Henry · Acts e Matthew (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 770.6,
-  "inicio": "2026-11-10 14:46:49",
+  "size_mb": 406.2,
+  "inicio": "2026-11-10 14:47:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
