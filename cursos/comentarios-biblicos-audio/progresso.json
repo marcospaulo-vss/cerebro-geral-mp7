@@ -1408,7 +1408,8 @@
   "WLxTg5krzH0",
   "mbocEmj7j8Y",
   "31Ea3ZFKGNY",
-  "k5wUYzWgYEk"
+  "k5wUYzWgYEk",
+  "wmu_skEQeNA"
  ],
  "historico": [
   {
@@ -16875,6 +16876,17 @@
    "palavras": 8465,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/007-the-congregation-a-lecture-on-a-balanced-approach-to-preaching-to-a-mo.md",
+   "commit": "409b7c7a"
+  },
+  {
+   "id": "wmu_skEQeNA",
+   "tag": "#LJPE008",
+   "titulo": "Character of the Message - A Lecture on Evangelistic Preaching",
+   "fim": "2026-11-10 14:35:30",
+   "segundos": 10.4,
+   "palavras": 9248,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/008-character-of-the-message-a-lecture-on-evangelistic-preaching.md",
    "commit": ""
   }
  ],
@@ -17204,13 +17216,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "k5wUYzWgYEk",
-  "tag": "#LJPE007",
-  "titulo": "The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation",
+  "msg_id": "wmu_skEQeNA",
+  "tag": "#LJPE008",
+  "titulo": "Character of the Message - A Lecture on Evangelistic Preaching",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.4,
-  "inicio": "2026-11-10 14:34:58",
+  "size_mb": 105.1,
+  "inicio": "2026-11-10 14:35:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

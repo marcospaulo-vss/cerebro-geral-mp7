@@ -16,7 +16,7 @@ atualizado: 2026-11-10
 | 5 | [Preaching - A Lecture on Preaching](005-preaching-a-lecture-on-preaching.md) | 52:21 | 7.658 | Legenda automática do YouTube (en-orig) |
 | 6 | [Preacher – A Sermon on the Call to Ministry](006-preacher-a-sermon-on-the-call-to-ministry.md) | 57:45 | 8.712 | Legenda automática do YouTube (en-orig) |
 | 7 | [The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation](007-the-congregation-a-lecture-on-a-balanced-approach-to-preaching-to-a-mo.md) | 54:17 | 8.465 | Legenda automática do YouTube (en-orig) |
-| 8 | Character of the Message - A Lecture on Evangelistic Preaching | 57:23 | na fila | |
+| 8 | [Character of the Message - A Lecture on Evangelistic Preaching](008-character-of-the-message-a-lecture-on-evangelistic-preaching.md) | 57:23 | 9.248 | Legenda automática do YouTube (en-orig) |
 | 9 | Preparation of The Preacher - A Lecture on Preparing to Preach | 57:45 | na fila | |
 | 10 | Preparation of the Sermon - A Lecture on Preparing a Sermon | 52:59 | na fila | |
 | 11 | Shape of the Sermon – A Lecture on Sermon Structure | 54:05 | na fila | |
