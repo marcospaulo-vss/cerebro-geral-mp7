@@ -110,7 +110,7 @@ atualizado: 2026-11-10
 | 99 | [O Concerto com Abraão é Renovado (Gn 17.7-14) - Matthew Henry (1662 -  1714)](099-o-concerto-com-abraao-e-renovado-gn-17-7-14-matthew-henry-1662-1714.md) | 12:40 | 1.323 | Legenda automática do YouTube (pt-orig) |
 | 100 | [O Concerto com Abraão é Renovado (Gn 17.15-22) - Matthew Henry (1662 - 1714)](100-o-concerto-com-abraao-e-renovado-gn-17-15-22-matthew-henry-1662-1714.md) | 14:14 | 1.454 | Legenda automática do YouTube (pt-orig) |
 | 101 | [A Circuncisão de Abraão e Outros Eventos (Gn 17.23-27) - Matthew Henry (1662 - 1714)](101-a-circuncisao-de-abraao-e-outros-eventos-gn-17-23-27-matthew-henry-166.md) | 06:19 | 546 | Whisper local (large-v3-turbo) |
-| 102 | O Encontro de Abraão com os Anjos (Gn 18.1-8) - Matthew Henry (1662 -  1714) | 10:57 | na fila | |
+| 102 | [O Encontro de Abraão com os Anjos (Gn 18.1-8) - Matthew Henry (1662 -  1714)](102-o-encontro-de-abraao-com-os-anjos-gn-18-1-8-matthew-henry-1662-1714.md) | 10:57 | 1.067 | Whisper local (large-v3-turbo) |
 | 103 | O Encontro de Abraão com os Anjos (Gn 18.9-15) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
 | 104 | A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714) | 14:16 | na fila | |
 | 105 | [A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714)](105-a-intercessao-de-abraao-por-sodoma-gn-18-23-33-matthew-henry-1662-1714.md) | 17:30 | 1.849 | Legenda automática do YouTube (pt-orig) |
