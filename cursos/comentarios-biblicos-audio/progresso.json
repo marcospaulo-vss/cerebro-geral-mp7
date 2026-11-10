@@ -1493,7 +1493,8 @@
   "GkqYUaJzBbI",
   "hjkLNGc4WAQ",
   "B8Yj-hdl1dE",
-  "1uD0axkLRTM"
+  "1uD0axkLRTM",
+  "DHHXhYX19dg"
  ],
  "historico": [
   {
@@ -17895,11 +17896,21 @@
    "palavras": 4233,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/002-o-nascimento-de-cristo-mt-1-18-25-matthew-henry-1662-1714.md",
+   "commit": "2b6409d2"
+  },
+  {
+   "id": "DHHXhYX19dg",
+   "tag": "#MHMT003",
+   "titulo": "Os Magos do Oriente (Mt 2.1-8) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:45:15",
+   "segundos": 357.3,
+   "palavras": 3234,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/003-os-magos-do-oriente-mt-2-1-8-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "DHHXhYX19dg": true,
   "_jjzxZJ3tPY": true,
   "9DHNBRdm6mY": true,
   "WB898UWPyIA": true,
@@ -18189,13 +18200,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1uD0axkLRTM",
-  "tag": "#MHMT002",
-  "titulo": "O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714)",
+  "msg_id": "DHHXhYX19dg",
+  "tag": "#MHMT003",
+  "titulo": "Os Magos do Oriente (Mt 2.1-8) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 57.2,
-  "inicio": "2026-11-10 16:28:18",
+  "size_mb": 44.3,
+  "inicio": "2026-11-10 16:39:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18203,6 +18214,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 23669,
- "whisper_proc_s": 5397
+ "whisper_audio_s": 25122,
+ "whisper_proc_s": 5744
 }
