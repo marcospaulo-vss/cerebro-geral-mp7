@@ -20,6 +20,8 @@ for n in ('1', '2', '3'):
         hora = hora if ':' in hora and len(hora.split(':')[1]) == 2 else (hora + '00' if hora.endswith(':') else hora)
         link = re.search(r'https://o\.patrimoniobrasil\.com\.br/[\w-]+', corpo).group(0)
         pecas.append(dict(n=n, cod=cod, tit=tit, hora=hora, peca=' · '.join(tit.split(' · ')[2:]) or tit, titulo=campo('Título'), texto=campo('Texto'), botao=campo('Botão').split(' → ')[0], link=link, corpo=corpo))
+longos = [(p['cod'], len(p['texto'])) for p in pecas if len(p['texto']) > 300]
+if longos: raise SystemExit(f'Texto acima de 300 caracteres (limite do app): {longos}')
 tmp = sys.argv[1]; os.makedirs(tmp, exist_ok=True)
 for p in pecas:
     h = (f'<h1>{html.escape(p["tit"])}</h1><p><b>Canal:</b> app do Patrimônio Brasil (notificação, só texto). Envio pelo painel do app.</p>'

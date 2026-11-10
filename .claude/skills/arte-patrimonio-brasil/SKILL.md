@@ -13,7 +13,7 @@ Padrão escolhido pelo Marcos Paulo em 04/11/2026, depois de recusar as versões
 2. **Comece pela thumb oficial do tema**, no Drive (autor Guilherme). Salve em `marca/patrimonio-brasil/thumbs/`. Sem thumb, peça.
 3. **Sem poluição:** logo, tema, horário, faixa e botão. Sem rodapé explicativo.
 4. **Chamada forte no botão da arte** (ENTRE NO GRUPO AGORA, ASSISTA AO VIVO, ENTRE NA LIVE AGORA), adequada ao público. A urgência fica na arte, porque a copy precisa passar como Utilidade.
-5. **Foto da Elaine ou do Marcio: sempre do banco oficial** (`marca/banco-de-fotos.md`, Drive BANCO DE FOTOS), em todo evento deles.
+5. **Foto da Elaine ou do Marcio: banco oficial ou Artlist.** Banco de Fotos do Drive (`marca/banco-de-fotos.md`) ou foto nova gerada no Artlist com os personagens salvos "Dra. Elaine" e "Prof. Marcio" e o kit "Patrimônio Brasil - identidade (Proposta A)" (liberado pelo Marcos Paulo em 10/11). O Artlist também faz fundo, cenário e imagem do tema. Texto, data e botão continuam no HTML, nunca na imagem gerada. Antes de gerar, mostrar o custo (cerca de 260 créditos por 2 variações em 2K).
 6. Pessoas só com foto de boa qualidade e do mesmo ensaio; recortes de ensaios diferentes ficaram ruins em 04/11.
 
 ## Gerar

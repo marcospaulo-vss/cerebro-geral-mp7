@@ -14,7 +14,7 @@ Pasta oficial no Drive: [BANCO DE FOTOS](https://drive.google.com/drive/folders/
 
 ## Regra (Marcos Paulo, 10/11/2026)
 
-Em todo evento em que aparece a Dra. Elaine ou o Prof. Marcio (ATM, PB, lives, lançamentos), a equipe usa as fotos deste banco para as artes e para o resto das peças (API, grupo, e-mail, app, páginas). Antes de montar uma peça com um deles, procure a foto aqui. Use outra fonte só se não houver foto boa no banco.
+Em todo evento em que aparece a Dra. Elaine ou o Prof. Marcio (ATM, PB, lives, lançamentos), a equipe usa as fotos deste banco para as artes e para o resto das peças (API, grupo, e-mail, app, páginas). Antes de montar uma peça com um deles, procure a foto aqui. A outra fonte liberada é o **Artlist** (Marcos Paulo, 10/11): foto nova com os personagens salvos "Dra. Elaine" e "Prof. Marcio" e o kit de identidade do projeto. O Artlist também faz fundo, cenário e imagem do tema; texto e botão continuam no HTML.
 
 - Numa mesma arte, use só fotos do mesmo ensaio. Não junte recortes de ensaios diferentes (ver a skill `arte-patrimonio-brasil`).
 - Baixe só a foto que vai usar, para `projetos/grupo-participa/elaine/referencias/fotos/` (ou a pasta do professor). Não copie o banco inteiro para o git.

@@ -5,7 +5,7 @@ atualizado: 2026-11-10
 
 # App · CPL 3 (Encontro 3, 11/11) · em revisão
 
-Mesmo padrão do CPL 2: só texto, 3 avisos no dia. Tema: a ferramenta que protege o seu patrimônio de vez (último encontro). A oferta não entra no aviso do app; o motivo do dia pode mudar quando o time definir (como a calculadora no CPL 2).
+Mesmo padrão do CPL 2: só texto, 3 avisos no dia, até 300 caracteres no texto. Tema: a ferramenta que protege o seu patrimônio de vez (último encontro). A oferta não entra no aviso do app; o motivo do dia pode mudar quando o time definir (como a calculadora no CPL 2).
 
 ## CPL3-APP-01 · 12h · É hoje
 

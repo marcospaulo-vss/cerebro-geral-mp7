@@ -12,6 +12,10 @@ Regra do Marcos Paulo (29/10/2026): toda arte, doc ou arquivo que não for usado
 | Drive | [APAGAR · arquivos e artes não usados (PB)](https://drive.google.com/drive/folders/1GVC5BpnLuuaiKeUreE5f0LNns3-k-UNd), dentro da pasta da régua |
 | Mac | `~/Downloads/APAGAR-pb/` (fora do git; tem export de lead) |
 
+## 10/11/2026 (limite de 300 caracteres no app)
+
+**Drive (movido para APAGAR):** docs anteriores `CPL2-APP-01 · 12h40 · É hoje · app` e `CPL2-APP-02 · 18h30 · Falta 1 hora · app` (texto acima de 300) e um rascunho do novo CPL2-APP-01 com o emoji quebrado. A planilha aponta só para os docs novos.
+
 ## 29/10/2026
 
 **Drive (movido para APAGAR):**
