@@ -1217,7 +1217,8 @@
   "2u65252x2dk",
   "zLorNYDQvws",
   "Kal9f_iE8ic",
-  "pHFrURuExSk"
+  "pHFrURuExSk",
+  "txsr2LZJY3k"
  ],
  "historico": [
   {
@@ -14583,6 +14584,17 @@
    "palavras": 6167,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/046-the-exceeding-riches-of-his-grace-ephesians-2-7.md",
+   "commit": "d0f68339"
+  },
+  {
+   "id": "txsr2LZJY3k",
+   "tag": "#LJEE047",
+   "titulo": "Through Christ Jesus - Ephesians 2:7",
+   "fim": "2026-11-10 13:24:16",
+   "segundos": 8.5,
+   "palavras": 6299,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/047-through-christ-jesus-ephesians-2-7.md",
    "commit": ""
   }
  ],
@@ -14911,13 +14923,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pHFrURuExSk",
-  "tag": "#LJEE046",
-  "titulo": "The Exceeding Riches of His Grace - Ephesians 2:7",
+  "msg_id": "txsr2LZJY3k",
+  "tag": "#LJEE047",
+  "titulo": "Through Christ Jesus - Ephesians 2:7",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.9,
-  "inicio": "2026-11-10 13:23:46",
+  "size_mb": 85.4,
+  "inicio": "2026-11-10 13:24:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
