@@ -1371,7 +1371,8 @@
   "whoKX_C1Bhc",
   "o6Ma_7w7NHM",
   "KKRQvFe9OfM",
-  "g_0U4k97NVU"
+  "g_0U4k97NVU",
+  "YWCoZKmuk-8"
  ],
  "historico": [
   {
@@ -16431,6 +16432,17 @@
    "palavras": 8168,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/201-morale-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "97ea566d"
+  },
+  {
+   "id": "YWCoZKmuk-8",
+   "tag": "#LJEE202",
+   "titulo": "Food and Drink - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:17:53",
+   "segundos": 8.7,
+   "palavras": 8113,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/202-food-and-drink-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16760,13 +16772,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "g_0U4k97NVU",
-  "tag": "#LJEE201",
-  "titulo": "Morale - A Sermon on Ephesians 6:10-13",
+  "msg_id": "YWCoZKmuk-8",
+  "tag": "#LJEE202",
+  "titulo": "Food and Drink - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.4,
-  "inicio": "2026-11-10 14:17:22",
+  "size_mb": 88.7,
+  "inicio": "2026-11-10 14:17:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
