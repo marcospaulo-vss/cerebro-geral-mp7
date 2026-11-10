@@ -10,7 +10,7 @@ atualizado: 2026-11-10
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [A Genealogia de Cristo (Mt 1.1-17) - Matthew Henry (1662 - 1714)](001-a-genealogia-de-cristo-mt-1-1-17-matthew-henry-1662-1714.md) | 21:21 | 2.894 | Whisper local (large-v3-turbo) |
-| 2 | O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714) | 31:15 | na fila | |
+| 2 | [O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714)](002-o-nascimento-de-cristo-mt-1-18-25-matthew-henry-1662-1714.md) | 31:15 | 4.233 | Whisper local (large-v3-turbo) |
 | 3 | Os Magos do Oriente (Mt 2.1-8) - Matthew Henry (1662 - 1714) | 24:13 | na fila | |
 | 4 | Os Magos Adoram a Cristo (Mt 2.9-12) - Matthew Henry (1662 - 1714) | 14:13 | na fila | |
 | 5 | A Fuga para o Egito (Mt 2.13-15) - Matthew Henry (1662 - 1714) | 14:19 | na fila | |

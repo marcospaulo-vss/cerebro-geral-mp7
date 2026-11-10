@@ -1492,7 +1492,8 @@
   "F_gqsg_5Nzg",
   "GkqYUaJzBbI",
   "hjkLNGc4WAQ",
-  "B8Yj-hdl1dE"
+  "B8Yj-hdl1dE",
+  "1uD0axkLRTM"
  ],
  "historico": [
   {
@@ -17883,11 +17884,21 @@
    "palavras": 2894,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/001-a-genealogia-de-cristo-mt-1-1-17-matthew-henry-1662-1714.md",
+   "commit": "9b50636b"
+  },
+  {
+   "id": "1uD0axkLRTM",
+   "tag": "#MHMT002",
+   "titulo": "O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:39:06",
+   "segundos": 647.9,
+   "palavras": 4233,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/002-o-nascimento-de-cristo-mt-1-18-25-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "1uD0axkLRTM": true,
   "DHHXhYX19dg": true,
   "_jjzxZJ3tPY": true,
   "9DHNBRdm6mY": true,
@@ -18178,13 +18189,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "B8Yj-hdl1dE",
-  "tag": "#MHMT001",
-  "titulo": "A Genealogia de Cristo (Mt 1.1-17) - Matthew Henry (1662 - 1714)",
+  "msg_id": "1uD0axkLRTM",
+  "tag": "#MHMT002",
+  "titulo": "O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 39.1,
-  "inicio": "2026-11-10 16:21:21",
+  "size_mb": 57.2,
+  "inicio": "2026-11-10 16:28:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18192,6 +18203,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 21794,
- "whisper_proc_s": 4759
+ "whisper_audio_s": 23669,
+ "whisper_proc_s": 5397
 }
