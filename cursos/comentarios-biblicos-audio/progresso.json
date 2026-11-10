@@ -1039,7 +1039,8 @@
   "NUoQ-3RMmeI",
   "yP7UdHjbW14",
   "3XHjJJmYynw",
-  "RjtMgf3sCDM"
+  "RjtMgf3sCDM",
+  "a5yRZGA2GUQ"
  ],
  "historico": [
   {
@@ -12447,6 +12448,17 @@
    "palavras": 8177,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/229-righteousness-by-faith-a-sermon-on-romans-10-5-8.md",
+   "commit": "b912909d"
+  },
+  {
+   "id": "a5yRZGA2GUQ",
+   "tag": "#LJRE230",
+   "titulo": "Jesus is Lord (1) - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:11:15",
+   "segundos": 9.1,
+   "palavras": 7957,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/230-jesus-is-lord-1-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12770,13 +12782,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "RjtMgf3sCDM",
-  "tag": "#LJRE229",
-  "titulo": "Righteousness by Faith - A Sermon on Romans 10:5-8",
+  "msg_id": "a5yRZGA2GUQ",
+  "tag": "#LJRE230",
+  "titulo": "Jesus is Lord (1) - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.6,
-  "inicio": "2026-11-10 12:10:45",
+  "size_mb": 94.4,
+  "inicio": "2026-11-10 12:11:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
