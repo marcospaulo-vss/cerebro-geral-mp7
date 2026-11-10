@@ -51,7 +51,7 @@ atualizado: 2026-11-10
 | 40 | The Wrath of God (2) - Ephesians 2:1-3 | 43:35 | na fila | |
 | 41 | ['But God ...' (2) - Ephesians 2:4](041-but-god-2-ephesians-2-4.md) | 43:37 | 6.083 | Legenda automática do YouTube (en-orig) |
 | 42 | ['But God': The Christian Message to the World - Ephesians 2:4](042-but-god-the-christian-message-to-the-world-ephesians-2-4.md) | 49:25 | 6.931 | Legenda automática do YouTube (en-orig) |
-| 43 | In Christ Jesus - Ephesians 2:4-7 | 46:41 | na fila | |
+| 43 | [In Christ Jesus - Ephesians 2:4-7](043-in-christ-jesus-ephesians-2-4-7.md) | 46:41 | 6.626 | Legenda automática do YouTube (en-orig) |
 | 44 | Risen in Christ - Ephesians 2:4-7 | 46:27 | na fila | |
 | 45 | In the Heavenly Places - Ephesians 2:4-7 | 47:53 | na fila | |
 | 46 | The Exceeding Riches of His Grace - Ephesians 2:7 | 44:43 | na fila | |
