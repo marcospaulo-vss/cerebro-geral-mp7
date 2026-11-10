@@ -1086,7 +1086,8 @@
   "-cBGiikfnMo",
   "maYWFxwayB0",
   "J78Z9cdQJNU",
-  "qs49T_uAraM"
+  "qs49T_uAraM",
+  "w9htDntpesk"
  ],
  "historico": [
   {
@@ -13011,6 +13012,17 @@
    "palavras": 8376,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/276-vital-principles-a-sermon-on-romans-11-18-22.md",
+   "commit": "0a726a68"
+  },
+  {
+   "id": "w9htDntpesk",
+   "tag": "#LJRE277",
+   "titulo": "Regrafting of the Jews - A Sermon on Romans 11:23-24",
+   "fim": "2026-11-10 12:32:51",
+   "segundos": 9.0,
+   "palavras": 6808,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/277-regrafting-of-the-jews-a-sermon-on-romans-11-23-24.md",
    "commit": ""
   }
  ],
@@ -13334,13 +13346,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "qs49T_uAraM",
-  "tag": "#LJRE276",
-  "titulo": "Vital Principles - A Sermon on Romans 11:18-22",
+  "msg_id": "w9htDntpesk",
+  "tag": "#LJRE277",
+  "titulo": "Regrafting of the Jews - A Sermon on Romans 11:23-24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.5,
-  "inicio": "2026-11-10 12:32:21",
+  "size_mb": 84.4,
+  "inicio": "2026-11-10 12:32:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
