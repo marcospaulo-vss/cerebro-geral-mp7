@@ -1167,7 +1167,8 @@
   "_Dc84-4pMO4",
   "CHNStjJCK90",
   "hUPwVObroUs",
-  "PDnFktTRhZE"
+  "PDnFktTRhZE",
+  "zKIqV-O3-gg"
  ],
  "historico": [
   {
@@ -13983,6 +13984,17 @@
    "palavras": 6781,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/360-a-sense-of-balance-2-a-sermon-on-romans-14-17.md",
+   "commit": "f168078f"
+  },
+  {
+   "id": "zKIqV-O3-gg",
+   "tag": "#LJRE361",
+   "titulo": "The Kingdom of God - A Sermon on Romans 14:17",
+   "fim": "2026-11-10 13:06:30",
+   "segundos": 8.7,
+   "palavras": 7393,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/361-the-kingdom-of-god-a-sermon-on-romans-14-17.md",
    "commit": ""
   }
  ],
@@ -14309,13 +14321,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "PDnFktTRhZE",
-  "tag": "#LJRE360",
-  "titulo": "A Sense of Balance (2) - A Sermon on Romans 14:17",
+  "msg_id": "zKIqV-O3-gg",
+  "tag": "#LJRE361",
+  "titulo": "The Kingdom of God - A Sermon on Romans 14:17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.5,
-  "inicio": "2026-11-10 13:05:57",
+  "size_mb": 92.8,
+  "inicio": "2026-11-10 13:06:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
