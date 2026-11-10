@@ -1028,7 +1028,8 @@
   "RB7tflgC_1s",
   "msbxoYq57b0",
   "jx3txPyL0JY",
-  "31Iwh2uP1bk"
+  "31Iwh2uP1bk",
+  "XqsMOr7WiE8"
  ],
  "historico": [
   {
@@ -12315,6 +12316,17 @@
    "palavras": 7047,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/218-rejection-of-the-jews-a-sermon-on-romans-9-25-29.md",
+   "commit": "6756ff62"
+  },
+  {
+   "id": "XqsMOr7WiE8",
+   "tag": "#LJRE219",
+   "titulo": "Faith, not Works - A Sermon on Romans 9:30-33",
+   "fim": "2026-11-10 12:06:25",
+   "segundos": 17.4,
+   "palavras": 7211,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/219-faith-not-works-a-sermon-on-romans-9-30-33.md",
    "commit": ""
   }
  ],
@@ -12638,13 +12650,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "31Iwh2uP1bk",
-  "tag": "#LJRE218",
-  "titulo": "Rejection of the Jews - A Sermon on Romans 9:25-29",
+  "msg_id": "XqsMOr7WiE8",
+  "tag": "#LJRE219",
+  "titulo": "Faith, not Works - A Sermon on Romans 9:30-33",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.8,
-  "inicio": "2026-11-10 12:05:46",
+  "size_mb": 90.1,
+  "inicio": "2026-11-10 12:06:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
