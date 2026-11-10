@@ -72,7 +72,7 @@ atualizado: 2026-11-10
 | 61 | [Christian Unity - Ephesians 2:19](061-christian-unity-ephesians-2-19.md) | 46:29 | 6.367 | Legenda automática do YouTube (en-orig) |
 | 62 | [Heavenly Citizenship - Ephesians 2:19](062-heavenly-citizenship-ephesians-2-19.md) | 47:31 | 6.764 | Legenda automática do YouTube (en-orig) |
 | 63 | [No Longer Strangers - Ephesians 2:19](063-no-longer-strangers-ephesians-2-19.md) | 45:23 | 6.764 | Legenda automática do YouTube (en-orig) |
-| 64 | Privileges and Responsibilities - Ephesians 2:19 | 45:03 | na fila | |
+| 64 | [Privileges and Responsibilities - Ephesians 2:19](064-privileges-and-responsibilities-ephesians-2-19.md) | 45:03 | 6.509 | Legenda automática do YouTube (en-orig) |
 | 65 | Of the Household of God - Ephesians 2:19 | 47:31 | na fila | |
 | 66 | A Habitation of God - Ephesians 2:20-22 | 47:45 | na fila | |
 | 67 | The Only Foundation - Ephesians 2:20-22 | 45:11 | na fila | |

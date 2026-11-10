@@ -1234,7 +1234,8 @@
   "lv4X_Y4BJ7Q",
   "FDSCiV-fT1A",
   "99_B3Zv1vik",
-  "4x19Yx_w8gg"
+  "4x19Yx_w8gg",
+  "6RNETZBhOYI"
  ],
  "historico": [
   {
@@ -14787,6 +14788,17 @@
    "palavras": 6764,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/063-no-longer-strangers-ephesians-2-19.md",
+   "commit": "37ba20c9"
+  },
+  {
+   "id": "6RNETZBhOYI",
+   "tag": "#LJEE064",
+   "titulo": "Privileges and Responsibilities - Ephesians 2:19",
+   "fim": "2026-11-10 13:30:09",
+   "segundos": 8.0,
+   "palavras": 6509,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/064-privileges-and-responsibilities-ephesians-2-19.md",
    "commit": ""
   }
  ],
@@ -15115,13 +15127,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4x19Yx_w8gg",
-  "tag": "#LJEE063",
-  "titulo": "No Longer Strangers - Ephesians 2:19",
+  "msg_id": "6RNETZBhOYI",
+  "tag": "#LJEE064",
+  "titulo": "Privileges and Responsibilities - Ephesians 2:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.1,
-  "inicio": "2026-11-10 13:29:40",
+  "size_mb": 82.5,
+  "inicio": "2026-11-10 13:30:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
