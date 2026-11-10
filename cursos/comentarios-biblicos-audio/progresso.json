@@ -1302,7 +1302,8 @@
   "AirdCxH9XHA",
   "tM4cPlx9f3w",
   "Nf0DETtX9no",
-  "hlt4CJyoIg0"
+  "hlt4CJyoIg0",
+  "VB8yISPkaoI"
  ],
  "historico": [
   {
@@ -15603,6 +15604,17 @@
    "palavras": 6639,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/132-imitators-of-god-a-sermon-on-ephesians-5-1-2.md",
+   "commit": "ebdface0"
+  },
+  {
+   "id": "VB8yISPkaoI",
+   "tag": "#LJEE133",
+   "titulo": "The Atoning Work of Christ - A Sermon on Ephesians 5:2",
+   "fim": "2026-11-10 13:54:10",
+   "segundos": 8.5,
+   "palavras": 6930,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/133-the-atoning-work-of-christ-a-sermon-on-ephesians-5-2.md",
    "commit": ""
   }
  ],
@@ -15932,13 +15944,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hlt4CJyoIg0",
-  "tag": "#LJEE132",
-  "titulo": "Imitators of God - A Sermon on Ephesians 5:1-2",
+  "msg_id": "VB8yISPkaoI",
+  "tag": "#LJEE133",
+  "titulo": "The Atoning Work of Christ - A Sermon on Ephesians 5:2",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.0,
-  "inicio": "2026-11-10 13:53:40",
+  "size_mb": 89.8,
+  "inicio": "2026-11-10 13:54:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
