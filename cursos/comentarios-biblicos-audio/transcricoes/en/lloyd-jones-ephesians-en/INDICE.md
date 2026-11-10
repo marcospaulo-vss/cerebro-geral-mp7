@@ -183,7 +183,7 @@ atualizado: 2026-11-10
 | 172 | [Spiritism and the Christian - A Sermon on Ephesians 6:10-13](172-spiritism-and-the-christian-a-sermon-on-ephesians-6-10-13.md) | 48:09 | 7.437 | Legenda automática do YouTube (en-orig) |
 | 173 | [Demon Possession - A Sermon on Ephesians 6:10-13](173-demon-possession-a-sermon-on-ephesians-6-10-13.md) | 45:23 | 7.044 | Legenda automática do YouTube (en-orig) |
 | 174 | [Common and Special Grace - A Sermon on Ephesians 6:10-13](174-common-and-special-grace-a-sermon-on-ephesians-6-10-13.md) | 48:15 | 7.485 | Legenda automática do YouTube (en-orig) |
-| 175 | The Strong Man Disarmed - A Sermon on Ephesians 6:10-13 | 42:51 | na fila | |
+| 175 | [The Strong Man Disarmed - A Sermon on Ephesians 6:10-13](175-the-strong-man-disarmed-a-sermon-on-ephesians-6-10-13.md) | 42:51 | 6.229 | Legenda automática do YouTube (en-orig) |
 | 176 | The Christian and the Devil - A Sermon on Ephesians 6:10-13 | 45:35 | na fila | |
 | 177 | Schism in the Church (1) - A Sermon on Ephesians 6:10-13 | 48:09 | na fila | |
 | 178 | Schism in the Church (2) - A Sermon on Ephesians 6:10-13 | 47:59 | na fila | |
