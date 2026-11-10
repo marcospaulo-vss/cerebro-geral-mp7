@@ -1274,7 +1274,8 @@
   "0yjUyjg-GrM",
   "qEI2mqUgNo8",
   "3Ea3xbrCXKI",
-  "IH6GzPH7hyE"
+  "IH6GzPH7hyE",
+  "OgIi2ip7gRQ"
  ],
  "historico": [
   {
@@ -15267,6 +15268,17 @@
    "palavras": 6441,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/103-divisions-in-the-church-a-sermon-on-ephesians-4-4.md",
+   "commit": "6d850d12"
+  },
+  {
+   "id": "OgIi2ip7gRQ",
+   "tag": "#LJEE104",
+   "titulo": "One Lord - A Sermon on Ephesians 4:5",
+   "fim": "2026-11-10 13:44:05",
+   "segundos": 8.7,
+   "palavras": 6244,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/104-one-lord-a-sermon-on-ephesians-4-5.md",
    "commit": ""
   }
  ],
@@ -15595,13 +15607,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "IH6GzPH7hyE",
-  "tag": "#LJEE103",
-  "titulo": "Divisions in the Church - A Sermon on Ephesians 4:4",
+  "msg_id": "OgIi2ip7gRQ",
+  "tag": "#LJEE104",
+  "titulo": "One Lord - A Sermon on Ephesians 4:5",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.3,
-  "inicio": "2026-11-10 13:43:35",
+  "size_mb": 82.5,
+  "inicio": "2026-11-10 13:43:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
