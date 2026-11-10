@@ -136,7 +136,7 @@ atualizado: 2026-11-10
 | 125 | [Be Up and Doing! - A Sermon on Ephesians 4:24](125-be-up-and-doing-a-sermon-on-ephesians-4-24.md) | 43:51 | 6.290 | Legenda automática do YouTube (en-orig) |
 | 126 | [Putting on the New Man - A Sermon on Ephesians 4:25](126-putting-on-the-new-man-a-sermon-on-ephesians-4-25.md) | 48:55 | 6.854 | Legenda automática do YouTube (en-orig) |
 | 127 | [Putting Away Lying - A Sermon on Ephesians 4:25](127-putting-away-lying-a-sermon-on-ephesians-4-25.md) | 45:57 | 6.369 | Legenda automática do YouTube (en-orig) |
-| 128 | Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27 | 46:25 | na fila | |
+| 128 | [Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27](128-sinful-and-righteous-anger-a-sermon-on-ephesians-4-20-27.md) | 46:25 | 6.952 | Legenda automática do YouTube (en-orig) |
 | 129 | Not Stealing, but Labouring - A Sermon on Ephesians 4:28 | 48:11 | na fila | |
 | 130 | Communicating with Others - A Sermon on Ephesians 4:29 | 47:29 | na fila | |
 | 131 | Grieve Not the Holy Spirit - A Sermon on Ephesians 4:30 | 47:47 | na fila | |

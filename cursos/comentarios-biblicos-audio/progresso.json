@@ -1297,7 +1297,8 @@
   "J3SD-FMflnE",
   "u_qIw2OMfZ8",
   "hqnUEXjwKTc",
-  "07sU1BmNzkY"
+  "07sU1BmNzkY",
+  "goLwR87HADo"
  ],
  "historico": [
   {
@@ -15543,6 +15544,17 @@
    "palavras": 6369,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/127-putting-away-lying-a-sermon-on-ephesians-4-25.md",
+   "commit": "4c9f9065"
+  },
+  {
+   "id": "goLwR87HADo",
+   "tag": "#LJEE128",
+   "titulo": "Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27",
+   "fim": "2026-11-10 13:52:17",
+   "segundos": 8.3,
+   "palavras": 6952,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/128-sinful-and-righteous-anger-a-sermon-on-ephesians-4-20-27.md",
    "commit": ""
   }
  ],
@@ -15872,13 +15884,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "07sU1BmNzkY",
-  "tag": "#LJEE127",
-  "titulo": "Putting Away Lying - A Sermon on Ephesians 4:25",
+  "msg_id": "goLwR87HADo",
+  "tag": "#LJEE128",
+  "titulo": "Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.1,
-  "inicio": "2026-11-10 13:51:47",
+  "size_mb": 85.0,
+  "inicio": "2026-11-10 13:52:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
