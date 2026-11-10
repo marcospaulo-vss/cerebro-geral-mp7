@@ -937,7 +937,8 @@
   "4UIjMF7C18Q",
   "_Xh5CgSyAd0",
   "A5YzqXaLU3E",
-  "rwbBKYBrCfg"
+  "rwbBKYBrCfg",
+  "LmcHBSFuCHQ"
  ],
  "historico": [
   {
@@ -11223,6 +11224,17 @@
    "palavras": 7896,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/127-carnal-or-christian-a-sermon-on-romans-8-5-8.md",
+   "commit": "97d57961"
+  },
+  {
+   "id": "LmcHBSFuCHQ",
+   "tag": "#LJRE128",
+   "titulo": "Controlled by the Spirit - A Sermon on Romans 8:5-8",
+   "fim": "2026-11-10 11:34:21",
+   "segundos": 10.0,
+   "palavras": 7751,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/128-controlled-by-the-spirit-a-sermon-on-romans-8-5-8.md",
    "commit": ""
   }
  ],
@@ -11546,13 +11558,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rwbBKYBrCfg",
-  "tag": "#LJRE127",
-  "titulo": "Carnal or Christian? - A Sermon on Romans 8:5-8",
+  "msg_id": "LmcHBSFuCHQ",
+  "tag": "#LJRE128",
+  "titulo": "Controlled by the Spirit - A Sermon on Romans 8:5-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.5,
-  "inicio": "2026-11-10 11:33:49",
+  "size_mb": 93.7,
+  "inicio": "2026-11-10 11:34:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
