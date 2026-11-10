@@ -815,7 +815,8 @@
   "6RoQrELani8",
   "YZLPRvKN-b8",
   "S5npgUjr57M",
-  "o_7FUnJtFmA"
+  "o_7FUnJtFmA",
+  "c9zQdG_MzFE"
  ],
  "historico": [
   {
@@ -9759,6 +9760,17 @@
    "palavras": 6548,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/004-paul-an-apostle-of-jesus-christ-a-sermon-on-romans-1-1.md",
+   "commit": "9f549b03"
+  },
+  {
+   "id": "c9zQdG_MzFE",
+   "tag": "#LJRE005",
+   "titulo": "The Gospel of God - A Sermon on Romans 1:1",
+   "fim": "2026-11-10 10:36:29",
+   "segundos": 9.4,
+   "palavras": 6671,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/005-the-gospel-of-god-a-sermon-on-romans-1-1.md",
    "commit": ""
   }
  ],
@@ -10081,13 +10093,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "o_7FUnJtFmA",
-  "tag": "#LJRE004",
-  "titulo": "Paul: An Apostle of Jesus Christ - A Sermon on Romans 1:1",
+  "msg_id": "c9zQdG_MzFE",
+  "tag": "#LJRE005",
+  "titulo": "The Gospel of God - A Sermon on Romans 1:1",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.3,
-  "inicio": "2026-11-10 10:36:00",
+  "size_mb": 87.3,
+  "inicio": "2026-11-10 10:36:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
