@@ -80,7 +80,7 @@ atualizado: 2026-11-10
 | 69 | [Os Descendentes de Noé (Gn 10.21-32) - Matthew Henry (1662 - 1714)](069-os-descendentes-de-noe-gn-10-21-32-matthew-henry-1662-1714.md) | 08:02 | 909 | Legenda automática do YouTube (pt-orig) |
 | 70 | [A Confusão das Línguas (Gn 11.1-4) - Matthew Henry (1662 - 1714)](070-a-confusao-das-linguas-gn-11-1-4-matthew-henry-1662-1714.md) | 13:09 | 1.357 | Legenda automática do YouTube (pt-orig) |
 | 71 | [A Confusão das Línguas (Gn 11.5-9) - Matthew Henry (1662 - 1714)](071-a-confusao-das-linguas-gn-11-5-9-matthew-henry-1662-1714.md) | 20:46 | 2.106 | Legenda automática do YouTube (pt-orig) |
-| 72 | Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714) | 06:48 | na fila | |
+| 72 | [Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714)](072-os-descendentes-de-sem-ate-adao-gn-11-10-26-matthew-henry-1662-1714.md) | 06:48 | 686 | Whisper local (large-v3-turbo) |
 | 73 | [As Gerações de Tera (Gn 11.27-32) - Matthew Henry (1662 - 1714)](073-as-geracoes-de-tera-gn-11-27-32-matthew-henry-1662-1714.md) | 07:19 | 724 | Legenda automática do YouTube (pt-orig) |
 | 74 | [O Chamado de Abrão (Gn 12.1-3) - Matthew Henry (1662 - 1714)](074-o-chamado-de-abrao-gn-12-1-3-matthew-henry-1662-1714.md) | 17:53 | 2.002 | Legenda automática do YouTube (pt-orig) |
 | 75 | [A Chegada de Abrão a Canaã (Gn 12.4.5) - Matthew Henry (1662 - 1714)](075-a-chegada-de-abrao-a-canaa-gn-12-4-5-matthew-henry-1662-1714.md) | 08:16 | 800 | Legenda automática do YouTube (pt-orig) |

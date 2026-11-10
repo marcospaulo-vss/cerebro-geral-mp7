@@ -1475,7 +1475,8 @@
   "553-w09znZU",
   "w0Ps-i2tc_c",
   "IC3Vt8oCSks",
-  "MtGQpZcvni4"
+  "MtGQpZcvni4",
+  "PsimyLhDRx8"
  ],
  "historico": [
   {
@@ -17679,11 +17680,21 @@
    "palavras": 2213,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/060-a-bencao-de-noe-e-seus-filhos-gn-9-1-7-matthew-henry-1662-1714.md",
+   "commit": "6d490bdf"
+  },
+  {
+   "id": "PsimyLhDRx8",
+   "tag": "#MHGN072",
+   "titulo": "Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-10 15:46:43",
+   "segundos": 70.2,
+   "palavras": 686,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/072-os-descendentes-de-sem-ate-adao-gn-11-10-26-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "PsimyLhDRx8": true,
   "tapdTNFKuKs": true,
   "FG60uEe54B8": true,
   "5sUZmHV-msQ": true,
@@ -17991,13 +18002,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "MtGQpZcvni4",
-  "tag": "#MHGN060",
-  "titulo": "A Bênção de Noé e seus Filhos (Gn 9.1-7) - Matthew Henry (1662 - 1714)",
+  "msg_id": "PsimyLhDRx8",
+  "tag": "#MHGN072",
+  "titulo": "Os Descendentes de Sem até Adão (Gn 11.10-26) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 34.7,
-  "inicio": "2026-11-10 15:41:51",
+  "size_mb": 12.4,
+  "inicio": "2026-11-10 15:45:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18005,6 +18016,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 11883,
- "whisper_proc_s": 2480
+ "whisper_audio_s": 12291,
+ "whisper_proc_s": 2546
 }
