@@ -1483,7 +1483,8 @@
   "vmI5cvk9OUo",
   "xyQcOjKmk_E",
   "A6A4ypwd7pk",
-  "ASzc_aA3ESI"
+  "ASzc_aA3ESI",
+  "bWF3Kt7tPxM"
  ],
  "historico": [
   {
@@ -17775,11 +17776,21 @@
    "palavras": 1265,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/107-o-assalto-a-casa-de-lo-gn-19-4-11-matthew-henry-1662-1714.md",
+   "commit": "bdddbf78"
+  },
+  {
+   "id": "bWF3Kt7tPxM",
+   "tag": "#MHGN108",
+   "titulo": "Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:02:52",
+   "segundos": 67.1,
+   "palavras": 587,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/108-lo-e-tirado-de-sodoma-gn-19-12-14-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "bWF3Kt7tPxM": true,
   "TF10m-UveW8": true,
   "b1SwVjc5TRM": true,
   "KFMkAEb7asY": true,
@@ -18079,13 +18090,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ASzc_aA3ESI",
-  "tag": "#MHGN107",
-  "titulo": "O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714)",
+  "msg_id": "bWF3Kt7tPxM",
+  "tag": "#MHGN108",
+  "titulo": "Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 22.5,
-  "inicio": "2026-11-10 15:59:08",
+  "size_mb": 12.7,
+  "inicio": "2026-11-10 16:01:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18093,6 +18104,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 16384,
- "whisper_proc_s": 3318
+ "whisper_audio_s": 16801,
+ "whisper_proc_s": 3381
 }
