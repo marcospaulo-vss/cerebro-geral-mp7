@@ -1399,7 +1399,8 @@
   "kofjLHsJM8A",
   "AAzjrS5ZbnE",
   "b7bpsHHfGbs",
-  "cx7Ix7x5VAs"
+  "cx7Ix7x5VAs",
+  "ewmfKCxtc-E"
  ],
  "historico": [
   {
@@ -16767,6 +16768,17 @@
    "palavras": 7723,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/229-the-sword-of-the-spirit-a-sermon-on-ephesians-6-17.md",
+   "commit": "964b1cc6"
+  },
+  {
+   "id": "ewmfKCxtc-E",
+   "tag": "#LJEE230",
+   "titulo": "Praying in the Spirit - A Sermon on Ephesians 6:18",
+   "fim": "2026-11-10 14:32:24",
+   "segundos": 8.0,
+   "palavras": 7923,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/230-praying-in-the-spirit-a-sermon-on-ephesians-6-18.md",
    "commit": ""
   }
  ],
@@ -17096,13 +17108,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "cx7Ix7x5VAs",
-  "tag": "#LJEE229",
-  "titulo": "The Sword of The Spirit - A Sermon on Ephesians 6:17",
+  "msg_id": "ewmfKCxtc-E",
+  "tag": "#LJEE230",
+  "titulo": "Praying in the Spirit - A Sermon on Ephesians 6:18",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.2,
-  "inicio": "2026-11-10 14:31:54",
+  "size_mb": 94.9,
+  "inicio": "2026-11-10 14:32:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
