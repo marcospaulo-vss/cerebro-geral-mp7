@@ -1060,7 +1060,8 @@
   "w5-atFNBSM0",
   "EmeWYntvXcY",
   "y1iO27irNaI",
-  "EyUZBSY5mok"
+  "EyUZBSY5mok",
+  "gYlSEHf5o88"
  ],
  "historico": [
   {
@@ -12699,6 +12700,17 @@
    "palavras": 7270,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/250-the-preacher-s-message-2-a-sermon-on-romans-10-14-17.md",
+   "commit": "a123d377"
+  },
+  {
+   "id": "gYlSEHf5o88",
+   "tag": "#LJRE251",
+   "titulo": "Hearing of Faith - A Sermon on Romans 10:16-17",
+   "fim": "2026-11-10 12:23:51",
+   "segundos": 10.1,
+   "palavras": 7424,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/251-hearing-of-faith-a-sermon-on-romans-10-16-17.md",
    "commit": ""
   }
  ],
@@ -13022,13 +13034,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "EyUZBSY5mok",
-  "tag": "#LJRE250",
-  "titulo": "The Preacher's Message (2) - A Sermon on Romans 10:14-17",
+  "msg_id": "gYlSEHf5o88",
+  "tag": "#LJRE251",
+  "titulo": "Hearing of Faith - A Sermon on Romans 10:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.3,
-  "inicio": "2026-11-10 12:23:21",
+  "size_mb": 93.0,
+  "inicio": "2026-11-10 12:23:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

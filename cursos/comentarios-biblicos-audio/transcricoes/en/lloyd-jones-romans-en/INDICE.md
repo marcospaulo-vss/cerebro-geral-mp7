@@ -259,7 +259,7 @@ atualizado: 2026-11-10
 | 248 | [Called to Preach (2) - A Sermon on Romans 10:14-17](248-called-to-preach-2-a-sermon-on-romans-10-14-17.md) | 45:51 | 7.201 | Legenda automática do YouTube (en-orig) |
 | 249 | [The Preacher's Message (1) - A Sermon on Romans 10:14-17](249-the-preacher-s-message-1-a-sermon-on-romans-10-14-17.md) | 45:07 | 7.254 | Legenda automática do YouTube (en-orig) |
 | 250 | [The Preacher's Message (2) - A Sermon on Romans 10:14-17](250-the-preacher-s-message-2-a-sermon-on-romans-10-14-17.md) | 48:47 | 7.270 | Legenda automática do YouTube (en-orig) |
-| 251 | Hearing of Faith - A Sermon on Romans 10:16-17 | 50:47 | na fila | |
+| 251 | [Hearing of Faith - A Sermon on Romans 10:16-17](251-hearing-of-faith-a-sermon-on-romans-10-16-17.md) | 50:47 | 7.424 | Legenda automática do YouTube (en-orig) |
 | 252 | Faith and Obedience - A Sermon on Romans 10:16-17 | 46:27 | na fila | |
 | 253 | Faith and Joy - A Sermon on Romans 10:16-17 | 47:59 | na fila | |
 | 254 | The Case of the Jews - A Sermon on Romans 10:18-21 | 43:47 | na fila | |
