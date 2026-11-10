@@ -163,7 +163,7 @@ atualizado: 2026-11-10
 | 152 | [The True and the False - A Sermon on Romans 8:16](152-the-true-and-the-false-a-sermon-on-romans-8-16.md) | 51:21 | 7.566 | Legenda automática do YouTube (en-orig) |
 | 153 | [The Spirit and Sanctification - A Sermon on Romans 8:16](153-the-spirit-and-sanctification-a-sermon-on-romans-8-16.md) | 52:53 | 7.659 | Legenda automática do YouTube (en-orig) |
 | 154 | [Seeking the Spirit - A Sermon on Romans 8:16](154-seeking-the-spirit-a-sermon-on-romans-8-16.md) | 55:23 | 8.556 | Legenda automática do YouTube (en-orig) |
-| 155 | Heirs According to the Promise - A Sermon on Romans 8:17 | 51:01 | na fila | |
+| 155 | [Heirs According to the Promise - A Sermon on Romans 8:17](155-heirs-according-to-the-promise-a-sermon-on-romans-8-17.md) | 51:01 | 7.435 | Legenda automática do YouTube (en-orig) |
 | 156 | Heirs of God - A Sermon on Romans 8:17 | 46:05 | na fila | |
 | 157 | The Problem of Suffering - A Sermon on Romans 8:17 | 55:01 | na fila | |
 | 158 | Purpose of Salvation - A Sermon on Romans 8:17-18 | 47:33 | na fila | |
