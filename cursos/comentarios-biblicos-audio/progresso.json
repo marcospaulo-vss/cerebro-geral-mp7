@@ -1160,7 +1160,8 @@
   "BGWg73mtzLE",
   "dWOuOzLYTag",
   "vBu2WQmGKZ4",
-  "GvU8QYnsHEU"
+  "GvU8QYnsHEU",
+  "rbbvzvO43NU"
  ],
  "historico": [
   {
@@ -13899,6 +13900,17 @@
    "palavras": 8442,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/352-live-and-die-to-the-lord-a-sermon-on-romans-14-5-9.md",
+   "commit": "07798cc2"
+  },
+  {
+   "id": "rbbvzvO43NU",
+   "tag": "#LJRE353",
+   "titulo": "Lord of the Dead - A Sermon on Romans 14:6-12",
+   "fim": "2026-11-10 13:03:42",
+   "segundos": 9.2,
+   "palavras": 8466,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/353-lord-of-the-dead-a-sermon-on-romans-14-6-12.md",
    "commit": ""
   }
  ],
@@ -14224,13 +14236,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GvU8QYnsHEU",
-  "tag": "#LJRE352",
-  "titulo": "Live and Die to the Lord - A Sermon on Romans 14:5-9",
+  "msg_id": "rbbvzvO43NU",
+  "tag": "#LJRE353",
+  "titulo": "Lord of the Dead - A Sermon on Romans 14:6-12",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.2,
-  "inicio": "2026-11-10 13:03:13",
+  "size_mb": 97.3,
+  "inicio": "2026-11-10 13:03:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
