@@ -1463,7 +1463,8 @@
   "pf2Lj-ESHdU",
   "3Go-1tOja6Y",
   "kP95z_3Sg0I",
-  "A8L1DI9UsRY"
+  "A8L1DI9UsRY",
+  "pSRhKev2JgQ"
  ],
  "historico": [
   {
@@ -17535,11 +17536,21 @@
    "palavras": 1547,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/048-noe-e-convidado-a-entrar-na-arca-gn-7-1-4-matthew-henry-1662-1714.md",
+   "commit": "44fc8e14"
+  },
+  {
+   "id": "pSRhKev2JgQ",
+   "tag": "#MHGN049",
+   "titulo": "O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:22:32",
+   "segundos": 56.3,
+   "palavras": 546,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/049-o-diluvio-gn-7-5-10-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "pSRhKev2JgQ": true,
   "8SdnzofYux0": true,
   "OYBlu-pP5EI": true,
   "NpZJj4wSa6E": true,
@@ -17859,13 +17870,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "A8L1DI9UsRY",
-  "tag": "#MHGN048",
-  "titulo": "Noé é Convidado a Entrar na Arca (Gn 7.1-4) - Matthew Henry (1662 - 1714)",
+  "msg_id": "pSRhKev2JgQ",
+  "tag": "#MHGN049",
+  "titulo": "O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 22.8,
-  "inicio": "2026-11-10 15:17:56",
+  "size_mb": 9.2,
+  "inicio": "2026-11-10 15:21:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17873,6 +17884,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 5338,
- "whisper_proc_s": 1248
+ "whisper_audio_s": 5640,
+ "whisper_proc_s": 1300
 }
