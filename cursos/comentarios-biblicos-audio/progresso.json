@@ -1422,7 +1422,8 @@
   "QvtCKeNDat8",
   "Wp_MC-cAkoM",
   "nBSI6YWJYf8",
-  "iBcvIj3N1XQ"
+  "iBcvIj3N1XQ",
+  "r4fImKx7dyU"
  ],
  "historico": [
   {
@@ -17043,6 +17044,17 @@
    "palavras": 43513,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook.md",
+   "commit": "cf9dd956"
+  },
+  {
+   "id": "r4fImKx7dyU",
+   "tag": "#LVMH001",
+   "titulo": "Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 4/7 | Full Audio Book",
+   "fim": "2026-11-10 14:45:14",
+   "segundos": 11.9,
+   "palavras": 57269,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/001-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur.md",
    "commit": ""
   }
  ],
@@ -17372,13 +17384,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iBcvIj3N1XQ",
-  "tag": "#MHCE003",
-  "titulo": "Matthew Henry’s Concise Commentary on Genesis | Christian Audiobook",
-  "modulo": "Matthew Henry · Concise Commentary",
-  "submodulo": "God's Pillars",
-  "size_mb": 536.3,
-  "inicio": "2026-11-10 14:39:38",
+  "msg_id": "r4fImKx7dyU",
+  "tag": "#LVMH001",
+  "titulo": "Commentary on Acts of the Apostles by Matthew Henry read by Joanne Turner Part 4/7 | Full Audio Book",
+  "modulo": "Matthew Henry · Acts e Matthew (LibriVox)",
+  "submodulo": "LibriVox Audiobooks",
+  "size_mb": 801.7,
+  "inicio": "2026-11-10 14:45:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
