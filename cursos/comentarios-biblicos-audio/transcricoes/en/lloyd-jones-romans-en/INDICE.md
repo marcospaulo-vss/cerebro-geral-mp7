@@ -307,7 +307,7 @@ atualizado: 2026-11-10
 | 296 | [Renewal of the Mind (1) - A Sermon on Romans 12:1-2](296-renewal-of-the-mind-1-a-sermon-on-romans-12-1-2.md) | 50:37 | 7.488 | Legenda automática do YouTube (en-orig) |
 | 297 | [Renewal of the Mind (2) - A Sermon on Romans 12:1-2](297-renewal-of-the-mind-2-a-sermon-on-romans-12-1-2.md) | 50:25 | 7.722 | Legenda automática do YouTube (en-orig) |
 | 298 | [Renewal of the Mind (3) - A Sermon on Romans 12:1-2](298-renewal-of-the-mind-3-a-sermon-on-romans-12-1-2.md) | 55:55 | 7.985 | Legenda automática do YouTube (en-orig) |
-| 299 | All By Grace - A Sermon on Romans 12:3 | 53:05 | na fila | |
+| 299 | [All By Grace - A Sermon on Romans 12:3](299-all-by-grace-a-sermon-on-romans-12-3.md) | 53:05 | 7.905 | Legenda automática do YouTube (en-orig) |
 | 300 | Gifts in the Church - A Sermon on Romans 12:3-5 | 49:41 | na fila | |
 | 301 | The Body of Christ - A Sermon on Romans 12:3-5 | 49:39 | na fila | |
 | 302 | One Body - A Sermon on Romans 12:4-5 | 52:11 | na fila | |

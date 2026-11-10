@@ -1108,7 +1108,8 @@
   "y1-s17M6_ds",
   "T_vtUmc2PNw",
   "ry67_DnG9gI",
-  "fHSJBOlzyTg"
+  "fHSJBOlzyTg",
+  "mJGNbJ4lR00"
  ],
  "historico": [
   {
@@ -13275,6 +13276,17 @@
    "palavras": 7985,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/298-renewal-of-the-mind-3-a-sermon-on-romans-12-1-2.md",
+   "commit": "691e9ba0"
+  },
+  {
+   "id": "mJGNbJ4lR00",
+   "tag": "#LJRE299",
+   "titulo": "All By Grace - A Sermon on Romans 12:3",
+   "fim": "2026-11-10 12:40:24",
+   "segundos": 9.6,
+   "palavras": 7905,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/299-all-by-grace-a-sermon-on-romans-12-3.md",
    "commit": ""
   }
  ],
@@ -13598,13 +13610,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fHSJBOlzyTg",
-  "tag": "#LJRE298",
-  "titulo": "Renewal of the Mind (3) - A Sermon on Romans 12:1-2",
+  "msg_id": "mJGNbJ4lR00",
+  "tag": "#LJRE299",
+  "titulo": "All By Grace - A Sermon on Romans 12:3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 102.4,
-  "inicio": "2026-11-10 12:39:54",
+  "size_mb": 97.2,
+  "inicio": "2026-11-10 12:40:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
