@@ -1402,7 +1402,8 @@
   "cx7Ix7x5VAs",
   "ewmfKCxtc-E",
   "b1ybbht8Lco",
-  "zBwrCqrdZHQ"
+  "zBwrCqrdZHQ",
+  "dV7wbLU9g2I"
  ],
  "historico": [
   {
@@ -16803,6 +16804,17 @@
    "palavras": 7325,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/001-primacy-of-preaching-a-sermon-on-preaching.md",
+   "commit": "943aed4a"
+  },
+  {
+   "id": "dV7wbLU9g2I",
+   "tag": "#LJPE002",
+   "titulo": "No Substitute - A Sermon on the Importance of Preaching",
+   "fim": "2026-11-10 14:33:25",
+   "segundos": 10.3,
+   "palavras": 8256,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/002-no-substitute-a-sermon-on-the-importance-of-preaching.md",
    "commit": ""
   }
  ],
@@ -17132,13 +17144,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zBwrCqrdZHQ",
-  "tag": "#LJPE001",
-  "titulo": "Primacy of Preaching - A Sermon on Preaching",
+  "msg_id": "dV7wbLU9g2I",
+  "tag": "#LJPE002",
+  "titulo": "No Substitute - A Sermon on the Importance of Preaching",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.3,
-  "inicio": "2026-11-10 14:32:55",
+  "size_mb": 103.1,
+  "inicio": "2026-11-10 14:33:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

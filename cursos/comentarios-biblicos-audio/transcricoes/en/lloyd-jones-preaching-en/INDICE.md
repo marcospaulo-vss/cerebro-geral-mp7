@@ -10,7 +10,7 @@ atualizado: 2026-11-10
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [Primacy of Preaching - A Sermon on Preaching](001-primacy-of-preaching-a-sermon-on-preaching.md) | 52:03 | 7.325 | Legenda automática do YouTube (en-orig) |
-| 2 | No Substitute - A Sermon on the Importance of Preaching | 56:17 | na fila | |
+| 2 | [No Substitute - A Sermon on the Importance of Preaching](002-no-substitute-a-sermon-on-the-importance-of-preaching.md) | 56:17 | 8.256 | Legenda automática do YouTube (en-orig) |
 | 3 | The Sermon and Preaching - A Sermon on Sermons and Preaching | 57:49 | na fila | |
 | 4 | Form of The Sermon - A Lecture on Building a Sermon | 54:15 | na fila | |
 | 5 | Preaching - A Lecture on Preaching | 52:21 | na fila | |
