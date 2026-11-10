@@ -285,3 +285,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 10/11 12:19: roteiro do áudio da ligação do CPL 2 (LigueLead, Bruno Couto grava, ~1 min) em copy/ligacao/cpl2.md e no Drive; aba LIGAÇÃO linha 8.
 - 10/11 12:19: versão da Elaine Montenegro do roteiro da ligação do CPL 2 (copy/ligacao/cpl2.md e Drive 1-1piAVEp6qwZPQ59LGLzzF9aVTisKP5MBdr5G3xa3cY).
 - 10/11 12:21: roteiro da ligação do CPL 2 (Bruno e Elaine) enviado à Ana Vieira por DM no Slack para aprovação (pedido do Marcos Paulo). Aguarda resposta.
+- 10/11 12:24: aviso do app do CPL 2 (só texto, pedido do Marcos Paulo) em copy/app/cpl2.md; link cpl2-app-01 criado no Switchy (YouTube CPL 2, utm_source=app).
