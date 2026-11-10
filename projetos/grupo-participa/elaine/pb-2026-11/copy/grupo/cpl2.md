@@ -136,7 +136,7 @@ Escreva *CHEGUEI* no chat da live, para a gente saber que você está aqui.
 
 🔴 *ESTAMOS AO VIVO*
 
-Começou o Encontro 2, com Elaine Montenegro, Bruno Couto e Rafael Maione: como evitar o inventário e proteger o seu patrimônio.
+Começou o Encontro 2 do Patrimônio Brasil, com Elaine Montenegro, Bruno Couto e Rafael Maione: como evitar o inventário e proteger o seu patrimônio.
 
 A calculadora do inventário é liberada durante o encontro, só para quem está ao vivo. 🧮
 
@@ -160,7 +160,7 @@ A calculadora do inventário ainda vai ser liberada, e ela só sai para quem est
 
 Obrigado por ter ficado com a gente hoje 🙏
 
-Agora você sabe que número é esse. Amanhã, às 19h30, no *Encontro 3*, a gente mostra a ferramenta que protege o seu patrimônio de vez.
+Agora você sabe que número é esse. Amanhã, às 19h30, no *Encontro 3* do Patrimônio Brasil, a gente mostra a ferramenta que protege o seu patrimônio de vez.
 
 👉 *Ative agora o lembrete do encontro de amanhã:* https://o.patrimoniobrasil.com.br/cpl2-grupo-06
 
