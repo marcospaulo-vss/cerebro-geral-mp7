@@ -1484,7 +1484,8 @@
   "xyQcOjKmk_E",
   "A6A4ypwd7pk",
   "ASzc_aA3ESI",
-  "bWF3Kt7tPxM"
+  "bWF3Kt7tPxM",
+  "TF10m-UveW8"
  ],
  "historico": [
   {
@@ -17787,11 +17788,21 @@
    "palavras": 587,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/108-lo-e-tirado-de-sodoma-gn-19-12-14-matthew-henry-1662-1714.md",
+   "commit": "f19c7968"
+  },
+  {
+   "id": "TF10m-UveW8",
+   "tag": "#MHGN109",
+   "titulo": "A Saída de Ló de Sodoma (Gn 19.15-23) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 16:05:37",
+   "segundos": 153.8,
+   "palavras": 1348,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/109-a-saida-de-lo-de-sodoma-gn-19-15-23-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "TF10m-UveW8": true,
   "b1SwVjc5TRM": true,
   "KFMkAEb7asY": true,
   "SHi3UxzV9us": true,
@@ -18090,13 +18101,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "bWF3Kt7tPxM",
-  "tag": "#MHGN108",
-  "titulo": "Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714)",
+  "msg_id": "TF10m-UveW8",
+  "tag": "#MHGN109",
+  "titulo": "A Saída de Ló de Sodoma (Gn 19.15-23) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 12.7,
-  "inicio": "2026-11-10 16:01:45",
+  "size_mb": 19.5,
+  "inicio": "2026-11-10 16:03:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18104,6 +18115,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 16801,
- "whisper_proc_s": 3381
+ "whisper_audio_s": 17439,
+ "whisper_proc_s": 3529
 }
