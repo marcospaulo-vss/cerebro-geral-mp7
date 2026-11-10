@@ -1377,7 +1377,8 @@
   "akjWTKQFZW8",
   "mEVwIdIhi8E",
   "3lrQ1SAK57c",
-  "BquWGlykDo0"
+  "BquWGlykDo0",
+  "SRXeQR_Sz4A"
  ],
  "historico": [
   {
@@ -16503,6 +16504,17 @@
    "palavras": 7491,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/207-things-to-avoid-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "7838c8c1"
+  },
+  {
+   "id": "SRXeQR_Sz4A",
+   "tag": "#LJEE208",
+   "titulo": "Stand Therefore - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:25:03",
+   "segundos": 9.0,
+   "palavras": 7687,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/208-stand-therefore-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16832,13 +16844,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BquWGlykDo0",
-  "tag": "#LJEE207",
-  "titulo": "Things to Avoid - A Sermon on Ephesians 6:10-13",
+  "msg_id": "SRXeQR_Sz4A",
+  "tag": "#LJEE208",
+  "titulo": "Stand Therefore - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 14:24:32",
+  "size_mb": 97.5,
+  "inicio": "2026-11-10 14:24:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
