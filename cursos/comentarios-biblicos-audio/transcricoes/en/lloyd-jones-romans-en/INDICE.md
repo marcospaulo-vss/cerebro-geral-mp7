@@ -368,7 +368,7 @@ atualizado: 2026-11-10
 | 357 | [Conscience - A Sermon on Romans 14:14-16](357-conscience-a-sermon-on-romans-14-14-16.md) | 47:43 | 7.216 | Legenda automática do YouTube (en-orig) |
 | 358 | Once Saved, Always Saved? - A Sermon on Romans 14:14-16 | 47:41 | na fila | |
 | 359 | [A Sense of Balance (1) - A Sermon on Romans 14:17](359-a-sense-of-balance-1-a-sermon-on-romans-14-17.md) | 46:15 | 6.832 | Legenda automática do YouTube (en-orig) |
-| 360 | A Sense of Balance (2) - A Sermon on Romans 14:17 | 44:29 | na fila | |
+| 360 | [A Sense of Balance (2) - A Sermon on Romans 14:17](360-a-sense-of-balance-2-a-sermon-on-romans-14-17.md) | 44:29 | 6.781 | Legenda automática do YouTube (en-orig) |
 | 361 | The Kingdom of God - A Sermon on Romans 14:17 | 50:41 | na fila | |
 | 362 | The Realm of Righteousness - A Sermon on Romans 14:17 | 42:19 | na fila | |
 | 363 | Peace in the Holy Spirit - A Sermon on Romans 14:17 | 49:51 | na fila | |

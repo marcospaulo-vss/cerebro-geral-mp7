@@ -1166,7 +1166,8 @@
   "4S8SiX36l9I",
   "_Dc84-4pMO4",
   "CHNStjJCK90",
-  "hUPwVObroUs"
+  "hUPwVObroUs",
+  "PDnFktTRhZE"
  ],
  "historico": [
   {
@@ -13971,6 +13972,17 @@
    "palavras": 6832,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/359-a-sense-of-balance-1-a-sermon-on-romans-14-17.md",
+   "commit": "a3254d42"
+  },
+  {
+   "id": "PDnFktTRhZE",
+   "tag": "#LJRE360",
+   "titulo": "A Sense of Balance (2) - A Sermon on Romans 14:17",
+   "fim": "2026-11-10 13:06:07",
+   "segundos": 9.6,
+   "palavras": 6781,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/360-a-sense-of-balance-2-a-sermon-on-romans-14-17.md",
    "commit": ""
   }
  ],
@@ -14297,13 +14309,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hUPwVObroUs",
-  "tag": "#LJRE359",
-  "titulo": "A Sense of Balance (1) - A Sermon on Romans 14:17",
+  "msg_id": "PDnFktTRhZE",
+  "tag": "#LJRE360",
+  "titulo": "A Sense of Balance (2) - A Sermon on Romans 14:17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.7,
-  "inicio": "2026-11-10 13:05:35",
+  "size_mb": 81.5,
+  "inicio": "2026-11-10 13:05:57",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
