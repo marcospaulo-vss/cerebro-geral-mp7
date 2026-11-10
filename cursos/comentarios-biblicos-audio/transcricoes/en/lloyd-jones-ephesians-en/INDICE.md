@@ -234,7 +234,7 @@ atualizado: 2026-11-10
 | 223 | [Slaves of Christ - A Sermon on Ephesians 6:14](223-slaves-of-christ-a-sermon-on-ephesians-6-14.md) | 44:09 | 6.651 | Legenda automática do YouTube (en-orig) |
 | 224 | [Marching Orders - A Sermon on Ephesians 6:14](224-marching-orders-a-sermon-on-ephesians-6-14.md) | 52:15 | 7.221 | Legenda automática do YouTube (en-orig) |
 | 225 | [Stand Fast - A Sermon on Ephesians 6:15](225-stand-fast-a-sermon-on-ephesians-6-15.md) | 54:37 | 7.320 | Legenda automática do YouTube (en-orig) |
-| 226 | Mobility - A Sermon on Ephesians 6:15 | 49:47 | na fila | |
+| 226 | [Mobility - A Sermon on Ephesians 6:15](226-mobility-a-sermon-on-ephesians-6-15.md) | 49:47 | 7.722 | Legenda automática do YouTube (en-orig) |
 | 227 | The Shield of Faith - A Sermon on Ephesians 6:16 | 47:55 | na fila | |
 | 228 | The Helmet of Salvation - A Sermon on Ephesians 6:17 | 51:07 | na fila | |
 | 229 | The Sword of The Spirit - A Sermon on Ephesians 6:17 | 54:11 | na fila | |

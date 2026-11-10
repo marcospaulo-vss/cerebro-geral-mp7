@@ -1395,7 +1395,8 @@
   "ObYXf6_MGLw",
   "HHndBHggZv0",
   "hgVYXxNqOuI",
-  "64CDU1Tsl8w"
+  "64CDU1Tsl8w",
+  "kofjLHsJM8A"
  ],
  "historico": [
   {
@@ -16719,6 +16720,17 @@
    "palavras": 7320,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/225-stand-fast-a-sermon-on-ephesians-6-15.md",
+   "commit": "fd8fc062"
+  },
+  {
+   "id": "kofjLHsJM8A",
+   "tag": "#LJEE226",
+   "titulo": "Mobility - A Sermon on Ephesians 6:15",
+   "fim": "2026-11-10 14:31:02",
+   "segundos": 8.8,
+   "palavras": 7722,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/226-mobility-a-sermon-on-ephesians-6-15.md",
    "commit": ""
   }
  ],
@@ -17048,13 +17060,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "64CDU1Tsl8w",
-  "tag": "#LJEE225",
-  "titulo": "Stand Fast - A Sermon on Ephesians 6:15",
+  "msg_id": "kofjLHsJM8A",
+  "tag": "#LJEE226",
+  "titulo": "Mobility - A Sermon on Ephesians 6:15",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 100.0,
-  "inicio": "2026-11-10 14:30:33",
+  "size_mb": 91.2,
+  "inicio": "2026-11-10 14:30:53",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
