@@ -1348,7 +1348,8 @@
   "i-JhMZd5dy0",
   "Pjw7O-6oWzg",
   "1Hx7-4DTsUw",
-  "2zYFVjZtC08"
+  "2zYFVjZtC08",
+  "2WyRuQ6vY8s"
  ],
  "historico": [
   {
@@ -16155,6 +16156,17 @@
    "palavras": 7646,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/178-schism-in-the-church-2-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "531fbc73"
+  },
+  {
+   "id": "2WyRuQ6vY8s",
+   "tag": "#LJEE179",
+   "titulo": "Cults - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:10:00",
+   "segundos": 8.6,
+   "palavras": 6624,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/179-cults-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16484,13 +16496,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "2zYFVjZtC08",
-  "tag": "#LJEE178",
-  "titulo": "Schism in the Church (2) - A Sermon on Ephesians 6:10-13",
+  "msg_id": "2WyRuQ6vY8s",
+  "tag": "#LJEE179",
+  "titulo": "Cults - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.9,
-  "inicio": "2026-11-10 14:09:32",
+  "size_mb": 79.6,
+  "inicio": "2026-11-10 14:09:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

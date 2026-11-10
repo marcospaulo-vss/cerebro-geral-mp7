@@ -187,7 +187,7 @@ atualizado: 2026-11-10
 | 176 | [The Christian and the Devil - A Sermon on Ephesians 6:10-13](176-the-christian-and-the-devil-a-sermon-on-ephesians-6-10-13.md) | 45:35 | 6.870 | Legenda automática do YouTube (en-orig) |
 | 177 | [Schism in the Church (1) - A Sermon on Ephesians 6:10-13](177-schism-in-the-church-1-a-sermon-on-ephesians-6-10-13.md) | 48:09 | 7.535 | Legenda automática do YouTube (en-orig) |
 | 178 | [Schism in the Church (2) - A Sermon on Ephesians 6:10-13](178-schism-in-the-church-2-a-sermon-on-ephesians-6-10-13.md) | 47:59 | 7.646 | Legenda automática do YouTube (en-orig) |
-| 179 | Cults - A Sermon on Ephesians 6:10-13 | 43:29 | na fila | |
+| 179 | [Cults - A Sermon on Ephesians 6:10-13](179-cults-a-sermon-on-ephesians-6-10-13.md) | 43:29 | 6.624 | Legenda automática do YouTube (en-orig) |
 | 180 | Counterfeits - A Sermon on Ephesians 6:10-13 | 50:27 | na fila | |
 | 181 | Watchfulness - A Sermon on Ephesians 6:10-13 | 47:03 | na fila | |
 | 182 | Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13 | 47:07 | na fila | |
