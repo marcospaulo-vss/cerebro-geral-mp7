@@ -301,7 +301,7 @@ atualizado: 2026-11-10
 | 290 | [The Christian Life - A Sermon on Romans 12:1-2](290-the-christian-life-a-sermon-on-romans-12-1-2.md) | 47:25 | 7.443 | Legenda automática do YouTube (en-orig) |
 | 291 | [Present Your Bodies - A Sermon on Romans 12:1-2](291-present-your-bodies-a-sermon-on-romans-12-1-2.md) | 44:01 | 6.664 | Legenda automática do YouTube (en-orig) |
 | 292 | [A Living Sacrifice - A Sermon on Romans 12:1-2](292-a-living-sacrifice-a-sermon-on-romans-12-1-2.md) | 49:59 | 7.563 | Legenda automática do YouTube (en-orig) |
-| 293 | Spiritual Worship - A Sermon on Romans 12:1-2 | 50:45 | na fila | |
+| 293 | [Spiritual Worship - A Sermon on Romans 12:1-2](293-spiritual-worship-a-sermon-on-romans-12-1-2.md) | 50:45 | 7.763 | Legenda automática do YouTube (en-orig) |
 | 294 | The World (1) - A Sermon on Romans 12:1-2 | 49:03 | na fila | |
 | 295 | The World (2) - A Sermon on Romans 12:1-2 | 56:53 | na fila | |
 | 296 | Renewal of the Mind (1) - A Sermon on Romans 12:1-2 | 50:37 | na fila | |

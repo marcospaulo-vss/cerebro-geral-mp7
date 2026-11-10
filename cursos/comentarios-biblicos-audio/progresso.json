@@ -1102,7 +1102,8 @@
   "DO9I6OSwaZQ",
   "Uuz4w3sdT0I",
   "bd1sclaf-d4",
-  "atU5-RGYurc"
+  "atU5-RGYurc",
+  "mlCRQKWVMNg"
  ],
  "historico": [
   {
@@ -13203,6 +13204,17 @@
    "palavras": 7563,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/292-a-living-sacrifice-a-sermon-on-romans-12-1-2.md",
+   "commit": "4298d85f"
+  },
+  {
+   "id": "mlCRQKWVMNg",
+   "tag": "#LJRE293",
+   "titulo": "Spiritual Worship - A Sermon on Romans 12:1-2",
+   "fim": "2026-11-10 12:38:16",
+   "segundos": 11.3,
+   "palavras": 7763,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/293-spiritual-worship-a-sermon-on-romans-12-1-2.md",
    "commit": ""
   }
  ],
@@ -13526,13 +13538,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "atU5-RGYurc",
-  "tag": "#LJRE292",
-  "titulo": "A Living Sacrifice - A Sermon on Romans 12:1-2",
+  "msg_id": "mlCRQKWVMNg",
+  "tag": "#LJRE293",
+  "titulo": "Spiritual Worship - A Sermon on Romans 12:1-2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.5,
-  "inicio": "2026-11-10 12:37:45",
+  "size_mb": 92.9,
+  "inicio": "2026-11-10 12:38:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
