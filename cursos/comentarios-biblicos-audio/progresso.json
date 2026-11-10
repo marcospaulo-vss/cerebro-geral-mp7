@@ -1017,7 +1017,8 @@
   "ZV9B8QU6qLg",
   "0ede-uGztjM",
   "Hm3y299y8jY",
-  "39qPirj12uE"
+  "39qPirj12uE",
+  "-UfR-aXmGYw"
  ],
  "historico": [
   {
@@ -12183,6 +12184,17 @@
    "palavras": 7401,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/207-god-s-purpose-made-sure-a-sermon-on-romans-9-10-13.md",
+   "commit": "af582e1d"
+  },
+  {
+   "id": "-UfR-aXmGYw",
+   "tag": "#LJRE208",
+   "titulo": "God's New Humanity - A Sermon on Romans 9:10-13",
+   "fim": "2026-11-10 12:02:14",
+   "segundos": 19.2,
+   "palavras": 7173,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/208-god-s-new-humanity-a-sermon-on-romans-9-10-13.md",
    "commit": ""
   }
  ],
@@ -12506,13 +12518,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "39qPirj12uE",
-  "tag": "#LJRE207",
-  "titulo": "God's Purpose Made Sure - A Sermon on Romans 9:10-13",
+  "msg_id": "-UfR-aXmGYw",
+  "tag": "#LJRE208",
+  "titulo": "God's New Humanity - A Sermon on Romans 9:10-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.2,
-  "inicio": "2026-11-10 12:01:33",
+  "size_mb": 88.7,
+  "inicio": "2026-11-10 12:01:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
