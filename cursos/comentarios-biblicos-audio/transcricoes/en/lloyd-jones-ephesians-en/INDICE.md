@@ -30,7 +30,7 @@ atualizado: 2026-11-10
 | 19 | [The Counsel of His Own Will - Ephesians 1:11-14](019-the-counsel-of-his-own-will-ephesians-1-11-14.md) | 45:27 | 6.307 | Legenda automática do YouTube (en-orig) |
 | 20 | [Heard. Believed. Trusted - Ephesians 1:11-14](020-heard-believed-trusted-ephesians-1-11-14.md) | 43:45 | 6.505 | Legenda automática do YouTube (en-orig) |
 | 21 | [Sealed with the Spirit - Ephesians 1:13](021-sealed-with-the-spirit-ephesians-1-13.md) | 45:59 | 6.868 | Legenda automática do YouTube (en-orig) |
-| 22 | The Nature of Sealing - Ephesians 1:13 | 43:05 | na fila | |
+| 22 | [The Nature of Sealing - Ephesians 1:13](022-the-nature-of-sealing-ephesians-1-13.md) | 43:05 | 6.678 | Legenda automática do YouTube (en-orig) |
 | 23 | Sealing: Problems and Difficulties - Ephesians 1:13 | 46:19 | na fila | |
 | 24 | The Earnest of Our Inheritance - Ephesians 1:14 | 47:37 | na fila | |
 | 25 | To the Praise of His Glory - Ephesians 1:14 | 44:03 | na fila | |
