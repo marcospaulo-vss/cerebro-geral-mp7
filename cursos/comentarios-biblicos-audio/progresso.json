@@ -763,7 +763,8 @@
   "ggfPq_Hc7uM",
   "mSdSYf6q4_M",
   "Z-iZV5SuwAw",
-  "1kLvjDYiPnA"
+  "1kLvjDYiPnA",
+  "dCr85uhIoCk"
  ],
  "historico": [
   {
@@ -9135,6 +9136,17 @@
    "palavras": 1486,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/002-a-gloria-de-cristo-capitulo-1-john-owen.md",
+   "commit": "49c2f2ed"
+  },
+  {
+   "id": "dCr85uhIoCk",
+   "tag": "#JOPT003",
+   "titulo": "A Glória e Cristo (Capítulo 2) - John Owen",
+   "fim": "2026-11-10 10:18:59",
+   "segundos": 10.7,
+   "palavras": 2618,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/003-a-gloria-e-cristo-capitulo-2-john-owen.md",
    "commit": ""
   }
  ],
@@ -9457,13 +9469,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1kLvjDYiPnA",
-  "tag": "#JOPT002",
-  "titulo": "A Glória de Cristo (Capítulo 1) - John Owen",
+  "msg_id": "dCr85uhIoCk",
+  "tag": "#JOPT003",
+  "titulo": "A Glória e Cristo (Capítulo 2) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 18.9,
-  "inicio": "2026-11-10 10:18:26",
+  "size_mb": 33.1,
+  "inicio": "2026-11-10 10:18:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
