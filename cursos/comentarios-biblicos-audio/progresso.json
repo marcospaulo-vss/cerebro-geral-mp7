@@ -915,7 +915,8 @@
   "8d9VVW_MxI4",
   "4d1hVGhRiX0",
   "Kl_ZXjFZTEc",
-  "yT8z-XsAc8U"
+  "yT8z-XsAc8U",
+  "UyeNU-_ZQOk"
  ],
  "historico": [
   {
@@ -10959,6 +10960,17 @@
    "palavras": 7034,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/105-the-essentials-of-salvation-a-sermon-on-romans-7-4.md",
+   "commit": "3a8df85b"
+  },
+  {
+   "id": "UyeNU-_ZQOk",
+   "tag": "#LJRE106",
+   "titulo": "Union with Christ: Its Nature - A Sermon on Romans 7:4",
+   "fim": "2026-11-10 11:21:16",
+   "segundos": 13.0,
+   "palavras": 7037,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/106-union-with-christ-its-nature-a-sermon-on-romans-7-4.md",
    "commit": ""
   }
  ],
@@ -11282,13 +11294,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "yT8z-XsAc8U",
-  "tag": "#LJRE105",
-  "titulo": "The Essentials of Salvation - A Sermon on Romans 7:4",
+  "msg_id": "UyeNU-_ZQOk",
+  "tag": "#LJRE106",
+  "titulo": "Union with Christ: Its Nature - A Sermon on Romans 7:4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.8,
-  "inicio": "2026-11-10 11:20:41",
+  "size_mb": 88.8,
+  "inicio": "2026-11-10 11:21:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
