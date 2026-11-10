@@ -1005,7 +1005,8 @@
   "GaVFxirriE8",
   "weSHMziQQrY",
   "HpF7cUzsRZI",
-  "aE9sCF4Y9h4"
+  "aE9sCF4Y9h4",
+  "jHwE1wFmSdI"
  ],
  "historico": [
   {
@@ -12039,6 +12040,17 @@
    "palavras": 8509,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/195-modern-pharisees-a-sermon-on-romans-8-3-4.md",
+   "commit": "651e21bf"
+  },
+  {
+   "id": "jHwE1wFmSdI",
+   "tag": "#LJRE196",
+   "titulo": "We Shall Be Like Him – A Sermon on Romans 8:18",
+   "fim": "2026-11-10 11:57:57",
+   "segundos": 8.5,
+   "palavras": 7954,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/196-we-shall-be-like-him-a-sermon-on-romans-8-18.md",
    "commit": ""
   }
  ],
@@ -12362,13 +12374,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "aE9sCF4Y9h4",
-  "tag": "#LJRE195",
-  "titulo": "Modern Pharisees – A Sermon on Romans 8:3-4",
+  "msg_id": "jHwE1wFmSdI",
+  "tag": "#LJRE196",
+  "titulo": "We Shall Be Like Him – A Sermon on Romans 8:18",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 107.3,
-  "inicio": "2026-11-10 11:57:30",
+  "size_mb": 96.2,
+  "inicio": "2026-11-10 11:57:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

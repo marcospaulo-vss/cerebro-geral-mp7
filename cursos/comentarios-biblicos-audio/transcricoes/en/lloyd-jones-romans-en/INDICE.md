@@ -204,7 +204,7 @@ atualizado: 2026-11-10
 | 193 | [More than Conquerors - A Sermon on Romans 8:35-39](193-more-than-conquerors-a-sermon-on-romans-8-35-39.md) | 59:39 | 9.034 | Legenda automática do YouTube (en-orig) |
 | 194 | [What is Christianity? – A Sermon on Romans 8:3-4](194-what-is-christianity-a-sermon-on-romans-8-3-4.md) | 53:29 | 7.260 | Legenda automática do YouTube (en-orig) |
 | 195 | [Modern Pharisees – A Sermon on Romans 8:3-4](195-modern-pharisees-a-sermon-on-romans-8-3-4.md) | 58:37 | 8.509 | Legenda automática do YouTube (en-orig) |
-| 196 | We Shall Be Like Him – A Sermon on Romans 8:18 | 52:33 | na fila | |
+| 196 | [We Shall Be Like Him – A Sermon on Romans 8:18](196-we-shall-be-like-him-a-sermon-on-romans-8-18.md) | 52:33 | 7.954 | Legenda automática do YouTube (en-orig) |
 | 197 | The Wonder of the Resurrection – A Sermon on Romans 8:34 | 41:13 | na fila | |
 | 198 | Introduction - A Sermon on Romans 9:1-33 | 46:01 | na fila | |
 | 199 | Paul's Great Concern - A Sermon on Romans 9:1-3 | 46:47 | na fila | |
