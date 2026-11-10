@@ -983,7 +983,8 @@
   "IbVsiJOD-lc",
   "iK3xA6fWvxs",
   "0Jh9U-zyIgc",
-  "lP_cJxRBM1Y"
+  "lP_cJxRBM1Y",
+  "PmiNj6gHdJQ"
  ],
  "historico": [
   {
@@ -11775,6 +11776,17 @@
    "palavras": 7186,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/173-god-s-plan-is-certain-a-sermon-on-romans-8-28-30.md",
+   "commit": "62bfdcca"
+  },
+  {
+   "id": "PmiNj6gHdJQ",
+   "tag": "#LJRE174",
+   "titulo": "The Believer's Security - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:50:12",
+   "segundos": 10.0,
+   "palavras": 7012,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/174-the-believer-s-security-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12098,13 +12110,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "lP_cJxRBM1Y",
-  "tag": "#LJRE173",
-  "titulo": "God's Plan is Certain - A Sermon on Romans 8:28-30",
+  "msg_id": "PmiNj6gHdJQ",
+  "tag": "#LJRE174",
+  "titulo": "The Believer's Security - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.7,
-  "inicio": "2026-11-10 11:49:42",
+  "size_mb": 88.5,
+  "inicio": "2026-11-10 11:50:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -182,7 +182,7 @@ atualizado: 2026-11-10
 | 171 | [God in Control - A Sermon on Romans 8:28-30](171-god-in-control-a-sermon-on-romans-8-28-30.md) | 46:47 | 7.430 | Legenda automática do YouTube (en-orig) |
 | 172 | [Loving God: the Test - A Sermon on Romans 8:28-30](172-loving-god-the-test-a-sermon-on-romans-8-28-30.md) | 49:11 | 7.580 | Legenda automática do YouTube (en-orig) |
 | 173 | [God's Plan is Certain - A Sermon on Romans 8:28-30](173-god-s-plan-is-certain-a-sermon-on-romans-8-28-30.md) | 46:49 | 7.186 | Legenda automática do YouTube (en-orig) |
-| 174 | The Believer's Security - A Sermon on Romans 8:28-30 | 48:19 | na fila | |
+| 174 | [The Believer's Security - A Sermon on Romans 8:28-30](174-the-believer-s-security-a-sermon-on-romans-8-28-30.md) | 48:19 | 7.012 | Legenda automática do YouTube (en-orig) |
 | 175 | Conformed to Christ - A Sermon on Romans 8:28-30 | 48:01 | na fila | |
 | 176 | To Glorify Christ - A Sermon on Romans 8:28-30 | 48:29 | na fila | |
 | 177 | Justified and Glorified - A Sermon on Romans 8:28-30 | 50:39 | na fila | |
