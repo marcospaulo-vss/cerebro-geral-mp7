@@ -817,7 +817,8 @@
   "S5npgUjr57M",
   "o_7FUnJtFmA",
   "c9zQdG_MzFE",
-  "9n4kBTyYzUQ"
+  "9n4kBTyYzUQ",
+  "kGxj55Hql8s"
  ],
  "historico": [
   {
@@ -9783,6 +9784,17 @@
    "palavras": 6668,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/006-promised-by-his-prophets-a-sermon-on-romans-1-2.md",
+   "commit": "edba77fc"
+  },
+  {
+   "id": "kGxj55Hql8s",
+   "tag": "#LJRE007",
+   "titulo": "The Holy Scriptures - A Sermon on Romans 1:2",
+   "fim": "2026-11-10 10:37:12",
+   "segundos": 9.7,
+   "palavras": 7705,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/007-the-holy-scriptures-a-sermon-on-romans-1-2.md",
    "commit": ""
   }
  ],
@@ -10105,13 +10117,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "9n4kBTyYzUQ",
-  "tag": "#LJRE006",
-  "titulo": "Promised by His Prophets - A Sermon on Romans 1:2",
+  "msg_id": "kGxj55Hql8s",
+  "tag": "#LJRE007",
+  "titulo": "The Holy Scriptures - A Sermon on Romans 1:2",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.4,
-  "inicio": "2026-11-10 10:36:40",
+  "size_mb": 99.2,
+  "inicio": "2026-11-10 10:37:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

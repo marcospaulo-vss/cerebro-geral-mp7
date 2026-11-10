@@ -15,7 +15,7 @@ atualizado: 2026-11-10
 | 4 | [Paul: An Apostle of Jesus Christ - A Sermon on Romans 1:1](004-paul-an-apostle-of-jesus-christ-a-sermon-on-romans-1-1.md) | 46:01 | 6.548 | Legenda automática do YouTube (en-orig) |
 | 5 | [The Gospel of God - A Sermon on Romans 1:1](005-the-gospel-of-god-a-sermon-on-romans-1-1.md) | 47:41 | 6.671 | Legenda automática do YouTube (en-orig) |
 | 6 | [Promised by His Prophets - A Sermon on Romans 1:2](006-promised-by-his-prophets-a-sermon-on-romans-1-2.md) | 47:43 | 6.668 | Legenda automática do YouTube (en-orig) |
-| 7 | The Holy Scriptures - A Sermon on Romans 1:2 | 54:09 | na fila | |
+| 7 | [The Holy Scriptures - A Sermon on Romans 1:2](007-the-holy-scriptures-a-sermon-on-romans-1-2.md) | 54:09 | 7.705 | Legenda automática do YouTube (en-orig) |
 | 8 | Concerning His Son - A Sermon on Romans 1:3-4 | 51:49 | na fila | |
 | 9 | Declared to Be the Son of God - A Sermon on Romans 1:3-4 | 52:51 | na fila | |
 | 10 | Jesus Christ, Our Lord - A Sermon on Romans 1:3-5 | 52:13 | na fila | |
