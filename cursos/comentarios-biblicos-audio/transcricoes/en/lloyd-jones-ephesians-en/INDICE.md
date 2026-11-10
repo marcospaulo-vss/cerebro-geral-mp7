@@ -228,7 +228,7 @@ atualizado: 2026-11-10
 | 217 | [The Breastplate of Righteousness - A Sermon on Ephesians 6:14](217-the-breastplate-of-righteousness-a-sermon-on-ephesians-6-14.md) | 43:37 | 6.731 | Legenda automática do YouTube (en-orig) |
 | 218 | [Righteousness of God by Faith - A Sermon on Ephesians 6:14](218-righteousness-of-god-by-faith-a-sermon-on-ephesians-6-14.md) | 46:07 | 6.702 | Legenda automática do YouTube (en-orig) |
 | 219 | [Putting on the Breastplate - A Sermon on Ephesians 6:14](219-putting-on-the-breastplate-a-sermon-on-ephesians-6-14.md) | 42:43 | 5.769 | Legenda automática do YouTube (en-orig) |
-| 220 | Citizens of Heaven - A Sermon on Ephesians 6:14 | 43:47 | na fila | |
+| 220 | [Citizens of Heaven - A Sermon on Ephesians 6:14](220-citizens-of-heaven-a-sermon-on-ephesians-6-14.md) | 43:47 | 6.196 | Legenda automática do YouTube (en-orig) |
 | 221 | Resisting the Devil - A Sermon on Ephesians 6:14 | 44:03 | na fila | |
 | 222 | Looking Unto Jesus - A Sermon on Ephesians 6:14 | 47:21 | na fila | |
 | 223 | Slaves of Christ - A Sermon on Ephesians 6:14 | 44:09 | na fila | |
