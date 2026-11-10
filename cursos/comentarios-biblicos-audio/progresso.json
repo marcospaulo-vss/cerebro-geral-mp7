@@ -1003,7 +1003,8 @@
   "MgddHfMIWA0",
   "BsLZmDEt0IQ",
   "GaVFxirriE8",
-  "weSHMziQQrY"
+  "weSHMziQQrY",
+  "HpF7cUzsRZI"
  ],
  "historico": [
   {
@@ -12015,6 +12016,17 @@
    "palavras": 9034,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/193-more-than-conquerors-a-sermon-on-romans-8-35-39.md",
+   "commit": "21f46f08"
+  },
+  {
+   "id": "HpF7cUzsRZI",
+   "tag": "#LJRE194",
+   "titulo": "What is Christianity? – A Sermon on Romans 8:3-4",
+   "fim": "2026-11-10 11:57:19",
+   "segundos": 11.0,
+   "palavras": 7260,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/194-what-is-christianity-a-sermon-on-romans-8-3-4.md",
    "commit": ""
   }
  ],
@@ -12338,13 +12350,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "weSHMziQQrY",
-  "tag": "#LJRE193",
-  "titulo": "More than Conquerors - A Sermon on Romans 8:35-39",
+  "msg_id": "HpF7cUzsRZI",
+  "tag": "#LJRE194",
+  "titulo": "What is Christianity? – A Sermon on Romans 8:3-4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 109.2,
-  "inicio": "2026-11-10 11:56:48",
+  "size_mb": 97.9,
+  "inicio": "2026-11-10 11:57:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
