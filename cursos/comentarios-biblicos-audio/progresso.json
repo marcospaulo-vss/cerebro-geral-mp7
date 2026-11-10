@@ -1053,7 +1053,8 @@
   "tJY4actojzs",
   "habygQQe3H8",
   "Usr8HgHUaDs",
-  "ZM1y8IwGJs4"
+  "ZM1y8IwGJs4",
+  "Nlf_QVfh_Y4"
  ],
  "historico": [
   {
@@ -12615,6 +12616,17 @@
    "palavras": 7876,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/243-the-riches-of-his-grace-a-sermon-on-romans-10-11-13.md",
+   "commit": "d2ad1ed7"
+  },
+  {
+   "id": "Nlf_QVfh_Y4",
+   "tag": "#LJRE244",
+   "titulo": "Jew and Gentile, No Difference - A Sermon on Romans 10:11-13",
+   "fim": "2026-11-10 12:21:18",
+   "segundos": 9.4,
+   "palavras": 8931,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/244-jew-and-gentile-no-difference-a-sermon-on-romans-10-11-13.md",
    "commit": ""
   }
  ],
@@ -12938,13 +12950,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZM1y8IwGJs4",
-  "tag": "#LJRE243",
-  "titulo": "The Riches of His Grace - A Sermon on Romans 10:11-13",
+  "msg_id": "Nlf_QVfh_Y4",
+  "tag": "#LJRE244",
+  "titulo": "Jew and Gentile, No Difference - A Sermon on Romans 10:11-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.3,
-  "inicio": "2026-11-10 12:20:48",
+  "size_mb": 104.5,
+  "inicio": "2026-11-10 12:21:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

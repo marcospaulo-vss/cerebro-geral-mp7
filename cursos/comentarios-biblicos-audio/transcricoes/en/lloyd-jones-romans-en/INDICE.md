@@ -252,7 +252,7 @@ atualizado: 2026-11-10
 | 241 | [This Great Salvation - A Sermon on Romans 10:11-13](241-this-great-salvation-a-sermon-on-romans-10-11-13.md) | 42:15 | 6.112 | Legenda automática do YouTube (en-orig) |
 | 242 | [God of Jew and Gentile - A Sermon on Romans 10:11-13](242-god-of-jew-and-gentile-a-sermon-on-romans-10-11-13.md) | 48:29 | 7.269 | Legenda automática do YouTube (en-orig) |
 | 243 | [The Riches of His Grace - A Sermon on Romans 10:11-13](243-the-riches-of-his-grace-a-sermon-on-romans-10-11-13.md) | 50:25 | 7.876 | Legenda automática do YouTube (en-orig) |
-| 244 | Jew and Gentile, No Difference - A Sermon on Romans 10:11-13 | 57:05 | na fila | |
+| 244 | [Jew and Gentile. No Difference - A Sermon on Romans 10:11-13](244-jew-and-gentile-no-difference-a-sermon-on-romans-10-11-13.md) | 57:05 | 8.931 | Legenda automática do YouTube (en-orig) |
 | 245 | Preaching and Salvation - A Sermon on Romans 10:14-17 | 46:55 | na fila | |
 | 246 | Why Preaching? - A Sermon on Romans 10:14-17 | 47:29 | na fila | |
 | 247 | Called to Preach (1) - A Sermon on Romans 10:14-17 | 48:29 | na fila | |
