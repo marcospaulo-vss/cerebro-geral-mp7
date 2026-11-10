@@ -1284,7 +1284,8 @@
   "650zV30FmpU",
   "dtMEiwsWRpc",
   "LysValUBHb4",
-  "1jdmVXFDCuQ"
+  "1jdmVXFDCuQ",
+  "jR2DLAAYSPg"
  ],
  "historico": [
   {
@@ -15387,6 +15388,17 @@
    "palavras": 6767,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/113-the-wiles-of-the-devil-a-sermon-on-ephesians-4-14.md",
+   "commit": "970b3b63"
+  },
+  {
+   "id": "jR2DLAAYSPg",
+   "tag": "#LJEE114",
+   "titulo": "Speaking the Truth in Love - A Sermon on Ephesians 4:15",
+   "fim": "2026-11-10 13:47:30",
+   "segundos": 8.9,
+   "palavras": 7235,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/114-speaking-the-truth-in-love-a-sermon-on-ephesians-4-15.md",
    "commit": ""
   }
  ],
@@ -15715,13 +15727,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1jdmVXFDCuQ",
-  "tag": "#LJEE113",
-  "titulo": "The Wiles of the Devil - A Sermon on Ephesians 4:14",
+  "msg_id": "jR2DLAAYSPg",
+  "tag": "#LJEE114",
+  "titulo": "Speaking the Truth in Love - A Sermon on Ephesians 4:15",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.5,
-  "inicio": "2026-11-10 13:47:01",
+  "size_mb": 88.5,
+  "inicio": "2026-11-10 13:47:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
