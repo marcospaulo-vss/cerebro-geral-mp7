@@ -1346,7 +1346,8 @@
   "RyTN_A7PqSE",
   "7icERydWieY",
   "i-JhMZd5dy0",
-  "Pjw7O-6oWzg"
+  "Pjw7O-6oWzg",
+  "1Hx7-4DTsUw"
  ],
  "historico": [
   {
@@ -16131,6 +16132,17 @@
    "palavras": 6870,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/176-the-christian-and-the-devil-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "87599600"
+  },
+  {
+   "id": "1Hx7-4DTsUw",
+   "tag": "#LJEE177",
+   "titulo": "Schism in the Church (1) - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:09:19",
+   "segundos": 8.1,
+   "palavras": 7535,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/177-schism-in-the-church-1-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16460,13 +16472,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Pjw7O-6oWzg",
-  "tag": "#LJEE176",
-  "titulo": "The Christian and the Devil - A Sermon on Ephesians 6:10-13",
+  "msg_id": "1Hx7-4DTsUw",
+  "tag": "#LJEE177",
+  "titulo": "Schism in the Church (1) - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.5,
-  "inicio": "2026-11-10 14:08:53",
+  "size_mb": 88.2,
+  "inicio": "2026-11-10 14:09:11",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

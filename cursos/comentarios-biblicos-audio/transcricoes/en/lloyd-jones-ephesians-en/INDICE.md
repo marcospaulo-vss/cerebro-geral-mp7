@@ -185,7 +185,7 @@ atualizado: 2026-11-10
 | 174 | [Common and Special Grace - A Sermon on Ephesians 6:10-13](174-common-and-special-grace-a-sermon-on-ephesians-6-10-13.md) | 48:15 | 7.485 | Legenda automática do YouTube (en-orig) |
 | 175 | [The Strong Man Disarmed - A Sermon on Ephesians 6:10-13](175-the-strong-man-disarmed-a-sermon-on-ephesians-6-10-13.md) | 42:51 | 6.229 | Legenda automática do YouTube (en-orig) |
 | 176 | [The Christian and the Devil - A Sermon on Ephesians 6:10-13](176-the-christian-and-the-devil-a-sermon-on-ephesians-6-10-13.md) | 45:35 | 6.870 | Legenda automática do YouTube (en-orig) |
-| 177 | Schism in the Church (1) - A Sermon on Ephesians 6:10-13 | 48:09 | na fila | |
+| 177 | [Schism in the Church (1) - A Sermon on Ephesians 6:10-13](177-schism-in-the-church-1-a-sermon-on-ephesians-6-10-13.md) | 48:09 | 7.535 | Legenda automática do YouTube (en-orig) |
 | 178 | Schism in the Church (2) - A Sermon on Ephesians 6:10-13 | 47:59 | na fila | |
 | 179 | Cults - A Sermon on Ephesians 6:10-13 | 43:29 | na fila | |
 | 180 | Counterfeits - A Sermon on Ephesians 6:10-13 | 50:27 | na fila | |
