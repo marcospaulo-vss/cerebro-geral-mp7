@@ -1267,7 +1267,8 @@
   "GwpkqjYxlmw",
   "P4uxpS287qI",
   "Is04mbYi1t8",
-  "4YUIok4SvmQ"
+  "4YUIok4SvmQ",
+  "gIm8ljyAW6U"
  ],
  "historico": [
   {
@@ -15183,6 +15184,17 @@
    "palavras": 6807,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/096-the-greatness-and-power-of-god-a-sermon-on-ephesians-3-20-21.md",
+   "commit": "73459360"
+  },
+  {
+   "id": "gIm8ljyAW6U",
+   "tag": "#LJEE097",
+   "titulo": "Practical Application of Doctrine - A Sermon on Ephesians 4:1",
+   "fim": "2026-11-10 13:41:38",
+   "segundos": 8.0,
+   "palavras": 6157,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/097-practical-application-of-doctrine-a-sermon-on-ephesians-4-1.md",
    "commit": ""
   }
  ],
@@ -15511,13 +15523,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "4YUIok4SvmQ",
-  "tag": "#LJEE096",
-  "titulo": "The Greatness and Power of God - A Sermon on Ephesians 3:20-21",
+  "msg_id": "gIm8ljyAW6U",
+  "tag": "#LJEE097",
+  "titulo": "Practical Application of Doctrine - A Sermon on Ephesians 4:1",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.0,
-  "inicio": "2026-11-10 13:41:10",
+  "size_mb": 77.5,
+  "inicio": "2026-11-10 13:41:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

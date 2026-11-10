@@ -105,7 +105,7 @@ atualizado: 2026-11-10
 | 94 | [All the Fullness of God - A Sermon on Ephesians 3:19](094-all-the-fullness-of-god-a-sermon-on-ephesians-3-19.md) | 46:19 | 6.492 | Legenda automática do YouTube (en-orig) |
 | 95 | [The Fullness Experienced - A Sermon on Ephesians 3:19](095-the-fullness-experienced-a-sermon-on-ephesians-3-19.md) | 49:25 | 6.720 | Legenda automática do YouTube (en-orig) |
 | 96 | [The Greatness and Power of God - A Sermon on Ephesians 3:20-21](096-the-greatness-and-power-of-god-a-sermon-on-ephesians-3-20-21.md) | 48:35 | 6.807 | Legenda automática do YouTube (en-orig) |
-| 97 | Practical Application of Doctrine - A Sermon on Ephesians 4:1 | 42:19 | na fila | |
+| 97 | [Practical Application of Doctrine - A Sermon on Ephesians 4:1](097-practical-application-of-doctrine-a-sermon-on-ephesians-4-1.md) | 42:19 | 6.157 | Legenda automática do YouTube (en-orig) |
 | 98 | Worthy of Our Calling - A Sermon on Ephesians 4:1-3 | 46:11 | na fila | |
 | 99 | Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3 | 47:45 | na fila | |
 | 100 | The Body of Christ - A Sermon on Ephesians 4:4-6 | 44:35 | na fila | |
