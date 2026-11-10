@@ -373,5 +373,5 @@ atualizado: 2026-11-10
 | 362 | [The Realm of Righteousness - A Sermon on Romans 14:17](362-the-realm-of-righteousness-a-sermon-on-romans-14-17.md) | 42:19 | 6.605 | Legenda automática do YouTube (en-orig) |
 | 363 | [Peace in the Holy Spirit - A Sermon on Romans 14:17](363-peace-in-the-holy-spirit-a-sermon-on-romans-14-17.md) | 49:51 | 7.658 | Legenda automática do YouTube (en-orig) |
 | 364 | The Principles of The Faith – A Sermon on Romans 14:17 | 42:49 | na fila | |
-| 365 | Kingdom of Righteousness – A Sermon on Romans 14:17 | 58:01 | na fila | |
+| 365 | [Kingdom of Righteousness – A Sermon on Romans 14:17](365-kingdom-of-righteousness-a-sermon-on-romans-14-17.md) | 58:01 | 9.238 | Legenda automática do YouTube (en-orig) |
 | 366 | The Message of the Bible – A Sermon on Romans 15:4 | 58:47 | na fila | |

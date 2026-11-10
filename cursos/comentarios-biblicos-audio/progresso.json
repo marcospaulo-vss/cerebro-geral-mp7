@@ -1170,7 +1170,8 @@
   "PDnFktTRhZE",
   "zKIqV-O3-gg",
   "PeMNGO9cgK8",
-  "i0pr51rivpw"
+  "i0pr51rivpw",
+  "pfpCp9M2o4U"
  ],
  "historico": [
   {
@@ -14019,6 +14020,17 @@
    "palavras": 7658,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/363-peace-in-the-holy-spirit-a-sermon-on-romans-14-17.md",
+   "commit": "67e945d6"
+  },
+  {
+   "id": "pfpCp9M2o4U",
+   "tag": "#LJRE365",
+   "titulo": "Kingdom of Righteousness – A Sermon on Romans 14:17",
+   "fim": "2026-11-10 13:07:46",
+   "segundos": 10.8,
+   "palavras": 9238,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/365-kingdom-of-righteousness-a-sermon-on-romans-14-17.md",
    "commit": ""
   }
  ],
@@ -14339,19 +14351,20 @@
   "YGI_-ZTGnBs": true,
   "_D1mlKujEAE": true,
   "XjiythjYhPo": true,
-  "ZkRklXYn_Xw": true
+  "ZkRklXYn_Xw": true,
+  "AeVqdmx8cPE": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "i0pr51rivpw",
-  "tag": "#LJRE363",
-  "titulo": "Peace in the Holy Spirit - A Sermon on Romans 14:17",
+  "msg_id": "pfpCp9M2o4U",
+  "tag": "#LJRE365",
+  "titulo": "Kingdom of Righteousness – A Sermon on Romans 14:17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.3,
-  "inicio": "2026-11-10 13:07:00",
+  "size_mb": 106.2,
+  "inicio": "2026-11-10 13:07:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
