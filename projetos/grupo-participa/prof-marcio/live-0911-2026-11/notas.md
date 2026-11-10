@@ -1,6 +1,6 @@
 ---
 tipo: notas
-atualizado: 2026-11-07
+atualizado: 2026-11-10
 ---
 
 # Live de Encerramento do Método Perfeito, 09/11/2026, 19h
