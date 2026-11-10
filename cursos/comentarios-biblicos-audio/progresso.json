@@ -1068,7 +1068,8 @@
   "ttq3OIk7FEU",
   "aQR1XBCpOSY",
   "T36LFDmes_U",
-  "ashQZc9kzL8"
+  "ashQZc9kzL8",
+  "uq0jeWJZqag"
  ],
  "historico": [
   {
@@ -12795,6 +12796,17 @@
    "palavras": 9479,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/258-the-gospel-of-peace-a-sermon-on-romans-10-15.md",
+   "commit": "8a840f42"
+  },
+  {
+   "id": "uq0jeWJZqag",
+   "tag": "#LJRE259",
+   "titulo": "Introduction - A Sermon on Romans 11:1-36",
+   "fim": "2026-11-10 12:26:36",
+   "segundos": 9.6,
+   "palavras": 6885,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/259-introduction-a-sermon-on-romans-11-1-36.md",
    "commit": ""
   }
  ],
@@ -13118,13 +13130,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ashQZc9kzL8",
-  "tag": "#LJRE258",
-  "titulo": "The Gospel of Peace – A Sermon on Romans 10:15",
+  "msg_id": "uq0jeWJZqag",
+  "tag": "#LJRE259",
+  "titulo": "Introduction - A Sermon on Romans 11:1-36",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 110.8,
-  "inicio": "2026-11-10 12:26:06",
+  "size_mb": 83.3,
+  "inicio": "2026-11-10 12:26:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
