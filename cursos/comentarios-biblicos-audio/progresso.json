@@ -793,7 +793,8 @@
   "oVMq3o5GbXo",
   "TYhqLQ8skyQ",
   "x9OPjrUyhbQ",
-  "A3yf2si4pPs"
+  "A3yf2si4pPs",
+  "MdReSLSYiDw"
  ],
  "historico": [
   {
@@ -9495,6 +9496,17 @@
    "palavras": 822,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/010-biblia-em-audio-thompson-mateus-capitulo-10.md",
+   "commit": "e590c2eb"
+  },
+  {
+   "id": "MdReSLSYiDw",
+   "tag": "#BTMT011",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus : Capítulo 11",
+   "fim": "2026-11-10 10:29:09",
+   "segundos": 10.1,
+   "palavras": 617,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/011-biblia-em-audio-thompson-mateus-capitulo-11.md",
    "commit": ""
   }
  ],
@@ -9817,13 +9829,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "A3yf2si4pPs",
-  "tag": "#BTMT010",
-  "titulo": "Biblia em Áudio - Thompson - Mateus: Capítulo 10",
+  "msg_id": "MdReSLSYiDw",
+  "tag": "#BTMT011",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus : Capítulo 11",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 14.1,
-  "inicio": "2026-11-10 10:28:36",
+  "size_mb": 11.0,
+  "inicio": "2026-11-10 10:28:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

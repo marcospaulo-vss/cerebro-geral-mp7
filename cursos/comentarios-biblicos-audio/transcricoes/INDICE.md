@@ -25,7 +25,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Hernandes Dias Lopes · Comentários Expositivos Hagnos](pt/hernandes-comentarios-expositivos/INDICE.md) | pt | Maria Alice Stoppa Audiobook | 28 / 28 | 13.0 | 112.441 |
 | [Calvino · Comentário de Salmos (trechos)](pt/calvino-salmos/INDICE.md) | pt | Claudio Lima | 7 / 7 | 6.9 | 41.732 |
 | [John Owen · Leituras (A Glória de Cristo)](pt/john-owen-pt/INDICE.md) | pt | Pr. Moisés Câmara | 22 / 22 | 4.2 | 37.407 |
-| [Bíblia Thompson · Mateus](pt/biblia-thompson-mateus/INDICE.md) | pt | Fernanda Reis: Essência | 10 / 28 | 3.5 | 6.276 |
+| [Bíblia Thompson · Mateus](pt/biblia-thompson-mateus/INDICE.md) | pt | Fernanda Reis: Essência | 11 / 28 | 3.5 | 6.893 |
 | Lloyd-Jones · Romans (sermões originais) | en | MLJ Trust | 0 / 366 | 304.0 | 0 |
 | Lloyd-Jones · Ephesians (sermões originais) | en | MLJ Trust | 0 / 231 | 180.2 | 0 |
 | Lloyd-Jones · Preaching and Preachers (palestras originais) | en | MLJ Trust | 0 / 18 | 16.6 | 0 |
