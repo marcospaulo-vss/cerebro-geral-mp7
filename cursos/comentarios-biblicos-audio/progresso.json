@@ -1441,7 +1441,8 @@
   "gEpsXC2LM1Y",
   "QMQESKN2M1w",
   "17C6cYT4cUE",
-  "jrUEHdZ3cgM"
+  "jrUEHdZ3cgM",
+  "dRf57JWIKsE"
  ],
  "historico": [
   {
@@ -17271,6 +17272,17 @@
    "palavras": 10437,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/002-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-.md",
+   "commit": "422164bd"
+  },
+  {
+   "id": "dRf57JWIKsE",
+   "tag": "#LVTD001",
+   "titulo": "The Treasury of David, Vol. 3 (Abridged) by Charles H. SPURGEON Part 1/2 | Full Audio Book",
+   "fim": "2026-11-10 14:52:20",
+   "segundos": 12.3,
+   "palavras": 71008,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-treasury-en/001-the-treasury-of-david-vol-3-abridged-by-charles-h-spurgeon-part-1-2-fu.md",
    "commit": ""
   }
  ],
@@ -17602,13 +17614,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jrUEHdZ3cgM",
-  "tag": "#LVOW002",
-  "titulo": "Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part 2/2 | Full Audio Book",
-  "modulo": "John Owen · Hebreus 8 (LibriVox)",
+  "msg_id": "dRf57JWIKsE",
+  "tag": "#LVTD001",
+  "titulo": "The Treasury of David, Vol. 3 (Abridged) by Charles H. SPURGEON Part 1/2 | Full Audio Book",
+  "modulo": "Spurgeon · The Treasury of David (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 107.7,
-  "inicio": "2026-11-10 14:51:47",
+  "size_mb": 814.0,
+  "inicio": "2026-11-10 14:52:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
