@@ -98,7 +98,7 @@ atualizado: 2026-11-10
 | 87 | [Grounded in Love - A Sermon on Ephesians 3:17](087-grounded-in-love-a-sermon-on-ephesians-3-17.md) | 44:21 | 6.318 | Legenda automática do YouTube (en-orig) |
 | 88 | [Able to Comprehend - A Sermon on Ephesians 3:18-19](088-able-to-comprehend-a-sermon-on-ephesians-3-18-19.md) | 47:05 | 6.644 | Legenda automática do YouTube (en-orig) |
 | 89 | [Breadth. Length. Depth. Height - A Sermon on Ephesians 3:18-19](089-breadth-length-depth-height-a-sermon-on-ephesians-3-18-19.md) | 46:17 | 6.141 | Legenda automática do YouTube (en-orig) |
-| 90 | Knowing the Love of Christ - A Sermon on Ephesians 3:18-19 | 48:57 | na fila | |
+| 90 | [Knowing the Love of Christ - A Sermon on Ephesians 3:18-19](090-knowing-the-love-of-christ-a-sermon-on-ephesians-3-18-19.md) | 48:57 | 5.983 | Legenda automática do YouTube (en-orig) |
 | 91 | Experimental Christianity - A Sermon on Ephesians 3:18-19 | 44:59 | na fila | |
 | 92 | Seeking to Comprehend - A Sermon on Ephesians 3:19 | 43:23 | na fila | |
 | 93 | Preparing for the Guest - A Sermon on Ephesians 3:19 | 46:07 | na fila | |
