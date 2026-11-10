@@ -1330,7 +1330,8 @@
   "GyETEkNy-uk",
   "H6SwscUYPM0",
   "U4v8J01cKws",
-  "hcIRcd8NW2I"
+  "hcIRcd8NW2I",
+  "APXs0tR-GF4"
  ],
  "historico": [
   {
@@ -15939,6 +15940,17 @@
    "palavras": 7006,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/160-godly-upbringing-a-sermon-on-ephesians-6-1-4.md",
+   "commit": "32dd68ff"
+  },
+  {
+   "id": "APXs0tR-GF4",
+   "tag": "#LJEE161",
+   "titulo": "Things that are God's - A Sermon on Ephesians 6:5-9",
+   "fim": "2026-11-10 14:03:47",
+   "segundos": 8.0,
+   "palavras": 6901,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/161-things-that-are-god-s-a-sermon-on-ephesians-6-5-9.md",
    "commit": ""
   }
  ],
@@ -16268,13 +16280,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hcIRcd8NW2I",
-  "tag": "#LJEE160",
-  "titulo": "Godly Upbringing - A Sermon on Ephesians 6:1-4",
+  "msg_id": "APXs0tR-GF4",
+  "tag": "#LJEE161",
+  "titulo": "Things that are God's - A Sermon on Ephesians 6:5-9",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.9,
-  "inicio": "2026-11-10 14:03:19",
+  "size_mb": 88.1,
+  "inicio": "2026-11-10 14:03:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
