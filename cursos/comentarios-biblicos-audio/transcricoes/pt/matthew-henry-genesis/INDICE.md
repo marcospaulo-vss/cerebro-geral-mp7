@@ -115,7 +115,7 @@ atualizado: 2026-11-10
 | 104 | [A Conversa de Abraão com Deus (Gn 18.16-22) - Matthew Henry (1662 - 1714)](104-a-conversa-de-abraao-com-deus-gn-18-16-22-matthew-henry-1662-1714.md) | 14:16 | 1.525 | Whisper local (large-v3-turbo) |
 | 105 | [A Intercessão de Abraão por Sodoma (Gn 18.23-33) - Matthew Henry (1662 -  1714)](105-a-intercessao-de-abraao-por-sodoma-gn-18-23-33-matthew-henry-1662-1714.md) | 17:30 | 1.849 | Legenda automática do YouTube (pt-orig) |
 | 106 | [Ló Hospeda Anjos (Gn 19.1-3) - Matthew Henry (1662 - 1714)](106-lo-hospeda-anjos-gn-19-1-3-matthew-henry-1662-1714.md) | 06:29 | 601 | Whisper local (large-v3-turbo) |
-| 107 | O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714) | 12:19 | na fila | |
+| 107 | [O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714)](107-o-assalto-a-casa-de-lo-gn-19-4-11-matthew-henry-1662-1714.md) | 12:19 | 1.265 | Whisper local (large-v3-turbo) |
 | 108 | Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714) | 06:57 | na fila | |
 | 109 | A Saída de Ló de Sodoma (Gn 19.15-23) - Matthew Henry (1662 - 1714) | 10:38 | na fila | |
 | 110 | A Destruição de Sodoma e Gomorra (Gn 19.24,25) - Matthew Henry (1662 - 1714) | 08:11 | na fila | |
