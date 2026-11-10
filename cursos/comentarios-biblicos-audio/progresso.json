@@ -1293,7 +1293,8 @@
   "rpejtwgxYGE",
   "pcQbqeSfwE4",
   "GUOHR1yUBG0",
-  "fOaX3BeRASI"
+  "fOaX3BeRASI",
+  "J3SD-FMflnE"
  ],
  "historico": [
   {
@@ -15495,6 +15496,17 @@
    "palavras": 6960,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/123-when-not-to-pray-but-to-act-a-sermon-on-ephesians-4-22-24.md",
+   "commit": "a466c675"
+  },
+  {
+   "id": "J3SD-FMflnE",
+   "tag": "#LJEE124",
+   "titulo": "Renewed in the Spirit of the Mind - A Sermon on Ephesians 4:23",
+   "fim": "2026-11-10 13:50:53",
+   "segundos": 8.1,
+   "palavras": 6837,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/124-renewed-in-the-spirit-of-the-mind-a-sermon-on-ephesians-4-23.md",
    "commit": ""
   }
  ],
@@ -15824,13 +15836,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fOaX3BeRASI",
-  "tag": "#LJEE123",
-  "titulo": "When Not to Pray, but to Act - A Sermon on Ephesians 4:22-24",
+  "msg_id": "J3SD-FMflnE",
+  "tag": "#LJEE124",
+  "titulo": "Renewed in the Spirit of the Mind - A Sermon on Ephesians 4:23",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.5,
-  "inicio": "2026-11-10 13:50:26",
+  "size_mb": 84.4,
+  "inicio": "2026-11-10 13:50:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
