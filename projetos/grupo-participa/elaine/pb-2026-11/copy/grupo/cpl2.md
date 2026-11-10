@@ -22,7 +22,7 @@ Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTub
 |---|---|---|---|---|
 | 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | pb_cpl2_hoje_gente |
 | 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | pb_cpl2_enquete_gente |
-| 15h | Vídeo: o número revelado hoje | comente **QUE NÚMERO É ESSE?** | cpl2-grupo-02b | vídeo (ou pb_cpl2_numero_gente) |
+| 15h | Vídeo: O Número | comente **QUE NÚMERO É ESSE?** | cpl2-grupo-02b | pb_cpl2_video_numero.mp4 |
 | 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | pb_cpl2_familia_gente |
 | 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | pb_cpl2_1hora_gente |
 | 19h | A sala está aberta | escreva **CHEGUEI** no chat | cpl2-grupo-04b | pb_cpl2_sala_gente |
@@ -71,26 +71,20 @@ Antes, responda na enquete aqui embaixo 👇
 - Sei mais ou menos
 - Nunca tinha pensado nisso
 
-## CPL2-GRUPO-02B · 15h · Vídeo: o número que vai ser revelado · QUE NÚMERO É ESSE?
+## CPL2-GRUPO-02B · 15h · Vídeo: O Número · QUE NÚMERO É ESSE?
 
-- Vídeo do time sobre a calculadora (o Marcos Paulo manda); sem vídeo, vai com a arte da calculadora
+- Vídeo: pb_cpl2_video_numero.mp4 (vídeo do time, 1min42, sem fala; mandado pelo Marcos Paulo às 14h16; versão comprimida de 9 MB para o WhatsApp)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-02b
 
 Dá o play 🎥
 
-Existe um número que quase ninguém conta antes da hora: quanto o inventário tira do que uma família construiu. Hoje à noite a gente revela que número é esse, com a calculadora do inventário, e ela só é liberada para quem estiver ao vivo. 🧮
+Toda família tem um número. Quase nenhuma conhece o seu.
+
+Hoje, às 19h30, no Encontro 2, a gente revela *que número é esse*. E quem estiver ao vivo recebe a *calculadora do inventário* 🧮
 
 1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl2-grupo-02b
 
 2️⃣ No chat do vídeo, comente *QUE NÚMERO É ESSE?*
-
-**Roteiro sugerido para o vídeo (30 a 45 s, quem grava fala para a câmera):**
-
-1. Gancho (0 a 5 s): "Você sabe quanto a sua família perderia se precisasse fazer um inventário amanhã?"
-2. Problema (5 a 15 s): "Imposto, custas, honorários, avaliação dos bens. A maioria das famílias só descobre esse valor no pior momento, quando não dá mais para mudar nada."
-3. A calculadora (15 a 30 s): "Hoje, às 19h30, no segundo encontro do Seminário Patrimônio Brasil, a gente libera a calculadora do inventário. Ela mostra, no centavo, quanto ficaria pelo caminho na realidade da sua família."
-4. Condição (30 a 38 s): "Mas ela só é liberada dentro do encontro, para quem estiver ao vivo."
-5. Ação (38 a 45 s): "Ative o lembrete agora e já comente no chat: QUE NÚMERO É ESSE?"
 
 ## CPL2-GRUPO-03 · 17h · Chame quem decide junto · 🔥
 

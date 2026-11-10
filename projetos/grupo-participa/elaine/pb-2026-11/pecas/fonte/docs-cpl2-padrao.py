@@ -14,7 +14,7 @@ GRUPO_NOME = '🔴 HOJE DIA 2 ÀS 19H30 | Patrimônio Brasil VIP'
 P = {
  'CPL2-GRUPO-01': ('grupo', [52], '12:00', 'pb_cpl2_hoje_calc.jpg', '19_-jJ9DeqxHL7Q86Gik2bVIZpY-KosyF', 'Enviado às 12h14 (VIP e GERAL, conta 1203)', 'comente ESTOU INDO'),
  'CPL2-GRUPO-01B': ('grupo', [53], '13:30', 'pb_cpl2_enquete_gente.jpg', '1XvSUcOH1SaJ6Zj7lv4nNQKbUn_EGxD02', 'Em revisão', 'responda a enquete'),
- 'CPL2-GRUPO-02B': ('grupo', [55], '15:00', 'pb_cpl2_numero_gente.jpg', '1yNGjgg5DzpTkykV-1dMmGFI9ZAxgJoCX', 'Em revisão (vai com o vídeo do time, se chegar)', 'comente QUE NÚMERO É ESSE?'),
+ 'CPL2-GRUPO-02B': ('grupo', [55], '15:00', 'pb_cpl2_video_numero_capa.jpg', '1H1K_716_tIJsCKoadMVipuWfWzforwvL', 'Em revisão · vídeo pb_cpl2_video_numero.mp4 (1min42)', 'comente QUE NÚMERO É ESSE?'),
  'CPL2-GRUPO-03': ('grupo', [56], '17:00', 'pb_cpl2_familia_gente.jpg', '1L6LBkOWM6TzQF0Y3zr_EvRO0r46mfSqq', 'Em revisão', 'mande para quem decide junto + reaja com 🔥'),
  'CPL2-GRUPO-04': ('grupo', [57], '18:30', 'pb_cpl2_1hora_gente.jpg', '1MJPg3d4ahBgcJpVzKupTcXi2Pkm5iNlI', 'Em revisão', 'comente AGUARDANDO'),
  'CPL2-GRUPO-04B': ('grupo', [58], '19:00', 'pb_cpl2_sala_gente.jpg', '1mm7ZIgkXH0k4HuEsj6ExlC2QUwpk-ENq', 'Em revisão', 'escreva CHEGUEI no chat'),
@@ -53,6 +53,8 @@ t4 = A['CPL2-API-04, 05 e 06'][1].split('\n\nRodapé')[0].strip()
 for c in ('CPL2-API-04', 'CPL2-API-05', 'CPL2-API-06'): api_txt[c] = t4
 tmp = sys.argv[1]; os.makedirs(tmp, exist_ok=True)
 prev = []
+SO = [a for a in sys.argv[2:] if a.startswith('CPL2-')]
+if SO: P = {k: v for k, v in P.items() if k in SO}
 for cod, (canal, ls, hora, arte, drive, st, cta) in P.items():
     pid = 'previa_' + cod.lower()
     if canal == 'grupo':
@@ -101,7 +103,7 @@ for cod, (canal, ls, hora, arte, drive, st, cta) in P.items():
              ('Arte', arte), ('Pedido de engajamento', cta), ('Status', st)] + ([('Template', TPL[cod][0] + ' (Utilidade)')] if canal == 'api' else [])
     h = f'<h1>{html.escape(tit)}</h1><table border="1" cellpadding="5">' + ''.join(f'<tr><td><b>{a}</b></td><td>{html.escape(b)}</td></tr>' for a, b in ficha) + '</table>'
     h += f'<h2>{TIT_PREV[canal]}</h2><p><img src="{GIST}previa_{cod.lower()}.jpg" width="{470 if canal == "email" else 300}"></p><p style="color:#888">Nome de exemplo: Maria.</p>'
-    h += f'<h2>Arte do envio</h2><p><img src="{GIST}{arte}" width="320"></p><p><a href="https://drive.google.com/file/d/{drive}/view">Abrir a arte no Drive</a> (1080 × 1350)</p>'
+    h += f'<h2>Arte do envio</h2><p><img src="{GIST}{arte}" width="320"></p><p><a href="https://drive.google.com/file/d/{drive}/view">' + ('Abrir o vídeo no Drive</a> (1min42, 9 MB)' if arte.endswith('_capa.jpg') else 'Abrir a arte no Drive</a> (1080 × 1350)') + '</p>'
     h += '<h2>Copy</h2>' + bloco(copy)
     if e: h += '<p><b>Enquete (logo depois da arte):</b> ' + html.escape(e[0]) + '</p><ul>' + ''.join(f'<li>{html.escape(o)}</li>' for o in e[1]) + '</ul>'
     if cod == 'CPL2-GRUPO-02B':
