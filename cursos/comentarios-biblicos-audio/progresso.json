@@ -1298,7 +1298,8 @@
   "u_qIw2OMfZ8",
   "hqnUEXjwKTc",
   "07sU1BmNzkY",
-  "goLwR87HADo"
+  "goLwR87HADo",
+  "AirdCxH9XHA"
  ],
  "historico": [
   {
@@ -15555,6 +15556,17 @@
    "palavras": 6952,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/128-sinful-and-righteous-anger-a-sermon-on-ephesians-4-20-27.md",
+   "commit": "00a9ff4e"
+  },
+  {
+   "id": "AirdCxH9XHA",
+   "tag": "#LJEE129",
+   "titulo": "Not Stealing, but Labouring - A Sermon on Ephesians 4:28",
+   "fim": "2026-11-10 13:52:36",
+   "segundos": 8.3,
+   "palavras": 6863,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/129-not-stealing-but-labouring-a-sermon-on-ephesians-4-28.md",
    "commit": ""
   }
  ],
@@ -15884,13 +15896,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "goLwR87HADo",
-  "tag": "#LJEE128",
-  "titulo": "Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27",
+  "msg_id": "AirdCxH9XHA",
+  "tag": "#LJEE129",
+  "titulo": "Not Stealing, but Labouring - A Sermon on Ephesians 4:28",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.0,
-  "inicio": "2026-11-10 13:52:08",
+  "size_mb": 88.2,
+  "inicio": "2026-11-10 13:52:28",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
