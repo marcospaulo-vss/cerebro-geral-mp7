@@ -1285,7 +1285,8 @@
   "dtMEiwsWRpc",
   "LysValUBHb4",
   "1jdmVXFDCuQ",
-  "jR2DLAAYSPg"
+  "jR2DLAAYSPg",
+  "BXswdCXbb-c"
  ],
  "historico": [
   {
@@ -15399,6 +15400,17 @@
    "palavras": 7235,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/114-speaking-the-truth-in-love-a-sermon-on-ephesians-4-15.md",
+   "commit": "4002a104"
+  },
+  {
+   "id": "BXswdCXbb-c",
+   "tag": "#LJEE115",
+   "titulo": "Growing Up - A Sermon on Ephesians 4:14-16",
+   "fim": "2026-11-10 13:47:50",
+   "segundos": 9.6,
+   "palavras": 6661,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/115-growing-up-a-sermon-on-ephesians-4-14-16.md",
    "commit": ""
   }
  ],
@@ -15727,13 +15739,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jR2DLAAYSPg",
-  "tag": "#LJEE114",
-  "titulo": "Speaking the Truth in Love - A Sermon on Ephesians 4:15",
+  "msg_id": "BXswdCXbb-c",
+  "tag": "#LJEE115",
+  "titulo": "Growing Up - A Sermon on Ephesians 4:14-16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.5,
-  "inicio": "2026-11-10 13:47:21",
+  "size_mb": 85.1,
+  "inicio": "2026-11-10 13:47:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
