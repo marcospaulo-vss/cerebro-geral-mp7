@@ -1082,7 +1082,8 @@
   "JbPh83Ih6xA",
   "YjZOqg2-Veo",
   "NG3OTMHm0mI",
-  "BeA3X8h28hY"
+  "BeA3X8h28hY",
+  "-cBGiikfnMo"
  ],
  "historico": [
   {
@@ -12963,6 +12964,17 @@
    "palavras": 6436,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/272-none-should-boast-a-sermon-on-romans-11-18-22.md",
+   "commit": "ad0b0186"
+  },
+  {
+   "id": "-cBGiikfnMo",
+   "tag": "#LJRE273",
+   "titulo": "Pride - A Sermon on Romans 11:18-22",
+   "fim": "2026-11-10 12:31:28",
+   "segundos": 10.2,
+   "palavras": 7460,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/273-pride-a-sermon-on-romans-11-18-22.md",
    "commit": ""
   }
  ],
@@ -13286,13 +13298,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "BeA3X8h28hY",
-  "tag": "#LJRE272",
-  "titulo": "None Should Boast - A Sermon on Romans 11:18-22",
+  "msg_id": "-cBGiikfnMo",
+  "tag": "#LJRE273",
+  "titulo": "Pride - A Sermon on Romans 11:18-22",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.6,
-  "inicio": "2026-11-10 12:30:57",
+  "size_mb": 91.0,
+  "inicio": "2026-11-10 12:31:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
