@@ -1109,7 +1109,8 @@
   "T_vtUmc2PNw",
   "ry67_DnG9gI",
   "fHSJBOlzyTg",
-  "mJGNbJ4lR00"
+  "mJGNbJ4lR00",
+  "AmEpqe8VXaE"
  ],
  "historico": [
   {
@@ -13287,6 +13288,17 @@
    "palavras": 7905,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/299-all-by-grace-a-sermon-on-romans-12-3.md",
+   "commit": "dbadbe5c"
+  },
+  {
+   "id": "AmEpqe8VXaE",
+   "tag": "#LJRE300",
+   "titulo": "Gifts in the Church - A Sermon on Romans 12:3-5",
+   "fim": "2026-11-10 12:40:44",
+   "segundos": 8.9,
+   "palavras": 7454,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/300-gifts-in-the-church-a-sermon-on-romans-12-3-5.md",
    "commit": ""
   }
  ],
@@ -13610,13 +13622,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mJGNbJ4lR00",
-  "tag": "#LJRE299",
-  "titulo": "All By Grace - A Sermon on Romans 12:3",
+  "msg_id": "AmEpqe8VXaE",
+  "tag": "#LJRE300",
+  "titulo": "Gifts in the Church - A Sermon on Romans 12:3-5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.2,
-  "inicio": "2026-11-10 12:40:14",
+  "size_mb": 91.0,
+  "inicio": "2026-11-10 12:40:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
