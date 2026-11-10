@@ -1077,7 +1077,8 @@
   "Z-2Vx34kt04",
   "IihF2LlIhY4",
   "FLHlZ7kE2UE",
-  "FWoMPGMXHwI"
+  "FWoMPGMXHwI",
+  "MmCLpw7EdF0"
  ],
  "historico": [
   {
@@ -12903,6 +12904,17 @@
    "palavras": 7251,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/267-lessons-from-the-jews-a-sermon-on-romans-11-11-12.md",
+   "commit": "7431cb88"
+  },
+  {
+   "id": "MmCLpw7EdF0",
+   "tag": "#LJRE268",
+   "titulo": "Apostle to the Gentiles - A Sermon on Romans 11:13-15",
+   "fim": "2026-11-10 12:29:45",
+   "segundos": 10.4,
+   "palavras": 7068,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/268-apostle-to-the-gentiles-a-sermon-on-romans-11-13-15.md",
    "commit": ""
   }
  ],
@@ -13226,13 +13238,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FWoMPGMXHwI",
-  "tag": "#LJRE267",
-  "titulo": "Lessons from the Jews - A Sermon on Romans 11:11-12",
+  "msg_id": "MmCLpw7EdF0",
+  "tag": "#LJRE268",
+  "titulo": "Apostle to the Gentiles - A Sermon on Romans 11:13-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.4,
-  "inicio": "2026-11-10 12:29:14",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 12:29:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
