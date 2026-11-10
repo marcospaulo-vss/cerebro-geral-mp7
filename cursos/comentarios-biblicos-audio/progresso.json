@@ -712,7 +712,8 @@
   "Yk7IdD6VMZo",
   "OZftyj2m94Y",
   "wETSOjZ42To",
-  "TnQ__kRdqDM"
+  "TnQ__kRdqDM",
+  "f8brEVfXNSg"
  ],
  "historico": [
   {
@@ -8523,6 +8524,17 @@
    "palavras": 6289,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/001-a-primazia-da-pregacao-capitulo-1-d-martyn-lloyd-jones.md",
+   "commit": "5e99f283"
+  },
+  {
+   "id": "f8brEVfXNSg",
+   "tag": "#LJPP002",
+   "titulo": "Não há Substitutos - (Capítulo 2) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:51:53",
+   "segundos": 8.8,
+   "palavras": 7519,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/002-nao-ha-substitutos-capitulo-2-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8845,13 +8857,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TnQ__kRdqDM",
-  "tag": "#LJPP001",
-  "titulo": "A Primazia da Pregação (Capítulo 1) - D. Martyn Lloyd-Jones",
+  "msg_id": "f8brEVfXNSg",
+  "tag": "#LJPP002",
+  "titulo": "Não há Substitutos - (Capítulo 2) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 80.6,
-  "inicio": "2026-11-10 09:51:25",
+  "size_mb": 90.8,
+  "inicio": "2026-11-10 09:51:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

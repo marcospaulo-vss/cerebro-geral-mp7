@@ -10,7 +10,7 @@ atualizado: 2026-11-10
 | # | Vídeo | Duração | Palavras | Origem |
 |---|---|---|---|---|
 | 1 | [A Primazia da Pregação (Capítulo 1) - D. Martyn Lloyd-Jones](001-a-primazia-da-pregacao-capitulo-1-d-martyn-lloyd-jones.md) | 44:01 | 6.289 | Legenda automática do YouTube (pt-orig) |
-| 2 | Não há Substitutos - (Capítulo 2) - D. Martyn Lloyd-Jones | 49:35 | na fila | |
+| 2 | [Não há Substitutos - (Capítulo 2) - D. Martyn Lloyd-Jones](002-nao-ha-substitutos-capitulo-2-d-martyn-lloyd-jones.md) | 49:35 | 7.519 | Legenda automática do YouTube (pt-orig) |
 | 3 | O Sermão e a Pregação - (Capítulo 3) - D. Martyn Lloyd-Jones | 50:04 | na fila | |
 | 4 | A Forma do Sermão - (Capítulo 4) - D. Martym Lloyd-Jones | 43:10 | na fila | |
 | 5 | O Ato da Pregação - (Capítulo 5) - D. Martyn Lloyd-Jones | 47:56 | na fila | |
