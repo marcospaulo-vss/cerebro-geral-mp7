@@ -1321,7 +1321,8 @@
   "RrpAQeuwV3U",
   "7uXpm7WSTR0",
   "5DPPnwwnylc",
-  "iwXTuUQCL2A"
+  "iwXTuUQCL2A",
+  "4bm-17tWKWk"
  ],
  "historico": [
   {
@@ -15831,6 +15832,17 @@
    "palavras": 7520,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/151-the-order-of-creation-a-sermon-on-ephesians-5-22-24.md",
+   "commit": "6c55ac34"
+  },
+  {
+   "id": "4bm-17tWKWk",
+   "tag": "#LJEE152",
+   "titulo": "The Analogy of the Body - A Sermon on Ephesians 5:22-24",
+   "fim": "2026-11-10 14:00:41",
+   "segundos": 10.6,
+   "palavras": 7723,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/152-the-analogy-of-the-body-a-sermon-on-ephesians-5-22-24.md",
    "commit": ""
   }
  ],
@@ -16160,13 +16172,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "iwXTuUQCL2A",
-  "tag": "#LJEE151",
-  "titulo": "The Order of Creation - A Sermon on Ephesians 5:22-24",
+  "msg_id": "4bm-17tWKWk",
+  "tag": "#LJEE152",
+  "titulo": "The Analogy of the Body - A Sermon on Ephesians 5:22-24",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.6,
-  "inicio": "2026-11-10 14:00:09",
+  "size_mb": 91.6,
+  "inicio": "2026-11-10 14:00:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
