@@ -1347,7 +1347,8 @@
   "7icERydWieY",
   "i-JhMZd5dy0",
   "Pjw7O-6oWzg",
-  "1Hx7-4DTsUw"
+  "1Hx7-4DTsUw",
+  "2zYFVjZtC08"
  ],
  "historico": [
   {
@@ -16143,6 +16144,17 @@
    "palavras": 7535,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/177-schism-in-the-church-1-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "a2cf10e5"
+  },
+  {
+   "id": "2zYFVjZtC08",
+   "tag": "#LJEE178",
+   "titulo": "Schism in the Church (2) - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:09:41",
+   "segundos": 9.2,
+   "palavras": 7646,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/178-schism-in-the-church-2-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16472,13 +16484,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "1Hx7-4DTsUw",
-  "tag": "#LJEE177",
-  "titulo": "Schism in the Church (1) - A Sermon on Ephesians 6:10-13",
+  "msg_id": "2zYFVjZtC08",
+  "tag": "#LJEE178",
+  "titulo": "Schism in the Church (2) - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.2,
-  "inicio": "2026-11-10 14:09:11",
+  "size_mb": 87.9,
+  "inicio": "2026-11-10 14:09:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
