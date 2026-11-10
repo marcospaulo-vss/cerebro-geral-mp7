@@ -799,7 +799,8 @@
   "jPm7tZ5fRAQ",
   "_AHOBa8ziz8",
   "fcaaD79HmCQ",
-  "pIHw4QCRiVI"
+  "pIHw4QCRiVI",
+  "pyi3PYHtp7w"
  ],
  "historico": [
   {
@@ -9567,6 +9568,17 @@
    "palavras": 610,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/016-biblia-em-audio-thompson-mateus-capitulo-16.md",
+   "commit": "e5f761ea"
+  },
+  {
+   "id": "pyi3PYHtp7w",
+   "tag": "#BTMT017",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 17",
+   "fim": "2026-11-10 10:31:07",
+   "segundos": 8.2,
+   "palavras": 548,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/017-biblia-em-audio-thompson-mateus-capitulo-17.md",
    "commit": ""
   }
  ],
@@ -9889,13 +9901,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pIHw4QCRiVI",
-  "tag": "#BTMT016",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 16",
+  "msg_id": "pyi3PYHtp7w",
+  "tag": "#BTMT017",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 17",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 10.3,
-  "inicio": "2026-11-10 10:30:39",
+  "size_mb": 9.9,
+  "inicio": "2026-11-10 10:30:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
