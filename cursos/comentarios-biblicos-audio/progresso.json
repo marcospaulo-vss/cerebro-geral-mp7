@@ -1240,7 +1240,8 @@
   "sbhX-A7GQv8",
   "hZqn_NGsorE",
   "cT5yu0zUS4Q",
-  "3lnmmht8HoI"
+  "3lnmmht8HoI",
+  "bTzIyhJ2KJ0"
  ],
  "historico": [
   {
@@ -14859,6 +14860,17 @@
    "palavras": 6505,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/069-the-growth-of-the-church-a-sermon-on-ephesians-2-20-22.md",
+   "commit": "df4bea67"
+  },
+  {
+   "id": "bTzIyhJ2KJ0",
+   "tag": "#LJEE070",
+   "titulo": "Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22",
+   "fim": "2026-11-10 13:32:13",
+   "segundos": 8.6,
+   "palavras": 6374,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/070-built-together-by-the-holy-spirit-a-sermon-on-ephesians-2-20-22.md",
    "commit": ""
   }
  ],
@@ -15187,13 +15199,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3lnmmht8HoI",
-  "tag": "#LJEE069",
-  "titulo": "The Growth of the Church - A Sermon on Ephesians 2:20-22",
+  "msg_id": "bTzIyhJ2KJ0",
+  "tag": "#LJEE070",
+  "titulo": "Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.3,
-  "inicio": "2026-11-10 13:31:45",
+  "size_mb": 84.3,
+  "inicio": "2026-11-10 13:32:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

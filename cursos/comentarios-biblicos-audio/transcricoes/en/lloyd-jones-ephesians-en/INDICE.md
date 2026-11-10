@@ -78,7 +78,7 @@ atualizado: 2026-11-10
 | 67 | [The Only Foundation - Ephesians 2:20-22](067-the-only-foundation-ephesians-2-20-22.md) | 45:11 | 6.264 | Legenda automática do YouTube (en-orig) |
 | 68 | [Fitly Framed Together - A Sermon on Ephesians 2:20-22](068-fitly-framed-together-a-sermon-on-ephesians-2-20-22.md) | 47:13 | 6.628 | Legenda automática do YouTube (en-orig) |
 | 69 | [The Growth of the Church - A Sermon on Ephesians 2:20-22](069-the-growth-of-the-church-a-sermon-on-ephesians-2-20-22.md) | 48:15 | 6.505 | Legenda automática do YouTube (en-orig) |
-| 70 | Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22 | 46:01 | na fila | |
+| 70 | [Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22](070-built-together-by-the-holy-spirit-a-sermon-on-ephesians-2-20-22.md) | 46:01 | 6.374 | Legenda automática do YouTube (en-orig) |
 | 71 | Parts of the Whole - A Sermon on Ephesians 2:20-22 | 46:13 | na fila | |
 | 72 | Personal Evangelism - A Sermon on Ephesians 2:20-22 | 45:15 | na fila | |
 | 73 | Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1 | 46:49 | na fila | |
