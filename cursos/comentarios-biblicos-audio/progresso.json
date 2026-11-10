@@ -902,7 +902,8 @@
   "x5k4evGLya8",
   "offVNElXDwE",
   "5mba5DayFbA",
-  "auSe03DTL54"
+  "auSe03DTL54",
+  "R0Oh0u3v4KM"
  ],
  "historico": [
   {
@@ -10803,6 +10804,17 @@
    "palavras": 8099,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/091-freed-from-the-tyranny-of-sin-a-sermon-on-romans-6-7.md",
+   "commit": "ae295a52"
+  },
+  {
+   "id": "R0Oh0u3v4KM",
+   "tag": "#LJRE092",
+   "titulo": "Christ's Death Unto Sin - A Sermon on Romans 6:8-10",
+   "fim": "2026-11-10 11:16:32",
+   "segundos": 10.8,
+   "palavras": 7337,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/092-christ-s-death-unto-sin-a-sermon-on-romans-6-8-10.md",
    "commit": ""
   }
  ],
@@ -11125,13 +11137,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "auSe03DTL54",
-  "tag": "#LJRE091",
-  "titulo": "Freed from the Tyranny of Sin - A Sermon on Romans 6:7",
+  "msg_id": "R0Oh0u3v4KM",
+  "tag": "#LJRE092",
+  "titulo": "Christ's Death Unto Sin - A Sermon on Romans 6:8-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 102.3,
-  "inicio": "2026-11-10 11:16:01",
+  "size_mb": 94.1,
+  "inicio": "2026-11-10 11:16:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
