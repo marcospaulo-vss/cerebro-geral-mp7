@@ -1171,7 +1171,8 @@
   "zKIqV-O3-gg",
   "PeMNGO9cgK8",
   "i0pr51rivpw",
-  "pfpCp9M2o4U"
+  "pfpCp9M2o4U",
+  "wziqLVnbpig"
  ],
  "historico": [
   {
@@ -14031,6 +14032,17 @@
    "palavras": 9238,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/365-kingdom-of-righteousness-a-sermon-on-romans-14-17.md",
+   "commit": "8968be90"
+  },
+  {
+   "id": "wziqLVnbpig",
+   "tag": "#LJRE366",
+   "titulo": "The Message of the Bible – A Sermon on Romans 15:4",
+   "fim": "2026-11-10 13:08:11",
+   "segundos": 11.0,
+   "palavras": 8632,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/366-the-message-of-the-bible-a-sermon-on-romans-15-4.md",
    "commit": ""
   }
  ],
@@ -14358,13 +14370,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pfpCp9M2o4U",
-  "tag": "#LJRE365",
-  "titulo": "Kingdom of Righteousness – A Sermon on Romans 14:17",
+  "msg_id": "wziqLVnbpig",
+  "tag": "#LJRE366",
+  "titulo": "The Message of the Bible – A Sermon on Romans 15:4",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 106.2,
-  "inicio": "2026-11-10 13:07:35",
+  "size_mb": 107.6,
+  "inicio": "2026-11-10 13:08:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
