@@ -32,6 +32,6 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Matthew Henry · Concise Commentary](en/matthew-henry-concise-en/INDICE.md) | en | God's Pillars | 3 / 3 | 13.6 | 121.270 |
 | [Matthew Henry · Acts e Matthew (LibriVox)](en/librivox-henry-en/INDICE.md) | en | LibriVox Audiobooks | 8 / 8 | 52.1 | 419.762 |
 | [Calvino · Romanos. Gálatas. Efésios. Filipenses. Colossenses (LibriVox)](en/librivox-calvin-en/INDICE.md) | en | LibriVox Audiobooks | 7 / 7 | 35.1 | 360.514 |
-| [Lutero · Gálatas e Gênesis (LibriVox)](en/librivox-luther-en/INDICE.md) | en | LibriVox Audiobooks | 1 / 4 | 29.3 | 65.811 |
+| [Lutero · Gálatas e Gênesis (LibriVox)](en/librivox-luther-en/INDICE.md) | en | LibriVox Audiobooks | 2 / 4 | 29.3 | 103.734 |
 | John Owen · Hebreus 8 (LibriVox) | en | LibriVox Audiobooks | 0 / 2 | 8.4 | 0 |
 | Spurgeon · The Treasury of David (LibriVox) | en | LibriVox Audiobooks | 0 / 15 | 84.4 | 0 |

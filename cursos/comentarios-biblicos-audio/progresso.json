@@ -1438,7 +1438,8 @@
   "wqvN2dMrUgs",
   "4ge1n4xsPSQ",
   "QRYryvXm42Q",
-  "gEpsXC2LM1Y"
+  "gEpsXC2LM1Y",
+  "QMQESKN2M1w"
  ],
  "historico": [
   {
@@ -17235,6 +17236,17 @@
    "palavras": 65811,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-luther-en/003-commentary-on-genesis-volume-1-by-martin-luther-read-by-gillian-hendri.md",
+   "commit": "99a1cd75"
+  },
+  {
+   "id": "QMQESKN2M1w",
+   "tag": "#LVLT004",
+   "titulo": "Commentary on Genesis, Volume 1 by Martin Luther read by Gillian Hendrie Part 3/3 | Full Audio Book",
+   "fim": "2026-11-10 14:51:15",
+   "segundos": 8.9,
+   "palavras": 37923,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-luther-en/004-commentary-on-genesis-volume-1-by-martin-luther-read-by-gillian-hendri.md",
    "commit": ""
   }
  ],
@@ -17566,13 +17578,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "gEpsXC2LM1Y",
-  "tag": "#LVLT003",
-  "titulo": "Commentary on Genesis, Volume 1 by Martin Luther read by Gillian Hendrie Part 1/3 | Full Audio Book",
+  "msg_id": "QMQESKN2M1w",
+  "tag": "#LVLT004",
+  "titulo": "Commentary on Genesis, Volume 1 by Martin Luther read by Gillian Hendrie Part 3/3 | Full Audio Book",
   "modulo": "Lutero · Gálatas e Gênesis (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 789.8,
-  "inicio": "2026-11-10 14:50:45",
+  "size_mb": 420.7,
+  "inicio": "2026-11-10 14:51:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
