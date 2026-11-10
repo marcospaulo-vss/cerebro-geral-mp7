@@ -787,7 +787,8 @@
   "mr1vBuMlZPk",
   "i3u-rmSHeD4",
   "vG3Ko86to2s",
-  "vNzGejQ6MY0"
+  "vNzGejQ6MY0",
+  "pW78cHDFXik"
  ],
  "historico": [
   {
@@ -9423,6 +9424,17 @@
    "palavras": 483,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/004-biblia-em-audio-thompson-mateus-capitulo-4.md",
+   "commit": "ac37d980"
+  },
+  {
+   "id": "pW78cHDFXik",
+   "tag": "#BTMT005",
+   "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 5",
+   "fim": "2026-11-10 10:27:00",
+   "segundos": 8.2,
+   "palavras": 969,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/005-biblia-em-audio-thompson-mateus-capitulo-5.md",
    "commit": ""
   }
  ],
@@ -9745,13 +9757,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vNzGejQ6MY0",
-  "tag": "#BTMT004",
-  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 4",
+  "msg_id": "pW78cHDFXik",
+  "tag": "#BTMT005",
+  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 5",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 10.8,
-  "inicio": "2026-11-10 10:26:32",
+  "size_mb": 19.0,
+  "inicio": "2026-11-10 10:26:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
