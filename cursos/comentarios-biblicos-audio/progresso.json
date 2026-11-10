@@ -956,7 +956,8 @@
   "OnPFpmu53ug",
   "fMyzC4GWLb8",
   "qObzy-BzLXM",
-  "XktfpgBe3hU"
+  "XktfpgBe3hU",
+  "0gX-nYu9DSo"
  ],
  "historico": [
   {
@@ -11451,6 +11452,17 @@
    "palavras": 8103,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/146-spirit-baptism-and-fullness-a-sermon-on-romans-8-15.md",
+   "commit": "95b4153c"
+  },
+  {
+   "id": "0gX-nYu9DSo",
+   "tag": "#LJRE147",
+   "titulo": "Sealing with the Spirit - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:40:54",
+   "segundos": 9.6,
+   "palavras": 7032,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/147-sealing-with-the-spirit-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11774,13 +11786,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "XktfpgBe3hU",
-  "tag": "#LJRE146",
-  "titulo": "Spirit Baptism and Fullness - A Sermon on Romans 8:15",
+  "msg_id": "0gX-nYu9DSo",
+  "tag": "#LJRE147",
+  "titulo": "Sealing with the Spirit - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.4,
-  "inicio": "2026-11-10 11:40:24",
+  "size_mb": 95.5,
+  "inicio": "2026-11-10 11:40:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
