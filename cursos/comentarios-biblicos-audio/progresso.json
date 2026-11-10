@@ -1031,7 +1031,8 @@
   "31Iwh2uP1bk",
   "XqsMOr7WiE8",
   "ktoNe1CWl1Y",
-  "a3aItDrwrt8"
+  "a3aItDrwrt8",
+  "3gJFdZkyM1Q"
  ],
  "historico": [
   {
@@ -12351,6 +12352,17 @@
    "palavras": 7723,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/221-a-rock-of-offence-a-sermon-on-romans-9-30-33.md",
+   "commit": "801d3f37"
+  },
+  {
+   "id": "3gJFdZkyM1Q",
+   "tag": "#LJRE222",
+   "titulo": "Learning the Lesson - A Sermon on Romans 9:1-33",
+   "fim": "2026-11-10 12:08:26",
+   "segundos": 11.2,
+   "palavras": 7704,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/222-learning-the-lesson-a-sermon-on-romans-9-1-33.md",
    "commit": ""
   }
  ],
@@ -12674,13 +12686,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "a3aItDrwrt8",
-  "tag": "#LJRE221",
-  "titulo": "A Rock of Offence - A Sermon on Romans 9:30-33",
+  "msg_id": "3gJFdZkyM1Q",
+  "tag": "#LJRE222",
+  "titulo": "Learning the Lesson - A Sermon on Romans 9:1-33",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 101.3,
-  "inicio": "2026-11-10 12:07:52",
+  "size_mb": 95.1,
+  "inicio": "2026-11-10 12:08:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
