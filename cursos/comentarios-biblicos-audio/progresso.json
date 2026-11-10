@@ -724,7 +724,8 @@
   "1G0jrkzswz8",
   "J6a_Yhq2apQ",
   "KHEVju59i5A",
-  "RFnFQMO_iWU"
+  "RFnFQMO_iWU",
+  "k2BBU5DSy5w"
  ],
  "historico": [
   {
@@ -8667,6 +8668,17 @@
    "palavras": 8367,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/013-o-que-evitar-capitulo-13-d-martyn-lloyd-jones.md",
+   "commit": "4791a7af"
+  },
+  {
+   "id": "k2BBU5DSy5w",
+   "tag": "#LJPP014",
+   "titulo": "Apelando por Decisões (Capítulo 14) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:55:47",
+   "segundos": 8.7,
+   "palavras": 7035,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/014-apelando-por-decisoes-capitulo-14-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8989,13 +9001,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "RFnFQMO_iWU",
-  "tag": "#LJPP013",
-  "titulo": "O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones",
+  "msg_id": "k2BBU5DSy5w",
+  "tag": "#LJPP014",
+  "titulo": "Apelando por Decisões (Capítulo 14) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 104.4,
-  "inicio": "2026-11-10 09:55:19",
+  "size_mb": 90.6,
+  "inicio": "2026-11-10 09:55:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
