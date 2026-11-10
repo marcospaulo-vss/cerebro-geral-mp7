@@ -1228,7 +1228,8 @@
   "CCGCcq7SPeU",
   "86zmsO7i25w",
   "bCcuAtBGXwA",
-  "6JyKG38OSJM"
+  "6JyKG38OSJM",
+  "pC_CNRtNleQ"
  ],
  "historico": [
   {
@@ -14715,6 +14716,17 @@
    "palavras": 6575,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/057-peace-with-god-ephesians-2-17.md",
+   "commit": "9bfe6d90"
+  },
+  {
+   "id": "pC_CNRtNleQ",
+   "tag": "#LJEE058",
+   "titulo": "Access to the Father - Ephesians 2:18",
+   "fim": "2026-11-10 13:28:07",
+   "segundos": 8.5,
+   "palavras": 6082,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/058-access-to-the-father-ephesians-2-18.md",
    "commit": ""
   }
  ],
@@ -15043,13 +15055,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6JyKG38OSJM",
-  "tag": "#LJEE057",
-  "titulo": "Peace With God - Ephesians 2:17",
+  "msg_id": "pC_CNRtNleQ",
+  "tag": "#LJEE058",
+  "titulo": "Access to the Father - Ephesians 2:18",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.7,
-  "inicio": "2026-11-10 13:27:37",
+  "size_mb": 85.3,
+  "inicio": "2026-11-10 13:27:58",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
