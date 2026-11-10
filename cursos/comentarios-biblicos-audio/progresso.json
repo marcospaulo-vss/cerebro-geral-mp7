@@ -1085,7 +1085,8 @@
   "BeA3X8h28hY",
   "-cBGiikfnMo",
   "maYWFxwayB0",
-  "J78Z9cdQJNU"
+  "J78Z9cdQJNU",
+  "qs49T_uAraM"
  ],
  "historico": [
   {
@@ -12999,6 +13000,17 @@
    "palavras": 7768,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/275-final-perseverance-a-sermon-on-romans-11-16-22.md",
+   "commit": "692fbd0b"
+  },
+  {
+   "id": "qs49T_uAraM",
+   "tag": "#LJRE276",
+   "titulo": "Vital Principles - A Sermon on Romans 11:18-22",
+   "fim": "2026-11-10 12:32:31",
+   "segundos": 9.5,
+   "palavras": 8376,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/276-vital-principles-a-sermon-on-romans-11-18-22.md",
    "commit": ""
   }
  ],
@@ -13322,13 +13334,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "J78Z9cdQJNU",
-  "tag": "#LJRE275",
-  "titulo": "Final Perseverance - A Sermon on Romans 11:16-22",
+  "msg_id": "qs49T_uAraM",
+  "tag": "#LJRE276",
+  "titulo": "Vital Principles - A Sermon on Romans 11:18-22",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.6,
-  "inicio": "2026-11-10 12:32:01",
+  "size_mb": 97.5,
+  "inicio": "2026-11-10 12:32:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
