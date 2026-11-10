@@ -1460,7 +1460,8 @@
   "zcTPdWrXV9E",
   "tGWCI3G1evk",
   "G4fe_Z5JKis",
-  "pf2Lj-ESHdU"
+  "pf2Lj-ESHdU",
+  "3Go-1tOja6Y"
  ],
  "historico": [
   {
@@ -17499,11 +17500,21 @@
    "palavras": 518,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/045-a-depravacao-do-mundo-gn-6-11-12-matthew-henry-1662-1714.md",
+   "commit": "720318d2"
+  },
+  {
+   "id": "3Go-1tOja6Y",
+   "tag": "#MHGN046",
+   "titulo": "A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-10 15:14:54",
+   "segundos": 430.9,
+   "palavras": 2297,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/046-a-previsao-do-diluvio-gn-6-13-21-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "3Go-1tOja6Y": true,
   "kP95z_3Sg0I": true,
   "A8L1DI9UsRY": true,
   "pSRhKev2JgQ": true,
@@ -17826,13 +17837,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pf2Lj-ESHdU",
-  "tag": "#MHGN045",
-  "titulo": "A Depravação do Mundo (Gn 6.11,12) - Matthew Henry (1662 - 1714)",
+  "msg_id": "3Go-1tOja6Y",
+  "tag": "#MHGN046",
+  "titulo": "A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 9.6,
-  "inicio": "2026-11-10 15:06:18",
+  "size_mb": 33.9,
+  "inicio": "2026-11-10 15:07:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -17840,6 +17851,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 3099,
- "whisper_proc_s": 511
+ "whisper_audio_s": 4210,
+ "whisper_proc_s": 929
 }

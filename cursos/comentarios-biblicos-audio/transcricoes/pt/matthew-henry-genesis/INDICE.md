@@ -54,7 +54,7 @@ atualizado: 2026-11-10
 | 43 | [A Humanidade é Ameaçada com a Destruição (Gn 6.6.7) - Matthew Henry (1662 - 1714)](043-a-humanidade-e-ameacada-com-a-destruicao-gn-6-6-7-matthew-henry-1662-1.md) | 09:14 | 1.060 | Whisper local (large-v3-turbo) |
 | 44 | [Noé. um Herdeiro da Justiça (Gn 6.8-10) - Matthew Henry (1662 - 1714)](044-noe-um-herdeiro-da-justica-gn-6-8-10-matthew-henry-1662-1714.md) | 07:35 | 855 | Whisper local (large-v3-turbo) |
 | 45 | [A Depravação do Mundo (Gn 6.11.12) - Matthew Henry (1662 - 1714)](045-a-depravacao-do-mundo-gn-6-11-12-matthew-henry-1662-1714.md) | 05:16 | 518 | Whisper local (large-v3-turbo) |
-| 46 | A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714) | 18:31 | na fila | |
+| 46 | [A Previsão do Dilúvio (Gn 6.13-21) - Matthew Henry (1662 - 1714)](046-a-previsao-do-diluvio-gn-6-13-21-matthew-henry-1662-1714.md) | 18:31 | 2.297 | Whisper local (large-v3-turbo) |
 | 47 | A Previsão do Dilúvio (Gn 6.22) - Matthew Henry (1662 - 1714) | 06:19 | na fila | |
 | 48 | Noé é Convidado a Entrar na Arca (Gn 7.1-4) - Matthew Henry (1662 - 1714) | 12:29 | na fila | |
 | 49 | O Dilúvio (Gn 7.5-10) - Matthew Henry (1662 - 1714) | 05:02 | na fila | |
