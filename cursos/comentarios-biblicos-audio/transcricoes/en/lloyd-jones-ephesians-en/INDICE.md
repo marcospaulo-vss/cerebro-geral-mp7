@@ -133,7 +133,7 @@ atualizado: 2026-11-10
 | 122 | Corruption, Lusts, Deceits - A Sermon on Ephesians 4:22-24 | 48:59 | na fila | |
 | 123 | [When Not to Pray. but to Act - A Sermon on Ephesians 4:22-24](123-when-not-to-pray-but-to-act-a-sermon-on-ephesians-4-22-24.md) | 46:09 | 6.960 | Legenda automática do YouTube (en-orig) |
 | 124 | [Renewed in the Spirit of the Mind - A Sermon on Ephesians 4:23](124-renewed-in-the-spirit-of-the-mind-a-sermon-on-ephesians-4-23.md) | 46:05 | 6.837 | Legenda automática do YouTube (en-orig) |
-| 125 | Be Up and Doing! - A Sermon on Ephesians 4:24 | 43:51 | na fila | |
+| 125 | [Be Up and Doing! - A Sermon on Ephesians 4:24](125-be-up-and-doing-a-sermon-on-ephesians-4-24.md) | 43:51 | 6.290 | Legenda automática do YouTube (en-orig) |
 | 126 | Putting on the New Man - A Sermon on Ephesians 4:25 | 48:55 | na fila | |
 | 127 | Putting Away Lying - A Sermon on Ephesians 4:25 | 45:57 | na fila | |
 | 128 | Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27 | 46:25 | na fila | |

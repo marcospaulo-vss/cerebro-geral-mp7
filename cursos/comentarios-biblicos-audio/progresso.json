@@ -1294,7 +1294,8 @@
   "pcQbqeSfwE4",
   "GUOHR1yUBG0",
   "fOaX3BeRASI",
-  "J3SD-FMflnE"
+  "J3SD-FMflnE",
+  "u_qIw2OMfZ8"
  ],
  "historico": [
   {
@@ -15507,6 +15508,17 @@
    "palavras": 6837,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/124-renewed-in-the-spirit-of-the-mind-a-sermon-on-ephesians-4-23.md",
+   "commit": "b2cabb84"
+  },
+  {
+   "id": "u_qIw2OMfZ8",
+   "tag": "#LJEE125",
+   "titulo": "Be Up and Doing! - A Sermon on Ephesians 4:24",
+   "fim": "2026-11-10 13:51:15",
+   "segundos": 8.4,
+   "palavras": 6290,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/125-be-up-and-doing-a-sermon-on-ephesians-4-24.md",
    "commit": ""
   }
  ],
@@ -15836,13 +15848,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "J3SD-FMflnE",
-  "tag": "#LJEE124",
-  "titulo": "Renewed in the Spirit of the Mind - A Sermon on Ephesians 4:23",
+  "msg_id": "u_qIw2OMfZ8",
+  "tag": "#LJEE125",
+  "titulo": "Be Up and Doing! - A Sermon on Ephesians 4:24",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.4,
-  "inicio": "2026-11-10 13:50:45",
+  "size_mb": 80.3,
+  "inicio": "2026-11-10 13:51:06",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
