@@ -1177,7 +1177,8 @@
   "QgGyPa6HNq0",
   "XWNKkk5ONIE",
   "ju2WyZDFOfo",
-  "d4IdszRqDm8"
+  "d4IdszRqDm8",
+  "akZIpAfRGYo"
  ],
  "historico": [
   {
@@ -14103,6 +14104,17 @@
    "palavras": 6863,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/005-all-spiritual-blessings-ephesians-1-3.md",
+   "commit": "82a4ee48"
+  },
+  {
+   "id": "akZIpAfRGYo",
+   "tag": "#LJEE006",
+   "titulo": "In Heavenly Places - Ephesians 1:3",
+   "fim": "2026-11-10 13:10:14",
+   "segundos": 9.2,
+   "palavras": 7521,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/006-in-heavenly-places-ephesians-1-3.md",
    "commit": ""
   }
  ],
@@ -14430,13 +14442,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "d4IdszRqDm8",
-  "tag": "#LJEE005",
-  "titulo": "All Spiritual blessings ... - Ephesians 1:3",
+  "msg_id": "akZIpAfRGYo",
+  "tag": "#LJEE006",
+  "titulo": "In Heavenly Places - Ephesians 1:3",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.9,
-  "inicio": "2026-11-10 13:09:45",
+  "size_mb": 86.6,
+  "inicio": "2026-11-10 13:10:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -14,7 +14,7 @@ atualizado: 2026-11-10
 | 3 | [Grace; Peace; Glory - Ephesians 1:2](003-grace-peace-glory-ephesians-1-2.md) | 45:23 | 6.749 | Legenda automática do YouTube (en-orig) |
 | 4 | [The Everlasting Covenant - Ephesians 1:3](004-the-everlasting-covenant-ephesians-1-3.md) | 46:45 | 6.933 | Legenda automática do YouTube (en-orig) |
 | 5 | [All Spiritual blessings ... - Ephesians 1:3](005-all-spiritual-blessings-ephesians-1-3.md) | 45:17 | 6.863 | Legenda automática do YouTube (en-orig) |
-| 6 | In Heavenly Places - Ephesians 1:3 | 47:19 | na fila | |
+| 6 | [In Heavenly Places - Ephesians 1:3](006-in-heavenly-places-ephesians-1-3.md) | 47:19 | 7.521 | Legenda automática do YouTube (en-orig) |
 | 7 | Chosen in Him - Ephesians 1:4 | 45:59 | na fila | |
 | 8 | Adoption – A Sermon on Ephesians 1:5 | 46:15 | na fila | |
 | 9 | Holy and ... before Him in Love - Ephesians 1:4 | 50:31 | na fila | |
