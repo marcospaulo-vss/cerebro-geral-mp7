@@ -1263,7 +1263,8 @@
   "VATU20BPB7o",
   "Rv_KBhMq6o8",
   "4oZppS9fYfA",
-  "eKDLho5mU7o"
+  "eKDLho5mU7o",
+  "GwpkqjYxlmw"
  ],
  "historico": [
   {
@@ -15135,6 +15136,17 @@
    "palavras": 6236,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/092-seeking-to-comprehend-a-sermon-on-ephesians-3-19.md",
+   "commit": "d8d87f6b"
+  },
+  {
+   "id": "GwpkqjYxlmw",
+   "tag": "#LJEE093",
+   "titulo": "Preparing for the Guest - A Sermon on Ephesians 3:19",
+   "fim": "2026-11-10 13:40:08",
+   "segundos": 8.7,
+   "palavras": 6875,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/093-preparing-for-the-guest-a-sermon-on-ephesians-3-19.md",
    "commit": ""
   }
  ],
@@ -15463,13 +15475,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "eKDLho5mU7o",
-  "tag": "#LJEE092",
-  "titulo": "Seeking to Comprehend - A Sermon on Ephesians 3:19",
+  "msg_id": "GwpkqjYxlmw",
+  "tag": "#LJEE093",
+  "titulo": "Preparing for the Guest - A Sermon on Ephesians 3:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 79.4,
-  "inicio": "2026-11-10 13:39:37",
+  "size_mb": 84.4,
+  "inicio": "2026-11-10 13:40:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

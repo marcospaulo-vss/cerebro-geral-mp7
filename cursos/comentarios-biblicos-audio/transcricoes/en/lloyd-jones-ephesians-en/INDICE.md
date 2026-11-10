@@ -101,7 +101,7 @@ atualizado: 2026-11-10
 | 90 | [Knowing the Love of Christ - A Sermon on Ephesians 3:18-19](090-knowing-the-love-of-christ-a-sermon-on-ephesians-3-18-19.md) | 48:57 | 5.983 | Legenda automática do YouTube (en-orig) |
 | 91 | [Experimental Christianity - A Sermon on Ephesians 3:18-19](091-experimental-christianity-a-sermon-on-ephesians-3-18-19.md) | 44:59 | 6.400 | Legenda automática do YouTube (en-orig) |
 | 92 | [Seeking to Comprehend - A Sermon on Ephesians 3:19](092-seeking-to-comprehend-a-sermon-on-ephesians-3-19.md) | 43:23 | 6.236 | Legenda automática do YouTube (en-orig) |
-| 93 | Preparing for the Guest - A Sermon on Ephesians 3:19 | 46:07 | na fila | |
+| 93 | [Preparing for the Guest - A Sermon on Ephesians 3:19](093-preparing-for-the-guest-a-sermon-on-ephesians-3-19.md) | 46:07 | 6.875 | Legenda automática do YouTube (en-orig) |
 | 94 | All the Fullness of God - A Sermon on Ephesians 3:19 | 46:19 | na fila | |
 | 95 | The Fullness Experienced - A Sermon on Ephesians 3:19 | 49:25 | na fila | |
 | 96 | The Greatness and Power of God - A Sermon on Ephesians 3:20-21 | 48:35 | na fila | |
