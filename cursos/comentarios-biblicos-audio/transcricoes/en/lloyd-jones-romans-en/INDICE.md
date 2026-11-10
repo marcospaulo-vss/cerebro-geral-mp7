@@ -158,7 +158,7 @@ atualizado: 2026-11-10
 | 147 | [Sealing with the Spirit - A Sermon on Romans 8:16](147-sealing-with-the-spirit-a-sermon-on-romans-8-16.md) | 52:09 | 7.032 | Legenda automática do YouTube (en-orig) |
 | 148 | [The Witness of the Spirit - A Sermon on Romans 8:16](148-the-witness-of-the-spirit-a-sermon-on-romans-8-16.md) | 53:15 | 8.014 | Legenda automática do YouTube (en-orig) |
 | 149 | [Faith and Experience - A Sermon on Romans 8:16](149-faith-and-experience-a-sermon-on-romans-8-16.md) | 1:00:39 | 9.128 | Legenda automática do YouTube (en-orig) |
-| 150 | Nature of the Spirit's Witness - A Sermon on Romans 8:16 | 54:15 | na fila | |
+| 150 | [Nature of the Spirit's Witness - A Sermon on Romans 8:16](150-nature-of-the-spirit-s-witness-a-sermon-on-romans-8-16.md) | 54:15 | 8.434 | Legenda automática do YouTube (en-orig) |
 | 151 | The Witness of History - A Sermon on Romans 8:16 | 58:11 | na fila | |
 | 152 | The True and the False - A Sermon on Romans 8:16 | 51:21 | na fila | |
 | 153 | The Spirit and Sanctification - A Sermon on Romans 8:16 | 52:53 | na fila | |
