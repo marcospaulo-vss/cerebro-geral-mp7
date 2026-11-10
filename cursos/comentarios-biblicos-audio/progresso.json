@@ -849,7 +849,8 @@
   "dWqzTaTbuT4",
   "qv83moeeIVQ",
   "EipBW082Vek",
-  "fXZvuiZiaEo"
+  "fXZvuiZiaEo",
+  "nyxhs2oSUn0"
  ],
  "historico": [
   {
@@ -10167,6 +10168,17 @@
    "palavras": 7040,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/038-the-judgement-throne-of-christ-a-sermon-on-romans-2-11-16.md",
+   "commit": "b5a60c5d"
+  },
+  {
+   "id": "nyxhs2oSUn0",
+   "tag": "#LJRE039",
+   "titulo": "Written in their Hearts - A Sermon on Romans 2:13-15",
+   "fim": "2026-11-10 10:53:29",
+   "segundos": 9.2,
+   "palavras": 6860,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/039-written-in-their-hearts-a-sermon-on-romans-2-13-15.md",
    "commit": ""
   }
  ],
@@ -10489,13 +10501,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fXZvuiZiaEo",
-  "tag": "#LJRE038",
-  "titulo": "The Judgement Throne of Christ - A Sermon on Romans 2:11-16",
+  "msg_id": "nyxhs2oSUn0",
+  "tag": "#LJRE039",
+  "titulo": "Written in their Hearts - A Sermon on Romans 2:13-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.1,
-  "inicio": "2026-11-10 10:53:00",
+  "size_mb": 81.7,
+  "inicio": "2026-11-10 10:53:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
