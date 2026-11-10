@@ -14,21 +14,21 @@ Pedido do Marcos Paulo em 10/11:
 
 Tema: **Como evitar o inventário e proteger o seu patrimônio?** Live no YouTube (`M0UcF-x3Oy4`), 19h30.
 
-- Grupos PB (VIP e GERAL): conta Elaine 2 (final 3994), links `cpl2-grupo-*`.
-- Grupos antigos (Antigos Seminário, sem-21, sem-atm-27, Zoom): conta Elaine Antigos (final 9725), mesmo texto, links `cpl2-ga-01` a `cpl2-ga-07`.
+- Grupos PB (VIP e GERAL): conta 1203 (a 3994 saiu do SendFlow em 10/11), links `cpl2-grupo-*`.
+- Grupos antigos: só entram na planilha se o Marcos Paulo pedir o disparo lá (pedido de 10/11).
 - Sem "aula", sem "transmissão" (é "encontro") e sem dizer que é a Dra. Elaine.
 
-| Hora | Peça | CTA de engajamento | Link PB | Link antigos |
+| Hora | Peça | CTA de engajamento | Link | Arte |
 |---|---|---|---|---|
-| 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | cpl2-ga-01 |
-| 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | cpl2-ga-02 |
-| 15h | Vídeo: o número que vai ser revelado | comente **QUERO MEU NÚMERO** | cpl2-grupo-02b | cpl2-ga-03 |
-| 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | cpl2-ga-04 |
-| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | cpl2-ga-05 |
-| 19h | A sala está aberta | escreva **CHEGUEI** no chat | cpl2-grupo-04b | cpl2-ga-06 |
-| 19h30 | Estamos ao vivo | só entrar | cpl2-grupo-05 | cpl2-ga-07 |
-| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl2-grupo-05b | |
-| 21h45 | Depois do encontro | lembrete de amanhã | cpl2-grupo-06 (CPL 3) | |
+| 12h | Quem está hoje + a calculadora | comente **ESTOU INDO** | cpl2-grupo-01 | pb_cpl2_hoje_calc |
+| 13h30 | A calculadora + enquete | responda a **enquete** | cpl2-grupo-01b | pb_cpl2_enquete_calc |
+| 15h | Vídeo: o número revelado hoje | comente **QUERO MEU NÚMERO** | cpl2-grupo-02b | vídeo (ou pb_cpl2_numero_calc) |
+| 17h | Chame quem decide junto | reaja com **🔥** | cpl2-grupo-03 | pb_cpl2_familia_calc |
+| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl2-grupo-04 | pb_cpl2_1hora_calc |
+| 19h | A sala está aberta | escreva **CHEGUEI** no chat | cpl2-grupo-04b | pb_cpl2_sala_calc |
+| 19h30 | Estamos ao vivo | só entrar | cpl2-grupo-05 | pb_cpl2_aovivo_calc |
+| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl2-grupo-05b | pb_cpl2_tempo_calc |
+| 21h45 | Depois do encontro | lembrete de amanhã | cpl2-grupo-06 (CPL 3) | pb_cpl2_amanha |
 
 ## CPL2-GRUPO-01 · 12h · Quem está hoje + a calculadora · ESTOU INDO
 
@@ -94,70 +94,80 @@ Toda família tem um número: quanto o inventário tiraria do que você construi
 
 ## CPL2-GRUPO-03 · 17h · Chame quem decide junto · 🔥
 
-- Arte: chame quem decide junto
+- Arte: pb_cpl2_familia_calc (família diante da calculadora + "chame quem decide junto")
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-03
 
 Faltam 2h30 para o *Encontro 2* ⏰
 
-Proteger o patrimônio é uma decisão de família. Quem decide junto com você precisa ver isso também, e também pode receber o presente de quem estiver ao vivo. 🎁
+O número que a calculadora do inventário mostra hoje não é só seu: é de quem vai ficar. ❤️
+
+Marido, esposa, filhos: quem decide junto com você precisa ver esse número também. E a calculadora só é liberada para quem estiver ao vivo. 🧮
 
 👉 *Mande este link para essa pessoa:* {link}
 
-E reaja com 🔥 nesta mensagem se você vai assistir hoje.
+E reaja com 🔥 nesta mensagem se vocês vão assistir juntos hoje.
 
 ## CPL2-GRUPO-04 · 18h30 · Falta 1 hora · AGUARDANDO
 
-- Arte: falta 1 hora + presente
+- Arte: pb_cpl2_1hora_calc (falta 1 hora + calculadora)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-04
 
 *Falta 1 hora* ⏳
 
-Às 19h30: como evitar o inventário e proteger o seu patrimônio. A calculadora do inventário e o 🎁 *presente exclusivo* são liberados durante o encontro, só para quem estiver ao vivo.
+Daqui a pouco você descobre quanto a sua família perderia no inventário, no centavo. 🧮
+
+A calculadora do inventário é liberada durante o encontro, só para quem estiver ao vivo.
 
 1️⃣ *Ative o lembrete:* {link}
 
-2️⃣ Já deixe no chat do vídeo: *AGUARDANDO*
+2️⃣ Já deixe no chat do vídeo: *AGUARDANDO* ⏳
 
 ## CPL2-GRUPO-04B · 19h · A sala está aberta · CHEGUEI
 
-- Arte: sala aberta
+- Arte: pb_cpl2_sala_calc (sala aberta + calculadora)
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-04b
 
 A sala do *Encontro 2* já está aberta 🪑
 
-Entre agora para não perder o 🎁 presente de quem está ao vivo, e escreva *CHEGUEI* no chat da live, para a gente saber que você está aqui.
+Entre agora para garantir o seu lugar: a calculadora do inventário só é liberada para quem estiver ao vivo. 🧮
+
+Escreva *CHEGUEI* no chat da live, para a gente saber que você está aqui.
 
 👉 *Entre agora:* {link}
 
 ## CPL2-GRUPO-05 · 19h30 · Estamos ao vivo
 
-- Arte: ao vivo
+- Arte: pb_cpl2_aovivo_calc
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-05
 
 🔴 *ESTAMOS AO VIVO*
 
-Encontro 2: como evitar o inventário e proteger o seu patrimônio. O presente de hoje é só de quem está ao vivo. 🎁
+Começou o Encontro 2: como evitar o inventário e proteger o seu patrimônio.
+
+A calculadora do inventário é liberada durante o encontro, só para quem está ao vivo. 🧮
 
 👉 *Entre agora:* {link}
 
 ## CPL2-GRUPO-05B · 20h15 · Ainda dá tempo (só com ordem do Marcos Paulo)
 
-- Arte: ainda dá tempo
+- Arte: pb_cpl2_tempo_calc
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-05b
 
 Ainda dá tempo ⏱️
 
-A calculadora do inventário e o presente de quem está ao vivo ainda vêm. É quando essa conversa passa a ser sobre a sua família.
+A calculadora do inventário ainda vai ser liberada, e ela só sai para quem está ao vivo. É quando essa conversa passa a ser sobre o número da sua família. 🧮
 
 👉 *Entre agora:* {link}
 
 ## CPL2-GRUPO-06 · 21h45 · Depois do encontro
 
-- Arte: amanhã
+- Arte: pb_cpl2_amanha
 - Link: https://o.patrimoniobrasil.com.br/cpl2-grupo-06 (live do CPL 3)
 
 Obrigado por ter ficado com a gente hoje 🙏
 
-Amanhã, às 19h30, é o *Encontro 3*: a ferramenta que protege o seu patrimônio de vez.
+Agora você sabe o tamanho do número. Amanhã, às 19h30, no *Encontro 3*, a gente mostra a ferramenta que protege o seu patrimônio de vez.
 
 👉 *Ative agora o lembrete do encontro de amanhã:* {link}
+
+E reaja com 🔥 se você vai estar com a gente amanhã.

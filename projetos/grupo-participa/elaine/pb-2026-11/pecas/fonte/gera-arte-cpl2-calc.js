@@ -46,8 +46,54 @@ ${calc(110, 420, 450, 4, 'R$ ?')}
 <div class="abs linha" style="left:60px;width:960px;top:1030px">Hoje a calculadora do inventário mostra<br>esse valor <b>no centavo</b>.</div>
 <div class="abs" style="left:0;width:1080px;top:1170px;display:flex;justify-content:center;gap:22px"><span class="cta c1">🗳️ RESPONDA A ENQUETE</span><span class="cta c2">🔔 ATIVE O LEMBRETE</span></div>`,
 };
+
+// Demais peças do dia (pedido de 10/11 13h: toda a mensageria no modelo da calculadora). Composição alterna: calculadora à esquerda, à direita ou ao centro.
+const pill = (t, cor) => `<div class="abs" style="left:0;width:1080px;top:150px;text-align:center"><span class="pill" style="background:${cor || '#DE4438'}">${t}</span></div>`;
+const ctas = (...c) => `<div class="abs" style="left:0;width:1080px;top:1170px;display:flex;justify-content:center;gap:22px">${c.map((x, i) => `<span class="cta ${i ? 'c2' : 'c1'}">${x}</span>`).join('')}</div>`;
+const visorSm = t => `<span style="font-size:44px">${t}</span>`;
+const lado = (pos, visor, tag, side) => pos === 'c'
+  ? `${calc(320, 470, 440, -2, visor)}${tag ? `<div class="abs" style="left:690px;top:640px"><span class="tag">${tag}</span></div>` : ''}`
+  : `${calc(pos === 'e' ? 110 : 530, 470, 440, pos === 'e' ? 4 : -4, visor)}<div class="abs" style="left:${pos === 'e' ? 610 : 70}px;top:500px;width:400px;display:flex;flex-direction:column;gap:22px">${side}</div>`;
+const ladoTxt = t => `<div style="font-weight:700;font-size:34px;line-height:1.3;color:#e2e2e2">${t}</div>`;
+Object.assign(ARTES, {
+  numero: `<div class="abs glow" style="left:90px;top:300px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('● HOJE · 19H30 · AO VIVO')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:84px">QUAL É O<br><span class="o">SEU NÚMERO</span>?</div>
+${lado('c', 'R$ ?', '🎁 REVELADO<br>SÓ AO VIVO')}
+<div class="abs linha" style="left:60px;width:960px;top:1030px">Quanto o inventário tiraria da sua família, <b>no centavo</b>.</div>
+${ctas('💬 COMENTE: QUERO MEU NÚMERO', '🔔 ATIVE O LEMBRETE')}`,
+  familia: `<div class="abs glow" style="left:-160px;top:380px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('● HOJE · 19H30 · ENCONTRO 2')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:70px">ESSE NÚMERO É DE<br><span class="o">QUEM VAI FICAR</span></div>
+${lado('e', visorSm('R$ ???.???,??'), '', ladoTxt('Marido, esposa,<br>filhos:') + ladoTxt('quem decide junto<br>precisa ver<br><span class="o">esse número</span>.') + '<div style="font-size:80px">❤️</div>')}
+<div class="abs linha" style="left:60px;width:960px;top:1030px">Chame quem decide junto com você. <b>Só ao vivo.</b></div>
+${ctas('🔥 REAJA SE VAI ASSISTIR', '📲 MANDE PARA A FAMÍLIA')}`,
+  '1hora': `<div class="abs glow" style="left:240px;top:330px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('⏳ FALTA 1 HORA · 19H30', '#EF7D00')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:62px">DAQUI A POUCO VOCÊ DESCOBRE <span class="o">O SEU NÚMERO</span></div>
+${lado('d', visorSm('R$ ???.???,??'), '', ladoTxt('A calculadora<br>do inventário') + ladoTxt('mostra quanto a<br>sua família perderia,<br><span class="o">no centavo</span>.') + '<div><span class="tag">🎁 SÓ AO VIVO</span></div>')}
+${ctas('🔔 ATIVE O LEMBRETE', '💬 COMENTE: AGUARDANDO')}`,
+  sala: `<div class="abs glow" style="left:90px;top:300px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('🪑 A SALA ESTÁ ABERTA', '#EF7D00')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:60px">ENTRE AGORA E GARANTA<br><span class="o">A CALCULADORA</span></div>
+${lado('c', visorSm('R$ ???.???,??'), '🎁 SÓ PARA QUEM<br>ESTIVER AO VIVO')}
+<div class="abs linha" style="left:60px;width:960px;top:1030px">Começa às <b>19h30</b>. Escreva no chat que chegou.</div>
+${ctas('▶ ENTRE AGORA', '💬 ESCREVA: CHEGUEI')}`,
+  aovivo: `<div class="abs glow" style="left:-160px;top:380px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('● AO VIVO AGORA · ENCONTRO 2')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:64px">COMEÇOU! DESCUBRA<br><span class="o">O SEU NÚMERO</span></div>
+${lado('e', visorSm('calculando...'), '', ladoTxt('Como evitar o<br>inventário e proteger<br>o seu patrimônio.') + '<div><span class="tag">🎁 CALCULADORA<br>SÓ AO VIVO</span></div>')}
+${ctas('▶ ENTRE AGORA AO VIVO')}`,
+  tempo: `<div class="abs glow" style="left:240px;top:330px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('⏱️ AINDA DÁ TEMPO · AO VIVO')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:60px">A CALCULADORA<br><span class="o">AINDA VAI</span> SER LIBERADA</div>
+${lado('d', visorSm('R$ ???.???,??'), '', ladoTxt('Entre agora e veja<br><span class="o">o número da sua<br>família</span>.') + '<div><span class="tag">🎁 SÓ PARA QUEM<br>ESTÁ AO VIVO</span></div>')}
+${ctas('▶ ENTRE AGORA')}`,
+  amanha: `<div class="abs glow" style="left:90px;top:300px;width:900px;height:900px"></div><div class="abs logo" style="left:330px;top:26px"></div>${pill('AMANHÃ · 19H30 · ENCONTRO 3', '#EF7D00')}
+<div class="abs w" style="left:60px;width:960px;top:235px;font-size:58px">VOCÊ JÁ SABE O NÚMERO.<br><span class="o">AMANHÃ, A SOLUÇÃO.</span></div>
+${lado('c', visorSm('R$ ✓'), '🔒 A FERRAMENTA<br>QUE PROTEGE')}
+<div class="abs linha" style="left:60px;width:960px;top:1030px">A ferramenta que protege o seu patrimônio <b>de vez</b>.</div>
+${ctas('🔔 ATIVE O LEMBRETE DE AMANHÃ')}`,
+});
+
+const SO = process.argv.slice(3);
 fs.mkdirSync(saida, { recursive: true }); fs.copyFileSync(logo, path.join(saida, 'logo.jpg'));
 for (const [k, corpo] of Object.entries(ARTES)) {
+  if (SO.length && !SO.includes(k)) continue;
   const id = `pb_cpl2_${k}_calc`, f = path.join(saida, id + '.html'); fs.writeFileSync(f, head + corpo + '</body></html>');
   const o2 = path.join(saida, id + '@2x.png'), out = path.join(saida, id + '.jpg');
   execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1350', '--force-device-scale-factor=2', '--virtual-time-budget=12000', '--screenshot=' + o2, 'file://' + f], { stdio: 'ignore' });
