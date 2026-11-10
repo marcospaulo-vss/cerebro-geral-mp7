@@ -922,7 +922,8 @@
   "jpTYjQ6AINM",
   "hI0cik8gRVw",
   "3Af2FZoZxuY",
-  "HsavoeTm2LM"
+  "HsavoeTm2LM",
+  "k4hTK8OS0Vk"
  ],
  "historico": [
   {
@@ -11043,6 +11044,17 @@
    "palavras": 7120,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/112-sin-s-nature-and-character-a-sermon-on-romans-7-8.md",
+   "commit": "635f9b06"
+  },
+  {
+   "id": "k4hTK8OS0Vk",
+   "tag": "#LJRE113",
+   "titulo": "Sin Revealed By the Law - A Sermon on Romans 7:9",
+   "fim": "2026-11-10 11:23:48",
+   "segundos": 9.7,
+   "palavras": 8009,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/113-sin-revealed-by-the-law-a-sermon-on-romans-7-9.md",
    "commit": ""
   }
  ],
@@ -11366,13 +11378,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "HsavoeTm2LM",
-  "tag": "#LJRE112",
-  "titulo": "Sin's Nature and Character - A Sermon on Romans 7:8",
+  "msg_id": "k4hTK8OS0Vk",
+  "tag": "#LJRE113",
+  "titulo": "Sin Revealed By the Law - A Sermon on Romans 7:9",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.8,
-  "inicio": "2026-11-10 11:23:17",
+  "size_mb": 92.6,
+  "inicio": "2026-11-10 11:23:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
