@@ -1393,7 +1393,8 @@
   "fWrmkHZsO6g",
   "j0X_FWbynfk",
   "ObYXf6_MGLw",
-  "HHndBHggZv0"
+  "HHndBHggZv0",
+  "hgVYXxNqOuI"
  ],
  "historico": [
   {
@@ -16695,6 +16696,17 @@
    "palavras": 6651,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/223-slaves-of-christ-a-sermon-on-ephesians-6-14.md",
+   "commit": "0f1aba7a"
+  },
+  {
+   "id": "hgVYXxNqOuI",
+   "tag": "#LJEE224",
+   "titulo": "Marching Orders - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:30:22",
+   "segundos": 8.7,
+   "palavras": 7221,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/224-marching-orders-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -17024,13 +17036,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "HHndBHggZv0",
-  "tag": "#LJEE223",
-  "titulo": "Slaves of Christ - A Sermon on Ephesians 6:14",
+  "msg_id": "hgVYXxNqOuI",
+  "tag": "#LJEE224",
+  "titulo": "Marching Orders - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.8,
-  "inicio": "2026-11-10 14:29:54",
+  "size_mb": 95.7,
+  "inicio": "2026-11-10 14:30:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
