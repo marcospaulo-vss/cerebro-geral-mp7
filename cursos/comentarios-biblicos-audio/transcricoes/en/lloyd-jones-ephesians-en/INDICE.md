@@ -1,0 +1,242 @@
+---
+tipo: indice
+atualizado: 2026-11-10
+---
+
+# Lloyd-Jones · Ephesians (sermões originais)
+
+[Voltar ao índice geral](../../INDICE.md)
+
+| # | Vídeo | Duração | Palavras | Origem |
+|---|---|---|---|---|
+| 1 | [The Mystery of God - Ephesians 1:1](001-the-mystery-of-god-ephesians-1-1.md) | 42:33 | 6.060 | Legenda automática do YouTube (en-orig) |
+| 2 | Saints ... and Faithful in Christ Jesus - Ephesians 1:1 | 45:57 | na fila | |
+| 3 | Grace; Peace; Glory - Ephesians 1:2 | 45:23 | na fila | |
+| 4 | The Everlasting Covenant - Ephesians 1:3 | 46:45 | na fila | |
+| 5 | All Spiritual blessings ... - Ephesians 1:3 | 45:17 | na fila | |
+| 6 | In Heavenly Places - Ephesians 1:3 | 47:19 | na fila | |
+| 7 | Chosen in Him - Ephesians 1:4 | 45:59 | na fila | |
+| 8 | Adoption – A Sermon on Ephesians 1:5 | 46:15 | na fila | |
+| 9 | Holy and ... before Him in Love - Ephesians 1:4 | 50:31 | na fila | |
+| 10 | Higher than Adam - Ephesians 1:5-6 | 44:09 | na fila | |
+| 11 | The Glory of God – A Sermon on Ephesians 1:6 | 43:45 | na fila | |
+| 12 | In the Beloved - Ephesians 1:6 | 43:25 | na fila | |
+| 13 | Redemption - Ephesians 1:7 | 45:33 | na fila | |
+| 14 | Through His Blood - Ephesians 1:7 | 45:29 | na fila | |
+| 15 | The Riches of His Grace (1) - Ephesians 1:7 | 44:27 | na fila | |
+| 16 | The Mystery of His Will - Ephesians 1:8-9 | 44:39 | na fila | |
+| 17 | All Things Reunited in Christ - Ephesians 1:10 | 49:41 | na fila | |
+| 18 | We ... Ye Also - Ephesians 1:11 | 47:43 | na fila | |
+| 19 | The Counsel of His Own Will - Ephesians 1:11-14 | 45:27 | na fila | |
+| 20 | Heard. Believed. Trusted - Ephesians 1:11-14 | 43:45 | na fila | |
+| 21 | Sealed with the Spirit - Ephesians 1:13 | 45:59 | na fila | |
+| 22 | The Nature of Sealing - Ephesians 1:13 | 43:05 | na fila | |
+| 23 | Sealing: Problems and Difficulties - Ephesians 1:13 | 46:19 | na fila | |
+| 24 | The Earnest of Our Inheritance - Ephesians 1:14 | 47:37 | na fila | |
+| 25 | To the Praise of His Glory - Ephesians 1:14 | 44:03 | na fila | |
+| 26 | Tests of Christian Profession - Ephesians 1:15-16 | 46:15 | na fila | |
+| 27 | The Father of Glory - Ephesians 1:17 | 42:47 | na fila | |
+| 28 | The Christian's Knowledge of God - Ephesians 1:17 | 45:57 | na fila | |
+| 29 | The Hope of His Calling - Ephesians 1:18 | 49:45 | na fila | |
+| 30 | Riches of His Inheritance - Ephesians 1:18 | 46:49 | na fila | |
+| 31 | The Greatness of His Power - Ephesians 1:19-20 | 44:51 | na fila | |
+| 32 | Power to us-ward Who Believe - Ephesians 1:19-23 | 44:05 | na fila | |
+| 33 | His Power from Beginning to End - Ephesians 1:19 | 42:51 | na fila | |
+| 34 | The Church which is His Body - Ephesians 1:20-23 | 47:01 | na fila | |
+| 35 | The Final Consummation - Ephesians 1:19-23 | 46:37 | na fila | |
+| 36 | Dead in Trespasses and Sins - Ephesians 2:1 | 42:41 | na fila | |
+| 37 | Man in Sin - Ephesians 2:1-3 | 47:53 | na fila | |
+| 38 | Original Sin - Ephesians 2:1-3 | 45:45 | na fila | |
+| 39 | Life Without God - Ephesians 2:1-3 | 49:11 | na fila | |
+| 40 | The Wrath of God (2) - Ephesians 2:1-3 | 43:35 | na fila | |
+| 41 | 'But God ...' (2) - Ephesians 2:4 | 43:37 | na fila | |
+| 42 | 'But God': The Christian Message to the World - Ephesians 2:4 | 49:25 | na fila | |
+| 43 | In Christ Jesus - Ephesians 2:4-7 | 46:41 | na fila | |
+| 44 | Risen in Christ - Ephesians 2:4-7 | 46:27 | na fila | |
+| 45 | In the Heavenly Places - Ephesians 2:4-7 | 47:53 | na fila | |
+| 46 | The Exceeding Riches of His Grace - Ephesians 2:7 | 44:43 | na fila | |
+| 47 | Through Christ Jesus - Ephesians 2:7 | 46:39 | na fila | |
+| 48 | By Grace Through Faith - Ephesians 2:8-10 | 51:09 | na fila | |
+| 49 | His Workmanship - Ephesians 2:10 | 49:11 | na fila | |
+| 50 | Jew and Gentile - Ephesians 2:11 | 47:39 | na fila | |
+| 51 | Without Christ - Ephesians 2:12 | 45:19 | na fila | |
+| 52 | Made Nigh - Ephesians 2:13 | 48:05 | na fila | |
+| 53 | The Blood of Christ - Ephesians 2:13 | 48:49 | na fila | |
+| 54 | He is Our Peace - Ephesians 2:14-16 | 47:11 | na fila | |
+| 55 | Christ's Way of Making Peace - Ephesians 2:15 | 47:53 | na fila | |
+| 56 | The One Mediator - Ephesians 2:16 | 43:45 | na fila | |
+| 57 | Peace With God - Ephesians 2:17 | 46:17 | na fila | |
+| 58 | Access to the Father - Ephesians 2:18 | 46:35 | na fila | |
+| 59 | Lord, Teach Us to Pray - Ephesians 2:18 | 45:31 | na fila | |
+| 60 | Praying in the Spirit - Ephesians 2:18 | 46:01 | na fila | |
+| 61 | Christian Unity - Ephesians 2:19 | 46:29 | na fila | |
+| 62 | Heavenly Citizenship - Ephesians 2:19 | 47:31 | na fila | |
+| 63 | No Longer Strangers - Ephesians 2:19 | 45:23 | na fila | |
+| 64 | Privileges and Responsibilities - Ephesians 2:19 | 45:03 | na fila | |
+| 65 | Of the Household of God - Ephesians 2:19 | 47:31 | na fila | |
+| 66 | A Habitation of God - Ephesians 2:20-22 | 47:45 | na fila | |
+| 67 | The Only Foundation - Ephesians 2:20-22 | 45:11 | na fila | |
+| 68 | Fitly Framed Together - A Sermon on Ephesians 2:20-22 | 47:13 | na fila | |
+| 69 | The Growth of the Church - A Sermon on Ephesians 2:20-22 | 48:15 | na fila | |
+| 70 | Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22 | 46:01 | na fila | |
+| 71 | Parts of the Whole - A Sermon on Ephesians 2:20-22 | 46:13 | na fila | |
+| 72 | Personal Evangelism - A Sermon on Ephesians 2:20-22 | 45:15 | na fila | |
+| 73 | Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1 | 46:49 | na fila | |
+| 74 | The Mystery of Christ - A Sermon on Ephesians 3:2-7 | 45:13 | na fila | |
+| 75 | Two Mysteries – Jew, Gentile - A Sermon on Ephesians 3:2-7 | 48:37 | na fila | |
+| 76 | The Minister - Task and Calling - A Sermon on Ephesians 3:7-8 | 48:43 | na fila | |
+| 77 | Hope for the World - A Sermon on Ephesians 3:9-11 | 47:07 | na fila | |
+| 78 | The Wisdom of God - A Sermon on Ephesians 3:10 | 48:17 | na fila | |
+| 79 | Prayer: Boldness and Access - A Sermon on Ephesians 3:12 | 44:31 | na fila | |
+| 80 | Praying to the Father - A Sermon on Ephesians 3:14-15 | 45:05 | na fila | |
+| 81 | The Inner Man - A Sermon on Ephesians 3:16 | 44:11 | na fila | |
+| 82 | The Importance of Spiritual Growth - A Sermon on Ephesians 3:16 | 46:39 | na fila | |
+| 83 | Christ in the Heart - A Sermon on Ephesians 3:17 | 44:55 | na fila | |
+| 84 | The Indwelling Christ - A Sermon on Ephesians 3:17 | 42:57 | na fila | |
+| 85 | The Heart Prepared - A Sermon on Ephesians 3:17 | 46:51 | na fila | |
+| 86 | Rooted in Love - A Sermon on Ephesians 3:17 | 44:29 | na fila | |
+| 87 | Grounded in Love - A Sermon on Ephesians 3:17 | 44:21 | na fila | |
+| 88 | Able to Comprehend - A Sermon on Ephesians 3:18-19 | 47:05 | na fila | |
+| 89 | Breadth, Length, Depth, Height - A Sermon on Ephesians 3:18-19 | 46:17 | na fila | |
+| 90 | Knowing the Love of Christ - A Sermon on Ephesians 3:18-19 | 48:57 | na fila | |
+| 91 | Experimental Christianity - A Sermon on Ephesians 3:18-19 | 44:59 | na fila | |
+| 92 | Seeking to Comprehend - A Sermon on Ephesians 3:19 | 43:23 | na fila | |
+| 93 | Preparing for the Guest - A Sermon on Ephesians 3:19 | 46:07 | na fila | |
+| 94 | All the Fullness of God - A Sermon on Ephesians 3:19 | 46:19 | na fila | |
+| 95 | The Fullness Experienced - A Sermon on Ephesians 3:19 | 49:25 | na fila | |
+| 96 | The Greatness and Power of God - A Sermon on Ephesians 3:20-21 | 48:35 | na fila | |
+| 97 | Practical Application of Doctrine - A Sermon on Ephesians 4:1 | 42:19 | na fila | |
+| 98 | Worthy of Our Calling - A Sermon on Ephesians 4:1-3 | 46:11 | na fila | |
+| 99 | Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3 | 47:45 | na fila | |
+| 100 | The Body of Christ - A Sermon on Ephesians 4:4-6 | 44:35 | na fila | |
+| 101 | The Work of the Spirit in the Church - A Sermon on Ephesians 4:4-6 | 43:29 | na fila | |
+| 102 | Revival - A Sermon on Ephesians 4:4-6 | 45:49 | na fila | |
+| 103 | Divisions in the Church - A Sermon on Ephesians 4:4 | 46:01 | na fila | |
+| 104 | One Lord - A Sermon on Ephesians 4:5 | 45:03 | na fila | |
+| 105 | One Faith - A Sermon on Ephesians 4:5 | 49:21 | na fila | |
+| 106 | One Baptism - A Sermon on Ephesians 4:5 | 43:51 | na fila | |
+| 107 | One God - A Sermon on Ephesians 4:6 | 47:23 | na fila | |
+| 108 | Differing Gifts - A Sermon on Ephesians 4:7-11 | 48:19 | na fila | |
+| 109 | The Drama of Redemption - A Sermon on Ephesians 4:9-10 | 49:49 | na fila | |
+| 110 | The Church and the World - A Sermon on Ephesians 4:13 | 41:03 | na fila | |
+| 111 | Faith and Knowledge - A Sermon on Ephesians 4:13 | 44:03 | na fila | |
+| 112 | No Longer Children - A Sermon on Ephesians 4:14 | 46:53 | na fila | |
+| 113 | The Wiles of the Devil - A Sermon on Ephesians 4:14 | 47:13 | na fila | |
+| 114 | Speaking the Truth in Love - A Sermon on Ephesians 4:15 | 48:19 | na fila | |
+| 115 | Growing Up - A Sermon on Ephesians 4:14-16 | 46:29 | na fila | |
+| 116 | Activities and Life - A Sermon on Ephesians 4:14-16 | 43:09 | na fila | |
+| 117 | Practice Rooted in Doctrine - A Sermon on Ephesians 4:17 | 44:03 | na fila | |
+| 118 | The Emptiness of the Christless Life - A Sermon on Ephesians 4:17-19 | 43:29 | na fila | |
+| 119 | Darkness and Light - A Sermon on Ephesians 4:17-19 | 47:57 | na fila | |
+| 120 | Hearing and Learning Christ - A Sermon on Ephesians 4:20-21 | 47:45 | na fila | |
+| 121 | Holiness and Sanctification - A Sermon on Ephesians 4:22-24 | 41:39 | na fila | |
+| 122 | Corruption, Lusts, Deceits - A Sermon on Ephesians 4:22-24 | 48:59 | na fila | |
+| 123 | When Not to Pray, but to Act - A Sermon on Ephesians 4:22-24 | 46:09 | na fila | |
+| 124 | Renewed in the Spirit of the Mind - A Sermon on Ephesians 4:23 | 46:05 | na fila | |
+| 125 | Be Up and Doing! - A Sermon on Ephesians 4:24 | 43:51 | na fila | |
+| 126 | Putting on the New Man - A Sermon on Ephesians 4:25 | 48:55 | na fila | |
+| 127 | Putting Away Lying - A Sermon on Ephesians 4:25 | 45:57 | na fila | |
+| 128 | Sinful and Righteous Anger - A Sermon on Ephesians 4:20-27 | 46:25 | na fila | |
+| 129 | Not Stealing, but Labouring - A Sermon on Ephesians 4:28 | 48:11 | na fila | |
+| 130 | Communicating with Others - A Sermon on Ephesians 4:29 | 47:29 | na fila | |
+| 131 | Grieve Not the Holy Spirit - A Sermon on Ephesians 4:30 | 47:47 | na fila | |
+| 132 | Imitators of God - A Sermon on Ephesians 5:1-2 | 45:21 | na fila | |
+| 133 | The Atoning Work of Christ - A Sermon on Ephesians 5:2 | 49:03 | na fila | |
+| 134 | Distinct Roles of Church and State - A Sermon on Ephesians 5:3-5 | 50:27 | na fila | |
+| 135 | Evils Not ... Among Saints - A Sermon on Ephesians 5:3-5 | 47:57 | na fila | |
+| 136 | The Kingdom of Christ and God - A Sermon on Ephesians 5:5 | 44:25 | na fila | |
+| 137 | The Wrath of God - A Sermon on Ephesians 5:6 | 52:23 | na fila | |
+| 138 | Children of Light - A Sermon on Ephesians 5:7-8 | 46:31 | na fila | |
+| 139 | Unfruitful Works of Darkness - A Sermon on Ephesians 5:8-13 | 46:23 | na fila | |
+| 140 | The Fruit of Light - A Sermon on Ephesians 5:9-10 | 44:27 | na fila | |
+| 141 | Acceptable Unto the Lord - A Sermon on Ephesians 5:8-10 | 45:43 | na fila | |
+| 142 | Exposed by the Light - A Sermon on Ephesians 5:7-14 | 45:25 | na fila | |
+| 143 | From Darkness to Light - A Sermon on Ephesians 5:14 | 44:47 | na fila | |
+| 144 | Worship in the Spirit - A Sermon on Ephesians 5:19 | 51:51 | na fila | |
+| 145 | True Melody - A Sermon on Ephesians 5:19 | 48:03 | na fila | |
+| 146 | Singing to the Lord - A Sermon on Ephesians 5:19 | 47:53 | na fila | |
+| 147 | Giving Thanks Always Unto God - A Sermon on Ephesians 5:20 | 47:29 | na fila | |
+| 148 | Submission in the Spirit - A Sermon on Ephesians 5:21 | 49:49 | na fila | |
+| 149 | The Spirit of Christ - A Sermon on Ephesians 5:21 | 45:50 | na fila | |
+| 150 | Basic Principles - A Sermon on Ephesians 5:22-23 | 46:47 | na fila | |
+| 151 | The Order of Creation - A Sermon on Ephesians 5:22-24 | 48:23 | na fila | |
+| 152 | The Analogy of the Body - A Sermon on Ephesians 5:22-24 | 50:01 | na fila | |
+| 153 | True Love - A Sermon on Ephesians 5:25-33 | 44:29 | na fila | |
+| 154 | The Bride of Christ - A Sermon on Ephesians 5:25-27 | 45:55 | na fila | |
+| 155 | Purification of the Bride - A Sermon on Ephesians 5:25-27 | 51:53 | na fila | |
+| 156 | The Bride's Privileges - A Sermon on Ephesians 5:25-33 | 44:11 | na fila | |
+| 157 | The Husband's Duties - A Sermon from Ephesians 5:25-33 | 44:27 | na fila | |
+| 158 | Discipline and the Modern Mind - A Sermon on Ephesians 6:1-4 | 44:47 | na fila | |
+| 159 | Balanced Discipline - A Sermon on Ephesians 6:1-4 | 44:47 | na fila | |
+| 160 | Godly Upbringing - A Sermon on Ephesians 6:1-4 | 43:39 | na fila | |
+| 161 | Things that are God's - A Sermon on Ephesians 6:5-9 | 48:07 | na fila | |
+| 162 | The Christian's Priorities - A Sermon on Ephesians 6:5-9 | 51:23 | na fila | |
+| 163 | Our Master in Heaven - A Sermon on Ephesians 6:5-9 | 48:21 | na fila | |
+| 164 | Introduction - A Sermon on Ephesians 6:10 | 47:01 | na fila | |
+| 165 | The Only Way - A Sermon on Ephesians 6:10-11 | 48:21 | na fila | |
+| 166 | The Enemy - A Sermon on Ephesians 6:11-12 | 46:53 | na fila | |
+| 167 | The Enemy Described - A Sermon on Ephesians 6:10-13 | 43:39 | na fila | |
+| 168 | The Origin of Evil - A Sermon on Ephesians 6:10-13 | 47:51 | na fila | |
+| 169 | The Wiles of the Devil - A Sermon on Ephesians 6:10-13 | 47:43 | na fila | |
+| 170 | The Devil and the Nations - A Sermon on Ephesians 6:10-13 | 46:41 | na fila | |
+| 171 | Spiritism - A Sermon on Ephesians 6:10-13 | 47:35 | na fila | |
+| 172 | Spiritism and the Christian - A Sermon on Ephesians 6:10-13 | 48:09 | na fila | |
+| 173 | Demon Possession - A Sermon on Ephesians 6:10-13 | 45:23 | na fila | |
+| 174 | Common and Special Grace - A Sermon on Ephesians 6:10-13 | 48:15 | na fila | |
+| 175 | The Strong Man Disarmed - A Sermon on Ephesians 6:10-13 | 42:51 | na fila | |
+| 176 | The Christian and the Devil - A Sermon on Ephesians 6:10-13 | 45:35 | na fila | |
+| 177 | Schism in the Church (1) - A Sermon on Ephesians 6:10-13 | 48:09 | na fila | |
+| 178 | Schism in the Church (2) - A Sermon on Ephesians 6:10-13 | 47:59 | na fila | |
+| 179 | Cults - A Sermon on Ephesians 6:10-13 | 43:29 | na fila | |
+| 180 | Counterfeits - A Sermon on Ephesians 6:10-13 | 50:27 | na fila | |
+| 181 | Watchfulness - A Sermon on Ephesians 6:10-13 | 47:03 | na fila | |
+| 182 | Philosophy and Vain Deceit - A Sermon on Ephesians 6:10-13 | 47:07 | na fila | |
+| 183 | Knowledge Puffs Up - A Sermon on Ephesians 6:10-13 | 44:23 | na fila | |
+| 184 | God in the Flesh - A Sermon on Ephesians 6:10-13 | 47:49 | na fila | |
+| 185 | Faith and Experience - A Sermon on Ephesians 6:10-13 | 50:17 | na fila | |
+| 186 | Physical, Psychological, Spiritual - A Sermon on Ephesians 6:10-13 | 53:11 | na fila | |
+| 187 | True and False Assurance - A Sermon on Ephesians 6:10-13 | 46:27 | na fila | |
+| 188 | Attacks on Assurance (1) - A Sermon on Ephesians 6:10-13 | 42:43 | na fila | |
+| 189 | Attacks on Assurance (2) - A Sermon on Ephesians 6:10-13 | 47:37 | na fila | |
+| 190 | Quenching The Spirit (1) - A Sermon on Ephesians 6:10-13 | 46:43 | na fila | |
+| 191 | Quenching The Spirit (2) - A Sermon on Ephesians 6:10-13 | 48:49 | na fila | |
+| 192 | Temptation and Sin - A Sermon on Ephesians 6:10-13 | 46:13 | na fila | |
+| 193 | Discouragement - A Sermon on Ephesians 6:10-13 | 48:47 | na fila | |
+| 194 | Worry and Anxiety - A Sermon on Ephesians 6:10-13 | 57:11 | na fila | |
+| 195 | Man's Greatest Problem: Self - A Sermon on Ephesians 6:10-13 | 48:53 | na fila | |
+| 196 | True and False Zeal - A Sermon on Ephesians 6:10-13 | 48:35 | na fila | |
+| 197 | Worldliness - A Sermon on Ephesians 6:10-13 | 45:39 | na fila | |
+| 198 | The Call to Battle - A Sermon on Ephesians 6:10-13 | 46:09 | na fila | |
+| 199 | God's Battle, not Ours - A Sermon on Ephesians 6:10-13 | 51:39 | na fila | |
+| 200 | Who Does the Fighting? - A Sermon on Ephesians 6:10-13 | 47:57 | na fila | |
+| 201 | Morale - A Sermon on Ephesians 6:10-13 | 49:21 | na fila | |
+| 202 | Food and Drink - A Sermon on Ephesians 6:10-13 | 48:25 | na fila | |
+| 203 | Exercise - A Sermon on Ephesians 6:10-13 | 43:25 | na fila | |
+| 204 | Discipline - A Sermon on Ephesians 6:10-13 | 47:21 | na fila | |
+| 205 | The Promises - A Sermon on Ephesians 6:10-13 | 50:27 | na fila | |
+| 206 | Trust in God and ... - A Sermon on Ephesians 6:10-13 | 46:49 | na fila | |
+| 207 | Things to Avoid - A Sermon on Ephesians 6:10-13 | 49:33 | na fila | |
+| 208 | Stand Therefore - A Sermon on Ephesians 6:10-13 | 53:15 | na fila | |
+| 209 | The Whole Armour of God - A Sermon on Ephesians 6:13-15 | 46:39 | na fila | |
+| 210 | Loins Girt About with Truth - A Sermon on Ephesians 6:14 | 44:57 | na fila | |
+| 211 | The Only Authority - A Sermon on Ephesians 6:14 | 44:07 | na fila | |
+| 212 | The Scripture of Truth - A Sermon on Ephesians 6:14 | 47:19 | na fila | |
+| 213 | The Truth of God - A Sermon on Ephesians 6:14 | 50:19 | na fila | |
+| 214 | The Faith of the Gospel - A Sermon on Ephesians 6:14 | 49:21 | na fila | |
+| 215 | The Truth Revealed in Scripture - A Sermon on Ephesians 6:14 | 51:09 | na fila | |
+| 216 | Girded with Truth - A Sermon on Ephesians 6:14 | 51:13 | na fila | |
+| 217 | The Breastplate of Righteousness - A Sermon on Ephesians 6:14 | 43:37 | na fila | |
+| 218 | Righteousness of God by Faith - A Sermon on Ephesians 6:14 | 46:07 | na fila | |
+| 219 | Putting on the Breastplate - A Sermon on Ephesians 6:14 | 42:43 | na fila | |
+| 220 | Citizens of Heaven - A Sermon on Ephesians 6:14 | 43:47 | na fila | |
+| 221 | Resisting the Devil - A Sermon on Ephesians 6:14 | 44:03 | na fila | |
+| 222 | Looking Unto Jesus - A Sermon on Ephesians 6:14 | 47:21 | na fila | |
+| 223 | Slaves of Christ - A Sermon on Ephesians 6:14 | 44:09 | na fila | |
+| 224 | Marching Orders - A Sermon on Ephesians 6:14 | 52:15 | na fila | |
+| 225 | Stand Fast - A Sermon on Ephesians 6:15 | 54:37 | na fila | |
+| 226 | Mobility - A Sermon on Ephesians 6:15 | 49:47 | na fila | |
+| 227 | The Shield of Faith - A Sermon on Ephesians 6:16 | 47:55 | na fila | |
+| 228 | The Helmet of Salvation - A Sermon on Ephesians 6:17 | 51:07 | na fila | |
+| 229 | The Sword of The Spirit - A Sermon on Ephesians 6:17 | 54:11 | na fila | |
+| 230 | Praying in the Spirit - A Sermon on Ephesians 6:18 | 51:49 | na fila | |
+| 231 | Praying for All the Saints - A Sermon on Ephesians 6:18-20 | 48:57 | na fila | |

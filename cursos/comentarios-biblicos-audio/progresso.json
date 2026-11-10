@@ -1172,7 +1172,8 @@
   "PeMNGO9cgK8",
   "i0pr51rivpw",
   "pfpCp9M2o4U",
-  "wziqLVnbpig"
+  "wziqLVnbpig",
+  "iboSZx66yqI"
  ],
  "historico": [
   {
@@ -14043,6 +14044,17 @@
    "palavras": 8632,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/366-the-message-of-the-bible-a-sermon-on-romans-15-4.md",
+   "commit": "c60fc0a7"
+  },
+  {
+   "id": "iboSZx66yqI",
+   "tag": "#LJEE001",
+   "titulo": "The Mystery of God - Ephesians 1:1",
+   "fim": "2026-11-10 13:08:32",
+   "segundos": 10.6,
+   "palavras": 6060,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/001-the-mystery-of-god-ephesians-1-1.md",
    "commit": ""
   }
  ],
@@ -14370,13 +14382,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "wziqLVnbpig",
-  "tag": "#LJRE366",
-  "titulo": "The Message of the Bible – A Sermon on Romans 15:4",
-  "modulo": "Lloyd-Jones · Romans (sermões originais)",
+  "msg_id": "iboSZx66yqI",
+  "tag": "#LJEE001",
+  "titulo": "The Mystery of God - Ephesians 1:1",
+  "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 107.6,
-  "inicio": "2026-11-10 13:08:00",
+  "size_mb": 77.9,
+  "inicio": "2026-11-10 13:08:22",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
