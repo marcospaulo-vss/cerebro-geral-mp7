@@ -1229,7 +1229,8 @@
   "86zmsO7i25w",
   "bCcuAtBGXwA",
   "6JyKG38OSJM",
-  "pC_CNRtNleQ"
+  "pC_CNRtNleQ",
+  "4ZUb3M_uf_A"
  ],
  "historico": [
   {
@@ -14727,6 +14728,17 @@
    "palavras": 6082,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/058-access-to-the-father-ephesians-2-18.md",
+   "commit": "3e0c2eab"
+  },
+  {
+   "id": "4ZUb3M_uf_A",
+   "tag": "#LJEE059",
+   "titulo": "Lord, Teach Us to Pray - Ephesians 2:18",
+   "fim": "2026-11-10 13:28:27",
+   "segundos": 8.7,
+   "palavras": 6386,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/059-lord-teach-us-to-pray-ephesians-2-18.md",
    "commit": ""
   }
  ],
@@ -15055,13 +15067,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pC_CNRtNleQ",
-  "tag": "#LJEE058",
-  "titulo": "Access to the Father - Ephesians 2:18",
+  "msg_id": "4ZUb3M_uf_A",
+  "tag": "#LJEE059",
+  "titulo": "Lord, Teach Us to Pray - Ephesians 2:18",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.3,
-  "inicio": "2026-11-10 13:27:58",
+  "size_mb": 83.3,
+  "inicio": "2026-11-10 13:28:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

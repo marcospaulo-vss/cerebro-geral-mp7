@@ -67,7 +67,7 @@ atualizado: 2026-11-10
 | 56 | [The One Mediator - Ephesians 2:16](056-the-one-mediator-ephesians-2-16.md) | 43:45 | 5.915 | Legenda automática do YouTube (en-orig) |
 | 57 | [Peace With God - Ephesians 2:17](057-peace-with-god-ephesians-2-17.md) | 46:17 | 6.575 | Legenda automática do YouTube (en-orig) |
 | 58 | [Access to the Father - Ephesians 2:18](058-access-to-the-father-ephesians-2-18.md) | 46:35 | 6.082 | Legenda automática do YouTube (en-orig) |
-| 59 | Lord, Teach Us to Pray - Ephesians 2:18 | 45:31 | na fila | |
+| 59 | [Lord. Teach Us to Pray - Ephesians 2:18](059-lord-teach-us-to-pray-ephesians-2-18.md) | 45:31 | 6.386 | Legenda automática do YouTube (en-orig) |
 | 60 | Praying in the Spirit - Ephesians 2:18 | 46:01 | na fila | |
 | 61 | Christian Unity - Ephesians 2:19 | 46:29 | na fila | |
 | 62 | Heavenly Citizenship - Ephesians 2:19 | 47:31 | na fila | |
