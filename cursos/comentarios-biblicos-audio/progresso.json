@@ -1265,7 +1265,8 @@
   "4oZppS9fYfA",
   "eKDLho5mU7o",
   "GwpkqjYxlmw",
-  "P4uxpS287qI"
+  "P4uxpS287qI",
+  "Is04mbYi1t8"
  ],
  "historico": [
   {
@@ -15159,6 +15160,17 @@
    "palavras": 6492,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/094-all-the-fullness-of-god-a-sermon-on-ephesians-3-19.md",
+   "commit": "74186a4e"
+  },
+  {
+   "id": "Is04mbYi1t8",
+   "tag": "#LJEE095",
+   "titulo": "The Fullness Experienced - A Sermon on Ephesians 3:19",
+   "fim": "2026-11-10 13:40:59",
+   "segundos": 10.5,
+   "palavras": 6720,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/095-the-fullness-experienced-a-sermon-on-ephesians-3-19.md",
    "commit": ""
   }
  ],
@@ -15487,13 +15499,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "P4uxpS287qI",
-  "tag": "#LJEE094",
-  "titulo": "All the Fullness of God - A Sermon on Ephesians 3:19",
+  "msg_id": "Is04mbYi1t8",
+  "tag": "#LJEE095",
+  "titulo": "The Fullness Experienced - A Sermon on Ephesians 3:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.8,
-  "inicio": "2026-11-10 13:40:19",
+  "size_mb": 90.5,
+  "inicio": "2026-11-10 13:40:49",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

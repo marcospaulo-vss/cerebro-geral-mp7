@@ -103,7 +103,7 @@ atualizado: 2026-11-10
 | 92 | [Seeking to Comprehend - A Sermon on Ephesians 3:19](092-seeking-to-comprehend-a-sermon-on-ephesians-3-19.md) | 43:23 | 6.236 | Legenda automática do YouTube (en-orig) |
 | 93 | [Preparing for the Guest - A Sermon on Ephesians 3:19](093-preparing-for-the-guest-a-sermon-on-ephesians-3-19.md) | 46:07 | 6.875 | Legenda automática do YouTube (en-orig) |
 | 94 | [All the Fullness of God - A Sermon on Ephesians 3:19](094-all-the-fullness-of-god-a-sermon-on-ephesians-3-19.md) | 46:19 | 6.492 | Legenda automática do YouTube (en-orig) |
-| 95 | The Fullness Experienced - A Sermon on Ephesians 3:19 | 49:25 | na fila | |
+| 95 | [The Fullness Experienced - A Sermon on Ephesians 3:19](095-the-fullness-experienced-a-sermon-on-ephesians-3-19.md) | 49:25 | 6.720 | Legenda automática do YouTube (en-orig) |
 | 96 | The Greatness and Power of God - A Sermon on Ephesians 3:20-21 | 48:35 | na fila | |
 | 97 | Practical Application of Doctrine - A Sermon on Ephesians 4:1 | 42:19 | na fila | |
 | 98 | Worthy of Our Calling - A Sermon on Ephesians 4:1-3 | 46:11 | na fila | |
