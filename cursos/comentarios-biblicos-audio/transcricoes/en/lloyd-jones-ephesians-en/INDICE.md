@@ -91,7 +91,7 @@ atualizado: 2026-11-10
 | 80 | [Praying to the Father - A Sermon on Ephesians 3:14-15](080-praying-to-the-father-a-sermon-on-ephesians-3-14-15.md) | 45:05 | 6.433 | Legenda automática do YouTube (en-orig) |
 | 81 | [The Inner Man - A Sermon on Ephesians 3:16](081-the-inner-man-a-sermon-on-ephesians-3-16.md) | 44:11 | 6.495 | Legenda automática do YouTube (en-orig) |
 | 82 | [The Importance of Spiritual Growth - A Sermon on Ephesians 3:16](082-the-importance-of-spiritual-growth-a-sermon-on-ephesians-3-16.md) | 46:39 | 6.861 | Legenda automática do YouTube (en-orig) |
-| 83 | Christ in the Heart - A Sermon on Ephesians 3:17 | 44:55 | na fila | |
+| 83 | [Christ in the Heart - A Sermon on Ephesians 3:17](083-christ-in-the-heart-a-sermon-on-ephesians-3-17.md) | 44:55 | 6.622 | Legenda automática do YouTube (en-orig) |
 | 84 | The Indwelling Christ - A Sermon on Ephesians 3:17 | 42:57 | na fila | |
 | 85 | The Heart Prepared - A Sermon on Ephesians 3:17 | 46:51 | na fila | |
 | 86 | Rooted in Love - A Sermon on Ephesians 3:17 | 44:29 | na fila | |

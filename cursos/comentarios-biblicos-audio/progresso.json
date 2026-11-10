@@ -1253,7 +1253,8 @@
   "JA_m5DTuLYw",
   "bYnsiXrYF6c",
   "jVrTdEghtV0",
-  "Imq_QiVE9LQ"
+  "Imq_QiVE9LQ",
+  "UWeq42YIk4s"
  ],
  "historico": [
   {
@@ -15015,6 +15016,17 @@
    "palavras": 6861,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/082-the-importance-of-spiritual-growth-a-sermon-on-ephesians-3-16.md",
+   "commit": "7838cdb1"
+  },
+  {
+   "id": "UWeq42YIk4s",
+   "tag": "#LJEE083",
+   "titulo": "Christ in the Heart - A Sermon on Ephesians 3:17",
+   "fim": "2026-11-10 13:36:45",
+   "segundos": 10.6,
+   "palavras": 6622,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/083-christ-in-the-heart-a-sermon-on-ephesians-3-17.md",
    "commit": ""
   }
  ],
@@ -15343,13 +15355,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Imq_QiVE9LQ",
-  "tag": "#LJEE082",
-  "titulo": "The Importance of Spiritual Growth - A Sermon on Ephesians 3:16",
+  "msg_id": "UWeq42YIk4s",
+  "tag": "#LJEE083",
+  "titulo": "Christ in the Heart - A Sermon on Ephesians 3:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.4,
-  "inicio": "2026-11-10 13:36:15",
+  "size_mb": 82.2,
+  "inicio": "2026-11-10 13:36:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
