@@ -1114,7 +1114,8 @@
   "ZeYFiYeDlOc",
   "gBoktOtSdV0",
   "mcZ7U7w_Zbs",
-  "jiwzOupsVMo"
+  "jiwzOupsVMo",
+  "3xfQm5nHD0U"
  ],
  "historico": [
   {
@@ -13347,6 +13348,17 @@
    "palavras": 8154,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/304-spiritual-gifts-1-a-sermon-on-romans-12-6.md",
+   "commit": "96f2ac55"
+  },
+  {
+   "id": "3xfQm5nHD0U",
+   "tag": "#LJRE305",
+   "titulo": "Spiritual Gifts (2) - A Sermon on Romans 12:6",
+   "fim": "2026-11-10 12:42:22",
+   "segundos": 7.9,
+   "palavras": 7382,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/305-spiritual-gifts-2-a-sermon-on-romans-12-6.md",
    "commit": ""
   }
  ],
@@ -13670,13 +13682,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jiwzOupsVMo",
-  "tag": "#LJRE304",
-  "titulo": "Spiritual Gifts (1) - A Sermon on Romans 12:6",
+  "msg_id": "3xfQm5nHD0U",
+  "tag": "#LJRE305",
+  "titulo": "Spiritual Gifts (2) - A Sermon on Romans 12:6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.3,
-  "inicio": "2026-11-10 12:41:56",
+  "size_mb": 89.6,
+  "inicio": "2026-11-10 12:42:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
