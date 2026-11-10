@@ -135,3 +135,8 @@ Planilha de mensageria fechada: números finais lidos na Infobip, no ActiveCampa
 - **Cliques no link da live:** 1.232 dos grupos (59%), 792 da API e 56 do e-mail. Como não são únicos, os ≈ 2.080 cliques correspondem a um pico de 620.
 - **Formato dos lembretes:** o botão direto para a live (19h) levou 704 cliques; o botão de áudio (18h), 88.
 - **Alcance perdido:** a L7 (168 mil e-mails) não recebeu, cerca de 190 grupos ficaram sem admin, o onboarding de inscritos ficou desligado e a cota do e-mail travou até 09/11.
+- **Ligações (relatórios da LigueLead, 10/11):**
+  - **B1, 07/11, 17h30:** 4.976 discadas, 3.473 atendidas (69,8%) e 2.745 ouviram o áudio inteiro. Custo R$ 736,30.
+  - **B3, 09/11, 18h35 a 19h12:** 22.372 discadas, 14.466 atendidas (64,7%) e 11.314 ouviram o áudio inteiro (78%). Custo R$ 1.733,88, contra os R$ 3.300 estimados.
+  - **URA:** nenhuma das duas tinha URA, então nenhum dígito foi captado. O "digite 1" da B3 não funcionou.
+  - **Total da live:** ≈ R$ 13.102 de R$ 16 mil.
