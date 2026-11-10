@@ -986,7 +986,8 @@
   "lP_cJxRBM1Y",
   "PmiNj6gHdJQ",
   "q4cUPBpiW9Y",
-  "HUnMs3UjRok"
+  "HUnMs3UjRok",
+  "nLR_61CujPs"
  ],
  "historico": [
   {
@@ -11811,6 +11812,17 @@
    "palavras": 6944,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/176-to-glorify-christ-a-sermon-on-romans-8-28-30.md",
+   "commit": "ebbc41fe"
+  },
+  {
+   "id": "nLR_61CujPs",
+   "tag": "#LJRE177",
+   "titulo": "Justified and Glorified - A Sermon on Romans 8:28-30",
+   "fim": "2026-11-10 11:51:20",
+   "segundos": 11.6,
+   "palavras": 7424,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/177-justified-and-glorified-a-sermon-on-romans-8-28-30.md",
    "commit": ""
   }
  ],
@@ -12134,13 +12146,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "HUnMs3UjRok",
-  "tag": "#LJRE176",
-  "titulo": "To Glorify Christ - A Sermon on Romans 8:28-30",
+  "msg_id": "nLR_61CujPs",
+  "tag": "#LJRE177",
+  "titulo": "Justified and Glorified - A Sermon on Romans 8:28-30",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.8,
-  "inicio": "2026-11-10 11:50:47",
+  "size_mb": 92.7,
+  "inicio": "2026-11-10 11:51:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
