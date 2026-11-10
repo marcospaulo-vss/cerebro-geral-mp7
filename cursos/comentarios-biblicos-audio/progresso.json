@@ -759,7 +759,8 @@
   "fD3jMjTXEMo",
   "JefcIXh9vYw",
   "iRlPXMa6BA4",
-  "C8Kxku_efik"
+  "C8Kxku_efik",
+  "ggfPq_Hc7uM"
  ],
  "historico": [
   {
@@ -9087,6 +9088,17 @@
    "palavras": 4411,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/005-salmo-26-comentario-de-joao-calvino.md",
+   "commit": "1d85bd22"
+  },
+  {
+   "id": "ggfPq_Hc7uM",
+   "tag": "#CVSL006",
+   "titulo": "Salmo 23 Comentário de João Calvino",
+   "fim": "2026-11-10 10:17:34",
+   "segundos": 8.5,
+   "palavras": 3577,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/006-salmo-23-comentario-de-joao-calvino.md",
    "commit": ""
   }
  ],
@@ -9409,13 +9421,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "C8Kxku_efik",
-  "tag": "#CVSL005",
-  "titulo": "Salmo 26 Comentário de João Calvino",
+  "msg_id": "ggfPq_Hc7uM",
+  "tag": "#CVSL006",
+  "titulo": "Salmo 23 Comentário de João Calvino",
   "modulo": "Calvino · Comentário de Salmos (trechos)",
   "submodulo": "Claudio Lima",
-  "size_mb": 80.8,
-  "inicio": "2026-11-10 10:17:06",
+  "size_mb": 62.6,
+  "inicio": "2026-11-10 10:17:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
