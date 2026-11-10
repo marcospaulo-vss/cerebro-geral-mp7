@@ -862,7 +862,8 @@
   "8LjndxqQROI",
   "6GfMhZB1o38",
   "mD4izpD60MM",
-  "C4eK-dCYxkg"
+  "C4eK-dCYxkg",
+  "pOwWNHlnwuo"
  ],
  "historico": [
   {
@@ -10323,6 +10324,17 @@
    "palavras": 7428,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/051-propitiation-a-sermon-on-romans-3-25.md",
+   "commit": "6074241d"
+  },
+  {
+   "id": "pOwWNHlnwuo",
+   "tag": "#LJRE052",
+   "titulo": "The Blood of Jesus Christ - A Sermon on Romans 3:25",
+   "fim": "2026-11-10 10:57:48",
+   "segundos": 9.4,
+   "palavras": 6608,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/052-the-blood-of-jesus-christ-a-sermon-on-romans-3-25.md",
    "commit": ""
   }
  ],
@@ -10645,13 +10657,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "C4eK-dCYxkg",
-  "tag": "#LJRE051",
-  "titulo": "Propitiation - A Sermon on Romans 3:25",
+  "msg_id": "pOwWNHlnwuo",
+  "tag": "#LJRE052",
+  "titulo": "The Blood of Jesus Christ - A Sermon on Romans 3:25",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 95.8,
-  "inicio": "2026-11-10 10:57:19",
+  "size_mb": 88.2,
+  "inicio": "2026-11-10 10:57:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
