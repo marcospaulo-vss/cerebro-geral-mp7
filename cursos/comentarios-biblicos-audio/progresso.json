@@ -1385,7 +1385,8 @@
   "RiS4uCvB7Do",
   "3TkAeyzi0Tc",
   "6mbcmugMC8I",
-  "ZN8siw4wmSc"
+  "ZN8siw4wmSc",
+  "xfVe5qCDoX8"
  ],
  "historico": [
   {
@@ -16599,6 +16600,17 @@
    "palavras": 8289,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/215-the-truth-revealed-in-scripture-a-sermon-on-ephesians-6-14.md",
+   "commit": "4d199a9f"
+  },
+  {
+   "id": "xfVe5qCDoX8",
+   "tag": "#LJEE216",
+   "titulo": "Girded with Truth - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:27:42",
+   "segundos": 9.0,
+   "palavras": 7973,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/216-girded-with-truth-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16928,13 +16940,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZN8siw4wmSc",
-  "tag": "#LJEE215",
-  "titulo": "The Truth Revealed in Scripture - A Sermon on Ephesians 6:14",
+  "msg_id": "xfVe5qCDoX8",
+  "tag": "#LJEE216",
+  "titulo": "Girded with Truth - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.7,
-  "inicio": "2026-11-10 14:27:13",
+  "size_mb": 93.8,
+  "inicio": "2026-11-10 14:27:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
