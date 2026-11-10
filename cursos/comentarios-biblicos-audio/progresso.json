@@ -784,7 +784,8 @@
   "4JUi3m17Z-k",
   "hU3g_KTrXBY",
   "tjHypqyf6e0",
-  "mr1vBuMlZPk"
+  "mr1vBuMlZPk",
+  "i3u-rmSHeD4"
  ],
  "historico": [
   {
@@ -9387,6 +9388,17 @@
    "palavras": 410,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/001-biblia-em-audio-thompson-mateus-capitulo-1.md",
+   "commit": "60d89a03"
+  },
+  {
+   "id": "i3u-rmSHeD4",
+   "tag": "#BTMT002",
+   "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 2",
+   "fim": "2026-11-10 10:26:02",
+   "segundos": 8.2,
+   "palavras": 529,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/002-biblia-em-audio-thompson-mateus-capitulo-2.md",
    "commit": ""
   }
  ],
@@ -9709,13 +9721,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "mr1vBuMlZPk",
-  "tag": "#BTMT001",
-  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 1",
+  "msg_id": "i3u-rmSHeD4",
+  "tag": "#BTMT002",
+  "titulo": "Bíblia em áudio - Thompson - Mateus: Capítulo 2",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 9.4,
-  "inicio": "2026-11-10 10:25:34",
+  "size_mb": 10.4,
+  "inicio": "2026-11-10 10:25:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
