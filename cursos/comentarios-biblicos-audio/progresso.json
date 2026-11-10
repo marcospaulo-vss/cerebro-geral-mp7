@@ -1179,7 +1179,8 @@
   "ju2WyZDFOfo",
   "d4IdszRqDm8",
   "akZIpAfRGYo",
-  "zIYGRdLFRbw"
+  "zIYGRdLFRbw",
+  "8e5AEF43hZk"
  ],
  "historico": [
   {
@@ -14127,6 +14128,17 @@
    "palavras": 7039,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/007-chosen-in-him-ephesians-1-4.md",
+   "commit": "f952a8e7"
+  },
+  {
+   "id": "8e5AEF43hZk",
+   "tag": "#LJEE008",
+   "titulo": "Adoption – A Sermon on Ephesians 1:5",
+   "fim": "2026-11-10 13:10:55",
+   "segundos": 9.0,
+   "palavras": 6519,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/008-adoption-a-sermon-on-ephesians-1-5.md",
    "commit": ""
   }
  ],
@@ -14454,13 +14466,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "zIYGRdLFRbw",
-  "tag": "#LJEE007",
-  "titulo": "Chosen in Him - Ephesians 1:4",
+  "msg_id": "8e5AEF43hZk",
+  "tag": "#LJEE008",
+  "titulo": "Adoption – A Sermon on Ephesians 1:5",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.2,
-  "inicio": "2026-11-10 13:10:25",
+  "size_mb": 84.7,
+  "inicio": "2026-11-10 13:10:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
