@@ -977,7 +977,8 @@
   "zXRphxVdkjA",
   "6COukbX9dN0",
   "C2TiueJR3wo",
-  "LVaPku-PX8g"
+  "LVaPku-PX8g",
+  "s_4OBJ_rrmI"
  ],
  "historico": [
   {
@@ -11703,6 +11704,17 @@
    "palavras": 7062,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/167-a-further-work-of-the-spirit-a-sermon-on-romans-8-26-27.md",
+   "commit": "2326fc9c"
+  },
+  {
+   "id": "s_4OBJ_rrmI",
+   "tag": "#LJRE168",
+   "titulo": "The Spirit's Help - A Sermon on Romans 8:26-27",
+   "fim": "2026-11-10 11:48:08",
+   "segundos": 12.1,
+   "palavras": 7810,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/168-the-spirit-s-help-a-sermon-on-romans-8-26-27.md",
    "commit": ""
   }
  ],
@@ -12026,13 +12038,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "LVaPku-PX8g",
-  "tag": "#LJRE167",
-  "titulo": "A Further Work of the Spirit - A Sermon on Romans 8:26-27",
+  "msg_id": "s_4OBJ_rrmI",
+  "tag": "#LJRE168",
+  "titulo": "The Spirit's Help - A Sermon on Romans 8:26-27",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.0,
-  "inicio": "2026-11-10 11:47:36",
+  "size_mb": 90.2,
+  "inicio": "2026-11-10 11:47:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
