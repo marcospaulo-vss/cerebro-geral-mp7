@@ -1390,7 +1390,8 @@
   "nYFWT1KPqj0",
   "X-fU9kVvE_I",
   "SxnuWOoyS3s",
-  "fWrmkHZsO6g"
+  "fWrmkHZsO6g",
+  "j0X_FWbynfk"
  ],
  "historico": [
   {
@@ -16659,6 +16660,17 @@
    "palavras": 6196,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/220-citizens-of-heaven-a-sermon-on-ephesians-6-14.md",
+   "commit": "804376a7"
+  },
+  {
+   "id": "j0X_FWbynfk",
+   "tag": "#LJEE221",
+   "titulo": "Resisting the Devil - A Sermon on Ephesians 6:14",
+   "fim": "2026-11-10 14:29:23",
+   "segundos": 8.8,
+   "palavras": 6872,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/221-resisting-the-devil-a-sermon-on-ephesians-6-14.md",
    "commit": ""
   }
  ],
@@ -16988,13 +17000,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fWrmkHZsO6g",
-  "tag": "#LJEE220",
-  "titulo": "Citizens of Heaven - A Sermon on Ephesians 6:14",
+  "msg_id": "j0X_FWbynfk",
+  "tag": "#LJEE221",
+  "titulo": "Resisting the Devil - A Sermon on Ephesians 6:14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.2,
-  "inicio": "2026-11-10 14:28:54",
+  "size_mb": 80.7,
+  "inicio": "2026-11-10 14:29:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
