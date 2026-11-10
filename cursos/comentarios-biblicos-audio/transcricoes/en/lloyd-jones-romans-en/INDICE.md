@@ -279,7 +279,7 @@ atualizado: 2026-11-10
 | 268 | [Apostle to the Gentiles - A Sermon on Romans 11:13-15](268-apostle-to-the-gentiles-a-sermon-on-romans-11-13-15.md) | 46:49 | 7.068 | Legenda automática do YouTube (en-orig) |
 | 269 | [Life From the Dead - A Sermon on Romans 11:13-15](269-life-from-the-dead-a-sermon-on-romans-11-13-15.md) | 44:17 | 6.433 | Legenda automática do YouTube (en-orig) |
 | 270 | [The Terms Defined - A Sermon on Romans 11:16-17](270-the-terms-defined-a-sermon-on-romans-11-16-17.md) | 43:59 | 6.299 | Legenda automática do YouTube (en-orig) |
-| 271 | The Olive Tree - A Sermon on Romans 11:16-17 | 50:59 | na fila | |
+| 271 | [The Olive Tree - A Sermon on Romans 11:16-17](271-the-olive-tree-a-sermon-on-romans-11-16-17.md) | 50:59 | 7.621 | Legenda automática do YouTube (en-orig) |
 | 272 | None Should Boast - A Sermon on Romans 11:18-22 | 45:05 | na fila | |
 | 273 | Pride - A Sermon on Romans 11:18-22 | 49:41 | na fila | |
 | 274 | God's Goodness and Severity - A Sermon on Romans 11:18-22 | 51:15 | na fila | |

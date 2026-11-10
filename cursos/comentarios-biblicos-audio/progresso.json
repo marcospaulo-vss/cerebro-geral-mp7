@@ -1080,7 +1080,8 @@
   "FWoMPGMXHwI",
   "MmCLpw7EdF0",
   "JbPh83Ih6xA",
-  "YjZOqg2-Veo"
+  "YjZOqg2-Veo",
+  "NG3OTMHm0mI"
  ],
  "historico": [
   {
@@ -12939,6 +12940,17 @@
    "palavras": 6299,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/270-the-terms-defined-a-sermon-on-romans-11-16-17.md",
+   "commit": "dfa22a2b"
+  },
+  {
+   "id": "NG3OTMHm0mI",
+   "tag": "#LJRE271",
+   "titulo": "The Olive Tree - A Sermon on Romans 11:16-17",
+   "fim": "2026-11-10 12:30:46",
+   "segundos": 9.0,
+   "palavras": 7621,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/271-the-olive-tree-a-sermon-on-romans-11-16-17.md",
    "commit": ""
   }
  ],
@@ -13262,13 +13274,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "YjZOqg2-Veo",
-  "tag": "#LJRE270",
-  "titulo": "The Terms Defined - A Sermon on Romans 11:16-17",
+  "msg_id": "NG3OTMHm0mI",
+  "tag": "#LJRE271",
+  "titulo": "The Olive Tree - A Sermon on Romans 11:16-17",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.5,
-  "inicio": "2026-11-10 12:30:18",
+  "size_mb": 93.4,
+  "inicio": "2026-11-10 12:30:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
