@@ -860,7 +860,8 @@
   "oj7rmovwFmM",
   "BxwAJKvd9kQ",
   "8LjndxqQROI",
-  "6GfMhZB1o38"
+  "6GfMhZB1o38",
+  "mD4izpD60MM"
  ],
  "historico": [
   {
@@ -10299,6 +10300,17 @@
    "palavras": 6930,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/049-more-than-forgiveness-a-sermon-on-romans-3-21-31.md",
+   "commit": "dd7db086"
+  },
+  {
+   "id": "mD4izpD60MM",
+   "tag": "#LJRE050",
+   "titulo": "By Free Grace Alone - A Sermon on Romans 3:24",
+   "fim": "2026-11-10 10:57:08",
+   "segundos": 9.0,
+   "palavras": 6861,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/050-by-free-grace-alone-a-sermon-on-romans-3-24.md",
    "commit": ""
   }
  ],
@@ -10621,13 +10633,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6GfMhZB1o38",
-  "tag": "#LJRE049",
-  "titulo": "More than Forgiveness - A Sermon on Romans 3:21-31",
+  "msg_id": "mD4izpD60MM",
+  "tag": "#LJRE050",
+  "titulo": "By Free Grace Alone - A Sermon on Romans 3:24",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.5,
-  "inicio": "2026-11-10 10:56:40",
+  "size_mb": 95.1,
+  "inicio": "2026-11-10 10:56:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
