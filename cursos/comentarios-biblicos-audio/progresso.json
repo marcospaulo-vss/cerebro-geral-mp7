@@ -958,7 +958,8 @@
   "qObzy-BzLXM",
   "XktfpgBe3hU",
   "0gX-nYu9DSo",
-  "TtOEsnuuiys"
+  "TtOEsnuuiys",
+  "ZHfdvcGn8vY"
  ],
  "historico": [
   {
@@ -11475,6 +11476,17 @@
    "palavras": 8014,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/148-the-witness-of-the-spirit-a-sermon-on-romans-8-16.md",
+   "commit": "b88b5b9e"
+  },
+  {
+   "id": "ZHfdvcGn8vY",
+   "tag": "#LJRE149",
+   "titulo": "Faith and Experience - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:41:37",
+   "segundos": 10.9,
+   "palavras": 9128,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/149-faith-and-experience-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11798,13 +11810,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "TtOEsnuuiys",
-  "tag": "#LJRE148",
-  "titulo": "The Witness of the Spirit - A Sermon on Romans 8:16",
+  "msg_id": "ZHfdvcGn8vY",
+  "tag": "#LJRE149",
+  "titulo": "Faith and Experience - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 97.5,
-  "inicio": "2026-11-10 11:41:05",
+  "size_mb": 111.1,
+  "inicio": "2026-11-10 11:41:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
