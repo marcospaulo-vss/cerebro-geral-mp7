@@ -1405,7 +1405,8 @@
   "zBwrCqrdZHQ",
   "dV7wbLU9g2I",
   "O7dSKy4t6bQ",
-  "WLxTg5krzH0"
+  "WLxTg5krzH0",
+  "mbocEmj7j8Y"
  ],
  "historico": [
   {
@@ -16839,6 +16840,17 @@
    "palavras": 7485,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/004-form-of-the-sermon-a-lecture-on-building-a-sermon.md",
+   "commit": "f08543c8"
+  },
+  {
+   "id": "mbocEmj7j8Y",
+   "tag": "#LJPE005",
+   "titulo": "Preaching - A Lecture on Preaching",
+   "fim": "2026-11-10 14:34:26",
+   "segundos": 10.5,
+   "palavras": 7658,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/005-preaching-a-lecture-on-preaching.md",
    "commit": ""
   }
  ],
@@ -17168,13 +17180,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WLxTg5krzH0",
-  "tag": "#LJPE004",
-  "titulo": "Form of The Sermon - A Lecture on Building a Sermon",
+  "msg_id": "mbocEmj7j8Y",
+  "tag": "#LJPE005",
+  "titulo": "Preaching - A Lecture on Preaching",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.3,
-  "inicio": "2026-11-10 14:33:56",
+  "size_mb": 95.9,
+  "inicio": "2026-11-10 14:34:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
