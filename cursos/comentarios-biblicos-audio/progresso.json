@@ -948,7 +948,8 @@
   "GwpvUIsQn04",
   "CiGpFxXVbQk",
   "16gmH2Hlojk",
-  "SVsEvfeT7C0"
+  "SVsEvfeT7C0",
+  "KZmUSd-Qzis"
  ],
  "historico": [
   {
@@ -11355,6 +11356,17 @@
    "palavras": 7587,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/138-leading-and-guidance-a-sermon-on-romans-8-14.md",
+   "commit": "30065845"
+  },
+  {
+   "id": "KZmUSd-Qzis",
+   "tag": "#LJRE139",
+   "titulo": "The Spiritual Outlook - A Sermon on Romans 8:14",
+   "fim": "2026-11-10 11:38:08",
+   "segundos": 8.8,
+   "palavras": 7652,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/139-the-spiritual-outlook-a-sermon-on-romans-8-14.md",
    "commit": ""
   }
  ],
@@ -11678,13 +11690,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "SVsEvfeT7C0",
-  "tag": "#LJRE138",
-  "titulo": "Leading and Guidance - A Sermon on Romans 8:14",
+  "msg_id": "KZmUSd-Qzis",
+  "tag": "#LJRE139",
+  "titulo": "The Spiritual Outlook - A Sermon on Romans 8:14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
   "size_mb": 91.6,
-  "inicio": "2026-11-10 11:37:38",
+  "inicio": "2026-11-10 11:37:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
