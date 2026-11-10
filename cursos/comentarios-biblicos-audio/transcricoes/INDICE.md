@@ -21,7 +21,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Spurgeon · O Tesouro de Davi (Salmos)](pt/spurgeon-tesouro-de-davi/INDICE.md) | pt | Estevão Daniel | 157 / 157 | 63.9 | 425.420 |
 | [Spurgeon · Os Tesouros de Davi (outra leitura)](pt/spurgeon-tesouro-de-davi-mc/INDICE.md) | pt | Pr. Moisés Câmara | 15 / 15 | 5.6 | 42.279 |
 | [Lloyd-Jones · Romanos (sermões)](pt/lloyd-jones-romanos/INDICE.md) | pt | Pr. Moisés Câmara | 1 / 165 | 109.8 | 5.425 |
-| Lloyd-Jones · Pregação e Pregadores | pt | Pr. Moisés Câmara | 0 / 15 | 12.8 | 0 |
+| [Lloyd-Jones · Pregação e Pregadores](pt/lloyd-jones-pregacao-e-pregadores/INDICE.md) | pt | Pr. Moisés Câmara | 1 / 15 | 12.8 | 6.289 |
 | Hernandes Dias Lopes · Comentários Expositivos Hagnos | pt | Maria Alice Stoppa Audiobook | 0 / 28 | 13.0 | 0 |
 | Calvino · Comentário de Salmos (trechos) | pt | Claudio Lima | 0 / 7 | 6.9 | 0 |
 | John Owen · Leituras (A Glória de Cristo) | pt | Pr. Moisés Câmara | 0 / 22 | 4.2 | 0 |

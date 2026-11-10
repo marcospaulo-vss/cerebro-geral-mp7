@@ -711,7 +711,8 @@
   "TwOCAr5rWug",
   "Yk7IdD6VMZo",
   "OZftyj2m94Y",
-  "wETSOjZ42To"
+  "wETSOjZ42To",
+  "TnQ__kRdqDM"
  ],
  "historico": [
   {
@@ -8511,6 +8512,17 @@
    "palavras": 5425,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-romanos/144-romanos-8-9-11-sermao-142-o-espirito-santo-e-todos-os-cristaos-d-marty.md",
+   "commit": "1408bd61"
+  },
+  {
+   "id": "TnQ__kRdqDM",
+   "tag": "#LJPP001",
+   "titulo": "A Primazia da Pregação (Capítulo 1) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:51:33",
+   "segundos": 8.1,
+   "palavras": 6289,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/001-a-primazia-da-pregacao-capitulo-1-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8806,19 +8818,40 @@
   "pG5I6UCQT-Q": true,
   "2BQRrrtc35c": true,
   "fr8rCUfiMbQ": true,
-  "3xP868tiC3k": true
+  "3xP868tiC3k": true,
+  "PWyisNSUdLY": true,
+  "thT_4_hzy_c": true,
+  "OJ9dSzKTxwY": true,
+  "WmbFsfPFXps": true,
+  "idE_bKCY68A": true,
+  "ouvCH9fSHak": true,
+  "oYwfVFRllhY": true,
+  "ysW2zCkqoJg": true,
+  "Qj4O6NUImbI": true,
+  "UQimDnnV-Cg": true,
+  "O-jSV8pXehU": true,
+  "1xF5sZpJV-s": true,
+  "aJiGlOOsMCI": true,
+  "EzwjmMcweng": true,
+  "HHwqPLglzL4": true,
+  "ZW8JTg5FEik": true,
+  "yAJlnYBJoBM": true,
+  "ZIVSjqubzcc": true,
+  "hHc_J7xe0RM": true,
+  "-dtrPMa3A4I": true,
+  "d8sTd9FS1A8": true
  },
  "indisponiveis": {},
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "wETSOjZ42To",
-  "tag": "#LJRM144",
-  "titulo": "Romanos 8.9-11 (Sermão 142 - O Espírito Santo e Todos os Cristãos...) - D.  Martyn Lloyd-Jones",
-  "modulo": "Lloyd-Jones · Romanos (sermões)",
+  "msg_id": "TnQ__kRdqDM",
+  "tag": "#LJPP001",
+  "titulo": "A Primazia da Pregação (Capítulo 1) - D. Martyn Lloyd-Jones",
+  "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 75.7,
-  "inicio": "2026-11-10 09:40:25",
+  "size_mb": 80.6,
+  "inicio": "2026-11-10 09:51:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
