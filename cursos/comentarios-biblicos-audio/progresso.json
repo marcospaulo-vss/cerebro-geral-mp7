@@ -921,7 +921,8 @@
   "eV4lLl9Jc_Y",
   "jpTYjQ6AINM",
   "hI0cik8gRVw",
-  "3Af2FZoZxuY"
+  "3Af2FZoZxuY",
+  "HsavoeTm2LM"
  ],
  "historico": [
   {
@@ -11031,6 +11032,17 @@
    "palavras": 6191,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/111-the-purpose-of-the-law-a-sermon-on-romans-7-7.md",
+   "commit": "d707d6a4"
+  },
+  {
+   "id": "HsavoeTm2LM",
+   "tag": "#LJRE112",
+   "titulo": "Sin's Nature and Character - A Sermon on Romans 7:8",
+   "fim": "2026-11-10 11:23:27",
+   "segundos": 10.0,
+   "palavras": 7120,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/112-sin-s-nature-and-character-a-sermon-on-romans-7-8.md",
    "commit": ""
   }
  ],
@@ -11354,13 +11366,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3Af2FZoZxuY",
-  "tag": "#LJRE111",
-  "titulo": "The Purpose of the Law - A Sermon on Romans 7:7",
+  "msg_id": "HsavoeTm2LM",
+  "tag": "#LJRE112",
+  "titulo": "Sin's Nature and Character - A Sermon on Romans 7:8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.5,
-  "inicio": "2026-11-10 11:22:52",
+  "size_mb": 88.8,
+  "inicio": "2026-11-10 11:23:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
