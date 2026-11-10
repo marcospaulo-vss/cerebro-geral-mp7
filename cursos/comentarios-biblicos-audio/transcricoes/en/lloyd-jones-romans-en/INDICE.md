@@ -149,7 +149,7 @@ atualizado: 2026-11-10
 | 138 | [Leading and Guidance - A Sermon on Romans 8:14](138-leading-and-guidance-a-sermon-on-romans-8-14.md) | 50:01 | 7.587 | Legenda automática do YouTube (en-orig) |
 | 139 | [The Spiritual Outlook - A Sermon on Romans 8:14](139-the-spiritual-outlook-a-sermon-on-romans-8-14.md) | 50:03 | 7.652 | Legenda automática do YouTube (en-orig) |
 | 140 | [The Spirit and The Law - A Sermon on Romans 8:14-15](140-the-spirit-and-the-law-a-sermon-on-romans-8-14-15.md) | 46:45 | 7.125 | Legenda automática do YouTube (en-orig) |
-| 141 | The Spirit of Bondage - A Sermon on Romans 8:15 | 46:19 | na fila | |
+| 141 | [The Spirit of Bondage - A Sermon on Romans 8:15](141-the-spirit-of-bondage-a-sermon-on-romans-8-15.md) | 46:19 | 6.818 | Legenda automática do YouTube (en-orig) |
 | 142 | Freedom from Fear - A Sermon on Romans 8:15 | 49:49 | na fila | |
 | 143 | Sons of God - A Sermon on Romans 8:15 | 51:05 | na fila | |
 | 144 | The Spirit of Adoption - A Sermon on Romans 8:15 | 55:09 | na fila | |

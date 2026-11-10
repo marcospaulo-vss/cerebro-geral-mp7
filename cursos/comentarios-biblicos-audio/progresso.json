@@ -950,7 +950,8 @@
   "16gmH2Hlojk",
   "SVsEvfeT7C0",
   "KZmUSd-Qzis",
-  "rWuZrwb-NiE"
+  "rWuZrwb-NiE",
+  "UGcvVJYAJBc"
  ],
  "historico": [
   {
@@ -11379,6 +11380,17 @@
    "palavras": 7125,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/140-the-spirit-and-the-law-a-sermon-on-romans-8-14-15.md",
+   "commit": "df24a06b"
+  },
+  {
+   "id": "UGcvVJYAJBc",
+   "tag": "#LJRE141",
+   "titulo": "The Spirit of Bondage - A Sermon on Romans 8:15",
+   "fim": "2026-11-10 11:38:50",
+   "segundos": 11.5,
+   "palavras": 6818,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/141-the-spirit-of-bondage-a-sermon-on-romans-8-15.md",
    "commit": ""
   }
  ],
@@ -11702,13 +11714,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "rWuZrwb-NiE",
-  "tag": "#LJRE140",
-  "titulo": "The Spirit and The Law - A Sermon on Romans 8:14-15",
+  "msg_id": "UGcvVJYAJBc",
+  "tag": "#LJRE141",
+  "titulo": "The Spirit of Bondage - A Sermon on Romans 8:15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.6,
-  "inicio": "2026-11-10 11:38:19",
+  "size_mb": 84.8,
+  "inicio": "2026-11-10 11:38:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
