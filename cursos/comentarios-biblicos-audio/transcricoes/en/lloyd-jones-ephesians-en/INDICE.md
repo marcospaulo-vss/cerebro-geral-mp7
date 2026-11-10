@@ -110,7 +110,7 @@ atualizado: 2026-11-10
 | 99 | [Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3](099-keeping-the-unity-of-the-spirit-a-sermon-on-ephesians-4-2-3.md) | 47:45 | 6.747 | Legenda automática do YouTube (en-orig) |
 | 100 | [The Body of Christ - A Sermon on Ephesians 4:4-6](100-the-body-of-christ-a-sermon-on-ephesians-4-4-6.md) | 44:35 | 6.440 | Legenda automática do YouTube (en-orig) |
 | 101 | [The Work of the Spirit in the Church - A Sermon on Ephesians 4:4-6](101-the-work-of-the-spirit-in-the-church-a-sermon-on-ephesians-4-4-6.md) | 43:29 | 6.117 | Legenda automática do YouTube (en-orig) |
-| 102 | Revival - A Sermon on Ephesians 4:4-6 | 45:49 | na fila | |
+| 102 | [Revival - A Sermon on Ephesians 4:4-6](102-revival-a-sermon-on-ephesians-4-4-6.md) | 45:49 | 6.755 | Legenda automática do YouTube (en-orig) |
 | 103 | Divisions in the Church - A Sermon on Ephesians 4:4 | 46:01 | na fila | |
 | 104 | One Lord - A Sermon on Ephesians 4:5 | 45:03 | na fila | |
 | 105 | One Faith - A Sermon on Ephesians 4:5 | 49:21 | na fila | |
