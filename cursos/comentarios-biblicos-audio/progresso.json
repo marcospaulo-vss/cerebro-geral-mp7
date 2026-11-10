@@ -919,7 +919,8 @@
   "UyeNU-_ZQOk",
   "nojNJUpZDrg",
   "eV4lLl9Jc_Y",
-  "jpTYjQ6AINM"
+  "jpTYjQ6AINM",
+  "hI0cik8gRVw"
  ],
  "historico": [
   {
@@ -11007,6 +11008,17 @@
    "palavras": 7137,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/109-life-in-the-spirit-a-sermon-on-romans-7-6.md",
+   "commit": "ce7eca3f"
+  },
+  {
+   "id": "hI0cik8gRVw",
+   "tag": "#LJRE110",
+   "titulo": "In the Spirit or in the Flesh? - A Sermon on Romans 7:6",
+   "fim": "2026-11-10 11:22:41",
+   "segundos": 9.0,
+   "palavras": 7485,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/110-in-the-spirit-or-in-the-flesh-a-sermon-on-romans-7-6.md",
    "commit": ""
   }
  ],
@@ -11330,13 +11342,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "jpTYjQ6AINM",
-  "tag": "#LJRE109",
-  "titulo": "Life in the Spirit - A Sermon on Romans 7:6",
+  "msg_id": "hI0cik8gRVw",
+  "tag": "#LJRE110",
+  "titulo": "In the Spirit or in the Flesh? - A Sermon on Romans 7:6",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 11:22:09",
+  "size_mb": 92.1,
+  "inicio": "2026-11-10 11:22:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
