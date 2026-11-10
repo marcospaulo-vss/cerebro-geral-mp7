@@ -803,7 +803,8 @@
   "pyi3PYHtp7w",
   "lsbajAEPsXg",
   "iJa5rAjIEtQ",
-  "en32jfa-BiI"
+  "en32jfa-BiI",
+  "a1FG51c2ddM"
  ],
  "historico": [
   {
@@ -9615,6 +9616,17 @@
    "palavras": 671,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/020-biblia-em-audio-thompson-mateus-capitulo-20.md",
+   "commit": "79b0fda9"
+  },
+  {
+   "id": "a1FG51c2ddM",
+   "tag": "#BTMT021",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 21",
+   "fim": "2026-11-10 10:32:25",
+   "segundos": 7.5,
+   "palavras": 965,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/021-biblia-em-audio-thompson-mateus-capitulo-21.md",
    "commit": ""
   }
  ],
@@ -9937,13 +9949,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "en32jfa-BiI",
-  "tag": "#BTMT020",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 20",
+  "msg_id": "a1FG51c2ddM",
+  "tag": "#BTMT021",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 21",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 12.3,
-  "inicio": "2026-11-10 10:31:58",
+  "size_mb": 17.5,
+  "inicio": "2026-11-10 10:32:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
