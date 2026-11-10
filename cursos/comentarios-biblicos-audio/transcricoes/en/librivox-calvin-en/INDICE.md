@@ -14,5 +14,5 @@ atualizado: 2026-11-10
 | 3 | [A Commentary on the Epistle to the Romans by John Calvin Part 3/3 · Full Audio Book](003-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-3-3-full.md) | 24:42 | 4.479 | Legenda automática do YouTube (en-orig) |
 | 4 | [A Commentary on the Epistle to the Romans by John Calvin Part 1/3 · Full Audio Book](004-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-1-3-full.md) | 7:42:48 | 83.959 | Legenda automática do YouTube (en-orig) |
 | 5 | [Commentary on the Epistle of Paul the Apostle to the Galatians by John Calvin · Full Audio Book](005-commentary-on-the-epistle-of-paul-the-apostle-to-the-galatians-by-john.md) | 6:44:41 | 64.532 | Legenda automática do YouTube (en-orig) |
-| 6 | Commentary on the Epistle to the Philippians by John Calvin read by David Ronald · Full Audio Book | 4:06:45 | na fila | |
+| 6 | [Commentary on the Epistle to the Philippians by John Calvin read by David Ronald · Full Audio Book](006-commentary-on-the-epistle-to-the-philippians-by-john-calvin-read-by-da.md) | 4:06:45 | 38.743 | Legenda automática do YouTube (en-orig) |
 | 7 | Commentary on the Epistle to the Colossians by John Calvin read by David Ronald · Full Audio Book | 3:41:50 | na fila | |
