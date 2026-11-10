@@ -754,7 +754,8 @@
   "3VUInNBT1Oo",
   "3icQYfHr7ME",
   "_0ix3NRbECI",
-  "VvTNBD1Wxxc"
+  "VvTNBD1Wxxc",
+  "nzhusVhBPtA"
  ],
  "historico": [
   {
@@ -9027,6 +9028,17 @@
    "palavras": 3931,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/028-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d.md",
+   "commit": "28aa5128"
+  },
+  {
+   "id": "nzhusVhBPtA",
+   "tag": "#CVSL001",
+   "titulo": "Salmo 37 Comentário de joão Calvino",
+   "fim": "2026-11-10 10:15:51",
+   "segundos": 9.4,
+   "palavras": 13929,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/001-salmo-37-comentario-de-joao-calvino.md",
    "commit": ""
   }
  ],
@@ -9349,13 +9361,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "VvTNBD1Wxxc",
-  "tag": "#HDLC028",
-  "titulo": "Gênesis - Comentários Expositivos Hagnos: O livro das origens -  Hernandes Dias Lopes| Parte 1",
-  "modulo": "Hernandes Dias Lopes · Comentários Expositivos Hagnos",
-  "submodulo": "Maria Alice Stoppa Audiobook",
-  "size_mb": 55.3,
-  "inicio": "2026-11-10 10:15:21",
+  "msg_id": "nzhusVhBPtA",
+  "tag": "#CVSL001",
+  "titulo": "Salmo 37 Comentário de joão Calvino",
+  "modulo": "Calvino · Comentário de Salmos (trechos)",
+  "submodulo": "Claudio Lima",
+  "size_mb": 247.4,
+  "inicio": "2026-11-10 10:15:41",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
