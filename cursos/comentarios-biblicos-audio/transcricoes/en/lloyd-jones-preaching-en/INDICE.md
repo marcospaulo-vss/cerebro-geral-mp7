@@ -18,7 +18,7 @@ atualizado: 2026-11-10
 | 7 | [The Congregation - A Lecture on a Balanced Approach to Preaching to a Modern Congregation](007-the-congregation-a-lecture-on-a-balanced-approach-to-preaching-to-a-mo.md) | 54:17 | 8.465 | Legenda automática do YouTube (en-orig) |
 | 8 | [Character of the Message - A Lecture on Evangelistic Preaching](008-character-of-the-message-a-lecture-on-evangelistic-preaching.md) | 57:23 | 9.248 | Legenda automática do YouTube (en-orig) |
 | 9 | [Preparation of The Preacher - A Lecture on Preparing to Preach](009-preparation-of-the-preacher-a-lecture-on-preparing-to-preach.md) | 57:45 | 8.654 | Legenda automática do YouTube (en-orig) |
-| 10 | Preparation of the Sermon - A Lecture on Preparing a Sermon | 52:59 | na fila | |
+| 10 | [Preparation of the Sermon - A Lecture on Preparing a Sermon](010-preparation-of-the-sermon-a-lecture-on-preparing-a-sermon.md) | 52:59 | 8.146 | Legenda automática do YouTube (en-orig) |
 | 11 | Shape of the Sermon – A Lecture on Sermon Structure | 54:05 | na fila | |
 | 12 | Illustrations, Eloquence, and Humour - A Lecture on the Freedom and Responsibility of the Preacher | 53:35 | na fila | |
 | 13 | What to Avoid – A Lecture on Preaching Pitfalls | 57:19 | na fila | |

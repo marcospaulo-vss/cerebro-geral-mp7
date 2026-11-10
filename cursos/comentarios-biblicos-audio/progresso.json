@@ -1410,7 +1410,8 @@
   "31Ea3ZFKGNY",
   "k5wUYzWgYEk",
   "wmu_skEQeNA",
-  "onMbhIsL8aE"
+  "onMbhIsL8aE",
+  "h7rb4Vxjh2w"
  ],
  "historico": [
   {
@@ -16899,6 +16900,17 @@
    "palavras": 8654,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/009-preparation-of-the-preacher-a-lecture-on-preparing-to-preach.md",
+   "commit": "ba990a88"
+  },
+  {
+   "id": "h7rb4Vxjh2w",
+   "tag": "#LJPE010",
+   "titulo": "Preparation of the Sermon - A Lecture on Preparing a Sermon",
+   "fim": "2026-11-10 14:36:09",
+   "segundos": 8.3,
+   "palavras": 8146,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/010-preparation-of-the-sermon-a-lecture-on-preparing-a-sermon.md",
    "commit": ""
   }
  ],
@@ -17228,13 +17240,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "onMbhIsL8aE",
-  "tag": "#LJPE009",
-  "titulo": "Preparation of The Preacher - A Lecture on Preparing to Preach",
+  "msg_id": "h7rb4Vxjh2w",
+  "tag": "#LJPE010",
+  "titulo": "Preparation of the Sermon - A Lecture on Preparing a Sermon",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 105.7,
-  "inicio": "2026-11-10 14:35:41",
+  "size_mb": 97.0,
+  "inicio": "2026-11-10 14:36:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

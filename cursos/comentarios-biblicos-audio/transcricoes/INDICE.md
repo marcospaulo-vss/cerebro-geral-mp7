@@ -28,7 +28,7 @@ Ficha, método e limites: [[cursos/comentarios-biblicos-audio/CURSO]].
 | [Bíblia Thompson · Mateus](pt/biblia-thompson-mateus/INDICE.md) | pt | Fernanda Reis: Essência | 28 / 28 | 3.5 | 20.926 |
 | [Lloyd-Jones · Romans (sermões originais)](en/lloyd-jones-romans-en/INDICE.md) | en | MLJ Trust | 361 / 366 | 304.0 | 2.675.548 |
 | [Lloyd-Jones · Ephesians (sermões originais)](en/lloyd-jones-ephesians-en/INDICE.md) | en | MLJ Trust | 229 / 231 | 180.2 | 1.574.782 |
-| [Lloyd-Jones · Preaching and Preachers (palestras originais)](en/lloyd-jones-preaching-en/INDICE.md) | en | MLJ Trust | 9 / 18 | 16.6 | 73.735 |
+| [Lloyd-Jones · Preaching and Preachers (palestras originais)](en/lloyd-jones-preaching-en/INDICE.md) | en | MLJ Trust | 10 / 18 | 16.6 | 81.881 |
 | Matthew Henry · Concise Commentary | en | God's Pillars | 0 / 3 | 13.6 | 0 |
 | Matthew Henry · Acts e Matthew (LibriVox) | en | LibriVox Audiobooks | 0 / 8 | 52.1 | 0 |
 | Calvino · Romanos. Gálatas. Efésios. Filipenses. Colossenses (LibriVox) | en | LibriVox Audiobooks | 0 / 7 | 35.1 | 0 |
