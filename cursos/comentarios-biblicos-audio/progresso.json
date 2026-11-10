@@ -1150,7 +1150,8 @@
   "sNZO4bKtDjU",
   "rDoOClBwvRk",
   "th3p61L2XD0",
-  "UjbvEnOdmts"
+  "UjbvEnOdmts",
+  "5T2b5QcUq-o"
  ],
  "historico": [
   {
@@ -13779,6 +13780,17 @@
    "palavras": 7325,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/342-strangers-and-pilgrims-1-a-sermon-on-romans-13-11-14.md",
+   "commit": "e6357fd4"
+  },
+  {
+   "id": "5T2b5QcUq-o",
+   "tag": "#LJRE343",
+   "titulo": "Strangers and Pilgrims (2) - A Sermon on Romans 13:11-14",
+   "fim": "2026-11-10 13:00:15",
+   "segundos": 8.1,
+   "palavras": 7533,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/343-strangers-and-pilgrims-2-a-sermon-on-romans-13-11-14.md",
    "commit": ""
   }
  ],
@@ -14104,13 +14116,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "UjbvEnOdmts",
-  "tag": "#LJRE342",
-  "titulo": "Strangers and Pilgrims (1) - A Sermon on Romans 13:11-14",
+  "msg_id": "5T2b5QcUq-o",
+  "tag": "#LJRE343",
+  "titulo": "Strangers and Pilgrims (2) - A Sermon on Romans 13:11-14",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.1,
-  "inicio": "2026-11-10 12:59:47",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 13:00:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
