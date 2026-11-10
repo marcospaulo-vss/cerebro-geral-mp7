@@ -1117,7 +1117,8 @@
   "jiwzOupsVMo",
   "3xfQm5nHD0U",
   "UbiPf_xOz0U",
-  "m-IKwpOyGAM"
+  "m-IKwpOyGAM",
+  "xrqvFvEJDpc"
  ],
  "historico": [
   {
@@ -13383,6 +13384,17 @@
    "palavras": 8334,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/307-spiritual-gifts-4-a-sermon-on-romans-12-7-8.md",
+   "commit": "839b342a"
+  },
+  {
+   "id": "xrqvFvEJDpc",
+   "tag": "#LJRE308",
+   "titulo": "Lessons From the Early Church - A Sermon on Romans 12:6-8",
+   "fim": "2026-11-10 12:43:22",
+   "segundos": 8.6,
+   "palavras": 7606,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/308-lessons-from-the-early-church-a-sermon-on-romans-12-6-8.md",
    "commit": ""
   }
  ],
@@ -13706,13 +13718,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "m-IKwpOyGAM",
-  "tag": "#LJRE307",
-  "titulo": "Spiritual Gifts (4) - A Sermon on Romans 12:7-8",
+  "msg_id": "xrqvFvEJDpc",
+  "tag": "#LJRE308",
+  "titulo": "Lessons From the Early Church - A Sermon on Romans 12:6-8",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.6,
-  "inicio": "2026-11-10 12:42:54",
+  "size_mb": 89.2,
+  "inicio": "2026-11-10 12:43:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

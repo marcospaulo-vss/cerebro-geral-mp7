@@ -316,7 +316,7 @@ atualizado: 2026-11-10
 | 305 | [Spiritual Gifts (2) - A Sermon on Romans 12:6](305-spiritual-gifts-2-a-sermon-on-romans-12-6.md) | 48:55 | 7.382 | Legenda automática do YouTube (en-orig) |
 | 306 | [Spiritual Gifts (3) - A Sermon on Romans 12:6](306-spiritual-gifts-3-a-sermon-on-romans-12-6.md) | 54:01 | 8.282 | Legenda automática do YouTube (en-orig) |
 | 307 | [Spiritual Gifts (4) - A Sermon on Romans 12:7-8](307-spiritual-gifts-4-a-sermon-on-romans-12-7-8.md) | 54:25 | 8.334 | Legenda automática do YouTube (en-orig) |
-| 308 | Lessons From the Early Church - A Sermon on Romans 12:6-8 | 48:43 | na fila | |
+| 308 | [Lessons From the Early Church - A Sermon on Romans 12:6-8](308-lessons-from-the-early-church-a-sermon-on-romans-12-6-8.md) | 48:43 | 7.606 | Legenda automática do YouTube (en-orig) |
 | 309 | Lessons From Church History - A Sermon on Romans 12:6-8 | 56:15 | na fila | |
 | 310 | Worship, Ancient and Modern - A Sermon on Romans 12:6-8 | 53:39 | na fila | |
 | 311 | Worship, the Old and the New - A Sermon on Romans 12:6-8 | 47:59 | na fila | |
