@@ -943,7 +943,8 @@
   "z3vj1_ymC4s",
   "ZD-LP8o9sy0",
   "WCbFkJ4Hso8",
-  "FI4995bWGrA"
+  "FI4995bWGrA",
+  "8jocyWjIpWs"
  ],
  "historico": [
   {
@@ -11295,6 +11296,17 @@
    "palavras": 9736,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/133-the-way-of-sanctification-a-sermon-on-romans-8-12-13.md",
+   "commit": "29d1d786"
+  },
+  {
+   "id": "8jocyWjIpWs",
+   "tag": "#LJRE134",
+   "titulo": "Sin and the Christian - A Sermon on Romans 8:12-13",
+   "fim": "2026-11-10 11:36:27",
+   "segundos": 8.5,
+   "palavras": 8876,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/134-sin-and-the-christian-a-sermon-on-romans-8-12-13.md",
    "commit": ""
   }
  ],
@@ -11618,13 +11630,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "FI4995bWGrA",
-  "tag": "#LJRE133",
-  "titulo": "The Way of Sanctification - A Sermon on Romans 8:12-13",
+  "msg_id": "8jocyWjIpWs",
+  "tag": "#LJRE134",
+  "titulo": "Sin and the Christian - A Sermon on Romans 8:12-13",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 110.9,
-  "inicio": "2026-11-10 11:35:59",
+  "size_mb": 102.3,
+  "inicio": "2026-11-10 11:36:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
