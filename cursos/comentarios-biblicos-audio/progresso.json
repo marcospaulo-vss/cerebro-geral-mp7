@@ -857,7 +857,8 @@
   "fj9Mz26pLzI",
   "vu-yAawJbTw",
   "JnyHG1VfLE8",
-  "oj7rmovwFmM"
+  "oj7rmovwFmM",
+  "BxwAJKvd9kQ"
  ],
  "historico": [
   {
@@ -10263,6 +10264,17 @@
    "palavras": 6702,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/046-the-fear-of-the-lord-a-sermon-on-romans-3-18-20.md",
+   "commit": "abf3301b"
+  },
+  {
+   "id": "BxwAJKvd9kQ",
+   "tag": "#LJRE047",
+   "titulo": "Justification Explained - A Sermon on Romans 3:20",
+   "fim": "2026-11-10 10:56:09",
+   "segundos": 10.2,
+   "palavras": 7009,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/047-justification-explained-a-sermon-on-romans-3-20.md",
    "commit": ""
   }
  ],
@@ -10585,13 +10597,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "oj7rmovwFmM",
-  "tag": "#LJRE046",
-  "titulo": "The Fear of the Lord - A Sermon on Romans 3:18-20",
+  "msg_id": "BxwAJKvd9kQ",
+  "tag": "#LJRE047",
+  "titulo": "Justification Explained - A Sermon on Romans 3:20",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.2,
-  "inicio": "2026-11-10 10:55:38",
+  "size_mb": 90.7,
+  "inicio": "2026-11-10 10:55:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
