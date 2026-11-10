@@ -714,7 +714,8 @@
   "wETSOjZ42To",
   "TnQ__kRdqDM",
   "f8brEVfXNSg",
-  "ijnh0Nf7938"
+  "ijnh0Nf7938",
+  "stn6x-kUo40"
  ],
  "historico": [
   {
@@ -8547,6 +8548,17 @@
    "palavras": 7446,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/003-o-sermao-e-a-pregacao-capitulo-3-d-martyn-lloyd-jones.md",
+   "commit": "bdc2dbf8"
+  },
+  {
+   "id": "stn6x-kUo40",
+   "tag": "#LJPP004",
+   "titulo": "A Forma do Sermão - (Capítulo 4) - D. Martym Lloyd-Jones",
+   "fim": "2026-11-10 09:52:32",
+   "segundos": 8.5,
+   "palavras": 6446,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/004-a-forma-do-sermao-capitulo-4-d-martym-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8869,13 +8881,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ijnh0Nf7938",
-  "tag": "#LJPP003",
-  "titulo": "O Sermão e a Pregação - (Capítulo 3) - D. Martyn Lloyd-Jones",
+  "msg_id": "stn6x-kUo40",
+  "tag": "#LJPP004",
+  "titulo": "A Forma do Sermão - (Capítulo 4) - D. Martym Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 91.7,
-  "inicio": "2026-11-10 09:52:04",
+  "size_mb": 79.0,
+  "inicio": "2026-11-10 09:52:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
