@@ -1273,7 +1273,8 @@
   "eHmDaqLP4s8",
   "0yjUyjg-GrM",
   "qEI2mqUgNo8",
-  "3Ea3xbrCXKI"
+  "3Ea3xbrCXKI",
+  "IH6GzPH7hyE"
  ],
  "historico": [
   {
@@ -15255,6 +15256,17 @@
    "palavras": 6755,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/102-revival-a-sermon-on-ephesians-4-4-6.md",
+   "commit": "d0e10bfa"
+  },
+  {
+   "id": "IH6GzPH7hyE",
+   "tag": "#LJEE103",
+   "titulo": "Divisions in the Church - A Sermon on Ephesians 4:4",
+   "fim": "2026-11-10 13:43:44",
+   "segundos": 8.7,
+   "palavras": 6441,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/103-divisions-in-the-church-a-sermon-on-ephesians-4-4.md",
    "commit": ""
   }
  ],
@@ -15583,13 +15595,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "3Ea3xbrCXKI",
-  "tag": "#LJEE102",
-  "titulo": "Revival - A Sermon on Ephesians 4:4-6",
+  "msg_id": "IH6GzPH7hyE",
+  "tag": "#LJEE103",
+  "titulo": "Divisions in the Church - A Sermon on Ephesians 4:4",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.9,
-  "inicio": "2026-11-10 13:43:16",
+  "size_mb": 84.3,
+  "inicio": "2026-11-10 13:43:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

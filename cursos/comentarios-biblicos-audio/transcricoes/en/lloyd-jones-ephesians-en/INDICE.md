@@ -111,7 +111,7 @@ atualizado: 2026-11-10
 | 100 | [The Body of Christ - A Sermon on Ephesians 4:4-6](100-the-body-of-christ-a-sermon-on-ephesians-4-4-6.md) | 44:35 | 6.440 | Legenda automática do YouTube (en-orig) |
 | 101 | [The Work of the Spirit in the Church - A Sermon on Ephesians 4:4-6](101-the-work-of-the-spirit-in-the-church-a-sermon-on-ephesians-4-4-6.md) | 43:29 | 6.117 | Legenda automática do YouTube (en-orig) |
 | 102 | [Revival - A Sermon on Ephesians 4:4-6](102-revival-a-sermon-on-ephesians-4-4-6.md) | 45:49 | 6.755 | Legenda automática do YouTube (en-orig) |
-| 103 | Divisions in the Church - A Sermon on Ephesians 4:4 | 46:01 | na fila | |
+| 103 | [Divisions in the Church - A Sermon on Ephesians 4:4](103-divisions-in-the-church-a-sermon-on-ephesians-4-4.md) | 46:01 | 6.441 | Legenda automática do YouTube (en-orig) |
 | 104 | One Lord - A Sermon on Ephesians 4:5 | 45:03 | na fila | |
 | 105 | One Faith - A Sermon on Ephesians 4:5 | 49:21 | na fila | |
 | 106 | One Baptism - A Sermon on Ephesians 4:5 | 43:51 | na fila | |
