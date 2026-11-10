@@ -949,7 +949,8 @@
   "CiGpFxXVbQk",
   "16gmH2Hlojk",
   "SVsEvfeT7C0",
-  "KZmUSd-Qzis"
+  "KZmUSd-Qzis",
+  "rWuZrwb-NiE"
  ],
  "historico": [
   {
@@ -11367,6 +11368,17 @@
    "palavras": 7652,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/139-the-spiritual-outlook-a-sermon-on-romans-8-14.md",
+   "commit": "c0e5d382"
+  },
+  {
+   "id": "rWuZrwb-NiE",
+   "tag": "#LJRE140",
+   "titulo": "The Spirit and The Law - A Sermon on Romans 8:14-15",
+   "fim": "2026-11-10 11:38:28",
+   "segundos": 8.9,
+   "palavras": 7125,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/140-the-spirit-and-the-law-a-sermon-on-romans-8-14-15.md",
    "commit": ""
   }
  ],
@@ -11690,13 +11702,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "KZmUSd-Qzis",
-  "tag": "#LJRE139",
-  "titulo": "The Spiritual Outlook - A Sermon on Romans 8:14",
+  "msg_id": "rWuZrwb-NiE",
+  "tag": "#LJRE140",
+  "titulo": "The Spirit and The Law - A Sermon on Romans 8:14-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.6,
-  "inicio": "2026-11-10 11:37:59",
+  "size_mb": 85.6,
+  "inicio": "2026-11-10 11:38:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
