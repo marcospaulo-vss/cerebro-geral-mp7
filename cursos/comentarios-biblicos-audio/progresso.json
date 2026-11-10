@@ -1261,7 +1261,8 @@
   "7G1ffpgeQM0",
   "Jvsimvtd2UM",
   "VATU20BPB7o",
-  "Rv_KBhMq6o8"
+  "Rv_KBhMq6o8",
+  "4oZppS9fYfA"
  ],
  "historico": [
   {
@@ -15111,6 +15112,17 @@
    "palavras": 5983,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/090-knowing-the-love-of-christ-a-sermon-on-ephesians-3-18-19.md",
+   "commit": "0d788967"
+  },
+  {
+   "id": "4oZppS9fYfA",
+   "tag": "#LJEE091",
+   "titulo": "Experimental Christianity - A Sermon on Ephesians 3:18-19",
+   "fim": "2026-11-10 13:39:26",
+   "segundos": 8.3,
+   "palavras": 6400,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/091-experimental-christianity-a-sermon-on-ephesians-3-18-19.md",
    "commit": ""
   }
  ],
@@ -15439,13 +15451,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Rv_KBhMq6o8",
-  "tag": "#LJEE090",
-  "titulo": "Knowing the Love of Christ - A Sermon on Ephesians 3:18-19",
+  "msg_id": "4oZppS9fYfA",
+  "tag": "#LJEE091",
+  "titulo": "Experimental Christianity - A Sermon on Ephesians 3:18-19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.6,
-  "inicio": "2026-11-10 13:38:53",
+  "size_mb": 82.4,
+  "inicio": "2026-11-10 13:39:17",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
