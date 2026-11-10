@@ -160,7 +160,7 @@ atualizado: 2026-11-10
 | 149 | [Faith and Experience - A Sermon on Romans 8:16](149-faith-and-experience-a-sermon-on-romans-8-16.md) | 1:00:39 | 9.128 | Legenda automática do YouTube (en-orig) |
 | 150 | [Nature of the Spirit's Witness - A Sermon on Romans 8:16](150-nature-of-the-spirit-s-witness-a-sermon-on-romans-8-16.md) | 54:15 | 8.434 | Legenda automática do YouTube (en-orig) |
 | 151 | [The Witness of History - A Sermon on Romans 8:16](151-the-witness-of-history-a-sermon-on-romans-8-16.md) | 58:11 | 8.563 | Legenda automática do YouTube (en-orig) |
-| 152 | The True and the False - A Sermon on Romans 8:16 | 51:21 | na fila | |
+| 152 | [The True and the False - A Sermon on Romans 8:16](152-the-true-and-the-false-a-sermon-on-romans-8-16.md) | 51:21 | 7.566 | Legenda automática do YouTube (en-orig) |
 | 153 | The Spirit and Sanctification - A Sermon on Romans 8:16 | 52:53 | na fila | |
 | 154 | Seeking the Spirit - A Sermon on Romans 8:16 | 55:23 | na fila | |
 | 155 | Heirs According to the Promise - A Sermon on Romans 8:17 | 51:01 | na fila | |

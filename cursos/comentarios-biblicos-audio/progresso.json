@@ -961,7 +961,8 @@
   "TtOEsnuuiys",
   "ZHfdvcGn8vY",
   "JP1MxlD06H0",
-  "NdAyoFDSl3U"
+  "NdAyoFDSl3U",
+  "nrzcyCP9xAM"
  ],
  "historico": [
   {
@@ -11511,6 +11512,17 @@
    "palavras": 8563,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/151-the-witness-of-history-a-sermon-on-romans-8-16.md",
+   "commit": "508dd191"
+  },
+  {
+   "id": "nrzcyCP9xAM",
+   "tag": "#LJRE152",
+   "titulo": "The True and the False - A Sermon on Romans 8:16",
+   "fim": "2026-11-10 11:42:38",
+   "segundos": 9.7,
+   "palavras": 7566,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/152-the-true-and-the-false-a-sermon-on-romans-8-16.md",
    "commit": ""
   }
  ],
@@ -11834,13 +11846,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "NdAyoFDSl3U",
-  "tag": "#LJRE151",
-  "titulo": "The Witness of History - A Sermon on Romans 8:16",
+  "msg_id": "nrzcyCP9xAM",
+  "tag": "#LJRE152",
+  "titulo": "The True and the False - A Sermon on Romans 8:16",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 106.5,
-  "inicio": "2026-11-10 11:42:09",
+  "size_mb": 94.0,
+  "inicio": "2026-11-10 11:42:29",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
