@@ -1397,7 +1397,8 @@
   "hgVYXxNqOuI",
   "64CDU1Tsl8w",
   "kofjLHsJM8A",
-  "AAzjrS5ZbnE"
+  "AAzjrS5ZbnE",
+  "b7bpsHHfGbs"
  ],
  "historico": [
   {
@@ -16743,6 +16744,17 @@
    "palavras": 7532,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/227-the-shield-of-faith-a-sermon-on-ephesians-6-16.md",
+   "commit": "971c2ebe"
+  },
+  {
+   "id": "b7bpsHHfGbs",
+   "tag": "#LJEE228",
+   "titulo": "The Helmet of Salvation - A Sermon on Ephesians 6:17",
+   "fim": "2026-11-10 14:31:43",
+   "segundos": 8.6,
+   "palavras": 7674,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/228-the-helmet-of-salvation-a-sermon-on-ephesians-6-17.md",
    "commit": ""
   }
  ],
@@ -17072,13 +17084,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "AAzjrS5ZbnE",
-  "tag": "#LJEE227",
-  "titulo": "The Shield of Faith - A Sermon on Ephesians 6:16",
+  "msg_id": "b7bpsHHfGbs",
+  "tag": "#LJEE228",
+  "titulo": "The Helmet of Salvation - A Sermon on Ephesians 6:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.7,
-  "inicio": "2026-11-10 14:31:13",
+  "size_mb": 93.6,
+  "inicio": "2026-11-10 14:31:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
