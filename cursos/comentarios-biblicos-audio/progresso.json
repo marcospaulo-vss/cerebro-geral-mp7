@@ -1089,7 +1089,8 @@
   "qs49T_uAraM",
   "w9htDntpesk",
   "7fWVwnY5TDg",
-  "2RJwL5bayKg"
+  "2RJwL5bayKg",
+  "Usbwg8WmDaU"
  ],
  "historico": [
   {
@@ -13047,6 +13048,17 @@
    "palavras": 7169,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/279-collecting-the-evidence-1-a-sermon-on-romans-11-25-27.md",
+   "commit": "08969414"
+  },
+  {
+   "id": "Usbwg8WmDaU",
+   "tag": "#LJRE280",
+   "titulo": "Collecting the Evidence (2) - A Sermon on Romans 11:25-32",
+   "fim": "2026-11-10 12:33:53",
+   "segundos": 8.9,
+   "palavras": 6773,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/280-collecting-the-evidence-2-a-sermon-on-romans-11-25-32.md",
    "commit": ""
   }
  ],
@@ -13370,13 +13382,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "2RJwL5bayKg",
-  "tag": "#LJRE279",
-  "titulo": "Collecting the Evidence (1) - A Sermon on Romans 11:25-27",
+  "msg_id": "Usbwg8WmDaU",
+  "tag": "#LJRE280",
+  "titulo": "Collecting the Evidence (2) - A Sermon on Romans 11:25-32",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
   "size_mb": 84.5,
-  "inicio": "2026-11-10 12:33:23",
+  "inicio": "2026-11-10 12:33:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
