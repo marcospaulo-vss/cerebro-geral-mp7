@@ -1365,7 +1365,8 @@
   "Lb1K5PJ38Uo",
   "4nrKCFxW8NQ",
   "J5U_xgztfu4",
-  "WsNxVR6-V5I"
+  "WsNxVR6-V5I",
+  "jS8k53I3Jmg"
  ],
  "historico": [
   {
@@ -16359,6 +16360,17 @@
    "palavras": 7504,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/195-man-s-greatest-problem-self-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "c04716ac"
+  },
+  {
+   "id": "jS8k53I3Jmg",
+   "tag": "#LJEE196",
+   "titulo": "True and False Zeal - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:15:49",
+   "segundos": 9.5,
+   "palavras": 7500,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/196-true-and-false-zeal-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16688,13 +16700,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "WsNxVR6-V5I",
-  "tag": "#LJEE195",
-  "titulo": "Man's Greatest Problem: Self - A Sermon on Ephesians 6:10-13",
+  "msg_id": "jS8k53I3Jmg",
+  "tag": "#LJEE196",
+  "titulo": "True and False Zeal - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.5,
-  "inicio": "2026-11-10 14:15:19",
+  "size_mb": 89.0,
+  "inicio": "2026-11-10 14:15:40",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
