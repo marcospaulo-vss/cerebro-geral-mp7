@@ -1111,7 +1111,8 @@
   "fHSJBOlzyTg",
   "mJGNbJ4lR00",
   "AmEpqe8VXaE",
-  "ZeYFiYeDlOc"
+  "ZeYFiYeDlOc",
+  "gBoktOtSdV0"
  ],
  "historico": [
   {
@@ -13311,6 +13312,17 @@
    "palavras": 7514,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/301-the-body-of-christ-a-sermon-on-romans-12-3-5.md",
+   "commit": "c95d7109"
+  },
+  {
+   "id": "gBoktOtSdV0",
+   "tag": "#LJRE302",
+   "titulo": "One Body - A Sermon on Romans 12:4-5",
+   "fim": "2026-11-10 12:41:23",
+   "segundos": 8.8,
+   "palavras": 7991,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/302-one-body-a-sermon-on-romans-12-4-5.md",
    "commit": ""
   }
  ],
@@ -13634,13 +13646,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ZeYFiYeDlOc",
-  "tag": "#LJRE301",
-  "titulo": "The Body of Christ - A Sermon on Romans 12:3-5",
+  "msg_id": "gBoktOtSdV0",
+  "tag": "#LJRE302",
+  "titulo": "One Body - A Sermon on Romans 12:4-5",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.9,
-  "inicio": "2026-11-10 12:40:55",
+  "size_mb": 95.6,
+  "inicio": "2026-11-10 12:41:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
