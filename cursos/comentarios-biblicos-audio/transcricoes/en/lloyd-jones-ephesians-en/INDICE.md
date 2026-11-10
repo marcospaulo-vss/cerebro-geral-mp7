@@ -142,7 +142,7 @@ atualizado: 2026-11-10
 | 131 | [Grieve Not the Holy Spirit - A Sermon on Ephesians 4:30](131-grieve-not-the-holy-spirit-a-sermon-on-ephesians-4-30.md) | 47:47 | 6.615 | Legenda automática do YouTube (en-orig) |
 | 132 | [Imitators of God - A Sermon on Ephesians 5:1-2](132-imitators-of-god-a-sermon-on-ephesians-5-1-2.md) | 45:21 | 6.639 | Legenda automática do YouTube (en-orig) |
 | 133 | [The Atoning Work of Christ - A Sermon on Ephesians 5:2](133-the-atoning-work-of-christ-a-sermon-on-ephesians-5-2.md) | 49:03 | 6.930 | Legenda automática do YouTube (en-orig) |
-| 134 | Distinct Roles of Church and State - A Sermon on Ephesians 5:3-5 | 50:27 | na fila | |
+| 134 | [Distinct Roles of Church and State - A Sermon on Ephesians 5:3-5](134-distinct-roles-of-church-and-state-a-sermon-on-ephesians-5-3-5.md) | 50:27 | 7.772 | Legenda automática do YouTube (en-orig) |
 | 135 | Evils Not ... Among Saints - A Sermon on Ephesians 5:3-5 | 47:57 | na fila | |
 | 136 | The Kingdom of Christ and God - A Sermon on Ephesians 5:5 | 44:25 | na fila | |
 | 137 | The Wrath of God - A Sermon on Ephesians 5:6 | 52:23 | na fila | |

@@ -1303,7 +1303,8 @@
   "tM4cPlx9f3w",
   "Nf0DETtX9no",
   "hlt4CJyoIg0",
-  "VB8yISPkaoI"
+  "VB8yISPkaoI",
+  "t-IBg34cMLY"
  ],
  "historico": [
   {
@@ -15615,6 +15616,17 @@
    "palavras": 6930,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/133-the-atoning-work-of-christ-a-sermon-on-ephesians-5-2.md",
+   "commit": "0df9fe2b"
+  },
+  {
+   "id": "t-IBg34cMLY",
+   "tag": "#LJEE134",
+   "titulo": "Distinct Roles of Church and State - A Sermon on Ephesians 5:3-5",
+   "fim": "2026-11-10 13:54:32",
+   "segundos": 10.9,
+   "palavras": 7772,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/134-distinct-roles-of-church-and-state-a-sermon-on-ephesians-5-3-5.md",
    "commit": ""
   }
  ],
@@ -15944,13 +15956,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "VB8yISPkaoI",
-  "tag": "#LJEE133",
-  "titulo": "The Atoning Work of Christ - A Sermon on Ephesians 5:2",
+  "msg_id": "t-IBg34cMLY",
+  "tag": "#LJEE134",
+  "titulo": "Distinct Roles of Church and State - A Sermon on Ephesians 5:3-5",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.8,
-  "inicio": "2026-11-10 13:54:02",
+  "size_mb": 92.4,
+  "inicio": "2026-11-10 13:54:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
