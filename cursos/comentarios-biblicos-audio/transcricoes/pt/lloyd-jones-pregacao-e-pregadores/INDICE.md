@@ -23,4 +23,4 @@ atualizado: 2026-11-10
 | 12 | [Ilustrações. Eloquência. Humor (Capítulo 12) - D. Martyn Lloyd-Jones](012-ilustracoes-eloquencia-humor-capitulo-12-d-martyn-lloyd-jones.md) | 54:32 | 7.722 | Legenda automática do YouTube (pt-orig) |
 | 13 | [O que Evitar (Capítulo 13) - D. Martyn Lloyd-Jones](013-o-que-evitar-capitulo-13-d-martyn-lloyd-jones.md) | 57:02 | 8.367 | Legenda automática do YouTube (pt-orig) |
 | 14 | [Apelando por Decisões (Capítulo 14) - D. Martyn Lloyd-Jones](014-apelando-por-decisoes-capitulo-14-d-martyn-lloyd-jones.md) | 49:28 | 7.035 | Legenda automática do YouTube (pt-orig) |
-| 15 | Os Ardis e o Romance (Capítulo 15) - D. Martyn Lloyd-Jones | 53:59 | na fila | |
+| 15 | [Os Ardis e o Romance (Capítulo 15) - D. Martyn Lloyd-Jones](015-os-ardis-e-o-romance-capitulo-15-d-martyn-lloyd-jones.md) | 53:59 | 8.147 | Legenda automática do YouTube (pt-orig) |
