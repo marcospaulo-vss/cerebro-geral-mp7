@@ -1235,7 +1235,8 @@
   "FDSCiV-fT1A",
   "99_B3Zv1vik",
   "4x19Yx_w8gg",
-  "6RNETZBhOYI"
+  "6RNETZBhOYI",
+  "nx6RcH1i7Io"
  ],
  "historico": [
   {
@@ -14799,6 +14800,17 @@
    "palavras": 6509,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/064-privileges-and-responsibilities-ephesians-2-19.md",
+   "commit": "2f9e5526"
+  },
+  {
+   "id": "nx6RcH1i7Io",
+   "tag": "#LJEE065",
+   "titulo": "Of the Household of God - Ephesians 2:19",
+   "fim": "2026-11-10 13:30:29",
+   "segundos": 8.5,
+   "palavras": 6383,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/065-of-the-household-of-god-ephesians-2-19.md",
    "commit": ""
   }
  ],
@@ -15127,13 +15139,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "6RNETZBhOYI",
-  "tag": "#LJEE064",
-  "titulo": "Privileges and Responsibilities - Ephesians 2:19",
+  "msg_id": "nx6RcH1i7Io",
+  "tag": "#LJEE065",
+  "titulo": "Of the Household of God - Ephesians 2:19",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.5,
-  "inicio": "2026-11-10 13:30:01",
+  "size_mb": 87.0,
+  "inicio": "2026-11-10 13:30:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
