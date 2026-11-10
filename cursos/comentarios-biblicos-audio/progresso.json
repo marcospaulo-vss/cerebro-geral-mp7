@@ -1295,7 +1295,8 @@
   "GUOHR1yUBG0",
   "fOaX3BeRASI",
   "J3SD-FMflnE",
-  "u_qIw2OMfZ8"
+  "u_qIw2OMfZ8",
+  "hqnUEXjwKTc"
  ],
  "historico": [
   {
@@ -15519,6 +15520,17 @@
    "palavras": 6290,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/125-be-up-and-doing-a-sermon-on-ephesians-4-24.md",
+   "commit": "8530a618"
+  },
+  {
+   "id": "hqnUEXjwKTc",
+   "tag": "#LJEE126",
+   "titulo": "Putting on the New Man - A Sermon on Ephesians 4:25",
+   "fim": "2026-11-10 13:51:35",
+   "segundos": 8.5,
+   "palavras": 6854,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/126-putting-on-the-new-man-a-sermon-on-ephesians-4-25.md",
    "commit": ""
   }
  ],
@@ -15848,13 +15860,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "u_qIw2OMfZ8",
-  "tag": "#LJEE125",
-  "titulo": "Be Up and Doing! - A Sermon on Ephesians 4:24",
+  "msg_id": "hqnUEXjwKTc",
+  "tag": "#LJEE126",
+  "titulo": "Putting on the New Man - A Sermon on Ephesians 4:25",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.3,
-  "inicio": "2026-11-10 13:51:06",
+  "size_mb": 89.6,
+  "inicio": "2026-11-10 13:51:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
