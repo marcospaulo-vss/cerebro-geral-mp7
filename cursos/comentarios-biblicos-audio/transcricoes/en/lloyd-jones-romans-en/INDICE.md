@@ -166,7 +166,7 @@ atualizado: 2026-11-10
 | 155 | [Heirs According to the Promise - A Sermon on Romans 8:17](155-heirs-according-to-the-promise-a-sermon-on-romans-8-17.md) | 51:01 | 7.435 | Legenda automática do YouTube (en-orig) |
 | 156 | [Heirs of God - A Sermon on Romans 8:17](156-heirs-of-god-a-sermon-on-romans-8-17.md) | 46:05 | 7.004 | Legenda automática do YouTube (en-orig) |
 | 157 | [The Problem of Suffering - A Sermon on Romans 8:17](157-the-problem-of-suffering-a-sermon-on-romans-8-17.md) | 55:01 | 8.440 | Legenda automática do YouTube (en-orig) |
-| 158 | Purpose of Salvation - A Sermon on Romans 8:17-18 | 47:33 | na fila | |
+| 158 | [Purpose of Salvation - A Sermon on Romans 8:17-18](158-purpose-of-salvation-a-sermon-on-romans-8-17-18.md) | 47:33 | 6.911 | Legenda automática do YouTube (en-orig) |
 | 159 | Reactions to Suffering - A Sermon on Romans 8:18 | 48:41 | na fila | |
 | 160 | A Share in the Glory - A Sermon on Romans 8:18 | 52:41 | na fila | |
 | 161 | Minimising Suffering - A Sermon on Romans 8:18-23 | 48:31 | na fila | |
