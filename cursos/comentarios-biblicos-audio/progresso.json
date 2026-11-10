@@ -1418,7 +1418,8 @@
   "uCfPoDjifjM",
   "DR57OSltb_k",
   "6sbDMpnoDUc",
-  "yxtiuYi1t98"
+  "yxtiuYi1t98",
+  "QvtCKeNDat8"
  ],
  "historico": [
   {
@@ -16995,6 +16996,17 @@
    "palavras": 8093,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/017-questions-answers-1-with-students-at-westminster-theological-seminary.md",
+   "commit": "7a124a5d"
+  },
+  {
+   "id": "QvtCKeNDat8",
+   "tag": "#LJPE018",
+   "titulo": "Questions & Answers (2) - with Students at Westminster Theological Seminary",
+   "fim": "2026-11-10 14:38:45",
+   "segundos": 8.5,
+   "palavras": 9326,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-preaching-en/018-questions-answers-2-with-students-at-westminster-theological-seminary.md",
    "commit": ""
   }
  ],
@@ -17324,13 +17336,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "yxtiuYi1t98",
-  "tag": "#LJPE017",
-  "titulo": "Questions & Answers (1) - with Students at Westminster Theological Seminary",
+  "msg_id": "QvtCKeNDat8",
+  "tag": "#LJPE018",
+  "titulo": "Questions & Answers (2) - with Students at Westminster Theological Seminary",
   "modulo": "Lloyd-Jones · Preaching and Preachers (palestras originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 99.2,
-  "inicio": "2026-11-10 14:38:17",
+  "size_mb": 110.9,
+  "inicio": "2026-11-10 14:38:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
