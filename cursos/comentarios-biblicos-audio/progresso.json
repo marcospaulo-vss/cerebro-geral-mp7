@@ -1174,7 +1174,8 @@
   "pfpCp9M2o4U",
   "wziqLVnbpig",
   "iboSZx66yqI",
-  "QgGyPa6HNq0"
+  "QgGyPa6HNq0",
+  "XWNKkk5ONIE"
  ],
  "historico": [
   {
@@ -14067,6 +14068,17 @@
    "palavras": 6923,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/002-saints-and-faithful-in-christ-jesus-ephesians-1-1.md",
+   "commit": "14d5605d"
+  },
+  {
+   "id": "XWNKkk5ONIE",
+   "tag": "#LJEE003",
+   "titulo": "Grace; Peace; Glory - Ephesians 1:2",
+   "fim": "2026-11-10 13:09:14",
+   "segundos": 10.2,
+   "palavras": 6749,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/003-grace-peace-glory-ephesians-1-2.md",
    "commit": ""
   }
  ],
@@ -14394,13 +14406,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "QgGyPa6HNq0",
-  "tag": "#LJEE002",
-  "titulo": "Saints ... and Faithful in Christ Jesus - Ephesians 1:1",
+  "msg_id": "XWNKkk5ONIE",
+  "tag": "#LJEE003",
+  "titulo": "Grace; Peace; Glory - Ephesians 1:2",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.1,
-  "inicio": "2026-11-10 13:08:44",
+  "size_mb": 83.1,
+  "inicio": "2026-11-10 13:09:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

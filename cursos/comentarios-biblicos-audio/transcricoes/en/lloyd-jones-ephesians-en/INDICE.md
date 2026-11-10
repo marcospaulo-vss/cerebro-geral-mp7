@@ -11,7 +11,7 @@ atualizado: 2026-11-10
 |---|---|---|---|---|
 | 1 | [The Mystery of God - Ephesians 1:1](001-the-mystery-of-god-ephesians-1-1.md) | 42:33 | 6.060 | Legenda automática do YouTube (en-orig) |
 | 2 | [Saints ... and Faithful in Christ Jesus - Ephesians 1:1](002-saints-and-faithful-in-christ-jesus-ephesians-1-1.md) | 45:57 | 6.923 | Legenda automática do YouTube (en-orig) |
-| 3 | Grace; Peace; Glory - Ephesians 1:2 | 45:23 | na fila | |
+| 3 | [Grace; Peace; Glory - Ephesians 1:2](003-grace-peace-glory-ephesians-1-2.md) | 45:23 | 6.749 | Legenda automática do YouTube (en-orig) |
 | 4 | The Everlasting Covenant - Ephesians 1:3 | 46:45 | na fila | |
 | 5 | All Spiritual blessings ... - Ephesians 1:3 | 45:17 | na fila | |
 | 6 | In Heavenly Places - Ephesians 1:3 | 47:19 | na fila | |
