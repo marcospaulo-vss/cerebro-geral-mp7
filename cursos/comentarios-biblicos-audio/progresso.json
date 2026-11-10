@@ -1398,7 +1398,8 @@
   "64CDU1Tsl8w",
   "kofjLHsJM8A",
   "AAzjrS5ZbnE",
-  "b7bpsHHfGbs"
+  "b7bpsHHfGbs",
+  "cx7Ix7x5VAs"
  ],
  "historico": [
   {
@@ -16755,6 +16756,17 @@
    "palavras": 7674,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/228-the-helmet-of-salvation-a-sermon-on-ephesians-6-17.md",
+   "commit": "3ae7707e"
+  },
+  {
+   "id": "cx7Ix7x5VAs",
+   "tag": "#LJEE229",
+   "titulo": "The Sword of The Spirit - A Sermon on Ephesians 6:17",
+   "fim": "2026-11-10 14:32:05",
+   "segundos": 10.5,
+   "palavras": 7723,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/229-the-sword-of-the-spirit-a-sermon-on-ephesians-6-17.md",
    "commit": ""
   }
  ],
@@ -17084,13 +17096,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "b7bpsHHfGbs",
-  "tag": "#LJEE228",
-  "titulo": "The Helmet of Salvation - A Sermon on Ephesians 6:17",
+  "msg_id": "cx7Ix7x5VAs",
+  "tag": "#LJEE229",
+  "titulo": "The Sword of The Spirit - A Sermon on Ephesians 6:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.6,
-  "inicio": "2026-11-10 14:31:35",
+  "size_mb": 99.2,
+  "inicio": "2026-11-10 14:31:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
