@@ -789,7 +789,8 @@
   "vG3Ko86to2s",
   "vNzGejQ6MY0",
   "pW78cHDFXik",
-  "ar6KT1zVubA"
+  "ar6KT1zVubA",
+  "oVMq3o5GbXo"
  ],
  "historico": [
   {
@@ -9447,6 +9448,17 @@
    "palavras": 786,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/006-biblia-em-audio-thompson-mateus-capitulo-6.md",
+   "commit": "8e4d1575"
+  },
+  {
+   "id": "oVMq3o5GbXo",
+   "tag": "#BTMT007",
+   "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 7",
+   "fim": "2026-11-10 10:27:40",
+   "segundos": 9.5,
+   "palavras": 561,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/biblia-thompson-mateus/007-biblia-em-audio-thompson-mateus-capitulo-7.md",
    "commit": ""
   }
  ],
@@ -9769,13 +9781,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "ar6KT1zVubA",
-  "tag": "#BTMT006",
-  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 6",
+  "msg_id": "oVMq3o5GbXo",
+  "tag": "#BTMT007",
+  "titulo": "Bíblia em Áudio - Thompson - Mateus: Capítulo 7",
   "modulo": "Bíblia Thompson · Mateus",
   "submodulo": "Fernanda Reis: Essência",
-  "size_mb": 15.2,
-  "inicio": "2026-11-10 10:27:11",
+  "size_mb": 10.1,
+  "inicio": "2026-11-10 10:27:31",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
