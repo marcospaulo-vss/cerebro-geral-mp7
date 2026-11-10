@@ -1162,7 +1162,8 @@
   "vBu2WQmGKZ4",
   "GvU8QYnsHEU",
   "rbbvzvO43NU",
-  "IFSnL83wJcE"
+  "IFSnL83wJcE",
+  "4S8SiX36l9I"
  ],
  "historico": [
   {
@@ -13923,6 +13924,17 @@
    "palavras": 7778,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/354-jesus-christ-the-judge-a-sermon-on-romans-14-10-12.md",
+   "commit": "30d62375"
+  },
+  {
+   "id": "4S8SiX36l9I",
+   "tag": "#LJRE355",
+   "titulo": "Clean or Unclean? - A Sermon on Romans 14:13-15",
+   "fim": "2026-11-10 13:04:23",
+   "segundos": 9.1,
+   "palavras": 7898,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/355-clean-or-unclean-a-sermon-on-romans-14-13-15.md",
    "commit": ""
   }
  ],
@@ -14248,13 +14260,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "IFSnL83wJcE",
-  "tag": "#LJRE354",
-  "titulo": "Jesus Christ, the Judge - A Sermon on Romans 14:10-12",
+  "msg_id": "4S8SiX36l9I",
+  "tag": "#LJRE355",
+  "titulo": "Clean or Unclean? - A Sermon on Romans 14:13-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.7,
-  "inicio": "2026-11-10 13:03:53",
+  "size_mb": 93.4,
+  "inicio": "2026-11-10 13:04:14",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

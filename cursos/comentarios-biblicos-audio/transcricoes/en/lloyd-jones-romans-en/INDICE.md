@@ -363,7 +363,7 @@ atualizado: 2026-11-10
 | 352 | [Live and Die to the Lord - A Sermon on Romans 14:5-9](352-live-and-die-to-the-lord-a-sermon-on-romans-14-5-9.md) | 54:09 | 8.442 | Legenda automática do YouTube (en-orig) |
 | 353 | [Lord of the Dead - A Sermon on Romans 14:6-12](353-lord-of-the-dead-a-sermon-on-romans-14-6-12.md) | 53:09 | 8.466 | Legenda automática do YouTube (en-orig) |
 | 354 | [Jesus Christ. the Judge - A Sermon on Romans 14:10-12](354-jesus-christ-the-judge-a-sermon-on-romans-14-10-12.md) | 49:33 | 7.778 | Legenda automática do YouTube (en-orig) |
-| 355 | Clean or Unclean? - A Sermon on Romans 14:13-15 | 50:59 | na fila | |
+| 355 | [Clean or Unclean? - A Sermon on Romans 14:13-15](355-clean-or-unclean-a-sermon-on-romans-14-13-15.md) | 50:59 | 7.898 | Legenda automática do YouTube (en-orig) |
 | 356 | Consider Others - A Sermon on Romans 14:13-16 | 46:03 | na fila | |
 | 357 | Conscience - A Sermon on Romans 14:14-16 | 47:43 | na fila | |
 | 358 | Once Saved, Always Saved? - A Sermon on Romans 14:14-16 | 47:41 | na fila | |
