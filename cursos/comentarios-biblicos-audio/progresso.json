@@ -715,7 +715,8 @@
   "TnQ__kRdqDM",
   "f8brEVfXNSg",
   "ijnh0Nf7938",
-  "stn6x-kUo40"
+  "stn6x-kUo40",
+  "tq612xopD5k"
  ],
  "historico": [
   {
@@ -8559,6 +8560,17 @@
    "palavras": 6446,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/004-a-forma-do-sermao-capitulo-4-d-martym-lloyd-jones.md",
+   "commit": "263eada6"
+  },
+  {
+   "id": "tq612xopD5k",
+   "tag": "#LJPP005",
+   "titulo": "O Ato da Pregação - (Capítulo 5) - D. Martyn Lloyd-Jones",
+   "fim": "2026-11-10 09:52:53",
+   "segundos": 9.9,
+   "palavras": 7216,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/lloyd-jones-pregacao-e-pregadores/005-o-ato-da-pregacao-capitulo-5-d-martyn-lloyd-jones.md",
    "commit": ""
   }
  ],
@@ -8881,13 +8893,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "stn6x-kUo40",
-  "tag": "#LJPP004",
-  "titulo": "A Forma do Sermão - (Capítulo 4) - D. Martym Lloyd-Jones",
+  "msg_id": "tq612xopD5k",
+  "tag": "#LJPP005",
+  "titulo": "O Ato da Pregação - (Capítulo 5) - D. Martyn Lloyd-Jones",
   "modulo": "Lloyd-Jones · Pregação e Pregadores",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 79.0,
-  "inicio": "2026-11-10 09:52:23",
+  "size_mb": 87.8,
+  "inicio": "2026-11-10 09:52:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

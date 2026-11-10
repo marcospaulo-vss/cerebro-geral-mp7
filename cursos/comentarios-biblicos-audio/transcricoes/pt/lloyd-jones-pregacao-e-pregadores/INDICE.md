@@ -13,7 +13,7 @@ atualizado: 2026-11-10
 | 2 | [Não há Substitutos - (Capítulo 2) - D. Martyn Lloyd-Jones](002-nao-ha-substitutos-capitulo-2-d-martyn-lloyd-jones.md) | 49:35 | 7.519 | Legenda automática do YouTube (pt-orig) |
 | 3 | [O Sermão e a Pregação - (Capítulo 3) - D. Martyn Lloyd-Jones](003-o-sermao-e-a-pregacao-capitulo-3-d-martyn-lloyd-jones.md) | 50:04 | 7.446 | Legenda automática do YouTube (pt-orig) |
 | 4 | [A Forma do Sermão - (Capítulo 4) - D. Martym Lloyd-Jones](004-a-forma-do-sermao-capitulo-4-d-martym-lloyd-jones.md) | 43:10 | 6.446 | Legenda automática do YouTube (pt-orig) |
-| 5 | O Ato da Pregação - (Capítulo 5) - D. Martyn Lloyd-Jones | 47:56 | na fila | |
+| 5 | [O Ato da Pregação - (Capítulo 5) - D. Martyn Lloyd-Jones](005-o-ato-da-pregacao-capitulo-5-d-martyn-lloyd-jones.md) | 47:56 | 7.216 | Legenda automática do YouTube (pt-orig) |
 | 6 | O Pregador - (Capítulo 6) - D. Martyn Lloyd-Jones | 51:59 | na fila | |
 | 7 | A Congregação - (Capítulo 7) - D. Martyn Lloyd-Jones | 54:27 | na fila | |
 | 8 | O Caráter da Mensagem (Capítulo 8) - D. Martyn Lloyd-Jones | 57:30 | na fila | |
