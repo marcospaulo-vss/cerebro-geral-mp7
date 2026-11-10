@@ -282,7 +282,7 @@ atualizado: 2026-11-10
 | 271 | [The Olive Tree - A Sermon on Romans 11:16-17](271-the-olive-tree-a-sermon-on-romans-11-16-17.md) | 50:59 | 7.621 | Legenda automática do YouTube (en-orig) |
 | 272 | [None Should Boast - A Sermon on Romans 11:18-22](272-none-should-boast-a-sermon-on-romans-11-18-22.md) | 45:05 | 6.436 | Legenda automática do YouTube (en-orig) |
 | 273 | [Pride - A Sermon on Romans 11:18-22](273-pride-a-sermon-on-romans-11-18-22.md) | 49:41 | 7.460 | Legenda automática do YouTube (en-orig) |
-| 274 | God's Goodness and Severity - A Sermon on Romans 11:18-22 | 51:15 | na fila | |
+| 274 | [God's Goodness and Severity - A Sermon on Romans 11:18-22](274-god-s-goodness-and-severity-a-sermon-on-romans-11-18-22.md) | 51:15 | 7.594 | Legenda automática do YouTube (en-orig) |
 | 275 | Final Perseverance - A Sermon on Romans 11:16-22 | 51:39 | na fila | |
 | 276 | Vital Principles - A Sermon on Romans 11:18-22 | 53:15 | na fila | |
 | 277 | Regrafting of the Jews - A Sermon on Romans 11:23-24 | 46:05 | na fila | |
