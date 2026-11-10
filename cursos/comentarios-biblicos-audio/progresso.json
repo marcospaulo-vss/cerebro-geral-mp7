@@ -1268,7 +1268,8 @@
   "P4uxpS287qI",
   "Is04mbYi1t8",
   "4YUIok4SvmQ",
-  "gIm8ljyAW6U"
+  "gIm8ljyAW6U",
+  "hvfmJV3yH8c"
  ],
  "historico": [
   {
@@ -15195,6 +15196,17 @@
    "palavras": 6157,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/097-practical-application-of-doctrine-a-sermon-on-ephesians-4-1.md",
+   "commit": "21744270"
+  },
+  {
+   "id": "hvfmJV3yH8c",
+   "tag": "#LJEE098",
+   "titulo": "Worthy of Our Calling - A Sermon on Ephesians 4:1-3",
+   "fim": "2026-11-10 13:42:00",
+   "segundos": 9.8,
+   "palavras": 6428,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/098-worthy-of-our-calling-a-sermon-on-ephesians-4-1-3.md",
    "commit": ""
   }
  ],
@@ -15523,13 +15535,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "gIm8ljyAW6U",
-  "tag": "#LJEE097",
-  "titulo": "Practical Application of Doctrine - A Sermon on Ephesians 4:1",
+  "msg_id": "hvfmJV3yH8c",
+  "tag": "#LJEE098",
+  "titulo": "Worthy of Our Calling - A Sermon on Ephesians 4:1-3",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 77.5,
-  "inicio": "2026-11-10 13:41:30",
+  "size_mb": 84.6,
+  "inicio": "2026-11-10 13:41:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
