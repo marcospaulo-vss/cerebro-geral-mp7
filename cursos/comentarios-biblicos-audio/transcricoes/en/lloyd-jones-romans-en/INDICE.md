@@ -92,7 +92,7 @@ atualizado: 2026-11-10
 | 81 | [Made Alive in Christ - A Sermon on Romans 5:12](081-made-alive-in-christ-a-sermon-on-romans-5-12.md) | 40:31 | 5.706 | Legenda automática do YouTube (en-orig) |
 | 82 | [The Gift of Righteousness - A Sermon on Romans 5:16-17](082-the-gift-of-righteousness-a-sermon-on-romans-5-16-17.md) | 50:47 | 6.682 | Legenda automática do YouTube (en-orig) |
 | 83 | [The Obedience of Christ - A Sermon on Romans 5:18-19](083-the-obedience-of-christ-a-sermon-on-romans-5-18-19.md) | 49:41 | 6.838 | Legenda automática do YouTube (en-orig) |
-| 84 | The Law Came In - A Sermon on Romans 5:20-21 | 50:15 | na fila | |
+| 84 | [The Law Came In - A Sermon on Romans 5:20-21](084-the-law-came-in-a-sermon-on-romans-5-20-21.md) | 50:15 | 7.281 | Legenda automática do YouTube (en-orig) |
 | 85 | An Introduction - A Sermon on Romans 6:1-2 | 43:11 | na fila | |
 | 86 | Transferred to The Reign of Grace - A Sermon on Romans 6:1-2 | 57:11 | na fila | |
 | 87 | Union with Christ  - A Sermon on Romans 6:3 | 47:17 | na fila | |

@@ -894,7 +894,8 @@
   "aQ0OCkDn2iQ",
   "nMXQ6uumV0s",
   "rk90OJw3roE",
-  "pkE9ZlTY3mY"
+  "pkE9ZlTY3mY",
+  "THdGlJYWppo"
  ],
  "historico": [
   {
@@ -10707,6 +10708,17 @@
    "palavras": 6838,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/083-the-obedience-of-christ-a-sermon-on-romans-5-18-19.md",
+   "commit": "88c6f39b"
+  },
+  {
+   "id": "THdGlJYWppo",
+   "tag": "#LJRE084",
+   "titulo": "The Law Came In - A Sermon on Romans 5:20-21",
+   "fim": "2026-11-10 11:13:48",
+   "segundos": 8.7,
+   "palavras": 7281,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/084-the-law-came-in-a-sermon-on-romans-5-20-21.md",
    "commit": ""
   }
  ],
@@ -11029,13 +11041,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "pkE9ZlTY3mY",
-  "tag": "#LJRE083",
-  "titulo": "The Obedience of Christ - A Sermon on Romans 5:18-19",
+  "msg_id": "THdGlJYWppo",
+  "tag": "#LJRE084",
+  "titulo": "The Law Came In - A Sermon on Romans 5:20-21",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 91.0,
-  "inicio": "2026-11-10 11:13:17",
+  "size_mb": 92.0,
+  "inicio": "2026-11-10 11:13:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
