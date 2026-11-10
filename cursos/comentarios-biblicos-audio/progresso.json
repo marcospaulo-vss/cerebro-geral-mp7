@@ -1194,7 +1194,8 @@
   "PiefKbrKSTI",
   "pU7dusxBvXA",
   "YEfLoKrBCVE",
-  "E8TIyB04Blo"
+  "E8TIyB04Blo",
+  "WI8_I4-wMSg"
  ],
  "historico": [
   {
@@ -14307,6 +14308,17 @@
    "palavras": 6678,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/022-the-nature-of-sealing-ephesians-1-13.md",
+   "commit": "f7e3fa63"
+  },
+  {
+   "id": "WI8_I4-wMSg",
+   "tag": "#LJEE023",
+   "titulo": "Sealing: Problems and Difficulties - Ephesians 1:13",
+   "fim": "2026-11-10 13:16:01",
+   "segundos": 9.2,
+   "palavras": 7016,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/023-sealing-problems-and-difficulties-ephesians-1-13.md",
    "commit": ""
   }
  ],
@@ -14634,13 +14646,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "E8TIyB04Blo",
-  "tag": "#LJEE022",
-  "titulo": "The Nature of Sealing - Ephesians 1:13",
+  "msg_id": "WI8_I4-wMSg",
+  "tag": "#LJEE023",
+  "titulo": "Sealing: Problems and Difficulties - Ephesians 1:13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 78.9,
-  "inicio": "2026-11-10 13:15:31",
+  "size_mb": 84.8,
+  "inicio": "2026-11-10 13:15:52",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
