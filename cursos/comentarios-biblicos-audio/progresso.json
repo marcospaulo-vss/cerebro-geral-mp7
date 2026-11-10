@@ -828,7 +828,8 @@
   "8vDi9oTqTgQ",
   "Z4-O4dRRpFI",
   "TRoTkQn1nEg",
-  "Dyf034oNhR4"
+  "Dyf034oNhR4",
+  "zK9bAAWVv10"
  ],
  "historico": [
   {
@@ -9915,6 +9916,17 @@
    "palavras": 6577,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/017-serving-god-a-sermon-on-romans-1-7-15.md",
+   "commit": "5bc24c46"
+  },
+  {
+   "id": "zK9bAAWVv10",
+   "tag": "#LJRE018",
+   "titulo": "The Fellowship of Believers - A Sermon on Romans 1:7-15",
+   "fim": "2026-11-10 10:40:58",
+   "segundos": 11.4,
+   "palavras": 6538,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/018-the-fellowship-of-believers-a-sermon-on-romans-1-7-15.md",
    "commit": ""
   }
  ],
@@ -10237,13 +10249,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Dyf034oNhR4",
-  "tag": "#LJRE017",
-  "titulo": "Serving God - A Sermon on Romans 1:7-15",
+  "msg_id": "zK9bAAWVv10",
+  "tag": "#LJRE018",
+  "titulo": "The Fellowship of Believers - A Sermon on Romans 1:7-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 85.7,
-  "inicio": "2026-11-10 10:40:27",
+  "size_mb": 87.9,
+  "inicio": "2026-11-10 10:40:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
