@@ -284,3 +284,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 10/11 12h16: **API é hoje do CPL 2 enviada** para toda a base: VIP 9.300 e GERAL 9.025 aceitos (18.325 com o teste do 1203), 0 rejeitados, de 12h10 a 12h16. Lista refeita na hora (1.291 que pediram para sair fora). Script pecas/fonte/envia-cpl2.py; listas em ~/Documents/pb-envios/cpl2-hoje.
 - 10/11 12:19: roteiro do áudio da ligação do CPL 2 (LigueLead, Bruno Couto grava, ~1 min) em copy/ligacao/cpl2.md e no Drive; aba LIGAÇÃO linha 8.
 - 10/11 12:19: versão da Elaine Montenegro do roteiro da ligação do CPL 2 (copy/ligacao/cpl2.md e Drive 1-1piAVEp6qwZPQ59LGLzzF9aVTisKP5MBdr5G3xa3cY).
+- 10/11 12:21: roteiro da ligação do CPL 2 (Bruno e Elaine) enviado à Ana Vieira por DM no Slack para aprovação (pedido do Marcos Paulo). Aguarda resposta.
