@@ -1159,7 +1159,8 @@
   "x5gOTvZGyQ0",
   "BGWg73mtzLE",
   "dWOuOzLYTag",
-  "vBu2WQmGKZ4"
+  "vBu2WQmGKZ4",
+  "GvU8QYnsHEU"
  ],
  "historico": [
   {
@@ -13887,6 +13888,17 @@
    "palavras": 7376,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/351-sabbath-and-special-days-a-sermon-on-romans-14-1-6.md",
+   "commit": "b7588661"
+  },
+  {
+   "id": "GvU8QYnsHEU",
+   "tag": "#LJRE352",
+   "titulo": "Live and Die to the Lord - A Sermon on Romans 14:5-9",
+   "fim": "2026-11-10 13:03:21",
+   "segundos": 8.0,
+   "palavras": 8442,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/352-live-and-die-to-the-lord-a-sermon-on-romans-14-5-9.md",
    "commit": ""
   }
  ],
@@ -14212,13 +14224,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "vBu2WQmGKZ4",
-  "tag": "#LJRE351",
-  "titulo": "Sabbath and Special Days - A Sermon on Romans 14:1-6",
+  "msg_id": "GvU8QYnsHEU",
+  "tag": "#LJRE352",
+  "titulo": "Live and Die to the Lord - A Sermon on Romans 14:5-9",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 86.6,
-  "inicio": "2026-11-10 13:02:52",
+  "size_mb": 99.2,
+  "inicio": "2026-11-10 13:03:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -360,7 +360,7 @@ atualizado: 2026-11-10
 | 349 | [God Has Received Him - A Sermon on Romans 14:1-4](349-god-has-received-him-a-sermon-on-romans-14-1-4.md) | 43:41 | 7.075 | Legenda automática do YouTube (en-orig) |
 | 350 | [Saved for Eternity - A Sermon on Romans 14:1-4](350-saved-for-eternity-a-sermon-on-romans-14-1-4.md) | 45:37 | 6.966 | Legenda automática do YouTube (en-orig) |
 | 351 | [Sabbath and Special Days - A Sermon on Romans 14:1-6](351-sabbath-and-special-days-a-sermon-on-romans-14-1-6.md) | 47:19 | 7.376 | Legenda automática do YouTube (en-orig) |
-| 352 | Live and Die to the Lord - A Sermon on Romans 14:5-9 | 54:09 | na fila | |
+| 352 | [Live and Die to the Lord - A Sermon on Romans 14:5-9](352-live-and-die-to-the-lord-a-sermon-on-romans-14-5-9.md) | 54:09 | 8.442 | Legenda automática do YouTube (en-orig) |
 | 353 | Lord of the Dead - A Sermon on Romans 14:6-12 | 53:09 | na fila | |
 | 354 | Jesus Christ, the Judge - A Sermon on Romans 14:10-12 | 49:33 | na fila | |
 | 355 | Clean or Unclean? - A Sermon on Romans 14:13-15 | 50:59 | na fila | |
