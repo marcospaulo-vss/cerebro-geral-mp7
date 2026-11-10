@@ -102,7 +102,7 @@ atualizado: 2026-11-10
 | 91 | [Freed from the Tyranny of Sin - A Sermon on Romans 6:7](091-freed-from-the-tyranny-of-sin-a-sermon-on-romans-6-7.md) | 55:53 | 8.099 | Legenda automática do YouTube (en-orig) |
 | 92 | [Christ's Death Unto Sin - A Sermon on Romans 6:8-10](092-christ-s-death-unto-sin-a-sermon-on-romans-6-8-10.md) | 51:25 | 7.337 | Legenda automática do YouTube (en-orig) |
 | 93 | [No More in Realm of Sin and Death - A Sermon on Romans 6:10-11](093-no-more-in-realm-of-sin-and-death-a-sermon-on-romans-6-10-11.md) | 53:53 | 7.524 | Legenda automática do YouTube (en-orig) |
-| 94 | Free in Christ Jesus - A Sermon on Romans 6:11 | 44:47 | na fila | |
+| 94 | [Free in Christ Jesus - A Sermon on Romans 6:11](094-free-in-christ-jesus-a-sermon-on-romans-6-11.md) | 44:47 | 6.471 | Legenda automática do YouTube (en-orig) |
 | 95 | Dead to Sin; Alive to God - A Sermon on Romans 6:11 | 56:59 | na fila | |
 | 96 | Let Not Sin Reign - A Sermon on Romans 6:12-14 | 51:35 | na fila | |
 | 97 | Servants of Righteousness - A Sermon on Romans 6:18 | 1:07:21 | na fila | |

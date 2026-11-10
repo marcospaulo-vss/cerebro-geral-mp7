@@ -904,7 +904,8 @@
   "5mba5DayFbA",
   "auSe03DTL54",
   "R0Oh0u3v4KM",
-  "B-egG1xV7p0"
+  "B-egG1xV7p0",
+  "FEEO3QUyPWw"
  ],
  "historico": [
   {
@@ -10827,6 +10828,17 @@
    "palavras": 7524,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/093-no-more-in-realm-of-sin-and-death-a-sermon-on-romans-6-10-11.md",
+   "commit": "c2ca8885"
+  },
+  {
+   "id": "FEEO3QUyPWw",
+   "tag": "#LJRE094",
+   "titulo": "Free in Christ Jesus - A Sermon on Romans 6:11",
+   "fim": "2026-11-10 11:17:14",
+   "segundos": 9.0,
+   "palavras": 6471,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/094-free-in-christ-jesus-a-sermon-on-romans-6-11.md",
    "commit": ""
   }
  ],
@@ -11149,13 +11161,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "B-egG1xV7p0",
-  "tag": "#LJRE093",
-  "titulo": "No More in Realm of Sin and Death - A Sermon on Romans 6:10-11",
+  "msg_id": "FEEO3QUyPWw",
+  "tag": "#LJRE094",
+  "titulo": "Free in Christ Jesus - A Sermon on Romans 6:11",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 98.7,
-  "inicio": "2026-11-10 11:16:43",
+  "size_mb": 82.0,
+  "inicio": "2026-11-10 11:17:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
