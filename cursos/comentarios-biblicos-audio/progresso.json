@@ -1034,7 +1034,8 @@
   "a3aItDrwrt8",
   "3gJFdZkyM1Q",
   "622DwdNZK_k",
-  "y60JaZLWXMo"
+  "y60JaZLWXMo",
+  "NneOR-xWzWk"
  ],
  "historico": [
   {
@@ -12387,6 +12388,17 @@
    "palavras": 8891,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/224-true-and-false-zeal-a-sermon-on-romans-10-1-2.md",
+   "commit": "4c874ad2"
+  },
+  {
+   "id": "NneOR-xWzWk",
+   "tag": "#LJRE225",
+   "titulo": "Knowledge of the Truth - A Sermon on Romans 10:3",
+   "fim": "2026-11-10 12:09:29",
+   "segundos": 9.2,
+   "palavras": 7790,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/225-knowledge-of-the-truth-a-sermon-on-romans-10-3.md",
    "commit": ""
   }
  ],
@@ -12710,13 +12722,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "y60JaZLWXMo",
-  "tag": "#LJRE224",
-  "titulo": "True and False Zeal - A Sermon on Romans 10:1-2",
+  "msg_id": "NneOR-xWzWk",
+  "tag": "#LJRE225",
+  "titulo": "Knowledge of the Truth - A Sermon on Romans 10:3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 105.4,
-  "inicio": "2026-11-10 12:08:58",
+  "size_mb": 93.8,
+  "inicio": "2026-11-10 12:09:20",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

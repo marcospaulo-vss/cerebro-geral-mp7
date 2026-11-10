@@ -233,7 +233,7 @@ atualizado: 2026-11-10
 | 222 | [Learning the Lesson - A Sermon on Romans 9:1-33](222-learning-the-lesson-a-sermon-on-romans-9-1-33.md) | 51:57 | 7.704 | Legenda automática do YouTube (en-orig) |
 | 223 | [Doctrine and Practice - A Sermon on Romans 10:1-21](223-doctrine-and-practice-a-sermon-on-romans-10-1-21.md) | 51:35 | 7.491 | Legenda automática do YouTube (en-orig) |
 | 224 | [True and False Zeal - A Sermon on Romans 10:1-2](224-true-and-false-zeal-a-sermon-on-romans-10-1-2.md) | 57:35 | 8.891 | Legenda automática do YouTube (en-orig) |
-| 225 | Knowledge of the Truth - A Sermon on Romans 10:3 | 51:13 | na fila | |
+| 225 | [Knowledge of the Truth - A Sermon on Romans 10:3](225-knowledge-of-the-truth-a-sermon-on-romans-10-3.md) | 51:13 | 7.790 | Legenda automática do YouTube (en-orig) |
 | 226 | Submit to God's Righteousness - A Sermon on Romans 10:1-3 | 1:00:15 | na fila | |
 | 227 | Christ, the End of the Law - A Sermon on Romans 10:4 | 50:17 | na fila | |
 | 228 | Righteousness by Law - A Sermon on Romans 10:5 | 49:09 | na fila | |
