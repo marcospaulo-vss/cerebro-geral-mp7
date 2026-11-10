@@ -1243,7 +1243,8 @@
   "3lnmmht8HoI",
   "bTzIyhJ2KJ0",
   "SBZjuI636hk",
-  "eCiLCp_HEnw"
+  "eCiLCp_HEnw",
+  "36PyWe2RgyY"
  ],
  "historico": [
   {
@@ -14895,6 +14896,17 @@
    "palavras": 6868,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/072-personal-evangelism-a-sermon-on-ephesians-2-20-22.md",
+   "commit": "1e4bc101"
+  },
+  {
+   "id": "36PyWe2RgyY",
+   "tag": "#LJEE073",
+   "titulo": "Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1",
+   "fim": "2026-11-10 13:33:17",
+   "segundos": 12.2,
+   "palavras": 7166,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/073-suffering-as-christ-s-prisoner-a-sermon-on-ephesians-3-1.md",
    "commit": ""
   }
  ],
@@ -15223,13 +15235,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "eCiLCp_HEnw",
-  "tag": "#LJEE072",
-  "titulo": "Personal Evangelism - A Sermon on Ephesians 2:20-22",
+  "msg_id": "36PyWe2RgyY",
+  "tag": "#LJEE073",
+  "titulo": "Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 82.9,
-  "inicio": "2026-11-10 13:32:45",
+  "size_mb": 85.7,
+  "inicio": "2026-11-10 13:33:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

@@ -81,7 +81,7 @@ atualizado: 2026-11-10
 | 70 | [Built Together by the Holy Spirit - A Sermon on Ephesians 2:20-22](070-built-together-by-the-holy-spirit-a-sermon-on-ephesians-2-20-22.md) | 46:01 | 6.374 | Legenda automática do YouTube (en-orig) |
 | 71 | [Parts of the Whole - A Sermon on Ephesians 2:20-22](071-parts-of-the-whole-a-sermon-on-ephesians-2-20-22.md) | 46:13 | 6.742 | Legenda automática do YouTube (en-orig) |
 | 72 | [Personal Evangelism - A Sermon on Ephesians 2:20-22](072-personal-evangelism-a-sermon-on-ephesians-2-20-22.md) | 45:15 | 6.868 | Legenda automática do YouTube (en-orig) |
-| 73 | Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1 | 46:49 | na fila | |
+| 73 | [Suffering as Christ's Prisoner - A Sermon on Ephesians 3:1](073-suffering-as-christ-s-prisoner-a-sermon-on-ephesians-3-1.md) | 46:49 | 7.166 | Legenda automática do YouTube (en-orig) |
 | 74 | The Mystery of Christ - A Sermon on Ephesians 3:2-7 | 45:13 | na fila | |
 | 75 | Two Mysteries – Jew, Gentile - A Sermon on Ephesians 3:2-7 | 48:37 | na fila | |
 | 76 | The Minister - Task and Calling - A Sermon on Ephesians 3:7-8 | 48:43 | na fila | |
