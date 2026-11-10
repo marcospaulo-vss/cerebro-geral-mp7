@@ -1342,7 +1342,8 @@
   "TEqKPiNyZhE",
   "JCB_UQ3A81M",
   "yrz3QB7HVm4",
-  "l2KVuiD0tT0"
+  "l2KVuiD0tT0",
+  "RyTN_A7PqSE"
  ],
  "historico": [
   {
@@ -16083,6 +16084,17 @@
    "palavras": 7437,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/172-spiritism-and-the-christian-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "b95722db"
+  },
+  {
+   "id": "RyTN_A7PqSE",
+   "tag": "#LJEE173",
+   "titulo": "Demon Possession - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:07:56",
+   "segundos": 10.4,
+   "palavras": 7044,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/173-demon-possession-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16412,13 +16424,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "l2KVuiD0tT0",
-  "tag": "#LJEE172",
-  "titulo": "Spiritism and the Christian - A Sermon on Ephesians 6:10-13",
+  "msg_id": "RyTN_A7PqSE",
+  "tag": "#LJEE173",
+  "titulo": "Demon Possession - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.2,
-  "inicio": "2026-11-10 14:07:25",
+  "size_mb": 83.1,
+  "inicio": "2026-11-10 14:07:46",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
