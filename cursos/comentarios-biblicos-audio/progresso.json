@@ -1190,7 +1190,8 @@
   "kYJB1ULtnMs",
   "sKzS8sqRW5g",
   "FJ3vSBe0-1Q",
-  "dri_43M0fuQ"
+  "dri_43M0fuQ",
+  "PiefKbrKSTI"
  ],
  "historico": [
   {
@@ -14259,6 +14260,17 @@
    "palavras": 6887,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/018-we-ye-also-ephesians-1-11.md",
+   "commit": "1a3056eb"
+  },
+  {
+   "id": "PiefKbrKSTI",
+   "tag": "#LJEE019",
+   "titulo": "The Counsel of His Own Will - Ephesians 1:11-14",
+   "fim": "2026-11-10 13:14:38",
+   "segundos": 8.4,
+   "palavras": 6307,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/019-the-counsel-of-his-own-will-ephesians-1-11-14.md",
    "commit": ""
   }
  ],
@@ -14586,13 +14598,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dri_43M0fuQ",
-  "tag": "#LJEE018",
-  "titulo": "We ... Ye Also - Ephesians 1:11",
+  "msg_id": "PiefKbrKSTI",
+  "tag": "#LJEE019",
+  "titulo": "The Counsel of His Own Will - Ephesians 1:11-14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 87.4,
-  "inicio": "2026-11-10 13:14:10",
+  "size_mb": 83.2,
+  "inicio": "2026-11-10 13:14:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
