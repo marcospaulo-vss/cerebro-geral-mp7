@@ -1279,7 +1279,8 @@
   "cFA0bkawVwc",
   "Sy4iFLyLrNA",
   "XAb7yXEQjaM",
-  "H2nsFRDckMk"
+  "H2nsFRDckMk",
+  "AwlNSX9W26U"
  ],
  "historico": [
   {
@@ -15327,6 +15328,17 @@
    "palavras": 7412,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/108-differing-gifts-a-sermon-on-ephesians-4-7-11.md",
+   "commit": "d3e665d1"
+  },
+  {
+   "id": "AwlNSX9W26U",
+   "tag": "#LJEE109",
+   "titulo": "The Drama of Redemption - A Sermon on Ephesians 4:9-10",
+   "fim": "2026-11-10 13:45:47",
+   "segundos": 8.1,
+   "palavras": 7305,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/109-the-drama-of-redemption-a-sermon-on-ephesians-4-9-10.md",
    "commit": ""
   }
  ],
@@ -15655,13 +15667,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "H2nsFRDckMk",
-  "tag": "#LJEE108",
-  "titulo": "Differing Gifts - A Sermon on Ephesians 4:7-11",
+  "msg_id": "AwlNSX9W26U",
+  "tag": "#LJEE109",
+  "titulo": "The Drama of Redemption - A Sermon on Ephesians 4:9-10",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.5,
-  "inicio": "2026-11-10 13:45:18",
+  "size_mb": 91.2,
+  "inicio": "2026-11-10 13:45:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

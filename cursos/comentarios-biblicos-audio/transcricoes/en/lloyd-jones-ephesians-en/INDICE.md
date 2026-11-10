@@ -117,7 +117,7 @@ atualizado: 2026-11-10
 | 106 | [One Baptism - A Sermon on Ephesians 4:5](106-one-baptism-a-sermon-on-ephesians-4-5.md) | 43:51 | 5.858 | Legenda automática do YouTube (en-orig) |
 | 107 | [One God - A Sermon on Ephesians 4:6](107-one-god-a-sermon-on-ephesians-4-6.md) | 47:23 | 6.586 | Legenda automática do YouTube (en-orig) |
 | 108 | [Differing Gifts - A Sermon on Ephesians 4:7-11](108-differing-gifts-a-sermon-on-ephesians-4-7-11.md) | 48:19 | 7.412 | Legenda automática do YouTube (en-orig) |
-| 109 | The Drama of Redemption - A Sermon on Ephesians 4:9-10 | 49:49 | na fila | |
+| 109 | [The Drama of Redemption - A Sermon on Ephesians 4:9-10](109-the-drama-of-redemption-a-sermon-on-ephesians-4-9-10.md) | 49:49 | 7.305 | Legenda automática do YouTube (en-orig) |
 | 110 | The Church and the World - A Sermon on Ephesians 4:13 | 41:03 | na fila | |
 | 111 | Faith and Knowledge - A Sermon on Ephesians 4:13 | 44:03 | na fila | |
 | 112 | No Longer Children - A Sermon on Ephesians 4:14 | 46:53 | na fila | |
