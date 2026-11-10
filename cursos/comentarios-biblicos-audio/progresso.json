@@ -1224,7 +1224,8 @@
   "d7h8vWPmOB4",
   "RMcaXEiK8O8",
   "CZM3eV_UVUY",
-  "O2t0lflIzDs"
+  "O2t0lflIzDs",
+  "CCGCcq7SPeU"
  ],
  "historico": [
   {
@@ -14667,6 +14668,17 @@
    "palavras": 6942,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/053-the-blood-of-christ-ephesians-2-13.md",
+   "commit": "832b3707"
+  },
+  {
+   "id": "CCGCcq7SPeU",
+   "tag": "#LJEE054",
+   "titulo": "He is Our Peace - Ephesians 2:14-16",
+   "fim": "2026-11-10 13:26:47",
+   "segundos": 8.1,
+   "palavras": 6676,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/054-he-is-our-peace-ephesians-2-14-16.md",
    "commit": ""
   }
  ],
@@ -14995,13 +15007,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "O2t0lflIzDs",
-  "tag": "#LJEE053",
-  "titulo": "The Blood of Christ - Ephesians 2:13",
+  "msg_id": "CCGCcq7SPeU",
+  "tag": "#LJEE054",
+  "titulo": "He is Our Peace - Ephesians 2:14-16",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.4,
-  "inicio": "2026-11-10 13:26:19",
+  "size_mb": 86.4,
+  "inicio": "2026-11-10 13:26:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
