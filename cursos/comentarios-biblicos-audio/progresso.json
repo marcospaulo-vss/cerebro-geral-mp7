@@ -926,7 +926,8 @@
   "k4hTK8OS0Vk",
   "7VXuqyKoAZs",
   "-JBxHUW_AOU",
-  "YgTBE4l8rQo"
+  "YgTBE4l8rQo",
+  "SdL_LjsUmlI"
  ],
  "historico": [
   {
@@ -11091,6 +11092,17 @@
    "palavras": 7511,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/116-introduction-to-verses-14-25-a-sermon-on-romans-7-14.md",
+   "commit": "8ef069c8"
+  },
+  {
+   "id": "SdL_LjsUmlI",
+   "tag": "#LJRE117",
+   "titulo": "Carnal Man: 1) Situation - A Sermon on Romans 7:14-15",
+   "fim": "2026-11-10 11:25:14",
+   "segundos": 9.0,
+   "palavras": 7195,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/117-carnal-man-1-situation-a-sermon-on-romans-7-14-15.md",
    "commit": ""
   }
  ],
@@ -11414,13 +11426,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "YgTBE4l8rQo",
-  "tag": "#LJRE116",
-  "titulo": "Introduction to Verses 14-25 - A Sermon on Romans 7:14",
+  "msg_id": "SdL_LjsUmlI",
+  "tag": "#LJRE117",
+  "titulo": "Carnal Man: 1) Situation - A Sermon on Romans 7:14-15",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 93.0,
-  "inicio": "2026-11-10 11:24:44",
+  "size_mb": 91.8,
+  "inicio": "2026-11-10 11:25:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
