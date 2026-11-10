@@ -1430,7 +1430,8 @@
   "07Ug6O7tL6o",
   "dNhhiUSTuII",
   "wAaT-Qne3Bg",
-  "DHY7h2OB64M"
+  "DHY7h2OB64M",
+  "BRoAWIpFJhA"
  ],
  "historico": [
   {
@@ -17139,6 +17140,17 @@
    "palavras": 37022,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/008-concise-commentary-on-the-bible-book-of-matthew-by-matthew-henry-read-.md",
+   "commit": "a74de299"
+  },
+  {
+   "id": "BRoAWIpFJhA",
+   "tag": "#LVCV001",
+   "titulo": "Commentary on the Epistle of Paul the Apostle to the Ephesians by John CALVIN | Full Audio Book",
+   "fim": "2026-11-10 14:48:00",
+   "segundos": 9.9,
+   "palavras": 53676,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/001-commentary-on-the-epistle-of-paul-the-apostle-to-the-ephesians-by-john.md",
    "commit": ""
   }
  ],
@@ -17468,13 +17480,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "DHY7h2OB64M",
-  "tag": "#LVMH008",
-  "titulo": "Concise Commentary on the Bible - Book of Matthew by Matthew HENRY read by Various | Full Audio Book",
-  "modulo": "Matthew Henry · Acts e Matthew (LibriVox)",
+  "msg_id": "BRoAWIpFJhA",
+  "tag": "#LVCV001",
+  "titulo": "Commentary on the Epistle of Paul the Apostle to the Ephesians by John CALVIN | Full Audio Book",
+  "modulo": "Calvino · Romanos, Gálatas, Efésios, Filipenses, Colossenses (LibriVox)",
   "submodulo": "LibriVox Audiobooks",
-  "size_mb": 453.7,
-  "inicio": "2026-11-10 14:47:29",
+  "size_mb": 563.8,
+  "inicio": "2026-11-10 14:47:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
