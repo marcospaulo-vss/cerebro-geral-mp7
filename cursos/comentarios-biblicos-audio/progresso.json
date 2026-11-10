@@ -1043,7 +1043,8 @@
   "a5yRZGA2GUQ",
   "P3QYcUMUfoM",
   "HHnXJyCjZLM",
-  "x5M4Dy3navc"
+  "x5M4Dy3navc",
+  "GSfWKH-myLE"
  ],
  "historico": [
   {
@@ -12495,6 +12496,17 @@
    "palavras": 8446,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/233-results-of-the-resurrection-a-sermon-on-romans-10-9-10.md",
+   "commit": "a1375e23"
+  },
+  {
+   "id": "GSfWKH-myLE",
+   "tag": "#LJRE234",
+   "titulo": "Essential for Salvation - A Sermon on Romans 10:9-10",
+   "fim": "2026-11-10 12:12:42",
+   "segundos": 9.4,
+   "palavras": 9290,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/234-essential-for-salvation-a-sermon-on-romans-10-9-10.md",
    "commit": ""
   }
  ],
@@ -12818,13 +12830,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "x5M4Dy3navc",
-  "tag": "#LJRE233",
-  "titulo": "Results of the Resurrection - A Sermon on Romans 10:9-10",
+  "msg_id": "GSfWKH-myLE",
+  "tag": "#LJRE234",
+  "titulo": "Essential for Salvation - A Sermon on Romans 10:9-10",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 101.0,
-  "inicio": "2026-11-10 12:12:11",
+  "size_mb": 103.6,
+  "inicio": "2026-11-10 12:12:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

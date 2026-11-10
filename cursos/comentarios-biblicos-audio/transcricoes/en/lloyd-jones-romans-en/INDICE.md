@@ -242,7 +242,7 @@ atualizado: 2026-11-10
 | 231 | [Jesus is Lord (2) - A Sermon on Romans 10:9-10](231-jesus-is-lord-2-a-sermon-on-romans-10-9-10.md) | 49:45 | 7.831 | Legenda automática do YouTube (en-orig) |
 | 232 | [Why Christ Died - A Sermon on Romans 10:9-10](232-why-christ-died-a-sermon-on-romans-10-9-10.md) | 46:41 | 7.424 | Legenda automática do YouTube (en-orig) |
 | 233 | [Results of the Resurrection - A Sermon on Romans 10:9-10](233-results-of-the-resurrection-a-sermon-on-romans-10-9-10.md) | 55:11 | 8.446 | Legenda automática do YouTube (en-orig) |
-| 234 | Essential for Salvation - A Sermon on Romans 10:9-10 | 56:35 | na fila | |
+| 234 | [Essential for Salvation - A Sermon on Romans 10:9-10](234-essential-for-salvation-a-sermon-on-romans-10-9-10.md) | 56:35 | 9.290 | Legenda automática do YouTube (en-orig) |
 | 235 | The Condition of The Heart - A Sermon on Romans 10:9-10 | 47:21 | na fila | |
 | 236 | A Change of Heart - A Sermon on Romans 10:9-10 | 48:23 | na fila | |
 | 237 | Saving Faith - A Sermon on Romans 10:9-10 | 48:35 | na fila | |
