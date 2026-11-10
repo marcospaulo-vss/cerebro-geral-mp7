@@ -1227,7 +1227,8 @@
   "O2t0lflIzDs",
   "CCGCcq7SPeU",
   "86zmsO7i25w",
-  "bCcuAtBGXwA"
+  "bCcuAtBGXwA",
+  "6JyKG38OSJM"
  ],
  "historico": [
   {
@@ -14703,6 +14704,17 @@
    "palavras": 5915,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/056-the-one-mediator-ephesians-2-16.md",
+   "commit": "9278185c"
+  },
+  {
+   "id": "6JyKG38OSJM",
+   "tag": "#LJEE057",
+   "titulo": "Peace With God - Ephesians 2:17",
+   "fim": "2026-11-10 13:27:46",
+   "segundos": 8.9,
+   "palavras": 6575,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/057-peace-with-god-ephesians-2-17.md",
    "commit": ""
   }
  ],
@@ -15031,13 +15043,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "bCcuAtBGXwA",
-  "tag": "#LJEE056",
-  "titulo": "The One Mediator - Ephesians 2:16",
+  "msg_id": "6JyKG38OSJM",
+  "tag": "#LJEE057",
+  "titulo": "Peace With God - Ephesians 2:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 80.1,
-  "inicio": "2026-11-10 13:27:18",
+  "size_mb": 84.7,
+  "inicio": "2026-11-10 13:27:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,

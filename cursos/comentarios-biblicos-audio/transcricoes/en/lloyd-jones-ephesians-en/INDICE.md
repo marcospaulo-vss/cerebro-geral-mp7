@@ -65,7 +65,7 @@ atualizado: 2026-11-10
 | 54 | [He is Our Peace - Ephesians 2:14-16](054-he-is-our-peace-ephesians-2-14-16.md) | 47:11 | 6.676 | Legenda automática do YouTube (en-orig) |
 | 55 | [Christ's Way of Making Peace - Ephesians 2:15](055-christ-s-way-of-making-peace-ephesians-2-15.md) | 47:53 | 6.860 | Legenda automática do YouTube (en-orig) |
 | 56 | [The One Mediator - Ephesians 2:16](056-the-one-mediator-ephesians-2-16.md) | 43:45 | 5.915 | Legenda automática do YouTube (en-orig) |
-| 57 | Peace With God - Ephesians 2:17 | 46:17 | na fila | |
+| 57 | [Peace With God - Ephesians 2:17](057-peace-with-god-ephesians-2-17.md) | 46:17 | 6.575 | Legenda automática do YouTube (en-orig) |
 | 58 | Access to the Father - Ephesians 2:18 | 46:35 | na fila | |
 | 59 | Lord, Teach Us to Pray - Ephesians 2:18 | 45:31 | na fila | |
 | 60 | Praying in the Spirit - Ephesians 2:18 | 46:01 | na fila | |
