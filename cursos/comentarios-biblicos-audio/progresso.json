@@ -1490,7 +1490,8 @@
   "KFMkAEb7asY",
   "SHi3UxzV9us",
   "F_gqsg_5Nzg",
-  "GkqYUaJzBbI"
+  "GkqYUaJzBbI",
+  "hjkLNGc4WAQ"
  ],
  "historico": [
   {
@@ -17859,11 +17860,21 @@
    "palavras": 535,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/114-abraao-nega-que-sara-e-sua-esposa-gn-20-1-2-matthew-henry-1662-1714.md",
+   "commit": "d8a98270"
+  },
+  {
+   "id": "hjkLNGc4WAQ",
+   "tag": "#MHGN115",
+   "titulo": "Deus Fala em Sonhos a Abimeleque (Gn 20.3-7) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-10 16:21:10",
+   "segundos": 195.2,
+   "palavras": 1016,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/115-deus-fala-em-sonhos-a-abimeleque-gn-20-3-7-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "hjkLNGc4WAQ": true,
   "B8Yj-hdl1dE": true,
   "1uD0axkLRTM": true,
   "DHHXhYX19dg": true,
@@ -18156,13 +18167,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "GkqYUaJzBbI",
-  "tag": "#MHGN114",
-  "titulo": "Abraão Nega que Sara é sua Esposa (Gn 20.1,2) - Matthew Henry (1662 - 1714)",
+  "msg_id": "hjkLNGc4WAQ",
+  "tag": "#MHGN115",
+  "titulo": "Deus Fala em Sonhos a Abimeleque (Gn 20.3-7) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Gênesis",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 11.4,
-  "inicio": "2026-11-10 16:16:31",
+  "size_mb": 18.4,
+  "inicio": "2026-11-10 16:17:55",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18170,6 +18181,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 19910,
- "whisper_proc_s": 4175
+ "whisper_audio_s": 20513,
+ "whisper_proc_s": 4366
 }
