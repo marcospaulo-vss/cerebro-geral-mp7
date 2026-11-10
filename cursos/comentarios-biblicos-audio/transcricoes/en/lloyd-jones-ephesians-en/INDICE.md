@@ -171,7 +171,7 @@ atualizado: 2026-11-10
 | 160 | [Godly Upbringing - A Sermon on Ephesians 6:1-4](160-godly-upbringing-a-sermon-on-ephesians-6-1-4.md) | 43:39 | 7.006 | Legenda automática do YouTube (en-orig) |
 | 161 | [Things that are God's - A Sermon on Ephesians 6:5-9](161-things-that-are-god-s-a-sermon-on-ephesians-6-5-9.md) | 48:07 | 6.901 | Legenda automática do YouTube (en-orig) |
 | 162 | [The Christian's Priorities - A Sermon on Ephesians 6:5-9](162-the-christian-s-priorities-a-sermon-on-ephesians-6-5-9.md) | 51:23 | 7.314 | Legenda automática do YouTube (en-orig) |
-| 163 | Our Master in Heaven - A Sermon on Ephesians 6:5-9 | 48:21 | na fila | |
+| 163 | [Our Master in Heaven - A Sermon on Ephesians 6:5-9](163-our-master-in-heaven-a-sermon-on-ephesians-6-5-9.md) | 48:21 | 7.275 | Legenda automática do YouTube (en-orig) |
 | 164 | Introduction - A Sermon on Ephesians 6:10 | 47:01 | na fila | |
 | 165 | The Only Way - A Sermon on Ephesians 6:10-11 | 48:21 | na fila | |
 | 166 | The Enemy - A Sermon on Ephesians 6:11-12 | 46:53 | na fila | |

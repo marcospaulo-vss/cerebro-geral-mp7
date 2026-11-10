@@ -1332,7 +1332,8 @@
   "U4v8J01cKws",
   "hcIRcd8NW2I",
   "APXs0tR-GF4",
-  "UGZCSBYTYd8"
+  "UGZCSBYTYd8",
+  "NJxAXyd8tHc"
  ],
  "historico": [
   {
@@ -15963,6 +15964,17 @@
    "palavras": 7314,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/162-the-christian-s-priorities-a-sermon-on-ephesians-6-5-9.md",
+   "commit": "ca2007a7"
+  },
+  {
+   "id": "NJxAXyd8tHc",
+   "tag": "#LJEE163",
+   "titulo": "Our Master in Heaven - A Sermon on Ephesians 6:5-9",
+   "fim": "2026-11-10 14:04:26",
+   "segundos": 8.0,
+   "palavras": 7275,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/163-our-master-in-heaven-a-sermon-on-ephesians-6-5-9.md",
    "commit": ""
   }
  ],
@@ -16292,13 +16304,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "UGZCSBYTYd8",
-  "tag": "#LJEE162",
-  "titulo": "The Christian's Priorities - A Sermon on Ephesians 6:5-9",
+  "msg_id": "NJxAXyd8tHc",
+  "tag": "#LJEE163",
+  "titulo": "Our Master in Heaven - A Sermon on Ephesians 6:5-9",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 94.1,
-  "inicio": "2026-11-10 14:03:59",
+  "size_mb": 88.5,
+  "inicio": "2026-11-10 14:04:18",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
