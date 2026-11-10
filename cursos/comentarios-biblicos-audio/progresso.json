@@ -757,7 +757,8 @@
   "VvTNBD1Wxxc",
   "nzhusVhBPtA",
   "fD3jMjTXEMo",
-  "JefcIXh9vYw"
+  "JefcIXh9vYw",
+  "iRlPXMa6BA4"
  ],
  "historico": [
   {
@@ -9063,6 +9064,17 @@
    "palavras": 8322,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/003-salmo-35-comentario-de-joao-calvino.md",
+   "commit": "a2ddf2ac"
+  },
+  {
+   "id": "iRlPXMa6BA4",
+   "tag": "#CVSL004",
+   "titulo": "Salmo 27 Comentário de João Calvino",
+   "fim": "2026-11-10 10:16:54",
+   "segundos": 9.4,
+   "palavras": 5424,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/004-salmo-27-comentario-de-joao-calvino.md",
    "commit": ""
   }
  ],
@@ -9385,13 +9397,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "JefcIXh9vYw",
-  "tag": "#CVSL003",
-  "titulo": "Salmo 35 Comentário de João Calvino",
+  "msg_id": "iRlPXMa6BA4",
+  "tag": "#CVSL004",
+  "titulo": "Salmo 27 Comentário de João Calvino",
   "modulo": "Calvino · Comentário de Salmos (trechos)",
   "submodulo": "Claudio Lima",
-  "size_mb": 153.4,
-  "inicio": "2026-11-10 10:16:23",
+  "size_mb": 96.8,
+  "inicio": "2026-11-10 10:16:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
