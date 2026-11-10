@@ -1181,7 +1181,8 @@
   "akZIpAfRGYo",
   "zIYGRdLFRbw",
   "8e5AEF43hZk",
-  "fPkxhP8ZAyc"
+  "fPkxhP8ZAyc",
+  "mYhZBENcjng"
  ],
  "historico": [
   {
@@ -14151,6 +14152,17 @@
    "palavras": 7296,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/009-holy-and-before-him-in-love-ephesians-1-4.md",
+   "commit": "6c719dc8"
+  },
+  {
+   "id": "mYhZBENcjng",
+   "tag": "#LJEE010",
+   "titulo": "Higher than Adam - Ephesians 1:5-6",
+   "fim": "2026-11-10 13:11:36",
+   "segundos": 8.8,
+   "palavras": 6167,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/010-higher-than-adam-ephesians-1-5-6.md",
    "commit": ""
   }
  ],
@@ -14478,13 +14490,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "fPkxhP8ZAyc",
-  "tag": "#LJEE009",
-  "titulo": "Holy and ... before Him in Love - Ephesians 1:4",
+  "msg_id": "mYhZBENcjng",
+  "tag": "#LJEE010",
+  "titulo": "Higher than Adam - Ephesians 1:5-6",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 92.5,
-  "inicio": "2026-11-10 13:11:08",
+  "size_mb": 80.8,
+  "inicio": "2026-11-10 13:11:27",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
