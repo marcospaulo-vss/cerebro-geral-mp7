@@ -1311,7 +1311,8 @@
   "_VnpLh-rLrc",
   "MyGBqMnXLCA",
   "gwlSsQeLPbU",
-  "dC4jkIcQfQA"
+  "dC4jkIcQfQA",
+  "BKMDC9Wx89k"
  ],
  "historico": [
   {
@@ -15711,6 +15712,17 @@
    "palavras": 6384,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/141-acceptable-unto-the-lord-a-sermon-on-ephesians-5-8-10.md",
+   "commit": "b3d5b3e4"
+  },
+  {
+   "id": "BKMDC9Wx89k",
+   "tag": "#LJEE142",
+   "titulo": "Exposed by the Light - A Sermon on Ephesians 5:7-14",
+   "fim": "2026-11-10 13:57:14",
+   "segundos": 8.8,
+   "palavras": 6735,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/142-exposed-by-the-light-a-sermon-on-ephesians-5-7-14.md",
    "commit": ""
   }
  ],
@@ -16040,13 +16052,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "dC4jkIcQfQA",
-  "tag": "#LJEE141",
-  "titulo": "Acceptable Unto the Lord - A Sermon on Ephesians 5:8-10",
+  "msg_id": "BKMDC9Wx89k",
+  "tag": "#LJEE142",
+  "titulo": "Exposed by the Light - A Sermon on Ephesians 5:7-14",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 83.7,
-  "inicio": "2026-11-10 13:56:46",
+  "size_mb": 83.2,
+  "inicio": "2026-11-10 13:57:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
