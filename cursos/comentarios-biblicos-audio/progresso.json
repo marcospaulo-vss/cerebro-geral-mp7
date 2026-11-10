@@ -1331,7 +1331,8 @@
   "H6SwscUYPM0",
   "U4v8J01cKws",
   "hcIRcd8NW2I",
-  "APXs0tR-GF4"
+  "APXs0tR-GF4",
+  "UGZCSBYTYd8"
  ],
  "historico": [
   {
@@ -15952,6 +15953,17 @@
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/161-things-that-are-god-s-a-sermon-on-ephesians-6-5-9.md",
    "commit": ""
+  },
+  {
+   "id": "UGZCSBYTYd8",
+   "tag": "#LJEE162",
+   "titulo": "The Christian's Priorities - A Sermon on Ephesians 6:5-9",
+   "fim": "2026-11-10 14:04:07",
+   "segundos": 8.4,
+   "palavras": 7314,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/162-the-christian-s-priorities-a-sermon-on-ephesians-6-5-9.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
@@ -16280,13 +16292,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "APXs0tR-GF4",
-  "tag": "#LJEE161",
-  "titulo": "Things that are God's - A Sermon on Ephesians 6:5-9",
+  "msg_id": "UGZCSBYTYd8",
+  "tag": "#LJEE162",
+  "titulo": "The Christian's Priorities - A Sermon on Ephesians 6:5-9",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 88.1,
-  "inicio": "2026-11-10 14:03:39",
+  "size_mb": 94.1,
+  "inicio": "2026-11-10 14:03:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
