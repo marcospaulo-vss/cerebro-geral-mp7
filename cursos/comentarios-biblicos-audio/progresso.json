@@ -867,7 +867,8 @@
   "Vk0w1WHDPbc",
   "BBErO6LfyZ8",
   "4NEB6GJcogI",
-  "i5Ua95LjcXQ"
+  "i5Ua95LjcXQ",
+  "qy3Fd7SBrKc"
  ],
  "historico": [
   {
@@ -10383,6 +10384,17 @@
    "palavras": 6983,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/056-the-law-established-a-sermon-on-romans-3-31.md",
+   "commit": "ad4ecc23"
+  },
+  {
+   "id": "qy3Fd7SBrKc",
+   "tag": "#LJRE057",
+   "titulo": "Abraham Justified By Faith - A Sermon on Romans 4:1-3",
+   "fim": "2026-11-10 10:59:27",
+   "segundos": 7.9,
+   "palavras": 7365,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/057-abraham-justified-by-faith-a-sermon-on-romans-4-1-3.md",
    "commit": ""
   }
  ],
@@ -10705,13 +10717,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "i5Ua95LjcXQ",
-  "tag": "#LJRE056",
-  "titulo": "The Law Established - A Sermon on Romans 3:31",
+  "msg_id": "qy3Fd7SBrKc",
+  "tag": "#LJRE057",
+  "titulo": "Abraham Justified By Faith - A Sermon on Romans 4:1-3",
   "modulo": "Lloyd-Jones · Romans (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 90.0,
-  "inicio": "2026-11-10 10:58:59",
+  "size_mb": 93.2,
+  "inicio": "2026-11-10 10:59:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
