@@ -1257,7 +1257,8 @@
   "UWeq42YIk4s",
   "TTOC2VnMxZk",
   "_mDRDOUdWow",
-  "msUfyXFlbxk"
+  "msUfyXFlbxk",
+  "7G1ffpgeQM0"
  ],
  "historico": [
   {
@@ -15063,6 +15064,17 @@
    "palavras": 6262,
    "origem": "Legenda manual do YouTube (en)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/086-rooted-in-love-a-sermon-on-ephesians-3-17.md",
+   "commit": "a2b10067"
+  },
+  {
+   "id": "7G1ffpgeQM0",
+   "tag": "#LJEE087",
+   "titulo": "Grounded in Love - A Sermon on Ephesians 3:17",
+   "fim": "2026-11-10 13:37:58",
+   "segundos": 8.3,
+   "palavras": 6318,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/087-grounded-in-love-a-sermon-on-ephesians-3-17.md",
    "commit": ""
   }
  ],
@@ -15391,13 +15403,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "msUfyXFlbxk",
-  "tag": "#LJEE086",
-  "titulo": "Rooted in Love - A Sermon on Ephesians 3:17",
+  "msg_id": "7G1ffpgeQM0",
+  "tag": "#LJEE087",
+  "titulo": "Grounded in Love - A Sermon on Ephesians 3:17",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 81.5,
-  "inicio": "2026-11-10 13:37:35",
+  "size_mb": 81.2,
+  "inicio": "2026-11-10 13:37:50",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
