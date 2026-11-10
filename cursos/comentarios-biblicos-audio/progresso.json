@@ -755,7 +755,8 @@
   "3icQYfHr7ME",
   "_0ix3NRbECI",
   "VvTNBD1Wxxc",
-  "nzhusVhBPtA"
+  "nzhusVhBPtA",
+  "fD3jMjTXEMo"
  ],
  "historico": [
   {
@@ -9039,6 +9040,17 @@
    "palavras": 13929,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/001-salmo-37-comentario-de-joao-calvino.md",
+   "commit": "b72143fe"
+  },
+  {
+   "id": "fD3jMjTXEMo",
+   "tag": "#CVSL002",
+   "titulo": "salmo 32 Comentário de João Calvino",
+   "fim": "2026-11-10 10:16:11",
+   "segundos": 9.9,
+   "palavras": 1741,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/calvino-salmos/002-salmo-32-comentario-de-joao-calvino.md",
    "commit": ""
   }
  ],
@@ -9361,13 +9373,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "nzhusVhBPtA",
-  "tag": "#CVSL001",
-  "titulo": "Salmo 37 Comentário de joão Calvino",
+  "msg_id": "fD3jMjTXEMo",
+  "tag": "#CVSL002",
+  "titulo": "salmo 32 Comentário de João Calvino",
   "modulo": "Calvino · Comentário de Salmos (trechos)",
   "submodulo": "Claudio Lima",
-  "size_mb": 247.4,
-  "inicio": "2026-11-10 10:15:41",
+  "size_mb": 33.4,
+  "inicio": "2026-11-10 10:16:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
