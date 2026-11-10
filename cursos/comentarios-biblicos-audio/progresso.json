@@ -1364,7 +1364,8 @@
   "XLHYtawiDtQ",
   "Lb1K5PJ38Uo",
   "4nrKCFxW8NQ",
-  "J5U_xgztfu4"
+  "J5U_xgztfu4",
+  "WsNxVR6-V5I"
  ],
  "historico": [
   {
@@ -16347,6 +16348,17 @@
    "palavras": 8480,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/194-worry-and-anxiety-a-sermon-on-ephesians-6-10-13.md",
+   "commit": "3e21cdcd"
+  },
+  {
+   "id": "WsNxVR6-V5I",
+   "tag": "#LJEE195",
+   "titulo": "Man's Greatest Problem: Self - A Sermon on Ephesians 6:10-13",
+   "fim": "2026-11-10 14:15:29",
+   "segundos": 9.9,
+   "palavras": 7504,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/195-man-s-greatest-problem-self-a-sermon-on-ephesians-6-10-13.md",
    "commit": ""
   }
  ],
@@ -16676,13 +16688,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "J5U_xgztfu4",
-  "tag": "#LJEE194",
-  "titulo": "Worry and Anxiety - A Sermon on Ephesians 6:10-13",
+  "msg_id": "WsNxVR6-V5I",
+  "tag": "#LJEE195",
+  "titulo": "Man's Greatest Problem: Self - A Sermon on Ephesians 6:10-13",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 104.7,
-  "inicio": "2026-11-10 14:14:59",
+  "size_mb": 89.5,
+  "inicio": "2026-11-10 14:15:19",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
