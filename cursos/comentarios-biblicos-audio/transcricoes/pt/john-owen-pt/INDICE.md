@@ -25,7 +25,7 @@ atualizado: 2026-11-10
 | 14 | [A Glória de Cristo (Capítulo 14) - John Owen](014-a-gloria-de-cristo-capitulo-14-john-owen.md) | 06:03 | 854 | Legenda automática do YouTube (pt-orig) |
 | 15 | [A Glória de Cristo (Capítulo 15) - John Owen](015-a-gloria-de-cristo-capitulo-15-john-owen.md) | 13:09 | 1.946 | Legenda automática do YouTube (pt-orig) |
 | 16 | [A Glória de Cristo (Capítulo 16) - John Owen](016-a-gloria-de-cristo-capitulo-16-john-owen.md) | 20:32 | 3.101 | Legenda automática do YouTube (pt-orig) |
-| 17 | Por quem Cristo Morreu? (Prefácio) - John Owen | 01:57 | na fila | |
+| 17 | [Por quem Cristo Morreu? (Prefácio) - John Owen](017-por-quem-cristo-morreu-prefacio-john-owen.md) | 01:57 | 287 | Legenda automática do YouTube (pt-orig) |
 | 18 | Por quem Cristo Morreu? (Introdução) - John Owen | 02:48 | na fila | |
 | 19 | Por quem Cristo Morreu? (Primeira Parte) - John Owen | 16:27 | na fila | |
 | 20 | Por quem Cristo Morreu? (Segunda Parte) - John Owen | 22:04 | na fila | |

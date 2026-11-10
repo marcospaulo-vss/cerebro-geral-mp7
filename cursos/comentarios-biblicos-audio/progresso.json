@@ -777,7 +777,8 @@
   "QILBvUpU3nI",
   "yLsTZMZqiXg",
   "z69dCr7FVWI",
-  "oH17VACkCB4"
+  "oH17VACkCB4",
+  "Th3-d5eefVA"
  ],
  "historico": [
   {
@@ -9303,6 +9304,17 @@
    "palavras": 3101,
    "origem": "Legenda automática do YouTube (pt-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/016-a-gloria-de-cristo-capitulo-16-john-owen.md",
+   "commit": "e9576321"
+  },
+  {
+   "id": "Th3-d5eefVA",
+   "tag": "#JOPT017",
+   "titulo": "Por quem Cristo Morreu? (Prefácio) - John Owen",
+   "fim": "2026-11-10 10:23:42",
+   "segundos": 7.7,
+   "palavras": 287,
+   "origem": "Legenda automática do YouTube (pt-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/017-por-quem-cristo-morreu-prefacio-john-owen.md",
    "commit": ""
   }
  ],
@@ -9625,13 +9637,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "oH17VACkCB4",
-  "tag": "#JOPT016",
-  "titulo": "A Glória de Cristo (Capítulo 16) - John Owen",
+  "msg_id": "Th3-d5eefVA",
+  "tag": "#JOPT017",
+  "titulo": "Por quem Cristo Morreu? (Prefácio) - John Owen",
   "modulo": "John Owen · Leituras (A Glória de Cristo)",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 37.6,
-  "inicio": "2026-11-10 10:23:15",
+  "size_mb": 3.6,
+  "inicio": "2026-11-10 10:23:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
