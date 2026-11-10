@@ -1247,7 +1247,8 @@
   "36PyWe2RgyY",
   "dRpGlXSi9xw",
   "WSPzbOYfJRc",
-  "Y3U3452lMLo"
+  "Y3U3452lMLo",
+  "MtuVpinzp7U"
  ],
  "historico": [
   {
@@ -14943,6 +14944,17 @@
    "palavras": 7539,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/076-the-minister-task-and-calling-a-sermon-on-ephesians-3-7-8.md",
+   "commit": "d4536672"
+  },
+  {
+   "id": "MtuVpinzp7U",
+   "tag": "#LJEE077",
+   "titulo": "Hope for the World - A Sermon on Ephesians 3:9-11",
+   "fim": "2026-11-10 13:34:41",
+   "segundos": 10.8,
+   "palavras": 6662,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/077-hope-for-the-world-a-sermon-on-ephesians-3-9-11.md",
    "commit": ""
   }
  ],
@@ -15271,13 +15283,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "Y3U3452lMLo",
-  "tag": "#LJEE076",
-  "titulo": "The Minister - Task and Calling - A Sermon on Ephesians 3:7-8",
+  "msg_id": "MtuVpinzp7U",
+  "tag": "#LJEE077",
+  "titulo": "Hope for the World - A Sermon on Ephesians 3:9-11",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 89.2,
-  "inicio": "2026-11-10 13:34:09",
+  "size_mb": 86.3,
+  "inicio": "2026-11-10 13:34:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
