@@ -118,7 +118,7 @@ atualizado: 2026-11-10
 | 107 | [O Assalto à Casa de Ló (Gn 19.4-11) - Matthew Henry (1662 - 1714)](107-o-assalto-a-casa-de-lo-gn-19-4-11-matthew-henry-1662-1714.md) | 12:19 | 1.265 | Whisper local (large-v3-turbo) |
 | 108 | [Ló é Tirado de Sodoma (Gn 19.12-14) - Matthew Henry (1662 - 1714)](108-lo-e-tirado-de-sodoma-gn-19-12-14-matthew-henry-1662-1714.md) | 06:57 | 587 | Whisper local (large-v3-turbo) |
 | 109 | [A Saída de Ló de Sodoma (Gn 19.15-23) - Matthew Henry (1662 - 1714)](109-a-saida-de-lo-de-sodoma-gn-19-15-23-matthew-henry-1662-1714.md) | 10:38 | 1.348 | Whisper local (large-v3-turbo) |
-| 110 | A Destruição de Sodoma e Gomorra (Gn 19.24,25) - Matthew Henry (1662 - 1714) | 08:11 | na fila | |
+| 110 | [A Destruição de Sodoma e Gomorra (Gn 19.24.25) - Matthew Henry (1662 - 1714)](110-a-destruicao-de-sodoma-e-gomorra-gn-19-24-25-matthew-henry-1662-1714.md) | 08:11 | 649 | Whisper local (large-v3-turbo) |
 | 111 | A Punição da Mulher de Ló (Gn 19.26) - Matthew Henry (1662 - 1714) | 06:25 | na fila | |
 | 112 | A Consideração de Abraão e a Consideração de Deus (Gn 19.27-29) -   Matthew Henry (1662 - 1714) | 06:32 | na fila | |
 | 113 | A Desgraça de Ló (Gn 19.30-38) - Matthew Henry (1662 - 1714) | 13:50 | na fila | |
