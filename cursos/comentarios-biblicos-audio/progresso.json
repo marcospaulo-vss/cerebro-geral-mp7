@@ -1269,7 +1269,8 @@
   "Is04mbYi1t8",
   "4YUIok4SvmQ",
   "gIm8ljyAW6U",
-  "hvfmJV3yH8c"
+  "hvfmJV3yH8c",
+  "eHmDaqLP4s8"
  ],
  "historico": [
   {
@@ -15207,6 +15208,17 @@
    "palavras": 6428,
    "origem": "Legenda automática do YouTube (en-orig)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/098-worthy-of-our-calling-a-sermon-on-ephesians-4-1-3.md",
+   "commit": "afad88c7"
+  },
+  {
+   "id": "eHmDaqLP4s8",
+   "tag": "#LJEE099",
+   "titulo": "Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3",
+   "fim": "2026-11-10 13:42:21",
+   "segundos": 9.0,
+   "palavras": 6747,
+   "origem": "Legenda automática do YouTube (en-orig)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-ephesians-en/099-keeping-the-unity-of-the-spirit-a-sermon-on-ephesians-4-2-3.md",
    "commit": ""
   }
  ],
@@ -15535,13 +15547,13 @@
  "erros_whisper": {},
  "pid": 60607,
  "em_andamento": {
-  "msg_id": "hvfmJV3yH8c",
-  "tag": "#LJEE098",
-  "titulo": "Worthy of Our Calling - A Sermon on Ephesians 4:1-3",
+  "msg_id": "eHmDaqLP4s8",
+  "tag": "#LJEE099",
+  "titulo": "Keeping the Unity of the Spirit - A Sermon on Ephesians 4:2-3",
   "modulo": "Lloyd-Jones · Ephesians (sermões originais)",
   "submodulo": "MLJ Trust",
-  "size_mb": 84.6,
-  "inicio": "2026-11-10 13:41:50",
+  "size_mb": 87.4,
+  "inicio": "2026-11-10 13:42:12",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
