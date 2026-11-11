@@ -1526,7 +1526,8 @@
   "qHA3CSJYC20",
   "dOaCMiFjvDA",
   "95hkrHHfvwQ",
-  "hID98tBnVv4"
+  "hID98tBnVv4",
+  "YexsyaM9Zbs"
  ],
  "historico": [
   {
@@ -18291,11 +18292,21 @@
    "palavras": 2068,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/035-o-leproso-curado-mt-8-1-4-matthew-henry-1662-1714.md",
+   "commit": "46b36f00"
+  },
+  {
+   "id": "YexsyaM9Zbs",
+   "tag": "#MHMT036",
+   "titulo": "Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 14:10:34",
+   "segundos": 602.3,
+   "palavras": 4832,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/036-cristo-cura-o-servo-do-centuriao-mt-8-5-13-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "YexsyaM9Zbs": true,
   "UmGs944yJII": true,
   "k1hy4qagwUU": true,
   "cabsccJrV5M": true,
@@ -18552,13 +18563,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "hID98tBnVv4",
-  "tag": "#MHMT035",
-  "titulo": "O Leproso Curado (Mt 8.1-4) - Matthew Henry (1662 - 1714)",
+  "msg_id": "YexsyaM9Zbs",
+  "tag": "#MHMT036",
+  "titulo": "Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 30.5,
-  "inicio": "2026-11-11 13:56:03",
+  "size_mb": 69.4,
+  "inicio": "2026-11-11 14:00:32",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18566,6 +18577,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 67453,
- "whisper_proc_s": 16278
+ "whisper_audio_s": 69728,
+ "whisper_proc_s": 16866
 }

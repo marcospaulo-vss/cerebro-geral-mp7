@@ -44,7 +44,7 @@ atualizado: 2026-11-11
 | 33 | [Continuação do Sermão da Montanha (Mt 7.15-20) - Matthew Henry (1662 - 1714)](033-continuacao-do-sermao-da-montanha-mt-7-15-20-matthew-henry-1662-1714.md) | 15:56 | 1.953 | Whisper local (large-v3-turbo) |
 | 34 | [Continuação do Sermão da Montanha (Mt 7.21-29) - Matthew Henry (1662 -  1714)](034-continuacao-do-sermao-da-montanha-mt-7-21-29-matthew-henry-1662-1714.md) | 33:07 | 4.285 | Whisper local (large-v3-turbo) |
 | 35 | [O Leproso Curado (Mt 8.1-4) - Matthew Henry (1662 - 1714)](035-o-leproso-curado-mt-8-1-4-matthew-henry-1662-1714.md) | 16:41 | 2.068 | Whisper local (large-v3-turbo) |
-| 36 | Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714) | 37:55 | na fila | |
+| 36 | [Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714)](036-cristo-cura-o-servo-do-centuriao-mt-8-5-13-matthew-henry-1662-1714.md) | 37:55 | 4.832 | Whisper local (large-v3-turbo) |
 | 37 | A Cura da Sogra de Pedro (Mt 8.14-17) - Matthew Henry (1662 - 1714) | 11:00 | na fila | |
 | 38 | A Resposta de Cristo a um Escriba e a outro Homem (Mt 8.18-22) - Matthew Henry (1662 - 1714) | 18:28 | na fila | |
 | 39 | Jesus Apazigua uma Tempestade (Mt 8.23-27) - Matthew Henry (1662 -  1714) | 15:05 | na fila | |
