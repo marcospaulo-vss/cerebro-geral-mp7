@@ -1,0 +1,390 @@
+<title>Identidade Marquinho da Unção</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800;900&display=swap">
+<!-- Modelo do repositório: o número do WhatsApp fica como {{WHATSAPP}} e só entra na cópia publicada -->
+<style>
+/* Layout: manual de marca em faixas; cada faixa mostra a regra e a peça aplicada lado a lado */
+:root{
+  /* marca (fixas, iguais nos dois temas) */
+  --amarelo:#FFC812; --vermelho:#E0261B; --vinho:#7D0F12; --creme:#FFF4D6; --tinta:#2A0B0B; --zap:#1FAF5A;
+  /* página */
+  --bg:#FFFDF7; --fg:#2A0B0B; --muted:#7A5A4E; --line:#EBDDC4; --card:#FFFFFF; --chip:#FFF1C7;
+  --display:"Anton","Impact","Arial Narrow",sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#170807;--fg:#FBEFD9;--muted:#C9AE9A;--line:#3A1A16;--card:#22100E;--chip:#3A1A0E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#170807;--fg:#FBEFD9;--muted:#C9AE9A;--line:#3A1A16;--card:#22100E;--chip:#3A1A0E;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.05;text-transform:uppercase}
+h3{font-size:22px;text-transform:uppercase}
+p{margin:0;max-width:65ch}
+.eyebrow{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--vermelho)}
+section{padding-block:56px;border-top:1px solid var(--line)}
+.sec-head{display:grid;gap:10px;margin-bottom:28px}
+.muted{color:var(--muted)}
+
+.hero{background:var(--amarelo);color:var(--tinta)}
+.hero .wrap{padding-block:48px 40px;display:grid;gap:28px}
+.hero-logo{width:min(640px,100%)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;font-weight:700;font-size:14px}
+.hero-meta b{font-weight:900;color:var(--vinho)}
+
+.logo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tile{border-radius:14px;padding:28px 22px 40px;display:grid;place-items:center;min-height:220px;position:relative}
+.tile svg{width:100%;max-width:300px;height:auto}
+.tile .cap{position:absolute;left:14px;bottom:10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.t-am{background:var(--amarelo);color:var(--tinta)}
+.t-vi{background:var(--vinho);color:var(--creme);--lr:var(--amarelo);--lt:var(--creme);--ld:var(--amarelo);--ls:var(--creme)}
+.t-br{background:#FFFFFF;color:var(--tinta);outline:1px solid var(--line)}
+.avatar{width:170px;height:170px;border-radius:50%;background:var(--amarelo);display:grid;place-items:center;box-shadow:0 0 0 6px var(--vermelho)}
+.avatar svg{width:118px}
+
+.changes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:22px}
+.change{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:4px;align-content:start}
+.change b{font-weight:800}
+
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw .c{height:110px;display:flex;align-items:flex-end;padding:12px;font-family:var(--display);font-size:22px;text-transform:uppercase}
+.sw .d{padding:12px 14px;display:grid;gap:2px;font-size:14px}
+.sw code{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--muted)}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px}
+.line-card{border-radius:12px;padding:18px;display:grid;gap:6px;align-content:start}
+.line-card h3{font-size:24px}
+
+.type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.spec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px;min-width:0;align-content:start}
+.spec .big{font-family:var(--display);font-size:64px;line-height:1;text-transform:uppercase;color:var(--vermelho)}
+.spec .mid{font-family:var(--body);font-weight:800;font-size:26px;line-height:1.15}
+.price-demo{font-family:var(--display);color:var(--vermelho);display:flex;align-items:flex-start;gap:4px;line-height:.9}
+.price-demo .rs{font-size:28px;margin-top:8px}
+.price-demo .n{font-size:84px}
+.price-demo .c{font-size:28px;margin-top:8px}
+
+.voice{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.slogans{display:grid;gap:10px;align-content:start}
+.slogan{background:var(--chip);border-radius:12px;padding:14px 18px;display:grid;gap:2px}
+.slogan q{font-family:var(--display);font-size:26px;text-transform:uppercase;quotes:none;line-height:1.1}
+.slogan small{color:var(--muted);font-size:13px}
+ul.rules{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+ul.rules li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start}
+ul.rules li::before{content:"";width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--zap)}
+ul.rules.no li::before{background:var(--vermelho);border-radius:2px;transform:rotate(45deg)}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;align-items:start}
+.post-wrap{display:grid;gap:10px;min-width:0}
+.post-wrap .label{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.post{container-type:inline-size;width:100%;max-width:100%;position:relative;overflow:hidden;border-radius:10px;box-shadow:0 10px 30px rgba(60,10,0,.18);font-family:var(--body);color:var(--tinta)}
+.sq{aspect-ratio:1/1}.pt{aspect-ratio:4/5}.st{aspect-ratio:9/16}
+
+.p-cesta{background:var(--amarelo);display:grid;grid-template-rows:auto 1fr auto auto}
+.p-cesta::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 38%,rgba(255,255,255,.18) 0 6deg,transparent 6deg 18deg);pointer-events:none}
+.pc-top{display:flex;justify-content:space-between;align-items:center;padding:4cqw 5cqw 0;position:relative}
+.pc-top svg{width:34cqw}
+.tag{background:var(--vinho);color:var(--amarelo);font-weight:900;font-size:2.6cqw;letter-spacing:.08em;text-transform:uppercase;padding:1.4cqw 2.4cqw;border-radius:99px}
+.pc-mid{display:grid;grid-template-columns:1fr 1fr;gap:2.4cqw 3cqw;padding:2cqw 5cqw;position:relative;align-content:start}
+.pc-title{grid-column:1/-1;font-family:var(--display);font-size:10cqw;line-height:.9;text-transform:uppercase;color:var(--vermelho)}
+.pc-title span{color:var(--vinho);display:block;font-size:4.6cqw;margin-top:1cqw}
+.photo{border:.5cqw dashed rgba(125,15,18,.45);border-radius:2cqw;display:grid;place-items:center;text-align:center;font-weight:700;font-size:2.6cqw;color:var(--vinho);padding:2cqw;background:rgba(255,244,214,.5)}
+.list{background:var(--creme);border-radius:2.4cqw;padding:2.4cqw 3cqw;font-size:2.45cqw;line-height:1.36;font-weight:600}
+.list b{color:var(--vermelho);font-weight:900}
+.list .more{margin-top:.8cqw;font-weight:900;color:var(--vinho)}
+.price{display:flex;align-items:center;gap:3cqw;padding:0 5cqw 3cqw;position:relative}
+.price .box{background:var(--vermelho);color:#fff;border-radius:2.4cqw;padding:1.4cqw 3.4cqw;display:grid;line-height:.95}
+.price .box small{font-weight:900;font-size:2.4cqw;letter-spacing:.1em;text-transform:uppercase;color:var(--amarelo)}
+.price .box .v{font-family:var(--display);font-size:9.5cqw;display:flex;align-items:flex-start;gap:.6cqw}
+.price .box .v i{font-style:normal;font-size:4cqw;margin-top:1cqw}
+.price .alt{font-weight:800;font-size:3cqw;line-height:1.2;color:var(--vinho)}
+.foot{background:var(--vinho);color:var(--creme);display:flex;justify-content:space-between;align-items:center;gap:2cqw;padding:2.6cqw 5cqw;position:relative}
+.foot .zap{display:flex;align-items:center;gap:1.6cqw;font-weight:900;font-size:3.6cqw}
+.zap i{flex:none;border-radius:50%;background:var(--zap);display:grid;place-items:center}
+.foot .zap i{width:5.4cqw;height:5.4cqw}.foot .zap i svg{width:3.2cqw}
+.foot .free{background:var(--amarelo);color:var(--vinho);font-family:var(--display);font-size:3.2cqw;text-transform:uppercase;padding:1cqw 2.4cqw;border-radius:1.4cqw;line-height:1.05;text-align:center}
+
+.p-carne{background:radial-gradient(120% 70% at 50% 0%,#9A1518 0%,var(--vinho) 60%,#5A0A0C 100%);color:var(--creme);display:grid;grid-template-rows:auto auto 1fr auto auto;padding:6cqw 6cqw 0;--lr:var(--amarelo);--lt:var(--creme);--ld:var(--amarelo);--ls:var(--creme)}
+.p-carne .lg{display:flex;justify-content:center}.p-carne .lg svg{width:62cqw}
+.pk-title{text-align:center;font-family:var(--display);color:var(--amarelo);font-size:21cqw;line-height:.9;text-transform:uppercase;margin-top:4cqw}
+.pk-title small{display:block;font-family:var(--body);font-weight:900;font-size:4.4cqw;letter-spacing:.2em;color:var(--creme);margin-top:2cqw}
+.pk-list{margin-top:4cqw;display:grid;gap:1.6cqw;align-content:start;border:.5cqw solid rgba(255,200,18,.6);border-radius:3cqw;padding:4cqw}
+.pk-list div{display:grid;grid-template-columns:7cqw 1fr;gap:2.4cqw;align-items:center;font-weight:800;font-size:4.1cqw;text-transform:uppercase;line-height:1.1}
+.pk-list div i{font-style:normal;width:7cqw;height:7cqw;border-radius:50%;background:var(--amarelo);color:var(--vinho);display:grid;place-items:center;font-weight:900;font-size:4cqw}
+.pk-price{margin-top:4cqw;background:var(--amarelo);color:var(--vinho);border-radius:3cqw;padding:3cqw 4cqw;display:grid;justify-items:center;line-height:.9}
+.pk-price .v{font-family:var(--display);font-size:23cqw;display:flex;align-items:flex-start;gap:1cqw}
+.pk-price .v i{font-style:normal;font-size:9cqw;margin-top:3cqw}
+.pk-price small{font-weight:900;font-size:3.8cqw;letter-spacing:.04em;text-transform:uppercase;margin-top:1cqw;text-align:center}
+.pk-foot{margin:4cqw -6cqw 0;padding:4cqw 6cqw;background:#4A0709;display:flex;justify-content:space-between;align-items:center;gap:2cqw;font-weight:900;font-size:4.4cqw}
+.pk-foot .zap{display:flex;gap:2cqw;align-items:center}
+.pk-foot .zap i{width:8cqw;height:8cqw}.pk-foot .zap i svg{width:4.6cqw}
+.pk-foot .free{color:var(--amarelo);font-family:var(--display);font-weight:400;text-transform:uppercase;text-align:right}
+
+.p-churras{background:linear-gradient(var(--amarelo) 0 47%,var(--vinho) 47% 100%);display:grid;grid-template-rows:auto auto 1fr auto}
+.pr-top{display:flex;justify-content:space-between;align-items:center;padding:5cqw 5cqw 0}
+.pr-top svg{width:34cqw}
+.pr-title{padding:2cqw 5cqw 0;font-family:var(--display);font-size:13.5cqw;line-height:.88;text-transform:uppercase;color:var(--vermelho)}
+.pr-title span{display:block;color:var(--vinho);font-size:6cqw}
+.pr-body{display:grid;grid-template-columns:1.05fr 1fr;gap:3cqw;padding:3cqw 5cqw}
+.pr-body .photo{min-height:52cqw;background:rgba(255,244,214,.75)}
+.pr-body .list{font-size:2.85cqw;align-self:start}
+.pr-price{display:flex;align-items:center;justify-content:space-between;gap:3cqw;padding:0 5cqw 4.5cqw;color:var(--creme)}
+.pr-price .box{background:var(--amarelo);color:var(--vinho);border-radius:2.4cqw;padding:1.6cqw 3.4cqw;line-height:.95}
+.pr-price .box small{display:block;font-weight:900;font-size:2.5cqw;letter-spacing:.1em;text-transform:uppercase}
+.pr-price .box .v{font-family:var(--display);font-size:11cqw;display:flex;gap:.6cqw;align-items:flex-start}
+.pr-price .box .v i{font-style:normal;font-size:4.4cqw;margin-top:1.2cqw}
+.pr-price .alt{font-weight:800;font-size:3.1cqw;line-height:1.3;text-align:right}
+.pr-price .alt b{color:var(--amarelo)}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.box-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:12px;align-content:start}
+ol.steps{margin:0;padding-left:20px;display:grid;gap:6px}
+.alert{border-left:6px solid var(--vermelho);background:var(--chip);border-radius:0 12px 12px 0;padding:16px 18px;display:grid;gap:6px;align-content:start}
+footer{padding-block:28px 48px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.hero-logo{animation:sobe .7s ease-out 1}}
+@keyframes sobe{from{transform:translateY(8px)}to{transform:none}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="gota" viewBox="-15 -24 30 46"><path d="M0-22C7-11 14-3 14 6A14 14 0 0 1-14 6C-14-3-7-11 0-22Z"/></symbol>
+    <symbol id="carrinho" viewBox="0 0 200 170">
+      <g>
+        <rect x="64" y="10" width="44" height="52" rx="9" fill="var(--ls,#FFF4D6)" stroke="var(--lr,#E0261B)" stroke-width="5"/>
+        <rect x="64" y="28" width="44" height="12" fill="var(--lr,#E0261B)"/>
+        <path d="M118 62V30c0-6 4-9 4-14V8h12v8c0 5 4 8 4 14v32z" fill="var(--ls,#FFF4D6)" stroke="var(--lr,#E0261B)" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="120" y="2" width="16" height="9" rx="2" fill="var(--lr,#E0261B)"/>
+        <use href="#gota" x="146" y="16" width="30" height="46" style="fill:var(--ld,#7D0F12)"/>
+      </g>
+      <g fill="none" stroke="var(--lr,#E0261B)" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 30 L34 35 L72 128 Q62 136 66 146 L178 146" stroke-width="13"/>
+        <path d="M42 54 L190 58 L178 124 L70 128 Z" stroke-width="11"/>
+        <path d="M78 57 V126 M114 58 V125 M150 59 V124 M52 92 L184 92" stroke-width="7"/>
+        <circle cx="84" cy="160" r="8" stroke-width="7"/>
+        <circle cx="166" cy="160" r="8" stroke-width="7"/>
+      </g>
+    </symbol>
+    <symbol id="logo-h" viewBox="0 0 600 250">
+      <use href="#carrinho" x="0" y="34" width="210" height="178"/>
+      <g style="font-family:var(--display);fill:var(--lr,#E0261B)">
+        <text x="222" y="112" font-size="104" textLength="350" lengthAdjust="spacingAndGlyphs">CESTA</text>
+        <text x="222" y="204" font-size="104" textLength="350" lengthAdjust="spacingAndGlyphs">BÁSICA</text>
+      </g>
+      <path d="M64 222 H572" stroke="var(--ld,#7D0F12)" stroke-width="5" stroke-linecap="round"/>
+      <use href="#gota" x="212" y="227" width="14" height="22" style="fill:var(--ld,#7D0F12)"/>
+      <text x="236" y="246" font-size="23" font-weight="900" letter-spacing="3" textLength="336" lengthAdjust="spacing" style="font-family:var(--body);fill:var(--lt,#7D0F12)">MARQUINHO DA UNÇÃO</text>
+    </symbol>
+    <symbol id="logo-v" viewBox="0 0 400 400">
+      <use href="#carrinho" x="80" y="0" width="240" height="204"/>
+      <text x="200" y="300" text-anchor="middle" font-size="92" textLength="340" lengthAdjust="spacingAndGlyphs" style="font-family:var(--display);fill:var(--lr,#E0261B)">CESTA BÁSICA</text>
+      <path d="M40 322 H360" stroke="var(--ld,#7D0F12)" stroke-width="5" stroke-linecap="round"/>
+      <text x="200" y="360" text-anchor="middle" font-size="26" font-weight="900" letter-spacing="3.5" style="font-family:var(--body);fill:var(--lt,#7D0F12)">MARQUINHO DA UNÇÃO</text>
+      <use href="#gota" x="190" y="370" width="20" height="30" style="fill:var(--ld,#7D0F12)"/>
+    </symbol>
+    <symbol id="zap" viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.8c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="hero-logo" viewBox="0 0 600 250" role="img" aria-label="Logo Cesta Básica Marquinho da Unção"><use href="#logo-h"/></svg>
+    <div class="hero-meta">
+      <span>Manual de identidade <b>v1</b></span>
+      <span>Cestas e kits com entrega grátis em <b>Nilópolis e região</b></span>
+      <span>Atualizado em <b>11/11/2026</b></span>
+    </div>
+  </div>
+</header>
+
+<main>
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Logo</span>
+    <h2>A mesma logo, mais limpa</h2>
+    <p class="muted">Já tem material rodando com a logo atual, então a estrutura não mudou: carrinho à esquerda, CESTA BÁSICA em vermelho no amarelo e a assinatura embaixo. Mudou só o acabamento.</p>
+  </div>
+  <div class="logo-grid">
+    <div class="tile t-am"><svg viewBox="0 0 600 250" role="img" aria-label="Logo horizontal"><use href="#logo-h"/></svg><span class="cap">Principal · fundo amarelo</span></div>
+    <div class="tile t-vi"><svg viewBox="0 0 600 250" role="img" aria-label="Logo sobre vinho"><use href="#logo-h"/></svg><span class="cap">Linha carnes · fundo vinho</span></div>
+    <div class="tile t-br"><svg viewBox="0 0 400 400" role="img" aria-label="Logo vertical" style="max-width:220px"><use href="#logo-v"/></svg><span class="cap">Vertical · adesivo e sacola</span></div>
+    <div class="tile t-am"><div class="avatar"><svg viewBox="0 0 200 170" role="img" aria-label="Símbolo"><use href="#carrinho"/></svg></div><span class="cap">Foto do WhatsApp e Instagram</span></div>
+  </div>
+  <div class="changes">
+    <div class="change"><b>Sem contorno amarelo nas letras</b><span class="muted">O brilho em volta do vermelho sai. A letra fica nítida até em tamanho pequeno.</span></div>
+    <div class="change"><b>Carrinho redesenhado</b><span class="muted">Traço da mesma grossura em tudo. O círculo com peixe e maçã de banco de imagem sai e entram itens da cesta: saco de arroz e garrafa de óleo.</span></div>
+    <div class="change"><b>A gota da unção</b><span class="muted">Uma gota de óleo, símbolo da unção, dentro do carrinho e ao lado do nome. É o detalhe que só essa marca tem.</span></div>
+    <div class="change"><b>Assinatura alinhada</b><span class="muted">CESTA e BÁSICA na mesma largura, com MARQUINHO DA UNÇÃO preso à linha de baixo.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Cores</span>
+    <h2>Amarelo na frente, vinho para dar peso</h2>
+    <p class="muted">O amarelo continua sendo a cor da marca. O vinho, que já aparece no Kit Carne, entra como segunda cor e substitui o azul-marinho do post de churrasco.</p>
+  </div>
+  <div class="swatches">
+    <div class="sw"><div class="c" style="background:#FFC812;color:#7D0F12">Amarelo</div><div class="d"><b>Amarelo Unção</b><code>#FFC812</code><span class="muted">Fundo principal</span></div></div>
+    <div class="sw"><div class="c" style="background:#E0261B;color:#FFF4D6">Vermelho</div><div class="d"><b>Vermelho Carrinho</b><code>#E0261B</code><span class="muted">Logo, títulos, preço</span></div></div>
+    <div class="sw"><div class="c" style="background:#7D0F12;color:#FFC812">Vinho</div><div class="d"><b>Vinho</b><code>#7D0F12</code><span class="muted">Rodapé, linha carnes</span></div></div>
+    <div class="sw"><div class="c" style="background:#FFF4D6;color:#7D0F12">Creme</div><div class="d"><b>Creme</b><code>#FFF4D6</code><span class="muted">Caixa da lista de itens</span></div></div>
+    <div class="sw"><div class="c" style="background:#1FAF5A;color:#fff">Verde</div><div class="d"><b>Verde WhatsApp</b><code>#1FAF5A</code><span class="muted">Só no botão do WhatsApp</span></div></div>
+  </div>
+  <div class="lines">
+    <div class="line-card" style="background:#FFC812;color:#2A0B0B"><span class="eyebrow" style="color:#7D0F12">Linha mercearia</span><h3>Cesta Básica</h3><span>Fundo amarelo, título vermelho. 51% do faturamento.</span></div>
+    <div class="line-card" style="background:#7D0F12;color:#FFF4D6"><span class="eyebrow" style="color:#FFC812">Linha carnes</span><h3 style="color:#FFC812">Kit Carne e Churrasco</h3><span>Fundo vinho, título amarelo. 35% do faturamento.</span></div>
+    <div class="line-card" style="background:#E0261B;color:#FFF4D6"><span class="eyebrow" style="color:#FFC812">Linha lanche</span><h3 style="color:#FFF4D6">Kit Biscoito e Danone</h3><span>Fundo vermelho, título creme. Para quando voltarem a vender.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Letras</span>
+    <h2>Uma fonte para chamar, outra para listar</h2>
+  </div>
+  <div class="type-grid">
+    <div class="spec"><span class="eyebrow">Títulos e preço · Anton</span><div class="big">Kit Carne GG</div><div class="price-demo"><span class="rs">R$</span><span class="n">260</span><span class="c">,00</span></div><p class="muted">Sempre em caixa alta. Condensada como a da logo atual: cabe muito texto grande no post.</p></div>
+    <div class="spec"><span class="eyebrow">Lista e textos · Archivo</span><div class="mid">15 kg de Arroz Branco<br>4 kg de Feijão Preto<br>4 L de Óleo de Soja</div><p class="muted">Negrito na lista de itens e normal nos textos corridos. As duas fontes são gratuitas no Google Fonts e no Canva.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Jeito de falar</span>
+    <h2>Família, fé e mesa cheia</h2>
+    <p class="muted">Ainda não existe frase da marca. Seguem três para escolher; a que ficar entra embaixo da logo nos posts.</p>
+  </div>
+  <div class="voice">
+    <div class="slogans">
+      <div class="slogan"><q>Mesa farta, casa abençoada.</q><small>Curta e fácil de lembrar. Minha recomendação.</small></div>
+      <div class="slogan"><q>O pão nosso de cada dia.</q><small>Mateus 6:11. Quem é da igreja reconhece na hora.</small></div>
+      <div class="slogan"><q>Abençoando a sua mesa.</q><small>Fala do que a marca faz pela família.</small></div>
+    </div>
+    <div class="box-card">
+      <h3>Sempre</h3>
+      <ul class="rules">
+        <li>Preço grande, com à vista e a prazo lado a lado</li>
+        <li>Lista com quantidade e peso (“15 kg de arroz”)</li>
+        <li>“Entrega grátis em Nilópolis e região” no rodapé</li>
+        <li>O número oficial do WhatsApp em todo post</li>
+      </ul>
+      <h3>Nunca</h3>
+      <ul class="rules no">
+        <li>Foto de produto de outra loja</li>
+        <li>Mais de três cores no mesmo post</li>
+        <li>Anunciar fiado aberto: a prazo é só por indicação</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Posts</span>
+    <h2>Três modelos prontos para copiar</h2>
+    <p class="muted">Preços da planilha e itens das artes atuais. O espaço tracejado é para a foto real de cada produto.</p>
+  </div>
+  <div class="posts">
+    <div class="post-wrap">
+      <span class="label">Feed 1:1 · Cesta Básica</span>
+      <div class="post sq p-cesta">
+        <div class="pc-top"><svg viewBox="0 0 600 250"><use href="#logo-h"/></svg><span class="tag">+ Kit Limpeza</span></div>
+        <div class="pc-mid">
+          <div class="pc-title">Cesta completa<span>Mais de 30 itens para o mês todo</span></div>
+          <div class="photo">FOTO DA CESTA<br>fundo amarelo<br>luz do dia</div>
+          <div class="list">
+            <div><b>15 kg</b> Arroz Ouro ou Princesa</div>
+            <div><b>10 kg</b> Açúcar refinado</div>
+            <div><b>5 kg</b> Feijão preto e carioca</div>
+            <div><b>4</b> Óleos de soja 900 ml</div>
+            <div><b>500 g</b> Café, Nescau, leite em pó</div>
+            <div><b>1</b> Carne seca ou linguiça</div>
+            <div class="more">+ massas, temperos, doces e kit limpeza</div>
+          </div>
+        </div>
+        <div class="price">
+          <div class="box"><small>À vista</small><span class="v"><i>R$</i>331</span></div>
+          <div class="alt">ou R$ 380<br>em 30 dias*</div>
+        </div>
+        <div class="foot"><span class="zap"><i><svg viewBox="0 0 24 24"><use href="#zap"/></svg></i>{{WHATSAPP}}</span><span class="free">Entrega<br>grátis</span></div>
+      </div>
+    </div>
+
+    <div class="post-wrap">
+      <span class="label">Story 9:16 · Kit Carne GG</span>
+      <div class="post st p-carne">
+        <div class="lg"><svg viewBox="0 0 600 250"><use href="#logo-h"/></svg></div>
+        <div class="pk-title">Kit Carne<small>GG · 17 itens</small></div>
+        <div class="pk-list">
+          <div><i>1</i>Alcatra 800 g</div>
+          <div><i>1</i>Frangão grande</div>
+          <div><i>2</i>Bandejas de coxa</div>
+          <div><i>1</i>Bandeja de peito</div>
+          <div><i>1</i>Frango a passarinho</div>
+          <div><i>1</i>Carne suína</div>
+          <div><i>1</i>Linguiça toscana</div>
+          <div><i>1</i>Hambúrguer e Tekitos</div>
+          <div><i>+</i>Salsicha, mortadela, mista, batata e margarina</div>
+        </div>
+        <div class="pk-price"><span class="v"><i>R$</i>226</span><small>à vista · ou R$ 260 em 30 dias*</small></div>
+        <div class="pk-foot"><span class="zap"><i><svg viewBox="0 0 24 24"><use href="#zap"/></svg></i>{{WHATSAPP}}</span><span class="free">Entrega grátis</span></div>
+      </div>
+    </div>
+
+    <div class="post-wrap">
+      <span class="label">Feed 4:5 · Kit Churrasco</span>
+      <div class="post pt p-churras">
+        <div class="pr-top"><svg viewBox="0 0 600 250"><use href="#logo-h"/></svg><span class="tag">Fim de semana</span></div>
+        <div class="pr-title">Kit Churrasco<span>Com picanha</span></div>
+        <div class="pr-body">
+          <div class="photo">FOTO DO KIT<br>carnes abertas<br>em cima da mesa</div>
+          <div class="list">
+            <div><b>1</b> Peça de picanha</div>
+            <div><b>2</b> Coxinha da asa</div>
+            <div><b>2</b> Linguiça toscana</div>
+            <div><b>1</b> Coração</div>
+            <div><b>1</b> Queijo coalho</div>
+            <div><b>1</b> Pão de alho</div>
+            <div><b>1</b> Salsichão</div>
+            <div><b>1</b> Carne suína</div>
+            <div class="more">+ sal grosso e carvão</div>
+          </div>
+        </div>
+        <div class="pr-price">
+          <div class="box"><small>À vista</small><span class="v"><i>R$</i>252</span></div>
+          <div class="alt">ou <b>R$ 290</b> em 30 dias*<br>Entrega grátis<br>{{WHATSAPP}}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="muted" style="margin-top:16px;font-size:14px">* A prazo só para cliente indicado. Preços da aba DADOS_PRODUTOS da planilha em 11/11/2026.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Antes de usar</span>
+    <h2>Duas coisas para resolver</h2>
+  </div>
+  <div class="two">
+    <div class="alert">
+      <b>O post do Kit Churrasco está com o WhatsApp de outra loja</b>
+      <span>O número {{WHATSAPP_COLINA}} na arte de Dia dos Pais é o da Cestas Básicas Colina. Os pedidos que vieram dessa arte podem ter ido para eles. Nos modelos usei o {{WHATSAPP}}, que está na arte da cesta. Confirme qual é o oficial. A foto daquele kit também parece ser da Colina.</span>
+    </div>
+    <div class="box-card">
+      <h3>Como tirar a foto da cesta</h3>
+      <ol class="steps">
+        <li>Uma cartolina ou um tecido amarelo atrás e embaixo</li>
+        <li>Perto da janela, de dia, sem flash</li>
+        <li>Cesta inteira, com as marcas viradas para a câmera</li>
+        <li>Celular na altura da cesta, foto em pé</li>
+        <li>Uma foto por produto: cesta, kit carne e kit churrasco</li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Cesta Básica Marquinho da Unção · Nilópolis, RJ · Manual de identidade v1, 11/11/2026</div></footer>
