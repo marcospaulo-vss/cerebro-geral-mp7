@@ -29,7 +29,7 @@ Os avisos e o acesso de cada dia são enviados no grupo oficial do WhatsApp. Toq
 (rodapé) Para parar de receber mensagens, aperte Sair.
 ```
 
-## ON-API-02 · Informações e botão do grupo (depois do clique em Entrar no grupo)
+## ON-API-02 · Link do grupo e botão do formulário (depois do clique em Entrar no grupo)
 
 - fase: 02 · ONBOARDING DOS COMPRADORES
 - pasta: API
