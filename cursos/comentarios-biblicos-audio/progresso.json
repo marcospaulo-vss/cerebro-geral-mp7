@@ -1541,7 +1541,8 @@
   "niqFvznAXCE",
   "27W36ORkMNc",
   "y99kJoV3waU",
-  "N0H9R33oJOk"
+  "N0H9R33oJOk",
+  "GWjZbERTxcs"
  ],
  "historico": [
   {
@@ -18471,11 +18472,21 @@
    "palavras": 2971,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/050-os-discipulos-de-joao-vao-a-cristo-mt-11-1-6-matthew-henry-1662-1714.md",
+   "commit": "b2a01c5c"
+  },
+  {
+   "id": "GWjZbERTxcs",
+   "tag": "#MHMT051",
+   "titulo": "O Testemunho que Cristo dá de João (Mt 11.7-15) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 16:29:37",
+   "segundos": 582.4,
+   "palavras": 4541,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/051-o-testemunho-que-cristo-da-de-joao-mt-11-7-15-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "GWjZbERTxcs": true,
   "0mx_2HUWNvc": true,
   "UPdc5F2eVy0": true,
   "bReMDvuLaZI": true,
@@ -18717,13 +18728,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "N0H9R33oJOk",
-  "tag": "#MHMT050",
-  "titulo": "Os Discípulos de João vão a Cristo (Mt 11.1-6) - Matthew Henry (1662 - 1714)",
+  "msg_id": "GWjZbERTxcs",
+  "tag": "#MHMT051",
+  "titulo": "O Testemunho que Cristo dá de João (Mt 11.7-15) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 41.9,
-  "inicio": "2026-11-11 16:15:04",
+  "size_mb": 60.4,
+  "inicio": "2026-11-11 16:19:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18731,6 +18742,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 90089,
- "whisper_proc_s": 24276
+ "whisper_audio_s": 92068,
+ "whisper_proc_s": 24771
 }
