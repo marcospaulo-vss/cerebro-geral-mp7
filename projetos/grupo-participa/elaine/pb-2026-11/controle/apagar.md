@@ -74,3 +74,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 11/11 11h42: doc v3 do CPL3-GRUPO-01B para APAGAR, substituído pelo v4 com o ajuste da Ana.
 - 11/11 12h05: artes v2 de falta 1 hora, ao vivo e ainda dá tempo e 7 docs (grupo 04, 05, 05B; API 02 a 05) para APAGAR, substituídos pela v3.
 - 11/11 13h50: 3 docs antigos do app do CPL 3 (versão só texto de 10/11) para APAGAR, substituídos pelos com foto.
+- 11/11 14h12: fotos e docs v1 do app do CPL 3 para APAGAR, substituídos pela v2.
