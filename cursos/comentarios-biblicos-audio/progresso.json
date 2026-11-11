@@ -1500,7 +1500,8 @@
   "WB898UWPyIA",
   "Pc7lsSAYSCQ",
   "OdjwfDGwfTM",
-  "viMD5s09FsM"
+  "viMD5s09FsM",
+  "S8eXyrdHlMQ"
  ],
  "historico": [
   {
@@ -17980,10 +17981,20 @@
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/009-a-pregacao-de-joao-batista-mt-3-7-12-matthew-henry-1662-1714.md",
    "commit": "e2dd3c59"
+  },
+  {
+   "id": "S8eXyrdHlMQ",
+   "tag": "#MHMT010",
+   "titulo": "O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 11:25:57",
+   "segundos": 372.9,
+   "palavras": 3532,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/010-o-batismo-de-jesus-mt-3-13-17-matthew-henry-1662-1714.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
-  "S8eXyrdHlMQ": true,
   "zzdQ0P9sk7c": true,
   "OqhN-7R52SA": true,
   "ZsZRzuTclEI": true,
@@ -18264,7 +18275,7 @@
  },
  "indisponiveis": {},
  "erros_whisper": {},
- "pid": 60607,
+ "pid": 41684,
  "em_andamento": {
   "msg_id": "S8eXyrdHlMQ",
   "tag": "#MHMT010",
@@ -18272,17 +18283,14 @@
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
   "size_mb": 46.8,
-  "inicio": "2026-11-10 17:18:21",
-  "etapa": "⏸️ Pausado pelo Usuário"
+  "inicio": "2026-11-11 11:19:44",
+  "etapa": "🚀 Sincronizando Git"
  },
- "pausa": {
-  "motivo": "Pausado pelo usuário",
-  "ate": ""
- },
+ "pausa": null,
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 31901,
- "whisper_proc_s": 7607
+ "whisper_audio_s": 33435,
+ "whisper_proc_s": 7968
 }

@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-10
+atualizado: 2026-11-11
 ---
 
 # Spurgeon · O Tesouro de Davi (Salmos)

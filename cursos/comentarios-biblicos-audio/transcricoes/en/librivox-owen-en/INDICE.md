@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-10
+atualizado: 2026-11-11
 ---
 
 # John Owen · Hebreus 8 (LibriVox)

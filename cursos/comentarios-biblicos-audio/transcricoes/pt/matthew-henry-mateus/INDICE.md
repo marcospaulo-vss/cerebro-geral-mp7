@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-10
+atualizado: 2026-11-11
 ---
 
 # Matthew Henry · Comentário de Mateus
@@ -18,7 +18,7 @@ atualizado: 2026-11-10
 | 7 | [A Volta do Egito (Mt 2.19-23) - Matthew Henry (1662 - 1714)](007-a-volta-do-egito-mt-2-19-23-matthew-henry-1662-1714.md) | 13:07 | 1.746 | Whisper local (large-v3-turbo) |
 | 8 | [João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714)](008-joao-batista-mt-3-1-6-matthew-henry-1662-1714.md) | 31:24 | 4.359 | Whisper local (large-v3-turbo) |
 | 9 | [A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714)](009-a-pregacao-de-joao-batista-mt-3-7-12-matthew-henry-1662-1714.md) | 24:46 | 3.299 | Whisper local (large-v3-turbo) |
-| 10 | O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714) | 25:34 | na fila | |
+| 10 | [O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714)](010-o-batismo-de-jesus-mt-3-13-17-matthew-henry-1662-1714.md) | 25:34 | 3.532 | Whisper local (large-v3-turbo) |
 | 11 | A Tentação de Jesus (Mt 4.1-11) - Matthew Henry (1662 - 1714) | 1:05:11 | na fila | |
 | 12 | O Início do Ministério de Cristo (Mt 4.12-17) - Matthew Henry (1662 - 1714) | 20:55 | na fila | |
 | 13 | Cristo Chama Pedro, André, Tiago e João (Mt 4.18-22) - Matthew Henry (1662 - 1714) | 17:02 | na fila | |
