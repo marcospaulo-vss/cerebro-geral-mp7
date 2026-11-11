@@ -47,21 +47,19 @@ Os números completos ficam **fora do repositório**, em `~/.config/sendflow/adm
 
 | Final | Quem | Situação |
 |---|---|---|
-| 0186 | Isabela | fora do SendFlow |
 | 0541 | | conta do SendFlow |
-| 1153 | | fora do SendFlow |
 | 1203 | Marcos Paulo | conta do SendFlow (desconectada em 11/11) |
 | 1410 | | conta do SendFlow |
 | 2536 | | conta do SendFlow (reconectada em 11/11; não é criador) |
 | 5975 | | conta do SendFlow |
+| 9725 | | conta do SendFlow, criador |
 | 6264 | Elaine | fora do SendFlow |
 | 9362 | | fora do SendFlow |
-| 9725 | | conta do SendFlow, criador |
-| 0511 | Elaine | **falta o número completo** |
-| 6247 | Elaine | **falta o número completo** |
-| 6209 | | **falta o número completo** |
-| João Pedro | | **falta o número completo** |
-| 3994 | | banido em 10/11, não usar |
+| 0511 | Elaine | fora do SendFlow |
+| 6247 | Elaine | fora do SendFlow |
+| 6209 | | fora do SendFlow |
+
+Não usar: 3994 (banido em 10/11), 1153 e 0186 (provavelmente banidos, 11/11). O João Pedro não entra como admin de grupo.
 
 Quando ele passar um número que falta, grave no `admins-equipe.json` e atualize esta tabela (só o final).
 
@@ -83,6 +81,14 @@ Quando ele passar um número que falta, grave no `admins-equipe.json` e atualize
 - Número com "Connection Closed" fica parado por 24 h.
 - Nunca `resume` em ação agendada (dispara na hora).
 - Ver as memórias `sendflow-banimentos` e `sendflow-envio-seguro`.
+
+## 7. Lições ao ajustar campanha que já existe (11/11/2026)
+
+- `update-release` com `group` numa campanha ativa **propaga sozinho** para os grupos existentes, usando uma conta qualquer da campanha. Em 11/11 ele escolheu o 2536, que não estava no grupo, e falhou ("forbidden"). Antes de mudar admins numa campanha existente, garanta que todas as contas associadas estejam no grupo, ou refaça à mão: `update-group-setting-action` (`locked`) e `make-group-admin` por uma conta que já é admin.
+- Tirar um número da lista de admins faz o SendFlow **rebaixar** esse número nos grupos (`demoteGroupAdmin`).
+- A propagação pode **agendar troca do link de convite** (`updateGroupInviteCode`). O link da campanha (sndflw) continua funcionando, mas convites diretos já enviados param. Confira `list-actions` logo depois e cancele (`cancel-actions`) se não foi pedido.
+- Ligar a criação automática (`disabledGroupSpawn: false`) com folga de 2 faz o SendFlow criar grupo na hora, pela conta criadora; em modo seguro ele cria só com o criador e agenda a entrada dos admins com 4 a 7 min entre cada um. Respeitar 30 min desde a última criação do mesmo número antes de ligar.
+- Números fora do SendFlow só viram admin depois de entrar no grupo pelo convite. Mandar o convite para eles e promover depois.
 
 ## 6. Entregar
 
