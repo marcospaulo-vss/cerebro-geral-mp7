@@ -1543,7 +1543,8 @@
   "y99kJoV3waU",
   "N0H9R33oJOk",
   "GWjZbERTxcs",
-  "0mx_2HUWNvc"
+  "0mx_2HUWNvc",
+  "UPdc5F2eVy0"
  ],
  "historico": [
   {
@@ -18495,11 +18496,21 @@
    "palavras": 4700,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/052-cristo-repreende-corazim-e-outras-cidades-mt-11-16-24-matthew-henry-16.md",
+   "commit": "91111f47"
+  },
+  {
+   "id": "UPdc5F2eVy0",
+   "tag": "#MHMT053",
+   "titulo": "O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 16:49:15",
+   "segundos": 447.9,
+   "palavras": 4541,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/053-o-convite-de-cristo-as-almas-oprimidas-mt-11-25-30-matthew-henry-1662-.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "UPdc5F2eVy0": true,
   "bReMDvuLaZI": true,
   "aodaefjpNpo": true,
   "fPHFjseiCjo": true,
@@ -18739,13 +18750,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "0mx_2HUWNvc",
-  "tag": "#MHMT052",
-  "titulo": "Cristo Repreende Corazim e Outras Cidades (Mt 11.16-24) - Matthew Henry (1662 - 1714)",
+  "msg_id": "UPdc5F2eVy0",
+  "tag": "#MHMT053",
+  "titulo": "O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 65.3,
-  "inicio": "2026-11-11 16:29:48",
+  "size_mb": 62.1,
+  "inicio": "2026-11-11 16:41:48",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18753,6 +18764,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 94207,
- "whisper_proc_s": 25412
+ "whisper_audio_s": 96244,
+ "whisper_proc_s": 25833
 }

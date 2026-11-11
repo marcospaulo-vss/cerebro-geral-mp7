@@ -61,7 +61,7 @@ atualizado: 2026-11-11
 | 50 | [Os Discípulos de João vão a Cristo (Mt 11.1-6) - Matthew Henry (1662 - 1714)](050-os-discipulos-de-joao-vao-a-cristo-mt-11-1-6-matthew-henry-1662-1714.md) | 22:55 | 2.971 | Whisper local (large-v3-turbo) |
 | 51 | [O Testemunho que Cristo dá de João (Mt 11.7-15) - Matthew Henry (1662 - 1714)](051-o-testemunho-que-cristo-da-de-joao-mt-11-7-15-matthew-henry-1662-1714.md) | 32:59 | 4.541 | Whisper local (large-v3-turbo) |
 | 52 | [Cristo Repreende Corazim e Outras Cidades (Mt 11.16-24) - Matthew Henry (1662 - 1714)](052-cristo-repreende-corazim-e-outras-cidades-mt-11-16-24-matthew-henry-16.md) | 35:39 | 4.700 | Whisper local (large-v3-turbo) |
-| 53 | O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714) | 33:57 | na fila | |
+| 53 | [O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714)](053-o-convite-de-cristo-as-almas-oprimidas-mt-11-25-30-matthew-henry-1662-.md) | 33:57 | 4.541 | Whisper local (large-v3-turbo) |
 | 54 | Cristo Defende os Seus Discípulos (Mt 12.1-13) - Matthew Henry (1662 - 1714) | 26:18 | na fila | |
 | 55 | A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714) | 24:11 | na fila | |
 | 56 | O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714) | 43:46 | na fila | |
