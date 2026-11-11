@@ -1530,7 +1530,8 @@
   "YexsyaM9Zbs",
   "UmGs944yJII",
   "k1hy4qagwUU",
-  "cabsccJrV5M"
+  "cabsccJrV5M",
+  "-3eTD8-Gvvg"
  ],
  "historico": [
   {
@@ -18339,11 +18340,21 @@
    "palavras": 1818,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/039-jesus-apazigua-uma-tempestade-mt-8-23-27-matthew-henry-1662-1714.md",
+   "commit": "fa7d48a2"
+  },
+  {
+   "id": "-3eTD8-Gvvg",
+   "tag": "#MHMT040",
+   "titulo": "Os Demônios Expulsos de Dois Homens (Mt 8.28-34) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 14:29:31",
+   "segundos": 327.9,
+   "palavras": 3210,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/040-os-demonios-expulsos-de-dois-homens-mt-8-28-34-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "-3eTD8-Gvvg": true,
   "tJhr2aVqYWM": true,
   "eWLK6n-Y81A": true,
   "jRDVUCzmX7w": true,
@@ -18596,13 +18607,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "cabsccJrV5M",
-  "tag": "#MHMT039",
-  "titulo": "Jesus Apazigua uma Tempestade (Mt 8.23-27) - Matthew Henry (1662 -  1714)",
+  "msg_id": "-3eTD8-Gvvg",
+  "tag": "#MHMT040",
+  "titulo": "Os Demônios Expulsos de Dois Homens (Mt 8.28-34) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 27.6,
-  "inicio": "2026-11-11 14:20:41",
+  "size_mb": 44.9,
+  "inicio": "2026-11-11 14:24:03",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18610,6 +18621,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 72401,
- "whisper_proc_s": 17611
+ "whisper_audio_s": 73872,
+ "whisper_proc_s": 17927
 }
