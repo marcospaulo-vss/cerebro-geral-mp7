@@ -48,6 +48,7 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 - 11/11, 10h45: pacote do HT33 (estratégia, planilhas, Drive, links rastreados, automações n8n/AC, grupos, pendências) enviado ao João Pedro Alves por DM no Slack (pedido do Marcos Paulo).
 - 11/11, 11h05: 3 artes no visual do HT (pedido do Marcos Paulo), fotos do BANCO DE FOTOS (ensaio DSC01xxx): `ht33_m1_convite` (Oportunidade 2027, sexta 13/11, 9h às 19h, mãos juntas), `ht33_m1_2027` (2027 pode ser o melhor ano do seu escritório, recorte pensativo e neon) e `ht33_imersao_socio` (Imersão Online Holding Total, 20 a 22/11, matrícula e vaga do sócio). Gerador `pecas/fonte/gera-arte-ht.js`; identidade em `marca/holding-total/README.md`; artes em `pecas/artes/`, no gist aa50813bc4a2fa1e52bae49a6da26a44 e no Drive (01 · METEÓRICO M1 › ARTES e 02 · ONBOARDING › ARTES).
 - 11/11, 11h15: projeção de API (pedido do Marcos Paulo, em formato de e-mail). HT33 com verba de R$ 18 mil: semana 11 a 16/11 até R$ 9.390 (realista ~R$ 7.950: M1 dias 1 a 3, onboarding e convite do M2 na segunda); projeto todo até ~R$ 17.850 (M2 e M3 estimados pelo padrão do M1, dias do evento só para compradores, reserva de pitch/recuperação). PB: recarga de R$ 6 a 7 mil para os 7 toques restantes (CPL 3 + replay e treplay, ~R$ 10.465) com o saldo de R$ 5.581 de hoje.
+- 11/11, 11h06: foto do grupo do meteórico (`ht33_grupo_meteorico.jpg`, Oportunidade 2027 · 13/11, círculo de neon) aplicada no grupo 2 pelo 0541 e como foto padrão da campanha; no Drive em 01 · METEÓRICO M1 › ARTES.
 
 ## Pendências
 

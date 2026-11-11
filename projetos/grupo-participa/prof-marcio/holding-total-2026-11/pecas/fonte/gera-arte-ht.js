@@ -64,7 +64,24 @@ function dividida(o) {
   <div class="cta"><span class="btn">${o.cta}</span></div></body></html>`;
 }
 
+// Foto de grupo (1080x1080, o WhatsApp corta em círculo: tudo dentro do círculo central).
+function fotoGrupo(o) {
+  return `<html><head><meta charset="utf-8"><style>${CSS}
+  html,body{width:1080px;height:1080px}
+  .foto{position:absolute;inset:0;background:url('${url(o.foto)}') ${o.pos}/cover no-repeat}
+  .foto:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,0) 30%,rgba(10,10,11,.75) 62%,#0A0A0B 88%)}
+  .arco{position:absolute;left:50%;top:50%;width:1010px;height:1010px;margin:-505px 0 0 -505px;border-radius:50%;border:9px solid #FE7413;box-shadow:0 0 30px 8px rgba(254,116,19,.8),inset 0 0 30px 8px rgba(254,116,19,.5)}
+  .txt{position:absolute;left:0;right:0;top:${o.txtTop}px;text-align:center}
+  h1{font-weight:900;font-size:${o.h1}px;line-height:1;letter-spacing:-1px}
+  .ita{font-size:${o.ita}px;line-height:.95;display:block}
+  .data{display:inline-block;margin-top:14px;background:#FE7413;color:#111;font-weight:800;font-size:44px;padding:10px 34px;border-radius:999px}
+  </style></head><body><div class="foto"></div><div class="arco"></div>
+  <div class="txt"><h1>${o.h1t}</h1><span class="ita">${o.itat}</span><span class="data">${o.data}</span></div></body></html>`;
+}
+
 const ARTES = {
+  // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
+  ht33_grupo_meteorico: () => [fotoGrupo({ foto: path.join(FOTOS, 'DSC01741.jpg'), pos: 'center 12%', txtTop: 560, h1: 92, h1t: 'OPORTUNIDADE', ita: 150, itat: '2027', data: '13/11' }), 1080],
   // Meteórico M1: convite para o grupo da sexta (mistério total). Foto: mãos juntas, olhar firme.
   ht33_m1_convite: () => empilhada({
     foto: path.join(FOTOS, 'DSC01741.jpg'), pos: 'center 14%',
@@ -92,10 +109,12 @@ fs.mkdirSync(OUT, { recursive: true });
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(ARTES);
 for (const id of ids) {
   const html = path.join(OUT, `.${id}.html`), png = path.join(OUT, `.${id}@2x.png`), jpg = path.join(OUT, `${id}.jpg`);
-  fs.writeFileSync(html, ARTES[id]());
-  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=1080,1350',
+  let a = ARTES[id](), h = 1350;
+  if (Array.isArray(a)) [a, h] = a;
+  fs.writeFileSync(html, a);
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=1080,' + h,
     '--force-device-scale-factor=2', '--virtual-time-budget=15000', '--screenshot=' + png, 'file://' + html], { stdio: 'ignore' });
-  execFileSync('sips', ['-z', '1350', '1080', '-s', 'format', 'jpeg', '-s', 'formatOptions', '90', png, '--out', jpg], { stdio: 'ignore' });
+  execFileSync('sips', ['-z', String(h), '1080', '-s', 'format', 'jpeg', '-s', 'formatOptions', '90', png, '--out', jpg], { stdio: 'ignore' });
   fs.unlinkSync(png); fs.unlinkSync(html);
   console.log('arte', jpg);
 }
