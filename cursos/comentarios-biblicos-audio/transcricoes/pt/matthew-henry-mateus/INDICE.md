@@ -23,7 +23,7 @@ atualizado: 2026-11-11
 | 12 | [O Início do Ministério de Cristo (Mt 4.12-17) - Matthew Henry (1662 - 1714)](012-o-inicio-do-ministerio-de-cristo-mt-4-12-17-matthew-henry-1662-1714.md) | 20:55 | 2.675 | Whisper local (large-v3-turbo) |
 | 13 | [Cristo Chama Pedro. André. Tiago e João (Mt 4.18-22) - Matthew Henry (1662 - 1714)](013-cristo-chama-pedro-andre-tiago-e-joao-mt-4-18-22-matthew-henry-1662-17.md) | 17:02 | 2.182 | Whisper local (large-v3-turbo) |
 | 14 | [Cristo Prega na Galileia (Mt 4.23-25) - Matthew Henry (1662 - 1714)](014-cristo-prega-na-galileia-mt-4-23-25-matthew-henry-1662-1714.md) | 13:31 | 1.718 | Whisper local (large-v3-turbo) |
-| 15 | O Sermão da Montanha (Mt 5.1,2) - Matthew Henry (1662 - 1714) | 10:22 | na fila | |
+| 15 | [O Sermão da Montanha (Mt 5.1.2) - Matthew Henry (1662 - 1714)](015-o-sermao-da-montanha-mt-5-1-2-matthew-henry-1662-1714.md) | 10:22 | 1.361 | Whisper local (large-v3-turbo) |
 | 16 | O Sermão da Montanha (Mt 5.3-12) - Matthew Henry (1662 - 1714) | 48:18 | na fila | |
 | 17 | Continuação do Sermão da Montanha (Mt 5.13-16) - Matthew Henry (1662 - 1714) | 15:27 | na fila | |
 | 18 | Continuação do Sermão da Montanha (Mt 5.17-20) - Matthew Henry (1662 -  1714) | 14:57 | na fila | |

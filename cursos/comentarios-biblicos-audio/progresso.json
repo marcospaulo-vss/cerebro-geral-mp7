@@ -1505,7 +1505,8 @@
   "zzdQ0P9sk7c",
   "OqhN-7R52SA",
   "ZsZRzuTclEI",
-  "2Mk1dxB8Rio"
+  "2Mk1dxB8Rio",
+  "Fb9wtuVPsO0"
  ],
  "historico": [
   {
@@ -18039,11 +18040,21 @@
    "palavras": 1718,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/014-cristo-prega-na-galileia-mt-4-23-25-matthew-henry-1662-1714.md",
+   "commit": "855f8790"
+  },
+  {
+   "id": "Fb9wtuVPsO0",
+   "tag": "#MHMT015",
+   "titulo": "O Sermão da Montanha (Mt 5.1,2) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 11:56:42",
+   "segundos": 165.7,
+   "palavras": 1361,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/015-o-sermao-da-montanha-mt-5-1-2-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "Fb9wtuVPsO0": true,
   "CVGIYyJ6A_w": true,
   "7ghYbu-EAI0": true,
   "ZMtbjsENbMc": true,
@@ -18321,13 +18332,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "2Mk1dxB8Rio",
-  "tag": "#MHMT014",
-  "titulo": "Cristo Prega na Galileia (Mt 4.23-25) - Matthew Henry (1662 - 1714)",
+  "msg_id": "Fb9wtuVPsO0",
+  "tag": "#MHMT015",
+  "titulo": "O Sermão da Montanha (Mt 5.1,2) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 24.7,
-  "inicio": "2026-11-11 11:50:42",
+  "size_mb": 19.0,
+  "inicio": "2026-11-11 11:53:56",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18335,6 +18346,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 40434,
- "whisper_proc_s": 9525
+ "whisper_audio_s": 41056,
+ "whisper_proc_s": 9684
 }
