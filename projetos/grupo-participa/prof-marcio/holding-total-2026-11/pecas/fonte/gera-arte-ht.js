@@ -93,9 +93,9 @@ function fotoGrupoModelo(o) {
   .marca{position:absolute;right:${o.marcaR || 70}px;top:${o.marcaT || 200}px;text-align:center}
   .pill{display:inline-block;border:3px solid #FE7413;color:#fff;font-weight:700;font-size:24px;letter-spacing:8px;padding:6px 22px 6px 30px;border-radius:999px;margin-bottom:12px}
   .marca img{display:block;height:${o.logoH || 96}px;margin:0 auto}
-  .data{position:absolute;left:0;right:0;top:${o.dataT}px;text-align:center;font-weight:900;font-size:${o.dataTam}px;line-height:1;letter-spacing:-6px;color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.65)}
+  .data{position:absolute;left:0;right:0;top:${o.dataT}px;text-align:center;font-weight:900;font-size:${o.dataTam}px;line-height:1;letter-spacing:${o.ls ?? -6}px;color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.65)}
   .data .bar{color:#FE7413;font-style:italic;text-shadow:0 0 30px rgba(254,116,19,.8)}
-  .data small{display:block;font-size:${o.subTam || 54}px;letter-spacing:2px;font-weight:800;color:#FE7413;margin-top:6px;text-shadow:none}
+  .data small{display:block;font-size:${o.subTam || 54}px;letter-spacing:2px;font-weight:800;color:#FE7413;margin-top:${o.subMt || 6}px;text-shadow:none}
   .luz{position:absolute;left:180px;right:180px;top:${o.dataT + o.luzT}px;height:8px;border-radius:8px;background:#FE7413;box-shadow:0 0 30px 10px rgba(254,116,19,.75)}
   </style></head><body>
   ${dots(60, 60, 330, 300)}${dots(760, 520, 300, 360)}
@@ -106,7 +106,31 @@ function fotoGrupoModelo(o) {
   </body></html>`;
 }
 
+// Banner de e-mail (1200x630): Marcio recortado à direita, título à esquerda.
+function bannerEmail(o) {
+  return `<html><head><meta charset="utf-8"><style>${CSS}
+  html,body{width:1200px;height:630px;background:#0B0B0C}
+  .glow{position:absolute;right:40px;top:40px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(254,116,19,.45) 0%,rgba(254,116,19,.1) 45%,transparent 70%)}
+  .dots{position:absolute;left:40px;top:40px;width:380px;height:240px;background-image:radial-gradient(rgba(254,116,19,.5) 2.2px,transparent 2.6px);background-size:26px 26px;-webkit-mask-image:linear-gradient(135deg,#000 15%,transparent 80%)}
+  .marcio{position:absolute;right:${o.r || 30}px;bottom:-${o.cut || 120}px;height:${o.h || 760}px;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent 98%)}
+  .txt{position:absolute;left:70px;top:${o.top || 150}px;width:620px}
+  .pill{display:inline-block;border:3px solid #FE7413;color:#fff;font-weight:700;font-size:22px;letter-spacing:7px;padding:6px 20px 6px 27px;border-radius:999px}
+  h1{font-weight:900;font-size:${o.h1 || 74}px;line-height:1;margin-top:22px}
+  .ita{font-size:${o.ita || 92}px;line-height:1;display:block}
+  .data{font-weight:800;font-size:34px;margin-top:20px}
+  </style></head><body><div class="glow"></div><div class="dots"></div><img class="marcio" src="${url(o.foto)}">
+  <div class="txt"><div class="pill">${o.pill}</div><h1>${o.h1t}</h1><span class="ita">${o.itat}</span><div class="data">${o.data}</div></div></body></html>`;
+}
+
 const ARTES = {
+  // Onboarding da API (3 etapas). Pouco texto, mesmo modelo da foto de grupo.
+  ht33_on_aprovada: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 40, h: 1180, glowX: 100, pill: 'IMERSÃO ONLINE',
+    data: '<span class="bar">✓</span> COMPRA<br>APROVADA', sub: 'ACESSO LIBERADO · 20 A 22/11', dataTam: 132, subTam: 40, ls: -2, dataT: 540, luzT: 272, subMt: 34 }), 1080],
+  ht33_on_grupo: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 60, h: 1120, glowX: 40, pill: 'FALTA SÓ UM PASSO',
+    data: 'ENTRE NO<br><span class="bar">GRUPO</span>', sub: 'OS AVISOS E O ACESSO CHEGAM POR LÁ', dataTam: 140, subTam: 38, ls: -2, dataT: 530, luzT: 288, subMt: 36 }), 1080],
+  ht33_on_matricula: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 40, h: 1180, glowX: 100, pill: 'ÚLTIMO PASSO',
+    data: 'CONFIRME SUA<br><span class="bar">MATRÍCULA</span>', sub: 'E LEVE O SEU SÓCIO, SEM PAGAR NADA A MAIS', dataTam: 118, subTam: 36, ls: -2, dataT: 545, luzT: 246, subMt: 36 }), 1080],
+  ht33_email_banner_matricula: () => [bannerEmail({ foto: path.join(FOTOS, 'DSC02022_t.png'), pill: 'SUA MATRÍCULA', h1t: 'IMERSÃO ONLINE', itat: 'Holding Total', data: '20, 21 e 22 <span class="o">de novembro</span> · ao vivo' }), 630, 1200],
   // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
   ht33_grupo_meteorico: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
     pill: 'OPORTUNIDADE 2027', data: '13<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
@@ -140,12 +164,12 @@ fs.mkdirSync(OUT, { recursive: true });
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(ARTES);
 for (const id of ids) {
   const html = path.join(OUT, `.${id}.html`), png = path.join(OUT, `.${id}@2x.png`), jpg = path.join(OUT, `${id}.jpg`);
-  let a = ARTES[id](), h = 1350;
-  if (Array.isArray(a)) [a, h] = a;
+  let a = ARTES[id](), h = 1350, w = 1080;
+  if (Array.isArray(a)) [a, h, w = 1080] = a;
   fs.writeFileSync(html, a);
-  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=1080,' + h,
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=' + w + ',' + h,
     '--force-device-scale-factor=2', '--virtual-time-budget=15000', '--screenshot=' + png, 'file://' + html], { stdio: 'ignore' });
-  execFileSync('sips', ['-z', String(h), '1080', '-s', 'format', 'jpeg', '-s', 'formatOptions', '90', png, '--out', jpg], { stdio: 'ignore' });
+  execFileSync('sips', ['-z', String(h), String(w), '-s', 'format', 'jpeg', '-s', 'formatOptions', '90', png, '--out', jpg], { stdio: 'ignore' });
   fs.unlinkSync(png); fs.unlinkSync(html);
   console.log('arte', jpg);
 }

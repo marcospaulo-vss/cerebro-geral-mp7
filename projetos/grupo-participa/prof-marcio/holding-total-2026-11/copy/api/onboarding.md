@@ -14,7 +14,8 @@ Fonte da verdade das copies. Cada `##` é uma peça e vira um Google Doc em 01.4
 - data: automático · na compra (lista 709 → automação 650 → n8n)
 - público: Compradores do HT33
 - botão: Entrar no grupo · Sair
-- template: ht33_on_u1 (sem imagem) e ht33_on_u2 (com imagem), Utilidade, aprovados 11/11
+- template: ht33_on_u2 (com imagem), Utilidade, aprovado 11/11 (o u1 sem imagem fica de reserva)
+- arte: ht33_on_aprovada (compra aprovada, acesso liberado) · https://gist.githubusercontent.com/marcospaulo-vss/aa50813bc4a2fa1e52bae49a6da26a44/raw/ht33_on_aprovada_v1.jpg
 - status: PRONTO, envio desligado até o teste no 1203
 - linha: API!59
 
@@ -36,7 +37,8 @@ Os avisos e o acesso de cada dia são enviados no grupo oficial do WhatsApp. Toq
 - público: Quem tocou em Entrar no grupo
 - botão: Entrar no grupo
 - link: https://o.holdingtotal.com.br/ht33-on-api
-- template: mensagem livre (janela de 24h), com a imagem ht33_on_grupo
+- template: mensagem livre (janela de 24h)
+- arte: ht33_on_grupo (entre no grupo) · https://gist.githubusercontent.com/marcospaulo-vss/aa50813bc4a2fa1e52bae49a6da26a44/raw/ht33_on_grupo_v1.jpg
 - status: PRONTO
 
 ```copy
@@ -61,6 +63,7 @@ Prof. Marcio
 - data: automático · até 24h depois do clique, quando a pessoa entra no grupo
 - público: Quem tocou em Entrar no grupo e entrou
 - botão: Confirmar matrícula
+- arte: ht33_on_matricula (confirme sua matrícula) · https://gist.githubusercontent.com/marcospaulo-vss/aa50813bc4a2fa1e52bae49a6da26a44/raw/ht33_on_matricula_v1.jpg
 - link: https://o.holdingtotal.com.br/ht33-form-api
 - template: mensagem livre (janela de 24h)
 - status: PRONTO, fluxo n8n BVeN7p4UiJjP4r1z ligado
