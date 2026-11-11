@@ -1546,7 +1546,8 @@
   "0mx_2HUWNvc",
   "UPdc5F2eVy0",
   "bReMDvuLaZI",
-  "aodaefjpNpo"
+  "aodaefjpNpo",
+  "fPHFjseiCjo"
  ],
  "historico": [
   {
@@ -18531,11 +18532,21 @@
    "palavras": 3086,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/055-a-blasfemia-dos-fariseus-cristo-se-retira-mt-12-14-21-matthew-henry-16.md",
+   "commit": "97a4f608"
+  },
+  {
+   "id": "fPHFjseiCjo",
+   "tag": "#MHMT056",
+   "titulo": "O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 17:08:33",
+   "segundos": 529.8,
+   "palavras": 5707,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/056-o-pecado-contra-o-espirito-santo-mt-12-22-37-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "fPHFjseiCjo": true,
   "SCcPDi0WyNM": true,
   "NV_3a1gI1b4": true,
   "PYbRApFqZl0": true,
@@ -18772,13 +18783,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "aodaefjpNpo",
-  "tag": "#MHMT055",
-  "titulo": "A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714)",
+  "msg_id": "fPHFjseiCjo",
+  "tag": "#MHMT056",
+  "titulo": "O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 44.3,
-  "inicio": "2026-11-11 16:55:37",
+  "size_mb": 80.1,
+  "inicio": "2026-11-11 16:59:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18786,6 +18797,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 99273,
- "whisper_proc_s": 26380
+ "whisper_audio_s": 101899,
+ "whisper_proc_s": 26881
 }
