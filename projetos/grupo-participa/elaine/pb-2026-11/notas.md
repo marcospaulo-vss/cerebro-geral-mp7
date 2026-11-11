@@ -347,3 +347,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 19h25 · API 19h30: voltou para o template com a imagem (pb_2026_11_cpl3_aovivo) a pedido do Marcos Paulo. Teste 1203 com a imagem às 19h25 aceito.
 - 19h42 · Grupos VIP e GERAL: foto da live das 19h40 (745 assistindo) + copy JÁ COMEÇOU, mais de 700 ao vivo, link mais-de-700-g (novo no Switchy), contas 3994, 5975 e 1410. Linha 78 da aba GRUPO.
 - 19h50 · API ainda dá tempo (pb_2026_11_cpl3_tempo): disparo na hora por ordem do Marcos Paulo (antes estava previsto 20h). Teste 1203 19h50 aceito, saldo Infobip R$ 7.840,50, envio VIP e GERAL em andamento. A 2ª (20h15) segue só com ordem dele.
+- 19h52 · Grupos VIP e GERAL: foto da live borrada (curiosidade) + copy Isso aqui não dá para mostrar no grupo, o nome do sistema sendo revelado, link so-quem-esta-la-g (novo). Linha 79 da aba GRUPO.
