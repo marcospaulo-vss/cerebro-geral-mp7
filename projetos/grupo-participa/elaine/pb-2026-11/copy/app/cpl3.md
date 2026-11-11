@@ -109,3 +109,10 @@ Pedido do Marcos Paulo em 11/11 às 18h30: mensagens de texto no app de 10 em 10
 - **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/nao-deixe-depois-app
 - **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 154 caracteres
 
+
+## CPL3-APP-15 · 20h45 · Herança pelo mundo (foto borrada) · em tempo real
+
+- **Título:** 🚨 Isso está na tela agora
+- **Texto:** Quanto da herança da sua família pode ficar pelo caminho? Os números do imposto sobre a herança pelo mundo estão sendo mostrados agora, no último encontro, e só quem está ao vivo vê. Quem chegar depois perde essa parte. Entre agora.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/quanto-fica-app
+- **Foto:** `imagens/pb_cpl3_app_heranca_borrada.jpg` (Drive 1N5gskEkMfzFt_5MTWAIyO2h7xtepEGU4, 1600 × 900) · **Notificação no celular:** sim · 232 caracteres
