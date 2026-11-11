@@ -28,7 +28,7 @@ O resto não se pergunta: segue o padrão abaixo. O nome da **campanha** leva a 
 | Exigir aprovação de admin para participantes | `group.joinApprovalOnCreate` | `false` (só `true` se ele pedir) |
 | Mensagens temporárias | `group.disappearingMessagesInChat` | desativado (`-1`) |
 | Início da contagem | `group.countStart` | `1` |
-| Grupos sempre disponíveis | `group.margin` | `1` (um grupo em uso e um de folga; corrigido por ele em 11/11) |
+| Grupos sempre disponíveis | `group.margin` | `2` = **um grupo em uso + um de folga**. No SendFlow esse número conta o grupo em uso; com `1` não existe reserva (testado em 11/11) |
 | Limite de pessoas por grupo | `group.limit` | `450` |
 | Número da contagem no início do nome | `group.numberplacedonstart` | `false` |
 | Criar grupo, não comunidade | `group.communityEnabled` | `false` |
