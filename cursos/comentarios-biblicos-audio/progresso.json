@@ -1547,7 +1547,8 @@
   "UPdc5F2eVy0",
   "bReMDvuLaZI",
   "aodaefjpNpo",
-  "fPHFjseiCjo"
+  "fPHFjseiCjo",
+  "SCcPDi0WyNM"
  ],
  "historico": [
   {
@@ -18543,11 +18544,21 @@
    "palavras": 5707,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/056-o-pecado-contra-o-espirito-santo-mt-12-22-37-matthew-henry-1662-1714.md",
+   "commit": "b3eda8a8"
+  },
+  {
+   "id": "SCcPDi0WyNM",
+   "tag": "#MHMT057",
+   "titulo": "Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 17:12:32",
+   "segundos": 228.1,
+   "palavras": 2707,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/057-os-fariseus-pedem-um-sinal-mt-12-38-45-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "SCcPDi0WyNM": true,
   "NV_3a1gI1b4": true,
   "PYbRApFqZl0": true,
   "OzLrHAFDuZQ": true,
@@ -18783,13 +18794,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "fPHFjseiCjo",
-  "tag": "#MHMT056",
-  "titulo": "O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714)",
+  "msg_id": "SCcPDi0WyNM",
+  "tag": "#MHMT057",
+  "titulo": "Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 80.1,
-  "inicio": "2026-11-11 16:59:43",
+  "size_mb": 37.2,
+  "inicio": "2026-11-11 17:08:44",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18797,6 +18808,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 101899,
- "whisper_proc_s": 26881
+ "whisper_audio_s": 103119,
+ "whisper_proc_s": 27096
 }
