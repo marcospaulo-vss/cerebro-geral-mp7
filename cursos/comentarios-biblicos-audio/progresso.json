@@ -1513,7 +1513,8 @@
   "J5XN4Z2CRzc",
   "PdKHSU4UjVc",
   "hmHiBlVdqVo",
-  "uznQN9ymR6g"
+  "uznQN9ymR6g",
+  "tCITDwR9EJk"
  ],
  "historico": [
   {
@@ -18135,11 +18136,21 @@
    "palavras": 1863,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/022-continuacao-do-sermao-da-montanha-mt-5-38-42-matthew-henry-1662-1714.md",
+   "commit": "d47260f1"
+  },
+  {
+   "id": "tCITDwR9EJk",
+   "tag": "#MHMT023",
+   "titulo": "Continuação do Sermão da Montanha (Mt 5.43-48) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-11 12:38:18",
+   "segundos": 236.9,
+   "palavras": 2010,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/023-continuacao-do-sermao-da-montanha-mt-5-43-48-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "tCITDwR9EJk": true,
   "R6LKAjVekSE": true,
   "6DgLYsdHSzc": true,
   "9ZjrGVONj8g": true,
@@ -18409,13 +18420,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "uznQN9ymR6g",
-  "tag": "#MHMT022",
-  "titulo": "Continuação do Sermão da Montanha (Mt 5.38-42 -  Matthew Henry (1662 - 1714)",
+  "msg_id": "tCITDwR9EJk",
+  "tag": "#MHMT023",
+  "titulo": "Continuação do Sermão da Montanha (Mt 5.43-48) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 27.4,
-  "inicio": "2026-11-11 12:31:09",
+  "size_mb": 28.0,
+  "inicio": "2026-11-11 12:34:21",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18423,6 +18434,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 49763,
- "whisper_proc_s": 11762
+ "whisper_audio_s": 50680,
+ "whisper_proc_s": 11988
 }
