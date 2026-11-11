@@ -1,6 +1,6 @@
 ---
 name: criar-grupo-sendflow
-description: Cria campanha e grupos de WhatsApp no SendFlow no padrão fixo do Marcos Paulo (só admins falam, só admins editam, 450 pessoas, 2 grupos de folga, modo seguro, sem comunidade, todos os números da equipe como admin). Use sempre que ele pedir "cria um grupo", "cria a campanha do grupo", "abre um grupo novo", "grupo do evento" ou "grupo do meteórico".
+description: Cria campanha e grupos de WhatsApp no SendFlow no padrão fixo do Marcos Paulo (só admins falam, só admins editam, 450 pessoas, 1 grupo de folga, modo seguro, sem comunidade, todos os números da equipe como admin). Use sempre que ele pedir "cria um grupo", "cria a campanha do grupo", "abre um grupo novo", "grupo do evento" ou "grupo do meteórico".
 ---
 
 # Criar grupo no SendFlow (padrão fixo)
@@ -28,11 +28,11 @@ O resto não se pergunta: segue o padrão abaixo. O nome da **campanha** leva a 
 | Exigir aprovação de admin para participantes | `group.joinApprovalOnCreate` | `false` (só `true` se ele pedir) |
 | Mensagens temporárias | `group.disappearingMessagesInChat` | desativado (`-1`) |
 | Início da contagem | `group.countStart` | `1` |
-| Grupos sempre disponíveis | `group.margin` | `2` |
+| Grupos sempre disponíveis | `group.margin` | `1` (um grupo em uso e um de folga; corrigido por ele em 11/11) |
 | Limite de pessoas por grupo | `group.limit` | `450` |
 | Número da contagem no início do nome | `group.numberplacedonstart` | `false` |
 | Criar grupo, não comunidade | `group.communityEnabled` | `false` |
-| Criação automática de grupos | `group.disabledGroupSpawn` | `false` (para manter os 2 de folga) |
+| Criação automática de grupos | `group.disabledGroupSpawn` | `false` (para manter o grupo de folga) |
 | Método de criação | `group.groupCreationMode` | `safe` |
 | Nome, foto e descrição padrão | `group.name`, `group.image`, `group.fixedDescription` | os que ele passou |
 | **Admins** | `group.admins` | **todos os números da equipe** (seção 3) |
@@ -68,7 +68,7 @@ Quando ele passar um número que falta, grave no `admins-equipe.json` e atualize
 1. Conferir a campanha com `get-release` (admins, limite, modo seguro) antes de criar.
 2. Criar o 1º grupo com `group-create` pela conta criadora, **com um único participante** (o 1203 ou outro número nosso). Nunca colocar várias pessoas na criação: foi assim que o 2536 caiu em 10/11.
 3. Confirmar com `list-actions` que o `releaseGroupImport` deu `success` e pegar o link em `get-release-groups`.
-4. **30 minutos entre duas criações no mesmo número.** Para o 2º grupo de folga, esperar ou deixar a criação automática (modo seguro) fazer.
+4. **30 minutos entre duas criações no mesmo número.** Para o grupo de folga, esperar ou deixar a criação automática (modo seguro) fazer.
 5. Contas do SendFlow entram pelo link, **uma por vez**, com 1 a 2 min entre elas (`join-groups-action` com `accountIds` de uma conta e o `groupIds`).
 6. A conta criadora promove os números a admin (`make-group-admin`, `chooseSpecificGroups: true`). Números fora do SendFlow entram pelo convite e são promovidos depois.
 7. Conferir de verdade com `check-account-release-compatibility` (o campo `admins` de `get-release-groups` não é confiável).
@@ -87,7 +87,7 @@ Quando ele passar um número que falta, grave no `admins-equipe.json` e atualize
 - `update-release` com `group` numa campanha ativa **propaga sozinho** para os grupos existentes, usando uma conta qualquer da campanha. Em 11/11 ele escolheu o 2536, que não estava no grupo, e falhou ("forbidden"). Antes de mudar admins numa campanha existente, garanta que todas as contas associadas estejam no grupo, ou refaça à mão: `update-group-setting-action` (`locked`) e `make-group-admin` por uma conta que já é admin.
 - Tirar um número da lista de admins faz o SendFlow **rebaixar** esse número nos grupos (`demoteGroupAdmin`).
 - A propagação pode **agendar troca do link de convite** (`updateGroupInviteCode`). O link da campanha (sndflw) continua funcionando, mas convites diretos já enviados param. Confira `list-actions` logo depois e cancele (`cancel-actions`) se não foi pedido.
-- Ligar a criação automática (`disabledGroupSpawn: false`) com folga de 2 faz o SendFlow criar grupo na hora, pela conta criadora; em modo seguro ele cria só com o criador e agenda a entrada dos admins com 4 a 7 min entre cada um. Respeitar 30 min desde a última criação do mesmo número antes de ligar.
+- Ligar a criação automática (`disabledGroupSpawn: false`) com folga faz o SendFlow criar grupo na hora, pela conta criadora; em modo seguro ele cria só com o criador e agenda a entrada dos admins com 4 a 7 min entre cada um. Respeitar 30 min desde a última criação do mesmo número antes de ligar.
 - Números fora do SendFlow só viram admin depois de entrar no grupo pelo convite. Mandar o convite para eles e promover depois.
 
 ## 6. Entregar
