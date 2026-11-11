@@ -24,7 +24,8 @@ html,body{width:1080px;height:1350px;background:#0A0A0B;overflow:hidden;font-fam
 // 1 e 3: foto em cima com arco de neon, texto embaixo (mesma linha da arte aprovada ht33_on_grupo).
 function empilhada(o) {
   return `<html><head><meta charset="utf-8"><style>${CSS}
-  .foto{position:absolute;left:0;top:0;width:1080px;height:860px;background:url('${url(o.foto)}') ${o.pos || 'center 18%'}/cover no-repeat}
+  .fundo{position:absolute;inset:-40px;background:url('${url(o.foto)}') center/cover no-repeat;filter:blur(28px) brightness(.45)}
+  .foto{position:absolute;left:0;top:0;width:1080px;height:860px;background:url('${url(o.foto)}') ${o.pos || 'center 18%'}/${o.zoom || 'cover'} no-repeat;-webkit-mask-image:radial-gradient(ellipse 46% 62% at 50% 38%,#000 62%,transparent 100%)}
   .foto:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,0) 35%,rgba(10,10,11,.65) 78%,#0A0A0B 100%)}
   .arco{position:absolute;left:50%;top:${o.arcoTop || 40}px;width:1240px;height:1240px;margin-left:-620px;border-radius:50%;border:7px solid #FE7413;
         box-shadow:0 0 28px 6px rgba(254,116,19,.85),inset 0 0 28px 6px rgba(254,116,19,.55);clip-path:inset(0 0 52% 0)}
@@ -36,7 +37,7 @@ function empilhada(o) {
   .sub{font-weight:400;font-size:33px;color:#d8d8d8;margin-top:16px;line-height:1.35}
   .cta{position:absolute;left:0;right:0;bottom:70px;text-align:center}
   </style></head><body>
-  <div class="foto"></div><div class="arco"></div>${o.logo ? `<img class="logo" src="${url(LOGO)}">` : ''}
+  <div class="fundo"></div><div class="foto"></div><div class="arco"></div>${o.logo ? `<img class="logo" src="${url(LOGO)}">` : ''}
   <div class="txt"><div class="kick">${o.kick}</div><h1>${o.h1t}</h1><span class="ita">${o.itat}</span>
   <div class="linha">${o.linha}</div><div class="sub">${o.sub}</div></div>
   <div class="cta"><span class="btn">${o.cta}</span></div></body></html>`;
@@ -68,23 +69,26 @@ function dividida(o) {
 function fotoGrupo(o) {
   return `<html><head><meta charset="utf-8"><style>${CSS}
   html,body{width:1080px;height:1080px}
-  .foto{position:absolute;inset:0;background:url('${url(o.foto)}') ${o.pos}/cover no-repeat}
-  .foto:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,0) 30%,rgba(10,10,11,.75) 62%,#0A0A0B 88%)}
+  .fundo{position:absolute;inset:-40px;background:url('${url(o.foto)}') center/cover no-repeat;filter:blur(28px) brightness(.45)}
+  .foto{position:absolute;inset:0;background:url('${url(o.foto)}') ${o.pos}/${o.zoom || 'cover'} no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent 100%)}
+  .txt:before{content:'';position:absolute;left:-200px;right:-200px;top:-140px;bottom:-400px;background:linear-gradient(180deg,rgba(10,10,11,0),rgba(10,10,11,.8) 30%,#0A0A0B 60%);z-index:-1}
   .arco{position:absolute;left:50%;top:50%;width:1010px;height:1010px;margin:-505px 0 0 -505px;border-radius:50%;border:9px solid #FE7413;box-shadow:0 0 30px 8px rgba(254,116,19,.8),inset 0 0 30px 8px rgba(254,116,19,.5)}
   .txt{position:absolute;left:0;right:0;top:${o.txtTop}px;text-align:center}
   h1{font-weight:900;font-size:${o.h1}px;line-height:1;letter-spacing:-1px}
   .ita{font-size:${o.ita}px;line-height:.95;display:block}
-  .data{display:inline-block;margin-top:14px;background:#FE7413;color:#111;font-weight:800;font-size:44px;padding:10px 34px;border-radius:999px}
-  </style></head><body><div class="foto"></div><div class="arco"></div>
+  .data{display:inline-block;margin-top:10px;background:#FE7413;color:#111;font-weight:900;font-size:${o.dataTam || 76}px;line-height:1;padding:12px 44px 14px;border-radius:999px;box-shadow:0 0 30px rgba(254,116,19,.55)}
+  </style></head><body><div class="fundo"></div><div class="foto"></div><div class="arco"></div>
   <div class="txt"><h1>${o.h1t}</h1><span class="ita">${o.itat}</span><span class="data">${o.data}</span></div></body></html>`;
 }
 
 const ARTES = {
   // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
-  ht33_grupo_meteorico: () => [fotoGrupo({ foto: path.join(FOTOS, 'DSC01741.jpg'), pos: 'center 12%', txtTop: 560, h1: 92, h1t: 'OPORTUNIDADE', ita: 150, itat: '2027', data: '13/11' }), 1080],
+  ht33_grupo_meteorico: () => [fotoGrupo({ foto: path.join(FOTOS, 'DSC02053.jpg'), pos: '50% -50px', zoom: 'auto 1300px', txtTop: 545, h1: 92, h1t: 'OPORTUNIDADE', ita: 140, itat: '2027', data: '13/11', dataTam: 84 }), 1080],
+  // Foto do grupo dos compradores ("Imersão Online Holding Total").
+  ht33_grupo_holding_total: () => [fotoGrupo({ foto: path.join(FOTOS, 'DSC02013.jpg'), pos: '46% -30px', zoom: 'auto 1300px', txtTop: 560, h1: 76, h1t: 'IMERSÃO ONLINE', ita: 112, itat: 'Holding Total', data: '20 a 22/11', dataTam: 66 }), 1080],
   // Meteórico M1: convite para o grupo da sexta (mistério total). Foto: mãos juntas, olhar firme.
   ht33_m1_convite: () => empilhada({
-    foto: path.join(FOTOS, 'DSC01741.jpg'), pos: 'center 14%',
+    foto: path.join(FOTOS, 'DSC02053.jpg'), pos: '50% 10px', zoom: 'auto 1250px',
     kick: 'Sexta-feira · 13 de novembro', h1t: 'OPORTUNIDADE', itat: '2027',
     linha: 'Um dia só, das <span class="o">9h às 19h</span>', sub: 'Exclusiva para quem estiver no meu grupo de WhatsApp',
     cta: 'QUERO ENTRAR NO GRUPO', ita: 150, h1: 112, txtTop: 700,

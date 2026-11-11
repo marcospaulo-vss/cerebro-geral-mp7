@@ -10,3 +10,4 @@ Pasta APAGAR do Drive: dentro de 01.4.2 - MENSAGERIA (1qi8em0Yivol_7Aeh_ahlHvR5U
 | Data | O quê | Por quê |
 |---|---|---|
 | 11/11 | 33 docs do Meteórico M1 (31 API e 2 e-mail), versão das 10h06 | Refeitos com o link rastreado de cada peça (ht33-m1-*) |
+| 11/11 | ht33_grupo_meteorico.jpg e ht33_m1_convite.jpg (foto DSC01741) | Reprovadas pelo Marcos Paulo (expressão estranha, testa em destaque); trocadas pelas v2 com a DSC02053 |
