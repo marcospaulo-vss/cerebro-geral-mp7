@@ -60,6 +60,10 @@ O guardião não tira número caído das campanhas. Quando alguém apaga um núm
 - Grupo novo é criado com uma pessoa só, e os outros entram pelo link.
 - Toda semana, o guardião diagnostica uma amostra de grupos e avisa quando algum tiver menos de 3 admins nossos.
 
+## 11/11/2026: 2536 de volta
+
+O 2536 foi reconectado pelo Marcos Paulo e associado às 72 campanhas não arquivadas (das 101), só em `accountIds`, uma por vez com 12 s de intervalo, sem erro e sem bloqueio da chave. **Não é criador** em nenhuma (pedido dele). O 1203 sumiu da lista de contas do SendFlow nesse dia (desconectado).
+
 ## Decisões pendentes (com o Marcos Paulo)
 
 1. Escopo: os 1.074 grupos, ou só as campanhas em uso mais as grandes de leads antigos?
