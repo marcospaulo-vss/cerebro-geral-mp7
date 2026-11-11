@@ -7,7 +7,7 @@ GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f50
 GISTDIR = os.path.expanduser('~/Downloads/gist-pb')
 L = 'https://o.patrimoniobrasil.com.br/'
 GRUPO_NOME = 'DIA 3 - ÚLTIMO DIA - PATRIMÔNIO BRASIL VIP #12'
-DR = {'hoje': '1IG0Sk0bnHEaxjx6Up5PCDkZbUUXT_8FC', 'enquete': '1YzpkSS_T0NDdgILeDvoR1GV4jxX3_RSF', '30dias': '1zeVRpos6bg10QzB3-MkuHZrFY_JIotvf', 'familia': '16S7BXKwHycKS7gi2HfZejQl2J2whi8mY', '1hora': '1YCEpqrbFe30ZSw_zy9wXsXf7nKKg9mnX', 'sala': '1HYLZmEXYVVJ-l6hE972FhDD7cjpHgR1b', 'aovivo': '1PlYVNrQjoczKDAoNYC4omm7ER7eX9nd1', 'tempo': '11Ys9uL5PZHpvaMUhfqS3I1p4oraYrX80'}
+DR = {'hoje': '1IG0Sk0bnHEaxjx6Up5PCDkZbUUXT_8FC', 'enquete': '1YzpkSS_T0NDdgILeDvoR1GV4jxX3_RSF', '30dias': '1zeVRpos6bg10QzB3-MkuHZrFY_JIotvf', 'familia': '16S7BXKwHycKS7gi2HfZejQl2J2whi8mY', '1hora': '1VguhELaX5xjmWHFz8h1hGOX-E3HMM1G0', 'sala': '1HYLZmEXYVVJ-l6hE972FhDD7cjpHgR1b', 'aovivo': '1bCg3oAE-ZwV_dlkssu21PqpjANo3794j', 'tempo': '1II8arhMVxmNf0VWJ6lNaayUBLUPmkTXj'}
 # código: (canal, hora, arte, status, ação)
 P = {
  'CPL3-GRUPO-01': ('grupo', '11:00', 'hoje', 'Em revisão', 'comente EU VOU'),
@@ -46,11 +46,12 @@ def email(cod):
     c = E[cod][1]; ass = re.search(r'\*\*Assunto:\*\* (.+)', c).group(1); pre = re.search(r'\*\*Pré-cabeçalho:\*\* (.+)', c).group(1)
     corpo = '\n'.join(l[2:] if l.startswith('> ') else '' for l in c.split('\n') if l.startswith('>')).strip()
     return ass, pre, corpo
+V = lambda a: 'v3' if a in ('1hora', 'aovivo', 'tempo') else 'v2'
 fmt = lambda x: re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', html.escape(x)).replace('\n', '<br>')
 tmp = sys.argv[1]; os.makedirs(os.path.join(tmp, 'docs'), exist_ok=True)
 prev = []
 for cod, (canal, hora, arte, st, cta) in P.items():
-    pid = 'previa_' + cod.lower(); img = GIST + f'pb_cpl3_{arte}_v2.jpg'
+    pid = 'previa_' + cod.lower(); img = GIST + f'pb_cpl3_{arte}_{V(arte)}.jpg'
     if canal == 'grupo':
         t = texto_grupo(G[cod][1]); e = enquete(G[cod][1])
         if e: t += '\n\n📊 *Enquete:* ' + e[0] + '\n' + '\n'.join('○ ' + o for o in e[1])
@@ -83,10 +84,10 @@ for cod, (canal, hora, arte, st, cta) in P.items():
         ass, pre, corpo = email(cod); tit = E[cod][0]; e = None; link = L + {'CPL3-EMAIL-01': 'ultimo-dia-e', 'CPL3-EMAIL-02': 'ao-vivo-e'}[cod]
         copy = f'**Assunto:** {ass}\n**Pré-cabeçalho:** {pre}\n\n{corpo}\n\nBotão → {link}'
     ficha = [('Dia', 'quarta, 11/11 · CPL 3 · último encontro (19h30)'), ('Hora', hora), ('Canal', CANAL[canal]), ('Link rastreado', link),
-             ('Arte', f'pb_cpl3_{arte}_v2.jpg (fundo Artlist + Bernadete, Anthony e Bruno)'), ('Ação do lead', cta), ('Status', st)] + ([('Template', TPL[cod][0] + ' (Utilidade)')] if canal == 'api' else [])
+             ('Arte', f'pb_cpl3_{arte}_{V(arte)}.jpg (fundo Artlist + Bernadete, Anthony e Bruno)'), ('Ação do lead', cta), ('Status', st)] + ([('Template', TPL[cod][0] + ' (Utilidade)')] if canal == 'api' else [])
     h = f'<h1>{html.escape(tit)}</h1><table border="1" cellpadding="5">' + ''.join(f'<tr><td><b>{a}</b></td><td>{html.escape(b)}</td></tr>' for a, b in ficha) + '</table>'
     h += f'<h2>{TIT_PREV[canal]}</h2><p><img src="{GIST}previa_{cod.lower()}.jpg" width="{470 if canal == "email" else 300}"></p><p style="color:#888">Nome de exemplo: Maria.</p>'
-    h += f'<h2>Arte do envio</h2><p><img src="{GIST}pb_cpl3_{arte}_v2.jpg" width="320"></p><p><a href="https://drive.google.com/file/d/{DR[arte]}/view">Abrir a arte no Drive</a> (1080 × 1350)</p>'
+    h += f'<h2>Arte do envio</h2><p><img src="{GIST}pb_cpl3_{arte}_{V(arte)}.jpg" width="320"></p><p><a href="https://drive.google.com/file/d/{DR[arte]}/view">Abrir a arte no Drive</a> (1080 × 1350)</p>'
     h += '<h2>Copy</h2>' + bloco(copy)
     if e: h += '<p><b>Enquete (logo depois da arte):</b> ' + html.escape(e[0]) + '</p><ul>' + ''.join(f'<li>{html.escape(o)}</li>' for o in e[1]) + '</ul>'
     f = os.path.join(tmp, 'docs', cod + '.html'); open(f, 'w').write(f'<html><head><meta charset="utf-8"></head><body>{ent(h)}</body></html>')

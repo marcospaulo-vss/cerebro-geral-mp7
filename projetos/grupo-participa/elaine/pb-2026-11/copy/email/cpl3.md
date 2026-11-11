@@ -42,7 +42,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 ## CPL3-EMAIL-02 · 19h30 · Começou
 
 - Link: https://o.patrimoniobrasil.com.br/ao-vivo-e
-- Arte: pb_cpl3_aovivo_v2.jpg
+- Arte: pb_cpl3_aovivo_v3.jpg
 
 **Assunto:** %FIRSTNAME%, começou o último encontro
 **Pré-cabeçalho:** O passo a passo para proteger o seu patrimônio, ao vivo agora.

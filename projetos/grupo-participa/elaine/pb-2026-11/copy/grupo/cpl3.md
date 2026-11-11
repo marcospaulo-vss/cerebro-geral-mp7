@@ -21,10 +21,10 @@ Tema: **A ferramenta que protege o seu patrimônio de vez.** Último encontro, 1
 | 12h30 | Enquete · os 8 elementos | responda a **enquete** | 8-elementos-g | pb_cpl3_enquete_v2 (checklist) |
 | 14h30 | 30 anos, 30 dias | comente **PROTEGER** | 30-dias-g | pb_cpl3_30dias_v2 (safra trancada) |
 | 17h | Chame quem decide + enquete | reaja **🔥** e responda a **enquete** | chame-a-familia-g | pb_cpl3_familia_v2 (casal no sofá) |
-| 18h30 | Falta 1 hora | comente **AGUARDANDO** | falta-1h-g | pb_cpl3_1hora_v2 (cofre) |
+| 18h30 | Falta 1 hora | comente **AGUARDANDO** | falta-1h-g | pb_cpl3_1hora_v3 (cofre) |
 | 19h | A sala está aberta | escreva **CHEGUEI** | sala-aberta-g | pb_cpl3_sala_v2 (cofre) |
-| 19h30 | Estamos ao vivo | escreva de onde assiste | ao-vivo-g | pb_cpl3_aovivo_v2 (as chaves) |
-| 20h15 | Ainda dá tempo (só com ordem) | só entrar | ainda-da-tempo-g | pb_cpl3_aovivo_v2 (as chaves) |
+| 19h30 | Estamos ao vivo | escreva de onde assiste | ao-vivo-g | pb_cpl3_aovivo_v3 (as chaves) |
+| 20h15 | Ainda dá tempo (só com ordem) | só entrar | ainda-da-tempo-g | pb_cpl3_aovivo_v3 (as chaves) |
 
 ## CPL3-GRUPO-01 · 11h · É hoje · o que você viu ontem · EU VOU
 
