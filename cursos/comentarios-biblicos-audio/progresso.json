@@ -1545,7 +1545,8 @@
   "GWjZbERTxcs",
   "0mx_2HUWNvc",
   "UPdc5F2eVy0",
-  "bReMDvuLaZI"
+  "bReMDvuLaZI",
+  "aodaefjpNpo"
  ],
  "historico": [
   {
@@ -18519,11 +18520,21 @@
    "palavras": 3533,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/054-cristo-defende-os-seus-discipulos-mt-12-1-13-matthew-henry-1662-1714.md",
+   "commit": "52c2829e"
+  },
+  {
+   "id": "aodaefjpNpo",
+   "tag": "#MHMT055",
+   "titulo": "A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 16:59:32",
+   "segundos": 234.3,
+   "palavras": 3086,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/055-a-blasfemia-dos-fariseus-cristo-se-retira-mt-12-14-21-matthew-henry-16.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "aodaefjpNpo": true,
   "fPHFjseiCjo": true,
   "SCcPDi0WyNM": true,
   "NV_3a1gI1b4": true,
@@ -18761,13 +18772,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "bReMDvuLaZI",
-  "tag": "#MHMT054",
-  "titulo": "Cristo Defende os Seus Discípulos (Mt 12.1-13) - Matthew Henry (1662 - 1714)",
+  "msg_id": "aodaefjpNpo",
+  "tag": "#MHMT055",
+  "titulo": "A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 48.1,
-  "inicio": "2026-11-11 16:49:26",
+  "size_mb": 44.3,
+  "inicio": "2026-11-11 16:55:37",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18775,6 +18786,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 97822,
- "whisper_proc_s": 26161
+ "whisper_audio_s": 99273,
+ "whisper_proc_s": 26380
 }

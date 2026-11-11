@@ -63,7 +63,7 @@ atualizado: 2026-11-11
 | 52 | [Cristo Repreende Corazim e Outras Cidades (Mt 11.16-24) - Matthew Henry (1662 - 1714)](052-cristo-repreende-corazim-e-outras-cidades-mt-11-16-24-matthew-henry-16.md) | 35:39 | 4.700 | Whisper local (large-v3-turbo) |
 | 53 | [O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714)](053-o-convite-de-cristo-as-almas-oprimidas-mt-11-25-30-matthew-henry-1662-.md) | 33:57 | 4.541 | Whisper local (large-v3-turbo) |
 | 54 | [Cristo Defende os Seus Discípulos (Mt 12.1-13) - Matthew Henry (1662 - 1714)](054-cristo-defende-os-seus-discipulos-mt-12-1-13-matthew-henry-1662-1714.md) | 26:18 | 3.533 | Whisper local (large-v3-turbo) |
-| 55 | A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714) | 24:11 | na fila | |
+| 55 | [A Blasfêmia dos Fariseus. Cristo se Retira (Mt 12.14-21) - Matthew Henry (1662 - 1714)](055-a-blasfemia-dos-fariseus-cristo-se-retira-mt-12-14-21-matthew-henry-16.md) | 24:11 | 3.086 | Whisper local (large-v3-turbo) |
 | 56 | O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714) | 43:46 | na fila | |
 | 57 | Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714) | 20:20 | na fila | |
 | 58 | Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714) | 11:56 | na fila | |
