@@ -76,3 +76,4 @@ Cada resposta entra embaixo da pergunta. O que não existir, a gente cria junto 
 - Fontes: Anton (títulos e preço) e Archivo (lista e texto).
 - Cor por linha: mercearia amarela, carnes vinho, lanche vermelha.
 - Gota de óleo (unção) como detalhe próprio da marca.
+- 11/11 (v2): vinho descartado; paleta amarelo + branco + vermelho da logo. Logo original mantida, sem redesenho. Padrão de peça = o modelo de status que ele já usa, ajustado.
