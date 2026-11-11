@@ -1540,7 +1540,8 @@
   "QoP6hEky85M",
   "niqFvznAXCE",
   "27W36ORkMNc",
-  "y99kJoV3waU"
+  "y99kJoV3waU",
+  "N0H9R33oJOk"
  ],
  "historico": [
   {
@@ -18459,11 +18460,21 @@
    "palavras": 10649,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/049-instrucoes-aos-apostolos-mt-10-16-42-matthew-henry-1662-1714.md",
+   "commit": "9cd1bb58"
+  },
+  {
+   "id": "N0H9R33oJOk",
+   "tag": "#MHMT050",
+   "titulo": "Os Discípulos de João vão a Cristo (Mt 11.1-6) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 16:19:34",
+   "segundos": 269.4,
+   "palavras": 2971,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/050-os-discipulos-de-joao-vao-a-cristo-mt-11-1-6-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "N0H9R33oJOk": true,
   "GWjZbERTxcs": true,
   "0mx_2HUWNvc": true,
   "UPdc5F2eVy0": true,
@@ -18706,13 +18717,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "y99kJoV3waU",
-  "tag": "#MHMT049",
-  "titulo": "Instruções aos Apóstolos (Mt 10.16-42) - Matthew Henry (1662 - 1714)",
+  "msg_id": "N0H9R33oJOk",
+  "tag": "#MHMT050",
+  "titulo": "Os Discípulos de João vão a Cristo (Mt 11.1-6) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 141.4,
-  "inicio": "2026-11-11 15:07:30",
+  "size_mb": 41.9,
+  "inicio": "2026-11-11 16:15:04",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18720,6 +18731,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 88714,
- "whisper_proc_s": 24035
+ "whisper_audio_s": 90089,
+ "whisper_proc_s": 24276
 }
