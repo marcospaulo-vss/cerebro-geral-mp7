@@ -10,11 +10,12 @@ TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 PECAS = {'hoje': ('pb_2026_11_cpl3_hoje', 'pb_cpl3_hoje_v2.jpg', 'pb-2026-11-cpl3-hoje', 'pb-2026-11-cpl3-hoje'),
          '1hora': ('pb_2026_11_cpl3_1hora', 'pb_cpl3_1hora_v3.jpg', 'pb-2026-11-cpl3-1hora', 'pb-2026-11-cpl3-1hora'),
-         'aovivo': ('pb_2026_11_cpl3_aovivo', 'pb_cpl3_aovivo_v3.jpg', 'pb-2026-11-cpl3-aovivo', 'pb-2026-11-cpl3-aovivo'),
+         'aovivo': ('pb_2026_11_cpl3_aovivo_video', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/41a9b437-683c-4d51-beda-e35678182a4d/pb-ao-vivo-neon.mp4',  # 11/11 19h20: vídeo neon (pedido do Marcos Paulo), template aprovado 18h24
+         'pb-2026-11-cpl3-aovivo', 'pb-2026-11-cpl3-aovivo'),
          'tempo': ('pb_2026_11_cpl3_tempo', 'pb_cpl3_tempo_v3.jpg', 'pb-2026-11-cpl3-tempo', 'pb-2026-11-cpl3-tempo'),
          'tempo2': ('pb_2026_11_cpl3_tempo2', 'pb_cpl3_tempo_v3.jpg', 'pb-2026-11-cpl3-tempo2', 'pb-2026-11-cpl3-tempo2')}
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
-IMG = G + ARTE
+IMG = ARTE if ARTE.startswith('http') else G + ARTE
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
 PONTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py'))
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
@@ -65,7 +66,7 @@ def conferir():
     st = {t['name']: (t['status'], t['category']) for t in d['templates']} if d else {}
     return {p: st.get(n) == ('APPROVED', 'UTILITY') for p, n in TPL.items()}, {n: st.get(n) for n in TPL.values()}
 def enviar(pub, tels, bulk):
-    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
+    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'VIDEO' if IMG.endswith('.mp4') else 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
     ok, rej, aceitos = 0, {}, []
     for i in range(0, len(msgs), 100):
         req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
