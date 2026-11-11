@@ -16,7 +16,7 @@ Fonte da verdade das copies. Cada `##` é uma peça e vira um Google Doc em 01.4
 - assunto: Seu lugar no Holding Total já está garantido
 - pré-cabeçalho: Dois passos para ativar o voucher e entrar no grupo dos participantes.
 - botão: Entrar no grupo dos participantes
-- link: https://sndflw.com/i/KFHgyVwFyMlb8avQxDfj
+- link: https://o.holdingtotal.com.br/ht33-m1-email-l01 (rastreado → https://sndflw.com/i/KFHgyVwFyMlb8avQxDfj)
 - previstos: 120
 - status: APROVADO (Arthur)
 - observação: Objetivo: ativar o voucher, entrar no grupo dos participantes e incluir o sócio. Confirmar com o Victor Hugo a mecânica do voucher e do sócio (respostas ao e-mail precisam de alguém lendo a caixa).
@@ -60,7 +60,7 @@ Prof. Marcio
 - assunto: 2027 pode ser o melhor ano do seu escritório
 - pré-cabeçalho: Na sexta, às 9h, eu abro uma oportunidade única. Um dia só.
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-email-l02 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - previstos: 113
 - status: APROVADO (Arthur)
 - observação: Objetivo: cadastro na /oportunidade e entrada no grupo do meteórico. Remetente: Prof. Marcio. Descadastrados de e-mail não recebem.

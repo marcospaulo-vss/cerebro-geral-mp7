@@ -14,7 +14,7 @@ Fonte da verdade das copies. Cada `##` é uma peça e vira um Google Doc em 01.4
 - data: 11/11/2026 · 11h30
 - público: TODOS os compradores do Método Perfeito (120 vendas)
 - botão: Entrar no grupo
-- link: https://sndflw.com/i/KFHgyVwFyMlb8avQxDfj
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l01 (rastreado → https://sndflw.com/i/KFHgyVwFyMlb8avQxDfj)
 - template: ht33_m1_d1_101_u1
 - previstos: 120
 - status: APROVADO (Arthur)
@@ -42,7 +42,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: lista 02. Pré-checkout do Método Perfeito (148 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l02 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_102_u1
 - previstos: 148
 - status: APROVADO (Arthur)
@@ -68,7 +68,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 03 - Alunos THB vencidos em 2026 ou que vencem até 31/12/26 (799 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l03 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_103_u1
 - previstos: 799
 - status: APROVADO (Arthur)
@@ -96,7 +96,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 04 • Alunos THB que vencem em 2027, só THB (282 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l04 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_104_u1
 - previstos: 282
 - status: APROVADO (Arthur)
@@ -122,7 +122,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 05 - Lead Black C2 isca (3.384 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l05 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_105_u1
 - previstos: 3384
 - status: APROVADO (Arthur)
@@ -148,7 +148,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 06 - Lead Black C2 consultoria ao vivo (363 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l06 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_106_u1
 - previstos: 363
 - status: APROVADO (Arthur)
@@ -174,7 +174,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 07 • Lead Black C3 (3.915 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l07 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_107_u1
 - previstos: 3915
 - status: APROVADO (Arthur)
@@ -200,7 +200,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 08 • Compradores do Acelera Holding sem HM (192 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l08 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_108_u1
 - previstos: 192
 - status: APROVADO (Arthur)
@@ -226,7 +226,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 09 - Ex-alunos THB (6.583 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l09 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_109_u1
 - previstos: 6583
 - status: APROVADO (Arthur)
@@ -254,7 +254,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 10 - Pré-checkout Acelera sem compra (1.016 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l10 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_110_u1
 - previstos: 1016
 - status: APROVADO (Arthur)
@@ -280,7 +280,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 11/11/2026 · 11h30
 - público: Lista 11 - MQL do Curso Nacional de agosto (12.954 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l11 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d1_111_u1
 - previstos: 12954
 - status: APROVADO (Arthur)
@@ -306,7 +306,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 12 • Leads do Curso Nacional, menos MQL (7.907 celulares)
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d1-l12 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_112_u1
 - previstos: 7907
 - status: APROVADO (Arthur)
@@ -332,7 +332,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 02 • Pré-checkout MP, menos quem já entrou no grupo, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l02 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_102_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanha. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -357,7 +357,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 03 • Alunos THB vencidos em 2026 ou até 31/12/26, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l03 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_103_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -381,7 +381,7 @@ Para parar de receber mensagens, digite SAIR.
 - pasta: API/Dia 2 · qui 12-11 · lembrete
 - data: 12/11/2026 · 10h
 - público: Lista 04 - Alunos THB que vencem em 2027, só THB, menos quem já entrou, comprou ou pediu para sair
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l04 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_104_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, trar da usta quem ja entrou no grupo, comprou ou pediu para sall
@@ -406,7 +406,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 05 • Lead Black C2 isca, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l05 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_105_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -429,7 +429,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 06 - Lead Black C2 consultoria, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l06 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_106_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -454,7 +454,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 07 • Lead Black C3, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l07 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_107_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -479,7 +479,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 08 • Compradores Acelera sem HM, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l08 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_108_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -504,7 +504,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 09 • Ex-alunos THB, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l09 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_109_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -529,7 +529,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 10 • Pré-checkout Acelera sem compra, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l10 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_110_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -554,7 +554,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 12/11/2026 · 10h
 - público: Lista 11 - MQL do Curso Nacional, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d2-l11 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d2_111_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Lembrar quem ainda não entrou que a oportunidade abre amanhã. Antes do envio, tirar da lista quem já entrou no grupo, comprou ou pediu para sair.
@@ -577,7 +577,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 02 • Pré-checkout MP, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l02 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_102_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -604,7 +604,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 03 - Alunos THB vencidos em 2026 ou até 31/12/26, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l03 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_103_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -631,7 +631,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 04 • Alunos THB que vencem em 2027, só THB, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l04 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_104_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -658,7 +658,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 05 • Lead Black C2 isca, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l05 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_105_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -685,7 +685,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 06 - Lead Black C2 consultoria, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l06 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_106_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -712,7 +712,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 07 • Lead Black C3, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l07 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_107_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -739,7 +739,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 08 • Compradores Acelera sem HM, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l08 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_108_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -766,7 +766,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 09 • Ex-alunos THB, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l09 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_109_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.
@@ -793,7 +793,7 @@ Para parar de receber mensagens, digite SAIR.
 - data: 13/11/2026 · 9h05
 - público: Lista 10 - Pré-checkout Acelera sem compra, menos quem já entrou, comprou ou pediu para sair
 - botão: Quero entrar no grupo
-- link: https://holdingtotal.com.br/oportunidade/
+- link: https://o.holdingtotal.com.br/ht33-m1-d3-l10 (rastreado → https://holdingtotal.com.br/oportunidade/)
 - template: ht33_m1_d3_110_u1
 - status: APROVADO (Arthur)
 - observação: Objetivo: Avisar que abriu e puxar para o grupo quem ainda não entrou. Teto do disparo 3: R$ 1.500. Antes do envio, tirar quem já entrou no grupo, comprou ou pediu para sair.

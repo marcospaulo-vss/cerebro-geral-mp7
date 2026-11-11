@@ -7,7 +7,9 @@ separado por /), linha (aba!linha da planilha de mensageria, opcional).
 Uso (da raiz do repo):
   python3 -I projetos/grupo-participa/prof-marcio/holding-total-2026-11/pecas/fonte/copies-drive.py            # cria o que falta
   python3 -I .../copies-drive.py --listar                                                                       # só mostra o plano
-  python3 -I .../copies-drive.py --refazer COD [COD...]                                                         # recria esses docs (o antigo vai para a lixeira do Drive)
+  python3 -I .../copies-drive.py --refazer COD [COD...]                                                         # cria versão nova desses docs
+Versão antiga nunca vai para a lixeira: mova o doc antigo para a pasta APAGAR da 01.4.2 (conector do Drive, update_file parentId)
+e anote em controle/apagar.md. Pasta APAGAR: 1qi8em0Yivol_7Aeh_ahlHvR5UvgRsjis.
 
 Registro dos docs criados: copy/drive-docs.tsv (COD, id do doc, link, caminho). Doc que já está no registro não é recriado.
 Pasta raiz: 01.4.2 - MENSAGERIA, em Eventos › Holding Total › 01 - PRÉ-EVENTO › 01.4 - DISPAROS.
@@ -96,7 +98,7 @@ def main():
         else:
             nome = f'{p["cod"]} · {p["titulo"]}'
             r = ponte({'op': 'doc_html', 'id': pasta(caminho), 'pasta': pasta(caminho), 'nome': nome, 'html': doc_html(p),
-                       'substituir': p['cod'] in refazer}, drive=True)
+                       'substituir': False}, drive=True)
             url = r['webViewLink']
             reg[p['cod']] = [p['cod'], r['id'], url, ' / '.join(caminho)]
             print('doc', p['cod'], url, flush=True)

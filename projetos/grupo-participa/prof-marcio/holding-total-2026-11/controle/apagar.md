@@ -1,0 +1,12 @@
+---
+tipo: controle
+atualizado: 2026-11-11
+---
+
+# O que foi para a pasta APAGAR (HT33)
+
+Pasta APAGAR do Drive: dentro de 01.4.2 - MENSAGERIA (1qi8em0Yivol_7Aeh_ahlHvR5UvgRsjis). Nada é apagado direto; o Marcos Paulo esvazia quando quiser.
+
+| Data | O quê | Por quê |
+|---|---|---|
+| 11/11 | 33 docs do Meteórico M1 (31 API e 2 e-mail), versão das 10h06 | Refeitos com o link rastreado de cada peça (ht33-m1-*) |
