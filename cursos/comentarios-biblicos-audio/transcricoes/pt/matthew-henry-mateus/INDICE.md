@@ -47,7 +47,7 @@ atualizado: 2026-11-11
 | 36 | [Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714)](036-cristo-cura-o-servo-do-centuriao-mt-8-5-13-matthew-henry-1662-1714.md) | 37:55 | 4.832 | Whisper local (large-v3-turbo) |
 | 37 | [A Cura da Sogra de Pedro (Mt 8.14-17) - Matthew Henry (1662 - 1714)](037-a-cura-da-sogra-de-pedro-mt-8-14-17-matthew-henry-1662-1714.md) | 11:00 | 1.357 | Whisper local (large-v3-turbo) |
 | 38 | [A Resposta de Cristo a um Escriba e a outro Homem (Mt 8.18-22) - Matthew Henry (1662 - 1714)](038-a-resposta-de-cristo-a-um-escriba-e-a-outro-homem-mt-8-18-22-matthew-h.md) | 18:28 | 2.342 | Whisper local (large-v3-turbo) |
-| 39 | Jesus Apazigua uma Tempestade (Mt 8.23-27) - Matthew Henry (1662 -  1714) | 15:05 | na fila | |
+| 39 | [Jesus Apazigua uma Tempestade (Mt 8.23-27) - Matthew Henry (1662 -  1714)](039-jesus-apazigua-uma-tempestade-mt-8-23-27-matthew-henry-1662-1714.md) | 15:05 | 1.818 | Whisper local (large-v3-turbo) |
 | 40 | Os Demônios Expulsos de Dois Homens (Mt 8.28-34) - Matthew Henry (1662 - 1714) | 24:31 | na fila | |
 | 41 | Cristo Cura um Paralítico (Mt 9.1-8) - Matthew Henry (1662 - 1714) | 18:22 | na fila | |
 | 42 | O Chamado de Mateus (Mt 9.9-13) - Matthew Henry (1662 - 1714) | 21:56 | na fila | |
