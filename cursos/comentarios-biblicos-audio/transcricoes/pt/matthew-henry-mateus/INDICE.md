@@ -29,7 +29,7 @@ atualizado: 2026-11-11
 | 18 | [Continuação do Sermão da Montanha (Mt 5.17-20) - Matthew Henry (1662 -  1714)](018-continuacao-do-sermao-da-montanha-mt-5-17-20-matthew-henry-1662-1714.md) | 14:57 | 2.035 | Whisper local (large-v3-turbo) |
 | 19 | [Continuação do Sermão da Montanha (Mt 5.21-26) - Matthew Henry (1662 - 1714)](019-continuacao-do-sermao-da-montanha-mt-5-21-26-matthew-henry-1662-1714.md) | 23:12 | 3.120 | Whisper local (large-v3-turbo) |
 | 20 | [Continuação do Sermão da Montanha (Mt 5.27-32) - Matthew Henry (1662 - 1714)](020-continuacao-do-sermao-da-montanha-mt-5-27-32-matthew-henry-1662-1714.md) | 15:20 | 1.996 | Whisper local (large-v3-turbo) |
-| 21 | Continuação do Sermão da Montanha (Mt 5.33-37) - Matthew Henry (1662 - 1714) | 12:56 | na fila | |
+| 21 | [Continuação do Sermão da Montanha (Mt 5.33-37) - Matthew Henry (1662 - 1714)](021-continuacao-do-sermao-da-montanha-mt-5-33-37-matthew-henry-1662-1714.md) | 12:56 | 1.706 | Whisper local (large-v3-turbo) |
 | 22 | Continuação do Sermão da Montanha (Mt 5.38-42 -  Matthew Henry (1662 - 1714) | 14:57 | na fila | |
 | 23 | Continuação do Sermão da Montanha (Mt 5.43-48) - Matthew Henry (1662 -  1714) | 15:17 | na fila | |
 | 24 | Continuação do Sermão da Montanha (Mt 6.1-4) - Matthew Henry (1662   1714) | 15:30 | na fila | |
