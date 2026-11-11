@@ -3,8 +3,8 @@ tipo: curso
 nome: Comentários bíblicos em áudio (YouTube)
 origem: playlists do YouTube achadas a partir da lista de obras de estudo bíblico, lista em varredura.json, em 2026-11-07
 recebido: 2026-11-07
-estado: transcrição em andamento
-atualizado: 2026-11-07
+estado: "pausado: 1.548 de 1.776 vídeos transcritos; faltam 228 sem legenda (Whisper)"
+atualizado: 2026-11-11
 ---
 
 # Comentários bíblicos em áudio
