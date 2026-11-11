@@ -1539,7 +1539,8 @@
   "9BGE1T_kFG8",
   "QoP6hEky85M",
   "niqFvznAXCE",
-  "27W36ORkMNc"
+  "27W36ORkMNc",
+  "y99kJoV3waU"
  ],
  "historico": [
   {
@@ -18447,11 +18448,21 @@
    "palavras": 3928,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/048-instrucoes-aos-apostolos-mt-10-5-15-matthew-henry-1662-1714.md",
+   "commit": "44a008cd"
+  },
+  {
+   "id": "y99kJoV3waU",
+   "tag": "#MHMT049",
+   "titulo": "Instruções aos Apóstolos (Mt 10.16-42) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 16:14:50",
+   "segundos": 4039.1,
+   "palavras": 10649,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/049-instrucoes-aos-apostolos-mt-10-16-42-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "y99kJoV3waU": true,
   "N0H9R33oJOk": true,
   "GWjZbERTxcs": true,
   "0mx_2HUWNvc": true,
@@ -18695,13 +18706,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "27W36ORkMNc",
-  "tag": "#MHMT048",
-  "titulo": "Instruções aos Apóstolos (Mt 10.5-15) - Matthew Henry (1662 - 1714)",
+  "msg_id": "y99kJoV3waU",
+  "tag": "#MHMT049",
+  "titulo": "Instruções aos Apóstolos (Mt 10.16-42) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 56.3,
-  "inicio": "2026-11-11 15:00:42",
+  "size_mb": 141.4,
+  "inicio": "2026-11-11 15:07:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18709,6 +18720,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 84080,
- "whisper_proc_s": 20026
+ "whisper_audio_s": 88714,
+ "whisper_proc_s": 24035
 }
