@@ -328,3 +328,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 11/11 12h05: artes v3 (falta 1 hora, ao vivo, ainda dá tempo): pessoas maiores no meio, frase no topo e CTA logo abaixo; `gera-arte-cpl3.js` com layout GRANDE. API 18h30 e 19h30 agendadas (`agenda-cpl3.py 1hora:18:30:99 aovivo:19:30:100`, log agenda-cpl3-noite.log); 20h e 20h15 prontas sem agendar (ordem do Marcos Paulo). Docs v3/v4 e planilha atualizados.
 - 11/11 12h07: CPL3-API-01 enviado, 18.295 aceitos (VIP 9.280, GERAL 9.015), zero rejeitados. Saldo antes R$ 11.348,95.
 - 11/11 12h58: ALERTA, 0541 banido no SendFlow às 12h55; a conta 1203 sumiu do SendFlow. Ativas: 1410, 5975, 9725 e 2536. Enquete e demais envios de grupo segurados até decisão do Marcos Paulo.
+- 11/11 13h15: 3994 reconectado e associado às 6 campanhas (VIP, GERAL, Antigos Seminário, sem-21, sem-atm-27, Ignorar). Admin em 39/39 VIP e 35/35 GERAL; fora dos grupos antigos (não colocado para não arriscar).
