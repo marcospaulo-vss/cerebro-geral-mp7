@@ -37,12 +37,16 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 
 - 10/11, 16h55: template ht33_on_u2 (com imagem) enviado à Meta; imagem na mensagem do grupo; fluxo do formulário BVeN7p4UiJjP4r1z criado e desligado (falta o link do Victor); MCP planilhas-mp7 conectado.
 
+- 11/11, 09h41: campanha `holding-total-2026-11-meteorico` criada no SendFlow (pedido dele): limite de 450, modo seguro, só admins falam, criação automática desligada, contas 9725, 1410, 0541, 1203 e 5975, só o 9725 cria. Grupo 1 criado pelo 9725 só com o 1203, mas não entrou na campanha: faltava admin em `group.admins` (`actions-campaign-missing-group-admins`); 1203 posto como admin da campanha. Falta o link do grupo 1 (pelo celular) para importar. Grupo 2 pelo 9725 depois das 10h12 (30 min entre criações).
+- 11/11, 09h50: templates ht33_on_u1 e ht33_on_u2 aprovados como Utilidade (conferido na Infobip).
+- 11/11, 09h50: formulário = matrícula do comprador, https://holdingtotal.com.br/socio/matricula/ (confirma a compra e dá direito a levar um sócio). Links rastreados no Switchy: o.holdingtotal.com.br/ht33-form-api e /ht33-form-email (UTM holding-total-2026-11). Fluxo BVeN7p4UiJjP4r1z com o link, CTA novo (sócio sem pagar nada a mais, botão "Confirmar matrícula") e ligado. E-mail pós-compra pedido na automação 650 do AC, logo depois do webhook; a automação segue inativa.
+
 ## Pendências
 
-- Aprovação do template ht33_on_u1. Depois dela, teste completo no 1203 e ativação da automação 650.
+- Teste completo no 1203 (templates aprovados em 11/11) e ativação da automação 650.
 - Hotmart → lista 709: falta a integração dos compradores (Victor Hugo).
 - Confirmar o horário dos três dias e a plataforma (Zoom ou Óbvio). A mensagem 2 ainda não traz horário.
 - Ligar ENVIO_LIGADO no nó Compradores novos (I4Mo5Z3pgp9tkboI) depois da aprovação do template e do teste no 1203.
 - Trocar o fluxo de entrada para ht33_on_u2 quando a Meta aprovar.
-- Formulário: link do Victor Hugo → FORM_URL e ENVIO_LIGADO no fluxo BVeN7p4UiJjP4r1z, e publicar. Para quem já fechou a janela de 24 h, falta um template com o botão do formulário.
+- Formulário: para quem já fechou a janela de 24 h, falta um template com o botão da matrícula.
 - Admins do grupo que faltam: 0541, 5975 e 6209.
