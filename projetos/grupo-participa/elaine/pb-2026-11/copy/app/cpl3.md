@@ -27,3 +27,85 @@ Refeito em 11/11 às 13h40 (pedido do Marcos Paulo: "as copys do aplicativo de h
 - **Texto:** Começou o último encontro do Seminário Patrimônio Brasil. Bernadete Cardoso, Anthony Sodré e Bruno Couto estão mostrando, agora, a ferramenta para proteger o patrimônio da sua família. Entre e escreva no chat de onde você assiste.
 - **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/ao-vivo-app
 - **Foto:** `imagens/pb_cpl3_app_aovivo_v2.jpg` (Drive 1rRvExrWFt0SPDgtdX06E2HEhXOjiwyGV) · **Notificação no celular:** sim
+
+# Durante o encontro · de 10 em 10 minutos (19h40 a 21h20)
+
+Pedido do Marcos Paulo em 11/11 às 18h30: mensagens de texto no app de 10 em 10 minutos, seguindo o minuto a minuto da noite (`cpl/cpl3-roteiro-noite.md`). Só texto, sem foto. Sem preço e sem a oferta (em revisão); a Sessão de Viabilidade só aparece depois do EU QUERO (20h18). Envio pelo painel do app, com o Marcos Paulo.
+
+## CPL3-APP-04 · 19:40 · durante o encontro
+
+- **Título:** Começou: hoje você vê a ferramenta 🔴
+- **Texto:** O último encontro do Seminário Patrimônio Brasil já está no ar. Hoje Bernadete Cardoso, Anthony Sodré e Bruno Couto mostram a ferramenta que protege o patrimônio da sua família: o nome dela, como funciona e como começar.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/noite-3-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 220 caracteres
+
+## CPL3-APP-05 · 19:50 · durante o encontro
+
+- **Título:** De R$ 662 mil para R$ 43 mil
+- **Texto:** No caso do Rafael, o inventário custou R$ 662 mil à família. Com a estrutura certa, seriam R$ 43 mil. Agora, ao vivo, você descobre o nome desse sistema. Entre e veja.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/caso-rafael-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 167 caracteres
+
+## CPL3-APP-06 · 20:00 · durante o encontro
+
+- **Título:** Quem pode ter esse sistema? 👀
+- **Texto:** Agora, ao vivo, o Anthony mostra quem pode ter, quem já deveria ter feito e quem não deveria. Pela faixa de patrimônio, você vê onde a sua família está. Entre agora.
+- **Botão:** Ver onde eu estou → https://o.patrimoniobrasil.com.br/qual-faixa-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 165 caracteres
+
+## CPL3-APP-07 · 20:10 · durante o encontro
+
+- **Título:** Em qual dos 3 grupos você está?
+- **Texto:** Agora o Bruno mostra os 3 tipos de família diante da herança: quem nunca soube, quem deixa para depois e quem resolve. Descubra qual é o seu, ao vivo.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/tres-grupos-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 150 caracteres
+
+## CPL3-APP-08 · 20:20 · durante o encontro
+
+- **Título:** Escreva EU QUERO no chat ✍️
+- **Texto:** O imposto sobre a herança pode subir, e quem paga é a classe média. Quem está ao vivo agora está resolvendo isso pela família. Entre e escreva EU QUERO no chat.
+- **Botão:** Escrever EU QUERO → https://o.patrimoniobrasil.com.br/eu-quero-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 160 caracteres
+
+## CPL3-APP-09 · 20:30 · durante o encontro
+
+- **Título:** Como começar com o escritório certo
+- **Texto:** Está sendo mostrado agora, ao vivo, o primeiro passo para proteger o patrimônio da sua família: a Sessão de Viabilidade, com os maiores escritórios de holding familiar do país. Entre agora.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/como-comecar-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 189 caracteres
+
+## CPL3-APP-10 · 20:40 · durante o encontro
+
+- **Título:** Condição especial só para quem está ao vivo
+- **Texto:** Neste momento, quem está no último encontro está recebendo uma condição especial para começar. Ela é só para quem estiver ao vivo. Entre agora para não ficar de fora.
+- **Botão:** Ver a condição → https://o.patrimoniobrasil.com.br/condicao-ao-vivo-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 166 caracteres
+
+## CPL3-APP-11 · 20:50 · durante o encontro
+
+- **Título:** Quanto custa proteger a sua família?
+- **Texto:** Essa é a pergunta mais feita, e está sendo respondida agora, ao vivo. Entre, deixe a sua dúvida no chat e veja como dar o primeiro passo ainda hoje.
+- **Botão:** Tirar a minha dúvida → https://o.patrimoniobrasil.com.br/quanto-custa-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 148 caracteres
+
+## CPL3-APP-12 · 21:00 · durante o encontro
+
+- **Título:** Ainda estamos ao vivo 🔴
+- **Texto:** Famílias de todo o Brasil estão garantindo agora a Sessão de Viabilidade. Se você chegou só agora, ainda dá tempo de entrar e aproveitar a condição de quem está ao vivo.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/ainda-ao-vivo-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 169 caracteres
+
+## CPL3-APP-13 · 21:10 · durante o encontro
+
+- **Título:** Casos reais, agora, ao vivo
+- **Texto:** Produtor rural, imóveis de aluguel, doação para os filhos: os especialistas estão mostrando casos reais de famílias como a sua. Entre e veja o que fazer no seu caso.
+- **Botão:** Ver os casos → https://o.patrimoniobrasil.com.br/casos-reais-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 165 caracteres
+
+## CPL3-APP-14 · 21:20 · durante o encontro
+
+- **Título:** Não deixe para depois
+- **Texto:** Quem ama os filhos não deixa a conta para eles. O encontro segue no ar, com a condição especial para quem está ao vivo. Entre agora e dê o primeiro passo.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/nao-deixe-depois-app
+- **Foto:** sem foto (só texto) · **Notificação no celular:** sim · 154 caracteres
+
