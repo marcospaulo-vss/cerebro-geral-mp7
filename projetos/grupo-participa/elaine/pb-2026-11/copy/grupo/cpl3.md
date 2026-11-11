@@ -16,13 +16,13 @@ Tema: **A ferramenta que protege o seu patrimônio de vez.** Último encontro, 1
 | Hora | Peça | Ação do lead | Link | Arte (fundo Artlist) |
 |---|---|---|---|---|
 | 11h | É hoje · o que você viu ontem | comente **EU VOU** | cpl3-grupo-01 | pb_cpl3_hoje_v2 (família na mesa) |
-| 12h30 | Enquete · os 8 elementos | responda a **enquete** | cpl3-grupo-01b | pb_cpl3_enquete_v2 (checklist) |
-| 14h30 | 30 anos, 30 dias | comente **PROTEGER** | cpl3-grupo-02 | pb_cpl3_30dias_v2 (safra trancada) |
-| 17h | Chame quem decide + enquete | reaja **🔥** e responda a **enquete** | cpl3-grupo-03 | pb_cpl3_familia_v2 (casal no sofá) |
-| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl3-grupo-04 | pb_cpl3_1hora_v2 (cofre) |
-| 19h | A sala está aberta | escreva **CHEGUEI** | cpl3-grupo-04b | pb_cpl3_sala_v2 (cofre) |
-| 19h30 | Estamos ao vivo | escreva de onde assiste | cpl3-grupo-05 | pb_cpl3_aovivo_v2 (as chaves) |
-| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl3-grupo-05b | pb_cpl3_aovivo_v2 (as chaves) |
+| 12h30 | Enquete · os 8 elementos | responda a **enquete** | 8-elementos-g | pb_cpl3_enquete_v2 (checklist) |
+| 14h30 | 30 anos, 30 dias | comente **PROTEGER** | 30-dias-g | pb_cpl3_30dias_v2 (safra trancada) |
+| 17h | Chame quem decide + enquete | reaja **🔥** e responda a **enquete** | chame-a-familia-g | pb_cpl3_familia_v2 (casal no sofá) |
+| 18h30 | Falta 1 hora | comente **AGUARDANDO** | falta-1h-g | pb_cpl3_1hora_v2 (cofre) |
+| 19h | A sala está aberta | escreva **CHEGUEI** | sala-aberta-g | pb_cpl3_sala_v2 (cofre) |
+| 19h30 | Estamos ao vivo | escreva de onde assiste | ao-vivo-g | pb_cpl3_aovivo_v2 (as chaves) |
+| 20h15 | Ainda dá tempo (só com ordem) | só entrar | ainda-da-tempo-g | pb_cpl3_aovivo_v2 (as chaves) |
 
 ## CPL3-GRUPO-01 · 11h · É hoje · o que você viu ontem · EU VOU
 
@@ -46,7 +46,7 @@ Hoje, às 19h30, você vê como colocar isso em prática na sua família, passo 
 
 Antes, conta pra gente na enquete aqui embaixo 👇
 
-👉 *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl3-grupo-01b
+👉 *Ative o lembrete:* https://o.patrimoniobrasil.com.br/8-elementos-g
 
 **Enquete:** O que mais importa para você proteger?
 - Que meus filhos não vendam nem briguem
@@ -64,7 +64,7 @@ Nada disso acontece por falta de patrimônio. Acontece por falta de estrutura. E
 
 Hoje, às 19h30, no último encontro, a gente mostra como fazer.
 
-1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl3-grupo-02
+1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/30-dias-g
 
 2️⃣ No chat do vídeo, comente *PROTEGER* 🛡️
 
@@ -76,7 +76,7 @@ Hoje não é dia de assistir sozinho. O que a gente mostra hoje é uma decisão 
 
 Marido, esposa, filhos: quem decide junto com você precisa estar aí.
 
-👉 *Mande este link para essa pessoa:* https://o.patrimoniobrasil.com.br/cpl3-grupo-03
+👉 *Mande este link para essa pessoa:* https://o.patrimoniobrasil.com.br/chame-a-familia-g
 
 Reaja com 🔥 se vocês vão assistir juntos e responda a enquete 👇
 
@@ -92,7 +92,7 @@ Reaja com 🔥 se vocês vão assistir juntos e responda a enquete 👇
 
 Daqui a pouco, o último encontro: o que você precisa fazer, na prática, para proteger o seu patrimônio e continuar no controle.
 
-1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/cpl3-grupo-04
+1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/falta-1h-g
 
 2️⃣ Já deixe no chat do vídeo: *AGUARDANDO* ⏳
 
@@ -104,7 +104,7 @@ Chame quem decide com você e entre agora para pegar do começo.
 
 Escreva *CHEGUEI* no chat da live, para a gente saber que você está aqui.
 
-👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl3-grupo-04b
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/sala-aberta-g
 
 ## CPL3-GRUPO-05 · 19h30 · Estamos ao vivo
 
@@ -114,7 +114,7 @@ Começou o último encontro do Patrimônio Brasil. Agora é o passo a passo para
 
 Entre e escreva no chat *de qual cidade você está assistindo* 📍
 
-👉 https://o.patrimoniobrasil.com.br/cpl3-grupo-05
+👉 https://o.patrimoniobrasil.com.br/ao-vivo-g
 
 ## CPL3-GRUPO-05B · 20h15 · Ainda dá tempo (só com ordem do Marcos Paulo)
 
@@ -122,4 +122,4 @@ Ainda dá tempo ⏱️
 
 O último encontro está no ar, e a parte mais importante ainda vem: o que fazer, na prática, na sua família.
 
-👉 *Entre agora:* https://o.patrimoniobrasil.com.br/cpl3-grupo-05b
+👉 *Entre agora:* https://o.patrimoniobrasil.com.br/ainda-da-tempo-g

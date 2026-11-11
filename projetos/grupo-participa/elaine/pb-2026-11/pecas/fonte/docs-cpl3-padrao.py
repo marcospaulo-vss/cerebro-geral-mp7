@@ -80,7 +80,7 @@ for cod, (canal, hora, arte, st, cta) in P.items():
         tpl, bt, lk, nome = TPL[cod]; tit = f'{cod} · {hora} · {nome}'; e = None; link = L + lk
         copy = api_txt[cod] + f'\n\nRodapé: Para parar mensagens, digite SAIR.\n\nBotão: {bt} → {link}'
     else:
-        ass, pre, corpo = email(cod); tit = E[cod][0]; e = None; link = L + cod.lower()
+        ass, pre, corpo = email(cod); tit = E[cod][0]; e = None; link = L + {'CPL3-EMAIL-01': 'ultimo-dia-e', 'CPL3-EMAIL-02': 'ao-vivo-e'}[cod]
         copy = f'**Assunto:** {ass}\n**Pré-cabeçalho:** {pre}\n\n{corpo}\n\nBotão → {link}'
     ficha = [('Dia', 'quarta, 11/11 · CPL 3 · último encontro (19h30)'), ('Hora', hora), ('Canal', CANAL[canal]), ('Link rastreado', link),
              ('Arte', f'pb_cpl3_{arte}_v2.jpg (fundo Artlist + Bernadete, Anthony e Bruno)'), ('Ação do lead', cta), ('Status', st)] + ([('Template', TPL[cod][0] + ' (Utilidade)')] if canal == 'api' else [])

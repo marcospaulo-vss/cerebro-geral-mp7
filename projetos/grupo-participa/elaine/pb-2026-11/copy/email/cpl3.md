@@ -5,11 +5,13 @@ atualizado: 2026-11-11
 
 # CPL 3 · e-mail (11/11) · ActiveCampaign
 
+Ajuste da Ana Vieira no doc às 10h23 (CPL3-EMAIL-01): "a gente mostra qual é a ferramenta para proteger o seu patrimônio".
+
 Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatura: Time Patrimônio Brasil. Sem "aula", sem "transmissão", sem dizer que é a Dra. Elaine. Antes da live, 2 CTAs: ativar o lembrete e comentar. O e-mail da Sessão de Viabilidade (20h40, CPL3-EMAIL-03) continua o da régua e aguarda o link do checkout.
 
 ## CPL3-EMAIL-01 · 12h · É hoje, o dia mais importante · EU VOU
 
-- Link: https://o.patrimoniobrasil.com.br/cpl3-email-01
+- Link: https://o.patrimoniobrasil.com.br/ultimo-dia-e
 - Arte: pb_cpl3_hoje_v2.jpg
 
 **Assunto:** Ontem, 44%. Hoje, o que fazer para não ser a sua família
@@ -23,7 +25,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 >
 > E você viu que existe outro caminho: tirar o patrimônio do CPF, deixar tudo organizado em nome da família e continuar no controle de tudo, com as chaves na sua mão.
 >
-> **Hoje, às 19h30 (horário de Brasília), é o último encontro do Seminário Patrimônio Brasil. É o dia mais importante: a gente mostra exatamente o que você precisa fazer para proteger o seu patrimônio.**
+> **Hoje, às 19h30 (horário de Brasília), é o último encontro do Seminário Patrimônio Brasil. É o dia mais importante: a gente mostra qual é a ferramenta para proteger o seu patrimônio.**
 >
 > Faça duas coisas agora:
 >
@@ -39,7 +41,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 
 ## CPL3-EMAIL-02 · 19h30 · Começou
 
-- Link: https://o.patrimoniobrasil.com.br/cpl3-email-02
+- Link: https://o.patrimoniobrasil.com.br/ao-vivo-e
 - Arte: pb_cpl3_aovivo_v2.jpg
 
 **Assunto:** %FIRSTNAME%, começou o último encontro
@@ -55,6 +57,6 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 >
 > **[Entrar ao vivo agora]**
 >
-> Se o botão não abrir, copie este link: https://o.patrimoniobrasil.com.br/cpl3-email-02
+> Se o botão não abrir, copie este link: https://o.patrimoniobrasil.com.br/ao-vivo-e
 >
 > Time Patrimônio Brasil
