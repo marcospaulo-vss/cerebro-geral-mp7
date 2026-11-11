@@ -1,29 +1,29 @@
 ---
 tipo: copy
-atualizado: 2026-11-10
+atualizado: 2026-11-11
 ---
 
-# App · CPL 3 (Encontro 3, 11/11) · em revisão
+# App · CPL 3 (Encontro 3, 11/11) · último encontro
 
-Mesmo padrão do CPL 2: só texto, 3 avisos no dia, até 300 caracteres no texto. Tema: a ferramenta que protege o seu patrimônio de vez (último encontro). A oferta não entra no aviso do app; o motivo do dia pode mudar quando o time definir (como a calculadora no CPL 2).
+Refeito em 11/11 às 13h40 (pedido do Marcos Paulo: "as copys do aplicativo de hoje estão prontas? se não, faça"), com o motivo do dia: último encontro, o dia mais importante, a ferramenta para proteger o patrimônio, e a ação no chat (EU VOU, AGUARDANDO, de onde assiste). Foto horizontal 1600 × 900, com fundo do Artlist e Bernadete Cardoso, Anthony Sodré e Bruno Couto. Envio pelo painel do app, com o Marcos Paulo. **Limite do app: 300 caracteres no texto** (273, 223 e 230). O aviso das 12h não saiu, por isso o primeiro foi para as 14h. Links camuflados com final `-app`.
 
-## CPL3-APP-01 · 12h · É hoje
+## CPL3-APP-01 · 14h · É hoje · último encontro
 
 - **Título:** {nome}, hoje é o último encontro 🔴
-- **Texto:** Hoje, às 19h30, é o Encontro 3 do Seminário Patrimônio Brasil: a ferramenta que protege o seu patrimônio de vez. É o último encontro, ao vivo. Ative o lembrete para não perder.
-- **Botão:** Ativar lembrete → https://o.patrimoniobrasil.com.br/cpl3-app-01
-- **Foto:** sem foto · **Notificação no celular:** sim
+- **Texto:** Hoje, às 19h30, é o último encontro do Seminário Patrimônio Brasil, ao vivo no YouTube, com Bernadete Cardoso, Anthony Sodré e Bruno Couto. É o dia mais importante: vamos mostrar qual é a ferramenta para proteger o seu patrimônio. Ative o lembrete e comente EU VOU no chat.
+- **Botão:** Ativar lembrete → https://o.patrimoniobrasil.com.br/ultimo-dia-app
+- **Foto:** `imagens/pb_cpl3_app_hoje.jpg` (Drive 15pqbl0WvXh5H6590-fWoTx-TXJZHT8Ku) · **Notificação no celular:** sim
 
 ## CPL3-APP-02 · 18h30 · Falta 1 hora
 
 - **Título:** Falta 1 hora para o último encontro ⏳
-- **Texto:** Às 19h30: a ferramenta que protege o seu patrimônio de vez. Ative o lembrete e já deixe no chat: AGUARDANDO.
-- **Botão:** Ativar lembrete → https://o.patrimoniobrasil.com.br/cpl3-app-02
-- **Foto:** sem foto · **Notificação no celular:** sim
+- **Texto:** Às 19h30, ao vivo no YouTube: o passo a passo para proteger o seu patrimônio e continuar no controle de tudo. É o último encontro. Chame quem decide com você e assista junto. Ative o lembrete e já deixe no chat: AGUARDANDO.
+- **Botão:** Ativar lembrete → https://o.patrimoniobrasil.com.br/falta-1h-app
+- **Foto:** `imagens/pb_cpl3_app_1hora.jpg` (Drive 1IhsfheMkpfSIC36xmbYKFyS39k7sCol0) · **Notificação no celular:** sim
 
 ## CPL3-APP-03 · 19h30 · Estamos ao vivo
 
 - **Título:** 🔴 Ao vivo agora: o último encontro
-- **Texto:** Começou o Encontro 3 do Seminário Patrimônio Brasil. É o último: entre agora e veja do começo.
-- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/cpl3-app-03
-- **Foto:** sem foto · **Notificação no celular:** sim
+- **Texto:** Começou o último encontro do Seminário Patrimônio Brasil. Bernadete Cardoso, Anthony Sodré e Bruno Couto estão mostrando, agora, a ferramenta para proteger o patrimônio da sua família. Entre e escreva no chat de onde você assiste.
+- **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/ao-vivo-app
+- **Foto:** `imagens/pb_cpl3_app_aovivo.jpg` (Drive 1xPDAuRr1zxrc9jMhx5GNYhCaWwk71IMd) · **Notificação no celular:** sim
