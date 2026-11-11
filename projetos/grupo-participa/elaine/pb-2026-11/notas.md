@@ -315,3 +315,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 
 - 11/11 09h28: troca de nome dos grupos atuais para "DIA 3 - ÚLTIMO DIA - PATRIMÔNIO BRASIL" (VIP: "... BRASIL VIP"), pedido do Marcos Paulo "agora, de forma segura". 10 lotes (5 VIP de 8/7 grupos, 5 GERAL de 7), um número por lote, um por minuto das 9h29 às 9h38. Antigos não mudam.
 - 11/11 09h45: resumo do que foi falado no Encontro 2 (legenda do YouTube) em `cpl/cpl2-o-que-foi-falado.md`; transcrição bruta fora do git.
+- 11/11 09h55: copies novas do CPL 3 (pedido do Marcos Paulo, com base no Encontro 2): grupo (8 peças, ação no chat em todas e 2 enquetes), API (5 templates enviados à Meta, Utilidade) e e-mail (2). 8 artes com fundo do Artlist (6 cenas, 780 créditos, pasta "PB Encontro 3") e Bernadete, Anthony e Bruno; gerador `pecas/fonte/gera-arte-cpl3.js`. Foto dos grupos "ÚLTIMO DIA" (VIP com VIP) em 10 lotes seguros das 9h54 às 10h03.
