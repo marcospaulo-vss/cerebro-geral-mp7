@@ -18579,7 +18579,7 @@
    "palavras": 7462,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/059-as-parabolas-de-jesus-mt-13-1-23-matthew-henry-1662-1714.md",
-   "commit": ""
+   "commit": "5d8879f9"
   }
  ],
  "sem_legenda": {
@@ -18816,16 +18816,19 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "PYbRApFqZl0",
-  "tag": "#MHMT059",
-  "titulo": "As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714)",
+  "msg_id": "OzLrHAFDuZQ",
+  "tag": "#MHMT060",
+  "titulo": "A Parábola do Trigo e do Joio, do Grão de Mostarda, e do Fermento (Mt 13. 24-43) - Matthew Henry",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 104.2,
-  "inicio": "2026-11-11 17:15:02",
-  "etapa": "🚀 Sincronizando Git"
+  "size_mb": 81.9,
+  "inicio": "2026-11-11 17:30:27",
+  "etapa": "⏸️ Pausado pelo Usuário"
  },
- "pausa": null,
+ "pausa": {
+  "motivo": "Pausado pelo usuário",
+  "ate": ""
+ },
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
