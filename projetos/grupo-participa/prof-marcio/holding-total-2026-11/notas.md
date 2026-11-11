@@ -40,8 +40,11 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 - 11/11, 09h41: campanha `holding-total-2026-11-meteorico` criada no SendFlow (pedido dele): limite de 450, modo seguro, só admins falam, criação automática desligada, contas 9725, 1410, 0541, 1203 e 5975, só o 9725 cria. Grupo 1 criado pelo 9725 só com o 1203, mas não entrou na campanha: faltava admin em `group.admins` (`actions-campaign-missing-group-admins`); 1203 posto como admin da campanha. Falta o link do grupo 1 (pelo celular) para importar. Grupo 2 pelo 9725 depois das 10h12 (30 min entre criações).
 - 11/11, 09h50: templates ht33_on_u1 e ht33_on_u2 aprovados como Utilidade (conferido na Infobip).
 - 11/11, 09h50: formulário = matrícula do comprador, https://holdingtotal.com.br/socio/matricula/ (confirma a compra e dá direito a levar um sócio). Links rastreados no Switchy: o.holdingtotal.com.br/ht33-form-api e /ht33-form-email (UTM holding-total-2026-11). Fluxo BVeN7p4UiJjP4r1z com o link, CTA novo (sócio sem pagar nada a mais, botão "Confirmar matrícula") e ligado. E-mail pós-compra pedido na automação 650 do AC, logo depois do webhook; a automação segue inativa.
+- 11/11, 10h: régua do Meteórico M1 (artefato "Envios do Meteórico 1 · HT33", aprovado pelo Arthur, lido por print) na planilha de mensageria: 31 APIs (aba API, linhas 7 a 37: dia 1 qua 11/11 11h30, dia 2 qui 12/11 10h, dia 3 sex 13/11 9h05) e 2 e-mails (aba E-MAIL, linhas 7 e 8, qua 13h); textos e observações na aba TEMPLATES. Nenhum template ht33_m1 está cadastrado na Infobip. As APIs do convite levam a holdingtotal.com.br/oportunidade, que precisa apontar para o grupo do meteórico.
 
 ## Pendências
+
+- Meteórico M1: cadastrar os 31 templates ht33_m1 na Infobip, links rastreados por peça, /oportunidade apontando para o grupo do meteórico, listas e teste no 1203 antes de cada disparo.
 
 - Teste completo no 1203 (templates aprovados em 11/11) e ativação da automação 650.
 - Hotmart → lista 709: falta a integração dos compradores (Victor Hugo).
