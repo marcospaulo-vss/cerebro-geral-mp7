@@ -1516,7 +1516,8 @@
   "uznQN9ymR6g",
   "tCITDwR9EJk",
   "R6LKAjVekSE",
-  "6DgLYsdHSzc"
+  "6DgLYsdHSzc",
+  "9ZjrGVONj8g"
  ],
  "historico": [
   {
@@ -18171,11 +18172,21 @@
    "palavras": 2915,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/025-continuacao-do-sermao-da-montanha-mt-6-5-8-matthew-henry-1662-1714.md",
+   "commit": "b84ba5e4"
+  },
+  {
+   "id": "9ZjrGVONj8g",
+   "tag": "#MHMT026",
+   "titulo": "Continuação do Sermão da Montanha (Mt 6.9-15) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-11 12:59:54",
+   "segundos": 706.3,
+   "palavras": 5221,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/026-continuacao-do-sermao-da-montanha-mt-6-9-15-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "9ZjrGVONj8g": true,
   "cmRzd_192pE": true,
   "tBXfqrJsgl4": true,
   "Au7oaHpB3GM": true,
@@ -18442,13 +18453,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "6DgLYsdHSzc",
-  "tag": "#MHMT025",
-  "titulo": "Continuação do Sermão da Montanha (Mt 6.5-8) - Matthew Henry (1662 - 1714)",
+  "msg_id": "9ZjrGVONj8g",
+  "tag": "#MHMT026",
+  "titulo": "Continuação do Sermão da Montanha (Mt 6.9-15) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 42.0,
-  "inicio": "2026-11-11 12:41:37",
+  "size_mb": 71.3,
+  "inicio": "2026-11-11 12:48:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18456,6 +18467,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 52986,
- "whisper_proc_s": 12529
+ "whisper_audio_s": 55324,
+ "whisper_proc_s": 13219
 }
