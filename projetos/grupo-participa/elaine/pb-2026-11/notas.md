@@ -345,3 +345,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 19h10 · App durante o encontro: 11 docs no Drive (pasta 08 · APP) e 11 linhas na aba APP (linhas 14 a 24, 19h40 a 21h20, REVISÃO), com link e fórmula de cliques.
 - 19h23 · API 19h30: trocada para o template pb_2026_11_cpl3_aovivo_video (vídeo neon no topo, aprovado 18h24), ok do Marcos Paulo. Na API vai como vídeo (template não tem GIF). Teste 1203 às 19h23 aceito. Agendador segue: teste 19h25, envio 19h30.
 - 19h25 · API 19h30: voltou para o template com a imagem (pb_2026_11_cpl3_aovivo) a pedido do Marcos Paulo. Teste 1203 com a imagem às 19h25 aceito.
+- 19h42 · Grupos VIP e GERAL: foto da live das 19h40 (745 assistindo) + copy JÁ COMEÇOU, mais de 700 ao vivo, link mais-de-700-g (novo no Switchy), contas 3994, 5975 e 1410. Linha 78 da aba GRUPO.
