@@ -314,3 +314,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 10/11 21:18: obrigado nos grupos atuais antecipado para agora a pedido do Marcos Paulo ("mande agora"). Agendamento das 21h45 cancelado e recriado sem horário (nunca resume).
 
 - 11/11 09h28: troca de nome dos grupos atuais para "DIA 3 - ÚLTIMO DIA - PATRIMÔNIO BRASIL" (VIP: "... BRASIL VIP"), pedido do Marcos Paulo "agora, de forma segura". 10 lotes (5 VIP de 8/7 grupos, 5 GERAL de 7), um número por lote, um por minuto das 9h29 às 9h38. Antigos não mudam.
+- 11/11 09h45: resumo do que foi falado no Encontro 2 (legenda do YouTube) em `cpl/cpl2-o-que-foi-falado.md`; transcrição bruta fora do git.
