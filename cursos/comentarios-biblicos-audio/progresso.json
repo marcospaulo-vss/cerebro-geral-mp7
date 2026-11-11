@@ -1544,7 +1544,8 @@
   "N0H9R33oJOk",
   "GWjZbERTxcs",
   "0mx_2HUWNvc",
-  "UPdc5F2eVy0"
+  "UPdc5F2eVy0",
+  "bReMDvuLaZI"
  ],
  "historico": [
   {
@@ -18507,11 +18508,21 @@
    "palavras": 4541,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/053-o-convite-de-cristo-as-almas-oprimidas-mt-11-25-30-matthew-henry-1662-.md",
+   "commit": "53bfb054"
+  },
+  {
+   "id": "bReMDvuLaZI",
+   "tag": "#MHMT054",
+   "titulo": "Cristo Defende os Seus Discípulos (Mt 12.1-13) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 16:55:26",
+   "segundos": 360.0,
+   "palavras": 3533,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/054-cristo-defende-os-seus-discipulos-mt-12-1-13-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "bReMDvuLaZI": true,
   "aodaefjpNpo": true,
   "fPHFjseiCjo": true,
   "SCcPDi0WyNM": true,
@@ -18750,13 +18761,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "UPdc5F2eVy0",
-  "tag": "#MHMT053",
-  "titulo": "O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (1662 - 1714)",
+  "msg_id": "bReMDvuLaZI",
+  "tag": "#MHMT054",
+  "titulo": "Cristo Defende os Seus Discípulos (Mt 12.1-13) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 62.1,
-  "inicio": "2026-11-11 16:41:48",
+  "size_mb": 48.1,
+  "inicio": "2026-11-11 16:49:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18764,6 +18775,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 96244,
- "whisper_proc_s": 25833
+ "whisper_audio_s": 97822,
+ "whisper_proc_s": 26161
 }
