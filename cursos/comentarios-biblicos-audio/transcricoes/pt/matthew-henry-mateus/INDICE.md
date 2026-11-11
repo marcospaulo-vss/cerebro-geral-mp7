@@ -52,7 +52,7 @@ atualizado: 2026-11-11
 | 41 | [Cristo Cura um Paralítico (Mt 9.1-8) - Matthew Henry (1662 - 1714)](041-cristo-cura-um-paralitico-mt-9-1-8-matthew-henry-1662-1714.md) | 18:22 | 2.354 | Whisper local (large-v3-turbo) |
 | 42 | [O Chamado de Mateus (Mt 9.9-13) - Matthew Henry (1662 - 1714)](042-o-chamado-de-mateus-mt-9-9-13-matthew-henry-1662-1714.md) | 21:56 | 2.757 | Whisper local (large-v3-turbo) |
 | 43 | [A Resposta de Cristo aos Discípulos de João (Mt 9.14-17) - Matthew Henry (1662 - 1714)](043-a-resposta-de-cristo-aos-discipulos-de-joao-mt-9-14-17-matthew-henry-1.md) | 18:21 | 2.254 | Whisper local (large-v3-turbo) |
-| 44 | A Ressurreição da Filha de um Chefe (Mt 9.18-26) - Matthew Henry (1662 -  1714) | 25:59 | na fila | |
+| 44 | [A Ressurreição da Filha de um Chefe (Mt 9.18-26) - Matthew Henry (1662 -  1714)](044-a-ressurreicao-da-filha-de-um-chefe-mt-9-18-26-matthew-henry-1662-1714.md) | 25:59 | 3.384 | Whisper local (large-v3-turbo) |
 | 45 | Dois Cegos e Um Mudo são Curados (Mt 9.27-34) - Matthew Henry (1662 - 1714) | 20:45 | na fila | |
 | 46 | Jesus Prega por todo o País (Mt 9.35-38) - Matthew Henry (1662 - 1714) | 16:29 | na fila | |
 | 47 | Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714) | 17:30 | na fila | |

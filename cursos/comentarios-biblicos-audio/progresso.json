@@ -1534,7 +1534,8 @@
   "-3eTD8-Gvvg",
   "tJhr2aVqYWM",
   "eWLK6n-Y81A",
-  "jRDVUCzmX7w"
+  "jRDVUCzmX7w",
+  "V5pVglGKQBQ"
  ],
  "historico": [
   {
@@ -18387,11 +18388,21 @@
    "palavras": 2254,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/043-a-resposta-de-cristo-aos-discipulos-de-joao-mt-9-14-17-matthew-henry-1.md",
+   "commit": "c6fab6c1"
+  },
+  {
+   "id": "V5pVglGKQBQ",
+   "tag": "#MHMT044",
+   "titulo": "A Ressurreição da Filha de um Chefe (Mt 9.18-26) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-11 14:47:42",
+   "segundos": 328.9,
+   "palavras": 3384,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/044-a-ressurreicao-da-filha-de-um-chefe-mt-9-18-26-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "V5pVglGKQBQ": true,
   "9BGE1T_kFG8": true,
   "QoP6hEky85M": true,
   "niqFvznAXCE": true,
@@ -18640,13 +18651,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "jRDVUCzmX7w",
-  "tag": "#MHMT043",
-  "titulo": "A Resposta de Cristo aos Discípulos de João (Mt 9.14-17) - Matthew Henry (1662 - 1714)",
+  "msg_id": "V5pVglGKQBQ",
+  "tag": "#MHMT044",
+  "titulo": "A Ressurreição da Filha de um Chefe (Mt 9.18-26) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 33.6,
-  "inicio": "2026-11-11 14:38:38",
+  "size_mb": 47.6,
+  "inicio": "2026-11-11 14:42:13",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18654,6 +18665,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 77391,
- "whisper_proc_s": 18618
+ "whisper_audio_s": 78950,
+ "whisper_proc_s": 18935
 }
