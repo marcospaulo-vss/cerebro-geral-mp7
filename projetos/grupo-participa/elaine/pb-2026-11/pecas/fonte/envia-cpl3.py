@@ -12,7 +12,8 @@ PECAS = {'hoje': ('pb_2026_11_cpl3_hoje', 'pb_cpl3_hoje_v2.jpg', 'pb-2026-11-cpl
          '1hora': ('pb_2026_11_cpl3_1hora', 'pb_cpl3_1hora_v3.jpg', 'pb-2026-11-cpl3-1hora', 'pb-2026-11-cpl3-1hora'),
          'aovivo': ('pb_2026_11_cpl3_aovivo', 'pb_cpl3_aovivo_v3.jpg', 'pb-2026-11-cpl3-aovivo', 'pb-2026-11-cpl3-aovivo'),
          'tempo': ('pb_2026_11_cpl3_tempo', 'pb_cpl3_tempo_v3.jpg', 'pb-2026-11-cpl3-tempo', 'pb-2026-11-cpl3-tempo'),
-         'tempo2': ('pb_2026_11_cpl3_tempo2', 'pb_cpl3_tempo_v3.jpg', 'pb-2026-11-cpl3-tempo2', 'pb-2026-11-cpl3-tempo2')}
+         'tempo2': ('pb_2026_11_cpl3_tempo2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/37b3de2e-ee64-4a1e-9fea-cf5da79be988/pb-holding-familiar-revelado.jpg',  # 11/11 20h15: arte da holding familiar revelada (a mesma dos grupos), pedido do Marcos Paulo
+         'pb-2026-11-cpl3-tempo2', 'pb-2026-11-cpl3-tempo2')}
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
 IMG = ARTE if ARTE.startswith('http') else G + ARTE
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
