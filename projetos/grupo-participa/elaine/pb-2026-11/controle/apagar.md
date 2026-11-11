@@ -68,3 +68,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 10/11 15h50: 7 docs antigos do app (CPL1-APP-01, CPL2-APP-01 a 03, CPL3-APP-01 a 03, versão só texto) movidos para APAGAR no Drive; substituídos pelos novos com foto.
 
 - 11/11 10h: 7 docs de grupo do CPL 3 com emoji quebrado (subidos às 10h00) movidos para APAGAR no Drive, substituídos pelos docs com o emoji como imagem.
+- 11/11 10h20: v1 do CPL 3 movida para APAGAR no Drive (15 docs e 8 artes pb_cpl3_*.jpg), substituída pela v2 (sem logo, sem pílula, CTA só no chat).

@@ -10,7 +10,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 ## CPL3-EMAIL-01 · 12h · É hoje, o dia mais importante · EU VOU
 
 - Link: https://o.patrimoniobrasil.com.br/cpl3-email-01
-- Arte: pb_cpl3_hoje.jpg
+- Arte: pb_cpl3_hoje_v2.jpg
 
 **Assunto:** Ontem, 44%. Hoje, o que fazer para não ser a sua família
 **Pré-cabeçalho:** Último encontro, hoje às 19h30: o passo a passo para proteger o seu patrimônio.
@@ -40,7 +40,7 @@ Toda a base de inscritos (listas 667, 668 e 669), sem quem já comprou. Assinatu
 ## CPL3-EMAIL-02 · 19h30 · Começou
 
 - Link: https://o.patrimoniobrasil.com.br/cpl3-email-02
-- Arte: pb_cpl3_aovivo.jpg
+- Arte: pb_cpl3_aovivo_v2.jpg
 
 **Assunto:** %FIRSTNAME%, começou o último encontro
 **Pré-cabeçalho:** O passo a passo para proteger o seu patrimônio, ao vivo agora.

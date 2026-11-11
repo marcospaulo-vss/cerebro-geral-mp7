@@ -8,21 +8,21 @@ atualizado: 2026-11-11
 Pedido do Marcos Paulo (11/11, 9h50): copies novas a partir do que foi dito no Encontro 2 ([resumo](../../cpl/cpl2-o-que-foi-falado.md)).
 - O motivo do dia: **é hoje, o dia mais importante. A gente mostra exatamente o que você precisa fazer para proteger o seu patrimônio.**
 - Mesma dinâmica do CPL 2: o lead sempre faz uma ação no chat (palavra diferente em cada peça), e há enquetes.
-- Artes com fundo do Artlist e as pessoas da noite: Bernadete Cardoso, Anthony Sodré e Bruno Couto.
+- Artes (v2, ajuste do Marcos Paulo às 10h30: sem logo e sem pílula, frase nova na primeira, só a ação no chat como CTA) com fundo do Artlist e as pessoas da noite: Bernadete Cardoso, Anthony Sodré e Bruno Couto.
 - Proibido: "aula", "transmissão" (é "encontro"), dizer que é a Dra. Elaine.
 
 Tema: **A ferramenta que protege o seu patrimônio de vez.** Último encontro, 19h30. Links `cpl3-grupo-*`.
 
 | Hora | Peça | Ação do lead | Link | Arte (fundo Artlist) |
 |---|---|---|---|---|
-| 11h | É hoje · o que você viu ontem | comente **EU VOU** | cpl3-grupo-01 | pb_cpl3_hoje (família na mesa) |
-| 12h30 | Enquete · os 8 elementos | responda a **enquete** | cpl3-grupo-01b | pb_cpl3_enquete (checklist) |
-| 14h30 | 30 anos, 30 dias | comente **PROTEGER** | cpl3-grupo-02 | pb_cpl3_30dias (safra trancada) |
-| 17h | Chame quem decide + enquete | reaja **🔥** e responda a **enquete** | cpl3-grupo-03 | pb_cpl3_familia (casal no sofá) |
-| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl3-grupo-04 | pb_cpl3_1hora (cofre) |
-| 19h | A sala está aberta | escreva **CHEGUEI** | cpl3-grupo-04b | pb_cpl3_sala (cofre) |
-| 19h30 | Estamos ao vivo | escreva de onde assiste | cpl3-grupo-05 | pb_cpl3_aovivo (as chaves) |
-| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl3-grupo-05b | pb_cpl3_aovivo (as chaves) |
+| 11h | É hoje · o que você viu ontem | comente **EU VOU** | cpl3-grupo-01 | pb_cpl3_hoje_v2 (família na mesa) |
+| 12h30 | Enquete · os 8 elementos | responda a **enquete** | cpl3-grupo-01b | pb_cpl3_enquete_v2 (checklist) |
+| 14h30 | 30 anos, 30 dias | comente **PROTEGER** | cpl3-grupo-02 | pb_cpl3_30dias_v2 (safra trancada) |
+| 17h | Chame quem decide + enquete | reaja **🔥** e responda a **enquete** | cpl3-grupo-03 | pb_cpl3_familia_v2 (casal no sofá) |
+| 18h30 | Falta 1 hora | comente **AGUARDANDO** | cpl3-grupo-04 | pb_cpl3_1hora_v2 (cofre) |
+| 19h | A sala está aberta | escreva **CHEGUEI** | cpl3-grupo-04b | pb_cpl3_sala_v2 (cofre) |
+| 19h30 | Estamos ao vivo | escreva de onde assiste | cpl3-grupo-05 | pb_cpl3_aovivo_v2 (as chaves) |
+| 20h15 | Ainda dá tempo (só com ordem) | só entrar | cpl3-grupo-05b | pb_cpl3_aovivo_v2 (as chaves) |
 
 ## CPL3-GRUPO-01 · 11h · É hoje · o que você viu ontem · EU VOU
 

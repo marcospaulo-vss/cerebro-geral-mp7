@@ -12,11 +12,11 @@ Pedido do Marcos Paulo (11/11, 9h50): copies novas a partir do Encontro 2. O mot
 
 | Hora | Peça | Template | Botão | Link | Arte |
 |---|---|---|---|---|---|
-| 12h | É hoje, o dia mais importante | pb_2026_11_cpl3_hoje | Ativar o lembrete | cpl3-api-01 | pb_cpl3_hoje (comente EU VOU) |
-| 18h30 | Falta 1 hora | pb_2026_11_cpl3_1hora | Ativar o lembrete | cpl3-api-02 | pb_cpl3_1hora (comente AGUARDANDO) |
-| 19h30 | Começou | pb_2026_11_cpl3_aovivo | Acessar | cpl3-api-03 | pb_cpl3_aovivo |
-| 20h | Ainda dá tempo | pb_2026_11_cpl3_tempo | Acessar | cpl3-api-04 | pb_cpl3_tempo |
-| 20h15 | Ainda dá tempo · 2ª vez | pb_2026_11_cpl3_tempo2 | Acessar | cpl3-api-05 | pb_cpl3_tempo |
+| 12h | É hoje, o dia mais importante | pb_2026_11_cpl3_hoje | Ativar o lembrete | cpl3-api-01 | pb_cpl3_hoje_v2 (comente EU VOU) |
+| 18h30 | Falta 1 hora | pb_2026_11_cpl3_1hora | Ativar o lembrete | cpl3-api-02 | pb_cpl3_1hora_v2 (comente AGUARDANDO) |
+| 19h30 | Começou | pb_2026_11_cpl3_aovivo | Acessar | cpl3-api-03 | pb_cpl3_aovivo_v2 |
+| 20h | Ainda dá tempo | pb_2026_11_cpl3_tempo | Acessar | cpl3-api-04 | pb_cpl3_tempo_v2 |
+| 20h15 | Ainda dá tempo · 2ª vez | pb_2026_11_cpl3_tempo2 | Acessar | cpl3-api-05 | pb_cpl3_tempo_v2 |
 
 ## CPL3-API-01 · 12h · É hoje · pb_2026_11_cpl3_hoje
 
