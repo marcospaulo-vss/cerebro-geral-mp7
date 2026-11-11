@@ -1533,7 +1533,8 @@
   "cabsccJrV5M",
   "-3eTD8-Gvvg",
   "tJhr2aVqYWM",
-  "eWLK6n-Y81A"
+  "eWLK6n-Y81A",
+  "jRDVUCzmX7w"
  ],
  "historico": [
   {
@@ -18375,11 +18376,21 @@
    "palavras": 2757,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/042-o-chamado-de-mateus-mt-9-9-13-matthew-henry-1662-1714.md",
+   "commit": "ae24e1a8"
+  },
+  {
+   "id": "jRDVUCzmX7w",
+   "tag": "#MHMT043",
+   "titulo": "A Resposta de Cristo aos Discípulos de João (Mt 9.14-17) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 14:42:02",
+   "segundos": 203.8,
+   "palavras": 2254,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/043-a-resposta-de-cristo-aos-discipulos-de-joao-mt-9-14-17-matthew-henry-1.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "jRDVUCzmX7w": true,
   "V5pVglGKQBQ": true,
   "9BGE1T_kFG8": true,
   "QoP6hEky85M": true,
@@ -18629,13 +18640,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "eWLK6n-Y81A",
-  "tag": "#MHMT042",
-  "titulo": "O Chamado de Mateus (Mt 9.9-13) - Matthew Henry (1662 - 1714)",
+  "msg_id": "jRDVUCzmX7w",
+  "tag": "#MHMT043",
+  "titulo": "A Resposta de Cristo aos Discípulos de João (Mt 9.14-17) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 40.1,
-  "inicio": "2026-11-11 14:34:02",
+  "size_mb": 33.6,
+  "inicio": "2026-11-11 14:38:38",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18643,6 +18654,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 76290,
- "whisper_proc_s": 18424
+ "whisper_audio_s": 77391,
+ "whisper_proc_s": 18618
 }
