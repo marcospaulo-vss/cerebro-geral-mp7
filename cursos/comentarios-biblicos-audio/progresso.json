@@ -1538,7 +1538,8 @@
   "V5pVglGKQBQ",
   "9BGE1T_kFG8",
   "QoP6hEky85M",
-  "niqFvznAXCE"
+  "niqFvznAXCE",
+  "27W36ORkMNc"
  ],
  "historico": [
   {
@@ -18435,11 +18436,21 @@
    "palavras": 2227,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/047-os-apostolos-sao-enviados-mt-10-1-4-matthew-henry-1662-1714.md",
+   "commit": "a3ec5cc1"
+  },
+  {
+   "id": "27W36ORkMNc",
+   "tag": "#MHMT048",
+   "titulo": "Instruções aos Apóstolos (Mt 10.5-15) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 15:07:19",
+   "segundos": 397.9,
+   "palavras": 3928,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/048-instrucoes-aos-apostolos-mt-10-5-15-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "27W36ORkMNc": true,
   "y99kJoV3waU": true,
   "N0H9R33oJOk": true,
   "GWjZbERTxcs": true,
@@ -18684,13 +18695,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "niqFvznAXCE",
-  "tag": "#MHMT047",
-  "titulo": "Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714)",
+  "msg_id": "27W36ORkMNc",
+  "tag": "#MHMT048",
+  "titulo": "Instruções aos Apóstolos (Mt 10.5-15) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 32.0,
-  "inicio": "2026-11-11 14:57:23",
+  "size_mb": 56.3,
+  "inicio": "2026-11-11 15:00:42",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18698,6 +18709,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 82234,
- "whisper_proc_s": 19646
+ "whisper_audio_s": 84080,
+ "whisper_proc_s": 20026
 }
