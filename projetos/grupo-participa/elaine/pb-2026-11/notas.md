@@ -312,3 +312,5 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 10/11 20h10: última API da noite (tempo2) antecipada de 20h15 a pedido do Marcos Paulo. Teste 1203 às 20h05; 18.309 aceitos (VIP 9.290, GERAL 9.019) até 20h16, zero rejeitados. Noite CPL 2 de API encerrada: 4 peças, cerca de 73 mil envios.
 - 10/11 21h15: pedido do Marcos Paulo ("cancele os próximos disparos de atuais e antigos, só mande o de obrigado nos grupos atuais"). Canceladas as 6 ações das 21h45 (obrigado em VIP, GERAL e nas 4 campanhas antigas). O obrigado foi recriado só em VIP e GERAL, 21h45, pela 0541, 5 a 10 s entre grupos. Calculadora 20h40 e 20h45 marcadas como canceladas.
 - 10/11 21:18: obrigado nos grupos atuais antecipado para agora a pedido do Marcos Paulo ("mande agora"). Agendamento das 21h45 cancelado e recriado sem horário (nunca resume).
+
+- 11/11 09h28: troca de nome dos grupos atuais para "DIA 3 - ÚLTIMO DIA - PATRIMÔNIO BRASIL" (VIP: "... BRASIL VIP"), pedido do Marcos Paulo "agora, de forma segura". 10 lotes (5 VIP de 8/7 grupos, 5 GERAL de 7), um número por lote, um por minuto das 9h29 às 9h38. Antigos não mudam.
