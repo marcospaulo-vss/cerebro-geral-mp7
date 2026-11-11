@@ -1509,7 +1509,8 @@
   "Fb9wtuVPsO0",
   "CVGIYyJ6A_w",
   "7ghYbu-EAI0",
-  "ZMtbjsENbMc"
+  "ZMtbjsENbMc",
+  "J5XN4Z2CRzc"
  ],
  "historico": [
   {
@@ -18087,11 +18088,21 @@
    "palavras": 2035,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/018-continuacao-do-sermao-da-montanha-mt-5-17-20-matthew-henry-1662-1714.md",
+   "commit": "3c437d9e"
+  },
+  {
+   "id": "J5XN4Z2CRzc",
+   "tag": "#MHMT019",
+   "titulo": "Continuação do Sermão da Montanha (Mt 5.21-26) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 12:24:07",
+   "segundos": 306.2,
+   "palavras": 3120,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/019-continuacao-do-sermao-da-montanha-mt-5-21-26-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "J5XN4Z2CRzc": true,
   "PdKHSU4UjVc": true,
   "hmHiBlVdqVo": true,
   "uznQN9ymR6g": true,
@@ -18365,13 +18376,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "ZMtbjsENbMc",
-  "tag": "#MHMT018",
-  "titulo": "Continuação do Sermão da Montanha (Mt 5.17-20) - Matthew Henry (1662 -  1714)",
+  "msg_id": "J5XN4Z2CRzc",
+  "tag": "#MHMT019",
+  "titulo": "Continuação do Sermão da Montanha (Mt 5.21-26) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 27.4,
-  "inicio": "2026-11-11 12:15:19",
+  "size_mb": 42.5,
+  "inicio": "2026-11-11 12:19:01",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18379,6 +18390,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 45778,
- "whisper_proc_s": 10937
+ "whisper_audio_s": 47170,
+ "whisper_proc_s": 11225
 }
