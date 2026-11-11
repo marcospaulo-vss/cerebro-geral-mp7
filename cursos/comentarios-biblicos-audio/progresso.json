@@ -1524,7 +1524,8 @@
   "zrjQpKyX0Ls",
   "jZheg7Fy1KQ",
   "qHA3CSJYC20",
-  "dOaCMiFjvDA"
+  "dOaCMiFjvDA",
+  "95hkrHHfvwQ"
  ],
  "historico": [
   {
@@ -18267,11 +18268,21 @@
    "palavras": 1953,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/033-continuacao-do-sermao-da-montanha-mt-7-15-20-matthew-henry-1662-1714.md",
+   "commit": "818822ee"
+  },
+  {
+   "id": "95hkrHHfvwQ",
+   "tag": "#MHMT034",
+   "titulo": "Continuação do Sermão da Montanha (Mt 7.21-29) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-11 13:55:52",
+   "segundos": 618.3,
+   "palavras": 4285,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/034-continuacao-do-sermao-da-montanha-mt-7-21-29-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "95hkrHHfvwQ": true,
   "hID98tBnVv4": true,
   "YexsyaM9Zbs": true,
   "UmGs944yJII": true,
@@ -18530,13 +18541,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "dOaCMiFjvDA",
-  "tag": "#MHMT033",
-  "titulo": "Continuação do Sermão da Montanha (Mt 7.15-20) - Matthew Henry (1662 - 1714)",
+  "msg_id": "95hkrHHfvwQ",
+  "tag": "#MHMT034",
+  "titulo": "Continuação do Sermão da Montanha (Mt 7.21-29) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 29.2,
-  "inicio": "2026-11-11 13:41:59",
+  "size_mb": 60.6,
+  "inicio": "2026-11-11 13:45:34",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18544,6 +18555,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 64465,
- "whisper_proc_s": 15425
+ "whisper_audio_s": 66452,
+ "whisper_proc_s": 16028
 }
