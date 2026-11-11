@@ -1527,7 +1527,8 @@
   "dOaCMiFjvDA",
   "95hkrHHfvwQ",
   "hID98tBnVv4",
-  "YexsyaM9Zbs"
+  "YexsyaM9Zbs",
+  "UmGs944yJII"
  ],
  "historico": [
   {
@@ -18303,11 +18304,21 @@
    "palavras": 4832,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/036-cristo-cura-o-servo-do-centuriao-mt-8-5-13-matthew-henry-1662-1714.md",
+   "commit": "f8ac11ab"
+  },
+  {
+   "id": "UmGs944yJII",
+   "tag": "#MHMT037",
+   "titulo": "A Cura da Sogra de Pedro (Mt 8.14-17) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 14:14:53",
+   "segundos": 247.6,
+   "palavras": 1357,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/037-a-cura-da-sogra-de-pedro-mt-8-14-17-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "UmGs944yJII": true,
   "k1hy4qagwUU": true,
   "cabsccJrV5M": true,
   "-3eTD8-Gvvg": true,
@@ -18563,13 +18574,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "YexsyaM9Zbs",
-  "tag": "#MHMT036",
-  "titulo": "Cristo Cura o Servo do Centurião (Mt 8.5-13) - Matthew Henry (1662 - 1714)",
+  "msg_id": "UmGs944yJII",
+  "tag": "#MHMT037",
+  "titulo": "A Cura da Sogra de Pedro (Mt 8.14-17) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 69.4,
-  "inicio": "2026-11-11 14:00:32",
+  "size_mb": 20.1,
+  "inicio": "2026-11-11 14:10:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18577,6 +18588,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 69728,
- "whisper_proc_s": 16866
+ "whisper_audio_s": 70388,
+ "whisper_proc_s": 17108
 }
