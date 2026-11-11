@@ -1,0 +1,101 @@
+// Artes do HT33 (Holding Total) no visual do site: fundo escuro, laranja #FE7413 com neon, Montserrat + Playfair itálica.
+// Uso (da raiz do repo): node projetos/grupo-participa/prof-marcio/holding-total-2026-11/pecas/fonte/gera-arte-ht.js [id ...]
+// Sem id, gera todas. Saída: pecas/artes/<id>.jpg (1080x1350). Identidade: marca/holding-total/README.md.
+const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
+const RAIZ = path.resolve(__dirname, '../../../../../..');
+const PROJ = path.resolve(__dirname, '..', '..');
+const FOTOS = path.join(RAIZ, 'projetos/grupo-participa/prof-marcio/referencias/fotos');
+const LOGO = path.join(RAIZ, 'marca/holding-total/logo-ht-fundo-escuro.png');
+const OUT = path.join(PROJ, 'pecas/artes');
+const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const url = (f) => 'file://' + f;
+
+const CSS = `
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,800;1,900&display=block');
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;background:#0A0A0B;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff}
+.o{color:#FE7413}
+.ita{font-family:'Playfair Display',serif;font-style:italic;font-weight:900;color:#FE7413}
+.btn{display:inline-block;background:#FE7413;color:#111;font-weight:800;font-size:38px;letter-spacing:.5px;padding:30px 64px;border-radius:999px;box-shadow:0 10px 40px rgba(254,116,19,.35)}
+.kick{font-weight:600;font-size:30px;letter-spacing:9px;text-transform:uppercase;color:#e9e9e9}
+.logo{height:72px}
+`;
+
+// 1 e 3: foto em cima com arco de neon, texto embaixo (mesma linha da arte aprovada ht33_on_grupo).
+function empilhada(o) {
+  return `<html><head><meta charset="utf-8"><style>${CSS}
+  .foto{position:absolute;left:0;top:0;width:1080px;height:860px;background:url('${url(o.foto)}') ${o.pos || 'center 18%'}/cover no-repeat}
+  .foto:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,0) 35%,rgba(10,10,11,.65) 78%,#0A0A0B 100%)}
+  .arco{position:absolute;left:50%;top:${o.arcoTop || 40}px;width:1240px;height:1240px;margin-left:-620px;border-radius:50%;border:7px solid #FE7413;
+        box-shadow:0 0 28px 6px rgba(254,116,19,.85),inset 0 0 28px 6px rgba(254,116,19,.55);clip-path:inset(0 0 52% 0)}
+  .logo{position:absolute;left:50%;transform:translateX(-50%);top:${o.logoTop || 690}px;height:64px}
+  .txt{position:absolute;left:0;right:0;top:${o.txtTop || 770}px;text-align:center;padding:0 50px}
+  h1{font-weight:900;font-size:${o.h1 || 104}px;line-height:1;letter-spacing:-1px;margin-top:22px}
+  .ita{font-size:${o.ita || 118}px;line-height:1;display:block;margin-top:-2px}
+  .linha{font-weight:700;font-size:44px;margin-top:26px}
+  .sub{font-weight:400;font-size:33px;color:#d8d8d8;margin-top:16px;line-height:1.35}
+  .cta{position:absolute;left:0;right:0;bottom:70px;text-align:center}
+  </style></head><body>
+  <div class="foto"></div><div class="arco"></div>${o.logo ? `<img class="logo" src="${url(LOGO)}">` : ''}
+  <div class="txt"><div class="kick">${o.kick}</div><h1>${o.h1t}</h1><span class="ita">${o.itat}</span>
+  <div class="linha">${o.linha}</div><div class="sub">${o.sub}</div></div>
+  <div class="cta"><span class="btn">${o.cta}</span></div></body></html>`;
+}
+
+// 2: recorte do Marcio à direita, curva de neon atrás, texto à esquerda (linha da dobra do site).
+function dividida(o) {
+  return `<html><head><meta charset="utf-8"><style>${CSS}
+  body{background:radial-gradient(ellipse 70% 60% at 78% 45%,#2a1d14 0%,#121112 55%,#0A0A0B 100%)}
+  svg{position:absolute;inset:0}
+  .marcio{position:absolute;right:-40px;bottom:0;height:1180px;filter:drop-shadow(0 0 40px rgba(0,0,0,.6))}
+  .sombra{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(10,10,11,0),#0A0A0B 85%)}
+  .logo{position:absolute;left:60px;top:58px}
+  .txt{position:absolute;left:60px;top:230px;width:500px}
+  .ano{font-family:'Playfair Display',serif;font-style:italic;font-weight:900;font-size:190px;line-height:.9;color:#FE7413;text-shadow:0 0 30px rgba(254,116,19,.35)}
+  h1{font-weight:900;font-size:66px;line-height:1.04;text-transform:uppercase;margin-top:18px}
+  .sub{font-weight:500;font-size:31px;line-height:1.4;color:#e2e2e2;margin-top:28px}
+  .pill{display:inline-block;margin-top:30px;border:2px solid #FE7413;color:#FE7413;font-weight:700;font-size:26px;letter-spacing:2px;padding:14px 24px;border-radius:999px;text-transform:uppercase;white-space:nowrap}
+  .cta{position:absolute;left:60px;bottom:78px}
+  </style></head><body>
+  <svg width="1080" height="1350" viewBox="0 0 1080 1350"><defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <path d="M1110 40 C 900 260, 560 330, 640 640 S 1000 1000, 760 1390" fill="none" stroke="#FE7413" stroke-width="6" filter="url(#g)"/></svg>
+  <img class="marcio" src="${url(o.foto)}"><div class="sombra"></div><img class="logo" src="${url(LOGO)}">
+  <div class="txt"><div class="ano">${o.ano}</div><h1>${o.h1t}</h1><div class="sub">${o.sub}</div><div class="pill">${o.pill}</div></div>
+  <div class="cta"><span class="btn">${o.cta}</span></div></body></html>`;
+}
+
+const ARTES = {
+  // Meteórico M1: convite para o grupo da sexta (mistério total). Foto: mãos juntas, olhar firme.
+  ht33_m1_convite: () => empilhada({
+    foto: path.join(FOTOS, 'DSC01741.jpg'), pos: 'center 14%',
+    kick: 'Sexta-feira · 13 de novembro', h1t: 'OPORTUNIDADE', itat: '2027',
+    linha: 'Um dia só, das <span class="o">9h às 19h</span>', sub: 'Exclusiva para quem estiver no meu grupo de WhatsApp',
+    cta: 'QUERO ENTRAR NO GRUPO', ita: 150, h1: 112, txtTop: 700,
+  }),
+  // Meteórico M1: tese do ano (reforma tributária). Recorte pensativo à direita.
+  ht33_m1_2027: () => dividida({
+    foto: path.join(FOTOS, 'DSC01705_t.png'), ano: '2027',
+    h1t: 'pode ser o melhor ano do seu escritório',
+    sub: 'Com a reforma tributária, muitos vão chorar e outros vão vender lenços. Na sexta, <b class="o">13/11, às 9h</b>, eu abro uma oportunidade única.',
+    pill: 'Só no grupo · um dia só', cta: 'QUERO ENTRAR NO GRUPO',
+  }),
+  // Holding Total: imersão + matrícula com a vaga do sócio. Foto: braços cruzados.
+  ht33_imersao_socio: () => empilhada({
+    foto: path.join(FOTOS, 'DSC01660.jpg'), pos: 'center 16%',
+    kick: 'Seu ingresso leva um sócio', h1t: 'IMERSÃO ONLINE', itat: 'Holding Total',
+    linha: '20, 21 e 22 <span class="o">de novembro</span> · ao vivo', sub: 'Confirme a sua matrícula e leve o seu sócio,<br>sem pagar nada a mais.',
+    cta: 'CONFIRMAR MINHA MATRÍCULA', txtTop: 700, h1: 88, ita: 112,
+  }),
+};
+
+fs.mkdirSync(OUT, { recursive: true });
+const ids = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(ARTES);
+for (const id of ids) {
+  const html = path.join(OUT, `.${id}.html`), png = path.join(OUT, `.${id}@2x.png`), jpg = path.join(OUT, `${id}.jpg`);
+  fs.writeFileSync(html, ARTES[id]());
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=1080,1350',
+    '--force-device-scale-factor=2', '--virtual-time-budget=15000', '--screenshot=' + png, 'file://' + html], { stdio: 'ignore' });
+  execFileSync('sips', ['-z', '1350', '1080', '-s', 'format', 'jpeg', '-s', 'formatOptions', '90', png, '--out', jpg], { stdio: 'ignore' });
+  fs.unlinkSync(png); fs.unlinkSync(html);
+  console.log('arte', jpg);
+}
