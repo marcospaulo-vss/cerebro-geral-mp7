@@ -1532,7 +1532,8 @@
   "k1hy4qagwUU",
   "cabsccJrV5M",
   "-3eTD8-Gvvg",
-  "tJhr2aVqYWM"
+  "tJhr2aVqYWM",
+  "eWLK6n-Y81A"
  ],
  "historico": [
   {
@@ -18363,11 +18364,21 @@
    "palavras": 2354,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/041-cristo-cura-um-paralitico-mt-9-1-8-matthew-henry-1662-1714.md",
+   "commit": "2ff507bc"
+  },
+  {
+   "id": "eWLK6n-Y81A",
+   "tag": "#MHMT042",
+   "titulo": "O Chamado de Mateus (Mt 9.9-13) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 14:38:27",
+   "segundos": 264.7,
+   "palavras": 2757,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/042-o-chamado-de-mateus-mt-9-9-13-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "eWLK6n-Y81A": true,
   "jRDVUCzmX7w": true,
   "V5pVglGKQBQ": true,
   "9BGE1T_kFG8": true,
@@ -18618,13 +18629,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "tJhr2aVqYWM",
-  "tag": "#MHMT041",
-  "titulo": "Cristo Cura um Paralítico (Mt 9.1-8) - Matthew Henry (1662 - 1714)",
+  "msg_id": "eWLK6n-Y81A",
+  "tag": "#MHMT042",
+  "titulo": "O Chamado de Mateus (Mt 9.9-13) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 33.6,
-  "inicio": "2026-11-11 14:29:42",
+  "size_mb": 40.1,
+  "inicio": "2026-11-11 14:34:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18632,6 +18643,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 74974,
- "whisper_proc_s": 18168
+ "whisper_audio_s": 76290,
+ "whisper_proc_s": 18424
 }
