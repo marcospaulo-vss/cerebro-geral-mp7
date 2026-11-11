@@ -1549,7 +1549,8 @@
   "aodaefjpNpo",
   "fPHFjseiCjo",
   "SCcPDi0WyNM",
-  "NV_3a1gI1b4"
+  "NV_3a1gI1b4",
+  "PYbRApFqZl0"
  ],
  "historico": [
   {
@@ -18567,11 +18568,21 @@
    "palavras": 1509,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/058-quem-sao-os-parentes-de-cristo-mt-12-46-50-matthew-henry-1662-1714.md",
+   "commit": "82161aa3"
+  },
+  {
+   "id": "PYbRApFqZl0",
+   "tag": "#MHMT059",
+   "titulo": "As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 17:30:13",
+   "segundos": 911.0,
+   "palavras": 7462,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/059-as-parabolas-de-jesus-mt-13-1-23-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "PYbRApFqZl0": true,
   "OzLrHAFDuZQ": true,
   "c74fYhOmIzU": true,
   "8Nf-3sLb55g": true,
@@ -18805,13 +18816,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "NV_3a1gI1b4",
-  "tag": "#MHMT058",
-  "titulo": "Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714)",
+  "msg_id": "PYbRApFqZl0",
+  "tag": "#MHMT059",
+  "titulo": "As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 21.8,
-  "inicio": "2026-11-11 17:12:43",
+  "size_mb": 104.2,
+  "inicio": "2026-11-11 17:15:02",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18819,6 +18830,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 103835,
- "whisper_proc_s": 27215
+ "whisper_audio_s": 107251,
+ "whisper_proc_s": 28096
 }

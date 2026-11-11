@@ -67,7 +67,7 @@ atualizado: 2026-11-11
 | 56 | [O Pecado Contra o Espírito Santo (Mt 12.22-37) - Matthew Henry (1662 - 1714)](056-o-pecado-contra-o-espirito-santo-mt-12-22-37-matthew-henry-1662-1714.md) | 43:46 | 5.707 | Whisper local (large-v3-turbo) |
 | 57 | [Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714)](057-os-fariseus-pedem-um-sinal-mt-12-38-45-matthew-henry-1662-1714.md) | 20:20 | 2.707 | Whisper local (large-v3-turbo) |
 | 58 | [Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714)](058-quem-sao-os-parentes-de-cristo-mt-12-46-50-matthew-henry-1662-1714.md) | 11:56 | 1.509 | Whisper local (large-v3-turbo) |
-| 59 | As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714) | 56:56 | na fila | |
+| 59 | [As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714)](059-as-parabolas-de-jesus-mt-13-1-23-matthew-henry-1662-1714.md) | 56:56 | 7.462 | Whisper local (large-v3-turbo) |
 | 60 | A Parábola do Trigo e do Joio, do Grão de Mostarda, e do Fermento (Mt 13. 24-43) - Matthew Henry | 44:45 | na fila | |
 | 61 | Várias Parábolas (Mt 13.44-52) - Matthew Henry (1662 - 1714) | 20:06 | na fila | |
 | 62 | Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714) | 10:06 | na fila | |
