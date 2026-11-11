@@ -66,3 +66,5 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 10/11 13h20 (Drive): 7 docs de grupo do CPL 2 com "seu número" (01B, 02B, 03, 04, 05, 05B, 06) e 7 cópias com HTML quebrado, substituídos pelos docs em texto puro. Nada na planilha aponta para eles.
 - 10/11 13h55: 33 docs do CPL 2 para APAGAR (versões 12h59 e 13h20 em texto puro, a 1ª rodada do padrão com emoji quebrado e um doc de teste), substituídos pelos docs no padrão (ficha, prévia, arte e copy).
 - 10/11 15h50: 7 docs antigos do app (CPL1-APP-01, CPL2-APP-01 a 03, CPL3-APP-01 a 03, versão só texto) movidos para APAGAR no Drive; substituídos pelos novos com foto.
+
+- 11/11 10h: 7 docs de grupo do CPL 3 com emoji quebrado (subidos às 10h00) movidos para APAGAR no Drive, substituídos pelos docs com o emoji como imagem.
