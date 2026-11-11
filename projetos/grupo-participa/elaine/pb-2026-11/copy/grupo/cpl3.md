@@ -11,6 +11,8 @@ Pedido do Marcos Paulo (11/11, 9h50): copies novas a partir do que foi dito no E
 - Artes (v2, ajuste do Marcos Paulo às 10h30: sem logo e sem pílula, frase nova na primeira, só a ação no chat como CTA) com fundo do Artlist e as pessoas da noite: Bernadete Cardoso, Anthony Sodré e Bruno Couto.
 - Proibido: "aula", "transmissão" (é "encontro"), dizer que é a Dra. Elaine.
 
+Ajustes da Ana Vieira nos docs (11/11): CPL3-GRUPO-01 "Ontem, mostramos como uma família perdeu 44%..." e "A gente mostra *qual é a ferramenta certa*" (a peça já tinha saído às 10h28 com o texto anterior); CPL3-GRUPO-01B "Ontem mostramos 8 elementos".
+
 Tema: **A ferramenta que protege o seu patrimônio de vez.** Último encontro, 19h30. Links `cpl3-grupo-*`.
 
 | Hora | Peça | Ação do lead | Link | Arte (fundo Artlist) |
@@ -40,7 +42,7 @@ Hoje é o dia mais importante. A gente mostra *exatamente o que você precisa fa
 
 ## CPL3-GRUPO-01B · 12h30 · Enquete · os 8 elementos
 
-Ontem foram 8 elementos para proteger o patrimônio sem perder o controle. 📝
+Ontem mostramos 8 elementos para proteger o patrimônio sem perder o controle. 📝
 
 Hoje, às 19h30, você vê como colocar isso em prática na sua família, passo a passo.
 

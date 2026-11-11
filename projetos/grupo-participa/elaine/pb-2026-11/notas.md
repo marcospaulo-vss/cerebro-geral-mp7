@@ -324,3 +324,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 11/11 11h02: CPL3-API-01 (12h) agendado (ok do Marcos Paulo) pelo `agenda-cpl3.py hoje:12:00:98` (cópia do da noite de ontem, peças pela linha de comando): teste no 1203 às 11h55, envio às 12h, ~18.294 (VIP 9.279, GERAL 9.015), arte v2. Envio pelo `envia-cpl3.py`.
 - 11/11 11h08: roteiro da ligação do CPL 3 (19h) na voz da Elaine Montenegro em `copy/ligacao/cpl3.md` (~1 min e versão curta), doc no Drive, aba LIGAÇÃO linha 9; doc antigo (transmissão) em APAGAR.
 - 11/11 11h11: roteiro da ligação enviado à Ana Vieira no Slack (DM), pedindo com carinho que a Dra. Elaine fale exatamente o CTA do final.
+- 11/11 11h42: ajustes da Ana revisados e aplicados (GRUPO-01B doc v4; GRUPO-01 editado por ela depois do envio; EMAIL-01 já no v4; ligação sem mudança de texto). Doc v3 do 01B em APAGAR.
