@@ -1536,7 +1536,8 @@
   "eWLK6n-Y81A",
   "jRDVUCzmX7w",
   "V5pVglGKQBQ",
-  "9BGE1T_kFG8"
+  "9BGE1T_kFG8",
+  "QoP6hEky85M"
  ],
  "historico": [
   {
@@ -18411,11 +18412,21 @@
    "palavras": 2720,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/045-dois-cegos-e-um-mudo-sao-curados-mt-9-27-34-matthew-henry-1662-1714.md",
+   "commit": "0128386d"
+  },
+  {
+   "id": "QoP6hEky85M",
+   "tag": "#MHMT046",
+   "titulo": "Jesus Prega por todo o País (Mt 9.35-38) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 14:57:12",
+   "segundos": 182.7,
+   "palavras": 2108,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/046-jesus-prega-por-todo-o-pais-mt-9-35-38-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "QoP6hEky85M": true,
   "niqFvznAXCE": true,
   "27W36ORkMNc": true,
   "y99kJoV3waU": true,
@@ -18662,13 +18673,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "9BGE1T_kFG8",
-  "tag": "#MHMT045",
-  "titulo": "Dois Cegos e Um Mudo são Curados (Mt 9.27-34) - Matthew Henry (1662 - 1714)",
+  "msg_id": "QoP6hEky85M",
+  "tag": "#MHMT046",
+  "titulo": "Jesus Prega por todo o País (Mt 9.35-38) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 38.0,
-  "inicio": "2026-11-11 14:47:53",
+  "size_mb": 30.2,
+  "inicio": "2026-11-11 14:54:09",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18676,6 +18687,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 80195,
- "whisper_proc_s": 19290
+ "whisper_audio_s": 81184,
+ "whisper_proc_s": 19465
 }
