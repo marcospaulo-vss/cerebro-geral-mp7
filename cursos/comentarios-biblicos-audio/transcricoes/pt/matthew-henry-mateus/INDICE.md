@@ -20,7 +20,7 @@ atualizado: 2026-11-11
 | 9 | [A Pregação de João Batista (Mt 3.7-12) - Matthew Henry (1662 - 1714)](009-a-pregacao-de-joao-batista-mt-3-7-12-matthew-henry-1662-1714.md) | 24:46 | 3.299 | Whisper local (large-v3-turbo) |
 | 10 | [O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714)](010-o-batismo-de-jesus-mt-3-13-17-matthew-henry-1662-1714.md) | 25:34 | 3.532 | Whisper local (large-v3-turbo) |
 | 11 | [A Tentação de Jesus (Mt 4.1-11) - Matthew Henry (1662 - 1714)](011-a-tentacao-de-jesus-mt-4-1-11-matthew-henry-1662-1714.md) | 1:05:11 | 9.315 | Whisper local (large-v3-turbo) |
-| 12 | O Início do Ministério de Cristo (Mt 4.12-17) - Matthew Henry (1662 - 1714) | 20:55 | na fila | |
+| 12 | [O Início do Ministério de Cristo (Mt 4.12-17) - Matthew Henry (1662 - 1714)](012-o-inicio-do-ministerio-de-cristo-mt-4-12-17-matthew-henry-1662-1714.md) | 20:55 | 2.675 | Whisper local (large-v3-turbo) |
 | 13 | Cristo Chama Pedro, André, Tiago e João (Mt 4.18-22) - Matthew Henry (1662 - 1714) | 17:02 | na fila | |
 | 14 | Cristo Prega na Galileia (Mt 4.23-25) - Matthew Henry (1662 - 1714) | 13:31 | na fila | |
 | 15 | O Sermão da Montanha (Mt 5.1,2) - Matthew Henry (1662 - 1714) | 10:22 | na fila | |
