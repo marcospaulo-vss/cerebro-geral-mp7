@@ -54,3 +54,14 @@ Todo evento novo nasce com duas planilhas, copiadas dos modelos e limpas. Primei
 2. **Limpar todos os dados do evento anterior antes de qualquer outra coisa.** A cópia do PB-CLAUDEMP7 trouxe dados de leads do PB, que precisaram ser apagados na hora. Nas abas de canal, apagar as colunas A a L, N, P, R e T a X das linhas de dados, para manter as fórmulas de taxa (M, O, Q e S) e o menu de status.
 3. Trocar os títulos das seções, a CONFIG (tag, número, links, IDs dos fluxos), a AGENDA, a LISTAS, a TEMPLATES e as NOTAS pelo novo evento. Gravar com `planilha.py gravar`, uma faixa por vez (o `valores` em lote depende da Sheets API, que está desligada na ponte).
 4. Duplicar o fluxo `[holding-total-2026-11] ONBOARDING · PAINEL E COMPRADORES NOVOS` (I4Mo5Z3pgp9tkboI) trocando a planilha de origem, a campanha do SendFlow, as tabelas do n8n e a planilha de destino. O envio a quem é novo fica desligado (`ENVIO_LIGADO = false`) até o template ser aprovado e testado no 1203.
+
+## 5. Copies no Drive, um doc por peça (desde 11/11/2026)
+
+Toda copy aprovada de um evento vai para o Drive do evento, uma peça por Google Doc, em pastas e subpastas. Primeira aplicação: HT33.
+
+- **Onde:** na pasta do evento em Eventos, dentro do funil: `01 - PRÉ-EVENTO › 01.4 - DISPAROS › 01.4.2 - MENSAGERIA`. A `01.4.1` é dos públicos (listas do Victor Hugo).
+- **Estrutura:** `fase › canal › dia`. Exemplo: `01 · METEÓRICO M1 › API › Dia 1 · qua 11-11 · convite`, `01 · METEÓRICO M1 › E-MAIL`, `02 · ONBOARDING DOS COMPRADORES › API`. Fase nova vira pasta nova com o próximo número.
+- **Fonte da verdade:** o repositório, em `projetos/<cliente>/<professor>/<evento>/copy/<canal>/<fase>.md`. Cada `## COD · título` é uma peça, com os campos `fase`, `pasta`, `data`, `público`, `botão`, `link`, `template`, `status`, `observação` e `linha` (aba!linha da planilha), e o texto num bloco `copy`.
+- **Script:** `pecas/fonte/copies-drive.py` do evento cria as pastas que faltam e um doc por peça nova (ficha + copy), guarda o registro em `copy/drive-docs.tsv` e põe o link do doc na coluna COPY da planilha de mensageria. Peça já criada não é refeita; copy mudou → `--refazer COD`.
+- **Rotina:** chegou copy nova (print, artefato, doc da equipe) → escrever no `.md` do canal → rodar o script → conferir a pasta e a coluna COPY → registrar na NOTAS e no `notas.md`.
+- Para outro evento: copiar o script e trocar `RAIZ` (id da pasta 01.4.2 do evento) e `PLANILHA`.
