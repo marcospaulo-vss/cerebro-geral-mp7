@@ -11,6 +11,7 @@ G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d9
 PECAS = {'hoje': ('pb_2026_11_cpl3_hoje', 'pb_cpl3_hoje_v2.jpg', 'pb-2026-11-cpl3-hoje', 'pb-2026-11-cpl3-hoje'),
          '1hora': ('pb_2026_11_cpl3_1hora', 'pb_cpl3_1hora_v3.jpg', 'pb-2026-11-cpl3-1hora', 'pb-2026-11-cpl3-1hora'),
          'aovivo': ('pb_2026_11_cpl3_aovivo', 'pb_cpl3_aovivo_v3.jpg', 'pb-2026-11-cpl3-aovivo', 'pb-2026-11-cpl3-aovivo'),
+         'oportunidade': ('pb_2026_11_cpl3_tempo', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/e5b9abc4-7a7b-49f1-956e-3c9b42d90a7a/pb-cpl3-api-oportunidade-v2.jpg', 'pb-2026-11-cpl3-oportunidade', 'pb-2026-11-cpl3-oportunidade'),  # 11/11 20h35: ainda dá tempo + oportunidade exclusiva na arte, link oportunidade-ap na imagem
          'tempo': ('pb_2026_11_cpl3_tempo', 'pb_cpl3_tempo_v3.jpg', 'pb-2026-11-cpl3-tempo', 'pb-2026-11-cpl3-tempo'),
          'tempo2': ('pb_2026_11_cpl3_tempo2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/37b3de2e-ee64-4a1e-9fea-cf5da79be988/pb-holding-familiar-revelado.jpg',  # 11/11 20h15: arte da holding familiar revelada (a mesma dos grupos), pedido do Marcos Paulo
          'pb-2026-11-cpl3-tempo2', 'pb-2026-11-cpl3-tempo2')}
