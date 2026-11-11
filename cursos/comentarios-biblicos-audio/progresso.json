@@ -1501,7 +1501,8 @@
   "Pc7lsSAYSCQ",
   "OdjwfDGwfTM",
   "viMD5s09FsM",
-  "S8eXyrdHlMQ"
+  "S8eXyrdHlMQ",
+  "zzdQ0P9sk7c"
  ],
  "historico": [
   {
@@ -17991,11 +17992,21 @@
    "palavras": 3532,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/010-o-batismo-de-jesus-mt-3-13-17-matthew-henry-1662-1714.md",
+   "commit": "76e52dc8"
+  },
+  {
+   "id": "zzdQ0P9sk7c",
+   "tag": "#MHMT011",
+   "titulo": "A Tentação de Jesus (Mt 4.1-11) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 11:41:55",
+   "segundos": 946.5,
+   "palavras": 9315,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/011-a-tentacao-de-jesus-mt-4-1-11-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "zzdQ0P9sk7c": true,
   "OqhN-7R52SA": true,
   "ZsZRzuTclEI": true,
   "2Mk1dxB8Rio": true,
@@ -18277,13 +18288,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "S8eXyrdHlMQ",
-  "tag": "#MHMT010",
-  "titulo": "O Batismo de Jesus (Mt 3.13-17) - Matthew Henry (1662 - 1714)",
+  "msg_id": "zzdQ0P9sk7c",
+  "tag": "#MHMT011",
+  "titulo": "A Tentação de Jesus (Mt 4.1-11) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 46.8,
-  "inicio": "2026-11-11 11:19:44",
+  "size_mb": 119.3,
+  "inicio": "2026-11-11 11:26:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18291,6 +18302,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 33435,
- "whisper_proc_s": 7968
+ "whisper_audio_s": 37346,
+ "whisper_proc_s": 8881
 }
