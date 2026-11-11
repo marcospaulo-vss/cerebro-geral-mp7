@@ -1537,7 +1537,8 @@
   "jRDVUCzmX7w",
   "V5pVglGKQBQ",
   "9BGE1T_kFG8",
-  "QoP6hEky85M"
+  "QoP6hEky85M",
+  "niqFvznAXCE"
  ],
  "historico": [
   {
@@ -18423,11 +18424,21 @@
    "palavras": 2108,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/046-jesus-prega-por-todo-o-pais-mt-9-35-38-matthew-henry-1662-1714.md",
+   "commit": "120575e1"
+  },
+  {
+   "id": "niqFvznAXCE",
+   "tag": "#MHMT047",
+   "titulo": "Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 15:00:31",
+   "segundos": 188.0,
+   "palavras": 2227,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/047-os-apostolos-sao-enviados-mt-10-1-4-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "niqFvznAXCE": true,
   "27W36ORkMNc": true,
   "y99kJoV3waU": true,
   "N0H9R33oJOk": true,
@@ -18673,13 +18684,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "QoP6hEky85M",
-  "tag": "#MHMT046",
-  "titulo": "Jesus Prega por todo o País (Mt 9.35-38) - Matthew Henry (1662 - 1714)",
+  "msg_id": "niqFvznAXCE",
+  "tag": "#MHMT047",
+  "titulo": "Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 30.2,
-  "inicio": "2026-11-11 14:54:09",
+  "size_mb": 32.0,
+  "inicio": "2026-11-11 14:57:23",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18687,6 +18698,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 81184,
- "whisper_proc_s": 19465
+ "whisper_audio_s": 82234,
+ "whisper_proc_s": 19646
 }

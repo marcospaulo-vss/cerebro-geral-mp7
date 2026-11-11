@@ -55,7 +55,7 @@ atualizado: 2026-11-11
 | 44 | [A Ressurreição da Filha de um Chefe (Mt 9.18-26) - Matthew Henry (1662 -  1714)](044-a-ressurreicao-da-filha-de-um-chefe-mt-9-18-26-matthew-henry-1662-1714.md) | 25:59 | 3.384 | Whisper local (large-v3-turbo) |
 | 45 | [Dois Cegos e Um Mudo são Curados (Mt 9.27-34) - Matthew Henry (1662 - 1714)](045-dois-cegos-e-um-mudo-sao-curados-mt-9-27-34-matthew-henry-1662-1714.md) | 20:45 | 2.720 | Whisper local (large-v3-turbo) |
 | 46 | [Jesus Prega por todo o País (Mt 9.35-38) - Matthew Henry (1662 - 1714)](046-jesus-prega-por-todo-o-pais-mt-9-35-38-matthew-henry-1662-1714.md) | 16:29 | 2.108 | Whisper local (large-v3-turbo) |
-| 47 | Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714) | 17:30 | na fila | |
+| 47 | [Os Apóstolos são Enviados (Mt 10.1-4) - Matthew Henry (1662 - 1714)](047-os-apostolos-sao-enviados-mt-10-1-4-matthew-henry-1662-1714.md) | 17:30 | 2.227 | Whisper local (large-v3-turbo) |
 | 48 | Instruções aos Apóstolos (Mt 10.5-15) - Matthew Henry (1662 - 1714) | 30:46 | na fila | |
 | 49 | Instruções aos Apóstolos (Mt 10.16-42) - Matthew Henry (1662 - 1714) | 1:17:14 | na fila | |
 | 50 | Os Discípulos de João vão a Cristo (Mt 11.1-6) - Matthew Henry (1662 - 1714) | 22:55 | na fila | |
