@@ -42,6 +42,7 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 - 11/11, 09h50: formulário = matrícula do comprador, https://holdingtotal.com.br/socio/matricula/ (confirma a compra e dá direito a levar um sócio). Links rastreados no Switchy: o.holdingtotal.com.br/ht33-form-api e /ht33-form-email (UTM holding-total-2026-11). Fluxo BVeN7p4UiJjP4r1z com o link, CTA novo (sócio sem pagar nada a mais, botão "Confirmar matrícula") e ligado. E-mail pós-compra pedido na automação 650 do AC, logo depois do webhook; a automação segue inativa.
 - 11/11, 10h: régua do Meteórico M1 (artefato "Envios do Meteórico 1 · HT33", aprovado pelo Arthur, lido por print) na planilha de mensageria: 31 APIs (aba API, linhas 7 a 37: dia 1 qua 11/11 11h30, dia 2 qui 12/11 10h, dia 3 sex 13/11 9h05) e 2 e-mails (aba E-MAIL, linhas 7 e 8, qua 13h); textos e observações na aba TEMPLATES. Nenhum template ht33_m1 está cadastrado na Infobip. As APIs do convite levam a holdingtotal.com.br/oportunidade, que precisa apontar para o grupo do meteórico.
 - 11/11, 10h19: grupo 2 do meteórico ("Holding Total #2") criado pelo 9725 às 10h12 com o 1203 e importado na campanha. Link da campanha: sndflw.com/i/Ug2JIHCOL37YrulCTRbb. 0541, 1410 e 5975 entraram pelo link (um por vez) e o 9725 promoveu 0541, 1410, 5975 e 1203 a admin (diagnóstico: 0541 admin). Grupo 1 segue fora da campanha até chegar o link.
+- 11/11, 10h21: grupo 2 do meteórico renomeado para "Oportunidade 2027 | 13/11" pelo 1410 (pedido dele); nome-base da campanha igual.
 
 ## Pendências
 
