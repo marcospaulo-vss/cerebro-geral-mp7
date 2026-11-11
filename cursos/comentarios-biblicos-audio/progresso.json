@@ -1548,7 +1548,8 @@
   "bReMDvuLaZI",
   "aodaefjpNpo",
   "fPHFjseiCjo",
-  "SCcPDi0WyNM"
+  "SCcPDi0WyNM",
+  "NV_3a1gI1b4"
  ],
  "historico": [
   {
@@ -18555,11 +18556,21 @@
    "palavras": 2707,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/057-os-fariseus-pedem-um-sinal-mt-12-38-45-matthew-henry-1662-1714.md",
+   "commit": "aa724849"
+  },
+  {
+   "id": "NV_3a1gI1b4",
+   "tag": "#MHMT058",
+   "titulo": "Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-11 17:14:51",
+   "segundos": 127.8,
+   "palavras": 1509,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/058-quem-sao-os-parentes-de-cristo-mt-12-46-50-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "NV_3a1gI1b4": true,
   "PYbRApFqZl0": true,
   "OzLrHAFDuZQ": true,
   "c74fYhOmIzU": true,
@@ -18794,13 +18805,13 @@
  "erros_whisper": {},
  "pid": 41684,
  "em_andamento": {
-  "msg_id": "SCcPDi0WyNM",
-  "tag": "#MHMT057",
-  "titulo": "Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714)",
+  "msg_id": "NV_3a1gI1b4",
+  "tag": "#MHMT058",
+  "titulo": "Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 37.2,
-  "inicio": "2026-11-11 17:08:44",
+  "size_mb": 21.8,
+  "inicio": "2026-11-11 17:12:43",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18808,6 +18819,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 103119,
- "whisper_proc_s": 27096
+ "whisper_audio_s": 103835,
+ "whisper_proc_s": 27215
 }
