@@ -332,3 +332,4 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 11/11 13h50: app do CPL 3 refeito (copy/app/cpl3.md): 14h é hoje, 18h30 falta 1 hora, 19h30 ao vivo; textos 273, 223 e 230 caracteres; fotos horizontais pb_cpl3_app_*.jpg; links -app. Aba APP linhas 11 a 13.
 - 11/11 14h: planilha revisada (APP cliques e aviso do ENVIADO do time, GRUPO contas sem 0541 e situação, E-MAIL 30).
 - 11/11 14h12: fotos do app refeitas (v2) no padrão limpo; docs v2 na aba APP 11-13; v1 em APAGAR.
+- 11/11 14h25: aba GRUPO reorganizada: 16 cancelados removidos, atuais por horário e antigos embaixo em CPL 1, 2 e 3, AGENDADO de 10/11 virou ENVIADO. Cópia: aba "GRUPO (cópia 11-11 14h20)". Memória planilha-grupo-ordem.
