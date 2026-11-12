@@ -13,8 +13,8 @@ Pedido do Marcos Paulo (12/11): hoje, no mesmo horário (19h30), o 3º encontro 
 Base: a transcrição do Encontro 3 (11/11). Usa o que a noite deixou de mais forte: a casa e a planta, o cofre com gatilho, o caso Rafael (R$ 662 mil no inventário × cerca de R$ 43 mil na estrutura), os três tipos de família (ignorantes, procrastinadores e **resolvedores**) e as dúvidas reais do chat.
 
 - Uma ação por peça (chat do vídeo, reação ou enquete), como no CPL 3.
-- **Artes v2 (10h40, Marcos Paulo): as imagens contam a história da família de ontem** (mesmas cenas da régua da oferta, Artlist já pago), a partir do que é falado hoje. Especialistas (Bernadete, Anthony e Bruno) só nas peças estratégicas: 17h, 18h30 e 19h30.
-  1. 10h · ontem ele ficou de fora (papéis na mesa) · 2. 12h30 · a dúvida: e a casa, se a gente não estiver aqui? · 3. 15h · ela mostra para ele, a família no sofá · 4. 17h · a pergunta respondida ao vivo (especialistas) · 5. 18h30 · falta 1 hora (especialistas) · 6. 19h · os dois no sofá, quase 19h30 · 7. 19h30 · ao vivo (especialistas) · 8. 20h15 · o pai cobre os filhos: é por eles · 9. Sessão · a conversa com o especialista
+- **Artes v3 (11h10, Marcos Paulo): cenas NOVAS da mesma família** (Artlist, image-to-image da família de ontem; 11 imagens, 1.430 créditos), uma por envio, sem repetir. Nas peças com especialistas (Bernadete, Anthony e Bruno), o fundo é sem pessoas.
+  10h · de manhã, ele vê no celular que hoje tem de novo · 12h30 · os dois anotando as dúvidas · 15h · ela chama a família pelo celular · 17h · sala vazia com o caderno de perguntas + especialistas · 18h30 · mesa vazia às 18h30 + especialistas · 19h · TV ligada, pipoca, crianças com as cobertas · **19h30 · GIF neon ESTAMOS AO VIVO com a família no sofá** (MP4 em modo GIF, `pb_rep_aovivo_neon.mp4`) · 20h15 · as crianças dormiram, os dois de mãos dadas · Sessão · ela preenche no notebook, ele aponta. API 12h tem cena própria (na sacada com a filha); API e e-mail das 19h30 usam a arte com os especialistas.
 - Proibido: "aula", "transmissão", "blindagem", dizer que é a Dra. Elaine, "de R$ X por R$ Y".
 - Links camuflados `-g` (atuais) e `-ga` (antigos pela 9725) **a criar no Switchy** quando o link de hoje for confirmado.
 - Grupos antigos espelham os atuais (mesmo texto, link `-ga`, pela 9725).
@@ -29,7 +29,7 @@ Base: a transcrição do Encontro 3 (11/11). Usa o que a noite deixou de mais fo
 | 17h | As perguntas de ontem | escreva sua **pergunta** no chat | perguntas-de-ontem-g | pb_rep_duvidas |
 | 18h30 | Falta 1 hora | comente **AGUARDANDO** | falta-1h-hoje-g | pb_rep_1hora |
 | 19h | A sala está aberta | escreva **CHEGUEI** | sala-hoje-g | pb_rep_sala |
-| 19h30 | Estamos ao vivo | escreva sua **pergunta** | ao-vivo-hoje-g | pb_rep_aovivo |
+| 19h30 | Estamos ao vivo · **GIF neon** | escreva sua **pergunta** | ao-vivo-hoje-g | pb_rep_aovivo_neon.mp4 |
 | depois do convite | Sessão de Viabilidade (só com ordem) | garantir a sessão | sv-hoje-g | pb_rep_sessao |
 
 Nome dos grupos trocado às 10h24 para 👨‍👩‍👧 HOJE 19H30 · ASSISTA COM A FAMÍLIA | PATRIMÔNIO BRASIL (VIP com VIP).

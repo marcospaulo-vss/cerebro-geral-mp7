@@ -6,15 +6,17 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.normpath(os.pa
 GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 GISTDIR = os.path.expanduser('~/Downloads/gist-pb')
 GRUPO_NOME = '👨‍👩‍👧 HOJE 19H30 · ASSISTA COM A FAMÍLIA | PATRIMÔNIO BRASIL VIP #12'
-DR = {'hoje': '1uZQA9X2CmhZZ5to69fzvwU2yA4iTSzHa', 'enquete': '14qxabCLpePS0QY58P4EDD6Pa7x7rvSED', 'familia': '1yLVHvoszXfY_O08fbdpXQd3slWBQnMLI', 'duvidas': '1zm8blwo85VFAmvsWh9un5N5VYo1UKMAy',
-      '1hora': '1s0SqvUIGd1ZoyNo93lLATeYOrbT8rSLy', 'sala': '1oo7fypdM34zi5FOoH4hUrTLnPFluQN-U', 'aovivo': '1sq1LaDYx8eo36UTBokXgUcNegc5bk4Vg', 'tempo': '1h-VCiDAuPDrmL3BEkEkKFlU3aMkrUQ2E', 'sessao': '10reTR5a6GCVVgz5gg_MqqxiBuXxwqA4f'}
-V = '?v=3'  # v2 (história da família): evita o cache do gist
+DR = {'hoje': '1bhN8BPRyQs7wBgJNydgIUlaVx5_kIQ-J', 'apihoje': '1UGOFi2T4NSM-WkdgEsIfVMJfEoaHJ-aS', 'enquete': '16uPW1b2qwqR_hCChY8UTiLQ2ZrNUG9ul', 'familia': '1Ds9WLIL7XtO0y1F8vkLkOGB5U94-q6p-',
+      'duvidas': '120GB6P92Rh7c5xGibY_Ya45oelgF8q6u', '1hora': '1E7LsgwpOCgshGbiXUG_uihnXwUXQdpaT', 'sala': '175doQ4O9Iig9mAbr0C6BfODG--a8oGx4', 'aovivo': '1YjuyrQW7SJsmq2iIKOteseicelT2SvaA',
+      'tempo': '17h2Q7hkdz3zkqP5v3SWIp2u31-6aNl8T', 'sessao': '1JUeAbBexOxuyMYeZq6qVZRJ7BX6iVrDs', 'neon': '1hlBLvDkSvbuaQXgNrEC2lDw_jZgYJWhw'}
+V = '?v=4'  # v2 (história da família): evita o cache do gist
 # 12/11 10h40 (Marcos Paulo): as artes contam a história da família de ontem (mesmas cenas da régua da oferta); especialistas só nas estratégicas.
-CAP = {'hoje': 'cap. 1 · ontem ele ficou de fora (papéis na mesa), só a família', 'enquete': 'cap. 2 · a dúvida: e a casa, se a gente não estiver aqui?, só a família',
-       'familia': 'cap. 3 · ela mostra para ele, a família no sofá, só a família', 'duvidas': 'cap. 4 · a pergunta respondida ao vivo, com Bernadete, Anthony e Bruno',
-       '1hora': 'cap. 5 · falta 1 hora, com Bernadete, Anthony e Bruno', 'sala': 'cap. 6 · os dois no sofá, quase 19h30, só a família',
-       'aovivo': 'cap. 7 · ao vivo, com Bernadete, Anthony e Bruno', 'tempo': 'cap. 8 · o pai cobre os filhos: é por eles, só a família',
-       'sessao': 'cap. 9 · a conversa com o especialista, só a família'}
+CAP = {'hoje': 'cena nova: de manhã, ele vê no celular que hoje tem de novo (só a família)', 'apihoje': 'cena nova: na sacada, ele lê o celular com a filha (só a família, só na API)',
+       'enquete': 'cena nova: os dois anotando as dúvidas no caderno (só a família)', 'familia': 'cena nova: ela chama a família pelo celular, as crianças desenhando (só a família)',
+       'duvidas': 'sala vazia com o caderno de perguntas + Bernadete, Anthony e Bruno (sem a família)', '1hora': 'mesa vazia às 18h30 + Bernadete, Anthony e Bruno (sem a família)',
+       'sala': 'cena nova: TV ligada, pipoca, as crianças com as cobertas (só a família)', 'aovivo': 'sofá vazio de frente para a TV + Bernadete, Anthony e Bruno (sem a família; API e e-mail)',
+       'tempo': 'cena nova: as crianças dormiram, os dois de mãos dadas (só a família)', 'sessao': 'cena nova: ela preenche no notebook, ele aponta (só a família)',
+       'neon': 'GIF neon ESTAMOS AO VIVO (6 s, MP4 em modo GIF): a família no sofá de frente para a TV, o neon pisca e o CTA é digitado'}
 ST = 'REVISÃO (nada enviado; link do encontro de hoje e links rastreados a confirmar)'
 P = {
  'REP-GRUPO-00': ('grupo', '09:00', None, 'REVISÃO (troca de nome só com ok)', '—'),
@@ -24,9 +26,9 @@ P = {
  'REP-GRUPO-04': ('grupo', '17:00', 'duvidas', ST, 'escreva a sua pergunta no chat'),
  'REP-GRUPO-05': ('grupo', '18:30', '1hora', ST, 'comente AGUARDANDO'),
  'REP-GRUPO-06': ('grupo', '19:00', 'sala', ST, 'escreva CHEGUEI'),
- 'REP-GRUPO-07': ('grupo', '19:30', 'aovivo', ST, 'escreva a sua pergunta'),
+ 'REP-GRUPO-07': ('grupo', '19:30', 'neon', ST, 'escreva a sua pergunta'),
  'REP-GRUPO-08': ('grupo', 'depois do convite', 'sessao', 'SÓ COM ORDEM do Marcos Paulo (oferta; valor de hoje a confirmar)', 'garantir a Sessão'),
- 'REP-API-01': ('api', '12:00', 'hoje', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: comente EU VOU'),
+ 'REP-API-01': ('api', '12:00', 'apihoje', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: comente EU VOU'),
  'REP-API-02': ('api', '18:30', '1hora', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: comente AGUARDANDO'),
  'REP-API-03': ('api', '19:30', 'aovivo', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: escreva a sua pergunta'),
  'REP-EMAIL-01': ('email', '12:00', 'hoje', 'REVISÃO · AC parado por limite de contatos', 'ativar o lembrete'),
@@ -104,9 +106,9 @@ for cod, (canal, hora, arte, st, cta) in P.items():
     h = f'<h1>{html.escape(tit)}</h1><table border="1" cellpadding="5">' + ''.join(f'<tr><td><b>{a}</b></td><td>{html.escape(b)}</td></tr>' for a, b in ficha) + '</table>'
     if arte:
         h += f'<h2>{TIT_PREV[canal]}</h2><p><img src="{GIST}previa_{cod.lower()}.jpg{V}" width="{470 if canal == "email" else 300}"></p><p style="color:#888">Nome de exemplo: Maria.</p>'
-        h += f'<h2>Arte do envio</h2><p><img src="{GIST}pb_rep_{arte}.jpg{V}" width="320"></p><p><a href="https://drive.google.com/file/d/{DR[arte]}/view">Abrir a arte no Drive</a> (1080 × 1350)</p>'
+        h += f'<h2>Arte do envio</h2><p><img src="{GIST}pb_rep_{arte}.jpg{V}" width="320"></p><p><a href="https://drive.google.com/file/d/{DR[arte]}/view">{'Abrir o GIF (MP4) no Drive' if arte == 'neon' else 'Abrir a arte no Drive'}</a> (1080 × 1350)</p>'
     h += '<h2>Copy</h2>' + bloco(copy)
     if e: h += '<p><b>Enquete (logo depois da arte):</b> ' + html.escape(e[0]) + '</p><ul>' + ''.join(f'<li>{html.escape(o)}</li>' for o in e[1]) + '</ul>'
     f = os.path.join(tmp, 'docs', cod + '.html'); open(f, 'w').write(f'<html><head><meta charset="utf-8"></head><body>{ent(h)}</body></html>')
-    idx[cod] = {'titulo': f'{tit} · 12-11' + (' · v2' if arte else ''), 'arquivo': f, 'canal': canal}
+    idx[cod] = {'titulo': f'{tit} · 12-11' + (' · v3' if arte else ''), 'arquivo': f, 'canal': canal}
 json.dump(idx, open(os.path.join(tmp, 'docs.json'), 'w'), ensure_ascii=False, indent=1); print('docs ok', len(idx))

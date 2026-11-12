@@ -11,18 +11,19 @@ const GENTE = { bernadete: { f: 'bernadete_cardoso.png', W: 1080, H: 1080, fx: 5
   anthony: { f: 'anthony_sodre.png', W: 906, H: 779, fx: 408, ft: 127, fh: 283 },
   bruno: { f: 'bruno_couto.png', W: 1080, H: 1080, fx: 538, ft: 423, fh: 302 } };
 // id, fundo, ordem das pessoas, pílula, título, linha, ação no chat (ou ''), botão
-// 12/11 10h40 (Marcos Paulo): as artes contam a história da família de ontem (régua da oferta, mesmas cenas do Artlist), a partir do que é falado hoje.
-// Só a família da régua (a cena da sala com avós era outra família e saiu). Especialistas só nas peças estratégicas (17h perguntas, falta 1 hora, ao vivo); nas outras, só a família.
+// 12/11 11h10 (Marcos Paulo): cenas NOVAS da mesma família (Artlist, image-to-image da referência de ontem), uma por envio, sem repetir.
+// Nas peças com especialistas (17h, 18h30, 19h30 da API/e-mail), o fundo é sem pessoas (a família sai). 19h30 do grupo vai como GIF neon (gera-gif-replay).
 const A = [
-  ['hoje', 'cap3', [], '', 'ONTEM, ELE FICOU <span class="o">DE FORA</span>', 'Os papéis na mesa e a dúvida na cabeça. Hoje, às 19h30, o encontro de ontem de novo.', 'No chat, comente <b>EU VOU</b>', 'ATIVE O LEMBRETE'],
-  ['enquete', 'familia_dia', [], '', 'QUAL É A <span class="o">SUA DÚVIDA?</span>', 'Eles ficaram com uma: e a casa, se a gente não estiver aqui? Hoje, às 19h30, os especialistas respondem ao vivo.', '', 'RESPONDA A ENQUETE'],
-  ['familia', 'cap5', [], '', 'HOJE É PARA ASSISTIR <span class="o">JUNTO</span>', 'Ela mostrou para ele. Hoje, às 19h30, a família inteira vê junto, na TV.', 'Reaja com <b>❤️</b> e mande para a família', 'CHAME A SUA FAMÍLIA'],
-  ['duvidas', 'familia_dia', ['anthony', 'bruno', 'bernadete'], '', 'A SUA PERGUNTA, <span class="o">AO VIVO</span>', 'Ontem foram centenas de perguntas no chat. Hoje, às 19h30, tem resposta.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ATIVE O LEMBRETE'],
-  ['1hora', 'familia_dia', ['bruno', 'bernadete', 'anthony'], '', 'FALTA <span class="o">1 HORA</span>', 'O encontro de ontem de novo, com as dúvidas respondidas ao vivo.', 'No chat, comente <b>AGUARDANDO</b>', 'ATIVE O LEMBRETE'],
-  ['sala', 'cap6', [], '', 'A SALA ESTÁ <span class="o">ABERTA</span>', 'Os dois no sofá, quase 19h30. Entre para pegar do começo.', 'No chat, escreva <b>CHEGUEI</b>', 'ENTRE AGORA'],
-  ['aovivo', 'familia_dia', ['anthony', 'bernadete', 'bruno'], '', 'ESTAMOS <span class="o">AO VIVO</span>', 'A estrutura que protege o patrimônio da família, peça por peça.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ENTRE AGORA AO VIVO'],
-  ['tempo', 'cap7', [], '', 'AINDA DÁ <span class="o">TEMPO</span>', 'É por eles que essa conversa não pode ficar para depois.', '', 'ENTRE AGORA AO VIVO'],
-  ['sessao', 'cap4', [], '', 'O PRÓXIMO PASSO É <span class="o">SER OUVIDO</span>', 'Eles decidiram: uma conversa com um especialista sobre o patrimônio da família. Condição de hoje até 23h59.', '', 'GARANTA A SUA SESSÃO'],
+  ['hoje', 'n_hoje', [], '', 'ONTEM, ELE FICOU <span class="o">DE FORA</span>', 'Hoje cedo, a mensagem que ele esperava: às 19h30, o encontro de ontem de novo.', 'No chat, comente <b>EU VOU</b>', 'ATIVE O LEMBRETE'],
+  ['apihoje', 'n_apihoje', [], '', 'HOJE TEM <span class="o">DE NOVO</span>', 'Às 19h30, o encontro de ontem, com as dúvidas respondidas ao vivo.', 'No chat, comente <b>EU VOU</b>', 'ATIVE O LEMBRETE'],
+  ['enquete', 'n_enquete', [], '', 'QUAL É A <span class="o">SUA DÚVIDA?</span>', 'Eles já estão anotando as deles. Hoje, às 19h30, os especialistas respondem ao vivo.', '', 'RESPONDA A ENQUETE'],
+  ['familia', 'n_familia', [], '', 'HOJE É PARA ASSISTIR <span class="o">JUNTO</span>', 'Ela já chamou a família. Hoje, às 19h30, todo mundo vê junto, na TV.', 'Reaja com <b>❤️</b> e mande para a família', 'CHAME A SUA FAMÍLIA'],
+  ['duvidas', 'b_duvidas', ['anthony', 'bruno', 'bernadete'], '', 'A SUA PERGUNTA, <span class="o">AO VIVO</span>', 'Ontem foram centenas de perguntas no chat. Hoje, às 19h30, tem resposta.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ATIVE O LEMBRETE'],
+  ['1hora', 'b_1hora', ['bruno', 'bernadete', 'anthony'], '', 'FALTA <span class="o">1 HORA</span>', 'O encontro de ontem de novo, com as dúvidas respondidas ao vivo.', 'No chat, comente <b>AGUARDANDO</b>', 'ATIVE O LEMBRETE'],
+  ['sala', 'n_sala', [], '', 'A SALA ESTÁ <span class="o">ABERTA</span>', 'TV ligada, pipoca na mesa, as crianças no sofá. Entre para pegar do começo.', 'No chat, escreva <b>CHEGUEI</b>', 'ENTRE AGORA'],
+  ['aovivo', 'b_aovivo', ['anthony', 'bernadete', 'bruno'], '', 'ESTAMOS <span class="o">AO VIVO</span>', 'A estrutura que protege o patrimônio da família, peça por peça.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ENTRE AGORA AO VIVO'],
+  ['tempo', 'n_tempo', [], '', 'AINDA DÁ <span class="o">TEMPO</span>', 'As crianças dormiram. Eles continuam ali, de mãos dadas: é por elas.', '', 'ENTRE AGORA AO VIVO'],
+  ['sessao', 'n_sessao', [], '', 'O PRÓXIMO PASSO É <span class="o">SER OUVIDO</span>', 'Eles decidiram: a Sessão de Viabilidade com um especialista. Condição de hoje até 23h59.', '', 'GARANTA A SUA SESSÃO'],
 ];
 const css = `*{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden;font-family:Archivo,sans-serif;position:relative;color:#fff;background:#141414}
