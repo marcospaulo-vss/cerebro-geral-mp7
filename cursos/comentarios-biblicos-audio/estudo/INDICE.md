@@ -9,7 +9,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 
 | # | Livro | Vídeos que comentam | Vídeos que citam | Comentário |
 |---|---|---|---|---|
-| 1 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/01-genesis\|Gênesis]] | 168 | 466 | a fazer |
+| 1 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/01-genesis\|Gênesis]] | 168 | 466 | [[cursos/comentarios-biblicos-audio/estudo/livros/01-genesis\|comentário]] |
 | 2 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/02-exodo\|Êxodo]] | 1 | 316 | a fazer |
 | 3 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/03-levitico\|Levítico]] | 0 | 74 | a fazer |
 | 4 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/04-numeros\|Números]] | 0 | 148 | a fazer |
