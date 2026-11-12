@@ -3,7 +3,7 @@ tipo: comentario
 atualizado: 2026-11-11
 livro: "Gênesis"
 trecho: "Gênesis 12 a 50"
-fontes: ["Matthew Henry (comentário completo, leitura em português)", "Matthew Henry (Concise, em português e em inglês)", "Hernandes Dias Lopes (Comentários Expositivos Hagnos)"]
+fontes: ["Matthew Henry (comentário completo, leitura em português)", "Matthew Henry (Concise, em português e em inglês)", "Hernandes Dias Lopes (Comentários Expositivos Hagnos)", "D. Martyn Lloyd-Jones (Romanos)", "João Calvino (Romanos, Gálatas)", "Martinho Lutero (Gênesis)", "John Owen (Hebreus 8)", "C. H. Spurgeon (Tesouro de Davi)", "Warren W. Wiersbe (Salmos, Provérbios)"]
 ---
 
 # Gênesis 12 a 50: comentário de estudo
@@ -15,7 +15,7 @@ Base do acervo para esta parte:
 
 - **Henry** = comentário completo de Matthew Henry lido em português (série "Matthew Henry 1662-1714", um vídeo por perícope). Vai de Gn 12.1 a Gn 20.7.
 - **Henry (resumo)** = o *Concise Commentary* de Henry: em português (canal Estevão Daniel, Gn 12 a 20) e em inglês (God's Pillars, Gênesis inteiro). É a única voz de Henry de Gn 21 a 50.
-- **Hernandes** = Hernandes Dias Lopes, *Gênesis: o livro das origens* (Hagnos), lido em 28 partes. As partes 14 a 28 cobrem Gn 12 a Gn 31; o audiobook do acervo para no capítulo 34 do livro dele (Gn 31). Ele cita muito Boice, Kidner, Wiersbe, Waltke e Brämer; o nome do autor citado vai junto quando a ideia é dele.
+- **Hernandes** = Hernandes Dias Lopes, *Gênesis: o livro das origens* (Hagnos), lido em 28 partes. As partes 14 a 28 cobrem Gn 12 a Gn 31; o audiobook do acervo para no começo do capítulo 35 do livro dele (Gn 32.1-2). Ele cita muito Boice, Kidner, Wiersbe, Waltke e Brämer; o nome do autor citado vai junto quando a ideia é dele.
 
 De Gn 32 a 50 só o resumo de Henry comenta o texto; a seção avisa quando for assim.
 
@@ -620,3 +620,363 @@ De Gn 32 a 50 só o resumo de Henry comenta o texto; a seção avisa quando for 
 4. A aliança de Mispa (v. 43-55).
 
 **Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/001-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d|Hernandes, parte 28]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]]
+
+> De Gn 32 em diante a série de Hernandes no acervo termina (a parte 28 para em Gn 32.1-2). Até Gn 50, o comentário de base é só o resumo de Henry (*Concise*, em inglês), com os trechos de outras obras que citam a passagem. As seções ficam mais curtas por isso.
+
+## Gênesis 32: Maanaim e Peniel
+
+**O texto.** No caminho, anjos de Deus vêm ao encontro de Jacó, e ele chama o lugar Maanaim ("dois acampamentos"). Manda recado humilde a Esaú ("teu servo Jacó") e ouve que Esaú vem com 400 homens; com muito medo, divide o povo em dois grupos e ora: "sou menor que todas as tuas misericórdias... livra-me da mão de meu irmão... tu disseste: certamente te farei bem". Envia presentes em levas. À noite, sozinho no vau do Jaboque, "lutou com ele um homem até romper o dia"; tocado na coxa, Jacó não o solta: "não te deixarei ir se me não abençoares". "Qual é o teu nome?" "Jacó." "Não te chamarás mais Jacó, mas Israel, porque como príncipe lutaste com Deus e com os homens, e prevaleceste." Jacó chama o lugar Peniel ("vi a Deus face a face, e a minha vida foi salva") e segue mancando ao nascer do sol.
+
+**O que os comentaristas destacam.**
+- **Hernandes (32.1-2):** Jacó tem três encontros com anjos e marca cada lugar: Betel (a porta do céu), Maanaim (o acampamento de Deus na terra) e Peniel; os anjos acampam ao redor dos que obedecem (Hb 1.14) ([Hernandes](https://youtu.be/cfxSiTzlbSY?t=1424), [Hernandes](https://youtu.be/cfxSiTzlbSY?t=1502), [Hernandes](https://youtu.be/cfxSiTzlbSY?t=1581)). Antes, observa que vinte anos em Harã não pacificaram a consciência de Jacó: "o passado o estava alcançando" (Wiersbe) ([Hernandes](https://youtu.be/cfxSiTzlbSY?t=1343), [Hernandes](https://youtu.be/cfxSiTzlbSY?t=1424)).
+- **Henry (resumo):** quando Deus prepara os seus para grandes provas, os prepara com grandes consolos. Jacó, a quem pertencia a promessa, estava em serviço duro enquanto Esaú virara príncipe; mandou recado sem insistir na primogenitura: "ceder aplaca grandes ofensas" (Ec 10.4). Medo vivo do perigo pode andar junto com confiança humilde ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12170), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12249)).
+- **Henry (resumo), a oração (v. 9-12):** "tempos de medo devem ser tempos de oração". Jacó tinha visto os anjos, mas recorre a Deus, não a eles. "Não pode haver modelo melhor de oração": gratidão pelos favores imerecidos, confissão de indignidade, exposição franca do medo, entrega da causa a Deus e apoio só nele; "o melhor que podemos dizer a Deus é o que ele nos disse". O medo não o fez desesperar, e a oração não o fez dispensar os meios: Deus responde ensinando a ordenar os negócios ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12249), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12328)).
+- **Henry (resumo), a luta (v. 24-32):** quando o Espírito ajuda a fraqueza e o desejo é maior que as palavras, "a oração é de fato luta com Deus"; prevalecendo com ele, prevaleceremos contra os inimigos. Jacó preferiu ter todos os ossos deslocados a sair sem bênção: quem quer a bênção de Cristo não aceita recusa ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12328), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12407)). "Jacó" (suplantador) passa a "Israel", príncipe com Deus; "são verdadeiramente honrados os poderosos em oração". O que lutou com Jacó era a segunda pessoa da Trindade, depois Deus manifestado na carne (Os 12.4-5). A coxa ferida o guarda do orgulho das revelações; "é nascer do sol na alma que teve comunhão com Deus" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12407), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12489)).
+- **Lloyd-Jones (Rm 9.4-5):** Paulo diz "israelitas", e não "judeus" ou "hebreus", por causa de Peniel: o nome nasce da luta em que Jacó prevaleceu com Deus ([Lloyd-Jones](https://youtu.be/Szyh1ViCzQI?t=1033)).
+- **Spurgeon (Sl 38.17):** "estou prestes a tropeçar": como Jacó, que passou a mancar depois de lutar com Deus ([Spurgeon](https://youtu.be/aiQzNvgNCew?t=1198)).
+- **Henry (Atos):** a pergunta de Paulo "quem és, Senhor?" (At 9.5) é posta ao lado da de Jacó, "dize-me o teu nome" (v. 29): há esperança quando alguém começa a perguntar por Cristo ([Henry, Atos](https://youtu.be/EZsQyuv0uMk?t=25960)).
+
+**Doutrina.** A oração que luta e prevalece (Gn 32.24-28 ↔ Os 12.3-5 ↔ Lc 18.1-8 ↔ Rm 8.26). Teofania: o anjo do Senhor como o Filho pré-encarnado (leitura de Henry). Novo nome, nova identidade (Gn 32.28 ↔ 2Co 5.17 ↔ Ap 2.17). Ministério dos anjos (Gn 32.1-2 ↔ Sl 34.7).
+
+**Aplicação.**
+- Use o medo como porta para a oração, e a oração como guia para os meios.
+- Ore com as promessas de Deus na boca: "tu disseste".
+- Há bênçãos que só vêm depois de uma noite de luta e de uma ferida que fica.
+- Antes de encontrar o irmão ofendido, encontre-se com Deus.
+
+**Para pregar.** Ideia central: Deus quebra o suplantador e o levanta como príncipe que prevalece em oração.
+1. O acampamento de Deus (v. 1-2).
+2. O medo que vira oração (v. 3-21).
+3. A luta que muda o nome (v. 22-32).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/001-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d|Hernandes, parte 28]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/201-who-are-the-israelites-a-sermon-on-romans-9-4-5|Lloyd-Jones, Rm 9.4-5]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/040-salmo-38-o-tesouro-de-davi-charles-h-spurgeon|Spurgeon, Salmo 38]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/004-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Henry, Atos]]
+
+## Gênesis 33: o reencontro com Esaú
+
+**O texto.** Jacó vê Esaú chegando com 400 homens, põe as servas e filhos à frente, depois Lia, e Raquel e José por último; ele mesmo vai adiante e se inclina sete vezes. Esaú corre, abraça, beija e ambos choram. "Quem são estes?" "Os filhos que Deus graciosamente deu a teu servo." Jacó insiste que Esaú aceite o presente: "vi o teu rosto como se visse o rosto de Deus". Recusa a escolta de Esaú, segue devagar "ao passo das crianças", vai a Sucote e depois a Siquém, compra um campo e levanta um altar: "El-Elohe-Israel".
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** tendo entregado a causa a Deus pela oração, Jacó segue: nada sai errado para quem tem o coração firme em Deus. A humildade desvia a ira; Deus tem nas mãos o coração de todos e o vira quando quer: "não é em vão confiar em Deus" (Pv 16.7) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12489)). À pergunta comum, Jacó responde como quem tem os olhos em Deus ("os filhos que Deus me deu"). É bom quando a religião torna generoso. Mas recusa intimidade com parentes ímpios e poderosos, que esperam que nos juntemos às suas vaidades ou zombam da nossa fé ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12489), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12567)). O cuidado com as crianças e as ovelhas lembra o bom Pastor que leva os cordeiros no colo (Is 40.11): modelo para pais, mestres e pastores ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12567)). Jacó não agradeceu só com palavras: "onde temos uma tenda, Deus precisa ter um altar"; El-Elohe-Israel honra o Deus vivo e verdadeiro como Deus em aliança com ele ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12567), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12646)).
+- Só o resumo de Henry comenta este capítulo no acervo.
+
+**Doutrina.** Deus vira o coração do inimigo (Gn 33.4 ↔ Pv 16.7; 21.1). Reconciliação depois do arrependimento (Mt 5.23-24). Filhos como dom da graça (Sl 127.3). O altar como gratidão concreta.
+
+**Aplicação.**
+- Quem lutou com Deus de noite pode encarar o irmão de dia.
+- Peça perdão com humildade concreta (o presente, a inclinação).
+- Reconciliação não exige intimidade com quem arrasta para longe de Deus.
+- Lidere no ritmo dos mais fracos da casa.
+
+**Para pregar.** Ideia central: o Deus que venceu Jacó em Peniel abre o caminho da reconciliação.
+1. O medo enfrentado com humildade (v. 1-3).
+2. O abraço que só Deus podia dar (v. 4-11).
+3. A sabedoria de seguir o próprio caminho com um altar (v. 12-20).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]]
+
+## Gênesis 34: Diná e o massacre de Siquém
+
+**O texto.** Diná sai para ver as moças da terra; Siquém, filho de Hamor, a vê, a toma e a violenta, e depois quer casar com ela. Hamor propõe casamentos e comércio. Os filhos de Jacó respondem "com dolo": só se todos os homens forem circuncidados. Os siquemitas aceitam por interesse ("o gado deles não será nosso?"). No terceiro dia, Simeão e Levi matam todos os homens; os irmãos saqueiam a cidade. Jacó se queixa: "vós me tendes turbado, fazendo-me cheirar mal entre os moradores"; eles respondem: "devia ele tratar nossa irmã como prostituta?".
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** os jovens estão mais seguros sob o cuidado de pais piedosos; erram os pais que não impedem os filhos de se expor sem necessidade. Diná foi ver como as moças da terra se vestiam e dançavam, e também para ser vista; "o começo do pecado é como soltar as águas" (alusão a Pv 17.14), e é preciso evitar as ocasiões de pecado ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12646), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12725)). Os siquemitas se submeteram ao rito sagrado por interesse, e foi justo que viesse o castigo: nada nos expõe mais que uma religião fingida. Mas Simeão e Levi foram muito injustos: quem age mal sob pretexto de religião é o pior inimigo da verdade, e os crimes dos outros não nos desculpam ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12725)). A cadeia: prazer tolo, sedução, ira, vingança, traição, assassinato; o comércio ilícito entre os sexos, mais que qualquer outro pecado, termina em sangue ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12725), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12805)).
+- **Hernandes (no comentário de Gn 29-30):** liga o episódio ao nome de Diná e explica por que Simeão e Levi perdem lugar na bênção final de Jacó (Gn 49.5-7) ([Hernandes](https://youtu.be/ZKnfhgVfH6Q?t=944), [Hernandes](https://youtu.be/ZKnfhgVfH6Q?t=1177)).
+- **Spurgeon (Sl 105):** o medo de Jacó ("sendo eu pouco povo, ajuntar-se-ão contra mim") explica "quando eram poucos homens em número" do Sl 105.12; temor razoável, se olhasse só as circunstâncias ([Spurgeon](https://youtu.be/ojC9PXDw2Qk?t=5676)).
+- Observação: o resumo de Henry põe parte da culpa na exposição de Diná; o texto bíblico atribui o crime a Siquém. Para pregar, convém deixar claro quem é o agressor _(nota geral)_.
+
+**Doutrina.** O pecado sexual e sua cadeia de violência (Gn 34 ↔ 2Sm 13 ↔ Tg 1.14-15). Religião usada como arma é profanação (Gn 34.13-25 ↔ Mt 23). A vingança pertence a Deus (Rm 12.19). Consequências para as gerações (Gn 49.5-7).
+
+**Aplicação.**
+- Pais: protejam os filhos; não deixem que se exponham sem cuidado em ambientes que os engolem.
+- Nunca use o sagrado (aliança, rito, igreja) como instrumento de engano.
+- Justiça não é vingança: a ira desgovernada multiplica o mal.
+- Um pai omisso (Jacó calado até o fim) deixa a casa decidir com a espada.
+
+**Para pregar.** Ideia central: quando a família de Deus se mistura com o mundo e se vinga com as próprias mãos, o nome de Deus cheira mal entre os povos.
+1. A violência sofrida (v. 1-4).
+2. A religião usada como armadilha (v. 5-24).
+3. A vingança que desonra (v. 25-31).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/002-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d|Hernandes, parte 27]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-treasury-en/012-the-treasury-of-david-vol-5-abridged-by-charles-h-spurgeon-part-1-2-fu|Spurgeon, Tesouro de Davi vol. 5]]
+
+## Gênesis 35-36: de volta a Betel; mortes; a linhagem de Esaú
+
+**O texto.** Deus manda Jacó subir a Betel e fazer ali um altar. Jacó ordena à casa: "lançai fora os deuses estranhos, purificai-vos e mudai as vestes"; enterra os ídolos e as argolas sob o carvalho de Siquém. O terror de Deus cai sobre as cidades e ninguém os persegue. Em Betel ele levanta o altar (El-Betel); morre Débora, ama de Rebeca. Deus aparece de novo, confirma o nome Israel e diz: "Eu sou o Deus Todo-Poderoso; frutifica e multiplica-te; reis sairão de ti; a terra te darei". Jacó levanta coluna e derrama libação. A caminho de Efrata, Raquel morre ao dar à luz: ela o chama Benoni, Jacó o chama Benjamim. Rúben se deita com Bila, "e Israel o soube". Isaque morre aos 180 anos, e Esaú e Jacó o sepultam. Gn 36 traz as gerações de Esaú, que é Edom, e os reis que reinaram em Edom "antes que houvesse rei sobre os filhos de Israel".
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** Betel tinha sido esquecido, mas Deus lembra os deveres negligenciados, pela consciência ou pela providência; votos devem ser pagos sem demora, "mas antes tarde do que nunca". O chefe de família usa a autoridade para manter a religião em casa (Js 24.15); em casas com altar há às vezes mais deuses estranhos do que se supõe; roupas limpas sem coração limpo de nada valem; e se Jacó tivesse pedido os ídolos antes, teriam saído antes ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12805), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12884)). "O caminho do dever é o caminho da segurança"; Deus governa o mundo por terrores secretos na mente dos homens mais do que imaginamos ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12884)).
+- **Henry (resumo):** o consolo dos santos nas ordenanças não vem tanto de Betel, a casa de Deus, mas de El-Betel, o Deus da casa: as ordenanças são vazias se não encontramos Deus nelas. Servos antigos e fiéis devem ser honrados (Débora). El Shaddai, o Deus suficiente; a descendência e a terra tinham sentido espiritual: Cristo é a semente prometida e o céu a terra prometida ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=12964)). Raquel disse "dá-me filhos, senão morro", e ao ter filhos morreu: só Deus sabe o que é melhor; "é o Senhor, faça o que bem lhe parecer". Benjamim, "filho da minha mão direita", amparo da velhice ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13045)).
+- **Henry (resumo):** quem promete a si segredo no pecado costuma se decepcionar (Rúben). Isaque viveu uns quarenta anos depois de "pôr a casa em ordem": não morremos uma hora antes por isso, mas muito melhor. A concórdia de Esaú e Jacó no enterro mostra como Deus mudou o coração de Esaú; é triste ver parentes brigando por bens junto ao túmulo ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13122)).
+- **Henry (resumo), Gn 36:** as listas mostram a fidelidade de Deus à promessa a Abraão. Esaú é chamado Edom, nome que lembra o guisado. Os filhos da aliança muitas vezes ficam atrás em prosperidade: Edom tinha reis enquanto Israel era escravo no Egito. Seir era "terra da possessão"; Canaã, só da promessa. "Os filhos deste mundo têm tudo na mão e nada em esperança" (Lc 16.25); mas é incomparavelmente melhor ter Canaã em promessa que Seir em posse ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13122), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13201)).
+- **Spurgeon (Sl 105):** a renovação da aliança em Gn 35.9-12, ligada à mudança de nome, vem logo depois do massacre de Siquém, quando Jacó temia ser destruído ([Spurgeon](https://youtu.be/ojC9PXDw2Qk?t=5676)).
+- **Hernandes (no comentário de Gn 29-30):** Raquel morre ao dar à luz o filho que pediu; Benoni vira Benjamim; Débora, a ama, serviu duas gerações e morreu em Betel ([Hernandes](https://youtu.be/ZKnfhgVfH6Q?t=1497), [Hernandes](https://youtu.be/2jDJla3ZhBE?t=552)).
+
+**Doutrina.** Avivamento como volta a Betel: arrependimento, remoção dos ídolos, culto (Gn 35.1-4 ↔ Js 24.14-15 ↔ 2Co 6.16-7.1). El Shaddai confirma a aliança (Gn 35.11 ↔ 17.1; 28.3). Promessa e posse: Israel e Edom (Gn 36 ↔ Hb 11.13 ↔ Lc 16.25 ↔ Ml 1.2-4).
+
+**Aplicação.**
+- Qual é o seu Betel esquecido? Volte e pague o voto.
+- Antes de subir, enterre os ídolos da casa.
+- Busque o Deus da casa, não só a casa de Deus.
+- Não meça a fé pela posse de agora; Edom teve reis antes de Israel.
+
+**Para pregar.** Ideia central: voltar a Betel é voltar ao Deus de Betel, e isso começa enterrando os ídolos.
+1. O chamado a voltar (35.1).
+2. A purificação da casa (35.2-5).
+3. O Deus que confirma a aliança no meio das perdas (35.6-29).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-treasury-en/012-the-treasury-of-david-vol-5-abridged-by-charles-h-spurgeon-part-1-2-fu|Spurgeon, Tesouro de Davi vol. 5]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/hernandes-comentarios-expositivos/002-genesis-comentarios-expositivos-hagnos-o-livro-das-origens-hernandes-d|Hernandes, parte 27]]
+
+## Gênesis 37: José, os sonhos e a venda
+
+**O texto.** José, de 17 anos, pastoreia com os irmãos e leva ao pai a má fama deles. Jacó o ama mais que a todos e lhe faz uma túnica especial; os irmãos o odeiam. José sonha com feixes e depois com sol, lua e onze estrelas inclinando-se a ele; o ódio cresce, e o pai "guardava o caso". Enviado a Siquém e Dotã, José é visto de longe: "eis que vem o sonhador; vinde, matemo-lo". Rúben propõe a cisterna para salvá-lo depois; jogam José na cova vazia e se sentam para comer. Judá propõe vendê-lo aos ismaelitas por vinte moedas de prata. Mancham a túnica com sangue de cabrito; Jacó a reconhece ("uma fera o devorou"), rasga as vestes e recusa consolo. José é vendido no Egito a Potifar.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** na história de José vê-se algo de Cristo, primeiro humilhado e depois exaltado, e a sorte dos cristãos, que por muitas tribulações entram no reino; nenhuma outra mostra tanto as obras da mente humana e a providência que as usa ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13201), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13281)). José, embora querido, não foi criado na ociosidade: "quem é criado para não fazer nada costuma não prestar para nada". Mas foi errado Jacó vesti-lo melhor que os outros: diferença entre filhos gera brigas. José levou ao pai a conduta dos irmãos não como fofoqueiro, mas como irmão fiel ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13281)).
+- **Henry (resumo):** José sonhou com a exaltação, não com a prisão, como os jovens que só sonham com prosperidade. Os irmãos entenderam o sonho e, querendo frustrá-lo, foram instrumentos de cumpri-lo, como os judeus que, decididos a que Cristo não reinasse, o crucificaram e abriram caminho para a exaltação que queriam impedir ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13360)). "Quem odeia a seu irmão é homicida" (1Jo 3.15); Rúben, que mais teria motivo de ciúme, é o melhor amigo. José é tipo de Cristo: amado do Pai, odiado pelo mundo, enviado em humildade, os seus não o receberam ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13440)). Comem pão enquanto o irmão definha na cova (Am 6.6); mas "a ira do homem louvará a Deus" (Sl 76.10) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13440), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13520)).
+- **Henry (resumo):** Satanás ensina a esconder um pecado com outro; os irmãos, "consoladores hipócritas", poderiam consolar contando a verdade. "Afeto desmedido termina em dor desmedida." Da maldade dos irmãos, da cobiça dos mercadores e da compra de Potifar, Deus encadeia a descida ao Egito, o êxodo, a verdadeira religião e o evangelho entre as nações ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13520), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13598)).
+- **Henry (Atos 7):** Estêvão lembra José como o "nazireu entre os irmãos" invejado e vendido: cedo os filhos de Israel começaram a invejar os que se destacavam, e a inimizade contra Cristo foi o caso maior ([Henry, Atos](https://youtu.be/EZsQyuv0uMk?t=10174)).
+
+**Doutrina.** Providência que usa o pecado sem aprová-lo (Gn 37 ↔ 45.5-8 ↔ 50.20 ↔ At 2.23). José como tipo de Cristo (amado, rejeitado, vendido; Jo 1.11; Mt 26.15). Inveja e ódio fraterno (1Jo 3.12-15; Tg 3.16).
+
+**Aplicação.**
+- Pais: amem todos; preferência visível planta ódio entre irmãos.
+- O sonho de Deus costuma passar pela cova antes do trono.
+- Cuidado com a mentira que encobre outra mentira.
+- Quando tudo parece perdido, a providência já está tecendo o caminho.
+
+**Para pregar.** Ideia central: os homens tramam contra o escolhido de Deus, mas Deus usa a trama para salvar.
+1. Um filho amado e odiado (v. 1-11).
+2. Uma cova e vinte moedas (v. 12-28).
+3. Uma túnica ensanguentada e um Deus que não perdeu o controle (v. 29-36).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/004-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Henry, Atos]]
+
+## Gênesis 38: Judá e Tamar
+
+**O texto.** Judá se separa dos irmãos, casa com uma cananeia e tem Er, Onã e Selá. Er é mau e o Senhor o mata; Onã se recusa a dar descendência ao irmão e também morre. Judá adia o casamento de Tamar com Selá. Viúvo, sobe a Timna; Tamar, disfarçada de prostituta, se deita com ele e fica com o selo, o cordão e o cajado como penhor. Grávida, é condenada por Judá ("tirai-a fora para que seja queimada"), até mostrar os objetos: "mais justa é ela do que eu". Nascem os gêmeos Perez e Zerá.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** é um espanto que, de todos os filhos de Jacó, o Senhor viesse de Judá (Hb 7.14): Deus mostra que a escolha é da graça e não do mérito, que Cristo veio salvar pecadores, "dos quais o principal", e que a dignidade de Cristo vem dele mesmo e não dos antepassados. Os judeus, chamados por esse Judá, tinham pouca razão para se gabar (Jo 8.41). A humildade de Jesus em aceitar tais antepassados deve torná-lo mais querido ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13598), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13676)).
+- **Henry (Mateus 1.19):** contrasta a ponderação de José, marido de Maria, com a pressa de Judá em sentenciar Tamar: "pensar nas coisas como José pensou" daria mais moderação aos nossos julgamentos ([Henry, Mateus](https://youtu.be/1uD0axkLRTM?t=556)). No comentário de Mt 1, Henry nota que Tamar está na genealogia de Cristo (ver [[cursos/comentarios-biblicos-audio/estudo/livros/40-mateus-01-13|Mateus 1-13]]).
+- Só o resumo de Henry e as citações de Mateus tratam o capítulo no acervo.
+
+**Doutrina.** Graça soberana na linhagem do Messias (Gn 38.29 ↔ Rt 4.18-22 ↔ Mt 1.3). Hipocrisia de quem condena no outro o próprio pecado (Rm 2.1). O levirato e a responsabilidade com a família (Dt 25.5-10).
+
+**Aplicação.**
+- Ninguém está longe demais para a graça entrar na sua história.
+- Antes de pedir fogo para o pecado alheio, olhe o seu cajado na mão do outro.
+- Confesse como Judá: "mais justa é ela do que eu".
+
+**Para pregar.** Ideia central: a genealogia de Cristo passa por uma história de vergonha, porque ele veio salvar pecadores.
+1. Uma família que se afasta (v. 1-11).
+2. Um pecado exposto (v. 12-26).
+3. Uma graça que continua a linha (v. 27-30).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/002-o-nascimento-de-cristo-mt-1-18-25-matthew-henry-1662-1714|Henry, Mt 1.18-25]]
+
+## Gênesis 39: José na casa de Potifar e na prisão
+
+**O texto.** "O Senhor era com José", e ele prospera na casa de Potifar, que lhe entrega tudo; Deus abençoa a casa do egípcio por causa dele. A mulher de Potifar insiste dia após dia: "deita-te comigo". José recusa: "como faria eu este tamanho mal e pecaria contra Deus?". Num dia em que a casa está vazia, ela o agarra pela roupa; ele foge deixando a veste. Ela o acusa; Potifar o põe na prisão do rei. "Mas o Senhor era com José", que acha graça aos olhos do carcereiro e passa a administrar a prisão.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** os inimigos podem tirar as distinções exteriores, os amigos e a liberdade, mas não a sabedoria, a graça, a presença do Senhor nem a comunhão com Deus. "Os bons são a bênção do lugar onde vivem", até servos desprezados; a prosperidade dos ímpios muitas vezes é por causa dos piedosos ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13676), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13754)).
+- **Henry (resumo), a tentação:** a beleza é laço; é preciso fazer aliança com os olhos. Satanás, que não venceu José com as adversidades, atacou com os prazeres, "que arruinaram mais gente". A tentação vinha de quem tinha poder sobre ele, em hora e lugar favoráveis, com insistência constante; o escape foi obra da graça tão grande quanto a dos três jovens na fornalha ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13754), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13833)). Três argumentos: quem ele era (alguém em aliança com Deus), o que era o pecado ("chame o pecado pelo nome e nunca o diminua") e contra quem (contra Deus). E venceu fugindo, sem conversar com a tentação ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13912)).
+- **Henry (resumo):** "quem quebrou os laços do pudor não será preso pelos da verdade"; não é novidade o melhor dos homens ser acusado do pior crime pelos piores criminosos, e há um dia em que todos aparecerão como são ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13912), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13991)). "Quem tem boa consciência na prisão tem um bom Deus ali"; o bom homem faz o bem onde estiver. Olhar, por José, para Jesus: tentado sem pecado, caluniado e preso sem causa, que pela cruz subiu ao trono ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=13991), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14072)).
+- **Henry (Atos):** Deus deu a Paulo favor diante dos guardas como deu a José diante do carcereiro (Gn 39.21; cf. Sl 106.46) ([Henry, Atos](https://youtu.be/wAaT-Qne3Bg?t=9690)).
+- **Wiersbe (Pv 7):** quase todos os que caem em pecado sexual se puseram de propósito no lugar da tentação; José fugiu (2Tm 2.22): "não podemos evitar ser tentados, mas podemos evitar tentar a nós mesmos" ([Wiersbe](https://youtu.be/-oWceKgxmwg?t=161)).
+
+**Doutrina.** A presença de Deus na adversidade (Gn 39.2, 21 ↔ Is 43.2 ↔ Hb 13.5). Todo pecado é contra Deus (Gn 39.9 ↔ Sl 51.4). Fugir da imoralidade (1Co 6.18; 2Tm 2.22). Cristo tentado sem pecado (Hb 4.15).
+
+**Aplicação.**
+- Seja bênção no lugar onde está, mesmo como "escravo".
+- Chame o pecado pelo nome: "tamanho mal contra Deus".
+- Não negocie com a tentação: fuja, mesmo perdendo a roupa.
+- Inocência pode levar à prisão; Deus está também lá.
+
+**Para pregar.** Ideia central: "o Senhor era com José" na prosperidade, na tentação e na prisão.
+1. Na casa: fiel e frutífero (v. 1-6).
+2. Na tentação: firme e em fuga (v. 7-18).
+3. Na prisão: injustiçado, mas não abandonado (v. 19-23).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/007-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Henry, Atos]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/017-proverbios-7-por-fim-o-pecado-sexual-conduz-a-morte-comentario-de-warr|Wiersbe, Provérbios 7]]
+
+## Gênesis 40-41: os sonhos e a exaltação de José
+
+**O texto.** Na prisão, o copeiro e o padeiro de Faraó têm sonhos e estão tristes. José pergunta por que estão abatidos e diz: "não são de Deus as interpretações?". O copeiro será restaurado em três dias, o padeiro enforcado; José pede ao copeiro que se lembre dele, mas ele o esquece. Dois anos depois, Faraó sonha com sete vacas gordas devoradas por sete magras e sete espigas cheias por sete mirradas. O copeiro se lembra; José, barbeado e vestido, diz: "não está em mim; Deus dará resposta de paz a Faraó". Sete anos de fartura e sete de fome; aconselha um homem sábio e reservas. Faraó: "acharíamos um homem como este, em quem há o Espírito de Deus?". José, aos 30 anos, é posto sobre o Egito, recebe o anel, o nome Zafenate-Paneia e Asenate por mulher; armazena trigo como areia do mar. Nascem Manassés ("Deus me fez esquecer") e Efraim ("Deus me fez frutificar"). Vem a fome, e "toda a terra vinha ao Egito para comprar de José".
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** José se compadece da tristeza dos presos: "olhar o rosto triste do irmão" alivia; e aprender a examinar a causa da própria tristeza ("por que estás abatida, ó minha alma?"). Ele dá a glória a Deus. Ministros são intérpretes: se a mensagem é desagradável, não é culpa deles ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14072)). José declara a própria inocência sem falar mal dos irmãos, da senhora ou do senhor ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14072), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14150)). O copeiro esqueceu: não estranhe ódio em troca de amor; José aprendeu a confiar só em Deus: "não se pode esperar pouco demais do homem nem demais de Deus". E nós somos mais ingratos com Cristo, que não só predisse a nossa libertação, mas a operou ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14150), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14228)).
+- **Henry (resumo, Gn 41):** o tempo de Deus para libertar é o mais adequado: solto antes, José talvez voltasse para Canaã e não seria a bênção que foi ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14306)). A dependência é sempre da causa primeira, seja chuva ou rio; não sabemos se amanhã será como hoje: aprender a ter e a passar falta. As grandes colheitas foram tragadas pela fome: há um pão que dura para a vida eterna (Jo 6.27) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14306), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14385)). Aviso justo pede bom conselho: Deus avisa de um dia de prova; "provê agora" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14385)). Alguns traduzem Zafenate-Paneia como "salvador do mundo": as glórias mais altas são postas sobre Cristo, a quem foi dado todo poder ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14465)). Os nomes dos filhos reconhecem a providência; anos de fartura terminam: "o que a tua mão achar para fazer, faze-o". Há fome do pão da vida em toda a terra: "ide a Jesus e fazei o que ele vos disser" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14465), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14546)).
+
+**Doutrina.** Deus revela e governa a história (Gn 41.16, 25, 32 ↔ Dn 2.28 ↔ Am 3.7). Humilhação e exaltação (Gn 41 ↔ Sl 105.17-22 ↔ Fp 2.8-9 ↔ 1Pe 5.6). Sabedoria e prudência no tempo de fartura (Pv 6.6-8). Cristo, o pão da vida (Jo 6.35).
+
+**Aplicação.**
+- Na sua prisão, repare na tristeza do outro.
+- Dê a glória a Deus pelo dom que você tem: "não está em mim".
+- Quando for esquecido, aprenda a esperar de Deus.
+- Prepare-se em tempo de fartura; a fome vem.
+- Há fome de Deus no mundo: indique o Celeiro.
+
+**Para pregar.** Ideia central: o Deus que esquece não esquece; no tempo dele, a prisão vira palácio para salvar muitos.
+1. Fiel no esquecimento (40).
+2. Humilde diante do trono (41.1-36).
+3. Exaltado para servir e salvar (41.37-57).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]]
+
+## Gênesis 42-44: os irmãos diante de José
+
+**O texto.** Jacó manda dez filhos ao Egito comprar trigo e retém Benjamim. Os irmãos se prostram diante de José sem reconhecê-lo; ele os reconhece, lembra-se dos sonhos e fala duramente: "sois espias". Prende-os três dias, retém Simeão e exige que tragam o irmão mais novo. Eles dizem entre si: "na verdade somos culpados acerca de nosso irmão"; José se afasta e chora. O dinheiro volta nos sacos e eles se assustam: "que é isto que Deus nos fez?". Jacó recusa: "tudo isso vem sobre mim". A fome aperta; Judá se oferece como fiador de Benjamim; Jacó cede ("se eu for desfilhado, desfilhado ficarei"), manda presentes e o dinheiro em dobro. No Egito, são levados à casa de José e banqueteiam; a porção de Benjamim é cinco vezes maior. Na volta, a taça de José é achada no saco de Benjamim; todos voltam e se prostram. Judá intercede longamente e se oferece como escravo no lugar do menino, para não ver o pai morrer de tristeza.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** ver outros supridos é espora: haverá outros alimentados na alma e nós morrendo de fome? "Há provisão em Cristo, mas é preciso ir a ele" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14546), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14625)). José foi duro não por vingança, mas para levá-los ao arrependimento; Deus às vezes fala asperamente com aqueles para quem guarda grande misericórdia. "Eu temo a Deus": de quem teme a Deus se espera trato justo ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14625)). A consciência traz de volta o que foi feito há muito tempo; as aflições despertam a consciência; quando nos achamos injustiçados, lembremos o mal que fizemos. Rúben se consola de ter feito o que podia ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14704)). Como José, Cristo dá provisão sem dinheiro e sem preço; consciências culpadas leem mal até as boas providências ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14704), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14782)).
+- **Henry (resumo):** "tudo isso vem sobre mim", disse Jacó, e tudo estava a favor dele: muitas vezes achamos contra nós o que trabalha por nós (Rm 8.28; 2Co 4.17). Assim o Senhor Jesus se oculta, repreende e humilha para quebrar o orgulho e levar ao arrependimento verdadeiro ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14782), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14862)). É honesto devolver até o que veio por engano dos outros; podemos viver sem bálsamo e mel, não sem pão; "seja feita a tua vontade" deve fechar todo pedido por bens desta vida ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=14940), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15018)). O mordomo de José parece ter chegado a conhecer o Deus dos hebreus por meio do senhor: servos piedosos falam de Deus ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15018)). A porção de Benjamim testava a inveja; assim Jesus mostra aos seus a necessidade deles e depois lhes dá um gosto do seu amor ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15098)).
+- **Henry (resumo, Gn 44):** a taça testava se odiariam o outro filho de Raquel; "não se julga o que os homens são pelo que foram". Na aflição em que achamos que os homens nos fazem mal, reconheçamos que Deus é justo e acha o nosso pecado ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15179), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15259)). A fidelidade de Judá a Benjamim foi recompensada séculos depois, quando Benjamim ficou com Judá; e "nosso Senhor procedeu de Judá" (Hb 7.14): não só intercedeu pelos transgressores, mas se fez fiador por eles ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15259)).
+
+**Doutrina.** Arrependimento produzido pela disciplina (Gn 42.21 ↔ Hb 12.11 ↔ 2Co 7.10). Providência que parece contra e é a favor (Gn 42.36 ↔ Rm 8.28). Cristo, fiador e intercessor (Gn 43.9; 44.33 ↔ Hb 7.22, 25). Mudança real de caráter (Judá em Gn 37 e Gn 44).
+
+**Aplicação.**
+- Deixe a consciência falar: o pecado antigo precisa ser tratado.
+- O "tudo está contra mim" pode ser o começo do livramento.
+- Ofereça-se no lugar do outro: isso é amor de Judá, e é o caminho de Cristo.
+- Não julgue alguém só pelo que foi; Deus muda pessoas.
+
+**Para pregar.** Ideia central: Deus usa a fome e a dureza de José para trazer os irmãos ao arrependimento e formar neles um coração novo.
+1. A consciência despertada (42).
+2. O medo e a graça na mesma mesa (43).
+3. O fiador que se oferece (44).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]]
+
+## Gênesis 45: "Eu sou José"
+
+**O texto.** José não se contém, manda sair todos e chora alto: "Eu sou José; vive ainda meu pai?". Os irmãos ficam aterrados. "Chegai-vos a mim... não vos entristeçais, nem vos pese aos vossos olhos por me haverdes vendido para cá; porque para conservação da vida Deus me enviou adiante de vós... Assim não fostes vós que me enviastes para cá, senão Deus." Manda buscar o pai para morar em Gósen, abraça Benjamim e beija a todos. Faraó oferece o melhor da terra e carros. José despede os irmãos: "não contendais pelo caminho". Jacó desfalece de incredulidade, mas ao ver os carros revive: "basta; ainda vive meu filho José; irei e o verei antes que morra".
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** José esperou até que estivessem humilhados pelo pecado, lembrados dele, respeitosos com o pai e ternos com Benjamim; então se revelou. Mandou sair os outros: Cristo se dá a conhecer aos seus longe da vista do mundo. As lágrimas representam a compaixão divina para com o penitente. "Eu sou José" humilha e anima, como "Eu sou Jesus" a Paulo e "Sou eu, não temais" aos discípulos ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15337)). Os pecadores devem se entristecer pelo pecado ainda que Deus tire o bem dele, porque isso não é mérito deles; quando Cristo se manifesta à alma, ela não acha o pecado menor, acha maior, e ainda assim fica armada contra o desespero ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15415)). Sustentar os pais é "piedade em casa" (1Tm 5.4); depois da reconciliação vem a comunhão doce ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15415)).
+- **Henry (resumo):** as melhores coisas deste mundo são "tralha"; há coisas melhores na terra para onde Cristo, o nosso José, foi preparar lugar. "Não contendais pelo caminho": somos irmãos, todos culpados, todos perdoados, num caminho pelo Egito com muitos olhos sobre nós, rumo à Canaã celestial. "Desfalecemos porque não cremos" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15493), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15571)). Quando Jesus manda buscar os seus, o pensamento de vê-lo faz dizer: "basta, estou disposto a morrer" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15571), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15651)).
+- **Lloyd-Jones (Rm 9.17-18):** para entender o endurecimento de Faraó, compara com Gn 45.7-8: a ação vergonhosa dos irmãos é atribuída a Deus ("não fostes vós, senão Deus"), e o mesmo em Gn 50.20 ([Lloyd-Jones](https://youtu.be/si1Re6_oTbI?t=1737), [Lloyd-Jones](https://youtu.be/si1Re6_oTbI?t=1815)).
+- **Spurgeon (Sl 105, citando Thomas Adams):** os irmãos venderam José, nós nos vendemos ao pecado; José foi solto da prisão, nós resgatados da escravidão; a causa dele foi reconhecida, nós fomos absolvidos em Cristo; ele foi vestido de glória, nós seremos ([Spurgeon](https://youtu.be/7AREOKl1CP4?t=956)).
+
+**Doutrina.** Providência soberana que inclui as ações más dos homens, sem tirar a culpa deles (Gn 45.5-8 ↔ 50.20 ↔ At 2.23; 4.27-28 ↔ Rm 9.17). Reconciliação e perdão (Ef 4.32; Cl 3.13). Cristo que se revela aos seus (Jo 20.16; At 9.5).
+
+**Aplicação.**
+- Perdoe olhando a mão de Deus na sua história, sem negar o mal que fizeram.
+- Quando Cristo se mostra, o pecado parece maior e a esperança também.
+- Irmãos perdoados: não briguem no caminho.
+- Cuidem dos pais: piedade começa em casa.
+
+**Para pregar.** Ideia central: Deus estava por trás de tudo, e por isso há perdão e lugar para todos.
+1. O irmão que se revela (v. 1-4).
+2. O Deus que estava por trás (v. 5-8).
+3. A casa que se reúne (v. 9-28).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/211-hardening-of-pharaoh-s-heart-a-sermon-on-romans-9-17-18|Lloyd-Jones, Rm 9.17-18]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/107-salmo-105-o-tesouro-de-davi-charles-h-spurgeon|Spurgeon, Salmo 105]]
+
+## Gênesis 46-47: Jacó desce ao Egito
+
+**O texto.** Em Berseba, Jacó oferece sacrifícios; Deus fala em visões: "não temas descer ao Egito, porque eu te farei ali uma grande nação; eu descerei contigo e certamente te farei tornar a subir". Segue a lista dos setenta da casa de Jacó. José vai ao encontro do pai em Gósen e chora longamente: "agora já posso morrer". José orienta os irmãos a dizer que são pastores, abominação para os egípcios, para ficarem em Gósen. Diante de Faraó, Jacó o abençoa e diz: "os dias dos anos das minhas peregrinações são 130; poucos e maus". Na fome, José compra para Faraó o dinheiro, o gado, as terras e as pessoas do Egito, com o quinto da colheita como tributo; o povo diz: "tu nos tens dado a vida". Israel multiplica em Gósen; perto da morte, Jacó faz José jurar que o sepultará em Canaã, e se inclina sobre a cabeceira da cama.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** até nos empreendimentos mais alegres devemos buscar conselho e bênção do Senhor; toda mudança lembra a mudança para fora deste mundo, e só a presença de Cristo tira o medo no vale da sombra da morte ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15651)). 215 anos depois da promessa (Gn 12.2), a família tinha só setenta: a promessa é certa e muitas vezes lenta, para mostrar o poder de Deus ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15651), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15730)). José, que os irmãos quiseram eliminar, agora cuida de acomodá-los: bem por mal. Não lhes arranjou postos na corte, para não expô-los à inveja e ao esquecimento de Canaã; ofício honesto não é vergonha, vergonha é ser ocioso; "melhor ser a honra de um posto humilde que a vergonha de um alto" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15730), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15809)).
+- **Henry (resumo):** José não se envergonha dos irmãos pobres, como Cristo não se envergonha de nos chamar irmãos; seja qual for o ofício, procure excelência ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15809), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15887)). Jacó abençoa Faraó como quem não tem vergonha da fé. Chama a vida de peregrinação, conta por dias, poucos diante da eternidade e maus; "já que são maus, é bom que sejam poucos". A resposta lembraria a Faraó que a prosperidade não dura nem satisfaz ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15887), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15968)). Henry diz que a política agrária de José não se julga por regras modernas e que os egípcios o viam como benfeitor; "tu nos salvaste a vida" é o que multidões dirão a Jesus; se deram tudo pela vida do corpo, é demais darmos tudo a Cristo? ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=15968), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16046), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16126)).
+- **Henry (resumo):** Israel, príncipe com Deus, também tem de morrer; vê a morte chegar e cuida não da pompa, mas de ser sepultado em Canaã, tipo do céu (Hb 11.14); "inclinou-se sobre a cabeceira", adorando (Hb 11.21) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16126), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16204)).
+
+**Doutrina.** Deus desce com o seu povo (Gn 46.3-4 ↔ Êx 3.8 ↔ Is 43.2). Peregrinação (Gn 47.9 ↔ Hb 11.13; 1Pe 2.11 ↔ Sl 90.10, 12). A promessa lenta e segura (Gn 15.13-14 ↔ Êx 1.7). Cristo não se envergonha dos irmãos (Hb 2.11).
+
+**Aplicação.**
+- Antes de mudar de cidade ou emprego, ore e ofereça a Deus.
+- Não troque a fé por um cargo que faça esquecer Canaã.
+- Conte os dias: são poucos, e o lar é outro.
+- Não tenha vergonha da família pobre nem do trabalho humilde.
+
+**Para pregar.** Ideia central: o peregrino desce ao Egito com Deus e de olhos em Canaã.
+1. Descer com a promessa (46.1-27).
+2. Viver como peregrino honesto (46.28-47.12).
+3. Morrer olhando para a terra prometida (47.27-31).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]]
+
+## Gênesis 48: Jacó abençoa Efraim e Manassés
+
+**O texto.** Jacó, doente, recebe José com os filhos. Lembra a aparição de El Shaddai em Luz e adota Efraim e Manassés: "serão meus, como Rúben e Simeão". Lembra Raquel, sepultada no caminho de Efrata. Abraça os netos: "eu não cuidava ver o teu rosto, e eis que Deus me fez ver também a tua descendência". Cruza as mãos, pondo a direita sobre Efraim, o mais novo; José tenta corrigir, e ele responde: "eu o sei, meu filho, eu o sei". Abençoa: "o Deus em cuja presença andaram meus pais, o Deus que me sustentou desde que eu nasci até hoje, o Anjo que me livrou de todo o mal, abençoe estes rapazes, e seja chamado neles o meu nome". Dá a José uma porção a mais.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** o leito de morte dos crentes, com orações e conselhos, impressiona os jovens; convém levar os filhos nessas ocasiões e viver de modo que as palavras finais tenham peso. Todos os crentes são abençoados na morte, mas nem todos partem igualmente cheios de consolo ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16204), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16282)). A adoção ensina os netos a tomar a sorte com o povo de Deus e não com a grandeza do Egito: "é melhor ser pequeno na igreja do que grande fora dela" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16282)). Os dois homens reconhecem a Deus nos consolos ("os filhos que Deus me deu"; "Deus me fez ver"); Deus não só previne os medos, excede as esperanças. "O Anjo que me livrou de todo mal" é Cristo, o anjo da aliança, que redime de todo mal ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16282), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16360)). As mãos cruzadas não foram engano nem preferência, mas espírito de profecia: "a graça não observa a ordem da natureza"; Deus escolhe as coisas fracas ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16360), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16438)).
+- **Calvino (Romanos 9.4):** Paulo honra os judeus como "israelitas" porque Jacó pediu como a maior bênção para a posteridade que o seu nome fosse invocado sobre ela (Gn 48.16) ([Calvino](https://youtu.be/MvMMyRFyBhg?t=3839)).
+
+**Doutrina.** Bênção da aliança passada às gerações (Gn 48.15-16 ↔ Hb 11.21). Eleição que inverte a ordem natural (Gn 48.14, 19 ↔ 25.23 ↔ 1Co 1.27). O Anjo redentor (Gn 48.16 ↔ Êx 23.20-21 ↔ Ml 3.1).
+
+**Aplicação.**
+- Testemunhe a fidelidade de Deus diante dos netos.
+- Prefira para os filhos o povo de Deus à grandeza do Egito.
+- Reconheça Deus em cada consolo: "Deus me fez ver".
+- Aceite que Deus abençoe de modo diferente do que você planejou.
+
+**Para pregar.** Ideia central: o velho Jacó, apoiado no cajado, passa adiante a bênção do Deus que o pastoreou.
+1. A memória da graça (v. 1-7).
+2. A adoção na aliança (v. 8-16).
+3. A soberania que cruza as mãos (v. 17-22).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full|Calvino, Romanos (parte 2)]]
+
+## Gênesis 49: as bênçãos de Jacó
+
+**O texto.** "Ajuntai-vos, e anunciar-vos-ei o que vos há de acontecer nos derradeiros dias." Rúben, instável como a água, perde a primazia por ter subido ao leito do pai. Simeão e Levi: "maldito o seu furor", serão espalhados em Israel. Judá: os irmãos o louvarão; leãozinho; "o cetro não se arredará de Judá, nem o legislador dentre seus pés, até que venha Siló; e a ele se congregarão os povos"; lavará a roupa no vinho. Zebulom à beira-mar; Issacar, jumento forte que viu que o descanso era bom; Dã julgará e será serpente no caminho; "a tua salvação espero, ó Senhor"; Gade, Aser, Naftali; José, ramo frutífero junto à fonte, atacado pelos flecheiros, mas os seus braços foram fortalecidos "pelas mãos do Poderoso de Jacó, o Pastor, a Pedra de Israel"; Benjamim, lobo que despedaça. Jacó manda ser sepultado em Macpela, recolhe os pés na cama e expira.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** o ajuntamento dos filhos era preceito de unidade e anúncio de que seriam um só povo; não são sentimentos particulares, é "a linguagem do Espírito Santo" sobre as tribos ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16438)). Rúben: "os homens não prosperam porque não se fixam"; o pecado deixou infâmia duradoura. Simeão e Levi: Jacó amaldiçoa a ira, não as pessoas; o castigo de Levi virou bênção, espalhado como sacerdote depois do zelo no bezerro de ouro (Êx 32) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16438), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16518)).
+- **Henry (resumo), Judá:** leão que desfruta a força sem vexar os outros, "isto é ser verdadeiramente grande"; tribo real de onde viria Siló, o pacífico Salvador; Jacó moribundo viu de longe o dia de Cristo. Até Cristo, Judá teve autoridade; depois da crucificação ela foi encurtada e Jerusalém destruída. O vinho é símbolo do sangue de Cristo, e as bênçãos do evangelho são vinho e leite sem dinheiro (Is 55.1) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16518), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16598), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16676)).
+- **Henry (resumo):** Deus fixa os limites da habitação (Zebulom); ver com fé que o descanso celestial é bom torna leve o serviço (Issacar). "A tua salvação espero": a salvação que ele esperava era Cristo; é consolo do santo moribundo ter esperado pela salvação do Senhor ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16676), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16757)). Gade retrata o conflito cristão: a graça é derrotada às vezes, mas vence no fim (Rm 8.37) ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16757), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16835)). José: história e profecia; a força contra as tentações vem de Deus; José foi pastor e pedra de Israel, tipo do bom Pastor e da pedra angular. Benjamim: Paulo, dessa tribo, de manhã devorou a presa como perseguidor e à tarde repartiu o despojo como pregador ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16835), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16913)). Jacó recolhe os pés como quem se deita para descansar e entrega o espírito: "se o povo de Deus for o nosso povo, a morte nos reunirá a ele" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16991)).
+- **Lloyd-Jones (Rm 9.4-5):** Gn 49.10 é exemplo das promessas sobre a era do Messias: "Siló, aí está o Messias"; por isso o cristão deve ler o Antigo Testamento inteiro ([Lloyd-Jones](https://youtu.be/eRXqBwXUitY?t=867)).
+- **Owen (Hebreus 8):** Deus deu a Israel uma terra e um cetro próprios "até que viesse Siló" para que o cumprimento da promessa da semente fosse evidente e verificável, o que não seria possível com o povo espalhado ([Owen](https://youtu.be/17C6cYT4cUE?t=13916)).
+- **Henry (Atos 7):** José "veio a ser o pastor e a pedra de Israel" (Gn 49.24) ([Henry, Atos](https://youtu.be/EZsQyuv0uMk?t=10255)). No comentário de Gn 3.15, Henry cita a serpente que morde o calcanhar do cavalo (49.17) ([Henry, Gn 3](https://youtu.be/6FWlUQud-Ws?t=402)).
+
+**Doutrina.** Profecia messiânica: Judá e Siló (Gn 49.10 ↔ Nm 24.17 ↔ Ez 21.27 ↔ Hb 7.14 ↔ Ap 5.5). Consequências do pecado nas gerações (Rúben, Simeão, Levi) e graça que transforma maldição em serviço (Levi). O Pastor e a Pedra de Israel (Gn 49.24 ↔ Sl 23; 80.1 ↔ 1Pe 2.4-8). Esperar a salvação do Senhor (Gn 49.18 ↔ Lc 2.25-30).
+
+**Aplicação.**
+- Instabilidade custa a herança: firme-se.
+- A ira se amaldiçoa; a pessoa pode ser redimida e usada.
+- Leia o Antigo Testamento procurando o Leão de Judá.
+- Morra como Jacó: esperando a salvação do Senhor, de pés recolhidos.
+
+**Para pregar.** Ideia central: no leito de morte, Jacó vê Cristo vindo de Judá e espera a salvação do Senhor.
+1. O peso do passado (v. 3-7).
+2. O cetro e Siló (v. 8-12).
+3. "A tua salvação espero" (v. 18) e o Pastor de José (v. 22-26).
+4. Uma morte em paz (v. 28-33).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/203-children-of-the-promise-a-sermon-on-romans-9-4-5|Lloyd-Jones, Rm 9.4-5]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-|Owen, Hebreus 8]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/004-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Henry, Atos]] · [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/021-a-serpente-e-condenada-a-indicacao-do-messias-gn-3-14-15-matthew-henry|Henry, Gn 3.14-15]]
+
+## Gênesis 50: "Vós intentastes o mal, Deus o tornou em bem"
+
+**O texto.** José chora sobre o pai e manda embalsamá-lo; o Egito o pranteia setenta dias. Com permissão de Faraó, um grande cortejo sobe a Canaã; em Atade fazem pranto tão grande que os cananeus chamam o lugar Abel-Mizraim, e os filhos sepultam Jacó em Macpela. Os irmãos temem que José se vingue e mandam dizer que o pai pediu perdão por eles; José chora; eles se prostram: "somos teus servos". "Não temais; acaso estou eu em lugar de Deus? Vós intentastes o mal contra mim; porém Deus o tornou em bem, para fazer como se vê neste dia, para conservar em vida a um povo grande." Ele os consola e fala ao coração deles. José vê a terceira geração de Efraim e, antes de morrer aos 110 anos, diz: "Deus certamente vos visitará e vos fará subir desta terra"; faz jurar que levarão seus ossos. É embalsamado e posto num caixão no Egito.
+
+**O que os comentaristas destacam.**
+- **Henry (resumo):** ainda que os parentes piedosos tenham ido para a glória, podemos lamentar a perda; "a graça não destrói o afeto natural, purifica, modera e regula". O corpo merece respeito por causa da ressurreição ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=16991), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=17069)). Os egípcios, conhecendo melhor os hebreus, passam a respeitá-los: os que professam a fé devem desfazer preconceitos com sabedoria e amor; a morte de um homem bom é perda para qualquer lugar ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=17069), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=17149)).
+- **Henry (resumo):** os irmãos julgaram José pela natureza humana comum e temeram vingança; ele lhes manda temer a Deus, humilhar-se diante dele e buscar o perdão divino, e lhes garante bondade: "aprenda com ele a pagar o mal com o bem"; espíritos quebrantados precisam ser atados, e a quem perdoamos devemos também falar com bondade ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=17149)). José consola os irmãos com a certeza da volta a Canaã e, por fé na ressurreição e na promessa, dá ordem sobre os ossos (Hb 11.22): manteria Canaã na mente deles. "Que felicidade começar cedo a corrida celestial, perseverar e terminá-la com alegria" ([Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=17229), [Henry resumo](https://youtu.be/iBcvIj3N1XQ?t=17308)).
+- **Lloyd-Jones (Rm 9.17-18):** Deus até "dá início" a disposições nos homens: no caso dos irmãos de José, eles tramaram e agiram, e José diz com razão que Deus o fez. Conta de um pregador que, sobre Gn 50.20, disse que José estava "errado": é sentar-se em juízo sobre a Escritura ([Lloyd-Jones](https://youtu.be/si1Re6_oTbI?t=1815), [Lloyd-Jones](https://youtu.be/si1Re6_oTbI?t=2839)).
+- **Henry (Atos 2-3):** Pedro anima os que crucificaram Cristo a se arrepender, como José animou os irmãos: "vós intentastes o mal, Deus o tornou em bem" (Gn 50.15-20); e a morte de Cristo foi justamente para a remissão de pecados ([Henry, Atos](https://youtu.be/KMH3hFfNLqk?t=16910)).
+
+**Doutrina.** Providência e responsabilidade humana: o mesmo ato, mal da parte dos homens e bem da parte de Deus (Gn 50.20 ↔ 45.5-8 ↔ At 2.23; 4.27-28 ↔ Rm 8.28). Perdão sem tomar o lugar de Deus (Gn 50.19 ↔ Rm 12.19). Fé na promessa e na ressurreição (Gn 50.24-25 ↔ Hb 11.22 ↔ Êx 13.19 ↔ Js 24.32). O fim de Gênesis aponta para o êxodo: "Deus vos visitará" ⟶ Êxodo.
+
+**Aplicação.**
+- Chore os seus mortos com esperança.
+- Perdoe sem se pôr no lugar de Deus; fale ao coração de quem teme.
+- Releia a sua história com Gn 50.20: o mal foi real, a mão de Deus também.
+- Deixe aos filhos uma fé que aponte para a promessa ("levareis daqui os meus ossos").
+
+**Para pregar.** Ideia central: Deus escreve o bem por cima do mal dos homens, e por isso o perdoado pode perdoar.
+1. O luto com esperança (v. 1-14).
+2. O medo dos culpados e o perdão do irmão (v. 15-18).
+3. A teologia do perdão: "Deus o tornou em bem" (v. 19-21).
+4. A fé que olha para o êxodo (v. 22-26).
+
+**Fontes.** [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Henry Concise (en)]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/211-hardening-of-pharaoh-s-heart-a-sermon-on-romans-9-17-18|Lloyd-Jones, Rm 9.17-18]] · [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/002-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Henry, Atos]]
+
+## O que o acervo não cobre nesta parte
+
+- O comentário completo de Henry em português vai até Gn 20.7; de Gn 20.8 a 50 a voz de Henry é só o resumo (*Concise*).
+- Hernandes vai até Gn 32.2 no acervo; de Gn 32 a 50 não há comentário expositivo extenso, só o resumo de Henry e citações de outras obras.
+- O comentário de Lutero sobre Gênesis no acervo (LibriVox, vol. 1) trata dos primeiros capítulos e só toca Gn 12-50 em citações soltas.
+- Para Gn 37-50, vale procurar novos audiobooks (por exemplo, o restante de Hernandes ou o comentário completo de Henry em inglês) e acrescentar aqui.
