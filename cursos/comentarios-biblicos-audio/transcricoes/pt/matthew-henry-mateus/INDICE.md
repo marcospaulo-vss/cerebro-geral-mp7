@@ -69,7 +69,7 @@ atualizado: 2026-11-11
 | 58 | [Quem São os Parentes de Cristo (Mt 12.46-50) - Matthew Henry (1662 -  1714)](058-quem-sao-os-parentes-de-cristo-mt-12-46-50-matthew-henry-1662-1714.md) | 11:56 | 1.509 | Whisper local (large-v3-turbo) |
 | 59 | [As Parábolas de Jesus (Mt 13.1-23) - Matthew Henry (1662 - 1714)](059-as-parabolas-de-jesus-mt-13-1-23-matthew-henry-1662-1714.md) | 56:56 | 7.462 | Whisper local (large-v3-turbo) |
 | 60 | [A Parábola do Trigo e do Joio. do Grão de Mostarda. e do Fermento (Mt 13. 24-43) - Matthew Henry](060-a-parabola-do-trigo-e-do-joio-do-grao-de-mostarda-e-do-fermento-mt-13-.md) | 44:45 | 6.121 | Whisper local (large-v3-turbo) |
-| 61 | Várias Parábolas (Mt 13.44-52) - Matthew Henry (1662 - 1714) | 20:06 | na fila | |
+| 61 | [Várias Parábolas (Mt 13.44-52) - Matthew Henry (1662 - 1714)](061-varias-parabolas-mt-13-44-52-matthew-henry-1662-1714.md) | 20:06 | 2.588 | Whisper local (large-v3-turbo) |
 | 62 | Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714) | 10:06 | na fila | |
 | 63 | A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714) | 37:37 | na fila | |
 | 64 | Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714) | 22:08 | na fila | |
