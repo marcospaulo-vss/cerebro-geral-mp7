@@ -7,7 +7,7 @@ gerado_por: estudo/indexar.py
 
 # Judas: o que o acervo tem
 
-Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentário do livro: a fazer. Índice geral: [[cursos/comentarios-biblicos-audio/estudo/INDICE]].
+Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentário do livro: [[cursos/comentarios-biblicos-audio/estudo/livros/65-judas|comentário]]. Índice geral: [[cursos/comentarios-biblicos-audio/estudo/INDICE]].
 
 **Comenta** = vídeo dedicado à passagem. **Cita** = a passagem aparece dentro de outro vídeo (link vai ao vídeo; o minuto está em `buscar.py`).
 
