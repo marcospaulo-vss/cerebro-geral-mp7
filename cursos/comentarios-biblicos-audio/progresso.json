@@ -1553,7 +1553,8 @@
   "PYbRApFqZl0",
   "OzLrHAFDuZQ",
   "c74fYhOmIzU",
-  "8Nf-3sLb55g"
+  "8Nf-3sLb55g",
+  "olc0v9LFsAY"
  ],
  "historico": [
   {
@@ -18615,11 +18616,21 @@
    "palavras": 1230,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/062-cristo-e-desprezado-pelos-seus-compatriotas-mt-13-53-58-matthew-henry-.md",
+   "commit": "7656400a"
+  },
+  {
+   "id": "olc0v9LFsAY",
+   "tag": "#MHMT063",
+   "titulo": "A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 22:50:05",
+   "segundos": 545.1,
+   "palavras": 5083,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/063-a-morte-de-joao-batista-mt-14-1-12-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "olc0v9LFsAY": true,
   "VYgr3ApBih4": true,
   "e3F_k2-0R8U": true,
   "N4bDrh4DD2k": true,
@@ -18849,13 +18860,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "8Nf-3sLb55g",
-  "tag": "#MHMT062",
-  "titulo": "Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714)",
+  "msg_id": "olc0v9LFsAY",
+  "tag": "#MHMT063",
+  "titulo": "A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 18.5,
-  "inicio": "2026-11-11 22:38:54",
+  "size_mb": 68.9,
+  "inicio": "2026-11-11 22:41:00",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18863,6 +18874,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 111748,
- "whisper_proc_s": 29077
+ "whisper_audio_s": 114005,
+ "whisper_proc_s": 29610
 }
