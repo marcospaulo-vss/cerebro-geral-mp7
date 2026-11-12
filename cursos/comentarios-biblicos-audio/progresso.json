@@ -1570,7 +1570,8 @@
   "7jK5lMQL2iY",
   "zcx1tIEU9TQ",
   "0jObI-AWMFk",
-  "jBcQzqWwLL0"
+  "jBcQzqWwLL0",
+  "MaL7eywT_Ls"
  ],
  "historico": [
   {
@@ -18819,11 +18820,21 @@
    "palavras": 2111,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/079-o-nosso-senhor-paga-o-tributo-mt-17-24-27-matthew-henry-1662-1714.md",
+   "commit": "55e1cca1"
+  },
+  {
+   "id": "MaL7eywT_Ls",
+   "tag": "#MHMT080",
+   "titulo": "A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 09:25:25",
+   "segundos": 309.4,
+   "palavras": 2646,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/080-a-importancia-da-humildade-mt-18-1-6-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "MaL7eywT_Ls": true,
   "tby8LXxKr6g": true,
   "g76L3bwTubs": true,
   "kblQ66cc6XI": true,
@@ -19036,13 +19047,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "jBcQzqWwLL0",
-  "tag": "#MHMT079",
-  "titulo": "O Nosso Senhor Paga o Tributo (Mt 17.24-27) - Matthew Henry (1662 - 1714)",
+  "msg_id": "MaL7eywT_Ls",
+  "tag": "#MHMT080",
+  "titulo": "A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 29.6,
-  "inicio": "2026-11-12 00:25:23",
+  "size_mb": 38.2,
+  "inicio": "2026-11-12 09:20:15",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -19050,6 +19061,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 138683,
- "whisper_proc_s": 67054
+ "whisper_audio_s": 139934,
+ "whisper_proc_s": 67355
 }

@@ -88,7 +88,7 @@ atualizado: 2026-11-12
 | 77 | [A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714)](077-a-expulsao-de-um-demonio-mt-17-14-21-matthew-henry-1662-1714.md) | 21:06 | 2.661 | Whisper local (large-v3-turbo) |
 | 78 | [Os Sofrimentos de Cristo São Preditos (Mt 17.22.23) - Matthew Henry (1662 - 1714)](078-os-sofrimentos-de-cristo-sao-preditos-mt-17-22-23-matthew-henry-1662-1.md) | 04:53 | 541 | Whisper local (large-v3-turbo) |
 | 79 | [O Nosso Senhor Paga o Tributo (Mt 17.24-27) - Matthew Henry (1662 - 1714)](079-o-nosso-senhor-paga-o-tributo-mt-17-24-27-matthew-henry-1662-1714.md) | 16:11 | 2.111 | Whisper local (large-v3-turbo) |
-| 80 | A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714) | 20:51 | na fila | |
+| 80 | [A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)](080-a-importancia-da-humildade-mt-18-1-6-matthew-henry-1662-1714.md) | 20:51 | 2.646 | Whisper local (large-v3-turbo) |
 | 81 | Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714) | 27:39 | na fila | |
 | 82 | A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714) | 35:24 | na fila | |
 | 83 | O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714) | 35:17 | na fila | |
