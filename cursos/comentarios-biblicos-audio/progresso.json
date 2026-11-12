@@ -1571,7 +1571,8 @@
   "zcx1tIEU9TQ",
   "0jObI-AWMFk",
   "jBcQzqWwLL0",
-  "MaL7eywT_Ls"
+  "MaL7eywT_Ls",
+  "tby8LXxKr6g"
  ],
  "historico": [
   {
@@ -18831,11 +18832,21 @@
    "palavras": 2646,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/080-a-importancia-da-humildade-mt-18-1-6-matthew-henry-1662-1714.md",
+   "commit": "82402ce0"
+  },
+  {
+   "id": "tby8LXxKr6g",
+   "tag": "#MHMT081",
+   "titulo": "Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 09:31:54",
+   "segundos": 378.5,
+   "palavras": 3680,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/081-advertencias-contra-os-escandalos-mt-18-7-14-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "tby8LXxKr6g": true,
   "g76L3bwTubs": true,
   "kblQ66cc6XI": true,
   "sFl_vOiTx68": true,
@@ -19047,13 +19058,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "MaL7eywT_Ls",
-  "tag": "#MHMT080",
-  "titulo": "A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)",
+  "msg_id": "tby8LXxKr6g",
+  "tag": "#MHMT081",
+  "titulo": "Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 38.2,
-  "inicio": "2026-11-12 09:20:15",
+  "size_mb": 50.6,
+  "inicio": "2026-11-12 09:25:36",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -19061,6 +19072,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 139934,
- "whisper_proc_s": 67355
+ "whisper_audio_s": 141593,
+ "whisper_proc_s": 67722
 }
