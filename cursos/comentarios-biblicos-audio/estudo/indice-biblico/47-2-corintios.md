@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "2 Coríntios"
 gerado_por: estudo/indexar.py
 ---
@@ -45,7 +45,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## 2 Coríntios 9
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 2/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/002-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/168-the-spirit-s-help-a-sermon-on-romans-8-26-27|The Spirit's Help - A Sermon on Romans 8:26-27]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/189-the-sufferings-of-christ-a-sermon-on-romans-8-32|The Sufferings of Christ - A Sermon on Romans 8:32]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/001-matthew-henrys-concise-commentary-on-the-whole-bible-christian-audiobo|Matthew Henry’s Concise Commentary on the Whole Bible | Christian Audi]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/002-matthew-henrys-concise-commentary-on-exodus-leviticus-christian-audiob|Matthew Henry’s Concise Commentary on Exodus & Leviticus | Christian A]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 2/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/002-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/168-the-spirit-s-help-a-sermon-on-romans-8-26-27|The Spirit's Help - A Sermon on Romans 8:26-27]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/189-the-sufferings-of-christ-a-sermon-on-romans-8-32|The Sufferings of Christ - A Sermon on Romans 8:32]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/001-matthew-henrys-concise-commentary-on-the-whole-bible-christian-audiobo|Matthew Henry’s Concise Commentary on the Whole Bible | Christian Audi]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/002-matthew-henrys-concise-commentary-on-exodus-leviticus-christian-audiob|Matthew Henry’s Concise Commentary on Exodus & Leviticus | Christian A]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/064-cinco-mil-sao-alimentados-mt-14-13-21-matthew-henry-1662-1714|Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714)]] (1x)
 
 ## 2 Coríntios 10
 

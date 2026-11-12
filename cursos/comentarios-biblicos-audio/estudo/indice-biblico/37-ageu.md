@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Ageu"
 gerado_por: estudo/indexar.py
 ---

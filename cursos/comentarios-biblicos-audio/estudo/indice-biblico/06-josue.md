@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Josué"
 gerado_por: estudo/indexar.py
 ---
@@ -21,7 +21,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Josué 3
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/002-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/008-eclesiastes-1-nada-muda-comentario-biblico-expositivo-de-warren-w-wier|Eclesiastes | 1. Nada Muda | Comentário Bíblico Expositivo de Warren W]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/002-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/064-cinco-mil-sao-alimentados-mt-14-13-21-matthew-henry-1662-1714|Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/008-eclesiastes-1-nada-muda-comentario-biblico-expositivo-de-warren-w-wier|Eclesiastes | 1. Nada Muda | Comentário Bíblico Expositivo de Warren W]] (1x)
 
 ## Josué 4
 
@@ -37,7 +37,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Josué 7
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/041-2-a-vida-e-imprevisivel-comentario-biblico-expositivo-de-warren-w-wier|2. A vida é imprevisível | Comentário Bíblico Expositivo de Warren W. ]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/012-proverbios-3-a-sabedoria-dirige-o-nosso-caminho-comentario-biblico-exp|Provérbios 3 | A sabedoria dirige o nosso caminho | Comentário Bíblico]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/048-proverbios-6-obediencia-comentario-biblico-expositivo-de-warren-w-wier|Provérbios | 6. Obediência | Comentário Bíblico Expositivo de Warren W]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/110-salmo-44-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 44 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/150-salmo-3-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/068-o-que-contamina-o-homem-mt-15-10-20-matthew-henry-1662-1714|O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/041-2-a-vida-e-imprevisivel-comentario-biblico-expositivo-de-warren-w-wier|2. A vida é imprevisível | Comentário Bíblico Expositivo de Warren W. ]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/012-proverbios-3-a-sabedoria-dirige-o-nosso-caminho-comentario-biblico-exp|Provérbios 3 | A sabedoria dirige o nosso caminho | Comentário Bíblico]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/048-proverbios-6-obediencia-comentario-biblico-expositivo-de-warren-w-wier|Provérbios | 6. Obediência | Comentário Bíblico Expositivo de Warren W]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/110-salmo-44-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 44 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/150-salmo-3-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 3 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
 
 ## Josué 8
 

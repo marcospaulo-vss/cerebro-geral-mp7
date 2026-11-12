@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Esdras"
 gerado_por: estudo/indexar.py
 ---
@@ -25,7 +25,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Esdras 4
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/006-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/006-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/079-o-nosso-senhor-paga-o-tributo-mt-17-24-27-matthew-henry-1662-1714|O Nosso Senhor Paga o Tributo (Mt 17.24-27) - Matthew Henry (1662 - 17]] (1x)
 
 ## Esdras 8
 
@@ -33,4 +33,4 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Esdras 9
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/080-salmo-78-o-tesouro-de-davi-charles-h-spurgeon|Salmo 78 | O tesouro de Davi | Charles H. Spurgeon]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/016-eclesiastes-1-olhar-para-o-alto-deus-ordena-o-tempo-comentario-biblico|Eclesiastes | 1. Olhar para o alto: Deus ordena o tempo | Comentário B]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/010-salmo-141-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 141 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/076-a-transfiguracao-de-cristo-mt-17-1-13-matthew-henry-1662-1714|A Transfiguração de Cristo (Mt 17.1-13) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/080-salmo-78-o-tesouro-de-davi-charles-h-spurgeon|Salmo 78 | O tesouro de Davi | Charles H. Spurgeon]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/016-eclesiastes-1-olhar-para-o-alto-deus-ordena-o-tempo-comentario-biblico|Eclesiastes | 1. Olhar para o alto: Deus ordena o tempo | Comentário B]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/010-salmo-141-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 141 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)

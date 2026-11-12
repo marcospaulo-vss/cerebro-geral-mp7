@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Oseias"
 gerado_por: estudo/indexar.py
 ---
@@ -17,7 +17,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Oseias 2
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 2/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/004-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-1-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 1/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/001-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-|Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part ]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/217-jew-and-gentile-a-sermon-on-romans-9-25-26|Jew and Gentile - A Sermon on Romans 9:25-26]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/011-a-gloria-de-cristo-capitulo-10-john-owen|A Glória de Cristo (Capítulo 10) - John Owen]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/002-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-2-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 2/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/004-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-1-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 1/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/001-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-|Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part ]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/lloyd-jones-romans-en/217-jew-and-gentile-a-sermon-on-romans-9-25-26|Jew and Gentile - A Sermon on Romans 9:25-26]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/john-owen-pt/011-a-gloria-de-cristo-capitulo-10-john-owen|A Glória de Cristo (Capítulo 10) - John Owen]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/060-a-parabola-do-trigo-e-do-joio-do-grao-de-mostarda-e-do-fermento-mt-13-|A Parábola do Trigo e do Joio, do Grão de Mostarda, e do Fermento (Mt ]] (1x)
 
 ## Oseias 3
 

@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Juízes"
 gerado_por: estudo/indexar.py
 ---
@@ -57,7 +57,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Juízes 13
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/004-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/091-o-concerto-de-deus-com-abrao-gn-15-17-21-parte-5-matthew-henry-1662-17|O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/006-jo-capitulo-11-ao-14-comentario-biblico-expositivo-de-warren-w-wiersbe|Jó | Capítulo 11 ao 14 | Comentário Bíblico Expositivo de Warren W. Wi]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/015-proverbios-5-mais-cedo-ou-mais-tarde-o-pecado-sexual-causa-decepcao-co|Provérbios 5 | Mais cedo ou mais tarde, o pecado sexual causa decepção]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-henry-en/004-commentary-on-acts-of-the-apostles-by-matthew-henry-read-by-joanne-tur|Commentary on Acts of the Apostles by Matthew Henry read by Joanne Tur]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/091-o-concerto-de-deus-com-abrao-gn-15-17-21-parte-5-matthew-henry-1662-17|O Concerto de Deus com Abrão (Gn 15.17-21) - Parte 5 - Matthew Henry (]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/069-a-cura-da-filha-da-mulher-cananeia-mt-15-21-28-matthew-henry-1662-1714|A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-jo/006-jo-capitulo-11-ao-14-comentario-biblico-expositivo-de-warren-w-wiersbe|Jó | Capítulo 11 ao 14 | Comentário Bíblico Expositivo de Warren W. Wi]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-proverbios/015-proverbios-5-mais-cedo-ou-mais-tarde-o-pecado-sexual-causa-decepcao-co|Provérbios 5 | Mais cedo ou mais tarde, o pecado sexual causa decepção]] (1x)
 
 ## Juízes 14
 

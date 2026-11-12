@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "2 Crônicas"
 gerado_por: estudo/indexar.py
 ---
@@ -66,6 +66,10 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 ## 2 Crônicas 21
 
 - Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-lamentacoes/003-lamentacoes-de-jeremias-capitulo-2-comentario-biblico-expositivo-de-wa|Lamentações de Jeremias - Capítulo 2 - Comentário Bíblico Expositivo d]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/015-salmo-136-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 136 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/019-salmo-132-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 132 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
+
+## 2 Crônicas 22
+
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/063-a-morte-de-joao-batista-mt-14-1-12-matthew-henry-1662-1714|A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714)]] (1x)
 
 ## 2 Crônicas 24
 

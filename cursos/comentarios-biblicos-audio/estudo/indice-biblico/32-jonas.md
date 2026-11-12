@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Jonas"
 gerado_por: estudo/indexar.py
 ---
@@ -17,7 +17,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Jonas 2
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/057-os-fariseus-pedem-um-sinal-mt-12-38-45-matthew-henry-1662-1714|Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714]] (2x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/018-a-queda-do-homem-gn-3-6-8-matthew-henry-1662-1714|A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/109-salmo-107-o-tesouro-de-davi-charles-h-spurgeon|Salmo 107 | O tesouro de Davi | Charles H. Spurgeon]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/009-salmo-142-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 142 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/093-salmo-61-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 61 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/057-os-fariseus-pedem-um-sinal-mt-12-38-45-matthew-henry-1662-1714|Os Fariseus Pedem um Sinal (Mt 12.38-45) -  Matthew Henry (1662 - 1714]] (2x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/018-a-queda-do-homem-gn-3-6-8-matthew-henry-1662-1714|A Queda do Homem (Gn 3.6-8) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/080-a-importancia-da-humildade-mt-18-1-6-matthew-henry-1662-1714|A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/spurgeon-tesouro-de-davi/109-salmo-107-o-tesouro-de-davi-charles-h-spurgeon|Salmo 107 | O tesouro de Davi | Charles H. Spurgeon]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/009-salmo-142-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 142 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/093-salmo-61-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 61 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
 
 ## Jonas 3
 

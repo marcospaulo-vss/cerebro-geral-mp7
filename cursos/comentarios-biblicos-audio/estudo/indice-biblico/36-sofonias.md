@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Sofonias"
 gerado_por: estudo/indexar.py
 ---
@@ -13,7 +13,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Sofonias 1
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/004-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-1-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 1/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Matthew Henry’s Concise Commentary on Genesis | Christian Audiobook]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-calvin-en/004-a-commentary-on-the-epistle-to-the-romans-by-john-calvin-part-1-3-full|A Commentary on the Epistle to the Romans by John Calvin Part 1/3 | Fu]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/en/matthew-henry-concise-en/003-matthew-henrys-concise-commentary-on-genesis-christian-audiobook|Matthew Henry’s Concise Commentary on Genesis | Christian Audiobook]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/060-a-parabola-do-trigo-e-do-joio-do-grao-de-mostarda-e-do-fermento-mt-13-|A Parábola do Trigo e do Joio, do Grão de Mostarda, e do Fermento (Mt ]] (1x)
 
 ## Sofonias 2
 

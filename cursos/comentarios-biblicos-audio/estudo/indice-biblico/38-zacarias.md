@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 livro: "Zacarias"
 gerado_por: estudo/indexar.py
 ---
@@ -10,6 +10,10 @@ gerado_por: estudo/indexar.py
 Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentário do livro: a fazer. Índice geral: [[cursos/comentarios-biblicos-audio/estudo/INDICE]].
 
 **Comenta** = vídeo dedicado à passagem. **Cita** = a passagem aparece dentro de outro vídeo (link vai ao vídeo; o minuto está em `buscar.py`).
+
+## Zacarias 1
+
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/063-a-morte-de-joao-batista-mt-14-1-12-matthew-henry-1662-1714|A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/076-a-transfiguracao-de-cristo-mt-17-1-13-matthew-henry-1662-1714|A Transfiguração de Cristo (Mt 17.1-13) - Matthew Henry (1662 - 1714)]] (1x)
 
 ## Zacarias 2
 
@@ -25,7 +29,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Zacarias 6
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-|Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part ]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/054-a-terra-torna-se-seca-gn-8-1-3-matthew-henry-1662-1714|A Terra Torna-se Seca (Gn 8.1-3) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/002-o-nascimento-de-cristo-mt-1-18-25-matthew-henry-1662-1714|O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/053-o-convite-de-cristo-as-almas-oprimidas-mt-11-25-30-matthew-henry-1662-|O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/019-salmo-132-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 132 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/en/librivox-owen-en/001-commentary-on-hebrews-chapter-8-by-john-owen-read-by-inthedesert-part-|Commentary on Hebrews Chapter 8 by John Owen read by InTheDesert Part ]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-genesis/054-a-terra-torna-se-seca-gn-8-1-3-matthew-henry-1662-1714|A Terra Torna-se Seca (Gn 8.1-3) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/002-o-nascimento-de-cristo-mt-1-18-25-matthew-henry-1662-1714|O Nascimento de Cristo (Mt 1.18-25) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/053-o-convite-de-cristo-as-almas-oprimidas-mt-11-25-30-matthew-henry-1662-|O Convite de Cristo às Almas Oprimidas (Mt 11.25-30) - Matthew Henry (]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/073-o-discurso-de-cristo-aos-seus-discipulos-mt-16-13-20-matthew-henry-166|O Discurso de Cristo aos seus Discípulos (Mt 16.13-20) - Matthew Henry]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/019-salmo-132-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 132 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
 
 ## Zacarias 7
 
