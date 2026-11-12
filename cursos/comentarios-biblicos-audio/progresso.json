@@ -1560,7 +1560,8 @@
   "N4bDrh4DD2k",
   "QrGTE5i5B1s",
   "GPp9du-Gp8Q",
-  "eunyQCXH_cs"
+  "eunyQCXH_cs",
+  "vuYQgbMYDu4"
  ],
  "historico": [
   {
@@ -18699,11 +18700,21 @@
    "palavras": 4781,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/069-a-cura-da-filha-da-mulher-cananeia-mt-15-21-28-matthew-henry-1662-1714.md",
+   "commit": "c6602908"
+  },
+  {
+   "id": "vuYQgbMYDu4",
+   "tag": "#MHMT070",
+   "titulo": "Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714)",
+   "fim": "2026-11-11 23:41:19",
+   "segundos": 292.8,
+   "palavras": 3198,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/070-quatro-mil-homens-sao-alimentados-mt-15-29-39-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "vuYQgbMYDu4": true,
   "sdeUEIb1zmk": true,
   "eDmVYbK76tM": true,
   "c8LduEn3bZE": true,
@@ -18926,13 +18937,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "eunyQCXH_cs",
-  "tag": "#MHMT069",
-  "titulo": "A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714)",
+  "msg_id": "vuYQgbMYDu4",
+  "tag": "#MHMT070",
+  "titulo": "Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 70.7,
-  "inicio": "2026-11-11 23:28:05",
+  "size_mb": 45.1,
+  "inicio": "2026-11-11 23:36:26",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18940,6 +18951,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 124204,
- "whisper_proc_s": 32257
+ "whisper_audio_s": 125682,
+ "whisper_proc_s": 32525
 }
