@@ -10,3 +10,4 @@ atualizado: 2026-11-12
 
 - Pasta do cliente criada em Diamante.
 - Transcrição das 24 lives do canal (`/streams`, ~23h) iniciada, pela legenda do YouTube (custo zero), com commit por live.
+- Transcrição concluída: 24 de 24 lives (fev/2024 a abr/2026), todas pela legenda automática do YouTube, R$ 0, sem falhas. Índice em `lives/README.md`.
