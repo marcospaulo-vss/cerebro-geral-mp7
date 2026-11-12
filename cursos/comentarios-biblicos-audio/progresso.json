@@ -1565,7 +1565,8 @@
   "sdeUEIb1zmk",
   "eDmVYbK76tM",
   "c8LduEn3bZE",
-  "UmKeesHCZTI"
+  "UmKeesHCZTI",
+  "Hm7TqeAWo9c"
  ],
  "historico": [
   {
@@ -18759,11 +18760,21 @@
    "palavras": 2527,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/074-cristo-repreende-pedro-mt-16-21-23-matthew-henry-1662-1714.md",
+   "commit": "32b6fbc3"
+  },
+  {
+   "id": "Hm7TqeAWo9c",
+   "tag": "#MHMT075",
+   "titulo": "O Valor da Alma (Mt 16.24-28) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 00:08:49",
+   "segundos": 410.0,
+   "palavras": 4011,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/075-o-valor-da-alma-mt-16-24-28-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "Hm7TqeAWo9c": true,
   "7jK5lMQL2iY": true,
   "zcx1tIEU9TQ": true,
   "0jObI-AWMFk": true,
@@ -18981,13 +18992,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "UmKeesHCZTI",
-  "tag": "#MHMT074",
-  "titulo": "Cristo Repreende Pedro (Mt 16. 21-23) - Matthew Henry (1662 - 1714)",
+  "msg_id": "Hm7TqeAWo9c",
+  "tag": "#MHMT075",
+  "titulo": "O Valor da Alma (Mt 16.24-28) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 36.4,
-  "inicio": "2026-11-11 23:57:52",
+  "size_mb": 56.5,
+  "inicio": "2026-11-12 00:01:59",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18995,6 +19006,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 131472,
- "whisper_proc_s": 33672
+ "whisper_audio_s": 133323,
+ "whisper_proc_s": 34073
 }
