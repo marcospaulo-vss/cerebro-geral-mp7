@@ -75,6 +75,10 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 - Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/008-joao-batista-mt-3-1-6-matthew-henry-1662-1714|João Batista (Mt 3.1-6) - Matthew Henry (1662 - 1714)]] (1x)
 
+## 2 Samuel 20
+
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/083-o-perdao-e-a-parabola-do-credor-incompassivo-mt-18-21-35-matthew-henry|O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew H]] (1x)
+
 ## 2 Samuel 21
 
 - Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-eclesiastes/022-eclesiastes-3-a-estrada-comentario-biblico-expositivo-de-warren-w-wier|Eclesiastes | 3. A estrada | Comentário Bíblico Expositivo de Warren W]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/089-salmo-65-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 65 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
