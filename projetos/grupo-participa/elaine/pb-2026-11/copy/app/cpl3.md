@@ -116,3 +116,10 @@ Pedido do Marcos Paulo em 11/11 às 18h30: mensagens de texto no app de 10 em 10
 - **Texto:** Quanto da herança da sua família pode ficar pelo caminho? Os números do imposto sobre a herança pelo mundo estão sendo mostrados agora, no último encontro, e só quem está ao vivo vê. Quem chegar depois perde essa parte. Entre agora.
 - **Botão:** Entrar ao vivo → https://o.patrimoniobrasil.com.br/quanto-fica-app
 - **Foto:** `imagens/pb_cpl3_app_heranca_borrada.jpg` (Drive 1N5gskEkMfzFt_5MTWAIyO2h7xtepEGU4, 1600 × 900) · **Notificação no celular:** sim · 232 caracteres
+
+## CPL3-APP-16 · 21h10 · Pitch · Sessão de Viabilidade aberta
+
+- **Título:** A Sessão de Viabilidade está aberta 🔓
+- **Texto:** O primeiro passo para proteger o patrimônio da sua família, com os 17 maiores escritórios de holding familiar do Brasil. Online ou presencial, e a sua família participa junto. Condição de hoje: R$ 997, só até 23h59. Amanhã, R$ 1.497.
+- **Botão:** Garantir a minha → https://o.patrimoniobrasil.com.br/sv-app
+- **Foto:** `imagens/pb_cpl3_app_pitch.jpg` (Drive 12732X3XKTgEf82JaymfZNW_ECY14GLEO, 1600 × 900) · **Notificação no celular:** sim
