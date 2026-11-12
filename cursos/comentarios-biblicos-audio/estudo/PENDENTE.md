@@ -23,19 +23,19 @@ Pausa pedida em 2026-11-12, junto com a transcrição. Os agentes foram parados 
   - Daniel
 - **Novo Testamento:**
   - Mateus
+  - Atos 13-28
   - Romanos, todo
   - Efésios: todas as partes e a visão geral. A parte 6.10-13 pode estar incompleta: confira.
 
 ## Escritos, mas a conferir ou completar
 
-Estes arquivos saíram dos agentes de livros sem série própria e de Atos 13-28 no momento da pausa.
+Estes arquivos saíram dos agentes de livros sem série própria no momento da pausa.
 
 - **Antigo Testamento:**
   - Números a Rute
   - Oseias a Zacarias
 - **Novo Testamento:**
   - Marcos e Lucas
-  - Atos 13-28
   - 2 Coríntios
   - 1 Tessalonicenses a Filemom
   - Tiago a Judas
