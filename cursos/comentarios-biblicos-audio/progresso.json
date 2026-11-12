@@ -1573,7 +1573,8 @@
   "jBcQzqWwLL0",
   "MaL7eywT_Ls",
   "tby8LXxKr6g",
-  "g76L3bwTubs"
+  "g76L3bwTubs",
+  "kblQ66cc6XI"
  ],
  "historico": [
   {
@@ -18855,11 +18856,21 @@
    "palavras": 4544,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/082-a-remocao-dos-escandalos-mt-18-15-20-matthew-henry-1662-1714.md",
+   "commit": "c442fb06"
+  },
+  {
+   "id": "kblQ66cc6XI",
+   "tag": "#MHMT083",
+   "titulo": "O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 09:50:28",
+   "segundos": 560.9,
+   "palavras": 4607,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/083-o-perdao-e-a-parabola-do-credor-incompassivo-mt-18-21-35-matthew-henry.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "kblQ66cc6XI": true,
   "sFl_vOiTx68": true,
   "aqqRt4h-c-4": true,
   "PZLFnmlR8JE": true,
@@ -19069,13 +19080,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "g76L3bwTubs",
-  "tag": "#MHMT082",
-  "titulo": "A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714)",
+  "msg_id": "kblQ66cc6XI",
+  "tag": "#MHMT083",
+  "titulo": "O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 64.8,
-  "inicio": "2026-11-12 09:32:05",
+  "size_mb": 64.6,
+  "inicio": "2026-11-12 09:41:07",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -19083,6 +19094,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 143717,
- "whisper_proc_s": 68241
+ "whisper_audio_s": 145834,
+ "whisper_proc_s": 68788
 }

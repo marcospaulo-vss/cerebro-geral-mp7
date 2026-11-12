@@ -91,7 +91,7 @@ atualizado: 2026-11-12
 | 80 | [A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)](080-a-importancia-da-humildade-mt-18-1-6-matthew-henry-1662-1714.md) | 20:51 | 2.646 | Whisper local (large-v3-turbo) |
 | 81 | [Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714)](081-advertencias-contra-os-escandalos-mt-18-7-14-matthew-henry-1662-1714.md) | 27:39 | 3.680 | Whisper local (large-v3-turbo) |
 | 82 | [A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714)](082-a-remocao-dos-escandalos-mt-18-15-20-matthew-henry-1662-1714.md) | 35:24 | 4.544 | Whisper local (large-v3-turbo) |
-| 83 | O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714) | 35:17 | na fila | |
+| 83 | [O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714)](083-o-perdao-e-a-parabola-do-credor-incompassivo-mt-18-21-35-matthew-henry.md) | 35:17 | 4.607 | Whisper local (large-v3-turbo) |
 | 84 | Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714) | 05:45 | na fila | |
 | 85 | A Lei do Divórcio (Mt 19.3-12) - Matthew Henry (1662 - 1714) | 32:15 | na fila | |
 | 86 | A Ternura de Cristo para com as Crianças (Mt 19.13-15) - Matthew Henry (1662 - 1714) | 11:16 | na fila | |
