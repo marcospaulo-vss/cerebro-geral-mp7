@@ -1568,7 +1568,8 @@
   "UmKeesHCZTI",
   "Hm7TqeAWo9c",
   "7jK5lMQL2iY",
-  "zcx1tIEU9TQ"
+  "zcx1tIEU9TQ",
+  "0jObI-AWMFk"
  ],
  "historico": [
   {
@@ -18795,11 +18796,21 @@
    "palavras": 2661,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/077-a-expulsao-de-um-demonio-mt-17-14-21-matthew-henry-1662-1714.md",
+   "commit": "071b092a"
+  },
+  {
+   "id": "0jObI-AWMFk",
+   "tag": "#MHMT078",
+   "titulo": "Os Sofrimentos de Cristo São Preditos (Mt 17.22,23) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 00:25:12",
+   "segundos": 63.9,
+   "palavras": 541,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/078-os-sofrimentos-de-cristo-sao-preditos-mt-17-22-23-matthew-henry-1662-1.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "0jObI-AWMFk": true,
   "jBcQzqWwLL0": true,
   "MaL7eywT_Ls": true,
   "tby8LXxKr6g": true,
@@ -19014,13 +19025,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "zcx1tIEU9TQ",
-  "tag": "#MHMT077",
-  "titulo": "A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714)",
+  "msg_id": "0jObI-AWMFk",
+  "tag": "#MHMT078",
+  "titulo": "Os Sofrimentos de Cristo São Preditos (Mt 17.22,23) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 38.6,
-  "inicio": "2026-11-12 00:18:47",
+  "size_mb": 8.9,
+  "inicio": "2026-11-12 00:24:08",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -19028,6 +19039,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 137419,
- "whisper_proc_s": 34919
+ "whisper_audio_s": 137712,
+ "whisper_proc_s": 34979
 }
