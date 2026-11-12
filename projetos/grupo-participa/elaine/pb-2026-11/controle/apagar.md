@@ -79,3 +79,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 12/11 11h00: artes v2 do replay (8) e pb_rep_duvidas v1, e os 13 docs v2 (REP-GRUPO-01 a 08, REP-API-01 a 03, REP-EMAIL-01 e 02) para APAGAR no Drive, substituídos pelos v3 (cenas novas + GIF neon).
 - 12/11 12h00: artes v4 do replay (8 jpg + 3 mp4) para APAGAR, substituídas pela v5 (só texto, padrão dos modelos).
 - 12/11 12h10: artes v5 do replay (com selo) e docs v3 (13) para APAGAR, substituídos pelas artes v6 sem selo e docs v4 com texto curto.
+- 12/11 16h55 · Drive → APAGAR: doc REP-GRUPO-08 v4 (valor a confirmar) e arte pb_rep6_sessao.jpg, substituídos pelo doc v5 e pela arte pb_rep6_pitch (R$ 1.497).

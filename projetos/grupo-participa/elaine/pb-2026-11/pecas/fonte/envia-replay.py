@@ -12,10 +12,13 @@ PECAS = {'hoje': ('pb_2026_11_rep_hoje', 'pb_rep6_hoje.jpg', 'pb-2026-11-rep-hoj
          '1hora': ('pb_2026_11_rep_1hora', 'pb_rep6_1hora.jpg', 'pb-2026-11-rep-1hora', 'pb-2026-11-rep-1hora'),
          'aovivo': ('pb_2026_11_rep_aovivo', 'pb_rep6_aovivo.jpg', 'pb-2026-11-rep-aovivo', 'pb-2026-11-rep-aovivo'),
          'tempo': ('pb_2026_11_rep_tempo', 'pb_rep6_tempo.jpg', 'pb-2026-11-rep-tempo', 'pb-2026-11-rep-tempo'),
-         'tempo2': ('pb_2026_11_rep_tempo2', 'pb_rep6_tempo.jpg', 'pb-2026-11-rep-tempo2', 'pb-2026-11-rep-tempo2')}
+         'tempo2': ('pb_2026_11_rep_tempo2', 'pb_rep6_tempo.jpg', 'pb-2026-11-rep-tempo2', 'pb-2026-11-rep-tempo2'),
+         # 12/11 16h50: pitch da Sessão R$ 1.497 na arte, SÓ COM ORDEM do Marcos Paulo; antes do envio, o link ainda-da-tempo-2-hoje-ap passa a levar para a página da Sessão
+         'pitch': ('pb_2026_11_rep_tempo2', 'pb_rep6_pitch.jpg', 'pb-2026-11-rep-pitch', 'pb-2026-11-rep-pitch')}
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; BULK = {'vip': BVIP, 'geral': BGERAL}
 IMG = ARTE if ARTE.startswith('http') else G + ARTE
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
+COMPRAS = '1JI4CrxNT4T1Ui9Lvl5gTwZH5ndftIZ2aBXB_nfS_C3Q'  # PRÉ-CHECKOUT SESSÃO, aba Vendas Aprovadas
 PONTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py'))
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
 TPL = {'vip': NOME, 'geral': NOME}
@@ -39,6 +42,17 @@ def lista():
         d = json.load(urllib.request.urlopen(urllib.request.Request('https://n8n.grupoparticipa.app.br/api/v1/data-tables/WBKD4nFRvMeFJ1dC/rows?limit=250' + (f'&cursor={cur}' if cur else ''), headers={'X-N8N-API-KEY': NK}), timeout=60))
         sair |= {norm(r.get('telefone')) for r in d['data']}; cur = d.get('nextCursor')
         if not cur: break
+    comp, comp8 = set(), set()  # 12/11 (Marcos Paulo): quem já comprou a Sessão não recebe; lido na hora, nada gravado
+    cv = subprocess.run(['python3', '-I', PONTE, 'ler', COMPRAS, "'Vendas Aprovadas'!A1:AE1000"], capture_output=True, text=True)
+    cv = json.loads(cv.stdout)['r']; ci = {n: i for i, n in enumerate(cv[0])}
+    for x in cv[1:]:
+        x = x + [''] * (len(cv[0]) - len(x))
+        if not any(x) or str(x[ci['Cancelou?']]).strip().upper() == 'SIM': continue
+        tt = norm(str(x[ci['DDD']]) + str(x[ci['Telefone']])) or norm(x[ci['Telefone']])
+        if tt: comp.add(tt)
+        d8 = re.sub(r'\D', '', str(x[ci['Telefone']]))[-8:]
+        if len(d8) == 8: comp8.add(d8)
+    if not comp: raise RuntimeError('lista de compradores vazia: não envio sem ela')
     cab = ler('Leads!A1:AT1')[0]; ix = {n: i for i, n in reversed(list(enumerate(cab)))}
     linhas = []
     for a in range(2, 30000, 5000):
@@ -53,10 +67,12 @@ def lista():
         nomes.setdefault(t, primeiro(g(x, 'Nome')))
         mql[t] = mql.get(t, False) or g(x, 'Campanha esperada') == 'MQL'
         if g(x, 'No grupo') == 'Sim': dentro.add(t)
-    out = {'vip': {}, 'geral': {}}
+    out, fora_comp = {'vip': {}, 'geral': {}}, set()
     for t, m in mql.items():
-        if t not in sair: out['vip' if m else 'geral'][t] = nomes[t]
-    return out, {'linhas': len(linhas), 'sem_telefone_valido': sem, 'unicos': len(mql), 'no_grupo': len(dentro), 'pediram_sair': len(set(mql) & sair), 'vip': len(out['vip']), 'geral': len(out['geral'])}
+        if t in sair: continue
+        if t in comp or t[-8:] in comp8: fora_comp.add(t); continue
+        out['vip' if m else 'geral'][t] = nomes[t]
+    return out, {'linhas': len(linhas), 'sem_telefone_valido': sem, 'unicos': len(mql), 'no_grupo': len(dentro), 'pediram_sair': len(set(mql) & sair), 'compradores_venda': len(comp), 'compradores_fora': len(fora_comp), 'vip': len(out['vip']), 'geral': len(out['geral'])}
 def conferir():
     d = None
     for i in range(6):

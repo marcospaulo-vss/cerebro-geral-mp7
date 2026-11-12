@@ -17,6 +17,7 @@ Pedido do Marcos Paulo (12/11): o 3º encontro de novo, hoje às 19h30, para que
 | 12h | Hoje, de novo | pb_2026_11_rep_hoje | Ativar o lembrete | de-novo-hoje-ap | pb_rep_hoje |
 | 18h30 | Falta 1 hora | pb_2026_11_rep_1hora | Ativar o lembrete | falta-1h-hoje-ap | pb_rep_1hora |
 | 19h30 | Começou | pb_2026_11_rep_aovivo | Acessar | ao-vivo-hoje-ap | pb_rep_aovivo |
+| depois do convite | Pitch · Sessão R$ 1.497 até 23h59 (SÓ COM ORDEM) | pb_2026_11_rep_tempo2 | Acessar | ainda-da-tempo-2-hoje-ap → página da Sessão (sua-sessao-hoje-ap) | pb_rep6_pitch |
 | 20h15 | Ainda dá tempo (só com ordem) | pb_2026_11_rep_aovivo | Acessar | ainda-da-tempo-hoje-ap | pb_rep_tempo |
 
 ## REP-API-01 · 12h · Hoje, de novo · pb_2026_11_rep_hoje
@@ -44,3 +45,13 @@ Lembrete da sua inscrição: {{1}}, o encontro de hoje do Seminário Patrimônio
 Para acessar, toque no botão abaixo.
 
 Rodapé: Para parar mensagens, digite SAIR. · Botão: Acessar → ao-vivo-hoje-ap (19h30) e ainda-da-tempo-hoje-ap (20h15, só com ordem)
+
+## REP-API-04 · depois do convite · Pitch da Sessão (R$ 1.497 até 23h59) · pb_2026_11_rep_tempo2 · SÓ COM ORDEM
+
+Pedido do Marcos Paulo (12/11 16h50): a oferta vai **na arte** (pb_rep6_pitch: SESSÃO DE VIABILIDADE · CONDIÇÃO DE HOJE · R$ 1.497 · SÓ ATÉ 23H59 · GARANTA A SUA SESSÃO). O texto é o do template de Utilidade já aprovado (não muda, para não virar Marketing). No minuto do envio, o link do botão (ainda-da-tempo-2-hoje-ap) passa a levar para a página da Sessão (mesmo destino do sua-sessao-hoje-ap). Público: toda a base, sem SAIR e **sem quem já comprou** (aba Vendas Aprovadas da planilha do pré-checkout, lida na hora).
+
+Lembrete da sua inscrição: {{1}}, o encontro de hoje do Seminário Patrimônio Brasil já começou (19h30, horário de Brasília).
+
+Para acessar, toque no botão abaixo.
+
+Rodapé: Para parar mensagens, digite SAIR. · Botão: Acessar → https://o.patrimoniobrasil.com.br/ainda-da-tempo-2-hoje-ap (→ página da Sessão)

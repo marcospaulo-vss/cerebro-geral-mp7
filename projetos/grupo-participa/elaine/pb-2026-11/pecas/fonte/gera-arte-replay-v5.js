@@ -68,6 +68,8 @@ const P = {
    `<div style="margin-top:34px;width:760px;height:22px;border-radius:12px;background:#3a2c22"><div id="pb" style="height:22px;border-radius:12px;background:#EF7D00;width:30%"></div></div>`, ctaH('AS RESPOSTAS ESTÃO NO AR · ENTRE', 38))}
   <script>window.render=t=>{pb.style.width=(25+70*((t%4)/4))+'%';const p=Math.pow(Math.abs(Math.sin(t*Math.PI*1.5)),8);tp.style.display='inline-block';tp.style.transform='scale('+(1+.04*p)+')';};</script>` },
  sessao: { html: `<div class="a" style="left:0;top:0;width:1080px;height:1080px;background:radial-gradient(ellipse at 50% 45%,#3a1400 0%,#160904 55%,#050302 100%)"></div>${lock('#EF7D00', '#fff', '#fff')}${M(big('IMPORTANTE:', 0, 800, 'color:#EF7D00'), big('SESSÃO DE VIABILIDADE', 0, 900), big('ATÉ 23H59', 0, 1010, '', 'grad', 300), `<div style="margin-top:22px;font-weight:600;font-size:34px;color:#eee">A condição de hoje para falar com um especialista</div>`)}` },
+ // 12/11 16h50 (Marcos Paulo): pitch da Sessão a R$ 1.497 até 23h59, para API e grupo (só sai com ordem)
+ pitch: { html: `${FRAME('#EF7D00')}${M(big('SESSÃO DE VIABILIDADE', 0, 900, 'color:#EF7D00'), `<div style="margin-top:10px;font-weight:700;font-size:40px;letter-spacing:6px;color:#ddd">CONDIÇÃO DE HOJE</div>`, big('R$ 1.497', 0, 960, '', 'grad', 380), big('SÓ ATÉ 23H59', 0, 820, 'color:#EF7D00', '', 200), ctaH('GARANTA A SUA SESSÃO ➜', 44, 'background:#EF7D00;color:#fff;border-radius:18px;padding:22px 44px'))}` },
 };
 P.apihoje = P.hoje;
 const shot = (f, o, fin) => { fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('</body>', `<script>document.fonts.ready.then(()=>setTimeout(()=>{if(window.render)render(${fin || 0})},50))</script></body>`));

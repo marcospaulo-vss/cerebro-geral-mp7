@@ -8,7 +8,7 @@ GISTDIR = os.path.expanduser('~/Downloads/gist-pb')
 GRUPO_NOME = '👨‍👩‍👧 HOJE 19H30 · ASSISTA COM A FAMÍLIA | PATRIMÔNIO BRASIL VIP #12'
 DR = {'big': '1bJV3BWQq1W98QmMp81VrIncfWL6A26kq', 'hoje': '1pVAsrU0v0YFiiAJKXAarFffRT3Jj0Rvr', 'enquete': '1NzpC1cKsK_GX-AS1oqTeXZbNI9zmNGDX', 'familia': '1424h6o0Idbb7XssJTGiwdXHCAQEcmy3i',
       'duvidas': '1kiRo6X_VR4EYZ36LEDZStB3aY5cML8qM', '1hora': '1S60hk8OkpFXDN4byPGvk8KwTjs0a8-hq', 'sala': '11wLJfMueV3J59XNPyJSHXpEywTyWBVvE', 'aovivo': '1Me8LQSEdwhyxl2dur55zSN1s5XKSUA44',
-      'gifaovivo': '1BPkWzlHjd0KABFDSxKQL0foQmTsKJSio', 'atrasado': '1vQZTPWikbV2t3f6OEb_2XKhPs_ngqswR', 'tempo': '1HL5IFuUx9kwTC1Tf3VpKn9UC9J1OVU4V', 'sessao': '1woCBCZGPwcZ8xZSY5MtCtarttKN059xz'}
+      'gifaovivo': '1BPkWzlHjd0KABFDSxKQL0foQmTsKJSio', 'atrasado': '1vQZTPWikbV2t3f6OEb_2XKhPs_ngqswR', 'tempo': '1HL5IFuUx9kwTC1Tf3VpKn9UC9J1OVU4V', 'sessao': '1woCBCZGPwcZ8xZSY5MtCtarttKN059xz', 'pitch': '10Lk_YwsFHUcPBCF2KbQJuA58uDlc7DyV'}
 # 12/11 12h10: artes v5 (padrão dos modelos, só texto); arquivo de cada arte no gist
 ARQ = {'big': 'pb_rep_hoje_big.jpg', 'gifaovivo': 'pb_rep6_aovivo.jpg'}
 arq = lambda a: ARQ.get(a, f'pb_rep6_{a}.jpg')
@@ -18,7 +18,7 @@ V = '?v=6'  # v2 (história da família): evita o cache do gist
 CAP = {'big': 'enviada às 11h28 (cena da família, letras maiores)', 'hoje': 'É HOJE (só texto, padrão dos modelos, sem selo)', 'enquete': 'QUAL É A SUA DÚVIDA? (card laranja, só texto)',
        'familia': 'ASSISTA COM A FAMÍLIA + caixa mande o link (só texto)', 'duvidas': 'SUA PERGUNTA RESPONDIDA AO VIVO (só texto)', '1hora': 'FALTA 1H + card 19H30 (só texto)',
        'sala': 'A SALA ESTÁ ABERTA (só texto, borda laranja)', 'aovivo': 'AO VIVO AGORA, quadro parado (thumb com os especialistas)', 'gifaovivo': 'GIF AO VIVO AGORA (4 s, alterna vermelho e branco; enviar em modo GIF)',
-       'atrasado': 'GIF VOCÊ ESTÁ ATRASADO (4 s; enviar em modo GIF)', 'tempo': 'GIF AINDA DÁ TEMPO (4 s, barra correndo; enviar em modo GIF)', 'sessao': 'IMPORTANTE: SESSÃO DE VIABILIDADE ATÉ 23H59 (só texto)'}
+       'atrasado': 'GIF VOCÊ ESTÁ ATRASADO (4 s; enviar em modo GIF)', 'tempo': 'GIF AINDA DÁ TEMPO (4 s, barra correndo; enviar em modo GIF)', 'sessao': 'IMPORTANTE: SESSÃO DE VIABILIDADE ATÉ 23H59 (só texto)', 'pitch': 'SESSÃO DE VIABILIDADE · R$ 1.497 · SÓ ATÉ 23H59 (só texto)'}
 ST = 'REVISÃO (nada enviado; link do encontro de hoje e links rastreados a confirmar)'
 P = {
  'REP-GRUPO-00': ('grupo', '09:00', None, 'REVISÃO (troca de nome só com ok)', '—'),
@@ -31,10 +31,11 @@ P = {
  'REP-GRUPO-07': ('grupo', '19:30', 'gifaovivo', ST, 'escreva a sua pergunta'),
  'REP-GRUPO-07B': ('grupo', '19:45', 'atrasado', ST, 'entrar agora'),
  'REP-GRUPO-07C': ('grupo', '20:15', 'tempo', ST, 'entrar agora'),
- 'REP-GRUPO-08': ('grupo', 'depois do convite', 'sessao', 'SÓ COM ORDEM do Marcos Paulo (oferta; valor de hoje a confirmar)', 'garantir a Sessão'),
+ 'REP-GRUPO-08': ('grupo', 'depois do convite', 'pitch', 'PARA APROVAR · só sai com ORDEM do Marcos Paulo (R$ 1.497 até 23h59)', 'garantir a Sessão'),
  'REP-API-01': ('api', '12:00', 'hoje', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: comente EU VOU'),
  'REP-API-02': ('api', '18:30', '1hora', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: comente AGUARDANDO'),
  'REP-API-03': ('api', '19:30', 'aovivo', 'REVISÃO · template a enviar à Meta (Utilidade)', 'na arte: escreva a sua pergunta'),
+ 'REP-API-04': ('api', 'depois do convite', 'pitch', 'PARA APROVAR · só sai com ORDEM do Marcos Paulo · sem compradores', 'garantir a Sessão (botão → página da Sessão)'),
  'REP-EMAIL-01': ('email', '12:00', 'hoje', 'REVISÃO · AC parado por limite de contatos', 'ativar o lembrete'),
  'REP-EMAIL-02': ('email', '19:30', 'aovivo', 'REVISÃO · AC parado por limite de contatos', 'entrar e escrever a pergunta'),
  'REP-APP-01': ('app', '14:00', None, 'REVISÃO', 'comente EU VOU'),
@@ -42,7 +43,7 @@ P = {
  'REP-APP-03': ('app', '19:30', None, 'REVISÃO', 'escreva a sua pergunta'),
 }
 TPL = {'REP-API-01': ('pb_2026_11_rep_hoje', 'Ativar o lembrete', 'de-novo-hoje-ap', 'Hoje, de novo'), 'REP-API-02': ('pb_2026_11_rep_1hora', 'Ativar o lembrete', 'falta-1h-hoje-ap', 'Falta 1 hora'),
-       'REP-API-03': ('pb_2026_11_rep_aovivo', 'Acessar', 'ao-vivo-hoje-ap', 'Começou')}
+       'REP-API-03': ('pb_2026_11_rep_aovivo', 'Acessar', 'ao-vivo-hoje-ap', 'Começou'), 'REP-API-04': ('pb_2026_11_rep_tempo2', 'Acessar', 'ainda-da-tempo-2-hoje-ap', 'Pitch da Sessão R$ 1.497')}
 def secoes(arq):
     s = open(os.path.join(RAIZ, arq)).read(); d = {}
     for sec in s.split('\n## ')[1:]:
@@ -57,11 +58,14 @@ def enquete(corpo):
     return (m.group(1), [x[2:] for x in m.group(2).strip().split('\n')]) if m else None
 api_txt = {c: A[c][1].split('\n\nRodapé')[0].strip() for c in ('REP-API-01', 'REP-API-02')}
 api_txt['REP-API-03'] = A['REP-API-03 e 04'][1].split('\n\nRodapé')[0].strip()
+api_txt['REP-API-04'] = api_txt['REP-API-03']
 def email(cod):
     c = E[cod][1]; ass = re.search(r'\*\*Assunto:\*\* (.+)', c).group(1); pre = re.search(r'\*\*Pré-cabeçalho:\*\* (.+)', c).group(1)
     corpo = '\n'.join(l[2:] if l.startswith('> ') else '' for l in c.split('\n') if l.startswith('>')).strip()
     return ass, pre, corpo
 fmt = lambda x: re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', html.escape(x)).replace('\n', '<br>')
+SO = next((a.split('=',1)[1].split(',') for a in sys.argv if a.startswith('--so=')), None)
+if SO: P = {k: v for k, v in P.items() if k in SO}
 tmp = sys.argv[1]; os.makedirs(os.path.join(tmp, 'docs'), exist_ok=True)
 prev = []
 for cod, (canal, hora, arte, st, cta) in P.items():

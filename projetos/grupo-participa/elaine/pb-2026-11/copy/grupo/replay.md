@@ -30,7 +30,7 @@ Base: a transcrição do Encontro 3 (11/11). Usa o que a noite deixou de mais fo
 | 18h30 | Falta 1 hora | comente **AGUARDANDO** | falta-1h-hoje-g | pb_rep_1hora |
 | 19h | A sala está aberta | escreva **CHEGUEI** | sala-hoje-g | pb_rep_sala |
 | 19h30 | Estamos ao vivo · **GIF neon** | escreva sua **pergunta** | ao-vivo-hoje-g | pb_rep_aovivo_neon.mp4 |
-| depois do convite | Sessão de Viabilidade (só com ordem) | garantir a sessão | sv-hoje-g | pb_rep_sessao |
+| depois do convite | Sessão de Viabilidade R$ 1.497 até 23h59 (só com ordem) | garantir a sessão | sua-sessao-hoje-g (antigos -ga) | pb_rep6_pitch |
 
 Nome dos grupos trocado às 10h24 para 👨‍👩‍👧 HOJE 19H30 · ASSISTA COM A FAMÍLIA | PATRIMÔNIO BRASIL (VIP com VIP).
 
@@ -130,6 +130,6 @@ Ainda dá tempo de entrar. 👇
 
 🟢 *Sessão de Viabilidade aberta.*
 
-Condição de hoje até 23h59 [valor a confirmar].
+Condição de hoje: *R$ 1.497*, só até 23h59.
 
-👉 https://o.patrimoniobrasil.com.br/sv-hoje-g
+👉 https://o.patrimoniobrasil.com.br/sua-sessao-hoje-g
