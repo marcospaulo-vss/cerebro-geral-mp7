@@ -133,3 +133,70 @@ Ainda dá tempo de entrar. 👇
 Condição de hoje: *R$ 1.497*, só até 23h59.
 
 👉 https://o.patrimoniobrasil.com.br/sua-sessao-hoje-g
+
+# Durante o encontro · 10 em 10 (19h40 a 21h00)
+
+Pedido do Marcos Paulo (12/11 18h05): o 10 em 10 nos grupos, com as mesmas mensagens do Encontro 3 (o minuto a minuto da noite de ontem, que hoje se repete), **só com o link da live de hoje**, sem link de pitch e sem preço (o pitch só sai com ordem dele). Só texto. Atuais pela 3994 e 5975; antigos espelhados pela 9725 (link -ga, +1/+3/+5/+7 min).
+
+## REP-GRUPO-10M-1940
+🔴 *Já começou o encontro de hoje.*
+
+Bernadete, Anthony e Bruno estão mostrando a estrutura que protege o patrimônio da família: o nome, como funciona e como começar.
+
+👉 https://o.patrimoniobrasil.com.br/comecou-hoje-g
+
+## REP-GRUPO-10M-1950
+💰 *De R$ 662 mil para R$ 43 mil.*
+
+Foi o que o inventário custou à família do Rafael, e quanto custaria com a estrutura certa. Agora, ao vivo, você descobre o nome dessa estrutura.
+
+👉 https://o.patrimoniobrasil.com.br/caso-rafael-hoje-g
+
+## REP-GRUPO-10M-2000
+👀 *Quem pode ter essa estrutura?*
+
+Agora, ao vivo, o Anthony mostra quem pode ter, quem já deveria ter feito e quem não deveria. Veja onde a sua família está.
+
+👉 https://o.patrimoniobrasil.com.br/quem-pode-ter-hoje-g
+
+## REP-GRUPO-10M-2010
+👨‍👩‍👧 *Em qual dos 3 grupos você está?*
+
+O Bruno mostra agora os 3 tipos de família diante da herança: quem nunca soube, quem deixa para depois e quem resolve.
+
+👉 https://o.patrimoniobrasil.com.br/tres-grupos-hoje-g
+
+## REP-GRUPO-10M-2020
+✍️ *Escreva EU QUERO no chat.*
+
+O imposto sobre a herança pode subir, e quem paga é a classe média. Quem está ao vivo agora está resolvendo isso pela família.
+
+👉 https://o.patrimoniobrasil.com.br/eu-quero-hoje-g
+
+## REP-GRUPO-10M-2030
+🧭 *Por onde começar.*
+
+Está sendo mostrado agora, ao vivo, o primeiro passo para proteger o patrimônio da sua família, com o escritório certo.
+
+👉 https://o.patrimoniobrasil.com.br/como-comecar-hoje-g
+
+## REP-GRUPO-10M-2040
+❓ *Sua dúvida, respondida ao vivo.*
+
+Os especialistas estão respondendo agora as perguntas do chat. Entre e escreva a sua.
+
+👉 https://o.patrimoniobrasil.com.br/duvida-ao-vivo-hoje-g
+
+## REP-GRUPO-10M-2050
+💬 *Quanto custa proteger a sua família?*
+
+É a pergunta mais feita, e está sendo respondida agora, ao vivo. Entre e deixe a sua dúvida no chat.
+
+👉 https://o.patrimoniobrasil.com.br/quanto-custa-hoje-g
+
+## REP-GRUPO-10M-2100
+🔴 *Ainda estamos ao vivo.*
+
+Se você chegou só agora, ainda dá tempo de entrar e tirar a sua dúvida com os especialistas.
+
+👉 https://o.patrimoniobrasil.com.br/ainda-ao-vivo-hoje-g
