@@ -27,7 +27,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 16 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/16-neemias\|Neemias]] | 0 | 46 | a fazer |
 | 17 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/17-ester\|Ester]] | 0 | 10 | a fazer |
 | 18 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/18-jo\|Jó]] | 46 | 94 | [[cursos/comentarios-biblicos-audio/estudo/livros/18-jo\|comentário]] |
-| 19 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/19-salmos\|Salmos]] | 492 | 680 | a fazer |
+| 19 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/19-salmos\|Salmos]] | 492 | 680 | [[cursos/comentarios-biblicos-audio/estudo/livros/19-salmos\|comentário]] |
 | 20 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/20-proverbios\|Provérbios]] | 60 | 277 | a fazer |
 | 21 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/21-eclesiastes\|Eclesiastes]] | 51 | 91 | [[cursos/comentarios-biblicos-audio/estudo/livros/21-eclesiastes\|comentário]] |
 | 22 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/22-cantares\|Cantares]] | 0 | 10 | a fazer |
