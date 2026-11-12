@@ -53,7 +53,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 42 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/42-lucas\|Lucas]] | 0 | 477 | a fazer |
 | 43 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/43-joao\|João]] | 0 | 723 | a fazer |
 | 44 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/44-atos\|Atos]] | 7 | 469 | a fazer |
-| 45 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/45-romanos\|Romanos]] | 365 | 530 | a fazer |
+| 45 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/45-romanos\|Romanos]] | 365 | 530 | [[cursos/comentarios-biblicos-audio/estudo/livros/45-romanos\|comentário]] |
 | 46 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/46-1-corintios\|1 Coríntios]] | 0 | 0 | a fazer |
 | 47 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/47-2-corintios\|2 Coríntios]] | 0 | 0 | a fazer |
 | 48 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/48-galatas\|Gálatas]] | 1 | 227 | a fazer |
