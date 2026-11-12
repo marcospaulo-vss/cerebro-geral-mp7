@@ -12,3 +12,4 @@ atualizado: 2026-11-12
 - Transcrição das 24 lives do canal (`/streams`, ~23h) iniciada, pela legenda do YouTube (custo zero), com commit por live.
 - Transcrição concluída: 24 de 24 lives (fev/2024 a abr/2026), todas pela legenda automática do YouTube, R$ 0, sem falhas. Índice em `lives/README.md`.
 - Persona levantada a partir das 24 lives em `persona.md` (web sem resultado). Ficha curta em `pessoas/alessandro-lima-pires.md`.
+- ActiveCampaign do ALP conectado (`activecampaign-alp`, chave fora do repo); retrato da conta em `activecampaign.md`.

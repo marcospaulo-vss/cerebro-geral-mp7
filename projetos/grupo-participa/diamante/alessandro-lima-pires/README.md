@@ -14,10 +14,11 @@ Advogado, tema: planejamento patrimonial, holding familiar, sucessão e reforma 
 | Pasta | O que guarda |
 |---|---|
 | `persona.md` | **Ler primeiro.** Quem ele é, voz, bordões, oferta, funil, público, números e frases para copy ([[projetos/grupo-participa/diamante/alessandro-lima-pires/persona]]) |
+| `activecampaign.md` | Conta de e-mail dele: listas, automações e tags |
 | `lives/` | Transcrições das lives do YouTube ([[projetos/grupo-participa/diamante/alessandro-lima-pires/lives/README]]) |
 | `notas.md` | Bloco de notas do cliente: o que foi feito e o que falta |
 
 ## Pendências
 
 - Seminário de dezembro/2026: levantar datas, canais, bases e orçamento (perguntas enviadas em 12/11).
-- Conectores próprios das ferramentas dele (sufixo `-alp`), aguardando as chaves.
+- Conectores próprios (sufixo `-alp`): ActiveCampaign conectado em 12/11; os outros aguardam as chaves.
