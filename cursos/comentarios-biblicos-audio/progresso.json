@@ -1559,7 +1559,8 @@
   "e3F_k2-0R8U",
   "N4bDrh4DD2k",
   "QrGTE5i5B1s",
-  "GPp9du-Gp8Q"
+  "GPp9du-Gp8Q",
+  "eunyQCXH_cs"
  ],
  "historico": [
   {
@@ -18687,11 +18688,21 @@
    "palavras": 4347,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/068-o-que-contamina-o-homem-mt-15-10-20-matthew-henry-1662-1714.md",
+   "commit": "c071ab5b"
+  },
+  {
+   "id": "eunyQCXH_cs",
+   "tag": "#MHMT069",
+   "titulo": "A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 23:36:15",
+   "segundos": 490.1,
+   "palavras": 4781,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/069-a-cura-da-filha-da-mulher-cananeia-mt-15-21-28-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "eunyQCXH_cs": true,
   "vuYQgbMYDu4": true,
   "sdeUEIb1zmk": true,
   "eDmVYbK76tM": true,
@@ -18915,13 +18926,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "GPp9du-Gp8Q",
-  "tag": "#MHMT068",
-  "titulo": "O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)",
+  "msg_id": "eunyQCXH_cs",
+  "tag": "#MHMT069",
+  "titulo": "A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 61.5,
-  "inicio": "2026-11-11 23:17:33",
+  "size_mb": 70.7,
+  "inicio": "2026-11-11 23:28:05",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18929,6 +18940,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 121885,
- "whisper_proc_s": 31779
+ "whisper_audio_s": 124204,
+ "whisper_proc_s": 32257
 }

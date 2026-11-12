@@ -77,7 +77,7 @@ atualizado: 2026-11-11
 | 66 | [O Povo de Genezaré Aflui a Cristo (Mt 14.34-36) - Matthew Henry (1662 -  1714)](066-o-povo-de-genezare-aflui-a-cristo-mt-14-34-36-matthew-henry-1662-1714.md) | 11:33 | 1.438 | Whisper local (large-v3-turbo) |
 | 67 | [Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714)](067-jesus-repreende-os-escribas-e-os-fariseus-mt-15-1-9-matthew-henry-1662.md) | 25:30 | 3.343 | Whisper local (large-v3-turbo) |
 | 68 | [O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)](068-o-que-contamina-o-homem-mt-15-10-20-matthew-henry-1662-1714.md) | 33:34 | 4.347 | Whisper local (large-v3-turbo) |
-| 69 | A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714) | 38:39 | na fila | |
+| 69 | [A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714)](069-a-cura-da-filha-da-mulher-cananeia-mt-15-21-28-matthew-henry-1662-1714.md) | 38:39 | 4.781 | Whisper local (large-v3-turbo) |
 | 70 | Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714) | 24:38 | na fila | |
 | 71 | O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714) | 12:43 | na fila | |
 | 72 | Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714) | 13:40 | na fila | |
