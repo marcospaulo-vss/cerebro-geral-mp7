@@ -80,7 +80,7 @@ atualizado: 2026-11-11
 | 69 | [A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714)](069-a-cura-da-filha-da-mulher-cananeia-mt-15-21-28-matthew-henry-1662-1714.md) | 38:39 | 4.781 | Whisper local (large-v3-turbo) |
 | 70 | [Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714)](070-quatro-mil-homens-sao-alimentados-mt-15-29-39-matthew-henry-1662-1714.md) | 24:38 | 3.198 | Whisper local (large-v3-turbo) |
 | 71 | [O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714)](071-o-sinal-do-profeta-jonas-mt-16-1-4-matthew-henry-1662-1714.md) | 12:43 | 1.527 | Whisper local (large-v3-turbo) |
-| 72 | Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714) | 13:40 | na fila | |
+| 72 | [Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714)](072-sobre-o-fermento-dos-fariseus-mt-16-5-12-matthew-henry-1662-1714.md) | 13:40 | 1.661 | Whisper local (large-v3-turbo) |
 | 73 | O Discurso de Cristo aos seus Discípulos (Mt 16.13-20) - Matthew Henry (1662 - 1714) | 50:12 | na fila | |
 | 74 | Cristo Repreende Pedro (Mt 16. 21-23) - Matthew Henry (1662 - 1714) | 19:55 | na fila | |
 | 75 | O Valor da Alma (Mt 16.24-28) - Matthew Henry (1662 - 1714) | 30:51 | na fila | |

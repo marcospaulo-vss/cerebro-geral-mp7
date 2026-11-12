@@ -1562,7 +1562,8 @@
   "GPp9du-Gp8Q",
   "eunyQCXH_cs",
   "vuYQgbMYDu4",
-  "sdeUEIb1zmk"
+  "sdeUEIb1zmk",
+  "eDmVYbK76tM"
  ],
  "historico": [
   {
@@ -18723,11 +18724,21 @@
    "palavras": 1527,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/071-o-sinal-do-profeta-jonas-mt-16-1-4-matthew-henry-1662-1714.md",
+   "commit": "115e983f"
+  },
+  {
+   "id": "eDmVYbK76tM",
+   "tag": "#MHMT072",
+   "titulo": "Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 23:47:14",
+   "segundos": 159.2,
+   "palavras": 1661,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/072-sobre-o-fermento-dos-fariseus-mt-16-5-12-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "eDmVYbK76tM": true,
   "c8LduEn3bZE": true,
   "UmKeesHCZTI": true,
   "Hm7TqeAWo9c": true,
@@ -18948,13 +18959,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "sdeUEIb1zmk",
-  "tag": "#MHMT071",
-  "titulo": "O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714)",
+  "msg_id": "eDmVYbK76tM",
+  "tag": "#MHMT072",
+  "titulo": "Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 23.3,
-  "inicio": "2026-11-11 23:41:30",
+  "size_mb": 25.0,
+  "inicio": "2026-11-11 23:44:35",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18962,6 +18973,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 126445,
- "whisper_proc_s": 32694
+ "whisper_audio_s": 127265,
+ "whisper_proc_s": 32848
 }
