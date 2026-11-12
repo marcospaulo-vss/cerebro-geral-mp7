@@ -48,7 +48,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 37 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/37-ageu\|Ageu]] | 0 | 4 | a fazer |
 | 38 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/38-zacarias\|Zacarias]] | 0 | 64 | a fazer |
 | 39 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/39-malaquias\|Malaquias]] | 0 | 38 | a fazer |
-| 40 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/40-mateus\|Mateus]] | 88 | 580 | a fazer |
+| 40 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/40-mateus\|Mateus]] | 88 | 580 | [[cursos/comentarios-biblicos-audio/estudo/livros/40-mateus\|comentário]] |
 | 41 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/41-marcos\|Marcos]] | 0 | 124 | a fazer |
 | 42 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/42-lucas\|Lucas]] | 0 | 477 | a fazer |
 | 43 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/43-joao\|João]] | 0 | 723 | a fazer |
