@@ -29,7 +29,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 18 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/18-jo\|Jó]] | 46 | 94 | [[cursos/comentarios-biblicos-audio/estudo/livros/18-jo\|comentário]] |
 | 19 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/19-salmos\|Salmos]] | 492 | 680 | a fazer |
 | 20 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/20-proverbios\|Provérbios]] | 60 | 277 | a fazer |
-| 21 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/21-eclesiastes\|Eclesiastes]] | 51 | 91 | a fazer |
+| 21 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/21-eclesiastes\|Eclesiastes]] | 51 | 91 | [[cursos/comentarios-biblicos-audio/estudo/livros/21-eclesiastes\|comentário]] |
 | 22 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/22-cantares\|Cantares]] | 0 | 10 | a fazer |
 | 23 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/23-isaias\|Isaías]] | 0 | 768 | a fazer |
 | 24 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/24-jeremias\|Jeremias]] | 0 | 372 | a fazer |
