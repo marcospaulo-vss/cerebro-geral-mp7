@@ -29,7 +29,7 @@ Gerado automaticamente; não edite à mão (rode `python3 indexar.py`). Comentá
 
 ## Levítico 6
 
-- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/117-salmo-36-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 36 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
+- Cita: [[cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/082-a-remocao-dos-escandalos-mt-18-15-20-matthew-henry-1662-1714|A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714)]] (1x); [[cursos/comentarios-biblicos-audio/transcricoes/pt/wiersbe-salmos/117-salmo-36-comentario-biblico-expositivo-de-warren-w-wiersbe|Salmo 36 - Comentário Bíblico Expositivo de Warren W. Wiersbe]] (1x)
 
 ## Levítico 7
 

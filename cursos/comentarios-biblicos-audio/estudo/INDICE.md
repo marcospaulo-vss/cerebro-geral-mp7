@@ -11,7 +11,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 |---|---|---|---|---|
 | 1 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/01-genesis\|Gênesis]] | 168 | 474 | [[cursos/comentarios-biblicos-audio/estudo/livros/01-genesis\|comentário]] |
 | 2 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/02-exodo\|Êxodo]] | 1 | 327 | a fazer |
-| 3 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/03-levitico\|Levítico]] | 0 | 74 | a fazer |
+| 3 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/03-levitico\|Levítico]] | 0 | 75 | a fazer |
 | 4 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/04-numeros\|Números]] | 0 | 150 | a fazer |
 | 5 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/05-deuteronomio\|Deuteronômio]] | 0 | 314 | a fazer |
 | 6 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/06-josue\|Josué]] | 0 | 61 | a fazer |
@@ -22,13 +22,13 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 11 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/11-1-reis\|1 Reis]] | 0 | 120 | a fazer |
 | 12 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/12-2-reis\|2 Reis]] | 0 | 72 | a fazer |
 | 13 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/13-1-cronicas\|1 Crônicas]] | 0 | 71 | a fazer |
-| 14 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/14-2-cronicas\|2 Crônicas]] | 0 | 70 | a fazer |
+| 14 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/14-2-cronicas\|2 Crônicas]] | 0 | 71 | a fazer |
 | 15 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/15-esdras\|Esdras]] | 0 | 14 | a fazer |
 | 16 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/16-neemias\|Neemias]] | 0 | 46 | a fazer |
 | 17 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/17-ester\|Ester]] | 0 | 10 | a fazer |
 | 18 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/18-jo\|Jó]] | 46 | 147 | [[cursos/comentarios-biblicos-audio/estudo/livros/18-jo\|comentário]] |
-| 19 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/19-salmos\|Salmos]] | 492 | 745 | [[cursos/comentarios-biblicos-audio/estudo/livros/19-salmos\|comentário]] |
-| 20 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/20-proverbios\|Provérbios]] | 60 | 287 | [[cursos/comentarios-biblicos-audio/estudo/livros/20-proverbios\|comentário]] |
+| 19 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/19-salmos\|Salmos]] | 492 | 748 | [[cursos/comentarios-biblicos-audio/estudo/livros/19-salmos\|comentário]] |
+| 20 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/20-proverbios\|Provérbios]] | 60 | 289 | [[cursos/comentarios-biblicos-audio/estudo/livros/20-proverbios\|comentário]] |
 | 21 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/21-eclesiastes\|Eclesiastes]] | 51 | 96 | [[cursos/comentarios-biblicos-audio/estudo/livros/21-eclesiastes\|comentário]] |
 | 22 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/22-cantares\|Cantares]] | 0 | 13 | [[cursos/comentarios-biblicos-audio/estudo/livros/22-cantares\|comentário]] |
 | 23 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/23-isaias\|Isaías]] | 0 | 796 | a fazer |
@@ -37,7 +37,7 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 26 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/26-ezequiel\|Ezequiel]] | 0 | 136 | [[cursos/comentarios-biblicos-audio/estudo/livros/26-ezequiel\|comentário]] |
 | 27 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/27-daniel\|Daniel]] | 0 | 85 | [[cursos/comentarios-biblicos-audio/estudo/livros/27-daniel\|comentário]] |
 | 28 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/28-oseias\|Oseias]] | 0 | 59 | [[cursos/comentarios-biblicos-audio/estudo/livros/28-oseias\|comentário]] |
-| 29 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/29-joel\|Joel]] | 0 | 11 | a fazer |
+| 29 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/29-joel\|Joel]] | 0 | 12 | a fazer |
 | 30 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/30-amos\|Amós]] | 0 | 38 | a fazer |
 | 31 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/31-obadias\|Obadias]] | 0 | 0 | a fazer |
 | 32 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/32-jonas\|Jonas]] | 0 | 19 | a fazer |
@@ -48,33 +48,33 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 37 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/37-ageu\|Ageu]] | 0 | 4 | a fazer |
 | 38 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/38-zacarias\|Zacarias]] | 0 | 67 | a fazer |
 | 39 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/39-malaquias\|Malaquias]] | 0 | 42 | a fazer |
-| 40 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/40-mateus\|Mateus]] | 110 | 580 | [[cursos/comentarios-biblicos-audio/estudo/livros/40-mateus\|comentário]] |
+| 40 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/40-mateus\|Mateus]] | 111 | 580 | [[cursos/comentarios-biblicos-audio/estudo/livros/40-mateus\|comentário]] |
 | 41 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/41-marcos\|Marcos]] | 0 | 132 | [[cursos/comentarios-biblicos-audio/estudo/livros/41-marcos\|comentário]] |
 | 42 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/42-lucas\|Lucas]] | 0 | 506 | a fazer |
-| 43 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/43-joao\|João]] | 0 | 757 | a fazer |
-| 44 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/44-atos\|Atos]] | 7 | 493 | a fazer |
-| 45 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/45-romanos\|Romanos]] | 365 | 552 | [[cursos/comentarios-biblicos-audio/estudo/livros/45-romanos\|comentário]] |
-| 46 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/46-1-corintios\|1 Coríntios]] | 0 | 485 | a fazer |
+| 43 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/43-joao\|João]] | 0 | 758 | a fazer |
+| 44 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/44-atos\|Atos]] | 7 | 494 | a fazer |
+| 45 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/45-romanos\|Romanos]] | 365 | 553 | [[cursos/comentarios-biblicos-audio/estudo/livros/45-romanos\|comentário]] |
+| 46 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/46-1-corintios\|1 Coríntios]] | 0 | 487 | a fazer |
 | 47 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/47-2-corintios\|2 Coríntios]] | 0 | 267 | a fazer |
-| 48 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/48-galatas\|Gálatas]] | 1 | 234 | a fazer |
-| 49 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/49-efesios\|Efésios]] | 230 | 356 | a fazer |
+| 48 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/48-galatas\|Gálatas]] | 1 | 235 | a fazer |
+| 49 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/49-efesios\|Efésios]] | 230 | 356 | [[cursos/comentarios-biblicos-audio/estudo/livros/49-efesios\|comentário]] |
 | 50 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/50-filipenses\|Filipenses]] | 1 | 224 | a fazer |
 | 51 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/51-colossenses\|Colossenses]] | 1 | 151 | a fazer |
 | 52 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/52-1-tessalonicenses\|1 Tessalonicenses]] | 0 | 56 | a fazer |
 | 53 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/53-2-tessalonicenses\|2 Tessalonicenses]] | 0 | 27 | a fazer |
 | 54 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/54-1-timoteo\|1 Timóteo]] | 0 | 128 | a fazer |
 | 55 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/55-2-timoteo\|2 Timóteo]] | 0 | 93 | a fazer |
-| 56 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/56-tito\|Tito]] | 0 | 43 | a fazer |
+| 56 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/56-tito\|Tito]] | 0 | 44 | a fazer |
 | 57 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/57-filemom\|Filemom]] | 0 | 4 | a fazer |
 | 58 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/58-hebreus\|Hebreus]] | 2 | 513 | a fazer |
-| 59 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/59-tiago\|Tiago]] | 0 | 127 | a fazer |
+| 59 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/59-tiago\|Tiago]] | 0 | 128 | a fazer |
 | 60 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/60-1-pedro\|1 Pedro]] | 0 | 201 | a fazer |
 | 61 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/61-2-pedro\|2 Pedro]] | 0 | 56 | a fazer |
 | 62 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/62-1-joao\|1 João]] | 0 | 130 | a fazer |
 | 63 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/63-2-joao\|2 João]] | 0 | 0 | a fazer |
 | 64 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/64-3-joao\|3 João]] | 0 | 0 | a fazer |
 | 65 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/65-judas\|Judas]] | 0 | 6 | a fazer |
-| 66 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/66-apocalipse\|Apocalipse]] | 0 | 295 | a fazer |
+| 66 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/66-apocalipse\|Apocalipse]] | 0 | 296 | a fazer |
 
 ## Obras temáticas (não seguem um livro)
 
