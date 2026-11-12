@@ -79,7 +79,7 @@ atualizado: 2026-11-11
 | 68 | [O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)](068-o-que-contamina-o-homem-mt-15-10-20-matthew-henry-1662-1714.md) | 33:34 | 4.347 | Whisper local (large-v3-turbo) |
 | 69 | [A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714)](069-a-cura-da-filha-da-mulher-cananeia-mt-15-21-28-matthew-henry-1662-1714.md) | 38:39 | 4.781 | Whisper local (large-v3-turbo) |
 | 70 | [Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714)](070-quatro-mil-homens-sao-alimentados-mt-15-29-39-matthew-henry-1662-1714.md) | 24:38 | 3.198 | Whisper local (large-v3-turbo) |
-| 71 | O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714) | 12:43 | na fila | |
+| 71 | [O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714)](071-o-sinal-do-profeta-jonas-mt-16-1-4-matthew-henry-1662-1714.md) | 12:43 | 1.527 | Whisper local (large-v3-turbo) |
 | 72 | Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714) | 13:40 | na fila | |
 | 73 | O Discurso de Cristo aos seus Discípulos (Mt 16.13-20) - Matthew Henry (1662 - 1714) | 50:12 | na fila | |
 | 74 | Cristo Repreende Pedro (Mt 16. 21-23) - Matthew Henry (1662 - 1714) | 19:55 | na fila | |

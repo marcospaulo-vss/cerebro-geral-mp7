@@ -1561,7 +1561,8 @@
   "QrGTE5i5B1s",
   "GPp9du-Gp8Q",
   "eunyQCXH_cs",
-  "vuYQgbMYDu4"
+  "vuYQgbMYDu4",
+  "sdeUEIb1zmk"
  ],
  "historico": [
   {
@@ -18711,11 +18712,21 @@
    "palavras": 3198,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/070-quatro-mil-homens-sao-alimentados-mt-15-29-39-matthew-henry-1662-1714.md",
+   "commit": "b578cc48"
+  },
+  {
+   "id": "sdeUEIb1zmk",
+   "tag": "#MHMT071",
+   "titulo": "O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 23:44:24",
+   "segundos": 174.3,
+   "palavras": 1527,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/071-o-sinal-do-profeta-jonas-mt-16-1-4-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "sdeUEIb1zmk": true,
   "eDmVYbK76tM": true,
   "c8LduEn3bZE": true,
   "UmKeesHCZTI": true,
@@ -18937,13 +18948,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "vuYQgbMYDu4",
-  "tag": "#MHMT070",
-  "titulo": "Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714)",
+  "msg_id": "sdeUEIb1zmk",
+  "tag": "#MHMT071",
+  "titulo": "O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 45.1,
-  "inicio": "2026-11-11 23:36:26",
+  "size_mb": 23.3,
+  "inicio": "2026-11-11 23:41:30",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18951,6 +18962,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 125682,
- "whisper_proc_s": 32525
+ "whisper_audio_s": 126445,
+ "whisper_proc_s": 32694
 }
