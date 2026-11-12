@@ -15,7 +15,7 @@ LIVROS = [
  (10, "2 Samuel", "2-samuel", 24, "2sm 2samuel 2sam"),
  (11, "1 Reis", "1-reis", 22, "1rs 1reis 1kings"),
  (12, "2 Reis", "2-reis", 25, "2rs 2reis 2kings"),
- (13, "1 Crônicas", "1-cronicas", 29, "1cr 1cronicas 1crônicas 1chronicles"),
+ (13, "1 Crônicas", "1-cronicas", 29, "1cr 1cronicas 1crônicas 1chronicles 1cronicas"),
  (14, "2 Crônicas", "2-cronicas", 36, "2cr 2cronicas 2crônicas 2chronicles"),
  (15, "Esdras", "esdras", 10, "ed esdras ezra"),
  (16, "Neemias", "neemias", 13, "ne neemias nehemiah"),
@@ -87,12 +87,12 @@ for o, nome, slug, caps, var in LIVROS:
 POR_ORDEM = {o: (nome, slug, caps) for o, nome, slug, caps, _ in LIVROS}
 
 # Abreviações de 2 letras só valem seguidas de capítulo e versículo (evita "is", "am", "at"... em texto corrido).
-CURTAS = {v for v in VARIANTE if len(v) <= 3 and not v[0].isdigit()}
+CURTAS = {v for v in VARIANTE if len(v) <= 3 and not v[0].isdigit()} - {"jo"}
 
-_nomes = sorted({sem_acento(v) for _, nome, _, _, var in LIVROS for v in var.split() + [nome]}, key=len, reverse=True)
+_nomes = sorted({sem_acento(v).lstrip("123 ") for _, nome, _, _, var in LIVROS for v in var.split() + [nome]} - {""}, key=len, reverse=True)
 _alt = "|".join(re.escape(n).replace(r"\ ", r"\s?") for n in _nomes if not n[0].isdigit())
 # prefixo numérico: "1", "1º", "I", "primeira"...
-_pref = r"(?:(?P<num>[123])\s?[ºª°]?\s?|(?P<ord>primeira|primeiro|segunda|segundo|terceira|terceiro|first|second|third)\s)?"
+_pref = r"(?:(?P<num>[123])\s?[ºª°]?\s?|(?P<rom>iii|ii|i)\s|(?P<ord>primeira|primeiro|segunda|segundo|terceira|terceiro|first|second|third)\s)?"
 REF = re.compile(
     r"\b" + _pref + r"(?P<livro>" + _alt + r")\.?\s{0,2}(?:cap[ií]tulo|chapter|cap\.?)?\s{0,2}(?P<cap>\d{1,3})"
     r"(?:\s?(?:[:.,]|\s(?:verso|versos|vers[ií]culo|vers[ií]culos|verse|verses|v\.?)\s?)\s?(?P<v1>\d{1,3})(?:\s?(?:-|a|to|e|and|,)\s?(?P<v2>\d{1,3}))?)?",
@@ -105,7 +105,7 @@ def achar(texto, so_com_versiculo_curta=True):
     t = sem_acento(texto)
     for m in REF.finditer(t):
         livro = m.group("livro").replace(" ", "")
-        num = m.group("num") or ORDINAIS.get(m.group("ord") or "", "")
+        num = m.group("num") or ORDINAIS.get(m.group("rom") or m.group("ord") or "", "")
         chave = (num + livro) if num else livro
         o = VARIANTE.get(chave)
         if o is None and num:  # "1 João" escrito só "João" com número solto antes
