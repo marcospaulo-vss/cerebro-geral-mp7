@@ -12,7 +12,7 @@ Pedido do Marcos Paulo (12/11): hoje, no mesmo horário (19h30), o 3º encontro 
 
 Base: a transcrição do Encontro 3 (11/11). Usa o que a noite deixou de mais forte: a casa e a planta, o cofre com gatilho, o caso Rafael (R$ 662 mil no inventário × cerca de R$ 43 mil na estrutura), os três tipos de família (ignorantes, procrastinadores e **resolvedores**) e as dúvidas reais do chat.
 
-- Uma ação por peça (chat do vídeo, reação ou enquete), como no CPL 3.
+- **12/11 12h (Marcos Paulo): a mensagem vai na IMAGEM** (artes v5, padrão dos modelos: só texto gigante, foto só na thumb do AO VIVO AGORA). O texto fica curto: frase, link e a ação no chat. A 1ª (11h28) saiu com o texto longo e a arte de letras maiores.
 - **Artes v3 (11h10, Marcos Paulo): cenas NOVAS da mesma família** (Artlist, image-to-image da família de ontem; 11 imagens, 1.430 créditos), uma por envio, sem repetir. Nas peças com especialistas (Bernadete, Anthony e Bruno), o fundo é sem pessoas.
   10h · de manhã, ele vê no celular que hoje tem de novo · 12h30 · os dois anotando as dúvidas · 15h · ela chama a família pelo celular · 17h · sala vazia com o caderno de perguntas + especialistas · 18h30 · mesa vazia às 18h30 + especialistas · 19h · TV ligada, pipoca, crianças com as cobertas · **19h30 · GIF neon ESTAMOS AO VIVO com a família no sofá** (MP4 em modo GIF, `pb_rep_aovivo_neon.mp4`) · 20h15 · as crianças dormiram, os dois de mãos dadas · Sessão · ela preenche no notebook, ele aponta. API 12h tem cena própria (na sacada com a filha); API e e-mail das 19h30 usam a arte com os especialistas.
 - Proibido: "aula", "transmissão", "blindagem", dizer que é a Dra. Elaine, "de R$ X por R$ Y".
@@ -62,11 +62,11 @@ Muita gente ficou de fora. Por isso, hoje, às 19h30, a gente faz de novo, para 
 
 ## REP-GRUPO-02 · 12h30 · Enquete · qual é a sua dúvida
 
-Ontem chegaram centenas de perguntas no chat. 💬
+Qual é a sua dúvida? 👇
 
-Hoje, às 19h30, os especialistas do Patrimônio Brasil respondem ao vivo. Para a gente saber por onde começar, conta aqui na enquete 👇
+Hoje, 19h30, os especialistas respondem ao vivo.
 
-👉 *Ative o lembrete:* https://o.patrimoniobrasil.com.br/sua-duvida-g
+👉 https://o.patrimoniobrasil.com.br/sua-duvida-g
 
 **Enquete:** Qual é a sua maior dúvida hoje?
 - Quanto custa montar e manter
@@ -76,82 +76,60 @@ Hoje, às 19h30, os especialistas do Patrimônio Brasil respondem ao vivo. Para 
 
 ## REP-GRUPO-03 · 15h · Hoje é para assistir junto · ❤️
 
-Uma das frases mais escritas no chat ontem foi: *"preciso conversar com o meu marido"*. Outra: *"vou falar com os meus filhos"*. ❤️
+Hoje não é para assistir sozinho. ❤️
 
-Faz todo sentido. Essa decisão é da família.
+Mande este link para quem decide com você:
 
-Então hoje, às 19h30, chame quem decide com você. Coloque na TV, sentem juntos e assistam do começo. Quando todo mundo vê a mesma coisa, a conversa fica muito mais fácil.
+👉 https://o.patrimoniobrasil.com.br/em-familia-g
 
-1️⃣ *Mande este link para quem decide com você:* https://o.patrimoniobrasil.com.br/em-familia-g
+## REP-GRUPO-04 · 17h · Sua pergunta respondida ao vivo
 
-2️⃣ Reaja com ❤️ se vai assistir em família.
+Sua pergunta, respondida ao vivo. ✍️
 
-## REP-GRUPO-04 · 17h · As perguntas de ontem · escreva sua pergunta
+Hoje, 19h30. Escreva no chat logo no começo:
 
-As perguntas que mais apareceram ontem 👇
-
-❓ *Preciso ter muito patrimônio?*
-Não. Esse é o maior mito. A faixa que mais perde no inventário é a de R$ 1 milhão a R$ 10 milhões.
-
-❓ *O valor é cobrado sobre o meu patrimônio?*
-Não. O trabalho é sob medida, e por isso tudo começa pela Sessão de Viabilidade.
-
-❓ *E para manter, é caro?*
-Sem atividade, a manutenção costuma ser baixa. Em muitos casos, mais barata que o seguro do carro.
-
-❓ *Tenho empresa no Simples. Posso?*
-Pode. A empresa continua, e o patrimônio fica separado do risco dela.
-
-A sua pergunta pode ser respondida hoje, às 19h30, *ao vivo*.
-
-1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/perguntas-de-ontem-g
-
-2️⃣ No chat do vídeo, escreva a sua *pergunta* logo no começo ✍️
+👉 https://o.patrimoniobrasil.com.br/perguntas-de-ontem-g
 
 ## REP-GRUPO-05 · 18h30 · Falta 1 hora · AGUARDANDO
 
-Falta 1 hora ⏳
+⏳ *Falta 1 hora.*
 
-Às 19h30, o encontro de ontem de novo, com os especialistas respondendo às dúvidas ao vivo.
+👉 https://o.patrimoniobrasil.com.br/falta-1h-hoje-g
 
-Já chamou quem vai assistir com você? Este é o momento.
-
-1️⃣ *Ative o lembrete:* https://o.patrimoniobrasil.com.br/falta-1h-hoje-g
-
-2️⃣ No chat do vídeo, comente *AGUARDANDO*
+Comente *AGUARDANDO* no chat.
 
 ## REP-GRUPO-06 · 19h · A sala está aberta · CHEGUEI
 
-A sala está aberta 🚪
+🚪 *A sala está aberta.*
 
-Às 19h30 a gente começa. Chame quem decide com você, coloque na TV e entre para pegar do começo.
+👉 https://o.patrimoniobrasil.com.br/sala-hoje-g
 
-👉 *Entre agora:* https://o.patrimoniobrasil.com.br/sala-hoje-g
+Escreva *CHEGUEI* no chat.
 
-No chat do vídeo, escreva *CHEGUEI* 👋
+## REP-GRUPO-07 · 19h30 · AO VIVO AGORA · GIF
 
-## REP-GRUPO-07 · 19h30 · Estamos ao vivo · sua pergunta
+🔴 *AO VIVO AGORA*
 
-🔴 *ESTAMOS AO VIVO*
+👉 https://o.patrimoniobrasil.com.br/ao-vivo-hoje-g
 
-Começou: a estrutura que protege o patrimônio da família, peça por peça, e as respostas para as suas dúvidas.
+Escreva a sua *pergunta* no chat.
 
-👉 *Entre agora:* https://o.patrimoniobrasil.com.br/ao-vivo-hoje-g
+## REP-GRUPO-07B · 19h45 · Você está atrasado · GIF
 
-No chat do vídeo, escreva a sua *pergunta* ✍️
+⏰ *Já começou!*
+
+👉 https://o.patrimoniobrasil.com.br/atrasado-hoje-g
+
+## REP-GRUPO-07C · 20h15 · Ainda dá tempo · GIF
+
+Ainda dá tempo de entrar. 👇
+
+👉 https://o.patrimoniobrasil.com.br/ainda-da-tempo-hoje-g
 
 ## REP-GRUPO-08 · depois do convite · Sessão de Viabilidade · só com ordem
 
-🟢 *SESSÃO DE VIABILIDADE ABERTA*
+🟢 *Sessão de Viabilidade aberta.*
 
-Se você entendeu o problema e entendeu que existe uma solução dentro da lei, você não precisa de mais um vídeo. Precisa ser ouvido por um especialista.
+Condição de hoje até 23h59 [valor a confirmar].
 
-Na Sessão de Viabilidade, um dos escritórios do Patrimônio Brasil olha o patrimônio da sua família e mostra, com clareza, se a holding faz sentido no seu caso e por onde começar.
-
-✅ 7 dias de garantia pela Hotmart
-✅ Contato da equipe em até 2 dias úteis
-✅ Online, para o Brasil inteiro
-
-*A condição de hoje vale até 23h59* [valor: R$ 1.497, confirmar].
-
-👉 *Garanta a sua:* https://o.patrimoniobrasil.com.br/sv-hoje-g
+👉 https://o.patrimoniobrasil.com.br/sv-hoje-g

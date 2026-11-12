@@ -15,7 +15,7 @@ const trio = (ordem, xs, y0, face, bw, bh, bt) => ordem.map((p, i) => { const q 
   return `<div class="a" style="left:${x - bw / 2}px;top:${y0 - bt}px;width:${bw}px;height:${bh}px;overflow:hidden;z-index:${i === 1 ? 4 : 3}"><img class="a" src="${q.f}" style="left:${bw / 2 - q.fx * k}px;top:${bt - q.ft * k}px;width:${q.W * k}px;height:${q.H * k}px;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 98%)"></div>`; }).join('');
 const CSS = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1080px;overflow:hidden;background:#0b0a09;font-family:Barlow,sans-serif;color:#fff}
 .a{position:absolute}.card{left:34px;top:34px;width:1012px;height:1012px;border-radius:56px;overflow:hidden}
-.mid{position:absolute;left:0;width:1080px;top:270px;height:740px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.mid{position:absolute;left:0;width:1080px;top:70px;height:940px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
 .big{position:relative;width:1080px;text-align:center;font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;line-height:.82;white-space:nowrap;letter-spacing:-2px}
 .big span{display:inline-block}
 .grad{background:linear-gradient(180deg,#fff 0%,#f1f1f1 50%,#cfcfcf 100%);-webkit-background-clip:text;color:transparent}
@@ -29,7 +29,9 @@ const HEAD = `<!doctype html><html><head><meta charset="utf-8"><link href="https
 // fit: cada .big[data-w] ganha font-size para ocupar data-w px de largura
 const FIT = `<script>function fit(){document.querySelectorAll('.big[data-w]').forEach(e=>{const s=e.querySelector('span');let f=100;s.style.fontSize=f+'px';const w=s.getBoundingClientRect().width;e.style.fontSize=Math.min(+(e.dataset.max||330),f*(+e.dataset.w)/w)+'px';s.style.fontSize='';});}
 document.fonts.ready.then(()=>{fit();window.__ok=1;});</script>`;
-const lock = (c1, c2, pc, top = 70) => `<div class="a lock" style="top:${top}px;z-index:9"><span class="pill" style="color:${pc}">SEMINÁRIO</span><span class="l" style="color:${c1};margin-top:10px">PATRIMÔNIO</span><span class="l" style="color:${c2}">BRASIL</span></div>`;
+// 12/11 12h15 (Marcos Paulo): sem o selo do Patrimônio Brasil nas artes
+const lock = () => '';
+const lockOld = (c1, c2, pc, top = 70) => `<div class="a lock" style="top:${top}px;z-index:9"><span class="pill" style="color:${pc}">SEMINÁRIO</span><span class="l" style="color:${c1};margin-top:10px">PATRIMÔNIO</span><span class="l" style="color:${c2}">BRASIL</span></div>`;
 const big = (txt, top, w, style = '', cls = '', max = 330) => `<div class="big ${cls}" data-w="${Math.min(w, 1010)}" data-max="${max}" style="${style}"><span>${txt}</span></div>`;
 const M = (...x) => `<div class="mid">${x.join('')}</div>`;
 const bell = '<svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg>';
