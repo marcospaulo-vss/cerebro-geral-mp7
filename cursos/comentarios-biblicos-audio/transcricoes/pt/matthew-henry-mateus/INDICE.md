@@ -85,7 +85,7 @@ atualizado: 2026-11-12
 | 74 | [Cristo Repreende Pedro (Mt 16. 21-23) - Matthew Henry (1662 - 1714)](074-cristo-repreende-pedro-mt-16-21-23-matthew-henry-1662-1714.md) | 19:55 | 2.527 | Whisper local (large-v3-turbo) |
 | 75 | [O Valor da Alma (Mt 16.24-28) - Matthew Henry (1662 - 1714)](075-o-valor-da-alma-mt-16-24-28-matthew-henry-1662-1714.md) | 30:51 | 4.011 | Whisper local (large-v3-turbo) |
 | 76 | [A Transfiguração de Cristo (Mt 17.1-13) - Matthew Henry (1662 - 1714)](076-a-transfiguracao-de-cristo-mt-17-1-13-matthew-henry-1662-1714.md) | 47:10 | 6.006 | Whisper local (large-v3-turbo) |
-| 77 | A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714) | 21:06 | na fila | |
+| 77 | [A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714)](077-a-expulsao-de-um-demonio-mt-17-14-21-matthew-henry-1662-1714.md) | 21:06 | 2.661 | Whisper local (large-v3-turbo) |
 | 78 | Os Sofrimentos de Cristo São Preditos (Mt 17.22,23) - Matthew Henry (1662 - 1714) | 04:53 | na fila | |
 | 79 | O Nosso Senhor Paga o Tributo (Mt 17.24-27) - Matthew Henry (1662 - 1714) | 16:11 | na fila | |
 | 80 | A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714) | 20:51 | na fila | |

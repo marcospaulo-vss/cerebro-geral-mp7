@@ -1567,7 +1567,8 @@
   "c8LduEn3bZE",
   "UmKeesHCZTI",
   "Hm7TqeAWo9c",
-  "7jK5lMQL2iY"
+  "7jK5lMQL2iY",
+  "zcx1tIEU9TQ"
  ],
  "historico": [
   {
@@ -18783,11 +18784,21 @@
    "palavras": 6006,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/076-a-transfiguracao-de-cristo-mt-17-1-13-matthew-henry-1662-1714.md",
+   "commit": "5d7fb35d"
+  },
+  {
+   "id": "zcx1tIEU9TQ",
+   "tag": "#MHMT077",
+   "titulo": "A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 00:23:57",
+   "segundos": 310.6,
+   "palavras": 2661,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/077-a-expulsao-de-um-demonio-mt-17-14-21-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "zcx1tIEU9TQ": true,
   "0jObI-AWMFk": true,
   "jBcQzqWwLL0": true,
   "MaL7eywT_Ls": true,
@@ -19003,13 +19014,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "7jK5lMQL2iY",
-  "tag": "#MHMT076",
-  "titulo": "A Transfiguração de Cristo (Mt 17.1-13) - Matthew Henry (1662 - 1714)",
+  "msg_id": "zcx1tIEU9TQ",
+  "tag": "#MHMT077",
+  "titulo": "A Expulsão de um Demônio (Mt 17.14- 21) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 86.4,
-  "inicio": "2026-11-12 00:09:00",
+  "size_mb": 38.6,
+  "inicio": "2026-11-12 00:18:47",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -19017,6 +19028,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 136153,
- "whisper_proc_s": 34628
+ "whisper_audio_s": 137419,
+ "whisper_proc_s": 34919
 }
