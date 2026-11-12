@@ -1557,7 +1557,8 @@
   "olc0v9LFsAY",
   "VYgr3ApBih4",
   "e3F_k2-0R8U",
-  "N4bDrh4DD2k"
+  "N4bDrh4DD2k",
+  "QrGTE5i5B1s"
  ],
  "historico": [
   {
@@ -18663,11 +18664,21 @@
    "palavras": 1438,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/066-o-povo-de-genezare-aflui-a-cristo-mt-14-34-36-matthew-henry-1662-1714.md",
+   "commit": "5525ab61"
+  },
+  {
+   "id": "QrGTE5i5B1s",
+   "tag": "#MHMT067",
+   "titulo": "Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 23:17:22",
+   "segundos": 457.0,
+   "palavras": 3343,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/067-jesus-repreende-os-escribas-e-os-fariseus-mt-15-1-9-matthew-henry-1662.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "QrGTE5i5B1s": true,
   "GPp9du-Gp8Q": true,
   "eunyQCXH_cs": true,
   "vuYQgbMYDu4": true,
@@ -18893,13 +18904,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "N4bDrh4DD2k",
-  "tag": "#MHMT066",
-  "titulo": "O Povo de Genezaré Aflui a Cristo (Mt 14.34-36) - Matthew Henry (1662 -  1714)",
+  "msg_id": "QrGTE5i5B1s",
+  "tag": "#MHMT067",
+  "titulo": "Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 21.1,
-  "inicio": "2026-11-11 23:06:43",
+  "size_mb": 46.7,
+  "inicio": "2026-11-11 23:09:45",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18907,6 +18918,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 118341,
- "whisper_proc_s": 30721
+ "whisper_audio_s": 119871,
+ "whisper_proc_s": 31169
 }
