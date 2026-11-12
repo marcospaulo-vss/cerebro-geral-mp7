@@ -1,45 +1,69 @@
 ---
 tipo: controle
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 ---
 
 # Estudo: o que ficou pendente na pausa
 
-A leitura foi pausada em 2026-11-11 para retomar a transcrição pelo Whisper. Os agentes foram parados no meio, e os rascunhos e as fichas de leitura estão no scratchpad da sessão.
+Pausa pedida em 2026-11-12, junto com a transcrição. Os agentes foram parados no meio. As fichas de leitura e os rascunhos estão no scratchpad da sessão.
 
 ## Completos
 
-- Gênesis: visão geral, 1–11 e 12–50.
-- Jó, Salmos (visão geral e as 4 partes), Provérbios, Eclesiastes e Lamentações.
-- Mateus: visão geral, 1–13 e 14–28.
-- Romanos: visão geral, 1–2, 3–5, 6–7, 9, 10, 11, 12 e 13–16 (no arquivo `45-romanos-13-15`).
+- **Antigo Testamento:**
+  - Gênesis
+  - Jó
+  - Salmos
+  - Provérbios
+  - Eclesiastes
+  - Cantares
+  - Isaías
+  - Jeremias
+  - Lamentações
+  - Ezequiel
+  - Daniel
+- **Novo Testamento:**
+  - Mateus
+  - Romanos, todo
+  - Efésios: todas as partes e a visão geral. A parte 6.10-13 pode estar incompleta: confira.
 
-## Parciais: retomar e completar
+## Escritos, mas a conferir ou completar
 
-Conferir cada arquivo antes de continuar.
+Estes arquivos saíram dos agentes de livros sem série própria e de Atos 13-28 no momento da pausa.
 
-- Romanos: 8.1-17 e 8.18-39.
-- Efésios:
-  - 1, 2 e 3.
-  - 4: o que falta está anotado no próprio arquivo.
-  - 5–6.9 e 6.14-24.
-- Cantares, Ezequiel, Daniel, Oseias e Marcos: escritos pelos agentes de livros sem série própria, que trabalham a partir das citações em outras obras. Faltam as passagens-chave e as ligações.
+- **Antigo Testamento:**
+  - Números a Rute
+  - Oseias a Zacarias
+- **Novo Testamento:**
+  - Marcos e Lucas
+  - Atos 13-28
+  - 2 Coríntios
+  - 1 Tessalonicenses a Filemom
+  - Tiago a Judas
+  - A nota de tema `temas/pregacao.md`
+
+Confira em cada um se a última seção está fechada.
 
 ## Não começados
 
-- Efésios: visão geral (`49-efesios`) e 6.10-13.
-- Atos.
-- Gálatas, Filipenses, Colossenses, Hebreus, Êxodo e Levítico.
-- Notas de tema: pregação, glória de Cristo e expiação.
-- Livros sem série própria, a partir das citações:
-  - Números a Ester.
-  - Isaías e Jeremias.
-  - Joel a Malaquias.
-  - Lucas e João.
-  - 1 Coríntios a Filemom.
-  - Tiago a Apocalipse.
-- Por último, as notas de tema que ligam os livros (`estudo/temas/`).
+- **Antigo Testamento:**
+  - Êxodo e Levítico
+  - 1 Samuel a Ester
+  - Malaquias
+- **Novo Testamento:**
+  - João
+  - Atos: visão geral e 1-12
+  - 1 Coríntios
+  - Gálatas, Filipenses e Colossenses
+  - Hebreus
+  - Apocalipse
+- **Notas de tema:**
+  - Glória de Cristo e expiação
+  - As notas que ligam os livros
 
 ## Como retomar
 
-Para cada parte, use um agente com o brief de `MODELO-COMENTARIO.md`. A parte que já estiver escrita no arquivo é lida e completada, sem ser refeita. Durante a transcrição, que faz commit com autostash, os agentes não podem editar arquivos dentro do repositório: devem escrever no scratchpad e copiar para cá no fim.
+Use o brief de retomada:
+
+- Os agentes escrevem no scratchpad, em `saida/`, e nunca dentro do repositório enquanto a transcrição roda.
+- Cada arquivo parcial é lido e completado, sem ser refeito.
+- O texto pronto é copiado para cá quando não houver nenhum git rodando.
