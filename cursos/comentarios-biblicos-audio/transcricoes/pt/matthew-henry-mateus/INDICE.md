@@ -76,7 +76,7 @@ atualizado: 2026-11-11
 | 65 | [Jesus Caminha até os Seus Discípulos sobre o Mar (Mt 14.22-33) - Matthew Henry (1662 - 1714)](065-jesus-caminha-ate-os-seus-discipulos-sobre-o-mar-mt-14-22-33-matthew-h.md) | 38:35 | 5.101 | Whisper local (large-v3-turbo) |
 | 66 | [O Povo de Genezaré Aflui a Cristo (Mt 14.34-36) - Matthew Henry (1662 -  1714)](066-o-povo-de-genezare-aflui-a-cristo-mt-14-34-36-matthew-henry-1662-1714.md) | 11:33 | 1.438 | Whisper local (large-v3-turbo) |
 | 67 | [Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714)](067-jesus-repreende-os-escribas-e-os-fariseus-mt-15-1-9-matthew-henry-1662.md) | 25:30 | 3.343 | Whisper local (large-v3-turbo) |
-| 68 | O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714) | 33:34 | na fila | |
+| 68 | [O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)](068-o-que-contamina-o-homem-mt-15-10-20-matthew-henry-1662-1714.md) | 33:34 | 4.347 | Whisper local (large-v3-turbo) |
 | 69 | A Cura da Filha da Mulher Cananéia (Mt 15.21-28) - Matthew Henry (1662 - 1714) | 38:39 | na fila | |
 | 70 | Quatro Mil Homens São Alimentados (Mt 15.29-39) - Matthew Henry (1662 -  1714) | 24:38 | na fila | |
 | 71 | O Sinal do Profeta Jonas (Mt 16.1-4) - Matthew Henry (1662 - 1714) | 12:43 | na fila | |

@@ -1558,7 +1558,8 @@
   "VYgr3ApBih4",
   "e3F_k2-0R8U",
   "N4bDrh4DD2k",
-  "QrGTE5i5B1s"
+  "QrGTE5i5B1s",
+  "GPp9du-Gp8Q"
  ],
  "historico": [
   {
@@ -18675,11 +18676,21 @@
    "palavras": 3343,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/067-jesus-repreende-os-escribas-e-os-fariseus-mt-15-1-9-matthew-henry-1662.md",
+   "commit": "8677226d"
+  },
+  {
+   "id": "GPp9du-Gp8Q",
+   "tag": "#MHMT068",
+   "titulo": "O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)",
+   "fim": "2026-11-11 23:27:54",
+   "segundos": 621.2,
+   "palavras": 4347,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/068-o-que-contamina-o-homem-mt-15-10-20-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "GPp9du-Gp8Q": true,
   "eunyQCXH_cs": true,
   "vuYQgbMYDu4": true,
   "sdeUEIb1zmk": true,
@@ -18904,13 +18915,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "QrGTE5i5B1s",
-  "tag": "#MHMT067",
-  "titulo": "Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714)",
+  "msg_id": "GPp9du-Gp8Q",
+  "tag": "#MHMT068",
+  "titulo": "O Que Contamina o Homem (Mt 15.10-20) - Matthew Henry (1662 -1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 46.7,
-  "inicio": "2026-11-11 23:09:45",
+  "size_mb": 61.5,
+  "inicio": "2026-11-11 23:17:33",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18918,6 +18929,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 119871,
- "whisper_proc_s": 31169
+ "whisper_audio_s": 121885,
+ "whisper_proc_s": 31779
 }
