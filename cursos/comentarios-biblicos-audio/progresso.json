@@ -1563,7 +1563,8 @@
   "eunyQCXH_cs",
   "vuYQgbMYDu4",
   "sdeUEIb1zmk",
-  "eDmVYbK76tM"
+  "eDmVYbK76tM",
+  "c8LduEn3bZE"
  ],
  "historico": [
   {
@@ -18735,11 +18736,21 @@
    "palavras": 1661,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/072-sobre-o-fermento-dos-fariseus-mt-16-5-12-matthew-henry-1662-1714.md",
+   "commit": "8558dd37"
+  },
+  {
+   "id": "c8LduEn3bZE",
+   "tag": "#MHMT073",
+   "titulo": "O Discurso de Cristo aos seus Discípulos (Mt 16.13-20) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 23:57:41",
+   "segundos": 615.6,
+   "palavras": 6591,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/073-o-discurso-de-cristo-aos-seus-discipulos-mt-16-13-20-matthew-henry-166.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "c8LduEn3bZE": true,
   "UmKeesHCZTI": true,
   "Hm7TqeAWo9c": true,
   "7jK5lMQL2iY": true,
@@ -18959,13 +18970,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "eDmVYbK76tM",
-  "tag": "#MHMT072",
-  "titulo": "Sobre o Fermento dos Fariseus (Mt 16.5-12) - Matthew Henry (1662 - 1714)",
+  "msg_id": "c8LduEn3bZE",
+  "tag": "#MHMT073",
+  "titulo": "O Discurso de Cristo aos seus Discípulos (Mt 16.13-20) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 25.0,
-  "inicio": "2026-11-11 23:44:35",
+  "size_mb": 91.9,
+  "inicio": "2026-11-11 23:47:25",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18973,6 +18984,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 127265,
- "whisper_proc_s": 32848
+ "whisper_audio_s": 130277,
+ "whisper_proc_s": 33444
 }
