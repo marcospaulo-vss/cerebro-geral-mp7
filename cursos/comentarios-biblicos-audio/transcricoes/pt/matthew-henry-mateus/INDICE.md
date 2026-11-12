@@ -72,7 +72,7 @@ atualizado: 2026-11-11
 | 61 | [Várias Parábolas (Mt 13.44-52) - Matthew Henry (1662 - 1714)](061-varias-parabolas-mt-13-44-52-matthew-henry-1662-1714.md) | 20:06 | 2.588 | Whisper local (large-v3-turbo) |
 | 62 | [Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714)](062-cristo-e-desprezado-pelos-seus-compatriotas-mt-13-53-58-matthew-henry-.md) | 10:06 | 1.230 | Whisper local (large-v3-turbo) |
 | 63 | [A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714)](063-a-morte-de-joao-batista-mt-14-1-12-matthew-henry-1662-1714.md) | 37:37 | 5.083 | Whisper local (large-v3-turbo) |
-| 64 | Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714) | 22:08 | na fila | |
+| 64 | [Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714)](064-cinco-mil-sao-alimentados-mt-14-13-21-matthew-henry-1662-1714.md) | 22:08 | 2.832 | Whisper local (large-v3-turbo) |
 | 65 | Jesus Caminha até os Seus Discípulos sobre o Mar (Mt 14.22-33) - Matthew Henry (1662 - 1714) | 38:35 | na fila | |
 | 66 | O Povo de Genezaré Aflui a Cristo (Mt 14.34-36) - Matthew Henry (1662 -  1714) | 11:33 | na fila | |
 | 67 | Jesus Repreende os Escribas e os Fariseus Mt 15.1- 9) - Matthew Henry (1662 - 1714) | 25:30 | na fila | |

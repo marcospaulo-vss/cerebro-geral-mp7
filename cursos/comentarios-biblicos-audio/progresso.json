@@ -1554,7 +1554,8 @@
   "OzLrHAFDuZQ",
   "c74fYhOmIzU",
   "8Nf-3sLb55g",
-  "olc0v9LFsAY"
+  "olc0v9LFsAY",
+  "VYgr3ApBih4"
  ],
  "historico": [
   {
@@ -18627,11 +18628,21 @@
    "palavras": 5083,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/063-a-morte-de-joao-batista-mt-14-1-12-matthew-henry-1662-1714.md",
+   "commit": "d0afb89f"
+  },
+  {
+   "id": "VYgr3ApBih4",
+   "tag": "#MHMT064",
+   "titulo": "Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 22:57:12",
+   "segundos": 416.0,
+   "palavras": 2832,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/064-cinco-mil-sao-alimentados-mt-14-13-21-matthew-henry-1662-1714.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "VYgr3ApBih4": true,
   "e3F_k2-0R8U": true,
   "N4bDrh4DD2k": true,
   "QrGTE5i5B1s": true,
@@ -18860,13 +18871,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "olc0v9LFsAY",
-  "tag": "#MHMT063",
-  "titulo": "A Morte de João Batista (Mt 14.1-12) - Matthew Henry (1662 - 1714)",
+  "msg_id": "VYgr3ApBih4",
+  "tag": "#MHMT064",
+  "titulo": "Cinco Mil São Alimentados (Mt 14.13-21) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 68.9,
-  "inicio": "2026-11-11 22:41:00",
+  "size_mb": 40.5,
+  "inicio": "2026-11-11 22:50:16",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18874,6 +18885,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 114005,
- "whisper_proc_s": 29610
+ "whisper_audio_s": 115333,
+ "whisper_proc_s": 30019
 }
