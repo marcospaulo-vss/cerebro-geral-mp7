@@ -13,6 +13,7 @@ Advogado, tema: planejamento patrimonial, holding familiar, sucessão e reforma 
 
 | Pasta | O que guarda |
 |---|---|
+| `persona.md` | **Ler primeiro.** Quem ele é, voz, bordões, oferta, funil, público, números e frases para copy ([[projetos/grupo-participa/diamante/alessandro-lima-pires/persona]]) |
 | `lives/` | Transcrições das lives do YouTube ([[projetos/grupo-participa/diamante/alessandro-lima-pires/lives/README]]) |
 | `notas.md` | Bloco de notas do cliente: o que foi feito e o que falta |
 
