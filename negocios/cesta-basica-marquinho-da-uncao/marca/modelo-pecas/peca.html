@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800;900&display=block" rel="stylesheet">
+<style>
+:root{--am:#FECE04;--am2:#FFE45A;--ouro:#F5A400;--vm:#E8360F;--vm2:#C42A08;--br:#fff;--tinta:#3A1606;--zap:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--am)}
+body{font-family:Poppins,sans-serif;color:var(--tinta);-webkit-font-smoothing:antialiased}
+.cv{position:relative;overflow:hidden;width:1080px;background:
+  radial-gradient(ellipse 70% 45% at 50% 36%,#FFF2A8 0%,rgba(255,242,168,0) 70%),
+  radial-gradient(circle at 50% 40%,var(--am2) 0%,var(--am) 55%,#F7BF00 100%)}
+.story{height:1920px}.feed{height:1350px}
+/* textura sutil de pontos */
+.cv:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.35) 1.6px,transparent 1.8px);background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 35%,transparent 70%,#000 100%);opacity:.55}
+.cv>*{position:relative}
+.logo{display:block;background:var(--am);border:7px solid #fff;border-radius:34px;box-shadow:0 14px 30px rgba(120,60,0,.22);overflow:hidden}
+.logo img{display:block;width:100%}
+.chip{display:inline-flex;align-items:center;gap:10px;background:var(--vm);color:#fff;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px}
+.tit{font-family:Anton,sans-serif;text-transform:uppercase;line-height:.92;color:var(--tinta);letter-spacing:.005em}
+.tit em{font-style:normal;color:var(--vm)}
+.sub{font-weight:600;color:rgba(58,22,6,.82)}
+.hero{display:flex;align-items:center;justify-content:center}
+.hero img{filter:drop-shadow(0 26px 30px rgba(110,50,0,.32)) drop-shadow(0 4px 6px rgba(110,50,0,.18))}
+.card{background:#fff;border-radius:34px;box-shadow:0 18px 40px rgba(120,60,0,.18)}
+.card h3{font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--vm);display:flex;align-items:center;gap:12px}
+.card h3:after{content:"";flex:1;height:3px;background:linear-gradient(90deg,var(--am),rgba(254,206,4,0))}
+.card h3 b{font-weight:800;color:var(--tinta);opacity:.55;letter-spacing:.02em;text-transform:none}
+.lst{list-style:none;display:grid}
+.lst li{display:flex;align-items:center;font-weight:500;line-height:1.15}
+.q{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--vm);color:#fff;font-weight:800}
+.ck{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--am)}
+.ck svg{display:block}
+.preco{display:inline-flex;align-items:stretch;border-radius:30px;overflow:hidden;box-shadow:0 16px 34px rgba(150,30,0,.28)}
+.pv{background:linear-gradient(160deg,var(--vm) 0%,var(--vm2) 100%);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.pv small{font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.95}
+.pv .v{font-family:Anton,sans-serif;line-height:.9;display:flex;align-items:flex-start}
+.pv .v i{font-style:normal;font-family:Poppins;font-weight:800}
+.pp{background:#fff;display:flex;flex-direction:column;justify-content:center}
+.pp .l1{font-weight:600;color:rgba(58,22,6,.7)}
+.pp .l2{font-family:Anton,sans-serif;color:var(--tinta);line-height:1}
+.pp .l3{font-weight:600;color:var(--vm)}
+.rod{background:var(--tinta);color:#fff;display:flex;align-items:center}
+.zap{display:inline-flex;align-items:center;background:var(--zap);color:#fff;border-radius:999px;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.zap .n{letter-spacing:.01em;white-space:nowrap}.pp,.pv{white-space:nowrap}
+.zap small{display:block;font-weight:600;opacity:.95;text-transform:uppercase;letter-spacing:.08em}
+.pg{display:flex;flex-wrap:wrap;align-items:center}
+.pg span{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.pg svg{flex:none}
+.ent{display:inline-flex;align-items:center;gap:10px;color:var(--am);font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.tags{display:flex;flex-wrap:wrap}
+.tags span{background:var(--am);color:var(--tinta);font-weight:700;border-radius:999px}
+.selo{position:absolute;display:grid;place-items:center;text-align:center;border-radius:50%;background:#fff;color:var(--vm);font-weight:900;text-transform:uppercase;box-shadow:0 10px 24px rgba(120,60,0,.25);transform:rotate(-10deg);line-height:1}
+.selo b{font-family:Anton;font-weight:400;display:block;color:var(--tinta)}
+</style></head><body>
+<div id="app"></div>
+<script>
+const ZAP='{{WHATSAPP}}';
+const IC={
+ zap:'<svg viewBox="0 0 32 32" width="W" height="W"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.2-.6-6-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.6 10.6 0 0 1-1.7-5.7C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6.4-.6c.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>',
+ din:'<svg viewBox="0 0 24 24" width="W" height="W" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>',
+ pix:'<svg viewBox="0 0 24 24" width="W" height="W" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z"/><path d="M7.5 9.5 12 14l4.5-4.5"/></svg>',
+ car:'<svg viewBox="0 0 24 24" width="W" height="W" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>',
+ cam:'<svg viewBox="0 0 24 24" width="W" height="W" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h13v10H1zM14 9h4l3 3v4h-7z"/><circle cx="5.5" cy="17.5" r="2" fill="#3A1606"/><circle cx="17.5" cy="17.5" r="2" fill="#3A1606"/></svg>',
+ ok:'<svg viewBox="0 0 24 24" width="W" height="W" fill="none" stroke="#E8360F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17 19 7.5"/></svg>'
+};
+const ic=(k,w)=>IC[k].replace(/W/g,w);
+const P={
+ cesta:{chip:'⭐ A mais pedida',t:'Cesta <em>Básica</em>',s:'+ Kit Limpeza completo',img:'img/cesta.png',av:'331',pz:'380',selo:['30','itens'],
+  grupos:[['Alimentos','20 itens',[
+   '10 kg de açúcar refinado','15 kg de arroz branco ou parboilizado','1 kg de feijão carioquinha','4 kg de feijão preto','4 óleos de soja 900 ml','1 kg de sal refinado','1 kg de farinha de trigo ou fubá','1 kg de farinha de mesa','1 kg de macarrão espaguete','500 g de macarrão parafuso','1 carne seca P ou linguiça P','500 g de café em pó','2 miojos ou sucos','1 tempero alho e sal','1 molho de tomate','1 biscoito cream cracker','1 goiabada','2 maioneses','1 Nescau 400 g','1 leite em pó']],
+  ['Kit limpeza','10 itens',[
+   '2 papel higiênico (4 un.)','1 sabão em pó','1 detergente 500 ml','3 sabonetes 90 g','1 lã de aço','1 creme dental','1 sabão pastoso','2 amaciantes','2 desinfetantes','1 vinagre']]]},
+ churrasco:{chip:'🔥 Fim de semana',t:'Kit <em>Churrasco</em>',s:'Com picanha · 12 itens',img:'img/churrasco.png',av:'252',pz:'290',selo:['12','itens'],
+  grupos:[['O que vem','',[[1,'Peça de picanha'],[2,'Coxinhas da asa'],[2,'Linguiças toscanas'],[1,'Coração de frango'],[1,'Queijo coalho'],[1,'Pão de alho'],[1,'Salsichão'],[1,'Carne suína'],[1,'Sal grosso'],[1,'Carvão']]]]},
+ carne:{chip:'🥩 Tamanho GG',t:'Kit <em>Carne</em> GG',s:'Carne e frango para o mês · 17 itens',img:'img/carne.png',av:'226',pz:'260',selo:['17','itens'],
+  grupos:[['O que vem','',[[1,'Alcatra 800 g'],[2,'Batatas 400 g'],[2,'Bandejas de coxa'],[1,'Bandeja de peito'],[1,'Frango a passarinho'],[1,'Frangão grande'],[1,'Hambúrguer'],[1,'Carne suína'],[1,'Mista fina'],[2,'Salsichas'],[1,'Mortadela'],[1,'Margarina 500 g'],[1,'Tekitos'],[1,'Linguiça toscana']]]]},
+ combo:{chip:'💰 Combo completo',t:'Cesta <em>+ Carne</em>',s:'Cesta + Limpeza + Kit Carne GG',img:'img/cesta.png',img2:'img/carne.png',av:'557',pz:'640',selo:['47','itens'],
+  grupos:[['O que vem','',[[20,'Itens de alimentos da Cesta Básica'],[10,'Itens do Kit Limpeza'],[17,'Itens do Kit Carne GG']]]],
+  tags:['Arroz 15 kg','Feijão 5 kg','4 óleos','Café','Alcatra','Frango','Linguiça','Limpeza']},
+ biscoito:{chip:'🍪 Lanche da criançada',t:'Kit <em>Biscoito</em>',s:'13 unidades sortidas',img:'img/biscoito.png',av:'52',pz:'60',selo:['13','un.'],
+  grupos:[['O que vem','',[[13,'Biscoitos e lanches sortidos']]]],tags:['Recheados','Wafer','Cream cracker','Rosquinhas','Achocolatado']},
+ danone:{chip:'🍓 Geladinho',t:'Kit <em>Danone</em>',s:'30 unidades sortidas',img:'img/danone.png',av:'52',pz:'60',selo:['30','un.'],
+  grupos:[['O que vem','',[[30,'Iogurtes e sobremesas sortidos']]]],tags:['Iogurte','Petit suisse','Bebida láctea','Sobremesa']}
+};
+const q=new URLSearchParams(location.search),k=q.get('p'),f=q.get('f'),d=P[k];
+const nItens=d.grupos.reduce((a,g)=>a+g[2].length,0), longo=nItens>16;
+function lista(fs,gap,cols,bul){return d.grupos.map(g=>`<h3 style="font-size:${fs*.92}px;margin:${gap*.6}px 0 ${gap*.7}px">${g[0]}${g[1]?` <b>· ${g[1]}</b>`:''}</h3>
+ <ul class="lst" style="grid-template-columns:repeat(${cols},1fr);gap:${gap*.55}px ${gap*1.2}px;font-size:${fs}px">${g[2].map(it=>Array.isArray(it)
+ ?`<li style="gap:${fs*.5}px"><span class="q" style="width:${bul}px;height:${bul}px;font-size:${bul*.5}px">${it[0]}</span>${it[1]}</li>`
+ :`<li style="gap:${fs*.45}px"><span class="ck" style="width:${bul}px;height:${bul}px">${ic('ok',bul*.62)}</span>${it}</li>`).join('')}</ul>`).join('')}
+function tags(fs){return d.tags?`<div class="tags" style="gap:${fs*.5}px;margin-top:${fs*.9}px">${d.tags.map(t=>`<span style="font-size:${fs}px;padding:${fs*.35}px ${fs*.8}px">${t}</span>`).join('')}</div>`:''}
+function combo(H){return `<div class="hero" style="height:${H};position:relative;width:100%"><img src="${d.img2}" style="width:64%;max-height:70%;object-fit:contain;position:absolute;right:0;top:4%"><img src="${d.img}" style="width:66%;max-height:80%;object-fit:contain;object-position:left bottom;position:absolute;left:0;bottom:0"></div>`}
+function heroFill(){return d.img2?`<div style="position:absolute;inset:0">${hero(0,1)}</div>`:`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><img src="${d.img}" style="max-height:100%;max-width:100%;filter:drop-shadow(0 26px 30px rgba(110,50,0,.32)) drop-shadow(0 4px 6px rgba(110,50,0,.18))"></div>`}
+function hero(h,fill){if(fill){return combo('100%')}return d.img2?combo(h+'px')
+ :`<div class="hero" style="height:${h}px"><img src="${d.img}" style="max-height:${h}px;max-width:100%"></div>`}
+function preco(s,col){return `<div class="preco" style="${col?'flex-direction:column':''}">
+ <div class="pv" style="padding:${s*.16}px ${s*.32}px ${s*.14}px"><small style="font-size:${s*.15}px">À vista</small>
+  <div class="v" style="font-size:${s}px"><i style="font-size:${s*.3}px;margin:${s*.1}px ${s*.05}px 0 0">R$</i>${d.av}</div></div>
+ <div class="pp" style="padding:${s*.14}px ${s*.3}px;gap:${s*.04}px"><div class="l1" style="font-size:${s*.17}px">ou a prazo</div>
+  <div class="l2" style="font-size:${s*.42}px">R$ ${d.pz}</div><div class="l3" style="font-size:${s*.15}px">pague em 30 dias*</div></div></div>`}
+function rodape(z,fs,pad,bot,nt){return `<div class="rod" style="flex-direction:column;align-items:stretch;padding:${pad}px 56px ${bot||pad}px;gap:${fs*.9}px"><div style="display:flex;align-items:center;gap:${fs*1.4}px;justify-content:space-between">
+ <div class="zap" style="padding:${z*.22}px ${z*.55}px ${z*.22}px ${z*.28}px;gap:${z*.26}px">${ic('zap',z*.95)}<div><small style="font-size:${z*.27}px">Peça pelo WhatsApp</small><div class="n" style="font-size:${z*.58}px">${ZAP}</div></div></div>
+ <div style="display:flex;flex-direction:column;gap:${fs*.55}px;align-items:flex-end">
+  <div class="ent" style="font-size:${fs*1.02}px">${ic('cam',fs*1.5)} Entrega grátis</div>
+  <div class="pg" style="gap:${fs*.4}px ${fs*.9}px;font-size:${fs}px;justify-content:flex-end"><span>${ic('din',fs*1.2)}Dinheiro</span><span>${ic('pix',fs*1.2)}Pix</span><span>${ic('car',fs*1.2)}Débito e crédito</span></div>
+ </div></div>${nt?`<div style="text-align:center;font-size:${fs*.85}px;opacity:.75;font-weight:500">*A prazo para clientes indicados · Nilópolis e região</div>`:''}</div>`}
+const nota=(fs,c)=>`<div style="font-size:${fs}px;font-weight:500;color:${c||'rgba(58,22,6,.7)'}">*A prazo para clientes indicados. Nilópolis e região.</div>`;
+let h='';
+if(f==='story'){
+ const fs=longo?23:31;
+ const topo=`<div style="display:flex;justify-content:center"><div class="logo" style="width:${longo?340:360}px"><img src="img/logo.png"></div></div>
+ <div style="text-align:center;margin-top:${longo?22:30}px"><span class="chip" style="font-size:${longo?22:25}px;padding:9px 24px">${d.chip}</span>
+  <div class="tit" style="font-size:${longo?104:126}px;margin-top:14px">${d.t}</div>
+  <div class="sub" style="font-size:${longo?30:36}px;margin-top:10px">${d.s}</div></div>`;
+ const selo=(s,t)=>`<div class="selo" style="width:${s}px;height:${s}px;font-size:${s*.15}px;left:0;top:${t}px"><div><b style="font-size:${s*.44}px">${d.selo[0]}</b>${d.selo[1]}</div></div>`;
+ const card=`<div class="card" style="padding:${longo?'12px 32px 22px':'22px 40px 32px'}">${lista(fs,longo?14:22,d.grupos[0][2].length>3?2:1,longo?32:46)}${tags(30)}</div>`;
+ h=`<div class="cv story" style="padding:${longo?110:120}px 50px 0;display:flex;flex-direction:column">${topo}
+ <div style="flex:1;min-height:0;display:flex;align-items:center;gap:20px;margin:${longo?14:22}px 0 ${longo?18:26}px">
+  <div style="flex:1;align-self:stretch;position:relative">${heroFill()}${selo(longo?124:140,0)}</div><div>${preco(longo?128:142,1)}</div></div>
+ ${card}<div style="height:${longo?24:34}px"></div>
+ <div style="margin:0 -50px">${rodape(80,22,28,80,1)}</div></div>`;
+}else{
+ const fs=longo?19.5:30;
+ h=`<div class="cv feed" style="display:flex;flex-direction:column">
+ <div style="flex:1;display:grid;grid-template-columns:${longo?'470px 1fr':'500px 1fr'};gap:34px;padding:44px 50px 30px;min-height:0">
+  <div style="display:flex;flex-direction:column;min-height:0">
+   <div class="logo" style="width:300px;border-width:6px;border-radius:26px"><img src="img/logo.png"></div>
+   <div style="margin-top:28px"><span class="chip" style="font-size:20px;padding:8px 20px">${d.chip}</span>
+    <div class="tit" style="font-size:${longo?94:104}px;margin-top:14px">${d.t}</div>
+    <div class="sub" style="font-size:25px;margin-top:10px">${d.s}</div></div>
+   <div style="flex:1;min-height:0;position:relative;display:flex;align-items:center">${hero(longo?360:380)}
+    <div class="selo" style="width:118px;height:118px;font-size:17px;right:-6px;top:0"><div><b style="font-size:52px">${d.selo[0]}</b>${d.selo[1]}</div></div></div>
+   <div>${preco(104)}</div>
+  </div>
+  <div style="display:flex;flex-direction:column;justify-content:center;min-height:0">
+   <div class="card" style="padding:${longo?'14px 30px 22px':'26px 36px 34px'}">${lista(fs,longo?11:22,1,longo?27:44)}${tags(24)}</div>
+   
+  </div></div>
+ ${rodape(72,19,20,18,1)}</div>`;
+}
+document.getElementById('app').innerHTML=h;
+</script></body></html>

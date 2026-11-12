@@ -34,3 +34,10 @@ atualizado: 2026-11-11
 - Ele mandou o modelo de status que já usa (8 peças em `referencias/modelo-status-atual/`): card laranja, produto recortado, preço grande, logo no círculo amarelo, WhatsApp embaixo.
 - v2 publicada no mesmo link: logo original sem mudança, amarelo da logo (#FECE04) + branco + vermelho da logo (#E8360F), etiquetas vermelhas no lugar das azuis, Poppins nos títulos e Anton no preço.
 - Achado: os preços não batem entre planilha, status e outras artes (tabela no manual). Falta definir a tabela oficial.
+
+## 12/11/2026 — peças de produto
+- 12 peças prontas (6 produtos × status e feed) em `marca/pecas-produtos/`, modelo em `marca/modelo-pecas/`. Galeria: https://claude.ai/artifact/XTgxyFN527cgVyLvEhJLGQ
+- Produtos e preços da DADOS_PRODUTOS (à vista / a prazo): Cesta+Limpeza 331/380, Churrasco 252/290, Carne GG 226/260, Cesta+Carne 557/640, Biscoito 52/60, Danone 52/60.
+- Itens: cesta e Kit Carne GG das artes dele; Kit Churrasco da arte do Dia dos Pais (que tinha o número da Colina); Biscoito e Danone só "13 / 30 unidades sortidas".
+- Fotos novas geradas por IA (sem marca), porque os recortes antigos tinham ~300 px.
+- Conferir: açúcar 10 kg e arroz 15 kg na cesta; Biscoito/Danone a 52 (status antigo dizia 45); Pix e cartão em até 6x entraram porque aparecem na planilha.
