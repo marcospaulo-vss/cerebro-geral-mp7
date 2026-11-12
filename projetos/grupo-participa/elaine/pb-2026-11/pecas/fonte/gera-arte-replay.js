@@ -11,16 +11,18 @@ const GENTE = { bernadete: { f: 'bernadete_cardoso.png', W: 1080, H: 1080, fx: 5
   anthony: { f: 'anthony_sodre.png', W: 906, H: 779, fx: 408, ft: 127, fh: 283 },
   bruno: { f: 'bruno_couto.png', W: 1080, H: 1080, fx: 538, ft: 423, fh: 302 } };
 // id, fundo, ordem das pessoas, pílula, título, linha, ação no chat (ou ''), botão
+// 12/11 10h40 (Marcos Paulo): as artes contam a história da família de ontem (régua da oferta, mesmas cenas do Artlist), a partir do que é falado hoje.
+// Só a família da régua (a cena da sala com avós era outra família e saiu). Especialistas só nas peças estratégicas (17h perguntas, falta 1 hora, ao vivo); nas outras, só a família.
 const A = [
-  ['hoje', 'familia', ['anthony', 'bernadete', 'bruno'], '', 'O ENCONTRO DE ONTEM, <span class="o">DE NOVO</span>', 'Hoje, às 19h30. Para quem não conseguiu assistir, quer ver com a família ou ficou com dúvida.', 'No chat, comente <b>EU VOU</b>', 'ATIVE O LEMBRETE'],
-  ['enquete', 'familia_dia', ['bruno', 'anthony', 'bernadete'], '', 'QUAL É A SUA <span class="o">DÚVIDA?</span>', 'Hoje, às 19h30, os especialistas respondem ao vivo.', '', 'RESPONDA A ENQUETE'],
-  ['familia', 'familia', ['bernadete', 'bruno', 'anthony'], '', 'HOJE É PARA ASSISTIR <span class="o">JUNTO</span>', 'Chame quem decide com você, coloque na TV e assistam do começo. 19h30.', 'Reaja com <b>❤️</b> e mande para a família', 'CHAME A SUA FAMÍLIA'],
+  ['hoje', 'cap3', [], '', 'ONTEM, ELE FICOU <span class="o">DE FORA</span>', 'Os papéis na mesa e a dúvida na cabeça. Hoje, às 19h30, o encontro de ontem de novo.', 'No chat, comente <b>EU VOU</b>', 'ATIVE O LEMBRETE'],
+  ['enquete', 'familia_dia', [], '', 'QUAL É A <span class="o">SUA DÚVIDA?</span>', 'Eles ficaram com uma: e a casa, se a gente não estiver aqui? Hoje, às 19h30, os especialistas respondem ao vivo.', '', 'RESPONDA A ENQUETE'],
+  ['familia', 'cap5', [], '', 'HOJE É PARA ASSISTIR <span class="o">JUNTO</span>', 'Ela mostrou para ele. Hoje, às 19h30, a família inteira vê junto, na TV.', 'Reaja com <b>❤️</b> e mande para a família', 'CHAME A SUA FAMÍLIA'],
   ['duvidas', 'familia_dia', ['anthony', 'bruno', 'bernadete'], '', 'A SUA PERGUNTA, <span class="o">AO VIVO</span>', 'Ontem foram centenas de perguntas no chat. Hoje, às 19h30, tem resposta.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ATIVE O LEMBRETE'],
-  ['1hora', 'familia', ['bruno', 'bernadete', 'anthony'], '', 'FALTA <span class="o">1 HORA</span>', 'O encontro de ontem de novo, com as dúvidas respondidas ao vivo.', 'No chat, comente <b>AGUARDANDO</b>', 'ATIVE O LEMBRETE'],
-  ['sala', 'familia_dia', ['bernadete', 'anthony', 'bruno'], '', 'A SALA ESTÁ <span class="o">ABERTA</span>', 'Chame quem decide com você e entre para pegar do começo.', 'No chat, escreva <b>CHEGUEI</b>', 'ENTRE AGORA'],
-  ['aovivo', 'familia', ['anthony', 'bernadete', 'bruno'], '', 'ESTAMOS <span class="o">AO VIVO</span>', 'A estrutura que protege o patrimônio da família, peça por peça.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ENTRE AGORA AO VIVO'],
-  ['tempo', 'familia_dia', ['bruno', 'anthony', 'bernadete'], '', 'AINDA DÁ <span class="o">TEMPO</span>', 'As respostas para as suas dúvidas ainda estão no ar.', '', 'ENTRE AGORA AO VIVO'],
-  ['sessao', 'familia_dia', ['anthony', 'bruno', 'bernadete'], '', 'O PRÓXIMO PASSO É <span class="o">SER OUVIDO</span>', 'Sessão de Viabilidade: um especialista olha o patrimônio da sua família. Condição de hoje até 23h59.', '', 'GARANTA A SUA SESSÃO'],
+  ['1hora', 'familia_dia', ['bruno', 'bernadete', 'anthony'], '', 'FALTA <span class="o">1 HORA</span>', 'O encontro de ontem de novo, com as dúvidas respondidas ao vivo.', 'No chat, comente <b>AGUARDANDO</b>', 'ATIVE O LEMBRETE'],
+  ['sala', 'cap6', [], '', 'A SALA ESTÁ <span class="o">ABERTA</span>', 'Os dois no sofá, quase 19h30. Entre para pegar do começo.', 'No chat, escreva <b>CHEGUEI</b>', 'ENTRE AGORA'],
+  ['aovivo', 'familia_dia', ['anthony', 'bernadete', 'bruno'], '', 'ESTAMOS <span class="o">AO VIVO</span>', 'A estrutura que protege o patrimônio da família, peça por peça.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ENTRE AGORA AO VIVO'],
+  ['tempo', 'cap7', [], '', 'AINDA DÁ <span class="o">TEMPO</span>', 'É por eles que essa conversa não pode ficar para depois.', '', 'ENTRE AGORA AO VIVO'],
+  ['sessao', 'cap4', [], '', 'O PRÓXIMO PASSO É <span class="o">SER OUVIDO</span>', 'Eles decidiram: uma conversa com um especialista sobre o patrimônio da família. Condição de hoje até 23h59.', '', 'GARANTA A SUA SESSÃO'],
 ];
 const css = `*{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden;font-family:Archivo,sans-serif;position:relative;color:#fff;background:#141414}
@@ -50,7 +52,7 @@ A.forEach(([id, fundo, ordem, pill, tit, lin, acao, btn]) => {
   const cta = acao ? acao.toUpperCase().replace(/<B>/g, '<b style="color:#fff">').replace(/<\/B>/g, '</b>') : btn;
   const corPill = pill.startsWith('●') ? '#DE4438' : 'rgba(239,125,0,.95)';
   const html = `${head}<img class="abs" src="fundo_${fundo}.png" style="left:0;top:0;width:1080px;height:1350px;object-fit:cover">
-<div class="abs" style="left:0;top:0;width:1080px;height:1350px;background:${G ? 'linear-gradient(to bottom,rgba(14,14,14,.92) 0%,rgba(14,14,14,.7) 32%,rgba(14,14,14,.1) 50%,rgba(14,14,14,.1) 85%,rgba(14,14,14,.6) 100%)' : 'linear-gradient(to bottom,rgba(14,14,14,.92) 0%,rgba(14,14,14,.75) 30%,rgba(14,14,14,.15) 48%,rgba(14,14,14,.2) 58%,rgba(14,14,14,.85) 70%,#121212 82%)'}"></div>
+<div class="abs" style="left:0;top:0;width:1080px;height:1350px;background:${!ordem.length ? 'linear-gradient(to bottom,rgba(14,14,14,.95) 0%,rgba(14,14,14,.8) 24%,rgba(14,14,14,0) 42%,rgba(14,14,14,0) 78%,rgba(14,14,14,.92) 92%,#121212 100%)' : G ? 'linear-gradient(to bottom,rgba(14,14,14,.92) 0%,rgba(14,14,14,.7) 32%,rgba(14,14,14,.1) 50%,rgba(14,14,14,.1) 85%,rgba(14,14,14,.6) 100%)' : 'linear-gradient(to bottom,rgba(14,14,14,.92) 0%,rgba(14,14,14,.75) 30%,rgba(14,14,14,.15) 48%,rgba(14,14,14,.2) 58%,rgba(14,14,14,.85) 70%,#121212 82%)'}"></div>
 <div class="abs topo" style="z-index:6${G ? ';top:60px;gap:20px' : ''}"><div class="w" style="font-size:${tam}px">${tit}</div><div class="linha">${lin}</div>${G ? `<span class="btn" style="margin-top:6px">${cta}</span>` : ''}</div>
 ${pessoas}
 ${G ? '' : `<div class="abs" style="left:0;width:1080px;top:1215px;text-align:center;z-index:5"><span class="btn">${cta}</span></div>`}</body></html>`;

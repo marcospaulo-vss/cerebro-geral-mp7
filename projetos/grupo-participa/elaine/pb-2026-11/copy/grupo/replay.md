@@ -13,7 +13,8 @@ Pedido do Marcos Paulo (12/11): hoje, no mesmo horário (19h30), o 3º encontro 
 Base: a transcrição do Encontro 3 (11/11). Usa o que a noite deixou de mais forte: a casa e a planta, o cofre com gatilho, o caso Rafael (R$ 662 mil no inventário × cerca de R$ 43 mil na estrutura), os três tipos de família (ignorantes, procrastinadores e **resolvedores**) e as dúvidas reais do chat.
 
 - Uma ação por peça (chat do vídeo, reação ou enquete), como no CPL 3.
-- Artes novas `pb_rep_*` com os fundos da família (Artlist, já pagos) e Bernadete Cardoso, Anthony Sodré e Bruno Couto [confirmar quem está hoje].
+- **Artes v2 (10h40, Marcos Paulo): as imagens contam a história da família de ontem** (mesmas cenas da régua da oferta, Artlist já pago), a partir do que é falado hoje. Especialistas (Bernadete, Anthony e Bruno) só nas peças estratégicas: 17h, 18h30 e 19h30.
+  1. 10h · ontem ele ficou de fora (papéis na mesa) · 2. 12h30 · a dúvida: e a casa, se a gente não estiver aqui? · 3. 15h · ela mostra para ele, a família no sofá · 4. 17h · a pergunta respondida ao vivo (especialistas) · 5. 18h30 · falta 1 hora (especialistas) · 6. 19h · os dois no sofá, quase 19h30 · 7. 19h30 · ao vivo (especialistas) · 8. 20h15 · o pai cobre os filhos: é por eles · 9. Sessão · a conversa com o especialista
 - Proibido: "aula", "transmissão", "blindagem", dizer que é a Dra. Elaine, "de R$ X por R$ Y".
 - Links camuflados `-g` (atuais) e `-ga` (antigos pela 9725) **a criar no Switchy** quando o link de hoje for confirmado.
 - Grupos antigos espelham os atuais (mesmo texto, link `-ga`, pela 9725).
@@ -30,6 +31,8 @@ Base: a transcrição do Encontro 3 (11/11). Usa o que a noite deixou de mais fo
 | 19h | A sala está aberta | escreva **CHEGUEI** | sala-hoje-g | pb_rep_sala |
 | 19h30 | Estamos ao vivo | escreva sua **pergunta** | ao-vivo-hoje-g | pb_rep_aovivo |
 | depois do convite | Sessão de Viabilidade (só com ordem) | garantir a sessão | sv-hoje-g | pb_rep_sessao |
+
+Nome dos grupos trocado às 10h24 para 👨‍👩‍👧 HOJE 19H30 · ASSISTA COM A FAMÍLIA | PATRIMÔNIO BRASIL (VIP com VIP).
 
 ## REP-GRUPO-00 · 09h · Nome dos grupos
 

@@ -75,3 +75,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 11/11 12h05: artes v2 de falta 1 hora, ao vivo e ainda dá tempo e 7 docs (grupo 04, 05, 05B; API 02 a 05) para APAGAR, substituídos pela v3.
 - 11/11 13h50: 3 docs antigos do app do CPL 3 (versão só texto de 10/11) para APAGAR, substituídos pelos com foto.
 - 11/11 14h12: fotos e docs v1 do app do CPL 3 para APAGAR, substituídos pela v2.
+- 12/11 10h50: 8 artes v1 do replay (pb_rep_hoje, enquete, familia, 1hora, sala, aovivo, tempo, sessao) e 13 docs v1 (REP-GRUPO-01 a 08, REP-API-01 a 03, REP-EMAIL-01 e 02) para APAGAR no Drive, substituídos pelos v2 (história da família).

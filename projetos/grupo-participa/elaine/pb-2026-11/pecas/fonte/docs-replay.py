@@ -5,9 +5,16 @@ import html, json, os, re, subprocess, sys
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.normpath(os.path.join(AQUI, '../..'))
 GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 GISTDIR = os.path.expanduser('~/Downloads/gist-pb')
-GRUPO_NOME = '🔁 HOJE 19H30 · DE NOVO - PATRIMÔNIO BRASIL VIP #12'
-DR = {'hoje': '1i6Kg2_TMLfJxnnrvvv98pziUKvcWMzUg', 'enquete': '1pgqlBGfe7sdIryYkdXUhFjxvwh8pJtpU', 'familia': '13CX9ri2JXi8C8ttFjsezumfM3F8zSuAO', 'duvidas': '1zm8blwo85VFAmvsWh9un5N5VYo1UKMAy',
-      '1hora': '1OFMaug7N7NHW-Hf7bV91VSBUzZGHNAwq', 'sala': '1nL66jk5s3qxWb0na5NBdTmldEPWs7e0C', 'aovivo': '1b97FIfpViVGJMXOkuNshdbnk89LK8Ek3', 'tempo': '1hCxCH3AK3oEFm4d5tw6snQTZLhspUlqY', 'sessao': '11L7CQkGmaFaODDn79C4OFPwOie6PfhKC'}
+GRUPO_NOME = '👨‍👩‍👧 HOJE 19H30 · ASSISTA COM A FAMÍLIA | PATRIMÔNIO BRASIL VIP #12'
+DR = {'hoje': '1uZQA9X2CmhZZ5to69fzvwU2yA4iTSzHa', 'enquete': '14qxabCLpePS0QY58P4EDD6Pa7x7rvSED', 'familia': '1yLVHvoszXfY_O08fbdpXQd3slWBQnMLI', 'duvidas': '1zm8blwo85VFAmvsWh9un5N5VYo1UKMAy',
+      '1hora': '1s0SqvUIGd1ZoyNo93lLATeYOrbT8rSLy', 'sala': '1oo7fypdM34zi5FOoH4hUrTLnPFluQN-U', 'aovivo': '1sq1LaDYx8eo36UTBokXgUcNegc5bk4Vg', 'tempo': '1h-VCiDAuPDrmL3BEkEkKFlU3aMkrUQ2E', 'sessao': '10reTR5a6GCVVgz5gg_MqqxiBuXxwqA4f'}
+V = '?v=3'  # v2 (história da família): evita o cache do gist
+# 12/11 10h40 (Marcos Paulo): as artes contam a história da família de ontem (mesmas cenas da régua da oferta); especialistas só nas estratégicas.
+CAP = {'hoje': 'cap. 1 · ontem ele ficou de fora (papéis na mesa), só a família', 'enquete': 'cap. 2 · a dúvida: e a casa, se a gente não estiver aqui?, só a família',
+       'familia': 'cap. 3 · ela mostra para ele, a família no sofá, só a família', 'duvidas': 'cap. 4 · a pergunta respondida ao vivo, com Bernadete, Anthony e Bruno',
+       '1hora': 'cap. 5 · falta 1 hora, com Bernadete, Anthony e Bruno', 'sala': 'cap. 6 · os dois no sofá, quase 19h30, só a família',
+       'aovivo': 'cap. 7 · ao vivo, com Bernadete, Anthony e Bruno', 'tempo': 'cap. 8 · o pai cobre os filhos: é por eles, só a família',
+       'sessao': 'cap. 9 · a conversa com o especialista, só a família'}
 ST = 'REVISÃO (nada enviado; link do encontro de hoje e links rastreados a confirmar)'
 P = {
  'REP-GRUPO-00': ('grupo', '09:00', None, 'REVISÃO (troca de nome só com ok)', '—'),
@@ -53,7 +60,7 @@ tmp = sys.argv[1]; os.makedirs(os.path.join(tmp, 'docs'), exist_ok=True)
 prev = []
 for cod, (canal, hora, arte, st, cta) in P.items():
     if not arte: continue
-    pid = 'previa_' + cod.lower(); img = GIST + f'pb_rep_{arte}.jpg'; h = hora if ':' in hora else '20:40'
+    pid = 'previa_' + cod.lower(); img = GIST + f'pb_rep_{arte}.jpg' + V; h = hora if ':' in hora else '20:40'
     if canal == 'grupo':
         t = texto_grupo(G[cod][1]); e = enquete(G[cod][1])
         if e: t += '\n\n📊 *Enquete:* ' + e[0] + '\n' + '\n'.join('○ ' + o for o in e[1])
@@ -93,13 +100,13 @@ for cod, (canal, hora, arte, st, cta) in P.items():
         ti = re.search(r'\*\*Título:\*\* (.+)', c).group(1); tx = re.search(r'\*\*Texto:\*\* (.+)', c).group(1); bo = re.search(r'\*\*Botão:\*\* (.+)', c).group(1)
         copy = f'**Título:** {ti}\n\n**Texto:** {tx}\n\n**Botão:** {bo}\n\n{len(tx)} caracteres (limite do app: 300). Sem foto.'
     ficha = [('Dia', 'quinta, 12/11 · REPLAY · o 3º encontro de novo, com as dúvidas ao vivo (19h30, a confirmar)'), ('Hora', hora), ('Canal', CANAL[canal]), ('Link rastreado', link + (' (a criar no Switchy)' if link != '—' else '')),
-             ('Arte', f'pb_rep_{arte}.jpg (fundo da família, Artlist já pago, + Bernadete, Anthony e Bruno)' if arte else 'sem arte'), ('Ação do lead', cta), ('Status', st)] + ([('Template', TPL[cod][0] + ' (Utilidade, a enviar à Meta)')] if canal == 'api' else [])
+             ('Arte', f'pb_rep_{arte}.jpg · {CAP[arte]}' if arte else 'sem arte'), ('Ação do lead', cta), ('Status', st)] + ([('Template', TPL[cod][0] + ' (Utilidade, a enviar à Meta)')] if canal == 'api' else [])
     h = f'<h1>{html.escape(tit)}</h1><table border="1" cellpadding="5">' + ''.join(f'<tr><td><b>{a}</b></td><td>{html.escape(b)}</td></tr>' for a, b in ficha) + '</table>'
     if arte:
-        h += f'<h2>{TIT_PREV[canal]}</h2><p><img src="{GIST}previa_{cod.lower()}.jpg" width="{470 if canal == "email" else 300}"></p><p style="color:#888">Nome de exemplo: Maria.</p>'
-        h += f'<h2>Arte do envio</h2><p><img src="{GIST}pb_rep_{arte}.jpg" width="320"></p><p><a href="https://drive.google.com/file/d/{DR[arte]}/view">Abrir a arte no Drive</a> (1080 × 1350)</p>'
+        h += f'<h2>{TIT_PREV[canal]}</h2><p><img src="{GIST}previa_{cod.lower()}.jpg{V}" width="{470 if canal == "email" else 300}"></p><p style="color:#888">Nome de exemplo: Maria.</p>'
+        h += f'<h2>Arte do envio</h2><p><img src="{GIST}pb_rep_{arte}.jpg{V}" width="320"></p><p><a href="https://drive.google.com/file/d/{DR[arte]}/view">Abrir a arte no Drive</a> (1080 × 1350)</p>'
     h += '<h2>Copy</h2>' + bloco(copy)
     if e: h += '<p><b>Enquete (logo depois da arte):</b> ' + html.escape(e[0]) + '</p><ul>' + ''.join(f'<li>{html.escape(o)}</li>' for o in e[1]) + '</ul>'
     f = os.path.join(tmp, 'docs', cod + '.html'); open(f, 'w').write(f'<html><head><meta charset="utf-8"></head><body>{ent(h)}</body></html>')
-    idx[cod] = {'titulo': f'{tit} · 12-11', 'arquivo': f, 'canal': canal}
+    idx[cod] = {'titulo': f'{tit} · 12-11' + (' · v2' if arte else ''), 'arquivo': f, 'canal': canal}
 json.dump(idx, open(os.path.join(tmp, 'docs.json'), 'w'), ensure_ascii=False, indent=1); print('docs ok', len(idx))
