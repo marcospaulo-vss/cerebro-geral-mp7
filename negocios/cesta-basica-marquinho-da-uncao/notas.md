@@ -41,3 +41,4 @@ atualizado: 2026-11-11
 - Itens: cesta e Kit Carne GG das artes dele; Kit Churrasco da arte do Dia dos Pais (que tinha o número da Colina); Biscoito e Danone só "13 / 30 unidades sortidas".
 - Fotos novas geradas por IA (sem marca), porque os recortes antigos tinham ~300 px.
 - Conferir: açúcar 10 kg e arroz 15 kg na cesta; Biscoito/Danone a 52 (status antigo dizia 45); Pix e cartão em até 6x entraram porque aparecem na planilha.
+- 12/11 (tarde): ele mandou as listas da cesta, do Kit Churrasco (agora com o número dele) e do Kit Carne GG: batem com as peças. Rodapé marrom trocado pelo vermelho da logo (não gostou do tom vinho/marrom).
