@@ -90,7 +90,7 @@ atualizado: 2026-11-12
 | 79 | [O Nosso Senhor Paga o Tributo (Mt 17.24-27) - Matthew Henry (1662 - 1714)](079-o-nosso-senhor-paga-o-tributo-mt-17-24-27-matthew-henry-1662-1714.md) | 16:11 | 2.111 | Whisper local (large-v3-turbo) |
 | 80 | [A Importância da Humildade (Mt 18.1-6) - Matthew Henry (1662 - 1714)](080-a-importancia-da-humildade-mt-18-1-6-matthew-henry-1662-1714.md) | 20:51 | 2.646 | Whisper local (large-v3-turbo) |
 | 81 | [Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714)](081-advertencias-contra-os-escandalos-mt-18-7-14-matthew-henry-1662-1714.md) | 27:39 | 3.680 | Whisper local (large-v3-turbo) |
-| 82 | A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714) | 35:24 | na fila | |
+| 82 | [A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714)](082-a-remocao-dos-escandalos-mt-18-15-20-matthew-henry-1662-1714.md) | 35:24 | 4.544 | Whisper local (large-v3-turbo) |
 | 83 | O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714) | 35:17 | na fila | |
 | 84 | Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714) | 05:45 | na fila | |
 | 85 | A Lei do Divórcio (Mt 19.3-12) - Matthew Henry (1662 - 1714) | 32:15 | na fila | |
