@@ -92,7 +92,7 @@ atualizado: 2026-11-12
 | 81 | [Advertências contra os Escândalos (Mt 18.7-14) - Matthew Henry (1662 - 1714)](081-advertencias-contra-os-escandalos-mt-18-7-14-matthew-henry-1662-1714.md) | 27:39 | 3.680 | Whisper local (large-v3-turbo) |
 | 82 | [A Remoção dos Escândalos (Mt 18.15-20) - Matthew Henry (1662 - 1714)](082-a-remocao-dos-escandalos-mt-18-15-20-matthew-henry-1662-1714.md) | 35:24 | 4.544 | Whisper local (large-v3-turbo) |
 | 83 | [O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714)](083-o-perdao-e-a-parabola-do-credor-incompassivo-mt-18-21-35-matthew-henry.md) | 35:17 | 4.607 | Whisper local (large-v3-turbo) |
-| 84 | Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714) | 05:45 | na fila | |
+| 84 | [Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1.2) - Matthew Henry (1662 - 1714)](084-cristo-deixa-a-galileia-e-entra-na-judeia-mt-19-1-2-matthew-henry-1662.md) | 05:45 | 655 | Whisper local (large-v3-turbo) |
 | 85 | A Lei do Divórcio (Mt 19.3-12) - Matthew Henry (1662 - 1714) | 32:15 | na fila | |
 | 86 | A Ternura de Cristo para com as Crianças (Mt 19.13-15) - Matthew Henry (1662 - 1714) | 11:16 | na fila | |
 | 87 | A Consulta e a Decepção do Jovem Rico (Mt 19.16-22) - Matthew Henry (1662 - 1714) | 34:29 | na fila | |

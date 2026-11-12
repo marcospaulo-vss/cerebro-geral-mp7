@@ -1574,7 +1574,8 @@
   "MaL7eywT_Ls",
   "tby8LXxKr6g",
   "g76L3bwTubs",
-  "kblQ66cc6XI"
+  "kblQ66cc6XI",
+  "sFl_vOiTx68"
  ],
  "historico": [
   {
@@ -18867,11 +18868,21 @@
    "palavras": 4607,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/083-o-perdao-e-a-parabola-do-credor-incompassivo-mt-18-21-35-matthew-henry.md",
+   "commit": "a4dc9e59"
+  },
+  {
+   "id": "sFl_vOiTx68",
+   "tag": "#MHMT084",
+   "titulo": "Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-12 09:51:48",
+   "segundos": 69.0,
+   "palavras": 655,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/084-cristo-deixa-a-galileia-e-entra-na-judeia-mt-19-1-2-matthew-henry-1662.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "sFl_vOiTx68": true,
   "aqqRt4h-c-4": true,
   "PZLFnmlR8JE": true,
   "Peqqn_orwMo": true,
@@ -19080,13 +19091,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "kblQ66cc6XI",
-  "tag": "#MHMT083",
-  "titulo": "O Perdão e a Parábola do Credor Incompassivo (Mt 18.21-35) - Matthew Henry (1662 - 1714)",
+  "msg_id": "sFl_vOiTx68",
+  "tag": "#MHMT084",
+  "titulo": "Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 64.6,
-  "inicio": "2026-11-12 09:41:07",
+  "size_mb": 10.5,
+  "inicio": "2026-11-12 09:50:39",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -19094,6 +19105,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 145834,
- "whisper_proc_s": 68788
+ "whisper_audio_s": 146179,
+ "whisper_proc_s": 68853
 }
