@@ -90,7 +90,8 @@ def enviar(pub, tels, bulk):
             if e.code == 400:  # bloco recusado inteiro (nada saiu): pula e segue; os números ficam no log para conferir
                 print('bloco', i // 100 + 1, 'recusado (400), pulado:', e.read()[:200], flush=True); time.sleep(1); continue
             print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
-        except Exception as e: print('PAROU no bloco', i // 100 + 1, 'de', len(msgs), 'mensagens (não aceito):', e, flush=True); break
+        except Exception as e:  # 12/11 19h10: conexão caiu no bloco 14 e o laço parou (VIP só 1.300). Agora segue para o próximo bloco; o bloco incerto conta como enviado para não repetir contato
+            print('bloco', i // 100 + 1, 'sem resposta (conta como enviado, não reenvia):', e, flush=True); aceitos += [m['to'] for m in msgs[i:i + 100]]; time.sleep(3); continue
         try: d = json.loads(resp.read())
         except Exception as e:  # 08/11: a Infobip aceitou o bloco mas a resposta chegou cortada; não reenviar para não duplicar
             print('bloco', i // 100 + 1, 'aceito sem confirmação (resposta cortada):', e, flush=True); ok += len(msgs[i:i + 100]); aceitos += [m['to'] for m in msgs[i:i + 100]]; time.sleep(1); continue
