@@ -1552,7 +1552,8 @@
   "NV_3a1gI1b4",
   "PYbRApFqZl0",
   "OzLrHAFDuZQ",
-  "c74fYhOmIzU"
+  "c74fYhOmIzU",
+  "8Nf-3sLb55g"
  ],
  "historico": [
   {
@@ -18603,11 +18604,21 @@
    "palavras": 2588,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/061-varias-parabolas-mt-13-44-52-matthew-henry-1662-1714.md",
+   "commit": "1f38b236"
+  },
+  {
+   "id": "8Nf-3sLb55g",
+   "tag": "#MHMT062",
+   "titulo": "Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714)",
+   "fim": "2026-11-11 22:40:49",
+   "segundos": 115.2,
+   "palavras": 1230,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/062-cristo-e-desprezado-pelos-seus-compatriotas-mt-13-53-58-matthew-henry-.md",
    "commit": ""
   }
  ],
  "sem_legenda": {
-  "8Nf-3sLb55g": true,
   "olc0v9LFsAY": true,
   "VYgr3ApBih4": true,
   "e3F_k2-0R8U": true,
@@ -18838,13 +18849,13 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "c74fYhOmIzU",
-  "tag": "#MHMT061",
-  "titulo": "Várias Parábolas (Mt 13.44-52) - Matthew Henry (1662 - 1714)",
+  "msg_id": "8Nf-3sLb55g",
+  "tag": "#MHMT062",
+  "titulo": "Cristo é Desprezado pelos Seus Compatriotas (Mt 13.53-58) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 36.8,
-  "inicio": "2026-11-11 22:33:47",
+  "size_mb": 18.5,
+  "inicio": "2026-11-11 22:38:54",
   "etapa": "🚀 Sincronizando Git"
  },
  "pausa": null,
@@ -18852,6 +18863,6 @@
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 111142,
- "whisper_proc_s": 28967
+ "whisper_audio_s": 111748,
+ "whisper_proc_s": 29077
 }
