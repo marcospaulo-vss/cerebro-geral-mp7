@@ -26,14 +26,14 @@ Tudo o que o acervo de [[cursos/comentarios-biblicos-audio/CURSO|comentários em
 | 15 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/15-esdras\|Esdras]] | 0 | 12 | a fazer |
 | 16 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/16-neemias\|Neemias]] | 0 | 46 | a fazer |
 | 17 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/17-ester\|Ester]] | 0 | 10 | a fazer |
-| 18 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/18-jo\|Jó]] | 46 | 94 | a fazer |
+| 18 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/18-jo\|Jó]] | 46 | 94 | [[cursos/comentarios-biblicos-audio/estudo/livros/18-jo\|comentário]] |
 | 19 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/19-salmos\|Salmos]] | 492 | 680 | a fazer |
 | 20 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/20-proverbios\|Provérbios]] | 60 | 277 | a fazer |
 | 21 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/21-eclesiastes\|Eclesiastes]] | 51 | 91 | a fazer |
 | 22 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/22-cantares\|Cantares]] | 0 | 10 | a fazer |
 | 23 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/23-isaias\|Isaías]] | 0 | 768 | a fazer |
 | 24 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/24-jeremias\|Jeremias]] | 0 | 372 | a fazer |
-| 25 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/25-lamentacoes\|Lamentações]] | 6 | 19 | a fazer |
+| 25 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/25-lamentacoes\|Lamentações]] | 6 | 19 | [[cursos/comentarios-biblicos-audio/estudo/livros/25-lamentacoes\|comentário]] |
 | 26 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/26-ezequiel\|Ezequiel]] | 0 | 132 | a fazer |
 | 27 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/27-daniel\|Daniel]] | 0 | 80 | a fazer |
 | 28 | [[cursos/comentarios-biblicos-audio/estudo/indice-biblico/28-oseias\|Oseias]] | 0 | 58 | a fazer |
