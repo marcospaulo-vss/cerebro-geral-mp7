@@ -1,0 +1,12 @@
+---
+tipo: notas
+cliente: Alessandro Lima Pires (ALP)
+atualizado: 2026-11-12
+---
+
+# Notas · ALP
+
+## 2026-11-12
+
+- Pasta do cliente criada em Diamante.
+- Transcrição das 24 lives do canal (`/streams`, ~23h) iniciada, pela legenda do YouTube (custo zero), com commit por live.
