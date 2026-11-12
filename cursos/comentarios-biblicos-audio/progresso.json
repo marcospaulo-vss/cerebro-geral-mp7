@@ -18879,7 +18879,7 @@
    "palavras": 655,
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/084-cristo-deixa-a-galileia-e-entra-na-judeia-mt-19-1-2-matthew-henry-1662.md",
-   "commit": ""
+   "commit": "35d779e4"
   }
  ],
  "sem_legenda": {
@@ -19091,16 +19091,19 @@
  "erros_whisper": {},
  "pid": 96365,
  "em_andamento": {
-  "msg_id": "sFl_vOiTx68",
-  "tag": "#MHMT084",
-  "titulo": "Cristo Deixa a Galileia e Entra na Judeia (Mt 19.1,2) - Matthew Henry (1662 - 1714)",
+  "msg_id": "aqqRt4h-c-4",
+  "tag": "#MHMT085",
+  "titulo": "A Lei do Divórcio (Mt 19.3-12) - Matthew Henry (1662 - 1714)",
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
-  "size_mb": 10.5,
-  "inicio": "2026-11-12 09:50:39",
-  "etapa": "🚀 Sincronizando Git"
+  "size_mb": 59.0,
+  "inicio": "2026-11-12 09:52:01",
+  "etapa": "⏸️ Pausado pelo Usuário"
  },
- "pausa": null,
+ "pausa": {
+  "motivo": "Pausado pelo usuário",
+  "ate": ""
+ },
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
