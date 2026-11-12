@@ -8,6 +8,8 @@ import json, re
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from biblia import LIVROS, POR_ORDEM, achar, sem_acento
 

@@ -8,6 +8,8 @@
 Rode `python3 indexar.py` antes se entrou transcrição nova."""
 import argparse, json, re
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from biblia import POR_ORDEM, parse_ref, sem_acento
 
