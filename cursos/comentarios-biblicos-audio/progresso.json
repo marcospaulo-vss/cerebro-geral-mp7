@@ -1550,7 +1550,8 @@
   "fPHFjseiCjo",
   "SCcPDi0WyNM",
   "NV_3a1gI1b4",
-  "PYbRApFqZl0"
+  "PYbRApFqZl0",
+  "OzLrHAFDuZQ"
  ],
  "historico": [
   {
@@ -18580,10 +18581,20 @@
    "origem": "Whisper local (large-v3-turbo)",
    "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/059-as-parabolas-de-jesus-mt-13-1-23-matthew-henry-1662-1714.md",
    "commit": "5d8879f9"
+  },
+  {
+   "id": "OzLrHAFDuZQ",
+   "tag": "#MHMT060",
+   "titulo": "A Parábola do Trigo e do Joio, do Grão de Mostarda, e do Fermento (Mt 13. 24-43) - Matthew Henry",
+   "fim": "2026-11-11 22:33:36",
+   "segundos": 598.0,
+   "palavras": 6121,
+   "origem": "Whisper local (large-v3-turbo)",
+   "arquivo": "cursos/comentarios-biblicos-audio/transcricoes/pt/matthew-henry-mateus/060-a-parabola-do-trigo-e-do-joio-do-grao-de-mostarda-e-do-fermento-mt-13-.md",
+   "commit": ""
   }
  ],
  "sem_legenda": {
-  "OzLrHAFDuZQ": true,
   "c74fYhOmIzU": true,
   "8Nf-3sLb55g": true,
   "olc0v9LFsAY": true,
@@ -18814,7 +18825,7 @@
  },
  "indisponiveis": {},
  "erros_whisper": {},
- "pid": 41684,
+ "pid": 96365,
  "em_andamento": {
   "msg_id": "OzLrHAFDuZQ",
   "tag": "#MHMT060",
@@ -18822,17 +18833,14 @@
   "modulo": "Matthew Henry · Comentário de Mateus",
   "submodulo": "Pr. Moisés Câmara",
   "size_mb": 81.9,
-  "inicio": "2026-11-11 17:30:27",
-  "etapa": "⏸️ Pausado pelo Usuário"
+  "inicio": "2026-11-11 22:23:38",
+  "etapa": "🚀 Sincronizando Git"
  },
- "pausa": {
-  "motivo": "Pausado pelo usuário",
-  "ate": ""
- },
+ "pausa": null,
  "fim": null,
  "total_aulas": 1776,
  "total_horas": 1083.4,
  "total_gb": 116.23,
- "whisper_audio_s": 107251,
- "whisper_proc_s": 28096
+ "whisper_audio_s": 109936,
+ "whisper_proc_s": 28681
 }
