@@ -77,3 +77,4 @@ Evento nos dias 20, 21 e 22/11/2026, com ingresso de R$ 297 vendido na Hotmart. 
 - Trocar o fluxo de entrada para ht33_on_u2 quando a Meta aprovar.
 - Formulário: para quem já fechou a janela de 24 h, falta um template com o botão da matrícula.
 - Admins do grupo que faltam: 0541, 5975 e 6209.
+- 13/11, 10h26: grupo do meteórico, reforço do vídeo (texto dele) enviado pelo 2536 nos 2 grupos, depois do teste no Contingência (10h23). Link novo rastreado assista-com-calma-g → holdingtotal.com.br/eo5/ com UTM grupo-reforco-video. Alerta: holdingtotal.com.br/oportunidade/video/ (destino do link das 9h, assista-ate-o-final-g) dá 404; trocar o destino no painel do Switchy. Linha na aba GRUPO pendente (conector do Sheets fora do ar).
