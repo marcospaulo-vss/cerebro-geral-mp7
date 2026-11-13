@@ -21,3 +21,5 @@ atualizado: 2026-11-13
 | tarde | API | Make: webhook, data store anti-reenvio e cenário 5042874 criados na pasta do ALP, **inativo**. Falta: `flow_ns` do fluxo, teste com o 1203 e o webhook na automação do AC | PENDENTE |
 | tarde | E-mail | Automação 13 `[jrp-07-2026-12] ONBOARDING` criada no AC do ALP (lista 6 → tag 30 → webhook do Make → e-mail), **inativa**. O e-mail gerado pela IA do AC veio com foto de banco de imagens e botão sem link; o corpo foi trocado pela API pelo HTML simples (`copy/email/html/onboarding_v1.html`), remetente "Alessandro Lima Pires" | FEITO |
 | tarde | API | Fluxo e template no ManyChat: a API não cria; montar no painel | PENDENTE |
+| 14h30 | API | Erro no Make ("Invalid IML" no módulo 4, criar contato): a fórmula do primeiro nome tinha aspas escapadas. Trocada por `first(split(nome; space))` | FEITO |
+| 14h30 | E-mail | E-mail de onboarding refeito (v2): fundo branco, sem imagem, fontes Playfair e Montserrat, mais acolhedor, agenda com os temas, 2 botões verdes para o grupo. Subido pela API na mensagem 77; conferido no ar (2 links do grupo, nenhuma imagem) | FEITO |

@@ -8,7 +8,16 @@ atualizado: 2026-11-13
 
 # Onboarding · E-mail
 
-## No ar no AC (versão simples, pedido do Marcos Paulo em 13/11)
+## No ar no AC: v2 (13/11, 14h30)
+
+Pedido do Marcos Paulo: a v1 ficou feia e direta demais. A v2 tem fundo branco e nenhuma imagem, títulos em Playfair Display e texto em Montserrat (com Georgia e Arial de reserva), tom acolhedor, a agenda com os temas das lives, "o que você vai levar", uma dica, dois botões verdes bem chamativos para o grupo (`utm_content=botao_topo` e `botao_final`) e a assinatura com frase dele. HTML: `copy/email/html/onboarding_v2.html`. Prévia: `copy/email/imagens/onboarding_v2_previa.png`.
+
+**Assunto:** %FIRSTNAME%, sua inscrição na Jornada está confirmada ✅
+**Pré-cabeçalho:** Seja bem-vindo! Falta só 1 passo para você receber os links das lives: entrar no grupo VIP.
+
+![[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/copy/email/imagens/onboarding_v2_previa.png]]
+
+## v1 (substituída)
 
 Automação **13** `[jrp-07-2026-12] ONBOARDING` (inativa): entrou na lista 6 → tag 30 → webhook do Make → e-mail (campanha 102, mensagem 77). HTML em `copy/email/html/onboarding_v1.html`. Remetente: Alessandro Lima Pires · alimapiresadv@gmail.com. Assunto: "Inscrição confirmada: Jornada da Revolução Patrimonial". Pré-cabeçalho: "Falta 1 passo: entre no grupo VIP para receber os links das lives." Texto curto com a agenda e um botão só, **ENTRAR NO GRUPO VIP** → `https://sndflw.com/i/jornadarevolucao?utm_source=email&utm_medium=onboarding&utm_campaign=jrp-07-2026-12`.
 
