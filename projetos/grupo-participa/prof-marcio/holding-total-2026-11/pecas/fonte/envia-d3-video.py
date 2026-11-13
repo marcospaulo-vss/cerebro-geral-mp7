@@ -78,7 +78,7 @@ if modo == '--contar':
     tels, cont = lista(); print(json.dumps(cont, ensure_ascii=False)); print(conferir())
 elif modo == '--teste':
     ok, st = conferir(); print(TPL, st)
-    if ok: enviar({TESTE: 'Marcos'}, 'teste-' + BULK)
+    if st and st[0] == 'APPROVED': enviar({TESTE: 'Marcos'}, 'teste-' + BULK)  # teste vai em qualquer categoria; envio para a base só em Utilidade
 elif modo == '--envio':
     pasta = sys.argv[3]; os.makedirs(pasta, exist_ok=True)
     if os.path.exists(f'{pasta}/PARAR'): print('PARADO pelo arquivo PARAR', flush=True); sys.exit()
