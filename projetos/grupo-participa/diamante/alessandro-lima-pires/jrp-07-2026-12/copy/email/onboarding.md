@@ -12,7 +12,10 @@ atualizado: 2026-11-13
 
 Pedido do Marcos Paulo: a v1 ficou feia e direta demais. A v2 tem fundo branco e nenhuma imagem, títulos em Playfair Display e texto em Montserrat (com Georgia e Arial de reserva), tom acolhedor, a agenda com os temas das lives, "o que você vai levar", uma dica, dois botões verdes bem chamativos para o grupo (`utm_content=botao_topo` e `botao_final`) e a assinatura com frase dele. HTML: `copy/email/html/onboarding_v2.html`. Prévia: `copy/email/imagens/onboarding_v2_previa.png`.
 
+**Remetente:** Alessandro Lima Pires · contato@alimapires.com.br (o Gmail não envia: domínio não verificado).
 **Assunto:** %FIRSTNAME%, sua inscrição na Jornada está confirmada ✅
+
+**Não abrir no editor do AC:** o e-mail nasceu no editor de arrastar e, ao ser aberto, ele regrava o design da IA por cima do HTML. Mudança só pela API (`message_edit` da v1).
 **Pré-cabeçalho:** Seja bem-vindo! Falta só 1 passo para você receber os links das lives: entrar no grupo VIP.
 
 ![[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/copy/email/imagens/onboarding_v2_previa.png]]

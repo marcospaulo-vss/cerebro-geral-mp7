@@ -23,3 +23,6 @@ atualizado: 2026-11-13
 | tarde | API | Fluxo e template no ManyChat: a API não cria; montar no painel | PENDENTE |
 | 14h30 | API | Erro no Make ("Invalid IML" no módulo 4, criar contato): a fórmula do primeiro nome tinha aspas escapadas. Trocada por `first(split(nome; space))` | FEITO |
 | 14h30 | E-mail | E-mail de onboarding refeito (v2): fundo branco, sem imagem, fontes Playfair e Montserrat, mais acolhedor, agenda com os temas, 2 botões verdes para o grupo. Subido pela API na mensagem 77; conferido no ar (2 links do grupo, nenhuma imagem) | FEITO |
+| 14h40 | E-mail | O AC mostrou a versão antiga: o e-mail é do editor de arrastar (ed_version 3) e, ao abrir no AC, o editor regravou o design gerado pela IA por cima do HTML. Regravado pela API v1 (`message_edit`, editor de código) | FEITO |
+| 14h40 | E-mail | O remetente `alimapiresadv@gmail.com` não envia: domínio não verificado. Trocado para `contato@alimapires.com.br`, o mesmo das 64 campanhas de maio | FEITO |
+| 14h45 | E-mail | Teste enviado para marcospaulo@advmais.com (campanha 102, mensagem 77) | FEITO |
