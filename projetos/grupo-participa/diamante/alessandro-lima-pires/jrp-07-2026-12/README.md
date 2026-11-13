@@ -47,9 +47,12 @@ Grupo (SendFlow) → descrição com o presente + mensagem fixada
 | ActiveCampaign | Tag | `[jrp-07-2026-12] LEAD` · id 30 (criada 13/11) |
 | ActiveCampaign | Automação | `[jrp-07-2026-12] ONBOARDING` (a criar, inativa até o teste) |
 | ActiveCampaign | E-mail | `[jrp-07-2026-12] E-MAIL · ONBOARDING · v1` (a criar) |
-| Make | Cenário | `[jrp-07-2026-12] AC → ManyChat · ONBOARDING` (a criar) |
+| Make | Cenário | `[jrp-07-2026-12] ONBOARDING · AC → ManyChat (ALP)` · id 5042874, pasta "Diamante - Alessandro Lima Pires (JRP)" · **inativo** (criado 13/11) |
+| Make | Webhook (colar na automação do AC) | `https://hook.us1.make.com/gcce7gbnygjmwmhjt08awc7gs0eyg8fs` |
+| Make | Trava de reenvio | data store `[jrp-07-2026-12] onboarding enviados` (id 100249), chave = telefone |
+| ManyChat | Tag | `[jrp-07-2026-12] lead` · id 101706086 (criada 13/11) |
 | ManyChat | Template | `jrp_07_2026_12_insc_u1` (reserva `_u2`) |
-| ManyChat | Fluxo | `[jrp-07-2026-12] ONBOARDING API` (a criar no painel) |
+| ManyChat | Fluxo | `[jrp-07-2026-12] ONBOARDING API` (a criar no painel; o `flow_ns` dele entra no lugar de `FLOW_NS_PENDENTE` no cenário) |
 | SendFlow | Campanha | `[JRP] Dezembro` · grupos "Jornada da Revolução Patrimonial #n" · limite 350 · só admins falam · modo seguro |
 | SendFlow | Link | `https://sndflw.com/i/jornadarevolucao` (criado 13/11, testado: abre o convite do grupo) |
 
@@ -61,3 +64,13 @@ Contas do SendFlow na campanha: DISPARO 2 (final 8317, Business), DISPARO 3 (fin
 - Foto do grupo e identidade visual.
 - Plataforma da transmissão.
 - Datas exatas da captação e dos lembretes.
+
+## Cenário do Make, passo a passo
+
+1. Webhook recebe o POST da automação do AC (`contact[phone]`, `contact[first_name]`, `contact[email]`).
+2. Normaliza o telefone (+55…). Sem telefone válido, para.
+3. Confere no data store se esse telefone já recebeu. Se já, para (nunca manda duas vezes).
+4. Cria o contato no ManyChat (WhatsApp). Se já existe, acha pelo telefone.
+5. Põe a tag `[jrp-07-2026-12] lead`, dispara o fluxo de onboarding e marca o telefone como enviado.
+
+Modelo: cenário "ATM SET26 - LEAD (CORRIGIDO - MODELO)" do Arthur. As chamadas ao ManyChat vão por HTTP com a chave do ALP no cabeçalho (não há conexão ManyChat do ALP no Make).
