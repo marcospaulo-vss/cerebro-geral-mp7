@@ -14,35 +14,35 @@ Pedido do Marcos Paulo (13/11, 14h20): mensageria do aplicativo, 4 a 5 mensagens
 
 - **Título:** ⚠️ Mudou: hoje é no Zoom
 - **Texto:** O tira-dúvidas de hoje, às 17h, vai ser no Zoom, cara a cara com os especialistas do Patrimônio Brasil. Baixe o Zoom agora (é grátis) e deixe pronto. Pedimos que você assista pelo computador.
-- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/sala-zoom-hoje-app
+- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/zoom
 - **Foto:** sem foto · **Notificação no celular:** sim · 191 caracteres
 
 ## APP-Z2 · 15h30 · Chame quem decide com você ❤️
 
 - **Título:** Chame quem decide com você ❤️
 - **Texto:** Hoje, às 17h, no Zoom, a sua família pode ouvir junto e perguntar junto aos especialistas. Mande o link para quem decide com você e peça para deixar o Zoom baixado antes das 17h.
-- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/sala-zoom-hoje-app
+- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/zoom
 - **Foto:** sem foto · **Notificação no celular:** sim · 178 caracteres
 
 ## APP-Z3 · 16h00 · Falta 1 hora ⏳
 
 - **Título:** Falta 1 hora ⏳
 - **Texto:** Abra o Zoom no computador, confira se está atualizado e teste o link da sala. Separe a sua pergunta: às 17h os especialistas do Patrimônio Brasil respondem, cara a cara.
-- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/sala-zoom-hoje-app
+- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/zoom
 - **Foto:** sem foto · **Notificação no celular:** sim · 169 caracteres
 
 ## APP-Z4 · 16h45 · 🚪 A sala do Zoom está aberta
 
 - **Título:** 🚪 A sala do Zoom está aberta
 - **Texto:** Entre agora pelo computador para pegar do começo. Quando chegar, escreva CHEGUEI no chat do Zoom.
-- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/sala-zoom-hoje-app
+- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/zoom
 - **Foto:** sem foto · **Notificação no celular:** sim · 97 caracteres
 
 ## APP-Z5 · 17h00 · 🔴 Começou, no Zoom
 
 - **Título:** 🔴 Começou, no Zoom
 - **Texto:** Os especialistas do Patrimônio Brasil estão respondendo agora, cara a cara. Entre e escreva a sua pergunta no chat do Zoom.
-- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/sala-zoom-hoje-app
+- **Botão:** Entrar no Zoom → https://o.patrimoniobrasil.com.br/zoom
 - **Foto:** sem foto · **Notificação no celular:** sim · 123 caracteres
 
 ## APP-S1 · 13/11 20h · Sua dúvida foi respondida?
