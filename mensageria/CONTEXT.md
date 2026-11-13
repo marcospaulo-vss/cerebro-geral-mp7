@@ -37,6 +37,7 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Disparar por API | [[empresa/departamentos/marketing/areas/mensageria/processos/disparar-por-api]] e o `playbook.md`, seções 5.6 e 7 |
 | Disparo pedido pelo Comercial | O `playbook.md` da Mensageria, seção 5.8, e o processo de disparo |
 | Montar régua de lançamento | `empresa/.../mensageria/processos/montar-regua-de-lancamento.md` |
+| Quais números do SendFlow estão em quais grupos antigos (13/11) | [[mensageria/numeros-nos-grupos-sendflow]] |
 | Limite de e-mail do AC (900 mil/ciclo), uso por projeto |  [[mensageria/limite-email-activecampaign]] |
 | Número de envio e limites | O `playbook.md` da Mensageria, seção 5.6, e a seção `canais` do playbook do CRM |
 | Ficha, aprovação e agenda de disparos no CRM | A seção `modulo-disparos` e a `disparo-api` do playbook do CRM (`comercial_playbook_ler`) |
