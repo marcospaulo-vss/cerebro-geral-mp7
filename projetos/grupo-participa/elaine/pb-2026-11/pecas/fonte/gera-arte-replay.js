@@ -24,6 +24,8 @@ const A = [
   ['aovivo', 'b_aovivo', ['anthony', 'bernadete', 'bruno'], '', 'ESTAMOS <span class="o">AO VIVO</span>', 'A estrutura que protege o patrimônio da família, peça por peça.', 'No chat, escreva a sua <b>PERGUNTA</b>', 'ENTRE AGORA AO VIVO'],
   ['tempo', 'n_tempo', [], '', 'AINDA DÁ <span class="o">TEMPO</span>', 'As crianças dormiram. Eles continuam ali, de mãos dadas: é por elas.', '', 'ENTRE AGORA AO VIVO'],
   ['sessao', 'n_sessao', [], '', 'O PRÓXIMO PASSO É <span class="o">SER OUVIDO</span>', 'Eles decidiram: a Sessão de Viabilidade com um especialista. Condição de hoje até 23h59.', '', 'GARANTA A SUA SESSÃO'],
+  // 13/11 (Marcos Paulo): tira-dúvidas 17h, 1ª mensagem no modelo da família com letra grande; cena do casal com o especialista por vídeo
+  ['td1', 'n_td1', [], '', 'HOJE, 17H: <span class="o">SUAS DÚVIDAS</span>', 'Ontem eles assistiram juntos. Hoje, às 17h, levam as perguntas direto aos especialistas, ao vivo.', '', 'TRAGA A SUA PERGUNTA'],
 ];
 const css = `*{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden;font-family:Archivo,sans-serif;position:relative;color:#fff;background:#141414}
@@ -50,7 +52,7 @@ A.forEach(([id, fundo, ordem, pill, tit, lin, acao, btn]) => {
   const pessoas = ordem.map((p, i) => { const q = GENTE[p], k = FACE / q.fh, x = XS[i];
     return `<div class="abs" style="left:${x - BW / 2}px;top:${Y0 - BT}px;width:${BW}px;height:${BH}px;overflow:hidden;z-index:${i === 1 ? 3 : 2}"><img class="abs" src="${q.f}" style="left:${BW / 2 - q.fx * k}px;top:${BT - q.ft * k}px;width:${q.W * k}px;height:${q.H * k}px;filter:contrast(1.04) saturate(.9);-webkit-mask-image:linear-gradient(to bottom,#000 50%,transparent 95%),linear-gradient(to right,transparent 0,#000 ${G ? 26 : 18}%,#000 ${G ? 74 : 82}%,transparent 100%);-webkit-mask-composite:source-in"></div>`; }).join('');
   // 12/11 11h50 (Marcos Paulo): letras maiores na 1ª mensagem do dia (hoje)
-  const BIG = id === 'hoje';
+  const BIG = id === 'hoje' || id === 'td1';
   const tam = BIG ? 124 : tit.replace(/<[^>]+>/g, '').length > 30 ? 66 : tit.replace(/<[^>]+>/g, '').length > 12 ? 80 : 104;
   const cta = acao ? acao.toUpperCase().replace(/<B>/g, '<b style="color:#fff">').replace(/<\/B>/g, '</b>') : btn;
   const corPill = pill.startsWith('●') ? '#DE4438' : 'rgba(239,125,0,.95)';
