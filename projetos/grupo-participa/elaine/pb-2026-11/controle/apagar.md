@@ -81,3 +81,4 @@ No mesmo destino, às 17h30: docs de CT-F4-VIP e CT-F4-GERAL anteriores aos temp
 - 12/11 12h10: artes v5 do replay (com selo) e docs v3 (13) para APAGAR, substituídos pelas artes v6 sem selo e docs v4 com texto curto.
 - 12/11 16h55 · Drive → APAGAR: doc REP-GRUPO-08 v4 (valor a confirmar) e arte pb_rep6_sessao.jpg, substituídos pelo doc v5 e pela arte pb_rep6_pitch (R$ 1.497).
 - 13/11 15h10 · Drive → APAGAR: doc do app CPL 5 v1 (link provisório do YouTube), substituído pela v2 com o link do Zoom.
+- 13/11 15h15 · Drive → APAGAR: doc CPL 5 grupos v1 (link provisório do YouTube), substituído pela v2.

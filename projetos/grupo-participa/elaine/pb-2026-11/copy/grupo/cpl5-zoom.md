@@ -7,7 +7,7 @@ atualizado: 2026-11-13
 
 Pedido do Marcos Paulo (13/11, 12h15): a estratégia mudou. O tira-dúvidas das 17h agora é **direto no Zoom** (não mais no YouTube). Trocar tudo que levava ao YouTube pelo Zoom e pedir para **baixar o Zoom e deixar preparado**. Mesmo estilo do CPL (história da família, emoção, uma ação por peça). Continua sendo **tira-dúvidas**: os especialistas respondem, cara a cara.
 
-- Link: `https://o.patrimoniobrasil.com.br/zoom` (a receber). Links rastreados a criar quando chegar: `sala-zoom-hoje-g` (atuais), `-ga` (antigos), `-ap` (API), criados 13h05 apontando PROVISORIAMENTE para a live do YouTube; trocar o destino no painel do Switchy quando o link do Zoom chegar.
+- Link da sala do Zoom: https://o.patrimoniobrasil.com.br/zoom (desde 15h05). As peças das 13h15 e 14h saíram com sala-zoom-hoje-g, que abria a live do YouTube.
 - Grupos: só administradores falam, então a ação é reação, enquete ou algo para fazer **no Zoom** (chat do Zoom, levantar a mão).
 - Sem preço e sem oferta (pitch só com ordem do Marcos Paulo). Proibido: "aula", "transmissão", dizer que é a Dra. Elaine.
 - Cenas: mesma família da arte de hoje cedo (casal da cozinha); o Marcos Paulo gera no Artlist com os prompts z1 a z6.
@@ -64,9 +64,9 @@ Ela mandou uma mensagem para os filhos: *"Hoje, às 17h, entrem no Zoom comigo. 
 
 No Zoom, todo mundo pode ouvir junto e perguntar junto. Essa não é uma decisão para tomar sozinho.
 
-👉 *Mande este link para quem decide com você:* https://o.patrimoniobrasil.com.br/zoom
+💻 *Pedimos que você assista pelo computador:* baixe o Zoom no computador e chame quem decide com você.
 
-💻 *Pedimos que você assista pelo computador:* entre no Zoom pelo computador para ver e ouvir tudo melhor.
+👉 *Link da sala do Zoom (mande para a sua família):* https://o.patrimoniobrasil.com.br/zoom
 
 Reaja com ❤️ se alguém da família vai entrar com você.
 
@@ -100,16 +100,16 @@ A família já está sentada na frente do notebook, esperando começar.
 
 Os especialistas do Patrimônio Brasil estão respondendo agora, cara a cara.
 
-Entre e escreva a sua *pergunta* no chat do Zoom. Ela não vai ficar sem resposta.
+💻 Entre pelo computador e escreva a sua *pergunta* no chat do Zoom. Ela não vai ficar sem resposta.
 
 👉 https://o.patrimoniobrasil.com.br/zoom
 
-## CPL5-API-01 · 16h · Atualização: hoje é no Zoom (template de Utilidade, 2976)
+## CPL5-API-01 · 14h03 · AVISO: hoje é no Zoom · ENVIADO (2976, 18.126)
 
-Nome: `pb_2026_11_zoom_u1` · Utilidade · cabeçalho com a arte z4 · botão URL "Entrar no Zoom" → `sala-zoom-hoje-ap`.
+Templates de Utilidade `pb_2026_11_zoom_vip_u1` e `pb_2026_11_zoom_geral_u1` · arte AVISO · AGORA É NO ZOOM · BAIXE O ZOOM · LINK NO GRUPO · botão "Entrar no grupo" (zoom-grupo-vip-ap / zoom-grupo-geral-ap).
 
-> Atualização da sua inscrição: {{1}}, o tira-dúvidas de hoje do Seminário Patrimônio Brasil, às 17h (horário de Brasília), será pelo Zoom.
+> Aviso sobre a sua inscrição: {{1}}, o tira-dúvidas de hoje do Seminário Patrimônio Brasil, às 17h (horário de Brasília), será pelo Zoom.
 >
-> Para participar, baixe o aplicativo Zoom e toque no botão abaixo no horário.
+> Baixe o aplicativo Zoom no seu celular ou computador. O link da sala será enviado no grupo do seminário: toque no botão abaixo para entrar no grupo.
 
-Rodapé: Para parar mensagens, digite SAIR. · Público: toda a base, sem SAIR e sem compradores (≈ 18,1 mil, ≈ R$ 1.220, o último toque da verba).
+Rodapé: Para parar mensagens, digite SAIR.
