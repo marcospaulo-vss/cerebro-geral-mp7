@@ -113,3 +113,49 @@ Templates de Utilidade `pb_2026_11_zoom_vip_u1` e `pb_2026_11_zoom_geral_u1` · 
 > Baixe o aplicativo Zoom no seu celular ou computador. O link da sala será enviado no grupo do seminário: toque no botão abaixo para entrar no grupo.
 
 Rodapé: Para parar mensagens, digite SAIR.
+
+# Durante o tira-dúvidas · 10 em 10 (17h30 a 18h20) · só grupos atuais
+
+Pedido do Marcos Paulo (13/11 17h15): o 10 em 10 agora, só nos grupos atuais (VIP e GERAL, 3994 + 5975), com o link da live (sala do Zoom). Só texto, sem pitch e sem preço. Antigos não recebem.
+
+## CPL5-10M-1730
+🔴 *O tira-dúvidas já começou, no Zoom.*
+
+Os especialistas do Patrimônio Brasil estão respondendo agora, cara a cara, as perguntas de quem quer proteger a família.
+
+💻 Entre pelo computador: https://o.patrimoniobrasil.com.br/zoom
+
+## CPL5-10M-1740
+❓ *Qual é a sua dúvida?*
+
+Quanto custa, se serve para o seu patrimônio, como fica a empresa ou o imóvel. Escreva no chat do Zoom: ela não vai ficar sem resposta.
+
+👉 https://o.patrimoniobrasil.com.br/zoom
+
+## CPL5-10M-1750
+🏡 *Decida em casa, não num corredor de hospital.*
+
+Quem está no Zoom agora está tirando as dúvidas antes de precisar, com calma e com a família junto.
+
+👉 https://o.patrimoniobrasil.com.br/zoom
+
+## CPL5-10M-1800
+👨‍👩‍👧 *Essa não é uma decisão para tomar sozinho.*
+
+Mande este link para quem decide com você e entrem juntos, agora:
+
+👉 https://o.patrimoniobrasil.com.br/zoom
+
+## CPL5-10M-1810
+⏳ *Ainda dá tempo de entrar.*
+
+As perguntas continuam sendo respondidas ao vivo no Zoom. Entre agora e escreva *CHEGUEI* no chat.
+
+👉 https://o.patrimoniobrasil.com.br/zoom
+
+## CPL5-10M-1820
+✍️ *A sua pergunta ainda não foi feita?*
+
+Este é o momento. Entre no Zoom e escreva no chat antes de terminar.
+
+👉 https://o.patrimoniobrasil.com.br/zoom
