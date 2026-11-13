@@ -11,6 +11,7 @@ Pedido do Marcos Paulo (13/11, 12h15): a estratégia mudou. O tira-dúvidas das 
 - Grupos: só administradores falam, então a ação é reação, enquete ou algo para fazer **no Zoom** (chat do Zoom, levantar a mão).
 - Sem preço e sem oferta (pitch só com ordem do Marcos Paulo). Proibido: "aula", "transmissão", dizer que é a Dra. Elaine.
 - Cenas: mesma família da arte de hoje cedo (casal da cozinha); o Marcos Paulo gera no Artlist com os prompts z1 a z6.
+- 14h15 (Marcos Paulo): aviso "💻 Pedimos que você assista/entre pelo computador" nas peças das 15h30, 16h e 16h45 (ações recriadas).
 - Depois de ter o link: trocar a descrição dos grupos (hoje aponta para o YouTube) para o link do Zoom.
 
 | Hora | Peça | Cena | Ação |
@@ -65,7 +66,7 @@ No Zoom, todo mundo pode ouvir junto e perguntar junto. Essa não é uma decisã
 
 👉 *Mande este link para quem decide com você:* https://o.patrimoniobrasil.com.br/sala-zoom-hoje-g
 
-E peça para deixar o Zoom baixado antes das 17h.
+💻 *Pedimos que você assista pelo computador:* entre no Zoom pelo computador para ver e ouvir tudo melhor.
 
 Reaja com ❤️ se alguém da família vai entrar com você.
 
@@ -75,9 +76,9 @@ Reaja com ❤️ se alguém da família vai entrar com você.
 
 Ele já testou a câmera e o áudio do notebook. Ela separou o caderno com as perguntas.
 
-Faça o mesmo agora, para não perder nada às 17h:
+💻 *Pedimos que você assista pelo computador.* Faça o mesmo agora, para não perder nada às 17h:
 
-1️⃣ Abra o Zoom e confira se está atualizado.
+1️⃣ Abra o Zoom no computador e confira se está atualizado.
 2️⃣ Toque no link da sala e veja se abre: https://o.patrimoniobrasil.com.br/sala-zoom-hoje-g
 3️⃣ Separe a sua pergunta.
 
@@ -89,7 +90,7 @@ Reaja com ✅ quando estiver tudo pronto.
 
 A família já está sentada na frente do notebook, esperando começar.
 
-Entre agora para pegar do começo e escreva *CHEGUEI* no chat do Zoom.
+💻 *Pedimos que você entre pelo computador.* Entre agora para pegar do começo e escreva *CHEGUEI* no chat do Zoom.
 
 👉 https://o.patrimoniobrasil.com.br/sala-zoom-hoje-g
 
