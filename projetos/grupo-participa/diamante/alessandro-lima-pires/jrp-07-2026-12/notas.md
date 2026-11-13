@@ -1,0 +1,19 @@
+---
+tipo: notas
+projeto: jrp-07-2026-12
+atualizado: 2026-11-13
+---
+
+# Notas · JRP dezembro/2026
+
+## 2026-11-13
+
+| Hora | Canal | O quê | Status |
+|---|---|---|---|
+| manhã | Chat | Respostas do Alessandro: nome "Jornada", isca e formulário ao entrar no grupo, tudo às 19h30, terá aquecimento. Calendário e orçamento de API (R$ 3 mil) no README | FEITO |
+| manhã | Chat | Chave do ManyChat do ALP salva fora do repo e testada (conta "Alessandro Lima", Pro). Já tem 31 fluxos e 85 tags do ciclo de maio | FEITO |
+| manhã | Chat | MCP do Make adicionado (`make-claude-marcos-1775`); falta autenticar no /mcp | PENDENTE |
+| manhã | Grupo | Campanha `[JRP] Dezembro`: nome base "Jornada da Revolução Patrimonial" e descrição aplicados, também no grupo #1 já existente. Backup da configuração anterior no scratchpad (nome "Dezembro...", descrição "desem") | FEITO |
+| manhã | Grupo | Link da campanha criado: https://sndflw.com/i/jornadarevolucao (testado, abre o convite do grupo) | FEITO |
+| manhã | E-mail | Lista 6 `[jrp-07-2026-12] LEADS` e tag 30 `[jrp-07-2026-12] LEAD` criadas no AC do ALP | FEITO |
+| manhã | Todos | Copies de onboarding (e-mail, API, grupo) em `copy/`, aguardando aprovação | PENDENTE |

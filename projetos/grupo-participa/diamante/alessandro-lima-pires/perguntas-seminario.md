@@ -58,4 +58,14 @@ Voltar: [[projetos/grupo-participa/diamante/alessandro-lima-pires/README|ALP]]. 
 
 ## Respostas
 
-*(preencher conforme ele responder)*
+Em 13/11 (pelo Marcos Paulo):
+
+| Pergunta | Resposta |
+|---|---|
+| 1 · Nome | **Jornada** (Jornada da Revolução Patrimonial) |
+| 2 · Datas | Seminário 07, 08 e 09/12; dia 4 em 10/12; tira-dúvidas em 14/12 (fecha o carrinho). Calendário completo em [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/README]] |
+| 2 · Horário | Tudo às 19h30 |
+| 5 · Aquecimento | Sim: lives em 23/11, 26/11 e 30/11 e pré-seminário em 03/12 |
+| 8 · Isca | Ao entrar no grupo, o lead recebe a mensagem do formulário e a isca (qual isca: a definir) |
+| 17 · Canais | E-mail (AC), API pelo ManyChat (via Make) e grupo (SendFlow) |
+| 18 · Orçamento de API | R$ 3.000 no total |

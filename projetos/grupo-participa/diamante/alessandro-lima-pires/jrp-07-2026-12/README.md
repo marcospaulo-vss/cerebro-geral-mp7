@@ -1,0 +1,63 @@
+---
+tipo: porta
+projeto: jrp-07-2026-12
+cliente: Alessandro Lima Pires (ALP)
+atualizado: 2026-11-13
+---
+
+# Jornada da Revolução Patrimonial · dezembro/2026
+
+Voltar: [[projetos/grupo-participa/diamante/alessandro-lima-pires/README|ALP]]. Voz e regras: [[projetos/grupo-participa/diamante/alessandro-lima-pires/persona|persona]]. Respostas dele: [[projetos/grupo-participa/diamante/alessandro-lima-pires/perguntas-seminario|perguntas]]. Bloco de notas: [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/notas|notas]].
+
+**Tag padrão:** `jrp-07-2026-12` (templates: `jrp_07_2026_12`). **Orçamento de API:** R$ 3.000 no evento todo.
+
+## Calendário (tudo às 19h30, horário de Brasília)
+
+| Quando | O quê |
+|---|---|
+| 17 a 21/11 | Teste |
+| 22/11 a 06/12 | Captação (datas a confirmar) |
+| 23/11 | Live 1 · Testamento, doação ou seguro de vida: qual deles realmente evita o inventário? |
+| 26/11 | Live 2 · Lula reeleito: o que pode mudar no seu patrimônio e na herança dos seus filhos? |
+| 30/11 | Live 3 · Como a reforma tributária muda o futuro dos seus filhos? |
+| 03/12 | Pré-seminário |
+| 07, 08 e 09/12 | Seminário |
+| 10/12 | Dia 4 |
+| 14/12 | Live tira-dúvidas · fecha o carrinho |
+| ? | Lembretes (a definir) |
+
+## Jornada do inscrito
+
+```
+Página de captura → AC lista 6 [jrp-07-2026-12] LEADS
+   ├─ e-mail de onboarding (evento, temas, botão do grupo)
+   └─ webhook → Make → ManyChat (WhatsApp)
+         template "Aviso" [Entrar no grupo | Sair]
+         → Mensagem 1: inscrição confirmada + agenda + quem é ele
+         → Mensagem 2: link do grupo (98% concluída)
+         → Mensagem 3: o presente, link do formulário
+Grupo (SendFlow) → descrição com o presente + mensagem fixada
+```
+
+## Nomes e IDs
+
+| Onde | O quê | Nome / ID |
+|---|---|---|
+| ActiveCampaign | Lista | `[jrp-07-2026-12] LEADS` · id 6 (criada 13/11) |
+| ActiveCampaign | Tag | `[jrp-07-2026-12] LEAD` · id 30 (criada 13/11) |
+| ActiveCampaign | Automação | `[jrp-07-2026-12] ONBOARDING` (a criar, inativa até o teste) |
+| ActiveCampaign | E-mail | `[jrp-07-2026-12] E-MAIL · ONBOARDING · v1` (a criar) |
+| Make | Cenário | `[jrp-07-2026-12] AC → ManyChat · ONBOARDING` (a criar) |
+| ManyChat | Template | `jrp_07_2026_12_insc_u1` (reserva `_u2`) |
+| ManyChat | Fluxo | `[jrp-07-2026-12] ONBOARDING API` (a criar no painel) |
+| SendFlow | Campanha | `[JRP] Dezembro` · grupos "Jornada da Revolução Patrimonial #n" · limite 350 · só admins falam · modo seguro |
+| SendFlow | Link | `https://sndflw.com/i/jornadarevolucao` (criado 13/11, testado: abre o convite do grupo) |
+
+Contas do SendFlow na campanha: DISPARO 2 (final 8317, Business), DISPARO 3 (final 2229) e Disparo 1 (final 4141), as três conectadas em 13/11.
+
+## Pendências de informação
+
+- Link da página de captura e do formulário do presente; qual é a isca.
+- Foto do grupo e identidade visual.
+- Plataforma da transmissão.
+- Datas exatas da captação e dos lembretes.
