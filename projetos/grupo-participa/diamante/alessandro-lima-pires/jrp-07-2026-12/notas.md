@@ -27,3 +27,5 @@ atualizado: 2026-11-13
 | 14h40 | E-mail | O remetente `alimapiresadv@gmail.com` não envia: domínio não verificado. Trocado para `contato@alimapires.com.br`, o mesmo das 64 campanhas de maio | FEITO |
 | 14h45 | E-mail | Teste enviado para marcospaulo@advmais.com (campanha 102, mensagem 77) | FEITO |
 | 14h50 | API | Modelo que funciona com ManyChat (link público "[PPF] [26] BOAS VIAS API OFICIAL", us2, não abre sem login; mesma família no time: "[HPA] BOAS VIAS API OFICIAL" 4032144). Cenário do ALP ajustado ao modelo: decide novo × existente pelo código 200 do createSubscriber e ignora erro no telefone e no envio do fluxo | FEITO |
+| 14h55 | Chat | Webhook do Make testado com um contato fictício no formato do AC: o cenário rodou até o ManyChat sem erro; nada criado (número falso) e nada gravado na trava | FEITO |
+| 15h00 | Slack | Resumo do que está pronto (grupo, AC, webhook e o que falta) mandado em separado por DM para o Luis Fernando (web designer) e o Junior CSM. Orientação: a página manda o lead para a lista 6 do AC; o webhook já está na automação, não vai na página | FEITO |
