@@ -26,3 +26,4 @@ atualizado: 2026-11-13
 | 14h40 | E-mail | O AC mostrou a versão antiga: o e-mail é do editor de arrastar (ed_version 3) e, ao abrir no AC, o editor regravou o design gerado pela IA por cima do HTML. Regravado pela API v1 (`message_edit`, editor de código) | FEITO |
 | 14h40 | E-mail | O remetente `alimapiresadv@gmail.com` não envia: domínio não verificado. Trocado para `contato@alimapires.com.br`, o mesmo das 64 campanhas de maio | FEITO |
 | 14h45 | E-mail | Teste enviado para marcospaulo@advmais.com (campanha 102, mensagem 77) | FEITO |
+| 14h50 | API | Modelo que funciona com ManyChat (link público "[PPF] [26] BOAS VIAS API OFICIAL", us2, não abre sem login; mesma família no time: "[HPA] BOAS VIAS API OFICIAL" 4032144). Cenário do ALP ajustado ao modelo: decide novo × existente pelo código 200 do createSubscriber e ignora erro no telefone e no envio do fluxo | FEITO |
