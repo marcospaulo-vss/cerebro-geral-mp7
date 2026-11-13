@@ -45,8 +45,8 @@ Grupo (SendFlow) → descrição com o presente + mensagem fixada
 |---|---|---|
 | ActiveCampaign | Lista | `[jrp-07-2026-12] LEADS` · id 6 (criada 13/11) |
 | ActiveCampaign | Tag | `[jrp-07-2026-12] LEAD` · id 30 (criada 13/11) |
-| ActiveCampaign | Automação | `[jrp-07-2026-12] ONBOARDING` (a criar, inativa até o teste) |
-| ActiveCampaign | E-mail | `[jrp-07-2026-12] E-MAIL · ONBOARDING · v1` (a criar) |
+| ActiveCampaign | Automação | `[jrp-07-2026-12] ONBOARDING` · id 13 · **inativa** (criada 13/11): lista 6 → tag 30 → webhook Make → e-mail |
+| ActiveCampaign | E-mail | "Inscrição confirmada: Jornada da Revolução Patrimonial" · campanha 102, mensagem 77 · versão simples com o botão do grupo |
 | Make | Cenário | `[jrp-07-2026-12] ONBOARDING · AC → ManyChat (ALP)` · id 5042874, pasta "Diamante - Alessandro Lima Pires (JRP)" · **inativo** (criado 13/11) |
 | Make | Webhook (colar na automação do AC) | `https://hook.us1.make.com/gcce7gbnygjmwmhjt08awc7gs0eyg8fs` |
 | Make | Trava de reenvio | data store `[jrp-07-2026-12] onboarding enviados` (id 100249), chave = telefone |

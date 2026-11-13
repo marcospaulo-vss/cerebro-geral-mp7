@@ -2,11 +2,19 @@
 tipo: copy
 projeto: jrp-07-2026-12
 canal: e-mail (ActiveCampaign)
-status: rascunho, aguardando aprovação
+status: versão simples no AC (automação 13, inativa) desde 13/11; versão longa abaixo fica como opção
 atualizado: 2026-11-13
 ---
 
 # Onboarding · E-mail
+
+## No ar no AC (versão simples, pedido do Marcos Paulo em 13/11)
+
+Automação **13** `[jrp-07-2026-12] ONBOARDING` (inativa): entrou na lista 6 → tag 30 → webhook do Make → e-mail (campanha 102, mensagem 77). HTML em `copy/email/html/onboarding_v1.html`. Remetente: Alessandro Lima Pires · alimapiresadv@gmail.com. Assunto: "Inscrição confirmada: Jornada da Revolução Patrimonial". Pré-cabeçalho: "Falta 1 passo: entre no grupo VIP para receber os links das lives." Texto curto com a agenda e um botão só, **ENTRAR NO GRUPO VIP** → `https://sndflw.com/i/jornadarevolucao?utm_source=email&utm_medium=onboarding&utm_campaign=jrp-07-2026-12`.
+
+Atenção: o HTML foi gravado pela API. Se alguém abrir esse e-mail no editor visual do AC e salvar, o editor pode voltar ao modelo que a IA do AC gerou (com foto de banco de imagens e botão sem link). Editar só pelo código.
+
+## Versão longa (opção, não usada)
 
 Voltar: [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/README|JRP dezembro]]. Modelo: onboarding do ATM 2 da Dra. Elaine.
 

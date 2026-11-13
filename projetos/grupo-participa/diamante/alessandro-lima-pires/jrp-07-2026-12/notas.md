@@ -19,3 +19,5 @@ atualizado: 2026-11-13
 | manhã | Todos | Copies de onboarding (e-mail, API, grupo) em `copy/`, aguardando aprovação | PENDENTE |
 | tarde | API | ManyChat: tag `[jrp-07-2026-12] lead` (101706086) criada | FEITO |
 | tarde | API | Make: webhook, data store anti-reenvio e cenário 5042874 criados na pasta do ALP, **inativo**. Falta: `flow_ns` do fluxo, teste com o 1203 e o webhook na automação do AC | PENDENTE |
+| tarde | E-mail | Automação 13 `[jrp-07-2026-12] ONBOARDING` criada no AC do ALP (lista 6 → tag 30 → webhook do Make → e-mail), **inativa**. O e-mail gerado pela IA do AC veio com foto de banco de imagens e botão sem link; o corpo foi trocado pela API pelo HTML simples (`copy/email/html/onboarding_v1.html`), remetente "Alessandro Lima Pires" | FEITO |
+| tarde | API | Fluxo e template no ManyChat: a API não cria; montar no painel | PENDENTE |
