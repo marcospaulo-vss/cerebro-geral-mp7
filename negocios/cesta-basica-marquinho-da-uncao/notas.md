@@ -52,3 +52,4 @@ atualizado: 2026-11-11
 - Arte `marca/pecas-produtos/promo/biscoitos-promo-story.png`, montada com as fotos de embalagem que ele mandou (fundo removido), em `marca/promo-biscoitos/`.
 - Preços: Amanteigado R$ 12; Cheetos 5 por R$ 10; Skiny/Fofura/Fandangos 5 por R$ 10; Pipoca 5 por R$ 10; Piraquê recheado 3 por R$ 10; Piraquê salgadinho 3 por R$ 10.
 - A conferir: Ruffles, Doritos e wafer aparecem na foto mas não têm preço; as fotos da Elma Chips têm marca d'água "DESIGNI" fraca do banco de imagens.
+- 14/11 (tarde): embalagens refeitas no Artlist (GPT Image 2.6, 2K, fundo transparente, sem marca d'água), 1.600 créditos, pasta "Cesta Marquinho". Arte de status refeita com elas.
