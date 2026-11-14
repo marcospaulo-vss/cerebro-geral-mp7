@@ -51,6 +51,7 @@ body{font-family:Poppins,sans-serif;color:var(--tinta);-webkit-font-smoothing:an
 .tags{display:flex;flex-wrap:wrap}
 .tags span{background:var(--am);color:var(--tinta);font-weight:700;border-radius:999px}
 .selo{position:absolute;display:grid;place-items:center;text-align:center;border-radius:50%;background:#fff;color:var(--vm);font-weight:900;text-transform:uppercase;box-shadow:0 10px 24px rgba(120,60,0,.25);transform:rotate(-10deg);line-height:1}
+.mc{font-family:Anton,sans-serif;font-weight:400;color:var(--vm);text-transform:uppercase;letter-spacing:.03em;font-size:.82em;margin-left:.35em;white-space:nowrap}
 .selo b{font-family:Anton;font-weight:400;display:block;color:var(--tinta)}
 </style></head><body>
 <div id="app"></div>
@@ -66,14 +67,14 @@ const IC={
 };
 const ic=(k,w)=>IC[k].replace(/W/g,w);
 const P={
- cesta:{chip:'⭐ A mais pedida',t:'Cesta <em>Básica</em>',s:'+ Kit Limpeza completo',img:'img/cesta.png',av:'331',pz:'380',selo:['30','itens'],
+ cesta:{chip:'⭐ A mais pedida',t:'Cesta <em>Básica</em>',s:'+ Kit Limpeza completo',img:'img/cesta.png',av:'340',pz:'380',selo:['30','itens'],
   grupos:[['Alimentos','20 itens',[
-   '10 kg de açúcar refinado','15 kg de arroz branco ou parboilizado','1 kg de feijão carioquinha','4 kg de feijão preto','4 óleos de soja 900 ml','1 kg de sal refinado','1 kg de farinha de trigo ou fubá','1 kg de farinha de mesa','1 kg de macarrão espaguete','500 g de macarrão parafuso','1 carne seca P ou linguiça P','500 g de café em pó','2 miojos ou sucos','1 tempero alho e sal','1 molho de tomate','1 biscoito cream cracker','1 goiabada','2 maioneses','1 Nescau 400 g','1 leite em pó']],
+   '10 kg de açúcar refinado','15 kg de arroz branco ou parboilizado|Ouro ou Princesa','1 kg de feijão carioquinha','4 kg de feijão preto','4 óleos de soja 900 ml','1 kg de sal refinado','1 kg de farinha de trigo ou fubá','1 kg de farinha de mesa','1 kg de macarrão espaguete','500 g de macarrão parafuso','1 carne seca P ou linguiça P','500 g de café em pó','2 miojos ou sucos','1 tempero alho e sal','1 molho de tomate','1 biscoito cream cracker','1 goiabada','2 maioneses','1 Nescau 400 g','1 leite em pó']],
   ['Kit limpeza','10 itens',[
    '2 papel higiênico (4 un.)','1 sabão em pó','1 detergente 500 ml','3 sabonetes 90 g','1 lã de aço','1 creme dental','1 sabão pastoso','2 amaciantes','2 desinfetantes','1 vinagre']]]},
- churrasco:{chip:'🔥 Fim de semana',t:'Kit <em>Churrasco</em>',s:'Com picanha · 12 itens',img:'img/churrasco.png',av:'252',pz:'290',selo:['12','itens'],
+ churrasco:{chip:'🔥 Fim de semana',t:'Kit <em>Churrasco</em>',s:'Com picanha · 12 itens',img:'img/churrasco.png',av:'270',pz:'300',selo:['12','itens'],
   grupos:[['O que vem','',[[1,'Peça de picanha'],[2,'Coxinhas da asa'],[2,'Linguiças toscanas'],[1,'Coração de frango'],[1,'Queijo coalho'],[1,'Pão de alho'],[1,'Salsichão'],[1,'Carne suína'],[1,'Sal grosso'],[1,'Carvão']]]]},
- carne:{chip:'🥩 Tamanho GG',t:'Kit <em>Carne</em> GG',s:'Carne e frango para o mês · 17 itens',img:'img/carne.png',av:'226',pz:'260',selo:['17','itens'],
+ carne:{chip:'🥩 Tamanho GG',t:'Kit <em>Carne</em> GG',s:'Carne e frango para o mês · 17 itens',img:'img/carne.png',av:'240',pz:'270',selo:['17','itens'],
   grupos:[['O que vem','',[[1,'Alcatra 800 g'],[2,'Batatas 400 g'],[2,'Bandejas de coxa'],[1,'Bandeja de peito'],[1,'Frango a passarinho'],[1,'Frangão grande'],[1,'Hambúrguer'],[1,'Carne suína'],[1,'Mista fina'],[2,'Salsichas'],[1,'Mortadela'],[1,'Margarina 500 g'],[1,'Tekitos'],[1,'Linguiça toscana']]]]},
  combo:{chip:'💰 Combo completo',t:'Cesta <em>+ Carne</em>',s:'Cesta + Limpeza + Kit Carne GG',img:'img/cesta.png',img2:'img/carne.png',av:'557',pz:'640',selo:['47','itens'],
   grupos:[['O que vem','',[[20,'Itens de alimentos da Cesta Básica'],[10,'Itens do Kit Limpeza'],[17,'Itens do Kit Carne GG']]]],
@@ -85,10 +86,11 @@ const P={
 };
 const q=new URLSearchParams(location.search),k=q.get('p'),f=q.get('f'),d=P[k];
 const nItens=d.grupos.reduce((a,g)=>a+g[2].length,0), longo=nItens>16;
+const mc=t=>{const[n,m]=String(t).split('|');return m?`<span>${n}<span class="mc">${m}</span></span>`:n};
 function lista(fs,gap,cols,bul){return d.grupos.map(g=>`<h3 style="font-size:${fs*.92}px;margin:${gap*.6}px 0 ${gap*.7}px">${g[0]}${g[1]?` <b>· ${g[1]}</b>`:''}</h3>
  <ul class="lst" style="grid-template-columns:repeat(${cols},1fr);gap:${gap*.55}px ${gap*1.2}px;font-size:${fs}px">${g[2].map(it=>Array.isArray(it)
- ?`<li style="gap:${fs*.5}px"><span class="q" style="width:${bul}px;height:${bul}px;font-size:${bul*.5}px">${it[0]}</span>${it[1]}</li>`
- :`<li style="gap:${fs*.45}px"><span class="ck" style="width:${bul}px;height:${bul}px">${ic('ok',bul*.62)}</span>${it}</li>`).join('')}</ul>`).join('')}
+ ?`<li style="gap:${fs*.5}px"><span class="q" style="width:${bul}px;height:${bul}px;font-size:${bul*.5}px">${it[0]}</span>${mc(it[1]+(it[2]?'|'+it[2]:''))}</li>`
+ :`<li style="gap:${fs*.45}px"><span class="ck" style="width:${bul}px;height:${bul}px">${ic('ok',bul*.62)}</span>${mc(it)}</li>`).join('')}</ul>`).join('')}
 function tags(fs){return d.tags?`<div class="tags" style="gap:${fs*.5}px;margin-top:${fs*.9}px">${d.tags.map(t=>`<span style="font-size:${fs}px;padding:${fs*.35}px ${fs*.8}px">${t}</span>`).join('')}</div>`:''}
 function combo(H){return `<div class="hero" style="height:${H};position:relative;width:100%"><img src="${d.img2}" style="width:64%;max-height:70%;object-fit:contain;position:absolute;right:0;top:4%"><img src="${d.img}" style="width:66%;max-height:80%;object-fit:contain;object-position:left bottom;position:absolute;left:0;bottom:0"></div>`}
 function heroFill(){return d.img2?`<div style="position:absolute;inset:0">${hero(0,1)}</div>`:`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><img src="${d.img}" style="max-height:100%;max-width:100%;filter:drop-shadow(0 26px 30px rgba(110,50,0,.32)) drop-shadow(0 4px 6px rgba(110,50,0,.18))"></div>`}
