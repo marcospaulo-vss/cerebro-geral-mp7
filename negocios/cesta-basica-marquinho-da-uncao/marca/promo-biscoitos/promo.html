@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800;900&display=block" rel="stylesheet">
+<style>
+:root{--am:#FECE04;--am2:#FFE45A;--vm:#E8360F;--vm2:#C42A08;--tinta:#3A1606;--zap:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;color:var(--tinta);background:var(--am);-webkit-font-smoothing:antialiased}
+.cv{position:relative;overflow:hidden;width:1080px;height:1920px;display:flex;flex-direction:column;background:
+ radial-gradient(ellipse 75% 32% at 50% 40%,#FFF4B8 0%,rgba(255,244,184,0) 70%),
+ radial-gradient(circle at 50% 40%,var(--am2) 0%,var(--am) 55%,#F7BF00 100%)}
+.cv:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.35) 1.6px,transparent 1.8px);background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 30%,transparent 75%,#000 100%);opacity:.55}
+.cv>*{position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;padding:80px 56px 0}
+.logo{width:300px;background:var(--am);border:7px solid #fff;border-radius:30px;box-shadow:0 14px 30px rgba(120,60,0,.22);overflow:hidden}
+.logo img{display:block;width:100%}
+.selo{width:210px;height:210px;border-radius:50%;background:var(--vm);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(8deg);box-shadow:0 14px 30px rgba(150,30,0,.3);border:6px solid #fff}
+.selo b{display:block;font-family:Anton;font-weight:400;font-size:62px;line-height:.95}
+.selo small{font-weight:800;font-size:22px;letter-spacing:.08em;text-transform:uppercase}
+.tit{text-align:center;margin-top:8px}
+.tit h1{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:118px;line-height:1.02;color:var(--tinta)}
+.tit h1 em{font-style:normal;color:var(--vm)}
+.tit p{font-weight:700;font-size:32px;margin-top:4px;color:rgba(58,22,6,.85)}
+.hero{position:relative;height:640px;margin:0 0 14px;flex:none}
+.hero img{position:absolute;filter:drop-shadow(0 22px 22px rgba(110,50,0,.32)) drop-shadow(0 3px 5px rgba(110,50,0,.2))}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:0 50px}
+.it{background:#fff;border-radius:28px;box-shadow:0 14px 30px rgba(120,60,0,.18);display:flex;align-items:center;gap:18px;padding:18px 22px;min-height:128px}
+.it .tx{flex:1;min-width:0}
+.it .n{font-weight:800;font-size:27px;line-height:1.12}
+.it .s{font-weight:600;font-size:20px;color:rgba(58,22,6,.65);margin-top:4px;line-height:1.2}
+.pr{flex:none;background:linear-gradient(160deg,var(--vm),var(--vm2));color:#fff;border-radius:22px;padding:10px 16px;text-align:center;min-width:150px}
+.pr small{display:block;font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+.pr b{display:block;font-family:Anton;font-weight:400;font-size:54px;line-height:1}
+.pr b i{font-style:normal;font-family:Poppins;font-weight:800;font-size:24px;vertical-align:top;margin-right:3px;position:relative;top:8px}
+.rod{margin-top:auto;background:linear-gradient(180deg,#F04A1C 0%,var(--vm) 100%);color:#fff;padding:30px 56px 84px;display:flex;flex-direction:column;gap:18px}
+.r1{display:flex;align-items:center;justify-content:space-between}
+.zap{display:inline-flex;align-items:center;gap:20px;background:var(--zap);border-radius:999px;padding:16px 42px 16px 22px;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.zap small{display:block;font-weight:600;font-size:21px;letter-spacing:.08em;text-transform:uppercase}
+.zap .num{font-size:46px;white-space:nowrap}
+.ent{color:var(--am);font-weight:800;font-size:26px;text-transform:uppercase;letter-spacing:.05em;text-align:right;line-height:1.3}
+.nt{text-align:center;font-size:20px;opacity:.8;font-weight:500}
+</style></head><body>
+<div class="cv">
+ <div class="top"><div class="logo"><img src="../modelo-pecas/img/logo.png"></div>
+  <div class="selo"><div><small>Promoção</small><b>R$ 10</b><small>leva vários</small></div></div></div>
+ <div class="tit"><h1>Biscoitos na <em>Promoção</em></h1><p>Lanche da semana com preço de atacado</p></div>
+ <div class="hero">
+  <img src="img/ruffles.png"   style="height:360px;left:30px;top:10px;transform:rotate(-9deg)">
+  <img src="img/cheetos.png"   style="height:310px;left:240px;top:0px;transform:rotate(-3deg)">
+  <img src="img/doritos.png"   style="height:300px;left:520px;top:4px;transform:rotate(4deg)">
+  <img src="img/fofura.png"    style="height:360px;left:790px;top:16px;transform:rotate(9deg)">
+  <img src="img/fandangos.png" style="height:250px;left:70px;top:235px;transform:rotate(-7deg)">
+  <img src="img/wafer.png"     style="width:320px;left:340px;top:250px;transform:rotate(-3deg)">
+  <img src="img/presuntinho.png" style="height:280px;left:650px;top:200px;transform:rotate(6deg)">
+  <img src="img/pipoca.png"    style="height:220px;left:870px;top:290px;transform:rotate(10deg)">
+  <img src="img/piraque-morango.png" style="width:440px;left:60px;top:470px;transform:rotate(-3deg)">
+  <img src="img/piraque-chocolate.png" style="width:440px;left:560px;top:475px;transform:rotate(3deg)">
+ </div>
+ <div class="grid">
+  <div class="it"><div class="tx"><div class="n">Biscoito Amanteigado</div><div class="s">o pacote</div></div><div class="pr"><small>só</small><b><i>R$</i>12</b></div></div>
+  <div class="it"><div class="tx"><div class="n">Cheetos</div><div class="s">salgadinho</div></div><div class="pr"><small>5 por</small><b><i>R$</i>10</b></div></div>
+  <div class="it"><div class="tx"><div class="n">Skiny, Fofura e Fandangos</div><div class="s">pode misturar</div></div><div class="pr"><small>5 por</small><b><i>R$</i>10</b></div></div>
+  <div class="it"><div class="tx"><div class="n">Pipoca doce</div><div class="s">crocante caramelizada</div></div><div class="pr"><small>5 por</small><b><i>R$</i>10</b></div></div>
+  <div class="it"><div class="tx"><div class="n">Piraquê Recheado</div><div class="s">chocolate ou morango</div></div><div class="pr"><small>3 por</small><b><i>R$</i>10</b></div></div>
+  <div class="it"><div class="tx"><div class="n">Piraquê Salgadinho</div><div class="s">presuntinho</div></div><div class="pr"><small>3 por</small><b><i>R$</i>10</b></div></div>
+ </div>
+ <div class="rod"><div class="r1">
+  <div class="zap"><svg viewBox="0 0 32 32" width="66" height="66"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.2-.6-6-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.6 10.6 0 0 1-1.7-5.7C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6.4-.6c.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+   <div><small>Peça pelo WhatsApp</small><div class="num">{{WHATSAPP}}</div></div></div>
+  <div class="ent">Entrega grátis<br><span style="color:#fff;font-size:22px;font-weight:600;text-transform:none;letter-spacing:0">Dinheiro · Pix · Cartão</span></div></div>
+  <div class="nt">Promoção válida enquanto durar o estoque · Nilópolis e região</div></div>
+</div></body></html>

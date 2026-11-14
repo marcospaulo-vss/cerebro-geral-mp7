@@ -47,3 +47,8 @@ atualizado: 2026-11-11
 - Preços (à vista / a prazo): Cesta+Limpeza 340/380, Kit Carne GG 240/270, Kit Churrasco 270/300. Peças de status e feed refeitas.
 - O modelo agora aceita marca no item (`item|Marca`), em letra vermelha ao lado, como na arte antiga ("Ouro ou Princesa" no arroz). Só o arroz tem marca confirmada.
 - Combo Cesta + Carne ficou em 557/640 (preço antigo); com os novos, a soma seria 580/650. Falta ele definir.
+
+## 14/11/2026 — promoção de biscoitos (status)
+- Arte `marca/pecas-produtos/promo/biscoitos-promo-story.png`, montada com as fotos de embalagem que ele mandou (fundo removido), em `marca/promo-biscoitos/`.
+- Preços: Amanteigado R$ 12; Cheetos 5 por R$ 10; Skiny/Fofura/Fandangos 5 por R$ 10; Pipoca 5 por R$ 10; Piraquê recheado 3 por R$ 10; Piraquê salgadinho 3 por R$ 10.
+- A conferir: Ruffles, Doritos e wafer aparecem na foto mas não têm preço; as fotos da Elma Chips têm marca d'água "DESIGNI" fraca do banco de imagens.
