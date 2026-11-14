@@ -11,7 +11,7 @@ Pedido do Marcos Paulo (14/11, 11h): mensageria dos grupos atuais do PB (VIP e G
 - Fora da copy de propósito: preço, "as 20 primeiras famílias com os especialistas" e "as 30 primeiras escolhem o especialista" (as vagas podem já ter acabado; só entra se confirmado).
 - `[LINK_SUPORTE]`: o WhatsApp do botão "Falar no WhatsApp" da página da Sessão (equipe comercial), usado nos docs do Drive. O número não entra no repositório (trava do cérebro). **A confirmar com o link de suporte da Clint.**
 - Proibido: "aula", "transmissão", dizer que é a Dra. Elaine, "de R$ X por R$ Y".
-- Status: REVISÃO. Nada sai sem ordem do Marcos Paulo.
+- Status: AGENDADO (14/11 11h20, ordem do Marcos Paulo: "agende tudo nos grupos, mande primeiro no contingência"). Teste das 6 no Contingencia 11h15 (2536), ok.
 
 | Dia | Hora | Peça | Motivo para garantir a sessão |
 |---|---|---|---|
