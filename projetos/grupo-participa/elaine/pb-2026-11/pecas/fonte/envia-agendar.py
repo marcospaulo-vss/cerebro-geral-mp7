@@ -3,7 +3,7 @@ A lista é lida na hora da aba 'Não agendaram' da planilha PB - Agendamentos (n
 Uso: python3 -I envia-agendar.py --contar | --teste | --envio <pasta fora do git>"""
 import json, os, re, subprocess, sys, time, urllib.request, urllib.error
 IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']; IB = IB if IB.startswith('http') else 'https://' + IB
-FROM, NOME, BULK = '5521999871864', 'pb_2026_11_sv_agendar_u1', 'pb-2026-11-sv-agendar'
+FROM, NOME, BULK = '5521999871864', 'pb_2026_11_sv_agendar_u1', os.environ.get('BULK', 'pb-2026-11-sv-agendar')
 IMG = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/pb_agende_sessao.jpg'
 TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
 PLAN = '1JP8zu6sa70_coCpRda6iFRap9HPdnQXrwUS8VN8qS2Y'
