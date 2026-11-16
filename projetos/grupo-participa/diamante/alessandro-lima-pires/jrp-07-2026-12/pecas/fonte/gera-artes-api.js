@@ -1,5 +1,5 @@
 // Artes do onboarding da API (ManyChat) da Jornada da Revolução Patrimonial.
-// v3 (16/11): pouca foto do Alessandro. 3 artes no modelo do onboarding do ATM Elaine (98% concluída):
+// v4 (16/11): despoluídas, só título, a peça principal e o botão. v3: pouca foto do Alessandro. 3 artes no modelo do onboarding do ATM Elaine (98% concluída):
 //   inscricao (única com a foto dele), grupo (celular com o convite do grupo e a foto do grupo), ebook (capa + o que recebe + 3 passos).
 // Uso: node gera-artes-api.js <pasta-das-fotos> <foto-do-grupo.jpg> <pasta-de-saída>
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
@@ -18,69 +18,36 @@ h1 em{font-style:normal;color:#E6C565}
 const head = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet"><style>${css}`;
 const RODAPE = 'LIVES AO VIVO · 19H30 (BRASÍLIA) · A PARTIR DE 23/11';
 
-// 1) Inscrição confirmada (template / mensagem 1): a única com a foto do Alessandro
+// v4: cada arte tem só um título, a peça principal e um botão. Sem barra, sem listas, sem rodapé.
+const fim = `</body></html>`;
+const titulo = (t, top) => `<h1 style="position:absolute;left:0;right:0;top:${top}px;font-size:92px">${t}</h1>`;
+const botao = (t, bottom) => `<div class="cta" style="position:absolute;left:50%;transform:translateX(-50%);bottom:${bottom}px;font-size:40px;padding:26px 60px;white-space:nowrap">${t}</div>`;
+
 const inscricao = `${head}
-.foto{position:absolute;left:50%;top:60px;transform:translateX(-50%);width:760px;height:760px;background:url('file://${path.join(fotos, 'r12.jpg')}') 50% 8%/cover no-repeat;
--webkit-mask-image:radial-gradient(circle 390px at 50% 50%,#000 92%,transparent 100%)}
-.anel{position:absolute;left:146px;top:56px;width:788px;height:788px;border-radius:50%;border:4px solid rgba(212,175,55,.75)}
-.txt{position:absolute;left:0;right:0;top:868px}
-</style></head><body><div class="top"></div><div class="anel"></div><div class="foto"></div>
-<div class="txt"><div class="kick">SUA INSCRIÇÃO ESTÁ 98% CONCLUÍDA</div><div class="barra"><i></i></div>
-<h1 style="font-size:76px;margin-top:26px">Falta só 1 passo:<br><em>entre no grupo.</em></h1>
-<div style="height:26px"></div><div class="cta">Toque em "Quero o link" ↓</div></div>
-<div class="rod">${RODAPE}</div></body></html>`;
+.foto{position:absolute;left:50%;top:150px;transform:translateX(-50%);width:700px;height:700px;border-radius:50%;background:url('file://${path.join(fotos, 'r12.jpg')}') 50% 14%/cover no-repeat;box-shadow:0 0 0 5px rgba(212,175,55,.85),0 30px 80px rgba(0,0,0,.55)}
+</style></head><body><div class="foto"></div>
+${titulo('Falta só <em>1 passo.</em>', 920)}${botao('QUERO O LINK ↓', 130)}${fim}`;
 
-// 2) Grupo (mensagens 1, 2, 3 e 5): celular com o convite do grupo, foto do grupo em destaque
 const grupo = `${head}
-.cel{position:absolute;left:50%;top:300px;transform:translateX(-50%);width:520px;height:760px;border-radius:64px;background:#0b141a;border:14px solid #1f2633;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 2px #3a4560}
-.notch{position:absolute;left:50%;top:14px;transform:translateX(-50%);width:150px;height:30px;border-radius:20px;background:#1f2633}
-.av{margin:96px auto 0;width:250px;height:250px;border-radius:50%;background:url('file://${fotoGrupo}') center/cover;box-shadow:0 0 0 6px rgba(212,175,55,.8)}
-.nome{margin-top:30px;text-align:center;font-weight:800;font-size:31px;color:#e9edef;padding:0 30px;line-height:1.2}
-.sub{margin-top:12px;text-align:center;font-size:22px;color:#8696a0;font-weight:600}
-.conv{margin:22px 34px 0;text-align:center;font-size:21px;color:#aebac1;line-height:1.4}
-.btn{position:absolute;left:40px;right:40px;bottom:46px;height:84px;border-radius:50px;background:#25D366;color:#0b141a;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
-.mao{position:absolute;right:250px;top:1000px;font-size:96px;transform:rotate(-12deg);filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
-</style></head><body><div class="top"></div>
-<div style="position:absolute;left:0;right:0;top:70px"><div class="kick">O LINK DE CADA LIVE SAI SÓ AQUI</div>
-<h1 style="font-size:78px;margin-top:22px">Entre no <em>grupo oficial.</em></h1></div>
-<div class="cel"><div class="notch"></div><div class="av"></div>
-<div class="nome">Jornada da Revolução Patrimonial</div><div class="sub">Grupo · Convite do WhatsApp</div>
-<div class="conv">Só eu e a minha equipe enviamos mensagens. Os links das lives chegam aqui primeiro.</div>
-<div class="btn">Entrar no grupo</div></div><div class="mao">👆</div>
-<div class="rod" style="bottom:80px">${RODAPE}</div>
-<div class="rod" style="bottom:36px;color:#E6C565">TOQUE EM "ENTRAR NO GRUPO", NA MENSAGEM ABAIXO</div></body></html>`;
+.cel{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:500px;height:600px;border-radius:60px;background:#0b141a;border:12px solid #1f2633;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.av{margin:90px auto 0;width:260px;height:260px;border-radius:50%;background:url('file://${fotoGrupo}') center/cover}
+.nome{margin-top:34px;text-align:center;font-weight:800;font-size:32px;color:#e9edef;padding:0 34px;line-height:1.2}
+.btn{position:absolute;left:40px;right:40px;bottom:46px;height:86px;border-radius:50px;background:#25D366;color:#0b141a;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+</style></head><body>${titulo('Entre no <em>grupo.</em>', 110)}
+<div class="cel"><div class="av"></div><div class="nome">Jornada da Revolução Patrimonial</div><div class="sub" style="text-align:center;margin-top:12px;font-size:23px;color:#8696a0;font-weight:600">Grupo oficial · WhatsApp</div></div>
+${botao('ENTRAR NO GRUPO ↓', 110)}${fim}`;
 
-// 3) E-book (mensagem 4): capa do e-book + o que recebe + como receber
 const ebook = `${head}
-.capa{position:absolute;left:96px;top:330px;width:400px;height:560px;border-radius:8px 18px 18px 8px;background:linear-gradient(160deg,#16274a,#0b1529);border:2px solid #3a4a6e;
-box-shadow:-16px 0 0 #0a1222,26px 30px 60px rgba(0,0,0,.6);transform:perspective(1400px) rotateY(14deg);padding:44px 38px;display:flex;flex-direction:column}
-.capa .t1{font-weight:800;font-size:19px;letter-spacing:4px;color:#E6C565}
-.capa .n{font-family:'Playfair Display',serif;font-weight:900;font-size:170px;line-height:.9;background:${ouro};-webkit-background-clip:text;color:transparent;margin-top:26px}
-.capa .t2{font-family:'Playfair Display',serif;font-weight:900;font-size:40px;line-height:1.1;margin-top:8px}
-.capa .t3{font-size:21px;line-height:1.35;color:#c9d0dd;margin-top:16px;font-weight:600}
-.capa .a{margin-top:auto;font-weight:700;font-size:18px;letter-spacing:2px;color:#9aa3b5;border-top:2px solid #2c3a5a;padding-top:16px}
-.selo{position:absolute;left:400px;top:300px;width:150px;height:150px;border-radius:50%;background:${ouro};color:#0d1424;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:24px;line-height:1.1;transform:rotate(12deg);box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.lado{position:absolute;left:580px;right:70px;top:340px}
-.lado h3{font-weight:800;font-size:22px;letter-spacing:4px;color:#E6C565;margin-bottom:22px}
-.it{display:flex;gap:14px;font-size:26px;line-height:1.3;font-weight:600;margin-bottom:22px}.it b{color:#E6C565;font-size:28px}
-.passos{position:absolute;left:96px;right:96px;top:960px;display:flex;gap:16px}
-.ps{flex:1;background:rgba(255,255,255,.04);border:2px solid #2c3650;border-radius:16px;padding:18px 18px}
-.ps b{display:block;font-family:'Playfair Display',serif;font-size:40px;color:#E6C565;line-height:1}
-.ps span{display:block;margin-top:8px;font-size:21px;line-height:1.3;font-weight:600}
-</style></head><body><div class="top"></div>
-<div style="position:absolute;left:0;right:0;top:64px"><div class="kick">UM PRESENTE PARA VOCÊ</div>
-<h1 style="font-size:72px;margin-top:20px">Responda em 2 minutos<br>e <em>ganhe o e-book.</em></h1></div>
-<div class="capa"><div class="t1">E-BOOK GRATUITO</div><div class="n">5</div><div class="t2">problemas que você evita</div>
-<div class="t3">ao fazer uma estrutura patrimonial</div><div class="a">ALESSANDRO LIMA PIRES</div></div>
-<div class="selo">GRÁTIS<br>NA HORA</div>
-<div class="lado"><h3>O QUE VOCÊ RECEBE</h3>
-<div class="it"><b>✓</b>Os 5 problemas que uma estrutura patrimonial evita para a sua família</div>
-<div class="it"><b>✓</b>Leitura rápida, em PDF, para ler antes das lives</div>
-<div class="it"><b>✓</b>Uma Jornada preparada para a sua realidade</div></div>
-<div class="passos"><div class="ps"><b>1</b><span>Responda à pesquisa (sem nome, telefone ou e-mail)</span></div>
-<div class="ps"><b>2</b><span>Toque em Enviar, no final</span></div>
-<div class="ps"><b>3</b><span>O link do e-book aparece na hora</span></div></div>
-<div class="rod" style="color:#E6C565">TOQUE EM "QUERO O E-BOOK", NA MENSAGEM ABAIXO</div></body></html>`;
+.capa{position:absolute;left:50%;top:300px;width:480px;height:660px;margin-left:-240px;border-radius:8px 20px 20px 8px;background:linear-gradient(160deg,#16274a,#0b1529);border:2px solid #3a4a6e;
+box-shadow:-18px 0 0 #0a1222,30px 34px 70px rgba(0,0,0,.6);transform:perspective(1600px) rotateY(-12deg);padding:54px 46px;display:flex;flex-direction:column}
+.capa .n{font-family:'Playfair Display',serif;font-weight:900;font-size:230px;line-height:.85;background:${ouro};-webkit-background-clip:text;color:transparent}
+.capa .t2{font-family:'Playfair Display',serif;font-weight:900;font-size:50px;line-height:1.08;margin-top:14px}
+.capa .t3{font-size:27px;line-height:1.3;color:#c9d0dd;margin-top:16px;font-weight:600}
+.capa .a{margin-top:auto;font-weight:700;font-size:19px;letter-spacing:3px;color:#9aa3b5}
+.selo{position:absolute;left:720px;top:270px;width:150px;height:150px;border-radius:50%;background:${ouro};color:#0d1424;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:30px;transform:rotate(12deg);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+</style></head><body>${titulo('Seu <em>e-book.</em>', 110)}
+<div class="capa"><div class="n">5</div><div class="t2">problemas que você evita</div><div class="t3">ao fazer uma estrutura patrimonial</div><div class="a">ALESSANDRO LIMA PIRES</div></div>
+<div class="selo">GRÁTIS</div>${botao('QUERO O E-BOOK ↓', 110)}${fim}`;
 
 fs.mkdirSync(saida, { recursive: true });
 for (const [id, doc] of Object.entries({ jrp_api_inscricao: inscricao, jrp_api_grupo: grupo, jrp_api_ebook: ebook })) {

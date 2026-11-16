@@ -43,7 +43,7 @@ Tags e campos já criados no ManyChat do ALP em 16/11 (pela API):
 
 Não usei os campos antigos `entrou_grupo` e `preencheu-formulario`: eles já têm valores de maio e misturariam os eventos.
 
-## Artes (v3, 16/11, 1080x1350, em `copy/api/imagens/`)
+## Artes (v4 despoluída; v3 em 16/11, 1080x1350, em `copy/api/imagens/`)
 
 Pouca foto do Alessandro (pedido do MP): só a arte da inscrição tem a foto dele. Modelo: onboarding do ATM Elaine ("98% concluída").
 
