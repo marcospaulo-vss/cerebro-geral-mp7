@@ -25,6 +25,9 @@ T = {
  # texto neutro ("continua de pé", sem "de ontem") para servir também à RETRO-R24 de quinta, como o painel sugere
  '01_r24': ('UTILITY', True, PERFIL,
   '{{1}}, o seu fluxograma ficou aqui, com os 18 passos da holding familiar, do primeiro contato até a entrega.\n\nE a minha pergunta continua de pé: ' + PERG),
+ # 01_r24b: texto exato do painel (com "de ontem"); a 01_r24 tinha tirado "de ontem" sem ordem e fica fora de uso
+ '01_r24b': ('UTILITY', True, PERFIL,
+  '{{1}}, o seu fluxograma ficou aqui, com os 18 passos da holding familiar, do primeiro contato até a entrega.\n\nE a minha pergunta de ontem continua de pé: ' + PERG),
  '01_r48': ('MARKETING', False, PERFIL,
   '{{1}}, esta é a minha última mensagem sobre o fluxograma.\n\nEm outubro o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu, e ela muda a conversa com as famílias em 2027.\n\nSe quiser que eu te conte, toque na opção que mais combina com você.'),
  'jt01_r24': ('MARKETING', False, RAMO,
