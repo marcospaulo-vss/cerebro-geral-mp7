@@ -134,7 +134,10 @@ const ARTES = {
   // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
   ht33_grupo_meteorico: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
     pill: 'OPORTUNIDADE 2027', data: '13<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
-  // Foto do grupo do Meteórico 2 ("A PORTA DO ITBI", quarta 18/11 9h). Sem a logo: nada de Holding Total antes de quarta 9h.
+  // Foto do grupo do meteórico para o M2: a mesma do M1, só com a data trocada (pedido dele, 16/11).
+  ht33_grupo_meteorico_1811: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
+    pill: 'OPORTUNIDADE 2027', data: '18<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
+  // Proposta não usada: "A PORTA DO ITBI" sem a logo (16/11). Ele preferiu só trocar a data.
   ht33_grupo_m2_itbi: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
     pill: 'QUARTA · 9H', titulo: 'A PORTA<br><span class="ita" style="font-size:96px">do ITBI</span>', marcaT: 180,
     data: '18<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
