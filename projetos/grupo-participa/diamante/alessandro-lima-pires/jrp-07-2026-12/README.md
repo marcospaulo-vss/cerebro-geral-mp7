@@ -60,7 +60,7 @@ Contas do SendFlow na campanha: DISPARO 2 (final 8317, Business), DISPARO 3 (fin
 
 ## Pendências de informação
 
-- Link da página de captura e do formulário do presente; qual é a isca.
+- Link da página de captura. (Isca e formulário recebidos em 16/11: [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/formulario]].)
 - Foto do grupo e identidade visual.
 - Plataforma da transmissão.
 - Datas exatas da captação e dos lembretes.

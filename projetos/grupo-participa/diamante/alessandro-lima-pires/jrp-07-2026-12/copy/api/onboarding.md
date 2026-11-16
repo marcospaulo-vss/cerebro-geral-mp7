@@ -58,11 +58,11 @@ Reserva `_u2` (sem 1ª pessoa, a mais neutra):
 
 ## Mensagem 3 · o presente (último CTA)
 
-> E como eu prometi, tem um presente para você: *[NOME DA ISCA]*.
+> E como eu prometi, tem um presente para você: o e-book *5 problemas que você evita ao fazer uma estrutura patrimonial*.
 >
-> É só preencher este formulário rapidinho que eu libero na hora:
+> Responda a esta pesquisa (leva uns 2 minutos e não pede seus dados). No final, o link do e-book aparece na hora:
 >
-> 👉 [LINK DO FORMULÁRIO]
+> 👉 https://forms.gle/AiL1bNjU44RwbJ2T7
 >
 > Fique com Deus, um forte abraço.
 > Alessandro Lima Pires

@@ -30,7 +30,7 @@ Voltar: [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12
 > Um forte abraço,
 > Alessandro Lima Pires
 
-Quando a isca chegar, entra logo depois da 1ª linha: `🎁 O seu presente: [NOME DA ISCA]. Preencha o formulário e receba na hora: [LINK DO FORMULÁRIO]`
+Linha da isca (entra logo depois da 1ª linha da descrição; ainda não aplicada no grupo, aguarda aprovação): `🎁 O seu presente: o e-book "5 problemas que você evita ao fazer uma estrutura patrimonial". Responda à pesquisa e receba na hora: https://forms.gle/AiL1bNjU44RwbJ2T7`. Detalhes do formulário em [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/formulario]].
 
 ## Mensagem de boas-vindas (fixar no topo)
 
@@ -38,7 +38,7 @@ Quando a isca chegar, entra logo depois da 1ª linha: `🎁 O seu presente: [NOM
 >
 > Aqui é o Alessandro Lima Pires. Que alegria ter você aqui.
 >
-> 🎁 *Tem um presente para você:* toque no nome do grupo, lá em cima, e abra a *descrição*. O link do formulário está lá. Preencha e receba na hora.
+> 🎁 *Tem um presente para você:* toque no nome do grupo, lá em cima, e abra a *descrição*. O link da pesquisa está lá. Responda e receba o e-book na hora.
 >
 > *Como funciona este grupo:*
 >
