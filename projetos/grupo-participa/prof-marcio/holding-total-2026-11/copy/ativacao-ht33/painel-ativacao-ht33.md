@@ -5,7 +5,7 @@ atualizado: 2026-11-16
 
 # Ativação HT33 · aba "Ativação HT33" do painel de envios (PROPOSTA DE COPY)
 
-Colado pelo Marcos Paulo em 16/11, ~15h. Todas as 18 peças estão **EM REVISÃO DO ARTHUR: não disparar antes do ok.** Texto mantido palavra por palavra.
+Colado pelo Marcos Paulo em 16/11, ~15h. Todas as 18 peças estão **EM REVISÃO DO ARTHUR: não disparar antes do ok.** Texto mantido palavra por palavra, com uma mudança por ordem do Marcos Paulo (16/11, 17h40): onde o check-in é explicado, entrou "Na primeira vez, a senha é 12345678." Ok do Arthur dado em 16/11 (Marcos Paulo).
 Regra da ativação: o fluxo dispara na compra e repete para quem não interagiu (algumas horas depois, 24h e 48h, encerrando o ciclo). Quem já entrou no grupo e fez o check-in sai do fluxo; quem fez só um recebe apenas o que falta. O comercial não faz mais ativação. Todo link sai rastreado.
 
 Links (definidos em 16/11): grupo dos participantes = sndflw.com/i/KFHgyVwFyMlb8avQxDfj (rastreado por canal: entre-no-grupo-da-imersao-ap / -e / -g); check-in no Óbvio = https://holdingtotal.obv.io/login (faca-seu-checkin-ap / -e / -g); AK1 = https://holdingtotal.com.br/imersao/ak1/vsl/ (volte-para-o-holding-total-ap / -e).
@@ -46,7 +46,7 @@ Passo 1: entre agora no grupo de WhatsApp dos participantes. É por lá que cheg
 
 [Entrar no grupo]
 
-Passo 2: depois de entrar no grupo, faça o seu check-in no Óbvio. É a plataforma onde você confirma a sua presença e por onde vai acessar a imersão. Use o mesmo e-mail da compra. O link também fica na descrição do grupo.
+Passo 2: depois de entrar no grupo, faça o seu check-in no Óbvio. É a plataforma onde você confirma a sua presença e por onde vai acessar a imersão. Use o mesmo e-mail da compra. Na primeira vez, a senha é 12345678. O link também fica na descrição do grupo.
 
 Fazer o meu check-in: [LINK DO CHECK-IN NO ÓBVIO]
 
@@ -139,7 +139,7 @@ Não é burocracia. É por lá que chegam os avisos e os links dos três dias, d
 São dois passos, um depois do outro:
 
 1. Entre no grupo pelo botão abaixo.
-2. Faça o check-in no Óbvio pelo link da descrição do grupo, com o mesmo e-mail da compra.
+2. Faça o check-in no Óbvio pelo link da descrição do grupo, com o mesmo e-mail da compra. Na primeira vez, a senha é 12345678.
 
 [Entrar no grupo]
 
@@ -155,7 +155,7 @@ Olá, {{1}}. Que bom ter você no grupo dos participantes da Imersão Holding To
 
 Agora só falta o check-in no Óbvio. É por ele que você confirma a sua presença e acessa a imersão, de 20 a 22/11.
 
-Toque no botão abaixo, entre com o mesmo e-mail da compra e confirme. Leva poucos minutos.
+Toque no botão abaixo, entre com o mesmo e-mail da compra e confirme. Na primeira vez, a senha é 12345678. Leva poucos minutos.
 
 Prof. Marcio
 
@@ -172,7 +172,8 @@ Agora só falta um passo: o check-in no Óbvio. É por ele que você confirma a 
 Como fazer:
 1. Toque no botão abaixo.
 2. Entre com o mesmo e-mail que você usou na compra.
-3. Confirme a sua presença.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
 
 [Fazer o check-in]
 
@@ -188,7 +189,7 @@ Grupo dos participantes da Imersão Holding Total, com o Prof. Marcio.
 
 20 a 22/11, das 10h às 18h (horário de Brasília), ao vivo pelo Zoom.
 
-Primeiro passo: faça o seu check-in no Óbvio. É por ele que você confirma a presença e acessa a imersão. Use o mesmo e-mail da compra.
+Primeiro passo: faça o seu check-in no Óbvio. É por ele que você confirma a presença e acessa a imersão. Use o mesmo e-mail da compra. Na primeira vez, a senha é 12345678.
 [LINK DO CHECK-IN NO ÓBVIO]
 
 Ative as notificações para não perder nenhum aviso.
@@ -202,10 +203,11 @@ Hoje eu peço uma coisa só: façam o check-in no Óbvio.
 
 O check-in é a sua confirmação de presença. É por ele que você acessa a imersão. Quem faz agora chega na sexta tranquilo, sem correria na hora de entrar.
 
-Como fazer, em três passos:
+Como fazer, em quatro passos:
 1. Toque no link abaixo.
 2. Entre com o mesmo e-mail que você usou na compra.
-3. Confirme a sua presença.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
 
 [LINK DO CHECK-IN NO ÓBVIO]
 
@@ -219,7 +221,7 @@ Prof. Marcio
 ### #13 · CHECKIN-GRUPO-03 · ter 17/11 9h · Faltam três dias
 Bom dia, meus amigos. Faltam três dias.
 
-Quem ainda não fez o check-in no Óbvio, faça agora. É a sua confirmação de presença e o seu acesso à imersão. Leva poucos minutos, com o mesmo e-mail da compra.
+Quem ainda não fez o check-in no Óbvio, faça agora. É a sua confirmação de presença e o seu acesso à imersão. Leva poucos minutos, com o mesmo e-mail da compra. Na primeira vez, a senha é 12345678.
 
 [LINK DO CHECK-IN NO ÓBVIO]
 
@@ -228,7 +230,7 @@ Prof. Marcio
 ### #14 · CHECKIN-GRUPO-04 · qua 18/11 11h · Faltam dois dias
 Meus amigos, faltam dois dias.
 
-Se você já fez o check-in no Óbvio, obrigado, está tudo certo. Se ainda não fez, este é o momento: toque no link, entre com o e-mail da compra e confirme a sua presença.
+Se você já fez o check-in no Óbvio, obrigado, está tudo certo. Se ainda não fez, este é o momento: toque no link, entre com o e-mail da compra (na primeira vez, a senha é 12345678) e confirme a sua presença.
 
 [LINK DO CHECK-IN NO ÓBVIO]
 
@@ -237,7 +239,7 @@ Prof. Marcio
 ### #15 · CHECKIN-GRUPO-05 · qui 19/11 9h · Amanhã começamos
 Bom dia, meus amigos. Amanhã, às 10h, a gente começa.
 
-Faça o check-in no Óbvio hoje, com calma, para não deixar para a hora. É ele que confirma a sua presença e libera o seu acesso.
+Faça o check-in no Óbvio hoje, com calma, para não deixar para a hora. É ele que confirma a sua presença e libera o seu acesso. Na primeira vez, a senha é 12345678.
 
 [LINK DO CHECK-IN NO ÓBVIO]
 
@@ -247,7 +249,7 @@ Prof. Marcio
 ### #16 · CHECKIN-GRUPO-06 · sex 20/11 8h · Hoje às 10h
 Bom dia, meus amigos. Hoje é o dia. Às 10h, começamos.
 
-Quem ainda não fez o check-in no Óbvio, faça agora, antes das 10h, para entrar sem atraso.
+Quem ainda não fez o check-in no Óbvio, faça agora, antes das 10h, para entrar sem atraso. Na primeira vez, a senha é 12345678.
 
 [LINK DO CHECK-IN NO ÓBVIO]
 
