@@ -8,9 +8,8 @@ IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']
 FROM = open(os.path.expanduser('~/.config/infobip/remetente_7946')).read().strip()
 IB = 'https://' + IB.replace('https://', '')
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json'}
-PRE = 'ht33_isca_'
+PRE = 'ht33_isca_v2_'  # v2 (16/11 10h30): texto exato do painel, sem rodapé; a primeira leva (ht33_isca_*, com rodapé SAIR e R24 sem "de ontem") fica fora de uso
 PDF = 'https://holdingtotal.com.br/cm3/fluxograma-de-montagem-holding-familiar.pdf'
-RODAPE = 'Para parar de receber mensagens, digite SAIR.'
 PERFIL = ['Já trabalho', 'Quero começar', 'Só curiosidade']
 RAMO = ['Me explica', 'Tenho uma dúvida']
 CURIO = ['Como profissional', 'Para minha família', 'Só curiosidade mesmo']
@@ -22,11 +21,7 @@ T = {
   'Olá, {{1}}, tudo bem? Aqui é o Prof. Marcio.\n\nO seu fluxograma está pronto. Eu te enviei por e-mail, mas, se quiser pegar por aqui, é só tocar no arquivo acima para abrir.\n\nAntes, deixa eu te perguntar: ' + PERG),
  '00_retro': ('UTILITY', True, PERFIL,
   'Olá, {{1}}, tudo bem? Aqui é o Prof. Marcio.\n\nNos últimos dias você baixou o meu fluxograma de montagem da holding familiar. Deixei ele aqui também: é só tocar no arquivo acima para abrir.\n\nAgora deixa eu te perguntar: ' + PERG),
- # texto neutro ("continua de pé", sem "de ontem") para servir também à RETRO-R24 de quinta, como o painel sugere
  '01_r24': ('UTILITY', True, PERFIL,
-  '{{1}}, o seu fluxograma ficou aqui, com os 18 passos da holding familiar, do primeiro contato até a entrega.\n\nE a minha pergunta continua de pé: ' + PERG),
- # 01_r24b: texto exato do painel (com "de ontem"); a 01_r24 tinha tirado "de ontem" sem ordem e fica fora de uso
- '01_r24b': ('UTILITY', True, PERFIL,
   '{{1}}, o seu fluxograma ficou aqui, com os 18 passos da holding familiar, do primeiro contato até a entrega.\n\nE a minha pergunta de ontem continua de pé: ' + PERG),
  '01_r48': ('MARKETING', False, PERFIL,
   '{{1}}, esta é a minha última mensagem sobre o fluxograma.\n\nEm outubro o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu, e ela muda a conversa com as famílias em 2027.\n\nSe quiser que eu te conte, toque na opção que mais combina com você.'),
@@ -55,7 +50,7 @@ if '--status' in sys.argv:
 so = [a for a in sys.argv[1:] if not a.startswith('--')]
 for k, (cat, pdf, bots, corpo) in T.items():
     if so and k not in so: continue
-    est = {'body': {'text': corpo, 'examples': ['Maria']}, 'footer': {'text': RODAPE},
+    est = {'body': {'text': corpo, 'examples': ['Maria']},
            'buttons': [{'type': 'QUICK_REPLY', 'text': b} for b in bots], 'type': 'MEDIA' if pdf else 'TEXT'}
     if pdf: est['header'] = {'format': 'DOCUMENT', 'example': PDF}
     nome = PRE + k

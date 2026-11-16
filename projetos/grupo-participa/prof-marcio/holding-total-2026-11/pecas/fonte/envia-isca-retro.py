@@ -15,7 +15,7 @@ N8N = 'https://n8n.grupoparticipa.app.br/api/v1'
 ESTADO, SAIRS = 'OYWbjWpX32WnX3yA', ['IsQgSbBH4zHPcRUp', 'WBKD4nFRvMeFJ1dC']
 VENDAS = '1nYpo_1PhYRgKQgdE5eAXD02sgixjq8wIt39cSg5TKbM'
 PONTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py'))
-TPL, BULK = 'ht33_isca_00_retro', 'ht33-isca-00-retro'
+TPL, BULK = 'ht33_isca_v2_00_retro', 'ht33-isca-00-retro'
 PDF = 'https://holdingtotal.com.br/cm3/fluxograma-de-montagem-holding-familiar.pdf'
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
 
