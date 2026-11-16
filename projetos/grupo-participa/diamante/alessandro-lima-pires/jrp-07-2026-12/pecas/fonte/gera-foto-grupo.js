@@ -10,15 +10,15 @@ const base = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:1024px;
 .anel{position:absolute;left:20px;top:14px;width:984px;height:984px;border-radius:50%}
 .data{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:800;font-size:232px;line-height:1;letter-spacing:-.01em;color:#fff;font-variant-numeric:lining-nums}`;
 const anel = cor => `border:7px solid ${cor};box-shadow:0 0 18px ${cor},0 0 46px ${cor},inset 0 0 18px ${cor}`;
-const brilho = cor => `text-shadow:0 0 10px #fff,0 0 28px ${cor},0 0 60px ${cor}`;
-const peca = (f, size, pos, corAnel, corBrilho) => `<style>${base}</style>
+const brilho = cor => `text-shadow:0 0 6px rgba(255,255,255,.35),0 0 22px ${cor},0 4px 18px rgba(0,0,0,.45)`; // brilho reduzido (16/11)
+const peca = (f, size, pos, corAnel, corBrilho, data = '23/11') => `<style>${base}</style>
   <div class="foto" style="background-image:url(file://${path.join(fotos, f)});background-size:${size};background-position:${pos}"></div>
   <div class="escuro"></div><div class="anel" style="${anel(corAnel)}"></div>
-  <div class="data" style="${brilho(corBrilho)}">23/11</div>`;
+  <div class="data" style="${brilho(corBrilho)}">${data}</div>`;
 const pecas = {
-  jrp_foto_grupo_a: peca('r8.jpg', '1100px auto', '50% -200px', '#D4AF37', 'rgba(255,255,255,.75)'),   // dourado, terno azul
-  jrp_foto_grupo_b: peca('r29.jpg', '1100px auto', '58% -190px', '#D4AF37', 'rgba(255,255,255,.75)'),  // dourado, terno cinza sorrindo
-  jrp_foto_grupo_c: peca('r12.jpg', '1100px auto', '50% -170px', '#FF7A1A', 'rgba(255,255,255,.75)'),  // laranja igual ao do Marcio
+  // Escolhida em 16/11: retrato 12, anel laranja. Duas datas para decidir: 1ª live (23/11) ou seminário (07/12)
+  jrp_foto_grupo_c_2311: peca('r12.jpg', '1100px auto', '50% -170px', '#FF7A1A', 'rgba(255,140,60,.35)', '23/11'),
+  jrp_foto_grupo_c_0712: peca('r12.jpg', '1100px auto', '50% -170px', '#FF7A1A', 'rgba(255,140,60,.35)', '07/12'),
 };
 fs.mkdirSync(saida, { recursive: true });
 for (const [id, corpo] of Object.entries(pecas)) {
