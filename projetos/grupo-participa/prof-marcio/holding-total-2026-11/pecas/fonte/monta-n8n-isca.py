@@ -83,7 +83,7 @@ const tel = String(r.from || ''); const p = String(r.message?.payload || r.messa
 if (r.to !== FROM || !p.startsWith('ISCA_') || !tel) return [];
 const bot = (id, title) => ({ type: 'REPLY', id, title });
 const botoes = (texto, bs) => ({ url: '%IB%/whatsapp/1/message/interactive/buttons', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { body: { text: texto }, action: { buttons: bs } } } });
-const grupo = (t, slug) => ({ url: '%IB%/whatsapp/1/message/interactive/url-button', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { body: { text: t }, action: { displayText: 'Entrar no grupo', url: 'https://o.holdingtotal.com.br/' + slug } } } });
+const grupo = (t, slug) => ({ url: '%IB%/whatsapp/1/message/interactive/url-button', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { body: { text: t }, action: { displayText: 'Garantir meu acesso', url: 'https://o.holdingtotal.com.br/' + slug } } } });
 const texto = (t) => ({ url: '%IB%/whatsapp/1/message/text', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { text: t } } });
 const T = {
  JT01: "Que bom, então essa conversa é para você.\n\nEm outubro o STF decidiu uma coisa que quase ninguém entendeu. No Tema 1.348, ele confirmou que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa, inclusive a que aluga ou vende imóvel.\n\nAo mesmo tempo, o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. Quem tem patrimônio vai procurar uma saída legal, e o seu cliente vai ligar perguntando. Inclusive aquele com imóvel alugado, a quem alguém disse que era arriscado.\n\nQuer que eu te mostre onde a imunidade ainda cai?",
@@ -102,8 +102,8 @@ switch (p) {
   case 'ISCA_JT': envio = botoes(T.JT01, RAMO('JT')); etapa = 'jt01'; break;
   case 'ISCA_QC': case 'ISCA_CU_PROF': envio = botoes(T.QC01, RAMO('QC')); etapa = 'qc01'; break;
   case 'ISCA_CU': envio = botoes(T.CU01, [bot('ISCA_CU_PROF', 'Como profissional'), bot('ISCA_CU_FAM', 'Para minha família'), bot('ISCA_CU_FIM', 'Só curiosidade mesmo')]); etapa = 'cu01'; break;
-  case 'ISCA_JT_EXPLICA': envio = grupo(T.JT02, 'a-porta-do-itbi-jt-ap'); etapa = 'jt02'; break; // versão até o HT34: convite do grupo do meteórico (16/11, ordem dele)
-  case 'ISCA_QC_EXPLICA': envio = grupo(T.QC02, 'a-porta-do-itbi-qc-ap'); etapa = 'qc02'; break; // versão até o HT34: convite do grupo do meteórico (16/11, ordem dele)
+  case 'ISCA_JT_EXPLICA': envio = grupo(T.JT02, 'api-i'); etapa = 'jt02'; break; // versão até o HT34: botão Garantir meu acesso → o.holdingtotal.com.br/api-i (página ak1; 16/11, ordem dele)
+  case 'ISCA_QC_EXPLICA': envio = grupo(T.QC02, 'api-i'); etapa = 'qc02'; break; // versão até o HT34: botão Garantir meu acesso → o.holdingtotal.com.br/api-i (página ak1; 16/11, ordem dele)
   case 'ISCA_JT_DUVIDA': case 'ISCA_QC_DUVIDA': envio = texto(T.DUVIDA); etapa = p === 'ISCA_JT_DUVIDA' ? 'jt_duvida' : 'qc_duvida'; aberta = 'sim'; break;
   case 'ISCA_CU_FAM': envio = botoes(T.FAM, [bot('ISCA_FAM_CONVERSAR', 'Quero conversar'), bot('ISCA_FAM_AGORA', 'Agora não')]); etapa = 'cufam'; break;
   case 'ISCA_FAM_CONVERSAR': envio = texto(T.CONTATO); etapa = 'cu_contato'; aberta = 'sim'; fim = 'sim'; break;
