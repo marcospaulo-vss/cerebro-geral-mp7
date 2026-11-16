@@ -43,20 +43,17 @@ Tags e campos já criados no ManyChat do ALP em 16/11 (pela API):
 
 Não usei os campos antigos `entrou_grupo` e `preencheu-formulario`: eles já têm valores de maio e misturariam os eventos.
 
-## Artes (uma por mensagem, 1080x1080, em `copy/api/imagens/`)
+## Artes (v3, 16/11, 1080x1350, em `copy/api/imagens/`)
 
-v2 (16/11, pedido do MP): simples, sem informação, só a foto do Alessandro e o CTA num botão dourado.
+Pouca foto do Alessandro (pedido do MP): só a arte da inscrição tem a foto dele. Modelo: onboarding do ATM Elaine ("98% concluída").
 
-| Mensagem | Arte | CTA na arte |
+| Mensagem | Arte | O que mostra |
 |---|---|---|
-| 0 · Template (cabeçalho de imagem, se o template usar mídia) | `jrp_api_0_template.jpg` | QUERO O LINK |
-| 1 · Agenda | `jrp_api_1_agenda.jpg` | ENTRE NO GRUPO |
-| 2 · Entrar no grupo | `jrp_api_2_grupo.jpg` | ENTRE NO GRUPO |
-| 3 · Vou entrar depois | `jrp_api_3_depois.jpg` | ENTRE AGORA |
-| 4 · Formulário | `jrp_api_4_ebook.jpg` | QUERO O E-BOOK |
-| 5 · Lembrete | `jrp_api_5_lembrete.jpg` | ENTRE NO GRUPO |
+| 0 · Template (se tiver cabeçalho de imagem) | `jrp_api_inscricao.jpg` | Foto dele no círculo, "98% concluída", "Falta só 1 passo: entre no grupo", botão "Toque em Quero o link" |
+| 1, 2, 3 e 5 · Grupo | `jrp_api_grupo.jpg` | Celular com o convite do grupo (foto do grupo, nome, botão verde "Entrar no grupo") |
+| 4 · Formulário | `jrp_api_ebook.jpg` | Capa do e-book "5 problemas…", selo "grátis na hora", o que recebe e os 3 passos |
 
-Prévia das 6: `copy/api/imagens/jrp_api_previa.png`. Gerador: `pecas/fonte/gera-artes-api.js`.
+As versões anteriores (6 artes com foto) foram para `copy/api/imagens/APAGAR/`. Prévia: `jrp_api_previa.png`. Gerador: `pecas/fonte/gera-artes-api.js`.
 
 ## Bloco 0 · Template `jrp_07_2026_12_insc_u1` (Utilidade)
 
