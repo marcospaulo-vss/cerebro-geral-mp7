@@ -16,6 +16,7 @@ ESTADO, SAIRS = 'OYWbjWpX32WnX3yA', ['IsQgSbBH4zHPcRUp', 'WBKD4nFRvMeFJ1dC']
 VENDAS = '1nYpo_1PhYRgKQgdE5eAXD02sgixjq8wIt39cSg5TKbM'
 PONTE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../automacao/planilha-local/planilha.py'))
 TPL, BULK = 'ht33_isca_v2_00_retro', 'ht33-isca-00-retro'
+PLAN = '1uj6MWcfT2GiVrHL8o712ObYRVBdjn3FDuW_Ct3m8IKY'  # [holding-total-2026-11] FLUXO DA ISCA · envios e cliques
 PDF = 'https://holdingtotal.com.br/cm3/fluxograma-de-montagem-holding-familiar.pdf'
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
 
@@ -114,4 +115,8 @@ elif modo == '--envio':
     a = set(enviar(e, BULK))
     json.dump(sorted(a), open(f'{pasta}/lista_1.json', 'w'))
     gravar_estado([estado(t, n, 'nao', TPL) for t, n in e.items() if t in a] + [estado(t, '', 'sim', v) for t, v in f.items()])
+    q = time.strftime('%d/%m/%Y, %H:%M:%S')  # planilha FLUXO DA ISCA, aba ISCA-00-RETRO: quem recebeu e quem ficou fora
+    linhas = [[q, t, n, 'retro', 'disparo único', 'enviada'] for t, n in e.items() if t in a] + [[q, t, '', 'retro', 'disparo único', 'fora: ' + v] for t, v in f.items()]
+    r = subprocess.run(['python3', '-I', PONTE, 'anexar', PLAN, 'ISCA-00-RETRO', json.dumps(linhas)], capture_output=True, text=True)
+    print('planilha:', r.stdout.strip()[:80], flush=True)
     print('estado gravado:', len(a), 'no fluxo,', len(f), 'fora', flush=True)
