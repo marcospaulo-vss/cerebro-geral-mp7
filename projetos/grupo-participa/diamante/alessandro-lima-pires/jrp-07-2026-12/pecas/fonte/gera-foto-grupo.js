@@ -13,12 +13,11 @@ const anel = cor => `border:7px solid ${cor};box-shadow:0 0 18px ${cor},0 0 46px
 const brilho = cor => `text-shadow:0 0 6px rgba(255,255,255,.35),0 0 22px ${cor},0 4px 18px rgba(0,0,0,.45)`; // brilho reduzido (16/11)
 const peca = (f, size, pos, corAnel, corBrilho, data = '23/11') => `<style>${base}</style>
   <div class="foto" style="background-image:url(file://${path.join(fotos, f)});background-size:${size};background-position:${pos}"></div>
-  <div class="escuro"></div><div class="anel" style="${anel(corAnel)}"></div>
+  <div class="escuro"></div>${corAnel ? `<div class="anel" style="${anel(corAnel)}"></div>` : ''}
   <div class="data" style="${brilho(corBrilho)}">${data}</div>`;
 const pecas = {
-  // Escolhida em 16/11: retrato 12, anel laranja. Duas datas para decidir: 1ª live (23/11) ou seminário (07/12)
-  jrp_foto_grupo_c_2311: peca('r12.jpg', '1100px auto', '50% -170px', '#FF7A1A', 'rgba(255,140,60,.35)', '23/11'),
-  jrp_foto_grupo_c_0712: peca('r12.jpg', '1100px auto', '50% -170px', '#FF7A1A', 'rgba(255,140,60,.35)', '07/12'),
+  // Aprovação de 16/11: retrato 12, sem anel, data do 1º dia do seminário (07/12), brilho reduzido
+  jrp_foto_grupo_0712: peca('r12.jpg', '1100px auto', '50% -170px', null, 'rgba(255,255,255,.3)', '07/12'),
 };
 fs.mkdirSync(saida, { recursive: true });
 for (const [id, corpo] of Object.entries(pecas)) {
