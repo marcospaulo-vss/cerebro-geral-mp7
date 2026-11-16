@@ -2,8 +2,8 @@
 tipo: copy
 projeto: jrp-07-2026-12
 canal: grupo (WhatsApp · SendFlow)
-status: nome e descrição aplicados em 13/11; mensagem fixada em rascunho
-atualizado: 2026-11-13
+status: nome em 13/11; descrição com o formulário e foto em 16/11; mensagem fixada em rascunho
+atualizado: 2026-11-16
 ---
 
 # Onboarding · Grupo
@@ -14,9 +14,16 @@ Voltar: [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12
 
 `Jornada da Revolução Patrimonial` (o SendFlow numera: #1, #2…).
 
-## Descrição (aplicada em 13/11, falta a linha do presente)
+## Descrição (aplicada em 16/11, com o formulário do presente)
+
+O motivo para preencher: o Alessandro prepara a Jornada (exemplos e respostas) a partir das respostas, e quem responde ganha o e-book na hora. Detalhes do formulário em [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/formulario]].
 
 > Aqui é o Alessandro Lima Pires, advogado de planejamento patrimonial da família. Este é o grupo oficial da Jornada da Revolução Patrimonial.
+>
+> 🎁 *Antes de tudo, um pedido e um presente*
+> Quero preparar a Jornada para a sua realidade, e não para uma família genérica. Responda à minha pesquisa (leva uns 2 minutos e não pede nome, telefone nem e-mail). Com as suas respostas, eu escolho os exemplos e respondo as dúvidas que mais aparecerem.
+> No final, você recebe na hora o e-book *"5 problemas que você evita ao fazer uma estrutura patrimonial"*.
+> 👉 https://forms.gle/AiL1bNjU44RwbJ2T7
 >
 > 📅 Tudo ao vivo, às 19h30 (horário de Brasília):
 > • 23/11 · Live 1: Testamento, doação ou seguro de vida: qual deles realmente evita o inventário?
@@ -29,8 +36,6 @@ Voltar: [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12
 >
 > Um forte abraço,
 > Alessandro Lima Pires
-
-Linha da isca (entra logo depois da 1ª linha da descrição; ainda não aplicada no grupo, aguarda aprovação): `🎁 O seu presente: o e-book "5 problemas que você evita ao fazer uma estrutura patrimonial". Responda à pesquisa e receba na hora: https://forms.gle/AiL1bNjU44RwbJ2T7`. Detalhes do formulário em [[projetos/grupo-participa/diamante/alessandro-lima-pires/jrp-07-2026-12/formulario]].
 
 ## Mensagem de boas-vindas (fixar no topo)
 
