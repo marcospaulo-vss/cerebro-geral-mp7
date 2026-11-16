@@ -100,7 +100,7 @@ function fotoGrupoModelo(o) {
   </style></head><body>
   ${dots(60, 60, 330, 300)}${dots(760, 520, 300, 360)}
   <div class="glow"></div><img class="marcio" src="${url(o.foto)}"><div class="base"></div>
-  <div class="marca">${o.pill ? `<div class="pill">${o.pill}</div>` : ''}<img src="${url(LOGO)}"></div>
+  <div class="marca">${o.pill ? `<div class="pill">${o.pill}</div>` : ''}${o.titulo ? `<div style="font-weight:900;font-size:${o.tituloTam || 76}px;line-height:.95;letter-spacing:-1px;margin-top:6px">${o.titulo}</div>` : `<img src="${url(LOGO)}">`}</div>
   <div class="luz"></div>
   <div class="data">${o.data}${o.sub ? `<small>${o.sub}</small>` : ''}</div>
   </body></html>`;
@@ -134,6 +134,10 @@ const ARTES = {
   // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
   ht33_grupo_meteorico: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
     pill: 'OPORTUNIDADE 2027', data: '13<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
+  // Foto do grupo do Meteórico 2 ("A PORTA DO ITBI", quarta 18/11 9h). Sem a logo: nada de Holding Total antes de quarta 9h.
+  ht33_grupo_m2_itbi: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
+    pill: 'QUARTA · 9H', titulo: 'A PORTA<br><span class="ita" style="font-size:96px">do ITBI</span>', marcaT: 180,
+    data: '18<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
   // Foto do grupo dos compradores ("Imersão Online Holding Total").
   ht33_grupo_holding_total: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 60, h: 1180, glowX: 100,
     pill: 'IMERSÃO ONLINE', data: '20<span class="bar">/</span>11', sub: 'DE 20 A 22 DE NOVEMBRO · AO VIVO', dataTam: 230, subTam: 40, dataT: 600, luzT: 215 }), 1080],
