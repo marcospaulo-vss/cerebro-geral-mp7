@@ -43,6 +43,19 @@ Tags e campos já criados no ManyChat do ALP em 16/11 (pela API):
 
 Não usei os campos antigos `entrou_grupo` e `preencheu-formulario`: eles já têm valores de maio e misturariam os eventos.
 
+## Artes (uma por mensagem, 1080x1350, em `copy/api/imagens/`)
+
+| Mensagem | Arte | O que a arte pede |
+|---|---|---|
+| 0 · Template (cabeçalho de imagem, se o template usar mídia) | `jrp_api_0_template.jpg` | Toque em QUERO O LINK |
+| 1 · Agenda | `jrp_api_1_agenda.jpg` | Agenda completa + entrar no grupo |
+| 2 · Entrar no grupo | `jrp_api_2_grupo.jpg` | Toque em ENTRAR NO GRUPO (Alessandro apontando) |
+| 3 · Vou entrar depois | `jrp_api_3_depois.jpg` | Não deixe para depois |
+| 4 · Formulário | `jrp_api_4_ebook.jpg` | Responda em 2 min e ganhe o e-book |
+| 5 · Lembrete | `jrp_api_5_lembrete.jpg` | 23/11, 19h30, link só no grupo |
+
+Prévia das 6: `copy/api/imagens/jrp_api_previa.png`. Gerador: `pecas/fonte/gera-artes-api.js`.
+
 ## Bloco 0 · Template `jrp_07_2026_12_insc_u1` (Utilidade)
 
 Botões de resposta rápida: **QUERO O LINK** e **Sair**. Rodapé: `Para parar de receber mensagens, toque em Sair.`
