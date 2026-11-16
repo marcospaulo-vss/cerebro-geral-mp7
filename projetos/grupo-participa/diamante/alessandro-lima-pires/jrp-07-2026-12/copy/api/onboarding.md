@@ -55,7 +55,9 @@ Pouca foto do Alessandro (pedido do MP): só a arte da inscrição tem a foto de
 
 Versões anteriores apagadas em 16/11 (ficam no histórico do git). Gerador: `pecas/fonte/gera-artes-api.js`.
 
-## Bloco 0 · Template `jrp_07_2026_12_insc_u1` (Utilidade)
+## Bloco 0 · Template `jrp_07_2026_12_insc_u1` (pedido Utilidade, **aprovado como Marketing** em 16/11)
+
+Fica guardado como plano B; não excluir. Provável causa da reclassificação: o CTA "Toque em Quero o link", a menção ao grupo (soa como recuperação) e a assinatura com o nome.
 
 Botões de resposta rápida: **QUERO O LINK** e **Sair**. Rodapé: `Para parar de receber mensagens, toque em Sair.`
 
@@ -67,9 +69,15 @@ Botões de resposta rápida: **QUERO O LINK** e **Sair**. Rodapé: `Para parar d
 >
 > Alessandro Lima Pires
 
-Reserva `_u2` (a mais neutra, se a Meta reprovar ou classificar como Marketing):
+### `jrp_07_2026_12_insc_u2` (reescrita em 16/11, para submeter como Utilidade)
 
-> Inscrição registrada na Jornada da Revolução Patrimonial. Lives ao vivo às 19h30 (horário de Brasília), a partir de 23/11. Os links de acesso são enviados no grupo oficial do WhatsApp. Toque em Quero o link para receber o acesso.
+Segue o modelo que passou como Utilidade no Método Perfeito: rótulo "Aviso:", só os fatos da inscrição, "Confira mais informações abaixo", botão de resposta rápida **Ver detalhes**, sem link, sem emoji, sem nome e sem falar em grupo. O grupo e o motivo para entrar ficam na Mensagem 1, que já é livre (janela de 24 h aberta pelo clique).
+
+Botões de resposta rápida: **Ver detalhes** (→ Mensagem 1, no lugar do QUERO O LINK) e **Sair**. Rodapé: `Para parar de receber mensagens, toque em Sair.` Sem cabeçalho de imagem (a imagem aumenta o risco; se quiser, a `jrp_api_inscricao.jpg` vai na Mensagem 1).
+
+> Aviso: a sua inscrição na Jornada da Revolução Patrimonial foi confirmada. A primeira transmissão está agendada para 23/11, às 19h30 (horário de Brasília). Confira mais informações abaixo.
+
+Se a `_u2` também vier Marketing, não reescrever de novo por tentativa: decidir entre usar a `_u1` (Marketing) ou a `_u2`, pelo custo da seção Custo.
 
 ## Bloco 0b · Sair
 
@@ -140,4 +148,11 @@ Botão de link **ENTRAR NO GRUPO** → mesmo link
 
 ## Custo
 
-Orçamento de R$ 3.000 de API no evento. O template Utilidade custa perto de R$ 0,05 por entrega na Meta (conferir a tabela do ManyChat). Se a Meta classificar como Marketing, fica cerca de 7 vezes mais caro: por isso a `_u2` neutra de reserva. As mensagens 1 a 5 são livres (dentro das 24 h abertas pelo clique no template). Só o template é cobrado.
+Orçamento de R$ 3.000 de API no evento. Estimativa pela tabela da Meta para o Brasil (o ManyChat repassa; conferir a fatura nos primeiros envios):
+
+| Categoria | Por entrega | 1.000 inscritos | 5.000 inscritos |
+|---|---|---|---|
+| Utilidade | ~R$ 0,04 a 0,08 | ~R$ 40 a 80 | ~R$ 200 a 400 |
+| Marketing | ~R$ 0,31 a 0,47 | ~R$ 310 a 470 | ~R$ 1.550 a 2.350 |
+
+Com a `_u1` em Marketing, o onboarding sozinho pode comer metade ou mais do orçamento, sem sobrar para os lembretes das lives. Marketing também tem limite de frequência por pessoa na Meta, e a entrega cai. As mensagens 1 a 5 são livres (dentro das 24 h abertas pelo clique no template). Só o template é cobrado.
