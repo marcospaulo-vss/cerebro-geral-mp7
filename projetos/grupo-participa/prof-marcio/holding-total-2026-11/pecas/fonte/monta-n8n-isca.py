@@ -83,12 +83,13 @@ const tel = String(r.from || ''); const p = String(r.message?.payload || r.messa
 if (r.to !== FROM || !p.startsWith('ISCA_') || !tel) return [];
 const bot = (id, title) => ({ type: 'REPLY', id, title });
 const botoes = (texto, bs) => ({ url: '%IB%/whatsapp/1/message/interactive/buttons', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { body: { text: texto }, action: { buttons: bs } } } });
+const grupo = (t, slug) => ({ url: '%IB%/whatsapp/1/message/interactive/url-button', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { body: { text: t }, action: { displayText: 'Entrar no grupo', url: 'https://o.holdingtotal.com.br/' + slug } } } });
 const texto = (t) => ({ url: '%IB%/whatsapp/1/message/text', body: { from: FROM, to: tel, callbackData: 'ht33-isca', content: { text: t } } });
 const T = {
  JT01: "Que bom, então essa conversa é para você.\n\nEm outubro o STF decidiu uma coisa que quase ninguém entendeu. No Tema 1.348, ele confirmou que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa, inclusive a que aluga ou vende imóvel.\n\nAo mesmo tempo, o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. Quem tem patrimônio vai procurar uma saída legal, e o seu cliente vai ligar perguntando. Inclusive aquele com imóvel alugado, a quem alguém disse que era arriscado.\n\nQuer que eu te mostre onde a imunidade ainda cai?",
- JT02: "A porta que o STF abriu é igual para todo mundo. O que separa um advogado do outro é passar por ela sem bater nos limites: simulação, fraude e o valor do imóvel acima do capital integralizado ainda derrubam a imunidade.\n\nAbre o fluxograma nos passos 4 a 14. É ali que o imóvel entra. A imunidade não é a holding. É a ordem certa das células.",
+ JT02: "A porta que o STF abriu é igual para todo mundo. O que separa um advogado do outro é passar por ela sem bater nos limites: simulação, fraude e o valor do imóvel acima do capital integralizado ainda derrubam a imunidade.\n\nAbre o fluxograma nos passos 4 a 14. É ali que o imóvel entra. A imunidade não é a holding. É a ordem certa das células.\n\nQuarta, às 9h, eu explico isso no meu grupo de WhatsApp. Quem estiver lá assiste primeiro.",
  QC01: "Boa hora para começar. E eu te explico por quê.\n\nEm outubro o STF decidiu uma coisa que quase ninguém entendeu: no Tema 1.348, ele confirmou que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa. A partir disso, trabalhar com holding familiar em 2027 vai ser uma das profissões mais lucrativas do direito.\n\nE o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. As famílias vão procurar quem sabe montar uma holding. Numa decisão de outubro, ninguém tem dez anos de experiência. Quem começa agora começa junto.\n\nQuer que eu te mostre o caminho até a primeira holding entregue?",
- QC02: "Abre o fluxograma. Os passos 1 a 3 são comerciais: a Sessão de Viabilidade, o croqui e as minutas. É ali que o primeiro cliente fecha. Os passos 4 a 14 são onde o imóvel entra na holding.\n\nA porta que o STF abriu é igual para todo mundo. O que separa quem entrega de quem improvisa é a ordem certa das células e saber os limites que ainda derrubam a imunidade.",
+ QC02: "Abre o fluxograma. Os passos 1 a 3 são comerciais: a Sessão de Viabilidade, o croqui e as minutas. É ali que o primeiro cliente fecha. Os passos 4 a 14 são onde o imóvel entra na holding.\n\nA porta que o STF abriu é igual para todo mundo. O que separa quem entrega de quem improvisa é a ordem certa das células e saber os limites que ainda derrubam a imunidade.\n\nQuarta, às 9h, eu explico isso no meu grupo de WhatsApp. Quem estiver lá assiste primeiro.",
  CU01: "Curiosidade é um bom começo.\n\nHolding familiar é uma empresa que organiza o patrimônio da família: imóveis, participações e a sucessão, tudo numa ordem só.\n\nEm outubro o STF decidiu uma coisa importante sobre o ITBI na hora de levar imóvel para a holding. E o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. Por isso muita família vai procurar esse assunto no ano que vem.\n\nMe diz uma coisa: você está olhando isso como profissional ou para o patrimônio da sua família?",
  FAM: "Entendi. Então o caminho é outro: o Holding Total é uma formação para advogados e contadores.\n\nPara a sua família, o primeiro passo é um diagnóstico do patrimônio, que diz se a holding faz sentido e qual caminho seguir. Quer que alguém da equipe converse com você?",
  DUVIDA: "Pode mandar a sua dúvida aqui mesmo. A minha equipe te responde por aqui.",
@@ -101,8 +102,8 @@ switch (p) {
   case 'ISCA_JT': envio = botoes(T.JT01, RAMO('JT')); etapa = 'jt01'; break;
   case 'ISCA_QC': case 'ISCA_CU_PROF': envio = botoes(T.QC01, RAMO('QC')); etapa = 'qc01'; break;
   case 'ISCA_CU': envio = botoes(T.CU01, [bot('ISCA_CU_PROF', 'Como profissional'), bot('ISCA_CU_FAM', 'Para minha família'), bot('ISCA_CU_FIM', 'Só curiosidade mesmo')]); etapa = 'cu01'; break;
-  case 'ISCA_JT_EXPLICA': etapa = 'jt02_espera'; break; // JT-02 travada até o HT34: copy inteira ou nada
-  case 'ISCA_QC_EXPLICA': etapa = 'qc02_espera'; break; // QC-02 travada até o HT34: copy inteira ou nada
+  case 'ISCA_JT_EXPLICA': envio = grupo(T.JT02, 'a-porta-do-itbi-jt-ap'); etapa = 'jt02'; break; // versão até o HT34: convite do grupo do meteórico (16/11, ordem dele)
+  case 'ISCA_QC_EXPLICA': envio = grupo(T.QC02, 'a-porta-do-itbi-qc-ap'); etapa = 'qc02'; break; // versão até o HT34: convite do grupo do meteórico (16/11, ordem dele)
   case 'ISCA_JT_DUVIDA': case 'ISCA_QC_DUVIDA': envio = texto(T.DUVIDA); etapa = p === 'ISCA_JT_DUVIDA' ? 'jt_duvida' : 'qc_duvida'; aberta = 'sim'; break;
   case 'ISCA_CU_FAM': envio = botoes(T.FAM, [bot('ISCA_FAM_CONVERSAR', 'Quero conversar'), bot('ISCA_FAM_AGORA', 'Agora não')]); etapa = 'cufam'; break;
   case 'ISCA_FAM_CONVERSAR': envio = texto(T.CONTATO); etapa = 'cu_contato'; aberta = 'sim'; fim = 'sim'; break;
@@ -114,7 +115,7 @@ const estado = { telefone: tel, etapa, tentativa: 0, ultimo_envio: iso(), aberta
 // Planilha FLUXO DA ISCA: todo toque vai para CLIQUES; a mensagem que sai (ou a espera) vai para a aba dela.
 const ROT = { ISCA_JT: 'Já trabalho', ISCA_QC: 'Quero começar', ISCA_CU: 'Só curiosidade', ISCA_JT_EXPLICA: 'Me explica', ISCA_QC_EXPLICA: 'Me explica', ISCA_JT_DUVIDA: 'Tenho uma dúvida', ISCA_QC_DUVIDA: 'Tenho uma dúvida',
   ISCA_CU_PROF: 'Como profissional', ISCA_CU_FAM: 'Para minha família', ISCA_CU_FIM: 'Só curiosidade mesmo', ISCA_FAM_CONVERSAR: 'Quero conversar', ISCA_FAM_AGORA: 'Agora não' };
-const ABA = { jt01: 'JT-01', qc01: 'QC-01', cu01: 'CU-01', jt02_espera: 'JT-02', qc02_espera: 'QC-02', jt_duvida: 'JT-DUVIDA', qc_duvida: 'QC-DUVIDA', cufam: 'CU-FAM', cu_contato: 'CU-CONTATO', cu_fim: 'CU-FIM' };
+const ABA = { jt01: 'JT-01', qc01: 'QC-01', cu01: 'CU-01', jt02: 'JT-02', qc02: 'QC-02', jt02_espera: 'JT-02', qc02_espera: 'QC-02', jt_duvida: 'JT-DUVIDA', qc_duvida: 'QC-DUVIDA', cufam: 'CU-FAM', cu_contato: 'CU-CONTATO', cu_fim: 'CU-FIM' };
 const q = quando(), aba = ABA[etapa] || '';
 const planilha = [{ aba: 'CLIQUES', valores: [[q, tel, ROT[p] || p, p, aba || 'nenhuma (fim)', etapa]] }];
 if (aba) planilha.push({ aba, valores: [[q, tel, '', '', 'toque em ' + (ROT[p] || p), envio ? 'enviada' : 'em espera, nada enviado (até o HT34)']] });
@@ -316,6 +317,8 @@ if __name__ == '__main__':
         print(req('POST', '/workflows', wf_entrada())['id']); sys.exit()
     if sys.argv[1] == 'atualizar_entrada':
         print(req('PUT', f'/workflows/{sys.argv[2]}', wf_entrada())['id']); sys.exit()
+    if sys.argv[1] == 'atualizar_botoes':
+        print(req('PUT', f'/workflows/{sys.argv[2]}', fs[0])['id']); sys.exit()
     if sys.argv[1] == 'criar':
         for w in fs: print(req('POST', '/workflows', w)['id'], w['name'])
     else:
