@@ -53,7 +53,7 @@ Pouca foto do Alessandro (pedido do MP): só a arte da inscrição tem a foto de
 | 1, 2, 3 e 5 · Grupo | `jrp_api_grupo.jpg` | Celular com o convite do grupo (foto do grupo, nome, botão verde "Entrar no grupo") |
 | 4 · Formulário | `jrp_api_ebook.jpg` | Capa do e-book "5 problemas…", selo "grátis na hora", o que recebe e os 3 passos |
 
-As versões anteriores (6 artes com foto) foram para `copy/api/imagens/APAGAR/`. Prévia: `jrp_api_previa.png`. Gerador: `pecas/fonte/gera-artes-api.js`.
+Versões anteriores apagadas em 16/11 (ficam no histórico do git). Gerador: `pecas/fonte/gera-artes-api.js`.
 
 ## Bloco 0 · Template `jrp_07_2026_12_insc_u1` (Utilidade)
 
