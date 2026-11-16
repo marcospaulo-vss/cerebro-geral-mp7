@@ -1,5 +1,5 @@
 """Cria campanha de e-mail do PB no AC (remetente Elaine Montenegro) e manda teste.
-Uso: python3 -I campanha-ac.py <peca> <html> <listids,> <assunto> <pre> <rascunho | AAAA-MM-DD HH:MM em Chicago> [email-teste]"""
+Uso: python3 -I campanha-ac.py <peca> <html> <listids,> <assunto> <pre> <rascunho | AAAA-MM-DD HH:MM no horário de Brasília (a conta do AC está em Brasília; em 16/11 o horário "de Chicago" disparou na hora)> [email-teste]"""
 import json, os, sys, urllib.parse, urllib.request
 H = os.path.expanduser
 U = open(H('~/.config/activecampaign/base_url')).read().strip(); K = open(H('~/.config/activecampaign/api_key')).read().strip()
