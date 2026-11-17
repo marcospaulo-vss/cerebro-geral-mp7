@@ -479,3 +479,8 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 
 - Ajuste aprovado pelo Marcos Paulo: motivo do adiamento completo só na 17h30; 19h30 e 21h30 com uma linha; 19h30 termina em "o caminho é a Sessão de Viabilidade" e a enquete vai sozinha. R$ 1.997 fica na 21h30.
 - Canceladas as 9 ações da v1 (17h30, 19h30 e 21h30 em VIP, GERAL e testes no Contingencia) antes de sair; recriadas só pelo 0541, custom 40–90 s, pacotes de 10, 2–4 min. Docs v3 no Drive e links na GRUPO G161:G163; NOTAS 287.
+
+## 17/11 16h · link da live de quarta
+
+- Live: https://www.youtube.com/watch?v=2nyv5r-9yZ8 (mesmo vídeo da "última live" de 16/11). Os 5 links -g do Switchy de hoje passaram a apontar para ela, com as mesmas UTMs (PUT /v1/links/{uniq} funciona). SendFlow sem mudança: o link curto é o mesmo.
+- Planilha: GRUPO H159:H163 e NOTAS 288. Docs: a ponte publicada não tem `doc_trocar` (precisa publicar nova versão do ponte.gs) e não há conector do Google Docs nesta conversa.
