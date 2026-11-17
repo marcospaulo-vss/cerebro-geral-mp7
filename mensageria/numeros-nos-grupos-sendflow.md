@@ -1,6 +1,6 @@
 ---
 tipo: levantamento
-atualizado: 2026-11-13
+atualizado: 2026-11-17
 ---
 
 # Números do SendFlow nos grupos antigos (13/11/2026)
@@ -50,3 +50,26 @@ HOLDING+ #1 e #2, Imersão HT 25/09, Última Chamada #2, #5 e #7, Método 11 #3,
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
 2. Grupos fora do SendFlow: um número entra pelo link e depois o grupo é importado numa campanha.
+
+## Admins na Black e no CNHF (17/11/2026)
+
+Diagnóstico do SendFlow (admin, participante ou fora do grupo) nas 6 campanhas BF26 Live 03/11 e CNHF AGO26 (Advogados, Contadores e Outros), 111 grupos. Nada foi alterado nos admins.
+
+Números nesse dia: 9725 banido às 10h02; 2536 voltou como conta nova e foi associado às 72 campanhas ativas (as 30 sem nenhuma conta ficaram de fora para não reativar). O 0272 não está associado a essas campanhas. O 5975 aparece duas vezes na conta; as campanhas usam a conta antiga, que às vezes devolve diagnóstico velho (13/11).
+
+| Número | Situação |
+|---|---|
+| 0541, 1410, 5975 | admins em quase todos os grupos |
+| 1223, 3994, 6933 | fora de todos os grupos conferidos |
+
+| Grupo | Falta |
+|---|---|
+| BF26 Advogados #6 | 0541 participante (falta promover); 5975 fora; 1410 é admin |
+| BF26 Outros #10 | 0541 participante (falta promover) |
+| BF26 Outros #7 | 5975 fora |
+| CNHF Outros MP #24 | 5975 participante (falta promover) |
+| BF26 Contadores #5, BF26 Outros #8, CNHF Outros Estudos de Holding #25 e #26 | nenhum dos 6 números está dentro |
+
+Plano (aguarda ordem): (1) promover os 3 participantes com um número que já é admin no grupo; (2) nos 4 grupos sem nenhum número, conferir o 2536 ou um admin da equipe; (3) 1223, 3994 e 6933 precisam entrar pelo link antes de virar admin, cerca de 90 grupos cada, em lotes pequenos por dia ([[sendflow-banimentos]]); (4) alternativa em massa: o campo de admins da campanha se aplica aos grupos já existentes quando a campanha está ativa.
+
+Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra rotina; pelo conector do SendFlow no Claude saiu sem limite (contagem separada). Campanhas grandes podem estourar o tempo do conector.
