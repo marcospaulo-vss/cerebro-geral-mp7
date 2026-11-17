@@ -452,3 +452,14 @@ Ordem do Marcos Paulo: cancelar todo agendamento da live de hoje.
 - Antigos (9725) ainda com o nome anterior. Planilha: GRUPO linha 158, NOTAS 283.
 - 17/11 11h · Métricas do 2º toque de agendamento (16/11 11h35), pedido do Marcos Paulo: 20 enviados, 19 entregues, 1 recusado (Infobip). Dos 20, 10 já saíram da aba Não agendaram (eram 5 às 16h30 de ontem) e 10 seguem sem agendar. Nenhum dos 10 está na aba "Agendaram com a Elaine" (provavelmente agendaram com outro escritório; não conferido). A aba Não agendaram tem hoje 10 com telefone + 1 sem. Custo ≈ R$ 1,55.
 - 17/11 11h · Slack (pedido do Marcos Paulo): DM ao Arthur Galvão com as métricas atuais do 2º toque de agendamento (19 de 20 entregues, 10 de 20 agendaram = 50%, 10 sem agendar, ≈ R$ 1,55; oferta de 3º toque ≈ R$ 0,80).
+
+## 17/11 12h04 · Régua de grupo do fechamento de quarta (hoje)
+
+Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atuais (VIP e GERAL, sem antigos), a primeira na hora. Big idea: "2026 foi o ano em que o Brasil votou. 2027 é o ano em que quem tem patrimônio decide."
+- FQ-GRUPO-01 · 12:04 · Mudança de planos (teste no Contingencia 12:00) · mudanca-de-planos-g
+- FQ-GRUPO-02 · 15:00 · As urnas fecharam + enquete "O que mais te preocupa" (teste 14:50) · depois-das-urnas-g
+- FQ-GRUPO-03 · 17:30 · Duas famílias (história ilustrativa) (teste 17:20) · duas-familias-g
+- FQ-GRUPO-04 · 19:30 · Neste horário seria a live + Juliano e Bernadette + convidado + enquete de presença (teste 19:20) · amanha-neste-horario-g
+- FQ-GRUPO-05 · 21:30 · Existe uma porta, STF/ITBI (teste 21:20) · existe-uma-porta-g
+- Todas no SendFlow (VIP e GERAL pela campanha, lento; testes pela 0541). Links no Switchy com destino no canal do YouTube até existir o link da live de quarta (trocar o destino quando chegar).
+- Planilha: GRUPO linhas 159 a 163, NOTAS 284. Pendente de confirmar: a frase do ITCMD progressivo (EC 132/2023) na peça 02.
