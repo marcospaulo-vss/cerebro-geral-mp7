@@ -444,3 +444,9 @@ Ordem do Marcos Paulo: cancelar todo agendamento da live de hoje.
 - E-mail: nada a cancelar, já tinham saído. 3884 (16/11 19h) 19.234 envios; 3886 (17/11 8h) 19.062.
 - Planilha: linhas UL-GRUPO-02/03 removidas da aba GRUPO; UL-GRUPO-01 e os 2 e-mails como ENVIADO; NOTAS linha 282.
 - Nada mais da última live está agendado.
+
+## 17/11 10h05 · Fechamento passa para quarta: nome dos grupos
+
+Áudio das 08h45: o fechamento oficial do carrinho passa para quarta, 18/11 (tema: patrimônio e eleições de 2026; abrem Juliano e Bernadette, fecha o Antony com o repeat). A régua do dia foi proposta (4 peças de grupo, 2 e-mails, custo zero) e começou pelos grupos atuais.
+- Nome dos grupos VIP (39) e GERAL (35): QUARTA 19H30 · FECHAMENTO OFICIAL. VIP concluído 10:05; GERAL entrou na fila às 10:05.
+- Antigos (9725) ainda com o nome anterior. Planilha: GRUPO linha 158, NOTAS 283.
