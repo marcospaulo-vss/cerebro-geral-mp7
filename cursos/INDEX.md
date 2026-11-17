@@ -39,7 +39,7 @@ Voltar para [[cursos/CONTEXT]].
 | AI Creator PRO (Luiz Main) | concluído (67 aulas transcritas); cérebro em cerebros_referencias/Luiz_Main | 2026-10-23 | [[cursos/ai-creator-pro-luiz-main/CURSO]] |
 | A Base de Tudo (Pablo Marçal) | concluído (12 blocos, 66 sub-aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/a-base-de-tudo-pablo-marcal/CURSO]] |
 | Networking Pro (Pablo Marçal) | concluído (32 aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/networking-pro-pablo-marcal/CURSO]] |
+| Manual de PNL, Joseph O'Connor (YouTube, audiobook) | transcrito (1 vídeo, 11,3 h) | 2026-11-17 | [[cursos/manual-pnl-joseph-oconnor-youtube/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].
-| Manual de PNL, Joseph O'Connor (YouTube, audiobook) | transcrito (1 vídeo, 11,3 h) | 2026-11-17 | [[cursos/manual-pnl-joseph-oconnor-youtube/CURSO]] |
