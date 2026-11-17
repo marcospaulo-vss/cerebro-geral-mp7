@@ -926,32 +926,6 @@ Forte abraço,
 Prof. Marcio
 ```
 
-## GRUPO-PART-01 · O que vamos construir
-
-- fase: 04 · ATIVAÇÃO DOS COMPRADORES
-- pasta: Grupo
-- quando: ter 17/11 19h
-- origem: escrita a pedido dele em 17/11 (fora do painel)
-
-```copy
-Meus amigos, boa noite.
-
-Quero contar o que vamos fazer juntos de sexta a domingo.
-
-Em outubro o STF confirmou, no Tema 1.348, que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa. A porta abriu. Nesses três dias eu vou te mostrar como passar por ela com método: os 14 passos da holding familiar, da Sessão de Viabilidade com o cliente até o imóvel dentro da holding.
-
-Você sai da imersão sabendo montar, vender e entregar uma holding.
-
-Para entrar na sexta, o check-in no Óbvio precisa estar feito. Sem ele, o acesso não é liberado.
-
-Como fazer o check-in:
-1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
-2. Entre com o mesmo e-mail que você usou na compra.
-3. Na primeira vez, a senha é 12345678.
-4. Confirme a sua presença.
-
-Prof. Marcio
-```
 
 ## GRUPO-PART-02 · Como se preparar
 
