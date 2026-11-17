@@ -474,3 +474,8 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 - FQ-GRUPO-02 (15h) saiu como estava, por ordem do Marcos Paulo.
 - Reescritas FQ-GRUPO-03, 04 e 05 (v1 guardada em scratchpad pecas_v1.json). Docs no Drive refeitos (mesmo nome, ids novos) e links na aba GRUPO G161:G163; D e H das linhas atualizados; FQ-01 marcada ENVIADO; NOTAS 286.
 - Pendente: trocar a copy nas 3 ações do SendFlow depois do ok; confirmar horário com o Arthur; link do YouTube (Gabriel Sales); lista ao Arthur e comentário na tarefa.
+
+## 17/11 15h40 · copies v3 no SendFlow
+
+- Ajuste aprovado pelo Marcos Paulo: motivo do adiamento completo só na 17h30; 19h30 e 21h30 com uma linha; 19h30 termina em "o caminho é a Sessão de Viabilidade" e a enquete vai sozinha. R$ 1.997 fica na 21h30.
+- Canceladas as 9 ações da v1 (17h30, 19h30 e 21h30 em VIP, GERAL e testes no Contingencia) antes de sair; recriadas só pelo 0541, custom 40–90 s, pacotes de 10, 2–4 min. Docs v3 no Drive e links na GRUPO G161:G163; NOTAS 287.
