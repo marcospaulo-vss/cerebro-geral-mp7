@@ -15,6 +15,7 @@ T = {
  'jt01_r48_u': (False, RAMO, f'Aviso: esta é a última mensagem sobre a decisão do STF de 19/10 (Tema 1.348). O tema será tratado na Imersão Holding Total, {EV}.\n\n{{{{1}}}}, para receber a explicação por aqui, toque em Me explica.'),
  'qc01_r24_u': (False, RAMO, 'Aviso: a continuação sobre o caminho até a primeira holding familiar entregue está disponível.\n\n{{1}}, para receber, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.'),
  'qc01_r48_u': (False, RAMO, f'Aviso: esta é a última mensagem sobre o caminho até a primeira holding familiar. O tema será tratado na Imersão Holding Total, {EV}.\n\n{{{{1}}}}, para receber a explicação por aqui, toque em Me explica.'),
+ 'qc01_r24b_u': (False, RAMO, 'Aviso: o material sobre o caminho até a primeira holding familiar, que você pediu ao tocar em Quero começar, ainda não foi enviado.\n\n{{1}}, para receber, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.'),  # 17/11: a qc01_r24_u a Meta passou para Marketing
  'cu01_r24_u': (False, CURIO, 'Aviso: para o envio do próximo material sobre holding familiar, falta a sua resposta.\n\n{{1}}, você olha o tema como profissional ou para o patrimônio da sua família? Toque abaixo.'),
  'cu01_r48_u': (False, CURIO, 'Aviso: esta é a última mensagem sobre o material de holding familiar que você solicitou.\n\n{{1}}, se o tema ainda te interessa, como profissional ou para a sua família, toque abaixo.'),
  'cufam_r24_u': (False, FAMILIA, 'Aviso: o diagnóstico do patrimônio da família que mencionamos ontem segue disponível.\n\n{{1}}, se quiser que alguém da equipe converse com você, toque em Quero conversar.'),
@@ -25,7 +26,9 @@ if '--status' in sys.argv:
     for t in sorted(d['templates'], key=lambda t: t['name']):
         if t['name'].startswith(PRE): print(t['name'], t['status'], t['category'])
     sys.exit()
+so = [a for a in sys.argv[1:] if not a.startswith('--')]
 for k, (pdf, bots, corpo) in T.items():
+    if so and k not in so: continue
     est = {'body': {'text': corpo, 'examples': ['Maria']}, 'footer': {'text': 'Para não receber mais, responda SAIR'},
            'buttons': [{'type': 'QUICK_REPLY', 'text': b} for b in bots], 'type': 'MEDIA' if pdf else 'TEXT'}
     if pdf: est['header'] = {'format': 'DOCUMENT', 'example': PDF}
