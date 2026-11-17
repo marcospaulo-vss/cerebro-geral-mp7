@@ -450,3 +450,4 @@ Ordem do Marcos Paulo: cancelar todo agendamento da live de hoje.
 Áudio das 08h45: o fechamento oficial do carrinho passa para quarta, 18/11 (tema: patrimônio e eleições de 2026; abrem Juliano e Bernadette, fecha o Antony com o repeat). A régua do dia foi proposta (4 peças de grupo, 2 e-mails, custo zero) e começou pelos grupos atuais.
 - Nome dos grupos VIP (39) e GERAL (35): QUARTA 19H30 · FECHAMENTO OFICIAL. VIP concluído 10:05; GERAL entrou na fila às 10:05.
 - Antigos (9725) ainda com o nome anterior. Planilha: GRUPO linha 158, NOTAS 283.
+- 17/11 11h · Métricas do 2º toque de agendamento (16/11 11h35), pedido do Marcos Paulo: 20 enviados, 19 entregues, 1 recusado (Infobip). Dos 20, 10 já saíram da aba Não agendaram (eram 5 às 16h30 de ontem) e 10 seguem sem agendar. Nenhum dos 10 está na aba "Agendaram com a Elaine": agendaram com outros escritórios. A aba Não agendaram tem hoje 10 com telefone + 1 sem. Custo ≈ R$ 1,55.
