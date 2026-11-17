@@ -915,11 +915,135 @@ Bom dia, meus amigos. Hoje é o dia. Às 10h, começamos.
 
 Se você ainda não fez o check-in no Óbvio, faça agora. Sem ele você não consegue entrar na imersão, e às 10h eu já vou estar começando.
 
-E-mail da compra e, na primeira vez, a senha 12345678.
-
-[LINK DO CHECK-IN NO ÓBVIO]
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
 
 Te espero às 10h.
 Forte abraço,
+Prof. Marcio
+```
+
+## GRUPO-PART-01 · O que vamos construir
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: ter 17/11 19h
+- origem: escrita a pedido dele em 17/11 (fora do painel)
+
+```copy
+Meus amigos, boa noite.
+
+Quero contar o que vamos fazer juntos de sexta a domingo.
+
+Em outubro o STF confirmou, no Tema 1.348, que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa. A porta abriu. Nesses três dias eu vou te mostrar como passar por ela com método: os 14 passos da holding familiar, da Sessão de Viabilidade com o cliente até o imóvel dentro da holding.
+
+Você sai da imersão sabendo montar, vender e entregar uma holding.
+
+Para entrar na sexta, o check-in no Óbvio precisa estar feito. Sem ele, o acesso não é liberado.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Prof. Marcio
+```
+
+## GRUPO-PART-02 · Como se preparar
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: qua 18/11 19h
+- origem: escrita a pedido dele em 17/11 (fora do painel)
+
+```copy
+Meus amigos, faltam dois dias. Três pedidos para você chegar pronto:
+
+1. Separe um caso real, de um cliente ou da sua família: quais imóveis, quem são os herdeiros, se tem empresa. Nós vamos usar.
+2. Reserve das 10h às 18h na sexta, no sábado e no domingo. É imersão: quanto mais presente, mais você leva.
+3. Deixe o Zoom instalado e atualizado no computador.
+
+E o principal: o check-in no Óbvio. Só entra quem fez.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Prof. Marcio
+```
+
+## GRUPO-PART-03 · Amanhã às 10h
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: qui 19/11 19h
+- origem: escrita a pedido dele em 17/11 (fora do painel)
+
+```copy
+Meus amigos, amanhã às 10h a gente começa.
+
+O combinado para os três dias:
+• Das 10h às 18h, horário de Brasília, ao vivo pelo Zoom.
+• Chegue uns 10 minutos antes.
+• Tenha papel, caneta e o seu caso real por perto.
+
+Se o seu check-in ainda não está feito, faça hoje à noite. Amanhã cedo não vai dar tempo de resolver problema de acesso.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Até amanhã.
+Prof. Marcio
+```
+
+## GRUPO-PART-04 · Começa em 30 minutos
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: sex 20/11 9h30
+- origem: escrita a pedido dele em 17/11 (fora do painel)
+
+```copy
+Meus amigos, em 30 minutos começamos.
+
+Quem ainda não fez o check-in, faça agora. É ele que libera a sua entrada.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Te vejo às 10h.
+Prof. Marcio
+```
+
+## GRUPO-PART-05 · Começamos
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: sex 20/11 10h
+- origem: escrita a pedido dele em 17/11 (fora do painel)
+
+```copy
+Começamos, meus amigos. Estou ao vivo agora.
+
+Se você ainda não entrou porque falta o check-in, faça agora e venha.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
 Prof. Marcio
 ```
