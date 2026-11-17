@@ -42,3 +42,4 @@ Voltar para [[cursos/CONTEXT]].
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].
+| Manual de PNL, Joseph O'Connor (YouTube, audiobook) | transcrito (1 vídeo, 11,3 h) | 2026-11-17 | [[cursos/manual-pnl-joseph-oconnor-youtube/CURSO]] |
