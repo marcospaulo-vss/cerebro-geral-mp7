@@ -228,8 +228,8 @@ for (const c of ($('Contatos da tag 965').first().json.contacts || [])) {
   if (ja.has(t8) || vistos.has(t8)) continue; vistos.add(t8);
   if (sair.has(t8) || comp.has(t8)) { out.push({ json: { envio: null, estado: { telefone: tel, nome: primeiro(c.firstName), origem: 'cm3', etapa: 'isca01', tentativa: 0, ultimo_envio: iso(), dia_mkt: '', aberta: 'nao', fim: 'sim', historico: sair.has(t8) ? 'saiu' : 'comprou' } } }); continue; }
   const nome = primeiro(c.firstName);
-  out.push({ json: { envio: { messages: [{ from: FROM, to: tel, callbackData: 'ht33-isca-01', content: { templateName: 'ht33_isca_v2_01', language: 'pt_BR', templateData: { body: { placeholders: [nome] }, header: { type: 'DOCUMENT', mediaUrl: PDF, filename: 'Fluxograma da Holding Familiar.pdf' }, buttons: ['ISCA_JT', 'ISCA_QC', 'ISCA_CU'].map((x) => ({ type: 'QUICK_REPLY', parameter: x })) } } }], bulkId: 'ht33-isca-01' },
-    estado: { telefone: tel, nome, origem: 'cm3', etapa: 'isca01', tentativa: 0, ultimo_envio: iso(), dia_mkt: '', aberta: 'nao', fim: 'nao', historico: 'ht33_isca_v2_01' } } });
+  out.push({ json: { envio: { messages: [{ from: FROM, to: tel, callbackData: 'ht33-isca-01', content: { templateName: 'ht33_isca_v2_01_u', language: 'pt_BR', templateData: { body: { placeholders: [nome] }, header: { type: 'DOCUMENT', mediaUrl: PDF, filename: 'Fluxograma da Holding Familiar.pdf' }, buttons: ['ISCA_JT', 'ISCA_QC', 'ISCA_CU'].map((x) => ({ type: 'QUICK_REPLY', parameter: x })) } } }], bulkId: 'ht33-isca-01' },
+    estado: { telefone: tel, nome, origem: 'cm3', etapa: 'isca01', tentativa: 0, ultimo_envio: iso(), dia_mkt: '', aberta: 'nao', fim: 'nao', historico: 'ht33_isca_v2_01_u' } } });
 }
 return out;
 """.replace('%PDF%', PDF)
@@ -283,8 +283,8 @@ const planilha = [{ aba: 'ENTRADAS', valores: [linhaEnt] }];
 if (resultado !== 'ISCA-01 enviada') return [{ json: { envio: null, planilha } }];
 planilha.push({ aba: 'ISCA-01', valores: [[q, tel, nome, 'cm3', 'cadastro na página', 'enviada']] });
 return [{ json: { planilha,
-  envio: { messages: [{ from: FROM, to: tel, callbackData: 'ht33-isca-01', content: { templateName: 'ht33_isca_v2_01', language: 'pt_BR', templateData: { body: { placeholders: [nome] }, header: { type: 'DOCUMENT', mediaUrl: PDF, filename: 'Fluxograma da Holding Familiar.pdf' }, buttons: ['ISCA_JT', 'ISCA_QC', 'ISCA_CU'].map((x) => ({ type: 'QUICK_REPLY', parameter: x })) } } }], bulkId: 'ht33-isca-01' },
-  estado: { telefone: tel, nome, origem: 'cm3', etapa: 'isca01', tentativa: 0, ultimo_envio: iso(), dia_mkt: hojeBR(), aberta: 'nao', fim: 'nao', historico: 'ht33_isca_v2_01' } } }];
+  envio: { messages: [{ from: FROM, to: tel, callbackData: 'ht33-isca-01', content: { templateName: 'ht33_isca_v2_01_u', language: 'pt_BR', templateData: { body: { placeholders: [nome] }, header: { type: 'DOCUMENT', mediaUrl: PDF, filename: 'Fluxograma da Holding Familiar.pdf' }, buttons: ['ISCA_JT', 'ISCA_QC', 'ISCA_CU'].map((x) => ({ type: 'QUICK_REPLY', parameter: x })) } } }], bulkId: 'ht33-isca-01' },
+  estado: { telefone: tel, nome, origem: 'cm3', etapa: 'isca01', tentativa: 0, ultimo_envio: iso(), dia_mkt: '', aberta: 'nao', fim: 'nao', historico: 'ht33_isca_v2_01_u' } } }];
 """.replace('%PDF%', PDF).replace('%TESTE%', open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip())
 
 def wf_entrada():
