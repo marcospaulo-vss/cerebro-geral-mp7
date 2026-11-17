@@ -451,3 +451,4 @@ Ordem do Marcos Paulo: cancelar todo agendamento da live de hoje.
 - Nome dos grupos VIP (39) e GERAL (35): QUARTA 19H30 · FECHAMENTO OFICIAL. VIP concluído 10:05; GERAL entrou na fila às 10:05.
 - Antigos (9725) ainda com o nome anterior. Planilha: GRUPO linha 158, NOTAS 283.
 - 17/11 11h · Métricas do 2º toque de agendamento (16/11 11h35), pedido do Marcos Paulo: 20 enviados, 19 entregues, 1 recusado (Infobip). Dos 20, 10 já saíram da aba Não agendaram (eram 5 às 16h30 de ontem) e 10 seguem sem agendar. Nenhum dos 10 está na aba "Agendaram com a Elaine" (provavelmente agendaram com outro escritório; não conferido). A aba Não agendaram tem hoje 10 com telefone + 1 sem. Custo ≈ R$ 1,55.
+- 17/11 11h · Slack (pedido do Marcos Paulo): DM ao Arthur Galvão com as métricas atuais do 2º toque de agendamento (19 de 20 entregues, 10 de 20 agendaram = 50%, 10 sem agendar, ≈ R$ 1,55; oferta de 3º toque ≈ R$ 0,80).
