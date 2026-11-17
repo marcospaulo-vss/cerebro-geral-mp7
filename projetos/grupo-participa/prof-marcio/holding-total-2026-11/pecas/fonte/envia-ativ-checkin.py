@@ -8,7 +8,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 args = sys.argv[1:]; sys.argv = [sys.argv[0], 'ht33_ativ_api05b_u', '--nada']
 d3 = {'__file__': os.path.join(AQUI, 'envia-d3-video.py')}
 exec(compile(open(os.path.join(AQUI, 'envia-d3-video.py')).read().replace('import openpyxl', '').split('def lista():')[0], 'envia-d3-video.py', 'exec'), d3)
-TPL, BULK = 'ht33_ativ_api05b_u', 'ht33-ativ-checkin'
+TPL, BULK = ('ht33_ativ_api05c_u', 'ht33-ativ-checkin-2') if '--v2' in args else ('ht33_ativ_api05b_u', 'ht33-ativ-checkin')
+MP_ON, MP = '--mp' in args, '1bBOU8_aTZkqoAfhDl_soD1z4ysbn2K8ja4rxiENfxzc'
+args = [a for a in args if a not in ('--v2', '--mp')]  # 17/11: --v2 = api05c, com o passo a passo (pedido dele)
 def ler(aba):
     return json.loads(subprocess.run(['python3', '-I', d3['PONTE'], 'ler', d3['VENDAS'], aba], capture_output=True, text=True).stdout)['r']
 def publico():
@@ -34,6 +36,21 @@ def publico():
         if not t: c['sem_telefone'] += 1; continue
         if t in sair: c['sair'] += 1; continue
         sel.setdefault(t, d3['primeiro'](x[ci['Nome']]))
+    if MP_ON:  # 17/11: compradores do Método Perfeito com voucher (planilha 01 do Victor Hugo), menos quem fez check-in (nome ou e-mail)
+        import unicodedata
+        nk = lambda v: re.sub(r'\s+', ' ', unicodedata.normalize('NFKD', str(v)).encode('ascii', 'ignore').decode().lower().replace('mp - ', '')).strip()
+        rd = lambda r: json.loads(subprocess.run(['python3', '-I', d3['PONTE'], 'ler', MP, r], capture_output=True, text=True).stdout)['r']
+        cn = {nk(x[1]) for x in ck[1:] if len(x) > 1}
+        e_by = {nk(x[0]): str(x[1]).strip().lower() for x in rd("'Email válido'!A2:C500") if len(x) > 1 and x[0]}
+        c.update({'mp': 0, 'mp_com_checkin': 0, 'mp_sair': 0, 'mp_ja_na_lista': 0})
+        for x in rd("'Telefone válido'!A2:B500"):
+            if len(x) < 2 or not x[0]: continue
+            c['mp'] += 1; n = nk(x[0]); t = d3['norm'](x[1])
+            if n in cn or e_by.get(n, '-') in ck_mail or (t and t[-8:] in ck8): c['mp_com_checkin'] += 1; continue
+            if not t: continue
+            if t in sair: c['mp_sair'] += 1; continue
+            if t in sel: c['mp_ja_na_lista'] += 1; continue
+            sel[t] = d3['primeiro'](x[0])
     c.update({'compradores': comp, 'checkins_na_aba': len(ck) - 1, 'enviar': len(sel)})
     return sel, c
 def enviar(tels):
