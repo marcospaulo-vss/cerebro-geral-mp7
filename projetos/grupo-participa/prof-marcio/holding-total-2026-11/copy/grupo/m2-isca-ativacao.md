@@ -913,7 +913,9 @@ Prof. Marcio
 ```copy
 Bom dia, meus amigos. Hoje é o dia. Às 10h, começamos.
 
-Quem ainda não fez o check-in no Óbvio, faça agora, antes das 10h, para entrar sem atraso. Na primeira vez, a senha é 12345678.
+Se você ainda não fez o check-in no Óbvio, faça agora. Sem ele você não consegue entrar na imersão, e às 10h eu já vou estar começando.
+
+E-mail da compra e, na primeira vez, a senha 12345678.
 
 [LINK DO CHECK-IN NO ÓBVIO]
 
