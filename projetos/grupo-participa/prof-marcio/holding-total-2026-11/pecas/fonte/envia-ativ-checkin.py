@@ -11,7 +11,8 @@ exec(compile(open(os.path.join(AQUI, 'envia-d3-video.py')).read().replace('impor
 TPL, BULK = ('ht33_ativ_api05c_u', 'ht33-ativ-checkin-2') if '--v2' in args else ('ht33_ativ_api05b_u', 'ht33-ativ-checkin')
 MP_ON, MP = '--mp' in args, '1bBOU8_aTZkqoAfhDl_soD1z4ysbn2K8ja4rxiENfxzc'
 MP2_ON, MP2 = '--mp2' in args, '1hjdlt2g5ZxkBT8kNSD0MuLzMv66IWR2Q-2QDrN-S9Vc'
-args = [a for a in args if a not in ('--v2', '--mp', '--mp2')]  # 17/11: --v2 = api05c, com o passo a passo (pedido dele)
+SOC_ON = '--socios' in args
+args = [a for a in args if a not in ('--v2', '--mp', '--mp2', '--socios')]  # 17/11: --v2 = api05c, com o passo a passo (pedido dele)
 def ler(aba):
     return json.loads(subprocess.run(['python3', '-I', d3['PONTE'], 'ler', d3['VENDAS'], aba], capture_output=True, text=True).stdout)['r']
 def publico():
@@ -67,6 +68,19 @@ def publico():
             if not t: c['mp2_sem_tel'] += 1; continue
             if t in sair or t in sel: c['mp2_ja_na_lista'] += 1; continue
             sel[t] = d3['primeiro'](x[ri['Nome']])
+    if SOC_ON:  # 17/11: sócios indicados pelos titulares (aba Sócios da [HT 33] VENDAS), menos check-in por e-mail
+        so = ler("'Sócios'!A1:V1000"); si = {n: i for i, n in enumerate(so[0])}
+        kt = [n for n in so[0] if 'telefone do(a) SÓCIO' in n][0]; km = [n for n in so[0] if 'e-mail do(a) SÓCIO' in n][0]; kn = [n for n in so[0] if 'nome completo do(a) SÓCIO' in n][0]
+        c.update({'socios': 0, 'socios_com_checkin': 0, 'socios_ja_na_lista': 0})
+        for x in so[1:]:
+            x = x + [''] * (len(so[0]) - len(x))
+            if not any(x): continue
+            c['socios'] += 1
+            if str(x[si[km]]).strip().lower() in ck_mail: c['socios_com_checkin'] += 1; continue
+            t = d3['norm'](x[si[kt]])
+            if not t: continue
+            if t in sair or t in sel: c['socios_ja_na_lista'] += 1; continue
+            sel[t] = d3['primeiro'](x[si[kn]])
     c.update({'compradores': comp, 'checkins_na_aba': len(ck) - 1, 'enviar': len(sel)})
     return sel, c
 def enviar(tels):
