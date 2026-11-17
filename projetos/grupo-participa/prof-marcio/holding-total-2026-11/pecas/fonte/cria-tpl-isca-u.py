@@ -26,6 +26,11 @@ T = {
  'cu01_r24c_u': (False, CURIO, 'Aviso: a sua resposta sobre o material de holding familiar que você solicitou ficou pendente.\n\n{{1}}, para registrar, toque em Como profissional, Para minha família ou Só curiosidade mesmo.'),
  'cu01_r48c_u': (False, CURIO, 'Aviso: a sua resposta sobre o material de holding familiar segue pendente. Esta é a última mensagem sobre o assunto.\n\n{{1}}, para registrar, toque em uma das opções abaixo.'),
  'cufam_r48c_u': (False, FAMILIA, 'Aviso: a sua resposta sobre o diagnóstico do patrimônio da família segue pendente. Esta é a última mensagem sobre o assunto.\n\n{{1}}, para registrar, toque em Quero conversar ou em Agora não.'),
+ # 17/11 15h55: 4ª leva (d); jt01_r48c, qc01_r48c, cu01_r24c e cu01_r48c a Meta aprovou como Marketing
+ 'jt01_r48d_u': (False, RAMO, 'Aviso: o envio do material que você pediu ao tocar em Já trabalho segue pendente.\n\n{{1}}, para confirmar, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.'),
+ 'qc01_r48d_u': (False, RAMO, 'Aviso: o envio do material que você pediu ao tocar em Quero começar segue pendente.\n\n{{1}}, para confirmar, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.'),
+ 'cu01_r24d_u': (False, CURIO, 'Aviso: a sua resposta sobre o uso do fluxograma de holding familiar ficou pendente.\n\n{{1}}, para registrar, toque em Como profissional, Para minha família ou Só curiosidade mesmo.'),
+ 'cu01_r48d_u': (False, CURIO, 'Aviso: a sua resposta sobre o uso, referente ao fluxograma de montagem da holding familiar que você solicitou, segue pendente. Esta é a última mensagem sobre o assunto.\n\n{{1}}, para registrar, toque em uma das opções abaixo.'),
  'cu01_r24_u': (False, CURIO, 'Aviso: para o envio do próximo material sobre holding familiar, falta a sua resposta.\n\n{{1}}, você olha o tema como profissional ou para o patrimônio da sua família? Toque abaixo.'),
  'cu01_r48_u': (False, CURIO, 'Aviso: esta é a última mensagem sobre o material de holding familiar que você solicitou.\n\n{{1}}, se o tema ainda te interessa, como profissional ou para a sua família, toque abaixo.'),
  'cufam_r24_u': (False, FAMILIA, 'Aviso: o diagnóstico do patrimônio da família que mencionamos ontem segue disponível.\n\n{{1}}, se quiser que alguém da equipe converse com você, toque em Quero conversar.'),
