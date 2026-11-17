@@ -436,3 +436,11 @@ Voltar: [[projetos/grupo-participa/elaine/pb-2026-11/README|Patrimônio Brasil]]
 - 16/11 17h30 · ÚLTIMA LIVE (pedido do Marcos Paulo: custo zero, só grupo, e-mail e app; plano "Mensageria da última live" do Arthur; agendar até 17/11 12h com teste 10 min antes). Live 17/11 19h30: youtube 2nyv5r-9yZ8. Switchy: 25 links por peça (-e, -g, -ga, -ap; checkout = página da Sessão com sck). E-MAIL (lista 603, remetente Patrimônio Brasil, 105 compradores não excluídos por falta de segmento): UL-EMAIL-01 19h (campanha 3884) e UL-EMAIL-02 8h (3886, checkout sessao-ultimo-dia-e); testes imediatos e na lista 728 `[pb-2026-11] TESTE` às 18h50 (3885) e 7h50 (3887). GRUPO (texto, lento): UL-GRUPO-01 20h, -02 9h, -03 12h em VIP, GERAL e 4 antigos pela 9725; testes no Contingencia pela 0541 às 19h50, 8h50 e 11h50. **Incidente:** o 1º agendamento das 19h (3880) entrou em envio às 17h28: a conta do AC está no horário de Brasília (o campanha-ac.py dizia Chicago). Parado com 0 enviados, apagados 3880/3882/3883 e refeitos com horário de Brasília; docstring corrigida. Planilha: GRUPO 155 a 159, E-MAIL 22 a 25 (total corrigido para J1:J26), NOTAS 280 e 281. Pendente: docs das copies no Drive, app das 10h com o Marcos Paulo, peças das 17h às 23h.
 - 16/11 16h40 · Slack (pedido do Marcos Paulo): DM ao Arthur Galvão com o resultado do 2º toque de agendamento (20 enviados, 19 entregues, 5 agendaram = 25%, 15 sem agendar, ≈ R$ 1,55; 1º toque 48%).
 - 16/11 18h13 · Slack (pedido do Marcos Paulo, texto aprovado por ele): resumo da última live enviado ao Arthur (custo zero, só grupo, e-mail e app; 5 peças agendadas até 17/11 12h com teste 10 min antes; próximos passos 17h a 23h, app com o Marcos Paulo, plantão até 23h59).
+
+## 17/11 08h45 · Última live: agendamentos cancelados
+
+Ordem do Marcos Paulo: cancelar todo agendamento da live de hoje.
+- SendFlow: canceladas as 8 ações de grupo de 17/11 (testes 08:50 e 11:50 no Contingencia; UL-GRUPO-02 9h e UL-GRUPO-03 12h em VIP, GERAL e antigos 9725). Conferido: "cancelado manualmente".
+- E-mail: nada a cancelar, já tinham saído. 3884 (16/11 19h) 19.234 envios; 3886 (17/11 8h) 19.062.
+- Planilha: linhas UL-GRUPO-02/03 removidas da aba GRUPO; UL-GRUPO-01 e os 2 e-mails como ENVIADO; NOTAS linha 282.
+- Nada mais da última live está agendado.
