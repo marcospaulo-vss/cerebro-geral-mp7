@@ -10,7 +10,8 @@ d3 = {'__file__': os.path.join(AQUI, 'envia-d3-video.py')}
 exec(compile(open(os.path.join(AQUI, 'envia-d3-video.py')).read().replace('import openpyxl', '').split('def lista():')[0], 'envia-d3-video.py', 'exec'), d3)
 TPL, BULK = ('ht33_ativ_api05c_u', 'ht33-ativ-checkin-2') if '--v2' in args else ('ht33_ativ_api05b_u', 'ht33-ativ-checkin')
 MP_ON, MP = '--mp' in args, '1bBOU8_aTZkqoAfhDl_soD1z4ysbn2K8ja4rxiENfxzc'
-args = [a for a in args if a not in ('--v2', '--mp')]  # 17/11: --v2 = api05c, com o passo a passo (pedido dele)
+MP2_ON, MP2 = '--mp2' in args, '1hjdlt2g5ZxkBT8kNSD0MuLzMv66IWR2Q-2QDrN-S9Vc'
+args = [a for a in args if a not in ('--v2', '--mp', '--mp2')]  # 17/11: --v2 = api05c, com o passo a passo (pedido dele)
 def ler(aba):
     return json.loads(subprocess.run(['python3', '-I', d3['PONTE'], 'ler', d3['VENDAS'], aba], capture_output=True, text=True).stdout)['r']
 def publico():
@@ -51,6 +52,21 @@ def publico():
             if t in sair: c['mp_sair'] += 1; continue
             if t in sel: c['mp_ja_na_lista'] += 1; continue
             sel[t] = d3['primeiro'](x[0])
+    if MP2_ON:  # 17/11: relatório da Hotmart "Compradores Método Perfeito" (aba Report, 121 compras), menos check-in por e-mail ou nome
+        import unicodedata
+        nk2 = lambda v: re.sub(r'\s+', ' ', unicodedata.normalize('NFKD', str(v)).encode('ascii', 'ignore').decode().lower().replace('mp - ', '')).strip()
+        cn2 = {nk2(x[1]) for x in ck[1:] if len(x) > 1}
+        rp = json.loads(subprocess.run(['python3', '-I', d3['PONTE'], 'ler', MP2, "'Report'!A1:AZ1000"], capture_output=True, text=True).stdout)['r']
+        ri = {n: i for i, n in enumerate(rp[0])}; c.update({'mp2': 0, 'mp2_com_checkin': 0, 'mp2_sem_tel': 0, 'mp2_ja_na_lista': 0})
+        for x in rp[1:]:
+            x = x + [''] * (len(rp[0]) - len(x))
+            if not any(x): continue
+            c['mp2'] += 1; m = str(x[ri['Email']]).strip().lower()
+            if m in ck_mail or nk2(x[ri['Nome']]) in cn2: c['mp2_com_checkin'] += 1; continue
+            t = d3['norm'](str(x[ri['DDD']]) + str(x[ri['Telefone']])) or d3['norm'](x[ri['Telefone']])
+            if not t: c['mp2_sem_tel'] += 1; continue
+            if t in sair or t in sel: c['mp2_ja_na_lista'] += 1; continue
+            sel[t] = d3['primeiro'](x[ri['Nome']])
     c.update({'compradores': comp, 'checkins_na_aba': len(ck) - 1, 'enviar': len(sel)})
     return sel, c
 def enviar(tels):
