@@ -868,52 +868,17 @@ Quem ainda não fez o check-in no Óbvio, faça agora. É a sua confirmação de
 Prof. Marcio
 ```
 
-## CHECKIN-GRUPO-04 · Faltam dois dias
+## CHECKIN-LEMBRETE-01 · 17/11 19h
 
 - fase: 04 · ATIVAÇÃO DOS COMPRADORES
 - pasta: Grupo
-- quando: qua 18/11 11h
-- linha: GRUPO!73
+- quando: 17/11 19h
+- origem: pedido dele em 17/11 (2 por dia, simples)
 
 ```copy
-Meus amigos, faltam dois dias.
+Boa noite, meus amigos. A imersão começa sexta, 20/11, às 10h.
 
-Se você já fez o check-in no Óbvio, obrigado, está tudo certo. Se ainda não fez, este é o momento: toque no link, entre com o e-mail da compra (na primeira vez, a senha é 12345678) e confirme a sua presença.
-
-[LINK DO CHECK-IN NO ÓBVIO]
-
-Prof. Marcio
-```
-
-## CHECKIN-GRUPO-05 · Amanhã começamos
-
-- fase: 04 · ATIVAÇÃO DOS COMPRADORES
-- pasta: Grupo
-- quando: qui 19/11 9h
-- linha: GRUPO!74
-
-```copy
-Bom dia, meus amigos. Amanhã, às 10h, a gente começa.
-
-Faça o check-in no Óbvio hoje, com calma, para não deixar para a hora. É ele que confirma a sua presença e libera o seu acesso. Na primeira vez, a senha é 12345678.
-
-[LINK DO CHECK-IN NO ÓBVIO]
-
-Nos vemos amanhã.
-Prof. Marcio
-```
-
-## CHECKIN-GRUPO-06 · Hoje às 10h
-
-- fase: 04 · ATIVAÇÃO DOS COMPRADORES
-- pasta: Grupo
-- quando: sex 20/11 8h
-- linha: GRUPO!75
-
-```copy
-Bom dia, meus amigos. Hoje é o dia. Às 10h, começamos.
-
-Se você ainda não fez o check-in no Óbvio, faça agora. Sem ele você não consegue entrar na imersão, e às 10h eu já vou estar começando.
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
 
 Como fazer o check-in:
 1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
@@ -921,27 +886,21 @@ Como fazer o check-in:
 3. Na primeira vez, a senha é 12345678.
 4. Confirme a sua presença.
 
-Te espero às 10h.
-Forte abraço,
+Se você já fez, está tudo certo.
 Prof. Marcio
 ```
 
-
-## GRUPO-PART-02 · Como se preparar
+## CHECKIN-LEMBRETE-02 · 18/11 11h
 
 - fase: 04 · ATIVAÇÃO DOS COMPRADORES
 - pasta: Grupo
-- quando: qua 18/11 19h
-- origem: escrita a pedido dele em 17/11 (fora do painel)
+- quando: 18/11 11h
+- origem: pedido dele em 17/11 (2 por dia, simples)
 
 ```copy
-Meus amigos, faltam dois dias. Três pedidos para você chegar pronto:
+Bom dia, meus amigos. Faltam dois dias para a imersão: sexta, 20/11, às 10h.
 
-1. Separe um caso real, de um cliente ou da sua família: quais imóveis, quem são os herdeiros, se tem empresa. Nós vamos usar.
-2. Reserve das 10h às 18h na sexta, no sábado e no domingo. É imersão: quanto mais presente, mais você leva.
-3. Deixe o Zoom instalado e atualizado no computador.
-
-E o principal: o check-in no Óbvio. Só entra quem fez.
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
 
 Como fazer o check-in:
 1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
@@ -949,25 +908,21 @@ Como fazer o check-in:
 3. Na primeira vez, a senha é 12345678.
 4. Confirme a sua presença.
 
+Se você já fez, está tudo certo.
 Prof. Marcio
 ```
 
-## GRUPO-PART-03 · Amanhã às 10h
+## CHECKIN-LEMBRETE-03 · 18/11 19h
 
 - fase: 04 · ATIVAÇÃO DOS COMPRADORES
 - pasta: Grupo
-- quando: qui 19/11 19h
-- origem: escrita a pedido dele em 17/11 (fora do painel)
+- quando: 18/11 19h
+- origem: pedido dele em 17/11 (2 por dia, simples)
 
 ```copy
-Meus amigos, amanhã às 10h a gente começa.
+Boa noite, meus amigos. Faltam dois dias para a imersão.
 
-O combinado para os três dias:
-• Das 10h às 18h, horário de Brasília, ao vivo pelo Zoom.
-• Chegue uns 10 minutos antes.
-• Tenha papel, caneta e o seu caso real por perto.
-
-Se o seu check-in ainda não está feito, faça hoje à noite. Amanhã cedo não vai dar tempo de resolver problema de acesso.
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
 
 Como fazer o check-in:
 1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
@@ -975,21 +930,87 @@ Como fazer o check-in:
 3. Na primeira vez, a senha é 12345678.
 4. Confirme a sua presença.
 
-Até amanhã.
+Se você já fez, está tudo certo.
 Prof. Marcio
 ```
 
-## GRUPO-PART-04 · Começa em 30 minutos
+## CHECKIN-LEMBRETE-04 · 19/11 9h
 
 - fase: 04 · ATIVAÇÃO DOS COMPRADORES
 - pasta: Grupo
-- quando: sex 20/11 9h30
-- origem: escrita a pedido dele em 17/11 (fora do painel)
+- quando: 19/11 9h
+- origem: pedido dele em 17/11 (2 por dia, simples)
+
+```copy
+Bom dia, meus amigos. Amanhã, às 10h, começamos a imersão.
+
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Se você já fez, está tudo certo.
+Prof. Marcio
+```
+
+## CHECKIN-LEMBRETE-05 · 19/11 19h
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: 19/11 19h
+- origem: pedido dele em 17/11 (2 por dia, simples)
+
+```copy
+Boa noite, meus amigos. Amanhã, às 10h, começamos.
+
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Se você já fez, está tudo certo.
+Prof. Marcio
+```
+
+## CHECKIN-LEMBRETE-06 · 20/11 8h
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: 20/11 8h
+- origem: pedido dele em 17/11 (2 por dia, simples)
+
+```copy
+Bom dia, meus amigos. Hoje, às 10h, começamos.
+
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
+
+Como fazer o check-in:
+1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
+2. Entre com o mesmo e-mail que você usou na compra.
+3. Na primeira vez, a senha é 12345678.
+4. Confirme a sua presença.
+
+Se você já fez, está tudo certo.
+Prof. Marcio
+```
+
+## CHECKIN-LEMBRETE-07 · 20/11 9h30
+
+- fase: 04 · ATIVAÇÃO DOS COMPRADORES
+- pasta: Grupo
+- quando: 20/11 9h30
+- origem: pedido dele em 17/11 (2 por dia, simples)
 
 ```copy
 Meus amigos, em 30 minutos começamos.
 
-Quem ainda não fez o check-in, faça agora. É ele que libera a sua entrada.
+Lembrete importante: só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.
 
 Como fazer o check-in:
 1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
@@ -997,27 +1018,6 @@ Como fazer o check-in:
 3. Na primeira vez, a senha é 12345678.
 4. Confirme a sua presença.
 
-Te vejo às 10h.
-Prof. Marcio
-```
-
-## GRUPO-PART-05 · Começamos
-
-- fase: 04 · ATIVAÇÃO DOS COMPRADORES
-- pasta: Grupo
-- quando: sex 20/11 10h
-- origem: escrita a pedido dele em 17/11 (fora do painel)
-
-```copy
-Começamos, meus amigos. Estou ao vivo agora.
-
-Se você ainda não entrou porque falta o check-in, faça agora e venha.
-
-Como fazer o check-in:
-1. Toque no link: [LINK DO CHECK-IN NO ÓBVIO]
-2. Entre com o mesmo e-mail que você usou na compra.
-3. Na primeira vez, a senha é 12345678.
-4. Confirme a sua presença.
-
+Se você já fez, está tudo certo.
 Prof. Marcio
 ```
