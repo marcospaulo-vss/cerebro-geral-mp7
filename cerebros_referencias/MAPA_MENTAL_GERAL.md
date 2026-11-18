@@ -36,6 +36,7 @@ mindmap
       Reconquista e Lei do Silêncio
       Raique Carmelo
       Pablo Marçal
+      Daniel Goleman Inteligência Emocional
 ```
 
 ## Cérebros
@@ -56,6 +57,7 @@ mindmap
 | Pessoal: término e reaproximação | Reconquista_e_Manipulacao | [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Reconquista_e_Manipulacao/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
 | Pessoal: contato zero | Lei_do_Silencio | sem mapa próprio | [[cerebros_referencias/Lei_do_Silencio/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
 | Pessoal: pregações | Raique_Carmelo | sem mapa | [[cerebros_referencias/Raique_Carmelo/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
+| Pessoal: inteligência emocional e autoconhecimento | Daniel_Goleman_Inteligencia_Emocional | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Pessoal: família e networking | Pablo_Marcal | [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 
 ## Pontes entre os cérebros
@@ -72,6 +74,8 @@ Cada ponte está detalhada na seção "Ligações com outros cérebros" do mapa 
 - **Matheus com a mensageria**: planilha operacional e painel de cada disparo.
 - **PNL (O'Connor) com Ladeira e Érico**: rapport, metamodelo e ressignificação de objeções na conversa 1 a 1 e no script; redação clara (cap. 13) na copy.
 - **PNL com Bruno e Jev**: TOTE com saída em todo loop e prompt especificado pelo metamodelo.
+- **Goleman com a PNL (pessoal)**: Goleman explica a emoção pelo cérebro e pela pesquisa; a PNL dá a técnica para mudar o estado (âncoras, quebra de estado, ressignificação). Empatia e sintonia (Goleman 7 e 8) com rapport e calibração (PNL 4).
+- **Goleman com Pablo Marçal e Reconquista (pessoal)**: família como escola emocional (cap. 12) e sinais de briga destrutiva no casal (cap. 9).
 - **Raian**: tom provocativo e primeira pessoa, para usar junto com a copy do Ladeira.
 
 ## Como usar com as skills

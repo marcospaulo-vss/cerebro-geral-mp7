@@ -50,6 +50,7 @@ Onde fica a transcrição bruta de cada um:
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
 | Joseph O'Connor (PNL) | transcrição única em `cursos/manual-pnl-joseph-oconnor-youtube/`; uma nota por capítulo em `cerebros_referencias/Joseph_OConnor_PNL/capitulos/` |
+| Daniel Goleman (Inteligência Emocional) | duas transcrições em `cursos/inteligencia-emocional-goleman-youtube/`; uma nota por capítulo em `cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/capitulos/` |
 | Matheus do Excel | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR\|índice Excel Inovador]] (em `cursos/`); notas por módulo em `cursos/excel-inovador-express-matheus-do-excel/notas/` |
 
 ## Mapas mentais
@@ -66,6 +67,7 @@ Onde fica a transcrição bruta de cada um:
 - Pablo Marçal: [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas|Canvas]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
 - Joseph O'Connor (PNL): [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL]] · [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA|Consulta rápida]]
+- Daniel Goleman (Inteligência Emocional, pessoal): [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA|Consulta rápida]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
 ## 3. Os cérebros
@@ -86,9 +88,10 @@ Onde fica a transcrição bruta de cada um:
 | Matheus do Excel | Excel e Google Sheets: base e validação, fórmulas (SE, SOMASES, PROCV, PROCX, FILTRO), texto, tabela dinâmica, gráficos, formatação condicional, macros, dashboards | [P] | 178 aulas (17 h), 6 frameworks, 25 notas de módulo, consulta rápida | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|Matheus: perfil]]; [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Matheus: consulta rápida]] | Google Sheets (conferido por nós), funções de data, Power Query, VBA escrito à mão; planilhas de apoio não vieram |
 | Luiz Main | Clone digital, voz, lip-sync, influencer de IA, esteira de edição, preço de serviço | [P] | 67 aulas (9,2 h), 6 frameworks, 2 notas | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|Luiz Main: perfil]] | Copy de venda e estratégia de lançamento |
 | Joseph O'Connor (PNL) | Comunicação e mudança: metas bem formuladas, rapport, sentidos, estados e âncoras, estratégias e modelagem, metamodelo, modelo Milton, metáfora, redação, negociação, ressignificação | [L] | audiobook de 11,3 h, 16 capítulos + apêndices, 17 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|PNL: perfil]]; [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA\|PNL: consulta rápida]] | Base científica fraca (pistas oculares, química); não é método de venda nem de lançamento; técnicas terapêuticas não servem para lead |
+| Daniel Goleman (pessoal) | Inteligência emocional: cérebro emocional e sequestro, autoconsciência, raiva, ansiedade e tristeza, motivação e fluxo, empatia, casamento, trabalho, saúde, família, trauma, temperamento, educação emocional | [L] | audiobook em 2 vídeos (~138 mil palavras), 16 capítulos + apêndices, 18 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|Goleman: perfil]]; [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA\|Goleman: consulta rápida]] | Ciência de 1995 com partes revistas; "QE > QI" é exagero; não é terapia |
 | Pablo Marçal (pessoal) | Família, identidade e networking | [P] | 98 aulas (16 h), 11 frameworks, 2 notas | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|Pablo: perfil]] | Dados de resultado; só os frameworks 07 a 11 servem a trabalho, como hipótese |
 
-**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo e Pablo Marçal não entram em tarefa de trabalho, a não ser que você peça.
+**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo, Pablo Marçal e Daniel Goleman não entram em tarefa de trabalho, a não ser que você peça.
 
 Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa-de-valor]].
 

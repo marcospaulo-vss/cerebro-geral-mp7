@@ -104,6 +104,8 @@ mindmap
 
 ## Ligações com outros cérebros
 
+- **Daniel Goleman (Inteligência Emocional, pessoal):** é o par deste livro. Goleman explica a emoção pelo cérebro e pela pesquisa; aqui estão as técnicas. Estado e âncoras (cap. 6) com o sequestro e a raiva (Goleman caps. 2 e 5); rapport (cap. 4) com empatia (Goleman cap. 7). [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL]].
+
 - **Leandro Ladeira:** a venda 1 a 1 no WhatsApp dele ganha o rapport (acompanhar e liderar), o metamodelo para a objeção e a estratégia de compra. Copy do Ladeira + regras de redação do cap. 13. [[cerebros_referencias/Leandro_Ladeira/MAPA_MENTAL]].
 - **Érico Rocha:** o script de vendas e o tratamento de objeções casam com pré-ressignificação (cap. 15) e metáfora/história (cap. 12); estados e âncoras na live (cap. 6). [[cerebros_referencias/Erico_Rocha/MAPA_MENTAL]].
 - **Bruno Bracaioli e Jev:** TOTE e "saída em todo loop" (cap. 8) são o mesmo princípio de agente e automação; metamodelo = especificar o prompt. [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL]].
