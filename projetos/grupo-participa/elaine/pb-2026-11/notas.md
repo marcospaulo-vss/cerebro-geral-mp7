@@ -485,3 +485,9 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 - Live: https://www.youtube.com/watch?v=2nyv5r-9yZ8 (mesmo vídeo da "última live" de 16/11). Os 5 links -g do Switchy de hoje passaram a apontar para ela, com as mesmas UTMs (PUT /v1/links/{uniq} funciona). SendFlow sem mudança: o link curto é o mesmo.
 - Planilha: GRUPO H159:H163 e NOTAS 288. Docs: a ponte publicada não tem `doc_trocar` (precisa publicar nova versão do ponte.gs) e não há conector do Google Docs nesta conversa.
 - 18/11 01h05 · GRUPOS SV CONCLUÍDOS: 58 de 58 criados na campanha "SV · Sessão de Viabilidade · grupos individuais", todos com a foto do PB e com nome + link enviados à Deborah no Slack. Criadores: 0541 (11), 1410 (2, banido às 13h44 de 17/11), 2536, 3994, 5975, 1223 e 6933 (9 cada), revezando a cada 12 min depois do banimento. Dra. Elaine participante em todos menos Ney. Fora da lista: 2 reembolsos e as páginas 4 a 6 da agenda, não enviadas. Confirmação do Slack restaurada nas configurações.
+
+## 18/11 10h15 · Fechamento oficial (hoje): nome dos grupos
+
+- Copies do dia em rascunho: copy/grupo, api, ligacao e sms/fechamento-18-11.md.
+- Ordem do Marcos Paulo: grupos primeiro, nome "último dia", sem o 2536. Nome HOJE 19H30 · ÚLTIMO DIA nos atuais (VIP 39 + GERAL 35), 10 lotes de 7 a 8 grupos, um por minuto das 10h18 às 10h27, rodízio 3994 / 1223 / 6933.
+- 9725 (Elaine Antigos) está banido: grupos antigos fora. 0541 não aparece como admin nos grupos atuais (conferir antes de mandar mensagem por ele).
