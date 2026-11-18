@@ -1,7 +1,7 @@
 ---
 tipo: spec
 atualizado: 2026-11-18
-status: planejamento
+status: standby (18/11, pedido do Marcos Paulo)
 ---
 
 # Painel de mensageria
