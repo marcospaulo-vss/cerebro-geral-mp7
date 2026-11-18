@@ -10,13 +10,17 @@ FROM = open(os.path.expanduser('~/.config/infobip/remetente_2976')).read().strip
 TESTE = open(os.path.expanduser('~/.config/infobip/teste_1203')).read().strip()
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d949a8b8b7/raw/'
 PECAS = {  # 18/11 fechamento oficial: só MQL (vip). Arte de cada peça definida depois (ARTE_<peça>), o pedido de comentário vai na imagem
- 'hoje': ('pb_2026_11_fd_hoje_v2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/cd15a473-0ac2-4147-9bc3-e347908e8589/pb-fd-api-hoje.jpg', 'pb-2026-11-fd-hoje', 'pb-2026-11-fd-hoje'),
- 'tarde': ('pb_2026_11_fd_tarde_v2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/1adf5a3f-b6bf-430b-ac1c-2c4322c2f709/pb-fd-api-tarde.jpg', 'pb-2026-11-fd-tarde', 'pb-2026-11-fd-tarde'),
+ 'hoje': ('pb_2026_11_live_hoje', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/cd15a473-0ac2-4147-9bc3-e347908e8589/pb-fd-api-hoje.jpg', 'pb-2026-11-fd-hoje', 'pb-2026-11-fd-hoje'),
+ 'tarde': ('pb_2026_11_aq_live_v2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/1adf5a3f-b6bf-430b-ac1c-2c4322c2f709/pb-fd-api-tarde.jpg', 'pb-2026-11-fd-tarde', 'pb-2026-11-fd-tarde'),
  '1hora': ('pb_2026_11_fd_1hora', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/48afee05-6120-4bea-b8df-89394e01ac96/pb-fd-api-1hora.jpg', 'pb-2026-11-fd-1hora', 'pb-2026-11-fd-1hora'),
  'aovivo': ('pb_2026_11_fd_aovivo', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/2b7113b4-d550-4557-88ae-2f89b9f5cc1a/pb-fd-api-aovivo.jpg', 'pb-2026-11-fd-aovivo', 'pb-2026-11-fd-aovivo'),
  'tempo': ('pb_2026_11_fd_tempo', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo', 'pb-2026-11-fd-tempo'),
  'tempo2': ('pb_2026_11_fd_tempo2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo2', 'pb-2026-11-fd-tempo2'),
  'tempo3': ('pb_2026_11_fd_tempo3', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo3', 'pb-2026-11-fd-tempo3')}
+YT = '2nyv5r-9yZ8&utm_source=api&utm_medium=mensageria&utm_campaign=seminario-conjunto-2026-11&utm_term=fechamento-oficial&utm_content='
+EXTRA = {  # 11h35: fd_hoje/tarde (v1 e v2) viraram Marketing; uso templates do PB já aprovados como Utilidade, com variáveis
+ 'hoje': (['quarta, 18/11', 'o Prof. Marcio, Juliano e Bernadette', 'Eleições acabaram. E o seu patrimônio?'], YT + 'live-hoje-ap'),
+ 'tarde': (['hoje, quarta, 18/11', 'Eleições acabaram. E o seu patrimônio?'], YT + 'aq-live-tarde-ap')}
 PECA = sys.argv[1]; NOME, ARTE, BVIP, BGERAL = PECAS[PECA]; ARTE = os.environ.get('ARTE_PB', ARTE); BULK = {'vip': BVIP, 'geral': BGERAL}
 IMG = ARTE if ARTE.startswith('http') else G + ARTE
 LEADS = '1UZQgSd1rd--uaaE_kyqvCoysKi5nAqfJOIpAq2uNRK0'
@@ -69,7 +73,7 @@ def conferir():
     st = {t['name']: (t['status'], t['category']) for t in d['templates']} if d else {}
     return {p: st.get(n) == ('APPROVED', 'UTILITY') for p, n in TPL.items()}, {n: st.get(n) for n in TPL.values()}
 def enviar(pub, tels, bulk):
-    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n]}, 'header': {'type': 'VIDEO' if IMG.endswith('.mp4') else 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
+    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n] + EXTRA.get(PECA, ([], None))[0]}, **({'buttons': [{'type': 'URL', 'parameter': EXTRA[PECA][1]}]} if PECA in EXTRA else {}), 'header': {'type': 'VIDEO' if IMG.endswith('.mp4') else 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
     ok, rej, aceitos = 0, {}, []
     for i in range(0, len(msgs), 100):
         req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
