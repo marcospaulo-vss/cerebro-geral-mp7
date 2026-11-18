@@ -12,7 +12,8 @@ G = 'https://gist.githubusercontent.com/marcospaulo-vss/e09793edc0d59dcf45f504d9
 PECAS = {  # 18/11 fechamento oficial: só MQL (vip). Arte de cada peça definida depois (ARTE_<peça>), o pedido de comentário vai na imagem
  'hoje': ('pb_2026_11_live_hoje', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/cd15a473-0ac2-4147-9bc3-e347908e8589/pb-fd-api-hoje.jpg', 'pb-2026-11-fd-hoje', 'pb-2026-11-fd-hoje'),
  'tarde': ('pb_2026_11_aq_live_v2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/1adf5a3f-b6bf-430b-ac1c-2c4322c2f709/pb-fd-api-tarde.jpg', 'pb-2026-11-fd-tarde', 'pb-2026-11-fd-tarde'),
- '1hora': ('pb_2026_11_fd_1hora', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/48afee05-6120-4bea-b8df-89394e01ac96/pb-fd-api-1hora.jpg', 'pb-2026-11-fd-1hora', 'pb-2026-11-fd-1hora'),
+ '1hora': ('pb_2026_11_fd_1hora_video', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/2cf16bbd-da32-408b-b1db-05f83767a877/pb-fd-video-marcio.mp4',  # 15h40: trocada pelo vídeo do Prof. Marcio (antes pb_2026_11_fd_1hora + pb-fd-api-1hora.jpg)
+ 'pb-2026-11-fd-1hora', 'pb-2026-11-fd-1hora'),
  'aovivo': ('pb_2026_11_fd_aovivo', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/2b7113b4-d550-4557-88ae-2f89b9f5cc1a/pb-fd-api-aovivo.jpg', 'pb-2026-11-fd-aovivo', 'pb-2026-11-fd-aovivo'),
  'tempo': ('pb_2026_11_fd_tempo', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo', 'pb-2026-11-fd-tempo'),
  'tempo2': ('pb_2026_11_fd_tempo2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo2', 'pb-2026-11-fd-tempo2'),

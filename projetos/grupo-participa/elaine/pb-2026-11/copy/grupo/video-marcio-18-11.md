@@ -58,3 +58,13 @@ Se fizer sentido para você e para a sua família, o lembrete está aqui:
 - Vídeo e texto na mesma mensagem (vídeo com legenda), para o texto aparecer embaixo do vídeo.
 - Link próprio da peça (Switchy, sufixo -g), apontando para a live com UTM.
 - Teste no Contingência primeiro; depois VIP, GERAL e antigos em modo seguro (0541, 3994, 5975).
+
+## API 18h30 (troca do "falta 1 hora"), versão 1 em Utilidade
+
+Pedido do Marcos Paulo às 15h30: a API de falta 1 hora sai com o vídeo e a versão 1. Template `pb_2026_11_fd_1hora_video` (2976, Utilidade pedida), cabeçalho de vídeo (comprimido para 12 MB), botão "Ativar o lembrete" → `o.patrimoniobrasil.com.br/o-recado-do-marcio-ap`. Só MQL. Se a Meta não aprovar como Utilidade até 18h20, sai o `pb_2026_11_fd_1hora` original.
+
+> Lembrete da sua inscrição: {{1}}, falta 1 hora para o encontro de fechamento oficial do Seminário Patrimônio Brasil, hoje às 19h30 (horário de Brasília), ao vivo no YouTube.
+>
+> No vídeo acima, o Prof. Marcio explica o que mudou para o patrimônio depois das eleições de 2026 e quem vai pagar essa conta (a partir de 1:14). Para ativar o lembrete, toque no botão abaixo.
+>
+> Para parar mensagens, digite SAIR.
