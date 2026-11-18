@@ -49,6 +49,7 @@ Onde fica a transcrição bruta de cada um:
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
+| Joseph O'Connor (PNL) | transcrição única em `cursos/manual-pnl-joseph-oconnor-youtube/`; uma nota por capítulo em `cerebros_referencias/Joseph_OConnor_PNL/capitulos/` |
 | Matheus do Excel | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR\|índice Excel Inovador]] (em `cursos/`); notas por módulo em `cursos/excel-inovador-express-matheus-do-excel/notas/` |
 
 ## Mapas mentais
@@ -64,6 +65,7 @@ Onde fica a transcrição bruta de cada um:
 - Luiz Main: [[cerebros_referencias/Luiz_Main/MAPA_MENTAL]] · [[cerebros_referencias/Luiz_Main/MAPA_MENTAL.canvas|Canvas]]
 - Pablo Marçal: [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas|Canvas]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
+- Joseph O'Connor (PNL): [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL]] · [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA|Consulta rápida]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
 ## 3. Os cérebros
@@ -83,6 +85,7 @@ Onde fica a transcrição bruta de cada um:
 | Especialistas Obsidian | Obsidian: estrutura do cofre e MOCs, links, tags e YAML, Templater, Dataview, captura e processamento, backup e IA no cofre | [P] | 31 vídeos em português (2022 e 2023), 6 frameworks, 4 notas de módulo + mapa | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|Obsidian: perfil]] | Nada de negócio, só método de organizar nota; telas e plugins datados; consultas e modelos reconstruídos pela fala (testar antes) |
 | Matheus do Excel | Excel e Google Sheets: base e validação, fórmulas (SE, SOMASES, PROCV, PROCX, FILTRO), texto, tabela dinâmica, gráficos, formatação condicional, macros, dashboards | [P] | 178 aulas (17 h), 6 frameworks, 25 notas de módulo, consulta rápida | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|Matheus: perfil]]; [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Matheus: consulta rápida]] | Google Sheets (conferido por nós), funções de data, Power Query, VBA escrito à mão; planilhas de apoio não vieram |
 | Luiz Main | Clone digital, voz, lip-sync, influencer de IA, esteira de edição, preço de serviço | [P] | 67 aulas (9,2 h), 6 frameworks, 2 notas | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|Luiz Main: perfil]] | Copy de venda e estratégia de lançamento |
+| Joseph O'Connor (PNL) | Comunicação e mudança: metas bem formuladas, rapport, sentidos, estados e âncoras, estratégias e modelagem, metamodelo, modelo Milton, metáfora, redação, negociação, ressignificação | [L] | audiobook de 11,3 h, 16 capítulos + apêndices, 17 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|PNL: perfil]]; [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA\|PNL: consulta rápida]] | Base científica fraca (pistas oculares, química); não é método de venda nem de lançamento; técnicas terapêuticas não servem para lead |
 | Pablo Marçal (pessoal) | Família, identidade e networking | [P] | 98 aulas (16 h), 11 frameworks, 2 notas | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|Pablo: perfil]] | Dados de resultado; só os frameworks 07 a 11 servem a trabalho, como hipótese |
 
 **Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo e Pablo Marçal não entram em tarefa de trabalho, a não ser que você peça.
@@ -149,6 +152,9 @@ Você deixou o Comercial em 2026-10-20: use só se pedir.
 | Prompt de copy para assistente de IA (agente de copy) | [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/03-prompts-mestre-e-agentes-gpt\|InfluLab fw 03]] | fw 03: prompt universal, ciclos de refinamento, agentes GPT de copy | [P] |
 | Tom de voz provocativo e primeira pessoa (referência de estilo) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | seção 'Como o Maestro acopla' | [L] |
 | Tom de voz didático, com frases-âncora (referência de estilo) | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Érico: perfil]] | seção "Como acoplar este cérebro" | [P] |
+| Copy mais clara: verbo forte, cena, sem nominalização, frase curta | [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/13-redacao\|PNL cap. 13]] | 8 regras e índice de nevoeiro (referência) | [L] |
+| Pergunta certa para fala vaga do lead ou briefing vago | [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/10-meta-modelo\|PNL cap. 10]] | tabela do metamodelo | [L] |
+| Objeção e pré-ressignificação | [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/15-enquadramento\|PNL cap. 15]] | segmentar para cima e ressignificar | [L] |
 
 ### 4.4 Oferta e preço
 

@@ -1,6 +1,6 @@
 ---
 name: conselho-de-especialistas
-description: Mistura as estratégias dos especialistas de referência (Ladeira, Érico, InfluLab, Luiz Main, Bruno, Jev, Promovaweb, Matheus, Obsidian) para um cenário, mostrando onde concordam, onde divergem e um plano único. Use quando o Marcos Paulo disser "faz o suco", "mistura as estratégias", "o que cada um faria", "conselho dos especialistas", "compara o Ladeira e o Érico para esse caso".
+description: Mistura as estratégias dos especialistas de referência (Ladeira, Érico, InfluLab, Luiz Main, Bruno, Jev, Promovaweb, Matheus, Obsidian, O'Connor/PNL) para um cenário, mostrando onde concordam, onde divergem e um plano único. Use quando o Marcos Paulo disser "faz o suco", "mistura as estratégias", "o que cada um faria", "conselho dos especialistas", "compara o Ladeira e o Érico para esse caso".
 ---
 
 # Conselho de especialistas
@@ -20,6 +20,7 @@ Os caminhos desta skill partem da raiz do repositório aberto; fora dele, use o 
 | Modelo que classifica, roteia, pontua ou verifica sem gerar texto | `cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL.md` |
 | VPS, n8n, Evolution, Chatwoot, Mautic | `cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL.md` |
 | Planilha, fórmula, dashboard | `cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL.md` |
+| Rapport, objeção, perguntas, linguagem e redação clara (PNL) | `cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL.md` |
 | Clone digital, voz, esteira de edição | `cerebros_referencias/Luiz_Main/MAPA_MENTAL.md` |
 | Mensageria de evento | `mensageria/aplicacao-ladeira-erico.md`, depois os mapas de Ladeira e Érico |
 | Qual cérebro usar numa automação | `automacao/aplicacao-cerebros.md` |

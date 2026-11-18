@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-05
+atualizado: 2026-11-18
 ---
 
 # Roteador dos cérebros
@@ -46,6 +46,7 @@ Foco atual: IA, automação e mensageria. Aplicação pronta: [[automacao/aplica
 | Luiz Main | Clone digital, voz, lip-sync, esteira de edição, preço de serviço de IA | [[cerebros_referencias/Luiz_Main/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|no perfil]] |
 | Matheus do Excel | Excel e Sheets: fórmula, base, tabela dinâmica, dashboard, macro | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|no perfil]] |
 | Especialistas Obsidian | Estrutura do cofre, links, modelos, Dataview, captura | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|no perfil]] |
+| Joseph O'Connor (PNL) | Rapport, perguntas (metamodelo), objeção e ressignificação, linguagem sensorial e redação clara, estratégia de compra, estados, metas bem formuladas | [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Joseph_OConnor_PNL/frameworks/07-riscos-e-limites\|limites]] |
 | Raian Santos | Só tom provocativo e leitura; não tem método | sem mapa | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|abrir]] | sem seção |
 
 ## Pessoal

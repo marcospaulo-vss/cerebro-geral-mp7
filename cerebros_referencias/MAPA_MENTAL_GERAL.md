@@ -1,6 +1,6 @@
 ---
 tipo: moc
-atualizado: 2026-11-05
+atualizado: 2026-11-18
 ---
 
 # Mapa mental geral dos cérebros de referência
@@ -26,6 +26,8 @@ mindmap
       Luiz Eduardo Promovaweb
     Organizar
       Especialistas Obsidian
+    Comunicação e mudança
+      Joseph OConnor PNL
     Tom e leitura
       Raian Santos
     Planilhas e Dashboards
@@ -46,6 +48,7 @@ mindmap
 | Montar a máquina | Bruno Bracaioli | [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Bruno_Bracaioli/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/bruno-bracaioli\|ficha]] |
 | Infraestrutura e automação N8N/WhatsApp | Luiz Eduardo Fonseca | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Luiz_Eduardo_Promovaweb/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/luiz-eduardo-fonseca\|ficha]] |
 | Organizar o cofre | Especialistas Obsidian | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/especialistas-obsidian\|ficha]] |
+| Comunicação, rapport e linguagem (PNL) | Joseph O'Connor | [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Tom e leitura | Raian Santos | sem mapa (só livros) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/raian-santos\|ficha]] |
 | Automação em Excel e Dashboards | Matheus do Excel | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Modelo que classifica, roteia e verifica | Jev (TypeSafe AI) | [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Jev_TypeSafe/PERFIL_E_FRAMEWORKS\|perfil]] | — |
@@ -67,6 +70,8 @@ Cada ponte está detalhada na seção "Ligações com outros cérebros" do mapa 
 - **Jev com Bruno e Promovaweb**: Bruno monta o agente, Promovaweb a infraestrutura e Jev o modelo que decide dentro do fluxo.
 - **Luiz Main com InfluLab**: os dois produzem vídeo com IA; compare antes de escolher a ferramenta.
 - **Matheus com a mensageria**: planilha operacional e painel de cada disparo.
+- **PNL (O'Connor) com Ladeira e Érico**: rapport, metamodelo e ressignificação de objeções na conversa 1 a 1 e no script; redação clara (cap. 13) na copy.
+- **PNL com Bruno e Jev**: TOTE com saída em todo loop e prompt especificado pelo metamodelo.
 - **Raian**: tom provocativo e primeira pessoa, para usar junto com a copy do Ladeira.
 
 ## Como usar com as skills
