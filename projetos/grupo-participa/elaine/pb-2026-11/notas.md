@@ -524,3 +524,4 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 - Links criados no Switchy para as 10 peças (-g e -ga), menos ainda-da-tempo-hoje (erro 500). Copies em scratchpad/fd/pecas10.py.
 - 19h39: Marcos Paulo liberou o 2536. Teste no Contingência ok, ao vivo (05) reenviado na hora em VIP e GERAL (VIP confirmada enviada).
 - Agendado no 2536, só VIP e GERAL (GERAL +2 min), 5–10 s: 19h50 (06), 20h00 (09), 20h10 (10), 20h20 (07), 20h30 a 21h30 (11 a 17), pitch 23h59. Antigos fora: sem conta. Cancelei tudo que estava no 0541/3994.
+- 20h06: API Ainda dá tempo (pb_2026_11_fd_tempo, Utilidade), ordem do Marcos Paulo às 20h. Teste 1203 às 20h01 entregue; 9.153 MQL aceitos, 0 rejeitados (~R$ 732).
