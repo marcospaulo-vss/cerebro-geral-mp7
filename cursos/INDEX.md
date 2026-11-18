@@ -40,7 +40,7 @@ Voltar para [[cursos/CONTEXT]].
 | A Base de Tudo (Pablo Marçal) | concluído (12 blocos, 66 sub-aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/a-base-de-tudo-pablo-marcal/CURSO]] |
 | Networking Pro (Pablo Marçal) | concluído (32 aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/networking-pro-pablo-marcal/CURSO]] |
 | Manual de PNL, Joseph O'Connor (YouTube, audiobook) | lido (1 vídeo, 11,3 h, 16 capítulos); cérebro em cerebros_referencias/Joseph_OConnor_PNL | 2026-11-17 | [[cursos/manual-pnl-joseph-oconnor-youtube/CURSO]] |
-| Inteligência Emocional, Daniel Goleman (YouTube, audiobook) | transcrito, parte 1 de 2 (11,4 h) | 2026-11-18 | [[cursos/inteligencia-emocional-goleman-youtube/CURSO]] |
+| Inteligência Emocional, Daniel Goleman (YouTube, audiobook) | transcrito completo (2 vídeos, 16 capítulos) | 2026-11-18 | [[cursos/inteligencia-emocional-goleman-youtube/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].
