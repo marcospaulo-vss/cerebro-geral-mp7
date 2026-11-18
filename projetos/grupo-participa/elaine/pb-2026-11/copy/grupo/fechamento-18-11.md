@@ -112,3 +112,88 @@ O caminho é a Sessão de Viabilidade.
 - FD-PITCH-02 · 23h · Falta 1 hora para a Sessão de Viabilidade fechar. Às 23h59 o cronômetro zera e não reabre. [link] O caminho é a Sessão de Viabilidade.
 - FD-PITCH-03 · 23h30 · 30 minutos. [link] O caminho é a Sessão de Viabilidade.
 - FD-PITCH-04 · 23h50 · Últimos 10 minutos. Às 23h59, fecha. [link] O caminho é a Sessão de Viabilidade.
+
+
+# Versão final enviada (18/11, 10h45 em diante)
+
+Pedido do Marcos Paulo: mais do tema do dia e uma ação no chat da live (os grupos são só de admins). Atuais com -g, antigos com -ga.
+
+## FD-GRUPO-01 · 10h45
+Bom dia. 2026 foi o ano em que o Brasil votou... (ver notas.md 18/11) · EU VOU no chat · a-noite-que-ficou-g
+
+## FD-GRUPO-02 · 14:00
+
+Uma pergunta que quase ninguém faz em voz alta:
+
+Se amanhã você não estivesse aqui, a sua família saberia o que fazer?
+
+Em 2027, essa pergunta vai custar mais caro. A reforma tributária já obrigou os estados a cobrar o imposto da herança de forma progressiva: quanto maior o patrimônio, maior a alíquota. E em Brasília já se fala em taxar grandes fortunas e dividendos.
+
+Quem não organiza, deixa a conta para os filhos.
+
+É disso que o Prof. Marcio fala hoje, *às 19h30, ao vivo no YouTube*: https://o.patrimoniobrasil.com.br/sua-familia-saberia-g
+
+Antes, responda aqui embaixo, com sinceridade 👇
+
+O caminho é a Sessão de Viabilidade.
+
+Enquete: Hoje, a sua família saberia o que fazer? · Sim, está tudo organizado · Mais ou menos · Não, nunca falamos disso
+
+## FD-GRUPO-03 · 17:00
+
+Daqui a duas horas e meia, a pergunta que mais chegou aqui nos grupos ganha resposta: *o que muda para o patrimônio da minha família depois das eleições?*
+
+Hoje, às 19h30, ao vivo no YouTube:
+
+1. Juliano e Bernadette abrem com o cenário depois das urnas, sem torcida e sem achismo.
+2. O Prof. Marcio faz a palestra que ficou para trás: a relação entre política e patrimônio, e como proteger a sua família dela.
+3. Na tela, um cronômetro. Às 23h59, a Sessão de Viabilidade fecha e não reabre.
+
+Tem uma pergunta para o Prof. Marcio? Entre agora e deixe no chat da live 👇
+https://o.patrimoniobrasil.com.br/o-que-voce-vai-ver-g
+
+O caminho é a Sessão de Viabilidade.
+
+## FD-GRUPO-04 · 18:30
+
+Falta 1 hora.
+
+Às 19h30, o Prof. Marcio entra ao vivo no YouTube para falar do que as eleições mudam para quem tem patrimônio. É o último dia: às 23h59, a Sessão de Viabilidade fecha e não reabre.
+
+Chame quem decide com você, entre agora e escreva no chat da live de qual cidade você vai assistir 👇
+https://o.patrimoniobrasil.com.br/falta-uma-hora-g
+
+O caminho é a Sessão de Viabilidade.
+
+## FD-GRUPO-05 · 19:30
+
+🔴 Começou.
+
+O encontro de fechamento oficial do Patrimônio Brasil está ao vivo agora no YouTube. Juliano e Bernadette abrem a noite, e depois vem a palestra do Prof. Marcio sobre eleições e patrimônio.
+
+Entre agora e escreva *CHEGUEI* no chat 👇
+https://o.patrimoniobrasil.com.br/comecou-agora-g
+
+O caminho é a Sessão de Viabilidade.
+
+## FD-GRUPO-06 · 19:50
+
+Ainda dá tempo.
+
+Estamos ao vivo no YouTube, e a parte mais importante da noite ainda vem: o que fazer, na prática, para proteger o patrimônio da sua família depois das eleições.
+
+Entre e escreva *CHEGUEI* no chat 👇
+https://o.patrimoniobrasil.com.br/ainda-da-para-entrar-g
+
+O caminho é a Sessão de Viabilidade.
+
+## FD-GRUPO-07 · 20:20
+
+Se você ainda não entrou, este é o momento.
+
+A noite está ao vivo no YouTube, e o cronômetro da Sessão de Viabilidade já está na tela. Às 23h59, fecha e não reabre.
+
+Entre e deixe no chat a sua maior dúvida sobre o patrimônio da sua família 👇
+https://o.patrimoniobrasil.com.br/o-cronometro-ja-esta-g
+
+O caminho é a Sessão de Viabilidade.
