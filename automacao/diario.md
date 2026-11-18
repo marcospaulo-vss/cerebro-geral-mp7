@@ -16,3 +16,4 @@ Uma linha por decisão ou entrega, a mais nova em cima.
 | 2026-10-20 | Trava: `guard.js` bloqueia ler o `.env` pelo terminal | `.claude/README.md` |
 | 2026-10-20 | Cérebro do Bruno completo (50 gravações) e modelo comparado com o cérebro | [[cerebros_referencias/Bruno_Bracaioli/modelo-bruno-x-cerebro-mp7]] |
 | 2026-10-19 | Skills de estratégia: `estrategia-ladeira`, `estrategia-erico`, `conselho-de-especialistas` | `.claude/skills/` |
+- 2026-11-18 · Painel de mensageria: spec em ondas em automacao/painel-mensageria/README.md (pedido do Marcos Paulo: centralizar as 3 planilhas numa tela de status). Decisões pendentes: quais planilhas, quem vê, Sheets ou web primeiro.
