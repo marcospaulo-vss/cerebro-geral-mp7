@@ -249,3 +249,58 @@ Deixe no chat a sua maior dúvida 👇
 https://o.patrimoniobrasil.com.br/o-cronometro-ja-esta-g
 
 O caminho é a Sessão de Viabilidade.
+
+## Versão final emocional (18/11 17h, pedido do Marcos Paulo: "seja mais emocional, fale mais sobre a sessão")
+Substitui a versão curta a partir da 04 (a 03, vídeo das 17h, já estava saindo).
+
+### FD-GRUPO-04 · 18:30
+
+Falta 1 hora.
+
+Pensa em tudo o que você construiu até aqui. A casa, o trabalho de uma vida, o que vai ficar para os seus filhos.
+
+Às 19h30, o Prof. Marcio mostra o que muda para esse patrimônio depois das eleições. E hoje é o último dia da Sessão de Viabilidade: um especialista em holding familiar olha o patrimônio da sua família com você e diz por onde começar. Às 23h59, ela fecha de vez.
+
+Escreva no chat de qual cidade você vai assistir 👇
+https://o.patrimoniobrasil.com.br/falta-uma-hora-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-05 · 19:30
+
+🔴 Começou. Estamos ao vivo no YouTube.
+
+Hoje não é sobre política. É sobre a sua família não ficar com a conta, nem com a dúvida, quando você não estiver aqui.
+
+Juliano, Bernadette e o Prof. Marcio mostram o cenário e o caminho: a Sessão de Viabilidade, em que um especialista analisa o patrimônio de vocês e diz, com clareza, o que fazer.
+
+Entre e escreva *CHEGUEI* no chat 👇
+https://o.patrimoniobrasil.com.br/comecou-agora-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-06 · 19:50
+
+Ainda dá tempo.
+
+Quantas vezes a conversa sobre o futuro da família ficou para depois? Hoje ela pode começar.
+
+Na Sessão de Viabilidade, você e quem decide com você sentam com um especialista em holding familiar. Ele olha o patrimônio de vocês e mostra se a estrutura é viável e por onde começar, antes de qualquer contratação.
+
+Entre na live e escreva *CHEGUEI* no chat 👇
+https://o.patrimoniobrasil.com.br/ainda-da-para-entrar-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-07 · 20:20
+
+Se você ainda não entrou, este é o momento.
+
+O que você construiu levou uma vida. Organizar começa com uma conversa.
+
+A Sessão de Viabilidade é essa conversa: um especialista analisa o patrimônio da sua família, com você e com quem você quiser do lado, e entrega o diagnóstico e o caminho. O cronômetro já está correndo: às 23h59, fecha de vez.
+
+Deixe no chat a sua maior dúvida 👇
+https://o.patrimoniobrasil.com.br/o-cronometro-ja-esta-g
+
+O caminho é a Sessão de Viabilidade.

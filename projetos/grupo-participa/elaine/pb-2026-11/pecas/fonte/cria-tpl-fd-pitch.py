@@ -4,9 +4,9 @@ import json, os, time, urllib.request, urllib.error
 IB, IK, FROM = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY'], '5521977052976'
 IB = IB if IB.startswith('http') else 'https://' + IB
 H = {'Authorization': 'App ' + IK, 'Accept': 'application/json', 'Content-Type': 'application/json'}
-NOME = 'pb_2026_11_fd_pitch_v2'  # v1 tinha 'à vista ou em até 2x' (recusado 16h55)
-TXT = ('{{1}}, hoje é o último dia: a Sessão de Viabilidade do Patrimônio Brasil fecha de vez às 23h59 (horário de Brasília).\n\n'
-       'Um especialista em holding familiar analisa o patrimônio da sua família com você e diz se a estrutura é viável e por onde começar.\n\n'
+NOME = 'pb_2026_11_fd_pitch_v3'  # v3: mais emocional e mais sobre a Sessão (pedido 17h)  # v1 tinha 'à vista ou em até 2x' (recusado 16h55)
+TXT = ('{{1}}, você passou a vida construindo para que a sua família tivesse segurança. Hoje é o último dia da Sessão de Viabilidade do Patrimônio Brasil: às 23h59 (horário de Brasília), ela fecha de vez.\n\n'
+       'Na Sessão, um especialista em holding familiar analisa o patrimônio da sua família com você, com o cônjuge e os filhos se quiser, e diz com clareza se a holding é viável e por onde começar.\n\n'
        '*R$ 1.997*. O valor é abatido nas etapas seguintes, e você tem 7 dias de garantia.\n\n'
        'O caminho é a Sessão de Viabilidade. Para garantir a sua, toque no botão abaixo.')
 def req(url, body=None):
