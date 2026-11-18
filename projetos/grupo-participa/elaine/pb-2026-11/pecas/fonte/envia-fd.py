@@ -73,7 +73,7 @@ def conferir():
     st = {t['name']: (t['status'], t['category']) for t in d['templates']} if d else {}
     return {p: st.get(n) == ('APPROVED', 'UTILITY') for p, n in TPL.items()}, {n: st.get(n) for n in TPL.values()}
 def enviar(pub, tels, bulk):
-    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n] + EXTRA.get(PECA, ([], None))[0]}, **({'buttons': [{'type': 'URL', 'parameter': EXTRA[PECA][1]}]} if PECA in EXTRA else {}), 'header': {'type': 'VIDEO' if IMG.endswith('.mp4') else 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
+    msgs = [{'from': FROM, 'to': t, 'callbackData': bulk, 'content': {'templateName': TPL[pub], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [n] + EXTRA.get(PECA, ([], None))[0]}, **({'buttons': [{'type': 'URL', 'parameter': EXTRA[PECA][1]}, {'type': 'QUICK_REPLY', 'parameter': 'sair'}]} if PECA in EXTRA else {}), 'header': {'type': 'VIDEO' if IMG.endswith('.mp4') else 'IMAGE', 'mediaUrl': IMG}}}} for t, n in tels.items()]
     ok, rej, aceitos = 0, {}, []
     for i in range(0, len(msgs), 100):
         req = urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': bulk, 'messages': msgs[i:i + 100]}).encode(), method='POST', headers=H)
