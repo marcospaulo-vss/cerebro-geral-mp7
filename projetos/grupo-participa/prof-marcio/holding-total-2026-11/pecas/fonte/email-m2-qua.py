@@ -42,7 +42,8 @@ PECAS = {
   'aluno_abre': f'{NOME}, você faz ou fez parte do Time Holding Brasil, então vou direto ao ponto.', 'lead_abre': f'{NOME},',
   'corpo': ['Falta 1 hora.',
             'Às 22h, o link do Holding Total sai do ar. São três dias comigo, ao vivo, de 20 a 22/11, das 10h às 18h, pelo Zoom, com câmera aberta, para sair com o método completo de holding familiar, já com a decisão do STF sobre o ITBI dentro dele.',
-            'Se você assistiu ao vídeo e ficou na dúvida, a garantia resolve: você assiste aos três dias e, se achar que não valeu, pede o reembolso em até 2 dias úteis depois da imersão. Isso é além do direito de arrependimento do art. 49 do CDC.'],
+            # garantia trocada pela da copy da sala das 14h (ordem dele 18/11 17h: "agende o falta uma hora"; a do painel contradizia)
+            'Se você assistiu ao vídeo e ficou na dúvida, a garantia resolve: são 7 dias de garantia, contados da data da compra. Quem garante hoje assiste aos três dias ainda dentro do prazo.'],
   'aluno_fecho': ['Você é da casa. Te espero lá.'],
   'lead_fecho': ['Quem começa agora começa junto. Te espero lá.']},
 }
