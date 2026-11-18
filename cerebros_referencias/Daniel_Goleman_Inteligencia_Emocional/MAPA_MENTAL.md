@@ -75,6 +75,8 @@ Regras para o dia a dia, tiradas do livro. Quando o caso for de trabalho, só se
 
 ## Por onde começar (estudo para a vida)
 
+> **Para praticar:** siga o [[cursos/inteligencia-emocional-goleman-youtube/notas/guia-pratico|guia prático de 6 semanas]] (Goleman + PNL, 15 minutos por dia). Os passos abaixo são o resumo.
+
 1. Leia o [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/capitulos/02-anatomia-de-um-sequestro-emocional|cap. 2]]: entender o sequestro já muda a relação com a própria raiva.
 2. Depois o [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/capitulos/04-conhece-te-a-ti-mesmo|cap. 4]] e o [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/capitulos/05-escravos-da-paixao|cap. 5]], fazendo as perguntas de "Para eu me conhecer".
 3. Por uma semana, anote uma vez por dia: o que senti, o que disparou, o que fiz, o que faria diferente.

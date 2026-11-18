@@ -16,4 +16,5 @@ Audiobook de *Inteligência Emocional: a teoria revolucionária que redefine o q
 - Transcrição parte 2 (caps. 13 a 16, apêndices e notas): [[cursos/inteligencia-emocional-goleman-youtube/transcricoes/02-LLj-_ncnrDk]]. Vem de outro canal (Super Audiobooks TV), porque o Abra sua Mente não publicou a parte 2; o narrador muda.
 - Cuidado: legenda automática, sem revisão.
 - **Estudo completo:** [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL|mapa e Decisões]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA|consulta rápida]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS|perfil, frameworks e notas de capítulo]]. Cérebro pessoal.
+- **Guia prático (6 semanas, Goleman + PNL):** [[cursos/inteligencia-emocional-goleman-youtube/notas/guia-pratico]].
 - Ligação: o cap. 6 do [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/06-estado-emocional|Manual de PNL]] trata de estados emocionais pelo lado prático.

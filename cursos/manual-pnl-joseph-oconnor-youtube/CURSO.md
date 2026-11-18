@@ -14,6 +14,7 @@ Audiobook completo do *Manual de Programação Neurolinguística: um guia práti
 - Transcrição: [[cursos/manual-pnl-joseph-oconnor-youtube/transcricoes/01-liUmDm31nKM]]
 - Cuidado: a legenda é automática e não foi revisada. Nomes (Bandler, Grinder, O'Connor) podem aparecer errados.
 - Estudo completo: [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL|mapa e decisões]] · [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS|dossiê]] · [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA|consulta rápida]] · uma nota por capítulo em `cerebros_referencias/Joseph_OConnor_PNL/capitulos/`.
+- Guia prático para aprender fazendo (junto com o Goleman): [[cursos/inteligencia-emocional-goleman-youtube/notas/guia-pratico]].
 
 ## Capítulos e tempo no vídeo
 
