@@ -15,6 +15,10 @@ TEXTOS = {
   'Leva menos de 10 minutos. Assista agora, com calma, do começo ao fim.'),
  'B': ('Olá, {{1}}. O vídeo de hoje, 18/11, do Prof. Marcio sobre a decisão do STF a respeito do ITBI na holding familiar já está disponível.\n\n'
   'Duração: menos de 10 minutos. Para assistir, toque no botão abaixo.'),
+ 'C': ('Aviso: o vídeo do encontro de hoje, 18/11, com o Prof. Marcio Carvalho de Sá já está disponível.\n\n'
+  '{{1}}, você está recebendo este aviso porque recebeu o convite para este encontro.\n\n'
+  'O vídeo explica a decisão do STF de outubro sobre a imunidade do ITBI na integralização de imóveis em holding, os limites da decisão e qual célula usar. Duração: menos de 10 minutos.\n\n'
+  'Acesse pelo botão abaixo.'),
 }
 if '--tpl' in sys.argv:
     i = sys.argv.index('--tpl'); nome, cat, v = sys.argv[i + 1], sys.argv[i + 2], sys.argv[i + 3]
