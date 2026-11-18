@@ -68,3 +68,11 @@ Pedido do Marcos Paulo às 15h30: a API de falta 1 hora sai com o vídeo e a ver
 > No vídeo acima, o Prof. Marcio explica o que mudou para o patrimônio depois das eleições de 2026 e quem vai pagar essa conta (a partir de 1:14). Para ativar o lembrete, toque no botão abaixo.
 >
 > Para parar mensagens, digite SAIR.
+
+## Segundo vídeo (2min05), enviado nos grupos às 17h como FD-GRUPO-03
+
+Recebido às 16h. Transcrição:
+
+>  Como quem tem patrimônio deve se comportar para proteger o que conseguiu construir ao longo de toda a vida após os resultados das eleições de 2026? Esse é o tema do nosso encontro de hoje, do último encontro do Patrimônio Holding Brasil, a última live, a live de encerramento. A partir de hoje acaba. Então hoje, hoje é o momento decisivo. Eu não sei se você sabe, meu nome é Márcio Carvalho de Sá, eu sou advogado e tenho dedicado a última década a ensinar os profissionais que atuam com o Holding Familiar a fazer isso da forma adequada, a fazer isso com método, sem improvisar. Se você se deparar com alguém que diz que faz Holding e nunca te oferece isso antes, tem alguma coisa estranha. É sinal que ainda não fazia com método. E a gente tem se dedicado a isso. Hoje eu tenho a honra de participar desse grupo que faz o Patrimônio Brasil. E hoje a aula, a live, ela é junto comigo. E esse é o papo. Nessa minha trajetória, eu tive a oportunidade de participar da construção de holding familiares de algumas das maiores fortunas do Brasil. Recentemente a gente teve um encontro em que esse grupo de pessoas vem tendo muita, muita preocupação e construindo determinadas soluções para se proteger da conta que ficou após as eleições. O governo tem uma dívida fiscal gigante que precisa pagar a partir de 2027. E adivinha quem vai pagar a conta? Uma coisa eu te asseguro, não serão vocês. Porque vocês, hoje, às sete e meia da noite, entenderão esse cenário e saberão exatamente como se comportar para proteger tudo que vocês construíram a vida inteira. Então, ativa o lembrete nesse link que está aqui embaixo para o próprio YouTube te avisar assim que a gente começar. Eu te encontro hoje, às sete e meia da noite, na live final do Patrimônio Brasil. Um beijo no seu coração. Te vejo mais tarde.  
+
+Momento-chave: 1:35 "adivinha quem vai pagar a conta?". Legenda usada: ver FD-GRUPO-03 em fechamento-18-11.md (versão curta).

@@ -197,3 +197,55 @@ Entre e deixe no chat a sua maior dúvida sobre o patrimônio da sua família �
 https://o.patrimoniobrasil.com.br/o-cronometro-ja-esta-g
 
 O caminho é a Sessão de Viabilidade.
+
+## Versão curta enviada (18/11 16h06, pedido do Marcos Paulo)
+Copies encurtadas a partir dos docs (com as edições da Ana). "Não reabre" virou "fecha de vez" (regra do Arthur). A 03 virou o vídeo do Prof. Marcio (2min05) com legenda. As versões longas acima não foram usadas a partir da 03.
+
+### FD-GRUPO-03 · 17:00 · vídeo do Prof. Marcio
+
+O governo saiu da eleição com uma dívida gigante para pagar a partir de 2027.
+
+Adivinha quem vai pagar a conta? O Prof. Marcio responde neste vídeo (1:35) 👆
+
+Hoje, 19h30, ao vivo no YouTube. Ative o lembrete e deixe a sua pergunta no chat 👇
+https://o.patrimoniobrasil.com.br/o-que-voce-vai-ver-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-04 · 18:30
+
+Falta 1 hora.
+
+Às 19h30, o Prof. Marcio entra ao vivo no YouTube. É o último dia: às 23h59, a Sessão de Viabilidade fecha de vez.
+
+Escreva no chat de qual cidade você vai assistir 👇
+https://o.patrimoniobrasil.com.br/falta-uma-hora-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-05 · 19:30
+
+🔴 Começou. Estamos ao vivo no YouTube com Juliano, Bernadette e o Prof. Marcio.
+
+Entre e escreva *CHEGUEI* no chat 👇
+https://o.patrimoniobrasil.com.br/comecou-agora-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-06 · 19:50
+
+Ainda dá tempo. A parte mais importante da noite ainda vem: como proteger o patrimônio da sua família depois das eleições.
+
+Entre e escreva *CHEGUEI* no chat 👇
+https://o.patrimoniobrasil.com.br/ainda-da-para-entrar-g
+
+O caminho é a Sessão de Viabilidade.
+
+### FD-GRUPO-07 · 20:20
+
+Se você ainda não entrou, este é o momento. O cronômetro já está correndo: às 23h59, a Sessão de Viabilidade fecha de vez.
+
+Deixe no chat a sua maior dúvida 👇
+https://o.patrimoniobrasil.com.br/o-cronometro-ja-esta-g
+
+O caminho é a Sessão de Viabilidade.
