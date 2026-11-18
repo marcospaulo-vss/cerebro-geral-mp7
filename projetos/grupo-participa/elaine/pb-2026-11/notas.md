@@ -522,3 +522,5 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 - 19h35: cancelei as 6 ações do 05 e reenviei na hora (VIP 0541, GERAL e antigos 3994). Às 19h35 o SendFlow marcou 0541 e 3994 como banidos: o reenvio não vai sair.
 - Contas conectadas: João Emergencia (0272), 2536 e 6933 (as duas proibidas). Nada novo agendado. Peças 06, 07 e pitch 23h59 vão falhar.
 - Links criados no Switchy para as 10 peças (-g e -ga), menos ainda-da-tempo-hoje (erro 500). Copies em scratchpad/fd/pecas10.py.
+- 19h39: Marcos Paulo liberou o 2536. Teste no Contingência ok, ao vivo (05) reenviado na hora em VIP e GERAL (VIP confirmada enviada).
+- Agendado no 2536, só VIP e GERAL (GERAL +2 min), 5–10 s: 19h50 (06), 20h00 (09), 20h10 (10), 20h20 (07), 20h30 a 21h30 (11 a 17), pitch 23h59. Antigos fora: sem conta. Cancelei tudo que estava no 0541/3994.
