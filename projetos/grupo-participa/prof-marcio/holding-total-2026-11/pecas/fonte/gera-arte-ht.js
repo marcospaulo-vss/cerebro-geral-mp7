@@ -122,7 +122,34 @@ function bannerEmail(o) {
   <div class="txt"><div class="pill">${o.pill}</div><h1>${o.h1t}</h1><span class="ita">${o.itat}</span><div class="data">${o.data}</div></div></body></html>`;
 }
 
+// API do vídeo (18/11): Marcio à esquerda, título à direita, botão de play com brilho e "assista agora".
+function videoApi(o) {
+  const dots = (x, y, w, h) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;background-image:radial-gradient(rgba(254,116,19,.55) 2.2px,transparent 2.6px);background-size:26px 26px;-webkit-mask-image:linear-gradient(135deg,#000 20%,transparent 85%)"></div>`;
+  return `<html><head><meta charset="utf-8"><style>${CSS}
+  html,body{width:1080px;height:1080px;background:#0B0B0C}
+  .glow{position:absolute;left:0;top:160px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(254,116,19,.42) 0%,rgba(254,116,19,.12) 45%,transparent 70%)}
+  .marcio{position:absolute;left:-60px;top:90px;height:1100px;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6));-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 80%,transparent 100%)}
+  .base{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,transparent,#0B0B0C 75%)}
+  .marca{position:absolute;right:60px;top:150px;text-align:center;width:470px}
+  .pill{display:inline-block;border:3px solid #FE7413;color:#fff;font-weight:700;font-size:24px;letter-spacing:7px;padding:6px 20px 6px 27px;border-radius:999px;margin-bottom:16px}
+  .tit{font-weight:900;font-size:80px;line-height:.95;letter-spacing:-1px}
+  .play{position:absolute;right:155px;top:500px;width:280px;height:280px;border-radius:50%;background:#FE7413;box-shadow:0 0 60px 18px rgba(254,116,19,.55)}
+  .play:after{content:'';position:absolute;left:108px;top:78px;border-left:105px solid #111;border-top:62px solid transparent;border-bottom:62px solid transparent}
+  .rodape{position:absolute;left:0;right:0;bottom:70px;text-align:center}
+  .rodape .big{font-weight:900;font-size:96px;line-height:1;letter-spacing:-2px;text-shadow:0 8px 30px rgba(0,0,0,.7)}
+  .rodape small{display:block;font-size:38px;letter-spacing:2px;font-weight:800;color:#FE7413;margin-top:14px}
+  </style></head><body>
+  ${dots(60, 60, 330, 300)}${dots(760, 760, 300, 260)}
+  <div class="glow"></div><img class="marcio" src="${url(o.foto)}"><div class="base"></div>
+  <div class="marca"><div class="pill">${o.pill}</div><div class="tit">${o.titulo}</div></div>
+  <div class="play"></div>
+  <div class="rodape"><div class="big">${o.big}</div><small>${o.sub}</small></div>
+  </body></html>`;
+}
+
 const ARTES = {
+  ht33_m2_api_video: () => [videoApi({ foto: path.join(FOTOS, 'DSC02053_t.png'), pill: 'VÍDEO NO AR',
+    titulo: 'A PORTA<br><span class="ita" style="font-size:100px">do ITBI</span>', big: 'ASSISTA <span class="o">AGORA</span>', sub: 'MENOS DE 10 MINUTOS' }), 1080],
   // Onboarding da API (3 etapas). Pouco texto, mesmo modelo da foto de grupo.
   ht33_on_aprovada: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 40, h: 1180, glowX: 100, pill: 'IMERSÃO ONLINE',
     data: '<span class="bar">✓</span> COMPRA<br>APROVADA', sub: 'ACESSO LIBERADO · 20 A 22/11', dataTam: 132, subTam: 40, ls: -2, dataT: 540, luzT: 272, subMt: 34 }), 1080],
