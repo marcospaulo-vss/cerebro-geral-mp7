@@ -515,3 +515,10 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 | 18/11 17h10 | GRUPO/PITCH | Copies de grupo 04 a 07 e pitch 23h59 reescritas mais emocionais e com mais da Sessão (pedido 17h); teste Contingência 16h59; 26 ações recriadas. API pitch: template pb_2026_11_fd_pitch_v3 aprovado Marketing 17h01 (só com ordem); e-mail pitch 3939 atualizado (rascunho). Vídeo das 17h saiu; 3994 enviou no sem-21 às 17h03 | FEITO | — |
 | 18/11 19h23 | GRUPO | Nome dos atuais trocado para AO VIVO - ÚLTIMA LIVE (pedido do Marcos Paulo: rápido e seguro), VIP e GERAL pelo 3994, uma ação por campanha; conferido: VIP com o nome novo (numeração #N mantida), GERAL concluído | FEITO | R$ 0 |
 | 18/11 19h37 | NÚMEROS | BANIDOS no SendFlow: 1223 (19h24), 3994 e 0541 (19h35), 5975 (13h47/14h45). Sobram conectados 2536, 6933 e 0272. Fila de entrada nos grupos da Black/CNHF parada (1223 e 3994 vinham entrando ~25 grupos cada desde 15h45, pode ter pesado). Mensagens agendadas no VIP (0541) e GERAL e antigos (3994) para 19h50, 20h20 e pitch 23h59 não vão sair por esses números | ALERTA | — |
+
+## 18/11 19h40 · 0541 e 3994 banidos
+- Pedido: mensagens de 10 em 10 min com o link da live (19h40–21h30, 10 peças) e "ao vivo agora, não saiu".
+- A ação das 19h30 (FD-GRUPO-05) ficou travada como agendada; às 18h30 a VIP falhou com "conta não está logada" (0541).
+- 19h35: cancelei as 6 ações do 05 e reenviei na hora (VIP 0541, GERAL e antigos 3994). Às 19h35 o SendFlow marcou 0541 e 3994 como banidos: o reenvio não vai sair.
+- Contas conectadas: João Emergencia (0272), 2536 e 6933 (as duas proibidas). Nada novo agendado. Peças 06, 07 e pitch 23h59 vão falhar.
+- Links criados no Switchy para as 10 peças (-g e -ga), menos ainda-da-tempo-hoje (erro 500). Copies em scratchpad/fd/pecas10.py.
