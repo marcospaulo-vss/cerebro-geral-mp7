@@ -534,3 +534,4 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
   - Grupo: teste no Contingência pelo 6536 deu forbidden (a conta não é admin lá). Nada saiu nos grupos; sem conta liberada.
   - E-mail: campanha 3952 (fd-email-pitch-urg.html), lista 603, agendada 23h39. A 3951 (21h47) saiu para 18.748.
   - API: template pb_2026_11_fd_pitch_urg (Marketing) submetido às 23h34; ~R$ 4.300 para ~9.140 MQL. Só envia com ordem.
+- 23h36: grupo de urgência pelo 1410 (ordem dele). Contingência deu forbidden (sem permissão); mesmo texto enviado direto em VIP e GERAL; ação da VIP marcada como enviada, GERAL não conferida.
