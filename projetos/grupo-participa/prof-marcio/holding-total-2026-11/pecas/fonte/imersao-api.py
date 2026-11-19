@@ -23,6 +23,15 @@ T = {
   'Também vamos ter espaço pra dúvidas e networking com outros profissionais ao longo dos 3 dias.\n\nAnsioso pra essa jornada com vocês! Nos vemos amanhã 💪\n\nUm abraço,\nProf. Marcio Carvalho de Sá'),
 }
 
+# Ordem dele 19/11 18h30: "mande api com o link do grupo e do obvio para a base de 600 leads, utilidade". Copy minha (passos de acesso).
+T['GRUPO_OBVIO'] = ('ht33_imersao_grupo_obvio_u',
+  [('Entrar no grupo', 'https://o.holdingtotal.com.br/entre-no-grupo-da-imersao-ap'), ('Fazer o check-in', 'https://o.holdingtotal.com.br/faca-seu-checkin-ap')],
+  'O Holding Total começa amanhã, 20/11, às 10h. Para garantir o seu acesso, faça estes dois passos ainda hoje:\n\n'
+  '1️⃣ Entre no grupo oficial dos participantes no WhatsApp. É por lá que chegam os horários e os avisos de cada dia.\n\n'
+  '2️⃣ Faça o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado:\n'
+  '• Toque em "Fazer o check-in"\n• Entre com o e-mail que você usou na compra\n• No primeiro acesso, use a senha 12345678\n• Depois, crie a sua própria senha\n\n'
+  'Os dois botões estão logo abaixo.\n\nNos vemos amanhã,\nProf. Marcio')
+
 def norm(t):
     t = re.sub(r'\D', '', str(t or '')).lstrip('0')
     if len(t) in (10, 11): t = '55' + t
