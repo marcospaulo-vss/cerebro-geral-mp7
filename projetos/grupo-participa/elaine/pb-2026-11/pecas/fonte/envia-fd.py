@@ -18,6 +18,7 @@ PECAS = {  # 18/11 fechamento oficial: só MQL (vip). Arte de cada peça definid
  'tempo': ('pb_2026_11_fd_tempo', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo', 'pb-2026-11-fd-tempo'),
  'tempo2': ('pb_2026_11_fd_tempo2', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo2', 'pb-2026-11-fd-tempo2'),
  'pitch': ('pb_2026_11_fd_pitch_v3', '', 'pb-2026-11-fd-pitch', 'pb-2026-11-fd-pitch'),  # 21h40: pitch R$ 1.997 por ordem do Marcos Paulo (Marketing, sem cabeçalho, botão URL fixo)
+ 'sessao': ('pb_2026_11_fd_sessao_encerra_u1', '', 'pb-2026-11-fd-sessao', 'pb-2026-11-fd-sessao'),  # 23h38: encerramento em Utilidade (ordem do Marcos Paulo)
  'tempo3': ('pb_2026_11_fd_tempo3', 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/494d8e7d-8615-4004-add8-cebeb0ae0e2a/pb-fd-api-tempo.jpg', 'pb-2026-11-fd-tempo3', 'pb-2026-11-fd-tempo3')}
 YT = '2nyv5r-9yZ8&utm_source=api&utm_medium=mensageria&utm_campaign=seminario-conjunto-2026-11&utm_term=fechamento-oficial&utm_content='
 EXTRA = {  # 11h35: fd_hoje/tarde (v1 e v2) viraram Marketing; uso templates do PB já aprovados como Utilidade, com variáveis

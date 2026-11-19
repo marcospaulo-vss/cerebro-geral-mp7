@@ -535,3 +535,4 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
   - E-mail: campanha 3952 (fd-email-pitch-urg.html), lista 603, agendada 23h39. A 3951 (21h47) saiu para 18.748.
   - API: template pb_2026_11_fd_pitch_urg (Marketing) submetido às 23h34; ~R$ 4.300 para ~9.140 MQL. Só envia com ordem.
 - 23h36: grupo de urgência pelo 1410 (ordem dele). Contingência deu forbidden (sem permissão); mesmo texto enviado direto em VIP e GERAL; ação da VIP marcada como enviada, GERAL não conferida.
+- 23h43: API de urgência NÃO saiu. Ordem: Utilidade. pb_2026_11_fd_sessao_encerra_u1 submetida 23h38, Meta reclassificou para Marketing às 23h42; a pb_2026_11_fd_pitch_urg (Marketing) também não foi enviada. E-mail 3952 saiu às 23h39 para 18.723.
