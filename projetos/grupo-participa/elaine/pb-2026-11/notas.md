@@ -526,3 +526,7 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
 - Agendado no 2536, só VIP e GERAL (GERAL +2 min), 5–10 s: 19h50 (06), 20h00 (09), 20h10 (10), 20h20 (07), 20h30 a 21h30 (11 a 17), pitch 23h59. Antigos fora: sem conta. Cancelei tudo que estava no 0541/3994.
 - 20h06: API Ainda dá tempo (pb_2026_11_fd_tempo, Utilidade), ordem do Marcos Paulo às 20h. Teste 1203 às 20h01 entregue; 9.153 MQL aceitos, 0 rejeitados (~R$ 732).
 - 20h44: API Ainda dá tempo 2ª (pb_2026_11_fd_tempo2, Utilidade), ordem do Marcos Paulo. Teste 1203 às 20h40 entregue; 9.152 MQL aceitos, 0 rejeitados (~R$ 732).
+- 21h40: ordem de enviar todo o pitch (e-mail, API e grupo).
+  - API: pb_2026_11_fd_pitch_v3 (Marketing), teste 1203 às 21h42 entregue, 9.143 MQL aceitos, 0 rejeitados, ~R$ 4.297. envia-fd.py ganhou a peça 'pitch' (sem cabeçalho, aceita Marketing só nela).
+  - E-mail: a 3939 não tinha endereço de envio; criei a 3951 com o mesmo HTML, lista 603, agendada 21h47.
+  - Grupo: teste e envio criados às 21h41, mas o 2536 foi banido às 21h41. Nada saiu; ações canceladas. Conectadas sem ban: 6536 (nova), 6933 (proibida), João Emergência.
