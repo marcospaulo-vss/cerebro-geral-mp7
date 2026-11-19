@@ -530,3 +530,7 @@ Ordem do Marcos Paulo: versões A de todas as peças de hoje, só nos grupos atu
   - API: pb_2026_11_fd_pitch_v3 (Marketing), teste 1203 às 21h42 entregue, 9.143 MQL aceitos, 0 rejeitados, ~R$ 4.297. envia-fd.py ganhou a peça 'pitch' (sem cabeçalho, aceita Marketing só nela).
   - E-mail: a 3939 não tinha endereço de envio; criei a 3951 com o mesmo HTML, lista 603, agendada 21h47.
   - Grupo: teste e envio criados às 21h41, mas o 2536 foi banido às 21h41. Nada saiu; ações canceladas. Conectadas sem ban: 6536 (nova), 6933 (proibida), João Emergência.
+- 23h33: ordem de disparo de urgência (fecha 23h59, proteger o que levou anos).
+  - Grupo: teste no Contingência pelo 6536 deu forbidden (a conta não é admin lá). Nada saiu nos grupos; sem conta liberada.
+  - E-mail: campanha 3952 (fd-email-pitch-urg.html), lista 603, agendada 23h39. A 3951 (21h47) saiu para 18.748.
+  - API: template pb_2026_11_fd_pitch_urg (Marketing) submetido às 23h34; ~R$ 4.300 para ~9.140 MQL. Só envia com ordem.
