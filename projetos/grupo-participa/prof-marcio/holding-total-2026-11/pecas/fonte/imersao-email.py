@@ -31,6 +31,21 @@ PECAS = {
    'Nos vemos amanhã!',
    'Um forte abraço,<br>Prof. Marcio Carvalho de Sá']},
 }
+# Ordem dele 19/11 18h50: check-in do Óbvio "no mesmo padrão" do grupo (hoje 20h, 21h30, 22h; amanhã 6h, 7h). Texto do lembrete de check-in do grupo.
+CK = 'https://o.holdingtotal.com.br/faca-seu-checkin-e'
+def _ck(nome, assunto, abre):
+    return {'nome': nome, 'assunto': assunto, 'pre': 'Sem o check-in no Óbvio, o seu acesso não é liberado.', 'blocos': [
+        'Olá, %FIRSTNAME%!', abre,
+        '<b>Lembrete importante:</b> só vai conseguir acessar a imersão quem fizer o check-in no Óbvio. Sem o check-in, o seu acesso não é liberado.',
+        ('H', 'Como fazer o check-in'),
+        '1. Clique no link abaixo.<br>2. Entre com o mesmo e-mail que você usou na compra.<br>3. Na primeira vez, a senha é 12345678.<br>4. Confirme a sua presença.',
+        ('L', CK), 'Se você já fez, está tudo certo.', 'Um forte abraço,<br>Prof. Marcio Carvalho de Sá']}
+PECAS['CK20'] = _ck('Check-in 19/11 20h', 'Amanhã, às 10h: já fez o seu check-in?', 'Amanhã, às 10h, começamos o Holding Total.')
+PECAS['CK2130'] = _ck('Check-in 19/11 21h30', 'Faltam poucas horas: confirme o seu check-in', 'Faltam poucas horas para a imersão. Amanhã, às 10h, começamos.')
+PECAS['CK22'] = _ck('Check-in 19/11 22h', 'Último lembrete de hoje: o seu check-in', 'Último lembrete de hoje: amanhã, às 10h, começamos.')
+PECAS['CK06'] = _ck('Check-in 20/11 6h', 'É hoje, às 10h: faça o seu check-in', 'Bom dia! É hoje: às 10h, começamos o Holding Total.')
+PECAS['CK07'] = _ck('Check-in 20/11 7h', 'Hoje, às 10h: a sala abre às 9h', 'Hoje, às 10h, começamos. A sala abre às 9h.')
+
 TD = '<tr><td style="padding:0 28px 16px;color:#222222;font-size:16px;line-height:1.6">{}</td></tr>'
 TH = '<tr><td style="padding:8px 28px 10px;color:#111111;font-size:19px;font-weight:bold;line-height:1.4">{}</td></tr>'
 TL = '<tr><td style="padding:0 28px 16px;font-size:16px;line-height:1.6"><a href="{0}" style="color:#C25F00">{0}</a></td></tr>'
