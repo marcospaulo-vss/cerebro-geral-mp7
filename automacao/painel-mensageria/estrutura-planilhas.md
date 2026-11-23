@@ -78,6 +78,11 @@ Dado de lead fica na planilha e no n8n, nunca neste repositório.
 | 4 (1 dia) | Botão "novo evento" e cadastro do seminário | evento novo em menos de 30 min |
 | 5 (2 dias) | Ensaio com o seminário, SAÚDE, congelar 48 h antes | 1 disparo de teste aparece ponta a ponta |
 
+## Modelo montado (23/11)
+
+Três arquivos `.xlsx` com dados fictícios em `~/Downloads/modelo-planilhas-2026-11/`, gerados por `modelo/gerar_modelo.py` + `modelo/calcular.js` (xlsxwriter e HyperFormula). 6.531 fórmulas sem erro; os números por disparo da LEADS 360 batem com a MENSAGERIA. Ainda não abertos no Google Sheets: cores por status e menus foram conferidos só no arquivo. Parte da onda 1; falta a aprovação dele, criar no Drive e o Apps Script. A AGENDA ficou fora: a aba HOJE da CENTRAL faz o papel.
+Código da peça é valor fixo, nunca fórmula (ordenar a linha mudaria o código). Linha que sai vira CANCELADO, não é apagada: apagar faria o PRÓXIMO CÓDIGO repetir (a coluna ALERTA acusa).
+
 ## Decisões pendentes
 
 1. Qual seminário (nome, professor, data): não achei em `projetos/`, no ClickUp (uma busca) nem no gp-operacoes (última versão de homologação baixada: 04/11).
