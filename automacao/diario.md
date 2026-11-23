@@ -17,3 +17,4 @@ Uma linha por decisão ou entrega, a mais nova em cima.
 | 2026-10-20 | Cérebro do Bruno completo (50 gravações) e modelo comparado com o cérebro | [[cerebros_referencias/Bruno_Bracaioli/modelo-bruno-x-cerebro-mp7]] |
 | 2026-10-19 | Skills de estratégia: `estrategia-ladeira`, `estrategia-erico`, `conselho-de-especialistas` | `.claude/skills/` |
 - 2026-11-18 · Painel de mensageria: spec em ondas em automacao/painel-mensageria/README.md (pedido do Marcos Paulo: centralizar as 3 planilhas numa tela de status). Decisões pendentes: quais planilhas, quem vê, Sheets ou web primeiro.
+- 2026-11-23 · Estrutura de planilhas ligadas: proposta em automacao/painel-mensageria/estrutura-planilhas.md (1 central + MENSAGERIA e LEADS 360 por evento, 6 fluxos genéricos no n8n). Nada construído; 5 decisões pendentes.

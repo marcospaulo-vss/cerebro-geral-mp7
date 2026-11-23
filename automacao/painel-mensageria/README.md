@@ -6,6 +6,8 @@ status: standby (18/11, pedido do Marcos Paulo)
 
 # Painel de mensageria
 
+Base de dados por trás da tela (proposta de 23/11/2026): [[automacao/painel-mensageria/estrutura-planilhas|estrutura de planilhas ligadas]].
+
 Pedido do Marcos Paulo em 18/11/2026, 16h40: "meu maior gargalo é saber o que está acontecendo e o que não está". Hoje são 3 planilhas de mensageria, uma por projeto. Objetivo: uma tela só com os projetos rodando, a última ação, o que foi enviado, o que está agendado, o que está pendente e o que não saiu.
 
 Método: spec em ondas do Bruno ([[cerebros_referencias/Bruno_Bracaioli/frameworks/06-spec-driven-development|Bruno 06]]). Painel no padrão do Matheus ([[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL#Decisões|Matheus: Decisões]]): uma linha por disparo, uma tela, destaque só no que exige ação. Infra mínima do Promovaweb: começar pelo que já existe (Sheets, n8n), sem stack própria.
