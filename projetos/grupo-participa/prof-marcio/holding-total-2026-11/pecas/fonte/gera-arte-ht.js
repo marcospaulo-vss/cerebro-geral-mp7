@@ -153,11 +153,14 @@ const ARTES = {
   // Onboarding da API (3 etapas). Pouco texto, mesmo modelo da foto de grupo.
   ht33_on_aprovada: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 40, h: 1180, glowX: 100, pill: 'IMERSÃO ONLINE',
     data: '<span class="bar">✓</span> COMPRA<br>APROVADA', sub: 'ACESSO LIBERADO · 20 A 22/11', dataTam: 132, subTam: 40, ls: -2, dataT: 540, luzT: 272, subMt: 34 }), 1080],
+  ht34_on_aprovada: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 40, h: 1180, glowX: 100, pill: 'IMERSÃO ONLINE',
+    data: '<span class="bar">✓</span> COMPRA<br>APROVADA', sub: 'ACESSO LIBERADO · 18 A 20/12', dataTam: 132, subTam: 40, ls: -2, dataT: 540, luzT: 272, subMt: 34 }), 1080],
   ht33_on_grupo: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 60, h: 1120, glowX: 40, pill: 'FALTA SÓ UM PASSO',
     data: 'ENTRE NO<br><span class="bar">GRUPO</span>', sub: 'OS AVISOS E O ACESSO CHEGAM POR LÁ', dataTam: 140, subTam: 38, ls: -2, dataT: 530, luzT: 288, subMt: 36 }), 1080],
   ht33_on_matricula: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 40, h: 1180, glowX: 100, pill: 'ÚLTIMO PASSO',
     data: 'CONFIRME SUA<br><span class="bar">MATRÍCULA</span>', sub: 'E LEVE O SEU SÓCIO, SEM PAGAR NADA A MAIS', dataTam: 118, subTam: 36, ls: -2, dataT: 545, luzT: 246, subMt: 36 }), 1080],
   ht33_email_banner_matricula: () => [bannerEmail({ foto: path.join(FOTOS, 'DSC02022_t.png'), pill: 'SUA MATRÍCULA', h1t: 'IMERSÃO ONLINE', itat: 'Holding Total', data: '20, 21 e 22 <span class="o">de novembro</span> · ao vivo' }), 630, 1200],
+  ht34_email_banner_matricula: () => [bannerEmail({ foto: path.join(FOTOS, 'DSC02022_t.png'), pill: 'SUA MATRÍCULA', h1t: 'IMERSÃO ONLINE', itat: 'Holding Total', data: '18, 19 e 20 <span class="o">de dezembro</span> · ao vivo' }), 630, 1200],
   // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
   ht33_grupo_meteorico: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
     pill: 'OPORTUNIDADE 2027', data: '13<span class="bar">/</span>11', dataTam: 250, dataT: 610, luzT: 230 }), 1080],
