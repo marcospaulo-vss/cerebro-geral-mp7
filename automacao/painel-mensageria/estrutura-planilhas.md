@@ -80,8 +80,19 @@ Dado de lead fica na planilha e no n8n, nunca neste repositório.
 
 ## Modelo montado (23/11)
 
-Três arquivos `.xlsx` com dados fictícios em `~/Downloads/modelo-planilhas-2026-11/`, gerados por `modelo/gerar_modelo.py` + `modelo/calcular.js` (xlsxwriter e HyperFormula). 6.531 fórmulas sem erro; os números por disparo da LEADS 360 batem com a MENSAGERIA. Ainda não abertos no Google Sheets: cores por status e menus foram conferidos só no arquivo. Parte da onda 1; falta a aprovação dele, criar no Drive e o Apps Script. A AGENDA ficou fora: a aba HOJE da CENTRAL faz o papel.
+Três arquivos `.xlsx` com dados fictícios em `~/Downloads/modelo-planilhas-2026-11/`, gerados por `modelo/gerar_modelo.py` + `modelo/calcular.js` (xlsxwriter e HyperFormula). 6.531 fórmulas sem erro; os números por disparo da LEADS 360 batem com a MENSAGERIA. Parte da onda 1; falta a aprovação dele e o Apps Script. A AGENDA ficou fora: a aba HOJE da CENTRAL faz o papel.
 Código da peça é valor fixo, nunca fórmula (ordenar a linha mudaria o código). Linha que sai vira CANCELADO, não é apagada: apagar faria o PRÓXIMO CÓDIGO repetir (a coluna ALERTA acusa).
+
+## No Google Sheets (23/11)
+
+Pasta privada https://drive.google.com/drive/folders/1XQ5GM3qUSVSZcALQbWMShcc4Jhwm_nDA (dona: conta do conector do Drive; marcospaulo@ com edição; mais ninguém).
+
+- 1 CENTRAL: 1XRxvBXmMdbQODeqefruvtexK4rsBx0nIpkGJObKvIqs
+- 2 MENSAGERIA: 1B8S8iOnQnQfxjLzTABUfgZfT_5xlY5j5QgwF3UKMBEY
+- 3 LEADS 360: 1Z2dFBslN89w92UvR1i2AZ9HZ7ExjnllaDHshLPrang8
+
+Conferido no Sheets: 6.531 fórmulas iguais ao esperado, 0 erros; cores (amostras) e menus de DISPAROS ativos; teste de mudar status refletiu na aba API e no ALERTA (desfeito). IDs cruzados em CONFIG e EVENTOS, links nos LEIA-ME e aba PAINEL AO VIVO na CENTRAL (IMPORTRANGE, pede "Permitir acesso" uma vez; o #REF! até lá é esperado). Locale pt_BR: fórmula por API usa `;`. Fuso mudado para São Paulo.
+Para a planilha real: fazer cópia na conta dele e conferir o compartilhamento. A LEADS 360 real nunca em pasta aberta.
 
 ## Decisões pendentes
 
