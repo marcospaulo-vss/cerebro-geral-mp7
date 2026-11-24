@@ -164,7 +164,7 @@ const ARTES = {
   // Pesquisa NPS do HT33 (24/11): notas de 0 a 10 iguais, sem destacar nenhuma, para não induzir a resposta.
   ht33_nps_grupo: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02022_t.png'), x: 60, y: 20, h: 1180, glowX: 100, pill: 'PESQUISA RÁPIDA',
     data: 'QUE NOTA<br>VOCÊ <span class="bar">DÁ?</span>', dataTam: 138, ls: -3, dataT: 520, luzT: 296,
-    sub: 'IMERSÃO HOLDING TOTAL · 20 A 22/11', subTam: 36, subMt: 46,
+    sub: 'IMERSÃO ONLINE HOLDING TOTAL', subTam: 40, subMt: 46,
     extra: '<div style="position:absolute;left:60px;right:60px;top:925px;display:flex;gap:10px">' + [...Array(11).keys()].map((n) => `<div style="flex:1;height:84px;border:3px solid #FE7413;border-radius:14px;background:rgba(10,10,11,.75);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:38px">${n}</div>`).join('') + '</div>' }), 1080],
   // Foto dos grupos do meteórico ("Oportunidade 2027 | 13/11").
   ht33_grupo_meteorico: () => [fotoGrupoModelo({ foto: path.join(FOTOS, 'DSC02053_t.png'), x: -10, y: 80, h: 1120, glowX: 40,
