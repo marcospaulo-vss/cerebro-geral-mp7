@@ -1,10 +1,12 @@
 ---
 tipo: spec
-atualizado: 2026-11-18
-status: standby (18/11, pedido do Marcos Paulo)
+atualizado: 2026-11-24
+status: onda 2 feita para o seminário 07/12 (24/11); geral em standby
 ---
 
 # Painel de mensageria
+
+**24/11/2026:** a primeira tela no ar é a do seminário da Elaine, hospedada no n8n: `projetos/grupo-participa/elaine/sem-07-2026-12/painel/README.md`. Serve de modelo para os outros projetos.
 
 Base de dados por trás da tela (proposta de 23/11/2026): [[automacao/painel-mensageria/estrutura-planilhas|estrutura de planilhas ligadas]].
 
