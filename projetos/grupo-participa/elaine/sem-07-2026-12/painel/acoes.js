@@ -1,0 +1,33 @@
+// SESSAO
+// Ações do painel: posição dos cartões, disparo (linha da planilha) e lista. Nunca envia mensagem e nunca marca ENVIADO.
+const agora = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' '), dmy = agora.slice(8, 10) + '/' + agora.slice(5, 7) + '/' + agora.slice(0, 4) + ' ' + agora.slice(11);
+const sai = (o) => [{ json: { tipo: 'erro', resp: o } }];
+if (!eu) return sai({ erro: 'sessao' }); if (!['admin', 'editor'].includes(eu.papel)) return sai({ erro: 'Seu acesso é só de leitura.' });
+let p; try { p = JSON.parse(b.dados || '{}'); } catch (e) { return sai({ erro: 'dados inválidos' }); }
+const tx = (v, n = 120) => String(v ?? '').replace(/[\u0000-\u001f<>]/g, ' ').trim().replace(/^[=+@\-]+/, '').slice(0, n), url = (v) => { v = String(v ?? '').trim(); return !v ? '' : /^https:\/\/[^\s"'<>]+$/.test(v) ? v.slice(0, 400) : null; };
+const M = '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE', G = (intervalo, valores) => ({ op: 'gravar', id: M, intervalo, valores });
+const ler = (n) => ($('Ler ' + n).first().json.r || []), N = ler('NOTAS').filter(l => l.slice(0, 6).some(c => String(c).trim())).map(l => l.slice(0, 6));
+const nota = (canal, t) => G(`NOTAS!A5:F${5 + N.length}`, [[dmy, eu.nome, canal, t, 'FEITO', 0], ...N]);
+if (b.acao === 'posicao') { const ch = tx(p.fluxo, 60).replace(/[^a-z0-9:_-]/gi, ''); const pos = {}; for (const [k, v] of Object.entries(p.pos || {}).slice(0, 40)) if (/^[a-z0-9_-]{1,40}$/i.test(k) && Array.isArray(v)) pos[k] = [Math.max(0, Math.min(6000, +v[0] || 0)), Math.max(0, Math.min(6000, +v[1] || 0))]; return [{ json: { tipo: 'tabela', chave: 'layout:' + ch, valor: JSON.stringify(pos), quando: agora, resp: { ok: true } } }]; }
+if (b.acao === 'disparo') {
+  const canal = p.canal === 'E-MAIL' ? 'E-MAIL' : 'API', q = canal === 'API' ? 'API' : "'E-MAIL'", L = ler(canal), base = 5; let i = -1, novo = !p.linha;
+  if (novo) i = L.findIndex(l => l[0] === 'PRÉ' && !l[3]); else { i = p.linha - base; const l = L[i]; if (!l || !/^(PRÉ|CPL \d)$/.test(l[0]) || String(l[3]) !== String(p.antes || '')) return sai({ erro: 'Esta linha mudou na planilha. Atualize e tente de novo.' }); }
+  if (i < 0 || !L[i]) return sai({ erro: 'Não há linha livre na seção ANTES DO SEMINÁRIO.' });
+  const l = L[i], n = i + base, peca = tx(p.peca), data = String(p.data || ''), hora = String(p.hora || ''), st = String(p.status || 'PENDENTE'), fech = ['ENVIADO', 'NÃO ENVIADO', 'CANCELADO'].includes(l[7]);
+  if (!peca) return sai({ erro: 'Dê um nome ao disparo.' }); if (data && !/^\d\d\/\d\d\/20\d\d$/.test(data)) return sai({ erro: 'Data no formato dd/mm/aaaa.' }); if (hora && !/^\d\d:\d\d$/.test(hora)) return sai({ erro: 'Horário no formato 00:00.' });
+  const lk = url(p.link), cp = url(p.copy), ar = url(p.arte); if (lk === null || cp === null || ar === null) return sai({ erro: 'Links precisam começar com https://' });
+  const livre = ['PENDENTE', 'REVISÃO', 'AJUSTE', 'APROVADO', 'PROGRAMADO'], O = [];
+  if (!fech) { O.push(G(`${q}!B${n}:F${n}`, [[data, hora, peca, lk, tx(p.publico, 80)]])); O.push(G(`${q}!H${n}`, [[livre.includes(st) ? st : (l[7] || 'PENDENTE')]])); O.push(G(`${q}!R${n}`, [[tx(p.template, 90)]])); }
+  if (cp) O.push(G(`${q}!G${n}`, [[`=HYPERLINK("${cp}";"abrir copy")`]]));
+  O.push(G(`${q}!T${n}:V${n}`, [[tx(p.tipo, 40), tx(p.lista, 12), ar ? `=HYPERLINK("${ar}";"abrir arte")` : (p.arte === '' ? '' : l[21] || '')]]));
+  O.push(nota(canal, `${novo ? 'Criou' : 'Editou'} pelo painel o disparo "${peca}" (${data || 'sem data'} ${hora}), aba ${canal} linha ${n}`));
+  return O.map((o, k) => ({ json: { tipo: 'planilha', corpo: JSON.stringify(o), ...(k ? {} : { resp: { ok: true, msg: `Salvo na aba ${canal}, linha ${n}.`, linha: n } }) } }));
+}
+if (b.acao === 'lista') {
+  const L = ler('LISTAS'), u = url(p.link); if (u === null) return sai({ erro: 'O link precisa começar com https://' }); const nome = tx(p.nome, 80); if (!nome) return sai({ erro: 'Dê um nome à lista.' });
+  let i = p.codigo ? L.findIndex(l => l[0] === p.codigo) : L.findIndex(l => !l[0]); if (i < 0) return sai({ erro: 'Lista não encontrada.' });
+  const cod = p.codigo || 'L' + String(i + 1).padStart(2, '0'), n = 5 + i;
+  const O = [G(`LISTAS!A${n}:G${n}`, [[cod, nome, tx(p.onde, 40), u, p.pessoas === '' ? '' : Math.max(0, parseInt(p.pessoas) || 0), L[i][5] || dmy.slice(0, 10), tx(p.como, 160)]]), G(`LISTAS!J${n}`, [[tx(p.obs, 120)]]), nota('LISTA', `${p.codigo ? 'Editou' : 'Cadastrou'} pelo painel a lista ${cod} · ${nome}`)];
+  return O.map((o, k) => ({ json: { tipo: 'planilha', corpo: JSON.stringify(o), ...(k ? {} : { resp: { ok: true, msg: 'Lista ' + cod + ' salva.', codigo: cod } }) } }));
+}
+return sai({ erro: 'ação desconhecida' });

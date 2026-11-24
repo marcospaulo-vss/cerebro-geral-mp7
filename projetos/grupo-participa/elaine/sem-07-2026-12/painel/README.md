@@ -27,6 +27,21 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 
 **Dos cursos, ainda fora:** presença ao vivo por encontro (falta fonte de dado), comparação com setembro na mesma distância do evento, atraso programado x saiu, resumo escrito por IA, botão de presença confirmada (muda copy).
 
+## v3 (24/11): login, ações e grupos
+
+| Fluxo | ID | O que faz |
+|---|---|---|
+| `PAINEL · acesso` | nfZRBGca7OTVmyK7 | entrar, primeiro acesso, trocar senha, convidar e bloquear (`acesso/decidir.js`) |
+| `PAINEL · ações` | 1J5SK0sxspkMs67f | salva posição dos cartões, disparo (linha da planilha) e lista (`acoes.js`); nunca envia nem marca ENVIADO; registra na aba NOTAS |
+| `PAINEL · grupos` | nZ9SbGzLbYv64Q15 | 1 consulta ao SendFlow a cada 3 min, só leitura (`grupos_fila.js`, `grupos_guarda.js`); pausa sozinho 24 h em bloqueio e 2 h em 429 |
+
+- Tabelas `painel_acesso` (Jug3CxLxO5WnzYq2) e `painel_grupos` (wNSJCOy7yWg1JUaV). Senha em scrypt, sessão e link só como hash, 5 erros travam 15 min, link de senha vale 1 h e uma vez. Execuções de acesso e ações não são gravadas.
+- E-mail de senha: AC, lista 734, campo `PAINEL_LINK` (1051), campanha 3996 (`acesso/cria_email.py`, IDs em `acesso/ids.json`).
+- Sessão: no `window.name` da aba (o n8n não deixa usar armazenamento); "manter conectado" põe a sessão no endereço, por 30 dias.
+- A chave antiga (`~/.config/painel/sem-07`) só lê e para de valer quando o administrador cria a senha. Papéis: admin, editor, leitura.
+- ADM: o campo "admins" do SendFlow é a lista da campanha, não prova ADM. Só o diagnóstico (`check-account-compatibility`) prova, e só para número nosso conectado. O total de ADM da equipe não tem como ser lido.
+- Disparo: `LISTA` (aba LISTAS) → template (Infobip) → botões. Tipos na coluna T: mensagem única com 2 botões, sem botão, com fluxo.
+
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
 - Nenhuma consulta periódica ao SendFlow (bloqueia a chave): pessoas no grupo = leitura de 24/11 10h55 + entradas − saídas do sendhook.

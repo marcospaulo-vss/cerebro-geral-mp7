@@ -5,10 +5,13 @@ D=os.path.dirname(os.path.abspath(__file__)); H=os.path.expanduser
 K=open(H('~/.config/n8n/api_key')).read().strip(); N='https://n8n.grupoparticipa.app.br/api/v1'
 PONTE=open(H('~/.config/planilha/ponte')).read().split()[0]; REM=open(H('~/.config/infobip/remetente_1864')).read().strip()
 AC='https://drmarciosa79109.api-us1.com'; IBU='https://8k6q23.api-us.infobip.com'; MENS='1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE'
-TAB={'painel':'5pmeWE93C18XDlhE','Envios':'r1mS8Olu7WP5j1T8','Cliques':'AFTWMJ6gH3zqCHt3','Sairam':'932K3I6K72cv8HFO','Grupo':'96lANiELSLkkpP7O','Entregas':'xjbrpGTAUXlRHHh5'}
+TAB={'painel':'5pmeWE93C18XDlhE','Envios':'r1mS8Olu7WP5j1T8','Cliques':'AFTWMJ6gH3zqCHt3','Sairam':'932K3I6K72cv8HFO','Grupo':'96lANiELSLkkpP7O','Entregas':'xjbrpGTAUXlRHHh5','acesso':'Jug3CxLxO5WnzYq2','grupos':'wNSJCOy7yWg1JUaV'}
 os.makedirs(H('~/.config/painel'),exist_ok=True); kp=H('~/.config/painel/sem-07')
 if not os.path.exists(kp): open(os.open(kp,os.O_CREAT|os.O_WRONLY,0o600),'w').write(secrets.token_hex(12))
 CH=open(kp).read().strip()
+kr=H('~/.config/painel/sem-07-reler')
+if not os.path.exists(kr): open(os.open(kr,os.O_CREAT|os.O_WRONLY,0o600),'w').write(secrets.token_hex(12))
+RELER=open(kr).read().strip()
 def api(m,c,b=None):
     r=urllib.request.Request(N+c,data=json.dumps(b).encode() if b is not None else None,method=m,headers={'X-N8N-API-KEY':K,'Content-Type':'application/json'})
     try:
@@ -19,11 +22,13 @@ rl=lambda t:{'__rl':True,'mode':'id','value':TAB[t]}
 def dt(i,nome,t,y=0): return no(i,nome,'dataTable',1.1,{'resource':'row','operation':'get','dataTableId':rl(t),'returnAll':True},y,executeOnce=True,alwaysOutputData=True)
 def js(i,nome,f,y=0,**k): return no(i,nome,'code',2,{'mode':'runOnceForAllItems','jsCode':open(D+'/'+f).read() if f.endswith('.js') else f},y,**k)
 sch=[{'id':k,'displayName':k,'required':False,'defaultMatch':False,'display':True,'type':'string','canBeUsedToMatch':True} for k in ('chave','valor','quando')]
-def guarda(i,nome,y=0): return no(i,nome,'dataTable',1.1,{'resource':'row','operation':'upsert','dataTableId':rl('painel'),'matchType':'allConditions','filters':{'conditions':[{'keyName':'chave','condition':'eq','keyValue':'={{ $json.chave }}'}]},'columns':{'mappingMode':'defineBelow','value':{k:'={{ $json.%s }}'%k for k in ('chave','valor','quando')},'matchingColumns':[],'schema':sch},'options':{}},y)
+def guarda(i,nome,y=0,t='painel'): return no(i,nome,'dataTable',1.1,{'resource':'row','operation':'upsert','dataTableId':rl(t),'matchType':'allConditions','filters':{'conditions':[{'keyName':'chave','condition':'eq','keyValue':'={{ $json.chave }}'}]},'columns':{'mappingMode':'defineBelow','value':{k:'={{ $json.%s }}'%k for k in ('chave','valor','quando')},'matchingColumns':[],'schema':sch},'options':{}},y)
 IB={'id':'i5lX6ZNnCHVFmhTb','name':'Infobip'}; ACC={'id':'6pfcXOegya5abC1i','name':'ActiveCampaign'}
 def http(i,nome,url,cred=None,y=0,opt=None): return no(i,nome,'httpRequest',4.2,{'method':'GET','url':url,**({'authentication':'genericCredentialType','genericAuthType':'httpHeaderAuth'} if cred else {'sendHeaders':True,'headerParameters':{'parameters':[{'name':'User-Agent','value':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130'}]}}),'options':{'timeout':20000,**(opt or {'response':{'response':{'neverError':True}}})}},y,**({'credentials':{'httpHeaderAuth':cred}} if cred else {}),executeOnce=True,onError='continueRegularOutput')
 TX={'response':{'response':{'neverError':True,'responseFormat':'text'}}}
-def plan(i,aba): return no(i,'Planilha '+aba,'httpRequest',4.2,{'method':'POST','url':PONTE,'authentication':'genericCredentialType','genericAuthType':'httpCustomAuth','sendBody':True,'specifyBody':'json','jsonBody':json.dumps({'op':'ler','id':MENS,'intervalo':f"'{aba}'!"+('A20:B30' if aba=='CONFIG' else 'A5:S140')}),'options':{'timeout':120000}},credentials={'httpCustomAuth':{'id':'xvWcVinCLH1kvvKn','name':'Ponte planilhas'}},executeOnce=True,onError='continueRegularOutput')
+def plan(i,aba): return no(i,'Planilha '+aba,'httpRequest',4.2,{'method':'POST','url':PONTE,'authentication':'genericCredentialType','genericAuthType':'httpCustomAuth','sendBody':True,'specifyBody':'json','jsonBody':json.dumps({'op':'ler','id':MENS,'intervalo':f"'{aba}'!"+{'CONFIG':'A20:B30','LISTAS':'A5:J64','VERBA':'A5:J9'}.get(aba,'A5:V140')}),'options':{'timeout':120000}},credentials={'httpCustomAuth':{'id':'xvWcVinCLH1kvvKn','name':'Ponte planilhas'}},executeOnce=True,onError='continueRegularOutput')
+def formulas(i,aba): return no(i,'Links '+aba,'httpRequest',4.2,{'method':'POST','url':PONTE,'authentication':'genericCredentialType','genericAuthType':'httpCustomAuth','sendBody':True,'specifyBody':'json','jsonBody':json.dumps({'op':'formulas','id':MENS,'intervalo':f"'{aba}'!G5:V140"}),'options':{'timeout':120000}},credentials={'httpCustomAuth':{'id':'xvWcVinCLH1kvvKn','name':'Ponte planilhas'}},executeOnce=True,onError='continueRegularOutput')
+def se(i,nome,expr,y=0): return no(i,nome,'if',2.2,{'conditions':{'options':{'caseSensitive':True,'typeValidation':'loose','version':2},'combinator':'and','conditions':[{'id':'1','leftValue':expr,'rightValue':True,'operator':{'type':'boolean','operation':'true','singleValue':True}}]},'options':{}},y)
 def liga(*trilhas):
     c={}
     for t in trilhas:
@@ -34,15 +39,18 @@ cron=lambda i,nome,e,y=0: no(i,nome,'scheduleTrigger',1.2,{'rule':{'interval':[{
 F={}
 # coleta
 a=[cron(0,'A cada 2 minutos','*/2 * * * *'),http(1,'AC campanhas',AC+'/api/3/campaigns?limit=100&orders[id]=DESC',ACC),http(2,'AC 653',AC+'/api/3/automations/653',ACC),http(3,'AC 654',AC+'/api/3/automations/654',ACC),http(4,'AC lista',AC+'/api/3/contacts?listid=733&status=1&limit=1',ACC),http(5,'AC email 04',AC+'/api/3/messages/7435',ACC),http(6,'AC email 08',AC+'/api/3/messages/7439',ACC),js(7,'Resumo do e-mail','coleta_ac.js'),guarda(8,'Guardar e-mail')]
-b=[cron(100,'A cada 10 minutos','1,11,21,31,41,51 * * * *',300)]+[plan(101+i,n) for i,n in enumerate(('API','E-MAIL','GRUPO','LIGAÇÃO','SMS','CONFIG'))]+[http(107,'Templates',f'{IBU}/whatsapp/2/senders/{REM}/templates?limit=200',IB),http(108,'Qualidade do número',f'{IBU}/whatsapp/1/senders/quality?senders={REM}',IB),http(109,'Saldo',IBU+'/account/1/balance',IB),js(110,'Resumo da planilha e dos links','coleta_lenta.js'),guarda(111,'Guardar planilha e saúde')]
+b=[cron(100,'A cada 10 minutos','1,11,21,31,41,51 * * * *',300)]+[plan(101+i,n) for i,n in enumerate(('API','E-MAIL','GRUPO','LIGAÇÃO','SMS','CONFIG','LISTAS','VERBA'))]+[formulas(109,'API'),formulas(110,'E-MAIL'),http(111,'Templates',f'{IBU}/whatsapp/2/senders/{REM}/templates?limit=200',IB),http(112,'Qualidade do número',f'{IBU}/whatsapp/1/senders/quality?senders={REM}',IB),http(113,'Saldo',IBU+'/account/1/balance',IB),js(114,'Resumo da planilha e dos links','coleta_lenta.js'),guarda(115,'Guardar planilha e saúde')]
+b2=no(99,'Salvaram no painel','webhook',2.1,{'httpMethod':'POST','path':'painel-sem07-reler-'+RELER,'authentication':'none','responseMode':'onReceived','options':{}},420,webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f62')
 for x in b[1:]: x['position'][1]=300
 d=[cron(200,'De hora em hora','6 8-23 * * *',600),http(201,'Link de entrada','https://sndflw.com/i/seminario-2026-12',None,600,{'redirect':{'redirect':{'followRedirects':False}},'response':{'response':{'fullResponse':True,'neverError':True,'responseFormat':'text'}}}),js(202,'Resumo do link','coleta_link.js',600),guarda(203,'Guardar link',600)]
-F['[sem-07-2026-12] PAINEL · coleta']=(a+b+d,liga(a,b,d))
+F['[sem-07-2026-12] PAINEL · coleta']=(a+b+d+[b2],liga(a,b,d,[b2,b[1]]))
 # dados
 w=no(0,'Pedido do painel','webhook',2.1,{'httpMethod':'POST','path':'painel-seminario-dados','authentication':'none','responseMode':'responseNode','options':{}},webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f61')
-ch=js(1,'Chave certa?',"const k = String($input.first().json.body?.k || '');\nreturn [{ json: { ok: k === '%s', fluxo: $input.first().json.body?.fluxo === '1' } }];"%CH)
+SESS=open(D+'/acesso/sessao.js').read().replace('CHAVE_ANTIGA',CH)
+la=lambda i,y=0: dt(i,'Ler acesso','acesso',y)
+ch=js(1,'Chave certa?',SESS.replace('PEDIDO','Pedido do painel')+"\nreturn [{ json: { ok: !!(eu || chave), fluxo: b.fluxo === '1', grupos: b.grupos === '1', papel: eu ? eu.papel : 'leitura' } }];")
 i1=no(2,'Pode ver?','if',2.2,{'conditions':{'options':{'caseSensitive':True,'typeValidation':'loose','version':2},'combinator':'and','conditions':[{'id':'1','leftValue':'={{ $json.ok }}','rightValue':True,'operator':{'type':'boolean','operation':'true','singleValue':True}}]},'options':{}})
-pg=dt(3,'Painel guardado','painel'); vl=js(4,'Está fresco?',"const a = $('Painel guardado').all().map(i => i.json).find(x => x.chave === 'agg');\nreturn [{ json: { fresco: !!a && Date.now() - Number(a.quando) < 12000, valor: a?.valor || '' } }];")
+pg=dt(3,'Painel guardado','painel'); vl=js(4,'Está fresco?',"const a = $('Painel guardado').all().map(i => i.json).find(x => x.chave === 'agg');\nreturn [{ json: { fresco: !!a && Date.now() - Number(a.quando) < 4000, valor: a?.valor || '' } }];")
 i2=no(5,'Usa o guardado?','if',2.2,{'conditions':{'options':{'caseSensitive':True,'typeValidation':'loose','version':2},'combinator':'and','conditions':[{'id':'1','leftValue':'={{ $json.fresco }}','rightValue':True,'operator':{'type':'boolean','operation':'true','singleValue':True}}]},'options':{}})
 tb=[dt(6+i,n,n,200) for i,n in enumerate(('Envios','Cliques','Sairam','Grupo','Entregas'))]
 ag=js(11,'Juntar','agrega.js',200); gg=guarda(12,'Guardar resumo',200)
@@ -51,16 +59,57 @@ r1=no(13,'Responder novo','respondToWebhook',1.4,{'respondWith':'text','response
 r2=no(7,'Responder guardado','respondToWebhook',1.4,{'respondWith':'text','responseBody':'={{ $json.valor }}','options':hd},-150)
 i3=no(20,'Quer o desenho?','if',2.2,{'conditions':{'options':{'caseSensitive':True,'typeValidation':'loose','version':2},'combinator':'and','conditions':[{'id':'1','leftValue':"={{ $('Chave certa?').first().json.fluxo }}",'rightValue':True,'operator':{'type':'boolean','operation':'true','singleValue':True}}]},'options':{}},-500)
 sys.path.insert(0,D); import monta_fluxo
+gg0=se(22,'Quer os grupos?',"={{ $('Chave certa?').first().json.grupos }}",-700); gt=dt(23,'Ler grupos','grupos',-700)
+gj=js(24,'Juntar grupos',"const o = {}; for (const i of $('Ler grupos').all()) if (i.json.chave) { try { o[i.json.chave] = { v: JSON.parse(i.json.valor), q: +i.json.quando }; } catch (e) {} }\nreturn [{ json: { txt: JSON.stringify({ grupos: o }) } }];",-700)
+r5=no(25,'Responder grupos','respondToWebhook',1.4,{'respondWith':'text','responseBody':'={{ $json.txt }}','options':hd},-700)
 r4=no(21,'Responder desenho','respondToWebhook',1.4,{'respondWith':'text','responseBody':json.dumps(monta_fluxo.monta(),ensure_ascii=False),'options':hd},-500)
 r3=no(8,'Sem acesso','respondToWebhook',1.4,{'respondWith':'text','responseBody':'{"erro":"chave"}','options':{**hd,'responseCode':403}},-320)
-c=liga([w,ch,i1],[pg,vl,i2],tb+[ag,gg,r1]); c['Quer o desenho?']={'main':[[{'node':r4['name'],'type':'main','index':0}],[{'node':pg['name'],'type':'main','index':0}]]}; c['Pode ver?']={'main':[[{'node':i3['name'],'type':'main','index':0}],[{'node':r3['name'],'type':'main','index':0}]]}; c['Usa o guardado?']={'main':[[{'node':r2['name'],'type':'main','index':0}],[{'node':tb[0]['name'],'type':'main','index':0}]]}
-F['[sem-07-2026-12] PAINEL · dados']=([w,ch,i1,pg,vl,i2]+tb+[ag,gg,r1,r2,r3,r4,i3],c)
+lac=la(26); c=liga([w,lac,ch,i1],[gt,gj,r5],[pg,vl,i2],tb+[ag,gg,r1]); c['Quer o desenho?']={'main':[[{'node':r4['name'],'type':'main','index':0}],[{'node':gg0['name'],'type':'main','index':0}]]}; c['Quer os grupos?']={'main':[[{'node':gt['name'],'type':'main','index':0}],[{'node':pg['name'],'type':'main','index':0}]]}; c['Pode ver?']={'main':[[{'node':i3['name'],'type':'main','index':0}],[{'node':r3['name'],'type':'main','index':0}]]}; c['Usa o guardado?']={'main':[[{'node':r2['name'],'type':'main','index':0}],[{'node':tb[0]['name'],'type':'main','index':0}]]}
+F['[sem-07-2026-12] PAINEL · dados']=([w,ch,i1,pg,vl,i2]+tb+[ag,gg,r1,r2,r3,r4,i3,gg0,gt,gj,r5,lac],c)
+# acesso (login)
+ids=json.load(open(D+'/acesso/ids.json'))
+pa=no(0,'Pedido de acesso','webhook',2.1,{'httpMethod':'POST','path':'painel-seminario-acesso','authentication':'none','responseMode':'responseNode','options':{}},webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f63')
+de=js(2,'Decidir','acesso/decidir.js'); ga=guarda(3,'Guardar acesso',0,'acesso')
+ra=no(4,'Responder acesso','respondToWebhook',1.4,{'respondWith':'text','responseBody':"={{ JSON.stringify($('Decidir').first().json.resp) }}",'options':hd},executeOnce=True)
+em=se(5,'Tem e-mail?',"={{ !!$('Decidir').first().json.env }}"); em['executeOnce']=True
+ac=lambda i,nome,url,corpo: no(i,nome,'httpRequest',4.2,{'method':'POST','url':url,'authentication':'genericCredentialType','genericAuthType':'httpHeaderAuth','sendBody':True,'specifyBody':'json','jsonBody':corpo,'options':{'timeout':30000}},credentials={'httpHeaderAuth':ACC},executeOnce=True)
+e1=ac(6,'AC · contato e link',AC+'/api/3/contact/sync',"={{ JSON.stringify({ contact: { email: $('Decidir').first().json.env.email, firstName: $('Decidir').first().json.env.nome.split(' ')[0], fieldValues: [{ field: '%s', value: $('Decidir').first().json.env.link }] } }) }}"%ids['campo'])
+e2=ac(7,'AC · lista do painel',AC+'/api/3/contactLists',"={{ JSON.stringify({ contactList: { list: %s, contact: $('AC · contato e link').first().json.contact.id, status: 1 } }) }}"%ids['lista'])
+e3=no(8,'AC · mandar o e-mail','httpRequest',4.2,{'method':'GET','url':AC+'/admin/api.php','authentication':'genericCredentialType','genericAuthType':'httpHeaderAuth','sendQuery':True,'queryParameters':{'parameters':[{'name':n,'value':v} for n,v in (('api_action','campaign_send'),('api_output','json'),('email',"={{ $('Decidir').first().json.env.email }}"),('campaignid',str(ids['camp'])),('messageid',str(ids['msg'])),('type','mime'),('action','send'))]},'options':{'timeout':30000}},credentials={'httpHeaderAuth':ACC},executeOnce=True)
+F['[sem-07-2026-12] PAINEL · acesso']=([pa,la(1),de,ga,ra,em,e1,e2,e3],liga([pa,la(1),de,ga,ra,em,e1,e2,e3]))
+# ações
+pb=no(0,'Pedido de ação','webhook',2.1,{'httpMethod':'POST','path':'painel-seminario-acoes','authentication':'none','responseMode':'responseNode','options':{}},webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f64')
+def lerp(i,aba,faixa): x=plan(i,aba); x['name']='Ler '+aba; x['parameters']['jsonBody']=json.dumps({'op':'ler','id':MENS,'intervalo':f"'{aba}'!{faixa}"}); return x
+jd=js(6,'Decidir ação',SESS.replace('PEDIDO','Pedido de ação')+open(D+'/acoes.js').read().replace('// SESSAO',''))
+tp=no(7,'Para onde vai','switch',3.2,{'rules':{'values':[{'conditions':{'options':{'caseSensitive':True,'typeValidation':'loose','version':2},'combinator':'and','conditions':[{'id':str(n),'leftValue':'={{ $json.tipo }}','rightValue':v,'operator':{'type':'string','operation':'equals'}}]},'renameOutput':True,'outputKey':v} for n,v in enumerate(('planilha','tabela','erro'))]},'options':{}})
+gp=no(8,'Gravar na planilha','httpRequest',4.2,{'method':'POST','url':PONTE,'authentication':'genericCredentialType','genericAuthType':'httpCustomAuth','sendBody':True,'specifyBody':'json','jsonBody':'={{ $json.corpo }}','options':{'timeout':120000,'batching':{'batch':{'batchSize':1,'batchInterval':100}}}},-120,credentials={'httpCustomAuth':{'id':'xvWcVinCLH1kvvKn','name':'Ponte planilhas'}})
+rr=no(9,'Pedir releitura','httpRequest',4.2,{'method':'POST','url':'https://n8n.grupoparticipa.app.br/webhook/painel-sem07-reler-'+RELER,'options':{'timeout':10000}},-120,executeOnce=True,onError='continueRegularOutput')
+gl=guarda(10,'Guardar posição',80)
+rz=no(11,'Responder ação','respondToWebhook',1.4,{'respondWith':'text','responseBody':"={{ JSON.stringify($('Decidir ação').first().json.resp) }}",'options':hd},executeOnce=True)
+sp=se(5,'É posição?',"={{ $('Pedido de ação').first().json.body.acao === 'posicao' }}")
+pv=js(12,'Sem planilha',"return [{ json: { r: [] } }];")
+trilha=[lerp(13,'API','A5:V140'),lerp(14,'E-MAIL','A5:V140'),lerp(15,'LISTAS','A5:J64'),lerp(16,'NOTAS','A5:F400')]
+JDT=jd['parameters']['jsCode']
+jd['parameters']['jsCode']=JDT.replace("const ler = (n) => ($('Ler ' + n).first().json.r || [])","const ler = (n) => { try { return $('Ler ' + n).first().json.r || []; } catch (e) { return []; } }")
+c2=liga([pb,la(1),sp],trilha+[jd,tp],[gp,rr,rz],[gl,rz]); c2['É posição?']={'main':[[{'node':jd['name'],'type':'main','index':0}],[{'node':trilha[0]['name'],'type':'main','index':0}]]}; c2[tp['name']]={'main':[[{'node':gp['name'],'type':'main','index':0}],[{'node':gl['name'],'type':'main','index':0}],[{'node':rz['name'],'type':'main','index':0}]]}
+F['[sem-07-2026-12] PAINEL · ações']=([pb,la(1),sp]+trilha+[jd,tp,gp,rr,gl,rz],c2)
+# grupos
+SF={'id':'loyoIEZbiPm6yu0c','name':'Header Auth account'}
+lg=dt(1,'Ler grupos','grupos'); fq=js(2,'Próxima consulta','grupos_fila.js')
+SFO={'timeout':150000,'response':{'response':{'fullResponse':True,'neverError':True,'responseFormat':'json'}}}
+hs={'authentication':'genericCredentialType','genericAuthType':'httpHeaderAuth','sendHeaders':True,'headerParameters':{'parameters':[{'name':'User-Agent','value':'Mozilla/5.0'}]},'options':SFO}
+sf=no(3,'SendFlow · ler','httpRequest',4.2,{'method':'GET','url':'={{ $json.url }}',**hs},-100,credentials={'httpHeaderAuth':SF},onError='continueRegularOutput')
+sd=no(6,'SendFlow · diagnóstico','httpRequest',4.2,{'method':'POST','url':'={{ $json.url }}','sendBody':True,'specifyBody':'json','jsonBody':'={{ $json.corpo }}',**hs},100,credentials={'httpHeaderAuth':SF},onError='continueRegularOutput')
+qp=se(7,'É diagnóstico?',"={{ $json.metodo === 'POST' }}")
+gq=js(4,'Guardar o necessário','grupos_guarda.js'); gw=guarda(5,'Guardar grupos',0,'grupos')
+t0=cron(0,'A cada 3 minutos','*/3 * * * *')
+F['[sem-07-2026-12] PAINEL · grupos']=([t0,lg,fq,qp,sf,sd,gq,gw],{**liga([t0,lg,fq,qp],[sf,gq,gw],[sd,gq]),qp['name']:{'main':[[{'node':sd['name'],'type':'main','index':0}],[{'node':sf['name'],'type':'main','index':0}]]}})
 # tela
 t=[no(0,'Abrir painel','webhook',2.1,{'httpMethod':'GET','path':'painel-seminario','authentication':'none','responseMode':'responseNode','options':{}},webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f60'),no(1,'Tela','respondToWebhook',1.4,{'respondWith':'text','responseBody':open(D+'/tela.html').read() if os.path.exists(D+'/tela.html') else 'em obras','options':{'responseHeaders':{'entries':[{'name':'Content-Type','value':'text/html; charset=utf-8'},{'name':'Cache-Control','value':'no-store'}]}}})]
 F['[sem-07-2026-12] PAINEL · tela']=(t,liga(t))
 ja={x['name']:x['id'] for x in api('GET','/workflows?limit=250')['data']}
 for nome,(nos,con) in F.items():
-    bd={'name':nome,'nodes':nos,'connections':con,'settings':S}
+    bd={'name':nome,'nodes':nos,'connections':con,'settings':{**S,**({'saveDataErrorExecution':'none','saveManualExecutions':False} if 'acesso' in nome or 'ações' in nome else {})}}
     r=api('PUT','/workflows/'+ja[nome],bd) if nome in ja else api('POST','/workflows',bd); api('POST',f"/workflows/{r['id']}/activate"); print(r['id'],nome)
 # inscrições: ramo lateral no fluxo que já lê a planilha a cada 2 minutos (não muda o envio)
 W='GJrngcnDNPAi10GO'; x=api('GET','/workflows/'+W); nos=[n for n in x['nodes'] if n['name'] not in ('Painel: inscrições','Painel: guardar inscrições')]

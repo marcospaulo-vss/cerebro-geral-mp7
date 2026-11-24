@@ -6,7 +6,7 @@ const agoraMs = Date.now(), brt = (ms) => new Date(ms - 3 * 3600e3).toISOString(
 const J = (v, d) => { try { return JSON.parse(v); } catch (e) { return d; } };
 const P = {}; for (const x of T('Painel guardado')) P[x.chave] = x;
 const val = (k, d) => P[k] ? J(P[k].valor, d) : d, qd = (k) => P[k]?.quando || '';
-const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads = val('leads', { total: 0, testes: 0, horas: {}, origens: {}, vistos: 0 }), ac = val('ac', { campanhas: [], automacoes: [], lista: 0 }), plan = val('planilha', { canais: {}, linhas: [] }), saude = val('saude', { templates: [], numero: {}, saldo: null }), convites = val('convites', []), link = val('link', null), metas = val('metas', {});
+const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads = val('leads', { total: 0, testes: 0, horas: {}, origens: {}, vistos: 0 }), ac = val('ac', { campanhas: [], automacoes: [], lista: 0 }), plan = val('planilha', { canais: {}, linhas: [] }), saude = val('saude', { templates: [], numero: {}, saldo: null }), convites = val('convites', []), link = val('link', null), metas = val('metas', {}), listas = val('listas', []), verba = val('verba', []); const layout = {}; for (const k of Object.keys(P)) if (k.startsWith('layout:')) layout[k.slice(7)] = val(k, {});
 const idade = (q) => q ? Math.round((Date.parse(agora.replace(' ', 'T') + 'Z') - Date.parse(q.replace(' ', 'T') + 'Z')) / 60000) : null;
 const NOMES = { 'api-00': ['Confirmação de inscrição', 'insc_u1'], 'api-00-grupo': ['Link do grupo', 'resposta ao botão'], 'api-00-pergunta': ['Você já entrou?', 'resposta ao botão'], 'api-00-entrei': ['Boas-vindas', 'resposta ao botão'], 'api-00-ainda': ['Link de novo', 'resposta ao botão'], 'api-00-sair': ['Saída confirmada', 'resposta ao botão'] };
 const envTab = T('Envios'), cliTab = T('Cliques'), saiTab = T('Sairam'), gruTab = T('Grupo'), entTab = T('Entregas');
@@ -40,15 +40,22 @@ function calc(comTeste) {
   const clG = (bot.SEM07_GRUPO || new Set()).size, entrei = (bot.SEM07_ENTREI || new Set()).size, ainda = (bot.SEM07_AINDA || new Set()).size;
   // horas: últimas 24
   const hs = []; for (let i = 23; i >= 0; i--) { const h = brt(agoraMs - i * 3600e3).slice(0, 13); hs.push([h, (leads.horas || {})[h] || 0, hE[h] || 0, hS[h] || 0, hEnt[h] || 0]); }
+  // por hora, para o filtro de data: inscritos, enviadas, entregues, lidas, toques, entraram, saíram, falhas, custo
+  const bh = {}, B = (q, i, n = 1) => { const h = hora(q); if (h.length < 13) return; (bh[h] = bh[h] || [0, 0, 0, 0, 0, 0, 0, 0, 0])[i] += n; };
+  for (const [h, n] of Object.entries(leads.horas || {})) B(h, 0, n);
+  for (const e of entTab) if (ok(e.telefone)) { if (e.codigo === TAG + '-api-00') { B(e.quando, 1); if (e.status === 'ENTREGUE' || e.status === 'LIDA') B(e.quando, 2); if (e.status === 'LIDA') B(e.quando, 3); if (e.status === 'FALHOU') B(e.quando, 7); } B(e.quando, 8, Number(e.custo || 0)); }
+  for (const t in tCli) B(new Date(tCli[t]).toISOString().slice(0, 16).replace('T', ' '), 4);
+  for (const [h, n] of Object.entries(hE)) B(h, 5, n); for (const [h, n] of Object.entries(hS)) B(h, 6, n);
   // acontecimentos (sem dado de pessoa)
   const fd = [];
   for (const e of entTab) if (ok(e.telefone)) { const c = String(e.codigo).replace(TAG + '-', ''); fd.push([e.quando, 'api', (NOMES[c]?.[0] || c) + ': ' + { ENTREGUE: 'entregue', LIDA: 'lida', PENDENTE: 'enviada', FALHOU: 'falhou' }[e.status], e.status === 'FALHOU']); }
   for (const c of cliTab) if (ok(c.telefone)) fd.push([c.quando, 'clique', { SEM07_GRUPO: 'Tocou em Entrar no grupo', SEM07_ENTREI: 'Tocou em Já entrei', SEM07_AINDA: 'Tocou em Ainda não', SEM07_SAIR: 'Tocou em Sair' }[c.botao] || 'Tocou num botão', c.botao === 'SEM07_SAIR']);
   for (const x of gruTab) if (comTeste || (x.grupo !== 'TESTE' && norm(x.telefone) !== TESTE)) fd.push([x.quando, 'grupo', (equipe.has(norm(x.telefone)) ? 'Número da equipe ' : 'Pessoa ') + (x.evento === 'ENTROU' ? 'entrou no ' : 'saiu do ') + ((String(x.grupo).match(/#\d+/) || ['grupo'])[0]), x.evento !== 'ENTROU']);
+  for (const [q, o] of leads.ult || []) fd.push([q, 'insc', 'Nova inscrição' + (o ? ' · ' + o : ''), false]);
   fd.sort((a, b) => a[0] < b[0] ? 1 : -1);
   return { insc, testes: leads.testes || 0, inscHoje: Object.entries(leads.horas || {}).reduce((a, [h, n]) => a + (h.startsWith(hoje) ? n : 0), 0), origens: Object.entries(leads.origens || {}).sort((a, b) => b[1] - a[1]).slice(0, 8),
     pecas: Object.values(pecas).map(o => ({ ...o, nome: NOMES[o.codigo]?.[0] || o.codigo, template: NOMES[o.codigo]?.[1] || '', custo: Math.round(o.custo * 100) / 100, mot: Object.entries(motP[o.codigo] || {}).sort((a, b) => b[1] - a[1]).slice(0, 4) })).sort((a, b) => a.codigo < b.codigo ? -1 : 1), tot: { ...tot, custo: Math.round(tot.custo * 100) / 100 }, tempo: { clique: med(dC), grupo: med(dG) }, porDia: Object.entries(Object.entries(leads.horas || {}).reduce((a, [h, n]) => { const d = h.slice(0, 10); a[d] = (a[d] || 0) + n; return a; }, {})).sort().slice(-15), envReal: envTab.filter(e => norm(e.telefone) !== TESTE).length, motivos: Object.entries(motivos).sort((a, b) => b[1] - a[1]).slice(0, 6),
-    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: fd.slice(0, 40) };
+    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: fd.slice(0, 60), bh };
 }
 // agenda da planilha
 const L = plan.linhas || [], dt = (l) => { const [d, m, a] = String(l.data).split('/'); return a ? `${a}-${m}-${d} ${String(l.hora).slice(0, 5)}` : ''; };
@@ -74,6 +81,7 @@ if (semNum.length) A('atencao', `${semNum.length} disparo(s) enviados sem métri
 if (real.insc > 0 && real.conf.env === 0) A('atencao', `${real.insc} inscrito(s) e nenhuma API enviada`, 'O envio automático está desligado (trava).');
 if (agenda.atrasados.length) A('serio', `${agenda.atrasados.length} disparo(s) com a hora passada e sem status final`, 'Veja em Agenda.');
 for (const [k, n, lim] of [['leads', 'Inscrições', 15], ['ac', 'E-mail', 15], ['planilha', 'Planilha', 40], ['saude', 'Links e templates', 45]]) { const i = idade(qd(k)); if (i === null || i > lim) A('serio', `${n}: sem leitura ${i === null ? 'ainda' : 'há ' + i + ' min'}`, 'O número pode estar velho.'); }
+for (const l of listas) { if (l.cod === 'L01') l.pes = real.insc; if (l.cod === 'L05') l.pes = ac.lista; }
 const ordem = { critico: 0, serio: 1, atencao: 2 }; al.sort((a, b) => ordem[a.n] - ordem[b.n]);
-const r = { agora, ms: agoraMs, lidos: { leads: qd('leads'), ac: qd('ac'), planilha: qd('planilha'), saude: qd('saude') }, real, teste, metas, email: ac, saude: { ...saude, link, convites, convitesEm: qd('convites') }, agenda, alertas: al };
+const r = { agora, ms: agoraMs, lidos: { leads: qd('leads'), ac: qd('ac'), planilha: qd('planilha'), saude: qd('saude') }, real, teste, metas, listas, verba, layout, email: ac, saude: { ...saude, link, convites, convitesEm: qd('convites') }, agenda, alertas: al };
 return [{ json: { chave: 'agg', valor: JSON.stringify(r), quando: String(agoraMs) } }];
