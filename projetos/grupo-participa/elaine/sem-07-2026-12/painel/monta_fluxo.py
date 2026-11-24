@@ -29,7 +29,13 @@ def docs():
         u=re.search(r'"(https://docs[^"]+)"',str(g[0]))
         if u and str(a[0]).startswith('sem-07'): d[a[0].replace('sem-07-2026-12-','')]=u[1]
     return d
+def versoes(api,ems):
+    import hashlib
+    h=lambda x:hashlib.sha1(json.dumps(x,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:10]
+    return {**{k:{'v':h([v['txt'],v.get('img'),v['bot'],v.get('rod')]),'n':v['t']} for k,v in api.items()},**{e['cod']:{'v':h([e['assunto'],e['pre'],e['bot'],e['html']]),'n':e['nome']} for e in ems}}
+MODELOS=json.load(open(D+'/modelos.json'))
 def monta():
-    return {'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':emails(),'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
+    em=emails()
+    return {'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
 if __name__=='__main__':
     f=monta(); print(len(json.dumps(f)),len(f['emails']),len(f['docs'])); [print(e['cod'],e['dia'],e['espera'],e['assunto'],'|',e['bot']) for e in f['emails']]

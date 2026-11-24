@@ -40,3 +40,7 @@ atualizado: 2026-11-24
 | 24/11 16h05 | Painel | v4: projetos, identidade do Seminário, pastas, chaves de ligar e desligar, mensagens dos grupos, análise com os 69 disparos de setembro, simulador livre | FEITO | R$ 0 |
 | 24/11 16h30 | Planilha | Aba LIVES (3 encontros e tira-dúvidas de 10/12, horário a confirmar). Lives de aquecimento aguardam data e tema | PENDENTE | R$ 0 |
 | 24/11 16h45 | Painel | v5: identidade oficial (Drive 1yM_ho3Z9CCf3H5hDS0FB83yLf8eh13iF: #ff7400, #612c00, #141b22, #f1f1f0, Neuetra), escolha de projeto em 2 cartões, topo com contagem e lives, linhas tracejadas, caminho em fluxograma, grupos em métricas, verba interativa, análise visual, aba Atualização | FEITO | R$ 0 |
+| 24/11 17h45 | Painel | v6: aba Aprovação (2 pessoas diferentes, observação, histórico; mudou a peça, a aprovação cai), disparos por fase em E-mail, Grupos, Ligação e SMS, grupos atuais e antigos, aba Materiais. Testado e limpo | FEITO | R$ 0 |
+| 24/11 17h45 | Planilha | Abas REVISÃO e MATERIAIS; colunas Y a AD (ID, revisão, observações, modelo de setembro, grupos antigos); etapa AQUECIMENTO em API e E-MAIL; faltam 5 a 1 no GRUPO (11h) e no E-MAIL (12h); LIVES com 25, 30/11 e 02/12 (sem hora e tema) | FEITO | R$ 0 |
+| 24/11 17h45 | Horário | Tarefa 17tya50yn79 do Arthur (24/11) diz CPLs às 19h30; planilha, template insc_u1 e e-mails no ar dizem 20h. Nada alterado | PENDENTE | R$ 0 |
+| 24/11 17h30 | Leads | Aba Leads só com o cabeçalho (a inscrita das 15h36 saiu da planilha; não foi o Claude) | PENDENTE | R$ 0 |

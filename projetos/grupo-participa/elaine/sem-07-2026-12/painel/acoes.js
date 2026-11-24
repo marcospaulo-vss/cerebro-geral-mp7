@@ -10,18 +10,19 @@ const ler = (n) => ($('Ler ' + n).first().json.r || []), N = ler('NOTAS').filter
 const nota = (canal, t) => G(`NOTAS!A5:F${5 + N.length}`, [[dmy, eu.nome, canal, t, 'FEITO', 0], ...N]);
 if (b.acao === 'posicao') { const ch = tx(p.fluxo, 60).replace(/[^a-z0-9:_-]/gi, ''); const pos = {}; for (const [k, v] of Object.entries(p.pos || {}).slice(0, 40)) if (/^[a-z0-9_-]{1,40}$/i.test(k) && Array.isArray(v)) pos[k] = [Math.max(0, Math.min(6000, +v[0] || 0)), Math.max(0, Math.min(6000, +v[1] || 0))]; return [{ json: { tipo: 'tabela', chave: 'layout:' + ch, valor: JSON.stringify(pos), quando: agora, resp: { ok: true } } }]; }
 if (b.acao === 'disparo') {
-  const canal = p.canal === 'E-MAIL' ? 'E-MAIL' : 'API', q = canal === 'API' ? 'API' : "'E-MAIL'", L = ler(canal), base = 5; let i = -1, novo = !p.linha;
-  const pasta = /^(RECUPERAÇÃO|CAPTAÇÃO|FALTAM [1-5])$/.test(p.pasta) ? p.pasta : 'RECUPERAÇÃO';
-  if (novo) i = L.findIndex(l => l[0] === pasta && !l[3]); else { i = p.linha - base; const l = L[i]; if (!l || !/^(RECUPERAÇÃO|CAPTAÇÃO|FALTAM \d|CPL \d)$/.test(l[0]) || String(l[3]) !== String(p.antes || '')) return sai({ erro: 'Esta linha mudou na planilha. Atualize e tente de novo.' }); }
+  const canal = ['API', 'E-MAIL', 'GRUPO', 'LIGAÇÃO', 'SMS'].includes(p.canal) ? p.canal : 'API', q = `'${canal}'`, txt = !/^(API|E-MAIL)$/.test(canal), L = ler('canal'), base = 5; let i = -1, novo = !p.linha;
+  const pasta = /^(RECUPERAÇÃO|AQUECIMENTO|CAPTAÇÃO|FALTAM [1-5])$/.test(p.pasta) ? p.pasta : 'RECUPERAÇÃO';
+  if (novo) i = L.findIndex(l => l[0] === pasta && !l[3]); else { i = p.linha - base; const l = L[i]; if (!l || !/^(RECUPERAÇÃO|AQUECIMENTO|CAPTAÇÃO|FALTAM \d|CPL \d)$/.test(l[0]) || String(l[3]) !== String(p.antes || '')) return sai({ erro: 'Esta linha mudou na planilha. Atualize e tente de novo.' }); }
   if (i < 0 || !L[i]) return sai({ erro: 'Não há linha livre na pasta ' + pasta + '. Acrescente linhas na planilha.' });
   const l = L[i], n = i + base, peca = tx(p.peca), data = String(p.data || ''), hora = String(p.hora || ''), st = String(p.status || 'PENDENTE'), fech = ['ENVIADO', 'NÃO ENVIADO', 'CANCELADO'].includes(l[7]);
   if (!peca) return sai({ erro: 'Dê um nome ao disparo.' }); if (data && !/^\d\d\/\d\d\/20\d\d$/.test(data)) return sai({ erro: 'Data no formato dd/mm/aaaa.' }); if (hora && !/^\d\d:\d\d$/.test(hora)) return sai({ erro: 'Horário no formato 00:00.' });
   const lk = url(p.link), cp = url(p.copy), ar = url(p.arte); if (lk === null || cp === null || ar === null) return sai({ erro: 'Links precisam começar com https://' });
-  const livre = ['PENDENTE', 'REVISÃO', 'AJUSTE', 'APROVADO', 'PROGRAMADO'], O = [];
-  if (!fech) { O.push(G(`${q}!B${n}:F${n}`, [[data, hora, peca, lk, tx(p.publico, 80)]])); O.push(G(`${q}!H${n}`, [[livre.includes(st) ? st : (l[7] || 'PENDENTE')]])); O.push(G(`${q}!R${n}`, [[tx(p.template, 90)]])); }
-  if (cp) O.push(G(`${q}!G${n}`, [[`=HYPERLINK("${cp}";"abrir copy")`]]));
-  O.push(G(`${q}!T${n}:V${n}`, [[tx(p.tipo, 40), tx(p.lista, 12), ar ? `=HYPERLINK("${ar}";"abrir arte")` : (p.arte === '' ? '' : l[21] || '')]]));
-  O.push(G(`${q}!W${n}:X${n}`, [[tx(p.estr, 120), tx(p.apr, 300)]]));
+  const livre = ['PENDENTE', 'REVISÃO', 'AJUSTE', 'PROGRAMADO'], O = [], longo = String(p.texto ?? '').replace(/[\u0000-\u0009\u000b-\u001f<>]/g, ' ').trim().replace(/^[=+@\-]+/, '').slice(0, 1800), stN = ['APROVADO', 'REPROVADO'].includes(l[7]) ? (peca !== l[3] || data !== l[1] || hora !== String(l[2]).slice(0, 5) || (txt && longo !== String(l[19] || '').trim()) ? 'REVISÃO' : l[7]) : livre.includes(st) ? st : (l[7] || 'PENDENTE');
+  const g = cp ? `=HYPERLINK("${cp}";"abrir copy")` : /^abrir/.test(l[6] || '') ? '' : (l[6] || '');
+  if (!fech) { O.push(G(`${q}!B${n}:H${n}`, [[data, hora, peca, lk, tx(p.publico, 80), g, stN]])); if (tx(p.template, 90) !== (l[17] || '')) O.push(G(`${q}!R${n}`, [[tx(p.template, 90)]])); }
+  O.push(G(`${q}!T${n}:X${n}`, [[txt ? longo : tx(p.tipo, 40), canal === 'GRUPO' ? (l[20] || '') : tx(p.lista, 12), ar ? `=HYPERLINK("${ar}";"abrir arte")` : (p.arte === '' ? '' : l[21] || ''), tx(p.estr, 120), tx(p.apr, 300)]]));
+  if (canal === 'GRUPO') { const la = url(p.linkAnt); if (la === null) return sai({ erro: 'O link dos antigos precisa começar com https://' }); const sa = ['PENDENTE', 'NÃO VAI', 'CANCELADO'].includes(p.antigos) ? p.antigos : 'PENDENTE', sf = ['ENVIADO', 'AGENDADO', 'NÃO ENVIADO'].includes(l[28]) ? l[28] : sa; if (sf !== l[28] || la !== (l[29] || '')) O.push(G(`${q}!AC${n}:AD${n}`, [[sf, la]])); }
+  if (!l[24]) O.push(G(`${q}!Y${n}`, [[canal[0] + 'P' + Date.now().toString(36).slice(-6)]]));
   O.push(nota(canal, `${novo ? 'Criou' : 'Editou'} pelo painel o disparo "${peca}" (${data || 'sem data'} ${hora}), aba ${canal} linha ${n}`));
   return O.map((o, k) => ({ json: { tipo: 'planilha', corpo: JSON.stringify(o), ...(k ? {} : { resp: { ok: true, msg: `Salvo na aba ${canal}, linha ${n}.`, linha: n } }) } }));
 }

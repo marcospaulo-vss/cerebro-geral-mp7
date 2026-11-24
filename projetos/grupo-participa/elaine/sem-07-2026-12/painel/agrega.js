@@ -2,11 +2,12 @@
 const TAG = 'sem-07-2026-12', TESTE = '5521967011203';
 const T = (n) => { try { return $(n).all().map(i => i.json).filter(x => x && Object.keys(x).length); } catch (e) { return []; } };
 const norm = (t) => { t = String(t ?? '').replace(/\D/g, '').replace(/^0+/, ''); if (t.length === 10 || t.length === 11) t = '55' + t; if (t.length === 12 && t.startsWith('55') && '6789'.includes(t[4])) t = t.slice(0, 4) + '9' + t.slice(4); return t; };
+/*LIB*/
 const agoraMs = Date.now(), brt = (ms) => new Date(ms - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' '), agora = brt(agoraMs), hoje = agora.slice(0, 10);
 const J = (v, d) => { try { return JSON.parse(v); } catch (e) { return d; } };
 const P = {}; for (const x of T('Painel guardado')) P[x.chave] = x;
 const val = (k, d) => P[k] ? J(P[k].valor, d) : d, qd = (k) => P[k]?.quando || '';
-const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads = val('leads', { total: 0, testes: 0, horas: {}, origens: {}, vistos: 0 }), ac = val('ac', { campanhas: [], automacoes: [], lista: 0 }), plan = val('planilha', { canais: {}, linhas: [], vagas: {} }), saude = val('saude', { templates: [], numero: {}, saldo: null }), convites = val('convites', []), liga = val('liga', {}), tpls = val('templates', []), link = val('link', null), metas = val('metas', {}), listas = val('listas', []), verba = val('verba', []), lives = val('lives', []); const layout = {}; for (const k of Object.keys(P)) if (k.startsWith('layout:')) layout[k.slice(7)] = val(k, {});
+const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads = val('leads', { total: 0, testes: 0, horas: {}, origens: {}, vistos: 0 }), ac = val('ac', { campanhas: [], automacoes: [], lista: 0 }), plan = val('planilha', { canais: {}, linhas: [], vagas: {} }), saude = val('saude', { templates: [], numero: {}, saldo: null }), convites = val('convites', []), liga = val('liga', {}), tpls = val('templates', []), link = val('link', null), metas = val('metas', {}), listas = val('listas', []), verba = val('verba', []), lives = val('lives', []), materiais = val('materiais', []); const layout = {}; for (const k of Object.keys(P)) if (k.startsWith('layout:')) layout[k.slice(7)] = val(k, {});
 const idade = (q) => q ? Math.round((Date.parse(agora.replace(' ', 'T') + 'Z') - Date.parse(q.replace(' ', 'T') + 'Z')) / 60000) : null;
 const NOMES = { 'api-00': ['Confirmação de inscrição', 'insc_u1'], 'api-00-grupo': ['Link do grupo', 'resposta ao botão'], 'api-00-pergunta': ['Você já entrou?', 'resposta ao botão'], 'api-00-entrei': ['Boas-vindas', 'resposta ao botão'], 'api-00-ainda': ['Link de novo', 'resposta ao botão'], 'api-00-sair': ['Saída confirmada', 'resposta ao botão'] };
 const envTab = T('Envios'), cliTab = T('Cliques'), saiTab = T('Sairam'), gruTab = T('Grupo'), entTab = T('Entregas');
@@ -64,6 +65,10 @@ const fim = new Set(['ENVIADO', 'CANCELADO', 'NÃO ENVIADO']), ab = L.filter(l =
 const real = calc(false), teste = calc(true), usados = new Set();
 // números do disparo: os da linha; se a coluna TEMPLATE / NÚMERO tiver o código (api-xx), os da Infobip na hora
 const linhas = L.map(l => { const cod = (String(l.det || '').match(/api-[a-z0-9-]+/i) || [])[0]?.toLowerCase(), p = cod && l.canal === 'API' ? real.pecas.find(x => x.codigo === cod) : null; if (cod) usados.add(cod); const o = { ...l, q: dt(l) }; if (p) o.bot = p.bot || null; if (p && p.env) { for (const k of ['env', 'ent', 'lid', 'cli', 'fal', 'custo', 'pen']) o[k] = p[k]; o.vivo = true; } return o; });
+// revisão: duas pessoas diferentes; se a peça muda, a aprovação cai
+const evR = {}; for (const e of T('Revisao')) if (e.acao) (evR[e.chave] = evR[e.chave] || []).push(e);
+for (const l of linhas) { l.cod = l.cod || l.canal + '#' + l.linha; l.rev = estadoRev(evR[l.cod] || [], versaoDe(l), temMaterial(l), l.status === 'CANCELADO'); }
+const onb = {}; for (const c in ONB) onb[c] = estadoRev(evR[c] || [], ONB[c].v, true, false);
 const soltos = real.pecas.filter(p => !/^api-00/.test(p.codigo) && p.env && !usados.has(p.codigo)), semNum = linhas.filter(l => l.status === 'ENVIADO' && !l.env);
 const agenda = { proximos: ab.filter(l => l.q >= agora).slice(0, 14), atrasados: ab.filter(l => l.q < agora).slice(0, 20), cpl: {}, linhas, total: L.length, enviados: L.filter(l => l.status === 'ENVIADO').length };
 for (const l of L) { const c = agenda.cpl[l.etapa] = agenda.cpl[l.etapa] || { data: l.data, total: 0, env: 0, canais: {} }; c.total++; if (l.status === 'ENVIADO') c.env++; const k = c.canais[l.canal] = c.canais[l.canal] || [0, 0]; k[1]++; if (l.status === 'ENVIADO') k[0]++; }
@@ -79,11 +84,15 @@ for (const p of real.pecas) if (p.env >= 20 && p.fal / p.env > 0.1) A('serio', `
 for (const a of ac.automacoes || []) if (String(a.status) !== '1') A('atencao', `${a.nome} está desligada`, 'Ligue na aba E-mail.');
 if ((ac.semForm || []).length && (ac.automacoes || []).some(a => a.id === '654' && String(a.status) === '1')) A('critico', `E-mails ${ac.semForm.map(x => x.slice(-2)).join(' e ')} estão sem o link do formulário e a jornada está ligada`, 'Quem receber vê [LINK DO FORMULÁRIO] no botão.');
 if (soltos.length) A('serio', `${soltos.length} disparo(s) de API sem linha na planilha: ${soltos.map(p => p.codigo).join(', ')}`, 'Ponha o código na coluna TEMPLATE / NÚMERO da linha do disparo.');
+const vivas = linhas.filter(l => !fim.has(l.status) && l.q && l.q >= agora), lim48 = brt(agoraMs + 48 * 3600e3), semAp = vivas.filter(l => l.q <= lim48 && l.rev.est !== 'APROVADO' && l.rev.est !== 'CANCELADO'), agNao = vivas.filter(l => /AGEND|PROGR/.test(l.status) && ['REPROVADO', 'AJUSTE', 'CANCELADO'].includes(l.rev.est));
+if (agNao.length) A('critico', `${agNao.length} peça(s) agendadas sem estar aprovadas`, agNao.slice(0, 3).map(l => l.peca + ' (' + l.canal + ', ' + l.rev.est.toLowerCase() + ')').join('; ') + '. Cancele na ferramenta.');
+if (semAp.length) A('serio', `${semAp.length} peça(s) saem em até 48 horas e ainda não foram aprovadas`, 'Veja em Aprovação.');
+A('critico', 'Horário dos encontros: aqui está 20h, a tarefa do Arthur de hoje diz 19h30', 'A confirmação por API e os e-mails no ar dizem 20h. Confirme qual vale.');
 if (semNum.length) A('atencao', `${semNum.length} disparo(s) enviados sem métrica na planilha`, 'Veja em Agenda, Diário de disparos.');
 if (real.insc > 0 && real.conf.env === 0) A('atencao', `${real.insc} inscrito(s) e nenhuma API enviada`, liga.api ? 'O onboarding está ligado: confira o fluxo.' : 'O onboarding da API está desligado.');
 if (agenda.atrasados.length) A('serio', `${agenda.atrasados.length} disparo(s) com a hora passada e sem status final`, 'Veja em Agenda.');
 for (const [k, n, lim] of [['leads', 'Inscrições', 15], ['ac', 'E-mail', 15], ['planilha', 'Planilha', 40], ['saude', 'Links e templates', 45]]) { const i = idade(qd(k)); if (i === null || i > lim) A('serio', `${n}: sem leitura ${i === null ? 'ainda' : 'há ' + i + ' min'}`, 'O número pode estar velho.'); }
 for (const l of listas) { if (l.cod === 'L01') l.pes = real.insc; if (l.cod === 'L05') l.pes = ac.lista; }
 const ordem = { critico: 0, serio: 1, atencao: 2 }; al.sort((a, b) => ordem[a.n] - ordem[b.n]);
-const r = { agora, ms: agoraMs, lidos: { leads: qd('leads'), ac: qd('ac'), planilha: qd('planilha'), saude: qd('saude'), templates: qd('templates'), link: qd('link'), listas: qd('listas') }, real, teste, metas, listas, verba, lives, layout, liga, vagas: plan.vagas || {}, email: ac, saude: { ...saude, link, convites, convitesEm: qd('convites') }, agenda, alertas: al };
+const r = { agora, ms: agoraMs, lidos: { leads: qd('leads'), ac: qd('ac'), planilha: qd('planilha'), saude: qd('saude'), templates: qd('templates'), link: qd('link'), listas: qd('listas') }, real, teste, metas, listas, verba, lives, materiais, onb, layout, liga, vagas: plan.vagas || {}, email: ac, saude: { ...saude, link, convites, convitesEm: qd('convites') }, agenda, alertas: al };
 return [{ json: { chave: 'agg', valor: JSON.stringify(r), quando: String(agoraMs) } }];

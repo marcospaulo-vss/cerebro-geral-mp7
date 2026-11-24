@@ -58,6 +58,15 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - Aba LIVES da planilha alimenta o topo. Documento da mensagem de grupo: linha da aba GRUPO com o horário mais próximo (até 25 min).
 - Velocidade: o servidor do n8n responde em 1,5 a 5 s; a tela recebe o último resumo e recalcula em seguida. O gargalo é a carga do n8n, não a tela.
 
+## v6 (24/11): aprovação, canais e materiais
+
+- **Aprovação**: histórico só de acréscimo na tabela `sem_07_revisao` (sQ0vVFrDOqkN21bw); o estado é recalculado em `revisao_lib.js` (usado por `agrega.js` e `revisar.js`). Aprovada = 2 pessoas diferentes com papel admin ou revisor. Cada voto guarda a versão da peça (nome, data, hora, copy, arte, texto, link, template ou assunto): mudou, a aprovação cai. Mudança DENTRO do documento do Drive não é percebida.
+- A decisão relê a linha da planilha antes de valer, grava H, Z e AA e acrescenta na aba REVISÃO. Não cancela nada nas ferramentas: peça AGENDADA não pode ser cancelada pelo painel. Onboarding também entra (só histórico).
+- Chave da peça: coluna Y (ID DA PEÇA). Linha nova à mão sem ID usa canal#linha.
+- Canais: `abaCanal` e `fluxoPeca` servem E-mail, Grupos, Ligação e SMS. Grupos antigos: AC (situação) e AD (link); linha com PÚBLICO contendo "antig" é envio real aos antigos.
+- Aba MATERIAIS e `modelos.json` (textos de setembro de ligação e SMS). O formulário grava em até 5 operações e responde após a principal.
+- Alerta fixo do horário (20h x 19h30) em `agrega.js`: tirar quando ele decidir.
+
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
 - Nenhuma consulta periódica ao SendFlow (bloqueia a chave): pessoas no grupo = leitura de 24/11 10h55 + entradas − saídas do sendhook.
