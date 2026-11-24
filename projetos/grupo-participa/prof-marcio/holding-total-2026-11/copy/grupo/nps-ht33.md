@@ -3,7 +3,7 @@ tipo: copy
 atualizado: 2026-11-24
 ---
 
-# NPS do HT33 · grupos dos participantes (proposta, aguardando aprovação)
+# NPS do HT33 · grupos dos participantes (NPS-01 enviada em 24/11 15h39; NPS-02 e 03 só propostas)
 
 Imagem: `pecas/artes/ht33_nps_grupo.jpg` (gerador `gera-arte-ht.js`, id `ht33_nps_grupo`). Link: https://o.holdingtotal.com.br/sua-opiniao-g
 Regra: nenhuma peça sugere nota. A pesquisa tem de 4 a 6 perguntas, então a copy diz "2 minutos", não "menos de 1 minuto" como no HT32.
