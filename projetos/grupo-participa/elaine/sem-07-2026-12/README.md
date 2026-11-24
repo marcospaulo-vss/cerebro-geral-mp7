@@ -74,3 +74,7 @@ Abas PAINEL, API, E-MAIL, GRUPO, LIGAÇÃO, SMS, ONBOARDING e CONFIG. Colunas ig
 
 `pecas/fonte/visual.py`: fundo branco, logo do Seminário e 6 botões (relevo, pílula com seta, cartão com data, moldura, ingresso 07 DEZ e formulário). `jornada.py` + `sobe-jornada.py` (jornada) e `confirmacao.py --subir` (confirmação v3). A lista 733 foi criada pelo Claude em 23/11.
 
+
+## Aba NOTAS (24/11)
+
+Visível de novo, a pedido do Marcos Paulo. **Toda ação** entra com `pecas/fonte/planilha/anota.py` (o pedido dele em nome dele, o que foi feito em nome do Claude), além do `notas.md`. Edição manual da planilha não entra sozinha.
