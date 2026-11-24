@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: jrp-07-2026-12
-atualizado: 2026-11-13
+atualizado: 2026-11-24
 ---
 
 # Notas · JRP dezembro/2026
@@ -49,3 +49,5 @@ atualizado: 2026-11-13
 | 17/11 | API | Trocar o template do fluxo pela _u2 (Utilidade) e conferir o custo nos primeiros envios | PENDENTE |
 | 17/11 16h20 | API | Teste do MP (inscrição com o 1203) não recebeu. Duas causas: (1) contato que já existia no ManyChat sem o campo phone não era achado → Make agora procura pelo campo phone, campo Email, e-mail do sistema e, por fim, pelo nome conferindo o WhatsApp; ao achar, grava o phone. Reteste: achou, pôs a tag lead e gravou o phone. (2) O ManyChat recusou o envio: "Automation must be published" → o fluxo precisa ser PUBLICADO no painel. Ninguém foi marcado como enviado | PENDENTE |
 | 17/11 16h24 | API | Gatilho mudou para TAG (pedido do MP): no Make saíram os dois sendFlow; agora grava o phone, põe a tag [jrp-07-2026-12] lead e marca enviado. No ManyChat, a automação tem de começar com o gatilho "tag aplicada: [jrp-07-2026-12] lead" e estar publicada. A tag só dispara quando é nova: o 1203 e as 7 inscrições antigas já têm a tag (tirar e repor para disparar) | PENDENTE |
+| 17/11 (registrado em 24/11) | API | Teste do gatilho por tag no 1203, depois de o MP ativar a automação no ManyChat: tag [jrp-07-2026-12] lead tirada e reposta, as duas chamadas com sucesso. Entrega do template não confirmada (a API não mostra); o MP não informou se chegou | PENDENTE |
+| 24/11 | Todos | Textos do onboarding citam 23/11 como data futura (template _u1 e _u2, mensagens 1, 2 e 5 da API). A data passou: revisar com o MP. O e-mail e a descrição do grupo ainda precisam ser conferidos | PENDENTE |
