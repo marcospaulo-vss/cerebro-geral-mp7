@@ -19,6 +19,14 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 
 **Frescor:** API, botões e grupo na hora (webhook da Infobip e sendhook do SendFlow); a tela relê a cada 15 s. Inscrições e e-mail, até 2 min. Planilha, até 10 min.
 
+**Telas (v2, 24/11):** Visão geral e Grupo como na v1 (aprovadas). API: Fluxo (nós do n8n: gatilho, template, botões, respostas), Disparos (A/B/C, melhor por clique sobre lidas, amostra mínima de 100 entregues), Número e templates. E-mail: fluxo vertical com as esperas reais da 654 e prévia do HTML. Agenda: calendário e Diário de disparos. Métricas: dia em 4 linhas, meta e ritmo, entrada no grupo, custo por resultado, tempo de reação, canal contra canal, saúde.
+
+**Diário:** linha com STATUS ENVIADO e números na planilha vira cartão (até 10 min). Código `api-xx` na coluna TEMPLATE / NÚMERO puxa os números da Infobip na hora. Disparo da Infobip sem linha vira alerta. Etapas lidas: PRÉ e CPL 1 a 5.
+
+**Desenho dos fluxos:** `monta_fluxo.py` (textos, botões, HTML dos e-mails); sai só com a chave (`fluxo=1`). Mudou copy ou fluxo: rodar `sobe_painel.py` de novo.
+
+**Dos cursos, ainda fora:** presença ao vivo por encontro (falta fonte de dado), comparação com setembro na mesma distância do evento, atraso programado x saiu, resumo escrito por IA, botão de presença confirmada (muda copy).
+
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
 - Nenhuma consulta periódica ao SendFlow (bloqueia a chave): pessoas no grupo = leitura de 24/11 10h55 + entradas − saídas do sendhook.

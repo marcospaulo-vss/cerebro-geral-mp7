@@ -1,0 +1,35 @@
+"""Desenho dos fluxos (API e e-mail) que o painel mostra: textos, botões e prévia dos e-mails. Só copy, nenhum dado de pessoa. Usado por sobe_painel.py; se a copy mudar, rode o sobe_painel.py de novo."""
+import json, os, re, subprocess
+D=os.path.dirname(os.path.abspath(__file__)); P=os.path.dirname(D); RAIZ=os.path.abspath(P+'/../../../..')
+G='https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/'
+LK='https://sndflw.com/i/seminario-2026-12'
+API={
+ 'api-00':{'t':'Confirmação de inscrição','tipo':'Template de Utilidade','tpl':'insc_u1','img':G+'sem_07_insc.jpg','txt':'Olá! Aqui é a Dra. Elaine Montenegro.\n\nAviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.\n\nO link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.','rod':'Para parar de receber mensagens, aperte Sair.','bot':[['SEM07_GRUPO','Entrar no grupo','grupo'],['SEM07_SAIR','Sair','sair']]},
+ 'api-00-grupo':{'t':'Link do grupo','tipo':'Resposta ao botão','img':G+'sem_07_grupo.jpg','txt':'Sua inscrição está 98% concluída. ✅\n\n*Falta só 1 passo: entre no grupo oficial do Seminário.*\n\n👉 '+LK+'\n\nÉ lá, e só lá, que eu envio o link de cada encontro e os avisos. Quem não entra, não recebe.\n\nSó eu e a minha equipe falamos por lá. Não é grupo de conversa.','bot':[]},
+ 'api-00-pergunta':{'t':'Você já entrou no grupo?','tipo':'Automática, 5 segundos depois','txt':'Você já entrou no grupo?\n\nToque em *Já entrei* para eu liberar o próximo passo.','bot':[['SEM07_ENTREI','Já entrei','entrei'],['SEM07_AINDA','Ainda não','ainda']]},
+ 'api-00-entrei':{'t':'Boas-vindas','tipo':'Resposta ao botão','txt':'Que bom ter você no grupo. 🧡\n\nAnote na sua agenda: *7, 8 e 9 de dezembro, às 20h (horário de Brasília), no YouTube.*\n\nFique por perto: é no grupo que eu envio o link de cada encontro.\n\nTe espero no dia 7.\nDra. Elaine Montenegro','bot':[]},
+ 'api-00-ainda':{'t':'Link de novo','tipo':'Resposta ao botão','txt':'Sem problema. O link é este:\n👉 '+LK+'\n\nLeva menos de 30 segundos. Sem o grupo, o link dos encontros não chega até você.\n\nEntrou? Toque em *Já entrei*.','bot':[['SEM07_ENTREI','Já entrei','entrei']]},
+ 'api-00-sair':{'t':'Saída confirmada','tipo':'Resposta ao botão','txt':'Pronto. Você não vai mais receber as minhas mensagens sobre este Seminário.','bot':[]},
+}
+# esperas reais da automação 654 (blocos do AC em 24/11): 1 dia; nos dias 3, 6, 9 e 12 o 2º sai 10 h depois e o seguinte 14 h depois
+def emails():
+    j=open(P+'/copy/email/jornada/jornada.md').read(); out=[]
+    h=open(P+'/copy/email/html/confirmacao_v3.html').read()
+    out.append({'cod':'email-00','dia':0,'espera':'na hora','nome':'Confirmação de inscrição','assunto':'Sua vaga está confirmada, %FIRSTNAME% (falta 1 passo)','pre':'','bot':'ENTRAR NO GRUPO','html':h,'auto':'653'})
+    ant=0
+    for m in re.finditer(r'## (\d\d) · dia (\d+) · (\d)º do dia · (.+?)\n(.*?)(?=\n## |\Z)',j,re.S):
+        n,dia,o,nome,c=m.groups(); dia=int(dia); g=lambda k:(re.search(r'\*\*'+k+r':\*\* (.*)',c) or [0,''])[1].strip()
+        esp='10 horas depois' if o=='2' else ('14 horas depois' if ant and ant[1]=='2' else '1 dia depois')
+        out.append({'cod':'email-'+n,'dia':dia,'espera':esp,'nome':nome.strip(),'assunto':g('Assunto'),'pre':g('Pré-cabeçalho'),'bot':g('Botão'),'html':open(f'{P}/copy/email/jornada/html/jornada_{n}.html').read(),'auto':'654'}); ant=(dia,o)
+    return out
+def docs():
+    f=lambda op,r:json.loads(subprocess.run(['python3','-I','automacao/planilha-local/planilha.py',op,'1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE',r],capture_output=True,text=True,cwd=RAIZ).stdout)['r']
+    d={}
+    for a,g in zip(f('ler',"'ONBOARDING'!A24:A55"),f('formulas',"'ONBOARDING'!G24:G55")):
+        u=re.search(r'"(https://docs[^"]+)"',str(g[0]))
+        if u and str(a[0]).startswith('sem-07'): d[a[0].replace('sem-07-2026-12-','')]=u[1]
+    return d
+def monta():
+    return {'api':API,'emails':emails(),'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
+if __name__=='__main__':
+    f=monta(); print(len(json.dumps(f)),len(f['emails']),len(f['docs'])); [print(e['cod'],e['dia'],e['espera'],e['assunto'],'|',e['bot']) for e in f['emails']]
