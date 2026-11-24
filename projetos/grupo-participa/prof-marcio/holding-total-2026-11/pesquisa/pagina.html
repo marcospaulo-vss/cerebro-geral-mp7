@@ -1,0 +1,55 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Conte como foi a sua experiência na Imersão Holding Total. Leva menos de 1 minuto."><meta property="og:title" content="Pesquisa · Imersão Holding Total"><meta property="og:description" content="Conte como foi a sua experiência na Imersão Holding Total. Leva menos de 1 minuto."><title>Pesquisa · Imersão Holding Total</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#263238;color:#fff;font:17px/1.45 Lato,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:640px;margin:0 auto;padding:28px 20px 56px}
+.logo{display:block;width:190px;max-width:60%;margin:0 auto 28px}
+fieldset,.q{border:0;margin:0 0 34px;padding:0;min-width:0}
+legend,.q>label{display:block;padding:0;margin:0 0 14px;color:#ff7043;font-weight:700;font-size:19px;line-height:1.35}
+.notas{display:grid;grid-template-columns:repeat(11,1fr);gap:6px}
+@media(max-width:560px){.notas{grid-template-columns:repeat(6,1fr)}}
+.op input{position:absolute;opacity:0;width:1px;height:1px}
+.op span{display:flex;align-items:center;border:1.5px solid #607d8b;border-radius:8px;cursor:pointer;min-height:46px;padding:10px 14px}
+.notas .op span{justify-content:center;padding:0;font-weight:700}
+.op input:checked+span{background:#ff5722;border-color:#ff5722}
+.op input:focus-visible+span,textarea:focus,input[type=email]:focus,button:focus-visible{outline:3px solid #ffab91;outline-offset:2px}
+.lista{display:grid;gap:8px}
+.pontas{display:flex;justify-content:space-between;font-size:14px;color:#cfd8dc;margin-top:8px}
+textarea,input[type=email]{width:100%;background:#1c262b;border:1.5px solid #607d8b;border-radius:8px;color:#fff;font:inherit;padding:12px 14px}
+textarea{min-height:96px;resize:vertical}
+.erro{color:#ffab91;margin:8px 0 0;font-size:15px}
+button{width:100%;min-height:54px;border:0;border-radius:8px;background:#ff5722;color:#fff;font:700 18px Lato,Arial,sans-serif;cursor:pointer}
+button[disabled]{opacity:.6}
+.fim{text-align:center;padding:48px 0;font-size:24px;font-weight:700}
+</style></head><body><main>
+<img class="logo" alt="Holding Total" src="__LOGO__">
+<form id="f" novalidate>
+<fieldset id="q-nota"><legend>De 0 a 10, quanto você recomendaria a Imersão Holding Total, que aconteceu de 20 a 22/11, para um amigo?</legend><div class="notas" id="notas"></div><div class="pontas"><span>Não recomendaria</span><span>Recomendaria com certeza</span></div></fieldset>
+<div class="q" id="q-faltou" hidden><label for="faltou">O que faltou para chegar no 10?</label><textarea id="faltou" maxlength="2000"></textarea></div>
+<fieldset id="q-participou"><legend>Você participou dos 3 dias?</legend><div class="lista" id="dias"></div></fieldset>
+<div class="q" id="q-aprendizado"><label for="aprendizado">Qual foi o aprendizado mais valioso que você obteve para a sua carreira, como profissional ou atuante na área de Holding Familiar?</label><textarea id="aprendizado" maxlength="2000"></textarea></div>
+<div class="q" id="q-duvida"><label for="duvida">E para finalizar: alguma dúvida ainda ficou em aberto, mesmo após o evento, que você considera uma trava para a sua atuação na área de Holding Familiar?</label><textarea id="duvida" maxlength="2000"></textarea></div>
+<div class="q" id="q-email"><label for="email">Insira o mesmo e-mail que você usou para se inscrever na Imersão Holding Total.</label><input type="email" id="email" autocomplete="email" maxlength="200"></div>
+<button id="b">Enviar</button><p class="erro" id="e" role="alert" hidden></p>
+</form><p class="fim" id="fim" hidden>Obrigado por participar!</p></main>
+<script>
+var $=function(i){return document.getElementById(i)},V=function(n){var x=document.querySelector('input[name='+n+']:checked');return x?x.value:''},h='',i;
+for(i=0;i<11;i++)h+='<label class="op"><input type="radio" name="nota" value="'+i+'"><span>'+i+'</span></label>';$('notas').innerHTML=h;
+$('dias').innerHTML=['Sim, participei dos 3 dias','Participei de 2 dias','Participei de apenas 1 dia','Não consegui participar'].map(function(t){return '<label class="op"><input type="radio" name="participou" value="'+t+'"><span>'+t+'</span></label>'}).join('');
+var rid=Date.now().toString(36)+Math.random().toString(36).slice(2,10),canal=(new URLSearchParams(location.search).get('c')||'').slice(0,20);
+$('f').addEventListener('change',function(){var n=V('nota');$('q-faltou').hidden=n===''||+n===10;$('q-aprendizado').hidden=$('q-duvida').hidden=V('participou')==='Não consegui participar'});
+function falha(t,q){$('e').textContent=t;$('e').hidden=false;if(q){$('b').parentNode.insertBefore($('e'),$('b'));var a=$(q);a.appendChild($('e'));a.scrollIntoView({block:'center'});var c=a.querySelector('textarea,input');if(c)c.focus({preventScroll:true})}}
+function txt(id){return $('q-'+id).hidden?'':$(id).value.trim()}
+$('f').addEventListener('submit',function(ev){ev.preventDefault();$('e').hidden=true;
+var d={rid:rid,nota:V('nota'),faltou:txt('faltou'),participou:V('participou'),aprendizado:txt('aprendizado'),duvida:txt('duvida'),email:$('email').value.trim(),canal:canal};
+if(d.nota==='')return falha('Escolha uma nota.','q-nota');
+if(!$('q-faltou').hidden&&!d.faltou)return falha('Responda esta pergunta.','q-faltou');
+if(!d.participou)return falha('Escolha uma opção.','q-participou');
+if(!$('q-aprendizado').hidden&&!d.aprendizado)return falha('Responda esta pergunta.','q-aprendizado');
+if(!$('q-duvida').hidden&&!d.duvida)return falha('Responda esta pergunta.','q-duvida');
+if(!/^\S+@\S+\.\S+$/.test(d.email))return falha('Confira o e-mail.','q-email');
+$('b').disabled=true;$('b').textContent='Enviando...';
+fetch('__POST__',{method:'POST',body:new URLSearchParams(d)}).then(function(r){return r.json()}).then(function(j){if(!j.ok)throw 0;$('f').hidden=true;$('fim').hidden=false;scrollTo(0,0)}).catch(function(){$('b').disabled=false;$('b').textContent='Enviar';$('f').appendChild($('e'));falha('Não foi possível enviar. Toque em Enviar de novo.')});
+});
+</script></body></html>
