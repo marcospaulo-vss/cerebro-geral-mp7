@@ -1,8 +1,9 @@
-"""Jornada de e-mails do Seminário 07/12 (Dra. Elaine). Uma peça por item; gera HTML branco e simples.
+"""Jornada de e-mails do Seminário 07/12 (Dra. Elaine). Uma peça por item; gera HTML branco com a identidade laranja do Seminário (visual.py).
 Fontes: mentores/elaine-montenegro.md e marcas-e-publicos/seminario-elaine.md (gp-operacoes) e os 15 e-mails de setembro.
 Regras: 1ª pessoa dela; sem holding, empresa, blindagem, aula, professor, aluno, replay; sem dizer "ao vivo"; sem travessão.
 Uso: python3 -I jornada.py [link-do-formulario]"""
 import os, sys, html, json
+sys.dont_write_bytecode=True; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import visual as V
 D=os.path.dirname(os.path.abspath(__file__)); FORM=sys.argv[1] if len(sys.argv)>1 else '[LINK DO FORMULÁRIO]'
 G='ENTRAR NO GRUPO DO SEMINÁRIO'; F='RESPONDER AO FORMULÁRIO'
 # (nº, dia, período, espera antes em horas, título interno, assunto, pré-cabeçalho, CTA, parágrafos)
@@ -43,11 +44,9 @@ E=[
 FT="font-family:Arial,Helvetica,sans-serif;"
 def link(n,c): return FORM if c=='F' else f'https://sndflw.com/i/seminario-2026-12?utm_source=activecampaign&amp;utm_medium=email&amp;utm_campaign=sem-07-2026-12&amp;utm_content=jornada-{n}'
 def corpo(e):
-    n,dia,per,esp,tit,ass,pre,c,ps=e
-    p=lambda t:f'<p style="margin:0 0 18px;color:#222;font-size:17px;line-height:1.65;{FT}">{t}</p>'
-    q=lambda t:html.escape(t,quote=False)
-    b=f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:10px 0 26px;"><tr><td align="center" bgcolor="#12A150" style="border-radius:10px;"><a href="{link(n,c)}" style="display:block;padding:24px 16px;color:#ffffff;font-size:21px;font-weight:bold;text-decoration:none;{FT}">{F if c=="F" else G}</a></td></tr></table>'
-    return f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{q(tit)}</title></head><body style="margin:0;padding:0;background:#ffffff;"><div style="display:none;max-height:0;overflow:hidden;opacity:0;">{q(pre)}</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;"><tr><td align="center" style="padding:28px 18px;"><table role="presentation" width="560" cellpadding="0" cellspacing="0" style="max-width:560px;width:100%;"><tr><td>{p('Olá, %FIRSTNAME%,')}{''.join(p(q(t)) for t in ps)}{b}{p('Um beijo no coração. Fique com Deus.<br><strong>Dra. Elaine Montenegro</strong>')}<p style="margin:0 0 18px;color:#555;font-size:15px;line-height:1.6;{FT}">Seminário de Estruturação Patrimonial da Família<br>7, 8 e 9 de dezembro, às 20h (horário de Brasília), no YouTube</p><p style="margin:26px 0 0;padding-top:16px;border-top:1px solid #e5e5e5;color:#8a8a8a;font-size:12px;line-height:1.6;{FT}">%SENDER-INFO-SINGLELINE%<br>Você recebe este e-mail porque se inscreveu no Seminário. <a href="%UNSUBSCRIBELINK%" style="color:#8a8a8a;">Não quero mais receber</a>.</p></td></tr></table></td></tr></table></body></html>'''
+    n,dia,per,esp,tit,ass,pre,c,ps=e; q=lambda t:html.escape(t,quote=False)
+    b=V.botao(link(n,c),F if c=='F' else G,int(n)-1,c=='F')
+    return V.pagina(q(tit),q(pre),V.p('Olá, %FIRSTNAME%,')+''.join(V.p(q(t)) for t in ps)+b)
 def texto(e): return 'Olá, %FIRSTNAME%,\n\n'+'\n\n'.join(e[8])+f'\n\n{F if e[7]=="F" else G}: {link(e[0],e[7]).replace("&amp;","&")}\n\nUm beijo no coração. Fique com Deus.\nDra. Elaine Montenegro\n\n%SENDER-INFO-SINGLELINE%\nSair: %UNSUBSCRIBELINK%'
 if __name__=='__main__':
     o=os.path.join(D,'../../copy/email/jornada'); md=['---','tipo: copy','projeto: sem-07-2026-12','canal: e-mail (ActiveCampaign)','status: rascunho, automação inativa','atualizado: 2026-11-24','---','','# Jornada de e-mails · 16 peças','','Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tudo, abrindo ou não. Gerado por `pecas/fonte/jornada.py`.','']

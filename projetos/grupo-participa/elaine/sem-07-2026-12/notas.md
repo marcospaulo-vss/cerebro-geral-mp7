@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: sem-07-2026-12
-atualizado: 2026-11-23
+atualizado: 2026-11-24
 ---
 
 # Notas · Seminário 07/12 · Dra. Elaine
@@ -23,3 +23,5 @@ atualizado: 2026-11-23
 | 24/11 10h07 | E-mail | Jornada de 16 e-mails criada no AC (automação 654, rascunho), 16 de 16 conferidos; testes do 01 e do 04 enviados a marcospaulo@. Faltando o link do formulário (04 e 08) | TESTE | R$ 0 |
 | 24/11 10h10 | Planilha | Aba ONBOARDING na MENSAGERIA com resumo por canal, funil, custos e 27 peças; 24 docs de copy no Drive; robô preenche a cada 10 min | FEITO | R$ 0 |
 | 24/11 10h16 | Slack | MENSAGERIA enviada ao Victor Hugo para revisão; pasta do evento compartilhada com ele em leitura | FEITO | R$ 0 |
+| 24/11 10h45 | Planilha | MENSAGERIA refeita no modelo do PB e do HT33: PAINEL, API (26 peças), E-MAIL (18), GRUPO (90), LIGAÇÃO (3, só CPL 1 a 3) e SMS (5), divididas por CPL 1 a 5, com menu de STATUS em toda linha. Sem TESTE, MOTIVO e HORÁRIO REAL. ONBOARDING mantida (ganhou o menu). DISPAROS, NOTAS e LEIA-ME ocultas | PENDENTE (peças, público e copy) | R$ 0 |
+| 24/11 10h45 | E-mail | 17 e-mails (confirmação e jornada) com logo do Seminário e botões laranja em 6 modelos de HTML, gravados no AC (653 e 654, desligadas). Testes da confirmação e dos e-mails 02, 03, 04 e 05 só para o Marcos Paulo | REVISÃO | R$ 0 |

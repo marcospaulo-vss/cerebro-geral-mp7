@@ -65,3 +65,12 @@ Aba ONBOARDING: resumo por canal, funil e uma linha por peça (API, e-mail, grup
 ## Para ligar (só com ordem)
 
 1. Trocar `LIGADO` para true no nó "Quem é novo" (GJrngcnDNPAi10GO). 2. Ativar as automações 653 e 654 no AC **antes**, senão quem entrar na lista não recebe o e-mail. 3. Pôr o link do formulário em SEM07_ENTREI (JEEj861yRUM8JfKu), se houver.
+
+## MENSAGERIA no modelo do PB (24/11)
+
+Abas PAINEL, API, E-MAIL, GRUPO, LIGAÇÃO, SMS, ONBOARDING e CONFIG. Colunas iguais de A a S, STATUS na **H** (menu em `CONFIG!H5:H14`), uma seção por CPL: 07, 08, 09, 10 e 11/12, sempre 20h (CPL 4 e 5 pelas datas dos seminários de julho e setembro, a confirmar). Horários: régua do PB meia hora depois; SMS 16h e ligação 18h10/19h dos seminários. Montada por `pecas/fonte/planilha/monta-mensageria.py` (regrava do zero: não rodar depois de preencher). O motivo de um NÃO ENVIADO vai no `notas.md`. Fórmula TEXT nesta planilha usa padrão em inglês ("0.0%", "#,##0.00").
+
+## Visual dos e-mails (24/11)
+
+`pecas/fonte/visual.py`: fundo branco, logo do Seminário e 6 botões (relevo, pílula com seta, cartão com data, moldura, ingresso 07 DEZ e formulário). `jornada.py` + `sobe-jornada.py` (jornada) e `confirmacao.py --subir` (confirmação v3). A lista 733 foi criada pelo Claude em 23/11.
+

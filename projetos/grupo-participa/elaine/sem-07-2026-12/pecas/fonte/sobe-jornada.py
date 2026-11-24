@@ -24,7 +24,7 @@ for e in m.E:
     r=req('POST','/admin/api.php?api_action=message_edit&api_output=json',form=f)
     req('PUT',f'/api/3/campaigns/{cid}/edit',{'name':f'[sem-07-2026-12] E-MAIL · {cod} · JORNADA · {e[4]}'})
     g=req('GET',f'/api/3/messages/{mid}')['message']; h=g['html']
-    ok=r['result_code']==1 and g['fromname']=='Elaine Montenegro' and g['fromemail']=='apoio@advmais.com' and '<img' not in h and (f'jornada-{n}' in h or e[7]=='F') and e[8][0][:20] in h
+    ok=r['result_code']==1 and g['fromname']=='Elaine Montenegro' and g['fromemail']=='apoio@advmais.com' and 'sem_07_logo_email' in h and 'Poppins' in h and (f'jornada-{n}' in h or e[7]=='F') and e[8][0][:20] in h
     out.append([cod,cid,mid,e[4]]); print(cod,cid,mid,'OK' if ok else 'CONFERIR','FORMULÁRIO PENDENTE' if '[LINK DO' in h else '')
 json.dump(out,open(D+'/jornada_ac.json','w'),ensure_ascii=False,indent=1)
 print(len(out),'de',len(m.E))
