@@ -18,3 +18,4 @@ atualizado: 2026-11-23
 | 23/11 | E-mail | v2 (fundo branco, botão verde, 20h) na automação 653 do AC, inativa; teste enviado a marcospaulo@. Remetente da IA (Marcos Paulo) trocado para Elaine Montenegro · apoio@advmais.com | TESTE OK | R$ 0 |
 | 23/11 | Planilha | Planilha de leads estruturada (LEADS 360, MATRIZ, LISTAS PRONTAS, RESUMO, LEIA-ME), MENSAGERIA do evento criada; 5 fluxos no n8n; 1ª consolidação 17h04 sem erro | FEITO | R$ 0 |
 | 23/11 | Infobip | A assinatura nova do 1864 tirava do roteador antigo as mensagens do PB (textos e imagens); corrigido na hora com o reencaminhamento. Houve alguns minutos de janela (17h00 a 17h01), sem execução registrada nesse período | FEITO | R$ 0 |
+| 24/11 09h51 | Grupo | 1832 (número novo) entrou no grupo #1 do seminário (conferido); #2 na fila logo em seguida, depois os 74 do PB. Só participante | FEITO / EM FILA | R$ 0 |

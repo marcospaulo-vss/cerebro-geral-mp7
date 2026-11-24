@@ -1,6 +1,6 @@
 ---
 tipo: levantamento
-atualizado: 2026-11-17
+atualizado: 2026-11-24
 ---
 
 # Números do SendFlow nos grupos antigos (13/11/2026)
@@ -91,3 +91,5 @@ Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra
 **19/11 18h15, 5005 fora do Método Perfeito:** às 18h00 a fila de entrada da Black/CNHF (outra sessão, sfadmin/entra.py) passou a usar o 5005, que entrou em 3 grupos "Método Perfeito - 03/11" (CNHF Outros #6, BF26 Adv #1, CNHF Cont #3) e agendou uma troca de link. Por ordem dele ("não faça isso"): 5005 retirado dessa fila (backup entra.py.bkp-1815), fila reiniciada sem ele e a troca de link agendada cancelada. O 5005 fica só nos grupos SV. Ele continua dentro desses 3 grupos do Método Perfeito: sair deles só com ordem dele.
 **19/11 18h20, SV parado por ordem dele ("cancele toda ação, vou fazer manual"):** scripts do 5005 parados e as ações pendentes na campanha SV canceladas (1 entrada, 1 diagnóstico, 1 troca de link agendada pelo 1223). Ordem dele no meio: o 5005 só entra, não vira admin, e não se tira admin de ninguém. 3 pedidos de rebaixar foram criados por engano e cancelados ~7 s depois de começar. Estado: 5005 entrou em 12 grupos SV; promoção pedida em 14. O diagnóstico das 18h17 (resultado ainda das 17h38) não confirma admin nos grupos novos. Falharam com "gone" (link ou grupo inexistente): Francisco de Assis, Rosângela, Mauro Inacio. A fila da Black/CNHF (outra sessão) segue rodando sem o 5005.
 **19/11 19h05, quase fim:** 6933 e 6536 em 89 dos 91 grupos; 5975 em 81 (faltam 10 pequenos, esperando reconectar). Sem entrada possível: BF26 Contadores #5 e BF26 Outros #8 (link recusado e nenhum número nosso dentro para gerar link novo). Links trocados pelo 5975 hoje: CNHF Outros #11, BF26 Adv #4, CNHF Cont #9 e #19. Próximo passo, se ele pedir: promover 6933 e 6536 a admin pelo 5975 (5005 nunca).
+
+**24/11 09h55, 1832 (número novo) entrando:** a pedido dele, prioridade para o seminário 07/12 e o Patrimônio Brasil; depois os demais (a confirmar quais). Só entra, sem promoção a admin. Seminário #1: entrou às 09h51 (conferido). Fila de 75 (seminário #2, depois 39 VIP e 35 GERAL do PB, do maior para o menor): 1 entrada a cada 4 a 6 min, 08h às 22h, até 40 por dia, pausa de 3 h se o WhatsApp pedir calma, para em 3 falhas seguidas ou conta caída. Previsão: PB completo em 25/11 à tarde. Script e log em `~/.local/share/entrada-1832/`.
