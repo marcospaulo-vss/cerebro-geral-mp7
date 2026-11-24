@@ -51,6 +51,13 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - Grupos: só a campanha do Seminário. Lista de ações a cada 10 min, detalhe de cada mensagem uma vez (programada: 30 min), métricas até 72 h. Formatos que não são texto foram lidos por inferência: conferir na 1ª foto, vídeo e enquete.
 - Análise: comparação por envio; "motivo provável" é hipótese (só A/B confirma). Setembro em `setembro.json` (planilha SEM SET26, aba API, 69 disparos).
 
+## v5 (24/11): identidade oficial
+
+- Marca do Seminário (Drive 1yM_ho3Z9CCf3H5hDS0FB83yLf8eh13iF, brandbook): #ff7400, #612c00, #141b22, #f1f1f0, fonte Neuetra. Logos e fonte em `marca/`, embutidas ao subir. HT: "LOGO DO HT.png" (1rFXbFq4_YHD1lvUT6LUNt-X4RjESPfDf).
+- Nada de pastas: fase em estações à esquerda e fluxograma à direita (`trilha`, serpentina por horário). Gosto dele: fluxo, sombra laranja, pouca leitura.
+- Aba LIVES da planilha alimenta o topo. Documento da mensagem de grupo: linha da aba GRUPO com o horário mais próximo (até 25 min).
+- Velocidade: o servidor do n8n responde em 1,5 a 5 s; a tela recebe o último resumo e recalcula em seguida. O gargalo é a carga do n8n, não a tela.
+
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
 - Nenhuma consulta periódica ao SendFlow (bloqueia a chave): pessoas no grupo = leitura de 24/11 10h55 + entradas − saídas do sendhook.
