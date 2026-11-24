@@ -1,5 +1,5 @@
 // [sem-07-2026-12] Monta LEADS 360, MATRIZ e RESUMO. Só lê e grava planilha: não envia mensagem.
-const ID = '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', TAG = 'sem-07-2026-12';
+const ID = '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', MENS = '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE', TESTE = '5521967011203', TAG = 'sem-07-2026-12';
 const R = (n) => { const j = $(n).first().json; if (!j.ok) throw new Error(n + ': ' + JSON.stringify(j).slice(0, 200)); return j.r || []; };
 const T = (n) => $(n).all().map(i => i.json).filter(x => x && Object.keys(x).length);
 const norm = (t) => { t = String(t ?? '').replace(/\D/g, '').replace(/^0+/, ''); if (t.length === 10 || t.length === 11) t = '55' + t; if (t.length === 12 && t.startsWith('55') && '6789'.includes(t[4])) t = t.slice(0, 4) + '9' + t.slice(4); return t.length === 13 && t.startsWith('55') && t[4] === '9' ? t : ''; };
@@ -28,10 +28,10 @@ const env = {}; for (const x of T('Envios')) if (x.chave) env[x.chave] = x;
 const ent = new Map(); const poe = (o) => { if (!o.message_id) return; const a = ent.get(o.message_id); if (!a || (a.status === 'PENDENTE' && o.status !== 'PENDENTE')) ent.set(o.message_id, o); };
 for (const x of T('Entregas')) poe(x);
 const st = (n) => ({ DELIVERED: 'ENTREGUE', SEEN: 'LIDA', PENDING: 'PENDENTE' }[n] || 'FALHOU');
-for (const r of ($('Log da Infobip').first().json.results || [])) if (String(r.bulkId || '').startsWith(TAG)) poe({ message_id: r.messageId, telefone: String(r.destination || r.to || ''), codigo: String(r.bulkId), status: st(r.status?.groupName), motivo: r.status?.groupName === 'DELIVERED' ? '' : (r.error?.name && r.error.name !== 'NO_ERROR' ? r.error.name : r.status?.name || ''), quando: brt(r.sentAt) });
+for (const r of ($('Log da Infobip').first().json.results || [])) if (String(r.bulkId || '').startsWith(TAG)) poe({ message_id: r.messageId, telefone: String(r.destination || r.to || ''), codigo: String(r.bulkId), status: st(r.status?.groupName), motivo: r.status?.groupName === 'DELIVERED' ? '' : (r.error?.name && r.error.name !== 'NO_ERROR' ? r.error.name : r.status?.name || ''), quando: brt(r.sentAt), custo: Number(r.price?.pricePerMessage || 0) });
 const codigos = new Set(); const rank = { E: 1, F: 2, R: 3, L: 4, C: 5 }; const marca = (p, c, l) => { codigos.add(c); if (!p.letra[c] || rank[l] > rank[p.letra[c]]) p.letra[c] = l; };
 const motivo = {};
-for (const e of ent.values()) { const p = P.get(norm(e.telefone)); if (!p) continue; const c = (String(e.codigo).match(new RegExp('^' + TAG + '-api-\\d+')) || [''])[0]; if (!c) continue;
+for (const e of ent.values()) { const p = P.get(norm(e.telefone)); if (!p) continue; const c = (String(e.codigo).match(new RegExp('^' + TAG + '-api-\\d+$')) || [''])[0]; if (!c) continue;
   marca(p, c, { ENTREGUE: 'R', LIDA: 'L', PENDENTE: 'E' }[e.status] || 'F'); if (e.status === 'FALHOU' && c.endsWith('-00')) motivo[p.k] = e.motivo; }
 for (const [k, x] of Object.entries(env)) { const p = k.startsWith('api|') ? P.get(x.telefone) : porMail.get(x.email); if (p && x.codigo) marca(p, x.codigo, /^(4|5)\d\d|erro|FALHOU/.test(x.status || '') ? 'F' : 'E'); }
 for (const p of pessoas) for (const c of cl[p.tel] || []) if (c.botao !== 'SEM07_SAIR') { const n = (String(c.botao).match(/^SEM07_(\d\d)_/) || [])[1]; marca(p, `${TAG}-api-${n || '00'}`, 'C'); }
@@ -74,4 +74,19 @@ blocos('MATRIZ', 6, mm);
 const res = cods.map(c => { const L = pessoas.map(p => p.letra[c]).filter(Boolean); const n = (s) => L.filter(x => s.includes(x)).length; return [c, c.includes('-api-') ? 'API' : 'E-MAIL', L.length, n('RLC'), n('LC'), n('C'), n('F')]; });
 if (res.length) ops.push({ op: 'gravar', id: ID, intervalo: `'RESUMO'!A26:G${25 + res.length}`, valores: res });
 ops.push({ op: 'gravar', id: ID, intervalo: "'RESUMO'!A3:A3", valores: [["'Atualizado em " + agora]] });
+// ONBOARDING (planilha de mensageria): métricas e custo por peça, sem os testes do 1203
+const ob = R('ONBOARDING atual'); const M = {}; const z = () => ({ p: '', e: 0, n: 0, a: 0, c: 0, f: 0, r: 0 });
+for (const e of ent.values()) { if (norm(e.telefone) === TESTE || !String(e.codigo).startsWith(TAG + '-api-00')) continue; const o = M[e.codigo] = M[e.codigo] || z(); o.e++; if (e.status === 'ENTREGUE' || e.status === 'LIDA') o.n++; if (e.status === 'LIDA') o.a++; if (e.status === 'FALHOU') o.f++; o.r += Number(e.custo || 0); if (!o.p || (e.quando && e.quando < o.p)) o.p = e.quando || ''; }
+const bot = { SEM07_GRUPO: '', SEM07_SAIR: '', SEM07_ENTREI: '-pergunta', SEM07_AINDA: '-pergunta' }; const quem = {};
+for (const [t, l] of Object.entries(cl)) if (t !== TESTE) for (const b of new Set(l.map(x => x.botao))) if (b in bot) { const k = TAG + '-api-00' + bot[b]; (quem[k] = quem[k] || new Set()).add(t); }
+for (const [k, s] of Object.entries(quem)) { M[k] = M[k] || z(); M[k].c = s.size; }
+for (const c of ($('AC campanhas').first().json.campaigns || [])) { const k = String(c.id) === '3979' ? 'email-00' : ((String(c.name).match(/^\[sem-07-2026-12\].*?(email-\d+)/i) || [])[1] || '').toLowerCase(); if (!k) continue; const e = Number(c.send_amt || 0); if (!e) continue;
+  const f = Number(c.hardbounces || 0) + Number(c.softbounces || 0); M[TAG + '-' + k] = { p: brt(c.sdate), e, n: e - f, a: Number(c.uniqueopens || 0), c: Number(c.subscriberclicks || c.uniquelinkclicks || 0), f, r: 0 }; }
+const num = (v) => String(v ?? '').replace(/\./g, '').replace(',', '.');
+ob.forEach((l, i) => { const o = M[l[0]]; if (!o) return; const v = [o.p, o.e, o.n, o.a, o.c, o.f, Math.round(o.r * 100) / 100]; const at = l.slice(11, 18);
+  if (v.some((x, j) => j === 0 ? lim(x) !== lim(at[0]) : Number(x) !== Number(num(at[j]) || 0))) ops.push({ op: 'gravar', id: MENS, intervalo: `'ONBOARDING'!L${25 + i}:R${25 + i}`, valores: [[q(v[0]), ...v.slice(1)]] });
+  if (o.e > 0 && l[10] !== 'ENVIADO') ops.push({ op: 'gravar', id: MENS, intervalo: `'ONBOARDING'!K${25 + i}:K${25 + i}`, valores: [['ENVIADO']] }); });
+const real = linhas.filter(x => x.l[24] !== 'TESTE'); const ct = (f) => real.filter(f).length;
+ops.push({ op: 'gravar', id: MENS, intervalo: "'ONBOARDING'!B13:B19", valores: [[real.length], [ct(x => x.l[11] > 0)], [ct(x => x.l[32])], [ct(x => x.l[7] === 'DENTRO')], [ct(x => x.l[34])], [ct(x => x.l[17] > 0)], [ct(x => x.l[15] === 'SIM')]] });
+ops.push({ op: 'gravar', id: MENS, intervalo: "'ONBOARDING'!A3:A3", valores: [["'Atualizado em " + agora]] });
 return ops.map(json => ({ json }));

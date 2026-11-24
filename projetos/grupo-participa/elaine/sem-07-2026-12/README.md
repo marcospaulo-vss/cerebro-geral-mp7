@@ -54,6 +54,14 @@ Campanha `seminario-2026-12`, nome "Seminário de Estruturação Patrimonial - D
 
 Código em `pecas/fonte/n8n/` (`sobe.py` sobe, `testa.js` testa). Disparo em massa: usar `bulkId` = código (sem-07-2026-12-api-NN) e o `notifyUrl` do fluxo de entregas, senão a pessoa não aparece na MATRIZ. E-mail: o nome da campanha começa com `[sem-07-2026-12]` e traz `email-NN`.
 
+## Jornada de e-mails (24/11)
+
+Automação **654** do AC (rascunho), mesmo gatilho da 653 (lista 733), 16 e-mails em 12 dias: um por dia, dois nos dias 3, 6, 9 e 12. Linear, sem condição: recebe tudo mesmo sem abrir nem entrar no grupo. Copies em `copy/email/jornada/jornada.md`, gerador `pecas/fonte/jornada.py`, gravação no AC `pecas/fonte/sobe-jornada.py [link-do-formulario]`, IDs em `pecas/fonte/jornada_ac.json`. Faltando o link do formulário: e-mails 04 e 08. Fim: fluxo n8n bcPDZ7Usb83AqJju tira da 654, de hora em hora, de 07 a 12/12, quem ainda estiver nela. Quem se inscreve depois de 25/11 recebe menos e-mails.
+
+## Onboarding na MENSAGERIA
+
+Aba ONBOARDING: resumo por canal, funil e uma linha por peça (API, e-mail, grupo, SMS, ligação). O robô MdaWaf83kPgDOzut preenche envios, entregas, aberturas, cliques, falhas e custo a cada 10 min. SMS e ligação à mão. Docs de copy: pasta COPIES · ONBOARDING no Drive (1QlNU0EWmQMlpXohQOCifBCjHm5Nxa3uh). Pasta do evento (1ojnHwtS5gkNzOGJNQzfu2FsDoRP5D-dr) com leitura para o Victor Hugo desde 24/11. Próximo e-mail de disparo: email-17.
+
 ## Para ligar (só com ordem)
 
-1. Trocar `LIGADO` para true no nó "Quem é novo" (GJrngcnDNPAi10GO). 2. Ativar a automação 653 no AC **antes**, senão quem entrar na lista não recebe o e-mail. 3. Pôr o link do formulário em SEM07_ENTREI (JEEj861yRUM8JfKu), se houver.
+1. Trocar `LIGADO` para true no nó "Quem é novo" (GJrngcnDNPAi10GO). 2. Ativar as automações 653 e 654 no AC **antes**, senão quem entrar na lista não recebe o e-mail. 3. Pôr o link do formulário em SEM07_ENTREI (JEEj861yRUM8JfKu), se houver.
