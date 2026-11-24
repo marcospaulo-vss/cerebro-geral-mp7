@@ -30,6 +30,6 @@ def docs():
         if u and str(a[0]).startswith('sem-07'): d[a[0].replace('sem-07-2026-12-','')]=u[1]
     return d
 def monta():
-    return {'api':API,'emails':emails(),'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
+    return {'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':emails(),'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
 if __name__=='__main__':
     f=monta(); print(len(json.dumps(f)),len(f['emails']),len(f['docs'])); [print(e['cod'],e['dia'],e['espera'],e['assunto'],'|',e['bot']) for e in f['emails']]

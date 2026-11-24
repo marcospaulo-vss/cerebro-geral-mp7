@@ -42,6 +42,15 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - ADM: o campo "admins" do SendFlow é a lista da campanha, não prova ADM. Só o diagnóstico (`check-account-compatibility`) prova, e só para número nosso conectado. O total de ADM da equipe não tem como ser lido.
 - Disparo: `LISTA` (aba LISTAS) → template (Infobip) → botões. Tipos na coluna T: mensagem única com 2 botões, sem botão, com fluxo.
 
+## v4 (24/11): projetos, chaves, mensagens e análise
+
+- Projetos: linhas `proj:<id>` em `painel_acesso` (nome, datas, cor, logo, link, status). Só o `sem-07` tem painel ligado; os outros abrem a planilha. Logos em `marca/` (Drive: 1X85fvGkpWuQhW-TT42StzYptOBsPLoyp e 1MHb0rLul5wcNCLWrS80OdixoyfoJGL-R), embutidas ao subir.
+- Chaves: `liga` em `sem_07_painel` {api, email}, lida pelo GJrngcnDNPAi10GO (nó "Chaves do painel", `pecas/fonte/n8n/chave-liga.py`); sem a linha, tudo desligado. Automações 653 e 654 pela API do AC (status 1 ou 2). Só administrador.
+- Pastas: etapa = RECUPERAÇÃO, CAPTAÇÃO, FALTAM 5 a 1, CPL 1 a 5. Disparo novo cai na 1ª linha livre da pasta.
+- Botões por disparo: payload `SEM07_<código>_<BOTÃO>` (ex.: SEM07_10_ENTRAR, SEM07_10_SAIR) e o código na coluna TEMPLATE / NÚMERO.
+- Grupos: só a campanha do Seminário. Lista de ações a cada 10 min, detalhe de cada mensagem uma vez (programada: 30 min), métricas até 72 h. Formatos que não são texto foram lidos por inferência: conferir na 1ª foto, vídeo e enquete.
+- Análise: comparação por envio; "motivo provável" é hipótese (só A/B confirma). Setembro em `setembro.json` (planilha SEM SET26, aba API, 69 disparos).
+
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
 - Nenhuma consulta periódica ao SendFlow (bloqueia a chave): pessoas no grupo = leitura de 24/11 10h55 + entradas − saídas do sendhook.

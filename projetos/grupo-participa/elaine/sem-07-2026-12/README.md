@@ -62,7 +62,11 @@ Automação **654** do AC (rascunho), mesmo gatilho da 653 (lista 733), 16 e-mai
 
 Aba ONBOARDING: resumo por canal, funil e uma linha por peça (API, e-mail, grupo, SMS, ligação). O robô MdaWaf83kPgDOzut preenche envios, entregas, aberturas, cliques, falhas e custo a cada 10 min. SMS e ligação à mão. Docs de copy: pasta COPIES · ONBOARDING no Drive (1QlNU0EWmQMlpXohQOCifBCjHm5Nxa3uh). Pasta do evento (1ojnHwtS5gkNzOGJNQzfu2FsDoRP5D-dr) com leitura para o Victor Hugo desde 24/11. Próximo e-mail de disparo: email-17.
 
-## Para ligar (só com ordem)
+## Ligado desde 24/11 15h34
+
+Onboarding da API e entrada na lista 733 ligados por ordem do Marcos Paulo. Liga e desliga no painel (chave `liga`), não mais no código.
+
+## Para ligar (histórico)
 
 1. Trocar `LIGADO` para true no nó "Quem é novo" (GJrngcnDNPAi10GO). 2. Ativar as automações 653 e 654 no AC **antes**, senão quem entrar na lista não recebe o e-mail. 3. Pôr o link do formulário em SEM07_ENTREI (JEEj861yRUM8JfKu), se houver.
 

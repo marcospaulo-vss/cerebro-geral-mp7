@@ -27,7 +27,7 @@ if (a === 'entrar') {
   else if (s.length < 8 || s.length > 200 || !/[A-Za-z]/.test(s) || !/\d/.test(s)) resp = { erro: 'Use pelo menos 8 caracteres, com letra e número.' };
   else { const u = J('user:' + t.email); if (!u || u.status === 'bloqueado') resp = { erro: 'Acesso bloqueado.' }; else { poe(k, null); poe('falha:' + t.email, null); for (const q of Object.keys(R)) if (q.startsWith('sess:') && J(q)?.email === t.email) poe(q, null); u.hash = cifra(s); u.status = 'ativo'; u.trocou = agora; resp = entra(u, false); } }
 } else if (a === 'sair') { if (b.t) poe('sess:' + sha(b.t), null); resp = { ok: true }; }
-else if (a === 'eu') resp = sess ? { ok: true, email: sess.email, nome: sess.nome, papel: sess.papel } : { erro: 'sessao' };
+else if (a === 'eu') resp = sess ? { ok: true, projetos: Object.keys(R).filter(k => k.startsWith('proj:') && R[k]).map(k => J(k)), email: sess.email, nome: sess.nome, papel: sess.papel } : { erro: 'sessao' };
 else if (['pessoas', 'convidar', 'situacao'].includes(a)) {
   if (!sess) resp = { erro: 'sessao' }; else if (sess.papel !== 'admin') resp = { erro: 'Só o administrador mexe nas pessoas.' };
   else {
