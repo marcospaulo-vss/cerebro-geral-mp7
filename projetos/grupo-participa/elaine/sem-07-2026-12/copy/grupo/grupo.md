@@ -20,7 +20,7 @@ atualizado: 2026-11-23
 > 👉 [LINK DO FORMULÁRIO]
 >
 > 📅 7, 8 e 9 de dezembro (segunda, terça e quarta)
-> ⏰ [HORÁRIO] (horário de Brasília)
+> ⏰ 20h (horário de Brasília)
 > 📍 YouTube
 >
 > Os links de acesso saem somente aqui. Só eu e a minha equipe enviamos mensagens. Nunca pedimos senha, código, pagamento ou dados pessoais no privado.

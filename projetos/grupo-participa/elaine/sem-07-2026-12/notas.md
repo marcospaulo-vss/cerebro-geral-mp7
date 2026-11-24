@@ -13,3 +13,8 @@ atualizado: 2026-11-23
 | 23/11 | API | Template u1/u2/u3 e fluxo (grupo → formulário) em rascunho, 2 artes. Nada submetido à Meta | AGUARDA APROVAÇÃO | R$ 0 |
 | 23/11 | E-mail | Confirmação em rascunho (HTML). Nada criado no AC | AGUARDA APROVAÇÃO | R$ 0 |
 | 23/11 | Grupo | SendFlow só leitura: 1223 banido; 2536 e 1410 conectados mas marcados como banidos, e são as contas de criação da campanha; 0541 desconectado; 6933, 5975, 6536 e 5005 conectados sem suspensão | ALERTA | R$ 0 |
+| 23/11 16h50 | API | Templates insc_u1, u2 e u3 submetidos (1864). u1 e u2 APROVADOS em Utilidade; u3 em análise | FEITO | R$ 0 |
+| 23/11 17h02 | API | Teste da u1 no 1203: ENTREGUE. O Marcos Paulo tocou em Entrar no grupo e em Já entrei (17h04): as respostas saíram. Base real: nada enviado | TESTE OK | R$ 0,08 + 3 mensagens de sessão (~R$ 0,15) |
+| 23/11 | E-mail | v2 (fundo branco, botão verde, 20h) na automação 653 do AC, inativa; teste enviado a marcospaulo@. Remetente da IA (Marcos Paulo) trocado para Elaine Montenegro · apoio@advmais.com | TESTE OK | R$ 0 |
+| 23/11 | Planilha | Planilha de leads estruturada (LEADS 360, MATRIZ, LISTAS PRONTAS, RESUMO, LEIA-ME), MENSAGERIA do evento criada; 5 fluxos no n8n; 1ª consolidação 17h04 sem erro | FEITO | R$ 0 |
+| 23/11 | Infobip | A assinatura nova do 1864 tirava do roteador antigo as mensagens do PB (textos e imagens); corrigido na hora com o reencaminhamento. Houve alguns minutos de janela (17h00 a 17h01), sem execução registrada nesse período | FEITO | R$ 0 |

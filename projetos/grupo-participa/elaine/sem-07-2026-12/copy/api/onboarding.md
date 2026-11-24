@@ -2,7 +2,7 @@
 tipo: copy
 projeto: sem-07-2026-12
 canal: api (Infobip + n8n)
-status: rascunho, aguarda aprovação
+status: u1 no ar em teste (23/11), trava ligada
 atualizado: 2026-11-23
 ---
 
@@ -19,7 +19,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 
 > Olá! Aqui é a Dra. Elaine Montenegro.
 >
-> Aviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às [HORÁRIO] (horário de Brasília), pelo YouTube.
+> Aviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.
 >
 > O link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.
 
@@ -33,7 +33,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 
 **`sem_07_2026_12_insc_u3`** (reserva, sem arte; botões Ver detalhes e Sair)
 
-> Inscrição registrada no Seminário de Estruturação Patrimonial da Família: 7, 8 e 9 de dezembro, às [HORÁRIO] (horário de Brasília), pelo YouTube.
+> Inscrição registrada no Seminário de Estruturação Patrimonial da Família: 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.
 >
 > Confira mais informações abaixo.
 >
@@ -45,7 +45,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 >
 > *Falta só 1 passo: entre no grupo oficial do Seminário.*
 >
-> 👉 [LINK DO GRUPO]
+> 👉 https://sndflw.com/i/seminario-2026-12
 >
 > É lá, e só lá, que eu envio o link de cada encontro e os avisos. Quem não entra, não recebe.
 >
@@ -74,7 +74,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 ## 4b. Tocou em Ainda não → botão Já entrei
 
 > Sem problema. O link é este:
-> 👉 [LINK DO GRUPO]
+> 👉 https://sndflw.com/i/seminario-2026-12
 >
 > Leva menos de 30 segundos. Sem o grupo, o link dos encontros não chega até você.
 >
@@ -85,7 +85,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 > Ainda não vi a sua entrada confirmada.
 >
 > Você já fez a parte mais difícil, que foi se inscrever. Falta o passo mais fácil:
-> 👉 [LINK DO GRUPO]
+> 👉 https://sndflw.com/i/seminario-2026-12
 >
 > Se já entrou, toque em *Já entrei* e eu libero o seu formulário.
 

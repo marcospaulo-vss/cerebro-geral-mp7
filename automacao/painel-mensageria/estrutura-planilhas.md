@@ -96,7 +96,7 @@ Para a planilha real: fazer cópia na conta dele e conferir o compartilhamento. 
 
 ## Decisões pendentes
 
-1. Qual seminário (nome, professor, data): não achei em `projetos/`, no ClickUp (uma busca) nem no gp-operacoes (última versão de homologação baixada: 04/11).
+1. Qual seminário: **respondida em 23/11**, o da Dra. Elaine, 07 a 09/12 (primeiro uso real em [[projetos/grupo-participa/elaine/sem-07-2026-12/README]]).
 2. Quem vê a LEADS 360.
 3. Leitura na planilha de leads do seminário (Victor Hugo).
 4. Parar a CONFERÊNCIA do PB, evento encerrado em 18/11.
