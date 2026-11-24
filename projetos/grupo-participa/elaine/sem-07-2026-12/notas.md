@@ -22,3 +22,4 @@ atualizado: 2026-11-23
 | 24/11 10h00 | Grupo | ALERTA: link do grupo #2 (reserva) está inválido ("gone"); criado pelo 2536, banido, sem admin nosso ativo. 1832 não entrou no #2 | PENDENTE | R$ 0 |
 | 24/11 10h07 | E-mail | Jornada de 16 e-mails criada no AC (automação 654, rascunho), 16 de 16 conferidos; testes do 01 e do 04 enviados a marcospaulo@. Faltando o link do formulário (04 e 08) | TESTE | R$ 0 |
 | 24/11 10h10 | Planilha | Aba ONBOARDING na MENSAGERIA com resumo por canal, funil, custos e 27 peças; 24 docs de copy no Drive; robô preenche a cada 10 min | FEITO | R$ 0 |
+| 24/11 10h16 | Slack | MENSAGERIA enviada ao Victor Hugo para revisão; pasta do evento compartilhada com ele em leitura | FEITO | R$ 0 |
