@@ -59,7 +59,7 @@ q=lambda t:html.escape(t,quote=False).replace('&lt;b&gt;','<b>').replace('&lt;/b
 def link(c): l=P[c][7]; return G+c.lower() if l=='G' else l
 def corpo(c):
     e=P[c]; u=link(c); u=u if u.startswith('http') else '#'
-    return V.pagina(q(e[4]),q(e[5]),V.p('Olá, %FIRSTNAME%,')+''.join(V.p(q(t)) for t in e[8])+V.botao(u,e[6],int(c[1:])),True)
+    return V.pagina(q(e[4]),q(e[5]),V.p('Olá, %FIRSTNAME%,')+''.join(V.p(q(t)) for t in e[8])+V.botao(u,e[6],[0,1,3][int(c[1:])%3] if e[0] in('AQUECIMENTO','CPL 2','CPL 3') else int(c[1:])),True,c)
 limpo=lambda t:t.replace('<b>','').replace('</b>','')
 def texto(c): e=P[c]; return 'Olá, %FIRSTNAME%,\n\n'+'\n\n'.join(limpo(t) for t in e[8])+'\n\nUm beijo no coração. Fique com Deus.\nDra. Elaine Montenegro'
 if __name__=='__main__':

@@ -47,7 +47,7 @@ def link(n,c): return FORM if c=='F' else f'https://sndflw.com/i/seminario-2026-
 def corpo(e):
     n,dia,per,esp,tit,ass,pre,c,ps=e; q=lambda t:html.escape(t,quote=False).replace('&lt;b&gt;','<b>').replace('&lt;/b&gt;','</b>')
     b=V.botao(link(n,c),F if c=='F' else G,int(n)-1,c=='F')
-    return V.pagina(q(tit),q(pre),V.p('Olá, %FIRSTNAME%,')+''.join(V.p(q(t)) for t in ps)+b)
+    return V.pagina(q(tit),q(pre),V.p('Olá, %FIRSTNAME%,')+''.join(V.p(q(t)) for t in ps)+b,True,'email-'+n)
 def texto(e): return 'Olá, %FIRSTNAME%,\n\n'+'\n\n'.join(x.replace('<b>','').replace('</b>','') for x in e[8])+f'\n\n{F if e[7]=="F" else G}: {link(e[0],e[7]).replace("&amp;","&")}\n\nUm beijo no coração. Fique com Deus.\nDra. Elaine Montenegro\n\n%SENDER-INFO-SINGLELINE%\nSair: %UNSUBSCRIBELINK%'
 if __name__=='__main__':
     o=os.path.join(D,'../../copy/email/jornada'); md=['---','tipo: copy','projeto: sem-07-2026-12','canal: e-mail (ActiveCampaign)','status: nova versão em aprovação (25/11); no AC segue a anterior até aprovar','atualizado: 2026-11-25','---','','# Jornada de e-mails · 16 peças','','Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tudo, abrindo ou não. Gerado por `pecas/fonte/jornada.py`.','']

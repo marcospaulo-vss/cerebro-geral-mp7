@@ -34,7 +34,7 @@ q = lambda t: html.escape(t, quote=False).replace('&lt;b&gt;', '<b>').replace('&
 pronto = '[' not in H
 def corpo(c):
     _, a, pre, b, ps = EMAIL[c]; link = BASE_URL + SLUG[c]
-    return V.pagina(q(a), q(pre), V.p('Olá, %FIRSTNAME%,') + ''.join(V.p(q(t)) for t in ps) + V.botao(link, b, int(c[-2:])), True)
+    return V.pagina(q(a), q(pre), V.p('Olá, %FIRSTNAME%,') + ''.join(V.p(q(t)) for t in ps) + V.botao(link, b, {'email-19': 1}.get(c, int(c[-2:]))), True, None if c == 'email-17' else c)
 if __name__ == '__main__':
     proibidas = ('holding', 'blindagem', ' aula', 'replay', 'professor', 'ao vivo')
     o = os.path.join(D, '../../../copy/live-1'); md = ['---', 'tipo: copy', 'projeto: sem-07-2026-12', 'status: em aprovação', 'atualizado: 2026-11-25', '---', '', '# Live 1 · 25/11 · 3 APIs e 3 e-mails (só inscritos)', '', f'Tema: {TEMA}. Gerado por `pecas/fonte/live1/pecas.py`. Nada submetido nem agendado.', '']
