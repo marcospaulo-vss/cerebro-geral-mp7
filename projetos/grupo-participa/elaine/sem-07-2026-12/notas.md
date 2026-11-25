@@ -96,3 +96,6 @@ atualizado: 2026-11-25
 | 25/11 17h09 | GRUPO | Nome do #2 com um só hashtag. Promoções: 9 números obrigatórios e 5 de contingência na aba NÚMEROS; a promoção dos 8 obrigatórios nos dois grupos falhou (grupo travado) e a fila antiga do 6536 foi cancelada | PARCIAL | R$ 0 |
 | 25/11 17h26 | GRUPO | Grupo #1 (53 pessoas) marcado como suspenso e convite direto sem resposta. SendFlow criou o #3 sozinho pelo 5975. O link da página leva ao #2. Causa não confirmada | ALERTA | R$ 0 |
 | 25/11 17h38 | PAINEL | v8: Grupos abre em Mensagens, Ver o grupo, números ADM, cliques do Switchy, inscritos fora do grupo, Verba com gasto por item, Saúde na Visão geral, Pessoas corrigida, alerta de grupo suspenso | FEITO | R$ 0 |
+| 25/11 17h34 | E-mail | email-18 (18h30, campanha 4006) e email-19 (19h30, campanha 4007) agendados no próprio AC, lista 732, horário de Brasília, 0 enviados na conferência. Agendador do Mac desligado antes | AGENDADO | R$ 0 |
+| 25/11 17h36 | API | Infobip não agenda na nossa conta: `options.schedule.sendAt` dá "Unknown property" no validador e as rotas de bulks dão 404 | FEITO | R$ 0 |
+| 25/11 17h39 | API | api-16 (18h30) e api-17 (19h30) agendadas no n8n (7CTzoM3QYC4hIiGz), lista refeita na hora, teste no 1203 às 18h25 e 19h25; ensaio entregue no 1203, lista de 66. Mac só vigia e é reserva | AGENDADO | R$ 0,08 |
