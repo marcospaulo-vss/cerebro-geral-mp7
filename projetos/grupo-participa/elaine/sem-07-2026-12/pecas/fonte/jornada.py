@@ -4,7 +4,7 @@ Fontes: mentores/elaine-montenegro.md e marcas-e-publicos/seminario-elaine.md (g
 Regras: 1ª pessoa dela; sem holding, empresa, blindagem, aula, professor, aluno, replay; sem dizer "ao vivo"; sem travessão.
 Uso: python3 -I jornada.py [link-do-formulario]"""
 import os, sys, html, json
-sys.dont_write_bytecode=True; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import visual as V
+sys.dont_write_bytecode=True; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import visual_logo as V
 D=os.path.dirname(os.path.abspath(__file__)); FORM=sys.argv[1] if len(sys.argv)>1 else '[LINK DO FORMULÁRIO]'
 G='ENTRAR NO GRUPO DO SEMINÁRIO'; F='RESPONDER AO FORMULÁRIO'
 # (nº, dia, período, espera antes em horas, título interno, assunto, pré-cabeçalho, CTA, parágrafos)

@@ -10,7 +10,7 @@ const A = (J('acoes') || []).filter(a => a.tipo === 'sendMessages');
 // detalhe: uma vez por mensagem; as programadas são relidas a cada 30 min, porque podem mudar
 const d = A.find(a => !R['a:' + a.id]) || A.find(a => !a.feito && id('a:' + a.id) > H / 2); if (d) return out('a:' + d.id, 'GET', '/actions/' + d.id);
 if (velho('contas', H / 2)) return out('contas', 'GET', '/accounts');
-if (velho('releases', 3 * H)) return out('releases', 'GET', '/releases');
+if (velho('releases', H)) return out('releases', 'GET', '/releases');
 const m = A.find(a => a.feito && a.ok && t - Date.parse(a.q) < 72 * H && id('m:' + a.id) > (t - Date.parse(a.q) < 4 * H ? H / 2 : 3 * H)); if (m) return out('m:' + m.id, 'GET', `/actions/${m.id}/message-metrics`);
 const rel = (J('releases') || []).find(r => r.id === SEM), ativas = new Set((J('contas') || []).filter(c => c.ok).map(c => c.id));
 const g = (rel?.contas || []).filter(a => ativas.has(a)).map(a => 'd:' + SEM + ':' + a).find(k => velho(k, 2 * H) || (velho(k, H / 2) && t - Date.parse(J(k)?.em || 0) > 2 * H)); if (g) return out(g, 'POST', `/releases/${SEM}/check-account-compatibility`, { accountId: g.split(':')[2], timeout: 120000 });

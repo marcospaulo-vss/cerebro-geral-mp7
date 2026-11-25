@@ -1,7 +1,7 @@
 """E-mails de disparo do Seminário 07/12 (aquecimento, faltam 5 a 1 e CPL 1 a 3). Fonte: ../../roteiros e ../../aquecimento-e-oferta.md.
 Gera ../../copy/email/disparos/disparos.md e o HTML de cada um. O painel lê daqui para mostrar a prévia na Aprovação. Uso: python3 -I disparos_email.py"""
 import os, sys, html
-sys.dont_write_bytecode=True; D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D); import visual as V
+sys.dont_write_bytecode=True; D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D); import visual_logo as V
 G='https://sndflw.com/i/seminario-2026-12?utm_source=activecampaign&amp;utm_medium=email&amp;utm_campaign=sem-07-2026-12&amp;utm_content='
 # id: (etapa, data, hora, peça, assunto, prévia, botão, link ('G' = grupo; texto = ainda falta), parágrafos)
 P={

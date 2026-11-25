@@ -102,3 +102,12 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - **Documentos**: modelo sem ficha, tema e cuidados, com prévia. `previas.py` gera as imagens (sobem no gist como `previa_<id>.jpg`), `docs_aquecimento.py` gera os novos. SendFlow: o nome do grupo já recebe o "#n" sozinho; mandar sem o número.
 
 - **Aquecimento separado (25/11 15h20):** etapa `AQUECIMENTO 1` a `6` na coluna A (regex `AQUECIMENTO(?: \d)?`). API sem template na Infobip mostra o texto de `copias` (`tplDe` com `rasc`), e os Disparos ganharam a Prévia ao lado da Revisão.
+
+## v8 (25/11, 17h)
+
+- **Grupos** abre em Mensagens (filtro por situação e por fase). "Ver o grupo" mostra como no WhatsApp: nome, foto, descrição (o administrador troca dali, ação `descricao`), mensagens com quem envia, próximas mudanças e administradores. "Números e links" lê a aba NÚMEROS e cruza com o SendFlow. Métricas: inscritos dentro e fora do grupo, por grupo, pelo hash do fim do telefone (quem usa outro número não cruza).
+- **Cliques:** nó `Cliques Switchy` (a cada 10 min) grava a chave `cliques` e a coluna N da planilha. Incluem os testes.
+- **Aprovação:** peça ENVIADA fica na lista, como Enviada. `LIBERADO` na tabela Revisao é ordem do administrador dada no chat (não é voto da Ana).
+- **Verba:** já gastou, agendado, vai gastar; sobra na CONFIG (`SOBRA LIBERADA (R$)`); simulador com uma barra de pessoas.
+- **Visão geral:** Saúde do sistema e alerta de grupo suspenso. **Pessoas:** quem tem acesso, último acesso e o que cada perfil pode. A lista de Pessoas nunca carregava (resposta inicial de erro em `decidir.js`): corrigido.
+- E-mails futuros usam `visual_logo.py` (só a logo). `visual.py` fica para a live 1 de 25/11.

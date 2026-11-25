@@ -89,3 +89,10 @@ atualizado: 2026-11-25
 | 25/11 16h39 | API / E-mail | Agendados 18h30 (api-16, email-18 visual novo) e 19h30 (api-17 arte v2, email-19 visual novo), teste 5 min antes. Sai do Mac (agenda-live1.py, caffeinate) | AGENDADO | ~R$ 10 |
 | 25/11 17h08 | Drive | CSVs da api-15 e do email-17 na pasta LISTAS (restrita: Marcos Paulo e conta da Isabela) e na aba LISTAS | FEITO | R$ 0 |
 | 25/11 17h15 | Drive | Por ordem do Marcos Paulo, tudo do evento movido para 01.4 - DISPAROS › DISPAROS MP (1qd0J2RznIANZvlDabBnyQYGiRM105RX5, do Victor Hugo, editável por todo o advmais): MENSAGERIA, COPIES, ARTES, ROTEIROS e LISTAS (LISTAS segue restrita, conferido). Antes: pasta 1ojnHwtS5gkNzOGJNQzfu2FsDoRP5D-dr. Links não mudaram | FEITO | R$ 0 |
+| 25/11 16h00 | GRUPO | Live 1 · Hoje (16h): não saiu, sem ordem de envio (GRUPO linha 11) | NÃO ENVIADO | R$ 0 |
+| 25/11 16h55 | API / E-MAIL | 6 peças da live 1 de hoje liberadas por ordem no chat (API 21 a 23, E-MAIL 8 a 10) | APROVADO | R$ 0 |
+| 25/11 17h06 | E-MAIL | E-mails 04 e 08 da jornada gravados no AC sem formulário e só com a logo. Outros 15 da jornada seguem na versão antiga até a aprovação | FEITO | R$ 0 |
+| 25/11 17h06 | E-MAIL | 41 documentos e prévias só com a logo, sem foto da Dra. Elaine. Os de hoje ficaram como agendados | FEITO | R$ 0 |
+| 25/11 17h09 | GRUPO | Nome do #2 com um só hashtag. Promoções: 9 números obrigatórios e 5 de contingência na aba NÚMEROS; a promoção dos 8 obrigatórios nos dois grupos falhou (grupo travado) e a fila antiga do 6536 foi cancelada | PARCIAL | R$ 0 |
+| 25/11 17h26 | GRUPO | Grupo #1 (53 pessoas) marcado como suspenso e convite direto sem resposta. SendFlow criou o #3 sozinho pelo 5975. O link da página leva ao #2. Causa não confirmada | ALERTA | R$ 0 |
+| 25/11 17h38 | PAINEL | v8: Grupos abre em Mensagens, Ver o grupo, números ADM, cliques do Switchy, inscritos fora do grupo, Verba com gasto por item, Saúde na Visão geral, Pessoas corrigida, alerta de grupo suspenso | FEITO | R$ 0 |
