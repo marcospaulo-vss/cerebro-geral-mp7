@@ -4,7 +4,8 @@ import os, sys, html
 sys.dont_write_bytecode = True
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(D, '..')); import visual as V
 arg = lambda n, d: sys.argv[sys.argv.index(n) + 1] if n in sys.argv else d
-H, U = arg('--hora', '[HORÁRIO]'), arg('--link', '[LINK]')
+H, U = arg('--hora', '19h30'), arg('--link', '[LINK]')
+BASE_URL = 'https://o.guardioesdolegado.com.br/'  # domínio da Elaine no Switchy
 TEMA = 'Para quem vai o que você construiu? O que a lei decide quando você não decide'
 OI = 'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'
 # código: (quando, texto u1, texto u2 reserva). Botões: URL "Abrir a live" e resposta rápida "Sair" (payload SEM07_SAIR)

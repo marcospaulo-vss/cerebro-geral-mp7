@@ -17,7 +17,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 > Olá! Aqui é a Dra. Elaine Montenegro.
 > 
-> Aviso: a primeira live de aquecimento do Seminário em que você se inscreveu é hoje, 25/11, às [HORÁRIO] (horário de Brasília), no YouTube. Tema: para quem vai o que você construiu.
+> Aviso: a primeira live de aquecimento do Seminário em que você se inscreveu é hoje, 25/11, às 19h30 (horário de Brasília), no YouTube. Tema: para quem vai o que você construiu.
 > 
 > Se você faltasse hoje à noite, para quem iria a sua casa? Quem decide isso não é você, é a lei, se nada estiver organizado. Abra a live pelo botão e comente EU VOU.
 
@@ -25,7 +25,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 > Olá! Aqui é a Dra. Elaine Montenegro.
 > 
-> Aviso: a primeira live de aquecimento do Seminário em que você se inscreveu está agendada para hoje, 25/11, às [HORÁRIO] (horário de Brasília), no YouTube.
+> Aviso: a primeira live de aquecimento do Seminário em que você se inscreveu está agendada para hoje, 25/11, às 19h30 (horário de Brasília), no YouTube.
 > 
 > Tema: para quem vai o que você construiu. Confira mais informações abaixo.
 
@@ -37,7 +37,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 > Olá! Aqui é a Dra. Elaine Montenegro.
 > 
-> Lembrete: a live do Seminário em que você se inscreveu começa em 1 hora, às [HORÁRIO] (horário de Brasília), no YouTube.
+> Lembrete: a live do Seminário em que você se inscreveu começa em 1 hora, às 19h30 (horário de Brasília), no YouTube.
 > 
 > Hoje eu mostro, família por família, o que a lei faz com a casa, o dinheiro e os imóveis de quem não deixou nada organizado. Chame quem decide com você, abra a live e comente AGUARDANDO.
 
@@ -45,7 +45,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 > Olá! Aqui é a Dra. Elaine Montenegro.
 > 
-> Lembrete: a live do Seminário em que você se inscreveu começa em 1 hora, às [HORÁRIO] (horário de Brasília), no YouTube.
+> Lembrete: a live do Seminário em que você se inscreveu começa em 1 hora, às 19h30 (horário de Brasília), no YouTube.
 > 
 > Tema: para quem vai o que você construiu. Confira mais informações abaixo.
 
@@ -79,7 +79,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 >
 > Quase todo mundo responde rápido: "para os meus filhos", "para o meu marido", "para a minha esposa". Só que quem decide isso não é você. É a lei. E a lei não sabe nada da sua família.
 >
-> Hoje, às [HORÁRIO], no YouTube, eu mostro o que ela faz, família por família: casado com filhos, sem filhos, segundo casamento, união estável, filho único.
+> Hoje, às 19h30, no YouTube, eu mostro o que ela faz, família por família: casado com filhos, sem filhos, segundo casamento, união estável, filho único.
 >
 > **Para quem vai o que você construiu? O que a lei decide quando você não decide**
 >
@@ -99,7 +99,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 >
 > Os nomes são inventados. A situação, eu vejo o tempo todo no escritório. O que ele disse a vida inteira não valeu, porque ele nunca organizou.
 >
-> Hoje, às [HORÁRIO], você descobre o que valeria na sua casa. Não assista sozinho: chame quem decide com você.
+> Hoje, às 19h30, você descobre o que valeria na sua casa. Não assista sozinho: chame quem decide com você.
 >
 > Abra a live e **comente AGUARDANDO**:
 
