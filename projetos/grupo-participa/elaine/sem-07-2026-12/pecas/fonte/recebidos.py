@@ -1,0 +1,82 @@
+"""Quem recebeu cada disparo do Seminário 07/12: CSV por peça (nome, e-mail, número, canal, recebeu, situação, dia, tema) e, com --planilha, os números na linha da peça.
+Só lê Infobip, n8n e AC; não envia nada. O CSV tem dado de lead: sai em ~/Downloads/sem-07-recebidos (fora do git). Rodar da raiz do repo.
+Uso: python3 -I recebidos.py <api-NN | email-NN> "<tema>" [--planilha] [--campanha <id do AC>]"""
+import csv, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
+TAG, LEADS, MENS = 'sem-07-2026-12', '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE'
+# código do disparo → ID DA PEÇA (coluna Y): cadastrar aqui a cada disparo novo
+ID = {'api-15': 'A015', 'api-16': 'A016', 'api-17': 'A017', 'email-17': 'E002', 'email-18': 'E031', 'email-19': 'E032'}
+TESTE = re.sub(r'\D', '', open(os.path.expanduser('~/.config/infobip/teste_1203')).read()); OUT = os.path.expanduser('~/Downloads/sem-07-recebidos'); cod, tema = sys.argv[1:3]
+assert re.fullmatch(r'(api|email)-\d\d', cod), 'código: api-NN ou email-NN'
+def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
+def pl(op, sid, *a):
+    for v in range(3):  # a ponte falha de vez em quando; ler e gravar por cima podem repetir
+        r = subprocess.run(['python3', '-I', 'automacao/planilha-local/planilha.py', op, sid, *[x if isinstance(x, str) else json.dumps(x, ensure_ascii=False) for x in a]], capture_output=True, text=True)
+        try: j = json.loads(r.stdout)
+        except ValueError: j = {}
+        if j.get('ok'): return j['r']
+        time.sleep(4)
+    sys.exit(f'ERRO na ponte: {op} {r.stdout[:200]} {r.stderr[-200:]}')
+def norm(t):
+    t = re.sub(r'\D', '', str(t or '')).lstrip('0')
+    if len(t) in (10, 11): t = '55' + t
+    if len(t) == 12 and t[4] in '6789': t = t[:4] + '9' + t[4:]
+    return t
+pes, por_tel, por_mail = [], {}, {}
+for l in pl('ler', LEADS, 'Leads!A2:L3000'):
+    if not any(l): continue
+    p = {'nome': str(l[1]).strip(), 'email': str(l[2]).strip().lower(), 'numero': norm(l[3])}
+    if p['numero'] == TESTE or p['nome'].lower().startswith('teste') or p['numero'] in por_tel or p['email'] in por_mail: continue
+    pes.append(p); por_tel[p['numero']] = p; por_mail[p['email']] = p
+linhas, n = [], {'env': 0, 'ent': 0, 'lid': 0, 'cli': 0, 'fal': 0, 'custo': 0.0}; fora = 0
+br = lambda s: (s or '')[:16].replace('T', ' ')
+if cod.startswith('api'):
+    alvo = f'{TAG}-{cod}'; ult = {}; K = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip(); cur = ''
+    rank = {'PENDENTE': 0, 'FALHOU': 1, 'ENTREGUE': 2, 'LIDA': 3}
+    while True:
+        d = get('https://n8n.grupoparticipa.app.br/api/v1/data-tables/xjbrpGTAUXlRHHh5/rows?limit=250' + (f'&cursor={cur}' if cur else ''), {'X-N8N-API-KEY': K})
+        for x in d['data']:
+            t = norm(x['telefone'])
+            if x['codigo'] != alvo or t == TESTE: continue
+            if t not in ult or rank.get(x['status'], 0) >= rank.get(ult[t]['status'], 0): ult[t] = x
+        cur = d.get('nextCursor')
+        if not cur: break
+    for t, x in ult.items():
+        rec = x['status'] in ('ENTREGUE', 'LIDA'); n['env'] += 1; n['ent'] += rec; n['lid'] += x['status'] == 'LIDA'; n['fal'] += x['status'] == 'FALHOU'; n['custo'] += float(x.get('custo') or 0) if rec else 0
+        p = por_tel.get(t)
+        if not p: fora += 1; p = {'nome': '', 'email': '', 'numero': t}
+        linhas.append([p['nome'], p['email'], t, 'API', 'SIM' if rec else 'NÃO', x['status'] + (f" ({x['motivo']})" if x.get('motivo') else ''), br(x['quando']), tema])
+else:
+    C = os.path.expanduser('~/.config/activecampaign/'); B = open(C + 'base_url').read().strip().rstrip('/'); H = {'Api-Token': open(C + 'api_key').read().strip()}
+    cid = sys.argv[sys.argv.index('--campanha') + 1] if '--campanha' in sys.argv else ''
+    if not cid:
+        cs = [c for c in get(B + '/api/3/campaigns?limit=100&orders[id]=DESC', H)['campaigns'] if c['name'].startswith(f'[{TAG}]') and re.search(rf'\b{cod}\b', c['name'])]
+        assert len(cs) == 1, f'{len(cs)} campanhas com {cod}: passe --campanha'; cid = cs[0]['id']
+    c = get(f'{B}/api/3/campaigns/{cid}', H)['campaign']; quando = br(c.get('sdate'))
+    def rel(acao):
+        out = {}
+        for k, o in get(f'{B}/admin/api.php?' + urllib.parse.urlencode({'api_action': acao, 'api_output': 'json', 'campaignid': cid}), H).items():
+            if k.isdigit():
+                for e in ([o] if o.get('email') else (list((o.get('info') or {}).values()) if isinstance(o.get('info'), dict) else o.get('info') or [])):
+                    if e.get('email'): out[e['email'].lower()] = e
+        return out
+    abriu, clicou, volta = rel('campaign_report_open_list'), rel('campaign_report_link_list'), rel('campaign_report_bounce_list')
+    foto = os.path.join(OUT, f'foto-{cod}.csv')  # lista congelada no minuto do envio (quem estava na lista)
+    quem = [r['email'] for r in csv.DictReader(open(foto, encoding='utf-8-sig'))] if os.path.exists(foto) else sorted(set(abriu) | set(clicou) | set(volta))
+    if not os.path.exists(foto): print('AVISO: sem a foto da lista no envio; saem só quem abriu, clicou ou teve devolução')
+    for e in quem:
+        p = por_mail.get(e) or {'nome': '', 'email': e, 'numero': ''}; fora += e not in por_mail
+        linhas.append([p['nome'], e, p['numero'], 'E-MAIL', 'NÃO' if e in volta else 'SIM', 'DEVOLVIDO' if e in volta else 'CLICOU' if e in clicou else 'ABRIU' if e in abriu else 'ENVIADO, SEM DEVOLUÇÃO', quando, tema])
+    n.update(env=int(c.get('send_amt') or 0), fal=int(c.get('hardbounces') or 0) + int(c.get('softbounces') or 0), lid=int(c.get('uniqueopens') or 0), cli=int(c.get('subscriberclicks') or 0)); n['ent'] = n['env'] - n['fal']
+os.makedirs(OUT, mode=0o700, exist_ok=True); f = f'{OUT}/{cod}.csv'; linhas.sort(key=lambda l: (l[4] != 'SIM', l[0]))
+with open(f, 'w', encoding='utf-8-sig', newline='') as a:
+    w = csv.writer(a, delimiter=';'); w.writerow(['NOME', 'E-MAIL', 'NÚMERO', 'CANAL', 'RECEBEU', 'SITUAÇÃO', 'DIA E HORA', 'TEMA DA LIVE']); w.writerows(linhas)
+os.chmod(f, 0o600)
+print(f'{cod}: {len(linhas)} linhas, {sum(l[4] == "SIM" for l in linhas)} receberam, {fora} fora da aba Leads, números {n} → {f}')
+if '--planilha' in sys.argv:
+    aba = 'API' if cod.startswith('api') else 'E-MAIL'; alvo_id = ID.get(cod, '')
+    L = [i for i, l in enumerate(pl('ler', MENS, f'{aba}!Y1:Y140'), 1) if alvo_id and str(l[0]) == alvo_id]
+    assert len(L) == 1, f'{cod} sem linha única (ID {alvo_id or "não cadastrado"}) na aba {aba}: nada gravado'; i = L[0]
+    # S (custo da API) é fórmula: nunca gravar por cima
+    for c, v in (('I', n['env']), ('J', n['ent']), ('L', n['lid']), ('P', n['fal']), *(() if cod.startswith('api') else (('N', n['cli']),))):
+        pl('gravar', MENS, f'{aba}!{c}{i}', [[v]])
+    print(f'planilha: {aba} linha {i} atualizada')
