@@ -105,3 +105,6 @@ atualizado: 2026-11-25
 | 25/11 17h48 | N8N | 10 automações do Patrimônio Brasil pausadas por ordem do Marcos Paulo (nada apagado; basta reativar) | FEITO | R$ 0 |
 | 25/11 18h01 | API | Teste da api-50 no 1203: entregue às 18h01 | TESTE OK | R$ 0,08 |
 | 25/11 18h06 | API | A001 (api-50) Grupo novo enviada a 37 que entraram no #1 + 1203, template u2 Utilidade. 18h08: 30 entregues, 3 lidas, 6 sem confirmação, 1 bloqueado. u1 virou Marketing e não foi usada | ENVIADO | R$ 2,96 |
+| 25/11 18h30 | API | api-16 "Falta 1 hora" saiu pelo n8n: 71 inscritos + 1203, nenhum número repetido (72 únicos). 18h37: 57 entregues, 4 lidas, 2 falhas, 12 sem confirmação | ENVIADO | R$ 4,56 |
+| 25/11 18h30 | E-mail | email-18 saiu pelo AC (4006): 76 enviados, 1 devolvido, 2 abertos às 18h37 | ENVIADO | R$ 0 |
+| 25/11 18h37 | API / E-mail | Números do "Hoje": api-15 53 entregues, 14 lidas; email-17 1 aberto e 1 clique de 65. Aberturas muito baixas, a investigar | FEITO | R$ 4,24 |
