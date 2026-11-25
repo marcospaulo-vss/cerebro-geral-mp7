@@ -3,12 +3,14 @@ tipo: copy
 projeto: sem-07-2026-12
 canal: e-mail (ActiveCampaign)
 status: v2 na automação 653 (inativa)
-atualizado: 2026-11-23
+atualizado: 2026-11-25
 ---
 
 # E-mail · Confirmação de inscrição
 
-**No AC: v2** (`html/confirmacao_v2.html`), fundo branco, sem imagem, dois botões verdes, 19h30. Texto abaixo é da v1 (reprovada).
+**25/11: versão nova em aprovação** (`html/confirmacao_v3.html`, com o aquecimento). **No AC:** a anterior, com 19H30 corrigido no cartão às 14h05.
+
+**Histórico: v2** (`html/confirmacao_v2.html`), fundo branco, sem imagem, dois botões verdes, 19h30. Texto abaixo é da v1 (reprovada).
 
 **HTML v1:** `html/confirmacao_v1.html`. Modelo: e-mail 1 de setembro (preto, dourado e laranja) com o bloco "quem sou eu" do ATM 2.
 **Remetente (o do ATM 2, a confirmar):** Elaine Montenegro · apoio@advmais.com

@@ -1,4 +1,4 @@
-"""Grava o conteúdo da jornada (jornada.py) nas campanhas da automação 654 do AC e confere. Uso: python3 -I sobe-jornada.py [link-do-formulario]"""
+"""SÓ DEPOIS DAS 2 APROVAÇÕES. Grava o conteúdo da jornada (jornada.py) nas campanhas da automação 654 do AC e confere. Uso: python3 -I sobe-jornada.py [link-do-formulario]"""
 import json, os, sys, urllib.request, urllib.parse, importlib.util as u
 D=os.path.dirname(os.path.abspath(__file__)); sys.dont_write_bytecode=True
 s=u.spec_from_file_location('j',D+'/jornada.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
@@ -28,3 +28,6 @@ for e in m.E:
     out.append([cod,cid,mid,e[4]]); print(cod,cid,mid,'OK' if ok else 'CONFERIR','FORMULÁRIO PENDENTE' if '[LINK DO' in h else '')
 json.dump(out,open(D+'/jornada_ac.json','w'),ensure_ascii=False,indent=1)
 print(len(out),'de',len(m.E))
+
+# no ar: sai da lista de versões novas que o painel mostra (depois rode painel/sobe_painel.py)
+f=D+'/pendente_ac.json'; feitos={o[0] for o in out}; json.dump([c for c in json.load(open(f)) if c not in feitos],open(f,'w'))

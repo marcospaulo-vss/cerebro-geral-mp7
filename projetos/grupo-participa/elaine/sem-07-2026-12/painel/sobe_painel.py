@@ -38,7 +38,7 @@ S={'executionOrder':'v1','timezone':'America/Sao_Paulo','saveDataSuccessExecutio
 cron=lambda i,nome,e,y=0: no(i,nome,'scheduleTrigger',1.2,{'rule':{'interval':[{'field':'cronExpression','expression':e}]}},y)
 F={}
 sys.path.insert(0,D); import monta_fluxo
-DES=monta_fluxo.monta(); LIBR=lambda t:t.replace('/*LIB*/',open(D+'/revisao_lib.js').read().replace('const ONB = {}; /*ONB*/','const ONB = '+json.dumps(DES['versoes'],ensure_ascii=False)+';'))
+DES=monta_fluxo.monta(); LIBR=lambda t:t.replace('/*LIB*/',open(D+'/revisao_lib.js').read().replace('const ONB = {}; /*ONB*/','const ONB = '+json.dumps(DES['versoes'],ensure_ascii=False)+';').replace('const VC = {}; /*VC*/','const VC = '+json.dumps(DES['vc'],ensure_ascii=False)+';'))
 # coleta
 a=[cron(0,'A cada 2 minutos','*/2 * * * *'),http(1,'AC campanhas',AC+'/api/3/campaigns?limit=100&orders[id]=DESC',ACC),http(2,'AC 653',AC+'/api/3/automations/653',ACC),http(3,'AC 654',AC+'/api/3/automations/654',ACC),http(4,'AC lista',AC+'/api/3/contacts?listid=732&status=1&limit=1',ACC),http(5,'AC email 04',AC+'/api/3/messages/7435',ACC),http(6,'AC email 08',AC+'/api/3/messages/7439',ACC),js(7,'Resumo do e-mail','coleta_ac.js'),guarda(8,'Guardar e-mail')]
 b=[cron(100,'A cada 10 minutos','1,11,21,31,41,51 * * * *',300)]+[plan(101+i,n) for i,n in enumerate(('API','E-MAIL','GRUPO','LIGAÇÃO','SMS','CONFIG','LISTAS','VERBA','LIVES'))]+[plan(119,'MATERIAIS'),formulas(110,'API'),formulas(111,'E-MAIL'),formulas(116,'GRUPO'),formulas(117,'LIGAÇÃO'),formulas(118,'SMS'),http(112,'Qualidade do número',f'{IBU}/whatsapp/1/senders/quality?senders={REM}',IB),http(113,'Saldo',IBU+'/account/1/balance',IB),js(114,'Resumo da planilha e dos links','coleta_lenta.js'),guarda(115,'Guardar planilha e saúde')]

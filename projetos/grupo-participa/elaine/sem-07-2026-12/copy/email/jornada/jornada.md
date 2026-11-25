@@ -2,8 +2,8 @@
 tipo: copy
 projeto: sem-07-2026-12
 canal: e-mail (ActiveCampaign)
-status: rascunho, automação inativa
-atualizado: 2026-11-24
+status: nova versão em aprovação (25/11); no AC segue a anterior até aprovar
+atualizado: 2026-11-25
 ---
 
 # Jornada de e-mails · 16 peças
@@ -13,94 +13,114 @@ Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tud
 ## 01 · dia 1 · 1º do dia · A história do Rafael
 
 **Assunto:** A história do Rafael, %FIRSTNAME%
-**Pré-cabeçalho:** Ele herdou um apartamento e perdeu quase metade.
+**Pré-cabeçalho:** Filho único, um apartamento só, e mesmo assim ele perdeu quase metade.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Deixa eu te apresentar o Rafael.
+> Deixa eu te apresentar o Rafael. O caso é real, o nome eu troquei.
 >
-> Ele herdou um apartamento na Barra. No papel, o imóvel era dele. Na prática, o Rafael perdeu quase metade do que já era seu.
+> Ele era filho único. Perdeu o pai, depois a mãe, e herdou o único bem da família: o apartamento onde cresceu. Os pais sempre disseram que um dia seria dele.
 >
-> Ninguém roubou. Ninguém errou. Foi o inventário: imposto, honorários, cartório, certidões e demora.
+> Não houve briga. Não houve irmão discordando. Mesmo assim, o Rafael perdeu quase metade do que os pais construíram.
 >
-> O Rafael não perdeu por falta de patrimônio. Perdeu por falta de organização. E é por isso que eu conto essa história: traz para a sua realidade e pensa no que você levou anos para construir.
+> Ninguém roubou. Foi o inventário: imposto, honorários, cartório, registro. Ele era estudante, não tinha esse dinheiro, e vendeu o apartamento com pressa para conseguir pagar.
 >
-> No Seminário eu abro essa conta com você, linha por linha. O link de cada encontro sai só no grupo.
+> Na primeira noite do Seminário eu abro essa conta com você, linha por linha, em reais. E você vai sair com o número da sua família anotado no papel.
+>
+> O link de cada noite sai no grupo oficial. Entre por aqui:
 
-## 02 · dia 2 · 1º do dia · A caixa preta do inventário
+## 02 · dia 2 · 1º do dia · A fila da lei
 
-**Assunto:** O que tem dentro da caixa preta
-**Pré-cabeçalho:** A família sabe com quanto entra. Não sabe com quanto sai.
+**Assunto:** Para quem iria a sua casa hoje à noite?
+**Pré-cabeçalho:** A maioria responde rápido. E a maioria se engana.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Eu chamo o inventário de caixa preta.
+> Se você faltasse hoje à noite, para quem iria a sua casa?
 >
-> Todo mundo sabe que ele existe. Quase ninguém sabe quanto custa, quanto demora e o que sobra no final.
+> Quase todo mundo responde rápido: "para os meus filhos", "para o meu marido", "para a minha esposa, é claro".
 >
-> É um labirinto: a família sabe com quanto entra, mas não sabe quando sai, nem com quanto sai. Em geral, de 20% a 40% do patrimônio fica pelo caminho.
+> Só que quem decide isso não é você. É a lei. E a lei não sabe nada da sua família. Não sabe que você prometeu a casa da praia para a sua filha. Não sabe quem cuidou de você. Não sabe que você casou de novo.
 >
-> Eu não gosto de surpresa. E acredito que você também não ia querer essa para os seus filhos.
+> Ela tem uma fila pronta e aplica igual para todo mundo. A lei não conversa. A lei aplica.
 >
-> No Seminário eu abro essa caixa, sem juridiquês. Garanta o seu lugar no grupo.
+> Esse é o tema da minha live de aquecimento, "Para quem vai o que você construiu?", no meu canal do YouTube. Nela eu mostro, família por família, o que acontece com quem não deixou nada organizado.
+>
+> E nas noites de 7, 8 e 9 de dezembro eu mostro o que dá para fazer enquanto você está aqui. O link sai no grupo:
 
-## 03 · dia 3 · 1º do dia · Imóvel não paga imposto
+## 03 · dia 3 · 1º do dia · A conta está bloqueada
 
-**Assunto:** Imóvel não paga imposto, %FIRSTNAME%
-**Pré-cabeçalho:** Quem paga é dinheiro. E quase nenhuma família tem.
+**Assunto:** "Sinto muito, a conta está bloqueada"
+**Pré-cabeçalho:** Ela tinha dois imóveis alugados. E precisou pedir dinheiro aos filhos.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Pense numa família que tem dois imóveis e pouco dinheiro guardado.
+> Vou chamá-la de dona Célia. O nome é inventado, a situação é das que eu mais vejo.
 >
-> Quando chega a hora do inventário, o imposto vence, o cartório cobra, o advogado cobra. E imóvel não paga imposto. Imóvel não paga cartório. Quem paga é dinheiro.
+> Quarenta e cinco anos de casamento. O marido cuidava de tudo: banco, aluguel, imposto, contador. No dia seguinte ao enterro, ela foi ao banco pagar as contas do mês. E ouviu do gerente: "Sinto muito, senhora. A conta está bloqueada."
 >
-> O que a família faz? Vende um bem com pressa, abaixo do preço, para pagar o processo que vai liberar o resto.
+> Os dois apartamentos alugados eram a renda da casa. O inquilino ligou perguntando para quem pagar. Ninguém sabia responder.
 >
-> Falta patrimônio? Não. Sobra inventário.
+> Ela, que tinha patrimônio, teve que pedir dinheiro aos filhos para pagar o condomínio.
 >
-> É esse tipo de conta que eu quero fazer com você nos dias 7, 8 e 9.
+> Eu conto essa história num dos vídeos do aquecimento: "Quando um dos pais falta, o que acontece com a conta no banco e com os imóveis?". Está na programação do meu canal do YouTube, antes do Seminário.
+>
+> Se essa cena pode ser a da sua casa, fique por perto. Os avisos e os links saem no grupo:
 
-## 04 · dia 3 · 2º do dia · Formulário: me conta da sua família
+## 04 · dia 3 · 2º do dia · Três perguntas para hoje à noite
 
-**Assunto:** Me conta uma coisa sobre a sua família
-**Pré-cabeçalho:** Suas respostas mudam o que eu vou apresentar.
-**Botão:** RESPONDER AO FORMULÁRIO
+**Assunto:** Três perguntas para você responder hoje
+**Pré-cabeçalho:** Um "não sei" já diz muita coisa.
+**Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Eu não quero falar com você no genérico.
+> Eu quero te deixar três perguntas. Responda com sinceridade, só para você.
 >
-> Cada família é única, cada patrimônio é único. Por isso eu criei um formulário rápido: com as suas respostas, eu escolho os exemplos e as dúvidas que vou levar para o Seminário.
+> 1. Se você faltar amanhã, alguém na sua casa sabe em quais bancos você tem conta e onde estão as escrituras?
 >
-> São poucas perguntas, e elas trabalham a seu favor.
+> 2. A sua família consegue pagar as contas da casa por meses sem o seu dinheiro?
+>
+> 3. O que está no seu nome está no seu nome por escolha, ou só porque sempre foi assim?
+>
+> Se você respondeu "não sei" para alguma delas, a sua família está exposta. Hoje.
+>
+> Não é para se culpar. Quase ninguém parou para pensar nisso. É para isso que eu criei o Seminário: três noites para você trocar o "não sei" por clareza.
+>
+> Te espero no grupo:
 
 ## 05 · dia 4 · 1º do dia · O mito da conta conjunta
 
 **Assunto:** "Minha conta é conjunta, já está resolvido"
-**Pré-cabeçalho:** É um dos enganos mais comuns.
+**Pré-cabeçalho:** É um dos enganos mais comuns que eu escuto.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Muita gente pensa assim: "minha conta é conjunta com a minha esposa, já está resolvido".
+> "Coloquei meu filho na minha conta. Se eu faltar, ele mexe no dinheiro e pronto."
 >
-> Não está. Quando um dos dois falta, o banco bloqueia. E é justamente nessa hora, a mais difícil, que a família precisa do dinheiro.
+> Eu escuto isso toda semana. E não funciona assim. A parte de quem faleceu continua sendo herança, e os irmãos podem cobrar o que foi sacado.
 >
-> O problema não é só morrer. É morrer e deixar tudo desorganizado.
+> Já vi irmão acusar irmão por causa de uma conta conjunta que a mãe abriu com a melhor das intenções.
 >
-> Se você se reconheceu, não se culpe. Quase todo mundo pensa assim. A diferença é descobrir agora, com tempo.
+> Se você se reconheceu, respire. Você fez por amor. O problema é que uma solução caseira, sozinha, costuma deixar para a família justamente a discussão que você queria evitar.
 >
-> Entre no grupo: é por lá que eu te levo até o Seminário.
+> Nas noites do Seminário eu te mostro o que fica de pé e o que cai quando alguém falta. Sem juridiquês.
+>
+> Garanta o seu lugar no grupo:
 
-## 06 · dia 5 · 1º do dia · Testamento, doação e seguro
+## 06 · dia 5 · 1º do dia · Isso eu já resolvi
 
-**Assunto:** Testamento, doação ou seguro: qual resolve?
-**Pré-cabeçalho:** Três caminhos que parecem solução.
+**Assunto:** A frase mais perigosa que eu escuto
+**Pré-cabeçalho:** Não é "eu não fiz nada". É outra.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Três frases que muita família repete.
+> Sabe qual é a frase mais perigosa que eu escuto no escritório? Não é "eu não fiz nada". É "isso eu já resolvi".
 >
-> "Fiz testamento, está tudo certo." O testamento não evita o inventário. Ele ainda precisa ser cumprido dentro do processo.
+> "Fiz testamento." Ele organiza a sua vontade, mas é cumprido dentro do inventário. A família passa por ele do mesmo jeito.
 >
-> "Já doei os imóveis para os meus filhos." Você abre mão do bem agora, paga imposto agora e não consegue voltar atrás.
+> "Já passei o apartamento para os meninos." A doação paga o imposto na hora, e o bem sai do seu controle. O que não foi doado continua no inventário.
 >
-> "Tenho seguro de vida." O seguro é um porquinho que a família guarda para pagar o inventário. Ele paga o problema, não tira o problema da frente.
+> "Tenho seguro e previdência." São dinheiro, e só dinheiro. Não dizem quem fica com a casa nem quem cuida do aluguel.
 >
-> Então o que fazer? É a pergunta certa, e é a que eu respondo no Seminário.
+> São peças soltas. Cada uma resolve um pedaço, e muita gente dorme achando que montou o quebra-cabeça inteiro.
+>
+> Eu faço uma live inteira sobre isso no aquecimento: "Já fiz testamento, doação ou seguro de vida: estou livre do inventário?", no meu canal do YouTube. E no Seminário eu junto as peças com você.
+>
+> Fique no grupo para não perder:
 
 ## 07 · dia 6 · 1º do dia · Isso é coisa de rico
 
@@ -110,93 +130,123 @@ Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tud
 
 > Talvez você já tenha pensado: "isso é para quem tem milhões, não é o meu caso".
 >
-> É o engano mais caro que existe. Quem tem menos não pode perder nada. Uma casa, um carro, uma reserva, um pequeno negócio: tudo isso é patrimônio, e tudo isso passa pelo inventário.
+> Eu entendo. Mas me responde: você tem um apartamento? Um dinheiro guardado? Então existe inventário e imposto da herança esperando a sua família. A única dúvida é quanto.
 >
-> Quem tem mais a perder é justamente quem menos perde. E isso não acontece por acaso: essas famílias se organizaram antes.
+> E para quem tem um apartamento só, essa conta pesa ainda mais. Não há outro bem para vender e pagar.
 >
-> A sua também pode. O primeiro passo é estar comigo no grupo.
-
-## 08 · dia 6 · 2º do dia · Formulário: sua maior dúvida
-
-**Assunto:** Qual é a sua maior dúvida, %FIRSTNAME%?
-**Pré-cabeçalho:** Eu quero levar a sua pergunta para o Seminário.
-**Botão:** RESPONDER AO FORMULÁRIO
-
-> Se você pudesse sentar comigo por cinco minutos, o que perguntaria sobre o seu patrimônio e a sua família?
+> Quem tem muito a perder se organizou antes. Não é segredo, é uma decisão tomada em vida. Quem perde é quem trabalhou a vida inteira, comprou um ou dois imóveis e achou que estava tudo certo.
 >
-> É isso que eu quero saber. O formulário é curto, e é por ele que eu conheço a sua realidade antes do dia 7.
+> O Seminário é para essa família. É para a sua.
 >
-> Se você já respondeu, obrigada. Pode desconsiderar este e-mail.
+> Entre no grupo e venha comigo nos dias 7, 8 e 9:
 
-## 09 · dia 7 · 1º do dia · Três tipos de família
+## 08 · dia 6 · 2º do dia · A conta que chega para o seu filho
 
-**Assunto:** Qual dessas três famílias é a sua?
-**Pré-cabeçalho:** Uma delas corre mais risco que as outras.
+**Assunto:** Essa conta não chega para você
+**Pré-cabeçalho:** Chega para o seu filho. E antes de ele receber.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Depois de quase 20 anos como advogada, eu separo as famílias em três tipos.
+> Quanto o seu filho vai pagar para receber o que você deixar?
 >
-> As que ignoram: não sabem que o problema existe. As que procrastinam: sabem, mas deixam para depois. E as que resolvem.
+> Quase ninguém sabe. E sabe por quê? Porque essa conta não chega para você. Chega para ele, do bolso dele, no pior momento da vida dele.
 >
-> A que mais me preocupa é a segunda. Ela já sabe. Já pensou nisso antes. E adiou. "Ano que vem eu vejo. Quando eu me aposentar." Só que esse dia não avisa quando chega.
+> O imposto da herança é pago antes da partilha. O dinheiro está bloqueado, o imóvel ainda não pode ser vendido, e o imposto vence. Tem filho que faz empréstimo para receber a herança do próprio pai.
 >
-> Se você se inscreveu, é porque uma parte sua já quer ser a terceira. É com essa parte que eu falo: guardião do legado é quem recebe a informação e age.
+> A reforma tributária mexeu nessa conta, e o ano está virando. É o assunto da minha live "Reforma tributária e herança: o que muda em 2027 para quem tem imóvel no Rio", no aquecimento, no meu canal do YouTube.
+>
+> Assista com os seus filhos, se puder. Afinal, são eles que vão receber essa conta.
+>
+> E fique no grupo, que é por lá que eu envio o link das três noites:
 
-## 10 · dia 8 · 1º do dia · O medo não é o imposto
+## 09 · dia 7 · 1º do dia · Três grupos de família
 
-**Assunto:** Não é o imposto que tira o seu sono
-**Pré-cabeçalho:** É outra coisa. E quase ninguém fala.
+**Assunto:** Em qual desses três grupos está a sua família?
+**Pré-cabeçalho:** Um deles corre mais risco do que os outros.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> O que assusta de verdade não é o imposto.
+> Depois de tantos anos atendendo famílias, eu vejo três grupos.
 >
-> É imaginar os filhos, lá na frente, deixando de se falar.
+> Os que acham que já resolveram: fizeram um testamento, uma doação, um seguro. Os que deixam para depois: sabem do risco e empurram. E os que resolvem.
 >
-> Eu já ouvi muita gente dizer: "meus filhos se dão bem, não vai ter briga". E quase sempre é verdade, até começar o processo. O conflito nasce do processo, não da relação que existia antes.
+> O que mais me preocupa é o segundo. Essa família já sabe. Já pensou nisso. E adiou: "depois eu vejo". É a frase mais cara que eu escuto no escritório.
 >
-> Dinheiro se recupera. Uma família rachada raramente volta a ser a mesma.
+> Se você se inscreveu, é porque uma parte sua já quer estar no terceiro grupo. É com essa parte que eu falo.
 >
-> Amar não é só sentir, é agir: é organizar, preparar, proteger. É uma decisão que se toma em vida.
+> Resolver não é decidir de cabeça quente. É começar sabendo. Venha, e traga quem decide com você:
 
-## 11 · dia 9 · 1º do dia · O relógio da reforma
+## 10 · dia 8 · 1º do dia · O Natal da família acabou
 
-**Assunto:** O relógio já está correndo
-**Pré-cabeçalho:** O que a reforma tributária muda para a sua família.
+**Assunto:** A promessa que virou briga
+**Pré-cabeçalho:** Ela prometeu a casa para a filha caçula. E nunca organizou.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> A briga desperta. O imposto marca a hora.
+> O que mais assusta não é o imposto. É imaginar os filhos, lá na frente, deixando de se falar.
 >
-> Com a reforma tributária, o imposto sobre herança passa a ser progressivo, e a alíquota máxima tende a subir de 8% para 21%. Para quem tem aluguel, a conta também muda: de 27,5% para cerca de 36,6%.
+> Vou te contar da dona Neusa, um nome que eu inventei para uma história muito comum. Quatro filhos, uma casa grande onde todos se reuniam no Natal. Ela dizia para a caçula, que morava com ela: "essa casa vai ser sua".
 >
-> Política muda, governo muda. O que não muda é a necessidade de arrecadar.
+> Nunca disse isso aos outros três. E nunca organizou nada.
 >
-> Eu não estou te contando isso para assustar. Estou te contando porque agora "um dia eu resolvo" tem data.
+> Quando ela faltou, a casa foi dividida em quatro. A caçula não tinha como comprar a parte dos irmãos. A casa foi vendida. E o Natal da família acabou, porque não tinha mais casa, e porque os irmãos não se falam mais.
+>
+> Promessa de boca não vale no cartório. E conversar é urgente, mas sozinho não basta.
+>
+> Esse é o tema do último vídeo do aquecimento: "A conversa antes da virada do ano". E é por isso que eu te peço: não assista ao Seminário sozinho. Assistir junto já é o começo dessa conversa.
 
-## 12 · dia 9 · 2º do dia · O que acontece no grupo
+## 11 · dia 9 · 1º do dia · A regra do dia
 
-**Assunto:** O que você encontra no grupo
-**Pré-cabeçalho:** Um canal só meu e da minha equipe.
+**Assunto:** Qual regra vai valer para a sua família?
+**Pré-cabeçalho:** Não é a de hoje. E pouca gente sabe disso.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Passei para te lembrar de uma coisa simples: o link dos encontros não vem por e-mail.
+> O imposto da herança que a sua família vai pagar não é calculado pela regra de hoje. É pela que estiver valendo no dia em que você faltar.
 >
-> Ele sai no grupo oficial do WhatsApp, pouco antes de cada encontro. Lá só eu e a minha equipe falamos. Não é grupo de conversa e ninguém vai te chamar no privado pedindo senha ou dados.
+> E ninguém sabe qual será. Nem eu.
 >
-> Se você já entrou, perfeito. Se ainda não, são 30 segundos.
+> O que eu sei é o que já mudou: o imposto da herança passou a ser obrigatoriamente por faixas, e quanto maior o patrimônio, maior pode ser a conta. O que você comprou há trinta anos conta pelo que vale hoje. E 2027 está logo ali.
+>
+> Eu não estou te contando isso para assustar, nem para você correr. Estou te contando porque "um dia eu resolvo" deixa a decisão na mão da regra que vier.
+>
+> A única coisa que você controla é o que faz enquanto está aqui. O patrimônio espera. A vida não espera.
+>
+> Nos vemos no grupo:
 
-## 13 · dia 10 · 1º do dia · Transferir a capacidade
+## 12 · dia 9 · 2º do dia · O roteiro até o Seminário
 
-**Assunto:** O que as famílias organizadas deixam
-**Pré-cabeçalho:** Não é o que você imagina.
+**Assunto:** O nosso caminho até o dia 7
+**Pré-cabeçalho:** O que assistir antes e o que acontece em cada noite.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> As famílias que atravessam gerações têm uma coisa em comum.
+> Para você não se perder, aqui está o caminho.
 >
-> Elas não se preocupam só em transferir a riqueza. Elas se preocupam em transferir a capacidade de decidir, cuidar e continuar.
+> **No aquecimento, no meu canal do YouTube:** as lives "Para quem vai o que você construiu?", "Reforma tributária e herança" e "Já fiz testamento, doação ou seguro de vida: estou livre do inventário?". E três vídeos curtos: a conta bloqueada, o inventário e a conversa antes da virada do ano.
 >
-> A maior prova de amor não é deixar patrimônio. É garantir que quem fica consiga continuar vivendo com segurança, estabilidade e dignidade.
+> **Noite 1, segunda, 7 de dezembro:** será que a sua família precisa de estruturação patrimonial? O tamanho do problema, com um caso real em números.
 >
-> Que os seus filhos sigam do ponto onde você parou, e não do zero. É sobre isso que eu quero conversar com você.
+> **Noite 2, terça, 8 de dezembro:** como evitar o inventário e continuar no controle do que é seu.
+>
+> **Noite 3, quarta, 9 de dezembro:** a ferramenta, com nome, e como a sua família começa.
+>
+> Sempre às 19h30, no YouTube. Uma noite responde à pergunta que a outra abre, por isso venha às três.
+>
+> O link de cada noite sai no grupo oficial. Lá só eu e a minha equipe falamos, e nunca pedimos senha, código ou pagamento no privado.
+
+## 13 · dia 10 · 1º do dia · A porta que fecha
+
+**Assunto:** Nenhum advogado consegue fazer isso depois
+**Pré-cabeçalho:** Existe uma hora certa. E ela não é depois.
+**Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
+
+> Tem uma coisa que eu não consigo fazer por nenhuma família depois que o dono do patrimônio falta: tirar essa família do inventário.
+>
+> Eu não consigo. Nenhum advogado consegue. Dá para correr, dá para evitar erro, dá para tentar manter todos unidos. Mas passar por ele, vai.
+>
+> Na história da Fernanda, um nome que eu inventei para uma situação muito comum, tem uma frase que eu nunca esqueci: "Doutora, eu não tive tempo nem de chorar o meu pai".
+>
+> E a pergunta que eu mais ouço é: "Não tem nada que a gente possa fazer?". Logo depois vem outra frase: "Se o meu pai soubesse disso...".
+>
+> Ele não sabia. Você sabe. E a porta ainda está aberta.
+>
+> Eu falo disso no vídeo "Inventário: o que a sua família vai enfrentar se você deixar para depois", do aquecimento. E na segunda noite do Seminário eu mostro o outro caminho. Entre no grupo:
 
 ## 14 · dia 11 · 1º do dia · Por que eu falo disso
 
@@ -206,25 +256,29 @@ Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tud
 
 > Você me lê há alguns dias, então deixa eu me apresentar direito.
 >
-> Eu sou a Elaine Montenegro. Sou advogada há quase 20 anos, vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra e sócia do escritório Carvalho de Sá & Montenegro. Sou canceriana e detesto surpresa. Talvez por isso eu goste tanto de clareza.
+> Eu sou a Elaine Montenegro, advogada no Rio de Janeiro. Vice-presidente da Comissão de Estruturação de Ativos e Negócios da OAB Barra e sócia do escritório Carvalho de Sá & Montenegro. Ajudo famílias a organizar o patrimônio com os pais vivos e no controle.
 >
-> E é o que eu quero que você leve deste Seminário: clareza. Saber onde a sua família está exposta e o que fazer com isso.
+> Eu falo disso porque vejo o outro lado toda semana. O filho com uma sacola de papéis, sem saber o que é importante. A viúva que não sabe a senha do banco. Os irmãos que se amavam e pararam de se falar. E quase sempre a mesma frase no fim: "Doutora, a gente não fazia ideia de que ia ser assim".
 >
-> Não é preciso entender de direito. É preciso só estar lá. Traga quem decide com você.
+> Ninguém faz ideia. Até acontecer.
+>
+> O que eu quero que você leve do Seminário é clareza. Não é preciso entender de direito. É uma conversa para famílias. Basta estar lá, com papel e caneta, e com quem decide junto com você.
 
-## 15 · dia 12 · 1º do dia · Você não é todo mundo
+## 15 · dia 12 · 1º do dia · O número da sua família
 
-**Assunto:** Você não é todo mundo, %FIRSTNAME%
-**Pré-cabeçalho:** Minha mãe me dizia isso. Hoje eu digo para você.
+**Assunto:** Separe papel e caneta, %FIRSTNAME%
+**Pré-cabeçalho:** Você vai anotar um número que quase ninguém conhece.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
 > Minha mãe falava para mim: "você não é todo mundo".
 >
-> Então por que o patrimônio que você construiu vai ser entregue como se fosse de todo mundo? Pelo caminho mais longo, mais caro e mais demorado.
+> Então por que o que você construiu seria entregue como se fosse de todo mundo? Pelo caminho mais longo, mais caro e mais demorado.
 >
-> Bens que não acabam não podem depender de uma pessoa que acaba. Essa frase parece simples, mas muda tudo. Eu explico o que ela significa no Seminário.
+> Na primeira noite do Seminário você vai responder a quatro perguntas simples e descobrir um número: quanto o inventário levaria da sua família. Em reais. Não o do Rafael, o seu.
 >
-> Segunda-feira, 7 de dezembro, às 19h30, é o primeiro encontro. Deixe tudo pronto.
+> Por isso eu te peço três coisas: separe papel e caneta, assista pela TV ou pelo computador, e chame quem decide com você.
+>
+> Segunda-feira, 7 de dezembro, às 19h30. Confirme agora que você está no grupo, porque é por lá que o link chega:
 
 ## 16 · dia 12 · 2º do dia · Lembra por que você se inscreveu?
 
@@ -232,10 +286,12 @@ Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tud
 **Pré-cabeçalho:** Essa preocupação não sumiu.
 **Botão:** ENTRAR NO GRUPO DO SEMINÁRIO
 
-> Em algum momento você parou e pensou no futuro do que construiu. No que sobra para a sua família depois de imposto, inventário e burocracia. Foi por isso que você se inscreveu.
+> Em algum momento você parou e pensou: o que acontece com a minha família se eu faltar? Foi por isso que você se inscreveu.
 >
-> Essa preocupação é real, e ela não desapareceu. Está só esperando uma resposta.
+> Essa preocupação não sumiu. Ela só está esperando uma resposta.
 >
-> Eu te contei a história do Rafael. A sua pode terminar de outro jeito.
+> Pense na sua mesa de fim de ano. Na cadeira de cada um. Agora pense no que você quer que os seus filhos lembrem de você: os almoços de domingo, ou os anos de cartório.
 >
-> Nos dias 7, 8 e 9 de dezembro, às 19h30, eu te espero. O link sai no grupo.
+> Não é falta de tempo. É falta de prioridade. E você já deu o primeiro passo.
+>
+> Nos dias 7, 8 e 9 de dezembro, às 19h30, eu te espero. O link sai no grupo:

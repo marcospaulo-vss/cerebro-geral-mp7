@@ -1,0 +1,346 @@
+---
+tipo: copy
+projeto: sem-07-2026-12
+canal: e-mail (ActiveCampaign)
+status: em aprovação
+atualizado: 2026-11-25
+---
+
+# E-mails de disparo · aquecimento, faltam 5 a 1 e CPL 1 a 3
+
+Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
+
+## E002 · AQUECIMENTO · 25/11 às 18:00 · Live 1 · Para quem vai o que você construiu?
+
+**Assunto:** Hoje, no YouTube: para quem vai a sua casa?
+**Pré-cabeçalho:** Não é você quem decide. É a lei, se nada estiver organizado.
+**Botão:** ATIVAR O LEMBRETE → [LINK DA LIVE 1]
+**Observação:** Estreia hoje: sem o link até as 17h, este e-mail não sai.
+
+> Hoje tem live no meu canal do YouTube, a primeira do nosso aquecimento para o Seminário.
+>
+> **Para quem vai o que você construiu? O que a lei decide quando você não decide.**
+>
+> Vou te mostrar, família por família, o que acontece com a casa, o dinheiro e os imóveis de quem não deixou nada organizado. Casado com filhos, sem filhos, segundo casamento, união estável, filho único. Em muitos casos, não é nada parecido com o que a pessoa imaginava.
+>
+> Uma pergunta para você levar: em nenhum momento da fila da lei alguém pergunta o que você queria. Quem vai responder por você?
+>
+> Toque no botão, ative o lembrete e chame quem decide com você:
+
+## E003 · AQUECIMENTO · 26/11 às 12:00 · Vídeo 1 · A conta bloqueada
+
+**Assunto:** O que acontece no dia seguinte
+**Pré-cabeçalho:** Conta no banco, aluguel, condomínio. E ninguém pode assinar.
+**Botão:** ASSISTIR AO VÍDEO → [LINK DO VÍDEO 1]
+
+> O pai faleceu na sexta-feira. Na segunda, a mãe foi ao banco pagar as contas do mês. E ouviu: "Sinto muito, senhora. A conta está bloqueada".
+>
+> Eu vejo essa cena toda semana. Por isso gravei um vídeo curto, que sai hoje no meu canal:
+>
+> **Quando um dos pais falta, o que acontece com a conta no banco e com os imóveis?**
+>
+> Nele eu conto a história da dona Célia, que tinha patrimônio e precisou pedir dinheiro aos filhos. E deixo três perguntas para você fazer na sua casa ainda hoje.
+>
+> São poucos minutos. Assista e mande para quem cuida de tudo na sua família:
+
+## E004 · AQUECIMENTO · 30/11 às 12:00 · Live 2 · Reforma tributária e herança
+
+**Assunto:** Hoje: a conta que chega para o seu filho
+**Pré-cabeçalho:** O que muda em 2027 para quem tem imóvel no Rio.
+**Botão:** ATIVAR O LEMBRETE → [LINK DA LIVE 2]
+
+> Quanto o seu filho vai pagar para receber o que você deixar?
+>
+> Essa conta não chega para você. Chega para ele, antes de receber, com o dinheiro da família bloqueado.
+>
+> Hoje tem live no meu canal do YouTube sobre isso:
+>
+> **Reforma tributária e herança: o que muda em 2027 para quem tem imóvel no Rio.**
+>
+> Vou falar do imposto da herança por faixas, do valor que os seus imóveis têm hoje e de quem vive de aluguel. E fazer um exercício com você, com papel e caneta.
+>
+> Falta uma semana para o Seminário, e essa live é o melhor ponto de partida. Se puder, assista com os seus filhos:
+
+## E005 · AQUECIMENTO · 01/12 às 12:00 · Vídeo 2 · Inventário
+
+**Assunto:** "Eu não tive tempo nem de chorar o meu pai"
+**Pré-cabeçalho:** O que espera a família que deixa para depois.
+**Botão:** ASSISTIR AO VÍDEO → [LINK DO VÍDEO 2]
+
+> A Fernanda, um nome que eu inventei para um caso dos que mais vejo, perdeu o pai num domingo. Na segunda, descobriu que tudo ia cair nela.
+>
+> Três bancos, uma dívida de IPTU, um terreno que ninguém sabia que existia, os irmãos cobrando de longe. A frase dela diz tudo: "Doutora, eu não tive tempo nem de chorar o meu pai".
+>
+> No vídeo de hoje eu falo com quem ainda não passou por isso:
+>
+> **Inventário: o que a sua família vai enfrentar se você deixar para depois.**
+>
+> E, no fim, mostro a única hora em que dá para evitar tudo isso. Essa hora não é depois. Assista:
+
+## E006 · AQUECIMENTO · 02/12 às 18:00 · Live 3 · Testamento, doação ou seguro
+
+**Assunto:** "Isso eu já resolvi." Será?
+**Pré-cabeçalho:** Testamento, doação, seguro: o que cada um deixa para trás.
+**Botão:** ATIVAR O LEMBRETE → [LINK DA LIVE 3]
+**Observação:** Data da live 3 a confirmar (Clínica de Miami).
+
+> A frase mais perigosa que eu escuto não é "eu não fiz nada". É "isso eu já resolvi".
+>
+> Se você fez testamento, doou um imóvel, tem seguro, previdência ou conta conjunta, a live de hoje é para você:
+>
+> **Já fiz testamento, doação ou seguro de vida: estou livre do inventário?**
+>
+> Vou passar por cada um, com o que resolve e o que não resolve. Você vai conhecer a dona Ivone, que fez tudo certinho no cartório, e o seu Roberto, que doou para proteger o filho e perdeu o controle do que era dele.
+>
+> É a última live antes do Seminário. Ative o lembrete:
+
+## E007 · AQUECIMENTO · 03/12 às 18:00 · Vídeo 3 · A conversa antes da virada
+
+**Assunto:** A conversa que ninguém puxa na sua casa
+**Pré-cabeçalho:** Os pais não falam. Os filhos têm vergonha. E o silêncio custa caro.
+**Botão:** ASSISTIR AO VÍDEO → [LINK DO VÍDEO 3]
+
+> Daqui a poucas semanas a sua família vai estar reunida. E é bem provável que ninguém toque no assunto.
+>
+> Os pais não falam para não preocupar os filhos. Os filhos não falam para não parecer interesseiros. E cada um imagina uma coisa diferente.
+>
+> O vídeo de hoje é o último antes do Seminário:
+>
+> **A conversa antes da virada do ano: o que acontece com a sua família quando ela não acontece.**
+>
+> Eu mostro os sinais de que uma família vai brigar, três perguntas para levar à mesa e três coisas para não dizer. Assista hoje, antes de segunda:
+
+## E008 · FALTAM 5 · 02/12 às 12:00 · Faltam 5 dias
+
+**Assunto:** Faltam 5 dias. Quantos sinais você tem?
+**Pré-cabeçalho:** Cinco sinais de que a sua família vai passar pelo inventário.
+**Botão:** GARANTIR MEU LUGAR NO GRUPO → grupo
+**Observação:** Cinco sinais do roteiro da live 3.
+
+> Faltam 5 dias para o Seminário. E eu quero te deixar cinco sinais. Conte quantos a sua família tem.
+>
+> 1. Tem imóvel no seu nome, no seu CPF.
+>
+> 2. Só você sabe onde estão as contas, as aplicações e as escrituras.
+>
+> 3. Há filhos de mais de um casamento, ou união estável sem registro.
+>
+> 4. Você tem um negócio e é o único que assina por ele.
+>
+> 5. Você já prometeu, de boca, algum bem para algum filho.
+>
+> Um já basta para a família passar pelo inventário. Mais de um costuma significar um inventário difícil. Mesmo com testamento, doação ou seguro.
+>
+> Anote o seu número e guarde. Na semana que vem eu te mostro o que fazer com ele. O link de cada noite sai no grupo:
+
+## E009 · FALTAM 4 · 03/12 às 12:00 · Faltam 4 dias
+
+**Assunto:** Faltam 4 dias. E quem mais vai assistir?
+**Pré-cabeçalho:** O convite mais importante desta semana é seu.
+**Botão:** GARANTIR MEU LUGAR NO GRUPO → grupo
+
+> Faltam 4 dias, e hoje eu não vim pedir que você assista. Vim pedir que você não assista sozinho.
+>
+> Quando um decide e o outro não sabe, a decisão para no meio do caminho. É a esposa que nunca viu o extrato. É o marido que não sabe a senha do banco. São os filhos que têm vergonha de perguntar.
+>
+> Faça hoje uma pergunta para quem vive com você: "Se eu faltar amanhã, você sabe o que fazer?"
+>
+> A resposta vai te dizer o tamanho do risco. E vai te mostrar por que essa pessoa precisa estar ao seu lado nos dias 7, 8 e 9.
+>
+> Mande este e-mail para ela e entrem juntos no grupo:
+
+## E010 · FALTAM 3 · 04/12 às 12:00 · Faltam 3 dias
+
+**Assunto:** Faltam 3 dias. O banco não vai esperar
+**Pré-cabeçalho:** A pergunta que toda família deveria responder antes.
+**Botão:** GARANTIR MEU LUGAR NO GRUPO → grupo
+
+> Quanto tempo a sua família consegue pagar as contas da casa sem um centavo do seu dinheiro? Um mês? Três?
+>
+> Quando alguém falta, o dinheiro não some. Mas ninguém mexe nele até o inventário dizer de quem é. E o condomínio, o IPTU, o plano de saúde e o remédio continuam chegando.
+>
+> Nem precisa ser o pior. Um AVC, um diagnóstico, e a família descobre que não pode assinar por você.
+>
+> Eu não escrevo isso para te assustar. Escrevo porque dá para organizar com você aqui, decidindo tudo.
+>
+> Faltam 3 dias. Segunda-feira, às 19h30, eu começo a te mostrar como. Confirme que você está no grupo:
+
+## E011 · FALTAM 2 · 05/12 às 12:00 · Faltam 2 dias
+
+**Assunto:** Faltam 2 dias. 2027 está logo ali
+**Pré-cabeçalho:** O que você comprou há 30 anos conta pelo que vale hoje.
+**Botão:** GARANTIR MEU LUGAR NO GRUPO → grupo
+**Observação:** Regra do valor de hoje (LC 227/2026) a conferir com a Dra. Elaine.
+
+> Sabe aquele apartamento que você comprou há trinta anos e que no Imposto de Renda ainda aparece baratinho? Para o imposto da herança, o que conta é quanto ele vale hoje.
+>
+> E a regra que vai valer para a sua família não é a de hoje. É a do dia em que você faltar.
+>
+> O ano está virando, os imóveis subiram e as regras estão mudando. Tudo isso aponta para o mesmo lado: deixar para depois não economiza nada. Só passa a conta para os filhos.
+>
+> Na primeira noite eu mostro essa conta numa família de verdade, do começo ao fim, em reais.
+>
+> Faltam 2 dias. O link sai no grupo:
+
+## E012 · FALTAM 1 · 06/12 às 12:00 · Falta 1 dia
+
+**Assunto:** É amanhã. Separe papel e caneta
+**Pré-cabeçalho:** Você vai anotar o número da sua família.
+**Botão:** ESTOU NO GRUPO → grupo
+
+> É amanhã, às 19h30, no YouTube.
+>
+> Na primeira noite você vai fazer um diagnóstico de quatro perguntas e anotar um número no papel: quanto o inventário levaria da sua família. Em reais.
+>
+> Deixe tudo pronto hoje:
+>
+> 📝 Papel e caneta à mão.
+>
+> 📺 TV ou computador: tem tela, exemplo e número.
+>
+> 👥 Quem decide com você, ao seu lado.
+>
+> Guarde esse papel depois. Você vai precisar dele na quarta-feira.
+>
+> O link chega pelo grupo. Confira agora se você já entrou:
+
+## E013 · CPL 1 · 07/12 às 12:00 · É hoje
+
+**Assunto:** É hoje, às 19h30, %FIRSTNAME%
+**Pré-cabeçalho:** A pergunta da noite: a sua família precisa disso?
+**Botão:** RECEBER O LINK NO GRUPO → grupo
+
+> É hoje. Às 19h30, no YouTube, começa o Seminário de Estruturação Patrimonial da Família.
+>
+> O tema da primeira noite: **será que a sua família precisa de estruturação patrimonial?**
+>
+> Vou te contar de três famílias que achavam que estava tudo certo. Vou fazer com você um diagnóstico de quatro perguntas. E vou abrir a conta do Rafael, o filho único que perdeu quase metade do que os pais construíram.
+>
+> Você vai sair com um número anotado: o da sua família. Papel e caneta, combinado?
+>
+> O link sai no grupo oficial, pouco antes de começar:
+
+## E014 · CPL 1 · 07/12 às 18:30 · Falta 1 hora
+
+**Assunto:** Falta 1 hora. Pegue papel e caneta
+**Pré-cabeçalho:** Às 19h30 você descobre o número da sua família.
+**Botão:** ENTRAR NO GRUPO E PEGAR O LINK → grupo
+
+> Falta 1 hora.
+>
+> Pegue papel e caneta, ligue a TV ou o computador e chame quem decide com você.
+>
+> Hoje você vai descobrir quanto o inventário levaria da sua família. Em reais.
+>
+> O link está no grupo:
+
+## E015 · CPL 1 · 07/12 às 19:30 · Começou
+
+**Assunto:** Começou: a primeira noite está no ar
+**Pré-cabeçalho:** Entre agora e fique até o fim, o número é seu.
+**Botão:** ENTRAR NO ENCONTRO → [LINK DO 1º ENCONTRO]
+
+> A primeira noite do Seminário começou.
+>
+> Se você faltasse hoje, o que aconteceria amanhã de manhã com tudo o que você construiu? É por essa pergunta que eu começo.
+>
+> Entre agora, com papel e caneta:
+
+## E016 · CPL 2 · 08/12 às 12:00 · É hoje
+
+**Assunto:** E se eu organizar, perco o controle?
+**Pré-cabeçalho:** É a pergunta que todo pai e toda mãe me fazem. Hoje eu respondo.
+**Botão:** RECEBER O LINK NO GRUPO → grupo
+
+> Ontem você viu o tamanho do problema. Hoje você vê o tamanho da solução.
+>
+> O tema da segunda noite: **como evitar o inventário e proteger o patrimônio da sua família.**
+>
+> Vou te mostrar o mesmo pai, o mesmo patrimônio e dois finais diferentes. E responder à pergunta que eu mais escuto: "se eu organizar em vida, eu perco o controle?".
+>
+> Não chegou a tempo ontem? Venha assim mesmo, eu faço uma revisão de dois minutos. E traga o papel com o seu número, ou anote hoje.
+>
+> Às 19h30, no YouTube. O link sai no grupo:
+
+## E017 · CPL 2 · 08/12 às 18:30 · Falta 1 hora
+
+**Assunto:** Falta 1 hora: o mesmo pai, dois finais
+**Pré-cabeçalho:** A diferença é uma decisão tomada em vida.
+**Botão:** ENTRAR NO GRUPO E PEGAR O LINK → grupo
+
+> Falta 1 hora para a segunda noite.
+>
+> Hoje eu te mostro como uma família evita o inventário e continua no controle de tudo o que construiu. Você compra, vende, aluga, recebe. A palavra final continua sendo sua.
+>
+> Deixe o papel de ontem por perto e chame quem decide com você. O link está no grupo:
+
+## E018 · CPL 2 · 08/12 às 19:30 · Começou
+
+**Assunto:** Começou: como evitar o inventário
+**Pré-cabeçalho:** A segunda noite está no ar. Entre agora.
+**Botão:** ENTRAR NO ENCONTRO → [LINK DO 2º ENCONTRO]
+
+> A segunda noite começou.
+>
+> Ontem, o problema. Hoje, o cofre da família: como guardar o que você construiu sem perder o controle de nada.
+>
+> Entre agora:
+
+## E019 · CPL 3 · 09/12 às 12:00 · É hoje
+
+**Assunto:** Hoje a ferramenta ganha nome
+**Pré-cabeçalho:** A terceira noite é a mais importante das três.
+**Botão:** RECEBER O LINK NO GRUPO → grupo
+
+> É a última noite, e a mais importante das três.
+>
+> Você já sabe o tamanho do problema. Já viu que dá para evitar o inventário com os pais no controle. E ficou a pergunta: que ferramenta é essa, como se monta e por onde a minha família começa?
+>
+> Hoje eu respondo às três. O tema: **a ferramenta que protege o seu patrimônio de vez.**
+>
+> Vou te mostrar para quem é e para quem não é, as três etapas e os três grupos de família. Pegue o papel com o seu número. Hoje ele vai fazer sentido.
+>
+> Às 19h30, no YouTube. O link sai no grupo:
+
+## E020 · CPL 3 · 09/12 às 18:30 · Falta 1 hora
+
+**Assunto:** Falta 1 hora para a noite mais importante
+**Pré-cabeçalho:** O nome da ferramenta, as etapas e como começar.
+**Botão:** ENTRAR NO GRUPO E PEGAR O LINK → grupo
+
+> Falta 1 hora.
+>
+> Hoje você conhece o nome da ferramenta, como ela se monta e como a sua família começa.
+>
+> Traga o papel com o seu número e quem decide com você. Se você só puder assistir a uma parte, assista do começo. O link está no grupo:
+
+## E021 · CPL 3 · 09/12 às 19:30 · Começou
+
+**Assunto:** Começou: a última noite está no ar
+**Pré-cabeçalho:** O nome da ferramenta sai logo no começo.
+**Botão:** ENTRAR NO ENCONTRO → [LINK DO 3º ENCONTRO]
+
+> A terceira e última noite começou.
+>
+> Logo nos primeiros minutos eu digo o nome da ferramenta. E depois, como ela se monta e por onde a sua família começa.
+>
+> Entre agora, com o papel do seu número:
+
+## E022 · CPL 3 · 09/12 às 20:30 · Abertura da Sessão · só com ordem
+
+**Assunto:** Como a sua família começa, %FIRSTNAME%
+**Pré-cabeçalho:** A Sessão de Viabilidade está aberta.
+**Botão:** QUERO A MINHA SESSÃO → [LINK DA SESSÃO]
+**Observação:** Só com ordem. Preço, escada de quinta a domingo e página da Hotmart a confirmar com o Arthur.
+
+> Você viu nas três noites: a etapa mais importante é a primeira. É ela que eu abri agora.
+>
+> **A Sessão de Viabilidade** é uma conversa com a sua família, pelo Zoom, de qualquer lugar do país. Olhamos o patrimônio, a família e os desejos, e você sai sabendo se a holding familiar é viável para vocês, qual caminho seguir e quanto custa cada passo. Antes de gastar com a estrutura.
+>
+> O valor: R$ 997 à vista ou 12x de R$ 97,14 no cartão. Também por Pix ou boleto, na Hotmart.
+>
+> **Está incluído:** a família inteira pode participar, a lista curta de documentos chega logo depois da compra, e o que você pagou é abatido se a família seguir para a próxima etapa.
+>
+> **Você começa sem risco:** sete dias para cancelar pela própria Hotmart. O valor volta se a equipe não ligar em até 2 dias úteis para marcar a Sessão, e volta também se a holding não for viável para a sua família.
+>
+> O carrinho fica aberto até domingo, 13/12, às 23h59. Pegue o papel com o seu número e compare. O patrimônio espera. A vida não espera.

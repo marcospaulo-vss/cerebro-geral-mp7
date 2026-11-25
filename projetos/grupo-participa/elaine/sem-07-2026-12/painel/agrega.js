@@ -1,4 +1,4 @@
-// [sem-07-2026-12] PAINEL · junta as tabelas do n8n num resumo SEM dado de pessoa (só contagens). Não envia nada.
+// [sem-07-2026-12] PAINEL · junta as tabelas do n8n num resumo de contagens. Do lead só o NOME, no Acontecendo agora (ordem do Marcos Paulo, 25/11). Não envia nada.
 const TAG = 'sem-07-2026-12', TESTE = '5521967011203';
 const T = (n) => { try { return $(n).all().map(i => i.json).filter(x => x && Object.keys(x).length); } catch (e) { return []; } };
 const norm = (t) => { t = String(t ?? '').replace(/\D/g, '').replace(/^0+/, ''); if (t.length === 10 || t.length === 11) t = '55' + t; if (t.length === 12 && t.startsWith('55') && '6789'.includes(t[4])) t = t.slice(0, 4) + '9' + t.slice(4); return t; };
@@ -11,6 +11,7 @@ const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads =
 const gsf = val('grupos_sf', []), nGru = {}; for (const g of gsf) { base[g.n] = { n: g.p, em: g.em }; nGru[g.c] = g.n; } if (link && link.c) link.para = nGru[link.c] || 'outro convite';
 const idade = (q) => q ? Math.round((Date.parse(agora.replace(' ', 'T') + 'Z') - Date.parse(q.replace(' ', 'T') + 'Z')) / 60000) : null;
 const NOMES = { 'api-00': ['Confirmação de inscrição', 'insc_u4'], 'api-00-grupo': ['Link do grupo', 'resposta ao botão'], 'api-00-pergunta': ['Você já entrou?', 'resposta ao botão'], 'api-00-entrei': ['Boas-vindas', 'resposta ao botão'], 'api-00-ainda': ['Link de novo', 'resposta ao botão'], 'api-00-sair': ['Saída confirmada', 'resposta ao botão'] };
+const NM = val('nomes', {}), HK = require('crypto'), quem8 = (t) => NM[HK.createHash('sha256').update('sem07' + String(t || '').replace(/\D/g, '').slice(-8)).digest('hex').slice(0, 10)] || '';
 const envTab = T('Envios'), cliTab = T('Cliques'), saiTab = T('Sairam'), gruTab = T('Grupo'), entTab = T('Entregas');
 const hora = (q) => String(q || '').slice(0, 13);
 function calc(comTeste) {
@@ -50,16 +51,16 @@ function calc(comTeste) {
   for (const e of entTab) if (ok(e.telefone)) { if (e.codigo === TAG + '-api-00') { B(e.quando, 1); if (e.status === 'ENTREGUE' || e.status === 'LIDA') B(e.quando, 2); if (e.status === 'LIDA') B(e.quando, 3); if (e.status === 'FALHOU') B(e.quando, 7); } B(e.quando, 8, Number(e.custo || 0)); }
   for (const t in tCli) B(new Date(tCli[t]).toISOString().slice(0, 16).replace('T', ' '), 4);
   for (const [h, n] of Object.entries(hE)) B(h, 5, n); for (const [h, n] of Object.entries(hS)) B(h, 6, n);
-  // acontecimentos (sem dado de pessoa)
+  // acontecimentos (5º campo: nome da pessoa, menos nos botões)
   const fd = [];
-  for (const e of entTab) if (ok(e.telefone)) { const c = String(e.codigo).replace(TAG + '-', ''); fd.push([e.quando, 'api', (NOMES[c]?.[0] || c) + ': ' + { ENTREGUE: 'entregue', LIDA: 'lida', PENDENTE: 'enviada', FALHOU: 'falhou' }[e.status], e.status === 'FALHOU']); }
+  for (const e of entTab) if (ok(e.telefone)) { const c = String(e.codigo).replace(TAG + '-', ''); fd.push([e.quando, 'api', (NOMES[c]?.[0] || c) + ': ' + { ENTREGUE: 'entregue', LIDA: 'lida', PENDENTE: 'enviada', FALHOU: 'falhou' }[e.status], e.status === 'FALHOU', quem8(e.telefone)]); }
   for (const c of cliTab) if (ok(c.telefone)) fd.push([c.quando, 'clique', { SEM07_GRUPO: 'Tocou em Entrar no grupo', SEM07_ENTREI: 'Tocou em Já entrei', SEM07_AINDA: 'Tocou em Ainda não', SEM07_SAIR: 'Tocou em Sair' }[c.botao] || 'Tocou num botão', c.botao === 'SEM07_SAIR']);
-  for (const x of gruTab) if (comTeste || (x.grupo !== 'TESTE' && norm(x.telefone) !== TESTE)) fd.push([x.quando, 'grupo', (equipe.has(norm(x.telefone)) ? 'Número da equipe ' : 'Pessoa ') + (x.evento === 'ENTROU' ? 'entrou no ' : 'saiu do ') + ((String(x.grupo).match(/#\d+/) || ['grupo'])[0]), x.evento !== 'ENTROU']);
-  for (const [q, o] of leads.ult || []) fd.push([q, 'insc', 'Nova inscrição' + (o ? ' · ' + o : ''), false]);
+  for (const x of gruTab) if (comTeste || (x.grupo !== 'TESTE' && norm(x.telefone) !== TESTE)) { const eq = equipe.has(norm(x.telefone)), nm = eq ? '' : quem8(x.telefone); fd.push([x.quando, 'grupo', (eq ? 'Número da equipe ' : nm ? '' : 'Número sem inscrição ') + (x.evento === 'ENTROU' ? 'entrou no ' : 'saiu do ') + ((String(x.grupo).match(/#\d+/) || ['grupo'])[0]), x.evento !== 'ENTROU', nm]); }
+  for (const [q, o, nm] of leads.ult || []) fd.push([q, 'insc', 'Nova inscrição' + (o ? ' · ' + o : ''), false, nm || '']);
   fd.sort((a, b) => a[0] < b[0] ? 1 : -1);
   return { insc, testes: leads.testes || 0, inscHoje: Object.entries(leads.horas || {}).reduce((a, [h, n]) => a + (h.startsWith(hoje) ? n : 0), 0), origens: Object.entries(leads.origens || {}).sort((a, b) => b[1] - a[1]).slice(0, 8),
     pecas: Object.values(pecas).map(o => ({ ...o, nome: NOMES[o.codigo]?.[0] || o.codigo, template: NOMES[o.codigo]?.[1] || '', custo: Math.round(o.custo * 100) / 100, mot: Object.entries(motP[o.codigo] || {}).sort((a, b) => b[1] - a[1]).slice(0, 4) })).sort((a, b) => a.codigo < b.codigo ? -1 : 1), tot: { ...tot, custo: Math.round(tot.custo * 100) / 100 }, tempo: { clique: med(dC), grupo: med(dG) }, porDia: Object.entries(Object.entries(leads.horas || {}).reduce((a, [h, n]) => { const d = h.slice(0, 10); a[d] = (a[d] || 0) + n; return a; }, {})).sort().slice(-15), envReal: envTab.filter(e => norm(e.telefone) !== TESTE).length, motivos: Object.entries(motivos).sort((a, b) => b[1] - a[1]).slice(0, 6),
-    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: fd.slice(0, 60), bh };
+    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: (() => { const n = {}; return fd.filter(f => (n[f[1]] = (n[f[1]] || 0) + 1) <= 40); })(), bh };
 }
 // agenda da planilha
 const L = plan.linhas || [], dt = (l) => { const [d, m, a] = String(l.data).split('/'); return a ? `${a}-${m}-${d} ${String(l.hora).slice(0, 5)}` : ''; };
@@ -84,7 +85,7 @@ if (saude.numero?.qualidade && saude.numero.qualidade !== 'HIGH') A('serio', `Qu
 if (saude.numero?.status === 'FLAGGED') A('atencao', 'O 1864 está sinalizado pela Meta (FLAGGED)', `Qualidade ${{ HIGH: 'alta', MEDIUM: 'média', LOW: 'baixa' }[saude.numero.qualidade] || '?'}, última mudança em ${String(saude.numero.desde || '').slice(8, 10)}/${String(saude.numero.desde || '').slice(5, 7)}.`);
 for (const p of real.pecas) if (p.env >= 20 && p.fal / p.env > 0.1) A('serio', `${p.nome}: ${Math.round(100 * p.fal / p.env)}% de falha`, `${p.fal} de ${p.env} mensagens`);
 for (const a of ac.automacoes || []) if (String(a.status) !== '1') A('atencao', `${a.nome} está desligada`, 'Ligue na aba E-mail.');
-if ((ac.semForm || []).length && (ac.automacoes || []).some(a => a.id === '654' && String(a.status) === '1')) A('critico', `E-mails ${ac.semForm.map(x => x.slice(-2)).join(' e ')} estão sem o link do formulário e a jornada está ligada`, 'Quem receber vê [LINK DO FORMULÁRIO] no botão.');
+if ((ac.semForm || []).length && (ac.automacoes || []).some(a => a.id === '654' && String(a.status) === '1')) A('critico', `E-mails ${ac.semForm.map(x => x.slice(-2)).join(' e ')} ainda citam o formulário no ActiveCampaign`, 'A versão nova, sem formulário, está em Aprovação. Saem a partir de 28/11.');
 { const a3 = (ac.automacoes || []).find(a => a.id === '653'), fl = a3 ? real.insc - a3.ent : 0; if (a3 && fl > 3) A('critico', `${fl} inscritos não entraram no e-mail de confirmação`, 'Eles se inscreveram antes da troca do gatilho para a lista da página (25/11, 10h16).'); }
 if (soltos.length) A('serio', `${soltos.length} disparo(s) de API sem linha na planilha: ${soltos.map(p => p.codigo).join(', ')}`, 'Ponha o código na coluna TEMPLATE / NÚMERO da linha do disparo.');
 const vivas = linhas.filter(l => !fim.has(l.status) && l.q && l.q >= agora), lim48 = brt(agoraMs + 48 * 3600e3), semAp = vivas.filter(l => l.q <= lim48 && l.rev.est !== 'APROVADO' && l.rev.est !== 'CANCELADO'), agNao = vivas.filter(l => /AGEND|PROGR/.test(l.status) && ['REPROVADO', 'AJUSTE', 'CANCELADO'].includes(l.rev.est));

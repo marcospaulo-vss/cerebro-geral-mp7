@@ -33,10 +33,20 @@ def versoes(api,ems):
     import hashlib
     h=lambda x:hashlib.sha1(json.dumps(x,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:10]
     return {**{k:{'v':h([v['txt'],v.get('img'),v['bot'],v.get('rod')]),'n':v['t']} for k,v in api.items()},**{e['cod']:{'v':h([e['assunto'],e['pre'],e['bot'],e['html']]),'n':e['nome']} for e in ems}}
+def copias():
+    # e-mails de disparo: o texto que está em Aprovação (pecas/fonte/disparos_email.py)
+    import sys, hashlib, importlib.util as u
+    sys.dont_write_bytecode=True; s=u.spec_from_file_location('disparos_email',P+'/pecas/fonte/disparos_email.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
+    c={k:{'assunto':m.P[k][4],'pre':m.P[k][5],'bot':m.P[k][6],'falta':'' if m.P[k][7]=='G' else m.P[k][7],'obs':m.OBS.get(k,''),'html':m.corpo(k)} for k in m.P}
+    return c,{k:hashlib.sha1(json.dumps([v['assunto'],v['pre'],v['bot'],v['html']],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
+def pendentes():
+    f=P+'/pecas/fonte/pendente_ac.json'
+    return json.load(open(f)) if os.path.exists(f) else []
 MODELOS=json.load(open(D+'/modelos.json'))
 def monta():
     em=emails()
     import sys; sys.path.insert(0,D); import conteudo
-    return {'conteudo':conteudo.monta(),'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
+    cp,vc=copias()
+    return {'copias':cp,'vc':vc,'pendAC':pendentes(),'conteudo':conteudo.monta(),'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
 if __name__=='__main__':
     f=monta(); print(len(json.dumps(f)),len(f['emails']),len(f['docs'])); [print(e['cod'],e['dia'],e['espera'],e['assunto'],'|',e['bot']) for e in f['emails']]

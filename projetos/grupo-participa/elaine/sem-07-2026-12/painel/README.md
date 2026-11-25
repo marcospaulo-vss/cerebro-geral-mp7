@@ -87,3 +87,9 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 **Antes do 1º disparo grande (CPL 1):** as entregas entram uma linha por mensagem na tabela do n8n. Com 10 mil ou mais por disparo é preciso trocar por contador agregado (log da Infobip por `bulkId`), senão pesa no n8n e no consolidador.
 
 **Próximas ondas:** mensagens do grupo (enviadas e lidas) e ligação/SMS, quando houver; entrar os outros projetos (ver [[automacao/painel-mensageria/README]]).
+
+## 25/11 tarde: nomes e e-mails em aprovação
+
+- **Acontecendo agora**: inscrição, API e grupo mostram só o nome (ordem do Marcos Paulo); botão não. Chave `nomes` na tabela do painel: resumo do fim do telefone → duas palavras do nome, nunca enviada à tela inteira. O resumo passa até 40 eventos de cada tipo. Teste (1203) não conta.
+- **E-mails de disparo** (`../pecas/fonte/disparos_email.py`) aparecem com prévia na Aprovação; a versão do texto entra no voto (`VC` em `revisao_lib.js`): mudou o texto, a aprovação cai.
+- `../pecas/fonte/pendente_ac.json`: e-mails do onboarding com versão nova que ainda não foi para o AC. `sobe-jornada.py` grava no AC só depois das 2 aprovações.

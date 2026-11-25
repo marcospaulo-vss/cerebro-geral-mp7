@@ -58,3 +58,9 @@ atualizado: 2026-11-25
 | 25/11 11h48 a 11h58 | Drive | Google Docs conectado: edição no mesmo arquivo testada e confirmada. 94 documentos de copy em branco (faltam 5 a 1 e CPL 1 a 3) em COPIES · DISPAROS e 9 roteiros em ROTEIROS; links na coluna COPY como "a escrever" | FEITO | R$ 0 |
 | 25/11 11h52 | Drive | 20h trocado por 19h30 nos documentos do onboarding (20 de 24; os outros 4 não citam horário) | FEITO | R$ 0 |
 | 25/11 11h57 | Painel | Peça com documento em branco segue "Sem copy"; "Mandar para revisão" troca o link para "abrir copy" | FEITO | R$ 0 |
+| 25/11 14h05 | E-mail | ERRO CORRIGIDO: o cartão escuro da confirmação (653) e dos e-mails 03 e 13 ainda dizia 20H; agora 19H30. A confirmação saiu com 20H no cartão e 19h30 no texto para 61 pessoas | FEITO | R$ 0 |
+| 25/11 14h10 | E-mail | 38 e-mails escritos com os roteiros (17 do onboarding, 6 das lives e vídeos, 5 de faltam 5 a 1, 10 dos CPLs 1 a 3), sem formulário; 34 documentos editados no mesmo arquivo e 6 novos na pasta 0 · AQUECIMENTO. Saíram números sem fonte (20% a 40%, 21%, 36,6%) | REVISÃO | R$ 0 |
+| 25/11 14h16 | Planilha | E-MAIL (21 linhas em REVISÃO, com assunto e copy), ONBOARDING (custo só do entregue R$ 4,08; NA FILA; observações e nomes), CONFIG, MATERIAIS e PAINEL (19h30) | FEITO | R$ 0 |
+| 25/11 14h22 | Painel | Nome da pessoa em inscrição, API e grupo; e-mails com prévia na Aprovação | FEITO | R$ 0 |
+| 25/11 14h22 | Grupo | Descrição: no SendFlow está "descrii". Texto novo, sem formulário, no documento GRUPO-00; nada aplicado. Grupo #3 aparece suspenso no SendFlow; grupo #4 criado | AGUARDA APROVAÇÃO | R$ 0 |
+| 25/11 14h20 | Coordenação | Peças da live 1 de hoje ficam com a sessão cerebro-geral-mp7-05 (pecas/fonte/live1) | FEITO | R$ 0 |

@@ -49,7 +49,7 @@ for (const p of pessoas) { const i = pos.get(p.k) ?? pos.get(p.em); const ligaca
   const grupo = !ult ? 'FORA' : ult.evento === 'ENTROU' ? 'DENTRO' : 'SAIU';
   const api = cods.filter(c => c.includes('-api-')).map(c => p.letra[c]).filter(Boolean), em = cods.filter(c => c.includes('-email-')).map(c => p.letra[c]).filter(Boolean);
   const n = (a, s) => a.filter(x => s.includes(x)).length; const A = [n(api, 'RLC'), n(api, 'LC'), n(api, 'C'), n(api, 'F')], E = [n(em, 'ERLC'), n(em, 'LC'), n(em, 'C')];
-  const saiu = sai.has(p.tel), teste = /^teste\b/i.test(p.nome);
+  const saiu = sai.has(p.tel), teste = /^teste\b/i.test(p.nome) || p.tel === TESTE;
   const podeApi = !p.tel || saiu || A[3] >= 2 || teste ? 'NÃO' : 'SIM', podeMail = !p.em || teste ? 'NÃO' : 'SIM';
   const prox = teste ? 'Teste: não contar' : grupo === 'DENTRO' ? 'Seguir pelo grupo' : podeApi === 'SIM' ? 'Convite do grupo por API' : podeMail === 'SIM' ? 'Convite do grupo por e-mail' : 'Ligação ou SMS';
   const x = env['api|' + p.tel], m = env['email|' + p.em], o = p.letra[TAG + '-api-00'];
@@ -76,14 +76,14 @@ if (res.length) ops.push({ op: 'gravar', id: ID, intervalo: `'RESUMO'!A26:G${25 
 ops.push({ op: 'gravar', id: ID, intervalo: "'RESUMO'!A3:A3", valores: [["'Atualizado em " + agora]] });
 // ONBOARDING (planilha de mensageria): métricas e custo por peça, sem os testes do 1203
 const ob = R('ONBOARDING atual'); const M = {}; const z = () => ({ p: '', e: 0, n: 0, a: 0, c: 0, f: 0, r: 0 });
-for (const e of ent.values()) { if (norm(e.telefone) === TESTE || !String(e.codigo).startsWith(TAG + '-api-00')) continue; const o = M[e.codigo] = M[e.codigo] || z(); o.e++; if (e.status === 'ENTREGUE' || e.status === 'LIDA') o.n++; if (e.status === 'LIDA') o.a++; if (e.status === 'FALHOU') o.f++; o.r += Number(e.custo || 0); if (!o.p || (e.quando && e.quando < o.p)) o.p = e.quando || ''; }
+for (const e of ent.values()) { if (norm(e.telefone) === TESTE || !String(e.codigo).startsWith(TAG + '-api-00')) continue; const o = M[e.codigo] = M[e.codigo] || z(); o.e++; if (e.status === 'ENTREGUE' || e.status === 'LIDA') o.n++; if (e.status === 'LIDA') o.a++; if (e.status === 'FALHOU') o.f++; if (e.status === 'ENTREGUE' || e.status === 'LIDA') o.r += Number(e.custo || 0); /* só o entregue é cobrado */ if (!o.p || (e.quando && e.quando < o.p)) o.p = e.quando || ''; }
 const bot = { SEM07_GRUPO: '', SEM07_SAIR: '', SEM07_ENTREI: '-pergunta', SEM07_AINDA: '-pergunta' }; const quem = {};
 for (const [t, l] of Object.entries(cl)) if (t !== TESTE) for (const b of new Set(l.map(x => x.botao))) if (b in bot) { const k = TAG + '-api-00' + bot[b]; (quem[k] = quem[k] || new Set()).add(t); }
 for (const [k, s] of Object.entries(quem)) { M[k] = M[k] || z(); M[k].c = s.size; }
 for (const c of ($('AC campanhas').first().json.campaigns || [])) { const k = String(c.id) === '3979' ? 'email-00' : ((String(c.name).match(/^\[sem-07-2026-12\].*?(email-\d+)/i) || [])[1] || '').toLowerCase(); if (!k) continue; const e = Number(c.send_amt || 0); if (!e) continue;
   const f = Number(c.hardbounces || 0) + Number(c.softbounces || 0); M[TAG + '-' + k] = { p: brt(c.sdate), e, n: e - f, a: Number(c.uniqueopens || 0), c: Number(c.subscriberclicks || c.uniquelinkclicks || 0), f, r: 0 }; }
 const num = (v) => String(v ?? '').replace(/\./g, '').replace(',', '.');
-ob.forEach((l, i) => { const o = M[l[0]]; if (!o) return; const v = [o.p, o.e, o.n, o.a, o.c, o.f, Math.round(o.r * 100) / 100]; const at = l.slice(11, 18);
+ob.forEach((l, i) => { const o = M[l[0]]; if (!o) return; const p0 = lim(l[11]); if (p0 && (!o.p || p0 < o.p)) o.p = p0; /* a leitura muda a hora na tabela: o 1º envio nunca anda para a frente */ const v = [o.p, o.e, o.n, o.a, o.c, o.f, Math.round(o.r * 100) / 100]; const at = l.slice(11, 18);
   if (v.some((x, j) => j === 0 ? lim(x) !== lim(at[0]) : Number(x) !== Number(num(at[j]) || 0))) ops.push({ op: 'gravar', id: MENS, intervalo: `'ONBOARDING'!L${25 + i}:R${25 + i}`, valores: [[q(v[0]), ...v.slice(1)]] });
   if (o.e > 0 && l[10] !== 'ENVIADO') ops.push({ op: 'gravar', id: MENS, intervalo: `'ONBOARDING'!K${25 + i}:K${25 + i}`, valores: [['ENVIADO']] }); });
 const real = linhas.filter(x => x.l[24] !== 'TESTE'); const ct = (f) => real.filter(f).length;
