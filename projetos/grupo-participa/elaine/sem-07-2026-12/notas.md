@@ -103,3 +103,5 @@ atualizado: 2026-11-25
 | 25/11 17h46 | API | Recuperação do grupo #1 (A001, api-50): 2 templates submetidos em Utilidade; envio autorizado assim que a Meta aprovar, com teste no 1203. Link do grupo novo e da live de hoje | AGENDADO | R$ 0 |
 | 25/11 17h47 | API | Onboarding: respostas dos botões Entrar no grupo e Já entrei falam da live de hoje até 21h e voltam sozinhas ao texto original | FEITO | R$ 0 |
 | 25/11 17h48 | N8N | 10 automações do Patrimônio Brasil pausadas por ordem do Marcos Paulo (nada apagado; basta reativar) | FEITO | R$ 0 |
+| 25/11 18h01 | API | Teste da api-50 no 1203: entregue às 18h01 | TESTE OK | R$ 0,08 |
+| 25/11 18h06 | API | A001 (api-50) Grupo novo enviada a 37 que entraram no #1 + 1203, template u2 Utilidade. 18h08: 30 entregues, 3 lidas, 6 sem confirmação, 1 bloqueado. u1 virou Marketing e não foi usada | ENVIADO | R$ 2,96 |
