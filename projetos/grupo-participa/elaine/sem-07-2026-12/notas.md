@@ -82,3 +82,4 @@ atualizado: 2026-11-25
 | 25/11 16h16 | API | Os 6 templates da live 1 aprovados em Utilidade | FEITO | R$ 0 |
 | 25/11 16h17 | API / E-mail | Live 1 PAUSADA por ordem do Marcos Paulo (link errado), antes de agendar. Conferido: 0 API e 0 e-mail a inscritos; campanhas 3997 a 3999 em rascunho; os 6 links curtos abrem o canal. Trava de pausa nos scripts | PAUSADO | R$ 0 |
 | 25/11 16h19 | API / E-mail | Link da live 1 recebido do Marcos Paulo e conferido (título do tema, canal Elaine Montenegro, 19h30, não listada). 6 links curtos trocados e conferidos. Testes: 3 APIs no 1203 e 3 e-mails a marcospaulo@. Inscritos: nada enviado; trava de pausa segue ligada | TESTE OK | R$ 0,24 |
+| 25/11 16h31 | E-mail | Visual novo (logo e foto) do email-18 e do 19, pedido na outra aba: texto e links conferidos, teste só para marcospaulo@ em rascunhos separados. A versão anterior segue guardada. Inscritos: nada | TESTE OK | R$ 0 |
