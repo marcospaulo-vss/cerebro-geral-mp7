@@ -54,3 +54,4 @@ atualizado: 2026-11-25
 | 25/11 10h58 | E-mail | Prévias dos 17 e-mails traziam texto de outro evento (24 a 26 de agosto, Curso Nacional de Holding); limpas antes do 1º envio da jornada | FEITO | R$ 0 |
 | 25/11 11h02 | API | insc_u4 (19h30) APROVADO em Utilidade; teste no 1203 ENTREGUE; no onboarding desde 11h03 | TESTE OK | R$ 0,08 |
 | 25/11 11h15 | Painel | v7: Aprovação em caminho por canal, aba Conteúdo (pauta, 9 roteiros, encontros, oferta, público, prazos), Materiais organizados, grupos em até 9 min com botão de atualizar. Testado em computador e celular, limpo | FEITO | R$ 0 |
+| 25/11 11h36 a 11h39 | E-mail | Confirmação (653) enviada aos 39 inscritos que ficaram de fora, por ordem do Marcos Paulo (1 de teste e 38), 39 de 39 na automação, 52 enviados no total. Conferido antes: 19h30, prévia limpa, sem repetir. Jornada (654) não incluída: aguarda ordem | ENVIADO | R$ 0 |
