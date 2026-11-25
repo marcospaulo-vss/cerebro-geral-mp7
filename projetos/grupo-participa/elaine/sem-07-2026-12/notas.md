@@ -100,3 +100,6 @@ atualizado: 2026-11-25
 | 25/11 17h36 | API | Infobip não agenda na nossa conta: `options.schedule.sendAt` dá "Unknown property" no validador e as rotas de bulks dão 404 | FEITO | R$ 0 |
 | 25/11 17h39 | API | api-16 (18h30) e api-17 (19h30) agendadas no n8n (7CTzoM3QYC4hIiGz), lista refeita na hora, teste no 1203 às 18h25 e 19h25; ensaio entregue no 1203, lista de 66. Mac só vigia e é reserva | AGENDADO | R$ 0,08 |
 | 25/11 17h45 | API / E-mail | Contra duplicidade (ordem do Marcos Paulo): reserva automática do Mac retirada; conferido 1 agendamento por peça (AC 4006 e 4007, n8n 7CTzoM3QYC4hIiGz), 0 enviados | FEITO | R$ 0 |
+| 25/11 17h46 | API | Recuperação do grupo #1 (A001, api-50): 2 templates submetidos em Utilidade; envio autorizado assim que a Meta aprovar, com teste no 1203. Link do grupo novo e da live de hoje | AGENDADO | R$ 0 |
+| 25/11 17h47 | API | Onboarding: respostas dos botões Entrar no grupo e Já entrei falam da live de hoje até 21h e voltam sozinhas ao texto original | FEITO | R$ 0 |
+| 25/11 17h48 | N8N | 10 automações do Patrimônio Brasil pausadas por ordem do Marcos Paulo (nada apagado; basta reativar) | FEITO | R$ 0 |
