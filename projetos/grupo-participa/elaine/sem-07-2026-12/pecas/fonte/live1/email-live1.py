@@ -1,6 +1,7 @@
 """E-mails da live 1 no AC: rascunho (lista 732), teste só para marcospaulo@ e envio. Uso: python3 -I email-live1.py <email-NN> --rascunho | --teste | --envio"""
 import csv, json, os, sys, time, urllib.parse, urllib.request
 sys.dont_write_bytecode = True; cod, modo = sys.argv[1:3]; D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D); sys.argv = ['x']; import pecas as P, links as L
+if modo != '--contar' and os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')): sys.exit('PAUSADO pelo Marcos Paulo: nada sai')
 C = os.path.expanduser('~/.config/activecampaign/'); U = open(C + 'base_url').read().strip().rstrip('/'); K = open(C + 'api_key').read().strip(); IDS = os.path.expanduser('~/.local/share/sem-07/ac-live1.json')
 os.makedirs(os.path.dirname(IDS), exist_ok=True); I = json.load(open(IDS)) if os.path.exists(IDS) else {}; q, ass, pre, _, _ = P.EMAIL[cod]
 def v3(m, r, b=None): return json.loads(urllib.request.urlopen(urllib.request.Request(U + '/api/3/' + r, method=m, data=json.dumps(b).encode() if b else None, headers={'Api-Token': K, 'Content-Type': 'application/json'}), timeout=90).read())

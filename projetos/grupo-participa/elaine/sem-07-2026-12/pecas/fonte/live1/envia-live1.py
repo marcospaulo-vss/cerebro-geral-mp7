@@ -2,6 +2,7 @@
 Uso (da raiz do repo): python3 -I envia-live1.py <api-NN> --contar | --teste | --envio"""
 import json, os, re, subprocess, sys, time, urllib.request
 sys.dont_write_bytecode = True; cod, modo = sys.argv[1:3]; D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D); sys.argv = ['x']; import pecas as P, links as L
+if modo != '--contar' and os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')): sys.exit('PAUSADO pelo Marcos Paulo: nada sai')
 IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']; ler = lambda f: open(os.path.expanduser(f)).read().strip(); FROM, TESTE = ler('~/.config/infobip/remetente_1864'), re.sub(r'\D', '', ler('~/.config/infobip/teste_1203'))
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}; NK = ler('~/.config/n8n/api_key')
 ART = {'api-15': 'hoje', 'api-16': '1hora', 'api-17': 'comecou'}[cod]; BULK = f'sem-07-2026-12-{cod}'; IMG = f'https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/sem_07_live1_{ART}.jpg'
