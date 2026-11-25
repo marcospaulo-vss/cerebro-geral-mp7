@@ -1,7 +1,7 @@
 """Quem recebeu cada disparo do Seminário 07/12: CSV por peça (nome, e-mail, número, canal, recebeu, situação, dia, tema) e, com --planilha, os números na linha da peça.
 Só lê Infobip, n8n e AC; não envia nada. O CSV tem dado de lead: sai em ~/Downloads/sem-07-recebidos (fora do git). Rodar da raiz do repo.
 Uso: python3 -I recebidos.py <api-NN | email-NN> "<tema>" [--planilha] [--campanha <id do AC>]"""
-import csv, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
+import calendar, csv, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
 TAG, LEADS, MENS = 'sem-07-2026-12', '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE'
 # código do disparo → ID DA PEÇA (coluna Y): cadastrar aqui a cada disparo novo
 ID = {'api-15': 'A015', 'api-16': 'A016', 'api-17': 'A017', 'email-17': 'E002', 'email-18': 'E031', 'email-19': 'E032'}
@@ -40,11 +40,17 @@ if cod.startswith('api'):
             if t not in ult or rank.get(x['status'], 0) >= rank.get(ult[t]['status'], 0): ult[t] = x
         cur = d.get('nextCursor')
         if not cur: break
+    # quem foi enviado e ainda não teve retorno não está na tabela do n8n: vem do log da Infobip (guarda cerca de 48 h)
+    mapa = {'PENDING': 'PENDENTE', 'DELIVERED': 'ENTREGUE', 'SEEN': 'LIDA'}
+    for x in get(os.environ['INFOBIP_BASE_URL'] + f'/whatsapp/2/logs?limit=1000&bulkId={alvo}', {'Authorization': 'App ' + os.environ['INFOBIP_API_KEY']}).get('results', []):
+        t = norm(x.get('destination') or x.get('to')); g = mapa.get(x['status']['groupName'], 'FALHOU')
+        if x.get('bulkId') == alvo and t and t != TESTE and (t not in ult or rank[g] > rank.get(ult[t]['status'], 0)):
+            er = (x.get('error') or {}).get('name') or ''; ult[t] = {'status': g, 'motivo': er if g == 'FALHOU' else '', 'quando': time.strftime('%Y-%m-%d %H:%M', time.localtime(calendar.timegm(time.strptime(x['sentAt'][:19], '%Y-%m-%dT%H:%M:%S')))) if x.get('sentAt') else '', 'custo': float((x.get('price') or {}).get('pricePerMessage') or 0)}
     for t, x in ult.items():
         rec = x['status'] in ('ENTREGUE', 'LIDA'); n['env'] += 1; n['ent'] += rec; n['lid'] += x['status'] == 'LIDA'; n['fal'] += x['status'] == 'FALHOU'; n['custo'] += float(x.get('custo') or 0) if rec else 0
         p = por_tel.get(t)
         if not p: fora += 1; p = {'nome': '', 'email': '', 'numero': t}
-        linhas.append([p['nome'], p['email'], t, 'API', 'SIM' if rec else 'NÃO', x['status'] + (f" ({x['motivo']})" if x.get('motivo') else ''), br(x['quando']), tema])
+        linhas.append([p['nome'], p['email'], t, 'API', 'SIM' if rec else 'SEM CONFIRMAÇÃO' if x['status'] == 'PENDENTE' else 'NÃO', x['status'] + (f" ({x['motivo']})" if x.get('motivo') else ''), br(x['quando']), tema])
 else:
     C = os.path.expanduser('~/.config/activecampaign/'); B = open(C + 'base_url').read().strip().rstrip('/'); H = {'Api-Token': open(C + 'api_key').read().strip()}
     cid = sys.argv[sys.argv.index('--campanha') + 1] if '--campanha' in sys.argv else ''
