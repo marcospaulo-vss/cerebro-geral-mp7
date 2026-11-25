@@ -87,3 +87,4 @@ atualizado: 2026-11-25
 | 25/11 16h39 | API | api-15 "Hoje" (hoje_u1, Utilidade, 1864) enviada a 63 inscritos + 1203, por ordem do Marcos Paulo. 16h46: 51 entregues, 2 lidas, 11 sem confirmação, 1 falha (EC_DEVICE_REPRODUCTION_ERROR) | ENVIADO | R$ 4,08 |
 | 25/11 16h39 | E-mail | email-17 "Hoje: para quem vai a sua casa?" (campanha 4003, botão novo) enviado a 67 da lista 732: 66 sem devolução, 1 devolvido. 5 da lista não estão nos Leads (3 internos); 1 inscrito dos Leads não estava na lista | ENVIADO | R$ 0 |
 | 25/11 16h39 | API / E-mail | Agendados 18h30 (api-16, email-18 visual novo) e 19h30 (api-17 arte v2, email-19 visual novo), teste 5 min antes. Sai do Mac (agenda-live1.py, caffeinate) | AGENDADO | ~R$ 10 |
+| 25/11 17h08 | Drive | CSVs da api-15 e do email-17 na pasta LISTAS (restrita: Marcos Paulo e conta da Isabela) e na aba LISTAS | FEITO | R$ 0 |
