@@ -7,7 +7,7 @@ let p; try { p = JSON.parse(b.dados || '{}'); } catch (e) { return sai({ erro: '
 const acao = String(p.decisao || ''), obs = String(p.obs ?? '').replace(/[\u0000-\u0009\u000b-\u001f<>]/g, ' ').trim().replace(/^[=+@\-]+/, '').slice(0, 600), cod = String(p.cod || '').slice(0, 40);
 const pode = { APROVADO: ['admin', 'revisor'], AJUSTE: ['admin', 'revisor'], REPROVADO: ['admin', 'revisor'], CANCELADO: ['admin', 'revisor'], REABERTO: ['admin', 'revisor'], ENVIADA: ['admin', 'editor'], AJUSTADO: ['admin', 'editor'], 'COMENTÁRIO': ['admin', 'editor', 'revisor'] }[acao];
 if (!pode) return sai({ erro: 'decisão desconhecida' });
-if (!pode.includes(eu.papel)) return sai({ erro: 'Seu acesso não permite esta decisão. Peça ao administrador.' });
+if (!pode.some(x => String(eu.papel).split('-').includes(x))) return sai({ erro: 'Seu acesso não permite esta decisão. Peça ao administrador.' });
 if (['AJUSTE', 'REPROVADO', 'CANCELADO', 'COMENTÁRIO'].includes(acao) && obs.length < 3) return sai({ erro: 'Escreva a observação: o que precisa mudar ou por quê.' });
 const l = $('Qual linha').first().json.l, onb = ONB[cod]; if (!l && !onb) return sai({ erro: 'Não achei esta peça. Atualize a página.' });
 let st = '', versao, mat = true, canal = 'ONBOARDING', fase = 'ONBOARDING', quando = '', peca;

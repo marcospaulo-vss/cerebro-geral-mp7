@@ -60,7 +60,7 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 
 ## v6 (24/11): aprovação, canais e materiais
 
-- **Aprovação**: histórico só de acréscimo na tabela `sem_07_revisao` (sQ0vVFrDOqkN21bw); o estado é recalculado em `revisao_lib.js` (usado por `agrega.js` e `revisar.js`). Aprovada = 2 pessoas diferentes com papel admin ou revisor. Cada voto guarda a versão da peça (nome, data, hora, copy, arte, texto, link, template ou assunto): mudou, a aprovação cai. Mudança DENTRO do documento do Drive não é percebida.
+- **Aprovação**: histórico só de acréscimo na tabela `sem_07_revisao` (sQ0vVFrDOqkN21bw); o estado é recalculado em `revisao_lib.js` (usado por `agrega.js` e `revisar.js`). Aprovada = 2 pessoas diferentes com papel admin, revisor ou `editor-revisor` (edita e aprova, desde 25/11). Cada voto guarda a versão da peça (nome, data, hora, copy, arte, texto, link, template ou assunto): mudou, a aprovação cai. Mudança DENTRO do documento do Drive não é percebida.
 - A decisão relê a linha da planilha antes de valer, grava H, Z e AA e acrescenta na aba REVISÃO. Não cancela nada nas ferramentas: peça AGENDADA não pode ser cancelada pelo painel. Onboarding também entra (só histórico).
 - Chave da peça: coluna Y (ID DA PEÇA). Linha nova à mão sem ID usa canal#linha.
 - Canais: `abaCanal` e `fluxoPeca` servem E-mail, Grupos, Ligação e SMS. Grupos antigos: AC (situação) e AD (link); linha com PÚBLICO contendo "antig" é envio real aos antigos.

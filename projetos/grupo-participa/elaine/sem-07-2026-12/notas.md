@@ -78,3 +78,4 @@ atualizado: 2026-11-25
 | 25/11 15h49 | E-mail | Teste dos 3 e-mails da live 1 só para marcospaulo@ (campanhas 3997, 3998 e 3999, rascunho, lista 732) | TESTE OK | R$ 0 |
 | 25/11 15h51 | API | Teste da api-15 no 1203: ENTREGUE. Botão abre o canal até o link da live chegar. Inscritos: nada enviado (62 na lista) | TESTE OK | R$ 0,08 |
 | 25/11 15h52 | API | Arte da api-17 refeita (v2) pelo AJUSTE "imagem"; aguarda aprovação. 6 links curtos criados em o.guardioesdolegado.com.br | REVISÃO | R$ 0 |
+| 25/11 15h35 | Painel | Acesso da Ana Vieira criado (edita e aprova, perfil novo `editor-revisor`), convite enviado por e-mail (link de 1 hora) e edição nas pastas COPIES · DISPAROS e COPIES · ONBOARDING. Ordem do Marcos Paulo | FEITO | R$ 0 |

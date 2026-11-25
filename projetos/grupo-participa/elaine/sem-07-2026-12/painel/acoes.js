@@ -2,7 +2,7 @@
 // Ações do painel: posição dos cartões, disparo (linha da planilha) e lista. Nunca envia mensagem e nunca marca ENVIADO.
 const agora = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' '), dmy = agora.slice(8, 10) + '/' + agora.slice(5, 7) + '/' + agora.slice(0, 4) + ' ' + agora.slice(11);
 const sai = (o) => [{ json: { tipo: 'erro', resp: o } }];
-if (!eu) return sai({ erro: 'sessao' }); if (b.acao === 'reler') return [{ json: { tipo: 'reler', chave: 'forca', valor: '1', quando: String(Date.now()), resp: { ok: true, msg: 'Relendo agora. A planilha leva 1 minuto; os grupos, até 3.' } } }]; if (!['admin', 'editor'].includes(eu.papel)) return sai({ erro: 'Seu acesso é só de leitura.' });
+if (!eu) return sai({ erro: 'sessao' }); if (b.acao === 'reler') return [{ json: { tipo: 'reler', chave: 'forca', valor: '1', quando: String(Date.now()), resp: { ok: true, msg: 'Relendo agora. A planilha leva 1 minuto; os grupos, até 3.' } } }]; if (!['admin', 'editor', 'editor-revisor'].includes(eu.papel)) return sai({ erro: 'Seu acesso é só de leitura.' });
 let p; try { p = JSON.parse(b.dados || '{}'); } catch (e) { return sai({ erro: 'dados inválidos' }); }
 const tx = (v, n = 120) => String(v ?? '').replace(/[\u0000-\u001f<>]/g, ' ').trim().replace(/^[=+@\-]+/, '').slice(0, n), url = (v) => { v = String(v ?? '').trim(); return !v ? '' : /^https:\/\/[^\s"'<>]+$/.test(v) ? v.slice(0, 400) : null; };
 const M = '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE', G = (intervalo, valores) => ({ op: 'gravar', id: M, intervalo, valores });
