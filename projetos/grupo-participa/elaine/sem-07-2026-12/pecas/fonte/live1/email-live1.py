@@ -9,10 +9,7 @@ def v1(a, d): return json.load(urllib.request.urlopen(urllib.request.Request(f'{
 if cod not in I:
     m = v1('message_add', {'format': 'html', 'subject': ass, 'fromemail': 'apoio@advmais.com', 'fromname': 'Elaine Montenegro', 'reply2': 'apoio@advmais.com', 'priority': '3', 'charset': 'utf-8', 'encoding': 'quoted-printable', 'htmlconstructor': 'editor', 'html': P.corpo(cod), 'textconstructor': 'external', 'preheader_text': pre, 'p[732]': '732'})['id']
     v3('PUT', f'messages/{m}', {'message': {'preheader_text': pre}})
-    NOME = f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}'
-    def existe(): return [x for x in v3('GET', 'campaigns?limit=10&orders[id]=DESC')['campaigns'] if x['name'] == NOME]
-    assert not existe(), 'já existe campanha com este nome: conferir no AC'
-    try: r = v1('campaign_create', {'type': 'single', 'name': f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}', 'status': '0', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': '2026-11-25 23:59:00', 'p[732]': '732', f'm[{m}]': '100'})
+    r = v1('campaign_create', {'type': 'single', 'name': f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}', 'status': '0', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': '2026-11-25 23:59:00', 'p[732]': '732', f'm[{m}]': '100'})
     assert r.get('id'), r; I[cod] = [r['id'], m]; json.dump(I, open(IDS, 'w'))
 cid, mid = I[cod]; m = v3('GET', f'messages/{mid}')['message']; c = v3('GET', f'campaigns/{cid}')['campaign']
 print(cod, 'campanha', cid, 'status', c['status'], '|', m['subject'], '|', m['preheader_text'], '|', m['fromname'], m['fromemail'], '| link ok' if P.SLUG[cod] in m['html'] else '| SEM LINK', '| 20h!' if '20h' in m['html'] else '')
@@ -26,7 +23,11 @@ if modo == '--envio':
     with open(f'{O}/foto-{cod}.csv', 'w', encoding='utf-8-sig', newline='') as f: w = csv.writer(f); w.writerow(['email']); w.writerows([e] for e in foto)
     trava = os.path.expanduser(f'~/.local/share/sem-07/{cod}.enviado')
     with open(trava, 'x') as f: f.write(time.strftime('%F %T'))  # não deixa enviar duas vezes
-    r = v1('campaign_create', {'type': 'single', 'name': f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}', 'status': '1', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': time.strftime('%Y-%m-%d %H:%M:%S'), 'p[732]': '732', f'm[{mid}]': '100'})
+    NOME = f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}'
+    def existe(): return [x for x in v3('GET', 'campaigns?limit=10&orders[id]=DESC')['campaigns'] if x['name'] == NOME]
+    assert not existe(), 'já existe campanha com este nome: conferir no AC'
+    try:
+        r = v1('campaign_create', {'type': 'single', 'name': f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}', 'status': '1', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': time.strftime('%Y-%m-%d %H:%M:%S'), 'p[732]': '732', f'm[{mid}]': '100'})
     except Exception as x:  # o AC às vezes estoura o tempo: confere se criou, nunca repete às cegas
         time.sleep(20); e = existe(); r = {'id': e[0]['id'], 'result_message': f'criada apesar do erro {x!r}'} if e else {'erro': repr(x)}
     assert r.get('id'), r; print('lista congelada', len(foto), '| campanha', r['id'], r.get('result_message'))
