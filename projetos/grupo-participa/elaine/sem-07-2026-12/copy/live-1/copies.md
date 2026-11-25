@@ -73,7 +73,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 **Assunto:** Hoje: para quem vai a sua casa?
 **Pré-cabeçalho:** Não é você quem decide. É a lei, se nada estiver organizado.
-**Botão:** ABRIR A LIVE E COMENTAR EU VOU → [LINK]
+**Botão:** ABRIR A LIVE E COMENTAR EU VOU → https://o.guardioesdolegado.com.br/para-quem-vai-e
 
 > Se você faltasse hoje à noite, para quem iria a sua casa?
 >
@@ -91,7 +91,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 **Assunto:** Falta 1 hora. Chame quem decide com você
 **Pré-cabeçalho:** A casa era da Lúcia em todo almoço de domingo. No papel, não.
-**Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK]
+**Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → https://o.guardioesdolegado.com.br/falta-pouco-e
 
 > Falta 1 hora para a nossa live.
 >
@@ -107,7 +107,7 @@ Botões: Abrir a live (link) e Sair. Rodapé: "Para parar de receber mensagens, 
 
 **Assunto:** Começou: a lei decide ou você decide?
 **Pré-cabeçalho:** A live está no ar. Entre agora e fique até o fim.
-**Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK]
+**Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → https://o.guardioesdolegado.com.br/ja-comecou-e
 
 > A live começou.
 >

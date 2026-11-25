@@ -4,8 +4,9 @@ import os, sys, html
 sys.dont_write_bytecode = True
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(D, '..')); import visual as V
 arg = lambda n, d: sys.argv[sys.argv.index(n) + 1] if n in sys.argv else d
-H, U = arg('--hora', '19h30'), arg('--link', '[LINK]')
+H, U = arg('--hora', '19h30'), arg('--link', '')
 BASE_URL = 'https://o.guardioesdolegado.com.br/'  # domínio da Elaine no Switchy
+SLUG = {'api-15': 'para-quem-vai-ap', 'api-16': 'falta-pouco-ap', 'api-17': 'ja-comecou-ap', 'email-17': 'para-quem-vai-e', 'email-18': 'falta-pouco-e', 'email-19': 'ja-comecou-e'}
 TEMA = 'Para quem vai o que você construiu? O que a lei decide quando você não decide'
 OI = 'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'
 # código: (quando, texto u1, texto u2 reserva). Botões: URL "Abrir a live" e resposta rápida "Sair" (payload SEM07_SAIR)
@@ -30,9 +31,9 @@ EMAIL = {
   'A live começou.', 'A lei não conversa. A lei aplica. E aplica a mesma regra para a sua família e para a família do vizinho.', 'Entre agora para ver o que ela faz com a casa, o dinheiro e os imóveis de quem não deixou nada organizado. E fique até o fim.', 'Entre e <b>comente CHEGUEI</b>:']),
 }
 q = lambda t: html.escape(t, quote=False).replace('&lt;b&gt;', '<b>').replace('&lt;/b&gt;', '</b>')
-pronto = '[' not in H + U
+pronto = '[' not in H
 def corpo(c):
-    _, a, pre, b, ps = EMAIL[c]; link = html.escape(U) if U.startswith('http') else '#'
+    _, a, pre, b, ps = EMAIL[c]; link = BASE_URL + SLUG[c]
     return V.pagina(q(a), q(pre), V.p('Olá, %FIRSTNAME%,') + ''.join(V.p(q(t)) for t in ps) + V.botao(link, b, int(c[-2:])), True)
 if __name__ == '__main__':
     proibidas = ('holding', 'blindagem', ' aula', 'replay', 'professor', 'ao vivo')
@@ -43,5 +44,5 @@ if __name__ == '__main__':
     for c, (q_, a, pre, b, ps) in EMAIL.items():
         assert len(a) <= 50 and len(pre) <= 90 and not any(p in (a + pre + ' '.join(ps)).lower() for p in proibidas), c
         open(f'{o}/html/{c}.html', 'w').write(corpo(c))
-        md += [f'## {c} · {q_}', '', f'**Assunto:** {a}', f'**Pré-cabeçalho:** {pre}', f'**Botão:** {b} → {U}', '', *sum(([f'> {t.replace("<b>", "**").replace("</b>", "**")}', '>'] for t in ps), [])[:-1], '']
+        md += [f'## {c} · {q_}', '', f'**Assunto:** {a}', f'**Pré-cabeçalho:** {pre}', f'**Botão:** {b} → {BASE_URL + SLUG[c]}', '', *sum(([f'> {t.replace("<b>", "**").replace("</b>", "**")}', '>'] for t in ps), [])[:-1], '']
     open(o + '/copies.md', 'w').write('\n'.join(md)); print('6 peças', 'PRONTO' if pronto else 'FALTA HORA/LINK')

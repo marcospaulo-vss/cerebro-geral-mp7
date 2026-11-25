@@ -74,3 +74,7 @@ atualizado: 2026-11-25
 | 25/11 15h08 | Gatilho | Correção: o gatilho do perfil saiu de novo da configuração às 14h41 (o arquivo é regravado por fora; autor não confirmado). Valem só os dois do repositório (pedido e envio), que só subiram para o GitHub às 15h08 | PENDENTE (perfil) | R$ 0 |
 | 25/11 15h08 | Planilha | Coluna LINK DA ARTE das APIs da live 1 (linhas 21 a 23) trocada para o Drive | FEITO | R$ 0 |
 | 25/11 15h20 | Aquecimento | Lives às 19h30 (Marcos Paulo): mensagens às 16h, 18h30 e 19h30. Etapas separadas AQUECIMENTO 1 a 6 (live 1, vídeo 1, live 2, vídeo 2, live 3, vídeo 3) na planilha (API 21 a 32, E-MAIL 8 a 19, GRUPO 11 a 22), na Aprovação e nos Disparos, com cores alternadas. 15 documentos com 19h30 e prévia nova. LIVES 9 a 11 com 19h30. Nada submetido, agendado nem enviado | FEITO | R$ 0 |
+| 25/11 15h46 | API | Copies das 6 peças aprovadas pelo Marcos Paulo, com ordem de enviar e testar. 6 templates da live 1 submetidos no 1864; hoje_u1 APROVADO em Utilidade às 15h50, os outros em análise | FEITO | R$ 0 |
+| 25/11 15h49 | E-mail | Teste dos 3 e-mails da live 1 só para marcospaulo@ (campanhas 3997, 3998 e 3999, rascunho, lista 732) | TESTE OK | R$ 0 |
+| 25/11 15h51 | API | Teste da api-15 no 1203: ENTREGUE. Botão abre o canal até o link da live chegar. Inscritos: nada enviado (62 na lista) | TESTE OK | R$ 0,08 |
+| 25/11 15h52 | API | Arte da api-17 refeita (v2) pelo AJUSTE "imagem"; aguarda aprovação. 6 links curtos criados em o.guardioesdolegado.com.br | REVISÃO | R$ 0 |
