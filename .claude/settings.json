@@ -141,11 +141,22 @@
         ]
       },
       {
-        "matcher": "Bash|mcp__.*(sendflow|Sendflow|Send_Flow|activecampaign|ActiveCampaign|unnichat).*",
+        "matcher": "Bash|mcp__.*(sendflow|Sendflow|Send_Flow|activecampaign|ActiveCampaign|unnichat|manychat).*",
         "hooks": [
           {
             "type": "command",
             "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/envio-planilha.js\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/pedido-envio.js\"",
             "timeout": 5
           }
         ]
