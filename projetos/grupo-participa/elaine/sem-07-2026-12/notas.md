@@ -71,3 +71,5 @@ atualizado: 2026-11-25
 | 25/11 14h40 a 15h00 | Drive | Documentos no modelo novo (sem ficha, tema e cuidados; com link, prévia, gancho e modelo): 129 refeitos no mesmo arquivo e 25 novos. Prévias em `pecas/fonte/previas.py` (gist do evento). 12 artes convertidas por engano em documento e o documento de teste foram para a pasta APAGAR do evento | FEITO | R$ 0 |
 | 25/11 14h55 | Planilha | AQUECIMENTO: API linhas 24 a 32 (A018 a A062, api-18 a api-26), E-MAIL 12 a 18 (E033 a E036 novos), GRUPO 11 a 22 (G105 a G116). Tudo em REVISÃO, sem link e horário; nada agendado | REVISÃO | R$ 0 |
 | 25/11 15h03 | Painel | Subjanela do dia no topo da Visão geral (tema, tipo, roteiro e disparos), cartões dos próximos dias, prévia de API e grupo na Aprovação, só grupos #1 e #2 | FEITO | R$ 0 |
+| 25/11 15h08 | Gatilho | Correção: o gatilho do perfil saiu de novo da configuração às 14h41 (o arquivo é regravado por fora; autor não confirmado). Valem só os dois do repositório (pedido e envio), que só subiram para o GitHub às 15h08 | PENDENTE (perfil) | R$ 0 |
+| 25/11 15h08 | Planilha | Coluna LINK DA ARTE das APIs da live 1 (linhas 21 a 23) trocada para o Drive | FEITO | R$ 0 |

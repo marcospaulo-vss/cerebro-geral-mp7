@@ -94,3 +94,7 @@ Pauta, minutagem dos CPLs, oferta, público, prazos e divergências em `aquecime
 ## Documentos das copies (25/11)
 
 Pasta COPIES · DISPAROS (1HDpKMI9WEOXMGc1hZqDFRkB85E7ATP1P) e ROTEIROS (1SJ5-RaorRiWRKtuVy4_VkJNJr19217Q4). Um documento por peça, gerado por `pecas/fonte/docs_copies.py`; IDs em `pecas/fonte/docs_ids.json` (código da peça → documento). Editar sempre no mesmo documento, pelo conector Google Docs (`read_doc`, `update_doc`), lendo antes. Coluna COPY "a escrever" = em branco; "abrir copy" = escrita. CPL 4 e 5 ficaram de fora. Donos dos arquivos: conta da Isabela; Marcos Paulo edita; Victor Hugo só lê.
+
+## Live 1 (25/11) e CSV de quem recebeu
+
+3 APIs (api-15 a 17, linhas A015 a A017) e 3 e-mails (email-17 a 19, E002, E031, E032), só inscritos. Copy: `copy/live-1/copies.md`, gerador `pecas/fonte/live1/pecas.py --hora --link`, artes `gera-artes.js`. Estreia gravada: dizer "começou", nunca "ao vivo". CSV por disparo: `pecas/fonte/recebidos.py <código> "<tema>" [--planilha]` (só lê; CSV em ~/Downloads/sem-07-recebidos, fora do git; cadastrar código → ID da peça no dicionário `ID`). E-mail: antes do envio, congelar a lista em `foto-<código>.csv` (o AC não diz quem recebeu, só quem abriu, clicou ou voltou). Código seguinte: api-18 e email-20.
