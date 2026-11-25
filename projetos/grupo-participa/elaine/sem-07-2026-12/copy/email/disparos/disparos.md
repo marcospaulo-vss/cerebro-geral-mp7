@@ -10,23 +10,6 @@ atualizado: 2026-11-25
 
 Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
-## E002 · AQUECIMENTO · 25/11 às 18:00 · Live 1 · Para quem vai o que você construiu?
-
-**Assunto:** Hoje, no YouTube: para quem vai a sua casa?
-**Pré-cabeçalho:** Não é você quem decide. É a lei, se nada estiver organizado.
-**Botão:** ATIVAR O LEMBRETE → [LINK DA LIVE 1]
-**Observação:** Estreia hoje: sem o link até as 17h, este e-mail não sai.
-
-> Hoje tem live no meu canal do YouTube, a primeira do nosso aquecimento para o Seminário.
->
-> **Para quem vai o que você construiu? O que a lei decide quando você não decide.**
->
-> Vou te mostrar, família por família, o que acontece com a casa, o dinheiro e os imóveis de quem não deixou nada organizado. Casado com filhos, sem filhos, segundo casamento, união estável, filho único. Em muitos casos, não é nada parecido com o que a pessoa imaginava.
->
-> Uma pergunta para você levar: em nenhum momento da fila da lei alguém pergunta o que você queria. Quem vai responder por você?
->
-> Toque no botão, ative o lembrete e chame quem decide com você:
-
 ## E003 · AQUECIMENTO · 26/11 às 12:00 · Vídeo 1 · A conta bloqueada
 
 **Assunto:** O que acontece no dia seguinte
@@ -43,7 +26,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > São poucos minutos. Assista e mande para quem cuida de tudo na sua família:
 
-## E004 · AQUECIMENTO · 30/11 às 12:00 · Live 2 · Reforma tributária e herança
+## E004 · AQUECIMENTO · 30/11 às 12:00 · Live 2 · hoje
 
 **Assunto:** Hoje: a conta que chega para o seu filho
 **Pré-cabeçalho:** O que muda em 2027 para quem tem imóvel no Rio.
@@ -77,7 +60,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > E, no fim, mostro a única hora em que dá para evitar tudo isso. Essa hora não é depois. Assista:
 
-## E006 · AQUECIMENTO · 02/12 às 18:00 · Live 3 · Testamento, doação ou seguro
+## E006 · AQUECIMENTO · 02/12 às 15:00 · Live 3 · hoje
 
 **Assunto:** "Isso eu já resolvi." Será?
 **Pré-cabeçalho:** Testamento, doação, seguro: o que cada um deixa para trás.
@@ -109,6 +92,62 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 > **A conversa antes da virada do ano: o que acontece com a sua família quando ela não acontece.**
 >
 > Eu mostro os sinais de que uma família vai brigar, três perguntas para levar à mesa e três coisas para não dizer. Assista hoje, antes de segunda:
+
+## E033 · AQUECIMENTO · 30/11 às 18:30 · Live 2 · falta 1 hora
+
+**Assunto:** Falta 1 hora. Papel e caneta na mão
+**Pré-cabeçalho:** Chame os seus filhos: são eles que vão receber essa conta.
+**Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK DA LIVE 2]
+**Observação:** Horário proposto: live às 19h30, a confirmar.
+
+> Falta 1 hora para a nossa live sobre reforma tributária e herança.
+>
+> Pegue papel e caneta. Vou pedir que você escreva os imóveis que estão no seu nome e, ao lado, quanto cada um vale hoje. Não o que você pagou. Quanto alguém pagaria agora.
+>
+> A maioria das pessoas que faz essa lista pela primeira vez fica em silêncio.
+>
+> Chame os seus filhos para fazer com você. Abra a live e **comente AGUARDANDO**:
+
+## E034 · AQUECIMENTO · 30/11 às 19:30 · Live 2 · começou
+
+**Assunto:** Começou: a conta que fica para os filhos
+**Pré-cabeçalho:** A live está no ar. Entre agora.
+**Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK DA LIVE 2]
+**Observação:** Horário proposto: live às 19h30, a confirmar.
+
+> A live começou.
+>
+> Tem filho que faz empréstimo para receber a herança do próprio pai. Hoje você entende por que isso acontece, e o que 2027 muda nessa conta.
+>
+> Entre e **comente CHEGUEI**:
+
+## E035 · AQUECIMENTO · 02/12 às 18:30 · Live 3 · falta 1 hora
+
+**Assunto:** Falta 1 hora. E se faltar uma peça?
+**Pré-cabeçalho:** Testamento, doação e seguro: o que cada um deixa para trás.
+**Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK DA LIVE 3]
+**Observação:** Horário proposto: live às 19h30, a confirmar.
+
+> Falta 1 hora para a última live antes do Seminário.
+>
+> O seu Roberto doou o apartamento para proteger o filho. O filho se separou. E metade do apartamento foi parar na mão da ex-nora, por falta de uma linha na escritura. O nome é inventado, o caso é dos que eu mais vejo.
+>
+> Se você já fez alguma coisa pelo seu patrimônio, venha conferir se falta uma linha na sua.
+>
+> Abra a live e **comente AGUARDANDO**:
+
+## E036 · AQUECIMENTO · 02/12 às 19:30 · Live 3 · começou
+
+**Assunto:** Começou: isso tira a família do inventário?
+**Pré-cabeçalho:** A última live antes do Seminário está no ar.
+**Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK DA LIVE 3]
+**Observação:** Horário proposto: live às 19h30, a confirmar.
+
+> A live começou.
+>
+> Enquanto assiste, faça uma pergunta para você mesmo a cada bloco: isso que eu fiz tira a minha família do inventário?
+>
+> Entre e **comente CHEGUEI**:
 
 ## E008 · FALTAM 5 · 02/12 às 12:00 · Faltam 5 dias
 

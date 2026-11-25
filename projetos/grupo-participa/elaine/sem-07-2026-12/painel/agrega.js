@@ -8,11 +8,11 @@ const J = (v, d) => { try { return JSON.parse(v); } catch (e) { return d; } };
 const P = {}; for (const x of T('Painel guardado')) P[x.chave] = x;
 const val = (k, d) => P[k] ? J(P[k].valor, d) : d, qd = (k) => P[k]?.quando || '';
 const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads = val('leads', { total: 0, testes: 0, horas: {}, origens: {}, vistos: 0 }), ac = val('ac', { campanhas: [], automacoes: [], lista: 0 }), plan = val('planilha', { canais: {}, linhas: [], vagas: {} }), saude = val('saude', { templates: [], numero: {}, saldo: null }), convites = val('convites', []), liga = val('liga', {}), tpls = val('templates', []), link = val('link', null), metas = val('metas', {}), listas = val('listas', []), verba = val('verba', []), lives = val('lives', []), materiais = val('materiais', []); const layout = {}; for (const k of Object.keys(P)) if (k.startsWith('layout:')) layout[k.slice(7)] = val(k, {});
-const gsf = val('grupos_sf', []), nGru = {}; for (const g of gsf) { base[g.n] = { n: g.p, em: g.em }; nGru[g.c] = g.n; } if (link && link.c) link.para = nGru[link.c] || 'outro convite';
+const gsf = val('grupos_sf', []), nGru = {}; if (gsf.length) for (const n of Object.keys(base)) if (!gsf.some(g => g.n === n)) delete base[n]; for (const g of gsf) { base[g.n] = { n: g.p, em: g.em }; nGru[g.c] = g.n; } if (link && link.c) link.para = nGru[link.c] || 'outro convite';
 const idade = (q) => q ? Math.round((Date.parse(agora.replace(' ', 'T') + 'Z') - Date.parse(q.replace(' ', 'T') + 'Z')) / 60000) : null;
 const NOMES = { 'api-00': ['Confirmação de inscrição', 'insc_u4'], 'api-00-grupo': ['Link do grupo', 'resposta ao botão'], 'api-00-pergunta': ['Você já entrou?', 'resposta ao botão'], 'api-00-entrei': ['Boas-vindas', 'resposta ao botão'], 'api-00-ainda': ['Link de novo', 'resposta ao botão'], 'api-00-sair': ['Saída confirmada', 'resposta ao botão'] };
 const NM = val('nomes', {}), HK = require('crypto'), quem8 = (t) => NM[HK.createHash('sha256').update('sem07' + String(t || '').replace(/\D/g, '').slice(-8)).digest('hex').slice(0, 10)] || '';
-const envTab = T('Envios'), cliTab = T('Cliques'), saiTab = T('Sairam'), gruTab = T('Grupo'), entTab = T('Entregas');
+const envTab = T('Envios'), cliTab = T('Cliques'), saiTab = T('Sairam'), gruTab = T('Grupo').filter(x => !(x.quando < '2026-11-25 14:30' && /#[23]\b/.test(x.grupo))).map(x => x.quando < '2026-11-25 15:30' ? { ...x, grupo: String(x.grupo).replace(/#4\b/, '#2') } : x), /* 25/11: #2 e #3 suspensos saíram, #4 virou #2 */  entTab = T('Entregas');
 const hora = (q) => String(q || '').slice(0, 13);
 function calc(comTeste) {
   const ok = (t) => comTeste || norm(t) !== TESTE;
@@ -63,7 +63,7 @@ function calc(comTeste) {
     botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: (() => { const n = {}; return fd.filter(f => (n[f[1]] = (n[f[1]] || 0) + 1) <= 40); })(), bh };
 }
 // agenda da planilha
-const L = plan.linhas || [], dt = (l) => { const [d, m, a] = String(l.data).split('/'); return a ? `${a}-${m}-${d} ${String(l.hora).slice(0, 5)}` : ''; };
+const L = plan.linhas || [], dt = (l) => { const [d, m, a] = String(l.data).split('/'); return a ? `${a}-${m}-${d} ${String(l.hora).slice(0, 5) || '23:59'}` : ''; };
 const fim = new Set(['ENVIADO', 'CANCELADO', 'NÃO ENVIADO']), ab = L.filter(l => !fim.has(l.status)).map(l => ({ ...l, q: dt(l) })).filter(l => l.q).sort((a, b) => a.q < b.q ? -1 : 1);
 const real = calc(false), teste = calc(true), usados = new Set();
 // números do disparo: os da linha; se a coluna TEMPLATE / NÚMERO tiver o código (api-xx), os da Infobip na hora

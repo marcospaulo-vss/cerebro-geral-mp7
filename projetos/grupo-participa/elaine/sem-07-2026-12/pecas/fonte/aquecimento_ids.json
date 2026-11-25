@@ -1,0 +1,23 @@
+{
+"API-V1": "A018",
+"API-L2-hoje": "A019",
+"API-L2-1h": "A020",
+"API-L2-agora": "A057",
+"API-V2": "A058",
+"API-L3-hoje": "A059",
+"API-L3-1h": "A060",
+"API-L3-agora": "A061",
+"API-V3": "A062",
+"G-L1-hoje": "G105",
+"G-L1-1h": "G106",
+"G-L1-agora": "G107",
+"G-V1": "G108",
+"G-L2-hoje": "G109",
+"G-L2-1h": "G110",
+"G-L2-agora": "G111",
+"G-V2": "G112",
+"G-L3-hoje": "G113",
+"G-L3-1h": "G114",
+"G-L3-agora": "G115",
+"G-V3": "G116"
+}

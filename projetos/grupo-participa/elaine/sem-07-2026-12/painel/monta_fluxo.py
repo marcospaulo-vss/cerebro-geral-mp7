@@ -38,7 +38,13 @@ def copias():
     import sys, hashlib, importlib.util as u
     sys.dont_write_bytecode=True; s=u.spec_from_file_location('disparos_email',P+'/pecas/fonte/disparos_email.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
     c={k:{'assunto':m.P[k][4],'pre':m.P[k][5],'bot':m.P[k][6],'falta':'' if m.P[k][7]=='G' else m.P[k][7],'obs':m.OBS.get(k,''),'html':m.corpo(k)} for k in m.P}
-    return c,{k:hashlib.sha1(json.dumps([v['assunto'],v['pre'],v['bot'],v['html']],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
+    s=u.spec_from_file_location('live1',P+'/pecas/fonte/live1/pecas.py'); L=u.module_from_spec(s); s.loader.exec_module(L)
+    for k,i in (('email-17','E002'),('email-18','E031'),('email-19','E032')): c[i]={'assunto':L.EMAIL[k][1],'pre':L.EMAIL[k][2],'bot':L.EMAIL[k][3],'falta':'' if L.pronto else '[HORÁRIO E LINK DA LIVE 1]','obs':'','html':L.corpo(k)}
+    s=u.spec_from_file_location('aquecimento',P+'/pecas/fonte/aquecimento.py'); A=u.module_from_spec(s); s.loader.exec_module(A); ID=json.load(open(P+'/pecas/fonte/aquecimento_ids.json'))
+    for k,i in (('api-15','A015'),('api-16','A016'),('api-17','A017')): c[i]={'texto':L.API[k][1],'img':G+{'api-15':'sem_07_live1_hoje','api-16':'sem_07_live1_1hora','api-17':'sem_07_live1_comecou'}[k]+'.jpg','botoes':[['','Abrir a live'],['','Sair']],'falta':'' if L.pronto else '[HORÁRIO E LINK DA LIVE 1]'}
+    for k,v in A.API.items(): c[ID['API-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','botoes':[['',b[0]] for b in v[5]],'falta':v[6]}
+    for k,v in A.G.items(): c[ID['G-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','falta':v[5]}
+    return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
 def pendentes():
     f=P+'/pecas/fonte/pendente_ac.json'
     return json.load(open(f)) if os.path.exists(f) else []

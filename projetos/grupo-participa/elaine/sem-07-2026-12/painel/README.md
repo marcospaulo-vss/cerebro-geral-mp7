@@ -93,3 +93,10 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - **Acontecendo agora**: inscrição, API e grupo mostram só o nome (ordem do Marcos Paulo); botão não. Chave `nomes` na tabela do painel: resumo do fim do telefone → duas palavras do nome, nunca enviada à tela inteira. O resumo passa até 40 eventos de cada tipo. Teste (1203) não conta.
 - **E-mails de disparo** (`../pecas/fonte/disparos_email.py`) aparecem com prévia na Aprovação; a versão do texto entra no voto (`VC` em `revisao_lib.js`): mudou o texto, a aprovação cai.
 - `../pecas/fonte/pendente_ac.json`: e-mails do onboarding com versão nova que ainda não foi para o AC. `sobe-jornada.py` grava no AC só depois das 2 aprovações.
+
+## 25/11 15h: subjanela e aquecimento
+
+- **Topo da Visão geral**: dia com live, vídeo, encontro ou disparo é clicável (`data-dlv`, `abreJ`); cartões dos próximos dias em `.pdv`. A subjanela mostra tema, tipo, horário, link, roteiro e disparos do dia (tocar leva à Aprovação).
+- **Copies no painel** (`copias()` em `monta_fluxo.py`): `disparos_email.py`, `live1/pecas.py` e `aquecimento.py` (IDs em `aquecimento_ids.json`).
+- **Grupos**: até 25/11 14h30 os eventos de #2 e #3 (suspensos) não contam e #4 virou #2 (`agrega.js`).
+- **Documentos**: modelo sem ficha, tema e cuidados, com prévia. `previas.py` gera as imagens (sobem no gist como `previa_<id>.jpg`), `docs_aquecimento.py` gera os novos. SendFlow: o nome do grupo já recebe o "#n" sozinho; mandar sem o número.
