@@ -99,3 +99,4 @@ atualizado: 2026-11-25
 | 25/11 17h34 | E-mail | email-18 (18h30, campanha 4006) e email-19 (19h30, campanha 4007) agendados no próprio AC, lista 732, horário de Brasília, 0 enviados na conferência. Agendador do Mac desligado antes | AGENDADO | R$ 0 |
 | 25/11 17h36 | API | Infobip não agenda na nossa conta: `options.schedule.sendAt` dá "Unknown property" no validador e as rotas de bulks dão 404 | FEITO | R$ 0 |
 | 25/11 17h39 | API | api-16 (18h30) e api-17 (19h30) agendadas no n8n (7CTzoM3QYC4hIiGz), lista refeita na hora, teste no 1203 às 18h25 e 19h25; ensaio entregue no 1203, lista de 66. Mac só vigia e é reserva | AGENDADO | R$ 0,08 |
+| 25/11 17h45 | API / E-mail | Contra duplicidade (ordem do Marcos Paulo): reserva automática do Mac retirada; conferido 1 agendamento por peça (AC 4006 e 4007, n8n 7CTzoM3QYC4hIiGz), 0 enviados | FEITO | R$ 0 |
