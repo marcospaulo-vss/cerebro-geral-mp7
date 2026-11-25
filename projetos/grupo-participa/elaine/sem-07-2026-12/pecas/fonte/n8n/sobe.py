@@ -32,12 +32,7 @@ n=[no(0,'A cada 10 minutos','scheduleTrigger',1.2,{'rule':{'interval':[{'field':
  no(18,'Gravou?','code',2,{'mode':'runOnceForAllItems','jsCode':"const j = $input.first().json; if (!j.ok) throw new Error('A planilha recusou: ' + JSON.stringify(j).slice(0, 300));\nreturn [{ json: { ok: true } }];"})]
 c=liga(n[:18]); c['Uma gravação por vez']={'main':[[],[{'node':'Gravar na planilha','type':'main','index':0}]]}; c['Gravar na planilha']={'main':[[{'node':'Gravou?','type':'main','index':0}]]}; c['Gravou?']={'main':[[{'node':'Uma gravação por vez','type':'main','index':0}]]}
 F={'[sem-07-2026-12] LEADS 360 · consolida (10 min)':(n,c)}
-# 2 · entregas
-sch=[{'id':k,'displayName':k,'required':False,'defaultMatch':False,'display':True,'type':t,'canBeUsedToMatch':True} for k,t in (('message_id','string'),('telefone','string'),('codigo','string'),('status','string'),('motivo','string'),('quando','string'),('custo','number'))]
-e=[no(0,'Relatório da Infobip','webhook',2.1,{'httpMethod':'POST','path':ENTREGA.rsplit('/',1)[1],'authentication':'none','responseMode':'onReceived','options':{}},webhookId='7d04e6b9-f218-4c11-9a52-07aa12d4c9e1'),
- no(1,'Ler entregas','code',2,{'mode':'runOnceForAllItems','jsCode':"const st = (n) => ({ DELIVERED: 'ENTREGUE', SEEN: 'LIDA', PENDING: 'PENDENTE' }[n] || 'FALHOU');\nconst out = [];\nfor (const i of $input.all()) for (const r of (i.json.body?.results || [])) { const cb = (String(r.callbackData || '').match(/^sem-07-(grupo|pergunta|entrei|ainda|sair)$/) || [])[1]; const cod = cb ? 'sem-07-2026-12-api-00-' + cb : String(r.bulkId || ''); if (!cod.startsWith('sem-07-2026-12') || !r.messageId) continue; const g = r.seenAt ? 'SEEN' : r.status?.groupName;\n  out.push({ json: { message_id: r.messageId, telefone: String(r.to || r.destination || ''), codigo: cod, status: st(g), motivo: st(g) === 'FALHOU' ? String(r.error?.name || r.status?.name || '') : '', quando: new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' '), custo: Number(r.price?.pricePerMessage || 0) } }); }\nreturn out;"}),
- no(2,'Guardar entrega','dataTable',1.1,{'resource':'row','operation':'upsert','dataTableId':{'__rl':True,'mode':'id','value':'xjbrpGTAUXlRHHh5'},'matchType':'allConditions','filters':{'conditions':[{'keyName':'message_id','condition':'eq','keyValue':'={{ $json.message_id }}'}]},'columns':{'mappingMode':'defineBelow','value':{k:'={{ $json.%s }}'%k for k in ('message_id','telefone','codigo','status','motivo','quando','custo')},'matchingColumns':[],'schema':sch},'options':{}})]
-F['[sem-07-2026-12] ENTREGAS · relatório da Infobip']=(e,liga(e))
+# 2 · entregas: ver entregas.py (leitura sem bulkId, custo preservado)
 ja={w['name']:w['id'] for w in api('GET','/workflows?limit=200')['data']}
 for nome,(nos,con) in F.items():
     b={'name':nome,'nodes':nos,'connections':con,'settings':{'executionOrder':'v1','timezone':'America/Sao_Paulo'}}
@@ -46,10 +41,10 @@ for nome,(nos,con) in F.items():
 W='GJrngcnDNPAi10GO'; w=api('GET','/workflows/'+W)
 for x in w['nodes']:
     if x['name'].startswith('Template'):
-        j=x['parameters']['jsonBody'].replace('sem_07_2026_12_insc_u2','sem_07_2026_12_insc_u1')
+        j=x['parameters']['jsonBody'].replace('sem_07_2026_12_insc_u1','sem_07_2026_12_insc_u4')
         if 'notifyUrl' not in j: j=j.replace('callbackData: "sem-07-2026-12-api-00"','callbackData: "sem-07-2026-12-api-00", notifyUrl: "%s", notifyContentType: "application/json"'%ENTREGA)
         x['parameters']['jsonBody']=j
-        for q in ('u1','notifyUrl'): assert q in j
+        for q in ('u4','notifyUrl'): assert q in j
 api('PUT','/workflows/'+W,{'name':w['name'],'nodes':w['nodes'],'connections':w['connections'],'settings':{'executionOrder':'v1','timezone':'America/Sao_Paulo'}}); print(W,'entrada atualizada')
 # 4 · botões: o que não é SEM07_ no 1864 segue para o roteador antigo (a assinatura específica da Infobip vence a geral)
 W='JEEj861yRUM8JfKu'; w=api('GET','/workflows/'+W); nos=[x for x in w['nodes'] if x['name'] not in ('Resto do 1864','Encaminhar ao roteador antigo')]; con=w['connections']

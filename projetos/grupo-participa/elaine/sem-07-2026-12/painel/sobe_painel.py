@@ -40,7 +40,7 @@ F={}
 sys.path.insert(0,D); import monta_fluxo
 DES=monta_fluxo.monta(); LIBR=lambda t:t.replace('/*LIB*/',open(D+'/revisao_lib.js').read().replace('const ONB = {}; /*ONB*/','const ONB = '+json.dumps(DES['versoes'],ensure_ascii=False)+';'))
 # coleta
-a=[cron(0,'A cada 2 minutos','*/2 * * * *'),http(1,'AC campanhas',AC+'/api/3/campaigns?limit=100&orders[id]=DESC',ACC),http(2,'AC 653',AC+'/api/3/automations/653',ACC),http(3,'AC 654',AC+'/api/3/automations/654',ACC),http(4,'AC lista',AC+'/api/3/contacts?listid=733&status=1&limit=1',ACC),http(5,'AC email 04',AC+'/api/3/messages/7435',ACC),http(6,'AC email 08',AC+'/api/3/messages/7439',ACC),js(7,'Resumo do e-mail','coleta_ac.js'),guarda(8,'Guardar e-mail')]
+a=[cron(0,'A cada 2 minutos','*/2 * * * *'),http(1,'AC campanhas',AC+'/api/3/campaigns?limit=100&orders[id]=DESC',ACC),http(2,'AC 653',AC+'/api/3/automations/653',ACC),http(3,'AC 654',AC+'/api/3/automations/654',ACC),http(4,'AC lista',AC+'/api/3/contacts?listid=732&status=1&limit=1',ACC),http(5,'AC email 04',AC+'/api/3/messages/7435',ACC),http(6,'AC email 08',AC+'/api/3/messages/7439',ACC),js(7,'Resumo do e-mail','coleta_ac.js'),guarda(8,'Guardar e-mail')]
 b=[cron(100,'A cada 10 minutos','1,11,21,31,41,51 * * * *',300)]+[plan(101+i,n) for i,n in enumerate(('API','E-MAIL','GRUPO','LIGAÇÃO','SMS','CONFIG','LISTAS','VERBA','LIVES'))]+[plan(119,'MATERIAIS'),formulas(110,'API'),formulas(111,'E-MAIL'),formulas(116,'GRUPO'),formulas(117,'LIGAÇÃO'),formulas(118,'SMS'),http(112,'Qualidade do número',f'{IBU}/whatsapp/1/senders/quality?senders={REM}',IB),http(113,'Saldo',IBU+'/account/1/balance',IB),js(114,'Resumo da planilha e dos links','coleta_lenta.js'),guarda(115,'Guardar planilha e saúde')]
 b2=no(99,'Salvaram no painel','webhook',2.1,{'httpMethod':'POST','path':'painel-sem07-reler-'+RELER,'authentication':'none','responseMode':'onReceived','options':{}},420,webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f62')
 for x in b[1:]: x['position'][1]=300
@@ -100,11 +100,11 @@ trilha[1]['parameters']['jsonBody']="={{ JSON.stringify({ op: 'ler', id: '"+MENS
 JDT=jd['parameters']['jsCode']
 jd['parameters']['jsCode']=JDT.replace("const ler = (n) => ($('Ler ' + n).first().json.r || [])","const ler = (n) => { try { return $('Ler ' + n).first().json.r || []; } catch (e) { return []; } }")
 acl=no(18,'AC · ligar ou desligar','httpRequest',4.2,{'method':'PUT','url':"="+AC+"/api/3/automations/{{ $json.id }}",'authentication':'genericCredentialType','genericAuthType':'httpHeaderAuth','sendBody':True,'specifyBody':'json','jsonBody':'={{ $json.corpo }}','options':{'timeout':30000}},300,credentials={'httpHeaderAuth':ACC})
-gac=guarda(19,'Guardar projeto',460,'acesso')
+gac=guarda(19,'Guardar projeto',460,'acesso'); gfo=guarda(53,'Pedir grupos',620,'grupos')
 tn=se(20,'Tem nota?',"={{ !!$('Decidir ação').first().json.nota }}",180)
 gn=no(21,'Gravar nota','httpRequest',4.2,{'method':'POST','url':PONTE,'authentication':'genericCredentialType','genericAuthType':'httpCustomAuth','sendBody':True,'specifyBody':'json','jsonBody':"={{ $('Decidir ação').first().json.nota }}",'options':{'timeout':120000}},180,credentials={'httpCustomAuth':{'id':'xvWcVinCLH1kvvKn','name':'Ponte planilhas'}},executeOnce=True,onError='continueRegularOutput')
 c2=liga([pb,la(1),sp],trilha+[jd,tp],[gp,rz,rs,gp2,rr2],[rr,rz],[gl,tn],[acl,tn],[gac,rz],[gn,rz])
-c2[tn['name']]={'main':[[{'node':gn['name'],'type':'main','index':0}],[{'node':rz['name'],'type':'main','index':0}]]}; c2['É posição?']={'main':[[{'node':jd['name'],'type':'main','index':0}],[{'node':trilha[0]['name'],'type':'main','index':0}]]}; c2[tp['name']]={'main':[[{'node':gp['name'],'type':'main','index':0}],[{'node':gl['name'],'type':'main','index':0}],[{'node':rz['name'],'type':'main','index':0}],[{'node':acl['name'],'type':'main','index':0}],[{'node':gac['name'],'type':'main','index':0}],[{'node':rr['name'],'type':'main','index':0}]]}
+c2[tn['name']]={'main':[[{'node':gn['name'],'type':'main','index':0}],[{'node':rz['name'],'type':'main','index':0}]]}; c2['É posição?']={'main':[[{'node':jd['name'],'type':'main','index':0}],[{'node':trilha[0]['name'],'type':'main','index':0}]]}; c2[tp['name']]={'main':[[{'node':gp['name'],'type':'main','index':0}],[{'node':gl['name'],'type':'main','index':0}],[{'node':rz['name'],'type':'main','index':0}],[{'node':acl['name'],'type':'main','index':0}],[{'node':gac['name'],'type':'main','index':0}],[{'node':rr['name'],'type':'main','index':0},{'node':'Pedir grupos','type':'main','index':0}]]}
 # revisão
 sr=se(30,'É revisão?',"={{ $('Pedido de ação').first().json.body.acao === 'revisar' }}",700)
 R0=dt(31,'Ler painel rev','painel',700); R1=dt(32,'Ler revisão','Revisao',700)
@@ -119,7 +119,7 @@ R7=no(38,'Responder revisão','respondToWebhook',1.4,{'respondWith':'text','resp
 R8=js(39,'Montar gravação',"return ($('Decidir revisão').first().json.G || []).map(g => ({ json: { corpo: JSON.stringify(g) } }));",700); R9=pt(40,'Gravar revisão','={{ $json.corpo }}',700,onError='continueRegularOutput')
 RV=liga([sr,R0,R1,R2,R3,R4,R5,R6,R7,R8,R9]); RV[sr['name']]['main'].append([{'node':sp['name'],'type':'main','index':0}]); RV[R5['name']]['main'].append([{'node':R7['name'],'type':'main','index':0}])
 c2['Ler acesso']={'main':[[{'node':sr['name'],'type':'main','index':0}]]}; c2.update(RV)
-F['[sem-07-2026-12] PAINEL · ações']=([pb,la(1),sp]+trilha+[jd,tp,gp,gp2,rs,rr,rr2,gl,rz,acl,gac,tn,gn,sr,R0,R1,R2,R3,R4,R5,R6,R7,R8,R9],c2)
+F['[sem-07-2026-12] PAINEL · ações']=([pb,la(1),sp]+trilha+[gfo,jd,tp,gp,gp2,rs,rr,rr2,gl,rz,acl,gac,tn,gn,sr,R0,R1,R2,R3,R4,R5,R6,R7,R8,R9],c2)
 # grupos
 SF={'id':'loyoIEZbiPm6yu0c','name':'Header Auth account'}
 lg=dt(1,'Ler grupos','grupos'); fq=js(2,'Próxima consulta','grupos_fila.js')
@@ -130,7 +130,8 @@ sd=no(6,'SendFlow · diagnóstico','httpRequest',4.2,{'method':'POST','url':'={{
 qp=se(7,'É diagnóstico?',"={{ $json.metodo === 'POST' }}")
 gq=js(4,'Guardar o necessário','grupos_guarda.js'); gw=guarda(5,'Guardar grupos',0,'grupos')
 t0=cron(0,'A cada 3 minutos','*/3 * * * *')
-F['[sem-07-2026-12] PAINEL · grupos']=([t0,lg,fq,qp,sf,sd,gq,gw],{**liga([t0,lg,fq,qp],[sf,gq,gw],[sd,gq]),qp['name']:{'main':[[{'node':sd['name'],'type':'main','index':0}],[{'node':sf['name'],'type':'main','index':0}]]}})
+gr1=js(8,'Resumo dos grupos','grupos_resumo.js',200); gr2=guarda(9,'Guardar no painel',200)
+F['[sem-07-2026-12] PAINEL · grupos']=([t0,lg,fq,qp,sf,sd,gq,gw,gr1,gr2],{**liga([t0,lg,fq,qp],[sf,gq,gw],[sd,gq],[gq,gr1,gr2]),qp['name']:{'main':[[{'node':sd['name'],'type':'main','index':0}],[{'node':sf['name'],'type':'main','index':0}]]}})
 # tela
 import base64
 b64=lambda f,m: 'data:'+m+';base64,'+base64.b64encode(open(D+'/marca/'+f,'rb').read()).decode()

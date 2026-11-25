@@ -4,10 +4,10 @@ D=os.path.dirname(os.path.abspath(__file__)); P=os.path.dirname(D); RAIZ=os.path
 G='https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/'
 LK='https://sndflw.com/i/seminario-2026-12'
 API={
- 'api-00':{'t':'Confirmação de inscrição','tipo':'Template de Utilidade','tpl':'insc_u1','img':G+'sem_07_insc.jpg','txt':'Olá! Aqui é a Dra. Elaine Montenegro.\n\nAviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.\n\nO link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.','rod':'Para parar de receber mensagens, aperte Sair.','bot':[['SEM07_GRUPO','Entrar no grupo','grupo'],['SEM07_SAIR','Sair','sair']]},
+ 'api-00':{'t':'Confirmação de inscrição','tipo':'Template de Utilidade','tpl':'insc_u4','img':G+'sem_07_insc.jpg','txt':'Olá! Aqui é a Dra. Elaine Montenegro.\n\nAviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.\n\nO link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.','rod':'Para parar de receber mensagens, aperte Sair.','bot':[['SEM07_GRUPO','Entrar no grupo','grupo'],['SEM07_SAIR','Sair','sair']]},
  'api-00-grupo':{'t':'Link do grupo','tipo':'Resposta ao botão','img':G+'sem_07_grupo.jpg','txt':'Sua inscrição está 98% concluída. ✅\n\n*Falta só 1 passo: entre no grupo oficial do Seminário.*\n\n👉 '+LK+'\n\nÉ lá, e só lá, que eu envio o link de cada encontro e os avisos. Quem não entra, não recebe.\n\nSó eu e a minha equipe falamos por lá. Não é grupo de conversa.','bot':[]},
  'api-00-pergunta':{'t':'Você já entrou no grupo?','tipo':'Automática, 5 segundos depois','txt':'Você já entrou no grupo?\n\nToque em *Já entrei* para eu liberar o próximo passo.','bot':[['SEM07_ENTREI','Já entrei','entrei'],['SEM07_AINDA','Ainda não','ainda']]},
- 'api-00-entrei':{'t':'Boas-vindas','tipo':'Resposta ao botão','txt':'Que bom ter você no grupo. 🧡\n\nAnote na sua agenda: *7, 8 e 9 de dezembro, às 20h (horário de Brasília), no YouTube.*\n\nFique por perto: é no grupo que eu envio o link de cada encontro.\n\nTe espero no dia 7.\nDra. Elaine Montenegro','bot':[]},
+ 'api-00-entrei':{'t':'Boas-vindas','tipo':'Resposta ao botão','txt':'Que bom ter você no grupo. 🧡\n\nAnote na sua agenda: *7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), no YouTube.*\n\nFique por perto: é no grupo que eu envio o link de cada encontro.\n\nTe espero no dia 7.\nDra. Elaine Montenegro','bot':[]},
  'api-00-ainda':{'t':'Link de novo','tipo':'Resposta ao botão','txt':'Sem problema. O link é este:\n👉 '+LK+'\n\nLeva menos de 30 segundos. Sem o grupo, o link dos encontros não chega até você.\n\nEntrou? Toque em *Já entrei*.','bot':[['SEM07_ENTREI','Já entrei','entrei']]},
  'api-00-sair':{'t':'Saída confirmada','tipo':'Resposta ao botão','txt':'Pronto. Você não vai mais receber as minhas mensagens sobre este Seminário.','bot':[]},
 }
@@ -36,6 +36,7 @@ def versoes(api,ems):
 MODELOS=json.load(open(D+'/modelos.json'))
 def monta():
     em=emails()
-    return {'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
+    import sys; sys.path.insert(0,D); import conteudo
+    return {'conteudo':conteudo.monta(),'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
 if __name__=='__main__':
     f=monta(); print(len(json.dumps(f)),len(f['emails']),len(f['docs'])); [print(e['cod'],e['dia'],e['espera'],e['assunto'],'|',e['bot']) for e in f['emails']]

@@ -224,7 +224,7 @@ Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tud
 >
 > Bens que não acabam não podem depender de uma pessoa que acaba. Essa frase parece simples, mas muda tudo. Eu explico o que ela significa no Seminário.
 >
-> Segunda-feira, 7 de dezembro, às 20h, é o primeiro encontro. Deixe tudo pronto.
+> Segunda-feira, 7 de dezembro, às 19h30, é o primeiro encontro. Deixe tudo pronto.
 
 ## 16 · dia 12 · 2º do dia · Lembra por que você se inscreveu?
 
@@ -238,4 +238,4 @@ Um por dia, dois nos dias 3, 6, 9 e 12 depois da inscrição. Linear: recebe tud
 >
 > Eu te contei a história do Rafael. A sua pode terminar de outro jeito.
 >
-> Nos dias 7, 8 e 9 de dezembro, às 20h, eu te espero. O link sai no grupo.
+> Nos dias 7, 8 e 9 de dezembro, às 19h30, eu te espero. O link sai no grupo.

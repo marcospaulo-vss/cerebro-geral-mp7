@@ -83,6 +83,10 @@ Abas PAINEL, API, E-MAIL, GRUPO, LIGAÇÃO, SMS, ONBOARDING e CONFIG. Colunas ig
 
 Visível de novo, a pedido do Marcos Paulo. **Toda ação** entra com `pecas/fonte/planilha/anota.py` (o pedido dele em nome dele, o que foi feito em nome do Claude), além do `notas.md`. Edição manual da planilha não entra sozinha.
 
+## Horário: 19h30 (25/11, ordem do Marcos Paulo)
+
+Trocado em: template `sem_07_2026_12_insc_u4` (Utilidade, no onboarding desde 25/11 11h03), boas-vindas do n8n, 17 e-mails do AC (653 e 654), régua da planilha, LIVES e CONFIG. Falta: docs de copy do onboarding no Drive, descrição dos grupos e página. Prévias (preheader) dos 17 e-mails limpas: traziam texto de outro evento.
+
 ## Aquecimento, roteiros e oferta (25/11)
 
 Pauta, minutagem dos CPLs, oferta, público, prazos e divergências em `aquecimento-e-oferta.md`; textos completos em `roteiros/`. Ler antes de escrever qualquer copy do evento.

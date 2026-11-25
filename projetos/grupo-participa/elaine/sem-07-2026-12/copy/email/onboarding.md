@@ -8,7 +8,7 @@ atualizado: 2026-11-23
 
 # E-mail · Confirmação de inscrição
 
-**No AC: v2** (`html/confirmacao_v2.html`), fundo branco, sem imagem, dois botões verdes, 20h. Texto abaixo é da v1 (reprovada).
+**No AC: v2** (`html/confirmacao_v2.html`), fundo branco, sem imagem, dois botões verdes, 19h30. Texto abaixo é da v1 (reprovada).
 
 **HTML v1:** `html/confirmacao_v1.html`. Modelo: e-mail 1 de setembro (preto, dourado e laranja) com o bloco "quem sou eu" do ATM 2.
 **Remetente (o do ATM 2, a confirmar):** Elaine Montenegro · apoio@advmais.com
@@ -18,7 +18,7 @@ atualizado: 2026-11-23
 
 > Que bom ter você aqui, %FIRSTNAME%. A sua inscrição no Seminário está confirmada, e eu quero ser a primeira a te dar as boas-vindas.
 >
-> Anote: **7, 8 e 9 de dezembro, às 20h (horário de Brasília), no YouTube.**
+> Anote: **7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), no YouTube.**
 >
 > Antes de qualquer coisa, preciso te contar uma coisa importante: o link de cada encontro sai somente no nosso grupo oficial no WhatsApp. Quem não está no grupo acaba perdendo tudo sem perceber.
 >

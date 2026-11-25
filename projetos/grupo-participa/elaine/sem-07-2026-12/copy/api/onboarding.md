@@ -19,7 +19,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 
 > Olá! Aqui é a Dra. Elaine Montenegro.
 >
-> Aviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.
+> Aviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.
 >
 > O link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.
 
@@ -33,7 +33,7 @@ Submeter os três e usar o primeiro que voltar Utilidade. Arte `imagens/sem_07_i
 
 **`sem_07_2026_12_insc_u3`** (reserva, sem arte; botões Ver detalhes e Sair)
 
-> Inscrição registrada no Seminário de Estruturação Patrimonial da Família: 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.
+> Inscrição registrada no Seminário de Estruturação Patrimonial da Família: 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.
 >
 > Confira mais informações abaixo.
 >

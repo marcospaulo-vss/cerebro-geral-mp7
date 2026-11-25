@@ -39,7 +39,7 @@ Horário das lives: não decidido (no PB foram às 19h30). Reel todo dia, de mat
 | CPL 2 | 68 min (20h38) | 17 min cofre da família (19h47) · 28 min "você continua no controle" (19h58) · 62 min gancho do CPL 3 |
 | CPL 3 | 75 min (20h45) + dúvidas | 8 min nome da ferramenta (19h38) · 39 min EU QUERO e link (20h09) · 43 min preço (20h13) · 54 min garantias (20h24) |
 
-Às 20h, some 30 min. Nos dois casos a régua de hoje está desalinhada: "Abertura da Sessão" 21h30 (API e grupo) e 21h45 (e-mail) e "Depois do encontro" 22h saem depois do fim; as mensagens de durante o encontro vão até 21h.
+Régua ajustada em 25/11: abertura da Sessão 20h15 (API e grupo) e 20h30 (e-mail), depois do encontro 21h (CPL 1 e 2) e 21h30 (CPL 3).
 
 ## Oferta (só com ordem explícita para sair)
 
@@ -73,7 +73,7 @@ Dependências: estreias no YouTube com link (Gabriel Sales, até 30/11; no Click
 
 ## Divergências encontradas
 
-1. **19h30 x 20h:** a página e os roteiros falam 19h30, inclusive na fala gravada do CPL 1. No ar: 20h.
+1. **19h30 x 20h:** RESOLVIDO em 25/11, ordem do Marcos Paulo: 19h30.
 2. **Captação paga:** o topo da página diz 24/11; a pauta diz 30/11.
 3. **Lives:** a pauta diz "ao vivo"; a aba Gravações diz gravadas em estreia (decisão do Arthur, 24/11). YouTube na página; Instagram na tarefa 17tya50yn8e.
 4. **CPL 2:** "gravação em 24 e 27/11" na pauta; só 27/11 nas Gravações. Set de 28/11 também difere entre as duas abas.

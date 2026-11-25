@@ -9,6 +9,7 @@ T = {
  'sem_07_2026_12_insc_u1': (IMG, G, OI + 'Aviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.\n\nO link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.'),
  'sem_07_2026_12_insc_u2': (IMG, G, OI + 'Aviso: a sua inscrição no Seminário de Estruturação Patrimonial da Família está confirmada. O evento acontece nos dias 7, 8 e 9 de dezembro, às 20h (horário de Brasília).\n\nOs avisos e o acesso de cada dia são enviados no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.'),
  'sem_07_2026_12_insc_u3': (None, D, 'Inscrição registrada no Seminário de Estruturação Patrimonial da Família: 7, 8 e 9 de dezembro, às 20h (horário de Brasília), pelo YouTube.\n\nConfira mais informações abaixo.\n\nDra. Elaine Montenegro'),
+ 'sem_07_2026_12_insc_u4': (IMG, G, OI + 'Aviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.\n\nO link de acesso é enviado somente no grupo oficial do WhatsApp. Toque em Entrar no grupo para receber o link.'),
 }
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}
 for nome, (img, bts, txt) in T.items():

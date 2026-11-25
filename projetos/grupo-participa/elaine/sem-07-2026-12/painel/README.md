@@ -65,11 +65,20 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - Chave da peça: coluna Y (ID DA PEÇA). Linha nova à mão sem ID usa canal#linha.
 - Canais: `abaCanal` e `fluxoPeca` servem E-mail, Grupos, Ligação e SMS. Grupos antigos: AC (situação) e AD (link); linha com PÚBLICO contendo "antig" é envio real aos antigos.
 - Aba MATERIAIS e `modelos.json` (textos de setembro de ligação e SMS). O formulário grava em até 5 operações e responde após a principal.
-- Alerta fixo do horário (20h x 19h30) em `agrega.js`: tirar quando ele decidir.
+
+## v7 (25/11): 19h30, aprovação em caminho, Conteúdo e tempo real
+
+- **Aprovação** (`abaApro`): canal em cima, fases à esquerda e fluxograma à direita, igual a E-mail › Disparos. `apC` canal, `apP` fase, `apF` filtro (toque de novo tira), `apS` peça aberta.
+- **Conteúdo** (`abaCont`): pauta, roteiros, encontros (roteiro no tempo x mensagens da planilha), oferta, público e prazos. Dados em `conteudo.py` e `../roteiros/*.md`.
+- **Materiais** (`abaMat`): situação, grupos e busca; roteiros abrem dentro do painel.
+- **Lidas**: o aviso de leitura da Infobip vem sem `bulkId`. Fluxo ENTREGAS em `../pecas/fonte/n8n/entregas.py` (código pelo `callbackData`, sem apagar custo). Todo disparo precisa de `callbackData` igual ao código.
+- **Grupos**: link e pessoas a cada 9 min, ADM a cada 2 h, botão "Atualizar grupos agora" (chave `forca` na tabela grupos). Convite nunca mais fixo no código: vem do SendFlow (`grupos_sf`). Se o SendFlow recusar (403), o valor bom fica e a fila espera 12 min. Não consultar a mesma conta pelo MCP no mesmo minuto.
+- **Lista do AC**: desde 25/11 10h16 a 653 e a 654 disparam pela **732** (lista da página), não pela 733.
+- `confere_convites.py` confere o convite atual; convite trocado aparece como "novo" até conferir.
 
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
-- Nenhuma consulta periódica ao SendFlow (bloqueia a chave): pessoas no grupo = leitura de 24/11 10h55 + entradas − saídas do sendhook.
+- SendFlow: no máximo 1 consulta a cada 3 min, só leitura. Pessoas no grupo = última leitura (`grupos_sf`, 9 min) + entradas − saídas do sendhook.
 - O WhatsApp recusa o servidor do n8n (429): convites conferidos do Mac com `confere_convites.py`, sob demanda.
 - Template A, B, C: cada versão precisa de `bulkId` próprio (`sem-07-2026-12-api-01-a`, `-b`, `-c`), com o `notifyUrl` do fluxo ENTREGAS.
 

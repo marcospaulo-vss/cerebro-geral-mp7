@@ -8,8 +8,9 @@ const J = (v, d) => { try { return JSON.parse(v); } catch (e) { return d; } };
 const P = {}; for (const x of T('Painel guardado')) P[x.chave] = x;
 const val = (k, d) => P[k] ? J(P[k].valor, d) : d, qd = (k) => P[k]?.quando || '';
 const equipe = new Set(val('equipe', [])), base = val('grupo_base', {}), leads = val('leads', { total: 0, testes: 0, horas: {}, origens: {}, vistos: 0 }), ac = val('ac', { campanhas: [], automacoes: [], lista: 0 }), plan = val('planilha', { canais: {}, linhas: [], vagas: {} }), saude = val('saude', { templates: [], numero: {}, saldo: null }), convites = val('convites', []), liga = val('liga', {}), tpls = val('templates', []), link = val('link', null), metas = val('metas', {}), listas = val('listas', []), verba = val('verba', []), lives = val('lives', []), materiais = val('materiais', []); const layout = {}; for (const k of Object.keys(P)) if (k.startsWith('layout:')) layout[k.slice(7)] = val(k, {});
+const gsf = val('grupos_sf', []), nGru = {}; for (const g of gsf) { base[g.n] = { n: g.p, em: g.em }; nGru[g.c] = g.n; } if (link && link.c) link.para = nGru[link.c] || 'outro convite';
 const idade = (q) => q ? Math.round((Date.parse(agora.replace(' ', 'T') + 'Z') - Date.parse(q.replace(' ', 'T') + 'Z')) / 60000) : null;
-const NOMES = { 'api-00': ['Confirmação de inscrição', 'insc_u1'], 'api-00-grupo': ['Link do grupo', 'resposta ao botão'], 'api-00-pergunta': ['Você já entrou?', 'resposta ao botão'], 'api-00-entrei': ['Boas-vindas', 'resposta ao botão'], 'api-00-ainda': ['Link de novo', 'resposta ao botão'], 'api-00-sair': ['Saída confirmada', 'resposta ao botão'] };
+const NOMES = { 'api-00': ['Confirmação de inscrição', 'insc_u4'], 'api-00-grupo': ['Link do grupo', 'resposta ao botão'], 'api-00-pergunta': ['Você já entrou?', 'resposta ao botão'], 'api-00-entrei': ['Boas-vindas', 'resposta ao botão'], 'api-00-ainda': ['Link de novo', 'resposta ao botão'], 'api-00-sair': ['Saída confirmada', 'resposta ao botão'] };
 const envTab = T('Envios'), cliTab = T('Cliques'), saiTab = T('Sairam'), gruTab = T('Grupo'), entTab = T('Entregas');
 const hora = (q) => String(q || '').slice(0, 13);
 function calc(comTeste) {
@@ -35,8 +36,9 @@ function calc(comTeste) {
   for (const x of gruTab) { if (!comTeste && (x.grupo === 'TESTE' || norm(x.telefone) === TESTE)) continue; const n = (String(x.grupo).match(/#\d+/) || [x.grupo])[0], o = g(n), e = x.evento === 'ENTROU', time = equipe.has(norm(x.telefone));
     if (x.quando > (base[n]?.em || '')) o.delta += e ? 1 : -1;
     if (time && !comTeste) continue; if (e) { o.ent++; ent++; hE[hora(x.quando)] = (hE[hora(x.quando)] || 0) + 1; } else { o.sai++; sai++; hS[hora(x.quando)] = (hS[hora(x.quando)] || 0) + 1; } if (x.quando > o.ult) o.ult = x.quando; }
-  const conv = {}; for (const c of convites) conv[c.nome] = c;
-  const grupos = Object.values(gr).filter(o => /#\d/.test(o.nome) || comTeste).map(o => ({ ...o, pessoas: base[o.nome] ? base[o.nome].n + o.delta : null, convite: conv[o.nome]?.ok ?? null, abertoPara: conv[o.nome]?.titulo || '' })).sort((a, b) => a.nome < b.nome ? -1 : 1);
+  const conv = {}; for (const c of convites) conv[c.nome] = c; for (const z of gsf) if (conv[z.n] && conv[z.n].c !== z.c) conv[z.n] = { ...conv[z.n], ok: null, novo: true };
+  const grupos = Object.values(gr).filter(o => /#\d/.test(o.nome) || comTeste).map(o => ({ ...o, pessoas: base[o.nome] ? base[o.nome].n + o.delta : null, convite: conv[o.nome]?.ok ?? null, cnovo: !!conv[o.nome]?.novo, c: (gsf.find(z => z.n === o.nome) || {}).c || '', lido: (gsf.find(z => z.n === o.nome) || {}).em || '', abertoPara: conv[o.nome]?.titulo || '' })).sort((a, b) => a.nome < b.nome ? -1 : 1);
+  const nEnv = envTab.filter(e => ok(e.telefone) && /^api\|/.test(e.chave || '') && String(e.codigo).endsWith('api-00')).length; if (nEnv) { const o = pe('api-00'); o.env = Math.max(o.env, nEnv); o.pen = Math.max(0, o.env - o.ent - o.fal); }
   const tot = Object.values(pecas).reduce((a, o) => { for (const k of ['env', 'ent', 'lid', 'cli', 'fal', 'pen', 'custo']) a[k] += o[k]; return a; }, { env: 0, ent: 0, lid: 0, cli: 0, fal: 0, pen: 0, custo: 0 });
   const insc = leads.total + (comTeste ? leads.testes : 0), conf = pecas['api-00'] || { env: 0, ent: 0, lid: 0 };
   const clG = (bot.SEM07_GRUPO || new Set()).size, entrei = (bot.SEM07_ENTREI || new Set()).size, ainda = (bot.SEM07_AINDA || new Set()).size;
@@ -74,7 +76,7 @@ const agenda = { proximos: ab.filter(l => l.q >= agora).slice(0, 14), atrasados:
 for (const l of L) { const c = agenda.cpl[l.etapa] = agenda.cpl[l.etapa] || { data: l.data, total: 0, env: 0, canais: {} }; c.total++; if (l.status === 'ENVIADO') c.env++; const k = c.canais[l.canal] = c.canais[l.canal] || [0, 0]; k[1]++; if (l.status === 'ENVIADO') k[0]++; }
 // alertas
 const al = [], A = (n, t, o) => al.push({ n, t, o });
-for (const c of convites) if (c.ok === false) A('critico', `Convite do grupo ${c.nome} não funciona`, 'Quem cair nele não entra. Gere um convite novo no SendFlow.');
+for (const c of convites) if (c.ok === false && (!gsf.length || gsf.some(z => z.n === c.nome && z.c === c.c))) A('critico', `Convite do grupo ${c.nome} não funciona`, 'Quem cair nele não entra. Gere um convite novo no SendFlow.');
 if (link && link.ok === false) A('critico', 'Link de entrada (sndflw) não abre o convite', link.msg || '');
 saude.templates = tpls;
 for (const t of saude.templates || []) { if (t.status !== 'APPROVED') A('serio', `Template ${t.nome} está ${t.status}`, ''); if (t.categoria && t.categoria !== 'UTILITY') A('critico', `Template ${t.nome} virou ${t.categoria}`, 'Custa cerca de 6 vezes mais.'); if (t.qualidade === 'LOW') A('serio', `Template ${t.nome} com qualidade baixa`, ''); }
@@ -83,11 +85,11 @@ if (saude.numero?.status === 'FLAGGED') A('atencao', 'O 1864 está sinalizado pe
 for (const p of real.pecas) if (p.env >= 20 && p.fal / p.env > 0.1) A('serio', `${p.nome}: ${Math.round(100 * p.fal / p.env)}% de falha`, `${p.fal} de ${p.env} mensagens`);
 for (const a of ac.automacoes || []) if (String(a.status) !== '1') A('atencao', `${a.nome} está desligada`, 'Ligue na aba E-mail.');
 if ((ac.semForm || []).length && (ac.automacoes || []).some(a => a.id === '654' && String(a.status) === '1')) A('critico', `E-mails ${ac.semForm.map(x => x.slice(-2)).join(' e ')} estão sem o link do formulário e a jornada está ligada`, 'Quem receber vê [LINK DO FORMULÁRIO] no botão.');
+{ const a3 = (ac.automacoes || []).find(a => a.id === '653'), fl = a3 ? real.insc - a3.ent : 0; if (a3 && fl > 3) A('critico', `${fl} inscritos não entraram no e-mail de confirmação`, 'Eles se inscreveram antes da troca do gatilho para a lista da página (25/11, 10h16).'); }
 if (soltos.length) A('serio', `${soltos.length} disparo(s) de API sem linha na planilha: ${soltos.map(p => p.codigo).join(', ')}`, 'Ponha o código na coluna TEMPLATE / NÚMERO da linha do disparo.');
 const vivas = linhas.filter(l => !fim.has(l.status) && l.q && l.q >= agora), lim48 = brt(agoraMs + 48 * 3600e3), semAp = vivas.filter(l => l.q <= lim48 && l.rev.est !== 'APROVADO' && l.rev.est !== 'CANCELADO'), agNao = vivas.filter(l => /AGEND|PROGR/.test(l.status) && ['REPROVADO', 'AJUSTE', 'CANCELADO'].includes(l.rev.est));
 if (agNao.length) A('critico', `${agNao.length} peça(s) agendadas sem estar aprovadas`, agNao.slice(0, 3).map(l => l.peca + ' (' + l.canal + ', ' + l.rev.est.toLowerCase() + ')').join('; ') + '. Cancele na ferramenta.');
 if (semAp.length) A('serio', `${semAp.length} peça(s) saem em até 48 horas e ainda não foram aprovadas`, 'Veja em Aprovação.');
-A('critico', 'Horário dos encontros: aqui está 20h, a página do aquecimento e os roteiros dizem 19h30', 'A confirmação por API e os e-mails no ar dizem 20h. Confirme qual vale.');
 if (semNum.length) A('atencao', `${semNum.length} disparo(s) enviados sem métrica na planilha`, 'Veja em Agenda, Diário de disparos.');
 if (real.insc > 0 && real.conf.env === 0) A('atencao', `${real.insc} inscrito(s) e nenhuma API enviada`, liga.api ? 'O onboarding está ligado: confira o fluxo.' : 'O onboarding da API está desligado.');
 if (agenda.atrasados.length) A('serio', `${agenda.atrasados.length} disparo(s) com a hora passada e sem status final`, 'Veja em Agenda.');

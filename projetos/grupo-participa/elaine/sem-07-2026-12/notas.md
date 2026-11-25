@@ -48,3 +48,9 @@ atualizado: 2026-11-25
 | 25/11 10h25 | Planilha | LIVES 5 a 14 (títulos, YouTube; horários de encontro não mexidos), MATERIAIS 8 a 12 e 27 a 34, CONFIG B23 (meta 1.800) e B26 (fim da captação 06/12) | FEITO | R$ 0 |
 | 25/11 10h26 | Painel | Alerta do horário atualizado e fluxos no ar. Nada enviado a inscritos | FEITO | R$ 0 |
 | 25/11 10h26 | Horário | Página e roteiros dizem 19h30 (dito inclusive na fala do CPL 1); no ar segue 20h. Régua desalinhada da duração: abertura da Sessão 21h30/21h45 e depois do encontro 22h caem após o fim (CPL 3 tem 75 min; preço aos 43 min) | PENDENTE | R$ 0 |
+| 25/11 10h44 | API | Conferido: 43 de 43 inscritos com API e lista; 40 entregues, 6 aguardando o aparelho. Aviso de leitura corrigido no fluxo ENTREGAS; 11 leituras recuperadas | FEITO | R$ 3,44 |
+| 25/11 10h46 | E-mail | ALERTA: gatilho da 653 e da 654 trocado para a lista 732 às 10h16 (não foi o Claude). 38 inscritos anteriores ficaram sem a confirmação e a jornada; nada enviado | PENDENTE | R$ 0 |
+| 25/11 10h55 | Horário | 19h30 por ordem do Marcos Paulo: 17 e-mails do AC, boas-vindas do n8n, 127 horários da régua, LIVES, CONFIG | FEITO | R$ 0 |
+| 25/11 10h58 | E-mail | Prévias dos 17 e-mails traziam texto de outro evento (24 a 26 de agosto, Curso Nacional de Holding); limpas antes do 1º envio da jornada | FEITO | R$ 0 |
+| 25/11 11h02 | API | insc_u4 (19h30) APROVADO em Utilidade; teste no 1203 ENTREGUE; no onboarding desde 11h03 | TESTE OK | R$ 0,08 |
+| 25/11 11h15 | Painel | v7: Aprovação em caminho por canal, aba Conteúdo (pauta, 9 roteiros, encontros, oferta, público, prazos), Materiais organizados, grupos em até 9 min com botão de atualizar. Testado em computador e celular, limpo | FEITO | R$ 0 |
