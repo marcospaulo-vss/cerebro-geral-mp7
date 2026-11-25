@@ -21,4 +21,12 @@ if modo == '--envio':
         d = v3('GET', f'contacts?listid=732&status=1&limit=100&offset={off}')['contacts']; foto += [x['email'].lower() for x in d]; off += 100
         if len(d) < 100: break
     with open(f'{O}/foto-{cod}.csv', 'w', encoding='utf-8-sig', newline='') as f: w = csv.writer(f); w.writerow(['email']); w.writerows([e] for e in foto)
-    print('lista congelada', len(foto), v1('campaign_status', {'id': cid, 'status': '1', 'sdate': time.strftime('%Y-%m-%d %H:%M:%S')}))
+    trava = os.path.expanduser(f'~/.local/share/sem-07/{cod}.enviado')
+    with open(trava, 'x') as f: f.write(time.strftime('%F %T'))  # não deixa enviar duas vezes
+    r = v1('campaign_create', {'type': 'single', 'name': f'[sem-07-2026-12] E-MAIL · {cod} · LIVE 1 · {q}', 'status': '1', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': time.strftime('%Y-%m-%d %H:%M:%S'), 'p[732]': '732', f'm[{mid}]': '100'})
+    assert r.get('id'), r; print('lista congelada', len(foto), '| campanha', r['id'], r.get('result_message'))
+    for _ in range(20):
+        k = v3('GET', f"campaigns/{r['id']}")['campaign']
+        if k['status'] == '5': break
+        time.sleep(15)
+    print('ENVIADOS', k['send_amt'], 'status', k['status'], 'campanha', r['id'])
