@@ -1,7 +1,7 @@
 """Quem recebeu cada disparo do Seminário 07/12: CSV por peça (nome, e-mail, número, canal, recebeu, situação, dia, tema) e, com --planilha, os números na linha da peça.
 Só lê Infobip, n8n e AC; não envia nada. O CSV tem dado de lead: sai em ~/Downloads/sem-07-recebidos (fora do git). Rodar da raiz do repo.
 Uso: python3 -I recebidos.py <api-NN | email-NN> "<tema>" [--planilha] [--campanha <id do AC>]"""
-import calendar, csv, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
+import calendar, csv, datetime, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
 TAG, LEADS, MENS = 'sem-07-2026-12', '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE'
 # código do disparo → ID DA PEÇA (coluna Y): cadastrar aqui a cada disparo novo
 ID = {'api-50': 'A001', 'api-15': 'A015', 'api-16': 'A016', 'api-17': 'A017', 'email-17': 'E002', 'email-18': 'E031', 'email-19': 'E032'}
@@ -57,7 +57,7 @@ else:
     if not cid:
         cs = [c for c in get(B + '/api/3/campaigns?limit=100&orders[id]=DESC', H)['campaigns'] if c['name'].startswith(f'[{TAG}]') and re.search(rf'\b{cod}\b', c['name'])]
         assert len(cs) == 1, f'{len(cs)} campanhas com {cod}: passe --campanha'; cid = cs[0]['id']
-    c = get(f'{B}/api/3/campaigns/{cid}', H)['campaign']; quando = br(c.get('sdate'))
+    c = get(f'{B}/api/3/campaigns/{cid}', H)['campaign']; quando = datetime.datetime.fromisoformat(c['sdate']).astimezone(datetime.timezone(datetime.timedelta(hours=-3))).strftime('%Y-%m-%d %H:%M')  # o AC devolve no fuso dele (-06:00)
     def rel(acao):
         out = {}
         for k, o in get(f'{B}/admin/api.php?' + urllib.parse.urlencode({'api_action': acao, 'api_output': 'json', 'campaignid': cid}), H).items():

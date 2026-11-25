@@ -108,3 +108,7 @@ atualizado: 2026-11-25
 | 25/11 18h30 | API | api-16 "Falta 1 hora" saiu pelo n8n: 71 inscritos + 1203, nenhum número repetido (72 únicos). 18h37: 57 entregues, 4 lidas, 2 falhas, 12 sem confirmação | ENVIADO | R$ 4,56 |
 | 25/11 18h30 | E-mail | email-18 saiu pelo AC (4006): 76 enviados, 1 devolvido, 2 abertos às 18h37 | ENVIADO | R$ 0 |
 | 25/11 18h37 | API / E-mail | Números do "Hoje": api-15 53 entregues, 14 lidas; email-17 1 aberto e 1 clique de 65. Aberturas muito baixas, a investigar | FEITO | R$ 4,24 |
+| 25/11 19h30 | API | api-17 "Começou" saiu pelo n8n: 76 inscritos + 1203, nenhum número repetido (77 únicos); teste das 19h25 entregue no 1203. 19h43: 61 entregues, 10 lidas, 1 falha, 14 sem confirmação | ENVIADO | R$ 4,88 |
+| 25/11 19h30 | E-mail | email-19 saiu pelo AC (4007): 81 enviados, 1 devolvido, 0 abertos às 19h43 | ENVIADO | R$ 0 |
+| 25/11 19h43 | API / E-mail | Números atualizados: api-15 53 entregues e 20 lidas; api-16 58 e 12; email-17 2 abertos de 65; email-18 2 abertos de 74 | FEITO | R$ 13,76 (3 APIs) |
+| 25/11 19h43 | LISTAS | 6 CSVs da live 1 na pasta LISTAS e na aba LISTAS (linhas 10 a 15). Corrigida a hora dos CSVs de e-mail, que saía 3 h a menos. Os 2 retratos das 16h45 viraram APAGAR | FEITO | R$ 0 |
