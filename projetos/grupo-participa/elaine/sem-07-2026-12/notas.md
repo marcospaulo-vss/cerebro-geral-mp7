@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: sem-07-2026-12
-atualizado: 2026-11-24
+atualizado: 2026-11-25
 ---
 
 # Notas · Seminário 07/12 · Dra. Elaine
@@ -44,3 +44,7 @@ atualizado: 2026-11-24
 | 24/11 17h45 | Planilha | Abas REVISÃO e MATERIAIS; colunas Y a AD (ID, revisão, observações, modelo de setembro, grupos antigos); etapa AQUECIMENTO em API e E-MAIL; faltam 5 a 1 no GRUPO (11h) e no E-MAIL (12h); LIVES com 25, 30/11 e 02/12 (sem hora e tema) | FEITO | R$ 0 |
 | 24/11 17h45 | Horário | Tarefa 17tya50yn79 do Arthur (24/11) diz CPLs às 19h30; planilha, template insc_u1 e e-mails no ar dizem 20h. Nada alterado | PENDENTE | R$ 0 |
 | 24/11 17h30 | Leads | Aba Leads só com o cabeçalho (a inscrita das 15h36 saiu da planilha; não foi o Claude) | PENDENTE | R$ 0 |
+| 25/11 10h25 | Estratégia | Lidos 6 PDFs, 1 `.md` e a página "Aquecimento Seminário Dra. Elaine (Copy)", com 9 roteiros completos (3 lives, 3 vídeos, 3 CPLs). Resumo em `aquecimento-e-oferta.md`, textos em `roteiros/` | FEITO | R$ 0 |
+| 25/11 10h25 | Planilha | LIVES 5 a 14 (títulos, YouTube; horários de encontro não mexidos), MATERIAIS 8 a 12 e 27 a 34, CONFIG B23 (meta 1.800) e B26 (fim da captação 06/12) | FEITO | R$ 0 |
+| 25/11 10h26 | Painel | Alerta do horário atualizado e fluxos no ar. Nada enviado a inscritos | FEITO | R$ 0 |
+| 25/11 10h26 | Horário | Página e roteiros dizem 19h30 (dito inclusive na fala do CPL 1); no ar segue 20h. Régua desalinhada da duração: abertura da Sessão 21h30/21h45 e depois do encontro 22h caem após o fim (CPL 3 tem 75 min; preço aos 43 min) | PENDENTE | R$ 0 |

@@ -87,7 +87,7 @@ if (soltos.length) A('serio', `${soltos.length} disparo(s) de API sem linha na p
 const vivas = linhas.filter(l => !fim.has(l.status) && l.q && l.q >= agora), lim48 = brt(agoraMs + 48 * 3600e3), semAp = vivas.filter(l => l.q <= lim48 && l.rev.est !== 'APROVADO' && l.rev.est !== 'CANCELADO'), agNao = vivas.filter(l => /AGEND|PROGR/.test(l.status) && ['REPROVADO', 'AJUSTE', 'CANCELADO'].includes(l.rev.est));
 if (agNao.length) A('critico', `${agNao.length} peça(s) agendadas sem estar aprovadas`, agNao.slice(0, 3).map(l => l.peca + ' (' + l.canal + ', ' + l.rev.est.toLowerCase() + ')').join('; ') + '. Cancele na ferramenta.');
 if (semAp.length) A('serio', `${semAp.length} peça(s) saem em até 48 horas e ainda não foram aprovadas`, 'Veja em Aprovação.');
-A('critico', 'Horário dos encontros: aqui está 20h, a tarefa do Arthur de hoje diz 19h30', 'A confirmação por API e os e-mails no ar dizem 20h. Confirme qual vale.');
+A('critico', 'Horário dos encontros: aqui está 20h, a página do aquecimento e os roteiros dizem 19h30', 'A confirmação por API e os e-mails no ar dizem 20h. Confirme qual vale.');
 if (semNum.length) A('atencao', `${semNum.length} disparo(s) enviados sem métrica na planilha`, 'Veja em Agenda, Diário de disparos.');
 if (real.insc > 0 && real.conf.env === 0) A('atencao', `${real.insc} inscrito(s) e nenhuma API enviada`, liga.api ? 'O onboarding está ligado: confira o fluxo.' : 'O onboarding da API está desligado.');
 if (agenda.atrasados.length) A('serio', `${agenda.atrasados.length} disparo(s) com a hora passada e sem status final`, 'Veja em Agenda.');

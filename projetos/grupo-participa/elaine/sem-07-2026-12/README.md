@@ -82,3 +82,7 @@ Abas PAINEL, API, E-MAIL, GRUPO, LIGAÇÃO, SMS, ONBOARDING e CONFIG. Colunas ig
 ## Aba NOTAS (24/11)
 
 Visível de novo, a pedido do Marcos Paulo. **Toda ação** entra com `pecas/fonte/planilha/anota.py` (o pedido dele em nome dele, o que foi feito em nome do Claude), além do `notas.md`. Edição manual da planilha não entra sozinha.
+
+## Aquecimento, roteiros e oferta (25/11)
+
+Pauta, minutagem dos CPLs, oferta, público, prazos e divergências em `aquecimento-e-oferta.md`; textos completos em `roteiros/`. Ler antes de escrever qualquer copy do evento.
