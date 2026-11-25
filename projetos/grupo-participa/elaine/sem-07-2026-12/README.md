@@ -85,8 +85,12 @@ Visível de novo, a pedido do Marcos Paulo. **Toda ação** entra com `pecas/fon
 
 ## Horário: 19h30 (25/11, ordem do Marcos Paulo)
 
-Trocado em: template `sem_07_2026_12_insc_u4` (Utilidade, no onboarding desde 25/11 11h03), boas-vindas do n8n, 17 e-mails do AC (653 e 654), régua da planilha, LIVES e CONFIG. Falta: docs de copy do onboarding no Drive, descrição dos grupos e página. Prévias (preheader) dos 17 e-mails limpas: traziam texto de outro evento.
+Trocado em: template `sem_07_2026_12_insc_u4` (Utilidade, no onboarding desde 25/11 11h03), boas-vindas do n8n, 17 e-mails do AC (653 e 654), régua da planilha, LIVES e CONFIG. Docs de copy do onboarding corrigidos em 25/11. Falta: descrição dos grupos e página. Prévias (preheader) dos 17 e-mails limpas: traziam texto de outro evento.
 
 ## Aquecimento, roteiros e oferta (25/11)
 
 Pauta, minutagem dos CPLs, oferta, público, prazos e divergências em `aquecimento-e-oferta.md`; textos completos em `roteiros/`. Ler antes de escrever qualquer copy do evento.
+
+## Documentos das copies (25/11)
+
+Pasta COPIES · DISPAROS (1HDpKMI9WEOXMGc1hZqDFRkB85E7ATP1P) e ROTEIROS (1SJ5-RaorRiWRKtuVy4_VkJNJr19217Q4). Um documento por peça, gerado por `pecas/fonte/docs_copies.py`; IDs em `pecas/fonte/docs_ids.json` (código da peça → documento). Editar sempre no mesmo documento, pelo conector Google Docs (`read_doc`, `update_doc`), lendo antes. Coluna COPY "a escrever" = em branco; "abrir copy" = escrita. CPL 4 e 5 ficaram de fora. Donos dos arquivos: conta da Isabela; Marcos Paulo edita; Victor Hugo só lê.

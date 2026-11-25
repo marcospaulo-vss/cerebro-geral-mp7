@@ -76,6 +76,8 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - **Lista do AC**: desde 25/11 10h16 a 653 e a 654 disparam pela **732** (lista da página), não pela 733.
 - `confere_convites.py` confere o convite atual; convite trocado aparece como "novo" até conferir.
 
+- **Documento em branco**: coluna COPY com o texto "a escrever" vira `vazio` na coleta e não conta como copy (`temMaterial`). "Mandar para revisão" regrava a coluna G como "abrir copy".
+
 **Decisões**
 - n8n em vez de artefato do claude.ai: o artefato não lê endereço externo ao vivo. Sem Supabase nem Vercel (Promovaweb: usar o que já existe).
 - SendFlow: no máximo 1 consulta a cada 3 min, só leitura. Pessoas no grupo = última leitura (`grupos_sf`, 9 min) + entradas − saídas do sendhook.

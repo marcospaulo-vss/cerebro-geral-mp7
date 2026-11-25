@@ -16,13 +16,14 @@ if (l) {
   if (String(r[3]) !== l.peca || r[0] !== l.etapa || (l.cod && r[24] !== l.cod) || String(r[1]) !== l.data || String(r[2]).slice(0, 5) !== l.hora) return sai({ erro: 'Esta peça mudou na planilha há pouco. Toque em Atualizar agora e tente de novo em 1 minuto.' });
   st = r[7] || 'PENDENTE'; versao = versaoDe(l); mat = temMaterial(l); canal = l.canal; fase = l.etapa; quando = (l.data + ' ' + l.hora).trim(); peca = l.peca;
 } else { versao = onb.v; peca = onb.n; }
-if (acao === 'APROVADO' && !mat) return sai({ erro: 'Não dá para aprovar sem copy. Ponha o link da copy ou o texto primeiro.' });
+if (acao === 'APROVADO' && !mat) return sai({ erro: 'Não dá para aprovar sem copy. Escreva no documento e toque em Mandar para revisão.' });
 if (['ENVIADO', 'NÃO ENVIADO'].includes(st) && acao !== 'COMENTÁRIO') return sai({ erro: 'Esta peça já saiu. Só dá para comentar.' });
 if (acao === 'CANCELADO' && (!l || ['AGENDADO', 'PROGRAMADO', 'TESTE OK'].includes(st))) return sai({ erro: l ? 'Esta peça já está agendada na ferramenta. Cancelar aqui não impede o envio: peça o cancelamento na ferramenta primeiro.' : 'O onboarding está no ar. Desligue pela chave na aba API ou E-mail.' });
 const uid = C.createHash('sha256').update(eu.email).digest('hex').slice(0, 10), novo = { chave: cod, peca, versao, acao, obs, uid, nome: eu.nome, papel: eu.papel, quando: agora };
 const ev = $('Ler revisão').all().map(i => i.json).filter(e => e.chave === cod && e.acao), rev = estadoRev([...ev, novo], versao, mat, st === 'CANCELADO');
 const livre = ['PENDENTE', 'REVISÃO', 'AJUSTE', 'APROVADO', 'REPROVADO', 'CANCELADO'], H = { 'PARA REVISAR': 'REVISÃO', 'EM REVISÃO': 'REVISÃO', AJUSTE: 'AJUSTE', REPROVADO: 'REPROVADO', APROVADO: 'APROVADO', CANCELADO: 'CANCELADO', 'SEM COPY': 'PENDENTE' }[rev.est];
 const M = '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE', G = [], br = agora.slice(8, 10) + '/' + agora.slice(5, 7) + '/' + agora.slice(0, 4) + ' ' + agora.slice(11, 16), q = l ? `'${canal}'!` : '';
+if (l && l.vazio && acao === 'ENVIADA') G.push({ op: 'gravar', id: M, intervalo: `${q}G${l.linha}`, valores: [[`=HYPERLINK("${l.copy}";"abrir copy")`]] }); // a copy foi escrita no documento
 if (l) { if (livre.includes(st) && acao !== 'COMENTÁRIO' && H !== st) G.push({ op: 'gravar', id: M, intervalo: `${q}H${l.linha}`, valores: [[H]] });
   G.push({ op: 'gravar', id: M, intervalo: `${q}Z${l.linha}:AA${l.linha}`, valores: [[rev.est + (rev.v.length ? ' · ' + rev.v.map(x => x[0].split(' ')[0] + ': ' + x[2].toLowerCase()).join(', ') : ''), rev.h.filter(h => h[3]).slice(-4).map(h => `${h[0].slice(8, 10)}/${h[0].slice(5, 7)} ${h[1].split(' ')[0]}: ${h[3]}`).join('\n')]] }); }
 G.push({ op: 'anexar', id: M, aba: 'REVISÃO', valores: [[br, eu.nome, acao, canal, fase, quando, peca, obs, rev.est, cod]] });
