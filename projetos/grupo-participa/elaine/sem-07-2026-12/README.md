@@ -98,3 +98,7 @@ Pasta COPIES · DISPAROS (1HDpKMI9WEOXMGc1hZqDFRkB85E7ATP1P) e ROTEIROS (1SJ5-Ra
 ## Live 1 (25/11) e CSV de quem recebeu
 
 3 APIs (api-15 a 17, linhas A015 a A017) e 3 e-mails (email-17 a 19, E002, E031, E032), só inscritos. Copy: `copy/live-1/copies.md`, gerador `pecas/fonte/live1/pecas.py --hora --link`, artes `gera-artes.js`. Estreia gravada: dizer "começou", nunca "ao vivo". CSV por disparo: `pecas/fonte/recebidos.py <código> "<tema>" [--planilha]` (só lê; CSV em ~/Downloads/sem-07-recebidos, fora do git; cadastrar código → ID da peça no dicionário `ID`). E-mail: antes do envio, congelar a lista em `foto-<código>.csv` (o AC não diz quem recebeu, só quem abriu, clicou ou voltou). Código seguinte: api-18 e email-20.
+
+## Pasta no Drive (25/11)
+
+Tudo fica em **DISPAROS MP** (1qd0J2RznIANZvlDabBnyQYGiRM105RX5), dentro de 01.4 - DISPAROS do evento (Victor Hugo). Toda a empresa edita o que está ali, menos LISTAS, que tem herança desligada (só Marcos Paulo e a conta da Isabela): CSV de lead só vai dentro de LISTAS. A pasta antiga 1ojnHwtS5gkNzOGJNQzfu2FsDoRP5D-dr guarda só APAGAR.
