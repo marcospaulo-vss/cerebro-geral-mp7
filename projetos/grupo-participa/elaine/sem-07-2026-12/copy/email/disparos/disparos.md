@@ -26,7 +26,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > São poucos minutos. Assista e mande para quem cuida de tudo na sua família:
 
-## E004 · AQUECIMENTO · 30/11 às 12:00 · Live 2 · hoje
+## E004 · AQUECIMENTO · 30/11 às 16:00 · Live 2 · hoje
 
 **Assunto:** Hoje: a conta que chega para o seu filho
 **Pré-cabeçalho:** O que muda em 2027 para quem tem imóvel no Rio.
@@ -36,7 +36,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > Essa conta não chega para você. Chega para ele, antes de receber, com o dinheiro da família bloqueado.
 >
-> Hoje tem live no meu canal do YouTube sobre isso:
+> Hoje, às 19h30, tem live no meu canal do YouTube sobre isso:
 >
 > **Reforma tributária e herança: o que muda em 2027 para quem tem imóvel no Rio.**
 >
@@ -60,7 +60,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > E, no fim, mostro a única hora em que dá para evitar tudo isso. Essa hora não é depois. Assista:
 
-## E006 · AQUECIMENTO · 02/12 às 15:00 · Live 3 · hoje
+## E006 · AQUECIMENTO · 02/12 às 16:00 · Live 3 · hoje
 
 **Assunto:** "Isso eu já resolvi." Será?
 **Pré-cabeçalho:** Testamento, doação, seguro: o que cada um deixa para trás.
@@ -69,7 +69,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 > A frase mais perigosa que eu escuto não é "eu não fiz nada". É "isso eu já resolvi".
 >
-> Se você fez testamento, doou um imóvel, tem seguro, previdência ou conta conjunta, a live de hoje é para você:
+> Se você fez testamento, doou um imóvel, tem seguro, previdência ou conta conjunta, a live de hoje, às 19h30, é para você:
 >
 > **Já fiz testamento, doação ou seguro de vida: estou livre do inventário?**
 >
@@ -98,7 +98,6 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 **Assunto:** Falta 1 hora. Papel e caneta na mão
 **Pré-cabeçalho:** Chame os seus filhos: são eles que vão receber essa conta.
 **Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK DA LIVE 2]
-**Observação:** Horário proposto: live às 19h30, a confirmar.
 
 > Falta 1 hora para a nossa live sobre reforma tributária e herança.
 >
@@ -113,7 +112,6 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 **Assunto:** Começou: a conta que fica para os filhos
 **Pré-cabeçalho:** A live está no ar. Entre agora.
 **Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK DA LIVE 2]
-**Observação:** Horário proposto: live às 19h30, a confirmar.
 
 > A live começou.
 >
@@ -126,7 +124,6 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 **Assunto:** Falta 1 hora. E se faltar uma peça?
 **Pré-cabeçalho:** Testamento, doação e seguro: o que cada um deixa para trás.
 **Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK DA LIVE 3]
-**Observação:** Horário proposto: live às 19h30, a confirmar.
 
 > Falta 1 hora para a última live antes do Seminário.
 >
@@ -141,7 +138,6 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 **Assunto:** Começou: isso tira a família do inventário?
 **Pré-cabeçalho:** A última live antes do Seminário está no ar.
 **Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK DA LIVE 3]
-**Observação:** Horário proposto: live às 19h30, a confirmar.
 
 > A live começou.
 >

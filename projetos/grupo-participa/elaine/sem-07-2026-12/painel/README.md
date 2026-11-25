@@ -100,3 +100,5 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - **Copies no painel** (`copias()` em `monta_fluxo.py`): `disparos_email.py`, `live1/pecas.py` e `aquecimento.py` (IDs em `aquecimento_ids.json`).
 - **Grupos**: até 25/11 14h30 os eventos de #2 e #3 (suspensos) não contam e #4 virou #2 (`agrega.js`).
 - **Documentos**: modelo sem ficha, tema e cuidados, com prévia. `previas.py` gera as imagens (sobem no gist como `previa_<id>.jpg`), `docs_aquecimento.py` gera os novos. SendFlow: o nome do grupo já recebe o "#n" sozinho; mandar sem o número.
+
+- **Aquecimento separado (25/11 15h20):** etapa `AQUECIMENTO 1` a `6` na coluna A (regex `AQUECIMENTO(?: \d)?`). API sem template na Infobip mostra o texto de `copias` (`tplDe` com `rasc`), e os Disparos ganharam a Prévia ao lado da Revisão.
