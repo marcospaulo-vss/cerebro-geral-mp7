@@ -110,3 +110,10 @@ Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra
 - PB GERAL (35): 1832 e 6247 em 32; fora do #42, #47 e #50 (link inválido). 1223 admin em todos.
 - 6536 continua desconectado (conflito de sessão desde 25/11 17h38), falta reconectar por QR.
 - Campanhas antigas: lista do que falta em ~/.local/share/entrada-4n/pendentes-mcp.md; nada retomado.
+
+### 26/11 11h50, 6933 entra e todos os números em todas as campanhas (ordem do Marcos Paulo)
+- 6536 reconectado. 6933 conectado no SendFlow (novo).
+- 6536 e 6933 associados às 72 campanhas ativas (fora: SV, TESTES MARCOS PAULO, TESTEMP, CAMPANHA PADRÃO). Contas que já estavam foram mantidas (inclui 5005, 2536 e 1410, que não foram tirados).
+- Entradas: 1832, 1223, 6247, 6536 e 6933 em todas as campanhas, 3 ações por número ao mesmo tempo, prioridade seminário, PB, antigos do seminário, HT atual, ATMs, resto. Fila em ~/.local/share/entrada-4n/fila.txt.
+- 11h50: 6933 e 6536 entrando no seminário, PB VIP e PB GERAL; 1832, 1223 e 6247 em PB Antecipação, Antigos do Seminário e Leads Antigos Julho.
+- Conta "Ellen coordenação" (4695) não aparece mais na lista de contas do SendFlow.
