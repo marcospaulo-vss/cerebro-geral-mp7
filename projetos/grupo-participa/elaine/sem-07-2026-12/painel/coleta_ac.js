@@ -9,4 +9,8 @@ let dia = {}; try { dia = JSON.parse($('AC antes').first().json.valor || '{}') |
 const novo = !dia[hj]; if (novo) dia[hj] = {};
 for (const x of c) if (!(x.codigo in dia[hj])) dia[hj][x.codigo] = novo ? x.env : 0;
 for (const k of Object.keys(dia).sort().slice(0, -40)) delete dia[k];
-return [{ json: { chave: 'ac_dia', valor: JSON.stringify(dia), quando: agoraBr } }, { json: { chave: 'ac', valor: JSON.stringify({ campanhas: c, automacoes: au, semForm, lista: +($('AC lista').first().json.meta || {}).total || 0 }), quando: new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' ') } }];
+// confirmação por pessoa (653): só o resumo do fim do número e a hora, para o "Cada lead" do painel
+const C8 = require('crypto'), h8 = (t) => C8.createHash('sha256').update('sem07' + t).digest('hex').slice(0, 10), ca = $('AC 653 últimos').first().json || {}, cts = {}, em = {};
+for (const k of ca.contacts || []) cts[k.id] = k;
+for (const x of ca.contactAutomations || []) { const t = String((cts[x.contact] || {}).phone || '').replace(/\D/g, '').slice(-8); if (t && !em[h8(t)]) em[h8(t)] = new Date(Date.parse(x.adddate) - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' '); }
+return [{ json: { chave: 'ac_dia', valor: JSON.stringify(dia), quando: agoraBr } }, { json: { chave: 'ac', valor: JSON.stringify({ em, campanhas: c, automacoes: au, semForm, lista: +($('AC lista').first().json.meta || {}).total || 0 }), quando: new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16).replace('T', ' ') } }];

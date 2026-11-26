@@ -118,3 +118,10 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - Filtro próprio (`hF`, `hD`, `hC`; `data-hf`, `data-hc`, campo `hdi`), separado do filtro da jornada. Onboarding e automações do AC não entram (não são linha da planilha).
 - **E-mails no ar (26/11):** `monta_fluxo.no_ar()` lê no AC o assunto, a prévia e o HTML dos e-mails em `pendente_ac.json` (email-NN = mensagem 7431+NN), e a tela mostra isso no fluxo, no detalhe e em Números; a versão nova só aparece na Aprovação. Rodar `sobe_painel.py` de novo depois de gravar uma versão nova no AC.
 - **E-mails por dia:** a coleta de 2 min lê a chave `ac_dia` (nó "AC antes") e grava o total de cada e-mail na 1ª leitura do dia; do dia = marco seguinte (ou total atual) − marco do dia. Campanhas ganharam `ult` (último envio, Brasília). O Histórico usa isso para a confirmação (653) e a jornada (654).
+
+## 26/11 tarde: Visão geral mais limpa e Grupos no visual do WhatsApp
+
+- Topo: só os dias (clicáveis, `abreJ`) e a próxima live; sem barras e sem cartões. Avisos: `avisos()` mostra uma linha; a lista abre na gaveta (`data-avs`). Histórico: só disparos da planilha e da Infobip.
+- **Cada lead** (`cadaLead` em `agrega.js` e na tela): os 14 últimos inscritos com inscrição, API de confirmação (Entregas, api-00), e-mail de confirmação (nó "AC 653 últimos" na coleta de 2 min → `ac.em`, resumo do fim do número → hora) e entrada no grupo. `coleta_leads.js` passou a guardar o resumo no `ult`. Só nome e horas chegam à tela.
+- Saúde do sistema: quadros com `data-sp` abrem `popSaude` (nomes e horas). Gráfico de inscrições e grupo é acumulado.
+- Grupos: `zapConv`, `zapHead` e `ZBAR` desenham a conversa como no WhatsApp para computador; linha da planilha com PEÇA "AÇÃO · ..." vira aviso do sistema ("mudou o nome do grupo para ..."). Ver o grupo usa o grupo que o link abre (`saude.link.para`), sem seletor.
