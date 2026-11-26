@@ -39,3 +39,15 @@ Cada evento tem **uma tag padrão** no formato `<produto>-<dia>-<ano>-<mês>` (e
 Tag → lista e tag no AC → copies (aprovação) → templates no Unnichat (aprovação da Meta) → automação de onboarding (inativa, teste, ativa) → planilha → grupo → régua.
 
 Se fizer isto pela terceira vez, vira skill (`setup-evento-mensageria`).
+
+## 4. Grupo: ações de nome e descrição, e copy sem horário (26/11/2026)
+
+Regra do Marcos Paulo, vale para todo evento com grupo:
+
+- A comunicação no grupo começa no **Faltam 5**. Aquecimento (lives e vídeos antes) não tem nada no grupo.
+- Toda troca de nome ou de descrição é uma **linha própria na aba GRUPO** ("AÇÃO · Trocar nome" / "AÇÃO · Trocar descrição"), com o texto exato na coluna TEXTO DA MENSAGEM, status PENDENTE até sair.
+- Faltam 5 a 1: de manhã, antes da mensagem do dia, o nome vira "Seminário · faltam 5 dias" … "Seminário · falta 1 dia".
+- Dias do evento: de manhã "Seminário · Dia 1"; perto do início (~19h20) "Seminário · estamos ao vivo"; às 23h59 "Seminário · Dia 2", e assim por diante. Nunca "aula", nunca "sistêmico", nunca "falta 1 hora" no nome.
+- **Nenhuma copy nem nome de grupo com horário relativo** ("falta 1 hora", "faltam 2 horas"): usar "daqui a pouco", "em instantes", "em alguns minutos", "em algumas horas".
+- O SendFlow põe o "#n" sozinho: o texto do nome vai sem número.
+- Descrição pode mudar por fase (faltam, dia N, ao vivo), na voz do especialista e sem promessa.
