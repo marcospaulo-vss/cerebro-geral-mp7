@@ -1,5 +1,5 @@
-"""Recuperação de 26/11 (ordem do Marcos Paulo): leva para o grupo quem está fora, com o botão Entrar no grupo (SEM07_GRUPO),
-que segue o fluxo do onboarding (link do grupo → Já entrei → formulário). Duas peças, uma lista cada, sem repetir pessoa:
+"""Recuperação de 26/11 (ordem do Marcos Paulo): leva para o grupo quem está fora, com o botão Entrar no grupo, que abre o grupo direto
+(link curto do Switchy por peça; sem fluxo, ordem do Marcos Paulo 26/11 11h20). Duas peças, uma lista cada, sem repetir pessoa:
   api-51 (A002) quem entrou no grupo #1, que caiu, e não está em outro grupo
   api-52 (A003) inscrito que nunca entrou em grupo e cuja API de inscrição não falhou
 Tira equipe, quem apertou Sair e quem já recebeu a peça. Lista refeita no minuto do envio.
@@ -10,11 +10,12 @@ IB, IK = os.environ['INFOBIP_BASE_URL'], os.environ['INFOBIP_API_KEY']; ler = la
 FROM, TESTE, NK = ler('~/.config/infobip/remetente_1864'), re.sub(r'\D', '', ler('~/.config/infobip/teste_1203')), ler('~/.config/n8n/api_key')
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}; TAG = 'sem-07-2026-12'
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/'
+B = 'https://o.guardioesdolegado.com.br/'
 RODAPE = 'Para parar de receber mensagens, aperte Sair.'
 PECA = {
- 'api-51': {'id': 'A002', 'tpl': 'sem_07_2026_12_grupo_novo_u3', 'img': G + 'sem_07_grupo_novo_v2.jpg',
-   'txt': 'Atualização sobre a sua participação: o grupo do WhatsApp do meu Seminário em que você estava caiu e foi trocado por um novo.\n\nOs avisos e o link de acesso dos dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), são enviados somente no grupo novo. Toque em Entrar no grupo para receber o link de entrada.\n\nDra. Elaine Montenegro'},
- 'api-52': {'id': 'A003', 'tpl': 'sem_07_2026_12_reforco_u1', 'img': G + 'sem_07_insc.jpg',
+ 'api-51': {'id': 'A002', 'tpl': 'sem_07_2026_12_grupo_novo_u4', 'slug': 'grupo-novo-2-ap', 'img': G + 'sem_07_grupo_novo_v2.jpg',
+   'txt': 'Atualização sobre a sua participação: o grupo do WhatsApp do meu Seminário em que você estava caiu e foi trocado por um novo.\n\nOs avisos e o link de acesso dos dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), são enviados somente no grupo novo. Toque em Entrar no grupo para entrar agora.\n\nDra. Elaine Montenegro'},
+ 'api-52': {'id': 'A003', 'tpl': 'sem_07_2026_12_reforco_u2', 'slug': 'grupo-oficial-ap', 'img': G + 'sem_07_insc.jpg',
    'txt': 'Olá! Aqui é a Dra. Elaine Montenegro.\n\nAviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.\n\nCaso ainda não tenha entrado no grupo oficial do WhatsApp, toque em Entrar no grupo: o link de acesso de cada noite é enviado somente lá.'}}
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def norm(t):
@@ -48,7 +49,7 @@ def listas():
     return {'api-51': a51, 'api-52': a52}, falhou, len(insc)
 def msg(c, t, b):
     p = PECA[c]; return {'from': FROM, 'to': t, 'callbackData': b, 'notifyUrl': 'https://n8n.grupoparticipa.app.br/webhook/sem-07-entregas-7d04e6b9f218', 'notifyContentType': 'application/json',
-        'content': {'templateName': p['tpl'], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': []}, 'header': {'type': 'IMAGE', 'mediaUrl': p['img']}, 'buttons': [{'type': 'QUICK_REPLY', 'parameter': 'SEM07_GRUPO'}, {'type': 'QUICK_REPLY', 'parameter': 'SEM07_SAIR'}]}}}
+        'content': {'templateName': p['tpl'], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': []}, 'header': {'type': 'IMAGE', 'mediaUrl': p['img']}, 'buttons': [{'type': 'URL', 'parameter': p['slug']}, {'type': 'QUICK_REPLY', 'parameter': 'SEM07_SAIR'}]}}}
 def enviar(m, b):
     d = json.load(urllib.request.urlopen(urllib.request.Request(IB + '/whatsapp/1/message/template', data=json.dumps({'bulkId': b, 'messages': m}).encode(), method='POST', headers=H), timeout=120)); g = {}
     for x in d['messages']: k = x['status']['groupName']; g[k] = g.get(k, 0) + 1
@@ -58,7 +59,7 @@ if modo == '--submeter':
     ex = tpls()
     for c, p in PECA.items():
         if p['tpl'] in ex: print(p['tpl'], 'já existe', ex[p['tpl']]['status'], ex[p['tpl']]['category']); continue
-        st = {'header': {'format': 'IMAGE', 'example': p['img']}, 'body': {'text': p['txt']}, 'footer': {'text': RODAPE}, 'type': 'MEDIA', 'buttons': [{'type': 'QUICK_REPLY', 'text': 'Entrar no grupo'}, {'type': 'QUICK_REPLY', 'text': 'Sair'}]}
+        st = {'header': {'format': 'IMAGE', 'example': p['img']}, 'body': {'text': p['txt']}, 'footer': {'text': RODAPE}, 'type': 'MEDIA', 'buttons': [{'type': 'URL', 'text': 'Entrar no grupo', 'url': B + '{{1}}', 'example': B + p['slug']}, {'type': 'QUICK_REPLY', 'text': 'Sair'}]}
         try: d = json.load(urllib.request.urlopen(urllib.request.Request(f'{IB}/whatsapp/2/senders/{FROM}/templates', data=json.dumps({'name': p['tpl'], 'language': 'pt_BR', 'category': 'UTILITY', 'structure': st}).encode(), method='POST', headers=H), timeout=60)); print(p['tpl'], d.get('status'), d.get('category'))
         except urllib.error.HTTPError as e: print(p['tpl'], e.code, e.read().decode()[:400])
 elif modo == '--ver':
