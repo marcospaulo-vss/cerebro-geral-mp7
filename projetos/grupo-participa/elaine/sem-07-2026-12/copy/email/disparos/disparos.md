@@ -14,7 +14,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** O que acontece no dia seguinte
 **Pré-cabeçalho:** Conta no banco, aluguel, condomínio. E ninguém pode assinar.
-**Botão:** ASSISTIR AO VÍDEO → [LINK DO VÍDEO 1]
+**Botão:** ASSISTIR AO VÍDEO → https://o.guardioesdolegado.com.br/conta-bloqueada-e
 
 > O pai faleceu na sexta-feira. Na segunda, a mãe foi ao banco pagar as contas do mês. E ouviu: "Sinto muito, senhora. A conta está bloqueada".
 >
