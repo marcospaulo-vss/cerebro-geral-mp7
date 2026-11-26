@@ -111,3 +111,8 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - **Verba:** já gastou, agendado, vai gastar; sobra na CONFIG (`SOBRA LIBERADA (R$)`); simulador com uma barra de pessoas.
 - **Visão geral:** Saúde do sistema e alerta de grupo suspenso. **Pessoas:** quem tem acesso, último acesso e o que cada perfil pode. A lista de Pessoas nunca carregava (resposta inicial de erro em `decidir.js`): corrigido.
 - E-mails futuros usam `visual_logo.py` (só a logo). `visual.py` fica para a live 1 de 25/11.
+
+## 26/11: Histórico de envios na Visão geral
+
+- Quadro `historico(G,d)` logo abaixo dos alertas: resumo de uma linha (envios por canal, mensagens, custo, não saiu, agendados, pendentes) e três colunas. Feitos = ENVIADO e NÃO ENVIADO (vermelho), mais disparos da Infobip sem linha. Agendados = AGENDADO, PROGRAMADO, TESTE OK. Pendentes = o resto com data; no Hoje entram também os atrasados.
+- Filtro próprio (`hF`, `hD`, `hC`; `data-hf`, `data-hc`, campo `hdi`), separado do filtro da jornada. Onboarding e automações do AC não entram (não são linha da planilha).

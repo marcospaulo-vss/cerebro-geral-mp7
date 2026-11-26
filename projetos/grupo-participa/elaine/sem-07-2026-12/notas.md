@@ -112,3 +112,4 @@ atualizado: 2026-11-25
 | 25/11 19h30 | E-mail | email-19 saiu pelo AC (4007): 81 enviados, 1 devolvido, 0 abertos às 19h43 | ENVIADO | R$ 0 |
 | 25/11 19h43 | API / E-mail | Números atualizados: api-15 53 entregues e 20 lidas; api-16 58 e 12; email-17 2 abertos de 65; email-18 2 abertos de 74 | FEITO | R$ 13,76 (3 APIs) |
 | 25/11 19h43 | LISTAS | 6 CSVs da live 1 na pasta LISTAS e na aba LISTAS (linhas 10 a 15). Corrigida a hora dos CSVs de e-mail, que saía 3 h a menos. Os 2 retratos das 16h45 viraram APAGAR | FEITO | R$ 0 |
+| 26/11 09:44 | Painel | Visão geral ganhou o quadro **Histórico de envios** (pedido dele): Feitos (inclui o que não saiu, em vermelho), Agendados (AGENDADO, PROGRAMADO, TESTE OK) e Pendentes (atrasados entram no Hoje). Filtro Hoje, Ontem, 7 dias ou um dia; e por canal. Lê as linhas da planilha (até 10 min) e a Infobip (na hora). Função `historico` em `painel/tela.html` | FEITO | R$ 0 |
