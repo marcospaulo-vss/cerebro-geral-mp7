@@ -65,6 +65,8 @@ Quando ele passar um número que falta, grave no `admins-equipe.json` e atualize
 
 ## 4. Criar os grupos com segurança
 
+> **26/11/2026, vale sobre os passos 2 e 4 abaixo:** o grupo é criado pela própria campanha (criação automática, modo seguro), nunca à mão com uma pessoa só. Associar à campanha só os números da lista de [[mensageria/criar-grupos-sendflow]] (nunca o 5005 nem a reserva), um único criador, e avisar o Marcos Paulo de toda campanha e grupo criados. Nome, foto e descrição não são obrigatórios para criar.
+
 1. Conferir a campanha com `get-release` (admins, limite, modo seguro) antes de criar.
 2. Criar o 1º grupo com `group-create` pela conta criadora, **com um único participante** (um dos obrigatórios conectados). Nunca colocar várias pessoas na criação: foi assim que o 2536 caiu em 10/11.
 3. Confirmar com `list-actions` que o `releaseGroupImport` deu `success` e pegar o link em `get-release-groups`.
