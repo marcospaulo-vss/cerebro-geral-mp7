@@ -45,6 +45,18 @@ def copias():
     for k,v in A.API.items(): c[ID['API-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','botoes':[['',b[0]] for b in v[5]],'falta':v[6]}
     for k,v in A.G.items(): c[ID['G-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','falta':v[5]}
     return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
+def no_ar(cods):
+    """Assunto, pré-cabeçalho e HTML que estão no AC agora (o que a pessoa recebe), para os e-mails com versão nova em aprovação.
+    email-NN da confirmação e da jornada = mensagem 7431+NN no AC (conferido em 26/11)."""
+    import urllib.request
+    d=os.path.expanduser('~/.config/activecampaign/'); K=open(d+'api_key').read().strip(); U=open(d+'base_url').read().strip().rstrip('/')
+    o={}
+    for c in cods:
+        n=int(c[-2:])
+        if n>16: continue
+        m=json.loads(urllib.request.urlopen(urllib.request.Request(f'{U}/api/3/messages/{7431+n}',headers={'Api-Token':K}),timeout=60).read())['message']
+        o[c]={'assunto':m['subject'],'pre':m.get('preheader_text') or '','html':m.get('html') or ''}
+    return o
 def pendentes():
     f=P+'/pecas/fonte/pendente_ac.json'
     return json.load(open(f)) if os.path.exists(f) else []
@@ -53,6 +65,6 @@ def monta():
     em=emails()
     import sys; sys.path.insert(0,D); import conteudo
     cp,vc=copias()
-    return {'copias':cp,'vc':vc,'pendAC':pendentes(),'conteudo':conteudo.monta(),'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
+    return {'copias':cp,'vc':vc,'pendAC':pendentes(),'noAr':no_ar(pendentes()),'conteudo':conteudo.monta(),'modelos':MODELOS,'versoes':versoes(API,em),'setembro':json.load(open(D+'/setembro.json')),'api':API,'emails':em,'docs':docs(),'planilha':'https://docs.google.com/spreadsheets/d/1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE/edit'}
 if __name__=='__main__':
     f=monta(); print(len(json.dumps(f)),len(f['emails']),len(f['docs'])); [print(e['cod'],e['dia'],e['espera'],e['assunto'],'|',e['bot']) for e in f['emails']]
