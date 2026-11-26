@@ -11,7 +11,7 @@ O sistema que o Marcos Paulo usa para ver e decidir a mensageria de um evento nu
 - **Endereço:** `https://n8n.grupoparticipa.app.br/webhook/painel-seminario`. Entra com e-mail e senha (login do próprio sistema). A chave antiga de leitura fica só em `~/.config/painel/sem-07`.
 - **Onde roda:** tudo no n8n da casa (sem Vercel, Supabase ou servidor novo). A página é um HTML único servido por um webhook. Os dados vêm de outro webhook que junta tabelas do n8n.
 - **Código:** `projetos/grupo-participa/elaine/sem-07-2026-12/painel/` (o projeto do Seminário é o primeiro; projeto novo copia essa pasta, ver [[novo-projeto]]).
-- **Nada aqui envia mensagem.** O painel lê, aprova, organiza e grava na planilha. Envio real só por ordem do Marcos Paulo, fora do painel.
+- **O painel não dispara peça.** Ele lê, aprova, organiza e grava na planilha; envio de disparo só por ordem do Marcos Paulo, fora do painel. **Atenção:** o administrador consegue, por chave no painel, ligar e desligar o onboarding (API e e-mail) e as automações do AC e trocar a descrição do grupo: ligar o onboarding faz sair mensagem paga. Ver [[plano-melhorias]] item 1.
 
 ## Documentos desta pasta
 
@@ -22,6 +22,7 @@ O sistema que o Marcos Paulo usa para ver e decidir a mensageria de um evento nu
 | [[dados]] | Chaves da tabela do painel, tabelas auxiliares e colunas da planilha que o sistema lê |
 | [[operacao]] | Como subir uma mudança, como testar, regras de segurança e de carga, o que nunca fazer |
 | [[novo-projeto]] | Passo a passo para ligar um evento novo |
+| [[plano-melhorias]] | Revisão pelos cursos de sistema (26/11): 23 melhorias em 3 ondas, com fonte |
 | [[versoes]] | O que entrou em cada versão (v1 a v10) e por quê |
 | [[historico]] | A spec original de 18/11 (ondas) |
 | [[estrutura-planilhas]] | Proposta de 23/11 de base em planilhas ligadas |
