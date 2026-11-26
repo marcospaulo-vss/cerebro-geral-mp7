@@ -11,6 +11,7 @@ Uma linha por chave: `chave`, `valor` (JSON), `quando` (Brasília).
 
 | Chave | Quem grava | Conteúdo |
 |---|---|---|
+| `avisos` | ação `aviso` do painel | histórico de avisos marcados: id (resumo do texto), aviso, causa, situação (visto, resolvido, aberto), o que foi feito, quem e quando. Um aviso marcado some da linha do topo; se o texto mudar (ex.: outro número), volta como novo |
 | `ac` | coleta 2 min (`coleta_ac.js`) | campanhas do evento (enviados, abertos, cliques, devolvidos, último envio), automações 653 e 654, pessoas na lista 732, `em` (hora da confirmação por pessoa, pelo resumo do número; não vai à tela) |
 | `ac_dia` | coleta 2 min | total de cada e-mail na 1ª leitura do dia (envios por dia = marco seguinte − marco do dia) |
 | `leads`, `nomes` | ONBOARDING · LEADS (`coleta_leads.js`) | contagem por hora e origem, últimos 40 (hora, origem, nome, resumo); `nomes` = resumo → duas palavras do nome |
