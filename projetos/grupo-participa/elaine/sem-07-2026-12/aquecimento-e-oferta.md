@@ -29,6 +29,8 @@ Fonte: página "Aquecimento Seminário Dra. Elaine (Copy)" (cópia do Marcos Pau
 | qui 03/12 | Vídeo 3 | A conversa antes da virada do ano: o que acontece com a sua família quando ela não acontece | sem janela |
 | 04 a 06/12 | YouTube a definir (trailer do CPL 1 previsto para 04/12) | | |
 
+**Grupo fora do aquecimento (ordem do Marcos Paulo, 26/11):** nenhuma mensagem de aquecimento (lives e vídeos) nos grupos; o aquecimento vai só por API e e-mail. As 12 peças G105 a G116 saíram da aba GRUPO (backup em `~/.local/share/sem-07/backup/grupo-2611-antes.json`).
+
 Horário das lives: não decidido (no PB foram às 19h30). Reel todo dia, de material antigo. Sets: 24/11 17h30 a 20h30; 27/11 15h a 16h45 (CPL 2); 28/11 9h a 12h30 (live 2, CPL 3 reserva, vídeo 2). Elaine em Miami de 30/11 a 07/12 (a confirmar), Clínica 01 e 02/12. Congresso do THB começa 11/12 com a mesma equipe.
 
 ## Minutagem que manda na régua (encontro às 19h30)

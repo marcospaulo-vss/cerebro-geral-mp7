@@ -2,8 +2,8 @@
 tipo: copy
 projeto: sem-07-2026-12
 canal: grupo (SendFlow)
-status: revisada em 25/11, aguarda aprovação; no SendFlow está "descrii"
-atualizado: 2026-11-25
+status: revisada em 25/11, aguarda aprovação; 26/11 sem menção ao aquecimento (nada de aquecimento no grupo); no SendFlow está "descrii"
+atualizado: 2026-11-26
 ---
 
 # Grupo · Seminário 07/12
@@ -16,7 +16,7 @@ atualizado: 2026-11-25
 > Aqui é a Dra. Elaine Montenegro. Este é o grupo oficial do meu Seminário de Estruturação Patrimonial da Família.
 >
 > 📝 *Para aproveitar as três noites*
-> Separe papel e caneta e chame quem decide com você. Até lá, tem lives e vídeos de aquecimento no meu canal do YouTube.
+> Separe papel e caneta e chame quem decide com você.
 >
 > 📅 7, 8 e 9 de dezembro (segunda, terça e quarta)
 > ⏰ 19h30 (horário de Brasília)
