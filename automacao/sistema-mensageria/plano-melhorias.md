@@ -1,7 +1,7 @@
 ---
 tipo: plano
 atualizado: 2026-11-26
-status: proposta, aguardando o Marcos Paulo escolher
+status: onda 1 em andamento (itens 1 a 5 feitos em 26/11)
 ---
 
 # Plano de melhorias (revisão pelos cursos, 26/11/2026)
@@ -10,13 +10,15 @@ Revisão do sistema pelos cursos de sistema do cérebro: Bruno Bracaioli (métod
 
 ## Onda 1 · antes de 07/12 (segurança do evento)
 
+Feitos em 26/11: 1 a 5 (ver [[operacao]]). No item 4 a trava ficou dentro do `sobe_painel.py`, que vale para qualquer pessoa que rodar o script, não só para o Claude. No item 6, os fluxos do painel já não guardavam execução com sucesso (`saveDataSuccessExecution: none`) desde a v1; falta a limpeza automática, que é do servidor.
+
 | # | O que | Por quê | Fonte |
 |---|---|---|---|
-| 1 | **Confirmação com prévia** nas ações do painel que mudam o que está no ar (ligar onboarding de API/e-mail, automações do AC, descrição do grupo): mostra quantos recebem e o custo, pede confirmação escrita e registra quem fez | hoje um clique de administrador liga envio pago sem prévia | Bruno `frameworks/11` (gate humano); `MAPA_MENTAL` Decisões |
-| 2 | **Cópia e volta no `sobe_painel.py`**: salva os fluxos atuais (fora do git) antes de regravar; modo "só mostrar o que muda" | se cair no meio, metade fica nova e metade velha, sem volta | Bruno `frameworks/06` (manutenção) e `11` |
-| 3 | **Conferência automática antes de subir**: `node --check` da tela e dos `.js` + testes com dados de exemplo de `agrega.js`, `revisao_lib.js` e `acoes.js`; sobe só com tudo verde | hoje a checagem é manual | Bruno `frameworks/06` (aceite, TDD) e `04` |
-| 4 | **Janela de disparo vira trava** (hook que bloqueia `sobe_painel.py` de 6 min antes a 6 min depois de disparo grande) | hoje é só uma linha no `operacao.md` | Bruno `frameworks/04`; `MAPA_MENTAL` Decisões |
-| 5 | **Alarme de falha**: Error Workflow no n8n avisa no WhatsApp (fluxo, erro, link) só no urgente; alertas de template virou Marketing/pausado, entrega caiu, saldo baixo, coleta parada | "e-mail parado" só aparece se alguém olhar; já houve R$ 2.062 a mais por template em Marketing | Bruno `09` (regra 7); Promovaweb `frameworks/03` §2; `mensageria/licoes-e-incidentes.md` |
+| 1 | ✅ **Confirmação com prévia** nas ações do painel que mudam o que está no ar (ligar onboarding de API/e-mail, automações do AC, descrição do grupo): mostra quantos recebem e o custo, pede confirmação escrita e registra quem fez | hoje um clique de administrador liga envio pago sem prévia | Bruno `frameworks/11` (gate humano); `MAPA_MENTAL` Decisões |
+| 2 | ✅ **Cópia e volta no `sobe_painel.py`**: salva os fluxos atuais (fora do git) antes de regravar; modo "só mostrar o que muda" | se cair no meio, metade fica nova e metade velha, sem volta | Bruno `frameworks/06` (manutenção) e `11` |
+| 3 | ✅ **Conferência automática antes de subir**: `node --check` da tela e dos `.js` + testes com dados de exemplo de `agrega.js`, `revisao_lib.js` e `acoes.js`; sobe só com tudo verde | hoje a checagem é manual | Bruno `frameworks/06` (aceite, TDD) e `04` |
+| 4 | ✅ **Janela de disparo vira trava** (hook que bloqueia `sobe_painel.py` de 6 min antes a 6 min depois de disparo grande) | hoje é só uma linha no `operacao.md` | Bruno `frameworks/04`; `MAPA_MENTAL` Decisões |
+| 5 | ✅ **Alarme de falha**: Error Workflow no n8n avisa no WhatsApp (fluxo, erro, link) só no urgente; alertas de template virou Marketing/pausado, entrega caiu, saldo baixo, coleta parada | "e-mail parado" só aparece se alguém olhar; já houve R$ 2.062 a mais por template em Marketing | Bruno `09` (regra 7); Promovaweb `frameworks/03` §2; `mensageria/licoes-e-incidentes.md` |
 | 6 | **n8n mais leve**: não guardar execução com sucesso nos fluxos que rodam o tempo todo (dados, coletas, fila), limpeza automática, tempo máximo por fluxo | a tela chama o n8n a cada 10–15 s por navegador e cada execução fica guardada: causa provável da lentidão | Promovaweb `notas/07` §2–3 |
 | 7 | **Backup**: fluxos de hora em hora no GitHub privado (só o que mudou), tabelas (Entregas, acesso, Revisao) para o Drive, cópia da chave de criptografia do n8n fora do servidor; nada de atualizar o n8n na véspera | sem a chave, o backup não recupera credenciais | Promovaweb `notas/07` (backup); `frameworks/02` |
 | 8 | **Retorno da Infobip que não se perde**: entrada só grava o evento e responde na hora; processamento à parte; descarte de duplicado; conferência a cada 15 min contra `/whatsapp/2/logs` | webhook tem duas chances de perder dado | Promovaweb `notas/09` §3, `notas/04` §2 |

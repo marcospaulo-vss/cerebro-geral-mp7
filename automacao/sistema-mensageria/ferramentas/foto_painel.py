@@ -1,5 +1,5 @@
 """Abre o painel com o usuário de teste, no computador (1440) e no celular (390), tira fotos e lista erros da página.
-Uso: rodar usuario_teste.py cria antes e apaga depois. Precisa do Playwright e do Chromium headless (caminho abaixo).
+Uso: rodar usuario_teste.py cria antes e apaga depois. Precisa do Playwright (rode com o Python do ambiente que o tem, não com o python3 do sistema) e do Chromium headless (caminho abaixo).
 Fotos saem na pasta atual: rode de uma pasta temporária, nunca do repositório."""
 import os
 from playwright.sync_api import sync_playwright

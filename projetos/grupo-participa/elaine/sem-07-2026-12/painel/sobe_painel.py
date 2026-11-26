@@ -1,4 +1,7 @@
-"""Sobe os 3 fluxos do painel do Seminário 07/12 no n8n. Uso: python3 -I sobe_painel.py   (chave de acesso em ~/.config/painel/sem-07)"""
+"""Sobe os fluxos do painel do Seminário 07/12 no n8n.
+Uso: python3 -I sobe_painel.py [--mostrar] [--forcar]   (chave de acesso em ~/.config/painel/sem-07)
+Antes de regravar: roda confere.py (para se falhar), recusa subir de 6 min antes a 6 min depois de um disparo (--forcar só com ordem do Marcos)
+e guarda cópia dos fluxos atuais em ~/.local/share/painel/backup/<data> (volta.py desfaz). --mostrar só lista o que mudaria."""
 import json, os, secrets, sys; sys.dont_write_bytecode=True
 import urllib.request, urllib.error
 D=os.path.dirname(os.path.abspath(__file__)); H=os.path.expanduser
@@ -143,9 +146,50 @@ TELA=open(D+'/tela.html').read()
 for k,v in (('%%SEMV%%',b64('sem-vertical.svg','image/svg+xml')),('%%SEMH%%',b64('sem-horizontal.svg','image/svg+xml')),('%%SIMB%%',b64('sem-simbolo.svg','image/svg+xml')),('%%HT%%',b64('ht.png','image/png')),('%%PB%%',b64('patrimonio-brasil.jpg','image/jpeg')),*[('%%F'+w+'%%',b64('neuetra-'+w+'.woff2','font/woff2')) for w in ('400','500','600','700')]): TELA=TELA.replace(k,v)
 t=[no(0,'Abrir painel','webhook',2.1,{'httpMethod':'GET','path':'painel-seminario','authentication':'none','responseMode':'responseNode','options':{}},webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f60'),no(1,'Tela','respondToWebhook',1.4,{'respondWith':'text','responseBody':TELA,'options':{'responseHeaders':{'entries':[{'name':'Content-Type','value':'text/html; charset=utf-8'},{'name':'Cache-Control','value':'no-store'}]}}})]
 F['[sem-07-2026-12] PAINEL · tela']=(t,liga(t))
+import alarme_fluxo
+F['[sem-07-2026-12] ALARME']=alarme_fluxo.fluxo(TAB)
+ALID=open(D+'/alarme_id.txt').read().strip() if os.path.exists(D+'/alarme_id.txt') else ''
 ja={x['name']:x['id'] for x in api('GET','/workflows?limit=250')['data']}
+# --- proteções antes de regravar (26/11, plano-melhorias itens 2 a 4) ---
+import subprocess, time, hashlib
+MOSTRAR='--mostrar' in sys.argv; FORCAR='--forcar' in sys.argv
+# 1) conferência automática: se falhar, não sobe nada
+if subprocess.run(['python3','-I',D+'/confere.py']).returncode: sys.exit('Parei: a conferência falhou. Nada foi alterado no n8n.')
+# 2) trava de horário: nada sobe de 6 min antes a 6 min depois de um disparo do dia (planilha lida pelo painel)
+def trava():
+    q=urllib.parse.quote(json.dumps({'type':'and','filters':[{'columnName':'chave','condition':'eq','value':'planilha'}]}))
+    r=api('GET',f"/data-tables/{TAB['painel']}/rows?filter={q}")['data']
+    L=json.loads(r[0]['valor']).get('linhas',[]) if r else []
+    agora=time.time(); perto=[]
+    for l in L:
+        d,h=str(l.get('data','')),str(l.get('hora',''))[:5]
+        if l.get('status') in ('CANCELADO','NÃO ENVIADO') or not re.match(r'\d\d/\d\d/\d{4}$',d) or not re.match(r'\d\d:\d\d$',h): continue
+        t=time.mktime(time.strptime(d+' '+h,'%d/%m/%Y %H:%M'))
+        if abs(t-agora)<=6*60: perto.append(f"{h} {l.get('canal','')} {l.get('peca','')}")
+    return perto
+import re, urllib.parse
+pt=trava()
+if pt and not FORCAR and not MOSTRAR: sys.exit('Parei: disparo perto do horário ('+'; '.join(pt)+'). Tente depois de 6 min do disparo, ou use --forcar se o Marcos mandar.')
+# 3) cópia antes de regravar (fora do git) e modo só mostrar
+alvo=[ja[n] for n in F if n in ja]+['GJrngcnDNPAi10GO']
+pasta=H('~/.local/share/painel/backup/'+time.strftime('%Y%m%d-%H%M%S')); atuais={}
+for i in alvo: atuais[i]=api('GET','/workflows/'+i)
+if MOSTRAR:
+    h=lambda n: hashlib.sha1(json.dumps(n.get('parameters',{}),sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    for nome,(nos,con) in F.items():
+        if nome not in ja: print('NOVO:',nome); continue
+        velho={n['name']:h(n) for n in atuais[ja[nome]]['nodes']}; novo={n['name']:h(n) for n in nos}
+        mud=[k for k in novo if velho.get(k)!=novo[k]]+[k+' (sai)' for k in velho if k not in novo]
+        print(nome+':',', '.join(mud) if mud else 'sem mudança')
+    sys.exit(0)
+os.makedirs(pasta,exist_ok=True)
+for i,x in atuais.items(): open(os.open(f'{pasta}/{i}.json',os.O_CREAT|os.O_WRONLY,0o600),'w').write(json.dumps(x,ensure_ascii=False))
+bk=sorted(os.listdir(H('~/.local/share/painel/backup')))
+for velho in bk[:-30]:
+    import shutil; shutil.rmtree(H('~/.local/share/painel/backup/'+velho),ignore_errors=True)
+print('cópia dos fluxos atuais em',pasta,'(para voltar: python3 -I volta.py',os.path.basename(pasta)+')')
 for nome,(nos,con) in F.items():
-    bd={'name':nome,'nodes':nos,'connections':con,'settings':{**S,**({'saveDataErrorExecution':'none','saveManualExecutions':False} if 'acesso' in nome or 'ações' in nome else {})}}
+    bd={'name':nome,'nodes':nos,'connections':con,'settings':{**S,**({'errorWorkflow':ALID} if ALID and 'ALARME' not in nome else {}),**({'saveDataErrorExecution':'none','saveManualExecutions':False} if 'acesso' in nome or 'ações' in nome else {})}}
     r=api('PUT','/workflows/'+ja[nome],bd) if nome in ja else api('POST','/workflows',bd); api('POST',f"/workflows/{r['id']}/activate"); print(r['id'],nome)
 # inscrições: ramo lateral no fluxo que já lê a planilha a cada 2 minutos (não muda o envio)
 W='GJrngcnDNPAi10GO'; x=api('GET','/workflows/'+W); nos=[n for n in x['nodes'] if n['name'] not in ('Painel: inscrições','Painel: guardar inscrições')]

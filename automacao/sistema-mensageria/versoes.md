@@ -19,6 +19,7 @@ Detalhe técnico de cada versão no README do código: `projetos/grupo-participa
 | v8 | 25/11 | "Ver o grupo", verba com sobra, cliques do Switchy, alerta de grupo suspenso, Pessoas |
 | v9 | 26/11 manhã | Histórico de envios; e-mails mostram o que está no ar no AC; envios por dia |
 | v10 | 26/11 tarde | Visão geral limpa (topo só dias, avisos em uma linha, caminho centralizado, gráfico acumulado); Cada lead dentro do Acontecendo agora; janela de nomes; efeito ao passar o mouse; Grupos no visual do WhatsApp; ações de nome e descrição do grupo na planilha |
+| v11 | 26/11 tarde | Proteções: conferência automática com testes, trava de horário, cópia e volta na subida, alarme no WhatsApp (só urgente), confirmação escrita com prévia de quantos e quanto nas chaves liga/desliga |
 
 ## Próximos passos
 
