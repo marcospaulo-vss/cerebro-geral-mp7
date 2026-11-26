@@ -86,6 +86,8 @@ const fim = new Set(['ENVIADO', 'CANCELADO', 'NÃO ENVIADO']), ab = L.filter(l =
 const real = calc(false), teste = calc(true), usados = new Set();
 // números do disparo: os da linha; se a coluna TEMPLATE / NÚMERO tiver o código (api-xx), os da Infobip na hora
 const linhas = L.map(l => { const cod = (String(l.det || '').match(/api-[a-z0-9-]+/i) || [])[0]?.toLowerCase(), p = cod && l.canal === 'API' ? real.pecas.find(x => x.codigo === cod) : null; if (cod) usados.add(cod); const o = { ...l, q: dt(l) }; if (p) o.bot = p.bot || null; if (p && p.env) { for (const k of ['env', 'ent', 'lid', 'cli', 'fal', 'custo', 'pen']) o[k] = p[k]; o.vivo = true; } const sl = (String(l.link || '').match(/^https:\/\/o\.guardioesdolegado\.com\.br\/([\w-]+)/) || [])[1]; if (sl && sl in cliques) { o.cli = cliques[sl]; o.cliq = 1; } return o; });
+// tabela "API por template": nome, fase, data e cliques do Switchy vêm da linha da planilha que tem o código (26/11)
+for (const R of [real, teste]) for (const p of R.pecas) { const l = linhas.find(x => x.canal === 'API' && (String(x.det || '').match(/api-[a-z0-9-]+/i) || [])[0]?.toLowerCase() === p.codigo); if (!l) continue; if (l.peca) p.nome = l.peca; p.etapa = l.etapa || ''; p.q = l.q || ''; p.linha = l.linha; if (l.cliq) { p.cli = l.cli; p.cliq = 1; } else if (l.link) p.semRastreio = 1; }
 // revisão: duas pessoas diferentes; se a peça muda, a aprovação cai
 const evR = {}; for (const e of T('Revisao')) if (e.acao) (evR[e.chave] = evR[e.chave] || []).push(e);
 for (const l of linhas) { l.cod = l.cod || l.canal + '#' + l.linha; l.rev = estadoRev(evR[l.cod] || [], versaoDe(l), temMaterial(l), l.status === 'CANCELADO'); if (l.status === 'ENVIADO') { l.rev.est = 'APROVADO'; l.rev.env = 1; l.rev.mudou = 0; } }

@@ -129,3 +129,4 @@ atualizado: 2026-11-25
 | 26/11 14h22 | API | A004 (api-53) saiu com link direto do grupo novo a 36 do grupo #1 + 1203 (grupo_novo_u4, Utilidade); 37 aceitos. Reforço aos 11 inscritos novos fora do grupo não enviado (sem ordem) | ENVIADO | até R$ 2,96 |
 | 26/11 16h08 | Painel | Histórico de envios clicável (abre a peça na aba do canal; disparo sem linha abre API › Disparos com o código destacado). Avisos com "Já vi" e "Marcar como resolvido" (o que foi feito) e histórico de avisos (chave `avisos` da tabela do painel; cada marcação vai também para a aba NOTAS). Nada enviado | FEITO | R$ 0 |
 | 26/11 16h11 | Painel | Histórico de avisos abre só pelo botão "Ver histórico de avisos", em janela própria | FEITO | R$ 0 |
+| 26/11 16h17 | API/Painel | Aba API linha 10 (api-53) completada com peça, link grupo-novo-2-ap e público. Painel: "Cada mensagem de API" com nome, fase, data e cliques do Switchy (api-51 sem rastreio: link direto do SendFlow) | FEITO | R$ 0 |
