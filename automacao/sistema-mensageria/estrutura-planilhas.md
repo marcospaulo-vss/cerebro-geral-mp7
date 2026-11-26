@@ -7,7 +7,7 @@ status: proposta (aguardando decisões do Marcos Paulo)
 
 # Estrutura de planilhas ligadas, modelo para todo evento
 
-Volta: [[automacao/painel-mensageria/README|Painel de mensageria]] (a tela em tempo real; era a onda 1 e 3 de lá). Pedido de 23/11/2026: ligar todas as planilhas, mensageria separada de leads, modelo reaproveitável, pronto para o seminário que começa em cerca de duas semanas.
+Volta: [[automacao/sistema-mensageria/README|Painel de mensageria]] (a tela em tempo real; era a onda 1 e 3 de lá). Pedido de 23/11/2026: ligar todas as planilhas, mensageria separada de leads, modelo reaproveitável, pronto para o seminário que começa em cerca de duas semanas.
 
 Métodos usados: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL#Decisões|Matheus]] (uma linha por registro, chave única, lista fechada, painel em uma tela) e [[cerebros_referencias/Luiz_Eduardo_Promovaweb/frameworks/07-metodo-integrado-n8n-whatsapp|Promovaweb 07]], caminho A (n8n + o que já existe).
 

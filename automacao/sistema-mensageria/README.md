@@ -1,0 +1,37 @@
+---
+tipo: sistema
+atualizado: 2026-11-26
+status: no ar (Seminário da Dra. Elaine, 07/12/2026); modelo para os próximos projetos
+---
+
+# Sistema de mensageria
+
+O sistema que o Marcos Paulo usa para ver e decidir a mensageria de um evento numa tela só: o que saiu, o que está agendado, o que falta, quem recebeu, quanto custou e o que precisa de aprovação. Nasceu do pedido de 18/11/2026 ("meu maior gargalo é saber o que está acontecendo e o que não está") e entrou no ar em 24/11/2026 para o Seminário de Estruturação Patrimonial da Família (Dra. Elaine Montenegro, tag `sem-07-2026-12`).
+
+- **Endereço:** `https://n8n.grupoparticipa.app.br/webhook/painel-seminario`. Entra com e-mail e senha (login do próprio sistema). A chave antiga de leitura fica só em `~/.config/painel/sem-07`.
+- **Onde roda:** tudo no n8n da casa (sem Vercel, Supabase ou servidor novo). A página é um HTML único servido por um webhook. Os dados vêm de outro webhook que junta tabelas do n8n.
+- **Código:** `projetos/grupo-participa/elaine/sem-07-2026-12/painel/` (o projeto do Seminário é o primeiro; projeto novo copia essa pasta, ver [[novo-projeto]]).
+- **Nada aqui envia mensagem.** O painel lê, aprova, organiza e grava na planilha. Envio real só por ordem do Marcos Paulo, fora do painel.
+
+## Documentos desta pasta
+
+| Arquivo | O que tem |
+|---|---|
+| [[arquitetura]] | As peças (n8n, tabelas, planilha, Infobip, AC, SendFlow, Switchy), o caminho do dado e o frescor de cada um |
+| [[telas]] | Cada aba do painel, o que mostra, de onde vem e o gosto do Marcos Paulo em cada uma |
+| [[dados]] | Chaves da tabela do painel, tabelas auxiliares e colunas da planilha que o sistema lê |
+| [[operacao]] | Como subir uma mudança, como testar, regras de segurança e de carga, o que nunca fazer |
+| [[novo-projeto]] | Passo a passo para ligar um evento novo |
+| [[versoes]] | O que entrou em cada versão (v1 a v10) e por quê |
+| [[historico]] | A spec original de 18/11 (ondas) |
+| [[estrutura-planilhas]] | Proposta de 23/11 de base em planilhas ligadas |
+| `ferramentas/` | `usuario_teste.py` (cria e apaga um admin de teste) e `foto_painel.py` (fotos da tela no computador e no celular) |
+| `modelo/` | Gerador do modelo de planilha de mensageria (`gerar_modelo.py`, `calcular.js`) |
+
+## Regras que não mudam
+
+1. **Privacidade:** do lead só aparece o nome (duas palavras) e horas. Telefone e e-mail nunca chegam à tela nem ao repositório; o cruzamento é por um resumo (sha256) do fim do número.
+2. **Credenciais** só em `~/.config/...`. Nenhum arquivo desta pasta ou do código guarda chave.
+3. **SendFlow:** nunca consultar em laço (bloqueio de 24 h em 16/11). O painel lê no máximo a cada 3 min, por fila.
+4. **Aprovação:** peça só sai com 2 aprovações (Marcos Paulo e Ana Vieira) ou ordem dele no chat (evento `LIBERADO`).
+5. **Planilha de mensageria é a fonte de verdade** do que foi planejado e enviado; o painel lê e grava nela.

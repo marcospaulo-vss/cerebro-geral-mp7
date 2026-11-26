@@ -4,11 +4,13 @@ atualizado: 2026-11-24
 status: onda 2 feita para o seminário 07/12 (24/11); geral em standby
 ---
 
-# Painel de mensageria
+# Painel de mensageria: spec original (18/11/2026)
+
+> Documento de origem, mantido como histórico. O sistema atual está no [[README]] desta pasta.
 
 **24/11/2026:** a primeira tela no ar é a do seminário da Elaine, hospedada no n8n: `projetos/grupo-participa/elaine/sem-07-2026-12/painel/README.md`. Serve de modelo para os outros projetos.
 
-Base de dados por trás da tela (proposta de 23/11/2026): [[automacao/painel-mensageria/estrutura-planilhas|estrutura de planilhas ligadas]].
+Base de dados por trás da tela (proposta de 23/11/2026): [[automacao/sistema-mensageria/estrutura-planilhas|estrutura de planilhas ligadas]].
 
 Pedido do Marcos Paulo em 18/11/2026, 16h40: "meu maior gargalo é saber o que está acontecendo e o que não está". Hoje são 3 planilhas de mensageria, uma por projeto. Objetivo: uma tela só com os projetos rodando, a última ação, o que foi enviado, o que está agendado, o que está pendente e o que não saiu.
 

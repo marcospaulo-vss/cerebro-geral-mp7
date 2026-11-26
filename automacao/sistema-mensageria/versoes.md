@@ -1,0 +1,27 @@
+---
+tipo: historico
+atualizado: 2026-11-26
+---
+
+# Versões
+
+Detalhe técnico de cada versão no README do código: `projetos/grupo-participa/elaine/sem-07-2026-12/painel/README.md`.
+
+| Versão | Data | O que entrou |
+|---|---|---|
+| v1 | 24/11 | Visão geral e Grupo ao vivo no n8n (aprovadas) |
+| v2 | 24/11 | API como fluxo de nós, e-mail vertical, agenda em calendário, diário de disparos, métricas |
+| v3 | 24/11 | login próprio, disparos editáveis gravando na planilha, cartões móveis, todos os grupos, verba |
+| v4 | 24/11 | tela de projetos, liga/desliga, fases, análise, simulador |
+| v5 | 24/11 | identidade oficial do Seminário; fluxo em vez de pastas; gráfico tracejado |
+| v6 | 24/11 | Aprovação com 2 pessoas; canais no modelo da API; Materiais |
+| v7 | 25/11 | fases em todo lugar; Conteúdo; leitura da Infobip por `callbackData` |
+| v8 | 25/11 | "Ver o grupo", verba com sobra, cliques do Switchy, alerta de grupo suspenso, Pessoas |
+| v9 | 26/11 manhã | Histórico de envios; e-mails mostram o que está no ar no AC; envios por dia |
+| v10 | 26/11 tarde | Visão geral limpa (topo só dias, avisos em uma linha, caminho centralizado, gráfico acumulado); Cada lead dentro do Acontecendo agora; janela de nomes; efeito ao passar o mouse; Grupos no visual do WhatsApp; ações de nome e descrição do grupo na planilha |
+
+## Próximos passos
+
+- Evolution API para ler os administradores reais do grupo.
+- Contador agregado de entregas antes de disparos de 10 mil ou mais.
+- Entrar os outros projetos pela tela inicial ([[novo-projeto]]).

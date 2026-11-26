@@ -6,6 +6,8 @@ atualizado: 2026-11-24
 
 # Painel ao vivo do Seminário 07/12
 
+> Documentação do sistema (arquitetura, telas, dados, operação, projeto novo): [[automacao/sistema-mensageria/README]]. Este arquivo guarda o detalhe técnico de cada versão.
+
 Pedido do Marcos Paulo em 24/11. Endereço: `https://n8n.grupoparticipa.app.br/webhook/painel-seminario#<chave>`; a chave fica só em `~/.config/painel/sem-07`. A página não traz dado nenhum sem a chave, e nunca traz dado de pessoa (só contagens).
 
 | Fluxo no n8n | O que faz |
@@ -86,7 +88,7 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 
 **Antes do 1º disparo grande (CPL 1):** as entregas entram uma linha por mensagem na tabela do n8n. Com 10 mil ou mais por disparo é preciso trocar por contador agregado (log da Infobip por `bulkId`), senão pesa no n8n e no consolidador.
 
-**Próximas ondas:** mensagens do grupo (enviadas e lidas) e ligação/SMS, quando houver; entrar os outros projetos (ver [[automacao/painel-mensageria/README]]).
+**Próximas ondas:** mensagens do grupo (enviadas e lidas) e ligação/SMS, quando houver; entrar os outros projetos (ver [[automacao/sistema-mensageria/README]]).
 
 ## 25/11 tarde: nomes e e-mails em aprovação
 

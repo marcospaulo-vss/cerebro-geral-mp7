@@ -45,6 +45,7 @@ O foco atual do Marcos Paulo: montar e manter agentes, skills, hooks, conexões 
 | Skills de processamento e cursos | `.claude/skills/` | `transcritor-e-monitor-de-cursos` (Telegram, YouTube, local com dashboard no terminal em tempo real) |
 | Skills de construção | `.claude/skills/` | `arquiteto-claude-spec`, `-hooks`, `-mcp` (revisar: ver Pendências) |
 | Skill do cérebro | `.claude/skills/` | `registrar-pessoa` |
+| Sistema de mensageria | `automacao/sistema-mensageria/` | Painel ao vivo no n8n (Seminário 07/12 e próximos): arquitetura, telas, dados, operação, projeto novo, versões; código em `projetos/.../sem-07-2026-12/painel/` |
 | Ditado por voz | `automacao/ditado-whisper/` | Hammerspoon + Parakeet/Whisper + modelo local: segure ⌥, fale, solte e o texto é organizado (listas, vícios) e colado, tudo no Mac |
 | Agentes | `.claude/agents/` | nenhum ativo (os do Comercial foram arquivados) |
 | Travas | `.claude/settings.json`, `.claude/hooks/` | ver `.claude/README.md` |
