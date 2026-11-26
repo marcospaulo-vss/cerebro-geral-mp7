@@ -14,3 +14,7 @@ atualizado: 2026-11-26
 7. **Tela inicial:** linha `proj:<id>` na tabela de acesso (nome, datas, cor, logo, link, status).
 8. **Subir e testar** ([[operacao]]). Só então convidar a equipe (Pessoas).
 9. Registrar o projeto novo no README desta pasta.
+
+## Desde 26/11: projeto novo na mesma tela (modelo: HT34)
+
+A tela é uma só (`tela.html` do Seminário). Projeto novo não copia a tela: ganha uma entrada em `PJS` (datas, fases, logo, cores, sufixo do fluxo de dados), uma tabela própria no n8n e um fluxo de dados próprio que roda o mesmo `agrega.js` sobre ela. Passo a passo e scripts em `projetos/grupo-participa/prof-marcio/holding-total-2026-12/painel/` (`plano.py`, `sobe_ht34.py`, `patch_tela.py`, `patch_tela2.py`, `cores_ht.py`). Depois de mexer na tela, rode `sobe_painel.py` do Seminário (ele sobe a tela única).
