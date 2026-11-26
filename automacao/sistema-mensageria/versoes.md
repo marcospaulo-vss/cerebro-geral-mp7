@@ -20,6 +20,7 @@ Detalhe técnico de cada versão no README do código: `projetos/grupo-participa
 | v9 | 26/11 manhã | Histórico de envios; e-mails mostram o que está no ar no AC; envios por dia |
 | v10 | 26/11 tarde | Visão geral limpa (topo só dias, avisos em uma linha, caminho centralizado, gráfico acumulado); Cada lead dentro do Acontecendo agora; janela de nomes; efeito ao passar o mouse; Grupos no visual do WhatsApp; ações de nome e descrição do grupo na planilha |
 | v11 | 26/11 tarde | Proteções: conferência automática com testes, trava de horário, cópia e volta na subida, alarme no WhatsApp (só urgente), confirmação escrita com prévia de quantos e quanto nas chaves liga/desliga |
+| v12 | 26/11 tarde | Saúde do sistema abre as planilhas completas de inscritos, entregas da API, e-mail e grupo (busca e filtros); confirmação de e-mail acumulada |
 
 ## Próximos passos
 

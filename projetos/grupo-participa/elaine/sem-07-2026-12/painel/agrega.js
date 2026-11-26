@@ -71,6 +71,15 @@ function cadaLead() { const H8 = (t) => HK.createHash('sha256').update('sem07' +
   for (const e of entTab) { if (!String(e.codigo).endsWith('api-00') || norm(e.telefone) === TESTE) continue; const h = H8(e.telefone), ok = e.status === 'ENTREGUE' || e.status === 'LIDA'; const o = A[h] = A[h] || { q: '', st: '' }; if (ok && (!o.q || e.quando < o.q)) { o.q = e.quando; o.st = e.status; } else if (!o.st) o.st = e.status; if (e.status === 'LIDA') o.st = 'LIDA'; }
   for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) if (x.evento === 'ENTROU') { const h = H8(x.telefone); if (!Gp[h]) Gp[h] = x.quando; }
   return (leads.ult || []).slice(-14).reverse().map(u => { const h = u[3] || '', a = A[h] || {}; return { n: u[2] || 'Sem nome', o: u[1] || '', i: u[0], a: a.q || '', as: a.st || '', e: em[h] || '', g: Gp[h] || '' }; }); }
+// tabelas completas para as janelas da Saúde do sistema (26/11): só nome, horas e situação. Vão numa chave à parte ("tabelas"), lida só quando alguém abre a janela.
+function tabelas() { const H8 = (t) => HK.createHash('sha256').update('sem07' + String(t || '').replace(/\D/g, '').slice(-8)).digest('hex').slice(0, 10), em = ac.em || {}, A = {}, Gp = {}, ST = { ENTREGUE: 'entregue', LIDA: 'lida', PENDENTE: 'enviada', FALHOU: 'falhou' };
+  for (const e of entTab) { if (!String(e.codigo).endsWith('api-00') || norm(e.telefone) === TESTE) continue; const h = H8(e.telefone), o = A[h] = A[h] || { q: '', st: '' }, r = { LIDA: 3, ENTREGUE: 2, PENDENTE: 1, FALHOU: 0 }; if (!o.st || r[e.status] > r[o.st]) { o.st = e.status; o.q = e.quando; } }
+  for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { if (x.grupo === 'TESTE' || equipe.has(norm(x.telefone))) continue; Gp[H8(x.telefone)] = [x.quando, x.evento === 'ENTROU' ? (String(x.grupo).match(/#\d+/) || ['grupo'])[0] : 'saiu']; }
+  const insc = (leads.ult || []).slice().reverse().map(u => { const h = u[3] || '', a = A[h] || {}, g = Gp[h] || []; return [u[2] || 'Sem nome', u[0], u[1] || '', ST[a.st] || '', a.q || '', em[h] || '', g[1] || '', g[0] || '']; });
+  const api = entTab.filter(e => norm(e.telefone) !== TESTE).map(e => { const c = String(e.codigo).replace(TAG + '-', ''); return [e.quando, quem8(e.telefone) || 'Sem inscrição', NOMES[c]?.[0] || c, ST[e.status] || String(e.status || '').toLowerCase(), e.status === 'FALHOU' ? String(e.motivo || '') : '']; }).sort((a, b) => a[0] < b[0] ? 1 : -1).slice(0, 6000);
+  const email = Object.entries(em).map(([h, q]) => [NM[h] || 'Sem nome', q]).sort((a, b) => a[1] < b[1] ? 1 : -1);
+  const grupo = gruTab.filter(x => x.grupo !== 'TESTE' && norm(x.telefone) !== TESTE).map(x => { const eq = equipe.has(norm(x.telefone)); return [x.quando, eq ? 'Número da equipe' : quem8(x.telefone) || 'Número sem inscrição', x.evento === 'ENTROU' ? 'entrou' : 'saiu', (String(x.grupo).match(/#\d+/) || ['grupo'])[0]]; }).sort((a, b) => a[0] < b[0] ? 1 : -1).slice(0, 6000);
+  return { agora, insc, api, email, grupo, camp: ac.campanhas || [] }; }
 // agenda da planilha
 const L = plan.linhas || [], dt = (l) => { const [d, m, a] = String(l.data).split('/'); return a ? `${a}-${m}-${d} ${String(l.hora).slice(0, 5) || '23:59'}` : ''; };
 const fim = new Set(['ENVIADO', 'CANCELADO', 'NÃO ENVIADO']), ab = L.filter(l => !fim.has(l.status)).map(l => ({ ...l, q: dt(l) })).filter(l => l.q).sort((a, b) => a.q < b.q ? -1 : 1);
@@ -108,4 +117,4 @@ for (const [k, n, lim] of [['leads', 'Inscrições', 15], ['ac', 'E-mail', 15], 
 for (const l of listas) { if (l.cod === 'L01') l.pes = real.insc; if (l.cod === 'L05') l.pes = ac.lista; }
 const ordem = { critico: 0, serio: 1, atencao: 2 }; al.sort((a, b) => ordem[a.n] - ordem[b.n]);
 const r = { agora, ms: agoraMs, lidos: { leads: qd('leads'), ac: qd('ac'), planilha: qd('planilha'), saude: qd('saude'), templates: qd('templates'), link: qd('link'), listas: qd('listas') }, real, teste, metas, listas, verba, lives, materiais, onb, numeros, layout, liga, vagas: plan.vagas || {}, email: { ...ac, em: undefined, dia: val('ac_dia', {}) }, cada: cadaLead(), saude: { ...saude, link, convites, convitesEm: qd('convites') }, agenda, alertas: al };
-return [{ json: { chave: 'agg', valor: JSON.stringify(r), quando: String(agoraMs) } }];
+return [{ json: { chave: 'agg', valor: JSON.stringify(r), quando: String(agoraMs), tab: JSON.stringify(tabelas()) } }];

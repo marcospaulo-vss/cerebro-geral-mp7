@@ -31,6 +31,7 @@ Uma linha por chave: `chave`, `valor` (JSON), `quando` (Brasília).
 | Revisao | sQ0vVFrDOqkN21bw | histórico só de acréscimo das aprovações; estado recalculado por `revisao_lib.js` |
 | acesso | Jug3CxLxO5WnzYq2 | usuários (senha em scrypt), sessões e links só como hash |
 | grupos | wNSJCOy7yWg1JUaV | fila e leituras do SendFlow |
+| tabelas | 5mqgLtfbaYhZe10l | chave `tabelas`: listas completas das janelas da Saúde do sistema (inscritos, entregas da API, confirmação de e-mail, entradas e saídas do grupo), só nome, horas e situação. Gravada pelo `agrega.js` a cada recálculo e lida só quando alguém abre a janela (pedido `tabelas=1`) |
 
 ## Planilha de mensageria
 
