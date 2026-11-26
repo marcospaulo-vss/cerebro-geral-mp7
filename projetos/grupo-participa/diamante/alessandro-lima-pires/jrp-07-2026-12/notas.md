@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: jrp-07-2026-12
-atualizado: 2026-11-24
+atualizado: 2026-11-26
 ---
 
 # Notas · JRP dezembro/2026
@@ -53,3 +53,5 @@ atualizado: 2026-11-24
 | 24/11 | Todos | Textos do onboarding citam 23/11 como data futura (template _u1 e _u2, mensagens 1, 2 e 5 da API). A data passou: revisar com o MP. O e-mail e a descrição do grupo ainda precisam ser conferidos | PENDENTE |
 | 26/11 16h08 | E-mail | Live 02 (pedido do MP, copy do grupo do Alessandro): campanha 103 "LIVE 02 · FALTA 1 HORA" (msg 78) AGENDADA 26/11 18h30 e campanha 104 "LIVE 02 · AO VIVO" (msg 79) AGENDADA 26/11 19h30, lista 6 (186 ativos), remetente contato@alimapires.com.br. Conferido status 1 e horário. Testes enviados ao e-mail do MP. HTML em copy/email/html/live02_*.html | AGENDADO |
 | 26/11 16h10 | API | Copy dos templates live02_falta1h_u1, live02_aovivo_u1 e onboarding insc_u3 (Utilidade, sem data) em copy/api/live02.md, aguardando aprovação do MP; ele submete no ManyChat | PENDENTE |
+| 26/11 16h30 | Planilha | LEADS 360 da Jornada criada no modelo do Seminário 07/12 (Elaine), sem nenhum lead de lá: abas LEIA-ME, LEADS 360, MATRIZ, LISTAS PRONTAS, RESUMO (1sueGzUVii_-Z_IB6d_eJhqGAjYOUWenXvLP4kyG0nog). Fontes: aba Geral da planilha de leads (Luis, só leitura), exportação do grupo no SendFlow, tags do ManyChat e lista 6 do AC. Robô `pecas/fonte/consolida.py` (manual por enquanto). 1ª carga: 171 pessoas, 113 no grupo, 50 fora, 8 saíram | FEITO |
+| 26/11 16h35 | API | ALERTA: dos 36 contatos conferidos no ManyChat, todos têm a tag lead e nenhum tem interação (last_interaction vazio); 0 cliques em QUERO O LINK em 160. Sinal de que o template de onboarding não está saindo. Conferir no painel do ManyChat | PENDENTE |

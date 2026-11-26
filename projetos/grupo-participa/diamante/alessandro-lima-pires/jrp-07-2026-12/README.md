@@ -53,6 +53,8 @@ Grupo (SendFlow) → descrição com o presente + mensagem fixada
 | ManyChat | Tag | `[jrp-07-2026-12] lead` · id 101706086 (criada 13/11) |
 | ManyChat | Template | `jrp_07_2026_12_insc_u1` (reserva `_u2`) |
 | ManyChat | Fluxo | `[jrp-07-2026-12] ONBOARDING API` (a criar no painel; o `flow_ns` dele entra no lugar de `FLOW_NS_PENDENTE` no cenário) |
+| Planilha | LEADS 360 (cruzamento lead x grupo x API x e-mail) | `1sueGzUVii_-Z_IB6d_eJhqGAjYOUWenXvLP4kyG0nog`, robô `pecas/fonte/consolida.py` |
+| Planilha | Leads da página (Luis, só leitura) | `1A54PN3_uyKF0oiu7ykxfoJEx04lFH90FeuQZCFvnXXo`, abas Dashboard, Geral, MQL |
 | SendFlow | Campanha | `[JRP] Dezembro` · grupos "Jornada da Revolução Patrimonial #n" · limite 350 · só admins falam · modo seguro |
 | SendFlow | Link | `https://sndflw.com/i/jornadarevolucao` (criado 13/11, testado: abre o convite do grupo) |
 
