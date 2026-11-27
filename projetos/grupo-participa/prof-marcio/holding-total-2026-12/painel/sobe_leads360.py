@@ -78,7 +78,7 @@ const linhas = ls.map((x) => [sit(x), x.ent || '(sem página)', x.nome, x.email,
 // 5) funil
 const pg = ls.filter((x) => x.pag), c = (f, a = ls) => a.filter(f).length;
 const f = { pagina: pg.length, isca01: c((x) => x.apis.includes('ISCA-01'), pg), tocou: c((x) => x.bots.length > 0, pg), checkout: c((x) => !!x.chk), compras: c((x) => x.comp === 'SIM'),
-  grupo: c((x) => x.comp === 'SIM' && /sim/i.test(x.grupo)), checkin: c((x) => !!x.ci), pagNao: c((x) => x.comp !== 'SIM', pg), pagSim: c((x) => x.comp === 'SIM', pg), semPag: c((x) => x.comp === 'SIM' && !x.pag) };
+  grupo: c((x) => x.comp === 'SIM' && /sim/i.test(x.grupo)), checkin: c((x) => !!x.ci && x.comp === 'SIM'), ativados: c((x) => !!x.ci && x.comp === 'SIM' && /sim/i.test(x.grupo)), pagNao: c((x) => x.comp !== 'SIM', pg), pagSim: c((x) => x.comp === 'SIM', pg), semPag: c((x) => x.comp === 'SIM' && !x.pag) };
 const apis = {}; for (const m of MSGS) apis[m] = c((x) => x.apis.includes(m)); const perfis = {}; for (const x of pg) if (x.perfil) perfis[x.perfil] = (perfis[x.perfil] || 0) + 1;
 const P = (a, b) => b ? Math.round(100 * a / b) + '%%' : '';
 const agora = new Date(Date.now() - 3 * 3600e3).toISOString().replace('T', ' ').slice(0, 16);
