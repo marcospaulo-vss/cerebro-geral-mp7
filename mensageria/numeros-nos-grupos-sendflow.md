@@ -149,3 +149,11 @@ Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra
 - 1223, 1832, 6247, 6536, 0541, 5975 e 1410 associados às 77 campanhas ativas (arquivadas não). Conferido às 12h24: os 7 em 77 de 77. Contas que já estavam foram mantidas: 2536 (banido) segue nas 77 e o 5005 nas 74 em que já estava (não foi adicionado: só grupos SV). 6933 (banido, desconectado) fora.
 - Associar só libera a conta para agir pela campanha; não põe o número dentro dos grupos nem o faz admin.
 - REST: PUT /releases/<id> com `accountIds` (lista completa) precisa de User-Agent de curl; sem ele, o Cloudflare devolve 403 "error code: 1010". 4 s entre campanhas, sem violação. Backup dos accountIds anteriores só no scratchpad da sessão.
+
+**27/11 17h26, diagnóstico das campanhas da O1 do HT34** (check-account-compatibility, 8 números: 5975, 2536, 0541, 1410, 1223, 1832, 6247, 6536; 5005 fora por regra, 6933 banido). Admin nosso / só participante / nenhum número nosso:
+- Grupos Antigos Leads (191): 15 (2536; 1410 em 12 deles) / 7 / 169. Admins cadastrados na campanha: Thomas, Elaine e Arthur (números pessoais).
+- HT Antigos (69): 11 (5975 e 2536) / 8 / 50.
+- Webinário (18): 0 / 4 / 14. Os grupos aparecem como "Método Perfeito - 03/11".
+- Segredos 48/48 (5975); BF26 Adv 6/6 (2536); BF26 Outros 9/10 (1410, 2536); BF26 Cont 3/4; ITBI 5/6 (1223 único em 1); SET26 7/8 (2536); Técnicas 1/2 (2536); atm Aula 02 1/1 (5975).
+- Sem nenhum admin nosso: atm-20 (3 só participante), HT Fev/26, HT 23/08, atm Estudos, LPSG Captação.
+- Lição: no envio por campanha, a ação dá "enviado" mesmo com 0 grupos alcançados (Grupos Antigos Leads e Webinário pelo 5975). Conferir com get-action-message-metrics (campo groups) e rodar o diagnóstico antes de escolher a conta.
