@@ -46,7 +46,7 @@ FASES = [  # na ordem da tela; o nome depois do " · " é o subtítulo da estaç
 # da Hotmart, da página, do SendFlow e do Óbvio quando cada leitura for ligada. Tempos de cada passo: só com fonte (tarefa do Arthur).
 def fl(id, nome, fase, gatilho, fonte, passos, sai, vai, obs=''):
     return {'id': id, 'nome': nome, 'fase': fase, 'gatilho': gatilho, 'fonte': fonte, 'passos': [{'c': c, 't': t, 'o': o} for c, t, o in passos],
-            'sai': sai, 'vai': vai, 'obs': obs, 'st': 'PENDENTE', 'n': {'ent': 0, 'no': 0, 'conv': 0, 'sai': 0}}
+            'sai': sai, 'vai': vai, 'obs': obs, 'st': 'NO AR' if id == 'isca' else 'PENDENTE', 'n': {'ent': 0, 'no': 0, 'conv': 0, 'sai': 0}}
 
 FLUXOS = [
     fl('isca', 'Inscrição na página · fluxograma e dúvidas', 'antes', 'Lead se inscreve na página (antes do checkout)', 'Página do HT34',

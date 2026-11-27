@@ -25,7 +25,17 @@ s = s[:k] + CA + '\n' + css + '\n' + CB + '\n' + s[k:]
 # a barra de abas muda com o projeto
 troca("if(t)t.textContent=p.side}", "if(t)t.textContent=p.side;poeNav()}")
 # painel do HT nas abas novas
-troca("if(aba=='geral')o+=topo(G,d)+", "if(aba=='geral'&&PROJ=='ht34')o+=htGeral(G,d);else if(aba=='geral')o+=topo(G,d)+")
+# visão geral do HT = a do Seminário (linha do tempo), com o funil de venda no lugar da jornada da API (pedido dele em 27/11)
+troca("filtro(G)+jornada(G,d)", "filtro(G)+(PROJ=='ht34'?caixa('Funil da venda de ingressos','da página ao check-in no Óbvio',htFunil(HT(G))):jornada(G,d))")
+# cores: as do Seminário também no HT (ele não gostou das cores do HT, 27/11); fica só o logo do HT
+troca("antes:'VENDA DE INGRESSOS',cl:'pj-ht'", "antes:'VENDA DE INGRESSOS',cl:''")
+# Fluxos por parte
+troca("aba=='agenda'?seg('agenda',[['cal','Calendário'],['dia','Diário de disparos']]):''", "aba=='agenda'?seg('agenda',[['cal','Calendário'],['dia','Diário de disparos']]):aba=='flux'?seg('flux',HTP.map(function(p){return [p[0],p[1]]})):''")
+# abrir na hora: guarda os dados de cada projeto e já busca os outros enquanto a tela de projetos está aberta
+troca("D=j;aplicaOV();", "D=j;CACHE[u0]=j;aplicaOV();")
+troca("if(u0==URL_D&&j.api){FX=j;", "if(j.api)FXC[u0]=j;if(u0==URL_D&&j.api){FX=j;")
+troca("aba='geral';$('m').innerHTML='<div class=\"vz\" style=\"margin:40px\">Carregando o '+E(PJ().nome)+'.</div>';busca1()}", "aba='geral';D=CACHE[URL_D]||null;FX=FXC[URL_D]||null;if(D)aplicaOV();else $('m').innerHTML='<div class=\"vz\" style=\"margin:40px\">Carregando o '+E(PJ().nome)+'.</div>';busca1()}")
+troca("function hub(", "function hub(){preBusca();return hub0.apply(this,arguments)}function hub0(")
 troca("var y=window.scrollY;$('m').innerHTML=o;", "if(PROJ=='ht34'){if(aba=='flux')o+=htFluxos(G);if(aba=='mete')o+=htMete(G);if(aba=='comp')o+=htComp(G);if(aba=='evt')o+=htEvt(G)}var y=window.scrollY;$('m').innerHTML=o;")
 troca("G.liga,aba==", "G.liga,G.ht,aba==")
 open(TELA, 'w', encoding='utf8').write(s)
