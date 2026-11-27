@@ -38,6 +38,20 @@ troca("function hub(", "function hub(){preBusca();return hub0.apply(this,argumen
 troca("if(T||k)busca();else{acesso('entrar');busca()}})();", "if(T||k){preBusca();busca()}else{acesso('entrar');busca()}})();")
 troca("var y=window.scrollY;$('m').innerHTML=o;", "if(PROJ=='ht34'){if(aba=='flux')o+=htFluxos(G);if(aba=='mete')o+=htMete(G);if(aba=='comp')o+=htComp(G);if(aba=='evt')o+=htEvt(G)}var y=window.scrollY;$('m').innerHTML=o;")
 troca("G.liga,aba==", "G.liga,G.ht,aba==")
+# aba API do HT = os fluxos (fluxograma em árvore, recuperação, compra), no mesmo desenho do onboarding do Seminário
+troca("if(PROJ=='ht34')return '<div class=\"vz\">O onboarding por API do HT34 (confirmação da compra, grupo e formulário) aparece aqui quando o fluxo for montado. Prazo: 27/11 12h.</div>';", "if(PROJ=='ht34')return htFluxos(G);")
+troca("seg('api',[['onb','Onboarding']", "seg('api',[['onb',PROJ=='ht34'?'Fluxos':'Onboarding']")
+# números dos cartões e botões do HT: da planilha FLUXO DA ISCA (aba RESUMO)
+troca("function pc(d,c){return d.pecas.filter(", "function pc(d,c){if(PROJ=='ht34'){var mm=((d0()||{}).isca||{}).msgs||{},ff=FX&&FX.api&&FX.api[c]||{},nn=(ff.soma||[c]).reduce(function(a,k){return a+(mm[k]||0)},0);return {env:nn,ent:null,lid:null,cli:null,fal:null,pen:0,custo:0,mot:[]}}return d.pecas.filter(")
+troca("function nb(b,d){return{", "function nb(b,d){if(PROJ=='ht34')return (((d0()||{}).isca||{}).botoes||{})[b]||0;return{")
+troca("Q=function(a,b){return P(a,b)||'·'}", "Q=function(a,b){return a==null?'·':P(a,b)||'·'}")
+# linha do tempo: no HT, cada dia mostra quantas mensagens tem (barra) e abre a lista do dia
+troca("G.agenda.linhas.forEach(function(l){if(l.q)tem[l.q.slice(0,10)]=1});\nvar g=", "G.agenda.linhas.forEach(function(l){if(l.q)tem[l.q.slice(0,10)]=1});var NM={};if(PROJ=='ht34'){G.agenda.linhas.forEach(function(l){if(l.q){var kq=l.q.slice(0,10);NM[kq]=(NM[kq]||0)+1}});mx=Math.max.apply(0,dias.map(function(x){return NM[x]||0}).concat([1]))}\nvar g=")
+troca("var cx=(i+.5)*st,n=0,", "var cx=(i+.5)*st,n=PROJ=='ht34'?(NM[x]||0):0,")
+troca("+F(n)+' inscritos</title>", "+F(n)+(PROJ=='ht34'?(n==1?' mensagem':' mensagens'):' inscritos')+'</title>")
+# na lista do dia, tocar numa mensagem do HT abre a peça no canal (o HT não tem a aba Aprovação)
+troca("'<button data-jp=\"'+E(l.cod)+'\" data-jc=\"'+E(l.canal)+'\" data-je=\"'+E(l.etapa)+'\"><time>", "'<button data-jp=\"'+E(l.cod)+'\" data-jc=\"'+E(l.canal)+'\" data-je=\"'+E(l.etapa)+'\" data-jl=\"'+E(l.linha)+'\"><time>")
+troca("else{fechaJ();aba='apro';", "else if(PROJ=='ht34'){fechaJ();abreNo('peca|'+a.jc+'|'+a.jl)}else{fechaJ();aba='apro';")
 open(TELA, 'w', encoding='utf8').write(s)
 print('abas do HT34 na tela')
 
