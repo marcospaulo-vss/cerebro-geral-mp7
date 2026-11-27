@@ -65,12 +65,13 @@ try {
 """ % json.dumps(plano.HOTMART_PRODUTOS)
 # o HT34 ainda não tem coleta de e-mail nem de templates: esses avisos de "sem leitura" não valem para ele
 JUNTAR = ('const __r = (function () {\n' + AGR + '\n})();\nconst __o = JSON.parse(__r[0].json.valor);\n'
-          "__o.alertas = (__o.alertas || []).filter(a => !/sem leitura ainda/.test(a.t)); __o.projeto = 'ht34';\n"
+          "__o.alertas = (__o.alertas || []).filter(a => !/sem leitura ainda|não foram aprovadas/.test(a.t)); __o.projeto = 'ht34';\n"
           "const __h = $('Painel guardado').all().find(x => x.json.chave === 'ht'); __o.ht = __h ? JSON.parse(__h.json.valor) : null;\n"
           + CONTA +
           '__r[0].json.valor = JSON.stringify(__o);\nreturn __r;')
 DES = {'copias': {}, 'vc': {}, 'pendAC': [], 'noAr': {}, 'conteudo': {'rot': [], 'pauta': [], 'oferta': {}, 'pub': {}, 'prazos': []}, 'modelos': {}, 'versoes': {}, 'setembro': [], 'api': {}, 'emails': [], 'docs': {},
        'planilha': 'https://drive.google.com/drive/folders/1VgiadllU4qmr-6LTCFTOs9HRRoHo56p4'}
+DES['api'] = plano.desenho()
 w = no(0, 'Pedido do painel', 'webhook', 2.1, {'httpMethod': 'POST', 'path': 'painel-seminario-dados-ht34', 'authentication': 'none', 'responseMode': 'responseNode', 'options': {}}, webhookId='9a7e3f10-34d1-4c2b-8e5f-3a4d0a7e0001')
 la = dt(1, 'Ler acesso', ACESSO)
 ch = js(2, 'Chave certa?', SESS + "\nreturn [{ json: { ok: !!(eu || chave), fluxo: b.fluxo === '1', grupos: b.grupos === '1', tabelas: b.tabelas === '1' } }];")

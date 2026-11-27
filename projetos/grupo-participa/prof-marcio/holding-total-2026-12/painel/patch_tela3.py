@@ -29,8 +29,7 @@ troca("if(t)t.textContent=p.side}", "if(t)t.textContent=p.side;poeNav()}")
 troca("filtro(G)+jornada(G,d)", "filtro(G)+(PROJ=='ht34'?caixa('Funil da venda de ingressos','da página ao check-in no Óbvio',htFunil(HT(G))):jornada(G,d))")
 # cores: as do Seminário também no HT (ele não gostou das cores do HT, 27/11); fica só o logo do HT
 troca("antes:'VENDA DE INGRESSOS',cl:'pj-ht'", "antes:'VENDA DE INGRESSOS',cl:''")
-# Fluxos por parte
-troca("aba=='agenda'?seg('agenda',[['cal','Calendário'],['dia','Diário de disparos']]):''", "aba=='agenda'?seg('agenda',[['cal','Calendário'],['dia','Diário de disparos']]):aba=='flux'?seg('flux',HTP.map(function(p){return [p[0],p[1]]})):''")
+troca("aba=='agenda'?seg('agenda',[['cal','Calendário'],['dia','Diário de disparos']]):''", "aba=='agenda'?seg('agenda',[['cal','Calendário'],['dia','Diário de disparos']]):''")
 # abrir na hora: guarda os dados de cada projeto e já busca os outros enquanto a tela de projetos está aberta
 troca("D=j;aplicaOV();", "D=j;CACHE[u0]=j;aplicaOV();")
 troca("if(u0==URL_D&&j.api){FX=j;", "if(j.api)FXC[u0]=j;if(u0==URL_D&&j.api){FX=j;")
@@ -41,3 +40,15 @@ troca("var y=window.scrollY;$('m').innerHTML=o;", "if(PROJ=='ht34'){if(aba=='flu
 troca("G.liga,aba==", "G.liga,G.ht,aba==")
 open(TELA, 'w', encoding='utf8').write(s)
 print('abas do HT34 na tela')
+
+# estratégia nova (27/11): um Meteórico só e a oferta nos grupos; fases e datas do HT vêm do plano.py
+import json, re
+sys.path.insert(0, D); import plano
+s = open(TELA, encoding='utf8').read()
+s, k1 = re.subn(r"var PAST_SEM=PAST,HT_FASES=\[.*?\];\n", lambda m: "var PAST_SEM=PAST,HT_FASES=" + json.dumps(plano.FASES, ensure_ascii=False) + ";\n", s, count=1)
+s, k2 = re.subn(r"EV:\{'2026-12-03':'meteórico'[^}]*\}", "EV:{'2026-11-27':'oferta','2026-12-07':'meteórico','2026-12-10':'bônus','2026-12-14':'meteórico','2026-12-18':'imersão','2026-12-19':'imersão','2026-12-20':'imersão'}", s, count=1)
+s, k3 = re.subn(r"SM:\[\['Venda e Meteóricos','23/11','15/12'\]", "SM:[['Oferta e Meteórico','23/11','15/12']", s, count=1)
+s = s.replace("fase0:'M1',lg:'%%HT%%'", "fase0:'OFERTA',lg:'%%HT%%'")
+if not (k1 and (k2 or "'2026-11-27':'oferta'" in s)): sys.exit('não achei HT_FASES ou EV do HT')
+open(TELA, 'w', encoding='utf8').write(s)
+print('fases do HT atualizadas')

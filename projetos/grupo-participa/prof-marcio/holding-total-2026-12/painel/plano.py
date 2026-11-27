@@ -1,5 +1,5 @@
 """Plano inicial do HT34 (holding-total-2026-12) que o sistema de mensageria mostra enquanto a planilha de mensageria do HT34 não existe.
-Fontes: concepção do HT34 v0.3 (Arthur, 25/11), tarefas do ClickUp dos Meteóricos (03, 10 e 15/12) e o pós-compra aprovado pelo Arthur em 26/11.
+Fontes: concepção do HT34 v0.3 (Arthur, 25/11), pós-compra aprovado pelo Arthur em 26/11 e o artefato de mensageria do Arthur (27/11: um Meteórico só, oferta O1 a O7 nos grupos, C1-C2, E1-E5).
 Sem copy inventada: toda peça nasce PENDENTE e sem texto; ações e horários dos Meteóricos o Arthur fecha depois. Sem dado de lead.
 Quando a planilha existir, a coleta passa a gravar a chave `planilha` e este arquivo vira só o histórico do começo."""
 
@@ -14,10 +14,27 @@ P = [
     ('RECUP CHECKOUT', 'LIGAÇÃO', '', '', 'Recuperação do checkout · ligação', 'PENDENTE', 'Pré-checkout e lead que não comprou', '', 'Frente 10 da concepção'),
     ('RECUP CHECKOUT', 'E-MAIL', '', '', 'Abandono, PIX e cartão (AC 305, 306, 566 e 567)', 'PENDENTE', 'Pré-checkout', 'AUTOMAÇÃO', 'Conferir se seguem ligadas desde o HT33'),
     ('INDICAÇÃO', 'API', '', '', 'Indicação · o comprador vende outro ingresso', 'PENDENTE', 'Compradores do HT34', '', 'Frente 9 da concepção'),
-    # os três Meteóricos, só em grupo e sem API
-    ('M1', 'GRUPO', '03/12/2026', '', 'Meteórico 1 · a conta dos 10 imóveis', 'PENDENTE', 'Grupo do Meteórico 1', '', 'Funcionamento e copy: Arthur (tarefa 17tya50z7xq)'),
-    ('M2', 'GRUPO', '10/12/2026', '', 'Meteórico 2 · uma linha do contrato', 'PENDENTE', 'Grupo do Meteórico 2', '', 'Funcionamento e copy: Arthur (tarefa 17tya50z7xq)'),
-    ('M3', 'GRUPO', '15/12/2026', '', 'Meteórico 3 · vender lenço em 2027, última turma', 'PENDENTE', 'Grupo do Meteórico 3', '', 'Funcionamento e copy: Arthur (tarefa 17tya50z7xq)'),
+    # oferta nos grupos (estratégia nova de 27/11: um Meteórico só e venda de ingresso pelos grupos). Fonte: artefato do Arthur; calendário muda depois da O1
+    ('OFERTA', 'GRUPO', '27/11/2026', '12:30', 'O1 · os dois ingressos (imersão + Congresso)', 'PENDENTE', 'HT, LEAD, MISTO e MP', '', 'Envio pela equipe no SendFlow; arte A1'),
+    ('OFERTA', 'E-MAIL', '27/11/2026', '20:00', 'O1 · os dois ingressos', 'PENDENTE', 'HT e LEAD', '', ''),
+    ('OFERTA', 'GRUPO', '29/11/2026', '11:00', 'O2 · as 5 perguntas antes de responder sobre ITBI', 'PENDENTE', 'HT, LEAD e MISTO', '', 'Arte A2; conteúdo validado pelo Prof. Marcio'),
+    ('OFERTA', 'E-MAIL', '29/11/2026', '11:00', 'O2 · as 5 perguntas sobre ITBI', 'PENDENTE', 'HT e LEAD', '', ''),
+    ('OFERTA', 'GRUPO', '02/12/2026', '12:00', 'O3 · o erro que cabe numa linha do contrato', 'PENDENTE', 'HT, LEAD e MISTO', '', 'Arte A3'),
+    ('OFERTA', 'E-MAIL', '02/12/2026', '12:00', 'O3 · o erro numa linha do contrato', 'PENDENTE', 'HT e LEAD', '', ''),
+    ('OFERTA', 'GRUPO', '04/12/2026', '19:00', 'O4 · prova e o que acontece nos 3 dias', 'PENDENTE', 'HT, LEAD e MISTO', '', 'Arte A4'),
+    ('OFERTA', 'E-MAIL', '04/12/2026', '19:00', 'O4 · faltam 6 dias', 'PENDENTE', 'HT e LEAD', '', ''),
+    ('OFERTA', 'GRUPO', '08/12/2026', '12:00', 'O5 · faltam 2 dias para o bônus', 'PENDENTE', 'HT, LEAD e MISTO', '', 'Arte A5'),
+    ('OFERTA', 'E-MAIL', '08/12/2026', '12:00', 'O5 · faltam 2 dias', 'PENDENTE', 'HT e LEAD', '', ''),
+    ('OFERTA', 'GRUPO', '10/12/2026', '10:00', 'O6 · último dia do bônus', 'PENDENTE', 'HT, LEAD e MISTO', '', 'Arte A6'),
+    ('OFERTA', 'E-MAIL', '10/12/2026', '10:00', 'O6 · último dia do bônus', 'PENDENTE', 'HT e LEAD', '', ''),
+    ('OFERTA', 'E-MAIL', '10/12/2026', '20:00', 'O7 · termina às 23h59', 'PENDENTE', 'HT e LEAD', '', ''),
+    # um Meteórico só (o Arthur arquiteta)
+    ('METEÓRICO', 'GRUPO', '07/12/2026', '', 'Meteórico · começa a pressão', 'PENDENTE', 'a definir', '', 'Ações e horários: Arthur'),
+    ('METEÓRICO', 'GRUPO', '14/12/2026', '', 'Meteórico · abertura de vagas e janela', 'PENDENTE', 'a definir', '', 'Ações e horários: Arthur'),
+    # Congresso de bônus para quem comprou
+    ('CONGRESSO', 'GRUPO', '10/12/2026', '19:00', 'C1 · o seu ingresso do Congresso', 'PENDENTE', 'Compradores', '', ''),
+    ('CONGRESSO', 'E-MAIL', '10/12/2026', '19:00', 'C1 · o seu ingresso do Congresso', 'PENDENTE', 'Compradores', '', ''),
+    ('CONGRESSO', 'GRUPO', '11/12/2026', '08:30', 'C2 · hoje começa o Congresso', 'PENDENTE', 'Compradores', '', ''),
     # pós-compra (aprovado pelo Arthur em 26/11): ativa quem entra no grupo e faz o check-in
     ('CONFIRMAÇÃO', 'API', '', '', 'Confirmação da compra · vídeo, grupo e formulário', 'PENDENTE', 'Compradores do HT34', 'AUTOMAÇÃO', 'Prazo 27/11 12h (tarefa 17tya50znyr); template ht34_on_u1 em análise'),
     ('CONFIRMAÇÃO', 'E-MAIL', '', '', 'E-mail da matrícula', 'PENDENTE', 'Compradores do HT34', 'AUTOMAÇÃO', 'Automação 650 do AC: desligar na tela antes (recebe abandono de carrinho)'),
@@ -25,20 +42,23 @@ P = [
     ('RECUP ATIVAÇÃO', 'API', '', '', 'Recuperação da ativação · API', 'PENDENTE', 'Comprou e não entrou no grupo ou não fez o check-in', 'AUTOMAÇÃO', 'Para sozinho com grupo + check-in. Dia de cada disparo: tarefa 17tya50znyt'),
     ('RECUP ATIVAÇÃO', 'LIGAÇÃO', '', '', 'Recuperação da ativação · ligação', 'PENDENTE', 'Comprou e não ativou', '', 'Tarefa 17tya50znyt'),
     ('RECUP ATIVAÇÃO', 'E-MAIL', '', '', 'Recuperação da ativação · e-mail', 'PENDENTE', 'Comprou e não ativou', 'AUTOMAÇÃO', 'Tarefa 17tya50znyt'),
-    ('ATIVAÇÃO', 'GRUPO', '16/12/2026', '', 'Ativação dos compradores · dia 1', 'PENDENTE', 'Grupo dos compradores', '', 'Junto do Meteórico 3 (tarefa 17tya50z7z1)'),
-    ('ATIVAÇÃO', 'GRUPO', '17/12/2026', '', 'Ativação dos compradores · dia 2, véspera', 'PENDENTE', 'Grupo dos compradores', '', 'Tarefa 17tya50z7z1'),
+        ('VÉSPERA', 'GRUPO', '17/12/2026', '19:00', 'E1 · véspera: horário, link do Zoom, como se preparar', 'PENDENTE', 'Compradores', '', ''),
+    ('VÉSPERA', 'E-MAIL', '17/12/2026', '19:00', 'E1 · véspera', 'PENDENTE', 'Compradores', '', ''),
     # evento
-    ('DIA 1', 'GRUPO', '18/12/2026', '', 'Dia 1 · é hoje e começou', 'PENDENTE', 'Grupo dos compradores', '', 'Imersão das 10h às 18h, no Zoom'),
-    ('DIA 1', 'API', '18/12/2026', '', 'Dia 1 · link da sala', 'PENDENTE', 'Compradores do HT34', '', ''),
+    ('DIA 1', 'GRUPO', '18/12/2026', '08:30', 'E2 · hoje, 10h', 'PENDENTE', 'Compradores', '', ''),
+    ('DIA 1', 'E-MAIL', '18/12/2026', '08:30', 'E2 · hoje, 10h', 'PENDENTE', 'Compradores', '', ''),
+    ('DIA 1', 'GRUPO', '18/12/2026', '09:50', 'E3 · sala aberta', 'PENDENTE', 'Compradores', '', ''),
+    ('DIA 2', 'GRUPO', '19/12/2026', '08:30', 'E4 · dia 2', 'PENDENTE', 'Compradores', '', ''),
     ('DIA 2', 'GRUPO', '19/12/2026', '', 'Dia 2 · pitch da Implementação Assistida', 'PENDENTE', 'Grupo dos compradores', '', 'Pitch e link de checkout só com ordem dele'),
+    ('DIA 3', 'GRUPO', '20/12/2026', '08:30', 'E5 · dia 3, fique até o fim', 'PENDENTE', 'Compradores', '', ''),
     ('DIA 3', 'GRUPO', '20/12/2026', '', 'Dia 3 · repitch', 'PENDENTE', 'Grupo dos compradores', '', 'Pitch e link de checkout só com ordem dele'),
 ]
 
 FASES = [  # na ordem da tela; o nome depois do " · " é o subtítulo da estação
-    ['ISCA', 'Fluxo da isca · sempre no ar'], ['RECUP CHECKOUT', 'Recuperação do checkout · sempre no ar'], ['INDICAÇÃO', 'Indicação · sempre no ar'],
-    ['M1', 'Meteórico 1 · qui 03/12'], ['M2', 'Meteórico 2 · qui 10/12'], ['M3', 'Meteórico 3 · ter 15/12'],
-    ['CONFIRMAÇÃO', 'Pós-compra · confirmação'], ['RECUP ATIVAÇÃO', 'Recuperação da ativação · até o check-in'], ['ATIVAÇÃO', 'Ativação · 16 e 17/12'],
-    ['DIA 1', 'Dia 1 · sex 18/12'], ['DIA 2', 'Dia 2 · sáb 19/12, pitch'], ['DIA 3', 'Dia 3 · dom 20/12, repitch'],
+    ['OFERTA', 'Oferta nos grupos · 27/11 a 10/12'], ['METEÓRICO', 'Meteórico · 07 a 14/12'], ['CONGRESSO', 'Congresso de bônus · 10 e 11/12'],
+    ['ISCA', 'Fluxograma · sempre no ar'], ['RECUP CHECKOUT', 'Recuperação de compra · sempre no ar'], ['INDICAÇÃO', 'Indicação · sempre no ar'],
+    ['CONFIRMAÇÃO', 'Pós-compra · confirmação'], ['RECUP ATIVAÇÃO', 'Ativação · até o check-in'], ['VÉSPERA', 'Véspera · qui 17/12'],
+    ['DIA 1', 'Dia 1 · sex 18/12'], ['DIA 2', 'Dia 2 · sáb 19/12'], ['DIA 3', 'Dia 3 · dom 20/12'],
 ]
 
 
@@ -77,14 +97,13 @@ FLUXOS = [
 ]
 
 METEORICOS = [
-    {'n': 1, 'data': '2026-12-03', 'tema': 'A conta dos 10 imóveis', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'opcional, para incentivar', 'insc': 0, 'pres': 0, 'vendas': 0},
-    {'n': 2, 'data': '2026-12-10', 'tema': 'Uma linha do contrato', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'opcional, para incentivar', 'insc': 0, 'pres': 0, 'vendas': 0},
-    {'n': 3, 'data': '2026-12-15', 'tema': 'Vender lenço em 2027, última turma', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'opcional, para incentivar', 'insc': 0, 'pres': 0, 'vendas': 0},
+    {'n': 1, 'data': '2026-12-07', 'fim': '2026-12-14', 'tema': 'Pressão (07/12) e abertura de vagas (14/12)', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'a definir (Arthur)', 'insc': 0, 'pres': 0, 'vendas': 0},
 ]
 
 EVENTO = [
-    {'data': '2026-12-16', 'nome': 'Ativação · dia 1', 'o': 'Junto do Meteórico 3', 'etapa': 'ATIVAÇÃO'},
-    {'data': '2026-12-17', 'nome': 'Ativação · véspera', 'o': 'Check-in e grupo', 'etapa': 'ATIVAÇÃO'},
+    {'data': '2026-12-10', 'nome': 'Congresso · ingresso', 'o': 'C1', 'etapa': 'CONGRESSO'},
+    {'data': '2026-12-11', 'nome': 'Congresso · começa', 'o': 'C2', 'etapa': 'CONGRESSO'},
+    {'data': '2026-12-17', 'nome': 'Véspera', 'o': 'E1', 'etapa': 'VÉSPERA'},
     {'data': '2026-12-18', 'nome': 'Dia 1', 'o': 'Imersão das 10h às 18h, no Zoom', 'etapa': 'DIA 1'},
     {'data': '2026-12-19', 'nome': 'Dia 2 · pitch', 'o': 'Pitch da Implementação Assistida (só com ordem)', 'etapa': 'DIA 2'},
     {'data': '2026-12-20', 'nome': 'Dia 3 · repitch', 'o': 'Repitch (só com ordem)', 'etapa': 'DIA 3'},
@@ -115,9 +134,7 @@ def chaves():
         'metas': {'inscritos': 200, 'grupo': 0, 'verba': 0, 'total': 0, 'plig': 0.12, 'psms': 0.07, 'sobra': 0, 'ini': '2026-11-23', 'fim': '2026-12-17'},
         'verba': [],  # orçamento de mensageria: a definir (teto do projeto inteiro R$ 25.000, concepção seção 8)
         'lives': [
-            {'tipo': 'METEÓRICO', 'data': '2026-12-03', 'hora': '', 'tema': 'Meteórico 1 · A conta dos 10 imóveis', 'link': '', 'onde': 'Grupo', 'st': ''},
-            {'tipo': 'METEÓRICO', 'data': '2026-12-10', 'hora': '', 'tema': 'Meteórico 2 · Uma linha do contrato', 'link': '', 'onde': 'Grupo', 'st': ''},
-            {'tipo': 'METEÓRICO', 'data': '2026-12-15', 'hora': '', 'tema': 'Meteórico 3 · Vender lenço em 2027', 'link': '', 'onde': 'Grupo', 'st': ''},
+            {'tipo': 'METEÓRICO', 'data': '2026-12-07', 'hora': '', 'tema': 'Meteórico · pressão e abertura de vagas (até 14/12)', 'link': '', 'onde': 'Grupo', 'st': ''},
             {'tipo': 'ENCONTRO', 'data': '2026-12-18', 'hora': '10:00', 'tema': 'Dia 1 · Imersão Online Holding Total', 'link': '', 'onde': 'Zoom', 'st': ''},
             {'tipo': 'ENCONTRO', 'data': '2026-12-19', 'hora': '10:00', 'tema': 'Dia 2 · Imersão e pitch da Implementação Assistida', 'link': '', 'onde': 'Zoom', 'st': ''},
             {'tipo': 'ENCONTRO', 'data': '2026-12-20', 'hora': '10:00', 'tema': 'Dia 3 · Imersão e repitch', 'link': '', 'onde': 'Zoom', 'st': ''},
@@ -136,3 +153,13 @@ def chaves():
         'leads': {'total': 0, 'testes': 0, 'horas': {}, 'origens': {}, 'ult': []},
         'ht': ht(),
     }
+
+
+def desenho():
+    """Cartões do quadro de fluxos (mesmo desenho do onboarding do Seminário): um cartão por mensagem de cada fluxo.
+    Texto só com fonte; enquanto não há copy aprovada, o cartão diz que a copy está a receber."""
+    api = {}
+    for f in FLUXOS:
+        for i, p in enumerate(f['passos']):
+            api['%s-%d' % (f['id'], i + 1)] = {'tipo': p['c'] + ' · ' + p['t'], 't': p['o'], 'txt': 'Copy a receber.', 'img': '', 'bot': [], 'tpl': ''}
+    return api
