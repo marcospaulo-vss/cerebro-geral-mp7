@@ -70,7 +70,7 @@ JUNTAR = ('const __r = (function () {\n' + AGR + '\n})();\nconst __o = JSON.pars
           + CONTA +
           "const __i = $('Painel guardado').all().find(x => x.json.chave === 'isca'); __o.isca = __i ? JSON.parse(__i.json.valor) : null;\n"
           "const __l = $('Painel guardado').all().find(x => x.json.chave === 'l360'); __o.l360 = __l ? JSON.parse(__l.json.valor) : null; if (__o.l360 && __o.l360.isca) __o.isca = __o.l360.isca;\n"
-          "if (__o.ht && __o.l360) { const f = __o.ht.funil, l = __o.l360; for (const k of ['pagina', 'isca01', 'tocou', 'checkout', 'compras', 'grupo', 'checkin', 'pagNao', 'pagSim', 'semPag']) f[k] = l[k] || 0; Object.assign(__o.ht.leituras, { pagina: true, hotmart: true, sendflow: true, obvio: true }); }\n"
+          "if (__o.ht && __o.l360) { const f = __o.ht.funil, l = __o.l360; for (const k of ['pagina', 'isca01', 'tocou', 'checkout', 'compras', 'grupo', 'checkin', 'ativados', 'pagNao', 'pagSim', 'semPag']) f[k] = l[k] || 0; Object.assign(__o.ht.leituras, { pagina: true, hotmart: true, sendflow: true, obvio: true }); }\n"
           "if (__o.ht && __o.isca) { if (!__o.l360) { __o.ht.funil.pagina = __o.isca.entradas; __o.ht.leituras.pagina = true; } const fi = __o.ht.fluxos.find(f => f.id === 'isca'); if (fi) { const m = __o.isca.msgs || {}, b = __o.isca.botoes || {}; fi.n = { ent: m['ISCA-01'] || 0, no: 0, conv: (b.ISCA_JT_EXPLICA || 0) + (b.ISCA_QC_EXPLICA || 0), sai: (b.ISCA_CU_FIM || 0) + (b.ISCA_FAM_AGORA || 0) }; } }\n"
           '__r[0].json.valor = JSON.stringify(__o);\nreturn __r;')
 DES = {'copias': {}, 'vc': {}, 'pendAC': [], 'noAr': {}, 'conteudo': {'rot': [], 'pauta': [], 'oferta': {}, 'pub': {}, 'prazos': []}, 'modelos': {}, 'versoes': {}, 'setembro': [], 'api': {}, 'emails': [], 'docs': {},
