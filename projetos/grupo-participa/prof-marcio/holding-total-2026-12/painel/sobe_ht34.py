@@ -106,3 +106,36 @@ api('POST', f"/workflows/{r['id']}/activate"); print('fluxo', r['id'], FLUXO)
 grava(ACESSO, 'proj:ht34', json.dumps({'id': 'ht34', 'nome': 'Holding Total', 'sub': 'Prof. Marcio · HT34', 'datas': '18 a 20/12 · 10h', 'status': 'ativo', 'cor': '#FB7D04', 'link': '', 'logo': '', 'marca': 'ht', 'ordem': 2}, ensure_ascii=False))
 grava(ACESSO, 'proj:ht33', json.dumps({'id': 'ht33', 'nome': 'Holding Total 33', 'sub': 'Prof. Marcio · HT33', 'datas': '20 a 22/11', 'status': 'antigo', 'cor': '#C9A227', 'link': 'https://docs.google.com/spreadsheets/d/1z8TQ50Kv2KgT8aH_fbNBwzWPfBSErAclUk2i6l37UZg/edit', 'logo': '', 'marca': 'ht', 'ordem': 11}, ensure_ascii=False))
 print('tela de projetos: HT34 ativo, HT33 nos antigos')
+
+# 5) coleta da planilha de MENSAGERIA do HT34 (criada em 27/11), igual à do Seminário, a cada 10 minutos.
+#    Grava as chaves planilha, metas, saúde e cliques na tabela do HT34; listas, lives, materiais, verba e números só se a aba tiver algo
+#    (senão fica o que veio do plano.py). Etapas da planilha do HT34: OFERTA, VALOR, METEÓRICO e COMPRADORES.
+MENS = plano.PLANILHA
+PONTE = open(H('~/.config/planilha/ponte')).read().split()[0]; REM = open(H('~/.config/infobip/remetente_7946')).read().strip()
+IBU = 'https://8k6q23.api-us.infobip.com'; IB = {'id': 'i5lX6ZNnCHVFmhTb', 'name': 'Infobip'}; PC = {'httpCustomAuth': {'id': 'xvWcVinCLH1kvvKn', 'name': 'Ponte planilhas'}}
+FAIXA = {'CONFIG': 'A20:B30', 'LISTAS': 'A5:J64', 'VERBA': 'A5:J9', 'LIVES': 'A5:H40', 'MATERIAIS': 'A5:F60', 'NÚMEROS': 'A5:H40'}
+def ponte(i, nome, op, faixa): return no(i, nome, 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True, 'specifyBody': 'json',
+    'jsonBody': json.dumps({'op': op, 'id': MENS, 'intervalo': faixa}), 'options': {'timeout': 120000}}, 400, credentials=PC, executeOnce=True, onError='continueRegularOutput')
+def ib(i, nome, url): return no(i, nome, 'httpRequest', 4.2, {'method': 'GET', 'url': url, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'options': {'timeout': 20000, 'response': {'response': {'neverError': True}}}}, 400,
+    credentials={'httpHeaderAuth': IB}, executeOnce=True, onError='continueRegularOutput')
+CAN = ('API', 'E-MAIL', 'GRUPO', 'LIGAÇÃO', 'SMS')
+cn = [no(100, 'A cada 10 minutos', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '3,13,23,33,43,53 * * * *'}]}}, 400)]
+cn += [ponte(101 + i, 'Planilha ' + a, 'ler', f"'{a}'!" + FAIXA.get(a, 'A5:AD150')) for i, a in enumerate(CAN + tuple(FAIXA))]
+cn += [ponte(120 + i, 'Links ' + a, 'formulas', f"'{a}'!G5:AD150") for i, a in enumerate(CAN)]
+cn += [no(126, 'Cliques Switchy', 'httpRequest', 4.2, {'method': 'POST', 'url': 'https://graphql.switchy.io/v1/graphql', 'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'sendBody': True, 'specifyBody': 'json',
+        'jsonBody': json.dumps({'query': 'query{links(where:{domain:{_eq:"o.holdingtotal.com.br"}},limit:400,order_by:{createdDate:desc}){id clicks}}'}), 'options': {'timeout': 30000, 'response': {'response': {'neverError': True}}}}, 400,
+        credentials={'httpHeaderAuth': {'id': 'bx2CVtR8WT2xeclF', 'name': 'Switchy API (Api-Authorization)'}}, executeOnce=True, onError='continueRegularOutput'),
+       ib(127, 'Qualidade do número', f'{IBU}/whatsapp/1/senders/quality?senders={REM}'), ib(128, 'Saldo', IBU + '/account/1/balance')]
+ETAPAS = 'OFERTA|VALOR|METEÓRICO|COMPRADORES|ISCA|RECUP CHECKOUT|INDICAÇÃO|CONFIRMAÇÃO|RECUP ATIVAÇÃO|VÉSPERA|DIA \\d'
+LENTA = open(SEM + '/coleta_lenta.js').read()
+assert LENTA.count('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d') == 1 and LENTA.count('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)') == 1, 'coleta_lenta.js mudou: rever as etapas'
+LENTA = LENTA.replace('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d', ETAPAS).replace('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)', '(' + ETAPAS + ')')
+LENTA = ('const __r = (function () {\n' + LENTA + '\n})();\n'
+         "return __r.filter(x => { if (!['listas', 'lives', 'materiais', 'verba', 'numeros'].includes(x.json.chave)) return true; try { const v = JSON.parse(x.json.valor); return Array.isArray(v) ? v.length > 0 : v && Object.keys(v).length > 0; } catch (e) { return false; } });")
+cn += [js(130, 'Resumo da planilha e dos links', LENTA, 400), dict(guarda, id='00000000-0000-4000-9340-000000000131', name='Guardar planilha e saúde', position=[220 * 31, 400])]
+cc = {}
+for a, b in zip(cn, cn[1:]): cc[a['name']] = {'main': [[{'node': b['name'], 'type': 'main', 'index': 0}]]}
+FC = '[holding-total-2026-12] PAINEL · coleta'
+bc = {'name': FC, 'nodes': cn, 'connections': cc, 'settings': S}
+rc = api('PUT', '/workflows/' + ja[FC], bc) if FC in ja else api('POST', '/workflows', bc)
+api('POST', f"/workflows/{rc['id']}/activate"); print('coleta', rc['id'], FC, 'planilha', MENS)
