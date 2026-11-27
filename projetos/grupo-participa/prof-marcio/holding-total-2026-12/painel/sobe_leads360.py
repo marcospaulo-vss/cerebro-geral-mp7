@@ -53,6 +53,12 @@ for (const r of ck || []) { if (!r[2] && !r[3]) continue; const x = lead(r[3], r
 const tem = (tel) => L.get(f8(tel));
 for (const m of MSGS) { for (const r of R('Msg ' + m) || []) { if (/espera|nada enviado/i.test(String(r[5] || ''))) continue; const x = tem(r[1]); if (x && !x.apis.includes(m)) x.apis.push(m); } }
 for (const r of R('Cliques') || []) { const x = tem(r[1]); if (!x) continue; x.bots.push(r[2]); if (!x.perfil && /^(Já trabalho|Quero começar|Só curiosidade)$/.test(r[2])) x.perfil = r[2]; }
+// 3b) números do fluxo da isca só do HT34 (desde 23/11, 15h): a planilha RESUMO soma o HT33 desde 16/11
+const isca = { msgs: {}, botoes: {}, entradas: 0, desde: '23/11 15h' };
+for (const r of ent || []) if (dt(r[0]) >= DESDE) isca.entradas++;
+for (const m of MSGS) isca.msgs[m] = (R('Msg ' + m) || []).filter((r) => dt(r[0]) >= DESDE && !/espera|nada enviado/i.test(String(r[5] || ''))).length;
+for (const r of R('Cliques') || []) if (dt(r[0]) >= DESDE && r[3]) isca.botoes[r[3]] = (isca.botoes[r[3]] || 0) + 1;
+fontes.isca = !!ent;
 // 4) linhas
 const vistos = new Set(), ls = [...L.values()].filter((x) => !vistos.has(x) && vistos.add(x));
 const sit = (x) => x.ci ? '✅ Ativado (check-in feito)' : x.comp ? (/sim/i.test(x.grupo) ? '🟡 Comprou, falta o check-in' : '🟡 Comprou, falta grupo e check-in') : x.chk ? '🔴 Foi ao checkout e não comprou' : x.apis.length ? '⚪ Recebeu API, não comprou' : '⚪ Inscrito, não comprou';
@@ -70,7 +76,7 @@ const res = [['Se inscreveram na página', f.pagina, ''], ['Receberam a 1ª API 
   ['Compraram sem passar pela página', f.semPag, ''], ['', '', ''], ['QUEM RECEBEU CADA API', '', '']].concat(MSGS.filter((m) => apis[m]).map((m) => [m, apis[m], ''])).concat([['', '', ''], ['PERFIL (1º BOTÃO)', '', '']]).concat(Object.entries(perfis).map(([k, v]) => [k, v, P(v, f.tocou)])).concat([['', '', ''], ['Atualizado em ' + agora, '', '']]);
 const reqs = [{ op: 'limpar', id: L360, intervalo: "'LEADS'!A5:Q6000" }, { op: 'gravar', id: L360, intervalo: "'LEADS'!A5:Q" + (4 + Math.max(1, linhas.length)), valores: linhas.length ? linhas : [Array(17).fill('')] },
   { op: 'limpar', id: L360, intervalo: "'RESUMO'!A5:C200" }, { op: 'gravar', id: L360, intervalo: "'RESUMO'!A5:C" + (4 + res.length), valores: res }];
-return reqs.map((q) => ({ json: { req: q, l360: { ...f, apis, perfis, fontes, agora, link: 'https://docs.google.com/spreadsheets/d/' + L360 + '/edit' } } }));
+return reqs.map((q) => ({ json: { req: q, l360: { ...f, apis, perfis, fontes, agora, isca, link: 'https://docs.google.com/spreadsheets/d/' + L360 + '/edit' } } }));
 """ % (json.dumps(MSGS), json.dumps(L360))
 mt = no(50, 'Montar LEADS 360', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': MONTAR})
 gr = no(51, 'Gravar na LEADS 360', 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True, 'specifyBody': 'json',
