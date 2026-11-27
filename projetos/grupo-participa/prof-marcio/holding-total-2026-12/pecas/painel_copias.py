@@ -36,8 +36,11 @@ def copias():
             c['texto'] = texto(p)
             if p['arte']: c['img'] = thumb(p['arte'])
         o[COD[p['id']]] = c
+    import cria_tpl_onboarding as T
+    o['ht34-api-01'] = {'texto': T.TEXTO.replace('{{1}}', 'Maria'), 'img': 'https://drive.google.com/thumbnail?id=1zNKHz0--foXMASwOqu2qkK3u8JxkLh08&sz=w1000',
+                        'botoes': [['url' if b['type'] == 'URL' else 'reply', b['text']] for b in T.BOTOES], 'falta': 'Aprovação da Meta; teste no 1203; resposta do Já fiz (grupo) a receber'}
     return o
-def docs(): return {COD[k]: 'https://docs.google.com/document/d/%s/edit' % v for k, v in DOC.items()}
+def docs(): return {**{COD[k]: 'https://docs.google.com/document/d/%s/edit' % v for k, v in DOC.items()}, 'ht34-api-01': 'https://docs.google.com/document/d/1wPoiAP5Gs0VuZpZFpT_uRWggKY_4aCvqw3z4UjTeYVg/edit'}
 
 def planilha():
     pl = os.path.join(D, '../../../../../automacao/planilha-local/planilha.py')
