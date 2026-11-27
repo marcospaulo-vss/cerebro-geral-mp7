@@ -1,0 +1,1 @@
+- 27/11 11h05 · ClickUp (ordem dele): descrição do grupo HT34 (17tya50znyp) comentada com o texto e passada para em revisão; pedido de mais prazo com menção em 17tya50zpjn (Ana, passo a passo da página de obrigado), 17tya50znyr (Arthur, API de confirmação: falta o vídeo) e 17tya50znyt (Arthur, fluxo de recuperação). Prazos não alterados.
