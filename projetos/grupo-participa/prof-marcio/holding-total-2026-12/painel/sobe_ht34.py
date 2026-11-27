@@ -50,6 +50,7 @@ AGR = open(SEM + '/agrega.js').read().replace('/*LIB*/', LIB)
 # o HT34 ainda não tem coleta de e-mail nem de templates: esses avisos de "sem leitura" não valem para ele
 JUNTAR = ('const __r = (function () {\n' + AGR + '\n})();\nconst __o = JSON.parse(__r[0].json.valor);\n'
           "__o.alertas = (__o.alertas || []).filter(a => !/sem leitura ainda/.test(a.t)); __o.projeto = 'ht34';\n"
+          "const __h = $('Painel guardado').all().find(x => x.json.chave === 'ht'); __o.ht = __h ? JSON.parse(__h.json.valor) : null;\n"
           '__r[0].json.valor = JSON.stringify(__o);\nreturn __r;')
 DES = {'copias': {}, 'vc': {}, 'pendAC': [], 'noAr': {}, 'conteudo': {'rot': [], 'pauta': [], 'oferta': {}, 'pub': {}, 'prazos': []}, 'modelos': {}, 'versoes': {}, 'setembro': [], 'api': {}, 'emails': [], 'docs': {},
        'planilha': 'https://drive.google.com/drive/folders/1VgiadllU4qmr-6LTCFTOs9HRRoHo56p4'}

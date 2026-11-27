@@ -41,6 +41,62 @@ FASES = [  # na ordem da tela; o nome depois do " · " é o subtítulo da estaç
 ]
 
 
+# Estrutura de venda de ingresso (aprovada pelo Marcos Paulo em 27/11): o lead anda Página → Checkout → Compra → Grupo → Check-in → Evento.
+# Cada ação dele o tira do fluxo em que está e o põe no próximo (roteador no n8n, a montar). Números começam em zero e passam a vir
+# da Hotmart, da página, do SendFlow e do Óbvio quando cada leitura for ligada. Tempos de cada passo: só com fonte (tarefa do Arthur).
+def fl(id, nome, fase, gatilho, fonte, passos, sai, vai, obs=''):
+    return {'id': id, 'nome': nome, 'fase': fase, 'gatilho': gatilho, 'fonte': fonte, 'passos': [{'c': c, 't': t, 'o': o} for c, t, o in passos],
+            'sai': sai, 'vai': vai, 'obs': obs, 'st': 'PENDENTE', 'n': {'ent': 0, 'no': 0, 'conv': 0, 'sai': 0}}
+
+FLUXOS = [
+    fl('isca', 'Inscrição na página · fluxograma e dúvidas', 'antes', 'Lead se inscreve na página (antes do checkout)', 'Página do HT34',
+       [('API', 'na hora', 'Fluxograma (PDF) e convite do HT34'), ('API', 'a definir', 'Respostas às dúvidas do Prof. Marcio'), ('E-MAIL', 'a definir', 'Fluxograma por e-mail')],
+       'Compra o ingresso', 'compra', 'No ar desde 23/11 (retentativas até 18/12 10h); dúvidas: copy a receber'),
+    fl('abandono', 'Carrinho abandonado', 'antes', 'Abriu o checkout e não pagou', 'Hotmart · abandono de carrinho',
+       [('API', 'até 1 min', 'Recuperação do checkout'), ('E-MAIL', 'a definir', 'Abandono (AC 305)'), ('LIGAÇÃO', 'a definir', 'Ligação de recuperação'), ('SMS', 'a definir', 'SMS de recuperação')],
+       'Compra o ingresso', 'compra', 'Frente 10 da concepção: "ou compra ou bloqueia"'),
+    fl('boleto', 'Boleto gerado', 'antes', 'Gerou o boleto e ainda não pagou', 'Hotmart · boleto impresso',
+       [('API', 'na hora', 'Link do boleto e prazo'), ('E-MAIL', 'a definir', 'Boleto (AC)'), ('API', 'a definir', 'Lembrete antes do vencimento')],
+       'Boleto pago', 'compra'),
+    fl('pix', 'Pix gerado e expirado', 'antes', 'Gerou o Pix e não pagou, ou o Pix expirou', 'Hotmart · Pix gerado / compra expirada',
+       [('API', 'na hora', 'Código Pix'), ('E-MAIL', 'a definir', 'Pix (AC 306)'), ('API', 'ao expirar', 'Novo link de pagamento')],
+       'Pix pago', 'compra'),
+    fl('cartao', 'Cartão recusado', 'antes', 'Pagamento no cartão não passou', 'Hotmart · compra recusada',
+       [('API', 'a definir', 'Tentar outro cartão ou Pix'), ('E-MAIL', 'a definir', 'Cartão (AC 566 e 567)'), ('LIGAÇÃO', 'a definir', 'Ajuda para pagar')],
+       'Compra aprovada', 'compra'),
+    fl('compra', 'Compra aprovada · confirmação', 'compra', 'Compra aprovada', 'Hotmart · compra aprovada',
+       [('PÁGINA', 'na hora', 'Página de obrigado → Óbvio'), ('API', 'na hora', 'Confirmação: vídeo, grupo e formulário'), ('E-MAIL', 'na hora', 'E-mail da matrícula')],
+       'Entra no grupo e faz o check-in', 'evento', 'Aprovado pelo Arthur em 26/11; template ht34_on_u1 em análise. Sem grupo ou check-in, vai para a recuperação da ativação', ),
+    fl('ativa', 'Recuperação da ativação', 'depois', 'Comprou e não entrou no grupo ou não fez o check-in', 'Hotmart + SendFlow + Óbvio',
+       [('API', 'a definir', 'Entrar no grupo e fazer o check-in'), ('SMS', 'a definir', 'Lembrete do check-in'), ('LIGAÇÃO', 'a definir', 'Ligação de ativação'), ('E-MAIL', 'a definir', 'Passo a passo do check-in')],
+       'Entra no grupo e faz o check-in', 'evento', 'Dia de cada disparo: tarefa 17tya50znyt'),
+    fl('indica', 'Indicação', 'depois', 'Comprador ativado', 'Compradores do HT34',
+       [('API', 'a definir', 'O comprador indica outro ingresso')],
+       'Indicado compra', 'compra', 'Frente 9 da concepção'),
+]
+
+METEORICOS = [
+    {'n': 1, 'data': '2026-12-03', 'tema': 'A conta dos 10 imóveis', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'opcional, para incentivar', 'insc': 0, 'pres': 0, 'vendas': 0},
+    {'n': 2, 'data': '2026-12-10', 'tema': 'Uma linha do contrato', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'opcional, para incentivar', 'insc': 0, 'pres': 0, 'vendas': 0},
+    {'n': 3, 'data': '2026-12-15', 'tema': 'Vender lenço em 2027, última turma', 'grupo': {'criado': False, 'link': '', 'pessoas': 0}, 'api': 'opcional, para incentivar', 'insc': 0, 'pres': 0, 'vendas': 0},
+]
+
+EVENTO = [
+    {'data': '2026-12-16', 'nome': 'Ativação · dia 1', 'o': 'Junto do Meteórico 3', 'etapa': 'ATIVAÇÃO'},
+    {'data': '2026-12-17', 'nome': 'Ativação · véspera', 'o': 'Check-in e grupo', 'etapa': 'ATIVAÇÃO'},
+    {'data': '2026-12-18', 'nome': 'Dia 1', 'o': 'Imersão das 10h às 18h, no Zoom', 'etapa': 'DIA 1'},
+    {'data': '2026-12-19', 'nome': 'Dia 2 · pitch', 'o': 'Pitch da Implementação Assistida (só com ordem)', 'etapa': 'DIA 2'},
+    {'data': '2026-12-20', 'nome': 'Dia 3 · repitch', 'o': 'Repitch (só com ordem)', 'etapa': 'DIA 3'},
+]
+
+
+def ht():
+    return {'funil': {'pagina': 0, 'checkout': 0, 'compras': 0, 'grupo': 0, 'checkin': 0, 'meta': 200}, 'vendasDia': {},
+            'fluxos': FLUXOS, 'meteoricos': METEORICOS, 'evento': EVENTO,
+            'leituras': {'hotmart': False, 'pagina': False, 'sendflow': False, 'obvio': False},
+            'planilhas': {'vendas': '', 'meteoricos': '', 'evento': ''}}
+
+
 def linhas():
     n, out = {}, []
     for etapa, canal, data, hora, peca, st, pub, tipo, det in P:
@@ -77,4 +133,5 @@ def chaves():
         ],
         'liga': {'api': False, 'email': False, 'quem': '', 'em': ''},
         'leads': {'total': 0, 'testes': 0, 'horas': {}, 'origens': {}, 'ult': []},
+        'ht': ht(),
     }
