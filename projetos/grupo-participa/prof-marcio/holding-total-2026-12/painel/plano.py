@@ -4,6 +4,7 @@ Sem copy inventada: toda peça nasce PENDENTE e sem texto; ações e horários d
 Quando a planilha existir, a coleta passa a gravar a chave `planilha` e este arquivo vira só o histórico do começo."""
 
 TAG = 'holding-total-2026-12'
+HOTMART_PRODUTOS = []  # id do produto do ingresso do HT34 na Hotmart; vazio = conta todo evento que chegar no roteador
 
 # (etapa, canal, data, hora, peça, status, público, tipo, detalhe)
 P = [

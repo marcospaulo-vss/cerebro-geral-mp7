@@ -47,10 +47,27 @@ resp = lambda i, nome, corpo, y=0, cod=None: no(i, nome, 'respondToWebhook', 1.4
 SESS = open(SEM + '/acesso/sessao.js').read().replace('CHAVE_ANTIGA', CH).replace('PEDIDO', 'Pedido do painel')
 LIB = open(SEM + '/revisao_lib.js').read().replace('const ONB = {}; /*ONB*/', 'const ONB = {};').replace('const VC = {}; /*VC*/', 'const VC = {};')
 AGR = open(SEM + '/agrega.js').read().replace('/*LIB*/', LIB)
+# números dos fluxos a partir do roteador da Hotmart (tabela ht34_leads): só contagens saem daqui
+CONTA = r"""
+try {
+  const PROD = %s;
+  const __L = $('Leads Hotmart').all().map(x => x.json).filter(x => x.email && (!PROD.length || PROD.includes(String(x.produto_id))));
+  if (__o.ht && __L.length) {
+    const f = __o.ht.funil, por = {}, ent = {}, vd = {};
+    __L.forEach(x => { por[x.fluxo] = (por[x.fluxo] || 0) + 1; String(x.passou || '').split(',').filter(Boolean).forEach(p => ent[p] = (ent[p] || 0) + 1);
+      if (x.comprou === '1' && x.compra_em) vd[x.compra_em] = (vd[x.compra_em] || 0) + 1; });
+    f.checkout = __L.length; f.compras = __L.filter(x => x.comprou === '1').length; __o.ht.vendasDia = vd; __o.ht.leituras.hotmart = true;
+    __o.ht.fluxos.forEach(fl => { if (fl.id === 'isca' || fl.id === 'indica') return;
+      fl.n = { ent: ent[fl.id] || 0, no: por[fl.id] || 0, conv: ['compra', 'ativa'].includes(fl.id) ? 0 : __L.filter(x => x.comprou === '1' && String(x.passou).split(',').includes(fl.id)).length, sai: 0 };
+      fl.n.sai = Math.max(0, fl.n.ent - fl.n.no - fl.n.conv); });
+  }
+} catch (e) { __o.alertas = (__o.alertas || []).concat([{ n: 'atencao', t: 'Contagem da Hotmart: ' + e.message }]); }
+""" % json.dumps(plano.HOTMART_PRODUTOS)
 # o HT34 ainda não tem coleta de e-mail nem de templates: esses avisos de "sem leitura" não valem para ele
 JUNTAR = ('const __r = (function () {\n' + AGR + '\n})();\nconst __o = JSON.parse(__r[0].json.valor);\n'
           "__o.alertas = (__o.alertas || []).filter(a => !/sem leitura ainda/.test(a.t)); __o.projeto = 'ht34';\n"
           "const __h = $('Painel guardado').all().find(x => x.json.chave === 'ht'); __o.ht = __h ? JSON.parse(__h.json.valor) : null;\n"
+          + CONTA +
           '__r[0].json.valor = JSON.stringify(__o);\nreturn __r;')
 DES = {'copias': {}, 'vc': {}, 'pendAC': [], 'noAr': {}, 'conteudo': {'rot': [], 'pauta': [], 'oferta': {}, 'pub': {}, 'prazos': []}, 'modelos': {}, 'versoes': {}, 'setembro': [], 'api': {}, 'emails': [], 'docs': {},
        'planilha': 'https://drive.google.com/drive/folders/1VgiadllU4qmr-6LTCFTOs9HRRoHo56p4'}
@@ -62,6 +79,8 @@ i2 = se(4, 'Quer o desenho?', "={{ $('Chave certa?').first().json.fluxo }}", -50
 i3 = se(5, 'Quer os grupos?', "={{ $('Chave certa?').first().json.grupos }}", -700)
 i4 = se(6, 'Quer as tabelas?', "={{ $('Chave certa?').first().json.tabelas }}", -900)
 pg = dt(7, 'Painel guardado', tb, 200)
+LD = next((t['id'] for t in tabs if t['name'] == 'ht34_leads'), None) or tb  # tabela do roteador (sobe_roteador.py)
+lh = dt(8, 'Leads Hotmart', LD, 200)
 vaz = [js(20 + i, n, 'return [];', 200) for i, n in enumerate(('Envios', 'Cliques', 'Sairam', 'Grupo', 'Entregas', 'Revisao'))]
 for v in vaz: v['alwaysOutputData'] = True
 ag = js(11, 'Juntar', JUNTAR, 200)
@@ -70,11 +89,11 @@ r2 = resp(14, 'Responder desenho', json.dumps(DES, ensure_ascii=False), -500)
 r3 = resp(15, 'Responder grupos', '{"grupos":{}}', -700)
 r4 = resp(16, 'Responder tabelas', '{"vazio":1}', -900)
 r5 = resp(17, 'Sem acesso', '{"erro":"chave"}', -320, 403)
-nos = [w, la, ch, i1, i2, i3, i4, pg] + vaz + [ag, guarda, r1, r2, r3, r4, r5]
+nos = [w, la, ch, i1, i2, i3, i4, pg, lh] + vaz + [ag, guarda, r1, r2, r3, r4, r5]
 L = lambda a, b: {'node': b['name'], 'type': 'main', 'index': 0}
 c = {w['name']: {'main': [[L(w, la)]]}, la['name']: {'main': [[L(la, ch)]]}, ch['name']: {'main': [[L(ch, i1)]]},
      i1['name']: {'main': [[L(i1, i2)], [L(i1, r5)]]}, i2['name']: {'main': [[L(i2, r2)], [L(i2, i3)]]}, i3['name']: {'main': [[L(i3, r3)], [L(i3, i4)]]},
-     i4['name']: {'main': [[L(i4, r4)], [L(i4, pg)]]}, pg['name']: {'main': [[L(pg, vaz[0])]]}, ag['name']: {'main': [[L(ag, guarda), L(ag, r1)]]}}
+     i4['name']: {'main': [[L(i4, r4)], [L(i4, pg)]]}, pg['name']: {'main': [[L(pg, lh)]]}, lh['name']: {'main': [[L(lh, vaz[0])]]}, ag['name']: {'main': [[L(ag, guarda), L(ag, r1)]]}}
 for a, b in zip(vaz, vaz[1:] + [ag]): c[a['name']] = {'main': [[L(a, b)]]}
 S = {'executionOrder': 'v1', 'timezone': 'America/Sao_Paulo', 'saveDataSuccessExecution': 'none', 'saveExecutionProgress': False}
 ja = {x['name']: x['id'] for x in api('GET', '/workflows?limit=250')['data']}
