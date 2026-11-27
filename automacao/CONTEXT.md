@@ -62,3 +62,4 @@ A estrutura proposta, por prioridade, está em [[cerebros_referencias/Bruno_Brac
 5. Hook de continuidade no fim da resposta, para `automacao/` e `mensageria/`.
 6. Proteger a chave do ActiveCampaign (`~/.config/activecampaign`) no `guard.js` e no `settings.json`.
 7. `ask` para `git push` no `settings.json` (o Marcos cola).
+- MCP do YouTube (comentários): [youtube-mcp.md](youtube-mcp.md)
