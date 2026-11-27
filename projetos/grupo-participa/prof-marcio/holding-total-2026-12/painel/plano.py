@@ -5,6 +5,7 @@ Quando a planilha existir, a coleta passa a gravar a chave `planilha` e este arq
 
 TAG = 'holding-total-2026-12'
 PLANILHA = '1jtElVFHOIDKNQd61W5gfWPo4u71CXdzlLI0F_pJfwho'  # [holding-total-2026-12] HT34 · MENSAGERIA (criada em 27/11); a coleta lê daqui
+PLANILHA_ISCA = '1uj6MWcfT2GiVrHL8o712ObYRVBdjn3FDuW_Ct3m8IKY'  # FLUXO DA ISCA (HT33 e HT34): o n8n grava cada entrada, toque e envio; a aba RESUMO tem os totais
 HOTMART_PRODUTOS = []  # id do produto do ingresso do HT34 na Hotmart; vazio = conta todo evento que chegar no roteador
 
 # (etapa, canal, data, hora, peça, status, público, tipo, detalhe)
@@ -153,6 +154,301 @@ def chaves():
     }
 
 
+# Fluxo da isca no ar (n8n FLUXO DA ISCA · ENTRADA, BOTÕES e RETENTATIVAS, número 7946): textos dos templates aprovados na Infobip e das respostas do n8n, lidos em 27/11.
+ISCA = {
+ "ISCA-01": {
+  "tipo": "Template Utilidade · na hora",
+  "t": "O fluxograma e a pergunta do perfil",
+  "txt": "📄 *Fluxograma da Holding Familiar.pdf*\n\nOlá, Nome. Aqui está o fluxograma de montagem da holding familiar que você solicitou. É só tocar no arquivo acima para abrir.\n\nPara eu te enviar os próximos materiais certos, me conta: você já trabalha com holding familiar, pretende começar ou só tem curiosidade?",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_JT",
+    "Já trabalho",
+    "jt"
+   ],
+   [
+    "ISCA_QC",
+    "Quero começar",
+    "qc"
+   ],
+   [
+    "ISCA_CU",
+    "Só curiosidade",
+    "cu"
+   ]
+  ],
+  "tpl": "ht33_isca_v2_01_u"
+ },
+ "ISCA-01-RT": {
+  "tipo": "Retentativas · 24h e 48h sem toque",
+  "t": "O fluxograma ficou aqui",
+  "txt": "📄 *Fluxograma da Holding Familiar.pdf*\n\nAviso: o fluxograma de montagem da holding familiar que você solicitou está no arquivo acima. A sua resposta sobre o perfil ficou pendente.\n\nNome, para registrar, toque em Já trabalho, Quero começar ou Só curiosidade.\n\n— 48h depois —\nAviso: a sua resposta sobre o perfil, referente ao fluxograma de montagem da holding familiar que você solicitou, segue pendente. Esta é a última mensagem sobre o assunto.\n\nNome, para registrar, toque em uma das opções abaixo.",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_JT",
+    "Já trabalho",
+    "jt"
+   ],
+   [
+    "ISCA_QC",
+    "Quero começar",
+    "qc"
+   ],
+   [
+    "ISCA_CU",
+    "Só curiosidade",
+    "cu"
+   ]
+  ],
+  "tpl": "ht33_isca_v3_01_r24c_u + r48c_u",
+  "soma": [
+   "ISCA-01-R24",
+   "ISCA-01-R48"
+  ]
+ },
+ "JT-01": {
+  "tipo": "Resposta ao toque · Já trabalho",
+  "t": "A porta que o STF abriu",
+  "txt": "Que bom, então essa conversa é para você.\n\nEm outubro o STF decidiu uma coisa que quase ninguém entendeu. No Tema 1.348, ele confirmou que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa, inclusive a que aluga ou vende imóvel.\n\nAo mesmo tempo, o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. Quem tem patrimônio vai procurar uma saída legal, e o seu cliente vai ligar perguntando. Inclusive aquele com imóvel alugado, a quem alguém disse que era arriscado.\n\nQuer que eu te mostre onde a imunidade ainda cai?",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_JT_EXPLICA",
+    "Me explica",
+    "ex"
+   ],
+   [
+    "ISCA_JT_DUVIDA",
+    "Tenho uma dúvida",
+    "du"
+   ]
+  ],
+  "tpl": ""
+ },
+ "JT-01-RT": {
+  "tipo": "Retentativas · 24h e 48h",
+  "t": "Já trabalho: sem toque",
+  "txt": "Aviso: o material sobre os pontos em que a imunidade do ITBI na holding ainda cai, que você pediu ao tocar em Já trabalho, ainda não foi enviado.\n\nNome, para receber, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.\n\n— 48h depois —\nAviso: o envio do material que você pediu ao tocar em Já trabalho segue pendente.\n\nNome, para confirmar, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_JT_EXPLICA",
+    "Me explica",
+    "ex"
+   ],
+   [
+    "ISCA_JT_DUVIDA",
+    "Tenho uma dúvida",
+    "du"
+   ]
+  ],
+  "tpl": "ht33_isca_v3_jt01_r24c_u + r48d_u",
+  "soma": [
+   "JT-01-R24",
+   "JT-01-R48"
+  ]
+ },
+ "JT-02": {
+  "tipo": "Resposta ao toque · Me explica",
+  "t": "Os limites e o convite do HT34",
+  "txt": "A porta que o STF abriu é igual para todo mundo. O que separa um advogado do outro é passar por ela sem bater nos limites: simulação, fraude e o valor do imóvel acima do capital integralizado ainda derrubam a imunidade.\n\nAbre o fluxograma nos passos 4 a 14. É ali que o imóvel entra. A imunidade não é a holding. É a ordem certa das células.\n\nEsse é o mapa. No Holding Total eu te levo pelo caminho, ao vivo, de 18 a 20 de dezembro: da constituição ao contrato de honorários, e o que fazer com as holdings que você já montou.",
+  "img": "",
+  "bot": [
+   [
+    "",
+    "Garantir meu acesso",
+    "ur"
+   ]
+  ],
+  "tpl": "botão para o.holdingtotal.com.br/api-i"
+ },
+ "JT-DUVIDA": {
+  "tipo": "Resposta ao toque",
+  "t": "Tenho uma dúvida: vai para a equipe",
+  "txt": "Pode mandar a sua dúvida aqui mesmo. A minha equipe te responde por aqui.",
+  "img": "",
+  "bot": [],
+  "tpl": ""
+ },
+ "QC-01": {
+  "tipo": "Resposta ao toque · Quero começar",
+  "t": "Por que 2027 é o ano de começar",
+  "txt": "Boa hora para começar. E eu te explico por quê.\n\nEm outubro o STF decidiu uma coisa que quase ninguém entendeu: no Tema 1.348, ele confirmou que a imunidade do ITBI na integralização vale para a holding qualquer que seja a atividade da empresa. A partir disso, trabalhar com holding familiar em 2027 vai ser uma das profissões mais lucrativas do direito.\n\nE o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. As famílias vão procurar quem sabe montar uma holding. Numa decisão de outubro, ninguém tem dez anos de experiência. Quem começa agora começa junto.\n\nQuer que eu te mostre o caminho até a primeira holding entregue?",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_QC_EXPLICA",
+    "Me explica",
+    "ex"
+   ],
+   [
+    "ISCA_QC_DUVIDA",
+    "Tenho uma dúvida",
+    "du"
+   ]
+  ],
+  "tpl": ""
+ },
+ "QC-01-RT": {
+  "tipo": "Retentativas · 24h e 48h",
+  "t": "Quero começar: sem toque",
+  "txt": "Aviso: o material sobre o caminho até a primeira holding familiar, que você pediu ao tocar em Quero começar, ainda não foi enviado.\n\nNome, para receber, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.\n\n— 48h depois —\nAviso: o envio do material que você pediu ao tocar em Quero começar segue pendente.\n\nNome, para confirmar, toque em Me explica. Se tiver uma dúvida, toque em Tenho uma dúvida.",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_QC_EXPLICA",
+    "Me explica",
+    "ex"
+   ],
+   [
+    "ISCA_QC_DUVIDA",
+    "Tenho uma dúvida",
+    "du"
+   ]
+  ],
+  "tpl": "ht33_isca_v3_qc01_r24b_u + r48d_u",
+  "soma": [
+   "QC-01-R24",
+   "QC-01-R48"
+  ]
+ },
+ "QC-02": {
+  "tipo": "Resposta ao toque · Me explica",
+  "t": "O caminho e o convite do HT34",
+  "txt": "Abre o fluxograma. Os passos 1 a 3 são comerciais: a Sessão de Viabilidade, o croqui e as minutas. É ali que o primeiro cliente fecha. Os passos 4 a 14 são onde o imóvel entra na holding.\n\nA porta que o STF abriu é igual para todo mundo. O que separa quem entrega de quem improvisa é a ordem certa das células e saber os limites que ainda derrubam a imunidade.\n\nEsse é o mapa. No Holding Total eu te levo pelo caminho, ao vivo, de 18 a 20 de dezembro: da constituição ao contrato de honorários, do zero, com exercícios e tira-dúvidas.",
+  "img": "",
+  "bot": [
+   [
+    "",
+    "Garantir meu acesso",
+    "ur"
+   ]
+  ],
+  "tpl": "botão para o.holdingtotal.com.br/api-i"
+ },
+ "QC-DUVIDA": {
+  "tipo": "Resposta ao toque",
+  "t": "Tenho uma dúvida: vai para a equipe",
+  "txt": "Pode mandar a sua dúvida aqui mesmo. A minha equipe te responde por aqui.",
+  "img": "",
+  "bot": [],
+  "tpl": ""
+ },
+ "CU-01": {
+  "tipo": "Resposta ao toque · Só curiosidade",
+  "t": "O que é, em linguagem simples",
+  "txt": "Curiosidade é um bom começo.\n\nHolding familiar é uma empresa que organiza o patrimônio da família: imóveis, participações e a sucessão, tudo numa ordem só.\n\nEm outubro o STF decidiu uma coisa importante sobre o ITBI na hora de levar imóvel para a holding. E o governo que começa em 2027 propõe taxar grandes fortunas e dividendos. Por isso muita família vai procurar esse assunto no ano que vem.\n\nMe diz uma coisa: você está olhando isso como profissional ou para o patrimônio da sua família?",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_CU_PROF",
+    "Como profissional",
+    "pr"
+   ],
+   [
+    "ISCA_CU_FAM",
+    "Para minha família",
+    "fa"
+   ],
+   [
+    "ISCA_CU_FIM",
+    "Só curiosidade mesmo",
+    "fi"
+   ]
+  ],
+  "tpl": ""
+ },
+ "CU-01-RT": {
+  "tipo": "Retentativas · 24h e 48h",
+  "t": "Só curiosidade: sem toque",
+  "txt": "Aviso: a sua resposta sobre o uso do fluxograma de holding familiar ficou pendente.\n\nNome, para registrar, toque em Como profissional, Para minha família ou Só curiosidade mesmo.\n\n— 48h depois —\nAviso: a sua resposta sobre o uso, referente ao fluxograma de montagem da holding familiar que você solicitou, segue pendente. Esta é a última mensagem sobre o assunto.\n\nNome, para registrar, toque em uma das opções abaixo.",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_CU_PROF",
+    "Como profissional",
+    "pr"
+   ],
+   [
+    "ISCA_CU_FAM",
+    "Para minha família",
+    "fa"
+   ],
+   [
+    "ISCA_CU_FIM",
+    "Só curiosidade mesmo",
+    "fi"
+   ]
+  ],
+  "tpl": "r24d (Marketing: não sai) + r48d",
+  "soma": [
+   "CU-01-R24",
+   "CU-01-R48"
+  ]
+ },
+ "CU-FAM": {
+  "tipo": "Resposta ao toque · Para minha família",
+  "t": "O caminho da família não é o HT",
+  "txt": "Entendi. Então o caminho é outro: o Holding Total é uma formação para advogados e contadores.\n\nPara a sua família, o primeiro passo é um diagnóstico do patrimônio, que diz se a holding faz sentido e qual caminho seguir. Quer que alguém da equipe converse com você?",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_FAM_CONVERSAR",
+    "Quero conversar",
+    "co"
+   ],
+   [
+    "ISCA_FAM_AGORA",
+    "Agora não",
+    "ag"
+   ]
+  ],
+  "tpl": ""
+ },
+ "CU-FAM-RT": {
+  "tipo": "Retentativas · 24h e 48h",
+  "t": "Família: sem toque",
+  "txt": "Aviso: a sua resposta sobre o diagnóstico do patrimônio da família ficou pendente.\n\nNome, para registrar, toque em Quero conversar ou em Agora não.\n\n— 48h depois —\nAviso: a sua resposta sobre o diagnóstico do patrimônio da família segue pendente. Esta é a última mensagem sobre o assunto.\n\nNome, para registrar, toque em Quero conversar ou em Agora não.",
+  "img": "",
+  "bot": [
+   [
+    "ISCA_FAM_CONVERSAR",
+    "Quero conversar",
+    "co"
+   ],
+   [
+    "ISCA_FAM_AGORA",
+    "Agora não",
+    "ag"
+   ]
+  ],
+  "tpl": "ht33_isca_v3_cufam_r24b_u + r48c_u",
+  "soma": [
+   "CU-FAM-R24",
+   "CU-FAM-R48"
+  ]
+ },
+ "CU-CONTATO": {
+  "tipo": "Resposta ao toque · Quero conversar",
+  "t": "Vai para o comercial",
+  "txt": "Combinado. Alguém da equipe vai te chamar aqui mesmo. Se quiser, já me conta em poucas palavras o que a sua família tem hoje.",
+  "img": "",
+  "bot": [],
+  "tpl": ""
+ },
+ "CU-FIM": {
+  "tipo": "Resposta ao toque · Só curiosidade mesmo",
+  "t": "Encerramento",
+  "txt": "Obrigado pela sinceridade. O fluxograma é seu. Se um dia quiser entender mais, é só me escrever aqui.",
+  "img": "",
+  "bot": [],
+  "tpl": ""
+ }
+}
+
+
 def desenho():
     """Cartões do quadro de fluxos (mesmo desenho do onboarding do Seminário): um cartão por mensagem de cada fluxo.
     Texto só com fonte; enquanto não há copy aprovada, o cartão diz que a copy está a receber."""
@@ -160,4 +456,5 @@ def desenho():
     for f in FLUXOS:
         for i, p in enumerate(f['passos']):
             api['%s-%d' % (f['id'], i + 1)] = {'tipo': p['c'] + ' · ' + p['t'], 't': p['o'], 'txt': 'Copy a receber.', 'img': '', 'bot': [], 'tpl': ''}
+    api.update(ISCA)
     return api
