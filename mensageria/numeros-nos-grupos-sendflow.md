@@ -135,3 +135,8 @@ Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra
 - Rodadas na tarde: 1832/1223 atm-21, atm-20, sem-21, sem-atm-27 (1832 sem-atm-13 e sem-atm-09 barradas); 1223 sem-atm-13, sem-atm-09, atm-?? (2), sem-atm-?? (2), Clínica Miami, Clínica BH (várias pararam em link inválido); 6247 atm-21, atm-20 (Leads Marcio barrada); 6933 Segredos HF antigos, HT Antigos, Leads Marcio, atm-21, atm-20, sem-21 (sem-atm-27 barrada); 6536 Seminário Antigos Marcio (Antigos do Seminário barrada).
 - Ritmo que o WhatsApp aceita (observado 25 e 26/11): cerca de 10 a 15 campanhas por número por dia; depois vem 429. Ação "sucesso" do SendFlow só abre a tarefa filha; resultado real está na filha (payloadSharing).
 - Amanhã: refazer as barradas, seguir a fila (estado em ~/.local/share/entrada-4n/estado.txt), conferência grupo a grupo no fim.
+
+### 27/11 12h18, números associados às campanhas (pedido dele)
+- 1223, 1832, 6247, 6536, 0541, 5975 e 1410 associados às 77 campanhas ativas (arquivadas não). Conferido às 12h24: os 7 em 77 de 77. Contas que já estavam foram mantidas: 2536 (banido) segue nas 77 e o 5005 nas 74 em que já estava (não foi adicionado: só grupos SV). 6933 (banido, desconectado) fora.
+- Associar só libera a conta para agir pela campanha; não põe o número dentro dos grupos nem o faz admin.
+- REST: PUT /releases/<id> com `accountIds` (lista completa) precisa de User-Agent de curl; sem ele, o Cloudflare devolve 403 "error code: 1010". 4 s entre campanhas, sem violação. Backup dos accountIds anteriores só no scratchpad da sessão.
