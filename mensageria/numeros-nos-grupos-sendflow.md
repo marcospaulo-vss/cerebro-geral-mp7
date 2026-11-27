@@ -53,6 +53,15 @@ HOLDING+ #1 e #2, Imersão HT 25/09, Última Chamada #2, #5 e #7, Método 11 #3,
 - Entradas dos outros números (1832, 1223, 6247, 6536) não retomadas, à espera do ritmo que ele decidir.
 - 6933 continua associado às campanhas; 2536 também aparece banido.
 
+## 27/11/2026, 16h50: fim do dia (ritmo lento)
+
+- Ritmo combinado: 1 campanha por número de cada vez, até 5 por dia; no primeiro aviso de limite (429), o número para até o dia seguinte. Nenhum número levou aviso hoje.
+- 1832, 1223 e 6247: 5 campanhas cada. Muitas pararam em link inválido no último grupo (gone) ou o número já estava no grupo.
+- 6536: na 5ª campanha a conexão caiu (Connection Closed 428) às 15h48. A entrada ficou pausada, não cancelada, para não ser repassada a outro número. Decidir em 28/11.
+- 1223 caiu e voltou por volta das 16h08. Nada meu pendente nele para os envios do PB das 19h.
+- Total em grupos das campanhas às 15h40 (busca de participante): 1223 465 grupos em 40 campanhas, 6536 393 em 30, 1832 352 em 34, 6247 270 em 27. Grupo que está em mais de uma campanha conta mais de uma vez.
+- 28/11: 1832 segue na Z3D6, 1223 na ABZK, 6247 na CMpE e 6536 na LHJP (fila em ~/.local/share/entrada-4n).
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
