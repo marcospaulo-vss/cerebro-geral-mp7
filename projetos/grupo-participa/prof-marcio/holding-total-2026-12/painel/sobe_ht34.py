@@ -69,7 +69,9 @@ JUNTAR = ('const __r = (function () {\n' + AGR + '\n})();\nconst __o = JSON.pars
           "const __h = $('Painel guardado').all().find(x => x.json.chave === 'ht'); __o.ht = __h ? JSON.parse(__h.json.valor) : null;\n"
           + CONTA +
           "const __i = $('Painel guardado').all().find(x => x.json.chave === 'isca'); __o.isca = __i ? JSON.parse(__i.json.valor) : null;\n"
-          "if (__o.ht && __o.isca) { __o.ht.funil.pagina = __o.isca.entradas; __o.ht.leituras.pagina = true; const fi = __o.ht.fluxos.find(f => f.id === 'isca'); if (fi) { const m = __o.isca.msgs || {}, b = __o.isca.botoes || {}; fi.n = { ent: m['ISCA-01'] || 0, no: 0, conv: (b.ISCA_JT_EXPLICA || 0) + (b.ISCA_QC_EXPLICA || 0), sai: (b.ISCA_CU_FIM || 0) + (b.ISCA_FAM_AGORA || 0) }; } }\n"
+          "const __l = $('Painel guardado').all().find(x => x.json.chave === 'l360'); __o.l360 = __l ? JSON.parse(__l.json.valor) : null;\n"
+          "if (__o.ht && __o.l360) { const f = __o.ht.funil, l = __o.l360; for (const k of ['pagina', 'isca01', 'tocou', 'checkout', 'compras', 'grupo', 'checkin', 'pagNao', 'pagSim', 'semPag']) f[k] = l[k] || 0; Object.assign(__o.ht.leituras, { pagina: true, hotmart: true, sendflow: true, obvio: true }); }\n"
+          "if (__o.ht && __o.isca) { if (!__o.l360) { __o.ht.funil.pagina = __o.isca.entradas; __o.ht.leituras.pagina = true; } const fi = __o.ht.fluxos.find(f => f.id === 'isca'); if (fi) { const m = __o.isca.msgs || {}, b = __o.isca.botoes || {}; fi.n = { ent: m['ISCA-01'] || 0, no: 0, conv: (b.ISCA_JT_EXPLICA || 0) + (b.ISCA_QC_EXPLICA || 0), sai: (b.ISCA_CU_FIM || 0) + (b.ISCA_FAM_AGORA || 0) }; } }\n"
           '__r[0].json.valor = JSON.stringify(__o);\nreturn __r;')
 DES = {'copias': {}, 'vc': {}, 'pendAC': [], 'noAr': {}, 'conteudo': {'rot': [], 'pauta': [], 'oferta': {}, 'pub': {}, 'prazos': []}, 'modelos': {}, 'versoes': {}, 'setembro': [], 'api': {}, 'emails': [], 'docs': {},
        'planilha': 'https://drive.google.com/drive/folders/1VgiadllU4qmr-6LTCFTOs9HRRoHo56p4'}
@@ -135,7 +137,7 @@ assert LENTA.count('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM
 LENTA = LENTA.replace('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d', ETAPAS).replace('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)', '(' + ETAPAS + ')')
 LENTA = ('const __r = (function () {\n' + LENTA + '\n})();\n'
          "const __q = String(Date.now()); try { const rr = $('Isca RESUMO').first().json; if (rr.ok) { const msgs = {}, botoes = {}; let ent = 0, bt = false;\n"
-         "  for (const l of rr.r || []) { if (l[0] === 'BOTÃO') { bt = true; continue; } if (l[0] === 'ENTRADAS DA PÁGINA') { ent = Number(l[1]) || 0; continue; } if (!l[0] || l[0] === 'MENSAGEM') continue; if (bt) botoes[l[1]] = Number(l[2]) || 0; else msgs[l[0]] = Number(l[2]) || 0; }\n"
+         "  for (const l of rr.r || []) { if (l[0] === 'BOTÃO') { bt = true; continue; } if (l[0] === 'ENTRADAS DA PÁGINA') { ent = Number(l[1]) || Number(l[2]) || 0; continue; } if (!l[0] || l[0] === 'MENSAGEM') continue; if (bt) botoes[l[1]] = Number(l[2]) || 0; else msgs[l[0]] = Number(l[2]) || 0; }\n"
          "  __r.push({ json: { chave: 'isca', valor: JSON.stringify({ msgs, botoes, entradas: ent }), quando: __q } }); } } catch (e) {}\n"
          "return __r.filter(x => { if (!['listas', 'lives', 'materiais', 'verba', 'numeros'].includes(x.json.chave)) return true; try { const v = JSON.parse(x.json.valor); return Array.isArray(v) ? v.length > 0 : v && Object.keys(v).length > 0; } catch (e) { return false; } });")
 cn += [js(130, 'Resumo da planilha e dos links', LENTA, 400), dict(guarda, id='00000000-0000-4000-9340-000000000131', name='Guardar planilha e saúde', position=[220 * 31, 400])]

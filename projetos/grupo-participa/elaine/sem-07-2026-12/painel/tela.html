@@ -200,6 +200,12 @@ body.pj-ht{--plano:#0c0b0a;--sup:#1b1917;--sup2:#221f1c;--sup3:#2c2824;--linha:#
 .hgv{font-size:12px;color:var(--mudo);text-align:right}.hgv b{color:var(--txt)}
 .hft{font-size:17px;font-weight:600;margin:18px 0 10px}
 @media(max-width:900px){.hgl{grid-template-columns:110px minmax(0,1fr)}.hgv{grid-column:1/-1;text-align:left}}
+
+.hfu.h7{grid-template-columns:repeat(7,minmax(0,1fr))}
+.hls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px;margin-top:16px}.hlc{display:grid;gap:8px;align-content:start}
+.hkp{background:var(--sup2);border:1px solid var(--linha);border-radius:12px;padding:10px 14px;display:flex;align-items:baseline;gap:10px}.hkp b{font-size:24px;color:var(--txt)}.hkp span{font-size:12.5px;color:var(--txt2)}.hkp.kn{border-left:3px solid #e5484d}.hkp.ks{border-left:3px solid #2fbf71}
+.hap{background:var(--sup2);border:1px solid var(--linha);border-radius:12px;padding:12px 14px}.hap>small{display:block;font-size:12px;color:var(--mudo);margin-bottom:8px}.hapl{display:grid;grid-template-columns:96px minmax(0,1fr) 48px;gap:10px;align-items:center;font-size:12px;color:var(--txt2);padding:3px 0}.hapl i{height:8px;background:var(--sup3);border-radius:99px;overflow:hidden}.hapl i b{display:block;height:100%;background:#3987e5}.hapl em{font-style:normal;text-align:right;color:var(--txt);font-weight:600}
+@media(max-width:900px){.hfu.h7{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hls{grid-template-columns:1fr}}
 /* HT34 abas css: fim */
 /* HT34 cores: início */
 body.pj-ht{--plano:#0c0b0a;--sup:#1b1917;--sup2:#221f1c;--sup3:#2c2824;--linha:#332e29;--base:#4a423a;--txt:#ede6d8;--txt2:#cfc6b6;--mudo:#9a8f7f;--lar:#fb7d04;--lar2:#f4a24c;--mar:#6b2f06;--so:0 26px 60px -34px rgba(251,125,4,.6);--so2:0 30px 80px -24px rgba(251,125,4,.75)}
@@ -549,8 +555,10 @@ function htLe(h,k,nome){return h.leituras[k]?'':'<span class="hlz">'+E(nome)+': 
 function htSt(st){st=st||'PENDENTE';return pil(st=='ENVIADO'||st=='NO AR'?'bom':st=='PROGRAMADO'||st=='AGENDADO'?'azul':st=='PENDENTE'?'atencao':'serio',st.charAt(0)+st.slice(1).toLowerCase())}
 function htPct(a,b){return b?Math.round(100*a/b)+'%':'—'}
 function htPecas(G,f){return ((G.agenda||{}).linhas||[]).filter(f)}
-function htFunil(h){var f=h.funil,P0=[['pagina','Inscritos na página','pagina','Página'],['checkout','Foram ao checkout','hotmart','Hotmart'],['compras','Compraram','hotmart','Hotmart'],['grupo','Entraram no grupo','sendflow','SendFlow'],['checkin','Fizeram o check-in','obvio','Óbvio']];
-return '<div class="hfu">'+P0.map(function(p,i){var v=f[p[0]]||0,a=i?f[P0[i-1][0]]||0:0;return '<div><small>'+p[1]+'</small><b>'+F(v)+'</b>'+(i?'<em>'+htPct(v,a)+' da etapa anterior</em>':'<em>topo do funil</em>')+'</div>'}).join('')+'</div>'}
+function htFunil(h){var f=h.funil,P0=[['pagina','Se inscreveram na página'],['isca01','Receberam a 1ª API'],['tocou','Tocaram num botão'],['checkout','Foram ao checkout'],['compras','Compraram'],['grupo','Entraram no grupo'],['checkin','Fizeram o check-in']];
+return '<div class="hfu h7">'+P0.map(function(p,i){var v=f[p[0]]||0,a=i?f[P0[i-1][0]]||0:0;return '<div><small>'+p[1]+'</small><b>'+F(v)+'</b>'+(i&&p[0]!='checkout'?'<em>'+htPct(v,a)+'</em>':'<em>&nbsp;</em>')+'</div>'}).join('')+'</div>'+htLeads(h)}
+function htLeads(h){var l=(d0()||{}).l360;if(!l)return '<div class="vz">A planilha LEADS 360 atualiza a cada 15 minutos.</div>';var f=h.funil,A=l.apis||{},ks=Object.keys(A).filter(function(k){return A[k]}),mx=Math.max.apply(null,ks.map(function(k){return A[k]}).concat([1]));
+return '<div class="hls"><div class="hlc"><div class="hkp kn"><b>'+F(f.pagNao)+'</b><span>se inscreveram e não compraram</span></div><div class="hkp ks"><b>'+F(f.pagSim)+'</b><span>se inscreveram e compraram</span></div><div class="hkp"><b>'+F(f.semPag)+'</b><span>compraram sem passar pela página</span></div><a class="bo" href="'+E(l.link)+'" target="_blank" rel="noopener">Ver lead a lead na planilha</a></div><div class="hap"><small>Quem recebeu cada API</small>'+ks.map(function(k){return '<div class="hapl"><span>'+E(k)+'</span><i><b style="width:'+(100*A[k]/mx)+'%"></b></i><em>'+F(A[k])+'</em></div>'}).join('')+'</div></div>'}
 function htVendas(h,G){var ini=(G.metas||{}).ini||PJ().ini,hj=G.agora.slice(0,10),d=[],t=Date.parse(ini+'T12:00:00Z');for(;t<=Date.parse(hj+'T12:00:00Z');t+=864e5)d.push(new Date(t).toISOString().slice(0,10));var mx=Math.max.apply(null,d.map(function(x){return h.vendasDia[x]||0}).concat([1])),tem=d.some(function(x){return h.vendasDia[x]});
 return tem?'<div class="hvd">'+d.map(function(x){var v=h.vendasDia[x]||0;return '<i style="height:'+Math.max(2,100*v/mx)+'%" title="'+htDt(x)+': '+v+'"></i>'}).join('')+'</div><div class="par"><span>de '+htDt(d[0])+' a '+htDt(hj)+'</span></div>':'<div class="vz">Nenhuma venda lida ainda. As vendas entram por dia quando a Hotmart for conectada.</div>'}
 var HTN={isca:'Fluxograma',abandono:'Carrinho abandonado',boleto:'Boleto',pix:'Pix',cartao:'Cartão recusado',compra:'Compra aprovada',ativa:'Ativação',indica:'Indicação'};
