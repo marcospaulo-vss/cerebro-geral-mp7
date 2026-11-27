@@ -19,6 +19,9 @@ PECA = {
  'api-52': {'id': 'A003', 'tpl': 'sem_07_2026_12_reforco_u2', 'slug': 'grupo-oficial-ap', 'img': G + 'sem_07_insc.jpg',
    'txt': 'Olá! Aqui é a Dra. Elaine Montenegro.\n\nAviso: a sua inscrição no meu Seminário de Estruturação Patrimonial da Família está registrada para os dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.\n\nCaso ainda não tenha entrado no grupo oficial do WhatsApp, toque em Entrar no grupo: o link de acesso de cada noite é enviado somente lá.'}}
 PECA['api-53'] = dict(PECA['api-51'], id='A004')  # 2ª ida da A002 com o link direto (u4) para quem recebeu a versão de fluxo (ordem 26/11 tarde)
+# 27/11 (ordem do Marcos Paulo "envie a recuperação novamente"): mesmas peças e templates, códigos novos
+PECA['api-54'] = dict(PECA['api-52'], id='A005')  # inscritos que nunca entraram em grupo
+PECA['api-55'] = dict(PECA['api-53'], id='A006')  # entraram no #1 (suspenso) e não estão em outro grupo
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def norm(t):
     t = re.sub(r'\D', '', str(t or '')).lstrip('0')
@@ -49,7 +52,9 @@ def listas():
     a52 = sorted(t for t in insc if not st.get(t, {}).get('e') and onb.get(t) != 'FALHOU' and t not in fora | ja('api-52') | set(a51))
     falhou = sorted(t for t in insc if not st.get(t, {}).get('e') and onb.get(t) == 'FALHOU' and t not in fora)
     a53 = sorted(t for t, s in st.items() if '#1' in s['e'] and not (s['agora'] - {'#1'}) and t not in fora | ja('api-53'))
-    return {'api-51': a51, 'api-52': a52, 'api-53': a53}, falhou, len(insc)
+    a55 = sorted(t for t, s in st.items() if '#1' in s['e'] and not (s['agora'] - {'#1'}) and t not in fora | ja('api-55'))
+    a54 = sorted(t for t in insc if not st.get(t, {}).get('e') and onb.get(t) != 'FALHOU' and t not in fora | ja('api-54') | set(a55))
+    return {'api-51': a51, 'api-52': a52, 'api-53': a53, 'api-54': a54, 'api-55': a55}, falhou, len(insc)
 def msg(c, t, b):
     p = PECA[c]; return {'from': FROM, 'to': t, 'callbackData': b, 'notifyUrl': 'https://n8n.grupoparticipa.app.br/webhook/sem-07-entregas-7d04e6b9f218', 'notifyContentType': 'application/json',
         'content': {'templateName': p['tpl'], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': []}, 'header': {'type': 'IMAGE', 'mediaUrl': p['img']}, 'buttons': [{'type': 'URL', 'parameter': p['slug']}, {'type': 'QUICK_REPLY', 'parameter': 'SEM07_SAIR'}]}}}
@@ -68,7 +73,7 @@ if modo == '--submeter':
 elif modo == '--ver':
     for n, t in tpls().items(): print(n, t['status'], t['category'])
 elif modo == '--contar':
-    L, falhou, n = listas(); print(f'inscritos {n} · api-51 (grupo caiu) {len(L["api-51"])} · api-52 (inscrito fora do grupo) {len(L["api-52"])} · api-53 (grupo caiu, link direto) {len(L["api-53"])} · API de inscrição falhou, fora da lista {len(falhou)} · custo até R$ {(len(L["api-51"]) + len(L["api-52"]) + 2) * .08:.2f}')
+    L, falhou, n = listas(); print(f'inscritos {n} · api-51 (grupo caiu) {len(L["api-51"])} · api-52 (inscrito fora do grupo) {len(L["api-52"])} · api-53 (grupo caiu, link direto) {len(L["api-53"])} · API de inscrição falhou, fora da lista {len(falhou)} · api-54 {len(L["api-54"])} · api-55 {len(L["api-55"])} · custo 54+55 até R$ {(len(L["api-54"]) + len(L["api-55"]) + 2) * .08:.2f}')
 else:
     assert cod in PECA; t = tpls().get(PECA[cod]['tpl']); assert t and t['status'] == 'APPROVED' and t['category'] == 'UTILITY', f'template {PECA[cod]["tpl"]} não está aprovado em Utilidade: {t and (t["status"], t["category"])}'
     if modo == '--teste': print(enviar([msg(cod, TESTE, f'teste-{TAG}-{cod}')], f'teste-{TAG}-{cod}-{int(time.time())}'))
