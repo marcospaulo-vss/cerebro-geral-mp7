@@ -40,6 +40,8 @@ troca("var y=window.scrollY;$('m').innerHTML=o;", "if(PROJ=='ht34'){if(aba=='flu
 troca("G.liga,aba==", "G.liga,G.ht,aba==")
 # aba API do HT = os fluxos (fluxograma em árvore, recuperação, compra), no mesmo desenho do onboarding do Seminário
 troca("if(PROJ=='ht34')return '<div class=\"vz\">O onboarding por API do HT34 (confirmação da compra, grupo e formulário) aparece aqui quando o fluxo for montado. Prazo: 27/11 12h.</div>';", "if(PROJ=='ht34')return htFluxos(G);")
+troca("seg('email',[['fluxo','Onboarding']", "seg('email',[['fluxo',PROJ=='ht34'?'Automação':'Onboarding']")
+troca("if(aba=='email')o+=sub.email=='fluxo'?fluxoEmail(G):", "if(aba=='email')o+=sub.email=='fluxo'?(PROJ=='ht34'?htEmailAut(G):fluxoEmail(G)):")
 troca("seg('api',[['onb','Onboarding']", "seg('api',[['onb',PROJ=='ht34'?'Automação':'Onboarding']")
 # números dos cartões e botões do HT: da planilha FLUXO DA ISCA (aba RESUMO)
 troca("function pc(d,c){return d.pecas.filter(", "function pc(d,c){if(PROJ=='ht34'){var mm=((d0()||{}).isca||{}).msgs||{},ff=FX&&FX.api&&FX.api[c]||{},nn=(ff.soma||[c]).reduce(function(a,k){return a+(mm[k]||0)},0);return {env:nn,ent:null,lid:null,cli:null,fal:null,pen:0,custo:0,mot:[]}}return d.pecas.filter(")
