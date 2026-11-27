@@ -4,6 +4,7 @@ Sem copy inventada: toda peça nasce PENDENTE e sem texto; ações e horários d
 Quando a planilha existir, a coleta passa a gravar a chave `planilha` e este arquivo vira só o histórico do começo."""
 
 TAG = 'holding-total-2026-12'
+PLANILHA = '1jtElVFHOIDKNQd61W5gfWPo4u71CXdzlLI0F_pJfwho'  # [holding-total-2026-12] HT34 · MENSAGERIA (criada em 27/11); a coleta lê daqui
 HOTMART_PRODUTOS = []  # id do produto do ingresso do HT34 na Hotmart; vazio = conta todo evento que chegar no roteador
 
 # (etapa, canal, data, hora, peça, status, público, tipo, detalhe)
@@ -54,11 +55,8 @@ P = [
     ('DIA 3', 'GRUPO', '20/12/2026', '', 'Dia 3 · repitch', 'PENDENTE', 'Grupo dos compradores', '', 'Pitch e link de checkout só com ordem dele'),
 ]
 
-FASES = [  # na ordem da tela; o nome depois do " · " é o subtítulo da estação
-    ['OFERTA', 'Oferta nos grupos · 27/11 a 10/12'], ['METEÓRICO', 'Meteórico · 07 a 14/12'], ['CONGRESSO', 'Congresso de bônus · 10 e 11/12'],
-    ['ISCA', 'Fluxograma · sempre no ar'], ['RECUP CHECKOUT', 'Recuperação de compra · sempre no ar'], ['INDICAÇÃO', 'Indicação · sempre no ar'],
-    ['CONFIRMAÇÃO', 'Pós-compra · confirmação'], ['RECUP ATIVAÇÃO', 'Ativação · até o check-in'], ['VÉSPERA', 'Véspera · qui 17/12'],
-    ['DIA 1', 'Dia 1 · sex 18/12'], ['DIA 2', 'Dia 2 · sáb 19/12'], ['DIA 3', 'Dia 3 · dom 20/12'],
+FASES = [  # etapas da planilha de MENSAGERIA do HT34; o nome depois do " · " é o subtítulo da estação
+    ['OFERTA', 'Oferta · 27/11 a 10/12'], ['VALOR', 'Valor · conteúdo nos grupos'], ['METEÓRICO', 'Meteórico · 07 a 14/12'], ['COMPRADORES', 'Compradores · Congresso e imersão'],
 ]
 
 
