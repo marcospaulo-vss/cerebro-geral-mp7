@@ -46,6 +46,13 @@ Segredos #09 e #15; HOLDING+ #3 a #6; Holding Total, Eu Fui; Última Chamada par
 
 HOLDING+ #1 e #2, Imersão HT 25/09, Última Chamada #2, #5 e #7, Método 11 #3, Implementação #1 e #2, Diamante Vermelho, Agenda #21, PB 19h30 #3 e #8, Tira-Dúvidas #20, #23 e #24, Incentivo do Resolvedor #5, #6 e #13.
 
+## 27/11/2026, 10h50: 6933 banido
+
+- 6933 banido às 08h08 de 27/11. Desde o segundo limite do WhatsApp às 18h33 de 26/11 não tinha nenhuma entrada minha rodando nele, só as checagens automáticas do SendFlow. Sem envios agendados nele.
+- Na véspera ele tinha entrado em cerca de 20 campanhas e levado 2 avisos de limite. É o padrão de 18/11 (1223 e 3994 caíram depois de ~25 grupos em poucas horas).
+- Entradas dos outros números (1832, 1223, 6247, 6536) não retomadas, à espera do ritmo que ele decidir.
+- 6933 continua associado às campanhas; 2536 também aparece banido.
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
