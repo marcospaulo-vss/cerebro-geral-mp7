@@ -9,6 +9,7 @@ D = os.path.dirname(os.path.abspath(__file__)); H = os.path.expanduser; sys.path
 K = open(H('~/.config/n8n/api_key')).read().strip(); N = 'https://n8n.grupoparticipa.app.br/api/v1'
 PONTE = open(H('~/.config/planilha/ponte')).read().split()[0]; PC = {'httpCustomAuth': {'id': 'xvWcVinCLH1kvvKn', 'name': 'Ponte planilhas'}}
 L360, VENDAS, ISCA, TAB = plano.PLANILHA_LEADS360, plano.PLANILHA_VENDAS, plano.PLANILHA_ISCA, 'B7zmhvoUBbLXlacL'
+PAGS, ATIV = plano.PLANILHA_PAGINAS, plano.PLANILHA_ATIVACAO
 FLUXO = '[holding-total-2026-12] LEADS 360 · planilha e funil'
 
 def api(m, c, b=None):
@@ -27,6 +28,7 @@ MSGS = ['ISCA-01', 'ISCA-01-R24', 'ISCA-01-R48', 'JT-01', 'JT-01-R24', 'JT-01-R4
 nos = [no(0, 'A cada 15 minutos', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '7,22,37,52 8-23 * * *'}]}})]
 nos += [ler(1, 'Entradas', ISCA, "'ENTRADAS'!A2:K5000"), ler(2, 'Cliques', ISCA, "'CLIQUES'!A2:F8000")]
 nos += [ler(10 + i, 'Msg ' + m, ISCA, f"'{m}'!A2:F5000") for i, m in enumerate(MSGS)]
+nos += [ler(43, 'Páginas', PAGS, "'Leads'!A2:N8000"), ler(44, 'Ativação', ATIV, "'Compradores HT 34'!A2:S2000"), ler(45, 'Ativação painel', ATIV, "'DASHBOARD'!A4:K14")]
 nos += [ler(40, 'Transações', VENDAS, "'Transações'!A2:Y5000"), ler(41, 'Vendas', VENDAS, "'Vendas Aprovadas'!A2:AH5000"), ler(42, 'Checkin', VENDAS, "'Checkin Obvio'!A2:F5000")]
 
 MONTAR = r"""
@@ -42,6 +44,10 @@ const fontes = {};
 const ent = R('Entradas'); fontes.pagina = !!ent;
 for (const r of ent || []) { const t = dt(r[0]); if (!(t >= DESDE)) continue; const x = lead(r[3], r[2]); if (!x) continue; if (!x.ts || t < x.ts) { x.ts = t; x.ent = String(r[0]).replace(',', ''); }
   x.pag = true; x.nome = x.nome || r[1]; x.email = x.email || r[2]; x.tel = x.tel || r[3]; x.prof = x.prof || r[4]; x.orig = x.orig || [r[5], r[7]].filter(Boolean).join(' / '); }
+// 1b) inscritos de todas as páginas (planilha de leads das páginas, aba Leads), desde 23/11; linha de teste fica fora
+const pgs = R('Páginas'); fontes.paginas = !!pgs; const paginas = {};
+for (const r of pgs || []) { if (/^(sim|true|x|1)$/i.test(String(r[13] || '').trim())) continue; const t = dt(r[1]); if (!(t >= DESDE)) continue; const x = lead(r[5], r[4]); if (!x) continue; const pn = String(r[2] || '?').toUpperCase(); paginas[pn] = (paginas[pn] || 0) + 1;
+  if (!x.ts || t < x.ts) { x.ts = t; x.ent = String(r[1]).replace(',', ''); } x.pag = true; x.nome = x.nome || r[3]; x.email = x.email || r[4]; x.tel = x.tel || r[5]; x.prof = x.prof || r[6]; if (!x.orig) x.orig = [pn, r[7], r[8]].filter(Boolean).join(' / '); }
 // 2) vendas (planilha do Victor): checkout, compra, grupo e check-in
 const tr = R('Transações'); fontes.checkout = !!tr;
 for (const r of tr || []) { const x = lead(String(r[4] || '') + String(r[5] || ''), r[3]); if (!x) continue; x.nome = x.nome || r[1]; x.email = x.email || r[3]; x.tel = x.tel || (String(r[4] || '') + String(r[5] || '')); x.chk = [r[17], r[18]].filter(Boolean).join(' · ') || 'checkout'; }
@@ -49,6 +55,11 @@ const ve = R('Vendas'); fontes.vendas = !!ve;
 for (const r of ve || []) { if (!r[3] && !r[5]) continue; const x = lead(String(r[4] || '') + String(r[5] || ''), r[3]); if (!x) continue; x.nome = x.nome || r[1]; x.email = x.email || r[3]; x.tel = x.tel || (String(r[4] || '') + String(r[5] || '')); x.comp = 'SIM'; x.cdata = String(r[0] || '').slice(0, 10); x.grupo = String(r[31] || '').trim(); if (!x.chk) x.chk = 'aprovada'; }
 const ck = R('Checkin'); fontes.checkin = !!ck;
 for (const r of ck || []) { if (!r[2] && !r[3]) continue; const x = lead(r[3], r[2]); if (x) x.ci = 'SIM'; }
+// 2b) controle de ativação da equipe (aba Compradores HT 34): responsável e ativação completa de cada comprador
+const at = R('Ativação'); fontes.ativacao = !!at;
+for (const r of at || []) { if (!r[3] && !r[4]) continue; const x = L.get(f8(r[4])) || porEm.get(em(r[3])); if (!x) continue; x.resp = String(r[10] || ''); x.ativ = String(r[17] || ''); }
+const dp = R('Ativação painel') || []; const ativ = { pub: dp.filter((l) => /^(Compradores|Sócios|Geral)$/.test(l[0])).map((l) => l.slice(0, 10)), ativadores: [] };
+{ let na = false; for (const l of dp) { if (l[0] === 'Por ativador') { na = true; continue; } if (na && l[0]) ativ.ativadores.push(l.slice(0, 10)); } }
 // 3) APIs e botões (FLUXO DA ISCA): só de quem já está na lista
 const tem = (tel) => L.get(f8(tel));
 for (const m of MSGS) { for (const r of R('Msg ' + m) || []) { if (/espera|nada enviado/i.test(String(r[5] || ''))) continue; const x = tem(r[1]); if (x && !x.apis.includes(m)) x.apis.push(m); } }
@@ -63,7 +74,7 @@ fontes.isca = !!ent;
 const vistos = new Set(), ls = [...L.values()].filter((x) => !vistos.has(x) && vistos.add(x));
 const sit = (x) => x.ci ? '✅ Ativado (check-in feito)' : x.comp ? (/sim/i.test(x.grupo) ? '🟡 Comprou, falta o check-in' : '🟡 Comprou, falta grupo e check-in') : x.chk ? '🔴 Foi ao checkout e não comprou' : x.apis.length ? '⚪ Recebeu API, não comprou' : '⚪ Inscrito, não comprou';
 ls.sort((a, b) => (b.ts || 0) - (a.ts || 0));
-const linhas = ls.map((x) => [sit(x), x.ent || '(sem página)', x.nome, x.email, x.tel, x.prof, x.orig, x.perfil, x.apis.join(', '), x.apis.length, x.apis[x.apis.length - 1] || '', [...new Set(x.bots)].join(', '), x.chk, x.comp || 'NÃO', x.cdata, x.comp ? (x.grupo || '?') : '', x.ci || (x.comp ? 'NÃO' : '')]);
+const linhas = ls.map((x) => [sit(x), x.ent || '(sem página)', x.nome, x.email, x.tel, x.prof, x.orig, x.perfil, x.apis.join(', '), x.apis.length, x.apis[x.apis.length - 1] || '', [...new Set(x.bots)].join(', '), x.chk, x.comp || 'NÃO', x.cdata, x.comp ? (x.grupo || '?') : '', x.ci || (x.comp ? 'NÃO' : ''), x.resp || '', x.ativ || '']);
 // 5) funil
 const pg = ls.filter((x) => x.pag), c = (f, a = ls) => a.filter(f).length;
 const f = { pagina: pg.length, isca01: c((x) => x.apis.includes('ISCA-01'), pg), tocou: c((x) => x.bots.length > 0, pg), checkout: c((x) => !!x.chk), compras: c((x) => x.comp === 'SIM'),
@@ -73,10 +84,10 @@ const P = (a, b) => b ? Math.round(100 * a / b) + '%%' : '';
 const agora = new Date(Date.now() - 3 * 3600e3).toISOString().replace('T', ' ').slice(0, 16);
 const res = [['Se inscreveram na página', f.pagina, ''], ['Receberam a 1ª API (fluxograma)', f.isca01, P(f.isca01, f.pagina)], ['Tocaram em algum botão', f.tocou, P(f.tocou, f.isca01)], ['Foram ao checkout', f.checkout, ''], ['Compraram', f.compras, P(f.compras, f.checkout)],
   ['Entraram no grupo', f.grupo, P(f.grupo, f.compras)], ['Fizeram o check-in', f.checkin, P(f.checkin, f.compras)], ['', '', ''], ['Inscritos na página que NÃO compraram', f.pagNao, P(f.pagNao, f.pagina)], ['Inscritos na página que compraram', f.pagSim, P(f.pagSim, f.pagina)],
-  ['Compraram sem passar pela página', f.semPag, ''], ['', '', ''], ['QUEM RECEBEU CADA API', '', '']].concat(MSGS.filter((m) => apis[m]).map((m) => [m, apis[m], ''])).concat([['', '', ''], ['PERFIL (1º BOTÃO)', '', '']]).concat(Object.entries(perfis).map(([k, v]) => [k, v, P(v, f.tocou)])).concat([['', '', ''], ['Atualizado em ' + agora, '', '']]);
-const reqs = [{ op: 'limpar', id: L360, intervalo: "'LEADS'!A5:Q6000" }, { op: 'gravar', id: L360, intervalo: "'LEADS'!A5:Q" + (4 + Math.max(1, linhas.length)), valores: linhas.length ? linhas : [Array(17).fill('')] },
+  ['Compraram sem passar pela página', f.semPag, ''], ['', '', ''], ['INSCRITOS POR PÁGINA (desde 23/11)', '', '']].concat(Object.entries(paginas).sort((a, b) => b[1] - a[1]).map(([k, v]) => [k, v, P(v, f.pagina)])).concat([['', '', ''], ['QUEM RECEBEU CADA API', '', '']]).concat(MSGS.filter((m) => apis[m]).map((m) => [m, apis[m], ''])).concat([['', '', ''], ['PERFIL (1º BOTÃO)', '', '']]).concat(Object.entries(perfis).map(([k, v]) => [k, v, P(v, f.tocou)])).concat([['', '', ''], ['Atualizado em ' + agora, '', '']]);
+const reqs = [{ op: 'limpar', id: L360, intervalo: "'LEADS'!A5:S6000" }, { op: 'gravar', id: L360, intervalo: "'LEADS'!A5:S" + (4 + Math.max(1, linhas.length)), valores: linhas.length ? linhas : [Array(19).fill('')] },
   { op: 'limpar', id: L360, intervalo: "'RESUMO'!A5:C200" }, { op: 'gravar', id: L360, intervalo: "'RESUMO'!A5:C" + (4 + res.length), valores: res }];
-return reqs.map((q) => ({ json: { req: q, l360: { ...f, apis, perfis, fontes, agora, isca, link: 'https://docs.google.com/spreadsheets/d/' + L360 + '/edit' } } }));
+return reqs.map((q) => ({ json: { req: q, l360: { ...f, apis, perfis, fontes, agora, isca, paginas, ativ, link: 'https://docs.google.com/spreadsheets/d/' + L360 + '/edit' } } }));
 """ % (json.dumps(MSGS), json.dumps(L360))
 mt = no(50, 'Montar LEADS 360', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': MONTAR})
 gr = no(51, 'Gravar na LEADS 360', 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True, 'specifyBody': 'json',
