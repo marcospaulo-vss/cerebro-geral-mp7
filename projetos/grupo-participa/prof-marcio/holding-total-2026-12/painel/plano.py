@@ -7,7 +7,9 @@ TAG = 'holding-total-2026-12'
 PLANILHA = '1jtElVFHOIDKNQd61W5gfWPo4u71CXdzlLI0F_pJfwho'  # [holding-total-2026-12] HT34 · MENSAGERIA (criada em 27/11); a coleta lê daqui
 PLANILHA_ISCA = '1uj6MWcfT2GiVrHL8o712ObYRVBdjn3FDuW_Ct3m8IKY'  # FLUXO DA ISCA (HT33 e HT34): o n8n grava cada entrada, toque e envio; a aba RESUMO tem os totais
 PLANILHA_LEADS360 = '16PFy4elbr_GUCSp7uGxbjpsFK5lAnS346A-R595tulU'  # [holding-total-2026-12] HT34 · LEADS 360, pasta de acesso restrito; o n8n regrava a cada 15 min
-PLANILHA_VENDAS = '1vjkQGRzd2o4sbI2uvaS973Y6-wc495IrGpBOeQVvjc0'  # planilha de vendas do HT34 (Victor Hugo): só leitura
+PLANILHA_VENDAS = '1vjkQGRzd2o4sbI2uvaS973Y6-wc495IrGpBOeQVvjc0'
+PLANILHA_PAGINAS = '1__yi90xe42WIlcEIi8dEigL0P-dNujFjC1PByuMVZFc'  # leads de todas as páginas (aba Leads: id, data, página, nome, e-mail, telefone, profissão, utm, sck, teste); só leitura
+PLANILHA_ATIVACAO = '13ZFdEXrUpvEUQkHMZUNthyY6ACcj09Q-D9UDA3EYb0g'  # controle de ativação da equipe (DASHBOARD, Compradores HT 34, CONFIG); só leitura  # planilha de vendas do HT34 (Victor Hugo): só leitura
 HOTMART_PRODUTOS = []  # id do produto do ingresso do HT34 na Hotmart; vazio = conta todo evento que chegar no roteador
 
 # (etapa, canal, data, hora, peça, status, público, tipo, detalhe)
