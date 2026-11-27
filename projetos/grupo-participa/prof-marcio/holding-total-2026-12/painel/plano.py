@@ -88,8 +88,8 @@ FLUXOS = [
     fl('cartao', 'Cartão recusado', 'antes', 'Pagamento no cartão não passou', 'Hotmart · compra recusada',
        [('API', 'a definir', 'Tentar outro cartão ou Pix'), ('E-MAIL', 'a definir', 'Cartão (AC 566 e 567)'), ('LIGAÇÃO', 'a definir', 'Ajuda para pagar')],
        'Compra aprovada', 'compra'),
-    fl('compra', 'Compra aprovada · confirmação', 'compra', 'Compra aprovada', 'Hotmart · compra aprovada',
-       [('PÁGINA', 'na hora', 'Página de obrigado → Óbvio'), ('API', 'na hora', 'Vídeo de acesso à área de membros'), ('API', 'ao tocar em Já fiz', 'Link do grupo dos compradores'), ('E-MAIL', 'na hora', 'E-mail da matrícula')],
+    fl('compra', 'Compra aprovada · onboarding', 'compra', 'Webhook da Hotmart: compra aprovada', 'Hotmart · compra aprovada (webhook)',
+       [('API', 'na hora', 'Vídeo de acesso à área de membros'), ('API', 'ao tocar em Já fiz', 'Link do grupo dos compradores')],
        'Entra no grupo e faz o check-in', 'evento', 'Onboarding dos compradores (aba ONBOARDING da planilha): template holding_total_2026_12_onb_video_u2 (vídeo + link holdingtotal.obv.io/login), em aprovação; ht34_on_u1 (grupo) aprovado, de reserva. Sem grupo ou check-in, vai para a recuperação da ativação', ),
     fl('ativa', 'Recuperação da ativação', 'depois', 'Comprou e não entrou no grupo ou não fez o check-in', 'Hotmart + SendFlow + Óbvio',
        [('API', 'a definir', 'Entrar no grupo e fazer o check-in'), ('SMS', 'a definir', 'Lembrete do check-in'), ('LIGAÇÃO', 'a definir', 'Ligação de ativação'), ('E-MAIL', 'a definir', 'Passo a passo do check-in')],
@@ -461,8 +461,8 @@ def desenho():
         for i, p in enumerate(f['passos']):
             api['%s-%d' % (f['id'], i + 1)] = {'tipo': p['c'] + ' · ' + p['t'], 't': p['o'], 'txt': 'Copy a receber.', 'img': '', 'bot': [], 'tpl': ''}
     import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '../pecas')); import cria_tpl_onboarding as _T
-    api['compra-2'].update({'txt': _T.TEXTO.replace('{{1}}', 'Maria'), 'img': 'https://drive.google.com/thumbnail?id=1zNKHz0--foXMASwOqu2qkK3u8JxkLh08&sz=w1000',
+    api['compra-1'].update({'txt': _T.TEXTO.replace('{{1}}', 'Maria'), 'img': 'https://drive.google.com/thumbnail?id=1zNKHz0--foXMASwOqu2qkK3u8JxkLh08&sz=w1000',
                             'bot': [['url' if b['type'] == 'URL' else 'reply', b['text'], 'b%d' % i] for i, b in enumerate(_T.BOTOES)], 'tpl': _T.NOME})
-    api['compra-3'].update({'txt': _T.RESPOSTA_JA_FIZ, 'tpl': 'mensagem de sessão (resposta ao Já fiz)'})
+    api['compra-2'].update({'txt': _T.RESPOSTA_JA_FIZ, 'tpl': 'mensagem de sessão (resposta ao Já fiz)'})
     api.update(ISCA)
     return api
