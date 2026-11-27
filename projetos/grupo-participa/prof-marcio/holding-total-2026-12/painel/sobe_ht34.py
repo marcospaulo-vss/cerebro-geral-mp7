@@ -76,6 +76,8 @@ JUNTAR = ('const __r = (function () {\n' + AGR + '\n})();\nconst __o = JSON.pars
 DES = {'copias': {}, 'vc': {}, 'pendAC': [], 'noAr': {}, 'conteudo': {'rot': [], 'pauta': [], 'oferta': {}, 'pub': {}, 'prazos': []}, 'modelos': {}, 'versoes': {}, 'setembro': [], 'api': {}, 'emails': [], 'docs': {},
        'planilha': 'https://drive.google.com/drive/folders/1VgiadllU4qmr-6LTCFTOs9HRRoHo56p4'}
 DES['api'] = plano.desenho()
+sys.path.insert(0, os.path.join(D, '../pecas')); import painel_copias  # as 23 copies prontas (docs no Drive): texto, arte e HTML na gaveta de cada peça
+DES['copias'] = painel_copias.copias(); DES['docs'] = painel_copias.docs()
 w = no(0, 'Pedido do painel', 'webhook', 2.1, {'httpMethod': 'POST', 'path': 'painel-seminario-dados-ht34', 'authentication': 'none', 'responseMode': 'responseNode', 'options': {}}, webhookId='9a7e3f10-34d1-4c2b-8e5f-3a4d0a7e0001')
 la = dt(1, 'Ler acesso', ACESSO)
 ch = js(2, 'Chave certa?', SESS + "\nreturn [{ json: { ok: !!(eu || chave), fluxo: b.fluxo === '1', grupos: b.grupos === '1', tabelas: b.tabelas === '1' } }];")
