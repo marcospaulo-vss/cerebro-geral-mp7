@@ -25,7 +25,7 @@ Imersão online do Prof. Marcio, de 18 a 20/12/2026, das 10h às 18h, no Zoom. T
 | Hotmart | ⏳ roteador `[holding-total-2026-12] ROTEADOR · Hotmart` (cKQ39C5tn0mEVQCW), URL `https://n8n.grupoparticipa.app.br/webhook/ht34-hotmart`, tabela `ht34_leads` (gOc0b6SIDAhJ0tRX). Falta cadastrar na Hotmart, o hottok e o id do produto |
 | Infobip | ⏳ número 7946; template de confirmação `ht34_on_u1` em análise; sem códigos `api-NN` ainda |
 | ActiveCampaign | ⏳ falta: lista do evento, automações (confirmação 650 a desligar na tela), prefixo das campanhas |
-| SendFlow | ⏳ grupo dos compradores criado; falta o ID da campanha e o link de entrada; grupos antigos pelo `o.holdingtotal.com.br/ga` |
+| SendFlow | ✅ grupo dos compradores: campanha holding-total-2026-12 (slug ht-34), link de entrada https://sndflw.com/i/ht-34; grupos antigos pelo `o.holdingtotal.com.br/ga` |
 | Switchy | ⏳ domínio `o.holdingtotal.com.br`; um link por peça (`ht34-o1-ht`, `-lead`, `-misto`, `-mp` sugeridos pelo Arthur); Marcos Paulo e Victor Hugo criam no padrão |
 | Drive | ✅ 08) HT34 › 01.4.2 - MENSAGERIA (1VgiadllU4qmr-6LTCFTOs9HRRoHo56p4) |
 | Marca | ✅ logo do HT no painel; cores do Seminário (pedido dele, 27/11) |

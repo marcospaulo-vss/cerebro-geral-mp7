@@ -12,6 +12,10 @@ LOGIN = 'https://holdingtotal.obv.io/login'
 TEXTO = ('Olá, {{1}}! Sua inscrição na Imersão Holding Total (18 a 20/12) está confirmada.\n\n'
          'Agora só falta o seu acesso à área de membros, e é por ele que você entra na sala ao vivo. Assista ao vídeo acima: nele está tudo o que você precisa fazer, em 2 minutos.\n\n'
          'Prof. Marcio')
+# resposta ao botão "Já fiz o meu acesso" (ordem dele, 27/11): o link do grupo dos compradores. Mensagem de sessão (a pessoa acabou de responder), sem template.
+GRUPO = 'https://sndflw.com/i/ht-34'  # campanha holding-total-2026-12 do SendFlow (grupos Imersão Online Holding Total)
+RESPOSTA_JA_FIZ = ('Perfeito! Agora o passo mais importante: entre no grupo do WhatsApp da imersão. É por lá que a gente envia todos os avisos e links, inclusive o da sala ao vivo.\n\n'
+                   'Entre agora: ' + GRUPO + '\n\nProf. Marcio')
 BOTOES = [{'type': 'URL', 'text': 'Acessar a área de membros', 'url': LOGIN}, {'type': 'QUICK_REPLY', 'text': 'Já fiz o meu acesso'}]
 H = {'Authorization': 'App ' + IK, 'Content-Type': 'application/json', 'Accept': 'application/json'}
 def req(m, u, b=None):

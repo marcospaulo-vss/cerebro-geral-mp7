@@ -463,5 +463,6 @@ def desenho():
     import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '../pecas')); import cria_tpl_onboarding as _T
     api['compra-2'].update({'txt': _T.TEXTO.replace('{{1}}', 'Maria'), 'img': 'https://drive.google.com/thumbnail?id=1zNKHz0--foXMASwOqu2qkK3u8JxkLh08&sz=w1000',
                             'bot': [['url' if b['type'] == 'URL' else 'reply', b['text'], 'b%d' % i] for i, b in enumerate(_T.BOTOES)], 'tpl': _T.NOME})
+    api['compra-3'].update({'txt': _T.RESPOSTA_JA_FIZ, 'tpl': 'mensagem de sessão (resposta ao Já fiz)'})
     api.update(ISCA)
     return api
