@@ -30,6 +30,12 @@ function calc(comTeste) {
   for (const c of cliTab) if (c.botao === 'SEM07_GRUPO' && ok(c.telefone)) { const t = norm(c.telefone), q = ms(c.quando); if (!tCli[t] || q < tCli[t]) tCli[t] = q; }
   for (const t in tCli) if (tEnv[t]) dC.push((tCli[t] - tEnv[t]) / 6e4);
   const vistoG = new Set(); for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { const t = norm(x.telefone); if (x.evento === 'ENTROU' && tCli[t] && !vistoG.has(t) && ms(x.quando) >= tCli[t]) { vistoG.add(t); dG.push((ms(x.quando) - tCli[t]) / 6e4); } }
+  // 30/11: resultado de cada envio de API pelo último toque: quem entrou num grupo ou apertou Sair conta para a última peça entregue a ele antes (até 24 h)
+  { const rec = {}; for (const e of entTab) { if (!ok(e.telefone) || !(e.status === 'ENTREGUE' || e.status === 'LIDA') || /api-00-sair$/.test(e.codigo)) continue; const t = norm(e.telefone); (rec[t] = rec[t] || []).push([ms(e.quando), String(e.codigo).replace(TAG + '-', '')]); }
+    for (const t in rec) rec[t].sort((x, y) => x[0] - y[0]);
+    const ult = (t, q) => { let r = null; for (const x of rec[t] || []) { if (x[0] <= q) r = x; else break; } return r && q - r[0] <= 864e5 ? r[1] : null; };
+    const ja = new Set(); for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { if (x.evento !== 'ENTROU' || !ok(x.telefone)) continue; const t = norm(x.telefone), k = t + '|' + x.grupo; if (ja.has(k)) continue; ja.add(k); const c = ult(t, ms(x.quando)); if (c) pe(c).gru = (pecas[c].gru || 0) + 1; }
+    for (const x of saiTab) { if (!ok(x.telefone)) continue; const c = ult(norm(x.telefone), ms(x.quando)); if (c) pe(c).sai = (pecas[c].sai || 0) + 1; } }
   // grupo
   const gr = {}, hE = {}, hS = {}; let ent = 0, sai = 0;
   const g = (n) => gr[n] = gr[n] || { nome: n, ent: 0, sai: 0, delta: 0, ult: '' };
@@ -104,8 +110,7 @@ saude.templates = tpls;
 for (const t of saude.templates || []) { if (t.status !== 'APPROVED') A('serio', `Template ${t.nome} está ${t.status}`, ''); if (t.categoria && t.categoria !== 'UTILITY') A('critico', `Template ${t.nome} virou ${t.categoria}`, 'Custa cerca de 6 vezes mais.'); if (t.qualidade === 'LOW') A('serio', `Template ${t.nome} com qualidade baixa`, ''); }
 if (saude.numero?.qualidade && saude.numero.qualidade !== 'HIGH') A('serio', `Qualidade do 1864: ${saude.numero.qualidade}`, '');
 if (saude.numero?.status === 'FLAGGED') A('atencao', 'O 1864 está sinalizado pela Meta (FLAGGED)', `Qualidade ${{ HIGH: 'alta', MEDIUM: 'média', LOW: 'baixa' }[saude.numero.qualidade] || '?'}, última mudança em ${String(saude.numero.desde || '').slice(8, 10)}/${String(saude.numero.desde || '').slice(5, 7)}.`);
-for (const p of real.pecas) if (p.env >= 20 && p.fal / p.env > 0.1) A('serio', `${p.nome}: ${Math.round(100 * p.fal / p.env)}% de falha`, `${p.fal} de ${p.env} mensagens`);
-for (const a of ac.automacoes || []) if (String(a.status) !== '1') A('atencao', `${a.nome} está desligada`, 'Ligue na aba E-mail.');
+/* 30/11: aviso de % de falha por peça saiu, a pedido do Marcos (a falha segue no número de cada envio) */ for (const a of ac.automacoes || []) if (String(a.status) !== '1') A('atencao', `${a.nome} está desligada`, 'Ligue na aba E-mail.');
 if ((ac.semForm || []).length && (ac.automacoes || []).some(a => a.id === '654' && String(a.status) === '1')) if (0) A('critico', `E-mails ${ac.semForm.map(x => x.slice(-2)).join(' e ')} ainda citam o formulário no ActiveCampaign`, 'A versão nova, sem formulário, está em Aprovação. Saem a partir de 28/11.');
 { const a3 = (ac.automacoes || []).find(a => a.id === '653'), fl = a3 ? real.insc - a3.ent : 0; if (a3 && fl > 3) A('critico', `${fl} inscritos não entraram no e-mail de confirmação`, 'Eles se inscreveram antes da troca do gatilho para a lista da página (25/11, 10h16).'); }
 if (soltos.length) A('serio', `${soltos.length} disparo(s) de API sem linha na planilha: ${soltos.map(p => p.codigo).join(', ')}`, 'Ponha o código na coluna TEMPLATE / NÚMERO da linha do disparo.');
