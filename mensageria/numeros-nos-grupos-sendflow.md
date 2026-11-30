@@ -71,6 +71,15 @@ Ordem dele: primeiro todas as campanhas atuais, depois as antigas da fila. Atuai
 - Nenhum aviso de limite (429). 4 números conectados e sem suspensão às 10h10.
 - Próximo: antigos pela fila (1832 a partir da 24, 1223 da 32, 6247 da 21, 6536 refaz Holding Total Antigos e segue na 14).
 
+## 30/11/2026, 17h: campanhas antigas (tarde)
+
+Com o "pode continuar", campanha em que o número já estava em todos os grupos, ou que para na hora com link inválido, deixou de contar no limite de 5; só entrada de verdade conta.
+
+- 1832: Clínica BH entrou; sem-atm-??-2026-?? (24ª da fila) e Clínica MIAMI com link inválido; Consultoria ao Vivo já estava; Grupos Alunos AURUM 2026 rodando no fim do dia.
+- 6247: Grupos Alunos Super Diamante 2026 e CNHF AGO26 – Contadores entraram; atm (21ª e 22ª da fila) e sem-atm (23ª) com link inválido; Consultoria ao Vivo já estava. Fechou o dia com 5 entradas reais.
+- 6536: Holding Total – Antigos refeita e concluída; Marcio – Grupos Antigos Leads rodando no fim do dia.
+- Nenhum aviso de limite (429) no dia. Links inválidos valem para todos os números: essas campanhas ficam para o diagnóstico grupo a grupo.
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
