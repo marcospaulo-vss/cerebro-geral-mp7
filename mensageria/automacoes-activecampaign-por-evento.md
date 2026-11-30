@@ -34,7 +34,7 @@ O webhook da API dispara pela lista, onde também entra quem não comprou. Por i
 
 1. Nome de cada automação com a edição nova (`· HT34` → `· HT35`).
 2. Datas, horário e prazo de inscrição no texto dos e-mails. Procurar datas antigas em todos (no HT34 estavam as de julho no PIX e no Cartão).
-3. Link do checkout: a oferta que está na página de vendas da edição.
+3. Link do checkout: confira se a oferta ainda existe. Os e-mails de recuperação podem ter uma oferta própria, com o mesmo preço da página, para separar as vendas da recuperação (no HT, `jqigl9li`); não unifique com a da página. Use também o `sck` no link para saber de qual e-mail veio.
 4. Link do grupo dos compradores.
 5. Tag e lista da edição na Compra Aprovada.
 6. URL do webhook do n8n da edição (onboarding por API).
