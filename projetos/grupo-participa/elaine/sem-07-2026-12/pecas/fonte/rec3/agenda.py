@@ -22,7 +22,8 @@ def teste_ok(cod):
     mid = out.splitlines()[-1]
     for _ in range(24):
         time.sleep(10)
-        lg = json.load(urllib.request.urlopen(urllib.request.Request(os.environ['INFOBIP_BASE_URL'] + f'/whatsapp/2/logs?messageId={mid}', headers={'Authorization': 'App ' + os.environ['INFOBIP_API_KEY']}), timeout=60))['results']
+        try: lg = json.load(urllib.request.urlopen(urllib.request.Request(os.environ['INFOBIP_BASE_URL'] + f'/whatsapp/2/logs?messageId={mid}', headers={'Authorization': 'App ' + os.environ['INFOBIP_API_KEY']}), timeout=60))['results']
+        except Exception as e: log('consulta do teste falhou, tento de novo', e); time.sleep(20); continue  # 30/11 16h50: 429 derrubou a thread
         if lg and lg[0]['status']['groupName'] == 'DELIVERED': log(cod, 'teste entregue no 1203'); return True
     log('NÃO ENVIADO:', cod, 'teste no 1203 sem entrega'); return False
 def fora_da_live():
@@ -40,7 +41,8 @@ def as_18h():
     ate(hm('17:55'))
     if teste_ok('api-56'): ate(hm('18:00')); log(rd('api-56', '--envio'))
 import sys
-if sys.argv[1:] == ['u2']: th = [threading.Thread(target=ja_aprovada, args=('api-58', 'rec_convite_u2')), threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u2'))]  # 30/11 16h45: u1 viraram Marketing
+if sys.argv[1:] == ['u2b']: th = [threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u2')), threading.Thread(target=as_18h)]  # 16h57: reinício após o 429
+elif sys.argv[1:] == ['u2']: th = [threading.Thread(target=ja_aprovada, args=('api-58', 'rec_convite_u2')), threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u2'))]  # 30/11 16h45: u1 viraram Marketing
 else: th = [threading.Thread(target=ja_aprovada, args=('api-58', 'rec_convite_u1')), threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u1')), threading.Thread(target=as_18h)]
 for t in th: t.start(); time.sleep(20)
 for t in th: t.join()
