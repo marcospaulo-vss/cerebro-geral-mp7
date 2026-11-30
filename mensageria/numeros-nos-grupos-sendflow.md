@@ -62,6 +62,15 @@ HOLDING+ #1 e #2, Imersão HT 25/09, Última Chamada #2, #5 e #7, Método 11 #3,
 - Total em grupos das campanhas às 15h40 (busca de participante): 1223 465 grupos em 40 campanhas, 6536 393 em 30, 1832 352 em 34, 6247 270 em 27. Grupo que está em mais de uma campanha conta mais de uma vez.
 - 28/11: 1832 segue na Z3D6, 1223 na ABZK, 6247 na CMpE e 6536 na LHJP (fila em ~/.local/share/entrada-4n).
 
+## 30/11/2026, 12h50: campanhas atuais (ritmo lento)
+
+Ordem dele: primeiro todas as campanhas atuais, depois as antigas da fila. Atuais: seminario-2026-12, PB GERAL, PB MQL, 2PB · Janela de 01/12 · MQL calculadora e congresso-thb-2026-12 (Holding Total dez e PB Antecipação já feitos). Fora: SV, testes e CAMPANHA PADRÃO.
+
+- 1832, 6247 e 6536: as 5 atuais concluídas. Entraram de fato no PB GERAL e no PB MQL; no resto já estavam em todos os grupos.
+- 1223: já estava na 2PB, no congresso e no seminário. A entrada no PB GERAL foi pausada às 11h49 (não cancelada) porque outra sessão agendou envio no 1223 às 12h13 (Holding Total meteórico), além dos envios do PB às 19h. Falta PB GERAL e PB MQL no 1223, amanhã de manhã.
+- Nenhum aviso de limite (429). 4 números conectados e sem suspensão às 10h10.
+- Próximo: antigos pela fila (1832 a partir da 24, 1223 da 32, 6247 da 21, 6536 refaz Holding Total Antigos e segue na 14).
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
