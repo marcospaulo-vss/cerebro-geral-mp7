@@ -39,7 +39,9 @@ def as_18h():
     if trava('api-56') or not aprovado('rec_familia_u1', hm('17:50')): return
     ate(hm('17:55'))
     if teste_ok('api-56'): ate(hm('18:00')); log(rd('api-56', '--envio'))
-th = [threading.Thread(target=ja_aprovada, args=('api-58', 'rec_convite_u1')), threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u1')), threading.Thread(target=as_18h)]
+import sys
+if sys.argv[1:] == ['u2']: th = [threading.Thread(target=ja_aprovada, args=('api-58', 'rec_convite_u2')), threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u2'))]  # 30/11 16h45: u1 viraram Marketing
+else: th = [threading.Thread(target=ja_aprovada, args=('api-58', 'rec_convite_u1')), threading.Thread(target=ja_aprovada, args=('api-57', 'rec_carlos_u1')), threading.Thread(target=as_18h)]
 for t in th: t.start(); time.sleep(20)
 for t in th: t.join()
 log('fim da agenda')

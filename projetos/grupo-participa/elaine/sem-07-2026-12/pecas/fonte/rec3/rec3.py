@@ -16,16 +16,16 @@ GRUPO = 'https://sndflw.com/i/seminario-2026-12?utm_campaign=sem-07-2026-12&utm_
 CONVITE_3 = 'https://chat.whatsapp.com/BavIAvUCjip9OmithTYzzc'  # grupo #3 (folga, 7 pessoas em 30/11 15h42); o #2 está com 437
 ASS = '\n\nDra. Elaine Montenegro'
 # código: (id, segmento, template, botão, slug, destino, arte, texto)
+INSC = 'Aviso da sua inscrição no meu Seminário de Estruturação Patrimonial da Família: dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), pelo YouTube.\n\n'
 PECA = {
  'api-56': ('A063', 'naoLeu', 'sem_07_2026_12_rec_familia_u1', 'Entrar no grupo', 'o-que-muda-ap', GRUPO + 'api-56', 'sem_07_rec_familia.jpg',
    'O que muda para a sua família: eu vou mostrar como o que você construiu chega aos seus filhos sem inventário, sem conta bloqueada e sem venda com pressa.\n\n'
    'Aviso da sua inscrição no meu Seminário de Estruturação Patrimonial da Família: dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília). O link de acesso de cada noite é enviado somente no grupo do WhatsApp.' + ASS),
- 'api-57': ('A064', 'leuNaoTocou', 'sem_07_2026_12_rec_carlos_u1', 'Entrar no grupo', 'seu-carlos-ap', GRUPO + 'api-57', 'sem_07_rec_carlos.jpg',
-   'O seu Carlos deixou dois apartamentos e uma sala, tudo no CPF. A família ficou com a conta bloqueada, um ano e meio de inventário e vendeu a sala abaixo do preço para pagar o imposto.\n\n'
-   'No meu Seminário, dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), eu mostro como evitar isso na sua família. O link de acesso é enviado somente no grupo do WhatsApp.' + ASS),
- 'api-58': ('A065', 'tocouNaoEntrou', 'sem_07_2026_12_rec_convite_u1', 'Abrir o convite', 'convite-direto-ap', CONVITE_3, 'sem_07_rec_convite.jpg',
-   'Vi que você tocou em Entrar no grupo do meu Seminário, mas a entrada não foi concluída.\n\n'
-   'O botão abaixo abre o convite do grupo direto no WhatsApp. É lá que chega o link de acesso dos dias 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília).' + ASS),
+ 'api-57': ('A064', 'leuNaoTocou', 'sem_07_2026_12_rec_carlos_u2', 'Entrar no grupo', 'seu-carlos-ap', GRUPO + 'api-57', 'sem_07_rec_carlos.jpg',
+   INSC + 'Programação: dia 8, como evitar o inventário e proteger o patrimônio da família.\n\n'
+   'Caso ainda não tenha entrado no grupo oficial do WhatsApp, toque em Entrar no grupo: o link de acesso de cada noite é enviado somente lá.' + ASS),  # u1 (história do seu Carlos) virou Marketing 16h08
+ 'api-58': ('A065', 'tocouNaoEntrou', 'sem_07_2026_12_rec_convite_u2', 'Abrir o convite', 'convite-direto-ap', CONVITE_3, 'sem_07_rec_convite.jpg',
+   INSC + 'Caso a sua entrada no grupo oficial do WhatsApp não tenha sido concluída, o botão Abrir o convite abre o grupo direto. O link de acesso de cada noite é enviado somente lá.' + ASS),  # u1 ("vi que você tentou") virou Marketing 16h06
 }
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def post(u, b, h, m='POST'): return json.load(urllib.request.urlopen(urllib.request.Request(u, data=json.dumps(b).encode(), method=m, headers=h), timeout=90))
