@@ -1,7 +1,7 @@
 ---
 tipo: notas-de-projeto
 projeto: holding-total-2026-12 (HT34)
-atualizado: 2026-11-27
+atualizado: 2026-11-30
 ---
 
 # HT34 · notas da mensageria
@@ -43,3 +43,4 @@ atualizado: 2026-11-27
 - 27/11 18:24 · Vídeo 3 fases (copy 1 + thumb, link ht34-3fases-g criado no Switchy) agendado 18h25–18h39 em 15 ações nos grupos com admin nosso (5975, 2536, 1223). GRUPO linha 8, NOTAS 10.
 - 27/11 19h57 · Template holding_total_2026_12_video_3fases_u1 (Infobip 7946, id 1162467912864138) aprovado pela Meta como MARKETING, não Utilidade. Não enviado (regra: só Utilidade); aguarda decisão dele. Lista de 6.580 ainda não recebida; e-mail no AC não montado. API linha 7 NÃO ENVIADO; NOTAS linha 16.
 - 30/11 11h20 · O2 (5 perguntas do ITBI), que não saiu no fim de semana, agendada 12h00–12h14 em 15 ações nos grupos com admin nosso (5975, 2536, 1223), lento: arte A2 opção A + texto com o link nas primeiras linhas (pedido dele: link sem 'ver mais'). HT -ht, LEAD/Black/Consultoria/atm/Direto ao Ponto -lead, ITBI/SET26 -misto. Fora: MP (sem link -mp). Enquete cancelada por ele. GRUPO linha 11 AGENDADO; NOTAS 17. Envio de grupo do plano agora sem pedir ok (ordem dele); ferramentas de envio do SendFlow saíram da lista ask do .claude/settings.json.
+- 30/11 11h15 · Onboarding dos compradores LIGADO (ordem dele: "ativa o fluxo de onboarding"). Revisão antes (30/11): 4 vendas do HT34 e nenhuma tinha recebido a API; Hotmart nunca chamou o roteador; a automação 650 do AC (entra na lista 403) chamava o fluxo do HT33 desligado e tem quem não comprou (25 entradas, 2 compradores). Fluxos novos (pecas/sobe_onboarding_compra.py): `[holding-total-2026-12] ONBOARDING · COMPRADOR → VÍDEO · Infobip 7946` (hjeHKL3uIPZQW3VC; a cada 5 min + webhook https://n8n.grupoparticipa.app.br/webhook/ht34-onb-compra-4c9e1b7a52; só manda a quem está em Vendas Aprovadas do HT34 desde 22/11, uma vez, das 7h às 22h; tabela ht34_onb_enviados) e `[holding-total-2026-12] ONBOARDING · BOTÕES` (DYRMpWOlqh3cpics; Já fiz → link sndflw.com/i/ht-34; tabela ht34_onb_cliques); rota HT34ONB_ no roteador de botões do 7946. Teste no 1203 às 11h07; base liberada às 11h12; 4 vídeos u2 aceitos pela Infobip às 11h15 (~R$ 0,32). Webhook entregue a ele para pôr no AC (a 650 está ativa e o AC não deixa editar automação ativa por API). ONBOARDING linhas 6 e 7, NOTAS linha 17.
