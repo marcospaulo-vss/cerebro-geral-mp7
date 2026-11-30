@@ -77,7 +77,7 @@ Com o "pode continuar", campanha em que o número já estava em todos os grupos,
 
 - 1832: Clínica BH entrou; sem-atm-??-2026-?? (24ª da fila) e Clínica MIAMI com link inválido; Consultoria ao Vivo já estava; Grupos Alunos AURUM 2026 rodando no fim do dia.
 - 6247: Grupos Alunos Super Diamante 2026 e CNHF AGO26 – Contadores entraram; atm (21ª e 22ª da fila) e sem-atm (23ª) com link inválido; Consultoria ao Vivo já estava. Fechou o dia com 5 entradas reais.
-- 6536: Holding Total – Antigos refeita e concluída; Marcio – Grupos Antigos Leads rodando no fim do dia.
+- 6536: Holding Total – Antigos refeita e concluída; Marcio – Grupos Antigos Leads concluída às 19h04.
 - 17h34: 1832 recebeu o primeiro aviso de limite (429) na Grupos Alunos AURUM 2026. Parado até 01/12; a AURUM ficou incompleta e é refeita amanhã antes da próxima da fila.
 - Links inválidos valem para todos os números: essas campanhas ficam para o diagnóstico grupo a grupo.
 
