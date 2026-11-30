@@ -41,6 +41,21 @@ atualizado: 2026-11-30
 
 ---
 
+## Estudo e lacunas (30/11/2026)
+
+- As 67 transcrições foram lidas inteiras. As notas citadas por aula estão em `estudo/` (5 blocos: A01–A23, A24–A39, A40–A53, A54–A60, A61–A67).
+- O cérebro foi reescrito a partir dessas notas: [[cerebros_referencias/Moises_Leal/MAPA_MENTAL|Mapa mental (Decisões)]].
+- **Aulas sem fala:**
+  - **#A45** (Minerando Produtos) e **#A47** (Políticas) não têm faixa de áudio, só tela.
+  - A #A47 provavelmente trata de recebimento, Pix e prazo de pagamento.
+  - Para saber o conteúdo dessas duas, só assistindo.
+- **#A16** é cópia exata da #A15. É preciso conferir o vídeo de origem.
+- **Itens que faltam nas transcrições:**
+  - ideias 15, 16, 27 e 32 da lista de 50;
+  - emoções nº 3 e nº 5 do gancho;
+  - abertura das 5 estruturas de roteiro.
+- **#A54** é aula de convidado (Vinícius, "Vendedor IA"), não do Moisés.
+
 ## 🔗 Links Rápidos
 
 - **Índice Completo das 67 Aulas:** [[cursos/ciencia-tiktok-shop-moises-leal/00_INDICE_TIKTOK_SHOP|Acessar Índice Oficial]]
