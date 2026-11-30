@@ -53,6 +53,13 @@ function calc(comTeste) {
   const HX = (t) => HK.createHash('sha256').update('sem07' + String(t || '').replace(/\D/g, '').slice(-8)).digest('hex').slice(0, 10), ond = {};
   for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { const h = HX(x.telefone); if (!(h in NM) || equipe.has(norm(x.telefone))) continue; ond[h] = x.evento === 'ENTROU' ? (String(x.grupo).match(/#\d+/) || ['?'])[0] : 'saiu'; }
   const gp = { insc: Object.keys(NM).length, dentro: 0, saiu: 0, por: {}, sem: 0, fora: 0 }; for (const h in ond) { if (ond[h] === 'saiu') gp.saiu++; else { gp.dentro++; gp.por[ond[h]] = (gp.por[ond[h]] || 0) + 1; } } gp.fora = Math.max(0, gp.insc - gp.dentro); gp.sem = Math.max(0, ent - gp.dentro - gp.saiu);
+  // 30/11 inteligência: onde parou cada inscrito fora do grupo (pelo resumo do número; nada de telefone sai daqui) e leitura por hora do envio
+  const seg = { fora: 0, semApi: 0, naoLeu: 0, leuNaoTocou: 0, tocouNaoEntrou: 0, saiu: gp.saiu }, stp = {}, toc = new Set(), porHora = {};
+  for (const e of entTab) { if (!ok(e.telefone)) continue; const h = HX(e.telefone), c = String(e.codigo).replace(TAG + '-', ''), lido = e.status === 'LIDA', chegou = lido || e.status === 'ENTREGUE';
+    if (h in NM) { const z = stp[h] = stp[h] || { e: 0, l: 0 }; if (chegou) z.e = 1; if (lido) z.l = 1; }
+    if (!/^api-00/.test(c) && /^\d\d\d\d-\d\d-\d\d \d\d/.test(String(e.quando))) { const o = porHora[String(e.quando).slice(11, 13)] = porHora[String(e.quando).slice(11, 13)] || [0, 0]; if (chegou) o[0]++; if (lido) o[1]++; } }
+  for (const c of cliTab) if (ok(c.telefone) && /^SEM07_(GRUPO|ENTREI)$/.test(c.botao)) toc.add(HX(c.telefone));
+  for (const h in NM) { if (ond[h] && ond[h] !== 'saiu') continue; seg.fora++; const z = stp[h] || {}; if (!z.e) seg.semApi++; else if (!z.l) seg.naoLeu++; else if (!toc.has(h)) seg.leuNaoTocou++; else seg.tocouNaoEntrou++; }
   // horas: últimas 24
   const hs = []; for (let i = 23; i >= 0; i--) { const h = brt(agoraMs - i * 3600e3).slice(0, 13); hs.push([h, (leads.horas || {})[h] || 0, hE[h] || 0, hS[h] || 0, hEnt[h] || 0]); }
   // por hora, para o filtro de data: inscritos, enviadas, entregues, lidas, toques, entraram, saíram, falhas, custo
@@ -70,7 +77,7 @@ function calc(comTeste) {
   fd.sort((a, b) => a[0] < b[0] ? 1 : -1);
   return { insc, testes: leads.testes || 0, inscHoje: Object.entries(leads.horas || {}).reduce((a, [h, n]) => a + (h.startsWith(hoje) ? n : 0), 0), origens: Object.entries(leads.origens || {}).sort((a, b) => b[1] - a[1]).slice(0, 8),
     pecas: Object.values(pecas).map(o => ({ ...o, nome: NOMES[o.codigo]?.[0] || o.codigo, template: NOMES[o.codigo]?.[1] || '', custo: Math.round(o.custo * 100) / 100, mot: Object.entries(motP[o.codigo] || {}).sort((a, b) => b[1] - a[1]).slice(0, 4) })).sort((a, b) => a.codigo < b.codigo ? -1 : 1), tot: { ...tot, custo: Math.round(tot.custo * 100) / 100 }, tempo: { clique: med(dC), grupo: med(dG) }, porDia: Object.entries(Object.entries(leads.horas || {}).reduce((a, [h, n]) => { const d = h.slice(0, 10); a[d] = (a[d] || 0) + n; return a; }, {})).sort().slice(-15), envReal: envTab.filter(e => norm(e.telefone) !== TESTE).length, motivos: Object.entries(motivos).sort((a, b) => b[1] - a[1]).slice(0, 6),
-    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, gp, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: (() => { const n = {}; return fd.filter(f => (n[f[1]] = (n[f[1]] || 0) + 1) <= 40); })(), bh };
+    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, gp, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: (() => { const n = {}; return fd.filter(f => (n[f[1]] = (n[f[1]] || 0) + 1) <= 40); })(), bh, seg, porHora };
 }
 // cada lead (últimos inscritos): inscrição, API de confirmação entregue, e-mail de confirmação, entrada no grupo. Só nome e horas.
 function cadaLead() { const H8 = (t) => HK.createHash('sha256').update('sem07' + String(t || '').replace(/\D/g, '').slice(-8)).digest('hex').slice(0, 10), A = {}, Gp = {}, em = ac.em || {};

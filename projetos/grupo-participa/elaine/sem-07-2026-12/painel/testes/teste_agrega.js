@@ -11,4 +11,5 @@ ok('não manda o mapa de e-mail por pessoa à tela', !r.email || r.email.em === 
 ok('cada lead sem telefone', Array.isArray(r.cada) && r.cada.every(c => !/\d{8}/.test(JSON.stringify(c).replace(/\d{4}-\d\d-\d\d \d\d:\d\d/g, ''))));
 ok('alertas é lista', Array.isArray(r.alertas));
 ok('resumo real existe', r.real && typeof r.real.insc === 'number');
-if (falhas) { console.log(falhas + ' teste(s) do resumo falharam'); process.exit(1); } console.log('resumo: 7 testes ok (' + r.agenda.linhas.length + ' linhas, ' + r.real.insc + ' inscritos)');
+ok('inteligência: grupos de quem parou, sem telefone', r.real && r.real.seg && typeof r.real.seg.fora === 'number' && !/\d{8}/.test(JSON.stringify(r.real.seg)));
+if (falhas) { console.log(falhas + ' teste(s) do resumo falharam'); process.exit(1); } console.log('resumo: 8 testes ok (' + r.agenda.linhas.length + ' linhas, ' + r.real.insc + ' inscritos)');
