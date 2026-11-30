@@ -32,3 +32,11 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 5. Apagar no Make o cenário "[congresso-thb-2026-12] INFOBIP · teste da API (temporário, Claude)", que está desligado.
 6. Próximo toque: e-mail dos quatro temas na terça, 01/12, às 9h, só para quem não confirmou. Os lembretes de 07 e 10/12 pela API também vão cair em Marketing.
 7. Registrar na planilha de mensageria do evento, que ainda não foi identificada.
+
+## 30/11/2026
+
+- **Planilha de MENSAGERIA criada:** `[congresso-thb-2026-12] CONGRESSO · MENSAGERIA` (12B0UXU9Opfq96tKMzzk2sg_CAbh8e23AGiQzIgImYLc), em Drive › CONGRESSO › 01.4 DISPAROS › 01.4.2 - MENSAGERIA (1oJhXctMlICn77T0NZ8NhY5XPcXsvqvd0). É uma cópia da do HT34 com o conteúdo do HT34 apagado. CONFIG preenchida; API e E-MAIL linha 7 = convite 1 (ENVIADO); linha 8 = convite 2 de hoje (PENDENTE); NOTAS com 3 registros. A aba DISPAROS não aceitou gravação, só o título ficou do HT34.
+- **Drive:** pasta CONGRESSO (1H8IViLQ2x-SPK5tbUSmz-fYfhTNPwdF4), concepção v2 de 27/11 no Doc "Concepção" (1MKZdi0OjK-Jg_plSvbMn0WBHbTF6lnNrY9PAY0zQIDM). Temas dos painéis: Sessão de Viabilidade, IA, Fiscalização, Imunidade do ITBI. Sala do Zoom com limite: "quem se inscreve sem ir toma a vaga de outro".
+- **AC:** lista 739 CONVITE (690 ativos), lista 738 Pré-inscrição (**45** em 30/11), lista 740 TESTE.
+- **Make:** cenário temporário da Infobip (5073222) apagado, com ordem dele.
+- **Decisões dele:** grupo do SendFlow já criado e fechado; a chave da Infobip não será revogada.
