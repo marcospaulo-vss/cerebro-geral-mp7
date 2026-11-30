@@ -149,3 +149,4 @@ atualizado: 2026-11-25
 | 30/11 16h40 | API | api-57 e api-58 viraram Marketing na Meta (16h06/16h08): NÃO ENVIADO, nem teste. api-56 aprovado em Utilidade 16h03, segue 18h. API linhas 13 a 15 | NÃO ENVIADO | R$ 0 |
 | 30/11 16h45 | API | Ordem "mude para utilidade": api-57 e api-58 refeitos como u2 (aviso de inscrição), em análise em Utilidade; vigia envia assim que aprovar, teste no 1203 antes. Docs A064/A065 atualizados. API linhas 14 e 15 | AGENDADO | até R$ 8,00 |
 | 30/11 16h56 | API | api-58 (A065) convite direto do #3 saiu a 36 (35 + 1203), rec_convite_u2 Utilidade, teste 1203 entregue 16h50. Vigia caiu por 429 e foi reiniciado com nova tentativa. API linha 15 | ENVIADO | até R$ 2,88 |
+| 30/11 17h01 | API | api-57 (A064) saiu a 67 (66 + 1203), rec_carlos_u2 Utilidade, teste 1203 entregue 17h00. 17h33: 61 entregues/19 lidas; api-58 34 entregues/10 lidas. API linhas 14 e 15 | ENVIADO | R$ 7,60 |
