@@ -12,7 +12,7 @@ atualizado: 2026-11-30
 ## Decisões
 
 **Começar**
-- **Se** a conta não tem 2 mil seguidores → poste com frequência (lista de 50 ideias, 3 por dia) ou impulsione um vídeo de 30–50 s com objetivo "Mais seguidores", 1 dia de duração, R$ 400 partindo do zero ou R$ 100–200 com mil e poucos. [[cerebros_referencias/Moises_Leal/frameworks/07-configuracao-passo-a-passo#1. Chegar a 2 mil seguidores|F07]] [#A37, #A38]
+- **Se** a conta não tem o mínimo de seguidores (**1.000 desde 2026**, conferido no app em 30/11/2026; o curso dizia 2.000) → poste com frequência (lista de 50 ideias, 3 por dia) ou impulsione um vídeo de 30–50 s com objetivo "Mais seguidores", 1 dia de duração, R$ 400 partindo do zero ou R$ 100–200 com mil e poucos. [[cerebros_referencias/Moises_Leal/frameworks/07-configuracao-passo-a-passo#1. Chegar a 2 mil seguidores|F07]] [#A37, #A38]
 - **Se** vai virar afiliado → a conta precisa ser **pessoal (CPF)**, não corporativa; nunca tocar na opção de vendedor (exige CNPJ e estoque). [[cerebros_referencias/Moises_Leal/frameworks/07-configuracao-passo-a-passo#2. Ativar o afiliado|F07]] [#A39]
 - **Se** é o primeiro vídeo → grave um produto que você **já tem em casa**, porque "99% do que você tem existe no TikTok Shop". [#A53]
 

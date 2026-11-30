@@ -27,6 +27,8 @@ Os nomes de botão vêm da fala das aulas (2025–2026) e podem ter mudado. Se a
 
 ## 2. Ativar o afiliado [#A39]
 
+> **Atualização de 30/11/2026, vista no app do Marcos Paulo:** o mínimo agora é **1.000 seguidores**, não mais 2.000. A tela de elegibilidade pede quatro coisas: seguir as Diretrizes, ter 18 anos ou mais, ter postado um vídeo nos últimos 180 dias e ter mais de 1.000 seguidores. Mesmo com tudo marcado em verde, a solicitação pode ser **rejeitada** com a mensagem "não se qualifica no momento", sem dizer o motivo.
+
 **Requisitos:** 2 mil seguidores, mais de 18 anos e 1 vídeo nos últimos 180 dias.
 
 1. **Conta pessoal:** 3 barrinhas → Configurações → Conta.
