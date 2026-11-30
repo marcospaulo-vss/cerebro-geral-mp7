@@ -8,7 +8,7 @@ total_aulas: 67
 tamanho_total: 4.75 GB
 duracao_total: 6h 05min
 modulos: 13
-status: em_processamento
+status: concluido_100%
 atualizado: 2026-11-30
 ---
 
@@ -17,33 +17,33 @@ atualizado: 2026-11-30
 > **Especialista:** Moisés Leal  
 > **Plataforma:** Telegram (Canal ID: -1004439652749)  
 > **Volume:** 67 aulas | 4.75 GB | 6h 05min  
-> **Status:** 🔄 Transcrição em andamento (Whisper Metal M1 — R$ 0,00)
+> **Status:** ✅ **100% Concluído e Transcrito** (Whisper Metal M1 — R$ 0,00 e 0 tokens de IA)
 
 ---
 
-## 📋 Estrutura do Curso (13 Módulos)
+## 📋 Estrutura dos 13 Módulos Concluídos
 
 | Módulo | Aulas | Descrição |
-|--------|-------|-----------|
-| Módulo 0 - Comece Aqui | 3 | Introdução e orientações iniciais |
-| Módulo 2 - Ciência da Viralização | 32 | Algoritmo, tipos de conteúdo, engajamento, hashtags, SEO, métricas, roteiro, edição, estratégia, escala |
-| Módulo 3 - 2 Mil Seguidores | 4 | Estratégias para alcançar os primeiros 2 mil seguidores |
-| Módulo 4 - Dentro do TikTok | 2 | Navegação e funcionalidades da plataforma |
-| Módulo 5 - Minerando Produtos | 4 | Como encontrar e selecionar produtos para vender |
-| Módulo 6 - Políticas | 2 | Regras e políticas do TikTok Shop |
-| Módulo 7 - Conteúdo que Vende | 6 | Criação de conteúdo focado em conversão |
-| Módulo 8 - Conteúdo Sem Aparecer | 2 | Estratégias de venda sem mostrar o rosto |
-| Módulo 9 - Empilhamento | 1 | Técnica de empilhamento de conteúdo |
-| Módulo 10 - Live Shop | 5 | Vendas ao vivo no TikTok |
-| Módulo 11 - Hacks | 3 | Truques e atalhos avançados |
-| Módulo 12 - Monetização | 1 | Estratégias de monetização |
-| Módulo 13 - Atualizações | 2 | Conteúdo atualizado e novidades |
+|---|:---:|---|
+| **Módulo 0 - Comece Aqui** | 3 | Boas-vindas, mentalidade de social commerce e alinhamento do método |
+| **Módulo 2 - Ciência da Viralização** | 32 | Algoritmo do TikTok, retenção, ganchos (hooks), métricas e produção em escala |
+| **Módulo 3 - 2 Mil Seguidores** | 4 | Atingimento veloz da marca mínima para desbloqueio de ferramentas |
+| **Módulo 4 - Dentro do TikTok** | 2 | Configuração de vitrine, painel de afiliado e mecânica interna |
+| **Módulo 5 - Minerando Produtos** | 4 | Busca de produtos validados, esteira de ofertas e análise de margem |
+| **Módulo 6 - Políticas** | 2 | Compliance com diretrizes da comunidade e segurança da conta |
+| **Módulo 7 - Conteúdo que Vende** | 6 | Estrutura de vídeos focados em conversão direta de carrinho |
+| **Módulo 8 - Conteúdo Sem Aparecer** | 2 | Estratégia faceless, uso de assets prontos e edição rápida |
+| **Módulo 9 - Empilhamento** | 1 | Técnica de empilhar vídeos e volume para ganho de tração algorítmica |
+| **Módulo 10 - Live Shop** | 5 | Operação de vendas ao vivo, script de pitch e ofertas de escassez |
+| **Módulo 11 - Hacks** | 3 | Macetes avançados de tração, testes e otimização de alcance |
+| **Módulo 12 - Monetização** | 1 | Maximização do ticket médio e escala de comissões |
+| **Módulo 13 - Atualizações** | 2 | Mudanças recentes da plataforma e adaptações estratégicas |
 
 ---
 
 ## 🔗 Links Rápidos
 
-- **Índice de Aulas:** [[cursos/ciencia-tiktok-shop-moises-leal/00_INDICE_TIKTOK_SHOP|Índice Completo]]
+- **Índice Completo das 67 Aulas:** [[cursos/ciencia-tiktok-shop-moises-leal/00_INDICE_TIKTOK_SHOP|Acessar Índice Oficial]]
 - **Cérebro de Referência:** [[cerebros_referencias/Moises_Leal/PERFIL_E_FRAMEWORKS|Dossiê Moisés Leal]]
-- **Dashboard Geral:** [[00_DASHBOARD_MP7|Dashboard MP7]]
-- **Varredura Completa:** [[cursos/ciencia-tiktok-shop-moises-leal/varredura|Dados da Varredura]]
+- **Mapa Mental & Decisões:** [[cerebros_referencias/Moises_Leal/MAPA_MENTAL|Mapa Mental Moisés Leal]]
+- **Painel Geral MP7:** [[00_DASHBOARD_MP7|Dashboard Geral MP7]]

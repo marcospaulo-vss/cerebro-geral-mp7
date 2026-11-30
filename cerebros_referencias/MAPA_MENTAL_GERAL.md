@@ -51,6 +51,7 @@ mindmap
 | Organizar o cofre | Especialistas Obsidian | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/especialistas-obsidian\|ficha]] |
 | Comunicação, rapport e linguagem (PNL) | Joseph O'Connor | [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Tom e leitura | Raian Santos | sem mapa (só livros) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|perfil]] | [[pessoas/raian-santos\|ficha]] |
+| TikTok Shop e Social Commerce | Moisés Leal (Moises_Leal) | [[cerebros_referencias/Moises_Leal/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Moises_Leal/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Automação em Excel e Dashboards | Matheus do Excel | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Modelo que classifica, roteia e verifica | Jev (TypeSafe AI) | [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Jev_TypeSafe/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Clone digital e esteira de vídeo | Luiz Main | [[cerebros_referencias/Luiz_Main/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Luiz_Main/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|perfil]] | — |

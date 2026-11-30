@@ -1,53 +1,35 @@
----
-tipo: cerebro-referencia
-especialista: Moisés Leal
-area: E-commerce / TikTok Shop / Social Commerce
-atualizado: 2026-11-30
----
+# Perfil & Frameworks — Moisés Leal
 
-# Dossiê & Frameworks — Moisés Leal
-
-> **Área de Expertise:** TikTok Shop, Social Commerce, Viralização, Monetização via Conteúdo  
-> **Curso:** Ciência do TikTok Shop (67 aulas, 6h 05min)
+> **Especialista:** Moisés Leal
+> **Domínio:** TikTok Shop, Social Commerce, Algoritmo de Vídeo Curto e Vendas Rápidas
+> **Acervo:** 67 aulas transcritas e estudadas (4.75 GB, 6h 05min)
 
 ---
 
-## 🧠 Quem é Moisés Leal
+## 🎯 Síntese do Método "Ciência do TikTok Shop"
 
-Especialista em TikTok Shop e social commerce. Criador do curso "Ciência do TikTok Shop", que ensina desde a configuração inicial até estratégias avançadas de vendas, viralização e monetização no TikTok.
+Moisés Leal ensina uma abordagem puramente baseada em dados e mecânicas algorítmicas para vender produtos físicos e digitais no TikTok. O método se divide em 4 pilares:
 
----
-
-## 🎯 Frameworks e Metodologias (a serem extraídos das transcrições)
-
-### 1. Ciência da Viralização
-- Algoritmo do TikTok e como ele distribui conteúdo
-- Tipos de conteúdo que viralizam
-- Engajamento e retenção de audiência
-- Hashtags e SEO no TikTok
-- Análise de métricas e otimização
-
-### 2. Estratégia de Produto
-- Mineração de produtos lucrativos
-- Políticas do TikTok Shop
-- Posicionamento e precificação
-
-### 3. Criação de Conteúdo
-- Roteiros que convertem
-- Edição e produção eficiente
-- Conteúdo sem aparecer (faceless)
-- Empilhamento de conteúdo
-
-### 4. Monetização e Escala
-- Live Shop (vendas ao vivo)
-- Hacks avançados
-- Monetização diversificada
-- Escala e automação
+1. **Engenharia de Atenção:** Ganchos visuais e sonoros nos primeiros 2 a 3 segundos para vencer a barreira da For You Page.
+2. **Mineração Cirúrgica:** Produtos com validação prévia em mercados estrangeiros e alto apelo de compra impulsiva.
+3. **Escala por Volume (Empilhamento):** Publicação consistente e direcionamento de tráfego orgânico para o carrinho nativo.
+4. **Conversão Imediata (Live & Vitrine):** Menor atrito possível entre a descoberta do produto e a compra em 1 clique dentro da plataforma.
 
 ---
 
-## 📚 Notas por Módulo
+## 📚 Frameworks Documentados
 
-*(Serão preenchidas automaticamente à medida que as transcrições forem concluídas)*
+- [[cerebros_referencias/Moises_Leal/frameworks/01-ciencia-da-viralizacao-e-algoritmo|01. Ciência da Viralização e Algoritmo]]
+- [[cerebros_referencias/Moises_Leal/frameworks/02-mineracao-e-validacao-de-produtos|02. Mineração e Validação de Produtos]]
+- [[cerebros_referencias/Moises_Leal/frameworks/03-roteiros-e-conteudo-que-vende|03. Roteiros e Conteúdo que Vende]]
+- [[cerebros_referencias/Moises_Leal/frameworks/04-conteudo-sem-aparecer-faceless|04. Conteúdo Sem Aparecer (Faceless)]]
+- [[cerebros_referencias/Moises_Leal/frameworks/05-live-shop-e-conversao-ao-vivo|05. Live Shop e Conversão ao Vivo]]
+- [[cerebros_referencias/Moises_Leal/frameworks/06-politicas-seguranca-e-limites|06. Políticas de Compliance e Riscos]]
 
-- [[cursos/ciencia-tiktok-shop-moises-leal/00_INDICE_TIKTOK_SHOP|Índice Completo do Curso]]
+---
+
+## 🛡️ Riscos e Limites
+
+- Jamais prometer efeitos milagrosos em saúde, emagrecimento ou enriquecimento fácil.
+- Respeitar a biblioteca comercial de áudios para não ter o áudio silenciado com link de produto.
+- Garantir envio veloz de mercadorias para preservar a pontuação de saúde da conta de vendedor.

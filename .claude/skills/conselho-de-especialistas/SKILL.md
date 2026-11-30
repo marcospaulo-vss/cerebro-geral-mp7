@@ -19,6 +19,7 @@ Os caminhos desta skill partem da raiz do repositório aberto; fora dele, use o 
 | Automatizar com agente, skill, hook, MCP | `cerebros_referencias/Bruno_Bracaioli/MAPA_MENTAL.md` |
 | Modelo que classifica, roteia, pontua ou verifica sem gerar texto | `cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL.md` |
 | VPS, n8n, Evolution, Chatwoot, Mautic | `cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL.md` |
+| TikTok Shop, social commerce, mineração de produto | `cerebros_referencias/Moises_Leal/MAPA_MENTAL.md` |
 | Planilha, fórmula, dashboard | `cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL.md` |
 | Rapport, objeção, perguntas, linguagem e redação clara (PNL) | `cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL.md` |
 | Clone digital, voz, esteira de edição | `cerebros_referencias/Luiz_Main/MAPA_MENTAL.md` |
