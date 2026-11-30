@@ -51,3 +51,25 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - **12h · ENVIADO.** E-mail E2: 654/654 entregues. E-mail E3: 46/46 entregues. API convite_u2: 670 aceitos pela Infobip (lista refeita às 11h58), cerca de R$ 315. API grupo_u2 com arte: 44 aceitos, **cerca de R$ 21 em Marketing**.
 - **Erro meu:** o grupo_u2 saiu antes da decisão dele (u2 em Marketing ou u1 sem arte em Utilidade). O agendador checava o texto "APPROVED UTILITY" na saída inteira, e a linha do u1 (aprovado em Utilidade) passou como se fosse do u2. Diferença de custo: cerca de R$ 17. Lição: conferir o status pelo nome exato do template, nunca pela saída combinada.
 - CSV de quem recebeu: ~/Documents/congresso-thb-2026-12-recebidos/ (fora do git).
+
+### 30/11 15h55 · Métricas reais (log da Infobip, AC, Switchy, SendFlow)
+
+- **API convite 2 (convite_u2): NÃO entregue, 0 de 670.**
+  - 638 foram recusados pela Meta com "parâmetros do template não batem" (EC_INVALID_TEMPLATE_ARGS). Os outros 32 estavam bloqueados por terem tocado em Sair.
+  - Custo R$ 0.
+  - O teste no 1203 às 11h14 e às 11h29 já tinha dado esse erro. Só conferi se a Infobip aceitou o envio, não se entregou.
+  - Lição: depois do teste, ler o log de entrega antes de liberar a base.
+- **API convite 1 de 28/11 (convite_u1): 49 entregues de 708.**
+  - 601 foram barrados pelo limite de frequência de marketing da Meta.
+  - 35 estavam bloqueados, 18 deram erro no aparelho e 3 na operadora.
+  - Custo real R$ 24,44, não os ~R$ 333 estimados.
+- **API grupo (grupo_u2): 10 entregues de 44.**
+  - 24 foram barrados pelo limite de frequência. 29 cliques no link.
+  - Custo real R$ 5,17.
+- **E-mail:**
+  - E1: 132 aberturas únicas e 34 cliques.
+  - E2: 71 aberturas e 24 cliques.
+  - E3: 10 aberturas e 4 cliques.
+- **Pré-inscritos (lista 738):** 71, eram 46 às 12h.
+- **Grupo #1:** 62 participantes, 54 sem os 8 ADMs.
+- **Planilha:** API linhas 7 a 9, E-MAIL linhas 7 a 9 e NOTAS linha 9.
