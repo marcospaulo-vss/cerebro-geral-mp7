@@ -73,3 +73,10 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - **Pré-inscritos (lista 738):** 71, eram 46 às 12h.
 - **Grupo #1:** 62 participantes, 54 sem os 8 ADMs.
 - **Planilha:** API linhas 7 a 9, E-MAIL linhas 7 a 9 e NOTAS linha 9.
+
+### 30/11 16h06 · Regra: Marketing aprovado vira Utilidade
+
+- Ordem dele, para todos os projetos: template aprovado em Marketing é refeito na hora em Utilidade. A regra está na memória e no CLAUDE.md global.
+- Aplicada no convite: `congresso_thb_2026_12_convite_u3` (só texto, tom de aviso, botão Confirmar isenção) submetido como UTILITY, em análise na Meta. Script em `pecas/cria_convite_u3.py`.
+- O grupo já tem a versão em Utilidade, `grupo_u1`.
+- Planilha: aba API linha 10 (PROGRAMADO) e NOTAS linha 10.
