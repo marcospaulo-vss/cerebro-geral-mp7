@@ -40,3 +40,10 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - **AC:** lista 739 CONVITE (690 ativos), lista 738 Pré-inscrição (**45** em 30/11), lista 740 TESTE.
 - **Make:** cenário temporário da Infobip (5073222) apagado, com ordem dele.
 - **Decisões dele:** grupo do SendFlow já criado e fechado; a chave da Infobip não será revogada.
+- **Grupo do SendFlow** (campanha `congresso-thb-2026-12`, ordem dele: o link desta campanha é o dos disparos): 1 grupo, "Congresso Online 11 a 13/12 · Time Holding Brasil #1", **41 participantes** (8 admins) em 30/11 11h; fechado; convite https://chat.whatsapp.com/I1vm9PvsiSTFAMFf5hCT1Z.
+- **Peças de 30/11 preparadas** (`pecas/cria_pecas_30_11.py`, `gera_emails_30_11.py`, `sobe_email_ac.py`):
+  - Switchy: `o.timeholdingbrasil.com.br/confirme-sua-isencao-ap` e `-e` (página com UTM e sck `…|convite-2|nao-confirmados`); `grupo-do-congresso-ap` e `-e` (grupo #1).
+  - Infobip 7946: `congresso_thb_2026_12_convite_u2` (MARKETING, **aprovado**) e `congresso_thb_2026_12_grupo_u1` (UTILIDADE, aguardando a Meta).
+  - AC: campanha 4021 E2 (convite 2, não confirmados) e 4022 E3 (confirmados → grupo, lista 738), rascunhos. Lista nova "[congresso-thb-2026-12] CONVITE 2 · não confirmados (30/11)" com os 654 (690 da 739 menos os 36 que já confirmaram).
+  - Listas da API (fora do git): convite 2 = 671 números (Aurum 441, Implementação 221, Platina 9; 20 nomes de empresa → "colega"); grupo = 43 dos 45 confirmados (2 sem celular).
+  - Teste do convite 2 no 1203 enviado às 11h20 (aceito pela Infobip).
