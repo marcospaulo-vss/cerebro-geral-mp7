@@ -74,7 +74,7 @@ else:
     cod, modo = sys.argv[1], sys.argv[2]; assert cod in PECA; p = PECA[cod]
     if modo == '--contar': a, n, s = alvo(cod); print(f'{cod}: inscritos {n} · vão receber {len(a)} (+1203) · saíram {s} · custo até R$ {(len(a) + 1) * .08:.2f}'); sys.exit()
     t = tpls().get(p[1]); assert t and t['status'] == 'APPROVED' and t['category'] == 'UTILITY', f'{p[1]} não está aprovado em Utilidade: {t and (t["status"], t["category"])}'
-    assert 'sndflw.com' in links_ver([p[3]])[p[3]]['url'], 'link curto não aponta para o grupo'
+    assert any(k in links_ver([p[3]])[p[3]]['url'] for k in ('sndflw.com', 'youtube.com/live/ROw0k5hfeyE')), 'link curto não aponta para o grupo nem para a live 2'  # 30/11 12h: 18h30 e 19h30 levam à live
     if modo == '--teste': print(enviar([msg(cod, TESTE, f'teste-{TAG}-{cod}')], f'teste-{TAG}-{cod}-{int(time.time())}'))
     elif modo == '--envio':
         assert not os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')), 'PAUSADO'

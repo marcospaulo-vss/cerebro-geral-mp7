@@ -25,8 +25,8 @@ def teste_ok(cod):
         if lg and lg[0]['status']['groupName'] == 'DELIVERED': log(cod, 'teste entregue no 1203'); return True
     log('NÃO ENVIADO:', cod, 'teste no 1203 sem entrega'); return False
 fim = lambda hm: time.mktime(time.strptime(time.strftime('%Y-%m-%d ') + hm, '%Y-%m-%d %H:%M'))
-# api-19 (Hoje): assim que aprovar, até 17h30
-if aprovado('live2_hoje_u1', fim('17:30')) and teste_ok('api-19'): log(rd('api-19', '--envio'))
+# api-19 (Hoje): assim que aprovar, até 17h30 (saiu às 11h05; a trava impede repetir)
+if not os.path.exists(os.path.expanduser('~/.local/share/sem-07/sem-07-2026-12-api-19.enviado')) and aprovado('live2_hoje_u1', fim('17:30')) and teste_ok('api-19'): log(rd('api-19', '--envio'))
 for cod, tpl, t, h in (('api-20', 'live2_1hora_u1', '18:25', '18:30'), ('api-21', 'live2_comecou_u1', '19:25', '19:30')):
     if not aprovado(tpl, fim(t)): continue
     ate(t)
