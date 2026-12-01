@@ -15,7 +15,7 @@ CAMPO_PHONE = 14492645
 TAGS = {'[jrp-07-2026-12] lead': 'lead', '[jrp-07-2026-12] quer-o-link': 'link', '[jrp-07-2026-12] clicou-grupo': 'grupo',
         '[jrp-07-2026-12] entrar-depois': 'depois', '[jrp-07-2026-12] clicou-formulario': 'ebook', '[jrp-07-2026-12] saiu': 'saiu'}
 # código do disparo -> campanha do AC (email-00 é a automação 13 de onboarding, pela lista 6)
-EMAILS = {'email-01': 103, 'email-02': 104}
+EMAILS = {'email-01': 103, 'email-02': 104, 'email-03': 105, 'email-04': 106}
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PONTE = os.path.normpath(os.path.join(AQUI, '../../../../../../../automacao/planilha-local/planilha.py'))
 CACHE = os.environ.get('JRP_CACHE', '/tmp/jrp-07-2026-12'); os.makedirs(CACHE, exist_ok=True)
@@ -31,8 +31,11 @@ def ponte(*a):
 
 
 def http(url, headers=None, data=None, timeout=60):
-    req = urllib.request.Request(url, headers=headers or {}, data=data)
-    with urllib.request.urlopen(req, timeout=timeout) as r: return json.loads(r.read() or b'{}')
+    req = urllib.request.Request(url, headers={'User-Agent': 'mp7-cli/1.0', **(headers or {})}, data=data)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r: return json.loads(r.read() or b'{}')
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f'HTTP {e.code} {url[:60]}: {e.read()[:300]!r}')
 
 
 def norm(t):
@@ -110,7 +113,8 @@ for cod, cid in EMAILS.items():
     for o in (v1('campaign_report_open_list', campaignid=cid) or {}).values():
         if isinstance(o, dict) and porMail.get(mail(o.get('email'))): porMail[mail(o['email'])]['letra'][f'{TAG}-{cod}'] = 'L'
     for o in (v1('campaign_report_link_list', campaignid=cid) or {}).values():
-        for i in ((o.get('info') or {}).values() if isinstance(o, dict) else []):
+        inf = o.get('info') if isinstance(o, dict) else None
+        for i in (inf.values() if isinstance(inf, dict) else inf if isinstance(inf, list) else []):
             if isinstance(i, dict) and porMail.get(mail(i.get('email'))): porMail[mail(i['email'])]['letra'][f'{TAG}-{cod}'] = 'C'
 
 # 5. linhas da LEADS 360 (43 colunas, mesma ordem do modelo do Seminário)
