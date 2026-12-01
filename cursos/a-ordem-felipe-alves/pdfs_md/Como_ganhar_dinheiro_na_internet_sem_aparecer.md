@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -38,7 +38,7 @@ envolventes, enquanto
 o YouTube se destaca
 nos vídeos mais
 longos e detalhados.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -70,7 +70,7 @@ de afiliados. Essas estratégias
 oferecem formas variadas de
 ganhar dinheiro, dependendo do
 tipo de conteúdo e do público-alvo.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -98,4 +98,4 @@ Como você pode ver, a internet oferece um leque de muitas
 oportunidades para quem está disposto a aprender e se
 adaptar.
 DESENVOLVIMENTO PESSOAL:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

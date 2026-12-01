@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -40,7 +40,7 @@ se sentem na presença dos outros. É importante ressaltar a
 importância de termos uma observação bem aguçada, não
 através de telepatia, mas através de uma compreensão
 profunda dos sinais não verbais. 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -77,4 +77,4 @@ respostas e comportamentos, promovendo uma vida mais
 consciente e conectada.
 ...
 02
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

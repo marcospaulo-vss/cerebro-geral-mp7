@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -36,7 +36,7 @@ necessidade de aprovação é libertador.
 RELAÇÕES SOCIAIS:
 Em relação às relações sociais, a mensagem é clara: é crucial
 se cercar de positividade. 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -58,7 +58,7 @@ priorizar aquelas que nutrem nosso verdadeiro eu.
 ...
 02
 CONTROLE DE EMOÇÕES:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -84,4 +84,4 @@ mesmo, desafiando padrões e abraçando o desconhecido com
 coragem e resiliência. Adotar essa mentalidade é dar-se
 permissão para viver a vida com paixão, propósito e, acima de
 tudo, autenticidade.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

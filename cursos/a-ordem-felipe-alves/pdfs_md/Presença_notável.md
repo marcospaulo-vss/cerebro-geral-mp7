@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -38,7 +38,7 @@ As palavras podem ser ensaiadas, mas
 o verdadeiro poder reside na
 congruência entre o que é dito, o que é
 feito e o que é sentido.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -61,4 +61,4 @@ perspectiva é trilhar um caminho de reconhecimento,
 influência e, acima de tudo, respeito mútuo.
 ...
 02
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

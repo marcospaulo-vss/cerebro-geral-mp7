@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -31,7 +31,7 @@ Resenha - As armas
 da persuasão
 01
 PROVA SOCIAL:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -64,7 +64,7 @@ grupo com o qual nos identificamos,
 pode ser um forte determinante em
 nossas escolhas e ações.
 PRINCÍPIO DA UNIDADE:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -87,4 +87,4 @@ ou experiência reconhecida, tendemos a dar mais credibilidade
 e, muitas vezes, obedecer sem questionar aqueles que vemos
 como autoridades em determinados campos.
 AUTORIDADE:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

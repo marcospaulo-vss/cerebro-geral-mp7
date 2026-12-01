@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -39,7 +39,7 @@ preparado.
 Foco no processo - menos
 expectativa, mais perspectiva
 01
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -66,4 +66,4 @@ Esses objetivos atuam como missões
 que dão propósito e direção à nossa
 vida. Sem eles, podemos nos sentir
 perdidos e sem motivação.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

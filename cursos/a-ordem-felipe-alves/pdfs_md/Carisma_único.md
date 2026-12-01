@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -37,7 +37,7 @@ mutualidade e respeito. Encorajar
 e celebrar a autenticidade nas
 interações diárias constrói laços
 mais fortes e confiáveis.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -66,7 +66,7 @@ palavras, mas todo o corpo. A expressão facial, a linguagem
 corporal e o tom de voz são ferramentas poderosas para transmitir
 sentimentos e emoções. Desafie-se a ser mais expressivo, e você
 descobrirá novas dimensões em suas interações.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -82,4 +82,4 @@ Continuamente cultivá-lo pode levar a conexões mais ricas,
 significativas e duradouras.
 ...
 03
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

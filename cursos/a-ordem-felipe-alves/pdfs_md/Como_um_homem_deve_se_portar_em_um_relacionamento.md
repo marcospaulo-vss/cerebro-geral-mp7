@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -38,7 +38,7 @@ liderar seu próprio desenvolvimento e inspirar a parceira,
 estabelecendo metas e buscando evolução contínua. Entender e
 aplicar as "linguagens do amor" é crucial.
 CRESCIMENTO MÚTUO E LIDERANÇA PESSOAL: 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -72,7 +72,7 @@ fundamentais. Manter a chama acesa e o
 interesse mútuo vivo é um esforço contínuo
 que reforça o compromisso e o amor.
 INTIMIDADE, CARINHO E SURPRESAS:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -101,4 +101,4 @@ de forma saudável e mantendo a chama do amor e do carinho. É
 um caminho contínuo de aprendizado e adaptação, onde cada
 experiência compartilhada fortalece o vínculo e enriquece a
 relação.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

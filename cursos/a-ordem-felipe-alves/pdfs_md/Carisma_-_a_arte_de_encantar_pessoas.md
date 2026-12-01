@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -38,7 +38,7 @@ expandir, de ser vista e de marcar presença.
 Carisma, a arte de
 encantar pessoas
 01
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -71,4 +71,4 @@ Seja verdadeiro consigo mesmo(a), influencie positivamente e
 conecte-se com os outros de maneira profunda, significativa e
 transformadora. Adotar o carisma é permitir-se viver e interagir
 com autenticidade, propósito e paixão.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

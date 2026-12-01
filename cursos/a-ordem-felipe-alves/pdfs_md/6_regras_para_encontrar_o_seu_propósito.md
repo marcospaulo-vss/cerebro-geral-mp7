@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -39,7 +39,7 @@ para o mundo. Seu propósito muitas vezes está ligado a fazer a diferença
 na vida dos outros. Isso pode ser através do seu trabalho, voluntariado, ou
 simplesmente sendo uma força positiva na vida das pessoas ao seu redor.
 ALÉM DO EU:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -69,4 +69,4 @@ seu propósito maior. Lembre-se, cada pequeno passo conta. E o mais
 importante: comece. Mesmo que seja devagar, o importante é não ficar
 parado.
 AÇÃO E IMPLEMENTAÇÃO:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

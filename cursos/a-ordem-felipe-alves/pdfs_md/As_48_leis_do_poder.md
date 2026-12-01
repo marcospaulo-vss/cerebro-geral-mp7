@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -37,7 +37,7 @@ A reputação é um tema central nas leis de Greene. Ele argumenta
 que a maneira como os outros percebem uma pessoa pode ter
 um impacto significativo no seu poder e influência.
 GESTÃO DE REPUTAÇÃO E IMAGEM PÚBLICA:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -70,4 +70,4 @@ poder, embora suas lições devam ser analisadas com uma reflexão ética cuidad
 poder funciona na prática, servindo como um guia para as complexas redes de
 influência e autoridade na sociedade moderna.
 CONCLUSÃO:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

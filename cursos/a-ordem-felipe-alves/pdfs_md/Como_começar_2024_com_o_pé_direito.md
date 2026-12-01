@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -38,7 +38,7 @@ familiares e amigos. Aprender a identificar e cultivar relações
 saudáveis, enquanto se afasta de relações tóxicas, é chave
 para o equilíbrio emocional e a construção de uma rede de
 apoio sólida.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -72,4 +72,4 @@ semanalmente para refletir sobre mágoas passadas e
 aprender a perdoar pode trazer paz interior e resolver conflitos
 internos. Esse processo de libertação emocional é vital para o
 bem-estar e o desenvolvimento pessoal.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

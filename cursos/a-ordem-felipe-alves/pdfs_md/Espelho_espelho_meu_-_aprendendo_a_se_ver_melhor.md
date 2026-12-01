@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -38,7 +38,7 @@ disso, a insegurança pode fazer
 a gente se isolar, aumentando a
 solidão e a sensação de que
 ninguém nos entende.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -73,4 +73,4 @@ outros. Autoestima não é só se sentir bem, é construir uma
 base firme pra uma vida feliz e completa.
 ...
 02
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -41,7 +41,7 @@ nos resultados finais, o valor da resiliência em
 face dos desafios e contratempos, e a
 necessidade de uma visão a longo prazo para a
 transformação corporal. 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -69,4 +69,4 @@ alunos a se inspirarem, e não se compararem negativamente
 com os outros.
 ...
 02
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

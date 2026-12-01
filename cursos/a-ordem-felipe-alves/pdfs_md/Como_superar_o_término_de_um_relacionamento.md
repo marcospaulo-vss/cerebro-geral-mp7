@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -32,7 +32,7 @@ para o processo de cura.
 Como superar o término
 de um relacionamento
 01
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -65,7 +65,7 @@ novas alegrias e oportunidades de conhecer pessoas. Se
 envolver em atividades que você gosta ou sempre quis
 experimentar pode trazer um novo sentido de propósito e
 alegria.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -83,4 +83,4 @@ Com tempo, paciência e esforço, é
 possível não apenas superar a dor de
 um término, mas emergir como uma
 pessoa mais forte e consciente.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

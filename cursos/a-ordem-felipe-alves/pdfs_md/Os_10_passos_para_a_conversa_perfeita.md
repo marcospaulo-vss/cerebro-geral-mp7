@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -37,7 +37,7 @@ Perguntas abertas são vitais, pois
 elas permitem uma exploração
 mais profunda dos tópicos e
 evocam respostas emocionais. 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -69,4 +69,4 @@ para interações mais significativas, enriquecedoras e, acima
 de tudo, verdadeiramente conectadas.
 ...
 02
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -39,7 +39,7 @@ esforços pode ser prejudicial para
 manter a disciplina.
 A criação e manutenção de rotinas diárias são fundamentais
 para o desenvolvimento da disciplina.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -75,4 +75,4 @@ em um período específico ou ler um
 número definido de páginas por dia.
 Metas vagas podem levar à
 procrastinação e à falta de direção.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

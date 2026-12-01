@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -38,7 +38,7 @@ A autossuficiência é destacada como um pilar do estoicismo, onde
 somos incentivados a buscar a satisfação dentro de nós mesmos,
 desenvolvendo a independência em todas as facetas da vida. 
 AUTOSSUFICIÊNCIA:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -70,7 +70,7 @@ sem ceder ao desespero ou às emoções negativas. A moderação
 nos adverte contra o desejo excessivo, promovendo a gratidão e o
 reconhecimento da abundância que já existe em nossas vidas.
 SERENIDADE:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -94,4 +94,4 @@ apresentada como um princípio final, enfatizando a
 importância de nos conectarmos com os outros com empatia
 e entendimento.
 NÃO SE PREOCUPAR COM A OPINIÃO ALHEIA:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

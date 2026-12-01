@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -41,7 +41,7 @@ pontos fortes.
 Construindo uma
 liderança poderosa
 01
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -74,4 +74,4 @@ para uma vida pessoal e profissional bem-sucedida e realizada.
 Desenvolver e praticar essas habilidades transforma não apenas
 como lideramos os outros, mas como lideramos nossas próprias
 vidas, levando a uma existência mais equilibrada e satisfatória.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

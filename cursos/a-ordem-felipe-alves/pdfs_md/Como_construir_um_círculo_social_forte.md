@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -38,7 +38,7 @@ frustração e ao descontentamento. Autêntica
 reciprocidade se baseia no entendimento 
 e respeito mútuos, e não na mera
 troca de gestos ou favores.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -69,7 +69,7 @@ TEMPO DE QUALIDADE
 E o tempo de qualidade enfatiza a necessidade de estarmos
 genuinamente presentes, imersos e atentos durante nossos
 momentos juntos. 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -94,4 +94,4 @@ onde, através de nossas interações com os outros,
 desvendamos camadas adicionais de nossa própria essência.
 ...
 03
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -38,7 +38,7 @@ Esse equilíbrio nos ajuda a lidar com os
 altos e baixos da vida com mais energia e
 visão clara do que queremos.
 MENTALIDADE:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115
 
 ---
 
@@ -67,4 +67,4 @@ masculina verdadeira, permitindo que a gente faça mais do
 que apenas existir, que a gente realmente dê nosso melhor em
 tudo que faz.
 COLOCAR EM PRÁTICA:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.115
+miguel.sena.777@gmail.com - IP: 187.20.31.115

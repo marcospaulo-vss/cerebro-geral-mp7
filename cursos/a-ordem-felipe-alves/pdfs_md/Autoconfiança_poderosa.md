@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -37,7 +37,7 @@ meramente ruído.
 Autoconfiança
 poderosa
 01
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -68,7 +68,7 @@ plenamente, mas sem deixar que elas
 nos subjuguem ou nos desviem de
 nosso caminho. 
 EMOÇÕES:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -93,4 +93,4 @@ nosso verdadeiro potencial, mas também iluminamos o
 caminho para os outros, mostrando que viver com paixão,
 propósito e autenticidade é não só possível, mas essencial.
 COMUNICAÇÃO:
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177

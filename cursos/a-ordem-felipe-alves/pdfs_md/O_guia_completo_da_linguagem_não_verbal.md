@@ -8,7 +8,7 @@ especialista: Felipe Alves
 
 ## Página 1
 
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -39,7 +39,7 @@ demais pode ser interpretado como
 nervosismo ou insegurança,
 enquanto falar mais lentamente
 pode demonstrar confiança.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
 
 ---
 
@@ -72,4 +72,4 @@ riqueza e profundidade das mensagens que transmitimos sem
 palavras. Compreender e dominar essa linguagem é essencial
 para aprimorar nossas habilidades de comunicação e estabelecer
 relações mais genuínas e eficazes.
-Miguel Sena - miguel.sena.777@gmail.com - IP: 187.20.31.177
+miguel.sena.777@gmail.com - IP: 187.20.31.177
