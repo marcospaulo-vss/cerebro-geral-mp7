@@ -69,6 +69,7 @@ Onde fica a transcrição bruta de cada um:
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
 - Joseph O'Connor (PNL): [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL]] · [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA|Consulta rápida]]
 - Daniel Goleman (Inteligência Emocional, pessoal): [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA|Consulta rápida]]
+- Felipe Alves (A Ordem, pessoal): [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL]] · [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS|Perfil]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
 ## 3. Os cérebros
@@ -92,8 +93,9 @@ Onde fica a transcrição bruta de cada um:
 | Joseph O'Connor (PNL) | Comunicação e mudança: metas bem formuladas, rapport, sentidos, estados e âncoras, estratégias e modelagem, metamodelo, modelo Milton, metáfora, redação, negociação, ressignificação | [L] | audiobook de 11,3 h, 16 capítulos + apêndices, 17 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|PNL: perfil]]; [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA\|PNL: consulta rápida]] | Base científica fraca (pistas oculares, química); não é método de venda nem de lançamento; técnicas terapêuticas não servem para lead |
 | Daniel Goleman (pessoal) | Inteligência emocional: cérebro emocional e sequestro, autoconsciência, raiva, ansiedade e tristeza, motivação e fluxo, empatia, casamento, trabalho, saúde, família, trauma, temperamento, educação emocional | [L] | audiobook em 2 vídeos (~138 mil palavras), 16 capítulos + apêndices, 18 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|Goleman: perfil]]; [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA\|Goleman: consulta rápida]] | Ciência de 1995 com partes revistas; "QE > QI" é exagero; não é terapia |
 | Pablo Marçal (pessoal) | Família, identidade e networking | [P] | 98 aulas (16 h), 11 frameworks, 2 notas | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|Pablo: perfil]] | Dados de resultado; só os frameworks 07 a 11 servem a trabalho, como hipótese |
+| Felipe Alves (pessoal) | Mentalidade, estoicismo, disciplina, carisma, linguagem não verbal, relacionamentos, shape natural e resenha de livros | [P] | 49 vídeos (24,9 h) + 23 PDFs (em transcrição/estudo) | [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS\|Felipe Alves: perfil]] | Foco pessoal; não substitui avaliação médica/psicológica |
 
-**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo, Pablo Marçal e Daniel Goleman não entram em tarefa de trabalho, a não ser que você peça.
+**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo, Pablo Marçal, Daniel Goleman e Felipe Alves não entram em tarefa de trabalho, a não ser que você peça.
 
 Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa-de-valor]].
 

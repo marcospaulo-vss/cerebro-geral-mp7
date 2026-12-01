@@ -61,6 +61,7 @@ Fora das tarefas de trabalho. São temas ou conteúdos de vida, sem regra de dec
 | Raique Carmelo | Pregações: propósito, presença, fé | [[cerebros_referencias/Raique_Carmelo/PERFIL_E_FRAMEWORKS\|dossiê]] | Leitura por amostra de 4 das 108 pregações |
 | Daniel Goleman (Inteligência Emocional) | Me entender: raiva, ansiedade, tristeza, autoconsciência, motivação, empatia, brigas de casal, família, trauma e temperamento | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL#Decisões\|Decisões]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA\|consulta]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|perfil]] | Livro de 1995: "QE vale mais que QI" é exagero; não substitui terapia ([[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/frameworks/07-riscos-e-limites\|limites]]) |
 | Pablo Marçal | Família, identidade e networking | [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL#Decisões\|Decisões]] · [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|perfil]] | Só os frameworks 07 a 11, de networking, entram em trabalho, se pedido. Foram escritos antes da transcrição: são hipótese até conferir |
+| Felipe Alves (*A Ordem*) | Mentalidade, estoicismo, disciplina, carisma, linguagem não verbal, relacionamentos, shape natural e resenhas de livros | [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS\|perfil]] | Cérebro pessoal em transcrição/estudo (49 vídeos + 23 PDFs) |
 
 ## Cérebro novo
 

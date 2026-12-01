@@ -37,6 +37,7 @@ mindmap
       Raique Carmelo
       Pablo Marçal
       Daniel Goleman Inteligência Emocional
+      Felipe Alves A Ordem
 ```
 
 ## Cérebros
@@ -60,6 +61,7 @@ mindmap
 | Pessoal: pregações | Raique_Carmelo | sem mapa | [[cerebros_referencias/Raique_Carmelo/PERFIL_E_FRAMEWORKS\|dossiê]] | — |
 | Pessoal: inteligência emocional e autoconhecimento | Daniel_Goleman_Inteligencia_Emocional | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 | Pessoal: família e networking | Pablo_Marcal | [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas\|canvas]] | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|perfil]] | — |
+| Pessoal: mentalidade, carisma, disciplina e relacionamentos | Felipe_Alves | [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL\|mapa]] | [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS\|perfil]] | — |
 
 ## Pontes entre os cérebros
 
