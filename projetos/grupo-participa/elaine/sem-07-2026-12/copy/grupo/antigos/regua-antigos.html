@@ -1,0 +1,164 @@
+<title>Régua dos grupos antigos · Seminário 07/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,900&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: faixa de abertura em caixa alta + linha do tempo de 01/12 a 09/12, cada dia com o motivo à esquerda e a mensagem como chega no grupo à direita */
+:root{
+  --bg:#161616; --sup:#1f1f1f; --sup2:#262626; --linha:#333; --fg:#f4f1ec; --mudo:#a39d94;
+  --lar:#E8832A; --lar2:#f3a35e; --verm:#DE4438; --wa:#0b2b23; --wa2:#123a30;
+  --disp:"Archivo","Arial Black",system-ui,sans-serif; --txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--txt);font-size:15px;line-height:1.55}
+.w{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem);padding-bottom:2rem;background:radial-gradient(70% 140% at 0% 0%,rgba(232,131,42,.28),transparent 60%),var(--bg);border-bottom:1px solid var(--linha)}
+.hero .w{padding-block:0}
+.eb{font-family:var(--disp);font-weight:700;font-stretch:125%;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--lar2)}
+h1{font-family:var(--disp);font-weight:900;font-stretch:125%;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;font-size:clamp(34px,6vw,64px);margin:.35em 0 .3em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--lar)}
+.lead{max-width:68ch;color:#d9d3ca;font-size:16px;margin:0}
+.fx{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ch{border:1px solid var(--linha);background:var(--sup);border-radius:999px;padding:6px 14px;font-size:13px;color:#e6e0d7}
+.ch b{color:var(--lar2);font-weight:600}
+h2{font-family:var(--disp);font-weight:900;font-stretch:125%;text-transform:uppercase;letter-spacing:-.01em;font-size:22px;margin:40px 0 14px}
+.regras{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.regras div{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:14px 16px;font-size:14px;min-width:0}
+.regras b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.06em;color:var(--lar2);margin-bottom:6px}
+.dias{display:grid;gap:18px}
+.dia{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,360px);gap:22px;background:var(--sup);border:1px solid var(--linha);border-radius:18px;padding:20px 22px;align-items:start}
+.dia.ev{border-color:rgba(232,131,42,.55);box-shadow:0 0 0 1px rgba(232,131,42,.25) inset}
+.dt{font-family:var(--disp);font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:1}
+.dt .d{font-size:36px;letter-spacing:-.03em}
+.dt .s{display:block;font-size:12px;letter-spacing:.08em;color:var(--mudo);margin-top:6px}
+.dt .h{display:inline-block;margin-top:12px;font-family:var(--txt);font-weight:600;font-size:13px;background:var(--lar);color:#161616;border-radius:8px;padding:3px 9px;font-variant-numeric:tabular-nums}
+.dt .c{display:block;margin-top:8px;font-family:var(--txt);font-weight:500;font-size:12px;color:var(--mudo);letter-spacing:0;text-transform:none}
+.mv{min-width:0;display:grid;gap:10px;align-content:start}
+.mv h3{margin:0;font-family:var(--disp);font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:18px;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.mv h3 i{font-style:normal;color:var(--verm)}
+.tag{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:600;color:var(--lar2);text-transform:uppercase;letter-spacing:.05em}
+.mv dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px}
+.mv dt{color:var(--mudo)}
+.mv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.fonte{font-size:12.5px;color:var(--mudo);border-left:2px solid var(--linha);padding-left:10px}
+.zap{background:var(--wa);border-radius:14px;padding:12px;min-width:0}
+.bol{background:var(--wa2);border-radius:10px 10px 10px 2px;padding:10px 12px 8px;font-size:14.2px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;color:#e9f3ef}
+.bol a{color:#7fd3ff;text-decoration:none}
+.bol .hr{display:block;text-align:right;font-size:11px;color:#9cc2b6;margin-top:4px}
+.copiar{margin-top:8px;width:100%;border:1px solid rgba(232,131,42,.6);background:transparent;color:var(--lar2);font:600 13px var(--txt);border-radius:10px;padding:8px;cursor:pointer}
+.copiar:hover,.copiar:focus-visible{background:rgba(232,131,42,.12);outline:none}
+.pend{display:grid;gap:8px;padding-left:18px;margin:0}
+.pend li{font-size:14.5px}
+.rod{margin-top:34px;font-size:12.5px;color:var(--mudo)}
+@media (max-width:900px){.dia{grid-template-columns:1fr}.dt .d{font-size:30px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="hero"><div class="w">
+  <div class="eb">Seminário de Estruturação Patrimonial da Família · grupos antigos</div>
+  <h1>Régua dos <em>grupos antigos</em></h1>
+  <p class="lead">Uma mensagem por dia, de hoje até a terceira noite, para quem está nos grupos dos eventos antigos da Dra. Elaine e ainda não se inscreveu. Cada mensagem tem um motivo tirado do conteúdo do dia (vídeo, live ou encontro) e uma só ação: fazer a inscrição na página.</p>
+  <div class="fx">
+    <span class="ch"><b>9</b> mensagens</span>
+    <span class="ch">01/12 a <b>09/12</b></span>
+    <span class="ch">Voz: <b>Dra. Elaine, 1ª pessoa</b></span>
+    <span class="ch">Ação: <b>inscrição em guardioesdolegado.com.br/ak1</b></span>
+    <span class="ch">Status: <b>em revisão</b></span>
+  </div>
+</div></header>
+
+<main class="w">
+  <h2>Como a régua funciona</h2>
+  <div class="regras">
+    <div><b>Público</b>Grupos antigos dos eventos da Dra. Elaine (seminário de setembro e ATM de outubro). Só mensagem: nada de trocar nome, descrição ou foto.</div>
+    <div><b>Uma ação</b>Todas levam à página de inscrição por um link curto próprio, para medir cliques e inscrições de cada dia.</div>
+    <div><b>Link no topo</b>O link fica antes do "ver mais" do WhatsApp, logo depois da primeira frase.</div>
+    <div><b>Fonte</b>Cada motivo vem dos roteiros do vídeo, da live ou do encontro do dia. Sem oferta e sem preço.</div>
+  </div>
+
+  <h2>As mensagens</h2>
+  <div class="dias" id="dias"></div>
+
+  <h2>Antes de agendar</h2>
+  <ol class="pend">
+    <li>Você aprova ou ajusta as copies.</li>
+    <li>Eu crio os 9 links curtos no Switchy (com utm de grupo antigo), as linhas na aba GRUPO da planilha e um documento por mensagem no Drive.</li>
+    <li>Confirmar os grupos antigos e o número que envia em cada um, no SendFlow.</li>
+    <li>Live 3 (02/12) e vídeos ainda estão como "a confirmar" na aba LIVES: se a data mudar, a mensagem do dia muda junto.</li>
+    <li>Teste no grupo de contingência antes de cada envio, como sempre.</li>
+  </ol>
+  <p class="rod">Projeto sem-07-2026-12 · régua preparada em 01/12/2026 · os links curtos ainda não existem: eles são criados depois da aprovação.</p>
+</main>
+
+<script>
+var L='o.guardioesdolegado.com.br/';
+var M=[
+ {d:'01/12',s:'terça',h:'17h00',c:'GA1',t:'Vídeo 2 · Inventário',ev:0,
+  ti:'Depois que o inventário começa, <i>não tem volta</i>',
+  mot:'O inventário trava a vida da família no dia seguinte, e só dá para evitar antes.',
+  fon:'Vídeo 2 (01/12): "Depois que ele começa, não tem mais volta" e o dia seguinte com a conta bloqueada.',
+  slug:'depois-nao-tem-volta-g',
+  txt:'*Depois que o inventário começa, não tem volta.*\n\nAqui é a Dra. Elaine. Na segunda, 07/12, começa o meu Seminário de Estruturação Patrimonial da Família. Faça a sua inscrição:\n👉 {L}\n\nNo dia seguinte, a conta do banco fica bloqueada, o apartamento não pode ser vendido e as contas continuam chegando. No Seminário eu mostro a única hora em que dá para evitar isso: antes.'},
+ {d:'02/12',s:'quarta',h:'11h00',c:'GA2',t:'Live 3 · hoje 19h30',ev:0,
+  ti:'"Isso eu já resolvi" é a frase <i>mais perigosa</i>',
+  mot:'Quem acha que já resolveu (testamento, doação, seguro) descobre que a família passa pelo inventário do mesmo jeito.',
+  fon:'Live 3 (02/12): "A frase mais perigosa que eu escuto no escritório é: isso eu já resolvi."',
+  slug:'isso-eu-ja-resolvi-g',
+  txt:'*"Isso eu já resolvi." É a frase mais perigosa que eu escuto no escritório.*\n\nHoje, às 19h30, eu mostro ferramenta por ferramenta. Quem se inscreve no Seminário recebe o acesso:\n👉 {L}\n\nTestamento, imóvel no nome dos filhos, seguro de vida, previdência: muita gente que acha que fez tudo certo vai deixar a família passando pelo inventário do mesmo jeito.'},
+ {d:'03/12',s:'quinta',h:'11h00',c:'GA3',t:'Vídeo 3 · A conversa antes da virada',ev:0,
+  ti:'Quem paga pelo silêncio <i>não é quem ficou calado</i>',
+  mot:'No Natal a família se reúne e ninguém fala do patrimônio; cada um imagina uma coisa e todos descobrem no pior dia.',
+  fon:'Vídeo 3 (03/12): "Quem paga não é quem ficou calado" e "todo mundo vai descobrir isso no mesmo dia. No pior dia".',
+  slug:'quem-paga-g',
+  txt:'*Quem paga pelo silêncio não é quem ficou calado.*\n\nNa segunda, 07/12, começa o meu Seminário de Estruturação Patrimonial da Família. Inscreva-se:\n👉 {L}\n\nNo Natal a família vai estar reunida, e quase ninguém fala do que vai acontecer com o patrimônio. Um filho acha que a casa fica com ele, o outro quer vender e dividir. Todo mundo descobre a verdade no mesmo dia. No pior dia.'},
+ {d:'04/12',s:'sexta',h:'11h00',c:'GA4',t:'Faltam 3 · as três noites',ev:0,
+  ti:'Três noites para a sua família <i>não passar pelo inventário</i>',
+  mot:'Mostrar o que a pessoa leva de cada noite, com os temas.',
+  fon:'Aba LIVES: temas dos encontros de 07, 08 e 09/12, 19h30, no YouTube.',
+  slug:'tres-noites-g',
+  txt:'*Três noites para a sua família não passar pelo inventário.*\n\nSegunda, terça e quarta, 07, 08 e 09/12, às 19h30, no YouTube. Faça a sua inscrição:\n👉 {L}\n\n1. Será que a sua família precisa de estruturação patrimonial?\n2. Como evitar o inventário e proteger o patrimônio da sua família\n3. A ferramenta que protege o seu patrimônio de vez'},
+ {d:'05/12',s:'sábado',h:'10h00',c:'GA5',t:'Faltam 2 · o número no papel',ev:0,
+  ti:'Quanto vai custar o inventário <i>da sua família?</i>',
+  mot:'Na primeira noite a pessoa sai com o custo do inventário da família anotado no papel.',
+  fon:'Roteiro do 1º encontro: "a pessoa sai com um número anotado no papel, o custo do inventário da família dela".',
+  slug:'quanto-custa-g',
+  txt:'*Quanto vai custar o inventário da sua família?*\n\nNa primeira noite do meu Seminário, segunda, 07/12, às 19h30, você sai com esse número anotado no papel. Faça a inscrição:\n👉 {L}\n\nA maioria das famílias nunca fez essa conta. Separe papel e caneta.'},
+ {d:'06/12',s:'domingo',h:'18h00',c:'GA6',t:'Faltam 1 · chame quem decide',ev:0,
+  ti:'Amanhã começa. <i>Chame quem decide com você</i>',
+  mot:'Decisão sobre o patrimônio é da família: assistir junto com quem decide.',
+  fon:'Combinados dos encontros: "Chame quem decide com você para assistir junto".',
+  slug:'quem-decide-g',
+  txt:'*Amanhã, às 19h30, começa o meu Seminário.*\n\nChame quem decide com você para assistir junto: marido, esposa, filhos. Ainda dá tempo de se inscrever:\n👉 {L}\n\nSão três noites sobre o que acontece com o patrimônio da sua família e como evitar o inventário.'},
+ {d:'07/12',s:'segunda',h:'11h00',c:'GA7',t:'1º encontro · hoje',ev:1,
+  ti:'Hoje: será que a sua família precisa de <i>estruturação patrimonial?</i>',
+  mot:'Primeira noite: o tamanho do problema e o custo do inventário da família.',
+  fon:'Aba LIVES e combinados: "Assista pela TV ou pelo computador: tem tela, exemplo e número".',
+  slug:'primeira-noite-g',
+  txt:'*Hoje, às 19h30: será que a sua família precisa de estruturação patrimonial?*\n\nÉ a primeira noite do meu Seminário. A inscrição ainda está aberta:\n👉 {L}\n\nAssista pela TV ou pelo computador: tem tela, exemplo e número.'},
+ {d:'08/12',s:'terça',h:'11h00',c:'GA8',t:'2º encontro · hoje',ev:1,
+  ti:'Evitar o inventário <i>sem perder o controle de nada</i>',
+  mot:'Segunda noite: dá para evitar o inventário sem abrir mão do controle.',
+  fon:'Roteiro do 2º encontro: "dá para evitar o inventário sem perder o controle de nada".',
+  slug:'sem-perder-controle-g',
+  txt:'*Hoje eu mostro como evitar o inventário sem perder o controle de nada.*\n\nSegunda noite do meu Seminário, às 19h30. Se você não estava ontem, ainda dá tempo de entrar:\n👉 {L}'},
+ {d:'09/12',s:'quarta',h:'11h00',c:'GA9',t:'3º encontro · hoje',ev:1,
+  ti:'Hoje é a noite <i>mais importante</i> das três',
+  mot:'Terceira noite: a ferramenta que protege o patrimônio de vez e como começar.',
+  fon:'Roteiro do 3º encontro: "a terceira noite. A mais importante das três". Sem oferta nem preço na mensagem.',
+  slug:'noite-mais-importante-g',
+  txt:'*Hoje é a noite mais importante das três.*\n\nÀs 19h30 eu mostro a ferramenta que protege o patrimônio da sua família de vez, e como começar. Inscrição:\n👉 {L}'}
+];
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function wa(s){return esc(s).replace(/\*([^*\n]+)\*/g,'<b>$1</b>').replace(/(o\.guardioesdolegado\.com\.br\/[a-z0-9-]+)/g,'<a href="https://$1" target="_blank" rel="noopener">$1</a>')}
+var box=document.getElementById('dias');
+M.forEach(function(m,i){var tx=m.txt.replace('{L}',L+m.slug);var el=document.createElement('section');el.className='dia'+(m.ev?' ev':'');
+ el.innerHTML='<div class="dt"><span class="d">'+m.d+'</span><span class="s">'+m.s+'</span><span class="h">'+m.h+'</span><span class="c">'+m.c+' · '+esc(m.t)+'</span></div>'+
+ '<div class="mv"><span class="tag">Motivo</span><h3>'+m.ti+'</h3><dl><dt>Por quê</dt><dd>'+esc(m.mot)+'</dd><dt>Ação</dt><dd>Inscrever-se na página</dd><dt>Link</dt><dd>'+esc(L+m.slug)+' → guardioesdolegado.com.br/ak1</dd><dt>Tamanho</dt><dd>'+tx.length+' caracteres</dd></dl><div class="fonte">Fonte: '+esc(m.fon)+'</div></div>'+
+ '<div class="zap"><div class="bol">'+wa(tx)+'<span class="hr">'+m.h.replace('h',':')+'</span></div><button class="copiar" type="button" id="cp'+i+'">Copiar texto</button></div>';
+ box.appendChild(el);
+ el.querySelector('.copiar').addEventListener('click',function(e){var b=e.currentTarget;var ok=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar texto'},1500)};
+  try{navigator.clipboard.writeText(tx).then(ok,function(){sel(el)})}catch(x){sel(el)}});
+});
+function sel(el){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)}
+</script>
