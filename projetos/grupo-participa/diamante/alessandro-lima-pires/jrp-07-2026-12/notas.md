@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: jrp-07-2026-12
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 ---
 
 # Notas · JRP dezembro/2026
@@ -58,3 +58,4 @@ atualizado: 2026-11-30
 | 30/11 15h10 | Grupo | Live 03 (pedido do MP, link https://www.youtube.com/watch?v=WOqsalnAvl8): 3 mensagens AGENDADAS no SendFlow, grupo "Jornada da Revolução Patrimonial #1" (199 participantes), mesma conta que o time usou em 26/11, velocidade lenta: 15h30 "é hoje" (QnK5b44IuyR8uDCZKBox), 18h30 "daqui a pouco" (WhoSFAXHuDtecifGKyhy), 19h30 "ao vivo" (reEHvbyGwZGl45AMhdTj). Todas dizem live de aquecimento; link nas 2 primeiras linhas. Sem teste: o ALP não tem grupo de teste | AGENDADO |
 | 30/11 15h12 | E-mail | Live 03: campanha 105 "LIVE 03 · FALTA 1 HORA" (msg 80) AGENDADA 30/11 18h30 e 106 "LIVE 03 · AO VIVO" (msg 81) AGENDADA 30/11 19h30, lista 6, remetente contato@alimapires.com.br. Conferido status 1 e horário. Testes enviados ao MP. HTML em copy/email/html/live03_*.html (utm_medium=live03) | AGENDADO |
 | 30/11 15h12 | API | Copy dos templates live03_falta1h_u1 e live03_aovivo_u1 (Utilidade, "live de aquecimento") enviada ao MP no chat; ele submete e dispara no ManyChat | PENDENTE |
+| 01/12 | API | MP: todos os templates novos (live02/03 falta1h e aovivo, acesso_grupo) aprovaram como **Marketing**; só a `insc_u3` (inscrição confirmada) passou como Utilidade. Proposta: usar a u3 como "porta" de todo envio (o conteúdo vai na resposta do Ver detalhes, em sessão, sem custo de template) | PENDENTE |
