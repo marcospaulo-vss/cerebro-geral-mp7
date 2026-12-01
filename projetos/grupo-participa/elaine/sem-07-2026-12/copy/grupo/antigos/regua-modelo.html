@@ -1,0 +1,184 @@
+<title>Régua dos grupos antigos · Seminário 07/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: cabeçalho com o logo do Seminário + um bloco por dia: data e motivo, a arte (foto ou GIF, 4:5, padrão do Instagram) e a legenda como chega no WhatsApp */
+@font-face{font-family:"Neuetra";src:url(%%N4%%) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Neuetra";src:url(%%N7%%) format("woff2");font-weight:700 900;font-display:swap}
+:root{
+  --bg:#0e151c; --sup:#151e27; --sup2:#1c2732; --linha:#2a3744; --fg:#f0f0ef; --mudo:#9aa6b2;
+  --lar:#ee7d31; --lar2:#f79414; --navy:#141c26; --creme:#f3efe8; --wa:#0b2b23; --wa2:#123a30;
+  --f:"Neuetra",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--f);font-size:15px;line-height:1.55}
+.w{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:26px 64px}
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem);padding-bottom:1.8rem;background:radial-gradient(60% 140% at 0% 0%,rgba(238,125,49,.25),transparent 60%),var(--bg);border-bottom:1px solid var(--linha)}
+.hero .w{padding-block:0}
+.logo{display:block;height:56px;width:auto;margin-bottom:16px}
+h1{font-weight:700;letter-spacing:-.02em;line-height:1.02;font-size:clamp(30px,5vw,54px);margin:0 0 .35em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--lar)}
+.lead{max-width:70ch;color:#c9d1d9;margin:0}
+.fx{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ch{border:1px solid var(--linha);background:var(--sup);border-radius:999px;padding:5px 13px;font-size:13px;color:#dfe5ea}
+.ch b{color:var(--lar2);font-weight:700}
+h2{font-weight:700;font-size:22px;margin:38px 0 14px}
+.regras{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.regras div{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:14px 16px;font-size:14px;min-width:0}
+.regras b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--lar2);margin-bottom:6px}
+.dias{display:grid;gap:18px}
+.dia{display:grid;grid-template-columns:200px minmax(0,320px) minmax(0,1fr);gap:22px;background:var(--sup);border:1px solid var(--linha);border-radius:18px;padding:20px;align-items:start}
+.dia.ev{border-color:rgba(238,125,49,.6)}
+.dt .d{display:block;font-weight:700;font-size:34px;letter-spacing:-.03em;line-height:1}
+.dt .s{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mudo);margin-top:6px}
+.dt .h{display:inline-block;margin-top:10px;font-weight:700;font-size:13px;background:var(--lar);color:#10181f;border-radius:7px;padding:3px 9px;font-variant-numeric:tabular-nums}
+.dt .fm{display:inline-block;margin:10px 0 0 6px;font-size:12px;border:1px solid var(--linha);border-radius:7px;padding:2px 8px;color:#dfe5ea}
+.dt .c{display:block;margin-top:12px;font-size:13px;color:#dfe5ea}
+.dt .fonte{display:block;margin-top:10px;font-size:12px;color:var(--mudo);border-left:2px solid var(--linha);padding-left:9px}
+.leg{min-width:0;display:grid;gap:8px}
+.leg h3{margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lar2)}
+.zap{background:var(--wa);border-radius:14px;padding:12px}
+.bol{background:var(--wa2);border-radius:10px 10px 10px 2px;padding:10px 12px 8px;font-size:14.2px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;color:#e9f3ef;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.bol a{color:#7fd3ff;text-decoration:none}
+.bol .hr{display:block;text-align:right;font-size:11px;color:#9cc2b6;margin-top:4px}
+.bts{display:flex;gap:8px;flex-wrap:wrap}
+.bt{border:1px solid rgba(238,125,49,.65);background:transparent;color:var(--lar2);font:700 13px var(--f);border-radius:10px;padding:8px 12px;cursor:pointer}
+.bt:hover,.bt:focus-visible{background:rgba(238,125,49,.14);outline:none}
+/* ---------- artes (4:5, escala pela largura) ---------- */
+.art{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:10px;background:var(--navy);color:#fff;container-type:inline-size;font-family:var(--f)}
+.art img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art .som{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,21,28,.05) 25%,rgba(14,21,28,.78) 58%,rgba(14,21,28,.96) 100%)}
+.art .simb{position:absolute;top:6cqw;right:7cqw;width:13cqw}
+.art .rod{position:absolute;left:7cqw;right:7cqw;bottom:5cqw;display:flex;justify-content:space-between;font-size:2.9cqw;line-height:1.15;text-transform:uppercase;letter-spacing:.01em}
+.art .rod b{font-weight:700;display:block}
+.art .rod .r{text-align:right}
+.art .tx{position:absolute;left:8cqw;right:8cqw;bottom:20cqw;text-align:center}
+.art .fr{font-size:5.4cqw;line-height:1.12;letter-spacing:-.01em}
+.art .g{margin-top:2.4cqw;font-weight:700;font-size:7.4cqw;line-height:1.02;text-transform:uppercase;color:var(--lar);letter-spacing:-.01em;text-wrap:balance}
+.art .cta{position:absolute;left:0;right:0;bottom:13cqw;text-align:center;font-weight:700;font-size:3.2cqw;letter-spacing:.32em;text-transform:uppercase}
+.art .cta i{font-style:normal;color:var(--lar)}
+/* ingresso */
+.art.ing .ft{position:absolute;left:7cqw;right:7cqw;top:5cqw;height:38cqw;border-radius:3cqw;overflow:hidden}
+.art.ing .ft img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.art.ing .tk{position:absolute;left:7cqw;right:7cqw;top:43cqw;background:var(--creme);color:#1d232b;border-radius:0 0 3cqw 3cqw;padding:4cqw 5cqw 3.4cqw}
+.art.ing .tk .hd{display:flex;justify-content:space-between;align-items:flex-start}
+.art.ing .tk .hd img{width:34cqw}
+.art.ing .tk .nl{text-align:right;font-weight:700;line-height:1}.art.ing .tk .nl small{display:block;font-size:2.4cqw;letter-spacing:.2em}.art.ing .tk .nl b{font-size:7cqw}
+.art.ing .l1{margin-top:3cqw;font-size:3.9cqw;line-height:1.1}
+.art.ing .l2{font-size:5cqw;font-weight:700;line-height:1.08;margin-top:1cqw}
+.art.ing .row{display:flex;gap:7cqw;margin-top:3cqw;border-top:1px solid #1d232b;padding-top:2.5cqw}
+.art.ing .row small{display:block;font-size:2.2cqw;letter-spacing:.2em;color:#6b7480;font-weight:700}
+.art.ing .row b{font-size:4.4cqw;font-weight:700}.art.ing .row b.o{color:var(--lar)}
+.art.ing .pe{display:flex;justify-content:space-between;align-items:baseline;gap:2cqw;margin-top:3cqw;border-top:1.5px dashed #9aa3ad;padding-top:3cqw}
+.art.ing .pe span{font-size:2.3cqw;letter-spacing:.16em;font-weight:700}
+.art.ing .pe b{color:var(--lar);font-size:3.8cqw;white-space:nowrap;font-weight:700}
+/* laranja */
+.art.lar{background:var(--lar)}
+.art.lar .ft{position:absolute;left:7cqw;right:7cqw;top:6cqw;height:36cqw;overflow:hidden}
+.art.lar .ft img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.art.lar .lg{position:absolute;left:7cqw;top:47cqw;width:58cqw}
+.art.lar .ds{position:absolute;left:7cqw;right:7cqw;top:68cqw;display:flex;gap:2cqw;align-items:center}
+.art.lar .ds div{background:var(--navy);padding:2cqw 2.4cqw;text-align:center;line-height:1}
+.art.lar .ds small{display:block;color:var(--lar);font-size:2.6cqw;letter-spacing:.2em;font-weight:700}
+.art.lar .ds b{font-size:9cqw;font-weight:700}
+.art.lar .ds .tn{background:none;text-align:left;padding-left:2cqw}.art.lar .ds .tn small{color:#fff}.art.lar .ds .tn b{color:var(--navy);font-size:7.6cqw}
+.art.lar .cta2{position:absolute;left:7cqw;right:7cqw;top:94cqw;font-size:4.6cqw}.art.lar .cta2 b{color:var(--navy);font-weight:700}
+.art.lar .rod{color:#fff}
+.art.fin .tt{position:absolute;left:9cqw;right:9cqw;top:30cqw}
+.art.fin .tt .a{font-size:8.6cqw;line-height:1.05;letter-spacing:-.02em}
+.art.fin .tt .b{font-size:8.6cqw;line-height:1.05;font-weight:700;letter-spacing:-.02em;color:var(--navy)}
+.art.fin .tt .c{margin-top:6cqw;font-size:5cqw;line-height:1.25;color:#fff}
+.art.fin .hh{position:absolute;left:9cqw;top:86cqw;font-weight:700;font-size:13cqw;letter-spacing:-.03em;color:var(--navy)}
+/* gif: conta */
+.art.cont .tt{position:absolute;left:9cqw;right:9cqw;top:18cqw}
+.art.cont .a{font-size:7.4cqw;line-height:1.08;letter-spacing:-.02em}
+.art.cont .b{font-size:7.4cqw;line-height:1.08;color:var(--lar);letter-spacing:-.02em}
+.art.cont .num{position:absolute;left:9cqw;right:9cqw;top:50cqw;font-weight:700;font-size:15cqw;letter-spacing:-.03em;font-variant-numeric:tabular-nums;filter:blur(1.1cqw)}
+.art.cont .num:after{content:"";display:inline-block;width:1.2cqw;height:12cqw;background:var(--lar);margin-left:2cqw;vertical-align:-1cqw;animation:pisca 1s steps(1) infinite}
+.art.cont .pp{position:absolute;left:9cqw;right:9cqw;top:74cqw;font-size:4.6cqw;line-height:1.25;color:#dfe5ea}
+.art.cont .pp b{color:#fff}
+/* gif: amanhã */
+.art.am .som{background:linear-gradient(180deg,rgba(14,21,28,.1) 20%,rgba(14,21,28,.85) 62%,rgba(14,21,28,.97))}
+.art.am .tt{position:absolute;left:8cqw;right:8cqw;top:60cqw}
+.art.am .am{font-weight:700;font-size:14cqw;letter-spacing:-.04em;line-height:.9;text-transform:uppercase}
+.art.am .hr2{display:flex;align-items:center;gap:3cqw;font-weight:700;font-size:9cqw;color:var(--lar);margin-top:1.5cqw}
+.art.am .hr2 i{width:3.4cqw;height:3.4cqw;border-radius:50%;background:var(--lar);animation:pulsa 1.4s ease-in-out infinite}
+.art.am .q{margin-top:3cqw;font-size:4.6cqw;line-height:1.2}
+/* cartaz */
+.art.car .tt{position:absolute;left:7cqw;right:7cqw;top:42cqw}
+.art.car .tt img{width:56cqw}
+.art.car .hj{margin-top:4cqw;font-weight:700;font-size:16cqw;letter-spacing:-.04em;line-height:.85;color:var(--lar)}
+.art.car .nn{margin-top:2.4cqw;font-weight:700;font-size:5.2cqw;letter-spacing:.24em}
+.art.car .hh{font-weight:700;font-size:5.2cqw;letter-spacing:.2em;color:var(--lar)}
+.art.car .cc{margin-top:3cqw;font-size:4.8cqw}.art.car .cc i{font-style:normal;color:var(--lar)}
+.selo{position:absolute;top:3cqw;left:3cqw;background:rgba(14,21,28,.75);border:1px solid rgba(255,255,255,.25);color:#fff;font:700 2.8cqw var(--f);letter-spacing:.12em;padding:1cqw 2cqw;border-radius:2cqw}
+@keyframes pisca{50%{opacity:0}}
+@keyframes pulsa{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.pend{display:grid;gap:8px;padding-left:18px;margin:0}
+.rod2{margin-top:30px;font-size:12.5px;color:var(--mudo)}
+@media (max-width:980px){.dia{grid-template-columns:minmax(0,1fr) minmax(0,320px)}.dia .dt{grid-column:1/-1}}
+@media (max-width:640px){.dia{grid-template-columns:1fr}}
+</style>
+
+<header class="hero"><div class="w">
+  <img class="logo" src="%%LOGO%%" alt="Seminário de Estruturação Patrimonial">
+  <h1>Régua dos <em>grupos antigos</em></h1>
+  <p class="lead">Uma mensagem por dia, de hoje até a terceira noite, para quem está nos grupos dos eventos antigos da Dra. Elaine e ainda não se inscreveu. A peça principal é uma arte (foto ou GIF) no padrão do Instagram do Seminário, com a legenda logo abaixo. Uma só ação em todas: garantir a vaga pelo link dos grupos antigos.</p>
+  <div class="fx">
+    <span class="ch"><b>9</b> mensagens</span>
+    <span class="ch">01/12 a <b>09/12</b></span>
+    <span class="ch"><b>7</b> fotos e <b>2</b> GIFs, sem vídeo e sem áudio</span>
+    <span class="ch">Link: <b>%%LINK%%</b></span>
+    <span class="ch">Status: <b>em revisão</b></span>
+  </div>
+</div></header>
+
+<main class="w">
+  <h2>Como a régua funciona</h2>
+  <div class="regras">
+    <div><b>Público</b>Grupos antigos dos eventos da Dra. Elaine. Só mensagem: nada de trocar nome, descrição ou foto.</div>
+    <div><b>Formato</b>Arte 4:5 (foto ou GIF) com a legenda junto. A arte segue o Instagram: foto da Elaine, frase em branco, gancho em laranja e o rodapé com os dois nomes.</div>
+    <div><b>Uma ação</b>Garantir a vaga pelo link dos grupos antigos, que leva à página de inscrição e mede cliques e inscrições desses grupos.</div>
+    <div><b>Fonte</b>Cada motivo vem do roteiro do conteúdo do dia (live, vídeo ou noite do Seminário). Sem oferta e sem preço.</div>
+  </div>
+
+  <h2>As mensagens</h2>
+  <div class="dias" id="dias"></div>
+
+  <h2>Antes de agendar</h2>
+  <ol class="pend">
+    <li>Você aprova ou ajusta as artes e as legendas.</li>
+    <li>Eu gero as artes finais (JPG 1080 × 1350 e os 2 GIFs), subo no Drive e coloco as 9 linhas na aba GRUPO, com um documento de copy por mensagem.</li>
+    <li>Confirmar quais grupos antigos e qual número envia em cada um, no SendFlow.</li>
+    <li>A live 3 (02/12) está "a confirmar" na aba LIVES: se mudar, a peça do dia muda junto.</li>
+    <li>Teste no grupo de contingência antes de cada envio.</li>
+  </ol>
+  <p class="rod2">Projeto sem-07-2026-12 · régua de 01/12/2026 · as artes desta página são a prévia; as finais saem em 1080 × 1350.</p>
+</main>
+
+<script>
+var FO=%%FOTOS%%, M=%%MSGS%%, SIMB="%%SIMB%%", LOGO="%%LOGO%%";
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function wa(s){return esc(s).replace(/\*([^*\n]+)\*/g,'<b>$1</b>').replace(/(o\.guardioesdolegado\.com\.br\/[a-z0-9-]+)/g,'<a href="https://$1" target="_blank" rel="noopener">$1</a>')}
+var ROD='<div class="rod"><div><b>Elaine</b>Montenegro</div><div class="r"><b>Estruturação</b>Patrimonial da família</div></div>';
+function arte(a,m){var g=m.fmt=='GIF'?'<span class="selo">GIF</span>':'';
+ if(a.t=='foto')return '<div class="art"><img class="bg" alt="" src="'+FO[a.f]+'"><div class="som"></div><img class="simb" alt="" src="'+SIMB+'"><div class="tx"><div class="fr">'+esc(a.fr)+'</div><div class="g">'+esc(a.g)+'</div></div><div class="cta">Link <i>abaixo</i> ›</div>'+ROD+'</div>';
+ if(a.t=='ingresso')return '<div class="art ing"><div class="ft"><img alt="" src="'+FO[a.f]+'"></div><div class="tk"><div class="hd"><img alt="Seminário de Estruturação Patrimonial" src="'+LOGO.replace('data:','data:')+'" style="filter:invert(1) brightness(.25)"><div class="nl"><small>LIVE</small><b>'+a.n+'</b></div></div><div class="l1">'+esc(a.l1)+'</div><div class="l2">'+esc(a.l2)+'</div><div class="row"><div><small>DATA</small><b class="o">'+a.dia+'</b></div><div><small>HORA</small><b>19H30</b></div><div><small>ONDE</small><b>YouTube</b></div></div><div class="pe"><span>'+a.dw+' · LIVE GRATUITA</span><b>Link abaixo</b></div></div>'+ROD+'</div>';
+ if(a.t=='laranja')return '<div class="art lar"><div class="ft"><img alt="" src="'+FO[a.f]+'"></div><img class="lg" alt="" src="'+LOGO+'"><div class="ds"><div><small>DEZ</small><b>07</b></div><div><small>DEZ</small><b>08</b></div><div><small>DEZ</small><b>09</b></div><div class="tn"><small>TRÊS NOITES</small><b>19:30</b></div></div><div class="cta2">Garanta a sua vaga no <b>link abaixo.</b></div>'+ROD+'</div>';
+ if(a.t=='laranja-final')return '<div class="art lar fin"><img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">Hoje é a noite</div><div class="b">mais importante das três.</div><div class="c">A ferramenta que protege o patrimônio da sua família de vez.</div></div><div class="hh">19:30</div>'+ROD+'</div>';
+ if(a.t=='gif-conta')return '<div class="art cont">'+g+'<img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">Quanto vai custar o inventário</div><div class="b">da sua família?</div></div><div class="num" data-conta="1">R$ 000.000</div><div class="pp">Na <b>1ª noite do Seminário</b>, 07/12, você sai com esse número anotado no papel.</div>'+ROD+'</div>';
+ if(a.t=='gif-amanha')return '<div class="art am">'+g+'<img class="bg" alt="" src="'+FO[a.f]+'"><div class="som"></div><img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="am">Amanhã</div><div class="hr2"><i></i>19:30</div><div class="q">Chame quem decide com você para assistir junto.</div></div>'+ROD+'</div>';
+ if(a.t=='cartaz')return '<div class="art car"><img class="bg" alt="" src="'+FO[a.f]+'"><div class="som"></div><div class="tt"><img alt="Seminário de Estruturação Patrimonial" src="'+LOGO+'"><div class="hj">HOJE</div><div class="nn">'+esc(a.n)+'</div><div class="hh">19:30H</div><div class="cc">Garanta sua vaga. <i>Link abaixo.</i></div></div>'+ROD+'</div>';
+ return ''}
+var box=document.getElementById('dias');
+M.forEach(function(m,i){var el=document.createElement('section');el.className='dia'+(/noite/.test(m.tema)?' ev':'');
+ el.innerHTML='<div class="dt"><span class="d">'+m.d+'</span><span class="s">'+m.s+'</span><span class="h">'+m.h+'</span><span class="fm">'+esc(m.fmt)+'</span><span class="c">'+m.c+' · '+esc(m.tema)+'</span><span class="fonte">Fonte: '+esc(m.fon)+'</span></div>'+
+  '<div>'+arte(m.arte,m)+'</div>'+
+  '<div class="leg"><h3>Legenda</h3><div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div><div class="bts"><button class="bt" type="button" id="cp'+i+'">Copiar legenda</button><span style="font-size:12px;color:var(--mudo);align-self:center">'+m.txt.length+' caracteres</span></div></div>';
+ box.appendChild(el);
+ el.querySelector('.bt').addEventListener('click',function(e){var b=e.currentTarget,ok=function(){b.textContent='Copiada';setTimeout(function(){b.textContent='Copiar legenda'},1500)},sel=function(){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(m.txt).then(ok,sel)}catch(x){sel()}});
+});
+/* GIF da conta: dígitos girando embaçados, como quem ainda não fez a conta */
+var red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!red)setInterval(function(){[].forEach.call(document.querySelectorAll('[data-conta]'),function(n){var v=String(Math.floor(100000+Math.random()*899999));n.textContent='R$ '+v.slice(0,3)+'.'+v.slice(3)})},140);
+</script>
