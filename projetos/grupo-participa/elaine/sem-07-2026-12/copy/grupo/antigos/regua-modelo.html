@@ -110,6 +110,7 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 .art.car .nn{margin-top:2.4cqw;font-weight:700;font-size:5.2cqw;letter-spacing:.24em}
 .art.car .hh{font-weight:700;font-size:5.2cqw;letter-spacing:.2em;color:var(--lar)}
 .art.car .cc{margin-top:3cqw;font-size:4.8cqw}.art.car .cc i{font-style:normal;color:var(--lar)}
+.art.ev2 .tt{top:56cqw}.art.ev2 .tt img{width:46cqw}.art.ev2 .bar{width:9cqw;height:.9cqw;background:var(--lar);margin-top:3.4cqw}.art.ev2 .dd{margin-top:2cqw;font-weight:700;font-size:12cqw;letter-spacing:-.03em;line-height:.95;color:var(--lar)}.art.ev2 .nn,.art.ev2 .hh{font-size:4.6cqw;margin-top:1.6cqw}.art.ev2 .cc{font-size:4.4cqw;margin-top:2.6cqw}
 .selo{position:absolute;top:3cqw;left:3cqw;background:rgba(14,21,28,.75);border:1px solid rgba(255,255,255,.25);color:#fff;font:700 2.8cqw var(--f);letter-spacing:.12em;padding:1cqw 2cqw;border-radius:2cqw}
 @keyframes pisca{50%{opacity:0}}
 @keyframes pulsa{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}
@@ -168,6 +169,7 @@ function arte(a,m){var g=m.fmt=='GIF'?'<span class="selo">GIF</span>':'';
  if(a.t=='laranja-final')return '<div class="art lar fin"><img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">Hoje é a noite</div><div class="b">mais importante das três.</div><div class="c">A ferramenta que protege o patrimônio da sua família de vez.</div></div><div class="hh">19:30</div>'+ROD+'</div>';
  if(a.t=='gif-conta')return '<div class="art cont">'+g+'<img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">Quanto vai custar o inventário</div><div class="b">da sua família?</div></div><div class="num" data-conta="1">R$ 000.000</div><div class="pp">Na <b>1ª noite do Seminário</b>, 07/12, você sai com esse número anotado no papel.</div>'+ROD+'</div>';
  if(a.t=='gif-amanha')return '<div class="art am">'+g+'<img class="bg" alt="" src="'+FO[a.f]+'"><div class="som"></div><img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="am">Amanhã</div><div class="hr2"><i></i>19:30</div><div class="q">Chame quem decide com você para assistir junto.</div></div>'+ROD+'</div>';
+ if(a.t=='evento')return '<div class="art car ev2"><img class="bg" alt="" src="'+FO[a.f]+'" style="object-position:50% 15%"><div class="som"></div><div class="tt"><img alt="Seminário de Estruturação Patrimonial" src="'+LOGO+'"><div class="bar"></div><div class="dd">07, 08 e 09</div><div class="nn">DE DEZEMBRO <span class="hh">· 19:30H</span></div><div class="cc">Garanta sua vaga. <i>Link abaixo.</i></div></div>'+ROD+'</div>';
  if(a.t=='cartaz')return '<div class="art car"><img class="bg" alt="" src="'+FO[a.f]+'"><div class="som"></div><div class="tt"><img alt="Seminário de Estruturação Patrimonial" src="'+LOGO+'"><div class="hj">HOJE</div><div class="nn">'+esc(a.n)+'</div><div class="hh">19:30H</div><div class="cc">Garanta sua vaga. <i>Link abaixo.</i></div></div>'+ROD+'</div>';
  return ''}
 var box=document.getElementById('dias');

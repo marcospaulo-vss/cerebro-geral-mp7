@@ -18,9 +18,9 @@ N4, N7 = b64(f'{MARCA}/neuetra-400.woff2', 'font/woff2'), b64(f'{MARCA}/neuetra-
 LINK = 'o.guardioesdolegado.com.br/sem-ga'
 # arte: tipo foto | ingresso | laranja | gif-conta | gif-amanha | cartaz
 M = [
- dict(d='01/12', s='terça', h='17h00', c='GA1', fmt='Foto', tema='Inventário', arte=dict(t='foto', f='elaine_escritorio_escuro', fr='Depois que o inventário começa,', g='não tem mais volta.'),
-  fon='Roteiro do vídeo 2 (01/12): "Depois que ele começa, não tem mais volta" e o dia seguinte com a conta bloqueada.',
-  txt='*Depois que o inventário começa, não tem mais volta.*\n\nAqui é a Dra. Elaine. Garanta a sua vaga no meu Seminário de Estruturação Patrimonial da Família, 07, 08 e 09/12, às 19h30:\n👉 {L}\n\nNo dia seguinte, a conta do banco fica bloqueada, o apartamento não pode ser vendido e as contas continuam chegando. No Seminário eu mostro a única hora em que dá para evitar isso: antes.'),
+ dict(d='01/12', s='terça', h='17h00', c='GA1', fmt='Foto (cartaz do evento)', tema='Reencontro com o grupo', arte=dict(t='evento', f='elaine_estudio_sorriso_1'),
+  fon='Reabertura do grupo, que estava parado: só lembra quem fala e apresenta o Seminário (datas e chamada do post de lançamento no Instagram; "enquanto a decisão ainda é sua" do post da conta conjunta).',
+  txt='*Faz um tempo que eu não passo por aqui.*\n\nAqui é a Dra. Elaine Montenegro. Voltei para te contar do meu Seminário de Estruturação Patrimonial da Família: 07, 08 e 09 de dezembro, às 19h30, no YouTube.\n👉 {L}\n\nSão três noites para você entender, com calma e sem juridiquês, o que acontece com o patrimônio da sua família e como deixar tudo organizado enquanto a decisão ainda é sua.'),
  dict(d='02/12', s='quarta', h='11h00', c='GA2', fmt='Foto (ingresso)', tema='Live 3 · hoje 19h30', arte=dict(t='ingresso', f='elaine_sala_blazer_azul', n='03', l1='Já fiz testamento, doação ou seguro de vida:', l2='estou livre do inventário?', dia='02/12', dw='QUARTA-FEIRA'),
   fon='Roteiro da live 3 (02/12): "A frase mais perigosa que eu escuto no escritório é: isso eu já resolvi". Data na aba LIVES: a confirmar.',
   txt='*"Isso eu já resolvi." É a frase mais perigosa que eu escuto no escritório.*\n\nHoje, às 19h30, live gratuita no meu YouTube. Quem se inscreve no Seminário recebe o acesso:\n👉 {L}\n\nTestamento, imóvel no nome dos filhos, seguro de vida, previdência: muita gente que acha que fez tudo certo vai deixar a família passando pelo inventário do mesmo jeito. Hoje eu mostro ferramenta por ferramenta.'),
