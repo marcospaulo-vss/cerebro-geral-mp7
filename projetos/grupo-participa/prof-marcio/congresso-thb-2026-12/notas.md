@@ -87,3 +87,15 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - `convite_u5`: o mesmo texto sem a arte, submetido como UTILITY pela regra. Em análise.
 - Reserva: `convite_u3`, curto, aprovado como UTILITY e com teste entregue.
 - Envio só com a escolha e a ordem dele. Na planilha: aba API linha 10 e NOTAS linha 11.
+
+### 01/12 15h15 · 4 peças AGENDADAS para 18h (ordem dele: "pode enviar para a base")
+
+- **API (Mac desta sessão):**
+  - `convite_u5`, Utilidade: 606 não confirmados, ≈ R$ 48.
+  - `grupo_u1`, Utilidade: 62 confirmados, ≈ R$ 5.
+  - Listas refeitas às 17h58, sem confirmados e sem os 37 que tocaram em Sair. Log de entrega às 18h15.
+- **E-mail (AC, 18h de Brasília, conferido):**
+  - E4 "Você vem?", com a arte e os 4 temas: campanha 4023, lista 741 (623). Link `voce-vem-ao-congresso-e`.
+  - E3b para os confirmados novos: campanha 4024, lista 743 (33).
+  - As listas 741 e 743 são refeitas de novo às 17h55.
+- Planilha: API linhas 10 e 11, E-MAIL linhas 10 e 11, NOTAS linha 12.
