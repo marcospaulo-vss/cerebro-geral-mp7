@@ -99,3 +99,10 @@ Feito em outra sessão do Claude Code, que não deixou registro.
   - E3b para os confirmados novos: campanha 4024, lista 743 (33).
   - As listas 741 e 743 são refeitas de novo às 17h55.
 - Planilha: API linhas 10 e 11, E-MAIL linhas 10 e 11, NOTAS linha 12.
+
+## 01/12 18h15 · 4 peças ENVIADAS às 18h
+
+- API convite_u5 (Utilidade, 7946): 606 aceitos, 528 entregues em 15 min (87%), 62 pendentes, 16 erro no aparelho. Nenhum barrado por limite de frequência (no Marketing de 28/11 foram 601 de 708). Custo real R$ 47,20.
+- API grupo_u1 (Utilidade): 62 aceitos, 52 entregues, 4 pendentes, 5 erro no aparelho, 1 bloqueado. R$ 4,48.
+- E-mail E4 (4023, lista 741): 623 de 623 entregues. E3b (4024, lista 743): 33 de 33.
+- Planilha: API e E-MAIL linhas 10 e 11 em ENVIADO; NOTAS linha 13.
