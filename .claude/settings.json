@@ -161,6 +161,17 @@
           }
         ]
       }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/automacao/nuvem/preparar.sh\"",
+            "timeout": 20
+          }
+        ]
+      }
     ]
   }
 }
