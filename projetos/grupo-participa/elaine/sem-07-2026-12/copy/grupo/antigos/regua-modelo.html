@@ -149,6 +149,14 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 .rv li .mt{display:block;font-size:11.5px;color:var(--mudo)}
 .rv li .tg{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--linha);border-radius:6px;padding:0 6px;margin-right:6px;color:var(--lar2)}
 .resumo{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.dias[hidden]{display:none!important}
+.cab2{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:38px 0 14px}.cab2 h2{margin:0}
+.abas{display:flex;gap:6px;background:var(--sup);border:1px solid var(--linha);border-radius:12px;padding:4px}
+.abas button{background:transparent;border:0;color:#dfe5ea;font:700 13.5px var(--f);padding:8px 14px;border-radius:9px;cursor:pointer}
+.abas button small{font-weight:400;color:var(--mudo);margin-left:6px}
+.abas button[aria-selected="true"]{background:var(--lar);color:#10181f}.abas button[aria-selected="true"] small{color:#3a2210}
+.abas button:focus-visible{outline:2px solid var(--lar2);outline-offset:2px}
+.nota-m{background:var(--sup);border:1px dashed rgba(238,125,49,.6);border-radius:12px;padding:12px 14px;font-size:14px;color:#dfe5ea}.nota-m b{color:var(--lar2)}
 .selo{position:absolute;top:3cqw;left:3cqw;background:rgba(14,21,28,.75);border:1px solid rgba(255,255,255,.25);color:#fff;font:700 2.8cqw var(--f);letter-spacing:.12em;padding:1cqw 2cqw;border-radius:2cqw}
 @keyframes pisca{50%{opacity:0}}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12) translateY(-1.5%)}}
@@ -173,28 +181,29 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 
 <header class="hero"><div class="w">
   <img class="logo" src="%%LOGO%%" alt="Seminário de Estruturação Patrimonial">
-  <h1>Régua dos <em>grupos antigos</em></h1>
-  <p class="lead">Uma mensagem por dia, de hoje até a terceira noite, para quem está nos grupos dos eventos antigos da Dra. Elaine e ainda não se inscreveu. A peça principal é uma arte (foto ou GIF) no padrão do Instagram do Seminário, com a legenda logo abaixo. Uma só ação em todas: garantir a vaga pelo link dos grupos antigos.</p>
+  <h1>Régua dos <em>grupos</em></h1>
+  <p class="lead">Uma mensagem por dia, de hoje até a terceira noite, com a Dra. Elaine falando em primeira pessoa, para dois públicos que ainda não se inscreveram: os grupos antigos dos eventos da Elaine e os grupos do Prof. Marcio. A peça principal é uma arte (foto ou GIF) no padrão do Instagram do Seminário, com a legenda logo abaixo. Uma só ação em todas: garantir a vaga. Cada público tem o seu link, para medir separado.</p>
   <div class="fx">
-    <span class="ch"><b>9</b> mensagens</span>
+    <span class="ch"><b>13</b> mensagens por público</span>
     <span class="ch">01/12 a <b>09/12</b></span>
-    <span class="ch"><b>7</b> fotos e <b>2</b> GIFs, sem vídeo e sem áudio</span>
-    <span class="ch">Link: <b>%%LINK%%</b></span>
-    <span class="ch">Status: <b>em revisão</b></span>
+    <span class="ch"><b>9</b> GIFs e <b>4</b> fotos, sem vídeo e sem áudio</span>
+    <span class="ch">Elaine: <b>%%LINK%%</b></span>
+    <span class="ch">Prof. Marcio: <b>%%LINKM%%</b></span>
+    <span class="ch">Grupos da Elaine: <b>aprovada pelo Arthur</b> · Prof. Marcio: <b>em revisão</b></span>
   </div>
 </div></header>
 
 <main class="w">
   <h2>Como a régua funciona</h2>
   <div class="regras">
-    <div><b>Público</b>Grupos antigos dos eventos da Dra. Elaine. Só mensagem: nada de trocar nome, descrição ou foto.</div>
+    <div><b>Públicos</b>Grupos antigos dos eventos da Dra. Elaine e grupos do Prof. Marcio, cada um na sua aba. Só mensagem: nada de trocar nome, descrição ou foto.</div>
     <div><b>Formato</b>Arte 4:5 (foto ou GIF) com a legenda junto. A arte segue o Instagram: foto da Elaine, frase em branco, gancho em laranja e o rodapé com os dois nomes.</div>
-    <div><b>Uma ação</b>Garantir a vaga pelo link dos grupos antigos, que leva à página de inscrição e mede cliques e inscrições desses grupos.</div>
+    <div><b>Uma ação</b>Garantir a vaga pelo link de cada público, que leva à página de inscrição e mede cliques e inscrições separados.</div>
     <div><b>Fonte</b>Cada motivo vem do roteiro do conteúdo do dia (live, vídeo ou noite do Seminário). Sem oferta e sem preço.</div>
   </div>
 
-  <h2>As mensagens</h2>
-  <div class="resumo" id="resumo"></div><div class="dias" id="dias"></div>
+  <div class="cab2"><h2>As mensagens</h2><div class="abas" role="tablist" aria-label="Público"><button role="tab" id="ab-elaine" aria-selected="true" aria-controls="dias">Grupos antigos da Elaine <small>sem-ga</small></button><button role="tab" id="ab-marcio" aria-selected="false" aria-controls="dias2">Grupos do Prof. Marcio <small>sem-gm</small></button></div></div>
+  <div class="resumo" id="resumo"></div><div class="dias" id="dias" role="tabpanel" aria-labelledby="ab-elaine"></div><div class="dias" id="dias2" role="tabpanel" aria-labelledby="ab-marcio" hidden><div class="nota-m">Mesmas artes e histórias da régua aprovada para os grupos da Elaine. Quem fala é a Dra. Elaine. Muda a abertura (apresenta a Elaine a quem acompanha o Prof. Marcio) e o link, <b>%%LINKM%%</b>, para medir esse público separado.</div></div>
 
   <h2>Antes de agendar</h2>
   <ol class="pend">
@@ -226,7 +235,7 @@ function arte(a,m){var g=/^GIF/.test(m.fmt)?'<span class="selo">GIF</span>':'',c
  if(a.t=='gif-imposto')return '<div class="art cont imp">'+g+'<img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">Quanto o seu filho vai pagar de imposto</div><div class="b">para receber o que você deixar?</div></div><div class="num" data-conta="1">R$ 000.000</div><div class="pp">Faltam <b>3 dias</b> para o Seminário · 07, 08 e 09/12 · 19:30.<br>Garanta sua vaga: link abaixo.</div>'+ROD+'</div>';
  return ''}
 function marcaGif(h,m){return /^GIF/.test(m.fmt)?h.replace('<div class="art','<div class="gif art'):h}
-var box=document.getElementById('dias');
+var box=document.getElementById('dias'),box2=document.getElementById('dias2');
 M.forEach(function(m,i){var el=document.createElement('section');el.className='dia'+(/noite/.test(m.tema)?' ev':'');
  el.innerHTML='<div class="dt"><span class="d">'+m.d+'</span><span class="s">'+m.s+'</span><span class="h">'+m.h+'</span><span class="fm">'+esc(m.fmt)+'</span><span class="c">'+m.c+' · '+esc(m.tema)+'</span><span class="fonte">Fonte: '+esc(m.fon)+'</span></div>'+
   '<div>'+marcaGif(arte(m.arte,m),m)+'</div>'+
@@ -234,9 +243,11 @@ M.forEach(function(m,i){var el=document.createElement('section');el.className='d
   '<div class="rv"><h4>Revisão <span class="st" data-st="'+m.c+'">carregando</span></h4><div class="bb"><button class="ap" type="button" id="ap-'+m.c+'" aria-pressed="false" disabled>Aprovado</button><button class="rp" type="button" id="rp-'+m.c+'" aria-pressed="false" disabled>Reprovado</button></div>'+
   '<div class="fo"><div class="al" role="radiogroup" aria-label="O que ajustar"><label><input type="radio" name="al-'+m.c+'" id="alc-'+m.c+'" value="copy" checked> Copy</label><label><input type="radio" name="al-'+m.c+'" id="ala-'+m.c+'" value="arte"> Arte</label><label><input type="radio" name="al-'+m.c+'" id="alg-'+m.c+'" value="geral"> Geral</label></div>'+
   '<textarea id="tx-'+m.c+'" placeholder="Comentário ou ajuste da copy ou da arte" aria-label="Comentário"></textarea><button class="en" type="button" id="en-'+m.c+'" disabled>Enviar comentário</button></div><ul data-ns="'+m.c+'"></ul></div></div>';
- box.appendChild(el);
+ (m.pub=='marcio'?box2:box).appendChild(el);
  el.querySelector('.bt').addEventListener('click',function(e){var b=e.currentTarget,ok=function(){b.textContent='Copiada';setTimeout(function(){b.textContent='Copiar legenda'},1500)},sel=function(){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(m.txt).then(ok,sel)}catch(x){sel()}});
 });
+[['elaine','dias'],['marcio','dias2']].forEach(function(x){document.getElementById('ab-'+x[0]).addEventListener('click',function(){[['elaine','dias'],['marcio','dias2']].forEach(function(y){var on=y[0]==x[0];document.getElementById('ab-'+y[0]).setAttribute('aria-selected',String(on));document.getElementById(y[1]).hidden=!on});try{localStorage.setItem('aba',x[0])}catch(e){}})});
+try{if(localStorage.getItem('aba')=='marcio')document.getElementById('ab-marcio').click()}catch(e){}
 /* ---------- revisão compartilhada (db): status por mensagem em revisao/<código>, comentários em notas ---------- */
 (async function(){
   var C=window.claude, db=null, user=null, eu=null, podeEscrever=true, REV={}, NOT=[], nomes={};

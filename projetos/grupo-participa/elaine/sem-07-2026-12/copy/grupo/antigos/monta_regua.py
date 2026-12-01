@@ -51,8 +51,22 @@ M = [
  dict(d="09/12", s="quarta", h="19h30", c="GA9B", fmt="GIF (ao vivo)", tema="3ª noite · começou agora", arte={"t": "aovivo", "f": "elaine_estudio_sorriso_1", "dia": "Quarta-feira, 9 de dezembro", "a": "3ª noite do Seminário:", "b": "a ferramenta que protege o seu patrimônio de vez."}, fon="3º encontro: \"a terceira noite. A mais importante das três\". Sem oferta e sem preço.", txt="*Começou agora a terceira noite do meu Seminário, a mais importante das três.*\n\nAo vivo no YouTube: a ferramenta que protege o patrimônio da sua família de vez, e como começar. Entre por aqui:\n👉 {L}"),
 ]
 for m in M: m['txt'] = m['txt'].replace('{L}', LINK)
+for m in M: m['pub'] = 'elaine'
+# 01/12: mesma régua para os grupos do Prof. Marcio (aprovada a dos grupos da Elaine pelo Arthur); quem fala continua sendo a Dra. Elaine
+LINK_M = 'o.guardioesdolegado.com.br/sem-gm'
+M2 = []
+for m in M:
+    n = dict(m); n['c'] = m['c'].replace('GA', 'GM'); n['pub'] = 'marcio'; n['txt'] = m['txt'].replace(LINK, LINK_M); M2.append(n)
+M2[0]['tema'] = 'Apresentação ao público do Prof. Marcio'
+M2[0]['fon'] = 'Abertura para quem acompanha o Prof. Marcio (não conhece a Elaine): apresenta quem fala e liga ao que o Prof. Marcio ensina; depois a pergunta da live 1 (25/11). "Gratuito" e "encontros ao vivo" estão na descrição da página de inscrição.'
+M2[0]['txt'] = ('*Quem acompanha o Prof. Marcio já ouviu isso: o que não é organizado em vida vira problema para a família.*\n\n'
+  'Aqui é a Dra. Elaine Montenegro, advogada no Rio de Janeiro. Na segunda, 07/12, às 19h30, começa o meu Seminário de Estruturação Patrimonial da Família, gratuito, no YouTube. Garanta a sua vaga:\n👉 ' + LINK_M + '\n\n'
+  'Desde o dia 25 eu estou fazendo lives e vídeos de aquecimento. Na primeira live eu fiz uma pergunta que muita gente não conseguiu responder: se você faltasse hoje à noite, para quem iria a sua casa?\n\n'
+  'Quase todo mundo responde rápido: "para os meus filhos". Mas quem decide não é você. É a lei. E a lei não sabe que você prometeu a casa da praia para a sua filha, nem que um dos filhos cuida de você todo dia.\n\n'
+  'Nessas três noites eu mostro, com exemplo e número, o que acontece com a sua família e como deixar tudo organizado enquanto a decisão ainda é sua.')
+M = M + M2
 html = open(R + '/regua-modelo.html').read()
-for k, v in (('%%N4%%', N4), ('%%N7%%', N7), ('%%SIMB%%', SIMB), ('%%LOGO%%', LOGO), ('%%FOTOS%%', json.dumps(F)), ('%%MSGS%%', json.dumps(M, ensure_ascii=False)), ('%%LINK%%', LINK)):
+for k, v in (('%%N4%%', N4), ('%%N7%%', N7), ('%%SIMB%%', SIMB), ('%%LOGO%%', LOGO), ('%%FOTOS%%', json.dumps(F)), ('%%MSGS%%', json.dumps(M, ensure_ascii=False)), ('%%LINK%%', LINK), ('%%LINKM%%', LINK_M)):
     html = html.replace(k, v)
 assert '%%' not in html
 open(R + '/regua-antigos.html', 'w').write(html); print('ok', len(html) // 1024, 'KB')
