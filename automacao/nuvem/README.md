@@ -41,3 +41,14 @@ Duas formas de usar o cérebro pelo celular (app do Claude, aba **Code**, ou cla
 ## Trocar uma chave
 
 Trocou a chave no Mac: rode o passo 1 de novo e substitua as linhas no ambiente.
+
+## Infobip e Switchy pelo conector do n8n (01/12/2026)
+
+Não têm conector próprio: o Claude do app usa o conector **n8n** e roda (execute_workflow, tipo webhook, `body`) estes fluxos; o resultado sai em get_execution (nó "Chama a …").
+
+| Fluxo | ID | Corpo |
+|---|---|---|
+| [mp7] FERRAMENTA DO CLAUDE · Infobip | `PmxtonJb5deIhgjy` | `{metodo, caminho, corpo, confirmar}` · base `https://8k6q23.api-us.infobip.com` · ex.: GET `/whatsapp/2/senders/<remetente>/templates`, GET `/whatsapp/2/logs?bulkId=…`, POST `/whatsapp/1/message/template` |
+| [mp7] FERRAMENTA DO CLAUDE · Switchy | `paCwNpEqaVGCxEyb` | `{acao: cliques, ids, dominio}` · `{acao: consulta, query}` · `{acao: criar, link}` · `{acao: editar, uniq, link}` |
+
+Travas: tudo que não é leitura exige `confirmar: "SIM"` (só depois da prévia e da ordem do Marcos Paulo); no máximo 1000 mensagens por pedido. As chaves ficam nas credenciais do n8n (Infobip e Switchy API). O webhook só aceita chamada interna (IP 127.0.0.1); o caminho é pelo conector.
