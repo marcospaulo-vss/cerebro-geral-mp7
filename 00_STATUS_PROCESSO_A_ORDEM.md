@@ -7,8 +7,8 @@ total_aulas: 49
 tamanho_total: 35.90 GB
 duracao_total: 24.91 h
 inicio_global: "2026-12-01 17:06:11"
-progresso_atual: "38.8%"
-concluidas: 19
+progresso_atual: "40.8%"
+concluidas: 20
 atualizado: 2026-12-01
 status: em_processamento
 ---
@@ -25,7 +25,7 @@ status: em_processamento
 | Indicador | Registro Oficial | Detalhes |
 | :--- | :--- | :--- |
 | 🚀 **Tempo que Iniciou:** | **`2026-12-01 17:06:11`** | Início do pipeline autônomo local no Mac M1 |
-| 🎯 **Progresso Global:** | **`38.8%`** | **19 de 49 vídeos concluídos** |
+| 🎯 **Progresso Global:** | **`40.8%`** | **20 de 49 vídeos concluídos** |
 | ⚡ **Atividade Atual:** | **`Aguardando próxima aula`** | Processamento streaming com descarte de mídia |
 | 📦 **Volume de Mídia:** | **`35.90 GB`** | 100% do acervo audiovisual do curso |
 | 🕒 **Carga Horária Total:** | **`24.91 horas`** | Duração total das 49 partes em vídeo |
