@@ -131,6 +131,24 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 .art.bco .bl{position:absolute;right:4cqw;top:50%;transform:rotate(-10deg);border:.7cqw solid #e5352b;color:#e5352b;font-weight:700;font-size:5.6cqw;letter-spacing:.12em;padding:.6cqw 2cqw;border-radius:1.4cqw;animation:pisca 1.2s steps(1) infinite;background:rgba(14,21,28,.6)}
 .art.bco .pp{position:absolute;left:9cqw;right:9cqw;top:84cqw;font-size:4.4cqw;line-height:1.3;color:#dfe5ea}.art.bco .pp b{color:#fff}
 .art.imp .a{font-size:6.6cqw}.art.imp .b{font-size:6.6cqw}.art.imp .num{top:56cqw}.art.imp .pp{top:78cqw}
+.rv{margin-top:6px;background:var(--sup2);border:1px solid var(--linha);border-radius:12px;padding:12px;display:grid;gap:10px}
+.rv h4{margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lar2);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.rv h4 .st{letter-spacing:0;text-transform:none;font-weight:400;color:var(--mudo)}
+.rv .bb{display:flex;gap:8px;flex-wrap:wrap}
+.rv .ap,.rv .rp{font:700 13px var(--f);border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid}
+.rv .ap{border-color:#2f9e6a;color:#5fd39b;background:transparent}.rv .ap[aria-pressed="true"]{background:#2f9e6a;color:#0e151c}
+.rv .rp{border-color:#d2473c;color:#f0786e;background:transparent}.rv .rp[aria-pressed="true"]{background:#d2473c;color:#0e151c}
+.rv .ap:disabled,.rv .rp:disabled,.rv .en:disabled{opacity:.45;cursor:default}
+.rv .fo{display:grid;gap:6px}
+.rv .al{display:flex;gap:12px;font-size:13px;color:#dfe5ea}
+.rv textarea{width:100%;min-height:64px;resize:vertical;background:#0e151c;color:var(--fg);border:1px solid var(--linha);border-radius:10px;padding:8px 10px;font:14px var(--f);box-sizing:border-box}
+.rv textarea:focus-visible,.rv button:focus-visible{outline:2px solid var(--lar2);outline-offset:2px}
+.rv .en{justify-self:start;border:1px solid rgba(238,125,49,.65);background:var(--lar);color:#10181f;font:700 13px var(--f);border-radius:10px;padding:8px 14px;cursor:pointer}
+.rv ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rv li{border-left:2px solid var(--lar);padding:2px 0 2px 10px;font-size:13.5px}
+.rv li .mt{display:block;font-size:11.5px;color:var(--mudo)}
+.rv li .tg{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--linha);border-radius:6px;padding:0 6px;margin-right:6px;color:var(--lar2)}
+.resumo{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
 .selo{position:absolute;top:3cqw;left:3cqw;background:rgba(14,21,28,.75);border:1px solid rgba(255,255,255,.25);color:#fff;font:700 2.8cqw var(--f);letter-spacing:.12em;padding:1cqw 2cqw;border-radius:2cqw}
 @keyframes pisca{50%{opacity:0}}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12) translateY(-1.5%)}}
@@ -176,11 +194,11 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
   </div>
 
   <h2>As mensagens</h2>
-  <div class="dias" id="dias"></div>
+  <div class="resumo" id="resumo"></div><div class="dias" id="dias"></div>
 
   <h2>Antes de agendar</h2>
   <ol class="pend">
-    <li>Você aprova ou ajusta as artes e as legendas.</li>
+    <li>Cada mensagem tem Aprovado, Reprovado e comentário (copy, arte ou geral). Fica salvo para todos que abrem a página, com o nome de quem revisou.</li>
     <li>Eu gero as artes finais (JPG e GIF em 1080 × 1350), subo no Drive e coloco as 13 linhas na aba GRUPO, com um documento de copy por mensagem.</li>
     <li>Confirmar quais grupos antigos e qual número envia em cada um, no SendFlow.</li>
     <li>A live 3 (02/12) está "a confirmar" na aba LIVES: se mudar, a peça do dia muda junto.</li>
@@ -212,10 +230,62 @@ var box=document.getElementById('dias');
 M.forEach(function(m,i){var el=document.createElement('section');el.className='dia'+(/noite/.test(m.tema)?' ev':'');
  el.innerHTML='<div class="dt"><span class="d">'+m.d+'</span><span class="s">'+m.s+'</span><span class="h">'+m.h+'</span><span class="fm">'+esc(m.fmt)+'</span><span class="c">'+m.c+' · '+esc(m.tema)+'</span><span class="fonte">Fonte: '+esc(m.fon)+'</span></div>'+
   '<div>'+marcaGif(arte(m.arte,m),m)+'</div>'+
-  '<div class="leg"><h3>Legenda</h3><div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div><div class="bts"><button class="bt" type="button" id="cp'+i+'">Copiar legenda</button><span style="font-size:12px;color:var(--mudo);align-self:center">'+m.txt.length+' caracteres</span></div></div>';
+  '<div class="leg"><h3>Legenda</h3><div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div><div class="bts"><button class="bt" type="button" id="cp'+i+'">Copiar legenda</button><span style="font-size:12px;color:var(--mudo);align-self:center">'+m.txt.length+' caracteres</span></div>'+
+  '<div class="rv"><h4>Revisão <span class="st" data-st="'+m.c+'">carregando</span></h4><div class="bb"><button class="ap" type="button" id="ap-'+m.c+'" aria-pressed="false" disabled>Aprovado</button><button class="rp" type="button" id="rp-'+m.c+'" aria-pressed="false" disabled>Reprovado</button></div>'+
+  '<div class="fo"><div class="al" role="radiogroup" aria-label="O que ajustar"><label><input type="radio" name="al-'+m.c+'" id="alc-'+m.c+'" value="copy" checked> Copy</label><label><input type="radio" name="al-'+m.c+'" id="ala-'+m.c+'" value="arte"> Arte</label><label><input type="radio" name="al-'+m.c+'" id="alg-'+m.c+'" value="geral"> Geral</label></div>'+
+  '<textarea id="tx-'+m.c+'" placeholder="Comentário ou ajuste da copy ou da arte" aria-label="Comentário"></textarea><button class="en" type="button" id="en-'+m.c+'" disabled>Enviar comentário</button></div><ul data-ns="'+m.c+'"></ul></div></div>';
  box.appendChild(el);
  el.querySelector('.bt').addEventListener('click',function(e){var b=e.currentTarget,ok=function(){b.textContent='Copiada';setTimeout(function(){b.textContent='Copiar legenda'},1500)},sel=function(){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(m.txt).then(ok,sel)}catch(x){sel()}});
 });
+/* ---------- revisão compartilhada (db): status por mensagem em revisao/<código>, comentários em notas ---------- */
+(async function(){
+  var C=window.claude, db=null, user=null, eu=null, podeEscrever=true, REV={}, NOT=[], nomes={};
+  function st(t){[].forEach.call(document.querySelectorAll('[data-st]'),function(e){e.textContent=t})}
+  try{db=C&&C.use?await C.use('db'):null}catch(x){db=null}
+  try{user=C&&C.use?await C.use('user'):null}catch(x){user=null}
+  if(!db){st('abra pelo claude.ai, logado, para aprovar e comentar');return}
+  try{eu=user?await user.id():null}catch(x){eu=null}
+  try{var cw=user?await user.can('data.write'):null;if(cw===false)podeEscrever=false}catch(x){}
+  function hab(){M.forEach(function(m){['ap-','rp-','en-'].forEach(function(k){var b=document.getElementById(k+m.c);if(b)b.disabled=!podeEscrever})})}
+  hab();
+  async function nome(id){if(!id||!user)return 'Alguém';if(nomes[id])return nomes[id];try{var ps=await user.profiles([id]);nomes[id]=(ps&&ps[id]&&ps[id].name)||'Alguém'}catch(x){nomes[id]='Alguém'}return nomes[id]}
+  function quando(iso){var d=new Date(iso);if(isNaN(d))return '';var p=function(v){return ('0'+v).slice(-2)};return p(d.getDate())+'/'+p(d.getMonth()+1)+' '+p(d.getHours())+':'+p(d.getMinutes())}
+  var pintando=false,denovo=false;
+  async function pinta(){
+    if(pintando){denovo=true;return}pintando=true;
+    var ap=0,rp=0;
+    for(var i=0;i<M.length;i++){var c=M[i].c,r=REV[c]||{},a=document.getElementById('ap-'+c),b=document.getElementById('rp-'+c),e=document.querySelector('[data-st="'+c+'"]');
+      a.setAttribute('aria-pressed',String(r.status=='aprovado'));b.setAttribute('aria-pressed',String(r.status=='reprovado'));
+      if(r.status=='aprovado')ap++;if(r.status=='reprovado')rp++;
+      e.textContent=r.status?(r.status=='aprovado'?'Aprovado':'Reprovado')+' por '+(await nome(r.quem))+' · '+quando(r.em):'sem revisão ainda';
+      var ul=document.querySelector('[data-ns="'+c+'"]'),mine=NOT.filter(function(n){return n.cod==c}),frag=document.createDocumentFragment();
+      for(var j=0;j<mine.length;j++){var n=mine[j],li=document.createElement('li'),tg=document.createElement('span'),tx=document.createElement('span'),mt=document.createElement('span');
+        tg.className='tg';tg.textContent={copy:'Copy',arte:'Arte',geral:'Geral'}[n.alvo]||'Geral';tx.textContent=String(n.texto||'');mt.className='mt';mt.textContent=(await nome(n.quem))+' · '+quando(n.em);
+        li.appendChild(tg);li.appendChild(tx);li.appendChild(mt);frag.appendChild(li)}
+      ul.textContent='';ul.appendChild(frag)}
+    var rs=document.getElementById('resumo');rs.textContent='';
+    [['Aprovadas',ap],['Reprovadas',rp],['Sem revisão',M.length-ap-rp],['Comentários',NOT.length]].forEach(function(x){var sp=document.createElement('span');sp.className='ch';var bb=document.createElement('b');bb.textContent=String(x[1]);sp.appendChild(document.createTextNode(x[0]+': '));sp.appendChild(bb);rs.appendChild(sp)});
+    pintando=false;if(denovo){denovo=false;pinta()}
+  }
+  var t1=setTimeout(function(){st('não foi possível carregar a revisão agora')},10000);
+  db.collection('revisao').onSnapshot(function(q){if(!q.metadata.fromCache)clearTimeout(t1);REV={};q.docs.forEach(function(d){REV[d.id]=d.data()});pinta()},function(e){clearTimeout(t1);st('revisão indisponível agora')});
+  db.collection('notas').orderBy('em','asc').onSnapshot(function(q){NOT=q.docs.map(function(d){return d.data()});pinta()},function(e){});
+  var gravando={};
+  async function grava(c,status){if(gravando[c])return;gravando[c]=true;var r=REV[c]||{},novo=r.status==status?'':status;
+    try{if(novo)await db.doc('revisao/'+c).set({status:novo,quem:eu,em:new Date().toISOString()});else await db.doc('revisao/'+c).delete()}
+    catch(e){if(e&&e.code=='invalid_argument'){podeEscrever=false;hab();st('você só pode ver: peça acesso de Contribuidor')}}
+    gravando[c]=false}
+  M.forEach(function(m){var c=m.c;
+    document.getElementById('ap-'+c).addEventListener('click',function(){grava(c,'aprovado')});
+    document.getElementById('rp-'+c).addEventListener('click',function(){grava(c,'reprovado')});
+    document.getElementById('en-'+c).addEventListener('click',async function(ev){var ta=document.getElementById('tx-'+c),t=ta.value.trim();if(!t)return;var b=ev.currentTarget;b.disabled=true;
+      var al=(document.querySelector('input[name="al-'+c+'"]:checked')||{}).value||'geral';
+      try{await db.collection('notas').add({cod:c,alvo:al,texto:t.slice(0,2000),quem:eu,em:new Date().toISOString()});ta.value=''}
+      catch(e){if(e&&e.code=='invalid_argument'){podeEscrever=false;hab();st('você só pode ver: peça acesso de Contribuidor')}else if(e&&e.code=='quota_exceeded'){st('limite de comentários atingido')}}
+      b.disabled=!podeEscrever});
+  });
+})();
+
 /* GIF da conta: dígitos girando embaçados, como quem ainda não fez a conta */
 var red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tick(){[].forEach.call(document.querySelectorAll('[data-cd]'),function(n){var ms=Date.parse(n.getAttribute('data-cd'))-Date.now();if(ms<0)ms=0;var t=Math.floor(ms/1000),p=function(v){return ('0'+v).slice(-2)};n.textContent=Math.floor(t/86400)+'d '+p(Math.floor(t/3600)%24)+'h '+p(Math.floor(t/60)%60)+'m '+p(t%60)+'s'})}tick();if(!red)setInterval(tick,1000);
