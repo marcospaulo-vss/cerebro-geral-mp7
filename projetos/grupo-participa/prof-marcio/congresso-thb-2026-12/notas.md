@@ -80,3 +80,10 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Aplicada no convite: `congresso_thb_2026_12_convite_u3` (só texto, tom de aviso, botão Confirmar isenção) submetido como UTILITY, em análise na Meta. Script em `pecas/cria_convite_u3.py`.
 - O grupo já tem a versão em Utilidade, `grupo_u1`.
 - Planilha: aba API linha 10 (PROGRAMADO) e NOTAS linha 10.
+
+### 01/12 14h40 · Convite da API com a arte e os 4 temas (pedido dele)
+
+- `convite_u4`: arte do Congresso, os 4 temas dos painéis (texto do E1) e botão Confirmar isenção. A Meta aprovou como **MARKETING** (R$ 0,47). O teste no 1203 foi entregue.
+- `convite_u5`: o mesmo texto sem a arte, submetido como UTILITY pela regra. Em análise.
+- Reserva: `convite_u3`, curto, aprovado como UTILITY e com teste entregue.
+- Envio só com a escolha e a ordem dele. Na planilha: aba API linha 10 e NOTAS linha 11.
