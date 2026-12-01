@@ -133,6 +133,18 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 .art.imp .a{font-size:6.6cqw}.art.imp .b{font-size:6.6cqw}.art.imp .num{top:56cqw}.art.imp .pp{top:78cqw}
 .selo{position:absolute;top:3cqw;left:3cqw;background:rgba(14,21,28,.75);border:1px solid rgba(255,255,255,.25);color:#fff;font:700 2.8cqw var(--f);letter-spacing:.12em;padding:1cqw 2cqw;border-radius:2cqw}
 @keyframes pisca{50%{opacity:0}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12) translateY(-1.5%)}}
+@keyframes brilho{0%,100%{text-shadow:0 0 0 rgba(238,125,49,0)}50%{text-shadow:0 0 4cqw rgba(238,125,49,.85)}}
+@keyframes caixa{0%,100%{box-shadow:0 0 0 0 rgba(238,125,49,.0)}50%{box-shadow:0 0 0 1.4cqw rgba(238,125,49,.28)}}
+@keyframes entra{0%{transform:translateY(10cqw);opacity:0}14%,86%{transform:none;opacity:1}100%{transform:translateY(0);opacity:1}}
+@keyframes bate{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.gif img.bg{animation:zoom 5s ease-in-out infinite alternate;transform-origin:50% 30%}
+.gif .cdw{animation:caixa 1.6s ease-in-out infinite}
+.gif .dd,.gif .hj,.gif .am,.gif .hr2{animation:brilho 1.8s ease-in-out infinite}
+.gif.am .am{animation:bate 1.6s ease-in-out infinite,brilho 1.6s ease-in-out infinite;transform-origin:0 50%}
+.gif.av .nt{animation:entra 4s ease-out infinite}
+.gif.av .hr3{animation:bate 2s ease-in-out infinite;display:inline-block}
+.gif.cont .b,.gif.bco .b{animation:brilho 1.8s ease-in-out infinite}
 @keyframes pulsa{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 .pend{display:grid;gap:8px;padding-left:18px;margin:0}
@@ -195,10 +207,11 @@ function arte(a,m){var g=/^GIF/.test(m.fmt)?'<span class="selo">GIF</span>':'',c
  if(a.t=='gif-banco')return '<div class="art bco">'+g+'<img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">&quot;Sinto muito, senhora.&quot;</div><div class="b">A conta está bloqueada.</div></div><div class="cx"><div class="cb"><span>Conta corrente</span><span>••• 4821</span></div><small>Saldo disponível</small><div class="sd" data-conta="1">R$ 000.000</div><div class="bl">BLOQUEADA</div></div><div class="pp">Live gratuita <b>hoje, 19:30</b>, no YouTube.<br>Link abaixo.</div>'+ROD+'</div>';
  if(a.t=='gif-imposto')return '<div class="art cont imp">'+g+'<img class="simb" alt="" src="'+SIMB+'"><div class="tt"><div class="a">Quanto o seu filho vai pagar de imposto</div><div class="b">para receber o que você deixar?</div></div><div class="num" data-conta="1">R$ 000.000</div><div class="pp">Faltam <b>3 dias</b> para o Seminário · 07, 08 e 09/12 · 19:30.<br>Garanta sua vaga: link abaixo.</div>'+ROD+'</div>';
  return ''}
+function marcaGif(h,m){return /^GIF/.test(m.fmt)?h.replace('<div class="art','<div class="gif art'):h}
 var box=document.getElementById('dias');
 M.forEach(function(m,i){var el=document.createElement('section');el.className='dia'+(/noite/.test(m.tema)?' ev':'');
  el.innerHTML='<div class="dt"><span class="d">'+m.d+'</span><span class="s">'+m.s+'</span><span class="h">'+m.h+'</span><span class="fm">'+esc(m.fmt)+'</span><span class="c">'+m.c+' · '+esc(m.tema)+'</span><span class="fonte">Fonte: '+esc(m.fon)+'</span></div>'+
-  '<div>'+arte(m.arte,m)+'</div>'+
+  '<div>'+marcaGif(arte(m.arte,m),m)+'</div>'+
   '<div class="leg"><h3>Legenda</h3><div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div><div class="bts"><button class="bt" type="button" id="cp'+i+'">Copiar legenda</button><span style="font-size:12px;color:var(--mudo);align-self:center">'+m.txt.length+' caracteres</span></div></div>';
  box.appendChild(el);
  el.querySelector('.bt').addEventListener('click',function(e){var b=e.currentTarget,ok=function(){b.textContent='Copiada';setTimeout(function(){b.textContent='Copiar legenda'},1500)},sel=function(){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(m.txt).then(ok,sel)}catch(x){sel()}});
