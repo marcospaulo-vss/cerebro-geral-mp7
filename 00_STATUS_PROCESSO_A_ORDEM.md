@@ -6,9 +6,9 @@ canal_id: -1002162017633
 total_aulas: 49
 tamanho_total: 35.90 GB
 duracao_total: 24.91 h
-inicio_global: "2026-12-01 17:06:00"
-progresso_atual: "0.0%"
-concluidas: 0
+inicio_global: "2026-12-01 17:06:11"
+progresso_atual: "2.0%"
+concluidas: 1
 atualizado: 2026-12-01
 status: em_processamento
 ---
@@ -24,10 +24,10 @@ status: em_processamento
 
 | Indicador | Registro Oficial | Detalhes |
 | :--- | :--- | :--- |
-| 🚀 **Tempo que Iniciou:** | **`01/12/2026 às 17:06:00`** | Início do pipeline autônomo local no Mac M1 |
-| 🎯 **Progresso Global:** | **`0.0%`** | **0 de 49 vídeos concluídos** (+ 23 PDFs já extraídos) |
-| ⚡ **Atividade Atual:** | **`Inicializando worker...`** | Processamento streaming com descarte imediato de mídia |
+| 🚀 **Tempo que Iniciou:** | **`2026-12-01 17:06:11`** | Início do pipeline autônomo local no Mac M1 |
+| 🎯 **Progresso Global:** | **`2.0%`** | **1 de 49 vídeos concluídos** |
+| ⚡ **Atividade Atual:** | **`Aguardando próxima aula`** | Processamento streaming com descarte de mídia |
 | 📦 **Volume de Mídia:** | **`35.90 GB`** | 100% do acervo audiovisual do curso |
-| 🕒 **Carga Horária Total:** | **`24.91 horas`** | Duração total dos 49 vídeos |
+| 🕒 **Carga Horária Total:** | **`24.91 horas`** | Duração total das 49 partes em vídeo |
 | 💾 **Armazenamento no Mac:** | **`0 GB de resíduo de vídeo`** | Descarte imediato do MP4 temporário após extração do áudio |
 | 🤖 **Custo de IA:** | **`R$ 0,00 (0 tokens)`** | Whisper Large-v3-Turbo local (Apple Silicon GPU Metal) |
