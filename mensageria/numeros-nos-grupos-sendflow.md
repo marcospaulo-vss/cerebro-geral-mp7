@@ -81,6 +81,24 @@ Com o "pode continuar", campanha em que o número já estava em todos os grupos,
 - 17h34: 1832 recebeu o primeiro aviso de limite (429) na Grupos Alunos AURUM 2026. Parado até 01/12; a AURUM ficou incompleta e é refeita amanhã antes da próxima da fila.
 - Links inválidos valem para todos os números: essas campanhas ficam para o diagnóstico grupo a grupo.
 
+## 01/12/2026, manhã: entradas e pausa
+
+- 1223: PB GERAL concluída; PB MQL em andamento.
+- 1832: refazendo a Grupos Alunos AURUM 2026 (estava em 108 de 117 grupos).
+- 6247: Time Holding Brasil entrou; BF26 Outros já estava; ETHB Interessados e CnSo com link inválido.
+- 6536: atm-21 e atm-20 já estava; sem-21 entrou; FuNA pulada (link inválido).
+- Nenhum aviso de limite (429). Às 10h50 ele mandou pausar: as 4 entradas foram pausadas (não canceladas). Para retomar, abrir de novo a mesma campanha em cada número.
+
+Total em grupos das campanhas (busca de participante, 01/12 ~10h55; grupo que está em mais de uma campanha conta mais de uma vez):
+
+| Número | Grupos | Campanhas | Em 27/11 |
+|---|---|---|---|
+| 1223 | 476 | 41 | 465 |
+| 1832 | 474 | 40 | 352 |
+| 6536 | 415 | 32 | 393 |
+| 6247 | 295 | 31 | 270 |
+| Total | 1.660 | | 1.480 |
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
