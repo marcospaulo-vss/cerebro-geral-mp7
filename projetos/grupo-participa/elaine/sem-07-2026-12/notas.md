@@ -186,3 +186,4 @@ atualizado: 2026-11-25
 | 02/12 12h20 | GRUPO | 19:30 sem efeito nos GIFs de ao vivo (GA/GM 2B, 7B, 8B, 9B): re-renderizados e trocados no gist, mesmo link das ações agendadas (inclui o de hoje às 19h30) | FEITO | R$ 0 |
 | 02/12 11h58 | E-MAIL | Live 3: email-24 (E006) ENVIADO 11h58 a 847 (AC 4026), botão para o grupo do Seminário; email-25 (18h30, AC 4029) e email-26 (19h30, AC 4030) agendados. Scripts em pecas/fonte/live3/ | ENVIADO | R$ 0 |
 | 02/12 12h00 | API | Live 3: 3 templates live3_*_u1 em análise (Utilidade), arte _v2 com botão do grupo; agenda3.py roda sozinha (api-23 ao aprovar, api-24 18h30, api-25 19h30, teste no 1203 antes). Docs do Drive com a versão no ar | AGENDADO | até R$ 68 por envio |
+| 02/12 12h06 | API | api-23 Live 3 · Hoje ENVIADO 12h06 a 851; às 12h27 705 entregues, 39 falhas, 17 cliques no botão do grupo. 1 hora (18h30) e começou (19h30) aprovados e agendados | ENVIADO | ~R$ 56 |
