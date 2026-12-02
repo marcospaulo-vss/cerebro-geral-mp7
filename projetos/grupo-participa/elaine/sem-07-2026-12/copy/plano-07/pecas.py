@@ -237,3 +237,47 @@ DIA = {
  '06/12': 'Confirmar: a mensagem mais importante, segundo o Ladeira. Pedir o "eu vou" com o evento do WhatsApp e a enquete no grupo, o "amanhã" para toda a base na API e o "posso contar com você?" no e-mail.',
  '07/12': 'Meteórico: o dia mais importante. Os três canais se revezam, do "é hoje" às 7h ao "começou" às 19h30, e o ângulo vencedor da semana volta às 12h–14h.',
 }
+
+# 02/12 (Marcos): API começa hoje e é UM template só, com imagem ou GIF no cabeçalho, botão de link e "Não quero participar".
+# A cada envio muda só a arte do cabeçalho, a frase {{2}} e o sufixo do link (placar por envio).
+TPL = dict(nome='sem07_convite_u1', corpo='Olá, {{1}}.\n\n{{2}}\n\nSeminário de Estruturação Patrimonial da Família · 07, 08 e 09/12, às 19h30 · gratuito, no YouTube.',
+           bts=['Quero participar', 'Não quero participar'])
+P[:] = [p for p in P if p['canal'] != 'api']
+def api(c, d, s, h, et, tema, seg, arte, fmt, v2, link, obj, bom, ruim, fon):
+    P.append(dict(canal='api', c=c, d=d, s=s, h=h, et=et, tema=tema, seg=seg, arte=arte, fmt=fmt, v2=v2, link=link,
+                  txt=TPL['corpo'].replace('{{2}}', v2), bts=TPL['bts'], obj=obj, bom=bom, ruim=ruim, fon=fon, st='nova'))
+api('A00', '02/12', 'quarta', '18h00', 1, 'Reencontro · quentes', 'Quem já assistiu a um seminário da Dra. Elaine', dict(t='evento', f='elaine_estudio_sorriso_1', cd='2026-12-07T19:30:00-03:00'), 'GIF',
+    'Aviso para quem já participou de um evento da Dra. Elaine Montenegro: o novo Seminário começa na segunda, e desta vez você sai com o custo do inventário da sua família anotado no papel.', 'sem-ap0',
+    'Reabrir a conversa com quem já conhece a Dra. Elaine, no mesmo dia do grupo e do e-mail.',
+    'Amanhã, o mesmo template vai para quem se inscreveu antes e não veio (A01).', 'Amanhã, imagem parada no lugar do GIF e o tema da noite na frase {{2}}.',
+    'Template único. Cabeçalho: arte do evento com contagem.')
+api('A01', '03/12', 'quinta', '11h00', 2, 'A lei decide · não assistiram', 'Quem se inscreveu num seminário anterior e não assistiu', dict(t='foto', f='elaine_sala_blazer_azul', fr='"Essa casa vai ser sua."', g='Os irmãos nunca tinham ouvido falar.'), 'Imagem',
+    'Aviso: a lei decide para onde vai o que é seu, e ela não sabe o que você prometeu para cada filho. É o tema da 1ª noite do Seminário, na segunda, 07/12.', 'sem-ap1',
+    'Abrir a oportunidade para quem quis vir antes e não conseguiu.',
+    'Sexta, o mesmo formato vai para quem nunca se inscreveu.', 'Sexta, a frase {{2}} passa a abrir com o número (o imposto do filho).',
+    'Vídeo 3 (03/12): a dona Neusa.')
+api('A02', '04/12', 'sexta', '11h00', 2, 'O imposto do filho · nunca inscritos', 'MQL que nunca se inscreveu num seminário', dict(t='gif-imposto'), 'GIF',
+    'Aviso: quanto o seu filho vai pagar de imposto para receber o que você deixar? Essa conta é feita na 1ª noite do Seminário, na segunda, 07/12.', 'sem-ap2',
+    'Chegar à parte mais fria da base com uma pergunta que ninguém sabe responder.',
+    'Sábado, o template vai para todos que ainda não se inscreveram.', 'Sábado, só para os quentes e para quem clicou (economia).',
+    'Live 2 (30/11): o imposto antes da partilha.')
+api('A03', '05/12', 'sábado', '10h00', 2, '"Já fiz testamento" · todos', 'Todos que ainda não se inscreveram', dict(t='foto', f='elaine_sala_blazer_azul', fr='"Eu já fiz testamento."', g='A família passa pelo inventário do mesmo jeito.'), 'Imagem',
+    'Aviso para quem já fez testamento: ele é cumprido dentro do inventário, e a família passa por ele do mesmo jeito. Isso é explicado no Seminário, a partir de segunda, 07/12.', 'sem-ap3',
+    'Quebrar a objeção de quem acha que já resolveu.',
+    'Domingo, o "amanhã" vai para todos.', 'Domingo, o "amanhã" vai só para quem clicou em algum envio.',
+    'Live 3 e CPL 1: "o testamento é cumprido dentro do inventário".')
+api('A04', '06/12', 'domingo', '18h00', 3, 'Amanhã · todos', 'Todos que ainda não se inscreveram', dict(t='gif-amanha', f='elaine_estudio_sorriso_1'), 'GIF',
+    'Lembrete: o Seminário começa amanhã, segunda, às 19h30. Separe papel e caneta e chame quem decide com você.', 'sem-ap4',
+    'Pedir o compromisso para o dia seguinte.',
+    'Segunda, os 2 toques vão para todos.', 'Segunda, o das 18h30 vai só para quem clicou.',
+    'Combinados do CPL 1.')
+api('A05', '07/12', 'segunda', '09h00', 4, 'É hoje · todos', 'Todos que ainda não se inscreveram', dict(t='cartaz', f='elaine_sala_blazer_azul', n='1ª NOITE', cd='2026-12-07T19:30:00-03:00'), 'GIF',
+    'Aviso: é hoje, às 19h30, a 1ª noite do Seminário. Você sai com o custo do inventário da sua família anotado no papel.', 'sem-ap5',
+    'O toque principal do dia, na base inteira.', '—', '—', 'Meteórico.')
+api('A06', '07/12', 'segunda', '18h30', 4, 'Falta 1 hora · todos', 'Todos que ainda não se inscreveram', dict(t='foto', f='elaine_escritorio_escuro', fr='Falta 1 hora.', g='Ainda dá tempo de se inscrever.'), 'Imagem',
+    'Falta 1 hora para a 1ª noite do Seminário. Ainda dá tempo de garantir o acesso.', 'sem-ap6',
+    'O último toque antes de começar.', '—', '—', 'Meteórico: o toque forte fica perto do início.')
+DIA['02/12'] = 'Reencontro. Voltar a ser lido por quem já veio a um seminário: tirar a culpa de quem não organizou nada e dar um motivo novo (o número da família no papel). O grupo leva para a live 3 de hoje, o e-mail reabre a conversa e a API estreia o template único às 18h, para os quentes.'
+DIA['03/12'] = DIA['03/12'].replace('A API faz o 1º convite, para os quentes.', 'A API vai para quem se inscreveu antes e não veio.')
+DIA['04/12'] = DIA['04/12'].replace('A API convida quem se inscreveu antes e não veio.', 'A API chega a quem nunca se inscreveu.')
+DIA['05/12'] = DIA['05/12'].replace('A API convida quem nunca se inscreveu.', 'A API vai para todos que ainda não se inscreveram.')
