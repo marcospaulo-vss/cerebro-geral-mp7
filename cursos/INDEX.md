@@ -42,7 +42,7 @@ Voltar para [[cursos/CONTEXT]].
 | Manual de PNL, Joseph O'Connor (YouTube, audiobook) | lido (1 vídeo, 11,3 h, 16 capítulos); cérebro em cerebros_referencias/Joseph_OConnor_PNL | 2026-11-17 | [[cursos/manual-pnl-joseph-oconnor-youtube/CURSO]] |
 | Ciência do TikTok Shop (Moisés Leal) | concluído (67 aulas transcritas, 6.08 h); cérebro em cerebros_referencias/Moises_Leal | 2026-11-30 | [[cursos/ciencia-tiktok-shop-moises-leal/CURSO]] |
 | Inteligência Emocional, Daniel Goleman (YouTube, audiobook) | estudado: cérebro pessoal com 18 notas de capítulo (2 vídeos, 16 capítulos) | 2026-11-18 | [[cursos/inteligencia-emocional-goleman-youtube/CURSO]] |
-| A Ordem 2024 (Felipe Alves) | em transcrição e estudo (49 vídeos, 24.91 h, 35.90 GB + 23 PDFs); cérebro em cerebros_referencias/Felipe_Alves | 2026-12-01 | [[cursos/a-ordem-felipe-alves/CURSO]] |
+| A Ordem 2024 (Felipe Alves) | concluído e estudado (49 vídeos, 24.91 h, 35.90 GB + 23 PDFs, 6 notas e 7 frameworks); cérebro em cerebros_referencias/Felipe_Alves | 2026-12-01 | [[cursos/a-ordem-felipe-alves/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].

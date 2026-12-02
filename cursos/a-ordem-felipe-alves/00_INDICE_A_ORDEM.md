@@ -1,13 +1,14 @@
 # 🏛️ A Ordem (2024) — Felipe Alves (Acervo Completo)
 
-> **Status:** 🔄 Pipeline em andamento (Whisper Large-v3-Turbo Apple Metal M1 — Custo R$ 0,00)
-> **Total de Vídeos:** 49 vídeos catalogados em 6 módulos + 23 apostilas em PDF
+> **Status:** ✅ 100% Concluído, Transcrito e Estudado (Whisper Large-v3-Turbo Apple Metal M1 - Custo R$ 0,00)
+> **Total de Vídeos:** 49 vídeos catalogados em 6 módulos + 23 apostilas em PDF + 6 notas de estudo (`estudo/`)
 > **Carga Horária Total:** 24.91 horas de conteúdo
 > **Volume de Dados:** 35.9 GB
 > **Especialista:** Felipe Alves
 > **Origem:** Telegram (Canal ID: -1002162017633)
 > **Cérebro de Referência:** [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS|Dossiê Felipe Alves]]
-> **Mapa Mental:** [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL|Mapa Mental A Ordem]]
+> **Mapa Mental & Decisões:** [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL|Mapa Mental A Ordem]]
+> **Síntese do Estudo:** [[cursos/a-ordem-felipe-alves/estudo/00-SINTESE-GERAL|Estudo Consolidado (6 Blocos)]]
 > **Ficha do Curso:** [[cursos/a-ordem-felipe-alves/CURSO|Ficha Geral]]
 > **Painel de Acompanhamento:** [[00_STATUS_PROCESSO_A_ORDEM|Status do Processo]]
 
