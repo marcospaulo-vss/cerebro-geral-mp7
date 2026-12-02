@@ -99,6 +99,36 @@ Total em grupos das campanhas (busca de participante, 01/12 ~10h55; grupo que es
 | 6247 | 295 | 31 | 270 |
 | Total | 1.660 | | 1.480 |
 
+## 02/12/2026, manhã: seminários (pedido: números dentro e admin)
+
+Conectados: 1223, 1832, 6247, 6536, 5975, 2536, 1410 (voltou, sem suspensão) e 0541; 5005 só SV; 6933 banido. Entradas seguem pausadas desde 01/12 10h50.
+
+**seminario-2026-12 (07/12, 4 grupos):**
+- Admin nos 4 (diagnóstico de 02/12): 1223, 1832, 6247, 6536, 5975 e 2536.
+- 1410 e 0541 dentro dos 4 (busca de participante). 1410 promovido a admin às 11h0x pelo 1223 (pedido dele).
+- Dra. Elaine (0511) e Isa (0186) dentro do #1, #2 e #4; fora do #3. 9362 fora de todos (não aparece em nenhum grupo do SendFlow).
+
+**Campanhas antigas de seminário (grupos nossos dentro, busca de participante 02/12):**
+
+| Campanha | Grupos | 1223 | 1832 | 6247 | 6536 | 2536 | 5975 | 0541 |
+|---|---|---|---|---|---|---|---|---|
+| Seminário Antigos Marcio | 125 | 59 | 70 | 21 | ~97 | 0 | 0 | 0 |
+| Antigos Seminário de Estruturação | 120 | 18 | 19 | 5 | 31 | 30 | 24 | 0 |
+| sem-21 | 15 | 14 | 8 | 14 | 14 | 15 | 6 | 0 |
+| Webnário Antigos | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sem-atm-13 | 6 | 5 | 5 | 5 | 5 | 5 | 0 | 0 |
+| sem-atm-09 | 5 | 2 | 2 | 2 | 0 | 4 | 0 | 2 |
+| sem-atm-27 | 3 | 1 | 1 | 1 | 0 | 2 | 3 | 3 |
+| sem-atm (Z3D6) | 2 | 1 | 1 | 0 | 0 | 2 | 0 | 2 |
+| Live Direto ao Ponto Seminário | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sem-atm (Direto ao Ponto) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Leads Antigos Seminário Julho | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Interessados no Próximo | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+1410 em nenhum grupo antigo de seminário. Admin nos antigos: no sem-21 e no Seminário Antigos Marcio o diagnóstico deu 0 admin para 1832, 6247 e 6536. Entradas abertas às 11h1x: 5975, 6247 e 1832 no Seminário Antigos Marcio; 6536, 1223 e 2536 no Antigos Seminário de Estruturação.
+
+**Erro meu:** a leitura dos diagnósticos pela REST mandou 13 consultas seguidas por rodada e a chave ficou bloqueada 30 min (até ~11h30). Diagnóstico das outras 12 campanhas de seminário ficou incompleto; contagem por busca de participante (MCP).
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
