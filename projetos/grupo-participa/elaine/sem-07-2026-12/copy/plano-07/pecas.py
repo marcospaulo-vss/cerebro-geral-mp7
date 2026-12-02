@@ -151,7 +151,7 @@ g(c='G13', d='06/12', s='domingo', h='15h00', et=3, tema='Enquete de confirmaç�
   txt='(enquete nativa do WhatsApp, sem legenda)',
   bom='Quem votou "Ainda não me inscrevi" recebe o acesso.', ruim='Às 18h, a mensagem do "amanhã" leva o link logo na 1ª linha.',
   fon='Ladeira: confirmar presença e ler o silêncio.')
-g(c='G14', d='06/12', s='domingo', h='18h00', et=3, st='agendada', tema='Amanhã: chame quem decide (GA6)', fmt='GIF', arte=dict(t='gif-amanha', f='elaine_estudio_sorriso_1'),
+g(c='G14', d='06/12', s='domingo', h='18h00', et=3, st='agendada', tema='Amanhã: chame quem decide (GA6)', fmt='Foto', arte=dict(t='foto', f='elaine_estudio_sorriso_1', fr='Amanhã, 19h30.', g='Chame quem decide com você.'),
   obj='Fazer a família assistir junto.',
   txt=f'*Amanhã começa. E eu quero que você assista acompanhado.*\n\nChame quem decide com você: marido, esposa, filhos. Segunda, às 19h30, gratuito:\n👉 {L}',
   bom='O "chame quem decide" segue no "falta pouco" de segunda.', ruim='Segunda às 17h, só data, hora e link.',
@@ -181,7 +181,7 @@ g(c='G15', d='07/12', s='segunda', h='08h00', et=4, tema='É hoje', fmt='GIF', a
   txt=f'*É hoje, às 19h30.*\n\nA primeira noite do Seminário: você sai com o custo do inventário da sua família anotado no papel. A inscrição fica aberta até começar:\n👉 {L}',
   bom='Mantém a sequência.', ruim='Às 11h, a pergunta "será que a sua família precisa?" sobe para a 1ª linha.',
   fon='Meteórico da casa (ATM do Prof. Marcio: 439 inscritos). Érico: abrir com data e hora.')
-g(c='G16', d='07/12', s='segunda', h='11h00', et=4, st='agendada', tema='Hoje: será que a sua família precisa? (GA7)', fmt='Foto', arte=dict(t='evento', f='elaine_estudio_sorriso_1', cd='2026-12-07T19:30:00-03:00'),
+g(c='G16', d='07/12', s='segunda', h='11h00', et=4, st='agendada', tema='Hoje: será que a sua família precisa? (GA7)', fmt='GIF', arte=dict(t='evento', f='elaine_estudio_sorriso_1', cd='2026-12-07T19:30:00-03:00'),
   obj='O tema da 1ª noite como pergunta.',
   txt=f'*Hoje, às 19h30: será que a sua família precisa de estruturação patrimonial?*\n👉 {L}\n\nSepare papel e caneta e chame quem decide com você.',
   bom='Segue a sequência.', ruim='Às 14h, o ângulo vencedor da semana.',
