@@ -15,7 +15,7 @@ js_rev = tpl[tpl.index('/* ---------- revisão compartilhada'):tpl.index('</scri
 pag = open(R + '/plano-modelo.html').read()
 M = pc.P
 for k, v in (('%%STYLE%%', style), ('%%JSARTE%%', js_arte), ('%%JSREV%%', js_rev), ('%%CRIT%%', json.dumps(pc.CRIT, ensure_ascii=False)),
-             ('%%ETAPAS%%', json.dumps(pc.E, ensure_ascii=False)), ('%%MSGS%%', json.dumps(M, ensure_ascii=False).replace('</', '<\\/')),
+             ('%%ETAPAS%%', json.dumps(pc.E, ensure_ascii=False)), ('%%DIAEST%%', json.dumps(pc.DIA, ensure_ascii=False)), ('%%MSGS%%', json.dumps(M, ensure_ascii=False).replace('</', '<\\/')),
              ('%%FOTOS%%', json.dumps(ns['F'])), ('%%SIMB%%', ns['SIMB']), ('%%LOGO%%', ns['LOGO']), ('%%N4%%', ns['N4']), ('%%N7%%', ns['N7'])):
     pag = pag.replace(k, v)
 assert '%%' not in pag, re.findall(r'%%\w+%%', pag)

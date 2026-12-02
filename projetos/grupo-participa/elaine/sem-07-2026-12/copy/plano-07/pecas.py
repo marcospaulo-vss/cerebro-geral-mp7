@@ -228,3 +228,12 @@ e(c='E13', d='07/12', s='segunda', h='19h30', et=4, tema='Começou', foto='elain
   txt='Olá, %FIRSTNAME%,\n\nA primeira noite do meu Seminário começou agora.\n\nSerá que a sua família precisa de estruturação patrimonial? Entre e descubra.',
   bt='ENTRAR AGORA', obj='Última chamada.', bom='—', ruim='—', fon='Estreia gravada: "no ar", nunca "ao vivo".')
 for p in P: p.setdefault('st', 'nova')
+# estratégia de cada dia (cabeçalho do bloco do dia)
+DIA = {
+ '02/12': 'Reencontro. Voltar a ser lido por quem já veio a um seminário: tirar a culpa de quem não organizou nada e dar um motivo novo (o número da família no papel). O grupo leva para a live 3 de hoje; o e-mail reabre a conversa. A API começa amanhã, quando a base estiver pronta.',
+ '03/12': 'Abrir a oportunidade: quem decide para onde vai o que é seu é a lei, não você. De manhã, a enquete faz o grupo responder e já inscreve quem vota "Sim". O e-mail conta a história da casa vendida. A API faz o 1º convite, para os quentes.',
+ '04/12': 'Ampliar com números: o imposto do filho e o caso Rafael, que perdeu 44% sem briga nenhuma. O e-mail conta o caso inteiro; o grupo mostra a conta em uma imagem. A API convida quem se inscreveu antes e não veio.',
+ '05/12': 'Quebrar a objeção de quem acha que já resolveu ("já fiz testamento", "meu seguro cobre"). O e-mail responde as 4 frases mais ouvidas; o grupo traz a principal e a pergunta da noite. A API convida quem nunca se inscreveu.',
+ '06/12': 'Confirmar: a mensagem mais importante, segundo o Ladeira. Pedir o "eu vou" com o evento do WhatsApp e a enquete no grupo, o "amanhã" para toda a base na API e o "posso contar com você?" no e-mail.',
+ '07/12': 'Meteórico: o dia mais importante. Os três canais se revezam, do "é hoje" às 7h ao "começou" às 19h30, e o ângulo vencedor da semana volta às 12h–14h.',
+}

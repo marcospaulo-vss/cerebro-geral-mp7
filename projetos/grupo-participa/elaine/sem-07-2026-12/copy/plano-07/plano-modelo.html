@@ -144,8 +144,8 @@
 
 <section class="sec">
   <h2>6. As mensagens</h2>
-  <p class="sub">Todas as peças, na ordem do envio. As mensagens de grupo estão na versão dos grupos da Elaine. Nos grupos do Prof. Marcio, a mesma peça vai em tom de aviso, sem dizer quem envia, com o link sem-gm. As que já estão agendadas no SendFlow aparecem marcadas, com a legenda encurtada.</p>
-  <div class="filtros" role="group" aria-label="Canal"><button type="button" data-f="" aria-pressed="true">Todas</button><button type="button" data-f="grupo" aria-pressed="false">Grupo</button><button type="button" data-f="api" aria-pressed="false">API</button><button type="button" data-f="email" aria-pressed="false">E-mail</button></div>
+  <p class="sub">Todas as peças, na ordem do envio. Um bloco por dia: a data e a estratégia do dia em cima e, embaixo, <b>E-mail à esquerda, API no centro e Grupo à direita</b>. Toque em "Caminho e revisão" para ver o que fazer se der certo ou não e para aprovar. As mensagens de grupo estão na versão dos grupos da Elaine. Nos grupos do Prof. Marcio, a mesma peça vai em tom de aviso, sem dizer quem envia, com o link sem-gm. As que já estão agendadas no SendFlow aparecem marcadas, com a legenda encurtada.</p>
+  
   <div class="resumo" id="resumo" style="margin-top:14px"></div>
   <div id="lista"></div>
 </section>
@@ -166,7 +166,7 @@
 </main>
 
 <script>
-var FO=%%FOTOS%%, M=%%MSGS%%, SIMB="%%SIMB%%", LOGO="%%LOGO%%", CRIT=%%CRIT%%, ET=%%ETAPAS%%;
+var FO=%%FOTOS%%, M=%%MSGS%%, SIMB="%%SIMB%%", LOGO="%%LOGO%%", CRIT=%%CRIT%%, ET=%%ETAPAS%%, DE=%%DIAEST%%;
 %%JSARTE%%
 var CN={grupo:'Grupo',api:'API',email:'E-mail'};
 function nl(s){return esc(s).replace(/\n/g,'<br>')}
@@ -183,18 +183,17 @@ function cam(m){var t='<div class="cam"><div class="o"><b>Objetivo:</b> '+esc(m.
  if(m.bom&&m.bom!='—')t+='<div class="b"><b>Deu bom:</b> '+esc(m.bom)+'</div><div class="r"><b>Não deu:</b> '+esc(m.ruim)+'</div>';
  t+='<div class="m">'+esc(CRIT[m.canal])+'</div><div class="m">Fonte: '+esc(m.fon)+'</div></div>';return t}
 var lista=document.getElementById('lista'),dias=[];M.forEach(function(m){if(dias.indexOf(m.d)<0)dias.push(m.d)});
-dias.forEach(function(d){var ms=M.filter(function(m){return m.d==d}),et=ms[0].et,dh=document.createElement('div');dh.className='dh'+(d=='07/12'?' d7':'');
- var c=function(k){return ms.filter(function(m){return m.canal==k}).length};
- dh.innerHTML='<h3>'+d+' · '+ms[0].s+'</h3><span class="et">Etapa '+et+' · '+ET[et]+'</span><span class="ct">'+c('grupo')+' grupo · '+c('api')+' API · '+c('email')+' e-mail</span>';dh.setAttribute('data-dia',d);lista.appendChild(dh);
- ms.sort(function(a,b){return a.h<b.h?-1:1}).forEach(function(m){var el=document.createElement('section');el.className='dia';el.setAttribute('data-canal',m.canal);el.setAttribute('data-dia',d);
-  var st=m.st!='nova'?'<span class="stt '+m.st+'">'+(m.st=='enviada'?'já enviada':'já agendada · encurtar')+'</span>':'';
-  var dt='<div class="dt"><span class="d">'+m.h+'</span><span class="s">'+m.s+', '+m.d+'</span><span class="cn2 k-'+m.canal+'">'+CN[m.canal]+'</span>'+st+'<span class="c">'+m.c+' · '+esc(m.tema)+'</span>'+(m.seg?'<span class="fonte">Para: '+esc(m.seg)+'</span>':'')+'</div>',mid='',dir='';
-  if(m.canal=='grupo'){var a=m.arte;mid=a.t=='enquete'?poll(a):a.t=='evento-wa'?evw(a):marcaGif(arte(a,m),m);
-   dir='<div class="leg"><h3>Legenda</h3>'+(/^\(/.test(m.txt)?'<p style="margin:0;color:var(--mudo);font-size:13.5px">'+esc(m.txt)+'</p>':'<div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div>')+cam(m)+rv(m.c)+'</div>'}
-  else if(m.canal=='api'){mid=tplw(m);
-   dir='<div class="leg"><h3>'+(m.ses?'Depois do "Ver detalhes" (mensagem de sessão)':'Sem segunda mensagem')+'</h3>'+(m.ses?'<div class="ses">'+marcaGif(arte(m.ses.arte,{fmt:/gif|cartaz/.test(m.ses.arte.t)?'GIF':'Foto'}),{fmt:/gif|cartaz/.test(m.ses.arte.t)?'GIF':'Foto'})+'<div class="zap"><div class="bol">'+wa(m.ses.txt)+'</div></div></div>':'')+cam(m)+rv(m.c)+'</div>'}
-  else{mid=email(m);dir='<div class="leg"><h3>E-mail</h3><div class="meta-em"><div><b>Assunto</b>'+esc(m.ass)+'</div><div><b>Pré-cabeçalho</b>'+esc(m.pre)+'</div><div><b>Botão</b>'+esc(m.bt)+'</div></div>'+cam(m)+rv(m.c)+'</div>'}
-  el.innerHTML=dt+'<div>'+mid+'</div>'+dir;lista.appendChild(el)})});
+function peca(m){var st=m.st!='nova'?'<span class="stt '+m.st+'">'+(m.st=='enviada'?'já enviada':'já agendada · encurtar')+'</span>':'',vis='',txt='';
+ if(m.canal=='grupo'){var a=m.arte;vis=a.t=='enquete'?poll(a):a.t=='evento-wa'?evw(a):marcaGif(arte(a,m),m);
+  txt=/^\(/.test(m.txt)?'':'<div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div>'}
+ else if(m.canal=='api'){vis=tplw(m);if(m.ses){var f={fmt:/gif|cartaz/.test(m.ses.arte.t)?'GIF':'Foto'};txt='<div class="sesh">Depois do "Ver detalhes" (mensagem de sessão, sem custo de template)</div><div class="ses">'+marcaGif(arte(m.ses.arte,f),f)+'<div class="zap"><div class="bol">'+wa(m.ses.txt)+'</div></div></div>'}}
+ else{vis='<div class="meta-em"><div><b>Assunto</b>'+esc(m.ass)+'</div><div><b>Pré-cabeçalho</b>'+esc(m.pre)+'</div></div>'+email(m)}
+ return '<article class="pc"><div class="pch"><span class="hh">'+m.h+'</span><span class="cc">'+m.c+' · '+esc(m.tema)+'</span>'+st+(m.seg?'<span class="sg">Para: '+esc(m.seg)+'</span>':'')+'</div>'+vis+txt+
+  '<details class="cr"><summary>Caminho e revisão</summary>'+cam(m)+rv(m.c)+'</details></article>'}
+dias.forEach(function(d){var ms=M.filter(function(m){return m.d==d}).sort(function(a,b){return a.h<b.h?-1:1}),et=ms[0].et,bl=document.createElement('section');bl.className='blk'+(d=='07/12'?' d7':'');
+ var col=function(k,t){var x=ms.filter(function(m){return m.canal==k});return '<div class="col"><div class="colh k-'+k+'">'+t+' <small>'+x.length+'</small></div>'+(x.length?x.map(peca).join(''):'<p class="vz">Sem envio neste dia.</p>')+'</div>'};
+ bl.innerHTML='<div class="bh"><div class="bd1"><span class="dd">'+d+'</span><span class="ds2">'+ms[0].s+'</span></div><div class="bd2"><span class="et">Etapa '+et+' · '+ET[et]+'</span><p>'+esc(DE[d]||'')+'</p></div></div>'+
+  '<div class="cols">'+col('email','E-mail')+col('api','API')+col('grupo','Grupo')+'</div>';lista.appendChild(bl)});
 /* frequência por dia */
 (function(){var t='<thead><tr><th>Dia</th><th>Etapa</th><th class="num">Grupo</th><th class="num">API</th><th class="num">E-mail</th><th class="num">Total</th><th></th></tr></thead><tbody>',tg=0,ta=0,te=0;
  dias.forEach(function(d){var ms=M.filter(function(m){return m.d==d}),c=function(k){return ms.filter(function(m){return m.canal==k}).length},g=c('grupo'),a=c('api'),e=c('email');tg+=g;ta+=a;te+=e;
@@ -204,9 +203,22 @@ dias.forEach(function(d){var ms=M.filter(function(m){return m.d==d}),et=ms[0].et
  document.getElementById('fq').innerHTML=t;
  var ch=document.getElementById('chips');[['Grupo',tg+' peças'],['API',ta+' templates'],['E-mail',te+' e-mails'],['Até','07/12, 19h30']].forEach(function(x){var s=document.createElement('span');s.className='ch';s.textContent=x[0]+': ';var b=document.createElement('b');b.textContent=x[1];s.appendChild(b);ch.appendChild(s)})})();
 document.getElementById('crit').innerHTML=['grupo','api','email'].map(function(k){return '<span style="display:block;margin-top:4px"><b style="display:inline;font-size:12px;letter-spacing:0;text-transform:none;color:var(--fg)">'+CN[k]+':</b> '+esc(CRIT[k])+'</span>'}).join('');
-[].forEach.call(document.querySelectorAll('.filtros button'),function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');[].forEach.call(document.querySelectorAll('.filtros button'),function(x){x.setAttribute('aria-pressed',String(x==b))});
- [].forEach.call(document.querySelectorAll('#lista .dia'),function(s){s.hidden=!!f&&s.getAttribute('data-canal')!=f});
- [].forEach.call(document.querySelectorAll('#lista .dh'),function(h){var d=h.getAttribute('data-dia');h.hidden=![].some.call(document.querySelectorAll('#lista .dia[data-dia="'+d+'"]'),function(s){return !s.hidden})})})});
 %%JSREV%%
 </script>
-<style>#lista .dia[hidden],#lista .dh[hidden]{display:none!important}</style>
+<style>
+.blk{margin-top:28px;background:var(--sup);border:1px solid var(--linha);border-radius:20px;padding:18px}
+.blk.d7{border-color:rgba(238,125,49,.8);box-shadow:0 0 0 1px rgba(238,125,49,.35)}
+.bh{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:start;padding-bottom:16px;border-bottom:1px solid var(--linha);margin-bottom:16px}
+.bh .dd{display:block;font-weight:700;font-size:40px;letter-spacing:-.03em;line-height:1}.blk.d7 .bh .dd{color:var(--lar)}.bh .ds2{display:block;color:var(--mudo);text-transform:uppercase;letter-spacing:.1em;font-size:12px;margin-top:6px}
+.bh .et{display:inline-block;color:var(--lar2);font-weight:700;font-size:15px;margin-bottom:4px}.bh p{margin:0;color:#dfe5ea;max-width:90ch}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.col{display:grid;gap:14px;align-content:start}
+.colh{border-radius:10px;padding:8px 12px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between}.colh small{font-size:12px;opacity:.85}
+.pc{background:var(--bg);border:1px solid var(--linha);border-radius:14px;padding:12px;display:grid;gap:10px;min-width:0}
+.pch{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}.pch .hh{font-weight:700;font-size:22px;letter-spacing:-.02em}.pch .cc{font-size:13px;color:#dfe5ea}.pch .sg{flex-basis:100%;font-size:12px;color:var(--mudo)}
+.pch .stt{display:inline-block;font-size:11.5px;border:1px dashed var(--linha);border-radius:7px;padding:1px 7px}.pch .stt.enviada{border-color:#2f9e6a;color:#5fd39b}.pch .stt.agendada{border-color:#4c8fe0;color:#9cc3f5}
+.pc .art{width:100%}.sesh{font-size:12px;color:var(--lar2);font-weight:700;letter-spacing:.04em}.ses .art{max-width:200px}
+.vz{margin:0;color:var(--mudo);font-size:13.5px;padding:8px 2px}
+.cr summary{cursor:pointer;color:var(--lar2);font-weight:700;font-size:13px}.cr[open] summary{margin-bottom:8px}.cr .rv{margin-top:8px}
+@media (max-width:980px){.cols{grid-template-columns:1fr}.bh{grid-template-columns:1fr}}
+</style>
