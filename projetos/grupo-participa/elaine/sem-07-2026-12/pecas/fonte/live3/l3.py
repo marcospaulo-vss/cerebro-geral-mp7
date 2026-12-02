@@ -21,6 +21,8 @@ PECA = {
  'api-25': ('A061', 'sem_07_2026_12_live3_comecou_u1', 'Receber o acesso', 'uma-peca-so-ap', 'sem_07_l3_comecou_v2.jpg',
    OI + f'Aviso: a live {S} começou agora, no YouTube.\n\nA frase mais perigosa é "isso eu já resolvi". Toque em Receber o acesso: o link da live está no grupo do Seminário.'),
 }
+# 02/12 19h35: reenvio do ao vivo (saiu com o código api-26 no bulkId e na base de entregas) para todos com o botão direto na live do YouTube (ordem do Marcos); mesmo template aprovado, link próprio
+PECA['api-25b'] = PECA['api-25'][:3] + ('ao-vivo-agora-ap',) + PECA['api-25'][4:]
 EMAIL_SLUG = {'E006': 'isso-eu-ja-resolvi-e', 'E035': 'falta-uma-peca-e', 'E036': 'uma-peca-so-e'}
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def post(u, b, h, m='POST'): return json.load(urllib.request.urlopen(urllib.request.Request(u, data=json.dumps(b).encode(), method=m, headers=h), timeout=90))
@@ -74,7 +76,7 @@ else:
     cod, modo = sys.argv[1], sys.argv[2]; assert cod in PECA; p = PECA[cod]
     if modo == '--contar': a, n, s = alvo(cod); print(f'{cod}: inscritos {n} · vão receber {len(a)} (+1203) · saíram {s} · custo até R$ {(len(a) + 1) * .08:.2f}'); sys.exit()
     t = tpls().get(p[1]); assert t and t['status'] == 'APPROVED' and t['category'] == 'UTILITY', f'{p[1]} não está aprovado em Utilidade: {t and (t["status"], t["category"])}'
-    u = links_ver([p[3]])[p[3]]['url']; assert 'sndflw.com/i/seminario-2026-12' in u or (cod == 'api-24' and 'youtube.com/live/jpQFEqwTc-8' in u), 'link curto não aponta para o grupo nem para a live'  # 02/12 17h50: 1 hora vai direto para a live no YouTube (ordem do Marcos)
+    u = links_ver([p[3]])[p[3]]['url']; assert 'sndflw.com/i/seminario-2026-12' in u or (cod in ('api-24', 'api-25', 'api-25b') and 'youtube.com/live/jpQFEqwTc-8' in u), 'link curto não aponta para o grupo nem para a live'  # 02/12 17h50: 1 hora vai direto para a live no YouTube (ordem do Marcos)
     if modo == '--teste': print(enviar([msg(cod, TESTE, f'teste-{TAG}-{cod}')], f'teste-{TAG}-{cod}-{int(time.time())}'))
     elif modo == '--envio':
         assert not os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')), 'PAUSADO'
