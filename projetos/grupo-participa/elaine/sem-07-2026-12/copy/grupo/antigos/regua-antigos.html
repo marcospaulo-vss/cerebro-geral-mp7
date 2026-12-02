@@ -201,16 +201,8 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 </div></header>
 
 <main class="w">
-  <h2>Como a régua funciona</h2>
-  <div class="regras">
-    <div><b>Públicos</b>Grupos antigos dos eventos da Dra. Elaine e grupos do Prof. Marcio, cada um na sua aba. Só mensagem: nada de trocar nome, descrição ou foto.</div>
-    <div><b>Formato</b>Arte 4:5 (foto ou GIF) com a legenda junto. A arte segue o Instagram: foto da Elaine, frase em branco, gancho em laranja e o rodapé com os dois nomes.</div>
-    <div><b>Uma ação</b>Garantir a vaga pelo link de cada público, que leva à página de inscrição e mede cliques e inscrições separados.</div>
-    <div><b>Fonte</b>Cada motivo vem do roteiro do conteúdo do dia (live, vídeo ou noite do Seminário). Sem oferta e sem preço.</div>
-  </div>
-
-  <div class="cab2"><h2>As mensagens</h2><div class="abas" role="tablist" aria-label="Público"><button role="tab" id="ab-estr" aria-selected="true" aria-controls="estr">Estratégia <small>02 a 09/12</small></button><button role="tab" id="ab-elaine" aria-selected="false" aria-controls="dias">Grupos antigos da Elaine <small>sem-ga</small></button><button role="tab" id="ab-marcio" aria-selected="false" aria-controls="dias2">Grupos do Prof. Marcio <small>sem-gm</small></button></div></div>
-  <div class="resumo" id="resumo"></div><div class="dias" id="estr" role="tabpanel" aria-labelledby="ab-estr"><div class="es">
+  <h2>Estratégia</h2>
+  <section id="estr" aria-label="Estratégia"><div class="es">
 <div class="nota-m"><b>Estratégia de reativação até o Seminário (02 a 09/12)</b> para grupos antigos, API e e-mail. Montada pelo método do Érico Rocha e do Leandro Ladeira (cérebros de referência) e pelo que funcionou nos eventos da casa. Aqui está só a estratégia; as mensagens saem depois, em cima dela.</div>
 
 <h3>1. O que o envio de ontem mostrou</h3>
@@ -316,7 +308,18 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 </ul>
 <p class="rod2">Fontes: Érico, frameworks 05 (lista de inscritos), 08 (régua relâmpago e copy de mensagem) e 11 (riscos). Ladeira, frameworks 05 (convite, confirmação e grupo), 07 (tipos de pico), 04 (e-mail x WhatsApp) e aplicação na Participa, item 3.2. Casa: fechamento do ATM do Prof. Marcio e mensageria/aplicacao-ladeira-erico.md.</p>
 </div>
-</div><div class="dias" id="dias" role="tabpanel" aria-labelledby="ab-elaine" hidden></div><div class="dias" id="dias2" role="tabpanel" aria-labelledby="ab-marcio" hidden><div class="nota-m">Mesmas artes e histórias da régua aprovada para os grupos da Elaine, em tom de <b>aviso</b>: o texto não diz quem envia e não fala em primeira pessoa. Link próprio, <b>o.guardioesdolegado.com.br/sem-gm</b>, para medir esse público separado. Vai só para os grupos antigos de seminário do Prof. Marcio (o ATM dele fica de fora: é público de advogados e contadores).</div></div>
+</section>
+
+  <h2>Como a régua funciona</h2>
+  <div class="regras">
+    <div><b>Públicos</b>Grupos antigos dos eventos da Dra. Elaine e grupos do Prof. Marcio, cada um na sua aba. Só mensagem: nada de trocar nome, descrição ou foto.</div>
+    <div><b>Formato</b>Arte 4:5 (foto ou GIF) com a legenda junto. A arte segue o Instagram: foto da Elaine, frase em branco, gancho em laranja e o rodapé com os dois nomes.</div>
+    <div><b>Uma ação</b>Garantir a vaga pelo link de cada público, que leva à página de inscrição e mede cliques e inscrições separados.</div>
+    <div><b>Fonte</b>Cada motivo vem do roteiro do conteúdo do dia (live, vídeo ou noite do Seminário). Sem oferta e sem preço.</div>
+  </div>
+
+  <div class="cab2"><h2>As mensagens</h2><div class="abas" role="tablist" aria-label="Público"><button role="tab" id="ab-elaine" aria-selected="true" aria-controls="dias">Grupos antigos da Elaine <small>sem-ga</small></button><button role="tab" id="ab-marcio" aria-selected="false" aria-controls="dias2">Grupos do Prof. Marcio <small>sem-gm</small></button></div></div>
+  <div class="resumo" id="resumo"></div><div class="dias" id="dias" role="tabpanel" aria-labelledby="ab-elaine"></div><div class="dias" id="dias2" role="tabpanel" aria-labelledby="ab-marcio" hidden><div class="nota-m">Mesmas artes e histórias da régua aprovada para os grupos da Elaine, em tom de <b>aviso</b>: o texto não diz quem envia e não fala em primeira pessoa. Link próprio, <b>o.guardioesdolegado.com.br/sem-gm</b>, para medir esse público separado. Vai só para os grupos antigos de seminário do Prof. Marcio (o ATM dele fica de fora: é público de advogados e contadores).</div></div>
 
   <h2>Situação</h2>
   <ol class="pend">
@@ -356,8 +359,8 @@ M.forEach(function(m,i){var el=document.createElement('section');el.className='d
  (m.pub=='marcio'?box2:box).appendChild(el);
  el.querySelector('.bt').addEventListener('click',function(e){var b=e.currentTarget,ok=function(){b.textContent='Copiada';setTimeout(function(){b.textContent='Copiar legenda'},1500)},sel=function(){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(m.txt).then(ok,sel)}catch(x){sel()}});
 });
-var ABS=[['estr','estr'],['elaine','dias'],['marcio','dias2']];ABS.forEach(function(x){document.getElementById('ab-'+x[0]).addEventListener('click',function(){ABS.forEach(function(y){var on=y[0]==x[0];document.getElementById('ab-'+y[0]).setAttribute('aria-selected',String(on));document.getElementById(y[1]).hidden=!on});try{localStorage.setItem('aba',x[0])}catch(e){}})});
-try{var ab=localStorage.getItem('aba');if(ab=='marcio'||ab=='elaine')document.getElementById('ab-'+ab).click()}catch(e){}
+var ABS=[['elaine','dias'],['marcio','dias2']];ABS.forEach(function(x){document.getElementById('ab-'+x[0]).addEventListener('click',function(){ABS.forEach(function(y){var on=y[0]==x[0];document.getElementById('ab-'+y[0]).setAttribute('aria-selected',String(on));document.getElementById(y[1]).hidden=!on});try{localStorage.setItem('aba',x[0])}catch(e){}})});
+try{var ab=localStorage.getItem('aba');if(ab=='marcio')document.getElementById('ab-'+ab).click()}catch(e){}
 /* ---------- revisão compartilhada (db): status por mensagem em revisao/<código>, comentários em notas ---------- */
 (async function(){
   var C=window.claude, db=null, user=null, eu=null, podeEscrever=true, REV={}, NOT=[], nomes={};
