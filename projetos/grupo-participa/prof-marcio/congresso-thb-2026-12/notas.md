@@ -115,3 +115,12 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - E-mail E4: 84 aberturas (13,5%), 9 cliques. E3b: 10 aberturas, 2 cliques.
 - E1 a E3 atualizados na planilha: E1 140 aberturas e 37 cliques, E2 117 e 33, E3 17 e 4.
 - Lição: o mesmo público, em Utilidade e só texto, confirmou mais em uma noite do que em três dias de Marketing.
+
+## 02/12 16h10 · 4 peças AGENDADAS para 18h (ordem dele: "pode agendar sem problema")
+
+- Copy nova para não repetir a de ontem:
+  - API: convite_u3 (Utilidade, já aprovado em 30/11, nunca enviado), aviso curto da isenção com prazo 10/12. Teste no 1203 entregue às 16h00, R$ 0,08. ~465 não confirmados, ~R$ 37. Botão no mesmo link `confirme-sua-isencao-ap`; cliques medidos pela diferença entre 17h59 e 18h15.
+  - E-mail E5 "Já passamos de 200 confirmados" (campanha 4053, lista 741, 510): carta curta, sem a arte e sem o bloco do E1; ângulo dos colegas que confirmaram (79 → 225 no AC). Link `ja-passamos-de-200-e` (UTM convite-5). Gerado por `pecas/gera_e5_02_12.py`.
+- Grupo: grupo_u1 para os ~145 confirmados que ainda não receberam o link (~R$ 12) e e-mail E3c (4054, mesmo do E3b) para a lista 745 (148).
+- Listas: 741 perdeu 112 que confirmaram. Refeitas de novo às 17h55 e 17h58.
+- Planilha: API e E-MAIL linhas 12 e 13, NOTAS linha 15.
