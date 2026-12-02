@@ -31,9 +31,9 @@ function calc(comTeste) {
   for (const t in tCli) if (tEnv[t]) dC.push((tCli[t] - tEnv[t]) / 6e4);
   const vistoG = new Set(); for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { const t = norm(x.telefone); if (x.evento === 'ENTROU' && tCli[t] && !vistoG.has(t) && ms(x.quando) >= tCli[t]) { vistoG.add(t); dG.push((ms(x.quando) - tCli[t]) / 6e4); } }
   // 30/11: resultado de cada envio de API pelo último toque: quem entrou num grupo ou apertou Sair conta para a última peça entregue a ele antes (até 24 h)
-  let ultApi = () => null;
+  let ultApi = () => null, recApi = {};
   { const rec = {}; for (const e of entTab) { if (!ok(e.telefone) || !(e.status === 'ENTREGUE' || e.status === 'LIDA') || /api-00-sair$/.test(e.codigo)) continue; const t = norm(e.telefone); (rec[t] = rec[t] || []).push([ms(e.quando), String(e.codigo).replace(TAG + '-', '')]); }
-    for (const t in rec) rec[t].sort((x, y) => x[0] - y[0]);
+    for (const t in rec) rec[t].sort((x, y) => x[0] - y[0]); recApi = rec;
     const ult = (t, q) => { let r = null; for (const x of rec[t] || []) { if (x[0] <= q) r = x; else break; } return r && q - r[0] <= 864e5 ? r[1] : null; }; ultApi = ult;
     const ja = new Set(); for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { if (x.evento !== 'ENTROU' || !ok(x.telefone)) continue; const t = norm(x.telefone), k = t + '|' + x.grupo; if (ja.has(k)) continue; ja.add(k); const c = ult(t, ms(x.quando)); if (c) pe(c).gru = (pecas[c].gru || 0) + 1; }
     for (const x of saiTab) { if (!ok(x.telefone)) continue; const c = ult(norm(x.telefone), ms(x.quando)); if (c) pe(c).sai = (pecas[c].sai || 0) + 1; } }
@@ -56,13 +56,16 @@ function calc(comTeste) {
   const gp = { insc: Object.keys(NM).length, dentro: 0, saiu: 0, por: {}, sem: 0, fora: 0 }; for (const h in ond) { if (ond[h] === 'saiu') gp.saiu++; else { gp.dentro++; gp.por[ond[h]] = (gp.por[ond[h]] || 0) + 1; } } gp.fora = Math.max(0, gp.insc - gp.dentro); gp.sem = Math.max(0, ent - gp.dentro - gp.saiu);
   // 02/12 (Marcos): de onde vem quem entra no grupo. Pela primeira entrada de cada telefone, o último toque antes dela: botão da API de confirmação, página de inscrição (até 30 min), disparo de API (até 24 h). E-mail e SMS não têm clique por pessoa: entram em "sem toque" e aparecem nos cliques por canal.
   const insQ = {}; for (const u of leads.ult || []) if (u[3] && !insQ[u[3]]) insQ[u[3]] = ms(u[0]);
-  const origem = { botao: 0, pagina: 0, api: 0, sem: 0, naoInsc: 0 }, origemApi = {}, vistoO = new Set();
+  const eCli = val('email_cli', {}), origem = { botao: 0, pagina: 0, api: 0, email: 0, sem: 0, naoInsc: 0 }, origemApi = {}, origemEmail = {}, vistoO = new Set();
+  const ultT = (L, q) => { let r = null; for (const x of L || []) { if (x[0] <= q) r = x; else break; } return r && q - r[0] <= 864e5 ? r : null; };
   for (const x of [...gruTab].sort((a, b) => a.quando < b.quando ? -1 : 1)) { if (x.evento !== 'ENTROU' || !ok(x.telefone) || x.grupo === 'TESTE' || equipe.has(norm(x.telefone))) continue; const t = norm(x.telefone); if (vistoO.has(t)) continue; vistoO.add(t);
     const q = ms(x.quando), h = HX(x.telefone);
     if (!(h in NM)) { origem.naoInsc++; continue; }
     if (tCli[t] && tCli[t] <= q) { origem.botao++; continue; }
     if (insQ[h] && q >= insQ[h] && q - insQ[h] <= 30 * 6e4) { origem.pagina++; continue; }
-    const c = ultApi(t, q); if (c && !/^api-00/.test(c)) { origem.api++; origemApi[c] = (origemApi[c] || 0) + 1; continue; }
+    const ra = ultT((recApi[t] || []).filter(x => !/^api-00/.test(x[1])), q), re = ultT((eCli[h] || []).map(x => [ms(x[0]), x[1]]).sort((x, y) => x[0] - y[0]), q);
+    if (re && (!ra || re[0] >= ra[0])) { origem.email++; origemEmail[re[1]] = (origemEmail[re[1]] || 0) + 1; continue; }
+    if (ra) { origem.api++; origemApi[ra[1]] = (origemApi[ra[1]] || 0) + 1; continue; }
     origem.sem++; }
   const cliCanal = { api: 0, email: 0, sms: 0, grupo: 0 }; for (const [k, v] of Object.entries(cliques || {})) { const n = Number(v) || 0, m = String(k).match(/-(ap|e|s|g)$/); if (!m) continue; cliCanal[{ ap: 'api', e: 'email', s: 'sms', g: 'grupo' }[m[1]]] += n; }
   // 30/11 inteligência: onde parou cada inscrito fora do grupo (pelo resumo do número; nada de telefone sai daqui) e leitura por hora do envio
@@ -89,7 +92,7 @@ function calc(comTeste) {
   fd.sort((a, b) => a[0] < b[0] ? 1 : -1);
   return { insc, testes: leads.testes || 0, inscHoje: Object.entries(leads.horas || {}).reduce((a, [h, n]) => a + (h.startsWith(hoje) ? n : 0), 0), origens: Object.entries(leads.origens || {}).sort((a, b) => b[1] - a[1]).slice(0, 8),
     pecas: Object.values(pecas).map(o => ({ ...o, nome: NOMES[o.codigo]?.[0] || o.codigo, template: NOMES[o.codigo]?.[1] || '', custo: Math.round(o.custo * 100) / 100, mot: Object.entries(motP[o.codigo] || {}).sort((a, b) => b[1] - a[1]).slice(0, 4) })).sort((a, b) => a.codigo < b.codigo ? -1 : 1), tot: { ...tot, custo: Math.round(tot.custo * 100) / 100 }, tempo: { clique: med(dC), grupo: med(dG) }, porDia: Object.entries(Object.entries(leads.horas || {}).reduce((a, [h, n]) => { const d = h.slice(0, 10); a[d] = (a[d] || 0) + n; return a; }, {})).sort().slice(-15), envReal: envTab.filter(e => norm(e.telefone) !== TESTE).length, motivos: Object.entries(motivos).sort((a, b) => b[1] - a[1]).slice(0, 6),
-    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, gp, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: (() => { const n = {}; return fd.filter(f => (n[f[1]] = (n[f[1]] || 0) + 1) <= 40); })(), bh, seg, porHora, origem, origemApi, cliCanal };
+    botoes: { grupo: clG, entrei, ainda, sair: (bot.SEM07_SAIR || new Set()).size }, gp, saiuApi: saiTab.filter(x => ok(x.telefone)).length, grupos, ent, sai, horas: hs, conf: { env: conf.env, ent: conf.ent, lid: conf.lid }, feed: (() => { const n = {}; return fd.filter(f => (n[f[1]] = (n[f[1]] || 0) + 1) <= 40); })(), bh, seg, porHora, origem, origemApi, origemEmail, cliCanal };
 }
 // cada lead (últimos inscritos): inscrição, API de confirmação entregue, e-mail de confirmação, entrada no grupo. Só nome e horas.
 function cadaLead() { const H8 = (t) => HK.createHash('sha256').update('sem07' + String(t || '').replace(/\D/g, '').slice(-8)).digest('hex').slice(0, 10), A = {}, Gp = {}, em = ac.em || {};
