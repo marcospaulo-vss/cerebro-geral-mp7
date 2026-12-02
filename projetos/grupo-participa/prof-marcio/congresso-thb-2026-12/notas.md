@@ -124,3 +124,12 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Grupo: grupo_u1 para os ~145 confirmados que ainda não receberam o link (~R$ 12) e e-mail E3c (4054, mesmo do E3b) para a lista 745 (148).
 - Listas: 741 perdeu 112 que confirmaram. Refeitas de novo às 17h55 e 17h58.
 - Planilha: API e E-MAIL linhas 12 e 13, NOTAS linha 15.
+
+## 02/12 18h15 · 4 peças ENVIADAS
+
+- Pré-inscritos às 17h55: 227. Listas refeitas na hora: 741 ficou com 508 e 745 com 150.
+- API convite_u3: 463 enviados, 389 entregues e 57 pendentes no log das 18h15, 17 erro no aparelho. 16 cliques novos em `confirme-sua-isencao-ap` (190 → 206). R$ 35,68 até agora.
+- API grupo_u1: 147 enviados, 142 entregues e 5 pendentes. 18 cliques em `grupo-do-congresso-ap` (60 → 78). R$ 11,76.
+- E-mail E5 (4053): 508 de 508 entregues. E3c (4054): 147 de 147.
+- Amanhã cedo: aberturas, cliques do E5, log final da API e quantos confirmaram.
+- Planilha: API e E-MAIL linhas 12 e 13 como ENVIADO, NOTAS linha 16.
