@@ -72,7 +72,7 @@ M2[0]['tema'] = 'Aviso de abertura para os grupos do Prof. Marcio'
 M2[0]['fon'] = 'Mesma régua aprovada, em tom de aviso e sem dizer quem envia (ordem do Marcos, 01/12). Live 1 (25/11): a pergunta da casa. "Gratuito": descrição da página de inscrição.'
 M = M + M2
 html = open(R + '/regua-modelo.html').read()
-for k, v in (('%%N4%%', N4), ('%%N7%%', N7), ('%%SIMB%%', SIMB), ('%%LOGO%%', LOGO), ('%%FOTOS%%', json.dumps(F)), ('%%MSGS%%', json.dumps(M, ensure_ascii=False)), ('%%ESTR%%', open(R + '/estrategia.html').read().replace('<table class="tb">','<div class="tbw"><table class="tb">').replace('</table>','</table></div>')), ('%%LINK%%', LINK), ('%%LINKM%%', LINK_M)):
+for k, v in (('%%N4%%', N4), ('%%N7%%', N7), ('%%SIMB%%', SIMB), ('%%LOGO%%', LOGO), ('%%FOTOS%%', json.dumps(F)), ('%%MSGS%%', json.dumps(M, ensure_ascii=False)), ('%%ESTR%%', open(R + '/estrategia.html').read()), ('%%LINK%%', LINK), ('%%LINKM%%', LINK_M)):
     html = html.replace(k, v)
 assert '%%' not in html
 open(R + '/regua-antigos.html', 'w').write(html); print('ok', len(html) // 1024, 'KB')
