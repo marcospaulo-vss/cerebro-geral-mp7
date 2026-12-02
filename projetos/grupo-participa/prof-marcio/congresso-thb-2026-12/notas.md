@@ -106,3 +106,12 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - API grupo_u1 (Utilidade): 62 aceitos, 52 entregues, 4 pendentes, 5 erro no aparelho, 1 bloqueado. R$ 4,48.
 - E-mail E4 (4023, lista 741): 623 de 623 entregues. E3b (4024, lista 743): 33 de 33.
 - Planilha: API e E-MAIL linhas 10 e 11 em ENVIADO; NOTAS linha 13.
+
+## 02/12 10h30 · resultado das peças de 01/12 18h
+
+- Pré-inscritos (lista 738): **218**, eram 79 antes do envio; 141 entraram desde as 18h de 01/12 (128 até a meia-noite).
+- API convite_u5: 542 de 606 entregues (89%), 176 cliques em `confirme-sua-isencao-ap` (32% dos entregues), R$ 47,20. Utilidade sem nenhum bloqueio de frequência.
+- API grupo_u1: 55 de 62 entregues, 30 cliques em `grupo-do-congresso-ap`, R$ 4,48.
+- E-mail E4: 84 aberturas (13,5%), 9 cliques. E3b: 10 aberturas, 2 cliques.
+- E1 a E3 atualizados na planilha: E1 140 aberturas e 37 cliques, E2 117 e 33, E3 17 e 4.
+- Lição: o mesmo público, em Utilidade e só texto, confirmou mais em uma noite do que em três dias de Marketing.
