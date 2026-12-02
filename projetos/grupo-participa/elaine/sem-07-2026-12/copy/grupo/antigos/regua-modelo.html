@@ -173,6 +173,13 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
 .gif.cont .b,.gif.bco .b{animation:brilho 1.8s ease-in-out infinite}
 @keyframes pulsa{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.es{display:grid;gap:14px}.es h3{margin:18px 0 0;font-size:18px;color:var(--lar2)}.es p{margin:0;max-width:80ch}
+.es ul,.es ol{margin:0;padding-left:18px;display:grid;gap:6px}.es .regras ul{padding-left:16px;margin-top:2px;font-size:13.5px}
+.es .regras li b,.es .regras div>b~b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--fg);margin:0}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kp div{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:14px 16px}
+.kp b{display:block;font-size:30px;line-height:1;color:var(--fg);font-variant-numeric:tabular-nums;margin-bottom:6px}.kp span{font-size:13.5px;color:#c9d1d9}
+.tbw{overflow-x:auto}.tb{width:100%;border-collapse:collapse;font-size:13.5px;min-width:760px}.tb th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--lar2);border-bottom:1px solid var(--linha);padding:8px 10px}
+.tb td{vertical-align:top;border-bottom:1px solid var(--linha);padding:10px;color:#dfe5ea}.tb td small{color:var(--mudo)}.ob{font-size:13px;color:var(--mudo)}
 .pend{display:grid;gap:8px;padding-left:18px;margin:0}
 .rod2{margin-top:30px;font-size:12.5px;color:var(--mudo)}
 @media (max-width:980px){.dia{grid-template-columns:minmax(0,1fr) minmax(0,320px)}.dia .dt{grid-column:1/-1}}
@@ -202,16 +209,13 @@ h2{font-weight:700;font-size:22px;margin:38px 0 14px}
     <div><b>Fonte</b>Cada motivo vem do roteiro do conteúdo do dia (live, vídeo ou noite do Seminário). Sem oferta e sem preço.</div>
   </div>
 
-  <div class="cab2"><h2>As mensagens</h2><div class="abas" role="tablist" aria-label="Público"><button role="tab" id="ab-elaine" aria-selected="true" aria-controls="dias">Grupos antigos da Elaine <small>sem-ga</small></button><button role="tab" id="ab-marcio" aria-selected="false" aria-controls="dias2">Grupos do Prof. Marcio <small>sem-gm</small></button></div></div>
-  <div class="resumo" id="resumo"></div><div class="dias" id="dias" role="tabpanel" aria-labelledby="ab-elaine"></div><div class="dias" id="dias2" role="tabpanel" aria-labelledby="ab-marcio" hidden><div class="nota-m">Mesmas artes e histórias da régua aprovada para os grupos da Elaine, em tom de <b>aviso</b>: o texto não diz quem envia e não fala em primeira pessoa. Link próprio, <b>%%LINKM%%</b>, para medir esse público separado. Vai só para os grupos antigos de seminário do Prof. Marcio (o ATM dele fica de fora: é público de advogados e contadores).</div></div>
+  <div class="cab2"><h2>As mensagens</h2><div class="abas" role="tablist" aria-label="Público"><button role="tab" id="ab-estr" aria-selected="true" aria-controls="estr">Estratégia <small>02 a 09/12</small></button><button role="tab" id="ab-elaine" aria-selected="false" aria-controls="dias">Grupos antigos da Elaine <small>sem-ga</small></button><button role="tab" id="ab-marcio" aria-selected="false" aria-controls="dias2">Grupos do Prof. Marcio <small>sem-gm</small></button></div></div>
+  <div class="resumo" id="resumo"></div><div class="dias" id="estr" role="tabpanel" aria-labelledby="ab-estr">%%ESTR%%</div><div class="dias" id="dias" role="tabpanel" aria-labelledby="ab-elaine" hidden></div><div class="dias" id="dias2" role="tabpanel" aria-labelledby="ab-marcio" hidden><div class="nota-m">Mesmas artes e histórias da régua aprovada para os grupos da Elaine, em tom de <b>aviso</b>: o texto não diz quem envia e não fala em primeira pessoa. Link próprio, <b>%%LINKM%%</b>, para medir esse público separado. Vai só para os grupos antigos de seminário do Prof. Marcio (o ATM dele fica de fora: é público de advogados e contadores).</div></div>
 
-  <h2>Antes de agendar</h2>
+  <h2>Situação</h2>
   <ol class="pend">
-    <li>Cada mensagem tem Aprovado, Reprovado e comentário (copy, arte ou geral). Fica salvo para todos que abrem a página, com o nome de quem revisou.</li>
-    <li>Eu gero as artes finais (JPG e GIF em 1080 × 1350), subo no Drive e coloco as 13 linhas na aba GRUPO, com um documento de copy por mensagem.</li>
-    <li>Confirmar quais grupos antigos e qual número envia em cada um, no SendFlow.</li>
-    <li>A live 3 (02/12) está "a confirmar" na aba LIVES: se mudar, a peça do dia muda junto.</li>
-    <li>Teste no grupo de contingência antes de cada envio.</li>
+    <li>As 13 mensagens dos dois públicos estão agendadas no SendFlow (01/12 a 09/12), em 161 dos 458 grupos: só onde um número nosso está dentro.</li>
+    <li>A aba Estratégia propõe os ajustes da régua e a frente de API e e-mail. As mensagens novas saem depois, em cima dela.</li>
   </ol>
   <p class="rod2">Projeto sem-07-2026-12 · régua de 01/12/2026 · as artes desta página são a prévia; as finais saem em 1080 × 1350.</p>
 </main>
@@ -246,8 +250,8 @@ M.forEach(function(m,i){var el=document.createElement('section');el.className='d
  (m.pub=='marcio'?box2:box).appendChild(el);
  el.querySelector('.bt').addEventListener('click',function(e){var b=e.currentTarget,ok=function(){b.textContent='Copiada';setTimeout(function(){b.textContent='Copiar legenda'},1500)},sel=function(){var r=document.createRange();r.selectNodeContents(el.querySelector('.bol'));var s=window.getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(m.txt).then(ok,sel)}catch(x){sel()}});
 });
-[['elaine','dias'],['marcio','dias2']].forEach(function(x){document.getElementById('ab-'+x[0]).addEventListener('click',function(){[['elaine','dias'],['marcio','dias2']].forEach(function(y){var on=y[0]==x[0];document.getElementById('ab-'+y[0]).setAttribute('aria-selected',String(on));document.getElementById(y[1]).hidden=!on});try{localStorage.setItem('aba',x[0])}catch(e){}})});
-try{if(localStorage.getItem('aba')=='marcio')document.getElementById('ab-marcio').click()}catch(e){}
+var ABS=[['estr','estr'],['elaine','dias'],['marcio','dias2']];ABS.forEach(function(x){document.getElementById('ab-'+x[0]).addEventListener('click',function(){ABS.forEach(function(y){var on=y[0]==x[0];document.getElementById('ab-'+y[0]).setAttribute('aria-selected',String(on));document.getElementById(y[1]).hidden=!on});try{localStorage.setItem('aba',x[0])}catch(e){}})});
+try{var ab=localStorage.getItem('aba');if(ab=='marcio'||ab=='elaine')document.getElementById('ab-'+ab).click()}catch(e){}
 /* ---------- revisão compartilhada (db): status por mensagem em revisao/<código>, comentários em notas ---------- */
 (async function(){
   var C=window.claude, db=null, user=null, eu=null, podeEscrever=true, REV={}, NOT=[], nomes={};
