@@ -1,0 +1,23 @@
+"""tipo: dados
+atualizado: 2026-12-02
+Meteórico HT34 · onda 1 · mensagem 1 de 9 (grupos), copies APROVADAS (arquivo meteorico-ht34-onda1-grupos.md, artefato Chat do HT34, 02/12 20h),
+palavra por palavra; só o link troca pelo link do público (links.py). Método Perfeito está EM ESPERA e não entra."""
+from links import SEG
+B = 'https://o.holdingtotal.com.br/'
+FIM_A = 'Eu preciso que você saiba de uma coisa que vai mudar o seu jogo em 2027. Mas ela não é para todo mundo.\n\nVou te mostrar como captar o seu primeiro cliente de holding com a lista de contatos que você já tem no celular. E eu posso te provar: {L}'
+CN = 'Muita gente que passou pelo Curso Nacional de Formação em Holding Familiar ainda não deu o primeiro passo para atuar nessa área.\n\n'
+BFP = 'Uma pergunta que vale dinheiro: quantos clientes seus têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita.\n\n'
+MSG = {  # público: (arte, grupos no arquivo, texto)
+ 'Contadores · Curso Nacional': ('contadores', 18, 'Contadores, uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita.\n\n' + CN + FIM_A),
+ 'Advogados · Curso Nacional': ('advogados', 29, 'Advogados, uma pergunta que vale dinheiro: quantas pessoas da sua lista de contatos têm imóvel em nome da pessoa física? Cada uma delas é uma holding que ainda não foi feita.\n\n' + CN + FIM_A),
+ 'Outros · Curso Nacional': ('geral', 24, 'Meus amigos, uma pergunta pra vocês.\n\nQuantos clientes seus têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. E esse cliente passa primeiro por você.\n\nMuita gente que passou pelo Curso Nacional de Formação em Holding Familiar ainda não deu o primeiro passo nessa área.\n\n' + FIM_A),
+ 'Contadores · Black Friday': ('contadores', 4, 'Contadores, vocês estiveram comigo na live da Black Friday, no dia 3 de novembro. Agora eu quero dar o passo seguinte com vocês.\n\n' + BFP + FIM_A),
+ 'Advogados · Black Friday': ('advogados', 6, 'Advogados, vocês estiveram comigo na live da Black Friday, no dia 3 de novembro. Agora eu quero dar o passo seguinte com vocês.\n\n' + BFP + FIM_A),
+ 'Outros · Black Friday': ('geral', 10, 'Meus amigos, vocês estiveram comigo na Black Friday. Agora eu quero dar o passo seguinte com vocês.\n\n' + BFP + FIM_A),
+ 'Holding Total · atual e anteriores': ('alunos', 23, 'Você já viveu o Holding Total comigo. Então deixa eu te fazer uma pergunta direta: quantas pessoas da sua lista de contatos têm imóvel em nome da pessoa física? Cada uma delas é uma holding que ainda não foi feita.\n\nMuita coisa mudou de lá para cá, e 2027 vai pedir um jogo diferente.\n\nGravei um vídeo mostrando como captar o primeiro cliente de holding com a lista de contatos que você já tem no celular. Vale ver, mesmo para quem já esteve comigo: {L}'),
+ 'Holding Total · antigos': ('alunos', 68, 'Faz tempo que você esteve comigo no Holding Total. Por isso eu quero te fazer uma pergunta: quantas pessoas da sua lista de contatos têm imóvel em nome da pessoa física? Cada uma delas é uma holding que ainda não foi feita.\n\nDe lá para cá muita coisa mudou, e 2027 vai ser um ano diferente para quem trabalha com holding.\n\nGravei um vídeo mostrando como captar o primeiro cliente com a lista de contatos que você já tem no celular: {L}'),
+ 'Leads antigos do Marcio e Webnário': ('geral', 209, 'Uma pergunta rápida: você conhece alguém que tem imóvel em nome da pessoa física? Um cliente, um parente, um amigo?\n\nCada uma dessas pessoas é uma holding que ainda não foi feita. E pouca gente sabe como começar essa conversa.\n\nGravei um vídeo curto mostrando como sair dessa pergunta para o primeiro cliente de holding, usando só a lista de contatos do celular: {L}'),
+ 'ETHB, Clínicas, Prime e Reuniões': ('alunos', 35, 'Você já investiu na sua formação comigo. Então eu vou direto ao ponto: quantas pessoas da sua lista de contatos têm imóvel em nome da pessoa física? Cada uma delas é uma holding que ainda não foi feita.\n\n2027 vai ser um ano decisivo para quem trabalha com holding, e eu quero você na frente.\n\nGravei um vídeo mostrando como captar o primeiro cliente com a lista de contatos que você já tem no celular. Assiste com atenção, porque no fim eu tenho um convite para você: {L}'),
+ 'Captação · LPSG e Técnicas': ('geral', 14, 'Vocês estão neste grupo porque querem captar cliente de holding. Então vamos à pergunta que vale dinheiro: quantas pessoas da sua lista de contatos têm imóvel em nome da pessoa física? Cada uma delas é uma holding que ainda não foi feita.\n\n' + FIM_A),
+}
+def texto(pub): return MSG[pub][2].replace('{L}', B + SEG[pub][0])
