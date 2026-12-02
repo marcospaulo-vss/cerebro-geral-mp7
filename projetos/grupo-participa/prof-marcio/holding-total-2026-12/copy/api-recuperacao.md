@@ -1,12 +1,12 @@
 ---
 tipo: copy
 atualizado: 2026-12-02
-status: rascunho, aguarda aprovação do Marcos Paulo antes de subir na Infobip
+status: enviado à Meta em 02/12 (ordem dele); fluxo no n8n travado até a ordem de ligar
 ---
 
 # API de recuperação e pós-compra · HT34 (Infobip 7946)
 
-Disparo automático: a automação do ActiveCampaign chama o webhook do n8n quando a pessoa cai nela; o n8n espera, confere se ela já comprou e manda o template. Todos em Utilidade (~R$ 0,08 por envio). Fonte das datas e do prazo: e-mails do HT34 no AC (18, 19 e 20/12, 10h às 18h, inscrições até 10/12).
+Disparo automático: a automação do ActiveCampaign chama o webhook do n8n (passo Webhook) e o n8n manda o template. Não consulta planilha. Todos em Utilidade (~R$ 0,08 por envio). Fonte das datas e do prazo: e-mails do HT34 no AC (18, 19 e 20/12, 10h às 18h, inscrições até 10/12).
 
 Links dos botões:
 - Checkout: `https://pay.hotmart.com/G56454430C?checkoutMode=10&off=jqigl9li&sck={{1}}` (oferta da recuperação; o `sck` diz de qual mensagem veio).
@@ -15,12 +15,12 @@ Links dos botões:
 
 | Código | Template | Automação do AC | Quando sai |
 |---|---|---|---|
-| api-rec-01 | `ht34_rec_carrinho_u1` | [HT] Abandono de Carrinho | 20 min depois, se ainda não comprou |
+| api-rec-01 | `ht34_rec_carrinho_u1` | [HT] Abandono de Carrinho | 20 min depois |
 | api-rec-02 | `ht34_rec_aguardando_u1` | [HT] Aguardando Pagamento | 10 min depois |
-| api-rec-03 | `ht34_rec_pix_expirado_u1` | [HT] PIX Expirado | 10 min depois, se ainda não comprou |
-| api-rec-04 | `ht34_rec_cartao_u1` | [HT] Cartão Recusado | 10 min depois, se ainda não comprou |
-| api-rec-05 | `ht34_rec_cancelada_u1` | [HT] Compra Cancelada | 30 min depois, se ainda não comprou |
-| api-pos-01 | `ht34_pos_checkin_u1` | Compra Aprovada (fluxo do onboarding) | 24 h depois da compra, se não fez o check-in |
+| api-rec-03 | `ht34_rec_pix_expirado_u1` | [HT] PIX Expirado | junto com o e-mail 1.2 (~24 h), no ramo de quem não pagou |
+| api-rec-04 | `ht34_rec_cartao_u1` | [HT] Cartão Recusado | junto com o e-mail (1 h), no ramo de quem não pagou |
+| api-rec-05 | `ht34_rec_cancelada_u1` | [HT] Compra Cancelada | 30 min depois |
+| api-pos-01 | `ht34_pos_checkin_u1` | [HT] Boas-vindas e acesso ao Óbvio | 24 h depois da compra (vai a todos os compradores; o texto diz "se ainda não fez") |
 
 Fora das 8h às 21h, a mensagem espera até as 8h. Cada pessoa recebe cada mensagem uma vez só.
 
@@ -78,7 +78,7 @@ Botões: Concluir inscrição · Falar com a equipe · Sair
 
 > Olá, {{1}}. Aqui é o Prof. Marcio Carvalho de Sá.
 >
-> Aviso: o seu check-in na área de membros do Holding Total ainda está pendente. Sem ele, você não entra no evento.
+> Aviso: se você ainda não fez o check-in na área de membros do Holding Total, faça agora. Sem ele, você não entra no evento.
 >
 > 1. Toque em *Área de membros*, abaixo.
 > 2. Entre com o e-mail da sua compra.

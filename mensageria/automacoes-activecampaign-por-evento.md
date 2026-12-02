@@ -1,6 +1,6 @@
 ---
 tipo: metodo
-atualizado: 2026-11-30
+atualizado: 2026-12-02
 ---
 
 # Automações do ActiveCampaign que se repetem a cada evento pago
@@ -37,15 +37,15 @@ O webhook da API dispara pela lista, onde também entra quem não comprou. Por i
 3. Link do checkout: confira se a oferta ainda existe. Os e-mails de recuperação podem ter uma oferta própria, com o mesmo preço da página, para separar as vendas da recuperação (no HT, `jqigl9li`); não unifique com a da página. Use também o `sck` no link para saber de qual e-mail veio.
 4. Link do grupo dos compradores.
 5. Tag e lista da edição na Compra Aprovada.
-6. URL do webhook do n8n da edição (onboarding por API).
+6. URL do webhook do n8n da edição: onboarding e recuperação por API (no HT34, um passo Webhook em cada automação de recuperação e na de boas-vindas, ver `projetos/.../holding-total-2026-12/pecas/sobe_recuperacao.py`).
 7. Tag e planilha do check-in.
 8. Desligar as automações de eventos que já passaram.
 
 ## O que a API do AC faz e não faz
 
 - **Faz:** editar o HTML e o assunto de um e-mail (`PUT /messages/{id}`), renomear uma automação (`PUT /automations/{id}`) e trocar os parâmetros de um passo existente, como a URL do webhook, a tag ou a lista (`PUT /automationBlocks/{id}`, mandando `automation`, `parent`, `ordernum`, `type` e `params`).
+- **Incluir passo novo (testado em 02/12):** o `POST /automationBlocks` cria o passo solto; em seguida um `PUT` no mesmo passo com `parent` (o passo de início ou o ramo) e `ordernum` o encaixa. Para pôr no início, antes empurre os outros filhos do início (`ordernum` + 1, do maior para o menor). Passos `else` não aceitam `PUT` ("action type not recognized"): onde há "se/senão", inclua o passo no fim de um ramo, sem mover nada.
 - **Não faz:**
-  - Incluir passo novo: o `POST /automationBlocks` cria o passo solto, fora do fluxo.
   - Trocar o gatilho.
   - Ligar ou desligar: o `PUT status` responde, mas o status não muda.
   - Esses três se fazem no editor.
