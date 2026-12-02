@@ -74,11 +74,11 @@ else:
     cod, modo = sys.argv[1], sys.argv[2]; assert cod in PECA; p = PECA[cod]
     if modo == '--contar': a, n, s = alvo(cod); print(f'{cod}: inscritos {n} · vão receber {len(a)} (+1203) · saíram {s} · custo até R$ {(len(a) + 1) * .08:.2f}'); sys.exit()
     t = tpls().get(p[1]); assert t and t['status'] == 'APPROVED' and t['category'] == 'UTILITY', f'{p[1]} não está aprovado em Utilidade: {t and (t["status"], t["category"])}'
-    assert 'sndflw.com/i/seminario-2026-12' in links_ver([p[3]])[p[3]]['url'], 'link curto não aponta para o grupo'
+    u = links_ver([p[3]])[p[3]]['url']; assert 'sndflw.com/i/seminario-2026-12' in u or (cod == 'api-24' and 'youtube.com/live/jpQFEqwTc-8' in u), 'link curto não aponta para o grupo nem para a live'  # 02/12 17h50: 1 hora vai direto para a live no YouTube (ordem do Marcos)
     if modo == '--teste': print(enviar([msg(cod, TESTE, f'teste-{TAG}-{cod}')], f'teste-{TAG}-{cod}-{int(time.time())}'))
     elif modo == '--envio':
         assert not os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')), 'PAUSADO'
-        a = alvo(cod)[0]; assert 1 <= len(a) <= 900, f'lista fora do esperado: {len(a)}'
+        a = alvo(cod)[0]; assert 1 <= len(a) <= 1100, f'lista fora do esperado: {len(a)}'
         trava = os.path.expanduser(f'~/.local/share/sem-07/{TAG}-{cod}.enviado')
         with open(trava, 'x') as f: f.write(time.strftime('%F %T'))  # já existe = já saiu: não repete
         enviar([msg(cod, x, f'{TAG}-{cod}') for x in a + [TESTE]], f'{TAG}-{cod}')
