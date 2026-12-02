@@ -30,7 +30,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** Hoje: a conta que chega para o seu filho
 **Pré-cabeçalho:** O que muda em 2027 para quem tem imóvel no Rio.
-**Botão:** ATIVAR O LEMBRETE → [LINK DA LIVE 2]
+**Botão:** ATIVAR O LEMBRETE → https://o.guardioesdolegado.com.br/conta-do-filho-e
 
 > Quanto o seu filho vai pagar para receber o que você deixar?
 >
@@ -42,7 +42,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > Vou falar do imposto da herança por faixas, do valor que os seus imóveis têm hoje e de quem vive de aluguel. E fazer um exercício com você, com papel e caneta.
 >
-> Falta uma semana para o Seminário, e essa live é o melhor ponto de partida. Se puder, assista com os seus filhos:
+> Falta uma semana para o Seminário, e essa live é o melhor ponto de partida. Se puder, assista com os seus filhos. Ative o lembrete para receber o acesso da live:
 
 ## E005 · AQUECIMENTO · 01/12 às 12:00 · Vídeo 2 · Inventário
 
@@ -97,7 +97,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** Falta 1 hora. Papel e caneta na mão
 **Pré-cabeçalho:** Chame os seus filhos: são eles que vão receber essa conta.
-**Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK DA LIVE 2]
+**Botão:** ATIVAR O LEMBRETE → https://o.guardioesdolegado.com.br/papel-e-caneta-e
 
 > Falta 1 hora para a nossa live sobre reforma tributária e herança.
 >
@@ -105,19 +105,19 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > A maioria das pessoas que faz essa lista pela primeira vez fica em silêncio.
 >
-> Chame os seus filhos para fazer com você. Abra a live e **comente AGUARDANDO**:
+> Chame os seus filhos para fazer com você. Ative o lembrete para receber o acesso da live:
 
 ## E034 · AQUECIMENTO · 30/11 às 19:30 · Live 2 · começou
 
 **Assunto:** Começou: a conta que fica para os filhos
 **Pré-cabeçalho:** A live está no ar. Entre agora.
-**Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK DA LIVE 2]
+**Botão:** RECEBER O ACESSO → https://o.guardioesdolegado.com.br/frase-mais-cara-e
 
 > A live começou.
 >
 > Tem filho que faz empréstimo para receber a herança do próprio pai. Hoje você entende por que isso acontece, e o que 2027 muda nessa conta.
 >
-> Entre e **comente CHEGUEI**:
+> Toque no botão para receber o acesso agora:
 
 ## E035 · AQUECIMENTO · 02/12 às 18:30 · Live 3 · falta 1 hora
 

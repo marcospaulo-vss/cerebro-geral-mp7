@@ -20,7 +20,7 @@ def e(**k): k['canal'] = 'email'; P.append(k)
 # ---------------- QUA 02 ----------------
 g(c='G01', d='02/12', s='quarta', h='11h00', et=1, st='enviada', tema='Live 3 hoje (GA2)', fmt='GIF', arte=dict(t='gif-banco'),
   obj='Trazer para a live 3 de hoje quem está no grupo e não se inscreveu.',
-  txt=f'*"Sinto muito, senhora. A conta está bloqueada."*\n\nHoje, às 19h30, tem a última live gratuita antes do meu Seminário. Quem se inscreve recebe o acesso:\n👉 {L}',
+  txt=f'*"Sinto muito, senhora. A conta está bloqueada."*\n\nHoje, às 19h30, tem a última live gratuita antes do Seminário. Quem se inscreve recebe o acesso:\n👉 {L}',
   bom='Repetir a cena da conta bloqueada no e-mail de sábado (E07) e no dia 07 às 14h.', ruim='Trocar o ângulo para a pergunta direta na 19h30 (G02).',
   fon='Já enviada às 11h com a legenda longa da régua. Aqui, a versão curta que fica de modelo.')
 g(c='G02', d='02/12', s='quarta', h='19h30', et=1, st='agendada', tema='Live 3 começou (GA2B)', fmt='GIF', arte={'t': 'aovivo', 'f': 'elaine_sala_blazer_azul', 'dia': 'Quarta-feira, 2 de dezembro', 'a': 'Já fiz testamento, doação ou seguro de vida:', 'b': 'estou livre do inventário?'},
@@ -30,13 +30,13 @@ g(c='G02', d='02/12', s='quarta', h='19h30', et=1, st='agendada', tema='Live 3 c
   fon='Live 3 (02/12): a live é ao vivo de verdade. Legenda agendada a encurtar.')
 e(c='E01', d='02/12', s='quarta', h='16h00', et=1, tema='Reengajamento', foto='elaine_estudio_sorriso_1',
   ass='Você já esteve aqui antes', pre='E eu sei o que costuma acontecer depois.', hd='Desta vez você sai com o número no papel.',
-  txt='Olá, %FIRSTNAME%,\n\nEu sei que você já participou de um dos meus encontros. Muita gente sai de lá decidida a organizar tudo, e aí a vida atropela. Se foi assim com você, está tudo bem: o que costuma faltar é o passo a passo, não vontade.\n\nPor isso, no meu novo Seminário de Estruturação Patrimonial da Família, eu vou fazer diferente. Na primeira noite, segunda, 07/12, às 19h30, você sai com o custo do inventário da sua família anotado no papel. Com esse número na mão, fica claro o que fazer.\n\nSão três noites, 07, 08 e 09 de dezembro, gratuitas, no YouTube.',
+  txt='Olá, %FIRSTNAME%,\n\nEu sei que você já participou de um dos encontros da Dra. Elaine. Muita gente sai de lá decidida a organizar tudo, e aí a vida atropela. Se foi assim com você, está tudo bem: o que costuma faltar é o passo a passo, não vontade.\n\nPor isso, no novo Seminário de Estruturação Patrimonial da Família, eu vou fazer diferente. Na primeira noite, segunda, 07/12, às 19h30, você sai com o custo do inventário da sua família anotado no papel. Com esse número na mão, fica claro o que fazer.\n\nSão três noites, 07, 08 e 09 de dezembro, gratuitas, no YouTube.',
   bt='QUERO PARTICIPAR', obj='Reabrir a conversa com quem já veio e sumiu: tirar a culpa e dar um motivo novo.',
   bom='O tom "eu sei que você já veio" segue nos e-mails de quinta.', ruim='Na quinta, abrir com a história (E02) e deixar o reencontro de lado.',
   fon='Érico: e-mail de reengajamento ("eu sei que você já se cadastrou…"). CPL 1: o custo do inventário anotado no papel.')
 
 # ---------------- QUI 03 ----------------
-g(c='G03', d='03/12', s='quinta', h='09h00', et=2, tema='Enquete de inscrição', fmt='Enquete', arte=dict(t='enquete', q='Segunda, 07/12, às 19h30, começa o meu Seminário de Estruturação Patrimonial da Família, gratuito. Quer que eu te mande o acesso?', o=['Sim, quero o acesso', 'Agora não']),
+g(c='G03', d='03/12', s='quinta', h='09h00', et=2, tema='Enquete de inscrição', fmt='Enquete', arte=dict(t='enquete', q='Segunda, 07/12, às 19h30, começa o Seminário de Estruturação Patrimonial da Família, gratuito. Quer que eu te mande o acesso?', o=['Sim, quero o acesso', 'Agora não']),
   obj='Fazer o grupo antigo responder (só os administradores escrevem) e inscrever quem vota "Sim".',
   txt='(enquete nativa do WhatsApp, sem legenda)',
   bom='50 votos "Sim" ou mais: a enquete volta no domingo (G13) e os votantes recebem o acesso.', ruim='Menos de 20 votos: no domingo, pergunta direta com link no lugar da enquete.',
@@ -48,7 +48,7 @@ g(c='G04', d='03/12', s='quinta', h='11h00', et=2, st='agendada', tema='A promes
   fon='Vídeo 3 (03/12): dona Neusa, nome inventado, história comum. Legenda agendada a encurtar.')
 g(c='G05', d='03/12', s='quinta', h='19h00', et=2, tema='Faltam 4', fmt='Foto', arte=dict(t='foto', f='elaine_estudio_sorriso_1', fr='Faltam 4 dias.', g='Segunda, 07/12, às 19h30.'),
   obj='Marcar a data na cabeça de quem viu as mensagens do dia.',
-  txt=f'*Faltam 4 dias.*\n\nSegunda, 07/12, às 19h30, começa o meu Seminário de Estruturação Patrimonial da Família. Três noites, gratuitas, no YouTube:\n👉 {L}\n\nNa primeira noite você sai com o custo do inventário da sua família anotado no papel.',
+  txt=f'*Faltam 4 dias.*\n\nSegunda, 07/12, às 19h30, começa o Seminário de Estruturação Patrimonial da Família. Três noites, gratuitas, no YouTube:\n👉 {L}\n\nNa primeira noite você sai com o custo do inventário da sua família anotado no papel.',
   bom='Os "faltam N" seguem às 19h com a mesma arte.', ruim='Às 19h de sexta, uma pergunta no lugar da contagem.',
   fon='CPL 1: o número anotado no papel.')
 a(c='A01', d='03/12', s='quinta', h='11h00', et=2, tema='Convite · quentes', seg='Quem já assistiu a um seminário da Dra. Elaine',
@@ -65,7 +65,7 @@ e(c='E02', d='03/12', s='quinta', h='08h00', et=2, tema='A casa que foi vendida'
   fon='Vídeo 3 (03/12): dona Neusa. Ladeira: e-mail para a mensagem longa.')
 e(c='E03', d='03/12', s='quinta', h='19h00', et=2, tema='Faltam 4 e uma pergunta', foto='elaine_estudio_sorriso_1',
   ass='Faltam 4 dias (e uma pergunta)', pre='Se você faltasse hoje, para quem iria a sua casa?', hd='Para quem iria a sua casa?',
-  txt='Olá, %FIRSTNAME%,\n\nNa primeira live desta temporada eu fiz uma pergunta que muita gente não conseguiu responder: se você faltasse hoje à noite, para quem iria a sua casa?\n\nQuase todo mundo responde rápido: "para os meus filhos". Mas quem decide não é você. É a lei. E a lei não sabe que você prometeu a casa da praia para a sua filha, nem que um dos filhos cuida de você todo dia.\n\nFaltam 4 dias para o meu Seminário. Segunda, 07/12, às 19h30.',
+  txt='Olá, %FIRSTNAME%,\n\nNa primeira live desta temporada eu fiz uma pergunta que muita gente não conseguiu responder: se você faltasse hoje à noite, para quem iria a sua casa?\n\nQuase todo mundo responde rápido: "para os meus filhos". Mas quem decide não é você. É a lei. E a lei não sabe que você prometeu a casa da praia para a sua filha, nem que um dos filhos cuida de você todo dia.\n\nFaltam 4 dias para o Seminário. Segunda, 07/12, às 19h30.',
   bt='QUERO PARTICIPAR', obj='Fazer a pessoa responder a pergunta por dentro e querer a resposta certa.',
   bom='A pergunta volta no grupo de sábado às 19h (G11).', ruim='Sábado à noite fica só a contagem.',
   fon='Live 1 (25/11): a pergunta da casa.')
@@ -73,7 +73,7 @@ e(c='E03', d='03/12', s='quinta', h='19h00', et=2, tema='Faltam 4 e uma pergunta
 # ---------------- SEX 04 ----------------
 g(c='G06', d='04/12', s='sexta', h='11h00', et=2, st='agendada', tema='O imposto do filho (GA4)', fmt='GIF', arte=dict(t='gif-imposto'),
   obj='Ampliar: a conta do inventário não chega para você, chega para o seu filho.',
-  txt=f'*Quanto o seu filho vai pagar de imposto para receber o que você deixar?*\n\nQuase ninguém sabe. Faltam 3 dias para o meu Seminário:\n👉 {L}\n\nEssa conta não chega para você. Chega para ele.',
+  txt=f'*Quanto o seu filho vai pagar de imposto para receber o que você deixar?*\n\nQuase ninguém sabe. Faltam 3 dias para o Seminário:\n👉 {L}\n\nEssa conta não chega para você. Chega para ele.',
   bom='O número vira o ângulo do dia 07 às 14h.', ruim='Às 15h, a história (caso Rafael) no lugar do número puro.',
   fon='Live 2 (30/11): o imposto antes da partilha. Legenda agendada a encurtar.')
 g(c='G07', d='04/12', s='sexta', h='15h00', et=2, tema='O caso Rafael', fmt='Foto', arte=dict(t='foto', f='elaine_escritorio_escuro', fr='"De onde ele ia tirar R$ 220 mil?"', g='Filho único. Perdeu 44% do que os pais construíram.'),
@@ -135,7 +135,7 @@ e(c='E06', d='05/12', s='sábado', h='09h00', et=2, tema='As objeções', foto='
   fon='Live 3 (02/12): "Já fiz testamento", "passei o apartamento", "meu seguro", "não tenho tanto". Ladeira: quebra de objeção por lógica.')
 e(c='E07', d='05/12', s='sábado', h='19h00', et=2, tema='Faltam 2 · a conta bloqueada', foto='elaine_escritorio_escuro',
   ass='A conta está bloqueada', pre='O que acontece no banco na segunda-feira.', hd='"Sinto muito, senhora."',
-  txt='Olá, %FIRSTNAME%,\n\nO pai faleceu na sexta. Na segunda, a mãe foi ao banco pagar as contas do mês, e a conta onde caía a aposentadoria estava travada. "Como eu pago o condomínio? E o meu remédio?"\n\nIsso acontece porque, quando alguém falta, o dinheiro entra no inventário. E o inventário tem prazo, custo e fila.\n\nFaltam 2 dias para o meu Seminário. Segunda, 07/12, às 19h30.',
+  txt='Olá, %FIRSTNAME%,\n\nO pai faleceu na sexta. Na segunda, a mãe foi ao banco pagar as contas do mês, e a conta onde caía a aposentadoria estava travada. "Como eu pago o condomínio? E o meu remédio?"\n\nIsso acontece porque, quando alguém falta, o dinheiro entra no inventário. E o inventário tem prazo, custo e fila.\n\nFaltam 2 dias para o Seminário. Segunda, 07/12, às 19h30.',
   bt='QUERO PARTICIPAR', obj='Fechar o sábado com a cena mais concreta da semana.',
   bom='A cena do banco volta no grupo de segunda às 14h.', ruim='Segunda às 14h, o ângulo vencedor da semana no lugar.',
   fon='Vídeo 1 (26/11): a mãe no banco.')
@@ -164,13 +164,13 @@ a(c='A04', d='06/12', s='domingo', h='18h00', et=3, tema='Amanhã · todos', seg
   fon='Utilidade: "lembrete". [Conferir a categoria na Meta.]')
 e(c='E08', d='06/12', s='domingo', h='09h00', et=3, tema='Amanhã: chame quem decide', foto='elaine_estudio_sorriso_1',
   ass='Amanhã, 19h30: chame quem decide com você', pre='Papel, caneta e a família junto.', hd='Amanhã começa.',
-  txt='Olá, %FIRSTNAME%,\n\nAmanhã, às 19h30, começa o meu Seminário. E eu tenho um pedido: assista acompanhado.\n\nOs pais não tocam no assunto para não preocupar os filhos. Os filhos não tocam para não parecer interesseiros. E cada um imagina uma coisa diferente.\n\nEssas três noites são o jeito mais leve de começar essa conversa em casa. Assista pela TV ou pelo computador, com papel e caneta.',
+  txt='Olá, %FIRSTNAME%,\n\nAmanhã, às 19h30, começa o Seminário. E eu tenho um pedido: assista acompanhado.\n\nOs pais não tocam no assunto para não preocupar os filhos. Os filhos não tocam para não parecer interesseiros. E cada um imagina uma coisa diferente.\n\nEssas três noites são o jeito mais leve de começar essa conversa em casa. Assista pela TV ou pelo computador, com papel e caneta.',
   bt='QUERO PARTICIPAR', obj='Transformar o assistir em programa de família.',
   bom='O "chame quem decide" vai também no "falta pouco" de segunda.', ruim='Segunda, só data, hora e link.',
   fon='Vídeo 3 e combinados do CPL 1.')
 e(c='E09', d='06/12', s='domingo', h='19h00', et=3, tema='Posso contar com você?', foto='elaine_sala_blazer_azul',
   ass='Posso contar com você amanhã?', pre='Eu preparei esta noite pensando em você.', hd='Posso contar com você?',
-  txt='Olá, %FIRSTNAME%,\n\nAmanhã, às 19h30, é a primeira noite do meu Seminário. Eu preparei cada exemplo pensando em quem tem família e quer deixar tudo resolvido.\n\nSe você vem, garanta o seu acesso agora, para receber o link na hora.\n\nSe não puder, tudo bem. Mas não deixe para depois a conversa com a sua família.',
+  txt='Olá, %FIRSTNAME%,\n\nAmanhã, às 19h30, é a primeira noite do Seminário. Eu preparei cada exemplo pensando em quem tem família e quer deixar tudo resolvido.\n\nSe você vem, garanta o seu acesso agora, para receber o link na hora.\n\nSe não puder, tudo bem. Mas não deixe para depois a conversa com a sua família.',
   bt='SIM, EU VOU', obj='Pedir o compromisso: quem confirma aparece.',
   bom='O "sim, eu vou" vira o botão de segunda às 7h.', ruim='Segunda às 7h, o botão volta a ser "quero participar".',
   fon='Ladeira: mensagem de confirmação ("preparei esta aula para você; se não puder, me avise").')
@@ -178,7 +178,7 @@ e(c='E09', d='06/12', s='domingo', h='19h00', et=3, tema='Posso contar com você
 # ---------------- SEG 07 (meteórico) ----------------
 g(c='G15', d='07/12', s='segunda', h='08h00', et=4, tema='É hoje', fmt='GIF', arte=dict(t='cartaz', f='elaine_sala_blazer_azul', n='1ª NOITE', cd='2026-12-07T19:30:00-03:00'),
   obj='Abrir o dia com data, hora e a promessa da noite.',
-  txt=f'*É hoje, às 19h30.*\n\nA primeira noite do meu Seminário: você sai com o custo do inventário da sua família anotado no papel. A inscrição fica aberta até começar:\n👉 {L}',
+  txt=f'*É hoje, às 19h30.*\n\nA primeira noite do Seminário: você sai com o custo do inventário da sua família anotado no papel. A inscrição fica aberta até começar:\n👉 {L}',
   bom='Mantém a sequência.', ruim='Às 11h, a pergunta "será que a sua família precisa?" sobe para a 1ª linha.',
   fon='Meteórico da casa (ATM do Prof. Marcio: 439 inscritos). Érico: abrir com data e hora.')
 g(c='G16', d='07/12', s='segunda', h='11h00', et=4, st='agendada', tema='Hoje: será que a sua família precisa? (GA7)', fmt='Foto', arte=dict(t='evento', f='elaine_estudio_sorriso_1', cd='2026-12-07T19:30:00-03:00'),
@@ -201,7 +201,7 @@ g(c='G19', d='07/12', s='segunda', h='18h30', et=4, tema='Falta 1 hora', fmt='Fo
   bom='—', ruim='—', fon='Meteórico: o toque forte fica perto do início.')
 g(c='G20', d='07/12', s='segunda', h='19h30', et=4, st='agendada', tema='Começou (GA7B)', fmt='Foto', arte=dict(t='foto', f='elaine_sala_blazer_azul', fr='Começou.', g='1ª noite do Seminário.'),
   obj='Levar para a noite quem decidiu na última hora.',
-  txt=f'*Começou: a 1ª noite do meu Seminário.*\n\nSerá que a sua família precisa de estruturação patrimonial? Entre agora:\n👉 {L}',
+  txt=f'*Começou: a 1ª noite do Seminário.*\n\nSerá que a sua família precisa de estruturação patrimonial? Entre agora:\n👉 {L}',
   bom='—', ruim='—', fon='Estreia gravada: nada de "ao vivo". A arte "ao vivo no YouTube" agendada para 07/12 sai daqui e entra esta.')
 a(c='A05', d='07/12', s='segunda', h='09h00', et=4, tema='É hoje', seg='Todos que ainda não se inscreveram',
   txt='Olá, {{1}}.\n\nAviso: hoje, às 19h30, é a primeira noite do Seminário de Estruturação Patrimonial da Família, gratuito. A inscrição fica aberta até o início.\n\nPara receber o acesso, toque em Quero participar.',
@@ -213,7 +213,7 @@ a(c='A06', d='07/12', s='segunda', h='18h30', et=4, tema='Falta 1 hora', seg='To
   obj='O último toque antes de começar.', bom='—', ruim='—', fon='Pode virar Marketing: se a Meta reclassificar, refaço em Utilidade antes de enviar.')
 e(c='E10', d='07/12', s='segunda', h='07h00', et=4, tema='É hoje', foto='elaine_sala_blazer_azul',
   ass='É hoje, às 19h30', pre='Você sai com o número da sua família no papel.', hd='É hoje.',
-  txt='Olá, %FIRSTNAME%,\n\nHoje, às 19h30, é a primeira noite do meu Seminário de Estruturação Patrimonial da Família.\n\nVocê vai sair com o custo do inventário da sua família anotado no papel. Separe papel e caneta e chame quem decide com você.',
+  txt='Olá, %FIRSTNAME%,\n\nHoje, às 19h30, é a primeira noite do Seminário de Estruturação Patrimonial da Família.\n\nVocê vai sair com o custo do inventário da sua família anotado no papel. Separe papel e caneta e chame quem decide com você.',
   bt='QUERO PARTICIPAR', obj='Abrir o dia na caixa de entrada.', bom='—', ruim='—', fon='Meteórico.')
 e(c='E11', d='07/12', s='segunda', h='12h00', et=4, tema='O ângulo vencedor', foto='elaine_escritorio_escuro',
   ass='Hoje à noite: a conta que ninguém faz antes', pre='Filho único, sem briga, e perdeu 44%.', hd='Hoje, 19h30.',
@@ -225,7 +225,7 @@ e(c='E12', d='07/12', s='segunda', h='17h00', et=4, tema='Falta pouco', foto='el
   bt='QUERO PARTICIPAR', obj='Preparar quem vem e capturar quem decidiu tarde.', bom='—', ruim='—', fon='Combinados do CPL 1.')
 e(c='E13', d='07/12', s='segunda', h='19h30', et=4, tema='Começou', foto='elaine_sala_blazer_azul',
   ass='Começou: entre agora', pre='A primeira noite do Seminário já está no ar.', hd='Começou.',
-  txt='Olá, %FIRSTNAME%,\n\nA primeira noite do meu Seminário começou agora.\n\nSerá que a sua família precisa de estruturação patrimonial? Entre e descubra.',
+  txt='Olá, %FIRSTNAME%,\n\nA primeira noite do Seminário começou agora.\n\nSerá que a sua família precisa de estruturação patrimonial? Entre e descubra.',
   bt='ENTRAR AGORA', obj='Última chamada.', bom='—', ruim='—', fon='Estreia gravada: "no ar", nunca "ao vivo".')
 for p in P: p.setdefault('st', 'nova')
 # estratégia de cada dia (cabeçalho do bloco do dia)
