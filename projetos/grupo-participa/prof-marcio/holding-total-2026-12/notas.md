@@ -65,3 +65,4 @@ atualizado: 2026-11-27
 - API: 31 de 36 templates com a copy do arquivo voltaram MARKETING. Ordem dele: tudo em Utilidade. Sondas util_a–d (pecas/fonte/api/utilidade.py): com imagem vira Marketing; só texto em análise. NOTAS 28.
 - Gasto de API do HT na Infobip 7946 nas últimas 48 h (logs só guardam 48 h): onboarding + isca ≈ R$ 6,64; nenhum disparo de API do Meteórico saiu.
 - 03/12 12:35 · Proposta de API (16 mil: R$ 11.853 · 37 mil: R$ 26.924 em Utilidade, 9 mensagens) enviada ao Arthur no Slack; aguardando lista, corte e aprovação do texto em Utilidade. NOTAS 30.
+- 03/12 16:55 · Conferência: e-mails do Meteórico msg 1 (13h, 32.006) e msg 2 (16h, 31.976) ENVIADOS no AC; msg 3 e 04–06/12 AGENDADOS. Grupo msg 2: última ação (10h27) saiu. API: util_c mt01/mt02/mt03 APROVADAS em Utilidade (só texto, sem imagem); nenhuma API agendada (sem ordem/aprovação do Arthur). E-MAIL H16:I17, NOTAS 31.
