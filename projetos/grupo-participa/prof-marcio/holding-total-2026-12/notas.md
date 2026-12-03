@@ -46,3 +46,4 @@ atualizado: 2026-11-27
 - 8 das 11 ações saíram no SendFlow: 2536 (CN Advogados 21h00, CN Contadores 21h43, CN Outros 21h49, Leads 21h55, Técnicas 22h00) e 1410 (BF Advogados 21h05, BF Outros 21h10, Leads 21h14): 60 grupos.
 - 5975 (BF Contadores, HT antigos) e 0541 (BF Outros) ainda não conferidos (limite de consultas); ficam AGENDADO.
 - Planilha: GRUPO 57-67 atualizadas; a linha 65 (Leads pelo 1410) estava em branco e foi preenchida; NOTAS 23.
+- 22:15: as 3 restantes saíram (5975: BF Contadores 21h02, HT antigos 21h06; 0541: BF Outros 21h07). Total 11 de 11, 83 grupos. GRUPO 60/62/64 ENVIADO, NOTAS 24.
