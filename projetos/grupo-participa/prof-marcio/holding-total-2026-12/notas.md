@@ -64,3 +64,4 @@ atualizado: 2026-11-27
 - E-mail (ordem dele): 11 listas no AC (748–758), 35.893 contatos válidos e não descadastrados da lista do Victor (bases 01–07, 09–12; 08 sem copy; 13 Leads antigos à espera de decisão). 99 campanhas AGENDADAS (AC 4056–4154): msg 1 hoje 13h, msg 2 16h, msg 3 19h30, 04–06/12 às 9h e 19h30. Script pecas/fonte/email/emails.py; dados de lead em ~/.local/share/ht34. E-MAIL 15–24, NOTAS 27.
 - API: 31 de 36 templates com a copy do arquivo voltaram MARKETING. Ordem dele: tudo em Utilidade. Sondas util_a–d (pecas/fonte/api/utilidade.py): com imagem vira Marketing; só texto em análise. NOTAS 28.
 - Gasto de API do HT na Infobip 7946 nas últimas 48 h (logs só guardam 48 h): onboarding + isca ≈ R$ 6,64; nenhum disparo de API do Meteórico saiu.
+- 03/12 12:35 · Proposta de API (16 mil: R$ 11.853 · 37 mil: R$ 26.924 em Utilidade, 9 mensagens) enviada ao Arthur no Slack; aguardando lista, corte e aprovação do texto em Utilidade. NOTAS 30.
