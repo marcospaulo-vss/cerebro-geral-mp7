@@ -6,7 +6,7 @@ import importlib.util, os
 _s = importlib.util.spec_from_file_location('links_mt01', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'mt01', 'links.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m)
 from urllib.parse import quote
 SEG, post, ver, DOM = _m.SEG, _m.post, _m.ver, _m.DOM
-MSGS = {'mt02': 'primeira-frase', 'mt03': 'faca-a-conta'}
+MSGS = {'mt02': 'primeira-frase', 'mt03': 'faca-a-conta', 'mt04': '2027-vai-trazer', 'mt05': 'a-ultima-turma', 'mt06': 'ainda-nao-me-sinto', 'mt08': 'pensa-em-um-cliente', 'mt09': 'ultimo-lembrete'}
 def slug(m, pub): return f"{MSGS[m]}-{SEG[pub][0].split('-')[-2]}-g"
 def link(m, pub): return f'https://{DOM}/' + slug(m, pub)
 if __name__ == '__main__':

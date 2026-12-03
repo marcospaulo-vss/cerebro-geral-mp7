@@ -75,3 +75,9 @@ atualizado: 2026-11-27
 - Dia 1 msg 1 (lista de contatos), dia 2 msg 2 (primeira frase), dia 3 msg 3 (faça a conta), dia 4 "como escolher o primeiro cliente da sua lista" (tema da msg 8; texto meu no formato aviso).
 - Templates _u4i (imagem + aviso) e _u4 (só aviso), link por base (36 links Switchy *-bNN-ap), em análise na Meta. Sai a que voltar Utilidade, preferindo a com imagem; se nenhuma, a util_c já aprovada (link fixo da base 01); Marketing nunca sai.
 - Custo estimado: 16.542 × 4 × R$ 0,08 ≈ R$ 5.293. Teste do dia 1 (util_c) no 1203 ok.
+
+### 03/12 18:05 · Grupos msgs 3–9 agendados, API aprovada, resumo no Slack
+- API: os 8 templates _u4/_u4i voltaram APROVADOS em Utilidade (inclusive com imagem). Teste dos 4 dias no 1203 (imagem). Saem os _u4i às 19h30 de 03 a 06/12. API linhas 10–13.
+- Grupos (ordem dele: "o grupo que não tiver agendado, pode agendar"): msg 3 hoje 19h30 com GIF; msgs 4 (04/12 9h), 5 (04/12 19h30), 6 (05/12 9h), 8 (06/12 9h), 9 (06/12 19h30) só texto, copy do arquivo de grupos palavra por palavra, link por público (links23.py, 77 links). 83 grupos e 11 ações por mensagem. Msg 7 fora: [CASO REAL A CONFIRMAR]. Teste das msgs 4–9 no Contingência antes. GRUPO linhas 79–144.
+- envio_grupos.py agora aceita qualquer mensagem, "texto" no lugar do GIF e --inicio.
+- Resumo dos agendamentos enviado no Slack (DM dele). NOTAS 32–33.

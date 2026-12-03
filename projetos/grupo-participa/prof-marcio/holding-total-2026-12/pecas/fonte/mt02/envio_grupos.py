@@ -4,7 +4,7 @@ Envio das mensagens 2 e 3 do Meteórico HT34 nos mesmos grupos da mensagem 1 (me
 GIF + copy do arquivo palavra por palavra + link do público com sck (links23.py).
 Só grupos em que um número nosso é ADMIN (mapa de 27/11 e diagnóstico do 2536 nos CNHF). Uma conta por ação, lento, ações escalonadas.
 Log em ~/.local/share/ht34/<mt0N>_envio.jsonl: público já enviado não sai de novo.
-Uso: python3 envio_grupos.py <mt02|mt03> <url-do-gif> [--ver]"""
+Uso: python3 envio_grupos.py <mt0N> <url-do-gif|texto> [--inicio AAAA-MM-DDTHH:MM] [--ver]  (texto = só a copy, sem arte)"""
 import json, os, sys, time, urllib.request, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from links23 import link
@@ -39,14 +39,15 @@ PLANO = [  # (público, releaseId, {número: [gids]})
 ]
 LOG = os.path.expanduser(f'~/.local/share/ht34/{M}_envio.jsonl'); os.makedirs(os.path.dirname(LOG), exist_ok=True)
 feitos = {(j['publico'], j['numero']) for j in map(json.loads, open(LOG))} if os.path.exists(LOG) else set()
-ini = (dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))) + dt.timedelta(minutes=2)).replace(microsecond=0); fila = {}; tot = 0
+BR = dt.timezone(dt.timedelta(hours=-3))
+ini = dt.datetime.fromisoformat(sys.argv[sys.argv.index('--inicio') + 1]).replace(tzinfo=BR) if '--inicio' in sys.argv else (dt.datetime.now(BR) + dt.timedelta(minutes=2)).replace(microsecond=0); fila = {}; tot = 0
 for pub, rel, porconta in PLANO:
     for num, gids in porconta.items():
         quando = fila.get(num, ini); fila[num] = quando + dt.timedelta(seconds=70 * len(gids) + 180); tot += len(gids)  # a conta só começa a próxima depois de terminar a anterior
         print(f'{quando:%H:%M} {num} {pub}: {len(gids)} grupos' + ('  (já enviado, pula)' if (pub, num) in feitos else ''))
         if VER or (pub, num) in feitos: continue
         body = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [ACC[num]], 'to': {'type': 'groups', 'ids': gids}, 'scheduledTo': quando.isoformat(timespec='seconds'),
-                'data': {'messages': [{'type': 'videoMessage', 'message': {'video': {'url': GIF}, 'gifPlayback': True, 'caption': texto(pub)}}]},
+                'data': {'messages': [{'type': 'extendedTextMessage', 'message': {'text': texto(pub)}}] if GIF == 'texto' else [{'type': 'videoMessage', 'message': {'video': {'url': GIF}, 'gifPlayback': True, 'caption': texto(pub)}}]},
                 'options': {'shippingSpeed': 'custom', 'customShippingSpeed': {'min': 40, 'max': 70}}}
         r = json.loads(urllib.request.urlopen(urllib.request.Request('https://sendflow.pro/sendapi/actions/send-messages', json.dumps(body).encode(), {'Authorization': 'Bearer ' + K, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.7.1', 'Accept': '*/*'}), timeout=90).read())
         open(LOG, 'a').write(json.dumps({'publico': pub, 'numero': num, 'grupos': len(gids), 'quando': quando.isoformat(), 'acao': r.get('id')}, ensure_ascii=False) + '\n'); print('   ação', r.get('id')); time.sleep(3)
