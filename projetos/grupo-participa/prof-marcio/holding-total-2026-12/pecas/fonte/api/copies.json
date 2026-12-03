@@ -1,0 +1,290 @@
+{
+ "mt01_b01": {
+  "msg": "mt01",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Uma pergunta direta: desde que você entrou no Método Perfeito, quantas conversas sobre holding você puxou com cliente da sua carteira? Se a resposta é nenhuma, essa mensagem é para você. O método você já tem. O que falta é o primeiro cliente. Gravei um vídeo mostrando como conseguir esse cliente com a lista de contatos que já está no seu celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b02": {
+  "msg": "mt01",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Você chegou perto de entrar no Método Perfeito, então sei que o assunto te interessa. Gravei um vídeo mostrando como captar o primeiro cliente de holding com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b03": {
+  "msg": "mt01",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Uma pergunta antes do ano acabar: quantos clientes da sua carteira têm imóvel em nome da pessoa física e ainda não ouviram você falar de holding? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como puxar esse assunto com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b04": {
+  "msg": "mt01",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Você tem o ano de 2027 inteiro de Time pela frente. Então te faço uma pergunta: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar o primeiro desses clientes com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b05": {
+  "msg": "mt01",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Na live de 03/11 eu falei de holding para quem atende cliente com patrimônio. Hoje quero te fazer uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar o primeiro com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b06": {
+  "msg": "mt01",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Depois do nosso encontro, onde eu te apresentei o Método Perfeito, você mostrou interesse em ir além do conteúdo. Então vou direto a uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar o primeiro com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b07": {
+  "msg": "mt01",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Você esteve comigo no movimento do Método Perfeito. Hoje quero te fazer uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar o primeiro com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b09": {
+  "msg": "mt01",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Você já passou pelo Time Holding Brasil, então vou direto: quantos clientes da sua carteira têm imóvel em nome da pessoa física e ainda não têm holding? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar esse cliente com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b10": {
+  "msg": "mt01",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Você chegou perto de entrar no Acelera, então sei que quer começar. Gravei um vídeo mostrando como captar o primeiro cliente de holding com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b11": {
+  "msg": "mt01",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Muita gente que passou pelo Curso Nacional de Formação em Holding Familiar ainda não deu o primeiro passo para atuar nessa área. Gravei um vídeo mostrando como captar o primeiro cliente com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b12": {
+  "msg": "mt01",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Você se inscreveu no Curso Nacional de Formação em Holding Familiar, então te faço uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar o primeiro com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt01_b13": {
+  "msg": "mt01",
+  "base": "13",
+  "publico": "Leads · Lançamentos antigos",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Aqui é o Prof. Marcio, do Holding Total. Faz um tempo que você participou de um treinamento gratuito meu sobre holding. Volto com uma pergunta que vale dinheiro: quantos clientes da sua carteira têm imóvel em nome da pessoa física? Cada um deles é uma holding que ainda não foi feita. Gravei um vídeo mostrando como captar o primeiro com a lista de contatos que você já tem no celular.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b01": {
+  "msg": "mt02",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Quando converso com aluno que ainda não implementou, quase sempre escuto a mesma coisa: 'eu sei fazer, só não sei como começar a conversa'. Não é falta de conhecimento. É não saber a primeira frase. No vídeo eu mostro a frase que eu uso e como mandar para a sua lista sem parecer que está vendendo nada.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b02": {
+  "msg": "mt02",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Quem para antes de entrar numa formação de holding costuma ter a mesma dúvida: 'será que eu vou conseguir cliente?'. Cliente você já tem. O que falta é saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding, sem parecer que está vendendo nada.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b03": {
+  "msg": "mt02",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. No Time, a pergunta que mais aparece é: 'como eu começo a conversa sem parecer que estou empurrando serviço?'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b04": {
+  "msg": "mt02",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. No Time, a pergunta que mais aparece é: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding, sem parecer que está vendendo nada.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b05": {
+  "msg": "mt02",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Quem esteve comigo no movimento do Método Perfeito e ainda não começou costuma travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b06": {
+  "msg": "mt02",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Quem quer ir além costuma travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding, sem parecer que está vendendo nada.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b07": {
+  "msg": "mt02",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Depois de uma live, é comum a pessoa gostar do conteúdo e travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b09": {
+  "msg": "mt02",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Muita gente que passou pelo Time me diz a mesma coisa: 'eu sei fazer holding, mas não consigo puxar o assunto com o cliente'. O problema nunca foi conhecimento. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b10": {
+  "msg": "mt02",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Quem chega perto de começar e para costuma ter a mesma dúvida: 'e se eu não conseguir o primeiro cliente?'. Cliente você já tem. O que falta é saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding, sem parecer que está vendendo nada.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b11": {
+  "msg": "mt02",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Desde o Curso Nacional, a frase que eu mais escuto é: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding, sem parecer que está vendendo nada.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b12": {
+  "msg": "mt02",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Muita gente se inscreve no Curso Nacional e para no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt02_b13": {
+  "msg": "mt02",
+  "base": "13",
+  "publico": "Leads · Lançamentos antigos",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Quem assistiu um treinamento meu e não começou costuma travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase. No vídeo eu mostro como transformar a sua lista de contatos em reuniões de holding.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b01": {
+  "msg": "mt03",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma holding que o Método Perfeito já te ensinou a fazer e que ainda não saiu do papel. Não é cliente novo. É cliente que você já tem. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b02": {
+  "msg": "mt03",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b03": {
+  "msg": "mt03",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b04": {
+  "msg": "mt03",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b05": {
+  "msg": "mt03",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b06": {
+  "msg": "mt03",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b07": {
+  "msg": "mt03",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b09": {
+  "msg": "mt03",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b10": {
+  "msg": "mt03",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b11": {
+  "msg": "mt03",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b12": {
+  "msg": "mt03",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ },
+ "mt03_b13": {
+  "msg": "mt03",
+  "base": "13",
+  "publico": "Leads · Lançamentos antigos",
+  "status": "PARA APROVAR",
+  "botao": "Abrir a conversa",
+  "texto": "Oi, {{1}}. Faz uma conta comigo. Pega a sua carteira e separa quem tem imóvel em nome da pessoa física. Cada nome dessa lista é uma família que ainda vai precisar organizar o patrimônio. Não é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding. No vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp.\n\nToca em Abrir a conversa e assiste."
+ }
+}

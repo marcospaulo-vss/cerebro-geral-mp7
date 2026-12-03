@@ -53,3 +53,9 @@ atualizado: 2026-11-27
 - GIF "Não falta cliente. Falta a primeira frase" (pecas/fonte/mt02/gif), copy do arquivo de 02/12 palavra por palavra (constava PARA APROVAR; saiu por ordem dele), link por público com sck mt02 (primeira-frase-*-g).
 - Teste das msgs 2 e 3 no Contingência antes (não registrado).
 - Planilha: GRUPO 68-78 AGENDADO, NOTAS 25. A linha 65 não aceita gravação (provável mescla); o envio de Leads pelo 1410 da msg 1 ficou somado na linha 66.
+
+### 03/12 10:50 · Meteórico onda 1 · API: 36 templates para aprovação
+- Ordem do Marcos ("coloque os templates para aprovar com as imagens, os de ontem e os de hoje, para testar"): mensagens 1, 2 e 3 × 12 bases da lista do Victor (01–07, 09–13; 08 sem copy), Infobip 7946, Utilidade pedida, todos PENDING na Meta.
+- Copy do arquivo meteorico-ht34-onda1-api.md palavra por palavra (pecas/fonte/api/copies.json); imagem = quadro final do GIF de cada mensagem; botão Abrir a conversa com link Switchy por base e mensagem (lista-de-contatos/primeira-frase/faca-a-conta-bNN-ap, utm_source=infobip, sck).
+- Vigia em segundo plano testa no 1203 cada template aprovado (teste_1203.py). Envio para as bases só com ordem.
+- Planilha: API linhas 9-12 (PROGRAMADO, templates em análise), NOTAS 26.
