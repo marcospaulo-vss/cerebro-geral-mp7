@@ -59,3 +59,8 @@ atualizado: 2026-11-27
 - Copy do arquivo meteorico-ht34-onda1-api.md palavra por palavra (pecas/fonte/api/copies.json); imagem = quadro final do GIF de cada mensagem; botão Abrir a conversa com link Switchy por base e mensagem (lista-de-contatos/primeira-frase/faca-a-conta-bNN-ap, utm_source=infobip, sck).
 - Vigia em segundo plano testa no 1203 cada template aprovado (teste_1203.py). Envio para as bases só com ordem.
 - Planilha: API linhas 9-12 (PROGRAMADO, templates em análise), NOTAS 26.
+
+### 03/12 12:05 · Meteórico onda 1 · e-mail agendado e API em Utilidade
+- E-mail (ordem dele): 11 listas no AC (748–758), 35.893 contatos válidos e não descadastrados da lista do Victor (bases 01–07, 09–12; 08 sem copy; 13 Leads antigos à espera de decisão). 99 campanhas AGENDADAS (AC 4056–4154): msg 1 hoje 13h, msg 2 16h, msg 3 19h30, 04–06/12 às 9h e 19h30. Script pecas/fonte/email/emails.py; dados de lead em ~/.local/share/ht34. E-MAIL 15–24, NOTAS 27.
+- API: 31 de 36 templates com a copy do arquivo voltaram MARKETING. Ordem dele: tudo em Utilidade. Sondas util_a–d (pecas/fonte/api/utilidade.py): com imagem vira Marketing; só texto em análise. NOTAS 28.
+- Gasto de API do HT na Infobip 7946 nas últimas 48 h (logs só guardam 48 h): onboarding + isca ≈ R$ 6,64; nenhum disparo de API do Meteórico saiu.
