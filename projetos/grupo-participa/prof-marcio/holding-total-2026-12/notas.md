@@ -66,3 +66,12 @@ atualizado: 2026-11-27
 - Gasto de API do HT na Infobip 7946 nas últimas 48 h (logs só guardam 48 h): onboarding + isca ≈ R$ 6,64; nenhum disparo de API do Meteórico saiu.
 - 03/12 12:35 · Proposta de API (16 mil: R$ 11.853 · 37 mil: R$ 26.924 em Utilidade, 9 mensagens) enviada ao Arthur no Slack; aguardando lista, corte e aprovação do texto em Utilidade. NOTAS 30.
 - 03/12 16:55 · Conferência: e-mails do Meteórico msg 1 (13h, 32.006) e msg 2 (16h, 31.976) ENVIADOS no AC; msg 3 e 04–06/12 AGENDADOS. Grupo msg 2: última ação (10h27) saiu. API: util_c mt01/mt02/mt03 APROVADAS em Utilidade (só texto, sem imagem); nenhuma API agendada (sem ordem/aprovação do Arthur). E-MAIL H16:I17, NOTAS 31.
+
+### 03/12 17:05 · E-mails msg 3 e msg 7 DESAGENDADOS
+- Conferência antes do envio: as 11 campanhas da msg 3 (hoje 19h30, AC 4078–4088) tinham "[VALOR MÉDIO DE HONORÁRIO]" sem preencher no texto, e as 11 da msg 7 (05/12, AC 4122–4132) tinham "[CASO REAL A CONFIRMAR…]". As 22 voltaram para rascunho e não saem. Aguardam o valor (ou o corte da frase) e o caso real. As outras 55 seguem agendadas (sem marcador). E-MAIL H18 e H22.
+
+### 03/12 17:30 · API do Meteórico: 4 disparos para a lista de 16 mil (ordem dele)
+- "uma hoje, uma amanhã, até domingo, base de 16 mil": 03, 04, 05 e 06/12 às 19h30, teste no 1203 às 19h25 (launchd com.mp7.ht34-api4-d{1-4}-{teste,enviar}). Script pecas/fonte/api/api4.py; lista: bases 01–07, 09, 10 do Victor, 16.542 celulares únicos (~/.local/share/ht34/api_16k.json).
+- Dia 1 msg 1 (lista de contatos), dia 2 msg 2 (primeira frase), dia 3 msg 3 (faça a conta), dia 4 "como escolher o primeiro cliente da sua lista" (tema da msg 8; texto meu no formato aviso).
+- Templates _u4i (imagem + aviso) e _u4 (só aviso), link por base (36 links Switchy *-bNN-ap), em análise na Meta. Sai a que voltar Utilidade, preferindo a com imagem; se nenhuma, a util_c já aprovada (link fixo da base 01); Marketing nunca sai.
+- Custo estimado: 16.542 × 4 × R$ 0,08 ≈ R$ 5.293. Teste do dia 1 (util_c) no 1203 ok.
