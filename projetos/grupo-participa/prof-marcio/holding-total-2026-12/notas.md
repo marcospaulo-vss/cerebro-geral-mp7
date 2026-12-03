@@ -47,3 +47,9 @@ atualizado: 2026-11-27
 - 5975 (BF Contadores, HT antigos) e 0541 (BF Outros) ainda não conferidos (limite de consultas); ficam AGENDADO.
 - Planilha: GRUPO 57-67 atualizadas; a linha 65 (Leads pelo 1410) estava em branco e foi preenchida; NOTAS 23.
 - 22:15: as 3 restantes saíram (5975: BF Contadores 21h02, HT antigos 21h06; 0541: BF Outros 21h07). Total 11 de 11, 83 grupos. GRUPO 60/62/64 ENVIADO, NOTAS 24.
+
+### 03/12 09:26 · Meteórico onda 1, mensagem 2 (manhã): agendada
+- Ordem do Marcos Paulo ("envia esse da manhã agora, nos grupos programados"): mesmos 83 grupos da msg 1, 11 ações das 9h27 às ~10h30 (2536, 1410, 5975, 0541), lento.
+- GIF "Não falta cliente. Falta a primeira frase" (pecas/fonte/mt02/gif), copy do arquivo de 02/12 palavra por palavra (constava PARA APROVAR; saiu por ordem dele), link por público com sck mt02 (primeira-frase-*-g).
+- Teste das msgs 2 e 3 no Contingência antes (não registrado).
+- Planilha: GRUPO 68-78 AGENDADO, NOTAS 25. A linha 65 não aceita gravação (provável mescla); o envio de Leads pelo 1410 da msg 1 ficou somado na linha 66.
