@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:Montserrat,sans-serif;color:#f4efe6;
+background:radial-gradient(circle at 80% 10%,#8a4a14 0%,#3a2212 30%,#141210 62%,#0d0c0b 100%)}
+.t{position:absolute;left:70px;top:70px;width:940px;font-weight:900;font-size:96px;line-height:1.0;letter-spacing:-2px}
+.t b{color:#f2840c}
+.stage{position:absolute;left:90px;top:470px;width:900px;height:600px}
+.b{position:absolute;max-width:640px;font-weight:600;font-size:38px;line-height:1.25;padding:26px 32px;border-radius:30px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.out{right:0;top:20px;background:#f2840c;color:#141210;border-bottom-right-radius:8px}
+.out .ck{display:block;text-align:right;font-size:26px;font-weight:800;margin-top:6px;color:#6b3a06}
+.in{left:0;top:300px;background:#2a2724;color:#f4efe6;border-bottom-left-radius:8px}
+.typing{position:absolute;right:0;top:40px;background:#f2840c;border-radius:30px;padding:30px 36px;display:flex;gap:14px}
+.typing i{width:18px;height:18px;border-radius:50%;background:#141210;display:block}
+.note{position:absolute;width:360px;height:170px;border-radius:18px;background:linear-gradient(135deg,#3f8a4a,#1f5a2b);border:5px solid #9fd6a3;
+ box-shadow:0 16px 34px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-weight:900;font-size:64px;color:#e9f7ea}
+.note .c{width:110px;height:110px;border-radius:50%;border:5px solid #9fd6a3;display:flex;align-items:center;justify-content:center;font-size:46px}
+.coin{position:absolute;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe08a,#e0a21c 60%,#a8700a);border:5px solid #ffd35c;
+ display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px;color:#7a4e00;box-shadow:0 10px 20px rgba(0,0,0,.45)}
+.lab{position:absolute;left:0;width:900px;top:500px;text-align:center;font-weight:900;font-size:46px;color:#f2840c;letter-spacing:1px}
+.bt{position:absolute;left:70px;bottom:60px;display:flex;align-items:center;gap:22px;background:#f2840c;color:#141210;font-weight:900;font-size:44px;padding:24px 46px 24px 26px;border-radius:999px;box-shadow:0 16px 40px rgba(242,132,12,.35)}
+.play{width:68px;height:68px;border-radius:50%;background:#141210;display:flex;align-items:center;justify-content:center}
+.play:after{content:"";border-left:26px solid #f2840c;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:7px}
+.by{position:absolute;right:70px;bottom:86px;font-weight:600;font-size:28px;color:#d9d2c6}.by b{color:#fff;font-weight:800}
+
+.x{position:absolute;left:330px;top:40px;font-size:420px;font-weight:900;color:#e0352b;line-height:1;text-shadow:0 10px 30px rgba(0,0,0,.5)}
+.ok{position:absolute;left:0;width:900px;top:510px;text-align:center;font-weight:900;font-size:46px;color:#7ed98a;letter-spacing:1px}
+.n{position:absolute;left:0;width:900px;text-align:center;font-weight:900;color:#f2840c;line-height:1}
+.s{position:absolute;left:0;width:900px;text-align:center;font-weight:700;font-size:40px;color:#e9e2d6}
+.dot{position:absolute;width:34px;height:34px;border-radius:50%}
+</style></head><body><div class="t">Não falta cliente. Falta a <b>primeira frase</b>.</div>
+<div class="stage" id="s"></div>
+<div class="bt"><div class="play"></div>ASSISTA AO VÍDEO</div><div class="by">com o <b>Prof. Marcio</b></div>
+<script>
+const t=parseFloat(location.hash.slice(1)||'0');
+const cl=(x)=>Math.max(0,Math.min(1,x)), ease=(x)=>1-Math.pow(1-cl(x),3), r=(a,b)=>cl((t-a)/(b-a));
+let h='';
+
+// 1ª tentativa errada: fala de holding (0.2–2.2), some com X vermelho
+const a=1-ease(r(2.0,2.4));
+if(a>0){const p=ease(r(0.2,0.7));h+=`<div class="b out" style="opacity:${p*a};transform:translateY(${(1-p)*40}px)">Você já pensou em fazer uma holding?<span class="ck">✓✓</span></div>`;
+ if(t>=1.0){const q=ease(r(1.0,1.4));h+=`<div class="b in" style="top:220px;opacity:${q*a};transform:translateY(${(1-q)*40}px)">Depois a gente vê...</div>`}
+ if(t>=1.5){const q=ease(r(1.5,1.7));h+=`<div class="x" style="opacity:${q*a};transform:scale(${0.6+0.4*q})">✕</div>`}}
+// frase certa: fala da família (2.5–), resposta e selo verde
+if(t>=2.5){const p=ease(r(2.5,3.0)),lido=t>=3.4;
+ h+=`<div class="b out" style="opacity:${p};transform:translateY(${(1-p)*40}px)">Oi, Carlos! Já pensou no que fica para os seus filhos?<span class="ck" style="color:${lido?'#0b5cad':'#6b3a06'}">✓✓</span></div>`}
+if(t>=3.7){const p=ease(r(3.7,4.2));h+=`<div class="b in" style="top:290px;opacity:${p};transform:translateY(${(1-p)*40}px)">Penso nisso direto. Vamos conversar?</div>`}
+if(t>=4.6){const p=ease(r(4.6,5.0));h+=`<div class="ok" style="opacity:${p};transform:scale(${0.8+0.2*p})">✓ A PRIMEIRA FRASE CERTA</div>`}
+document.getElementById('s').innerHTML=h;
+</script></body></html>
