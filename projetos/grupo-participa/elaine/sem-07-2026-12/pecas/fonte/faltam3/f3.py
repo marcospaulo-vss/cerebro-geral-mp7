@@ -29,6 +29,15 @@ PECA = {
 GRUPO_TXT = ('*Faltam 3 dias.*\n\n' + MOTIVO + ' Quem deixa para depois deixa essa conta para os filhos.\n\n'
   'Segunda, terça e quarta, às 19h30, no YouTube, eu mostro o que muda para a sua família e o que ainda dá para organizar antes. Sem torcida política: só as regras da herança, do imposto e do inventário.\n\n'
   'Reserve as três noites na sua agenda.')
+# v4 (04/12, Marcos Paulo): no grupo vai o convite para o "sócio" da decisão (quem decide o patrimônio junto), pedido do Arthur em 03/12 18h22
+# (#seminário-abril-2026: convidar cônjuge, filhos, irmãos, com texto pronto para encaminhar e link de inscrição; datas completas, sem replay, sem promessa).
+# Duas mensagens: 1) arte + motivo + pedido; 2) o texto para encaminhar, sozinho, para a pessoa só tocar em Encaminhar.
+GRUPO_TXT = ('*Faltam 3 dias.*\n\n' + MOTIVO + ' Quem deixa para depois deixa essa conta para os filhos.\n\n'
+  'Segunda, terça e quarta, às 19h30, ao vivo no YouTube, eu mostro o que muda para a sua família e o que ainda dá para organizar antes. Sem torcida política: só as regras da herança, do imposto e do inventário.\n\n'
+  '*Essa decisão não se toma sozinho.* Quem decide o patrimônio com você (marido, esposa, filhos, irmãos, sócio) precisa estar lá. Encaminhe para essa pessoa a mensagem logo abaixo 👇')
+GRUPO_ENCAMINHAR = ('Me inscrevi no Seminário de Estruturação Patrimonial da Família, com a Dra. Elaine Montenegro: 07, 08 e 09/12, às 19h30, ao vivo no YouTube.\n\n'
+  'Ela vai mostrar o que muda na herança com as regras novas de 2027. Quero que você assista comigo, porque essa decisão é nossa.\n\n'
+  'A inscrição é por aqui:\n👉 https://o.guardioesdolegado.com.br/assista-comigo-g')
 EMAIL_SLUG = {'F3-EMAIL': 'faltam-3-dias-e'}
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def post(u, b, h, m='POST'): return json.load(urllib.request.urlopen(urllib.request.Request(u, data=json.dumps(b).encode(), method=m, headers=h), timeout=90))
