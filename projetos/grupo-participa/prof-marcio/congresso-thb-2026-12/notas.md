@@ -142,3 +142,10 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Links no Switchy: `o.timeholdingbrasil.com.br/falta-uma-semana-<lista>-ap`, com a UTM exata do doc.
 - Falta: listas do Victor (sem os pré-inscritos), e-mail e grupos do Time, ordem de envio.
 - Planilha: API linha 14 (PROGRAMADO), NOTAS linha 21.
+
+## 04/12 10h15 · os 7 "falta uma semana" voltaram MARKETING; versão Utilidade submetida
+
+- `semana_membro_thb_u1`, `ex_aluno_u1/u2`, `aurum_u1`, `diamantes_u1`, `acelera_holding_u1`, `metodo_perfeito_u1`: todos APPROVED como MARKETING (R$ 0,47). Não saíram.
+- Regra Marketing → Utilidade: submetida `congresso_thb_2026_12_semana_isencao_u1` (UTILITY, em análise), com o texto exato da `convite_u3`, que já passou como Utilidade. {{1}} = nome, {{2}} = programa ou nível (Time Holding Brasil, Aurum, Diamante, Platina, Diamante Vermelho, Acelera Holding, Método Perfeito). Botão "Confirmar isenção" com URL dinâmica `o.timeholdingbrasil.com.br/{{1}}` = o link `falta-uma-semana-<lista>-ap` de cada lista (UTM do doc mantida). Script `pecas/cria_semana_isencao.py`.
+- Base: planilha do Victor `15bA1RQVRf_4gUzFDs_GKSComqlKrwiz4-YF_VaB1kJY` (9.116 pessoas, 8.973 com e-mail, 8.754 com WhatsApp; Diamante Vermelho 27, Diamante 47, Platina 35, Aurum 185, THB Implementação 282, THB 777, ex-alunos 7.415, MP 38, Acelera 310). Tirar os pré-inscritos no minuto do envio.
+- Planilha: API linha 14 NÃO ENVIADO, linha 15 PROGRAMADO; NOTAS linha 22.
