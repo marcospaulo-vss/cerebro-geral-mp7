@@ -82,3 +82,4 @@ atualizado: 2026-11-27
 - envio_grupos.py agora aceita qualquer mensagem, "texto" no lugar do GIF e --inicio.
 - Resumo dos agendamentos enviado no Slack (DM dele). NOTAS 32–33.
 - 04/12 12h50: API 1 de 4 (03/12 19h30, mt01, 16 mil) NÃO ENVIADA: o agendamento (launchd com zsh -lc) não carregou as variáveis da Infobip (ficam no .zshrc); teste das 19h25 também falhou. Corrigido para zsh -lic nos agendamentos de 04, 05 e 06/12 (teste 19h25, envio 19h30) e conferido no mesmo ambiente: templates mt02/mt03/mt08 aprovados em Utilidade. Reenvio da msg 1 só com ordem dele. API linha 10 NÃO ENVIADO.
+- 04/12 13h21: API 1 de 4 (msg 1) ENVIADA por ordem dele ("mande a API de ontem"): 16.541 aceitos, 1 rejeitado, bulk ht34-api4-d1, teste no 1203 13h19. Hoje às 19h30 sai também a msg 2 (agendada). API linha 10, NOTAS 35.
