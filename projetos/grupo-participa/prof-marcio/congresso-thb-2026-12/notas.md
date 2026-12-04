@@ -150,3 +150,12 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Lição: imagem não puxa para Marketing por si; o que puxa é arte promocional (slogan, foto, chamada). Arte com cara de comprovante passou.
 - Reservas aprovadas em Utilidade: `semana_isencao_u1` (só texto) e `semana_detalhes_u1` (botão Receber os detalhes, para mandar o conteúdo completo na conversa).
 - Planilha: API linha 15 TESTE OK; NOTAS linha 30.
+
+## 04/12 14h28 · "Falta uma semana" ENVIADO pela API (ordem dele: "pode enviar")
+
+- Template `semana_isencao_img_u2` (Utilidade com imagem de aviso), 7946, callbackData `congresso-api-08`. Teste no 1203 às 14h23 (entregue), base às 14h28–14h29.
+- Lista: aba "Telefone válido" do Victor (8.754) sem os inscritos da lista 738 do AC (268) e sem quem tocou em Sair (24) = 8.462 + 1203. Por lista: ex-aluno 7.022, membro-thb 872 (THB + Implementação), acelera 307, aurum 137, diamantes 93 (nível no {{2}}), MP 31. Botão com o link -ap de cada lista.
+- Log 14h45: 8.463 aceitos, 5.850 entregues (69%), 1.732 pendentes, 523 bloqueados (descadastrados na Infobip), 358 erro no aparelho. **R$ 606,56.** 120 cliques novos nos links -ap em 15 min (membro 47, ex-aluno 39, diamantes 16, acelera 13, MP 3, aurum 2).
+- Pré-inscritos no AC: 286 antes → 367 às 14h45.
+- CSV de quem recebeu fora do git: ~/.local/share/congresso-semana/recebidos_api08.csv. Link da planilha mandado ao Victor no Slack (pedido dele).
+- Planilha: API linha 15 ENVIADO com números e custo; coluna S (custo) agora só com o valor usado, sem observação (pedido dele). NOTAS linhas 31 e 32.
