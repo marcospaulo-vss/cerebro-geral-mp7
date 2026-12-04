@@ -44,6 +44,13 @@ def copias():
     for k,i in (('api-15','A015'),('api-16','A016'),('api-17','A017')): c[i]={'texto':L.API[k][1],'img':G+{'api-15':'sem_07_live1_hoje','api-16':'sem_07_live1_1hora','api-17':'sem_07_live1_comecou'}[k]+'.jpg','botoes':[['','Abrir a live'],['','Sair']],'falta':'' if L.pronto else '[HORÁRIO E LINK DA LIVE 1]'}
     for k,v in A.API.items(): c[ID['API-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','botoes':[['',b[0]] for b in v[5]],'falta':v[6]}
     for k,v in A.G.items(): c[ID['G-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','falta':v[5]}
+    # Faltam 3 dias (04/12): API (aviso aprovado em Utilidade), e-mail E092 e grupo, textos de pecas/fonte/faltam3/
+    F=open(P+'/pecas/fonte/faltam3/f3.py').read(); ns={'OI':'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'}
+    exec(F[F.index('MOTIVO = ('):F.index('PECA = {')],ns); exec(F[F.rindex('GRUPO_TXT = ('):F.index('EMAIL_SLUG = ')],ns)
+    c['F3-API']={'texto':ns['AVISO'],'img':G+'sem_07_f3v2_api.jpg','botoes':[['','Ver mais informações'],['','Sair']],'falta':''}
+    c['F3-GRUPO']={'texto':ns['GRUPO_TXT'],'img':G+'sem_07_f3v2_grupo.jpg','falta':''}
+    Fe=open(P+'/pecas/fonte/faltam3/email_f3.py').read(); exec(Fe[Fe.index("E.P['E092'] ="):Fe.index('CODIGO = ')],{'E':m})
+    c['E092']={'assunto':m.P['E092'][4],'pre':m.P['E092'][5],'bot':m.P['E092'][6],'falta':'','obs':'Botão leva ao grupo do Seminário','html':m.corpo('E092')}
     return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
 def no_ar(cods):
     """Assunto, pré-cabeçalho e HTML que estão no AC agora (o que a pessoa recebe), para os e-mails com versão nova em aprovação.
