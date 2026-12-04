@@ -17,11 +17,13 @@ RODAPE = 'Para parar de receber mensagens, aperte Sair.'
 # "sem torcida política"), live 2 do sem-07 "Reforma tributária e herança: o que muda em 2027" e a base da calculadora da reforma (LC 227/2026: progressivo, valor de mercado, até 8%).
 MOTIVO = ('Eleição decidida, presidente Lula reeleito. E 2027 começa com regras novas para a herança: com a reforma tributária, o imposto passa a ser progressivo, '
           'calculado sobre o valor de mercado dos bens, e pode chegar a 8%.')
+# 04/12 10h35: a u3 (com o motivo da reeleição) voltou MARKETING. Pela regra, refeita em Utilidade: aviso só com fatos da inscrição. O motivo fica no e-mail e no grupo.
+# Duas versões: u4i (imagem) e u4 (só texto); sai a que voltar UTILITY, preferindo a com imagem.
+AVISO = (OI + 'Aviso: faltam 3 dias para o Seminário em que você se inscreveu: 07, 08 e 09/12, às 19h30 (horário de Brasília), no YouTube.\n\n'
+  'Os links de cada noite são enviados no grupo do Seminário. Para receber, toque em Ver mais informações.')
 PECA = {
- 'api-59': ('F3-API', 'sem_07_2026_12_faltam3_u3', 'Ver mais informações', 'faltam-3-dias-ap', 'sem_07_f3v2_api.jpg',
-   OI + 'Aviso: faltam 3 dias para o Seminário em que você se inscreveu: 07, 08 e 09/12, às 19h30 (horário de Brasília), no YouTube.\n\n'
-   + MOTIVO + ' Sem torcida política: nas três noites eu mostro o que isso muda para a sua família e o que ainda dá para organizar antes.\n\n'
-   'Os links de cada noite chegam no grupo do Seminário: toque em Ver mais informações para não ficar de fora.'),
+ 'api-59': ('F3-API', 'sem_07_2026_12_faltam3_u4i', 'Ver mais informações', 'faltam-3-dias-ap', 'sem_07_f3v2_api.jpg', AVISO),
+ 'api-59t': ('F3-API', 'sem_07_2026_12_faltam3_u4', 'Ver mais informações', 'faltam-3-dias-ap', None, AVISO),
 }
 # v3 (04/12, Marcos Paulo): comunicação geral para todos os inscritos, sem convite/indicação; no grupo, sem link (o link do CPL 1 ainda não existe) e sem "em breve".
 GRUPO_TXT = ('*Faltam 3 dias.*\n\n' + MOTIVO + ' Quem deixa para depois deixa essa conta para os filhos.\n\n'
@@ -45,7 +47,7 @@ def links_ver(ids): return {l['id']: l for l in post('https://graphql.switchy.io
 def tpls(): return {t['name']: t for t in get(f'{IB}/whatsapp/2/senders/{FROM}/templates', H)['templates'] if t['name'].startswith('sem_07_2026_12_faltam3_')}
 def msg(c, t, b):
     p = PECA[c]; return {'from': FROM, 'to': t, 'callbackData': b, 'notifyUrl': 'https://n8n.grupoparticipa.app.br/webhook/sem-07-entregas-7d04e6b9f218', 'notifyContentType': 'application/json',
-        'content': {'templateName': p[1], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': []}, 'header': {'type': 'IMAGE', 'mediaUrl': G + p[4]}, 'buttons': [{'type': 'URL', 'parameter': p[3]}, {'type': 'QUICK_REPLY', 'parameter': 'SEM07_SAIR'}]}}}
+        'content': {'templateName': p[1], 'language': 'pt_BR', 'templateData': {'body': {'placeholders': []}, **({'header': {'type': 'IMAGE', 'mediaUrl': G + p[4]}} if p[4] else {}), 'buttons': [{'type': 'URL', 'parameter': p[3]}, {'type': 'QUICK_REPLY', 'parameter': 'SEM07_SAIR'}]}}}
 def enviar(m, b):
     d = post(IB + '/whatsapp/1/message/template', {'bulkId': b, 'messages': m}, H); g = {}
     for x in d['messages']: k = x['status']['groupName']; g[k] = g.get(k, 0) + 1
@@ -71,7 +73,7 @@ elif modo == '--submeter':
     for c, p in PECA.items():
         assert len(p[5]) <= 1024 and not any(w in p[5].lower() for w in ('holding', 'blindagem', ' aula', 'replay', 'professor'))
         if p[1] in ex: print(p[1], 'já existe', ex[p[1]]['status'], ex[p[1]]['category']); continue
-        st = {'header': {'format': 'IMAGE', 'example': G + p[4]}, 'body': {'text': p[5]}, 'footer': {'text': RODAPE}, 'type': 'MEDIA', 'buttons': [{'type': 'URL', 'text': p[2], 'url': B + '{{1}}', 'example': B + p[3]}, {'type': 'QUICK_REPLY', 'text': 'Sair'}]}
+        st = {**({'header': {'format': 'IMAGE', 'example': G + p[4]}} if p[4] else {}), 'body': {'text': p[5]}, 'footer': {'text': RODAPE}, 'type': 'MEDIA' if p[4] else 'TEXT', 'buttons': [{'type': 'URL', 'text': p[2], 'url': B + '{{1}}', 'example': B + p[3]}, {'type': 'QUICK_REPLY', 'text': 'Sair'}]}
         try: d = post(f'{IB}/whatsapp/2/senders/{FROM}/templates', {'name': p[1], 'language': 'pt_BR', 'category': 'UTILITY', 'structure': st}, H); print(p[1], d.get('status'), d.get('category'))
         except urllib.error.HTTPError as e: print(p[1], e.code, e.read().decode()[:400])
 elif modo == '--ver':
@@ -85,6 +87,6 @@ else:
     elif modo == '--envio':
         assert not os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')), 'PAUSADO'
         a = alvo(cod)[0]; assert 1 <= len(a) <= 1600, f'lista fora do esperado: {len(a)}'
-        trava = os.path.expanduser(f'~/.local/share/sem-07/{TAG}-{cod}.enviado')
+        trava = os.path.expanduser(f'~/.local/share/sem-07/{TAG}-api-59.enviado')
         with open(trava, 'x') as f: f.write(time.strftime('%F %T'))  # já existe = já saiu: não repete
         enviar([msg(cod, x, f'{TAG}-{cod}') for x in a + [TESTE]], f'{TAG}-{cod}')
