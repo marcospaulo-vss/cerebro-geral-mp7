@@ -2,7 +2,7 @@
 Botão leva ao grupo do Seminário (faltam-3-dias-e). Capa = arte da API (capa_E090.jpg no gist). Molde: live3/email3.py. Rodar da raiz do repo.
 Uso: python3 -I email_f3.py E090 --rascunho | --teste | --envio | --agendar "AAAA-MM-DD HH:MM" """
 import csv, json, os, sys, time, urllib.parse, urllib.request
-sys.dont_write_bytecode = True; cod, modo = sys.argv[1:3]; assert cod in ('E090', 'E091'); quando = sys.argv[3] if len(sys.argv) > 3 else ''
+sys.dont_write_bytecode = True; cod, modo = sys.argv[1:3]; assert cod in ('E090', 'E091', 'E092'); quando = sys.argv[3] if len(sys.argv) > 3 else ''
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(D, '..')); sys.argv = ['x']; import disparos_email as E
 E.P['E091'] = ('AQUECIMENTO', '04/12/2026', '', 'Faltam 3 dias', 'Faltam 3 dias: 2027 muda a herança da sua família', 'Eleição decidida. E a herança tem regras novas a partir de 2027.',
   'ENTRAR NO GRUPO DO SEMINÁRIO', 'https://o.guardioesdolegado.com.br/faltam-3-dias-e', [
@@ -12,7 +12,14 @@ E.P['E091'] = ('AQUECIMENTO', '04/12/2026', '', 'Faltam 3 dias', 'Faltam 3 dias:
   'Nas três noites eu mostro o que isso muda para a sua família e o que ainda dá para organizar antes. Sem torcida política: só as regras da herança, do imposto e do inventário.',
   'Patrimônio se decide em família. Se alguém decide com você (marido, esposa, filhos, irmãos), encaminhe este e-mail e assistam juntos.',
   'Os links de cada noite chegam no grupo do Seminário. Entre por aqui para não ficar de fora:'])
-CODIGO = {'E090': 'email-46', 'E091': 'email-46'}[cod]; e = E.P[cod]; ass, pre = e[4], e[5]
+E.P['E092'] = ('AQUECIMENTO', '04/12/2026', '', 'Faltam 3 dias', 'Faltam 3 dias: 2027 muda a herança da sua família', 'Eleição decidida. E a herança tem regras novas a partir de 2027.',
+  'ENTRAR NO GRUPO DO SEMINÁRIO', 'https://o.guardioesdolegado.com.br/faltam-3-dias-e', [
+  'Faltam 3 dias para o Seminário em que você se inscreveu: segunda, terça e quarta, 07, 08 e 09/12, às 19h30, no YouTube.',
+  'Eleição decidida, presidente Lula reeleito. E 2027 começa com regras novas para a herança: com a reforma tributária, o imposto passa a ser <b>progressivo</b>, calculado sobre o <b>valor de mercado</b> dos bens, e pode chegar a <b>8%</b>.',
+  'Na prática, quem deixa para depois deixa essa conta para os filhos. E ela chega junto com o inventário: tempo, custo e, muitas vezes, briga.',
+  'Nas três noites eu mostro o que isso muda para a sua família e o que ainda dá para organizar antes. Sem torcida política: só as regras da herança, do imposto e do inventário.',
+  'Os links de cada noite chegam no grupo do Seminário. Entre por aqui para não ficar de fora:'])
+CODIGO = {'E090': 'email-46', 'E091': 'email-46', 'E092': 'email-46'}[cod]; e = E.P[cod]; ass, pre = e[4], e[5]
 C = os.path.expanduser('~/.config/activecampaign/'); U = open(C + 'base_url').read().strip().rstrip('/'); K = open(C + 'api_key').read().strip()
 IDS = os.path.expanduser('~/.local/share/sem-07/ac-faltam3.json'); I = json.load(open(IDS)) if os.path.exists(IDS) else {}
 def v3(m, r, b=None): return json.loads(urllib.request.urlopen(urllib.request.Request(U + '/api/3/' + r, method=m, data=json.dumps(b).encode() if b else None, headers={'Api-Token': K, 'Content-Type': 'application/json'}), timeout=90).read())
