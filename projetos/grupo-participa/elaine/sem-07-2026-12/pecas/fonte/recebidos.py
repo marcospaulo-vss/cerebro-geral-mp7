@@ -5,6 +5,7 @@ import calendar, csv, datetime, json, os, re, subprocess, sys, time, urllib.requ
 TAG, LEADS, MENS = 'sem-07-2026-12', '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE'
 # código do disparo → ID DA PEÇA (coluna Y): cadastrar aqui a cada disparo novo
 ID = {'api-50': 'A001', 'api-51': 'A002', 'api-52': 'A003', 'api-15': 'A015', 'api-16': 'A016', 'api-17': 'A017', 'email-17': 'E002', 'email-18': 'E031', 'email-19': 'E032', 'api-53': 'A004', 'api-18': 'A018', 'email-20': 'E003', 'api-54': 'A005', 'api-55': 'A006', 'api-19': 'A019', 'api-20': 'A020', 'api-21': 'A057', 'email-21': 'E004', 'email-22': 'E033', 'email-23': 'E034', 'api-56': 'A063', 'api-57': 'A064', 'api-58': 'A065'}
+ID.update({'api-59': 'F3-API', 'email-46': 'E092', 'api-60': 'F2-API', 'api-61': 'F1-API'})  # faltam 3, 2 e 1 (04/12)
 TESTE = re.sub(r'\D', '', open(os.path.expanduser('~/.config/infobip/teste_1203')).read()); OUT = os.path.expanduser('~/Downloads/sem-07-recebidos'); cod, tema = sys.argv[1:3]
 assert re.fullmatch(r'(api|email)-\d\d', cod), 'código: api-NN ou email-NN'
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
