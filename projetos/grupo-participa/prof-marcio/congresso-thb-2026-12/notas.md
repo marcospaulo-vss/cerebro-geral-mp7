@@ -133,3 +133,12 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - E-mail E5 (4053): 508 de 508 entregues. E3c (4054): 147 de 147.
 - Amanhã cedo: aberturas, cliques do E5, log final da API e quantos confirmaram.
 - Planilha: API e E-MAIL linhas 12 e 13 como ENVIADO, NOTAS linha 16.
+
+## 04/12 · Convite "falta uma semana": 6 templates em UTILIDADE (ordem dele: "utilidade")
+
+- Fonte: doc do Arthur "Convites do Congresso · WhatsApp, e-mail e grupos do THB" (03/12). O doc pedia Marketing; ele mandou Utilidade.
+- Texto virou aviso (molde da convite_u3/u5): cadastro da lista, data, horário, isenção do valor da inscrição de R$ 997, prazo 10/12, botão "Fazer minha inscrição". Script `pecas/cria_convite_semana.py`.
+- Templates (7946): `congresso_thb_2026_12_semana_<lista>_u1` para membro_thb, aurum, diamantes ({{2}} = nível), acelera_holding e metodo_perfeito, em análise como UTILITY. `ex_aluno_u1` saiu MARKETING; refeito como `ex_aluno_u2` (UTILITY, em análise).
+- Links no Switchy: `o.timeholdingbrasil.com.br/falta-uma-semana-<lista>-ap`, com a UTM exata do doc.
+- Falta: listas do Victor (sem os pré-inscritos), e-mail e grupos do Time, ordem de envio.
+- Planilha: API linha 14 (PROGRAMADO), NOTAS linha 21.
