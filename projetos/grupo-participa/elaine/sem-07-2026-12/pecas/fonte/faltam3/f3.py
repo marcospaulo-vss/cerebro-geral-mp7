@@ -38,6 +38,14 @@ GRUPO_TXT = ('*Faltam 3 dias.*\n\n' + MOTIVO + ' Quem deixa para depois deixa es
 GRUPO_ENCAMINHAR = ('Me inscrevi no Seminário de Estruturação Patrimonial da Família, com a Dra. Elaine Montenegro: 07, 08 e 09/12, às 19h30, ao vivo no YouTube.\n\n'
   'Ela vai mostrar o que muda na herança com as regras novas de 2027. Quero que você assista comigo, porque essa decisão é nossa.\n\n'
   'A inscrição é por aqui:\n👉 https://o.guardioesdolegado.com.br/assista-comigo-g')
+# v5 (04/12, Marcos Paulo): UMA mensagem só, com o link já na primeira: "se você ama alguém, quer que veja com você, mande este link para se inscrever".
+# Sai a mensagem pronta para encaminhar (não fazia sentido).
+GRUPO_TXT = ('*Faltam 3 dias.*\n\n'
+  'Se tem alguém que você ama e que decide o patrimônio com você (marido, esposa, filhos, irmãos, sócio), não assista sozinho. Mande este link para essa pessoa se inscrever também:\n'
+  '👉 https://o.guardioesdolegado.com.br/assista-comigo-g\n\n'
+  'Por que agora: ' + MOTIVO[0].lower() + MOTIVO[1:] + ' Quem deixa para depois deixa essa conta para os filhos.\n\n'
+  'Segunda, terça e quarta (07, 08 e 09/12), às 19h30, ao vivo no YouTube, eu mostro o que muda para a sua família e o que ainda dá para organizar antes. Sem torcida política: só as regras da herança, do imposto e do inventário.')
+GRUPO_ENCAMINHAR = None
 EMAIL_SLUG = {'F3-EMAIL': 'faltam-3-dias-e'}
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def post(u, b, h, m='POST'): return json.load(urllib.request.urlopen(urllib.request.Request(u, data=json.dumps(b).encode(), method=m, headers=h), timeout=90))
