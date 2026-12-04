@@ -142,3 +142,11 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Links no Switchy: `o.timeholdingbrasil.com.br/falta-uma-semana-<lista>-ap`, com a UTM exata do doc.
 - Falta: listas do Victor (sem os pré-inscritos), e-mail e grupos do Time, ordem de envio.
 - Planilha: API linha 14 (PROGRAMADO), NOTAS linha 21.
+
+## 04/12 14h · Utilidade COM IMAGEM aprovada (ordem dele: "faça de uma forma que fique em utilidade")
+
+- Erro meu: entendi "Marketing mesmo" do áudio; ele quer Utilidade. Os 6 `semana_<lista>_img1` (Marketing) e o `semana_isencao_img_u1` (arte promocional + aviso, voltou MARKETING às 13h56) não serão usados.
+- **Passou:** `congresso_thb_2026_12_semana_isencao_img_u2`, UTILITY, aprovado 14h04. Cabeçalho com arte em formato de aviso (logo do Congresso, "Aviso de isenção", valor R$ 997 isento, situação "inscrição ainda não feita", prazo 10/12, 11 a 13/12 pelo Zoom; fonte `pecas/arte/aviso-isencao.html`), corpo da convite_u3, botão com URL dinâmica = link -ap da lista. Teste no 1203 entregue, R$ 0,08.
+- Lição: imagem não puxa para Marketing por si; o que puxa é arte promocional (slogan, foto, chamada). Arte com cara de comprovante passou.
+- Reservas aprovadas em Utilidade: `semana_isencao_u1` (só texto) e `semana_detalhes_u1` (botão Receber os detalhes, para mandar o conteúdo completo na conversa).
+- Planilha: API linha 15 TESTE OK; NOTAS linha 30.
