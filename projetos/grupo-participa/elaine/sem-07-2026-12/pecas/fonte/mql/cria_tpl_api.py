@@ -6,11 +6,12 @@ FROM = open(os.path.expanduser('~/.config/infobip/remetente_1864')).read().strip
 EX = 'https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/sem_07_mqlcalc_api.jpg'
 OI = 'Olá, {{1}}. Aqui é a Dra. Elaine Montenegro.\n\n'
 FIM = '\n\nSeminário de Estruturação Patrimonial da Família: 07, 08 e 09/12, às 19h30 (horário de Brasília), no YouTube. Os detalhes estão no botão abaixo.'
-T = {'a03': 'Aviso para quem já fez testamento: ele é cumprido dentro do inventário, e a família passa por ele do mesmo jeito. Isso é explicado no Seminário, a partir de segunda, 07/12.',
+T = {'a03': 'Lembrete: o Seminário começa na segunda, 07/12, às 19h30. Na 1ª noite eu explico por que o testamento é cumprido dentro do inventário.',
      'a04': 'Lembrete: o Seminário começa amanhã, segunda, às 19h30. Separe papel e caneta e chame quem decide com você.',
      'a05': 'Aviso: é hoje, às 19h30, a 1ª noite do Seminário. Você sai com o custo do inventário da sua família anotado no papel.',
      'a06': 'Aviso: falta 1 hora para a 1ª noite do Seminário, às 19h30.'}
-def nome(k): return f'sem_07_2026_12_mqlantigo_{k}_u1'
+V = {'a03': 'u2'}  # a03_u1 voltou MARKETING (04/12 17h40): refeita em tom de lembrete, como a a04 que passou
+def nome(k): return f'sem_07_2026_12_mqlantigo_{k}_{V.get(k, "u1")}'
 def ib(m, path, body=None):
     r = urllib.request.Request(os.environ['INFOBIP_BASE_URL'] + path, data=json.dumps(body).encode() if body else None, method=m,
         headers={'Authorization': 'App ' + os.environ['INFOBIP_API_KEY'], 'Content-Type': 'application/json', 'Accept': 'application/json'})
@@ -20,6 +21,7 @@ def ib(m, path, body=None):
 a = sys.argv[1:]
 if 'tpl' in a:
     for k, t in T.items():
+        if len(sys.argv) > 2 and k not in sys.argv[2:]: continue
         tp = {'name': nome(k), 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'header': {'format': 'IMAGE', 'example': EX}, 'body': {'text': OI + t + FIM, 'examples': ['Maria']}, 'type': 'MEDIA',
               'buttons': [{'type': 'URL', 'text': 'Ver detalhes', 'url': 'https://o.guardioesdolegado.com.br/{{1}}', 'example': f'https://o.guardioesdolegado.com.br/sem-ap{k[-1]}'}]}}
         s, r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', tp); print(nome(k), s, (r.get('status'), r.get('category')) if isinstance(r, dict) else r); time.sleep(2)
