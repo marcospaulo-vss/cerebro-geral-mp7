@@ -237,3 +237,27 @@ Ordem dele: todos os números em todas as campanhas e criador definido, para tud
   - holding-total-2026-11 e o meteórico (criam sozinhas, modo seguro): **5975 e 6247**, como o holding-total-2026-12.
 - Conferido depois: 0 campanhas sem criador e 0 sem algum dos 8 números.
 - Ellen coordenação ficou fora: não está na lista da equipe; entra se ele mandar.
+
+## 04/12 17h · Administradores dos grupos de seminário (Elaine, Marcio, ATM)
+
+Lido no SendFlow, 17 campanhas, 494 grupos. Os 8 números da equipe (1223, 0541, 1832, 6536, 2536, 6247, 5975, 1410) são admin em **todos**; nenhum grupo sem 1223/0541. Além deles:
+
+| Campanha | Grupos | Pessoas | Admins além dos 8 |
+| --- | --- | --- | --- |
+| seminario-2026-12 (atual) | 4 | ~900 | Elaine 0511, Isa 0186, 9362 |
+| sem-atm-27-2026-10 | 3 | 323 | Elaine 6264, Isa 0186 |
+| sem-atm-13-2026-10 | 6 | 378 | Arthur 0026, Elaine 6264, Isa 0186 |
+| sem-atm-09-2026-09 | 5 | 611 | Arthur 0026 |
+| sem-atm-??-2026-?? (1) | 2 | 108 | Elaine 6264, Isa 0186 |
+| sem-atm-??-2026-?? (2) | 2 | 243 | nenhum |
+| sem-21-2026-09 | 15 | ~2.400 | Arthur 0026, Isa 0186, Elaine 6264 |
+| atm-21-2026-10 | 7 | ~490 | Arthur 0026, Isa 0186, Elaine 6264 |
+| atm-20-2026-09 | 4 | ~500 | Arthur 0026, Isa 0186, Elaine 6264 |
+| atm-??-2026-?? (1) | 2 | 339 | Elaine 6264, Isa 0186, Aldri 2309, Thomas 2453 |
+| atm-??-2026-?? (2) | 1 | 158 | Elaine 6264, Isa 0186 |
+| Antigos - Seminário de Estruturação Patrimonial | 120 | 18.520 | Elaine 6264, Arthur 0026, Thomas 2453, Ellen 5856 |
+| Seminario Grupos Antigos - Marcio | 125 | 13.281 | Elaine 6264, Arthur 0026, 7946 (Disparos 2), 2976 |
+| Marcio - Grupos Antigos Leads | 191 | 26.114 | Elaine 6264, Arthur 0026, Thomas 2453 |
+| LEADS ANTIGOS - Seminário Julho | 1 | 25 | Elaine 6264, Isa 0186, 1203 |
+| [SEMINÁRIO] INTERESSADOS NO PROXÍMO | 1 | 7 | Elaine 6264, Isa 0186, 1203 |
+| LIVE DIRETO AO PONTO · SEMINÁRIO · ELAINE | 3 | 9 | Aldri 2309, Thomas 2453 |
