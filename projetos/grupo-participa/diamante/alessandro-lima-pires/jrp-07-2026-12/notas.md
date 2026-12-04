@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: jrp-07-2026-12
-atualizado: 2026-12-01
+atualizado: 2026-12-04
 ---
 
 # Notas · JRP dezembro/2026
@@ -64,3 +64,5 @@ atualizado: 2026-12-01
 | 03/12 18h20 | E-mail | Live 04 (pedido do MP, conteúdo do grupo de hoje: Pilares do Planejamento Patrimonial + Calculadora do Inventário, https://www.youtube.com/live/P0VzgzuM7Rs): campanha 107 "LIVE 04 · FALTA 1 HORA" (msg 82) AGENDADA 03/12 18h30 e 108 "LIVE 04 · AO VIVO" (msg 83) AGENDADA 03/12 19h30, lista 6, remetente contato@alimapires.com.br. Status 1 e horário conferidos. Testes enviados ao MP. HTML em copy/email/html/live04_*.html (utm_medium=live04); script pecas/fonte/email_live04.py | AGENDADO |
 | 03/12 18h22 | Grupo | Live 04 "ESTAMOS AO VIVO" (texto do MP palavra por palavra): AGENDADA 03/12 19h30 no SendFlow do ALP, campanha da Jornada (todos os grupos), uma conta (a mesma da Live 03), lenta. Ação LS1XOyuM5VvFOwixgBbL. Sem teste: o ALP não tem grupo de teste | AGENDADO |
 | 03/12 18h14 | Grupo antigo | Live 04 nos grupos antigos (campanha [JRP] MAIO/26, 2 grupos "Sessão de Viabilidade #2 e #3"), pedido do MP, de forma segura: uma conta (a mesma da Live 03, admin nos 2), só esses 2 grupos, lenta, só texto. "NOSSO ENCONTRO É HOJE" enviado na hora (Lhuf8xrMx0Mm0PgwNh6x) e "ESTAMOS AO VIVO" AGENDADO 19h30 (uhI0JbeviZTYszXaSlk2). Textos do MP palavra por palavra | ENVIADO / AGENDADO |
+| 04/12 16h38 | E-mail | Seminário faltam 3/2/1 (pedido do MP): campanhas 109 "SEMINÁRIO · FALTAM 3 DIAS" (msg 84) AGENDADA 04/12 17h, 110 "FALTAM 2 DIAS" (msg 85) AGENDADA 05/12 17h, 111 "FALTA 1 DIA" (msg 86) AGENDADA 06/12 17h, lista 6, botão para o grupo (sndflw.com/i/jornadarevolucao). Status 1 e horário conferidos. HTML em copy/email/html/sem_*.html | AGENDADO |
+| 04/12 16h40 | API | Copy do faltam 3/2/1 no caminho da U3 (texto da resposta do Ver detalhes) enviada ao MP; ele monta o fluxo e dispara no ManyChat | PENDENTE |
