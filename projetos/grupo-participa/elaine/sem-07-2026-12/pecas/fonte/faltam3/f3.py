@@ -13,15 +13,20 @@ OI = 'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'; S = 'do Seminário em que vo
 RODAPE = 'Para parar de receber mensagens, aperte Sair.'
 # código: (id, template, botão, slug, arte, texto)
 # Fonte do conteúdo das noites: roteiros/cpl-1-07-12.md, cpl-2-08-12.md, cpl-3-09-12.md (abertura do CPL 1: "hoje, o tamanho do problema; amanhã, como evitar o inventário sem perder o controle; quarta, o caminho completo e como começar") e combinados ("chame quem decide com você").
+# v2 (04/12, Marcos Paulo): menos tema de cada noite, mais motivo para ir. Base: reeleição do presidente Lula (tema da live 1 do PB, nome liberado por ele em 26/10,
+# "sem torcida política"), live 2 do sem-07 "Reforma tributária e herança: o que muda em 2027" e a base da calculadora da reforma (LC 227/2026: progressivo, valor de mercado, até 8%).
+MOTIVO = ('Eleição decidida, presidente Lula reeleito. E 2027 começa com regras novas para a herança: com a reforma tributária, o imposto passa a ser progressivo, '
+          'calculado sobre o valor de mercado dos bens, e pode chegar a 8%.')
 PECA = {
- 'api-59': ('F3-API', 'sem_07_2026_12_faltam3_u1', 'Ver mais informações', 'faltam-3-dias-ap', 'sem_07_f3_api.jpg',
-   OI + f'Aviso: faltam 3 dias para o Seminário em que você se inscreveu. São três encontros, às 19h30 (horário de Brasília), no YouTube:\n\n'
-   '07/12, segunda: será que a sua família precisa de estruturação patrimonial? O tamanho do problema e quanto custaria o inventário da sua família.\n'
-   '08/12, terça: como evitar o inventário e proteger o patrimônio da sua família, sem perder o controle.\n'
-   '09/12, quarta: o caminho completo e como a sua família começa.\n\n'
-   'Uma noite responde à pergunta que a outra abre. Assista com quem decide o patrimônio com você.\n\n'
-   'Os links de cada noite chegam no grupo do Seminário. Toque em Ver mais informações para não ficar de fora.'),
+ 'api-59': ('F3-API', 'sem_07_2026_12_faltam3_u2', 'Ver mais informações', 'faltam-3-dias-ap', 'sem_07_f3v2_api.jpg',
+   OI + 'Aviso: faltam 3 dias para o Seminário em que você se inscreveu: 07, 08 e 09/12, às 19h30 (horário de Brasília), no YouTube.\n\n'
+   + MOTIVO + ' Sem torcida política: nas três noites eu mostro o que isso muda para a sua família e o que ainda dá para organizar antes.\n\n'
+   'Assista com quem decide o patrimônio com você. Os links de cada noite chegam no grupo do Seminário: toque em Ver mais informações para não ficar de fora.'),
 }
+GRUPO_TXT = ('*Faltam 3 dias.* Mande este link para quem decide o patrimônio com você (marido, esposa, filhos, irmãos) e assistam juntos:\n'
+  '👉 https://o.guardioesdolegado.com.br/faltam-3-dias-g\n\n' + MOTIVO + ' Quem deixa para depois deixa essa conta para os filhos.\n\n'
+  'Segunda, terça e quarta, às 19h30, no YouTube, eu mostro o que muda para a sua família e o que ainda dá para organizar antes. Sem torcida política: só as regras da herança, do imposto e do inventário.\n\n'
+  'Patrimônio se decide em família. Não assista sozinho.')
 EMAIL_SLUG = {'F3-EMAIL': 'faltam-3-dias-e'}
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
 def post(u, b, h, m='POST'): return json.load(urllib.request.urlopen(urllib.request.Request(u, data=json.dumps(b).encode(), method=m, headers=h), timeout=90))
