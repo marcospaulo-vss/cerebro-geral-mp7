@@ -154,3 +154,4 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 
 - Planilha de MENSAGERIA do Congresso completada com o que falta enviar: API linhas 15 a 22 e E-MAIL linhas 14 a 20, todas PROGRAMADO (falta uma semana, lembrete 07/12, último dia 10/12, link do grupo, ao vivo 11 a 13/12). Datas e horários são proposta.
 - Aba VERBA refeita (estava com o título do seminário): já gasto R$ 128,73; versões enxuta ~R$ 1.650, recomendada ~R$ 2.530, completa ~R$ 2.890 (Utilidade, teto). Aguarda o Arthur.
+- **Ajuste (ordem dele):** na planilha fica só o que o Arthur pediu. API 15–17 e E-MAIL 14–16: convite "falta uma semana" (doc de 03/12), lembrete 07/12 e último dia 10/12 (plano dele de 27/11, a reescrever). Saíram ao vivo, link do grupo e 2º toque. VERBA: R$ 1.960 a gastar, R$ 2.088,73 no evento (teto).
