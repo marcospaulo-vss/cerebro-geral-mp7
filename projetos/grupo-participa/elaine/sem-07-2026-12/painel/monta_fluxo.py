@@ -49,6 +49,10 @@ def copias():
     exec(F[F.index('MOTIVO = ('):F.index('PECA = {')],ns); exec(F[F.rindex('GRUPO_TXT = ('):F.index('EMAIL_SLUG = ')],ns)
     c['F3-API']={'texto':ns['AVISO'],'img':G+'sem_07_f3v2_api.jpg','botoes':[['','Ver mais informações'],['','Sair']],'falta':''}
     c['F3-GRUPO']={'texto':ns['GRUPO_TXT'],'img':G+'sem_07_f3v2_grupo.jpg','falta':''}
+    # Faltam 2 e Falta 1 (05 e 06/12): API com imagem e grupo em GIF, textos de pecas/fonte/faltam3/f21.py (e-mails ficam os E011 e E012 de disparos_email.py)
+    F=open(P+'/pecas/fonte/faltam3/f21.py').read(); n2={'OI':'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'}; exec(F[F.index('PECA = {'):F.index('EMAIL_SLUG = ')],n2)
+    for k,cid in (('api-60','F2-API'),('api-61','F1-API')): p=n2['PECA'][k]; c[cid]={'texto':p[5],'img':G+p[4],'botoes':[['','Ver mais informações'],['','Sair']],'falta':''}
+    for cid,(arq,txt) in n2['PECAS_GRUPO'].items(): c[cid]={'texto':txt,'img':G+arq.replace('.mp4','.jpg'),'video':G+arq,'falta':''}
     Fe=open(P+'/pecas/fonte/faltam3/email_f3.py').read(); exec(Fe[Fe.index("E.P['E092'] ="):Fe.index('CODIGO = ')],{'E':m})
     c['E092']={'assunto':m.P['E092'][4],'pre':m.P['E092'][5],'bot':m.P['E092'][6],'falta':'','obs':'Botão leva ao grupo do Seminário','html':m.corpo('E092')}
     return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}

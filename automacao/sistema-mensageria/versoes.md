@@ -24,6 +24,7 @@ Detalhe técnico de cada versão no README do código: `projetos/grupo-participa
 | v13 | 26/11 tarde | Histórico de envios clicável (abre a peça na aba do canal); avisos com "Já vi", "Resolvido" e histórico de avisos |
 | v14 | 26/11 tarde | API: tabela "Cada mensagem de API" com nome, data, cliques do Switchy e agrupada por tipo; fase com mais de um dia dividida por dia |
 | v14 | 26/11 fim da tarde | **Mais de um projeto na mesma tela.** O HT34 (Holding Total, 18 a 20/12) abre pelo cartão da tela de projetos, com dados próprios (tabela `ht34_painel`, fluxo `[holding-total-2026-12] PAINEL · dados`), fases próprias (isca, recuperação do checkout, indicação, Meteóricos 1 a 3, pós-compra, recuperação da ativação, ativação, Dias 1 a 3) e as cores do HT. O Seminário não muda. Código do HT34 em `projetos/grupo-participa/prof-marcio/holding-total-2026-12/painel/` |
+| v14 | 04/12 | Seminário: fases Faltam 5 e Faltam 4 tiradas da lista (pedido do Marcos; linhas CANCELADO na planilha). Faltam 3, 2 e 1 na Aprovação: peças F3/F2/F1-API e -GRUPO (grupo com GIF, campo `video`) e e-mails E092, E011 e E012, textos em `pecas/fonte/faltam3/` |
 
 ## Próximos passos
 
