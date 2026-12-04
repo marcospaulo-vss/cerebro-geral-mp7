@@ -54,3 +54,7 @@ atualizado: 2026-11-11
 - A conferir: Ruffles, Doritos e wafer aparecem na foto mas não têm preço; as fotos da Elma Chips têm marca d'água "DESIGNI" fraca do banco de imagens.
 - 14/11 (tarde): embalagens refeitas no Artlist (GPT Image 2.6, 2K, fundo transparente, sem marca d'água), 1.600 créditos, pasta "Cesta Marquinho". Arte de status refeita com elas.
 - 14/11: arte fechada como está (Ruffles, Doritos e wafer ficam na foto; Amanteigado e Skiny sem foto). Versão feed feita: `pecas-produtos/promo/biscoitos-promo-feed.png`.
+
+## 04/12/2026 — revisão "não recebo mais pedido"
+- Formulário → PEDIDOS funcionou até o último envio (01/12 11:46, PED-2026-308). Desde então não entrou nenhuma resposta na aba do formulário; planilha sem edição desde 01/12 19:46. Problema está no formulário (fechado ou desvinculado), não na planilha. Formulário é da conta Gmail, fora do alcance do conector.
+- Erros achados (nada alterado): DADOS_PRODUTOS com preços antigos (Kit Carne 260, Churrasco 290) gera saldo -R$ 10; linhas 512, 514, 516 com preço errado; saldo digitado por cima da fórmula em 513, 514, 515, 526; status "Pendente" mesmo com valor pago = total; 15 pedidos sem nº.
