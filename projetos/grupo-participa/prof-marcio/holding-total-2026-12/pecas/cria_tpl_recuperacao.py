@@ -27,6 +27,13 @@ TPL = [
     ('api-pos-01', 'ht34_pos_checkin_u1', ABRE + 'Aviso: se você ainda não fez o check-in na área de membros do Holding Total, faça agora. Sem ele, você não entra no evento.\n\n'
      '1. Toque em *Área de membros*, abaixo.\n2. Entre com o e-mail da sua compra.\n3. No primeiro acesso, a senha é *12345678*.\n4. Crie a sua senha e aceite o acordo de participante.\n\n'
      'Travou em algum passo? Toque em *Falar com a equipe*.', None),
+    # 04/12: carrinho, pix e cancelada u1 voltaram MARKETING (datas do evento e "inscrições até 10/12"). u2 só com o aviso do pedido.
+    ('api-rec-01', 'ht34_rec_carrinho_u2', ABRE + 'Aviso do seu pedido do Holding Total: a inscrição foi iniciada e ainda não foi concluída.\n\n'
+     'Para concluir, toque em *Concluir inscrição*. Se travou em algum passo, toque em *Falar com a equipe*.', 'Concluir inscrição'),
+    ('api-rec-03', 'ht34_rec_pix_expirado_u2', ABRE + 'Aviso do seu pedido do Holding Total: o código Pix venceu antes do pagamento, e o pedido não foi concluído.\n\n'
+     'Para gerar um novo código, toque em *Concluir inscrição*.', 'Concluir inscrição'),
+    ('api-rec-05', 'ht34_rec_cancelada_u2', ABRE + 'Aviso do seu pedido do Holding Total: o pedido foi cancelado.\n\n'
+     'Se quiser fazer um novo pedido, toque em *Concluir inscrição*. Se o cancelamento não foi pedido por você, toque em *Falar com a equipe*.', 'Concluir inscrição'),
 ]
 
 def botoes(cod, rotulo):
