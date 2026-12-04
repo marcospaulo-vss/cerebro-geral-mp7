@@ -18,3 +18,11 @@ novas = json.loads(sys.argv[1])
 atual = [l[:6] for l in pl('ler', 'NOTAS!A5:F400') if any(str(c).strip() for c in l[:6])]
 todas = sorted([list(n) for n in reversed(novas)] + atual, key=q, reverse=True)
 pl('gravar', f'NOTAS!A5:F{4+len(todas)}', todas); print(len(novas), 'novas,', len(todas), 'no total')
+
+# 04/12 (Marcos Paulo): o sistema tem que mostrar a planilha na hora. Depois de cada registro, pede ao painel para reler a planilha agora
+# (mesmo webhook de quando alguém salva no painel), sem esperar a coleta de 10 em 10 min.
+try:
+    import os, urllib.request
+    k = open(os.path.expanduser('~/.config/painel/sem-07-reler')).read().strip()
+    urllib.request.urlopen(urllib.request.Request('https://n8n.grupoparticipa.app.br/webhook/painel-sem07-reler-' + k, data=b'{}', method='POST'), timeout=20); print('painel relendo a planilha')
+except Exception as e: print('aviso: painel não releu agora:', e)
