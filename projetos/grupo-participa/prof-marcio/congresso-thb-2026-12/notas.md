@@ -155,3 +155,10 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Planilha de MENSAGERIA do Congresso completada com o que falta enviar: API linhas 15 a 22 e E-MAIL linhas 14 a 20, todas PROGRAMADO (falta uma semana, lembrete 07/12, último dia 10/12, link do grupo, ao vivo 11 a 13/12). Datas e horários são proposta.
 - Aba VERBA refeita (estava com o título do seminário): já gasto R$ 128,73; versões enxuta ~R$ 1.650, recomendada ~R$ 2.530, completa ~R$ 2.890 (Utilidade, teto). Aguarda o Arthur.
 - **Ajuste (ordem dele):** na planilha fica só o que o Arthur pediu. API 15–17 e E-MAIL 14–16: convite "falta uma semana" (doc de 03/12), lembrete 07/12 e último dia 10/12 (plano dele de 27/11, a reescrever). Saíram ao vivo, link do grupo e 2º toque. VERBA: R$ 1.960 a gastar, R$ 2.088,73 no evento (teto).
+
+## 04/12 10h5x · "Falta uma semana" com imagem, texto do Arthur, Marketing (ordem dele)
+
+- Ele pediu imagem ("manda com a foto, marketing mesmo"). Arte nova 1200×628 "Falta uma semana · 2027 começa no Congresso", "Membros, alunos e ex-alunos têm isenção do valor da inscrição de R$ 997. Inscreva-se até 10/12", botão "Fazer minha inscrição", 11, 12 e 13/12 ao vivo pelo Zoom. Feita sobre a arte do convite_u4 (logo do Congresso + Prof. Marcio), fonte em `pecas/arte/falta-uma-semana.html`. Hospedada no storage do SendFlow (link na planilha).
+- 6 templates `congresso_thb_2026_12_semana_<lista>_img1` (MARKETING, cabeçalho com a arte, texto exato do doc do Arthur, rodapé SAIR, botão com o link -ap da lista). Diamantes: {{2}} e {{3}} = nível (a Meta não aceita a mesma variável duas vezes). Script `pecas/cria_semana_img.py`.
+- Reserva: `semana_isencao_u1` (Utilidade, só texto) para quem a Meta barrar por limite de frequência.
+- Planilha: API linha 15, NOTAS linha 26.
