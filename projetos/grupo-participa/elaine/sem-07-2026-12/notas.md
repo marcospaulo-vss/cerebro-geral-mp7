@@ -222,3 +222,4 @@ atualizado: 2026-11-25
 - Pendências do checklist do Arthur: consentimento do PB (segurar o template PB), grupo errado no SendFlow, rastreamento da /reforma (Luis), frases da Dra. Elaine, ok do Arthur. Atenção: a régua "MQL antigo" (lista 744, 16.097) já agendada pode ter as mesmas pessoas.
 - Scripts em `pecas/fonte/mql-reforma/` (sem dado de lead); listas fora do git em ~/.local/share/sem07-mql.
 - Planilha: API linhas 96 a 99, E-MAIL linha 82, NOTAS.
+| 04/12 15h10 | API / E-MAIL / GRUPO | Faltam 3 ENVIADO: API api-59 (faltam3_u4i) 15h01 para 1.125 aceitos, teste 1203 14h55; e-mail AC 4158 15h00 para 1.131; grupos #2/#3/#4 pelo 1223 às 15h02 (Fhwa4ImgAkIhe9jdovoc). Troca de nome das 14h55 não conferida. Painel com imagem e texto completo na mensagem do fluxo subido 15h07. API 37, E-MAIL 22, GRUPO 17 | ENVIADO | até R$ 90 |
