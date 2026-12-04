@@ -224,3 +224,16 @@ Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra
 - Segredos 48/48 (5975); BF26 Adv 6/6 (2536); BF26 Outros 9/10 (1410, 2536); BF26 Cont 3/4; ITBI 5/6 (1223 único em 1); SET26 7/8 (2536); Técnicas 1/2 (2536); atm Aula 02 1/1 (5975).
 - Sem nenhum admin nosso: atm-20 (3 só participante), HT Fev/26, HT 23/08, atm Estudos, LPSG Captação.
 - Lição: no envio por campanha, a ação dá "enviado" mesmo com 0 grupos alcançados (Grupos Antigos Leads e Webinário pelo 5975). Conferir com get-action-message-metrics (campo groups) e rodar o diagnóstico antes de escolher a conta.
+
+## 04/12/2026: números e criador em todas as campanhas ativas
+
+Ordem dele: todos os números em todas as campanhas e criador definido, para tudo ficar verde.
+
+- Conectados e sem suspensão: 1832, 6536, 0541, 2536, 1410, 5975, 1223, 6247 e "Ellen coordenação" (final 4695, novo). 6933 desconectado.
+- Os 8 números da equipe **já estavam associados às 78 campanhas ativas**. Nada a acrescentar.
+- 25 campanhas estavam no modo de criador escolhido, mas sem criador (o SendFlow trata como inativa). Criador posto em todas:
+  - 21 com criação automática desligada (antigas, comunidades, testes): **1223**, o mesmo das outras comunidades (Aurum, Platina e Diamante). Não cria grupo nenhum enquanto a criação seguir desligada.
+  - Patrimônio Brasil MQL e GERAL (criam grupo sozinhas, modo seguro): **5975**, criador histórico do PB.
+  - holding-total-2026-11 e o meteórico (criam sozinhas, modo seguro): **5975 e 6247**, como o holding-total-2026-12.
+- Conferido depois: 0 campanhas sem criador e 0 sem algum dos 8 números.
+- Ellen coordenação ficou fora: não está na lista da equipe; entra se ele mandar.
