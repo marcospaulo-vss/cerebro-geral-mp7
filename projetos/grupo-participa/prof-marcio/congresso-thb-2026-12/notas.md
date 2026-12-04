@@ -149,3 +149,8 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Regra Marketing → Utilidade: submetida `congresso_thb_2026_12_semana_isencao_u1` (UTILITY, em análise), com o texto exato da `convite_u3`, que já passou como Utilidade. {{1}} = nome, {{2}} = programa ou nível (Time Holding Brasil, Aurum, Diamante, Platina, Diamante Vermelho, Acelera Holding, Método Perfeito). Botão "Confirmar isenção" com URL dinâmica `o.timeholdingbrasil.com.br/{{1}}` = o link `falta-uma-semana-<lista>-ap` de cada lista (UTM do doc mantida). Script `pecas/cria_semana_isencao.py`.
 - Base: planilha do Victor `15bA1RQVRf_4gUzFDs_GKSComqlKrwiz4-YF_VaB1kJY` (9.116 pessoas, 8.973 com e-mail, 8.754 com WhatsApp; Diamante Vermelho 27, Diamante 47, Platina 35, Aurum 185, THB Implementação 282, THB 777, ex-alunos 7.415, MP 38, Acelera 310). Tirar os pré-inscritos no minuto do envio.
 - Planilha: API linha 14 NÃO ENVIADO, linha 15 PROGRAMADO; NOTAS linha 22.
+
+## 04/12 · Plano e verba da base THB (8 mil) na planilha (pedido dele)
+
+- Planilha de MENSAGERIA do Congresso completada com o que falta enviar: API linhas 15 a 22 e E-MAIL linhas 14 a 20, todas PROGRAMADO (falta uma semana, lembrete 07/12, último dia 10/12, link do grupo, ao vivo 11 a 13/12). Datas e horários são proposta.
+- Aba VERBA refeita (estava com o título do seminário): já gasto R$ 128,73; versões enxuta ~R$ 1.650, recomendada ~R$ 2.530, completa ~R$ 2.890 (Utilidade, teto). Aguarda o Arthur.
