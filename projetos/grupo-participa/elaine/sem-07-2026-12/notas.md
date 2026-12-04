@@ -212,3 +212,13 @@ atualizado: 2026-11-25
 | 04/12 14h35 | PAINEL / API / E-MAIL / GRUPO | Pedido do Marcos: prévia aberta ao lado do fluxo do disparo (tela.html); artes no Drive (ARTES · Faltam 3, 2 e 1, 1KjJqSDgFvKv6WLQXviW5k3Na68bgdZYK) e 7 docs de copy na pasta de disparos (1Y4AWYJ7…); planilha com link https (E), copy (G), arte Drive (V), lista L01 (U), template na R. Faltam 3 PARA REVISAR (Ana); Faltam 2 e 1 PENDENTE/RASCUNHO. A ponte local não cria Doc (escopo); docs criados pelo conector planilhas-mp7 | REVISÃO | R$ 0 |
 | 04/12 14h45 | PAINEL | Pedido do Marcos (sistema igual à planilha na hora): anota.py agora chama a releitura do painel (webhook painel-sem07-reler) depois de cada registro; releitura disparada com Faltam 3, 2 e 1 | FEITO | R$ 0 |
 | 04/12 14h45 | GRUPO | Nome dos grupos ATM da Elaine trocado em 11 grupos pelo 2536. Diagnóstico: grupos antigos fechados, só o 2536 é admin (~56 de 452: Elaine 30, ATM 11, leads Marcio 15, seminário Marcio 0); envios por outros números falham | FEITO | R$ 0 |
+
+## 04/12 15h10 · MQLs da calculadora da reforma (lógica do Arthur, Slack #seminário-abril-2026, 14h23 e 14h26)
+
+- **Lote conferido** (planilha do Victor 1x6XOp…, aba MQLs): 2.838 = grupo A 921 + grupo B 1.917 (inclui os 4 de "R$ 1 mi a 3 mi"). Templates: imposto 228, Elaine 1.172, Marcio 374, PB 1.064. Telefone válido 2.835, e-mail válido 2.837, sem nome 17 (caem no padrão "tudo bem"/"Olá.").
+- **API:** 4 templates `sem_07_2026_12_mql_reforma_{imposto,elaine,marcio,pb}_u1`, texto exato do Arthur, pedidos como **UTILIDADE** (ordem dele: sempre utilidade), sem o rodapé SAIR (regra da Utilidade), botão "Calcular agora" com a UTM de cada template, pelo 1864. Em análise na Meta.
+- **E-mail:** campanha 4167 em **rascunho** para revisão (ordem dele), lista 767 (2.837). Um HTML só, no visual do Seminário; cada bloco da lógica vem de um campo do contato (MQL_ASSUNTO, MQL_SAUDACAO, MQL_ABERTURA, MQL_IMOVEIS, MQL_HERDEIROS, MQL_OBJETIVO, MQL_LINK), preenchido por pessoa na importação. O bloco "netos" foi junto ao de herdeiros para não deixar parágrafo vazio. Teste no e-mail dele com uma persona de exemplo.
+- Lotes do e-mail (Arthur 14h26): abre e clica → só abre → resto, com A/B em cada lote. Ainda não montados.
+- Pendências do checklist do Arthur: consentimento do PB (segurar o template PB), grupo errado no SendFlow, rastreamento da /reforma (Luis), frases da Dra. Elaine, ok do Arthur. Atenção: a régua "MQL antigo" (lista 744, 16.097) já agendada pode ter as mesmas pessoas.
+- Scripts em `pecas/fonte/mql-reforma/` (sem dado de lead); listas fora do git em ~/.local/share/sem07-mql.
+- Planilha: API linhas 96 a 99, E-MAIL linha 82, NOTAS.
