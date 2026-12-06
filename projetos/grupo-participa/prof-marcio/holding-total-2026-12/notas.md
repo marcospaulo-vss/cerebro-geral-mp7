@@ -84,3 +84,4 @@ atualizado: 2026-11-27
 - 04/12 12h50: API 1 de 4 (03/12 19h30, mt01, 16 mil) NÃO ENVIADA: o agendamento (launchd com zsh -lc) não carregou as variáveis da Infobip (ficam no .zshrc); teste das 19h25 também falhou. Corrigido para zsh -lic nos agendamentos de 04, 05 e 06/12 (teste 19h25, envio 19h30) e conferido no mesmo ambiente: templates mt02/mt03/mt08 aprovados em Utilidade. Reenvio da msg 1 só com ordem dele. API linha 10 NÃO ENVIADO.
 - 04/12 13h21: API 1 de 4 (msg 1) ENVIADA por ordem dele ("mande a API de ontem"): 16.541 aceitos, 1 rejeitado, bulk ht34-api4-d1, teste no 1203 13h19. Hoje às 19h30 sai também a msg 2 (agendada). API linha 10, NOTAS 35.
 - 04/12 19h31: API 2 de 4 (msg 2) ENVIADA pelo agendamento: 16.541 aceitos, teste 1203 19h25. API linha 11, NOTAS 36.
+- 05/12 19h31: API 3 de 4 (msg 3, mt03_u4i) ENVIADA pelo agendamento: 16.541 aceitos, teste 1203 19h25. API linha 12.

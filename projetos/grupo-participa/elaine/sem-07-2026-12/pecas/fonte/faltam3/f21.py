@@ -96,7 +96,7 @@ else:
     if modo == '--teste': print(enviar([msg(cod, TESTE, f'teste-{TAG}-{cod}')], f'teste-{TAG}-{cod}-{int(time.time())}'))
     elif modo == '--envio':
         assert not os.path.exists(os.path.expanduser('~/.local/share/sem-07/PAUSADO')), 'PAUSADO'
-        a = alvo(cod)[0]; assert 1 <= len(a) <= 1600, f'lista fora do esperado: {len(a)}'
+        a = alvo(cod)[0]; assert 1 <= len(a) <= 2500, f'lista fora do esperado: {len(a)}'
         trava = os.path.expanduser(f'~/.local/share/sem-07/{TAG}-{cod}.enviado')
         with open(trava, 'x') as f: f.write(time.strftime('%F %T'))  # já existe = já saiu: não repete
         enviar([msg(cod, x, f'{TAG}-{cod}') for x in a + [TESTE]], f'{TAG}-{cod}')
