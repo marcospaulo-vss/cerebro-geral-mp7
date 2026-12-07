@@ -243,7 +243,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** É hoje, às 19h30, %FIRSTNAME%
 **Pré-cabeçalho:** A pergunta da noite: a sua família precisa disso?
-**Botão:** RECEBER O LINK NO GRUPO → grupo
+**Botão:** ATIVAR O LEMBRETE → https://o.guardioesdolegado.com.br/sua-familia-precisa-e
 
 > É hoje. Às 19h30, no YouTube, começa o Seminário de Estruturação Patrimonial da Família.
 >
@@ -253,7 +253,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > Você vai sair com um número anotado: o da sua família. Papel e caneta, combinado?
 >
-> O link sai no grupo oficial, pouco antes de começar:
+> Toque no botão para abrir a transmissão e ativar o lembrete do YouTube:
 
 ## E014 · CPL 1 · 07/12 às 18:30 · Falta 1 hora
 

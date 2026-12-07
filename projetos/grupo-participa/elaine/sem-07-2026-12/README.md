@@ -102,3 +102,13 @@ Pasta COPIES · DISPAROS (1HDpKMI9WEOXMGc1hZqDFRkB85E7ATP1P) e ROTEIROS (1SJ5-Ra
 ## Pasta no Drive (25/11)
 
 Tudo fica em **DISPAROS MP** (1qd0J2RznIANZvlDabBnyQYGiRM105RX5), dentro de 01.4 - DISPAROS do evento (Victor Hugo). Toda a empresa edita o que está ali, menos LISTAS, que tem herança desligada (só Marcos Paulo e a conta da Isabela): CSV de lead só vai dentro de LISTAS. A pasta antiga 1ojnHwtS5gkNzOGJNQzfu2FsDoRP5D-dr guarda só APAGAR.
+
+## Noites (temas e links, Marcos Paulo 07/12)
+
+| Noite | Tema | YouTube |
+|---|---|---|
+| 07/12 · CPL 1 | Será que a sua família precisa de estruturação patrimonial? | https://youtube.com/live/wVPf6s_j1vM |
+| 08/12 · CPL 2 | Como evitar o inventário e proteger o patrimônio? | https://youtube.com/live/8Ovc6KrWNfw |
+| 09/12 · CPL 3 | A ferramenta que protege o seu patrimônio de vez | https://youtube.com/live/DKX6fyDgTdk |
+
+Links rastreados da 1ª noite (Switchy → YouTube): `sua-familia-precisa-g` (grupo), `-ap` (API), `-e` (e-mail).
