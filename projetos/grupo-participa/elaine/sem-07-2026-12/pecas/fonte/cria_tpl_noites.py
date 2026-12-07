@@ -10,6 +10,10 @@ T = {'hoje': f'Aviso da sua inscrição: hoje, às 19h30 (horário de Brasília)
      'comecou': f'Aviso da sua inscrição: a {{{{2}}}} {S} começou agora, ao vivo no YouTube.\n\nO link de acesso está no botão abaixo.',
      'ainda': f'Aviso da sua inscrição: a {{{{2}}}} {S} está ao vivo agora no YouTube, e o acesso continua aberto.\n\nO link está no botão abaixo.'}
 def nome(k): return f'sem_07_2026_12_noite_{k}_u1'
+# u2 (07/12 15h40, ordem do Marcos: 'coloque todas as APIs para aprovar' com a copy nova: tudo para o YouTube e pedir comentário no chat)
+CH = {'hoje': 'Quando entrar, escreva no chat da transmissão de qual cidade você está assistindo.', '1hora': 'Quando chegar, escreva PRONTO no chat da transmissão.',
+      'comecou': 'Ao entrar, escreva CHEGUEI no chat da transmissão.', 'ainda': 'Ao entrar, escreva CHEGUEI no chat da transmissão.'}
+T2 = {k: t.replace('\n\nO link', '\n\n' + CH[k] + '\n\nO link') for k, t in T.items()}
 def ib(m, path, body=None):
     r = urllib.request.Request(os.environ['INFOBIP_BASE_URL'] + path, data=json.dumps(body).encode() if body else None, method=m,
         headers={'Authorization': 'App ' + os.environ['INFOBIP_API_KEY'], 'Content-Type': 'application/json', 'Accept': 'application/json'})
@@ -22,6 +26,11 @@ if 'tpl' in a:
         tp = {'name': nome(k), 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'header': {'format': 'IMAGE', 'example': EX}, 'body': {'text': OI + t, 'examples': ['Maria', '1ª']}, 'type': 'MEDIA',
               'buttons': [{'type': 'URL', 'text': 'Acessar', 'url': 'https://o.guardioesdolegado.com.br/{{1}}', 'example': 'https://o.guardioesdolegado.com.br/noite-1-ap'}]}}
         s, r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', tp); print(nome(k), s, (r.get('status'), r.get('category')) if isinstance(r, dict) else r); time.sleep(2)
+if 'tpl2' in a:
+    for k, t in T2.items():
+        tp = {'name': nome(k).replace('_u1', '_u2'), 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'header': {'format': 'IMAGE', 'example': EX}, 'body': {'text': OI + t, 'examples': ['Maria', '1ª']}, 'type': 'MEDIA',
+              'buttons': [{'type': 'URL', 'text': 'Abrir no YouTube', 'url': 'https://o.guardioesdolegado.com.br/{{1}}', 'example': 'https://o.guardioesdolegado.com.br/noite-1-ap'}]}}
+        s, r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', tp); print(tp['name'], s, (r.get('status'), r.get('category')) if isinstance(r, dict) else r); time.sleep(2)
 if 'status' in a:
     s, d = ib('GET', f'/whatsapp/2/senders/{FROM}/templates')
     for t in sorted(d['templates'], key=lambda t: t['name']):
