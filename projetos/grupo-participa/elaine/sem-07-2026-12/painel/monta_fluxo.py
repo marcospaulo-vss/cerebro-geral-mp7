@@ -37,7 +37,7 @@ def copias():
     # e-mails de disparo: o texto que está em Aprovação (pecas/fonte/disparos_email.py)
     import sys, hashlib, importlib.util as u
     sys.dont_write_bytecode=True; s=u.spec_from_file_location('disparos_email',P+'/pecas/fonte/disparos_email.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
-    c={k:{'assunto':m.P[k][4],'pre':m.P[k][5],'bot':m.P[k][6],'falta':'' if m.P[k][7]=='G' else m.P[k][7],'obs':m.OBS.get(k,''),'html':m.corpo(k)} for k in m.P}
+    c={k:{'assunto':m.P[k][4],'pre':m.P[k][5],'bot':m.P[k][6],'falta':'' if m.P[k][7]=='G' or str(m.P[k][7]).startswith('http') else m.P[k][7],'obs':m.OBS.get(k,''),'html':m.corpo(k)} for k in m.P}
     s=u.spec_from_file_location('live1',P+'/pecas/fonte/live1/pecas.py'); L=u.module_from_spec(s); s.loader.exec_module(L)
     for k,i in (('email-17','E002'),('email-18','E031'),('email-19','E032')): c[i]={'assunto':L.EMAIL[k][1],'pre':L.EMAIL[k][2],'bot':L.EMAIL[k][3],'falta':'' if L.pronto else '[HORÁRIO E LINK DA LIVE 1]','obs':'','html':L.corpo(k)}
     s=u.spec_from_file_location('aquecimento',P+'/pecas/fonte/aquecimento.py'); A=u.module_from_spec(s); s.loader.exec_module(A); ID=json.load(open(P+'/pecas/fonte/aquecimento_ids.json'))
