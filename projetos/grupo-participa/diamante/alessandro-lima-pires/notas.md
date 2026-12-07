@@ -19,3 +19,4 @@ atualizado: 2026-11-13
 
 - 30 perguntas para o Alessandro sobre o seminário de dezembro e os disparos em `perguntas-seminario.md`.
 - Evento de dezembro aberto em `jrp-07-2026-12/` (o andamento fica no `notas.md` de lá).
+| 07/12 15h36 | E-mail 112 "É hoje" ENVIADO: 627 e-mails, 18 aberturas. Grupo 13h "É hoje" ENVIADO (atual e antigos). Vídeo do dia 14h NÃO ENVIADO (sem arquivo). Artes novas (molde Seminário Elaine) em teste no ALP - NOV, aguardando ok para trocar 18h30 e 19h30. |
