@@ -72,5 +72,5 @@ SLUGS = {**{v[1]: LIVE if k != 'G030' else CANAL for k, v in GRUPO.items()}, **{
 def img(i): return f'sem_07_cpl1_{i.lower()}.jpg'  # v1 (14h, G017 saiu com ela)
 # v2 (14h10, pedido do Marcos: modelos diferentes e GIF no grupo), artes2.py, gist próprio porque o antigo está no limite
 V2 = 'https://gist.githubusercontent.com/marcospaulo-vss/1c89371002c9c25152b83e65431d2ef5/raw/'
-def url(i): return (V2 + f'sem_07_n1v2_{i.lower()}.jpg') if i != 'G017' else 'https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/' + img(i)
-def video(i): return V2 + f'sem_07_n1v2_{i.lower()}.mp4' if i in GRUPO and i != 'G017' else None
+def url(i): return (V2 + f'sem_07_n1v3_{i.lower()}.jpg') if i != 'G017' else 'https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/' + img(i)
+def video(i): return V2 + f'sem_07_n1v3_{i.lower()}.mp4' if i in GRUPO and i != 'G017' else None
