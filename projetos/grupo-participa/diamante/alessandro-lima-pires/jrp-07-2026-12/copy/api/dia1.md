@@ -29,6 +29,22 @@ Alessandro Lima Pires
 [Botão: Assistir ao vivo]
 ```
 
+## 18h30 · Daqui a pouco · insc_u3 + Ver detalhes
+
+Público: Inscritos (tag lead no ManyChat).
+
+```
+⏰ *Daqui a pouco, às 19h30*, começa o Dia 01 do Seminário.
+
+*Seu patrimônio está preparado para continuar sem você?*
+
+Chame quem decide com você na família e assistam juntos.
+
+👉 Deixe o link aberto: https://www.youtube.com/live/Few-z9rHqzo?utm_source=api&utm_medium=whatsapp&utm_campaign=jrp-07-2026-12&utm_content=dia1-daqui
+
+[Botão: Abrir a live]
+```
+
 ## 19h30 · Ao vivo · template insc_u3 + resposta do Ver detalhes
 
 Público: Inscritos (tag lead no ManyChat).
@@ -39,6 +55,32 @@ Público: Inscritos (tag lead no ManyChat).
 *Seu patrimônio está preparado para continuar sem você?*
 
 👉 Entre agora: https://www.youtube.com/live/Few-z9rHqzo?utm_source=api&utm_medium=whatsapp&utm_campaign=jrp-07-2026-12&utm_content=dia1-aovivo
+
+[Botão: Entrar na live]
+```
+
+## 19h50 · Ainda dá tempo · insc_u3 + Ver detalhes
+
+Público: Inscritos (tag lead no ManyChat).
+
+```
+⏰ *Ainda dá tempo!* O Dia 01 do Seminário está ao vivo.
+
+Hoje tem um caso real, com números: quanto uma família perde sem planejamento.
+
+👉 Entre agora: https://www.youtube.com/live/Few-z9rHqzo?utm_source=api&utm_medium=whatsapp&utm_campaign=jrp-07-2026-12&utm_content=dia1-1950
+
+[Botão: Entrar na live]
+```
+
+## 20h15 · Ainda dá tempo (2ª) · insc_u3 + Ver detalhes
+
+Público: Inscritos (tag lead no ManyChat).
+
+```
+🔴 *Seguimos ao vivo!* Se você chegou agora, ainda dá tempo de entrar no Dia 01.
+
+👉 https://www.youtube.com/live/Few-z9rHqzo?utm_source=api&utm_medium=whatsapp&utm_campaign=jrp-07-2026-12&utm_content=dia1-2015
 
 [Botão: Entrar na live]
 ```

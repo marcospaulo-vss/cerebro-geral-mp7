@@ -71,6 +71,99 @@ Entre agora e fique até o final."""),
     ('nome-dia2', '07/12', '23h59', 'AÇÃO · Trocar nome', 'Grupo atual (#1)', '', 'Dia 2 - Seminário Revolução Patrimonial'),
 ]
 
+YT2 = 'https://www.youtube.com/live/KrIFxo-DlRY'
+
+EXTRA_GRUPO = [
+    ('g-video', '07/12', '14h00', 'Vídeo do dia', 'Grupo atual (#1) e antigos (#2 e #3)', '', 'PENDENTE: falta o vídeo do Alessandro para o dia (não temos o arquivo).'),
+    ('g-chame', '07/12', '17h00', 'Chame quem decide com você', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""👨‍👩‍👧‍👦 *HOJE, ÀS 19H30: CHAME QUEM DECIDE COM VOCÊ!*
+👉 {L('grupo','whatsapp','dia1-chame')}
+
+Planejamento patrimonial não é decisão de uma pessoa só. É decisão de família.
+
+Na maioria das famílias que eu atendo, quem traz esse assunto para casa é a mãe ou a filha. E a conversa só anda quando todos entendem a conta.
+
+Hoje à noite, no Dia 01 do Seminário, eu vou mostrar um caso real, com números. *Mande este link agora* para o seu marido, a sua esposa, os seus filhos, e assistam juntos.
+
+{ASS}"""),
+    ('g-sala', '07/12', '19h00', 'A sala está aberta', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""🟢 *A SALA JÁ ESTÁ ABERTA!*
+👉 {L('grupo','whatsapp','dia1-sala')}
+
+Às 19h30 começa o Dia 01 do Seminário: *"{TEMA}"*
+
+Entre agora, ative o lembrete e deixe a página aberta para não perder o começo."""),
+    ('g-1940', '07/12', '19h40', 'Durante o encontro · chat', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""🔴 *ESTAMOS AO VIVO!*
+👉 {L('grupo','whatsapp','dia1-1940')}
+
+Já entrou? Escreva no chat de onde você está assistindo. O chat é o nosso canal de comunicação. 👋"""),
+    ('g-2000', '07/12', '20h00', 'Durante o encontro · papel e caneta', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""📝 *PEGUE PAPEL E CANETA!*
+👉 {L('grupo','whatsapp','dia1-2000')}
+
+Hoje tem caso real, com números. Anote o que vale para a sua família: é a base do que eu vou mostrar amanhã e na quarta."""),
+    ('g-2010', '07/12', '20h10', 'Durante o encontro · família', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""👨‍👩‍👧 *CHAME A SUA FAMÍLIA PARA ASSISTIR COM VOCÊ!*
+👉 {L('grupo','whatsapp','dia1-2010')}
+
+Isso é conversa de família. Mande este link para quem decide com você e assistam juntos."""),
+    ('g-2015', '07/12', '20h15', 'Ainda dá tempo (2ª)', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""⏰ *AINDA DÁ TEMPO DE ENTRAR!*
+👉 {L('grupo','whatsapp','dia1-2015')}
+
+O Dia 01 está no ar: *"{TEMA}"*
+
+Se você chegou agora, entre e fique até o final. Quem perde hoje chega amanhã sem entender a conta."""),
+    ('g-2020', '07/12', '20h20', 'Durante o encontro · dúvidas', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""💬 *FICOU COM ALGUMA DÚVIDA?*
+👉 {L('grupo','whatsapp','dia1-2020')}
+
+Deixe a sua pergunta no chat da live. No final eu respondo as perguntas de quem está ao vivo."""),
+    ('g-2030', '07/12', '20h30', 'Durante o encontro · seguimos ao vivo', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""🔴 *SEGUIMOS AO VIVO!*
+👉 {L('grupo','whatsapp','dia1-2030')}
+
+Entre agora e fique até o final: as perguntas do chat ficam para o fim."""),
+    ('g-depois', '07/12', '21h00', 'Depois do encontro', 'Grupo atual (#1) e antigos (#2 e #3)', '',
+     f"""🙏 *GRATIDÃO POR ESTAR COM A GENTE NO DIA 01!*
+
+Hoje você viu, com um caso real, quanto uma família pode perder quando não existe planejamento.
+
+Amanhã, às 19h30, no Dia 02: *"Como proteger seu patrimônio sem perder o controle?"* E eu vou apresentar ao vivo a *Calculadora do Inventário*, para você estimar quanto um inventário custaria na realidade da sua família.
+
+👉 Ative o lembrete de amanhã: {YT2}?utm_source=grupo&utm_medium=whatsapp&utm_campaign=jrp-07-2026-12&utm_content=dia1-depois
+
+{ASS}"""),
+]
+
+EXTRA_API = [
+    ('a-daqui', '07/12', '18h30', 'Daqui a pouco · insc_u3 + Ver detalhes', 'Inscritos (tag lead no ManyChat)',
+     f"""⏰ *Daqui a pouco, às 19h30*, começa o Dia 01 do Seminário.
+
+*{TEMA}*
+
+Chame quem decide com você na família e assistam juntos.
+
+👉 Deixe o link aberto: {L('api','whatsapp','dia1-daqui')}
+
+[Botão: Abrir a live]"""),
+    ('a-1950', '07/12', '19h50', 'Ainda dá tempo · insc_u3 + Ver detalhes', 'Inscritos (tag lead no ManyChat)',
+     f"""⏰ *Ainda dá tempo!* O Dia 01 do Seminário está ao vivo.
+
+Hoje tem um caso real, com números: quanto uma família perde sem planejamento.
+
+👉 Entre agora: {L('api','whatsapp','dia1-1950')}
+
+[Botão: Entrar na live]"""),
+    ('a-2015', '07/12', '20h15', 'Ainda dá tempo (2ª) · insc_u3 + Ver detalhes', 'Inscritos (tag lead no ManyChat)',
+     f"""🔴 *Seguimos ao vivo!* Se você chegou agora, ainda dá tempo de entrar no Dia 01.
+
+👉 {L('api','whatsapp','dia1-2015')}
+
+[Botão: Entrar na live]"""),
+]
+
 API = [
     ('a1-hoje', '07/12', '13h00', 'É hoje · template insc_u3 + resposta do Ver detalhes', 'Inscritos (tag lead no ManyChat)',
      f"""📅 *É hoje, às 19h30!* Começa o Seminário da Jornada da Revolução Patrimonial.
@@ -136,11 +229,11 @@ def email_html(selo, titulo, pars, botao, cont):
 if __name__ == '__main__':
     cab = lambda canal: f'---\ntipo: copy\nprojeto: jrp-07-2026-12\ncanal: {canal}\nstatus: revisão (07/12)\natualizado: 2026-12-07\n---\n\n'
     g = cab('grupo (WhatsApp · SendFlow)') + f'# Grupo · Dia 01 do Seminário (07/12)\n\nLink: {YT} (UTM por peça). Fonte: descrição da live no YouTube. Artes em copy/grupo/imagens/jrp_grupo_dia1_*.jpg (pecas/fonte/gera-dia1.js).\n'
-    for c, d, h, p, pub, arte, t in GRUPO:
+    for c, d, h, p, pub, arte, t in sorted(GRUPO + EXTRA_GRUPO, key=lambda x: x[2]):
         g += f'\n## {h} · {p}\n\nPúblico: {pub}.' + (f' Arte: `{arte}`.' if arte else '') + f'\n\n```\n{t}\n```\n'
     open(os.path.join(RAIZ, 'copy/grupo/dia1.md'), 'w').write(g)
     a = cab('API (ManyChat, porta insc_u3)') + '# API · Dia 01 do Seminário (07/12)\n\nCaminho: template `jrp_07_2026_12_insc_u3` (Utilidade) e o texto abaixo como resposta do botão Ver detalhes (sessão, sem custo de template). Só texto.\n'
-    for c, d, h, p, pub, t in API:
+    for c, d, h, p, pub, t in sorted(API + EXTRA_API, key=lambda x: x[2]):
         a += f'\n## {h} · {p}\n\nPúblico: {pub}.\n\n```\n{t}\n```\n'
     open(os.path.join(RAIZ, 'copy/api/dia1.md'), 'w').write(a)
     for c, d, h, p, pub, assunto, selo, titulo, pars, botao, cont in EMAIL:
