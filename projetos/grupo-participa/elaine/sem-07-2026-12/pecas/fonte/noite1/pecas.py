@@ -69,4 +69,8 @@ def texto_api(i, nome='{{1}}'): return f'Olá, {nome}. Aqui é a Dra. Elaine Mon
 def texto_grupo(i): return GRUPO[i][3].replace('{L}', L(GRUPO[i][1]))
 EMAIL = {'E014': ('18:30', 'email-50', None), 'E015': ('19:30', 'email-51', 'comecou-agora-e')}
 SLUGS = {**{v[1]: LIVE if k != 'G030' else CANAL for k, v in GRUPO.items()}, **{v[3]: LIVE for v in API.values()}, 'comecou-agora-e': LIVE}
-def img(i): return f'sem_07_cpl1_{i.lower()}.jpg'
+def img(i): return f'sem_07_cpl1_{i.lower()}.jpg'  # v1 (14h, G017 saiu com ela)
+# v2 (14h10, pedido do Marcos: modelos diferentes e GIF no grupo), artes2.py, gist próprio porque o antigo está no limite
+V2 = 'https://gist.githubusercontent.com/marcospaulo-vss/1c89371002c9c25152b83e65431d2ef5/raw/'
+def url(i): return (V2 + f'sem_07_n1v2_{i.lower()}.jpg') if i != 'G017' else 'https://gist.githubusercontent.com/marcospaulo-vss/3312c56862fb4a2408f438a48d522eb0/raw/' + img(i)
+def video(i): return V2 + f'sem_07_n1v2_{i.lower()}.mp4' if i in GRUPO and i != 'G017' else None

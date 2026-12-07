@@ -14,7 +14,7 @@ def nomes():
     return o
 def msg(t, nome, b):
     return {'from': ns['FROM'], 'to': t, 'callbackData': b, 'notifyUrl': 'https://n8n.grupoparticipa.app.br/webhook/sem-07-entregas-7d04e6b9f218', 'notifyContentType': 'application/json',
-            'content': {'templateName': TPL, 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [nome or 'tudo bem', '1ª']}, 'header': {'type': 'IMAGE', 'mediaUrl': ns['G'] + IMG}, 'buttons': [{'type': 'URL', 'parameter': SLUG}]}}}
+            'content': {'templateName': TPL, 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [nome or 'tudo bem', '1ª']}, 'header': {'type': 'IMAGE', 'mediaUrl': P.url(ID)}, 'buttons': [{'type': 'URL', 'parameter': SLUG}]}}}
 T = {t['name']: t for t in ns['get'](f"{ns['IB']}/whatsapp/2/senders/{ns['FROM']}/templates", ns['H'])['templates']}.get(TPL)
 assert T and T['status'] == 'APPROVED' and T['category'] == 'UTILITY', T and (T['status'], T['category'])
 assert 'youtube.com/live/' in ns['links_ver']([SLUG])[SLUG]['url'], 'link não vai para a live'

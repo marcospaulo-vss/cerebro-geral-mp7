@@ -12,7 +12,7 @@ REG = os.path.expanduser('~/.local/share/sem-07/noite1-grupo.json')
 def iso(h, menos=0): return (dt.datetime.strptime('2026-12-07 ' + h, '%Y-%m-%d %H:%M') - dt.timedelta(minutes=menos)).strftime('%Y-%m-%dT%H:%M:00-03:00')
 def cria(rel, gids, i, quando):
     b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [CONTA], 'to': {'type': 'groups', 'ids': gids}, 'scheduledTo': quando,
-         'data': {'messages': [{'type': 'imageMessage', 'message': {'image': {'url': ARTE + P.img(i)}, 'caption': P.texto_grupo(i)}}]},
+         'data': {'messages': [{'type': 'videoMessage', 'message': {'video': {'url': P.video(i)}, 'gifPlayback': True, 'caption': P.texto_grupo(i)}} if P.video(i) else {'type': 'imageMessage', 'message': {'image': {'url': P.url(i)}, 'caption': P.texto_grupo(i)}}]},
          'options': {'shippingSpeed': 'custom', 'customShippingSpeed': {'min': 40, 'max': 70}}}
     return json.loads(urllib.request.urlopen(urllib.request.Request('https://sendflow.pro/sendapi/actions/send-messages', json.dumps(b).encode(), H), timeout=120).read())['id']
 if __name__ == '__main__':
