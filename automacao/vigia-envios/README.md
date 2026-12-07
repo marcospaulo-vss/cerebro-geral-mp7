@@ -1,7 +1,7 @@
 ---
 tipo: sistema
 atualizado: 2026-12-07
-status: no ar (HT34), a cada 5 min pelo launchd com.mp7.vigia-envios
+status: no ar (HT34), a cada 5 min no n8n da casa (desde 07/12 14:35); a versão do Mac está desligada
 ---
 
 # Vigia de envios
@@ -10,7 +10,11 @@ Pedido do Marcos Paulo em 07/12/2026: tudo o que foi agendado, enviado ou cancel
 
 ## Como funciona
 
-- `vigia.py` roda a cada 5 min (`~/Library/LaunchAgents/com.mp7.vigia-envios.plist`, via `zsh -lic` para ter as variáveis da Infobip).
+- **Onde roda (desde 07/12):** no n8n da casa, fluxo `[vigia] VIGIA DE ENVIOS` (hQ4PQP5N82xVDPCU), a cada 5 min, sem depender do Mac. O código é `n8n/cerebro.js`, um porte do `vigia.py`: um nó de código em laço que pede uma consulta por vez e recebe a resposta pelo nó HTTP com a credencial certa (SendFlow, ActiveCampaign, Infobip, Switchy, Ponte planilhas). O log da Infobip é lido pelo sub-fluxo `[vigia] log da Infobip` (sRpYWFvUd9GkevHl), que devolve só a contagem. O estado fica nos dados do próprio fluxo (staticData).
+- **Subir uma mudança:** editar `n8n/cerebro.js` e rodar `python3 -I n8n/sobe_vigia.py` (guarda o estado do fluxo). Projeto novo: acrescentar em `projetos.json` e rodar o mesmo script.
+- **Limites:** SendFlow até 6 consultas por rodada (72/h; somado ao painel do seminário fica abaixo de 120/h) e contas a cada 15 min; Infobip até 250 janelas do log por rodada.
+- **O que o n8n não vê:** o registro local dos scripts de envio de API e os agendamentos do launchd. Na API, "aceitos" vem do log da Infobip; linha com data futura e sem envio fica AGENDADO.
+- `vigia.py` (versão do Mac) fica como reserva: o plist está em `~/.local/share/vigia/com.mp7.vigia-envios.plist.desligado`. Para religar: mover para `~/Library/LaunchAgents/` e `launchctl load` (desligar o n8n antes).
 - Para cada projeto de `projetos.json`, lê as abas API, GRUPO e E-MAIL. **Só confere a linha que tem a coluna `ID NA FERRAMENTA` preenchida**:
   - GRUPO: id(s) da ação do SendFlow, separados por vírgula;
   - E-MAIL: `AC 4056–4066` (campanhas do ActiveCampaign); se vazio, usa o `CÓDIGO DA LISTA`;
