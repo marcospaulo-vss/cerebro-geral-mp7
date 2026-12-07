@@ -1,4 +1,4 @@
-"""tipo: script · atualizado: 2026-12-02
+"""tipo: script · atualizado: 2026-12-07
 Templates de Utilidade da recuperação e do pós-compra do HT34 no 7946 (ordem do Marcos Paulo, 02/12: "coloque as apis para aprovar").
 Copy: ../copy/api-recuperacao.md. Remetente lido de ~/.config/infobip (nunca no repositório).
 Uso: python3 -I cria_tpl_recuperacao.py          (submete os que ainda não existem e mostra o status)
@@ -39,6 +39,16 @@ TPL = [
      'Para finalizar, toque em *Finalizar pagamento*. Se precisar de ajuda, toque em *Falar com a equipe*.', 'Finalizar pagamento'),
 ]
 
+# 07/12: pedido dele ("preciso que elas tenham imagens"). Versões _img1 = mesmo texto da versão aprovada em Utilidade + imagem no cabeçalho
+# (artes/ht34_rec_*.jpg, geradas por fonte/rec/gera.py; links em fonte/rec/urls.txt). Só trocam no fluxo se a Meta aprovar em Utilidade.
+URLS = dict(l.split() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonte', 'rec', 'urls.txt')) if l.strip())
+BASE_IMG = {'ht34_rec_carrinho_u3': 'carrinho', 'ht34_rec_aguardando_u1': 'aguardando', 'ht34_rec_pix_expirado_u2': 'pix',
+            'ht34_rec_cartao_u1': 'cartao', 'ht34_rec_cancelada_u2': 'cancelada', 'ht34_pos_checkin_u1': 'checkin'}
+IMG = {}
+for cod, nome, txt, rot in list(TPL):
+    if nome in BASE_IMG and BASE_IMG[nome] in URLS:
+        novo = nome.rsplit('_', 1)[0] + '_img1'; IMG[novo] = URLS[BASE_IMG[nome]]; TPL.append((cod, novo, txt, rot))
+
 def botoes(cod, rotulo):
     b = [{'type': 'URL', 'text': rotulo, 'url': CHECKOUT + '{{1}}', 'example': CHECKOUT + cod}] if rotulo else \
         [{'type': 'URL', 'text': 'Área de membros', 'url': 'https://holdingtotal.obv.io/login'}]
@@ -57,6 +67,7 @@ if __name__ == '__main__':
         if nome not in ja and '--status' not in sys.argv:
             corpo = {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY',
                      'structure': {'body': {'text': txt, 'examples': ['Maria']}, 'buttons': botoes(cod, rot), 'type': 'TEXT'}}
+            if nome in IMG: corpo['structure'].update(header={'format': 'IMAGE', 'example': IMG[nome]}, type='MEDIA')
             try: d = req(f'{IB}/whatsapp/2/senders/{FROM}/templates', corpo); print(cod, nome, 'enviado:', d.get('status'), d.get('category'))
             except urllib.error.HTTPError as e: print(cod, nome, 'ERRO', e.code, e.read().decode()[:400])
     ja = existentes()

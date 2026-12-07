@@ -15,7 +15,7 @@ K = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip(); N = 'https
 D = os.path.expanduser('~/.config/infobip/'); FROM = open(D + 'remetente_7946').read().strip(); TESTE = open(D + 'teste_1203').read().strip()
 IB = {'httpHeaderAuth': {'id': 'i5lX6ZNnCHVFmhTb', 'name': 'Infobip'}}
 SAIDA = 'IsQgSbBH4zHPcRUp'
-LIB = sys.argv[sys.argv.index('--liberado') + 1] if '--liberado' in sys.argv else '2099-01-01T00:00'
+LIB = sys.argv[sys.argv.index('--liberado') + 1] if '--liberado' in sys.argv else '2026-12-07T15:29'  # no ar desde 07/12 15h29 (ordem dele)
 BASE = 'https://n8n.grupoparticipa.app.br/webhook/'
 # evento: (código, template, minutos de espera, automação do AC, caminho do webhook)
 EV = {
@@ -26,6 +26,17 @@ EV = {
     'cancelada':  ('api-rec-05', 'ht34_rec_cancelada_u2',    30,   304, 'ht34-rec-cancelada-5d0c84'),
     'checkin':    ('api-pos-01', 'ht34_pos_checkin_u1',      1440, 655, 'ht34-pos-checkin-2f9a31'),
 }
+# 07/12: versão com imagem (_img1) entra no lugar só se a Meta aprovou em UTILIDADE; senão segue a de texto. Rodar de novo depois da aprovação.
+URLS = dict(l.split() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonte', 'rec', 'urls.txt')) if l.strip())
+IMG_DE = {'carrinho': 'carrinho', 'aguardando': 'aguardando', 'pix': 'pix', 'cartao': 'cartao', 'cancelada': 'cancelada', 'checkin': 'checkin'}
+_r = urllib.request.Request('https://8k6q23.api-us.infobip.com/whatsapp/2/senders/%s/templates' % FROM, headers={'Authorization': 'App ' + open(D + 'api_key').read().strip(), 'Accept': 'application/json'})
+TPLS = {t['name']: t for t in json.loads(urllib.request.urlopen(_r, timeout=60).read())['templates']}
+IMAGEM = {}
+for e, v in list(EV.items()):
+    n = v[1].rsplit('_', 1)[0] + '_img1'; t = TPLS.get(n, {})
+    if t.get('status') == 'APPROVED' and t.get('category') == 'UTILITY':
+        EV[e] = (v[0], n) + v[2:]; IMAGEM[e] = URLS[IMG_DE[e]]
+    print(f'{e:11} {EV[e][1]:28}', 'com imagem' if e in IMAGEM else f'sem imagem ({n}: {t.get("status", "-")} {t.get("category", "")})')
 WEBHOOKS = {e: BASE + v[4] for e, v in EV.items()}
 P_BOT = 'ht34-rec-botoes-6e3a90'
 F1, F2 = '[holding-total-2026-12] RECUPERAÇÃO E PÓS-COMPRA · AC → API · Infobip 7946', '[holding-total-2026-12] RECUPERAÇÃO · BOTÃO SAIR · Infobip 7946'
@@ -52,7 +63,7 @@ def ins(i, nome, tid, val, y=0): return no(i, nome, 'dataTable', 1.1, {'resource
     'columns': {'mappingMode': 'defineBelow', 'value': val, 'matchingColumns': [], 'schema': sch(val)}, 'options': {}}, y=y)
 lig = lambda b: {'node': b, 'type': 'main', 'index': 0}
 
-MAPA = {v[4]: {'evento': e, 'codigo': v[0], 'template': v[1], 'espera': v[2], 'checkout': e != 'checkin'} for e, v in EV.items()}
+MAPA = {v[4]: {'evento': e, 'codigo': v[0], 'template': v[1], 'espera': v[2], 'checkout': e != 'checkin', 'imagem': IMAGEM.get(e, '')} for e, v in EV.items()}
 QUEM = r"""
 // Quem recebe e quando. A pessoa veio do passo Webhook da automação do AC (formulário com contact[...]).
 const LIBERADO = Date.parse('%(lib)s:00-03:00'), TESTE = '%(teste)s', MAPA = %(mapa)s;
@@ -80,7 +91,7 @@ return [{ json: { ...ev, telefone: tel, nome: nome1(b['contact[first_name]']), c
 """
 CORPO = ("={{ JSON.stringify({ bulkId: 'ht34-rec-' + $('Quem recebe e quando').item.json.evento + '-' + $now.setZone('America/Sao_Paulo').toFormat('yyyyMMdd'), messages: [{ from: '%s', "
          "to: $('Quem recebe e quando').item.json.telefone, callbackData: 'holding-total-2026-12|' + $('Quem recebe e quando').item.json.codigo, "
-         "content: { templateName: $('Quem recebe e quando').item.json.template, language: 'pt_BR', templateData: { body: { placeholders: [$('Quem recebe e quando').item.json.nome] }, "
+         "content: { templateName: $('Quem recebe e quando').item.json.template, language: 'pt_BR', templateData: { ...($('Quem recebe e quando').item.json.imagem ? { header: { type: 'IMAGE', mediaUrl: $('Quem recebe e quando').item.json.imagem } } : {}), body: { placeholders: [$('Quem recebe e quando').item.json.nome] }, "
          "buttons: ($('Quem recebe e quando').item.json.checkout ? [{ type: 'URL', parameter: $('Quem recebe e quando').item.json.codigo }] : []).concat([{ type: 'QUICK_REPLY', parameter: 'HT34REC_SAIR' }]) } } }] }) }}") % FROM
 
 ws = []
