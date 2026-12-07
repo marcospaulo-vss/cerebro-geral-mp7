@@ -1,7 +1,7 @@
 ---
 tipo: notas
 projeto: jrp-07-2026-12
-atualizado: 2026-12-04
+atualizado: 2026-12-07
 ---
 
 # Notas · JRP dezembro/2026
@@ -69,3 +69,5 @@ atualizado: 2026-12-04
 | 04/12 16h44 | Grupo | Faltam 3 dias: teste enviado no ALP - NOV (campanha [JRP] MAIO/26). Mensagem com arte AGENDADA 04/12 17h no grupo atual "Jornada da Revolução Patrimonial #1" (JriFatKquwDdHUXElZEo) e nos antigos #2 e #3 com o link da bl2 (ErEY4wwuP3NuapbExeph), uma conta, lenta. Troca de nome recusada pelo SendFlow (400 invalid-data): fazer à mão. Faltam 2 e falta 1: agendamento travado pelo limite de chamadas, refaço em ~15 min. Copy em copy/grupo/faltam.md | AGENDADO |
 | 04/12 16h42 | E-mail | Link do formulário (e-book) incluído nos e-mails 109, 110 e 111 (msgs 84 a 86) a pedido do MP; continuam agendados | AGENDADO |
 | 04/12 17h05 | Grupo | Faltam 2 e falta 1: mensagens com arte AGENDADAS 05/12 17h e 06/12 17h no grupo atual e nos antigos #2 e #3; trocas de nome AGENDADAS 05/12 16h55 ("Faltam 2 dias - Seminário Revolução Patrimonial") e 06/12 16h55 ("Falta 1 dia - …"). Causa do 400 na troca de nome: a REST pede accountsFrom/accounts, to {type, ids} e data {subject} (o formato do MCP é outro) | AGENDADO |
+| 07/12 11h50 | Planilha | Planilha de mensageria do ALP criada (pedido do MP): [jrp-07-2026-12] MENSAGERIA (1_YJ6tN3b2QqilHQd9AVCJSlfmZ0zjk-4itqYJQp_4_4), abas GRUPO, E-MAIL e API no modelo A–J + arte e observação, na pasta do Drive 1_fu8eDEHCtLX8TGe3aihXEgIR666sQo8 (compartilhada com o MP). Um doc por peça e as 2 artes no Drive | FEITO |
+| 07/12 11h50 | Todos | Seminário Dia 01 (hoje 19h30, YouTube Few-z9rHqzo, fonte: descrição da live): grupo 13h é hoje (história + motivo, arte), 18h30 daqui a pouco, 19h30 ao vivo (arte), 19h50 ainda dá tempo, + 3 trocas de nome (12h55, 19h20, 23h59); e-mail 13h, 18h30, 19h30 (lista 6); API 13h e 19h30 pela insc_u3. Copy em copy/grupo/dia1.md, copy/api/dia1.md, copy/email/html/dia1_*.html; gerador pecas/fonte/dia1.py e gera-dia1.js. Nada agendado | REVISÃO |
