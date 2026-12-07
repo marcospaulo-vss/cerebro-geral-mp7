@@ -34,6 +34,9 @@ TPL = [
      'Para gerar um novo código, toque em *Concluir inscrição*.', 'Concluir inscrição'),
     ('api-rec-05', 'ht34_rec_cancelada_u2', ABRE + 'Aviso do seu pedido do Holding Total: o pedido foi cancelado.\n\n'
      'Se quiser fazer um novo pedido, toque em *Concluir inscrição*. Se o cancelamento não foi pedido por você, toque em *Falar com a equipe*.', 'Concluir inscrição'),
+    # 07/12: carrinho_u2 também voltou MARKETING ("iniciada e não concluída" lê como lembrete de carrinho). u3 no formato "Aviso da sua inscrição", que passa.
+    ('api-rec-01', 'ht34_rec_carrinho_u3', ABRE + 'Aviso da sua inscrição no Holding Total: o seu cadastro está com o pagamento pendente.\n\n'
+     'Para finalizar, toque em *Finalizar pagamento*. Se precisar de ajuda, toque em *Falar com a equipe*.', 'Finalizar pagamento'),
 ]
 
 def botoes(cod, rotulo):

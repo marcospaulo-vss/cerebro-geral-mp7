@@ -21,9 +21,9 @@ BASE = 'https://n8n.grupoparticipa.app.br/webhook/'
 EV = {
     'carrinho':   ('api-rec-01', 'ht34_rec_carrinho_u1',     20,   305, 'ht34-rec-carrinho-7c2e19'),
     'aguardando': ('api-rec-02', 'ht34_rec_aguardando_u1',   10,   306, 'ht34-rec-aguardando-4b8d63'),
-    'pix':        ('api-rec-03', 'ht34_rec_pix_expirado_u1', 0,    566, 'ht34-rec-pix-expirado-9a1f05'),
+    'pix':        ('api-rec-03', 'ht34_rec_pix_expirado_u2', 0,    566, 'ht34-rec-pix-expirado-9a1f05'),
     'cartao':     ('api-rec-04', 'ht34_rec_cartao_u1',       0,    567, 'ht34-rec-cartao-3e6b72'),
-    'cancelada':  ('api-rec-05', 'ht34_rec_cancelada_u1',    30,   304, 'ht34-rec-cancelada-5d0c84'),
+    'cancelada':  ('api-rec-05', 'ht34_rec_cancelada_u2',    30,   304, 'ht34-rec-cancelada-5d0c84'),
     'checkin':    ('api-pos-01', 'ht34_pos_checkin_u1',      1440, 655, 'ht34-pos-checkin-2f9a31'),
 }
 WEBHOOKS = {e: BASE + v[4] for e, v in EV.items()}
