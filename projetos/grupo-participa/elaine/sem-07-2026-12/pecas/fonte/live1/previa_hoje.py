@@ -4,7 +4,7 @@ sys.dont_write_bytecode=True; D=os.path.dirname(os.path.abspath(__file__))+'/..'
 import previas as V, disparos_email as X
 GI=V.GI
 G=("*É hoje, às 19h30.*\nHoje à noite eu respondo à pergunta que quase nenhuma família faz a tempo: *será que a sua família precisa de estruturação patrimonial?*\n\n"
-   "👉 Link da 1ª noite: https://o.guardioesdolegado.com.br/sua-familia-precisa-g\n\nVou te contar de três famílias que achavam que estava tudo certo e fazer com você um diagnóstico de quatro perguntas.\n\n"
+   "👉 Link da 1ª noite: https://o.guardioesdolegado.com.br/sua-familia-precisa-g\n\nVou te contar de famílias que achavam que estava tudo certo e fazer com você um diagnóstico de quatro perguntas.\n\n"
    "Separe papel e caneta e chame quem decide com você: você vai sair com um número anotado, o da sua família.\n\nToque no link agora e ative o lembrete do YouTube para não perder o começo. 🔔")
 A=("Olá, Maria. Aqui é a Dra. Elaine Montenegro.\n\nAviso da sua inscrição: hoje, às 19h30 (horário de Brasília), é a 1ª noite do Seminário de Estruturação Patrimonial da Família, ao vivo no YouTube.\n\nO link de acesso está no botão abaixo.")
 V.P.clear()
