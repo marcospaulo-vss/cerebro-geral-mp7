@@ -48,6 +48,16 @@ IMG = {}
 for cod, nome, txt, rot in list(TPL):
     if nome in BASE_IMG and BASE_IMG[nome] in URLS:
         novo = nome.rsplit('_', 1)[0] + '_img1'; IMG[novo] = URLS[BASE_IMG[nome]]; TPL.append((cod, novo, txt, rot))
+        # _img2 (07/12): igual à _img1, mas o botão passa pelo Switchy (o.holdingtotal.com.br/<slug>) para medir clique
+        novo2 = nome.rsplit('_', 1)[0] + '_img2'; IMG[novo2] = URLS[BASE_IMG[nome]]; TPL.append((cod, novo2, txt, rot or 'Área de membros'))
+SW = 'https://o.holdingtotal.com.br/'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.dont_write_bytecode = True
+from links_recuperacao import LINKS
+SLUG = {v[0]: v[1] for v in LINKS.values()}
+
+def botoes2(cod, rotulo):
+    return [{'type': 'URL', 'text': rotulo, 'url': SW + '{{1}}', 'example': SW + SLUG[cod]},
+            {'type': 'URL', 'text': 'Falar com a equipe', 'url': EQUIPE}, {'type': 'QUICK_REPLY', 'text': 'Sair'}]
 
 def botoes(cod, rotulo):
     b = [{'type': 'URL', 'text': rotulo, 'url': CHECKOUT + '{{1}}', 'example': CHECKOUT + cod}] if rotulo else \
@@ -66,7 +76,7 @@ if __name__ == '__main__':
     for cod, nome, txt, rot in TPL:
         if nome not in ja and '--status' not in sys.argv:
             corpo = {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY',
-                     'structure': {'body': {'text': txt, 'examples': ['Maria']}, 'buttons': botoes(cod, rot), 'type': 'TEXT'}}
+                     'structure': {'body': {'text': txt, 'examples': ['Maria']}, 'buttons': (botoes2 if nome.endswith('_img2') else botoes)(cod, rot), 'type': 'TEXT'}}
             if nome in IMG: corpo['structure'].update(header={'format': 'IMAGE', 'example': IMG[nome]}, type='MEDIA')
             try: d = req(f'{IB}/whatsapp/2/senders/{FROM}/templates', corpo); print(cod, nome, 'enviado:', d.get('status'), d.get('category'))
             except urllib.error.HTTPError as e: print(cod, nome, 'ERRO', e.code, e.read().decode()[:400])
