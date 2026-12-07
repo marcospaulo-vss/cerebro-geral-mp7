@@ -87,6 +87,7 @@ def cartao(d, q):  # cartão branco sobre foto com 4 itens marcando
 
 L1 = 'Será que a sua família precisa de estruturação patrimonial?'
 GRUPO = {
+ 'G017': (texto, dict(cor='azul', linhas=['Três famílias.', '<span class="o">Todas achavam que estava tudo certo.</span>', '<span style="font-size:5cqw;line-height:1.5;display:block;margin-top:3cqw">— O seu Antônio.<br>— A dona Regina.<br>— O seu Paulo.</span>'], p='Hoje, às <b>19h30</b>, eu conto o que aconteceu com cada uma e o que poderia ter sido diferente. Link abaixo.')),
  'G018': (amanha, dict(f='elaine_estudio_sorriso_2', am='Hoje', hr='19:30', q='Não assista sozinho. <b>Chame quem decide com você</b> para assistir junto.')),
  'G019': (foto, dict(f='elaine_escritorio_escuro', fr='Falta 1 hora.', g='Papel, caneta e quem decide com você.', cd=3600, cdr='Começa em')),
  'G020': (cartaz, dict(f='elaine_estudio_sorriso_1', hj='HOJE', nn='1ª NOITE · A SALA ABRIU', cc='Entre e pegue o seu lugar. <i>Link abaixo.</i>', cd=1800, cdr='Começa em')),
