@@ -19,7 +19,7 @@ GRUPO = {
 'G018': ('17:00', 'chame-quem-decide-g', ('escuro', 'elaine_sala_blazer_azul.jpg', 'Não assista <b>sozinho.</b>', 'Chame quem decide com você.'),
  "*Hoje à noite, não assista sozinho.*\nChame quem decide com você: marido, esposa, filhos. O que eu vou mostrar às 19h30 é uma conversa de família.\n\n"
  "👉 A 1ª noite é ao vivo no YouTube, às 19h30: {L}\n\n"
- "Quatro combinados para a noite render:\n📺 Assista pela TV ou pelo computador: tem tela, exemplo e número.\n📝 Papel e caneta à mão.\n🔕 Celular no silencioso.\n"
+ "Quatro combinados para a noite render:\n📺 Assista pela TV ou pelo computador.\n📝 Papel e caneta à mão.\n🔕 Celular no silencioso.\n"
  "👨‍👩‍👧 Quem decide com você ao seu lado.\n\n💬 Quando entrar, escreva no chat de qual cidade você assiste e quem está com você."),
 'G019': ('18:30', 'falta-1-hora-g', ('laranja', 'elaine_estudio_sorriso_3.jpg', 'Falta <b>1 hora.</b>', 'Papel e caneta: hoje sai <b>o número da sua família.</b>'),
  "*Falta 1 hora.*\nÀs 19h30 você descobre quanto o inventário levaria da sua família. Em reais.\n\n"
@@ -37,7 +37,7 @@ GRUPO = {
  "*Estamos ao vivo.*\nAgora eu estou falando do que você construiu: a casa onde os filhos cresceram, o negócio de uma vida, a segurança de quem você ama.\n\n"
  "👉 Entre agora no YouTube: {L}\n\n💬 Me conte no chat: o que você mais quer proteger?"),
 'G024': ('19:50', 'diagnostico-g', ('laranja', 'elaine_estudio_sorriso_1.jpg', 'O diagnóstico <b>da sua família.</b>', 'Quatro perguntas. <b>Papel e caneta.</b>'),
- "*Agora: o diagnóstico da sua família.*\nQuatro perguntas, papel e caneta. Não é prova, é diagnóstico.\n\n👉 Entre no YouTube e responda comigo: {L}\n\n💬 Terminou as quatro perguntas? Escreva FIZ no chat."),
+ "*Agora: o diagnóstico da sua família.*\nVou te fazer quatro perguntas. Pegue papel e caneta. Não é uma prova, é diagnóstico.\n\n👉 Entre no YouTube e responda comigo: {L}\n\n💬 Terminou as quatro perguntas? Escreva FIZ no chat."),
 'G025': ('20:00', 'valor-de-hoje-g', ('escuro', 'elaine_estudio_sorriso_3.jpg', 'Quanto vale <b>hoje?</b>', 'É sobre esse valor que <b>o imposto da herança</b> é cobrado.'),
  "*O apartamento que aparece baratinho no seu Imposto de Renda.*\nPara o imposto da herança, o que conta é quanto ele vale hoje. E quem paga é o seu filho, antes de receber.\n\n"
  "👉 Estou explicando agora, no YouTube: {L}\n\n💬 Você sabia disso? Responda SIM ou NÃO no chat."),
@@ -58,14 +58,15 @@ GRUPO = {
 }
 # API (templates aprovados em Utilidade, texto fixo): ID: (hora, código, template, slug, arte)
 API = {
-'A032': ('18:30', 'api-63', 'sem_07_2026_12_noite_1hora_u1', 'falta-1-hora-ap', ('laranja', 'elaine_estudio_sorriso_3.jpg', 'Falta <b>1 hora.</b>', 'Papel e caneta: hoje sai <b>o número da sua família.</b>')),
-'A033': ('19:30', 'api-64', 'sem_07_2026_12_noite_comecou_u1', 'comecou-agora-ap', ('vivo', 'elaine_sala_blazer_azul.jpg', 'Começou.', 'A 1ª noite está <b>no ar.</b>')),
-'A034': ('19:50', 'api-65', 'sem_07_2026_12_noite_ainda_u1', 'ainda-da-tempo-ap', ('laranja', 'elaine_estudio_sorriso_2.jpg', 'Ainda dá <b>tempo.</b>', 'A 1ª noite <b>continua ao vivo.</b>')),
-'A035': ('20:15', 'api-66', 'sem_07_2026_12_noite_ainda_u1', 'entre-agora-ap', ('escuro', 'elaine_estudio_sorriso_1.jpg', 'Entre <b>agora.</b>', 'O número da sua família <b>sai hoje.</b>')),
+'A032': ('18:30', 'api-63', 'sem_07_2026_12_noite_1hora_u2', 'falta-1-hora-ap', ('laranja', 'elaine_estudio_sorriso_3.jpg', 'Falta <b>1 hora.</b>', 'Papel e caneta: hoje sai <b>o número da sua família.</b>')),
+'A033': ('19:30', 'api-64', 'sem_07_2026_12_noite_comecou_u2', 'comecou-agora-ap', ('vivo', 'elaine_sala_blazer_azul.jpg', 'Começou.', 'A 1ª noite está <b>no ar.</b>')),
+'A034': ('19:50', 'api-65', 'sem_07_2026_12_noite_ainda_u2', 'ainda-da-tempo-ap', ('laranja', 'elaine_estudio_sorriso_2.jpg', 'Ainda dá <b>tempo.</b>', 'A 1ª noite <b>continua ao vivo.</b>')),
+'A035': ('20:15', 'api-66', 'sem_07_2026_12_noite_ainda_u2', 'entre-agora-ap', ('escuro', 'elaine_estudio_sorriso_1.jpg', 'Entre <b>agora.</b>', 'O número da sua família <b>sai hoje.</b>')),
 }
 TXT_API = {'sem_07_2026_12_noite_1hora_u1': 'falta 1 hora para a {n} noite do Seminário de Estruturação Patrimonial da Família, às 19h30 (horário de Brasília), ao vivo no YouTube.\n\nO link de acesso está no botão abaixo.',
            'sem_07_2026_12_noite_comecou_u1': 'a {n} noite do Seminário de Estruturação Patrimonial da Família começou agora, ao vivo no YouTube.\n\nO link de acesso está no botão abaixo.',
            'sem_07_2026_12_noite_ainda_u1': 'a {n} noite do Seminário de Estruturação Patrimonial da Família está ao vivo agora no YouTube, e o acesso continua aberto.\n\nO link está no botão abaixo.'}
+TXT_API.update({k.replace('_u1', '_u2'): v.replace('\n\nO link', '\n\n' + {'1hora': 'Quando chegar, escreva PRONTO no chat da transmissão.', 'comecou': 'Ao entrar, escreva CHEGUEI no chat da transmissão.', 'ainda': 'Ao entrar, escreva CHEGUEI no chat da transmissão.'}[k.split('_')[-2]] + '\n\nO link') for k, v in list(TXT_API.items())})  # u2 aprovados em Utilidade 07/12 15h57
 def texto_api(i, nome='{{1}}'): return f'Olá, {nome}. Aqui é a Dra. Elaine Montenegro.\n\nAviso da sua inscrição: ' + TXT_API[API[i][2]].format(n='1ª')
 def texto_grupo(i): return GRUPO[i][3].replace('{L}', L(GRUPO[i][1]))
 EMAIL = {'E014': ('18:30', 'email-50', 'falta-1-hora-e'), 'E015': ('19:30', 'email-51', 'comecou-agora-e')}

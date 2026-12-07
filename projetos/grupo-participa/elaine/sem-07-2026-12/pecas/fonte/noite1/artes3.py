@@ -92,7 +92,7 @@ GRUPO = {
  'G019': (foto, dict(f='elaine_escritorio_escuro', fr='Falta 1 hora.', g='Papel, caneta e quem decide com você.', cd=3600, cdr='Começa em')),
  'G020': (cartaz, dict(f='elaine_estudio_sorriso_1', hj='HOJE', nn='1ª NOITE · A SALA ABRIU', cc='Entre e pegue o seu lugar. <i>Link abaixo.</i>', cd=1800, cdr='Começa em')),
  'G022': (aovivo, dict(f='elaine_sala_blazer_azul', dia='Segunda-feira, 7 de dezembro', hr='19:30', a='1ª noite do Seminário:', b=L1.lower().capitalize())),
- 'G023': (texto, dict(cor='branco', linhas=['Você levou a vida inteira para construir <b>a casa, o negócio</b> e', '<span class="se">a segurança de quem você ama.</span>'], p='É sobre isso que eu estou falando <b>agora, ao vivo.</b> Link abaixo.')),
+ 'G023': (foto, dict(f='elaine_estudio_sorriso_2', y=18, fr='Estamos', g='ao vivo.')),  # 07/12 15h50 Ana: menos texto, só 'estamos ao vivo'
  'G024': (cartao, dict(f='elaine_escritorio_escuro', a='O diagnóstico <span class="o">da sua família.</span>', p='Não é prova. É diagnóstico. Papel e caneta.', itens=['Pergunta um', 'Pergunta dois', 'Pergunta três', 'Pergunta quatro'])),
  'G025': (conta, dict(cor='laranja', linhas=['O apartamento que aparece', '<b>baratinho no Imposto de Renda.</b>'], p='Para o imposto da herança, conta <b>quanto ele vale hoje.</b> E quem paga é o seu filho.', ny=58, py=80)),
  'G026': (conta, dict(cor='azul', linhas=['O filho único', '<span class="o">que perdeu</span>'], ate=44, suf='%', nitido=1, nfs=34, ny=36, ncor='#ee7d31', p='Agora eu abro a conta do Rafael: o que os pais construíram e <b>o que o inventário levou.</b>', py=80)),
