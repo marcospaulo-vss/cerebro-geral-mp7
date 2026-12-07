@@ -1,4 +1,4 @@
-"""tipo: script · atualizado: 2026-12-02
+"""tipo: script · atualizado: 2026-12-07
 Recuperação e pós-compra do HT34 por API (ordem do Marcos Paulo, 02/12): a automação do ActiveCampaign chama o webhook
 (passo "Webhook" no início dela) e o n8n manda o template no 7946. Não consulta planilha: quem entra na automação recebe.
 Fluxos:
@@ -19,7 +19,7 @@ LIB = sys.argv[sys.argv.index('--liberado') + 1] if '--liberado' in sys.argv els
 BASE = 'https://n8n.grupoparticipa.app.br/webhook/'
 # evento: (código, template, minutos de espera, automação do AC, caminho do webhook)
 EV = {
-    'carrinho':   ('api-rec-01', 'ht34_rec_carrinho_u1',     20,   305, 'ht34-rec-carrinho-7c2e19'),
+    'carrinho':   ('api-rec-01', 'ht34_rec_carrinho_u3',     20,   305, 'ht34-rec-carrinho-7c2e19'),
     'aguardando': ('api-rec-02', 'ht34_rec_aguardando_u1',   10,   306, 'ht34-rec-aguardando-4b8d63'),
     'pix':        ('api-rec-03', 'ht34_rec_pix_expirado_u2', 0,    566, 'ht34-rec-pix-expirado-9a1f05'),
     'cartao':     ('api-rec-04', 'ht34_rec_cartao_u1',       0,    567, 'ht34-rec-cartao-3e6b72'),
