@@ -3,7 +3,7 @@
 VIGIA DE ENVIOS (pedido do Marcos Paulo, 07/12/2026: "tudo que foi agendado, enviado ou cancelado vai para a planilha,
 com as métricas de grupo, API e e-mail, custo estimado e custo real").
 
-A cada rodada (launchd, a cada 15 min), para cada projeto de projetos.json:
+A cada rodada (launchd, a cada 5 min), para cada projeto de projetos.json:
 1. Lê as abas API, GRUPO e E-MAIL da planilha de mensageria. Toda linha com "ID NA FERRAMENTA" é conferida na ferramenta:
    GRUPO → ação do SendFlow; E-MAIL → campanhas do ActiveCampaign; API → bulkId da Infobip (ou agendamento do launchd).
 2. Grava na linha: STATUS (AGENDADO / ENVIADO / NÃO ENVIADO com motivo / CANCELADO), enviados, entregues, lidos ou
@@ -98,7 +98,7 @@ def col(n):
 SF_K = cfg('~/.config/sendflow/api_key'); SF_H = {'Authorization': 'Bearer ' + SF_K, 'User-Agent': 'curl/8.7.1', 'Accept': '*/*'}
 SF = {'chamadas': 0, 'parado': False}
 def sf(path):
-    if SF['parado'] or SF['chamadas'] >= 25: return 'sem-cota'
+    if SF['parado'] or SF['chamadas'] >= 8: return 'sem-cota'
     if SF['chamadas']: time.sleep(2.5)
     SF['chamadas'] += 1
     try: return http('https://sendflow.pro/sendapi' + path, SF_H)
@@ -429,9 +429,9 @@ def aba_vigia(sid, p, vistos, contas, usadas):
     if not any(a['nome'] == 'VIGIA' for a in ponte('abas', sid)) and not SECO:
         ponte('copiar_aba', sid, origem=sid, aba='LEIA-ME', nome='VIGIA'); ponte('limpar', sid, intervalo='VIGIA!A1:Z500')
     linhas = [[f'👁 VIGIA DE ENVIOS · {p["nome"]}'] + [''] * 15,
-              [f'Atualizado sozinho a cada 15 min. Última conferência: {br(AGORA)}. Grupo: SendFlow · E-mail: ActiveCampaign · API: Infobip (custo real do log, lido em até 48 h) · Cliques: Switchy.'] + [''] * 15,
+              [f'Atualizado sozinho a cada 5 min. Última conferência: {br(AGORA)}. Grupo: SendFlow · E-mail: ActiveCampaign · API: Infobip (custo real do log, lido em até 48 h) · Cliques: Switchy.'] + [''] * 15,
               # sinal de vida (fórmula: nomes em inglês e ponto e vírgula, testado pela ponte): a planilha recalcula AGORA() a cada minuto; se o vigia parar (Mac desligado, erro), vira vermelho sozinho
-              [f'=IF(NOW()-DATE({AGORA:%Y};{AGORA.month};{AGORA.day})-TIME({AGORA.hour};{AGORA.minute};0)>40/1440;'
+              [f'=IF(NOW()-DATE({AGORA:%Y};{AGORA.month};{AGORA.day})-TIME({AGORA.hour};{AGORA.minute};0)>20/1440;'
                f'"🔴 VIGIA PARADO desde {br(AGORA)}: a planilha não está sendo conferida. Ligue o Mac ou me chame no Claude.";'
                f'"🟢 VIGIA NO AR · última conferência {br(AGORA)}")'] + [''] * 15,
               ['CONTAS DO SENDFLOW', 'SITUAÇÃO', 'DESDE', 'MOTIVO', 'USADA NESTE PROJETO'] + [''] * 11]

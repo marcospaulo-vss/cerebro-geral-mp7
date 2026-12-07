@@ -1,7 +1,7 @@
 ---
 tipo: sistema
 atualizado: 2026-12-07
-status: no ar (HT34), a cada 15 min pelo launchd com.mp7.vigia-envios
+status: no ar (HT34), a cada 5 min pelo launchd com.mp7.vigia-envios
 ---
 
 # Vigia de envios
@@ -10,7 +10,7 @@ Pedido do Marcos Paulo em 07/12/2026: tudo o que foi agendado, enviado ou cancel
 
 ## Como funciona
 
-- `vigia.py` roda a cada 15 min (`~/Library/LaunchAgents/com.mp7.vigia-envios.plist`, via `zsh -lic` para ter as variáveis da Infobip).
+- `vigia.py` roda a cada 5 min (`~/Library/LaunchAgents/com.mp7.vigia-envios.plist`, via `zsh -lic` para ter as variáveis da Infobip).
 - Para cada projeto de `projetos.json`, lê as abas API, GRUPO e E-MAIL. **Só confere a linha que tem a coluna `ID NA FERRAMENTA` preenchida**:
   - GRUPO: id(s) da ação do SendFlow, separados por vírgula;
   - E-MAIL: `AC 4056–4066` (campanhas do ActiveCampaign); se vazio, usa o `CÓDIGO DA LISTA`;
