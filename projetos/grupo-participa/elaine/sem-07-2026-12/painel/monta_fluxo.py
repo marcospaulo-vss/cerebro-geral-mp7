@@ -53,6 +53,9 @@ def copias():
     F=open(P+'/pecas/fonte/faltam3/f21.py').read(); n2={'OI':'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'}; exec(F[F.index('PECA = {'):F.index('EMAIL_SLUG = ')],n2)
     for k,cid in (('api-60','F2-API'),('api-61','F1-API')): p=n2['PECA'][k]; c[cid]={'texto':p[5],'img':G+p[4],'botoes':[['','Ver mais informações'],['','Sair']],'falta':''}
     for cid,(arq,txt) in n2['PECAS_GRUPO'].items(): c[cid]={'texto':txt,'img':G+arq.replace('.mp4','.jpg'),'video':G+arq,'falta':''}
+    # CPL 1 · É hoje (07/12): grupo G016 e API A031 (template noite_hoje_u1); e-mail E013 vem de disparos_email.py
+    c['G016']={'texto':open(P+'/pecas/fonte/live1/grupo_hoje.txt').read().strip(),'img':G+'sem_07_cpl1_hoje_grupo.jpg','falta':''}
+    c['A031']={'texto':'Olá, {{1}}. Aqui é a Dra. Elaine Montenegro.\n\nAviso da sua inscrição: hoje, às 19h30 (horário de Brasília), é a 1ª noite do Seminário de Estruturação Patrimonial da Família, ao vivo no YouTube.\n\nO link de acesso está no botão abaixo.','img':G+'sem_07_cpl1_hoje_api.jpg','botoes':[['','Acessar']],'falta':''}
     Fe=open(P+'/pecas/fonte/faltam3/email_f3.py').read(); exec(Fe[Fe.index("E.P['E092'] ="):Fe.index('CODIGO = ')],{'E':m})
     c['E092']={'assunto':m.P['E092'][4],'pre':m.P['E092'][5],'bot':m.P['E092'][6],'falta':'','obs':'Botão leva ao grupo do Seminário','html':m.corpo('E092')}
     return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
