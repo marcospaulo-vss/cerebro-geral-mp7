@@ -23,7 +23,10 @@ if modo == '--contar':
 elif modo == '--preparar':
     a = ns['alvo'](COD)[0]; N = nomes(); json.dump({'t': time.time(), 'a': a, 'n': {x: N.get(x, '') for x in a}}, open(LISTA, 'w')); print(ID, 'lista', len(a))
 elif modo == '--teste':
-    print(ID, ns['enviar']([msg(ns['TESTE'], 'Marcos', f"teste-{ns['TAG']}-{COD}")], f"teste-{ns['TAG']}-{COD}-{int(time.time())}"))
+    # 07/12 (Marcos): o teste vai também para os números de ~/.config/infobip/teste_extra (Arthur Galvão); número fora do repo
+    EX = os.path.expanduser('~/.config/infobip/teste_extra'); extra = [x.strip() for x in open(EX)] if os.path.exists(EX) else []
+    print(ID, ns['enviar']([msg(ns['TESTE'], 'Marcos', f"teste-{ns['TAG']}-{COD}")] + [msg(x, 'Arthur', f"teste-{ns['TAG']}-{COD}") for x in extra if x], f"teste-{ns['TAG']}-{COD}-{int(time.time())}"))
+    if '--so-extra' in sys.argv[2:]: pass
 elif modo == '--envio':
     assert not os.path.exists(LS + 'PAUSADO'), 'PAUSADO'
     L = json.load(open(LISTA)) if os.path.exists(LISTA) and time.time() - json.load(open(LISTA))['t'] < 1200 else None
