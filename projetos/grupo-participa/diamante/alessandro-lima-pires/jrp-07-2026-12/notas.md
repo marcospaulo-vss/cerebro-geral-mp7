@@ -77,3 +77,4 @@ atualizado: 2026-12-07
 | 07/12 15h36 | E-mail | Campanha 112 "É hoje" (13h): 627 e-mails, 18 aberturas | ENVIADO |
 | 07/12 15h36 | Grupo | "É hoje" das 13h saiu no atual e nos antigos (conferido no SendFlow). Vídeo do dia (14h) não saiu: sem o arquivo do Alessandro. Artes novas no molde do Seminário da Elaine (ao vivo e hoje 19h30) em teste no ALP - NOV, aguardando ok para trocar nas peças das 18h30 e 19h30 | ENVIADO / NÃO ENVIADO / TESTE |
 | 07/12 16h00 | Grupo | Vídeo do dia fora do plano por decisão do MP: sem vídeo, só mensagem | FORA DO PLANO |
+| 07/12 16h20 | Planilha | Mensageria do CPL em 4 abas (API, GRUPO, E-MAIL, LIGAÇÃO): status com menu (PROGRAMADO, AGENDADO, ENVIADO, NÃO ENVIADO, CANCELADO) e cores; nomes prontos na API (12h00 corrigido); linha do vídeo removida; LIGAÇÃO sem ligação programada | OK |
