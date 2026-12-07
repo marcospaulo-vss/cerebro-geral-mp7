@@ -50,6 +50,9 @@ for cod, nome, txt, rot in list(TPL):
         novo = nome.rsplit('_', 1)[0] + '_img1'; IMG[novo] = URLS[BASE_IMG[nome]]; TPL.append((cod, novo, txt, rot))
         # _img2 (07/12): igual à _img1, mas o botão passa pelo Switchy (o.holdingtotal.com.br/<slug>) para medir clique
         novo2 = nome.rsplit('_', 1)[0] + '_img2'; IMG[novo2] = URLS[BASE_IMG[nome]]; TPL.append((cod, novo2, txt, rot or 'Área de membros'))
+# 07/12 16h: carrinho_img2 voltou MARKETING (as outras _img2 passaram). _img3: mesmo texto, botão "Ver meu pedido", link medido.
+for cod, nome, txt, rot in list(TPL):
+    if nome == 'ht34_rec_carrinho_u3': IMG['ht34_rec_carrinho_img3'] = URLS['carrinho']; TPL.append((cod, 'ht34_rec_carrinho_img3', txt.replace('*Finalizar pagamento*', '*Ver meu pedido*'), 'Ver meu pedido'))
 SW = 'https://o.holdingtotal.com.br/'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.dont_write_bytecode = True
 from links_recuperacao import LINKS
@@ -76,7 +79,7 @@ if __name__ == '__main__':
     for cod, nome, txt, rot in TPL:
         if nome not in ja and '--status' not in sys.argv:
             corpo = {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY',
-                     'structure': {'body': {'text': txt, 'examples': ['Maria']}, 'buttons': (botoes2 if nome.endswith('_img2') else botoes)(cod, rot), 'type': 'TEXT'}}
+                     'structure': {'body': {'text': txt, 'examples': ['Maria']}, 'buttons': (botoes2 if nome.endswith(('_img2', '_img3')) else botoes)(cod, rot), 'type': 'TEXT'}}
             if nome in IMG: corpo['structure'].update(header={'format': 'IMAGE', 'example': IMG[nome]}, type='MEDIA')
             try: d = req(f'{IB}/whatsapp/2/senders/{FROM}/templates', corpo); print(cod, nome, 'enviado:', d.get('status'), d.get('category'))
             except urllib.error.HTTPError as e: print(cod, nome, 'ERRO', e.code, e.read().decode()[:400])

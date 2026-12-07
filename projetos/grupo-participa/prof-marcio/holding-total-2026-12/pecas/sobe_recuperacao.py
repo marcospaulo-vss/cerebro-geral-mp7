@@ -36,8 +36,9 @@ from links_recuperacao import LINKS   # 07/12: _img2 = imagem + botão pelo Swit
 IMAGEM, BOTAO = {}, {}
 ok = lambda t: t.get('status') == 'APPROVED' and t.get('category') == 'UTILITY'
 for e, v in list(EV.items()):
-    raiz = v[1].rsplit('_', 1)[0]; t2, t1 = TPLS.get(raiz + '_img2', {}), TPLS.get(raiz + '_img1', {})
-    if ok(t2): EV[e] = (v[0], raiz + '_img2') + v[2:]; IMAGEM[e] = URLS[IMG_DE[e]]; BOTAO[e] = LINKS[e][1]
+    raiz = v[1].rsplit('_', 1)[0]; t3, t2, t1 = TPLS.get(raiz + '_img3', {}), TPLS.get(raiz + '_img2', {}), TPLS.get(raiz + '_img1', {})
+    if ok(t3): EV[e] = (v[0], raiz + '_img3') + v[2:]; IMAGEM[e] = URLS[IMG_DE[e]]; BOTAO[e] = LINKS[e][1]
+    elif ok(t2): EV[e] = (v[0], raiz + '_img2') + v[2:]; IMAGEM[e] = URLS[IMG_DE[e]]; BOTAO[e] = LINKS[e][1]
     elif ok(t1): EV[e] = (v[0], raiz + '_img1') + v[2:]; IMAGEM[e] = URLS[IMG_DE[e]]
     print(f'{e:11} {EV[e][1]:30}', 'imagem + clique medido' if e in BOTAO else 'imagem' if e in IMAGEM else 'só texto',
           f'(img2 {t2.get("status", "-")} {t2.get("category", "")}, img1 {t1.get("status", "-")} {t1.get("category", "")})')

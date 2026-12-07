@@ -68,7 +68,7 @@ tot.custo = Math.round(tot.custo * 100) / 100;
 const agora = new Date(Date.now() - 3 * 3600e3).toISOString().replace('T', ' ').slice(5, 16);
 // 5) planilha: K enviados, L entregues, M lidos (vazio), N cliques, O custo
 const dados = lista.map((o) => ({ range: `'${o.aba}'!K${o.linha}:O${o.linha}`, values: [[o.env, o.ent, '', o.cli == null ? '' : o.cli, o.custo]] }));
-return [{ json: { chave: 'recht', valor: JSON.stringify({ lista, tot, agora }), quando: String(Date.now()), ponte: { op: 'valores', id: '%s', dados } } }];
+return [{ json: { chave: 'recht', valor: JSON.stringify({ lista, tot, agora }), quando: String(Date.now()), linhas: dados.map((x) => ({ op: 'gravar', id: '%s', intervalo: x.range, valores: x.values })) } }];
 """ % (json.dumps(CFG, ensure_ascii=False), MENS)
 
 QL = '{links(where:{id:{_in:%s}}){id clicks}}' % json.dumps([c['slug'] for c in CFG.values()])
@@ -87,12 +87,13 @@ nos = [
         'columns': {'mappingMode': 'defineBelow', 'value': {k: '={{ $json.%s }}' % k for k in ('chave', 'valor', 'quando')}, 'matchingColumns': [],
                     'schema': [{'id': k, 'displayName': k, 'required': False, 'defaultMatch': False, 'display': True, 'type': 'string', 'canBeUsedToMatch': True} for k in ('chave', 'valor', 'quando')]}, 'options': {}}),
     no(8, 'Gravar na planilha', 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True,
-        'specifyBody': 'json', 'jsonBody': "={{ JSON.stringify($('Somar').first().json.ponte) }}", 'options': {'timeout': 120000}}, credentials=PC, onError='continueRegularOutput'),
+        'specifyBody': 'json', 'jsonBody': "={{ JSON.stringify($json) }}", 'options': {'timeout': 120000}}, credentials=PC, onError='continueRegularOutput'),
+    no(9, 'Linhas da planilha', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': "return $('Somar').first().json.linhas.map((x) => ({ json: x }));"}),
 ]
 L = lambda b: [[{'node': b, 'type': 'main', 'index': 0}]]
 con = {'A cada 15 minutos': {'main': L('Enviados')}, 'Enviados': {'main': L('Compradores')}, 'Compradores': {'main': L('Dias e eventos')},
        'Dias e eventos': {'main': L('Log da Infobip')}, 'Log da Infobip': {'main': L('Cliques do Switchy')}, 'Cliques do Switchy': {'main': L('Somar')},
-       'Somar': {'main': L('Guardar no painel')}, 'Guardar no painel': {'main': L('Gravar na planilha')}}
+       'Somar': {'main': L('Guardar no painel')}, 'Guardar no painel': {'main': L('Linhas da planilha')}, 'Linhas da planilha': {'main': L('Gravar na planilha')}}
 S = {'executionOrder': 'v1', 'timezone': 'America/Sao_Paulo'}
 ja = {x['name']: x['id'] for x in api('GET', '/workflows?limit=250')['data']}
 bd = {'name': FLUXO, 'nodes': nos, 'connections': con, 'settings': S}
