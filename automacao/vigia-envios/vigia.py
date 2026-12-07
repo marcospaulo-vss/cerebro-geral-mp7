@@ -38,6 +38,9 @@ def iso(s):
     try: return dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
     except Exception: return None
 def num(s):
+    # número do Python vem com ponto decimal (1323.28) e 0 é falso: tratar antes do texto da planilha ("R$ 1.323,28")
+    if isinstance(s, bool): return None
+    if isinstance(s, (int, float)): return float(s)
     s = str(s or '').strip().replace('R$', '').replace('%', '').strip()
     if not s: return None
     try: return float(s.replace('.', '').replace(',', '.')) if re.fullmatch(r'-?[\d.]+(,\d+)?', s) else float(s)
@@ -427,7 +430,11 @@ def aba_vigia(sid, p, vistos, contas, usadas):
         ponte('copiar_aba', sid, origem=sid, aba='LEIA-ME', nome='VIGIA'); ponte('limpar', sid, intervalo='VIGIA!A1:Z500')
     linhas = [[f'👁 VIGIA DE ENVIOS · {p["nome"]}'] + [''] * 15,
               [f'Atualizado sozinho a cada 15 min. Última conferência: {br(AGORA)}. Grupo: SendFlow · E-mail: ActiveCampaign · API: Infobip (custo real do log, lido em até 48 h) · Cliques: Switchy.'] + [''] * 15,
-              [''] * 16, ['CONTAS DO SENDFLOW', 'SITUAÇÃO', 'DESDE', 'MOTIVO', 'USADA NESTE PROJETO'] + [''] * 11]
+              # sinal de vida (fórmula: nomes em inglês e ponto e vírgula, testado pela ponte): a planilha recalcula AGORA() a cada minuto; se o vigia parar (Mac desligado, erro), vira vermelho sozinho
+              [f'=IF(NOW()-DATE({AGORA:%Y};{AGORA.month};{AGORA.day})-TIME({AGORA.hour};{AGORA.minute};0)>40/1440;'
+               f'"🔴 VIGIA PARADO desde {br(AGORA)}: a planilha não está sendo conferida. Ligue o Mac ou me chame no Claude.";'
+               f'"🟢 VIGIA NO AR · última conferência {br(AGORA)}")'] + [''] * 15,
+              ['CONTAS DO SENDFLOW', 'SITUAÇÃO', 'DESDE', 'MOTIVO', 'USADA NESTE PROJETO'] + [''] * 11]
     for c in sorted(contas, key=lambda x: (x['st'] == 'CONECTADO', x['nome'])):
         linhas.append([c['nome'], c['st'], c['quando'] if c['st'] != 'CONECTADO' else '', c['motivo'] if c['st'] != 'CONECTADO' else '',
                        'SIM' if c['id'] in usadas else ''] + [''] * 11)
