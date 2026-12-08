@@ -94,7 +94,7 @@ if __name__ == '__main__':
         q = a[a.index('--criar') + 1] + ':00'
         if 'camp' in S: print('já existe', S['camp']); sys.exit()
         d = {'type': 'split', 'name': '[holding-total-2026-12] E-MAIL · VÍDEO CREDOR E QUOTAS · A/B por lote (email-yt-01)', 'sdate': q, 'status': '1', 'public': '0',
-             'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'splittype': 'read', 'splitoffset': str(ESPERA), 'splitoffsettype': 'hour',
+             'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'split_type': 'read', 'split_offset': str(ESPERA), 'split_offset_type': 'hour',
              f"m[{msg('A')}]": str(LOTE), f"m[{msg('B')}]": str(LOTE)}
         for l in LISTAS.values(): d[f'p[{l}]'] = l
         r = v1('campaign_create', d); print(r); S['camp'] = r.get('id'); salva()
