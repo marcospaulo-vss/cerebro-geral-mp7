@@ -32,3 +32,11 @@ if a[0] == 'links':
         except Exception as e: print(s, 'erro', e)
 elif a[0] == 'teste':
     print(a[1], rq('actions/send-messages', {'releaseId': 'JdyS5RoWxQk57twFG9Im', 'accountsFrom': 'accounts', 'accounts': ['vVoude95IiyDikOvb9fI'], 'to': {'type': 'groups', 'ids': ['120363409772085182']}, 'data': {'messages': P[a[1]]}}).get('id'))
+elif a[0] == 'enviar':  # grupos atuais do Seminário pelo 6247 (o mesmo do teste, com a foto da Dra. Elaine); log em ~/.local/share/sem-07/noite2/grupo.json
+    G = ['120363413175419598', '120363434308584964', '120363412733832542', '120363431884080864', '120363434218607234']
+    LOG = os.path.expanduser('~/.local/share/sem-07/noite2/grupo.json'); R = json.load(open(LOG)) if os.path.exists(LOG) else {}
+    if a[1] in R: print('já saiu', R[a[1]]); sys.exit()
+    b = {'releaseId': '5cA6PdsKDaji6deogBmc', 'accountsFrom': 'accounts', 'accounts': ['vVoude95IiyDikOvb9fI'], 'to': {'type': 'groups', 'ids': G}, 'data': {'messages': P[a[1]]},
+         'options': {'shippingSpeed': 'custom', 'customShippingSpeed': {'min': 15, 'max': 30}}}
+    if len(a) > 2: b['scheduledTo'] = a[2]
+    i = rq('actions/send-messages', b).get('id'); R[a[1]] = {'acao': i, 'quando': a[2] if len(a) > 2 else time.strftime('%H:%M')}; json.dump(R, open(LOG, 'w')); print(a[1], i)
