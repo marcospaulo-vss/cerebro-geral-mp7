@@ -12,10 +12,10 @@ CSS = A.CSS + '''
  box-shadow:0 2cqw 5cqw rgba(0,0,0,.45);background-image:repeating-linear-gradient(#fbf7ee 0 8.2cqw,#c9d7e6 8.2cqw 8.4cqw);background-position:0 5cqw}
 .folha:before{content:"";position:absolute;left:10cqw;top:0;bottom:0;width:.3cqw;background:#e8a7a0}
 .mao{font-family:"Caveat",cursive;color:#1f3a63;font-size:7.2cqw;line-height:8.4cqw;position:absolute;left:13cqw;right:4cqw;white-space:nowrap}
-.mao.l{clip-path:inset(0 100% 0 0);animation:esc .9s linear forwards}
+.mao.l{clip-path:inset(0 100% 0 0);animation:esc 1.4s linear forwards}
 .mao .r{color:#c4511a}.mao .ex{font-size:4.6cqw;color:#7a8794}
 .risco{position:absolute;left:13cqw;height:.5cqw;background:#1f3a63;width:0;animation:ris .4s ease-out forwards}
-.circ{position:absolute;border:.6cqw solid #ee7d31;border-radius:50%;opacity:0;animation:ap .4s ease-out forwards}
+.circ{position:absolute;border:.6cqw solid #ee7d31;border-radius:50%;opacity:0;animation:ap .6s ease-out forwards}
 @keyframes esc{to{clip-path:inset(0 0 0 0)}}@keyframes ris{to{width:58cqw}}
 .topo{position:absolute;left:9cqw;right:20cqw;top:7cqw;color:#fff;font-size:6.6cqw;line-height:1.1;letter-spacing:-.02em}
 '''
@@ -24,20 +24,20 @@ def papel():
     return ('<div class="art q5 gif" style="background:#141c26"><div class="pp"></div><img class="simb" src="' + A.SIMB + '">'
             '<div class="topo ln" style="animation-delay:.1s">Antes das 19h30, <span class="o">faça a conta no papel.</span></div>'
             '<div class="folha">'
-            + L(.6, 4.6, 'Tudo no meu nome:')
-            + L(1.2, 13, '<b>R$ 1.000.000</b> <span class="ex">(exemplo)</span>')
-            + L(2.0, 29.8, '× 0,15 = <b><span data-ate="150000" data-t0="2700">R$ 0</span></b>')
-            + L(2.6, 38.2, '<span class="ex">↳ custo do inventário</span>')
-            + L(3.3, 55, '× 0,44 = <b class="r"><span data-ate="440000" data-t0="4100">R$ 0</span></b>')
-            + L(3.9, 63.4, '<span class="ex">↳ vendendo às pressas</span>')
-            + '<div class="circ" style="left:34cqw;top:52.5cqw;width:38cqw;height:13cqw;animation-delay:5.2s"></div>'
-            + L(5.5, 76.6, 'Guarde para as <b class="r">19h30!</b>')
+            + L(.8, 4.6, 'Tudo no meu nome:')
+            + L(2.4, 13, '<b>R$ 1.000.000</b> <span class="ex">(exemplo)</span>')
+            + L(4.4, 29.8, '× 0,15 = <b><span data-ate="150000" data-t0="5600">R$ 0</span></b>')
+            + L(7.2, 38.2, '<span class="ex">↳ custo do inventário</span>')
+            + L(9.0, 55, '× 0,44 = <b class="r"><span data-ate="440000" data-t0="10200">R$ 0</span></b>')
+            + L(12.6, 63.4, '<span class="ex">↳ vendendo às pressas</span>')
+            + '<div class="circ" style="left:34cqw;top:52.5cqw;width:38cqw;height:13cqw;animation-delay:14.4s"></div>'
+            + L(15.4, 76.6, 'Guarde para as <b class="r">19h30!</b>')
             + '</div>' + A.ROD + '</div>')
-JS = '''window.quadro=t=>{document.querySelectorAll("[data-ate]").forEach(n=>{let f=Math.max(0,Math.min((t-+n.dataset.t0)/1100,1));
+JS = '''window.quadro=t=>{document.querySelectorAll("[data-ate]").forEach(n=>{let f=Math.max(0,Math.min((t-+n.dataset.t0)/1800,1));
 n.textContent="R$ "+Math.round(+n.dataset.ate*(1-Math.pow(1-f,3))).toLocaleString("pt-BR")})}'''
 DOC = ('<!doctype html><html><head><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">'
        f'<style>{CSS}</style></head><body>{papel()}<script>{JS}</script></body></html>')
-FPS, SEG = 15, 7.5
+FPS, SEG = 12, 21.0
 with A.sync_playwright() as p:
     b = p.chromium.launch(executable_path=A.CH); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
     pg.set_content(DOC); pg.wait_for_timeout(2500)
