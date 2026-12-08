@@ -274,3 +274,4 @@ atualizado: 2026-11-25
 | 08/12 12h47 | E-MAIL | E-mail E016 É hoje (email-52) ENVIADO 12h47 para inscritos (lista 732), botão direto na live 2 (hoje-a-segunda-noite-e); teste para marcospaulo@ antes | ENVIADO | |
 | 08/12 15h05 | GRUPO / GRUPO ANTIGO | Exercício no papel: GIF v3 (papel escrito à mão, lento; v1 cartão azul reprovada) ENVIADO 15h03 nos grupos atuais #2 #3 #4 #9 pelo 0541 (GRUPO 48) e 15h05 nos 47 grupos antigos da Dra. Elaine pelo 0541 em 5 ações, link -ga (GRUPO 194). Grupos antigos do Prof. Marcio (114) não receberam | ENVIADO | R$ 0 |
 | 08/12 15h10 | GRUPO ANTIGO | Exercício no papel (GIF v3) nos 114 grupos antigos do Prof. Marcio a partir das 15h08: 6247 (78), 6536 (27), 1410 (9), link -gm (GRUPO 195). Elaine 47 grupos pelo 0541 (GRUPO 194) | ENVIADO | R$ 0 |
+| 08/12 15h20 | LIGAÇÃO | Áudios das ligações CPL 2 e 3: tarefa no ClickUp para o Ramon (17tya5159tz, urgente) + Slack; prazo 17h30 de cada dia. LIGAÇÃO 11 e 15 | REVISÃO | — |
