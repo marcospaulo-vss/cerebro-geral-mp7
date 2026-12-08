@@ -138,7 +138,10 @@ def texto_api(i, nome='{{1}}', reserva=False):
 EMAIL = {'E017': ('18:30', 'falta-1-hora-n2-e'), 'E018': ('19:30', 'comecou-n2-e'), 'E037': ('19:50', 'ainda-da-tempo-n2-e'), 'E038': ('20:15', 'cade-voce-n2-e')}
 
 def central(slug): return 'resumo-' + slug
-def texto_grupo(i): s = GRUPO[i][1]; return GRUPO[i][2].replace('{L3}', L(s)).replace('{L}', L(s)).replace('{C}', L(central(s)))
+def texto_grupo(i):
+    # ordem do Marcos 08/12 20h: resumo só uma vez; daqui em diante só o link do ao vivo (sem linha {C})
+    s = GRUPO[i][1]; t = '\n'.join(l for l in GRUPO[i][2].split('\n') if '{C}' not in l).replace(' Mande a central agora para quem decide com você.', '')
+    return t.replace('{L3}', L(s)).replace('{L}', L(s))
 SLUGS = {}
 for k, v in GRUPO.items(): SLUGS[v[1]] = LIVE3 if k == 'G047' else LIVE2; SLUGS[central(v[1])] = CENTRAL
 for v in API.values(): SLUGS[v[4]] = LIVE2; SLUGS[central(v[4])] = CENTRAL

@@ -1,4 +1,4 @@
-"""API da 2ª noite (08/12) por base: B1 assistiu ontem (presentes_u1), B2 inscrito ausente (ausentes_u2), B3 MQL Rio não inscrito (convite_u3).
+"""API da 2ª noite (08/12) por base: B1 assistiu ontem (presentes_u1), B2 inscrito ausente (ausentes_u2), B3 MQL Rio não inscrito (convite_u3); B3AV o mesmo B3 de novo durante a live, botão → live.
 Uso: python3 -I noite2/api_n2.py links | teste [B1 B2 B3]. Teste vai para o 1203 (Marcos) e ~/.config/infobip/teste_extra (Arthur)."""
 import os, sys, json, time, urllib.request, urllib.error
 ler = lambda f: open(os.path.expanduser(f)).read().strip()
@@ -8,7 +8,9 @@ LIVE2 = 'https://youtube.com/live/8Ovc6KrWNfw'; CENTRAL = 'https://guardioesdole
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/1c89371002c9c25152b83e65431d2ef5/raw/sem_07_n2_{}_api.jpg'
 B = {'B1': ('sem_07_2026_12_n2_presentes_u1', 'a-continuacao-de-ontem-ap', LIVE2, 'presentes'),
      'B2': ('sem_07_2026_12_n2_ausentes_u2', 'ainda-da-tempo-hoje-ap', LIVE2, 'ausentes'),
-     'B3': ('sem_07_2026_12_n2_convite_u3', 'como-evitar-o-inventario-ap', CENTRAL, 'convite')}
+     'B3': ('sem_07_2026_12_n2_convite_u3', 'como-evitar-o-inventario-ap', CENTRAL, 'convite'),
+     # ordem do Marcos 19h58: MQL Rio de novo durante a live, botão direto para a live
+     'B3AV': ('sem_07_2026_12_n2_convite_u3', 'esta-no-ar-agora-ap', LIVE2, 'convite')}
 def post(u, b, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, json.dumps(b).encode(), h), timeout=90))
 def msg(k, to, nome, cb):
     tpl, slug, _, img = B[k]
@@ -33,7 +35,7 @@ elif modo == 'enviar':
     D = os.path.dirname(os.path.abspath(__file__)); F = open(os.path.join(D, '..', 'faltam3', 'f21.py')).read(); a0 = sys.argv; sys.argv = ['x', '--nada']; ns = {'__name__': 'f21'}; ns['ns'] = ns
     exec(F[:F.index("modo = sys.argv[1]")], ns); sys.argv = a0; ins = set(ns['alvo']('noite2-envio')[0])
     V = json.load(open(W + 'noite2/bases_victor.json')); v12 = {x['to'] for x in V['b1'] + V['b2']}
-    L = {'B1': V['b1'], 'B2': V['b2'] + [{'to': t, 'n': ''} for t in sorted(ins - v12)], 'B3': [x for x in V['b3'] if x['to'] not in ins and x['to'] not in v12]}
+    L = {'B1': V['b1'], 'B2': V['b2'] + [{'to': t, 'n': ''} for t in sorted(ins - v12)], 'B3': [x for x in V['b3'] if x['to'] not in ins and x['to'] not in v12]}; L['B3AV'] = L['B3']
     vistos = set()
     for k in ks:
         cb = f'{TAG}-n2-{k}'

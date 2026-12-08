@@ -8,7 +8,8 @@ ID, modo = sys.argv[1], sys.argv[2]; extra_args = sys.argv[3:]; sys.argv = ['x',
 HORA, COD, TNOVO, TRES, SLUG, _ = P.API[ID]; LS = os.path.expanduser('~/.local/share/sem-07/'); LISTA = f'{LS}noite2-{COD}.lista.json'
 TODOS = {t['name']: t for t in ns['get'](f"{ns['IB']}/whatsapp/2/senders/{ns['FROM']}/templates", ns['H'])['templates']}
 ok = lambda n: n in TODOS and TODOS[n]['status'] == 'APPROVED' and TODOS[n]['category'] == 'UTILITY'
-NOVO = ok(TNOVO) and '--reserva' not in extra_args; TPL = TNOVO if NOVO else TRES
+# ordem do Marcos 08/12 20h: resumo só uma vez; a partir do A040 vai o reserva (1 botão, só a live)
+NOVO = ok(TNOVO) and '--reserva' not in extra_args and ID not in ('A040',); TPL = TNOVO if NOVO else TRES
 assert ok(TPL), (TPL, TODOS.get(TPL, {}).get('status'), TODOS.get(TPL, {}).get('category'))
 def nomes():
     r = json.loads(ns['subprocess'].run(['python3', '-I', 'automacao/planilha-local/planilha.py', 'ler', '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', 'Leads!A2:L3000'], capture_output=True, text=True).stdout)['r']
