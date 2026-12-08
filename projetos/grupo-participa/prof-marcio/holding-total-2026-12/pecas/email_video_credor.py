@@ -13,6 +13,7 @@ THUMB = 'https://i.ytimg.com/vi/X7hRwAwIRls/maxresdefault.jpg'
 PRE = 'As 4 portas que a cláusula não fecha (e que quase ninguém explica ao cliente).'
 ASSUNTO = {'A': 'A quota doada com impenhorabilidade foi penhorada. Como?',
            'B': 'O que acontece se o credor vier atrás das quotas?'}
+TESTE_PARA = ['marcospaulo@advmais.com', 'arthur@advmais.com']  # testes vão também para o Arthur (pedido do Marcos, 08/12)
 LOTE, ESPERA = 15, 2  # % para A e para B no lote 1; horas até escolher o vencedor (aberturas)
 P = ['%IF !empty($FIRSTNAME)%%FIRSTNAME%%ELSE%Olá%/IF%, imagine a cena.',
      'O seu cliente fez tudo certo: montou a holding, doou as quotas aos filhos e gravou a doação com cláusula de impenhorabilidade. Saiu do escritório tranquilo, achando que o patrimônio da família estava protegido.',
@@ -86,8 +87,9 @@ if __name__ == '__main__':
             m = msg(v); l = list(LISTAS.values())[0]
             if 'teste_' + v not in S:
                 S['teste_' + v] = v1('campaign_create', {'type': 'single', 'name': f'[holding-total-2026-12] E-MAIL · VÍDEO CREDOR · {v} · TESTE v2', 'status': '0', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': '2026-12-31 23:59:00', f'p[{l}]': l, f'm[{m}]': '100'})['id']; salva()
-            r = v1('campaign_send', {'email': 'marcospaulo@advmais.com', 'campaignid': S['teste_' + v], 'messageid': m, 'type': 'mime', 'action': 'test'})
-            print('teste', v, ASSUNTO[v], '->', r.get('result_message'))
+            for e in (a[a.index('--para') + 1].split(',') if '--para' in a else TESTE_PARA):
+                r = v1('campaign_send', {'email': e, 'campaignid': S['teste_' + v], 'messageid': m, 'type': 'mime', 'action': 'test'})
+                print('teste', v, ASSUNTO[v], '->', e, r.get('result_message'))
     if '--criar' in a:
         q = a[a.index('--criar') + 1] + ':00'
         if 'camp' in S: print('já existe', S['camp']); sys.exit()
