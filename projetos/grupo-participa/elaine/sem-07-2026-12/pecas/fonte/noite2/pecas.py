@@ -46,7 +46,7 @@ GRUPO = {
 'G037': ('19:00', 'sala-aberta-n2-g',
  "*A sala está aberta. Faltam 30 minutos.*\nHoje eu respondo à pergunta que todo pai e toda mãe me fazem: se eu organizar, perco o controle?\n\n"
  + V + "\n\n"
- "TV ou computador, papel e caneta, e quem decide com você do lado.\n\n"
+ "Assista pela TV ou computador, tenha papel e caneta por perto e esteja com quem decide com você do lado.\n\n"
  "💬 Já entrou? Escreva no chat VOLTEI ou NOVO e a sua cidade."),
 'G039': ('19:30', 'comecou-n2-g',
  "*Começou. A 2ª noite está no ar.*\nOntem, o tamanho do problema. Hoje, o tamanho da solução.\n\n"
@@ -59,7 +59,7 @@ GRUPO = {
  "Agora eu relembro o caso do Rafael: filho único, um apartamento só, e 44% do que os pais construíram foi embora no inventário. Daqui a pouco é a sua vez de fazer a conta.\n\n"
  "💬 Escreva #GRATIDÃO no chat para as famílias que tornaram este Seminário gratuito."),
 'G041': ('19:50', 'numero-da-familia-n2-g',
- "*Pegue o papel: agora é o número da sua família.*\nSome tudo o que está no seu nome pelo valor de mercado e multiplique por 15%. Um patrimônio de R$ 3 milhões dá perto de R$ 450 mil.\n\n"
+ "*Pegue o papel: agora vamos calcular o número da sua família.*\nSome tudo o que está no seu nome pelo valor de mercado e multiplique por 15%. Um patrimônio de R$ 3 milhões dá perto de R$ 450 mil.\n\n"
  + V + "\n\n"
  "É mais ou menos o que os seus filhos precisariam ter em dinheiro, na mão, só para passar para o nome deles o que já é da família.\n\n"
  "💬 Seus filhos teriam esse dinheiro hoje, sem vender nada? Responda SIM ou NÃO no chat. Não precisa dizer o número."),
@@ -99,9 +99,9 @@ ARTE_GRUPO = {  # arte (modelos aprovados de noite1/artes3.py)
 'G036': ('foto', dict(f='elaine_escritorio_escuro', fr='Falta 1 hora.', g='Hoje sai o número da sua família.', cd=3600, cdr='Começa em')),
 'G037': ('cartaz', dict(f='elaine_estudio_sorriso_1', hj='HOJE', nn='2ª NOITE · A SALA ABRIU', cc='Se eu organizar, <i>perco o controle?</i>', cd=1800, cdr='Começa em')),
 'G039': ('aovivo', dict(f='elaine_sala_blazer_azul', dia='Terça-feira, 8 de dezembro', hr='19:30', a='2ª noite do Seminário:', b='como evitar o inventário.')),
-'G040': ('texto', dict(cor='branco', linhas=['"Ninguém tem falta', 'de tempo. Tem falta', '<span class="se">de prioridade."</span>'], p='O patrimônio espera. <b>A vida não espera.</b>')),
+'G040': ('texto', dict(cor='branco', linhas=['"Ninguém tem falta', 'de tempo. Tem falta', '<span class="se">de prioridade."</span>'], p='O patrimônio espera, <b>a vida não.</b>', extra='<style>.art.txt .tt{left:8cqw!important;right:8cqw!important;top:50%!important;transform:translateY(-58%);text-align:center}</style>')),  # Ana 08/12: texto centralizado e 'O patrimônio espera, a vida não.'
 'G041': ('conta', dict(cor='laranja', linhas=['O número da sua família:', '<b>tudo o que está no seu nome × 15%</b>'], p='Seus filhos teriam esse dinheiro <b>hoje, sem vender nada?</b>', ny=50, py=78)),
-'G042': ('texto', dict(cor='azul', linhas=['Uma empresa', 'que não faz nada.', '<span class="o">O cofre da sua família.</span>'], p='As chaves <b>continuam com você.</b>')),
+'G042': ('texto', dict(cor='azul', linhas=['Uma empresa', 'que não faz nada.', '<span class="o">O cofre da sua família.</span>'], p='As chaves <b>continuam com você.</b>', extra='<style>.art.txt .tt{left:8cqw!important;right:8cqw!important;top:50%!important;transform:translateY(-58%);text-align:center}</style>')),  # Ana 08/12: texto mais alinhado, centralizado
 'G043': ('cartao', dict(f='elaine_escritorio_escuro', a='O que o cofre <span class="o">garante.</span>', p='Alguns dos 10 elementos de hoje:', itens=['Filhos não vendem sem você', 'Fora da separação dos filhos', 'Fora das dívidas dos filhos', 'Genro e nora não herdam'])),
 'G044': ('conta', dict(cor='azul', linhas=['A conta do Rafael', '<span class="o">feita do outro jeito:</span>'], ate=94, suf='%', nitido=1, nfs=34, ny=36, ncor='#ee7d31', p='de economia. E <b>perda patrimonial zero.</b>', py=80)),
 'G045': ('foto', dict(f='elaine_estudio_sorriso_3', fr='"Um imóvel só, um filho só.', g='Serve para mim?"', cta='Respondo agora · <i>link abaixo</i>')),
@@ -144,6 +144,7 @@ for k, v in GRUPO.items(): SLUGS[v[1]] = LIVE3 if k == 'G047' else LIVE2; SLUGS[
 for v in API.values(): SLUGS[v[4]] = LIVE2; SLUGS[central(v[4])] = CENTRAL
 for v in EMAIL.values(): SLUGS[v[1]] = LIVE2; SLUGS[central(v[1])] = CENTRAL
 GIST = 'https://gist.githubusercontent.com/marcospaulo-vss/1c89371002c9c25152b83e65431d2ef5/raw/'
-def nome_arq(i): return f'sem_07_n2_{i.lower()}'
+V2 = {'G040', 'G042'}  # artes refeitas com o ajuste da Ana (08/12 17h20)
+def nome_arq(i): return f'sem_07_n2_{i.lower()}' + ('_v2' if i in V2 else '')
 def url(i): return GIST + nome_arq(i) + '.jpg'
 def video(i): return GIST + nome_arq(i) + '.mp4' if i in GRUPO else None
