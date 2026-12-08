@@ -2,7 +2,7 @@
 // 1080x1080, foto grande do Alessandro, uma frase forte, um botão, logo embaixo. Pouco texto.
 // Foto e logo saem da thumb da live (1280x720). Cores do ALP: azul-marinho e dourado.
 // Uso: node gera-arte-alp.js <saida> <id> <aovivo|hoje> <thumb.jpg> '<json>'
-//   aovivo: selo, l1, l2[], sub, cta  ·  hoje: h1, h2, sub, rodape
+//   aovivo: selo, l1, l2[], sub, cta  ·  hoje: h1, h2, sub, rodape, card (fundo do card, outra thumb), logo (posição do logo)
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const [saida, id, tipo, thumb, cfg] = process.argv.slice(2);
 const c = JSON.parse(cfg || '{}');
@@ -31,10 +31,10 @@ const hoje = `<style>${css}
 .card{position:absolute;left:70px;top:60px;width:940px;height:520px;border-radius:14px;background:url(thumb.jpg) -1330px -10px/2316px 1303px no-repeat;border:2px solid rgba(233,185,73,.45)}
 .h{position:absolute;left:70px;right:60px;top:618px;font-weight:800;font-size:118px;letter-spacing:-.025em;line-height:1}
 .s{position:absolute;left:70px;right:60px;top:760px;font-size:50px;line-height:1.18;font-weight:500}
-</style><div class="card"><div style="position:absolute;inset:0;border-radius:14px;background:linear-gradient(90deg,#0d1426 0%,rgba(13,20,38,.6) 25%,rgba(13,20,38,0) 50%)"></div></div>
+</style><div class="card"${c.card ? ` style="background:url(thumb.jpg) ${c.card}"` : ''}><div style="position:absolute;inset:0;border-radius:14px;background:linear-gradient(90deg,#0d1426 0%,#0d1426 ${c.card ? 22 : 0}%,rgba(13,20,38,.6) ${c.card ? 38 : 25}%,rgba(13,20,38,0) ${c.card ? 55 : 50}%)"></div></div>
 <div class="h">${c.h1} <span class="g">${c.h2}</span></div>
 <div class="s">${c.sub}</div>
-<div class="logo" style="left:58px;top:960px"></div>
+<div class="logo" style="left:58px;top:960px;width:470px;border-radius:10px${c.logo ? ';background-position:' + c.logo : ''}"></div>
 <div style="position:absolute;right:70px;top:968px;text-align:right;font-weight:800;font-size:32px;line-height:1.1">${c.rodape || ''}</div>`;
 const html = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..800&display=swap" rel="stylesheet"></head><body>${{ aovivo, hoje }[tipo]}</body></html>`;
 const f = path.join(saida, id + '.html'); fs.writeFileSync(f, html);
