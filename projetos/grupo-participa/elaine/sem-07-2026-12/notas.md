@@ -283,3 +283,4 @@ atualizado: 2026-11-25
 | 08/12 19h55 | GRUPO ANTIGO | 6247 desconectou 18h39 e 1832 banido 18h31: antigos do Marcio 19h30 só 27 de 114 (6536); 87 do 6247 presos, 20h15 também. Atuais e Elaine (0541) normais. GRUPO 197–201 | NÃO ENVIADO | R$ 0 |
 | 08/12 19h50 | GRUPO ANTIGO | 6247 reconectado e de volta às 2 campanhas de antigos do Marcio (1832 banido fora); G039 Começou reenviado 19h49 nos 87 grupos (velocidade segura); 20h15 segue agendado. 1832 sem nada agendado. GRUPO 199/201 | ENVIADO | R$ 0 |
 | 08/12 20h02 | GRUPO / API / E-MAIL | Resumo retirado de tudo que faltava (ordem do Marcos: resumo só uma vez): grupos atuais G043–G047 e antigos 20:15 reagendados sem resumo; API A040 vai no reserva noite_ainda_u2 (1 botão); E038 sem o resumo. GRUPO 58–62/200–201, API 58, E-MAIL 38 | AGENDADO | R$ 0 |
+| 08/12 20h03 | API | A08 MQL Rio não inscrito ENVIADO 20h03 (live 2): 4.026 aceitos, convite_u3, botão → live, teste 19h56. API 101 | ENVIADO | R$ 322,08 |
