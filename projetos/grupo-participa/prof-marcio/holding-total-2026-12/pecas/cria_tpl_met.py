@@ -2,6 +2,7 @@
 Templates de Utilidade (7946) da API do Meteórico da base (Onda 3 HT34, grupo "Holding em 2027"). Reescritos em tom de aviso
 (regra: Marketing vira Utilidade), sem citar Holding Total, botão para sndflw.com/l/holding-2027-ap (link do grupo, medido no SendFlow).
 Cobrem as 6 mensagens do artefato do Arthur: convite (ter 18h), vídeo 2 (qua 12h), vídeo 3 (qui 12h), porta fechando (qui 21h e sex 7h).
+A fecha_u1 voltou como MARKETING (08/12 18h10); a fecha_u2 é a versão Utilidade (sem conteúdo nem promessa, só o prazo).
 Uso: python3 -I cria_tpl_met.py [--status]"""
 import json, os, sys, urllib.request, urllib.error
 D = os.path.expanduser('~/.config/infobip/')
@@ -14,6 +15,7 @@ TPL = {
  'holding_total_2026_12_met_convite_u1': f'Olá, {{{{1}}}}. Aviso referente ao seu cadastro de aluno: o seu acesso ao grupo fechado "Holding em 2027" está liberado.\n\nNo grupo estão os vídeos sobre as mudanças no modelo de três células. Na sexta, 11/12, às 9h, o Prof. Marcio explica lá o que mudou.\n\nO grupo fecha para novas entradas na sexta, 11/12, às 8h30. Toque em Entrar no grupo para acessar.',
  'holding_total_2026_12_met_video2_u1': f'Olá, {{{{1}}}}. Atualização sobre {G}: o vídeo 2, "O fisco mudou de comportamento", já está disponível.\n\nO grupo fecha para novas entradas na sexta, 11/12, às 8h30. Toque em Entrar no grupo para acessar.',
  'holding_total_2026_12_met_video3_u1': f'Olá, {{{{1}}}}. Atualização sobre {G}: o vídeo 3 já está disponível. Amanhã, 11/12, às 9h, o Prof. Marcio explica no grupo o que mudou no modelo de três células.\n\nO grupo fecha para novas entradas amanhã, às 8h30. Toque em Entrar no grupo para acessar.',
+ 'holding_total_2026_12_met_fecha_u2': f'Olá, {{{{1}}}}. Informação sobre o seu acesso de aluno ao grupo "Holding em 2027": o prazo de entrada termina na sexta, 11/12, às 8h30.\n\nSe ainda não entrou, toque em Entrar no grupo.',
  'holding_total_2026_12_met_fecha_u1': f'Olá, {{{{1}}}}. Aviso sobre {G}: ele fecha para novas entradas na sexta, 11/12, às 8h30. Às 9h, o Prof. Marcio explica no grupo o que mudou no modelo de três células.\n\nToque em Entrar no grupo para acessar.'}
 def req(url, b=None):
     r = urllib.request.Request(url, data=json.dumps(b).encode() if b else None, method='POST' if b else 'GET', headers=H)

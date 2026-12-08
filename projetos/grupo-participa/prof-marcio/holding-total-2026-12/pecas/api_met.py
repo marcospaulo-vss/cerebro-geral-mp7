@@ -7,7 +7,7 @@ import json, os, sys, time, urllib.request, urllib.error
 D = os.path.expanduser('~/.config/infobip/'); K = open(D + 'api_key').read().strip(); FROM = open(D + 'remetente_7946').read().strip()
 IB = 'https://8k6q23.api-us.infobip.com'; X = os.path.expanduser('~/.local/share/ht34/'); LOG = X + 'api_met.jsonl'
 PECA = sys.argv[sys.argv.index('--peca') + 1] if '--peca' in sys.argv else 'convite'
-TPL = 'holding_total_2026_12_met_' + {'fecha_qui': 'fecha', 'fecha_sex': 'fecha'}.get(PECA, PECA) + '_u1'; BULK = 'ht34-api-met-' + PECA
+TPL = 'holding_total_2026_12_met_' + {'fecha_qui': 'fecha_u2', 'fecha_sex': 'fecha_u2'}.get(PECA, PECA + '_u1'); BULK = 'ht34-api-met-' + PECA
 def req(m, p, b=None):
     r = urllib.request.Request(IB + p, data=json.dumps(b).encode() if b else None, method=m, headers={'Authorization': 'App ' + K, 'Content-Type': 'application/json', 'Accept': 'application/json'})
     try: return 200, json.loads(urllib.request.urlopen(r, timeout=120).read())
