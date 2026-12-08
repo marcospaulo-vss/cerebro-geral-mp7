@@ -27,3 +27,21 @@ elif modo == 'teste':
         m = [msg(k, ''.join(c for c in ler('~/.config/infobip/teste_1203') if c.isdigit()), 'Marcos', f'teste-{TAG}-n2-{k}')] + [msg(k, x, 'Arthur', f'teste-{TAG}-n2-{k}') for x in ex]
         r = post(f'{IB}/whatsapp/1/message/template', {'messages': m, 'bulkId': f'teste-{TAG}-n2-{k}-{int(time.time())}'}, H)
         print(k, [x['status']['groupName'] + '/' + x['status']['name'] for x in r['messages']])
+elif modo == 'enviar':
+    # listas de ~/.local/share/sem-07/noite2/bases_victor.json (fora do git); B2 ganha quem se inscreveu depois da lista, B3 perde quem se inscreveu
+    W = os.path.expanduser('~/.local/share/sem-07/'); assert not os.path.exists(W + 'PAUSADO'), 'PAUSADO'
+    D = os.path.dirname(os.path.abspath(__file__)); F = open(os.path.join(D, '..', 'faltam3', 'f21.py')).read(); a0 = sys.argv; sys.argv = ['x', '--nada']; ns = {'__name__': 'f21'}; ns['ns'] = ns
+    exec(F[:F.index("modo = sys.argv[1]")], ns); sys.argv = a0; ins = set(ns['alvo']('noite2-envio')[0])
+    V = json.load(open(W + 'noite2/bases_victor.json')); v12 = {x['to'] for x in V['b1'] + V['b2']}
+    L = {'B1': V['b1'], 'B2': V['b2'] + [{'to': t, 'n': ''} for t in sorted(ins - v12)], 'B3': [x for x in V['b3'] if x['to'] not in ins and x['to'] not in v12]}
+    vistos = set()
+    for k in ks:
+        cb = f'{TAG}-n2-{k}'
+        with open(f'{W}{cb}.enviado', 'x') as f: f.write(time.strftime('%F %T'))
+        alvo = [x for x in L[k] if x['to'] not in vistos and not vistos.add(x['to'])]
+        m = [dict(msg(k, x['to'], (x.get('n') or '').split(' ')[0].title() or 'tudo bem', cb), notifyUrl='https://n8n.grupoparticipa.app.br/webhook/sem-07-entregas-7d04e6b9f218', notifyContentType='application/json') for x in alvo]
+        ac = 0
+        for i in range(0, len(m), 500):
+            r = post(f'{IB}/whatsapp/1/message/template', {'messages': m[i:i+500], 'bulkId': cb + (f'-{i//500}' if i else '')}, H)
+            ac += sum(1 for x in r['messages'] if x['status']['groupName'] == 'PENDING'); time.sleep(1)
+        print(k, 'alvo', len(alvo), 'aceitos', ac, time.strftime('%H:%M:%S'))
