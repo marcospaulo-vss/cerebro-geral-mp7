@@ -60,6 +60,10 @@ def copias():
     s=u.spec_from_file_location('noite1',P+'/pecas/fonte/noite1/pecas.py'); N1=u.module_from_spec(s); s.loader.exec_module(N1)
     for i in N1.GRUPO: c[i]={'texto':N1.texto_grupo(i),'img':N1.url(i),**({'video':N1.video(i)} if N1.video(i) else {}),'falta':''}
     for i in N1.API: c[i]={'texto':N1.texto_api(i),'img':N1.url(i),'botoes':[['','Acessar']],'falta':''}
+    # CPL 2 · 2ª noite (08/12, da transcrição): grupo G035–G047 e API A037–A040 de pecas/fonte/noite2/pecas.py; e-mails E017, E018, E037, E038 vêm de disparos_email.py
+    s=u.spec_from_file_location('noite2',P+'/pecas/fonte/noite2/pecas.py'); N2=u.module_from_spec(s); s.loader.exec_module(N2)
+    for i in N2.GRUPO: c[i]={'texto':N2.texto_grupo(i),'img':N2.url(i),**({'video':N2.video(i)} if N2.video(i) else {}),'falta':''}
+    for i in N2.API: c[i]={'texto':N2.texto_api(i),'img':N2.url(i),'botoes':[['','Abrir no YouTube'],['','Resumo da 1ª noite']],'falta':''}
     Fe=open(P+'/pecas/fonte/faltam3/email_f3.py').read(); exec(Fe[Fe.index("E.P['E092'] ="):Fe.index('CODIGO = ')],{'E':m})
     c['E092']={'assunto':m.P['E092'][4],'pre':m.P['E092'][5],'bot':m.P['E092'][6],'falta':'','obs':'Botão leva ao grupo do Seminário','html':m.corpo('E092')}
     return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
