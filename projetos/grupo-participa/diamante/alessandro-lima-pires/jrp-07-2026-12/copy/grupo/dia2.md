@@ -2,7 +2,7 @@
 tipo: copy
 projeto: jrp-07-2026-12
 canal: grupo (WhatsApp · SendFlow)
-status: em andamento (08/12)
+status: em andamento (08/12) · artes: GIFs em copy/grupo/imagens/jrp_grupo_dia2_*.mp4 (pecas/fonte/gif-dia2/gera.js)
 atualizado: 2026-12-08
 ---
 
@@ -32,7 +32,7 @@ Te espero às 19h30.
 
 ## 15h00 · A conta do inventário
 
-Público: Grupo atual (#1) e antigos (#2 e #3). Arte: `jrp_grupo_dia2_1500.jpg` (molde Instagram da Elaine, gera-arte-ig.js).
+Público: Grupo atual (#1) e antigos (#2 e #3). Arte: GIF `jrp_grupo_dia2_1500.mp4`.
 
 ```
 📊 *QUANTO CUSTARIA UM INVENTÁRIO NA SUA FAMÍLIA?*
@@ -48,7 +48,7 @@ Quem vê o número entende por que planejar antes sai muito mais barato do que r
 
 ## 17h00 · Chame quem decide com você
 
-Público: Grupo atual (#1) e antigos (#2 e #3). Arte: `jrp_grupo_dia2_1700.jpg`.
+Público: Grupo atual (#1) e antigos (#2 e #3). Arte: GIF `jrp_grupo_dia2_1700.mp4`.
 
 ```
 👨‍👩‍👧 *ASSISTA HOJE COM QUEM DECIDE COM VOCÊ*
@@ -64,7 +64,7 @@ Hoje o tema é *como proteger o patrimônio sem perder o controle*. Isso é deci
 
 ## 18h30 · Daqui a pouco
 
-Público: Grupo atual (#1) e antigos (#2 e #3). Arte: `jrp_grupo_dia2_1830.jpg`. Sem horário na copy (pedido do MP).
+Público: Grupo atual (#1) e antigos (#2 e #3). Arte: GIF `jrp_grupo_dia2_1830.mp4`. Sem horário na copy (pedido do MP).
 
 ```
 ⏳ *DAQUI A POUCO, AO VIVO*
@@ -86,7 +86,7 @@ AO VIVO - Seminário Revolução Patrimonial
 
 ## 19h30 · Estou ao vivo
 
-Público: Grupo atual (#1) e antigos (#2 e #3). Arte: `jrp_grupo_dia2_1930.jpg`.
+Público: Grupo atual (#1) e antigos (#2 e #3). Arte: GIF `jrp_grupo_dia2_1930.mp4`.
 
 ```
 🔴 *ESTOU AO VIVO AGORA*
@@ -100,7 +100,7 @@ Começou o Dia 02 do Seminário: *como proteger seu patrimônio sem perder o con
 
 ## 19h45 · Ainda dá tempo
 
-Público: Grupo atual (#1) e antigos (#2 e #3). Arte: `jrp_grupo_dia2_1945.jpg`.
+Público: Grupo atual (#1) e antigos (#2 e #3). Arte: GIF `jrp_grupo_dia2_1945.mp4`.
 
 ```
 ⏰ *AINDA DÁ TEMPO*
@@ -114,7 +114,7 @@ A gente está no começo. Entra agora para não perder a *Calculadora do Invent�
 
 ## 20h10 · Cadê você?
 
-Público: Grupo atual (#1) e antigos (#2 e #3). Arte: `jrp_grupo_dia2_2010.jpg`.
+Público: Grupo atual (#1) e antigos (#2 e #3). Arte: GIF `jrp_grupo_dia2_2010.mp4`.
 
 ```
 ❓ *CADÊ VOCÊ?*

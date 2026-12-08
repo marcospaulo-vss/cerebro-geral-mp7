@@ -10,21 +10,25 @@ H = {'Authorization': 'Bearer ' + K, 'Content-Type': 'application/json', 'User-A
 API = 'https://sendflow.pro/sendapi'; IMG = os.path.join(RAIZ, 'copy/grupo/imagens/')
 ATUAL, ANTIGA, CONTA, GID = 'si6SBdiSe3eveUb72fyi', '8kFj8iqyPWnxCrznl56O', 'fbnqSY0T1CGeOGEFKTiw', '120363432519155627'
 ANTIGOS, TESTE = ['120363406435510968', '120363425846547170'], ['120363429415872728']
-PECAS = {'hoje': ('12h00', 'jrp_grupo_dia2_hoje.jpg'), '1500': ('15h00', 'jrp_grupo_dia2_1500.jpg'), '1700': ('17h00', 'jrp_grupo_dia2_1700.jpg'),
-         '1830': ('18h30', 'jrp_grupo_dia2_1830.jpg'), '1930': ('19h30', 'jrp_grupo_dia2_1930.jpg'), '1945': ('19h45', 'jrp_grupo_dia2_1945.jpg'), '2010': ('20h10', 'jrp_grupo_dia2_2010.jpg')}
+PECAS = {'hoje': ('12h00', 'jrp_grupo_dia2_hoje.jpg'), '1500': ('15h00', 'jrp_grupo_dia2_1500.mp4'), '1700': ('17h00', 'jrp_grupo_dia2_1700.mp4'),
+         '1830': ('18h30', 'jrp_grupo_dia2_1830.mp4'), '1930': ('19h30', 'jrp_grupo_dia2_1930.mp4'), '1945': ('19h45', 'jrp_grupo_dia2_1945.mp4'), '2010': ('20h10', 'jrp_grupo_dia2_2010.mp4')}
 NOMES = {'n1920': ('19h20', 'AO VIVO - Seminário Revolução Patrimonial'), 'n2359': ('23h59', 'Dia 3 - Seminário Revolução Patrimonial')}
 def call(m, u, b=None, h=H, raw=None):
     r = urllib.request.Request(u, raw if raw is not None else (json.dumps(b).encode() if b is not None else None), h, method=m)
     try: return json.loads(urllib.request.urlopen(r, timeout=90).read() or b'{}')
     except urllib.error.HTTPError as e: print('ERRO', e.code, u, e.read()[:300], flush=True); sys.exit(1)
 def sobe(n):
-    u = call('POST', API + '/media/upload-url', {'contentType': 'image/jpeg', 'fileName': n})['uploadUrl']
-    return call('PUT', u, h={'Content-Type': 'image/jpeg', 'User-Agent': 'mp7-cli/1.0'}, raw=open(IMG + n, 'rb').read())['data']['url']
+    ct = 'video/mp4' if n.endswith('.mp4') else 'image/jpeg'
+    u = call('POST', API + '/media/upload-url', {'contentType': ct, 'fileName': n})['uploadUrl']
+    return call('PUT', u, h={'Content-Type': ct, 'User-Agent': 'mp7-cli/1.0'}, raw=open(IMG + n, 'rb').read())['data']['url']
 def copy(hora):
     md = open(os.path.join(RAIZ, 'copy/grupo/dia2.md')).read()
     return re.search(r'## ' + hora + r' ·.*?```\n(.*?)\n```', md, re.S).group(1)
 def envia(rel, gids, url, txt, quando=None):
-    m = {'type': 'imageMessage', 'message': {'image': {'url': url}, 'caption': txt}} if url else {'type': 'textMessage', 'message': {'text': txt}}
+    if url and url.split('?')[0].endswith('.mp4'):  # GIF: MP4 com gifPlayback (nunca vídeo com play)
+        m = {'type': 'videoMessage', 'message': {'video': {'url': url}, 'caption': txt, 'gifPlayback': True}}
+    else:
+        m = {'type': 'imageMessage', 'message': {'image': {'url': url}, 'caption': txt}} if url else {'type': 'textMessage', 'message': {'text': txt}}
     b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [CONTA], 'to': {'type': 'groups', 'ids': gids}, 'data': {'messages': [m]}, 'options': {'shippingSpeed': 'slow'}}
     if quando: b['scheduledTo'] = quando
     return call('POST', API + '/actions/send-messages', b)
