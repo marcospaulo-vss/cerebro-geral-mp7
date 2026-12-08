@@ -1,30 +1,49 @@
-"""GIF do 'Exercício no papel' (GRUPO linha 48, 2ª noite, 08/12). Pedido do Marcos 14h40: 'uma imagem ou GIF, GIF seria mais interessante'.
-Molde v3 da 1ª noite (noite1/artes3.py, cartão azul do Instagram): linhas entrando, as duas contas (× 0,15 e × 0,44) aparecendo uma por vez.
+"""GIF do 'Exercício no papel' (GRUPO linha 48, 2ª noite, 08/12).
+v1 (cartão azul só de texto) reprovada pelo Marcos 14h45 ('não gostei muito'); escolheu 'papel de verdade':
+folha clara pautada, a conta escrita à mão linha por linha, com os resultados em R$ contando. Valor de EXEMPLO (R$ 1.000.000), marcado como exemplo.
 Uso: ~/mp7-engine/.venv/bin/python noite2/papel_gif.py <saída>  →  sem_07_n2_papel.mp4/.jpg"""
 import os, sys, subprocess, tempfile
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + '/../noite1'); sys.dont_write_bytecode = True
 O = os.path.abspath(sys.argv[1]); sys.argv = ['x', O]
 import artes3 as A
-def linha(d, sim, txt, cor):
-    return (f'<div class="ln" style="animation-delay:{d}s;display:flex;align-items:baseline;gap:5cqw;margin-top:5cqw;align-items:center">'
-            f'<div style="font-weight:700;font-size:12cqw;letter-spacing:-.03em;color:{cor};min-width:38cqw;white-space:nowrap">{sim}</div>'
-            f'<div style="font-size:4.8cqw;line-height:1.25;color:#fff">{txt}</div></div>')
-def papel(d, q):
-    corpo = (A.lns(['Antes das 19h30,', '<span class="o">faça a conta no papel.</span>'], .2, .45)
-             + '<div class="ln" style="animation-delay:1.2s;margin-top:6cqw;font-size:5cqw;line-height:1.3;color:#dfe5ea">'
-               'Quanto vale hoje <b style="color:#fff">tudo o que está no seu nome?</b></div>'
-             + linha(1.9, '× 0,15', 'custa<br><b>um inventário</b>', '#ffffff')
-             + linha(2.6, '× 0,44', 'se perde<br><b>vendendo às pressas</b>', '#ee7d31')
-)
-    return f'<div class="art txt {q} gif"><img class="simb" src="{A.SIMB}"><div class="tt" style="top:24cqw">{corpo}</div>{A.ROD}</div>'
-FPS, SEG = 15, 5.0
+CSS = A.CSS + '''
+.pp{position:absolute;inset:0;background:#141c26}
+.folha{position:absolute;left:7cqw;right:7cqw;top:21cqw;bottom:16cqw;background:#fbf7ee;border-radius:1.2cqw;transform:rotate(-1.2deg);
+ box-shadow:0 2cqw 5cqw rgba(0,0,0,.45);background-image:repeating-linear-gradient(#fbf7ee 0 8.2cqw,#c9d7e6 8.2cqw 8.4cqw);background-position:0 5cqw}
+.folha:before{content:"";position:absolute;left:10cqw;top:0;bottom:0;width:.3cqw;background:#e8a7a0}
+.mao{font-family:"Caveat",cursive;color:#1f3a63;font-size:7.2cqw;line-height:8.4cqw;position:absolute;left:13cqw;right:4cqw;white-space:nowrap}
+.mao.l{clip-path:inset(0 100% 0 0);animation:esc .9s linear forwards}
+.mao .r{color:#c4511a}.mao .ex{font-size:4.6cqw;color:#7a8794}
+.risco{position:absolute;left:13cqw;height:.5cqw;background:#1f3a63;width:0;animation:ris .4s ease-out forwards}
+.circ{position:absolute;border:.6cqw solid #ee7d31;border-radius:50%;opacity:0;animation:ap .4s ease-out forwards}
+@keyframes esc{to{clip-path:inset(0 0 0 0)}}@keyframes ris{to{width:58cqw}}
+.topo{position:absolute;left:9cqw;right:20cqw;top:7cqw;color:#fff;font-size:6.6cqw;line-height:1.1;letter-spacing:-.02em}
+'''
+def L(d, y, h): return f'<div class="mao l" style="top:{y}cqw;animation-delay:{d}s">{h}</div>'
+def papel():
+    return ('<div class="art q5 gif" style="background:#141c26"><div class="pp"></div><img class="simb" src="' + A.SIMB + '">'
+            '<div class="topo ln" style="animation-delay:.1s">Antes das 19h30, <span class="o">faça a conta no papel.</span></div>'
+            '<div class="folha">'
+            + L(.6, 4.6, 'Tudo no meu nome:')
+            + L(1.2, 13, '<b>R$ 1.000.000</b> <span class="ex">(exemplo)</span>')
+            + L(2.0, 29.8, '× 0,15 = <b><span data-ate="150000" data-t0="2700">R$ 0</span></b>')
+            + L(2.6, 38.2, '<span class="ex">↳ custo do inventário</span>')
+            + L(3.3, 55, '× 0,44 = <b class="r"><span data-ate="440000" data-t0="4100">R$ 0</span></b>')
+            + L(3.9, 63.4, '<span class="ex">↳ vendendo às pressas</span>')
+            + '<div class="circ" style="left:34cqw;top:52.5cqw;width:38cqw;height:13cqw;animation-delay:5.2s"></div>'
+            + L(5.5, 76.6, 'Guarde para as <b class="r">19h30!</b>')
+            + '</div>' + A.ROD + '</div>')
+JS = '''window.quadro=t=>{document.querySelectorAll("[data-ate]").forEach(n=>{let f=Math.max(0,Math.min((t-+n.dataset.t0)/1100,1));
+n.textContent="R$ "+Math.round(+n.dataset.ate*(1-Math.pow(1-f,3))).toLocaleString("pt-BR")})}'''
+DOC = ('<!doctype html><html><head><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">'
+       f'<style>{CSS}</style></head><body>{papel()}<script>{JS}</script></body></html>')
+FPS, SEG = 15, 7.5
 with A.sync_playwright() as p:
     b = p.chromium.launch(executable_path=A.CH); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
-    pg.set_content(A.doc(papel, {}, 'q5')); pg.wait_for_timeout(1500)
+    pg.set_content(DOC); pg.wait_for_timeout(2500)
     t = tempfile.mkdtemp(); n = int(FPS * SEG)
     for k in range(n):
         pg.evaluate("t=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=t});window.quadro(t)}", k * 1000 / FPS); pg.screenshot(path=f'{t}/{k:03d}.png')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', f'{t}/%03d.png', '-vf', 'format=yuv420p', '-c:v', 'libx264', '-crf', '21', '-movflags', '+faststart', '-an', f'{O}/sem_07_n2_papel.mp4'], check=True)
     subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '90', f'{t}/{n - 1:03d}.png', '--out', f'{O}/sem_07_n2_papel.jpg'], capture_output=True)
-    for k in (8, 30, 45): subprocess.run(['cp', f'{t}/{k:03d}.png', f'{O}/quadro_{k}.png'])
-    b.close(); print('ok', O)
+    subprocess.run(['cp', f'{t}/040.png', f'{O}/quadro_40.png']); b.close(); print('ok')
