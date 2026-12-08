@@ -96,3 +96,4 @@ atualizado: 2026-11-30
 - 18h12: nova ordem: "só pause a API, o resto pode mandar". Liberei o e-mail A, MP e B.
 - Grupos: 78 dos 98 já tinham recebido antes do cancelamento (Segredos 28 de 48, e todos os grupos de HT Antigos, ITBI, Leads e BF26). Os 20 restantes de Segredos foram liberados às 18h20 pelo 3994.
 - Entregues/lidos às 18h13: 1.691 entregues, 977 lidos. A API do convite fica parada até ordem dele.
+- 08/12 · Correção dele: a base das ondas é a lista geral nova do Victor (08/12, planilha 1FkeGzwWEsq_BTC3ZolPSEfxN2v60LaUXTIlaXCelAQ8): 15.353 celulares válidos únicos (listas 01-07, 09 e potenciais compradores; saíram 815: Aurum, Implementação, Diamante, compradores do HT34, Turma Especial, sem celular apto). Uma onda de API em Utilidade = R$ 1.228,24; o saldo de R$ 11.443 cobre 9 ondas. VERBA linhas 11 a 13 atualizadas.
