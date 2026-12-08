@@ -97,3 +97,10 @@ atualizado: 2026-11-30
 - Grupos: 78 dos 98 já tinham recebido antes do cancelamento (Segredos 28 de 48, e todos os grupos de HT Antigos, ITBI, Leads e BF26). Os 20 restantes de Segredos foram liberados às 18h20 pelo 3994.
 - Entregues/lidos às 18h13: 1.691 entregues, 977 lidos. A API do convite fica parada até ordem dele.
 - 08/12 · Correção dele: a base das ondas é a lista geral nova do Victor (08/12, planilha 1FkeGzwWEsq_BTC3ZolPSEfxN2v60LaUXTIlaXCelAQ8): 15.353 celulares válidos únicos (listas 01-07, 09 e potenciais compradores; saíram 815: Aurum, Implementação, Diamante, compradores do HT34, Turma Especial, sem celular apto). Uma onda de API em Utilidade = R$ 1.228,24; o saldo de R$ 11.443 cobre 9 ondas. VERBA linhas 11 a 13 atualizadas.
+
+## 08/12 18h40 · Grupo #2 banido, grupos alinhados, API com imagem e aviso de banimento
+
+- O grupo #2 do exclusivo (criado às 18h09 pelo 2536, com 2 pessoas) foi banido pelo WhatsApp. Ele já tinha visto e ajustado. O SendFlow criou o #3 às 18h19 pelo 6247, mas com nome, foto e descrição antigos ("Time Holding Brasil | Alunos").
+- Pelo 6247: o #3 ganhou nome "Holding em 2027 | Prof. Marcio | sexta 9h", a foto v4 e a descrição do #1. A descrição do #1 e do #3 trocou "Aula" por "Vídeo" (regra dele). O padrão da campanha foi atualizado para os próximos grupos. Todas as ações saíram com sucesso e o link do convite não mudou.
+- Aviso de grupo banido: o vigia do n8n (a cada 5 min) agora lê os grupos da campanha do exclusivo e manda WhatsApp para o 1203 quando um grupo é suspenso (projetos.json → grupos_vigiar; cerebro.js → gruposBanidos). Segue a regra dos avisos: das 23h às 7h guarda.
+- API com imagem (ordem dele): template holding_total_2026_12_met_convite_u1i (GIF parado do convite + a mesma copy, botão Entrar no grupo) em análise na Meta desde 18h40. Ao aprovar em Utilidade: teste no 1203 e no Arthur, 5 min, e envio para a lista de 15 mil (15.325, sem os 28 que já receberam às 18h10). Se vier Marketing, não sai. Custo estimado ≈ R$ 1.030 (teto R$ 1.228). Saldo Infobip: R$ 12.023 após a recarga.

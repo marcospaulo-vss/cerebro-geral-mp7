@@ -17,6 +17,8 @@ TPL = {
  'holding_total_2026_12_met_video3_u1': f'Olá, {{{{1}}}}. Atualização sobre {G}: o vídeo 3 já está disponível. Amanhã, 11/12, às 9h, o Prof. Marcio explica no grupo o que mudou no modelo de três células.\n\nO grupo fecha para novas entradas amanhã, às 8h30. Toque em Entrar no grupo para acessar.',
  'holding_total_2026_12_met_fecha_u2': f'Olá, {{{{1}}}}. Informação sobre o seu acesso de aluno ao grupo "Holding em 2027": o prazo de entrada termina na sexta, 11/12, às 8h30.\n\nSe ainda não entrou, toque em Entrar no grupo.',
  'holding_total_2026_12_met_fecha_u1': f'Olá, {{{{1}}}}. Aviso sobre {G}: ele fecha para novas entradas na sexta, 11/12, às 8h30. Às 9h, o Prof. Marcio explica no grupo o que mudou no modelo de três células.\n\nToque em Entrar no grupo para acessar.'}
+IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/0e06ad4f-d173-41cf-8915-ccc777f54fdf/ht34-met-convite-api.jpg'  # GIF parado do convite (artes/gif/met_grupo_1800.jpg)
+TPL['holding_total_2026_12_met_convite_u1i'] = TPL['holding_total_2026_12_met_convite_u1']  # mesma copy, com imagem (ordem dele 08/12 18h40)
 def req(url, b=None):
     r = urllib.request.Request(url, data=json.dumps(b).encode() if b else None, method='POST' if b else 'GET', headers=H)
     return json.loads(urllib.request.urlopen(r, timeout=60).read())
@@ -26,6 +28,7 @@ if __name__ == '__main__':
     for nome, txt in TPL.items():
         if nome in ja or '--status' in sys.argv: continue
         s = {'body': {'text': txt, 'examples': ['Maria']}, 'type': 'TEXT', 'buttons': [{'type': 'URL', 'text': 'Entrar no grupo', 'url': LINK}]}
+        if nome.endswith('_u1i'): s['type'] = 'MEDIA'; s['header'] = {'format': 'IMAGE', 'example': IMG}
         try: d = req(f'{IB}/whatsapp/2/senders/{FROM}/templates', {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': s}); print(nome, 'enviado', d.get('status'), d.get('category'))
         except urllib.error.HTTPError as e: print(nome, 'ERRO', e.code, e.read().decode()[:300])
     ja = existentes()

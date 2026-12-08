@@ -421,6 +421,24 @@ function avisos(est, alertas) {
   }
 }
 
+// grupos banidos (pedido dele em 08/12: "se mais um grupo for banido, preciso receber a notificação")
+function gruposBanidos(est, k, p) {
+  const al = []; const ant = (est.grupos = est.grupos || {});
+  for (const rid of (p.grupos_vigiar || [])) {
+    const d = sf(`/releases/${rid}/groups`);
+    if (d === 'sem-cota' || !d || d.__erro) continue;
+    for (const g of (Array.isArray(d) ? d : (d.items || []))) {
+      const gid = String(g.gid || g.jid || g.id).replace('@g.us', ''); const sus = !!g.suspended;
+      if (sus && ant[gid] === false)
+        al.push([`grupo:${gid}`, `Um grupo do ${p.curto} foi banido: ${g.name}`,
+          `O WhatsApp suspendeu esse grupo (tinha ${g.participantsAmount || 0} pessoas). Efeito: as mensagens não chegam mais nele e quem entrou por ele ficou sem o conteúdo. ` +
+          'O que fazer: conferir se o link do grupo leva para outro grupo ativo e me chamar aqui no Claude para acertar nome, foto e descrição.']);
+      ant[gid] = sus;
+    }
+  }
+  return al;
+}
+
 // ---------- rodada ----------
 function rodada() {
   const est = JSON.parse(JSON.stringify(S.est || SEED || {}));
@@ -440,6 +458,7 @@ function rodada() {
     }
   } catch (e) { if (e instanceof Need) throw e; LOG.push('contas SendFlow: ' + e.message); }
   for (const [k, p] of Object.entries(CFG)) {
+    try { alertas.push(...gruposBanidos(est, k, p)); } catch (e) { if (e instanceof Need) throw e; LOG.push(`grupos ${k}: ${e.message}`); }
     try {
       const { vistos, alertas: al } = projeto(est, k, p); alertas.push(...al);
       const usadas = new Set(Object.values(est.sf || {}).map(c => c.conta).filter(Boolean));

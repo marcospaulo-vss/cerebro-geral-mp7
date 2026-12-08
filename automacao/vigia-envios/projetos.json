@@ -3,10 +3,19 @@
     "nome": "HT34 · Imersão Holding Total (18 a 20/12) · Prof. Marcio",
     "curto": "HT34",
     "planilha": "1jtElVFHOIDKNQd61W5gfWPo4u71CXdzlLI0F_pJfwho",
-    "abas": {"API": "api", "GRUPO": "grupo", "E-MAIL": "email"},
+    "abas": {
+      "API": "api",
+      "GRUPO": "grupo",
+      "E-MAIL": "email"
+    },
     "ac_tag": "[holding-total-2026-12]",
     "infobip_remetente": "remetente_7946",
     "launchd_prefixo": "com.mp7.ht34-",
-    "dominios_links": ["o.holdingtotal.com.br"]
+    "dominios_links": [
+      "o.holdingtotal.com.br"
+    ],
+    "grupos_vigiar": [
+      "m6HQ3OAKjLpb76KUYgwV"
+    ]
   }
 }
