@@ -73,7 +73,7 @@ Pedido: tudo o que sai (copy, disparo, métrica) tem que aparecer no sistema de 
 
 **Desenho proposto: um livro de disparos**
 
-1. **Entregas por contador** (Promovaweb fw 03 §2; itens 8 e 15 acima): o retorno da Infobip continua gravado cru, mas um fluxo a cada 1 min soma por código (enviadas, entregues, lidas, falhas, custo, motivos) numa linha por disparo. O painel lê só o resumo: de 69 mil linhas para ~150. Acaba a falha de paginação.
+1. ✅ (08/12 15h15, separado do painel: [[automacao/sistema-mensageria/livro/README]]) **Entregas por contador** (Promovaweb fw 03 §2; itens 8 e 15 acima): o retorno da Infobip continua gravado cru, mas um fluxo a cada 1 min soma por código (enviadas, entregues, lidas, falhas, custo, motivos) numa linha por disparo. O painel lê só o resumo: de 69 mil linhas para ~150. Acaba a falha de paginação.
 2. **Livro de disparos no n8n** (Matheus fw 02, Regras 1 e 2; item 9 acima): tabela `disparos`, uma linha por peça com código, canal, público, hora, status, copy, arte, link e números. É a fonte do painel. A planilha vira espelho, gravada pelo n8n a cada 10 min (o Google deixa de ser gargalo).
 3. **Uma porta de entrada** (item 13 acima; Bruno fw 11): um comando só, `registra.py`, chamado por todo script de envio (API, e-mail, grupo). Ele grava no livro na hora, sobe o doc no Drive, escreve na planilha, na aba NOTAS e no notas.md. Sem código, o script não envia: acaba o "disparo sem linha".
 4. **Métricas que chegam sozinhas**: Infobip (webhook), AC (2 min) e SendFlow (sendhook) escrevem no livro pelo código. A peça fica completa sem ninguém abrir a planilha.
