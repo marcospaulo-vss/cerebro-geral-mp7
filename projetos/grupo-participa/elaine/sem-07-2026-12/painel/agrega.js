@@ -129,7 +129,7 @@ for (const c of convites) if (c.ok === false && (!gsf.length || gsf.some(z => z.
 for (const z of gsf) if (z.s) A('critico', `Grupo ${z.n} suspenso (${z.p} pessoas)`, 'O SendFlow marca como suspenso. Confira no WhatsApp e mande o link do grupo novo a quem estava nele.');
 if (link && link.ok === false) A('critico', 'Link de entrada (sndflw) não abre o convite', link.msg || '');
 saude.templates = tpls;
-for (const t of saude.templates || []) { if (t.status !== 'APPROVED') A('serio', `Template ${t.nome} está ${t.status}`, ''); if (t.categoria && t.categoria !== 'UTILITY') A('critico', `Template ${t.nome} virou ${t.categoria}`, 'Custa cerca de 6 vezes mais.'); if (t.qualidade === 'LOW') A('serio', `Template ${t.nome} com qualidade baixa`, ''); }
+/* 08/12: avisos de template (Marketing, pausado, qualidade) saíram dos avisos, a pedido do Marcos. A situação segue na aba API › Templates e o alarme urgente no WhatsApp continua. */
 if (saude.numero?.qualidade && saude.numero.qualidade !== 'HIGH') A('serio', `Qualidade do 1864: ${saude.numero.qualidade}`, '');
 if (saude.numero?.status === 'FLAGGED') A('atencao', 'O 1864 está sinalizado pela Meta (FLAGGED)', `Qualidade ${{ HIGH: 'alta', MEDIUM: 'média', LOW: 'baixa' }[saude.numero.qualidade] || '?'}, última mudança em ${String(saude.numero.desde || '').slice(8, 10)}/${String(saude.numero.desde || '').slice(5, 7)}.`);
 /* 30/11: aviso de % de falha por peça saiu, a pedido do Marcos (a falha segue no número de cada envio) */ for (const a of ac.automacoes || []) if (String(a.status) !== '1') A('atencao', `${a.nome} está desligada`, 'Ligue na aba E-mail.');
@@ -145,5 +145,6 @@ if (agenda.atrasados.length) A('serio', `${agenda.atrasados.length} disparo(s) c
 for (const [k, n, lim] of [['leads', 'Inscrições', 15], ['ac', 'E-mail', 15], ['planilha', 'Planilha', 40], ['saude', 'Links e templates', 45]]) { const i = idade(qd(k)); if (i === null || i > lim) A('serio', `${n}: sem leitura ${i === null ? 'ainda' : 'há ' + i + ' min'}`, 'O número pode estar velho.'); }
 for (const l of listas) { if (l.cod === 'L01') l.pes = real.insc; if (l.cod === 'L05') l.pes = ac.lista; }
 const ordem = { critico: 0, serio: 1, atencao: 2 }; al.sort((a, b) => ordem[a.n] - ordem[b.n]);
+/* 08/12: cada aviso guarda quando apareceu pela 1ª vez (vem do resumo anterior; some e volta = data nova) */ { const ant = {}; for (const x of (val('agg', {}).alertas || [])) if (x && x.t && x.desde) ant[x.t] = x.desde; for (const x of al) x.desde = ant[x.t] || agora; }
 const r = { agora, ms: agoraMs, lidos: { leads: qd('leads'), ac: qd('ac'), planilha: qd('planilha'), saude: qd('saude'), templates: qd('templates'), link: qd('link'), listas: qd('listas') }, real, teste, metas, listas, verba, lives, materiais, onb, numeros, layout, liga, vagas: plan.vagas || {}, email: { ...ac, em: undefined, dia: val('ac_dia', {}) }, cada: cadaLead(), avisos: val('avisos', []).slice(-200), saude: { ...saude, link, convites, convitesEm: qd('convites') }, agenda, alertas: al };
 return [{ json: { chave: 'agg', valor: JSON.stringify(r), quando: String(agoraMs), tab: JSON.stringify(tabelas()) } }];

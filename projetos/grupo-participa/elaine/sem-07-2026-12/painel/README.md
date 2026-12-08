@@ -127,3 +127,9 @@ Tabela `sem_07_painel` (5pmeWE93C18XDlhE). Subir: `python3 -I sobe_painel.py`. N
 - **Cada lead** (`cadaLead` em `agrega.js` e na tela): os 14 últimos inscritos com inscrição, API de confirmação (Entregas, api-00), e-mail de confirmação (nó "AC 653 últimos" na coleta de 2 min → `ac.em`, resumo do fim do número → hora) e entrada no grupo. `coleta_leads.js` passou a guardar o resumo no `ult`. Só nome e horas chegam à tela.
 - Saúde do sistema: quadros com `data-sp` abrem `popSaude` (nomes e horas). Gráfico de inscrições e grupo é acumulado.
 - Grupos: `zapConv`, `zapHead` e `ZBAR` desenham a conversa como no WhatsApp para computador; linha da planilha com PEÇA "AÇÃO · ..." vira aviso do sistema ("mudou o nome do grupo para ..."). Ver o grupo usa o grupo que o link abre (`saude.link.para`), sem seletor.
+
+## 08/12: avisos com data e sem template
+
+- Cada aviso guarda quando apareceu (`desde`, vem do resumo anterior; se some e volta, a data é nova). A tela mostra "apareceu hoje 15:10" e, na linha de cima, "desde ...". Avisos que já existiam ganharam 08/12 15h10, hora em que a contagem começou.
+- Avisos de template (Marketing, pausado, qualidade) saíram, a pedido do Marcos Paulo. A situação segue em API › Templates e o alarme urgente no WhatsApp continua.
+- Plano do back-end: [[automacao/sistema-mensageria/plano-melhorias#Revisão de 08/12: back-end primeiro (pedido do Marcos Paulo)]].
