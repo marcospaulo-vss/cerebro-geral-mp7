@@ -124,3 +124,8 @@ atualizado: 2026-11-30
 - 12h API vídeo 2 para 15.353: agendador local (11h55 teste no 1203 e Arthur; 12h envio). Com imagem se a met_video2_u1i aprovar até 11h55.
 - E-mail: o de hoje já saiu às 10h24. 17h áudio: pendente da gravação do Prof. Marcio.
 - Planilha: GRUPO 156 e 160, API 16, NOTAS 59. Corrigido um engano: o status foi gravado na linha 157 e voltou ao texto original.
+
+### 09/12 10h45 · 3994 banido: agendamento dos grupos antigos revisado
+- O 3994 está banido no SendFlow desde 8h39 de hoje (o 1832 também). Agendei as 12h sem conferir: erro meu.
+- Canceladas as 3 ações do 3994 (Segredos 48, HT Antigos 11, ITBI 6). Ficam as 4 do 1410 (33 grupos) e a enquete no exclusivo. Planilha: GRUPO 156, NOTAS 60.
+- Regra para os próximos agendamentos: conferir o status da conta no SendFlow (banida ou desconectada) antes de cada agendamento.
