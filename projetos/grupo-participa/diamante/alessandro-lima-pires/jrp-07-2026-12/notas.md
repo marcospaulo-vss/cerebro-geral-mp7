@@ -90,3 +90,4 @@ atualizado: 2026-12-07
 | 09/12 12h08 | E-mail | Seminário Dia 03: campanhas 119 "É HOJE" (msg 94) 13h, 120 "DAQUI A POUCO" (95) 18h30, 121 "AO VIVO" (96) 19h30, 122 "CADÊ VOCÊ" (97) 20h10, lista 6. Status 1 e horário conferidos; testes ao MP. Script pecas/fonte/email_dia3.py | AGENDADO |
 | 09/12 12h12 | API | Copies do Dia 03 (13h, 18h30, 19h30, 19h45, 20h10) em copy/api/dia3.md e aba API linhas 19-24; o MP monta no ManyChat | PROGRAMADO |
 | 09/12 12h17 | Grupo | Dia 03 "É hoje" (GIF os 3 dias) ENVIADO AGORA por ordem do MP no atual (12h17) e nos antigos #2/#3 (12h18), Disparo 1, lenta. Os agendamentos das 13h foram cancelados antes (conferido: cancelado manualmente). As outras peças seguem agendadas | ENVIADO |
+| 09/12 19h42 | Grupo | Dia 03: 10 em 10 (pedido do MP 19h40), só texto, no atual e nos antigos, pela Disparo 1: 19h57, 20h18, 20h27, 20h39, 20h48 (múltiplo de 3). Teste no ALP - NOV 19h41. 18h30, 19h20 e 19h30 enviados |
