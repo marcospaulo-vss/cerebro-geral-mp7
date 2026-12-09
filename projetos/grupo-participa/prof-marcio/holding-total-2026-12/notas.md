@@ -109,3 +109,11 @@ atualizado: 2026-11-30
 ## 09/12 10h40 · API de 08/12 revisada com o log completo
 
 - Revisão da API de 08/12 com o log completo da Infobip: (1) 12h38 vídeo do credor: 22.508 mensagens para 16.519 números, 5.989 receberam 2 vezes, R$ 1.537,04; (2) 18h10 convite: a pausa das 18h12 chegou depois, saíram 13.473 (6.976 entregues, 3.138 recusadas por falta de crédito), R$ 727,28 (o registro de ontem dizia R$ 1,60); (3) 18h49 convite com imagem: 15.312, R$ 1.055,52, 9.063 já tinham recebido às 18h10. Gasto de API real até 08/12: R$ 7.876,48 de R$ 16.000 (saldo R$ 8.123,52). Causa: o vigia do n8n contava só a 1ª página do log; corrigido e republicado. API linhas 14, 15 (nova) e 20; VERBA 8, 9, 13 e 16
+
+### 09/12 10h24 · Onda 3 (Meteórico da base), quarta
+- Ordem dele 10h20: soltar já o e-mail atrasado e a peça dos grupos atuais; grupos atuais pelo 1410; imagem em toda peça de grupo e de API.
+- E-mail lembrete 1 ("Saiu o segundo vídeo no grupo dos alunos"), campanha 4216, listas 01/03/04/09: ENVIADO 10h24. Teste 10h18 (Marcos e Arthur).
+- Grupo exclusivo #1 e #3 (508 pessoas): vídeos 1 e 2 liberados, GIF "O fisco mudou", pelo 1410: ENVIADO 10h24. Teste 10h18 no Contingência.
+- Grupos antigos: seguem SUSPENSOS (ordem de 08/12 17h21).
+- API 12h: template met_video2_u1i (com imagem) submetido em Utilidade, em análise. A met_video2_u1 (sem imagem) já está aprovada.
+- Planilha: E-MAIL linha 30, GRUPO linha 159, NOTAS linha 58.

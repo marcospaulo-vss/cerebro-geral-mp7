@@ -19,6 +19,8 @@ TPL = {
  'holding_total_2026_12_met_fecha_u1': f'Olá, {{{{1}}}}. Aviso sobre {G}: ele fecha para novas entradas na sexta, 11/12, às 8h30. Às 9h, o Prof. Marcio explica no grupo o que mudou no modelo de três células.\n\nToque em Entrar no grupo para acessar.'}
 IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/0e06ad4f-d173-41cf-8915-ccc777f54fdf/ht34-met-convite-api.jpg'  # GIF parado do convite (artes/gif/met_grupo_1800.jpg)
 TPL['holding_total_2026_12_met_convite_u1i'] = TPL['holding_total_2026_12_met_convite_u1']  # mesma copy, com imagem (ordem dele 08/12 18h40)
+TPL['holding_total_2026_12_met_video2_u1i'] = TPL['holding_total_2026_12_met_video2_u1']  # com imagem (ordem dele 09/12 10h20: imagem em grupo e API)
+IMGI = {'holding_total_2026_12_met_video2_u1i': 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/55ad64a0-adf3-4fae-b35b-c181b4810cdd/ht34-met-video2-api.jpg'}
 def req(url, b=None):
     r = urllib.request.Request(url, data=json.dumps(b).encode() if b else None, method='POST' if b else 'GET', headers=H)
     return json.loads(urllib.request.urlopen(r, timeout=60).read())
@@ -28,7 +30,7 @@ if __name__ == '__main__':
     for nome, txt in TPL.items():
         if nome in ja or '--status' in sys.argv: continue
         s = {'body': {'text': txt, 'examples': ['Maria']}, 'type': 'TEXT', 'buttons': [{'type': 'URL', 'text': 'Entrar no grupo', 'url': LINK}]}
-        if nome.endswith('_u1i'): s['type'] = 'MEDIA'; s['header'] = {'format': 'IMAGE', 'example': IMG}
+        if nome.endswith('_u1i'): s['type'] = 'MEDIA'; s['header'] = {'format': 'IMAGE', 'example': IMGI.get(nome, IMG)}
         try: d = req(f'{IB}/whatsapp/2/senders/{FROM}/templates', {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': s}); print(nome, 'enviado', d.get('status'), d.get('category'))
         except urllib.error.HTTPError as e: print(nome, 'ERRO', e.code, e.read().decode()[:300])
     ja = existentes()

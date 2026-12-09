@@ -94,3 +94,29 @@ if __name__ == '__main__':
             m += [{'type': 'extendedTextMessage', 'message': {'text': f'— GRUPOS ANTIGOS · {ANT[i][0]} —'}}, {'type': 'extendedTextMessage', 'message': {'text': ANT[i][1]}}]
         print('grupo', post({'releaseId': 'JdyS5RoWxQk57twFG9Im', 'accountsFrom': 'accounts', 'accounts': ['KQXPt5wwslHavxEWlJJ7'], 'to': {'type': 'groups', 'ids': ['120363409772085182']}, 'data': {'messages': m}}))
     if '--teste' in a or '--email-teste' in a: email_teste()
+
+# ---- envio real (só com ordem dele) ----
+REL_EXC, GIDS_EXC, C1410 = 'm6HQ3OAKjLpb76KUYgwV', ['120363433512505253', '120363413880533240'], '2a8oyMqu4Gd99qnPSEnw'  # grupos atuais pelo 1410 (ordem dele, 09/12)
+GIF_QUA = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/5baa15c9-8feb-4bd8-87eb-1f8615b5a285/met_grupo_qua_1200.mp4'
+REG = os.path.expanduser('~/.local/share/ht34/onda3_qua.jsonl')
+def ja(p): return os.path.exists(REG) and any(json.loads(l).get('peca') == p for l in open(REG))
+def anota(d): open(REG, 'a').write(json.dumps(d) + '\n')
+def enviar_exc(p, quando=None):
+    if ja('exc-' + p): sys.exit('já enviado: exc-' + p)
+    h, tipo, t = EXC[p]
+    m = [{'type': 'videoMessage', 'message': {'video': {'url': GIF_QUA}, 'gifPlayback': True, 'caption': t}}] if tipo == 'texto' else msgs_exc(p)
+    b = {'releaseId': REL_EXC, 'accountsFrom': 'accounts', 'accounts': [C1410], 'to': {'type': 'groups', 'ids': GIDS_EXC}, 'data': {'messages': m},
+         'options': {'shippingSpeed': 'custom', 'customShippingSpeed': {'min': 40, 'max': 70}}}
+    if quando: b['scheduledTo'] = quando
+    anota({'peca': 'exc-' + p, 'estado': 'iniciado'}); r = post(b); anota({'peca': 'exc-' + p, 'acao': r.get('id'), 'agendado': quando, 'r': str(r)[:200]}); print(r)
+def enviar_email():
+    if ja('email-l1'): sys.exit('já enviado: email-l1')
+    import email_met_convite as E, time
+    E.V['L1'] = EMAIL; m = E.msg('L1')
+    d = {'type': 'single', 'name': '[holding-total-2026-12] E-MAIL · METEÓRICO DA BASE · LEMBRETE 1 (QUA) (email-met-02)', 'sdate': time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(time.time() + 120)),
+         'status': '1', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', f'm[{m}]': '100'}
+    for l in EMAIL['listas']: d[f'p[{l}]'] = l
+    anota({'peca': 'email-l1', 'estado': 'iniciado'}); r = E.v1('campaign_create', d); anota({'peca': 'email-l1', 'camp': r.get('id'), 'sdate': d['sdate']}); print(r.get('id'), r.get('result_message'), d['sdate'])
+if __name__ == '__main__':
+    if '--enviar-exc' in sys.argv: enviar_exc(sys.argv[sys.argv.index('--enviar-exc') + 1], sys.argv[sys.argv.index('--quando') + 1] if '--quando' in sys.argv else None)
+    if '--enviar-email' in sys.argv: enviar_email()
