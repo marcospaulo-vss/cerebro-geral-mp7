@@ -1,5 +1,5 @@
 """Verificador de copy no padrão da Ana Vieira (guia: mensageria/revisao-ana.md). Aponta o que ela costuma corrigir, antes de mandar para revisão.
-Uso: python3 -I mensageria/revisao_ana.py arquivo.txt | -t "texto" | --sem07 (copies da 2ª e 3ª noite do Seminário)"""
+Uso: python3 -I mensageria/revisao_ana.py arquivo.txt | -t "texto" | --sem07 (copies da 3ª noite do Seminário: grupo, API, e-mail e ações)"""
 import re, sys
 
 REGRAS = [
@@ -35,10 +35,11 @@ def sem07():
     sys.dont_write_bytecode = True
     B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'projetos/grupo-participa/elaine/sem-07-2026-12/pecas/fonte/')
     def mod(n, p): s = u.spec_from_file_location(n, B + p); m = u.module_from_spec(s); s.loader.exec_module(m); return m
-    P = mod('p2', 'noite2/pecas.py'); E = mod('em', 'disparos_email.py')
-    out = {i: P.texto_grupo(i) for i in P.GRUPO}
+    P = mod('p3', 'noite3/pecas.py'); E = mod('em', 'disparos_email.py')
+    out = {i: P.texto_grupo(i) for i in list(P.GRUPO_TODOS) + list(P.ENQ)}
     out.update({i: P.texto_api(i, 'Maria') for i in P.API})
-    out.update({k: E.texto(k) for k in ('E017', 'E018', 'E037', 'E038', 'E019', 'E020', 'E021', 'E022')})
+    out.update({k: E.texto(k) for k in P.EMAIL})
+    out.update({k: v[2] for k, v in P.ACAO.items()})
     return out
 
 if __name__ == '__main__':
