@@ -130,3 +130,4 @@ atualizado: 2026-11-30
 - Canceladas as 3 ações do 3994 (Segredos 48, HT Antigos 11, ITBI 6). Ficam as 4 do 1410 (33 grupos) e a enquete no exclusivo. Planilha: GRUPO 156, NOTAS 60.
 - Regra para os próximos agendamentos: conferir o status da conta no SendFlow (banida ou desconectada) antes de cada agendamento.
 | 09/12 11h50 | GRUPO | Ordem dele: lembrete das 12h nos grupos antigos que eram do 3994 vai pelo 5975 (conectado, não suspenso, admin em 63 de 65). Teste no Contingência 11h48; agendado 12h em Segredos 48, HT Antigos 11, ITBI 4 (ITBI #4 e #5 sem número admin). Modo seguro | AGENDADO | R$ 0 |
+| 09/12 12h00 | API | Vídeo 2 com imagem (met_video2_u1i, Utilidade) ENVIADO 12:00–12:01: 15.353 aceitos, 1 rejeitado; teste 11h55 no 1203 e Arthur; bulk ht34-api-met-video2_img; ~R$ 1.228 estimado | ENVIADO | ~R$ 1.228 |
