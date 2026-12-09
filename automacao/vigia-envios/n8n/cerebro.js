@@ -103,7 +103,7 @@ function ibBulk(bulk, ini) {
     const url = `${K.ib}/whatsapp/2/logs?bulkId=${encodeURIComponent(bulk)}&sentSince=${encodeURIComponent(fmtIB(a))}&sentUntil=${encodeURIComponent(fmtIB(b))}&limit=1000`;
     const r = req(`ibl:${bulk}:${t}:${w}`, { svc: 'iblog', method: 'GET', url, bulk });
     if (r.erro) throw new Error('log da Infobip: ' + r.erro);
-    if (r.n >= 1000 && w > 1000) { w = w / 2; continue; }
+    if (r.n >= 900 && w > 1000) { w = w / 2; continue; }  // 09/12: a Infobip corta antes de 1.000 (voltou 998 e 997); com >= 1000 o vigia contava só a 1ª página
     for (const [g, c] of Object.entries(r.st)) { st[g] = (st[g] || 0) + c; tot += c; }
     preco += r.preco; t += w;
     if (r.n < 300) w = Math.min(w * 2, 600e3);
