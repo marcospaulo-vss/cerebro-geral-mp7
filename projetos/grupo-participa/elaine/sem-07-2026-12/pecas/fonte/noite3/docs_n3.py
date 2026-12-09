@@ -16,7 +16,8 @@ DOC = {'G048': '1IFLKPPhnBPsQBAaXmnAuYKpH3IQmLdAjScL2qqtHmWY', 'G049': '1ARcOyuq
  'A041': '1x1FVcPqGnOKU-787Qj358IM2jdRlAQPVxXy5sb-DmgU', 'A042': '1vx7HY6tSUAuiVge8zzmWMN5PqW3oz87iiNzVhZAaRLk', 'A043': '1vuvnN63Ej5HnaeOvTC3iC7T3_HYLnK5iU7EuiIK18Nk',
  'A044': '1GN_GAJHNKCK7o2aHdPID0cu9fI-AjHZm4jPHnu_VXdw', 'A045': '1dtxnk5rApktErQHAS0nDOQihiRGbcihmtnTg_KbROy0', 'A046': '1IELtmhPjLiQE-q08spkomDTviPKBmnGL5wUM1hUMkZw',
  'E019': '1CvnQ1HKL8-cNXq8ooicPwXaRE6AB1hpxhbpPq6HFTpI', 'E020': '15YDPftZF6gvG26lkRVpMuIytr3fT_MxmDcWDioG-B0o', 'E021': '1TNV3vFlLhYPzeXldck4fHu7ZsCUOjLiPVI7MQDdfIDs',
- 'E022': '1TfHaLFh3s1ny8p9LruyM6iUqFsjzFjjE4hrRGBvMMFU'}
+ 'E022': '1TfHaLFh3s1ny8p9LruyM6iUqFsjzFjjE4hrRGBvMMFU',
+ 'E039': '1bV4f74KEQugFTSlS3ou8Y0Ee4f5ByP3RbrIgkWypReU', 'E040': '173VAeqMMnu_hEadlR3WOJnq01vV2Tm7BIRl177JWfI0'}
 G065_NOME = 'Seminário · Sessão aberta'
 u16 = lambda t: len(t.encode('utf-16-le')) // 2
 OBS = 'Fonte: roteiro do CPL 3 (24/11); horário estimado pelo minuto da fala. Revisado pelo verificador do padrão da Ana.'
@@ -47,7 +48,7 @@ def conteudo(i):
     e = E.P[i]; h, s = P.EMAIL[i]
     st = 'SÓ COM ORDEM (oferta: preço, prazo e garantias a confirmar)' if i == 'E022' else 'REVISÃO'
     ficha = f'Canal: e-mail ActiveCampaign, inscritos (lista 732) · Assunto: {e[4]} · Pré-cabeçalho: {e[5]} · Botão: {e[6]} → {e[7]} · Status: {st}'
-    return f'{i} · CPL 3 · 09/12 {h} · e-mail', ficha, [], [], E.texto(i)
+    return f'{i} · CPL 3 · 09/12 {h} · e-mail', ficha, [GI + f'previa_n3_{i}.jpg'], [], E.texto(i)
 def req(i, fim, rev):
     tit, ficha, prev, arte, copy = conteudo(i)
     partes = [(tit, 'HEADING_1'), ('Ficha', 'HEADING_2'), (ficha, 'NORMAL_TEXT')]
