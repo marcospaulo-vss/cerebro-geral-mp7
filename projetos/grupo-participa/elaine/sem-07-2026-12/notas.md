@@ -297,3 +297,4 @@ atualizado: 2026-11-25
 | 09/12 19h44 | Grupo antigo | 10 em 10 da 3ª noite nos antigos do Prof. Marcio (2 campanhas, pelo 6247, GIF + link -gm): G059 19h57, G060 20h09, G061 20h12, G062 20h18, G063 20h27. Antigos da Elaine fora (campanha sem número ligado). API: verba estourada (R$ 6.603,76 de R$ 6.500); lista Rio não saiu (templates Marketing) | AGENDADO | — |
 | 09/12 19h51 | API | A044 Ainda dá tempo, ordem dele: 2.140 inscritos, teste 1203 + Arthur, R$ 171,20 (acima da verba) | ENVIADO | R$ 171,20 |
 | 09/12 20h13 | Grupo antigo | Antigos da Elaine pelo 0541 (47 grupos, método da 2ª noite por GID): G061 ainda dá tempo enviada 20h13, G063 agendada 20h27 | ENVIADO / AGENDADO | — |
+| 09/12 20h56 | Pitch | Ordem dele 20h55: G064 nos 4 grupos atuais + 47 antigos da Elaine (0541) e E022 lista 732 (campanha 4223), R$ 1.297 em 2x R$ 672,82 até 23h59, checkout off=7nbe1v96 com sck. Sem API | ENVIADO | — |
