@@ -117,3 +117,10 @@ atualizado: 2026-11-30
 - Grupos antigos: seguem SUSPENSOS (ordem de 08/12 17h21).
 - API 12h: template met_video2_u1i (com imagem) submetido em Utilidade, em análise. A met_video2_u1 (sem imagem) já está aprovada.
 - Planilha: E-MAIL linha 30, GRUPO linha 159, NOTAS linha 58.
+
+### 09/12 10h35 · agendamentos de hoje (ordem dele 10h25: "e-mail, API, grupo antigo e atual, com as mensagens e links do artefato")
+- 12h grupos antigos: lembrete com GIF, 98 grupos (3994: Segredos 48, HT Antigos 11, ITBI 6; 1410: Leads 15, BF26 9+6+3), modo seguro. Os antigos voltam por ordem dele (estavam suspensos desde 08/12 17h21). A peça das 10h ficou junto com a das 12h. Teste 10h26 no Contingência.
+- 12h grupo exclusivo: enquete pelo 1410.
+- 12h API vídeo 2 para 15.353: agendador local (11h55 teste no 1203 e Arthur; 12h envio). Com imagem se a met_video2_u1i aprovar até 11h55.
+- E-mail: o de hoje já saiu às 10h24. 17h áudio: pendente da gravação do Prof. Marcio.
+- Planilha: GRUPO 156 e 160, API 16, NOTAS 59. Corrigido um engano: o status foi gravado na linha 157 e voltou ao texto original.
