@@ -300,3 +300,10 @@ atualizado: 2026-11-25
 | 09/12 20h56 | Pitch | Ordem dele 20h55: G064 nos 4 grupos atuais + 47 antigos da Elaine (0541) e E022 lista 732 (campanha 4223), R$ 1.297 em 2x R$ 672,82 até 23h59, checkout off=7nbe1v96 com sck. Sem API | ENVIADO | — |
 | 09/12 21h38 | Oferta | Régua até 23h59 (ordem dele): grupos atuais 21h42, 22h27, 23h27, 23h48; antigos Elaine 23h27; e-mail 21h57 (4226) e 23h27 (4227). Links Switchy com sck por peça | AGENDADO | — |
 | 09/12 21h54 | Oferta | Atendimento prioritário com a Dra. (ordem dele): grupos 21h57, 22h27, 22h57 (atuais + antigos), 23h48; e-mails 21h57 e 23h27 com a frase e prévia | AGENDADO | — |
+
+## 10/12 10h47 · Dia 4 (nova oportunidade): grupo, e-mail e API
+- Ordem: "mande nos grupos, API e e-mail" e "mande grupo agora". G068 saiu às 10h47 nos 4 grupos atuais (0541) e em 47 grupos antigos (link nova-oportunidade-ga). G069–G079 agendados, cada um com teste no Contingência 5 min antes. GIFs refeitos, um modelo por horário (noite4/gif/gera.js).
+- Nome dos grupos: o Marcos não gostou de "Seminário · Dia 4". Ficou "Nova Oportunidade · Seminário de Estruturação Patrimonial - Dra Elaine Montenegro", com descrição nova. A troca das 19h18 ("estamos ao vivo") foi cancelada.
+- E-mail: E043 11h57, E044 18h27, E045 19h27 (AC 4237–4239, lista 732).
+- API: A046 11h57 (noite_hoje_u2, {{2}} = "nova") e A047 18h27 (noite_1hora_u2) pelo relógio noite4/roda.py, cerca de 2.142 inscritos, estimativa de R$ 171 cada. A048 e A049 usam template novo; a Meta já marcou como Marketing e, se ficar assim, não saem.
+- Links do Switchy (-ap, -e, -ga) apontam para o grupo do Seminário até sair o link da transmissão; depois troco o destino.
