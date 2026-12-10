@@ -17,7 +17,7 @@ Quem ainda não viu algum vídeo, ainda dá tempo hoje à noite: {P2}
 {FIM}"""),
  'qui2133': ('21:33', f"""Meus amigos, o vídeo de hoje terminou numa pergunta: se tanto bilionário ainda tem participação no próprio nome, o que está passando despercebido? Amanhã eu vou responder, e quem ainda não assistiu ao vídeo 3 consegue ver hoje: {P2}
 
-Amanhã a porta do grupo fecha às *8h30*. Às *9h* sai aqui o vídeo, de mais ou menos 10 minutos, e vale assistir do começo, porque a primeira parte é a resposta e a segunda é o convite. Logo depois, às *9h07*, eu mando o link do convite, que é só para quem está neste grupo e *vale até as 19h*.
+Amanhã a porta do grupo fecha às *8h30*. Às *9h* eu mando aqui o link da página com o vídeo, de mais ou menos 10 minutos, e vale assistir do começo, porque a primeira parte é a resposta e a segunda é o convite. Logo depois, às *9h07*, eu mando o link do convite, que é só para quem está neste grupo e *vale até as 19h*.
 
 Quem é do Método Perfeito também confirma a sua vaga por aqui amanhã.
 

@@ -21,6 +21,7 @@ IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaY
 TPL['holding_total_2026_12_met_convite_u1i'] = TPL['holding_total_2026_12_met_convite_u1']  # mesma copy, com imagem (ordem dele 08/12 18h40)
 TPL['holding_total_2026_12_met_video2_u1i'] = TPL['holding_total_2026_12_met_video2_u1']  # com imagem (ordem dele 09/12 10h20: imagem em grupo e API)
 IMGI = {'holding_total_2026_12_met_video2_u1i': 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/55ad64a0-adf3-4fae-b35b-c181b4810cdd/ht34-met-video2-api.jpg'}
+TPL['holding_total_2026_12_met_sex0703_u1'] = 'Bom dia, {{1}}. Lembrete do grupo dos alunos do Prof. Marcio: a explicação começa hoje às 9h e a entrada no grupo fecha às 8h30. Para entrar, use o botão abaixo.'  # Arthur msg 22 (10/12 15h39), API sex 07h03
 def req(url, b=None):
     r = urllib.request.Request(url, data=json.dumps(b).encode() if b else None, method='POST' if b else 'GET', headers=H)
     return json.loads(urllib.request.urlopen(r, timeout=60).read())
