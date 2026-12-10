@@ -148,3 +148,5 @@ atualizado: 2026-11-30
 - Cancelado no SendFlow: grupo exclusivo 12h57 e 21h27 (1410) e grupos antigos 20h57 (7 ações). E-mail 20h57 (AC 4233) voltou a rascunho. API de 11/12 7h e áudio das 16h57: cancelados.
 - Conferido: nenhuma ação agendada em 1410, 5975, 6247 e 6536. Já tinham saído antes da ordem: vídeo 3 (08h58), antigos 09h27, API 09h21 (15.353), e-mail 09h09 (5.645).
 - Próximo passo: esperar a comunicação nova e refazer grupo atual, grupo antigo, e-mail e API.
+
+- 11:35 · Enquete do grupo exclusivo ("você já assistiu aos vídeos?", Arthur aprovou no Slack às 11h10): teste no Contingência e envio pelo 1410, por ordem do Marcos. "aulas" virou "vídeos".
