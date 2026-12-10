@@ -102,3 +102,5 @@ Responder com: link da campanha (`https://sndflw.com/i/<releaseId>`), convite di
 - `update-release` com descrição não chega aos grupos que já existem: usar `update-group-description-action`.
 - Quem troca nome ou descrição precisa ser ADM do grupo, senão volta "forbidden".
 - Depois de criar, registrar o grupo e os números na aba NÚMEROS da planilha e conferir no painel, em Grupos › Números e links.
+- **Testar o link `sndflw.com/i/<releaseId>` só com User-Agent de navegador** (10/12/2026): para robô (curl puro) ele devolve convites aleatórios, até de campanha que não existe. No navegador leva ao grupo certo, ou dá 404 "nenhum grupo disponível" enquanto o grupo não nasce.
+- Antes de escolher o criador, ver `list-accounts` (`whatsappSuspension`) e as últimas ações do número: banido, com "Connection Closed" recente ou no meio de envio não cria grupo (10/12/2026).
