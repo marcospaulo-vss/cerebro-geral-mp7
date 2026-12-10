@@ -26,8 +26,8 @@ EM = {  # id: (hora, slug, assunto, frase de abertura)
  'E042': ('23:27', 'ultima-noite-e', 'Às 23h59 termina o valor de R$ 1.297',
           'Faltam poucos minutos: às 23h59 de hoje termina o valor de R$ 1.297. À meia-noite, a Sessão de Viabilidade passa para R$ 1.497.'),
 }
-def slug_dest(s):
-    suf = s.rsplit('-', 1)[1]; src, med = SRC[suf]; return CK + urllib.parse.quote(f'{src}|{med}|seminario-elaine-2026-12|cpl3-{s}|carrinho')
+def slug_dest(s):  # 21h44, ordem dele: o link leva à página da Sessão (/sv), não ao checkout
+    suf = s.rsplit('-', 1)[1]; src, med = SRC[suf]; return f'https://guardioesdolegado.com.br/sv/?utm_source={src}&utm_medium={med}&utm_campaign=sem-07-2026-12&utm_content={s}'
 def html(i):
     h, s, ass, abre = EM[i]; b = E.corpo('E022')
     b = b.replace('Você viu nas três noites: a etapa mais importante é a primeira. É ela que eu abri agora, ao vivo.', abre)
