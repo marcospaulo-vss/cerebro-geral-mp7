@@ -1,10 +1,12 @@
 ---
 tipo: projeto
 projeto: congresso-thb-2026-12
-atualizado: 2026-11-27
+atualizado: 2026-12-10
 ---
 
 # Congresso Online do Time Holding Brasil · mensageria
+
+> **ADIADO em 10/12: novas datas 15, 16 e 17/01/2027, isenção até 14/01.** As datas de dezembro abaixo são históricas.
 
 Tudo o que se sabe do Congresso, lido no Slack e no gp-operacoes em 27/11/2026. Concepção da mensageria: [[concepcao-mensageria]]. Diário: [[notas]].
 

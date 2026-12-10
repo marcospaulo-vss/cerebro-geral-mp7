@@ -142,3 +142,15 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Links no Switchy: `o.timeholdingbrasil.com.br/falta-uma-semana-<lista>-ap`, com a UTM exata do doc.
 - Falta: listas do Victor (sem os pré-inscritos), e-mail e grupos do Time, ordem de envio.
 - Planilha: API linha 14 (PROGRAMADO), NOTAS linha 21.
+
+## 10/12 14h · Congresso ADIADO para 15, 16 e 17/01/2027 · proposta de comunicado (nada enviado)
+
+- Ordem dele: comunicado urgente com arte e logo do Time Holding Brasil, para inscritos e não inscritos, em grupo, API e e-mail, com o link de inscrição.
+- Página já atualizada: 15 a 17/01, isenção até 14/01, sala às 9h (domingo termina às 14h).
+- 8 peças em `pecas/adiamento/gera.py`: G1, E1 e A1 (inscritos, 16h57), G2, E2 e A2 (não inscritos, 17h57), G3 e E3 (11/12, 8h27, "hoje não tem Congresso").
+- Público em 10/12: 591 inscritos (586 com celular), 516 pessoas nos grupos #1 e #2, 7.253 não inscritos por e-mail, ~8.238 por API. API até R$ 707.
+- 8 links no Switchy: `congresso-em-janeiro-{ap,e,g}`, `isencao-ate-14-01-{ap,e,g}`, `hoje-nao-tem-congresso-{e,g}`.
+- Doc da proposta: https://docs.google.com/document/d/1yjBtx0KRWV9YM_BoNOIpO9_3PyGdNBtye8QxKo3OIks/edit
+- Nenhum envio com a data antiga estava agendado (AC e SendFlow conferidos). Peças antigas que nunca saíram: CANCELADO.
+- Falta: aprovação, quais grupos do Time recebem a G2, confirmar que a inscrição continua valendo, templates na Meta, trocar nome e descrição dos 2 grupos.
+- Planilha: API 16 a 19, E-MAIL 14 a 19, GRUPO 7 a 9, NOTAS 34.
