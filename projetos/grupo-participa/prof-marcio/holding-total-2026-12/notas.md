@@ -141,3 +141,4 @@ atualizado: 2026-11-30
 - Áudio das 16h57: aguarda a gravação do Prof. Marcio. API: só uma, por ordem dele (11h57 ou 20h57, a definir).
 - Testes no Contingência (0541) e e-mail para Marcos e Arthur às 8h00. Planilha: GRUPO 42 (cancelado), 162–167; E-MAIL 31 e 33; NOTAS.
 | 10/12 09h17 | Meteórico | Ordem dele (9h10): massificar de manhã nos antigos. Lembrete dos antigos 11h57 → 9h27 (96 grupos); API única vídeo 3 às 9h21 (teste 9h13), a das 21h cancelada; e-mail 9h09 saiu (5.645); exclusivo 8h58 saiu | AGENDADO | ~R$ 1.228 |
+| 10/12 09h22 | API | Vídeo 3 (met_video3_u1) ENVIADO 9h21–9h22: 15.353 aceitos, 1 rejeitado, bulk ht34-api-met-video3 | ENVIADO | ~R$ 1.228 |
