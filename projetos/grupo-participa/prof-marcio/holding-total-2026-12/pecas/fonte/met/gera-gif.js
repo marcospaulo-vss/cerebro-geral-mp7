@@ -1,4 +1,4 @@
-// tipo: script · atualizado: 2026-12-08
+// tipo: script · atualizado: 2026-12-10
 // GIFs dos grupos antigos do Meteórico da base (Onda 3 HT34), no padrão aprovado em 08/12 (um modelo por horário, foto parada,
 // só texto e elementos se mexem). Identidade do HT sem citar Holding Total: fundo escuro, laranja #ff7a1a, Montserrat.
 // Saída: <id>.mp4 (1080x1350, 12 qps, 4 s, para gifPlayback no SendFlow) e <id>.jpg (último quadro).
@@ -48,6 +48,35 @@ met_grupo_qua_1200: `<style>.nt{position:absolute;left:60px;right:60px;top:-300p
 <div class="nt">${av(120)}<div style="flex:1"><div class="l1"><span>WhatsApp · Holding em 2027</span>agora</div><div class="l2">Prof. Marcio: vídeo 2 no ar</div><div class="l3">"O fisco mudou de comportamento"</div></div></div>
 <div class="big an" style="animation-delay:1.2s">O fisco<br><span class="o">mudou.</span></div>
 <div class="sub an" style="animation-delay:2s">A mira dele é a holding feita no improviso.<br><span class="o">Sexta, 9h, eu explico. A porta fecha 8h30.</span></div>${rod}`,
+// Quinta 9h (grupo exclusivo): vídeo 3 no ar, a pergunta dos bilionários (sem a palavra "aula").
+met_grupo_qui_0900: `<style>.pill{position:absolute;left:60px;top:200px;background:#ff7a1a;color:#111;font-size:40px;font-weight:800;border-radius:60px;padding:16px 36px;animation:pop .6s .2s both}
+.big{position:absolute;left:60px;right:60px;top:340px;font-size:112px;font-weight:800;line-height:1.0;letter-spacing:-.03em}
+.n3{position:absolute;right:-40px;bottom:120px;font-size:760px;font-weight:800;line-height:1;color:#ff7a1a;opacity:.13}
+.sub{position:absolute;left:60px;right:60px;top:930px;font-size:46px;font-weight:600;line-height:1.25}</style>
+<div class="fundo"></div><div class="n3">3</div>
+<div class="pill">VÍDEO 3 NO AR · 3 MIN</div>
+<div class="big an" style="animation-delay:.8s">Será que todo bilionário <span class="o">já doou as cotas?</span></div>
+<div class="sub an" style="animation-delay:1.8s">Amanhã, 9h, eu respondo aqui no grupo.</div>${rod}`,
+// Quinta 12h (grupos antigos): a porta fecha amanhã. Cadeado e relógio da porta.
+met_grupo_qui_1200: `<style>.t1{position:absolute;left:60px;right:60px;top:140px;font-size:54px;font-weight:600;line-height:1.2;color:#c9d0cd}
+.big{position:absolute;left:60px;right:60px;top:300px;font-size:150px;font-weight:800;line-height:.95;letter-spacing:-.04em}
+.bar{position:absolute;left:60px;right:60px;top:760px;height:34px;border-radius:30px;background:#2e3633;overflow:hidden}.bar i{display:block;height:100%;width:100%;background:#ff7a1a;animation:esv 3s .6s ease-in forwards}
+@keyframes esv{to{width:18%}}.bl{position:absolute;left:60px;right:60px;top:820px;display:flex;justify-content:space-between;font-size:30px;color:#9aa39f;font-weight:700}
+.sub{position:absolute;left:60px;right:60px;top:930px;font-size:46px;font-weight:600;line-height:1.25}</style>
+<div class="fundo"></div>
+<div class="t1 an" style="animation-delay:.1s">Grupo dos alunos · Holding em 2027</div>
+<div class="big an" style="animation-delay:.4s">A porta<br>fecha<br><span class="o">amanhã.</span></div>
+<div class="bar"><i></i></div><div class="bl"><span>HOJE</span><span class="o">SEXTA, 8H30</span></div>
+<div class="sub an" style="animation-delay:2.2s">Às 9h eu explico o que mudou no modelo de três células. <span class="o">Só lá dentro.</span></div>${rod}`,
+// Quinta 21h (grupos antigos): último dia (ordem dele 10/12 8h06, era "última noite"). Relógio, convite e botão pulsando.
+met_grupo_qui_2100: `<style>.lua{position:absolute;right:90px;top:110px;width:170px;height:170px;border-radius:50%;border:12px solid #ff7a1a;animation:pop .7s .2s both}.lua:after{content:"";position:absolute;left:67px;top:22px;width:12px;height:60px;background:#ff7a1a;border-radius:6px;transform-origin:6px 58px;animation:gira 3s linear infinite}@keyframes gira{to{transform:rotate(360deg)}}
+.big{position:absolute;left:60px;right:60px;top:300px;font-size:170px;font-weight:800;line-height:.92;letter-spacing:-.04em}
+.sub{position:absolute;left:60px;right:60px;top:690px;font-size:48px;font-weight:600;line-height:1.25}
+.bt{position:absolute;left:120px;right:120px;top:960px;background:#00a884;color:#0b141a;text-align:center;font-size:46px;font-weight:800;border-radius:70px;padding:30px;opacity:0;animation:pop .6s 2.2s forwards,pulsa 1s 2.9s infinite}</style>
+<div class="fundo"></div><div class="lua"></div>
+<div class="big an" style="animation-delay:.5s">Último<br><span class="o">dia.</span></div>
+<div class="sub an" style="animation-delay:1.3s">A porta do grupo fecha amanhã às 8h30.<br>Às 9h, eu explico o que mudou.</div>
+<div class="bt">Entrar no grupo</div>${rod}`,
 };
 fs.mkdirSync(saida, { recursive: true }); fs.copyFileSync(path.join(H, 'DSC02022_t.png'), path.join(saida, 'DSC02022_t.png'));
 for (const [id, corpo] of Object.entries(P)) {

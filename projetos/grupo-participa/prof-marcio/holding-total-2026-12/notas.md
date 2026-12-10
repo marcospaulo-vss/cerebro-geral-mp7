@@ -133,3 +133,10 @@ atualizado: 2026-11-30
 | 09/12 12h00 | API | Vídeo 2 com imagem (met_video2_u1i, Utilidade) ENVIADO 12:00–12:01: 15.353 aceitos, 1 rejeitado; teste 11h55 no 1203 e Arthur; bulk ht34-api-met-video2_img; ~R$ 1.228 estimado | ENVIADO | ~R$ 1.228 |
 | 09/12 12h58 | GRUPO | Exclusivo "Holding em 2027": #1 com 604 (limite da campanha 450, SendFlow não marcou) marcado como CHEIO por ordem dele; #3 fechado para só admins (1410, sucesso); links holding-2027-g/-ap/-e/-mp redirecionados do convite do #1 para o do #3. Envios do exclusivo já vão para #1 e #3 | FEITO | R$ 0 |
 | 09/12 17h46 | GRUPO | Exclusivo "Holding em 2027" #1 e #3: áudio de voz do Prof. Marcio (48 s, roteiro da qua 17h com o resultado da enquete), teste no Contingência pelo 0541, envio pelo 1410. Linhas 156 (antigos 12h) e 160 (enquete 12h) corrigidas para ENVIADO | ENVIADO | R$ 0 |
+
+### 10/12 08h12 · Meteórico de quinta: tudo agendado (ordem dele)
+- Grupo exclusivo (#1 e #3, pelo 1410): 8h57 vídeo 3 com GIF (a página libera o vídeo às 9h), 12h57 "a origem: agosto", 21h27 aviso prático de sexta.
+- Grupos antigos (96: 5975 nos 63 que eram do 3994, ITBI só #1 a #3 e o sem número; 1410 nos 33): 11h57 lembrete e 20h57 "último dia" (era "última noite", trocado por ordem dele às 8h06; 7 ações antigas canceladas). GIF novo por horário (fonte/met/gera-gif.js).
+- E-mail (listas 01, 03, 04 e 09): 9h09 lembrete 2 (4232) e 20h57 "a porta fecha amanhã" (4233), sem a frase "não vai para o YouTube" (não confirmada com o Arthur).
+- Áudio das 16h57: aguarda a gravação do Prof. Marcio. API: só uma, por ordem dele (11h57 ou 20h57, a definir).
+- Testes no Contingência (0541) e e-mail para Marcos e Arthur às 8h00. Planilha: GRUPO 42 (cancelado), 162–167; E-MAIL 31 e 33; NOTAS.
