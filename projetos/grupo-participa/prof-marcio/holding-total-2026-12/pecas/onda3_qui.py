@@ -51,7 +51,8 @@ Quem é do Método Perfeito: amanhã você também confirma a sua vaga por aqui.
 {FIM}"""),
 }
 ANT = {  # grupos antigos (TA, MP), GIF + legenda, link antes do "ver mais"
- 'qui1200': ('11:57', '1200', f"""Meus amigos, *amanhã às 9h* eu explico no grupo dos alunos *o que mudou no modelo de três células*.
+ 'qui1200': ('09:27', '1200',  # adiantado de 11h57 (ordem dele 10/12 9h10: massificar de manhã nos antigos)
+                  f"""Meus amigos, *amanhã às 9h* eu explico no grupo dos alunos *o que mudou no modelo de três células*.
 
 Entre aqui: {LG}
 

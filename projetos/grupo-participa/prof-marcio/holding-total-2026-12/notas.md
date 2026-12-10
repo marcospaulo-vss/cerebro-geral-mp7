@@ -140,3 +140,4 @@ atualizado: 2026-11-30
 - E-mail (listas 01, 03, 04 e 09): 9h09 lembrete 2 (4232) e 20h57 "a porta fecha amanhã" (4233), sem a frase "não vai para o YouTube" (não confirmada com o Arthur).
 - Áudio das 16h57: aguarda a gravação do Prof. Marcio. API: só uma, por ordem dele (11h57 ou 20h57, a definir).
 - Testes no Contingência (0541) e e-mail para Marcos e Arthur às 8h00. Planilha: GRUPO 42 (cancelado), 162–167; E-MAIL 31 e 33; NOTAS.
+| 10/12 09h17 | Meteórico | Ordem dele (9h10): massificar de manhã nos antigos. Lembrete dos antigos 11h57 → 9h27 (96 grupos); API única vídeo 3 às 9h21 (teste 9h13), a das 21h cancelada; e-mail 9h09 saiu (5.645); exclusivo 8h58 saiu | AGENDADO | ~R$ 1.228 |
