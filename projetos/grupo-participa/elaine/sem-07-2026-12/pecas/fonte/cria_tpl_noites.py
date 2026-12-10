@@ -35,3 +35,9 @@ if 'status' in a:
     s, d = ib('GET', f'/whatsapp/2/senders/{FROM}/templates')
     for t in sorted(d['templates'], key=lambda t: t['name']):
         if '_noite_' in t['name'] or 'mqlantigo' in t['name']: print(t['name'], t['status'], t['category'])
+# 10/12 19h58, ordem do Marcos ("aprove duas: ainda dá tempo e cadê você"): clones EXATOS do noite_ainda_u1 (Utilidade), só muda o nome; o "cadê você" vem na arte
+if 'tpl_n4' in a:
+    for n in ('sem_07_2026_12_nova_cade_u1', 'sem_07_2026_12_nova_ainda_u2'):
+        tp = {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'header': {'format': 'IMAGE', 'example': EX}, 'body': {'text': OI + T['ainda'], 'examples': ['Maria', 'nova']}, 'type': 'MEDIA',
+              'buttons': [{'type': 'URL', 'text': 'Acessar', 'url': 'https://o.guardioesdolegado.com.br/{{1}}', 'example': 'https://o.guardioesdolegado.com.br/noite-1-ap'}]}}
+        s, r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', tp); print(n, s, (r.get('status'), r.get('category')) if isinstance(r, dict) else r); time.sleep(2)

@@ -11,8 +11,9 @@ G = 'https://gist.githubusercontent.com/marcospaulo-vss/1c89371002c9c25152b83e65
 API = {'A046': ('11:57', 'api-76', 'sem_07_2026_12_noite_hoje_u2', 'nova-oportunidade-ap', G + 'g068.jpg', ['nova']),
        'A047': ('18:27', 'api-77', 'sem_07_2026_12_noite_1hora_u2', 'daqui-a-pouco-n4-ap', G + 'g073.jpg', ['nova']),
        'A048': ('19:27', 'api-78', 'sem_07_2026_12_noite_hoje_u2', 'comecou-n4-ap', G + 'g076.jpg', ['nova']),  # 18h16: nova_comecou_u1 e noite_aovivo_u3/u4 saíram MARKETING; vai a hoje_u2 (Utilidade, verdadeira às 19h27)
-       'A049': ('19:57', 'api-79', 'sem_07_2026_12_nova_ainda_u1', 'ainda-da-tempo-n4-ap', G + 'g077.jpg', [])}
-HORA, COD, TPL, SLUG, IMG, EXTRA = API[ID]; LS = os.path.expanduser('~/.local/share/sem-07/'); LISTA = f'{LS}noite4-{COD}.lista.json'
+       'A049': ('19:57', 'api-79', 'sem_07_2026_12_noite_ainda_u1', 'ainda-da-tempo-n4-ap', G + 'g077.jpg', ['nova']),  # 19h55 ordem do Marcos: nova_ainda_u1 saiu Marketing; vai a noite_ainda_u1 (Utilidade, {{2}} = nova)
+       'A050': ('20:06', 'api-80', 'sem_07_2026_12_nova_cade_u1', 'cade-voce-n4-ap', G + 'g076.jpg', ['nova'])}  # 19h55 ordem do Marcos: cadê você, clone exato do noite_ainda_u1 (só nome e imagem mudam); só sai se aprovar UTILITY
+HORA, COD, TPL, SLUG, IMG, EXTRA = API[ID]; TPL = os.environ.get('TPL_' + ID, TPL); LS = os.path.expanduser('~/.local/share/sem-07/'); LISTA = f'{LS}noite4-{COD}.lista.json'
 TODOS = {t['name']: t for t in ns['get'](f"{ns['IB']}/whatsapp/2/senders/{ns['FROM']}/templates", ns['H'])['templates']}
 assert TPL in TODOS and TODOS[TPL]['status'] == 'APPROVED' and TODOS[TPL]['category'] == 'UTILITY', (TPL, TODOS.get(TPL, {}).get('status'), TODOS.get(TPL, {}).get('category'))
 def nomes():
