@@ -8,6 +8,9 @@ sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspa
 import onda3_qui as Q
 LG, FIM = Q.LG, Q.FIM
 B1, P1, P2 = ('https://r.timeholdingbrasil.com.br/tres-celulas-2027-' + x for x in ('bv', 'p1', 'p2'))
+U = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/'
+VID = {'ant1430': U + 'c3766a17-9087-4bf3-9b91-06c112c5dd25/depoimento-barbara-guasque.mp4',  # do Matheus Vasconcellos, Slack 10/12 11h45
+       'ant1830': U + '5029bee3-a429-4e33-979b-b39de72cc416/ht34-video-1830.mp4'}  # HT34_video-1830_v2.mp4, Arthur 10/12 11h48, 51 s vertical
 GIF = {'ant1200': 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/ef1ed342-80a0-4759-8f40-2c5d3d58b63a/met_grupo_qui_1200_v2.mp4'}
 P = {  # peca: (canal, hora, mensagens)
  'ant1200': ('ant', '11:57', f"""Meus amigos, nos vídeos desta semana eu mostrei que *a holding familiar de hoje não é mais a de dois anos atrás*, que *o fisco mudou de comportamento* e foi atrás de quem faz no improviso, e que, mesmo assim, a oportunidade nunca foi tão grande: *holding continua sendo um oceano azul* para quem trabalha com método.
@@ -17,6 +20,14 @@ P = {  # peca: (canal, hora, mensagens)
 {LG}
 
 {FIM}"""),
+ 'ant1430': ('ant', '14:27', f"""Meus amigos, quero que vocês conheçam a Bárbara, que é advogada em Balneário Camboriú. Ela conta no vídeo que fez a primeira holding por *R$ 15 mil*, a segunda por *R$ 26 mil* e a terceira por *R$ 120 mil*, e o que mudou de uma para outra não foi sorte, foi o método aplicado caso a caso.
+
+_Resultados individuais. Não são promessa de resultado._
+
+*Amanhã, às 9h*, eu mostro no grupo dos alunos o que mudou no método desde agosto. *A porta fecha amanhã às 8h30*: {LG}
+
+{FIM}"""),
+ 'ant1830': ('ant', '18:27', f"""Meus amigos, fiz esse vídeo para quem ainda não entrou no grupo dos alunos. *Amanhã, às 9h*, acontece lá dentro uma coisa muito importante, e *a porta fecha às 8h30*: {LG}"""),
  'exc1300': ('exc', '12:57', f"""Meus amigos, quero contar uma história antes de amanhã.
 
 Em agosto, em São Paulo, no encontro presencial do Time Holding Brasil, a gente sentou com membros dos maiores escritórios de holding familiar do país. E o que a gente levou para aquela mesa não foi teoria, foi o que a gente viu acontecer este ano com as holdings feitas no improviso, principalmente nas operações de fiscalização dos estados.
@@ -30,6 +41,7 @@ def ja(p): return os.path.exists(REG) and any(json.loads(l).get('peca') == p and
 def anota(d): os.makedirs(os.path.dirname(REG), exist_ok=True); open(REG, 'a').write(json.dumps(d) + '\n')
 def msgs(p):
     t = P[p][2]
+    if p in VID: return [{'type': 'videoMessage', 'message': {'video': {'url': VID[p]}, 'caption': t}}]
     if p in GIF: return [{'type': 'videoMessage', 'message': {'video': {'url': GIF[p]}, 'gifPlayback': True, 'caption': t}}]
     return [{'type': 'extendedTextMessage', 'message': {'text': t}}]
 def iso(h): return f'2026-12-10T{h}:00-03:00'

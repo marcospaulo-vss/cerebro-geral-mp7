@@ -152,3 +152,4 @@ atualizado: 2026-11-30
 - 11:35 · Enquete do grupo exclusivo ("você já assistiu aos vídeos?", Arthur aprovou no Slack às 11h10): teste no Contingência e envio pelo 1410, por ordem do Marcos. "aulas" virou "vídeos".
 
 - 10/12 11:50 · Régua nova do Arthur (artefato + Slack): agendados 11:57 grupos antigos (GIF "três células, a do meio vira 2027", 96 grupos, 5975 + 1410) e 12:57 grupo exclusivo (a origem, duas alterações no método). Testes no Contingência ok. Script pecas/onda3_qui_v2.py. Planilha GRUPO 169-170.
+- 10/12 12:35 · Agendados nos 96 grupos antigos: 14:27 depoimento da Bárbara Guasque (vídeo do Matheus) e 18:27 vídeo vertical com narração do Marcio (Arthur). Testes no Contingência ok. Planilha GRUPO 171-172.
