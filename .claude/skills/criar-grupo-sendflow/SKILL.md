@@ -104,3 +104,5 @@ Responder com: link da campanha (`https://sndflw.com/i/<releaseId>`), convite di
 - Depois de criar, registrar o grupo e os números na aba NÚMEROS da planilha e conferir no painel, em Grupos › Números e links.
 - **Testar o link `sndflw.com/i/<releaseId>` só com User-Agent de navegador** (10/12/2026): para robô (curl puro) ele devolve convites aleatórios, até de campanha que não existe. No navegador leva ao grupo certo, ou dá 404 "nenhum grupo disponível" enquanto o grupo não nasce.
 - Antes de escolher o criador, ver `list-accounts` (`whatsappSuspension`) e as últimas ações do número: banido, com "Connection Closed" recente ou no meio de envio não cria grupo (10/12/2026).
+- **Modo seguro deixa o "só administradores falam" para o dia seguinte** (10/12/2026): depois que o grupo nasce, mandar `update-group-setting-action` com `announcement`, por uma conta admin, em cada grupo, e conferir em `check-account-release-compatibility` (`settings.onlyAdminsSend`).
+- Com `margin: 2` numa campanha nova, o SendFlow criou o #2 só 10 minutos depois do #1, pelo mesmo número, e o criador caiu às 18h20 (10/12/2026). Começar com `margin: 1` e subir para 2 depois de 30 minutos.
