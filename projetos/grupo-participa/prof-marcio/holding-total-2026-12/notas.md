@@ -153,3 +153,4 @@ atualizado: 2026-11-30
 
 - 10/12 11:50 · Régua nova do Arthur (artefato + Slack): agendados 11:57 grupos antigos (GIF "três células, a do meio vira 2027", 96 grupos, 5975 + 1410) e 12:57 grupo exclusivo (a origem, duas alterações no método). Testes no Contingência ok. Script pecas/onda3_qui_v2.py. Planilha GRUPO 169-170.
 - 10/12 12:35 · Agendados nos 96 grupos antigos: 14:27 depoimento da Bárbara Guasque (vídeo do Matheus) e 18:27 vídeo vertical com narração do Marcio (Arthur). Testes no Contingência ok. Planilha GRUPO 171-172.
+- 10/12 13:00 · Revisão de 09/12: API api-met-02 (7946) 15.354 enviados, 9.981 entregues, 3.242 pendentes, 2.131 falhas; custo real R$ 1.057,84 (estimado 1.228,32). E-mail email-met-02 5.651 / 608 aberturas / 14 cliques, R$ 0. Grupos R$ 0.
