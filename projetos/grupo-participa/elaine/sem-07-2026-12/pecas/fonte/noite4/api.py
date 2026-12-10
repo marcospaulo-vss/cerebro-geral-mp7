@@ -10,7 +10,7 @@ ID, modo = sys.argv[1], sys.argv[2]; sys.argv = ['x', '--nada']; ns = {'__name__
 G = 'https://gist.githubusercontent.com/marcospaulo-vss/1c89371002c9c25152b83e65431d2ef5/raw/665c1528b8791b2f73bd273547318d4cd5adaf5d/sem_07_n4v2_api_'
 API = {'A046': ('11:57', 'api-76', 'sem_07_2026_12_noite_hoje_u2', 'nova-oportunidade-ap', G + 'g068.jpg', ['nova']),
        'A047': ('18:27', 'api-77', 'sem_07_2026_12_noite_1hora_u2', 'daqui-a-pouco-n4-ap', G + 'g073.jpg', ['nova']),
-       'A048': ('19:27', 'api-78', 'sem_07_2026_12_nova_comecou_u1', 'comecou-n4-ap', G + 'g076.jpg', []),
+       'A048': ('19:27', 'api-78', 'sem_07_2026_12_noite_hoje_u2', 'comecou-n4-ap', G + 'g076.jpg', ['nova']),  # 18h16: nova_comecou_u1 e noite_aovivo_u3/u4 saíram MARKETING; vai a hoje_u2 (Utilidade, verdadeira às 19h27)
        'A049': ('19:57', 'api-79', 'sem_07_2026_12_nova_ainda_u1', 'ainda-da-tempo-n4-ap', G + 'g077.jpg', [])}
 HORA, COD, TPL, SLUG, IMG, EXTRA = API[ID]; LS = os.path.expanduser('~/.local/share/sem-07/'); LISTA = f'{LS}noite4-{COD}.lista.json'
 TODOS = {t['name']: t for t in ns['get'](f"{ns['IB']}/whatsapp/2/senders/{ns['FROM']}/templates", ns['H'])['templates']}
