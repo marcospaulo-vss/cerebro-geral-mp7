@@ -23,6 +23,9 @@ def sf(path, b):
     r = urllib.request.Request('https://sendflow.pro/sendapi/' + path, json.dumps(b).encode(), {'Authorization': 'Bearer ' + SK, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.7.1', 'Accept': '*/*'})
     try: return json.loads(urllib.request.urlopen(r, timeout=120).read())
     except urllib.error.HTTPError as e: print('ERRO', e.code, e.read().decode()[:300], flush=True); return {}
+_E = '👉 Entre agora no YouTube:'; _A = '👉 Ative o lembrete no YouTube:'
+LIVE = {'G072': (_A, 'quem-decide-com-voce-n4-g'), 'G073': (_A, 'daqui-a-pouco-n4-g'), 'G074': ('👉 Entre e deixe a transmissão aberta:', 'sala-aberta-n4-g'),
+        'G076': (_E, 'comecou-n4-g'), 'G077': (_E, 'ainda-da-tempo-n4-g'), 'G078': (_E, 'patrimonio-pequeno-n4-g')}
 def msgs(i, antigo=False):
     if i in P.ENQ:
         h, cap, arte, q, ops = P.ENQ[i]
@@ -34,6 +37,9 @@ def msgs(i, antigo=False):
         for sem in (P.SEM, 'O link de acesso chega aqui no grupo em instantes.'):
             if sem in t: t = t.replace(sem, 'Para receber o link de acesso, entre no grupo do Seminário: ' + L(SLUGS['ga'])); n += 1
         assert n and SLUGS['ga'] in t, i
+    elif i in LIVE:  # 10/12 15h: link da transmissão saiu (youtube KLq6m5bflKA); troca a linha "o link sai no próximo aviso" pelo link rastreado
+        n = [x for x in t.split('\n') if x.startswith('🔗 ')]; assert len(n) == 1, i
+        t = t.replace(n[0], f'{LIVE[i][0]} {L(LIVE[i][1])}')
     return [{'type': 'videoMessage', 'message': {'video': {'url': VID[i]}, 'gifPlayback': True, 'caption': t}}]
 def envio(rel, gids, m, quando=None, lento=True, conta=C0541):
     b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [conta], 'to': {'type': 'groups', 'ids': gids}, 'data': {'messages': m}}
