@@ -77,6 +77,22 @@ met_grupo_qui_2100: `<style>.lua{position:absolute;right:90px;top:110px;width:17
 <div class="big an" style="animation-delay:.5s">Último<br><span class="o">dia.</span></div>
 <div class="sub an" style="animation-delay:1.3s">A porta do grupo fecha amanhã às 8h30.<br>Às 9h, eu explico o que mudou.</div>
 <div class="bt">Entrar no grupo</div>${rod}`,
+// Quinta 12h (grupos antigos), ideia do Arthur (10/12) melhorada no padrão de GIF: o bloco do meio do modelo de três células vira de "2025" para "2027 · ATUALIZADO".
+met_grupo_qui_1200_v2: `<style>.h{position:absolute;left:60px;right:60px;top:100px;font-size:104px;font-weight:800;line-height:.98;letter-spacing:-.03em}
+.cl{position:absolute;top:590px;width:290px;height:330px;border-radius:30px;background:#1f2725;border:5px solid #3a4441;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;animation:in .5s ease-out forwards}
+.cl b{font-size:120px;font-weight:800;color:#5d6764;line-height:1}.cl span{font-size:30px;font-weight:700;color:#9aa39f;letter-spacing:.08em;margin-top:10px}
+.vira{perspective:1400px}.fr,.vs{position:absolute;inset:-5px;border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;backface-visibility:hidden}
+.fr{background:#1f2725;border:5px solid #3a4441;animation:f1 .7s 1.6s ease-in-out forwards}.vs{background:#ff7a1a;border:5px solid #ff7a1a;transform:rotateY(180deg);animation:f2 .7s 1.6s ease-in-out forwards}
+.vs b{color:#0b0d0c}.vs span{color:#0b0d0c}@keyframes f1{to{transform:rotateY(-180deg)}}@keyframes f2{to{transform:rotateY(0)}}
+.st{position:absolute;left:330px;top:960px;width:420px;text-align:center;font-size:30px;font-weight:800;letter-spacing:.14em;color:#ff7a1a;opacity:0;animation:pop .4s 2.4s forwards}
+.sub{position:absolute;left:60px;right:60px;top:1060px;font-size:44px;font-weight:600;line-height:1.25;text-align:center}</style>
+<div class="fundo"></div>
+<div class="h an" style="animation-delay:.1s">A holding de <span class="o">2027</span><br>não é a de dois<br>anos atrás.</div>
+<div class="cl" style="left:60px;animation-delay:.7s"><b>1</b><span>CÉLULA</span></div>
+<div class="cl vira" style="left:395px;animation-delay:.9s;border:0;background:none"><div class="fr"><b>2</b><span>2025</span></div><div class="vs"><b>2</b><span>2027</span></div></div>
+<div class="cl" style="left:730px;animation-delay:1.1s"><b>3</b><span>CÉLULA</span></div>
+<div class="st">▲ ATUALIZADO</div>
+<div class="sub an" style="animation-delay:2.7s">Amanhã, às 9h, eu mostro o que mudou.<br><span class="o">A porta fecha às 8h30.</span></div>${rod}`,
 };
 fs.mkdirSync(saida, { recursive: true }); fs.copyFileSync(path.join(H, 'DSC02022_t.png'), path.join(saida, 'DSC02022_t.png'));
 for (const [id, corpo] of Object.entries(P)) {

@@ -150,3 +150,5 @@ atualizado: 2026-11-30
 - Próximo passo: esperar a comunicação nova e refazer grupo atual, grupo antigo, e-mail e API.
 
 - 11:35 · Enquete do grupo exclusivo ("você já assistiu aos vídeos?", Arthur aprovou no Slack às 11h10): teste no Contingência e envio pelo 1410, por ordem do Marcos. "aulas" virou "vídeos".
+
+- 10/12 11:50 · Régua nova do Arthur (artefato + Slack): agendados 11:57 grupos antigos (GIF "três células, a do meio vira 2027", 96 grupos, 5975 + 1410) e 12:57 grupo exclusivo (a origem, duas alterações no método). Testes no Contingência ok. Script pecas/onda3_qui_v2.py. Planilha GRUPO 169-170.
