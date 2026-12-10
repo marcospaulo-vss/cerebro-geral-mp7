@@ -142,3 +142,9 @@ atualizado: 2026-11-30
 - Testes no Contingência (0541) e e-mail para Marcos e Arthur às 8h00. Planilha: GRUPO 42 (cancelado), 162–167; E-MAIL 31 e 33; NOTAS.
 | 10/12 09h17 | Meteórico | Ordem dele (9h10): massificar de manhã nos antigos. Lembrete dos antigos 11h57 → 9h27 (96 grupos); API única vídeo 3 às 9h21 (teste 9h13), a das 21h cancelada; e-mail 9h09 saiu (5.645); exclusivo 8h58 saiu | AGENDADO | ~R$ 1.228 |
 | 10/12 09h22 | API | Vídeo 3 (met_video3_u1) ENVIADO 9h21–9h22: 15.353 aceitos, 1 rejeitado, bulk ht34-api-met-video3 | ENVIADO | ~R$ 1.228 |
+
+## 10/12 11h05 · HT34: tudo pausado e cancelado
+- Ordem do Marcos: "toda comunicação vai ser alterada; pause tudo e cancele tudo o que vai ser alterado".
+- Cancelado no SendFlow: grupo exclusivo 12h57 e 21h27 (1410) e grupos antigos 20h57 (7 ações). E-mail 20h57 (AC 4233) voltou a rascunho. API de 11/12 7h e áudio das 16h57: cancelados.
+- Conferido: nenhuma ação agendada em 1410, 5975, 6247 e 6536. Já tinham saído antes da ordem: vídeo 3 (08h58), antigos 09h27, API 09h21 (15.353), e-mail 09h09 (5.645).
+- Próximo passo: esperar a comunicação nova e refazer grupo atual, grupo antigo, e-mail e API.
