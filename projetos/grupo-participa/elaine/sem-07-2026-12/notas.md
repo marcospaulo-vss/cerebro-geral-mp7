@@ -307,3 +307,4 @@ atualizado: 2026-11-25
 - E-mail: E043 11h57, E044 18h27, E045 19h27 (AC 4237–4239, lista 732).
 - API: A046 11h57 (noite_hoje_u2, {{2}} = "nova") e A047 18h27 (noite_1hora_u2) pelo relógio noite4/roda.py, cerca de 2.142 inscritos, estimativa de R$ 171 cada. A048 e A049 usam template novo; a Meta já marcou como Marketing e, se ficar assim, não saem.
 - Links do Switchy (-ap, -e, -ga) apontam para o grupo do Seminário até sair o link da transmissão; depois troco o destino.
+- 10/12 13:00 · Revisão de 09/12: API 1864 custo real do log Infobip R$ 658,24 (api-71 164,40 · api-72 164,56 · api-73 164,64 · api-74 164,64; estimado era 684,00). 11 e-mails com métricas do AC (R$ 0). 25 linhas de grupo conferidas no SendFlow e passadas para ENVIADO (R$ 0). 23h27 'termina R$ 1.297' foi cancelada de propósito.
