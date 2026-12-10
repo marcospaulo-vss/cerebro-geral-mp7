@@ -154,3 +154,12 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Nenhum envio com a data antiga estava agendado (AC e SendFlow conferidos). Peças antigas que nunca saíram: CANCELADO.
 - Falta: aprovação, quais grupos do Time recebem a G2, confirmar que a inscrição continua valendo, templates na Meta, trocar nome e descrição dos 2 grupos.
 - Planilha: API 16 a 19, E-MAIL 14 a 19, GRUPO 7 a 9, NOTAS 34.
+
+## 10/12 14h30 · Comunicado simplificado (ordem dele): 1 mensagem por canal
+
+- Uma API, um e-mail e um grupo, a mesma mensagem para inscritos e não inscritos. Substitui as 8 peças da proposta das 14h. Nada enviado.
+- Arte só com a logo do Time Holding Brasil e "Comunicado urgente": sem "Congresso adiado" e sem "ao vivo pelo Zoom".
+- Público: API ~8.824 (até R$ 706), e-mail 7.844, grupos do Congresso (516) e do Time (a confirmar).
+- Links: `comunicado-do-congresso-{ap,e,g}`. Os 8 links da proposta anterior ficaram sem uso.
+- Doc: https://docs.google.com/document/d/1OODHKO0RRnbp-40BlUzKlFZdkFc4L04RgcDEmvS7aHg/edit
+- Planilha: API 18, E-MAIL 17, GRUPO 7, NOTAS 35.
