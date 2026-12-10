@@ -298,3 +298,4 @@ atualizado: 2026-11-25
 | 09/12 19h51 | API | A044 Ainda dá tempo, ordem dele: 2.140 inscritos, teste 1203 + Arthur, R$ 171,20 (acima da verba) | ENVIADO | R$ 171,20 |
 | 09/12 20h13 | Grupo antigo | Antigos da Elaine pelo 0541 (47 grupos, método da 2ª noite por GID): G061 ainda dá tempo enviada 20h13, G063 agendada 20h27 | ENVIADO / AGENDADO | — |
 | 09/12 20h56 | Pitch | Ordem dele 20h55: G064 nos 4 grupos atuais + 47 antigos da Elaine (0541) e E022 lista 732 (campanha 4223), R$ 1.297 em 2x R$ 672,82 até 23h59, checkout off=7nbe1v96 com sck. Sem API | ENVIADO | — |
+| 09/12 21h38 | Oferta | Régua até 23h59 (ordem dele): grupos atuais 21h42, 22h27, 23h27, 23h48; antigos Elaine 23h27; e-mail 21h57 (4226) e 23h27 (4227). Links Switchy com sck por peça | AGENDADO | — |
