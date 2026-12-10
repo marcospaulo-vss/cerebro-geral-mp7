@@ -6,19 +6,19 @@ ARGS = sys.argv[1:]; sys.dont_write_bytecode = True; D = os.path.dirname(os.path
 DOM = 'o.guardioesdolegado.com.br'; CK = 'https://pay.hotmart.com/M98731987F?off=7nbe1v96&checkoutMode=10&sck='
 SRC = {'g': ('sendflow', 'grupo'), 'ga': ('sendflow', 'grupo-antigo'), 'e': ('activecampaign', 'email')}
 L = lambda s: f'https://{DOM}/{s}'
-GR = {  # id: (hora, slug, público, texto)
- 'G066': ('21:42', 'a-primeira-etapa-g', 'atuais',
-  "*A primeira etapa da sua família está aberta até hoje, às 23h59.*\n\nQuem esteve nas três noites já sabe: tudo começa pela Sessão de Viabilidade. É uma conversa com a sua família, pelo Zoom, para olhar o patrimônio, a família e os desejos.\n\n"
-  "Você sai sabendo se a holding familiar é viável para vocês, qual caminho seguir e quanto custa cada passo.\n\nHoje ela sai por *R$ 1.297, em até 2x de R$ 672,82*.\n\n👉 Garanta a Sessão da sua família aqui: {L}"),
- 'G067': ('22:27', 'e-para-voce-g', 'atuais',
+GR = {  # 21h52, ordem dele: R$ 1.297 = atendimento prioritário com a Dra., limitado, acaba hoje; 22h, 22h30, 23h, 23h50 → 21:57, 22:27, 22:57, 23:48
+ 'G070': ('21:57', 'atendimento-prioritario-g', 'atuais',
+  "*Por R$ 1.297, a sua Sessão de Viabilidade tem atendimento prioritário comigo.*\n\nAs vagas com essa condição são limitadas, e ela acaba hoje, às 23h59.\n\n"
+  "Na Sessão, a gente olha o patrimônio, a família e os desejos, e você sai sabendo se a holding familiar é viável para vocês e qual caminho seguir.\n\n👉 Garanta a sua vaga aqui: {L}"),
+ 'G073': ('22:27', 'e-para-voce-g', 'atuais',
   "*Ficou com dúvida se a Sessão de Viabilidade é para você?*\n\nEla é para quem tem patrimônio e quer saber, antes de gastar com a estrutura, se a holding familiar faz sentido para a família.\n\n"
-  "O valor de *R$ 1.297* vale até hoje, às 23h59. À meia-noite, ele passa para R$ 1.497.\n\n👉 Garanta a sua Sessão aqui: {L}"),
- 'G068': ('23:27', 'ultima-noite-g', 'atuais',
-  "*Hoje, às 23h59, termina o valor de R$ 1.297.*\n\nDepois da meia-noite, a Sessão de Viabilidade passa para R$ 1.497.\n\nSe você decidiu começar pela sua família, este é o momento.\n\n👉 Garanta a sua Sessão aqui: {L}"),
- 'G068A': ('23:27', 'ultima-noite-ga', 'antigos',
-  "*Hoje, às 23h59, termina o valor de R$ 1.297.*\n\nDepois da meia-noite, a Sessão de Viabilidade passa para R$ 1.497.\n\nSe você decidiu começar pela sua família, este é o momento.\n\n👉 Garanta a sua Sessão aqui: {L}"),
- 'G069': ('23:48', 'ultimos-minutos-g', 'atuais',
-  "*Últimos minutos.*\n\nÀs 23h59 termina o valor de R$ 1.297 da Sessão de Viabilidade.\n\n👉 {L}"),
+  "Por *R$ 1.297*, você tem atendimento prioritário comigo. As vagas são limitadas e essa condição acaba hoje, às 23h59.\n\n👉 Garanta a sua vaga aqui: {L}"),
+ 'G071': ('22:57', 'acaba-hoje-g', 'atuais',
+  "*A condição de R$ 1.297 acaba hoje, às 23h59.*\n\nÉ ela que garante o atendimento prioritário comigo na Sessão de Viabilidade, e as vagas são limitadas. À meia-noite, a Sessão passa para R$ 1.497.\n\n👉 Garanta a sua vaga aqui: {L}"),
+ 'G071A': ('22:57', 'acaba-hoje-ga', 'antigos',
+  "*A condição de R$ 1.297 acaba hoje, às 23h59.*\n\nÉ ela que garante o atendimento prioritário comigo na Sessão de Viabilidade, e as vagas são limitadas. À meia-noite, a Sessão passa para R$ 1.497.\n\n👉 Garanta a sua vaga aqui: {L}"),
+ 'G072': ('23:48', 'ultimos-minutos-g', 'atuais',
+  "*Últimos minutos.*\n\nÀs 23h59 acaba a condição de R$ 1.297 com atendimento prioritário comigo. As vagas são limitadas.\n\n👉 {L}"),
 }
 EM = {  # id: (hora, slug, assunto, frase de abertura)
  'E041': ('21:57', 'por-onde-comecar-e', '%FIRSTNAME%, a Sessão da sua família está aberta até 23h59',
@@ -59,7 +59,7 @@ if '--links' in ARGS:
         except urllib.error.HTTPError as e: print(s, e.code, e.read().decode()[:100])
         time.sleep(.6)
 if '--teste' in ARGS:
-    m = [{'type': 'extendedTextMessage', 'message': {'text': '*TESTE · régua da oferta até 23h59 · Seminário Elaine*\nGrupo: 21h42, 22h27, 23h27 (atuais e antigos), 23h48. E-mail: 21h57 e 23h27. Links encurtados no Switchy.'}}]
+    m = [{'type': 'extendedTextMessage', 'message': {'text': '*TESTE · régua da oferta até 23h59 · Seminário Elaine*\nGrupo: 21h57, 22h27, 22h57 (atuais e antigos), 23h48. Atendimento prioritário com a Dra. E-mail: 21h57 e 23h27. Links encurtados no Switchy.'}}]
     for i in GR: m += [{'type': 'extendedTextMessage', 'message': {'text': f'— {i} · {GR[i][0]} · {GR[i][2]} —'}}, {'type': 'extendedTextMessage', 'message': {'text': txt(i)}}]
     print('grupo teste', sf('JdyS5RoWxQk57twFG9Im', ['120363409772085182'], m))
     TE = os.path.expanduser('~/.config/teste_emails'); dest = [x.strip() for x in open(TE) if x.strip()] if os.path.exists(TE) else ['marcospaulo@advmais.com']
@@ -67,12 +67,13 @@ if '--teste' in ARGS:
         mid = msg_ac(i); c = v1('campaign_create', {'type': 'single', 'name': f'[sem-07-2026-12] E-MAIL · {i} · OFERTA · TESTE', 'status': '0', 'public': '0', 'tracklinks': 'all', 'trackreads': '1', 'htmlunsub': '1', 'sdate': '2026-12-31 23:59:00', 'p[732]': '732', f'm[{mid}]': '100'})['id']
         for em in dest: print('e-mail teste', i, em.split('@')[0], v1('campaign_send', {'email': em, 'campaignid': c, 'messageid': mid, 'type': 'mime', 'action': 'test'}).get('result_message'))
 if '--agendar' in ARGS:
-    feito = open(LOG).read() if os.path.exists(LOG) else ''
+    feito = open(LOG).read() if os.path.exists(LOG) else ''; ARGS2 = [x for x in ARGS if x.startswith('G')]
     Mp = json.load(open(os.path.expanduser('~/.local/share/sem07-mql/grupos_mapa.json'))); adm = {g['gid']: g['admins'] for r in Mp.values() for g in r}; pl = {}
     for x in json.load(open(os.path.expanduser('~/.local/share/sem-07/artes-grupos/plano.json'))):
         if x['pub'] == 'elaine': [pl.setdefault(x['release'], []).append(g) for g in x['gids'] if '0541' in adm.get(g, [])]
     OPT = {'shippingSpeed': 'custom', 'customShippingSpeed': {'min': 15, 'max': 30}, 'customChunkSize': 20, 'customChunkIntervalRange': {'min': 1, 'max': 2}}
     for i, (h, s, pub, _) in GR.items():
+        if ARGS2 and i not in ARGS2: continue
         q = f'2026-12-09T{h}:00-03:00'; m = [{'type': 'extendedTextMessage', 'message': {'text': txt(i)}}]
         alvos = [('5cA6PdsKDaji6deogBmc', ['120363413175419598', '120363434308584964', '120363412733832542', '120363431884080864'], None)] if pub == 'atuais' else [(r, g, OPT) for r, g in pl.items()]
         for rel, g, opt in alvos:
