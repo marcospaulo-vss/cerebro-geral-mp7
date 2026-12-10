@@ -23,3 +23,6 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 
 - 10/12 17h43 · Campanha criada e configurada por ordem do Marcos Paulo. 1832 e 2536 ficaram fora dos admins por estarem banidos no SendFlow; 3994 também banido. O 6247 não foi o criador porque estava no meio de envios; o 6933 deu "Connection Closed" ao criar grupo em 09/12.
 - O link sndflw.com/i/<campanha> FUNCIONA no navegador. Para robô (curl sem navegador) ele devolve convites aleatórios, por isso a conclusão de 08/12 no HT34 ("não funciona") estava errada. Testar sempre com User-Agent de navegador.
+- 10/12 17h44 · Grupo #1 criado pelo 6536 (GID 120363433523170999); link da campanha testado no navegador, abre o grupo. Ajustes automáticos do modo seguro: admins 17h55 a 18h13, foto 17h58, descrição 18h14. Um ajuste do SendFlow ficou para 11/12 18h05 sem dizer qual é; por garantia, "só administradores falam" agendado às 18h17 de hoje pelo 6536. Grupo #2 (folga) previsto para 18h36.
+- 10/12 17h44 · Link enviado ao Luis Fernando no Slack, com o pedido de liberar a página ao público depois das 18h20.
+- Pendente: Elaine (0511), Isa (0186) e 9362 não estão no SendFlow; conferir se entraram e viraram admin. Nenhuma mensagem agendada no grupo. Definir a planilha de mensageria deste webinário.
