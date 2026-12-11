@@ -1,0 +1,96 @@
+{
+ "video_id": "nEklvcIHVx0",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "44:01",
+ "fora_do_ensino": [
+  {"ini": "27:52", "fim": "30:31", "tipo": "louvor"},
+  {"ini": "30:31", "fim": "34:28", "tipo": "testemunho-de-terceiro"},
+  {"ini": "34:28", "fim": "37:16", "tipo": "louvor"},
+  {"ini": "40:01", "fim": "41:23", "tipo": "testemunho-de-terceiro"},
+  {"ini": "44:01", "fim": "1:02:43", "tipo": "batismo"},
+  {"ini": "1:02:43", "fim": "1:08:00", "tipo": "oracao"},
+  {"ini": "1:08:00", "fim": "1:10:38", "tipo": "louvor"},
+  {"ini": "1:10:38", "fim": "1:28:14", "tipo": "apelo"},
+  {"ini": "1:28:14", "fim": "1:34:49", "tipo": "oracao"}
+ ],
+ "texto_base": ["Êxodo 33:15-23"],
+ "tese": "Deus não apenas tem o que a pessoa precisa, ele é tudo de que ela precisa, e quem o encontra de verdade, como Jacó em Peniel, morre para o mundo e sai marcado, andando diferente.",
+ "resumo": "Ele parte da diferença entre Deus estar em todo lugar e se manifestar onde é desejado, e conta que pediu o batismo com o Espírito Santo desde os 14 anos. Em Êxodo 3 diz que Deus não deu um nome para cada necessidade: disse 'Eu sou o que sou', ou seja, tudo de que a pessoa precisar. Com o Salmo 23 conclui que Deus é suficiente. Em Êxodo 33 Moisés recusa o anjo e prefere a presença à vitória, e ainda pede para ver a glória. Em Gênesis 32 Jacó fica só, luta, é tocado na coxa e sai mancando: quem encontra Deus morre para o mundo e anda diferente. Fecha com a sinceridade diante de Deus e o chamado a quem quer ser batizado com o Espírito Santo, seguido de longa ministração de oração e cura.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Presença e manifestação", "ideia": "Deus está em todos os lugares, mas não se revela em todos. Ele se manifesta onde é desejado."},
+  {"t": "01:19", "titulo": "O desejo do batismo", "ideia": "Conta que aos 14 anos ficava de joelhos pedindo o batismo com o Espírito Santo. Aprendeu que não se compra e que Deus precisa ver muito desejo."},
+  {"t": "03:57", "titulo": "O nome de Deus a Moisés", "ideia": "Moisés pergunta o nome para apresentar a Faraó e ao povo. Deus responde 'Eu sou o que sou', e os outros nomes vêm da experiência de quem os viveu."},
+  {"t": "09:12", "titulo": "Deus é tudo que você precisa", "ideia": "'Eu sou' significa tudo de que a pessoa precisar. Com o Salmo 23 no original, conclui que o texto fala de suficiência, não de ter tudo que se quer."},
+  {"t": "13:11", "titulo": "A presença vale mais que a vitória", "ideia": "Em Êxodo 33 Deus oferece um anjo, mas Moisés diz que sem a presença não dá um passo. A presença de Deus é insubstituível."},
+  {"t": "15:49", "titulo": "Moisés pede a glória", "ideia": "Moisés já tinha visto a sarça, o mar aberto e o maná, e mesmo assim pede mais. Deus só deixa ver as costas, porque o rosto o homem não aguentaria."},
+  {"t": "18:30", "titulo": "Jacó fica só", "ideia": "Em Gênesis 32, Jacó passa tudo o que tem e fica só. Para um novo nível em Deus, vai ser só você e ele."},
+  {"t": "21:17", "titulo": "Peniel: vi Deus", "ideia": "Se ninguém pode ver a face de Deus e viver, como Jacó diz que viu? Ele propõe que nesse encontro Jacó morre e nasce Israel."},
+  {"t": "23:55", "titulo": "O toque que marca", "ideia": "O anjo toca na juntura da coxa e Jacó passa a mancar. Quem encontra Deus sai com marcas e passa a andar de outro jeito."},
+  {"t": "37:16", "titulo": "Filhos sinceros", "ideia": "Conta que se afastou aos 17 anos e foi sincero com Deus. Deus não quer uma geração perfeita, quer uma sincera."},
+  {"t": "41:23", "titulo": "Ser cheio do Espírito é necessidade", "ideia": "Em Atos o Espírito dá a língua e a pessoa fala com ousadia. Para permanecer na fé, ser cheio do Espírito não é opcional."}
+ ],
+ "temas": ["presenca-e-intimidade", "espirito-santo-e-uncao", "carater-de-deus", "identidade-e-escolha", "milagres-e-sobrenatural"],
+ "situacoes": [
+  {"id": "deus-distante", "t": "02:39", "nota": "Pediu o batismo por muito tempo achando que Deus não ouvia, e aprendeu que Deus procura ver desejo no coração."},
+  {"id": "afastado", "t": "37:16", "nota": "Mesmo longe, seja sincero com Deus e diga o que sente: ele não quer filhos perfeitos, quer filhos sinceros."},
+  {"id": "doenca-milagre", "t": "1:12:02", "nota": "Chama ao altar quem tem diagnóstico ou dor e afirma que Jesus cura."}
+ ],
+ "personagens": ["Moisés", "Jacó"],
+ "passagens": [
+  {"ref": "Êxodo 3:13-14", "t": "05:16", "uso": "Moisés pergunta o nome de Deus, que responde 'Eu sou o que sou'."},
+  {"ref": "Salmos 23:1", "t": "10:30", "uso": "No original, o Senhor é meu pastor e de nada tenho falta."},
+  {"ref": "Êxodo 33:2", "t": "13:11", "uso": "Deus promete enviar um anjo na frente do povo."},
+  {"ref": "Êxodo 33:15-23", "t": "13:11", "uso": "Moisés recusa ir sem a presença de Deus e pede para ver a glória."},
+  {"ref": "Gênesis 32:22-30", "t": "18:30", "uso": "Jacó fica só, luta com o anjo, é tocado na coxa e chama o lugar Peniel."},
+  {"ref": "Atos 2:4", "t": "41:23", "uso": "O Espírito dava a língua e eles falavam conforme o Espírito concedia."},
+  {"ref": "Apocalipse 3:20", "t": "35:57", "uso": "Deus bate à porta e entra se alguém abrir."},
+  {"ref": "Atos 2:13", "t": "55:56", "uso": "Quem olhava o cenáculo dizia que eles estavam embriagados."}
+ ],
+ "achados": [
+  {"t": "06:36", "ref": "Êxodo 3:14", "observacao": "Deus nunca diz 'meu nome é Jeová Jiré'. Esses nomes vêm de quem viveu a provisão, a justificação ou a paz e nomeou Deus pela experiência.", "conclusao": "Nenhum nome foi dado por Deus como o seu nome. A única vez que ele revela a identidade é 'Eu sou o que sou'."},
+  {"t": "09:12", "ref": "Êxodo 3:14", "observacao": "Se Deus dissesse que é o Deus da provisão, seria definido só como provisão. Segundo ele, o hebraico quer dizer 'eu sou tudo que você precisar que eu seja'.", "conclusao": "Deus não tem tudo que você precisa. Deus é tudo que você precisa."},
+  {"t": "10:30", "ref": "Salmos 23:1", "observacao": "Segundo ele, no original Davi não diz 'nada me faltará', e sim 'de nada tenho falta'.", "conclusao": "O versículo não é sobre ter tudo que se quer, mas sobre entender que Deus é suficiente, e então as coisas do mundo não atraem."},
+  {"t": "14:30", "ref": "Êxodo 33:15", "observacao": "Deus já tinha garantido a vitória por meio de um anjo, mas Moisés diz que sem Deus junto não quer dar um passo.", "conclusao": "A presença de Deus é mais importante que bons resultados, e nada a substitui."},
+  {"t": "15:49", "ref": "Êxodo 33:18", "observacao": "Moisés já tinha visto a sarça, o mar aberto, o maná e a coluna de fogo, e ainda pede para ver a glória.", "conclusao": "Era um eterno apaixonado pela presença: sempre quer mais de Deus."},
+  {"t": "19:54", "ref": "Gênesis 32:23", "observacao": "Jacó passa tudo o que tinha, família e rebanho, e fica só.", "conclusao": "Para acessar um novo nível em Deus, vai ser só você e ele."},
+  {"t": "22:36", "ref": "Gênesis 32:30", "observacao": "Jacó chama o lugar Peniel, 'vi Deus', embora Deus diga que ninguém vê sua face e vive.", "conclusao": "Na leitura dele, Jacó morre nesse encontro e nasce Israel: é impossível encontrar Deus e não morrer para o mundo."},
+  {"t": "23:55", "ref": "Gênesis 32:25", "observacao": "O anjo podia tocar em qualquer parte, mas toca na juntura da coxa, e Jacó entra andando de um jeito e sai mancando.", "conclusao": "Todo encontro com Deus deixa marcas: é impossível encontrá-lo e continuar andando do mesmo jeito."}
+ ],
+ "frases": [
+  {"t": "01:19", "texto": "Deus se manifesta onde ele é desejado.", "destaque": false},
+  {"t": "02:39", "texto": "Deus tem que ver muito desejo, muita vontade no seu coração.", "destaque": false},
+  {"t": "09:12", "texto": "Deus não tem tudo que você precisa. Deus é tudo que você precisa.", "destaque": false},
+  {"t": "10:30", "texto": "Não é sobre ter tudo que você quer, é sobre entender que Deus é tudo que você precisa.", "destaque": false},
+  {"t": "14:30", "texto": "A presença de Deus é mais importante que bons resultados.", "destaque": false},
+  {"t": "14:30", "texto": "Se Deus faltar, acabou. Então, nada substitui a presença de Deus.", "destaque": false},
+  {"t": "22:36", "texto": "É impossível você encontrar Deus e não morrer pro mundo.", "destaque": true},
+  {"t": "23:55", "texto": "Toda vez que você tem encontro com Deus, você sai com marcas, você sai diferente.", "destaque": false},
+  {"t": "25:12", "texto": "É impossível encontrar Deus e continuar andando do mesmo jeito.", "destaque": false},
+  {"t": "37:16", "texto": "Deus não quer uma geração perfeita, Deus quer uma geração sincera.", "destaque": false},
+  {"t": "38:35", "texto": "Deus não quer filhos perfeitos, Deus quer filhos sinceros.", "destaque": false},
+  {"t": "42:42", "texto": "Ser cheio do Espírito Santo não é opcional, é necessidade.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:19", "tipo": "testemunho", "titulo": "Uma hora de joelhos pedindo o batismo", "resumo": "Aos 14 anos ficava de joelhos todo o culto pedindo o batismo com o Espírito Santo e voltava para casa achando que Deus não o ouvia. Foi um processo de implorar, e dele tirou que o batismo não se compra."},
+  {"t": "37:16", "tipo": "testemunho", "titulo": "Longe da igreja aos 17 anos", "resumo": "Aos 17 anos se afastou, foi para a balada e achou que a igreja tinha sido só uma experiência da juventude. Num dia de visita disse a Deus, sem enfeite, que não queria estar ali, e pediu que ele o fizesse querer."}
+ ],
+ "aplicacoes": [
+  "Desejar a presença de Deus acima dos bons resultados, como Moisés.",
+  "Separar tempo a sós com Deus, deixando de lado o que se tem, como Jacó.",
+  "Ser sincero com Deus, mesmo sem vontade, e pedir que ele faça querer.",
+  "Buscar o batismo com o Espírito Santo, glorificando a Deus e pedindo."
+ ],
+ "apelo": {"t": "38:35", "tipo": "batismo-no-espirito-santo", "resumo": "Chama à frente quem não é batizado com o Espírito Santo, manda glorificar a Deus e pede que os líderes orem com imposição de mãos. Segue longa ministração de oração, palavras proféticas e cura, com chamado ao altar de quem tem doença ou depressão."},
+ "cuidados": [
+  {"t": "06:36", "tipo": "original", "nota": "Afirma que Deus nunca disse 'meu nome é Jeová Jiré' e que esses nomes vêm da experiência de quem os viveu. Leitura dele, conferir antes de citar."},
+  {"t": "07:54", "tipo": "original", "nota": "Traduz o hebraico de 'Eu sou o que sou' como 'eu sou tudo que você precisar que eu seja'. Conferir no original."},
+  {"t": "10:30", "tipo": "original", "nota": "Diz que no original de Salmos 23:1 Davi não escreve 'nada me faltará', e sim 'de nada tenho falta'. Conferir no hebraico."},
+  {"t": "22:36", "tipo": "doutrina", "nota": "Diz que Jacó morreu no encontro e nasceu Israel, para conciliar Gênesis 32:30 com Êxodo 33:20. É leitura dele."},
+  {"t": "42:42", "tipo": "doutrina", "nota": "Afirma que é impossível um cristão permanecer sem ser cheio do Espírito Santo, e que falar em línguas é a evidência. Posição pentecostal, contestada por outros cristãos."},
+  {"t": "1:22:45", "tipo": "conselho", "nota": "Na ministração, diz que quem tem pedra nos rins vai expelir a pedra em casa e declara cura de tumor e leucemia. Conferir antes de repetir como promessa."},
+  {"t": "30:31", "tipo": "legenda", "nota": "As falas dos dois pregadores se misturam e não dá para atribuir cada trecho com segurança."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Título dá dois nomes; o ensino é do Pr. Raique, com o anfitrião do culto aparecendo em respostas e no trecho de 30:31 a 34:28. Louvor, oração e eco se misturam à fala depois de 27:52."}
+}

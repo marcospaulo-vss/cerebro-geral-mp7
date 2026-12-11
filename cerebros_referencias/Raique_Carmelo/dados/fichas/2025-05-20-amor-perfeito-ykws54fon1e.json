@@ -1,0 +1,108 @@
+{
+ "video_id": "YkWs54fOn1E",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "52:49",
+ "fora_do_ensino": [
+  {"ini": "16:26", "fim": "20:34", "tipo": "louvor"},
+  {"ini": "27:24", "fim": "28:48", "tipo": "louvor"},
+  {"ini": "34:05", "fim": "36:48", "tipo": "louvor"},
+  {"ini": "52:49", "fim": "1:10:24", "tipo": "apelo"}
+ ],
+ "texto_base": ["Gênesis 3:9-10"],
+ "tese": "O amor perfeito é um Deus que desce ao jardim e pergunta onde estás, não para cobrar o erro, mas para restaurar o relacionamento: o que a pessoa fez não mudou o que ele sente, e a origem do homem está nele.",
+ "resumo": "Ele parte de uma pergunta que fez a Deus no devocional: se o homem não estava no jardim, por que está escrito que Deus foi? Percorre o Éden, com a árvore do conhecimento, a opção de erro que impede o paraíso de ser prisão, a expulsão que evita o homem eternamente caído e Ezequiel 28 para falar de música e de Lúcifer. O centro é Gênesis 3: Deus desce e pergunta onde estás, não para cobrar o pecado, mas para falar de relacionamento, e Adão reconhece a voz mesmo caído. Depois trata da culpa terceirizada e do plano de Deus que responde em Maria. Fecha na origem: nada subsiste fora dela, o homem não vem, retorna, e é possível existir sem viver.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Deus foi ao jardim", "ideia": "No devocional ele pergunta a Deus por que está escrito que foi ao jardim se o homem não estava lá, e ouve que foi. Todo ser humano anseia pelo amor perfeito."},
+  {"t": "02:47", "titulo": "A árvore do conhecimento e a opção de erro", "ideia": "O que o homem ganhou foi conhecimento e morte. Sem a opção de erro o paraíso seria prisão, porque Deus quer espontaneidade."},
+  {"t": "05:28", "titulo": "Expulso para não viver caído", "ideia": "Em Gênesis 3:22, Deus expulsa o homem para que não coma da árvore da vida e viva eternamente caído. Até no que Deus priva, o amor é revelado."},
+  {"t": "09:25", "titulo": "Lúcifer e o poder da música", "ideia": "Lê Ezequiel 28 como profecia de duplo sentido e conclui que Lúcifer foi criado com a música dentro de si. Por isso tudo o que se canta se manifesta."},
+  {"t": "20:34", "titulo": "Onde estás?", "ideia": "Todo dia Deus descia para se relacionar com o homem, e um dia ele não estava. A pergunta não indica falta de conhecimento, é um convite a ver onde o pecado o fez parar."},
+  {"t": "24:44", "titulo": "Relacionamento, não cobrança", "ideia": "Deus não desceu para perguntar por que Adão errou, mas para falar de relacionamento. O que a pessoa fez não mudou o que ele sente."},
+  {"t": "28:48", "titulo": "A voz que não se esquece", "ideia": "Adão, caído, reconhece a voz de Deus no jardim. Quem já ouviu essa voz não esquece o timbre e nem consegue pecar direito."},
+  {"t": "38:12", "titulo": "A culpa terceirizada", "ideia": "Adão culpa a mulher e ela culpa a serpente. O diabo tentou ridicularizar o plano de Deus, que o recoloca no lugar com Maria."},
+  {"t": "42:10", "titulo": "Nada subsiste fora da origem", "ideia": "Planta fora da terra e peixe fora da água morrem. Se o homem foi formado do pó e do sopro de Deus, longe dele não há vida."},
+  {"t": "46:07", "titulo": "Criado dentro de Deus", "ideia": "Gênesis 1 diz que Deus criou e Gênesis 2 que formou. Com Efésios 1:4, ele conclui que o homem já estava dentro de Deus antes do mundo."},
+  {"t": "48:45", "titulo": "Saudade do céu e fonte de vida", "ideia": "Todo homem nasce com saudade do céu: o vazio é saudade da eternidade. O homem não vem, retorna, e a única fonte de vida é Jesus."},
+  {"t": "51:32", "titulo": "Existir ou viver", "ideia": "Muitos existem, mas nem todos vivem. Deus criou a pessoa para viver nele, por ele e para ele."}
+ ],
+ "temas": ["amor-e-graca", "presenca-e-intimidade", "pecado-e-arrependimento", "identidade-e-escolha", "adoracao-e-louvor"],
+ "situacoes": [
+  {"id": "afastado", "t": "23:20", "nota": "Deus pergunta onde estás para a pessoa olhar onde o pecado a fez parar, em vez de fingir que está tudo bem."},
+  {"id": "culpa", "t": "26:00", "nota": "O que a pessoa fez não mudou o que Deus sente por ela, e ele desce para estar com ela."},
+  {"id": "errei", "t": "30:07", "nota": "Deus conhece todas as falhas e fragilidades e mesmo assim desce para dizer que ama."},
+  {"id": "tentacao", "t": "32:45", "nota": "Quem está na balada, nas drogas ou vendendo o corpo ainda ouve a voz: Deus te marcou e ela vai a qualquer lugar."},
+  {"id": "sem-valor", "t": "44:48", "nota": "A pessoa não é coitada nem vítima, é a coroa da criação e carrega as digitais de Deus."}
+ ],
+ "personagens": ["Adão", "Eva", "Lúcifer", "Davi", "Saul", "Josafá", "Maria", "Jesus"],
+ "passagens": [
+  {"ref": "Gênesis 2:17", "t": "02:47", "uso": "A árvore do conhecimento do bem e do mal, que Deus mandou não comer."},
+  {"ref": "Gênesis 3:22", "t": "05:28", "uso": "O homem expulso para não comer da árvore da vida e viver caído."},
+  {"ref": "Ezequiel 28:12-13", "t": "09:25", "uso": "Profecia de duplo sentido: tambores e pífaros preparados no dia da criação."},
+  {"ref": "1 Samuel 16:23", "t": "12:04", "uso": "Davi toca a harpa e o espírito mau que atormentava Saul não resiste."},
+  {"ref": "2 Crônicas 20:21", "t": "13:35", "uso": "Josafá coloca os cantores na frente e vence pela adoração."},
+  {"ref": "Romanos 11:33-36", "t": "17:44", "uso": "Dele, por ele e para ele são todas as coisas."},
+  {"ref": "Gênesis 3:8-9", "t": "20:34", "uso": "Deus desce ao jardim e pergunta a Adão onde ele está."},
+  {"ref": "Gênesis 3:10", "t": "30:07", "uso": "Adão ouve a voz de Deus no jardim e tem medo."},
+  {"ref": "Gênesis 3:12-13", "t": "38:12", "uso": "Adão culpa a mulher, e a mulher culpa a serpente."},
+  {"ref": "Lucas 1:26-38", "t": "36:48", "uso": "Deus manda o anjo a Maria para trazer o homem de volta ao Éden."},
+  {"ref": "Gênesis 1:11", "t": "42:10", "uso": "Deus manda a terra produzir as plantas: origem das plantas."},
+  {"ref": "Gênesis 2:7", "t": "43:29", "uso": "Deus forma o homem do pó e sopra nas narinas o fôlego da vida."},
+  {"ref": "Gênesis 1:27", "t": "44:48", "uso": "Deus criou o homem à sua imagem, antes de formá-lo."},
+  {"ref": "Efésios 1:4", "t": "46:07", "uso": "Deus nos elegeu nele antes da fundação do mundo."},
+  {"ref": "Eclesiastes 3:11", "t": "48:45", "uso": "Salomão: Deus plantou o anseio pela eternidade no coração do homem."},
+  {"ref": "João 15:5", "t": "48:45", "uso": "Sem mim nada podeis fazer: fora de Jesus não há vida."},
+  {"ref": "João 10:10", "t": "50:04", "uso": "O ladrão vem roubar, matar e destruir, mas Jesus dá vida com abundância."}
+ ],
+ "achados": [
+  {"t": "01:17", "ref": "Gênesis 3:8-9", "observacao": "Está escrito que Deus foi ao jardim, embora o homem não estivesse lá esperando.", "conclusao": "Deus está constantemente atrás de nós. Ele perguntou e ouviu a resposta: eu fui."},
+  {"t": "02:47", "ref": "Gênesis 2:17", "observacao": "A árvore proibida era a do conhecimento, e o homem ganhou conhecimento além da morte.", "conclusao": "A morte começa quando a pessoa quer conhecer mais do que Deus estabeleceu. Existe um limite, e passar dele é não ter estrutura."},
+  {"t": "04:08", "ref": null, "observacao": "Deus pôs uma opção de erro no paraíso.", "conclusao": "Sem opção de erro seria prisão, e Deus não quer que ninguém o sirva por não ter outras opções."},
+  {"t": "06:48", "ref": "Gênesis 3:22", "observacao": "Deus expulsa o homem para que não coma da árvore da vida e viva eternamente.", "conclusao": "O problema não é viver para sempre, mas viver para sempre caído, e isso seria irreversível. Até na privação o amor de Deus é revelado."},
+  {"t": "10:45", "ref": "Ezequiel 28:13", "observacao": "Os tambores e os pífaros foram preparados no dia em que o querubim foi criado.", "conclusao": "Ele lê que Deus criou a música junto com Lúcifer, por isso o diabo contamina a música de uma nação para derrubá-la."},
+  {"t": "21:57", "ref": "Gênesis 3:9", "observacao": "Deus sabia onde Adão estava escondido e mesmo assim perguntou onde estás.", "conclusao": "Não é falta de conhecimento, é pergunta reflexiva: Adão, olha onde o pecado te fez parar."},
+  {"t": "30:07", "ref": "Gênesis 3:10", "observacao": "Adão, já caído, identifica que Deus chegou ao jardim pela voz.", "conclusao": "Deus continuava falando depois da queda. Quem um dia ouviu a voz de Deus não esquece o timbre."},
+  {"t": "46:07", "ref": "Efésios 1:4", "observacao": "Em Gênesis 1 Deus criou o homem e em Gênesis 2 o formou. Efésios 1:4 diz que nos elegeu nele antes da fundação do mundo.", "conclusao": "Ele conclui que o homem já estava dentro de Deus antes do mundo, e o sopro apenas colocou para fora o que já estava criado."}
+ ],
+ "frases": [
+  {"t": "01:17", "texto": "Todo ser humano anseia pelo amor perfeito.", "destaque": false},
+  {"t": "04:08", "texto": "A morte começa quando você quer conhecer mais do que Deus estabeleceu para que você conheça.", "destaque": false},
+  {"t": "04:08", "texto": "Se não existisse uma opção de erro, não seria um paraíso, seria uma prisão.", "destaque": false},
+  {"t": "09:25", "texto": "Olha como Deus é amoroso. Até naquilo que Deus nos priva, o seu amor é revelado.", "destaque": false},
+  {"t": "13:35", "texto": "Tudo que você canta se manifesta.", "destaque": true},
+  {"t": "23:20", "texto": "Adão, você já parou para ver onde o pecado te fez parar?", "destaque": false},
+  {"t": "24:44", "texto": "Deus não desceu para falar de pecado. Deus desceu para falar de relacionamento.", "destaque": true},
+  {"t": "26:00", "texto": "Adão, o que você fez não mudou o que eu sinto por você.", "destaque": true},
+  {"t": "31:26", "texto": "Quem um dia ouviu a voz de Deus não consegue esquecer o timbre nunca mais.", "destaque": false},
+  {"t": "31:26", "texto": "Você não percebeu que nem pecar direito você consegue?", "destaque": false},
+  {"t": "43:29", "texto": "Nada subsiste fora da sua origem.", "destaque": true},
+  {"t": "44:48", "texto": "Você não é coitado. Você não é vítima. Você é a coroa da criação de Deus.", "destaque": false},
+  {"t": "48:45", "texto": "Todo homem já nasce com saudade do céu.", "destaque": true},
+  {"t": "48:45", "texto": "O céu não é o nosso destino. O céu é a nossa origem.", "destaque": false},
+  {"t": "51:32", "texto": "Deus não te criou apenas para existir.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "00:00", "tipo": "testemunho", "titulo": "A pergunta no devocional", "resumo": "Em casa, no devocional, perguntou a Deus por que está escrito que foi ao jardim se o homem não estava lá. Ouviu que Deus foi mesmo, e não segurou as lágrimas."},
+  {"t": "13:35", "tipo": "analogia", "titulo": "O que a pessoa canta e atrai", "resumo": "Quem canta rap de revolta fica revoltado, quem canta sofrência cai na cama pensando em quem foi embora, e quem canta funk acaba onde a música manda. Ele pergunta o que se atrai ao cantar louvor."},
+  {"t": "23:20", "tipo": "analogia", "titulo": "O pródigo que diz que está tudo bem", "resumo": "Quem não olha onde o pecado o colocou usa isso como válvula de escape para fingir que é feliz."},
+  {"t": "42:10", "tipo": "analogia", "titulo": "A planta e o peixe", "resumo": "A planta tirada da terra e o peixe tirado da água morrem, porque deixaram a origem. Assim o homem longe de Deus."}
+ ],
+ "aplicacoes": [
+  "Olhar para onde o pecado levou, sem fingir que está tudo bem.",
+  "Voltar a Deus sabendo que o erro não mudou o que ele sente.",
+  "Escolher o que se canta e se ouve, porque o que se canta se manifesta.",
+  "Reconhecer a voz de Deus mesmo no erro e parar de fugir do chamado.",
+  "Buscar a vida em Deus, a origem, e não apenas existir."
+ ],
+ "apelo": {"t": "52:49", "tipo": "salvacao", "resumo": "Chama quem sente que só existe e quer a vida de Deus a ir à frente, e ora por eles com louvor. Cita pessoas que se rendem na igreja e na transmissão, chama visitantes para um momento deles e abençoa a semana."},
+ "cuidados": [
+  {"t": "09:25", "tipo": "doutrina", "nota": "Lê Ezequiel 28 como profecia de duplo sentido, para o rei de Tiro e para Lúcifer. Há outras leituras, e ele mesmo diz que o rei de Tiro não esteve no Éden."},
+  {"t": "10:45", "tipo": "doutrina", "nota": "Diz que Deus criou a música junto com Lúcifer e que ele era o líder do louvor no céu. O texto fala de tambores e pífaros preparados: o resto é leitura dele."},
+  {"t": "39:33", "tipo": "fato", "nota": "Generaliza que o machismo no Oriente Médio, no Islã e no judaísmo vem do Éden e que o judeu não se alegrava ao saber de uma filha. Conferir antes de repetir."},
+  {"t": "44:48", "tipo": "legenda", "nota": "O trecho sobre o original hebraico, na frase sobre o sopro, não dá para entender na legenda."},
+  {"t": "46:07", "tipo": "doutrina", "nota": "Conclui que o homem já estava dentro de Deus antes do mundo, juntando Gênesis 1 e 2 com Efésios 1:4. Efésios fala de eleição: a ligação é leitura dele."},
+  {"t": "48:45", "tipo": "doutrina", "nota": "Afirma que o céu é a origem e não o destino, e que todo homem nasce com saudade do céu. É leitura dele, apoiada em Eclesiastes 3:11."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor misturado à fala, com nomes trocados. De 52:49 em diante a legenda mistura canto, contagem de vidas e falas soltas."}
+}

@@ -1,0 +1,93 @@
+{
+ "video_id": "rff8Tq0n0Jk",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:03",
+ "fim_ensino": "34:30",
+ "fora_do_ensino": [
+  {"ini": "11:57", "fim": "13:14", "tipo": "louvor"},
+  {"ini": "31:52", "fim": "33:11", "tipo": "aviso"}
+ ],
+ "texto_base": ["1 Samuel 1:1-18"],
+ "tese": "Deus ama sem exigir produção, como Elcana amava Ana estéril, e quem sabe quem é em Deus vive como quem já recebeu: Ana mudou o semblante antes de o milagre vir, porque no reino se é antes de se ter.",
+ "resumo": "Ele lê 1 Samuel 1 verso a verso. Mostra que Elcana dava porção dobrada a Ana mesmo ela sendo estéril, e daí tira o amor de Deus, que não depende de produção. Afirma que o maior sonho de Ana era ser mãe, não apenas ter filho, e contrasta o mundo, onde se faz para ter e se tem para ser, com o reino, onde primeiro se descobre quem se é. Nos versículos 17 e 18, o semblante de Ana muda depois da palavra do sacerdote e antes do útero, e ele chama a igreja a viver como quem já recebeu. Passa por Apocalipse 6:2, o vitorioso que sai para vencer, e termina mandando a igreja se comportar de forma nobre.",
+ "movimentos": [
+  {"t": "00:03", "titulo": "Elcana e as duas esposas", "ideia": "Ao ler 1 Samuel 1:1, explica o contexto: o código de Hamurabi e a importância do filho para o judeu como continuação da própria história."},
+  {"t": "05:21", "titulo": "O choro é inevitável", "ideia": "Ana aparece chorando, humilhada pela rival. O choro faz parte da vida, mas permanecer no chão é escolha."},
+  {"t": "06:38", "titulo": "Siló e a porção dobrada", "ideia": "Em Siló, Elcana dá a Ana parte excelente porque a amava, embora o Senhor lhe tivesse fechado a madre. Ele pede para gravar isso."},
+  {"t": "09:18", "titulo": "Amor que não depende de produção", "ideia": "Elcana tinha motivos para desistir e ama mesmo assim. Ele conclui que o amor de Deus não se relaciona com o resultado de quem ele ama."},
+  {"t": "14:33", "titulo": "O sonho de Ana: ser mãe", "ideia": "O maior sonho de Ana não era ter filhos, era ser mãe. Se fosse só ter, ela não teria dado o filho a Deus."},
+  {"t": "15:55", "titulo": "O mundo e o reino", "ideia": "No mundo se faz para ter e se tem para ser. No reino de Deus se descobre primeiro quem se é, depois se acessa a herança e então se faz."},
+  {"t": "19:51", "titulo": "A palavra do sacerdote", "ideia": "Eli acha que Ana está bêbada, mas ela está aflita. Recebe o decreto de que Deus conceda o seu pedido."},
+  {"t": "21:12", "titulo": "O semblante muda antes do útero", "ideia": "Ana come e seu semblante já não é triste, sem ainda ser mãe. Ele chama a igreja a viver como quem já recebeu."},
+  {"t": "23:54", "titulo": "Deus esperou a mudança de Ana", "ideia": "Ana orou, foi ao templo e fez tudo o que o figurino religioso mandava. Deus esperou a postura dela mudar para mudar o útero."},
+  {"t": "25:17", "titulo": "Agir como quem já recebeu", "ideia": "Se Deus lançou uma palavra, a pessoa deve se comportar como quem já recebeu a provisão, o milagre e a porta aberta."},
+  {"t": "29:15", "titulo": "Vitorioso para vencer", "ideia": "Com Apocalipse 6:2, ensina que a postura vem antes do resultado: ninguém é vitorioso depois de vencer, vence depois de assumir a postura de vitorioso."},
+  {"t": "33:11", "titulo": "Comportar-se de forma nobre", "ideia": "Manda a igreja agir com nobreza no dia a dia: sorriso no rosto, cabeça erguida, sem brigar por migalhas nem se justificar."}
+ ],
+ "temas": ["amor-e-graca", "identidade-e-escolha", "posicionamento", "fe-e-confianca", "sofrimento-e-processo"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "09:18", "nota": "Deus não ama a pessoa pela produtividade: ama mesmo quando ela não tem nada para oferecer."},
+  {"id": "cansado", "t": "05:21", "nota": "Chorar faz parte da vida, mas permanecer no chão é escolha."},
+  {"id": "esperando", "t": "21:12", "nota": "Quem recebeu uma palavra de Deus deve viver como quem já recebeu, antes de o milagre aparecer."},
+  {"id": "doenca-milagre", "t": "25:17", "nota": "Quem espera um milagre deve se comportar como quem já o recebeu e já o carrega."},
+  {"id": "sem-recursos", "t": "30:32", "nota": "Mesmo com fome ou com a conta no negativo, ele aprendeu a se comportar à altura do que Deus prometeu."}
+ ],
+ "personagens": ["Ana", "Elcana", "Penina", "Eli"],
+ "passagens": [
+  {"ref": "1 Samuel 1:1", "t": "00:03", "uso": "Elcana e suas duas esposas, Ana e Penina."},
+  {"ref": "1 Samuel 1:3", "t": "05:21", "uso": "Elcana sobe a Siló todo ano para sacrificar."},
+  {"ref": "1 Samuel 1:5", "t": "06:38", "uso": "Elcana dá a Ana porção excelente porque a amava."},
+  {"ref": "1 Samuel 1:8", "t": "07:57", "uso": "Elcana consola Ana e pergunta por que ela chora."},
+  {"ref": "1 Samuel 1:14", "t": "18:32", "uso": "Eli acha que Ana está embriagada."},
+  {"ref": "1 Samuel 1:17-18", "t": "19:51", "uso": "O sacerdote abençoa Ana e o semblante dela já não é triste."},
+  {"ref": "Hebreus 11:1", "t": "25:17", "uso": "Fé é o firme fundamento das coisas que não se veem."},
+  {"ref": "Apocalipse 6:2", "t": "27:55", "uso": "O cavaleiro que sai vitorioso e para vencer."},
+  {"ref": "Provérbios 24:10", "t": "29:15", "uso": "Quem se mostra frouxo na angústia terá força pequena."}
+ ],
+ "achados": [
+  {"t": "06:38", "ref": "1 Samuel 1:5", "observacao": "Elcana dava a Ana uma parte excelente porque a amava, embora o Senhor lhe tivesse fechado a madre.", "conclusao": "Ele a amava sem ela gerar. Assim é Deus: ama mesmo quem não produz."},
+  {"t": "07:57", "ref": "1 Samuel 1:8", "observacao": "Elcana consola Ana dizendo que ele vale mais para ela do que dez filhos.", "conclusao": "Ele não sacrificava por ela porque era produtiva: o amor genuíno não desiste de quem não tem nada a oferecer."},
+  {"t": "14:33", "ref": null, "observacao": "Segundo ele, o maior sonho de Ana não era ter filhos, era ser mãe. Se fosse só ter, ela não teria dado o filho a Deus quando o teve.", "conclusao": "Nem todo mundo que tem é, mas todo mundo que é tem."},
+  {"t": "19:51", "ref": "1 Samuel 1:17-18", "observacao": "Depois da palavra do sacerdote, Ana come e o semblante dela já não é triste, embora ainda não fosse mãe.", "conclusao": "O que mudou primeiro não foi o útero, foi o semblante: quem recebe uma palavra de Deus vive como quem já recebeu."},
+  {"t": "23:54", "ref": "1 Samuel 1:18", "observacao": "Ana orou, foi ao templo e ofereceu o culto, fez tudo que o figurino religioso mandava. Ele marca: 'pega que não tem no Google'.", "conclusao": "Deus esperou Ana mudar o semblante e o posicionamento para então mudar o útero dela."},
+  {"t": "29:15", "ref": "Apocalipse 6:2", "observacao": "O cavaleiro sai vitorioso e para vencer, ou seja, já sai com a postura de quem vence.", "conclusao": "A pessoa só vence depois de assumir a postura de vitorioso, e a postura define os resultados."}
+ ],
+ "frases": [
+  {"t": "05:21", "texto": "O choro é inevitável. Agora, o sofrimento é opcional.", "destaque": false},
+  {"t": "05:21", "texto": "Chorar faz parte, mas permanecer no chão é uma escolha.", "destaque": false},
+  {"t": "09:18", "texto": "Porque o amor genuíno é aquele que não desiste de você, mesmo você não tendo nada para oferecer.", "destaque": true},
+  {"t": "10:37", "texto": "Deus não te quer por causa da sua produtividade.", "destaque": true},
+  {"t": "13:14", "texto": "Deus jamais vai deixar de te amar.", "destaque": false},
+  {"t": "14:33", "texto": "O maior sonho de Ana não era ter filhos.", "destaque": true},
+  {"t": "14:33", "texto": "Se o maior sonho de Ana fosse apenas ter filhos, ela não teria dado para Deus quando teve.", "destaque": false},
+  {"t": "17:14", "texto": "Primeiro passo, você descobre quem você é.", "destaque": false},
+  {"t": "22:31", "texto": "A partir de hoje você para de viver como quem pede e começa a viver como quem já recebeu.", "destaque": true},
+  {"t": "25:17", "texto": "Se Deus lançou uma palavra sobre a tua vida, já aja como quem já recebeu.", "destaque": false},
+  {"t": "27:55", "texto": "Você não tá esperando Deus mudar o cenário para mudar o posicionamento.", "destaque": false},
+  {"t": "29:15", "texto": "Eu só venço na vida depois que eu assumo a postura de vitorioso.", "destaque": false},
+  {"t": "29:15", "texto": "A postura que nós assumimos na vida define os resultados.", "destaque": true},
+  {"t": "30:32", "texto": "Ao invés de ser a vítima da sua história, seja o herói dela.", "destaque": false},
+  {"t": "33:11", "texto": "Se comporte como Deus quer que você se comporte.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:23", "tipo": "analogia", "titulo": "Filho para o judeu", "resumo": "Contrasta a visão de hoje, em que filho é um bebê fofinho, com a do judeu, para quem filho é a continuação da própria história."},
+  {"t": "02:43", "tipo": "humor", "titulo": "Sem herdeiro para continuar a história", "resumo": "Brinca que, como ainda não tem filho, se partisse para a glória não teria quem continuasse a sua história."},
+  {"t": "06:38", "tipo": "testemunho", "titulo": "Siló, em Israel", "resumo": "Conta que, ao chegar em Siló numa viagem a Israel, sentiu que já podia voltar ao Brasil, porque Deus tinha falado com ele ali."},
+  {"t": "15:55", "tipo": "analogia", "titulo": "Trabalhar para ter", "resumo": "Imita quem trabalha sem parar para comprar um carro, um teclado ou uma vida confortável, e diz que, ao ter, a pessoa passa a achar que é alguém."},
+  {"t": "30:32", "tipo": "testemunho", "titulo": "A mesa nobre com fome", "resumo": "Conta que Deus lhe dava oportunidade de sentar em mesas nobres quando estava com muita fome, e ele se comportava como quem tinha acabado de comer."}
+ ],
+ "aplicacoes": [
+  "Receber o amor de Deus sem tentar merecê-lo pelo que se produz.",
+  "Descobrir quem se é em Deus antes de correr atrás de ter e de fazer.",
+  "Viver como quem já recebeu a palavra de Deus, mudando a postura antes de o milagre aparecer.",
+  "Assumir a postura de vitorioso em vez de se fazer de vítima.",
+  "Comportar-se de forma nobre, sem brigar por migalhas nem se justificar."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "00:03", "tipo": "fato", "nota": "Diz que o código de Hamurabi dava ao judeu o direito de tomar uma segunda esposa se a primeira fosse estéril. É contexto histórico dado por ele, conferir antes de citar."},
+  {"t": "23:54", "tipo": "doutrina", "nota": "Ensina que Deus esperava a mudança de postura e de semblante de Ana para agir. É leitura dele do texto, não consenso."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita troca de voz com pastores respondendo, louvor misturado à fala e nomes mal escritos pela legenda, como Elcana e Hamurabi."}
+}

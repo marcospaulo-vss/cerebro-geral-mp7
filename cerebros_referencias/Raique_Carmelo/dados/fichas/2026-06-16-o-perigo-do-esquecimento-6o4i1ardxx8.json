@@ -1,0 +1,329 @@
+{
+ "video_id": "6O4I1aRdXx8",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "28:52",
+ "fora_do_ensino": [
+  {
+   "ini": "28:52",
+   "fim": "32:36",
+   "tipo": "aviso"
+  }
+ ],
+ "texto_base": [
+  "Deuteronômio 8:11-14"
+ ],
+ "tese": "Toda queda é precedida por um esquecimento, e o momento mais difícil de ser fiel é a fartura. Por isso Deus manda guardar memoriais e só promove quem tem comportamento à altura do lugar, como Davi, que serviu antes de reinar.",
+ "resumo": "Ele retoma a mensagem da semana anterior: toda queda é precedida por um esquecimento, com Sansão e Pedro como exemplos e o galo chamado de consciência. Lê Deuteronômio 8 para mostrar que o momento mais difícil de ser fiel é quando a pessoa se sente forte, e revê os memoriais: as pedras do Jordão, a pedra de Jacó e a ceia. Passa então a Davi: foi Deus quem o achou, ele entrou no palácio como servo para tocar harpa e voltou ao pasto sem se revoltar, porque o lugar não o define. Em 1 Samuel 17 mostra que a pergunta de Golias pedia uma resposta óbvia e que Davi levou pão aos irmãos, sem deixar o orgulho rebaixá-lo.",
+ "movimentos": [
+  {
+   "t": "00:00",
+   "titulo": "Retomada: toda queda vem do esquecimento",
+   "ideia": "Recapitula a semana anterior. Sansão cai ao esquecer quem era, a aliança e o propósito, antes de Dalila cortar o cabelo."
+  },
+  {
+   "t": "01:17",
+   "titulo": "Pedro e o galo da consciência",
+   "ideia": "Pedro nega porque esquece a advertência de Jesus. O galo é a consciência, que só canta depois que a pessoa vacila."
+  },
+  {
+   "t": "05:14",
+   "titulo": "O perigo na fartura",
+   "ideia": "Deuteronômio 8 avisa para não se esquecer de Deus quando se está bem. O momento mais difícil de ser crente é quando a pessoa se sente forte demais."
+  },
+  {
+   "t": "10:28",
+   "titulo": "Memoriais: pedras e ceia",
+   "ideia": "As doze pedras de Josué, a pedra de Jacó e a ceia existem porque Deus conhece a nossa amnésia. O problema pode ser o excesso de esquecimento."
+  },
+  {
+   "t": "14:24",
+   "titulo": "Deus achou Davi",
+   "ideia": "Foi Deus quem achou Davi, que não corria atrás do trono. Deus entrega poder a quem não é obcecado por ele."
+  },
+  {
+   "t": "17:01",
+   "titulo": "Davi entra no palácio como servo",
+   "ideia": "Ungido rei, Davi vai tocar harpa para o rei que ocupava o seu trono. Antes de reinar ele precisa de um estágio no palácio."
+  },
+  {
+   "t": "19:40",
+   "titulo": "A unção põe na mesa, o comportamento mantém",
+   "ideia": "Talento e unção levam à mesa, mas é o comportamento que faz a pessoa permanecer. A provação pode ser um estágio."
+  },
+  {
+   "t": "21:01",
+   "titulo": "De volta ao pasto",
+   "ideia": "Davi volta ao pasto sem se revoltar. O que define a pessoa não é o lugar em que está, mas o que Deus falou a respeito dela."
+  },
+  {
+   "t": "23:34",
+   "titulo": "A pergunta de Golias",
+   "ideia": "Golias pergunta se não há um homem para enfrentá-lo, pergunta que só cabe uma resposta. Israel deixou de dar a resposta óbvia por medo."
+  },
+  {
+   "t": "26:14",
+   "titulo": "O rei leva o pão",
+   "ideia": "Jessé manda Davi levar grão e pães aos irmãos. Quem tem unção de rei aceita servir, e o orgulho deixa a pessoa abaixo do que Deus quer."
+  }
+ ],
+ "temas": [
+  "memoria-e-gratidao",
+  "responsabilidade-e-carater",
+  "sofrimento-e-processo",
+  "orgulho-e-humildade",
+  "identidade-e-escolha"
+ ],
+ "situacoes": [
+  {
+   "id": "bom-momento",
+   "t": "07:48",
+   "nota": "O mais difícil é ser fiel quando a pessoa se sente forte a ponto de achar que não depende mais de Deus."
+  },
+  {
+   "id": "cansado",
+   "t": "18:19",
+   "nota": "O que a pessoa chama de provação pode ser um estágio em que Deus já a prepara para o futuro."
+  },
+  {
+   "id": "sem-valor",
+   "t": "22:18",
+   "nota": "O que define a pessoa não é o lugar em que está, mas o que Deus falou a respeito dela."
+  },
+  {
+   "id": "gigante",
+   "t": "24:57",
+   "nota": "Há perguntas que só pedem uma resposta, e o medo faz a pessoa deixar de dar a resposta óbvia."
+  },
+  {
+   "id": "orgulho",
+   "t": "27:31",
+   "nota": "Aceitar a tarefa pequena mesmo tendo unção, porque o orgulho rebaixa a pessoa."
+  }
+ ],
+ "personagens": [
+  "Sansão",
+  "Pedro",
+  "Jesus",
+  "Josué",
+  "Jacó",
+  "Davi",
+  "Saul",
+  "Golias",
+  "Jessé"
+ ],
+ "passagens": [
+  {
+   "ref": "Deuteronômio 8:11-14",
+   "t": "05:14",
+   "uso": "Texto-base: não esquecer de Deus quando estiver farto e estruturado."
+  },
+  {
+   "ref": "Juízes 16",
+   "t": "00:00",
+   "uso": "Sansão cai ao esquecer quem era, a aliança e o propósito."
+  },
+  {
+   "ref": "Mateus 26:34",
+   "t": "01:17",
+   "uso": "Jesus avisa Pedro de que o negaria três vezes antes de o galo cantar."
+  },
+  {
+   "ref": "2 Coríntios 12:10",
+   "t": "09:07",
+   "uso": "Quando pensa que está forte a pessoa está fraca, e quando fraca está forte."
+  },
+  {
+   "ref": "Josué 4:6-7",
+   "t": "10:28",
+   "uso": "As doze pedras do Jordão como memorial para os filhos."
+  },
+  {
+   "ref": "Gênesis 28:18-22",
+   "t": "11:47",
+   "uso": "A pedra de Jacó como lembrança do encontro com Deus."
+  },
+  {
+   "ref": "1 Coríntios 11:24-25",
+   "t": "13:06",
+   "uso": "A ceia instituída para a igreja não esquecer o sacrifício de Jesus."
+  },
+  {
+   "ref": "Salmos 89:20",
+   "t": "14:24",
+   "uso": "Foi Deus quem achou Davi e o ungiu."
+  },
+  {
+   "ref": "1 Samuel 16:14-23",
+   "t": "17:01",
+   "uso": "Davi toca harpa no palácio para o rei Saul."
+  },
+  {
+   "ref": "1 Samuel 17:8",
+   "t": "23:34",
+   "uso": "Golias pede um homem que desça para enfrentá-lo."
+  },
+  {
+   "ref": "1 Samuel 17:17",
+   "t": "26:14",
+   "uso": "Jessé manda Davi levar grão tostado e pães aos irmãos."
+  }
+ ],
+ "achados": [
+  {
+   "t": "05:14",
+   "ref": "Deuteronômio 8:11-14",
+   "observacao": "A advertência vem para o tempo em que a pessoa já comeu, ficou farta, edificou casas e multiplicou prata e ouro, e o coração se eleva.",
+   "conclusao": "O momento mais difícil de ser crente de verdade é quando a pessoa se sente forte o bastante para achar que não depende mais de Deus."
+  },
+  {
+   "t": "10:28",
+   "ref": "Josué 4:6-7",
+   "observacao": "Deus manda tirar uma pedra por tribo para que, quando os filhos perguntarem, os pais contem como as águas do Jordão se separaram.",
+   "conclusao": "As pedras são o memorial do dia em que Deus abriu o rio e lembram a intervenção divina."
+  },
+  {
+   "t": "14:24",
+   "ref": "Salmos 89:20",
+   "observacao": "O texto diz \"achei a Davi\": foi Deus quem o achou, não Davi quem corria atrás de um trono.",
+   "conclusao": "Deus entrega poder a quem não é obcecado por ele, e o poder foge de quem corre muito atrás dele."
+  },
+  {
+   "t": "17:01",
+   "ref": "1 Samuel 16:14-23",
+   "observacao": "Davi foi ungido rei, mas entrou no palácio para tocar harpa a Saul, que ocupava o trono que seria dele.",
+   "conclusao": "Ele não podia ir direto ao trono porque conhecia o pasto, não o palácio. Deus não promove a lugares grandes enquanto o comportamento não for coerente com eles."
+  },
+  {
+   "t": "19:40",
+   "ref": null,
+   "observacao": "Davi não voltou ao palácio como rei. Primeiro precisou tocar a harpa, como estágio.",
+   "conclusao": "A unção coloca na mesa, mas o comportamento faz permanecer nela."
+  },
+  {
+   "t": "23:34",
+   "ref": "1 Samuel 17:8",
+   "observacao": "Golias pergunta \"escolhei dentre vós um homem\", como quem diz que não há um homem para enfrentá-lo. A pergunta só cabe uma resposta: tem um.",
+   "conclusao": "Ninguém deu a resposta óbvia, por medo."
+  },
+  {
+   "t": "26:14",
+   "ref": "1 Samuel 17:17",
+   "observacao": "Jessé manda quem tinha unção de rei levar grão tostado e pães aos irmãos na guerra.",
+   "conclusao": "O rei aceita entregar o pão. O orgulho deixa a pessoa um nível abaixo do que Deus quer."
+  }
+ ],
+ "frases": [
+  {
+   "t": "00:00",
+   "texto": "Toda queda é precedida pelo esquecimento.",
+   "destaque": true
+  },
+  {
+   "t": "03:54",
+   "texto": "Se o galo cantasse antes, a gente não iria vacilar.",
+   "destaque": false
+  },
+  {
+   "t": "07:48",
+   "texto": "O momento mais difícil para ser crente de verdade não é quando tudo tá dando errado. Mas é quando você se sente forte o suficiente para pensar que não depende mais de Deus.",
+   "destaque": false
+  },
+  {
+   "t": "14:24",
+   "texto": "O problema da sua vida não é o excesso de problemas, é o excesso de esquecimento.",
+   "destaque": true
+  },
+  {
+   "t": "14:24",
+   "texto": "Deus normalmente entrega poder pra quem não é obcecado por ele.",
+   "destaque": false
+  },
+  {
+   "t": "15:44",
+   "texto": "Toda pessoa que corre muito atrás de poder o poder foge dessa pessoa.",
+   "destaque": false
+  },
+  {
+   "t": "18:19",
+   "texto": "Deus não vai te promover a lugares grandes, enquanto o seu comportamento não for coerente a esse lugar que ele quer te colocar.",
+   "destaque": false
+  },
+  {
+   "t": "18:19",
+   "texto": "Você já tá estagiando, só não sabe.",
+   "destaque": true
+  },
+  {
+   "t": "19:40",
+   "texto": "Porque a minha unção me coloca na mesa, mas o meu comportamento me faz permanecer nela.",
+   "destaque": true
+  },
+  {
+   "t": "19:40",
+   "texto": "Então o segredo da vida não tá no seu talento. O segredo da vida tá no seu comportamento.",
+   "destaque": false
+  },
+  {
+   "t": "22:18",
+   "texto": "O que te define não é o lugar que você está, é aquilo que Deus falou ao seu respeito.",
+   "destaque": true
+  },
+  {
+   "t": "24:57",
+   "texto": "Você tá deixando de dar respostas óbvias por causa do medo.",
+   "destaque": false
+  }
+ ],
+ "historias": [
+  {
+   "t": "02:34",
+   "tipo": "analogia",
+   "titulo": "O galo é a consciência",
+   "resumo": "Reconhece que muitos entendem o galo como um horário, mas o chama de consciência: ela só canta depois que a pessoa vacila e se pergunta por que fez aquilo."
+  },
+  {
+   "t": "06:31",
+   "tipo": "testemunho",
+   "titulo": "Criado na Assembleia de Deus",
+   "resumo": "Conta que cresceu na Assembleia de Deus e achava difícil servir a Deus na prova, e depois percebeu que o mais difícil é quando a pessoa se sente forte e deixa de depender dele."
+  },
+  {
+   "t": "07:48",
+   "tipo": "analogia",
+   "titulo": "O cardápio espiritual",
+   "resumo": "Diz que quando a pessoa está bem fica analítica e exigente, escolhe o culto pelo pregador, enquanto quem está na prova agradece até um abraço do voluntário."
+  },
+  {
+   "t": "21:01",
+   "tipo": "ilustracao",
+   "titulo": "A zombaria a Davi",
+   "resumo": "Imagina vozes zombando de Davi por ter voltado ao pasto depois da unção e mostra que ele não se revolta, porque sabe quem é."
+  }
+ ],
+ "aplicacoes": [
+  "Lembrar da advertência de Deus nos momentos de fartura, sem se achar autossuficiente.",
+  "Guardar memoriais do que Deus fez para quando a memória dos problemas crescer.",
+  "Aceitar o estágio como preparação e se comportar à altura do lugar que Deus quer dar.",
+  "Servir sem orgulho, mesmo numa tarefa abaixo da unção que se tem.",
+  "Dar a resposta óbvia e não deixar o medo calar a pessoa."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {
+   "t": "14:24",
+   "tipo": "doutrina",
+   "nota": "Generaliza que Deus normalmente dá poder, dinheiro e fama a quem não é obcecado por isso. É leitura dele, sem texto que a afirme."
+  },
+  {
+   "t": "27:31",
+   "tipo": "legenda",
+   "nota": "A frase sobre o orgulho vem truncada na legenda. Conferir no vídeo antes de citar."
+  }
+ ],
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Falas da plateia, eco e conversas soltas se misturam ao texto, a pregação para pelo meio e o vídeo termina em avisos sem apelo."
+ }
+}

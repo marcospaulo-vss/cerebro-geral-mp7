@@ -1,0 +1,104 @@
+{
+ "video_id": "2C9zTXRXsDs",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "43:48",
+ "fora_do_ensino": [
+  {"ini": "43:48", "fim": "45:11", "tipo": "apelo"},
+  {"ini": "45:11", "fim": "47:55", "tipo": "louvor"},
+  {"ini": "47:55", "fim": "50:35", "tipo": "apelo"},
+  {"ini": "50:35", "fim": "53:14", "tipo": "oracao"}
+ ],
+ "texto_base": ["Salmos 89:20", "1 Samuel 16:17-18"],
+ "tese": "Palácio não é lugar para quem faz tudo pela metade: o sucesso é o preparo encontrando a oportunidade, mas a qualificação só abre a porta, e é a presença de Deus que garante o acesso.",
+ "resumo": "Ele começa pelos Salmos, que são cânticos, e passa por Salmos 23 e 46 antes de chegar a Salmos 89:20, onde Deus invade a música para dizer que achou Davi. Em 1 Samuel 16, Saul pede um tocador que toque bem, e a unção de Davi era de rei, mas a chave que abriu o palácio foi uma harpa bem tocada. Medíocre, diz ele, é quem faz tudo de forma mediana. Davi é indicado por quem já acessa o seu futuro, e o currículo de seis traços termina em O Senhor é com ele. Fecha com Saul, de coroa e sem Deus, e com a saudade do céu que só a presença de Deus preenche.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Os Salmos são cânticos", "ideia": "Salmos vêm de salmodiar e são o homem falando com Deus. Em Salmos 23 ele afirma que o original diz que o Senhor é meu pastor e não faltará, de modo que Deus é suficiente."},
+  {"t": "03:59", "titulo": "O arco e a lança", "ideia": "Em Salmos 46 Deus quebra o arco e corta a lança. Para ele, o arco são os inimigos de longa distância e a lança são os inimigos próximos, e Deus neutraliza os dois."},
+  {"t": "06:37", "titulo": "Deus invade o salmo", "ideia": "Em Salmos 89:20 Deus entra na música para dizer que achou Davi. Não foi Davi quem correu atrás de um trono, foi Deus quem procurava um rei."},
+  {"t": "09:15", "titulo": "Saul pede quem toque bem", "ideia": "Saul tinha o trono e não tinha mais a presença de Deus. Em 1 Samuel 16:17 exige um homem que toque bem, e palácio não é lugar para despreparados."},
+  {"t": "11:58", "titulo": "A chave foi a harpa", "ideia": "A unção de Davi era de rei, mas o que abriu a porta do palácio foi uma harpa bem tocada. Medíocre é ser mediano, e quem faz tudo de qualquer jeito não deve reclamar do lugar em que está."},
+  {"t": "15:51", "titulo": "A excelência é indicada", "ideia": "Em 1 Samuel 16:18 alguém do palácio indica Davi, que está no pasto. Quem é excelente não precisa pagar propina nem bajular, e o pasto é uma fase, não o último endereço."},
+  {"t": "19:44", "titulo": "Conexão que acessa o futuro", "ideia": "Não basta ser excelente: é preciso estar ligado a quem já acessa o futuro. Quem indica Davi quer o bem dele, é uma ponte, e muita gente anda cercada de muros."},
+  {"t": "23:44", "titulo": "Animoso, vencedor antes de vencer", "ideia": "Davi tinha ânimo sem dinheiro porque tinha Deus. Quem depende de circunstâncias para ser feliz é escravo delas, e Davi se comportava como vencedor antes de ter vencido."},
+  {"t": "28:58", "titulo": "Guerra, palavras e presença", "ideia": "Davi é homem de guerra, prudente no falar e de boa presença. Palácio é lugar de quem fala de projetos, não de pessoas, e a escassez não justifica o desleixo."},
+  {"t": "35:50", "titulo": "Ninguém vence por acaso", "ideia": "O currículo de Davi mostra preparo. Ninguém vence por sorte e ninguém vive no fundo do poço por azar."},
+  {"t": "37:10", "titulo": "O Senhor é com ele", "ideia": "O fecho do currículo é que Deus estava com Davi. A qualificação abre a porta, mas a presença de Deus garante o acesso, e Saul tinha coroa sem Deus enquanto Davi tinha Deus sem coroa."},
+  {"t": "41:07", "titulo": "A saudade do céu", "ideia": "Todo ser humano nasce com saudade do céu, porque Deus plantou a eternidade no coração. Quem procura preencher o vazio nos lugares errados só encontra a presença de Deus como resposta."}
+ ],
+ "temas": ["servico-e-trabalho", "ambientes-e-relacionamentos", "presenca-e-intimidade", "identidade-e-escolha", "proposito-e-chamado"],
+ "situacoes": [
+  {"id": "criticas", "t": "03:59", "nota": "Os inimigos de longe e de perto não terão sucesso, porque Deus quebra o arco e corta a lança."},
+  {"id": "servir", "t": "14:33", "nota": "Quem quer servir melhor deve se qualificar, porque o nível do preparo define o nível do público."},
+  {"id": "esperando", "t": "17:09", "nota": "O pasto pode ser uma fase de quem é excelente, mas não é o último endereço."},
+  {"id": "amizades", "t": "21:02", "nota": "As conexões erradas podem acabar com o propósito, e é preciso andar com quem já acessa o futuro."},
+  {"id": "cansado", "t": "27:38", "nota": "Ele declara uma injeção de ânimo, e diz que o ânimo faz o outro querer ficar do seu lado."},
+  {"id": "sem-direcao", "t": "39:48", "nota": "Nada preenche a pessoa a não ser a presença de Deus, mesmo se ela realizar todos os sonhos."},
+  {"id": "afastado", "t": "43:48", "nota": "Quem abandonou o propósito e não consegue ser feliz é chamado a ficar de pé e se achegar."}
+ ],
+ "personagens": ["Davi", "Saul"],
+ "passagens": [
+  {"ref": "Salmos 1:1-3", "t": "01:19", "uso": "O primeiro salmo que aprendeu, de quem medita na lei do Senhor."},
+  {"ref": "Salmos 23:1", "t": "01:19", "uso": "O Senhor é meu pastor, lido como o Senhor não faltará."},
+  {"ref": "Salmos 46:1", "t": "02:40", "uso": "Deus é refúgio, fortaleza e socorro presente na angústia."},
+  {"ref": "Salmos 46:9", "t": "02:40", "uso": "Deus quebra o arco e corta a lança."},
+  {"ref": "Isaías 54:17", "t": "05:19", "uso": "Nenhuma arma preparada contra ti prosperará."},
+  {"ref": "Salmos 89:20-24", "t": "06:37", "uso": "Deus fala dentro do salmo: achei a Davi, meu servo."},
+  {"ref": "1 Samuel 16:1", "t": "09:15", "uso": "Até quando terás dó de Saul, havendo eu o rejeitado?"},
+  {"ref": "1 Samuel 16:15-17", "t": "10:37", "uso": "Saul pede um homem que toque bem."},
+  {"ref": "1 Samuel 16:18", "t": "15:51", "uso": "O currículo de Davi na boca de um dos servos de Saul."},
+  {"ref": "Josué 1:9", "t": "27:38", "uso": "Esforça-te e tem bom ânimo."},
+  {"ref": "Eclesiastes 3:11", "t": "41:07", "uso": "Deus plantou a eternidade no coração do homem."},
+  {"ref": "Romanos 10:9-10", "t": "50:35", "uso": "Crer no coração e confessar com a boca para receber a salvação."},
+  {"ref": "João 14:6", "t": "50:35", "uso": "Jesus como o caminho, a verdade e a vida."}
+ ],
+ "achados": [
+  {"t": "02:40", "ref": "Salmos 23:1", "observacao": "Segundo ele, no original não existe a palavra nada: o texto diz o Senhor é meu pastor e não faltará.", "conclusao": "Davi não fala de coisas da terra, mas de Deus. Se Deus não falta, ele basta, e a pessoa não sente falta de mais nada."},
+  {"t": "03:59", "ref": "Salmos 46:9", "observacao": "Deus quebra o arco e corta a lança. O arco é usado pelo arqueiro, que ataca de longe, e a lança é de quem está perto.", "conclusao": "O arco representa os inimigos de longa distância e a lança os próximos, que acessam a intimidade. Deus neutraliza os dois."},
+  {"t": "06:37", "ref": "Salmos 89:20", "observacao": "No verso 20 o salmista deixa de cantar a Deus e é Deus quem entra na música: achei a Davi, meu servo.", "conclusao": "Davi não achou Deus, Deus achou Davi. Não foi Davi quem corria atrás de um trono, era Deus quem procurava um rei."},
+  {"t": "11:58", "ref": "1 Samuel 16:17", "observacao": "Saul pede um homem que toque bem, e não que toque mais ou menos. Ele diz que isso não tem no Google.", "conclusao": "A unção de Davi era de rei, mas a chave que abriu o palácio foi uma harpa bem tocada. Palácio não é lugar de quem fez parceria com a mediocridade."},
+  {"t": "15:51", "ref": "1 Samuel 16:18", "observacao": "Quem fala de Davi ao rei é um servo do palácio, enquanto Davi está no pasto.", "conclusao": "Quem é excelente é apresentado: o palácio é que precisa da excelência de Davi. O pasto é uma fase e não o último endereço."},
+  {"t": "19:44", "ref": "1 Samuel 16:18", "observacao": "Davi está no pasto e já tem alguém falando dele no palácio, com um currículo que quer o bem dele.", "conclusao": "Ser excelente não basta: é preciso estar ligado a quem já acessa o teu futuro. Quem torce por você é ponte, quem bloqueia é muro."},
+  {"t": "25:02", "ref": "1 Samuel 16:18", "observacao": "A qualificação de Davi inclui ser animoso, e ele não tinha dinheiro nem grife, mas tinha Deus.", "conclusao": "Davi se comporta como um vencedor antes de ter vencido. A pessoa deve agir de acordo com o que Deus preparou, não com a realidade de hoje."},
+  {"t": "37:10", "ref": "1 Samuel 16:18", "observacao": "O último item do currículo de Davi é que o Senhor é com ele.", "conclusao": "A qualificação pode abrir a porta, mas a presença de Deus garante o acesso. Saul usa coroa sem Deus e Deus usa Davi sem coroa."}
+ ],
+ "frases": [
+  {"t": "14:33", "texto": "Quando o preparo encontra uma oportunidade.", "destaque": true},
+  {"t": "11:58", "texto": "Mas a chave que Deus usou para abrir a porta do palácio não foi o óleo, foi uma arpa bem tocada.", "destaque": true},
+  {"t": "13:16", "texto": "Se você é medíocre no que você faz, não reclame dos lugares que a vida te colocar.", "destaque": false},
+  {"t": "41:07", "texto": "O céu não é o nosso destino. O céu é a nossa origem.", "destaque": false},
+  {"t": "15:51", "texto": "Palácio não é lugar pra gente mediana.", "destaque": false},
+  {"t": "17:09", "texto": "Não é Davi que precisa do palácio. É o palácio que precisa da excelência que Davi carrega naquilo que ele faz.", "destaque": false},
+  {"t": "19:44", "texto": "Você precisa estar conectado com quem já acessa o teu futuro.", "destaque": false},
+  {"t": "22:23", "texto": "A ponte te dá acesso ao seu destino. O muro te bloqueia para você não chegar.", "destaque": false},
+  {"t": "23:44", "texto": "Quem tem Deus como base da vida não se torna escravo das circunstâncias.", "destaque": false},
+  {"t": "25:02", "texto": "Davi se comporta como um vencedor antes de ter vencido.", "destaque": true},
+  {"t": "30:18", "texto": "Davi não fala tudo que pensa, mas pensa em tudo que vai falar.", "destaque": false},
+  {"t": "31:43", "texto": "Gente medíocre vive falando de pessoas, gente nobre fala de projetos.", "destaque": false},
+  {"t": "35:50", "texto": "Ninguém vence por acaso e ninguém vive no fundo do poço por azar.", "destaque": true},
+  {"t": "37:10", "texto": "A sua qualificação pode abrir a porta, mas a presença de Deus é que vai garantir o seu acesso.", "destaque": false},
+  {"t": "38:29", "texto": "Enquanto Saul usa coroa sem Deus, Deus usa Davi sem coroa.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "03:59", "tipo": "analogia", "titulo": "O arqueiro das redes", "resumo": "Descreve o arqueiro como quem entra no seu Instagram mas não te segue, olha seus stories e fala do seu nome em rodinhas, sem falar na sua cara. É o inimigo de longa distância."},
+  {"t": "27:38", "tipo": "analogia", "titulo": "O colaborador animado", "resumo": "Diz que quem chega animado à empresa, seja uma milionária ou uma empregada doméstica, é alguém que o outro quer ao lado. Nenhum empresário quer perder um colaborador animado."},
+  {"t": "28:58", "tipo": "humor", "titulo": "O homem de guerra", "resumo": "Brinca que o homem de guerra mata a barata em casa e aconselha as irmãs solteiras a conferir se o pretendente é de guerra. A graça serve para marcar a valentia do currículo de Davi."},
+  {"t": "39:48", "tipo": "testemunho", "titulo": "Não perder Deus no propósito", "resumo": "Conta que luta com a natureza caída para não chegar ao fim da vida com tudo e sem Deus no destino que escolheu. Diz que voltou ao Brasil para pregar por isso."}
+ ],
+ "aplicacoes": [
+  "Fazer bem tudo em que se põe a mão e se preparar antes de a oportunidade chegar.",
+  "Rever as amizades e andar com quem já acessa o futuro, trocando muros por pontes.",
+  "Agir como quem já venceu, conforme o que Deus preparou, e cultivar ânimo.",
+  "Falar de projetos e não de pessoas, cuidando da língua e da apresentação.",
+  "Buscar a presença de Deus antes de qualquer conquista, porque nada mais preenche."
+ ],
+ "apelo": {"t": "43:48", "tipo": "reconciliacao", "resumo": "Chama quem se afastou ou abandonou o propósito a ficar de pé e ir à frente, e depois quem nunca confessou Jesus como salvador. Termina com oração de confissão e bênção sobre os que vieram."},
+ "cuidados": [
+  {"t": "02:40", "tipo": "original", "nota": "Afirma que no original de Salmos 23:1 não existe a expressão nada e que o texto diz não faltará. Conferir no hebraico antes de citar."},
+  {"t": "03:59", "tipo": "doutrina", "nota": "Lê o arco e a lança de Salmos 46:9 como inimigos de longe e de perto. É leitura alegórica dele, o salmo fala de armas de guerra."},
+  {"t": "35:50", "tipo": "fato", "nota": "Diz que quem ganha na loteria passa pouco tempo e fica pobre. Generalização sem dados."},
+  {"t": "41:07", "tipo": "doutrina", "nota": "Lê Eclesiastes 3:11 como saudade do céu e diz que o céu é a origem do homem. O texto fala de eternidade no coração, o resto é leitura dele."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Há conversas soltas com a plateia, trechos cantados e erros de legenda que trocam palavras, como cessa por acessa."}
+}

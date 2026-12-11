@@ -1,0 +1,95 @@
+{
+ "video_id": "_5JJw1QJUbQ",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:03",
+ "fim_ensino": "35:54",
+ "fora_do_ensino": [
+  {"ini": "35:54", "fim": "44:03", "tipo": "louvor"},
+  {"ini": "44:03", "fim": "59:39", "tipo": "apelo"}
+ ],
+ "texto_base": ["Gênesis 3:6"],
+ "tese": "O que a pessoa olha determina o que ela vive: o pecado entrou pelo olhar, as quedas começam no que se vê, e quem fixa o olhar em Deus amplia a visão, recebe mais e não deixa a dor governar.",
+ "resumo": "Ele começa em Gênesis 3 e mostra que o pecado entrou na humanidade por algo que parecia bom e veio pelo olhar. Daí tira a pergunta que dá título à pregação: para onde você está olhando? Usa Sansão, Davi e Ló para mostrar que toda queda é antecedida pelo que se olha, e avisa que o diabo, quando não consegue destruir, tenta distrair. Depois vira o argumento: Deus também age pelo olhar. Mostra Saulo cego para ganhar visão, Adão que só deseja uma companheira depois de ver, e Abraão, cuja visão define o tamanho do que recebe. Conta como visualizou o que Deus daria e termina em Estêvão e no Salmos 34:5: olhar para Jesus não anula a dor, mas tira dela o poder de governar.",
+ "movimentos": [
+  {"t": "00:03", "titulo": "O pecado entrou pelo olhar", "ideia": "Em Gênesis 3 a mulher viu que a árvore era boa e agradável aos olhos. O pecado entrou por algo que parecia bom, e o olhar é a fonte do desejo."},
+  {"t": "02:44", "titulo": "A queda começa no que se olha", "ideia": "Sansão e Davi caíram por algo que viram. Davi não perdeu para o leão, o urso, o gigante nem para Saul, mas caiu em casa: o diabo, quando não destrói, tenta distrair."},
+  {"t": "06:44", "titulo": "Ló escolhe pela aparência", "ideia": "Ló escolheu a campina do Jordão porque parecia o jardim do Senhor. Decisões importantes, como o casamento, não podem se basear só no que se vê, porque a aparência murcha e o caráter fica."},
+  {"t": "13:24", "titulo": "Saulo cego para enxergar", "ideia": "Para mudar a história de Saulo, Deus tocou primeiro os olhos. Quem só via o que queria precisou ficar cego para olhar o que Deus queria mostrar."},
+  {"t": "16:01", "titulo": "Adão e o desejo que nasce ao ver", "ideia": "Adão nunca disse que estava sozinho. A companheira não veio para completá-lo, mas para fazê-lo transbordar, e o desejo nasceu quando Deus o fez ver os animais."},
+  {"t": "21:19", "titulo": "Referências moldam", "ideia": "Antes de colocar algo na mão, Deus coloca na visão. Quem só tem referência medíocre não deseja coisas extraordinárias, porque o que se admira molda."},
+  {"t": "22:41", "titulo": "A visão de Abraão", "ideia": "Deus mandou Abraão levantar os olhos e promete dar tudo o que ele vê. A amplitude da visão define o nível da conquista."},
+  {"t": "25:20", "titulo": "Novos lugares e novas companhias", "ideia": "Para mostrar coisas novas, Deus pode trocar a pessoa de lugar e de companhias, e colocar ao lado dela quem tem visão ampla."},
+  {"t": "27:56", "titulo": "Visualizar e ter ambição", "ideia": "Conta que ainda menino se via dirigindo e construindo uma casa. Defende ambição, vontade de vencer, sem ganância, como parte de usar a fé para visualizar o que Deus pode fazer."},
+  {"t": "31:57", "titulo": "Olhar para Jesus", "ideia": "Com Estêvão e Salmos 34:5, ensina que a visão posta em Deus não anula a dor, mas impede que ela governe a vida. Quem olha para ele fica radiante."}
+ ],
+ "temas": ["sonhos-e-visao", "pecado-e-arrependimento", "ambientes-e-relacionamentos", "fe-e-confianca", "presenca-e-intimidade"],
+ "situacoes": [
+  {"id": "decisao", "t": "08:03", "nota": "Não decida só pelo que vê: nem sempre o que parece bom é bom, e a fé enxerga o que Deus tem."},
+  {"id": "amizades", "t": "26:37", "nota": "Deus pode afastar de quem pensa pequeno e colocar ao lado pessoas com visão ampla."},
+  {"id": "sem-recursos", "t": "30:38", "nota": "Quem não rompe a escassez muitas vezes não tem ambição nem visão do que Deus pode fazer."},
+  {"id": "ansioso", "t": "44:03", "nota": "Declara que a depressão e a síndrome do pânico não vão parar quem olha para Deus."},
+  {"id": "tentacao", "t": "50:53", "nota": "Pede que Deus tire o poder do pecado e atraia os olhos para a presença dele."}
+ ],
+ "personagens": ["Eva", "Sansão", "Davi", "Ló", "Abraão", "Saulo", "Adão", "Estêvão", "Jó"],
+ "passagens": [
+  {"ref": "Gênesis 3:6", "t": "00:03", "uso": "Texto-base: a mulher viu que a árvore era boa e agradável aos olhos."},
+  {"ref": "Gênesis 13:10", "t": "06:44", "uso": "Ló levantou os olhos e viu a campina do Jordão como o jardim do Senhor."},
+  {"ref": "2 Coríntios 5:7", "t": "12:02", "uso": "Andamos por fé e não pelo que vemos."},
+  {"ref": "Atos 9:8-9", "t": "13:24", "uso": "Saulo fica cego para passar a ver como Deus quer."},
+  {"ref": "Mateus 6:22-23", "t": "14:42", "uso": "Se os olhos forem bons, todo o corpo será luz."},
+  {"ref": "Gênesis 2:18", "t": "16:01", "uso": "Não é bom que o homem esteja só: a ajudadora vem para transbordar."},
+  {"ref": "Gênesis 2:19", "t": "18:37", "uso": "Deus leva os animais a Adão para ver como os chamaria."},
+  {"ref": "Gênesis 13:14-15", "t": "22:41", "uso": "Deus manda Abraão levantar os olhos: toda a terra que vê será dele."},
+  {"ref": "Jó 31:1", "t": "30:38", "uso": "Jó fez um voto com os seus olhos."},
+  {"ref": "Apocalipse 3:18", "t": "30:38", "uso": "Deus oferece colírio a uma igreja que precisa enxergar."},
+  {"ref": "Atos 7:55-60", "t": "33:16", "uso": "Estêvão apedrejado vê os céus abertos e ora pelos agressores."},
+  {"ref": "Salmos 34:5", "t": "34:35", "uso": "Quem olha para ele fica radiante e sem decepção no rosto."},
+  {"ref": "Hebreus 12:2", "t": "35:54", "uso": "Olhar para o autor e consumador da fé."},
+  {"ref": "Salmos 121:1-2", "t": "44:03", "uso": "Elevar os olhos aos montes: o socorro vem do Senhor."},
+  {"ref": "Romanos 8:28", "t": "44:03", "uso": "Todas as coisas cooperam para o bem de quem ama a Deus."}
+ ],
+ "achados": [
+  {"t": "00:03", "ref": "Gênesis 3:6", "observacao": "A mulher viu que a árvore era boa para comer, agradável aos olhos e desejável para dar entendimento: aparência, desejo e poder.", "conclusao": "O pecado entrou na humanidade por algo que parecia bom e que veio pelo olhar."},
+  {"t": "02:44", "ref": null, "observacao": "As três quedas de Sansão e a queda de Davi vieram depois de ver as mulheres dos filisteus, a prostituta, o mel no cadáver e uma mulher do terraço do palácio.", "conclusao": "Toda queda é antecedida por aquilo que se olha."},
+  {"t": "06:44", "ref": "Gênesis 13:10", "observacao": "Ló escolheu onde ir pelo que viu: Sodoma e Gomorra pareciam o jardim do Senhor.", "conclusao": "Ele decidiu pela visão e fez a pior escolha da vida. Nem tudo o que parece bom é bom."},
+  {"t": "13:24", "ref": "Atos 9:8-9", "observacao": "Ao mudar a história de Saulo, o primeiro lugar que Deus tocou foram os olhos: deixou-o cego para dar visão.", "conclusao": "Não é sobre o que se vê, é sobre o que Deus quer mostrar."},
+  {"t": "16:01", "ref": "Gênesis 2:18-20", "observacao": "Adão nunca diz que está sozinho. Logo depois de Deus dizer que não é bom, leva os animais a Adão, que encontra um casal de cada espécie.", "conclusao": "O desejo nasce quando se vê. A companheira não completa Adão, ela o transborda, e quem não se resolveu em Deus estraga a vida do outro."},
+  {"t": "22:41", "ref": "Gênesis 13:14-15", "observacao": "Deus manda Abraão levantar os olhos e promete dar toda a terra que ele vê.", "conclusao": "O nível da visão de Abraão definia o nível do que Deus colocaria nas mãos dele."},
+  {"t": "33:16", "ref": "Atos 7:55-60", "observacao": "Apedrejado, Estêvão olha para o céu, vê os céus abertos e ora pelos que o apedrejam.", "conclusao": "A visão em Deus não anula a dor, mas não dá à dor o poder de governar a vida."},
+  {"t": "34:35", "ref": "Salmos 34:5", "observacao": "Na leitura que ele pede, quem olha para ele fica radiante de alegria e o rosto não mostra decepção.", "conclusao": "Olhando para Jesus a pessoa encontra sentido até no que é indesejável."}
+ ],
+ "frases": [
+  {"t": "01:25", "texto": "O olhar é a janela da alma, é a fonte de todo desejo.", "destaque": true},
+  {"t": "02:44", "texto": "O que você olha antecede a sua queda ou a sua promoção.", "destaque": false},
+  {"t": "05:24", "texto": "Quando o diabo perceber que ele não vai conseguir te destruir, ele vai te distrair.", "destaque": true},
+  {"t": "08:03", "texto": "Nem sempre aquilo que parece ser bom é bom.", "destaque": false},
+  {"t": "13:24", "texto": "Não é sobre o que você vê, é sobre o que Deus quer te mostrar.", "destaque": false},
+  {"t": "16:01", "texto": "Não tente se relacionar com outra pessoa para suprir a sua carência.", "destaque": false},
+  {"t": "17:19", "texto": "Deus colocou a mulher ao lado de Adão para transbordá-lo.", "destaque": false},
+  {"t": "21:19", "texto": "Antes de Deus colocar na minha mão, Deus primeiro precisa colocar na minha visão.", "destaque": false},
+  {"t": "21:19", "texto": "O que você admira te molda.", "destaque": false},
+  {"t": "23:59", "texto": "O nível da visão de Abraão ia definir o nível do que Deus colocaria nas mãos dele.", "destaque": false},
+  {"t": "30:38", "texto": "Você precisa ter ambição na vida. Quem não tem ambição não chega a lugar nenhum.", "destaque": false},
+  {"t": "33:16", "texto": "A visão que eu coloco em Deus não anula a dor que eu sinto, mas não dá o poder para a dor me dominar.", "destaque": false},
+  {"t": "33:16", "texto": "Se a dor das lutas estão interferindo no seu comportamento, é porque você não tá olhando para o lugar certo.", "destaque": false},
+  {"t": "44:03", "texto": "É impossível uma pessoa que tá olhando para a direção certa viver uma vida triste.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "09:21", "tipo": "humor", "titulo": "Os bichos mudam", "resumo": "Brinca que no relacionamento o 'é uma gata' vira 'é uma anta' e o 'é um gatinho' vira 'é um cavalo', para mostrar que a aparência muda e o que fica é o caráter."},
+  {"t": "27:56", "tipo": "testemunho", "titulo": "Olhar carro e se ver dirigindo", "resumo": "Caçula de casa humilde, olhava carros na rua e andava de ônibus, mas se via dirigindo e construindo uma casa no terreno ao lado. Diz que as coisas aconteceram porque primeiro conseguiu visualizar."}
+ ],
+ "aplicacoes": [
+  "Examinar para onde está olhando antes de decidir, principalmente na escolha de um casamento.",
+  "Resolver a própria vida em Deus antes de buscar alguém para suprir a carência.",
+  "Ampliar a visão, buscar boas referências e se afastar de quem pensa pequeno.",
+  "Usar a fé para visualizar o que Deus pode fazer e ter ambição sem ganância.",
+  "Fixar o olhar em Jesus para que a dor não governe o comportamento."
+ ],
+ "apelo": {"t": "44:03", "tipo": "ministracao", "resumo": "Ministração com louvor sobre fixar o olhar em Deus. Declara que o pecado perde o poder, pede que cada um erga a mão e declare fome de Deus, ora pelas crianças e encerra pedindo que os olhos espirituais se abram."},
+ "cuidados": [
+  {"t": "19:59", "tipo": "doutrina", "nota": "Lê Gênesis 2:18-20 como se Deus plantasse em Adão o desejo de uma companheira ao fazê-lo ver os animais. É leitura dele, o texto não diz isso."},
+  {"t": "29:20", "tipo": "conselho", "nota": "Conta ter comprado um carro sem entrada, por fé. Não é recomendação financeira."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Falas da equipe e trechos cantados se misturam à pregação, e há nomes e palavras mal transcritos. Depois de 35:54 o louvor domina o áudio."}
+}

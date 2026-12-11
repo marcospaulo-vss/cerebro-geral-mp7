@@ -1,0 +1,103 @@
+{
+ "video_id": "GGExkI6nSVE",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "46:22",
+ "fora_do_ensino": [
+  {"ini": "26:43", "fim": "29:18", "tipo": "testemunho-de-terceiro"},
+  {"ini": "46:22", "fim": "47:44", "tipo": "apelo"},
+  {"ini": "47:44", "fim": "1:00:58", "tipo": "outro-pregador"}
+ ],
+ "texto_base": ["Gênesis 1:11"],
+ "tese": "Tudo que Deus criou sustenta o que vem depois e a palavra dele cria nova realidade: quem recebe uma palavra precisa se mover e produzir, porque só vive quem está ligado à sua origem, que é Deus.",
+ "resumo": "Ele conclui a série sobre a criação mostrando que cada dia sustenta o seguinte: Deus se antecipa, criou o capim antes dos animais e o homem por último. Em Gênesis 1:11 Deus fala com a terra, e dali tira que a palavra de Deus cria nova realidade, como entendeu o centurião. A mesma terra vazia do verso 2 agora recebe uma palavra e produz, mas só produz quem se move: parado ninguém produz. Com o Salmos 126, manda semear mesmo chorando. Depois mostra que cada criatura tem uma origem fora da qual morre, e que a do homem é Deus, que o elegeu antes da fundação do mundo. Termina em Gênesis 3:9: Deus pergunta onde Adão está, não por que errou, e convida a voltar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Recapitulação da criação", "ideia": "Retoma as duas terças anteriores e diz que Gênesis é o gabarito de tudo. Na criação cada dia prepara o sustento do dia seguinte, e o descanso do sétimo dia vem da satisfação, não do cansaço."},
+  {"t": "07:59", "titulo": "Deus se antecipa", "ideia": "O capim vem antes dos animais, porque Deus não improvisa provisão. O homem vem por último porque tudo o que precisa para viver o propósito já estava feito."},
+  {"t": "10:47", "titulo": "Deus fala com a terra", "ideia": "O propósito original da palavra não é o diálogo, é criar. A palavra de Deus estabelece nova realidade, como o centurião entendeu ao pedir só uma palavra, e a fé vem pelo ouvir a palavra."},
+  {"t": "16:02", "titulo": "A mesma terra, agora com uma palavra", "ideia": "No verso 2 a terra está sem forma e vazia, no 11 recebe a palavra 'produza'. Quem tem uma palavra de Deus tem tudo o que precisa."},
+  {"t": "21:25", "titulo": "Parado ninguém produz", "ideia": "Deus manda a terra produzir, não diz 'haja plantas'. A terra só produz ao se mover com a palavra, e o que o diabo quer é a pessoa parada, estagnada."},
+  {"t": "24:02", "titulo": "Semear andando e chorando", "ideia": "Com o Salmos 126:5-6 mostra que há duas maneiras de lidar com o choro: parado, ou chorando mas sem parar de semear."},
+  {"t": "30:35", "titulo": "Não é só sobre você", "ideia": "As plantas dão o oxigênio que o homem respira. Quem para derruba a família, e a empresa que fecha tira o pão de outras famílias."},
+  {"t": "34:31", "titulo": "Criar e formar", "ideia": "Gênesis 1:27 trata da criação do homem e da mulher juntos, o capítulo 2 da formação do corpo. Criar fala de essência, formar de matéria, e o que não ganhou forma já existe na realidade de Deus."},
+  {"t": "37:11", "titulo": "A origem do homem", "ideia": "Planta morre fora da terra e peixe fora da água. A origem do homem é Deus, que o elegeu nele antes da fundação do mundo, e é impossível viver fora dela."},
+  {"t": "41:07", "titulo": "Existir não é viver", "ideia": "Ter fama de que vive, dom, talento ou estar na igreja não prova vida. Vida não está num lugar, está numa pessoa, e Deus tem saudade de quem estava mais perto dele."},
+  {"t": "43:44", "titulo": "Onde estás?", "ideia": "Mesmo caído, Adão ouviu a voz de Deus. Deus pergunta onde ele está e não por que errou, porque desce para falar de relacionamento, não de pecado."},
+  {"t": "46:22", "titulo": "Convite para voltar à origem", "ideia": "Diz que os erros não diminuem o amor de Deus e que o arrependimento joga o passado no mar do esquecimento. Chama ao altar quem quer voltar."}
+ ],
+ "temas": ["palavra-e-revelacao", "provisao-e-abundancia", "proposito-e-chamado", "presenca-e-intimidade", "amor-e-graca"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "09:21", "nota": "Tudo o que a pessoa precisa para viver o propósito Deus não vai fazer, já fez."},
+  {"id": "sem-direcao", "t": "17:22", "nota": "Quem tem uma palavra de Deus sobre a vida tem tudo de que precisa para ser quem nasceu para ser."},
+  {"id": "cansado", "t": "25:21", "nota": "Mesmo chorando, mesmo ferido, não parar de semear."},
+  {"id": "afastado", "t": "42:24", "nota": "Deus tem saudade de quem estava mais perto dele, e a voz dele acompanha quem se desviou."},
+  {"id": "culpa", "t": "45:04", "nota": "Os erros não diminuem o amor de Deus, e o arrependimento joga o passado no mar do esquecimento."}
+ ],
+ "personagens": ["Adão", "Centurião", "Josué", "Pedro", "Jesus"],
+ "passagens": [
+  {"ref": "Isaías 40:28", "t": "02:44", "uso": "Deus não cansa, por isso o descanso do sétimo dia vem da satisfação."},
+  {"ref": "Gênesis 1:11", "t": "09:21", "uso": "Texto-base: Deus manda a terra produzir erva."},
+  {"ref": "Mateus 8:8", "t": "12:05", "uso": "O centurião pede só uma palavra para curar o seu criado."},
+  {"ref": "Romanos 10:17", "t": "14:44", "uso": "A fé vem pelo ouvir a palavra de Deus."},
+  {"ref": "Gênesis 1:2", "t": "16:02", "uso": "A terra sem forma e vazia, contraposta ao verso 11."},
+  {"ref": "Habacuque 2:14", "t": "17:22", "uso": "A terra cheia do conhecimento da glória de Deus como as águas cobrem o mar."},
+  {"ref": "Josué 10:12-13", "t": "18:47", "uso": "O dia prolongado, explicado por ele pela rotação da terra."},
+  {"ref": "Salmos 126:5-6", "t": "24:02", "uso": "Semear em lágrimas e levar a preciosa semente andando e chorando."},
+  {"ref": "Gênesis 1:27", "t": "34:31", "uso": "Deus criou o homem à sua imagem, macho e fêmea."},
+  {"ref": "Gênesis 2:7", "t": "34:31", "uso": "O Senhor formou o homem do pó da terra e soprou nos seus narizes."},
+  {"ref": "Efésios 1:4", "t": "37:11", "uso": "Deus nos elegeu nele antes da fundação do mundo."},
+  {"ref": "João 15:5", "t": "39:51", "uso": "Sem mim nada podeis fazer, estar nele é a conexão com a origem."},
+  {"ref": "João 6:67-68", "t": "41:07", "uso": "Pedro responde que não há para onde ir longe de Jesus."},
+  {"ref": "Gênesis 3:8", "t": "43:44", "uso": "Mesmo caídos, eles ouviram a voz do Senhor."},
+  {"ref": "Gênesis 3:9", "t": "45:04", "uso": "Deus pergunta a Adão onde ele está."}
+ ],
+ "achados": [
+  {"t": "09:21", "ref": "Gênesis 1", "observacao": "Deus deixou o homem para o último dia da criação, e tudo o que fez antes era para o sustentar.", "conclusao": "Tudo o que a pessoa precisa para viver o propósito Deus não vai fazer, já fez."},
+  {"t": "10:47", "ref": "Gênesis 1:11", "observacao": "Deus fala com a terra, com o vento, com o mar e com a enfermidade.", "conclusao": "O propósito original da palavra é criar. O que Deus fala não descreve a realidade, cria nova."},
+  {"t": "16:02", "ref": "Gênesis 1:11", "observacao": "A terra do verso 2, sem forma e vazia, é a mesma do verso 11, que agora recebe uma palavra: 'produza'.", "conclusao": "Quem tem uma palavra de Deus sobre a vida tem tudo de que precisa para ser quem nasceu para ser."},
+  {"t": "21:25", "ref": "Gênesis 1:11", "observacao": "Deus não diz 'haja plantas', manda a terra produzir. Ele argumenta que, parada, ela não produziria, e que a terra só se move ao receber a palavra.", "conclusao": "Parado ninguém produz, e o que o diabo quer é a pessoa estagnada."},
+  {"t": "24:02", "ref": "Salmos 126:5-6", "observacao": "Quem leva a preciosa semente vai 'andando e chorando'. Ele destaca o andar junto com o chorar.", "conclusao": "Mesmo chorando, mesmo ferido, a pessoa não deve parar de semear."},
+  {"t": "34:31", "ref": "Gênesis 1:27", "observacao": "No capítulo 1 Deus cria o homem e a mulher no mesmo dia, e no capítulo 2 forma Adão do pó. Para ele, criação fala de essência e formação fala de matéria.", "conclusao": "O que ainda não ganhou forma já foi criado na realidade de Deus."},
+  {"t": "37:11", "ref": "Efésios 1:4", "observacao": "Deus nos elegeu nele antes da fundação do mundo, ou seja, o homem já estava dentro de Deus antes de o mundo existir.", "conclusao": "A origem do homem é Deus: planta morre fora da terra, peixe fora da água e o homem fora de Deus."},
+  {"t": "45:04", "ref": "Gênesis 3:9", "observacao": "Depois da queda, Deus não pergunta 'por que você errou', pergunta 'onde estás'. Quem falou do pecado foi o homem.", "conclusao": "Deus desce para falar de relacionamento, porque a pessoa vale mais para ele do que o que faz."}
+ ],
+ "frases": [
+  {"t": "02:44", "texto": "No processo da criação, Deus estava, em cada dia, organizando o sustento do que viria depois.", "destaque": true},
+  {"t": "05:20", "texto": "Tudo que Deus faz em um dia vai sustentar o que Deus vai fazer no outro dia.", "destaque": true},
+  {"t": "07:59", "texto": "Deus não espera uma necessidade surgir para improvisar uma provisão. Deus sempre se antecipa.", "destaque": true},
+  {"t": "09:21", "texto": "Tudo que você precisa para viver o seu propósito Deus não vai fazer. Deus já fez.", "destaque": false},
+  {"t": "12:05", "texto": "O que Deus fala cria nova realidade.", "destaque": false},
+  {"t": "16:02", "texto": "Toda palavra de Deus vem empoderada.", "destaque": true},
+  {"t": "17:22", "texto": "Se você tem uma palavra de Deus, você tem tudo que você precisa.", "destaque": true},
+  {"t": "21:25", "texto": "Parado ninguém produz.", "destaque": false},
+  {"t": "22:43", "texto": "Deus, ele não faz por você aquilo que ele já colocou em você.", "destaque": true},
+  {"t": "25:21", "texto": "Mesmo chorando, não pare de semear.", "destaque": true},
+  {"t": "30:35", "texto": "Não é só sobre você. É sobre o que Deus quer fazer através de você.", "destaque": false},
+  {"t": "39:51", "texto": "É impossível você viver fora da tua origem.", "destaque": true},
+  {"t": "41:07", "texto": "Estar na igreja não te garante vida.", "destaque": false},
+  {"t": "42:24", "texto": "A vida não tá em nenhum lugar, tá em uma pessoa.", "destaque": false},
+  {"t": "45:04", "texto": "Porque você para Deus é mais importante do que o que você faz.", "destaque": false},
+  {"t": "45:04", "texto": "Os teus erros não são capazes de diminuir o amor que Deus sente por você.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "06:38", "tipo": "analogia", "titulo": "O capim antes do animal", "resumo": "Deus não criou o boi ou o cavalo para depois pensar no que dar de comer: um dia antes já tinha criado o capim."},
+  {"t": "37:11", "tipo": "analogia", "titulo": "Os filhos que ainda não vieram", "resumo": "Diz que os filhos dele ainda não ganharam forma, mas que na realidade de Deus já foram criados, e que quem se conecta a essa realidade para de viver desesperado."},
+  {"t": "42:24", "tipo": "humor", "titulo": "A bala na boca no jejum", "resumo": "Relembra a época em que a pessoa punha uma bala na boca, esquecia e cuspia para não quebrar o jejum, para mostrar como era mais crente."}
+ ],
+ "aplicacoes": [
+  "Valorizar a palavra de Deus como única fonte de fé genuína e conferir com ela o que se ouve.",
+  "Mover-se para produzir, porque parado ninguém gera.",
+  "Continuar semeando mesmo chorando e mesmo ferido.",
+  "Lembrar que Deus já preparou o que a pessoa precisa para viver o propósito.",
+  "Voltar à origem, que é Deus, em vez de só existir com aparência de vida."
+ ],
+ "apelo": {"t": "46:22", "tipo": "reconciliacao", "resumo": "Chama quem sabe que precisa voltar à origem a ir ao altar. Depois outros pastores ministram por restauração, e ele pede que os que subiram se virem para a igreja ao fim."},
+ "cuidados": [
+  {"t": "01:20", "tipo": "doutrina", "nota": "Retoma ensinos anteriores: que Lúcifer habitou no Éden antes de Adão e que tudo o que se canta ou verbaliza se materializa. São leituras dele, não consenso."},
+  {"t": "18:47", "tipo": "fato", "nota": "Explica o dia prolongado de Josué pela rotação da terra e diz que Josué 'pensou' que Deus parou o sol. O texto bíblico fala do sol que se detém."},
+  {"t": "34:31", "tipo": "doutrina", "nota": "Diz que Deus criou o homem e a mulher no mesmo dia e só depois formou Adão e Eva. É leitura dele de Gênesis 1 e 2."},
+  {"t": "37:11", "tipo": "doutrina", "nota": "Afirma que o homem foi criado dentro de Deus antes da fundação do mundo e que o sopro de Gênesis 2:7 colocou para fora o que já existia nele. É leitura dele de Efésios 1:4."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Perguntas à plateia e a outros pastores quebram as frases, há trechos em eco, e de 26:43 a 29:18 e de 47:44 em diante falam outros pastores."}
+}

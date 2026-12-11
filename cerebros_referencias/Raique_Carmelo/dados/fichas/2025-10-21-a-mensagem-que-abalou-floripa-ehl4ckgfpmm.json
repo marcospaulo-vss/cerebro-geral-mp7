@@ -1,0 +1,113 @@
+{
+ "video_id": "Ehl4CKGFPmM",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:05",
+ "fim_ensino": "51:51",
+ "fora_do_ensino": [
+  {"ini": "10:39", "fim": "11:57", "tipo": "louvor"},
+  {"ini": "20:01", "fim": "25:26", "tipo": "louvor"},
+  {"ini": "41:12", "fim": "42:33", "tipo": "louvor"},
+  {"ini": "46:34", "fim": "47:54", "tipo": "louvor"},
+  {"ini": "51:51", "fim": "58:33", "tipo": "apelo"},
+  {"ini": "58:33", "fim": "59:51", "tipo": "aviso"},
+  {"ini": "59:51", "fim": "1:01:10", "tipo": "oracao"}
+ ],
+ "texto_base": ["Jeremias 18:1-4"],
+ "tese": "Deus mede a revelação pela entrega, e o vaso se quebrou pela podridão do barro, não pela mão do oleiro: Deus escolheu esse barro sabendo de tudo e não desiste de quem se quebrou.",
+ "resumo": "Ele começa dizendo que Deus não responde a pergunta que a pessoa faz, mas a resposta que ela dá, e lê Jeremias 18. No verso 1 Deus já fala com o profeta, e no verso 2 o manda se levantar: o nível de revelação acompanha o nível de entrega, e quem se levanta é a pessoa. Daí tira a diferença entre funcionar e fluir e abre um trecho sobre a palavra como única fonte de fé. Depois nota que o oleiro já trabalhava antes de o profeta chegar e que o texto diz que o vaso se quebrou, não que Deus o quebrou. Pelo hebraico de Jeremias 13:7, o barro estava podre, e Deus o escolheu mesmo assim. Termina no filho pródigo e no apelo a quem se afastou: ficar na igreja.",
+ "movimentos": [
+  {"t": "00:05", "titulo": "Deus responde à resposta que você dá", "ideia": "Deus não responde a pergunta que a pessoa faz, mas a resposta que ela dá. Pedro não perguntou como caminharia sobre as águas: quando Jesus disse vem, ele foi."},
+  {"t": "02:47", "titulo": "Revelação e entrega", "ideia": "Em Jeremias 18:1 Deus já fala com o profeta, e no verso 2 o manda descer à casa do oleiro. O nível de revelação do verso 2 é outro, e pede outro nível de entrega."},
+  {"t": "06:40", "titulo": "Quem se levanta é a pessoa", "ideia": "Não foi Deus que levantou Jeremias, foi ele que teve de se levantar. A preguiça e o comodismo espiritual são inimigos da revelação, e Deus não quer entrega parcial."},
+  {"t": "14:40", "titulo": "Funcionar ou fluir", "ideia": "O verso 1 é funcionar e o verso 2 é fluir. Ele diz que a igreja brasileira está acostumada a funcionar e que chegou o tempo de fluir, com oração, jejum e algo diferente entregue a Deus."},
+  {"t": "28:06", "titulo": "A palavra como única fonte de fé", "ideia": "Ouvir a palavra injeta fé, como a academia exercita o músculo. Ele junta vários versículos sobre o valor da palavra e manda ler e meditar nela."},
+  {"t": "33:20", "titulo": "O oleiro já estava trabalhando", "ideia": "O verso 3 mostra o oleiro fazendo a obra antes de Jeremias chegar. Deus já está agindo antes de a pessoa se levantar e obedecer."},
+  {"t": "35:55", "titulo": "O vaso se quebrou", "ideia": "O verso 4 não diz que o oleiro quebrou o vaso. Ninguém dedica tempo a uma obra para ter prazer em desmanchá-la, e Deus não quer ver a pessoa quebrada."},
+  {"t": "37:15", "titulo": "O barro estava podre", "ideia": "Pelo hebraico, a expressão do vaso que se quebra é a mesma do cinto apodrecido de Jeremias 13:7. O problema estava na argila, não na mão do oleiro."},
+  {"t": "38:34", "titulo": "A natureza caída", "ideia": "Com Paulo, mostra que a pessoa herda de Adão uma natureza inclinada para baixo. A palavra é espelho, as promessas de mudança são sinceras, e depois a natureza caída volta a pesar."},
+  {"t": "43:51", "titulo": "Por que um barro podre", "ideia": "Deus não escolheu um barro perfeito para que o mérito não fosse do barro. Ele viu na fraqueza uma oportunidade de mostrar a glória e acredita na pessoa mais do que ela mesma."},
+  {"t": "47:54", "titulo": "O pai viu o filho de longe", "ideia": "No pródigo, quem viu foi o pai, antes de o filho chegar. Ele já se movimentou na direção de quem se afastou, e quanto mais longe a pessoa vai, mais difícil é voltar."},
+  {"t": "51:51", "titulo": "Fica na igreja", "ideia": "Fecha com esperança: afastar-se ou desistir não resolve nada, e a podridão da pessoa não anula o amor de Deus. Chama quem está afastado para ser restaurado."}
+ ],
+ "temas": ["obediencia-e-entrega", "palavra-e-revelacao", "identidade-e-escolha", "amor-e-graca"],
+ "situacoes": [
+  {"id": "tentacao", "t": "38:34", "nota": "As promessas de mudar são sinceras, mas a natureza caída continua a pesar depois que a pessoa sai do culto."},
+  {"id": "fe-fraca", "t": "28:06", "nota": "A fé cresce ouvindo a palavra de Deus, e a única fonte de fé genuína é a palavra."},
+  {"id": "errei", "t": "50:31", "nota": "Quem foi longe demais recebe uma mensagem de esperança, não de condenação, porque onde abundou o pecado superabundou a graça."},
+  {"id": "afastado", "t": "51:51", "nota": "Fica na igreja: se afastar ou desistir não resolve, e quem quer voltar é convidado a ficar de pé e subir ao altar."},
+  {"id": "culpa", "t": "51:51", "nota": "A podridão e a sujeira da pessoa não anulam o amor que Deus sente por ela."}
+ ],
+ "personagens": ["Jeremias", "Pedro", "Paulo", "Adão", "Filho pródigo", "Centurião de Cafarnaum", "Jesus"],
+ "passagens": [
+  {"ref": "Mateus 14:29", "t": "00:05", "uso": "Quando Jesus disse vem, Pedro foi, sem perguntar como."},
+  {"ref": "Jeremias 18:1-4", "t": "02:47", "uso": "Texto-base: o oleiro, o vaso e o barro."},
+  {"ref": "Oseias 6:3", "t": "09:18", "uso": "Conhecer e prosseguir em conhecer ao Senhor."},
+  {"ref": "Tiago 4:8", "t": "09:18", "uso": "Chegar-se a Deus para que ele se chegue à pessoa."},
+  {"ref": "Atos 20:7-12", "t": "25:26", "uso": "Os cultos em que Paulo pregava fluíam, até a ressurreição de Êutico."},
+  {"ref": "Romanos 10:17", "t": "28:06", "uso": "A fé vem pelo ouvir a palavra de Deus."},
+  {"ref": "Salmos 119:105", "t": "29:26", "uso": "A palavra como lâmpada para os pés."},
+  {"ref": "Provérbios 30:5", "t": "29:26", "uso": "Toda palavra de Deus é pura e escudo para quem confia."},
+  {"ref": "Hebreus 4:12", "t": "29:26", "uso": "A palavra de Deus é viva e eficaz."},
+  {"ref": "Isaías 55:11", "t": "30:44", "uso": "A palavra que sai da boca de Deus não volta vazia."},
+  {"ref": "Mateus 4:4", "t": "30:44", "uso": "Nem só de pão viverá o homem."},
+  {"ref": "João 17:17", "t": "30:44", "uso": "A palavra santifica."},
+  {"ref": "Salmos 33:6", "t": "30:44", "uso": "Os céus foram feitos pela palavra do Senhor."},
+  {"ref": "Salmos 119:11", "t": "30:44", "uso": "Guardar a palavra no coração para não pecar."},
+  {"ref": "Mateus 8:5-13", "t": "30:44", "uso": "O centurião pede só uma palavra, e Jesus elogia a fé dele."},
+  {"ref": "Salmos 1:1-3", "t": "32:02", "uso": "Quem medita na lei do Senhor é como árvore plantada junto a ribeiros."},
+  {"ref": "Jeremias 29:11", "t": "35:55", "uso": "Deus tem pensamentos de paz e quer o bem da pessoa."},
+  {"ref": "Jeremias 13:7", "t": "37:15", "uso": "O cinto apodrecido, ligado ao vaso que se quebrou."},
+  {"ref": "Romanos 7:19", "t": "39:53", "uso": "Paulo quer o bem e não o faz: a natureza caída."},
+  {"ref": "2 Coríntios 12:9", "t": "45:10", "uso": "A graça basta e o poder se revela na fraqueza."},
+  {"ref": "Lucas 15:20", "t": "47:54", "uso": "O pai viu o filho de longe e foi até ele."},
+  {"ref": "Romanos 5:20", "t": "50:31", "uso": "Onde abundou o pecado, superabundou a graça."},
+  {"ref": "Romanos 10:9", "t": "59:51", "uso": "Lida por outro pastor na oração final."}
+ ],
+ "achados": [
+  {"t": "04:05", "ref": "Jeremias 18:1-2", "observacao": "No verso 1 a palavra já vem a Jeremias sem que ele faça nada, e no verso 2 Deus o manda se levantar e descer à casa do oleiro para ouvir ali as suas palavras.", "conclusao": "O nível de revelação do verso 1 não é o que Deus quer que ele acesse no verso 2. Para aumentar a revelação, é preciso aumentar a entrega."},
+  {"t": "06:40", "ref": "Jeremias 18:2", "observacao": "Não foi Deus que levantou Jeremias, foi o profeta que teve de se levantar.", "conclusao": "Tem gente esperando Deus pegar na mão e levantar. A preguiça pode ser a maior inimiga da revelação."},
+  {"t": "14:40", "ref": "Jeremias 18:1-2", "observacao": "Ele chama o nível do verso 1 de funcionar e o do verso 2 de fluir.", "conclusao": "Funcionar exige pouco. Quem quer fluir precisa entregar algo diferente a Deus, com oração de madrugada e jejum."},
+  {"t": "33:20", "ref": "Jeremias 18:3", "observacao": "Quando Jeremias chega, o oleiro já estava fazendo a sua obra sobre as rodas.", "conclusao": "Deus já está fazendo antes mesmo de a pessoa se levantar e obedecer ao que ele mandou."},
+  {"t": "33:20", "ref": "Jeremias 18:4", "observacao": "O texto diz que o vaso se quebrou na mão do oleiro, não que o oleiro o quebrou. Ele diz que cresceu ouvindo o contrário em pregações e louvores.", "conclusao": "Quem dedica tempo e esforço a uma obra não tem prazer em desmanchá-la: Deus não queria que o vaso se quebrasse."},
+  {"t": "37:15", "ref": "Jeremias 13:7", "observacao": "Segundo ele, no hebraico a expressão do vaso que se quebra é a mesma do cinto que apodreceu no Eufrates.", "conclusao": "O vaso se quebrou porque a argila era podre. O problema não estava na mão do oleiro."},
+  {"t": "43:51", "ref": "Jeremias 18:4", "observacao": "O oleiro viu que o barro estava apodrecido e mesmo assim o escolheu.", "conclusao": "Um barro perfeito daria o mérito ao barro. Deus escolheu a fraqueza para manifestar a glória dele."},
+  {"t": "49:12", "ref": "Lucas 15:20", "observacao": "Está escrito que de longe o pai viu o filho, e não que o filho viu o pai. Como a terra era distante, a volta tem a mesma distância da ida.", "conclusao": "O pai já se movimentou antes de o filho chegar. E quanto mais longe a pessoa vai, mais difícil fica voltar."}
+ ],
+ "frases": [
+  {"t": "00:05", "texto": "Deus não responde a pergunta que você faz. Deus responde a resposta que você dá para ele.", "destaque": true},
+  {"t": "06:40", "texto": "Você entendeu que a preguiça pode ser a maior inimiga da revelação que Deus quer te dar?", "destaque": false},
+  {"t": "07:58", "texto": "Deus mede o nível da revelação pelo nível da entrega.", "destaque": false},
+  {"t": "07:58", "texto": "Deus está te convidando hoje para sair do comodismo espiritual, porque o comodismo é o travesseiro de quem está vivendo uma estagnação.", "destaque": true},
+  {"t": "11:57", "texto": "Deus não quer metade. Deus quer você.", "destaque": false},
+  {"t": "16:01", "texto": "Mas eu não quero só funcionar, eu quero fluir.", "destaque": false},
+  {"t": "18:36", "texto": "Eu prefiro ver a igreja com poucas pessoas fluindo do que uma igreja cheia de pessoas só funcionando.", "destaque": false},
+  {"t": "28:06", "texto": "Porque a única fonte de fé genuína é a palavra de Deus.", "destaque": false},
+  {"t": "33:20", "texto": "Significa que Deus já está fazendo antes mesmo de você se levantar e obedecer a aquilo que ele te mandou fazer.", "destaque": false},
+  {"t": "37:15", "texto": "Deus está interessado no seu bem mais do que você mesmo.", "destaque": true},
+  {"t": "38:34", "texto": "Você não é mal porque você quer. Você é mal porque você já nasceu mal.", "destaque": false},
+  {"t": "43:51", "texto": "Porque Deus olhou na tua fraqueza uma oportunidade para ele manifestar a glória dele.", "destaque": false},
+  {"t": "45:10", "texto": "Eu acredito em você mais do que você mesmo acredita.", "destaque": false},
+  {"t": "50:31", "texto": "Por isso que nunca é bom ir longe demais, porque quanto mais longe você vai, mais difícil fica para você voltar.", "destaque": false},
+  {"t": "51:51", "texto": "A tua podridão, a tua sujeira não anula o amor que Deus sente por você.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "05:23", "tipo": "humor", "titulo": "Pegar quem está distraído", "resumo": "Faz perguntas de surpresa a quem parece distraído para segurar a atenção, e brinca que depois a pessoa responde que a parte da pregação foi uma bênção. Mais adiante chama isso de estratégia para a igreja se concentrar."},
+  {"t": "06:40", "tipo": "ilustracao", "titulo": "Jeremias deitado", "resumo": "Imagina Jeremias deitado e tranquilo quando Deus manda ele se levantar, e ele responde com preguiça. Serve para mostrar que o levantar é parte dele."},
+  {"t": "28:06", "tipo": "analogia", "titulo": "A academia da fé", "resumo": "Compara ouvir a pregação a ir à academia: assim como a pessoa exercita o músculo, ouvir a palavra exercita a fé."},
+  {"t": "50:31", "tipo": "analogia", "titulo": "A distância de volta", "resumo": "Faz a plateia responder quantos quilômetros o pródigo percorreria na volta se tivesse andado 100 ou 1000 na saída, para concluir que a volta é do tamanho da ida."}
+ ],
+ "aplicacoes": [
+  "Sair do comodismo espiritual e fazer algo que nunca fez para buscar a Deus, como orar de madrugada ou jejuar.",
+  "Entregar algo diferente a Deus para fluir, e não só funcionar no ministério.",
+  "Ler e meditar na palavra de Deus, porque é a única fonte de fé.",
+  "Ficar na igreja, mesmo com muita coisa errada, em vez de se afastar ou desistir."
+ ],
+ "apelo": {"t": "51:51", "tipo": "reconciliacao", "resumo": "Chama quem está afastado e quer ser restaurado a ficar de pé e subir ao altar. Ele conta 60 pessoas rendidas e, depois, um pastor da equipe ora e dá a bênção."},
+ "cuidados": [
+  {"t": "37:15", "tipo": "original", "nota": "Afirma que o hebraico de Jeremias 13:7 e 18:4 usa a mesma expressão para o cinto podre e para o vaso que se quebra. Conferir no original antes de citar."},
+  {"t": "38:34", "tipo": "doutrina", "nota": "Diz que a pessoa nasce má por herdar a natureza caída de Adão. Outras tradições cristãs divergem sobre a herança do pecado: é leitura dele."},
+  {"t": "47:54", "tipo": "fato", "nota": "Diz que o pai precisava ir até o filho rebelde para ele não ser apedrejado, e que a volta teria a mesma distância da ida. Nenhum dos dois pontos está em Lucas 15."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trechos cantados e de oração entram no meio da fala, e há troca de voz constante com um pastor que lê os versículos e responde às perguntas."}
+}

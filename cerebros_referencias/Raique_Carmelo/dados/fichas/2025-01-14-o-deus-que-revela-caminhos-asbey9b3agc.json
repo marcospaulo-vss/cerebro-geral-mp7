@@ -1,0 +1,103 @@
+{
+ "video_id": "aSBEy9B3agc",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:02",
+ "fim_ensino": "58:25",
+ "fora_do_ensino": [
+  {"ini": "34:31", "fim": "35:55", "tipo": "louvor"},
+  {"ini": "37:16", "fim": "41:22", "tipo": "louvor"},
+  {"ini": "58:25", "fim": "59:53", "tipo": "apelo"},
+  {"ini": "59:53", "fim": "1:01:12", "tipo": "oracao"}
+ ],
+ "texto_base": ["Salmos 103:7"],
+ "tese": "Deus revela caminhos, e o caminho revelado nem sempre é o mais curto: ele leva pelo deserto para tirar o Egito de dentro do povo, vai à frente, protege pela retaguarda e esconde os seus do inimigo.",
+ "resumo": "Ele parte de Salmos 103:7, que diz que Deus revelou seus caminhos a Moisés, e propõe um teste: resultados extraordinários indicam caminho revelado, resultados normais indicam caminho convencional. Retoma a história de Moisés: a mãe que é paga para criar o próprio filho mostra o propósito gerando salário como consequência, e a entrega do filho antecipa a entrega de Cristo. Depois vêm as três fases de 40 anos, as pragas e a ordem de celebrar a libertação. Em Êxodo 13 e 14, Deus escolhe o caminho longo do deserto para preparar o povo, vai à frente e atrás, e esconde Israel numa nuvem. Termina com palavra de proteção e apelo.",
+ "movimentos": [
+  {"t": "00:02", "titulo": "Caminho revelado como parâmetro", "ideia": "Salmos 103:7 mostra que Moisés trilhou um caminho revelado. Os resultados da vida dizem se o caminho foi normal, errado ou revelado, e ele declara que em 2025 o ouvinte vai trilhar caminhos revelados."},
+  {"t": "06:37", "titulo": "Os 430 anos no Egito", "ideia": "Retoma o culto anterior: o convite ao Egito veio do Faraó, em Gênesis 45, e não foi de escravidão. A escravidão começou depois, com outro Faraó, e o decreto de morte sobre os bebês."},
+  {"t": "11:57", "titulo": "A princesa e a mãe de Moisés", "ideia": "A princesa tinha dinheiro mas não tinha leite. Um ministério relevante não se constrói com estética, mas com DNA, e é anormal uma princesa pedir favor a uma escrava."},
+  {"t": "15:49", "titulo": "Propósito e prazer", "ideia": "A mãe passa a ser paga para fazer o que ama. Viver desconectado do propósito é a pior coisa, e o salário é consequência de viver o real propósito."},
+  {"t": "19:47", "titulo": "A entrega que antecede a libertação", "ideia": "Deus não livrou Moisés por causa de uma mãe, mas de uma nação. Toda revolução é antecedida por uma entrega, e a entrega da mãe é tipologia de Cristo em João 3:16."},
+  {"t": "23:50", "titulo": "As três fases de Moisés", "ideia": "Quarenta anos achando que era alguém no palácio, quarenta descobrindo no deserto que não era, e quarenta conhecendo o Eu Sou. Deus convida a sair dos recursos do braço para os recursos do céu."},
+  {"t": "27:46", "titulo": "As pragas contra os deuses do Egito", "ideia": "Cada praga confrontava uma divindade egípcia, como o sol (Rá) e o Nilo. A décima levou o Faraó a soltar o povo."},
+  {"t": "30:26", "titulo": "Celebrar o que já foi feito", "ideia": "Em Êxodo 13:3 Moisés manda celebrar para sempre a saída. O motivo da celebração é o que Deus já fez, não as vitórias futuras nem as conquistas exteriores."},
+  {"t": "41:22", "titulo": "O caminho mais curto e o deserto", "ideia": "Havia um caminho mais curto, mas Deus levou o povo pelo deserto. O povo saiu do Egito e o Egito ainda não tinha saído do povo, e Deus prepara o povo para o que já está preparado."},
+  {"t": "47:52", "titulo": "Novos inimigos e a marcha", "ideia": "Em Êxodo 14, diante do mar fechado, Deus manda o povo marchar. Haverá novos desafios, mas aquele inimigo nunca mais será visto."},
+  {"t": "50:32", "titulo": "A nuvem que clarifica e escurece", "ideia": "Deus passa da frente para a retaguarda para proteger o povo. A mesma nuvem clareia o lado de Israel e escurece o dos egípcios, como um insulfilm de Deus."},
+  {"t": "57:07", "titulo": "Blindagem e chamado", "ideia": "Ele libera palavra de proteção sobre filhos, família, negócios e casamento, e chama quem está afastado a voltar a Jesus."}
+ ],
+ "temas": ["destino-e-direcao", "palavra-e-revelacao", "proposito-e-chamado", "sofrimento-e-processo", "memoria-e-gratidao", "batalha-espiritual"],
+ "situacoes": [
+  {"id": "sem-direcao", "t": "15:49", "nota": "Viver desconectado do propósito é a pior coisa, e o salário vem como consequência de viver o propósito."},
+  {"id": "cansado", "t": "17:06", "nota": "A exaustão pode ser o maior indicador de que a pessoa não vive o que nasceu para viver."},
+  {"id": "esperando", "t": "45:14", "nota": "Tudo o que Deus tem já está preparado, e o deserto prepara a pessoa para recebê-lo."},
+  {"id": "ansioso", "t": "49:12", "nota": "A luta que coloca medo, Deus coloca um ponto final: aquele inimigo nunca mais será visto."},
+  {"id": "gigante", "t": "49:12", "nota": "Com o mar à frente e o inimigo atrás, Deus manda marchar e abre o caminho."},
+  {"id": "afastado", "t": "58:25", "nota": "Quem se afastou e não quer viver na escravidão é chamado a voltar."}
+ ],
+ "personagens": ["Moisés", "Joquebede", "Miriã", "Faraó", "José", "Jesus"],
+ "passagens": [
+  {"ref": "Salmos 103:7", "t": "00:02", "uso": "Texto-base: Deus revelou seus caminhos a Moisés."},
+  {"ref": "Gênesis 45:16-18", "t": "07:57", "uso": "O Faraó convida a família de José a desfrutar do melhor do Egito."},
+  {"ref": "Êxodo 1:22", "t": "09:16", "uso": "O decreto de matar os bebês hebreus."},
+  {"ref": "João 3:16", "t": "21:08", "uso": "Deus entregou o Filho, como Joquebede entregou Moisés."},
+  {"ref": "Êxodo 3", "t": "23:50", "uso": "O chamado de Moisés na sarça, lembrado."},
+  {"ref": "Isaías 43:13", "t": "29:07", "uso": "Antes de haver dia, Eu Sou, e ninguém escapa das mãos dele."},
+  {"ref": "Êxodo 13:3", "t": "30:26", "uso": "Celebrar para sempre o dia em que saíram da casa da escravidão."},
+  {"ref": "Êxodo 13:17-18", "t": "41:22", "uso": "Deus não levou o povo pelo caminho mais curto, mas pelo deserto."},
+  {"ref": "Êxodo 13:21", "t": "47:52", "uso": "A coluna de nuvem de dia e de fogo à noite."},
+  {"ref": "Êxodo 14:11-13", "t": "47:52", "uso": "O povo reclama e Moisés diz que os egípcios nunca mais serão vistos."},
+  {"ref": "Êxodo 14:15", "t": "49:12", "uso": "Deus manda o povo marchar diante do mar fechado."},
+  {"ref": "Êxodo 14:19-20", "t": "50:32", "uso": "A nuvem passa para trás e clareia um lado e escurece o outro."},
+  {"ref": "Êxodo 14:25", "t": "54:31", "uso": "Deus faz os inimigos andarem dificultosamente, e as carroças tombam."},
+  {"ref": "Salmos 20:7", "t": "55:48", "uso": "Uns confiam em carros, outros em cavalos, nós no nome do Senhor."},
+  {"ref": "Salmos 91:7", "t": "57:07", "uso": "Mil cairão ao teu lado, e tu não serás atingido."}
+ ],
+ "achados": [
+  {"t": "01:22", "ref": "Salmos 103:7", "observacao": "O texto diz que Deus revelou seus caminhos a Moisés, e por isso ele não trilhou um caminho convencional.", "conclusao": "Os resultados da vida servem de parâmetro: resultados extraordinários indicam caminho revelado, normais indicam caminho comum e péssimos indicam caminho errado."},
+  {"t": "15:49", "ref": "Êxodo 2:7-9", "observacao": "A princesa pede a Joquebede que crie o bebê e promete pagar. A mãe faz o que ama e ainda é remunerada.", "conclusao": "Ele diz que Deus acabou de lhe dar esta revelação: o salário é consequência de viver o propósito, e quem vive desconectado dele vai se submeter ao que Deus não queria."},
+  {"t": "21:08", "ref": "Êxodo 2:9", "observacao": "A necessidade de Joquebede era salvar um filho, mas o propósito de Deus era salvar uma nação.", "conclusao": "Toda revolução é antecedida por uma entrega, e a entrega de Joquebede é uma tipologia da entrega de Cristo."},
+  {"t": "25:09", "ref": null, "observacao": "Os 120 anos de Moisés se dividem em três fases de 40: no palácio ele acredita que é, no deserto descobre que não é, e na sarça conhece o Eu Sou.", "conclusao": "Deus convida a deixar de viver dos recursos do palácio e do suor do próprio braço para viver dos recursos do céu."},
+  {"t": "30:26", "ref": "Êxodo 13:3", "observacao": "Moisés manda celebrar perpetuamente o dia da saída do Egito, antes de qualquer mar aberto ou provisão no deserto.", "conclusao": "O motivo da celebração é o que Deus já fez, não as conquistas de agora nem as vitórias futuras. Ele diz que nessa palavra desce revelação."},
+  {"t": "41:22", "ref": "Êxodo 13:17-18", "observacao": "Havia um caminho mais curto, pela terra dos filisteus, e Deus fez o povo dar a volta pelo deserto.", "conclusao": "O caminho que Deus revela nem sempre é o que a pessoa quer trilhar."},
+  {"t": "43:54", "ref": "Êxodo 13:17-18", "observacao": "O povo saiu do Egito, mas o Egito não tinha saído do povo. A terra já estava preparada e faltava preparar o povo.", "conclusao": "Deus usa o deserto para tirar da pessoa o que aprendeu no Egito e que não combina com o destino."},
+  {"t": "51:55", "ref": "Êxodo 14:19-20", "observacao": "Uma única nuvem clarificou o lado de Israel e escureceu o lado dos egípcios, e Deus passou da frente para a retaguarda.", "conclusao": "Os hebreus viam os egípcios e os egípcios não os viam: o povo estava escondido em Deus, na nuvem de Deus."}
+ ],
+ "frases": [
+  {"t": "01:22", "texto": "Moisés trilhou um caminho revelado por Deus, um caminho de Revelação.", "destaque": false},
+  {"t": "14:31", "texto": "Deus vai contrariar as leis da natureza para fazer coisas anormais na sua história.", "destaque": false},
+  {"t": "15:49", "texto": "A pior coisa é uma pessoa viver uma vida inteira desconectada com o propósito.", "destaque": false},
+  {"t": "17:06", "texto": "Talvez esse seja o maior indicador que você não tá vivendo o que você nasceu para viver.", "destaque": false},
+  {"t": "18:26", "texto": "Deus vai criar uma conexão que vai mudar o seu destino.", "destaque": false},
+  {"t": "11:57", "texto": "Ministério relevante não se constrói com estética, precisa de DNA.", "destaque": false},
+  {"t": "21:08", "texto": "Toda a revolução é antecedida por uma entrega.", "destaque": false},
+  {"t": "30:26", "texto": "Você pode ainda não ter chegado aonde você idealizou, mas você não tá mais preso.", "destaque": true},
+  {"t": "31:47", "texto": "O motivo da celebração de vocês deve ser a lembrança do que Deus já fez no passado.", "destaque": true},
+  {"t": "33:06", "texto": "O mar pode até estar fechado, mas você não é mais escravo.", "destaque": false},
+  {"t": "43:54", "texto": "Às vezes o caminho que Deus revela não é o caminho que você quer trilhar.", "destaque": false},
+  {"t": "43:54", "texto": "Não adianta você sair do Egito se o Egito não sair de dentro de você.", "destaque": false},
+  {"t": "43:54", "texto": "Tudo que Deus tem para você já está preparado, só que você não está preparado para tudo que Deus preparou.", "destaque": false},
+  {"t": "54:31", "texto": "O povo tava escondido em Deus, na nuvem de Deus.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "45:14", "tipo": "testemunho", "titulo": "A caminhada e o trote", "resumo": "Caminhando, ele viu uma mulher passar e seguir o trote enquanto ele parou. Diz que Deus lhe mostrou que muitas pessoas deveriam estar acessando o que ele tem, mas não se abrem e ficam dando voltas no deserto."},
+  {"t": "53:14", "tipo": "analogia", "titulo": "A nuvem como insulfilm", "resumo": "Compara a nuvem de Deus ao insulfilm do carro: quem está dentro vê quem está fora, e quem está fora não vê quem está dentro. Os egípcios viam o caminho escurecido e não achavam os hebreus."}
+ ],
+ "aplicacoes": [
+  "Olhar os resultados da própria vida para saber se o caminho trilhado foi revelado ou convencional.",
+  "Viver conectado ao propósito, deixando que o salário seja consequência e não o alvo.",
+  "Celebrar o que Deus já fez, em vez de esperar o próximo milagre para agradecer.",
+  "Aceitar o caminho do deserto e abrir-se para Deus tirar o que o Egito deixou dentro.",
+  "Marchar em obediência mesmo com o mar fechado, porque Deus vai na frente abrindo o caminho."
+ ],
+ "apelo": {"t": "58:25", "tipo": "reconciliacao", "resumo": "Chama quem está afastado, ou nunca se entregou, a levantar a mão e ir à frente para oração. Depois vem oração de proteção e a bênção, com convite para o culto da semana seguinte."},
+ "cuidados": [
+  {"t": "07:57", "tipo": "fato", "nota": "Diz que a escravidão durou no máximo 200 a 300 anos e que a Bíblia não informa o tempo. É estimativa dele, não afirmação do texto."},
+  {"t": "09:16", "tipo": "fato", "nota": "Diz que o povo entrou no Egito com 70 pessoas e saiu com 2 milhões. O número final é estimativa dele, não consta no texto."},
+  {"t": "50:32", "tipo": "original", "nota": "Afirma que a palavra Anjo aparece com maiúscula no texto original e que por isso é o próprio Deus. Conferir antes de citar."},
+  {"t": "53:14", "tipo": "doutrina", "nota": "Fala de unção de invisibilidade sobre a vida do ouvinte a partir da nuvem de Êxodo 14. É aplicação dele, o texto não diz isso."},
+  {"t": "57:07", "tipo": "doutrina", "nota": "Libera como palavra de Deus uma proteção sobre filhos, família, negócios e casamento. É palavra profética dele, não promessa do texto."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trechos cantados entram no meio da fala e vários nomes e termos saem errados na legenda automática."}
+}

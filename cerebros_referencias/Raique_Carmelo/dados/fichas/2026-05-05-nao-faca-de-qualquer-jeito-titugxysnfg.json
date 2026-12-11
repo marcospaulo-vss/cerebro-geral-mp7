@@ -1,0 +1,98 @@
+{
+ "video_id": "TiTUGXYSnfg",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "40:52",
+ "fora_do_ensino": [
+  {"ini": "16:57", "fim": "18:43", "tipo": "louvor"},
+  {"ini": "42:10", "fim": "43:27", "tipo": "aviso"}
+ ],
+ "texto_base": ["1 Samuel 16:17-18"],
+ "tese": "O lugar em que a pessoa está não define quem ela é: Deus escolhe pelo coração, e a porta do palácio se abre para quem faz tudo com excelência, anda com quem já acessa o seu futuro e vive o presente com o ânimo de quem sabe o que Deus preparou.",
+ "resumo": "Ele parte de Salmos 89:20, 'Achei a Davi', para dizer que Deus procurava um rei e o achou no pasto. Daí tira o primeiro ponto: o lugar em que a pessoa está não define quem ela é, porque Deus escolhe pelo coração. Mostra que Davi nem estava na lista do pai e que, ungido rei, voltou ao pasto animado, enquanto Saul não dormia no palácio. Em 1 Samuel 16:17-18 lê a exigência de Saul, um homem que toque bem, e conclui que a porta do palácio se abriu pela excelência, não pelo óleo, e pela indicação de alguém que já acessava o palácio. Fecha com o currículo de Davi: valente, animoso, de gentil presença e com o Senhor. Quem sabe o seu futuro age assim no presente.",
+ "movimentos": [
+  {"t": "03:59", "titulo": "Achei a Davi", "ideia": "Em Salmos 89:20 Deus fala de Davi com prazer. Não foi Davi que correu atrás de um trono, foi Deus que procurava um rei."},
+  {"t": "05:19", "titulo": "Um rei no pasto", "ideia": "Quem procuraria um rei na nobreza, Deus achou no pasto. O lugar em que a pessoa está não define quem ela é, e por isso não se deve subestimar ninguém."},
+  {"t": "11:46", "titulo": "Fora da lista do pai", "ideia": "Deus não revelou o nome do rei a Samuel, mas o pai de Davi não o chamou à reunião. Nem em casa acreditavam nele, e Deus trabalha com quem não está na lista."},
+  {"t": "14:19", "titulo": "Deus escolhe pelo coração", "ideia": "Quando Samuel quis ungir o filho mais velho, Deus o corrigiu: ele olha o coração, não a aparência. Quando Deus escolhe, acabou."},
+  {"t": "15:38", "titulo": "Ungido e de volta ao pasto", "ideia": "Davi foi ungido rei e voltou ao pasto sem se revoltar, porque já sabia quem era. A pessoa é o que Deus disse que ela é."},
+  {"t": "18:43", "titulo": "Saul no palácio, Davi no pasto", "ideia": "Saul tinha tudo e não dormia, porque faltava a presença de Deus. A corte pede um adorador que toque harpa."},
+  {"t": "20:02", "titulo": "Toque bem", "ideia": "Em 1 Samuel 16:17 o rei exige alguém que toque bem. A chave do palácio para Davi não é o óleo, é a harpa tocada com excelência, e palácio não é lugar para quem faz de qualquer jeito."},
+  {"t": "27:52", "titulo": "Conexão que acessa o futuro", "ideia": "Em 1 Samuel 16:18 um jovem da corte indica Davi, que está no pasto. Além de ser bom, a pessoa precisa de conexões que já acessam o seu futuro."},
+  {"t": "29:08", "titulo": "Quem anda com você", "ideia": "O ambiente interfere nos lugares a que se chega. Com Ló e Jonas ele mostra que Deus às vezes pede para despedir quem não pode acompanhar o propósito."},
+  {"t": "31:45", "titulo": "Valente e animoso", "ideia": "Davi era animoso no pasto porque sabia o seu destino. Quem tem a revelação do futuro se comporta no presente de forma adequada, e ânimo é obrigação de quem tem um futuro garantido."},
+  {"t": "36:59", "titulo": "O currículo completo", "ideia": "Davi toca bem, é valente, animoso, sisudo em palavras, de gentil presença, e o Senhor é com ele. Quem é excelente deixa rastro de excelência."},
+  {"t": "40:52", "titulo": "Palavra para algum Davi", "ideia": "Declara sobre quem ouve que Deus levantará quem quebre a cadeia da escassez na família, com autoridade e recurso para cuidar dos seus."}
+ ],
+ "temas": ["identidade-e-escolha", "servico-e-trabalho", "ambientes-e-relacionamentos", "destino-e-direcao", "mente-e-coracao"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "09:15", "nota": "Quem acha que não carrega potencial por viver numa situação apertada: o lugar não define quem você é."},
+  {"id": "criticas", "t": "13:02", "nota": "Podem não gostar de você ou do seu jeito, mas se Deus escolheu, acabou."},
+  {"id": "rejeitado", "t": "11:46", "nota": "Davi nem estava na lista do próprio pai, e Deus trabalha com quem não está com o nome na lista."},
+  {"id": "comecando", "t": "23:59", "nota": "Davi entra no palácio como estagiário, não como rei, e a porta se abre pela excelência."},
+  {"id": "servir", "t": "26:34", "nota": "Em qualquer área, glorificar a Deus é ser excelente, e quem faz tudo de qualquer jeito não deve reclamar depois."},
+  {"id": "amizades", "t": "29:08", "nota": "Quem você anda interfere em aonde Deus quer te colocar, e às vezes é preciso despedir alguém."},
+  {"id": "sem-recursos", "t": "40:52", "nota": "Em cada família Deus escolhe pelo menos um para quebrar a cadeia da pobreza e da escassez."}
+ ],
+ "personagens": ["Davi", "Saul", "Samuel", "Jessé", "Eliabe", "Salomão", "Abraão", "Ló", "Jonas"],
+ "passagens": [
+  {"ref": "Salmos 89:20", "t": "03:59", "uso": "Deus diz 'achei a Davi': ele procurava um rei."},
+  {"ref": "1 Samuel 16:1-13", "t": "05:19", "uso": "Samuel vai à casa de Jessé ungir o novo rei, e Davi está no pasto."},
+  {"ref": "1 Samuel 16:7", "t": "14:19", "uso": "Deus olha o coração, não a aparência."},
+  {"ref": "1 Samuel 16:14-23", "t": "20:02", "uso": "Saul sem paz e a corte pedindo um tocador de harpa."},
+  {"ref": "1 Samuel 16:17", "t": "22:43", "uso": "O rei pede um homem que toque bem."},
+  {"ref": "1 Samuel 16:18", "t": "27:52", "uso": "Um jovem indica Davi e descreve o currículo dele."},
+  {"ref": "Provérbios 13:20", "t": "29:08", "uso": "Quem anda com sábios se torna sábio."},
+  {"ref": "Gênesis 13:14-15", "t": "29:08", "uso": "Deus só libera mais a Abraão depois que Ló se afasta."},
+  {"ref": "Jonas 1:12", "t": "30:27", "uso": "No barco, jogam Jonas ao mar porque ele não podia seguir com eles."},
+  {"ref": "Provérbios 24:10", "t": "36:59", "uso": "Se você se mostrar frouxo no dia da angústia, sua força será pequena."}
+ ],
+ "achados": [
+  {"t": "03:59", "ref": "Salmos 89:20", "observacao": "Deus fala de Davi com prazer: 'achei a Davi, meu servo'. Davi foi o rei que mais se destacou em Israel, e o reino dele é eterno.", "conclusao": "Não foi Davi que corria atrás de um trono, foi Deus que procurava um rei."},
+  {"t": "10:31", "ref": "1 Samuel 16:1-13", "observacao": "Deus sabia que Davi não estaria em casa, mas mandou Samuel à casa de Jessé em vez de ir direto ao pasto.", "conclusao": "O primeiro lugar em que Deus quer confirmar o que há na vida da pessoa é dentro de casa, e ele cria situações para a família reconhecer o propósito."},
+  {"t": "11:46", "ref": "1 Samuel 16:1-13", "observacao": "Deus não revelou o nome do rei, podia ser qualquer filho de Jessé, e mesmo assim o pai não mandou chamar Davi.", "conclusao": "O maior desafio é quando falta apoio dentro de casa, e Deus trabalha com quem não está com o nome na lista."},
+  {"t": "22:43", "ref": "1 Samuel 16:17", "observacao": "A exigência de Saul é um homem que toque bem, não mais ou menos.", "conclusao": "A chave que abre a porta do palácio para Davi não é o óleo, é uma harpa tocada com excelência, e ele entra primeiro para tocar, como estagiário."},
+  {"t": "27:52", "ref": "1 Samuel 16:18", "observacao": "Quem indica Davi é um jovem que já está dentro do palácio, enquanto Davi continua no pasto.", "conclusao": "Além de ser bom no que faz, a pessoa precisa de conexões que já acessam o seu futuro."},
+  {"t": "30:27", "ref": "1 Samuel 16:18", "observacao": "O servo que indica Davi não tem nome, mas sabe quem Davi é e fala o nome dele ao rei.", "conclusao": "A bênção de Deus não cai do céu, passa pela mão de alguém, e a pessoa depende de Deus, mas precisa de gente."},
+  {"t": "33:05", "ref": "1 Samuel 16:18", "observacao": "Entre as qualidades de Davi está ser animoso, alto astral, mesmo no pasto e sem trono.", "conclusao": "Quem sabe o seu futuro se comporta no presente de forma adequada com o que Deus revelou, e quem vive borocoxô enxerga um futuro ruim."},
+  {"t": "36:59", "ref": "1 Samuel 16:18", "observacao": "O currículo continua: sisudo em palavras, de gentil presença, e o Senhor é com ele.", "conclusao": "Davi pensa no que fala, porque palácio não é lugar para língua grande, e a aparência pesa mais que a realidade."}
+ ],
+ "frases": [
+  {"t": "07:57", "texto": "Para não subestimar ninguém na vida. Porque você pode subestimar um rei sem saber.", "destaque": false},
+  {"t": "09:15", "texto": "O lugar que você está não define quem você é.", "destaque": true},
+  {"t": "13:02", "texto": "Deus trabalha com aqueles que não estão com o nome na lista.", "destaque": false},
+  {"t": "14:19", "texto": "Quando Deus escolhe, acabou.", "destaque": false},
+  {"t": "14:19", "texto": "Deus não escolhe baseado no lugar que você está. Mas Deus escolhe baseado no seu coração.", "destaque": false},
+  {"t": "15:38", "texto": "O relógio que eu uso não define quem eu sou.", "destaque": false},
+  {"t": "18:43", "texto": "Enquanto Saul usa a coroa sem Deus, Deus usa Davi sem coroa.", "destaque": false},
+  {"t": "22:43", "texto": "A chave que abre a porta do palácio para Davi não é o óleo. É uma harpa tocada com excelência.", "destaque": true},
+  {"t": "23:59", "texto": "Palácio não é lugar para quem faz as coisas de qualquer jeito.", "destaque": true},
+  {"t": "23:59", "texto": "Seja o melhor no que você faz. Não é melhor que o outrem, é melhor que ontem.", "destaque": false},
+  {"t": "26:34", "texto": "Se você faz tudo de qualquer jeito, depois não reclama com Deus.", "destaque": false},
+  {"t": "27:52", "texto": "Além de você ser bom no que você faz, você precisa ter conexões que já acessam o teu futuro.", "destaque": false},
+  {"t": "30:27", "texto": "Tem pessoas que Deus não quer que esteja do nosso lado, porque não são capazes de estar lá na frente no nosso propósito.", "destaque": false},
+  {"t": "31:45", "texto": "Você depende de Deus, mas precisa de pessoas.", "destaque": false},
+  {"t": "33:05", "texto": "Quando você sabe qual é o teu futuro, quando você tem a revelação do que Deus preparou, você se comporta no presente de forma adequada com aquilo que Deus te revelou.", "destaque": false},
+  {"t": "40:52", "texto": "Em cada família Deus escolhe pelo menos um para quebrar a cadeia da pobreza e da escassez.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "15:38", "tipo": "analogia", "titulo": "Davi volta ao pasto", "resumo": "Imagina um Davi ungido rei que no dia seguinte volta ao pasto e quem o questiona espera que ele chore. Davi responde que o lugar não importa, porque já sabe quem é."},
+  {"t": "34:23", "tipo": "analogia", "titulo": "A Mega Sena garantida", "resumo": "Quem tem 50 milhões garantidos para daqui a cinco anos não se abala com uma dívida de 100 mil. Do mesmo modo, quem tem o futuro garantido não perde a paz com o presente."},
+  {"t": "35:40", "tipo": "humor", "titulo": "O pastor desanimado", "resumo": "Imagina-se pregando 'os dias estão difíceis' a quem entrou triste e mostra que a pessoa sairia pior, para ilustrar que a aparência de quem lidera pesa na vida de quem ouve."}
+ ],
+ "aplicacoes": [
+  "Parar de medir a si mesmo e aos outros pelo lugar, pela casa ou pelo carro.",
+  "Tratar bem quem está ao lado, sem subestimar ninguém.",
+  "Fazer tudo com excelência, buscando ser melhor que ontem.",
+  "Rever as companhias e se aproximar de quem já acessa o seu futuro.",
+  "Agir com ânimo no presente, com base no que Deus revelou sobre o futuro."
+ ],
+ "apelo": {"t": "40:52", "tipo": "profecia", "resumo": "Declara que Deus vai levantar quem quebre a cadeia da escassez na família e chama a igreja a receber a palavra. Depois convida os novos para o momento sobre a visão da igreja e encerra com a bênção."},
+ "cuidados": [
+  {"t": "11:46", "tipo": "doutrina", "nota": "Diz que o pai de Davi não o chamou porque não acreditava que ele fosse o escolhido. O texto não dá o motivo: é dedução dele."},
+  {"t": "21:25", "tipo": "doutrina", "nota": "Lê que Saul não dormia por causa da ausência de Deus e que a harpa servia à adoração. É leitura dele sobre 1 Samuel 16."},
+  {"t": "40:52", "tipo": "doutrina", "nota": "Afirma que em cada família Deus escolhe pelo menos um para quebrar a cadeia da pobreza. É declaração dele, sem texto que a sustente."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muito diálogo com os pastores da equipe, brincadeiras ao vivo e um trecho de louvor, com nomes mal transcritos."}
+}

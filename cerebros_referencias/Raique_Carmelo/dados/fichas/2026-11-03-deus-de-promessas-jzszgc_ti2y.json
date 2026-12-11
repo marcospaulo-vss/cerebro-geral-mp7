@@ -1,0 +1,85 @@
+{
+ "video_id": "JzsZgC_TI2Y",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "27:37",
+ "fora_do_ensino": [
+  {"ini": "21:01", "fim": "24:58", "tipo": "louvor"},
+  {"ini": "27:37", "fim": "40:50", "tipo": "apelo"},
+  {"ini": "40:50", "fim": "43:33", "tipo": "aviso"},
+  {"ini": "43:33", "fim": "46:13", "tipo": "louvor"}
+ ],
+ "texto_base": ["Gênesis 3:9"],
+ "tese": "Deus nunca promete o que a pessoa consegue sozinha, por isso a promessa parece fora da realidade, mas segue de pé; e quem se afastou é buscado por um Deus que pergunta onde ele está, não por que errou.",
+ "resumo": "Ele abre contando a infância pobre em São Paulo, quando no feriado de finados oferecia limpar lápides na porta do cemitério, e tira dali uma lição: há quem cria problemas e quem os resolve, e quem resolve acessa níveis que poucos acessam, como José e Davi. Segue pela vida de falta, pelo pai que o chamou de intruso e pelos profetas que diziam que Deus o escolheu, quando ele nem tinha dinheiro para o ônibus. Conclui que Deus nunca promete o que a pessoa consegue sozinha e que as promessas continuam de pé. Conta como se afastou aos 18 anos e voltou. Lê Gênesis 3:9 para mostrar que Deus pergunta onde Adão está e chama os afastados a reativar a promessa.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "A porta do cemitério", "ideia": "Em criança, no feriado de finados, oferecia limpar lápides e aparar grama. Dali tira que na vida há quem cria problemas e quem resolve problemas."},
+  {"t": "02:34", "titulo": "Quem resolve acessa níveis", "ideia": "Quem resolve problema não precisa correr atrás do sucesso. José resolveu o que o faraó não conseguia, e Davi foi resolver o tormento de Saul."},
+  {"t": "07:50", "titulo": "A vida de falta", "ideia": "Olhava aviões sem ter destino, comia arroz com vinagre, tinha o pai alcoólatra e chegou a morar na igreja, onde se sentia acolhido."},
+  {"t": "11:51", "titulo": "A única alegria", "ideia": "Não critica quem pula na igreja: para algumas pessoas a vida é tão sofrida que essa é a única alegria que encontram."},
+  {"t": "14:28", "titulo": "Deus te escolheu", "ideia": "Depois de ouvir do pai que era um intruso, entendeu pelos profetas que não é obra do acaso. Disseram para preparar as malas, e ele nem tinha condição de andar de ônibus."},
+  {"t": "17:06", "titulo": "Promessa fora da realidade", "ideia": "Deus nunca promete o que a pessoa consegue sozinha. Todas as promessas estão de pé, e a pessoa deve sofrer e enfrentar o que for preciso sem esquecer o que Deus prometeu."},
+  {"t": "18:25", "titulo": "O afastado que voltou", "ideia": "Aos 18 anos se afastou, ia a baladas e fechava o vidro do carro ao passar por igrejas por saudade. Deus criou uma situação, ele voltou sem vontade e foi renovado."},
+  {"t": "24:58", "titulo": "Onde estás?", "ideia": "Em Gênesis 3:9 Deus pergunta onde Adão está. Não pergunta por que errou: desceu para falar de relacionamento, e foi mesmo sabendo que Adão não estaria no lugar do encontro."},
+  {"t": "27:37", "titulo": "Reativação da promessa", "ideia": "Chama quem precisa viver a reativação da promessa e voltar a queimar por Jesus a subir ao altar."}
+ ],
+ "temas": ["promessas-de-deus", "amor-e-graca", "identidade-e-escolha", "perdao-e-restauracao", "servico-e-trabalho"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "14:28", "nota": "Mesmo ouvindo do pai que era um intruso, entendeu que Deus o escolheu: não é obra do acaso, é projeto de Deus."},
+  {"id": "sem-recursos", "t": "14:28", "nota": "Ouviu a promessa de viajar de avião sem ter dinheiro para o ônibus e acreditou no que Deus falou."},
+  {"id": "esperando", "t": "15:48", "nota": "Quando a promessa parece não combinar com a realidade, Deus nunca promete o que a pessoa consegue sozinha."},
+  {"id": "afastado", "t": "18:25", "nota": "Ele mesmo se afastou aos 18 anos, sentia saudade da igreja e foi levado de volta por Deus."},
+  {"id": "errei", "t": "24:58", "nota": "Deus desce atrás de quem errou para falar de relacionamento, não de pecado."},
+  {"id": "culpa", "t": "27:37", "nota": "Mesmo podendo questionar os erros de todo dia, Deus só pergunta onde a pessoa está."}
+ ],
+ "personagens": ["José", "Faraó", "Davi", "Saul", "Adão"],
+ "passagens": [
+  {"ref": "Gênesis 41", "t": "03:51", "uso": "José interpreta o sonho que ninguém conseguia interpretar e vira governador."},
+  {"ref": "1 Samuel 16:14-23", "t": "03:51", "uso": "Davi com a harpa resolve o tormento de Saul."},
+  {"ref": "Gênesis 3:9", "t": "24:58", "uso": "Texto-base: Deus pergunta a Adão onde ele está."}
+ ],
+ "achados": [
+  {"t": "03:51", "ref": "Gênesis 41", "observacao": "Ninguém conseguia interpretar o sonho do faraó, nem os que ele procurou. José o interpreta e se torna governador.", "conclusao": "Quem resolve o problema que ninguém consegue resolver acessa níveis que ninguém acessa."},
+  {"t": "03:51", "ref": "1 Samuel 16:23", "observacao": "Saul está atormentado e sem conseguir dormir, e Davi chega com a harpa para resolver o problema dele.", "conclusao": "Quem vive para resolver problemas acessa níveis que poucas pessoas acessam."},
+  {"t": "15:48", "ref": null, "observacao": "Ele diz que Deus prometer a um homem casado com uma mulher estéril que seria pai de uma multidão soa desconectado da realidade.", "conclusao": "Deus nunca promete o que a pessoa consegue sozinha."},
+  {"t": "24:58", "ref": "Gênesis 3:9", "observacao": "Deus pergunta a Adão onde ele está. Não pergunta por que errou, por que desobedeceu nem por que comeu o fruto.", "conclusao": "Deus não desceu para falar de pecado, desceu para falar de relacionamento."},
+  {"t": "27:37", "ref": "Gênesis 3:9", "observacao": "Deus já sabia que Adão não ia estar no lugar do encontro e foi mesmo assim, e só perguntou onde ele estava.", "conclusao": "O amor de Deus é tão grande que, podendo questionar, ele só chama."}
+ ],
+ "frases": [
+  {"t": "01:18", "texto": "Na vida só tem dois tipos de pessoas, as que criam problemas e as que resolvem problemas.", "destaque": false},
+  {"t": "02:34", "texto": "Se você resolve o problema, o sucesso vai correr atrás de você.", "destaque": false},
+  {"t": "02:34", "texto": "Quem resolve problema que ninguém consegue resolver, acessa níveis que ninguém consegue acessar.", "destaque": false},
+  {"t": "11:51", "texto": "para algumas pessoas a vida é tão sofrida que a única alegria que ela encontra na vida é pular na igreja.", "destaque": false},
+  {"t": "14:28", "texto": "Eu não sou obra do acaso", "destaque": false},
+  {"t": "17:06", "texto": "Deus nunca promete o que você consegue sozinho.", "destaque": true},
+  {"t": "17:06", "texto": "Eu vim aqui para te falar que todas as promessas que Deus te fez, elas estão de pé.", "destaque": false},
+  {"t": "17:06", "texto": "Sofra o que tiver que sofrer.", "destaque": true},
+  {"t": "17:06", "texto": "Enfrente o que tiver que enfrentar.", "destaque": true},
+  {"t": "24:58", "texto": "Porque Deus não desceu para falar de pecado. Deus desceu para falar de relacionamento.", "destaque": true},
+  {"t": "24:58", "texto": "O amor de Deus jamais vai desistir de você.", "destaque": false},
+  {"t": "26:18", "texto": "Você já parou para pensar que todos os dias Deus poderia nos questionar porque nós sempre erramos.", "destaque": false},
+  {"t": "27:37", "texto": "Deus já sabia que Adão não ia estar no lugar do encontro e mesmo assim Deus foi.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "00:00", "tipo": "testemunho", "titulo": "O regador na porta do cemitério", "resumo": "Em criança, no feriado de finados em São Paulo, ficava na porta do cemitério com uma garrafa furada de regador e uma pá, oferecendo limpar lápides e aparar grama. Dali tira que quem resolve problemas é procurado."},
+  {"t": "09:07", "tipo": "testemunho", "titulo": "Os aviões sem destino", "resumo": "Da rua da comunidade via os aviões passarem. Ninguém da família tinha entrado em um, e ele não tinha para onde ir."},
+  {"t": "10:33", "tipo": "testemunho", "titulo": "Arroz com vinagre e a igreja como casa", "resumo": "A geladeira só tinha arroz e vinagre, o pai era alcoólatra e havia briga em casa. Morou na igreja por um tempo, porque lá se sentia acolhido."},
+  {"t": "14:28", "tipo": "testemunho", "titulo": "Intruso na família", "resumo": "Numa briga de criança, disse que não pediu para nascer e o pai respondeu que não pediram que ele nascesse, que era um intruso. Quando um profeta disse que Deus o escolheu, entendeu que era projeto de Deus."},
+  {"t": "15:48", "tipo": "testemunho", "titulo": "As cinco malas", "resumo": "Os profetas diziam para preparar as malas porque Deus o levaria às nações, e ele não tinha dinheiro para o ônibus. Hoje viaja com cinco malas para se lembrar do que Deus falou."},
+  {"t": "18:25", "tipo": "testemunho", "titulo": "Afastado aos 18 anos", "resumo": "Aos 18 anos se afastou da igreja, foi para baladas e usou maconha. Passando perto de igrejas, subia o vidro do carro para não chorar. Deus criou uma situação, foi à igreja sem vontade, fez uma das orações mais sinceras e foi renovado."}
+ ],
+ "aplicacoes": [
+  "Resolver os problemas que aparecerem pelo caminho, em vez de correr atrás de sucesso.",
+  "Guardar as promessas de Deus mesmo quando a realidade não combina, sem esquecer o que ele prometeu.",
+  "Voltar a Deus sem esperar estar pronto, porque ele pergunta onde a pessoa está, não por que errou.",
+  "Tratar bem quem chega à igreja, porque um abraço pode marcar mais que a pregação."
+ ],
+ "apelo": {"t": "27:37", "tipo": "reativacao", "resumo": "Chama quem precisa reativar a promessa e quem está afastado a subir ao altar para orar. No fim ele conta mais de 350 vidas rendidas a Jesus, somando o local e a transmissão online."},
+ "cuidados": [
+  {"t": "24:58", "tipo": "doutrina", "nota": "Diz que Deus não perguntou por que Adão comeu o fruto. Em Gênesis 3:11 Deus pergunta se ele comeu da árvore: a leitura de que Deus não tratou do pecado nesse encontro é dele."},
+  {"t": "38:11", "tipo": "fato", "nota": "As contagens de vidas rendidas variam na própria fala: 129 no local, 257 online, 396, 'mais de 400' e por fim 'mais de 350'. Não repetir um número só."},
+  {"t": "21:01", "tipo": "legenda", "nota": "Trechos cantados entram no meio da fala entre 18:25 e 24:58. Nada disso foi usado nas frases."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canto e letras entram no meio da fala em vários trechos, e há muitos vocativos e nomes trocados pela legenda."}
+}

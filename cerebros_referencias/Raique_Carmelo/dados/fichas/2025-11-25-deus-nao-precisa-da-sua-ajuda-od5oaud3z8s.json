@@ -1,0 +1,95 @@
+{
+ "video_id": "Od5oAUD3z8s",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:02",
+ "fim_ensino": "36:56",
+ "fora_do_ensino": [
+  {"ini": "36:56", "fim": "38:15", "tipo": "louvor"},
+  {"ini": "38:15", "fim": "44:17", "tipo": "apelo"},
+  {"ini": "44:17", "fim": "46:52", "tipo": "oracao"}
+ ],
+ "texto_base": ["Gênesis 12:1-2"],
+ "tese": "Deus não precisa da ajuda da pessoa, precisa que ela confie: a ansiedade faz gerar um Ismael, fruto do esforço humano, mas Deus só promete o impossível e não divide palco com a possibilidade.",
+ "resumo": "Ele parte do chamado de Abraão em Gênesis 12: quando Deus se revela, traz um destino novo e pede que a pessoa abra mão do próprio plano. Deus só promete o que a pessoa não consegue sozinha. Passados dez anos sem filho, Sarai propõe ajudar Deus, e dali nasce Ismael: a ansiedade gera o que Deus não mandou construir. Em Gênesis 15, Deus leva Abraão para fora da tenda e manda contar as estrelas, e a promessa não anda de cabeça baixa. Em Gênesis 18, com Sara já sem condição de gerar, Deus não divide palco com a possibilidade, e para ele nada é difícil. Fecha em Romanos 4 e num apelo para quem quer dizer sim à promessa.",
+ "movimentos": [
+  {"t": "00:02", "titulo": "Deus chega com destino", "ideia": "Toda vez que Deus se revela, traz um destino novo e desafia a pessoa a abrir mão do próprio plano. Nada garante que o plano dela seja o melhor."},
+  {"t": "03:59", "titulo": "A promessa aponta para o impossível", "ideia": "Deus nunca promete o que a pessoa consegue sozinha. Se está ao alcance da mão, não é promessa, é planejamento."},
+  {"t": "05:17", "titulo": "O desafio de Abraão", "ideia": "Em Gênesis 12, Abraão sai sem saber o destino, abrindo mão das garantias humanas. A esposa era estéril e passam-se dez anos sem filho."},
+  {"t": "09:13", "titulo": "A ideia de Sarai", "ideia": "Sarai quer resolver o problema e propõe que Abraão tenha filho com a empregada. A intenção não era má, mas Deus não precisa que a pessoa interfira."},
+  {"t": "11:51", "titulo": "O custo da ansiedade", "ideia": "Ismael gera um conflito que dura até hoje. A ansiedade leva a pegar atalhos perigosos e a gerar o que Deus nunca mandou construir."},
+  {"t": "13:11", "titulo": "Só você pode estragar", "ideia": "Isaque vem no tempo de Deus, Ismael no tempo da ansiedade. A única pessoa que pode atrapalhar o que Deus tem é a própria pessoa."},
+  {"t": "15:51", "titulo": "Fruto da carne", "ideia": "Gálatas 4 chama Ismael de filho da carne. Se a pessoa gerou algo por conta própria, deve assumir, em vez de dizer que foi Deus que deu."},
+  {"t": "22:28", "titulo": "Para fora da tenda", "ideia": "Em Gênesis 15, Deus leva Abraão para fora para dimensionar a promessa. Há lugares que limitam a visão do que Deus preparou."},
+  {"t": "27:44", "titulo": "Contar as estrelas", "ideia": "Deus manda contar sabendo que Abraão não conseguiria, porque queria ver um homem de promessa de cabeça erguida, mesmo com dúvida."},
+  {"t": "29:01", "titulo": "Deus não divide palco", "ideia": "Em Gênesis 18, Sara já não tem condição de gerar. Deus deixa o impossível ficar mais claro para que ninguém atribua o filho a remédio ou tratamento."},
+  {"t": "32:58", "titulo": "Nada é difícil para Deus", "ideia": "Para Deus não existe grau de dificuldade. Com Romanos 4, mostra que Abraão não enfraqueceu na fé e que Deus não precisa de circunstância favorável."}
+ ],
+ "temas": ["ansiedade-medo-espera", "fe-e-confianca", "promessas-de-deus", "destino-e-direcao", "milagres-e-sobrenatural"],
+ "situacoes": [
+  {"id": "decisao", "t": "02:41", "nota": "O plano mais bem desenhado pode dar errado se Deus não o validar: abra mão do seu para viver o dele."},
+  {"id": "ansioso", "t": "13:11", "nota": "A ansiedade faz gerar o que Deus não mandou construir. Espere o tempo dele e confie."},
+  {"id": "amizades", "t": "25:06", "nota": "Há lugares e geografias que limitam a visão. Deus vai levar a pessoa a lugares onde ela dimensione o que ele preparou."},
+  {"id": "fe-fraca", "t": "27:44", "nota": "Até o pai da fé teve dúvida, e no dia da fraqueza Deus não o deixou sem direcionamento."},
+  {"id": "esperando", "t": "29:01", "nota": "Quem tem promessa não pode andar de cabeça baixa, mesmo quando tudo está demorando."},
+  {"id": "gigante", "t": "31:40", "nota": "Quanto mais impossível a situação, mais Deus fica sozinho no palco."},
+  {"id": "errei", "t": "38:15", "nota": "Os erros de Abraão e de Sara não anularam o que Deus tinha prometido."}
+ ],
+ "personagens": ["Abraão", "Sara", "Ismael", "Isaque"],
+ "passagens": [
+  {"ref": "Gênesis 12:1-2", "t": "00:02", "uso": "Texto-base: o chamado de Abraão para sair sem saber o destino."},
+  {"ref": "Provérbios 21:31", "t": "01:22", "uso": "O cavalo se prepara para a batalha, mas do Senhor vem a vitória."},
+  {"ref": "Isaías 55:8-9", "t": "02:41", "uso": "Os caminhos e pensamentos de Deus são mais altos que os da pessoa."},
+  {"ref": "Gênesis 16:1-4", "t": "07:54", "uso": "Sarai propõe que Abraão tenha filho com a empregada."},
+  {"ref": "Isaías 43:13", "t": "14:33", "uso": "Operando Deus, quem impedirá? Ele lê como pergunta."},
+  {"ref": "Gálatas 4:22-23", "t": "15:51", "uso": "Ismael nasceu segundo a carne, Isaque por promessa."},
+  {"ref": "Gênesis 15:1-5", "t": "22:28", "uso": "Deus leva Abraão para fora e manda contar as estrelas."},
+  {"ref": "Gênesis 18:11-14", "t": "29:01", "uso": "Sara já velha, o riso de dúvida e a pergunta se algo é difícil ao Senhor."},
+  {"ref": "Romanos 4:18-21", "t": "35:38", "uso": "Abraão creu contra a esperança e não enfraqueceu na fé."}
+ ],
+ "achados": [
+  {"t": "05:17", "ref": "Gênesis 12:1", "observacao": "Deus manda sair da terra, da parentela e da casa do pai para uma terra que ele não mostrou imediatamente.", "conclusao": "Fé é entrar no avião sem saber o destino e abrir mão das garantias humanas."},
+  {"t": "10:33", "ref": "Gênesis 16:2", "observacao": "Sarai pensa em resolver: com o filho da empregada, ninguém diria que Deus mentiu e o marido não ficaria frustrado.", "conclusao": "Mesmo com boa intenção, quem interfere gera complicação. Deus precisa que a pessoa confie."},
+  {"t": "15:51", "ref": "Gálatas 4:23", "observacao": "Paulo diz que o filho da escrava nasceu segundo a carne, e o da livre, por promessa.", "conclusao": "Ismael é resultado do esforço humano, não filho da fé. Quem gera pela própria força não deve dizer que Deus deu."},
+  {"t": "23:47", "ref": "Gênesis 15:5", "observacao": "Deus levou Abraão para fora da tenda antes de mandar olhar os céus.", "conclusao": "Existem coisas que Deus só mostra na geografia correta, e há lugares que limitam a visão."},
+  {"t": "27:44", "ref": "Gênesis 15:5", "observacao": "Deus manda contar as estrelas, mas Abraão não ia conseguir definir o número.", "conclusao": "Deus queria ver um homem cheio de promessas olhando para cima, e não para baixo."},
+  {"t": "30:22", "ref": "Gênesis 18:11", "observacao": "Quando Deus fala com Abraão, Sara já passou da idade de gerar, e não é mais só estéril.", "conclusao": "Se fosse só estéril, alguém falaria em remédio. Deus não divide palco com a possibilidade."},
+  {"t": "32:58", "ref": "Gênesis 18:14", "observacao": "A pergunta 'haveria coisa alguma difícil ao Senhor?' não é afirmação, é pergunta.", "conclusao": "Para Deus também não existe nada fácil: o fácil, o difícil e o impossível têm o mesmo peso."}
+ ],
+ "frases": [
+  {"t": "02:41", "texto": "Então você não tem garantia que o seu plano, por melhor que ele seja para você, é o melhor.", "destaque": false},
+  {"t": "03:59", "texto": "A promessa de Deus, ela sempre aponta para o impossível.", "destaque": false},
+  {"t": "03:59", "texto": "Deus nunca vai te prometer o que você consegue sozinho. Deus só te promete o que você não consegue sozinho.", "destaque": true},
+  {"t": "05:17", "texto": "se você consegue alcançar com a sua mão, não é promessa, é planejamento.", "destaque": false},
+  {"t": "10:33", "texto": "Deus não precisa que você interfira. Deus precisa que você confie.", "destaque": true},
+  {"t": "10:33", "texto": "Todas as vezes que você interfere, por mais boa que seja a sua intenção, você gera complicações.", "destaque": false},
+  {"t": "11:51", "texto": "A ansiedade faz você gerar aquilo que Deus nunca mandou você construir.", "destaque": true},
+  {"t": "13:11", "texto": "Isaque vem no tempo de Deus, Ismael vem no tempo da tua ansiedade.", "destaque": false},
+  {"t": "17:11", "texto": "Se foi você que gerou, não fala que foi Deus que te deu.", "destaque": true},
+  {"t": "25:06", "texto": "Existem lugares que limitam a nossa visão.", "destaque": false},
+  {"t": "27:44", "texto": "no dia da tua fraqueza, Deus não vai te deixar sem um direcionamento.", "destaque": false},
+  {"t": "29:01", "texto": "quem tem promessa não pode andar de cabeça baixa.", "destaque": true},
+  {"t": "31:40", "texto": "Deus não divide palco com a possibilidade.", "destaque": true},
+  {"t": "32:58", "texto": "Hoje o riso está sendo de deboche. Mas daqui a pouco o riso vai ser de testemunho.", "destaque": false},
+  {"t": "34:15", "texto": "Para Deus, o fácil, o difícil e o impossível tem o mesmo peso.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "11:51", "tipo": "testemunho", "titulo": "A viagem a Israel", "resumo": "Conta que visitou o domo da rocha em Israel e olhou o mundo pelo lado muçulmano, para dizer que o conflito de hoje vem de dois irmãos, Ismael e Isaque."},
+  {"t": "18:31", "tipo": "humor", "titulo": "O celular e o anjo", "resumo": "Conta que perdeu um celular novo e imagina um crente que o encontra e diz que um anjo trouxe, para ilustrar quem espiritualiza o que ele mesmo conseguiu."}
+ ],
+ "aplicacoes": [
+  "Abrir mão do plano próprio para viver o que Deus planejou.",
+  "Esperar o tempo de Deus, em vez de gerar um Ismael por ansiedade.",
+  "Assumir o que foi conquistado com a própria força, sem chamar de bênção.",
+  "Sair de lugares que limitam a visão do que Deus preparou.",
+  "Andar de cabeça erguida enquanto a promessa demora."
+ ],
+ "apelo": {"t": "38:15", "tipo": "reconciliacao", "resumo": "Chama quem se afastou e quer dizer sim à promessa de Deus. Muitos sobem ao altar, e termina com uma oração de entrega repetida pela igreja."},
+ "cuidados": [
+  {"t": "05:17", "tipo": "fato", "nota": "Diz que o pai de Abraão era um grande empresário. O texto bíblico não descreve a profissão de Terá."},
+  {"t": "11:51", "tipo": "fato", "nota": "Afirma que todas as guerras religiosas que Israel enfrenta são um conflito de dois irmãos, Ismael e Isaque. É simplificação dele."},
+  {"t": "14:33", "tipo": "conselho", "nota": "Usa como exemplo hipotético uma pessoa se jogar de uma ponte para dizer que ela pode impedir o agir de Deus. É exemplo, não conselho."},
+  {"t": "30:22", "tipo": "fato", "nota": "Diz que Sara era estéril mas ainda menstruava quando Deus chamou Abraão, e que depois o útero estava morto. Gênesis 18:11 só diz que ela havia passado da idade. O resto é dedução dele."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trechos cantados entram na fala em vários pontos, em especial 22:28, 26:25 e de 36:56 a 38:15; a pontuação e alguns nomes vêm errados."}
+}

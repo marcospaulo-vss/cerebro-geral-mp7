@@ -1,0 +1,108 @@
+{
+ "video_id": "5fHOwbYxwVI",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "1:03:41",
+ "fora_do_ensino": [
+  {"ini": "30:18", "fim": "33:00", "tipo": "louvor"},
+  {"ini": "50:20", "fim": "54:25", "tipo": "louvor"},
+  {"ini": "1:03:41", "fim": "1:07:42", "tipo": "apelo"}
+ ],
+ "texto_base": ["Êxodo 3:6"],
+ "tese": "Para Deus não há grau de dificuldade: o fácil, o difícil e o impossível pesam o mesmo, e por isso o impossível é normal. Quem tem fé fala conforme a promessa, olha para cima e se deixa transformar, não apenas satisfazer.",
+ "resumo": "Conclui a mensagem da semana anterior sobre Êxodo 3:6, em que Deus se apresenta como o Deus que promete, que provê e que transforma. Recapitula Abraão e Ismael, mostra Deus tirando Abraão da tenda para contar estrelas e conclui que quem tem promessa não pode viver olhando para baixo. Passa por Rebeca, que serve com excelência, e por Sara, para chegar ao centro: para Deus o impossível é normal. No Deus que provê, lê o discurso de fé de Abraão a caminho do monte. Termina no Deus que transforma, com Jacó, que sai de Peniel mancando: encontrar Deus muda a forma como se caminha.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Recapitulação de Êxodo 3:6", "ideia": "Retoma a pregação da semana anterior: Deus escolheu três patriarcas para se revelar a Moisés. Abraão é o Deus de promessas, Isaque o que provê e Jacó o que transforma."},
+  {"t": "02:42", "titulo": "O plano de Deus acima do seu", "ideia": "É preciso planejar, mas nada garante que o plano dará certo. Com Provérbios e Isaías 55, o que Deus tem está sempre acima do que a pessoa idealiza."},
+  {"t": "05:20", "titulo": "Abrir mão do que se vê", "ideia": "Deus chamou Abraão a deixar o que parecia estável e ir para uma terra que ainda não mostrou. A fé é pôr o pé sem ver o chão."},
+  {"t": "07:56", "titulo": "Ismael e Isaque", "ideia": "A ansiedade fez Abraão gerar Ismael, o filho da carne. Ismael é o que a pessoa constrói com a própria mão, Isaque o que só vem por intervenção divina: a lei e a graça."},
+  {"t": "13:11", "titulo": "Abraão com medo, fora da tenda", "ideia": "Em Gênesis 15 o pai da fé tem medo e Deus lhe dá uma palavra. Deus o leva para fora da tenda, porque há ambientes que limitam a visão, e manda contar as estrelas."},
+  {"t": "23:36", "titulo": "Feito para olhar para cima", "ideia": "Lê o nome Adão como homem e antropo como aquele feito para olhar para cima. O diabo inverte valores, como na mulher encurvada de Lucas 13."},
+  {"t": "33:00", "titulo": "Rebeca serve com excelência", "ideia": "Em Gênesis 24, ela serve o servo e os dez camelos com agilidade e excelência, sem saber que servia o próprio futuro."},
+  {"t": "37:00", "titulo": "Para Deus o impossível é normal", "ideia": "As três matriarcas eram estéreis, e Sara já estava na menopausa. Para Deus não existe grau de dificuldade: fácil, difícil e impossível pesam o mesmo."},
+  {"t": "40:59", "titulo": "O discurso de Abraão no monte", "ideia": "Abraão diz aos moços que subirá, adorará e voltará. A fé não deixa nem o discurso errado e não deixa a realidade governar o que se fala."},
+  {"t": "46:18", "titulo": "A provisão amarrada no monte", "ideia": "Quando Abraão profetiza embaixo, Deus amarra a provisão lá em cima. Palavras proféticas constroem destinos, e Deus fecha sepulturas."},
+  {"t": "54:25", "titulo": "Jacó e o Deus que transforma", "ideia": "Em Peniel, Jacó fica sozinho, tem o quadril deslocado e é chamado a dizer seu nome. Encontrar Deus muda a forma de caminhar, e a pessoa morre para o mundo e nasce para Deus."}
+ ],
+ "temas": ["milagres-e-sobrenatural", "promessas-de-deus", "fe-e-confianca", "carater-de-deus", "ansiedade-medo-espera", "provisao-e-abundancia"],
+ "situacoes": [
+  {"id": "ansioso", "t": "07:56", "nota": "A ansiedade fez Abraão gerar Ismael: ela constrói o que Deus nunca mandou construir, enquanto a fé espera o tempo de Deus."},
+  {"id": "fe-fraca", "t": "15:45", "nota": "Até o pai da fé teve medo, e no dia da insegurança Deus não deixa sem uma palavra."},
+  {"id": "sem-recursos", "t": "21:00", "nota": "Quem olha para baixo dá poder à terra de limitar até onde vai. Quem tem promessa não depende do recurso da terra."},
+  {"id": "servir", "t": "33:00", "nota": "Rebeca serviu com agilidade e excelência sem saber que servia o próprio futuro."},
+  {"id": "gigante", "t": "39:39", "nota": "Para Deus o fácil, o difícil e o impossível têm o mesmo peso, então o impossível é normal."},
+  {"id": "casamento-familia", "t": "44:58", "nota": "Fale sobre a família conforme a fé: chamar o filho de bênção em vez de peste, mesmo na realidade difícil."},
+  {"id": "doenca-milagre", "t": "48:56", "nota": "Diz que Deus cura e fecha sepulturas enquanto a pessoa usa a fé e declara palavras sobre o futuro."}
+ ],
+ "personagens": ["Abraão", "Sara", "Agar", "Isaque", "Ismael", "Jacó", "Rebeca", "Raquel", "Adão", "Moisés", "Jesus"],
+ "passagens": [
+  {"ref": "Êxodo 3:6", "t": "00:00", "uso": "Texto-base: Deus se apresenta como o Deus de Abraão, Isaque e Jacó."},
+  {"ref": "Provérbios 21:31", "t": "04:01", "uso": "O cavalo se prepara para a batalha, mas a vitória vem do Senhor."},
+  {"ref": "Provérbios 19:21", "t": "04:01", "uso": "Muitos são os planos do coração, mas prevalece o propósito do Senhor."},
+  {"ref": "Isaías 55:8-9", "t": "04:01", "uso": "Os pensamentos e caminhos de Deus são mais altos."},
+  {"ref": "Gênesis 12:1", "t": "05:20", "uso": "Deus manda Abraão sair da sua terra para uma terra que mostrará."},
+  {"ref": "Gênesis 16", "t": "07:56", "uso": "Abraão gera Ismael com Agar."},
+  {"ref": "Gálatas 4:22-23", "t": "09:16", "uso": "O filho da escrava nasceu segundo a carne."},
+  {"ref": "Efésios 2:8", "t": "11:53", "uso": "Somos salvos pela graça, mediante a fé."},
+  {"ref": "Gênesis 15:2-5", "t": "13:11", "uso": "Abraão teme não ter herdeiro e Deus o leva a contar as estrelas."},
+  {"ref": "Salmos 121:1-2", "t": "22:17", "uso": "Elevar os olhos aos montes: o socorro vem do Senhor."},
+  {"ref": "Lucas 13:11-16", "t": "26:13", "uso": "A mulher encurvada por 18 anos, presa por Satanás."},
+  {"ref": "Gênesis 24:14-20", "t": "34:19", "uso": "Rebeca serve o servo e os camelos com presteza."},
+  {"ref": "Gênesis 18:11-14", "t": "37:00", "uso": "Sara velha, Deus pergunta se há coisa difícil ao Senhor."},
+  {"ref": "Gênesis 22:5", "t": "40:59", "uso": "Abraão diz aos moços que voltarão depois de adorar."},
+  {"ref": "Hebreus 11:17-19", "t": "43:36", "uso": "Abraão considerou que Deus podia ressuscitar Isaque dentre os mortos."},
+  {"ref": "Josué 24:15", "t": "44:58", "uso": "Eu e a minha casa serviremos ao Senhor."},
+  {"ref": "Gênesis 32:24-30", "t": "54:25", "uso": "Jacó luta com o anjo, é tocado na coxa e chama o lugar Peniel."},
+  {"ref": "Gênesis 27:18", "t": "1:01:01", "uso": "Isaque pergunta ao filho quem é ele."},
+  {"ref": "Êxodo 33:20", "t": "1:02:21", "uso": "Homem nenhum verá a face de Deus e viverá."}
+ ],
+ "achados": [
+  {"t": "19:42", "ref": "Gênesis 15:5", "observacao": "Deus manda Abraão contar as estrelas, mas antes manda olhar para o céu. Contar de cabeça baixa não dá.", "conclusao": "Deus não queria a contagem, queria ver um homem de promessas com a cabeça erguida. Olhar para baixo dá à terra o poder de limitar até onde se vai."},
+  {"t": "26:13", "ref": "Lucas 13:16", "observacao": "A mulher ficou encurvada 18 anos e Jesus diz que Satanás a prendia. O diabo tirou a possibilidade de ela viver o plano original, olhar para cima.", "conclusao": "Um problema que aparece no físico pode ter origem espiritual, e há quem só fale de coisas da terra e não consiga olhar para cima."},
+  {"t": "33:00", "ref": "Gênesis 24:17-20", "observacao": "O servo pediu água só para si, mas Rebeca se apressou, serviu a ele e ofereceu água também aos dez camelos.", "conclusao": "Ela serviu com agilidade e excelência sem saber que servia o próprio futuro."},
+  {"t": "37:00", "ref": "Gênesis 18:11-14", "observacao": "Sara era estéril e já estava na menopausa. Deus pergunta se há coisa difícil ao Senhor.", "conclusao": "Para Deus não existe coisa fácil nem difícil: o fácil, o difícil e o impossível têm o mesmo peso. O impossível é normal."},
+  {"t": "42:18", "ref": "Gênesis 22:5", "observacao": "Deus mandou sacrificar Isaque, mas Abraão diz aos moços que irão adorar e voltarão.", "conclusao": "A fé não deixa nem o discurso errado: faz a fala ser coerente com o que Deus prometeu."},
+  {"t": "43:36", "ref": "Hebreus 11:17-19", "observacao": "Abraão subiu para matar Isaque, crendo que Deus podia ressuscitá-lo. Não sabia que Deus o impediria.", "conclusao": "Para ele, não é biblicamente correto dizer que Abraão sabia que Deus não deixaria sacrificar o filho."},
+  {"t": "58:23", "ref": "Gênesis 32:25", "observacao": "O anjo tocou a juntura da coxa de Jacó, que entrou normal e saiu mancando.", "conclusao": "Quem encontra Deus não muda só a rota, muda a forma de caminhar. Por isso o evangelho é de transformação, não de satisfação."},
+  {"t": "1:02:21", "ref": "Gênesis 32:30", "observacao": "Jacó chama o lugar Peniel por ter visto Deus face a face. Ele contrapõe Êxodo 33:20, que diz que quem vê o rosto de Deus morre.", "conclusao": "Conclui que Jacó morre e nasce Israel: quem encontra Cristo morre para o mundo e nasce para Deus."}
+ ],
+ "frases": [
+  {"t": "01:20", "texto": "Toda vez que Deus se revela para uma pessoa, Deus não se revela de mãos vazias.", "destaque": false},
+  {"t": "02:42", "texto": "Quem não tem plano já planejou fracassar.", "destaque": false},
+  {"t": "09:16", "texto": "Porque a ansiedade faz você construir aquilo que Deus nunca mandou você construir.", "destaque": false},
+  {"t": "10:35", "texto": "Ismael representa aquilo que você constrói com a sua própria mão. Isaque representa aquilo que você só consegue através de uma intervenção divina.", "destaque": false},
+  {"t": "13:11", "texto": "A lei é o homem tentando construir uma escada na terra para alcançar Deus. A graça é Deus descendo do céu através da cruz para salvar o homem na terra.", "destaque": false},
+  {"t": "15:45", "texto": "No dia da tua insegurança, Deus não vai te deixar sem uma palavra.", "destaque": false},
+  {"t": "19:42", "texto": "Quem tem promessa não pode viver olhando para baixo.", "destaque": false},
+  {"t": "21:00", "texto": "Olhe agora para o céu e entenda que você não depende do recurso da terra para chegar onde eu quero que você chegue.", "destaque": false},
+  {"t": "24:55", "texto": "O diabo trabalha com inversão de valores.", "destaque": false},
+  {"t": "39:39", "texto": "Para Deus o fácil, o difícil e o impossível tem o mesmo peso. Nenhum.", "destaque": true},
+  {"t": "39:39", "texto": "Para Deus o impossível é normal.", "destaque": true},
+  {"t": "42:18", "texto": "A fé não deixa nem você ter o discurso errado.", "destaque": true},
+  {"t": "44:58", "texto": "A fé não deixa que a realidade governe o teu discurso.", "destaque": false},
+  {"t": "46:18", "texto": "Ele profetiza embaixo, Deus traz a provisão lá em cima.", "destaque": false},
+  {"t": "58:23", "texto": "Deus não muda só o teu caminho. Deus muda a forma que você caminha.", "destaque": true},
+  {"t": "58:23", "texto": "Por isso que nós não cremos em um evangelho de satisfação, nós cremos em um evangelho de transformação.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "11:53", "tipo": "analogia", "titulo": "Eu vou orar, vou jejuar", "resumo": "Lista as obras que alguém faz para ir ao céu, como orar, jejuar e se privar de coisas, e diz que isso é Ismael: a salvação é um dom de Deus."},
+  {"t": "27:35", "tipo": "ilustracao", "titulo": "Tente olhar para cima encurvado", "resumo": "Pede a um pastor da equipe que fique encurvado e tente olhar para cima, para mostrar que, preso assim, é impossível olhar para o alto."},
+  {"t": "39:39", "tipo": "analogia", "titulo": "Dor de garganta e câncer", "resumo": "Na medicina é mais fácil tratar dor de garganta do que câncer e impossível ressuscitar um morto. Para Deus os três pesam o mesmo."}
+ ],
+ "aplicacoes": [
+  "Planejar a vida, mas se apoiar no plano de Deus.",
+  "Viver de cabeça erguida e não dar à terra o poder de limitar até onde se vai.",
+  "Falar da família e do futuro conforme a promessa, não conforme a realidade.",
+  "Eliminar as distrações e ficar a sós com Deus para viver a transformação."
+ ],
+ "apelo": {"t": "1:03:41", "tipo": "confissao-de-fe", "resumo": "Chama quem nunca fez a confissão de fé e quem se afastou a ir à frente para uma nova estação. Termina com um louvor sobre o amor incondicional de Deus."},
+ "cuidados": [
+  {"t": "07:56", "tipo": "fato", "nota": "Diz que os muçulmanos descendem de Ismael e que as guerras de Israel vêm da decisão de Abraão. É simplificação histórica, que não se confirma assim."},
+  {"t": "24:55", "tipo": "original", "nota": "Diz que Adão significa homem avermelhado e que antropo significa aquele feito para olhar para cima. A etimologia de antropo é discutida, conferir antes de repetir."},
+  {"t": "43:36", "tipo": "doutrina", "nota": "Afirma ser equívoco pregar que Abraão sabia que Deus impediria o sacrifício. É leitura dele de Hebreus 11:19, que outros contestam."},
+  {"t": "48:56", "tipo": "conselho", "nota": "Diz que, pela fé e pelas palavras, Deus fecha sepulturas e cura sem a pessoa saber. Não substitui tratamento médico."},
+  {"t": "1:02:21", "tipo": "legenda", "nota": "O trecho sobre como Jacó pôde ver Deus face a face e viver está truncado na legenda. A conclusão dele é que Jacó morre e nasce Israel."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canções e falas da equipe se misturam à pregação, e há trechos com nomes e palavras mal transcritos."}
+}

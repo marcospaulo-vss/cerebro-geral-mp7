@@ -1,0 +1,345 @@
+{
+ "video_id": "if-3B5ahT1I",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "40:59",
+ "fora_do_ensino": [
+  {
+   "ini": "38:25",
+   "fim": "40:59",
+   "tipo": "oracao"
+  }
+ ],
+ "texto_base": [
+  "Gênesis 39:1-6"
+ ],
+ "tese": "A bênção de que a pessoa precisa está na mão de alguém, e Deus a leva a ambientes que reconhecem o favor dele: o que importa não é se a vida saiu como planejada, mas se Deus ainda está com ela.",
+ "resumo": "Ele retoma a pregação da semana anterior sobre José. A túnica foi dada por Jacó, mas o sonho veio de Deus, e por isso o futuro não pode se apoiar no que o homem deu. Os irmãos leem o sonho pela cadeira de Jacó, que era pequena demais para José. Em Gênesis 39, no Egito, o texto diz que o Senhor estava com José, e foi um egípcio que percebeu isso. Daí ele tira que a pessoa precisa de ambientes que reconheçam o favor de Deus, que a familiaridade sem discernimento enfraquece a honra e que Deus apresenta pessoas estratégicas. Termina com a injustiça da prisão, o chamado à cura emocional e a pergunta se a igreja crê que Deus está com ela.",
+ "movimentos": [
+  {
+   "t": "00:01",
+   "titulo": "Hospital, cemitério e o lugar perigoso",
+   "ideia": "Com Eclesiastes 7:2, diz que um lugar de luto dá clareza do fim. Retoma que o lugar mais perigoso para o homem não é o fundo do poço, e sim aquele em que o sonho se realizou."
+  },
+  {
+   "t": "04:02",
+   "titulo": "Recapitulação de José",
+   "ideia": "Relê Gênesis 37:3-5: o presente do pai gerou um ambiente hostil, e mesmo assim José sonhou. Deus não depende de ambiente favorável para dar um grande sonho."
+  },
+  {
+   "t": "06:37",
+   "titulo": "A túnica e o sonho",
+   "ideia": "Os irmãos arrancam a túnica achando que o sonho estava ligado a ela. Quem deu a túnica foi Jacó, quem deu o sonho foi Deus, e por isso o futuro não se apoia no que o homem deu."
+  },
+  {
+   "t": "11:56",
+   "titulo": "A cadeira de Jacó",
+   "ideia": "Os irmãos interpretam o sonho no único mundo que conhecem e tentam afastar José da cadeira do pai. Para ele, a cadeira de Jacó é que era pequena para o que Deus pôs em José."
+  },
+  {
+   "t": "17:16",
+   "titulo": "O Senhor estava com José",
+   "ideia": "Em Gênesis 39, José vai ao Egito, um lugar que não estava nos planos dele, e o texto afirma que o Senhor estava com ele. A questão não é se a pessoa foi frustrada, é se Deus ainda está com ela."
+  },
+  {
+   "t": "19:53",
+   "titulo": "Quem percebe é o egípcio",
+   "ideia": "Foi o senhor egípcio que percebeu que Deus estava com José, o que os irmãos não reconheceram. Não adianta Deus estar com a pessoa se o ambiente não reconhece."
+  },
+  {
+   "t": "23:51",
+   "titulo": "Ambientes e familiaridade",
+   "ideia": "É preciso discernimento para saber onde permanecer e com quem andar. Com Mateus 13, mostra que a familiaridade sem discernimento é a maior inimiga da honra."
+  },
+  {
+   "t": "29:11",
+   "titulo": "Pessoas estratégicas",
+   "ideia": "Em Gênesis 39:4, José achou graça aos olhos de Potifar. Para ele, Deus leva ao novo nível fazendo pessoas estratégicas gostarem da pessoa, e a bênção está escondida na mão de alguém."
+  },
+  {
+   "t": "30:29",
+   "titulo": "Feridas que fecham",
+   "ideia": "Quem foi traído ou lesado e se fechou precisa de cura emocional para voltar a acreditar nas pessoas e se conectar com quem pode abrir o destino."
+  },
+  {
+   "t": "33:09",
+   "titulo": "Relacionamento e humildade",
+   "ideia": "Com Paulo, diz que é preciso olhar o próximo como superior. Quem faz isso entende que ele pode ser um canal de Deus para levá-lo a um novo nível."
+  },
+  {
+   "t": "35:50",
+   "titulo": "Injustiça e prisão",
+   "ideia": "José foi preso por uma mentira, mas Gênesis 39:21 diz que o Senhor estava com ele. Deus lhe deu graça diante do carcereiro, e nem toda prisão é consequência de um erro."
+  }
+ ],
+ "temas": [
+  "ambientes-e-relacionamentos",
+  "destino-e-direcao",
+  "sonhos-e-visao",
+  "perdao-e-restauracao",
+  "honra-e-lideranca",
+  "sofrimento-e-processo"
+ ],
+ "situacoes": [
+  {
+   "id": "deus-distante",
+   "t": "18:34",
+   "nota": "Se a vida não saiu como planejada, a questão não é a frustração, e sim se Deus ainda está com você."
+  },
+  {
+   "id": "amizades",
+   "t": "23:51",
+   "nota": "Peça discernimento sobre onde ficar e com quem andar, e Deus vai mexer no ciclo de relacionamento."
+  },
+  {
+   "id": "fim-de-ciclo",
+   "t": "27:51",
+   "nota": "Insistir em ficar onde não é reconhecido e andar com quem só compete é o que faz os anos passarem sem mudança."
+  },
+  {
+   "id": "rejeitado",
+   "t": "30:29",
+   "nota": "Quem foi traído e se fechou precisa de cura emocional para voltar a se conectar com pessoas que levam ao destino."
+  },
+  {
+   "id": "injustica",
+   "t": "35:50",
+   "nota": "José perdeu a liberdade por uma mentira, mas não o favor de Deus, e quem mente não muda o destino estabelecido."
+  },
+  {
+   "id": "cansado",
+   "t": "40:59",
+   "nota": "Se Deus está com você, o mundo todo pode estar contra, mas no final vai dar tudo certo."
+  }
+ ],
+ "personagens": [
+  "José",
+  "Jacó",
+  "Potifar",
+  "Jesus",
+  "Paulo",
+  "Salomão"
+ ],
+ "passagens": [
+  {
+   "ref": "Eclesiastes 7:2",
+   "t": "00:01",
+   "uso": "É melhor ir à casa onde há luto do que à do banquete."
+  },
+  {
+   "ref": "Gênesis 37:3-4",
+   "t": "04:02",
+   "uso": "A túnica dada por Jacó e o ódio dos irmãos."
+  },
+  {
+   "ref": "Gênesis 37:5-8",
+   "t": "09:17",
+   "uso": "O sonho de José e a interpretação dos irmãos."
+  },
+  {
+   "ref": "Gênesis 39:1-6",
+   "t": "17:16",
+   "uso": "Texto-base: José no Egito, o Senhor com ele e Potifar reconhecendo."
+  },
+  {
+   "ref": "Mateus 13:54-58",
+   "t": "25:10",
+   "uso": "Em Nazaré não conheceram quem Jesus era e ele fez poucas maravilhas."
+  },
+  {
+   "ref": "Gênesis 39:5",
+   "t": "27:51",
+   "uso": "O Senhor abençoou a casa do egípcio por amor a José."
+  },
+  {
+   "ref": "Filipenses 2:3",
+   "t": "33:09",
+   "uso": "Considerar o próximo superior a si mesmo."
+  },
+  {
+   "ref": "Gênesis 37:31-33",
+   "t": "34:30",
+   "uso": "A túnica manchada com sangue de cabrito leva o pai a crer que José morreu."
+  },
+  {
+   "ref": "Gênesis 39:14-20",
+   "t": "35:50",
+   "uso": "A acusação falsa que leva José à prisão."
+  },
+  {
+   "ref": "Gênesis 39:21",
+   "t": "35:50",
+   "uso": "Na prisão, o Senhor estava com José e lhe deu graça."
+  }
+ ],
+ "achados": [
+  {
+   "t": "06:37",
+   "ref": null,
+   "observacao": "Os irmãos arrancam a túnica porque acham que os sonhos de José estão ligados a ela.",
+   "conclusao": "Jacó deu a túnica, mas Deus deu o sonho: o homem pode tirar o que deu, não o que Deus colocou dentro da pessoa."
+  },
+  {
+   "t": "13:15",
+   "ref": "Gênesis 37:8",
+   "observacao": "Os irmãos veem a cadeira de Jacó como a maior que conhecem e tentam afastar José dela.",
+   "conclusao": "José não deixou de merecer a cadeira: ela era pequena demais para o que Deus pôs nele."
+  },
+  {
+   "t": "18:34",
+   "ref": "Gênesis 39:2",
+   "observacao": "José vai ao Egito, lugar que não queria, e mesmo assim está escrito que o Senhor estava com ele.",
+   "conclusao": "A questão não é se a pessoa foi frustrada, é se Deus ainda está com ela."
+  },
+  {
+   "t": "19:53",
+   "ref": "Gênesis 39:3",
+   "observacao": "Quem percebe que o Senhor estava com José é Potifar, um egípcio.",
+   "conclusao": "Alguém distante da fé viu o que a família de José não reconheceu."
+  },
+  {
+   "t": "21:13",
+   "ref": "Gênesis 39:3",
+   "observacao": "Na casa do pai não há relato de que as coisas prosperavam, embora Deus estivesse com José.",
+   "conclusao": "Não adianta só Deus estar com a pessoa se o ambiente em que ela está não reconhece isso."
+  },
+  {
+   "t": "26:29",
+   "ref": "Mateus 13:58",
+   "observacao": "Em Nazaré sabiam de onde Jesus vinha, e o texto diz que ele fez poucas maravilhas por causa da incredulidade deles.",
+   "conclusao": "Há quem saiba de onde você veio e não tenha ideia para onde Deus quer levar você."
+  },
+  {
+   "t": "29:11",
+   "ref": "Gênesis 39:4",
+   "observacao": "Está escrito que José achou graça aos olhos de Potifar.",
+   "conclusao": "Quando Deus leva a pessoa a um novo nível, ele não dá coisas: faz pessoas estratégicas gostarem dela."
+  },
+  {
+   "t": "37:07",
+   "ref": "Gênesis 39:21",
+   "observacao": "Preso por uma mentira, José recebe a benignidade de Deus e a graça aos olhos do carcereiro-mor.",
+   "conclusao": "Perdeu a liberdade, mas não o favor de Deus, e a benignidade de Deus é a validação diante das pessoas."
+  }
+ ],
+ "frases": [
+  {
+   "t": "06:37",
+   "texto": "Quem deu a túnica foi Jacó. Mas quem deu o sonho foi Deus.",
+   "destaque": false
+  },
+  {
+   "t": "08:00",
+   "texto": "É melhor ter um sonho do que ter dinheiro.",
+   "destaque": false
+  },
+  {
+   "t": "09:17",
+   "texto": "Perca o que tiver que perder. Só não perca o que Deus colocou dentro de você.",
+   "destaque": true
+  },
+  {
+   "t": "13:15",
+   "texto": "Era a cadeira de Jacó que era muito pequena para o que Deus tinha colocado dentro de José.",
+   "destaque": true
+  },
+  {
+   "t": "13:15",
+   "texto": "Você vive se diminuindo para tentar caber, se encaixar em lugares que não tem estrutura pro teu propósito.",
+   "destaque": false
+  },
+  {
+   "t": "18:34",
+   "texto": "A questão é se Deus ainda tá com você.",
+   "destaque": false
+  },
+  {
+   "t": "21:13",
+   "texto": "Não adianta só Deus estar com você se o ambiente que você está não reconhece isso.",
+   "destaque": false
+  },
+  {
+   "t": "23:51",
+   "texto": "Você precisa de discernimento para saber os ambientes que você vai permanecer e as pessoas que você vai andar.",
+   "destaque": true
+  },
+  {
+   "t": "25:10",
+   "texto": "A familiaridade sem discernimento se torna a maior inimiga da honra.",
+   "destaque": false
+  },
+  {
+   "t": "26:29",
+   "texto": "Tem gente que sabe de onde você veio, mas não tem ideia para onde Deus quer te levar.",
+   "destaque": false
+  },
+  {
+   "t": "27:51",
+   "texto": "Nem Jesus deu certo aonde não foi reconhecido.",
+   "destaque": true
+  },
+  {
+   "t": "29:11",
+   "texto": "Toda vez que Deus quer te levar para um novo nível, Deus não te dá coisas. Deus faz com que pessoas estratégicas gostem de você.",
+   "destaque": true
+  },
+  {
+   "t": "29:11",
+   "texto": "A bênção de Deus tá escondida na mão de alguém.",
+   "destaque": true
+  },
+  {
+   "t": "30:29",
+   "texto": "Não permita que as feridas te impeça de se conectar com pessoas que podem te levar pro teu destino.",
+   "destaque": false
+  },
+  {
+   "t": "35:50",
+   "texto": "Pegaram uma verdade, mancharam com mentira e agora a mentira parece que é verdade.",
+   "destaque": false
+  },
+  {
+   "t": "37:07",
+   "texto": "Nem toda prisão é consequência de um erro. Algumas são parte do caminho do seu destino.",
+   "destaque": false
+  }
+ ],
+ "historias": [
+  {
+   "t": "00:01",
+   "tipo": "testemunho",
+   "titulo": "Hospital e cemitério",
+   "resumo": "Diz que não gosta de ir a hospital nem a cemitério porque ali percebe que vai morrer, e usa isso com Eclesiastes 7:2 para falar do lugar perigoso do sonho realizado."
+  },
+  {
+   "t": "25:10",
+   "tipo": "analogia",
+   "titulo": "O amigo e a familiaridade",
+   "resumo": "Usa a amizade com um irmão da equipe como exemplo: se a familiaridade o impedisse de reconhecer o favor de Deus na vida do amigo, acabava tudo."
+  }
+ ],
+ "aplicacoes": [
+  "Apoiar o futuro no que Deus colocou dentro da pessoa, e não no que o homem deu.",
+  "Parar de se diminuir para caber em lugares sem estrutura para o propósito.",
+  "Pedir discernimento para saber em quais ambientes ficar e com quais pessoas andar.",
+  "Entregar a Deus as feridas para voltar a se conectar com as pessoas.",
+  "Olhar o próximo como superior e vê-lo como um canal de Deus para o novo nível."
+ ],
+ "apelo": {
+  "t": "31:48",
+  "tipo": "cura",
+  "resumo": "Chama quem foi traído e se fechou para ir ao altar da cura. Perto do fim, ora pela cura das emoções, profetiza novas conexões e pergunta se a igreja crê que o Senhor está com ela."
+ },
+ "cuidados": [
+  {
+   "t": "27:51",
+   "tipo": "doutrina",
+   "nota": "Diz que nem Jesus deu certo onde não foi reconhecido. Mateus 13:58 diz que ele fez poucas obras por causa da incredulidade deles: a leitura de dar certo é dele."
+  }
+ ],
+ "qualidade": {
+  "legenda": "media",
+  "obs": "Trechos cantados e falas em eco da equipe entram no meio da fala, sobretudo de 14:35 a 18:34 e de 30:29 a 34:30."
+ }
+}

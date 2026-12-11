@@ -1,0 +1,98 @@
+{
+ "video_id": "VuLhPnHZ_4o",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "44:19",
+ "fora_do_ensino": [
+  {"ini": "38:09", "fim": "42:56", "tipo": "louvor"},
+  {"ini": "44:19", "fim": "48:17", "tipo": "louvor"},
+  {"ini": "48:17", "fim": "50:56", "tipo": "aviso"}
+ ],
+ "texto_base": ["1 Samuel 17:17-25"],
+ "tese": "O serviço é o caminho para o destino: Davi, ungido rei, encontra a maior oportunidade da vida ao levar comida aos irmãos, e Deus derruba o gigante, enquanto a pessoa só precisa fazer a sua parte.",
+ "resumo": "Ele parte do significado de 'obrigado' e afirma que quem serve cria pontes, memórias e influência, e que servir é estratégia de reino. Conclui 1 Samuel 17: Golias sobe do vale a cada dia em que ninguém o enfrenta, e Davi, ungido rei, é mandado pelo pai a levar pão e queijo aos irmãos. Ali ouve a recompensa por quem matar o gigante. Liga isso ao primeiro milagre de Jesus, em que as talhas cheias até a boca mostram que só vê a transformação quem serve. Com Davi, ensina a escolher as guerras, a evitar a hostilidade do irmão mais velho, a desconfiar do conselho de quem nunca venceu gigantes e a separar a parte do homem, jogar a pedra, da parte de Deus, derrubar o gigante.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O significado de obrigado", "ideia": "Dizer obrigado é dizer 'eu me sinto obrigado a retribuir'. Quem ajuda deixa o outro em dívida, e por isso servir cria pontes, memórias e influência."},
+  {"t": "02:35", "titulo": "Servir é controle de atmosfera", "ideia": "No restaurante, quem controla a experiência é o garçom. No trabalho, quem faz mais do que foi contratado para fazer cresce mais rápido. Rebeca serve o servo de Abraão e dez camelos sem que ninguém peça."},
+  {"t": "06:35", "titulo": "O gigante no vale", "ideia": "Em 1 Samuel 17, os dois exércitos estão em montes e Golias desafia Israel por 40 dias. Não há registro bíblico de Golias vencendo batalha: ele vence no grito."},
+  {"t": "09:10", "titulo": "O gigante que sobe", "ideia": "No primeiro dia Golias está no vale, e com os dias ele vai subindo. Inimigo adiado só cresce, seja no casamento ou em qualquer área."},
+  {"t": "10:30", "titulo": "Davi vai servir", "ideia": "Davi, ungido a rei, é mandado levar comida aos irmãos e vai. Deus esconde as maiores oportunidades da vida no serviço."},
+  {"t": "13:08", "titulo": "O gigante como validação", "ideia": "Davi foi ungido a rei, mas o povo não sabia. Golias é o meio pelo qual Deus o coloca no trono diante de todos."},
+  {"t": "15:44", "titulo": "As talhas cheias", "ideia": "No primeiro milagre de Jesus, a proporção da água seria a proporção do milagre. O vinho surge no caminho, e quem serve vê a transformação."},
+  {"t": "18:21", "titulo": "O que só vê quem serve", "ideia": "O moço de Elias é quem vê a nuvem do tamanho da mão. Ele homenageia os voluntários e convida quem quer servir a procurá-los."},
+  {"t": "23:36", "titulo": "Risco e recompensa", "ideia": "Davi pede que repitam a recompensa e calcula se vale a guerra. A pessoa deve parar de entrar em guerras que não a levam ao destino."},
+  {"t": "26:17", "titulo": "A guerra do irmão mais velho", "ideia": "Eliabe se irrita com Davi, não com Golias. Há guerra que é só de um lado, e Davi se desvia dela em vez de revidar. A pedra não é contra o irmão."},
+  {"t": "30:09", "titulo": "O conselho de Saul", "ideia": "Saul, que nunca venceu gigante nenhum, diz que Davi não poderá ir. Quem nunca venceu o gigante acha o gigante invencível, e por isso não se pede conselho a qualquer um."},
+  {"t": "35:27", "titulo": "Quem derruba o gigante", "ideia": "Ele lê o verso 49 e nota que Golias caiu de rosto, não para trás. Conclui que Davi jogou a pedra e Deus derrubou o gigante: cada um faz a sua parte."}
+ ],
+ "temas": ["servico-e-trabalho", "destino-e-direcao", "batalha-espiritual", "ambientes-e-relacionamentos", "responsabilidade-e-carater"],
+ "situacoes": [
+  {"id": "servir", "t": "19:41", "nota": "Quem quer servir na igreja deve procurar um voluntário ao fim do culto e pedir para entrar no time."},
+  {"id": "gigante", "t": "36:46", "nota": "Faz a sua parte, que é jogar a pedra: quem derruba o gigante é Deus."},
+  {"id": "criticas", "t": "27:34", "nota": "Não tem problema as pessoas não gostarem de você, mas não se torne tão mal quanto elas."},
+  {"id": "decisao", "t": "23:36", "nota": "Antes de entrar numa guerra, calcular se ela leva ao destino. Se não leva, não entra."}
+ ],
+ "personagens": ["Davi", "Golias", "Jessé", "Eliabe", "Saul", "Rebeca", "Eliezer", "Jesus", "Elias"],
+ "passagens": [
+  {"ref": "1 Samuel 17:3", "t": "06:35", "uso": "Os filisteus de um lado, Israel do outro, e o vale entre eles."},
+  {"ref": "1 Samuel 17:8", "t": "06:35", "uso": "Golias desafia Israel a mandar um homem que desça a ele."},
+  {"ref": "1 Samuel 17:25", "t": "09:10", "uso": "Os homens de Israel veem que Golias subiu."},
+  {"ref": "1 Samuel 16:13", "t": "10:30", "uso": "Davi já tinha sido ungido a rei na casa do pai."},
+  {"ref": "1 Samuel 17:17", "t": "10:30", "uso": "Jessé manda Davi levar grão e pães aos irmãos."},
+  {"ref": "Gênesis 24", "t": "03:55", "uso": "Rebeca serve o servo de Abraão e dez camelos sem que peçam."},
+  {"ref": "João 2:1-11", "t": "15:44", "uso": "O primeiro milagre: as talhas enchidas e a água virando vinho."},
+  {"ref": "1 Reis 18:43-44", "t": "18:21", "uso": "O moço de Elias vê a nuvem do tamanho da mão."},
+  {"ref": "1 Samuel 17:26", "t": "23:36", "uso": "Davi pergunta de novo o que farão a quem ferir o filisteu."},
+  {"ref": "1 Samuel 17:28", "t": "26:17", "uso": "A ira de Eliabe se acende contra Davi."},
+  {"ref": "1 Samuel 17:30", "t": "28:52", "uso": "Davi se desvia do irmão e pergunta a outro."},
+  {"ref": "1 Samuel 17:33", "t": "30:09", "uso": "Saul diz que Davi não poderá ir contra o filisteu."},
+  {"ref": "1 Samuel 17:49", "t": "35:27", "uso": "Davi atira a pedra e Golias cai de rosto em terra."}
+ ],
+ "achados": [
+  {"t": "09:10", "ref": "1 Samuel 17:25", "observacao": "No verso 8 Golias está embaixo, no vale. No verso 25 os homens dizem que ele subiu. Com os dias sem ninguém o enfrentar, ele foi subindo.", "conclusao": "Tem inimigo que não se pode deixar para enfrentar depois, porque ele só cresce."},
+  {"t": "10:30", "ref": "1 Samuel 17:17", "observacao": "Davi já tinha sido ungido a rei e mesmo assim o pai o manda levar comida aos irmãos no campo de batalha. Ele poderia ter recusado, mas se disponibilizou e foi.", "conclusao": "Deus esconde as maiores oportunidades da vida no serviço."},
+  {"t": "13:08", "ref": null, "observacao": "Davi foi ungido a rei, mas o povo não sabia. Antes de vencer Golias ele não tinha seguidor, e Deus precisava de uma validação pública para colocá-lo no trono.", "conclusao": "Aquilo que parece uma luta invencível pode ser o meio de Deus para a pessoa acessar o destino."},
+  {"t": "15:44", "ref": "João 2:7", "observacao": "Jesus manda encher as talhas até a boca. Ele diz que a proporção da água seria a proporção do milagre, e que a talha de pedra fica mais pesada quanto mais cheia.", "conclusao": "Quem não quer encher não quer assumir o peso da responsabilidade, e a água virou vinho no caminho, vista por quem serviu."},
+  {"t": "18:21", "ref": "1 Reis 18:44", "observacao": "Elias manda o moço subir sete vezes e é o moço, o servo, quem vê a nuvem do tamanho da mão de um homem. O rei e a nação não viram.", "conclusao": "Tem coisas que Deus reserva só para quem serve."},
+  {"t": "23:36", "ref": "1 Samuel 17:26", "observacao": "Davi já tinha ouvido a recompensa e mesmo assim pede que repitam. Ele calcula risco e recompensa antes de entrar na guerra.", "conclusao": "Davi não entra em guerra que não vale a pena, e a pessoa deve parar de entrar em guerras que não a levam ao destino."},
+  {"t": "30:09", "ref": "1 Samuel 17:33", "observacao": "Saul, que devia incentivar quem pode salvar a nação, diz que Davi não poderá ir. Ele nunca venceu gigante algum.", "conclusao": "Quem nunca venceu o gigante vai querer que você acredite que os gigantes são invencíveis, então não se deve ouvir qualquer um como mentor."},
+  {"t": "36:46", "ref": "1 Samuel 17:49", "observacao": "A pedra bateu na testa, e quem leva um impacto frontal cai para trás. O texto diz que Golias caiu de rosto em terra.", "conclusao": "Ele conclui que não foi a pedrada que derrubou Golias: Davi jogou a pedra e Deus derrubou o gigante."}
+ ],
+ "frases": [
+  {"t": "01:17", "texto": "Quem serve cria pontes, quem serve cria memórias, quem serve gera dívida emocional e quem serve constrói influência.", "destaque": false},
+  {"t": "05:14", "texto": "Um funcionário que faz só aquilo que ele foi contratado para fazer, esse cara pode ser substituído. Agora, um funcionário que faz mais do que ele foi contratado para fazer, ele se torna na empresa insubstituível.", "destaque": false},
+  {"t": "09:10", "texto": "Tem inimigos que você não pode deixar para enfrentar depois, porque senão ele só cresce.", "destaque": true},
+  {"t": "11:52", "texto": "Deus esconde as maiores oportunidades da sua vida no serviço.", "destaque": true},
+  {"t": "13:08", "texto": "Às vezes aquilo que a gente considera uma luta muito grande, na verdade é o meio pelo qual Deus quer nos colocar no trono.", "destaque": true},
+  {"t": "14:27", "texto": "O problema é que todo mundo quer ser servido, mas nem todos querem servir.", "destaque": false},
+  {"t": "17:02", "texto": "Tem gente que não tá querendo encher porque não tá querendo assumir o peso da responsabilidade.", "destaque": false},
+  {"t": "19:41", "texto": "Pessoas que entenderam que servir é melhor que ser servido.", "destaque": false},
+  {"t": "23:36", "texto": "Davi não entra em guerra que não vale a pena.", "destaque": false},
+  {"t": "24:53", "texto": "Se não te leva pro teu destino, não entra.", "destaque": false},
+  {"t": "27:34", "texto": "Não tem problema as pessoas não gostarem de você. O problema é quando você, por causa da maldade delas, se torna tão mal quanto elas.", "destaque": false},
+  {"t": "28:52", "texto": "O problema é que hoje em dia as pessoas estão alimentando o gigante e usando a pedra contra os irmãos.", "destaque": true},
+  {"t": "31:30", "texto": "Quem nunca venceu o gigante vai querer que você acredite que os gigantes são invencíveis.", "destaque": false},
+  {"t": "36:46", "texto": "Não foi a pedrada que derrubou Golias.", "destaque": true},
+  {"t": "36:46", "texto": "Faz o que você pode, porque aquilo que você não pode, assim diz o Senhor, eu farei por você.", "destaque": true},
+  {"t": "42:56", "texto": "Deus não vai fazer aquilo que é a sua parte.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "02:35", "tipo": "analogia", "titulo": "O garçom que controla a experiência", "resumo": "No restaurante, o que marca não é só a comida, mas o atendimento. Quem tem mais poder é o garçom, que controla a experiência, e não o empresário servido."},
+  {"t": "10:30", "tipo": "humor", "titulo": "Davi no iFood", "resumo": "Brinca que Davi, ungido a rei, virou entregador de aplicativo com pães e queijo, e que ele poderia ter recusado a tarefa."},
+  {"t": "31:30", "tipo": "analogia", "titulo": "O conselho de quem se divorciou dez vezes", "resumo": "Alguém que se casou dez vezes dificilmente dirá que família é bênção. Por isso não se pega conselho em área onde a pessoa nunca venceu o gigante."}
+ ],
+ "aplicacoes": [
+  "Procurar um voluntário da igreja e pedir para entrar no time de serviço.",
+  "Enfrentar hoje o gigante que se vem adiando, porque ele só cresce.",
+  "Encher as talhas até a boca, assumindo o peso da responsabilidade.",
+  "Escolher as guerras pelo destino e nunca usar a pedra contra o irmão.",
+  "Fazer a própria parte, jogar a pedra, e deixar com Deus derrubar o gigante."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "15:44", "tipo": "doutrina", "nota": "Afirma que a proporção da água seria a proporção do milagre e que a talha mais cheia fica mais pesada. O texto só diz que encheram as talhas até em cima: o resto é leitura dele."},
+  {"t": "36:46", "tipo": "doutrina", "nota": "Conclui que não foi a pedrada que derrubou Golias, porque ele caiu de rosto. O verso 49 também diz que a pedra se cravou na testa: é leitura dele, não consenso."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Trechos cantados entram na fala a partir de 38:09, e nomes e vocativos da plateia aparecem trocados ao longo do texto."}
+}

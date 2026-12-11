@@ -1,0 +1,101 @@
+{
+ "video_id": "fp2vmZN-EXE",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "40:16",
+ "fim_ensino": "1:44:06",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "34:58", "tipo": "louvor"},
+  {"ini": "34:58", "fim": "40:16", "tipo": "aviso"},
+  {"ini": "54:44", "fim": "58:43", "tipo": "oferta"}
+ ],
+ "texto_base": ["2 Samuel 11"],
+ "tese": "Ninguém cai de repente: Davi começou a cair ao ficar na cama quando devia estar na guerra, e antes de toda queda o mundo espiritual emite sinais. O problema não é cair, é ficar no chão.",
+ "resumo": "A primeira parte é uma ministração sobre generosidade a partir de Lucas 5: Pedro empresta o barco para Jesus pregar, e o texto diz que ele colheu, não que pescou, porque o barco virou semente. Um testemunho do tênis ganho de presente fecha esse bloco com o dinheiro a serviço do propósito. A mensagem principal, sobre eliminar as distrações, vem de 2 Samuel 11. Ele mostra Saul rejeitado cedo e Davi já escolhido antes do ventre, e pergunta como um homem de guerra perdeu a vontade de ir à guerra. A queda de Davi começa ao ficar na cama, não ao deitar com Bate-Seba. Seguem a mentira que pede outras mentiras, a conta que chega pela voz de Natã e o convite a abrir o jogo com Deus e levantar do chão.",
+ "movimentos": [
+  {"t": "40:16", "titulo": "O barco de Pedro", "ideia": "Em Lucas 5, Pedro empresta o barco só para Jesus pregar, sem imaginar a pesca. O barco virou uma plataforma para o reino ser anunciado."},
+  {"t": "46:50", "titulo": "Colheram, não pescaram", "ideia": "O texto diz que eles colheram. Para ele, o barco foi a semente: quem disponibiliza seus recursos para o reino se prepara para colher onde ninguém nunca colheu."},
+  {"t": "50:47", "titulo": "O tênis e o propósito do dinheiro", "ideia": "Conta o tênis que ganhou depois de presentear três meninos e por que não o vendeu. Diz que quem é generoso vive milagres e que dinheiro sem propósito só estraga."},
+  {"t": "58:43", "titulo": "A palavra do dia e o tempo dos reis", "ideia": "Anuncia a mensagem sobre eliminar as distrações e abre 2 Samuel 11: era o tempo em que os reis saíam à guerra, e Davi não foi."},
+  {"t": "1:09:20", "titulo": "Saul rejeitado, Davi já escolhido", "ideia": "Por um cálculo com Atos 13:21 e 2 Samuel 5:4, conclui que Deus já tinha escolhido Davi antes do ventre. A pessoa não nasceu e depois foi escolhida: foi escolhida e por isso nasceu."},
+  {"t": "1:13:25", "titulo": "O guerreiro que fica em casa", "ideia": "Davi sempre amou guerra, lutou com leão e urso e enfrentou o filisteu. Por que justo naquele dia perdeu a vontade de ir?"},
+  {"t": "1:17:22", "titulo": "Cai na cama, não ao deitar", "ideia": "O início da queda foi ficar deitado na hora de ir à guerra. Ninguém cai por fora sem antes cair por dentro, e o pecado vai sendo gerado aos poucos, como diz Tiago."},
+  {"t": "1:22:44", "titulo": "Os sinais do mundo espiritual", "ideia": "Como o corpo manda sintomas, o espírito também. Perder a vontade de orar, de ler a Bíblia ou de ir à igreja são sintomas que não devem ser rejeitados."},
+  {"t": "1:26:45", "titulo": "A distração depois da vitória e a mentira", "ideia": "O diabo não conseguiu destruir Davi e então o distraiu quando ele se sentiu forte. Para esconder o erro, Davi manipula Urias e acaba mandando matá-lo."},
+  {"t": "1:33:22", "titulo": "A conta chega", "ideia": "O pecado é como cartão de crédito parcelado: a alegria vem agora, a fatura depois. Natã aparece com uma história e Davi sentencia a si mesmo."},
+  {"t": "1:38:42", "titulo": "Abra o jogo com Deus", "ideia": "Em 2 Samuel 12, Deus diz que daria mais se Davi tivesse sido sincero. Quem confessa fraqueza não chega a confessar pecado."},
+  {"t": "1:40:06", "titulo": "Saul, Davi e o chão", "ideia": "Compara os dois reis: Saul feriu a autoridade e temia perder o trono, Davi feriu a santidade e pediu para não perder a presença. O problema não é cair, é ficar no chão."}
+ ],
+ "temas": ["pecado-e-arrependimento", "responsabilidade-e-carater", "identidade-e-escolha", "dinheiro-e-generosidade", "provisao-e-abundancia"],
+ "situacoes": [
+  {"id": "bom-momento", "t": "1:26:45", "nota": "Quando a pessoa se sente forte e vence do lado de fora é que vêm as distrações."},
+  {"id": "tentacao", "t": "1:20:03", "nota": "O plano de queda do diabo pode ser de longo prazo e passar despercebido."},
+  {"id": "afastado", "t": "1:25:24", "nota": "Perder a vontade de orar, jejuar, ler a Bíblia ou ir à igreja são sinais a observar, não a ignorar."},
+  {"id": "errei", "t": "1:42:46", "nota": "Todos pecaram, mas uns ficam no chão e outros entendem que aquele não é o lugar deles e se levantam."},
+  {"id": "sem-valor", "t": "1:09:20", "nota": "A pessoa não é um erro: Deus a escolheu antes do ventre."},
+  {"id": "sem-recursos", "t": "1:06:42", "nota": "Deus não espera a necessidade surgir para preparar a provisão."}
+ ],
+ "personagens": ["Davi", "Saul", "Bate-Seba", "Urias", "Natã", "Joabe", "Jessé", "Pedro", "Jesus", "Adão"],
+ "passagens": [
+  {"ref": "Lucas 5:1-6", "t": "40:16", "uso": "O barco de Pedro emprestado a Jesus e a pesca que rompia a rede."},
+  {"ref": "Provérbios 11:24", "t": "49:29", "uso": "Quem retém o que é para dar cai na pobreza."},
+  {"ref": "2 Samuel 11", "t": "1:00:01", "uso": "Texto-base: a queda de Davi no tempo em que os reis saem à guerra."},
+  {"ref": "Atos 13:21", "t": "1:02:42", "uso": "Paulo diz que o reinado de Saul durou quarenta anos."},
+  {"ref": "2 Samuel 5:4", "t": "1:03:59", "uso": "Davi tinha trinta anos quando começou a reinar."},
+  {"ref": "1 Samuel 13:14", "t": "1:05:21", "uso": "Deus já tem buscado um homem segundo o seu coração."},
+  {"ref": "Salmos 139:16", "t": "1:12:06", "uso": "Os dias de Davi foram escritos antes de existirem."},
+  {"ref": "1 Samuel 16:18", "t": "1:13:25", "uso": "O currículo de Davi: toca bem, é animoso, homem de guerra."},
+  {"ref": "2 Samuel 11:2", "t": "1:16:01", "uso": "Numa tarde Davi se levantou do leito e viu uma mulher do terraço."},
+  {"ref": "Tiago 1:15", "t": "1:18:41", "uso": "O pecado é concebido e gerado aos poucos, como uma gestação."},
+  {"ref": "Gênesis 3", "t": "1:18:41", "uso": "Pergunta se Adão caiu ao comer ou ao duvidar do que Deus disse."},
+  {"ref": "2 Samuel 11:11", "t": "1:29:27", "uso": "A lealdade de Urias, que se recusa a ir para casa."},
+  {"ref": "2 Samuel 12:7-8", "t": "1:37:19", "uso": "Natã aponta o pecado e Deus diz que teria dado mais."},
+  {"ref": "Salmos 51:11-17", "t": "1:42:46", "uso": "Davi pede que não lhe tirem a presença do Espírito, com coração quebrantado."}
+ ],
+ "achados": [
+  {"t": "46:50", "ref": "Lucas 5:6", "observacao": "O texto diz que eles colheram uma grande quantidade de peixes, e não que pescaram. Pedro não emprestou o barco para fazer pesca, mas para o reino ser anunciado.", "conclusao": "O barco foi a semente: quem disponibiliza os recursos para o reino se prepara para colher onde ninguém nunca colheu."},
+  {"t": "1:00:01", "ref": "2 Samuel 11:1", "observacao": "O versículo fala do tempo em que os reis saem à guerra. Segundo ele, nos textos originais é a primavera, a estação que os reis esperavam.", "conclusao": "Davi era o rei, era o tempo certo e ele não foi. A queda começa na responsabilidade negligenciada."},
+  {"t": "1:02:42", "ref": "Atos 13:21", "observacao": "Paulo diz que Saul reinou quarenta anos, mas Saul foi rejeitado no início do segundo ano do reinado (1 Samuel 13).", "conclusao": "Saul passou cerca de trinta e nove anos no trono já rejeitado, e todos ainda o chamavam de rei."},
+  {"t": "1:05:21", "ref": "1 Samuel 13:14", "observacao": "Samuel diz que Deus 'já tem buscado' um homem segundo o seu coração. Pelo cálculo dele, Davi nem tinha nascido quando Saul foi rejeitado.", "conclusao": "Deus escolheu Davi antes do ventre e prepara a provisão antes de a necessidade surgir."},
+  {"t": "1:17:22", "ref": "2 Samuel 11:2", "observacao": "Davi se levantou do seu leito numa tarde: ele estava deitado no horário em que deveria estar na guerra.", "conclusao": "Davi não cai quando vai para a cama com Bate-Seba, cai quando fica na cama. A queda de fora já tinha acontecido por dentro."},
+  {"t": "1:29:27", "ref": "2 Samuel 11:11", "observacao": "Urias recusa ir para casa porque seus companheiros estão em risco, e carrega sem abrir a carta com a própria sentença de morte.", "conclusao": "Para sustentar uma vida de mentira é preciso criar outras mentiras, e Davi comete adultério e homicídio tentando consertar o erro."},
+  {"t": "1:37:19", "ref": "2 Samuel 12:7-8", "observacao": "Deus lembra que ungiu e livrou Davi, e diz que bastava ele ter falado: teria dado mais.", "conclusao": "Deus quer sinceridade. Quem confessa fraqueza e tentação evita chegar a ter de confessar pecado."},
+  {"t": "1:41:26", "ref": "Salmos 51:11", "observacao": "Saul temia perder o trono e a coroa. Davi, ao errar, disse que Deus podia tirar a coroa, mas não a presença do Espírito.", "conclusao": "O pecado de Saul feriu a autoridade de Deus e o de Davi feriu a santidade, mas Davi não ficou no chão."}
+ ],
+ "frases": [
+  {"t": "44:12", "texto": "O barco de Pedro virou uma plataforma para que o reino de Deus fosse anunciado entre os homens.", "destaque": true},
+  {"t": "53:23", "texto": "Quem é generoso vive milagres extraordinários.", "destaque": false},
+  {"t": "1:09:20", "texto": "O mistério é antes do ventre.", "destaque": false},
+  {"t": "1:09:20", "texto": "Deus não te escolheu porque você nasceu, você nasceu porque Deus te escolheu.", "destaque": true},
+  {"t": "1:17:22", "texto": "Davi não cai quando vai pra cama. Davi cai quando fica na cama.", "destaque": true},
+  {"t": "1:17:22", "texto": "Davi só cai do lado de fora porque já tinha acontecido uma queda do lado de dentro.", "destaque": false},
+  {"t": "1:22:44", "texto": "Antes de toda a queda o mundo espiritual vai emitir sinais.", "destaque": true},
+  {"t": "1:25:24", "texto": "Não se acostume com as anormalidades, toda anomalia precisa ser observada.", "destaque": false},
+  {"t": "1:26:45", "texto": "Davi, eu não consigo te destruir, mas eu vou te distrair.", "destaque": false},
+  {"t": "1:26:45", "texto": "Davi vence do lado de fora e é derrubado do lado de dentro.", "destaque": false},
+  {"t": "1:30:46", "texto": "Sabe qual o problema de viver uma vida mentirosa é que para você tentar sustentar ela você vai ter que criar várias outras mentiras.", "destaque": false},
+  {"t": "1:33:22", "texto": "Uma hora conta chega. O pecado é igual cartão de crédito.", "destaque": false},
+  {"t": "1:38:42", "texto": "Quem confessa fraqueza não confessa pecado. Quem confessa tentação dificilmente vai confessar pecado.", "destaque": true},
+  {"t": "1:41:26", "texto": "Davi pecou contra a santidade, Saul pecou contra autoridade.", "destaque": true},
+  {"t": "1:42:46", "texto": "O problema não é você cair, o problema é você ficar no chão.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "49:29", "tipo": "testemunho", "titulo": "O tênis do shopping", "resumo": "Comprou lanche, ingresso de cinema e tênis para três jovens que o abordaram. Tempos depois um amigo lhe deu um tênis de colecionador caríssimo. Recusou ofertas altas para vender, nunca o usou e o deu de presente."},
+  {"t": "1:24:04", "tipo": "analogia", "titulo": "Os sintomas do corpo", "resumo": "Febre, dor de garganta e dor de cabeça frequente são sinais do corpo que levam ao médico. Rejeitar os sintomas faz o mal crescer, e o mesmo vale no mundo espiritual."},
+  {"t": "1:33:22", "tipo": "analogia", "titulo": "O pecado como cartão de crédito", "resumo": "Quem compra e parcela sente alegria na compra, mas a fatura chega. A dinâmica do pecado é a mesma: a alegria vem primeiro e a conta depois."},
+  {"t": "1:40:06", "tipo": "ilustracao", "titulo": "O júri popular de Saul e Davi", "resumo": "Põe os dois reis como réus e pergunta quem seria absolvido: o que poupou um rei ou o que planejou a morte do amigo. A resposta humana inverte a de Deus, que olha o que cada um fez depois de errar."}
+ ],
+ "aplicacoes": [
+  "Cumprir as responsabilidades do reino na hora certa e não negligenciá-las.",
+  "Observar os sinais espirituais, como a perda da vontade de orar ou de ir à igreja, e procurar ajuda.",
+  "Abrir o jogo com Deus sobre a área em que o diabo tenta derrubar, antes de a queda chegar a público.",
+  "Levantar-se do chão depois de cair e escolher a presença de Deus."
+ ],
+ "apelo": {"t": "1:44:06", "tipo": "decisao", "resumo": "Diz que não veio trazer peso, mas mostrar que Deus quer dar força para vencer o pecado e levantar do chão, e convida a escolher a presença de Deus."},
+ "cuidados": [
+  {"t": "1:01:20", "tipo": "original", "nota": "Afirma que nos textos originais está escrito 'na primavera' como a estação em que os reis saíam à guerra. Conferir no original antes de citar."},
+  {"t": "1:03:59", "tipo": "fato", "nota": "Conclui que Saul ficou cerca de 39 anos no trono já rejeitado e que Davi nem tinha nascido na rejeição. É um cálculo dele a partir de Atos 13:21, não dito assim no texto."},
+  {"t": "1:13:25", "tipo": "legenda", "nota": "A referência dita como 'primeira Samuel 161' provavelmente é 1 Samuel 16:18, pelo conteúdo do versículo."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Mais de meia hora de louvor e avisos com canto misturado, e a fala do ensino traz nomes e referências deformados pela legenda."}
+}

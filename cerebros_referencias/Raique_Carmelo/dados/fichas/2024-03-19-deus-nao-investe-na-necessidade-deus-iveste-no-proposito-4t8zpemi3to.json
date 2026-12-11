@@ -1,0 +1,95 @@
+{
+ "video_id": "4T8zpemi3To",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "42:44",
+ "fora_do_ensino": [
+  {"ini": "17:29", "fim": "18:49", "tipo": "louvor"},
+  {"ini": "37:25", "fim": "38:43", "tipo": "louvor"}
+ ],
+ "texto_base": ["Êxodo 2:1-9"],
+ "tese": "Deus não investe em necessidade, investe em propósito: Moisés foi livrado da morte e posto no palácio por causa de uma nação, e todo projeto que vem de Deus precisa tocar a vida de outras pessoas.",
+ "resumo": "Ele parte do decreto do faraó contra os meninos hebreus e mostra que o crescimento do povo vinha de uma palavra de Deus, não do número de homens. O nascimento de Moisés parece um problema, mas é a resposta. A mãe esconde o menino, e ele mostra que projeto de Deus até escondido cresce, que as servas junto ao rio não viram o cesto porque quem tinha de ver era Deus, e que o recurso está na mão de quem Deus conecta. A princesa pede favor à escrava e a mãe é paga para criar o próprio filho. Ele vira o texto: não é sobre uma mãe, é sobre uma nação. Fecha com Moisés no palácio como agente de Deus e os acessos que Deus dá a quem vive por propósito.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "O decreto do faraó", "ideia": "O novo faraó escraviza os hebreus e manda matar os meninos. Ele não sabia que o crescimento do povo vinha de uma palavra de Deus a Abraão, não do número de homens."},
+  {"t": "06:36", "titulo": "O problema que é a resposta", "ideia": "O casal gera um filho homem, exatamente o que o faraó proibiu. Deus envia as maiores soluções em embalagens que a pessoa não espera."},
+  {"t": "10:37", "titulo": "Projetos que precisam ficar escondidos", "ideia": "A mãe esconde o menino porque nem todo mundo tem estrutura para conhecer o que Deus fez gerar. Pede limites nas relações, pois a intimidade mata o herói."},
+  {"t": "15:53", "titulo": "Escondido não é esquecido", "ideia": "Mesmo escondido, o menino cresceu. Projeto de Deus não depende de vitrine, outdoor ou mídia, e quem está escondido não está enterrado, está plantado."},
+  {"t": "18:49", "titulo": "Quando não cabe mais na mão", "ideia": "O projeto cresce até não caber na tenda. A mãe o põe no rio e o entrega a quem lhe deu o projeto, porque tudo que a pessoa segura com a mão corre risco de perder."},
+  {"t": "21:24", "titulo": "Quem precisa ver é Deus", "ideia": "As servas estavam perto do cesto e não o viram. Deus faz quem tem de ver, ver. O projeto certo na mão errada não adianta, e Deus sabe em que mão está o recurso."},
+  {"t": "26:44", "titulo": "Conexões que financiam o propósito", "ideia": "Em vez de coisas, Deus apresenta pessoas. Na mão da mãe o menino é escravo, na da filha do faraó vira príncipe, e a princesa tem recurso para a estética, não para o DNA."},
+  {"t": "29:19", "titulo": "Quando Deus entra, o anormal acontece", "ideia": "A princesa pede favor à escrava e a mãe é paga para cuidar do filho. Deus muda de nível quem vivia como escravo e dá a dádiva de fazer o que ama."},
+  {"t": "33:21", "titulo": "Não é sobre uma mãe, é sobre uma nação", "ideia": "Deus livrou Moisés por causa de um povo clamando por liberdade. Com 2 Samuel 5:12, mostra que o projeto de Deus precisa tocar a vida de outros."},
+  {"t": "35:59", "titulo": "Viver por algo que vá além de mim", "ideia": "Quem vive só por algo que acaba em si não vive para o reino. Quanto maior o propósito, maior o investimento de Deus."},
+  {"t": "40:05", "titulo": "Moisés, o agente no palácio", "ideia": "Moisés é chamado filho da filha do faraó. Deus o infiltrou no palácio para ter acesso no futuro, e dá acessos hoje a quem lembra por que chegou ao palácio."}
+ ],
+ "temas": ["proposito-e-chamado", "provisao-e-abundancia", "ambientes-e-relacionamentos", "destino-e-direcao", "sonhos-e-visao"],
+ "situacoes": [
+  {"id": "gigante", "t": "09:17", "nota": "O que parece o maior problema pode ser a resposta, vinda numa embalagem inesperada."},
+  {"id": "amizades", "t": "12:00", "nota": "Nem todo mundo tem estrutura para saber tudo de você: estabeleça limites nos relacionamentos."},
+  {"id": "sem-valor", "t": "18:49", "nota": "Estar escondido não significa estar esquecido: você não está enterrado, está plantado."},
+  {"id": "sem-recursos", "t": "25:25", "nota": "Deus sabe em que mão está o recurso de que você precisa e vai conectar você a ela."},
+  {"id": "sem-direcao", "t": "30:37", "nota": "Quem trabalha só para pagar contas pode receber de Deus a dádiva de fazer o que ama e cumprir o propósito."},
+  {"id": "bom-momento", "t": "40:05", "nota": "Ao chegar aos palácios da vida, é preciso lembrar por que Deus levou você até lá."}
+ ],
+ "personagens": ["Moisés", "Joquebede", "Miriã", "Faraó", "Filha de Faraó", "Davi", "Abraão", "Mardoqueu", "Assuero", "Jesus"],
+ "passagens": [
+  {"ref": "Êxodo 1:9-10", "t": "00:01", "uso": "O medo do faraó diante do crescimento do povo hebreu."},
+  {"ref": "Gênesis 12:2", "t": "05:17", "uso": "Deus liberou palavra de crescimento sobre a semente de Abraão."},
+  {"ref": "Gênesis 15:5", "t": "05:17", "uso": "A descendência tão numerosa quanto as estrelas e a areia."},
+  {"ref": "Êxodo 2:1-9", "t": "06:36", "uso": "Texto-base: o nascimento, o cesto no rio e a princesa."},
+  {"ref": "1 Samuel 17", "t": "09:17", "uso": "Todos viam Golias como problema, Davi o viu como oportunidade."},
+  {"ref": "Mateus 6:3-4", "t": "22:45", "uso": "O que se faz com a mão direita não precisa ser anunciado."},
+  {"ref": "Lucas 18:9-14", "t": "22:45", "uso": "O fariseu busca aplauso, o contrito ora em tom que só Deus ouve."},
+  {"ref": "Ester 6:1-3", "t": "25:25", "uso": "O rei lê o livro e descobre o que passou despercebido."},
+  {"ref": "2 Samuel 5:12", "t": "33:21", "uso": "Deus engrandeceu Davi por amor ao seu povo."},
+  {"ref": "Êxodo 2:10", "t": "40:05", "uso": "Moisés chamado filho da filha do faraó."}
+ ],
+ "achados": [
+  {"t": "07:59", "ref": "Êxodo 2:2", "observacao": "O casal se casa no verso 1 e no 2 já há gravidez de um filho homem, exatamente o que o faraó havia proibido.", "conclusao": "O que parece problema é a resposta: Deus envia as maiores soluções em embalagens inesperadas."},
+  {"t": "14:35", "ref": "Êxodo 2:3", "observacao": "A mãe o escondeu por três meses, e no texto o menino segue crescendo mesmo escondido.", "conclusao": "O projeto que realmente é de Deus cresce mesmo escondido, sem vitrine."},
+  {"t": "20:05", "ref": "Êxodo 2:3-4", "observacao": "A mãe põe o bebê num cesto impermeabilizado entre os juncos, enquanto a irmã observa de longe.", "conclusao": "Quando o projeto não cabe mais na mão, a pessoa o entrega a quem lhe deu o projeto."},
+  {"t": "21:24", "ref": "Êxodo 2:5", "observacao": "As servas andavam pela margem, mais perto do cesto que a princesa, e só a princesa o vê.", "conclusao": "Deus faz quem tem de ver, ver. Não adiantava as servas verem, pois não tinham recurso para financiá-lo."},
+  {"t": "26:44", "ref": "Êxodo 2:5-6", "observacao": "No colo da mãe o menino é escravo, no colo da filha do faraó torna-se príncipe.", "conclusao": "Ao levar a pessoa de nível, Deus não dá coisas, apresenta pessoas. Uma conexão muda o destino."},
+  {"t": "29:19", "ref": "Êxodo 2:8-9", "observacao": "A princesa pede que a mãe cuide do próprio filho e a remunera.", "conclusao": "Deus muda de nível: quem vivia como escravo recebe a dádiva de cumprir o propósito fazendo o que ama."},
+  {"t": "33:21", "ref": "2 Samuel 5:12", "observacao": "Davi reconhece que Deus engrandeceu o seu reino por amor ao povo.", "conclusao": "Deus livrou Moisés por causa de uma nação, e todo projeto precisa tocar a vida de outros."},
+  {"t": "40:05", "ref": "Êxodo 2:10", "observacao": "Moisés é chamado de filho da filha do faraó, e o faraó o trata como neto.", "conclusao": "Deus infiltrou Moisés no palácio porque no futuro precisaria de um homem com acesso para libertar o povo."}
+ ],
+ "frases": [
+  {"t": "09:17", "texto": "Às vezes Deus vai enviar as maiores soluções da sua vida em embalagens que você não tá esperando.", "destaque": true},
+  {"t": "12:00", "texto": "A intimidade mata o herói.", "destaque": true},
+  {"t": "12:00", "texto": "Nem todo mundo tem estrutura para lidar com a sua humanidade.", "destaque": false},
+  {"t": "15:53", "texto": "Projeto de Deus não depende de outdor para crescer.", "destaque": true},
+  {"t": "18:49", "texto": "Estar escondido não significa estar esquecido. Você não tá enterrado, você tá plantado.", "destaque": false},
+  {"t": "21:24", "texto": "Deus faz quem tem que te ver te vê.", "destaque": true},
+  {"t": "24:05", "texto": "Deus sabe nas mãos de quem tá o recurso que você precisa.", "destaque": true},
+  {"t": "26:44", "texto": "Deus não vai te dar coisas, Deus vai te apresentar pessoas.", "destaque": true},
+  {"t": "28:02", "texto": "Ministério relevante não se constrói com estética. Ministério relevante precisa ter DNA.", "destaque": false},
+  {"t": "29:19", "texto": "Mas quando Deus entra o anormal acontece.", "destaque": false},
+  {"t": "33:21", "texto": "Deus não livrou Moisés da morte por causa de Joquebede.", "destaque": false},
+  {"t": "34:41", "texto": "Deus não investe na sua necessidade, Deus investe num propósito.", "destaque": true},
+  {"t": "35:59", "texto": "Eu não posso viver por algo que acaba em mim. Eu tenho que viver por algo que é a partir de mim.", "destaque": false},
+  {"t": "40:05", "texto": "Todo acesso que Deus me dá carrega um propósito.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "07:59", "tipo": "humor", "titulo": "Fazer filho rápido", "resumo": "Brinca que fazer filho rápido não é coisa só da atualidade: no verso 1 o casal se casa e no 2 já há gravidez. Serve de passagem para o ponto de que o menino era o que o faraó proibira."},
+  {"t": "12:00", "tipo": "testemunho", "titulo": "A amizade entre pastores", "resumo": "Conta que é amigo de outro pastor fora do altar, e que a relação funciona por reciprocidade e respeito. Usa isso para mostrar que nem todos têm estrutura para acessar a humanidade de quem lidera."},
+  {"t": "29:19", "tipo": "humor", "titulo": "O pix da princesa", "resumo": "Imagina a princesa dizendo que o pai, o rei, faria um pix mensal para a conta da mãe. Brinca para mostrar que a mãe cuida do filho por amor e ainda é remunerada."},
+  {"t": "35:59", "tipo": "testemunho", "titulo": "Viver para desfrutar e para o propósito", "resumo": "Diz que Deus mudou a vida dele e que ele trabalha para desfrutar do fruto do trabalho, o que é justo. Mas viver só para o carro e os lugares que acha legais seria não entender o propósito."}
+ ],
+ "aplicacoes": [
+  "Guardar o projeto que Deus deu até a hora certa, sem expô-lo a quem não tem estrutura para conhecê-lo.",
+  "Estabelecer limites nos relacionamentos e escolher quem acessa a sua humanidade.",
+  "Entregar a Deus o que não cabe mais na sua mão e esperar que ele conecte você às pessoas certas.",
+  "Viver por algo que alcance outras pessoas, não só pela própria necessidade.",
+  "Lembrar, ao chegar a um palácio, por que Deus abriu a porta."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "01:17", "tipo": "fato", "nota": "Diz que, segundo os eruditos, o novo faraó era Ramsés I. A identidade do faraó do Êxodo é debatida entre os estudiosos."},
+  {"t": "26:44", "tipo": "doutrina", "nota": "Afirma que ainda em 2024 Deus vai levantar conexões estratégicas para financiar o propósito. É palavra profética dele, não promessa do texto de Êxodo."},
+  {"t": "32:02", "tipo": "doutrina", "nota": "Declara que será um ano de proteção, provisão e destino, e que o diabo não tocará a família. É palavra profética dele, não do texto."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "A fala se mistura com leitura de outro pastor, respostas da plateia e trechos cantados, sem marcação de quem fala."}
+}

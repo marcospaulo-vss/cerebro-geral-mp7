@@ -1,0 +1,102 @@
+{
+ "video_id": "EJ048-JOmfY",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "55:22",
+ "fim_ensino": "2:00:07",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "51:26", "tipo": "outro-pregador"},
+  {"ini": "51:26", "fim": "55:22", "tipo": "aviso"},
+  {"ini": "1:52:07", "fim": "1:56:08", "tipo": "louvor"},
+  {"ini": "2:00:07", "fim": "2:06:47", "tipo": "apelo"}
+ ],
+ "texto_base": ["Atos 3:1-8"],
+ "tese": "O coxo estava no lugar certo com a motivação errada: Pedro não deu a esmola que ele queria, deu o que ele precisava, porque o problema estava na mente e nas companhias, e o maior milagre é o destino ser o altar.",
+ "resumo": "Ele lê Atos 3:1-8 e vai tirando os detalhes do texto. O coxo nasceu assim, é levado à porta do templo e não ao templo, e só pede esmola: está no lugar certo com a motivação errada. A esmola é só manutenção da paralisia, e quem o levava só chegava até a porta. Pedro não começa com levanta e anda, mas com olha para nós, porque o problema do homem estava na mente, e daí ele chega à metanoia e ao peso das conexões. Quando o coxo espera alguma coisa, Pedro diz que não tem o que ele quer, mas tem o que ele precisa: Deus vai fazer mais do que ele imagina. Termina dizendo que o maior milagre é o destino: o homem entra no templo andando e louvando.",
+ "movimentos": [
+  {"t": "55:22", "titulo": "Abertura e leitura", "ideia": "Abre a segunda abundante, agradece aos anfitriões, lê Atos 3:1-8 e ora pedindo para se esvaziar de si mesmo e ouvir a voz de Deus."},
+  {"t": "1:01:58", "titulo": "A hora nona e o coxo de nascença", "ideia": "Pedro e João sobem às três da tarde para orar. O homem já nasceu coxo e é levado à porta do templo, não ao templo, porque se achava que a deficiência era maldição."},
+  {"t": "1:07:15", "titulo": "Lugar certo, motivação errada", "ideia": "Todos os dias ele está entre quem ora e só pede esmola. Para Deus o que vale não é o lugar onde se chegou, e sim o que motiva."},
+  {"t": "1:15:09", "titulo": "A esmola mantém a paralisia", "ideia": "O relacionamento que só oferece migalhas bloqueia o destino. A esmola não tirava o coxo do lugar, e quem o levava só o levava até a porta."},
+  {"t": "1:17:49", "titulo": "A mensagem que confronta", "ideia": "Mensagem de Deus gera desconforto na natureza caída e manda levantar. Pedro passou no caminho do coxo para confrontá-lo, não para dar esmola."},
+  {"t": "1:20:24", "titulo": "Olha para nós", "ideia": "A primeira fala de Pedro não foi levanta e anda. O problema estava na mente, e antes de curar os pés Deus cura a mente, que dá o comando às pernas. Liga isso à metanoia."},
+  {"t": "1:28:17", "titulo": "Educado para olhar para baixo", "ideia": "O coxo foi educado a vida toda a olhar para baixo. Ele relaciona isso a Adão, criado para olhar para cima, e à mulher curvada de Lucas 13."},
+  {"t": "1:32:14", "titulo": "Quem carrega a imagem do evangelho", "ideia": "Quem educava o coxo só o levava até a porta. Pedro e João o conectam com algo maior. A pessoa precisa examinar quem a influencia, com exemplos de Ló, Labão e Potifar."},
+  {"t": "1:40:10", "titulo": "Mais do que você imagina", "ideia": "O coxo esperava alguma coisa, algo indefinido. Enquanto se espera alguma coisa, o céu reservou algo maior: Deus vai fazer mais do que se imagina."},
+  {"t": "1:42:49", "titulo": "O que quer e o que precisa", "ideia": "Pedro diz que não tem prata nem ouro. O que se recebe nas mãos não muda os pés, e a pessoa precisa se mover pelo que precisa, não pelo que quer."},
+  {"t": "1:46:50", "titulo": "O destino é o altar", "ideia": "Levantado, o primeiro lugar que o homem escolhe é o templo, andando, saltando e louvando. Para ele, o maior milagre não é o pulo, é o destino."},
+  {"t": "1:56:08", "titulo": "O perigo de não precisar de ninguém", "ideia": "Quando vem a força vem a sensação de que não se precisa de mais ninguém. Ele pede que o confrontem se a força o afastar do altar."}
+ ],
+ "temas": ["mente-e-coracao", "ambientes-e-relacionamentos", "destino-e-direcao", "pecado-e-arrependimento", "promessas-de-deus"],
+ "situacoes": [
+  {"id": "amizades", "t": "1:15:09", "nota": "O relacionamento que só oferece migalhas e diz o que a pessoa gosta de ouvir pode estar bloqueando o destino."},
+  {"id": "sem-direcao", "t": "1:17:49", "nota": "A mensagem que vem de Deus confronta para a pessoa se levantar e viver o seu propósito."},
+  {"id": "esperando", "t": "1:40:10", "nota": "Enquanto a pessoa espera alguma coisa, o céu reservou algo que supera as expectativas."},
+  {"id": "cansado", "t": "1:45:27", "nota": "Sem vontade de ir à igreja, orar ou jejuar, a pessoa vai porque precisa, não porque quer."},
+  {"id": "bom-momento", "t": "1:56:08", "nota": "Quando vem a força, vem a sensação de não precisar de ninguém, e é aí que mora o perigo."}
+ ],
+ "personagens": ["Pedro", "João", "O coxo", "Jesus", "João Batista", "Paulo", "Abraão", "Ló"],
+ "passagens": [
+  {"ref": "Atos 3:1-8", "t": "58:02", "uso": "Texto-base: Pedro e João e o coxo na porta Formosa."},
+  {"ref": "Romanos 12:2", "t": "1:22:58", "uso": "Não se conformar com este mundo, mas transformar-se pela renovação da mente."},
+  {"ref": "Mateus 3:2", "t": "1:22:58", "uso": "O discurso de João Batista: arrependei-vos, porque é chegado o reino."},
+  {"ref": "Hebreus 12:11", "t": "1:24:17", "uso": "O arrependimento pode doer no começo, mas quem persevera colhe fruto."},
+  {"ref": "Salmos 126:6", "t": "1:24:17", "uso": "Quem leva a semente chorando volta com júbilo."},
+  {"ref": "Lucas 13:11-16", "t": "1:28:17", "uso": "A mulher que por 18 anos só olhava para baixo."},
+  {"ref": "Marcos 2:1-12", "t": "1:34:51", "uso": "O coxo levado pelos amigos pelo telhado e curado por causa da fé deles."},
+  {"ref": "Jonas 1", "t": "1:34:51", "uso": "O barco que ia afundar por causa de Jonas, não por falha dos marinheiros."},
+  {"ref": "Gênesis 30:27", "t": "1:36:11", "uso": "Labão pede a Jacó que fique, porque o Senhor o abençoava por causa dele."},
+  {"ref": "Gênesis 39:5", "t": "1:36:11", "uso": "Potifar abençoado por ter posto José sobre a casa."},
+  {"ref": "Gênesis 13:14", "t": "1:36:11", "uso": "Deus voltou a falar com Abraão depois que ele se separou de Ló."},
+  {"ref": "Efésios 3:20", "t": "1:40:10", "uso": "Deus é poderoso para fazer infinitamente mais do que pedimos ou pensamos."},
+  {"ref": "2 Coríntios 12:10", "t": "1:56:08", "uso": "Quando se pensa estar forte, é aí que se está fraco."}
+ ],
+ "achados": [
+  {"t": "1:04:37", "ref": "Atos 3:2", "observacao": "O homem já nasceu coxo e era levado para a porta do templo, não para dentro dele, porque a lei, segundo ele, proibia deficientes de entrar.", "conclusao": "Ele convivia com quem orava e não tinha acesso, por isso passava os dias na porta."},
+  {"t": "1:07:15", "ref": "Atos 3:3", "observacao": "Todos os dias ele está junto de quem vai orar, mas a única coisa que aparece pedindo é esmola, nunca oração.", "conclusao": "Está no lugar certo com a motivação errada: para Deus o que vale não é o lugar a que se chegou, e sim o que motiva."},
+  {"t": "1:11:17", "ref": "Atos 3:2", "observacao": "O texto diz que ele era levado todos os dias, e a porta do templo é um ponto rentável, porque quem passa por ali já vem movido por devoção.", "conclusao": "A esmola o deixava feliz, mas não o tirava do lugar: era só manutenção da paralisia."},
+  {"t": "1:20:24", "ref": "Atos 3:4", "observacao": "A primeira fala de Pedro e João não foi levanta e anda, foi olha para nós.", "conclusao": "O maior problema do homem não estava nos pés, estava na mente. Antes de sarar os pés, Deus cura a mente, que dá o comando às pernas."},
+  {"t": "1:28:17", "ref": "Atos 3:4", "observacao": "Pedro manda o coxo olhar para eles porque ele foi educado a vida toda a olhar para baixo.", "conclusao": "Quem o educava a olhar para baixo só o levava até a porta. Pedro e João o convidam a olhar para quem carrega a imagem do evangelho."},
+  {"t": "1:40:10", "ref": "Atos 3:5", "observacao": "O coxo olhou esperando receber alguma coisa, e o texto não define o que é.", "conclusao": "Alguma coisa não define o destino nem tira ninguém do chão. Enquanto ele espera alguma coisa, o céu reservou algo maior."},
+  {"t": "1:42:49", "ref": "Atos 3:6", "observacao": "Pedro diz que não tem prata nem ouro, isto é, que não tem o que o coxo espera.", "conclusao": "Aquele não era o dia de ele ganhar o que queria, era o dia de Deus dar o que ele precisava."},
+  {"t": "1:46:50", "ref": "Atos 3:8", "observacao": "Levantado, o primeiro lugar que ele escolhe entrar é o templo, andando, saltando e louvando a Deus, e ninguém o obrigou.", "conclusao": "O maior milagre da cena é o destino, não o pulo: quem reconhece para que foi levantado não é feliz longe do altar."}
+ ],
+ "frases": [
+  {"t": "1:08:37", "texto": "Esse coxo tá no lugar certo, mas ele é movido pela motivação errada.", "destaque": true},
+  {"t": "1:09:55", "texto": "Deus não olha para o que eu faço. Deus olha para aquilo que me motiva.", "destaque": false},
+  {"t": "1:15:09", "texto": "O relacionamento que só te oferece migália, ele pode estar bloqueando seu destino sem que você perceba.", "destaque": false},
+  {"t": "1:16:29", "texto": "A ideia do evangelho não é me dar uma ajudinha. A ideia do evangelho é me levantar de uma vez por todas.", "destaque": false},
+  {"t": "1:16:29", "texto": "Se a mensagem que você ouve aqui não gera desconforto na tua natureza caída, essa mensagem não é de Deus.", "destaque": true},
+  {"t": "1:21:40", "texto": "Antes de Deus sarar os pés, Deus precisa curar tua mente.", "destaque": true},
+  {"t": "1:22:58", "texto": "Deus, antes de mudar a minha realidade, ele tá interessado em mudar a minha mentalidade.", "destaque": false},
+  {"t": "1:24:17", "texto": "Sem mudança de mente não há poder de Deus.", "destaque": false},
+  {"t": "1:33:31", "texto": "Quando você se conecta com os Pedros e com os Joãos que Deus coloca no teu caminho, você vive além dos limites que a terra te pôs.", "destaque": false},
+  {"t": "1:36:11", "texto": "Existem bênçãos que não se trata do teu comportamento, da tua habilidade, mas das pessoas que você deixou acessar seu coração.", "destaque": false},
+  {"t": "1:41:28", "texto": "Deus vai fazer mais do que você imagina.", "destaque": true},
+  {"t": "1:42:49", "texto": "Hoje não é dia de você ganhar o que você quer. Hoje é dia de Deus te dar o que você precisa.", "destaque": false},
+  {"t": "1:44:07", "texto": "Deus não quer te dar apenas dinheiro. Deus quer te dar condições para desfrutar da vida.", "destaque": false},
+  {"t": "1:48:07", "texto": "Não adianta pular se o destino não for o altar.", "destaque": true},
+  {"t": "1:49:28", "texto": "Deus te dá o recurso, mas é você que decide como vai usar.", "destaque": false},
+  {"t": "1:56:08", "texto": "Quando vem a força, junto com ela vem a sensação. Eu não preciso de mais ninguém.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "1:09:55", "tipo": "analogia", "titulo": "Avaliados pela performance", "resumo": "Diz que a igreja o avalia pela pregação, mas Deus não olha a performance, olha a motivação. Por isso é preciso analisar os próprios porquês."},
+  {"t": "1:13:51", "tipo": "ilustracao", "titulo": "Esmola ao vivo", "resumo": "Pede dinheiro emprestado a alguém da plateia para encenar a história e pergunta como o coxo ficava ao receber a esmola. Feliz, mas continuava no mesmo lugar."},
+  {"t": "1:22:58", "tipo": "analogia", "titulo": "A mente dá o comando às pernas", "resumo": "Andando pelo palco, mostra que as pernas o movem, mas quem dá o comando é a mente. Uma mente enferma paralisa o corpo todo."},
+  {"t": "1:44:07", "tipo": "analogia", "titulo": "O que as mãos recebem", "resumo": "O carro, a casa e a bolsa dos sonhos fazem sorrir por alguns meses, mas não mudam os pés. Tem gente que tem dinheiro e não tem condição de desfrutar da vida."}
+ ],
+ "aplicacoes": [
+  "Examinar a própria motivação, e não apenas o lugar em que se está.",
+  "Afastar-se de relacionamentos que só dão migalhas e se aproximar de quem inspira a olhar para cima.",
+  "Buscar correção e mensagens que confrontam, em vez de ouvir só o que conforta.",
+  "Agir pelo que se precisa, e não pelo que se quer: ir à igreja, orar e jejuar mesmo sem vontade.",
+  "Usar a força que veio de Deus para chegar ao altar e deixar-se confrontar para não se afastar dele."
+ ],
+ "apelo": {"t": "2:00:07", "tipo": "ministracao", "resumo": "Depois do louvor, ministra uma palavra profética a uma mulher da plateia sobre uma nova estação e uma rede grande de pesca, e fecha convidando a congregação a celebrar."},
+ "cuidados": [
+  {"t": "1:04:37", "tipo": "fato", "nota": "Diz que a lei proibia qualquer deficiente físico de acessar o templo. A proibição específica do Antigo Testamento era para sacerdotes com defeito, então a generalização precisa ser conferida."},
+  {"t": "1:28:17", "tipo": "original", "nota": "Afirma que Adão em hebraico tem a etimologia de antropos e quer dizer aquele criado para olhar para cima. Antropos é grego e a etimologia é dele, conferir antes de citar."},
+  {"t": "1:28:17", "tipo": "doutrina", "nota": "Diz que Jesus afirmou que a mulher curvada não estava enferma, e sim possessa. Lucas 13 fala em espírito de enfermidade, então é leitura dele."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Os primeiros 51 minutos são de outro ministrante, com louvor misturado, e não dá para ter certeza de quem é. Na fala dele, as intervenções do assistente de palco e a música entram na legenda."}
+}

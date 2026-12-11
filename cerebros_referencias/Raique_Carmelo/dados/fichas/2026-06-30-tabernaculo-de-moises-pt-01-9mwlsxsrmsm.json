@@ -1,0 +1,99 @@
+{
+ "video_id": "9mWLSxSRmSM",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "37:03",
+ "fora_do_ensino": [
+  {"ini": "11:57", "fim": "13:14", "tipo": "louvor"},
+  {"ini": "29:07", "fim": "30:29", "tipo": "louvor"},
+  {"ini": "31:48", "fim": "34:24", "tipo": "outro-pregador"},
+  {"ini": "37:03", "fim": "47:38", "tipo": "apelo"}
+ ],
+ "texto_base": ["Êxodo 14:19-25"],
+ "tese": "Nem sempre o milagre vem como a pessoa projetou, e no mar Vermelho Deus se põe entre o povo e o inimigo: escurece o campo dele, tira as rodas dos carros e peleja por quem não luta sozinho.",
+ "resumo": "Ele diz que vai pregar o tabernáculo de Moisés e abre com Moisés tirado das águas: a mãe escrava entrega um escravo e Deus devolve um libertador. A introdução vira pregação em Êxodo 14. Pelo vento oriental que soprou a noite toda, mostra que o milagre não foi instantâneo e que nem sempre vem como se espera, e conta o terno bege que recebeu como resposta de oração. Depois lê que Deus tirou a coluna da frente e se pôs entre Israel e os egípcios: escuridão para eles, luz para o povo. Conclui que Deus esconde, guarda e peleja, e deixa o tabernáculo para a semana seguinte. Termina chamando os afastados ao altar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "A mãe escrava e o libertador", "ideia": "Moisés tem o nome ligado a tirado das águas. A mãe, escrava, entrega um escravo e Deus devolve um libertador. Crescendo com ela, teria mente de escravo."},
+  {"t": "01:19", "titulo": "A aliança mosaica", "ideia": "Por Moisés vieram as leis morais e civis, as festas, as ofertas e os ritos de sacrifício. Uma das maiores verdades reveladas é o tabernáculo, em que Deus diz que habitará no meio deles."},
+  {"t": "03:57", "titulo": "O vento oriental", "ideia": "Em Êxodo 14:21 o vento forte sopra a noite toda. Ele conclui que o milagre não foi instantâneo e que o mar se abriu de trás para a frente, por causa dos 2 milhões de hebreus."},
+  {"t": "07:52", "titulo": "Nem sempre como você espera", "ideia": "Conta que pediu um terno novo em oração e recebeu um terno bege usado de um amigo. Não é porque não veio como a pessoa esperava que não seja milagre."},
+  {"t": "13:14", "titulo": "Às vezes o milagre é sustentar", "ideia": "O milagre pode ser o pão na mesa, não ficar prostrado numa cama, ou só Deus sustentar. Talvez Moisés, olhando o mar, não visse nada."},
+  {"t": "15:54", "titulo": "Carros e cavalos", "ideia": "O faraó vem com carros, cavalos e cavaleiros e o povo não tem nada. Uns confiam em carros, outros em cavalos, mas o povo de Deus faz menção do nome do Senhor."},
+  {"t": "18:36", "titulo": "Os mesmos inimigos há anos", "ideia": "Diante da reclamação do povo, Moisés responde que o livramento é hoje e que os egípcios vistos nunca mais serão vistos. Deus coloca fim em problemas que acompanham a pessoa a vida toda."},
+  {"t": "21:12", "titulo": "A melhor oração é atitude", "ideia": "A melhor oração nem sempre é feita com palavras. Orar sem cessar quer dizer que o estilo de vida seja a maior oração."},
+  {"t": "23:49", "titulo": "O anjo na retaguarda", "ideia": "O anjo sai da frente e se põe entre os egípcios e Israel. A nuvem é trevas para eles e luz para o povo, como um insulfilme: Deus torna a pessoa invisível aos inimigos."},
+  {"t": "30:29", "titulo": "O anjo tirou as rodas", "ideia": "Em Êxodo 14:25 Deus tira as rodas dos carros e os egípcios dificilmente os governam. Deus sabe como atrasar quem quer prejudicar."},
+  {"t": "35:45", "titulo": "Deus peleja por você", "ideia": "Os egípcios reconhecem que o Senhor peleja por Israel. Quem tenta lutar com a própria força só vence entendendo que Deus quer lutar por ele."}
+ ],
+ "temas": ["milagres-e-sobrenatural", "batalha-espiritual", "fe-e-confianca", "ansiedade-medo-espera", "oracao-jejum-consagracao"],
+ "situacoes": [
+  {"id": "sem-resultado", "t": "07:52", "nota": "Quem obedece, vai à igreja e não vê nada: nem sempre o milagre acontece como a pessoa projetou."},
+  {"id": "esperando", "t": "13:14", "nota": "Talvez Moisés não visse nada porque o milagre não foi instantâneo: o vento soprou a noite toda."},
+  {"id": "doenca-milagre", "t": "13:14", "nota": "Nem sempre o milagre é a cura: às vezes é só Deus não deixar a pessoa prostrada numa cama."},
+  {"id": "gigante", "t": "15:54", "nota": "O faraó tinha carros, cavalos e cavaleiros e o povo não tinha nada, e quem confia em Deus faz menção do nome dele."},
+  {"id": "fim-de-ciclo", "t": "19:55", "nota": "Quem enfrenta os mesmos inimigos há anos: Deus diz que chegou a hora de colocar um fim neles."},
+  {"id": "criticas", "t": "27:49", "nota": "Os inimigos procuram e não acham: Deus está escondendo e dificultando o passo deles."},
+  {"id": "afastado", "t": "37:03", "nota": "Quem crê em Deus mas está afastado da igreja e do propósito é chamado ao altar para que Deus lute a sua guerra."}
+ ],
+ "personagens": ["Moisés", "Faraó", "Paulo"],
+ "passagens": [
+  {"ref": "Êxodo 25:8", "t": "03:57", "uso": "Deus pede um santuário para habitar no meio deles."},
+  {"ref": "Êxodo 14:21", "t": "05:15", "uso": "O vento oriental soprou a noite toda e o milagre não foi instantâneo."},
+  {"ref": "Salmos 20:7", "t": "15:54", "uso": "Uns confiam em carros, outros em cavalos, mas nós em Deus."},
+  {"ref": "Êxodo 14:11", "t": "17:17", "uso": "O povo reclama a Moisés que não havia sepulcros no Egito."},
+  {"ref": "Êxodo 14:13", "t": "18:36", "uso": "Não temais, vede o livramento, os egípcios nunca mais serão vistos."},
+  {"ref": "1 Tessalonicenses 5:17", "t": "22:32", "uso": "Orai sem cessar como estilo de vida, não como falar sem parar."},
+  {"ref": "Êxodo 14:18", "t": "23:49", "uso": "Deus será glorificado no faraó, nos carros e nos cavaleiros."},
+  {"ref": "Êxodo 14:19-20", "t": "23:49", "uso": "O anjo e a nuvem passam para trás e separam os dois campos."},
+  {"ref": "Salmos 91:1-2", "t": "27:49", "uso": "A sombra do Onipotente, refúgio e fortaleza, ao declarar proteção."},
+  {"ref": "Êxodo 14:25", "t": "30:29", "uso": "Deus tira as rodas dos carros e os egípcios fogem de Israel."}
+ ],
+ "achados": [
+  {"t": "01:19", "ref": null, "observacao": "A mãe de Moisés era escrava e ao colocá-lo no rio estava colocando um escravo. Se ela o tivesse segurado, ele seria escravo.", "conclusao": "Deus não deixou Moisés crescer com a mãe porque teria mente de escravo, e quem tem mente de escravo não está capacitado para libertar escravos."},
+  {"t": "05:15", "ref": "Êxodo 14:21", "observacao": "O texto diz que o vento oriental, forte, soprou toda aquela noite, e que o mar foi retirado por esse vento.", "conclusao": "O milagre não foi instantâneo, e nem sempre acontece como a pessoa espera."},
+  {"t": "19:55", "ref": "Êxodo 14:13", "observacao": "Os egípcios que hoje vistes nunca mais os tornareis a ver: Deus põe fim àqueles inimigos específicos.", "conclusao": "Virão novos desafios, mas os problemas que acompanharam a pessoa a vida toda Deus coloca um fim hoje."},
+  {"t": "22:32", "ref": "1 Tessalonicenses 5:17", "observacao": "Quando Paulo diz orai sem cessar, não manda falar 24 horas sem parar.", "conclusao": "O estilo de vida, a atitude, tem que ser a maior oração."},
+  {"t": "23:49", "ref": "Êxodo 14:19-20", "observacao": "O anjo que ia diante do exército sai da frente e vai para trás, entre o campo dos egípcios e o de Israel. A nuvem era trevas para eles e clareava a noite para o povo.", "conclusao": "Deus escureceu o campo do inimigo e clareou o do povo. Por isso o inimigo não consegue pegar quem Deus guarda."},
+  {"t": "30:29", "ref": "Êxodo 14:25", "observacao": "Deus tirou as rodas dos carros dos egípcios, que dificilmente os governavam.", "conclusao": "Deus sabe como atrasar os inimigos, e a pessoa não precisa fazer nada."},
+  {"t": "35:45", "ref": "Êxodo 14:25", "observacao": "Os egípcios dizem que fogem da face de Israel porque o Senhor peleja por eles contra os egípcios.", "conclusao": "Deus tira as rodas dos carros para que reconheçam que ele luta por seu povo."}
+ ],
+ "frases": [
+  {"t": "00:00", "texto": "Ela entrega um escravo, Deus devolve um libertador.", "destaque": false},
+  {"t": "01:19", "texto": "E quem tem mente de escravo não tá capacitado para libertar escravos.", "destaque": false},
+  {"t": "05:15", "texto": "O milagre não foi instantâneo.", "destaque": false},
+  {"t": "07:52", "texto": "Nem sempre o milagre acontece como você espera.", "destaque": true},
+  {"t": "10:35", "texto": "Não é porque não aconteceu como você tá esperando que não seja milagre.", "destaque": true},
+  {"t": "13:14", "texto": "Às vezes o milagre é só Deus não deixar você prostrado numa cama.", "destaque": false},
+  {"t": "13:14", "texto": "Às vezes o milagre é só Deus te sustentar.", "destaque": false},
+  {"t": "19:55", "texto": "Tem gente aqui que tá tendo que enfrentar os mesmos inimigos há anos.", "destaque": false},
+  {"t": "21:12", "texto": "A melhor oração nem sempre é feita com palavras, mas com atitude.", "destaque": true},
+  {"t": "27:49", "texto": "Os teus inimigos te procurarão, mas não te acharão.", "destaque": true},
+  {"t": "27:49", "texto": "Deus está dificultando o passo dos teus inimigos.", "destaque": false},
+  {"t": "27:49", "texto": "Eu entrei na tua guerra.", "destaque": false},
+  {"t": "30:29", "texto": "Você acha que Deus não sabe como atrasar os teus inimigos?", "destaque": false},
+  {"t": "35:45", "texto": "que tá tentando lutar com a própria força, achando que vai conseguir vencer.", "destaque": false},
+  {"t": "39:44", "texto": "Por isso que Deus te chama como você tá, porque Deus sabe que sozinho você nunca vai conseguir viver o que ele tem.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "07:52", "tipo": "testemunho", "titulo": "O terno bege", "resumo": "Sendo porteiro da igreja e sem condição de comprar um terno de R$ 159, ouviu o pastor dizer que tudo que pedisse em nome de Jesus receberia e orou por um terno. Na mesma semana um amigo evangelista lhe deu um terno bege usado. Esperava dinheiro para comprar um novo e não reconheceu que aquele era o milagre."},
+  {"t": "21:12", "tipo": "analogia", "titulo": "Orar 23 horas e agir contra", "resumo": "Tem gente que ora 23 horas e na única hora que resta age de forma que não combina com o que orou. Perdeu as 24 horas."},
+  {"t": "26:29", "tipo": "analogia", "titulo": "O insulfilme", "resumo": "Quem está dentro do carro insulfilmado enxerga fora, mas quem está fora não enxerga dentro. A nuvem foi o insulfilme: o inimigo não pega a pessoa porque Deus a torna invisível a ele."},
+  {"t": "30:29", "tipo": "humor", "titulo": "O anjo borracheiro", "resumo": "A igreja ri do anjo que tira as rodas dos carros, e ele responde que é o que está escrito em Êxodo 14:25."}
+ ],
+ "aplicacoes": [
+  "Reconhecer os milagres que já acontecem, mesmo quando não vieram do jeito que a pessoa projetou.",
+  "Fazer do estilo de vida e da atitude a maior oração.",
+  "Confiar que Deus age além do que se vê e deixar que ele lute a guerra.",
+  "Voltar a Deus como está, sem esperar ficar cem por cento pronto."
+ ],
+ "apelo": {"t": "37:03", "tipo": "afastados", "resumo": "Chama quem crê em Deus mas está afastado da igreja e do propósito a subir ao altar para que Deus lute a sua guerra. Depois outro pastor da casa conduz oração de entrega e anuncia as vidas que aceitaram Jesus."},
+ "cuidados": [
+  {"t": "00:00", "tipo": "original", "nota": "Diz que o nome de Moisés em hebraico é Moché e significa tirado das águas. Conferir no original antes de citar."},
+  {"t": "06:33", "tipo": "fato", "nota": "Fala em aproximadamente 2 milhões de hebreus saindo do Egito. É estimativa dele, e o número varia conforme a fonte."},
+  {"t": "06:33", "tipo": "doutrina", "nota": "Diz que o mar se abriu de trás para a frente, por causa do vento oriental e do tamanho do povo. É dedução dele a partir de Êxodo 14:21, não está no texto."},
+  {"t": "27:49", "tipo": "doutrina", "nota": "Fala de uma unção de invisibilidade sobre a pessoa. A expressão é dele, sem versículo que a diga."},
+  {"t": "29:07", "tipo": "legenda", "nota": "Trechos cantados e a recitação de Salmos 91 se misturam à fala entre 27:49 e 30:29. Frases desse trecho não foram usadas."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Canto entra no meio da fala em vários pontos e a voz de um segundo pastor se mistura em trechos longos, com nomes trocados."}
+}

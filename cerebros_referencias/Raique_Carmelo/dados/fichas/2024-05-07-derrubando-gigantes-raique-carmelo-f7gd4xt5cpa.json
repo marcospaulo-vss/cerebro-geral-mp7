@@ -1,0 +1,106 @@
+{
+ "video_id": "f7gd4xt5CpA",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "1:02:20",
+ "fora_do_ensino": [
+  {"ini": "26:41", "fim": "29:17", "tipo": "louvor"},
+  {"ini": "49:08", "fim": "50:28", "tipo": "oracao"}
+ ],
+ "texto_base": ["1 Reis 17:1-9"],
+ "tese": "Deus prepara a provisão antes da necessidade e a entrega a quem obedece, mas a provisão é temporária: quando o ribeiro seca, Deus empurra a pessoa para o destino, e quem é fonte se levanta e ouve o som da novidade.",
+ "resumo": "Ele parte de 1 Reis 17 e mostra Elias se posicionando diante de Acabe, preferindo a verdade de Deus à popularidade. Deus o manda sair de cena e mostra que a provisão já estava pronta: falou com os corvos antes de falar com o profeta, e os corvos iam ao ribeiro, a geografia certa. A provisão vem a quem obedece. Depois o ribeiro vira o novo inimigo: conforto e sucesso podem tirar a pessoa do destino, e o maná tinha prazo de validade. Quando o ribeiro seca, Deus manda Elias se levantar. Em 1 Reis 18 Elias ouve o som de chuva abundante que o servo não vê, e a nuvem pequena como a mão de um homem anuncia a chuva.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Elias se posiciona diante de Acabe", "ideia": "Lê 1 Reis 17:1 e nota que Elias diz 'segundo a minha palavra', não 'assim diz o Senhor'. Diante de um rei que atribuía a chuva a Baal, ele diz que Deus não divide a glória com ninguém."},
+  {"t": "06:38", "titulo": "A verdade acima da popularidade", "ideia": "Para Elias a verdade de Deus valia mais que a popularidade. Hoje a mensagem pop mata mais profetas que a perseguição, e muita gente cai porque foi confortada quando devia ser confrontada."},
+  {"t": "10:37", "titulo": "Sair de cena para se preservar", "ideia": "Deus manda Elias se retirar para poupar a vida dele. Nem sempre sair de cena é sinal de estar mal, e quando Deus manda se esconder, ficar em cena é o pior."},
+  {"t": "14:32", "titulo": "Deus falou primeiro com os corvos", "ideia": "O texto diz que Deus já tinha ordenado aos corvos. A provisão estava pronta antes da necessidade, e os corvos tinham um destino certo: o ribeiro de Querite."},
+  {"t": "21:27", "titulo": "A obediência abre a provisão", "ideia": "Todo mundo gosta de ouvir provisão, mas poucos se submetem à ordem. Quem não obedece diz a Deus que não confia nele por inteiro. Termina com o gigante da desobediência."},
+  {"t": "31:56", "titulo": "O ribeiro vira inimigo", "ideia": "Elias obedece e é sustentado, mas o ribeiro não é o destino. Cuidado com o sucesso atual: o lugar mais perigoso é onde os sonhos já são realidade."},
+  {"t": "37:14", "titulo": "O ribeiro seca", "ideia": "O ribeiro era provisão temporária para um tempo de transição. Quando ele seca, não é o fim da história, mas o que empurra Elias ao destino."},
+  {"t": "39:51", "titulo": "O maná e a mentalidade de deserto", "ideia": "Lendo o maná, diz que o prazo de validade avisava que a provisão não devia virar padrão. Em Canaã o maná cessou, porque Deus não deixa dois ciclos abertos."},
+  {"t": "46:30", "titulo": "Levanta-te, quem é fonte", "ideia": "Em 1 Reis 17:9 Deus manda Elias se levantar, sinal de que estava no chão por causa do ribeiro seco. Quem é fonte não pode ficar caído por um ribeiro."},
+  {"t": "50:28", "titulo": "O som da novidade", "ideia": "Em 1 Reis 18:41 Elias ouve chuva abundante. Quem se envolve com o som da novidade perde o apego aos ribeiros, inclusive os da vida sentimental."},
+  {"t": "55:48", "titulo": "Quem ora ouve o que ninguém ouve", "ideia": "Elias e Acabe estavam no mesmo lugar, mas só Elias ouviu a chuva. Não se deve esperar validação de quem não está na mesma frequência espiritual."},
+  {"t": "58:26", "titulo": "A nuvem pequena", "ideia": "O servo não vê nuvem nenhuma, e na sétima vez vê uma do tamanho da mão de um homem. Quando o cenário não combina com o que Deus fez ouvir, a pessoa se mantém firme."}
+ ],
+ "temas": ["provisao-e-abundancia", "obediencia-e-entrega", "destino-e-direcao", "tempos-estacoes-ciclos", "posicionamento", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "14:32", "nota": "Antes da necessidade surgir, Deus já tem a provisão preparada, mesmo que a pessoa não veja."},
+  {"id": "bom-momento", "t": "33:17", "nota": "Cuidado com o sucesso atual: o ribeiro, se a pessoa se acomoda, pode virar inimigo do destino."},
+  {"id": "perda", "t": "38:30", "nota": "Nem todo ribeiro que seca é o fim da história, pode ser o que empurra ao propósito."},
+  {"id": "fim-de-ciclo", "t": "42:33", "nota": "Para abrir o ciclo da abundância, Deus fecha o da provisão."},
+  {"id": "rejeitado", "t": "53:10", "nota": "Um relacionamento que acabou pode ser ribeiro seco, e a pessoa não deve parar de viver o propósito por isso."},
+  {"id": "criticas", "t": "55:48", "nota": "Quem não está na mesma frequência espiritual não vai entender a pessoa, então ela deve parar de querer validação."},
+  {"id": "sem-resultado", "t": "58:26", "nota": "Quando o cenário não combina com o que Deus fez ouvir, firmar-se no que ouviu."}
+ ],
+ "personagens": ["Elias", "Acabe", "Jezabel", "Abraão"],
+ "passagens": [
+  {"ref": "1 Reis 17:1-9", "t": "00:00", "uso": "Texto-base: Elias, os corvos, o ribeiro e Serepta."},
+  {"ref": "Ezequiel 37", "t": "01:21", "uso": "Ezequiel profetizou aos ossos secos com 'assim diz o Senhor'."},
+  {"ref": "Tiago 4:4", "t": "08:00", "uso": "Quem é amigo do mundo é inimigo de Deus."},
+  {"ref": "1 Reis 17:3-4", "t": "13:15", "uso": "Esconder-se no ribeiro de Querite e ser sustentado pelos corvos."},
+  {"ref": "Mateus 7:24-27", "t": "21:27", "uso": "Ouvir e praticar: a casa na rocha e a casa na areia."},
+  {"ref": "1 Reis 17:5-6", "t": "29:17", "uso": "Elias obedece e os corvos trazem pão e carne."},
+  {"ref": "Êxodo 16", "t": "39:51", "uso": "O maná que apodrecia no dia seguinte."},
+  {"ref": "Josué 5:12", "t": "42:33", "uso": "O maná cessou quando o povo entrou em Canaã."},
+  {"ref": "1 Reis 17:7", "t": "37:14", "uso": "Passados dias, o ribeiro se secou."},
+  {"ref": "1 Reis 17:9", "t": "46:30", "uso": "Levanta-te e vai para Serepta."},
+  {"ref": "1 Reis 18:41-42", "t": "50:28", "uso": "Elias ouve o ruído de abundante chuva e sobe ao Carmelo."},
+  {"ref": "1 Coríntios 2:14-15", "t": "57:08", "uso": "O carnal só entende o carnal, o espiritual entende os dois."},
+  {"ref": "1 Reis 18:43-44", "t": "58:26", "uso": "O servo olha sete vezes e vê uma nuvem pequena como a mão de um homem."},
+  {"ref": "1 Coríntios 1:27", "t": "1:01:00", "uso": "Deus escolhe as coisas loucas do mundo para confundir as sábias."}
+ ],
+ "achados": [
+  {"t": "00:00", "ref": "1 Reis 17:1", "observacao": "Elias não diz 'assim diz o Senhor', como os outros profetas, mas 'senão segundo a minha palavra'. Ele lê isso como posicionamento diante do rei que atribuía a chuva a Baal.", "conclusao": "Chegou a hora de a nação entender que Deus não divide a glória com ninguém. Ele rejeita ler a cena como 'Deus assina embaixo do que a pessoa fala'."},
+  {"t": "14:32", "ref": "1 Reis 17:4", "observacao": "Deus diz 'tenho ordenado aos corvos': a ordem já tinha sido dada, antes de falar com o profeta. Elias nem estava com fome.", "conclusao": "Deus não espera a necessidade surgir para preparar a provisão: ele se antecipa."},
+  {"t": "18:50", "ref": "1 Reis 17:4", "observacao": "Deus ordenou aos corvos que sustentassem Elias 'ali', no ribeiro de Querite, não em qualquer lugar a que Elias fosse.", "conclusao": "Deus colocou o destino no GPS dos corvos. Para viver a plenitude, Elias precisava estar na geografia certa."},
+  {"t": "33:17", "ref": "1 Reis 17:5-6", "observacao": "Elias obedece e é sustentado, mas o ribeiro passa a ser um novo inimigo: ele não é o destino do profeta.", "conclusao": "Cuidado com o sucesso atual, que pode se tornar o maior inimigo do sucesso futuro."},
+  {"t": "39:51", "ref": "Êxodo 16", "observacao": "Além da dependência, o prazo de validade do maná dizia que a provisão não devia virar padrão. Quando o povo entrou em Canaã, o maná cessou.", "conclusao": "Deus não deixa dois ciclos abertos. Quem vive de maná em Canaã carrega mentalidade de deserto."},
+  {"t": "46:30", "ref": "1 Reis 17:9", "observacao": "Deus começa dizendo 'levanta-te'. Se Elias estivesse de pé, não precisaria disso: o ribeiro seco o deixou prostrado.", "conclusao": "Quem é fonte não pode ficar no chão por causa de um ribeiro. Deus devolve a identidade a Elias."},
+  {"t": "55:48", "ref": "1 Reis 18:41-42", "observacao": "Elias e Acabe estavam no mesmo ambiente, mas só Elias ouviu a chuva abundante. Acabe foi comer e beber, e Elias subiu ao Carmelo para orar.", "conclusao": "Quem ora ouve o que ninguém ouve. Quem ouve não deve esperar validação de quem não ouviu."},
+  {"t": "59:43", "ref": "1 Reis 18:44", "observacao": "O barulho era de chuva abundante, mas a nuvem tinha o tamanho da mão de um homem.", "conclusao": "Deus não depende de nuvens grandes para mandar chuvas abundantes, e a nuvem pequena pode ser a própria pessoa."}
+ ],
+ "frases": [
+  {"t": "06:38", "texto": "Para Elias a verdade de Deus era mais importante do que a sua popularidade.", "destaque": true},
+  {"t": "06:38", "texto": "Hoje em dia a popularidade tem matado mais profeta que a perseguição.", "destaque": true},
+  {"t": "09:17", "texto": "Tem muita gente que tá no fundo do poço espiritual porque foram confortadas quando eram para serem confrontadas.", "destaque": false},
+  {"t": "11:56", "texto": "Nem sempre sair de cena é sinal de tá mal.", "destaque": false},
+  {"t": "14:32", "texto": "Deus não espera a necessidade de surgir para preparar provisão.", "destaque": true},
+  {"t": "14:32", "texto": "Antes da necessidade surgir, Deus já tem a provisão preparada para você.", "destaque": true},
+  {"t": "15:50", "texto": "O fato de você não estar visualizando não significa que tudo não esteja preparado.", "destaque": false},
+  {"t": "22:46", "texto": "Todo mundo quer viver milagre, mas nem todo mundo quer obedecer.", "destaque": false},
+  {"t": "33:17", "texto": "Cuidado com seu sucesso atual, porque se você não souber lidar com ele, ele pode se tornar o maior inimigo do seu sucesso futuro.", "destaque": true},
+  {"t": "35:57", "texto": "A zona de conforto ela é perigosa porque ela pode fazer você esquecer do seu destino.", "destaque": false},
+  {"t": "38:30", "texto": "Nem todo ribeiro que se seca é o fim da sua história.", "destaque": false},
+  {"t": "42:33", "texto": "Para Deus abrir o ciclo da abundância, Deus vai ter que fechar o ciclo da provisão.", "destaque": false},
+  {"t": "47:50", "texto": "Quem é fonte não pode ficar no chão por causa de um ribeiro.", "destaque": true},
+  {"t": "55:48", "texto": "Quem ora ouve o que ninguém ora.", "destaque": false},
+  {"t": "58:26", "texto": "Quando o cenário não combinar com a sua profecia, se mantém firme naquilo que Deus te fez ouvir.", "destaque": false},
+  {"t": "59:43", "texto": "Deus não depende de nuvens grandes para mandar chuvas abundantes.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "05:18", "tipo": "humor", "titulo": "Elias com Instagram", "resumo": "Para os jovens entenderem, imagina como seria a reação nas redes depois do posicionamento de Elias: críticas dizendo que ele não é de Deus."},
+  {"t": "22:46", "tipo": "analogia", "titulo": "O médico e o advogado", "resumo": "A pessoa não questiona o médico nem o advogado, porque são habilitados, mas questiona a Bíblia. Quem não obedece diz que não confia por inteiro."},
+  {"t": "31:56", "tipo": "humor", "titulo": "Os corvos com a mochila de entrega", "resumo": "Brinca com os corvos chegando com a mochilinha de entrega de comida, com pão e carne de manhã e à noite."},
+  {"t": "34:37", "tipo": "ilustracao", "titulo": "O desejo do ter e o tédio do possuir", "resumo": "Diz que, para filósofos, a vida é desejo de ter e tédio de possuir. Compara quem vive desejando com quem já conseguiu e perdeu o porquê de ir além."},
+  {"t": "43:53", "tipo": "analogia", "titulo": "Mentalidade de maná no posto de gasolina", "resumo": "Quem tem dinheiro e ainda põe 20 no posto, escolhe o carro mais barato e o restaurante mais barato age com mentalidade de deserto dentro de Canaã."},
+  {"t": "53:10", "tipo": "testemunho", "titulo": "O choro por ribeiro seco", "resumo": "Conta que depois do culto vem gente chorando porque o namoro acabou. Muitas vezes, olhando a pessoa, ele vê que era ribeiro seco e que ela está presa emocionalmente a ele."}
+ ],
+ "aplicacoes": [
+  "Posicionar-se pela verdade de Deus mesmo ao custo da popularidade.",
+  "Confiar que Deus já preparou a provisão, mesmo sem enxergar.",
+  "Obedecer à ordem de Deus sem pedir explicação e permanecer no lugar que ele indicou.",
+  "Não se acomodar na provisão nem no sucesso atual, porque o ribeiro é temporário.",
+  "Levantar-se quando o ribeiro secar e firmar-se no que Deus fez ouvir, mesmo que o cenário não combine."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "04:01", "tipo": "fato", "nota": "Afirma que Jezabel foi consagrada a Baal ao nascer. A Bíblia diz que ela era filha de Etbaal, rei dos sidônios (1 Reis 16:31), mas não diz isso."},
+  {"t": "05:18", "tipo": "fato", "nota": "Diz em tom de brincadeira que Elias entrou na lista da Interpol e chama isso de dado científico. É humor, sem base no texto."},
+  {"t": "34:37", "tipo": "fato", "nota": "Generaliza que na favela ninguém se mata porque ainda vive o desejo do ter, e que nos lugares de luxo há quem não queira viver pelo tédio de possuir. Não apresenta dado."},
+  {"t": "38:30", "tipo": "doutrina", "nota": "Lê o ribeiro secando como Deus permitindo ou fazendo secar para empurrar Elias ao destino. O texto diz que secou porque não havia chuva na terra."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Falas da equipe, perguntas ao pastor ao lado e louvor se misturam à pregação, e os nomes e a pontuação saem errados."}
+}

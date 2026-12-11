@@ -1,0 +1,87 @@
+{
+ "video_id": "FXyAyefCCac",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:04",
+ "fim_ensino": "31:41",
+ "fora_do_ensino": [
+  {"ini": "18:58", "fim": "20:15", "tipo": "louvor"},
+  {"ini": "21:36", "fim": "24:18", "tipo": "louvor"},
+  {"ini": "28:10", "fim": "30:22", "tipo": "louvor"},
+  {"ini": "31:41", "fim": "38:13", "tipo": "aviso"}
+ ],
+ "texto_base": ["Êxodo 3:13-14"],
+ "tese": "Deus se apresenta a Moisés como Eu sou o que sou, sem adjetivo, porque não se limita a uma circunstância: ele não apenas tem tudo de que a pessoa precisa, ele é tudo de que ela precisa.",
+ "resumo": "Ele abre com a mãe de Moisés, que esconde o filho do decreto de morte, e tira duas lições: o projeto de Deus cresce até escondido, e uma conexão pode transformar um escravo em príncipe. Depois chega à sarça e ao dilema de Moisés: que nome dar ao povo? Mostra que Deus e Senhor não são nomes, que os nomes como Provedor e Curador foram dados por quem viveu aquilo com Deus, e que Deus responde sem adjetivo: Eu sou o que sou. Sem adjetivo, não se limita a uma circunstância e é o que a pessoa precisar. Fecha relendo o Salmos 23 e anunciando Êxodo 33 para a semana seguinte.",
+ "movimentos": [
+  {"t": "00:04", "titulo": "O decreto e a mãe de Moisés", "ideia": "Os hebreus eram escravos e havia um decreto de morte sobre os meninos. A mãe de Moisés, ao gerar um filho, o esconde com medo (Êxodo 2:1-3)."},
+  {"t": "02:40", "titulo": "O menino escondido", "ideia": "Ela escondeu o menino para ele não morrer. Nem todo projeto que Deus dá pode ser colocado no Instagram."},
+  {"t": "05:16", "titulo": "Escondido, o projeto cresce", "ideia": "O texto diz que ela não pôde mais escondê-lo: o menino crescia. O projeto de Deus não depende de vitrine para se desenvolver."},
+  {"t": "06:32", "titulo": "De escravo a príncipe", "ideia": "No colo da mãe Moisés era escravo, no colo da filha de Faraó era príncipe. Para levar a um novo nível, Deus conecta a pessoa com quem pode financiar o propósito."},
+  {"t": "09:12", "titulo": "O palácio, o deserto e a sarça", "ideia": "Moisés cresce no palácio sem conhecer o Deus dos hebreus, aos 80 anos cuida de ovelhas no deserto e recebe o chamado na sarça. O dilema vem em Êxodo 3:13: qual é o seu nome?"},
+  {"t": "10:30", "titulo": "Nome fala de identidade", "ideia": "Deus e Senhor não são nomes, pois existem vários deuses e senhores. Nome fala de identidade e caráter, então Moisés pergunta quem Deus é."},
+  {"t": "13:44", "titulo": "Os nomes que os homens deram", "ideia": "Provedor, Curador, Justificador, Paz, Todo-Poderoso: quem viveu cada experiência com Deus o nomeou assim. O próprio Deus nunca disse que esse era o seu nome."},
+  {"t": "15:02", "titulo": "Eu sou o que sou", "ideia": "Em Êxodo 3:14 a frase não faz sentido em português sem um adjetivo. Deus podia ter escolhido qualquer nome e não colocou adjetivo."},
+  {"t": "17:39", "titulo": "Tudo que você precisar que eu seja", "ideia": "Com um adjetivo, Deus se limitaria a uma circunstância. Sem ele, é amigo na solidão, general na guerra, pão na fome e água na sede."},
+  {"t": "20:15", "titulo": "Deus é tudo que você precisa", "ideia": "A mensagem não é que Deus tem tudo de que você precisa, mas que Deus é tudo de que você precisa."},
+  {"t": "25:36", "titulo": "O Salmos 23 relido", "ideia": "Segundo ele, o nada me faltará não existe no original. O salmista diz que se Deus não faltar, a pessoa não sente falta de mais nada."},
+  {"t": "30:22", "titulo": "Anúncio de Êxodo 33", "ideia": "Diz que a mensagem de fato começa em Êxodo 33:22-23 e promete explicar na semana seguinte por que Moisés viu as costas de Deus."}
+ ],
+ "temas": ["carater-de-deus", "provisao-e-abundancia", "proposito-e-chamado", "ambientes-e-relacionamentos", "palavra-e-revelacao"],
+ "situacoes": [
+  {"id": "comecando", "t": "03:57", "nota": "Nem todo projeto dado por Deus deve ser exposto: alguns precisam ficar escondidos para não morrer."},
+  {"id": "sem-resultado", "t": "05:16", "nota": "O projeto de Deus não depende de vitrine para crescer: até escondido ele se desenvolve."},
+  {"id": "sem-recursos", "t": "06:32", "nota": "Deus não vai te dar coisas, vai te conectar com pessoas que podem financiar o teu propósito."},
+  {"id": "gigante", "t": "17:39", "nota": "No dia da guerra, Deus será o general: ele é o que a pessoa precisar que ele seja."}
+ ],
+ "personagens": ["Moisés", "Joquebede", "Anrão", "Faraó", "Filha de Faraó", "Jetro"],
+ "passagens": [
+  {"ref": "Êxodo 2:1-3", "t": "00:04", "uso": "A mãe de Moisés o esconde do decreto, até não poder mais."},
+  {"ref": "Êxodo 3:13", "t": "09:12", "uso": "Moisés pergunta a Deus qual é o seu nome."},
+  {"ref": "Êxodo 20:7", "t": "10:30", "uso": "Citado para perguntar qual é o nome do Senhor."},
+  {"ref": "Êxodo 3:14", "t": "15:02", "uso": "Texto-base: Eu sou o que sou."},
+  {"ref": "Salmos 23:1", "t": "25:36", "uso": "Relido: se Deus não faltar, a pessoa não sente falta de nada."},
+  {"ref": "Êxodo 33:22-23", "t": "30:22", "uso": "Anúncio da próxima pregação: Moisés vê as costas de Deus."}
+ ],
+ "achados": [
+  {"t": "02:40", "ref": "Êxodo 2:2", "observacao": "Segundo ele, no hebraico formoso não fala de fisionomia, fala de saúde: o menino era saudável.", "conclusao": "Ela escondeu o menino por causa do decreto, e tem projeto que, para não morrer, precisa ser escondido."},
+  {"t": "05:16", "ref": "Êxodo 2:3", "observacao": "O texto diz que ela não podia mais escondê-lo, o que mostra que queria mantê-lo escondido e não conseguiu porque ele crescia.", "conclusao": "O projeto de Deus não depende de vitrine para crescer."},
+  {"t": "06:32", "ref": null, "observacao": "No colo de Joquebede Moisés era escravo, e no colo da filha de Faraó era príncipe.", "conclusao": "Uma conexão pode mudar tudo: o que Deus tem para você não está no céu, está na mão de alguém."},
+  {"t": "10:30", "ref": "Êxodo 3:13", "observacao": "Moisés pergunta o nome porque Deus e Senhor não são nomes, já que existem vários deuses e vários senhores.", "conclusao": "Nome fala de identidade e caráter, então a pergunta de Moisés é sobre o caráter de Deus."},
+  {"t": "13:44", "ref": null, "observacao": "Nomes como Provedor, Curador, Justificador e Todo-Poderoso foram atribuídos por quem viveu aquela experiência com Deus.", "conclusao": "Deus nunca disse que o nome dele era um desses."},
+  {"t": "17:39", "ref": "Êxodo 3:14", "observacao": "Eu sou só faz sentido com um adjetivo, e Deus não colocou nenhum. Segundo ele, o original traduz como Eu sou tudo que você precisar que eu seja.", "conclusao": "Com um adjetivo Deus se limitaria a uma circunstância, e como é ilimitado, é o que a pessoa precisar."},
+  {"t": "25:36", "ref": "Salmos 23:1", "observacao": "Ele afirma que o nada me faltará não existe no original e que o salmista não falava de coisas, como uma Porsche ou uma mansão.", "conclusao": "Se Deus não faltar, a pessoa não sente falta de mais nada, porque Deus é plenamente suficiente."}
+ ],
+ "frases": [
+  {"t": "03:57", "texto": "Tem projeto que para não morrer você precisa esconder.", "destaque": false},
+  {"t": "03:57", "texto": "Nem todo projeto que Deus te dá você pode colocar no Instagram.", "destaque": false},
+  {"t": "05:16", "texto": "Só que o de Deus até escondido ele se desenvolve.", "destaque": false},
+  {"t": "06:32", "texto": "Deus não vai te dar coisas, Deus vai te conectar com pessoas que podem financiar o teu propósito.", "destaque": true},
+  {"t": "06:32", "texto": "O que Deus tem para você não tá no céu. Tá na mão de alguém.", "destaque": true},
+  {"t": "10:30", "texto": "Nome fala de identidade, caráter.", "destaque": false},
+  {"t": "17:39", "texto": "Porque se Deus colocasse um adjetivo, Deus estaria se limitando a uma circunstância.", "destaque": false},
+  {"t": "17:39", "texto": "O dia que você tiver sozinho, eu vou ser o teu amigo. O dia que você tiver na guerra, eu vou ser o seu general.", "destaque": false},
+  {"t": "20:15", "texto": "Deus não tem tudo que você precisa. Deus é tudo que você precisa.", "destaque": true},
+  {"t": "26:54", "texto": "O salmista nunca quis dizer: Se Deus for o meu pastor, ele vai me dar tudo o que eu quero.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:22", "tipo": "humor", "titulo": "Crente não faz filhos, faz tribos", "resumo": "Brinca que o casal de Êxodo 2 casa no verso um e já tem filho no verso dois, e que crente não faz filhos, faz tribos."},
+  {"t": "07:53", "tipo": "humor", "titulo": "Moisés no palácio", "resumo": "Imagina Moisés no palácio com as melhores faculdades, celular de última geração e carro de luxo, para ilustrar o contraste com o deserto."},
+  {"t": "10:30", "tipo": "analogia", "titulo": "O nome revela quem é", "resumo": "Compara com pessoas conhecidas: ao ouvir um nome, lembramos de quem a pessoa é, de modo que nome fala de identidade."},
+  {"t": "16:22", "tipo": "analogia", "titulo": "Eu sou o quê?", "resumo": "Mostra que alguém que diz só eu sou provoca a pergunta é o quê, e precisa de um adjetivo, como cantor ou empresário, para se definir."}
+ ],
+ "aplicacoes": [
+  "Guardar o projeto que Deus deu sem expor tudo, porque o de Deus cresce até escondido.",
+  "Buscar a conexão certa, pois o que Deus tem para você pode estar na mão de alguém.",
+  "Buscar a Deus por quem ele é, não apenas pelo que ele tem para dar.",
+  "Ler o Salmos 23 como a suficiência de Deus, não como uma lista de coisas a receber."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "02:40", "tipo": "original", "nota": "Afirma que formoso no hebraico fala de saúde e não de aparência. Conferir no original antes de citar."},
+  {"t": "17:39", "tipo": "original", "nota": "Atribui ao hebraico de Êxodo 3:14 o sentido Eu sou tudo que você precisar que eu seja. É leitura dele da expressão, a tradução usual é Eu sou o que sou."},
+  {"t": "25:36", "tipo": "original", "nota": "Afirma que o nada me faltará de Salmos 23:1 não existe no original e que o sentido é se Deus não faltar, não sinto falta de nada. Conferir antes de citar."},
+  {"t": "30:22", "tipo": "doutrina", "nota": "Diz que Moisés foi o único homem que viu as costas de Deus. É leitura dele de Êxodo 33, a ser explicada na pregação seguinte."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e falas da equipe se misturam à fala, e de 18:58 a 24:18 e de 28:10 a 30:22 a legenda traz quase só canto."}
+}

@@ -1,0 +1,97 @@
+{
+ "video_id": "s6SOvnxGySA",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "55:36",
+ "fora_do_ensino": [
+  {"ini": "27:49", "fim": "29:11", "tipo": "louvor"},
+  {"ini": "39:45", "fim": "42:21", "tipo": "louvor"},
+  {"ini": "43:40", "fim": "44:59", "tipo": "louvor"}
+ ],
+ "texto_base": ["2 Samuel 9:1-5"],
+ "tese": "Lodebar não é arma do diabo nem terra do esquecimento: é o esconderijo em que Deus preserva quem não escolheu estar ali, e quem aprende a ver Deus onde está descobre que a alegria mora no caminho, não no topo.",
+ "resumo": "Ele abre com um júri popular: Saul e Davi erraram, a plateia condena Davi, mas Deus rejeitou só Saul. A resposta dele é que Davi pecou contra a santidade de Deus, um tropeço, e Saul contra a autoridade de Deus, o que revela soberba, a única coisa a que Deus resiste. Da queda de Saul chega a Mefibosete, o neto que ficou coxo num acidente e foi parar em Lodebar. Em vez de tratar Lodebar como terra do esquecimento, lê o lugar como esconderijo secreto de Deus e pede que a igreja pare de reclamar do lugar e passe a ver Deus onde está. A alegria está no caminho, e o milagre pode vir diferente do que se desenhou. Termina em Maquir, o dono da casa que sustenta sem aparecer.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Os dois réus", "ideia": "Saul poupou o rei de Amaleque contra a ordem de Deus. Davi cometeu adultério e planejou a morte de Urias. A plateia condena Davi, mas Deus rejeitou o reinado de Saul e não o de Davi."},
+  {"t": "03:58", "titulo": "Santidade e autoridade", "ideia": "Davi pecou contra a santidade de Deus, o que revela um deslize. Saul pecou contra a autoridade de Deus, o que revela soberba. Deus nunca teve dificuldade com fraqueza, mas sempre resistiu à soberba, e Saul acabou se matando para não perder o trono."},
+  {"t": "07:58", "titulo": "A queda de Mefibosete", "ideia": "Com a morte de Saul e dos filhos, a babá foge com o neto do rei, tropeça e ele fica coxo. Foi um acidente, e Mefibosete herda uma consequência que não escolheu."},
+  {"t": "10:34", "titulo": "Lodebar, a pregação que nunca ouviu", "ideia": "Diz que sempre ouviu Lodebar tratada como terra do esquecimento e como o pior lugar para estar. Propõe uma leitura diferente e começa a ler 2 Samuel 9 com um pastor da equipe."},
+  {"t": "14:32", "titulo": "Quem expõe a fragilidade", "ideia": "O rei só perguntou se havia alguém vivo, e Ziba já responde que é aleijado. Há gente que gosta de expor a fraqueza alheia para impedir o acesso a favores. Ele relê Pedro: afundou, mas andou."},
+  {"t": "18:26", "titulo": "Esconderijo secreto de Deus", "ideia": "Lodebar não estava nos planos de Mefibosete, mas o diabo não conseguiu destruí-lo ali. Lodebar é um esconderijo em que Deus guarda um príncipe com vida."},
+  {"t": "22:28", "titulo": "Jerusalém ou Lodebar", "ideia": "Todo mundo prefere Jerusalém, que dá curtida, e ninguém mostra a casa sem reboco. Mas é melhor passar um tempo em Lodebar vivo do que aparecer em Jerusalém e morrer. O problema muitas vezes é o olhar."},
+  {"t": "26:25", "titulo": "Ver Deus onde se está", "ideia": "Quem não tem bons olhos faz o paraíso virar inferno, e quem vê Deus onde está faz a periferia virar favela abençoada. Jó viu Deus até no caos e por isso viveu de forma mais leve."},
+  {"t": "31:50", "titulo": "A alegria está no caminho", "ideia": "As pregações costumam alimentar o desejo de ter mais. Ele diz que a vida vale a pena em Lodebar e que esperar chegar ao topo para ser feliz é um erro. Enquanto a graça não chega, a misericórdia sustenta."},
+  {"t": "34:27", "titulo": "O milagre fora do desenho", "ideia": "Nem sempre o milagre acontece como se quer, e isso não significa que não haja milagre. Conta o terno usado que recebeu e diz que Mefibosete pode agradecer por estar vivo, mesmo sem palácio. Quem só é feliz com circunstância favorável é escravo dela."},
+  {"t": "44:59", "titulo": "Gratidão pelo que já se tem", "ideia": "Manda agradecer pela casa, pelo carro, pelo casamento, pelos filhos e pela empresa, que antes eram sonho. Para de reclamar e de só ver o lado ruim."},
+  {"t": "50:27", "titulo": "A casa de Maquir", "ideia": "O texto diz primeiro que Mefibosete estava na casa de Maquir e só depois cita Lodebar. Ele não está esquecido, está protegido. Ninguém prega Maquir, mas a coluna não aparece, só segura tudo de pé."}
+ ],
+ "temas": ["sofrimento-e-processo", "memoria-e-gratidao", "mente-e-coracao", "orgulho-e-humildade", "provisao-e-abundancia"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "53:02", "nota": "Mefibosete não está esquecido, está protegido: Deus tem um Maquir para cuidar de quem é dele."},
+  {"id": "esperando", "t": "33:10", "nota": "Enquanto a graça não chega, a misericórdia sustenta."},
+  {"id": "criticas", "t": "17:07", "nota": "Nunca criticar quem caiu de uma altura que você nunca esteve, e não dar ouvido a quem gosta de expor fraqueza."},
+  {"id": "casamento-familia", "t": "25:06", "nota": "Quem culpa a família em que nasceu precisa de nova visão, não de outro lugar."},
+  {"id": "injustica", "t": "38:26", "nota": "Mefibosete tinha motivos para reclamar, mas pôde agradecer por estar vivo."},
+  {"id": "sem-recursos", "t": "53:02", "nota": "Deus sabe na mão de quem está o recurso e levanta pessoas estratégicas para sustentar o propósito."},
+  {"id": "cansado", "t": "54:20", "nota": "Quem sustenta a casa não pode desistir, porque se desistir a casa toda cai."}
+ ],
+ "personagens": ["Saul", "Davi", "Urias", "Mefibosete", "Jonatas", "Ziba", "Maquir", "Jó", "Pedro"],
+ "passagens": [
+  {"ref": "1 Samuel 15", "t": "00:00", "uso": "O erro de Saul: poupou o rei de Amaleque contra a ordem de Deus."},
+  {"ref": "2 Samuel 11", "t": "01:19", "uso": "O erro de Davi: adultério e a morte de Urias."},
+  {"ref": "1 Samuel 31:4", "t": "06:38", "uso": "Saul cai sobre a própria lança para não ser capturado."},
+  {"ref": "2 Samuel 9:1-5", "t": "13:12", "uso": "Texto-base: Davi procura alguém da casa de Saul e Ziba indica Mefibosete."},
+  {"ref": "Mateus 14:28-31", "t": "15:48", "uso": "Pedro afundou, mas antes andou sobre as águas."},
+  {"ref": "Mateus 6:22-23", "t": "23:45", "uso": "Olhos bons enchem o corpo de luz, olhos maus, de trevas."},
+  {"ref": "Jó 1:21", "t": "30:31", "uso": "Jó vê Deus no caos: Deus deu, Deus tomou, bendito seja o nome."},
+  {"ref": "2 Samuel 9:4", "t": "50:27", "uso": "Mefibosete está na casa de Maquir, em Lodebar."}
+ ],
+ "achados": [
+  {"t": "03:58", "ref": null, "observacao": "Compara os dois erros: Davi pecou contra a santidade de Deus, e Saul contra a autoridade de Deus.", "conclusao": "O pecado de Davi revela um deslize, o de Saul revela soberba, e Deus nunca encontrou dificuldade com fraqueza, mas sempre resistiu ao soberbo."},
+  {"t": "10:34", "ref": null, "observacao": "A babá deixou o bebê cair, o que foi um acidente, nada premeditado.", "conclusao": "Nem toda desgraça é ataque do diabo: Mefibosete herdou uma consequência sem ter feito nada de errado."},
+  {"t": "14:32", "ref": "2 Samuel 9:3", "observacao": "O rei só perguntou se havia alguém vivo, mas Ziba já responde que é aleijado.", "conclusao": "Há quem tenha habilidade de expor a fragilidade alheia para impedir o acesso a favores."},
+  {"t": "19:45", "ref": "2 Samuel 9:4", "observacao": "Segundo ele, Lodebar significa terra sem pasto, não terra do esquecimento, e o diabo não conseguiu destruir Mefibosete ali.", "conclusao": "Lodebar é um esconderijo secreto de Deus para guardar um príncipe com vida."},
+  {"t": "51:45", "ref": "2 Samuel 9:4", "observacao": "O texto cita primeiro a casa de Maquir e só depois o lugar, Lodebar.", "conclusao": "Quem só prega Lodebar enxerga o que falta e não percebe o que já tem: Mefibosete estava protegido."},
+  {"t": "54:20", "ref": "2 Samuel 9:4", "observacao": "Todo mundo prega Davi, Lodebar e Mefibosete, e ninguém prega Maquir, que não é o principal do texto, mas é quem protege.", "conclusao": "O papel da coluna não é aparecer, é segurar a casa de pé, e quem a sustenta não pode desistir."}
+ ],
+ "frases": [
+  {"t": "03:58", "texto": "Davi pecou contra a santidade de Deus. Saul pecou contra a autoridade de Deus.", "destaque": true},
+  {"t": "06:38", "texto": "Deus nunca encontrou dificuldade de lidar com fraqueza, mas Deus sempre resistiu à soberba.", "destaque": false},
+  {"t": "17:07", "texto": "Nunca critique alguém que caiu de uma altura que você nunca esteve.", "destaque": false},
+  {"t": "19:45", "texto": "Lodebar é um esconderijo secreto de Deus para guardar um príncipe em vida.", "destaque": false},
+  {"t": "19:45", "texto": "Às vezes Deus vai usar lugares improváveis para te esconder.", "destaque": false},
+  {"t": "21:03", "texto": "Mas toma muito cuidado para não reclamar do esconderijo que Deus está usando para te preservar.", "destaque": false},
+  {"t": "21:03", "texto": "Você não tá atrasado, você está sendo preservado.", "destaque": true},
+  {"t": "23:45", "texto": "O problema nem sempre tá no lugar. O problema muitas vezes está na forma como você olha para ele.", "destaque": false},
+  {"t": "26:25", "texto": "Tem gente aqui que Deus só precisa trocar a visão que ela tem sobre o lugar que ela está.", "destaque": false},
+  {"t": "33:10", "texto": "Alegria não tá no topo. Alegria tá no caminho.", "destaque": true},
+  {"t": "33:10", "texto": "Mas enquanto a graça não chega, a misericórdia te sustenta.", "destaque": false},
+  {"t": "34:27", "texto": "Nem sempre o milagre acontece como você quer.", "destaque": false},
+  {"t": "42:21", "texto": "Se você só consegue ser feliz quando a circunstância é favorável, isso é o sinal que você se tornou escravo das circunstâncias.", "destaque": false},
+  {"t": "54:20", "texto": "Nem tua família sabe, mas você é a coluna que Deus levantou para segurar a casa de pé.", "destaque": false},
+  {"t": "55:36", "texto": "pare de olhar pro que falta e comece ver tudo que Deus já fez.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "15:48", "tipo": "analogia", "titulo": "A releitura de Pedro", "resumo": "Em vez de dizer 'não faça como Pedro, que afundou', propõe lembrar que Pedro afundou, mas andou sobre as águas, algo que quem critica nunca fez."},
+  {"t": "22:28", "tipo": "analogia", "titulo": "Jerusalém e Lodebar", "resumo": "Uma selfie em Jerusalém atrai curtida e ninguém mostra a parede sem reboco ou a panela amassada, por isso ninguém faz caravana para Lodebar."},
+  {"t": "34:27", "tipo": "testemunho", "titulo": "O terno usado", "resumo": "Ainda novo e sem dinheiro, pediu a Deus um terno como o de um pastor. Um evangelista da rua lhe deu um terno usado, da mesma cor. Ele esperava um novo, mas era o milagre."},
+  {"t": "43:40", "tipo": "ilustracao", "titulo": "A senhora de 91 anos de pé", "resumo": "Uma senhora de 91 anos, de bengala, ficou de pé em meio ao louvor sem que ninguém pedisse e disse que era porque Jesus estava com ela. Ele usa isso para mostrar o que faz ver Deus."}
+ ],
+ "aplicacoes": [
+  "Parar de reclamar do lugar em que está e pedir a Deus que mostre nele o esconderijo que o preserva.",
+  "Agradecer a Deus pela casa, pelo carro, pelo casamento, pelos filhos e pelo trabalho, sem esperar chegar ao topo para ser feliz.",
+  "Reconhecer os milagres que já acontecem, mesmo quando vieram de forma diferente da esperada.",
+  "Evitar expor a fraqueza dos outros e não criticar quem caiu de uma altura que você nunca esteve.",
+  "Valorizar quem sustenta a sua casa e quem Deus levantou para cuidar de você."
+ ],
+ "apelo": {"t": "55:36", "tipo": "convite", "resumo": "Convida quem está pela primeira vez a voltar nas próximas terças-feiras e a ficar para um momento de apresentação da igreja, e encerra com a bênção."},
+ "cuidados": [
+  {"t": "06:38", "tipo": "fato", "nota": "Diz que no dia da morte de Saul todos os filhos dele foram executados. Conferir em 1 Samuel 31, que registra a morte de alguns filhos."},
+  {"t": "09:16", "tipo": "fato", "nota": "Chama Mefibosete de bebê no momento da queda. Conferir a idade dele no texto bíblico antes de repetir."},
+  {"t": "10:34", "tipo": "fato", "nota": "Anuncia 'Primeira Samuel capítulo 9', mas o texto lido depois é de 2 Samuel 9."},
+  {"t": "19:45", "tipo": "original", "nota": "Afirma que Lodebar significa terra sem pasto, e não terra do esquecimento. Conferir no hebraico antes de citar."},
+  {"t": "53:02", "tipo": "doutrina", "nota": "Declara como palavra profética que Deus levantará pessoas estratégicas para financiar o propósito de quem ouve. É declaração dele, sem texto que a sustente."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muito diálogo entre vozes, com louvor e eco no meio, nomes mal transcritos e trechos de piada que quebram o fio do argumento."}
+}

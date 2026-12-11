@@ -1,0 +1,93 @@
+{
+ "video_id": "khLRyzqG6Ms",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "45:57",
+ "fora_do_ensino": [
+  {"ini": "45:57", "fim": "58:46", "tipo": "apelo"}
+ ],
+ "texto_base": ["1 Samuel 16:1-2"],
+ "tese": "Deus encerra ciclos mesmo quando os sentimentos continuam, e quem se prende ao que ele já rejeitou, por dó ou por gratidão, não acessa a nova estação.",
+ "resumo": "Ele parte da mente, que trabalha com memória e imaginação, e usa Davi para mostrar a memória como ponto de apoio. Depois recapitula a queda de Saul, que perdeu um princípio para não perder o povo. O centro é a pergunta de Deus a Samuel: até quando terás dó de Saul? Um homem que ouve Deus desde criança fica preso pelo sentimento, enquanto Deus já tinha outro rei. Daí vêm a diferença entre recomeço e novo começo, a sabedoria de discernir estações, a gratidão que vira prisão e o vinho de Caná. O fecho é duro: Samuel, que tinha dó, passa a temer a morte pela mão de Saul. O ciclo que não se fecha mata.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "Memória e imaginação", "ideia": "A mente guarda o passado e projeta o futuro. A fé leva além da imaginação, e a memória bem usada vira ventre de esperança."},
+  {"t": "03:57", "titulo": "O ponto de apoio de Davi", "ideia": "Diante de Golias, Davi se apoia no histórico com o leão e o urso e atribui o livramento ao Senhor, não à própria habilidade."},
+  {"t": "07:53", "titulo": "Saul perde o reinado", "ideia": "Saul começa bem, mas não espera Samuel e oferece o sacrifício. Deus trabalha com princípio, não com método, e o pragmatismo custa o trono."},
+  {"t": "15:42", "titulo": "Deus já tinha outro rei", "ideia": "O texto diz que Deus já tinha buscado um homem segundo o seu coração: ele se antecipa à necessidade."},
+  {"t": "17:00", "titulo": "Até quando terás dó?", "ideia": "O apego de Samuel ao velho o impede de acessar o novo. A fé não anula o sentimento, mas o sentimento não obriga Deus a validar nada."},
+  {"t": "22:18", "titulo": "Recomeço e novo começo", "ideia": "No recomeço a pessoa volta à mesma planta, como o vaso refeito. No novo começo Deus troca o ponto de partida."},
+  {"t": "24:54", "titulo": "Tempos e estações", "ideia": "Deus é imutável, mas muda os tempos e as estações. Quem não discerne fica parado numa estação em que Deus já não está."},
+  {"t": "27:31", "titulo": "Gratidão que vira prisão", "ideia": "Ser grato a quem foi bom por um tempo não obriga a ficar estagnado. Quem ama de verdade tem prazer em ver a pessoa crescer."},
+  {"t": "30:07", "titulo": "Decidir pelo que Deus fala", "ideia": "O sentimento oscila. Fé é decidir pelo que Deus fala, e liberdade é negar a própria vontade por amor a ele."},
+  {"t": "39:23", "titulo": "O melhor vinho do homem", "ideia": "Em Caná, o primeiro vinho era o melhor que o homem tinha. Às vezes coisas boas acabam para a pessoa acessar o que só Deus pode dar."},
+  {"t": "43:22", "titulo": "O ciclo que mata", "ideia": "Samuel, que tinha dó de Saul, agora teme ser morto por ele. O que a pessoa não fecha pode destruí-la."}
+ ],
+ "temas": ["tempos-estacoes-ciclos", "mente-e-coracao", "obediencia-e-entrega", "memoria-e-gratidao", "maturidade-espiritual"],
+ "situacoes": [
+  {"id": "fim-de-ciclo", "t": "20:59", "nota": "Ciclos se encerram mesmo que os sentimentos continuem."},
+  {"id": "decisao", "t": "31:30", "nota": "Não tomar decisão permanente por sentimento temporário."},
+  {"id": "perda", "t": "42:02", "nota": "Às vezes Deus permite que coisas boas acabem."},
+  {"id": "amizades", "t": "44:39", "nota": "A consciência já sabe quais lugares e alianças não combinam com o propósito."},
+  {"id": "afastado", "t": "45:57", "nota": "Convite a quem se afastou e foi paralisado por um relacionamento ou sociedade."},
+  {"id": "tentacao", "t": "48:38", "nota": "Vícios tratados como falta: todo excesso revela uma falta."}
+ ],
+ "personagens": ["Samuel", "Saul", "Davi", "Golias", "Jessé", "Jeremias", "Paulo", "Jesus", "Ana"],
+ "passagens": [
+  {"ref": "Lamentações 3:21", "t": "02:39", "uso": "Trazer à memória o que dá esperança."},
+  {"ref": "1 Samuel 17:33-37", "t": "03:57", "uso": "Davi diante de Saul, apoiado no leão e no urso."},
+  {"ref": "Salmos 89:20", "t": "07:53", "uso": "Foi Deus quem achou Davi."},
+  {"ref": "1 Samuel 13:8-14", "t": "09:10", "uso": "Saul sacrifica sem esperar Samuel e perde o reino."},
+  {"ref": "1 Samuel 16:1", "t": "17:00", "uso": "Texto-base: até quando terás dó de Saul?"},
+  {"ref": "Daniel 2:21", "t": "24:54", "uso": "Deus muda os tempos e as estações."},
+  {"ref": "Mateus 16:24-25", "t": "36:13", "uso": "Negar a si mesmo e perder a vida para achá-la."},
+  {"ref": "Isaías 43:18-19", "t": "39:23", "uso": "Não lembrar das coisas passadas: Deus faz coisa nova."},
+  {"ref": "Filipenses 3:13", "t": "39:23", "uso": "Esquecer o que fica para trás e prosseguir."},
+  {"ref": "João 2:1-11", "t": "39:23", "uso": "A água transformada em vinho em Caná."},
+  {"ref": "1 Samuel 16:2", "t": "43:22", "uso": "Samuel teme que Saul o mate."}
+ ],
+ "achados": [
+  {"t": "05:16", "ref": "1 Samuel 17:37", "observacao": "Davi não diz que venceu o leão e o urso: diz que o Senhor o livrou.", "conclusao": "Ele nunca atribuiu os bons resultados à própria habilidade."},
+  {"t": "13:07", "ref": "1 Samuel 13:11", "observacao": "Saul justifica o sacrifício dizendo que o povo se espalhava e que Samuel não veio no prazo.", "conclusao": "Quando dá errado, o arrogante responsabiliza o outro. Para não perder o povo, Saul perdeu o princípio e depois o reinado."},
+  {"t": "15:42", "ref": "1 Samuel 13:14", "observacao": "O texto diz 'já tem buscado' e 'já lhe tem ordenado': o novo rei já estava providenciado.", "conclusao": "Deus prepara a provisão antes de a necessidade surgir."},
+  {"t": "17:00", "ref": "1 Samuel 16:1", "observacao": "O que não deixa Samuel se mover é a dó que sente de Saul.", "conclusao": "O apego ao velho bloqueia o acesso ao novo."},
+  {"t": "28:49", "ref": "1 Samuel 16:1", "observacao": "Antes de enviar Samuel a Jessé, Deus diz 'vem'.", "conclusao": "Samuel estava no lugar errado: a emoção o paralisou numa estação de que Deus já tinha saído."},
+  {"t": "42:02", "ref": "João 2:10", "observacao": "O primeiro vinho não era inferior: era o melhor que o homem tinha.", "conclusao": "O melhor do homem não se compara ao que só Jesus faz, e às vezes precisa acabar."},
+  {"t": "43:22", "ref": "1 Samuel 16:2", "observacao": "Samuel tinha dó de Saul, e no verso seguinte tem medo de que Saul o mate.", "conclusao": "O ciclo que a pessoa não fecha é o que a mata."}
+ ],
+ "frases": [
+  {"t": "02:39", "texto": "A memória, quando ela é bem usada, ela se torna um ventre de esperança.", "destaque": true},
+  {"t": "02:39", "texto": "O maior campo de batalha é a mente.", "destaque": false},
+  {"t": "06:33", "texto": "Quem sai contando com a sorte pode não voltar vivo para contar a história.", "destaque": false},
+  {"t": "10:29", "texto": "Deus não trabalha com método, Deus trabalha com princípio.", "destaque": false},
+  {"t": "14:24", "texto": "Ele perdeu um princípio para não perder o povo. Resultado, perdeu o reinado.", "destaque": false},
+  {"t": "14:24", "texto": "Quem honra princípio, pelo princípio é honrado. Quem quebra princípio, pelo princípio é quebrado.", "destaque": false},
+  {"t": "17:00", "texto": "Caminhos antigos não te levarão a novos destinos.", "destaque": false},
+  {"t": "20:59", "texto": "A fé não anula o que você sente.", "destaque": true},
+  {"t": "20:59", "texto": "Ciclos se encerram mesmo que sentimentos continuem.", "destaque": false},
+  {"t": "23:35", "texto": "O apego é o maior inimigo da mudança.", "destaque": true},
+  {"t": "24:54", "texto": "Sabedoria é saber discernir os tempos e as estações.", "destaque": false},
+  {"t": "31:30", "texto": "Ou você continua tomando decisões permanentes por conta de sentimentos temporários, ou você hoje deixa de lado a tua vontade para fazer o que Deus tá falando.", "destaque": true},
+  {"t": "31:30", "texto": "O teu erro é que você está tentando levar para o teu futuro quem Deus já falou que tem que ficar no teu passado.", "destaque": false},
+  {"t": "34:07", "texto": "Quem faz tudo o que quer não é livre, é escravo do próprio desejo.", "destaque": false},
+  {"t": "42:02", "texto": "Tem horas que o melhor que o homem pode nos oferecer tem que acabar.", "destaque": false},
+  {"t": "43:22", "texto": "O ciclo que você não fecha é o ciclo que te mata.", "destaque": false},
+  {"t": "48:38", "texto": "Todo excesso revela uma falta.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:20", "tipo": "testemunho", "titulo": "A casa da mãe", "resumo": "Ao construir uma casa para a mãe, ficava imaginando como seria, e Deus proporcionou algo além do que ele tinha imaginado."},
+  {"t": "23:35", "tipo": "analogia", "titulo": "Apego à casa e ao bairro", "resumo": "Quem se apega emocionalmente a uma casa, a um bairro ou a uma empresa nunca vai querer sair."},
+  {"t": "26:14", "tipo": "analogia", "titulo": "A empresa que só aceita dinheiro vivo", "resumo": "Quem herda um negócio e insiste em trabalhar só com cédulas não consegue mantê-lo: o tempo mudou, e quem não acompanha fica preso a um método."}
+ ],
+ "aplicacoes": [
+  "Identificar o Saul que Deus já rejeitou e que você ainda tenta manter de pé.",
+  "Separar gratidão de obrigação: ser grato não significa ficar para sempre.",
+  "Decidir pelo que Deus fala, não pelo que você sente naquele dia.",
+  "Filtrar o que fica na memória e guardar os livramentos como ponto de apoio."
+ ],
+ "apelo": {"t": "45:57", "tipo": "reconciliacao", "resumo": "Chama quem está afastado ou paralisado e quer fechar um ciclo. Dezenas de pessoas sobem ao altar para orar."},
+ "cuidados": [
+  {"t": "11:49", "tipo": "fato", "nota": "Apresenta pragmatismo como termo da psicologia e o define como buscar o objetivo a qualquer custo. O sentido filosófico da palavra é outro."}
+ ],
+ "qualidade": {"legenda": "boa", "obs": "Pontuação melhor que a média. Entre 34:07 e 39:23 a fala vem em eco e com música."}
+}

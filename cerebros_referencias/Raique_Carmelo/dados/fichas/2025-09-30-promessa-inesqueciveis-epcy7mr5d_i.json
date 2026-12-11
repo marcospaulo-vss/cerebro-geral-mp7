@@ -1,0 +1,104 @@
+{
+ "video_id": "EpcY7mR5D_I",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "54:59",
+ "fora_do_ensino": [
+  {"ini": "40:36", "fim": "43:49", "tipo": "louvor"},
+  {"ini": "51:01", "fim": "52:19", "tipo": "apelo"},
+  {"ini": "54:59", "fim": "57:39", "tipo": "louvor"},
+  {"ini": "57:39", "fim": "58:58", "tipo": "oracao"}
+ ],
+ "texto_base": ["1 Reis 18:41-44"],
+ "tese": "Quando o cenário contradiz o que Deus falou, a pessoa deve se apoiar no que ouviu dele: a chuva abundante veio de uma nuvem do tamanho de uma mão, e o ribeiro seco não encerra a provisão.",
+ "resumo": "Ele recapitula a semana anterior: o ribeiro de Querite seca, mas Elias recebe a direção de ir a Sarepta, onde uma viúva com um punhado de farinha vive um milagre diário durante toda a crise. Depois mostra Elias escondido por Deus de um rei que o procura e chega ao Monte Carmelo. Em 1 Reis 18 o profeta ouve o ruído de uma chuva abundante, mas o servo olha sete vezes e só vê uma nuvem pequena. Ele conta a própria infância, quando ouvia promessas que a casa dele negava, e conclui que ninguém deve deixar o cenário apagar o que Deus o fez ouvir. Termina em 1 Reis 19, com Elias pedindo a morte e o anjo voltando uma segunda vez.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O ribeiro seco e a nova direção", "ideia": "Elias fica sem água no ribeiro, mas não sem direção: Deus o manda a Sarepta. Ribeiro seco não é fim da provisão, é Deus movendo a pessoa para um milagre novo."},
+  {"t": "02:35", "titulo": "O pouco na mão da viúva", "ideia": "A viúva só tem um punhado de farinha. O que ele chama de pouco, Deus chama de começo, e o pouco precisa das mãos certas e de uma palavra."},
+  {"t": "06:31", "titulo": "Milagre diário durante a crise", "ideia": "Por três anos e meio a viúva abre a panela e vê farinha. O pouco entregue a Deus pode virar multiplicação."},
+  {"t": "10:33", "titulo": "O profeta que ninguém acha", "ideia": "O rei procura Elias em toda nação e não o encontra. Quando Deus esconde, ninguém acha."},
+  {"t": "13:33", "titulo": "O ruído da chuva abundante", "ideia": "No Carmelo, Elias vence o desafio e ouve o ruído de uma abundante chuva. O servo, porém, olha o mar e não vê nada."},
+  {"t": "17:27", "titulo": "Testemunho: ouvir uma coisa e viver outra", "ideia": "Ele conta a infância pobre, dormindo na igreja e ouvindo que viajaria o mundo sem ter nem mochila. Daí tira a mensagem: não deixar o cenário apagar o que Deus fez ouvir."},
+  {"t": "30:28", "titulo": "Apoiar-se no que Deus falou", "ideia": "Quando o cenário disser que acabou, a pessoa se apoia no que ouviu de Deus, mesmo que quem está perto não ouça."},
+  {"t": "35:01", "titulo": "A nuvem do tamanho de uma mão", "ideia": "Na sétima vez o servo vê uma nuvem pequena, que não combina com a chuva abundante. Deus não depende de nuvem grande."},
+  {"t": "43:49", "titulo": "O som da novidade", "ideia": "Quem se envolve no som da novidade perde a tristeza pelo ribeiro seco, porque o que vem é maior que o que secou."},
+  {"t": "46:41", "titulo": "Mesmo local, outra frequência", "ideia": "Só Elias ouviu a chuva, embora o servo e o rei estivessem no mesmo lugar. Nem todos vão entender o que Deus fez a pessoa ouvir."},
+  {"t": "49:41", "titulo": "Elias pede a morte", "ideia": "Depois de vencer 850 profetas e ouvir a chuva, Elias pede para morrer. O anjo o toca duas vezes: Deus não desiste de quem cai."}
+ ],
+ "temas": ["fe-e-confianca", "palavra-e-revelacao", "provisao-e-abundancia", "milagres-e-sobrenatural", "tempos-estacoes-ciclos", "amor-e-graca"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "02:35", "nota": "O que a pessoa chama de pouco, Deus chama de começo, e o pouco entregue a ele pode ser multiplicado."},
+  {"id": "esperando", "t": "16:09", "nota": "Quando o que Deus falou não combina com o cenário, a pessoa segue acreditando no que ouviu."},
+  {"id": "fe-fraca", "t": "30:28", "nota": "Quando parecer mentira o que Deus falou, a pessoa se apoia nele, não no cenário."},
+  {"id": "sem-valor", "t": "37:36", "nota": "Quem se sente pequeno pode ser a nuvem que Deus levantou para trazer chuva sobre a casa."},
+  {"id": "perda", "t": "43:49", "nota": "O ribeiro que secou, a porta fechada ou o contrato desfeito perdem o poder sobre as emoções diante do que vem."},
+  {"id": "cansado", "t": "51:01", "nota": "Mesmo Elias pediu a morte depois de uma vitória, e a pessoa pode mostrar a fraqueza a Deus sem vergonha."},
+  {"id": "criticas", "t": "46:41", "nota": "Nem todo mundo vai entender o que Deus fez a pessoa ouvir, nem a própria família."}
+ ],
+ "personagens": ["Elias", "Viúva de Sarepta", "Obadias", "Acabe"],
+ "passagens": [
+  {"ref": "1 Reis 17:3-4", "t": "00:00", "uso": "O ribeiro de Querite e os corvos que sustentavam o profeta."},
+  {"ref": "1 Reis 17:9", "t": "00:00", "uso": "O ribeiro seca e Deus manda Elias a Sarepta."},
+  {"ref": "1 Reis 17:12", "t": "02:35", "uso": "A viúva diz que só tem um punhado de farinha."},
+  {"ref": "1 Reis 17:14", "t": "03:52", "uso": "A farinha e o azeite não acabam até Deus dar chuva."},
+  {"ref": "1 Reis 18:10", "t": "10:33", "uso": "O rei mandou procurar Elias em toda nação e não o achou."},
+  {"ref": "1 Reis 18:41", "t": "13:33", "uso": "Elias ouve o ruído de uma chuva abundante."},
+  {"ref": "1 Reis 18:42", "t": "14:50", "uso": "Elias sobe ao cume do Carmelo e se inclina por terra."},
+  {"ref": "1 Reis 18:43", "t": "16:09", "uso": "O servo olha o mar e diz que não há nada."},
+  {"ref": "1 Reis 18:44", "t": "35:01", "uso": "Na sétima vez surge uma nuvem do tamanho da mão de um homem."},
+  {"ref": "1 Coríntios 1:27-28", "t": "37:36", "uso": "Deus escolhe as coisas loucas e as que não são."},
+  {"ref": "1 Reis 19:4", "t": "49:41", "uso": "Elias, depois da vitória, pede a morte debaixo do zimbro."},
+  {"ref": "1 Reis 19:5-7", "t": "52:19", "uso": "O anjo o toca e volta uma segunda vez com pão e água."}
+ ],
+ "achados": [
+  {"t": "00:00", "ref": "1 Reis 17:9", "observacao": "O ribeiro secou, mas Elias não ficou sem direção: Deus mandou que ele se levantasse e fosse a Sarepta.", "conclusao": "Ribeiro seco não significa fim da provisão. Deus quer que a pessoa se movimente para onde acontecerá um milagre novo."},
+  {"t": "02:35", "ref": "1 Reis 17:12", "observacao": "A viúva diz que só tem um punhado de farinha, e para ela isso não bastava para viver um milagre.", "conclusao": "O que a pessoa chama de pouco, Deus chama de começo. Quem tem olhar de escassez não percebe o que Deus já colocou na sua mão."},
+  {"t": "06:31", "ref": "1 Reis 17:14", "observacao": "Elias disse que a farinha e o azeite não faltariam enquanto não chovesse, e a seca durou três anos e meio.", "conclusao": "A viúva viveu um milagre diário durante toda a crise, e o pouco com uma palavra de Deus pode se multiplicar."},
+  {"t": "11:53", "ref": "1 Reis 18:10", "observacao": "Obadias diz que o rei mandou procurar Elias em todas as nações e fazia cada reino jurar que não o escondia.", "conclusao": "Um homem cheio de recursos não achou um profeta sem recursos: quando Deus esconde, ninguém acha."},
+  {"t": "16:09", "ref": "1 Reis 18:43", "observacao": "Elias ouviu o ruído de uma chuva abundante, mas o servo olhou e disse que não havia nada.", "conclusao": "O que Deus faz a pessoa ouvir muitas vezes não combina com o que ela vê."},
+  {"t": "36:19", "ref": "1 Reis 18:44", "observacao": "Na sétima vez a nuvem era do tamanho da mão de um homem, enquanto a chuva ouvida era abundante.", "conclusao": "Deus não depende de nuvem grande para ser o ponto de apoio, e a pessoa que se sente pequena pode ser a nuvem que ele levanta."},
+  {"t": "46:41", "ref": "1 Reis 18:41", "observacao": "Elias ouviu o som da chuva, mas o servo e o rei, no mesmo local, não ouviram.", "conclusao": "Estar no mesmo local não significa estar na mesma frequência, e por isso nem todos vão entender a pessoa."},
+  {"t": "49:41", "ref": "1 Reis 19:4", "observacao": "Elias acabou de vencer 850 profetas, ver o fogo e ouvir a chuva, e logo depois pede a morte. O anjo o toca duas vezes.", "conclusao": "Ninguém é super-homem, e Deus aparece de novo mesmo depois de a pessoa cair e dormir."}
+ ],
+ "frases": [
+  {"t": "01:16", "texto": "Tem horas que Deus permite um ribeiro ficar seco.", "destaque": false},
+  {"t": "02:35", "texto": "Mas eu aprendi que o que eu chamo de pouco, Deus chama de começo.", "destaque": false},
+  {"t": "03:52", "texto": "Esse é o problema de você ter um olhar de escassez, porque quando você tem um olhar de escassez, você nunca consegue perceber aquilo que Deus já colocou na sua mão.", "destaque": false},
+  {"t": "03:52", "texto": "Eu já me movi sem dinheiro, mas nunca me movi sem uma palavra.", "destaque": false},
+  {"t": "05:11", "texto": "Porque o muito sem uma palavra de Deus pode acabar.", "destaque": false},
+  {"t": "11:53", "texto": "Quando Deus esconde alguém, ninguém encontra.", "destaque": false},
+  {"t": "11:53", "texto": "Quando Deus levanta, ninguém derruba.", "destaque": false},
+  {"t": "16:09", "texto": "Muitas vezes o que Deus fala com você não vai se encaixar com o que você vê.", "destaque": true},
+  {"t": "27:54", "texto": "Não permita que o cenário, a realidade, o relatório te faça esquecer do que Deus te fez ouvir.", "destaque": true},
+  {"t": "30:28", "texto": "Quando o cenário falar que acabou, quando o cenário falar que não tem mais jeito, se apoie naquilo que Deus te fez ouvir.", "destaque": false},
+  {"t": "37:36", "texto": "Porque Deus não depende de nuvem grande para se tornar o ponto de apoio.", "destaque": false},
+  {"t": "37:36", "texto": "Deus não vai usar gente grande de fora para mudar a história da tua família.", "destaque": false},
+  {"t": "45:08", "texto": "Agora eu entendo que aquilo que está por vir é muito maior, é muito superior do que aquilo que se secou.", "destaque": true},
+  {"t": "46:41", "texto": "Estar no mesmo local não significa estar na mesma frequência.", "destaque": false},
+  {"t": "49:41", "texto": "Ninguém é super-homem.", "destaque": false},
+  {"t": "53:39", "texto": "Esse é o Deus que nunca vai desistir de você.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "05:11", "tipo": "ilustracao", "titulo": "Quem ganhou na Mega Sena", "resumo": "Diz conhecer pessoas que ganharam na Mega Sena e ficaram pobres, e jogadores de futebol que pedem dinheiro emprestado. O muito sem uma palavra de Deus pode acabar."},
+  {"t": "10:33", "tipo": "analogia", "titulo": "Confrontar alguém muito poderoso", "resumo": "Compara Elias ao homem que confronta o presidente dos Estados Unidos e vira procurado. Mexer com gente grande arruma problema."},
+  {"t": "17:27", "tipo": "testemunho", "titulo": "O menino que nunca tinha entrado num avião", "resumo": "Conta que cresceu numa casa de briga e escassez, passou a viver na igreja e ouvia nos cultos que Deus o levaria aos quatro cantos num pássaro de ferro, sem dinheiro para viajar. Diz que voltava para casa e não via nada que combinasse com o que ouvia."},
+  {"t": "20:03", "tipo": "testemunho", "titulo": "O regador no cemitério", "resumo": "Conta que no feriado de finados ficava na porta do cemitério oferecendo para cuidar das covas, com uma garrafinha furada como regador. A lição: na vida a pessoa é lembrada pelo problema que cria ou pelo que resolve."},
+  {"t": "25:18", "tipo": "testemunho", "titulo": "A roupa para ir ao culto", "resumo": "Lembra que ia ao culto com bota emprestada do irmão, calça de brechó e um blazer esverdeado, e passava as roupas com um bule amassado."},
+  {"t": "36:19", "tipo": "analogia", "titulo": "A chuva e o tempo fechado", "resumo": "Lembra da avó mandando tirar a roupa do varal porque o tempo estava fechado. A meteorologia diz que chuva abundante pede tempo fechado, mas Elias recebeu chuva de uma nuvem pequena."},
+  {"t": "53:39", "tipo": "analogia", "titulo": "Se fosse o sistema", "resumo": "Diz que o sistema daria uma chance e, se a pessoa não aproveitasse, deixaria morrer. Deus manda o anjo uma segunda vez."}
+ ],
+ "aplicacoes": [
+  "Mover-se quando o ribeiro secar, porque Deus pode estar apontando outra direção e outro milagre.",
+  "Entregar a Deus o pouco que está na mão e confiar na palavra que ele deu.",
+  "Apoiar-se no que Deus fez ouvir quando o cenário disser que acabou.",
+  "Mostrar a fraqueza a Deus sem vergonha e procurar ajuda quando faltar vontade de viver."
+ ],
+ "apelo": {"t": "51:01", "tipo": "ministracao", "resumo": "Chama à frente quem está sem vontade de viver ou com pensamento suicida, ora por essas pessoas e por quem teve vergonha de ir. No fim convida os visitantes às primeiras poltronas e todos a voltarem na próxima segunda."},
+ "cuidados": [
+  {"t": "10:33", "tipo": "fato", "nota": "Cita um médico brasileiro que teria sido proibido de entrar nos Estados Unidos por um comentário. É um caso de notícia recente, sem fonte, e deve ser conferido antes de repetir."},
+  {"t": "31:50", "tipo": "legenda", "nota": "Há um vão de cerca de três minutos sem legenda entre 31:50 e 35:01, e o que foi dito ali não está registrado."},
+  {"t": "51:01", "tipo": "conselho", "nota": "Diz que Elias estava com depressão profunda e que Deus quebra a cadeia da depressão, e que a cura pode estar na decisão da pessoa. Não repetir como orientação de saúde ou de remédio sem apoio médico."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Pontuação fraca, vozes alternadas e trechos cantados no meio da fala; há um vão sem legenda entre 31:50 e 35:01."}
+}

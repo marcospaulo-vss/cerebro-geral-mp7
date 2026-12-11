@@ -1,0 +1,107 @@
+{
+ "video_id": "PWparPplqMQ",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:21",
+ "fim_ensino": "37:02",
+ "fora_do_ensino": [
+  {"ini": "37:02", "fim": "41:22", "tipo": "apelo"},
+  {"ini": "41:22", "fim": "45:23", "tipo": "oracao"},
+  {"ini": "45:23", "fim": "48:01", "tipo": "louvor"},
+  {"ini": "48:01", "fim": "49:17", "tipo": "aviso"}
+ ],
+ "texto_base": ["Jonas 1:1-12"],
+ "tese": "Ninguém foge da presença de Deus, mas quem foge do que ele mandou vai descendo aos poucos, e deixar entrar no seu navio quem desobedece à direção de Deus traz tempestades que não eram suas.",
+ "resumo": "Ele lê Jonas 1 e mostra um profeta que paga a passagem para ir na direção oposta à de Nínive. Primeiro desfaz um erro de leitura: ninguém foge da presença de Deus, e o que Jonas evita é a direção que recebeu. O navio pronto vira o alerta de que facilidade não confirma o chamado. Depois conta as descidas de Jonas, até o porão, e liga a queda à exaltação própria. O peso do navio era um homem desobediente, e daí vem o conselho sobre quem entra na viagem com você. Fecha com a planta de Jonas, as coisas valendo mais do que as pessoas, e o desafio de levar um amigo à igreja.",
+ "movimentos": [
+  {"t": "01:21", "titulo": "Jonas foge para Társis", "ideia": "Lê Jonas 1: Deus manda Jonas a Nínive, ele compra passagem para Társis, desce ao porão, e a tempestade o denuncia."},
+  {"t": "06:34", "titulo": "O missionário que não quis ir", "ideia": "Jonas foi o primeiro missionário transcultural. Por religiosidade, egoísmo e patriotismo, não aceitava que Deus salvasse outro povo e foi para o lado oposto de Nínive."},
+  {"t": "09:08", "titulo": "Ninguém foge de Deus", "ideia": "Deus está em todo ponto do universo ao mesmo tempo, mas presença é diferente de manifestação. Com Jeremias 23 e Salmos 139, mostra que ninguém se esconde dele."},
+  {"t": "13:06", "titulo": "Foge da direção, não da presença", "ideia": "Jonas não foge da presença de Deus, e sim de decretos, direção e ordem. Há quem viva adiando o que Deus já falou."},
+  {"t": "15:41", "titulo": "O navio estava pronto", "ideia": "Navio pronto, dinheiro, viagem liberada: tudo fácil, mas Deus não estava naquela direção. Facilidade não é confirmação de Deus."},
+  {"t": "21:01", "titulo": "Toda desobediência faz descer", "ideia": "Jonas desce a Jope, ao navio, ao porão, ao mar e ao ventre do peixe. A queda começa em pequenas descidas, e Jonas desceu porque se exaltou."},
+  {"t": "26:17", "titulo": "O peso do navio", "ideia": "Os marinheiros jogam fora ouro e prata, mas o peso era um homem desobediente. Por isso, cuidado com quem entra no navio com você."},
+  {"t": "27:35", "titulo": "Amizades e destino", "ideia": "Com Provérbios, 1 Coríntios, 2 Coríntios e Salmos 1, mostra que a amizade não só influencia, mas transforma. É preciso discernir quem combina com o destino."},
+  {"t": "31:47", "titulo": "Valores invertidos", "ideia": "Jonas fica bravo porque Nínive se arrependeu e triste porque a planta secou. Quem foge do que Deus falou passa a valorizar as coisas mais do que as pessoas."},
+  {"t": "35:43", "titulo": "Evangelizar é de todos", "ideia": "A responsabilidade de pregar o evangelho não é só de quem tem dom de comunicar. Deus quer usar a pessoa para salvar gente que ela acha que não merece."}
+ ],
+ "temas": ["obediencia-e-entrega", "destino-e-direcao", "ambientes-e-relacionamentos", "carater-de-deus", "orgulho-e-humildade", "proposito-e-chamado"],
+ "situacoes": [
+  {"id": "decisao", "t": "16:59", "nota": "Porta aberta e tudo fácil não significa confirmação de Deus. Examine se a direção é a que ele deu."},
+  {"id": "afastado", "t": "21:01", "nota": "Toda decisão de fugir do que Deus falou leva para baixo, e a queda começa em pequenas descidas."},
+  {"id": "orgulho", "t": "23:38", "nota": "A queda de Jonas começa quando ele acha que o que pensa vale mais do que o que Deus disse."},
+  {"id": "amizades", "t": "27:35", "nota": "Selecionar quem caminha com você, porque a amizade transforma e há quem não combine com o seu destino."},
+  {"id": "sem-direcao", "t": "39:36", "nota": "Quem quer descobrir o dom e o chamado é chamado à frente para receber oração."},
+  {"id": "servir", "t": "35:43", "nota": "A responsabilidade de evangelizar é de todos: basta um coração disposto a ajudar."}
+ ],
+ "personagens": ["Jonas", "Paulo"],
+ "passagens": [
+  {"ref": "Jonas 1:1-12", "t": "01:21", "uso": "Texto-base: Jonas foge para Társis, a tempestade e a sorte que cai sobre ele."},
+  {"ref": "Jeremias 23:23-24", "t": "10:26", "uso": "Deus é de perto e de longe, e ninguém se esconde dele."},
+  {"ref": "Salmos 139:7-10", "t": "11:45", "uso": "Para onde fugir do espírito de Deus? Ele está em todo lugar."},
+  {"ref": "Filipenses 2:13", "t": "14:24", "uso": "É de Deus o querer e o efetuar."},
+  {"ref": "Jonas 1:3", "t": "19:38", "uso": "Jonas desce a Jope, acha o navio e paga a passagem."},
+  {"ref": "Jonas 1:5", "t": "21:01", "uso": "Jonas desce ao porão enquanto os marinheiros jogam a carga ao mar."},
+  {"ref": "Jeremias 18:2", "t": "22:19", "uso": "Descer à casa do oleiro como gesto de humildade."},
+  {"ref": "2 Reis 5:10", "t": "22:19", "uso": "Naamã desce sete vezes ao Jordão e recebe o milagre."},
+  {"ref": "Lucas 14:11", "t": "23:38", "uso": "Quem a si mesmo se exalta será humilhado, quem a si mesmo se humilha será exaltado."},
+  {"ref": "Provérbios 13:20", "t": "28:52", "uso": "Quem anda com sábios fica sábio: a pessoa se torna, não só aprende."},
+  {"ref": "1 Coríntios 15:33", "t": "28:52", "uso": "As más conversações corrompem os bons costumes."},
+  {"ref": "Provérbios 27:17", "t": "30:15", "uso": "Ferro com ferro se aguça: a amizade afia."},
+  {"ref": "Provérbios 22:24", "t": "30:15", "uso": "Não ande com o homem briguento nem com o colérico."},
+  {"ref": "2 Coríntios 6:14", "t": "30:15", "uso": "Não se prender a jugo desigual."},
+  {"ref": "Salmos 1:1-2", "t": "30:15", "uso": "Feliz é quem não anda no conselho dos ímpios."},
+  {"ref": "Jonas 4:6-11", "t": "33:06", "uso": "Jonas lamenta a planta que secou e ignora mais de cento e vinte mil pessoas."},
+  {"ref": "Romanos 10:14-15", "t": "34:26", "uso": "Como crerão sem ouvir, e como ouvirão sem alguém que pregue."},
+  {"ref": "Marcos 16:15", "t": "35:43", "uso": "Ide por todo o mundo e preguem o evangelho a toda criatura."},
+  {"ref": "Eclesiastes 5:5", "t": "38:18", "uso": "É melhor não fazer voto do que fazer e não cumprir."}
+ ],
+ "achados": [
+  {"t": "07:52", "ref": "Jonas 1:3", "observacao": "Nínive ficava a leste, e Társis, a oeste, praticamente o lugar mais distante conhecido na época.", "conclusao": "Jonas escolheu o destino exatamente oposto ao que Deus mandou, por religiosidade, egoísmo e patriotismo."},
+  {"t": "13:06", "ref": "Jonas 1:3", "observacao": "O texto diz que Jonas tentou fugir da presença do Senhor, mas Deus está em todo lugar.", "conclusao": "Jonas foge de decretos, de direção e de ordem, não da presença de Deus."},
+  {"t": "16:59", "ref": "Jonas 1:3", "observacao": "O navio estava pronto, ia para o destino que Jonas queria, ele tinha dinheiro e havia espaço na embarcação.", "conclusao": "Nem sempre encontrar facilidade significa confirmação de Deus."},
+  {"t": "21:01", "ref": "Jonas 1:5", "observacao": "Jonas desce a Jope, desce para dentro do navio, desce ao porão, depois ao mar e ao ventre do peixe.", "conclusao": "Toda desobediência faz descer, e toda queda começa com pequenas descidas."},
+  {"t": "23:38", "ref": "Lucas 14:11", "observacao": "A Bíblia não diz que os humilhados serão exaltados. Diz que aquele que a si mesmo se humilha será exaltado.", "conclusao": "Jonas desceu porque se exaltou: achou que o que pensava valia mais do que o que Deus tinha falado."},
+  {"t": "26:17", "ref": "Jonas 1:5", "observacao": "Os marinheiros jogam ao mar ouro e prata para aliviar o peso do navio.", "conclusao": "O peso do navio era um homem desobediente. Quem afunda o navio é quem foge de Deus, não a carga."},
+  {"t": "28:52", "ref": "Provérbios 13:20", "observacao": "O texto não diz só que se aprende com o sábio, diz que quem anda com sábios fica sábio.", "conclusao": "A amizade não apenas influencia, transforma. Por isso é preciso andar com quem combina com o destino."},
+  {"t": "33:06", "ref": "Jonas 4:6-11", "observacao": "Jonas fica triste por uma planta que não plantou nem cuidou, e revoltado porque Deus salvou uma cidade de mais de cento e vinte mil pessoas.", "conclusao": "Quem vive fugindo do que Deus falou vive com valores invertidos: as coisas passam a valer mais do que as pessoas."}
+ ],
+ "frases": [
+  {"t": "09:08", "texto": "Manifestação de Deus é diferente de presença.", "destaque": true},
+  {"t": "13:06", "texto": "Ninguém consegue fugir da presença de Deus.", "destaque": true},
+  {"t": "14:24", "texto": "Mas tem pessoas que vivem fugindo do que Deus falou.", "destaque": false},
+  {"t": "15:41", "texto": "Não espere. Não deixa para depois o que Deus falou.", "destaque": false},
+  {"t": "16:59", "texto": "Nem sempre encontrar facilidade nas coisas significa confirmação de Deus.", "destaque": false},
+  {"t": "18:18", "texto": "Nem sempre facilidade é confirmação de Deus.", "destaque": true},
+  {"t": "19:38", "texto": "Toda vez que o diabo vê que você quer navegar para longe do que Deus quer, o diabo vai deixar um barco pronto.", "destaque": false},
+  {"t": "21:01", "texto": "Toda desobediência faz você descer.", "destaque": true},
+  {"t": "21:01", "texto": "Ninguém começa no fundo. Toda queda começa com pequenas descidas.", "destaque": false},
+  {"t": "23:38", "texto": "A queda de Jonas começa quando ele se exalta.", "destaque": true},
+  {"t": "26:17", "texto": "Nem todo mundo pode seguir a viagem com você.", "destaque": true},
+  {"t": "26:17", "texto": "Se você permitir que a pessoa errada entre no navio, você pode enfrentar tempestades que não eram pra você.", "destaque": false},
+  {"t": "27:35", "texto": "O que afunda o navio não é o peso da carga, mas é a presença de alguém que tá tentando fugir de Deus.", "destaque": false},
+  {"t": "27:35", "texto": "E sabedoria é saber discernir quem é quem na vida.", "destaque": false},
+  {"t": "28:52", "texto": "A amizade não apenas te influencia, te transforma.", "destaque": false},
+  {"t": "34:26", "texto": "Quando você vive na direção oposta da que Deus quer que você esteja, as coisas se tornam mais importantes do que as pessoas.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "16:59", "tipo": "ilustracao", "titulo": "Mudar de cidade porque está fácil", "resumo": "Exemplo de quem acha que Deus quer que se mude para outra cidade só porque está fácil e tudo acontece sem burocracia, tomando isso como sinal."},
+  {"t": "18:18", "tipo": "humor", "titulo": "O gatinho que se aproxima fácil", "resumo": "Brinca com quem recebe um interesse sem esforço e o toma como sinal de Deus. Avisa que o que hoje parece gatinho pode arranhar e crescer."}
+ ],
+ "aplicacoes": [
+  "Obedecer ao que Deus já falou, sem adiar nem inventar o próprio caminho.",
+  "Desconfiar de uma porta que só tem a facilidade a seu favor e conferir se é a direção que Deus deu.",
+  "Selecionar com quem caminhar, porque a amizade transforma e define o destino.",
+  "Humilhar-se diante da direção de Deus, em vez de achar que o que se pensa vale mais.",
+  "Convidar para a igreja um amigo que nunca foi levado e assumir a parte na salvação de outros."
+ ],
+ "apelo": {"t": "37:02", "tipo": "missao", "resumo": "Desafia a trazer na segunda seguinte um amigo que nunca levou à igreja, pede que levantem a mão e façam um voto. Depois chama à frente quem quer descobrir o dom e o chamado, e a equipe ora com imposição de mãos."},
+ "cuidados": [
+  {"t": "06:34", "tipo": "fato", "nota": "Chama Jonas de primeiro missionário transcultural e diz que Nínive tinha mais de 120.000 habitantes. O número aparece em Jonas 4:11, mas o título de primeiro missionário é leitura dele."},
+  {"t": "09:08", "tipo": "doutrina", "nota": "Distingue presença de Deus em todo lugar de manifestação de Deus só onde um povo clama. A distinção é leitura dele."},
+  {"t": "18:18", "tipo": "fato", "nota": "Atribui a Billy Graham uma frase sobre o diabo preparar um barco para quem quer navegar para longe de Deus. A fonte não é citada na pregação."},
+  {"t": "23:38", "tipo": "doutrina", "nota": "Diz que a ideia de que os humilhados serão exaltados não está na Bíblia e é invenção, com base na forma reflexiva de Lucas 14:11. Conferir antes de repetir como regra."},
+  {"t": "27:35", "tipo": "doutrina", "nota": "Afirma que Jesus não andava com ladrão nem com prostituta, só os encontrava para transformá-los. É leitura dele sobre a convivência de Jesus com pecadores."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Falas da equipe e da plateia se misturam à pregação, e há canto e oração de outro pastor a partir de 41:22."}
+}

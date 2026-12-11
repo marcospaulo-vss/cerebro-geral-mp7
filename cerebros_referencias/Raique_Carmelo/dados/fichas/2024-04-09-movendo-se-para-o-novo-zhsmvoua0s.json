@@ -1,0 +1,97 @@
+{
+ "video_id": "_zHSmVoUa0s",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "36:53",
+ "fora_do_ensino": [
+  {"ini": "22:22", "fim": "25:09", "tipo": "louvor"}
+ ],
+ "texto_base": ["1 Samuel 16:1-2"],
+ "tese": "Deus encerra ciclos mesmo quando o sentimento continua: quem se move pelo que sente e fica preso ao Saul que Deus já rejeitou não acessa o novo, e o ciclo que não se fecha acaba matando.",
+ "resumo": "Ele abre com a ordem da Bíblia de se mover para o novo e recapitula que, quando Deus rejeitou Saul, já tinha buscado outro rei, mais de vinte anos antes do capítulo 16. Lê 1 Samuel 16:1: até quando terás dó de Saul? A dó de Samuel virou bloqueio, e ele mostra como o apego e a dependência emocional travam quem se move pelo que sente em vez de pelo que Deus fala. Ciclos se encerram mesmo que os sentimentos continuem, e Deus manda encher o chifre e vir, não ir. A gratidão pode virar prisão, e o vinho de Caná mostra que o melhor do homem precisa acabar. Samuel objeta com medo de Saul, e ele conclui que o ciclo que não se fecha mata. Termina com a liberdade no reino e o Saul de cada um.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "A Bíblia impulsiona ao novo", "ideia": "Isaías 43:18-19, 2 Coríntios 5:17 e Filipenses 3:13 mostram que a Bíblia empurra a pessoa a se mover para o novo, sem ficar presa ao passado."},
+  {"t": "02:35", "titulo": "Deus já tinha buscado um rei", "ideia": "Recapitula a mensagem anterior: ao rejeitar Saul, 1 Samuel 13:14 diz que Deus já buscou um homem segundo o seu coração, antes de Davi nascer. Do capítulo 13 ao 16 passam-se mais de 20 anos."},
+  {"t": "06:36", "titulo": "Até quando terás dó de Saul", "ideia": "Lê 1 Samuel 16:1. Deus avisou há mais de 20 anos e Samuel ainda chora pelo velho. Caminhos antigos não levam a novos destinos."},
+  {"t": "09:16", "titulo": "O apego vira cadeia", "ideia": "A dó de Samuel se tornou bloqueio. Dependência emocional de ciclos, estações e pessoas ocupa o lugar de Deus e paralisa."},
+  {"t": "10:33", "titulo": "Mover-se pelo que sente ou pelo que Deus fala", "ideia": "O que se sente muitas vezes aponta na direção oposta do propósito. Fé não é otimismo, é agir pelas informações que Deus deu, e o reino não combina com vontade própria."},
+  {"t": "14:32", "titulo": "Ciclos se encerram", "ideia": "A dó de Samuel não impediu Deus de rejeitar Saul. Antes de lutar por uma estação, é preciso ler se ela combina com o destino."},
+  {"t": "17:08", "titulo": "Enche e vem", "ideia": "Deus não diz enche e vai, diz enche e vem: Samuel estava parado numa estação onde Deus já não estava. O que Deus reservou é maior que o ciclo rejeitado."},
+  {"t": "18:27", "titulo": "Gratidão que vira prisão", "ideia": "Saul foi bom por um tempo, e o bom pode virar inimigo do excelente. Em Caná, o primeiro vinho era o melhor do homem, e Jesus permitiu que o bom acabasse."},
+  {"t": "25:09", "titulo": "Futuro maior que as lembranças", "ideia": "A expectativa de futuro precisa ser maior que as lembranças. Toda mudança gera medo, mas o medo que cabe é o de não mudar."},
+  {"t": "29:06", "titulo": "O chifre vazio e a objeção", "ideia": "Mandado a encher o chifre, Samuel estava sem óleo. Ele objeta com medo de Saul, o mesmo de quem tinha dó, e o ciclo que não se fecha é o que mata."},
+  {"t": "31:43", "titulo": "Libertação e o Saul de cada um", "ideia": "Contatos que não combinam com o destino, liberdade no reino não é fazer o que se quer, e cada um tem o seu Saul para deixar para trás."}
+ ],
+ "temas": ["tempos-estacoes-ciclos", "mente-e-coracao", "obediencia-e-entrega", "ansiedade-medo-espera", "memoria-e-gratidao"],
+ "situacoes": [
+  {"id": "decisao", "t": "10:33", "nota": "Decidir pelo que Deus fala, e não pelo que se sente, porque o sentimento pode apontar a direção oposta."},
+  {"id": "fim-de-ciclo", "t": "14:32", "nota": "Ciclos se encerram mesmo que os sentimentos continuem, e lutar por uma estação que Deus deixou custa anos."},
+  {"id": "perda", "t": "21:04", "nota": "Às vezes Deus permite que o bom acabe para mostrar o que só ele pode dar."},
+  {"id": "ansioso", "t": "27:47", "nota": "Toda mudança gera medo, mas o medo que cabe é o de estar nos mesmos dilemas daqui a um ano."},
+  {"id": "amizades", "t": "31:43", "nota": "Deixar de manter na agenda os contatos que Deus já disse que não combinam com o destino."},
+  {"id": "tentacao", "t": "34:19", "nota": "Quem faz tudo o que quer é escravo do próprio desejo, e a liberdade de Jesus é não ficar preso a ele."}
+ ],
+ "personagens": ["Samuel", "Saul", "Davi", "Jesus", "Paulo", "Salomão"],
+ "passagens": [
+  {"ref": "Isaías 43:18-19", "t": "00:00", "uso": "Não lembrar das coisas passadas, porque Deus faz coisa nova."},
+  {"ref": "2 Coríntios 5:17", "t": "00:00", "uso": "Quem está em Cristo é nova criatura e tudo se fez novo."},
+  {"ref": "Filipenses 3:13", "t": "01:17", "uso": "Esquecer o que fica para trás e prosseguir para o alvo."},
+  {"ref": "1 Samuel 13:14", "t": "02:35", "uso": "Deus já buscou para si um homem segundo o seu coração."},
+  {"ref": "1 Samuel 16:1-2", "t": "06:36", "uso": "Texto-base: até quando terás dó de Saul, e a objeção de Samuel."},
+  {"ref": "Jeremias 17:9", "t": "10:33", "uso": "O coração é enganoso, e por isso não se deve mover pelo que se sente."},
+  {"ref": "Mateus 16:24", "t": "11:49", "uso": "Quem quiser seguir a Jesus precisa negar a si mesmo."},
+  {"ref": "Salmos 37:4", "t": "13:12", "uso": "O desejo do coração só é realizado se estiver alinhado ao propósito de Deus."},
+  {"ref": "João 2:1-11", "t": "19:45", "uso": "O vinho de Caná: o melhor do homem acaba e Jesus dá o melhor."},
+  {"ref": "João 8:32", "t": "35:36", "uso": "Conhecer a verdade liberta de se mover pelo desejo."},
+  {"ref": "João 8:36", "t": "35:36", "uso": "Se o Filho liberta, a pessoa é verdadeiramente livre."}
+ ],
+ "achados": [
+  {"t": "02:35", "ref": "1 Samuel 13:14", "observacao": "Quando Samuel anuncia a rejeição de Saul, diz que o Senhor já buscou para si um homem segundo o seu coração, e Davi ainda não tinha nascido.", "conclusao": "Deus escolheu Davi antes de ele nascer e prepara o novo antes de o velho cair."},
+  {"t": "05:15", "ref": "1 Samuel 16:1", "observacao": "Do capítulo 13 ao 16 passam-se mais de 20 anos: nove até Davi nascer e uns 16 a 18 de idade quando é ungido.", "conclusao": "Samuel ficou mais de duas décadas parado, chorando por Saul, depois de Deus avisar que havia um novo."},
+  {"t": "07:59", "ref": "1 Samuel 16:1", "observacao": "Deus pergunta até quando terás dó de Saul, e ele destaca a expressão até quando.", "conclusao": "Deus quer mover Samuel para o novo há muito tempo, mas não pode enquanto ele fica preso ao velho."},
+  {"t": "09:16", "ref": "1 Samuel 16:1", "observacao": "O que Samuel sente por Saul é dó.", "conclusao": "A dó se tornou bloqueio: o apego excessivo vira cadeia e a dependência emocional ocupa o lugar de Deus."},
+  {"t": "17:08", "ref": "1 Samuel 16:1", "observacao": "Deus não manda Samuel encher o chifre de azeite e ir, manda encher e vir.", "conclusao": "Samuel estava parado numa estação onde Deus já não estava, e é chamado para o próximo nível."},
+  {"t": "21:04", "ref": "João 2:10", "observacao": "O vinho do fim era melhor que o do começo da festa, mas quem organizou serviu o melhor primeiro.", "conclusao": "O primeiro vinho era o melhor do homem. Jesus permitiu que o bom acabasse para mostrar que o melhor do homem não se compara ao que só ele dá."},
+  {"t": "29:06", "ref": "1 Samuel 16:1", "observacao": "Deus manda Samuel encher o chifre de azeite, e ele conclui que o chifre estava vazio.", "conclusao": "Quem para num ciclo de que Deus se ausentou perde o óleo."},
+  {"t": "30:23", "ref": "1 Samuel 16:2", "observacao": "Samuel objeta que, se Saul souber, o matará. O mesmo homem de quem tinha dó agora é o homem de quem tem medo.", "conclusao": "O ciclo que a pessoa não fecha é o ciclo que a mata."}
+ ],
+ "frases": [
+  {"t": "07:59", "texto": "Porque caminhos antigos não te levarão a novos destinos.", "destaque": true},
+  {"t": "09:16", "texto": "Tudo que eu coloco dependência emocional ocupa o lugar de Deus na minha vida.", "destaque": false},
+  {"t": "10:33", "texto": "Na maioria das vezes o que você sente vai te colocar na direção oposta do teu propósito.", "destaque": false},
+  {"t": "11:49", "texto": "A fé não tem a ver com o que você sente.", "destaque": true},
+  {"t": "13:12", "texto": "Deus só vai realizar o desejo do seu coração se o desejo do teu coração estiver alinhado com o propósito dele.", "destaque": false},
+  {"t": "14:32", "texto": "Ciclos se encerram mesmo que os sentimentos continuem.", "destaque": true},
+  {"t": "15:50", "texto": "Você vai perder anos e anos da sua vida lutando por uma estação que Deus já se ausentou.", "destaque": false},
+  {"t": "17:08", "texto": "Você tá parado em uma estação que eu não tô mais.", "destaque": false},
+  {"t": "17:08", "texto": "Se você tivesse ideia do Davi que eu achei, você não estaria chorando pelo Saul que eu rejeitei.", "destaque": true},
+  {"t": "18:27", "texto": "Saul foi bom por um tempo e às vezes porque algo foi bom eu me prendo.", "destaque": false},
+  {"t": "18:27", "texto": "Às vezes o bom se torna inimigo do excelente.", "destaque": false},
+  {"t": "26:27", "texto": "Um homem morre quando as suas lembranças são maiores que os seus sonhos.", "destaque": false},
+  {"t": "27:47", "texto": "Não tenha medo de mudança. Tenha medo de não mudar.", "destaque": false},
+  {"t": "30:23", "texto": "O ciclo que eu não fecho é o ciclo que me mata.", "destaque": false},
+  {"t": "31:43", "texto": "Teu erro é que você tá tentando levar pro futuro quem Deus já falou há muito tempo que tem que ficar no passado.", "destaque": false},
+  {"t": "34:19", "texto": "Quem faz tudo o que quer pensa que é livre, mas não é.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "11:49", "tipo": "analogia", "titulo": "Acordar cheio de fé", "resumo": "Quem acorda bem e diz que o dia vai ser maravilhoso não está exercendo fé, está sendo otimista. Fé é agir pelas informações que Deus deu."},
+  {"t": "27:47", "tipo": "testemunho", "titulo": "Mudança de cidade", "resumo": "Morava em São Paulo e foi para Florianópolis. Antes de ir, deu medo, porque mudança e transição geram medo."},
+  {"t": "31:43", "tipo": "analogia", "titulo": "Conversa arquivada", "resumo": "Alguém arquiva a conversa para não receber notificação, mas não bloqueia nem apaga o contato por apego. É o ciclo que não se encerra."}
+ ],
+ "aplicacoes": [
+  "Decidir pelo que Deus fala, e não pelo que se sente naquele dia.",
+  "Ler se aquilo por que se luta combina com o destino antes de continuar lutando.",
+  "Separar gratidão de obrigação, sem ficar preso a quem foi bom por um tempo.",
+  "Apagar, e não apenas arquivar, os contatos que Deus já disse que ficam no passado.",
+  "Identificar o próprio Saul, seja dinheiro, imoralidade ou outro, e deixá-lo para trás."
+ ],
+ "apelo": {"t": "36:53", "tipo": "convite", "resumo": "Convida a deixar para trás o Saul que atrapalha o propósito. A pregação fica incompleta e ele diz que a termina na segunda seguinte."},
+ "cuidados": [
+  {"t": "05:15", "tipo": "fato", "nota": "A conta dos mais de 20 anos e a idade de 16 a 18 anos de Davi na unção são cronologia dele, não estão no texto."},
+  {"t": "10:33", "tipo": "fato", "nota": "Atribui a Salomão a frase enganoso é o coração do homem. O texto é Jeremias 17:9."},
+  {"t": "21:04", "tipo": "doutrina", "nota": "Lê o vinho de Caná dizendo que o primeiro era o melhor do homem e o último o melhor de Deus. É leitura dele, o texto não fala assim."},
+  {"t": "29:06", "tipo": "doutrina", "nota": "Conclui que o chifre estava vazio porque Samuel perdeu o óleo ao parar. O texto só manda encher o chifre."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Sem pontuação, com falas de um auxiliar no palco misturadas à dele e trecho cantado entre 22:22 e 25:09. O vídeo termina com a pregação incompleta."}
+}

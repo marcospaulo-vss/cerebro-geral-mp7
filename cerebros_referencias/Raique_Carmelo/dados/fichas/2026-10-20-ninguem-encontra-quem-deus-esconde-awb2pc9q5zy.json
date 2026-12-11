@@ -1,0 +1,82 @@
+{
+ "video_id": "awB2Pc9q5zY",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "01:24",
+ "fim_ensino": "33:05",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "01:24", "tipo": "aviso"},
+  {"ini": "18:42", "fim": "20:02", "tipo": "louvor"},
+  {"ini": "33:05", "fim": "34:24", "tipo": "apelo"}
+ ],
+ "texto_base": ["1 Reis 17:1-4"],
+ "tese": "Ninguém encontra quem Deus esconde, e Deus se antecipa: ele já tinha dado ordem aos corvos antes de falar com Elias, mas desfrutar dessa provisão exige estar na geografia que ele mandou.",
+ "resumo": "Ele retoma 1 Reis 17 da semana anterior: Elias profetiza ao rei uma seca total, e Deus manda o profeta sair de cena e se esconder. Com a fala de Obadias em 1 Reis 18, mostra que um rei com todos os recursos não achou um profeta sem nada, porque foi Deus quem o escondeu. Daí vai para a pregação do dia: no versículo 4, Deus diz que já deu ordem aos corvos, no passado, antes de falar com Elias. Ele conclui que Deus se antecipa e que a provisão já está pronta, e liga isso à criação e ao processo de José até o propósito. Fecha dizendo que a ordem valia no lugar indicado, o que abre as bênçãos condicionais da semana seguinte, e chama a obedecer a palavra que já se tem.",
+ "movimentos": [
+  {"t": "01:24", "titulo": "A profecia de Elias ao rei", "ideia": "Elias anuncia que não haverá nem chuva nem orvalho, e ele detalha o peso disso: três anos e meio de seca como se fosse um lockdown sem fim."},
+  {"t": "05:26", "titulo": "Deus manda Elias se esconder", "ideia": "Depois da palavra dura, Deus manda o profeta sair. Nem sempre é bom ficar em evidência, e sair de cena pode ser preservação, não sinal de estar mal."},
+  {"t": "08:06", "titulo": "O rei não achou o profeta", "ideia": "Por Obadias, em 1 Reis 18:10, vemos que Acabe procurou Elias em todas as nações e fazia os reinos jurarem que não o tinham achado. Foi Deus quem o escondeu."},
+  {"t": "12:00", "titulo": "Deus esconde dos inimigos", "ideia": "Com Isaías 54:17, aplica à igreja: Deus guarda e esconde dos inimigos, e nenhuma arma forjada contra ela prosperará."},
+  {"t": "14:45", "titulo": "Ordem aos corvos já dada", "ideia": "Em 1 Reis 17:4, Deus diz que já deu ordem aos corvos. A conjugação mostra que ele falou com eles antes de falar com Elias."},
+  {"t": "20:02", "titulo": "Deus se antecipa desde a criação", "ideia": "Na criação, o que Deus fazia em um dia sustentava o que faria no outro, e o homem veio por último para não faltar nada."},
+  {"t": "23:54", "titulo": "O processo leva ao propósito", "ideia": "O que a pessoa passa hoje é onde Deus a prepara e esconde. José passou pelo poço, por Potifar e pela prisão antes do palácio."},
+  {"t": "29:07", "titulo": "A ordem valia naquele lugar", "ideia": "A ordem aos corvos valia na geografia que Deus indicou. O sobrenatural vinha com condição, e esse é o gancho da semana seguinte."},
+  {"t": "31:46", "titulo": "Obedecer a palavra que já tem", "ideia": "Quem pensa que precisa de uma palavra nova talvez precise obedecer a que já recebeu."}
+ ],
+ "temas": ["provisao-e-abundancia", "carater-de-deus", "obediencia-e-entrega", "sofrimento-e-processo", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "sem-recursos", "t": "16:03", "nota": "Antes de qualquer necessidade, Deus já tem toda a provisão preparada."},
+  {"id": "sem-resultado", "t": "20:02", "nota": "Tem muita coisa que a pessoa não sabe, mas Deus já está fazendo."},
+  {"id": "criticas", "t": "12:00", "nota": "Deus esconde dos inimigos, e ninguém tocará em um fio de cabelo de quem ele guarda."},
+  {"id": "esperando", "t": "23:54", "nota": "O processo atual é onde Deus está transformando, direcionando e cuidando."},
+  {"id": "sem-direcao", "t": "23:54", "nota": "O mesmo processo que a pessoa vive é o que a leva ao propósito."}
+ ],
+ "personagens": ["Elias", "Acabe", "Obadias", "José"],
+ "passagens": [
+  {"ref": "1 Reis 17:1", "t": "01:24", "uso": "Elias profetiza ao rei que não haverá chuva nem orvalho."},
+  {"ref": "1 Reis 17:2", "t": "05:26", "uso": "Deus manda Elias sair e se esconder."},
+  {"ref": "1 Reis 18:10", "t": "08:06", "uso": "O rei procurou Elias em todas as nações e não o achou."},
+  {"ref": "Isaías 54:17", "t": "12:00", "uso": "Nenhuma arma forjada contra ti prosperará."},
+  {"ref": "1 Reis 17:4", "t": "14:45", "uso": "Deus já tinha dado ordem aos corvos para alimentar Elias."},
+  {"ref": "Gênesis 1", "t": "21:20", "uso": "A criação em dias mostra que Deus prepara antes de criar."}
+ ],
+ "achados": [
+  {"t": "01:24", "ref": "1 Reis 17:1", "observacao": "Elias profetiza que não haverá nem chuva nem orvalho, as partículas mínimas que caem na madrugada.", "conclusao": "Ele é minucioso: anuncia uma seca total a um rei que não quer ouvir isso."},
+  {"t": "05:26", "ref": "1 Reis 17:2", "observacao": "Depois da palavra dura ao rei, Deus manda Elias sair dali e se esconder.", "conclusao": "Nem sempre é bom ficar em evidência. Sair de cena pode ser questão de sobrevivência, não sinal de estar mal."},
+  {"t": "08:06", "ref": "1 Reis 18:10", "observacao": "Obadias diz que o rei procurou Elias em toda nação e reino e fazia cada um jurar que não o tinha achado.", "conclusao": "Um rei com todos os recursos não achou um profeta sem recurso nenhum porque foi Deus quem o escondeu."},
+  {"t": "16:03", "ref": "1 Reis 17:4", "observacao": "O texto diz 'dei ordens aos corvos', no passado, e não 'darei'. Deus já tinha falado com os corvos antes de falar com Elias.", "conclusao": "Deus não espera a necessidade surgir para preparar a provisão. A mensagem não é que ele vai preparar, é que já preparou."},
+  {"t": "21:20", "ref": null, "observacao": "Na criação, Deus deu ordem ao pasto antes de criar o boi e deixou o homem para o sexto dia, por último.", "conclusao": "Tudo o que Deus faz em um dia sustenta o que ele fará no outro, e ele criou tudo antes para o homem não ter falta de nada."},
+  {"t": "23:54", "ref": null, "observacao": "José sai da casa de Jacó para o poço, daí para a casa de Potifar, depois para a prisão e só então para o palácio.", "conclusao": "Se José fosse direto ao palácio, faltaria a preparação. Toda vez que Deus queria elevar o nível dele, o fazia passar por um processo."},
+  {"t": "29:07", "ref": "1 Reis 17:4", "observacao": "Segundo ele, a ordem aos corvos para alimentar Elias valia na geografia que Deus mandou, e não em qualquer lugar. Ele marca: 'isso aqui não tem no Google'.", "conclusao": "Deus condicionou a experiência sobrenatural: quem está fora do lugar indicado, em desobediência, não desfruta da plenitude."}
+ ],
+ "frases": [
+  {"t": "05:26", "texto": "Nem sempre é bom ficar em evidência.", "destaque": false},
+  {"t": "09:25", "texto": "Existe uma unção de invisibilidade sobre a sua vida.", "destaque": true},
+  {"t": "10:42", "texto": "Se fosse pela tua habilidade, já teriam te alcançado.", "destaque": false},
+  {"t": "12:00", "texto": "Deus está te escondendo dos teus inimigos.", "destaque": true},
+  {"t": "16:03", "texto": "Deus não espera uma necessidade de surgir para depois preparar provisão. Deus sempre se antecipa.", "destaque": false},
+  {"t": "16:03", "texto": "Antes de qualquer necessidade, Deus já tem toda a provisão.", "destaque": true},
+  {"t": "17:22", "texto": "Deus não ia preparar. Ele já preparou.", "destaque": true},
+  {"t": "23:54", "texto": "O processo que você tá passando na sua vida, na sua casa, no seu trabalho, na sua família, é o mesmo processo que vai fazer você chegar no seu propósito.", "destaque": false},
+  {"t": "25:13", "texto": "O processo que você tá passando é apenas para te transformar, é apenas para te direcionar, é apenas para cuidar de você.", "destaque": false},
+  {"t": "29:07", "texto": "Ninguém desfruta da plenitude de Deus estando em desobediência.", "destaque": false},
+  {"t": "31:46", "texto": "Você não precisa de uma palavra nova, você precisa obedecer a palavra que você já tem.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "01:24", "tipo": "testemunho", "titulo": "O sereno em São Paulo", "resumo": "Conta que morou a vida toda em São Paulo e que acordava com o carro e a roupa no varal úmidos sem ter chovido. A avó explicava: era o sereno."},
+  {"t": "02:46", "tipo": "analogia", "titulo": "Racionamento de água e lockdown", "resumo": "Para dar ideia de três anos e meio sem chuva, lembra o racionamento de água em São Paulo e o lockdown, que quebrou empresas em poucos meses."},
+  {"t": "06:48", "tipo": "humor", "titulo": "Elias e o Instagram", "resumo": "Brinca que Elias não podia fazer história nem marcar localização, porque se o encontrassem, o matariam."}
+ ],
+ "aplicacoes": [
+  "Aceitar que sair de cena pode ser proteção de Deus, e não sinal de que algo está errado.",
+  "Confiar que Deus já preparou a provisão antes de a necessidade aparecer.",
+  "Atravessar o processo sabendo que ele leva ao propósito, como foi com José.",
+  "Permanecer no lugar que Deus indicou para desfrutar do que ele preparou.",
+  "Obedecer a palavra que já recebeu em vez de buscar uma palavra nova."
+ ],
+ "apelo": {"t": "33:05", "tipo": "profecia", "resumo": "Manda erguer o celular e profetiza que, ainda em 2026, a pessoa receberá a melhor notícia da vida. Pede cuidado no trânsito e que guardem a palavra recebida."},
+ "cuidados": [
+  {"t": "29:07", "tipo": "doutrina", "nota": "Ensina que a ordem aos corvos valia só na geografia que Deus indicou e que isso torna a bênção condicional. É leitura dele do texto, não consenso."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muitos trechos em eco entre pastores, pergunta e resposta rápidas e louvor misturado à fala."}
+}

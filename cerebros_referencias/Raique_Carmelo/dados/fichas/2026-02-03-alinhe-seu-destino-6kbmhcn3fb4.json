@@ -1,0 +1,94 @@
+{
+ "video_id": "6kBmhCN3FB4",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "52:59",
+ "fora_do_ensino": [
+  {"ini": "37:16", "fim": "40:24", "tipo": "louvor"},
+  {"ini": "43:08", "fim": "50:17", "tipo": "louvor"},
+  {"ini": "52:59", "fim": "1:02:26", "tipo": "apelo"}
+ ],
+ "texto_base": ["1 Reis 17:7-9"],
+ "tese": "Quando o ribeiro seca, Deus não deixa a pessoa sem palavra: já preparou uma nova geografia, e quem sai da posição de pedinte e valoriza o pouco que tem acessa o extraordinário sob a proteção de quem Deus esconde.",
+ "resumo": "Ele continua em 1 Reis 17, no ponto em que o ribeiro de Elias seca e Deus manda uma palavra: levanta-te e vai para Sarepta. Daí tira que Deus prepara uma nova geografia antes de deixar o ribeiro secar, e que chorar pelo que acabou impede de receber a nova direção. A viúva que vai sustentar o profeta é a figura da vulnerabilidade, e Deus a escolhe porque usa os improváveis. Elias, porém, pede o bolo primeiro: quem sai da posição de pedinte e passa a ajudar acessa o extraordinário. O pouco de farinha e azeite vira começo. Em seguida mostra que Elias vive isso perseguido, e que ninguém encontra quem Deus esconde. Termina no esconderijo do Altíssimo e chama os afastados ao altar.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O ribeiro seca e vem uma palavra", "ideia": "O ribeiro representa mantimento, recurso e estabilidade. Quando ele seca, Deus manda a Elias uma palavra de direção: levanta-te e vai para Sarepta."},
+  {"t": "02:38", "titulo": "Uma nova geografia já preparada", "ideia": "Deus já havia ordenado uma viúva em Sarepta. O ribeiro seco não é sinal de que a vida acabou, mas oportunidade de viver experiências novas."},
+  {"t": "09:19", "titulo": "Se não secasse, Elias não se levantaria", "ideia": "Há horas em que Deus expulsa de lugares onde a pessoa não quer sair. Parar de chorar pelo ribeiro e ficar atento à nova direção."},
+  {"t": "12:03", "titulo": "Levanta-te", "ideia": "Chorar não resolve. Ser maduro é alinhar as expectativas com o que Deus quer: o ciclo se encerrou e há algo novo."},
+  {"t": "13:25", "titulo": "A viúva, uma improvável", "ideia": "A viúva representa vulnerabilidade e perda de cobertura. Deus defende as viúvas e escolhe justamente quem precisa de ajuda para cuidar do profeta."},
+  {"t": "20:03", "titulo": "Elias pede o bolo", "ideia": "Quem precisa de ajuda é a viúva, mas Elias pede primeiro. Enquanto vive como pedinte, a pessoa não acessa o extraordinário; ao oferecer, se posiciona de outra forma."},
+  {"t": "22:43", "titulo": "Causador ou solucionador", "ideia": "Há quem viva pedindo ajuda e quem vive para ajudar. A pessoa será lembrada pelos problemas que causa e pelos que resolve."},
+  {"t": "25:22", "titulo": "O pouco é começo", "ideia": "A viúva ajuda o profeta e a panela e a botija não se esvaziam. Quem olha para o que não tem nunca terá o suficiente."},
+  {"t": "30:39", "titulo": "Ninguém encontra quem Deus esconde", "ideia": "Elias vive o sobrenatural sob perseguição. Acabe o procurou em todas as nações e não achou: não foi sorte, foi livramento."},
+  {"t": "40:24", "titulo": "O sol é para todos, a sombra não", "ideia": "O sol nasce para todos, mas a sombra do Onipotente é de quem habita no esconderijo do Altíssimo."}
+ ],
+ "temas": ["destino-e-direcao", "tempos-estacoes-ciclos", "provisao-e-abundancia", "posicionamento", "carater-de-deus"],
+ "situacoes": [
+  {"id": "perda", "t": "03:58", "nota": "O ribeiro que secou não é sinal de que a vida acabou, é oportunidade de viver coisas novas."},
+  {"id": "sem-direcao", "t": "06:38", "nota": "Deus vai dar uma direção atualizada a quem não sabe onde empreender ou como começar."},
+  {"id": "ansioso", "t": "06:38", "nota": "Quem está com medo e inseguro deve parar de chorar pelo que secou, porque Deus cuida e não esquece."},
+  {"id": "fim-de-ciclo", "t": "12:03", "nota": "O ribeiro foi bom, mas o ciclo se encerrou: é sinal de que Deus tem algo novo."},
+  {"id": "sem-recursos", "t": "26:41", "nota": "O que a pessoa chama de pouco, o céu chama de começo."},
+  {"id": "criticas", "t": "34:37", "nota": "Mesmo perseguido, Elias não foi achado: ninguém encontra quem Deus esconde."},
+  {"id": "afastado", "t": "52:59", "nota": "Quem se afastou deve entender que seu lugar é nos braços do Senhor."}
+ ],
+ "personagens": ["Elias", "Obadias", "Acabe", "A viúva de Sarepta", "Pedro", "João"],
+ "passagens": [
+  {"ref": "1 Reis 17:7", "t": "00:00", "uso": "O ribeiro se seca porque não havia chuva na terra."},
+  {"ref": "1 Reis 17:8-9", "t": "01:18", "uso": "Palavra do Senhor: levanta-te e vai para Sarepta, onde há uma viúva."},
+  {"ref": "Salmos 68:5", "t": "14:48", "uso": "Deus como pai dos órfãos e juiz das viúvas."},
+  {"ref": "Deuteronômio 10:18", "t": "14:48", "uso": "Deus faz justiça ao órfão e à viúva."},
+  {"ref": "Salmos 146:9", "t": "14:48", "uso": "O Senhor guarda o estrangeiro e sustenta a viúva."},
+  {"ref": "1 Reis 17:12-14", "t": "20:03", "uso": "A última refeição da viúva e a palavra de que a farinha e o azeite não faltarão."},
+  {"ref": "Atos 20:35", "t": "21:23", "uso": "Mais bem-aventurado é dar do que receber, lido além do dinheiro."},
+  {"ref": "1 Reis 18:10", "t": "31:58", "uso": "Obadias conta que Acabe mandou buscar Elias em todo reino e nação."},
+  {"ref": "Salmos 91:7", "t": "35:57", "uso": "Mil cairão ao lado, mas a pessoa guardada não será atingida."},
+  {"ref": "Salmos 91:1", "t": "41:43", "uso": "Quem habita no esconderijo do Altíssimo descansa à sombra do Onipotente."}
+ ],
+ "achados": [
+  {"t": "01:18", "ref": "1 Reis 17:7", "observacao": "O ribeiro se seca no verso 7 e, no verso 8, vem a palavra do Senhor. Ele lembra que o ribeiro representa mantimento, recurso e estabilidade.", "conclusao": "Quando a estabilidade acaba, Deus não deixa sem direção: toda vez que um ribeiro secar, Deus vem com uma palavra."},
+  {"t": "02:38", "ref": "1 Reis 17:9", "observacao": "Deus já havia ordenado a viúva de Sarepta para sustentar Elias antes de o ribeiro secar, assim como antes ordenou os corvos.", "conclusao": "Deus nunca permite um ribeiro secar sem antes preparar uma nova geografia."},
+  {"t": "09:19", "ref": "1 Reis 17:7", "observacao": "Se Deus não permitisse o ribeiro secar, Elias nunca se levantaria para ir a outra geografia.", "conclusao": "Há horas em que Deus expulsa de lugares onde a pessoa não quer sair: não foi ela que perdeu, foi Deus que a tirou."},
+  {"t": "13:25", "ref": "1 Reis 17:9", "observacao": "A Bíblia faz questão de dizer viúva. Ele explica que a viúva perdia o marido e com ele a cobertura, ficando vulnerável, e que Deus se levanta como defensor delas.", "conclusao": "Quem precisava de ajuda era a viúva, e foi ela a escolhida para cuidar do profeta: Deus usa os improváveis."},
+  {"t": "20:03", "ref": "1 Reis 17:13", "observacao": "A viúva diz que tem só um pouco de farinha e azeite para a última refeição, e mesmo assim Elias pede um bolo para ele.", "conclusao": "Quem sai da posição de pedinte para a de quem tem algo a oferecer vive o extraordinário."},
+  {"t": "26:41", "ref": "1 Reis 17:14", "observacao": "Quando a viúva ajuda o profeta, ele libera a palavra de que a farinha e o azeite não faltarão, e todo dia a panela e a botija estavam cheias.", "conclusao": "O que a pessoa chama de pouco, o céu chama de começo; uma palavra de Deus ligada ao que se tem na mão traz multiplicação."},
+  {"t": "34:37", "ref": "1 Reis 18:10", "observacao": "Obadias diz que o rei fez reinos e nações jurarem que não tinham achado Elias, e ainda assim Acabe não o achou.", "conclusao": "Não foi sorte, foi livramento: ninguém encontra quem Deus esconde."},
+  {"t": "40:24", "ref": "Salmos 91:1", "observacao": "Ele diz que o sol nasce para todos, mas a sombra do Onipotente é para quem habita no esconderijo do Altíssimo, e afirma que essa leitura não tem no Google.", "conclusao": "A proteção de Deus tem endereço: é de quem habita nele."}
+ ],
+ "frases": [
+  {"t": "02:38", "texto": "Deus não vai te deixar sem uma palavra.", "destaque": false},
+  {"t": "02:38", "texto": "Deus nunca vai permitir um ribeiro se secar sem antes preparar uma nova geografia para me honrar.", "destaque": false},
+  {"t": "03:58", "texto": "O ribeiro que se secou não é sinal que a sua vida acabou.", "destaque": false},
+  {"t": "12:03", "texto": "Maduro não é não ter sentimento, mas é alinhar as expectativas como Deus quer que elas estejam alinhadas.", "destaque": false},
+  {"t": "17:28", "texto": "Cuidado para não menosprezar ninguém na vida, porque Deus pode te surpreender da onde menos você tá esperando.", "destaque": true},
+  {"t": "21:23", "texto": "Enquanto você viver na posição de pedinte, você não vai acessar o extraordinário.", "destaque": false},
+  {"t": "22:43", "texto": "A pergunta é: você quer ser conhecido como quem vive de ajuda ou você quer ser conhecido como quem pode ajudar?", "destaque": false},
+  {"t": "24:03", "texto": "Você será lembrado na vida primeiro pelos problemas que você causa. Segundo, você será lembrado pelos problemas que você resolve.", "destaque": false},
+  {"t": "26:41", "texto": "O que eu chamo de pouco, o céu chama de começo.", "destaque": true},
+  {"t": "27:58", "texto": "Quem vive olhando pro que não tem, nunca terá o suficiente.", "destaque": false},
+  {"t": "27:58", "texto": "Deus não precisa de muito para te levar pro teu destino.", "destaque": false},
+  {"t": "34:37", "texto": "Ninguém encontra quem Deus esconde.", "destaque": true},
+  {"t": "35:57", "texto": "Não foi sorte, foi livramento.", "destaque": true},
+  {"t": "35:57", "texto": "Ninguém derruba quem Deus levanta. Ninguém amaldiçoa quem Deus abençoou. Ninguém destrói quem Deus fortalece.", "destaque": false},
+  {"t": "52:59", "texto": "O sol é para todos. Mas a sombra é para aqueles que habitam no esconderijo do Altíssimo.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "03:58", "tipo": "analogia", "titulo": "O celular que caiu", "resumo": "Usa o próprio celular caindo e quebrando para mostrar que chorar não resolve nada: o certo é buscar a nova direção de Deus em vez de chorar pelo que acabou."},
+  {"t": "29:16", "tipo": "ilustracao", "titulo": "A panela aberta todo dia", "resumo": "Conta dia a dia, da segunda-feira a fevereiro, a viúva abrindo a panela e a botija e achando farinha e azeite, para fixar a provisão sobrenatural."}
+ ],
+ "aplicacoes": [
+  "Parar de chorar pelo ribeiro que secou e ficar atento para receber a nova direção de Deus.",
+  "Sair da posição de pedinte e assumir a de quem ajuda e resolve problemas.",
+  "Valorizar o que está na mão e mandar embora o olhar de escassez.",
+  "Não menosprezar ninguém, porque Deus pode usar o improvável.",
+  "Descansar na proteção de Deus, que esconde quem ele guarda."
+ ],
+ "apelo": {"t": "52:59", "tipo": "reconciliacao", "resumo": "Chama quem se afastou a levantar a mão e correr para o altar, ora por eles e convida quem assiste online a se render onde está. Termina contando até três para abrirem os olhos."},
+ "cuidados": [
+  {"t": "13:25", "tipo": "doutrina", "nota": "Lê a viúva como figura de vulnerabilidade e o homem como quem defende a casa e dá cobertura. É leitura cultural dele, não está dita assim no texto."},
+  {"t": "22:43", "tipo": "doutrina", "nota": "Declara palavra profética pessoal, como a unção de aceleração para viver em um dia o que não viveu a vida toda e pessoas que financiarão o propósito. É palavra dele, não texto bíblico."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Eco de repetições da igreja em boa parte da fala e muito canto misturado; de 37:16 a 50:17 predomina louvor, com trechos de fala soltos."}
+}

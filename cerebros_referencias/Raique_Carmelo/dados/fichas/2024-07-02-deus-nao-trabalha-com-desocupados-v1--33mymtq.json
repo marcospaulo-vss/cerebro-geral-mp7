@@ -1,0 +1,102 @@
+{
+ "video_id": "v1--33mYMtQ",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "54:39",
+ "fora_do_ensino": [
+  {"ini": "44:55", "fim": "46:24", "tipo": "louvor"},
+  {"ini": "50:27", "fim": "51:46", "tipo": "louvor"},
+  {"ini": "54:39", "fim": "1:00:06", "tipo": "louvor"}
+ ],
+ "texto_base": ["Gênesis 37:19"],
+ "tese": "Deus trabalha por trás de tudo o que acontece com quem o ama, inclusive traição, calúnia e esquecimento: quem sonha e faz sua parte muda, cresce e é usado para curar justamente a área em que foi ferido.",
+ "resumo": "Continua a série sobre José, recapitulando o sonho, a túnica e a inveja dos irmãos. Defende que o sonho nasce do que a pessoa faz no dia a dia e que Deus não trabalha com desocupados. Percorre Gênesis 37 a 42: a túnica suja com sangue de cabrito mostra uma verdade manchada por mentira, e a resposta é viver de forma contrária ao que dizem, sem viver se justificando. O Senhor estava com José em cada lugar: vendido, escravo, preso. O copeiro o esquece porque ainda não era tempo. Quando José reencontra os irmãos, eles não o reconhecem, porque quem sonha muda. Fecha com a cadeia de consequências que leva da inveja ao Salvador e com a ideia de que toda dor tem propósito.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Retomada: sonhar dá sentido", "ideia": "Recapitula a segunda-feira anterior: o sonho é o combustível da vida, e o lugar mais perigoso é onde todos os sonhos já se realizaram."},
+  {"t": "03:57", "titulo": "A túnica e o sonho em ambiente hostil", "ideia": "A túnica de mangas até o punho ocupava mais espaço e gerava desconforto. Mesmo num ambiente propício a pesadelos, José teve sonhos."},
+  {"t": "06:32", "titulo": "Deus não trabalha com desocupados", "ideia": "José sonhou com o que fazia todo dia. Quem não faz nada delira, e Deus achou os seus homens trabalhando."},
+  {"t": "11:47", "titulo": "Os irmãos interpretam e Deus usa o mal", "ideia": "Quem não sonha interpretou o sonho como disputa pela cadeira do pai. Quanto mais afastavam José, mais o aproximavam do sonho de Deus."},
+  {"t": "14:27", "titulo": "Saia de onde é tolerado", "ideia": "José era grande demais para a cadeira de Jacó. A pior coisa é viver se rebaixando onde não reconhecem o valor, e Deus o tirou dali."},
+  {"t": "17:03", "titulo": "A túnica verdadeira e o sangue falso", "ideia": "A cova e a túnica manchada de sangue de cabrito: uma verdade lambuzada com mentira, que por um tempo parece verdade."},
+  {"t": "21:00", "titulo": "Viver contrário à mentira", "ideia": "A resposta à injustiça é ficar vivo e viver de modo que contrarie o que falam. A oração do sábio às vezes é o silêncio, e o tempo faz a verdade prevalecer."},
+  {"t": "23:39", "titulo": "O Senhor estava com José", "ideia": "Em Potifar e na cadeia, o Senhor estava com ele e tudo prosperava. O que a família não via, um egípcio reconheceu. José governou na casa e na prisão."},
+  {"t": "33:00", "titulo": "O copeiro esquece", "ideia": "O copeiro esquece José por dois anos porque ainda não era tempo. Quem lembraria na hora errada atrapalharia o destino."},
+  {"t": "36:57", "titulo": "Quem sonha muda", "ideia": "José reconhece os irmãos e eles não o reconhecem: ele cresceu, eles continuam na mesma. Quem sonha evolui."},
+  {"t": "42:12", "titulo": "Toda dor tem um propósito", "ideia": "Deus colocou algo grande na mão de José para matar a fome de quem o feriu. Onde mais feriram, Deus mais vai usar para curar."},
+  {"t": "47:42", "titulo": "Ver a mão de Deus por trás do caos", "ideia": "Com uma cadeia de se, liga a inveja dos irmãos ao nascimento do Salvador. Pede fé para crer que Deus trabalha por trás de tudo e para parar de reclamar."}
+ ],
+ "temas": ["sofrimento-e-processo", "sonhos-e-visao", "fe-e-confianca", "tempos-estacoes-ciclos", "carater-de-deus", "servico-e-trabalho"],
+ "situacoes": [
+  {"id": "injustica", "t": "21:00", "nota": "Quem foi caluniado não precisa viver se justificando: viva de modo que contrarie o que falam e deixe o tempo agir."},
+  {"id": "rejeitado", "t": "15:45", "nota": "O que a família não reconheceu, outro pode reconhecer: Deus pode usar a rejeição para tirar a pessoa do lugar errado."},
+  {"id": "sem-valor", "t": "14:27", "nota": "Saia dos lugares em que o seu valor não é reconhecido e não fique onde é apenas tolerado."},
+  {"id": "esperando", "t": "34:21", "nota": "Quem acha que está atrasado está no tempo de Deus: descansa."},
+  {"id": "cansado", "t": "47:42", "nota": "Pode chorar e gritar, mas nunca mais dizer que vai desistir."},
+  {"id": "tentacao", "t": "29:02", "nota": "José recusa a mulher de Potifar porque não queria pecar contra Deus, e não por medo de ser descoberto."},
+  {"id": "sem-resultado", "t": "26:17", "nota": "Estar no lugar errado impede de descobrir o que Deus já colocou na mão."}
+ ],
+ "personagens": ["José", "Jacó", "Rúben", "Potifar", "A mulher de Potifar", "O copeiro", "O padeiro", "Faraó"],
+ "passagens": [
+  {"ref": "Gênesis 37:19", "t": "00:00", "uso": "Texto-base: eis que lá vem o sonhador."},
+  {"ref": "Gênesis 37:4", "t": "03:57", "uso": "Os irmãos não conseguem falar pacificamente com José."},
+  {"ref": "Gênesis 37:5-7", "t": "05:15", "uso": "José sonha no ambiente hostil, com molhos no campo."},
+  {"ref": "Gênesis 37:8", "t": "10:29", "uso": "Os irmãos entendem que José vai reinar sobre eles."},
+  {"ref": "Gênesis 37:18", "t": "15:45", "uso": "Viram José de longe: o sonhador é reconhecido de longe."},
+  {"ref": "Gênesis 37:20-23", "t": "17:03", "uso": "O plano de matá-lo, a cisterna e a túnica arrancada."},
+  {"ref": "Gênesis 37:31-33", "t": "17:03", "uso": "A túnica no sangue do cabrito e Jacó crendo que José morreu."},
+  {"ref": "Gênesis 39:1-6", "t": "23:39", "uso": "O Senhor estava com José em casa de Potifar, e tudo prosperava."},
+  {"ref": "Gênesis 39:7-9", "t": "27:38", "uso": "A mulher de Potifar e a recusa de José."},
+  {"ref": "Gênesis 39:21", "t": "29:02", "uso": "Preso, o Senhor continuava com José e lhe deu graça."},
+  {"ref": "Gênesis 40:23", "t": "31:43", "uso": "O copeiro não se lembrou de José, antes se esqueceu dele."},
+  {"ref": "Gênesis 42:6-8", "t": "36:57", "uso": "José reconhece os irmãos, mas eles não o reconhecem."},
+  {"ref": "Romanos 8:28", "t": "49:01", "uso": "Tudo coopera para o bem dos que amam a Deus."}
+ ],
+ "achados": [
+  {"t": "06:32", "ref": "Gênesis 37:7", "observacao": "José sonha atando molhos no campo, que era onde trabalhava.", "conclusao": "Deus quer projetar a pessoa dentro daquilo que ela faz. Os homens que Deus chamou foram achados trabalhando."},
+  {"t": "14:27", "ref": "Gênesis 37:8", "observacao": "Os irmãos acham a cadeira de Jacó grande demais para José.", "conclusao": "Na verdade José era grande demais para a cadeira. Não podemos nos diminuir para caber em lugares que não combinam com o propósito."},
+  {"t": "15:45", "ref": "Gênesis 37:18", "observacao": "Os irmãos o viram de longe e disseram que lá vinha o sonhador.", "conclusao": "Sonhador é reconhecido de longe, e os irmãos não reconheciam quem ele era."},
+  {"t": "18:22", "ref": "Gênesis 37:31-33", "observacao": "A túnica era de José e Jacó a reconheceu, mas o sangue era de cabrito.", "conclusao": "Pegaram uma verdade e mancharam com uma mentira, que por um tempo parece verdade."},
+  {"t": "24:58", "ref": "Gênesis 39:3", "observacao": "Potifar vê que o Senhor estava com José, algo que a família dele não conseguiu enxergar.", "conclusao": "Deus tirou José de perto da família porque ela não o reconhecia, e quem reconhece quem a pessoa é em Deus é presenteado por ele."},
+  {"t": "29:02", "ref": "Gênesis 39:9", "observacao": "José recusa a mulher de Potifar dizendo que não pecaria contra Deus, numa terra onde ninguém lia a Bíblia.", "conclusao": "O caráter dele não dependia de quem estava olhando, e não era só medo de a casa cair."},
+  {"t": "31:43", "ref": "Gênesis 39:21", "observacao": "Vendido, o Senhor estava com ele. Preso, o Senhor estava com ele, e o carcereiro lhe entregou tudo.", "conclusao": "José não depende de trono para governar, e onde estava a unção de governo estava com ele."},
+  {"t": "36:57", "ref": "Gênesis 42:8", "observacao": "José reconheceu os irmãos, mas eles não o reconheceram.", "conclusao": "Quem sonha muda, cresce e evolui; quem não sonha continua na mesma e não reconhece quem cresceu."}
+ ],
+ "frases": [
+  {"t": "01:18", "texto": "Um homem não morre quando o coração dele para de bater. Um homem começa a morrer quando ele deixa de sonhar.", "destaque": false},
+  {"t": "07:53", "texto": "Quem não faz nada não tá sonhando, tá delirando. E Deus não realiza delírio.", "destaque": false},
+  {"t": "09:12", "texto": "Deus não trabalha com desocupados.", "destaque": true},
+  {"t": "13:06", "texto": "Tem gente que tá pensando que tá te prejudicando, mas na verdade tá te aproximando daquilo que Deus projetou para você.", "destaque": true},
+  {"t": "14:27", "texto": "Saia dos lugares aonde as pessoas não reconhecem o seu valor.", "destaque": true},
+  {"t": "14:27", "texto": "Não fique aonde você é tolerado. Esteja onde você é celebrado.", "destaque": false},
+  {"t": "19:43", "texto": "Pegaram uma verdade e mancharam com uma mentira.", "destaque": false},
+  {"t": "21:00", "texto": "A oração do sábio às vezes é o silêncio.", "destaque": false},
+  {"t": "21:00", "texto": "Para quem te ama, você não precisa explicar nada. E para quem não gosta de você, nem adianta você tentar argumentar.", "destaque": false},
+  {"t": "31:43", "texto": "José não depende de trono para governar.", "destaque": false},
+  {"t": "34:21", "texto": "Você não tá atrasado, você tá no tempo de Deus.", "destaque": false},
+  {"t": "39:34", "texto": "Quem sonha muda, quem sonha cresce.", "destaque": false},
+  {"t": "43:33", "texto": "Para toda a dor tem um propósito.", "destaque": true},
+  {"t": "43:33", "texto": "Só quem entende de fome vai ter empatia quando a fome chegar.", "destaque": false},
+  {"t": "43:33", "texto": "Na área que mais tentaram te ferir, vai ser nela onde Deus mais vai te usar para curar.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "09:12", "tipo": "analogia", "titulo": "O sonho da Lamborghini", "resumo": "Quem sonha com Porsche, Ferrari e Lamborghini mas dorme até as duas da tarde não terá nem para a gasolina, o IPVA ou o seguro: isso é delírio."},
+  {"t": "22:20", "tipo": "testemunho", "titulo": "Já falaram que eu morri", "resumo": "Alguém disse a um pastor que ele tinha morrido numa confusão de trânsito, e ele estava no shopping. Usa o caso para mostrar que sempre vão falar de você."},
+  {"t": "39:34", "tipo": "analogia", "titulo": "Quem viaja e volta igual", "resumo": "Cita pessoas que passam 10, 20 ou 30 anos com a mesma cara, o mesmo comportamento e as mesmas histórias tristes, porque não sonham."}
+ ],
+ "aplicacoes": [
+  "Sonhar a partir do que se faz todos os dias e fazer sua parte, em vez de esperar de braços cruzados.",
+  "Sair dos lugares em que o valor da pessoa não é reconhecido e onde ela é apenas tolerada.",
+  "Deixar de viver se justificando e viver de modo que contrarie a mentira, confiando no tempo de Deus.",
+  "Parar de reclamar e crer que Deus trabalha por trás até dos acontecimentos indesejáveis.",
+  "Não pagar o mal com o mal e usar o que Deus colocar na mão para cuidar de quem feriu."
+ ],
+ "apelo": {"t": "53:05", "tipo": "ministracao", "resumo": "Pergunta se a pessoa quer o que ela quer ou o que Deus tem, e fecha com louvor."},
+ "cuidados": [
+  {"t": "03:57", "tipo": "original", "nota": "Diz que a túnica se chama túnica talar na cultura judaica e que não era colorida, e sim de mangas até o punho. Conferir antes de repetir."},
+  {"t": "19:43", "tipo": "conselho", "nota": "Aconselha a não fazer nada diante da mentira e a ficar vivo, dizendo que quanto mais mexer, pior fica. Não vale para toda situação, por exemplo as que pedem defesa legal ou proteção."},
+  {"t": "34:21", "tipo": "doutrina", "nota": "Afirma que Deus não deixou o copeiro se lembrar de José porque ainda não era tempo. É leitura dele."},
+  {"t": "43:33", "tipo": "doutrina", "nota": "Diz que Deus permitiu a fome de José para treiná-lo antes de lhe dar a economia do Egito. É leitura dele."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Há conversa com um pastor ao lado e trechos de louvor no meio e no fim, e a legenda erra vários nomes."}
+}

@@ -1,0 +1,83 @@
+{
+ "video_id": "Eh2o65viex8",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "27:07",
+ "fora_do_ensino": [
+  {"ini": "27:07", "fim": "28:25", "tipo": "louvor"}
+ ],
+ "texto_base": ["Gênesis 37:19"],
+ "tese": "Deus mantém o sonhador sonhando em qualquer ambiente e usa até quem o prejudica, e os lugares de onde a pessoa é tirada servem para levá-la ao propósito que ela não vê.",
+ "resumo": "Ele parte do sonho como combustível da vida e afirma que o lugar mais perigoso é aquele em que todos os sonhos já se realizaram. Em Gênesis 37 mostra José, reconhecido de longe como sonhador, com uma túnica que ocupa mais espaço e gera inveja. Mesmo num ambiente pesado, José sonha, e sonha com o que faz no campo, o que separa sonho de delírio. Os irmãos interpretam o sonho como disputa pela cadeira de Jacó, mas quanto mais afastam José, mais o aproximam do plano de Deus. Dali ele conclui que Deus tira a pessoa de lugares de onde ela não queria sair, que ninguém deve se rebaixar para caber, e que a fome na cova preparava José para saciar muita gente. Termina em louvor.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Sonhar mantém vivo", "ideia": "O sonho impulsiona a viver, e o lugar mais perigoso é aquele em que todos os sonhos já foram realizados. É preciso manter a habilidade de sonhar."},
+  {"t": "02:39", "titulo": "O sonhador é visto de longe", "ideia": "Em Gênesis 37:18-19 os irmãos reconhecem José de longe como o sonhador, porque quem sonha se reconhece de longe."},
+  {"t": "03:59", "titulo": "A túnica que ocupa mais espaço", "ideia": "A túnica de José era de mangas longas, e tudo que ocupa mais espaço gera desconforto em pessoas não resolvidas. Quem decide ocupar o espaço de Deus vai enfrentar inveja."},
+  {"t": "06:37", "titulo": "Sonho em ambiente pesado", "ideia": "No lugar em que era para ter pesadelo, José sonha. Não se pode depender de cenário positivo para sonhar o que Deus quer."},
+  {"t": "09:23", "titulo": "Sonhar com o que se faz", "ideia": "José sonha com o campo, onde trabalhava. Quem não faz nada não sonha, delira, e Deus realiza sonhos, não delírios."},
+  {"t": "12:06", "titulo": "Os irmãos interpretam o sonho", "ideia": "Os irmãos entendem que José vai herdar a cadeira do pai. Quem não sonha tenta interpretar sonho de sonhador."},
+  {"t": "14:47", "titulo": "Quanto mais longe, mais perto do sonho", "ideia": "Quanto mais mandavam José para longe da cadeira de Jacó, mais ele se aproximava do sonho de Deus. Até quem pensa que prejudica contribui com o plano."},
+  {"t": "16:07", "titulo": "Lugares de onde Deus tira", "ideia": "Deus às vezes tira a pessoa de lugares que ela não queria deixar, para impulsioná-la ao verdadeiro destino. Não reclame, a dor de hoje pode virar ação de graças."},
+  {"t": "21:38", "titulo": "Chega de se rebaixar", "ideia": "Se José tivesse ficado perto da família, nunca descobriria o potencial dele. Há lugares que não combinam com o que Deus colocou na pessoa."},
+  {"t": "24:27", "titulo": "Deus é pedagógico", "ideia": "O problema é como a pessoa enxerga o que aconteceu. A fome de José na cova o preparava para uma economia nas mãos dele e para matar a fome de muita gente."},
+  {"t": "27:07", "titulo": "Confiar sem entender", "ideia": "O trecho final é de louvor, sobre confiar no caminho de Deus mesmo sem entender."}
+ ],
+ "temas": ["sonhos-e-visao", "proposito-e-chamado", "sofrimento-e-processo", "destino-e-direcao", "ambientes-e-relacionamentos", "fe-e-confianca"],
+ "situacoes": [
+  {"id": "criticas", "t": "05:17", "nota": "Quem ocupa o espaço que Deus quer gera desconforto; se não aguenta oposição e inveja, não faça nada."},
+  {"id": "injustica", "t": "14:47", "nota": "Até quem pensa que te faz mal contribui com o plano que Deus tem para a sua vida."},
+  {"id": "fim-de-ciclo", "t": "17:25", "nota": "Se a vida o obriga a sair de um lugar, Deus pode estar tirando da frente o que compromete o propósito."},
+  {"id": "sem-valor", "t": "21:38", "nota": "Chega de se rebaixar para caber em lugares que não combinam com o propósito."},
+  {"id": "ansioso", "t": "17:25", "nota": "Se soubesse o que Deus reservou, a pessoa estaria preparando a festa, não preocupada."}
+ ],
+ "personagens": ["José", "Jacó", "Raquel"],
+ "passagens": [
+  {"ref": "Gênesis 37:18-19", "t": "02:39", "uso": "Texto-base: viram José de longe e disseram que vinha o sonhador."},
+  {"ref": "Gênesis 37:4", "t": "06:37", "uso": "Os irmãos o odiavam e não falavam pacificamente com ele."},
+  {"ref": "Gênesis 37:5-7", "t": "08:02", "uso": "José sonha com molhos no campo, no meio do ambiente pesado."},
+  {"ref": "Gênesis 37:8", "t": "12:06", "uso": "Os irmãos interpretam o sonho como domínio sobre eles."},
+  {"ref": "Gênesis 37:24", "t": "24:27", "uso": "José lançado na cova enquanto os irmãos comiam pão."}
+ ],
+ "achados": [
+  {"t": "03:59", "ref": "Gênesis 37:3", "observacao": "Segundo ele, nos textos originais a túnica não é de várias cores, e sim de mangas longas, até o punho, enquanto as dos irmãos iam até o cotovelo.", "conclusao": "A inveja nasce porque ocupa mais espaço, e quem decide ocupar o espaço de Deus gera desconforto em quem não é resolvido."},
+  {"t": "02:39", "ref": "Gênesis 37:18", "observacao": "Os irmãos veem José de longe e já sabem que é ele.", "conclusao": "Quem sonha é reconhecido de longe."},
+  {"t": "06:37", "ref": "Gênesis 37:5", "observacao": "Num ambiente em que os irmãos nem falavam pacificamente com José, ele teve um sonho, não um pesadelo.", "conclusao": "O ambiente pesado não pode impedir o sonho que Deus quer que a pessoa tenha."},
+  {"t": "09:23", "ref": "Gênesis 37:7", "observacao": "O sonho de José é atar molhos no campo, o mesmo trabalho que ele fazia todo dia.", "conclusao": "Deus usou o cotidiano de José para dar o sonho: quem não faz nada não sonha, delira."},
+  {"t": "13:23", "ref": "Gênesis 37:8", "observacao": "Os irmãos associam o sonho à cadeira de Jacó, e quem teve o sonho foi José, não eles.", "conclusao": "Eles pensavam na cadeira de Jacó, mas Deus falava de uma cadeira muito maior reservada para José."},
+  {"t": "24:27", "ref": "Gênesis 37:24", "observacao": "José está na cova sem um pedaço de pão enquanto os irmãos comem.", "conclusao": "Deus permitiu que sentisse fome porque ia colocar uma economia na mão dele e usá-lo para matar a fome de muita gente."}
+ ],
+ "frases": [
+  {"t": "00:00", "texto": "Um homem morre quando ele para de sonhar.", "destaque": false},
+  {"t": "01:19", "texto": "Deus ama te ver sonhando.", "destaque": true},
+  {"t": "02:39", "texto": "Sonhador é reconhecido de longe.", "destaque": false},
+  {"t": "05:17", "texto": "Tudo que ocupa mais espaço gera desconforto em pessoas que não são resolvidas.", "destaque": false},
+  {"t": "08:02", "texto": "Você não pode depender de cenário positivo para sonhar o que Deus quer que você sonhe.", "destaque": true},
+  {"t": "10:45", "texto": "Deus realiza sonhos, Deus não realiza delírios.", "destaque": false},
+  {"t": "13:23", "texto": "O problema é que tem gente que não sonha tentando interpretar sonho de sonhador.", "destaque": false},
+  {"t": "14:47", "texto": "Quanto mais eles mandavam José para longe da cadeira de Jacó, mais perto do sonho de Deus José estava se aproximando.", "destaque": false},
+  {"t": "14:47", "texto": "Até quem pensa que tá te fazendo mal tá contribuindo com o plano que Deus tem na sua vida.", "destaque": true},
+  {"t": "16:07", "texto": "Às vezes Deus vai te tirar de lugares que você não quer sair.", "destaque": false},
+  {"t": "17:25", "texto": "Deus está te expulsando do lugar que pode comprometer o teu propósito para te impulsionar pro seu verdadeiro destino.", "destaque": false},
+  {"t": "17:25", "texto": "Se você tivesse ideia do que Deus reservou você não estaria preocupado.", "destaque": false},
+  {"t": "21:38", "texto": "Chega de ficar se rebaixando para caber em lugares que não combinam com teu propósito.", "destaque": false},
+  {"t": "25:47", "texto": "Na área que o diabo mais tem te atacado vai ser exatamente nela que Deus mais vai te usar para curar.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "10:45", "tipo": "analogia", "titulo": "A Ferrari de quem dorme até as duas", "resumo": "Quem diz que sonha com uma Porsche ou uma Ferrari mas dorme até as duas da tarde não terá nem dinheiro para a gasolina: isso é delírio, não sonho."}
+ ],
+ "aplicacoes": [
+  "Manter ativa a habilidade de sonhar, sem deixar as lembranças ficarem maiores que os sonhos.",
+  "Sonhar a partir do que se faz todos os dias, não de fantasias.",
+  "Insistir e não parar de crer, sabendo que até quem faz mal pode estar ajudando sem saber.",
+  "Parar de reclamar quando a vida obriga a sair de um lugar.",
+  "Deixar de se rebaixar para caber em lugares que não combinam com o propósito."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "03:59", "tipo": "original", "nota": "Diz que nos textos originais a túnica era de mangas longas, e não de várias cores. Conferir no original antes de citar."},
+  {"t": "24:27", "tipo": "doutrina", "nota": "Afirma que Deus permitiu a fome de José para treiná-lo antes de dar a ele a economia do Egito. É leitura dele."},
+  {"t": "25:47", "tipo": "legenda", "nota": "A transição entre a fala e o louvor é confusa: o trecho final da fala mistura frases cantadas."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "A legenda não tem pontuação, erra nomes e mistura louvor com a fala no fim."}
+}

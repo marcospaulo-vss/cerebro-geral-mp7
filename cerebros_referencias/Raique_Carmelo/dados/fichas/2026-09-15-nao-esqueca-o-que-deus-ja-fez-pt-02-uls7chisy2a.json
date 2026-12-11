@@ -1,0 +1,101 @@
+{
+ "video_id": "uLs7chISy2A",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "42:10",
+ "fora_do_ensino": [
+  {"ini": "26:18", "fim": "27:38", "tipo": "louvor"}
+ ],
+ "texto_base": ["1 Samuel 16:14-18"],
+ "tese": "O orgulho precede a queda, como derrubou Saul, enquanto quem é excelente e serve, como Davi, é notado, chega ao palácio sem se rebaixar e enfrenta o gigante sem se distrair com críticas.",
+ "resumo": "Ele abre dizendo que o orgulho é a única coisa que faz a pessoa viver um nível abaixo do que Deus tem, e que não se mata o orgulho, só se desmaia a cada dia. Com Tiago 4:6 e Provérbios 16:18, mostra que Deus resiste ao soberbo porque ele não reconhece o erro. Volta à queda de Saul, que queimou a largada ao sacrificar sem esperar Samuel, e manda parar de culpar Deus pelas próprias escolhas. Depois passa a Davi: Saul pede um tocador que toque bem, e a excelência de Davi o leva ao palácio como tocador de arpa, um estágio. Ali ele serve, não cobiça o trono, leva pão aos irmãos e enfrenta Golias, sem perder tempo com o irmão irado nem ouvir Saul, que nunca venceu gigante.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "O orgulho nivela por baixo", "ideia": "O orgulho é a única coisa que faz a pessoa viver um nível abaixo do que Deus tem. Ele não se mata, se desmaia todo dia."},
+  {"t": "02:40", "titulo": "Deus resiste ao soberbo", "ideia": "Com Tiago 4:6, Provérbios 16:18 e Provérbios 12:1, diz que Deus resiste ao orgulhoso porque ele não reconhece o erro e vê a correção como ataque."},
+  {"t": "06:36", "titulo": "Saul e o pragmatismo", "ideia": "Saul não espera Samuel e sacrifica por conta própria. Focado no resultado sem importar o meio, queima a largada e perde o reinado."},
+  {"t": "13:11", "titulo": "Quem impede o agir de Deus", "ideia": "Com Isaías 43:13, diz que a pergunta aponta para a própria pessoa: quem pode impedir o agir de Deus na vida dela é ela mesma."},
+  {"t": "15:51", "titulo": "O tocador de arpa", "ideia": "Aconselhado a chamar um tocador, Saul exige que ele toque bem. Ele tira daí que o nível do preparo define o nível do público."},
+  {"t": "21:03", "titulo": "Davi é indicado", "ideia": "Davi não pediu para ser indicado: a fama de excelência chega ao palácio antes dele. Quem é excelente deixa rastros e é visto."},
+  {"t": "24:59", "titulo": "O estágio no palácio", "ideia": "Ungido rei, Davi entra no palácio como tocador de arpa. Deus o prepara para um lugar alto antes de colocá-lo nele."},
+  {"t": "27:38", "titulo": "Sem obsessão pelo poder", "ideia": "Davi acalma Saul e poupa sua vida. Deus dá poder a quem não se deslumbra com ele."},
+  {"t": "30:17", "titulo": "Servir abre a oportunidade", "ideia": "Com a unção de rei, Davi leva comida aos irmãos. Foi servindo que encontrou a oportunidade de enfrentar Golias."},
+  {"t": "33:02", "titulo": "O gigante que cresce", "ideia": "Golias está embaixo no verso 8, sobe no 23 e já subiu no 25. Enquanto ninguém se prontifica, o gigante ganha espaço."},
+  {"t": "35:36", "titulo": "Guerra unilateral e perda de tempo", "ideia": "O irmão de Davi se ira contra ele, e Davi se desvia para outro. Quem vive para provar quem é nunca será quem nasceu para ser."},
+  {"t": "39:33", "titulo": "Quem tem poder de fala", "ideia": "Saul tenta desmotivar Davi sem nunca ter vencido um gigante. Ele manda escolher bem as vozes que se ouve."}
+ ],
+ "temas": ["orgulho-e-humildade", "servico-e-trabalho", "responsabilidade-e-carater", "batalha-espiritual", "ambientes-e-relacionamentos", "destino-e-direcao"],
+ "situacoes": [
+  {"id": "orgulho", "t": "00:00", "nota": "O orgulho precede a queda e o orgulhoso não aceita correção: é preciso desmaiar o orgulho todo dia."},
+  {"id": "esperando", "t": "26:18", "nota": "O que parece prova pode ser estágio: Deus já está preparando a pessoa."},
+  {"id": "servir", "t": "31:38", "nota": "Se você não vive para servir, você não serve para viver: há um poder no servir."},
+  {"id": "gigante", "t": "34:18", "nota": "Enfrente hoje o gigante que sabe que precisa enfrentar, porque deixado para amanhã ele só cresce."},
+  {"id": "criticas", "t": "36:53", "nota": "Não entre em guerras que não mudam nada e pare de perder tempo com o que não edifica."},
+  {"id": "amizades", "t": "40:51", "nota": "Tome cuidado com as rodinhas em que vive: quem só fala de crise pode injetar medo."}
+ ],
+ "personagens": ["Saul", "Samuel", "Davi", "Golias", "Eliabe", "Jessé"],
+ "passagens": [
+  {"ref": "Tiago 4:6", "t": "02:40", "uso": "Deus resiste aos soberbos e dá graça aos humildes."},
+  {"ref": "Provérbios 16:18", "t": "03:59", "uso": "A soberba precede a ruína: toda queda é antecedida pelo orgulho."},
+  {"ref": "Provérbios 12:1", "t": "05:17", "uso": "Quem odeia a repreensão é estúpido: o orgulhoso vê a correção como ataque."},
+  {"ref": "1 Samuel 13:8-13", "t": "06:36", "uso": "Saul sacrifica sem esperar Samuel e perde a confirmação do reino."},
+  {"ref": "Lamentações 3:39", "t": "11:54", "uso": "De que se queixa o homem, senão dos próprios pecados."},
+  {"ref": "Isaías 43:13", "t": "13:11", "uso": "Agindo Deus, quem o impedirá: a pergunta aponta para a própria pessoa."},
+  {"ref": "1 Samuel 16:14", "t": "14:32", "uso": "O espírito do Senhor se retira de Saul, atormentado por um espírito mau."},
+  {"ref": "1 Samuel 16:17", "t": "17:09", "uso": "Saul pede um homem que toque bem."},
+  {"ref": "1 Samuel 16:18", "t": "21:03", "uso": "Um moço indica o filho de Jessé, que sabe tocar e é valente."},
+  {"ref": "1 Samuel 17:17", "t": "30:17", "uso": "Jessé manda Davi levar grãos e pães aos irmãos no arraial."},
+  {"ref": "1 Samuel 17:8", "t": "33:02", "uso": "Golias pede um homem que desça a ele: está embaixo."},
+  {"ref": "1 Samuel 17:23-25", "t": "33:02", "uso": "Golias vem subindo e depois já subiu, ganhando espaço."},
+  {"ref": "1 Samuel 17:28-30", "t": "35:36", "uso": "A ira de Eliabe contra Davi e o desvio de Davi para o outro."},
+  {"ref": "1 Samuel 17:33", "t": "38:13", "uso": "Saul diz a Davi que contra este filisteu não poderá ir."}
+ ],
+ "achados": [
+  {"t": "09:15", "ref": "1 Samuel 13:13", "observacao": "Samuel diz a Saul que, sem a desobediência, o Senhor teria confirmado o seu reino para sempre.", "conclusao": "Saul não deu errado porque Deus quis: queimou a largada. Pare de culpar a Deus pelas suas escolhas erradas."},
+  {"t": "13:11", "ref": "Isaías 43:13", "observacao": "Em 'agindo eu, quem o impedirá?' ele ressalta que é uma pergunta, não uma afirmação.", "conclusao": "Existe uma pessoa que pode impedir o agir de Deus na sua vida, e ela está na frente do espelho."},
+  {"t": "17:09", "ref": "1 Samuel 16:17", "observacao": "A exigência de Saul não é um tocador qualquer, e sim um que toque bem, embora Saul seja um rei desviado.", "conclusao": "O nível do meu preparo define o nível do meu público: palácio não é lugar de gente medíocre."},
+  {"t": "21:03", "ref": "1 Samuel 16:18", "observacao": "Davi não pediu a ninguém que o indicasse, mas um moço o recomenda ao rei: 'tenho visto um filho de Jessé'.", "conclusao": "Quem é excelente é visto e deixa rastros, e não precisa se rebaixar para chegar."},
+  {"t": "24:59", "ref": "1 Samuel 16:18", "observacao": "Ungido rei, Davi entra no palácio pela primeira vez como tocador de arpa, e entende de pasto, não da mesa do rei.", "conclusao": "Deus prepara antes de promover: o que parecia prova era estágio."},
+  {"t": "31:38", "ref": "1 Samuel 17:17", "observacao": "Davi leva pão aos irmãos e usa pedras contra Golias.", "conclusao": "Tem gente que usa a pedra contra o irmão e dá alimento ao gigante."},
+  {"t": "33:02", "ref": "1 Samuel 17:8", "observacao": "Golias está embaixo no verso 8, vem subindo no 23 e já subiu no 25.", "conclusao": "Enquanto um homem não se prontifica a enfrentá-lo, o gigante só ganha espaço."},
+  {"t": "36:53", "ref": "1 Samuel 17:30", "observacao": "Diante da ira do irmão, Davi se desvia dele para o outro.", "conclusao": "Davi foi atrás do inimigo certo e não gastou tempo com quem não o edificava."}
+ ],
+ "frases": [
+  {"t": "00:00", "texto": "O orgulho é a única coisa que pode fazer com que você viva um nível abaixo do que Deus tem.", "destaque": true},
+  {"t": "01:20", "texto": "Então o orgulho você não mata, o orgulho você desmaia.", "destaque": false},
+  {"t": "02:40", "texto": "Antes de toda queda existe o orgulho.", "destaque": true},
+  {"t": "03:59", "texto": "Mas não é por causa do erro, é porque o orgulhoso não consegue nem reconhecer que errou.", "destaque": false},
+  {"t": "09:15", "texto": "Então, pare de culpar a Deus pelas suas escolhas erradas.", "destaque": false},
+  {"t": "13:11", "texto": "Você é a única pessoa que pode impedir o agir de Deus na tua vida.", "destaque": false},
+  {"t": "18:28", "texto": "A excelência não é fazer perfeito. A excelência é fazer o melhor com aquilo que tá na sua mão.", "destaque": false},
+  {"t": "18:28", "texto": "Deus não te chamou para ser medíocre. Deus te chamou para ser melhor.", "destaque": false},
+  {"t": "19:47", "texto": "É impossível uma pessoa excelente acabar no pasto.", "destaque": false},
+  {"t": "22:23", "texto": "Quem é excelente deixa rastros por onde passa.", "destaque": false},
+  {"t": "26:18", "texto": "Então, não chame de prova o que Deus chama de estágio.", "destaque": false},
+  {"t": "31:38", "texto": "Se você não vive para servir, você não serve para viver.", "destaque": false},
+  {"t": "34:18", "texto": "Tem gigante que você não pode deixar para enfrentar amanhã porque senão ele só cresce.", "destaque": false},
+  {"t": "36:53", "texto": "Se você ficar vivendo para provar pros outros quem você é, você nunca vai ser quem você nasceu para ser.", "destaque": false},
+  {"t": "38:13", "texto": "Se não te edifica, não merece sua atenção.", "destaque": false},
+  {"t": "39:33", "texto": "Quem nunca venceu o gigante vai querer que você acredite que o gigante é invencível.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "10:33", "tipo": "ilustracao", "titulo": "O diabo na janela", "resumo": "Uma família crente acha que o diabo tira a filha de casa toda noite para a balada. O pai fica de guarda e encontra o diabo na janela, dizendo que está levando a culpa. A moral: muita coisa ruim não é o diabo."},
+  {"t": "22:23", "tipo": "analogia", "titulo": "O copo limpo e o chão brilhando", "resumo": "Cita a diarista, o cabeleireiro e o músico: o capricho do trabalho deles chama atenção. Quem é excelente deixa rastros, seja qual for a tarefa."},
+  {"t": "30:17", "tipo": "humor", "titulo": "Davi no iFood", "resumo": "Imagina Davi, com unção de rei, de mochila de entregador levando comida aos irmãos. Mostra que ele não se recusou a servir e ali achou a maior oportunidade da vida."}
+ ],
+ "aplicacoes": [
+  "Desmaiar o orgulho todo dia e aceitar correção em vez de vê-la como ataque.",
+  "Assumir as próprias escolhas e parar de culpar Deus ou o diabo por elas.",
+  "Fazer o melhor com o que está na sua mão, em qualquer tarefa, para ser notado.",
+  "Servir onde estiver, sem esperar o cargo, porque é no servir que a oportunidade aparece.",
+  "Enfrentar hoje o gigante que você sabe que precisa enfrentar e escolher bem as vozes que ouve."
+ ],
+ "apelo": {"t": "40:51", "tipo": "declaracao", "resumo": "Declara que Deus vai levantar pessoas com palavras de destino, com recurso e orientação, e pede à igreja que aplauda forte."},
+ "cuidados": [
+  {"t": "00:00", "tipo": "conselho", "nota": "Diz que muitas pessoas não estão doentes por falta de fé, mas por excesso de orgulho. Leitura dele sobre doença, não pode ser repetida como regra."},
+  {"t": "02:40", "tipo": "doutrina", "nota": "Afirma que ninguém cai sem antes ser vencido pelo orgulho. Generalização dele a partir de Provérbios 16:18."},
+  {"t": "15:51", "tipo": "original", "nota": "Diz que no original o espírito mau enviado a Saul foi uma permissão de Deus. Conferir no texto antes de citar."},
+  {"t": "11:54", "tipo": "legenda", "nota": "A leitura de Lamentações 3:39 sai cortada na legenda; a referência foi reconhecida pelo sentido."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Pontuação fraca, falas de outro pastor e vocativos misturados ao texto; a fala vem em eco entre 39:33 e 40:51 e há canto entre 26:18 e 27:38."}
+}

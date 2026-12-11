@@ -1,0 +1,99 @@
+{
+ "video_id": "RVSb1VhuNFs",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:01",
+ "fim_ensino": "42:08",
+ "fora_do_ensino": [
+  {"ini": "20:58", "fim": "23:37", "tipo": "louvor"},
+  {"ini": "26:14", "fim": "27:33", "tipo": "louvor"},
+  {"ini": "34:09", "fim": "35:29", "tipo": "louvor"},
+  {"ini": "42:08", "fim": "43:30", "tipo": "louvor"},
+  {"ini": "43:30", "fim": "44:49", "tipo": "aviso"}
+ ],
+ "texto_base": ["Lucas 5:1-11"],
+ "tese": "Jesus entrou num barco vazio, e a frustração de Pedro abriu o espaço dele: quem se move sobre a palavra de Jesus, e não sobre o que tem, colhe a ponto de precisar de ajuda e de largar tudo para segui-lo.",
+ "resumo": "Ele retoma a semana anterior: Jesus escolheu o barco de Pedro sem falta de opção e sabendo que Pedro o negaria. Daí avança para o que a pt.01 não tinha dito. Jesus entrou num barco vazio, e ele pede que se valorizem as pessoas que ficam quando não há nada a oferecer. Diz que a pesca errada deu espaço a Jesus e que Deus esconde o peixe para revelar o propósito. Jesus manda voltar ao lugar da frustração, e Pedro lança a rede sobre a palavra. O barco vira semente, a pesca colheita, e o transbordar exige pedir ajuda e compartilhar. O maior milagre é Pedro largar tudo e seguir Jesus.",
+ "movimentos": [
+  {"t": "00:01", "titulo": "Revelação além da informação", "ideia": "Conta que prega há 20 anos e orou pedindo revelação, não só informação. Diz que a segunda anterior foi uma das mais impactantes para ele."},
+  {"t": "02:39", "titulo": "Recapitulação do chamado de Pedro", "ideia": "Retoma João 21:25 e os 35 milagres registrados. Lucas 5 é o chamado de Pedro, que trabalhou a noite toda e não pescou nada."},
+  {"t": "06:33", "titulo": "Não foi por falta de opção", "ideia": "Havia dois barcos e Jesus escolheu o de Pedro. Deus poderia ter escolhido outro e escolheu você."},
+  {"t": "09:13", "titulo": "Escolhido já sabendo da negação", "ideia": "Pedro jurou morrer com Jesus e o negou três vezes. O mesmo Pedro ganhou 3.000 almas e não negou mais. Deus escolhe pelo que a graça fará amanhã."},
+  {"t": "13:06", "titulo": "O barco vazio", "ideia": "Jesus entrou num barco vazio, no dia da frustração. Tem gente interessada no resultado e não na pessoa, e ele pede que se valorizem os que ficam sem nada a oferecer."},
+  {"t": "15:42", "titulo": "O pecado e o propósito", "ideia": "O milagre revelou a Pedro que ele era pecador. Quando Pedro apresenta a pior versão, Jesus apresenta o propósito dele."},
+  {"t": "18:20", "titulo": "Que bom que o barco estava vazio", "ideia": "Um barco cheio não teria espaço para Jesus. Deus esconde o peixe para revelar o propósito, e muito do que não saiu como a pessoa queria ela vai agradecer lá na frente."},
+  {"t": "27:33", "titulo": "Voltar ao lugar da frustração", "ideia": "Jesus manda Pedro fazer-se ao mar alto, no mesmo lugar onde ele fracassou. É ali que a pessoa encontra a surpresa de Deus."},
+  {"t": "28:50", "titulo": "Sobre a tua palavra", "ideia": "Pedro lança a rede pela palavra de Jesus, não porque achava que daria certo. Ele passa de viver sobre o barco a viver sobre uma palavra. O barco emprestado foi semente e a pesca foi colheita."},
+  {"t": "31:30", "titulo": "Tão certo que precisa de ajuda", "ideia": "Pedro chama os companheiros porque tem peixe demais, não porque falte. Ele proclama crescimento, problemas bons e o fim da frustração."},
+  {"t": "38:04", "titulo": "Os dois barcos quase afundaram", "ideia": "Se Pedro levasse tudo no barco dele, afundaria. Há um nível que Deus coloca para ser compartilhado, e o egoísmo de viver sozinho derruba."},
+  {"t": "40:45", "titulo": "O maior milagre", "ideia": "Em Lucas 5:11 os barcos voltam à praia e eles deixam tudo e seguem Jesus. O milagre maior não foi o peixe, foi Pedro dizer que não queria mais o barco."}
+ ],
+ "temas": ["identidade-e-escolha", "proposito-e-chamado", "sofrimento-e-processo", "fe-e-confianca", "provisao-e-abundancia", "ambientes-e-relacionamentos"],
+ "situacoes": [
+  {"id": "amizades", "t": "14:25", "nota": "Quem só aparece com o barco cheio busca resultado, não amizade: valorize quem fica nos dias de chuva."},
+  {"id": "sem-resultado", "t": "18:20", "nota": "Pescas que deram errado: Deus esconde o peixe para revelar o propósito, e a pessoa agradecerá depois."},
+  {"id": "sem-recursos", "t": "28:50", "nota": "Mover-se sobre uma palavra de Jesus vale mais do que se mover tendo dinheiro."},
+  {"id": "culpa", "t": "15:42", "nota": "Quando a pessoa apresenta a pior versão, Jesus apresenta o propósito dela."}
+ ],
+ "personagens": ["Pedro", "Jesus"],
+ "passagens": [
+  {"ref": "João 21:25", "t": "02:39", "uso": "Há milagres de Jesus que nenhum livro registrou."},
+  {"ref": "Lucas 5:1", "t": "05:15", "uso": "Texto-base: a multidão aperta Jesus junto ao lago de Genesaré."},
+  {"ref": "Lucas 5:2-3", "t": "06:33", "uso": "Dois barcos na praia, e Jesus entra no de Simão."},
+  {"ref": "Mateus 26:33-35", "t": "09:13", "uso": "Pedro jura que não negará Jesus, que prevê as três negações."},
+  {"ref": "Atos 2:41", "t": "10:29", "uso": "O Pedro que negou ganhou 3.000 almas em uma pregação."},
+  {"ref": "Lucas 5:8", "t": "15:42", "uso": "Pedro pede que Jesus se afaste porque é pecador."},
+  {"ref": "Lucas 5:10", "t": "15:42", "uso": "Jesus responde fazendo de Pedro pescador de homens."},
+  {"ref": "Lucas 5:4", "t": "27:33", "uso": "Jesus manda fazer-se ao mar alto e lançar as redes."},
+  {"ref": "Lucas 5:5", "t": "28:50", "uso": "Pedro lança a rede sobre a palavra de Jesus."},
+  {"ref": "Lucas 5:6", "t": "30:10", "uso": "A grande quantidade de peixes rompe a rede."},
+  {"ref": "Lucas 5:7", "t": "31:30", "uso": "Pedro chama os companheiros e os dois barcos quase afundam."},
+  {"ref": "Lucas 5:11", "t": "40:45", "uso": "Os pescadores deixam tudo e seguem Jesus."}
+ ],
+ "achados": [
+  {"t": "06:33", "ref": "Lucas 5:2-3", "observacao": "O texto fala de dois barcos junto à praia, e Jesus entra no de Pedro.", "conclusao": "Deus não escolhe por falta de opção: poderia ter escolhido outro, e escolheu você."},
+  {"t": "15:42", "ref": "Lucas 5:8", "observacao": "O milagre revelou a Pedro quem Jesus era e também que ele mesmo era pecador, e Pedro pede que Jesus se afaste.", "conclusao": "Quando Pedro apresenta a pior versão, Jesus apresenta o propósito: pescador de homens."},
+  {"t": "18:20", "ref": "Lucas 5:3", "observacao": "Jesus entra num barco vazio, de um homem frustrado depois de uma noite sem peixe. Ele marca como ponto que não se acha no Google.", "conclusao": "Um barco cheio não teria espaço para Jesus: a pesca que deu errado abriu o lugar dele e revelou o propósito."},
+  {"t": "27:33", "ref": "Lucas 5:4", "observacao": "Jesus manda Pedro lançar as redes no mesmo lugar onde passou a noite sem pegar nada.", "conclusao": "O lugar da maior frustração é onde Deus prepara a surpresa."},
+  {"t": "28:50", "ref": "Lucas 5:5", "observacao": "Pedro apresenta a frustração e lança as redes sobre a palavra de Jesus, não porque achasse que daria certo.", "conclusao": "A segurança de Pedro sempre fora o barco. Agora ele passa a viver sobre uma palavra."},
+  {"t": "30:10", "ref": "Lucas 5:6", "observacao": "O texto fala em colher peixes, e ele pergunta como se colhe o que se pesca.", "conclusao": "Para ele, o barco emprestado a Jesus foi semente e a pesca foi colheita."},
+  {"t": "38:04", "ref": "Lucas 5:7", "observacao": "Pedro chama os companheiros do outro barco e os dois barcos quase afundam com a quantidade de peixes.", "conclusao": "Se Pedro levasse tudo no barco dele, afundaria: há um nível que Deus coloca para ser compartilhado."},
+  {"t": "40:45", "ref": "Lucas 5:11", "observacao": "Os barcos voltam à praia, e Pedro e os companheiros deixam tudo e seguem Jesus.", "conclusao": "O maior milagre não foi o peixe nem o barco cheio, foi Pedro dizer que não queria mais o barco."}
+ ],
+ "frases": [
+  {"t": "06:33", "texto": "Deus não te escolheu porque não tinha outra opção.", "destaque": false},
+  {"t": "11:48", "texto": "Deus não te escolhe pelo que você é hoje, nem pelo que você foi ontem. Deus te escolhe já sabendo que a graça vai fazer você se tornar amanhã.", "destaque": false},
+  {"t": "14:25", "texto": "Tem gente que não tá interessada em você. Tem gente que tá interessada no seu resultado.", "destaque": false},
+  {"t": "14:25", "texto": "Valorize as pessoas que estão com você quando você não tem nada para oferecer.", "destaque": false},
+  {"t": "15:42", "texto": "Quando Pedro apresenta sua pior versão para Jesus, Jesus apresenta o propósito de Pedro.", "destaque": false},
+  {"t": "18:20", "texto": "Se tivesse cheio, não teria espaço para Jesus nele.", "destaque": false},
+  {"t": "18:20", "texto": "Tem horas que Deus esconde o peixe para te revelar o propósito.", "destaque": true},
+  {"t": "27:33", "texto": "No mesmo lugar aonde você encontrou a maior frustração da sua vida, vai ser onde você vai encontrar a surpresa de Deus.", "destaque": false},
+  {"t": "28:50", "texto": "Se mover em cima de uma palavra de Jesus é melhor que se mover tendo dinheiro.", "destaque": false},
+  {"t": "30:10", "texto": "O barco foi uma semente, então a pesca foi uma colheita.", "destaque": true},
+  {"t": "31:30", "texto": "Toda vez que você disponibiliza o seu recurso pro reino ser anunciado, ele vira uma semente no mundo espiritual.", "destaque": false},
+  {"t": "31:30", "texto": "Até aquilo que era para dar errado vai começar a dar certo.", "destaque": false},
+  {"t": "39:22", "texto": "O pior erro de um homem é pelo egoísmo tentar viver sozinho um nível que Jesus colocou ele para compartilhar.", "destaque": false},
+  {"t": "44:49", "texto": "A prosperidade na sua vida não vai ser consequência do teu esforço, mas do favor de Deus na sua vida.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:18", "tipo": "testemunho", "titulo": "A oração por revelação", "resumo": "Na semana anterior orou dizendo que a informação ele já tinha e queria a revelação. Diz que Deus lhe deu uma palavra certeira."},
+  {"t": "10:29", "tipo": "ilustracao", "titulo": "O Pedro que não negou mais", "resumo": "Conta que o Pedro que negou três vezes foi o que ganhou 3.000 almas e, ao ser executado, pediu para ser crucificado de cabeça para baixo por não ser digno de morrer como o mestre."},
+  {"t": "36:46", "tipo": "analogia", "titulo": "O problema bom", "resumo": "Compara o transbordar de Pedro a bons problemas: o empresário com tanta procura que precisa expandir, o servidor que precisa crescer, o ministério de louvor que precisa de vários grupos. Antes era falta, agora é falta de espaço."}
+ ],
+ "aplicacoes": [
+  "Valorizar quem está com você quando você não tem nada para oferecer.",
+  "Voltar ao lugar da frustração quando Deus mandar e agir sobre a palavra dele, não sobre o que você acha.",
+  "Colocar o recurso à disposição do reino como semente.",
+  "Compartilhar o nível que Deus der, em vez de tentar viver sozinho.",
+  "Deixar de se mover só pelo que se tem e passar a se mover sobre a palavra que Deus libera."
+ ],
+ "apelo": null,
+ "cuidados": [
+  {"t": "03:57", "tipo": "fato", "nota": "Repete que os evangelhos registram 35 milagres. A contagem varia conforme o critério."},
+  {"t": "10:29", "tipo": "fato", "nota": "A morte de Pedro crucificado de cabeça para baixo e as palavras que ele diz vêm da tradição, não da Bíblia."},
+  {"t": "28:50", "tipo": "conselho", "nota": "Diz que já viu pessoas se movendo sem dinheiro sobre uma palavra e que isso vale mais que ter dinheiro. Decisão financeira exige conferir antes de agir."},
+  {"t": "30:10", "tipo": "doutrina", "nota": "Lê o barco emprestado a Jesus como semente e a pesca como colheita, e a prosperidade como favor. É leitura dele, que outros cristãos contestam."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Louvor e coro de respostas se misturam à fala, e a legenda troca nomes e palavras."}
+}

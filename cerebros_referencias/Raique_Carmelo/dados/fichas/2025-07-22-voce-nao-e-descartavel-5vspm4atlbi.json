@@ -1,0 +1,92 @@
+{
+ "video_id": "5vspM4AtlBI",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "52:02",
+ "fora_do_ensino": [
+  {"ini": "23:44", "fim": "25:10", "tipo": "louvor"},
+  {"ini": "45:13", "fim": "46:41", "tipo": "louvor"},
+  {"ini": "53:22", "fim": "56:01", "tipo": "louvor"},
+  {"ini": "1:02:32", "fim": "1:05:15", "tipo": "louvor"}
+ ],
+ "texto_base": ["Jeremias 18:1-6"],
+ "tese": "Deus não descarta quem se quebrou: o vaso se quebrou pela fraqueza do barro, não pela mão do oleiro, e mesmo quebrado continua na mão dele, que refaz o vaso com a mesma matéria.",
+ "resumo": "Ele lê Jeremias 18 verso a verso e tira quatro movimentos do texto. Deus já falava com Jeremias, mas o manda descer à olaria: um novo nível de revelação pede um novo nível de entrega. O oleiro já trabalhava antes de o profeta chegar: Deus age além do que a pessoa consegue ver. O texto diz que o vaso se quebrou, não que Deus o quebrou: a pessoa precisa assumir as próprias escolhas e parar de terceirizar a culpa. E o oleiro refaz o vaso com o mesmo barro, sabendo da fraqueza dele: o amor de Deus não descarta ninguém, nem na inutilidade. Termina na mensagem da cruz.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "As duas figuras do texto", "ideia": "O oleiro representa Deus e o vaso, a casa de Israel. O vaso quebrado aponta para o exílio na Babilônia, o mesmo quadro que Ezequiel recebe como vale de ossos secos."},
+  {"t": "06:38", "titulo": "Novo nível de entrega", "ideia": "Deus já falava com Jeremias e mesmo assim o manda se levantar: o nível de revelação acompanha o nível de entrega, e sem isso a pessoa fica no comodismo espiritual."},
+  {"t": "17:05", "titulo": "Palavra, direção e ação", "ideia": "No verso 1 vem a palavra, no 2 a direção, no 3 a ação de Jeremias, que faz o que Deus orientou."},
+  {"t": "19:46", "titulo": "O oleiro já estava trabalhando", "ideia": "Antes de a pessoa chegar aonde Deus mandou, ele já está preparando. Não ver não significa que Deus esteja parado."},
+  {"t": "26:28", "titulo": "Foi o vaso que se quebrou", "ideia": "O texto não diz que Deus quebrou o vaso. A pessoa prefere terceirizar a responsabilidade e espiritualizar tudo, porque assim não precisa tratar o caráter."},
+  {"t": "35:45", "titulo": "O barro apodrecido", "ideia": "Ligando Jeremias 13 a Jeremias 18, ele mostra que a argila era frágil. O oleiro escolheu esse barro de propósito: se fosse perfeito, não haveria espaço para a glória de Deus aparecer."},
+  {"t": "41:08", "titulo": "A matéria é fraca", "ideia": "Com Paulo, mostra que mesmo quem decide acertar erra, porque está preso a um corpo caído. Deus escolheu sabendo de tudo e não errou ao escolher."},
+  {"t": "46:41", "titulo": "Quebrado e na mesma mão", "ideia": "O vaso continua na mão do oleiro depois de quebrado, e ele refaz com a mesma matéria. Deus quer a pessoa, não o que ela faz, e a improdutividade não o afasta."},
+  {"t": "59:58", "titulo": "A mensagem da cruz", "ideia": "Nenhum acerto faz Deus amar mais e nenhum erro faz amar menos: nada substitui a mensagem da cruz."}
+ ],
+ "temas": ["amor-e-graca", "identidade-e-escolha", "responsabilidade-e-carater", "obediencia-e-entrega", "cruz-e-salvacao"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "50:43", "nota": "A inutilidade e a improdutividade não afastam Deus: ele quer a pessoa, não o que ela faz."},
+  {"id": "errei", "t": "48:02", "nota": "O oleiro não troca o barro: refaz o vaso com a mesma matéria."},
+  {"id": "culpa", "t": "43:49", "nota": "O oleiro escolheu sabendo de tudo, e Deus não errou ao escolher."},
+  {"id": "sem-resultado", "t": "25:10", "nota": "Quem vai à igreja e não vê nada: não ver não significa que Deus esteja parado."},
+  {"id": "deus-distante", "t": "21:06", "nota": "Se soubesse tudo o que Deus está fazendo a seu favor, a pessoa não estaria tão triste."},
+  {"id": "ansioso", "t": "22:24", "nota": "Medo, ansiedade e pânico por não ver: Deus está trabalhando para quem nele espera."},
+  {"id": "casamento-familia", "t": "46:41", "nota": "Mesmo com a família quebrada, Deus continua no controle."}
+ ],
+ "personagens": ["Jeremias", "Ezequiel", "Daniel", "Paulo", "Adão", "Eva", "Filho pródigo", "Jesus"],
+ "passagens": [
+  {"ref": "Jeremias 18:1-6", "t": "00:00", "uso": "Texto-base: o oleiro e o vaso."},
+  {"ref": "Ezequiel 37", "t": "04:00", "uso": "Os ossos secos como outra figura do mesmo exílio."},
+  {"ref": "Tiago 4:8", "t": "13:13", "uso": "Primeiro a pessoa se chega a Deus, depois ele se chega a ela."},
+  {"ref": "Oseias 6:3", "t": "14:31", "uso": "Conhecer e prosseguir em conhecer ao Senhor."},
+  {"ref": "Isaías 64:4", "t": "21:06", "uso": "Deus trabalha para aquele que nele espera."},
+  {"ref": "Lamentações 3:39", "t": "27:49", "uso": "O homem se queixa, mas a queixa é dos próprios pecados."},
+  {"ref": "Gênesis 3:12-13", "t": "29:08", "uso": "Adão culpa a mulher e a mulher culpa a serpente."},
+  {"ref": "Jeremias 13:7", "t": "35:45", "uso": "O cinto apodrecido, ligado ao vaso que se quebrou."},
+  {"ref": "2 Coríntios 12:9", "t": "39:46", "uso": "A graça basta e o poder se aperfeiçoa na fraqueza."},
+  {"ref": "Romanos 7:19", "t": "41:08", "uso": "O bem que quero não faço, e o mal que não quero faço."},
+  {"ref": "Isaías 49:15", "t": "57:19", "uso": "Ainda que uma mãe se esqueça do filho, Deus não se esquece."}
+ ],
+ "achados": [
+  {"t": "07:56", "ref": "Jeremias 18:2", "observacao": "Jeremias já estava ouvindo Deus no verso 1, e mesmo assim Deus o manda à casa do oleiro para lá ouvir as suas palavras.", "conclusao": "Deus mede o nível da revelação pelo nível da entrega."},
+  {"t": "19:46", "ref": "Jeremias 18:3", "observacao": "Quando Jeremias chega, o oleiro já estava fazendo a sua obra.", "conclusao": "Deus trabalha além da capacidade visual: já está preparando antes de a pessoa chegar."},
+  {"t": "26:28", "ref": "Jeremias 18:4", "observacao": "O texto diz que o vaso se quebrou na mão do oleiro, não que o oleiro o quebrou.", "conclusao": "A mão de Deus não é pesada: a matéria é que é fraca. Não dá para culpar Deus pelas próprias escolhas."},
+  {"t": "37:04", "ref": "Jeremias 13:7", "observacao": "Segundo ele, o original usa a mesma expressão para o cinto apodrecido e para o vaso que se quebrou.", "conclusao": "O vaso quebrou porque a argila estava podre, e ainda assim o oleiro escolheu esse barro para a glória aparecer na fraqueza."},
+  {"t": "46:41", "ref": "Jeremias 18:4", "observacao": "O vaso estava na mão do oleiro quando perfeito e continua nela depois de quebrado.", "conclusao": "Mesmo com a família ou o ministério quebrado, Deus continua no controle."},
+  {"t": "48:02", "ref": "Jeremias 18:4", "observacao": "Se a matéria comprometeu o resultado, o lógico seria trocar o barro, mas o oleiro refaz o vaso com o mesmo barro.", "conclusao": "Deus não desiste e não descarta."}
+ ],
+ "frases": [
+  {"t": "09:15", "texto": "Tem coisas que Deus só vai te entregar quando você se entregar.", "destaque": true},
+  {"t": "07:56", "texto": "A revelação que você quer pode estar na entrega que você ainda não fez.", "destaque": false},
+  {"t": "10:35", "texto": "A distância entre você e Deus. Exatamente a mesma distância da sua entrega.", "destaque": false},
+  {"t": "15:48", "texto": "Nem sempre estar disponível significa estar disposto.", "destaque": false},
+  {"t": "21:06", "texto": "Tem muita coisa que Deus está fazendo que você não tem conhecimento.", "destaque": true},
+  {"t": "25:10", "texto": "O fato de você não estar vendo não significa que Deus esteja parado.", "destaque": true},
+  {"t": "27:49", "texto": "Não culpe a Deus por escolhas que você mesmo fez.", "destaque": true},
+  {"t": "33:06", "texto": "Quando você espiritualiza, você não precisa tratar caráter.", "destaque": false},
+  {"t": "34:27", "texto": "Às vezes o maior diabo da tua vida é você mesmo.", "destaque": false},
+  {"t": "38:26", "texto": "Se o barro fosse perfeito, não ia ter espaço para Deus manifestar a glória dele.", "destaque": false},
+  {"t": "39:46", "texto": "É na fraqueza que o poder de Deus se manifesta.", "destaque": false},
+  {"t": "43:49", "texto": "Deus não errou quando te escolheu.", "destaque": false},
+  {"t": "46:41", "texto": "Eu não vou tirar o espinho da carne. Então, ore para aprender lidar com ele.", "destaque": false},
+  {"t": "50:43", "texto": "A minha inutilidade não afasta Deus de mim.", "destaque": true}
+ ],
+ "historias": [
+  {"t": "33:06", "tipo": "ilustracao", "titulo": "O diabo na janela", "resumo": "Uma família crente acha que o diabo tira a filha de casa toda noite. Quando o pai fica de guarda, encontra o diabo na janela segurando a menina e reclamando que está levando a culpa. A moral: pare de ver diabo onde não tem."},
+  {"t": "30:28", "tipo": "analogia", "titulo": "Nasci na família errada", "resumo": "Lista as desculpas mais comuns, como família, necessidade ou falta de atenção do cônjuge, e responde a cada uma mostrando a escolha por trás."}
+ ],
+ "aplicacoes": [
+  "Sair do comodismo espiritual e dar o primeiro passo, porque Deus corre na direção de quem se aproxima.",
+  "Assumir a própria parte, sem terceirizar a culpa para Deus, para o diabo ou para a família.",
+  "Confiar que Deus segue trabalhando mesmo quando não há nenhum sinal visível.",
+  "No dia em que estiver quebrado, lembrar que o vaso continua na mão do oleiro."
+ ],
+ "apelo": {"t": "52:02", "tipo": "ministracao", "resumo": "Ministração sobre o amor de Deus, com louvor, terminando na mensagem da cruz."},
+ "cuidados": [
+  {"t": "41:08", "tipo": "fato", "nota": "Diz que Paulo escreveu praticamente todo o Novo Testamento. A tradição atribui a ele 13 dos 27 livros."},
+  {"t": "37:04", "tipo": "original", "nota": "Afirma que o hebraico de Jeremias 13:7 e 18:4 usa a mesma expressão. Conferir no original antes de citar."},
+  {"t": "42:28", "tipo": "doutrina", "nota": "Diz que os filhos de Adão não são imagem e semelhança de Deus. Gênesis 9:6 e Tiago 3:9 falam da imagem de Deus depois da queda: é leitura dele, não consenso."}
+ ],
+ "qualidade": {"legenda": "boa", "obs": "Trechos cantados entram no meio da fala. De 56:01 a 1:02:32 a fala vem em eco, frase a frase."}
+}

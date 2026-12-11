@@ -1,0 +1,95 @@
+{
+ "video_id": "P61BGVP258k",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:00",
+ "fim_ensino": "44:05",
+ "fora_do_ensino": [
+  {"ini": "39:42", "fim": "42:29", "tipo": "louvor"},
+  {"ini": "44:05", "fim": "52:42", "tipo": "louvor"}
+ ],
+ "texto_base": ["1 Samuel 16:17-18"],
+ "tese": "Antes de enfrentar Golias há gigantes menores: quem sabe quem é não se define pelo lugar, vence a mediocridade com excelência, que é notada, e entende que certos destinos só se alcançam por conexões certas.",
+ "resumo": "Retomando a semana anterior, ele lê 1 Samuel 16:17-18 e mostra que Davi, ungido rei, voltou ao pasto sem se abalar, porque o que define a pessoa é o que Deus falou, não o lugar nem o que ela tem. Compara Saul, no palácio sem conseguir dormir, a Davi, em paz no pasto. Daí nomeia o primeiro gigante, a mediocridade: o rei pede quem toque bem, e alguns acessos o óleo sozinho não abre, exigem preparo. Davi é indicado no palácio sem pedir, porque a excelência reverbera. Mas só a excelência não basta: há destinos que se alcançam por conexão, e ele pede que a pessoa selecione as amizades e ande com quem quer vê-la bem. Fecha com Moisés, Faraó e o estágio de Davi no palácio.",
+ "movimentos": [
+  {"t": "00:00", "titulo": "Retomada e leitura", "ideia": "Lê 1 Samuel 16:17-18 e pede a um auxiliar o resumo da semana anterior, contando que pergunta de propósito a jovens qual parte da pregação mais gostaram."},
+  {"t": "03:58", "titulo": "Ungido e de volta ao pasto", "ideia": "Davi é ungido rei e no dia seguinte volta ao pasto, sem tristeza nem revolta. O que define a pessoa não é a geografia nem o que ela tem, é o que Deus falou."},
+  {"t": "06:37", "titulo": "O palácio sem paz e o pasto em paz", "ideia": "Saul tem tudo e não consegue dormir porque perdeu a presença de Deus. Davi no pasto vive em paz. Dinheiro não compra noite tranquila nem lar."},
+  {"t": "10:36", "titulo": "O primeiro gigante: a mediocridade", "ideia": "O rei exige quem toque bem. Palácio não é lugar para quem faz as coisas de qualquer jeito, e a mediocridade, ser médio em tudo, é um hábito."},
+  {"t": "13:15", "titulo": "Excelência: óleo e preparo", "ideia": "A excelência também é hábito e abre portas. Há acessos que o óleo sozinho não abre, exigem preparo. Ele manda ser melhor que ontem, sem competir."},
+  {"t": "17:15", "titulo": "Indicado sem pedir", "ideia": "Um moço indica Davi ao rei sem Davi pedir, estando ele no pasto. Quem faz com excelência não precisa se rebaixar: o palácio é que precisa da excelência."},
+  {"t": "19:52", "titulo": "A excelência reverbera", "ideia": "Com o exemplo da Suíça, diz que a excelência é o reflexo do Reino na terra. As sete características de Davi e a sorte que não leva ninguém ao topo."},
+  {"t": "25:08", "titulo": "Destinos que exigem conexão", "ideia": "Ser bom não basta: Davi chegou também por indicação. Com Salmos 1:1 e a distinção entre andava e andou com pecadores, manda selecionar amizades."},
+  {"t": "33:05", "titulo": "Gente que quer te ver bem", "ideia": "O moço descreve Davi com prazer porque quer vê-lo bem. Ele manda andar com quem tem coragem de falar o teu nome em uma mesa cheia de oportunidades."},
+  {"t": "37:04", "titulo": "Moisés e Faraó", "ideia": "Deus leva ao próximo nível apresentando pessoas, não dando coisas. Faraó tinha sonho, não revelação, e uma conexão estratégica salvou uma nação."},
+  {"t": "42:29", "titulo": "O estágio no palácio", "ideia": "Davi entrou no palácio como harpista, não como rei, porque precisava de estágio. O que a pessoa chama de luta, Deus chama de processo."}
+ ],
+ "temas": ["servico-e-trabalho", "ambientes-e-relacionamentos", "identidade-e-escolha", "batalha-espiritual", "destino-e-direcao"],
+ "situacoes": [
+  {"id": "sem-valor", "t": "05:19", "nota": "O que define a pessoa não é o lugar, a grife nem a conta bancária, é o que Deus falou sobre ela."},
+  {"id": "gigante", "t": "10:36", "nota": "O primeiro gigante a vencer é a mediocridade, com excelência como padrão."},
+  {"id": "servir", "t": "14:35", "nota": "Ser o melhor na própria área, melhor que ontem, e não melhor que o outro."},
+  {"id": "sem-resultado", "t": "18:34", "nota": "A excelência reverbera: quem faz bem é notado em lugares que a pessoa nem vê."},
+  {"id": "amizades", "t": "25:08", "nota": "Selecionar as conexões, porque certos destinos só se alcançam com as pessoas certas."}
+ ],
+ "personagens": ["Davi", "Saul", "Samuel", "Moisés", "Faraó", "Jesus"],
+ "passagens": [
+  {"ref": "1 Samuel 16:17-18", "t": "00:00", "uso": "Texto-base: o rei pede quem toque bem e um moço indica Davi."},
+  {"ref": "Salmos 1:1", "t": "26:26", "uso": "Feliz quem não anda no conselho dos ímpios, mostrando o peso da conexão."},
+  {"ref": "1 Coríntios 15:33", "t": "27:45", "uso": "As más conversações corrompem os bons costumes."},
+  {"ref": "2 Coríntios 6:14", "t": "27:45", "uso": "Não há comunhão entre a luz e as trevas."},
+  {"ref": "Provérbios 13:20", "t": "27:45", "uso": "Quem anda com sábio se torna sábio, quem anda com tolo sofre."},
+  {"ref": "Romanos 9:6", "t": "34:23", "uso": "Nem todos os que estão em Israel são israelitas, também na igreja há quem torça contra."},
+  {"ref": "Gênesis 41", "t": "37:04", "uso": "O sonho de Faraó e a revelação que o salvou."},
+  {"ref": "Êxodo 2", "t": "37:04", "uso": "Moisés escravo no colo de Joquebede e príncipe no colo da filha de Faraó."}
+ ],
+ "achados": [
+  {"t": "03:58", "ref": "1 Samuel 16", "observacao": "Davi é ungido rei na casa do pai e no dia seguinte volta ao pasto, sem ficar triste nem chutar as ovelhas.", "conclusao": "Não importa o lugar, importa saber quem se é: o que define a pessoa é o que Deus falou, não o carro, a grife, a região ou a conta."},
+  {"t": "10:36", "ref": "1 Samuel 16:17", "observacao": "O rei não pede quem toque mais ou menos, pede um homem que toque bem.", "conclusao": "Palácio não é lugar para quem faz as coisas de qualquer jeito. O primeiro gigante é a mediocridade."},
+  {"t": "13:15", "ref": "1 Samuel 16:17", "observacao": "O rei não pede um tocador ungido, pede quem toque bem.", "conclusao": "Existem acessos que não se conseguem só com óleo: é preciso preparo, e alguns acessos só vêm com qualificação."},
+  {"t": "17:15", "ref": "1 Samuel 16:18", "observacao": "O moço que responde ao rei, sem nome, indica Davi, que está no pasto e não pediu indicação.", "conclusao": "Quem faz com excelência não precisa se rebaixar, e a excelência reverbera: fala-se dele no palácio estando ele no pasto."},
+  {"t": "23:50", "ref": "1 Samuel 16:18", "observacao": "Davi tinha as sete características, mas precisou também de uma indicação.", "conclusao": "Existem destinos a que só se chega fazendo conexão, e Davi chegou ao palácio por uma indicação."},
+  {"t": "33:05", "ref": "1 Samuel 16:18", "observacao": "O rei pediu só um bom tocador, mas o moço fala de Davi com prazer e em detalhe.", "conclusao": "Ele é alguém que quer ver Davi bem. A pessoa deve andar com quem quer o seu bem, e não com competidores."},
+  {"t": "38:23", "ref": "Gênesis 41", "observacao": "Faraó tinha sonho mas não tinha revelação, e o Egito se salvou porque quem tinha sonho se conectou com quem tinha revelação.", "conclusao": "Uma conexão estratégica muda o destino, e Deus insere essas pessoas no caminho."},
+  {"t": "42:29", "ref": "1 Samuel 16:18", "observacao": "Davi não entrou no palácio como rei, mas como harpista, porque não sabia como o palácio funcionava.", "conclusao": "Precisava de estágio. O que a pessoa chama de luta, Deus chama de processo."}
+ ],
+ "frases": [
+  {"t": "05:19", "texto": "O que te define é aquilo que Deus falou ao seu respeito.", "destaque": true},
+  {"t": "06:37", "texto": "Não é sobre o que eu tenho, é sobre quem eu sou.", "destaque": false},
+  {"t": "06:37", "texto": "O dinheiro pode comprar a melhor cama mas o dinheiro não compra uma noite de sono tranquila.", "destaque": false},
+  {"t": "07:54", "texto": "O dinheiro não pode comprar um lar porque mansão é uma coisa família é outra.", "destaque": false},
+  {"t": "10:36", "texto": "Palácio não é lugar para quem faz as coisas de qualquer jeito.", "destaque": false},
+  {"t": "13:15", "texto": "Mas a excelência também é um hábito.", "destaque": false},
+  {"t": "13:15", "texto": "Existem acessos que você não vai conseguir só com óleo, vai ter que ter preparo.", "destaque": false},
+  {"t": "14:35", "texto": "Alguns acessos você só vai conseguir se qualificando.", "destaque": false},
+  {"t": "15:54", "texto": "É impossível uma pessoa que é excelente acabar no pasto.", "destaque": true},
+  {"t": "17:15", "texto": "Quem faz com excelência não precisa se rebaixar para chegar.", "destaque": false},
+  {"t": "18:34", "texto": "Quem faz com excelência sempre é notado.", "destaque": false},
+  {"t": "19:52", "texto": "A excelência é o reflexo do Reino de Deus na Terra.", "destaque": false},
+  {"t": "21:13", "texto": "A excelência reverbera.", "destaque": true},
+  {"t": "25:08", "texto": "Existem destinos que a gente só consegue chegar fazendo conexão.", "destaque": false},
+  {"t": "37:04", "texto": "Quando Deus quer te levar pro próximo nível, Deus não te dá coisas, Deus te apresenta pessoas.", "destaque": false},
+  {"t": "42:29", "texto": "Isso que você chama de luta, Deus está chamando de processo.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "01:19", "tipo": "testemunho", "titulo": "Qual parte você mais gostou", "resumo": "Depois de pregar em congressos com milhares de jovens, pergunta de propósito qual parte mais gostaram. Quem responde que foi bênção não prestou atenção: muita gente pula e grita mas não ouve."},
+  {"t": "06:37", "tipo": "ilustracao", "titulo": "A garagem de Saul", "resumo": "Imagina a garagem de Saul cheia de carros de luxo para mostrar que ele tinha tudo e, sem paz nem sono, não tinha nada."},
+  {"t": "19:52", "tipo": "ilustracao", "titulo": "A infraestrutura da Suíça", "resumo": "Manda pesquisar a Suíça: relógios e chocolates entre os melhores e nenhum mendigo pedindo dinheiro, porque a nação pôs na infraestrutura viver para a glória de Deus."},
+  {"t": "29:05", "tipo": "testemunho", "titulo": "O ladrão que orava no monte", "resumo": "Conta que já viu ladrão subir ao monte para orar antes do roubo e agradecer depois, e que tentou semear a palavra em quem tinha essa vida."}
+ ],
+ "aplicacoes": [
+  "Lembrar quem Deus diz que se é, sem deixar o lugar ou as circunstâncias definirem a pessoa.",
+  "Fazer com excelência tudo em que se põe a mão, buscando ser melhor que ontem e não melhor que os outros.",
+  "Qualificar-se além da unção, porque alguns acessos exigem preparo.",
+  "Examinar as próprias conexões e selecionar as amizades, andando com quem quer ver a pessoa bem.",
+  "Tratar a luta como processo e estágio, sem se desesperar com o lugar em que se está."
+ ],
+ "apelo": {"t": "35:42", "tipo": "profecia", "resumo": "Libera uma palavra de que Deus vai levantar pessoas que financiem o propósito, dá cinco minutos de celebração e depois retoma a mensagem."},
+ "cuidados": [
+  {"t": "19:52", "tipo": "fato", "nota": "Afirma que a constituição e a infraestrutura da Suíça se baseiam em fazer tudo para a glória de Deus e que lá não há mendigos. É alegação dele, conferir antes de repetir."},
+  {"t": "21:13", "tipo": "fato", "nota": "Diz que quem ganha na mega-sena logo fica pobre de novo. Generalização sem dado."},
+  {"t": "29:05", "tipo": "doutrina", "nota": "Distingue andava de andou com ladrões e prostitutas, dizendo que Jesus andou para transformá-los. É leitura dele do verbo."},
+  {"t": "29:05", "tipo": "legenda", "nota": "O trecho sobre o ladrão que orava está truncado na legenda e a conclusão da frase não dá para entender."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Sem pontuação, com falas de um auxiliar no palco misturadas à dele e trechos cantados a partir de 35:42."}
+}

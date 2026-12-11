@@ -1,0 +1,95 @@
+{
+ "video_id": "lmhLseHH0Cw",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "02:38",
+ "fim_ensino": "1:02:22",
+ "fora_do_ensino": [
+  {"ini": "00:00", "fim": "02:38", "tipo": "aviso"},
+  {"ini": "47:43", "fim": "50:23", "tipo": "louvor"},
+  {"ini": "53:03", "fim": "57:08", "tipo": "louvor"},
+  {"ini": "58:31", "fim": "1:02:22", "tipo": "louvor"}
+ ],
+ "texto_base": ["Apocalipse 2:1-7"],
+ "tese": "A falta do primeiro amor é queda e pecado mesmo quando a vida cristã está cheia de obras, trabalho e crescimento, e a volta passa por reconhecer, lembrar de onde caiu e se arrepender.",
+ "resumo": "Lendo Apocalipse 2, ele mostra que Jesus elogia Éfeso pelas obras, pelo trabalho e pela paciência, e mesmo assim cobra que deixaram o primeiro amor. Diz que esse amor não é fase de iniciante e que crescimento e provisão não são aprovação, com o povo no deserto como exemplo. Chama a falta do primeiro amor de queda e de pecado e aponta três causas: ativismo religioso, falta de tempo com Deus por falta de prioridade e apego às coisas do mundo. O caminho de volta é reconhecer, lembrar de onde caiu e se arrepender, como o filho pródigo, que sabia o caminho. Faz um chamado ao altar, conta como voltou aos 17 anos e termina declarando uma nova estação.",
+ "movimentos": [
+  {"t": "02:38", "titulo": "A carta a Éfeso", "ideia": "Lê Apocalipse 2:1-7. Jesus elogia obras, trabalho, paciência e rejeição da mentira, e cobra o primeiro amor."},
+  {"t": "05:20", "titulo": "Uma igreja de grandes referências", "ideia": "Éfeso foi plantada por Paulo e pastoreada por Timóteo e por João, e era uma cidade importante. Mesmo assim recebe a cobrança."},
+  {"t": "08:02", "titulo": "A crítica de Jesus", "ideia": "Jesus não diz que não o amam, e sim que deixaram o fervor inicial. O primeiro amor não é medida só para iniciantes, é a verdade absoluta de todos os dias."},
+  {"t": "12:00", "titulo": "Crescimento não é aprovação", "ideia": "No deserto Deus supriu o povo em tudo e mesmo assim não aprovava a conduta dele. Dinheiro, carro e crescimento da igreja não provam que Deus está contente."},
+  {"t": "18:35", "titulo": "Queda e pecado", "ideia": "A falta do primeiro amor é queda e pecado, não fase. É preciso distinguir pecado de problema."},
+  {"t": "23:52", "titulo": "Ativismo religioso", "ideia": "Trabalhar para Deus não substitui o relacionamento com Deus. Muitos se envolvem com a obra e param de se envolver com o Deus da obra, e a rotina estraga tudo."},
+  {"t": "26:34", "titulo": "Falta de tempo com Deus", "ideia": "Não é que a pessoa não tem tempo, é que não prioriza. A oração deixou de ser prioridade."},
+  {"t": "29:13", "titulo": "Apego às coisas do mundo", "ideia": "Pode-se ter as coisas, mas o problema é amá-las. Nada do mundo preenche o vazio do homem, só a presença de Deus."},
+  {"t": "35:47", "titulo": "O caminho de volta", "ideia": "O versículo 5 manda lembrar de onde caiu e arrepender-se. Sem reconhecer a queda, não há arrependimento."},
+  {"t": "38:25", "titulo": "O filho pródigo sabia o caminho", "ideia": "Reconhecimento gera arrependimento. O pródigo perdeu tudo menos o caminho de casa, e isso é a maior raiva do diabo."},
+  {"t": "42:24", "titulo": "Como ele voltou", "ideia": "Conta que se afastou aos 17 anos, orou sem vontade dia após dia e a glória de Deus o tocou. Pregação nenhuma sustenta quem não conhece o Espírito Santo."},
+  {"t": "50:23", "titulo": "Valores do cristianismo", "ideia": "A glória, a presença e a paixão por Jesus acima de tudo. Não se pode dar festa sem arrependimento, e ele termina declarando uma nova estação."}
+ ],
+ "temas": ["presenca-e-intimidade", "pecado-e-arrependimento", "amor-e-graca", "maturidade-espiritual", "oracao-jejum-consagracao", "espirito-santo-e-uncao"],
+ "situacoes": [
+  {"id": "afastado", "t": "35:47", "nota": "Quem caiu sem perceber precisa reconhecer, lembrar de onde caiu e se arrepender para voltar."},
+  {"id": "errei", "t": "38:25", "nota": "O filho pródigo perdeu tudo, mas sabia o caminho de volta, e a pessoa também sabe o caminho da restauração."},
+  {"id": "bom-momento", "t": "14:35", "nota": "Crescimento, dinheiro e prosperidade não são sinônimo de aprovação de Deus."},
+  {"id": "tentacao", "t": "21:13", "nota": "Mentira, adultério e pornografia são pecado, não problema: é preciso chamar pelo nome."},
+  {"id": "orgulho", "t": "41:04", "nota": "Quem tem vergonha de ir à frente ficaria na lama por orgulho, como o pródigo não ficou."},
+  {"id": "deus-distante", "t": "23:52", "nota": "A rotina e o hábito do culto podem esfriar a pessoa sem que ela perceba."}
+ ],
+ "personagens": ["Paulo", "Timóteo", "João", "Jesus", "O filho pródigo"],
+ "passagens": [
+  {"ref": "Apocalipse 2:1-7", "t": "02:38", "uso": "Texto-base: a carta a Éfeso."},
+  {"ref": "Apocalipse 2:4", "t": "08:02", "uso": "Tenho contra ti que deixaste o teu primeiro amor."},
+  {"ref": "Apocalipse 2:5", "t": "35:47", "uso": "Lembra de onde caíste e arrepende-te."},
+  {"ref": "Êxodo 16", "t": "14:35", "uso": "O maná e a água da rocha no deserto."},
+  {"ref": "Mateus 6:33", "t": "29:13", "uso": "Buscar primeiro o Reino de Deus."},
+  {"ref": "1 Coríntios 15:19", "t": "34:27", "uso": "Quem serve a Jesus só por este mundo é o mais miserável."},
+  {"ref": "Lucas 15:17-21", "t": "38:25", "uso": "O filho pródigo reconhece que errou e volta ao pai."}
+ ],
+ "achados": [
+  {"t": "08:02", "ref": "Apocalipse 2:4", "observacao": "A crítica não é que a igreja não ama a Jesus. É que deixaram o primeiro amor, o fervor do início, que busca Deus por quem ele é e não pelo que dá.", "conclusao": "O primeiro amor não é medida para iniciantes e sim a verdade absoluta de todos os dias."},
+  {"t": "10:41", "ref": "Apocalipse 2:4", "observacao": "A igreja elogiada pelo trabalho, pela paciência e pela doutrina ainda assim abandonou o primeiro amor.", "conclusao": "Estar ocupado com a obra não significa estar fazendo a coisa certa."},
+  {"t": "18:35", "ref": "Apocalipse 2:5", "observacao": "Jesus manda a igreja lembrar de onde caiu.", "conclusao": "A falta do primeiro amor é uma queda, e biblicamente é um pecado, não uma fase."},
+  {"t": "35:47", "ref": "Apocalipse 2:5", "observacao": "A única forma apontada para voltar ao primeiro amor é lembrar-se e arrepender-se.", "conclusao": "Sem reconhecer que caiu, a pessoa não consegue se arrepender, e a falta de reconhecimento bloqueia a restauração."},
+  {"t": "38:25", "ref": "Lucas 15:17-20", "observacao": "O filho pródigo perdeu dinheiro, amigos e as baladas, mas na hora de voltar sabia o caminho de casa.", "conclusao": "Ele já tinha perdido tudo, menos o caminho. O diabo sabe que a pessoa não perdeu o caminho da restauração."},
+  {"t": "14:35", "ref": null, "observacao": "No deserto Deus supriu comida, água e roupas ao povo, mas não aprovava a conduta dele, e a geração não entrou na Terra Prometida.", "conclusao": "Provisão e crescimento não são sinônimo de aprovação."}
+ ],
+ "frases": [
+  {"t": "12:00", "texto": "Quem ama a Deus devidamente amará todas as outras coisas proporcionalmente.", "destaque": true},
+  {"t": "13:16", "texto": "Crescimento não é sinônimo de aprovação.", "destaque": true},
+  {"t": "18:35", "texto": "A falta do primeiro amor é uma queda.", "destaque": true},
+  {"t": "18:35", "texto": "Biblicamente a falta do primeiro amor é um pecado.", "destaque": false},
+  {"t": "19:53", "texto": "Não é porque o mundo muda que as coisas de Deus mudam.", "destaque": false},
+  {"t": "21:13", "texto": "Pecado é pecado, problema é problema.", "destaque": false},
+  {"t": "23:52", "texto": "Tem muita gente que se envolveu com a obra de Deus mas parou de se envolver com o Deus da obra.", "destaque": false},
+  {"t": "25:12", "texto": "Nem sempre tá ocupado significa tá fazendo a coisa certa.", "destaque": false},
+  {"t": "26:34", "texto": "Cuidado com a rotina, ela pode estragar tudo.", "destaque": false},
+  {"t": "27:55", "texto": "Não é que você não tem tempo, é que você não prioriza.", "destaque": true},
+  {"t": "27:55", "texto": "Você nunca vai ter tempo para aquilo que não é prioridade para você.", "destaque": false},
+  {"t": "33:07", "texto": "Nada desse mundo pode preencher o vazio que existe dentro do homem, somente a presença de Deus.", "destaque": false},
+  {"t": "33:07", "texto": "Corra atrás, se esforce, só não coloque o coração nas coisas desse mundo.", "destaque": false},
+  {"t": "37:06", "texto": "A falta de reconhecimento se torna um bloqueio pro arrependimento.", "destaque": false},
+  {"t": "38:25", "texto": "Reconhecimento gera arrependimento.", "destaque": false},
+  {"t": "46:22", "texto": "Nenhuma pregação vai ser o suficiente para te sustentar se você não conhecer o Espírito Santo.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "15:56", "tipo": "humor", "titulo": "Não tinha loja no deserto", "resumo": "Brinca que no deserto não havia shopping nem lojas de grife, mas as roupas e sandálias do povo cresciam com o corpo, como cuidado de Deus."},
+  {"t": "25:12", "tipo": "testemunho", "titulo": "Os voos do ano", "resumo": "Olhando os aplicativos das companhias aéreas, vê quase 300 voos no ano e usa isso para dizer que o trabalho para Deus não pode ser desculpa para não se relacionar com ele."},
+  {"t": "31:49", "tipo": "ilustracao", "titulo": "Ricos que precisam de escape", "resumo": "Cita gente riquíssima que depende de drogas e bebida para sentir prazer, sem criticar ninguém, como prova de que dinheiro não preenche o vazio."},
+  {"t": "42:24", "tipo": "testemunho", "titulo": "Quando me afastei aos 17 anos", "resumo": "Afastado, fechava os vidros do carro ao ouvir hinos para não chorar e aumentava o funk. Dentro da igreja orou sem vontade, dia após dia, até a glória de Deus entrar na sala do apartamento e tirar o desejo do mundo."}
+ ],
+ "aplicacoes": [
+  "Examinar se o serviço na obra tomou o lugar do relacionamento com o Deus da obra.",
+  "Priorizar a oração logo ao acordar, antes do celular.",
+  "Colocar o que é passageiro no lugar de passageiro e o que é eterno no lugar de eterno, sem pôr o coração nas coisas do mundo.",
+  "Reconhecer a queda, lembrar de onde caiu e se arrepender.",
+  "Pedir a Deus desejo de amá-lo mais, mesmo sem sentir vontade."
+ ],
+ "apelo": {"t": "39:47", "tipo": "reconciliacao", "resumo": "Chama quem está na igreja todos os dias mas deixou o primeiro amor a sair do lugar, ir à frente e dobrar os joelhos. Pede que não fique na lama por orgulho."},
+ "cuidados": [
+  {"t": "15:56", "tipo": "fato", "nota": "Diz que está escrito na Bíblia que as roupas e sandálias do povo cresciam com o corpo. Deuteronômio 8:4 fala de roupa que não se gasta e não menciona crescimento. Conferir."},
+  {"t": "18:35", "tipo": "doutrina", "nota": "Trata a falta do primeiro amor como queda e pecado, a partir de lembra-te de onde caíste. É leitura dele."},
+  {"t": "38:25", "tipo": "legenda", "nota": "Trechos de hinos cantados entram no meio da fala, e a legenda erra nomes e palavras."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "A legenda erra nomes e mistura trechos de louvor com a fala em vários pontos, e o início traz cumprimentos a pessoas."}
+}

@@ -1,0 +1,100 @@
+{
+ "video_id": "W_t4yM_OHs8",
+ "e_pregacao_dele": true,
+ "pregador": "Raique Carmelo",
+ "inicio_ensino": "00:05",
+ "fim_ensino": "38:05",
+ "fora_do_ensino": [
+  {"ini": "38:05", "fim": "39:22", "tipo": "apelo"},
+  {"ini": "39:22", "fim": "40:43", "tipo": "louvor"},
+  {"ini": "40:43", "fim": "44:38", "tipo": "apelo"},
+  {"ini": "44:38", "fim": "47:15", "tipo": "aviso"}
+ ],
+ "texto_base": ["Ezequiel 37:1-7"],
+ "tese": "O vale de ossos secos não é o fim: Deus conduz a pessoa até a realidade que ela evita, não deixa enterrar o que ainda tem plano, organiza antes de fazer crescer e age enquanto a palavra é dita, a quem ouve e não só escuta.",
+ "resumo": "Ele lê a visão de Ezequiel 37 e começa pelo cenário: Deus leva o profeta a um cemitério de ossos sequíssimos, sem maquiar a realidade do povo. Daí tira que a restauração começa no reconhecimento, ilustrado pelo filho pródigo. Depois explora os detalhes do texto: Deus faz Ezequiel andar ao redor dos ossos, sem pisar neles, e os ossos estavam expostos, não enterrados, sinal de que havia plano. Deus se relaciona com a história, não com o momento. Mostra que a profecia já operava enquanto era dita, que o reboliço pode ser Deus pondo as coisas no lugar e que a ordem vem antes do crescimento. Fecha com a diferença entre escutar e ouvir, e chama quem se afastou.",
+ "movimentos": [
+  {"t": "00:05", "titulo": "Duas linguagens para o mesmo cativeiro", "ideia": "Jeremias e Ezequiel foram contemporâneos. Com Jeremias, Deus usou figuras como o oleiro e o vaso. Com Ezequiel, deu uma visão espiritual."},
+  {"t": "02:42", "titulo": "Um cemitério de ossos sequíssimos", "ideia": "Deus leva Ezequiel a um vale cheio de ossos não enterrados e muito secos. Os ossos representam o estado espiritual de Israel."},
+  {"t": "05:20", "titulo": "Deus não maquia a realidade", "ideia": "A maquiagem esconde, não transforma. Um dos maiores inimigos da restauração é a falta de reconhecimento, ligada ao orgulho. O pródigo foi restaurado quando caiu em si e viu onde estava."},
+  {"t": "11:55", "titulo": "Deus conduz e cuida no vale", "ideia": "O texto diz que Deus o fez andar, e ao redor dos ossos, nunca no meio. Se dependesse de Ezequiel, ele não daria um passo, e Deus não o deixa pisar nos ossos."},
+  {"t": "14:31", "titulo": "Não pisar em ninguém", "ideia": "Quem hoje parece um osso seco pode ser quem Deus levanta amanhã. Muita gente só trata bem quem está em bom momento, e é preciso discernir quem está com a pessoa e quem está com o momento dela."},
+  {"t": "19:45", "titulo": "Deus quer você, não o que você produz", "ideia": "Os homens ficam enquanto a pessoa oferece algo. Deus nunca quis a produção, sempre quis a pessoa, e não se esquece dela como uma mãe não esquece o filho."},
+  {"t": "21:04", "titulo": "Os ossos não foram enterrados", "ideia": "Os ossos estavam sobre a face do vale, expostos. Para ele, que Deus não tenha deixado jogar terra é o sinal de que tinha plano com a pessoa, a família e a empresa."},
+  {"t": "24:59", "titulo": "Deus se relaciona com a história", "ideia": "Entre os ossos havia gente que já batalhou por Deus. O homem se relaciona com o momento, Deus com a história, como na queda de Pedro sobre as águas."},
+  {"t": "26:17", "titulo": "A pergunta e a resposta de Ezequiel", "ideia": "Deus pergunta se os ossos podem viver. Ezequiel não diz sim nem não, responde que Deus sabe. A última palavra no vale é do Senhor."},
+  {"t": "28:53", "titulo": "Enquanto profetizava", "ideia": "O texto diz que o ruído veio enquanto ele profetizava. Deus não espera o culto acabar: a mensagem é que ele está trabalhando agora."},
+  {"t": "30:12", "titulo": "Reboliço e ordem antes do crescimento", "ideia": "Nem todo reboliço vem para destruir. Os ossos se juntaram antes de crescer carne, porque Deus organiza antes de liberar crescimento."},
+  {"t": "35:27", "titulo": "Ouvir e não só escutar", "ideia": "Só há restauração se a pessoa ouvir a palavra. Escutar é o som que entra e sai, ouvir é guardar no coração, e a fé vem pelo ouvir."}
+ ],
+ "temas": ["sofrimento-e-processo", "perdao-e-restauracao", "destino-e-direcao", "palavra-e-revelacao", "ambientes-e-relacionamentos"],
+ "situacoes": [
+  {"id": "errei", "t": "09:18", "nota": "O pródigo foi restaurado quando reconheceu a própria realidade, e não perdeu o caminho de volta."},
+  {"id": "sem-valor", "t": "15:49", "nota": "Quem olha para você hoje não imagina o que Deus preparou, e Deus quer você, não o que você produz."},
+  {"id": "rejeitado", "t": "17:09", "nota": "Muita gente que parece amiga está com o momento; quando muitos abandonarem, Deus continua."},
+  {"id": "casamento-familia", "t": "22:21", "nota": "Se a família está em crise, o fato de ela não ter sido enterrada indica que Deus tem plano."},
+  {"id": "ansioso", "t": "31:34", "nota": "Se Deus estiver por trás do reboliço, o coração pode descansar, porque ele está pondo as coisas no lugar."},
+  {"id": "sem-resultado", "t": "32:51", "nota": "Quem vai à igreja e não cresce pode estar sendo esperado por Deus para organizar o que está fora do lugar."},
+  {"id": "afastado", "t": "38:05", "nota": "Chama quem se afastou da igreja, dizendo que a restauração depende de dar ouvido à voz de Deus."}
+ ],
+ "personagens": ["Ezequiel", "Filho pródigo", "Pedro"],
+ "passagens": [
+  {"ref": "Ezequiel 37:1", "t": "01:24", "uso": "A mão do Senhor leva Ezequiel em espírito ao vale cheio de ossos."},
+  {"ref": "Ezequiel 37:2", "t": "02:42", "uso": "Deus o faz andar ao redor dos ossos, muitos e sequíssimos."},
+  {"ref": "Lucas 15:17-19", "t": "09:18", "uso": "O pródigo cai em si e decide voltar para a casa do pai."},
+  {"ref": "Isaías 49:15", "t": "19:45", "uso": "Ainda que uma mãe se esqueça do filho, Deus não se esquece."},
+  {"ref": "Mateus 14:28-31", "t": "24:59", "uso": "Pedro afunda, mas Jesus olha para a história dele e não o deixa morrer."},
+  {"ref": "Ezequiel 37:3", "t": "26:17", "uso": "Deus pergunta se estes ossos poderão viver e Ezequiel responde que ele sabe."},
+  {"ref": "Ezequiel 37:7", "t": "27:36", "uso": "O ruído vem enquanto Ezequiel profetiza, não depois."},
+  {"ref": "Ezequiel 37:4-5", "t": "35:27", "uso": "Ossos secos devem ouvir a palavra do Senhor para receber o espírito."},
+  {"ref": "Salmos 119:11", "t": "36:46", "uso": "Guardar a palavra no coração é a diferença entre ouvir e escutar."},
+  {"ref": "Romanos 10:17", "t": "36:46", "uso": "A fé vem pelo ouvir a palavra de Deus."}
+ ],
+ "achados": [
+  {"t": "02:42", "ref": "Ezequiel 37:2", "observacao": "Ezequiel não descreve os ossos como secos, mas como sequíssimos, e eles não estavam enterrados.", "conclusao": "Deus não maquia a realidade: leva o profeta a encarar o estado real do povo."},
+  {"t": "11:55", "ref": "Ezequiel 37:2", "observacao": "O texto diz que Deus o fez andar, não que ele andou.", "conclusao": "Por Ezequiel ele teria ficado parado. É Deus quem conduz a pessoa a encarar a realidade, e há movimento mesmo no vale."},
+  {"t": "13:14", "ref": "Ezequiel 37:2", "observacao": "Deus o fez andar ao redor dos ossos, não no meio deles.", "conclusao": "Deus não leva o profeta ao vale para pisar em ossos: o osso que se pisa hoje pode ser quem Deus levanta amanhã."},
+  {"t": "21:04", "ref": "Ezequiel 37:2", "observacao": "Os ossos estavam sobre a face do vale, aparentes, e ninguém jogou terra neles.", "conclusao": "Se Deus não deixou enterrar, é porque ainda tinha plano com eles, e o mesmo vale para a família ou a empresa em crise."},
+  {"t": "26:17", "ref": "Ezequiel 37:3", "observacao": "Deus pergunta se os ossos poderão viver e Ezequiel não diz sim nem não: diz que Deus sabe.", "conclusao": "A última palavra no vale é do Senhor."},
+  {"t": "28:53", "ref": "Ezequiel 37:7", "observacao": "O ruído vem enquanto ele profetizava, não depois de terminar.", "conclusao": "Deus não espera o culto acabar para agir: está trabalhando enquanto a palavra é dita."},
+  {"t": "32:51", "ref": "Ezequiel 37:7", "observacao": "Primeiro os ossos se juntam, cada osso a seu osso, antes de vir carne e nervos.", "conclusao": "Deus organiza antes de liberar crescimento. Sem isso viraria um Frankenstein."},
+  {"t": "35:27", "ref": "Ezequiel 37:4", "observacao": "A ordem é que os ossos ouçam a palavra, antes de qualquer comando para se juntarem.", "conclusao": "Só há restauração para quem ouve a palavra e não apenas a escuta."}
+ ],
+ "frases": [
+  {"t": "06:37", "texto": "Um dos maiores inimigos da restauração é a falta de reconhecimento.", "destaque": false},
+  {"t": "09:18", "texto": "Se você não reconhecer que você tá mal, você nunca vai buscar cura.", "destaque": false},
+  {"t": "10:37", "texto": "Ele perdeu dinheiro, perdeu companhias, perdeu uísque, perdeu carro importado, perdeu balada, mas não perdeu o caminho de volta.", "destaque": false},
+  {"t": "14:31", "texto": "Quem te subestima hoje, não tem noção do que Deus pode fazer na sua vida amanhã.", "destaque": false},
+  {"t": "15:49", "texto": "Quem olha pra você hoje, não imagina o que Deus preparou pra você.", "destaque": false},
+  {"t": "19:45", "texto": "Deus não quer a tua produtividade, Deus não quer o que você pode oferecer para ele, Deus não quer o teu dinheiro, Deus não quer o que você pode fazer, Deus quer você.", "destaque": false},
+  {"t": "22:21", "texto": "o maior sinal de que Deus tem um plano com a sua família é que Deus não deixou ela ser enterrada.", "destaque": false},
+  {"t": "24:59", "texto": "o homem se relaciona com teu momento, Deus se relaciona com a sua história.", "destaque": true},
+  {"t": "26:17", "texto": "o teu péssimo momento não anulou a sua linda história.", "destaque": true},
+  {"t": "27:36", "texto": "A última palavra no vale é do Senhor.", "destaque": false},
+  {"t": "28:53", "texto": "Deus não esperou Ezequiel pôr um ponto final pra começar a agir.", "destaque": false},
+  {"t": "31:34", "texto": "E se eu te falar que nem todo reboliço vem pra destruir.", "destaque": false},
+  {"t": "34:08", "texto": "Antes de crescimento Deus quer organizar as coisas.", "destaque": true},
+  {"t": "36:46", "texto": "Porque escutar é diferente de ouvir.", "destaque": false}
+ ],
+ "historias": [
+  {"t": "04:02", "tipo": "humor", "titulo": "Jardim Botânico ou cemitério", "resumo": "Pergunta a um pastor da equipe se prefere o Jardim Botânico ou um cemitério de ossos expostos, para mostrar que ninguém escolheria o vale que Deus mostrou a Ezequiel."},
+  {"t": "05:20", "tipo": "analogia", "titulo": "A maquiagem", "resumo": "A maquiagem não transforma, só esconde. Do mesmo modo, a pessoa vive maquiando a realidade difícil em vez de encará-la."},
+  {"t": "06:37", "tipo": "ilustracao", "titulo": "O dependente que não reconhece", "resumo": "Cita um irmão da igreja restaurado das drogas porque reconheceu o estrago. Diz que o grande inimigo da recuperação de um dependente é a falta de reconhecimento, ligada ao orgulho."},
+  {"t": "32:51", "tipo": "analogia", "titulo": "Ordem e progresso", "resumo": "Lembra o lema da bandeira do Brasil: quem coloca o progresso antes da ordem entra em crise. Sem ordem nos ossos, o crescimento daria um Frankenstein."},
+  {"t": "36:46", "tipo": "ilustracao", "titulo": "O som do prato", "resumo": "Pede ao baterista que bata no prato para mostrar que escutar é o som que entra por um lado e sai pelo outro, e ouvir é guardar a palavra no coração."}
+ ],
+ "aplicacoes": [
+  "Reconhecer a realidade como ela é, sem maquiá-la, porque a restauração começa no reconhecimento.",
+  "Cuidar de quem está ao lado e não pisar em ninguém, mesmo em quem hoje parece sem vida.",
+  "Discernir os contatos que estão com o seu momento e as pessoas que estão com você.",
+  "Colocar em ordem o que está fora do lugar antes de esperar crescimento.",
+  "Dar ouvido à voz de Deus, guardando a palavra, e não só escutá-la."
+ ],
+ "apelo": {"t": "38:05", "tipo": "reconciliacao", "resumo": "Pede que levantem a mão os que se afastaram, chama à frente quem quer ser restaurado e conduz a oração de entrega a Jesus."},
+ "cuidados": [
+  {"t": "07:58", "tipo": "fato", "nota": "Diz que é estatística que o maior inimigo da recuperação de um usuário de drogas é a falta de reconhecimento. Não cita fonte."},
+  {"t": "21:04", "tipo": "doutrina", "nota": "Lê o fato de os ossos estarem expostos e não enterrados como sinal de que Deus tinha plano para eles e para a família e a empresa de quem ouve. É leitura dele, o texto não afirma isso."},
+  {"t": "24:59", "tipo": "doutrina", "nota": "Diz que entre os ossos havia soldados, levitas e sacerdotes que um dia batalharam pelo Senhor. O texto de Ezequiel 37 não descreve quem eram."}
+ ],
+ "qualidade": {"legenda": "media", "obs": "Muita troca de voz com outro pastor, perguntas e respostas misturadas e trechos de música no meio da fala."}
+}
