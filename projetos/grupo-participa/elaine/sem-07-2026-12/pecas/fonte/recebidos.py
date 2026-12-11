@@ -9,6 +9,7 @@ ID.update({'api-62': 'A031', 'email-49': 'E013'})
 ID.update({'api-63': 'A032', 'api-64': 'A033', 'api-65': 'A034', 'api-66': 'A035', 'email-50': 'E014', 'email-51': 'E015'})  # 1ª noite, 07/12
 ID.update({'api-67': 'A037', 'api-68': 'A038', 'api-69': 'A039', 'api-70': 'A040', 'email-53': 'E017', 'email-54': 'E018', 'email-55': 'E037', 'email-56': 'E038'})  # 2ª noite, 08/12
 ID.update({'api-59': 'F3-API', 'email-46': 'E092', 'api-60': 'F2-API', 'api-61': 'F1-API'})  # faltam 3, 2 e 1 (04/12)
+ID.update({'api-71': 'A041', 'api-72': 'A042', 'api-73': 'A043', 'api-74': 'A044', 'api-76': 'A047', 'api-77': 'A048', 'api-78': 'A049', 'api-79': 'A050', 'api-80': 'A050b', 'api-81': 'D5-A1', 'api-82': 'D5-A2', 'api-83': 'D5-A3', 'email-66': 'E055', 'email-67': 'E056', 'email-68': 'E057'})  # 3ª noite, Dia 4 e Dia 5
 TESTE = re.sub(r'\D', '', open(os.path.expanduser('~/.config/infobip/teste_1203')).read()); OUT = os.path.expanduser('~/Downloads/sem-07-recebidos'); cod, tema = sys.argv[1:3]
 assert re.fullmatch(r'(api|email)-\d\d', cod), 'código: api-NN ou email-NN'
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))
