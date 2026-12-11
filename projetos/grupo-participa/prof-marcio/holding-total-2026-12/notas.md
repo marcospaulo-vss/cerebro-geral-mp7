@@ -202,3 +202,4 @@ atualizado: 2026-11-30
 
 ## 11/12 08h37 · nome do grupo exclusivo desfeito
 - O "AO VIVO 9h | Holding em 2027 | Prof. Marcio" das 08:30 vinha do artefato do Arthur (aba Grupo exclusivo › Dados do grupo › Troca de nome; e no Resumo: "nome AO VIVO 9h"). Ele pediu para voltar: 08:36 voltou a "Holding em 2027 | Prof. Marcio | sexta 9h" (#1 e #3, pelo 1410). Segue agendada a troca das 23:59 para "encerrado" (também do artefato).
+- 08h42: por ordem dele, nome trocado para "HOJE 9h | Holding em 2027 | Prof. Marcio" (no lugar de "AO VIVO 9h").
