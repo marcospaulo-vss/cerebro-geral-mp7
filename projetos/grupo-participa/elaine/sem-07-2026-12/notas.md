@@ -333,3 +333,7 @@ atualizado: 2026-11-25
 - 11:20: ordem dele, nunca usar "frente a frente" com a Dra. Elaine. Tirado do Z01 (texto, GIF refeito z01b) e do E055 (AC msg 7804); ações do Z01 recriadas depois de canceladas as antigas.
 - Link do Zoom: ainda não chegou. Os 12 links zoom-*-g/-ga/-ap/-e apontam para o grupo do Seminário; trocar o destino quando ele mandar.
 - Planilha: GRUPO 308-314, API 105-107, E-MAIL 105-107.
+
+## 11/12 12h12 · Dia 5, 11h57 conferido
+- Grupo atual Z01 saiu 12:00; antigos 11:57. API A051 saiu 11:57: 2.145 aceitos, 799 entregues na 1ª leitura.
+- E-mail E055 NÃO saiu: AC parou as campanhas 4263, 4266 e 4267 em 0 envio, sem motivo na API. Mesmo padrão da cota estourada de 27/10 (mensageria/limite-email-activecampaign.md). E056/E057 continuam agendadas, devem parar igual.
