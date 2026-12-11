@@ -41,6 +41,7 @@ Projetos em andamento (plano, copies e peças de cada ação) ficam em [[projeto
 | Quais números do SendFlow estão em quais grupos antigos (13/11) | [[mensageria/numeros-nos-grupos-sendflow]] |
 | Limite de e-mail do AC (900 mil/ciclo), uso por projeto |  [[mensageria/limite-email-activecampaign]] |
 | Automações fixas do AC por evento pago (Hotmart): camadas, mapa, checklist por edição, o que a API faz |  [[mensageria/automacoes-activecampaign-por-evento]] |
+| SendFlow: conta em toda campanha, admins em todos os grupos, custo de número | [[mensageria/sendflow-contas-e-admins]] |
 | Número de envio e limites | O `playbook.md` da Mensageria, seção 5.6, e a seção `canais` do playbook do CRM |
 | Ficha, aprovação e agenda de disparos no CRM | A seção `modulo-disparos` e a `disparo-api` do playbook do CRM (`comercial_playbook_ler`) |
 | Regra, preço, limite, termo de uso ou erro da API oficial da Meta; API não oficial; plano e política da Unnichat | [[mensageria/dossie-whatsapp-meta-unnichat]] (conferir a data no cabeçalho e confirmar preço na Meta antes de usar) |
