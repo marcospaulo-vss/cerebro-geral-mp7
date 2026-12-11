@@ -351,3 +351,4 @@ atualizado: 2026-11-25
 
 - 11/12 16h52 · 16:27 conferido: grupo Z04 ENVIADO (SendFlow ok 16:29), API A052 ENVIADA 2.147 aceitos (R$ 171,76 estimado), e-mail E056 NÃO ENVIADO (AC status 4, 0 envios: cota). Z03 15:57 ENVIADO. Ainda agendados: 16:57 (grupo, A053, E057) e 17:09 grupo. Planilha API 106, GRUPO 311-312, E-MAIL 106.
 - 11/12 16h54 · Link para o chat do Zoom (pergunta do Marcos): o.guardioesdolegado.com.br/sua-sessao-hoje-z → /sv (utm_source=zoom, utm_medium=chat). A página /sv ainda mostra "acaba hoje às 23:59" (era a condição de 10/12): conferir com o Marcos o preço e o prazo antes de usar.
+- 11/12 17h0x · Link do chat do Zoom ajustado ao padrão do Victor (planilha Links e UTMs, aba Seminário): utm_campaign=seminario-elaine-2026-12, content=sessao-viabilidade, term=dia5-encontro + sck. A aba é protegida: a linha não foi gravada (pedir ao Victor). Os links /sv da semana usaram utm_campaign=sem-07-2026-12, fora do padrão dele.
