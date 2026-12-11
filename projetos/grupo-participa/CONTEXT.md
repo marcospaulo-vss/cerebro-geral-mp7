@@ -12,3 +12,4 @@ Voltar: [[projetos/CONTEXT|Projetos]]. Processos e regras da casa estão em `emp
 |---|---|---|
 | Prof. Marcio Carvalho de Sá | [[projetos/grupo-participa/prof-marcio/CONTEXT]] | ATM out/2026 (ativo) |
 | Dra. Elaine Montenegro | [[projetos/grupo-participa/elaine/CONTEXT]] | ATM 2 out/2026 (ativo) |
+| Diamante (serviço) | [[projetos/grupo-participa/diamante/CONTEXT]] | Alessandro Lima Pires (ALP) |

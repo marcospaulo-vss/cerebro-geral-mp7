@@ -69,6 +69,7 @@ O Comercial da casa é outra equipe. Quando ele pede um disparo, vale a ficha de
 | Arquivo | O que tem |
 |---|---|
 | `CONTEXT.md` | Este mapa |
+| [[mensageria/regua-gif-noite-de-evento]] | **Padrão aprovado (08/12):** régua da noite de evento em GIF, um modelo por horário, e-mail na mesma grade |
 | [[mensageria/copy-ladeira-aplicada]] | Copy do Ladeira aplicada à mensagem: réguas modelo, esqueletos e checklist. Rascunho |
 | [[mensageria/meteorico]] | Meteórico: conceito, caso da Imersão de setembro, régua da live THB de 19/10 e o que levar para o próximo lançamento. Rascunho de 19/10/2026 |
 | [[projetos/grupo-participa/prof-marcio/atm-2026-10/planos/atm-marcio-21-10]] | Live de 21/10, 19h30, para todos os ex-alunos do Holding Masters (público único): fases do ATM com motor de Meteórico, regras de copy do João e do Ladeira, e as copies de API, e-mail e grupo. v3, em execução |
