@@ -217,3 +217,5 @@ atualizado: 2026-11-30
 ## 11/12 11h25 · depoimentos
 - Carolina (exclusivo 11:03) ENVIADA 11:03:56 com menção a todos (GRUPO 201).
 - Os 4 links que o Matheus Vieira mandou no Slack às 11:13 são as cópias temporárias ht34-tmp-* que eu mesmo fiz do banco do Drive (entrevistas inteiras: Giorgio 14 min, Cesar 19 min, Hazime 11 min), não cortes. Não agendei; perguntei ao Marcos.
+
+- 11/12 12h31 · ClickUp do Audiovisual (Matheus Vasconcellos pediu as tarefas): cortes Giorgio, Cesar e Hazime 17tya5175af (urgente, Giorgio 13h03 primeiro; exportação 16cg_bgpxxpeRlTM2QdrqWhKcbnyKa5M7) e Bárbara Guasque de 10/12 17tya5175ag (exportação 1vZ-pW1h69nXuzacwKNyQB3f4j1pRfYux).
