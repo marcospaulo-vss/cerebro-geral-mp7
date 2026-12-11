@@ -213,3 +213,7 @@ atualizado: 2026-11-30
 
 ## 11/12 10h22 · API para a VSL
 - Ordem dele (09h4x): API para a página do vídeo, lista de 15.353. Versão com imagem do grupo 10h33 (vsl_u1i) voltou MARKETING às 10:00 e não saiu; refeita só texto (vsl_u2), aprovada Utilidade 10:19. Teste 10:19 entregue no 1203 e Arthur. Enviada 10:21:05–10:22:16: 15.353 aceitos, 1 rejeitado. Link o.holdingtotal.com.br/assista-do-comeco-ap. Estimado R$ 1.228. Planilha API 22.
+
+## 11/12 11h25 · depoimentos
+- Carolina (exclusivo 11:03) ENVIADA 11:03:56 com menção a todos (GRUPO 201).
+- Os 4 links que o Matheus Vieira mandou no Slack às 11:13 são as cópias temporárias ht34-tmp-* que eu mesmo fiz do banco do Drive (entrevistas inteiras: Giorgio 14 min, Cesar 19 min, Hazime 11 min), não cortes. Não agendei; perguntei ao Marcos.
