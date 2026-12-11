@@ -339,3 +339,5 @@ atualizado: 2026-11-25
 - E-mail E055 NÃO saiu: AC parou as campanhas 4263, 4266 e 4267 em 0 envio, sem motivo na API. Mesmo padrão da cota estourada de 27/10 (mensageria/limite-email-activecampaign.md). E056/E057 continuam agendadas, devem parar igual.
 
 - 11/12 12h31 · ClickUp do Audiovisual (pedido do Matheus Vasconcellos, registro depois da entrega): 6 cortes de depoimento de 10/12, tarefa 17tya5175am; exportação 100OtB_DxLbVTQ6WQFpJMGGF5VuXptqDL.
+
+- 11/12 13h19 · Ordem do Marcos: as peças do Dia 5 chamam para dúvidas e perguntas sobre TUDO (todo o conteúdo, o caso da pessoa), não só "sobre o Seminário". Z02 a Z06 refeitas (enquete com opções novas, GIF z02b), 22 ações canceladas e recriadas, prévia corrigida no Contingência 13:18. E056/E057 seguem parados pela cota do AC.

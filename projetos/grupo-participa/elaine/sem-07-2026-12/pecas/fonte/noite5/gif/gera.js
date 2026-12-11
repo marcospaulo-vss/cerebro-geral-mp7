@@ -36,17 +36,17 @@ sem_07_n5_z01b: `<style>body{background:#f3efe8;color:#141c26}.cal{position:abso
 <div class="st">TIRE SUAS DÚVIDAS</div>
 <div class="t an" style="animation-delay:2.2s">Leve a sua dúvida <span class="se o">para a Dra. Elaine.</span></div>${rod('#141c26')}`,
 // 14h27 · enquete
-sem_07_n5_z02: `<style>body{background:#2d8cff}.h{position:absolute;left:60px;right:60px;top:110px;font-size:104px;font-weight:900;line-height:.95;letter-spacing:-.02em}
+sem_07_n5_z02b: `<style>body{background:#2d8cff}.h{position:absolute;left:60px;right:60px;top:110px;font-size:104px;font-weight:900;line-height:.95;letter-spacing:-.02em}
 .pl{position:absolute;left:60px;right:60px;top:440px;background:#fff;color:#111b21;border-radius:30px;padding:40px 44px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
 .pl small{display:block;color:#667781;font-size:26px;font-weight:700;letter-spacing:.06em}.pl .q{font-size:44px;font-weight:700;margin:10px 0 24px}
 .op{margin:18px 0}.op span{font-size:32px}.op .b{height:18px;border-radius:9px;background:#e9edef;margin-top:10px;overflow:hidden}.op .b i{display:block;height:100%;width:0;background:#25d366;animation:enche 2.4s ease-out forwards}
 @keyframes enche{to{width:var(--w)}}</style>
 <div class="h an">Qual é a <span class="se">sua dúvida?</span></div>
-<div class="pl an" style="animation-delay:.4s"><small>ENQUETE · ENCONTRO NO ZOOM, 17H</small><div class="q">Qual destas dúvidas é a sua?</div>
-<div class="op"><span>Meu patrimônio é pequeno. Serve?</span><div class="b"><i style="--w:72%;animation-delay:.9s"></i></div></div>
-<div class="op"><span>Imóvel em outro estado</span><div class="b"><i style="--w:44%;animation-delay:1.1s"></i></div></div>
-<div class="op"><span>Já fiz testamento ou doação</span><div class="b"><i style="--w:35%;animation-delay:1.3s"></i></div></div>
-<div class="op"><span>A família ainda não sabe</span><div class="b"><i style="--w:58%;animation-delay:1.5s"></i></div></div></div>
+<div class="pl an" style="animation-delay:.4s"><small>ENQUETE · ENCONTRO NO ZOOM, 17H</small><div class="q">Sobre o que é a sua dúvida?</div>
+<div class="op"><span>O que eu vi nas noites</span><div class="b"><i style="--w:72%;animation-delay:.9s"></i></div></div>
+<div class="op"><span>O meu caso e da minha família</span><div class="b"><i style="--w:44%;animation-delay:1.1s"></i></div></div>
+<div class="op"><span>Holding, inventário ou testamento</span><div class="b"><i style="--w:35%;animation-delay:1.3s"></i></div></div>
+<div class="op"><span>Por onde eu começo</span><div class="b"><i style="--w:58%;animation-delay:1.5s"></i></div></div></div>
 <div class="rod" style="left:60px"><b>VOTE</b><br>AQUI EMBAIXO</div>`,
 // 15h57 · celular instalando o Zoom (barra de download)
 sem_07_n5_z03: `<style>.ph{position:absolute;left:300px;top:120px;width:480px;height:880px;border-radius:60px;background:#0e141b;border:14px solid #2a3542;box-shadow:0 40px 80px rgba(0,0,0,.4)}

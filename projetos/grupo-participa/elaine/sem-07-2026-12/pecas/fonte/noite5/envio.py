@@ -21,7 +21,7 @@ def sf(path, b, m='POST'):
     except urllib.error.HTTPError as e: print('ERRO', e.code, e.read().decode()[:300], flush=True); return {}
 MID = LS + 'n5-midia.json'; M = json.load(open(MID)) if os.path.exists(MID) else {}
 def msgs(i, antigo=False):
-    v = M[f'sem_07_n5_{i.lower()}' + ('b' if i == 'Z01' else '') + '.mp4']  # Z01b: sem o termo vetado (11/12 11h2x)
+    v = M[f'sem_07_n5_{i.lower()}' + ('b' if i in ('Z01', 'Z02') else '') + '.mp4']  # Z01b: sem o termo vetado (11/12 11h2x)
     if i in P.ENQ:
         h, cap, q, ops = P.ENQ[i]
         return [{'type': 'videoMessage', 'message': {'video': {'url': v}, 'gifPlayback': True, 'caption': cap}}, {'type': 'pollMessage', 'message': {'poll': {'name': q, 'values': ops, 'selectableCount': 1}}}]
