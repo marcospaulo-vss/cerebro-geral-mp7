@@ -348,3 +348,5 @@ atualizado: 2026-11-25
 - 11/12 15h40 · Ordem do Marcos: as 4 lives do Seminário (07, 08, 09 e 10/12) transcritas da legenda do YouTube e guardadas em transcricoes/ (texto com tempo + resumo de cada noite: conteúdo, perguntas, oferta, frases). Nomes e cidades do público trocados por [participante].
 
 - 11/12 15h39 · Z07 (ordem do Marcos): enquete "Você vai estar no Zoom hoje às 17h?" com o link do Zoom (Switchy zoom-quem-vai-g e -ga), GIF do Z01, agendada 15:42 pelo 0541 nos 4 grupos atuais e nos 47 antigos da Elaine (5 ações); teste no Contingência 15:37. Script noite5/enquete_quem_vai.py. GRUPO linha 316.
+
+- 11/12 16h52 · 16:27 conferido: grupo Z04 ENVIADO (SendFlow ok 16:29), API A052 ENVIADA 2.147 aceitos (R$ 171,76 estimado), e-mail E056 NÃO ENVIADO (AC status 4, 0 envios: cota). Z03 15:57 ENVIADO. Ainda agendados: 16:57 (grupo, A053, E057) e 17:09 grupo. Planilha API 106, GRUPO 311-312, E-MAIL 106.
