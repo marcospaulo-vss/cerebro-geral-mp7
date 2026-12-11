@@ -27,7 +27,7 @@ Cada evento tem **uma tag padrão** no formato `<produto>-<dia>-<ano>-<mês>` (e
 ## 2. Checklist do setup
 
 1. **Números:** WABA do Unnichat (fluxo de inscrição) e remetentes da Infobip (disparos). Anotar na aba CONFIG, nunca no repositório (a trava bloqueia telefone).
-2. **ActiveCampaign:** tag de lead, lista de leads e automação de onboarding (gatilho: entrou na lista → e-mail de confirmação). Campos usados: nome, e-mail, telefone e `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, que já existem na conta. Não criar campo novo por evento.
+2. **ActiveCampaign:** tag de lead, lista de leads e automação de onboarding (gatilho: entrou na lista → e-mail de confirmação). Campos usados: nome, e-mail, telefone e `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, que já existem na conta. Não criar campo novo por evento. Evento pago com Hotmart: reaproveitar as automações fixas e só atualizar nome e conteúdo, ver [automacoes-activecampaign-por-evento.md](automacoes-activecampaign-por-evento.md).
 3. **Unnichat:** template de inscrição (Utilidade, 3 variantes) com botões **Confirmar participação** e **Sair** → Mensagem 1 (pré-agendamento) → Mensagem 2 (foto com CTA + link do grupo + informações). Regras: [[mensageria/template-utility]].
 4. **Peças:** sempre foto do especialista com CTA grande no meio + copy embaixo. Cada peça leva para um destino só: página de captura, grupo ou live ([[link-inscrito-vs-nao-inscrito]] na memória).
 5. **Planilha de mensageria** (modelo: a do ATM 2 da Elaine): abas CONFIG, NOTAS, API, E-MAIL, GRUPO, API · CONFIRMAÇÃO DE INSCRIÇÃO, E-MAIL · CONFIRMAÇÃO DE INSCRIÇÃO. Toda ação entra na NOTAS e no `notas.md` do projeto na hora.

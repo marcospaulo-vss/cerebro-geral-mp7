@@ -1,0 +1,6 @@
+carrinho https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/afc285d5-53bb-4413-88ee-1f0a5cbcef4a/ht34_rec_carrinho.jpg
+aguardando https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f1b98abc-d6b0-4280-ba2a-4a9c95bdd29a/ht34_rec_aguardando.jpg
+pix https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/62271644-f307-4a35-beab-b010033ba448/ht34_rec_pix.jpg
+cartao https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/2bb6283f-a86a-4940-83b6-5e6d2cdb9fc8/ht34_rec_cartao.jpg
+cancelada https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f247722d-ab9b-44ba-8f06-7daaccac6d69/ht34_rec_cancelada.jpg
+checkin https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/3528b28c-4869-418d-bddd-77b1948fba15/ht34_rec_checkin.jpg
