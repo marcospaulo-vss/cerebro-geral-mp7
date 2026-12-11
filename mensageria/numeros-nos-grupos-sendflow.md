@@ -261,3 +261,11 @@ Lido no SendFlow, 17 campanhas, 494 grupos. Os 8 números da equipe (1223, 0541,
 | LEADS ANTIGOS - Seminário Julho | 1 | 25 | Elaine 6264, Isa 0186, 1203 |
 | [SEMINÁRIO] INTERESSADOS NO PROXÍMO | 1 | 7 | Elaine 6264, Isa 0186, 1203 |
 | LIVE DIRETO AO PONTO · SEMINÁRIO · ELAINE | 3 | 9 | Aldri 2309, Thomas 2453 |
+
+## 11/12/2026 16h11: números saudáveis em todas as campanhas ativas (ordem dele)
+
+- Contas no SendFlow: 10. Banidas (suspensão ativa): 1832, 2536 e 3994. Saudáveis: 1223, 0541, 6247, 6536, 5975, 1410 e 6933.
+- Antes faltava algum dos 7 em 79 das 80 campanhas ativas (6536 faltava em 77, 6247 em 75; os outros em ~40).
+- Os 7 associados às 80 campanhas ativas; conferido depois: 7 em 80 de 80. Contas que já estavam foram mantidas (as banidas não foram acrescentadas onde não estavam). Arquivadas (30) como estavam.
+- Criador de grupo não mudou em nenhuma campanha (conferido). Atenção: no webinário segredos-holding-familiar 15/12 um dos 2 criadores é o 3994 (banido); o outro é o 6933.
+- Associar não põe o número dentro dos grupos nem o faz admin. Script e backup em ~/.local/share/associa-1112/.
