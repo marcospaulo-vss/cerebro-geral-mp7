@@ -15,7 +15,7 @@ P = [  # uma peça por canal, a mesma para inscritos e não inscritos (ordem del
  ('GRUPO', 'GRUPO', 'hoje, 10/12, 16h57', 'Grupos do Congresso (516 pessoas) e grupos do Time Holding Brasil', 'R$ 0', '', '',
   f"""🚨 *COMUNICADO URGENTE*
 
-O {NOME} foi adiado para os dias *15, 16 e 17 de janeiro*.
+O {NOME} foi adiado para os dias *15, 16 e 17 de janeiro de 2027*.
 
 Veja as novas datas e faça a sua inscrição aqui: {L('comunicado-do-congresso-g')}
 

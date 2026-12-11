@@ -163,3 +163,13 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Links: `comunicado-do-congresso-{ap,e,g}`. Os 8 links da proposta anterior ficaram sem uso.
 - Doc: https://docs.google.com/document/d/1OODHKO0RRnbp-40BlUzKlFZdkFc4L04RgcDEmvS7aHg/edit
 - Planilha: API 18, E-MAIL 17, GRUPO 7, NOTAS 35.
+
+## 11/12 · Comunicado do adiamento: grupo e API enviados, e-mail parado pelo ActiveCampaign
+
+- Grupos do Congresso: 14h48, pelo 0541, 2 grupos (524 pessoas), imagem + texto com "janeiro de 2027", como a Isabela devolveu no Slack. 129 leituras às 15h35.
+- Grupos do Time Holding Brasil: Thomas Henrique publicou (respondeu "Disparo feito" às 15h02), a pedido da Isabela Teixeira. Falta saber em quais.
+- API: 14h57, 7946, `congresso_thb_2026_12_adiamento_img_u1` (UTILITY, com imagem), 8.822 aceitos (584 inscritos, 376 da lista 741, 7.862 da base THB). Log 15h34: 6.050 entregues, 1.828 pendentes, 562 bloqueados (Sair), 382 erro no aparelho, 100 cliques, R$ 630,24. Script `pecas/adiamento/api09.py`.
+- Templates: `adiamento_txt_u1` voltou MARKETING (não usado); `img_u2` e `txt_u2` aprovados em UTILITY, de reserva.
+- Nome dos 2 grupos trocado para "Congresso Online 15 a 17/01 · Time Holding Brasil #1 e #2" (o SendFlow põe o número sozinho). Descrição não mexida.
+- E-mail: campanha 4268 (7.852 contatos, 15h30) PARADA pelo AC com 0 envios. Todas as 5 campanhas de 11/12 até aqui pararam igual (4257 HT34, 4263, 4266 e 4267 do Seminário), depois de ~658 mil envios em dezembro. Causa provável, não confirmada: cota mensal do plano (75 mil contatos). Não recriar antes de resolver a cota.
+- Planilha: API 18, E-MAIL 17 (NÃO ENVIADO), GRUPO 7 a 9, NOTAS 36.
