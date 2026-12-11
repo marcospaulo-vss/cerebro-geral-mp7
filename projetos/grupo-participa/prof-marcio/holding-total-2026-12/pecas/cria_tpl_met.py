@@ -25,6 +25,8 @@ TPL['holding_total_2026_12_met_sex0703_u1'] = 'Bom dia, {{1}}. Lembrete do grupo
 TPL['holding_total_2026_12_met_vsl_u1i'] = 'Olá, {{1}}. Aviso do grupo dos alunos do Prof. Marcio: o vídeo das 9h, em que ele explica o que mudou no modelo de três células, segue disponível. Vale assistir do começo.\n\nPara assistir, toque em Assistir ao vídeo.'  # ordem do Marcos 11/12 09h4x: API para a VSL, imagem do grupo 10h33
 IMGI['holding_total_2026_12_met_vsl_u1i'] = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f9ab67c9-31d1-4684-8410-fabbb3799338/ht34-api-vsl-1000.jpg'
 BOTAO = {'holding_total_2026_12_met_vsl_u1i': ('Assistir ao vídeo', 'https://o.holdingtotal.com.br/assista-do-comeco-ap')}
+TPL['holding_total_2026_12_met_vsl_u2'] = 'Olá, {{1}}. Informação sobre o seu acesso de aluno: o vídeo do Prof. Marcio publicado hoje, 11/12, às 9h, está disponível na página abaixo.\n\nPara acessar, toque em Acessar o vídeo.'  # vsl_u1i voltou MARKETING 10h00; u2 só texto, tom de aviso
+BOTAO['holding_total_2026_12_met_vsl_u2'] = ('Acessar o vídeo', 'https://o.holdingtotal.com.br/assista-do-comeco-ap')
 def req(url, b=None):
     r = urllib.request.Request(url, data=json.dumps(b).encode() if b else None, method='POST' if b else 'GET', headers=H)
     return json.loads(urllib.request.urlopen(r, timeout=60).read())

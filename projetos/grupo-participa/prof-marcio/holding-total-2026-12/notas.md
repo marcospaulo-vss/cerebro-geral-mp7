@@ -210,3 +210,6 @@ atualizado: 2026-11-30
 ## 11/12 09h12 · mencionar todos
 - Ordem dele: todas as mensagens de grupo com "mencionar todos" (sem admins). O SendFlow não edita ação agendada: recriei as 76 ações futuras (exclusivo, antigos e MP) com a menção e cancelei as antigas (pecas/onda3_sex_mencao.py).
 - Erro: o 09:07 do exclusivo saiu duas vezes (a antiga disparou às 09:07:03 antes do cancelamento, a nova às 09:07:56 com menção). A duplicada sem menção foi apagada às 09:11. Lição: recriar ação a menos de 5 min do horário só depois de cancelar a antiga.
+
+## 11/12 10h22 · API para a VSL
+- Ordem dele (09h4x): API para a página do vídeo, lista de 15.353. Versão com imagem do grupo 10h33 (vsl_u1i) voltou MARKETING às 10:00 e não saiu; refeita só texto (vsl_u2), aprovada Utilidade 10:19. Teste 10:19 entregue no 1203 e Arthur. Enviada 10:21:05–10:22:16: 15.353 aceitos, 1 rejeitado. Link o.holdingtotal.com.br/assista-do-comeco-ap. Estimado R$ 1.228. Planilha API 22.

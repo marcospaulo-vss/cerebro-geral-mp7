@@ -7,7 +7,7 @@ import json, os, sys, time, urllib.request, urllib.error
 D = os.path.expanduser('~/.config/infobip/'); K = open(D + 'api_key').read().strip(); FROM = open(D + 'remetente_7946').read().strip()
 IB = 'https://8k6q23.api-us.infobip.com'; X = os.path.expanduser('~/.local/share/ht34/'); LOG = X + 'api_met.jsonl'
 PECA = sys.argv[sys.argv.index('--peca') + 1] if '--peca' in sys.argv else 'convite'
-TPL = 'holding_total_2026_12_met_' + {'fecha_qui': 'fecha_u2', 'fecha_sex': 'fecha_u2', 'convite_img': 'convite_u1i', 'video2_img': 'video2_u1i', 'vsl': 'vsl_u1i'}.get(PECA, PECA + '_u1'); BULK = 'ht34-api-met-' + PECA
+TPL = 'holding_total_2026_12_met_' + {'fecha_qui': 'fecha_u2', 'fecha_sex': 'fecha_u2', 'convite_img': 'convite_u1i', 'video2_img': 'video2_u1i', 'vsl': 'vsl_u1i', 'vsl2': 'vsl_u2'}.get(PECA, PECA + '_u1'); BULK = 'ht34-api-met-' + PECA
 IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/0e06ad4f-d173-41cf-8915-ccc777f54fdf/ht34-met-convite-api.jpg'
 if PECA == 'video2_img': IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/55ad64a0-adf3-4fae-b35b-c181b4810cdd/ht34-met-video2-api.jpg'
 if PECA == 'vsl': IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f9ab67c9-31d1-4684-8410-fabbb3799338/ht34-api-vsl-1000.jpg'  # 11/12: VSL, imagem do grupo 10h33
