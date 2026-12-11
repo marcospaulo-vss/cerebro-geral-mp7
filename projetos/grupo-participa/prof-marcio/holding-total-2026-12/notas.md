@@ -199,3 +199,6 @@ atualizado: 2026-11-30
 ## 11/12 08h15 · depoimentos inteiros cancelados (só corte em grupo)
 - Ordem dele: em grupo só vai corte. Canceladas 42 ações com a entrevista inteira: Giorgio, Cesar, Hazime (exclusivo 13h03/20h03/22h03; antigos e MP 13h42/19h36/22h36). Carolina 11h03 (31 s) segue.
 - Slack revisado (DM do Matheus Vasconcellos e do Arthur): os cortes do Matheus são os 6 do Seminário da Elaine (10/12) e a Bárbara. Não há corte de Giorgio, Cesar nem Hazime. Linhas GRUPO 202–207, 210, 213, 215 em PROGRAMADO aguardando corte.
+
+## 11/12 08h37 · nome do grupo exclusivo desfeito
+- O "AO VIVO 9h | Holding em 2027 | Prof. Marcio" das 08:30 vinha do artefato do Arthur (aba Grupo exclusivo › Dados do grupo › Troca de nome; e no Resumo: "nome AO VIVO 9h"). Ele pediu para voltar: 08:36 voltou a "Holding em 2027 | Prof. Marcio | sexta 9h" (#1 e #3, pelo 1410). Segue agendada a troca das 23:59 para "encerrado" (também do artefato).
