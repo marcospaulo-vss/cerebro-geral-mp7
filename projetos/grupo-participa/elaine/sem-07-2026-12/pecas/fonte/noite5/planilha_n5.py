@@ -23,7 +23,7 @@ for n, i in enumerate(['Z01', 'Z02', 'Z03', 'Z04', 'Z05', 'Z06']):
 CODA = {'A051': 'api-81', 'A052': 'api-82', 'A053': 'api-83'}; NA = {'A051': 'Hoje 17h · encontro no Zoom', 'A052': 'Daqui a pouco (17h)', 'A053': 'Começou agora'}
 for n, (i, (h, tpl, slug, z)) in enumerate(P.API.items()):
     r = 105 + n
-    gravar(f"'API'!A{r}:H{r}", [['DIA 5', '11/12/2026', h, NA[i], P.L(slug) + ' → grupo do Seminário (troca para o Zoom quando o link chegar)', 'Inscritos sem quem já recebeu · 2.144 (lista refeita no minuto)', 'template ' + tpl + '_u1i (com imagem) ou _u1t (só texto), o que estiver em Utilidade', 'AGENDADO']])
+    gravar(f"'API'!A{r}:H{r}", [['DIA 5', '11/12/2026', h, NA[i], P.L(slug) + ' → Zoom (link recebido 13h2x)', 'Inscritos sem quem já recebeu · 2.144 (lista refeita no minuto)', 'template ' + tpl + '_u1i (com imagem) ou _u1t (só texto), o que estiver em Utilidade', 'AGENDADO']])
     gravar(f"'API'!R{r}:S{r}", [[tpl + ' · Utilidade · 1864', 'estimado R$ 171,60 (2.145 × R$ 0,08)']])
     gravar(f"'API'!T{r}:W{r}", [['relógio noite5/roda_api.py: lista, teste 1203 + Arthur 5 min antes, envio; Marketing não sai', f'sem-07-2026-12-{CODA[i]}', '', EST]])
 COD = {'E055': 'email-66', 'E056': 'email-67', 'E057': 'email-68'}

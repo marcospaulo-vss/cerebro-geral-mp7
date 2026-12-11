@@ -341,3 +341,4 @@ atualizado: 2026-11-25
 - 11/12 12h31 · ClickUp do Audiovisual (pedido do Matheus Vasconcellos, registro depois da entrega): 6 cortes de depoimento de 10/12, tarefa 17tya5175am; exportação 100OtB_DxLbVTQ6WQFpJMGGF5VuXptqDL.
 
 - 11/12 13h19 · Ordem do Marcos: as peças do Dia 5 chamam para dúvidas e perguntas sobre TUDO (todo o conteúdo, o caso da pessoa), não só "sobre o Seminário". Z02 a Z06 refeitas (enquete com opções novas, GIF z02b), 22 ações canceladas e recriadas, prévia corrigida no Contingência 13:18. E056/E057 seguem parados pela cota do AC.
+- 11/12 13h32 · Link do Zoom chegou (reunião 87939007212). Switchy: 12 links zoom-* apontam para o Zoom (antes em ~/.local/share/sem-07/n5-links-antes.json) + zoom-falta-1-hora-g criado; Z03 15:57 com o link (atual e antigos, 8 ações recriadas); grupos atuais renomeados para "Reunião no Zoom · Seminário de Estruturação Patrimonial - Dra Elaine Montenegro" (0541). Planilha GRUPO 315.

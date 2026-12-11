@@ -3,7 +3,7 @@ Dia 5 (11/12): encontro no Zoom às 17h para tirar dúvidas com a Dra. Elaine. P
 dúvidas; a pessoa fala diretamente com a doutora; instale o Zoom, deixe tudo certo, em breve vamos disponibilizar o link".
 Canais: grupo atual (0541), grupos antigos da Elaine (0541, por GID), API (1864, inscritos) e e-mail (lista 732). GIF em toda peça de grupo.
 Prévia de tudo no Contingência em ordem + teste 5 min antes de cada envio. Sem link do Zoom ainda: links do Switchy apontam para o grupo do
-Seminário até ele mandar o link (depois PUT no destino). Horários no múltiplo de 3 anterior. Sem preço, sem pitch, sem "aula" e sem o termo que ele vetou em 11/12 11h2x (o "f. a f."). 11/12 13h1x: ele pediu que as peças chamem para dúvidas e perguntas sobre TUDO (todo o conteúdo, o caso da pessoa), não só "sobre o Seminário"; Z02 a Z06 refeitas."""
+Seminário até ele mandar o link (depois PUT no destino). Horários no múltiplo de 3 anterior. Sem preço, sem pitch, sem "aula" e sem o termo que ele vetou em 11/12 11h2x (o "f. a f."). 11/12 13h1x: ele pediu que as peças chamem para dúvidas e perguntas sobre TUDO (todo o conteúdo, o caso da pessoa), não só "sobre o Seminário"; Z02 a Z06 refeitas. 13h3x: link do Zoom chegou; Switchy aponta para o Zoom e o Z03 já leva o link."""
 GRUPO_LINK = 'https://sndflw.com/i/seminario-2026-12'
 DOM = 'o.guardioesdolegado.com.br'; L = lambda s: f'https://{DOM}/{s}'
 # ID: (hora, texto, slug do link no grupo atual ou None, vai aos antigos?)
@@ -14,8 +14,8 @@ GRUPO = {
  "✍️ Anote a sua dúvida agora, para não esquecer.", None, True),
 'Z03': ('15:57', "*Falta 1 hora para o nosso encontro no Zoom.*\n"
  "Às 17h eu respondo ao vivo as suas dúvidas e perguntas sobre tudo: o que eu mostrei no Seminário, o seu caso, a sua família, a holding, o inventário. Nenhuma pergunta é pequena demais.\n\n"
- "🔗 O link de acesso sai aqui no grupo às 16h27. Se ainda não instalou o Zoom, instale agora.\n\n"
- "✍️ Anote todas as suas perguntas.", None, True),
+ "🔗 Link do encontro: {L}\nSe ainda não instalou o Zoom, instale agora e teste o som.\n\n"
+ "✍️ Anote todas as suas perguntas.", 'zoom-falta-1-hora-g', True),
 'Z04': ('16:27', "*Daqui a 30 minutos eu te espero no Zoom.*\n"
  "Às 17h começa o nosso encontro para responder as suas dúvidas e perguntas sobre todo o conteúdo do Seminário e sobre o seu caso.\n\n"
  "👉 Entre pelo link: {L}\n\n"
