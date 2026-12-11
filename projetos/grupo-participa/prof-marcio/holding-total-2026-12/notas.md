@@ -167,3 +167,13 @@ atualizado: 2026-11-30
 - Prévia no Contingência pelo 0541, em ordem, cada legenda com hora e GRUPO ATUAL/ANTIGO.
 - Pendentes: depoimentos em vídeo (exc 11h03, 13h03, 20h03, 22h03; antigos 13h42, 19h36, 22h36), [N] da Hotmart (exc 12h03 e 15h33), grupo do MP (09h33 e variantes) e se BF26 é o MP.
 - Planilha GRUPO: linhas 179–195 marcadas "COM GIF"; novas 196–200.
+
+## 11/12 02h · GIF quadrado, 09h07 na oferta, auditoria de grupos, API 07h03 armada
+
+- Pedido dele (01h1x): GIF cortado na prévia do WhatsApp; 09h07 levando de novo ao vídeo; revisar todos os números e grupos.
+- GIF refeito em 1080x1080 (desenho 4:5 a 80%, fonte/met/gif-sex.js; artes/gif-sex-q/). As 53 ações com GIF 4:5 foram CANCELADAS e refeitas pelo `pecas/onda3_sex_gifq.py` (registro ~/.local/share/ht34/onda3_sex_gifq.json).
+- 09h07 (exclusivo): link vira `tc-0907?revelar=1#oferta` (página aberta direto na oferta, não o checkout). O redirecionador repassa a query.
+- Auditoria (1410 conferido na hora; 5975 pelo diagnóstico de 27/11 e 09/12): entraram 86 grupos novos pelo 1410 — Reunião Direto ao Ponto 16/10 (3), Reunião Exclusiva 19/10 (5), ATM 21/10 (7) com as 8 peças de antigos; CNHF AGO26 Adv/Cont/Outros ("Método Perfeito - 03/11", 69) e Última Live MP (2) só com 07h03 (MP = como BF26, oferta só com ordem dele). Pelo 5975: Imersão Online Holding Total (HT33, 2) e ATM Aula 1 (1), com as 8 peças.
+- Sem número nosso como admin (não dá para enviar): Seminário Grupos Antigos – Marcio (125), HT Antigos (58 dos 69), Grupos Antigos Leads (176 dos 191), Webinário Antigos (18), Imersão HT SET26 "Última chamada" (8), LPSG Encerrados (11), Holding Masters 26/07 (5), Holding Total Mais (3), ITBI #4 e #5. Sem resposta do diagnóstico: HT 25/09, HT 23/08, HT Fev/26, Acelera, HOLDING+, Técnicas de captação, LPSG Captação, ATM 20/09 (1 a 2 grupos cada).
+- API 07h03 (met_sex0703_u1, Utilidade aprovado, botão holding-2027-ap): relógio `pecas/sex_api_roda.py` rodando — teste 06h58 no 1203 e Arthur, envio 07h03 para 15.353. Estimado R$ 1.228. Parar: criar ~/.local/share/ht34/PAUSADO.
+- E-mail 07h03 A/B (AC 4257) segue agendado. E-mails 09h33, 18h57 e 23h03 (só membros do grupo) continuam sem lista: dependem da lista do Victor.

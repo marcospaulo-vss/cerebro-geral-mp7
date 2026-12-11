@@ -16,6 +16,7 @@ const base = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;
 const rod = `<div class="rod"><span>PROF. MARCIO</span><span>SÓ PARA ALUNOS E EX-ALUNOS</span></div>`;
 const av = (s, extra = '') => `<div style="width:${s}px;height:${s}px;border-radius:50%;overflow:hidden;background:#2e3633;flex:none;${extra}"><img src="DSC02022_t.png" style="width:${s * 1.5}px;margin-left:${-s * .25}px;margin-top:${s * .02}px"></div>`;
 // Sexta 11/12 (dia do convite). Um modelo por horário, pedido do Marcos 11/12 00h4x ("precisa ser enviado com GIF").
+// Quadrado 1080x1080 (11/12 01h2x): no WhatsApp o 4:5 com legenda longa aparecia cortado em cima e embaixo; o desenho 1080x1350 entra a 80%.
 // e* = grupo atual (exclusivo "Holding em 2027"); a* = grupos antigos. Uso: node gif-sex.js <saida> [ids...]
 const st = (c) => `<style>${c}</style><div class="fundo"></div>`;
 const btn = (t, top, d = 2.2) => `<div style="position:absolute;left:140px;right:140px;top:${top}px;background:#ff7a1a;color:#0b0d0c;text-align:center;font-size:44px;font-weight:800;border-radius:70px;padding:28px;opacity:0;animation:pop .6s ${d}s forwards,pulsa 1s ${d + .7}s infinite">${t}</div>`;
@@ -136,10 +137,10 @@ for (const [id, corpo] of Object.entries(P)) {
   const tmp = fs.mkdtempSync(path.join(saida, id + '_')); const n = FPS * SEG;
   for (let k = 0; k < n; k++) {
     const t = Math.round(k * 1000 / FPS);
-    const html = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=block" rel="stylesheet"><style>${base}</style></head><body>${corpo}
+    const html = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=block" rel="stylesheet"><style>${base}html,body{height:1080px!important;background:radial-gradient(circle at 50% 35%,#2e3633 0,#161b19 50%,#0b0d0c 100%)!important}.fundo{display:none}</style></head><body><div style="position:absolute;left:108px;top:0;width:1080px;height:1350px;transform:scale(.8);transform-origin:0 0">${corpo}</div>
 <script>document.fonts.ready.then(()=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=${t}});window.quadro&&window.quadro(${t})})</script></body></html>`;
     const f = path.join(saida, id + '_f.html'); fs.writeFileSync(f, html);
-    execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=1080,1350', '--virtual-time-budget=4000', '--screenshot=' + path.join(tmp, String(k).padStart(3, '0') + '.png'), 'file://' + f], { stdio: 'ignore' });
+    execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--window-size=1080,1080', '--virtual-time-budget=4000', '--screenshot=' + path.join(tmp, String(k).padStart(3, '0') + '.png'), 'file://' + f], { stdio: 'ignore' });
   }
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%03d.png'), '-vf', 'format=yuv420p', '-c:v', 'libx264', '-crf', '21', '-movflags', '+faststart', '-an', path.join(saida, id + '.mp4')]);
   execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', path.join(tmp, String(n - 1).padStart(3, '0') + '.png'), '--out', path.join(saida, id + '.jpg')], { stdio: 'ignore' });
