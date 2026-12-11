@@ -190,3 +190,8 @@ atualizado: 2026-11-30
 - Exclusivo (1410): 11h03 Carolina (31 s), 13h03 Giorgio, 20h03 Cesar, 22h03 Hazime. Antigos (96 grupos, sem BF26/MP): 13h42 Giorgio, 19h36 Cesar, 22h36 Hazime.
 - Giorgio (14 min), Cesar (19 min) e Hazime (11 min) vão inteiros: o Matheus não mandou corte. Prévia no Contingência 07h55 ok.
 - Planilha: GRUPO 201–207, NOTAS.
+
+## 11/12 08h05 · versão do Método Perfeito agendada
+- Ordem dele: "o que tem muitos grupos do método perfeito" = CNHF AGO26 Adv/Cont/Outros (Método Perfeito 03/11, 69) + Última Live MP (2), pelo 1410.
+- 09h33 confirmação; 12h06, 13h42, 16h12, 17h21, 19h36, 21h09, 22h36 na versão MP (nota "Grupo do MP" do artefato): sem preço, link mp-grupo. 14h21 não sai no MP. BF26 fora.
+- Prévia no Contingência 08h02 ok. Planilha GRUPO 208–215. Script pecas/onda3_sex_mp.py.
