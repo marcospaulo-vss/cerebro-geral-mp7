@@ -337,3 +337,5 @@ atualizado: 2026-11-25
 ## 11/12 12h12 · Dia 5, 11h57 conferido
 - Grupo atual Z01 saiu 12:00; antigos 11:57. API A051 saiu 11:57: 2.145 aceitos, 799 entregues na 1ª leitura.
 - E-mail E055 NÃO saiu: AC parou as campanhas 4263, 4266 e 4267 em 0 envio, sem motivo na API. Mesmo padrão da cota estourada de 27/10 (mensageria/limite-email-activecampaign.md). E056/E057 continuam agendadas, devem parar igual.
+
+- 11/12 12h31 · ClickUp do Audiovisual (pedido do Matheus Vasconcellos, registro depois da entrega): 6 cortes de depoimento de 10/12, tarefa 17tya5175am; exportação 100OtB_DxLbVTQ6WQFpJMGGF5VuXptqDL.
