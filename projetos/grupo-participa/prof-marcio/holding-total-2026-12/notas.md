@@ -184,3 +184,9 @@ atualizado: 2026-11-30
 - Diferenças mantidas pela regra fixa "aula" → "vídeo": 07h33 ("terceiro vídeo"), 16h12 ("6 vídeos bônus"), 23h59 ("os vídeos da semana").
 - ENVIADOS: API 07h03 (15.353 aceitos, 1 rejeitado, 07:03–07:04); grupos antigos 07h03; exclusivo 07h33 (07:34).
 - Faltam do artefato: depoimentos (exc 11h03, 13h03, 20h03, 22h03; antigos 13h42, 19h36, 22h36) — vídeos de 78 MB no Drive do Marcio, não públicos; 12h03 e 15h33 (exc) precisam do [N] da Hotmart e da imagem; 09h33 só no grupo do Método Perfeito e as variantes MP de 12h06/16h12/17h21/21h09 (falta dizer qual é o grupo do MP); e-mails 09h33, 18h57 e 23h03 (lista do Victor).
+
+## 11/12 08h00 · depoimentos em vídeo agendados
+- Texto palavra por palavra do artefato e das mensagens do Arthur no Slack (10/12, aprovadas). Vídeo = arquivo do banco de depoimentos citado em cada peça, comprimido para 720p (pecas/onda3_sex_depo.py).
+- Exclusivo (1410): 11h03 Carolina (31 s), 13h03 Giorgio, 20h03 Cesar, 22h03 Hazime. Antigos (96 grupos, sem BF26/MP): 13h42 Giorgio, 19h36 Cesar, 22h36 Hazime.
+- Giorgio (14 min), Cesar (19 min) e Hazime (11 min) vão inteiros: o Matheus não mandou corte. Prévia no Contingência 07h55 ok.
+- Planilha: GRUPO 201–207, NOTAS.
