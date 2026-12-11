@@ -177,3 +177,10 @@ atualizado: 2026-11-30
 - Sem número nosso como admin (não dá para enviar): Seminário Grupos Antigos – Marcio (125), HT Antigos (58 dos 69), Grupos Antigos Leads (176 dos 191), Webinário Antigos (18), Imersão HT SET26 "Última chamada" (8), LPSG Encerrados (11), Holding Masters 26/07 (5), Holding Total Mais (3), ITBI #4 e #5. Sem resposta do diagnóstico: HT 25/09, HT 23/08, HT Fev/26, Acelera, HOLDING+, Técnicas de captação, LPSG Captação, ATM 20/09 (1 a 2 grupos cada).
 - API 07h03 (met_sex0703_u1, Utilidade aprovado, botão holding-2027-ap): relógio `pecas/sex_api_roda.py` rodando — teste 06h58 no 1203 e Arthur, envio 07h03 para 15.353. Estimado R$ 1.228. Parar: criar ~/.local/share/ht34/PAUSADO.
 - E-mail 07h03 A/B (AC 4257) segue agendado. E-mails 09h33, 18h57 e 23h03 (só membros do grupo) continuam sem lista: dependem da lista do Victor.
+
+## 11/12 07h45 · revisão contra o artefato do Arthur (pedido dele: "não invente nada")
+- Conferidas as 21 peças agendadas de sexta (exclusivo e antigos) contra o artefato "Mensageria Onda 3 HT34": texto e links batem, exceto 09h07.
+- 09h07 refeita no texto exato do artefato: tira o link da 1ª linha e o `?revelar=1#oferta`; link só em "A inscrição é por aqui: tc-0907". Ação antiga cancelada, nova agendada e conferida no SendFlow.
+- Diferenças mantidas pela regra fixa "aula" → "vídeo": 07h33 ("terceiro vídeo"), 16h12 ("6 vídeos bônus"), 23h59 ("os vídeos da semana").
+- ENVIADOS: API 07h03 (15.353 aceitos, 1 rejeitado, 07:03–07:04); grupos antigos 07h03; exclusivo 07h33 (07:34).
+- Faltam do artefato: depoimentos (exc 11h03, 13h03, 20h03, 22h03; antigos 13h42, 19h36, 22h36) — vídeos de 78 MB no Drive do Marcio, não públicos; 12h03 e 15h33 (exc) precisam do [N] da Hotmart e da imagem; 09h33 só no grupo do Método Perfeito e as variantes MP de 12h06/16h12/17h21/21h09 (falta dizer qual é o grupo do MP); e-mails 09h33, 18h57 e 23h03 (lista do Victor).

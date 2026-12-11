@@ -1,7 +1,7 @@
 """tipo: script · atualizado: 2026-12-11
 Sexta 11/12 do Meteórico HT34, versão QUADRADA (pedido do Marcos 11/12 01h1x: o GIF 4:5 aparecia cortado no WhatsApp).
 Mesmos textos do onda3_sex_gif.py; GIF 1080x1080 (fonte/met/gif-sex.js, artes/gif-sex-q/); URLs em ~/.local/share/ht34/gif_sex_q_urls.tsv.
-09h07 (exclusivo) passa a abrir a página já na oferta: tc-0907?revelar=1#oferta ("para quem já assistiu ao vídeo"), nunca o checkout.
+09h07 (exclusivo): texto exato do artefato, link tc-0907 só no fim (o ?revelar=1#oferta das 02h foi desfeito às 02h3x por ordem dele).
 Grupos novos (auditoria 11/12 01h40, 1410 confirmado admin): Reunião Direto ao Ponto 16/10 (3), Reunião Exclusiva 19/10 (5), ATM 21/10 (7) recebem
 os 8 antigos; CNHF AGO26 Adv/Cont/Outros = grupos "Método Perfeito - 03/11" (69) e Última Live MP (2) recebem só 07h03 (MP fica como o BF26:
 peças de oferta só com ordem dele; 08h03/08h33 não chegariam antes das 8h30). Pelo 5975: Imersão Online Holding Total (HT33, 2) e ATM Aula 1 (1).
@@ -12,7 +12,9 @@ sys.argv, _a = sys.argv[:1], sys.argv
 import onda3_sex_gif as G
 sys.argv = _a; S, Q = G.S, G.Q
 U = dict(l.rstrip('\n').split('\t') for l in open(os.path.expanduser('~/.local/share/ht34/gif_sex_q_urls.tsv')))
-X = dict(G.X); assert X['0907'].count('/tc-0907') == 2; X['0907'] = X['0907'].replace('/tc-0907', '/tc-0907?revelar=1#oferta')
+X = dict(G.X); assert X['0907'].count('/tc-0907') == 2
+# 11/12 02h3x, ordem dele ("não invente nada, é o que está no artefato"): 09h07 volta ao texto exato do artefato (link só em "A inscrição é por aqui", tc-0907 sem ?revelar)
+X['0907'] = X['0907'].replace('com todos os detalhes: https://r.timeholdingbrasil.com.br/tc-0907\n', 'com todos os detalhes.\n', 1); assert X['0907'].count('/tc-0907') == 1 and 'revelar' not in X['0907']
 A = G.A
 N = json.load(open(os.path.expanduser('~/.local/share/ht34/novos_1410.json')))
 MP = {'izSQAE8NGzHHMEO1MLUD', 'ABZK6WEEczgaCy8gXnsJ', 'oXbYuz4D6XmhRpor0f6Q', 'KAN2mZ8LhdfZaChbh31j'}
