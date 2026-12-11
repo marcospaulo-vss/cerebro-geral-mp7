@@ -1,4 +1,4 @@
-"""tipo: script · atualizado: 2026-12-08
+"""tipo: script · atualizado: 2026-12-11
 Templates de Utilidade (7946) da API do Meteórico da base (Onda 3 HT34, grupo "Holding em 2027"). Reescritos em tom de aviso
 (regra: Marketing vira Utilidade), sem citar Holding Total, botão para sndflw.com/l/holding-2027-ap (link do grupo, medido no SendFlow).
 Cobrem as 6 mensagens do artefato do Arthur: convite (ter 18h), vídeo 2 (qua 12h), vídeo 3 (qui 12h), porta fechando (qui 21h e sex 7h).
@@ -22,6 +22,9 @@ TPL['holding_total_2026_12_met_convite_u1i'] = TPL['holding_total_2026_12_met_co
 TPL['holding_total_2026_12_met_video2_u1i'] = TPL['holding_total_2026_12_met_video2_u1']  # com imagem (ordem dele 09/12 10h20: imagem em grupo e API)
 IMGI = {'holding_total_2026_12_met_video2_u1i': 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/55ad64a0-adf3-4fae-b35b-c181b4810cdd/ht34-met-video2-api.jpg'}
 TPL['holding_total_2026_12_met_sex0703_u1'] = 'Bom dia, {{1}}. Lembrete do grupo dos alunos do Prof. Marcio: a explicação começa hoje às 9h e a entrada no grupo fecha às 8h30. Para entrar, use o botão abaixo.'  # Arthur msg 22 (10/12 15h39), API sex 07h03
+TPL['holding_total_2026_12_met_vsl_u1i'] = 'Olá, {{1}}. Aviso do grupo dos alunos do Prof. Marcio: o vídeo das 9h, em que ele explica o que mudou no modelo de três células, segue disponível. Vale assistir do começo.\n\nPara assistir, toque em Assistir ao vídeo.'  # ordem do Marcos 11/12 09h4x: API para a VSL, imagem do grupo 10h33
+IMGI['holding_total_2026_12_met_vsl_u1i'] = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f9ab67c9-31d1-4684-8410-fabbb3799338/ht34-api-vsl-1000.jpg'
+BOTAO = {'holding_total_2026_12_met_vsl_u1i': ('Assistir ao vídeo', 'https://o.holdingtotal.com.br/assista-do-comeco-ap')}
 def req(url, b=None):
     r = urllib.request.Request(url, data=json.dumps(b).encode() if b else None, method='POST' if b else 'GET', headers=H)
     return json.loads(urllib.request.urlopen(r, timeout=60).read())
@@ -30,7 +33,7 @@ if __name__ == '__main__':
     ja = existentes()
     for nome, txt in TPL.items():
         if nome in ja or '--status' in sys.argv: continue
-        s = {'body': {'text': txt, 'examples': ['Maria']}, 'type': 'TEXT', 'buttons': [{'type': 'URL', 'text': 'Entrar no grupo', 'url': LINK}]}
+        s = {'body': {'text': txt, 'examples': ['Maria']}, 'type': 'TEXT', 'buttons': [{'type': 'URL', 'text': BOTAO.get(nome, ('Entrar no grupo', LINK))[0], 'url': BOTAO.get(nome, ('Entrar no grupo', LINK))[1]}]}
         if nome.endswith('_u1i'): s['type'] = 'MEDIA'; s['header'] = {'format': 'IMAGE', 'example': IMGI.get(nome, IMG)}
         try: d = req(f'{IB}/whatsapp/2/senders/{FROM}/templates', {'name': nome, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': s}); print(nome, 'enviado', d.get('status'), d.get('category'))
         except urllib.error.HTTPError as e: print(nome, 'ERRO', e.code, e.read().decode()[:300])
