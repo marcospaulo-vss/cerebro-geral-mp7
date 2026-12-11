@@ -62,6 +62,73 @@ HOLDING+ #1 e #2, Imersão HT 25/09, Última Chamada #2, #5 e #7, Método 11 #3,
 - Total em grupos das campanhas às 15h40 (busca de participante): 1223 465 grupos em 40 campanhas, 6536 393 em 30, 1832 352 em 34, 6247 270 em 27. Grupo que está em mais de uma campanha conta mais de uma vez.
 - 28/11: 1832 segue na Z3D6, 1223 na ABZK, 6247 na CMpE e 6536 na LHJP (fila em ~/.local/share/entrada-4n).
 
+## 30/11/2026, 12h50: campanhas atuais (ritmo lento)
+
+Ordem dele: primeiro todas as campanhas atuais, depois as antigas da fila. Atuais: seminario-2026-12, PB GERAL, PB MQL, 2PB · Janela de 01/12 · MQL calculadora e congresso-thb-2026-12 (Holding Total dez e PB Antecipação já feitos). Fora: SV, testes e CAMPANHA PADRÃO.
+
+- 1832, 6247 e 6536: as 5 atuais concluídas. Entraram de fato no PB GERAL e no PB MQL; no resto já estavam em todos os grupos.
+- 1223: já estava na 2PB, no congresso e no seminário. A entrada no PB GERAL foi pausada às 11h49 (não cancelada) porque outra sessão agendou envio no 1223 às 12h13 (Holding Total meteórico), além dos envios do PB às 19h. Falta PB GERAL e PB MQL no 1223, amanhã de manhã.
+- Nenhum aviso de limite (429). 4 números conectados e sem suspensão às 10h10.
+- Próximo: antigos pela fila (1832 a partir da 24, 1223 da 32, 6247 da 21, 6536 refaz Holding Total Antigos e segue na 14).
+
+## 30/11/2026, 17h: campanhas antigas (tarde)
+
+Com o "pode continuar", campanha em que o número já estava em todos os grupos, ou que para na hora com link inválido, deixou de contar no limite de 5; só entrada de verdade conta.
+
+- 1832: Clínica BH entrou; sem-atm-??-2026-?? (24ª da fila) e Clínica MIAMI com link inválido; Consultoria ao Vivo já estava; Grupos Alunos AURUM 2026 rodando no fim do dia.
+- 6247: Grupos Alunos Super Diamante 2026 e CNHF AGO26 – Contadores entraram; atm (21ª e 22ª da fila) e sem-atm (23ª) com link inválido; Consultoria ao Vivo já estava. Fechou o dia com 5 entradas reais.
+- 6536: Holding Total – Antigos refeita e concluída; Marcio – Grupos Antigos Leads concluída às 19h04.
+- 17h34: 1832 recebeu o primeiro aviso de limite (429) na Grupos Alunos AURUM 2026. Parado até 01/12; a AURUM ficou incompleta e é refeita amanhã antes da próxima da fila.
+- Links inválidos valem para todos os números: essas campanhas ficam para o diagnóstico grupo a grupo.
+
+## 01/12/2026, manhã: entradas e pausa
+
+- 1223: PB GERAL concluída; PB MQL em andamento.
+- 1832: refazendo a Grupos Alunos AURUM 2026 (estava em 108 de 117 grupos).
+- 6247: Time Holding Brasil entrou; BF26 Outros já estava; ETHB Interessados e CnSo com link inválido.
+- 6536: atm-21 e atm-20 já estava; sem-21 entrou; FuNA pulada (link inválido).
+- Nenhum aviso de limite (429). Às 10h50 ele mandou pausar: as 4 entradas foram pausadas (não canceladas). Para retomar, abrir de novo a mesma campanha em cada número.
+
+Total em grupos das campanhas (busca de participante, 01/12 ~10h55; grupo que está em mais de uma campanha conta mais de uma vez):
+
+| Número | Grupos | Campanhas | Em 27/11 |
+|---|---|---|---|
+| 1223 | 476 | 41 | 465 |
+| 1832 | 474 | 40 | 352 |
+| 6536 | 415 | 32 | 393 |
+| 6247 | 295 | 31 | 270 |
+| Total | 1.660 | | 1.480 |
+
+## 02/12/2026, manhã: seminários (pedido: números dentro e admin)
+
+Conectados: 1223, 1832, 6247, 6536, 5975, 2536, 1410 (voltou, sem suspensão) e 0541; 5005 só SV; 6933 banido. Entradas seguem pausadas desde 01/12 10h50.
+
+**seminario-2026-12 (07/12, 4 grupos):**
+- Admin nos 4 (diagnóstico de 02/12): 1223, 1832, 6247, 6536, 5975 e 2536.
+- 1410 e 0541 dentro dos 4 (busca de participante). 1410 promovido a admin às 11h0x pelo 1223 (pedido dele).
+- Dra. Elaine (0511) e Isa (0186) dentro do #1, #2 e #4; fora do #3. 9362 fora de todos (não aparece em nenhum grupo do SendFlow).
+
+**Campanhas antigas de seminário (grupos nossos dentro, busca de participante 02/12):**
+
+| Campanha | Grupos | 1223 | 1832 | 6247 | 6536 | 2536 | 5975 | 0541 |
+|---|---|---|---|---|---|---|---|---|
+| Seminário Antigos Marcio | 125 | 59 | 70 | 21 | ~97 | 0 | 0 | 0 |
+| Antigos Seminário de Estruturação | 120 | 18 | 19 | 5 | 31 | 30 | 24 | 0 |
+| sem-21 | 15 | 14 | 8 | 14 | 14 | 15 | 6 | 0 |
+| Webnário Antigos | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sem-atm-13 | 6 | 5 | 5 | 5 | 5 | 5 | 0 | 0 |
+| sem-atm-09 | 5 | 2 | 2 | 2 | 0 | 4 | 0 | 2 |
+| sem-atm-27 | 3 | 1 | 1 | 1 | 0 | 2 | 3 | 3 |
+| sem-atm (Z3D6) | 2 | 1 | 1 | 0 | 0 | 2 | 0 | 2 |
+| Live Direto ao Ponto Seminário | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sem-atm (Direto ao Ponto) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Leads Antigos Seminário Julho | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Interessados no Próximo | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+1410 em nenhum grupo antigo de seminário. Admin nos antigos: no sem-21 e no Seminário Antigos Marcio o diagnóstico deu 0 admin para 1832, 6247 e 6536. Entradas abertas às 11h1x: 5975, 6247 e 1832 no Seminário Antigos Marcio; 6536, 1223 e 2536 no Antigos Seminário de Estruturação.
+
+**Erro meu:** a leitura dos diagnósticos pela REST mandou 13 consultas seguidas por rodada e a chave ficou bloqueada 30 min (até ~11h30). Diagnóstico das outras 12 campanhas de seminário ficou incompleto; contagem por busca de participante (MCP).
+
 ## Próximo passo (aguardando ordem)
 
 1. Grupos que estão no SendFlow: uma ação de entrada por número, só nos grupos que faltam, devagar ([[mensageria/saude-do-numero-e-custo]]). O 3994 em lote pequeno por dia. Confirmar se o 0272 (emergência) deve entrar nos 44 do Segredos.
@@ -157,3 +224,49 @@ Limite: diagnóstico pela chave REST deu rate-limit quando rodou junto com outra
 - Segredos 48/48 (5975); BF26 Adv 6/6 (2536); BF26 Outros 9/10 (1410, 2536); BF26 Cont 3/4; ITBI 5/6 (1223 único em 1); SET26 7/8 (2536); Técnicas 1/2 (2536); atm Aula 02 1/1 (5975).
 - Sem nenhum admin nosso: atm-20 (3 só participante), HT Fev/26, HT 23/08, atm Estudos, LPSG Captação.
 - Lição: no envio por campanha, a ação dá "enviado" mesmo com 0 grupos alcançados (Grupos Antigos Leads e Webinário pelo 5975). Conferir com get-action-message-metrics (campo groups) e rodar o diagnóstico antes de escolher a conta.
+
+## 04/12/2026: números e criador em todas as campanhas ativas
+
+Ordem dele: todos os números em todas as campanhas e criador definido, para tudo ficar verde.
+
+- Conectados e sem suspensão: 1832, 6536, 0541, 2536, 1410, 5975, 1223, 6247 e "Ellen coordenação" (final 4695, novo). 6933 desconectado.
+- Os 8 números da equipe **já estavam associados às 78 campanhas ativas**. Nada a acrescentar.
+- 25 campanhas estavam no modo de criador escolhido, mas sem criador (o SendFlow trata como inativa). Criador posto em todas:
+  - 21 com criação automática desligada (antigas, comunidades, testes): **1223**, o mesmo das outras comunidades (Aurum, Platina e Diamante). Não cria grupo nenhum enquanto a criação seguir desligada.
+  - Patrimônio Brasil MQL e GERAL (criam grupo sozinhas, modo seguro): **5975**, criador histórico do PB.
+  - holding-total-2026-11 e o meteórico (criam sozinhas, modo seguro): **5975 e 6247**, como o holding-total-2026-12.
+- Conferido depois: 0 campanhas sem criador e 0 sem algum dos 8 números.
+- Ellen coordenação ficou fora: não está na lista da equipe; entra se ele mandar.
+
+## 04/12 17h · Administradores dos grupos de seminário (Elaine, Marcio, ATM)
+
+Lido no SendFlow, 17 campanhas, 494 grupos. Os 8 números da equipe (1223, 0541, 1832, 6536, 2536, 6247, 5975, 1410) são admin em **todos**; nenhum grupo sem 1223/0541. Além deles:
+
+| Campanha | Grupos | Pessoas | Admins além dos 8 |
+| --- | --- | --- | --- |
+| seminario-2026-12 (atual) | 4 | ~900 | Elaine 0511, Isa 0186, 9362 |
+| sem-atm-27-2026-10 | 3 | 323 | Elaine 6264, Isa 0186 |
+| sem-atm-13-2026-10 | 6 | 378 | Arthur 0026, Elaine 6264, Isa 0186 |
+| sem-atm-09-2026-09 | 5 | 611 | Arthur 0026 |
+| sem-atm-??-2026-?? (1) | 2 | 108 | Elaine 6264, Isa 0186 |
+| sem-atm-??-2026-?? (2) | 2 | 243 | nenhum |
+| sem-21-2026-09 | 15 | ~2.400 | Arthur 0026, Isa 0186, Elaine 6264 |
+| atm-21-2026-10 | 7 | ~490 | Arthur 0026, Isa 0186, Elaine 6264 |
+| atm-20-2026-09 | 4 | ~500 | Arthur 0026, Isa 0186, Elaine 6264 |
+| atm-??-2026-?? (1) | 2 | 339 | Elaine 6264, Isa 0186, Aldri 2309, Thomas 2453 |
+| atm-??-2026-?? (2) | 1 | 158 | Elaine 6264, Isa 0186 |
+| Antigos - Seminário de Estruturação Patrimonial | 120 | 18.520 | Elaine 6264, Arthur 0026, Thomas 2453, Ellen 5856 |
+| Seminario Grupos Antigos - Marcio | 125 | 13.281 | Elaine 6264, Arthur 0026, 7946 (Disparos 2), 2976 |
+| Marcio - Grupos Antigos Leads | 191 | 26.114 | Elaine 6264, Arthur 0026, Thomas 2453 |
+| LEADS ANTIGOS - Seminário Julho | 1 | 25 | Elaine 6264, Isa 0186, 1203 |
+| [SEMINÁRIO] INTERESSADOS NO PROXÍMO | 1 | 7 | Elaine 6264, Isa 0186, 1203 |
+| LIVE DIRETO AO PONTO · SEMINÁRIO · ELAINE | 3 | 9 | Aldri 2309, Thomas 2453 |
+
+## 11/12/2026 16h11: números saudáveis em todas as campanhas ativas (ordem dele)
+
+- Contas no SendFlow: 10. Banidas (suspensão ativa): 1832, 2536 e 3994. Saudáveis: 1223, 0541, 6247, 6536, 5975, 1410 e 6933.
+- Antes faltava algum dos 7 em 79 das 80 campanhas ativas (6536 faltava em 77, 6247 em 75; os outros em ~40).
+- Os 7 associados às 80 campanhas ativas; conferido depois: 7 em 80 de 80. Contas que já estavam foram mantidas (as banidas não foram acrescentadas onde não estavam). Arquivadas (30) como estavam.
+- Criador de grupo não mudou em nenhuma campanha (conferido). Atenção: no webinário segredos-holding-familiar 15/12 um dos 2 criadores é o 3994 (banido); o outro é o 6933.
+- Associar não põe o número dentro dos grupos nem o faz admin. Script e backup em ~/.local/share/associa-1112/.
+- 16h18, criadores nas comunidades (ordem dele): nas 20 campanhas ativas de comunidade, criação avançada ligada com os 7 números saudáveis como criadores (antes 19 estavam sem criador nenhum e a Aurum, Platina e Diamante só com o 0541). Criação automática de grupo não mudou: só a Aurum, Platina e Diamante cria sozinha, agora podendo usar qualquer um dos 7. Campanhas que não são comunidade não foram mexidas. Limite visto: PUT na mesma campanha em menos de 60 s dá 403 rate-limit.

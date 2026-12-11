@@ -61,6 +61,10 @@ Sempre que o usuário pedir para gerar, baixar, transcrever ou catalogar um curs
 4. **Git Sync Atômico:** Cada aula concluída gera um commit e push com `git pull --rebase --autostash && git push`.
 5. **Skill Padrão:** Referência completa em `.claude/skills/transcritor-e-monitor-de-cursos/SKILL.md`.
 
+## Sessão na nuvem (celular com o Mac desligado)
+
+Se `~/.config` veio do `automacao/nuvem/preparar.sh` (sessão em claude.ai/code), leia `automacao/nuvem/memoria/MEMORY.md` no início: são as memórias do Mac, com as mesmas regras. Guia: `automacao/nuvem/README.md`.
+
 ## Repositórios
 
 Dois repos: este (`cerebro-geral-mp7`) e `empresa/`. Ao salvar algo, faça o commit no repo da pasta onde gravou, nunca no da outra. O antigo `cerebro-pessoal` foi incorporado aqui e não recebe mais nada.

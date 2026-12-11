@@ -1,6 +1,6 @@
 ---
 tipo: plano
-atualizado: 2026-11-26
+atualizado: 2026-12-08
 status: onda 1 em andamento (itens 1 a 5 feitos em 26/11)
 ---
 
@@ -57,3 +57,26 @@ Feitos em 26/11: 1 a 5 (ver [[operacao]]). No item 4 a trava ficou dentro do `so
 ## Já seguimos o método
 
 Docs como código, aprovação humana (2 pessoas), credenciais fora do código, papéis de acesso, privacidade por resumo do número, pausa automática do SendFlow, só API oficial para envio, log de ações na aba NOTAS, commit por versão (Bruno `06`, `09`, `10`, `11`).
+
+## Revisão de 08/12: back-end primeiro (pedido do Marcos Paulo)
+
+Pedido: tudo o que sai (copy, disparo, métrica) tem que aparecer no sistema de uma vez, já junto, sem depender de alguém lembrar. Só depois mexer na tela.
+
+**O que foi medido em 08/12, 15h**
+
+| Problema | Número | Efeito |
+|---|---|---|
+| Tabela de entregas guarda uma linha por mensagem | 69.664 linhas, lidas inteiras a cada recálculo (a cada 8 s por tela aberta) | painel lento; 32 falhas desde 07/12 21h53 com "result count changed during pagination" (a Infobip grava enquanto o painel lê) |
+| Disparo sem linha na planilha | 46 códigos (api-26, api-62-1, api-62-2...) | número do disparo não aparece na peça; aviso eterno |
+| Planilha é a fonte do painel | lida a cada 10 min, cota do Google | doc novo no Drive, status ou código só aparecem 10 min depois, e só se a linha foi preenchida certa |
+| Registro feito à mão em 5 lugares | planilha, NOTAS, notas.md, Drive, painel | esquecer um = sistema incompleto |
+
+**Desenho proposto: um livro de disparos**
+
+1. ✅ (08/12 15h15, separado do painel: [[automacao/sistema-mensageria/livro/README]]) **Entregas por contador** (Promovaweb fw 03 §2; itens 8 e 15 acima): o retorno da Infobip continua gravado cru, mas um fluxo a cada 1 min soma por código (enviadas, entregues, lidas, falhas, custo, motivos) numa linha por disparo. O painel lê só o resumo: de 69 mil linhas para ~150. Acaba a falha de paginação.
+2. **Livro de disparos no n8n** (Matheus fw 02, Regras 1 e 2; item 9 acima): tabela `disparos`, uma linha por peça com código, canal, público, hora, status, copy, arte, link e números. É a fonte do painel. A planilha vira espelho, gravada pelo n8n a cada 10 min (o Google deixa de ser gargalo).
+3. **Uma porta de entrada** (item 13 acima; Bruno fw 11): um comando só, `registra.py`, chamado por todo script de envio (API, e-mail, grupo). Ele grava no livro na hora, sobe o doc no Drive, escreve na planilha, na aba NOTAS e no notas.md. Sem código, o script não envia: acaba o "disparo sem linha".
+4. **Métricas que chegam sozinhas**: Infobip (webhook), AC (2 min) e SendFlow (sendhook) escrevem no livro pelo código. A peça fica completa sem ninguém abrir a planilha.
+5. **Depois, a tela**: com o livro redondo, a Visão geral vira uma lista por dia (peça, canal, público, status, números, copy), simples.
+
+**Ordem e risco**: 1 é pequeno e resolve a lentidão (fazer fora da janela de disparo). 2 a 4 valem para o próximo evento já nascer certo; no Seminário, migrar só se der tempo depois da 3ª noite.

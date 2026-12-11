@@ -221,3 +221,48 @@ atualizado: 2026-11-30
 - 11/12 12h31 · ClickUp do Audiovisual (Matheus Vasconcellos pediu as tarefas): cortes Giorgio, Cesar e Hazime 17tya5175af (urgente, Giorgio 13h03 primeiro; exportação 16cg_bgpxxpeRlTM2QdrqWhKcbnyKa5M7) e Bárbara Guasque de 10/12 17tya5175ag (exportação 1vZ-pW1h69nXuzacwKNyQB3f4j1pRfYux).
 - 11/12 13h02 · Giorgio: corte novo do Matheus (35 s, 1440x1920, sem aviso no topo) agendado pelo pecas/depo_corte.py: exclusivo 13:06 (13:03 passou), antigos 13:42 (9 ações), marcando todos, prévia no Contingência. Vigia em ~/Downloads para Cesar e Hazime (log ~/.local/share/ht34/vigia_cortes.log).
 - 11/12 13h23 · Cesar (36 s) e Hazime (33 s), cortes do Matheus, agendados pelo vigia/depo_corte.py: antigos 19:36 e 22:36, exclusivo 20:03 e 22:03, marcando todos, prévias 5 min antes. Método Perfeito sem definição.
+- 02/12 20h45 · Meteórico onda 1 · mensagem 1 nos grupos (ordem dele "mande para os grupos agora"): GIF "seu primeiro cliente está a uma mensagem de distância" (mensagem vira dinheiro) + copy aprovada do artefato Chat do HT34 + link por público no o.holdingtotal.com.br com sck (pecas/fonte/mt01). 11 ações agendadas, 21h a 22h, 83 grupos com admin nosso: CN Advogados 29, CN Contadores 7, CN Outros 2 (2536); BF Contadores 3 (5975), BF Advogados 6 e BF Outros 1 (1410), BF Outros 8 (0541); HT antigos 11 (5975); leads antigos 12 (1410) + 3 (2536); Técnicas 1 (2536). Fora: HT atual e anteriores e ETHB/Clínicas/Prime/Reuniões (sem mapa de grupos), Webnário e LPSG Captação (sem admin nosso), Método Perfeito (em espera). Planilha: GRUPO linhas 55-67, NOTAS 22. Log das ações em ~/.local/share/ht34/mt01_envio.jsonl.
+
+### 02/12 22:05 · Meteórico onda 1, mensagem 1: conferência
+- 8 das 11 ações saíram no SendFlow: 2536 (CN Advogados 21h00, CN Contadores 21h43, CN Outros 21h49, Leads 21h55, Técnicas 22h00) e 1410 (BF Advogados 21h05, BF Outros 21h10, Leads 21h14): 60 grupos.
+- 5975 (BF Contadores, HT antigos) e 0541 (BF Outros) ainda não conferidos (limite de consultas); ficam AGENDADO.
+- Planilha: GRUPO 57-67 atualizadas; a linha 65 (Leads pelo 1410) estava em branco e foi preenchida; NOTAS 23.
+- 22:15: as 3 restantes saíram (5975: BF Contadores 21h02, HT antigos 21h06; 0541: BF Outros 21h07). Total 11 de 11, 83 grupos. GRUPO 60/62/64 ENVIADO, NOTAS 24.
+
+### 03/12 09:26 · Meteórico onda 1, mensagem 2 (manhã): agendada
+- Ordem do Marcos Paulo ("envia esse da manhã agora, nos grupos programados"): mesmos 83 grupos da msg 1, 11 ações das 9h27 às ~10h30 (2536, 1410, 5975, 0541), lento.
+- GIF "Não falta cliente. Falta a primeira frase" (pecas/fonte/mt02/gif), copy do arquivo de 02/12 palavra por palavra (constava PARA APROVAR; saiu por ordem dele), link por público com sck mt02 (primeira-frase-*-g).
+- Teste das msgs 2 e 3 no Contingência antes (não registrado).
+- Planilha: GRUPO 68-78 AGENDADO, NOTAS 25. A linha 65 não aceita gravação (provável mescla); o envio de Leads pelo 1410 da msg 1 ficou somado na linha 66.
+
+### 03/12 10:50 · Meteórico onda 1 · API: 36 templates para aprovação
+- Ordem do Marcos ("coloque os templates para aprovar com as imagens, os de ontem e os de hoje, para testar"): mensagens 1, 2 e 3 × 12 bases da lista do Victor (01–07, 09–13; 08 sem copy), Infobip 7946, Utilidade pedida, todos PENDING na Meta.
+- Copy do arquivo meteorico-ht34-onda1-api.md palavra por palavra (pecas/fonte/api/copies.json); imagem = quadro final do GIF de cada mensagem; botão Abrir a conversa com link Switchy por base e mensagem (lista-de-contatos/primeira-frase/faca-a-conta-bNN-ap, utm_source=infobip, sck).
+- Vigia em segundo plano testa no 1203 cada template aprovado (teste_1203.py). Envio para as bases só com ordem.
+- Planilha: API linhas 9-12 (PROGRAMADO, templates em análise), NOTAS 26.
+
+### 03/12 12:05 · Meteórico onda 1 · e-mail agendado e API em Utilidade
+- E-mail (ordem dele): 11 listas no AC (748–758), 35.893 contatos válidos e não descadastrados da lista do Victor (bases 01–07, 09–12; 08 sem copy; 13 Leads antigos à espera de decisão). 99 campanhas AGENDADAS (AC 4056–4154): msg 1 hoje 13h, msg 2 16h, msg 3 19h30, 04–06/12 às 9h e 19h30. Script pecas/fonte/email/emails.py; dados de lead em ~/.local/share/ht34. E-MAIL 15–24, NOTAS 27.
+- API: 31 de 36 templates com a copy do arquivo voltaram MARKETING. Ordem dele: tudo em Utilidade. Sondas util_a–d (pecas/fonte/api/utilidade.py): com imagem vira Marketing; só texto em análise. NOTAS 28.
+- Gasto de API do HT na Infobip 7946 nas últimas 48 h (logs só guardam 48 h): onboarding + isca ≈ R$ 6,64; nenhum disparo de API do Meteórico saiu.
+- 03/12 12:35 · Proposta de API (16 mil: R$ 11.853 · 37 mil: R$ 26.924 em Utilidade, 9 mensagens) enviada ao Arthur no Slack; aguardando lista, corte e aprovação do texto em Utilidade. NOTAS 30.
+- 03/12 16:55 · Conferência: e-mails do Meteórico msg 1 (13h, 32.006) e msg 2 (16h, 31.976) ENVIADOS no AC; msg 3 e 04–06/12 AGENDADOS. Grupo msg 2: última ação (10h27) saiu. API: util_c mt01/mt02/mt03 APROVADAS em Utilidade (só texto, sem imagem); nenhuma API agendada (sem ordem/aprovação do Arthur). E-MAIL H16:I17, NOTAS 31.
+
+### 03/12 17:05 · E-mails msg 3 e msg 7 DESAGENDADOS
+- Conferência antes do envio: as 11 campanhas da msg 3 (hoje 19h30, AC 4078–4088) tinham "[VALOR MÉDIO DE HONORÁRIO]" sem preencher no texto, e as 11 da msg 7 (05/12, AC 4122–4132) tinham "[CASO REAL A CONFIRMAR…]". As 22 voltaram para rascunho e não saem. Aguardam o valor (ou o corte da frase) e o caso real. As outras 55 seguem agendadas (sem marcador). E-MAIL H18 e H22.
+
+### 03/12 17:30 · API do Meteórico: 4 disparos para a lista de 16 mil (ordem dele)
+- "uma hoje, uma amanhã, até domingo, base de 16 mil": 03, 04, 05 e 06/12 às 19h30, teste no 1203 às 19h25 (launchd com.mp7.ht34-api4-d{1-4}-{teste,enviar}). Script pecas/fonte/api/api4.py; lista: bases 01–07, 09, 10 do Victor, 16.542 celulares únicos (~/.local/share/ht34/api_16k.json).
+- Dia 1 msg 1 (lista de contatos), dia 2 msg 2 (primeira frase), dia 3 msg 3 (faça a conta), dia 4 "como escolher o primeiro cliente da sua lista" (tema da msg 8; texto meu no formato aviso).
+- Templates _u4i (imagem + aviso) e _u4 (só aviso), link por base (36 links Switchy *-bNN-ap), em análise na Meta. Sai a que voltar Utilidade, preferindo a com imagem; se nenhuma, a util_c já aprovada (link fixo da base 01); Marketing nunca sai.
+- Custo estimado: 16.542 × 4 × R$ 0,08 ≈ R$ 5.293. Teste do dia 1 (util_c) no 1203 ok.
+
+### 03/12 18:05 · Grupos msgs 3–9 agendados, API aprovada, resumo no Slack
+- API: os 8 templates _u4/_u4i voltaram APROVADOS em Utilidade (inclusive com imagem). Teste dos 4 dias no 1203 (imagem). Saem os _u4i às 19h30 de 03 a 06/12. API linhas 10–13.
+- Grupos (ordem dele: "o grupo que não tiver agendado, pode agendar"): msg 3 hoje 19h30 com GIF; msgs 4 (04/12 9h), 5 (04/12 19h30), 6 (05/12 9h), 8 (06/12 9h), 9 (06/12 19h30) só texto, copy do arquivo de grupos palavra por palavra, link por público (links23.py, 77 links). 83 grupos e 11 ações por mensagem. Msg 7 fora: [CASO REAL A CONFIRMAR]. Teste das msgs 4–9 no Contingência antes. GRUPO linhas 79–144.
+- envio_grupos.py agora aceita qualquer mensagem, "texto" no lugar do GIF e --inicio.
+- Resumo dos agendamentos enviado no Slack (DM dele). NOTAS 32–33.
+- 04/12 12h50: API 1 de 4 (03/12 19h30, mt01, 16 mil) NÃO ENVIADA: o agendamento (launchd com zsh -lc) não carregou as variáveis da Infobip (ficam no .zshrc); teste das 19h25 também falhou. Corrigido para zsh -lic nos agendamentos de 04, 05 e 06/12 (teste 19h25, envio 19h30) e conferido no mesmo ambiente: templates mt02/mt03/mt08 aprovados em Utilidade. Reenvio da msg 1 só com ordem dele. API linha 10 NÃO ENVIADO.
+- 04/12 13h21: API 1 de 4 (msg 1) ENVIADA por ordem dele ("mande a API de ontem"): 16.541 aceitos, 1 rejeitado, bulk ht34-api4-d1, teste no 1203 13h19. Hoje às 19h30 sai também a msg 2 (agendada). API linha 10, NOTAS 35.
+- 04/12 19h31: API 2 de 4 (msg 2) ENVIADA pelo agendamento: 16.541 aceitos, teste 1203 19h25. API linha 11, NOTAS 36.
+- 05/12 19h31: API 3 de 4 (msg 3, mt03_u4i) ENVIADA pelo agendamento: 16.541 aceitos, teste 1203 19h25. API linha 12.

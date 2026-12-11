@@ -37,13 +37,35 @@ def copias():
     # e-mails de disparo: o texto que está em Aprovação (pecas/fonte/disparos_email.py)
     import sys, hashlib, importlib.util as u
     sys.dont_write_bytecode=True; s=u.spec_from_file_location('disparos_email',P+'/pecas/fonte/disparos_email.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
-    c={k:{'assunto':m.P[k][4],'pre':m.P[k][5],'bot':m.P[k][6],'falta':'' if m.P[k][7]=='G' else m.P[k][7],'obs':m.OBS.get(k,''),'html':m.corpo(k)} for k in m.P}
+    c={k:{'assunto':m.P[k][4],'pre':m.P[k][5],'bot':m.P[k][6],'falta':'' if m.P[k][7]=='G' or str(m.P[k][7]).startswith('http') else m.P[k][7],'obs':m.OBS.get(k,''),'html':m.corpo(k)} for k in m.P}
     s=u.spec_from_file_location('live1',P+'/pecas/fonte/live1/pecas.py'); L=u.module_from_spec(s); s.loader.exec_module(L)
     for k,i in (('email-17','E002'),('email-18','E031'),('email-19','E032')): c[i]={'assunto':L.EMAIL[k][1],'pre':L.EMAIL[k][2],'bot':L.EMAIL[k][3],'falta':'' if L.pronto else '[HORÁRIO E LINK DA LIVE 1]','obs':'','html':L.corpo(k)}
     s=u.spec_from_file_location('aquecimento',P+'/pecas/fonte/aquecimento.py'); A=u.module_from_spec(s); s.loader.exec_module(A); ID=json.load(open(P+'/pecas/fonte/aquecimento_ids.json'))
     for k,i in (('api-15','A015'),('api-16','A016'),('api-17','A017')): c[i]={'texto':L.API[k][1],'img':G+{'api-15':'sem_07_live1_hoje','api-16':'sem_07_live1_1hora','api-17':'sem_07_live1_comecou'}[k]+'.jpg','botoes':[['','Abrir a live'],['','Sair']],'falta':'' if L.pronto else '[HORÁRIO E LINK DA LIVE 1]'}
     for k,v in A.API.items(): c[ID['API-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','botoes':[['',b[0]] for b in v[5]],'falta':v[6]}
     for k,v in A.G.items(): c[ID['G-'+k]]={'texto':v[4],'img':G+v[3]+'.jpg','falta':v[5]}
+    # Faltam 3 dias (04/12): API (aviso aprovado em Utilidade), e-mail E092 e grupo, textos de pecas/fonte/faltam3/
+    F=open(P+'/pecas/fonte/faltam3/f3.py').read(); ns={'OI':'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'}
+    exec(F[F.index('MOTIVO = ('):F.index('PECA = {')],ns); exec(F[F.rindex('GRUPO_TXT = ('):F.index('EMAIL_SLUG = ')],ns)
+    c['F3-API']={'texto':ns['AVISO'],'img':G+'sem_07_f3v2_api.jpg','botoes':[['','Ver mais informações'],['','Sair']],'falta':''}
+    c['F3-GRUPO']={'texto':ns['GRUPO_TXT'],'img':G+'sem_07_f3v2_grupo.jpg','falta':''}
+    # Faltam 2 e Falta 1 (05 e 06/12): API com imagem e grupo em GIF, textos de pecas/fonte/faltam3/f21.py (e-mails ficam os E011 e E012 de disparos_email.py)
+    F=open(P+'/pecas/fonte/faltam3/f21.py').read(); n2={'OI':'Olá! Aqui é a Dra. Elaine Montenegro.\n\n'}; exec(F[F.index('PECA = {'):F.index('EMAIL_SLUG = ')],n2)
+    for k,cid in (('api-60','F2-API'),('api-61','F1-API')): p=n2['PECA'][k]; c[cid]={'texto':p[5],'img':G+p[4],'botoes':[['','Ver mais informações'],['','Sair']],'falta':''}
+    for cid,(arq,txt) in n2['PECAS_GRUPO'].items(): c[cid]={'texto':txt,'img':G+arq.replace('.mp4','.jpg'),'video':G+arq,'falta':''}
+    # CPL 1 · É hoje (07/12): grupo G016 e API A031 (template noite_hoje_u1); e-mail E013 vem de disparos_email.py
+    c['G016']={'texto':open(P+'/pecas/fonte/live1/grupo_hoje.txt').read().strip(),'img':G+'sem_07_cpl1_hoje_grupo.jpg','falta':''}
+    c['A031']={'texto':'Olá, {{1}}. Aqui é a Dra. Elaine Montenegro.\n\nAviso da sua inscrição: hoje, às 19h30 (horário de Brasília), é a 1ª noite do Seminário de Estruturação Patrimonial da Família, ao vivo no YouTube.\n\nO link de acesso está no botão abaixo.','img':G+'sem_07_cpl1_hoje_api.jpg','botoes':[['','Acessar']],'falta':''}
+    # CPL 1 · 1ª noite (07/12, ordem do Marcos 12h): grupo G017–G030 e API A032–A035 de pecas/fonte/noite1/pecas.py (artes novas por peça)
+    s=u.spec_from_file_location('noite1',P+'/pecas/fonte/noite1/pecas.py'); N1=u.module_from_spec(s); s.loader.exec_module(N1)
+    for i in N1.GRUPO: c[i]={'texto':N1.texto_grupo(i),'img':N1.url(i),**({'video':N1.video(i)} if N1.video(i) else {}),'falta':''}
+    for i in N1.API: c[i]={'texto':N1.texto_api(i),'img':N1.url(i),'botoes':[['','Acessar']],'falta':''}
+    # CPL 2 · 2ª noite (08/12, da transcrição): grupo G035–G047 e API A037–A040 de pecas/fonte/noite2/pecas.py; e-mails E017, E018, E037, E038 vêm de disparos_email.py
+    s=u.spec_from_file_location('noite2',P+'/pecas/fonte/noite2/pecas.py'); N2=u.module_from_spec(s); s.loader.exec_module(N2)
+    for i in N2.GRUPO: c[i]={'texto':N2.texto_grupo(i),'img':N2.url(i),**({'video':N2.video(i)} if N2.video(i) else {}),'falta':''}
+    for i in N2.API: c[i]={'texto':N2.texto_api(i),'img':N2.url(i),'botoes':[['','Abrir no YouTube'],['','Resumo da 1ª noite']],'falta':''}
+    Fe=open(P+'/pecas/fonte/faltam3/email_f3.py').read(); exec(Fe[Fe.index("E.P['E092'] ="):Fe.index('CODIGO = ')],{'E':m})
+    c['E092']={'assunto':m.P['E092'][4],'pre':m.P['E092'][5],'bot':m.P['E092'][6],'falta':'','obs':'Botão leva ao grupo do Seminário','html':m.corpo('E092')}
     return c,{k:hashlib.sha1(json.dumps([v.get(z) for z in ('assunto','pre','bot','html','texto','img')],ensure_ascii=False).encode()).hexdigest()[:8] for k,v in c.items()}
 def no_ar(cods):
     """Assunto, pré-cabeçalho e HTML que estão no AC agora (o que a pessoa recebe), para os e-mails com versão nova em aprovação.

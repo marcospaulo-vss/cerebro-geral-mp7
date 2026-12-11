@@ -26,6 +26,8 @@ O sistema que o Marcos Paulo usa para ver e decidir a mensageria de um evento nu
 | [[versoes]] | O que entrou em cada versão (v1 a v10) e por quê |
 | [[historico]] | A spec original de 18/11 (ondas) |
 | [[estrutura-planilhas]] | Proposta de 23/11 de base em planilhas ligadas |
+| [[inteligencia]] | Quadro "O que fazer agora": onde cada inscrito parou, por quê e o disparo sugerido, com custo e estimativa |
+| `site/` | Painel publicado na Hostinger do Marcos Paulo (site estático, login e dados no n8n): `publicar.py` e `.htaccess` |
 | `ferramentas/` | `usuario_teste.py` (cria e apaga um admin de teste) e `foto_painel.py` (fotos da tela no computador e no celular) |
 | `modelo/` | Gerador do modelo de planilha de mensageria (`gerar_modelo.py`, `calcular.js`) |
 

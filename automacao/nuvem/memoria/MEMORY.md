@@ -1,0 +1,114 @@
+- [REGRA PRINCIPAL: status de envio na hora](status-envio-na-hora.md) — todo agendamento/teste/envio/cancelamento/não saiu vai na planilha na hora, antes de responder; todos os projetos
+- [REGRA: Marketing → refazer em Utilidade](marketing-refazer-em-utilidade.md) — template aprovado como Marketing: refaço na hora em Utilidade (só texto, tom de aviso) e submeto, em todos os projetos
+- [Revisão de API antes da Infobip](fluxo-revisao-api-infobip.md) — mandar links das imagens e copies do dia no chat; só subir após aprovação
+- [Planilha de leads ATM Marcio](planilha-leads-atm-marcio.md) — onde caem os leads de API e e-mail da live 21/10; acompanhar e puxar contagens
+- [Acesso ao ActiveCampaign](activecampaign-acesso.md) — chave em ~/.config/activecampaign, MCP "activecampaign" via OAuth (/mcp)
+- [Acesso ao SendFlow](sendflow-acesso.md) — MCP "sendflow" só OAuth (/mcp → Authenticate); chave em ~/.config/sendflow
+- [Instalar skills sempre](instalar-skills-sempre.md) — skill nova do repo: symlink em ~/.claude/skills + commit/push
+- [Fora do Comercial](fora-do-comercial.md) — desde 20/10/2026 foco é IA e automação + mensageria; não usar CRM/agentes do Comercial
+- [Bases e links do ATM Marcio](atm-marcio-bases-e-links.md) — 3 bases (ex-alunos, Acelera, pré-checkout), tags/listas e links atm-marcio-1 a 6
+- [Padrão das peças ATM Marcio](atm-marcio-padrao-pecas.md) — sem "Holding Masters", API em 3 parágrafos, Marcio sempre na imagem, sem fundo branco
+- [Bloco de notas do projeto](bloco-de-notas-projeto.md) — toda ação vai na aba NOTAS da planilha e no notas.md do projeto, na hora; resumo no fim do dia
+- [Controle de mensageria por lista](controle-mensageria-por-lista.md) — padrão: controle/api.md e controle/email.md por lista, imagem + copy + link
+- [Inscrito x não inscrito](link-inscrito-vs-nao-inscrito.md) — inscrito sempre o link da sala; não inscrito sempre a página; ao vivo só inscritos; relatar feitos → agendados → pendentes
+- [Formato de resposta de projeto](formato-resposta-projeto.md) — tabelas ✅ Feitos → ⏰ Agendados → ⏳ Pendentes, sempre com o custo
+- [Teste antes de disparo](teste-antes-de-disparo.md) — 5 min antes de todo disparo, teste no 1203, que também recebe junto com a base (desde 09/11)
+- [Onde ler o gp-operacoes](gp-operacoes-onde-ler.md) — clone em ~/Documents/cerebro-geral-mp7/empresa; ler origin/homologacao via git show
+- [Terminais do ATM Elaine](atm-elaine-terminais.md) — ATM 2 (27/10) em 4 abas Orca: Chat, API, E-mail, Grupo; porta no README do projeto
+- [Tag padrão do evento](tag-padrao-evento.md) — tag do evento (ex.: sem-atm-27-2026-10) na frente de todo template, disparo, lista e automação; setup em mensageria/setup-de-evento.md
+- [Copy em primeira pessoa](copy-primeira-pessoa.md) — copy sempre na voz do especialista ("eu"); nomes de template com a tag prontos para copiar
+- [Canais padrão API e e-mail](canais-padrao-api-email.md) — API sempre Infobip, e-mail sempre AC, tirar inscritos antes de todo disparo, MDs separados, ler a estratégia anterior no gp-operacoes
+- [Copies na pasta copy](copies-na-pasta-copy.md) — toda copy vai para copy/<canal>/ com as imagens (onboarding, api, email) e é atualizada lá
+- [Teto de API por evento](teto-api-por-evento.md) — só ATMs: R$ 2.500 a R$ 3.000 por evento, orçamento em 3 versões; NÃO vale para o PB
+- [Metrificar sempre](metrificar-sempre-painel.md) — aba PAINEL automática (n8n + IMPORTDATA), bulkId por disparo, R$ 0,05 por toque, só Utilidade
+- [Planilha de mensageria do PB](pb-planilha-mensageria.md) — Patrimônio Brasil: todo disparo vai na aba API da seminario-conjunto-2026-11 - MENSAGERIA (Jéssica liberou)
+- [Processo de evento (mensageria)](processo-evento-mensageria.md) — 15 passos antes/durante/depois + lições no fechamento.md do ATM Marcio; seguir em todo evento
+- [Grupo antigo na reativação](grupo-antigo-na-reativacao.md) — régua de grupo da reativação é para os grupos antigos: convite, link da página, nunca boas-vindas
+- [Painel de status no rodapé](painel-status-rodape.md) — painel mínimo e destacado, em citação, 2 a 4 linhas; nunca tabela
+- [Régua no Drive para revisão](regua-no-drive-para-revisao.md) — pasta por fase e canal, um Google Doc por copy, planilha mestra com status, métricas e custo
+- [Planilha pela ponte local](planilha-ponte-local.md) — Google Sheets via automacao/planilha-local/planilha.py (Apps Script), nunca pedir o conector do claude.ai
+- [Planilha sempre atualizada](planilha-sempre-atualizada.md) — todo envio entra na planilha na hora (script registra sozinho); métricas e custos automáticos via n8n + IMPORTDATA
+- [Drive da mensageria (ATM Elaine)](drive-mensageria-atm-elaine.md) — toda peça enviada sobe para 01.4.1 - MENSAGERIA no Drive, um doc por peça na fase, e entra no índice
+- [Qual planilha atualizar](qual-planilha-confirmar.md) — com ATM e PB juntos, confirmar o evento antes de gravar; guardar originais para desfazer
+- [Fatos fixos do Patrimônio Brasil](pb-fatos-do-projeto.md) — PB ≠ ATM: sem teto de R$ 3 mil (orçamento do Arthur), planilhas, links, públicos, R$ 0,07
+- [Número de envio do ATM Elaine](atm-elaine-numero-envio.md) — API só pelo final 1864 (foto da Elaine); 2976 é do Holding Brasil
+- [Envio seguro no SendFlow](sendflow-envio-seguro.md) — conta indicada, teste num grupo, velocidade lenta, marcar todos só se pedido, checar duplicidade; NUNCA resume em ação agendada (dispara na hora)
+- [Planilha de mensageria padronizada](planilha-mensageria-padrao.md) — API, E-MAIL e GRUPO no mesmo modelo (seções, colunas A–J, cores, links); manter em toda linha nova
+- [Acesso ao Switchy](switchy-acesso.md) — chave em ~/.config/switchy/api_key; GraphQL lê links/cliques, REST /v1/links/create cria, PUT /v1/links/{uniq} edita o destino
+- [PB: e-mail volta (05/11)](pb-sem-email-unnichat.md) — e-mail ficou fora de 29/10 a 05/11 e voltou por decisão dele; conferir a cota do AC; onboarding agora no n8n + 2976; Lives 3 e 4 em standby
+- [Pasta APAGAR](pasta-apagar.md) — o que não for usado vai para APAGAR (Drive e ~/Downloads), nunca apagar direto; controle/apagar.md
+- [Recargas Infobip do PB](recarga-infobip-29-10.md) — 29/10 R$ 9 mil e semana passada R$ 7.056 para o PB; pedido de 09/11: Infobip R$ 19.555 e LigueLead R$ 9.471
+- [Grupo: acompanhar o SendFlow](grupo-acompanhar-sendflow.md) — SUBSTITUÍDA em 30/11 por sendflow-envio-sem-aprovacao
+- [Cliques automáticos do Switchy](cliques-switchy-n8n.md) — n8n CLIQUES · Switchy (5 min) + IMPORTDATA por linha; link próprio por peça; fórmulas em formulas_cliques.py
+- [Planilha de leads do PB só leitura](planilha-leads-pb-so-leitura.md) — onde caem os leads e a estrutura do Victor Hugo: só ler, tudo por fórmula na de mensageria
+- [Copy: ler o doc antes de enviar](copy-ler-doc-antes-de-enviar.md) — a equipe adapta a copy no doc da coluna COPY; usar sempre esse texto e link no teste e no envio
+- [Conferir inscritos antes de enviar](conferir-inscritos-antes-de-enviar.md) — inscrições entram o dia todo: refazer as listas no minuto do envio e conferir o total com a planilha
+- [PB-CLAUDEMP7 automática](pb-claudemp7-automatica.md) — todas as coletas do PB em abas, n8n de hora em hora; subir a lista de cada disparo novo
+- [Arte do PB: padrão Instagram](arte-pb-padrao-instagram.md) — skill arte-patrimonio-brasil: thumb do tema, escuro, botão laranja, dinâmica por horário, chamada forte; nunca recorte de pessoas de ensaios diferentes
+- [Acesso ao Unnichat](unnichat-acesso.md) — MCP unnichat-mp7 (OAuth) e API pública com Bearer, uma chave por número em ~/.config/unnichat/api_key_6933 e _7957; POST /broadcasts faz envio em massa; API da Meta em andamento (IDs na nota)
+- [Copy e arte sempre no Drive](copy-link-sempre-drive.md) — coluna COPY e "abrir arte" da planilha só com link do Drive, nunca GitHub, gist ou caminho do repo
+- [Copy sem a palavra "aula"](copy-sem-palavra-aula.md) — nunca usar "aula" em copy, arte ou template; usar "live" ou "transmissão"
+- [Preço medido na Infobip](infobip-preco-medido.md) — Utilidade R$ 0,08, Marketing R$ 0,47, sessão R$ 0,051, não entregue R$ 0; ler /whatsapp/2/logs em até 48 h
+- [Critério das métricas do SendFlow](sendflow-criterio-metricas.md) — delivered e read são separados; entregues do grupo = soma limitada aos destinatários
+- [Copy do PB: emoção e ação](copy-pb-emocao-acao.md) — do time para o lead, emoção sóbria e uma única ação no final; vale sobre a primeira pessoa no PB
+- [Gatilho em todo envio](gatilho-envio-automatico.md) — todo envio confere e sobe planilha, Drive e GitHub, exige link rastreado e avisa no WhatsApp só se houver problema; hook envio-planilha.js lembra depois de todo envio (desde 09/11)
+- [Avisos só urgentes](avisos-whatsapp-so-urgente.md) — WhatsApp automático só para o que é urgente, em linguagem clara: o que houve, o efeito e o que fazer
+- [Ditado no ar e a main](ditado-no-ar-e-a-main.md) — o ditado que roda é o da pasta principal, não o da worktree; limpeza 100% local; organizador por modelo removido em 10/11 (lento)
+- [Live de Encerramento 09/11](planilha-leads-live-0911.md) — planilha de leads por segmento e doc de estratégia do Método Perfeito 2027; dado de lead só na planilha
+- [Só pendências de disparo](so-pendencias-de-disparo.md) — pendência para ele é só de mensageria; o resto de outras áreas não entra
+- [Acesso ao Builderall](builderall-acesso.md) — MailingBoss: chave em ~/.config/builderall/api_key, vai no caminho da URL; só GET /lists testado
+- [Copy do PB sem a Dra. Elaine](pb-copy-sem-dra-elaine.md) — nunca dizer na copy que é a Dra. Elaine; usar "os especialistas do Patrimônio Brasil"
+- [Pessoas da noite nas artes do PB](pb-rodizio-pessoas-arte.md) — todos da noite em toda arte, composição diferente em cada; escalação 09 a 11/11 e recortes; Maione sem foto
+- [PB: encontro, não transmissão](pb-encontro-nao-transmissao.md) — as noites do seminário são "encontro" em toda copy, doc e arte do PB
+- [Live 09/11: sempre os 22 mil](live-0911-todos-os-22-mil.md) — toda API até o fim vai para L1 a L6; nunca tirar lista por conta própria
+- [Disparo sem repetir contato](disparo-sem-repetir-contato.md) — marcar o número enviado, nunca reenviar lote em laço; caso dos 28 envios em 09/11
+- [PB: 5 APIs por dia e R$ 50 mil](pb-5-apis-por-dia-orcamento.md) — 5 disparos de API por dia até o CPL 3; orçamento API + ligação R$ 50 mil, mostrar custo antes de toque extra
+- [Banimentos no SendFlow](sendflow-banimentos.md) — 10/11: 3994 e 2536 banidos; criar grupo com 1 participante, número aquecido, modo safe, intervalo entre ações
+- [O número é curiosidade (PB)](pb-numero-curiosidade.md) — "que número é esse?", nunca "o seu número"; cada pessoa não tem um número
+- [Doc no padrão: prévia, arte e copy](doc-padrao-previa-arte-copy.md) — todo doc de peça com título, ficha, prévia, arte e copy; nunca texto puro
+- [Revisão da Ana: só o link da planilha](revisao-ana-link-da-planilha.md) — pedido de revisão à Ana Vieira vai com o link da planilha de mensageria, não lista de docs
+- [PB: antigos espelham os atuais](pb-grupos-antigos-espelham.md) — toda mensagem dos grupos atuais vai também nos antigos pela 9725 com o link da live; linhas de antigos só se saiu lá
+- [Banco de fotos Elaine e Marcio](banco-de-fotos-elaine-marcio.md) — toda arte ou peça com a Elaine ou o Marcio usa as fotos do BANCO DE FOTOS do Drive ou o Artlist (personagens salvos); nota em marca/banco-de-fotos.md
+- [App do PB: 300 caracteres](app-limite-300-caracteres.md) — texto do aviso no app corta em 300; contar antes de entregar
+- [Copies no Drive por evento](copies-drive-por-evento.md) — um doc por peça em Eventos › evento › 01.4 DISPAROS › 01.4.2 MENSAGERIA, fase › canal › dia, pelo script copies-drive.py
+- [Links camuflados por canal](links-camuflados-por-canal.md) — slug com cara de copy + sufixo do canal (-g, -ap, -e, -s), nunca cpl3-grupo-01; todos os projetos
+- [Foto do Marcio carismática](foto-marcio-carismatica.md) — sempre sorrindo (DSC02053/02013, fundo de madeira), enquadramento aberto; nunca rosto fechado com testa dominando
+- [Criar grupo no padrão](criar-grupo-padrao.md) — skill criar-grupo-sendflow; 9 números obrigatórios como ADM em todo grupo (25/11) e 5 de contingência que nunca entram; pedir só nome, foto e descrição
+- [Ordem da aba GRUPO](planilha-grupo-ordem.md) — sem CANCELADO; em cada CPL, atuais (VIP e GERAL) por horário e antigos embaixo
+- [Cesta Básica Marquinho da Unção](cesta-basica-marquinho.md) — pasta em negocios/, planilha, Colina só como foto de produto
+- [Pitch só com ordem](pitch-so-com-ordem.md) — oferta/preço só sai com ordem explícita e grupo dito por ele; nome ambíguo, perguntar
+- [Acesso ao ManyChat](manychat-acesso.md) — MCP local manychat-mp7, chave em ~/.config/manychat; envio só com ordem
+- [Persona do ALP](alp-persona.md) — Alessandro Lima Pires (Diamante): ler projetos/grupo-participa/diamante/alessandro-lima-pires/persona.md antes de tudo dele
+- [Drive: pasta do evento](drive-pasta-do-evento.md) — tudo do evento na pasta mais recente dele (HT33: 01) Holding Total › 07) HT33), nunca na Black Friday; cópia herda a pasta, mover
+- [AC do ALP](activecampaign-alp-acesso.md) — MCP activecampaign-alp (OAuth) + chave em ~/.config/activecampaign/api_key_alp; nunca o AC do Marcio para o ALP
+- [SendFlow do ALP](sendflow-alp-acesso.md) — chave em ~/.config/sendflow/api_key_alp (não a do Marcio); MCP sendflow é da conta do Marcio, ALP pela REST
+- [Repositório jotacrack](jotacrack-repositorio.md) — "jotacrack" = GitHub jotacraq/segundo-cerebro-ias; ~230 skills em maquinas/*/claude-config e setup/claude
+- [ManyChat do ALP](manychat-alp-acesso.md) — chave em ~/.config/manychat/api_key_alp; manychat-mp7 é do Marcio; API não cria fluxo
+- [Acesso ao Make](make-acesso.md) — conta do time (Holding Masters, team 206158), compartilhada; pasta do ALP 332970; modelo AC→ManyChat 4905525
+- [Copy do painel sem alterar](copy-do-painel-sem-alterar.md) — texto do painel do Arthur sobe palavra por palavra; sem rodapé, corte ou ajuste sem ordem
+- [Link dos grupos antigos do HT](ht-link-grupos-antigos.md) — grupos antigos do Marcio: sempre o.holdingtotal.com.br/ga, pelo 2536
+- [SendFlow: nunca consultar em laço](sendflow-nao-consultar-em-laco.md) — get-action em laço bloqueou a chave por 24 h em 16/11; no máximo 1–2 consultas de amostra, 5 min entre elas
+- [AC agenda no horário de Brasília](activecampaign-fuso-brasilia.md) — sdate é Brasília (não Chicago); conferir status 1 após criar; em 16/11 quase disparou na hora
+- [SV: link para a Deborah](sv-grupos-link-deborah.md) — grupos "SV - Nome": a cada grupo, nome + link chat.whatsapp.com para a Deborah no Slack, sem aprovação; participante 1223
+- [Check-in sempre com passo a passo](checkin-sempre-passo-a-passo.md) — toda mensagem de check-in no Óbvio: motivo (sem check-in não entra) + os 4 passos com a senha
+- [Copy sem fonte não agenda](copy-sem-fonte-nao-agendar.md) — conteúdo/promessa do evento só com fonte (painel, material do professor); copy minha só com ok explícito
+- [ALP: template em Marketing, lembrar](alp-template-marketing-lembrar.md) — onboarding JRP roda com _u1 Marketing desde 17/11; lembrar sempre de trocar pela _u2
+- [Ligação: motivo emocional](ligacao-motivo-emocional.md) — roteiro de ligação dá motivo emocional (família, filhos) para ir à live; nunca venda nem Sessão
+- [Copy do PB: tema do dia e ação no chat](pb-copy-tema-do-dia-acao-chat.md) — peça de grupo em dia de live aborda o tema da noite e pede ação no chat da live
+- [PB: pitch sem parcelamento](pb-pitch-sem-parcelamento.md) — preço só "R$ 1.997"; nunca "à vista ou em até 2x" sem fonte dele
+- [5005 só entra](sendflow-5005-so-entra.md) — 5005 só nos grupos SV, como participante, nunca admin (19/11)
+- [Planilha sempre Google Sheets](planilhas-google-sheets.md) — nunca entregar xlsx; subir pelo conector do Drive (converte), fuso São Paulo, conferir pela ponte; contas de cada conector
+- [Seminário Elaine 07/12](sem-07-elaine-dezembro.md) — 07 a 09/12, 19h30, tag sem-07-2026-12; leads com acesso total, e-mail branco simples, envio real só com ordem; assinatura Infobip específica vence a geral
+- [Painel ao vivo no n8n](painel-ao-vivo-n8n.md) — sistema de mensageria no n8n (seminário 07/12), docs em automacao/sistema-mensageria; chave em ~/.config/painel/sem-07
+- [Google Docs: editar no mesmo arquivo](google-docs-editar-no-mesmo-arquivo.md) — conector ligado em 25/11; nunca criar documento novo para ajustar copy
+- [Seminário 07/12: grupo sem aquecimento](sem-07-grupo-sem-aquecimento.md) — desde 26/11 nada de aquecimento nos grupos; só API e e-mail
+- [Grupo: nome e copy sem horário](grupo-nome-e-copy-sem-horario.md) — grupo começa no Faltam 5; trocas de nome/descrição são linhas AÇÃO na aba GRUPO; nunca "falta 1 hora"
+- [Planilha de leads JRP (ALP)](alp-planilha-leads-jrp.md) — Sheets 1A54PN3_: Dashboard, Geral, MQL; sem coluna de grupo
+- [Ritmo de entrada em grupos (SendFlow)](sendflow-entrada-grupos-ritmo.md) — ~10-15 campanhas/número/dia, 2 por vez, 1º 429 pausa 1 h, 2º para até amanhã; resultado real na ação filha
+- [MCP do YouTube](youtube-mcp-acesso.md) — youtube-mp7: comentários (ler, filtrar, responder, moderar); credenciais em ~/.config/youtube; envio só com ordem
+- [Teste não se registra](teste-nao-registrar.md) — teste no Contingência/1203 não vai para planilha, NOTAS nem notas.md (27/11)
+- [Congresso Online THB 11-13/12](congresso-thb-2026-12.md) — tag congresso-thb-2026-12, 3 cenários de público, identidade; régua de convite do Marcos Paulo, proposta até 01/12 12h
+- [Grupo no SendFlow sem pedir ok](sendflow-envio-sem-aprovacao.md) — desde 30/11: peça do plano já é aprovada; testo no Contingência e envio sem perguntar; link antes do "ver mais"
+- [Grupo antigo: só mensagem](grupo-antigo-so-mensagem.md) — troca de nome, descrição ou foto nunca vai para os grupos antigos (30/11)
+- [Envio tem ação esperada](envio-tem-acao-esperada.md) — todo disparo é medido pela ação que pede; sugerir sempre com onde parou, por quê, custo e estimativa (30/11)
+- [Recuperação por etapa: o que passa em Utilidade](recuperacao-por-etapa-utilidade.md) — história e "vi que você tentou" viram Marketing; "Aviso da sua inscrição" passa; vigia tenta de novo no 429 (30/11)

@@ -1,0 +1,225 @@
+<title>Plano de mensageria até a 1ª noite · Seminário 07/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+%%STYLE%%
+<style>
+/* Plano: seções de apresentação + peças de grupo, API e e-mail */
+.sec{margin-top:44px}.sec>h2{margin:0 0 6px}.sec>.sub{color:#c9d1d9;margin:0 0 16px;max-width:78ch}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kp div{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:14px 16px}
+.kp b{display:block;font-size:30px;line-height:1;font-variant-numeric:tabular-nums;margin-bottom:6px}.kp span{font-size:13.5px;color:#c9d1d9}
+.tbw{overflow-x:auto}.tb{width:100%;border-collapse:collapse;font-size:14px}.tb th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--lar2);border-bottom:1px solid var(--linha);padding:8px 10px}
+.tb td{vertical-align:top;border-bottom:1px solid var(--linha);padding:10px;color:#dfe5ea}.tb td small{color:var(--mudo)}.tb .num{font-variant-numeric:tabular-nums;text-align:right}
+.tb tr.d7 td{background:rgba(238,125,49,.14)}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.cd{background:var(--sup);border:1px solid var(--linha);border-radius:16px;padding:16px 18px;display:grid;gap:8px;align-content:start;font-size:14px}
+.cd h3{margin:0;font-size:18px}.cd .tg{justify-self:start;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:7px;padding:3px 8px}
+.cd ul{margin:0;padding-left:18px;display:grid;gap:5px}.cd p{margin:0}
+.k-grupo{background:#1f6f54;color:#e9fff5}.k-api{background:#2b5d9c;color:#eef5ff}.k-email{background:var(--lar);color:#10181f}
+.barra{display:flex;gap:3px;align-items:flex-end;height:46px}.barra i{display:block;width:12px;border-radius:3px 3px 0 0}
+.fq td .barra i.g{background:#2fa27a}.fq td .barra i.a{background:#4c8fe0}.fq td .barra i.e{background:var(--lar)}
+.fluxo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.fluxo div{background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:14px 16px;font-size:14px}
+.fluxo b.h{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.fluxo .ok{border-color:#2f9e6a}.fluxo .ok b.h{color:#5fd39b}.fluxo .md{border-color:#c9a227}.fluxo .md b.h{color:#f0cf5a}.fluxo .no{border-color:#d2473c}.fluxo .no b.h{color:#f0786e}.fluxo .ms b.h{color:var(--lar2)}
+.etps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.etps .cd .n{width:36px;height:36px;border-radius:10px;background:var(--lar);color:#10181f;font-weight:700;font-size:18px;display:grid;place-items:center}
+.etps .cd.d7{border-color:rgba(238,125,49,.75);background:linear-gradient(180deg,rgba(238,125,49,.14),var(--sup))}
+.met{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.met div{background:var(--sup);border:1px solid var(--linha);border-top:3px solid var(--lar);border-radius:12px;padding:12px;font-size:13.5px}.met b{display:block;font-size:20px;margin-bottom:4px}
+.filtros{display:flex;gap:6px;flex-wrap:wrap;background:var(--sup);border:1px solid var(--linha);border-radius:12px;padding:4px;width:max-content;max-width:100%}
+.filtros button{background:transparent;border:0;color:#dfe5ea;font:700 13.5px var(--f);padding:8px 14px;border-radius:9px;cursor:pointer}
+.filtros button[aria-pressed="true"]{background:var(--lar);color:#10181f}.filtros button:focus-visible{outline:2px solid var(--lar2);outline-offset:2px}
+.dh{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin:30px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--linha)}
+.dh h3{margin:0;font-size:24px}.dh .et{color:var(--lar2);font-weight:700}.dh .ct{color:var(--mudo);font-size:13px}
+.dh.d7 h3{color:var(--lar)}
+.dia .cn2{display:inline-block;margin-top:10px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:7px;padding:3px 8px}
+.dia .stt{display:inline-block;margin:10px 0 0 6px;font-size:12px;border:1px dashed var(--linha);border-radius:7px;padding:2px 8px;color:#dfe5ea}
+.dia .stt.enviada{border-color:#2f9e6a;color:#5fd39b}.dia .stt.agendada{border-color:#4c8fe0;color:#9cc3f5}
+.cam{display:grid;gap:6px;background:var(--sup2);border:1px solid var(--linha);border-radius:12px;padding:10px 12px;font-size:13.5px}
+.cam .o{color:#dfe5ea}.cam .b::before{content:"✓ ";color:#5fd39b;font-weight:700}.cam .r::before{content:"✗ ";color:#f0786e;font-weight:700}.cam .m{color:var(--mudo);font-size:12.5px}
+/* WhatsApp: enquete, evento, template */
+.wa{background:var(--wa);border-radius:14px;padding:12px}
+.pl{background:var(--wa2);border-radius:10px;padding:12px;color:#e9f3ef;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.pl .q{font-weight:700;margin-bottom:4px}.pl .s{font-size:12px;color:#9cc2b6;margin-bottom:10px}
+.pl .op{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}.pl .op i{width:18px;height:18px;border-radius:50%;border:2px solid #9cc2b6;flex:none}
+.pl .vv{text-align:center;color:#53bdeb;font-weight:600;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08)}
+.ev{background:var(--wa2);border-radius:10px;overflow:hidden;color:#e9f3ef;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.ev .top{display:flex;gap:12px;padding:12px}.ev .cal{width:46px;flex:none;border-radius:8px;overflow:hidden;text-align:center;background:#fff;color:#111}
+.ev .cal small{display:block;background:#e8453c;color:#fff;font-size:10px;font-weight:700;padding:2px 0}.ev .cal b{display:block;font-size:20px;padding:2px 0}
+.ev .nm{font-weight:700}.ev .qd{font-size:13px;color:#9cc2b6}.ev .ds{padding:0 12px 12px;font-size:13px;color:#cfe3dc}
+.ev .bt3{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid rgba(255,255,255,.1)}.ev .bt3 span{text-align:center;padding:9px 0;color:#53bdeb;font-weight:600;border-right:1px solid rgba(255,255,255,.1)}.ev .bt3 span:last-child{border-right:0}
+.tpl{background:var(--wa2);border-radius:10px 10px 10px 2px;overflow:hidden;color:#e9f3ef;font:14.2px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.tpl .tx{padding:10px 12px 6px;white-space:pre-wrap}.tpl .hr{display:block;text-align:right;font-size:11px;color:#9cc2b6;padding:0 12px 6px}
+.tpl .bq{border-top:1px solid rgba(255,255,255,.1);text-align:center;color:#53bdeb;font-weight:600;padding:9px 0}
+.ses{display:grid;gap:8px}.ses .art{max-width:240px}
+.selo2{display:inline-block;font-size:11.5px;color:#9cc2b6;margin:2px 0 6px}
+/* e-mail na identidade do Seminário */
+.em{background:#eef0f2;border-radius:12px;padding:10px}
+.em .cx{background:#fff;border-radius:8px;overflow:hidden;color:#1d2731;font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.em .hd{position:relative;background:radial-gradient(70% 120% at 0% 0%,rgba(238,125,49,.35),transparent 60%),#141c26;color:#fff;padding:16px 16px 0;display:grid;grid-template-columns:1fr 38%;gap:8px;min-height:170px;font-family:var(--f)}
+.em .hd .lg{height:26px;width:auto;display:block;margin-bottom:12px}.em .hd .t{font-weight:700;font-size:21px;line-height:1.08;letter-spacing:-.01em}.em .hd .t em{font-style:normal;color:var(--lar)}
+.em .hd .dt2{margin:10px 0 14px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#f7b98a}
+.em .hd .ph{align-self:end;height:150px;overflow:hidden}.em .hd .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent)}
+.em .bd{padding:16px 18px 6px;white-space:pre-wrap}
+.em .btn{display:block;margin:6px 18px 14px;text-align:center;background:var(--lar);color:#10181f;font:700 13.5px var(--f);letter-spacing:.06em;border-radius:8px;padding:12px 10px}
+.em .as{padding:0 18px 14px;color:#56626e;font-size:13px;white-space:pre-wrap}
+.em .ft{background:#141c26;color:#9aa6b2;font-size:11px;padding:12px 18px}
+.meta-em{display:grid;gap:4px;background:var(--sup2);border:1px solid var(--linha);border-radius:12px;padding:10px 12px;font-size:13.5px}.meta-em b{color:var(--lar2);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
+.pend2{display:grid;gap:8px;padding-left:18px;margin:0}
+</style>
+
+<header class="hero"><div class="w">
+  <img class="logo" src="%%LOGO%%" alt="Seminário de Estruturação Patrimonial">
+  <h1>Plano de mensageria até a <em>1ª noite</em></h1>
+  <p class="lead">Como vamos trazer o máximo de inscritos até segunda, 07/12, às 19h30, falando com quem já nos conhece: os grupos antigos e a base de MQL antigo, por grupo, API e e-mail. Quem dita o resultado é a frequência, e cada mensagem já diz o que fazer se der certo e se não der.</p>
+  <div class="fx" id="chips"></div>
+</div></header>
+
+<main class="w">
+
+<section class="sec">
+  <h2>1. Onde estamos</h2>
+  <p class="sub">Quarta, 02/12, 10h30.</p>
+  <div class="kp">
+    <div><b>899</b><span>inscritos no Seminário.</span></div>
+    <div><b>5 dias</b><span>até a 1ª noite (seg 07/12, 19h30), o dia mais importante.</span></div>
+    <div><b>161 de 458</b><span>grupos antigos recebem hoje. Para chegar nos 297 que faltam, é preciso conectar o 0026 (Arthur) ou o 6264 (Elaine) no SendFlow.</span></div>
+    <div><b>A confirmar</b><span>total da base de MQL antigo. Ele define o custo da API.</span></div>
+  </div>
+  <h3 style="margin:22px 0 10px">Resultado da última mensagem (ter 01/12, 17h)</h3>
+  <div class="tbw"><table class="tb" style="max-width:720px">
+    <thead><tr><th>Público</th><th class="num">Grupos</th><th class="num">Cliques</th><th class="num">Inscritos</th></tr></thead>
+    <tbody><tr><td>Grupos da Elaine</td><td class="num">47</td><td class="num">14</td><td class="num"><b>3</b></td></tr>
+    <tr><td>Grupos do Prof. Marcio</td><td class="num">114</td><td class="num">9</td><td class="num"><b>6</b></td></tr>
+    <tr><td><b>Total</b></td><td class="num"><b>161</b></td><td class="num"><b>23</b></td><td class="num"><b>9</b></td></tr></tbody>
+  </table></div>
+  <p class="sub" style="margin-top:12px">A página converte bem: de cada 5 cliques, 2 viram inscrição. O que faltou foi gente vendo e clicando. Foi <b>uma mensagem</b>, longa, em grupos frios. Daqui para frente, a resposta é <b>frequência</b>, texto curto com o link no início e três canais trabalhando juntos.</p>
+</section>
+
+<section class="sec">
+  <h2>2. A estratégia: a frequência dita o resultado</h2>
+  <p class="sub">Uma mensagem por dia não muda o número. O que muda é estar presente várias vezes por dia, cada vez com um motivo diferente, nos três canais. Cada canal tem um papel e um limite.</p>
+  <div class="cards3">
+    <div class="cd"><span class="tg k-grupo">Grupo antigo</span><h3>Volume, sem custo</h3><ul><li><b>3 mensagens por dia</b> até domingo e <b>6 no dia 07</b>.</li><li>Arte (foto ou GIF) + até 4 linhas, com o link antes do "ver mais".</li><li>Enquete e evento do WhatsApp fazem o grupo responder, porque só os administradores escrevem.</li><li>Limite: as saídas do grupo e o risco de banimento. Velocidade lenta e números aquecidos.</li></ul></div>
+    <div class="cd"><span class="tg k-api">API (MQL antigo)</span><h3>Precisão, com custo</h3><ul><li><b>Começa hoje</b> e vai <b>todo dia</b> até 07/12, com 2 toques no dia 07.</li><li><b>Um template só</b> (sem07_convite_u1): <b>imagem ou GIF no topo</b>, uma frase do dia, o botão <b>"Quero participar"</b> com o link e o botão <b>"Não quero participar"</b>.</li><li>A cada envio mudam só a arte, a frase do dia e o final do link, que dá o placar de cada envio.</li><li>Quem toca em "Não quero participar" sai da lista na hora.</li><li>Custo: R$ 0,08 por toque se a Meta aprovar como Utilidade, R$ 0,47 se for Marketing. Com 5 toques por pessoa, R$ 0,40 por pessoa (10 mil pessoas, cerca de R$ 4.000) em Utilidade.</li></ul></div>
+    <div class="cd"><span class="tg k-email">E-mail (MQL antigo)</span><h3>A história inteira</h3><ul><li><b>2 por dia</b> até domingo e <b>4 no dia 07</b>.</li><li>O que não cabe no WhatsApp: a casa vendida, o caso Rafael, as objeções.</li><li>Identidade do Seminário, um botão, assinatura da Dra. Elaine.</li><li>Limite da conta: 1 milhão de envios por ciclo. A preocupação é a entrega, não a cota.</li></ul></div>
+  </div>
+  <h3 style="margin:22px 0 10px">Frequência por dia</h3>
+  <div class="tbw"><table class="tb fq" id="fq"></table></div>
+</section>
+
+<section class="sec">
+  <h2>3. As 4 etapas</h2>
+  <p class="sub">A comunicação segue a ordem do Leandro Ladeira para base que já conhece a gente (o "pico fechado"): reabrir, dar motivos, pedir o compromisso e concentrar tudo no dia. Seis regras valem para todas as mensagens: <b>um objetivo só</b>, <b>a promessa na 1ª linha</b>, <b>o problema antes do convite</b>, <b>emoção decide e número justifica</b>, <b>o pedido muda com a fase</b> e <b>cada canal com o seu tamanho</b>.</p>
+  <div class="etps">
+    <div class="cd"><span class="n">1</span><h3>Reencontro</h3><small>Qua 02</small><p>Tirar a culpa de quem já veio e não organizou nada ("faltou informação, não vontade") e dar um <b>motivo novo</b>: desta vez a pessoa sai com o custo do inventário da família anotado no papel.</p></div>
+    <div class="cd"><span class="n">2</span><h3>Convite com motivo</h3><small>Qui 03 a sáb 05</small><p>Os <b>3 conteúdos curtos</b> do Ladeira, um por dia: <b>abrir a oportunidade</b> (a lei decide, não você), <b>ampliar</b> (o caso Rafael: 44% perdido) e <b>quebrar a objeção</b> ("já fiz testamento").</p></div>
+    <div class="cd"><span class="n">3</span><h3>Confirmação</h3><small>Dom 06</small><p>Para o Ladeira, a mensagem mais importante. Pedir o <b>"eu vou"</b> com o evento do WhatsApp, a enquete e "chame quem decide com você". Quem confirma aparece.</p></div>
+    <div class="cd d7"><span class="n">4</span><h3>Meteórico</h3><small>Seg 07 · o dia mais importante</small><p>Os três canais juntos, do "é hoje" ao "começou". Foi o que trouxe os <b>439 inscritos</b> do ATM do Prof. Marcio.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>4. Como decidimos a próxima mensagem</h2>
+  <p class="sub">Cada peça tem um link próprio. Duas horas depois do envio, olhamos inscritos e cliques daquele link e escolhemos o caminho. Na própria peça, abaixo, está escrito o que fazer em cada caso.</p>
+  <div class="fluxo">
+    <div class="ms"><b class="h">Medir em 2 horas</b><span id="crit"></span></div>
+    <div class="ok"><b class="h">Deu bom</b>Repete o <b>ângulo</b> (a história ou o número) no próximo horário, com outra arte. O melhor ângulo da semana volta no dia 07 às 14h.</div>
+    <div class="md"><b class="h">Ficou no meio</b>Mantém o ângulo e <b>troca o formato</b>: GIF por foto, ou uma pergunta na 1ª linha.</div>
+    <div class="no"><b class="h">Não deu</b>Troca para uma <b>mecânica de resposta</b> (enquete, pergunta ou evento) e muda o ângulo. Nada se repete sem dado.</div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>5. O meteórico: segunda, 07/12</h2>
+  <p class="sub">O dia em que mais gente decide. Cada horário tem um papel, e os três canais se revezam para a pessoa ver o convite várias vezes, por caminhos diferentes. A 1ª noite é uma estreia gravada: a copy diz "começou", nunca "ao vivo".</p>
+  <div class="met">
+    <div><b>7h–9h</b>É hoje: data, hora e a promessa da noite (e-mail, grupo e API)</div>
+    <div><b>11h</b>O tema da noite como pergunta (grupo)</div>
+    <div><b>12h–14h</b>O ângulo vencedor da semana (e-mail e grupo)</div>
+    <div><b>17h</b>Falta pouco: papel, caneta e quem decide junto (grupo e e-mail)</div>
+    <div><b>18h30</b>Falta 1 hora: ainda dá tempo (grupo e API)</div>
+    <div><b>19h30</b>Começou: entre agora (grupo e e-mail)</div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>6. As mensagens</h2>
+  <p class="sub">Todas as peças, na ordem do envio. Um bloco por dia: a data e a estratégia do dia em cima e, embaixo, <b>E-mail à esquerda, API no centro e Grupo à direita</b>. Toque em "Caminho e revisão" para ver o que fazer se der certo ou não e para aprovar. As mensagens de grupo estão na versão dos grupos da Elaine. Nos grupos do Prof. Marcio, a mesma peça vai em tom de aviso, sem dizer quem envia, com o link sem-gm. As que já estão agendadas no SendFlow aparecem marcadas, com a legenda encurtada.</p>
+  
+  <div class="resumo" id="resumo" style="margin-top:14px"></div>
+  <div id="lista"></div>
+</section>
+
+<section class="sec">
+  <h2>7. Para colocar no ar</h2>
+  <ol class="pend2">
+    <li><b>Total da base de MQL</b> e os 3 segmentos (quentes, inscritos que não vieram, nunca inscritos), para fechar o custo da API.</li>
+    <li><b>"Não quero participar"</b> tira a pessoa da lista na hora (n8n). Teste no 1203.</li>
+    <li><b>Template único na Meta</b> (sem07_convite_u1), com cabeçalho de imagem. Submeter hoje para a API sair às 18h. Se voltar Marketing, mostro o custo antes de enviar.</li>
+    <li><b>Links por peça</b> no Switchy, para o placar de cada mensagem.</li>
+    <li><b>Grupos:</b> conectar o 0026 ou o 6264 (de 161 para 458 grupos). Encurtar as legendas já agendadas e trocar a arte "ao vivo" de 07/12.</li>
+    <li><b>Prof. Marcio:</b> versão em tom de aviso de cada peça de grupo.</li>
+    <li>Toda peça passa pelo grupo de contingência e pelo 1203 antes de sair, e entra na planilha na hora.</li>
+  </ol>
+  <p class="rod2">Projeto sem-07-2026-12 · plano de 02/12/2026 · base: Leandro Ladeira (pico fechado, confirmação, 3 conteúdos curtos, e-mail x WhatsApp), Érico Rocha (reengajamento, lembrete com data e hora) e o meteórico da casa. Artes de prévia; as finais saem em 1080 × 1350.</p>
+</section>
+</main>
+
+<script>
+var FO=%%FOTOS%%, M=%%MSGS%%, SIMB="%%SIMB%%", LOGO="%%LOGO%%", CRIT=%%CRIT%%, ET=%%ETAPAS%%, DE=%%DIAEST%%;
+%%JSARTE%%
+var CN={grupo:'Grupo',api:'API',email:'E-mail'};
+function nl(s){return esc(s).replace(/\n/g,'<br>')}
+function poll(a){return '<div class="wa"><div class="pl"><div class="q">'+esc(a.q)+'</div><div class="s">Selecione uma opção</div>'+a.o.map(function(o){return '<div class="op"><i></i>'+esc(o)+'</div>'}).join('')+'<div class="vv">Ver votos</div></div></div>'}
+function evw(a){return '<div class="wa"><div class="ev"><div class="top"><div class="cal"><small>DEZ</small><b>07</b></div><div><div class="nm">'+esc(a.n)+'</div><div class="qd">'+esc(a.q)+'</div></div></div><div class="ds">'+wa(a.ds)+'</div><div class="bt3"><span>Vou</span><span>Talvez</span><span>Não vou</span></div></div></div>'}
+function tplw(m){var f={fmt:m.fmt};return '<div class="wa"><span class="selo2">Template único sem07_convite_u1 · cabeçalho: '+esc(m.fmt=='GIF'?'GIF (vídeo curto)':'imagem')+'</span><div class="tpl"><div class="thd">'+marcaGif(arte(m.arte,f),f)+'</div><div class="tx">'+wa(m.txt).replace(esc(m.v2),'<mark>'+esc(m.v2)+'</mark>')+'</div><span class="hr">'+m.h.replace('h',':')+'</span><div class="bq">&#8599; Quero participar</div><div class="bq">Não quero participar</div></div><div class="lk">Link do botão: o.guardioesdolegado.com.br/'+esc(m.link)+'</div></div>'}
+function hl(t){var i=t.lastIndexOf(' ');return i>0?esc(t.slice(0,i))+' <em>'+esc(t.slice(i+1))+'</em>':esc(t)}
+function email(m){return '<div class="em"><div class="cx"><div class="hd"><div><img class="lg" alt="Seminário de Estruturação Patrimonial" src="'+LOGO+'"><div class="t">'+hl(m.hd)+'</div><div class="dt2">07, 08 e 09 de dezembro · 19h30 · gratuito</div></div><div class="ph"><img alt="" src="'+FO[m.foto]+'"></div></div>'+
+ '<div class="bd">'+esc(m.txt).replace(/%FIRSTNAME%/g,'<b>Maria</b>')+'</div><div class="btn">'+esc(m.bt)+' &#10140;</div><div class="as">Um beijo no coração. Fique com Deus.\n<b>Dra. Elaine Montenegro</b></div><div class="ft">Seminário de Estruturação Patrimonial da Família · 7, 8 e 9 de dezembro, às 19h30 (horário de Brasília), no YouTube<br>Você recebe este e-mail porque participou de um evento da Dra. Elaine. Não quero mais receber.</div></div></div>'}
+function rv(c){return '<div class="rv"><h4>Revisão <span class="st" data-st="'+c+'">carregando</span></h4><div class="bb"><button class="ap" type="button" id="ap-'+c+'" aria-pressed="false" disabled>Aprovado</button><button class="rp" type="button" id="rp-'+c+'" aria-pressed="false" disabled>Reprovado</button></div>'+
+ '<div class="fo"><div class="al" role="radiogroup" aria-label="O que ajustar"><label><input type="radio" name="al-'+c+'" value="copy" checked> Copy</label><label><input type="radio" name="al-'+c+'" value="arte"> Arte</label><label><input type="radio" name="al-'+c+'" value="geral"> Geral</label></div>'+
+ '<textarea id="tx-'+c+'" placeholder="Comentário ou ajuste" aria-label="Comentário"></textarea><button class="en" type="button" id="en-'+c+'" disabled>Enviar comentário</button></div><ul data-ns="'+c+'"></ul></div>'}
+function cam(m){var t='<div class="cam"><div class="o"><b>Objetivo:</b> '+esc(m.obj)+'</div>';
+ if(m.bom&&m.bom!='—')t+='<div class="b"><b>Deu bom:</b> '+esc(m.bom)+'</div><div class="r"><b>Não deu:</b> '+esc(m.ruim)+'</div>';
+ t+='<div class="m">'+esc(CRIT[m.canal])+'</div><div class="m">Fonte: '+esc(m.fon)+'</div></div>';return t}
+var lista=document.getElementById('lista'),dias=[];M.forEach(function(m){if(dias.indexOf(m.d)<0)dias.push(m.d)});
+function peca(m){var st=m.st!='nova'?'<span class="stt '+m.st+'">'+(m.st=='enviada'?'já enviada':'já agendada · encurtar')+'</span>':'',vis='',txt='';
+ if(m.canal=='grupo'){var a=m.arte;vis=a.t=='enquete'?poll(a):a.t=='evento-wa'?evw(a):marcaGif(arte(a,m),m);
+  txt=/^\(/.test(m.txt)?'':'<div class="zap"><div class="bol">'+wa(m.txt)+'<span class="hr">'+m.h.replace('h',':')+'</span></div></div>'}
+ else if(m.canal=='api'){vis=tplw(m);if(false){var f={fmt:/gif|cartaz/.test(m.ses.arte.t)?'GIF':'Foto'};txt='<div class="sesh">Depois do "Ver detalhes" (mensagem de sessão, sem custo de template)</div><div class="ses">'+marcaGif(arte(m.ses.arte,f),f)+'<div class="zap"><div class="bol">'+wa(m.ses.txt)+'</div></div></div>'}}
+ else{vis='<div class="meta-em"><div><b>Assunto</b>'+esc(m.ass)+'</div><div><b>Pré-cabeçalho</b>'+esc(m.pre)+'</div></div>'+email(m)}
+ return '<article class="pc"><div class="pch"><span class="hh">'+m.h+'</span><span class="cc">'+m.c+' · '+esc(m.tema)+'</span>'+st+(m.seg?'<span class="sg">Para: '+esc(m.seg)+'</span>':'')+'</div>'+vis+txt+
+  '<details class="cr"><summary>Caminho e revisão</summary>'+cam(m)+rv(m.c)+'</details></article>'}
+dias.forEach(function(d){var ms=M.filter(function(m){return m.d==d}).sort(function(a,b){return a.h<b.h?-1:1}),et=ms[0].et,bl=document.createElement('section');bl.className='blk'+(d=='07/12'?' d7':'');
+ var col=function(k,t){var x=ms.filter(function(m){return m.canal==k});return '<div class="col"><div class="colh k-'+k+'">'+t+' <small>'+x.length+'</small></div>'+(x.length?x.map(peca).join(''):'<p class="vz">Sem envio neste dia.</p>')+'</div>'};
+ bl.innerHTML='<div class="bh"><div class="bd1"><span class="dd">'+d+'</span><span class="ds2">'+ms[0].s+'</span></div><div class="bd2"><span class="et">Etapa '+et+' · '+ET[et]+'</span><p>'+esc(DE[d]||'')+'</p></div></div>'+
+  '<div class="cols">'+col('email','E-mail')+col('api','API')+col('grupo','Grupo')+'</div>';lista.appendChild(bl)});
+/* frequência por dia */
+(function(){var t='<thead><tr><th>Dia</th><th>Etapa</th><th class="num">Grupo</th><th class="num">API</th><th class="num">E-mail</th><th class="num">Total</th><th></th></tr></thead><tbody>',tg=0,ta=0,te=0;
+ dias.forEach(function(d){var ms=M.filter(function(m){return m.d==d}),c=function(k){return ms.filter(function(m){return m.canal==k}).length},g=c('grupo'),a=c('api'),e=c('email');tg+=g;ta+=a;te+=e;
+  var bar=function(n,k){var s='';for(var i=0;i<n;i++)s+='<i class="'+k+'" style="height:'+(18+i*0)+'px"></i>';return s};
+  t+='<tr'+(d=='07/12'?' class="d7"':'')+'><td><b>'+d+'</b> <small>'+ms[0].s+'</small></td><td>'+ET[ms[0].et]+'</td><td class="num">'+g+'</td><td class="num">'+a+'</td><td class="num">'+e+'</td><td class="num"><b>'+(g+a+e)+'</b></td><td><div class="barra">'+bar(g,'g')+bar(a,'a')+bar(e,'e')+'</div></td></tr>'});
+ t+='<tr><td><b>Total</b></td><td></td><td class="num"><b>'+tg+'</b></td><td class="num"><b>'+ta+'</b></td><td class="num"><b>'+te+'</b></td><td class="num"><b>'+(tg+ta+te)+'</b></td><td><small>verde grupo · azul API · laranja e-mail</small></td></tr></tbody>';
+ document.getElementById('fq').innerHTML=t;
+ var ch=document.getElementById('chips');[['Grupo',tg+' peças'],['API',ta+' templates'],['E-mail',te+' e-mails'],['Até','07/12, 19h30']].forEach(function(x){var s=document.createElement('span');s.className='ch';s.textContent=x[0]+': ';var b=document.createElement('b');b.textContent=x[1];s.appendChild(b);ch.appendChild(s)})})();
+document.getElementById('crit').innerHTML=['grupo','api','email'].map(function(k){return '<span style="display:block;margin-top:4px"><b style="display:inline;font-size:12px;letter-spacing:0;text-transform:none;color:var(--fg)">'+CN[k]+':</b> '+esc(CRIT[k])+'</span>'}).join('');
+%%JSREV%%
+</script>
+<style>
+.blk{margin-top:28px;background:var(--sup);border:1px solid var(--linha);border-radius:20px;padding:18px}
+.blk.d7{border-color:rgba(238,125,49,.8);box-shadow:0 0 0 1px rgba(238,125,49,.35)}
+.bh{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:start;padding-bottom:16px;border-bottom:1px solid var(--linha);margin-bottom:16px}
+.bh .dd{display:block;font-weight:700;font-size:40px;letter-spacing:-.03em;line-height:1}.blk.d7 .bh .dd{color:var(--lar)}.bh .ds2{display:block;color:var(--mudo);text-transform:uppercase;letter-spacing:.1em;font-size:12px;margin-top:6px}
+.bh .et{display:inline-block;color:var(--lar2);font-weight:700;font-size:15px;margin-bottom:4px}.bh p{margin:0;color:#dfe5ea;max-width:90ch}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.col{display:grid;gap:14px;align-content:start}
+.colh{border-radius:10px;padding:8px 12px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between}.colh small{font-size:12px;opacity:.85}
+.pc{background:var(--bg);border:1px solid var(--linha);border-radius:14px;padding:12px;display:grid;gap:10px;min-width:0}
+.pch{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}.pch .hh{font-weight:700;font-size:22px;letter-spacing:-.02em}.pch .cc{font-size:13px;color:#dfe5ea}.pch .sg{flex-basis:100%;font-size:12px;color:var(--mudo)}
+.pch .stt{display:inline-block;font-size:11.5px;border:1px dashed var(--linha);border-radius:7px;padding:1px 7px}.pch .stt.enviada{border-color:#2f9e6a;color:#5fd39b}.pch .stt.agendada{border-color:#4c8fe0;color:#9cc3f5}
+.pc .art{width:100%}.tpl .thd{padding:4px 4px 0}.tpl .thd .art{border-radius:8px}.tpl mark{background:rgba(238,125,49,.25);color:#fff;border-radius:3px;padding:0 2px}.wa .lk{font-size:11.5px;color:#9cc2b6;margin-top:6px}
+.sesh{font-size:12px;color:var(--lar2);font-weight:700;letter-spacing:.04em}.ses .art{max-width:200px}
+.vz{margin:0;color:var(--mudo);font-size:13.5px;padding:8px 2px}
+.cr summary{cursor:pointer;color:var(--lar2);font-weight:700;font-size:13px}.cr[open] summary{margin-bottom:8px}.cr .rv{margin-top:8px}
+@media (max-width:980px){.cols{grid-template-columns:1fr}.bh{grid-template-columns:1fr}}
+</style>

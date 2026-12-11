@@ -30,7 +30,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** Hoje: a conta que chega para o seu filho
 **Pré-cabeçalho:** O que muda em 2027 para quem tem imóvel no Rio.
-**Botão:** ATIVAR O LEMBRETE → [LINK DA LIVE 2]
+**Botão:** ATIVAR O LEMBRETE → https://o.guardioesdolegado.com.br/conta-do-filho-e
 
 > Quanto o seu filho vai pagar para receber o que você deixar?
 >
@@ -42,7 +42,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > Vou falar do imposto da herança por faixas, do valor que os seus imóveis têm hoje e de quem vive de aluguel. E fazer um exercício com você, com papel e caneta.
 >
-> Falta uma semana para o Seminário, e essa live é o melhor ponto de partida. Se puder, assista com os seus filhos:
+> Falta uma semana para o Seminário, e essa live é o melhor ponto de partida. Se puder, assista com os seus filhos. Ative o lembrete para receber o acesso da live:
 
 ## E005 · AQUECIMENTO · 01/12 às 12:00 · Vídeo 2 · Inventário
 
@@ -97,7 +97,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** Falta 1 hora. Papel e caneta na mão
 **Pré-cabeçalho:** Chame os seus filhos: são eles que vão receber essa conta.
-**Botão:** ABRIR A LIVE E COMENTAR AGUARDANDO → [LINK DA LIVE 2]
+**Botão:** ATIVAR O LEMBRETE → https://o.guardioesdolegado.com.br/papel-e-caneta-e
 
 > Falta 1 hora para a nossa live sobre reforma tributária e herança.
 >
@@ -105,19 +105,19 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > A maioria das pessoas que faz essa lista pela primeira vez fica em silêncio.
 >
-> Chame os seus filhos para fazer com você. Abra a live e **comente AGUARDANDO**:
+> Chame os seus filhos para fazer com você. Ative o lembrete para receber o acesso da live:
 
 ## E034 · AQUECIMENTO · 30/11 às 19:30 · Live 2 · começou
 
 **Assunto:** Começou: a conta que fica para os filhos
 **Pré-cabeçalho:** A live está no ar. Entre agora.
-**Botão:** ENTRAR NA LIVE E COMENTAR CHEGUEI → [LINK DA LIVE 2]
+**Botão:** RECEBER O ACESSO → https://o.guardioesdolegado.com.br/frase-mais-cara-e
 
 > A live começou.
 >
 > Tem filho que faz empréstimo para receber a herança do próprio pai. Hoje você entende por que isso acontece, e o que 2027 muda nessa conta.
 >
-> Entre e **comente CHEGUEI**:
+> Toque no botão para receber o acesso agora:
 
 ## E035 · AQUECIMENTO · 02/12 às 18:30 · Live 3 · falta 1 hora
 
@@ -243,13 +243,13 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** É hoje, às 19h30, %FIRSTNAME%
 **Pré-cabeçalho:** A pergunta da noite: a sua família precisa disso?
-**Botão:** RECEBER O LINK NO GRUPO → grupo
+**Botão:** RECEBER O LINK NO GRUPO → https://o.guardioesdolegado.com.br/sua-familia-precisa-e
 
 > É hoje. Às 19h30, no YouTube, começa o Seminário de Estruturação Patrimonial da Família.
 >
 > O tema da primeira noite: **será que a sua família precisa de estruturação patrimonial?**
 >
-> Vou te contar de três famílias que achavam que estava tudo certo. Vou fazer com você um diagnóstico de quatro perguntas. E vou abrir a conta do Rafael, o filho único que perdeu quase metade do que os pais construíram.
+> Vou te contar de famílias que achavam que estava tudo certo, vou fazer com você um diagnóstico de quatro perguntas e vou abrir a conta do Rafael, o filho único que perdeu quase metade do que os pais construíram.
 >
 > Você vai sair com um número anotado: o da sua família. Papel e caneta, combinado?
 >
@@ -259,7 +259,7 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 
 **Assunto:** Falta 1 hora. Pegue papel e caneta
 **Pré-cabeçalho:** Às 19h30 você descobre o número da sua família.
-**Botão:** ENTRAR NO GRUPO E PEGAR O LINK → grupo
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/falta-1-hora-e
 
 > Falta 1 hora.
 >
@@ -267,25 +267,25 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > Hoje você vai descobrir quanto o inventário levaria da sua família. Em reais.
 >
-> O link está no grupo:
+> É às 19h30, ao vivo no YouTube. Quando chegar, escreva PRONTO no chat: é o sinal de que o papel está na mão.
 
 ## E015 · CPL 1 · 07/12 às 19:30 · Começou
 
 **Assunto:** Começou: a primeira noite está no ar
 **Pré-cabeçalho:** Entre agora e fique até o fim, o número é seu.
-**Botão:** ENTRAR NO ENCONTRO → [LINK DO 1º ENCONTRO]
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/comecou-agora-e
 
-> A primeira noite do Seminário começou.
+> A primeira noite do Seminário começou, ao vivo no YouTube.
 >
 > Se você faltasse hoje, o que aconteceria amanhã de manhã com tudo o que você construiu? É por essa pergunta que eu começo.
 >
-> Entre agora, com papel e caneta:
+> Entre agora, com papel e caneta, e escreva CHEGUEI no chat:
 
 ## E016 · CPL 2 · 08/12 às 12:00 · É hoje
 
 **Assunto:** E se eu organizar, perco o controle?
 **Pré-cabeçalho:** É a pergunta que todo pai e toda mãe me fazem. Hoje eu respondo.
-**Botão:** RECEBER O LINK NO GRUPO → grupo
+**Botão:** ASSISTIR NO YOUTUBE → https://o.guardioesdolegado.com.br/hoje-a-segunda-noite-e
 
 > Ontem você viu o tamanho do problema. Hoje você vê o tamanho da solução.
 >
@@ -295,87 +295,159 @@ Gerado por `pecas/fonte/disparos_email.py`. Nada agendado no AC.
 >
 > Não chegou a tempo ontem? Venha assim mesmo, eu faço uma revisão de dois minutos. E traga o papel com o seu número, ou anote hoje.
 >
-> Às 19h30, no YouTube. O link sai no grupo:
+> Às 19h30, ao vivo no YouTube. O seu link de acesso:
 
 ## E017 · CPL 2 · 08/12 às 18:30 · Falta 1 hora
 
-**Assunto:** Falta 1 hora: o mesmo pai, dois finais
-**Pré-cabeçalho:** A diferença é uma decisão tomada em vida.
-**Botão:** ENTRAR NO GRUPO E PEGAR O LINK → grupo
+**Assunto:** Falta 1 hora: o número da sua família
+**Pré-cabeçalho:** Papel e caneta. Hoje a conta é sua, e a saída também.
+**Botão:** ASSISTIR NO YOUTUBE → https://o.guardioesdolegado.com.br/falta-1-hora-n2-e
 
 > Falta 1 hora para a segunda noite.
 >
-> Hoje eu te mostro como uma família evita o inventário e continua no controle de tudo o que construiu. Você compra, vende, aluga, recebe. A palavra final continua sendo sua.
+> Hoje eu vou te pedir para fazer uma conta simples: o número da sua família. É quanto os seus filhos precisariam ter em dinheiro, na mão, no dia em que você faltar, só para passar para o nome deles o que já é de vocês.
 >
-> Deixe o papel de ontem por perto e chame quem decide com você. O link está no grupo:
+> Depois disso, eu te mostro como evitar o inventário e continuar no comando de tudo. Chame quem decide com você.
+>
+> Não viu a 1ª noite? O resumo está na central, para baixar: https://o.guardioesdolegado.com.br/resumo-falta-1-hora-n2-e
+>
+> Às 19h30, ao vivo no YouTube: https://o.guardioesdolegado.com.br/falta-1-hora-n2-e
 
 ## E018 · CPL 2 · 08/12 às 19:30 · Começou
 
-**Assunto:** Começou: como evitar o inventário
+**Assunto:** Começou: o cofre da sua família
 **Pré-cabeçalho:** A segunda noite está no ar. Entre agora.
-**Botão:** ENTRAR NO ENCONTRO → [LINK DO 2º ENCONTRO]
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/comecou-n2-e
 
 > A segunda noite começou.
 >
-> Ontem, o problema. Hoje, o cofre da família: como guardar o que você construiu sem perder o controle de nada.
+> Ontem você viu o tamanho do problema. Hoje, verá o tamanho da solução: como tirar o patrimônio do seu CPF sem perder o controle de nada.
 >
-> Entre agora:
+> Separe papel e caneta e deixe ao seu lado. Daqui a pouco eu te peço a conta do número da sua família.
+>
+> Resumo da 1ª noite, para baixar: https://o.guardioesdolegado.com.br/resumo-comecou-n2-e
+>
+> Entre agora na live: https://o.guardioesdolegado.com.br/comecou-n2-e
+
+## E037 · CPL 2 · 08/12 às 19:50 · Ainda dá tempo
+
+**Assunto:** Ainda dá tempo: a conta que muda tudo
+**Pré-cabeçalho:** Seus filhos teriam esse dinheiro hoje, sem vender nada?
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/ainda-da-tempo-n2-e
+
+> Ainda dá tempo de entrar.
+>
+> Agora mesmo eu estou fazendo a conta com quem está ao vivo: some tudo o que está no seu nome, pelo valor de mercado, e multiplique por 15%. Um patrimônio de R$ 3 milhões dá perto de R$ 450 mil.
+>
+> É mais ou menos o que os seus filhos precisariam ter na mão para não vender nada às pressas. Em seguida, eu mostro como evitar o inventário e continuar no comando de tudo.
+>
+> Resumo da 1ª noite, para baixar: https://o.guardioesdolegado.com.br/resumo-ainda-da-tempo-n2-e
+>
+> Entre agora na live: https://o.guardioesdolegado.com.br/ainda-da-tempo-n2-e
+
+## E038 · CPL 2 · 08/12 às 20:15 · Cadê você
+
+**Assunto:** Cadê você, %FIRSTNAME%?
+**Pré-cabeçalho:** Agora: a conta do Rafael feita do outro jeito.
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/cade-voce-n2-e
+
+> Ainda estou ao vivo, e guardei um lugar para você.
+>
+> Neste momento eu refaço a conta do Rafael de outro jeito: em vez de perder mais de R$ 600 mil no inventário, a família teria gasto R$ 43 mil, pagos pelos pais, com calma. Uma economia de 94%, e ninguém precisaria vender o apartamento às pressas.
+>
+> Depois eu respondo às perguntas que mais apareceram no chat. Elas são sobre ter um imóvel só, sobre doação com usufruto e testamento.
+>
+> Resumo da 1ª noite, para baixar: https://o.guardioesdolegado.com.br/resumo-cade-voce-n2-e
+>
+> Entre agora na live: https://o.guardioesdolegado.com.br/cade-voce-n2-e
 
 ## E019 · CPL 3 · 09/12 às 12:00 · É hoje
 
 **Assunto:** Hoje a ferramenta ganha nome
-**Pré-cabeçalho:** A terceira noite é a mais importante das três.
-**Botão:** RECEBER O LINK NO GRUPO → grupo
+**Pré-cabeçalho:** A última noite é a mais importante das três.
+**Botão:** ATIVAR O LEMBRETE → https://o.guardioesdolegado.com.br/hoje-ultima-noite-e
 
-> É a última noite, e a mais importante das três.
+> Hoje é a última noite do Seminário, e a mais importante das três.
 >
-> Você já sabe o tamanho do problema. Já viu que dá para evitar o inventário com os pais no controle. E ficou a pergunta: que ferramenta é essa, como se monta e por onde a minha família começa?
+> Você já viu o tamanho do problema e viu que dá para evitar o inventário com os pais no comando de tudo. Ficou a pergunta que eu mais recebi: que ferramenta é essa, como ela se monta e por onde a minha família começa?
 >
-> Hoje eu respondo às três. O tema: **a ferramenta que protege o seu patrimônio de vez.**
+> Hoje eu respondo. O tema: **a ferramenta que protege o patrimônio da sua família de vez.**
 >
-> Vou te mostrar para quem é e para quem não é, as três etapas e os três grupos de família. Pegue o papel com o seu número. Hoje ele vai fazer sentido.
+> Separe o papel em que você anotou o número da sua família e chame quem decide com você. Hoje esse número vai fazer sentido.
 >
-> Às 19h30, no YouTube. O link sai no grupo:
+> Às 19h30, ao vivo no YouTube. Ative o lembrete agora: https://o.guardioesdolegado.com.br/hoje-ultima-noite-e
 
 ## E020 · CPL 3 · 09/12 às 18:30 · Falta 1 hora
 
-**Assunto:** Falta 1 hora para a noite mais importante
-**Pré-cabeçalho:** O nome da ferramenta, as etapas e como começar.
-**Botão:** ENTRAR NO GRUPO E PEGAR O LINK → grupo
+**Assunto:** Falta 1 hora para a última noite
+**Pré-cabeçalho:** Logo no começo, eu digo o nome da ferramenta.
+**Botão:** ASSISTIR NO YOUTUBE → https://o.guardioesdolegado.com.br/falta-1-hora-n3-e
 
-> Falta 1 hora.
+> Falta 1 hora para a terceira e última noite.
 >
-> Hoje você conhece o nome da ferramenta, como ela se monta e como a sua família começa.
+> Logo no começo, eu te digo o nome da ferramenta. Depois disso, eu te mostro para quem ela serve, como ela se monta e por onde a sua família começa.
 >
-> Traga o papel com o seu número e quem decide com você. Se você só puder assistir a uma parte, assista do começo. O link está no grupo:
+> Assista pela TV ou computador, tenha o papel com o número da sua família por perto e esteja com quem decide com você do lado.
+>
+> Às 19h30, ao vivo no YouTube: https://o.guardioesdolegado.com.br/falta-1-hora-n3-e
 
 ## E021 · CPL 3 · 09/12 às 19:30 · Começou
 
 **Assunto:** Começou: a última noite está no ar
 **Pré-cabeçalho:** O nome da ferramenta sai logo no começo.
-**Botão:** ENTRAR NO ENCONTRO → [LINK DO 3º ENCONTRO]
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/comecou-n3-e
 
 > A terceira e última noite começou.
 >
-> Logo nos primeiros minutos eu digo o nome da ferramenta. E depois, como ela se monta e por onde a sua família começa.
+> Logo nos primeiros minutos, eu digo o nome da ferramenta que protege o patrimônio da sua família de vez. Se você chegou hoje, fique tranquilo: eu começo com uma revisão rápida das duas primeiras noites.
 >
-> Entre agora, com o papel do seu número:
+> Pegue o papel com o número da sua família e deixe ao seu lado.
+>
+> Entre agora na live: https://o.guardioesdolegado.com.br/comecou-n3-e
+
+## E039 · CPL 3 · 09/12 às 19:50 · Ainda dá tempo
+
+**Assunto:** Ainda dá tempo: a ferramenta tem nome
+**Pré-cabeçalho:** Holding familiar: o cofre de ontem, agora com nome.
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/ainda-da-tempo-n3-e
+
+> Ainda dá tempo de entrar.
+>
+> Eu acabei de dizer o nome da ferramenta: **holding familiar.** É o cofre que eu mostrei ontem, agora com nome e sobrenome. Ela não vende nada e não presta serviço. Ela só guarda o patrimônio da família.
+>
+> Agora eu estou mostrando para quem ela serve, para quem ela não serve e o que muda para famílias como a sua quando organizam em vida.
+>
+> Entre agora na live: https://o.guardioesdolegado.com.br/ainda-da-tempo-n3-e
+
+## E040 · CPL 3 · 09/12 às 20:15 · Cadê você
+
+**Assunto:** Cadê você, %FIRSTNAME%?
+**Pré-cabeçalho:** Pegue o papel com o número da sua família.
+**Botão:** ENTRAR NA LIVE NO YOUTUBE → https://o.guardioesdolegado.com.br/cade-voce-n3-e
+
+> Ainda estou ao vivo, e guardei um lugar para você.
+>
+> Neste momento eu te peço para pegar o papel com o número da sua família: tudo o que está no seu nome, pelo valor de mercado, multiplicado por 15%. Esse é o custo de não decidir, e ele não vem sozinho. Vem com conta bloqueada, prazo, briga e venda com pressa.
+>
+> Quem deixa para depois não economiza nada. Só passa a conta para os filhos. Em seguida, eu te mostro como a sua família começa.
+>
+> Entre agora na live: https://o.guardioesdolegado.com.br/cade-voce-n3-e
 
 ## E022 · CPL 3 · 09/12 às 20:30 · Abertura da Sessão · só com ordem
 
 **Assunto:** Como a sua família começa, %FIRSTNAME%
-**Pré-cabeçalho:** A Sessão de Viabilidade está aberta.
-**Botão:** QUERO A MINHA SESSÃO → [LINK DA SESSÃO]
-**Observação:** Só com ordem. Preço, escada de quinta a domingo e página da Hotmart a confirmar com o Arthur.
+**Pré-cabeçalho:** A primeira etapa está aberta para a sua família.
+**Botão:** VER AS CONDIÇÕES AO VIVO → https://o.guardioesdolegado.com.br/sessao-aberta-e
+**Observação:** Só com ordem. Preço (R$ 997 / 12x R$ 97,14), prazo até 13/12 23h59 e garantias vêm do roteiro de 24/11 e precisam de confirmação do Arthur. O link leva à live, onde o link oficial está na tela.
 
-> Você viu nas três noites: a etapa mais importante é a primeira. É ela que eu abri agora.
+> Você viu nas três noites: a etapa mais importante é a primeira. É ela que eu abri agora, ao vivo.
 >
-> **A Sessão de Viabilidade** é uma conversa com a sua família, pelo Zoom, de qualquer lugar do país. Olhamos o patrimônio, a família e os desejos, e você sai sabendo se a holding familiar é viável para vocês, qual caminho seguir e quanto custa cada passo. Antes de gastar com a estrutura.
+> **A Sessão de Viabilidade** é uma conversa com a sua família, pelo Zoom, de qualquer lugar do país. Nós olhamos o patrimônio, a família e os desejos, e você sai sabendo se a holding familiar é viável para vocês, qual caminho seguir e quanto custa cada passo, antes de gastar com a estrutura.
 >
-> O valor: R$ 997 à vista ou 12x de R$ 97,14 no cartão. Também por Pix ou boleto, na Hotmart.
+> O valor é R$ 997 à vista ou 12x de R$ 97,14 no cartão. Também dá para pagar por Pix ou boleto, na Hotmart.
 >
 > **Está incluído:** a família inteira pode participar, a lista curta de documentos chega logo depois da compra, e o que você pagou é abatido se a família seguir para a próxima etapa.
 >
-> **Você começa sem risco:** sete dias para cancelar pela própria Hotmart. O valor volta se a equipe não ligar em até 2 dias úteis para marcar a Sessão, e volta também se a holding não for viável para a sua família.
+> **Você começa sem risco:** você tem sete dias para cancelar pela própria Hotmart. O valor volta se a equipe não ligar em até 2 dias úteis para marcar a Sessão, e volta também se a holding não for viável para a sua família.
 >
-> O carrinho fica aberto até domingo, 13/12, às 23h59. Pegue o papel com o seu número e compare. O patrimônio espera. A vida não espera.
+> As condições valem até domingo, 13/12, às 23h59. Veja o link oficial na tela da live: https://o.guardioesdolegado.com.br/sessao-aberta-e

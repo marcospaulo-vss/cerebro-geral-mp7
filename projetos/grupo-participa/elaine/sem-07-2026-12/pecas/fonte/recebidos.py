@@ -4,7 +4,12 @@ Uso: python3 -I recebidos.py <api-NN | email-NN> "<tema>" [--planilha] [--campan
 import calendar, csv, datetime, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
 TAG, LEADS, MENS = 'sem-07-2026-12', '1KV_yHcwpNgvRlCgPFVcIy6TDxj0YBCSOX0_Isq-nDAQ', '1iUl1EgFvVJnixnumHY-LAuVMpIw14AAPuywtOnFkVYE'
 # código do disparo → ID DA PEÇA (coluna Y): cadastrar aqui a cada disparo novo
-ID = {'api-50': 'A001', 'api-51': 'A002', 'api-52': 'A003', 'api-15': 'A015', 'api-16': 'A016', 'api-17': 'A017', 'email-17': 'E002', 'email-18': 'E031', 'email-19': 'E032', 'api-53': 'A004', 'api-18': 'A018', 'email-20': 'E003', 'api-54': 'A005', 'api-55': 'A006', 'api-19': 'A019', 'api-20': 'A020', 'api-21': 'A057', 'email-21': 'E004', 'email-22': 'E033', 'email-23': 'E034'}
+ID = {'api-50': 'A001', 'api-51': 'A002', 'api-52': 'A003', 'api-15': 'A015', 'api-16': 'A016', 'api-17': 'A017', 'email-17': 'E002', 'email-18': 'E031', 'email-19': 'E032', 'api-53': 'A004', 'api-18': 'A018', 'email-20': 'E003', 'api-54': 'A005', 'api-55': 'A006', 'api-19': 'A019', 'api-20': 'A020', 'api-21': 'A057', 'email-21': 'E004', 'email-22': 'E033', 'email-23': 'E034', 'api-56': 'A063', 'api-57': 'A064', 'api-58': 'A065'}
+ID.update({'api-62': 'A031', 'email-49': 'E013'})
+ID.update({'api-63': 'A032', 'api-64': 'A033', 'api-65': 'A034', 'api-66': 'A035', 'email-50': 'E014', 'email-51': 'E015'})  # 1ª noite, 07/12
+ID.update({'api-67': 'A037', 'api-68': 'A038', 'api-69': 'A039', 'api-70': 'A040', 'email-53': 'E017', 'email-54': 'E018', 'email-55': 'E037', 'email-56': 'E038'})  # 2ª noite, 08/12
+ID.update({'api-59': 'F3-API', 'email-46': 'E092', 'api-60': 'F2-API', 'api-61': 'F1-API'})  # faltam 3, 2 e 1 (04/12)
+ID.update({'api-71': 'A041', 'api-72': 'A042', 'api-73': 'A043', 'api-74': 'A044', 'api-76': 'A047', 'api-77': 'A048', 'api-78': 'A049', 'api-79': 'A050', 'api-80': 'A050b', 'api-81': 'D5-A1', 'api-82': 'D5-A2', 'api-83': 'D5-A3', 'email-66': 'E055', 'email-67': 'E056', 'email-68': 'E057'})  # 3ª noite, Dia 4 e Dia 5
 TESTE = re.sub(r'\D', '', open(os.path.expanduser('~/.config/infobip/teste_1203')).read()); OUT = os.path.expanduser('~/Downloads/sem-07-recebidos'); cod, tema = sys.argv[1:3]
 assert re.fullmatch(r'(api|email)-\d\d', cod), 'código: api-NN ou email-NN'
 def get(u, h): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=90))

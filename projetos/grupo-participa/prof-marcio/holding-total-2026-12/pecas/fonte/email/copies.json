@@ -1,0 +1,893 @@
+{
+ "mt01_b01": {
+  "msg": "mt01",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "O método você já tem. Falta o primeiro cliente",
+  "pre": "Uma conta simples sobre um cliente com três imóveis",
+  "texto": "Oi, [NOME].\n\nUma pergunta direta: desde que você entrou no Método Perfeito, quantas conversas sobre holding você puxou com cliente da sua carteira? Se a resposta é nenhuma, esse e-mail é para você. O método você já tem. Hoje eu quero te mostrar, com uma conta simples, por que o primeiro cliente está mais perto do que parece.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b02": {
+  "msg": "mt01",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "Quantos clientes seus têm imóvel na pessoa física?",
+  "pre": "Uma conta simples que mostra o tamanho dessa conversa",
+  "texto": "Oi, [NOME].\n\nVocê chegou perto de entrar no Método Perfeito, então sei que holding é um assunto que te interessa. Antes de qualquer outra coisa, quero te mostrar com uma conta simples por que esse assunto vale tanto para o seu cliente.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b03": {
+  "msg": "mt01",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "Uma pergunta antes do ano acabar",
+  "pre": "Quantos clientes seus ainda não ouviram você falar de holding?",
+  "texto": "Oi, [NOME].\n\nUma pergunta antes do ano acabar: quantos clientes da sua carteira têm imóvel em nome da pessoa física e ainda não ouviram você falar de holding? Antes de responder, faz uma conta comigo.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b04": {
+  "msg": "mt01",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "Uma pergunta para começar 2027",
+  "pre": "Cada cliente com imóvel na pessoa física é uma holding que ainda não foi feita",
+  "texto": "Oi, [NOME].\n\nVocê tem o ano de 2027 inteiro de Time Holding Brasil pela frente. Então quero começar com uma conta simples, que mostra por que o seu próximo cliente de holding pode sair da sua agenda de hoje.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b05": {
+  "msg": "mt01",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "Uma conta sobre o cliente com imóvel na pessoa física",
+  "pre": "Você esteve comigo no movimento do Método Perfeito",
+  "texto": "Oi, [NOME].\n\nVocê esteve comigo no movimento do Método Perfeito, quando eu falei de holding para quem atende cliente com patrimônio. Hoje eu quero continuar daquele ponto com uma conta simples.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b06": {
+  "msg": "mt01",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "Você quis ir além do Método Perfeito",
+  "pre": "Então começo por uma conta que vale dinheiro",
+  "texto": "Oi, [NOME].\n\nDepois do nosso encontro, onde eu te apresentei o Método Perfeito, você mostrou interesse em ir além do conteúdo. Então vou direto a uma conta que vale dinheiro.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b07": {
+  "msg": "mt01",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "Uma pergunta que vale dinheiro",
+  "pre": "Você esteve comigo no movimento do Método Perfeito",
+  "texto": "Oi, [NOME].\n\nVocê esteve comigo no movimento do Método Perfeito. Hoje eu quero retomar a nossa conversa com uma conta que vale dinheiro.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b09": {
+  "msg": "mt01",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "Uma pergunta para quem já passou pelo Time",
+  "pre": "Cada cliente com imóvel na pessoa física é uma holding que ainda não foi feita",
+  "texto": "Oi, [NOME].\n\nVocê já passou pelo Time Holding Brasil, então não vou te explicar o que é holding. Vou te mostrar uma conta que eu faço com quem já sabe a técnica e ainda não está atendendo como poderia.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b10": {
+  "msg": "mt01",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "Quantos clientes seus têm imóvel na pessoa física?",
+  "pre": "Você chegou perto de começar. Começa por aqui",
+  "texto": "Oi, [NOME].\n\nVocê chegou perto de entrar no Acelera, então sei que você quer começar a atuar com holding. Antes de qualquer coisa, faz uma conta comigo.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b11": {
+  "msg": "mt01",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "Uma pergunta que vale dinheiro",
+  "pre": "Quantos clientes seus têm imóvel na pessoa física?",
+  "texto": "Oi, [NOME].\n\nMuita gente que passou pelo Curso Nacional de Formação em Holding Familiar ainda não deu o primeiro passo para atuar nessa área. Se esse é o seu caso, faz uma conta comigo.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt01_b12": {
+  "msg": "mt01",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "Você se inscreveu no Curso Nacional. Uma pergunta",
+  "pre": "Quantos clientes seus têm imóvel na pessoa física?",
+  "texto": "Oi, [NOME].\n\nVocê se inscreveu no Curso Nacional de Formação em Holding Familiar, então sei que o assunto te interessa. Hoje eu quero te mostrar, com uma conta simples, por que ele vale tanto.\n\nImagine um cliente com três imóveis em nome da pessoa física: o apartamento onde mora, uma sala comercial alugada e um terreno. Somando tudo, vamos dizer R$ 2 milhões. Nada de fortuna. É o cliente comum de quem advoga ou faz contabilidade há alguns anos.\n\nAgora a parte em que ninguém gosta de pensar. Se esse cliente falta, os imóveis vão para inventário. Só para a conta, vamos supor que, entre imposto, custas e honorários, o inventário consuma 10% do patrimônio. Esse percentual muda de estado para estado e de caso para caso, mas serve como ordem de grandeza. São R$ 200 mil que a família precisa ter em caixa, muitas vezes antes de conseguir vender qualquer imóvel. E enquanto isso não se resolve, fica tudo parado.\n\nA maioria das famílias não tem esse dinheiro sobrando. Então vende imóvel com pressa, abaixo do preço, ou passa anos esperando.\n\nEsse cliente não precisa de um especialista que ele nunca viu. Precisa de alguém de confiança que puxe o assunto antes. Essa pessoa pode ser você.\n\nGravei um vídeo mostrando como começar essa conversa com a lista de contatos que você já tem no celular, sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b01": {
+  "msg": "mt02",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nQuando converso com aluno que ainda não implementou, quase sempre escuto a mesma coisa: 'eu sei fazer, só não sei como começar a conversa'. Não é falta de conhecimento. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b02": {
+  "msg": "mt02",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nQuem para antes de entrar numa formação de holding costuma ter a mesma dúvida: 'será que eu vou conseguir cliente?'. Cliente você já tem. O que falta é saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b03": {
+  "msg": "mt02",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nNo Time, a pergunta que mais aparece é: 'como eu começo a conversa sem parecer que estou empurrando serviço?'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b04": {
+  "msg": "mt02",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nNo Time, a pergunta que mais aparece é: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b05": {
+  "msg": "mt02",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nQuem esteve comigo no movimento do Método Perfeito e ainda não começou costuma travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b06": {
+  "msg": "mt02",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nQuem quer ir além costuma travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b07": {
+  "msg": "mt02",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nDepois de um conteúdo bom, é comum a pessoa gostar e travar no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b09": {
+  "msg": "mt02",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nMuita gente que passou pelo Time me diz a mesma coisa: 'eu sei fazer holding, mas não consigo puxar o assunto com o cliente'. O problema nunca foi conhecimento. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b10": {
+  "msg": "mt02",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nQuem chega perto de começar e para costuma ter a mesma dúvida: 'e se eu não conseguir o primeiro cliente?'. Cliente você já tem. O que falta é saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b11": {
+  "msg": "mt02",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nDesde o Curso Nacional, a frase que eu mais escuto é: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt02_b12": {
+  "msg": "mt02",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "O que trava não é falta de cliente",
+  "pre": "É não saber a primeira frase",
+  "texto": "Oi, [NOME].\n\nMuita gente se inscreve no Curso Nacional e para no mesmo ponto: 'eu até tenho cliente com imóvel, mas não sei como puxar o assunto'. O problema nunca foi falta de cliente. É não saber a primeira frase.\n\nA maioria tenta abrir a conversa pelo produto: 'você já pensou em fazer uma holding?'. O cliente ouve isso como oferta, agradece e responde 'depois a gente vê'. E a conversa morre ali.\n\nPensa no seu médico de confiança. Ele não começa a consulta oferecendo um exame. Ele pergunta como você está. O exame vem depois, quando você mesmo percebe que precisa.\n\nCom holding é igual. A primeira frase que funciona não fala de holding. Fala da família do cliente, do que ele construiu e do que ele quer que aconteça com isso. Quando ele responde, o assunto já está na mesa, e foi ele quem colocou.\n\nNo vídeo eu mostro a frase que eu uso e como mandar para a sua lista de contatos sem parecer que está vendendo nada.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b01": {
+  "msg": "mt03",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nO Método Perfeito já te ensinou a fazer a holding. Hoje eu quero te mostrar onde está o cliente.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b02": {
+  "msg": "mt03",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b03": {
+  "msg": "mt03",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu próximo cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b04": {
+  "msg": "mt03",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu próximo cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b05": {
+  "msg": "mt03",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b06": {
+  "msg": "mt03",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b07": {
+  "msg": "mt03",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b09": {
+  "msg": "mt03",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b10": {
+  "msg": "mt03",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b11": {
+  "msg": "mt03",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt03_b12": {
+  "msg": "mt03",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "Faz essa conta comigo",
+  "pre": "400 contatos, 20 famílias e uma primeira conversa",
+  "texto": "Oi, [NOME].\n\nHoje de manhã eu falei da primeira frase. Agora eu quero te mostrar para quem mandar essa frase.\n\nPega a lista de contatos do seu celular. Vamos supor, só para a conta, 400 nomes. Tira família, fornecedor e gente que você nem lembra quem é. Sobra quem é ou já foi cliente e quem te conhece pelo seu trabalho.\n\nAgora imagina que, desses 400, só 1 em cada 20 tenha imóvel em nome da pessoa física e filhos. São 20 famílias.\n\nCada uma delas é um trabalho de holding. O honorário de uma holding familiar fica em [VALOR MÉDIO DE HONORÁRIO], a combinar com cada cliente conforme o patrimônio e a complexidade do caso.\n\nNão estou dizendo que as 20 vão fechar. Nem metade. A conta não é promessa de nada. Ela serve para mostrar onde está o seu primeiro cliente: não está no anúncio, nem na indicação de um desconhecido. Está numa lista que você já tem e ainda não olhou com esse olhar.\n\nNão é cliente novo. É cliente que você já tem e ainda não ouviu você falar de holding.\n\nNo vídeo eu mostro como começar por essa lista, com a primeira mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b01": {
+  "msg": "mt04",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b02": {
+  "msg": "mt04",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b03": {
+  "msg": "mt04",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o próximo cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b04": {
+  "msg": "mt04",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o próximo cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b05": {
+  "msg": "mt04",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b06": {
+  "msg": "mt04",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b07": {
+  "msg": "mt04",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b09": {
+  "msg": "mt04",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b10": {
+  "msg": "mt04",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b11": {
+  "msg": "mt04",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt04_b12": {
+  "msg": "mt04",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "2027 vai trazer o cliente até você",
+  "pre": "Ele vai lembrar de você ou de outro profissional?",
+  "texto": "Oi, [NOME].\n\n2027 vai trazer o cliente até você.\n\nCom as mudanças no ITCMD, o imposto sobre herança e doação, muita família vai começar a perguntar sobre planejamento patrimonial. Vai ler uma notícia num domingo à noite e, na segunda de manhã, mandar mensagem para alguém: 'isso me afeta?'.\n\nA pergunta que importa é para quem ele vai mandar essa mensagem.\n\nQuem já puxou o assunto antes vira a referência natural. O cliente lembra: 'o meu advogado (ou o meu contador) já tinha comentado disso comigo'. Quem espera o cliente perguntar vai disputar atenção com todo mundo que resolveu falar de holding ao mesmo tempo.\n\nE não precisa esperar janeiro. A família que vai perguntar em 2027 já está pensando nisso agora.\n\nNo vídeo eu mostro como captar o primeiro cliente de holding com a lista de contatos que você já tem no WhatsApp. Quem sai na frente é quem puxa o assunto primeiro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b01": {
+  "msg": "mt05",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso sem custo",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula. E tem o Congresso do Time Holding Brasil, de 11 a 13/12: como você já se relaciona com os membros do Time, você tem as mesmas regalias deles e participa sem custo, se inscrevendo até 10/12. Você está convidado para as duas coisas. É no Zoom e a sala tem limite: quem não confirma pode perder o lugar para outro.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b02": {
+  "msg": "mt05",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso sem custo",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula. E tem o Congresso do Time Holding Brasil, de 11 a 13/12: como você já se relaciona com os membros do Time, você tem as mesmas regalias deles e participa sem custo, se inscrevendo até 10/12. Você está convidado para as duas coisas. É no Zoom e a sala tem limite: quem não confirma pode perder o lugar para outro.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b03": {
+  "msg": "mt05",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o seu lugar no Congresso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o próximo cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nPara você, a matrícula é isenta se você entrar até 10/12. E tem mais uma coisa que é sua: o Congresso do Time Holding Brasil, de 11 a 13/12, sem custo para você, desde que confirme presença até 10/12. É no Zoom e a sala tem limite: quem não confirma pode perder o lugar para outro.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b04": {
+  "msg": "mt05",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o seu lugar no Congresso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o próximo cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nPara você, a matrícula é isenta se você entrar até 10/12. E tem mais uma coisa que é sua: o Congresso do Time Holding Brasil, de 11 a 13/12, sem custo para você, desde que confirme presença até 10/12. É no Zoom e a sala tem limite: quem não confirma pode perder o lugar para outro.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b05": {
+  "msg": "mt05",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso de R$ 997 incluso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula e ainda participa do Congresso do Time Holding Brasil, de 11 a 13/12. É um Congresso de R$ 997, incluso para quem entra no prazo.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b06": {
+  "msg": "mt05",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso de R$ 997 incluso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula e ainda participa do Congresso do Time Holding Brasil, de 11 a 13/12. É um Congresso de R$ 997, incluso para quem entra no prazo.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b07": {
+  "msg": "mt05",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso de R$ 997 incluso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula e ainda participa do Congresso do Time Holding Brasil, de 11 a 13/12. É um Congresso de R$ 997, incluso para quem entra no prazo.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b09": {
+  "msg": "mt05",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o seu lugar no Congresso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nPara você, a matrícula é isenta se você entrar até 10/12. E tem mais uma coisa que é sua: o Congresso do Time Holding Brasil, de 11 a 13/12, sem custo para você, desde que confirme presença até 10/12. É no Zoom e a sala tem limite: quem não confirma pode perder o lugar para outro.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b10": {
+  "msg": "mt05",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso sem custo",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula. E tem o Congresso do Time Holding Brasil, de 11 a 13/12: como você já se relaciona com os membros do Time, você tem as mesmas regalias deles e participa sem custo, se inscrevendo até 10/12. Você está convidado para as duas coisas. É no Zoom e a sala tem limite: quem não confirma pode perder o lugar para outro.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b11": {
+  "msg": "mt05",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso de R$ 997 incluso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula e ainda participa do Congresso do Time Holding Brasil, de 11 a 13/12. É um Congresso de R$ 997, incluso para quem entra no prazo.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt05_b12": {
+  "msg": "mt05",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "A última turma do ano",
+  "pre": "Matrícula isenta até 10/12 e o Congresso de R$ 997 incluso",
+  "texto": "Oi, [NOME].\n\nAgora eu posso te contar.\n\nDe 18 a 20/12 eu faço a última turma do Holding Total deste ano, online. São três dias focados no que trava a maioria: captar e atender o primeiro cliente de holding, com método. Holding Familiar é método, não é improviso.\n\nQuem entra até 10/12 não paga a matrícula e ainda participa do Congresso do Time Holding Brasil, de 11 a 13/12. É um Congresso de R$ 997, incluso para quem entra no prazo.\n\nPor que eu estou te contando isso só agora, e não no começo da semana? Porque eu queria que você visse primeiro a técnica da lista de contatos. Ela vale por si só, entrando ou não na turma. Se depois de ver você sentir que quer ir mais fundo, a turma é o próximo passo.\n\nExplico tudo na conversa, logo depois do vídeo da lista de contatos: como funciona a turma, as condições e o link.\n\nFaça 2027 ser um ano diferente de 2026.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b01": {
+  "msg": "mt06",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "'Ainda não me sinto pronto'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Eu ainda não me sinto pronto para atender um cliente de holding.'\n\nEscuto isso de aluno o tempo todo, e vou responder com sinceridade: ninguém se sente pronto antes do primeiro.\n\nPensa em quando você tirou a carteira de motorista. Você não se sentia pronto para pegar a estrada. Ficou pronto dirigindo, primeiro no quarteirão, depois na avenida.\n\nCom holding é igual. Você não precisa saber tudo para marcar a primeira reunião. Precisa saber puxar o assunto e ouvir o cliente. O resto o Método Perfeito já te deu, e o que faltar você estuda com o caso na mão, que é quando a gente aprende de verdade.\n\nO primeiro passo é pequeno: uma mensagem para uma pessoa da sua lista. É isso que eu mostro no vídeo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b02": {
+  "msg": "mt06",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "'Não sei se é o momento'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Não sei se é o momento de investir nisso.'\n\nFaz sentido pensar assim. Investir em formação sem saber se vai ter cliente para atender dá insegurança mesmo.\n\nMas repara que a dúvida não é sobre holding. É sobre cliente. E a pergunta que eu faria é outra: você tem cliente para isso? Volta na conta que eu te mostrei na quinta. Se na sua lista existe uma família com imóveis em nome da pessoa física, a resposta provavelmente é sim, e ela já está na sua agenda.\n\nEntão a ordem certa é: primeiro testa a técnica com a sua lista. Manda a primeira mensagem. Vê como o cliente responde. Depois você decide qualquer coisa com informação na mão, e não no escuro.\n\nAntes de decidir, assiste o vídeo e testa a técnica com uma pessoa só.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b03": {
+  "msg": "mt06",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "'Dezembro é mês parado'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Dezembro é mês parado, deixo para janeiro.'\n\nEu penso o contrário. Dezembro é o mês em que a família se reúne. É no almoço de domingo e na mesa de Natal que o assunto aparece: quem fica com a casa da praia, o que acontece com a empresa do pai, por que um irmão decide tudo sozinho.\n\nEsse é o momento em que o seu cliente está pensando em patrimônio sem você precisar provocar. Uma mensagem bem colocada agora chega na hora certa. A mesma mensagem em fevereiro chega quando ele já voltou para a correria.\n\nE tem mais: quem manda a primeira mensagem em dezembro começa 2027 com reunião marcada, em vez de começar o ano procurando cliente.\n\nNo vídeo eu mostro qual mensagem mandar.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b04": {
+  "msg": "mt06",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "'Já estou no Time'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Já estou no Time Holding Brasil, não preciso de mais nada.'\n\nFico feliz de ter você no Time. Mas são coisas diferentes, e vale explicar com sinceridade.\n\nO Time te acompanha ao longo do ano: é onde você tira dúvida, troca caso e se atualiza. É como a academia que você frequenta toda semana.\n\nA imersão é outra coisa. São três dias focados em uma coisa só: captar e atender o cliente de holding. É o treino intensivo. Uma não substitui a outra, uma soma com a outra.\n\nE você não precisa decidir nada agora para começar. A primeira técnica já está no vídeo da conversa, e dá para aplicar hoje com a sua lista de contatos.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b05": {
+  "msg": "mt06",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "'Holding é muito técnico'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Holding é muito técnico, não é para mim.'\n\nVou responder com sinceridade: a parte técnica se aprende. Contrato social, integralização, acordo de sócios, tudo isso tem método, e método se estuda.\n\nO que trava a maioria não é a técnica. É a primeira conversa com o cliente. Tem muita gente que sabe montar uma holding e nunca fechou uma, porque não sabe como chegar no assunto.\n\nO contrário também acontece: gente que começou sabendo pouco da parte técnica, mas soube conversar, marcou a reunião e estudou com o caso na mão.\n\nHolding Familiar é método, não é improviso. E o método começa pela conversa. Essa eu te mostro no vídeo, em poucos minutos.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b06": {
+  "msg": "mt06",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "'Preciso de alguém olhando o meu caso'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Preciso de alguém olhando o meu caso de perto.'\n\nEu entendo. Você mostrou interesse em ir além do conteúdo, e acompanhamento faz diferença mesmo.\n\nMas deixa eu te fazer uma pergunta sincera: acompanhamento de quê? Para alguém olhar o seu caso, você precisa ter um caso. Um cliente na mesa, uma família, um patrimônio para organizar.\n\nSem isso, qualquer acompanhamento vira teoria. Com isso, cada conversa vale muito mais, porque é sobre um problema real.\n\nEntão o primeiro passo é conseguir a primeira reunião com quem já está na sua agenda. O vídeo começa exatamente por aí.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b07": {
+  "msg": "mt06",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "'Não tenho tempo agora'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Não tenho tempo para começar uma área nova agora.'\n\nEu sei como é a rotina. Prazo, cliente ligando, fechamento de mês. Ninguém está com tempo sobrando.\n\nMas repara no que eu estou propondo. Não é largar o que você faz. Não é montar um escritório novo. É mandar uma mensagem bem escrita para uma pessoa que já te conhece. Isso cabe no intervalo do almoço.\n\nA holding não começa com uma área nova. Começa com uma conversa com um cliente que já é seu. Se ela andar, você organiza o tempo em volta dela. Se não andar, você gastou cinco minutos.\n\nA técnica do vídeo não pede tempo que você não tem. Pede a sua lista de contatos e uma mensagem bem escrita. Assiste e testa com um cliente só.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b09": {
+  "msg": "mt06",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "'Já tentei e não deu certo'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Já tentei e não deu certo.'\n\nVou responder com sinceridade, porque essa frase merece respeito. Se você saiu do Time sem o primeiro cliente, quase sempre o ponto que faltou não foi a técnica. Você sabe montar a holding.\n\nO que costuma faltar é a abordagem. A pessoa oferece holding para quem não estava pensando nisso, ouve 'depois a gente vê' e conclui que não tem mercado.\n\nTem. O que não tinha era a primeira frase certa.\n\nTentar de novo do mesmo jeito tende a dar no mesmo lugar. Tentar de outro jeito, começando pela família do cliente e não pelo produto, é outra conversa.\n\nO vídeo é sobre isso: a primeira conversa, com quem já está na sua agenda.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b10": {
+  "msg": "mt06",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "'Vou esperar o ano virar'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Vou esperar o ano virar para decidir.'\n\nFaz sentido querer começar o ano organizado. Mas repara numa coisa: o cliente que vai procurar holding em 2027 não vai esperar você decidir. Ele já está na sua agenda hoje e vai mandar a pergunta para quem estiver mais presente.\n\nQuem espera 2027 começar para se mexer chega em março ainda arrumando a casa. Quem começa em dezembro entra em janeiro com conversa andando.\n\nE o primeiro passo não pede uma decisão grande. Pede uma mensagem.\n\nAssiste o vídeo e manda a primeira mensagem ainda em dezembro.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b11": {
+  "msg": "mt06",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "'Ainda não me sinto seguro'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Fiz o curso, mas ainda não me sinto seguro para atender.'\n\nVou ser sincero com você: a segurança vem do primeiro atendimento, não do próximo curso.\n\nTem gente que faz três, quatro formações esperando se sentir pronta. E a sensação não vem, porque ela não nasce do estudo. Nasce de sentar com um cliente, ouvir a história da família dele e perceber que você sabe o que perguntar.\n\nPensa no primeiro cliente que você atendeu na sua área. Você sabia tudo? Ninguém sabe. Você foi, fez com cuidado e aprendeu fazendo.\n\nCom holding é igual. E o primeiro atendimento começa com uma mensagem. Te mostro qual no vídeo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt06_b12": {
+  "msg": "mt06",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "'Nem terminei o curso'",
+  "pre": "Vou responder isso com sinceridade",
+  "texto": "Oi, [NOME].\n\n'Nem terminei o curso, não estou pronto.'\n\nVou responder com sinceridade: você não precisa terminar tudo para ter a primeira conversa.\n\nA primeira conversa com um cliente não é uma reunião técnica. É ouvir. Perguntar como está a família, o que ele construiu, o que ele quer que aconteça com isso. Você já sabe fazer isso hoje.\n\nA parte técnica entra depois, e você estuda com o caso na mão, que é quando a gente aprende de verdade. Uma coisa é ler sobre acordo de sócios. Outra é ler pensando na família que você atendeu ontem.\n\nVocê só precisa saber puxar o assunto com quem já confia em você. O vídeo começa por aí.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b01": {
+  "msg": "mt07",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b02": {
+  "msg": "mt07",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b03": {
+  "msg": "mt07",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b04": {
+  "msg": "mt07",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b05": {
+  "msg": "mt07",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b06": {
+  "msg": "mt07",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b07": {
+  "msg": "mt07",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b09": {
+  "msg": "mt07",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b10": {
+  "msg": "mt07",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b11": {
+  "msg": "mt07",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt07_b12": {
+  "msg": "mt07",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "Não teve segredo",
+  "pre": "Teve a primeira frase certa",
+  "texto": "Oi, [NOME].\n\nHoje eu quero te contar um caso.\n\n[CASO REAL A CONFIRMAR: nome e profissão do aluno] tinha [CASO REAL A CONFIRMAR: a situação antes, por exemplo carteira com clientes de imóvel e nenhuma holding feita].\n\nO que mudou não foi um curso novo nem um anúncio. A primeira reunião de holding dele saiu de [CASO REAL A CONFIRMAR: como saiu, de preferência pela lista de contatos].\n\n[CASO REAL A CONFIRMAR: o que aconteceu depois da primeira reunião, sem valor de honorário e sem promessa de resultado]\n\nO que eu tiro desse caso é simples: não teve segredo. Teve a primeira frase certa, mandada para a pessoa certa.\n\nEu conto essa história porque ele não tinha nada de diferente de você. Tinha uma lista de contatos, um cliente que confiava nele e a decisão de mandar a primeira mensagem.\n\nTe mostro qual é essa frase no vídeo da conversa.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b01": {
+  "msg": "mt08",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b02": {
+  "msg": "mt08",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b03": {
+  "msg": "mt08",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu próximo cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b04": {
+  "msg": "mt08",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu próximo cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b05": {
+  "msg": "mt08",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b06": {
+  "msg": "mt08",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b07": {
+  "msg": "mt08",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b09": {
+  "msg": "mt08",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b10": {
+  "msg": "mt08",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b11": {
+  "msg": "mt08",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt08_b12": {
+  "msg": "mt08",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "Pensa em um cliente seu",
+  "pre": "Um só. Esse é o primeiro",
+  "texto": "Oi, [NOME].\n\nPensa agora em um cliente seu. Um só.\n\nAquele que tem imóvel, tem filhos e nunca falou com você sobre o que acontece com esse patrimônio depois. Talvez ele tenha comentado de passagem que o pai deixou um terreno e os irmãos ainda não resolveram. Talvez ele tenha uma empresa e o filho já trabalhe com ele.\n\nVocê sabe o nome dele. Já apareceu na sua cabeça.\n\nEsse é o seu primeiro cliente de holding.\n\nAgora imagina mandar uma mensagem para ele amanhã de manhã. Sem oferecer nada. Só perguntando, do jeito certo, como ele está pensando o futuro da família. Ele responde, vocês marcam um café, e a conversa sobre holding começa porque ele quis.\n\nNa conversa eu te mostro a mensagem que eu mandaria para ele hoje e como a turma de 18 a 20/12 entra nisso, para quem quiser ir mais fundo.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b01": {
+  "msg": "mt09",
+  "base": "01",
+  "publico": "Alunos · Método Perfeito (sem implementação)",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nA sua inscrição sem custo no Congresso do Time Holding Brasil, de 11 a 13/12. A sala do Zoom tem limite.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b02": {
+  "msg": "mt09",
+  "base": "02",
+  "publico": "Pré-checkout · Método Perfeito",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nA sua inscrição sem custo no Congresso do Time Holding Brasil, de 11 a 13/12. A sala do Zoom tem limite.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b03": {
+  "msg": "mt09",
+  "base": "03",
+  "publico": "Alunos · THB (vencem até 31/12)",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nA confirmação da sua presença no Congresso do Time Holding Brasil, de 11 a 13/12, sem custo para você. A sala do Zoom tem limite.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b04": {
+  "msg": "mt09",
+  "base": "04",
+  "publico": "Alunos · THB (vencem em 2027)",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nA confirmação da sua presença no Congresso do Time Holding Brasil, de 11 a 13/12, sem custo para você. A sala do Zoom tem limite.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b05": {
+  "msg": "mt09",
+  "base": "05",
+  "publico": "Leads · Black C2 isca",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nO Congresso do Time Holding Brasil, de 11 a 13/12, um Congresso de R$ 997, incluso para quem entra no prazo.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b06": {
+  "msg": "mt09",
+  "base": "06",
+  "publico": "Leads · Black C2 consultoria",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nO Congresso do Time Holding Brasil, de 11 a 13/12, um Congresso de R$ 997, incluso para quem entra no prazo.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b07": {
+  "msg": "mt09",
+  "base": "07",
+  "publico": "Leads · Black C3",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nO Congresso do Time Holding Brasil, de 11 a 13/12, um Congresso de R$ 997, incluso para quem entra no prazo.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b09": {
+  "msg": "mt09",
+  "base": "09",
+  "publico": "Ex-alunos · THB",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nA confirmação da sua presença no Congresso do Time Holding Brasil, de 11 a 13/12, sem custo para você. A sala do Zoom tem limite.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b10": {
+  "msg": "mt09",
+  "base": "10",
+  "publico": "Pré-checkout · Acelera",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nA sua inscrição sem custo no Congresso do Time Holding Brasil, de 11 a 13/12. A sala do Zoom tem limite.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b11": {
+  "msg": "mt09",
+  "base": "11",
+  "publico": "MQL · Curso Nacional",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nO Congresso do Time Holding Brasil, de 11 a 13/12, um Congresso de R$ 997, incluso para quem entra no prazo.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ },
+ "mt09_b12": {
+  "msg": "mt09",
+  "base": "12",
+  "publico": "Leads · Curso Nacional (sem MQL)",
+  "status": "APROVADA",
+  "assunto": "Último lembrete: 10/12",
+  "pre": "A turma de 18 a 20/12 é a última do ano",
+  "texto": "Oi, [NOME].\n\nÚltimo lembrete desta semana, e eu vou ser breve.\n\nO que vale até 10/12:\n\nA isenção da matrícula do Holding Total, para a turma online de 18 a 20/12, a última do ano.\n\nO Congresso do Time Holding Brasil, de 11 a 13/12, um Congresso de R$ 997, incluso para quem entra no prazo.\n\nSe nesta semana você fez a conta da sua lista, pensou naquele cliente e ainda não mandou a mensagem, começa pelo vídeo da conversa. Ele é curto e já te dá a primeira técnica. Entrando ou não na turma, ela é sua.\n\nSe você quer fazer 2027 ser um ano diferente de 2026, o primeiro passo cabe em uma mensagem.\n\nAssiste aqui: https://r.holdingtotal.com.br/chat-email-mt01\n\nForte abraço,\nProf. Marcio"
+ }
+}
