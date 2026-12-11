@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "unnichat-mp7": {
+      "type": "http",
+      "url": "https://mcp.unnichat.app/mcp",
+      "oauth": {
+        "clientId": "mcp_client_v_pLJUxQyfqpcYgDz8-5Yq_B",
+        "callbackPort": 3118
+      }
+    }
+  }
+}
