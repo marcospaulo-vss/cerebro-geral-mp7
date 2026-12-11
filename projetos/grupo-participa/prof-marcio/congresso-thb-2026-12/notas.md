@@ -173,3 +173,5 @@ Feito em outra sessão do Claude Code, que não deixou registro.
 - Nome dos 2 grupos trocado para "Congresso Online 15 a 17/01 · Time Holding Brasil #1 e #2" (o SendFlow põe o número sozinho). Descrição não mexida.
 - E-mail: campanha 4268 (7.852 contatos, 15h30) PARADA pelo AC com 0 envios. Todas as 5 campanhas de 11/12 até aqui pararam igual (4257 HT34, 4263, 4266 e 4267 do Seminário), depois de ~658 mil envios em dezembro. Causa provável, não confirmada: cota mensal do plano (75 mil contatos). Não recriar antes de resolver a cota.
 - Planilha: API 18, E-MAIL 17 (NÃO ENVIADO), GRUPO 7 a 9, NOTAS 36.
+
+- 16h: descrição dos 2 grupos trocada para "NOVAS DATAS: 15, 16 e 17 de janeiro de 2027" (saiu o parágrafo com [CONTATO] sem preencher). Ordem dele: não enviar mais e-mail, o limite do ActiveCampaign foi atingido. Planilha: GRUPO 10, NOTAS 37.
