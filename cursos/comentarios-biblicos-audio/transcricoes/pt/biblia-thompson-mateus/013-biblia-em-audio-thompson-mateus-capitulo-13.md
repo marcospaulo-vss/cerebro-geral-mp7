@@ -1,0 +1,37 @@
+---
+tipo: transcricao
+atualizado: 2026-11-10
+obra: "Bíblia Thompson · Mateus"
+autor: "Bíblia Thompson"
+lingua: pt
+ordem: 13
+canal: "Fernanda Reis: Essência"
+video: https://www.youtube.com/watch?v=jPm7tZ5fRAQ
+duracao: 11:15
+palavras: 1217
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Bíblia em Áudio - Thompson - Mateus: Capítulo 13
+
+> Bíblia Thompson · Mateus, leitura do canal Fernanda Reis: Essência. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=jPm7tZ5fRAQ)
+
+**[00:00](https://youtu.be/jPm7tZ5fRAQ?t=0)** em Mateus Capítulo 13 e a parábola do semeador naquele mesmo dia Jesus saiu de casa e assentou-se à beira-mar a juntaram-se grandes Multidões ao seu redor por isso entrou num barco e assentou enquanto toda a multidão estava em pé na praia e falou-lhe de muitas coisas por meio de parábolas dizendo Tá certo semeador saiu a Semear bom e quando semeava uma parte da semente caiu à Beira do Caminho e vieram as aves EA comeram outra parte caiu em terreno pedregoso onde não havia Terra bastante e logo nasceu porque a terra não era profunda mas saindo o Sol queimou-se e secou-se porque não tinha raiz outra parte caiu entre espinhos e os espinhos cresceram EA sufocaram outra caiu em Boa Terra e deu fruto com a
+
+**[01:20](https://youtu.be/jPm7tZ5fRAQ?t=80)** semente produzindo a cem outro a sessenta e ainda outra a 30 por um Quem tem ouvidos para ouvir ouça aproximando velhos discípulos disseram-lhe porque eles falam o meio de parábolas e respondeu de Jesus porque a vós é dado conhecer os mistérios do Reino dos Céus mas a eles não lhes é dado ao que têm se lhe dará E terá em abundância mas ao que não tem até aquilo que tem lhe será tirado por isso eles falo por parábolas porque eles vendo não veem e ouvindo não ouvem nem comprei ele neles se cumpre A Profecia de Isaías certamente ouvireis mas não compreendereis certamente vereis mas não percebereis pois o coração deste povo está endurecido e ouviram de uma vontade com seus ouvidos e fecharam os olhos para que não vejam com os olhos nem Ouçam com os ouvidos ou compreendam
+
+**[02:40](https://youtu.be/jPm7tZ5fRAQ?t=160)** como coração e se converta e eu os cure bem-aventurados porém os vossos olhos porque veem e os vossos ouvidos porque ouvem Pois em verdade vos digo que muitos profetas e justos desejaram ver o que vós vedes e não o viram e ouviram que vós ouvis e não ouviram escutar e vós pois a parábola do semeador ouvindo alguém a palavra do Reino e não entendendo nenhuma ligue no e arranca o que ele foi semeado no coração Este é o que foi semeado à Beira do Caminho e o que foi semeado em terreno pedregoso é o que ouve a palavra EA recebe imediatamente com alegria mas não têm raiz em si mesmo presentes é de pouca duração É Chegada a angústia EA perseguição por causa da palavra logo abandona e o que foi semeado entre espinhos é o que ouve a palavra mas as preocupações deste mundo EA sedução das riquezas
+
+**[03:58](https://youtu.be/jPm7tZ5fRAQ?t=238)** sufocam a palavra e ela fica infrutífera entretanto O que foi semeado em Boa Terra é o que ouve a palavra EA compreende ele dá fruto e produz a cem a sessenta EA trinta por um e a parábola do trigo e do joio propósito em outra parábola dizendo é o reino dos céus é semelhante ao homem que semeia boa semente no seu campo enquanto porém os homens dormiam veio o seu inimigo e semeou o joio no meio do trigo e esse foi quando o tempo cresceu e frutificou apareceu também no joelho então ainda dinheiro com ele os servos do dono do campo lhe disseram senhor não semeaste tu no teu Campo Boa Semente como então está caindo de Joe respondeu lizene um inimigo fez isso e perguntaram-lhe os servos Queres que vamos arrancá-lo ele porém lhes disse
+
+**[05:20](https://youtu.be/jPm7tZ5fRAQ?t=320)** não para que ao colher o joio não Arranquei esse também o trigo com ele deixa a crescer ambos juntos até a colheita por ocasião da colheita direi aos ceifeiros colhei primeiro o joio e amarrar e o enfeites para o queimar então colher o trigo e guardar e o no meu celeiro as parábolas do grão de mostarda e do fermento a outra parábola lhes contou dizendo o reino dos céus é semelhante a um grão de mostarda que um homem tomou e plantou no seu campo embora seja menor de todas as sementes com ela quando cresce é maior do que as hortaliças e transforma em árvore de modo que vem as aves do céu fazer pezinhos e dos seus Anos Outra parábola lhes disse o reino dos céus é semelhante ao fermento que uma mulher toma e mistura entre as medidas de farinha até que tudo esteja fermentado tudo isso disse Jesus por parábolas a
+
+**[06:39](https://youtu.be/jPm7tZ5fRAQ?t=399)** multidão E nada lhes falava sem parábolas para que se cumprisse o que fora Dito pelo profeta abrirei em parábolas a minha boca anunciarei coisas ocultas desde a criação G1 e a explicação da parábola do joio então tendo despedido a multidão por Jesus para casa e chegaram ao pé dele os seus discípulos dizendo explica-nos a parábola do joio do Campo Oi e ele respondeu e o que semeia a boa semente e o filho do homem o campo é o mundo EA Boa Semente são os filhos do reino o joio são os filhos do maligno e o inimigo que o semeou é o diabo a colheita é o fim do mundo e os ceifeiros são os anjos assim como o joio é colhido e queimado no forro Assim será na consumação deste mundo mandará o filho do homem os seus anjos e eles colherão do seu reino tudo o que causa pecado e todos os que praticam o mal e serão lançados na
+
+**[08:01](https://youtu.be/jPm7tZ5fRAQ?t=481)** fornalha de fogo um dia haverá pranto e ranger de dentes então os justos brilharão como o sol no reino de seu pai Quem tem ouvidos para ouvir ouça e as parábolas do tesouro escondido da Pérola e da rede o reino dos céus é semelhante a um tesouro escondido num campo achando um homem respondeu de novo então em sua alegria foi Vendeu tudo que tinha e comprou aqui tá sem também o reino dos céus é semelhante a um comerciante que procura boas Pérolas e tendo encontrado uma pérola de grande valor foi Vendeu tudo que tinha e a comprou igualmente o reino dos céus é semelhante a uma rede lançada ao mar a qual apanha toda espécie de peixes estando ela cheia puxa ou na para praia e assentando-se escolhem os bons para o e os ruins porém jogam fora Assim será na consumação do século viram os anjos e
+
+**[09:25](https://youtu.be/jPm7tZ5fRAQ?t=565)** separarão os maus dentre os justos e os lançarão na fornalha de fogo onde haverá pranto e ranger de dentes perguntou-lhes Jesus entendestes todas estas parábolas responderam-lhe sim cima disse-lhes ele por isso todo mestre da Lei instruído a respeito do Reino dos Céus é semelhante a um pai de família que tira do seu depósito coisas novas e velhas quando Jesus acabou de dizer essas parábolas saiu da limpa e chegando a sua terra ensinava na sinagoga deles de modo que se admiravam o dízimo De onde veio a sabedoria e estes poderes miraculosos não é este o filho do carpinteiro e não se chama sua mãe Maria e seus irmãos Tiago José Simão e Judas não estão entre nós todas as suas irmãs é de onde pois de veio tudo isso o e escandalizavam-se nele Jesus porém
+
+**[10:46](https://youtu.be/jPm7tZ5fRAQ?t=646)** lhes disse não há profeta sem honra a não ser na sua terra e na sua casa e não fez ali muitos milagres por causa da incredulidade deles E aí E aí

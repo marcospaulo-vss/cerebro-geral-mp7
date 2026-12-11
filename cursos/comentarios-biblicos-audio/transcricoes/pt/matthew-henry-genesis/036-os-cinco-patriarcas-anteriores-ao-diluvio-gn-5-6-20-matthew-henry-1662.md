@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Gênesis"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 36
+canal: "Pr. Moisés Câmara"
+video: https://www.youtube.com/watch?v=WySb_S0RZqY
+duracao: 10:39
+palavras: 1080
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Os Cinco Patriarcas Anteriores ao Dilúvio (Gn 5.6-20) - Matthew Henry (1662 - 1714)
+
+> Matthew Henry · Comentário de Gênesis, leitura do canal Pr. Moisés Câmara. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=WySb_S0RZqY)
+
+**[00:00](https://youtu.be/WySb_S0RZqY?t=0)** metel Henry comentário bíblico antigo testamento livro de Gênesis tema deste comentário bíblico os cinco patriarcas anteriores ao dilúvio auxiliado pelo texto de Gêneses Capítulo 5 Versículo 6 a 20 e viveu sete 105 anos e gerou a Enos e viveu sete depois que gerou a Enos os eou filos e filas e foram todos os dias de 9 anos e morreu anou Cain Eos depois queou a Cain 8 anos e fos e e foros os di deos 95
+
+**[01:23](https://youtu.be/WySb_S0RZqY?t=83)** anos e morreu e vive Cain 70 anos e gerou a ma e viveu Cainã depois que gerou a maalu 840 anos e gerou filhos e filhas e foram todos os dias de Cainã 910 anos e morreu e viveu malalo 65 anos e gerou a jarede e viveu mal Léo depois que gerou a jarede 830 anos e gerou filhos e filhas e foram todos os dia de maala Léo 895 anos e morreu e viveu 162 anos e gerou Enoque e viveu Jared depois que gerou Enoque 800 anos e gerou filhos e filhas e foram todos os dias de Jared 962 anos e morreu Gênesis Capítulo 5 versos 6 a 20 temos aqui tudo que o Espírito Santo achou adequado deixar registrado relativo a cinco dos patriarcas anteriores ao dilúvio sete
+
+**[02:43](https://youtu.be/WySb_S0RZqY?t=163)** Enos Cainã malalel e Jared Não há nada de notável com respeito a qualquer deles em particular embora tenhamos razões para pensar que eles foram homens eminentes em seus dias tanto pela prudência como pela devoção mas de um modo geral ponto número um Observe com Ampla e claramente as suas gerações são registradas este assunto seria de se pensar poderia ter sido comunicado em Menos palavras porém é certo que não há uma única palavra Desprovida de um motivo e de um objetivo no livro de Deus a despeito daquilo que haja nos livros dos homens tudo isto está assim claramente registrado Primeiro para que seja de entendimento fácil e inteligível para os menos capazes quando somos informados da idade que tinham ao gerarem um determinado filho e quantos anos eles viveram depois disso um pouco de habilidade em matemática possibilitará a uma pessoa
+
+**[04:02](https://youtu.be/WySb_S0RZqY?t=242)** saber quanto tempo eles viveram no total mesmo assim o espírito santo registra o valor total em consideração aqueles que sequer tem tal habilidade segundo para mostrar o prazer que Deus tem nos nomes de seu povo encontramos a geração de Caim mencionada rapidamente Gênesis 4:18 mas este relato relativo à semente Sagrada e pass em palavras de forma detalhada e não apenas em números é nos dito quando viveram aqueles que viveram no temor a Deus E quando morreram aqueles que morreram em sua graça mas quanto aos outros não lhes é dada importância a memória dos justos é abençoada mas o nome dos ma apodrecerá ponto número dois a vida deles é contada em dias verso 8 São mencionados os dias de sete e também dos demais o que indica a brevidade da vida do homem mesmo
+
+**[05:22](https://youtu.be/WySb_S0RZqY?t=322)** quando alcança a sua maior duração e o rápido ciclo do nosso tempo na terra se eles contavam o tempo da sua vida em dias certamente nós devemos contar o da nossa em horas fazendo das seguintes palavras a nossa oração habitual Salmo 90 verso 12 ensina-nos a contar os nossos dias ponto número três de cada um deles exceto de Enoque é dito e morreu está implícito na enumeração dos anos da vida deles que quando estes anos foram contados e concluídos chegaram a um fim e ainda assim é repetido e morreu para mostrar que a morte ocorreu para todos os homens sem exceção e que é particularmente bom para nós estudarmos e aproveitarmos as lições que nos são ministradas Através da morte dos outros para nossa própria edificação Este era um homem bastante forte e saudável porém morreu aquele era um homem rico e importante porém morreu
+
+**[06:43](https://youtu.be/WySb_S0RZqY?t=403)** Este era um político esperto porém morreu aquele era um homem muito bom talvez alguém de muito valor porém morreu etc ponto número O que é espmente perí toos eles vi poro nenhum morlo eun por mais um período grande demais para uma alma Imortal ficar Prision em uma casa de barro a vida de então com certeza não era para eles um fardo tão pesado como é comum hoje caso contrário Eles teriam se cansado dela a vida futura não foi então tão claramente mostrada como é agora sobre o evangelho Caso contrário eles ficariam ansiosos para se transferir para ela a vida longa era uma bênção para os piedosos patriarcas que os tornou abençoados primeiro algum as causas naturais podem ser apontadas para tamanha longevidade
+
+**[08:04](https://youtu.be/WySb_S0RZqY?t=484)** nessas primeiras épocas do mundo é muito provável que a terra fosse mais fértil e que os seus produtos fossem mais fortificantes que o ar fosse mais saudável e que as influências dos corpos celestes fossem mais benignas antes do dilúvio do que Depois deste embora o homem tenha sido retirado do Paraíso mesmo assim a própria Terra era então um jardim paradisíaco quando comparada com a sua atual condição inospita e alguns pensam que o notável conhecimento que eles tinham da criação e da sua utilidade tanto na alimentação como na medicina junto com a sua sobriedade e temperança contribuíram muito para isso contudo Observe que não vemos os intemperantes e entendemos que havia muitos Lucas 17:27 tendo uma vida tão curta quanto os intemperantes antes de modo geral tem agora segundo isto deveria ser decidido principalmente pelo poder e pela providência de Deus ele prolongou a vida deles tanto para o repovoamento mais rápido da terra como para a preservação mais efetiva do conhecimento de Deus e da religião naquele tempo quando não havia palavra escrita e apenas a
+
+**[09:23](https://youtu.be/WySb_S0RZqY?t=563)** tradição era o canal de sua transmissão todos os patriarcas neste tempo exceto Noé nasceram antes da morte de Adão de maneira que eles puderam receber dele um relato completo e satisfatório sobre a criação o paraíso a queda a promessa os preceitos divinos relativos à adoração e à Vida Religiosa e se acontecesse alguma falha eles poderiam recorrer a ele enquanto estava vivo como se fosse um oráculo capaz de fazer a devida correção após a morte de Adão metusalém ou Matusalém e outros que haviam convivido com Adão poderiam servir como Adão serviria nestas situações de correção Observe como foi grande o cuidado do Deus todo-poderoso para preservar em sua igreja o conhecimento de sua vontade e a pureza de sua adoração

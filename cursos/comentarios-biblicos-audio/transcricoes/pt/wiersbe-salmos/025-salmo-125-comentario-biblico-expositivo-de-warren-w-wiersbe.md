@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 25
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=k-wnJ9CEK2E
+duracao: 08:20
+palavras: 1037
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 125 - Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=k-wnJ9CEK2E)
+
+**[00:00](https://youtu.be/k-wnJ9CEK2E?t=0)** o Salmo 125 comentário bíblico expositivo Warren w wiersbe e esse só não fala em três tipos de pessoas se confiam no senhor Versículo também chamado de justos e bons mas fico 13 quartos que um negocinho com o inimigo Versículo 3 os que escolhem trilhar o caminho errado Versículo 5 poderíamos chamá-lo de fiéis transigentes e apostas Ah e não é bem provável que este Salmo tenha sido redigido no tempo de extras e de Neemias depois do exílio Neemias Eita pessoas de todo tipo de todo tipo que dificultaram o seu trabalho começando com ser mais Dias O informante secreto ONU adia a e no a dia a profetisa mercenária Neemias 6 10 ao 14 e ele acib foi um sacerdote intransigente em minhas 13 do 4 ao 9 e um de seus netos casou-se com a filha de um inimigo dos judeus Neemias 3:28 muitos homens um Deus cujos nomes não são citados mas que também se
+
+**[01:22](https://youtu.be/k-wnJ9CEK2E?t=82)** casaram com mulheres gente ia transgrediram semelhantemente à lei de Deus nem minhas 1329 de minhas 20 e minhas 13 e 23 a 31 esses 10 capítulo 9 até o capítulo 10 graças a Deus pelos fiéis que creram em Deus e que obedeceram a a sua palavra este salmo fala dos benefícios da fé e da fidelidade para o povo de Deus primeiro a fé nos mantêm firmes Salmo 125 Versículo 1 e 2 a segurança e estabilidade espirituais são características dos que caminham pela fé é a cidade de Judá possui alicerces firmes e não podia ser abalada dentre outras coisas havia sido construída sobre o fundamento sólido de rocha que penetravam as camadas mais profundas do solo a cidade era cercada por vários montes e provavelmente por dois conjuntos de Muralhas Além disso abrigava o santo templo de Jeová e o Trono de Davi a glória autoridade de Deus habitava no meio do povo o salmista não diz que como povo de Deus deve eu não ser como o Monte de Sião mas sim que somos como o Monte de Sião
+
+**[02:40](https://youtu.be/k-wnJ9CEK2E?t=160)** somos edificados sobre Jesus Cristo uma rocha firme primeira Coríntios 3 11 primeira perder 2 do 48 ele habita no meio de nós no cerca de sua proteção e misericórdia como um povo de fé não seremos abalados Salmos 16 8 somos 2017 Salmos 61 hoje ocupamos uma posição privilegiada pois estamos firmes na graça de Deus Romanos 52 Gálatas 51 e permaneceremos inabaláveis pela fé Romanos 11:20 colocamos nos firmemente sobre as verdades da palavra de Deus segunda Tessalonicenses 2 15 e sobre a vontade de Deus qual assim esses quatro 12 é Deus que nos mantêm firmes segunda Coríntios 1 21 segunda Coríntios 1 24 Ah e por isso podemos Realizar sua obra primeira Coríntios 1558 quando começamos a confiar em nós mesmos em outras pessoas fechamos o senhor de lado vacilamos tropeçamos e caímos segundo a pé nos mantém obediente Salmo 125 três a terra de Israel pertence ao Senhor e Deus permitiu que seu povo habitasse nela enquanto obedecesse
+
+**[04:00](https://youtu.be/k-wnJ9CEK2E?t=240)** aliança Levíticos 25 dois Levíticos 25 23:38 a terra havia sido dividida entre as tribos Josué Capítulo 14 Capítulo 19 não deveria jamais ser vendida alguém de fora da tribo por e ao longo dos anos os pecados dos israelitas contaminaram a terra aí por fim o senhor teve que mandar seu povo para a Babilónia a fim de purificar e dá descanso a terra enquanto eu não estava no cativeiro parte da terra foi tomada por Forasteiros inclusive mente os das Nações vizinhas problema que precisou Senado sanada acabado quando os exilados retornaram e esse período do pós-exílio Israel encontrava-se sob o domínio da Pérsia os governantes persas porém não trazer poderiam fazer o que bem entendesse alguns judeus se casaram dessa situação se cansaram dessa situação e se entregaram aos persas se é impossível vencê-los junte-se a eles mas o cetro dos ímpios não era carregada apenas pelos persas mas também pelos judeus gananciosos que desobedeciam a a
+
+**[05:18](https://youtu.be/k-wnJ9CEK2E?t=318)** lei de Deus e exploravam o seu próprio povo Neemias Capítulo 5 com o predomínio do Mal facilita o pecado de todos Mateus 24:12 mas o senhor não permitiria que isso continuasse para sempre e o povo que confia em Deus obedece a sua palavra não se preocupa com aquilo que os outros podem fazer e nosso corpo bem não sucumbe Não Cai na tentação primeira Coríntios 1013 terceiro a fé nos mantém oração Salmo 125 Versículo 4 Jesus nos ensinou Jesus nos ensinou a orar sem cessar e é não desanimar se a resposta demorar Ah e não design desanimar sua resposta demorar o Lucas 18 18 as circunstâncias podem ser difíceis mas há sempre pessoas boas em tempos pessoas que crê em Deus e que obedecem à sua vontade por mais deprimente que seja a situação as pessoas de fé oram recebem coisas boas das Mãos do Pai Lucas 11 9 a 13 viver pela fé mantendo os olhos fixos no Senhor Salmo 123 Versículo Hebreus 12
+
+**[06:40](https://youtu.be/k-wnJ9CEK2E?t=400)** 2 diz cansar nas promessas de Deus e fazer o que é certo sem se preocupar com que outros possam fazer ou dizer crer é viver sem te amar o quarto café mantém viva a nossa esperança Salmo 125 Versículo 5 as pessoas de fé sabem que um dia Deus julgará os desobedientes ainda que Por ora pareço uma escapar impune de sua resistência ao Senhor e dos abusos que cometem o futuro é nosso aliado quando Jesus é nosso senhor não é fácil tirar o caminho mais estreito faz ele conduza a vida enquanto o caminho largo leva à destruição bater o set do 3 A 27 e pode ser que no momento essas pessoas estejam desfrutando os prazeres do pecado mas qual será o resultado final Observe o homem íntegro e atenta no que é reto observa o homem íntegro e atenta no que é reto e por quanto o homem de paz terá a possibilidade quando aos agressores serão a uma destruídos
+
+**[07:56](https://youtu.be/k-wnJ9CEK2E?t=476)** a descendência dos impios será exterminada Salmos 37 37/38 a vida de fé não é fácil mas a vida de incredulidade é muito mais difícil tanto aqui a conta no porvir e Na Eternidade E aí

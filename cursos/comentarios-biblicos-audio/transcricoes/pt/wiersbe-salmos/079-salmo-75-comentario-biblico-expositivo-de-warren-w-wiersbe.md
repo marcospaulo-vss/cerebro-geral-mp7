@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Salmos"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 79
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=PiGkEZCuW5g
+duracao: 10:11
+palavras: 1138
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 75 | Comentário Bíblico Expositivo de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=PiGkEZCuW5g)
+
+**[00:00](https://youtu.be/PiGkEZCuW5g?t=0)** o Salmo 75 comentário bíblico expositivo ordem WY esse Salmo de Asafe pode ser lido como uma resenha de um culto de gratidão ao senhor por aquilo que havia feito por seu povo dada a advertência contra a jactância Versículos 4 até o 7 alguns estudiosos associam esses ao mal resequi dias e a Livramento de Jerusalém das mãos dos invasores assírios Isaías Capítulo 36 até o capítulo 37 e também relacionam este grande acontecimento o Salmo 76 77 78 e Os oficiais de senaqueribe certamente se vangloriar ão e suas realizações mas no devido tempo Deus destruiu o exército da Síria e se encontrava acampado ao redor do Monte Sião e a melodia não destrua suas é usada com Salmo 57 58 e 59 passemos agora ao culto o primeiro nós começamos com a invocação de louvor Salmo 75 um a verdadeira adoração
+
+**[01:19](https://youtu.be/PiGkEZCuW5g?t=79)** concentra-se no senhor não em nós em nossos problemas pessoais o usa nossas necessidades que acreditamos ter louvamos a Deus por seu carater se os atributos gloriosos e por suas obras maravilhosas Salmos 44 de 18 Salmos 77 12 Salmo 107 8:15 o nome de Deus é um sinônimo para pessoa e a presença de Deus de outono 47 Isaías 3027 Sem dúvida ele socorro bem presente nas tribulações Salmos 46 1 e quando o povo de Deus invoca o senhor sabe que ele ouvirá e agradecemos a Deus por aquilo que ele fez e falamos aos outros de suas obras maravilhosas apesar de Deus desejar elevemos a ele nossos fardos e buscamos sua ajuda a adoração começa com o ato de tirar os Olhos da Fé das circunstâncias da vida e voltar à luz para o Senhor Deus todo-poderoso segunda
+
+**[02:38](https://youtu.be/PiGkEZCuW5g?t=158)** e ouvimos a mensagem do Senhor Salmo 75 do 2 ao 5 se Esperamos que o senhor receba nossas palavras de louvor devemos prestar atenção em sua palavra da verdade enquanto Élida cantada ou pregado e a mensagem transmitida que ia dupla uma palavra de encorajamento para os justos Versículo 2 e Versículo 3 em uma palavra de advertência para os índios Versículo 4 e Versículo 5 quando vemos os ímpios prosperarem em seus atos de perversidade muitas vezes perguntamos a Deus até quando a ver somos 10/6 Salmo 74 nove dez somos 79/5 Salmos 89 46 Salmos 94 34 e Apocalipse 6 9 11 a Deus garantiu a seu povo que já havia escolhido o tempo determinado para o julgamento e que seu povo poderia esperar com paz e confiança Ah pois tudo estava sob o controle do Senhor a Deus tem seus erros e época Salmo 102 13ax ou sete e nunca se atrasa
+
+**[04:00](https://youtu.be/PiGkEZCuW5g?t=240)** nós podemos ter a impressão de que os alicerces da sociedade estão sendo destruídos os salmos 11 e três Salmos 82 5 é de que os pilares da moralidade estou rindo mas o senhor sabe o que está fazendo Salmos 46 seis primeira Samuel 28 Jesus Cristo está E aí G1 a Jesus Cristo está assentado por bom e cuida de tudo Colossenses 1:17 Hebreus 13 e por e e o texto também traz uma mensagem para os ímpios Versículo 4 Versículo 5 e nos adverte a não serem arrogantes não desobedecer deliberadamente a vontade de Deus e antes de baixar a cabeça e atacar um animal com chifre segue a cabeça com altivez e desafia seu oponente é exatamente os ímpios estavam fazendo e o tema hebraico traduzido Por levantar ou exaltar é usado 5 vezes neste Salmo esse com os
+
+**[05:21](https://youtu.be/PiGkEZCuW5g?t=321)** quatro cinco seis sete e dez nos Versículos 4 e 5 é associado a arrogância que causa problemas é uma cerviz dura e um discurso alugante ou sinais característicos da pessoa insolente e Rebelde não daquele que está curvado em submissão ao Senhor nêutron 3127 a segunda vez 1714 segunda crônicas 36 13 Jeremias set26 o terceiro aplicamos a mensagem do senhor a nossa vida pessoal Salmos 75 dos seis a oito como é fácil ouvir a mensagem do Senhor sair do culto então esquecer de obedecer ao que ouvimos e a bênção não vem de ouvir mas de praticar a palavra de Deus Tiago 2225 e o termo traduzido por exaltar no 57 10 relacionada ao livramento que Deus concedeu o seu povo é sua libertação os arrogantes estavam se exaltando vai seria humilhados por Deus os humildes por outro lado esperam no Senhor e ele
+
+**[06:39](https://youtu.be/PiGkEZCuW5g?t=399)** os exalto primeira Pedro 5 6 a usar ele tá poderia olhar em qualquer direção leste-oeste ou para o deserto sua Egito eu jamais encontraria alguém capaz de realizar os grandes feitos que só podem vir de Deus porque o norte não é citado o olhar nessa direção significa buscar ajuda dos inimigos assíria e Babilônia ver Jeremias 13 e 16 Oi e aí mês 4 6 em 6 6 22 e 26 o senhor livrou José e fez dele o segundo No Poder Do Egito livrou Davi e fez dele o rei de Israel livrou Daniel e fez dele o terceiro no poder do Reino primeiro Samuel 278 Lucas 15253 O Cálice Versículo 8 é uma imagem usada com frequência para julgamento jovem tu-20 Isaías 51 1722 Jeremias 2515 Apocalipse 16 19 Apocalipse 18 6 e os israelitas costumavam beber vinho diluído com água mas dentro de se
+
+**[07:58](https://youtu.be/PiGkEZCuW5g?t=478)** cale-se avião vinho misturado com especiarias aquilo que era chamado de bebida misturada Provérbios 23 30 se os fiéis voltaram para casa depois do culto confiando que o senhor os livraria e julgar e seus inimigos os índios deveriam ter ido para casa preocupados com julgamento vindouro o senhor Jesus Cristo bebeu O Cálice por nós Mateus 26 36 ao 46 mas aqueles que se recusam a crer nele beber ao do Cálice de julgamento até as escórias o quarto encerramos com Louvores e com temor do senhor Salmo 75 9 10 as palavras quanto a mim Versículo 9 indicam a decisão da parte do salmista Asafe havia havia participado do culto no santuário e ajudado a dirigir a música mas também deveria tomar a decisão de obedecer ao Senhor de falar dele a outros e o testemunho louvor andam juntos o Deus de Jacó é o título usado com frequência para Jeová nos Salmos 21246 46/7 8181 Versículo Versículo 4
+
+**[09:18](https://youtu.be/PiGkEZCuW5g?t=558)** Salmo 84 85 94 set Salmo 114 sete Salmos 132 25 e Salmo 146 5 e é fácil nos identificarmos com Jacó que não sempre foi um grande homem de fé e no entanto a prova e a Deus ser chamado pelo nome de Jacó que grande estímulo para nós o fato de que um dia Deus Joel os perversos deve servir de motivação para compartilharmos o Evangelho com eles e o fato de que um dia o povo de Deus os justos ser assaltado Deve nos humilhar e da fé e coragem os momentos difíceis da vida

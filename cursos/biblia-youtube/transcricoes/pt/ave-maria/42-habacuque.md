@@ -1,0 +1,42 @@
+---
+tipo: transcricao
+atualizado: 2026-11-05
+versao: "Ave Maria (católica)"
+lingua: pt
+livro: "Habacuque"
+ordem: 42
+canal: "Bíblia Católica Online"
+videos: 1
+duracao: 10:06
+palavras: 1350
+capitulos_marcados: 3 de 3
+origem: "Legenda manual do YouTube (pt-BR)"
+---
+
+# Habacuque · Ave Maria (católica)
+
+> Transcrição da fala do vídeo (Legenda manual do YouTube (pt-BR)), canal Bíblia Católica Online. Tem erros de reconhecimento e não tem numeração de versículos: não use como texto de referência.
+
+[ver vídeo](https://www.youtube.com/watch?v=bpgBoC0HjzE)
+
+## Capítulo 1
+
+**[00:10](https://youtu.be/bpgBoC0HjzE?t=10)** Habacuc, capítulo um. Oráculo recebido em visão pelo profeta abacuc, até quando, senhor implorarei sem que escuteis, até quando vos clamarei violência, sem que Vinhais em Socorro? Por que me mostrais o espetáculo da iniquidade e contemplais voz mesmo essa desgraça? Só vejo diante de mim opressão e violência. Nada mais que discordes e contendas, porque a lei se acha desacreditada e não se vê mais a justiça, porque o inpe cerca o justo e a equidade encontra se falseada olhai para as nações e vede ficareis, assombrados, basmos, porque vou realizar em vossos dias uma obra que não acreditareis? Se vou lá, contassem, vou suscitar os caldeus, esse povo feroz e impetuoso. Que se espalha através de vastas extensões de Terra para se apoderar de Moradas que não são suas. Ele é terrível e temível. Dele próprio procedem seu direito e sua grandeza. Seus cavalos são mais ligeiros que As Panteras, mais ágeis que os lobos da noite. Seus cavaleiros precipitam se eles vêm de longe e vão como águia que se atira sobre a presa. Todos correm para a violência. Olhos fixos diante de si, amontoam cativos como
+
+**[01:33](https://youtu.be/bpgBoC0HjzE?t=93)** grãos de Areia. Esse povo zomba dos reis. Os príncipes são objeto de seus gracejos. Ele se ri de todas as fortalezas, levanta montões de Terra e Tomas. Depois o furacão muda de rumo e passa, pratica o mal, ele cujo Deus é a força, não sois vós, senhor, desde o princípio, o meu Deus, o meu Santo, o imortal senhor. Voz, destinastes este povo para fazer justiça o Rochedo, vozes o designastes para aplicar castigos. Vossos olhos são por demais puros para verem o mal, não podeis contemplar o sofrimento. Por que olharias os impios e vos calarias? Enquanto malvado, devora o justo, tratarias os homens como os peixes do mar, como os répteis que não tem dono, ele pesca todos com o anzol, pega os no povo e recolhe os na rede. E com isso se alegra e exulta, por isso oferece sacrifícios a sua nassa e queima perfumes a sua rede. Por quê? Graças a elas teve pesca abundante e suculento manjar, mas continuará a ele a esvaziar sua rede e a degolar
+
+## Capítulo 2
+
+**[02:46](https://youtu.be/bpgBoC0HjzE?t=166)** impiedosamente as nações aba cuc. Capítulo 2 vou ficar de Sentinela e postar me sobre a trincheira, vou espreitar o que vai me dizer o senhor? E o que ele vai responder ao meu pedido? E o senhor respondeu, me assim, escreve, esta visão grava a em tabuinhas para que ela possa ser lida facilmente, porque há ainda uma visão para um termo fixado, ela se aproxima rapidamente de seu termo e não falhará, mas se tardar esperar, por que ela se realizará com toda a certeza e não falhará? Eis que sucumbe o que não tem a alma íntegra, mas o justo vive por sua fidelidade. Sem dúvida, o vinho é traiçoeiro. O homem arrogante não tem repouso de lata goela como a voragem da habitação dos mortos, e se mostra tão insaciável como a morte. Ele junta para si todas as nações e englobem se todos os povos, porventura não se entregarão todos esses a compor sátiras sobre ele. A calchicá lo com zombarias e alusões picantes, e a dizer AI daquele que amontoa o bem alheio até quando e do que acumula sobre se o peso da dívida porventura não se levantarão, de repente
+
+**[04:10](https://youtu.be/bpgBoC0HjzE?t=250)** os teus credores, e não surgirão os teus opressores, tu te tornarás presa deles, visto que despojar asnumerosas nações, te despojarão os outros povos que restam. Por causa do sangue humano derramado e das violências praticadas contra a Terra, as cidades e as populações. Aí daquele que procura lucros criminosos para a sua casa e que quer colocar bem alto seu ninho para escapar ao golpe da diversidade, teus desígnios cobriram de vergonha a tua família, pois, destruindo muitos povos, fizeste mal a ti mesmo, porque as pedras das muralhas clamam vingança e fazem lhe eco as vigas de madeira. Aí daquele que constrói uma cidade a preço de sangue, que Funda uma cidade na iniquidade, não é esta uma ordem do senhor dos exércitos, que os povos trabalhem para o fogo e as. Nações se fatiguem para o nada. Por que a Terra se encherá do conhecimento da Glória do senhor, como o fundo do mar está coberto de suas águas, AI daquele que dá de beber aos outros, misturando a bebida um veneno que os embriague para ver a sua nudez, serás saciado de o próprio, não de Glória bebe também tu embriaga te sobre que se voltará a taça apresentada pela mão do senhor, e a abjeção cairá
+
+**[05:33](https://youtu.be/bpgBoC0HjzE?t=333)** sobre a tua Glória. Porque a violência praticada contra o Líbano pesará sobre ti e os estragos dos animais te farão tremer por causa do sangue humano derramado e das violências praticadas contra a Terra, as cidades e as populações. De que serve a imagem esculpida para que o escultor atalhe e o ídolo fundido que só ensina mentiras para que o artífice nele ponha sua confiança, fabricando divindades mudas? Aí daquele que diz, a madeira desperta. E a Pedra levanta te não se ouvirá mais que silêncio e lo coberto de ouro e de prata, mas não analisou pro algum de vida. Mas o senhor reside em sua Santa morada. Silêncio
+
+## Capítulo 3
+
+**[06:20](https://youtu.be/bpgBoC0HjzE?t=380)** diante dele, ó Terra inteira, abacuc. Capítulo 3 oração do profeta abacuc em tom de lamentação, senhor. Eu ouvi a vossa mensagem em chime de temor diante de vossa obra, fazia a reviver no decorrer das idades. No decorrer das idades, tornei a manifesta em vossa ira, lembrai vos da misericórdia. Deus vem de teman o Santo vendo um Monte de Farah, sua majestade cobre os céus, e a Terra se enche de sua Glória. Seu Esplendor é deslumbrante. Como a luz de suas mãos brotam raios, ali está o véu de seu poder. A calamidade avança diante dele a febre ardente lhe segue as pegadas levantando se sacode lhe a Terra olha e faz tremer. As nações deslocam se as Montanhas eternas, desfazem, se as Colinas antigas e lhe abrem amplos caminhos. Vejam em aflição as tendas da Etiópia tremem os pavilhões de madian. Porventura é contra os rios que se inflamam o senhor? É contra os rios que se desencadeiam a vossa ira? Ou é contra o mar que se acende o vosso furor? Quando montais
+
+**[07:41](https://youtu.be/bpgBoC0HjzE?t=461)** em vossos cavalos e em vossos carros? Triunfais mostra se desnudado o vosso arco, vossas flechas são as palavras que jurastes fendeis a Terra, e delas saem em torrentes na vossa vista, trem os Montes, cai uma tromba de água. O abismo faz ouvir a sua voz. E levanta as mãos para o alto. O Sol e a Lua ficam em sua morada. Ao verem a luz de vossas flechas que voam e o brilho fulgurante de vossa lança, vós calcais a Terra em vosso furor com a vossa collera esmagaz as nações partistes para a guerra, para a salvação do vosso povo, para a salvação do vosso ungido. Derrubastes o teto da casa do índio, pusestes anule seus fundamentos até a base. Transpassastes com vossas setas a cabeça dos príncipes que se precipitavam para nos dispersar, soltando gritos de Alegria, como para devorar um infeliz em seu retiro, lançar estes vossos cavalos através do mar, no Turbilhão das muitas águas. Ao ouvir esse tumulto, minhas entranhas comoveram se ao seu ruído meus lábios estremeram a cara e penetra nos meus ossos e meus passos vacilam debaixo de mim, esperarei em silêncio o dia da aflição. Que se há de levantar sobre o povo que nos oprime. Por que então a
+
+**[09:01](https://youtu.be/bpgBoC0HjzE?t=541)** figueira não brotará nulo? Será o produto das Vinhas, faltará o fruto da Oliveira e os Campos não darão de comer? Não haverá mais ovelhas no aprisco, nem gado nos estábulos. Eu, porém, me regozijarei no senhor, encontrarei minha Alegria, no Deus de minha salvação. Javé, meu senhor, é minha força. Ele torna meus pés ágeis como os da Corsa. E me faz andar sobre os Simons ao mestre du canto para instrumentos de corda.

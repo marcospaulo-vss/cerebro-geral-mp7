@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Salmos"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 73
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=lIlaZ6sjvdk
+duracao: 08:58
+palavras: 1051
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 73 - Comentário Bíblico de Matthew Henry
+
+> Matthew Henry · Comentário de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=lIlaZ6sjvdk)
+
+**[00:01](https://youtu.be/lIlaZ6sjvdk?t=1)** o Salmo 73 Versículos 11 a 14 a tentação do salmista 15 ao 21 com sua vitória 21 ao 28 como se beneficiou por ela Versículos 1 ao 14 o salmista estava fortemente tentado a invejar a prosperidade do ímpio Esta é uma tentação que frequentemente pro a graça de muitos O porém Davi estabelece o grande o princípio pelo qual estava decidido a permanecer firme é a bondade de Deus hoje é só a verdade que não pode ser removida e os bons pensamentos em relação a Deus fortalecem as pessoas contra as tentações de Satanás o mesmo a fé dos cães mais filmes podem ser muito inquietado e tornar-se prestes a fracassar há momentos que colocarão à prova as âncoras mais resistentes o povo néscio e ímpio tem às vezes uma grande quota de prosperidade exterior parecem ter a menor conta de problemas dessa vida e uma cota o maior de
+
+**[01:22](https://youtu.be/lIlaZ6sjvdk?t=82)** conforto vivem sem o temor de Deus não obstante prosperam e plugme progridem um ano em alguns dentre seus maus costumam passar toda e a sua vida sem serem acometidos por muitas enfermidades e termina os teus dias sem grande dor ao passo que muitas pessoas Pedrosa somente ouviram falar do que é saúde e morrem em meio a grandes Sofrimentos e muitas vezes os baús não se assustam com as recordações dos seus pecados nem com a perspectiva de sua miséria o e morrem sem temor sem terror nós não podemos juntar o estado dos homens após a morte pelo que aconteceu em sua morte do que acontece em sua morte o salmista olhou a sua volta e viu muitos dentre o povo de Deus que sofreram grandes perdas uma vez que os ímpios são tão usados o seu povo retorna a este. e não sabem o que devem dizer sobre isso aí pior ainda
+
+**[02:41](https://youtu.be/lIlaZ6sjvdk?t=161)** é devido ao fato de eles beberem muito do amargo cálice da pressão e fala sentido e quando relata dos seus problemas não há maneira de lutar contra os sentimentos a não ser por intermédio da Fé é por causa de tudo isso surge a forte tentação de desprezar a fé porém aprendemos que o verdadeiro caminho para certificação consiste em um para o homem de toda a contaminação Olá tudo corpo quanto a alma e o coração e lavado pelo sangue do Senhor Jesus Cristo recebido pela fé elas não são limpas através das obras empreendidas pelo Espírito Santo manifestada pela ocasião propósito e fervoroso estudo da Santidade e do perfeito curso da vida de suas ações é servir a Deus e guardar as suas ordenanças não é e jamais será algo vão Versículos 15 a 20 após o salmista mostrar o avanço de sua tentação mostra como a fé EA graça prevalecerão se
+
+**[04:00](https://youtu.be/lIlaZ6sjvdk?t=240)** conservou o respeito pelo povo de Deus é com isso um refri ou sim dimensionar o mal no qual pesada suprimir os Maus Pensamentos do coração é o sinal de que nos arrependemos deles Nada é capaz de ofender mais aos filhos de Deus do que dizer que é vão ser vivo nada a mais contrário a experiência Universal deles do que esse comentário enganoso Davi orou a Deus para que Ele lhe esclarecesse bem esse assunto e entender o final de desgraça dos que são maus apesar de estar no ápice da sua prosperidade e não vivem além de um período de amadurecimento para serem destruídos o Santuário deve ser um Refúgio da Alma que atentado as aflições do justo terminam em paz portando ele é feliz os prazeres do ímpio tem me não em destruição porém ele é infeliz Portanto ele é feliz a prosperidade do ímpio é curta além de ser um lugar incerto e escorregadio observemos O que é a prosperidade deles Nada além de um espetáculo vão uma
+
+**[05:20](https://youtu.be/lIlaZ6sjvdk?t=320)** imaginação corrupta sem nenhuma substância senão uma cura sombra e é como um sonho capaz de nos agradar durante certo espaço de tempo enquanto dormimos mas que ainda assim é capaz de perturbar o nosso repouso 15 21 28 Deus não toleraria o que o seu povo fosse tentado se a sua graça não fosse suficiente e não somente para salvá-lo do dano mas para fazer o vencedor a esta tentação cobrada inveja bom e no descontentamento é muito dolorosa e ao refletir sobre esse assunto são lista reconhece que sofreu neste modo por causa de sua ignorância e atitudes nessas e sem qualquer momento através da surpresa e pelo poder da Tentação os homens bons pensam falam agem mal refletiriam sobre este fato pesaroso e envergonhados e em meio à tentação devemos atribuir a nossa
+
+**[06:38](https://youtu.be/lIlaZ6sjvdk?t=398)** segurança e Vitória não a nossa própria sabedoria mas a presença de Deus por graça junto a nós e a intercessão do Senhor Jesus Cristo a nosso favor a todos os que se consagram a Deus serão dirigidos pelo conselho de sua palavra e de seu espírito os melhores conselhos que se pode ter e serão recebidos em sua glória no outro mundo e esperança e perspectiva de fé e nós quarta aí vocês reconciliados por todas as providências que não são ocultas isso mano Ah e por essa razão são Vista foi vivificado para pegar se mais fortemente a Deus e o próprio céu não se poderia fazer felizes sem a presença e o amor do Senhor nosso Deus o mundo e toda a sua glória se desvanece o povo poderia falhar por causa de enfermidades idade avançada ou da morte quando a carne falha falha a conduta a coragem e o consolo porém o Senhor Jesus oferece para ser tudo em meio ao tudo para cada pobre pecador que renuncie a todas as
+
+**[07:58](https://youtu.be/lIlaZ6sjvdk?t=478)** outras porções e confiança através do pecado todos os nossos nós nos distanciamos de Deus se continuarmos em pecado e confessarmos que estamos de Cristo a nossa condenação será gravada o aproximemo-nos não tem alunos próximos ao nosso Deus por intermédio da fé e da oração nos encontraremos O que é bom fazer assim aqueles que um coração reto depositam a sua confiança em Deus jamais ter falta de motivos para serem gratos a ele pedir do Senhor bom então graciosamente nos prometestes ser a nossa porção no mundo mudou impressa nos de escolher qualquer outra coisa o que não seja isso é

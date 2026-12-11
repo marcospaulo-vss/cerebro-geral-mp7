@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Spurgeon · O Tesouro de Davi (Salmos)"
+autor: "Charles H. Spurgeon"
+lingua: pt
+ordem: 14
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=Rc74YKP9b1I
+duracao: 09:52
+palavras: 1042
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 13 | O tesouro de Davi | Charles H. Spurgeon
+
+> Spurgeon · O Tesouro de Davi (Salmos), leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=Rc74YKP9b1I)
+
+**[00:00](https://youtu.be/Rc74YKP9b1I?t=0)** Salmo 13. Nosso desejo é nomear esse salmo de salmo até quando. Quando o chamamos de salmo do lamento pela incessante repetição do clamor até quando? Versículo 1. Até quando, Senhor? Essa pergunta é repetida não menos do que quatro vezes. Denota o desejo muito intenso por libertação e grande angústia de coração. Havendo certa impaciência envolvida. Não seria esse um retrato ainda mais verdadeiro de nossa própria existência, nossa própria experiência? Não é fácil evitar os desejos não é fácil evitar que os desejos se degenerem em impaciência. O delongado sofrimento parece contestar a corrupção abundante. Pois o ouro que permanece longamente no fogo, assim o é. Provavelmente por conter muitas impurezas a serem consumidas. Consequentemente, a pergunta até quando pode surgir profunda sondagem de coração. Esquecer-te-ás, esquecer-te-ás de mim para sempre?
+
+**[01:20](https://youtu.be/Rc74YKP9b1I?t=80)** Esquecerás de mim para sempre? Ah, Davi fala como um tolo. Pode Deus esquecer? Pode a onisciência perder a memória? Acima de tudo, pode o coração de Jeová esquecer seu filho amado? Ah, irmãos, lancemos fora o pensamento e ouçamos a voz do nosso Deus da aliança pela boca do profeta. Eis que nas palmas das minhas mãos te gravei. Os teus muros estão continuamente perante mim. Para sempre, ó, pensamento obscuro. Certamente já era ruim o suficiente suspeitar de um esquecimento temporário. Mas faremos a insolente pergunta, imaginaremos que o senhor rejeitará o seu povo para sempre? Não, a sua ira pode durar uma noite, mas o seu amor permanecerá eternamente. Charles Spurgeon. Até quando ocultarás de mim o rosto? O que há de maldito em nosso coração e em nossa vida para que Deus esconda a sua face e nos
+
+**[02:37](https://youtu.be/Rc74YKP9b1I?t=157)** nos reprove? Timothy Rogers. Como a noite e a sombra são boas para as flores e a luz da lua e o orvalho são melhores do que o sol contínuo, assim é especialmente proveitosa a ausência de Cristo. Nela há certa virtude sustentadora que fornece seiva e a humildade. Impõe limites à fome, fornece um campo plano para a fé se espalhar e exercitar seus dedos agarrando aquilo que não vê. Disso estou certo. Samuel Rutherford. Versículo 1 e 2. Aquilo que o provérbio francês diz sobre doenças é verdadeiro com relação a todos os males. Vêm a cavalo, mas se vão a pé. Vêm rápido, mas se vão devagar. Joseph Hall. O cristão, enquanto vive neste mundo, está em um clima insalubre. Ora, seus deleites entorpecem e embotam seu amor a Cristo. Ora, os problemas que neles encontra
+
+**[03:56](https://youtu.be/Rc74YKP9b1I?t=236)** sufocam sua fé na promessa. William Gurnall. Versículo dois, até quando? Há muitas situações do cristão nessa vida em que as palavras desse salmo podem ser consolo e ajuda para reavivar a fé que se afunda. Certo homem que tinha uma enfermidade por 38 anos permanecia deitado próximo ao tanque de Betesda. João cinco, cinco. Uma mulher tinha um espírito de enfermidade por 18 anos até o momento em que foi liberta. Lucas 13, 11. Lázaro trabalhou durante toda a sua vida sob doença e pobreza até ser liberto pela morte e transferido ao seio de Abraão. Lucas 16, do versículo 20 ao 22. Todos, então, que venham a ser tentados a adotar as queixas desse salmo, que todos assegurem seus corações de que Deus não se esquece do seu povo. A ajuda finalmente chegará e até lá sabemos que todas coisas, todas as coisas, todas as coisas cooperam para o bem daqueles que amam a Deus. W. Wilson. Contudo,
+
+**[05:15](https://youtu.be/Rc74YKP9b1I?t=315)** o leitor criterioso considerará que a pergunta até quando é posta em quatro aspectos. Vê-se a tristeza do escritor, como parece estar, como de fato está. Como afeta interiormente, mas nada faz a seus inimigos. Todos nós temos a tendência de permanecer tocando na pior corda. Colocamos pedras monumentais sobre os túmulos de nossas alegrias. Mas quem cogita erigir monumentos de louvor às misericórdias se recebidas? Escrevemos quatro livros de lamentações e somente um de cânticos. E nos sentimos muito mais familiarizados em prantear em nossa miserê do que em cantar um louvor a Deus. Te Deum para Deus. Do latim miserê mei, Deus, misericórdia, meu Deus. Si ti Deum laudamus, a ti louvamos, Deus. Somos mais familiarizados em olhar nossa miséria do que louvarmos a Deus.
+
+**[06:34](https://youtu.be/Rc74YKP9b1I?t=394)** Versículo 5. Do tocante a mim, confio na tua graça. Regozije-se o meu coração na tua salvação. Que mudança ocorre aqui? Vejam. A chuva parou e se foi o tempo do canto do pássaro. Se foi Ah, vejam, a chuva parou e se foi e o tempo do canto dos pássaros chegou. O coração de Davi desafinava com mais frequência do que sua harpa. Ele começa muitos de seus salmos suspirando e os termina cantando. Charles Haddon Spurgeon. Versículo 6. Cantarei ao Senhor porquanto me tem feito muito bem. O mundo se pergunta: como podemos nos alegrar tanto sobre misérias extremas? Mas nosso Deus é onipotente. Aquele que transforma a miséria em felicidade. Acredite no que digo. Não há no mundo alegria como a que tem o povo de Deus sobre a cruz de Cristo. Falo por experiência e, portanto, acredite em mim e não tema o que o mundo pode lhe fazer.
+
+**[07:53](https://youtu.be/Rc74YKP9b1I?t=473)** Pois quando aprisionam nossos corpos, libertam nossas almas para dialogarem com Deus. Quando nos oprimem, na verdade, nos exaltam. Quando nos matam, aí, então, nos enviam à vida eterna. Que glória maior pode haver do que ser conforme Cristo, nosso cabeça. E isto acontece pela aflição. Ó, bom Deus, quem sou eu para que a mim outorgues tão grande misericórdia? John Trapp. Eu nunca soube o que representava para Deus se colocar ao meu lado em todas as reviravoltas e em todas as ofertas feitas por Satanás para me afligir, etc. Como descobri Deus a partir do momento que dele me aproximei, mas assim como os medos se apresentaram, assim também os apoios e encorajamentos. Sim, no começo de tudo, quando nada havia além de minha sombra, ainda assim Deus, sendo tão gentil comigo, não suportou que eu fosse atingido, mas
+
+**[09:15](https://youtu.be/Rc74YKP9b1I?t=555)** com uma escritura ou outra me fortalecia contra tudo, a ponto de eu declarar com frequência, fosse isso lícito, oraria por lutas maiores para obter consolos maiores. Se fosse correto, fosse certo, eu oraria por mais problemas, só para obter consolos maiores. John Bunyan. Deus é fiel.

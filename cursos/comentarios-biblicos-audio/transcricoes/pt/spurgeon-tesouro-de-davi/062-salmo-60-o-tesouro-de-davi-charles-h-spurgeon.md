@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Spurgeon · O Tesouro de Davi (Salmos)"
+autor: "Charles H. Spurgeon"
+lingua: pt
+ordem: 62
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=s27_xpZM_4s
+duracao: 08:44
+palavras: 969
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 60 | O tesouro de Davi | Charles H. Spurgeon
+
+> Spurgeon · O Tesouro de Davi (Salmos), leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=s27_xpZM_4s)
+
+**[00:00](https://youtu.be/s27_xpZM_4s?t=0)** Salmo 60 título aqui temos um título prolongado mas muito nos auxilia a compreender o Salmo para o músico mor sobre Susane educci ou lírio do Testemunho o Salmo 45 45 é sobre os lírios e representa o guerreiro Real em sua Realeza em sua beleza partindo para guerra aqui vemos dividindo o despojo e dando testemunho para a glória de Deus Charles Esponja Susan inútil os lírios do testemunho significa que este Salmo tem como assunto principal algo muito amável e encorajador na lei ou seja as palavras de promessa citadas no começo do versículo 6 desse Bart em o manual da Bíblia no Vale do sal o cumulus dum exibe mais distintamente sua formação peculiar a estrutura principal da montanha é uma massa sólida de Pedra de Sal e do Robson em pesquisas bíblicas na Palestina versículo 1 Davi era detentor de um Trono instável conturbado com a dupla facção maligna em sua casa e a invasão
+
+**[01:20](https://youtu.be/s27_xpZM_4s?t=80)** estrangeira ele rapidamente localizou a verdadeira origem da maldade começou por essa fonte sua política era de Piedade que no final no fim das contas é mais sábio profunda Charles Burger ó Deus tu nos rejeitaste a palavra usada aqui significa ser Infame rançoso ofensivo então tratar qualquer coisa como se fosse Infame ou algo ansioso repelir desenhar rejeitar é uma linguagem forte significando que Deus aparentemente os tratava como se fossem abomináveis e ofensivos para ele Albert barnes e nos dispersaste estes dois primeiros Versículos com sua confissão deprimente devem ser considerados como grandes forças do Poder da Fé que nos Versículos seguintes se alegra em dias melhores por meio do gracioso retorno do senhor ao povo tem estado indignado tivéssemos agradado ao Senhor ele teria nos agradado mas caminhamos em direção contrária ao Senhor e ele caminhou em direção oposta a nós charges
+
+**[02:44](https://youtu.be/s27_xpZM_4s?t=164)** Versículo 2 repara-lhes as brechas como a casa no momento do terremoto é sacudida e as paredes começam a achar e abrir em sim fissuras ameaçadoras assim foi com o reino Charles absurdo Versículo 3 fiéis o teu povo experimentar revezes Deus certamente irá lavrar seu próprio solo retirando qualquer resíduo este para a erva inútil do seu jardim ainda que o resto do mundo seja abandonado a selvageria vinho que acordou vim intoxicante no hebraico vinho desconcertante Ou seja que causa desconcerto ou em outras palavras intoxicante alguns consideram como vinho de torpor ou ator doente para cima com vinho da agitação e essa compreensão eu adotei que é também a disse-lhe Benjamin bote royde Versículo 4 desce um estandarte aos que te demen para arvorarem do alto por causa da Verdade
+
+**[04:03](https://youtu.be/s27_xpZM_4s?t=243)** Almeida o Senhor nos deu o estandarte do evangelho vivamos para sustentá-lo esse necessário morramos para defendê-lo anunciar o evangelho a um dever sagrado envergonhar-se dele é um pecado mortal a verdade de Deus estava envolvida no Triunfo dos exércitos de Davi ele lhes havia prometido vitória logo não deve haver hesitação quando a proclamação do Evangelho pois assim como seguramente Deus é verdadeiro Certamente ele considerar sucesso a sua espada Charles Versículo 6 falou Deus na sua Santidade a fé nunca está mais feliz do que quando se apoiar Na promessa de Deus ela coloca isso contra todas as circunstâncias dizem encorajadoras Deixe que as providências externas digam o que quiserem a voz de Deus Fiel afoga todos os sons de medo Deus prometeu Vitória Israel e a Davi o reino a santidade de Deus garantiu o cumprimento de sua aliança e portanto Oi falava confiantemente
+
+**[05:21](https://youtu.be/s27_xpZM_4s?t=321)** a famosa terra havia sido garantido as tribos pela promessa feita Abraão e essa Divina Conceição foi uma garantia abundantemente suficiente para crença de que os braços de Israel seriam bem sucedidos na batalha Cristão Faça bom uso disso e expulse dúvidas enquanto as promessas permanecem eu me regusjarei a mãe da revista e corrigida ou eu triunfarei a fé não considera promessa como ficção mas fato e portanto bebe dela com alegria e por meio dela agarra a vitória Deus falou eu me regozijarei Aqui está um lema adequado para todos os soldados da Cruz repartirei assim quem e medirei o vale de suporte a uma entrevista corrigida Quando Deus declara que seu Divino irá podemos declarar eu farei e não será a van Glória inútil mas um ecoara adequado do Decreto do Senhor Cristão levante-se Tome posse das misericórdias da Aliança repartiria-se quem e medirei o vale de suporte não permita que dúvidas e legalismos cananeus o mantenham fora da
+
+**[06:40](https://youtu.be/s27_xpZM_4s?t=400)** herança da Graça Charizard versículo 7 Judá é o meu legislador a umidade não damos atenção a todas declarações de Roma ou Oxford ou dos concílios de homens somos livres de toda outra regra eclesiástica que não há de Cristo Versículo 8 Moabe porém é a minha bacia de lavar uma simples bacia para conter água suja depois que meus pés tenham sido lavados Moabe outrora desonra o Israel segundo o conselho de Balaão filho de Bela mas não mais poderá perpetrar tal perversidade será uma bacia para aqueles a quem procurou polir Charles a disputa sobre Dom lançarei o meu sapato ele não precisa desembainhar uma espada para golpear seu agora aleijado e totalmente despensado desesperançada adversário pois se usasse se voltarem de só precisaria lançar seu sapato contra o adversário e ele temeria facilmente somos vitoriosos quando a onipotência vai à frente
+
+**[08:00](https://youtu.be/s27_xpZM_4s?t=480)** Charles spurgeon alegre-te of list por minha causa Almeida corrigida é vice fiel então completamente remediava a causa do inferno Quando o senhor se coloca na batalha de modo que até a filha mais fraca de Sião pode balançar a cabeça diante do inimigo rir-se dele com desprezo Charizard Versículo pois vão é o socorro do homem como haviam ultimamente experimentado com Saul um rei de sua própria escolha mas que não era capaz de salvá-los daqueles filisteus orgulhosos

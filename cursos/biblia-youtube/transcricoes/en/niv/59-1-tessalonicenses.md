@@ -1,0 +1,56 @@
+---
+tipo: transcricao
+atualizado: 2026-11-05
+versao: "NIV — New International Version (David Suchet)"
+lingua: en
+livro: "1 Tessalonicenses"
+ordem: 59
+canal: "Fruit Tree"
+videos: 1
+duracao: 12:24
+palavras: 1965
+capitulos_marcados: 5 de 5
+origem: "Legenda automática do YouTube (en-orig)"
+---
+
+# 1 Tessalonicenses · NIV — New International Version (David Suchet)
+
+> Transcrição da fala do vídeo (Legenda automática do YouTube (en-orig)), canal Fruit Tree. Tem erros de reconhecimento e não tem numeração de versículos: não use como texto de referência.
+
+[ver vídeo](https://www.youtube.com/watch?v=A0gEftmXRpc)
+
+## Capítulo 1
+
+**[00:01](https://youtu.be/A0gEftmXRpc?t=1)** 1 thessalonians 1 thessalonians chapter 1 paul silas and timothy to the church of the thessalonians in god the father and lord jesus christ grace and peace to you we always thank god for all of you and continually mention you in our prayers we remember before our god and father your work produced by faith your labor prompted by love and your endurance inspired by hope in our lord jesus christ for we know brothers and sisters loved by god that he has chosen you because our gospel came to you not simply with words but also with power with the holy spirit and deep conviction you know how we lived among you for your sake you became imitators of us and of the lord for you welcomed the message in the midst of severe suffering with the joy given by the holy spirit and so you became a model to all the believers in macedonia and archaea the lord's message rang out from you not only in macedonia and decayed your faith in god has become known everywhere therefore we do not need to say anything about it for they themselves report what
+
+**[01:19](https://youtu.be/A0gEftmXRpc?t=79)** kind of reception you gave us they tell how you turn to god from idols to serve the living and true god and to wait for his son from heaven whom he raised from the dead jesus who rescues us from the coming
+
+## Capítulo 2
+
+**[01:33](https://youtu.be/A0gEftmXRpc?t=93)** wrath 1 thessalonians chapter 2 you know brothers and sisters that our visit to you was not without results we have previously suffered and have been treated outrageously in philippi as you know but with the help of our god we dare to tell you his gospel in the face of strong opposition for the appeal we make does not spring from error or impure motives nor are we trying to trick you on the contrary we speak as those approved by god to be entrusted with the gospel we're not trying to please people but god who tests our hearts you know we never used flattery nor did we put on a mask to cover up greed god is our witness we were not looking for praise from people not from you or anyone else even though as apostles of christ we could have asserted our authority instead we were like young children among you just as a nursing mother cares for her children so we cared for you because we loved you so much we were delighted to share with you not only the gospel of god but our lives as well
+
+**[02:51](https://youtu.be/A0gEftmXRpc?t=171)** surely you remember brothers and sisters our toil and hardship we worked night and day in order not to be a burden to anyone while we preach the gospel of god to you you are witnesses and so is god of how holy righteous and blameless we were among you who believed for you know that we dealt with each of you as a father deals with his own children encouraging and comforting and urging you to live lives worthy of god who calls you into his kingdom and glory and we also thank god continually because when you received the word of god which you heard from us you accepted it not as a human word but as it actually is the word of god which is indeed at work in you who believe for you brothers and sisters became imitators of god's churches in judea which are in christ jesus you suffered from your own people the same things those churches suffered from the jews who killed the lord jesus and the prophets and also drove us out they displeased god and are hostile to everyone in their effort to keep us from speaking to the gentiles so that they may be saved in this way they always heap up their sins to the limit the wrath of god has come upon them at
+
+**[04:09](https://youtu.be/A0gEftmXRpc?t=249)** last but brothers and sisters when we were orphaned by being separated from you for a short time in person not in thought out of our intense longing we made every effort to see you for we wanted to come to you certainly i paul did again and again but satan blocked our way for what is our hope our joy or the crown in which we will glory in the presence of our lord jesus when he comes is it not you indeed you
+
+## Capítulo 3
+
+**[04:40](https://youtu.be/A0gEftmXRpc?t=280)** are our glory and joy 1 thessalonians chapter 3 so when we could stand it no longer we thought it best to be left by ourselves in athens we sent timothy who is our brother and co-worker in god's service in spreading the gospel of christ to strengthen and encourage you in your faith so that no one would be unsettled by these trials for you know quite well that we are destined for them in fact when we were with you we kept telling you that we would be persecuted and it turned out that way as you well know for this reason when i could stand it no longer i sent to find out about your faith i was afraid that in some way the tempter had tempted you and that our labors might have been in vain but timothy has just now come to us from you and has brought good news about your faith in love he has told us that you always have pleasant memories of us and that you long to see us just as we all so long to see you therefore brothers and sisters in all our distress and persecution we were encouraged about you because of your faith for now we really live since you are standing
+
+**[05:58](https://youtu.be/A0gEftmXRpc?t=358)** firm in the lord how can we thank god enough for you in return for all the joy we have in the presence of our god because of you night and day we pray most earnestly that we may see you again and supply what is lacking in your faith now may our god and father himself and our lord jesus clear the way for us to come to you may the lord make your love increase and overflow for each other and for everyone else just as ours does for you may he strengthen your hearts so that you will be blameless and holy in the presence of our god and father when our lord jesus comes with all his
+
+## Capítulo 4
+
+**[06:39](https://youtu.be/A0gEftmXRpc?t=399)** holy ones 1 thessalonians chapter 4. as for other matters brothers and sisters we instructed you how to live in order to please god as in fact you are living now we ask you and urge you in the lord jesus to do this more and more for you know what instructions we gave you by the authority of the lord jesus it is god's will that you should be sanctified that you should avoid sexual immorality that each of you should learn to control your own body in a way that is holy and honorable not impassioned lust like the pagans who do not know god and that in this matter no one should wrong or take advantage of a brother or sister the lord will punish all those who commit such sins as we told you and warned you before for god did not call us to be impure but to live a holy life therefore anyone who rejects this instruction does not reject a human being but god the very god who gives you his holy spirit now about your love for one another we do not need to write to you for you yourselves have been taught by god to
+
+**[07:57](https://youtu.be/A0gEftmXRpc?t=477)** love each other and in fact you do love all of god's family throughout macedonia yet we urge you brothers and sisters to do so more and more and to make it your ambition to lead a quiet life you should mind your own business and work with your hands just as we told you so that your daily life may win the respect of outsiders and so that you will not be dependent on anybody brothers and sisters we do not want you to be uninformed about those who sleep in death so that you do not grieve like the rest of mankind who have no hope for we believe that jesus died and rose again and so we believe that god will bring with jesus those who have fallen asleep in him according to the lord's word we tell you that we who are still alive who are left until the coming of the lord will certainly not precede those who have fallen asleep the lord himself will come down from heaven with a loud command with the voice of the archangel and with the trumpet call of god and the dead in christ will rise first after that we who are still alive and the left will be caught up together with them in the
+
+**[09:15](https://youtu.be/A0gEftmXRpc?t=555)** clouds to meet the lord in the air and so we will be with the lord forever therefore
+
+## Capítulo 5
+
+**[09:22](https://youtu.be/A0gEftmXRpc?t=562)** encourage one another with these words 1 thessalonians chapter 5 now brothers and sisters about times and dates we do not need to write to you for you know very well that the day of the lord will come like a thief in the night while people are saying peace and safety destruction will come on them suddenly as labor pains on a pregnant woman and they will not escape but you brothers and sisters are not in darkness so that this day should surprise you like a thief you are all children of the light and children of the day we do not belong to the night or to the darkness so then let us not be like others who are asleep but let us be awake and sober for those who sleep sleep at night and those who get drunk get drunk at night but since we belong to the day let us be sober putting on faith and love as a breastplate and the hope of salvation as a helmet for god did not appoint us to suffer wrath but to receive salvation through our lord jesus christ he died for us so that whether we are awake or asleep
+
+**[10:39](https://youtu.be/A0gEftmXRpc?t=639)** we may live together with him therefore encourage one another and build each other up just as in fact you are doing now we ask you brothers and sisters to acknowledge those who work hard among you who care for you in the lord and who admonish you hold them in the highest regard in love because of their work live in peace with each other and we urge you brothers and sisters warn those who are idle and disruptive encourage the disheartened help the weak be patient with everyone make sure that nobody pays back wrong for wrong but always strive to do what is good for each other and for everyone else rejoice always pray continually give thanks in all circumstances for this is god's will for you in christ jesus do not quench the spirit do not treat prophecies with contempt but test them all hold on to what is good reject every kind of evil may god himself the god of peace sanctify you through and through may your whole spirit soul and body be kept blameless
+
+**[11:56](https://youtu.be/A0gEftmXRpc?t=716)** at the coming of our lord jesus christ the one who calls you is faithful and he will do it brothers and sisters pray for us greet all god's people with a holy kiss i charge you before the lord to have this letter read to all the brothers and sisters the grace of our lord jesus christ be with you

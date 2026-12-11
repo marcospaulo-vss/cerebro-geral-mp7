@@ -1,0 +1,29 @@
+---
+tipo: transcricao
+atualizado: 2026-11-10
+obra: "John Owen · Leituras (A Glória de Cristo)"
+autor: "John Owen"
+lingua: pt
+ordem: 14
+canal: "Pr. Moisés Câmara"
+video: https://www.youtube.com/watch?v=yLsTZMZqiXg
+duracao: 06:03
+palavras: 854
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# A Glória de Cristo (Capítulo 14) - John Owen
+
+> John Owen · Leituras (A Glória de Cristo), leitura do canal Pr. Moisés Câmara. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=yLsTZMZqiXg)
+
+**[00:00](https://youtu.be/yLsTZMZqiXg?t=0)** A glória de Cristo, capítulo 14, diferenças adicionais entre a presente visão de fé da glória de Cristo e nossa contemplação dela no céu. No presente ganhamos um entendimento espiritual da glória de Cristo pela fé quando estudamos as escrituras. Mas a luz da revelação é distribuída por todos os livros do Velho Testamento, assim como a luz natural é nos dada por meio do sol, lua e estrelas. Se todas as luzes fossem canalizadas através de uma única fonte, não a poderíamos suportar. Assim, nas escrituras, a glória de Cristo é descrita pouco a pouco, de várias maneiras. Às vezes isso é feito com palavras completas, outras vezes em tipos e figuras que ilustram a sua humilhação e amor por nós. Diferentes verdades estão espalhadas na Bíblia para que as colhamos como belas flores. Em Cantares de Salomão 5, versos 10 a 15, a noiva considera as muitas belezas do seu amado e conclui que ele é totalmente lindo. Assim também nós, vagarosamente percebendo as muitas belezas de Cristo, descobrimos que ele é inteiramente glorioso. No céu, entretanto, a plenitude da glória de Cristo estará
+
+**[01:18](https://youtu.be/yLsTZMZqiXg?t=78)** diante de nós. Poderemos, estando glorificados, contemplá-la por inteiro. Aqui não podemos imaginar que beleza e glória haverão nesta completa descoberta de Cristo. Entenderemos de uma vez por todas o que ele fez, o que ele sofreu, sua posição exaltada, sua união com a igreja e como as coisas estão reunidas nele. Veremos a glória de Cristo, sua sabedoria, retidão, graça, amor, bondade e poder, todos brilhando eternamente nele. Podemos anelar por isso ainda aqui e até provarmos um pouco dessa glória, mas o pleno conhecimento de Cristo está em sua glória celestial, onde há águas da vida e rios de gozo e prazer para todo sempre. A visão que teremos da glória de Cristo no céu nos transformará perfeita e totalmente em sua semelhança. Seremos semelhantes a Ele, porque assim como é, o veremos. Primeira João 3, verso 2. Vamos observar isso um pouco mais detalhadamente. Quando a alma deixa o corpo, ela é imediatamente liberta de sua fraqueza, falta de inteligência, treva e temor. A natureza pecaminosa não mais existe. A morte foi o julgamento decretado por
+
+**[02:38](https://youtu.be/yLsTZMZqiXg?t=158)** Deus sobre o pecado, mas através da morte de Cristo por nós, recebemos o perdão. Primeira Coríntios 15, 54. Os incrédulos, entretanto, hão de receber a recompensa pela sua incredulidade, o banimento de suas almas da presença de Deus. Os crentes, após serem libertados do peso de sua natureza pecaminosa, descobrem que seus espíritos podem realizar o propósito para o qual foram criados. Eles podem ter prazer na presença de Deus com agradável sossego e satisfação. Então, também, na ressurreição, o novo corpo glorificado não mais vai atrapalhar, mas ajudará as atividades espirituais. Os nossos olhos foram feitos para ver o nosso redentor e todos os outros sentidos serão usados para que gozemos da comunhão com Ele. Não seremos levados imediatamente à presença de Cristo sem que um novo poder nos tenha sido dado, uma habilidade celestial para ver o Senhor Jesus como Ele é. Esta gloriosa habilidade tomará o lugar da fé, a qual precisamos apenas nesta vida. Quando os crentes virem pela primeira vez a glória de Cristo, eles serão imediata e definitivamente transformados em sua semelhança.
+
+**[03:56](https://youtu.be/yLsTZMZqiXg?t=236)** Quando o pecado entrou no mundo, Adão foi expulso do jardim do Éden e Deus disse ao condená-lo: "Eis que o homem é como um de nós, sabendo o bem e o mal". Gênesis 3:22. Quando a obra da graça estiver terminada, Deus poderá dizer, em palavras semelhantes, não com raiva, mas com amor e infinita bondade: "Eis que o homem é como de nós". Nesta vida, nossa fé em Cristo traz, na verdade, uma mudança gradual em nós, apesar de incompleta. Devemos ter agora alguma experiência dessa mudança se queremos ter certeza que seremos perfeitamente restaurados à semelhança de Deus. Segunda Coríntios 3:18, 4:16 a 18, Filipenses capítulo 3, versos 10 a 14. Mesmo no céu, todas as criaturas deverão viver eternamente na dependência de Deus, a eterna fonte de vida, bondade e bem-aventurança. Não seremos mais autossuficientes na glória do que somos agora. Tudo virá até nós através de Jesus Cristo. Todas as coisas no céu e na terra serão reunidas nele. Efésios 1, versos 10 e 11. O nosso estado contínuo de felicidade e glória dependerá inteiramente de Deus por meio de Cristo.
+
+**[05:13](https://youtu.be/yLsTZMZqiXg?t=313)** Assim, nunca nos cansaremos de ver a Cristo no céu. O infinito objeto de nossa visão glorificada será imensurável e sempre novo para o nosso entendimento finito. A nossa felicidade consistirá em comunicações saudáveis da infinita plenitude da natureza de Deus. Esta vida futura de glória é muito maior que a vida de fé que estamos vivendo agora. E ainda não há, neste tempo presente, alegria ou satisfação que possa ser comparada com a fraca e imperfeita visão da fé da glória de Cristo. Mesmo uma visão pobre de fé nos dá um gosto da futura bem-aventurança no gozo de Cristo, que ansiamos ver e aguardamos até a hora em que estivermos com ele, pois o veremos e o conheceremos como ele nos conhece.

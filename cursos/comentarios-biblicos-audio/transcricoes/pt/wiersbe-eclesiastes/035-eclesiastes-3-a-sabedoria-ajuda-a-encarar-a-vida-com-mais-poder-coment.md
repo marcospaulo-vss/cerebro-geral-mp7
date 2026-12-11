@@ -1,0 +1,31 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Eclesiastes"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 35
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=1z3u_k_ypsY
+duracao: 06:49
+palavras: 950
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Eclesiastes | 3. A sabedoria ajuda a encarar a vida com mais poder | Comentário de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Eclesiastes, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=1z3u_k_ypsY)
+
+**[00:00](https://youtu.be/1z3u_k_ypsY?t=0)** três a sabedoria ajuda a encarar a vida com mais poder Eclesiastes 7 do versículo 19 a 29 a sabedoria fortalece ao sábio mais do que 10 poderosos que acham na cidade Versículo 19 o sábio teme ao Senhor e portanto não precisa ter medo de qualquer pessoa nem de coisa alguma Salmo 112 caminha com o senhor e está devidamente preparado para enfrentar Os desafios da vida Inclusive a guerra Eclesiastes 9 do Versículo 3 ao 18 quais são alguns problemas da vida que devemos enfrentar e superar o primeiro da lista ao pecado pois não existe ninguém na Terra Sem Pecado Versículo 20 observar também primeira reis 8:46 somos culpados tanto dos pecados de omissão não há homem justo sobre a terra que faça o bem como um dos pecados de comissão e que não pegue quando caminhamos no temor de Deus e seguimos sua sabedoria somos capazes de detectar detectar e derrotar o inimigo quando ele vem nos tentar a sabedoria nos conduz e nos guarda em nossa jornada diária outro
+
+**[01:20](https://youtu.be/1z3u_k_ypsY?t=80)** problema que enfrentamos é o que as pessoas dizem a nosso respeito Versículo 21 Versículo 22 a pessoa sabe não presta atenção as fofocas em circulação pois tem coisas mais importantes a fazer Charles expulsam dizia aos alunos disse seminário que o pastor deveria ser cego de um dos olhos e surdo de um dos ouvidos não podemos deter a língua das pessoas dizia de modo que o melhor a fazer é deter os próprios ouvidos e não dar atenção ao que é dito ao mundo repleto de conversa fiada aí fora e aquele que dá ouvidos a tudo sempre terá o que fazer é evidente que para ser honestos provavelmente teremos de confessar que já falamos de outros Salmos 38 Mateus 7 Versículo 1 ao 3 o terceiro problema é Nossa incapacidade de entender tudo que Deus está fazendo neste mundo Versículo 23 a 25 quer dizer a X3 11clesiastes 8:17 até mesmo Salomão com toda sabedoria que havia recebido de Deus não conseguia compreender tudo que há no mundo como Deus controla todas as coisas e os propósitos que Deus tem em mente Salomão procurou o juízo razão de tudo mas não encontrou uma resposta
+
+**[02:38](https://youtu.be/1z3u_k_ypsY?t=158)** definitiva as suas perguntas porém o sábio está ciente de sua falta de conhecimento e isso contribui para sua sabedoria por fim o sábio deve tratar da natureza pecaminosa da humanidade em geral Versículo 26 até o 29 Salomão começa com a mulher pecadora a prostituta que enredo os homens e os conduza a morte Versículo 26 Provérbios 2 Versículo 16 ao 19 provérbios 5 Versículo 3 ao 6 provérbios 6 Versículo 24 a 26 problema 7 Versículo 5 ao 27 o próprio Salomão havia caído nas armadilhas de várias mulheres estrangeiras que o seduziram para longe do Senhor e que levaram a adorar seus Deuses pagãos a primeira reis 11 a maneira de escapar da mulher perversa é Temer a Deus e procurar ali agradar Salomão conclui que a raça humana como um todo está preso ao pecado e que um homem dentre mil era Sábio e nenhuma mulher o número mil é sugestivo ao se considerar a primeira reis 11 e 3 não devemos pensar que Salomão considerava as mulheres menos inteligentes que os homens pois não é esse o caso o rei apresenta um conceito favorável das mulheres em Provérbios 12 Versículo
+
+**[03:57](https://youtu.be/1z3u_k_ypsY?t=237)** 4 versus 14 Versículo 1 para as 18 Versículo 22 para 19 Versículo 41 Versículo 10 Eclesiastes 99 e sem dúvida alguma encantareis no livro de provérbios Salomão chega a retratar a sabedoria de Deus com a linda mulher Eclesiastes 1:20 Eclesiastes 81 fizesse 91 no entanto é preciso lembrar sempre que as mulheres daquela época não possuíam a liberdade nem a posição que ocupam na sociedade de hoje que de modo algum era comum uma mulher possuir o mesmo nível de instrução que um homem uma mulher governar sobre a Terra era considerado um julgamento de Deus Isaías três doze lembrando porém de Miriam e Débora duas líderes de grande competência Deus criou o homem Adão como ser Justo mas Adão desobedeceu a Deus e caiu um pecado de modo que agora todos os homens são pecadores que procuram várias invenções engenhosas uma vez que foi criado a imagem de Deus o homem tem a capacidade de compreender e de usar as forças que Deus colocou na natureza mas nem sempre usa essa capacidade de maneira de maneiras construtivas cada avanço da ciência parece abrir uma nova
+
+**[05:15](https://youtu.be/1z3u_k_ypsY?t=315)** Caixa de Pandora para o mundo e agora nos vemos as voltas com o ar e a água poluídos e com recursos naturais esgotados Além disso o ser humano usa as suas aptidões para criar formas sedutoras de pecado que destroem indivíduos e nações Sem dúvida Há muitos Laços e armadilhas neste mundo perverso mas a pessoa que possui sabedoria pedidosa tem o poder de livrar de se livrar de tudo isso assim Salomão prova que sua argumentação está correta a sabedoria pode tornar a vida melhor mas claro e mais forte talvez não sejamos capazes de compreender tudo que Deus está fazendo mas temos sabedoria suficiente para viver de modo a fazer o bem a outros a glorificar a Deus nota JP 1 Becker Dr Ernest de Daniel of de negação da morte de Niall A negação da Morte free press 1975 dois spurgeon Charles to my studers eleições meus alunos versão Marshall Morgan and Scott 1965 página 300 e 21 talvez não sejamos capazes de compreender tudo que Deus está fazendo
+
+**[06:33](https://youtu.be/1z3u_k_ypsY?t=393)** nós temos sabedoria suficiente para viver de modo a fazer o bem o bem o bem a outros e a glorificar a Deus

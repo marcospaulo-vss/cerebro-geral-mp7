@@ -1,0 +1,35 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Gênesis"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 14
+canal: "Pr. Moisés Câmara"
+video: https://www.youtube.com/watch?v=nYq6hOdm7HM
+duracao: 09:57
+palavras: 1078
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# A Árvore do Conhecimento é Proibida (Gn 2.16,17) - Matthew Henry (1662 - 1714)
+
+> Matthew Henry · Comentário de Gênesis, leitura do canal Pr. Moisés Câmara. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=nYq6hOdm7HM)
+
+**[00:01](https://youtu.be/nYq6hOdm7HM?t=1)** metel Henry comentário bíblico antigo testamento livro de Gênesis tema deste comentário bíblico A árvore do conhecimento é proibida sustentado pelo texto de Gênesis Capítulo 2 Versículos 16 e 17 E ordenou Senhor Deus ao homem dizendo de toda a árvore do jardim comerás livremente mas da árvore da ciência do bem e do mal dela não comerás porque no dia em que dela comeres certamente morrerás Gênesis Capítulo 2 verso 16 e 17 Observe aqui ponto número um a
+
+**[01:34](https://youtu.be/nYq6hOdm7HM?t=94)** autoridade de Deus sobre o homem como uma criatura que tinha razão e liberdade de decisão o Senhor Deus ordenava que o homem que agora era uma pessoa pública o pai representante de toda a humanidade recebesse a lei assim como tin recentemente recebo uma natureza para si mesmo e para todos os seus ordenava a todas as criaturas de acordo com a sua capacidade o curso definido da natureza é uma lei Salmo 148 vero 6 e 104 vero 9 As Feras têm seus respectivos instintos mas o homem foi criado capaz de desempenhar um serviço racional e portanto recebeu não somente as ordens de um criador mas as ordens de um príncipe e um mestre embora Adão fosse um homem grandioso um homem muito bom e um homem muito feliz ainda assim o Senhor Deus lhe deu ordens e o mandamento não representou nenhum menos preso à sua grandeza nem reprovação a sua bondade nem alguma diminuição de alguma forma a sua
+
+**[02:52](https://youtu.be/nYq6hOdm7HM?t=172)** felicidade devemos reconhecer o direito que Deus tem de nos governar e de que nossas próprias obrigações seas por ele e nunca permitir que nenhuma vontade própria Nossa entre em contradição ou em competição com a santa vontade de Deus ponto número aa L desta autoridade ao prescrever ao homem o que ele deveria fazer e em que termos deveria estar com o seu Criador aqui temos primeiro uma confirmação da sua atual Liberdade com a concessão de toda árvore do Jardim comerás livremente isto era não somente uma concessão de liberdade a ele de tomar os deliciosos frutos do Paraíso como recompensa pelos seus cuidados e esforços para lavá-lo e guardá-lo primeiro os Coríntios Capítulo 9 verso 710 Mas além disto uma garantia de vida
+
+**[04:12](https://youtu.be/nYq6hOdm7HM?t=252)** para ele vida Imortal desde que houvesse a sua obediência pois estando A Árvore da Vida colocada no meio do Jardim verso 9 como o seu coração e a sua alma Deus avisava particularmente com esta concessão e por isto quando Depois da sua rebelião esta concessão é cancelada não se sabe de nenhuma outra árvore do Jardim sendo proibida a ele exceto a Árvore da Vida Capítulo 3 verso 22 da qual está escrito que ele poderia ter comido e vivido eternamente Isto é nunca ter morrido nem perdido jamais a sua felicidade permaneça Santo como você é em conformidade com a vontade do seu criador e permanecerá feliz como é desfrutando do favor do seu Criador seja neste Paraíso ou em outro melhor assim mediante a condição da Obediência pessoal perfeita e Perpétua Adão teria segurado o paraíso a si mesmo e aos seus herdeiros para sempre segundo um teste a sua obediência com ardor da perda de toda a sua felicidade mais outra árvore que está muito próxima a árvore da vida
+
+**[05:33](https://youtu.be/nYq6hOdm7HM?t=333)** pois está escrito que Ambas estão no meio do Jardim e que é chamada de árvore da ciência do bem e do mal dela não comerás porque no dia em que dela comeres certamente morrerás como se ele tivesse dito saiba Adão que agora você depende do seu próprio Bom Comportamento você foi colocado no Paraíso em teste seja Submisso seja obediente e viverá para sempre caso contrário você será tão infeliz como agora é feliz aqui Adão é ameaçado com a morte em caso de desobediência certamente morrerás o que denota uma sentença segura e terrível da mesma forma como na primeira parte deste concerto comera indica uma concessão livre e plena Observe que até mesmo Adão em Inocência foi intimado com um ameaça o medo é um dos instrumentos da Alma pelo qual ela é dominada e controlada se até ele então precisou desta barreira muito mais precisamos nós
+
+**[06:51](https://youtu.be/nYq6hOdm7HM?t=411)** agora a punição contida na Ameaça é a morte morrerás Isto é a árvore da vida lhe será proibida junto com todo o bem que ela representa junto com toda a felicidade que você tem seja em Posses ou em expectativas e você ficará sujeito à morte e a todas as misérias que a antecipam e acompanham Isto foi ameaçado como a consequência imediata do pecado No Dia Em Que dela comeres certamente morrerás Isto é você se tornará mortal e passível de morrer a concessão da imortalidade será revogada e aquela defesa será removida de você você se tornará odioso até a morte como um malfeitor condenado que está morto na lei Adão só recebeu um indulto porque deveria ser a raiz da humanidade na verdade os zalos e precursores da Morte imediatamente o dominarão e a sua vida a partir de então será uma vida agonizante e Isto certamente é uma regra definida pois a alma que pecar essa
+
+**[08:12](https://youtu.be/nYq6hOdm7HM?t=492)** morrerá Adão é tentado com um mandamento positivo não comeu o fruto da árvore da ciência agora era muito adequado testar sua obediência com um mandamento como este porque a razão deste mandamento se origina puramente na vontade do legislador Adão tinha na sua natureza uma versão aquilo que era mal por si só e portanto ele só é tentado em algo que era Malu porque era proibido e sendo uma questão pequena era mais adequada para testar a sua obediência porque esta restrição está colocada sobre os desejo da carne e da mente que na natureza corrupta do homem são as duas grandes Fontes de Pecado esta proibição controla tanto o seu apetite aos deleites sensoriais quanto a sua ambição de conhecimento curioso para que o seu corpo pudesse ser governado pela sua alma e a sua alma pelo seu Deus o homem tinha toda esta tranquilidade e felicidade no estado de Inocência tendo tudo que o coração pudesse desejar para torná-lo tranquilo e feliz como Deus foi bom para ele
+
+**[09:30](https://youtu.be/nYq6hOdm7HM?t=570)** quantos favores ele acumulou sobre ele como eram fá as regras que ele lhe deu como era Generoso o concerto que ele fez com o homem ainda assim o homem uma criatura com honra não compreendeu os seus próprios interesses mas logo se tornou como os animais que perecem

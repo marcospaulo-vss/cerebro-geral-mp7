@@ -1,0 +1,37 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Gênesis"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 30
+canal: "Pr. Moisés Câmara"
+video: https://www.youtube.com/watch?v=r8D5A-y7uAc
+duracao: 11:07
+palavras: 1183
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# A Queixa de Caim (Gn 4.13-15) - Matthew Henry (1662 - 1714)
+
+> Matthew Henry · Comentário de Gênesis, leitura do canal Pr. Moisés Câmara. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=r8D5A-y7uAc)
+
+**[00:01](https://youtu.be/r8D5A-y7uAc?t=1)** metel Henry comentário bíblico antigo testamento livro de Gênesis tema deste comentário bíblico a queixa de Caim firmado no texto de Gênesis Capítulo 4 Versículos 13 a 15 me lanç da face da Terra e da tua F me esconderei e serei fugitivo e errante na terra e será que toda aquele que me achar me matará o senhor porém disse-lhe portanto qualquer que matar Caim sete vezes será castigado e pôs o senhor um sinal em Caim para que não o ferisse qualquer que eu achasse Gênesis Capítulo 4 versos 13 a 15
+
+**[01:34](https://youtu.be/r8D5A-y7uAc?t=94)** temos aqui um relato adicional dos procedimentos contra Caim ponto número um aqui está a queixa de Caim sobre a sentença lavrada contra ele como sendo dura e Severa alguns o fazem falar língua do desespero e a interpretam é maior a minha maldade do que aquela que possa ser perdoada Portanto o que ele diz é uma reprovação e uma afronta A misericórdia de Deus e apenas aqueles que nela esperam terão o seu benefício existe perdão com o Deus dos Perdões para os maiores pecados e pecadores poré aques que per ese acab de trat o peado menoso cond osvel mas Caim parece prefer falar o
+
+**[02:57](https://youtu.be/r8D5A-y7uAc?t=177)** idioma indignação o me castig é mai do que poss suport e assime diz é umaação e uma afronta cont a justia Deus e do exem como se ISO fosil veus Deus Caim o censura não aceitando a punição de sua iniquidade mas discutindo Note que os corações impenitentes sem humildade não são por essa razão reformados pela repreensões de Deus pois eles se consideram ofendidos por elas e é uma prova de grande insensibilidade estarmos mais interessados em nossos Sofrimentos do que em nossos pecados a preocupação de Faraó era relativa apenas a essa morte não a esse pecado Êxodo 10:17 foi assim que Caim agiu aqui ele é um homem vivente e ainda se queixa da punição de seu pecado Lamentações 3:39 ele se julga tratado com muito Rigor quando na realidade está sendo tratado com
+
+**[04:15](https://youtu.be/r8D5A-y7uAc?t=255)** gentileza e ele clama alegando que deve ter havido algum engano quando tem mais razões para se admirar de que esteja fora do inferno ai daquele que assim luta com o seu Criador e que tenta entrar em juízo com seu juiz agora para justificar essa queixa Caim faz comentários a respeito da sentença primeiro ele se vê excluído por ela da generosidade do seu Deus e conclui que sendo amaldiçoado ele é escondido da face de Deus o que é realmente a verdadeira natureza da maldição de Deus os pecadores condenados e amaldiçoados descobrem que assim é aqueles a quem é apartai-vos de mim maldito são amaldiçoados aqueles que são de fato excluídos para sempre do amor e dos cuidados de Deus e de todas as esperanças de sua graça segundo ele se vê expulso de todos os consolos desta vida e conclui que ao ser um fugitivo ele é de fato nesse dia forçado abandonar a superfície da terra assim como os bons não têm lugar na terra também ele não tem um lugar para
+
+**[05:32](https://youtu.be/r8D5A-y7uAc?t=332)** ficar melhor descansar na Sepultura do que não descansar de forma alguma terceiro ele se vê excomungado por ela desligado da igreja e proibido de estar presente em rituais públicos estando suas mãos cheias de sangue Caim não deve trazer mais ofertas vãs Isaías Capítulo 1 versos 13 e 15 Talvez ele quisesse dizer isso quando se queixou de que foi expulso da face da terra por ter sido excluído da igreja a qual ninguém havia ainda abandonado ele foi escondido da face de Deus não lhe sendo permitido vir se apresentar diante do Senhor com os filhos de Deus quarto ele se vê Através disso exposto ao ódio e a hostilidade de toda espécie humana e será que todo aquele que me achar me matará por onde quer que caí peru ele corre perigo de vida ao menos ele pensa assim e como homem dividado ele considera cada um que encontra como se fosse um Meirinho não havia ninguém vivo a não ser os seus parentes próximos até mesmo deles ele que havia sido tão brutal para
+
+**[06:50](https://youtu.be/r8D5A-y7uAc?t=410)** com seu irmão tem um medo legítimo alguns interpretam isso como tudo aquilo que me achar me matará não apenas quem entre os homens mas tudo aquilo entre todas as criaturas vendo ser expulso da proteção de Deus Caim enxerga toda a criação armada contra si mesmo Note que as culpas imperdoáveis enche os homens com terrores constantes provérbio 281 Jó 15 verso 20 e 21 Salmo 53 verso 5 é melhor temer e não pecar do que pecar e não temer o Dr acha que essa frase de Caim deveria ser interpretada como um desejo agora então que qualquer um que me achar possa me matar estando com a alma amargurada ele espera pela morte e ela não vem Jó 3 ver 20 22 como no caso daqueles que estão so fortes tormentos espirituais Apocalipse Capítulo 9 verso 5 e 6 ponto número dois aqui está confirmação
+
+**[08:14](https://youtu.be/r8D5A-y7uAc?t=494)** que o Senhor Deus Expressa em relação à sentença pois quando o senhor julga ele julga com justiça e as sentenças que profere são cumpridas verso 15 Observe primeiro como Caim é protegido da Ira por esta declaração que podemos supor serve como aviso a todo aquele mundo Inicial que havia sido recém-criado qualquer que matar Caim sete vezes será castigado pois isso anularia o castigo sob o qual ele se encontrava que ele seria fugitivo e vagabundo prisioneiros condenados estão sob a proteção especial da Lei aqueles que são designados ao sacrifício da Justiça pública não deve ser sacrificados a vingança pessoal considerando que Deus tinha dito no caso de Caim minha é a vingança eu retribuirei teria sido uma ousada usurpação por parte de qualquer homem tomar espada da mão de Deus esta seria uma desobediência contra uma proclamação expressa da vontade de Deus e por isso seria vingada sete vezes Note que Deus tem sabedoria e design sagrados ao proteger e prolongar até mesmo a vida
+
+**[09:32](https://youtu.be/r8D5A-y7uAc?t=572)** dos homens mais perversos Deus trata alguns de acordo com aquela oração não os mates para que o meu povo se não esqueça espalha pelo teu poder e abate os Salmo 59 verso 11 se Caim tivesse sido morto de imediato ele teria sido esquecido Eclesiastes 8 verso 10 porém agora ele vive enrolado correntes até o pescoço como se fosse um monumento eterno e mais atemorizante da justiça de Deus segundo como ele é marcado pela Vingança o senhor pôs um sinal em Caim para distingui-lo do resto da humanidade e para avisar que ele era o homem que havia matado o próprio irmão ninguém deveria feri-lo mas Todos deveriam estar atentos Deus o estigma assim como alguns criminosos que são queimados na face e Pis sobre ele uma marca tão visível e indelével de infâmia e desonra que faz com que todos os
+
+**[10:51](https://youtu.be/r8D5A-y7uAc?t=651)** sábios se afastem dele de forma que ele não poderia ser mais do que um fugitivo e vagabundo e a escória de tudo e de todos

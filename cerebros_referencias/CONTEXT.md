@@ -1,6 +1,6 @@
 ---
 tipo: indice
-atualizado: 2026-11-05
+atualizado: 2026-11-18
 ---
 
 # Roteador dos cérebros
@@ -46,6 +46,8 @@ Foco atual: IA, automação e mensageria. Aplicação pronta: [[automacao/aplica
 | Luiz Main | Clone digital, voz, lip-sync, esteira de edição, preço de serviço de IA | [[cerebros_referencias/Luiz_Main/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|no perfil]] |
 | Matheus do Excel | Excel e Sheets: fórmula, base, tabela dinâmica, dashboard, macro | [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|no perfil]] |
 | Especialistas Obsidian | Estrutura do cofre, links, modelos, Dataview, captura | [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|no perfil]] |
+| Joseph O'Connor (PNL) | Rapport, perguntas (metamodelo), objeção e ressignificação, linguagem sensorial e redação clara, estratégia de compra, estados, metas bem formuladas | [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Joseph_OConnor_PNL/frameworks/07-riscos-e-limites\|limites]] |
+| Moisés Leal (Moises_Leal) | TikTok Shop, social commerce, mineração de produto, vídeo que vende, live shop | [[cerebros_referencias/Moises_Leal/MAPA_MENTAL#Decisões\|abrir]] | [[cerebros_referencias/Moises_Leal/PERFIL_E_FRAMEWORKS\|abrir]] | [[cerebros_referencias/Moises_Leal/frameworks/06-politicas-seguranca-e-limites\|limites]] |
 | Raian Santos | Só tom provocativo e leitura; não tem método | sem mapa | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|abrir]] | sem seção |
 
 ## Pessoal
@@ -57,7 +59,9 @@ Fora das tarefas de trabalho. São temas ou conteúdos de vida, sem regra de dec
 | Reconquista e manipulação | Término, reaproximação e reconhecer manipulação | [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo\|guia]] · [[cerebros_referencias/Reconquista_e_Manipulacao/PERFIL_E_FRAMEWORKS\|dossiê]] | Vídeos sem dado de resultado; 41 de 50 vendem produto próprio |
 | Lei do silêncio | Contato zero depois do término | [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo\|guia]] · [[cerebros_referencias/Lei_do_Silencio/PERFIL_E_FRAMEWORKS\|dossiê]] · [[cerebros_referencias/Lei_do_Silencio/estudo-30-dias-manipulacao\|estudo]] | O `MANUAL_DE_LEITURA_30_DIAS_MANIPULACAO` não foi conferido contra as fontes |
 | Raique Carmelo | Pregações: propósito, presença, fé | [[cerebros_referencias/Raique_Carmelo/PERFIL_E_FRAMEWORKS\|dossiê]] | Leitura por amostra de 4 das 108 pregações |
+| Daniel Goleman (Inteligência Emocional) | Me entender: raiva, ansiedade, tristeza, autoconsciência, motivação, empatia, brigas de casal, família, trauma e temperamento | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL#Decisões\|Decisões]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA\|consulta]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|perfil]] | Livro de 1995: "QE vale mais que QI" é exagero; não substitui terapia ([[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/frameworks/07-riscos-e-limites\|limites]]) |
 | Pablo Marçal | Família, identidade e networking | [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL#Decisões\|Decisões]] · [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|perfil]] | Só os frameworks 07 a 11, de networking, entram em trabalho, se pedido. Foram escritos antes da transcrição: são hipótese até conferir |
+| Felipe Alves (*A Ordem*) | Mentalidade, estoicismo, disciplina, carisma, linguagem não verbal, relacionamentos, shape natural e resenhas de livros | [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL\|mapa]] · [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS\|perfil]] | Cérebro pessoal concluído: 49 vídeos + 23 PDFs + 7 frameworks ([[cerebros_referencias/Felipe_Alves/frameworks/07-sintese-livros-e-limites-eticos\|limites]]) |
 
 ## Cérebro novo
 

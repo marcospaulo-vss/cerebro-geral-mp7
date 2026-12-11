@@ -1,0 +1,31 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Eclesiastes"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 18
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=C1ESXJKvIuM
+duracao: 08:00
+palavras: 938
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Eclesiastes | 3. Olhar adiante: a morte é certa para todos | Comentário Expositivo Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Eclesiastes, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=C1ESXJKvIuM)
+
+**[00:00](https://youtu.be/C1ESXJKvIuM?t=0)** três olhar adiante a morte é certa para todos Eclesiastes 3 do Versículo 15 ao 22 Salomão menciona certeza da morte em Eclesiastes 2 do Versículo 12 ao 23 e volta a falar nesse assunto várias vezes antes do final do livro Eclesiastes 48clesiastes 5 15 Eclesiastes 5 16 Eclesiastes 6 Eclesiastes 88 fizesses 92 Versículo 3 Versículo 12 Eclesiastes 12:7 Versículo 8 vida morte tempo e Eternidade todos são ingredientes que constituem Nossa breve existência neste mundo e que não devem ser ignorados o Versículo 15 nos traz a memória Eclesiastes 1 do Versículo 9 ao 11 e garante que Deus está no controle do ciclo da vida o passado parece se repetir de modo que nada há pois novo debaixo do Sol Eclesiastes 19 mas Deus pode entrar na história e fazer o que lhe parece melhor seus muitos milagres são provas de que o ciclo é um padrão não a prisão
+
+**[01:21](https://youtu.be/C1ESXJKvIuM?t=81)** seu próprio filho entrou na existência humana por meio de um Nascimento miraculoso Então morreu na cruz e ressuscitou conquistando desse modo ciclo de vida e morte pelo fato de Cristo ter rompido esse círculo vicioso pode nos tornar parte de uma nova criação que supera o tempo e a morte segunda Coríntios 5 do Versículo 17 ao 21 Salomão acrescenta aqui outra ideia Deus fará renovar-se o que se passou Versículo 15 os estudiosos não apresentam um consenso quanto a tradição a tradução dessa frase literalmente o original diz Deus busca aquilo que passa rapidamente ao que parece Salomão diz que o tempo passa rapidamente foge de nós mas Deus o acompanha aí nos últimos dias pedirá que prestemos conta do que fizemos com o tempo Eclesiastes 12 e 14 isso se encaixa com os versículos 16 e 17 em quem Salomão em que Salomão testemunhas injustiças de sua época e se pergunta por que o
+
+**[02:39](https://youtu.be/C1ESXJKvIuM?t=159)** julgamento Divino não vem logo como é possível Deus está no controle quando há tanta perversidade em nosso mundo quando os ímpios prosperam em seu pecado e os justos sofrem sua obediência Salomão não foi o primeiro a fazer essa pergunta nem será o último porém mas uma vez se consolou com duas certezas Deus tem um tempo para todas as coisas inclusive o julgamento Eclesiastes 8 Versículo 6 Versículo 11 e está cumprindo seus propósitos eternos por meio dos atos dos seres humanos até mesmo dos perversos Sem dúvida Deus julgará quando a história tiver chegado ao fim mas Deus já está julgando o Versículo 18 Deus prova os seres humanos Com as experiências da vida revela a verdadeira natureza do ser humano está peneirando a humanidade isso porque quando o homem deixa Deus de fora de sua vida torna-se semelhante ao animal Salmo 32 Versículo 9 provérbios 7 segundo Pedro 2 Versículo 19 Versículo 20 ele vive como um animal e morre como
+
+**[03:58](https://youtu.be/C1ESXJKvIuM?t=238)** um animal devemos ter cuidado para não interpretar incorretamente os versículos 19 e 20 e chegar à conclusão equivocada de Que Não Existe diferença algum entre os seres humanos e os animais Salomão está apenas exaltando que os homens e os Animais têm duas coisas em comum ambos morrem o corpo de ambos volta ao Pó Gênesis 2 7 Gênesis 3:19 uma vez que foi feito a imagem de Deus o ser humano tem uma vantagem discutiva sobre os animais do que se refere a vida mas no que se refere à morte o homem não tem qualquer vantagem como os animais ele também se transforma em pó evidente que as pessoas salvas pela fé em Jesus Cristo um dia serão ressurretas e receber um corpo glorificado próprio para o seu lar Celestial primeira Coríntios 15:35 a Bíblia diz que a morte ocorre quando o espírito Deixa o Corpo Tiago 2 26 Gênesis 35 18 Lucas 8:55 no Versículo 21 Salomão mostra que os seres humanos e os Animais não experimentam a morte da mesma forma apesar de ambos voltarem ao Pó depois que morrer depois que morre
+
+**[05:18](https://youtu.be/C1ESXJKvIuM?t=318)** o espírito do ser humano vai para Deus Eclesiastes 12:7 enquanto o espírito animal simplesmente Deixa de existir encontramos contraste semelhante no Salmo 49 o pregador encerra essa sessão dos lembrando mais uma vez de que devemos aceitar a vida que Deus nos concede e desfrutar enquanto podemos Versículo 22 ninguém sabe o que o futuro nos reserva aí mesmo que soubéssemos não Poderíamos voltar à Vida Depois Que morremos e começar a desfrutar outra vez Eclesiastes 6 12 Eclesiastes 7 14 Eclesiastes 93 sabendo que Deus exerce controle soberano sobre a vida Eclesiastes 3:1 podemos nos susei sujeitar a ele e ter paz Deus tem em suas mãos a chave do desconhecido estou feliz assim se a chave estivesse em outras mãos ou se ele a entregasse a mim talvez ficaria não conheço os planos dele para o futuro mas de uma coisa sei bem
+
+**[06:39](https://youtu.be/C1ESXJKvIuM?t=399)** tem o sorriso dele e sua graça Refúgio Seguro enquanto não vou para o além depois pesquisa a história do ji packer você vai entender o poema a fé aprende a viver com os aparentes Absurdos em coerências pois vivemos de promessas não de explicações não podemos explicar a vida não devemos experimentá-la mas devemos experimentá-la quer suportando-a quer desfrutando Salomão nos convida aceitar a vida a desfrutá-la e a nos contentarmos não devemos jamais nos contentar conoscos mesmo mesmos mas devemos sim nos contentar com o que Deus nos dá nesta vida se crescemos em caráter no temor do senhor e se vivermos pela fé seremos capazes de dizer como Paulo porque aprendi a Viver Contente em toda e qualquer situação vivem esses Capítulo 4 Versículo 11

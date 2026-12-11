@@ -33,10 +33,16 @@ Voltar para [[cursos/CONTEXT]].
 | Jev, vídeos internacionais (fundador, tutoriais, críticos) | lido e aplicado (27 vídeos, 12,8 h); cérebro em cerebros_referencias/Jev_TypeSafe | 2026-10-23 | [[cursos/jev-youtube-gringo/CURSO]] |
 | Reconquista e manipulação no término (YouTube) | lido (100 vídeos, 26,8 h, português e inglês); dossiê em cerebros_referencias/Reconquista_e_Manipulacao | 2026-11-04 | [[cursos/reconquista-e-manipulacao-youtube/CURSO]] |
 | Pregações do Pr. Raique Carmelo (Get Church TV, YouTube) | lido por amostra (108 pregações, 99,5 h); dossiê em cerebros_referencias/Raique_Carmelo | 2026-11-04 | [[cursos/pregacoes-raique-carmelo-youtube/CURSO]] |
+| Bíblia em transcrição (16 edições, YouTube; pt, en, es) | transcrição em andamento; não é texto de referência | 2026-11-05 | [[cursos/biblia-youtube/CURSO]] |
+| Comentários bíblicos em áudio (Henry, Wiersbe, Spurgeon, Lloyd-Jones, Calvino e outros; YouTube; pt, en) | transcrição em andamento; não substitui o livro | 2026-11-07 | [[cursos/comentarios-biblicos-audio/CURSO]] |
 | Excel Inovador Express (Matheus do Excel) | concluído (196 aulas transcritas); cérebro em cerebros_referencias/Matheus_do_Excel | 2026-10-27 | [[cursos/excel-inovador-express-matheus-do-excel/CURSO]] |
 | AI Creator PRO (Luiz Main) | concluído (67 aulas transcritas); cérebro em cerebros_referencias/Luiz_Main | 2026-10-23 | [[cursos/ai-creator-pro-luiz-main/CURSO]] |
 | A Base de Tudo (Pablo Marçal) | concluído (12 blocos, 66 sub-aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/a-base-de-tudo-pablo-marcal/CURSO]] |
 | Networking Pro (Pablo Marçal) | concluído (32 aulas); cérebro em cerebros_referencias/Pablo_Marcal | 2026-10-27 | [[cursos/networking-pro-pablo-marcal/CURSO]] |
+| Manual de PNL, Joseph O'Connor (YouTube, audiobook) | lido (1 vídeo, 11,3 h, 16 capítulos); cérebro em cerebros_referencias/Joseph_OConnor_PNL | 2026-11-17 | [[cursos/manual-pnl-joseph-oconnor-youtube/CURSO]] |
+| Ciência do TikTok Shop (Moisés Leal) | concluído (67 aulas transcritas, 6.08 h); cérebro em cerebros_referencias/Moises_Leal | 2026-11-30 | [[cursos/ciencia-tiktok-shop-moises-leal/CURSO]] |
+| Inteligência Emocional, Daniel Goleman (YouTube, audiobook) | estudado: cérebro pessoal com 18 notas de capítulo (2 vídeos, 16 capítulos) | 2026-11-18 | [[cursos/inteligencia-emocional-goleman-youtube/CURSO]] |
+| A Ordem 2024 (Felipe Alves) | concluído e estudado (49 vídeos, 24.91 h, 35.90 GB + 23 PDFs, 6 notas e 7 frameworks); cérebro em cerebros_referencias/Felipe_Alves | 2026-12-01 | [[cursos/a-ordem-felipe-alves/CURSO]] |
 
 Visão por área (copy, comercial, mensageria, agentes, organização): [[cursos/mapa-de-valor]].
 Cérebro de copy do Ladeira (por tema): [[cerebros_referencias/Leandro_Ladeira/frameworks/CONTEXT]]. Cérebro de referência do Ladeira com as 157 aulas estudadas: [[cerebros_referencias/Leandro_Ladeira/PERFIL_E_FRAMEWORKS]].

@@ -1,0 +1,62 @@
+---
+tipo: transcricao
+atualizado: 2026-11-06
+versao: "A Mensagem"
+lingua: pt
+livro: "Malaquias"
+ordem: 46
+canal: "Ponto com a Palavra"
+videos: 4
+duracao: 17:05
+palavras: 2025
+capitulos_marcados: 4 de 4
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Malaquias · A Mensagem
+
+> Transcrição da fala do vídeo (Legenda automática do YouTube (pt-orig)), canal Ponto com a Palavra. Tem erros de reconhecimento e não tem numeração de versículos: não use como texto de referência.
+
+## Capítulo 1
+
+[ver vídeo](https://www.youtube.com/watch?v=Neag8Vczwis)
+
+**[00:00](https://youtu.be/Neag8Vczwis?t=0)** o Malaquias capítulo 1 uma mensagem a palavra do eterno a Israel por meio de melancia e o interno disse eu amo vocês vocês responderam hum Será mesmo de que módulos amast é só olhar para a história essa é a resposta do eterno e vejam como o tratei você Jacó de maneira diferenciada de Esaú reduzir o arrogantes a um montículo de terra transformei todo o seu país numa cidade fantasma e quando eu durmo Esaú disse fomos arrasados mas vamos nos pôr de pé e começar do zero o senhor dos exércitos de anjos disse pois tem para ver no que vai dar e quando eu uso arrasar vocês vão ficar no chão as pessoas vão olhar rapidamente para vocês de dizer Terra do mal e também a tribo amaldiçoada por Deus É sim dei uma boa olhada então vocês vão ver como os Amém e como fui fiel e vocês
+
+**[01:23](https://youtu.be/Neag8Vczwis?t=83)** vão querer ainda mais dizendo que o eterno seja maior ainda e ultrapasse as fronteiras de Israel e não é verdade que um filho honra seu pai e um trabalhador honra seu patrão assim se sou o pai de vocês Cadê a honra se sou seu patrão Cadê o respeito o senhor dos exércitos de anjos está chamando vocês a responsabilidade vocês sacerdotes estão me desprezando vocês dizem Como assim como estamos te desprezando com esse culto ordinário mal feito e desonroso que me oferecem a e Vocês perguntam o que queres dizer com desonroso o que há de tão desonroso nisso quando vocês dizem voltar do eterno já não tem importância o culto ao eterno não é prioridade isso é desonroso e quando vocês oferecem animais e imprestáveis para o sacrifício no culto animais de que estão tentando se livrar animais cegos doentes e aleijados isso não é desonroso tendem aplicar um golpe
+
+**[02:44](https://youtu.be/Neag8Vczwis?t=164)** desses no gerente do banco no prefeito Onde vocês acham que vão parar I perguntou senhor dos exércitos de anjos e dobre os joelhos e ore para que os seja misericordioso com vocês vocês sacerdotes meteram todo o povo em Apuros com esse tipo de Conduta acho que vou prestar atenção em vocês pergunta o senhor dos exércitos de anjos porque alguém não fecha simplesmente as portas do templo pondo uma tranca Assim nenhum de vocês poderá entrar e brincar de religião com esse culto sem sentido Não estou satisfeito o senhor dos exércitos de anjos não está satisfeito eu não quero mais esse culto de faz de conta Olá eu sou honrado em todo o mundo e em todo mundo existem pessoas que sabem e adorar que me honram e oferecem a mim o melhor que possuem a Íris Estão dizendo em todos os lugares Deus é o amor esse senhor dos exércitos de anjos todos menos vocês em vez de me Honrar vocês me insultam vocês me
+
+**[04:06](https://youtu.be/Neag8Vczwis?t=246)** insultam quando dizem adoração é importante e o que levamos para adoração Não interessa bom e quando dizem que coisa mais sem graça isso não faz diferença alguma para mim vocês agem de forma tão arrogante empinando o nariz vocês são arrogantes comigo senhor dos exércitos de anjos e quando de fato me oferecem alguma coisa é uma esmola algo defeituoso inútil e vocês acham que vou aceitar isso é o eterno que está falando com vocês que seja amaldiçoado aquele que faz alarde dizendo que vai fazer algo Grande para mim um sacrifício dispendioso digamos e na última hora aparece com algo insignificante inútil Olá eu sou um grande rei o senhor dos exércitos de anjos honrado todo mundo e não vou aceitar isso
+
+## Capítulo 2
+
+[ver vídeo](https://www.youtube.com/watch?v=BW8rK5DmCgk)
+
+**[00:00](https://youtu.be/BW8rK5DmCgk?t=0)** o Malaquias capítulo dois agora Ouçam esta acusação sacerdotes se vocês se negarem a ouvir com disposição para obedecer e se negarem a honrar a mim o senhor dos exércitos de anjos em adoração vou amaldiçoar todos vocês vou trocar todas as suas bênçãos por maldições aliás as maldições já estão em Ação porque vocês não levam a sério essa questão de me Honrar sim e a maldição vai se estender aos seus filhos vou esfregar no rosto de vocês as sobras de comida estragada as das suas festas é isso que os aguarda e talvez isso ajude vocês acordar talvez a rir vocês reconheçam que estou acusando vocês com o propósito de dar novo fôlego a minha aliança com Levi Aliança do senhor dos exércitos de anjos minha aliança com Levi foi para dar Vida e Paz a cumprir minha parte na aliança com ele e ele me honrou Ele viveu com reverência e temor diante de mim ele ensinou a verdade não mentiu ele andou comigo em
+
+**[01:19](https://youtu.be/BW8rK5DmCgk?t=79)** paz e retidão ele protegeu muitos impedindo que caísse em na valeta e assim os Manteve na estrada e é tarefa dos sacerdotes ensinar a verdade as pessoas olham para eles esperam uma orientação e o sacerdote é o mensageiro do senhor dos exércitos de anjos é mas vocês sacerdotes que abandonaram o caminho dos sacerdotes se o ensino trouxe confusão a vida de muita gente vocês corromperam Aliança do sacerdote Levi o senhor dos exércitos de anjos é quem diz isso por isso estou mostrando a todos quem vocês estão de verdade todos vão se indignar com vocês e vão evitá-los por que não vivem como eu disse que deveriam viver e não est Não minha revelação de forma correta e Imparcial não somos todos descendentes de um mesmo pai não fomos todos criados pelo mesmo Deus porque então não nos entendemos porque profanamos aliança dos nossos antepassados que nos une Judá Enganou o eterno uma violação repugnante
+
+**[02:38](https://youtu.be/BW8rK5DmCgk?t=158)** da confiança em Israel e Jerusalém me ajudar profanou a santidade do eterno ao se apaixonar por mulheres estrangeiras e sair por aí com elas mulheres que adoram Deuses estrangeiros que a maldição do eterno caia sobre os que fazem isso expulsem nos de casa e da família ele já não estão qualificados a ser parte da comunidade mesmo que ofereçam os maiores sacrifícios ao senhor dos exércitos de anjos ó e aqui está a segunda ofensa vocês veem um lugar de adoração com sua choradeira Fundação porque não recebem do eterno que pedem e sabem porque é simples porque o eterno estava lá como testemunha quando você fez seus votos de casamento a sua jovem noiva e agora quebrou esses votos quebrou o elo de fidelidade com sua companheira de promessa a mulher da sua aliança e foi o eterno que fez o casamento não você seu espírito permeia até os menores detalhes dessa união e o que ele espera o casamento hora filhos de Deus portanto guarde o espírito do casamento dentro de
+
+**[03:58](https://youtu.be/BW8rK5DmCgk?t=238)** você não trai a sua esposa eu odeio o divórcio odeio desmembramento violento dá uma carga do casamento e portanto cuide-se não baixem aguarda não traiam vocês canção eterno com toda essa falação e como nós alcançamos Vocês perguntam ao dizer o eterno ama tanto os pecadores quanto os pecados o eterno da má todos e também por dizer juizo o eterno É bom demais para julgar
+
+## Capítulo 3
+
+[ver vídeo](https://www.youtube.com/watch?v=fF4IlZtysfs)
+
+**[00:00](https://youtu.be/fF4IlZtysfs?t=0)** o Malaquias capítulo 3 e vejam estou enviando o meu mensageiro adiante de vocês ele vai preparar a estrada para mim de repente do nada o líder que vocês têm esperado vai entrar no seu tempo sim o mensageiro da Aliança aquele que vocês tenha guardado vejam ele está a caminho mensagem da boca do senhor dos exércitos de anjos é mas quem vai suportar a vinda Dele quem vai sobreviver a essa aparição ele será como o fogo em campo existente da fornalha do fundidor será como detergente mais forte da lavanderia ele vai se sentar no seu lugar como o refinador de prata como a lavadeira diante da roupa suja ele vai esfregar os sacerdotes e Levitas até que estejam limpos vai refinar os como ouro e prata até que estejam adequados para o eterno preparados para apresentar ofertas de Justiça só então Judá e Jerusalém estarão prontos e serão agradáveis ao eterno como acontecia há muito tempo
+
+**[01:19](https://youtu.be/fF4IlZtysfs?t=79)** atrás É sim estou a caminho para executar o juízo sobre vocês eu vou apresentar provas convincentes contra os feiticeiros os adúlteros os mentirosos os que exploram os trabalhadores os que tiram vantagem das viúvas e dos órfãos os que não são hospitaleiros com os desabrigados enfim contra qualquer um que não me honre e a mensagem do senhor dos exércitos de anjos eu sou o eterno sim eu ouço não mudei e por eu não ter mudado vocês descendentes de Jacó não foram destruídos e vocês tem uma história longa de negligência aos meus mandamentos Não fizeram nada do que eu mandei fazer voltem para mim e eu voltarei para vocês diz o senhor dos exércitos de anjos aí Vocês perguntam e como Voltaremos e comecem pela unicidade pessoas honestas Rubão a Deus mas vocês me roubam dia após dia Vocês perguntam e como temos de roubado
+
+**[02:40](https://youtu.be/fF4IlZtysfs?t=160)** e nos dízimos e nas ofertas e dessa forma e vocês estão debaixo de maldição todos vocês porque Estão me roubando Tragam o dízimo completo para o tesouro do templo para que haja Ampla provisão na minha casa põe o minha prova e vejo se não vou abrir o próprio céu para vocês e derramar bençãos além dos seus sonhos mais improváveis no que depender de mim Vou defender vocês contra os saqueadores e proteger seus Campos e hortas contra os ladrões Oi e a mensagem do senhor dos exércitos de anjos e vocês serão aclamados Como o povo mais feliz e vão experimentar o que é ser um país que sabe o que é graça e o senhor dos exércitos de anjos é que está dizendo isso o eterno diz vocês disseram palavras duras contra mim Vocês perguntam quando é que fizemos isso quando vocês disseram não vale a pena servir a Deus o que ganhamos com isso quando fizemos o que ele nos pediu E andamos por aí de cara amarrada teve um
+
+**[04:00](https://youtu.be/fF4IlZtysfs?t=240)** dos sério senhor dos exércitos de anjos Que diferença isso fere os outros quebram todas as regras e saem Muniz eles foram Deus ao limite está em eleitos e bom então Aqueles cuja vida unravel eterno se reuniram e discutiram o assunto vai ter não viu que eles estavam fazendo e ficou atento a toda a conversa ouvindo tudo foi aberto um livro na presença do eterno e foi lavrada a ata dessa reunião e todos os nomes dos que temiam eterno foram anotados os nomes de todos os que honraram o nome do eterno o senhor dos exércitos de anjos disse eles são meus todos os meus eles vão receber Tratamento especial quando eu entrar em Ação vou tratar a luz com a mesma consideração e carinho com que os pais tratam os filhos que os honra a e Vocês verão outra vez a diferença entre Quem faz o que é direito e quem não faz entre servir o eterno e não servillo
+
+## Capítulo 4
+
+[ver vídeo](https://www.youtube.com/watch?v=HGDXMlo11Ic)
+
+**[00:00](https://youtu.be/HGDXMlo11Ic?t=0)** o Malaquias capítulo 4 podem ter certeza disto está chegando o dia em que tudo será devastado com um incêndio na floresta os arrogantes serão Queimados como gravetos até virarem nutrição retorcido não sobrará nada a não ser terra chamuscada e cinzas serão dia de escuridão é mas para vocês viram nascer do sol o sol da justiça vai surgir sobre aqueles que honram o meu nome e a cura vai irradiar de suas asas e vocês vão explodir de energia saltando e brincando como potros e pisaram os maus eles não serão nada mais que cinzas debaixo dos pés de vocês naquele dia o senhor dos exércitos de anjos é quem diz isso não esqueçam e ponha-o em prática Revelação que dei por meio do meu servo Moisés a revelação que ordenei no monte horeb para todo o Israel todas as regras e procedimentos para a vida correta é mas olhem também para frente estou enviando o profeta Elias para preparar o
+
+**[01:21](https://youtu.be/HGDXMlo11Ic?t=81)** caminho para o grande dia do eterno o dia do julgamento decisivo ele vai convencer os pais a cuidar dos filhos e os filhos a olhar com respeito para os pais se eles se recusarem eu virei e porei o país debaixo de maldição

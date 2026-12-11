@@ -182,32 +182,36 @@ def load_data(base_dir, curso_nome=None):
     
     # 1. Tentar detectar curso ativo
     cursos_dir = base_path / "cursos"
-    candidatos = []
-    if curso_nome:
-        candidatos.append(cursos_dir / curso_nome)
-    
-    # Detecta automaticamente
-    if cursos_dir.exists():
-        for d in cursos_dir.iterdir():
-            if d.is_dir() and (d / "progresso.json").exists():
-                candidatos.append(d)
-                
-    if not candidatos:
-        # Fallback para a raiz
-        candidatos.append(base_path)
+    explicit_dir = (cursos_dir / curso_nome) if curso_nome else None
+    if explicit_dir and explicit_dir.exists():
+        target_dir = explicit_dir
+    else:
+        candidatos = []
+        if explicit_dir:
+            candidatos.append(explicit_dir)
 
-    # Prioriza o curso que estiver em execução ativa
-    target_dir = candidatos[0]
-    for c in candidatos:
-        prog_file = c / "progresso.json"
-        if prog_file.exists():
-            try:
-                data = json.loads(prog_file.read_text(encoding="utf-8"))
-                if data.get("em_andamento") and data.get("em_andamento").get("etapa") != "⏸️ Pausado pelo Usuário":
-                    target_dir = c
-                    break
-            except Exception:
-                pass
+        # Detecta automaticamente
+        if cursos_dir.exists():
+            for d in cursos_dir.iterdir():
+                if d.is_dir() and (d / "progresso.json").exists():
+                    candidatos.append(d)
+
+        if not candidatos:
+            # Fallback para a raiz
+            candidatos.append(base_path)
+
+        # Prioriza o curso que estiver em execução ativa
+        target_dir = candidatos[0]
+        for c in candidatos:
+            prog_file = c / "progresso.json"
+            if prog_file.exists():
+                try:
+                    data = json.loads(prog_file.read_text(encoding="utf-8"))
+                    if data.get("em_andamento") and data.get("em_andamento").get("etapa") != "⏸️ Pausado pelo Usuário":
+                        target_dir = c
+                        break
+                except Exception:
+                    pass
 
     prog_file = target_dir / "progresso.json"
     progresso = {"concluidos": [], "em_andamento": None}
@@ -326,7 +330,12 @@ def render_dashboard(base_dir, curso_slug=None, clear_screen=True):
 
     # Checar worker
     is_worker_alive, worker_pid, worker_cpu = check_worker_process("processar_")
-    status_tag = f"{GREEN}🟢 ATIVO (PID: {worker_pid} | CPU: {worker_cpu}%){RESET}" if is_worker_alive else f"{YELLOW}⏸️ AGUARDANDO / PAUSADO{RESET}"
+    if num_concluidos >= total_aulas and total_aulas > 0:
+        status_tag = f"{GREEN}🏁 CONCLUÍDO 100%{RESET}"
+    elif is_worker_alive:
+        status_tag = f"{GREEN}🟢 ATIVO (PID: {worker_pid} | CPU: {worker_cpu}%){RESET}"
+    else:
+        status_tag = f"{YELLOW}⏸️ AGUARDANDO / PAUSADO{RESET}"
 
     # Metadados do Curso e Fonte
     curso_titulo = progresso.get("curso", "Formação - Promova Web")

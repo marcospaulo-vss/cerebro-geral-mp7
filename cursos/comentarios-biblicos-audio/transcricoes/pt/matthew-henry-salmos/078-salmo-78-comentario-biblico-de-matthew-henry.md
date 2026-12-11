@@ -1,0 +1,33 @@
+---
+tipo: transcricao
+atualizado: 2026-11-08
+obra: "Matthew Henry · Comentário de Salmos"
+autor: "Matthew Henry"
+lingua: pt
+ordem: 78
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=WLKQMWLDOjA
+duracao: 09:06
+palavras: 1036
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Salmo 78 - Comentário Bíblico de Matthew Henry
+
+> Matthew Henry · Comentário de Salmos, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=WLKQMWLDOjA)
+
+**[00:00](https://youtu.be/WLKQMWLDOjA?t=0)** o Salmo 78 Versículos 1 ao 8 um pedido de atenção móvel 39 a história de Israel 40 aos 55 seu estabelecimento em Canaã 56/72 A misericórdia de Deus para com Israel contrato com a tratam com um gratidão deles e as misericórdias de Deus para com Israel constar se contrastam com ingratidão deles as misericórdias de Deus para com Israel contrastam com ingratidão deles Versículos 1 a 8 essas coisas são classificadas como escondidas em cobertas E por que devem ser examinadas com muito cuidado além de Deus foi dada com um encargo em particular os pais deveriam ensinar lá com muita diligência aos seus filhos para que a igreja permanecesse para sempre e também para que a providência de Deus em misericórdia juízo disse desce ânimo
+
+**[01:19](https://youtu.be/WLKQMWLDOjA?t=79)** para estarem de acordo com a vontade de Deus e as obras de Deus fortalece em muito a nossa resolução de guardar os seus mandamentos a hipocrisia o verdadeiro caminho caminho para a apostasia a hipocrisia é o verdadeiro caminho para a apostasia os que não corrijam seu coração não sei lá os fiéis a Deus é um dos Pais por negligência e maldade chegam aos e Assassinos e seus próprios filhos porém os jovens mesmo abrigados E assumir os jovens mesmo obrigados a submeter-se em todas as coisas legais não devem obedecer às ordens pecaminosas nem copiar exemplo de maldade Muitos pais por negligência maldade chegam ser assassino nos seus filhos seus próprios filhos forem os jovens mesmo obrigados a submeter-se em todas as coisas legais não deve obedecer a ordens e carinhosas nem copiar exemplos de maldade
+
+**[02:39](https://youtu.be/WLKQMWLDOjA?t=159)** é Versículos 9/89 o pecado desanimo os homens roupas os sentimentos o esquecimento das obras de Deus é a causa da desobediência para com suas leis esse relato narra a luta entre a bondade de Deus EA maldade do homem e o senhor ouvir todas as configurações e desconfianças delas o desagradasse muito e os que não creem No Poder da rica misericórdia de Deus sem tirar o fogo de sua indignação e os que não podem confiar na providência de Deus a caminho da salvação que consegue não podem dizer que confiam nela com sua fidelidade Supreme derradeira a Olá a todos os que por pedem buscam Baden a porta do Senhor terão para se abertas a qualquer momento as portas do céu a nossa falta de confiança em Deus a gravar levemente nosso pecado O Expresso o seu ressentimento para provocação deles não ao negar o que
+
+**[03:59](https://youtu.be/WLKQMWLDOjA?t=239)** desejava por causa do pecado de luxúria mas quando nos consegue isso a concupiscência Não se contenta com nada os que satisfazem as coisas Luxúria jamais se apartaram dela é sem dúvida são duros os corações que não se derretem pelas misericórdias do senhor nem sequer Brandão por causa do seu juízos os que ainda vivem em Pecado os voluntários devem continuar ainda em problemas O que é a razão pela qual Vivemos um pouco consolo então poucos propósitos é que não fizemos por fé e submetidos a Tais censuras professaram arrependimento porém não foram sinceros porque não foram constantes na história de Israel temos um retrato de nossas pro nosso próprio nossos próprios corações e vidas e na história de Israel temos um retrato de nossos próprios próprios corações e vidas a paciência as advertências é a misericórdia de Deus os induziram
+
+**[05:16](https://youtu.be/WLKQMWLDOjA?t=316)** a endurecer os seus corações contra a sua palavra e a história dos reinos é muito semelhante a esta e o juízos EA miséria e as misericórdias receberam pouca atenção até que é medida dos seus pecados e completas e as vantagens superiores não tem pedido que a igreja se apartem dos mandamentos de Deus até mesmo os verdadeiros crentes lembram e tem reconhecido durante muitos anos tem abusado da bondade de Deus e suas providências e quando chegar aí no céu como admirar uma paciência a misericórdia do Senhor levá-los ao seu reino nós temos 40 a 55 você recebe a misericórdia de Deus não devem ser usados para pecar porque as as misericórdias que recebem tornarão seu castigo ainda mais agudo contudo os que se veem submetidos a censura Divina por causa do pecado não deve se desanimar o santo de Israel para o que for melhor para sua glória que o que for melhor para o bem deles o quatro de esquecer-se dos seus favores
+
+**[06:34](https://youtu.be/WLKQMWLDOjA?t=394)** anteriores levou os alimentar a atuação de Deus em suas vidas no futuro a Deus fez com que o seu povo seguisse com o verniz dirigir o ao deserto com o pastor que dirige o seu reparo e com todo cuidado e de renovar e assim pois o verdadeiro Josué Jesus tira a sua igreja do deserto nenhuma Canaã terrestre ou vantagem mundana deve fazer-nos esquecer que a igreja está no deserto enquanto estiver neste mundo e que e ainda algum repouso muito mais curioso para o povo de Deus 15672 depois que os israelitas instalaram em Canaã os filhos foram com os seus pais os deuses deu o seu testemunho porém e eles o abandonaram os pecados que tem como fundamento a vaidade tornar ou até mesmo os israelitas odiosos para santidade de Deus que ficarão dispostos a sua justiça aqueles aqui no Senhor abandona tornam-se presas fáceis para o distribuidor mais cedo ou mais tarde o
+
+**[07:54](https://youtu.be/WLKQMWLDOjA?t=474)** senhor fará com que os seus inimigos cairão em desgraça e ele colocou um bom governo sobre o seu povo um monarca é segundo o seu coração com boa razão o salmista faz este o exemplo que coroa no colo mina o favor de Deus para com Israel Davi e purificou a Cristo o bom pastor que foi primeiramente humilhado e em seguida exaltado e a respeito do qual anunciado que seria cheio do espírito de Sabedoria entendimento todos seus súditos podem confiar na retidão do seu coração e da habilidade Além disso as mãos e do incremento deste principal e da Paz não haverá fim toda a prova da natureza humana até o momento confirma o testemunho das escrituras enganoso e o coração mais do que todas as coisas e perverso e nada é capaz de curar a impiedade de alguém se não for novamente eu Espírito Santo E aí

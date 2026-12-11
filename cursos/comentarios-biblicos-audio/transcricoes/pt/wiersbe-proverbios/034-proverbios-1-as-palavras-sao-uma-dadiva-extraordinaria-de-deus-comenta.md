@@ -1,0 +1,31 @@
+---
+tipo: transcricao
+atualizado: 2026-11-09
+obra: "Wiersbe · Comentário Expositivo de Provérbios"
+autor: "Warren W. Wiersbe"
+lingua: pt
+ordem: 34
+canal: "Estevão Daniel"
+video: https://www.youtube.com/watch?v=O7zBRXVAkn4
+duracao: 07:43
+palavras: 946
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Provérbios | 1. As palavras são uma dádiva extraordinária de Deus | Comentário de Warren W. Wiersbe
+
+> Wiersbe · Comentário Expositivo de Provérbios, leitura do canal Estevão Daniel. Transcrição da fala (Legenda automática do YouTube (pt-orig)): tem erros de reconhecimento e não substitui o livro publicado. Uso privado; não publicar nem redistribuir.
+
+[ver vídeo](https://www.youtube.com/watch?v=O7zBRXVAkn4)
+
+**[00:00](https://youtu.be/O7zBRXVAkn4?t=0)** é um as palavras fã da Diva extraordinária de Deus a primeira frase completa que nossa filha mais velha disse foi aonde papai vai e considerando como minha agenda cheia daquele tempo é uma pergunta apropriada Mas quem ensinou Carolyn a compreender EA dizer essas palavras e quem explicou de maneira de que maneira deveria juntá-las para formar essa pergunta a capacidade de falar desenvolve-se tão naturalmente que temos a tendência de é esquecer que se trata de um milagre e tanto escreve o professor Stephen King Steven pinker a linguagem não é um artefato cultural que adquirimos da mesma forma que aprendemos a distinguir as horas ou entender como funciona o governo e antes uma parte distinta de Constituição biológica de nosso cérebro os cristãos iriam ainda que quando Deus criou nossos primeiros antepassados Deuses a capacidade de preferia e de compreender palavras
+
+**[01:17](https://youtu.be/O7zBRXVAkn4?t=77)** uma vez que são feitos à imagem de um Deus que se comunica os seres humanos recebem o dom maravilhoso da fala a resposta certa dos lábios vem do senhor Provérbios 16 Versículo um Deus falou Adão e o instruiu sobre a vida no jardim e posteriormente Adam transmitiu essas instruções a eva os dois entenderam que Deus havia dito Gênesis Capítulo 2 Versículo 15 ao 17 Gênesis Capítulo 3 Versículo 2 versículo 3 Adão foi capaz de dar nome aos animais provérbios Capítulo 2 Versículo 18 ao 20 de criar um nome discritivo para sua esposa Versículo 22 ao Versículo 24 Satanás usou palavras podem enganar Adão e Eva Gênesis 13 Versículo 15 é bem provável que Eva tem usado palavras para conhecer o marido a comer do fruto versus 6 o Jardim do Éden era um lugar de comunicação pois Deus deu a Adão EA Eva capacidade de compreender e de usar as palavras as imagens aplicadas as palavras de provérbios mostra o valor desse dom divino que não apenas deixamos de
+
+**[02:35](https://youtu.be/O7zBRXVAkn4?t=155)** valorizar devidamente como também desperdiçamos e no copo Usamos com frequência as palavras sábias são comparadas a Ouro e Prata Prata escolhida é a língua do Justo mas o coração dos perversos vale muito pouco em provérbios 10 20 como maçãs de ouro em salvas de prata assim é a palavra dita a seu tempo e como pendentes jóias de ouro puro assim é o sábio repreensor para o ouvido atento provérbios Capítulo 25 Versículo 1112 nossas palavras devem ser equilibradas pelas e valiosas comum as joias mais preciosas para isso devemos trabalhar com tanto afinco quanto o joalheiro que confecciona peças refinados Eclesiastes Capítulo 12 Versículo 9 a 11 as palavras também são como água refreskant a boca do justo e Manancial de vida mas a boca dos perversos mora violência provérbios Capítulo 10 Versículo 11 a Águas Profundas são as as palavras da boca do homem a fonte da sabedoria Ribeiro transbordante provérbios Capítulo 18 Versículo 4 o
+
+**[03:53](https://youtu.be/O7zBRXVAkn4?t=233)** ensino do sábio é fonte de vida para que se evitem os laços na morte provérbios Capítulo 13 Versículo 14 e o temor do senhor é fonte de vida para evitar os laços da Morte Provérbios 14 Versículo 27 no entanto não basta os sábios nos dirigirem a palavra é vamos estar preparados para ouvir o entendimento para que diz que o possui a fonte de vida mas para o incensado as sua a sua estultícia de castigo Provérbios 16 22 o solo do coração deve estar preparado a semente da palavra deve ser plantada do contrário a água não será de muito proveito e as palavras certas são como alimento nutritivo e salutar a língua seria na árvore de vida faz a perversa quebranta o espírito provérbios o capítulo 15 Versículo 4 que coisa maravilhosa dizer as palavras certas ajudar a curar um espírito quebrantado a expressão árvore de vida significa fonte de vida e monta Gênesis 29 usar os lábios do justo apascentam a muitos mas por falta de Senso morrem os tolos problemas 1021
+
+**[05:12](https://youtu.be/O7zBRXVAkn4?t=312)** para 2018 20 palavras agradáveis são como Favo de Mel doces para a alma e medicina para o corpo provérbios 16:24 Salmo 119 103 alguém a cuja tagarelice é como Pontas de espada mas a língua dos sábios é medicina provérbios 12:18 não lembro os 12 e 14 provérbios 13 dois apóstolo Paulo considera a doutrina bíblica uma doutrina saudável Sã Doutrina que nutre a vida espiritual do cristão o tio Timóteo a ter cuidado com tudo quanto o seu põe a Sã Doutrina Primeira Timóteo Capítulo 1 Versículo 10 e lembrou a ele que um dia aqueles que apenas se diziam cristãos não suportariam a Sã Doutrina segunda Timóteo 43 os líderes espirituais devem usar a doutrina para exortar os negligentes e repreender os enganadores Tito 19 título é um 10 Tito 21 as palavras de Jesus são os anos palavras exatamente o oposto das palavras dos falsos Mestres Primeira Timóteo 6 Versículo 3 Versículo 4 a
+
+**[06:33](https://youtu.be/O7zBRXVAkn4?t=393)** linguagem deles corrói como câncer segunda Timóteo Capítulo 2 Versículo 17 mas as palavras de Deus são bida para quem as acham e saúde para o seu corpo provérbios 4 Versículo 22 o Cristão que conhece com o extraordinário Haddad uma das palavras não abusa de sidon mas sim o dedica à glória de Deus o estudioso do novo testamento Bispo bfs4 escreveu a cada ano me faz estremecer diante da ousadia com a qual as pessoas falam das coisas espirituais todos nós devemos dar ouvidos às palavras de Salomão eu não te precipites com a tua boca e nem o teu coração se apresse a pronunciar palavra alguma diante de Deus porque Deus está no céu cê tudo na terra portanto sejam poucas as tuas palavras em Eclesiastes Capítulo 5 Versículo 2

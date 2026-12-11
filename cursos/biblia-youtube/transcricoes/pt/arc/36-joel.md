@@ -1,0 +1,54 @@
+---
+tipo: transcricao
+atualizado: 2026-11-05
+versao: "ARC — Almeida Revista e Corrigida"
+lingua: pt
+livro: "Joel"
+ordem: 36
+canal: "Bíblia JFA Offline"
+videos: 3
+duracao: 15:33
+palavras: 1804
+capitulos_marcados: 3 de 3
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Joel · ARC — Almeida Revista e Corrigida
+
+> Transcrição da fala do vídeo (Legenda automática do YouTube (pt-orig)), canal Bíblia JFA Offline. Tem erros de reconhecimento e não tem numeração de versículos: não use como texto de referência.
+
+## Capítulo 1
+
+[ver vídeo](https://www.youtube.com/watch?v=Ddp7y1w80Zo)
+
+**[00:00](https://youtu.be/Ddp7y1w80Zo?t=0)** O livro do profeta Joel. Capítulo 1. Palavra do Senhor que foi dirigida a Joel, filho de Petuel. Ouvi isto, vós anciãos, e escutai todos os moradores da terra. Porventura isto aconteceu em vossos dias ou nos dias de vossos pais? Fazei sobre isto uma narração a vossos filhos, e vossos filhos a seus filhos, e os filhos destes a outra geração. O que ficou da lagarta, o gafanhoto comeu. E o que ficou do gafanhoto, a locusta o comeu. E o que ficou da locusta, o pulgão o comeu. Despertai-vos, bêbados, e chorai. Gemei todos os que bebeis vinho por causa do mosto, porque tirado é da vossa boca. Porque subiu contra a minha terra uma nação poderosa e sem número. Os seus dentes são dentes de leão e têm queixadas de um leão velho. Fez da minha vide uma assolação e tirou a casca da minha figueira. Despiu-a toda e a lançou por terra. Os seus ramos se embranqueceram. Lamenta como a virgem que está cingida
+
+**[01:18](https://youtu.be/Ddp7y1w80Zo?t=78)** de saco pelo marido da sua mocidade. Foi cortada a oferta de alimentos e a libação da casa do Senhor. Os sacerdotes, ministros do Senhor, estão entristecidos. O campo está assolado e a terra triste. Porque o trigo está destruído, o mosto se secou, o azeite acabou. Envergonhai-vos, lavradores, gemei, vinhateiros, sobre o trigo e a cevada. Porque a colheita do campo pereceu. A vide se secou, a figueira se murchou, a romeira também e a palmeira e a macieira. Todas as árvores do campo se secaram e já não há alegria entre os filhos dos homens. Singi-vos e lamentai-vos, sacerdotes. Gemei, ministros do altar. Entrai e passai a noite vestidos de saco, ministros do meu Deus. Porque a oferta de alimentos e a libação foram cortadas da casa de vosso Deus. Santificai um jejum, convocai uma assembleia solene, congregai os anciãos e todos os moradores desta terra na casa
+
+**[02:40](https://youtu.be/Ddp7y1w80Zo?t=160)** do Senhor nosso Deus e clamai ao Senhor. Ai do dia, porque o dia do Senhor está perto e virá como uma assolação do Todo-Poderoso. Por ventura o mantimento não está cortado de diante de nossos olhos? A alegria e o regozijo da casa de nosso Deus? As sementes apodreceram debaixo dos seus torrões, os celeiros foram assolados, os armazéns derrubados, porque se secou o trigo. Como geme o animal? As manadas de gados estão confusas, porque não tem pasto. Também os rebanhos de ovelhas estão perecendo. A ti, ó Senhor, clamo, porque o fogo consumiu os pastos do deserto e a chama abrasou todas as árvores do campo. Também todos os animais do campo bramam a ti. Porque as correntes de água se secaram e o fogo consumiu os pastos do deserto. Ahn.
+
+## Capítulo 2
+
+[ver vídeo](https://www.youtube.com/watch?v=kShxQ-Iz4Z4)
+
+**[00:00](https://youtu.be/kShxQ-Iz4Z4?t=0)** o Joel Capítulo 2 e tocai a trombeta em Sião e clamai em alta voz no meu Santo Monte tremam todos os moradores da terra porque o dia do Senhor vem já está perto dia de trevas e de escuridão dia de nuvens e densas trevas como a Alva espalhada sobre os montes povo grande e poderoso qual nunca houve Desde o tempo antigo nem depois dele haverá pelos anos adiante de geração em geração diante dele um fogo consome e atrás dele uma chama braza a terra diante dele é como Jardim do Éden mas atrás dele um desolado deserto sim nada de escapar a sua aparência é como a de cavalos e como Cavaleiros assim correm como o estrondo de carros irão saltando sobre os em Montes como ruído da chama de fogo que consome a Pragana como um povo poderoso posto em ordem para o combate diante dele temerão os povos todos os rostos se tornarão enegrecidos como
+
+**[01:22](https://youtu.be/kShxQ-Iz4Z4?t=82)** Valentes correrão como homens de guerra subirão os Muros e marchará cada um no seu caminho e não se desviará da sua fileira ninguém apertar a a seu irmão marchará cada um pelo seu caminho sobre a mesma espada se arremessaram e não serão feridos irão pela cidade correram pelos muros subiram as casas entraram pelas janelas como ladrão diante dele tremerá a terra abalar Sião os céus o sol EA lua se enegrecerão e as estrelas retirarão o seu Resplendor e o senhor a sua voz diante do seu exército porque muitíssimo grande é o seu Arraial porque poderoso é executando a sua palavra porque o dia do Senhor é grande e muito em nível e quem o poderá suportar ainda assim agora mesmo diz o senhor convertei-vos a mim de todo o vosso coração e isso com jejuns e com choro e com pranto e rasgai o vosso coração e não as vossas vestes e convertei-vos ao
+
+**[02:42](https://youtu.be/kShxQ-Iz4Z4?t=162)** Senhor vosso Deus porque ele é misericordioso e compassivo e tardio em irar-se e grande em benignidade e se arrepende do Mal quem sabe se não se voltará e se arrependerá e deixará após si uma benção em oferta de alimentos e vibração para o senhor vosso Deus E aí a trombeta em Sião santificai um jejum convocai uma assembleia solene congregai o povo santificai a congregação ajuntai os anciãos congregar e as Crianças e os que mamam saia O Noivo da sua re câmera e a noiva do seu aposento chorem os sacerdotes ministros do Senhor entre o Alpendre eo altar e digam poupa teu povo o senhor e não entregues a tua herança ao opróbrio para que o sentias o domínio em porque diriam entre os povos Onde está o seu Deus então o senhor se mostrou Zeloso da sua terra e compadeceu-se do seu povo e o senhor respondendo disse ao seu povo eis que vos envio o trigo eo mosto eo azeite
+
+**[04:01](https://youtu.be/kShxQ-Iz4Z4?t=241)** e deles sereis fartos e vos não entre é mais Alô próprio interior gentias mas removerei para longe de vós o exército do Norte e lançar Way em uma terra seca e deserta a sua frente para o mar oriental EA sua retaguarda para o mar ocidental e Subirá o seu mau cheiro e Subirá a sua podridão Por que fez grandes coisas não temas o Terra regozija-te e alegra-te porque o senhor fez grandes coisas não temais animais do campo porque os pastos do deserto reverdecerão porque o Arvoredo dará o seu fruto a vide EA Figueira darão a sua força e vós filhos de Sião regozijai-vos e alegrai-vos no Senhor vosso Deus porque ele vos dará em justa medida a chuva temporã fará descer a chuva no primeiro mês a têmpora Ea Serôdia o e Azera se encherão de trigo e os Lagares transbordarão de mosto e de azeite e restituir-vos-ei os anos que comeu o gafanhoto a locusta eo pulgão EA lagarta o meu grande exército que enviei
+
+**[05:21](https://youtu.be/kShxQ-Iz4Z4?t=321)** contra vós e comereis abundantemente vos fartareis e louvarei o nome do senhor vosso Deus que procedeu para convosco maravilhosamente e o meu povo nunca mais será envergonhado E vós sabereis que estou no meio de Israel e que eu sou o senhor vosso Deus e que não há outro eo meu povo nunca mais será envergonhado e há de ser que depois derramarei o meu espírito sobre toda a carne e vossos filhos e vossas filhas profetizarão os vossos velhos terão sonhos os vossos jovens terão visões ah e também sobre os servos e sobre as servas naqueles dias derramarei o meu espírito e mostrarei prodígios no céu e na terra sangue fogo e colunas de fumaça o sol se converterá em trevas EA Lua em sangue antes que venha o grande e terrível dia do Senhor e há de ser que todo aquele que invocar o nome do Senhor será salvo porque no Monte Sião e em Jerusalém haverá Livramento assim como
+
+**[06:39](https://youtu.be/kShxQ-Iz4Z4?t=399)** disse o senhor e entre os Sobreviventes aqueles que o senhor chamar E aí
+
+## Capítulo 3
+
+[ver vídeo](https://www.youtube.com/watch?v=V2y85S-kzS8)
+
+**[00:01](https://youtu.be/V2y85S-kzS8?t=1)** o Joel Capítulo 3 o que naqueles dias e naquele tempo tem que removerei o cativeiro de Judá e de Jerusalém congregarei todas as nações e as farei descer ao Vale de jeosafá e ali com elas Entrarei em juízo por causa do meu povo e da minha herança em Israel a quem elas espalharam entre as nações e repartiram a minha terra e lançaram sortes sobre o meu povo e deram um menino por uma meretrizes e vender uma menina por vinho para beber em e também que tem de voz comigo tiro e sidom e todas as regiões da filístia é tal o pago que voz legais pois se me pagares assim bem depressa vos farei tornar a vossa paga sobre a vossa cabeça o visto como levastes a minha prata eo meu ouro e as minhas coisas desejáveis e formosas pusestes nos vossos templos e vendesse os filhos de Judá e os filhos de Jerusalém aos filhos dos gregos para os apartar para longe dos seus termos Eis que eu suscitarei do lugar para onde os vendestes e farei tornar a vossa paga
+
+**[01:21](https://youtu.be/V2y85S-kzS8?t=81)** sobre a vossa própria cabeça e venderei vossos filhos e vossas filhas na mão dos filhos de Judá que os venderão aos a Deus só um pouco distante porque o senhor disse proclamar e isso entre o sentias preparar e a guerra suscitai os fortes cheguem-se subam todos os homens de guerra forjai espadas das vossas enxadas e lanças das vossas foices Diga ao fraco eu sou forte o jantar vos e vinde todos os antigos em redor E congregai-vos o senhor fase de ser ali os teus fortes suscitem se o sentias e subam ao Vale de jeosafá pois ali me assentarei para julgar todos os índios em redor lançai a foice porque já está madura Seara vende de sei porque o lagar está cheio e os vasos dos Lagares transbordam porque a sua Malícia é grande Multidões Multidões no Vale da decisão porque o dia do Senhor está perto no Vale da decisão o sol EA lua se enegrecerão e as estrelas retirarão o
+
+**[02:44](https://youtu.be/V2y85S-kzS8?t=164)** seu Resplendor e o senhor bramara de Sião e de Jerusalém para ouvir a sua voz e os céus EA terra tremerão mas o senhor o refúgio do seu povo EA Fortaleza dos filhos de Israel e vós sabereis que eu sou o senhor vosso Deus que habita em Sião o meu Santo Monte e Jerusalém será Santa Os Estranhos não passarão mais por ela e há de ser que naquele dia os montes destilarão mosto e Os outeiros mandaram leite e todos os rios de ajudar estarão cheios de águas e sairá uma fonte da casa do senhor e regará o vale de cetim o Egito se fará uma Desolação e Edom se fará um deserto assolado por causa da violência que fizeram aos filhos de Judá em cuja terra derramaram sangue inocente mas ajudar será habitada para sempre e Jerusalém de geração em geração e purificarei o sangue dos que eu não tinha purify é porque o Senhor habitará em Sião E aí

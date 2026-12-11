@@ -49,6 +49,8 @@ Onde fica a transcrição bruta de cada um:
 | Érico Rocha | [[cerebros_referencias/Erico_Rocha/Formula_de_Lancamento/Formula_de_Lancamento\|índice das 412 aulas]] (pastas por módulo dentro de `Erico_Rocha/Formula_de_Lancamento/`) |
 | Especialistas Obsidian | arquivos `Video_NN_...` na própria pasta; ordem em [[cerebros_referencias/Especialistas_Obsidian/00_INDICE_DA_PLAYLIST\|índice da playlist]] |
 | Raian Santos | as duas listas de livros são o próprio material |
+| Joseph O'Connor (PNL) | transcrição única em `cursos/manual-pnl-joseph-oconnor-youtube/`; uma nota por capítulo em `cerebros_referencias/Joseph_OConnor_PNL/capitulos/` |
+| Daniel Goleman (Inteligência Emocional) | duas transcrições em `cursos/inteligencia-emocional-goleman-youtube/`; uma nota por capítulo em `cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/capitulos/` |
 | Matheus do Excel | [[cursos/excel-inovador-express-matheus-do-excel/00_INDICE_EXCEL_INOVADOR\|índice Excel Inovador]] (em `cursos/`); notas por módulo em `cursos/excel-inovador-express-matheus-do-excel/notas/` |
 
 ## Mapas mentais
@@ -60,10 +62,14 @@ Onde fica a transcrição bruta de cada um:
 - Luiz Eduardo (Promovaweb): [[cerebros_referencias/Luiz_Eduardo_Promovaweb/MAPA_MENTAL]]
 - Jev (TypeSafe AI): [[cerebros_referencias/Jev_TypeSafe/MAPA_MENTAL]]
 - Lei do silêncio e reconquista: [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL]] · [[cerebros_referencias/Reconquista_e_Manipulacao/MAPA_MENTAL.canvas|Canvas]] · [[cerebros_referencias/Reconquista_e_Manipulacao/guia-passo-a-passo|Guia]]
+- Moisés Leal: [[cerebros_referencias/Moises_Leal/MAPA_MENTAL]]
 - Matheus do Excel: [[cerebros_referencias/Matheus_do_Excel/MAPA_MENTAL]]
 - Luiz Main: [[cerebros_referencias/Luiz_Main/MAPA_MENTAL]] · [[cerebros_referencias/Luiz_Main/MAPA_MENTAL.canvas|Canvas]]
 - Pablo Marçal: [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL]] · [[cerebros_referencias/Pablo_Marcal/MAPA_MENTAL.canvas|Canvas]]
 - Especialistas Obsidian: [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL]] · [[cerebros_referencias/Especialistas_Obsidian/MAPA_MENTAL.canvas|Canvas]]
+- Joseph O'Connor (PNL): [[cerebros_referencias/Joseph_OConnor_PNL/MAPA_MENTAL]] · [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA|Consulta rápida]]
+- Daniel Goleman (Inteligência Emocional, pessoal): [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/MAPA_MENTAL]] · [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA|Consulta rápida]]
+- Felipe Alves (A Ordem, pessoal): [[cerebros_referencias/Felipe_Alves/MAPA_MENTAL]] · [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS|Perfil]]
 - Todos juntos: [[cerebros_referencias/MAPA_MENTAL_GERAL]] · [[cerebros_referencias/MAPA_MENTAL_GERAL.canvas|Canvas]]
 
 ## 3. Os cérebros
@@ -81,11 +87,15 @@ Onde fica a transcrição bruta de cada um:
 | Érico Rocha | Fórmula de Lançamento: semente, clássico e relâmpago, Roma e objeções, oferta e preço, script de vendas, réguas e carrinho, tráfego por etapa, depoimentos e debriefing | [P] | 64 módulos, 412 aulas (182 h), 11 frameworks, 12 notas de módulo + mapa das aulas | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Érico: perfil]]; [[cerebros_referencias/Erico_Rocha/aplicacao-participa\|Érico: aplicacao-participa]] | Holding e serviço jurídico em si; metade é infoproduto e tráfego de ticket baixo; venda 1 a 1 só na reunião de fechamento e na recuperação; 7 aulas sem legenda e o aulão de CapCut vazio |
 | Raian Santos | Posicionamento, mentalidade, leitura, livros como ativo | [L] | 2 vídeos (103 livros; top 5) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | Método ou framework de venda, copy ou mensageria |
 | Especialistas Obsidian | Obsidian: estrutura do cofre e MOCs, links, tags e YAML, Templater, Dataview, captura e processamento, backup e IA no cofre | [P] | 31 vídeos em português (2022 e 2023), 6 frameworks, 4 notas de módulo + mapa | [[cerebros_referencias/Especialistas_Obsidian/PERFIL_E_FRAMEWORKS\|Obsidian: perfil]] | Nada de negócio, só método de organizar nota; telas e plugins datados; consultas e modelos reconstruídos pela fala (testar antes) |
+| Moisés Leal (Moises_Leal) | TikTok Shop, social commerce, mineração de produtos validados, roteiros de alta retenção, vídeos sem aparecer (faceless), live shop e escala de comissões | [P] | 67 aulas (6,1 h), 6 frameworks, 13 módulos | [[cerebros_referencias/Moises_Leal/PERFIL_E_FRAMEWORKS\|Moisés: perfil]] | Compliance com diretrizes da comunidade do TikTok Shop; biblioteca comercial de músicas |
 | Matheus do Excel | Excel e Google Sheets: base e validação, fórmulas (SE, SOMASES, PROCV, PROCX, FILTRO), texto, tabela dinâmica, gráficos, formatação condicional, macros, dashboards | [P] | 178 aulas (17 h), 6 frameworks, 25 notas de módulo, consulta rápida | [[cerebros_referencias/Matheus_do_Excel/PERFIL_E_FRAMEWORKS\|Matheus: perfil]]; [[cerebros_referencias/Matheus_do_Excel/CONSULTA_RAPIDA\|Matheus: consulta rápida]] | Google Sheets (conferido por nós), funções de data, Power Query, VBA escrito à mão; planilhas de apoio não vieram |
 | Luiz Main | Clone digital, voz, lip-sync, influencer de IA, esteira de edição, preço de serviço | [P] | 67 aulas (9,2 h), 6 frameworks, 2 notas | [[cerebros_referencias/Luiz_Main/PERFIL_E_FRAMEWORKS\|Luiz Main: perfil]] | Copy de venda e estratégia de lançamento |
+| Joseph O'Connor (PNL) | Comunicação e mudança: metas bem formuladas, rapport, sentidos, estados e âncoras, estratégias e modelagem, metamodelo, modelo Milton, metáfora, redação, negociação, ressignificação | [L] | audiobook de 11,3 h, 16 capítulos + apêndices, 17 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Joseph_OConnor_PNL/PERFIL_E_FRAMEWORKS\|PNL: perfil]]; [[cerebros_referencias/Joseph_OConnor_PNL/CONSULTA_RAPIDA\|PNL: consulta rápida]] | Base científica fraca (pistas oculares, química); não é método de venda nem de lançamento; técnicas terapêuticas não servem para lead |
+| Daniel Goleman (pessoal) | Inteligência emocional: cérebro emocional e sequestro, autoconsciência, raiva, ansiedade e tristeza, motivação e fluxo, empatia, casamento, trabalho, saúde, família, trauma, temperamento, educação emocional | [L] | audiobook em 2 vídeos (~138 mil palavras), 16 capítulos + apêndices, 18 notas de capítulo, 7 frameworks, consulta rápida | [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/PERFIL_E_FRAMEWORKS\|Goleman: perfil]]; [[cerebros_referencias/Daniel_Goleman_Inteligencia_Emocional/CONSULTA_RAPIDA\|Goleman: consulta rápida]] | Ciência de 1995 com partes revistas; "QE > QI" é exagero; não é terapia |
 | Pablo Marçal (pessoal) | Família, identidade e networking | [P] | 98 aulas (16 h), 11 frameworks, 2 notas | [[cerebros_referencias/Pablo_Marcal/PERFIL_E_FRAMEWORKS\|Pablo: perfil]] | Dados de resultado; só os frameworks 07 a 11 servem a trabalho, como hipótese |
+| Felipe Alves (pessoal) | Mentalidade, estoicismo, disciplina, carisma, linguagem não verbal, relacionamentos, shape natural e resenha de livros | [P] | 49 vídeos (24,9 h), 23 PDFs, 6 notas de estudo, 7 frameworks | [[cerebros_referencias/Felipe_Alves/PERFIL_E_FRAMEWORKS\|Felipe Alves: perfil]] | Foco pessoal; táticas das 48 Leis exigir filtro ético; não substitui avaliação médica/psicológica |
 
-**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo e Pablo Marçal não entram em tarefa de trabalho, a não ser que você peça.
+**Pessoais:** Lei do silêncio, Reconquista, Raique Carmelo, Pablo Marçal, Daniel Goleman e Felipe Alves não entram em tarefa de trabalho, a não ser que você peça.
 
 Cursos de apoio (ficha e estado de cada curso): [[cursos/INDEX]] e [[cursos/mapa-de-valor]].
 
@@ -149,6 +159,9 @@ Você deixou o Comercial em 2026-10-20: use só se pedir.
 | Prompt de copy para assistente de IA (agente de copy) | [[cerebros_referencias/InfluLab_Influencers_IA/frameworks/03-prompts-mestre-e-agentes-gpt\|InfluLab fw 03]] | fw 03: prompt universal, ciclos de refinamento, agentes GPT de copy | [P] |
 | Tom de voz provocativo e primeira pessoa (referência de estilo) | [[cerebros_referencias/Raian_Santos/PERFIL_E_FRAMEWORKS\|Raian: perfil]] | seção 'Como o Maestro acopla' | [L] |
 | Tom de voz didático, com frases-âncora (referência de estilo) | [[cerebros_referencias/Erico_Rocha/PERFIL_E_FRAMEWORKS\|Érico: perfil]] | seção "Como acoplar este cérebro" | [P] |
+| Copy mais clara: verbo forte, cena, sem nominalização, frase curta | [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/13-redacao\|PNL cap. 13]] | 8 regras e índice de nevoeiro (referência) | [L] |
+| Pergunta certa para fala vaga do lead ou briefing vago | [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/10-meta-modelo\|PNL cap. 10]] | tabela do metamodelo | [L] |
+| Objeção e pré-ressignificação | [[cerebros_referencias/Joseph_OConnor_PNL/capitulos/15-enquadramento\|PNL cap. 15]] | segmentar para cima e ressignificar | [L] |
 
 ### 4.4 Oferta e preço
 

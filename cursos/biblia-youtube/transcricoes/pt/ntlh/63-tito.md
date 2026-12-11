@@ -1,0 +1,42 @@
+---
+tipo: transcricao
+atualizado: 2026-11-05
+versao: "NTLH — Nova Tradução na Linguagem de Hoje"
+lingua: pt
+livro: "Tito"
+ordem: 63
+canal: "Nova Jerusalém"
+videos: 1
+duracao: 09:17
+palavras: 1243
+capitulos_marcados: 3 de 3
+origem: "Legenda automática do YouTube (pt-orig)"
+---
+
+# Tito · NTLH — Nova Tradução na Linguagem de Hoje
+
+> Transcrição da fala do vídeo (Legenda automática do YouTube (pt-orig)), canal Nova Jerusalém. Tem erros de reconhecimento e não tem numeração de versículos: não use como texto de referência.
+
+[ver vídeo](https://www.youtube.com/watch?v=NYg67Zn64Mc)
+
+## Capítulo 1
+
+**[00:02](https://youtu.be/NYg67Zn64Mc?t=2)** Carta a Tito, capítulo 1. Saudação. Eu, Paulo, servo de Deus e apóstolo de Jesus Cristo, escrevo esta carta. Eu fui escolhido e mandado para ajudar a tornar mais forte a fé que o povo de Deus tem e para fazer com que eles conheçam a verdade ensinada pela nossa religião, que se baseia na esperança de recebermos a vida eterna. Deus, que não mente, nos prometeu essa vida antes da criação do mundo e no tempo certo ele a revelou na sua mensagem. Essa mensagem foi entregue a mim e eu a anuncio por ordem de Deus, o nosso salvador. Escrevo a você, Tito, meu verdadeiro filho na fé. Esta fé que é sua e minha. Que a graça e a paz de Deus, o Pai, e de Cristo Jesus, o nosso salvador, estejam com você. Responsabilidades dos dirigentes da igreja. Eu o deixei na ilha de Creta para que você pusesse em ordem o que ainda faltava fazer e para nomear em cada cidade os presbíteros das igrejas. Lembre das minhas ordens. O presbítero deve ser um homem que ninguém possa culpar de nada. Deve ter
+
+**[01:22](https://youtu.be/NYg67Zn64Mc?t=82)** somente uma esposa. Os seus filhos devem ser cristãos e não ter fama de maus ou desobedientes. Pois aquele que tem a responsabilidade do trabalho de Deus, como bispo, deve ser um homem que não possa ser culpado de nada. Não deve ser orgulhoso, nem ter mau gênio. Não deve ser chegado ao vinho, nem violento, nem ganancioso. Deve estar disposto a hospedar pessoas na sua casa e deve amar o bem. Deve ser prudente, justo, dedicado a Deus e disciplinado. Deve-se manter firme na mensagem que merece confiança e que está de acordo com a doutrina. Assim, ele poderá animar os outros com o verdadeiro ensinamento e também mostrar o erro dos que são contra esse ensinamento. Pois existem muitos, principalmente os que vieram do judaísmo, que são revoltados e enganam os outros com as suas tolices. É preciso fazer com que eles parem de falar, pois estão atrapalhando famílias inteiras por ensinarem o que não devem, com a intenção vergonhosa de ganhar dinheiro. Pois justamente um deles, um profeta da ilha de Creta, quem disse:
+
+**[02:41](https://youtu.be/NYg67Zn64Mc?t=161)** "Os cretenses só dizem mentiras, são como animais selvagens, são os preguiçosos que só pensam em comida". E ele tinha razão quando disse isso. Portanto, você tem de repreender duramente esses falsos mestres para que sejam sadios na fé e parem de dar atenção às histórias inventadas por judeus e a ensinamentos humanos que vêm de pessoas que rejeitam a verdade. Tudo é puro para os que são puros, mas nada é puro para os impuros e descrentes, pois a mente e a consciência deles estão sujas. Eles dizem que conhecem a Deus, mas o que eles fazem mostra que isso não é verdade. Estão cheios de ódio, são rebeldes e não são capazes de fazer
+
+## Capítulo 2
+
+**[03:33](https://youtu.be/NYg67Zn64Mc?t=213)** nenhuma coisa boa. Carta a Tito, capítulo dois. A doutrina verdadeira. Mas você, Tito, ensine o que está de acordo com a doutrina verdadeira. Ensine os mais velhos a serem moderados, sérios, prudentes e firmes na fé, no amor e na perseverança. Aconselhe também as mulheres mais idosas a viverem como devem viver as mulheres dedicadas a Deus. Que elas não sejam caluniadoras, nem muito chegadas ao vinho. Que elas ensinem o que é bom para que as mulheres mais jovens aprendam a amar o marido e os filhos e a ser prudentes, puras, boas donas de casa e obedientes ao marido, a fim de que ninguém fale mal da mensagem de Deus. Aconselhe também os homens mais jovens a serem prudentes. Você mesmo deve ser, em tudo, um exemplo de boa conduta. Seja sincero e sério quando estiver ensinando. Use palavras certas para que ninguém possa criticá-lo e para que os inimigos fiquem envergonhados por não terem nada de mal a dizer a nosso respeito. Que os escravos obedeçam aos seus donos
+
+**[04:51](https://youtu.be/NYg67Zn64Mc?t=291)** e os agradem em tudo. Que não sejam respondões, nem roubem os seus donos. Pelo contrário, que eles mostrem que são sempre bons e fiéis em tudo o que fazem. Desse modo, por causa das coisas que eles fizerem, todos falarão bem da doutrina a respeito de Deus, o nosso Salvador. Pois Deus revelou a sua graça para dar a salvação a todos. Essa graça nos ensina a abandonarmos a descrença e as paixões mundanas e a vivermos neste mundo uma vida prudente, correta e dedicada a Deus, enquanto ficamos esperando o dia feliz em que aparecerá a glória do nosso grande Deus e Salvador Jesus Cristo. Foi ele quem se deu a si mesmo por nós, a fim de nos livrar de toda a maldade e de nos purificar, fazendo de nós um povo que pertence somente a Ele e que se dedica a fazer o bem. Ensine essas coisas e use toda a sua autoridade para animar e também para repreender os seus ouvintes e que
+
+## Capítulo 3
+
+**[06:03](https://youtu.be/NYg67Zn64Mc?t=363)** ninguém despreze você. Carta a Tito, capítulo 3. A maneira de agir dos cristãos. Recomende aos irmãos que respeitem as ordens dos que governam e das autoridades, que sejam obedientes e estejam prontos a fazer tudo o que é bom. Aconselhe que não falem mal de ninguém, mas que sejam calmos e pacíficos e tratem todos com educação. Pois antigamente nós mesmos não tínhamos juízo e éramos rebeldes e maus. Éramos escravos das paixões e dos prazeres de todo tipo e passávamos a nossa vida no meio da malícia e da inveja. Os outros tinham ódio de nós e nós tínhamos ódio deles. Porém, quando Deus, o nosso Salvador, mostrou a sua bondade e o seu amor por todos, Ele nos salvou porque teve compaixão de nós e não porque nós tivéssemos feito alguma coisa boa. Ele nos salvou por meio do Espírito Santo que nos lavou, fazendo com que nascêssemos de novo e dando-nos uma nova vida. Deus derramou com generosidade o seu Espírito Santo sobre nós por meio de
+
+**[07:22](https://youtu.be/NYg67Zn64Mc?t=442)** Jesus Cristo, o nosso Salvador. E fez isso para que, pela sua graça, nós sejamos aceitos por Deus e recebamos a vida eterna que esperamos. Esse ensinamento é verdadeiro. Quero que você, Tito, insista nesses assuntos para que os que creem em Deus se interessem em usar o seu tempo fazendo o bem. Isso é bom e útil para todos. Mas evite as discussões tolas, as longas listas de nomes de antepassados, as brigas e os debates a respeito da lei dos judeus. Essas coisas são inúteis e sem valor. Se uma pessoa causar divisões entre os irmãos da fé, aconselhe essa pessoa uma ou duas vezes, mas depois disso não tenha nada mais a ver com ela. Pois você sabe que uma pessoa como esta abandonou completamente o evangelho e os seus pecados provam que ela está errada. Últimas recomendações. Quando eu lhe mandar o irmão Ártemas ou o irmão Tíquico, faça o possível para ir-se encontrar comigo na cidade de Nicópolis, pois resolvi passar o inverno
+
+**[08:41](https://youtu.be/NYg67Zn64Mc?t=521)** lá. Ajude o advogado Zenas e também Apolo em tudo que você puder, a fim de que eles tenham o que precisarem para a viagem. Que a nossa gente aprenda a usar o seu tempo fazendo o bem e ajudando os outros em caso de necessidade, para que assim a vida de nossa gente seja útil. Todos os que estão comigo mandam saudações a você. Dê saudações aos nossos amigos na fé. Bênção. Que a graça de Deus esteja com todos vocês.

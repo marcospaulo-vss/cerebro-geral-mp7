@@ -1,0 +1,239 @@
+<title>Identidade Marquinho da Unção</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800;900&display=swap">
+<!-- v2. Modelo do repositório: o WhatsApp fica como {{WHATSAPP}} e só entra na cópia publicada. Imagens em ./v2/ -->
+<style>
+/* Layout: comparação (seu modelo x padrão novo) e depois a regra de cada elemento do status */
+:root{
+  --amarelo:#FECE04; --ouro:#F5A400; --vermelho:#E8360F; --branco:#FFFFFF; --tinta:#3A1606; --zap:#25D366;
+  --bg:#FFFFFF; --fg:#2B1A0E; --muted:#7B6A5C; --line:#F0E6CC; --soft:#FFF7D6; --card:#FFFFFF;
+  --display:"Anton","Impact","Arial Narrow",sans-serif;
+  --body:"Poppins","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110A;--fg:#FBF3DE;--muted:#C2B39A;--line:#332A17;--soft:#2A2210;--card:#1E180D;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110A;--fg:#FBF3DE;--muted:#C2B39A;--line:#332A17;--soft:#2A2210;--card:#1E180D;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h2,h3{font-family:var(--body);font-weight:900;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,4.4vw,38px);line-height:1.1}
+h3{font-size:19px}
+p{margin:0;max-width:65ch}
+.eyebrow{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--vermelho)}
+section{padding-block:52px;border-top:1px solid var(--line)}
+.sec-head{display:grid;gap:10px;margin-bottom:26px}
+.muted{color:var(--muted)}
+
+.hero{background:var(--amarelo);color:var(--tinta)}
+.hero .wrap{padding-block:36px;display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center}
+.hero img{width:min(420px,100%);height:auto;display:block}
+.hero-txt{display:grid;gap:6px;flex:1 1 260px}
+.hero-txt b{font-size:clamp(24px,4vw,34px);font-weight:900;line-height:1.1}
+.hero-txt span{font-weight:600}
+
+/* opinião */
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.vbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:12px;align-content:start}
+ul.ck{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+ul.ck li{display:grid;grid-template-columns:20px 1fr;gap:8px}
+ul.ck li::before{content:"";width:11px;height:11px;border-radius:50%;margin-top:7px;background:#1FA855}
+ul.ck.fix li::before{background:var(--vermelho);border-radius:2px}
+
+/* comparação */
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;align-items:start}
+.shot{display:grid;gap:8px;min-width:0}
+.shot .lb{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.shot img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+
+/* status 9:16 */
+.st{container-type:inline-size;aspect-ratio:9/16;width:100%;border-radius:10px;overflow:hidden;background:#fff;position:relative;box-shadow:0 10px 28px rgba(120,70,0,.16);font-family:var(--body);color:var(--tinta)}
+.st .card{position:absolute;inset:0 0 15% 0;border-radius:0 0 6cqw 6cqw;background:linear-gradient(170deg,#FFE15A 0%,var(--amarelo) 42%,var(--ouro) 100%)}
+.st .in{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr auto;padding:9cqw 7cqw 0}
+.ttl{font-weight:900;font-size:16cqw;line-height:.9;color:var(--vermelho);letter-spacing:-.02em;text-transform:uppercase}
+.ttl small{display:block;font-size:5.4cqw;font-weight:800;color:var(--branco);text-shadow:0 .4cqw 1.2cqw rgba(140,60,0,.35);letter-spacing:0;margin-top:1.4cqw;line-height:1.15}
+.chip{display:inline-block;background:var(--vermelho);color:#fff;font-weight:800;font-size:4.2cqw;padding:.6cqw 2.2cqw;border-radius:1.4cqw;text-transform:uppercase;vertical-align:middle}
+.prices{display:flex;gap:5cqw;align-items:flex-end;margin-top:4cqw}
+.pr{display:grid;line-height:.85}
+.pr .lb{font-weight:800;font-size:3.6cqw;color:var(--tinta);text-transform:uppercase;margin-bottom:1cqw}
+.pr .v{font-family:var(--display);color:var(--branco);font-size:24cqw;display:flex;align-items:flex-start;gap:1cqw;text-shadow:0 .6cqw 0 var(--vermelho),0 1.4cqw 2.4cqw rgba(140,50,0,.35)}
+.pr .v i{font-style:normal;font-size:6cqw;margin-top:2.6cqw}
+.pr .w{font-weight:800;font-size:3.6cqw;color:#fff;background:var(--vermelho);padding:.4cqw 1.6cqw;border-radius:1cqw;justify-self:start;margin-top:1.4cqw}
+.pr.sm .v{font-size:15cqw}.pr.sm .v i{font-size:4.4cqw;margin-top:1.4cqw}
+.prod{margin:4cqw 0 0;border:.6cqw dashed rgba(255,255,255,.9);border-radius:4cqw;display:grid;place-items:center;text-align:center;color:#fff;font-weight:800;font-size:4cqw;text-shadow:0 .3cqw 1cqw rgba(140,60,0,.4);min-height:0}
+.prod.has{border:0;position:relative}
+.prod.has img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2cqw 2.4cqw rgba(120,60,0,.35))}
+.mrow .ph.has{border:0;position:relative}
+.mrow .ph.has img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 1.4cqw 1.6cqw rgba(120,60,0,.35))}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.gal figure{margin:0;background:linear-gradient(170deg,#FFE15A,var(--amarelo) 50%,var(--ouro));border-radius:12px;padding:14px;display:grid;gap:8px}
+.gal img{width:100%;height:150px;object-fit:contain;display:block}
+.gal figcaption{font-weight:800;font-size:13px;color:var(--tinta)}
+.foot{position:relative;display:grid;justify-items:center;gap:2cqw;padding-bottom:5cqw}
+.badge{width:34cqw;height:34cqw;border-radius:50%;background:var(--amarelo);display:grid;place-items:center;box-shadow:0 0 0 1.4cqw #fff,0 2cqw 4cqw rgba(120,60,0,.25);overflow:hidden}
+.badge img{width:88%;height:auto;display:block}
+.wa{display:flex;align-items:center;gap:2cqw}
+.wa i{width:8.4cqw;height:8.4cqw;border-radius:50%;background:var(--zap);display:grid;place-items:center}
+.wa i svg{width:5cqw}
+.wa b{background:var(--amarelo);color:var(--tinta);font-weight:800;font-size:5.4cqw;padding:.8cqw 3cqw;border-radius:2cqw}
+
+/* menu de cestas */
+.menu .in{grid-template-rows:auto 1fr auto}
+.mrows{display:grid;gap:3cqw;margin-top:4cqw;align-content:start}
+.mrow{display:grid;grid-template-columns:30cqw 1fr;gap:3cqw;align-items:center}
+.mrow .ph{aspect-ratio:1;border:.5cqw dashed rgba(255,255,255,.9);border-radius:3cqw;display:grid;place-items:center;color:#fff;font-weight:800;font-size:3cqw;text-align:center}
+.mrow h4{margin:0;font-weight:900;font-size:7cqw;line-height:.95;color:var(--vermelho);text-transform:uppercase}
+.mrow p{font-weight:700;font-size:3.3cqw;line-height:1.2;color:var(--tinta);margin-top:.8cqw}
+.tag{display:inline-flex;align-items:baseline;gap:1cqw;margin-top:1.6cqw;background:var(--vermelho);color:#fff;padding:1cqw 3.4cqw 1cqw 4.6cqw;clip-path:polygon(3cqw 0,100% 0,100% 100%,3cqw 100%,0 50%);border-radius:0 2cqw 2cqw 0}
+.tag small{font-weight:800;font-size:2.8cqw}
+.tag b{font-family:var(--display);font-weight:400;font-size:9cqw;line-height:1}
+.tag em{font-style:normal;font-weight:700;font-size:2.8cqw}
+
+/* cores e regras */
+.sw-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.sw{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw .c{height:90px}
+.sw .d{padding:10px 14px;display:grid;gap:2px;font-size:14px}
+.sw code{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--muted)}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:20px}
+.spec{background:var(--soft);border-radius:12px;padding:16px 18px;display:grid;gap:4px;align-content:start}
+.spec b{font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+td.x{color:var(--vermelho);font-weight:700}
+.tbl{overflow-x:auto}
+.note{border-left:5px solid var(--vermelho);background:var(--soft);border-radius:0 12px 12px 0;padding:14px 18px;display:grid;gap:4px;margin-top:18px}
+footer{padding-block:26px 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="zap" viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.8c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></symbol>
+</defs></svg>
+
+<header class="hero"><div class="wrap">
+  <img src="v2/logo.png" alt="Logo Cesta Básica Marquinho da Unção">
+  <div class="hero-txt"><b>Padrão de status e posts</b><span>Versão 2 · amarelo e branco · logo original · 11/11/2026</span></div>
+</div></header>
+
+<main>
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">O que eu acho do seu modelo</span><h2>Está bom. Vale virar o padrão, com quatro ajustes</h2></div>
+  <div class="verdict">
+    <div class="vbox"><h3>O que funciona</h3>
+      <ul class="ck">
+        <li>Sempre a mesma estrutura: nome em cima, preço à direita, produto no meio, logo embaixo. Quem vê três status já reconhece o quarto.</li>
+        <li>O produto aparece grande e recortado, sem fundo. Dá vontade de comprar.</li>
+        <li>O preço é a maior coisa da tela, depois do produto.</li>
+        <li>Formato em pé, certo para status e story.</li>
+      </ul>
+    </div>
+    <div class="vbox"><h3>O que eu ajustaria</h3>
+      <ul class="ck fix">
+        <li><b>Laranja vira o amarelo da logo.</b> Hoje a logo amarela some em cima do laranja. Com o amarelo dela no fundo, tudo fica da mesma família.</li>
+        <li><b>As etiquetas azuis viram vermelhas.</b> O azul é uma terceira cor que não está na marca.</li>
+        <li><b>A faixa branca de baixo ganha função.</b> Logo e WhatsApp ficam nela, centralizados, em vez de flutuar.</li>
+        <li><b>Uma fonte só para os títulos.</b> Hoje cada peça mistura dois ou três tipos de letra.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Antes e depois</span><h2>Seu status e o mesmo status no padrão</h2><p class="muted">Os produtos foram recortados das fotos que você mandou, já sem fundo.</p></div>
+  <div class="compare">
+    <div class="shot"><span class="lb">Hoje · Cesta + Kit Limpeza</span><img src="v2/04-cesta-limpeza-330-360.png" alt="Status atual da cesta"></div>
+    <div class="shot"><span class="lb">Padrão novo · Cesta + Kit Limpeza</span>
+      <div class="st"><div class="card"></div><div class="in">
+        <div>
+          <div class="ttl">Cesta<small>+ Kit Limpeza <span class="chip">57 itens</span></small></div>
+          <div class="prices">
+            <div class="pr"><span class="lb">Por apenas</span><span class="v"><i>R$</i>330</span><span class="w">à vista</span></div>
+            <div class="pr sm"><span class="v"><i>R$</i>360</span><span class="w">a prazo</span></div>
+          </div>
+        </div>
+        <div class="prod has"><img src="recortes/cesta-com-limpeza.png" alt="Cesta com kit limpeza"></div>
+        <div class="foot"><div class="badge"><img src="v2/logo.png" alt=""></div><div class="wa"><i><svg viewBox="0 0 24 24"><use href="#zap"/></svg></i><b>{{WHATSAPP}}</b></div></div>
+      </div></div>
+    </div>
+    <div class="shot"><span class="lb">Padrão novo · Kit Carne</span>
+      <div class="st"><div class="card"></div><div class="in">
+        <div>
+          <div class="ttl"><span class="chip">Kit</span><br>Carne<small>Frango, carne bovina e suína</small></div>
+          <div class="prices">
+            <div class="pr"><span class="lb">Por apenas</span><span class="v"><i>R$</i>220</span><span class="w">à vista</span></div>
+            <div class="pr sm"><span class="v"><i>R$</i>250</span><span class="w">a prazo</span></div>
+          </div>
+        </div>
+        <div class="prod has"><img src="recortes/kit-carne.png" alt="Kit carne"></div>
+        <div class="foot"><div class="badge"><img src="v2/logo.png" alt=""></div><div class="wa"><i><svg viewBox="0 0 24 24"><use href="#zap"/></svg></i><b>{{WHATSAPP}}</b></div></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="compare" style="margin-top:28px">
+    <div class="shot"><span class="lb">Hoje · Menu de cestas</span><img src="v2/01-menu-cestas.png" alt="Menu atual de cestas"></div>
+    <div class="shot"><span class="lb">Padrão novo · Menu de cestas</span>
+      <div class="st menu"><div class="card"></div><div class="in">
+        <div class="ttl" style="font-size:12cqw">Escolha<small>a sua cesta</small></div>
+        <div class="mrows">
+          <div class="mrow"><div class="ph has"><img src="recortes/cesta-com-limpeza.png" alt=""></div><div><h4>Cesta</h4><p>+ Kit Limpeza</p><span class="tag"><small>R$</small><b>310</b><em>à vista</em></span></div></div>
+          <div class="mrow"><div class="ph has"><img src="recortes/biscoitos.png" alt=""></div><div><h4>Cesta</h4><p>+ Limpeza, Danone e Biscoito</p><span class="tag"><small>R$</small><b>400</b><em>à vista</em></span></div></div>
+          <div class="mrow"><div class="ph has"><img src="recortes/kit-carne.png" alt=""></div><div><h4>Completa</h4><p>+ Limpeza, Carne, Danone e Biscoito</p><span class="tag"><small>R$</small><b>580</b><em>à vista</em></span></div></div>
+        </div>
+        <div class="foot"><div class="badge"><img src="v2/logo.png" alt=""></div><div class="wa"><i><svg viewBox="0 0 24 24"><use href="#zap"/></svg></i><b>{{WHATSAPP}}</b></div></div>
+      </div></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Recortes</span><h2>Produtos já sem fundo</h2><p class="muted">Recortados automaticamente das fotos que você mandou. Os arquivos PNG estão em marca/recortes/ no repositório.</p></div>
+  <div class="gal">
+    <figure><img src="recortes/cesta-com-limpeza.png" alt=""><figcaption>Cesta + Kit Limpeza</figcaption></figure>
+    <figure><img src="recortes/cestas-3.png" alt=""><figcaption>Três cestas (mini, média e grande)</figcaption></figure>
+    <figure><img src="recortes/cesta-grande.png" alt=""><figcaption>Cesta sozinha</figcaption></figure>
+    <figure><img src="recortes/kit-limpeza.png" alt=""><figcaption>Kit Limpeza</figcaption></figure>
+    <figure><img src="recortes/biscoitos.png" alt=""><figcaption>Danone e biscoitos</figcaption></figure>
+    <figure><img src="recortes/kit-carne.png" alt=""><figcaption>Kit Carne</figcaption></figure>
+    <figure><img src="recortes/kit-churrasco.png" alt=""><figcaption>Kit Churrasco</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Regras do padrão</span><h2>Amarelo, branco e o vermelho da logo</h2><p class="muted">O vinho saiu. As cores agora vêm todas da própria logo.</p></div>
+  <div class="sw-row">
+    <div class="sw"><div class="c" style="background:#FECE04"></div><div class="d"><b>Amarelo da logo</b><code>#FECE04</code><span class="muted">Fundo do card</span></div></div>
+    <div class="sw"><div class="c" style="background:#F5A400"></div><div class="d"><b>Dourado</b><code>#F5A400</code><span class="muted">Só no fim do degradê</span></div></div>
+    <div class="sw"><div class="c" style="background:#E8360F"></div><div class="d"><b>Vermelho da logo</b><code>#E8360F</code><span class="muted">Título, etiquetas, sombra do preço</span></div></div>
+    <div class="sw"><div class="c" style="background:#FFFFFF;border-bottom:1px solid #eee"></div><div class="d"><b>Branco</b><code>#FFFFFF</code><span class="muted">Preço e faixa de baixo</span></div></div>
+  </div>
+  <div class="specs">
+    <div class="spec"><b>Logo</b><span>A original, sem mudança, sempre no círculo amarelo em cima da faixa branca.</span></div>
+    <div class="spec"><b>Título</b><span>Poppins Black, vermelho. Complemento (+ Kit Limpeza) em branco, embaixo.</span></div>
+    <div class="spec"><b>Preço</b><span>Anton branco com sombra vermelha, a mesma letra estreita da logo. À vista grande; a prazo menor, ao lado.</span></div>
+    <div class="spec"><b>Etiquetas</b><span>Vermelhas com letra branca: “Kit”, “57 itens”, “à vista”. Nada de azul.</span></div>
+    <div class="spec"><b>Fundo</b><span>Degradê amarelo para dourado, liso. Sem raios de sol nem textura.</span></div>
+    <div class="spec"><b>Faixa de baixo</b><span>Branca, com logo e WhatsApp centralizados.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Antes de produzir</span><h2>Os preços não batem entre as peças</h2><p class="muted">Precisamos de uma tabela única e oficial. Depois disso, todo status sai dela.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Produto</th><th>Planilha</th><th>Status de hoje</th><th>Outras artes</th></tr></thead>
+    <tbody>
+      <tr><td>Cesta + Kit Limpeza</td><td>R$ 331 à vista · R$ 380 a prazo</td><td class="x">R$ 330 à vista · R$ 360 a prazo</td><td class="x">R$ 310 à vista (menu) · R$ 380 a prazo</td></tr>
+      <tr><td>Kit Carne</td><td>R$ 226 · R$ 260</td><td class="x">R$ 220 · R$ 250</td><td>R$ 260 (Kit Carne GG)</td></tr>
+      <tr><td>Kit Biscoito</td><td>R$ 52 · R$ 60</td><td class="x">R$ 45 à vista</td><td>—</td></tr>
+      <tr><td>Kit Danone</td><td>R$ 52 · R$ 60</td><td class="x">R$ 45 à vista</td><td>—</td></tr>
+      <tr><td>Cesta + Limpeza + Danone ou Biscoito</td><td>não existe</td><td>R$ 355 à vista</td><td>R$ 400 com os dois (menu)</td></tr>
+      <tr><td>Cesta + Limpeza + Kit Carne</td><td>R$ 557 · R$ 640</td><td class="x">R$ 490 à vista</td><td>—</td></tr>
+      <tr><td>Cesta completa (90 itens)</td><td>não existe</td><td>R$ 580 à vista</td><td>R$ 580 (menu)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note"><b>As fotos dos produtos</b><span>Os recortes da cesta (os sacos de arroz Máximo) parecem ser os mesmos do site da Cestas Básicas Colina. Dá para usar por enquanto, mas o ideal é trocar por fotos de vocês assim que der.</span></div>
+</div></section>
+</main>
+<footer><div class="wrap">Cesta Básica Marquinho da Unção · Nilópolis, RJ · Padrão de status v2, 11/11/2026</div></footer>
