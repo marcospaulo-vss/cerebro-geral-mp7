@@ -206,3 +206,7 @@ atualizado: 2026-11-30
 
 ## 11/12 08h58 · prévia 5 min antes no Contingência
 - Ordem dele: toda mensagem vai 5 min antes no Contingência. Agendadas 17 prévias (09h02 a 23h54) pelo 0541, uma por horário (pecas/onda3_sex_prev5.py); a das 9h00 saiu às 08h58.
+
+## 11/12 09h12 · mencionar todos
+- Ordem dele: todas as mensagens de grupo com "mencionar todos" (sem admins). O SendFlow não edita ação agendada: recriei as 76 ações futuras (exclusivo, antigos e MP) com a menção e cancelei as antigas (pecas/onda3_sex_mencao.py).
+- Erro: o 09:07 do exclusivo saiu duas vezes (a antiga disparou às 09:07:03 antes do cancelamento, a nova às 09:07:56 com menção). A duplicada sem menção foi apagada às 09:11. Lição: recriar ação a menos de 5 min do horário só depois de cancelar a antiga.
