@@ -195,3 +195,7 @@ atualizado: 2026-11-30
 - Ordem dele: "o que tem muitos grupos do método perfeito" = CNHF AGO26 Adv/Cont/Outros (Método Perfeito 03/11, 69) + Última Live MP (2), pelo 1410.
 - 09h33 confirmação; 12h06, 13h42, 16h12, 17h21, 19h36, 21h09, 22h36 na versão MP (nota "Grupo do MP" do artefato): sem preço, link mp-grupo. 14h21 não sai no MP. BF26 fora.
 - Prévia no Contingência 08h02 ok. Planilha GRUPO 208–215. Script pecas/onda3_sex_mp.py.
+
+## 11/12 08h15 · depoimentos inteiros cancelados (só corte em grupo)
+- Ordem dele: em grupo só vai corte. Canceladas 42 ações com a entrevista inteira: Giorgio, Cesar, Hazime (exclusivo 13h03/20h03/22h03; antigos e MP 13h42/19h36/22h36). Carolina 11h03 (31 s) segue.
+- Slack revisado (DM do Matheus Vasconcellos e do Arthur): os cortes do Matheus são os 6 do Seminário da Elaine (10/12) e a Bárbara. Não há corte de Giorgio, Cesar nem Hazime. Linhas GRUPO 202–207, 210, 213, 215 em PROGRAMADO aguardando corte.
