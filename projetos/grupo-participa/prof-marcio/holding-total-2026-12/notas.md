@@ -220,3 +220,4 @@ atualizado: 2026-11-30
 
 - 11/12 12h31 · ClickUp do Audiovisual (Matheus Vasconcellos pediu as tarefas): cortes Giorgio, Cesar e Hazime 17tya5175af (urgente, Giorgio 13h03 primeiro; exportação 16cg_bgpxxpeRlTM2QdrqWhKcbnyKa5M7) e Bárbara Guasque de 10/12 17tya5175ag (exportação 1vZ-pW1h69nXuzacwKNyQB3f4j1pRfYux).
 - 11/12 13h02 · Giorgio: corte novo do Matheus (35 s, 1440x1920, sem aviso no topo) agendado pelo pecas/depo_corte.py: exclusivo 13:06 (13:03 passou), antigos 13:42 (9 ações), marcando todos, prévia no Contingência. Vigia em ~/Downloads para Cesar e Hazime (log ~/.local/share/ht34/vigia_cortes.log).
+- 11/12 13h23 · Cesar (36 s) e Hazime (33 s), cortes do Matheus, agendados pelo vigia/depo_corte.py: antigos 19:36 e 22:36, exclusivo 20:03 e 22:03, marcando todos, prévias 5 min antes. Método Perfeito sem definição.
