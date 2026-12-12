@@ -15,7 +15,7 @@ TAREFA = 'Tarefa ClickUp 17tya517c8u (Arthur, prazo 12/12 18h) · copy do artefa
 DIA = {'12/12': 'SÁB 12/12', '13/12': 'DOM 13/12', '14/12': 'SEG 14/12', '15/12': 'TER 15/12'}
 def aguarda(t): return 'AGUARDANDO LINK: ' + ', '.join(x.strip('[]').lower() for x in P.falta(t))
 gravar("'GRUPO'!A323", [['ENCERRAMENTO DO CARRINHO · 12 A 15/12 · grupos atuais pelo 1223 (0541 desconectado) · GIF por horário · teste no Contingência 5 min antes']])
-for n, (c, (d, ha, he, tit, t)) in enumerate(P.GRUPO.items()):
+for n, (c, (d, ha, he, tit, t)) in enumerate(P.GRUPO.items() if 'email' not in sys.argv else []):
     r = 324 + n; g = E.get('grupo', {}).get(c)
     if g: st = f'AGENDADO {d} {he}'
     elif P.falta(t): st = f'{aguarda(t)} · horário reservado {d} {he}'
