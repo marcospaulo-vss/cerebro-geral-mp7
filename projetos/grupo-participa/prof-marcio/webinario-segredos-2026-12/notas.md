@@ -1,7 +1,7 @@
 ---
 tipo: diario
 projeto: segredos-holding-familiar-2026-12 (webinário)
-atualizado: 2026-12-10
+atualizado: 2026-12-12
 ---
 
 # Webinário "Segredos da Holding Familiar" · 15/12, 19h30
@@ -29,3 +29,12 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - 10/12 18h26 · Conferência: grupos #1 e #2 com nome, foto e descrição aplicados, só administradores falam e editam; link abre o #1. Elaine (0511) e Isa (0186) entraram nos dois. O 9362 não pôde ser adicionado (o WhatsApp recusou, erro 451): só entra pelo link.
 - O 6536 (criador) DESCONECTOU do SendFlow às 18h20, sem marca de banimento. Ele criou os dois grupos com 10 minutos de intervalo (17h44 e 17h54): o SendFlow adiantou o #2, que estava previsto para 18h36. O SendFlow tirou o 6536 da campanha e passou as tarefas para 6247, 1410 e 5975; o 5975 recebeu a criação de um 3º grupo às 18h36, CANCELADA por mim (desnecessária). A campanha está sem número criador: os 2 grupos comportam 900 pessoas e não nasce outro até definir um criador.
 - No modo seguro, o "só administradores falam" fica para o dia seguinte. Fechado hoje à mão nos dois grupos.
+
+## 12/12 · grupo do Meteórico vira grupo do webinário (artefato do Arthur, ClickUp 17tya517c9h)
+
+- 20h27 · Prévia das 20 peças no Contingência pelo 1223 (22 de 22 mensagens). Liberado pelo Marcos ("Pode sim", ~21h25), roteiro incluído hoje à noite.
+- 21h29 · Nome "Segredos da Holding Familiar | ao vivo terça 19h30", foto (segredos_foto_grupo.jpg, não é a v1 do artefato) e descrição trocados no Holding em 2027 #1 e #3 (campanha meteorico 2) pelo 1410: sucesso.
+- A PORTA DO ITBI (campanha meteorico 1, 4 grupos): a troca NÃO SAIU. Nome e descrição voltaram "locked" (423) e a foto "not-authorized" (401) pelo 1410; o nome pelo 5975 também deu "locked". O diagnóstico de admin do 1410 era de 08/12. Comunicado (SM01) e roteiro (SM02) do ITBI cancelados, porque o texto diz que o grupo mudou de nome e foto. SM03 a SM10 do ITBI continuam agendados pelo 1410 (convites sem citar a troca).
+- 21h32 · Agendados por pecas/fonte/agenda.py (registro ~/.local/share/segredos/agenda.json), todos com menção a todos e teste no Contingência 5 min antes pelo 1223: Meteórico (1410) SM01 21:39 e SM02 21:54 (só Holding em 2027), SM03 a SM10 nos dois; antigos (5975, 48 grupos da campanha Segredos · antigos, por GID) SA01 a SA05 e SA07.
+- Fora: SM11, SM12 e SM13 (falta o link da sala do Zoom) e SA06 (opcional, decisão do Arthur).
+- Planilha do HT34: GRUPO 216 a 237, NOTAS 83.
