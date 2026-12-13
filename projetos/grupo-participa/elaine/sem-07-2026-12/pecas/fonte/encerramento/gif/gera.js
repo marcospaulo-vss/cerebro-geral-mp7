@@ -54,6 +54,43 @@ sem_07_enc_eg03: `<style>body{background:#0f1a2b}.lua{position:absolute;right:12
 <div class="lua"></div><div class="h an">Anote na<br><span class="se o">sua agenda.</span></div>
 <div class="it" style="top:460px;animation-delay:.8s"><small>DOMINGO · 9H ÀS 21H</small><b>Melhores momentos dos três encontros</b><div class="ck" style="animation-delay:1.6s">✓</div></div>
 <div class="it" style="top:740px;animation-delay:1.4s"><small>TERÇA · 19H30</small><b>Live de encerramento, ao vivo comigo</b><div class="ck" style="animation-delay:2.2s">✓</div></div>${rod()}`,
+// EG05 · testamento: folha com carimbo "não evita o inventário"
+sem_07_enc_eg05: `<style>body{background:#f3efe8;color:#141c26}.fo{position:absolute;left:200px;top:120px;width:680px;height:760px;background:#fff;border-radius:18px;box-shadow:0 30px 70px rgba(20,28,38,.22);padding:70px 60px;animation:in .6s both}
+.fo h3{font-size:58px;font-weight:900;letter-spacing:.14em;text-align:center;margin-bottom:50px}.fo i{display:block;height:18px;border-radius:9px;background:#e4e0d8;margin:26px 0}
+.st{position:absolute;left:230px;top:430px;transform:rotate(-12deg) scale(3);opacity:0;border:9px solid #c0392b;color:#c0392b;font-weight:900;font-size:50px;letter-spacing:.06em;padding:16px 26px;border-radius:14px;background:#fffc;text-align:center;line-height:1.05;animation:carimbo .35s 1.3s ease-in forwards}
+@keyframes carimbo{to{transform:rotate(-12deg) scale(1);opacity:1}}
+.h{position:absolute;left:60px;right:60px;top:960px;text-align:center;font-size:70px;font-weight:900;line-height:1.05}</style>
+<div class="fo"><h3>TESTAMENTO</h3><i></i><i style="width:85%"></i><i></i><i style="width:70%"></i><i></i><i style="width:90%"></i><i style="width:60%"></i></div>
+<div class="st">NÃO EVITA<br>O INVENTÁRIO</div>
+<div class="h an" style="animation-delay:2s">"Já fiz testamento."<br><span class="se o">E a família?</span></div>${rod('#141c26')}`,
+// EG06 · caso Rafael: o valor do apartamento escorre no inventário
+sem_07_enc_eg06: `<style>body{background:#141c26}.cs{position:absolute;left:390px;top:150px;width:300px;height:300px;animation:pop .6s .1s both}
+.cs:before{content:"";position:absolute;left:0;top:0;border-left:150px solid transparent;border-right:150px solid transparent;border-bottom:120px solid #ee7d31}
+.cs:after{content:"";position:absolute;left:30px;top:120px;width:240px;height:170px;background:#ee7d31;border-radius:0 0 10px 10px}
+.lb{position:absolute;left:0;right:0;top:500px;text-align:center;font-size:40px;font-weight:700;letter-spacing:.14em;color:#9fb0c2}
+.br{position:absolute;left:90px;right:90px;top:580px;height:70px;border-radius:35px;background:#2a3542;overflow:hidden}.br i{display:block;height:100%;width:100%;background:#fff;animation:cai 1.6s .8s ease-in forwards}@keyframes cai{to{width:52%}}
+.pc{position:absolute;left:0;right:0;top:680px;text-align:center;font-size:150px;font-weight:900;font-variant-numeric:tabular-nums}
+.h{position:absolute;left:60px;right:60px;top:920px;text-align:center;font-size:70px;font-weight:900;line-height:1.05}</style>
+<div class="cs"></div><div class="lb">O APARTAMENTO DO RAFAEL</div><div class="br"><i></i></div><div class="pc" id="n">100%</div>
+<div class="h an" style="animation-delay:2.4s">Quase metade <span class="se o">ficou pelo caminho.</span></div>${rod()}
+<script>window.quadro=t=>{const k=Math.min(1,Math.max(0,(t-800)/1600));document.getElementById('n').textContent=Math.round(100-48*k*k)+'%'}</script>`,
+// EG07 · ano que vem eu resolvo: o ano vai virando sozinho
+sem_07_enc_eg07: `<style>body{background:#f3efe8;color:#141c26}.q{position:absolute;left:60px;right:60px;top:120px;text-align:center;font-size:62px;font-weight:700;line-height:1.1}
+.cal{position:absolute;left:290px;top:360px;width:500px;height:440px;background:#fff;border-radius:30px;box-shadow:0 30px 70px rgba(20,28,38,.22);overflow:hidden;text-align:center}
+.cal .top{background:#12372a;color:#fff;font-weight:700;font-size:38px;letter-spacing:.18em;padding:26px}.cal .y{font-size:190px;font-weight:900;line-height:1;margin-top:50px;font-variant-numeric:tabular-nums}
+.h{position:absolute;left:60px;right:60px;top:900px;text-align:center;font-size:72px;font-weight:900;line-height:1.05}</style>
+<div class="q an">"Ano que vem eu resolvo, Doutora."</div>
+<div class="cal"><div class="top">ADIADO PARA</div><div class="y" id="n">2027</div></div>
+<div class="h an" style="animation-delay:2.6s">Este ano <span class="se o">tem data.</span></div>${rod('#141c26')}
+<script>window.quadro=t=>{document.getElementById('n').textContent=2027+Math.min(4,Math.floor(Math.max(0,t-700)/400))}</script>`,
+// EG08 · última hora: relógio 60:00 até as 21h
+sem_07_enc_eg08: `<style>.ft{position:absolute;inset:0;background:url(f3.jpg) center 15%/cover}.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,38,.05) 25%,rgba(20,28,38,.97) 62%)}
+.tg{position:absolute;left:60px;top:660px;background:#c0392b;color:#fff;font-weight:900;font-size:36px;letter-spacing:.1em;padding:12px 24px;border-radius:12px;animation:pulsa 1s infinite}
+.n{position:absolute;left:60px;top:730px;font-size:210px;font-weight:900;font-variant-numeric:tabular-nums;color:#ee7d31}
+.h{position:absolute;left:60px;right:60px;top:1000px;font-size:62px;font-weight:900;line-height:1.05}</style>
+<div class="ft"></div><div class="sh"></div><div class="tg">ÚLTIMA HORA</div><div class="n" id="n">60:00</div>
+<div class="h an" style="animation-delay:.6s">Sai do ar às 21h. <span class="se o">Assista com a família.</span></div>${rod()}
+<script>window.quadro=t=>{const s=3600-Math.floor(t/1000);document.getElementById('n').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}</script>`,
 // EG11 · fevereiro e sete dias: dois cartões com check
 sem_07_enc_eg11: `<style>body{background:#f3efe8;color:#141c26}.h{position:absolute;left:60px;right:60px;top:110px;font-size:96px;font-weight:900;line-height:1}
 .c{position:absolute;left:60px;right:60px;height:300px;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(20,28,38,.18);display:flex;align-items:center;gap:40px;padding:0 50px;opacity:0;animation:in .6s forwards}

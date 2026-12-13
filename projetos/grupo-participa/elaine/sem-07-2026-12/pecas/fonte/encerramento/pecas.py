@@ -1,11 +1,11 @@
-"""tipo: script · atualizado: 2026-12-12
+"""tipo: script · atualizado: 2026-12-13
 Encerramento do carrinho do Seminário (12 a 15/12), tarefa do ClickUp 17tya517c8u (Arthur, prazo 12/12 18h).
 Copy palavra por palavra do artefato do Arthur (SvhFiphw9BRAWapZ54nTAz, aprovado 12/12 10h5x): 23 peças de grupo e 9 e-mails.
 Só grupos dos inscritos (atuais #2 #3 #4 #9) e e-mail (lista 732 menos compradores). Sem API.
 Links: só o Radar (sv-grupo / sv-email). Peça com [LINK ...] fica "aguardando link" com o horário reservado.
 Horário de envio = múltiplo de 3 anterior ao do artefato (regra de 09/12). Terça 20h: webinário do HT34, nada entre 19h55 e 20h10."""
 SVG = 'https://r.guardioesdolegado.com.br/sv-grupo'; SVE = 'https://r.guardioesdolegado.com.br/sv-email'
-COST, LIVE, FORM = '[LINK DO COSTELÃO]', '[LINK DA LIVE DE ENCERRAMENTO]', '[LINK DO FORMULÁRIO DE DÚVIDAS]'
+COST, LIVE, FORM = 'https://www.youtube.com/live/a9DxbpFoHXU', '[LINK DA LIVE DE ENCERRAMENTO]', '[LINK DO FORMULÁRIO DE DÚVIDAS]'
 # código: (data, hora do artefato, hora de envio, título, texto)
 GRUPO = {
 'EG01': ('12/12', '12:00', '14:57', 'Carrinho estendido até terça', f"""Meus queridos guardiões do legado, tenho uma notícia. 💛
@@ -56,7 +56,7 @@ Se você perdeu algum dia, este é o momento. Se assistiu tudo, chame quem decid
 
 A Sessão de Viabilidade segue aberta até terça à noite:
 🔗 {SVG}"""),
-'EG05': ('13/12', '11:30', '11:27', 'O testamento que não evita o inventário', f"""Uma das partes que mais gerou mensagens foi esta:
+'EG05': ('13/12', '11:30', '12:57', 'O testamento que não evita o inventário', f"""Uma das partes que mais gerou mensagens foi esta:
 
 *"Doutora, mas eu já fiz testamento. Estou resolvido, certo?"*
 
@@ -307,9 +307,10 @@ EMAIL = {
 }
 NOTA = {'EG01': 'Saiu atrasada: era 12h, a cópia do artefato só abriu às 14h1x.', 'EG03': 'Peça extra do artefato: se o Arthur quiser só 3 no sábado, esta é a que sai.',
         'EG19': 'Voz da equipe (terceira pessoa); versão em 1ª pessoa na nota do artefato.', 'EG21': 'Conferir com o moderador se há famílias juntas no chat; senão, trocar a 2ª frase.',
-        'EG22': 'Ajustar para 5 min depois do fim real da live.', 'EE09': 'Ajustar para 10 min depois do fim real da live.', 'EG10': 'Formulário montado na segunda.'}
+        'EG22': 'Ajustar para 5 min depois do fim real da live.', 'EE09': 'Ajustar para 10 min depois do fim real da live.', 'EG10': 'Formulário montado na segunda.',
+        'EG04': 'Não saiu: link do Costelão chegou às 12h3x (bom dia fora de hora). EG05 virou a 1ª com o link.', 'EG05': 'Saiu às 12:57 (era 11:27): link do Costelão chegou às 12h3x.', 'EE02': 'Não saiu: link chegou às 12h3x e o texto é de bom dia.'}
 VETADAS = ['holding', 'blindagem', 'replay', 'gravação', ' aula', 'meu seminário', 'frente a frente', 'r$', 'hotmart.com', 'pay.hotmart']
-def falta(t): return [x for x in (COST, LIVE, FORM) if x in t]
+def falta(t): return [x for x in (COST, LIVE, FORM) if x.startswith("[") and x in t]
 def checa():
     for c, v in list(GRUPO.items()) + list(EMAIL.items()):
         t = ' '.join(x if isinstance(x, str) else ' '.join(x) for x in v).lower()

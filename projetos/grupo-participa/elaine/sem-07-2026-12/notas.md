@@ -365,3 +365,13 @@ atualizado: 2026-11-25
 - 11/12 Z08–Z12 conferidos: todos ENVIADOS pelo 1223 (17:20, 17:29, 17:41, 17:51, 17:59). GRUPO 317–321.
 - Planilha: GRUPO 323 (seção) + 324–346; E-MAIL 108 (seção) + 109–117.
 - 12/12 14h40 · E-mails: lista AC 776 "inscritos sem compra" (732 menos 17 compradores = 2.115; lista.py, refazer antes de cada e-mail). EE01 12/12 17:57 (camp. 4269) e EE09 15/12 21:27 (camp. 4270) AGENDADOS, status 1; AC segue travado, podem parar em 0. Comentário com a lista na tarefa 17tya517c8u, tarefa em "em revisão", Arthur marcado no comentário. Aba NOTAS linha 347.
+
+## 13/12 · link do Costelão e grupos de domingo
+
+- 12h3x: o link do Costelão chegou (youtube.com/live/a9DxbpFoHXU, sem o parâmetro de compartilhamento). Entrou em `pecas.py`; `falta()` agora só conta marcador entre colchetes.
+- GIFs novos (gera.js): EG05 testamento com carimbo, EG06 barra do apartamento do Rafael caindo para 52%, EG07 ano adiado 2027→2031, EG08 relógio da última hora.
+- Agendados pelo 1223, cada um com teste no Contingência 5 min antes: EG05 12:57 (era 11:27, virou a 1ª com o link), EG06 14:27, EG07 17:27, EG08 19:57.
+- Não saíram: EG04 (08:57) e EE02 (09:03), texto de bom dia.
+- EG03 confirmado: saiu 12/12 20:29.
+- E-mail: EE01 (camp. 4269) parou em 0 envios no AC (status 4). EE03 (17:57) não foi criado; agenda se o AC voltar.
+- Planilha: GRUPO 326–331, E-MAIL 109–111, NOTAS 348.
