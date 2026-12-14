@@ -281,3 +281,13 @@ Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em
 - Fora da conta, link morto e sem admin funcionando: meteórico 1 "A PORTA DO ITBI #5" (2 pessoas), BF26 Outros #8 (2), BF26 Contadores #5 (3).
 - Pendente, só com ordem: grupos antigos (Segredos 2026-11: 1410 e 0541 em 0 de 43, 1223 em 11; Seminário Antigos Marcio 125; HT Antigos 66; Antigos Seminário de Estruturação 120 e Antigos Leads 190, a maioria provavelmente morta).
 - Atenção: 3994 (contingência, banido) associado ao congresso-thb-2026-12; 1203 e 0026 na lista de admins do meteórico 2; 1832 (banido) ainda associado a ~10 campanhas.
+
+## 14/12/2026 (tarde): associação e grupos antigos
+
+- 7 números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) associados como contas de envio em 76 das 80 campanhas ativas; nenhum entrou como criador. Backup do estado anterior fora do git (~/.local/share/diag-1412).
+- Não associadas (salvar criaria grupo: 1 grupo com vaga, margem 2, criador ativo): seminario-2026-12, holding-total-2026-12, congresso-thb-2026-12, Aurum Platina e Diamante. Aguardando decisão: desligar criação automática antes ou aceitar o risco.
+- Vigia de criação de grupo das 13h30 às 15h35: nenhum grupo criado.
+- Segredos 2026-11: 1410 e 0541 nos 43 grupos, 1223 nos 32 que faltavam (sem erro; 0541 conferido nos 15 primeiros).
+- HT Antigos: 2536 e 5975 ok; 1410 e 0541 em 12 grupos vivos. 3 grupos com link morto e nenhum admin nosso (2536 está dentro, não é admin): ficam de fora.
+- Antigos Seminário de Estruturação (3 grupos) e Marcio Antigos Leads (2 grupos): entradas lançadas às 15h35.
+- Falta: Seminário Grupos Antigos Marcio (97 grupos vivos; 1410, 0541 e 2536 em 97, 1223 em 38), em levas de 15 por número.
