@@ -2,7 +2,7 @@
 Põe a aba Ativação do HT34 na tela do sistema (ativ_tela.js e ativ_tela.css), mexendo SÓ no fluxo "[sem-07-2026-12] PAINEL · tela".
 Parte da tela que está no ar (não do tela.html local: em 14/12 o local estava com trechos duplicados de merge, hub0 em dobro).
 Guarda cópia do fluxo antes em ~/.local/share/painel/backup/<data>-ativacao/. Roda de novo sem duplicar (troca o bloco entre marcas).
-Uso: python3 -I patch_ativacao.py [--mostrar]"""
+Uso: python3 -I patch_ativacao.py [--mostrar]   (depois: automacao/sistema-mensageria/site/publicar.py --enviar, senão o site da Hostinger não muda)"""
 import json, os, sys, time, urllib.request, urllib.error
 D = os.path.dirname(os.path.abspath(__file__))
 K = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip(); N = 'https://n8n.grupoparticipa.app.br/api/v1'; WF = 'hO1I6Xqv8kzLMVyL'
