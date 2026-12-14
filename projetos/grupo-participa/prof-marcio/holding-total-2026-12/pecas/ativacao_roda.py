@@ -8,7 +8,7 @@ B = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(os.path.join
 LS = os.path.expanduser('~/.local/share/ht34/'); M = '1jtElVFHOIDKNQd61W5gfWPo4u71CXdzlLI0F_pJfwho'
 sys.path.insert(0, B); sys.dont_write_bytecode = True
 from ativacao_api import RODADAS
-LINHA = {c: 26 + i for i, c in enumerate(RODADAS)}  # aba API: linha 25 = título da seção, 26 a 35 = rodadas
+LINHA = {c: v[3] for c, v in RODADAS.items()}  # aba API: linha 25 = título da seção, 26 a 36 = rodadas (36 = api-ativ-11, 14/12 18h57)
 
 def planilha(op, rng, val=None):
     a = ['python3', '-I', os.path.join(R, 'automacao/planilha-local/planilha.py'), op, M, rng] + ([json.dumps(val)] if val is not None else [])
@@ -24,7 +24,7 @@ def roda(cod, teste):
     try: return json.loads(r.stdout.strip().splitlines()[-1])
     except Exception: return {'erro': (r.stdout + r.stderr).strip()[-200:]}
 
-for cod, (pub, dia, hora) in RODADAS.items():
+for cod, (pub, dia, hora, _) in sorted(RODADAS.items(), key=lambda x: (x[1][1], x[1][2])):
     alvo = dt.datetime.strptime(f'{dia} {hora}', '%Y-%m-%d %H:%M'); L = LINHA[cod]
     for quando, teste in ((alvo - dt.timedelta(minutes=5), True), (alvo, False)):
         while dt.datetime.now() < quando: time.sleep(10)
@@ -40,7 +40,7 @@ for cod, (pub, dia, hora) in RODADAS.items():
             planilha('gravar', f'API!R{L}', [[f'Template {reg["template"]} (Utilidade)']])
             planilha('gravar', f'API!V{L}:W{L}', [[reg['bulk'], f'R$ {reg["aceitos"] * 0.08:.2f}'.replace('.', ',')]])
             nota(f'HT34 ativação {cod} ({pub}) ENVIADO {time.strftime("%H:%M")}: {reg["aceitos"]} aceitos de {reg["alvo"]} pendentes + 2 testes, '
-                 f'{reg["rejeitados"]} rejeitados, template {reg["template"]}, ~R$ {reg["aceitos"] * 0.08:.2f}. API linha {L}.')
+                 f'{reg["rejeitados"]} rejeitados, segmentos {reg.get("segmentos")}, template {reg["template"]}, ~R$ {reg["aceitos"] * 0.08:.2f}. API linha {L}.')
         else:
             planilha('gravar', f'API!H{L}', [[f'NÃO ENVIADO: {reg.get("erro", "")[:120]}']])
             nota(f'HT34 ativação {cod} ({pub}) NÃO ENVIADO às {hora}: {reg.get("erro", "")[:150]}. API linha {L}.')

@@ -28,19 +28,36 @@ URLS = dict(l.split() for l in open(os.path.join(B, 'fonte', 'rec', 'urls.txt'))
 # público: (template preferido, reserva, slug do Switchy do botão, destino)
 # 14/12 13h2x: pedido dele, imagens sem a foto do Prof. Marcio (artes/ht34_ativ_*.jpg, chaves *_sf em urls.txt)
 PUB = {'CHECKIN': ('ht34_pos_checkin_img2', 'ht34_pos_checkin_img1', 'ht34-fazer-check-in-ap', 'https://holdingtotal.obv.io/login', 'checkin_sf'),
-       'GRUPO':   ('ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34-entrar-no-grupo-ap', 'https://sndflw.com/i/ht-34', 'grupo_sf')}
+       'GRUPO':   ('ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34-entrar-no-grupo-ap', 'https://sndflw.com/i/ht-34', 'grupo_sf'),
+       # 14/12 14h4x, pedido dele: "cada um na sua individualidade". Quem falta as duas coisas recebe uma mensagem só com os 2 passos.
+       'TUDO':    ('ht34_ativ_tudo_img1', None, None, None, 'tudo_sf')}
+TXT_TUDO = (ABRE + 'Aviso da sua inscrição no Holding Total: faltam dois passos para a sua entrada no evento, o check-in na área de membros '
+            'e a entrada no grupo dos participantes.\n\n'
+            '1. Toque em *Área de membros* e entre com o e-mail da sua compra. No primeiro acesso, a senha é *12345678*. '
+            'Crie a sua senha e aceite o acordo de participante.\n'
+            '2. Depois, toque em *Entrar no grupo*. É por lá que a equipe envia os links de acesso do evento.')
 TXT_GRUPO = (ABRE + 'Aviso da sua inscrição no Holding Total: a sua entrada no grupo dos participantes ainda está pendente. '
              'É por lá que a equipe envia os avisos e os links de acesso do evento.\n\n'
              'Para entrar, toque em *Entrar no grupo*. Se precisar de ajuda, toque em *Falar com a equipe*.')
 
-# rodadas: código → (público, data, hora). Horário no múltiplo de 3 antes; teste 5 min antes (runner).
+# rodadas: código → (público, data, hora, linha na aba API). Horário no múltiplo de 3 antes; teste 5 min antes (runner).
+# 14/12 14h4x, pedido dele: "duas mensagens no dia para cada pessoa, cada um na sua individualidade". A partir da rodada 11,
+# toda rodada é SEGMENTADA: falta só o check-in → mensagem do check-in; falta só o grupo (e sócios fora) → mensagem do grupo;
+# falta os dois → mensagem dos 2 passos (ht34_ativ_tudo_img1; enquanto não aprovar, check-in de manhã e grupo à tarde).
 RODADAS = {
-    'api-ativ-01': ('CHECKIN', '2026-12-14', '13:36'), 'api-ativ-02': ('GRUPO', '2026-12-14', '13:39'),  # 14/12 13h31: ordem dele "comece tudo agora" (eram 14:57 e 17:57)
-    'api-ativ-03': ('CHECKIN', '2026-12-15', '09:57'), 'api-ativ-04': ('GRUPO', '2026-12-15', '15:57'),
-    'api-ativ-05': ('CHECKIN', '2026-12-16', '09:57'), 'api-ativ-06': ('GRUPO', '2026-12-16', '15:57'),
-    'api-ativ-07': ('CHECKIN', '2026-12-17', '09:57'), 'api-ativ-08': ('GRUPO', '2026-12-17', '15:57'),
-    'api-ativ-09': ('CHECKIN', '2026-12-18', '07:27'), 'api-ativ-10': ('GRUPO', '2026-12-18', '07:57'),
+    'api-ativ-01': ('CHECKIN', '2026-12-14', '13:36', 26), 'api-ativ-02': ('GRUPO', '2026-12-14', '13:39', 27),  # 14/12 13h31: ordem dele "comece tudo agora"
+    'api-ativ-11': ('SEGMENTADO', '2026-12-14', '18:57', 36),
+    'api-ativ-03': ('SEGMENTADO', '2026-12-15', '09:57', 28), 'api-ativ-04': ('SEGMENTADO', '2026-12-15', '15:57', 29),
+    'api-ativ-05': ('SEGMENTADO', '2026-12-16', '09:57', 30), 'api-ativ-06': ('SEGMENTADO', '2026-12-16', '15:57', 31),
+    'api-ativ-07': ('SEGMENTADO', '2026-12-17', '09:57', 32), 'api-ativ-08': ('SEGMENTADO', '2026-12-17', '15:57', 33),
+    'api-ativ-09': ('SEGMENTADO', '2026-12-18', '07:27', 34), 'api-ativ-10': ('SEGMENTADO', '2026-12-18', '09:03', 35),
 }
+
+def segmentos(manha):
+    """Separa quem falta o quê, lido agora: {'CHECKIN': só check-in, 'GRUPO': só grupo (com sócios), 'TUDO': os dois}."""
+    P = publicos(); g = {p['tel'] for p in P['GRUPO']}; k = {p['tel'] for p in P['CHECKIN']}
+    return {'CHECKIN': [p for p in P['CHECKIN'] if p['tel'] not in g], 'GRUPO': [p for p in P['GRUPO'] if p['tel'] not in k],
+            'TUDO': [p for p in P['CHECKIN'] if p['tel'] in g]}
 
 def ib(m, p, b=None):
     r = urllib.request.Request(IB + p, data=json.dumps(b).encode() if b else None, method=m, headers={'Authorization': 'App ' + K, 'Content-Type': 'application/json', 'Accept': 'application/json'})
@@ -99,7 +116,21 @@ def preparar():
     q = urllib.request.Request('https://api.switchy.io/v1/links/create', data=json.dumps(b).encode(), headers={'Api-Authorization': SWK, 'Content-Type': 'application/json', 'User-Agent': 'ht34-mensageria'}, method='POST')
     try: urllib.request.urlopen(q, timeout=60); print('switchy ok')
     except urllib.error.HTTPError as e: print('switchy:', e.code, e.read()[:120])
-    ja = templates(); eq = {'type': 'URL', 'text': 'Falar com a equipe', 'url': EQUIPE}; sair = {'type': 'QUICK_REPLY', 'text': 'Sair'}
+    if 'tudo_sf' not in URLS:
+        SK = open(os.path.expanduser('~/.config/sendflow/api_key')).read().strip(); f = os.path.join(B, 'artes', 'ht34_ativ_tudo.jpg')
+        q = urllib.request.Request('https://sendflow.pro/sendapi/media/upload-url', data=json.dumps({'fileName': 'ht34_ativ_tudo.jpg', 'contentType': 'image/jpeg'}).encode(),
+                                   headers={'Authorization': 'Bearer ' + SK, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.7.1'}, method='POST')
+        d = json.loads(urllib.request.urlopen(q, timeout=60).read()); up = d.get('uploadUrl') or d.get('data', {}).get('uploadUrl')
+        pub = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary', '@' + f, up], capture_output=True, text=True).stdout)['data']['url']
+        open(os.path.join(B, 'fonte', 'rec', 'urls.txt'), 'a').write(f'tudo_sf {pub}\n'); URLS['tudo_sf'] = pub; print('arte tudo:', pub)
+    ja = templates()
+    if 'ht34_ativ_tudo_img1' not in ja:
+        corpo = {'name': 'ht34_ativ_tudo_img1', 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': TXT_TUDO, 'examples': ['Maria']},
+                 'buttons': [{'type': 'URL', 'text': 'Área de membros', 'url': SW + '{{1}}', 'example': SW + PUB['CHECKIN'][2]},
+                             {'type': 'URL', 'text': 'Entrar no grupo', 'url': SW + '{{1}}', 'example': SW + PUB['GRUPO'][2]}, {'type': 'QUICK_REPLY', 'text': 'Sair'}],
+                 'header': {'format': 'IMAGE', 'example': URLS['tudo_sf']}, 'type': 'MEDIA'}}
+        print('ht34_ativ_tudo_img1', ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo))
+    eq = {'type': 'URL', 'text': 'Falar com a equipe', 'url': EQUIPE}; sair = {'type': 'QUICK_REPLY', 'text': 'Sair'}
     for nome, botao, extra in [('ht34_ativ_grupo_u1', {'type': 'URL', 'text': 'Entrar no grupo', 'url': PUB['GRUPO'][3]}, {}),
                                ('ht34_ativ_grupo_img2', {'type': 'URL', 'text': 'Entrar no grupo', 'url': SW + '{{1}}', 'example': SW + PUB['GRUPO'][2]},
                                 {'header': {'format': 'IMAGE', 'example': URLS['grupo']}, 'type': 'MEDIA'})]:
@@ -110,26 +141,39 @@ def preparar():
 def escolhe(pub, ts):
     ok = lambda n: (ts.get(n, {}).get('status'), ts.get(n, {}).get('category')) == ('APPROVED', 'UTILITY')
     for n in PUB[pub][:2]:
-        if ok(n): return n
+        if n and ok(n): return n
     return None
 
 def rodada(cod, teste):
-    pub, dia, hora = RODADAS[cod]; bulk = 'ht34-' + cod + ('-teste-' + time.strftime('%H%M%S') if teste else '')
+    pub, dia, hora, _ = RODADAS[cod]; bulk = 'ht34-' + cod + ('-teste-' + time.strftime('%H%M%S') if teste else '')
     if not teste and os.path.exists(LOG) and any(json.loads(l).get('bulk') == bulk for l in open(LOG)): sys.exit('já enviado: ' + bulk)
-    tpl = escolhe(pub, templates())
-    if not tpl: sys.exit(f'{cod}: nenhum template de {pub} APPROVED/UTILITY, não saiu')
-    img = 'img' in tpl; slug = PUB[pub][2]
-    P = [] if teste else publicos()[pub]
-    alvo = len(P)
-    P += [{'nome': n, 'tel': open(D + f).read().strip(), 'base': 'teste'} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur'))]
+    ts = templates(); manha = hora < '12:00'
+    if pub == 'SEGMENTADO':
+        S = {k: [] for k in ('CHECKIN', 'GRUPO', 'TUDO')} if teste else segmentos(manha)
+        if not escolhe('TUDO', ts):  # 2 passos ainda não aprovado: check-in de manhã, grupo à tarde
+            S['CHECKIN' if manha else 'GRUPO'] += S.pop('TUDO')
+    else:
+        S = {pub: [] if teste else publicos()[pub]}
+    seg = {k: len(v) for k, v in S.items()}; alvo = sum(seg.values())
+    tst = [{'nome': n, 'tel': open(D + f).read().strip(), 'base': 'teste'} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur'))]
+    if teste:  # no teste, o 1203 e o Arthur recebem cada versão que vai sair
+        for k in S: S[k] = list(tst)
+    else:  # no envio, vão junto uma vez (runner desconta 2)
+        S[next((k for k in S if S[k]), list(S)[0])] += tst
+    TP = {k: escolhe(k, ts) for k in S}
+    for k in S:
+        if S[k] and not TP[k]: sys.exit(f'{cod}: nenhum template de {k} APPROVED/UTILITY, não saiu')
+    P = [dict(p, seg=k) for k in S for p in S[k]]
     if not teste: open(LOG, 'a').write(json.dumps({'bulk': bulk, 'estado': 'iniciado', 'inicio': time.strftime('%d/%m %H:%M:%S')}) + '\n')
     ok = rej = 0; ini = time.strftime('%d/%m %H:%M:%S'); rec = []
     for j in range(0, len(P), 200):
         ms = []
         for p in P[j:j + 200]:
-            td = {'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']},
-                  'buttons': ([{'type': 'URL', 'parameter': slug}] if tpl.endswith('_img2') else []) + [{'type': 'QUICK_REPLY', 'parameter': 'HT34REC_SAIR'}]}
-            if img: td['header'] = {'type': 'IMAGE', 'mediaUrl': URLS[PUB[pub][4]]}
+            k = p['seg']; tpl = TP[k]
+            bt = ([{'type': 'URL', 'parameter': PUB['CHECKIN'][2]}, {'type': 'URL', 'parameter': PUB['GRUPO'][2]}] if k == 'TUDO'
+                  else [{'type': 'URL', 'parameter': PUB[k][2]}] if tpl.endswith('_img2') else [])
+            td = {'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': bt + [{'type': 'QUICK_REPLY', 'parameter': 'HT34REC_SAIR'}]}
+            if 'img' in tpl: td['header'] = {'type': 'IMAGE', 'mediaUrl': URLS[PUB[k][4]]}
             ms.append({'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': td}})
         for _ in range(5):
             s, r = ib('POST', '/whatsapp/1/message/template', {'bulkId': bulk, 'messages': ms})
@@ -138,9 +182,9 @@ def rodada(cod, teste):
         else: print('lote falhou', j, s, str(r)[:200]); continue
         for p, m in zip(P[j:j + 200], r.get('messages', [])):
             a = m['status']['groupName'] in ('PENDING', 'DELIVERED'); ok += a; rej += not a
-            rec.append([p['nome'], p['tel'], p['base'], 'aceito' if a else m['status']['name'], time.strftime('%d/%m/%Y %H:%M'), pub, m.get('messageId', '')])
+            rec.append([p['nome'], p['tel'], p['base'], 'aceito' if a else m['status']['name'], time.strftime('%d/%m/%Y %H:%M'), p['seg'], m.get('messageId', '')])
     with open(X + f'ativacao_{bulk}.csv', 'w', newline='') as f: csv.writer(f).writerows([['nome', 'telefone', 'base', 'recebeu', 'quando', 'tema', 'messageId']] + rec)
-    reg = {'bulk': bulk, 'codigo': cod, 'publico': pub, 'template': tpl, 'alvo': alvo, 'aceitos': ok, 'rejeitados': rej, 'inicio': ini, 'fim': time.strftime('%d/%m %H:%M:%S')}
+    reg = {'bulk': bulk, 'codigo': cod, 'publico': pub, 'template': ' + '.join(sorted({v for k, v in TP.items() if S[k]})), 'segmentos': seg, 'alvo': alvo, 'aceitos': ok, 'rejeitados': rej, 'inicio': ini, 'fim': time.strftime('%d/%m %H:%M:%S')}
     if not teste: open(LOG, 'a').write(json.dumps(reg) + '\n')
     print(json.dumps(reg)); return reg
 
@@ -149,7 +193,8 @@ if __name__ == '__main__':
     if '--preparar' in a: preparar()
     if '--status' in a or '--preparar' in a:
         ts = templates()
-        for n in ('ht34_pos_checkin_img2', 'ht34_pos_checkin_img1', 'ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1'):
+        for n in ('ht34_pos_checkin_img2', 'ht34_pos_checkin_img1', 'ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34_ativ_tudo_img1'):
             print(f'{n:26} {ts.get(n, {}).get("status", "-"):10} {ts.get(n, {}).get("category", "-")}')
         P = publicos(); print({k: len(v) for k, v in P.items()}, {k: sum(p['base'] == 'sócio' for p in v) for k, v in P.items()})
+        print('segmentos agora', {k: len(v) for k, v in segmentos(True).items()})
     if '--rodada' in a: rodada(a[a.index('--rodada') + 1], '--teste' in a)
