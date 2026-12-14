@@ -47,20 +47,15 @@ def envia(rel, gids, msgs, quando=None):
     if quando: b['scheduledTo'] = quando
     return sf('actions/send-messages', b).get('id')
 a = sys.argv[1:]; SO = [x for x in a if x in P] or list(P)
-if 'doc' in a:
-    os.makedirs(IMG, exist_ok=True); L = ['---', 'tipo: copy', 'projeto: jrp-07-2026-12', 'canal: grupo (antigos #2 e #3)', 'atualizado: 2026-12-14', '---', '',
-        '# Fechamento do carrinho · 14/12 · grupos antigos', '',
-        'Ordem do Marcos Paulo (14/12, ~10h): régua de urgência para os grupos antigos, avisando que a Sessão de Viabilidade fecha **hoje às 23h59**. Comunicação até 23h50, **sem valores**, link em toda mensagem, mais GIF que foto.', '',
-        '- **Grupos:** antigos #2 e #3 (campanha [JRP] MAIO/26), pela conta Disparo 1, envio lento, só mensagem.',
-        f'- **Link:** {LINK} (o mesmo da oferta do Dia 04).',
-        '- **Teste:** prévia no grupo ALP - NOV e teste 5 min antes de cada envio.',
-        '- **Fonte da copy:** frases literais das lives dele (persona.md, seção 6). As transcrições do Seminário de dezembro estão privadas no YouTube; se o Marcos mandar, ajusto com o que ele falou nas noites.',
-        '- **Horários:** múltiplo de 3, fora dos minutos das réguas da Elaine e do Marcio.',
-        '- **Status:** EM REVISÃO. Nada agendado; agenda com a ordem dele.', '',
-        '| Hora | Código | Peça | Arte |', '|---|---|---|---|'] + [f'| {v[0]} | {c} | {v[2]} | {"GIF com foto" if c == "F6" else "GIF"} |' for c, v in P.items()] + ['']
+if 'doc' in a:  # versão para apresentar ao Alessandro: imagem parada (quadro final do GIF) + texto
+    import shutil; os.makedirs(IMG, exist_ok=True)
+    for x in os.listdir(IMG): os.remove(os.path.join(IMG, x))
+    L = ['# Fechamento da Sessão de Viabilidade · 14/12', '',
+        'Mensagens para os grupos antigos no último dia. A Sessão de Viabilidade fecha **hoje, às 23h59**: a comunicação vai até 23h45, com urgência, sem valores e com o link em todas as mensagens.', '',
+        '| Hora | Mensagem |', '|---|---|'] + [f'| {v[0]} | {v[2].replace(" (foto)", "")} |' for c, v in P.items()] + ['']
     for c, (h, g, tit, fonte, t) in P.items():
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', GIF + g + '.mp4', '-vf', 'fps=8,scale=360:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse', os.path.join(IMG, g + '.gif')], check=True)
-        L += [f'## {c} · {h} · {tit}', '', f'![{c}](imagens/fechamento-1412/{g}.gif)', '', f'Fonte da frase: {fonte}. Arte: `{g}.mp4` (GIF no WhatsApp).', '', '```', t, '```', '']
+        shutil.copy(GIF + g + '.jpg', os.path.join(IMG, g + '.jpg'))
+        L += [f'## {h} · {tit.replace(" (foto)", "")}', '', f'![{tit}](imagens/fechamento-1412/{g}.jpg)', '', '```', t, '```', '']
     open(DOC, 'w').write('\n'.join(L)); print('doc', DOC)
 if 'subir' in a:
     os.makedirs(LS, exist_ok=True)
