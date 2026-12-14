@@ -121,3 +121,11 @@ Pontos abertos (14/12):
 - `[Holding Masters] - Compra Aprovada (oferta hgph3cfh)` (500) dispara pela tag da oferta 0ulco7sq: nome e gatilho não batem.
 - `[Sessão de Viabilidade] - Oferta Direta` (350) dispara pela tag genérica `Oferta Direta`, sem produto.
 - Fora do padrão ainda: `[PLT]` e `[DMT]` (332–345, nunca usadas, gatilhos sem produto), `[H+]` 537, `[CAC]` 530, `[PDE]` 462, `[EID]/[EDI]` 494–496, `[CTHB]` 467, Clínica, Imersão, `[MP]` e `[SV-PB]`.
+
+### Revisão de 14/12/2026
+
+- Ligadas: `[Holding Total] - Pop-up Pré Checkout`, `- Compra Reembolsada`, `- Compra Reclamada`, `[Holding Masters] - Pop-up Pré Checkout`, `- Compra Reembolsada` (só marcam tag e campo, sem e-mail).
+- Link quebrado corrigido: o domínio `s.guardioesdolegado.com.br` (Switchy) está com o certificado HTTPS falhando. Os 5 e-mails da Sessão de Viabilidade (Compra Cancelada, Pop-up, Abandono, Aguardando, Boleto/Pix) agora apontam direto para `guardioesdolegado.com.br/sv/` com `utm_campaign=sv-automacao`. Cópia do HTML anterior guardada fora do git.
+- A revisar (data, preço, prazo): HT Pix Expirado (2 e-mails) e Cartão Recusado com "18, 19 e 20 de dezembro" e "inscrições até 10/12"; HM Abandono, Aguardando e Compra Cancelada com "última chance do ano" e "contratos a partir de R$ 35 mil"; `[Holding Masters] - Compra Aprovada (oferta hgph3cfh)` ligada com datas de 2025/2026; HM Boleto/Pix Gerado de 2024 (Zoom, "Treinamento"); Encontro THB com link `timeholdingbrasil.com.br/ethb/` em 404 e datas de agosto.
+- Links de oferta que mudam por edição (HT `off=jqigl9li` e `fnq9ba0x`): trocar por um link curto fixo por produto e só redirecionar a cada edição.
+- Webhooks: as recuperações do HT chamam os fluxos `ht34-rec-*` do n8n; `[Holding Masters] - Compra Aprovada` chama um webhook do Make.
