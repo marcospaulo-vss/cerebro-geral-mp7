@@ -43,3 +43,5 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 
 - SM05 (Por que agora, 2027) saiu 08:55 pelo 1410 nos 4 grupos Holding em 2027 (GRUPO 222).
 - Hoje: SA01 09:57, SM06 13:57, SA02 18:54, SM07 19:57. Pendentes para terça: link do Zoom (SM11–13), SA06 (Arthur), ITBI.
+
+- 14/12 15h35 · **Tema novo, pedido dele:** "A holding familiar acabou em 2026. O que você vai fazer em 2027?" (Zoom 856 3154 0844). Proposta completa no artefato https://claude.ai/artifact/4BWp1tHSRsDiMniSK1gNSQ: grade de 15/12 (grupos inscritos 08h57, 12h27, 15h57, 18h27, 19h21, 19h33, 19h51; antigos +3 a 6 min; API e e-mail 07h57, 18h27, 19h33), textos, 4 modelos de GIF e 3 imagens de API. O artefato do Arthur (12/12) só bate em parte: tema "Segredos", "aula" nas peças de amanhã, e o grupo atual do webinário (Segredos #1/#2) sem nenhuma mensagem agendada. Links Switchy para a sala: o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g, -ap, -e. Nada agendado: aguardando ok, a lista de inscritos (API/e-mail) e o número da API.
