@@ -26,6 +26,8 @@ def troca(a, b):
 troca("['comp','Compradores','Compradores'],['evt'", "['comp','Compradores','Compradores'],['ativ','Ativação'],['evt'")
 troca("I.evt=SV('<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2.500\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 14h3v3H8z\"/>')",
       "I.evt=SV('<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2.500\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 14h3v3H8z\"/>');I.ativ=SV('<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 12.500l2.500 2.500L16 9.500\"/>')")
+troca("var h=HT(G),FL=h.fluxos,d=testes", "var h=HT(G),FL=haFluxos(h.fluxos),d=testes")
+troca("else if(x.id=='compra'&&FX.api['compra-1'])dir=htCompra(G,h,d,x);", "else if(x.id=='ativa'&&((d0()||{}).ativ34||{}).comp)dir=haMapa(G);else if(x.id=='compra'&&FX.api['compra-1'])dir=htCompra(G,h,d,x);")
 troca("if(aba=='comp')o+=htComp(G);if(aba=='evt')", "if(aba=='comp')o+=htComp(G);if(aba=='ativ')o+=htAtiv34(G);if(aba=='evt')")
 print('tamanho', len(s0), '→', len(s))
 if '--mostrar' in sys.argv: open('/private/tmp/claude-501/s/017228888524/scratchpad/tela_nova.html', 'w').write(s); sys.exit(0)
