@@ -63,3 +63,15 @@ No AC, cada faixa é um segmento com a condição "abriu ou clicou em qualquer c
 - O limite de e-mails por dia na régua de evento.
 
 Ligações: [[automacoes-activecampaign-por-evento]] (as [DES] e [EGM] entram neste plano: as faixas substituem o descadastramento automático, que está desligado).
+
+## Como fica no nosso dia a dia (eventos toda semana, bases do Marcio e da Elaine)
+
+- **O que muda é quem recebe e quantas vezes, não o que se fala.** A régua do evento continua a mesma; cada e-mail passa a ir para "lista do evento E faixa".
+  - Quentes e mornos: régua completa (inscrição, é hoje, ao vivo, oferta), com o limite por dia.
+  - Esfriando: só o convite e o "é hoje".
+  - Frios: nenhum e-mail de evento; quem chega a eles é a API, o grupo e o anúncio. Eles recebem só a reativação, uma vez.
+- **Como o AC sabe a faixa:** um campo de data "[ENG] Última interação", atualizado sozinho toda vez que a pessoa abre ou clica em qualquer e-mail (automação nova com gatilho de abertura e de clique; não precisa mexer nas [EGM]). As faixas viram 4 segmentos salvos no AC ("Última interação nos últimos 30 dias", "entre 31 e 90" etc.). Na hora de montar a campanha, escolhe-se a lista do evento + o segmento, como já se faz com lista.
+- **Começo do campo:** ele nasce vazio. Preenche-se uma vez com o histórico de quem abriu ou clicou nas campanhas dos últimos 180 dias (relatórios de abertura e clique da API do AC), por script, sem gravar dado de lead no repositório.
+- **Marcio e Elaine:** hoje os dois saem do mesmo domínio (advmais.com), então a reputação é uma só e um campo basta. A marca entra pelo filtro de lista. Quando cada marca tiver o seu domínio de envio, o campo vira um por marca.
+- **A planilha não filtra nada:** o filtro é no AC. A planilha mostra, todo dia, quantas pessoas há em cada faixa por marca (só números, pelo n8n) e o resultado de cada campanha por faixa, para provar se a mudança funcionou.
+- **Prova antes de virar regra:** no primeiro evento, comparar os cliques e as inscrições vindas dos frios com as vindas dos quentes. Se os frios não trazem inscrição (o mais provável, com 0,1% de clique), tirá-los da régua não perde resultado e sobe a entrega para todo o resto.
