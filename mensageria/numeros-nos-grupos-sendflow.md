@@ -270,3 +270,14 @@ Lido no SendFlow, 17 campanhas, 494 grupos. Os 8 números da equipe (1223, 0541,
 - Criador de grupo não mudou em nenhuma campanha (conferido). Atenção: no webinário segredos-holding-familiar 15/12 um dos 2 criadores é o 3994 (banido); o outro é o 6933.
 - Associar não põe o número dentro dos grupos nem o faz admin. Script e backup em ~/.local/share/associa-1112/.
 - 16h18, criadores nas comunidades (ordem dele): nas 20 campanhas ativas de comunidade, criação avançada ligada com os 7 números saudáveis como criadores (antes 19 estavam sem criador nenhum e a Aurum, Platina e Diamante só com o 0541). Criação automática de grupo não mudou: só a Aurum, Platina e Diamante cria sozinha, agora podendo usar qualquer um dos 7. Campanhas que não são comunidade não foram mexidas. Limite visto: PUT na mesma campanha em menos de 60 s dá 403 rate-limit.
+
+## 14/12/2026: entrada dos 7 números nos grupos das campanhas atuais
+
+Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em todos os grupos de Segredos 15/12, meteóricos, PB, BF26, CNHF, seminário, Holding Total, congresso e 2PB.
+
+- Conferido às 13h15 (busca de participante por número): os 7 estão em todos os grupos ativos dessas 18 campanhas.
+- Associados para poder entrar: 0541 no Segredos 15/12; 0541 e 2536 no meteórico 2; 6536, 0541 e 2536 nas 3 BF26 e nos 3 CNHF. Só em campanha sem criação automática de grupo ou com 2 grupos com vaga; nenhum grupo foi criado.
+- Links trocados (estavam quebrados, entrada dava 410): BF26 Outros #7 e PB GERAL #42, #47, #50, pelo 1410.
+- Fora da conta, link morto e sem admin funcionando: meteórico 1 "A PORTA DO ITBI #5" (2 pessoas), BF26 Outros #8 (2), BF26 Contadores #5 (3).
+- Pendente, só com ordem: grupos antigos (Segredos 2026-11: 1410 e 0541 em 0 de 43, 1223 em 11; Seminário Antigos Marcio 125; HT Antigos 66; Antigos Seminário de Estruturação 120 e Antigos Leads 190, a maioria provavelmente morta).
+- Atenção: 3994 (contingência, banido) associado ao congresso-thb-2026-12; 1203 e 0026 na lista de admins do meteórico 2; 1832 (banido) ainda associado a ~10 campanhas.
