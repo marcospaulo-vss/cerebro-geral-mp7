@@ -47,3 +47,5 @@ Método: spec em ondas do Bruno ([[cerebros_referencias/Bruno_Bracaioli/framewor
 - Quais são as 3 planilhas.
 - Quem mais vê o painel (Arthur, Ana, equipe) e se é celular, computador ou os dois.
 - Tela: começar pela planilha central (mais rápido) ou ir direto para a página web.
+
+- 14/12/2026 · Acesso criado para Arthur Galvão (arthur@advmais.com), papel editor-revisor, a pedido do Marcos Paulo; senha definida por ele (não fica no repo). Login conferido.
