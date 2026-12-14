@@ -291,3 +291,6 @@ Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em
 - HT Antigos: 2536 e 5975 ok; 1410 e 0541 em 12 grupos vivos. 3 grupos com link morto e nenhum admin nosso (2536 está dentro, não é admin): ficam de fora.
 - Antigos Seminário de Estruturação (3 grupos) e Marcio Antigos Leads (2 grupos): entradas lançadas às 15h35.
 - Falta: Seminário Grupos Antigos Marcio (97 grupos vivos; 1410, 0541 e 2536 em 97, 1223 em 38), em levas de 15 por número.
+- 16h50: Seminário Grupos Antigos Marcio com 3 levas. 1223 concluído (38 grupos); 1410 e 0541 em 45 dos 97; 2536 em 30 (a 3ª leva dele deu limite do WhatsApp, 429, às 16h15). Parado por hoje para os três.
+- Retomar em 15/12: 1410 e 0541 nos 52 grupos que faltam; 2536 nos 67 (refazer a 3ª leva). Lista dos grupos fora do git (~/.local/share/diag-1412/plan-antigos.json).
+- Vigia de criação até 16h50: nenhum grupo criado.
