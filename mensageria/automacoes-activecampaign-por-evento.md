@@ -129,3 +129,16 @@ Pontos abertos (14/12):
 - A revisar (data, preço, prazo): HT Pix Expirado (2 e-mails) e Cartão Recusado com "18, 19 e 20 de dezembro" e "inscrições até 10/12"; HM Abandono, Aguardando e Compra Cancelada com "última chance do ano" e "contratos a partir de R$ 35 mil"; `[Holding Masters] - Compra Aprovada (oferta hgph3cfh)` ligada com datas de 2025/2026; HM Boleto/Pix Gerado de 2024 (Zoom, "Treinamento"); Encontro THB com link `timeholdingbrasil.com.br/ethb/` em 404 e datas de agosto.
 - Links de oferta que mudam por edição (HT `off=jqigl9li` e `fnq9ba0x`): trocar por um link curto fixo por produto e só redirecionar a cada edição.
 - Webhooks: as recuperações do HT chamam os fluxos `ht34-rec-*` do n8n; `[Holding Masters] - Compra Aprovada` chama um webhook do Make.
+
+### Copies ajustadas e estrutura (14/12/2026, 2ª parte)
+
+- 13 e-mails editados no mesmo lugar (HTML anterior guardado fora do git): HT Abandono 1, Pix Expirado 1 e 2, Cartão Recusado; HM Compra Cancelada, Abandono, Aguardando, Boleto/Pix; SV Compra Cancelada, Pop-up, Abandono, Aguardando, Boleto/Pix. Saíram datas, prazos, "última chance do ano", "R$ 35 mil", Zoom e "Treinamento"; entraram os entregáveis (HT e SV pelos arquivos do produto no gp-operacoes). HM não tem entregáveis escritos (pendente com o Arthur), por isso ficou sem lista. Links não foram mexidos.
+- Desligadas: `[Holding Masters] - Compra Aprovada (oferta hgph3cfh)` (500) e `[BF26 THB VENCIDOS] ... CONFIRMACAO DE INSCRICAO` (628).
+- Gargalos de estrutura encontrados:
+  1. Tag que não sai: as automações disparam quando a tag entra. A Sessão de Viabilidade (Abandono, Aguardando, Boleto/Pix, Pop-up, Cancelada), o Acelera Holding e as recuperações do HT não tiram a própria tag no fim. Quem abandonar de novo em outra edição não entra de novo (HM e Encontro THB já tiram).
+  2. `[DES]` Qualificação, Cliques e Abertura mandam para `[DES] descadastramento` (293), que está desligada desde 04/2026: a limpeza da base não acontece.
+  3. `[EGM]` (pontuação de engajamento) só recebe entradas das automações do HM e da SV; as campanhas e o HT não alimentam. O placar não reflete a base.
+  4. `[Holding Total] - Compra Aprovada` põe a tag `[HT33] OBVIO` em todo comprador (sobra do HT33) e a tag/lista da edição (Dez/26, lista 735) fixas.
+  5. `[Holding Masters] - Compra Aprovada` manda para um webhook do Make (fora de uso).
+  6. Etapas que faltam: HT sem Boleto/Pix Gerado; HM e SV sem Pix Expirado e Cartão Recusado; Acelera sem Pop-up, Cancelada e Reembolsada; SV Reembolsada com dois e-mails vazios.
+- O Pop-up do HT põe a pessoa na lista Holding Total (403), que dispara o onboarding do HT34 no n8n. O fluxo do n8n só manda a quem está na planilha de vendas e uma vez por pessoa, então não chega a quem não comprou.

@@ -131,3 +131,8 @@ Ficaram ligados de propósito: o roteador de botões do 7946 no n8n (UqwFBJ6egNl
 - n8n: `POST /api/v1/workflows/{id}/activate`.
 - ActiveCampaign: a API v3 não muda o status; usar o MCP `edit_automation` ("ative esta automação") ou o painel.
 - Make: `scenarios_activate`. SendFlow: `activate-automation`. Unnichat: `activate-automation` com a conexão (7957 = IpDFNayNnh4hYvx0RPDP, 6933 = L7klhT3oybPMmNzeCzU5).
+
+## 3ª leva (14/12, ActiveCampaign)
+
+- AC 500 `[Holding Masters] - Compra Aprovada (oferta hgph3cfh)`: e-mail de renovação com datas de 2025/2026.
+- AC 628 `[BF26 THB VENCIDOS] [E-MAIL] [AO SE INSCREVER] CONFIRMACAO DE INSCRICAO`: sobra da Black Friday.
