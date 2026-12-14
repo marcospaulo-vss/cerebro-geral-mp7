@@ -38,3 +38,8 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - 21h32 · Agendados por pecas/fonte/agenda.py (registro ~/.local/share/segredos/agenda.json), todos com menção a todos e teste no Contingência 5 min antes pelo 1223: Meteórico (1410) SM01 21:39 e SM02 21:54 (só Holding em 2027), SM03 a SM10 nos dois; antigos (5975, 48 grupos da campanha Segredos · antigos, por GID) SA01 a SA05 e SA07.
 - Fora: SM11, SM12 e SM13 (falta o link da sala do Zoom) e SA06 (opcional, decisão do Arthur).
 - Planilha do HT34: GRUPO 216 a 237, NOTAS 83.
+
+## 14/12
+
+- SM05 (Por que agora, 2027) saiu 08:55 pelo 1410 nos 4 grupos Holding em 2027 (GRUPO 222).
+- Hoje: SA01 09:57, SM06 13:57, SA02 18:54, SM07 19:57. Pendentes para terça: link do Zoom (SM11–13), SA06 (Arthur), ITBI.

@@ -375,3 +375,9 @@ atualizado: 2026-11-25
 - EG03 confirmado: saiu 12/12 20:29.
 - E-mail: EE01 (camp. 4269) parou em 0 envios no AC (status 4). EE03 (17:57) não foi criado; agenda se o AC voltar.
 - Planilha: GRUPO 326–331, E-MAIL 109–111, NOTAS 348.
+
+## 14/12 · segunda do encerramento
+
+- EG08 (última hora dos melhores momentos) saiu 13/12 19:59 pelo 1223 nos grupos #2 #3 #4 #9 (GRUPO 331).
+- EG09 (08:57) e EE04 (09:27) não saíram: falta o link da live de encerramento. EG10 também espera o link do formulário.
+- Agendados para hoje: EG11 14:57 e EG12 17:57. EG13 (20:57) e EE05 (18:57) esperam o link da live; e-mail ainda depende do AC voltar.
