@@ -34,8 +34,9 @@ for cod, (pub, dia, hora) in RODADAS.items():
         if teste:
             if 'aceitos' in reg: planilha('gravar', f'API!Y{L}', [[f'TESTE OK {time.strftime("%d/%m %H:%M")} (1203 e Arthur, {reg["template"]})']])
             continue
+        if 'já enviado' in reg.get('erro', ''): print(cod, 'já tinha saído, nada a fazer', flush=True); continue
         if 'aceitos' in reg:
-            planilha('gravar', f'API!H{L}:I{L}', [['ENVIADO', reg['aceitos']]])
+            planilha('gravar', f'API!H{L}:I{L}', [['ENVIADO', reg['aceitos'] - 2]])  # sem os 2 testes (1203 e Arthur) que vão junto
             planilha('gravar', f'API!R{L}', [[f'Template {reg["template"]} (Utilidade)']])
             planilha('gravar', f'API!V{L}:W{L}', [[reg['bulk'], f'R$ {reg["aceitos"] * 0.08:.2f}'.replace('.', ',')]])
             nota(f'HT34 ativação {cod} ({pub}) ENVIADO {time.strftime("%H:%M")}: {reg["aceitos"]} aceitos de {reg["alvo"]} pendentes + 2 testes, '

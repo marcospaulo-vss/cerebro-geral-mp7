@@ -35,7 +35,7 @@ TXT_GRUPO = (ABRE + 'Aviso da sua inscrição no Holding Total: a sua entrada no
 
 # rodadas: código → (público, data, hora). Horário no múltiplo de 3 antes; teste 5 min antes (runner).
 RODADAS = {
-    'api-ativ-01': ('CHECKIN', '2026-12-14', '14:57'), 'api-ativ-02': ('GRUPO', '2026-12-14', '17:57'),
+    'api-ativ-01': ('CHECKIN', '2026-12-14', '13:36'), 'api-ativ-02': ('GRUPO', '2026-12-14', '13:39'),  # 14/12 13h31: ordem dele "comece tudo agora" (eram 14:57 e 17:57)
     'api-ativ-03': ('CHECKIN', '2026-12-15', '09:57'), 'api-ativ-04': ('GRUPO', '2026-12-15', '15:57'),
     'api-ativ-05': ('CHECKIN', '2026-12-16', '09:57'), 'api-ativ-06': ('GRUPO', '2026-12-16', '15:57'),
     'api-ativ-07': ('CHECKIN', '2026-12-17', '09:57'), 'api-ativ-08': ('GRUPO', '2026-12-17', '15:57'),
