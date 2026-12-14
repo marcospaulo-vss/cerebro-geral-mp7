@@ -1,9 +1,10 @@
-"""tipo: script · atualizado: 2026-12-13
+"""tipo: script · atualizado: 2026-12-14
 Encerramento do carrinho do Seminário (12 a 15/12), tarefa do ClickUp 17tya517c8u (Arthur, prazo 12/12 18h).
 Copy palavra por palavra do artefato do Arthur (SvhFiphw9BRAWapZ54nTAz, aprovado 12/12 10h5x): 23 peças de grupo e 9 e-mails.
 Só grupos dos inscritos (atuais #2 #3 #4 #9) e e-mail (lista 732 menos compradores). Sem API.
 Links: só o Radar (sv-grupo / sv-email). Peça com [LINK ...] fica "aguardando link" com o horário reservado.
 Horário de envio = múltiplo de 3 anterior ao do artefato (regra de 09/12). Terça 20h: webinário do HT34, nada entre 19h55 e 20h10."""
+import re
 SVG = 'https://r.guardioesdolegado.com.br/sv-grupo'; SVE = 'https://r.guardioesdolegado.com.br/sv-email'
 COST, LIVE, FORM = 'https://www.youtube.com/live/a9DxbpFoHXU', '[LINK DA LIVE DE ENCERRAMENTO]', '[LINK DO FORMULÁRIO DE DÚVIDAS]'
 # código: (data, hora do artefato, hora de envio, título, texto)
@@ -101,7 +102,7 @@ Se você ainda não assistiu, ou se quer mostrar para alguém da sua família, �
 E na terça, às 19h30, eu volto ao vivo para a nossa live de encerramento. Já deixa reservado na sua agenda.
 
 🔗 {SVG}"""),
-'EG09': ('14/12', '09:00', '08:57', 'Convite para a live de terça', f"""Bom dia, guardiões do legado.
+'EG09': ('14/12', '09:00', '10:27', 'Convite para a live de terça', f"""Bom dia, guardiões do legado.
 
 Amanhã, *terça, às 19h30,* eu volto ao vivo.
 
@@ -310,6 +311,10 @@ NOTA = {'EG01': 'Saiu atrasada: era 12h, a cópia do artefato só abriu às 14h1
         'EG22': 'Ajustar para 5 min depois do fim real da live.', 'EE09': 'Ajustar para 10 min depois do fim real da live.', 'EG10': 'Formulário montado na segunda.',
         'EG04': 'Não saiu: link do Costelão chegou às 12h3x (bom dia fora de hora). EG05 virou a 1ª com o link.', 'EG05': 'Saiu às 12:57 (era 11:27): link do Costelão chegou às 12h3x.', 'EE02': 'Não saiu: link chegou às 12h3x e o texto é de bom dia.'}
 VETADAS = ['holding', 'blindagem', 'replay', 'gravação', ' aula', 'meu seminário', 'frente a frente', 'r$', 'hotmart.com', 'pay.hotmart']
+# 14/12: ordem dele "pode mandar enquanto não tenho o link" → sai sem a linha do link da live
+SEM_LINK = {'EG09', 'EG13'}
+def tira_live(t): return re.sub(r'(Salve o link da live:\n)?🔗 (Live: |Link da live: )?' + re.escape(LIVE) + r'\n*', '', t).rstrip()
+for _c in SEM_LINK: GRUPO[_c] = GRUPO[_c][:4] + (tira_live(GRUPO[_c][4]),)
 def falta(t): return [x for x in (COST, LIVE, FORM) if x.startswith("[") and x in t]
 def checa():
     for c, v in list(GRUPO.items()) + list(EMAIL.items()):

@@ -91,6 +91,22 @@ sem_07_enc_eg08: `<style>.ft{position:absolute;inset:0;background:url(f3.jpg) ce
 <div class="ft"></div><div class="sh"></div><div class="tg">ÚLTIMA HORA</div><div class="n" id="n">60:00</div>
 <div class="h an" style="animation-delay:.6s">Sai do ar às 21h. <span class="se o">Assista com a família.</span></div>${rod()}
 <script>window.quadro=t=>{const s=3600-Math.floor(t/1000);document.getElementById('n').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}</script>`,
+// EG09 · convite para a live de terça: foto, selo AO VIVO pulsando, data grande
+sem_07_enc_eg09: `<style>.ft{position:absolute;inset:0;background:url(f1.jpg) center 15%/cover}.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,38,.05) 28%,rgba(20,28,38,.97) 62%)}
+.tg{position:absolute;left:60px;top:690px;display:flex;align-items:center;gap:16px;background:#c0392b;color:#fff;font-weight:900;font-size:34px;letter-spacing:.1em;padding:12px 26px;border-radius:12px}.tg i{width:22px;height:22px;border-radius:50%;background:#fff;animation:pulsa 1s infinite}
+.d{position:absolute;left:60px;top:770px;font-size:150px;font-weight:900;line-height:.95;color:#ee7d31}
+.h{position:absolute;left:60px;right:60px;top:1080px;font-size:58px;font-weight:700;line-height:1.08}</style>
+<div class="ft"></div><div class="sh"></div><div class="tg an" style="animation-delay:.2s"><i></i>LIVE DE ENCERRAMENTO</div>
+<div class="d an" style="animation-delay:.5s">TERÇA<br>19H30</div><div class="h an" style="animation-delay:1s">Amanhã eu volto <span class="se o">ao vivo.</span></div>${rod()}`,
+// EG13 · amanhã é o último dia: calendário 14 vira 15 com selo ÚLTIMO DIA
+sem_07_enc_eg13: `<style>body{background:#0f1a2b}.lua{position:absolute;right:120px;top:100px;width:130px;height:130px;border-radius:50%;box-shadow:-30px 14px 0 0 #f3d27a;animation:pop .6s .1s both}
+.cal{position:absolute;left:290px;top:300px;width:500px;height:520px;background:#fff;border-radius:34px;overflow:hidden;text-align:center;color:#141c26;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.cal .t{background:#c0392b;color:#fff;font-size:46px;font-weight:900;letter-spacing:.12em;padding:26px 0}.cal .n{font-size:300px;font-weight:900;line-height:1.25;font-variant-numeric:tabular-nums}
+.sl{position:absolute;left:0;right:0;top:850px;text-align:center}.sl span{display:inline-block;background:#ee7d31;color:#141c26;font-weight:900;font-size:50px;letter-spacing:.08em;padding:14px 34px;border-radius:14px;animation:pop .6s 2.2s both}
+.h{position:absolute;left:60px;right:60px;top:1000px;text-align:center;font-size:66px;font-weight:900;line-height:1.05}</style>
+<div class="lua"></div><div class="cal"><div class="t">DEZEMBRO</div><div class="n" id="n">14</div></div><div class="sl"><span>ÚLTIMO DIA</span></div>
+<div class="h an" style="animation-delay:.4s">Amanhã <span class="se o">a gente fecha juntos.</span></div>${rod()}
+<script>window.quadro=t=>{document.getElementById('n').textContent=t<1800?'14':'15'}</script>`,
 // EG11 · fevereiro e sete dias: dois cartões com check
 sem_07_enc_eg11: `<style>body{background:#f3efe8;color:#141c26}.h{position:absolute;left:60px;right:60px;top:110px;font-size:96px;font-weight:900;line-height:1}
 .c{position:absolute;left:60px;right:60px;height:300px;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(20,28,38,.18);display:flex;align-items:center;gap:40px;padding:0 50px;opacity:0;animation:in .6s forwards}
