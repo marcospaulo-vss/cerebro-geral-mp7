@@ -142,3 +142,16 @@ Pontos abertos (14/12):
   5. `[Holding Masters] - Compra Aprovada` manda para um webhook do Make (fora de uso).
   6. Etapas que faltam: HT sem Boleto/Pix Gerado; HM e SV sem Pix Expirado e Cartão Recusado; Acelera sem Pop-up, Cancelada e Reembolsada; SV Reembolsada com dois e-mails vazios.
 - O Pop-up do HT põe a pessoa na lista Holding Total (403), que dispara o onboarding do HT34 no n8n. O fluxo do n8n só manda a quem está na planilha de vendas e uma vez por pessoa, então não chega a quem não comprou.
+
+### Planilha única e o que só o construtor faz (14/12/2026, 3ª parte)
+
+- Planilha única: [Automações de compra · todos os produtos](https://docs.google.com/spreadsheets/d/1ktQjyI5pxX09IigQdpzonD3zmhMlNvPtGt0nrtmzTzs/edit). Abas LEIA-ME, RESUMO (produto × etapa), AUTOMAÇÕES (uma linha por automação, com o que corrigir), HISTÓRICO e GARGALOS. Só números, nenhum dado de lead.
+- HISTÓRICO se enche sozinho: n8n `SAuT5MK4fvAh33bL` "[geral] AC · foto diária das automações de compra → planilha", todo dia às 23h50, grava status, entradas e pessoas com a tag de cada etapa. A diferença entre dois dias é o movimento do dia. Automação nova precisa entrar no nó Mapa (id e ids das tags do gatilho).
+- Teste dos 13 e-mails revisados enviado para marcospaulo@advmais.com (todos "Message sent"). Identidade visual: HM tem o cabeçalho da marca; HT e SV são e-mails só de texto, sem cabeçalho.
+- Correção do diagnóstico: o que impede a pessoa de receber de novo não é só a tag. Quase todas terminam com **espera de 1 ano**, e a pessoa fica dentro da automação esse tempo todo. Acelera Holding roda uma vez só por pessoa.
+- A edição por IA do AC (MCP) só mexe em automação pausada e não apaga nem muda a espera de 1 ano (testado na 306: ganhou espera de 7 dias + remover tag, a de 1 ano ficou). Por isso estas mudanças ficam para o construtor, com a automação pausada uns 2 minutos:
+  1. Em cada recuperação (HT 304, 305, 306, 566, 567; HM 312, 316, 317, 404; SV 347, 348, 351, 352, 423; ETHB 355 a 358; AH 606 a 609): apagar a espera de 1 ano; no fim, espera de 7 dias e "Remover tag" da etapa.
+  2. Acelera 606 a 609: gatilho "Runs multiple times".
+  3. HT 303: tirar o passo que põe `[HT33] OBVIO`. Fazer de madrugada, porque é a que dá acesso ao comprador.
+  4. HM 310: apagar os 2 webhooks do Make.
+  5. SV 349 (ligada): 2 e-mails vazios e webhooks `http://`; revisar ou desligar.
