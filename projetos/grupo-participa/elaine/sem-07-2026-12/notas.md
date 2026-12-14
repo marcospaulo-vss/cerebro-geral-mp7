@@ -382,3 +382,4 @@ atualizado: 2026-11-25
 - EG09 (08:57) e EE04 (09:27) não saíram: falta o link da live de encerramento. EG10 também espera o link do formulário.
 - Agendados para hoje: EG11 14:57 e EG12 17:57. EG13 (20:57) e EE05 (18:57) esperam o link da live; e-mail ainda depende do AC voltar.
 - 09h40: ordem dele "pode mandar enquanto não tenho o link". EG09 passou para 10:27 e EG13 fica 20:57, os dois sem a linha do link da live (pecas.py SEM_LINK), GIFs novos (gera.js eg09/eg13), teste no Contingência 5 min antes. Prévia no Contingência 09:37. EG10 continua esperando o formulário.
+- 11h14: troca de nome dos grupos atuais #2 #3 #4 #9 pelo 1223 (ordem dele). Agora "Amanhã é o último dia · Seminário de Estruturação Patrimonial · Dra. Elaine Montenegro" (feito, conferido). Agendadas: 14/12 23:59 "Hoje é o último dia", 15/12 19:24 "🔴 Ao vivo agora", 15/12 21:21 "Últimas horas". GRUPO 347–350.
