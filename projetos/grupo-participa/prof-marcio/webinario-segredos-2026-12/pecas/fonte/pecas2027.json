@@ -1,0 +1,589 @@
+{
+ "web": [
+  {
+   "id": "a-n1",
+   "d": "14/12",
+   "h": "17:21",
+   "tipo": "nome",
+   "t": "A holding acabou em 2026 | Ao vivo terça",
+   "p": "Marcar o grupo com o tema novo",
+   "m": "O nome é a primeira coisa que a pessoa vê na lista de conversas"
+  },
+  {
+   "id": "a-01",
+   "web": 1,
+   "d": "14/12",
+   "h": "17:57",
+   "g": "a2",
+   "t": "Meus amigos, eu quero começar uma conversa com vocês com uma pergunta que vai chegar no seu escritório em 2027: *\"Doutor, ainda vale a pena fazer a holding da minha família?\"*\n\nA holding familiar do jeito que se fazia até agora acabou em 2026. Em outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento. Quem continuar no improviso não vai saber responder essa pergunta.\n\nAmanhã, terça, às 19h30, eu faço um encontro ao vivo no Zoom para te dar essa resposta: *A holding familiar acabou em 2026. O que você vai fazer em 2027?* Guarde o link da sala:\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nReaja com 🔥 se você vai estar comigo.\n\nForte abraço,\nProf. Marcio Carvalho de Sá",
+   "p": "Abrir a história: a pergunta do cliente",
+   "m": "Quem continuar no improviso não vai saber responder",
+   "a": "Guardar o link e reagir com 🔥"
+  },
+  {
+   "id": "a-p1",
+   "d": "14/12",
+   "h": "18:33",
+   "tipo": "poll",
+   "t": "Você vai estar comigo amanhã, às 19h30, no Zoom?",
+   "ops": [
+    "Sim, vou estar lá 🔥",
+    "Vou tentar",
+    "Não consigo"
+   ],
+   "p": "Confirmação de presença",
+   "m": "Quem confirma se compromete com a noite",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "a-02",
+   "web": 1,
+   "d": "14/12",
+   "h": "20:51",
+   "g": "a3",
+   "t": "Voltando à pergunta do cliente: *\"Doutor, ainda vale a pena fazer a holding da minha família?\"* Quem responde no improviso corre o risco de montar uma estrutura que não protege a família como ela espera, e isso aparece justamente quando ela mais precisa.\n\nAmanhã, às 19h30, eu mostro como responder com segurança. E tem um detalhe: *o encontro não fica gravado*. Acontece uma vez, e quem não estiver na sala não assiste depois.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nPor isso eu te peço uma coisa agora: ponha um alarme para as 19h20 de amanhã. É o tempo de entrar, conferir o áudio e não perder o começo.\n\nProf. Marcio",
+   "p": "Véspera: o risco de responder no improviso e bloquear a agenda",
+   "m": "Não fica gravado, só acontece uma vez",
+   "a": "Pôr um alarme para 19h20"
+  },
+  {
+   "id": "a-03",
+   "web": 1,
+   "d": "14/12",
+   "h": "21:03",
+   "g": "a4",
+   "t": "Uma coisa prática para amanhã não dar errado: *instale o Zoom no celular ou no computador ainda hoje*.\n\nO encontro começa às 19h30 em ponto, e quem deixa para instalar na hora perde os primeiros minutos esperando o aplicativo baixar. Justamente os minutos em que eu explico o que mudou em 2026, que é a base de tudo.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nCom o Zoom pronto, amanhã é só tocar no link. Se puder, abra o link hoje mesmo para ver se está tudo certo.\n\nProf. Marcio",
+   "p": "Preparar o Zoom",
+   "m": "Os primeiros minutos são a base de tudo",
+   "a": "Instalar o Zoom hoje"
+  },
+  {
+   "id": "a-n2",
+   "d": "15/12",
+   "h": "07:51",
+   "tipo": "nome",
+   "t": "É HOJE | A holding acabou em 2026",
+   "p": "Avisar que é hoje sem precisar abrir",
+   "m": "Urgência visível na lista de conversas"
+  },
+  {
+   "id": "a-04",
+   "web": 1,
+   "d": "15/12",
+   "h": "08:57",
+   "g": "a5",
+   "t": "Bom dia! *É hoje, às 19h30*, ao vivo no Zoom.\n\nHoje à noite eu respondo a pergunta que o seu cliente vai te fazer em 2027: \"ainda vale a pena fazer a holding?\". Vou mostrar o que acabou na holding familiar em 2026 e o que eu faria no seu lugar a partir de agora.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nReserve a noite. São cerca de 50 minutos, e o encontro não fica gravado.\n\nProf. Marcio",
+   "p": "Decisão do dia: reservar a noite",
+   "m": "O cliente vai perguntar, e a resposta precisa estar pronta",
+   "a": "Reservar a noite"
+  },
+  {
+   "id": "a-p2",
+   "d": "15/12",
+   "h": "10:27",
+   "tipo": "poll",
+   "t": "Para eu preparar o encontro de hoje: qual é a sua situação com holding familiar?",
+   "ops": [
+    "Já faço holding para clientes",
+    "Quero começar em 2027",
+    "Ainda estou entendendo o tema"
+   ],
+   "p": "Interação e conhecer o público",
+   "m": "A pessoa sente que o encontro foi pensado para ela",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "a-05",
+   "d": "15/12",
+   "h": "12:27",
+   "g": "a6",
+   "t": "Vou te contar o que aconteceu. Em outubro, o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu. A maioria leu a notícia e seguiu fazendo tudo igual, e é exatamente aí que mora o problema para 2027.\n\nSó que numa decisão de outubro ninguém tem dez anos de experiência. Quem começa agora começa junto com todo mundo, e quem entende primeiro sai na frente.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nÉ por isso que eu escolhi este tema para *hoje, às 19h30*. Holding familiar é método, não é improviso.",
+   "p": "O que aconteceu (a virada da história)",
+   "m": "Quem começa agora começa junto",
+   "a": "Entrar às 19h30"
+  },
+  {
+   "id": "a-06",
+   "d": "15/12",
+   "h": "14:27",
+   "g": "a7",
+   "t": "Faltam poucas horas, então vamos deixar tudo pronto agora, com calma: *abra o link da sala e veja se o Zoom pede atualização*.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nConfira também o áudio do celular ou do computador e deixe papel e caneta separados. Às 19h20 a sala abre, e você entra sem correria.\n\nQuem chega preparado aproveita o encontro inteiro, do começo ao fim.",
+   "p": "Testar o Zoom antes",
+   "m": "Problema técnico na hora faz perder o começo",
+   "a": "Abrir o link e testar agora"
+  },
+  {
+   "id": "a-07",
+   "d": "15/12",
+   "h": "15:57",
+   "g": "a8",
+   "t": "Hoje à noite eu abro os bastidores. Vou mostrar, item por item, o que sai do patrimônio de uma família num inventário, como a holding organiza a sucessão ainda em vida e o que mudou nisso em 2026.\n\nE no fim eu mostro *quem é o primeiro cliente em 2027*: quem é, onde ele está e como começa essa conversa.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEssa última parte fica para o fim, então reserve os 50 minutos inteiros. *Às 19h30, sem gravação.*",
+   "p": "Mostrar o que vai ter e segurar até o fim",
+   "m": "O primeiro cliente fica para o fim",
+   "a": "Reservar os 50 minutos"
+  },
+  {
+   "id": "a-p3",
+   "d": "15/12",
+   "h": "17:03",
+   "tipo": "poll",
+   "t": "Confirma a sua presença hoje, às 19h30?",
+   "ops": [
+    "Confirmo, vou estar lá",
+    "Vou chegar um pouco depois",
+    "Hoje não consigo"
+   ],
+   "p": "Confirmação de presença no dia",
+   "m": "Confirmar em público reforça o compromisso",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "a-08",
+   "d": "15/12",
+   "h": "18:27",
+   "g": "a9",
+   "t": "*Às 19h30 a gente começa*, e a sala abre às 19h20.\n\nEu vou abrir com o que mudou em 2026, porque é a base de tudo o que vem depois. Quem chega atrasado perde exatamente essa parte e passa o resto do encontro tentando entender.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nSepare papel e caneta e entre alguns minutos antes para conferir o áudio.",
+   "p": "Entrar com tempo",
+   "m": "Quem chega atrasado perde a base",
+   "a": "Entrar às 19h20"
+  },
+  {
+   "id": "a-09",
+   "d": "15/12",
+   "h": "19:21",
+   "g": "a10",
+   "t": "*A sala está aberta.* Daqui a pouco eu começo respondendo a pergunta que o seu cliente vai te fazer em 2027.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEntre agora, confira o áudio e me conte no chat de qual cidade você está assistindo. Eu quero ver quem está comigo hoje.\n\nProf. Marcio",
+   "p": "Pôr a pessoa dentro antes de começar",
+   "m": "A sala já abriu e a resposta vem no começo",
+   "a": "Entrar e comentar a cidade no chat"
+  },
+  {
+   "id": "a-n3",
+   "d": "15/12",
+   "h": "19:27",
+   "tipo": "nome",
+   "t": "AO VIVO | A holding acabou em 2026",
+   "p": "Mostrar que começou",
+   "m": "Quem vê a lista sabe que é agora"
+  },
+  {
+   "id": "a-10",
+   "d": "15/12",
+   "h": "19:33",
+   "g": "a11",
+   "t": "*Estamos ao vivo agora!*\n\nJá comecei pelo que acabou na holding familiar em 2026, a decisão de outubro que quase ninguém entendeu. É a base para tudo o que eu vou mostrar hoje.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEntre agora e escreva \"cheguei\" no chat, para eu saber que você está aqui.",
+   "p": "Puxar quem esqueceu",
+   "m": "Começou, e a base vem agora",
+   "a": "Entrar e escrever \"cheguei\" no chat"
+  },
+  {
+   "id": "a-11",
+   "d": "15/12",
+   "h": "19:51",
+   "g": "a12",
+   "t": "Ainda dá tempo de entrar.\n\nJá mostrei o que acabou em 2026 e agora estou entrando no que fazer em 2027. A melhor parte fica para o fim: quem é o primeiro cliente e como começa essa conversa.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\n*O encontro não fica gravado.* Quem não entrar agora não assiste depois.",
+   "p": "Recuperar atrasados",
+   "m": "Não fica gravado e a melhor parte ainda vem",
+   "a": "Entrar na sala"
+  }
+ ],
+ "ht": [
+  {
+   "id": "a-n1",
+   "d": "14/12",
+   "h": "17:21",
+   "tipo": "nome",
+   "t": "A holding acabou em 2026 | Ao vivo terça",
+   "p": "Marcar o grupo com o tema novo",
+   "m": "O nome é a primeira coisa que a pessoa vê na lista de conversas"
+  },
+  {
+   "id": "a-t1",
+   "ht": 1,
+   "d": "14/12",
+   "h": "17:24",
+   "g": "t1",
+   "t": "Pessoal, *o grupo mudou*, e muita gente me perguntou por quê. Eu explico.\n\n*A holding familiar do jeito que se fazia até agora acabou em 2026.* Em outubro o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e isso muda o trabalho de quem está aqui. Por isso este grupo agora é o do encontro ao vivo que eu faço amanhã, terça, às 19h30, no Zoom: *A holding familiar acabou em 2026. O que você vai fazer em 2027?*\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEu vou mostrar o que mudou e o que fazer em 2027 para sair na frente. Fiquem no grupo: o link da sala e todos os avisos vão sair por aqui.\n\nProf. Marcio Carvalho de Sá",
+   "p": "Reabrir a comunicação no grupo do HT explicando por que ele mudou",
+   "m": "Muita gente perguntou; a regra mudou em outubro e muda o trabalho de quem está no grupo",
+   "a": "Ficar no grupo"
+  },
+  {
+   "id": "h-01",
+   "ht": 1,
+   "d": "14/12",
+   "h": "17:57",
+   "g": "a2",
+   "t": "Para quem viu só agora: *este grupo mudou* e agora é o grupo do encontro ao vivo que eu faço amanhã, terça, às 19h30, no Zoom. E eu quero começar essa conversa com uma pergunta que vai chegar no seu escritório em 2027: *\"Doutor, ainda vale a pena fazer a holding da minha família?\"*\n\nA holding familiar do jeito que se fazia até agora acabou em 2026. Em outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento. Quem continuar no improviso não vai saber responder essa pergunta.\n\nAmanhã eu te dou essa resposta: *A holding familiar acabou em 2026. O que você vai fazer em 2027?* Guarde o link da sala:\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nReaja com 🔥 se você vai estar comigo.\n\nForte abraço,\nProf. Marcio Carvalho de Sá",
+   "p": "Lembrar a mudança do grupo e abrir a história",
+   "m": "Quem continuar no improviso não vai saber responder",
+   "a": "Guardar o link e reagir com 🔥"
+  },
+  {
+   "id": "a-p1",
+   "d": "14/12",
+   "h": "18:33",
+   "tipo": "poll",
+   "t": "Você vai estar comigo amanhã, às 19h30, no Zoom?",
+   "ops": [
+    "Sim, vou estar lá 🔥",
+    "Vou tentar",
+    "Não consigo"
+   ],
+   "p": "Confirmação de presença",
+   "m": "Quem confirma se compromete com a noite",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "h-02",
+   "ht": 1,
+   "d": "14/12",
+   "h": "20:51",
+   "g": "a3",
+   "t": "Se você está chegando agora: este grupo mudou e virou o grupo do encontro ao vivo de amanhã, às 19h30, no Zoom.\n\nE a pergunta que eu vou responder é esta: *\"Doutor, ainda vale a pena fazer a holding da minha família?\"* Quem responde no improviso corre o risco de montar uma estrutura que não protege a família como ela espera.\n\nUm detalhe importante: *o encontro não fica gravado*. Acontece uma vez, e quem não estiver na sala não assiste depois.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nPor isso eu te peço uma coisa agora: ponha um alarme para as 19h20 de amanhã.\n\nProf. Marcio",
+   "p": "Véspera: lembrar a mudança e bloquear a agenda",
+   "m": "Não fica gravado, só acontece uma vez",
+   "a": "Pôr um alarme para 19h20"
+  },
+  {
+   "id": "h-03",
+   "ht": 1,
+   "d": "14/12",
+   "h": "21:03",
+   "g": "a4",
+   "t": "Como este grupo agora é o do encontro ao vivo no Zoom, uma coisa prática para amanhã não dar errado: *instale o Zoom no celular ou no computador ainda hoje*.\n\nO encontro começa às 19h30 em ponto, e quem deixa para instalar na hora perde os primeiros minutos esperando o aplicativo baixar. Justamente os minutos em que eu explico o que mudou em 2026, que é a base de tudo.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nCom o Zoom pronto, amanhã é só tocar no link.\n\nProf. Marcio",
+   "p": "Preparar o Zoom",
+   "m": "Os primeiros minutos são a base de tudo",
+   "a": "Instalar o Zoom hoje"
+  },
+  {
+   "id": "a-n2",
+   "d": "15/12",
+   "h": "07:51",
+   "tipo": "nome",
+   "t": "É HOJE | A holding acabou em 2026",
+   "p": "Avisar que é hoje sem precisar abrir",
+   "m": "Urgência visível na lista de conversas"
+  },
+  {
+   "id": "h-04",
+   "ht": 1,
+   "d": "15/12",
+   "h": "08:57",
+   "g": "a5",
+   "t": "Bom dia! Muita gente perguntou por que este grupo mudou: é por causa do encontro de *hoje, às 19h30*, ao vivo no Zoom.\n\nHoje à noite eu respondo a pergunta que o seu cliente vai te fazer em 2027: \"ainda vale a pena fazer a holding?\". Vou mostrar o que acabou na holding familiar em 2026 e o que eu faria no seu lugar a partir de agora.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nReserve a noite. São cerca de 50 minutos, e o encontro não fica gravado.\n\nProf. Marcio",
+   "p": "Decisão do dia: reservar a noite",
+   "m": "O cliente vai perguntar, e a resposta precisa estar pronta",
+   "a": "Reservar a noite"
+  },
+  {
+   "id": "a-p2",
+   "d": "15/12",
+   "h": "10:27",
+   "tipo": "poll",
+   "t": "Para eu preparar o encontro de hoje: qual é a sua situação com holding familiar?",
+   "ops": [
+    "Já faço holding para clientes",
+    "Quero começar em 2027",
+    "Ainda estou entendendo o tema"
+   ],
+   "p": "Interação e conhecer o público",
+   "m": "A pessoa sente que o encontro foi pensado para ela",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "a-05",
+   "d": "15/12",
+   "h": "12:27",
+   "g": "a6",
+   "t": "Vou te contar o que aconteceu. Em outubro, o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu. A maioria leu a notícia e seguiu fazendo tudo igual, e é exatamente aí que mora o problema para 2027.\n\nSó que numa decisão de outubro ninguém tem dez anos de experiência. Quem começa agora começa junto com todo mundo, e quem entende primeiro sai na frente.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nÉ por isso que eu escolhi este tema para *hoje, às 19h30*. Holding familiar é método, não é improviso.",
+   "p": "O que aconteceu (a virada da história)",
+   "m": "Quem começa agora começa junto",
+   "a": "Entrar às 19h30"
+  },
+  {
+   "id": "a-06",
+   "d": "15/12",
+   "h": "14:27",
+   "g": "a7",
+   "t": "Faltam poucas horas, então vamos deixar tudo pronto agora, com calma: *abra o link da sala e veja se o Zoom pede atualização*.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nConfira também o áudio do celular ou do computador e deixe papel e caneta separados. Às 19h20 a sala abre, e você entra sem correria.\n\nQuem chega preparado aproveita o encontro inteiro, do começo ao fim.",
+   "p": "Testar o Zoom antes",
+   "m": "Problema técnico na hora faz perder o começo",
+   "a": "Abrir o link e testar agora"
+  },
+  {
+   "id": "a-07",
+   "d": "15/12",
+   "h": "15:57",
+   "g": "a8",
+   "t": "Hoje à noite eu abro os bastidores. Vou mostrar, item por item, o que sai do patrimônio de uma família num inventário, como a holding organiza a sucessão ainda em vida e o que mudou nisso em 2026.\n\nE no fim eu mostro *quem é o primeiro cliente em 2027*: quem é, onde ele está e como começa essa conversa.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEssa última parte fica para o fim, então reserve os 50 minutos inteiros. *Às 19h30, sem gravação.*",
+   "p": "Mostrar o que vai ter e segurar até o fim",
+   "m": "O primeiro cliente fica para o fim",
+   "a": "Reservar os 50 minutos"
+  },
+  {
+   "id": "a-p3",
+   "d": "15/12",
+   "h": "17:03",
+   "tipo": "poll",
+   "t": "Confirma a sua presença hoje, às 19h30?",
+   "ops": [
+    "Confirmo, vou estar lá",
+    "Vou chegar um pouco depois",
+    "Hoje não consigo"
+   ],
+   "p": "Confirmação de presença no dia",
+   "m": "Confirmar em público reforça o compromisso",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "a-08",
+   "d": "15/12",
+   "h": "18:27",
+   "g": "a9",
+   "t": "*Às 19h30 a gente começa*, e a sala abre às 19h20.\n\nEu vou abrir com o que mudou em 2026, porque é a base de tudo o que vem depois. Quem chega atrasado perde exatamente essa parte e passa o resto do encontro tentando entender.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nSepare papel e caneta e entre alguns minutos antes para conferir o áudio.",
+   "p": "Entrar com tempo",
+   "m": "Quem chega atrasado perde a base",
+   "a": "Entrar às 19h20"
+  },
+  {
+   "id": "a-09",
+   "d": "15/12",
+   "h": "19:21",
+   "g": "a10",
+   "t": "*A sala está aberta.* Daqui a pouco eu começo respondendo a pergunta que o seu cliente vai te fazer em 2027.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEntre agora, confira o áudio e me conte no chat de qual cidade você está assistindo. Eu quero ver quem está comigo hoje.\n\nProf. Marcio",
+   "p": "Pôr a pessoa dentro antes de começar",
+   "m": "A sala já abriu e a resposta vem no começo",
+   "a": "Entrar e comentar a cidade no chat"
+  },
+  {
+   "id": "a-n3",
+   "d": "15/12",
+   "h": "19:27",
+   "tipo": "nome",
+   "t": "AO VIVO | A holding acabou em 2026",
+   "p": "Mostrar que começou",
+   "m": "Quem vê a lista sabe que é agora"
+  },
+  {
+   "id": "a-10",
+   "d": "15/12",
+   "h": "19:33",
+   "g": "a11",
+   "t": "*Estamos ao vivo agora!*\n\nJá comecei pelo que acabou na holding familiar em 2026, a decisão de outubro que quase ninguém entendeu. É a base para tudo o que eu vou mostrar hoje.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\nEntre agora e escreva \"cheguei\" no chat, para eu saber que você está aqui.",
+   "p": "Puxar quem esqueceu",
+   "m": "Começou, e a base vem agora",
+   "a": "Entrar e escrever \"cheguei\" no chat"
+  },
+  {
+   "id": "a-11",
+   "d": "15/12",
+   "h": "19:51",
+   "g": "a12",
+   "t": "Ainda dá tempo de entrar.\n\nJá mostrei o que acabou em 2026 e agora estou entrando no que fazer em 2027. A melhor parte fica para o fim: quem é o primeiro cliente e como começa essa conversa.\n\n🔗 o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g\n\n*O encontro não fica gravado.* Quem não entrar agora não assiste depois.",
+   "p": "Recuperar atrasados",
+   "m": "Não fica gravado e a melhor parte ainda vem",
+   "a": "Entrar na sala"
+  }
+ ],
+ "ant": [
+  {
+   "id": "o-01",
+   "d": "14/12",
+   "h": "17:33",
+   "g": "o1",
+   "t": "Pessoal, eu preciso ser direto com vocês: *a holding familiar do jeito que se fazia até agora acabou em 2026.*\n\nEm outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento. Quem continuar no improviso vai ter problema com os próprios clientes em 2027.\n\nAmanhã, terça, às 19h30, eu faço um encontro ao vivo e gratuito no Zoom para explicar o que mudou e o que fazer agora: *A holding familiar acabou em 2026. O que você vai fazer em 2027?* Faça a inscrição para receber o link da sala:\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nForte abraço,\nProf. Marcio Carvalho de Sá",
+   "p": "Convidar com o tema, de forma direta",
+   "m": "O jeito antigo acabou, e quem não souber vai ter problema com os clientes",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-02",
+   "d": "14/12",
+   "h": "19:03",
+   "g": "o2",
+   "t": "Uma pergunta para quem trabalha com família e patrimônio: *o que você vai responder quando o seu cliente perguntar \"Doutor, ainda vale a pena fazer a holding da minha família?\"*\n\nEle vai perguntar, porque a decisão de outubro vai chegar até ele, pela notícia, pelo contador ou por um conhecido. E quem não tiver a resposta pronta perde a confiança do cliente.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nAmanhã, às 19h30, eu mostro essa resposta ao vivo, de graça. A inscrição leva um minuto.",
+   "p": "Fazer a pessoa se ver na história",
+   "m": "O cliente vai perguntar e ela precisa da resposta",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-p1",
+   "d": "14/12",
+   "h": "20:03",
+   "tipo": "poll",
+   "t": "Você vai assistir ao encontro de amanhã, às 19h30?",
+   "ops": [
+    "Sim, já fiz a inscrição",
+    "Vou fazer a inscrição agora",
+    "Não consigo"
+   ],
+   "p": "Confirmação e lembrete de inscrição",
+   "m": "Quem ainda não se inscreveu lembra de fazer",
+   "a": "Votar e fazer a inscrição"
+  },
+  {
+   "id": "o-03",
+   "d": "14/12",
+   "h": "20:33",
+   "g": "o3",
+   "t": "Tem um lado bom nessa história. Numa decisão de outubro, *ninguém tem dez anos de experiência*. Quem tem 20 anos de carreira e quem está começando agora estão diante da mesma regra nova.\n\nQuem começa agora começa junto com todo mundo, e é por isso que 2027 é o ano de quem decidir agora.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nAmanhã, às 19h30, ao vivo: *A holding familiar acabou em 2026. O que você vai fazer em 2027?*",
+   "p": "Mostrar a oportunidade",
+   "m": "Quem começa agora começa junto",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-04",
+   "d": "14/12",
+   "h": "21:57",
+   "g": "o4",
+   "t": "*Amanhã, às 19h30.* Antes de dormir, um aviso importante: o encontro não fica gravado. Acontece uma vez, e quem não estiver na sala não assiste depois.\n\nFaça a inscrição ainda hoje para o link chegar no seu e-mail e no seu WhatsApp, e você não depender de achar esta mensagem amanhã.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nProf. Marcio",
+   "p": "Véspera: fechar o dia com a data na cabeça",
+   "m": "Não fica gravado",
+   "a": "Fazer a inscrição hoje"
+  },
+  {
+   "id": "o-05",
+   "d": "15/12",
+   "h": "08:03",
+   "g": "o5",
+   "t": "Bom dia, pessoal. *É hoje, às 19h30*, ao vivo no Zoom: *A holding familiar acabou em 2026. O que você vai fazer em 2027?*\n\nHoje eu respondo a pergunta que o seu cliente vai te fazer: \"ainda vale a pena fazer a holding?\". Vou mostrar o que acabou na holding familiar em 2026 e o que eu faria no seu lugar em 2027.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nA inscrição é gratuita, e o link da sala chega logo depois.",
+   "p": "Abrir o dia com a data",
+   "m": "É hoje, e o cliente vai perguntar",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-06",
+   "d": "15/12",
+   "h": "10:33",
+   "g": "o6",
+   "t": "Em 2027 vão existir dois tipos de profissional: *quem faz holding no improviso*, que vai ter problema com os clientes, e *quem faz com método*, que vai ter a maior oportunidade da carreira, porque nunca houve tanta família precisando desse trabalho.\n\nHoje, às 19h30, eu mostro a diferença entre os dois, na prática.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nDe qual lado você quer estar?",
+   "p": "Contraste: improviso x método",
+   "m": "A oportunidade é para quem tem método",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-p2",
+   "d": "15/12",
+   "h": "11:33",
+   "tipo": "poll",
+   "t": "Qual destas perguntas você quer ver respondida hoje à noite?",
+   "ops": [
+    "O que a decisão do STF muda",
+    "O que sai num inventário",
+    "Quem é o primeiro cliente em 2027"
+   ],
+   "p": "Interação: a pessoa escolhe o assunto",
+   "m": "Quem escolhe a pergunta quer ver a resposta",
+   "a": "Votar na enquete"
+  },
+  {
+   "id": "o-07",
+   "d": "15/12",
+   "h": "12:33",
+   "g": "o7",
+   "t": "Em outubro, o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu. A maioria leu a manchete e seguiu fazendo tudo igual.\n\n*Hoje à noite eu explico o que essa decisão muda na prática* para o advogado e para o contador.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nÀs 19h30, ao vivo e gratuito.",
+   "p": "Curiosidade sobre a decisão",
+   "m": "Quase ninguém entendeu",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-08",
+   "d": "15/12",
+   "h": "14:33",
+   "g": "o8",
+   "t": "Hoje à noite eu vou abrir, item por item, *o que sai do patrimônio de uma família num inventário*: o imóvel, o carro, a empresa, o dinheiro guardado.\n\nE vou mostrar como a holding organiza isso ainda em vida, do jeito certo depois do que mudou em 2026.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nÀs 19h30. Faça a inscrição agora para o link chegar a tempo.",
+   "p": "Mostrar o conteúdo concreto",
+   "m": "Ver o inventário item por item",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-09",
+   "d": "15/12",
+   "h": "16:33",
+   "g": "o9",
+   "t": "No fim do encontro de hoje eu vou mostrar *quem é o primeiro cliente em 2027*: quem ele é, onde ele está e como começa a conversa com ele.\n\nÉ a parte mais prática da noite, e é por isso que ela fica para o fim.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nÀs 19h30, ao vivo. Não fica gravado.",
+   "p": "Gancho do primeiro cliente",
+   "m": "Saber quem é o primeiro cliente",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-10",
+   "d": "15/12",
+   "h": "18:03",
+   "g": "o10",
+   "t": "*Hoje, às 19h30.* Se você ainda não fez a inscrição, esta é a hora.\n\nO link da sala chega no seu e-mail e no seu WhatsApp logo depois da inscrição, e o encontro não fica gravado: quem não estiver na sala não assiste depois.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nLeva um minuto.",
+   "p": "Última chamada com folga",
+   "m": "O link ainda chega a tempo",
+   "a": "Fazer a inscrição agora"
+  },
+  {
+   "id": "o-11",
+   "d": "15/12",
+   "h": "18:57",
+   "g": "o11",
+   "t": "Falta pouco. Separe papel e caneta e *deixe o Zoom instalado*, porque hoje eu vou mostrar o que acabou em 2026 e o que fazer em 2027.\n\nQuem se inscrever agora ainda recebe o link antes de começar.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nProf. Marcio",
+   "p": "Preparar para entrar",
+   "m": "Com o Zoom pronto, é só tocar no link",
+   "a": "Instalar o Zoom e fazer a inscrição"
+  },
+  {
+   "id": "o-12",
+   "d": "15/12",
+   "h": "19:24",
+   "g": "o12",
+   "t": "*Começa em poucos minutos.* Eu vou abrir respondendo a pergunta que o seu cliente vai te fazer em 2027.\n\nSe o link não chegou para você, faça a inscrição agora e ele vem em seguida.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nA sala já está aberta.",
+   "p": "Pegar o indeciso",
+   "m": "Começa em minutos, com a resposta logo no início",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-13",
+   "d": "15/12",
+   "h": "19:36",
+   "g": "o13",
+   "t": "*Estamos ao vivo agora* com *A holding familiar acabou em 2026. O que você vai fazer em 2027?*\n\nJá comecei pelo que acabou em 2026, a decisão de outubro que quase ninguém entendeu.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nFaça a inscrição e o link chega na hora. Dá tempo de entrar.",
+   "p": "Puxar quem viu agora",
+   "m": "Está acontecendo agora",
+   "a": "Fazer a inscrição"
+  },
+  {
+   "id": "o-14",
+   "d": "15/12",
+   "h": "19:54",
+   "g": "o14",
+   "t": "Ainda dá tempo. Já mostrei o que acabou em 2026 e agora estou entrando no que fazer em 2027.\n\nA parte do primeiro cliente fica para o fim, e *o encontro não fica gravado*.\n\n🔗 r.holdingtotal.com.br/segredos-grupos\n\nFaça a inscrição e entre agora.",
+   "p": "Recuperar atrasados",
+   "m": "A melhor parte ainda vem",
+   "a": "Fazer a inscrição"
+  }
+ ],
+ "G": {
+  "t1": "O grupo mudou: o porquê e o tema",
+  "a2": "2026 riscado, 2027 aparece",
+  "a3": "Alarme das 19h20",
+  "a4": "Zoom instalando",
+  "a5": "Calendário vira para hoje",
+  "a6": "Carimbo da decisão do STF",
+  "a7": "Checklist do Zoom",
+  "a8": "O que vou mostrar",
+  "a9": "Relógio até 19h30",
+  "a10": "A porta da sala abre",
+  "a11": "Ao vivo com o áudio no ar",
+  "a12": "Barra: você entra aqui",
+  "o1": "O jeito antigo é riscado",
+  "o2": "O cliente vai perguntar",
+  "o3": "Zero anos de experiência",
+  "o4": "Ingresso de amanhã",
+  "o5": "Amanhecer: é hoje",
+  "o6": "Improviso x método",
+  "o7": "Manchete da decisão",
+  "o8": "Patrimônio no inventário",
+  "o9": "Lupa no primeiro cliente",
+  "o10": "REC riscado",
+  "o11": "Papel, caneta e Zoom",
+  "o12": "Ampulheta virando",
+  "o13": "Gente entrando na sala",
+  "o14": "Seta: ainda dá tempo"
+ }
+}

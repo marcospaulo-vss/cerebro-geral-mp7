@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webinário 15/12 · A holding familiar acabou em 2026</title>
+<meta name="claude:search" content="Proposta de comunicação de um webinário ao vivo, com aprovação por peça. Tema central, como cada canal leva ao comparecimento, conversa de WhatsApp simulada por tipo de grupo com GIF e texto por horário, trocas de nome, mensagens de API com imagem e e-mails. Cada copy tem botões Aprovado, Reprovado e Ajuste.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#120d09);--card:light-dark(#fff,#1d1611);--ink:light-dark(#1b140f,#f3ece2);--mut:light-dark(#6b6157,#a99d90);--line:light-dark(#e3dbd0,#2f261e);--or:#fb7d04;--red:#e5484d;--grn:#2fb36f;--chat:light-dark(#efe7dc,#0b141a);--bub:light-dark(#fff,#1f2c34);--sys:light-dark(#fdf3c7,#26323a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.08;margin:0}
+h2{font-size:30px;margin:0 0 6px}h3{font-size:18px}
+a{color:var(--or)}
+.w{max-width:1240px;margin:0 auto;padding:0 18px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.lead{color:var(--mut);max-width:72ch;margin:0 0 22px}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;gap:18px;overflow-x:auto;padding-block:10px;white-space:nowrap;font-size:14px;align-items:center}
+.nav a{text-decoration:none;color:var(--ink);font-weight:600}
+.nav .cnt{margin-left:auto;font-size:13px;color:var(--mut)}
+.hero{background:#120d09;color:#f3ece2;padding:40px 0 34px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px;align-items:center}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:900}
+.hero h1 s{text-decoration-color:var(--or);text-decoration-thickness:6px}
+.hero p{color:#cfc4b6;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.meta span{border:1px solid #3a2e24;border-radius:99px;padding:5px 12px;font-size:14px}
+.big{background:#1d1611;border:1px solid #3a2e24;border-radius:16px;padding:20px}
+.big b{color:var(--or)}
+.big p{margin:8px 0 0;color:#e8ddd0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card h3{margin-bottom:6px}
+.fun{display:grid;gap:6px}
+.fun div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
+.fun span{display:block;background:var(--or);color:#120d09;font:800 13px Montserrat,sans-serif;border-radius:8px;padding:8px 10px}
+.fun p{margin:0;font-size:14.5px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tabs button{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;font:600 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--or);color:#120d09;border-color:var(--or)}
+.tabs button:focus-visible,.rv button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.gi{font-size:14px;color:var(--mut);margin:0 0 12px}
+.chat{background:var(--chat);border-radius:16px;padding:16px 12px;display:grid;gap:12px;max-width:760px}
+.day{justify-self:center;background:var(--bub);border-radius:8px;padding:3px 12px;font-size:13px;font-weight:600}
+.sys{justify-self:center;background:var(--sys);border-radius:8px;padding:8px 12px;font-size:13.5px;max-width:92%;text-align:center}
+.bub{background:var(--bub);border-radius:4px 14px 14px 14px;padding:8px;max-width:560px;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+.bub .tx{white-space:pre-wrap;font-size:15px;padding:6px 6px 0}
+.bub .hr{display:flex;justify-content:flex-end;font-size:12px;color:var(--mut);padding:2px 6px}
+.why{font-size:13px;color:var(--mut);border-top:1px dashed var(--line);margin:8px 6px 0;padding-top:6px}
+.why b{color:var(--ink)}
+.rv{display:flex;flex-wrap:wrap;gap:6px;margin:8px 6px 4px;align-items:center}
+.rv button{min-height:36px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:4px 12px;font:600 13.5px Inter,sans-serif;cursor:pointer}
+.rv button.on[data-s=aprovado]{background:var(--grn);color:#fff;border-color:var(--grn)}
+.rv button.on[data-s=reprovado]{background:var(--red);color:#fff;border-color:var(--red)}
+.rv button.on[data-s=ajuste]{background:#f2b20c;color:#120d09;border-color:#f2b20c}
+.rv textarea{flex:1 1 100%;min-height:60px;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--card);color:var(--ink)}
+.rv .st{font-size:12.5px;color:var(--mut)}
+.art{aspect-ratio:1;border-radius:10px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 30%,#3a2412,#120d09 70%);color:#fff;font-family:Montserrat,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8%;max-width:340px}
+.art .ft{position:absolute;bottom:4%;left:6%;right:6%;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.08em;color:#bdb2a5;font-weight:700}
+.art .bt{margin-top:6%;background:var(--or);color:#120d09;font-weight:800;border-radius:99px;padding:3% 7%;font-size:14px}
+.y{font-weight:900;line-height:1;font-size:72px}
+.y26{position:relative;color:#d9cfc3}
+.y26::after{content:"";position:absolute;left:-4%;top:52%;height:9%;background:var(--red);width:0;animation:risca 4s infinite}
+.y27{color:var(--or);opacity:0;animation:surge 4s infinite}
+.q{font-weight:800;font-size:18px;margin-top:4%;opacity:0;animation:surge 4s infinite .3s}
+@keyframes risca{0%,15%{width:0}35%,100%{width:108%}}
+@keyframes surge{0%,40%{opacity:0;transform:translateY(10px)}55%,100%{opacity:1;transform:none}}
+.hoje{font-size:72px;font-weight:900;color:var(--or);line-height:.95}
+.hh{font-size:28px;font-weight:900}
+.relo{font-variant-numeric:tabular-nums;font-size:16px;font-weight:700;color:#e8ddd0;margin-top:3%}
+.porta{width:30%;aspect-ratio:.62;border:4px solid var(--or);border-radius:8px 8px 0 0;position:relative;perspective:300px;margin-bottom:5%}
+.porta i{position:absolute;inset:0;background:#3a2412;transform-origin:left;animation:abre 3s infinite}
+.porta::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#ffd59e,#fb7d04 70%)}
+@keyframes abre{0%,20%{transform:rotateY(0)}60%,100%{transform:rotateY(-75deg)}}
+.live{display:flex;align-items:center;gap:10px;font-weight:900;font-size:46px}
+.live i{width:.5em;height:.5em;border-radius:50%;background:var(--red);animation:pulsa 1.2s infinite}
+@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 rgba(229,72,77,.7)}70%{box-shadow:0 0 0 18px rgba(229,72,77,0)}}
+.foto{position:absolute;right:-4%;bottom:0;height:78%}
+.api{align-items:flex-start;text-align:left;justify-content:flex-start;padding:9% 8%}
+.api .k{font-size:11px;letter-spacing:.1em;color:var(--or);font-weight:800}
+.api .t{font-size:26px;font-weight:900;line-height:1.05;margin-top:4%;max-width:62%}
+.api .d{margin-top:5%;font-size:14px;font-weight:700;color:#e8ddd0;max-width:58%}
+.api .bt{position:absolute;left:8%;bottom:12%;margin:0}
+.msg{background:var(--bub);border:1px solid var(--line);border-radius:4px 14px 14px 14px;padding:12px 14px;white-space:pre-wrap;font-size:15px;margin-top:10px}
+.tag{display:inline-block;font:700 12px Montserrat,sans-serif;background:var(--or);color:#120d09;border-radius:6px;padding:2px 8px;margin-right:6px}
+.small{font-size:13.5px;color:var(--mut)}
+.pend li{margin:6px 0}
+.cb{background:#fff;color:#111;border-radius:16px 16px 16px 4px;padding:4% 6%;font-weight:800;font-size:18px;animation:surge 4s infinite}
+.dots{display:flex;gap:6px;margin-top:5%}.dots i{width:10px;height:10px;border-radius:50%;background:var(--or);animation:pisca 1.2s infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes pisca{0%,100%{opacity:.2}50%{opacity:1}}
+.cnt0{animation:zera 4s infinite}@keyframes zera{0%{transform:scale(1.4);opacity:.3}30%,100%{transform:none;opacity:1}}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.vs div{border-radius:12px;padding:10% 4%;font-weight:800;font-size:16px}.vs b{display:block;font-size:40px}
+.nao{background:#3a1b1b;color:#ff9a9c;animation:apaga 4s infinite}.sim{background:#16341f;color:#7be3a4;animation:acende 4s infinite}
+@keyframes apaga{0%,30%{opacity:1}60%,100%{opacity:.35}}@keyframes acende{0%,30%{transform:none}60%,100%{transform:scale(1.08)}}
+.selo{border:5px solid var(--red);color:var(--red);font-weight:900;font-size:40px;padding:2% 6%;border-radius:10px;transform:rotate(-8deg);animation:carimbo 4s infinite}
+@keyframes carimbo{0%,15%{transform:rotate(-8deg) scale(2.2);opacity:0}30%,100%{transform:rotate(-8deg) scale(1);opacity:1}}
+.lupa{width:42%;aspect-ratio:1;border:7px solid var(--or);border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:56px;color:var(--or);animation:procura 4s infinite}
+@keyframes procura{0%{transform:translate(-20%,-8%)}35%{transform:translate(18%,6%)}60%,100%{transform:none}}
+.rec{display:flex;align-items:center;gap:10px;font-weight:900;font-size:44px;position:relative;color:#d9cfc3}.rec i{width:.55em;height:.55em;border-radius:50%;background:var(--red)}
+.rec::after{content:"";position:absolute;left:-8%;top:50%;height:7px;background:var(--red);width:0;animation:risca 4s infinite;transform:rotate(-12deg)}
+.barra{width:90%;height:16px;border-radius:99px;background:#3a2e24;margin-top:8%;position:relative}.barra i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--or);width:0;animation:enche 4s infinite}
+.barra span{position:absolute;left:30%;top:22px;font-size:12px;font-weight:800;color:#ffd59e}@keyframes enche{0%{width:0}50%,100%{width:30%}}
+.troca{position:relative;height:44px;width:100%;margin:4% 0 6%}.troca b{position:absolute;left:0;right:0;font-size:24px;font-weight:900;white-space:nowrap}
+.troca .ve{color:#d9cfc3;animation:sai 4s infinite}.troca .no{color:var(--or);opacity:0;animation:entra 4s infinite}
+@keyframes sai{0%,30%{transform:none;opacity:1}50%,100%{transform:translateX(-60%);opacity:0}}@keyframes entra{0%,35%{transform:translateX(60%);opacity:0}55%,100%{transform:none;opacity:1}}
+.sino{font-size:60px;animation:balanca 1s infinite;transform-origin:50% 10%}@keyframes balanca{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+.cel{width:50%;border:4px solid #e8ddd0;border-radius:18px;padding:9% 8%;display:grid;gap:10px;justify-items:center}.zm{background:#2d8cff;color:#fff;font-weight:900;border-radius:10px;padding:4px 14px}.cel .barra{margin-top:0;width:100%}.b100{animation:cheio 4s infinite!important}@keyframes cheio{0%{width:0}60%,100%{width:100%}}.ok{color:#7be3a4;font-weight:800;opacity:0;animation:surge 4s infinite .6s}
+.cal{width:42%;background:#fff;color:#111;border-radius:12px;overflow:hidden;position:relative;aspect-ratio:1}.cal i{display:block;background:var(--red);color:#fff;font-style:normal;font-weight:800;font-size:12px;padding:6px}.cal b{position:absolute;left:0;right:0;top:30%;font-size:60px;font-weight:900}.d14{animation:sai2 4s infinite}.d15{color:var(--or);opacity:0;animation:surge 4s infinite}
+@keyframes sai2{0%,30%{opacity:1;transform:none}45%,100%{opacity:0;transform:translateY(-40%) rotateX(80deg)}}
+.chk,.lst{list-style:none;padding:0;margin:5% 0 0;text-align:left;display:grid;gap:8px;font-weight:800;font-size:17px}
+.chk li{opacity:0;animation:surge 4s infinite}.chk li::before{content:"✓ ";color:#7be3a4}
+.chk li:nth-child(2),.lst li:nth-child(2){animation-delay:.4s}.chk li:nth-child(3),.lst li:nth-child(3){animation-delay:.8s}.chk li:nth-child(4){animation-delay:1.2s}
+.lst{counter-reset:n}.lst li{counter-increment:n;opacity:0;animation:desliza 4s infinite}.lst li::before{content:counter(n);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--or);color:#120d09;margin-right:8px}
+@keyframes desliza{0%,10%{opacity:0;transform:translateX(30px)}30%,100%{opacity:1;transform:none}}
+.relogio{width:38%;aspect-ratio:1;border:6px solid var(--or);border-radius:50%;position:relative}.relogio i{position:absolute;left:50%;top:12%;width:5px;height:38%;background:#fff;transform-origin:50% 100%;animation:gira 4s linear infinite;margin-left:-2px}@keyframes gira{to{transform:rotate(360deg)}}
+.eq{display:flex;gap:6px;align-items:flex-end;height:50px;margin-top:6%}.eq i{width:10px;background:var(--or);border-radius:4px;animation:eqa 1s infinite}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}.eq i:nth-child(4){animation-delay:.1s}.eq i:nth-child(5){animation-delay:.3s}@keyframes eqa{0%,100%{height:12px}50%{height:50px}}
+.ris{position:relative;display:inline-block}.ris::after{content:"";position:absolute;left:-4%;top:50%;height:4px;background:var(--red);width:0;animation:risca 4s infinite}
+.tk{border:3px dashed var(--or);border-radius:14px;padding:8% 10%;display:grid;gap:6px;animation:pula 2s infinite}.tk b{font-size:22px}.tk span{font-size:30px;font-weight:900;color:var(--or)}.tk i{font-style:normal;color:#e8ddd0}@keyframes pula{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) scale(1.04)}}
+.sol{width:30%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffd59e,var(--or));animation:nasce 4s infinite;margin-bottom:2%}@keyframes nasce{0%{transform:translateY(40%);opacity:.2}50%,100%{transform:none;opacity:1}}
+.jn{background:#f3ece2;color:#111;border-radius:6px;padding:7%;display:grid;gap:8px;text-align:left;transform:rotate(-2deg)}.jn small{font-weight:800;color:#6b6157}.jn b{font-size:22px;line-height:1.1}.jn mark{color:#111;background:linear-gradient(90deg,#ffd59e 50%,transparent 50%);background-size:200% 100%;background-position:100% 0;animation:marca 4s infinite;font-weight:800;padding:2px 4px}@keyframes marca{0%,30%{background-position:100% 0}60%,100%{background-position:0 0}}
+.pat,.trio{display:flex;gap:12px;font-size:44px}.pat i,.trio i{font-style:normal}.pat i{animation:some 4s infinite}.trio i{animation:popa 4s infinite}.pat i:nth-child(2),.trio i:nth-child(2){animation-delay:.3s}.pat i:nth-child(3),.trio i:nth-child(3){animation-delay:.6s}.pat i:nth-child(4){animation-delay:.9s}
+@keyframes some{0%,20%{opacity:1;transform:none}50%,70%{opacity:.25;transform:translateY(10px) scale(.8)}100%{opacity:1;transform:none}}@keyframes popa{0%{transform:scale(0)}20%,100%{transform:scale(1)}}
+.amp{font-size:66px;animation:vira 2s infinite}@keyframes vira{0%,40%{transform:rotate(0)}60%,100%{transform:rotate(180deg)}}
+.av{display:flex;margin:6% 0 2% 10px}.av i{width:36px;height:36px;border-radius:50%;border:3px solid #120d09;margin-left:-10px;background:linear-gradient(#ffd59e,var(--or));transform:scale(0);animation:popa 4s infinite}.av i:nth-child(2n){background:linear-gradient(#cfe8ff,#2d8cff)}.av i:nth-child(2){animation-delay:.25s}.av i:nth-child(3){animation-delay:.5s}.av i:nth-child(4){animation-delay:.75s}.av i:nth-child(5){animation-delay:1s}.av i:nth-child(6){animation-delay:1.25s}
+.seta{font-size:76px;font-weight:900;color:var(--or);line-height:1;animation:quica 1s infinite}@keyframes quica{0%,100%{transform:none}50%{transform:translateY(14px)}}
+.poll{min-width:min(360px,100%)}.poll .pq{font-weight:700;padding:4px 6px}.poll .pl{font-size:12px;color:var(--mut);padding:2px 6px}.poll .po{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:9px 6px;font-size:15px}.poll .po::before{content:"";flex:none;width:18px;height:18px;border:2px solid var(--mut);border-radius:50%}
+.novo{background:var(--or);color:#120d09;font-weight:900;font-size:16px;letter-spacing:.12em;border-radius:99px;padding:6px 16px;animation:pisca2 1.6s infinite}@keyframes pisca2{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.seq{display:grid;gap:8px;margin-top:5%}.seq b{font-size:23px;line-height:1.1;font-weight:900}.seq>span{font-size:14px;font-weight:700;color:#e8ddd0;animation:desliza 5s infinite .6s;opacity:0}.seq>span:last-child{color:var(--or);animation-delay:1.4s}.ris2{font-style:normal;color:var(--or);display:inline-block;animation:pisca2 1.6s infinite}.art .novo2{background:var(--or);color:#120d09;font-weight:900;font-size:12px;letter-spacing:.1em;border-radius:99px;padding:5px 12px;white-space:nowrap}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}.fun div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.y27,.q{opacity:1}.y26::after{width:108%}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+ <div>
+  <h1>A holding familiar <s>acabou</s> em 2026. O que você vai fazer em 2027?</h1>
+  <div class="meta"><span>Terça, 15/12 · 19h30</span><span>Zoom · ao vivo · sem gravação</span><span>~50 min · gratuito</span><span>Prof. Marcio</span></div>
+  <p>Comunicação do webinário, de hoje (14/12) até o encontro: grupos, API e e-mail. Marque cada peça como Aprovado, Reprovado ou Ajuste; eu leio as marcações daqui e agendo só o que estiver aprovado.</p>
+ </div>
+ <div class="big">
+  <b>O tema central</b>
+  <p>A holding familiar do jeito que se fazia até agora acabou. Em outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento: quem continuar no improviso vai ter problema em 2027.</p>
+  <p>Ao mesmo tempo, nunca houve tanta família precisando desse trabalho, e numa decisão de outubro ninguém tem dez anos de experiência. Quem começa agora começa junto. <b>Holding familiar é método, não é improviso.</b></p>
+ </div>
+</div></header>
+
+<nav class="nav"><div class="w"><a href="#tema">Tema e resultado</a><a href="#grupos">Grupos</a><a href="#api">API</a><a href="#email">E-mail</a><a href="#falta">O que preciso de você</a><span class="cnt" id="cnt"></span></div></nav>
+
+<section id="tema"><div class="w">
+ <h2>O que cada canal aborda e como chega no resultado</h2>
+ <p class="lead">O resultado é gente dentro da sala às 19h30 e ficando até o fim. Cada canal cuida de uma etapa, e cada mensagem tem um propósito, um motivo para agir agora e uma única ação.</p>
+ <div class="grid">
+  <div class="card"><h3>Grupos atuais</h3><p class="small">Grupo do webinário (Segredos da Holding Familiar, 206 pessoas, entrou pela página) e grupos do HT que viraram webinário.</p><p>Nos grupos do HT, começa com a <b>transição</b>: o grupo agora é o do encontro. Depois aborda o tema aos poucos, entrega o <b>link do Zoom</b> em toda mensagem, pede <b>confirmação de presença por enquete</b>, faz o público interagir e <b>prepara o Zoom</b> (instalar, testar o áudio, alarme). Gancho para ficar: o primeiro cliente fica para o fim.</p></div>
+  <div class="card"><h3>Grupos antigos</h3><p class="small">48 grupos de quem já passou pelos eventos do Prof. Marcio.</p><p><b>Massivo:</b> 4 mensagens hoje (até 22h) e 10 amanhã, cada uma com um ângulo do tema (o que acabou, o cliente vai perguntar, quem começa agora começa junto, inventário item por item, primeiro cliente, não fica gravada). Sempre <b>convite</b> com o <b>link da página</b>.</p></div>
+  <div class="card"><h3>API (amanhã)</h3><p class="small">Só inscritos, três toques.</p><p>Aviso pessoal nos três momentos de decisão: de manhã (reservar a noite), antes de começar (entrar com tempo) e ao vivo (quem esqueceu). Botão leva direto à sala.</p></div>
+  <div class="card"><h3>E-mail (amanhã)</h3><p class="small">Só inscritos, nos mesmos horários da API.</p><p>Alcança quem não abre WhatsApp e deixa o link da sala na caixa de entrada para a hora da live.</p></div>
+ </div>
+ <h3 style="margin:28px 0 10px">O caminho até a sala</h3>
+ <div class="fun">
+  <div><span>1. Inscrever</span><p>Grupos antigos, em massa: 4 toques hoje e 10 amanhã, cada um com um motivo diferente para se inscrever.</p></div>
+  <div><span>2. Guardar o link</span><p>Grupos atuais, hoje: transição do grupo do HT, o link do Zoom, enquete de confirmação, alarme e Zoom instalado.</p></div>
+  <div><span>3. Decidir ir</span><p>Amanhã: "é hoje" com o motivo (o cliente vai perguntar), enquete de interação, teste do Zoom às 14h27 e confirmação de presença às 17h03.</p></div>
+  <div><span>4. Entrar na hora</span><p>18h27, 19h21 e 19h33: começa às 19h30, a sala abriu, estamos ao vivo.</p></div>
+  <div><span>5. Ficar até o fim</span><p>19h51 e durante o encontro: ainda dá tempo, não fica gravado, o primeiro cliente fica para o fim.</p></div>
+ </div>
+ <p class="small" style="margin-top:14px">Como medimos: cliques no link da sala por canal no Switchy (grupos, API e e-mail têm links separados), inscrições da página e entradas no Zoom depois da live.</p>
+</div></section>
+
+<section id="grupos"><div class="w">
+ <h2>Grupos, como vai aparecer no WhatsApp</h2>
+ <p class="lead">Uma conversa por tipo de grupo, na ordem em que sai. Cada mensagem tem um GIF próprio, nenhum se repete (o movimento é a prévia; depois da aprovação eu renderizo em MP4 1080x1080 e mando como GIF). Enquetes nativas do WhatsApp servem para confirmar presença e fazer o grupo interagir (os grupos são fechados para mensagens, mas dá para votar; confirmo isso no teste do Contingência). Todas as mensagens vão com menção a todos (sem os admins) e teste no Contingência 5 minutos antes. Os horários são múltiplos de 3 e não batem com os do HT34 no mesmo número.</p>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <p class="gi" id="gi"></p>
+ <div class="chat" id="chat"></div>
+</div></section>
+
+<section id="api"><div class="w">
+ <h2>API: amanhã, 3 toques, só inscritos</h2>
+ <p class="lead">Hoje a API fica parada. Com a aprovação, submeto hoje os 3 templates em Utilidade (imagem no topo e botão Entrar na sala) para estarem aprovados de manhã. Se a Meta mandar algum para Marketing, refaço em Utilidade só com texto. Custo: R$ 0,08 por mensagem × 3 × inscritos.</p>
+ <div class="grid" id="apig"></div>
+</div></section>
+
+<section id="email"><div class="w">
+ <h2>E-mail: amanhã, 3 envios, só inscritos</h2>
+ <p class="lead">E-mail branco e simples, com um botão para a sala. Antes de agendar, confiro a cota do ActiveCampaign (em 11/12 uma campanha saiu com 0 envios).</p>
+ <div class="grid" id="emg"></div>
+</div></section>
+
+<section id="falta"><div class="w">
+ <h2>O que preciso de você</h2>
+ <ol class="pend">
+  <li><b>Marcar cada peça</b> aqui na página. O que estiver aprovado eu agendo; o que tiver ajuste, eu refaço com a sua nota.</li>
+  <li><b>Lista de inscritos</b> para a API e o e-mail: em qual planilha ou tag caem os inscritos da página? No AC só achei as tags genéricas "Webinar Registrant" e "Attending Webinar".</li>
+  <li><b>Número da API:</b> uso o 7946 (o do HT)?</li>
+ </ol>
+ <p class="small">Ao agendar, eu cancelo as peças antigas que ainda estão na fila com o tema "Segredos" (hoje 18h54 nos antigos e 19h57 nos do HT; amanhã SM08 a SM10 e SA03 a SA05) e os testes delas. Nos 4 grupos da Porta do ITBI o SendFlow recusou a troca de nome em 12/12: as mensagens saem lá, a troca de nome pode não sair.</p>
+</div></section>
+
+<script>
+{
+const SALA='o.holdingtotal.com.br/a-holding-acabou-ao-vivo-g', PG='r.holdingtotal.com.br/segredos-grupos';
+const TEMA='*A holding familiar acabou em 2026. O que você vai fazer em 2027?*';
+const A=(h,b,f1,f2)=>h+(b?`<div class="bt">${b}</div>`:'')+`<div class="ft"><span>${f1}</span><span>${f2}</span></div>`;
+const G={
+ t1:{n:'O grupo mudou: o porquê e o tema',h:A('<div class="novo2">O GRUPO MUDOU. EU TE EXPLICO</div><div class="seq"><b>A holding familiar <i class="ris2">acabou</i> em 2026</b><span>O STF mudou a regra em outubro</span><span>Ao vivo, eu mostro o que fazer em 2027</span></div>','TERÇA · 19H30','PROF. MARCIO','ZOOM')},
+ a2:{n:'2026 riscado, 2027 aparece',h:A('<div class="y y26">2026</div><div class="y y27">2027</div><div class="q">O que você vai fazer?</div>','TERÇA · 19H30','PROF. MARCIO · AO VIVO','15/12 · ZOOM')},
+ a3:{n:'Alarme das 19h20',h:A('<div class="sino">🔔</div><div class="hoje" style="font-size:56px">19:20</div><div class="relo">alarme: encontro do Prof. Marcio</div>','PÔR O ALARME','AMANHÃ','NÃO FICA GRAVADA')},
+ a4:{n:'Zoom instalando',h:A('<div class="cel"><div class="zm">Zoom</div><div class="barra"><i class="b100"></i></div><div class="ok">✓ pronto</div></div><div class="hh" style="margin-top:4%">Instale hoje</div>','INSTALAR O ZOOM','ENCONTRO AMANHÃ','19H30')},
+ a5:{n:'Calendário vira para hoje',h:A('<div class="cal"><i>DEZEMBRO</i><b class="d14">14</b><b class="d15">15</b></div><div class="hh" style="margin-top:4%">É hoje, às 19h30</div>','RESERVAR A NOITE','AO VIVO','ZOOM')},
+ a6:{n:'Carimbo da decisão do STF',h:A('<div class="relo">STF · OUTUBRO DE 2026</div><div class="selo">DECIDIDO</div><div class="hh" style="margin-top:6%">Quase ninguém entendeu</div>','ENTENDER HOJE','HOLDING FAMILIAR','19H30')},
+ a7:{n:'Checklist do Zoom',h:A('<div class="hh">Tudo pronto?</div><ul class="chk"><li>Zoom instalado</li><li>Áudio testado</li><li>Link salvo</li><li>Alarme às 19h20</li></ul>','TESTAR AGORA','HOJE · 19H30','ZOOM')},
+ a8:{n:'O que vou mostrar',h:A('<div class="relo">HOJE NO ENCONTRO</div><ol class="lst"><li>O que acabou em 2026</li><li>O inventário item por item</li><li>O primeiro cliente de 2027</li></ol>','FICAR ATÉ O FIM','SEM GRAVAÇÃO','19H30')},
+ a9:{n:'Relógio até 19h30',h:A('<div class="relogio"><i></i></div><div class="hh" style="margin-top:4%">Começa às 19h30</div><div class="relo">a sala abre às 19h20</div>','ENTRAR ÀS 19H20','HOJE','ZOOM')},
+ a10:{n:'A porta da sala abre',h:A('<div class="porta"><i></i></div><div class="hh">A sala abriu</div>','ENTRAR AGORA','COMEÇA ÀS 19H30','ZOOM')},
+ a11:{n:'Ao vivo com o áudio no ar',h:A('<div class="live"><i></i>AO VIVO</div><div class="eq"><i></i><i></i><i></i><i></i><i></i></div>','ENTRAR NA SALA','PROF. MARCIO','NÃO FICA GRAVADA')},
+ a12:{n:'Barra: você entra aqui',h:A('<div class="hh">Ainda dá tempo</div><div class="barra"><i></i><span>você entra aqui</span></div><div class="relo" style="margin-top:12%">o primeiro cliente fica para o fim</div>','ENTRAR AGORA','AO VIVO AGORA','ZOOM')},
+ o1:{n:'O jeito antigo é riscado',h:A('<div class="relo ris">a holding como você conhece</div><div class="hoje">ACABOU</div><div class="hh">em 2026</div>','QUERO ENTENDER','ENCONTRO · TERÇA','19H30')},
+ o2:{n:'O cliente vai perguntar',h:A('<div class="cb">O que mudou na holding?</div><div class="dots"><i></i><i></i><i></i></div><div class="hh" style="margin-top:6%">Você tem a resposta?</div>','QUERO SABER','TERÇA · 19H30','AO VIVO')},
+ o3:{n:'Zero anos de experiência',h:A('<div class="relo">anos de experiência na regra nova</div><div class="hoje cnt0">0</div><div class="hh">Todo mundo começa junto</div>','COMEÇAR AGORA','A REGRA MUDOU EM OUTUBRO','19H30')},
+ o4:{n:'Ingresso de amanhã',h:A('<div class="tk"><b>ENCONTRO AO VIVO</b><span>15/12 · 19h30</span><i>sem gravação</i></div>','GARANTIR MEU LINK','AMANHÃ','GRATUITO')},
+ o5:{n:'Amanhecer: é hoje',h:A('<div class="sol"></div><div class="hoje">HOJE</div><div class="hh">às 19h30</div>','FAZER A INSCRIÇÃO','AO VIVO','GRATUITO')},
+ o6:{n:'Improviso x método',h:A('<div class="vs"><div class="nao"><b>✕</b>Improviso</div><div class="sim"><b>✓</b>Método</div></div><div class="hh" style="margin-top:6%">Qual vai ser o seu 2027?</div>','VER A DIFERENÇA','PROF. MARCIO','AO VIVO · 19H30')},
+ o7:{n:'Manchete da decisão',h:A('<div class="jn"><small>OUTUBRO · 2026</small><b>STF decide sobre holding familiar</b><mark>quase ninguém entendeu</mark></div>','ENTENDER HOJE','PROF. MARCIO','19H30')},
+ o8:{n:'Patrimônio no inventário',h:A('<div class="pat"><i>🏠</i><i>🚗</i><i>🏢</i><i>💰</i></div><div class="hh" style="margin-top:6%">O que sai num inventário?</div><div class="relo">item por item, hoje às 19h30</div>','VER AO VIVO','HOLDING FAMILIAR','SEM GRAVAÇÃO')},
+ o9:{n:'Lupa no primeiro cliente',h:A('<div class="lupa">1º</div><div class="hh">cliente de 2027</div><div class="relo">quem é, onde está, como começa a conversa</div>','DESCOBRIR','NO FIM DO ENCONTRO','19H30')},
+ o10:{n:'REC riscado',h:A('<div class="rec"><i></i>REC</div><div class="hh" style="margin-top:6%">Não fica gravada</div><div class="relo">acontece uma vez, às 19h30</div>','GARANTIR MEU LINK','AO VIVO','ZOOM')},
+ o11:{n:'Papel, caneta e Zoom',h:A('<div class="trio"><i>📒</i><i>✍️</i><i>💻</i></div><div class="hh" style="margin-top:6%">Deixe tudo pronto para as 19h30</div>','FAZER A INSCRIÇÃO','HOJE','ZOOM')},
+ o12:{n:'Ampulheta virando',h:A('<div class="amp">⏳</div><div class="hh">Começa em minutos</div>','PEGAR O LINK','19H30','AO VIVO')},
+ o13:{n:'Gente entrando na sala',h:A('<div class="live" style="font-size:38px"><i></i>AO VIVO</div><div class="av"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="relo">entre com a gente</div>','ENTRAR AGORA','PROF. MARCIO','ZOOM')},
+ o14:{n:'Seta: ainda dá tempo',h:A('<div class="seta">↓</div><div class="hh">Ainda dá tempo</div><div class="relo">o primeiro cliente fica para o fim</div>','ENTRAR AGORA','AO VIVO','NÃO FICA GRAVADA')}
+};
+// g = GIF (único), tipo 'nome' = troca de nome, 'poll' = enquete, ht = só no grupo do HT
+const P=(...x)=>x.join('\n\n');
+const QC='"Doutor, ainda vale a pena fazer a holding da minha família?"';
+const AT=[
+ {id:'a-n1',d:'14/12',h:'17:21',tipo:'nome',t:'A holding acabou em 2026 | Ao vivo terça',p:'Marcar o grupo com o tema novo',m:'O nome é a primeira coisa que a pessoa vê na lista de conversas'},
+ {id:'a-t1',ht:1,d:'14/12',h:'17:24',g:'t1',t:P('Pessoal, *o grupo mudou*, e muita gente me perguntou por quê. Eu explico.',`*A holding familiar do jeito que se fazia até agora acabou em 2026.* Em outubro o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e isso muda o trabalho de quem está aqui. Por isso este grupo agora é o do encontro ao vivo que eu faço amanhã, terça, às 19h30, no Zoom: ${TEMA}`,`🔗 ${SALA}`,'Eu vou mostrar o que mudou e o que fazer em 2027 para sair na frente. Fiquem no grupo: o link da sala e todos os avisos vão sair por aqui.','Prof. Marcio Carvalho de Sá'),p:'Reabrir a comunicação no grupo do HT explicando por que ele mudou',m:'Muita gente perguntou; a regra mudou em outubro e muda o trabalho de quem está no grupo',a:'Ficar no grupo'},
+ {id:'a-01',web:1,d:'14/12',h:'17:57',g:'a2',t:P(`Meus amigos, eu quero começar uma conversa com vocês com uma pergunta que vai chegar no seu escritório em 2027: *${QC}*`,'A holding familiar do jeito que se fazia até agora acabou em 2026. Em outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento. Quem continuar no improviso não vai saber responder essa pergunta.',`Amanhã, terça, às 19h30, eu faço um encontro ao vivo no Zoom para te dar essa resposta: ${TEMA} Guarde o link da sala:`,`🔗 ${SALA}`,'Reaja com 🔥 se você vai estar comigo.','Forte abraço,\nProf. Marcio Carvalho de Sá'),p:'Abrir a história: a pergunta do cliente',m:'Quem continuar no improviso não vai saber responder',a:'Guardar o link e reagir com 🔥'},
+ {id:'h-01',ht:1,d:'14/12',h:'17:57',g:'a2',t:P(`Para quem viu só agora: *este grupo mudou* e agora é o grupo do encontro ao vivo que eu faço amanhã, terça, às 19h30, no Zoom. E eu quero começar essa conversa com uma pergunta que vai chegar no seu escritório em 2027: *${QC}*`,'A holding familiar do jeito que se fazia até agora acabou em 2026. Em outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento. Quem continuar no improviso não vai saber responder essa pergunta.',`Amanhã eu te dou essa resposta: ${TEMA} Guarde o link da sala:`,`🔗 ${SALA}`,'Reaja com 🔥 se você vai estar comigo.','Forte abraço,\nProf. Marcio Carvalho de Sá'),p:'Lembrar a mudança do grupo e abrir a história',m:'Quem continuar no improviso não vai saber responder',a:'Guardar o link e reagir com 🔥'},
+ {id:'a-p1',d:'14/12',h:'18:33',tipo:'poll',t:'Você vai estar comigo amanhã, às 19h30, no Zoom?',ops:['Sim, vou estar lá 🔥','Vou tentar','Não consigo'],p:'Confirmação de presença',m:'Quem confirma se compromete com a noite',a:'Votar na enquete'},
+ {id:'a-02',web:1,d:'14/12',h:'20:51',g:'a3',t:P(`Voltando à pergunta do cliente: *${QC}* Quem responde no improviso corre o risco de montar uma estrutura que não protege a família como ela espera, e isso aparece justamente quando ela mais precisa.`,'Amanhã, às 19h30, eu mostro como responder com segurança. E tem um detalhe: *o encontro não fica gravado*. Acontece uma vez, e quem não estiver na sala não assiste depois.',`🔗 ${SALA}`,'Por isso eu te peço uma coisa agora: ponha um alarme para as 19h20 de amanhã. É o tempo de entrar, conferir o áudio e não perder o começo.','Prof. Marcio'),p:'Véspera: o risco de responder no improviso e bloquear a agenda',m:'Não fica gravado, só acontece uma vez',a:'Pôr um alarme para 19h20'},
+ {id:'h-02',ht:1,d:'14/12',h:'20:51',g:'a3',t:P('Se você está chegando agora: este grupo mudou e virou o grupo do encontro ao vivo de amanhã, às 19h30, no Zoom.',`E a pergunta que eu vou responder é esta: *${QC}* Quem responde no improviso corre o risco de montar uma estrutura que não protege a família como ela espera.`,'Um detalhe importante: *o encontro não fica gravado*. Acontece uma vez, e quem não estiver na sala não assiste depois.',`🔗 ${SALA}`,'Por isso eu te peço uma coisa agora: ponha um alarme para as 19h20 de amanhã.','Prof. Marcio'),p:'Véspera: lembrar a mudança e bloquear a agenda',m:'Não fica gravado, só acontece uma vez',a:'Pôr um alarme para 19h20'},
+ {id:'a-03',web:1,d:'14/12',h:'21:03',g:'a4',t:P('Uma coisa prática para amanhã não dar errado: *instale o Zoom no celular ou no computador ainda hoje*.','O encontro começa às 19h30 em ponto, e quem deixa para instalar na hora perde os primeiros minutos esperando o aplicativo baixar. Justamente os minutos em que eu explico o que mudou em 2026, que é a base de tudo.',`🔗 ${SALA}`,'Com o Zoom pronto, amanhã é só tocar no link. Se puder, abra o link hoje mesmo para ver se está tudo certo.','Prof. Marcio'),p:'Preparar o Zoom',m:'Os primeiros minutos são a base de tudo',a:'Instalar o Zoom hoje'},
+ {id:'h-03',ht:1,d:'14/12',h:'21:03',g:'a4',t:P('Como este grupo agora é o do encontro ao vivo no Zoom, uma coisa prática para amanhã não dar errado: *instale o Zoom no celular ou no computador ainda hoje*.','O encontro começa às 19h30 em ponto, e quem deixa para instalar na hora perde os primeiros minutos esperando o aplicativo baixar. Justamente os minutos em que eu explico o que mudou em 2026, que é a base de tudo.',`🔗 ${SALA}`,'Com o Zoom pronto, amanhã é só tocar no link.','Prof. Marcio'),p:'Preparar o Zoom',m:'Os primeiros minutos são a base de tudo',a:'Instalar o Zoom hoje'},
+ {id:'a-n2',d:'15/12',h:'07:51',tipo:'nome',t:'É HOJE | A holding acabou em 2026',p:'Avisar que é hoje sem precisar abrir',m:'Urgência visível na lista de conversas'},
+ {id:'a-04',web:1,d:'15/12',h:'08:57',g:'a5',t:P('Bom dia! *É hoje, às 19h30*, ao vivo no Zoom.','Hoje à noite eu respondo a pergunta que o seu cliente vai te fazer em 2027: "ainda vale a pena fazer a holding?". Vou mostrar o que acabou na holding familiar em 2026 e o que eu faria no seu lugar a partir de agora.',`🔗 ${SALA}`,'Reserve a noite. São cerca de 50 minutos, e o encontro não fica gravado.','Prof. Marcio'),p:'Decisão do dia: reservar a noite',m:'O cliente vai perguntar, e a resposta precisa estar pronta',a:'Reservar a noite'},
+ {id:'h-04',ht:1,d:'15/12',h:'08:57',g:'a5',t:P('Bom dia! Muita gente perguntou por que este grupo mudou: é por causa do encontro de *hoje, às 19h30*, ao vivo no Zoom.','Hoje à noite eu respondo a pergunta que o seu cliente vai te fazer em 2027: "ainda vale a pena fazer a holding?". Vou mostrar o que acabou na holding familiar em 2026 e o que eu faria no seu lugar a partir de agora.',`🔗 ${SALA}`,'Reserve a noite. São cerca de 50 minutos, e o encontro não fica gravado.','Prof. Marcio'),p:'Decisão do dia: reservar a noite',m:'O cliente vai perguntar, e a resposta precisa estar pronta',a:'Reservar a noite'},
+ {id:'a-p2',d:'15/12',h:'10:27',tipo:'poll',t:'Para eu preparar o encontro de hoje: qual é a sua situação com holding familiar?',ops:['Já faço holding para clientes','Quero começar em 2027','Ainda estou entendendo o tema'],p:'Interação e conhecer o público',m:'A pessoa sente que o encontro foi pensado para ela',a:'Votar na enquete'},
+ {id:'a-05',d:'15/12',h:'12:27',g:'a6',t:P('Vou te contar o que aconteceu. Em outubro, o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu. A maioria leu a notícia e seguiu fazendo tudo igual, e é exatamente aí que mora o problema para 2027.','Só que numa decisão de outubro ninguém tem dez anos de experiência. Quem começa agora começa junto com todo mundo, e quem entende primeiro sai na frente.',`🔗 ${SALA}`,'É por isso que eu escolhi este tema para *hoje, às 19h30*. Holding familiar é método, não é improviso.'),p:'O que aconteceu (a virada da história)',m:'Quem começa agora começa junto',a:'Entrar às 19h30'},
+ {id:'a-06',d:'15/12',h:'14:27',g:'a7',t:P('Faltam poucas horas, então vamos deixar tudo pronto agora, com calma: *abra o link da sala e veja se o Zoom pede atualização*.',`🔗 ${SALA}`,'Confira também o áudio do celular ou do computador e deixe papel e caneta separados. Às 19h20 a sala abre, e você entra sem correria.','Quem chega preparado aproveita o encontro inteiro, do começo ao fim.'),p:'Testar o Zoom antes',m:'Problema técnico na hora faz perder o começo',a:'Abrir o link e testar agora'},
+ {id:'a-07',d:'15/12',h:'15:57',g:'a8',t:P('Hoje à noite eu abro os bastidores. Vou mostrar, item por item, o que sai do patrimônio de uma família num inventário, como a holding organiza a sucessão ainda em vida e o que mudou nisso em 2026.','E no fim eu mostro *quem é o primeiro cliente em 2027*: quem é, onde ele está e como começa essa conversa.',`🔗 ${SALA}`,'Essa última parte fica para o fim, então reserve os 50 minutos inteiros. *Às 19h30, sem gravação.*'),p:'Mostrar o que vai ter e segurar até o fim',m:'O primeiro cliente fica para o fim',a:'Reservar os 50 minutos'},
+ {id:'a-p3',d:'15/12',h:'17:03',tipo:'poll',t:'Confirma a sua presença hoje, às 19h30?',ops:['Confirmo, vou estar lá','Vou chegar um pouco depois','Hoje não consigo'],p:'Confirmação de presença no dia',m:'Confirmar em público reforça o compromisso',a:'Votar na enquete'},
+ {id:'a-08',d:'15/12',h:'18:27',g:'a9',t:P('*Às 19h30 a gente começa*, e a sala abre às 19h20.','Eu vou abrir com o que mudou em 2026, porque é a base de tudo o que vem depois. Quem chega atrasado perde exatamente essa parte e passa o resto do encontro tentando entender.',`🔗 ${SALA}`,'Separe papel e caneta e entre alguns minutos antes para conferir o áudio.'),p:'Entrar com tempo',m:'Quem chega atrasado perde a base',a:'Entrar às 19h20'},
+ {id:'a-09',d:'15/12',h:'19:21',g:'a10',t:P('*A sala está aberta.* Daqui a pouco eu começo respondendo a pergunta que o seu cliente vai te fazer em 2027.',`🔗 ${SALA}`,'Entre agora, confira o áudio e me conte no chat de qual cidade você está assistindo. Eu quero ver quem está comigo hoje.','Prof. Marcio'),p:'Pôr a pessoa dentro antes de começar',m:'A sala já abriu e a resposta vem no começo',a:'Entrar e comentar a cidade no chat'},
+ {id:'a-n3',d:'15/12',h:'19:27',tipo:'nome',t:'AO VIVO | A holding acabou em 2026',p:'Mostrar que começou',m:'Quem vê a lista sabe que é agora'},
+ {id:'a-10',d:'15/12',h:'19:33',g:'a11',t:P('*Estamos ao vivo agora!*','Já comecei pelo que acabou na holding familiar em 2026, a decisão de outubro que quase ninguém entendeu. É a base para tudo o que eu vou mostrar hoje.',`🔗 ${SALA}`,'Entre agora e escreva "cheguei" no chat, para eu saber que você está aqui.'),p:'Puxar quem esqueceu',m:'Começou, e a base vem agora',a:'Entrar e escrever "cheguei" no chat'},
+ {id:'a-11',d:'15/12',h:'19:51',g:'a12',t:P('Ainda dá tempo de entrar.','Já mostrei o que acabou em 2026 e agora estou entrando no que fazer em 2027. A melhor parte fica para o fim: quem é o primeiro cliente e como começa essa conversa.',`🔗 ${SALA}`,'*O encontro não fica gravado.* Quem não entrar agora não assiste depois.'),p:'Recuperar atrasados',m:'Não fica gravado e a melhor parte ainda vem',a:'Entrar na sala'}
+];
+const AN=[
+ {id:'o-01',d:'14/12',h:'17:33',g:'o1',t:P('Pessoal, eu preciso ser direto com vocês: *a holding familiar do jeito que se fazia até agora acabou em 2026.*','Em outubro, o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o fisco mudou de comportamento. Quem continuar no improviso vai ter problema com os próprios clientes em 2027.',`Amanhã, terça, às 19h30, eu faço um encontro ao vivo e gratuito no Zoom para explicar o que mudou e o que fazer agora: ${TEMA} Faça a inscrição para receber o link da sala:`,`🔗 ${PG}`,'Forte abraço,\nProf. Marcio Carvalho de Sá'),p:'Convidar com o tema, de forma direta',m:'O jeito antigo acabou, e quem não souber vai ter problema com os clientes',a:'Fazer a inscrição'},
+ {id:'o-02',d:'14/12',h:'19:03',g:'o2',t:P(`Uma pergunta para quem trabalha com família e patrimônio: *o que você vai responder quando o seu cliente perguntar ${QC}*`,'Ele vai perguntar, porque a decisão de outubro vai chegar até ele, pela notícia, pelo contador ou por um conhecido. E quem não tiver a resposta pronta perde a confiança do cliente.',`🔗 ${PG}`,'Amanhã, às 19h30, eu mostro essa resposta ao vivo, de graça. A inscrição leva um minuto.'),p:'Fazer a pessoa se ver na história',m:'O cliente vai perguntar e ela precisa da resposta',a:'Fazer a inscrição'},
+ {id:'o-p1',d:'14/12',h:'20:03',tipo:'poll',t:'Você vai assistir ao encontro de amanhã, às 19h30?',ops:['Sim, já fiz a inscrição','Vou fazer a inscrição agora','Não consigo'],p:'Confirmação e lembrete de inscrição',m:'Quem ainda não se inscreveu lembra de fazer',a:'Votar e fazer a inscrição'},
+ {id:'o-03',d:'14/12',h:'20:33',g:'o3',t:P('Tem um lado bom nessa história. Numa decisão de outubro, *ninguém tem dez anos de experiência*. Quem tem 20 anos de carreira e quem está começando agora estão diante da mesma regra nova.','Quem começa agora começa junto com todo mundo, e é por isso que 2027 é o ano de quem decidir agora.',`🔗 ${PG}`,`Amanhã, às 19h30, ao vivo: ${TEMA}`),p:'Mostrar a oportunidade',m:'Quem começa agora começa junto',a:'Fazer a inscrição'},
+ {id:'o-04',d:'14/12',h:'21:57',g:'o4',t:P('*Amanhã, às 19h30.* Antes de dormir, um aviso importante: o encontro não fica gravado. Acontece uma vez, e quem não estiver na sala não assiste depois.','Faça a inscrição ainda hoje para o link chegar no seu e-mail e no seu WhatsApp, e você não depender de achar esta mensagem amanhã.',`🔗 ${PG}`,'Prof. Marcio'),p:'Véspera: fechar o dia com a data na cabeça',m:'Não fica gravado',a:'Fazer a inscrição hoje'},
+ {id:'o-05',d:'15/12',h:'08:03',g:'o5',t:P(`Bom dia, pessoal. *É hoje, às 19h30*, ao vivo no Zoom: ${TEMA}`,'Hoje eu respondo a pergunta que o seu cliente vai te fazer: "ainda vale a pena fazer a holding?". Vou mostrar o que acabou na holding familiar em 2026 e o que eu faria no seu lugar em 2027.',`🔗 ${PG}`,'A inscrição é gratuita, e o link da sala chega logo depois.'),p:'Abrir o dia com a data',m:'É hoje, e o cliente vai perguntar',a:'Fazer a inscrição'},
+ {id:'o-06',d:'15/12',h:'10:33',g:'o6',t:P('Em 2027 vão existir dois tipos de profissional: *quem faz holding no improviso*, que vai ter problema com os clientes, e *quem faz com método*, que vai ter a maior oportunidade da carreira, porque nunca houve tanta família precisando desse trabalho.','Hoje, às 19h30, eu mostro a diferença entre os dois, na prática.',`🔗 ${PG}`,'De qual lado você quer estar?'),p:'Contraste: improviso x método',m:'A oportunidade é para quem tem método',a:'Fazer a inscrição'},
+ {id:'o-p2',d:'15/12',h:'11:33',tipo:'poll',t:'Qual destas perguntas você quer ver respondida hoje à noite?',ops:['O que a decisão do STF muda','O que sai num inventário','Quem é o primeiro cliente em 2027'],p:'Interação: a pessoa escolhe o assunto',m:'Quem escolhe a pergunta quer ver a resposta',a:'Votar na enquete'},
+ {id:'o-07',d:'15/12',h:'12:33',g:'o7',t:P('Em outubro, o STF decidiu uma coisa sobre holding familiar que quase ninguém entendeu. A maioria leu a manchete e seguiu fazendo tudo igual.','*Hoje à noite eu explico o que essa decisão muda na prática* para o advogado e para o contador.',`🔗 ${PG}`,'Às 19h30, ao vivo e gratuito.'),p:'Curiosidade sobre a decisão',m:'Quase ninguém entendeu',a:'Fazer a inscrição'},
+ {id:'o-08',d:'15/12',h:'14:33',g:'o8',t:P('Hoje à noite eu vou abrir, item por item, *o que sai do patrimônio de uma família num inventário*: o imóvel, o carro, a empresa, o dinheiro guardado.','E vou mostrar como a holding organiza isso ainda em vida, do jeito certo depois do que mudou em 2026.',`🔗 ${PG}`,'Às 19h30. Faça a inscrição agora para o link chegar a tempo.'),p:'Mostrar o conteúdo concreto',m:'Ver o inventário item por item',a:'Fazer a inscrição'},
+ {id:'o-09',d:'15/12',h:'16:33',g:'o9',t:P('No fim do encontro de hoje eu vou mostrar *quem é o primeiro cliente em 2027*: quem ele é, onde ele está e como começa a conversa com ele.','É a parte mais prática da noite, e é por isso que ela fica para o fim.',`🔗 ${PG}`,'Às 19h30, ao vivo. Não fica gravado.'),p:'Gancho do primeiro cliente',m:'Saber quem é o primeiro cliente',a:'Fazer a inscrição'},
+ {id:'o-10',d:'15/12',h:'18:03',g:'o10',t:P('*Hoje, às 19h30.* Se você ainda não fez a inscrição, esta é a hora.','O link da sala chega no seu e-mail e no seu WhatsApp logo depois da inscrição, e o encontro não fica gravado: quem não estiver na sala não assiste depois.',`🔗 ${PG}`,'Leva um minuto.'),p:'Última chamada com folga',m:'O link ainda chega a tempo',a:'Fazer a inscrição agora'},
+ {id:'o-11',d:'15/12',h:'18:57',g:'o11',t:P('Falta pouco. Separe papel e caneta e *deixe o Zoom instalado*, porque hoje eu vou mostrar o que acabou em 2026 e o que fazer em 2027.','Quem se inscrever agora ainda recebe o link antes de começar.',`🔗 ${PG}`,'Prof. Marcio'),p:'Preparar para entrar',m:'Com o Zoom pronto, é só tocar no link',a:'Instalar o Zoom e fazer a inscrição'},
+ {id:'o-12',d:'15/12',h:'19:24',g:'o12',t:P('*Começa em poucos minutos.* Eu vou abrir respondendo a pergunta que o seu cliente vai te fazer em 2027.','Se o link não chegou para você, faça a inscrição agora e ele vem em seguida.',`🔗 ${PG}`,'A sala já está aberta.'),p:'Pegar o indeciso',m:'Começa em minutos, com a resposta logo no início',a:'Fazer a inscrição'},
+ {id:'o-13',d:'15/12',h:'19:36',g:'o13',t:P(`*Estamos ao vivo agora* com ${TEMA}`,'Já comecei pelo que acabou em 2026, a decisão de outubro que quase ninguém entendeu.',`🔗 ${PG}`,'Faça a inscrição e o link chega na hora. Dá tempo de entrar.'),p:'Puxar quem viu agora',m:'Está acontecendo agora',a:'Fazer a inscrição'},
+ {id:'o-14',d:'15/12',h:'19:54',g:'o14',t:P('Ainda dá tempo. Já mostrei o que acabou em 2026 e agora estou entrando no que fazer em 2027.','A parte do primeiro cliente fica para o fim, e *o encontro não fica gravado*.',`🔗 ${PG}`,'Faça a inscrição e entre agora.'),p:'Recuperar atrasados',m:'A melhor parte ainda vem',a:'Fazer a inscrição'}
+];
+const GR=[
+ {k:'web',t:'Grupo do webinário (atual)',i:'Segredos da Holding Familiar #1, 206 pessoas, de quem veio pela página. Link do Zoom, troca de nome e 3 enquetes de confirmação e interação.',L:AT.filter(x=>!x.ht)},
+ {k:'ht',t:'HT que virou webinário',i:'Grupos do HT transformados no webinário (Holding em 2027 #1 e #3 e Porta do ITBI). Começa com a reabertura (17h24, "o grupo mudou") e as 4 mensagens seguintes lembram que o grupo mudou e por quê. Depois segue igual ao grupo do webinário, com o link do Zoom.',L:AT.filter(x=>!x.web)},
+ {k:'ant',t:'Grupos antigos',i:'48 grupos. Comunicação massiva: 4 mensagens e 1 enquete hoje (até 22h), 10 mensagens e 1 enquete amanhã. Sempre convite com o link da página. Sem troca de nome.',L:AN}
+];
+const API=[
+ ['api-01','07:57','É hoje','HOJE · 19H30','A holding familiar acabou em 2026.','O que você vai fazer em 2027?',`Olá, {{1}}. Aqui é o Prof. Marcio Carvalho de Sá.\n\nAviso da sua inscrição: o encontro *A holding familiar acabou em 2026. O que você vai fazer em 2027?* é hoje, 15/12, às 19h30 (horário de Brasília), no Zoom.\n\nO encontro não fica gravado. O acesso é pelo botão abaixo.\n\nBotão: Entrar na sala`,'Reservar a noite','Não fica gravada'],
+ ['api-02','18:27','Começa às 19h30','HOJE · 19H30','A sala abre às 19h20.','Entre alguns minutos antes.',`Olá, {{1}}. Aviso da sua inscrição: o encontro de hoje começa às 19h30 (horário de Brasília) e a sala do Zoom abre às 19h20.\n\nPara acessar, toque em *Entrar na sala*.\n\nBotão: Entrar na sala`,'Entrar com tempo','A sala abre 10 minutos antes'],
+ ['api-03','19:33','Ao vivo','AO VIVO AGORA','Começou.','Não fica gravado.',`Olá, {{1}}. Aviso da sua inscrição: o encontro começou agora, às 19h30 (horário de Brasília).\n\nPara acessar, toque em *Entrar na sala*.\n\nBotão: Entrar na sala`,'Puxar quem esqueceu','Começou e não fica gravada']
+];
+const EM=[
+ ['email-01','07:57','Hoje, 19h30: a holding familiar acabou em 2026',`Bom dia. Hoje, às 19h30 (horário de Brasília), eu faço um encontro ao vivo e gratuito no Zoom: "A holding familiar acabou em 2026. O que você vai fazer em 2027?".\n\nEm outubro o STF decidiu uma coisa sobre holding que quase ninguém entendeu, e o seu cliente com patrimônio vai perguntar sobre isso. Hoje eu mostro o que mudou, o que sai do patrimônio de uma família num inventário e quem é o primeiro cliente em 2027. São cerca de 50 minutos, e o encontro não fica gravado.\n\n[Botão: Entrar na sala]\n\nProf. Marcio Carvalho de Sá`,'Reservar a noite','O cliente vai perguntar'],
+ ['email-02','18:27','Começa às 19h30 (a sala abre às 19h20)',`O encontro começa às 19h30 e a sala do Zoom abre às 19h20. Entre alguns minutos antes para conferir o áudio, porque o começo é a base de tudo o que eu vou mostrar.\n\n[Botão: Entrar na sala]\n\nProf. Marcio`,'Entrar com tempo','O começo é a base'],
+ ['email-03','19:33','Estamos ao vivo agora',`Começamos. Ainda dá tempo de entrar, e o encontro não fica gravado.\n\n[Botão: Entrar na sala]\n\nProf. Marcio`,'Puxar quem esqueceu','Não fica gravada']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>');
+const rv=id=>`<div class="rv" data-id="${id}"><button data-s="aprovado">Aprovado</button><button data-s="reprovado">Reprovado</button><button data-s="ajuste">Ajuste</button><span class="st"></span></div>`;
+const why=(p,m,a)=>`<div class="why"><b>Propósito:</b> ${esc(p)} · <b>Motivo:</b> ${esc(m)}${a?` · <b>Ação:</b> ${esc(a)}`:''}</div>`;
+const gifh=k=>`<div class="art">${G[k].h}</div>`;
+let cur=0;
+const tabs=document.getElementById('tabs');
+tabs.innerHTML=GR.map((g,i)=>`<button role="tab" id="tab-${g.k}" aria-selected="${i==0}">${esc(g.t)}</button>`).join('');
+function chat(){
+ const g=GR[cur];document.getElementById('gi').textContent=g.i;let dia='',o='';
+ g.L.forEach(r=>{if(r.d!=dia){dia=r.d;o+=`<div class="day">${dia=='14/12'?'Hoje, 14/12':'Terça, 15/12'}</div>`}
+  if(r.tipo=='nome')o+=`<div class="sys">${r.h} · Prof. Marcio mudou o nome do grupo para "${esc(r.t)}"${why(r.p,r.m,'')}${rv(r.id)}</div>`;
+  else if(r.tipo=='poll')o+=`<div class="bub poll"><div class="pl">📊 ENQUETE</div><div class="pq">${esc(r.t)}</div>${r.ops.map(x=>`<div class="po">${esc(x)}</div>`).join('')}<div class="pl">Selecione uma opção</div><div class="hr">${r.h}</div>${why(r.p,r.m,r.a)}${rv(r.id)}</div>`;
+  else o+=`<div class="bub">${r.ht?'<span class="tag" style="margin:4px 6px 8px;display:inline-block">SÓ NOS GRUPOS DO HT</span>':''}${gifh(r.g)}<div class="tx">${fmt(r.t)}</div><div class="hr">${r.h} · GIF: ${esc(G[r.g].n)}</div>${why(r.p,r.m,r.a)}${rv(r.id)}</div>`});
+ document.getElementById('chat').innerHTML=o;paint();
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=[...tabs.children].indexOf(b);[...tabs.children].forEach((x,i)=>x.setAttribute('aria-selected',i==cur));chat()});
+document.getElementById('apig').innerHTML=API.map(a=>`<div class="card"><h3><span class="tag">${a[1]}</span>${esc(a[2])}</h3><div class="art api" style="margin-top:12px"><img class="foto" src="marcio.png" alt="Prof. Marcio"><div class="k">${a[3]}</div><div class="t">${esc(a[4])}</div><div class="d">${esc(a[5])}</div><div class="bt">ENTRAR NA SALA</div><div class="ft"><span>PROF. MARCIO · ZOOM</span><span>15/12</span></div></div><div class="msg">${fmt(a[6])}</div>${why(a[7],a[8],'Tocar em Entrar na sala')}${rv(a[0])}</div>`).join('');
+document.getElementById('emg').innerHTML=EM.map(e=>`<div class="card"><h3><span class="tag">${e[1]}</span>${esc(e[2])}</h3><div class="msg">${fmt(e[3])}</div>${why(e[4],e[5],'Clicar em Entrar na sala')}${rv(e[0])}</div>`).join('');
+// revisão guardada (db)
+const R={};let db=null;
+function paint(){
+ document.querySelectorAll('.rv').forEach(el=>{const r=R[el.dataset.id]||{};el.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.s==r.s));
+  let ta=el.querySelector('textarea');if(r.s=='ajuste'||r.s=='reprovado'){if(!ta){ta=document.createElement('textarea');ta.placeholder='O que mudar?';el.insertBefore(ta,el.querySelector('.st'));ta.addEventListener('change',()=>salva(el.dataset.id,{s:(R[el.dataset.id]||{}).s,n:ta.value}))}if(document.activeElement!==ta)ta.value=r.n||''}else if(ta)ta.remove();
+  el.querySelector('.st').textContent=db?(r.s?'salvo':''):'abrindo…'});
+ const tot=[...new Set([...document.querySelectorAll('.rv')].map(e=>e.dataset.id))];
+ const all=new Set([...AT,...AN].map(x=>x.id)).size+API.length+EM.length,ap=Object.values(R).filter(x=>x.s=='aprovado').length;
+ document.getElementById('cnt').textContent=`${ap} de ${all} aprovadas`;
+}
+async function salva(id,v){R[id]={...(R[id]||{}),...v};paint();if(!db)return;try{await db.doc('revisao/'+id).set({s:R[id].s||'',n:R[id].n||'',em:new Date().toISOString()})}catch(e){document.querySelectorAll(`.rv[data-id="${id}"] .st`).forEach(x=>x.textContent='não salvou')}}
+document.addEventListener('click',e=>{const b=e.target.closest('.rv button');if(!b)return;const id=b.closest('.rv').dataset.id;salva(id,{s:(R[id]||{}).s==b.dataset.s?'':b.dataset.s})});
+chat();
+(async()=>{try{if(!window.claude)return;db=await claude.use('db');if(!db){paint();return}db.collection('revisao').onSnapshot(s=>{s.docs.forEach(d=>{R[d.id]=d.data()});paint()})}catch(e){}})();
+setInterval(()=>{document.querySelectorAll('[data-relo]').forEach(el=>{const m=el.textContent.match(/(\d+):(\d+):(\d+)/);if(!m)return;let s=+m[1]*3600+ +m[2]*60+ +m[3];s=s>0?s-1:10859;el.textContent='faltam '+[Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,'0')).join(':')})},1000);
+}
+</script>
+</body>
+</html>
