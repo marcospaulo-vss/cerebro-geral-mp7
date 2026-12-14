@@ -1,0 +1,147 @@
+"""tipo: script · atualizado: 2026-12-14
+Aba Ativação do HT34 no sistema (pedido do Marcos Paulo, 14/12: "dashboard de quem comprou, fez ou não o check-in, entrou ou não no grupo,
+preencheu ou não o link do sócio, com o fluxo ativo e os disparos, atualizando sozinho").
+Fluxo "[holding-total-2026-12] PAINEL · ativação", a cada 10 minutos, só leitura nas ferramentas:
+- planilha "Controle de ativação · HT34" (13ZFdEXr…): Compradores HT 34, Ativação Sócios HT 34, [BASE] Vendas Aprovadas (compra fora do CONFIG) e [BASE] Obvio;
+- planilha de MENSAGERIA, aba API linhas 26 a 35: as rodadas da ativação recorrente (api-ativ-01 a 10);
+- log da Infobip por bulk (ht34-api-ativ-NN), guardado por messageId (o log some em 48 h); cliques do Switchy dos dois botões;
+- tabelas do n8n: vídeo de onboarding (ht34_onb_enviados), toques em "Já fiz" (ht34_onb_cliques), lembrete de check-in do AC (ht34_rec_enviados).
+Grava a chave ativ34 na ht34_painel (só contagens, nenhum nome ou telefone) e a aba ATIVAÇÃO da planilha de MENSAGERIA.
+Uso: python3 -I sobe_ativacao.py"""
+import json, os, sys, urllib.request, urllib.error
+sys.dont_write_bytecode = True
+K = open(os.path.expanduser('~/.config/n8n/api_key')).read().strip(); N = 'https://n8n.grupoparticipa.app.br/api/v1'
+PONTE = open(os.path.expanduser('~/.config/planilha/ponte')).read().split()[0]
+MENS, ATIV = '1jtElVFHOIDKNQd61W5gfWPo4u71CXdzlLI0F_pJfwho', '13ZFdEXrUpvEUQkHMZUNthyY6ACcj09Q-D9UDA3EYb0g'
+FLUXO = '[holding-total-2026-12] PAINEL · ativação'
+T = {'painel': 'B7zmhvoUBbLXlacL', 'rec': 'UGU8YOmF2WmMd4gn', 'onb': 'pYB3CP5J6osJGZFp', 'cli': 'C8TQVlPh8tpJI6Zt'}
+IB = {'httpHeaderAuth': {'id': 'i5lX6ZNnCHVFmhTb', 'name': 'Infobip'}}
+SW = {'httpHeaderAuth': {'id': 'bx2CVtR8WT2xeclF', 'name': 'Switchy API (Api-Authorization)'}}
+PC = {'httpCustomAuth': {'id': 'xvWcVinCLH1kvvKn', 'name': 'Ponte planilhas'}}
+SLUGS = ['ht34-fazer-check-in-ap', 'ht34-entrar-no-grupo-ap']
+
+def api(m, c, b=None):
+    r = urllib.request.Request(N + c, data=json.dumps(b).encode() if b is not None else None, method=m, headers={'X-N8N-API-KEY': K, 'Content-Type': 'application/json'})
+    try:
+        with urllib.request.urlopen(r, timeout=60) as x:
+            t = x.read(); return json.loads(t) if t else {}
+    except urllib.error.HTTPError as e: print(m, c, e.code, e.read().decode()[:500]); raise
+
+def no(i, nome, tipo, v, p, **k): return {'id': f'00000000-0000-4000-9348-{i:012d}', 'name': nome, 'type': 'n8n-nodes-base.' + tipo, 'typeVersion': v, 'position': [220 * i, 0], 'parameters': p, **k}
+def tab(i, nome, t): return no(i, nome, 'dataTable', 1.1, {'resource': 'row', 'operation': 'get', 'dataTableId': {'__rl': True, 'mode': 'id', 'value': t}, 'returnAll': True}, alwaysOutputData=True, executeOnce=True)
+def ler(i, nome, sid, faixa): return no(i, nome, 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True, 'specifyBody': 'json',
+    'jsonBody': json.dumps({'op': 'ler', 'id': sid, 'intervalo': faixa}), 'options': {'timeout': 120000}}, credentials=PC, executeOnce=True, onError='continueRegularOutput')
+NEVER = {'timeout': 30000, 'response': {'response': {'neverError': True, 'fullResponse': True}}}
+
+BULKS = r"""
+const j = $('Disparos').first().json, L = j.ok ? (j.r || []) : [];
+const b = L.map((r) => String(r[21] || '')).filter((x) => x.startsWith('ht34-api-ativ-'));
+return (b.length ? b : ['ht34-api-ativ-00']).map((x) => ({ json: { bulk: x } }));
+"""
+
+SOMA = r"""
+const R = (n) => { try { const j = $(n).first().json; return j.ok ? (j.r || []) : null; } catch (e) { return null; } };
+const S = $getWorkflowStaticData('global'); S.log = S.log || {}; S.hist = (S.hist || []).filter((p) => p.c < 900);
+const sim = (v) => /^sim$/i.test(String(v || '').trim());
+// 1) compradores (planilha da equipe): só contagens
+const tem = (r, ...i) => i.some((k) => String(r[k] || '').trim());  // linhas vazias vêm com FALSE na caixa de seleção
+const C = (R('Compradores') || []).filter((r) => tem(r, 1, 3, 5) && !sim(r[7]));
+const ids = new Set(C.map((r) => String(r[5] || '').trim()));
+const ob = new Set((R('Obvio') || []).map((r) => String(r[2] || '').trim().toLowerCase()));
+const P = C.map((r) => ({ g: sim(r[9]), k: sim(r[14]), s: !!String(r[16] || '').trim(), d: String(r[0] || '').slice(0, 10) }));
+for (const r of (R('Vendas') || [])) {   // compra que a planilha não conta (oferta fora do CONFIG)
+  if (!tem(r, 1, 3, 23) || ids.has(String(r[23] || '').trim()) || r[17] !== 'APPROVED' || sim(r[27])) continue;
+  P.push({ g: sim(r[31]), k: ob.has(String(r[3] || '').trim().toLowerCase()), s: false, d: String(r[0] || '').slice(0, 10) });
+}
+const n = (f) => P.filter(f).length;
+const comp = { total: P.length, checkin: n((x) => x.k), grupo: n((x) => x.g), socio: n((x) => x.s), ativados: n((x) => x.k && x.g),
+  nada: n((x) => !x.k && !x.g), soGrupo: n((x) => x.k && !x.g), soCheckin: n((x) => !x.k && x.g) };
+const porDia = {}; for (const x of P) { const k = x.d.split('/').reverse().join('-'); if (!k) continue; porDia[k] = porDia[k] || [0, 0]; porDia[k][0]++; if (x.k && x.g) porDia[k][1]++; }
+const SO = (R('Socios') || []).filter((r) => tem(r, 0, 4, 7));
+const soc = { total: SO.length, grupo: SO.filter((r) => sim(r[11])).length, checkin: SO.filter((r) => sim(r[12])).length, ativados: SO.filter((r) => sim(r[11]) && sim(r[12])).length };
+// 2) disparos da ativação recorrente (aba API, linhas 26 a 35) + log da Infobip guardado por messageId
+for (const it of $('Log da Infobip').all()) for (const x of ((it.json.body || {}).results || [])) {
+  if (!x.messageId) continue; S.log[x.messageId] = { b: x.bulkId || '', g: (x.status || {}).groupName || '?', p: parseFloat((x.price || {}).pricePerMessage || 0) || 0 }; }
+const porBulk = {}; for (const v of Object.values(S.log)) { if (!v.b) continue; const o = porBulk[v.b] = porBulk[v.b] || { ent: 0, fal: 0, pen: 0, custo: 0 };
+  if (['DELIVERED', 'SEEN'].includes(v.g)) o.ent++; else if (v.g === 'PENDING') o.pen++; else o.fal++; o.custo += v.p; }
+const cli = {}; for (const l of ((($('Cliques do Switchy').first().json.body || {}).data || {}).links || [])) cli[l.id] = l.clicks;
+const disp = (R('Disparos') || []).filter((r) => String(r[20] || '').startsWith('api-ativ')).map((r) => {
+  const pb = String(r[3] || '').includes('check-in') ? 'CHECK-IN' : 'GRUPO', bl = String(r[21] || ''), lb = porBulk[bl] || {};
+  const env = parseInt(String(r[8] || '').replace(/\D/g, '')) || 0;
+  return { cod: r[20], data: r[1], hora: r[2], pub: pb, status: r[7] || '', env, ent: bl ? (lb.ent || 0) : null, fal: bl ? (lb.fal || 0) : null,
+    custo: bl && lb.custo ? Math.round(lb.custo * 100) / 100 : (env ? Math.round(env * 8) / 100 : 0) };
+});
+// 3) fluxos automáticos (tabelas do n8n)
+const onb = $('Onboarding').all().map((r) => r.json).filter((r) => r.origem !== 'teste 1203' && r.status === 'aceito').length;
+const jaFiz = $('Ja fiz').all().length;
+const lemb = $('Lembrete').all().map((r) => r.json).filter((r) => r.evento === 'checkin' && !String(r.chave || '').startsWith('teste-')).length;
+const env = (p) => disp.filter((d) => d.pub === p).reduce((s, d) => s + d.env, 0);
+const fluxo = { onb, jaFiz, lemb, recCheckin: env('CHECK-IN'), recGrupo: env('GRUPO'), cliCheckin: cli['__S1__'] ?? null, cliGrupo: cli['__S2__'] ?? null,
+  rodadas: disp.filter((d) => d.status === 'ENVIADO').length, custo: Math.round(disp.reduce((s, d) => s + (d.status === 'ENVIADO' ? d.custo : 0), 0) * 100) / 100 };
+// 4) histórico (um ponto quando muda ou a cada hora)
+const agoraMs = Date.now(), ult = S.hist[S.hist.length - 1];
+const ponto = { t: agoraMs, c: comp.total, k: comp.checkin, g: comp.grupo, a: comp.ativados, s: comp.socio };
+if (!ult || ['c', 'k', 'g', 'a', 's'].some((x) => ult[x] !== ponto[x]) || agoraMs - ult.t > 3600e3) S.hist.push(ponto);
+S.hist = S.hist.slice(-600);
+const agora = new Date(agoraMs - 3 * 3600e3).toISOString().replace('T', ' ').slice(0, 16);
+const valor = { agora, comp, soc, disp, fluxo, porDia, hist: S.hist };
+// 5) aba ATIVAÇÃO da planilha de MENSAGERIA (dashboard em texto)
+const pc = (a, b) => b ? Math.round(100 * a / b) + '%' : '—';
+const linhas = [
+  ['ATIVAÇÃO · HT34 · atualiza sozinho a cada 10 min (fluxo PAINEL · ativação; fonte: planilha de ativação da equipe)', '', '', ''],
+  ['Atualizado em', agora.split(' ')[0].split('-').reverse().join('/') + ' ' + agora.split(' ')[1], '', ''],
+  ['', '', '', ''], ['COMPRADORES', 'Pessoas', '% dos compradores', ''],
+  ['Compraram', comp.total, '100%', ''], ['Fizeram o check-in no Óbvio', comp.checkin, pc(comp.checkin, comp.total), ''],
+  ['Não fizeram o check-in', comp.total - comp.checkin, pc(comp.total - comp.checkin, comp.total), ''],
+  ['Entraram no grupo', comp.grupo, pc(comp.grupo, comp.total), ''], ['Não entraram no grupo', comp.total - comp.grupo, pc(comp.total - comp.grupo, comp.total), ''],
+  ['Preencheram o link do sócio', comp.socio, pc(comp.socio, comp.total), ''], ['Não preencheram o link do sócio', comp.total - comp.socio, pc(comp.total - comp.socio, comp.total), ''],
+  ['Ativados (grupo + check-in)', comp.ativados, pc(comp.ativados, comp.total), ''],
+  ['Falta tudo (sem grupo e sem check-in)', comp.nada, pc(comp.nada, comp.total), ''], ['Falta só o grupo', comp.soGrupo, pc(comp.soGrupo, comp.total), ''],
+  ['Falta só o check-in', comp.soCheckin, pc(comp.soCheckin, comp.total), ''],
+  ['', '', '', ''], ['SÓCIOS INDICADOS', 'Pessoas', '% dos sócios', ''],
+  ['Sócios indicados', soc.total, '100%', ''], ['Entraram no grupo', soc.grupo, pc(soc.grupo, soc.total), ''], ['Fizeram o check-in', soc.checkin, pc(soc.checkin, soc.total), ''],
+  ['Ativados', soc.ativados, pc(soc.ativados, soc.total), ''],
+  ['', '', '', ''], ['FLUXOS AUTOMÁTICOS', 'Envios', 'Resultado', ''],
+  ['Vídeo de onboarding (na compra)', onb, jaFiz + ' tocaram em Já fiz', ''], ['Lembrete do check-in (AC, 24 h depois)', lemb, '', ''],
+  ['Ativação recorrente · check-in', fluxo.recCheckin, (fluxo.cliCheckin ?? '—') + ' cliques', ''], ['Ativação recorrente · grupo', fluxo.recGrupo, (fluxo.cliGrupo ?? '—') + ' cliques', ''],
+  ['', '', '', ''], ['DISPAROS DA ATIVAÇÃO', 'Status', 'Enviados / entregues / falhas', 'Custo (R$)'],
+  ...disp.map((d) => [d.cod + ' · ' + d.pub + ' · ' + d.data + ' ' + d.hora, d.status, d.env + ' / ' + (d.ent ?? '—') + ' / ' + (d.fal ?? '—'), String(d.custo).replace('.', ',')]),
+];
+while (linhas.length < 45) linhas.push(['', '', '', '']);
+return [{ json: { chave: 'ativ34', valor: JSON.stringify(valor), quando: String(agoraMs), planilha: { op: 'gravar', id: '__MENS__', intervalo: "'ATIVAÇÃO'!A1:D45", valores: linhas.slice(0, 45) } } }];
+""".replace('__S1__', SLUGS[0]).replace('__S2__', SLUGS[1]).replace('__MENS__', MENS)
+
+QL = '{links(where:{id:{_in:%s}}){id clicks}}' % json.dumps(SLUGS)
+sch = [{'id': k, 'displayName': k, 'required': False, 'defaultMatch': False, 'display': True, 'type': 'string', 'canBeUsedToMatch': True} for k in ('chave', 'valor', 'quando')]
+nos = [
+    no(0, 'A cada 10 minutos', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '1,11,21,31,41,51 * * * *'}]}}),
+    ler(1, 'Compradores', ATIV, "'Compradores HT 34'!A2:S2000"), ler(2, 'Socios', ATIV, "'Ativação Sócios HT 34'!A2:S500"),
+    ler(3, 'Vendas', ATIV, "'[BASE] Vendas Aprovadas'!A2:AH2000"), ler(4, 'Obvio', ATIV, "'[BASE] Obvio'!A2:F3000"),
+    ler(5, 'Disparos', MENS, "'API'!A26:X35"),
+    tab(6, 'Onboarding', T['onb']), tab(7, 'Ja fiz', T['cli']), tab(8, 'Lembrete', T['rec']),
+    no(9, 'Bulks', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': BULKS}),
+    no(10, 'Log da Infobip', 'httpRequest', 4.2, {'method': 'GET', 'url': "=https://8k6q23.api-us.infobip.com/whatsapp/2/logs?bulkId={{ $json.bulk }}&limit=1000",
+        'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'options': NEVER}, credentials=IB, onError='continueRegularOutput'),
+    no(11, 'Cliques do Switchy', 'httpRequest', 4.2, {'method': 'POST', 'url': 'https://graphql.switchy.io/v1/graphql', 'authentication': 'genericCredentialType',
+        'genericAuthType': 'httpHeaderAuth', 'sendBody': True, 'specifyBody': 'json', 'jsonBody': json.dumps({'query': QL}), 'options': NEVER},
+        credentials=SW, executeOnce=True, onError='continueRegularOutput'),
+    no(12, 'Somar', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': SOMA}),
+    no(13, 'Guardar no painel', 'dataTable', 1.1, {'resource': 'row', 'operation': 'upsert', 'dataTableId': {'__rl': True, 'mode': 'id', 'value': T['painel']}, 'matchType': 'allConditions',
+        'filters': {'conditions': [{'keyName': 'chave', 'condition': 'eq', 'keyValue': '={{ $json.chave }}'}]},
+        'columns': {'mappingMode': 'defineBelow', 'value': {k: '={{ $json.%s }}' % k for k in ('chave', 'valor', 'quando')}, 'matchingColumns': [], 'schema': sch}, 'options': {}}),
+    no(14, 'Gravar na planilha', 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True,
+        'specifyBody': 'json', 'jsonBody': "={{ JSON.stringify($('Somar').first().json.planilha) }}", 'options': {'timeout': 120000}}, credentials=PC, executeOnce=True, onError='continueRegularOutput'),
+]
+L = lambda b: [[{'node': b, 'type': 'main', 'index': 0}]]
+ordem = [x['name'] for x in nos]
+con = {a: {'main': L(b)} for a, b in zip(ordem, ordem[1:])}
+S = {'executionOrder': 'v1', 'timezone': 'America/Sao_Paulo', 'saveDataSuccessExecution': 'none', 'saveExecutionProgress': False}
+if __name__ == '__main__':
+    ja = {x['name']: x['id'] for x in api('GET', '/workflows?limit=250')['data']}
+    bd = {'name': FLUXO, 'nodes': nos, 'connections': con, 'settings': S}
+    if FLUXO in ja:
+        at = api('GET', '/workflows/' + ja[FLUXO])
+        if at.get('staticData'): bd['staticData'] = at['staticData']
+        r = api('PUT', '/workflows/' + ja[FLUXO], bd)
+    else: r = api('POST', '/workflows', bd)
+    api('POST', f"/workflows/{r['id']}/activate"); print('ativo', r['id'], FLUXO)
