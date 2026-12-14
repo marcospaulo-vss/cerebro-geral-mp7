@@ -1,4 +1,4 @@
-"""tipo: script · atualizado: 2026-12-07
+"""tipo: script · atualizado: 2026-12-14
 Imagens das 6 mensagens de recuperação e check-in do HT34 (cabeçalho do template). Tom de aviso, sem preço nem data.
 Uso: python3 -I gera.py   (gera ../../artes/ht34_rec_*.jpg com o Chrome headless)"""
 import os, subprocess
@@ -10,7 +10,9 @@ P = [('carrinho', 'AVISO DA SUA INSCRIÇÃO', 'Seu pagamento', 'está pendente',
      ('pix', 'AVISO DO SEU PEDIDO', 'Seu código Pix', 'venceu', '#e0401c', 'PIX VENCIDO'),
      ('cartao', 'AVISO DO SEU PEDIDO', 'Seu cartão', 'não foi aprovado', '#e0401c', 'PAGAMENTO NÃO APROVADO'),
      ('cancelada', 'AVISO DO SEU PEDIDO', 'Seu pedido', 'foi cancelado', '#e0401c', 'PEDIDO CANCELADO'),
-     ('checkin', 'AVISO DA SUA INSCRIÇÃO', 'Falta o seu', 'check-in', '#3bb273', 'INSCRIÇÃO CONFIRMADA')]
+     ('checkin', 'AVISO DA SUA INSCRIÇÃO', 'Falta o seu', 'check-in', '#3bb273', 'INSCRIÇÃO CONFIRMADA'),
+     # 14/12: ativação recorrente (pedido do Marcos Paulo): quem comprou e não entrou no grupo dos participantes
+     ('grupo', 'AVISO DA SUA INSCRIÇÃO', 'Falta entrar', 'no grupo', '#3bb273', 'INSCRIÇÃO CONFIRMADA')]
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1080px;font-family:Montserrat,sans-serif;color:#f4efe6;overflow:hidden;position:relative;
 background:radial-gradient(circle at 88% 10%,#8a4a14 0%,#3a2212 30%,#141210 62%,#0d0c0b 100%)}
@@ -25,7 +27,9 @@ background:radial-gradient(circle at 88% 10%,#8a4a14 0%,#3a2212 30%,#141210 62%,
 .ev{position:absolute;left:72px;bottom:150px;font-weight:900;font-size:44px;line-height:1.05}
 .by{position:absolute;left:72px;bottom:100px;font-weight:500;font-size:28px;color:#d9d2c6}.by b{color:#fff;font-weight:800}
 .bar{position:absolute;left:72px;bottom:268px;width:120px;height:6px;background:#f2840c;border-radius:3px}"""
+SO = __import__('sys').argv[1:]
 for nome, tag, l1, l2, cor, selo in P:
+    if SO and nome not in SO: continue
     h = f"""<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800;900&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="ph"></div><div class="col"><div class="tag">{tag}</div><div class="t">{l1}<b>{l2}</b></div>
 <div class="selo" style="--c:{cor}"><i></i>{selo}</div></div><div class="bar"></div><div class="ev">IMERSÃO<br>HOLDING TOTAL</div><div class="by">com o <b>Prof. Marcio</b></div></body></html>"""

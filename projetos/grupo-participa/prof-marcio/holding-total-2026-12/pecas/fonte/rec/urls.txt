@@ -4,3 +4,4 @@ pix https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe
 cartao https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/2bb6283f-a86a-4940-83b6-5e6d2cdb9fc8/ht34_rec_cartao.jpg
 cancelada https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f247722d-ab9b-44ba-8f06-7daaccac6d69/ht34_rec_cancelada.jpg
 checkin https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/3528b28c-4869-418d-bddd-77b1948fba15/ht34_rec_checkin.jpg
+grupo https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/5ba04a94-da5f-4deb-8ca2-8f4be5f6f0e3/ht34_rec_grupo.jpg
