@@ -1,6 +1,6 @@
 ---
 tipo: metodo
-atualizado: 2026-12-02
+atualizado: 2026-12-14
 ---
 
 # Automações do ActiveCampaign que se repetem a cada evento pago
@@ -10,7 +10,7 @@ Modelo montado no Holding Total (HT34, 30/11/2026) para valer em todo evento com
 ## As três camadas
 
 1. **Hotmart (fixa, ninguém mexe).** A integração põe a pessoa na lista do produto (HT: `Holding Total`, 403) e põe uma tag de evento: `[HT] Compra Aprovada`, `[HT] Abandono de Carrinho`, `[HT] Aguardando Pagamento`, `[HT] Compra Cancelada`, `[HT] Compra Reembolsada`, `[HT] Chargeback`, `[Recup] PIX Expirado`, `[Recup] Cancelado Cartão`, `[Recup] Aguardando Pgto`. No HT, ela também põe a tag da edição (`Holding Total Dez/26`). Essa lista e essas tags não mudam.
-2. **Automações permanentes.** Cada uma dispara por uma tag da camada 1 e o gatilho nunca muda. Nome: `[PRODUTO] Etapa · o que faz · EDIÇÃO` (ex.: `[HT] PIX Expirado · HT34`).
+2. **Automações permanentes.** Cada uma dispara por uma tag da camada 1 e o gatilho nunca muda. Nome no padrão abaixo (desde 14/12/2026): `[Produto] - Etapa`, sem a edição no nome.
 3. **O que muda por edição** (o checklist abaixo).
 
 ## Mapa (HT)
@@ -32,7 +32,7 @@ O webhook da API dispara pela lista, onde também entra quem não comprou. Por i
 
 ## Checklist a cada edição
 
-1. Nome de cada automação com a edição nova (`· HT34` → `· HT35`).
+1. O nome não muda mais por edição (padrão de 14/12). A edição fica na tag e na lista da Compra Aprovada.
 2. Datas, horário e prazo de inscrição no texto dos e-mails. Procurar datas antigas em todos (no HT34 estavam as de julho no PIX e no Cartão).
 3. Link do checkout: confira se a oferta ainda existe. Os e-mails de recuperação podem ter uma oferta própria, com o mesmo preço da página, para separar as vendas da recuperação (no HT, `jqigl9li`); não unifique com a da página. Use também o `sck` no link para saber de qual e-mail veio.
 4. Link do grupo dos compradores.
@@ -50,3 +50,74 @@ O webhook da API dispara pela lista, onde também entra quem não comprou. Por i
   - Ligar ou desligar: o `PUT status` responde, mas o status não muda.
   - Esses três se fazem no editor.
 - Antes de mudar, guarde o HTML e os passos de antes para poder desfazer.
+
+## Padrão de nome e inventário por produto (14/12/2026)
+
+Pedido do Marcos Paulo: as automações de compra de cada produto vendido sempre ficam no AC, prontas, para a casa nunca ficar no escuro e ter a métrica do ano (quantos entraram em cada etapa). Não se criam por projeto.
+
+- Nome: `[Produto] - Etapa`, produto por extenso: `[Holding Total] - Compra Aprovada`, `[Sessão de Viabilidade] - Abandono de Carrinho`.
+- Produtos: Holding Total, Holding Masters, Sessão de Viabilidade, Encontro THB, Encontro THB Online, Acelera Holding, Aurum (era `[AR]`).
+- Etapas, nesta ordem: Pop-up Pré Checkout, Abandono de Carrinho, Boleto/Pix Gerado, Aguardando Pagamento, Pix Expirado, Cartão Recusado, Compra Aprovada, Compra Cancelada, Compra Reembolsada (inclui chargeback), Compra Reclamada, Oferta Direta. Variação de oferta vai entre parênteses: `Compra Aprovada (oferta 0ulco7sq)`.
+- O gatilho é a tag da Hotmart do produto (`[HT] Compra Aprovada`, `[SV] Abandono de Carrinho`...). As tags não mudaram, só o nome da automação.
+
+| ID | Nome atual | Ligada | Entradas | Nome antigo |
+|---|---|---|---|---|
+| 609 | [Acelera Holding] - Abandono de Carrinho | sim | 1590 | [AH] Abandono de Carrinho |
+| 607 | [Acelera Holding] - Aguardando Pagamento | sim | 94 | [AH] Aguardando Pagamento |
+| 608 | [Acelera Holding] - Boleto/Pix Gerado | sim | 0 | [AH] Boleto Emitido |
+| 606 | [Acelera Holding] - Compra Aprovada | sim | 511 | [AH] Compra Aprovada |
+| 330 | [Aurum] - Abandono de Carrinho | não | 242 | [AR] Carrinho Abandonado |
+| 331 | [Aurum] - Aguardando Pagamento | não | 187 | [AR] Aguardando Pagamento |
+| 325 | [Aurum] - Compra Aprovada | não | 454 | [AR] Compra Aprovada |
+| 326 | [Aurum] - Compra Cancelada | não | 194 | [AR] Compra Cancelada |
+| 328 | [Aurum] - Compra Reembolsada | não | 8 | [AR] Compra Reembolsada |
+| 329 | [Aurum] - Oferta Direta | não | 813 | [AR] Oferta Direta |
+| 327 | [Aurum] - Pop-up Pré Checkout | não | 775 | [AR] Pop-up Pré Checkout |
+| 497 | [Aurum] - Sinal (oferta wf8gcs9f) | não | 38 | [AR] SINAL (off=wf8gcs9f) |
+| 600 | [Encontro THB Online] - Compra Aprovada | não | 131 | [ETHB-ONLINE] Compra Aprovada |
+| 357 | [Encontro THB] - Abandono de Carrinho | sim | 253 | [ETHB] Abandonado de Carrinho |
+| 358 | [Encontro THB] - Aguardando Pagamento | não | 419 | [ETHB] Aguardando Pagamento |
+| 354 | [Encontro THB] - Compra Aprovada | não | 1707 | [ETHB] Compra Aprovada |
+| 355 | [Encontro THB] - Compra Cancelada | não | 0 | [ETHB] Compra Cancelada |
+| 359 | [Encontro THB] - Compra Reembolsada | sim | 107 | [ETHB] Compra Reembolsada |
+| 356 | [Encontro THB] - Pop-up Pré Checkout | não | 1495 | [ETHB]  Pop-up Pré Checkout |
+| 316 | [Holding Masters] - Abandono de Carrinho | sim | 1601 | [HM] Abandono de Carrinho |
+| 317 | [Holding Masters] - Aguardando Pagamento | sim | 1052 | [HM] Aguardando Pagamento |
+| 404 | [Holding Masters] - Boleto/Pix Gerado | sim | 279 | [HM] Boleto Gerado |
+| 310 | [Holding Masters] - Compra Aprovada | sim | 4500 | [HM] Compra Aprovada |
+| 452 | [Holding Masters] - Compra Aprovada (oferta 0ulco7sq) | não | 14 | [HM] Compra Aprovada - Oferta 0ulco7sq |
+| 500 | [Holding Masters] - Compra Aprovada (oferta hgph3cfh) | sim | 4 | [HM] Compra Aprovada - Oferta hgph3cfh |
+| 453 | [Holding Masters] - Compra Aprovada (oferta pfkbv0ok) | não | 13 | [HM] Compra Aprovada - Oferta pfkbv0ok |
+| 312 | [Holding Masters] - Compra Cancelada | sim | 1334 | [HM] Compra Cancelada |
+| 314 | [Holding Masters] - Compra Reembolsada | não | 70 | [HM] Compra Reembolsada |
+| 315 | [Holding Masters] - Oferta Direta | não | 1051 | [HM] Oferta Direta |
+| 313 | [Holding Masters] - Pop-up Pré Checkout | não | 3878 | [HM] Pop-up Pré Checkout |
+| 305 | [Holding Total] - Abandono de Carrinho | sim | 4535 | [HT] Abandono de Carrinho · HT34 |
+| 306 | [Holding Total] - Aguardando Pagamento | sim | 122 | [HT] Aguardando Pagamento · HT34 |
+| 567 | [Holding Total] - Cartão Recusado | sim | 613 | [HT] Cartão Recusado · HT34 |
+| 303 | [Holding Total] - Compra Aprovada | sim | 8386 | [HT] Compra Aprovada · HT34 |
+| 361 | [Holding Total] - Compra Aprovada VIP | não | 711 | [HT] Compra VIP |
+| 304 | [Holding Total] - Compra Cancelada | sim | 569 | [HT] Compra Cancelada · HT34 |
+| 392 | [Holding Total] - Compra Reclamada | não | 174 | [HT] Compra Reclamada |
+| 308 | [Holding Total] - Compra Reembolsada | não | 531 | [HT] Compra Reembolsada |
+| 309 | [Holding Total] - Oferta Direta | não | 344683 | [HT] Oferta Direta |
+| 566 | [Holding Total] - Pix Expirado | sim | 90 | [HT] PIX Expirado · HT34 |
+| 307 | [Holding Total] - Pop-up Pré Checkout | não | 16366 | [HT] Pop-up Pré Checkout |
+| 351 | [Sessão de Viabilidade] - Abandono de Carrinho | sim | 697 | [SV] Abandono de Carrinho |
+| 352 | [Sessão de Viabilidade] - Aguardando Pagamento | sim | 67 | [SV] Aguardando Pagamento |
+| 423 | [Sessão de Viabilidade] - Boleto/Pix Gerado | sim | 58 | [SV] Boleto e/ou Pix Gerado |
+| 346 | [Sessão de Viabilidade] - Compra Aprovada | sim | 352 | [SV] Compra Aprovada |
+| 347 | [Sessão de Viabilidade] - Compra Cancelada | sim | 79 | [SV] Compra Cancelada |
+| 349 | [Sessão de Viabilidade] - Compra Reembolsada | não | 54 | [Sessão de Viabilidade] - Compra Reembolsada |
+| 350 | [Sessão de Viabilidade] - Oferta Direta | não | 0 | [SV] Oferta Direta |
+| 348 | [Sessão de Viabilidade] - Pop-up Pré Checkout | sim | 3591 | [SV] Pop-up Pré Checkout |
+| 488 | [Sessão de Viabilidade] - Pop-up Pré Checkout (carta de vendas) | não | 468 | [SV] Pop up pré checkout - Carta de vendas |
+| 601 | [Sessão de Viabilidade] - Pop-up Pré Checkout (recuperação) | não | 0 | [SV] Pré Checkout - Recuperação |
+
+Pontos abertos (14/12):
+
+- Etapas desligadas em produto que vende o ano todo: o AC só conta entradas com a automação ligada. Antes de ligar, revisar o e-mail de cada uma (pode estar com data, link ou oferta antiga).
+- `[Encontro THB] - Compra Aprovada` (354) e `[Encontro THB Online] - Compra Aprovada` (600) disparam pela tag da edição de agosto/26, não por uma tag fixa do produto.
+- `[Holding Masters] - Compra Aprovada (oferta hgph3cfh)` (500) dispara pela tag da oferta 0ulco7sq: nome e gatilho não batem.
+- `[Sessão de Viabilidade] - Oferta Direta` (350) dispara pela tag genérica `Oferta Direta`, sem produto.
+- Fora do padrão ainda: `[PLT]` e `[DMT]` (332–345, nunca usadas, gatilhos sem produto), `[H+]` 537, `[CAC]` 530, `[PDE]` 462, `[EID]/[EDI]` 494–496, `[CTHB]` 467, Clínica, Imersão, `[MP]` e `[SV-PB]`.
