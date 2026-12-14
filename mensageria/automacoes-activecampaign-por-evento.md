@@ -155,3 +155,10 @@ Pontos abertos (14/12):
   3. HT 303: tirar o passo que põe `[HT33] OBVIO`. Fazer de madrugada, porque é a que dá acesso ao comprador.
   4. HM 310: apagar os 2 webhooks do Make.
   5. SV 349 (ligada): 2 e-mails vazios e webhooks `http://`; revisar ou desligar.
+
+### Recuperações liberadas sem o construtor (14/12/2026, 4ª parte)
+
+- A recuperação só dispara quando a tag da etapa entra; quem já tinha a tag (ou estava parado na espera de 1 ano) não recebia de novo.
+- Limpeza única em 14/12 com `automacao/sistema-mensageria/ferramentas/liberar_recuperacoes.py`: em 18 recuperações (HT 304, 305, 306, 566, 567; HM 312, 316, 317, 404; SV 347, 348, 351, 352, 423; ETHB 355 a 358), quem estava com a tag há mais de 7 dias perdeu a tag e saiu da automação. Cerca de 2.200 tags removidas e 308 pessoas tiradas das automações.
+- Daqui para a frente: n8n `ma5FQrjKtQMxuk7b` "[geral] AC · liberar recuperações após 7 dias", todo dia às 4h, faz o mesmo. Teste de 14/12: 226 pessoas com tag recente, nenhuma com mais de 7 dias.
+- Tags de compra e o Acelera ficam de fora. Automação de recuperação nova precisa entrar no nó Etapas (automação e id da tag).
