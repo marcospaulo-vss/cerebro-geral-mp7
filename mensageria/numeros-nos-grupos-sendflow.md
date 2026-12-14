@@ -294,3 +294,10 @@ Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em
 - 16h50: Seminário Grupos Antigos Marcio com 3 levas. 1223 concluído (38 grupos); 1410 e 0541 em 45 dos 97; 2536 em 30 (a 3ª leva dele deu limite do WhatsApp, 429, às 16h15). Parado por hoje para os três.
 - Retomar em 15/12: 1410 e 0541 nos 52 grupos que faltam; 2536 nos 67 (refazer a 3ª leva). Lista dos grupos fora do git (~/.local/share/diag-1412/plan-antigos.json).
 - Vigia de criação até 16h50: nenhum grupo criado.
+
+## 14/12/2026: campanhas renomeadas no padrão `[tag] Evento · função`
+
+- 46 campanhas renomeadas e conferidas uma a uma (nomes antigos guardados fora do git, ~/.local/share/diag-1412/backup-nomes-1412.json). Vigia depois: nenhum grupo criado.
+- Datas conferidas com o calendário do gp-operacoes (`projetos/calendario.md`) e os READMEs dos projetos.
+- Fora, por ordem dele: Aurum, Platina, Diamante, alunos, Clínicas, Prime, THB, SV e ALP.
+- Pendentes: seminario-2026-12 (vira `[sem-07-2026-12]`), holding-total-2026-12 e congresso-thb-2026-12 (salvar pode criar grupo); 4 campanhas sem data certa (duas atm-?? e duas sem-atm-??); LPSG (4) sem data.

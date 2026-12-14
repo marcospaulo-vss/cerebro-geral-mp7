@@ -23,6 +23,7 @@ Cada evento tem **uma tag padrão** no formato `<produto>-<dia>-<ano>-<mês>` (e
 | Disparo de API (Infobip) | `[<tag>] API · <momento> · <base> · v<n>` |
 | Template (Unnichat/Infobip) | `<tag com _>_<momento>_v<n>` (só minúsculas e underscore) |
 | Planilha de mensageria | `[<tag>] MENSAGERIA · <evento> · <data>` |
+| Campanha do SendFlow | `[<tag>] <Evento> · <função ou público>` (ex.: `[sem-atm-27-2026-10] ATM Dra. Elaine · Outubro (ATM 2)`). Grupos de reativação: `[antigos] <origem>`. Testes: `[teste] …`. Alunos (Aurum, Platina, Diamante, Clínicas, Prime, THB) e ALP ficam com o nome que têm |
 
 ## 2. Checklist do setup
 
