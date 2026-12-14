@@ -26,8 +26,9 @@ ABRE = 'Olá, {{1}}. Aqui é o Prof. Marcio Carvalho de Sá.\n\n'
 URLS = dict(l.split() for l in open(os.path.join(B, 'fonte', 'rec', 'urls.txt')) if l.strip())
 
 # público: (template preferido, reserva, slug do Switchy do botão, destino)
-PUB = {'CHECKIN': ('ht34_pos_checkin_img2', 'ht34_pos_checkin_img1', 'ht34-fazer-check-in-ap', 'https://holdingtotal.obv.io/login', 'checkin'),
-       'GRUPO':   ('ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34-entrar-no-grupo-ap', 'https://sndflw.com/i/ht-34', 'grupo')}
+# 14/12 13h2x: pedido dele, imagens sem a foto do Prof. Marcio (artes/ht34_ativ_*.jpg, chaves *_sf em urls.txt)
+PUB = {'CHECKIN': ('ht34_pos_checkin_img2', 'ht34_pos_checkin_img1', 'ht34-fazer-check-in-ap', 'https://holdingtotal.obv.io/login', 'checkin_sf'),
+       'GRUPO':   ('ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34-entrar-no-grupo-ap', 'https://sndflw.com/i/ht-34', 'grupo_sf')}
 TXT_GRUPO = (ABRE + 'Aviso da sua inscrição no Holding Total: a sua entrada no grupo dos participantes ainda está pendente. '
              'É por lá que a equipe envia os avisos e os links de acesso do evento.\n\n'
              'Para entrar, toque em *Entrar no grupo*. Se precisar de ajuda, toque em *Falar com a equipe*.')

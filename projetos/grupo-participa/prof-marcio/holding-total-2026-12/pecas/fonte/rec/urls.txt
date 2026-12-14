@@ -5,3 +5,5 @@ cartao https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaY
 cancelada https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/f247722d-ab9b-44ba-8f06-7daaccac6d69/ht34_rec_cancelada.jpg
 checkin https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/3528b28c-4869-418d-bddd-77b1948fba15/ht34_rec_checkin.jpg
 grupo https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/5ba04a94-da5f-4deb-8ca2-8f4be5f6f0e3/ht34_rec_grupo.jpg
+checkin_sf https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/0b6034fa-e478-4f12-a381-dfefdcdf0955/ht34_ativ_checkin.jpg
+grupo_sf https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/18ae0607-235b-4e3f-8086-936322fb5fe5/ht34_ativ_grupo.jpg

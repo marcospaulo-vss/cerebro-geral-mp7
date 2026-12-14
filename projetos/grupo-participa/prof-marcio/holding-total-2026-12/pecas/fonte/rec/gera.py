@@ -27,14 +27,17 @@ background:radial-gradient(circle at 88% 10%,#8a4a14 0%,#3a2212 30%,#141210 62%,
 .ev{position:absolute;left:72px;bottom:150px;font-weight:900;font-size:44px;line-height:1.05}
 .by{position:absolute;left:72px;bottom:100px;font-weight:500;font-size:28px;color:#d9d2c6}.by b{color:#fff;font-weight:800}
 .bar{position:absolute;left:72px;bottom:268px;width:120px;height:6px;background:#f2840c;border-radius:3px}"""
-SO = __import__('sys').argv[1:]
+SO = [x for x in __import__('sys').argv[1:] if not x.startswith('--')]
+SEMFOTO = '--sem-foto' in __import__('sys').argv  # 14/12, pedido do Marcos Paulo: imagens da ativação sem a foto do Prof. Marcio
+if SEMFOTO: CSS += """.ph{display:none}.col{left:0;right:0;top:250px;width:auto;text-align:center}.t{font-size:112px}
+.ev,.by{left:0;right:0;text-align:center}.bar{left:480px}"""
 for nome, tag, l1, l2, cor, selo in P:
     if SO and nome not in SO: continue
     h = f"""<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800;900&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="ph"></div><div class="col"><div class="tag">{tag}</div><div class="t">{l1}<b>{l2}</b></div>
 <div class="selo" style="--c:{cor}"><i></i>{selo}</div></div><div class="bar"></div><div class="ev">IMERSÃO<br>HOLDING TOTAL</div><div class="by">com o <b>Prof. Marcio</b></div></body></html>"""
-    f = os.path.join(D, nome + '.html'); open(f, 'w').write(h); png = os.path.join(D, nome + '.png')
+    f = os.path.join(D, nome + ('_sf' if SEMFOTO else '') + '.html'); open(f, 'w').write(h); png = os.path.join(D, nome + '.png')
     subprocess.run([CH, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1080', '--virtual-time-budget=4000',
                     '--screenshot=' + png, 'file://' + f], capture_output=True)
-    subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '88', png, '--out', os.path.join(A, f'ht34_rec_{nome}.jpg')], capture_output=True)
-    os.remove(png); print(nome, os.path.getsize(os.path.join(A, f'ht34_rec_{nome}.jpg')))
+    subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '88', png, '--out', os.path.join(A, f'ht34_{"ativ" if SEMFOTO else "rec"}_{nome}.jpg')], capture_output=True)
+    os.remove(png); print(nome, os.path.getsize(os.path.join(A, f'ht34_{"ativ" if SEMFOTO else "rec"}_{nome}.jpg')))
