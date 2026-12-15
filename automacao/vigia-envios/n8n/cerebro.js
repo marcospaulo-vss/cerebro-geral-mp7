@@ -181,6 +181,7 @@ function confereGrupo(est, ids) {
     }
     sched = iso(c.scheduledTo);
     if (c.final === 'erro') { status.add('NÃO ENVIADO'); erros.push(c.erro || ''); continue; }
+    if (!c.processed && sched && AGORA > new Date(sched.getTime() + 10 * 60e3)) { status.add('SEM LEITURA'); continue; }   // passou do horário e não deu para ler (limite do SendFlow): não rebaixa a linha para AGENDADO
     if (!c.processed) { status.add('AGENDADO'); if (sched && (!agendado || sched < agendado)) agendado = sched; continue; }
     const MK = [40, 180, 1440, 4320];
     if (momentoDevido(est, 'sf:' + a, sched, MK) != null || !('m' in c)) {
@@ -188,7 +189,7 @@ function confereGrupo(est, ids) {
       if (r && typeof r === 'object' && r.totals) { c.m = r.totals; c.m_em = AGORA.toISOString(); marcaFeitos(est, 'sf:' + a, sched, MK); }
     }
     const m = c.m || {}; status.add('ENVIADO');
-    tot.env += m.recipients || 0; tot.ent += m.delivered || 0; tot.lid += m.read || 0;
+    tot.env += m.recipients || 0; tot.ent += Math.min(m.recipients || 0, (m.delivered || 0) + (m.read || 0)); tot.lid += m.read || 0;   // delivered e read são contadores separados (quem leu sai do delivered): entregues = soma, limitada aos destinatários
   }
   let st = '';
   if (status.has('ENVIADO') && status.has('NÃO ENVIADO')) st = 'ENVIADO EM PARTE';
@@ -196,6 +197,7 @@ function confereGrupo(est, ids) {
   else if (status.has('NÃO ENVIADO')) st = 'NÃO ENVIADO';
   else if (status.has('AGENDADO')) st = 'AGENDADO';
   else if (status.has('CANCELADO')) st = 'CANCELADO';
+  if (status.has('SEM LEITURA')) st = '';   // sem leitura completa: não mexe no status nem nos números da linha
   return { status: st, agendado, erro: [...new Set(erros.filter(Boolean))].sort().join('; '), ...tot };
 }
 function confereEmail(ids, acs) {
