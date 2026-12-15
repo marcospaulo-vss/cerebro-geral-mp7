@@ -301,3 +301,10 @@ Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em
 - Datas conferidas com o calendário do gp-operacoes (`projetos/calendario.md`) e os READMEs dos projetos.
 - Fora, por ordem dele: Aurum, Platina, Diamante, alunos, Clínicas, Prime, THB, SV e ALP.
 - Pendentes: seminario-2026-12 (vira `[sem-07-2026-12]`), holding-total-2026-12 e congresso-thb-2026-12 (salvar pode criar grupo); 4 campanhas sem data certa (duas atm-?? e duas sem-atm-??); LPSG (4) sem data.
+
+## 15/12: os 7 números em todas as campanhas ativas
+
+- 11h01: 6536, 0541 e 2536 entraram como números de envio em seminario-2026-12, holding-total-2026-12 e congresso-thb-2026-12. Criadores de grupo não mudaram.
+- Conferido logo depois: nenhuma criação de grupo nova nas três.
+- Com isso, todas as campanhas ativas têm os 7 números, menos "Aurum, Platina e Diamante" (fora por ordem dele).
+- As 29 campanhas arquivadas ficaram sem os números (não usadas).
