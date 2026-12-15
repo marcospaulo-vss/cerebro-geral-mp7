@@ -388,3 +388,12 @@ atualizado: 2026-11-25
 - 15/12 12h15 · API do último encontro (pedido do Marcos, provável só MQL inscritos), pelo 1864: A054 hoje 14:27, A055 1 hora 18:27, A056 começou 19:27. Templates em análise como Utilidade: enc_hoje_u1t, enc_1hora_u1t, enc_comecou_u2t (a comecou_u1t voltou MARKETING na hora). Reserva já aprovada: noite_hoje_u1, noite_1hora_u1 e noite_comecou_u1 com {{2}} = "última" (pedem imagem). Base: MQL inscritos 1.000 (R$ 80 por envio) ou todos 1.937 (R$ 154,96). Script pecas/fonte/encerramento/api/tpl_enc.py. API 112–115, NOTAS 355.
 - 15/12 13h07 · A054 ENVIADA (ordem do Marcos): enc_hoje_u1i com imagem para 1.000 MQL inscritos (PODE API = SIM), bulk sem-07-2026-12-api-84, ~R$ 80. Templates com imagem e sem 'Aqui é' (enc_*_u1i/u2i, script encerramento/api/tpl_img.py). API 113, NOTAS 356.
 - 15/12 13h20 · A055 18:27 e A056 19:27 AGENDADAS (MQL inscritos, lista refeita no minuto, teste 5 min antes) pelo relógio prof-marcio/webinario-segredos-2026-12/pecas/api/roda_1512.py. API 114–115.
+
+## 15/12 17h08 · Noite do último encontro: grupos de 10 em 10 minutos (pedido do Marcos 16h3x)
+- Carrinho e live até 23h59. Conteúdo = noite 3 (transcricoes/resumo-noite3.md), sem holding, preço ou replay; voz da Dra. Elaine, um motivo e uma ação por peça.
+- 16 peças novas N01–N16 (17:09, 17:18, 17:27, 17:39, 17:48, 17:57, 18:09, 18:18, 18:39, 18:48, 18:57, 19:09, 19:39, 19:48, 19:57, 20:09), cada uma com GIF próprio (encerramento/gif/gera_noite.js) e link Switchy próprio (-g atuais, -ga antigos) para o YouTube U378wvfMwUM. Somadas a EG17 18:27, EG18 19:18 e EG19 19:30, que já estavam agendadas.
+- Atuais #2 #3 #4 #9 pelo 1223; 47 grupos antigos da Elaine pelo 0541 (todas as N + versão dos antigos de EG17/18/19). Teste no Contingência 5 min antes pelo mesmo número. Prévia de tudo no Contingência 17:0x.
+- N05 e N09 refeitas antes de sair: o número grande do GIF quebrava em duas linhas (ações canceladas e recriadas).
+- EG20 (19:48) e EG21 (20:18) CANCELADAS: eram pitch durante a live, e o pitch só sai com ordem dele. Pitch pronto P01–P06 em noite.py (`python3 -I noite.py pitch P01=HH:MM`). EG22 21:15 e EG23 23:27 (carrinho depois da live, aprovadas pelo Arthur) seguem agendadas.
+- APIs A055 18:27 e A056 19:27 seguem no relógio roda_1512.py.
+- Planilha GRUPO 343–344 (cancelados) e 352–377; NOTAS 358.
