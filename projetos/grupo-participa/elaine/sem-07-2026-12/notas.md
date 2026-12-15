@@ -400,3 +400,7 @@ atualizado: 2026-11-25
 
 ## 15/12 17h2x · Links da Sessão com UTM e sck (pedido do Marcos)
 - Slugs fixos do Victor reapontados (content replay → ultimo-encontro-15-12, term carrinho): sv-grupo, sv-api, sv-email, sv-chat (YouTube); novo sv-ga (antigos). Pitch P01–P06 agora com o.guardioesdolegado.com.br/sv-grupo (antes r.guardioesdolegado, sem sck). EG22 e EG23 (já agendadas) seguem com o link r. sem sck. GRUPO 372–377, NOTAS 360.
+
+## 15/12/2026 20:44 · pitch no Seminário (ordem do Marcos 20h4x)
+- P01 (Sessão de Viabilidade, link o.guardioesdolegado.com.br/sv-grupo) AGENDADO 20:51 pelo 1223 nos 4 grupos atuais. Teste no Contingência 20:46.
+- P02–P06 e grupos antigos: não enviados, sem ordem. Planilha GRUPO 372, NOTAS 362.

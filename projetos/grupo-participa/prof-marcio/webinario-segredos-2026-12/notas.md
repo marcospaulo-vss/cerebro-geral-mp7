@@ -71,3 +71,8 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 ## 15/12 17h2x · Links da oferta com UTM e sck (pedido do Marcos)
 - Página: holdingtotal.com.br (pré-checkout do webinário, DM do Luis Fernando 16h34). Switchy o.holdingtotal.com.br: web-grupo, web-ga (grupos antigos), web-api, web-email, web-chat (Zoom). campaign holding-total-2026-12, content webinario-15-12, term carrinho (antigos: carrinho-grupos-antigos), sck no padrão do Victor. Script pecas/fonte/links_checkout_1512.py.
 - Pitch pn01–pn03 (web-grupo) e pa01–pa02 (web-ga) com o link; seguem PROGRAMADO, só com ordem. Planilha GRUPO 322–326, NOTAS 113. Mensagem para a Sala de Guerra entregue ao Marcos (o Victor grava na planilha Links e UTMs).
+
+## 15/12/2026 20:44 · pitch no webinário (ordem do Marcos 20h42)
+- pn01 (Holding Total, link o.holdingtotal.com.br/web-grupo) AGENDADO 20:48 pelo 1410, texto marcando todos, Segredos #1/#2 + 6 grupos do HT. Teste no Contingência 20:44. Script `pecas/fonte/pitch_noite.py`.
+- 1ª tentativa 20:43 recusada pelo SendFlow (tipo `textMessage` inválido; o certo é `extendedTextMessage`): nada saiu.
+- pn02, pn03 e antigos (pa01/pa02): não enviados, sem ordem. Planilha GRUPO 322, NOTAS 116.
