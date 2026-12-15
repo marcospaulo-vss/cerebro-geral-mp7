@@ -61,3 +61,4 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - Grupo do webinário passou do 6247 (foto da Elaine) para o 1410 nos envios das 12:27 em diante e na troca de nome das 19:27.
 - Planilha HT34: API 46–49, NOTAS 98–99.
 - 15/12 13h07 · api-web-01 ENVIADA: convite_u2i com imagem para 1.103 números dos grupos do webinário (bulk webinario-segredos-2026-12-api-web-01, ~R$ 88,24). API 47, NOTAS 101.
+- 15/12 13h20 · Restante agendado (ordem do Marcos): api-web-02 18:27 e api-web-03 19:27 para os inscritos do webinário (planilha SHF | Webinário 15/12/2026 | Inscrições, 299 às 13h1x, lista refeita no minuto), teste 5 min antes; relógio pecas/api/roda_1512.py (caffeinate, log ~/.local/share/segredos/roda_1512.log; parar: PAUSADO_1512). Também roda A055/A056 do seminário. ClickUp: 8 tarefas comentadas e concluídas.
