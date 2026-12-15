@@ -93,7 +93,7 @@ function ibTemplates(rem) {
   const d = req('ibt:' + rem, { svc: 'ib_get', method: 'GET', url: `${K.ib}/whatsapp/2/senders/${rem}/templates` });
   const o = {}; for (const t of (d && d.templates) || []) o[t.name] = t.category; return o;
 }
-function fmtIB(d) { return d.toISOString().replace(/\.\d+Z$/, '.000+0000'); }
+function fmtIB(d) { return d.toISOString().replace(/Z$/, '+0000'); }   // 15/12: com milissegundos; envio de 1.103 saiu em 0,3 s e a janela mínima de 1 s devolvia só 999
 function ibBulk(bulk, ini) {
   // envio inteiro no log (até 48 h), em janelas de tempo: cada consulta devolve no máximo 1.000
   let t = ini.getTime(); const fim = t + 3 * 3600e3; let w = 30e3; const st = {}; let tot = 0, preco = 0, n = 0;
@@ -103,7 +103,7 @@ function ibBulk(bulk, ini) {
     const url = `${K.ib}/whatsapp/2/logs?bulkId=${encodeURIComponent(bulk)}&sentSince=${encodeURIComponent(fmtIB(a))}&sentUntil=${encodeURIComponent(fmtIB(b))}&limit=1000`;
     const r = req(`ibl:${bulk}:${t}:${w}`, { svc: 'iblog', method: 'GET', url, bulk });
     if (r.erro) throw new Error('log da Infobip: ' + r.erro);
-    if (r.n >= 900 && w > 1000) { w = w / 2; continue; }  // 09/12: a Infobip corta antes de 1.000 (voltou 998 e 997); com >= 1000 o vigia contava só a 1ª página
+    if (r.n >= 900 && w > 20) { w = Math.max(20, Math.floor(w / 2)); continue; }  // 09/12: a Infobip corta antes de 1.000 (voltou 998 e 997); com >= 1000 o vigia contava só a 1ª página
     for (const [g, c] of Object.entries(r.st)) { st[g] = (st[g] || 0) + c; tot += c; }
     preco += r.preco; t += w;
     if (r.n < 300) w = Math.min(w * 2, 600e3);
