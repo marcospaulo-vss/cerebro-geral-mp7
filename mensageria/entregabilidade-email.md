@@ -1,5 +1,6 @@
 ---
 tipo: estrategia
+status: STAND-BY desde 15/12 (aprovado; próximo passo: campo [ENG] Última interação + 4 segmentos)
 atualizado: 2026-12-14
 ---
 
