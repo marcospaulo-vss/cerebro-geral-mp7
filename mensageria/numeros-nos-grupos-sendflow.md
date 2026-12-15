@@ -308,3 +308,11 @@ Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em
 - Conferido logo depois: nenhuma criação de grupo nova nas três.
 - 11h10, por ordem dele: os 7 números também nas 30 campanhas arquivadas e na "Aurum, Platina e Diamante". Nas arquivadas, a criação de grupo ficou travada (nenhum número criador), para nunca criar grupo em campanha antiga. Na Aurum, os criadores não mudaram.
 - Conferido: as 110 campanhas têm os 7 números, nenhuma arquivada tem criador e nenhum grupo foi criado.
+
+## 15/12: os 7 números como envio e criadores em todas as 110 campanhas
+
+- Por ordem dele, os 7 números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) agora enviam e criam grupo em todas as campanhas, inclusive arquivadas e Aurum.
+- Os banidos (1832, 6933, 3994) saíram de todas as campanhas (estavam em 36).
+- Para não criar grupo em campanha antiga, a criação automática foi desligada antes em 23 campanhas: as arquivadas que estavam com ela ligada e 5 antigas sem criador (HT nov: Imersão e Meteórico 1; PB: GERAL, MQL e MQL calculadora).
+- Criação automática continua ligada só em: seminario-2026-12, holding-total-2026-12, Meteórico 2 (HT34), webinário Segredos 15/12, congresso-thb-2026-12 e Aurum, Platina e Diamante. Nenhum grupo criado após a mudança.
+- A chave da API foi bloqueada por 15 min depois de ~130 alterações seguidas (7 s de intervalo). Usar 20 s ou mais entre alterações em lote.
