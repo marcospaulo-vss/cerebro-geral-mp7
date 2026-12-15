@@ -1,4 +1,4 @@
-"""tipo: script · atualizado: 2026-12-14
+"""tipo: script · atualizado: 2026-12-15
 Ativação recorrente dos compradores do HT34 por API (Infobip 7946). Pedido do Marcos Paulo, 14/12: "enviar pra quem não fez
 check-in do Óbvio, pra fazer check-in; não entrou no grupo, entrar no grupo. Separe bem e bora começar por API".
 
@@ -51,7 +51,48 @@ RODADAS = {
     'api-ativ-05': ('SEGMENTADO', '2026-12-16', '09:57', 30), 'api-ativ-06': ('SEGMENTADO', '2026-12-16', '15:57', 31),
     'api-ativ-07': ('SEGMENTADO', '2026-12-17', '09:57', 32), 'api-ativ-08': ('SEGMENTADO', '2026-12-17', '15:57', 33),
     'api-ativ-09': ('SEGMENTADO', '2026-12-18', '07:27', 34), 'api-ativ-10': ('SEGMENTADO', '2026-12-18', '09:03', 35),
+    # 15/12 17h, pedido dele: "agende APIs constantes ... envie novas, cada uma com uma ação": mais uma rodada à noite em 16 e 17/12
+    'api-ativ-12': ('SEGMENTADO', '2026-12-16', '19:57', 37), 'api-ativ-13': ('SEGMENTADO', '2026-12-17', '19:57', 53),
 }
+
+# 15/12 17h, pedido dele: a partir da rodada 05, cada rodada tem mensagem NOVA (nunca repete) e cada mensagem tem UMA ação.
+# Quem falta as duas coisas recebe só uma por rodada, alternando (ACAO_TUDO). Só texto, tom de aviso, um botão (Utilidade).
+# Se o template novo não estiver APPROVED/UTILITY na hora, a rodada usa o aprovado antigo do mesmo público (e anota).
+PASSOS = ('\n\n1. Toque em *Fazer check-in*.\n2. Entre com o e-mail da sua compra.\n'
+          '3. No primeiro acesso, a senha é *12345678*. Depois, crie a sua senha.\n4. Aceite o acordo de participante.')
+GRP = '\n\nPara entrar, toque em *Entrar no grupo*.'
+NOVOS = {
+  'api-ativ-05': ('Aviso da sua inscrição no Holding Total (18 a 20/12): o seu check-in na área de membros ainda não foi feito. Sem o check-in, a entrada no evento não é liberada.',
+                  'Aviso da sua inscrição no Holding Total: a sua entrada no grupo dos participantes ainda está pendente. É por lá que a equipe envia os links de acesso de cada dia do evento.'),
+  'api-ativ-06': ('Confirmação pendente na sua inscrição do Holding Total: falta o check-in na área de membros para liberar o seu acesso ao evento, de 18 a 20/12.',
+                  'Atualização da sua inscrição: você ainda não está no grupo dos participantes do Holding Total. Os links de acesso de 18, 19 e 20/12 são enviados no grupo.'),
+  'api-ativ-12': ('Atualização da sua inscrição no Holding Total: o check-in na área de membros continua pendente. É ele que libera o seu acesso aos três dias, de 18 a 20/12.',
+                  'Conferência da sua inscrição no Holding Total: o seu número ainda não está no grupo dos participantes, onde a equipe publica os avisos e os links de acesso do evento.'),
+  'api-ativ-07': ('Aviso da sua inscrição: o seu acesso ao Holding Total está aguardando o check-in na área de membros. O evento começa amanhã, 18/12, às 10h.',
+                  'Aviso da sua inscrição: o Holding Total começa amanhã, 18/12, às 10h, e a sua entrada no grupo dos participantes ainda está pendente. Os links de acesso são enviados no grupo.'),
+  'api-ativ-08': ('Lembrete da sua inscrição: o Holding Total começa amanhã, 18/12, às 10h, e o seu check-in na área de membros ainda não consta. Sem ele, o acesso não é liberado.',
+                  'Lembrete da sua inscrição: amanhã, 18/12, começa o Holding Total e o seu número ainda não está no grupo dos participantes, onde saem os links de acesso.'),
+  'api-ativ-13': ('Conferência da sua inscrição antes de amanhã: o seu check-in na área de membros do Holding Total ainda não foi feito. A entrada só é liberada para quem fez o check-in.',
+                  'Conferência da sua inscrição antes de amanhã: você ainda não entrou no grupo dos participantes do Holding Total. É no grupo que a equipe envia os links de acesso.'),
+  'api-ativ-09': ('Aviso da sua inscrição: o Holding Total começa hoje, às 10h, e a sala abre às 9h. O seu check-in na área de membros ainda não consta, e sem ele a entrada não é liberada.',
+                  'Aviso da sua inscrição: o Holding Total começa hoje, às 10h, e a sala abre às 9h. Os links de acesso são enviados no grupo dos participantes, e o seu número ainda não está nele.'),
+  'api-ativ-10': ('O Holding Total começa às 10h e a sala já está aberta. O seu check-in na área de membros ainda não consta; sem ele, a entrada não é liberada.',
+                  'O Holding Total começa às 10h e a sala já está aberta. O link de acesso está no grupo dos participantes, e o seu número ainda não está no grupo.'),
+}
+ACAO_TUDO = {'api-ativ-05': 'CHECKIN', 'api-ativ-06': 'GRUPO', 'api-ativ-12': 'CHECKIN', 'api-ativ-07': 'GRUPO',
+             'api-ativ-08': 'CHECKIN', 'api-ativ-13': 'GRUPO', 'api-ativ-09': 'CHECKIN', 'api-ativ-10': 'GRUPO'}
+def nome_novo(cod, k): return f"ht34_ativ_{'ck' if k == 'CHECKIN' else 'gr'}_{cod[-2:]}_u1"
+def texto_novo(cod, k): return ABRE + NOVOS[cod][0 if k == 'CHECKIN' else 1] + (PASSOS if k == 'CHECKIN' else GRP)
+
+def criar_novos():
+    ja = templates()
+    for cod in NOVOS:
+        for k, bt in (('CHECKIN', 'Fazer check-in'), ('GRUPO', 'Entrar no grupo')):
+            n = nome_novo(cod, k)
+            if n in ja: print(n, 'já existe', ja[n].get('status'), ja[n].get('category')); continue
+            corpo = {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': texto_novo(cod, k), 'examples': ['Maria']},
+                     'buttons': [{'type': 'URL', 'text': bt, 'url': SW + '{{1}}', 'example': SW + PUB[k][2]}], 'type': 'TEXT'}}
+            print(n, ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo))
 
 def segmentos(manha):
     """Separa quem falta o quê, lido agora: {'CHECKIN': só check-in, 'GRUPO': só grupo (com sócios), 'TUDO': os dois}."""
@@ -150,7 +191,8 @@ def rodada(cod, teste):
     ts = templates(); manha = hora < '12:00'
     if pub == 'SEGMENTADO':
         S = {k: [] for k in ('CHECKIN', 'GRUPO', 'TUDO')} if teste else segmentos(manha)
-        if not escolhe('TUDO', ts):  # 2 passos ainda não aprovado: check-in de manhã, grupo à tarde
+        if cod in ACAO_TUDO: S[ACAO_TUDO[cod]] += S.pop('TUDO')   # 15/12: uma ação por mensagem, alternando
+        elif not escolhe('TUDO', ts):  # 2 passos ainda não aprovado: check-in de manhã, grupo à tarde
             S['CHECKIN' if manha else 'GRUPO'] += S.pop('TUDO')
     else:
         S = {pub: [] if teste else publicos()[pub]}
@@ -161,6 +203,10 @@ def rodada(cod, teste):
     else:  # no envio, vão junto uma vez (runner desconta 2)
         S[next((k for k in S if S[k]), list(S)[0])] += tst
     TP = {k: escolhe(k, ts) for k in S}
+    if cod in NOVOS:   # 15/12: mensagem nova da rodada; se ainda não aprovou, fica a antiga (anotado no registro)
+        for k in S:
+            nn = nome_novo(cod, k) if k in ('CHECKIN', 'GRUPO') else None
+            if nn and (ts.get(nn, {}).get('status'), ts.get(nn, {}).get('category')) == ('APPROVED', 'UTILITY'): TP[k] = nn
     for k in S:
         if S[k] and not TP[k]: sys.exit(f'{cod}: nenhum template de {k} APPROVED/UTILITY, não saiu')
     P = [dict(p, seg=k) for k in S for p in S[k]]
@@ -170,9 +216,10 @@ def rodada(cod, teste):
         ms = []
         for p in P[j:j + 200]:
             k = p['seg']; tpl = TP[k]
+            novo = tpl.startswith(('ht34_ativ_ck_', 'ht34_ativ_gr_'))
             bt = ([{'type': 'URL', 'parameter': PUB['CHECKIN'][2]}, {'type': 'URL', 'parameter': PUB['GRUPO'][2]}] if k == 'TUDO'
-                  else [{'type': 'URL', 'parameter': PUB[k][2]}] if tpl.endswith('_img2') else [])
-            td = {'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': bt + [{'type': 'QUICK_REPLY', 'parameter': 'HT34REC_SAIR'}]}
+                  else [{'type': 'URL', 'parameter': PUB[k][2]}] if (tpl.endswith('_img2') or novo) else [])
+            td = {'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': bt + ([] if novo else [{'type': 'QUICK_REPLY', 'parameter': 'HT34REC_SAIR'}])}
             if 'img' in tpl: td['header'] = {'type': 'IMAGE', 'mediaUrl': URLS[PUB[k][4]]}
             ms.append({'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': td}})
         for _ in range(5):
@@ -197,4 +244,9 @@ if __name__ == '__main__':
             print(f'{n:26} {ts.get(n, {}).get("status", "-"):10} {ts.get(n, {}).get("category", "-")}')
         P = publicos(); print({k: len(v) for k, v in P.items()}, {k: sum(p['base'] == 'sócio' for p in v) for k, v in P.items()})
         print('segmentos agora', {k: len(v) for k, v in segmentos(True).items()})
+    if '--criar-novos' in a: criar_novos()
+    if '--novos' in a:
+        ts = templates()
+        for cod in NOVOS:
+            for k in ('CHECKIN', 'GRUPO'): n = nome_novo(cod, k); print(f'{cod} {k:8} {n:22} {ts.get(n, {}).get("status", "-"):10} {ts.get(n, {}).get("category", "-")}')
     if '--rodada' in a: rodada(a[a.index('--rodada') + 1], '--teste' in a)
