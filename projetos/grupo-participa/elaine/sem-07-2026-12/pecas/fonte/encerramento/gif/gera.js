@@ -146,6 +146,50 @@ sem_07_enc_eg23: `<style>.ft{position:absolute;inset:0;background:url(f2.jpg) ce
 <div class="ft"></div><div class="sh"></div><div class="n" id="n">30:00</div>
 <div class="h an" style="animation-delay:.6s">Fecha às 23h59. <span class="se o">Últimos minutos.</span></div>${rod()}
 <script>window.quadro=t=>{const s=1800-Math.floor(t/1000);document.getElementById('n').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}</script>`,
+// EG16 · faltam poucas horas: relógio com ponteiros correndo até 19h30
+sem_07_enc_eg16: `<style>body{background:#f3efe8;color:#141c26}.rl{position:absolute;left:290px;top:120px;width:500px;height:500px;border-radius:50%;background:#fff;border:18px solid #141c26;box-shadow:0 30px 70px rgba(20,28,38,.2);animation:pop .6s .1s both}
+.rl b{position:absolute;left:50%;top:50%;width:14px;margin-left:-7px;border-radius:7px;background:#141c26;transform-origin:50% 100%}.rl .hr{height:150px;margin-top:-150px;animation:gh 4s linear both}.rl .mi{height:200px;margin-top:-200px;width:10px;margin-left:-5px;background:#ee7d31;animation:gm 4s linear both}
+@keyframes gh{from{transform:rotate(120deg)}to{transform:rotate(225deg)}}@keyframes gm{from{transform:rotate(0)}to{transform:rotate(1080deg)}}.rl i{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px;border-radius:50%;background:#141c26}
+.h{position:absolute;left:60px;right:60px;top:700px;text-align:center;font-size:112px;font-weight:900;line-height:.95}.s{position:absolute;left:60px;right:60px;top:960px;text-align:center;font-size:52px;font-weight:700;line-height:1.1}</style>
+<div class="rl"><b class="hr"></b><b class="mi"></b><i></i></div><div class="h an" style="animation-delay:.5s">HOJE, <span class="o">19H30</span></div>
+<div class="s an" style="animation-delay:1.1s">Faltam poucas horas.<br><span class="se o">Chame quem decide com você.</span></div>${rod('#141c26')}`,
+// EG17 · 1 hora: notificação do YouTube chegando, sino balançando
+sem_07_enc_eg17: `<style>.ft{position:absolute;inset:0;background:url(f2.jpg) center 15%/cover}.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,38,.1) 20%,rgba(20,28,38,.97) 60%)}
+.nt{position:absolute;left:60px;right:60px;top:90px;background:#fff;color:#141c26;border-radius:28px;padding:30px 34px;display:flex;gap:26px;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,.35);animation:desce .7s .3s both}
+@keyframes desce{from{transform:translateY(-300px);opacity:0}to{transform:none;opacity:1}}.yt{width:96px;height:68px;border-radius:18px;background:#e62117;position:relative;flex:none}.yt:after{content:"";position:absolute;left:38px;top:20px;border-left:28px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent}
+.nt p{font-size:34px;line-height:1.2}.nt b{font-weight:900}.si{position:absolute;right:80px;top:330px;font-size:120px;animation:bal .5s 1s 6 both;transform-origin:50% 10%}@keyframes bal{0%,100%{transform:rotate(0)}25%{transform:rotate(18deg)}75%{transform:rotate(-18deg)}}
+.n{position:absolute;left:60px;top:740px;font-size:190px;font-weight:900;line-height:.9;color:#ee7d31}.h{position:absolute;left:60px;right:60px;top:1010px;font-size:60px;font-weight:700;line-height:1.08}</style>
+<div class="ft"></div><div class="sh"></div><div class="nt"><div class="yt"></div><p><b>Dra. Elaine Montenegro</b><br>ao vivo hoje, às 19h30</p></div><div class="si">🔔</div>
+<div class="n an" style="animation-delay:.9s">1 HORA</div><div class="h an" style="animation-delay:1.4s">Pegue um café e <span class="se o">venha com as suas dúvidas.</span></div>${rod()}`,
+// EG18 · 10 minutos: contagem 10:00 sobre a foto
+sem_07_enc_eg18: `<style>.ft{position:absolute;inset:0;background:url(f3.jpg) center 15%/cover}.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,38,.05) 25%,rgba(20,28,38,.97) 62%)}
+.tg{position:absolute;left:60px;top:660px;background:#ee7d31;color:#141c26;font-weight:900;font-size:36px;letter-spacing:.1em;padding:12px 24px;border-radius:12px}
+.n{position:absolute;left:60px;top:730px;font-size:230px;font-weight:900;font-variant-numeric:tabular-nums;color:#fff}
+.h{position:absolute;left:60px;right:60px;top:1010px;font-size:62px;font-weight:900;line-height:1.05}</style>
+<div class="ft"></div><div class="sh"></div><div class="tg">COMEÇA EM</div><div class="n" id="n">10:00</div>
+<div class="h an" style="animation-delay:.6s">Já estou <span class="se o">me preparando.</span></div>${rod()}
+<script>window.quadro=t=>{const s=600-Math.floor(t/1000);document.getElementById('n').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}</script>`,
+// EG19 · estamos ao vivo: tela do player com selo AO VIVO e contador de pessoas subindo
+sem_07_enc_eg19: `<style>body{background:#0b0f14}.pl{position:absolute;left:60px;right:60px;top:140px;height:540px;border-radius:26px;background:url(f1.jpg) center 18%/cover;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);animation:pop .6s .1s both}
+.pl .tg{position:absolute;left:26px;top:26px;display:flex;align-items:center;gap:12px;background:#e62117;color:#fff;font-weight:900;font-size:30px;letter-spacing:.08em;padding:8px 18px;border-radius:10px}.pl .tg i{width:16px;height:16px;border-radius:50%;background:#fff;animation:pulsa 1s infinite}
+.pl .vw{position:absolute;left:26px;bottom:26px;background:rgba(0,0,0,.65);color:#fff;font-weight:700;font-size:30px;padding:8px 18px;border-radius:10px}.pl .bar{position:absolute;left:0;right:0;bottom:0;height:8px;background:#e62117}
+.h{position:absolute;left:60px;right:60px;top:780px;text-align:center;font-size:120px;font-weight:900;line-height:.95}.s{position:absolute;left:60px;right:60px;top:1040px;text-align:center;font-size:50px;font-weight:700}</style>
+<div class="pl"><div class="tg"><i></i>AO VIVO</div><div class="vw" id="v">👁 assistindo agora</div><div class="bar"></div></div>
+<div class="h an" style="animation-delay:.5s">ESTAMOS<br><span class="o">AO VIVO</span></div><div class="s an" style="animation-delay:1.1s">Entre agora e <span class="se o">mande a sua dúvida.</span></div>${rod()}`,
+// EG20 · a Sessão está aberta: cadeado que abre durante o encontro
+sem_07_enc_eg20: `<style>body{background:#12372a}.tg{position:absolute;left:60px;top:90px;display:flex;align-items:center;gap:14px;background:#e62117;color:#fff;font-weight:900;font-size:32px;letter-spacing:.1em;padding:10px 22px;border-radius:12px}.tg i{width:18px;height:18px;border-radius:50%;background:#fff;animation:pulsa 1s infinite}
+.cd{position:absolute;left:390px;top:300px;width:300px;height:240px;border-radius:30px;background:#ee7d31;animation:pop .6s .2s both}.cd:after{content:"";position:absolute;left:130px;top:80px;width:40px;height:70px;border-radius:20px;background:#12372a}
+.ar{position:absolute;left:440px;top:150px;width:200px;height:210px;border:34px solid #f3efe8;border-bottom:none;border-radius:100px 100px 0 0;transform-origin:166px 210px;animation:abre .7s 1.2s ease-out both}@keyframes abre{to{transform:translateY(-40px) rotate(28deg)}}
+.h{position:absolute;left:60px;right:60px;top:660px;text-align:center;font-size:104px;font-weight:900;line-height:.98}.s{position:absolute;left:60px;right:60px;top:930px;text-align:center;font-size:48px;font-weight:700;line-height:1.15}</style>
+<div class="tg an" style="animation-delay:.1s"><i></i>AO VIVO AGORA</div><div class="ar"></div><div class="cd"></div>
+<div class="h an" style="animation-delay:1.6s">A Sessão<br><span class="se o">está aberta.</span></div><div class="s an" style="animation-delay:2.1s">Agenda em fevereiro · 7 dias para cancelar</div>${rod()}`,
+// EG21 · decidir junto: três cadeiras ao redor da mesa, a família se reúne
+sem_07_enc_eg21: `<style>body{background:#f3efe8;color:#141c26}.ms{position:absolute;left:240px;top:330px;width:600px;height:300px;border-radius:50%;background:#c9a227;box-shadow:0 26px 60px rgba(20,28,38,.25);animation:pop .6s .1s both}
+.p{position:absolute;width:150px;height:150px;border-radius:50%;background:#12372a;display:flex;align-items:center;justify-content:center;font-size:80px;opacity:0;animation:pop .6s both}
+.ms i{position:absolute;left:250px;top:105px;font-size:90px;animation:pop .6s 2.2s both;font-style:normal}
+.h{position:absolute;left:60px;right:60px;top:760px;text-align:center;font-size:100px;font-weight:900;line-height:.98}.s{position:absolute;left:60px;right:60px;top:1010px;text-align:center;font-size:48px;font-weight:700}</style>
+<div class="ms"><i>💛</i></div><div class="p" style="left:160px;top:250px;animation-delay:.7s">👩</div><div class="p" style="left:465px;top:140px;animation-delay:1.1s">👨</div><div class="p" style="left:770px;top:250px;animation-delay:1.5s">👧</div>
+<div class="h an" style="animation-delay:1.8s">Decida<br><span class="se o">em família.</span></div><div class="s an" style="animation-delay:2.4s">Com o Família Unida, a conversa continua em casa.</div>${rod('#141c26')}`,
 };
 fs.mkdirSync(saida, { recursive: true });
 const cp = (a, b) => fs.copyFileSync(a, path.join(saida, b));
