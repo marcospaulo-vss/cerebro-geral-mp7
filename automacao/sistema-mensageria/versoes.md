@@ -27,8 +27,9 @@ Detalhe técnico de cada versão no README do código: `projetos/grupo-participa
 | v14 | 04/12 | Seminário: fases Faltam 5 e Faltam 4 tiradas da lista (pedido do Marcos; linhas CANCELADO na planilha). Faltam 3, 2 e 1 na Aprovação: peças F3/F2/F1-API e -GRUPO (grupo com GIF, campo `video`) e e-mails E092, E011 e E012, textos em `pecas/fonte/faltam3/` |
 | v14 | 04/12 tarde | Disparo aberto: a Prévia ("como a pessoa recebe") fica ao lado do fluxo, aberta; Revisão embaixo (pedido do Marcos) |
 
+| v15 | 15/12 | HT34 com tudo da planilha: a coleta lê as 3 abas inteiras (até a linha 420, antes parava na 150) e as etapas novas (Onda 1 e 2, Segredos, Vídeo, Ações, Webinário 2027, Ativação), sem LIGAÇÃO e SMS (abas apagadas; a coleta tinha parado às 11h33 por isso). Cada peça mostra o motivo de NÃO ENVIADO, "Conferido na ferramenta" (ID preenchido pelo casamento), o sinal do vigia e os custos estimado e real; o link do doc da peça ("Copy no Drive") já vem da coluna COPY. Subida só do fluxo da tela e da coleta do HT34 (sem regravar os fluxos do Seminário) |
+
 ## Próximos passos
 
 - Evolution API para ler os administradores reais do grupo.
 - Contador agregado de entregas antes de disparos de 10 mil ou mais.
-- HT34: planilha de mensageria própria e coleta (hoje o plano vem do `plano.py`).

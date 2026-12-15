@@ -127,24 +127,34 @@ def ponte(i, nome, op, faixa): return no(i, nome, 'httpRequest', 4.2, {'method':
     'jsonBody': json.dumps({'op': op, 'id': MENS, 'intervalo': faixa}), 'options': {'timeout': 120000}}, 400, credentials=PC, executeOnce=True, onError='continueRegularOutput')
 def ib(i, nome, url): return no(i, nome, 'httpRequest', 4.2, {'method': 'GET', 'url': url, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'options': {'timeout': 20000, 'response': {'response': {'neverError': True}}}}, 400,
     credentials={'httpHeaderAuth': IB}, executeOnce=True, onError='continueRegularOutput')
-CAN = ('API', 'E-MAIL', 'GRUPO', 'LIGAÇÃO', 'SMS')
+CAN = ('API', 'E-MAIL', 'GRUPO')  # LIGAÇÃO e SMS saíram do HT34 em 15/12 (abas apagadas)
 cn = [no(100, 'A cada 10 minutos', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '3,13,23,33,43,53 * * * *'}]}}, 400)]
-cn += [ponte(101 + i, 'Planilha ' + a, 'ler', f"'{a}'!" + FAIXA.get(a, 'A5:AD150')) for i, a in enumerate(CAN + tuple(FAIXA))]
-cn += [ponte(120 + i, 'Links ' + a, 'formulas', f"'{a}'!G5:AD150") for i, a in enumerate(CAN)]
+cn += [ponte(101 + i, 'Planilha ' + a, 'ler', f"'{a}'!" + FAIXA.get(a, 'A5:AH420')) for i, a in enumerate(CAN + tuple(FAIXA))]
+cn += [ponte(120 + i, 'Links ' + a, 'formulas', f"'{a}'!G5:AH420") for i, a in enumerate(CAN)]
 cn += [no(126, 'Cliques Switchy', 'httpRequest', 4.2, {'method': 'POST', 'url': 'https://graphql.switchy.io/v1/graphql', 'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'sendBody': True, 'specifyBody': 'json',
         'jsonBody': json.dumps({'query': 'query{links(where:{domain:{_eq:"o.holdingtotal.com.br"}},limit:400,order_by:{createdDate:desc}){id clicks}}'}), 'options': {'timeout': 30000, 'response': {'response': {'neverError': True}}}}, 400,
         credentials={'httpHeaderAuth': {'id': 'bx2CVtR8WT2xeclF', 'name': 'Switchy API (Api-Authorization)'}}, executeOnce=True, onError='continueRegularOutput'),
        ib(127, 'Qualidade do número', f'{IBU}/whatsapp/1/senders/quality?senders={REM}'), ib(128, 'Saldo', IBU + '/account/1/balance')]
 isc = ponte(129, 'Isca RESUMO', 'ler', "'RESUMO'!A4:C42"); isc['parameters']['jsonBody'] = json.dumps({'op': 'ler', 'id': plano.PLANILHA_ISCA, 'intervalo': "'RESUMO'!A4:C42"}); cn.append(isc)
-ETAPAS = 'OFERTA|VALOR|METEÓRICO|COMPRADORES|ISCA|RECUP CHECKOUT|INDICAÇÃO|CONFIRMAÇÃO|RECUP ATIVAÇÃO|VÉSPERA|DIA \\d'
+ETAPAS = 'OFERTA|VALOR|ONDA \\d|METEÓRICO|SEGREDOS|VÍDEO|AÇÃO|WEBINÁRIO 2027|ATIVAÇÃO|COMPRADORES|ISCA|RECUP CHECKOUT|INDICAÇÃO|CONFIRMAÇÃO|RECUP ATIVAÇÃO|VÉSPERA|DIA \\d'
 LENTA = open(SEM + '/coleta_lenta.js').read()
 assert LENTA.count('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d') == 1 and LENTA.count('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)') == 1, 'coleta_lenta.js mudou: rever as etapas'
 LENTA = LENTA.replace('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d', ETAPAS).replace('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)', '(' + ETAPAS + ')')
+LENTA = LENTA.replace("['API', 'E-MAIL', 'GRUPO', 'LIGAÇÃO', 'SMS']", "['API', 'E-MAIL', 'GRUPO']")
+ENR = r'''// HT34 (15/12): campos do vigia e do casamento em cada peça: motivo de NÃO ENVIADO, ID na ferramenta, custo estimado e real, sinal do vigia
+try { const P = __r.find(x => x.json.chave === 'planilha'); if (P) { const v = JSON.parse(P.json.valor), C = { GRUPO: [30, 31, 32, 33], API: [21, 22, 23, 24], 'E-MAIL': [28, 29, 30, 31] }, R = {};
+  const nm = (x) => { let t = String(x ?? '').replace(/[^\d,.-]/g, ''); if (!t) return ''; t = /,\d{1,2}$/.test(t) ? t.replace(/\./g, '').replace(',', '.') : t.replace(/[.,](?=\d{3}(\D|$))/g, '').replace(',', '.'); return Number(t) || 0; };
+  for (const n of Object.keys(C)) { const j = $('Planilha ' + n).first().json; R[n] = j.ok ? j.r || [] : []; }
+  for (const l of v.linhas) { const row = (R[l.canal] || [])[l.linha - 5], c = C[l.canal]; if (!row || !c) continue; const s = (k) => String(row[k] ?? '').trim();
+    if (/^motivo:/i.test(s(8))) { l.motivo = s(8).replace(/^motivo:\s*/i, '').slice(0, 200); delete l.env; }
+    if (s(c[0])) l.idf = s(c[0]).slice(0, 200); const ce = nm(row[c[1]]), cr = nm(row[c[2]]); if (ce !== '') l.cest = ce; if (cr !== '') l.creal = cr; if (s(c[3])) l.vigia = s(c[3]).slice(0, 160); }
+  P.json.valor = JSON.stringify(v); } } catch (e) {}
+'''
 LENTA = ('const __r = (function () {\n' + LENTA + '\n})();\n'
          "const __q = String(Date.now()); try { const rr = $('Isca RESUMO').first().json; if (rr.ok) { const msgs = {}, botoes = {}; let ent = 0, bt = false;\n"
          "  for (const l of rr.r || []) { if (l[0] === 'BOTÃO') { bt = true; continue; } if (l[0] === 'ENTRADAS DA PÁGINA') { ent = Number(l[1]) || Number(l[2]) || 0; continue; } if (!l[0] || l[0] === 'MENSAGEM') continue; if (bt) botoes[l[1]] = Number(l[2]) || 0; else msgs[l[0]] = Number(l[2]) || 0; }\n"
          "  __r.push({ json: { chave: 'isca', valor: JSON.stringify({ msgs, botoes, entradas: ent }), quando: __q } }); } } catch (e) {}\n"
-         "return __r.filter(x => { if (!['listas', 'lives', 'materiais', 'verba', 'numeros'].includes(x.json.chave)) return true; try { const v = JSON.parse(x.json.valor); return Array.isArray(v) ? v.length > 0 : v && Object.keys(v).length > 0; } catch (e) { return false; } });")
+         + ENR + "return __r.filter(x => { if (!['listas', 'lives', 'materiais', 'verba', 'numeros'].includes(x.json.chave)) return true; try { const v = JSON.parse(x.json.valor); return Array.isArray(v) ? v.length > 0 : v && Object.keys(v).length > 0; } catch (e) { return false; } });")
 cn += [js(130, 'Resumo da planilha e dos links', LENTA, 400), dict(guarda, id='00000000-0000-4000-9340-000000000131', name='Guardar planilha e saúde', position=[220 * 31, 400])]
 cc = {}
 for a, b in zip(cn, cn[1:]): cc[a['name']] = {'main': [[{'node': b['name'], 'type': 'main', 'index': 0}]]}
