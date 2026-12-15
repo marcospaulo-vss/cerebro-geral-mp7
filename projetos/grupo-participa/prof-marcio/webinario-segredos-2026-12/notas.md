@@ -54,3 +54,9 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - 14/12 22h30 · Métricas revisadas (planilha HT34 MENSAGERIA, GRUPO): SM01–SM06 e SA01 (218–224) e régua 2027 até 21:57 (259–271, 13 peças, 32.514 destinatários, 10.662 entregues, 5.555 lidos na leitura das 22h10). SM01 e SM02 saíram só em Holding em 2027 (Porta do ITBI não). 21:57 nos antigos: 40 de 48 grupos na leitura. Cliques do Switchy no a-holding-acabou-ao-vivo-g: 75 às 20h40. O vigia acompanha as próximas pela coluna AE. Custo R$ 0.
 - 15/12 09h50 · Manhã conferida no SendFlow: 07:51 nome "É HOJE" ok no grupo do webinário e FALHOU nos grupos do HT (forbidden, conta não é admin); 08:03 amanhecer (antigos), 08:57 calendário (webinário e HT) enviados. A troca de nome das 19:27 nos grupos do HT usa a mesma conta e deve falhar. GRUPO 272–275, NOTAS 94.
 - 15/12 10h15 · Zoom confirmado (85631540844): o Switchy a-holding-acabou-ao-vivo-g/-ap/-e já aponta para a sala (173 cliques). Correção: a troca de nome das 07:51 saiu nos grupos do HT; falhou só em A PORTA DO ITBI #4 e #5 (o 1410 não está neles). NOTAS 96.
+
+## 15/12 11h55 · API do webinário (pedido do Marcos)
+- 3 APIs pelo 7946: api-web-01 convite ("o encontro mudou, hoje 19h30 no Zoom, você está convidado") para quem está nos grupos do webinário (exportação do SendFlow 11h46: 1.382 linhas, 1.103 números ativos sem a equipe; lista fora do git em ~/.local/share/segredos/web2027_lista_grupo.csv); api-web-02 falta 1 hora 18:27 e api-web-03 começou agora 19:27 para a base de inscritos (lista ainda não recebida).
+- Templates submetidos como Utilidade (molde dos sem_07 zoom_*_u1t): webinario_2026_12_convite_u1t e _u2t, pouco_u1t, comecou_u1t (pecas/api/tpl_web2027.py). Botão o.holdingtotal.com.br/a-holding-acabou-ao-vivo-ap.
+- Grupo do webinário passou do 6247 (foto da Elaine) para o 1410 nos envios das 12:27 em diante e na troca de nome das 19:27.
+- Planilha HT34: API 46–49, NOTAS 98–99.
