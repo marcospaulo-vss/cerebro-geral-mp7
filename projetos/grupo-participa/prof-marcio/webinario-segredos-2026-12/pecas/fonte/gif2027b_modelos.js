@@ -1,0 +1,27 @@
+// tipo: dados · atualizado: 2026-12-15 · GIFs da noite de 15/12 (webinário), um por peça, nenhum repetido
+module.exports = A => ({
+ wn01:{h:A('<div class="cb">Doutor, ainda vale a pena fazer a holding?</div><div class="dots"><i></i><i></i><i></i></div><div class="hh" style="margin-top:6%">Hoje eu te mostro como respondo</div>','SALVAR O LINK','HOJE · 19H30','ZOOM')},
+ wn02:{h:A('<div class="cel"><div class="zm">Zoom</div><div class="barra"><i class="b100"></i></div><div class="ok">✓ atualizado</div></div><div class="hh" style="margin-top:3%;font-size:22px">Deixe pronto agora</div>','ABRIR O LINK','HOJE · 19H30','ZOOM')},
+ wn03:{h:A('<div class="relo">STF · OUTUBRO DE 2026</div><div class="selo">A REGRA MUDOU</div><div class="hh" style="margin-top:6%">É por aí que eu começo</div>','ALARME ÀS 19H20','PROF. MARCIO','19H30')},
+ wn04:{h:A('<div class="lupa">1º</div><div class="hh">cliente de 2027</div><div class="relo">fica para o fim do encontro</div>','RESERVAR 50 MIN','HOJE','19H30')},
+ wn05:{h:A('<div class="pat"><i>🏠</i><i>🏢</i><i>📈</i><i>🚜</i></div><div class="hh" style="margin-top:6%">Pense numa família que você atende</div>','ANOTAR O NOME','ITEM POR ITEM','19H30')},
+ wn06:{h:A('<div class="relogio"><i></i></div><div class="hh" style="margin-top:4%">Uma hora e meia</div><div class="relo">para começar</div>','TESTAR O LINK','HOJE','ZOOM')},
+ wn07:{h:A('<div class="vs"><div class="nao"><b>✕</b>Improvisar</div><div class="sim"><b>✓</b>Ter método</div></div><div class="hh" style="margin-top:6%">Como você entra em 2027?</div>','AGENDAR 19H30','PROF. MARCIO','ZOOM')},
+ wn08:{h:A('<div class="hoje">50 MIN</div><div class="hh">sem gravação</div><div class="relo">falta menos de uma hora</div>','LIBERAR A AGENDA','HOJE · 19H30','ZOOM')},
+ wn09:{h:A('<div class="sino">🔔</div><div class="hoje" style="font-size:56px">19:20</div><div class="relo">a sala abre</div>','PÔR O ALARME','COMEÇA 19H30','ZOOM')},
+ wn10:{h:A('<div class="trio"><i>🎧</i><i>📒</i><i>🤫</i></div><div class="hh" style="margin-top:6%">Meia hora. Lugar tranquilo.</div>','DEIXAR ABERTO','19H30','ZOOM')},
+ wn11:{h:A('<div class="hh">Em 10 minutos</div><ul class="chk"><li>Zoom aberto</li><li>Fone no ouvido</li><li>Papel e caneta</li><li>Link na tela</li></ul>','ENTRAR NA SALA','A SALA ABRE 19H20','ZOOM')},
+ wn12:{h:A('<div class="live"><i></i>AO VIVO</div><div class="y y26" style="font-size:54px">2026</div><div class="y y27" style="font-size:54px">2027</div>','ESCREVER 2027','PROF. MARCIO','ZOOM')},
+ wn13:{h:A('<div class="hh">Você ainda pega</div><div class="barra"><i></i><span>o 1º cliente de 2027</span></div><div class="relo" style="margin-top:12%">a parte mais prática</div>','ENTRAR AGORA','AO VIVO','SEM GRAVAÇÃO')},
+ wa01:{h:A('<div class="tk"><b>ENCONTRO NO ZOOM</b><span>hoje · 19h30</span><i>o link é a própria sala</i></div>','SALVAR O LINK','PROF. MARCIO','AO VIVO')},
+ wa02:{h:A('<div class="cb">Ainda vale a pena fazer a holding?</div><div class="dots"><i></i><i></i><i></i></div><div class="hh" style="margin-top:6%">Seu cliente vai perguntar</div>','VER A RESPOSTA','HOJE · 19H30','ZOOM')},
+ wa03:{h:A('<div class="jn"><small>OUTUBRO · 2026</small><b>A holding como você conhecia acabou</b><mark>o que muda na prática</mark></div>','ENTENDER HOJE','PROF. MARCIO','19H30')},
+ wa04:{h:A('<div class="relo">quem vai ser o seu</div><div class="hoje">1º</div><div class="hh">cliente de 2027?</div>','DESCOBRIR HOJE','NO FIM DO ENCONTRO','19H30')},
+ wa05:{h:A('<div class="relo">num inventário, sai</div><ol class="lst"><li>Imposto</li><li>Custas e honorários</li><li>Tempo da família</li></ol>','VER ITEM POR ITEM','HOJE','19H30')},
+ wa06:{h:A('<div class="cel"><div class="zm">Zoom</div><div class="barra"><i class="b100"></i></div><div class="ok">✓ instalado</div></div><div class="hh" style="margin-top:3%;font-size:22px">1 hora para começar</div>','CONFERIR O LINK','HOJE · 19H30','ZOOM')},
+ wa07:{h:A('<div class="rec"><i></i>REC</div><div class="hh" style="margin-top:6%">Hoje não tem gravação</div><div class="relo">50 minutos, ao vivo</div>','AVISAR EM CASA','19H30','ZOOM')},
+ wa08:{h:A('<div class="vs"><div class="nao"><b>✕</b>Resposta improvisada</div><div class="sim"><b>✓</b>Método</div></div><div class="hh" style="margin-top:6%">O que o cliente vai ouvir?</div>','VER O MÉTODO','PROF. MARCIO','19H30')},
+ wa09:{h:A('<div class="porta"><i></i></div><div class="hh">Abre às 19h20</div><div class="relo">começa às 19h30 em ponto</div>','CLICAR 19H20','HOJE','ZOOM')},
+ wa10:{h:A('<div class="live" style="font-size:38px"><i></i>AO VIVO</div><div class="av"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="relo">entre com a gente agora</div>','ENTRAR DIRETO','PROF. MARCIO','ZOOM')},
+ wa11:{h:A('<div class="amp">⏳</div><div class="hh">Ainda dá tempo</div><div class="relo">o 1º cliente de 2027 vem agora</div>','ENTRAR AGORA','AO VIVO','SEM GRAVAÇÃO')}
+});
