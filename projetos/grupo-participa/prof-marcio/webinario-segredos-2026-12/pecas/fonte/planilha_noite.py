@@ -22,7 +22,7 @@ for c in sorted(N.P, key=lambda c: (N.P[c][1], c)):
     linhas.append(['WEBINÁRIO 2027', '15/12/2026', h, 'GIF · ' + TIT[c], N.L(s) + ' → sala do Zoom', PUB[tr], 'abrir copy', st, '', '', '', '', '', '', '', '', '',
                    CONTA[tr], 'R$ 0,00', N.texto(c), 'web27-' + c, arte, '', '', 'web27-' + c, '', '', '', '', '', ids])
 for c, (tr, q, t) in N.PITCH.items():
-    linhas.append(['WEBINÁRIO 2027 · PITCH', '15/12/2026', q, 'PITCH · Holding Total (só com ordem do Marcos)', '[LINK DA OFERTA] · falta o checkout do Arthur', PUB[tr], 'abrir copy', 'PROGRAMADO', '', '', '', '', '', '', '', '', '',
+    linhas.append(['WEBINÁRIO 2027 · PITCH', '15/12/2026', q, 'PITCH · Holding Total (só com ordem do Marcos)', 'o.holdingtotal.com.br/web-grupo (atuais) · web-ga (antigos)', PUB[tr], 'abrir copy', 'PROGRAMADO', '', '', '', '', '', '', '', '', '',
                    CONTA[tr].replace('GIF (MP4 gifPlayback) + legenda', 'texto ou arte'), 'R$ 0,00', t, 'web27-' + c, '', '', '', 'web27-' + c, '', '', '', '', '', ''])
 def run(*a): return subprocess.run(['python3', '-I', 'automacao/planilha-local/planilha.py', *a], capture_output=True, text=True, cwd=RAIZ).stdout
 fim = 297 + len(linhas) - 1

@@ -178,41 +178,41 @@ for c in P: assert not [w for w in VETADAS if w in texto(c).lower()], c
 
 # PITCH do Holding Total: PRONTO, NÃO AGENDADO. Só sai com ordem do Marcos (15/12 16h3x: "só manda o pitch quando eu mandar").
 # Fatos das copies aprovadas pelo Arthur (Slack 10/12): 18 a 20/12, Zoom, câmera aberta, R$ 297 ou 12x de R$ 32, reembolso em 2 dias úteis.
-# [LINK DA OFERTA]: link curto Switchy -g/-ga para a página da oferta; falta o link de checkout do Arthur (não achado no Slack em 15/12 16h4x).
+# Link da oferta (15/12 17h2x): pré-checkout holdingtotal.com.br (DM do Luis Fernando 16h34) com UTM e sck no padrão do Victor: web-grupo (atuais) e web-ga (antigos).
 PITCH = {
 'pn01': ('atual', 'durante o pitch', """O que eu mostrei hoje é o começo. O método inteiro, da captação do cliente até a holding entregue, eu passo no *Holding Total*, a imersão ao vivo pelo Zoom, de câmera aberta, *de 18 a 20 de dezembro*.
 
 O investimento é de *R$ 297 à vista ou 12x de R$ 32*. Você assiste aos três dias e, se achar que não valeu, pede o reembolso em até 2 dias úteis depois do evento.
 
-🔗 [LINK DA OFERTA -g]
+🔗 https://o.holdingtotal.com.br/web-grupo
 
 Garanta a sua vaga agora, enquanto eu ainda estou ao vivo."""),
 'pn02': ('atual', 'logo depois do encontro', """O primeiro cliente de 2027 está mais perto do que parece. O que falta é o método para atender esse cliente do começo ao fim.
 
 É isso que eu ensino no *Holding Total*, de 18 a 20 de dezembro, ao vivo pelo Zoom e sem gravação.
 
-🔗 [LINK DA OFERTA -g]
+🔗 https://o.holdingtotal.com.br/web-grupo
 
 Faça a sua inscrição hoje e bloqueie sexta, sábado e domingo na agenda."""),
 'pn03': ('atual', 'última chamada da noite', """Uma pergunta que sempre chega: *"Professor, eu ainda não atuo com holding, consigo acompanhar?"*
 
 Consegue. O Holding Total começa na captação do cliente e vai até a holding entregue, e foi pensado também para quem vai começar em 2027.
 
-🔗 [LINK DA OFERTA -g]
+🔗 https://o.holdingtotal.com.br/web-grupo
 
 São *R$ 297 à vista ou 12x de R$ 32*. Faça a inscrição pelo link."""),
 'pa01': ('ant', 'durante ou logo depois do pitch', """Hoje no Zoom eu mostrei o que acabou na holding familiar em 2026. O que fazer em 2027, do primeiro cliente até a holding entregue, eu ensino inteiro no *Holding Total*, de 18 a 20 de dezembro, ao vivo pelo Zoom.
 
 O investimento é de *R$ 297 à vista ou 12x de R$ 32*, com reembolso em até 2 dias úteis depois do evento se você achar que não valeu.
 
-🔗 [LINK DA OFERTA -ga]
+🔗 https://o.holdingtotal.com.br/web-ga
 
 Garanta a sua vaga pelo link."""),
 'pa02': ('ant', 'última chamada da noite', """*"Já fiz o Holding Total, vale fazer de novo?"* Vale, se você quer trabalhar com o desenho atual: o modelo de três células foi refinado em agosto, e a variante sem doação de quotas nem existia nas turmas anteriores.
 
 A imersão é de 18 a 20 de dezembro, ao vivo pelo Zoom, e não fica gravada.
 
-🔗 [LINK DA OFERTA -ga]
+🔗 https://o.holdingtotal.com.br/web-ga
 
 Faça a inscrição hoje."""),
 }

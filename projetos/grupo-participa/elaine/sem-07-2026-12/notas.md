@@ -397,3 +397,6 @@ atualizado: 2026-11-25
 - EG20 (19:48) e EG21 (20:18) CANCELADAS: eram pitch durante a live, e o pitch só sai com ordem dele. Pitch pronto P01–P06 em noite.py (`python3 -I noite.py pitch P01=HH:MM`). EG22 21:15 e EG23 23:27 (carrinho depois da live, aprovadas pelo Arthur) seguem agendadas.
 - APIs A055 18:27 e A056 19:27 seguem no relógio roda_1512.py.
 - Planilha GRUPO 343–344 (cancelados) e 352–377; NOTAS 358.
+
+## 15/12 17h2x · Links da Sessão com UTM e sck (pedido do Marcos)
+- Slugs fixos do Victor reapontados (content replay → ultimo-encontro-15-12, term carrinho): sv-grupo, sv-api, sv-email, sv-chat (YouTube); novo sv-ga (antigos). Pitch P01–P06 agora com o.guardioesdolegado.com.br/sv-grupo (antes r.guardioesdolegado, sem sck). EG22 e EG23 (já agendadas) seguem com o link r. sem sck. GRUPO 372–377, NOTAS 360.

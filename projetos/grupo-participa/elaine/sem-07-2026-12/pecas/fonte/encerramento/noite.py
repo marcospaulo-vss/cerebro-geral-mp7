@@ -19,7 +19,7 @@ REL = '5cA6PdsKDaji6deogBmc'; GRUPOS = ['120363413175419598', '12036343430858496
 CONT, CONT_G = 'JdyS5RoWxQk57twFG9Im', ['120363409772085182']
 DOM = 'o.guardioesdolegado.com.br'; YT = 'https://www.youtube.com/watch?v=U378wvfMwUM'
 L = lambda s, ant=False: f'https://{DOM}/{s}-{"ga" if ant else "g"}'
-SVG = EP.SVG
+SVG = 'https://o.guardioesdolegado.com.br/sv-grupo'  # 15/12 17h2x: link com sck no padrão do Victor (sendflow|grupo|seminario-elaine-2026-12|ultimo-encontro-15-12|carrinho)
 # código: (hora, slug, título, texto com {L}, gif)  · EG17/EG18/EG19 já saem nos atuais (pecas.py); aqui só a versão dos antigos
 N = {
 'N01': ('17:09', 'faca-a-conta-dos-20', 'A conta dos 20%', """Faça uma conta comigo antes das 19h30. 🧮
