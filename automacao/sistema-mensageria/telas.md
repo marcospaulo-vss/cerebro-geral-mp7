@@ -1,6 +1,6 @@
 ---
 tipo: referencia
-atualizado: 2026-11-26
+atualizado: 2026-12-15
 ---
 
 # Telas
@@ -22,6 +22,8 @@ A página abre numa tela de projetos (2 cartões grandes no centro, antigos pequ
 | **Materiais / Conteúdo** | roteiros, pauta, encontros, oferta, prazos | planilha MATERIAIS + roteiros |
 | **Pessoas** | quem tem acesso, papel, último acesso | tabela acesso |
 | **Atualização** | de quanto em quanto tempo cada dado chega, resposta do servidor | medição da tela |
+
+**HT34 (Holding Total), desde 15/12 (v18):** menu enxuto com 6 abas. Visão geral (enviados e não saídos de hoje, gasto e agendado, ativação dos compradores, por canal, histórico de envios, próximos envios), Ativação, Disparos (Grupo · API · E-mail: peças da planilha por dia, com situação, números, custo, motivo e links), Automações (API: recuperação e pós-compra + fluxograma; E-mail: ActiveCampaign), Agenda e Verba (gasto, agendado, livre, métricas dos envios por canal, cada gasto da API). Disparo e automação ficam separados. A tabela acima é a do Seminário.
 
 ## Gosto do Marcos Paulo (vale para projetos novos)
 

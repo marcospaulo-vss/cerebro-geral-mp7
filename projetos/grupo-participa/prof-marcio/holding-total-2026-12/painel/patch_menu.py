@@ -16,7 +16,9 @@ def api(m, c, b=None):
 x = api('GET', '/workflows/' + WF); no = [n for n in x['nodes'] if n['name'] == 'Tela'][0]; s = no['parameters']['responseBody']; s0 = s
 JA, JB, CA, CB = '/* HT34 menu: início */', '/* HT34 menu: fim */', '/* HT34 menu css: início */', '/* HT34 menu css: fim */'
 for a, b in ((JA, JB), (CA, CB)):
-    if a in s: s = s[:s.index(a)] + s[s.index(b) + len(b):]
+    while a in s:
+        j = s.index(b) + len(b); j += s[j] == '\n'
+        s = s[:s.index(a)] + s[j:]
 for m in ('/* HT34 abas: fim */', '/* HT34 abas css: fim */'):
     if s.count(m) != 1: sys.exit(f'esperava 1x a marca {m!r} e achei {s.count(m)}x')
 js = open(os.path.join(D, 'menu_tela.js'), encoding='utf8').read().strip(); css = open(os.path.join(D, 'menu_tela.css'), encoding='utf8').read().strip()
