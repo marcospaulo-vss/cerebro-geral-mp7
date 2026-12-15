@@ -69,7 +69,7 @@ Como casa (só preenche célula vazia, nunca troca o que alguém escreveu):
 - **E-mail:** campanha do AC com a tag do evento no nome e o código da peça (`ID DA PEÇA`, ex.: E057) no nome; sem código, só se houver uma única campanha da tag a até 15 min.
 - **API:** fica com o script de envio, que já grava o bulkId (a Infobip não deixa achar envio por horário sem ler o log inteiro).
 
-Primeira rodada (15/12 ~19h): 7 peças do Seminário (GRUPO 309 a 316, 11/12) ganharam o id; testado à parte com o HT34 (GRUPO 220, 221, 222, 224, conferidas uma a uma: mesmo texto, mesmo horário). Consultas ao SendFlow: 1 de contas + 2 contas por rodada (12/h), somadas às 72/h do vigia ficam abaixo de 120/h.
+Primeira rodada (15/12 ~11h30): 7 peças do Seminário (GRUPO 309 a 316, 11/12) ganharam o id; testado à parte com o HT34 (GRUPO 220, 221, 222, 224, conferidas uma a uma: mesmo texto, mesmo horário). Consultas ao SendFlow: 1 de contas + 2 contas por rodada (12/h), somadas às 72/h do vigia ficam abaixo de 120/h.
 
 ### A regra do nome, para a equipe (aprovada em 15/12)
 

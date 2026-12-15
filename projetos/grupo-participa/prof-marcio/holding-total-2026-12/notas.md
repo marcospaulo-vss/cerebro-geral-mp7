@@ -255,3 +255,11 @@ atualizado: 2026-11-30
 - API: log da Infobip (48 h) lido inteiro: ativação R$ 9,52 (26, 27, 36); automações do 7946 R$ 1,76 (API 38–43); testes 1203/Arthur R$ 2,55 (não registrados). api-met-06 (11/12) com custo estimado R$ 1.228,24: o log expirou antes de ler. Fora do projeto, no mesmo 7946: ht33-isca-retentativas (R$ 1,92) e HM-ACESSOS (Marketing, R$ 9,40 com teste).
 - E-MAIL: nenhuma campanha do AC saiu desde 10/12 20h33; E-MAIL 36 NÃO ENVIADO.
 - Vigia: ENTREGUES = delivered + read (limitado aos destinatários) e não rebaixa linha para AGENDADO quando o SendFlow limita a leitura (automacao/vigia-envios/n8n/cerebro.js). sem-07 entrou no projetos.json (só GRUPO). NOTAS 93.
+
+## 15/12 manhã · planilha do HT34 organizada (pedido do Marcos: "tudo organizado, o que foi enviado e o que vai ser enviado")
+- Foco até 18/12: ativação (entrar no grupo e fazer o check-in). SMS e ligação não fazem parte do HT34: abas LIGAÇÃO e SMS apagadas (estavam vazias). Abas modelo vazias e com título do Seminário (LISTAS, LIVES, REVISÃO, MATERIAIS, NÚMEROS) escondidas. Ordem nova: PAINEL, ATIVAÇÃO, GRUPO, API, E-MAIL.
+- E-mail: o ActiveCampaign atingiu o limite de envios do mês (informado pelo Marcos); volta em janeiro. Aviso no topo da aba E-MAIL.
+- PAINEL refeito só com fórmulas (estava com o modelo do Seminário, intervalos curtos e "CPL 1 a 5"): peças por canal, enviadas, agendadas, pendentes, não enviadas, envios e custo; ativação dos compradores; próximos disparos de grupo e API a partir de hoje.
+- Status corrigidos (motivo na coluna I, porque a coluna STATUS só aceita o menu): GRUPO 14–22, 24–41 e 43 e E-MAIL 9–13 NÃO ENVIADO (plano trocado pelo Meteórico em 02/12); GRUPO 47–48 NÃO ENVIADO (Congresso adiado); GRUPO 210, 213 e 215 NÃO ENVIADO (sem corte para o Método Perfeito); E-MAIL 35 ENVIADO (AC 4254, 5.639 envios em 10/12 21h03).
+- Todo envio vira documento: `automacao/sistema-mensageria/ferramentas/docs_das_pecas.py` cria um Google Doc por peça ENVIADA ou AGENDADA sem doc (ficha, prévia, copy; a origem antiga da copy fica na ficha) em 01.4.2 › ENVIADOS E AGENDADOS › canal › dia e troca a COPY por "abrir copy". 207 peças.
+- Em aberto: GRUPO 163 e 169–178 (10/12) seguem AGENDADO sem ID (a conferência no SendFlow deu 403 por limite; refazer depois); E1 a E5 do grupo dos compradores (17 a 20/12) dependem do link do Zoom.
