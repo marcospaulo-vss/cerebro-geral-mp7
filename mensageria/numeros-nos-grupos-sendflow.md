@@ -306,5 +306,5 @@ Ordem dele: os números saudáveis (1410, 6536, 0541, 2536, 5975, 1223, 6247) em
 
 - 11h01: 6536, 0541 e 2536 entraram como números de envio em seminario-2026-12, holding-total-2026-12 e congresso-thb-2026-12. Criadores de grupo não mudaram.
 - Conferido logo depois: nenhuma criação de grupo nova nas três.
-- Com isso, todas as campanhas ativas têm os 7 números, menos "Aurum, Platina e Diamante" (fora por ordem dele).
-- As 29 campanhas arquivadas ficaram sem os números (não usadas).
+- 11h10, por ordem dele: os 7 números também nas 30 campanhas arquivadas e na "Aurum, Platina e Diamante". Nas arquivadas, a criação de grupo ficou travada (nenhum número criador), para nunca criar grupo em campanha antiga. Na Aurum, os criadores não mudaram.
+- Conferido: as 110 campanhas têm os 7 números, nenhuma arquivada tem criador e nenhum grupo foi criado.
