@@ -24,6 +24,7 @@ CR = {'sf': {'httpHeaderAuth': {'id': 'loyoIEZbiPm6yu0c', 'name': 'Header Auth a
 PROJ = json.load(open(os.path.join(D, '..', 'projetos.json')))
 KF = {'ponte': open(H('~/.config/planilha/ponte')).read().split()[0], 'ac': cfg('~/.config/activecampaign/base_url').rstrip('/'),
       'ib': 'https://8k6q23.api-us.infobip.com',
+      'ponte_drive': open(H('~/.config/planilha/ponte.bak')).read().split()[0],   # Apps Script com Drive (doc_html, pasta); mesma chave da ponte
       'remetentes': {p['infobip_remetente']: cfg('~/.config/infobip/' + p['infobip_remetente']) for p in PROJ.values() if p.get('infobip_remetente')},
       'alerta_de': cfg('~/.config/infobip/remetente_2976'), 'alerta_para': cfg('~/.config/infobip/teste_1203')}
 EST = H('~/.local/share/vigia/estado.json')

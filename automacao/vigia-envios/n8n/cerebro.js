@@ -161,7 +161,7 @@ function marcaFeitos(est, chave, base, marcos) {
 }
 
 // ---------- conferência por canal ----------
-function confereGrupo(est, ids) {
+function confereGrupo(est, ids, q) {
   const tot = { env: 0, ent: 0, lid: 0 }; const status = new Set(); const erros = []; let agendado = null;
   est.sf = est.sf || {};
   for (const a of ids) {
@@ -181,7 +181,7 @@ function confereGrupo(est, ids) {
     }
     sched = iso(c.scheduledTo);
     if (c.final === 'erro') { status.add('NÃO ENVIADO'); erros.push(c.erro || ''); continue; }
-    if (!c.processed && sched && AGORA > new Date(sched.getTime() + 10 * 60e3)) { status.add('SEM LEITURA'); continue; }   // passou do horário e não deu para ler (limite do SendFlow): não rebaixa a linha para AGENDADO
+    { const qq = sched || q; if (!c.processed && qq && AGORA > new Date(qq.getTime() + 10 * 60e3)) { status.add('SEM LEITURA'); continue; } }   // passou do horário e não deu para ler (limite do SendFlow): não rebaixa a linha para AGENDADO
     if (!c.processed) { status.add('AGENDADO'); if (sched && (!agendado || sched < agendado)) agendado = sched; continue; }
     const MK = [40, 180, 1440, 4320];
     if (momentoDevido(est, 'sf:' + a, sched, MK) != null || !('m' in c)) {
@@ -295,10 +295,22 @@ function projeto(est, chave, p) {
       const r = r0.concat(Array(Math.max(0, larg - r0.length)).fill('')); const n = hi + 1 + i;
       let idt = String(r[m.id]).trim();
       if (canal === 'email' && !idt && 'codlista' in m) { const mm = String(r[m.codlista]).match(/AC (\d+)[–-](\d+)/); if (mm) idt = `AC ${mm[1]}-${mm[2]}`; }
-      if (!idt) return;
+      if (!idt) {   // alarme de atraso (15/12, pedido do Marcos): AGENDADO/PROGRAMADO que passou 30 min da hora sem ID na ferramenta
+        const st0 = 'status' in m ? String(r[m.status]).trim().toUpperCase() : '';
+        const q0 = quandoLinha(r, m);
+        if (/^(AGENDADO|PROGRAMADO)/.test(st0) && q0 && minutos(AGORA, q0) > 30 && minutos(AGORA, q0) < 6 * 60) {
+          const pc = 'peca' in m ? String(r[m.peca]).slice(0, 90) : '';
+          vistos.push([canal.toUpperCase(), aba, n, pc.slice(0, 80), 'pub' in m ? String(r[m.pub]).slice(0, 60) : '', br(q0), 'ATRASADO',
+            '', '', '', '', '', '', '', 'passou da hora e não há envio na ferramenta', '']);
+          alertas.push([`atr:${aba}:${n}:${q0.toISOString()}`, `Peça do ${p.curto} passou da hora e não saiu: ${aba} linha ${n}`,
+            `${pc} (${br(q0)}). A planilha diz ${st0.split(' ')[0]}, mas não achei o envio na ferramenta. Efeito: o público pode estar sem essa mensagem. ` +
+            'O que fazer: confira se foi agendada ou me chame aqui no Claude.']);
+        }
+        return;
+      }
       const q = quandoLinha(r, m); const out = {}; let info = null;
       if (canal === 'grupo') {
-        info = confereGrupo(est, idt.split(/[,; ]+/).map(x => x.trim()).filter(Boolean));
+        info = confereGrupo(est, idt.split(/[,; ]+/).map(x => x.trim()).filter(Boolean), q);
         if (['ENVIADO', 'ENVIADO EM PARTE'].includes(info.status))
           Object.assign(out, { env: info.env, ent: info.ent, pent: pct(info.ent, info.env), lid: info.lid, plid: pct(info.lid, info.ent) });
         Object.assign(out, { cest: 0, custo: 0 });
@@ -358,6 +370,10 @@ function projeto(est, chave, p) {
       const pubTxt = 'pub' in m ? String(r[m.pub]).slice(0, 60) : '';
       vistos.push([canal.toUpperCase(), aba, n, 'peca' in m ? String(r[m.peca]).slice(0, 80) : '', pubTxt, q ? br(q) : '', out.status,
         out.env ?? '', out.ent ?? '', out.lid ?? '', out.cli ?? '', out.fal ?? '', out.cest ?? '', out.creal ?? '', info.erro || '', idt.slice(0, 60)]);
+      if (out.status === 'SEM LEITURA' && q && minutos(AGORA, q) > 30 && minutos(AGORA, q) < 6 * 60)   // alarme de atraso com ID: a ação não rodou
+        alertas.push([`atr:${aba}:${n}:${idt.slice(0, 40)}`, `Peça do ${p.curto} passou da hora e não confirmou envio: ${aba} linha ${n}`,
+          `${'peca' in m ? String(r[m.peca]).slice(0, 90) : ''} (${br(q)}). A ação existe na ferramenta mas não rodou. Efeito: o público pode estar sem essa mensagem. ` +
+          'O que fazer: me chame aqui no Claude para conferir.']);
       if (['NÃO ENVIADO', 'ENVIADO EM PARTE'].includes(out.status))
         alertas.push([`nao:${aba}:${n}:${idt.slice(0, 40)}`, `Um envio do ${p.curto} não saiu: ${aba} linha ${n}`,
           `${'peca' in m ? String(r[m.peca]).slice(0, 90) : ''} para ${pubTxt}. Motivo: ${info.erro || 'sem confirmação de envio'}. ` +
@@ -441,6 +457,76 @@ function gruposBanidos(est, k, p) {
   return al;
 }
 
+// ---------- documento de cada peça (15/12, pedido do Marcos: "faça em back-end"; antes era o docs_das_pecas.py no Mac) ----------
+// Linha ENVIADO ou AGENDADO sem Google Doc na COPY vira doc (título, ficha, prévia, copy) na pasta do evento e a COPY passa a "abrir copy".
+const DOC_CANAL = { GRUPO: 'Grupo · SendFlow', API: 'API · WhatsApp (Infobip)', 'E-MAIL': 'E-mail · ActiveCampaign' };
+const DOC_MAX = 4;   // por rodada de 5 min, para a rodada não ficar lenta
+function ponteDrive(op, extra, chave) {
+  const r = req('pd:' + chave, { svc: 'ponte', method: 'POST', url: K.ponte_drive, body: { op, ...extra } });
+  if (r && r.__erro) throw new Error(r.__erro);
+  return r;
+}
+const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+function corpoEmail(idt) {
+  const mm = String(idt || '').match(/(\d{3,})/); if (!mm) return [null, null];
+  const cm = req('acm:' + mm[1], { svc: 'ac', method: 'GET', url: `${K.ac}/api/3/campaigns/${mm[1]}/campaignMessages` });
+  const lista = (cm && cm.campaignMessages) || []; if (!lista.length) return [null, null];
+  const ms = req('acmsg:' + lista[0].message, { svc: 'ac', method: 'GET', url: `${K.ac}/api/3/messages/${lista[0].message}` });
+  const x = (ms && ms.message) || {}; let t = String(x.html || '');
+  t = t.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<br\s*\/?>|<\/p>|<\/div>|<\/h\d>|<\/li>/gi, '\n').replace(/<[^>]+>/g, '');
+  t = t.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+  t = t.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n\n').trim();
+  return [x.subject || null, t || null];
+}
+function docsDoProjeto(est, chave, p) {
+  if (!p.docs_pasta || !K.ponte_drive) return;
+  const reg = (est.docs = est.docs || {}); let feitos = 0;
+  for (const aba of Object.keys(p.abas)) {
+    if (!DOC_CANAL[aba]) continue;
+    const tudo = ponte('ler', p.planilha, { intervalo: `'${aba}'!A1:AZ420` }) || [];
+    const hi = tudo.slice(0, 12).findIndex(l => l.includes('STATUS') && l.includes('ENVIADOS')); if (hi < 0) continue;
+    const h = {}; tudo[hi].forEach((n, j) => { if (n && !(n in h)) h[n] = j; });
+    if (!('COPY' in h) || !('DATA' in h)) continue;
+    for (let i = hi + 1; i < tudo.length; i++) {
+      const r = tudo[i], n = i + 1, g = k => (k in h && h[k] < r.length ? String(r[h[k]] == null ? '' : r[h[k]]) : '');
+      const st = g('STATUS'), cp = g('COPY').trim();
+      if (!/^(ENVIADO|AGENDADO)/.test(st) || !/^\d\d\/\d\d\/\d{4}/.test(g('DATA'))) continue;
+      if (/^abrir copy$/i.test(cp) || cp.includes('docs.google.com/document')) continue;
+      const rk = `${p.planilha}|${aba}|${n}`; if (reg[rk]) continue;
+      if (feitos >= DOC_MAX) { LOG.push(`docs ${chave}: faltam mais, segue na próxima rodada`); return; }
+      const titulo = `${p.docs_rotulo || p.curto} · ${aba} · ${g('DATA').slice(0, 5)} ${g('HORÁRIO')} · ${g('PEÇA / CAMPANHA')}`.slice(0, 180);
+      let texto = g('TEXTO DA MENSAGEM'), assunto = g('ASSUNTO');
+      if (aba === 'E-MAIL') { const [sj, tx] = corpoEmail(g('ID NA FERRAMENTA')); assunto = sj || assunto; texto = tx || texto; }
+      const ficha = [['Quando', `${g('DATA')} às ${g('HORÁRIO')}`], ['Canal', DOC_CANAL[aba]], ['Conta / formato', g('FORMATO / CONTA') || g('TEMPLATE / NÚMERO')],
+        ['Para quem', g('PÚBLICO / LISTA')], ['Link', g('LINK')], ['Status', st], ['Enviados', g('ENVIADOS')], ['Entregues', g('ENTREGUES')],
+        ['Código da peça', g('ID DA PEÇA') || g('CÓDIGO')], ['ID na ferramenta', g('ID NA FERRAMENTA')],
+        ['Origem da copy (o que estava na planilha)', cp], ['Planilha', `aba ${aba}, linha ${n}`]];
+      const tab = ficha.filter(([, v]) => String(v).trim()).map(([k, v]) => `<tr><td style="padding:3px 10px;color:#555"><b>${esc(k)}</b></td><td style="padding:3px 10px">${esc(v)}</td></tr>`).join('');
+      const arte = g('LINK DA ARTE');
+      const previa = /\.(jpe?g|png|gif|webp)(\?|$)/i.test(arte) ? `<p><img src="${esc(arte)}" width="420"></p>`
+        : arte.startsWith('http') ? `<p>Arte (vídeo/GIF): <a href="${esc(arte)}">${esc(arte.slice(0, 90))}</a></p>`
+        : '<p style="color:#888">Sem arte registrada na planilha (mensagem só de texto).</p>';
+      let copia = texto.trim() ? texto.split('\n').map(esc).join('<br>') : '<i>O texto não ficou registrado na planilha. Ver a origem acima.</i>';
+      if (assunto) copia = `<p><b>Assunto:</b> ${esc(assunto)}</p>` + copia;
+      const html = `<html><body style="font-family:Arial"><h1 style="font-size:18px">${esc(titulo)}</h1>` +
+        `<p style="color:#666">Situação: ${esc(st)}. Tudo o que saiu ou está agendado foi aprovado; este documento guarda a versão final.</p>` +
+        `<h2 style="font-size:14px">Ficha</h2><table style="border-collapse:collapse;font-size:10pt">${tab}</table>` +
+        `<h2 style="font-size:14px">Prévia</h2>${previa}` +
+        `<h2 style="font-size:14px">Copy</h2><div style="border:1px solid #ccc;padding:12px;font-size:11pt;line-height:1.5">${copia}</div></body></html>`;
+      const pastas = (est.docs_pastas = est.docs_pastas || {}); let pai = p.docs_pasta;
+      for (const [j, nome] of ['ENVIADOS E AGENDADOS', aba, g('DATA').slice(0, 5).replace('/', '-')].entries()) {
+        const pk = `${p.docs_pasta}/` + ['ENVIADOS E AGENDADOS', aba, g('DATA').slice(0, 5).replace('/', '-')].slice(0, j + 1).join('/');
+        if (!pastas[pk]) pastas[pk] = ponteDrive('pasta', { id: pai, pai, nome }, 'pasta:' + pk);
+        pai = pastas[pk];
+      }
+      const d = ponteDrive('doc_html', { id: pai, pasta: pai, nome: titulo, html, substituir: false }, 'doc:' + rk);
+      const url = d && d.webViewLink; if (!url) throw new Error('doc sem link: ' + rk);
+      ponte('gravar', p.planilha, { intervalo: `'${aba}'!${col(h['COPY'])}${n}`, valores: [[`=HYPERLINK("${url}";"abrir copy")`]] });
+      reg[rk] = url; feitos++; LOG.push(`doc criado: ${aba} ${n}`);
+    }
+  }
+}
+
 // ---------- rodada ----------
 function rodada() {
   const est = JSON.parse(JSON.stringify(S.est || SEED || {}));
@@ -465,6 +551,7 @@ function rodada() {
       const { vistos, alertas: al } = projeto(est, k, p); alertas.push(...al);
       const usadas = new Set(Object.values(est.sf || {}).map(c => c.conta).filter(Boolean));
       abaVigia(est, p.planilha, p, vistos, contas, usadas);
+      try { docsDoProjeto(est, k, p); } catch (e) { if (e instanceof Need) throw e; LOG.push(`docs ${k}: ${e.message}`); }
     } catch (e) {
       if (e instanceof Need) throw e;
       LOG.push(`ERRO no projeto ${k}: ${e.message}`);

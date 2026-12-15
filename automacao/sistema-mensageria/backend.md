@@ -95,7 +95,8 @@ A planilha de mensageria é o sistema: uma linha por peça. O que roda sozinho:
 | Casar a linha com o envio na ferramenta (grava ID NA FERRAMENTA) | a cada 15 min | n8n `[vigia] casar peças com envios` |
 | Conferir cada envio com ID: status, enviados, entregues, custo; sinal verde/vermelho na aba VIGIA | a cada 5 min | n8n vigia |
 | PAINEL do evento (canais, custo, ativação, próximos disparos) | na hora (fórmula) | aba PAINEL |
-| Doc no Drive de toda peça ENVIADA ou AGENDADA sem doc, link "abrir copy" na COPY | de hora em hora, 7h40 a 23h40 | launchd `com.mp7.docs-pecas` no Mac (log `~/.local/share/mp7/docs_pecas.log`) |
+| Doc no Drive de toda peça ENVIADA ou AGENDADA sem doc, link "abrir copy" na COPY | a cada 5 min (até 4 docs por rodada) | n8n vigia, função `docsDoProjeto` (projeto com `docs_pasta` no `vigia-envios/projetos.json`). Desde 15/12 não depende do Mac; o launchd antigo foi desligado e o `docs_das_pecas.py` ficou só para uso manual |
+| Alarme de atraso: linha AGENDADO/PROGRAMADO que passou 30 min da hora sem envio na ferramenta (ou com ação que não rodou) | a cada 5 min, janela de 30 min a 6 h | n8n vigia: linha ATRASADO na aba VIGIA e aviso no WhatsApp de teste (1203), uma vez por peça |
 
 O que continua na mão (na sessão, nunca sem ordem): criar a linha da peça e agendar na ferramenta. Regra do nome acima.
 Limite: o doc de uma peça AGENDADA é feito com o texto da planilha naquela hora; se a copy mudar depois, atualizar o doc (não cria outro).
