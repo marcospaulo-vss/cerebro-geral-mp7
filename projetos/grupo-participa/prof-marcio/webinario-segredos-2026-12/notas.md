@@ -76,3 +76,4 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - pn01 (Holding Total, link o.holdingtotal.com.br/web-grupo) AGENDADO 20:48 pelo 1410, texto marcando todos, Segredos #1/#2 + 6 grupos do HT. Teste no Contingência 20:44. Script `pecas/fonte/pitch_noite.py`.
 - 1ª tentativa 20:43 recusada pelo SendFlow (tipo `textMessage` inválido; o certo é `extendedTextMessage`): nada saiu.
 - pn02, pn03 e antigos (pa01/pa02): não enviados, sem ordem. Planilha GRUPO 322, NOTAS 116.
+- 20:46: mensagem da Secretaria ("Dúvidas? Fale com a Secretaria: https://hm.nivelouro.com.br/secretariac") AGENDADA 20:51 pelo 1410 nos mesmos 8 grupos, logo após o pn01. Teste no Contingência 20:46. GRUPO 327, NOTAS 117.
