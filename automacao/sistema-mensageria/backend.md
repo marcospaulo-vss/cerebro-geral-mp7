@@ -85,3 +85,17 @@ Todo envio leva o código da peça (a coluna `ID DA PEÇA` da planilha) no nome,
 - Congresso THB (15 a 17/01): entrar em `projetos.json` quando a planilha de mensageria dele existir. Webinário de 15/12 já está dentro da planilha do HT34.
 - Etapa D (alarme de peça AGENDADA com hora passada e sem envio) e F (tela lendo o mesmo cadastro) seguem.
 - Cabeçalhos das seções 2 e 3 do GRUPO do HT34 (linhas 46 e 56) não têm os títulos STATUS e ID NA FERRAMENTA; os dados estão alinhados ao cabeçalho da linha 6, que é o que o vigia e o casamento usam. Só cosmético.
+
+## Como funciona a partir de 15/12 (HT34 no modelo)
+
+A planilha de mensageria é o sistema: uma linha por peça. O que roda sozinho:
+
+| O quê | Quando | Onde |
+|---|---|---|
+| Casar a linha com o envio na ferramenta (grava ID NA FERRAMENTA) | a cada 15 min | n8n `[vigia] casar peças com envios` |
+| Conferir cada envio com ID: status, enviados, entregues, custo; sinal verde/vermelho na aba VIGIA | a cada 5 min | n8n vigia |
+| PAINEL do evento (canais, custo, ativação, próximos disparos) | na hora (fórmula) | aba PAINEL |
+| Doc no Drive de toda peça ENVIADA ou AGENDADA sem doc, link "abrir copy" na COPY | de hora em hora, 7h40 a 23h40 | launchd `com.mp7.docs-pecas` no Mac (log `~/.local/share/mp7/docs_pecas.log`) |
+
+O que continua na mão (na sessão, nunca sem ordem): criar a linha da peça e agendar na ferramenta. Regra do nome acima.
+Limite: o doc de uma peça AGENDADA é feito com o texto da planilha naquela hora; se a copy mudar depois, atualizar o doc (não cria outro).
