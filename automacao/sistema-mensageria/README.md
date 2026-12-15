@@ -8,7 +8,7 @@ status: no ar (Seminário da Dra. Elaine, 07/12/2026); modelo para os próximos 
 
 O sistema que o Marcos Paulo usa para ver e decidir a mensageria de um evento numa tela só: o que saiu, o que está agendado, o que falta, quem recebeu, quanto custou e o que precisa de aprovação. Nasceu do pedido de 18/11/2026 ("meu maior gargalo é saber o que está acontecendo e o que não está") e entrou no ar em 24/11/2026 para o Seminário de Estruturação Patrimonial da Família (Dra. Elaine Montenegro, tag `sem-07-2026-12`).
 
-- **Endereço:** `https://n8n.grupoparticipa.app.br/webhook/painel-seminario`. Entra com e-mail e senha (login do próprio sistema). A chave antiga de leitura fica só em `~/.config/painel/sem-07`.
+- **Endereço:** `https://n8n.grupoparticipa.app.br/webhook/painel-seminario` (cópia em `https://ideal-orangered-meerkat-89.hostingersite.com/`). **Desde 15/12 abre sem login** (ordem do Marcos; ver [[versoes]] v16): qualquer pessoa com o endereço vê tudo e usa as chaves. A chave antiga de leitura fica só em `~/.config/painel/sem-07`.
 - **Onde roda:** tudo no n8n da casa (sem Vercel, Supabase ou servidor novo). A página é um HTML único servido por um webhook. Os dados vêm de outro webhook que junta tabelas do n8n.
 - **Código:** `projetos/grupo-participa/elaine/sem-07-2026-12/painel/` (o projeto do Seminário é o primeiro; projeto novo copia essa pasta, ver [[novo-projeto]]).
 - **O painel não dispara peça.** Ele lê, aprova, organiza e grava na planilha; envio de disparo só por ordem do Marcos Paulo, fora do painel. **Atenção:** o administrador consegue, por chave no painel, ligar e desligar o onboarding (API e e-mail) e as automações do AC e trocar a descrição do grupo: ligar o onboarding faz sair mensagem paga. Ver [[plano-melhorias]] item 1.

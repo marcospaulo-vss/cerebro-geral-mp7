@@ -152,7 +152,7 @@ F['[sem-07-2026-12] PAINEL · grupos']=([t0,lg,fq,qp,sf,sd,gq,gw,gr1,gr2],{**lig
 import base64
 b64=lambda f,m: 'data:'+m+';base64,'+base64.b64encode(open(D+'/marca/'+f,'rb').read()).decode()
 TELA=open(D+'/tela.html').read()
-for k,v in (('%%SEMV%%',b64('sem-vertical.svg','image/svg+xml')),('%%SEMH%%',b64('sem-horizontal.svg','image/svg+xml')),('%%SIMB%%',b64('sem-simbolo.svg','image/svg+xml')),('%%HT%%',b64('ht.png','image/png')),('%%PB%%',b64('patrimonio-brasil.jpg','image/jpeg')),*[('%%F'+w+'%%',b64('neuetra-'+w+'.woff2','font/woff2')) for w in ('400','500','600','700')]): TELA=TELA.replace(k,v)
+for k,v in (('%%SEMV%%',b64('sem-vertical.svg','image/svg+xml')),('%%SEMH%%',b64('sem-horizontal.svg','image/svg+xml')),('%%SIMB%%',b64('sem-simbolo.svg','image/svg+xml')),('%%HT%%',b64('ht.png','image/png')),('%%PB%%',b64('patrimonio-brasil.jpg','image/jpeg')),('%%ABERTO%%',open(H('~/.config/painel/aberto')).read().strip() if os.path.exists(H('~/.config/painel/aberto')) else ''),*[('%%F'+w+'%%',b64('neuetra-'+w+'.woff2','font/woff2')) for w in ('400','500','600','700')]): TELA=TELA.replace(k,v)
 t=[no(0,'Abrir painel','webhook',2.1,{'httpMethod':'GET','path':'painel-seminario','authentication':'none','responseMode':'responseNode','options':{}},webhookId='c1f0a2d4-5b6e-4f70-8a91-0b2c3d4e5f60'),no(1,'Tela','respondToWebhook',1.4,{'respondWith':'text','responseBody':TELA,'options':{'responseHeaders':{'entries':[{'name':'Content-Type','value':'text/html; charset=utf-8'},{'name':'Cache-Control','value':'no-store'}]}}})]
 F['[sem-07-2026-12] PAINEL · tela']=(t,liga(t))
 import alarme_fluxo
