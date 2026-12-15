@@ -199,7 +199,7 @@ for velho in bk[:-30]:
 print('cópia dos fluxos atuais em',pasta,'(para voltar: python3 -I volta.py',os.path.basename(pasta)+')')
 for nome,(nos,con) in F.items():
     bd={'name':nome,'nodes':nos,'connections':con,'settings':{**S,**({'errorWorkflow':ALID} if ALID and 'ALARME' not in nome else {}),**({'saveDataErrorExecution':'none','saveManualExecutions':False} if 'acesso' in nome or 'ações' in nome else {})}}
-    r=api('PUT','/workflows/'+ja[nome],bd) if nome in ja else api('POST','/workflows',bd); api('POST',f"/workflows/{r['id']}/activate"); print(r['id'],nome)
+    r=api('PUT','/workflows/'+ja[nome],bd) if nome in ja else api('POST','/workflows',bd); api('POST',f"/workflows/{r['id']}/"+('deactivate' if nome.endswith('PAINEL · tela') else 'activate')); print(r['id'],nome)  # tela pública do n8n desligada em 15/12: o sistema é só o da Hostinger (site/publicar.py lê a tela pela API)
 # inscrições: ramo lateral no fluxo que já lê a planilha a cada 2 minutos (não muda o envio)
 W='GJrngcnDNPAi10GO'; x=api('GET','/workflows/'+W); nos=[n for n in x['nodes'] if n['name'] not in ('Painel: inscrições','Painel: guardar inscrições')]
 p1=js(90,'Painel: inscrições','coleta_leads.js',onError='continueRegularOutput'); p2=guarda(91,'Painel: guardar inscrições'); p2['onError']='continueRegularOutput'
@@ -207,4 +207,4 @@ p1['position']=[448,620]; p2['position']=[672,620]; nos+=[p1,p2]; con=x['connect
 if not any(q['node']==p1['name'] for q in g): g.append({'node':p1['name'],'type':'main','index':0})
 con[p1['name']]={'main':[[{'node':p2['name'],'type':'main','index':0}]]}
 api('PUT','/workflows/'+W,{'name':x['name'],'nodes':nos,'connections':con,'settings':{k:v for k,v in x['settings'].items() if k in ('executionOrder','timezone')}}); print(W,'inscrições no painel')
-print('link: https://n8n.grupoparticipa.app.br/webhook/painel-seminario#<chave em ~/.config/painel/sem-07>')
+print('agora publique: python3 -I automacao/sistema-mensageria/site/publicar.py --enviar (o sistema só existe na Hostinger)')

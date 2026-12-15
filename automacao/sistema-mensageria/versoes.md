@@ -29,6 +29,7 @@ Detalhe técnico de cada versão no README do código: `projetos/grupo-participa
 
 | v15 | 15/12 | HT34 com tudo da planilha: a coleta lê as 3 abas inteiras (até a linha 420, antes parava na 150) e as etapas novas (Onda 1 e 2, Segredos, Vídeo, Ações, Webinário 2027, Ativação), sem LIGAÇÃO e SMS (abas apagadas; a coleta tinha parado às 11h33 por isso). Cada peça mostra o motivo de NÃO ENVIADO, "Conferido na ferramenta" (ID preenchido pelo casamento), o sinal do vigia e os custos estimado e real; o link do doc da peça ("Copy no Drive") já vem da coluna COPY. Subida só do fluxo da tela e da coleta do HT34 (sem regravar os fluxos do Seminário) |
 | v16 | 15/12 | **Sem login, por ordem do Marcos (15/12, escolheu "aberto para qualquer um" depois do aviso de risco).** A página entra sozinha com o usuário "Acesso aberto" (administrador, sessão até 2100). Quem tiver o endereço vê tudo e usa as chaves que ligam envio. O token fica em `~/.config/painel/aberto` e entra na página na subida (marcador `%%ABERTO%%`). Para voltar a pedir senha: apagar as linhas `user:acesso-aberto@sistema.local` e a `sess:` dele na tabela de acesso |
+| v17 | 15/12 | Só a Hostinger: página pública do n8n desligada (o fluxo da tela fica desligado e serve de fonte; `sobe_painel.py` e `patch_ativacao.py` não o religam). Endereço novo `mensageria.grupoparticipa.app.br` criado na Hostinger e já com a página; falta o DNS no Cloudflare. `publicar.py` publica nos dois endereços |
 
 ## Próximos passos
 

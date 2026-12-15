@@ -3,7 +3,7 @@ Uso: rodar usuario_teste.py cria antes e apaga depois. Precisa do Playwright (ro
 Fotos saem na pasta atual: rode de uma pasta temporária, nunca do repositório."""
 import os
 from playwright.sync_api import sync_playwright
-B='https://n8n.grupoparticipa.app.br/webhook/painel-seminario'; t=open(os.path.expanduser('~/.local/share/painel/sess')).read().strip()
+B='https://ideal-orangered-meerkat-89.hostingersite.com/'  # trocar por https://mensageria.grupoparticipa.app.br/ quando o DNS estiver feito; t=open(os.path.expanduser('~/.local/share/painel/sess')).read().strip()
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/Users/admcsm/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell')
     for nome,w,h in (('d',1440,900),('m',390,844)):

@@ -35,4 +35,4 @@ pasta = os.path.expanduser('~/.local/share/painel/backup/' + time.strftime('%Y%m
 open(os.open(pasta + f'/{WF}.json', os.O_CREAT | os.O_WRONLY, 0o600), 'w').write(json.dumps(x, ensure_ascii=False))
 no['parameters']['responseBody'] = s
 api('PUT', '/workflows/' + WF, {'name': x['name'], 'nodes': x['nodes'], 'connections': x['connections'], 'settings': {k: v for k, v in x['settings'].items() if k in ('executionOrder', 'timezone', 'errorWorkflow')}})
-api('POST', f'/workflows/{WF}/activate'); print('tela no ar com a aba Ativação · cópia em', pasta)
+print('tela gravada com a aba Ativação (o fluxo fica desligado; publique com site/publicar.py --enviar) · cópia em', pasta)
