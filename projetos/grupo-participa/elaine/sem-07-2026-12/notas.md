@@ -404,3 +404,4 @@ atualizado: 2026-11-25
 ## 15/12/2026 20:44 · pitch no Seminário (ordem do Marcos 20h4x)
 - P01 (Sessão de Viabilidade, link o.guardioesdolegado.com.br/sv-grupo) AGENDADO 20:51 pelo 1223 nos 4 grupos atuais. Teste no Contingência 20:46.
 - P02–P06 e grupos antigos: não enviados, sem ordem. Planilha GRUPO 372, NOTAS 362.
+- 20:56: Marcos achou o P01 "muito cru". P02–P06 reescritos com informação da Sessão (o que acontece, como funciona depois, Família Unida, imposto e devolução, última hora), fatos de transcricoes/resumo-dia4.md. Prévia no Contingência pelo 1223. Nada agendado; esperam ordem. GRUPO 373–377, NOTAS 363.

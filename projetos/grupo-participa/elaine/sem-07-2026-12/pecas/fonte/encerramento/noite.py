@@ -141,29 +141,45 @@ PITCH = {
 
 Garanta a sua:
 🔗 {SVG}"""),
-'P02': ('Pitch · o primeiro passo', f"""Na construção de uma casa, ninguém começa pelo telhado. 🏡
+# 15/12 20h5x: P02–P06 reescritos (Marcos: "muito crua, mais informações sobre a sessão, um motivo para acessar").
+# Fatos de transcricoes/resumo-dia4.md e resumo-noite3.md: sala privada no Zoom com a equipe, diagnóstico item por item, resposta honesta,
+# ligação em 2 dias úteis ou cancela, declaração de IR, Família Unida, imposto 8% → 21%, devolução se inviável, 23h59 e depois valor e agenda do site.
+'P02': ('Pitch · o que acontece na Sessão', f"""Muita gente me perguntou hoje: *"Doutora, o que acontece na Sessão de Viabilidade?"* 🔑
 
-Na organização do patrimônio, o primeiro passo é a Sessão de Viabilidade: é ali que a gente descobre o que faz sentido para a sua família, antes de gastar com qualquer outra coisa.
+É uma reunião individual, online, numa sala privada do Zoom, comigo e com a minha equipe. Eu olho o patrimônio da sua família item por item: o que vocês têm, em nome de quem está, quanto custaria um inventário hoje e para onde você quer levar esses bens.
+
+No fim, eu digo com clareza qual é o caminho certo para vocês. Se a estrutura não fizer sentido para a sua família, eu digo isso também.
+
+Garanta a sua Sessão pelo link:
+🔗 {SVG}"""),
+'P03': ('Pitch · como funciona depois', f"""Depois que você garante a Sessão de Viabilidade, o caminho é simples: 📋
+
+1️⃣ Em até 2 dias úteis a minha equipe liga para marcar o dia e o horário.
+2️⃣ Você separa a declaração do Imposto de Renda e chama quem decide com você em casa.
+3️⃣ No dia, a gente se encontra no Zoom e eu faço o diagnóstico da sua família.
+
+Se a equipe não ligar em 2 dias úteis, você pode cancelar sem precisar explicar nada.
+
+Garanta a sua pelo link:
+🔗 {SVG}"""),
+'P04': ('Pitch · decidir em família', f"""Li muito no chat hoje: *"Preciso conversar com a minha família antes."* 💛
+
+Por isso, quem garante a Sessão de Viabilidade hoje recebe o *Programa Família Unida*: vídeos que eu gravei para explicar ao seu cônjuge e aos seus filhos o que é o inventário, o que a gente vai construir e por que vale fazer agora.
+
+Assim a conversa em casa não depende só de você.
 
 🔗 {SVG}"""),
-'P03': ('Pitch · decidir em família', f"""Muita gente no chat decidiu hoje junto com quem decide em casa. 💛
+'P05': ('Pitch · o imposto vai subir', f"""O imposto sobre herança pode passar de 8% para até 21% com a reforma tributária. 📈
 
-Quem garante a Sessão de Viabilidade hoje recebe o *Família Unida*, para continuar essa conversa com a família.
+Quem faz a Sessão de Viabilidade agora planeja com as regras de hoje. E, se no diagnóstico eu concluir que a estrutura não é viável para a sua família, você recebe de volta o valor da Sessão.
 
-🔗 {SVG}"""),
-'P04': ('Pitch · o custo de esperar', f"""O Rafael perdeu mais de 600 mil porque a família deixou para depois. 🏠
-
-A Sessão de Viabilidade custa uma fração disso, e é o passo que evita essa história na sua família.
-
-🔗 {SVG}"""),
-'P05': ('Pitch · o imposto vai subir', f"""O imposto sobre herança pode passar de 8% para até 21%. 📈
-
-Quem se organiza antes faz a conta com as regras de hoje. A Sessão de Viabilidade fecha hoje às 23h59.
-
+A condição deste Seminário fecha hoje às 23h59.
 🔗 {SVG}"""),
 'P06': ('Pitch · última hora', f"""⏰ *Última hora.*
 
-A Sessão de Viabilidade fecha às 23h59. Depois disso, a condição de 2026 não volta.
+A Sessão de Viabilidade com a condição deste Seminário fecha às 23h59. Depois disso, volta o valor do site e a agenda normal.
+
+Na Sessão eu olho o caso da sua família e mostro, com números, o caminho certo para vocês, antes de gastar com qualquer outra coisa.
 
 Se você ficou de conversar em casa, a hora é agora:
 🔗 {SVG}"""),
