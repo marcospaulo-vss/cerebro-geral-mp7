@@ -26,7 +26,7 @@ Pedido do Marcos Paulo em 07/12/2026: tudo o que foi agendado, enviado ou cancel
 
 ## Para ligar um envio novo
 
-Ao agendar ou enviar, ponha o id da ferramenta na coluna `ID NA FERRAMENTA` da linha. O resto é sozinho. Projeto novo: uma entrada em `projetos.json` (planilha, tag do AC, remetente da Infobip, prefixo do launchd, domínio dos links).
+Desde 15/12 o id entra sozinho: o fluxo `[vigia] casar peças com envios` (KZmvR5MTLE5TmDTT, a cada 15 min, código em `casar/`) acha a ação do SendFlow ou a campanha do AC da linha e grava na coluna `ID NA FERRAMENTA` (só célula vazia). Regras do casamento em [[automacao/sistema-mensageria/backend]]. Na API, o script de envio continua gravando o bulkId. Se o casamento não achar, colar o id à mão ainda funciona. Projeto novo: uma entrada em `projetos.json` (planilha, tag do AC, remetente da Infobip, prefixo do launchd, domínio dos links).
 
 ## Cuidados
 

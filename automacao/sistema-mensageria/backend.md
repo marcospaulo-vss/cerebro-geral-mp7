@@ -1,7 +1,7 @@
 ---
 tipo: spec
 atualizado: 2026-12-15
-status: proposta (aguarda ok do Marcos Paulo)
+status: em construção (ok do Marcos Paulo em 15/12; etapa A e C feitas em cima do vigia)
 ---
 
 # Back-end do sistema de mensageria: tudo automático
@@ -51,3 +51,37 @@ O que continua manual: decidir a peça, aprovar a copy e dar a ordem de envio.
 | F | Front: a tela lê só o livro | A tela não lê mais a planilha |
 
 Regra: tudo novo com prefixo `livro_`/`[LIVRO]`, separado do painel atual, até a etapa F.
+
+## Andamento (15/12, 2ª parte): construir em cima do vigia, não ao lado
+
+Ao começar a etapa A, achei que metade do back-end já existe e roda no n8n: o **vigia de envios** ([[automacao/vigia-envios/README]]). Ele já lê a planilha de cada projeto, confere cada envio na ferramenta e grava status, números e custo de volta. Criar `livro_projetos`/`livro_pecas` ao lado duplicaria o vigia. Então:
+
+| Peça do desenho | Onde ficou |
+|---|---|
+| 1 Cadastro de projetos | `automacao/vigia-envios/projetos.json` (já usado pelo vigia; ganhou o campo `tag`) |
+| 2 Livro de peças | A própria planilha de mensageria (aba API, GRUPO, E-MAIL), uma linha por peça |
+| 3 Coletores | Vigia (SendFlow, AC, Infobip, Switchy), a cada 5 min |
+| **O buraco que faltava** | O vigia só confere a linha que tem **ID NA FERRAMENTA**, e esse id era colado à mão. Em 15/12: HT34 com 18 linhas ENVIADO/AGENDADO sem id; Seminário com 234 no GRUPO |
+| Fecha o buraco | **`[vigia] casar peças com envios`** (n8n KZmvR5MTLE5TmDTT, a cada 15 min, código em `automacao/vigia-envios/casar/`): acha a ação do SendFlow ou a campanha do AC de cada peça e grava o id sozinho |
+
+Como casa (só preenche célula vazia, nunca troca o que alguém escreveu):
+- **Grupo:** ação do SendFlow até 15 min do horário da linha **e** com o link da linha (slug do Switchy) ou o começo do texto da mensagem. Teste no Contingência nunca casa. Várias ações (grupos atuais + antigos) entram juntas, separadas por vírgula.
+- **E-mail:** campanha do AC com a tag do evento no nome e o código da peça (`ID DA PEÇA`, ex.: E057) no nome; sem código, só se houver uma única campanha da tag a até 15 min.
+- **API:** fica com o script de envio, que já grava o bulkId (a Infobip não deixa achar envio por horário sem ler o log inteiro).
+
+Primeira rodada (15/12 ~19h): 7 peças do Seminário (GRUPO 309 a 316, 11/12) ganharam o id; testado à parte com o HT34 (GRUPO 220, 221, 222, 224, conferidas uma a uma: mesmo texto, mesmo horário). Consultas ao SendFlow: 1 de contas + 2 contas por rodada (12/h), somadas às 72/h do vigia ficam abaixo de 120/h.
+
+### A regra do nome, para a equipe (aprovada em 15/12)
+
+Todo envio leva o código da peça (a coluna `ID DA PEÇA` da planilha) no nome, na ferramenta:
+- **AC:** `[<tag>] E-MAIL · <código> · <assunto curto>` (ex.: `[sem-07-2026-12] E-MAIL · E057 · DIA 5`). É assim que o casamento acha a campanha.
+- **Infobip:** bulkId = código da peça.
+- **SendFlow:** o link da peça na mensagem (cada peça tem o seu link curto, [[links-camuflados-por-canal]]). Sem link, o texto da planilha tem de ser o texto enviado.
+- **Switchy:** um slug por peça e canal.
+
+### O que falta
+
+- Seminário: abas API e E-MAIL sem a coluna ID NA FERRAMENTA e fora do vigia (o painel do seminário cuida delas). Encerra hoje; não vale migrar.
+- Congresso THB (15 a 17/01): entrar em `projetos.json` quando a planilha de mensageria dele existir. Webinário de 15/12 já está dentro da planilha do HT34.
+- Etapa D (alarme de peça AGENDADA com hora passada e sem envio) e F (tela lendo o mesmo cadastro) seguem.
+- Cabeçalhos das seções 2 e 3 do GRUPO do HT34 (linhas 46 e 56) não têm os títulos STATUS e ID NA FERRAMENTA; os dados estão alinhados ao cabeçalho da linha 6, que é o que o vigia e o casamento usam. Só cosmético.
