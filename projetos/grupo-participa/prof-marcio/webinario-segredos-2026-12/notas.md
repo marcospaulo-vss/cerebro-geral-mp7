@@ -60,3 +60,4 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - Templates submetidos como Utilidade (molde dos sem_07 zoom_*_u1t): webinario_2026_12_convite_u1t e _u2t, pouco_u1t, comecou_u1t (pecas/api/tpl_web2027.py). Botão o.holdingtotal.com.br/a-holding-acabou-ao-vivo-ap.
 - Grupo do webinário passou do 6247 (foto da Elaine) para o 1410 nos envios das 12:27 em diante e na troca de nome das 19:27.
 - Planilha HT34: API 46–49, NOTAS 98–99.
+- 15/12 13h07 · api-web-01 ENVIADA: convite_u2i com imagem para 1.103 números dos grupos do webinário (bulk webinario-segredos-2026-12-api-web-01, ~R$ 88,24). API 47, NOTAS 101.
