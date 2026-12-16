@@ -3,7 +3,7 @@ Aba Ativação do HT34 no sistema (pedido do Marcos Paulo, 14/12: "dashboard de 
 preencheu ou não o link do sócio, com o fluxo ativo e os disparos, atualizando sozinho").
 Fluxo "[holding-total-2026-12] PAINEL · ativação", a cada 10 minutos, só leitura nas ferramentas:
 - planilha "Controle de ativação · HT34" (13ZFdEXr…): Compradores HT 34, Ativação Sócios HT 34, [BASE] Vendas Aprovadas (compra fora do CONFIG) e [BASE] Obvio;
-- planilha de MENSAGERIA, aba API linhas 26 a 35: as rodadas da ativação recorrente (api-ativ-01 a 10);
+- planilha de MENSAGERIA, aba API linhas 26 a 60 (16/12: era 26 a 35): as rodadas da ativação recorrente (api-ativ-01 a 10);
 - log da Infobip por bulk (ht34-api-ativ-NN), guardado por messageId (o log some em 48 h); cliques do Switchy dos dois botões;
 - tabelas do n8n: vídeo de onboarding (ht34_onb_enviados), toques em "Já fiz" (ht34_onb_cliques), lembrete de check-in do AC (ht34_rec_enviados).
 Grava a chave ativ34 na ht34_painel (só contagens, nenhum nome ou telefone) e a aba ATIVAÇÃO da planilha de MENSAGERIA.
@@ -70,7 +70,7 @@ const porBulk = {}; for (const v of Object.values(S.log)) { if (!v.b) continue; 
   if (['DELIVERED', 'SEEN'].includes(v.g)) o.ent++; else if (v.g === 'PENDING') o.pen++; else o.fal++; o.custo += v.p; }
 const cli = {}; for (const l of ((($('Cliques do Switchy').first().json.body || {}).data || {}).links || [])) cli[l.id] = l.clicks;
 const disp = (R('Disparos') || []).filter((r) => String(r[20] || '').startsWith('api-ativ')).map((r) => {
-  const pb = /segmentada/i.test(String(r[3] || '')) ? 'SEGMENTADO' : String(r[3] || '').includes('check-in') ? 'CHECK-IN' : 'GRUPO', bl = String(r[21] || ''), lb = porBulk[bl] || {};
+  const pb = /segmentada|mensagem nova/i.test(String(r[3] || '')) ? 'SEGMENTADO' : String(r[3] || '').includes('check-in') ? 'CHECK-IN' : 'GRUPO', bl = String(r[21] || ''), lb = porBulk[bl] || {};
   const env = parseInt(String(r[8] || '').replace(/\D/g, '')) || 0;
   return { cod: r[20], data: r[1], hora: r[2], pub: pb, status: r[7] || '', env, ent: bl ? (lb.ent || 0) : null, fal: bl ? (lb.fal || 0) : null,
     custo: bl && lb.custo ? Math.round(lb.custo * 100) / 100 : (env ? Math.round(env * 8) / 100 : 0) };
@@ -98,11 +98,11 @@ const kAt = (t) => { let v = null; for (const p of S.hist) { if (p.t <= t) v = p
 const gAt = (t) => { let v = null; for (const p of S.hist) { if (p.t <= t) v = p.g; else { if (v == null) v = p.g; break; } } return v; };
 const ms = (d, h) => { const [dd, mm, yy] = String(d).split('/'); return Date.parse(`${yy}-${mm}-${dd}T${h}:00-03:00`); };
 const JAN = 3 * 3600e3, cx0 = Date.parse('2026-12-14T13:36:00-03:00');
-const janela = (t0) => { const t1 = Math.min(t0 + JAN, agoraMs0); return { ent: EV.filter((e) => e[1] && e[0] >= t0 && e[0] < t1).length, cliG: dC(SL.g, t0, t1), cliK: dC(SL.k, t0, t1),
+const janela = (t0, tn) => { const t1 = Math.min(t0 + JAN, tn || Infinity, agoraMs0); return { ent: EV.filter((e) => e[1] && e[0] >= t0 && e[0] < t1).length, cliG: dC(SL.g, t0, t1), cliK: dC(SL.k, t0, t1),
   ck: (kAt(t1) ?? 0) - (kAt(t0) ?? 0), gr: (gAt(t1) ?? 0) - (gAt(t0) ?? 0), ate: t1 }; };
 const porDisp = disp.filter((d) => /^ENVIADO/.test(d.status)).map((d) => ({ cod: d.cod, canal: 'API', pub: d.pub, t: ms(d.data, d.hora), env: d.env }))
   .concat(gpc.filter((g) => /^ENVIADO/.test(g.status)).map((g) => ({ cod: g.cod, canal: 'GRUPO', pub: 'GIF', t: ms(g.data, g.hora), env: null })))
-  .filter((x) => x.t).sort((a, b) => a.t - b.t).map((x) => ({ ...x, ...janela(x.t) }));
+  .filter((x) => x.t).sort((a, b) => a.t - b.t).map((x, i, a) => ({ ...x, ...janela(x.t, a[i + 1] && a[i + 1].t) }));
 const serie = []; { const h0 = Math.floor((agoraMs0 - 47 * 3600e3) / 3600e3) * 3600e3;
   for (let t = h0; t <= agoraMs0; t += 3600e3) serie.push([t, EV.filter((e) => e[1] && e[0] >= t && e[0] < t + 3600e3).length, dC(SL.g, t, t + 3600e3), dC(SL.k, t, t + 3600e3)]); }
 const cx = { serie, porDisp, desde: cx0, tot: { ent: EV.filter((e) => e[1] && e[0] >= cx0).length, sai: EV.filter((e) => !e[1] && e[0] >= cx0).length, cliG: SL.g.reduce((s, k) => s + (cli[k] || 0), 0), cliK: SL.k.reduce((s, k) => s + (cli[k] || 0), 0),  // links só da ativação: o total é desde 14/12
@@ -135,15 +135,18 @@ const linhas = [
   ['Ativados', soc.ativados, pc(soc.ativados, soc.total), ''],
   ['', '', '', ''], ['FLUXOS AUTOMÁTICOS', 'Envios', 'Resultado', ''],
   ['Vídeo de onboarding (na compra)', onb, jaFiz + ' tocaram em Já fiz', ''], ['Lembrete do check-in (AC, 24 h depois)', lemb, '', ''],
-  ['Ativação recorrente · check-in', fluxo.recCheckin, (fluxo.cliCheckin ?? '—') + ' cliques', ''], ['Ativação recorrente · grupo', fluxo.recGrupo, (fluxo.cliGrupo ?? '—') + ' cliques', ''],
+  ['Ativação recorrente por API (' + fluxo.rodadas + ' rodadas enviadas)', fluxo.recCheckin + fluxo.recGrupo + fluxo.recSeg, (fluxo.cliCheckin ?? '—') + ' cliques check-in · ' + (fluxo.cliGrupo ?? '—') + ' cliques grupo', ''],
+  ['', '', '', ''], ['EVOLUÇÃO POR DIA (último retrato do dia)', 'Compradores', 'Check-in · grupo', 'Ativados'],
+  ...Object.values(S.hist.reduce((o, p) => { const d = new Date(p.t - 3 * 3600e3).toISOString().slice(0, 10); o[d] = p; return o; }, {})).map((p) => {
+    const d = new Date(p.t - 3 * 3600e3).toISOString(); return [d.slice(8, 10) + '/' + d.slice(5, 7) + ' ' + d.slice(11, 16), p.c, p.k + ' (' + pc(p.k, p.c) + ') · ' + p.g + ' (' + pc(p.g, p.c) + ')', p.a + ' (' + pc(p.a, p.c) + ')']; }),
   ['', '', '', ''], ['CLIQUES × ENTRADAS NO GRUPO (desde 14/12 13h36)', 'Total', '', ''],
   ['Entraram no grupo (SendFlow)', cx.tot.ent, 'saíram: ' + cx.tot.sai, ''], ['Cliques nos links do grupo (Switchy)', cx.tot.cliG, '', ''], ['Cliques nos links do check-in (Switchy)', cx.tot.cliK, '', ''],
-  ...cx.porDisp.map((d) => ['Até 3 h depois de ' + d.cod, d.ent + ' entraram no grupo', d.cliG + ' cliques grupo · ' + d.cliK + ' cliques check-in', '+' + d.ck + ' check-in']),
+  ...cx.porDisp.map((d) => ['Depois de ' + d.cod + ' (até o próximo envio, máx. 3 h)', d.ent + ' entraram no grupo', d.cliG + ' cliques grupo · ' + d.cliK + ' cliques check-in', '+' + d.ck + ' check-in']),
   ['', '', '', ''], ['DISPAROS DA ATIVAÇÃO', 'Status', 'Enviados / entregues / falhas', 'Custo (R$)'],
   ...disp.map((d) => [d.cod + ' · ' + d.pub + ' · ' + d.data + ' ' + d.hora, d.status, d.env + ' / ' + (d.ent ?? '—') + ' / ' + (d.fal ?? '—'), String(d.custo).replace('.', ',')]),
 ];
-while (linhas.length < 90) linhas.push(['', '', '', '']);
-return [{ json: { chave: 'ativ34', valor: JSON.stringify(valor), quando: String(agoraMs), planilha: { op: 'gravar', id: '__MENS__', intervalo: "'ATIVAÇÃO'!A1:D90", valores: linhas.slice(0, 90) } } }];
+while (linhas.length < 130) linhas.push(['', '', '', '']);
+return [{ json: { chave: 'ativ34', valor: JSON.stringify(valor), quando: String(agoraMs), planilha: { op: 'gravar', id: '__MENS__', intervalo: "'ATIVAÇÃO'!A1:D130", valores: linhas.slice(0, 130) } } }];
 """.replace('__S1__', SLUGS[0]).replace('__S2__', SLUGS[1]).replace('__S3__', SLUGS[2]).replace('__S4__', SLUGS[3]).replace('__MENS__', MENS)
 
 QL = '{links(where:{id:{_in:%s}}){id clicks}}' % json.dumps(SLUGS)
@@ -152,7 +155,7 @@ nos = [
     no(0, 'A cada 10 minutos', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '1,11,21,31,41,51 * * * *'}]}}),
     ler(1, 'Compradores', ATIV, "'Compradores HT 34'!A2:S2000"), ler(2, 'Socios', ATIV, "'Ativação Sócios HT 34'!A2:S500"),
     ler(3, 'Vendas', ATIV, "'[BASE] Vendas Aprovadas'!A2:AH2000"), ler(4, 'Obvio', ATIV, "'[BASE] Obvio'!A2:F3000"),
-    ler(5, 'Disparos', MENS, "'API'!A26:X40"), ler(15, 'GrupoAtiv', MENS, "'GRUPO'!A239:Y270"),
+    ler(5, 'Disparos', MENS, "'API'!A26:X60"), ler(15, 'GrupoAtiv', MENS, "'GRUPO'!A239:Y270"),
     tab(6, 'Onboarding', T['onb']), tab(7, 'Ja fiz', T['cli']), tab(8, 'Lembrete', T['rec']),
     no(9, 'Bulks', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': BULKS}),
     no(10, 'Log da Infobip', 'httpRequest', 4.2, {'method': 'GET', 'url': "=https://8k6q23.api-us.infobip.com/whatsapp/2/logs?bulkId={{ $json.bulk }}&limit=1000",
