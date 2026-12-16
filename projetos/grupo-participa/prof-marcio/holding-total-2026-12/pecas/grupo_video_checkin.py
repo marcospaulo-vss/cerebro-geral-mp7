@@ -10,6 +10,7 @@ X = os.path.expanduser('~/.local/share/ht34/')
 K = open(os.path.expanduser('~/.config/sendflow/api_key')).read().strip()
 H = {'Authorization': 'Bearer ' + K, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.7.1', 'Accept': '*/*'}
 REL, C0541 = '6SO66LlVdd6j00IH2EYT', 'KQXPt5wwslHavxEWlJJ7'
+C6536 = 'EH5lssFywI1uCDVvS30o'   # 16/12 12h15: envios no grupo do Marcio pelo 6536 (número do Marcio; regra numeros-por-especialista). 0541 é da Elaine
 GRUPOS = ['120363432737707730']   # só o #2 (17 pessoas): no #4 o 0541 não é admin (fechar/descrição/vídeo deram forbidden às 11h56 com os dois)
 CONT_REL, CONT_GID = 'JdyS5RoWxQk57twFG9Im', '120363409772085182'
 VIDEO = 'https://drive.usercontent.google.com/download?id=1zNKHz0--foXMASwOqu2qkK3u8JxkLh08&export=download'  # 720p, 6,6 MB
@@ -66,7 +67,7 @@ def gif_socio(t): return {'type': 'videoMessage', 'message': {'video': {'url': R
 def img(t): return {'type': 'imageMessage', 'message': {'image': {'url': R['socio_img']}, 'caption': t}}
 def msg(t): return {'type': 'videoMessage', 'message': {'video': {'url': R['video']}, 'caption': t}}
 def envia(ids, rel, t, quando=None, mencao=True, m=None):
-    b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [C0541], 'to': {'type': 'groups', 'ids': ids}, 'data': {'messages': [m or msg(t)]}}
+    b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [C6536], 'to': {'type': 'groups', 'ids': ids}, 'data': {'messages': [m or msg(t)]}}
     if mencao: b['options'] = {'mentionAllParticipants': True, 'mentionAllSkipAdmins': True}
     if quando: b['scheduledTo'] = quando
     return req('POST', 'actions/send-messages', b)
@@ -93,6 +94,10 @@ if __name__ == '__main__':
         for c, q in {'ht34-soc-01g': ('2026-12-16', '17:27'), 'ht34-soc-02g': ('2026-12-17', '15:27')}.items():
             if c in R.setdefault('acoes', {}): continue
             r = envia(GRUPOS, REL, None, f'{q[0]}T{q[1]}:00-03:00', m=gif_socio(SOCIO)); R['acoes'][c] = r.get('id') or r; salva(); print(c, q, r); time.sleep(8)
+    if '--teste-6536' in a:
+        ms = [{'type': 'extendedTextMessage', 'message': {'text': '*PRÉVIA · HT34 · GRUPO #2 · agora pelo 6536 (número do Prof. Marcio)*\nVídeo do check-in: 16/12 19:27, 17/12 11:27 e 20:27, 18/12 08:27. GIF do sócio: 16/12 17:27 e 17/12 15:27.'}}, msg(PECAS['ht34-vck-01'][2]), gif_socio(SOCIO)]
+        r = req('POST', 'actions/send-messages', {'releaseId': CONT_REL, 'accountsFrom': 'accounts', 'accounts': [C6536], 'to': {'type': 'groups', 'ids': [CONT_GID]}, 'data': {'messages': ms}})
+        R.setdefault('testes', []).append(r); salva(); print('teste 6536', r)
     if '--socio' in a:
         for c, q in SOCIO_PECAS.items():
             if c in R.setdefault('acoes', {}): continue
