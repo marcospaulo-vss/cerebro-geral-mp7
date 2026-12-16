@@ -44,11 +44,11 @@ TXT_GRUPO = (ABRE + 'Aviso da sua inscrição no Holding Total: a sua entrada no
 # 14/12 14h4x, pedido dele: "duas mensagens no dia para cada pessoa, cada um na sua individualidade". A partir da rodada 11,
 # toda rodada é SEGMENTADA: falta só o check-in → mensagem do check-in; falta só o grupo (e sócios fora) → mensagem do grupo;
 # falta os dois → mensagem dos 2 passos (ht34_ativ_tudo_img1; enquanto não aprovar, check-in de manhã e grupo à tarde).
-RODADAS = {
+RODADAS = {  # 16/12: api-ativ-05 era 09h57, não saiu (Mac sem rede às 10h00, relógio caiu); refeito 10h15
     'api-ativ-01': ('CHECKIN', '2026-12-14', '13:36', 26), 'api-ativ-02': ('GRUPO', '2026-12-14', '13:39', 27),  # 14/12 13h31: ordem dele "comece tudo agora"
     'api-ativ-11': ('SEGMENTADO', '2026-12-14', '18:57', 36),
     'api-ativ-03': ('SEGMENTADO', '2026-12-15', '09:57', 28), 'api-ativ-04': ('SEGMENTADO', '2026-12-15', '15:57', 29),
-    'api-ativ-05': ('SEGMENTADO', '2026-12-16', '09:57', 30), 'api-ativ-06': ('SEGMENTADO', '2026-12-16', '15:57', 31),
+    'api-ativ-05': ('SEGMENTADO', '2026-12-16', '10:15', 30), 'api-ativ-06': ('SEGMENTADO', '2026-12-16', '15:57', 31),
     'api-ativ-07': ('SEGMENTADO', '2026-12-17', '09:57', 32), 'api-ativ-08': ('SEGMENTADO', '2026-12-17', '15:57', 33),
     'api-ativ-09': ('SEGMENTADO', '2026-12-18', '07:27', 34), 'api-ativ-10': ('SEGMENTADO', '2026-12-18', '09:03', 35),
     # 15/12 17h, pedido dele: "agende APIs constantes ... envie novas, cada uma com uma ação": mais uma rodada à noite em 16 e 17/12

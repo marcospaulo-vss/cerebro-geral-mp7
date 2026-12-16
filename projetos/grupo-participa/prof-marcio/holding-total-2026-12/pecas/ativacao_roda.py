@@ -15,8 +15,10 @@ def planilha(op, rng, val=None):
     return subprocess.run(a, capture_output=True, text=True).stdout
 
 def nota(txt):
+  try:
     col = json.loads(planilha('ler', 'NOTAS!A1:A1000'))['r']; n = max([i for i, x in enumerate(col, 1) if any(x)] or [0]) + 1
     planilha('gravar', f'NOTAS!A{n}:B{n}', [[time.strftime('%d/%m/%Y %H:%M'), txt]])
+  except Exception as e: print('nota falhou (planilha):', e, '|', txt, flush=True)  # 16/12: falha de rede derrubava o relógio
 
 def roda(cod, teste):
     r = subprocess.run(['python3', '-I', os.path.join(B, 'ativacao_api.py'), '--rodada', cod] + (['--teste'] if teste else []), capture_output=True, text=True, cwd=B)
