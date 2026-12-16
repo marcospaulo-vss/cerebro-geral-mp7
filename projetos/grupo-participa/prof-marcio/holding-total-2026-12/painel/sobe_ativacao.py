@@ -1,8 +1,8 @@
 """tipo: script · atualizado: 2026-12-14
 Aba Ativação do HT34 no sistema (pedido do Marcos Paulo, 14/12: "dashboard de quem comprou, fez ou não o check-in, entrou ou não no grupo,
 preencheu ou não o link do sócio, com o fluxo ativo e os disparos, atualizando sozinho").
-Fluxo "[holding-total-2026-12] PAINEL · ativação", a cada 10 minutos, só leitura nas ferramentas:
-- planilha "Controle de ativação · HT34" (13ZFdEXr…): Compradores HT 34, Ativação Sócios HT 34, [BASE] Vendas Aprovadas (compra fora do CONFIG) e [BASE] Obvio;
+Fluxo "[holding-total-2026-12] PAINEL · ativação", só leitura nas ferramentas. 16/12: planilha da equipe a cada 1 min (mesma regra do DASHBOARD dela), o resto a cada 10 min:
+- planilha "Controle de ativação · HT34" (13ZFdEXr…): Compradores HT 34 e Ativação Sócios HT 34 (até 15/12 também somava compras fora do CONFIG; tirado em 16/12);
 - planilha de MENSAGERIA, aba API linhas 26 a 60 (16/12: era 26 a 35): as rodadas da ativação recorrente (api-ativ-01 a 10);
 - log da Infobip por bulk (ht34-api-ativ-NN), guardado por messageId (o log some em 48 h); cliques do Switchy dos dois botões;
 - tabelas do n8n: vídeo de onboarding (ht34_onb_enviados), toques em "Já fiz" (ht34_onb_cliques), lembrete de check-in do AC (ht34_rec_enviados).
@@ -43,32 +43,40 @@ const ate = new Date(Date.now() - 120e3).toISOString();
 return (b.length ? b : ['ht34-api-ativ-00']).map((x) => ({ json: { bulk: x, de, ate } }));
 """
 
+CICLO = r"""
+// 16/12: a planilha da equipe é lida a cada minuto; Infobip, Switchy, SendFlow e a planilha de mensageria só a cada 10 min.
+const S = $getWorkflowStaticData('global'), agora = Date.now();
+const pesado = !S.pt || agora - S.pt > 570e3;
+const h = Number(new Date(agora - 3 * 3600e3).toISOString().slice(11, 13));
+if (!pesado && h < 7) return [];  // madrugada: só a volta de 10 em 10 min
+return [{ json: { pesado } }];
+"""
+
 SOMA = r"""
 const R = (n) => { try { const j = $(n).first().json; return j.ok ? (j.r || []) : null; } catch (e) { return null; } };
 const agoraMs0 = Date.now(); const S = $getWorkflowStaticData('global'); S.log = S.log || {}; S.hist = (S.hist || []).filter((p) => p.c < 900);
 const sim = (v) => /^sim$/i.test(String(v || '').trim());
 // 1) compradores (planilha da equipe): só contagens
-const tem = (r, ...i) => i.some((k) => String(r[k] || '').trim());  // linhas vazias vêm com FALSE na caixa de seleção
-const C = (R('Compradores') || []).filter((r) => tem(r, 1, 3, 5) && !sim(r[7]));
-const ids = new Set(C.map((r) => String(r[5] || '').trim()));
-const ob = new Set((R('Obvio') || []).map((r) => String(r[2] || '').trim().toLowerCase()));
-const P = C.map((r) => ({ g: sim(r[9]), k: sim(r[14]), s: !!String(r[16] || '').trim(), d: String(r[0] || '').slice(0, 10) }));
-for (const r of (R('Vendas') || [])) {   // compra que a planilha não conta (oferta fora do CONFIG)
-  if (!tem(r, 1, 3, 23) || ids.has(String(r[23] || '').trim()) || r[17] !== 'APPROVED' || sim(r[27])) continue;
-  P.push({ g: sim(r[31]), k: ob.has(String(r[3] || '').trim().toLowerCase()), s: false, d: String(r[0] || '').slice(0, 10) });
-}
+const tem = (r, ...i) => i.some((k) => String(r[k] || '').trim());
+const A = (n) => { try { return $(n).all(); } catch (e) { return []; } };  // nó que não rodou nesta volta (leitura leve)
+const pesado = !!$('Ciclo').first().json.pesado; if (pesado) S.pt = agoraMs0;
+// 16/12: igual ao DASHBOARD da planilha de ativação (pedido do Marcos Paulo: "colocar os dados igual que está na planilha").
+// Base = coluna R (Ativação completa?) SIM ou NÃO; grupo = J, check-in = O (fora REEMBOLSO); ativados = R SIM. Compra fora do CONFIG não entra.
+const U = (v) => String(v ?? '').trim().toUpperCase();
+const P = (R('Compradores') || []).filter((r) => ['SIM', 'NÃO'].includes(U(r[17])))
+  .map((r) => ({ g: U(r[9]) === 'SIM', k: U(r[14]) === 'SIM', a: U(r[17]) === 'SIM', s: !!String(r[16] || '').trim(), d: String(r[0] || '').slice(0, 10) }));
 const n = (f) => P.filter(f).length;
-const comp = { total: P.length, checkin: n((x) => x.k), grupo: n((x) => x.g), socio: n((x) => x.s), ativados: n((x) => x.k && x.g),
+const comp = { total: P.length, checkin: n((x) => x.k), grupo: n((x) => x.g), socio: n((x) => x.s), ativados: n((x) => x.a),
   nada: n((x) => !x.k && !x.g), soGrupo: n((x) => x.k && !x.g), soCheckin: n((x) => !x.k && x.g) };
-const porDia = {}; for (const x of P) { const k = x.d.split('/').reverse().join('-'); if (!k) continue; porDia[k] = porDia[k] || [0, 0]; porDia[k][0]++; if (x.k && x.g) porDia[k][1]++; }
-const SO = (R('Socios') || []).filter((r) => tem(r, 0, 4, 7));
-const soc = { total: SO.length, grupo: SO.filter((r) => sim(r[11])).length, checkin: SO.filter((r) => sim(r[12])).length, ativados: SO.filter((r) => sim(r[11]) && sim(r[12])).length };
+const porDia = {}; for (const x of P) { const k = x.d.split('/').reverse().join('-'); if (!k) continue; porDia[k] = porDia[k] || [0, 0]; porDia[k][0]++; if (x.a) porDia[k][1]++; }
+const SO = (R('Socios') || []).filter((r) => ['SIM', 'NÃO'].includes(U(r[13])));  // igual ao DASHBOARD: coluna N; RECUSADA fora
+const soc = { total: SO.length, grupo: SO.filter((r) => sim(r[11])).length, checkin: SO.filter((r) => sim(r[12])).length, ativados: SO.filter((r) => U(r[13]) === 'SIM').length };
 // 2) disparos da ativação recorrente (aba API, linhas 26 a 35) + log da Infobip guardado por messageId
-for (const it of $('Log da Infobip').all()) for (const x of ((it.json.body || {}).results || [])) {
+for (const it of A('Log da Infobip')) for (const x of ((it.json.body || {}).results || [])) {
   if (!x.messageId) continue; S.log[x.messageId] = { b: x.bulkId || '', g: (x.status || {}).groupName || '?', p: parseFloat((x.price || {}).pricePerMessage || 0) || 0 }; }
 const porBulk = {}; for (const v of Object.values(S.log)) { if (!v.b) continue; const o = porBulk[v.b] = porBulk[v.b] || { ent: 0, fal: 0, pen: 0, custo: 0 };
   if (['DELIVERED', 'SEEN'].includes(v.g)) o.ent++; else if (v.g === 'PENDING') o.pen++; else o.fal++; o.custo += v.p; }
-const cli = {}; for (const l of ((($('Cliques do Switchy').first().json.body || {}).data || {}).links || [])) cli[l.id] = l.clicks;
+const cli = {}; for (const l of (((((A('Cliques do Switchy')[0] || {}).json || {}).body || {}).data || {}).links || [])) cli[l.id] = l.clicks;
 const disp = (R('Disparos') || []).filter((r) => String(r[20] || '').startsWith('api-ativ')).map((r) => {
   const pb = /segmentada|mensagem nova/i.test(String(r[3] || '')) ? 'SEGMENTADO' : String(r[3] || '').includes('check-in') ? 'CHECK-IN' : 'GRUPO', bl = String(r[21] || ''), lb = porBulk[bl] || {};
   const env = parseInt(String(r[8] || '').replace(/\D/g, '')) || 0;
@@ -76,9 +84,9 @@ const disp = (R('Disparos') || []).filter((r) => String(r[20] || '').startsWith(
     custo: bl && lb.custo ? Math.round(lb.custo * 100) / 100 : (env ? Math.round(env * 8) / 100 : 0) };
 });
 // 3) fluxos automáticos (tabelas do n8n)
-const onb = $('Onboarding').all().map((r) => r.json).filter((r) => r.origem !== 'teste 1203' && r.status === 'aceito').length;
-const jaFiz = $('Ja fiz').all().length;
-const lemb = $('Lembrete').all().map((r) => r.json).filter((r) => r.evento === 'checkin' && !String(r.chave || '').startsWith('teste-')).length;
+const onb = A('Onboarding').map((r) => r.json).filter((r) => r.origem !== 'teste 1203' && r.status === 'aceito').length;
+const jaFiz = A('Ja fiz').length;
+const lemb = A('Lembrete').map((r) => r.json).filter((r) => r.evento === 'checkin' && !String(r.chave || '').startsWith('teste-')).length;
 const env = (p) => disp.filter((d) => d.pub === p).reduce((s, d) => s + d.env, 0);
 // 3b) GIFs do grupo dos compradores (aba GRUPO, código ht34-ativ-g-NN)
 const gpc = (R('GrupoAtiv') || []).filter((r) => String(r[20] || '').startsWith('ht34-ativ-g')).map((r) => { const st = String(r[7] || ''), [dd, mm, yy] = String(r[1]).split('/'), t = Date.parse(`${yy}-${mm}-${dd}T${r[2]}:00-03:00`);
@@ -86,9 +94,9 @@ const gpc = (R('GrupoAtiv') || []).filter((r) => String(r[20] || '').startsWith(
   return { cod: r[20], data: r[1], hora: r[2], peca: r[3], status: /^AGENDADO/.test(st) && t && t + 120e3 < Date.now() ? 'ENVIADO (agendado)' : st, gif: String(r[17] || '') }; });
 // 6) cliques (Switchy, foto a cada 10 min) × entradas no grupo (SendFlow, eventos de entrada e saída)
 const SL = { g: ['__S2__', '__S4__'], k: ['__S1__', '__S3__'] };
-S.cs = (S.cs || []).filter((p) => agoraMs0 - p.t < 8 * 864e5); { const f = { t: agoraMs0 }; for (const k in cli) f[k] = cli[k]; S.cs.push(f); }
+S.cs = (S.cs || []).filter((p) => agoraMs0 - p.t < 8 * 864e5); if (pesado) { const f = { t: agoraMs0 }; for (const k in cli) f[k] = cli[k]; S.cs.push(f); }
 S.ev = S.ev || {};
-for (const it of $('Entradas no grupo').all()) for (const e of (((it.json.body || {}).items) || [])) {
+for (const it of A('Entradas no grupo')) for (const e of (((it.json.body || {}).items) || [])) {
   if (e.event !== 'join' && e.event !== 'leave') continue; const t = Date.parse(e.eventAt); if (!t) continue;
   S.ev[e.eventAt + '|' + (e.ddd || '') + '|' + e.event] = [t, e.event === 'join' ? 1 : 0]; S.jult = Math.max(S.jult || 0, t); }
 const EV = Object.values(S.ev);
@@ -116,11 +124,12 @@ const ponto = { t: agoraMs, c: comp.total, k: comp.checkin, g: comp.grupo, a: co
 if (!ult || ['c', 'k', 'g', 'a', 's'].some((x) => ult[x] !== ponto[x]) || agoraMs - ult.t > 3600e3) S.hist.push(ponto);
 S.hist = S.hist.slice(-600);
 const agora = new Date(agoraMs - 3 * 3600e3).toISOString().replace('T', ' ').slice(0, 16);
-const valor = { agora, comp, soc, disp, fluxo, porDia, hist: S.hist, cx };
+if (pesado) S.pz = { disp, fluxo, cx, agora }; const pz = S.pz || {};  // leitura leve: disparos, cliques e grupo da última volta completa
+const valor = { agora, comp, soc, disp: pz.disp || [], fluxo: pz.fluxo || {}, porDia, hist: S.hist, cx: pz.cx || {}, pesadoEm: pz.agora || '' };
 // 5) aba ATIVAÇÃO da planilha de MENSAGERIA (dashboard em texto)
 const pc = (a, b) => b ? Math.round(100 * a / b) + '%' : '—';
 const linhas = [
-  ['ATIVAÇÃO · HT34 · atualiza sozinho a cada 10 min (fluxo PAINEL · ativação; fonte: planilha de ativação da equipe)', '', '', ''],
+  ['ATIVAÇÃO · HT34 · planilha da equipe a cada 1 min, disparos e cliques a cada 10 min (fluxo PAINEL · ativação; fonte: planilha de ativação da equipe)', '', '', ''],
   ['Atualizado em', agora.split(' ')[0].split('-').reverse().join('/') + ' ' + agora.split(' ')[1], '', ''],
   ['', '', '', ''], ['COMPRADORES', 'Pessoas', '% dos compradores', ''],
   ['Compraram', comp.total, '100%', ''], ['Fizeram o check-in no Óbvio', comp.checkin, pc(comp.checkin, comp.total), ''],
@@ -146,15 +155,16 @@ const linhas = [
   ...disp.map((d) => [d.cod + ' · ' + d.pub + ' · ' + d.data + ' ' + d.hora, d.status, d.env + ' / ' + (d.ent ?? '—') + ' / ' + (d.fal ?? '—'), String(d.custo).replace('.', ',')]),
 ];
 while (linhas.length < 130) linhas.push(['', '', '', '']);
-return [{ json: { chave: 'ativ34', valor: JSON.stringify(valor), quando: String(agoraMs), planilha: { op: 'gravar', id: '__MENS__', intervalo: "'ATIVAÇÃO'!A1:D130", valores: linhas.slice(0, 130) } } }];
+return [{ json: { chave: 'ativ34', valor: JSON.stringify(valor), quando: String(agoraMs), planilha: !pesado ? null : { op: 'gravar', id: '__MENS__', intervalo: "'ATIVAÇÃO'!A1:D130", valores: linhas.slice(0, 130) } } }];
 """.replace('__S1__', SLUGS[0]).replace('__S2__', SLUGS[1]).replace('__S3__', SLUGS[2]).replace('__S4__', SLUGS[3]).replace('__MENS__', MENS)
 
 QL = '{links(where:{id:{_in:%s}}){id clicks}}' % json.dumps(SLUGS)
 sch = [{'id': k, 'displayName': k, 'required': False, 'defaultMatch': False, 'display': True, 'type': 'string', 'canBeUsedToMatch': True} for k in ('chave', 'valor', 'quando')]
 nos = [
-    no(0, 'A cada 10 minutos', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '1,11,21,31,41,51 * * * *'}]}}),
+    no(0, 'A cada minuto', 'scheduleTrigger', 1.2, {'rule': {'interval': [{'field': 'cronExpression', 'expression': '* * * * *'}]}}),
+    no(3, 'Ciclo', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': CICLO}),
     ler(1, 'Compradores', ATIV, "'Compradores HT 34'!A2:S2000"), ler(2, 'Socios', ATIV, "'Ativação Sócios HT 34'!A2:S500"),
-    ler(3, 'Vendas', ATIV, "'[BASE] Vendas Aprovadas'!A2:AH2000"), ler(4, 'Obvio', ATIV, "'[BASE] Obvio'!A2:F3000"),
+    no(4, 'Volta completa?', 'if', 1, {'conditions': {'boolean': [{'value1': "={{ $('Ciclo').first().json.pesado }}", 'value2': True}]}}),
     ler(5, 'Disparos', MENS, "'API'!A26:X60"), ler(15, 'GrupoAtiv', MENS, "'GRUPO'!A239:Y270"),
     tab(6, 'Onboarding', T['onb']), tab(7, 'Ja fiz', T['cli']), tab(8, 'Lembrete', T['rec']),
     no(9, 'Bulks', 'code', 2, {'mode': 'runOnceForAllItems', 'jsCode': BULKS}),
@@ -171,12 +181,15 @@ nos = [
     no(13, 'Guardar no painel', 'dataTable', 1.1, {'resource': 'row', 'operation': 'upsert', 'dataTableId': {'__rl': True, 'mode': 'id', 'value': T['painel']}, 'matchType': 'allConditions',
         'filters': {'conditions': [{'keyName': 'chave', 'condition': 'eq', 'keyValue': '={{ $json.chave }}'}]},
         'columns': {'mappingMode': 'defineBelow', 'value': {k: '={{ $json.%s }}' % k for k in ('chave', 'valor', 'quando')}, 'matchingColumns': [], 'schema': sch}, 'options': {}}),
+    no(17, 'Tem planilha?', 'if', 1, {'conditions': {'boolean': [{'value1': "={{ !!$('Somar').first().json.planilha }}", 'value2': True}]}}),
     no(14, 'Gravar na planilha', 'httpRequest', 4.2, {'method': 'POST', 'url': PONTE, 'authentication': 'genericCredentialType', 'genericAuthType': 'httpCustomAuth', 'sendBody': True,
         'specifyBody': 'json', 'jsonBody': "={{ JSON.stringify($('Somar').first().json.planilha) }}", 'options': {'timeout': 120000}}, credentials=PC, executeOnce=True, onError='continueRegularOutput'),
 ]
 L = lambda b: [[{'node': b, 'type': 'main', 'index': 0}]]
 ordem = [x['name'] for x in nos]
 con = {a: {'main': L(b)} for a, b in zip(ordem, ordem[1:])}
+con['Volta completa?'] = {'main': [L('Disparos')[0], L('Somar')[0]]}  # sim: volta completa (10 min); não: só a planilha da equipe
+con['Tem planilha?'] = {'main': [L('Gravar na planilha')[0], []]}
 S = {'executionOrder': 'v1', 'timezone': 'America/Sao_Paulo', 'saveDataSuccessExecution': 'none', 'saveExecutionProgress': False}
 if __name__ == '__main__':
     ja = {x['name']: x['id'] for x in api('GET', '/workflows?limit=250')['data']}
