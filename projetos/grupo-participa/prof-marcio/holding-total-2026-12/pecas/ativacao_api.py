@@ -88,6 +88,54 @@ ACAO_TUDO = {'api-ativ-14': 'CHECKIN', 'api-ativ-05': 'CHECKIN', 'api-ativ-06': 
 def nome_novo(cod, k): return f"ht34_ativ_{'ck' if k == 'CHECKIN' else 'gr'}_{cod[-2:]}_u1"
 def texto_novo(cod, k): return ABRE + NOVOS[cod][0 if k == 'CHECKIN' else 1] + (PASSOS if k == 'CHECKIN' else GRP)
 
+# 16/12 ~12h30, pedido dele: "copys individuais para cada um", aprovadas ("sim pode aprovar"). Padrão de 15/12: imagem no cabeçalho,
+# sem "Aqui é o Prof.". Quatro casos: comprador sem check-in, comprador só falta grupo, sócio sem check-in, sócio só falta grupo.
+# Sócio leva o primeiro nome do titular ({{2}}: "X cadastrou você como sócio(a)"). Check-in muda a frase de aviso em cada rodada.
+OLA = 'Olá, {{1}}.\n\n'
+PASSOS_C = ('\n\n1. Toque em *Fazer check-in*.\n2. Entre com o e-mail usado na compra.\n'
+            '3. No primeiro acesso, a senha é *12345678*. Depois, crie a sua.\n4. Aceite o acordo de participante.')
+PASSOS_S = ('\n\n1. Toque em *Fazer check-in*.\n2. Entre com o e-mail informado no seu cadastro de sócio(a).\n'
+            '3. No primeiro acesso, a senha é *12345678*. Depois, crie a sua.\n4. Aceite o acordo de participante.')
+SOC = 'Você foi cadastrado(a) por {{2}} como sócio(a) no Holding Total'  # 16/12: a versão com {{2}} abrindo o parágrafo voltou REJECTED na hora (img1)
+IND_CK = {  # rodada → (frase do comprador, frase do sócio)
+  'api-ativ-14': ('Aviso da sua inscrição no Holding Total, de 18 a 20/12: o seu check-in na área de membros ainda não foi feito. O acesso aos três dias só é liberado depois dele.',
+                  SOC + ', de 18 a 20/12. O seu lugar está garantido, mas o check-in na área de membros ainda não foi feito, e o acesso aos três dias só é liberado depois dele.'),
+  'api-ativ-12': ('Atualização da sua inscrição no Holding Total: o check-in na área de membros continua pendente. É ele que libera o seu acesso aos três dias, de 18 a 20/12.',
+                  SOC + ', de 18 a 20/12. O check-in na área de membros continua pendente, e é ele que libera o seu acesso aos três dias.'),
+  'api-ativ-07': ('Aviso da sua inscrição: o seu acesso ao Holding Total está aguardando o check-in na área de membros. O evento começa amanhã, 18/12, às 10h.',
+                  SOC + ', de 18 a 20/12. O seu acesso ao evento, que começa amanhã às 10h, ainda depende do check-in na área de membros.'),  # img2 REJECTED; img3
+  'api-ativ-08': ('Lembrete da sua inscrição: o Holding Total começa amanhã, 18/12, às 10h, e o seu check-in na área de membros ainda não consta. Sem ele, o acesso não é liberado.',
+                  SOC + '. O evento começa amanhã, 18/12, às 10h, e o seu check-in na área de membros ainda não consta. Sem ele, o acesso não é liberado.'),
+  'api-ativ-13': ('Conferência da sua inscrição antes de amanhã: o seu check-in na área de membros do Holding Total ainda não foi feito. A entrada só é liberada para quem fez o check-in.',
+                  SOC + '. Antes de amanhã: o seu check-in na área de membros ainda não foi feito, e a entrada só é liberada para quem fez o check-in.'),
+  'api-ativ-09': ('Aviso da sua inscrição: o Holding Total começa hoje, às 10h, e a sala abre às 9h. O seu check-in na área de membros ainda não consta, e sem ele a entrada não é liberada.',
+                  SOC + '. O evento começa hoje, às 10h, e a sala abre às 9h. O seu check-in na área de membros ainda não consta, e sem ele a entrada não é liberada.'),
+  'api-ativ-10': ('O Holding Total começa às 10h e a sala já está aberta. O seu check-in na área de membros ainda não consta; sem ele, a entrada não é liberada.',
+                  SOC + '. O evento começa às 10h e a sala já está aberta. O seu check-in na área de membros ainda não consta; sem ele, a entrada não é liberada.'),
+}
+IND_GR = ('Aviso da sua inscrição no Holding Total: o seu check-in já está feito. Falta entrar no grupo dos participantes, onde a equipe envia os links de acesso de 18, 19 e 20/12.',
+          '{{2}} cadastrou você como sócio(a) no Holding Total e o seu check-in já está feito. Falta entrar no grupo dos participantes, onde a equipe envia os links de acesso de 18, 19 e 20/12.')
+def ind_nome(cod, seg):  # seg: CHECKIN, SOCIO_CK, GRUPO, SOCIO_GR
+    return {'CHECKIN': f'ht34_ind_ck_{cod[-2:]}_img1', 'SOCIO_CK': f'ht34_ind_sck_{cod[-2:]}_img' + ('3' if cod == 'api-ativ-07' else '2'), 'GRUPO': 'ht34_ind_gr_img1', 'SOCIO_GR': 'ht34_ind_sgr_img1'}[seg]
+def ind_texto(cod, seg):
+    if seg == 'CHECKIN': return OLA + IND_CK[cod][0] + PASSOS_C
+    if seg == 'SOCIO_CK': return OLA + IND_CK[cod][1] + PASSOS_S
+    return OLA + IND_GR[seg == 'SOCIO_GR'] + '\n\nPara entrar, toque em *Entrar no grupo*.'
+def criar_individuais():
+    ja = templates(); feitos = []
+    alvos = [(c, k) for c in IND_CK for k in ('CHECKIN', 'SOCIO_CK')] + [('api-ativ-14', 'GRUPO'), ('api-ativ-14', 'SOCIO_GR')]
+    for cod, seg in alvos:
+        n = ind_nome(cod, seg)
+        if n in ja or n in feitos: print(n, 'já existe', ja.get(n, {}).get('status'), ja.get(n, {}).get('category')); continue
+        ck = seg in ('CHECKIN', 'SOCIO_CK'); soc = seg.startswith('SOCIO')
+        corpo = {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {
+            'header': {'format': 'IMAGE', 'example': URLS['checkin_sf' if ck else 'grupo_sf']},
+            'body': {'text': ind_texto(cod, seg), 'examples': ['Juan', 'Carlos'] if soc else ['Maria']},
+            'buttons': [{'type': 'URL', 'text': 'Fazer check-in' if ck else 'Entrar no grupo', 'url': SW + '{{1}}', 'example': SW + PUB['CHECKIN' if ck else 'GRUPO'][2]}],
+            'type': 'MEDIA'}}
+        r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo); feitos.append(n)
+        print(n, r[0], (r[1].get('status'), r[1].get('category')) if isinstance(r[1], dict) else r[1][:200])
+
 def criar_novos():
     ja = templates()
     for cod in NOVOS:
@@ -101,8 +149,10 @@ def criar_novos():
 def segmentos(manha):
     """Separa quem falta o quê, lido agora: {'CHECKIN': só check-in, 'GRUPO': só grupo (com sócios), 'TUDO': os dois}."""
     P = publicos(); g = {p['tel'] for p in P['GRUPO']}; k = {p['tel'] for p in P['CHECKIN']}
-    return {'CHECKIN': [p for p in P['CHECKIN'] if p['tel'] not in g], 'GRUPO': [p for p in P['GRUPO'] if p['tel'] not in k],
-            'TUDO': [p for p in P['CHECKIN'] if p['tel'] in g]}
+    sk = {p['tel'] for p in P['SOCIO_CK']}
+    return {'CHECKIN': [p for p in P['CHECKIN'] if p['tel'] not in g], 'GRUPO': [p for p in P['GRUPO'] if p['tel'] not in k and p['base'] != 'sócio'],
+            'TUDO': [p for p in P['CHECKIN'] if p['tel'] in g],
+            'SOCIO_CK': P['SOCIO_CK'], 'SOCIO_GR': [p for p in P['GRUPO'] if p['base'] == 'sócio' and p['tel'] not in sk]}
 
 def ib(m, p, b=None):
     r = urllib.request.Request(IB + p, data=json.dumps(b).encode() if b else None, method=m, headers={'Authorization': 'App ' + K, 'Content-Type': 'application/json', 'Accept': 'application/json'})
@@ -123,7 +173,7 @@ def publicos():
     """Lê a planilha de ativação agora e devolve {'CHECKIN': [...], 'GRUPO': [...]}, cada item {nome, tel, base}."""
     c = ler('Compradores HT 34!A1:S1000'); h = c[0]; cs = [r + [''] * (len(h) - len(r)) for r in c[1:] if any(r)]
     i = {k.strip(): n for n, k in enumerate(h)}
-    out = {'CHECKIN': [], 'GRUPO': []}; vistos = set()
+    out = {'CHECKIN': [], 'GRUPO': [], 'SOCIO_CK': []}; vistos = set()
     for r in cs:
         if r[i['Pediu reembolso?']].strip().upper() == 'SIM' or not tel(r[i['Telefone']]): continue
         p = {'nome': r[i['Nome']], 'tel': tel(r[i['Telefone']]), 'base': 'comprador'}; vistos.add(r[i['ID Transação']].strip())
@@ -142,7 +192,10 @@ def publicos():
     for r in s[1:]:
         r = r + [''] * (len(hs) - len(r))
         if not any(r) or not tel(r[7]): continue
-        if r[si['Entrou no grupo?']].strip().upper() != 'SIM': out['GRUPO'].append({'nome': r[4], 'tel': tel(r[7]), 'base': 'sócio'})
+        if str(r[13]).strip().upper() not in ('SIM', 'NÃO'): continue   # 16/12: igual ao DASHBOARD da equipe (RECUSADA fora)
+        sp = {'nome': r[4], 'tel': tel(r[7]), 'base': 'sócio', 'titular': (r[0] or '').strip().split(' ')[0].title()}
+        if r[si['Entrou no grupo?']].strip().upper() != 'SIM': out['GRUPO'].append(sp)
+        if r[si['Fez checkin no obvio?']].strip().upper() != 'SIM': out.setdefault('SOCIO_CK', []).append(sp)   # 16/12: sócio também recebe o check-in (texto próprio)
     for k in out:  # um envio por número
         u = {}; [u.setdefault(p['tel'], p) for p in out[k]]; out[k] = list(u.values())
     return out
@@ -194,25 +247,32 @@ def rodada(cod, teste):
     if not teste and os.path.exists(LOG) and any(json.loads(l).get('bulk') == bulk for l in open(LOG)): sys.exit('já enviado: ' + bulk)
     ts = templates(); manha = hora < '12:00'
     if pub == 'SEGMENTADO':
-        S = {k: [] for k in ('CHECKIN', 'GRUPO', 'TUDO')} if teste else segmentos(manha)
+        S = {k: [] for k in ('CHECKIN', 'GRUPO', 'TUDO', 'SOCIO_CK', 'SOCIO_GR')} if teste else segmentos(manha)
         if cod in ACAO_TUDO: S[ACAO_TUDO[cod]] += S.pop('TUDO')   # 15/12: uma ação por mensagem, alternando
         if os.path.exists(os.path.expanduser('~/.local/share/ht34/GRUPO_SUSPENSO')):  # 16/12: grupo suspenso pelo WhatsApp; o link do grupo
-            S['CHECKIN'] += S.pop('TUDO', []); S.pop('GRUPO', None)   # faria o SendFlow criar grupo novo (baniu o 1223). Só check-in até o grupo voltar
+            S['CHECKIN'] += S.pop('TUDO', []); S.pop('GRUPO', None); S.pop('SOCIO_GR', None)   # faria o SendFlow criar grupo novo (baniu o 1223). Só check-in até o grupo voltar
         elif not escolhe('TUDO', ts):  # 2 passos ainda não aprovado: check-in de manhã, grupo à tarde
             S['CHECKIN' if manha else 'GRUPO'] += S.pop('TUDO')
     else:
         S = {pub: [] if teste else publicos()[pub]}
     seg = {k: len(v) for k, v in S.items()}; alvo = sum(seg.values())
-    tst = [{'nome': n, 'tel': open(D + f).read().strip(), 'base': 'teste'} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur'))]
+    tst = [{'nome': n, 'tel': open(D + f).read().strip(), 'base': 'teste', 'titular': 'Carlos'} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur'))]
     if teste:  # no teste, o 1203 e o Arthur recebem cada versão que vai sair
         for k in S: S[k] = list(tst)
     else:  # no envio, vão junto uma vez (runner desconta 2)
         S[next((k for k in S if S[k]), list(S)[0])] += tst
-    TP = {k: escolhe(k, ts) for k in S}
+    TP = {k: escolhe(k, ts) if k in PUB else None for k in S}
     if cod in NOVOS:   # 15/12: mensagem nova da rodada; se ainda não aprovou, fica a antiga (anotado no registro)
         for k in S:
             nn = nome_novo(cod, k) if k in ('CHECKIN', 'GRUPO') else None
             if nn and (ts.get(nn, {}).get('status'), ts.get(nn, {}).get('category')) == ('APPROVED', 'UTILITY'): TP[k] = nn
+    if cod in IND_CK:   # 16/12: copys individuais com imagem; sócio só sai com o template dele (o antigo fala em "e-mail da sua compra")
+        for k in S:
+            nn = ind_nome(cod, k) if k in ('CHECKIN', 'SOCIO_CK', 'GRUPO', 'SOCIO_GR') else None
+            if nn and (ts.get(nn, {}).get('status'), ts.get(nn, {}).get('category')) == ('APPROVED', 'UTILITY'): TP[k] = nn
+    if TP.get('SOCIO_GR') is None and 'SOCIO_GR' in S: TP['SOCIO_GR'] = escolhe('GRUPO', ts)
+    for k in [k for k in S if k == 'SOCIO_CK' and not (TP.get(k) or '').startswith('ht34_ind_')]:
+        print(f'{cod}: template do sócio (check-in) ainda não aprovado; {len(S[k])} sócios ficam para a próxima rodada', file=sys.stderr); S[k] = []; TP[k] = None
     for k in S:
         if S[k] and not TP[k]: sys.exit(f'{cod}: nenhum template de {k} APPROVED/UTILITY, não saiu')
     P = [dict(p, seg=k) for k in S for p in S[k]]
@@ -222,11 +282,14 @@ def rodada(cod, teste):
         ms = []
         for p in P[j:j + 200]:
             k = p['seg']; tpl = TP[k]
-            novo = tpl.startswith(('ht34_ativ_ck_', 'ht34_ativ_gr_'))
+            novo = tpl.startswith(('ht34_ativ_ck_', 'ht34_ativ_gr_', 'ht34_ind_'))
+            kp = {'SOCIO_CK': 'CHECKIN', 'SOCIO_GR': 'GRUPO'}.get(k, k)   # sócio usa o botão e a arte do público equivalente
             bt = ([{'type': 'URL', 'parameter': PUB['CHECKIN'][2]}, {'type': 'URL', 'parameter': PUB['GRUPO'][2]}] if k == 'TUDO'
-                  else [{'type': 'URL', 'parameter': PUB[k][2]}] if (tpl.endswith('_img2') or novo) else [])
-            td = {'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': bt + ([] if novo else [{'type': 'QUICK_REPLY', 'parameter': 'HT34REC_SAIR'}])}
-            if 'img' in tpl: td['header'] = {'type': 'IMAGE', 'mediaUrl': URLS[PUB[k][4]]}
+                  else [{'type': 'URL', 'parameter': PUB[kp][2]}] if (tpl.endswith('_img2') or novo) else [])
+            ph = [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']
+            if tpl.startswith('ht34_ind_s'): ph.append(p.get('titular') or 'O titular')
+            td = {'body': {'placeholders': ph}, 'buttons': bt + ([] if novo else [{'type': 'QUICK_REPLY', 'parameter': 'HT34REC_SAIR'}])}
+            if 'img' in tpl: td['header'] = {'type': 'IMAGE', 'mediaUrl': URLS[PUB[kp][4]]}
             ms.append({'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': td}})
         for _ in range(5):
             s, r = ib('POST', '/whatsapp/1/message/template', {'bulkId': bulk, 'messages': ms})
@@ -251,6 +314,7 @@ if __name__ == '__main__':
         P = publicos(); print({k: len(v) for k, v in P.items()}, {k: sum(p['base'] == 'sócio' for p in v) for k, v in P.items()})
         print('segmentos agora', {k: len(v) for k, v in segmentos(True).items()})
     if '--criar-novos' in a: criar_novos()
+    if '--criar-individuais' in a: criar_individuais()
     if '--novos' in a:
         ts = templates()
         for cod in NOVOS:
