@@ -216,3 +216,64 @@ A imersão é de 18 a 20 de dezembro, ao vivo pelo Zoom, e não fica gravada.
 
 Faça a inscrição hoje."""),
 }
+
+# PITCH até 23h59 (ordem do Marcos 15/12 20h5x: "uma mensagem até 23h59 ... com GIFs, fazendo o lead querer comprar").
+# Grupos atuais (Segredos #1/#2 + 6 do HT) pelo 1410. Só fatos das copies aprovadas (Arthur, Slack 10/12) e do pitch acima.
+# Nada de prazo inventado: não há fonte de que a condição do Holding Total acaba hoje.
+W = 'https://o.holdingtotal.com.br/web-grupo'
+PITCH2 = {
+'ht01': ('21:27', f"""Hoje eu mostrei o que acabou na holding familiar em 2026. No *Holding Total* eu passo o que vem depois, em três dias ao vivo pelo Zoom: 🧭
+
+✅ como chegar ao cliente que vai pedir holding em 2027
+✅ o modelo de três células, refinado em agosto
+✅ a variante sem doação de quotas, que nem existia nas turmas anteriores
+✅ o passo a passo até a holding entregue
+
+*De 18 a 20 de dezembro*, de câmera aberta e sem gravação.
+
+🔗 {W}
+
+Garanta a sua vaga pelo link."""),
+'ht02': ('21:57', f"""Você não precisa decidir no escuro. 🛡️
+
+Você entra no *Holding Total*, participa dos três dias, de 18 a 20 de dezembro, e, se achar que não valeu, pede o reembolso em até 2 dias úteis depois do evento.
+
+O investimento é de *R$ 297 à vista ou 12x de R$ 32*. O risco fica comigo.
+
+🔗 {W}
+
+Faça a sua inscrição hoje."""),
+'ht03': ('22:27', f"""Uma pergunta que chegou muito hoje: *"Professor, eu ainda não atuo com holding, consigo acompanhar?"* 🙋
+
+Consegue. O Holding Total começa na captação do cliente e vai até a holding entregue, e foi pensado também para quem vai começar em 2027.
+
+Você sai do dia 20 sabendo o que oferecer, como conduzir a conversa e como entregar.
+
+🔗 {W}
+
+Garanta a sua vaga pelo link."""),
+'ht04': ('22:57', f"""O primeiro cliente de 2027 está mais perto do que parece: é a família que vai te perguntar se ainda vale fazer a holding depois do que mudou em 2026. 🎯
+
+O que falta é o método para atender esse cliente do começo ao fim. É isso que eu ensino no *Holding Total*, de 18 a 20 de dezembro, ao vivo pelo Zoom e sem gravação.
+
+🔗 {W}
+
+Bloqueie sexta, sábado e domingo na agenda e faça a inscrição hoje."""),
+'ht05': ('23:27', f"""*12x de R$ 32* cabe no mês. 💡
+
+O que não cabe é entrar em 2027 improvisando a resposta quando o cliente perguntar o que mudou na holding.
+
+No *Holding Total* você leva o método inteiro, da captação à holding entregue, em três dias ao vivo pelo Zoom, *de 18 a 20 de dezembro*. E, se não valer, tem reembolso em até 2 dias úteis depois do evento.
+
+🔗 {W}"""),
+'ht06': ('23:42', f"""Antes de encerrar o dia, uma decisão: 🌙
+
+Em 2027 você vai responder o seu cliente com método ou no improviso?
+
+O *Holding Total* acontece *de 18 a 20 de dezembro*, ao vivo pelo Zoom, de câmera aberta e sem gravação. São *R$ 297 à vista ou 12x de R$ 32*, com reembolso se você achar que não valeu.
+
+🔗 {W}
+
+Garanta a sua vaga agora."""),
+}
+for c in PITCH2: assert not [w for w in (' aula', 'replay', 'checkout', 'hotmart', ' live') if w in PITCH2[c][1].lower()], c

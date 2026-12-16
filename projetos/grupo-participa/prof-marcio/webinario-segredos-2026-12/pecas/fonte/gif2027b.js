@@ -7,7 +7,7 @@ const src = fs.readFileSync(path.join(__dirname, 'proposta2027.html'), 'utf8');
 const css = src.slice(src.indexOf('<style>') + 7, src.indexOf('</style>'));
 const js = src.slice(src.indexOf('const A=('), src.indexOf('// g = GIF'));
 const G0 = Function(js + ';return {G,A}')(); const A = G0.A;
-const G = require('./gif2027b_modelos.js')(A);
+const G = require(process.env.MODELOS||'./gif2027b_modelos.js')(A);
 const [s0, ...so] = process.argv.slice(2); const out = path.resolve(s0); fs.mkdirSync(out, { recursive: true });
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', FPS = 12, N = 48, ESC = 1080 / 340;
 const run1 = (cmd, args) => new Promise((ok, no) => execFile(cmd, args, { maxBuffer: 1e7 }, e => e ? no(e) : ok()));

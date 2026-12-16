@@ -405,3 +405,4 @@ atualizado: 2026-11-25
 - P01 (Sessão de Viabilidade, link o.guardioesdolegado.com.br/sv-grupo) AGENDADO 20:51 pelo 1223 nos 4 grupos atuais. Teste no Contingência 20:46.
 - P02–P06 e grupos antigos: não enviados, sem ordem. Planilha GRUPO 372, NOTAS 362.
 - 20:56: Marcos achou o P01 "muito cru". P02–P06 reescritos com informação da Sessão (o que acontece, como funciona depois, Família Unida, imposto e devolução, última hora), fatos de transcricoes/resumo-dia4.md. Prévia no Contingência pelo 1223. Nada agendado; esperam ordem. GRUPO 373–377, NOTAS 363.
+- 21:21: régua de pitch até 23h59 com GIF (ordem do Marcos 20h5x): P02 21:27, P03 21:57, P04 22:27, P05 22:57, P06 23:42 pelo 1223 nos 4 grupos atuais, teste no Contingência 5 min antes. GIFs sem_07_enc_p02–p06 (gera_noite.js). Junto com EG22 21:15 e EG23 23:27. Antigos sem ordem. GRUPO 373–377, NOTAS 364.

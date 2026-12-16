@@ -229,7 +229,7 @@ if 'links' in a:
             time.sleep(.4)
 if 'subir' in a:
     for f in sorted(os.listdir(GIF)):
-        if not (f.startswith('sem_07_enc_n') and f.endswith('.mp4')) or f in M: continue
+        if not (f.startswith(('sem_07_enc_n', 'sem_07_enc_p')) and f.endswith('.mp4')) or f in M: continue
         x = sf('media/upload-url', {'fileName': f, 'contentType': 'video/mp4'}); u = x['uploadUrl']
         M[f] = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary', '@' + GIF + f, u], capture_output=True, text=True).stdout)['data']['url']
         json.dump(M, open(MID, 'w'), indent=1); print(f, flush=True); time.sleep(6)
@@ -259,6 +259,7 @@ if 'pitch' in a:
     for x in a:
         if '=' not in x: continue
         c, h = x.split('='); r = R.setdefault('pitch', {}).setdefault(c, {'hora': h})
-        m = [{'type': 'extendedTextMessage', 'message': {'text': PITCH[c][1]}}]
+        g = gif(c)  # 15/12 21h: pitch com GIF (sem_07_enc_pNN.mp4) quando houver
+        m = [{'type': 'videoMessage', 'message': {'video': {'url': g}, 'gifPlayback': True, 'caption': PITCH[c][1]}} if g else {'type': 'extendedTextMessage', 'message': {'text': PITCH[c][1]}}]
         if 'teste' not in r: r['teste'] = envio(CONT, C1223, CONT_G, [{'type': 'extendedTextMessage', 'message': {'text': f'— TESTE {c} · {h} · pitch —'}}] + m, iso(h, 5), True); time.sleep(5)
         if 'envio' not in r: r['envio'] = envio(REL, C1223, GRUPOS, m, iso(h)); salva(); print(c, r, flush=True); time.sleep(5)

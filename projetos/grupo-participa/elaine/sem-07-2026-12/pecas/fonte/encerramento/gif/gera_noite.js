@@ -62,6 +62,12 @@ const P = {
   sem_07_enc_n14: aovivo(VD, 'Sua pergunta <span class="se o">no chat.</span>', 'Estou respondendo ao vivo', 30),
   sem_07_enc_n15: relogio(5, 'Ainda <span class="se o">dá tempo.</span>', 'Entre agora, eu estou ao vivo'),
   sem_07_enc_n16: conversa(VD, [['chat ao vivo', 'Boa noite, Dra.! Assistindo daqui de casa'], ['chat ao vivo', 'Trouxe meu marido hoje 💛'], ['chat ao vivo', 'Minha pergunta: e se for só um imóvel?']], 'O encontro <span class="se o">continua.</span>'),
+  // pitch da Sessão (15/12 21h, pedido do Marcos: GIF em cada mensagem até 23h59)
+  sem_07_enc_p02: lista(AZ, 'Na Sessão de Viabilidade eu olho:', ['O que a família tem', 'Em nome de quem está', 'Quanto custaria um inventário hoje'], 'E mostro o <span class="se o">caminho certo.</span>'),
+  sem_07_enc_p03: lista(VD, 'Depois que você garante a sua:', ['A equipe liga em até 2 dias úteis', 'Você separa o Imposto de Renda', 'A gente se encontra no Zoom'], 'Simples <span class="se o">assim.</span>'),
+  sem_07_enc_p04: conversa(VD, [['Eu', 'Garanti a Sessão de Viabilidade.', 1], ['Quem decide comigo', 'E como eu entendo tudo isso?'], ['Eu', 'A Dra. Elaine gravou vídeos para você: o Família Unida.', 1]], 'A família <span class="se o">junto.</span>'),
+  sem_07_enc_p05: numero(AZ, '#fff', 'IMPOSTO SOBRE HERANÇA', '8% → 21%', 'quem se organiza antes usa as regras de hoje', 'Decida <span class="se o">hoje.</span>', 210),
+  sem_07_enc_p06: relogio(17, 'Fecha às <span class="se o">23h59.</span>', 'A condição deste Seminário não volta'),
 };
 fs.mkdirSync(saida, { recursive: true });
 const cp = (a, b) => fs.copyFileSync(a, path.join(saida, b));

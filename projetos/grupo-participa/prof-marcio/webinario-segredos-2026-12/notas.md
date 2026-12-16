@@ -77,3 +77,8 @@ Webinário gratuito e ao vivo do Prof. Marcio, pelo Zoom, cerca de 50 minutos, s
 - 1ª tentativa 20:43 recusada pelo SendFlow (tipo `textMessage` inválido; o certo é `extendedTextMessage`): nada saiu.
 - pn02, pn03 e antigos (pa01/pa02): não enviados, sem ordem. Planilha GRUPO 322, NOTAS 116.
 - 20:46: mensagem da Secretaria ("Dúvidas? Fale com a Secretaria: https://hm.nivelouro.com.br/secretariac") AGENDADA 20:51 pelo 1410 nos mesmos 8 grupos, logo após o pn01. Teste no Contingência 20:46. GRUPO 327, NOTAS 117.
+
+## 15/12/2026 21:21 · pitch até 23h59 com GIF (ordem do Marcos 20h5x)
+- ht01 21:27 (o que você leva), ht02 21:57 (reembolso), ht03 22:27 (ainda não atuo), ht04 22:57 (1º cliente de 2027), ht05 23:27 (12x de 32), ht06 23:42 (decida antes de dormir). Pelo 1410, 8 grupos atuais, marcando todos, teste no Contingência 5 min antes.
+- Textos em `pecas_noite.py` (PITCH2), GIFs em `gif_pitch_modelos.js` → `artes/gif2027b/htNN.mp4`, envio `pitch_noite2.py`. Sem prazo inventado: não há fonte de que o Holding Total fecha hoje.
+- pn02/pn03 NÃO ENVIADAS (viraram ht04/ht03). Antigos sem ordem. Planilha GRUPO 328–333, NOTAS 118.
