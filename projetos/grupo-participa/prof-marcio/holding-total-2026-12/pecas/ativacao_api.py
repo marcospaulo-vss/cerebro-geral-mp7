@@ -53,6 +53,8 @@ RODADAS = {  # 16/12: api-ativ-05 era 09h57, não saiu (Mac sem rede às 10h00, 
     'api-ativ-09': ('SEGMENTADO', '2026-12-18', '07:27', 34), 'api-ativ-10': ('SEGMENTADO', '2026-12-18', '09:03', 35),
     # 15/12 17h, pedido dele: "agende APIs constantes ... envie novas, cada uma com uma ação": mais uma rodada à noite em 16 e 17/12
     'api-ativ-12': ('SEGMENTADO', '2026-12-16', '19:57', 37), 'api-ativ-13': ('SEGMENTADO', '2026-12-17', '19:57', 53),
+    # 16/12 ~12h15, pedido dele: "api para essa galera recorrentemente, uma à tarde e uma à noite": tarde de hoje (a 06 foi antecipada para 10h30)
+    'api-ativ-14': ('SEGMENTADO', '2026-12-16', '15:57', 55),
 }
 
 # 15/12 17h, pedido dele: a partir da rodada 05, cada rodada tem mensagem NOVA (nunca repete) e cada mensagem tem UMA ação.
@@ -62,6 +64,8 @@ PASSOS = ('\n\n1. Toque em *Fazer check-in*.\n2. Entre com o e-mail da sua compr
           '3. No primeiro acesso, a senha é *12345678*. Depois, crie a sua senha.\n4. Aceite o acordo de participante.')
 GRP = '\n\nPara entrar, toque em *Entrar no grupo*.'
 NOVOS = {
+  'api-ativ-14': ('Aviso da sua inscrição no Holding Total: o check-in na área de membros ainda não foi concluído. Faltam dois dias para o evento, de 18 a 20/12, e o acesso só é liberado depois dele.',
+                  'Aviso da sua inscrição no Holding Total: o seu número ainda não consta no grupo dos participantes. Os links de acesso de 18 a 20/12 são publicados lá.'),
   'api-ativ-05': ('Aviso da sua inscrição no Holding Total (18 a 20/12): o seu check-in na área de membros ainda não foi feito. Sem o check-in, a entrada no evento não é liberada.',
                   'Aviso da sua inscrição no Holding Total: a sua entrada no grupo dos participantes ainda está pendente. É por lá que a equipe envia os links de acesso de cada dia do evento.'),
   'api-ativ-06': ('Confirmação pendente na sua inscrição do Holding Total: falta o check-in na área de membros para liberar o seu acesso ao evento, de 18 a 20/12.',
@@ -79,7 +83,7 @@ NOVOS = {
   'api-ativ-10': ('O Holding Total começa às 10h e a sala já está aberta. O seu check-in na área de membros ainda não consta; sem ele, a entrada não é liberada.',
                   'O Holding Total começa às 10h e a sala já está aberta. O link de acesso está no grupo dos participantes, e o seu número ainda não está no grupo.'),
 }
-ACAO_TUDO = {'api-ativ-05': 'CHECKIN', 'api-ativ-06': 'GRUPO', 'api-ativ-12': 'CHECKIN', 'api-ativ-07': 'GRUPO',
+ACAO_TUDO = {'api-ativ-14': 'CHECKIN', 'api-ativ-05': 'CHECKIN', 'api-ativ-06': 'GRUPO', 'api-ativ-12': 'CHECKIN', 'api-ativ-07': 'GRUPO',
              'api-ativ-08': 'CHECKIN', 'api-ativ-13': 'GRUPO', 'api-ativ-09': 'CHECKIN', 'api-ativ-10': 'GRUPO'}
 def nome_novo(cod, k): return f"ht34_ativ_{'ck' if k == 'CHECKIN' else 'gr'}_{cod[-2:]}_u1"
 def texto_novo(cod, k): return ABRE + NOVOS[cod][0 if k == 'CHECKIN' else 1] + (PASSOS if k == 'CHECKIN' else GRP)
@@ -192,6 +196,8 @@ def rodada(cod, teste):
     if pub == 'SEGMENTADO':
         S = {k: [] for k in ('CHECKIN', 'GRUPO', 'TUDO')} if teste else segmentos(manha)
         if cod in ACAO_TUDO: S[ACAO_TUDO[cod]] += S.pop('TUDO')   # 15/12: uma ação por mensagem, alternando
+        if os.path.exists(os.path.expanduser('~/.local/share/ht34/GRUPO_SUSPENSO')):  # 16/12: grupo suspenso pelo WhatsApp; o link do grupo
+            S['CHECKIN'] += S.pop('TUDO', []); S.pop('GRUPO', None)   # faria o SendFlow criar grupo novo (baniu o 1223). Só check-in até o grupo voltar
         elif not escolhe('TUDO', ts):  # 2 passos ainda não aprovado: check-in de manhã, grupo à tarde
             S['CHECKIN' if manha else 'GRUPO'] += S.pop('TUDO')
     else:
