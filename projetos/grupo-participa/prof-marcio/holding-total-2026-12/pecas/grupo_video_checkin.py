@@ -17,8 +17,7 @@ L = 'https://o.holdingtotal.com.br/ht34-check-in-agora-g'; LS = 'https://o.holdi
 LSD = 'https://o.holdingtotal.com.br/ht34-chame-seu-socio-d'; EQ = 'https://hm.nivelouro.com.br/contato01'
 PASSOS = ('1. Toque no link acima.\n2. Entre com o e-mail da sua compra.\n3. No primeiro acesso, a senha é *12345678*.\n'
           '4. Crie a sua senha e aceite o acordo de participante.')
-DESCRICAO = ('Imersão Online Holding Total · Prof. Marcio · começa dia 18/12, às 10h.\n'
-             'Grupo oficial dos compradores: por aqui saem todos os avisos e links.\n\n'
+DESCRICAO = ('Imersão Online Holding Total · Prof. Marcio · começa dia 18/12, às 10h.\n\n'   # 16/12: nunca "grupo oficial dos compradores" (ordem dele)
              'CHECK-IN OBRIGATÓRIO: sem o check-in, você não entra na sala ao vivo.\n'
              f'Faça agora: {L}\n\n' + PASSOS.replace('*', '') + '\n\n'
              f'SEU SÓCIO VAI COM VOCÊ, sem pagar nada a mais. Faça a matrícula dele: {LSD}\n\n'
@@ -62,6 +61,8 @@ def subir():
     R['video'] = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary', '@' + f, up],
                                            capture_output=True, text=True).stdout)['data']['url']
     salva(); print('vídeo', R['video'])
+# 16/12 12h2x, ordem dele: sócio em GIF sem foto do Marcio (logo do HT com fade in/out e 'Convide o seu sócio'), fonte/ativ-gif/gera.js socio
+def gif_socio(t): return {'type': 'videoMessage', 'message': {'video': {'url': R['socio_gif']}, 'gifPlayback': True, 'caption': t}}
 def img(t): return {'type': 'imageMessage', 'message': {'image': {'url': R['socio_img']}, 'caption': t}}
 def msg(t): return {'type': 'videoMessage', 'message': {'video': {'url': R['video']}, 'caption': t}}
 def envia(ids, rel, t, quando=None, mencao=True, m=None):
@@ -80,6 +81,18 @@ if __name__ == '__main__':
         ms = [{'type': 'extendedTextMessage', 'message': {'text': '*PRÉVIA · HT34 · GRUPO DOS COMPRADORES #2 · CHAME SEU SÓCIO + DESCRIÇÃO NOVA*\nPelo 0541, menção a todos (sem os admins). Agora, 16/12 17:27 e 17/12 15:27.\n\nDESCRIÇÃO NOVA:\n' + DESCRICAO}}, img(SOCIO)]
         r = req('POST', 'actions/send-messages', {'releaseId': CONT_REL, 'accountsFrom': 'accounts', 'accounts': [C0541], 'to': {'type': 'groups', 'ids': [CONT_GID]}, 'data': {'messages': ms}})
         R.setdefault('testes', []).append(r); salva(); print('teste sócio', r)
+    if '--subir-socio-gif' in a and not R.get('socio_gif'):
+        d = req('POST', 'media/upload-url', {'fileName': 'ht34_socio_gif.mp4', 'contentType': 'video/mp4'}); up = d.get('uploadUrl') or d.get('data', {}).get('uploadUrl')
+        R['socio_gif'] = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary',
+                                    '@' + os.path.join(os.path.dirname(os.path.abspath(__file__)), 'artes', 'gif-ativ', 'socio.mp4'), up], capture_output=True, text=True).stdout)['data']['url']; salva(); print('gif', R['socio_gif'])
+    if '--teste-socio-gif' in a:
+        r = req('POST', 'actions/send-messages', {'releaseId': CONT_REL, 'accountsFrom': 'accounts', 'accounts': [C0541], 'to': {'type': 'groups', 'ids': [CONT_GID]},
+                'data': {'messages': [{'type': 'extendedTextMessage', 'message': {'text': '*PRÉVIA · HT34 · GRUPO #2 · CONVIDE O SEU SÓCIO (GIF, sem foto)*\n16/12 17:27 e 17/12 15:27, pelo 0541.'}}, gif_socio(SOCIO)]}})
+        R.setdefault('testes', []).append(r); salva(); print('teste gif', r)
+    if '--socio-gif' in a:
+        for c, q in {'ht34-soc-01g': ('2026-12-16', '17:27'), 'ht34-soc-02g': ('2026-12-17', '15:27')}.items():
+            if c in R.setdefault('acoes', {}): continue
+            r = envia(GRUPOS, REL, None, f'{q[0]}T{q[1]}:00-03:00', m=gif_socio(SOCIO)); R['acoes'][c] = r.get('id') or r; salva(); print(c, q, r); time.sleep(8)
     if '--socio' in a:
         for c, q in SOCIO_PECAS.items():
             if c in R.setdefault('acoes', {}): continue

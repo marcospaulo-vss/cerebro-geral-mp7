@@ -31,11 +31,19 @@ const P = {
   'porta-4': porta('Faltam', '4', 'dias'), 'porta-3': porta('Faltam', '3', 'dias'), 'porta-2': porta('Faltam', '2', 'dias'),
   'porta-1': porta('A Imersão', 'amanhã', 'às 10h').replace('font-size:300px', 'font-size:210px;top:200px'),
   'porta-0': porta('A Imersão', 'hoje', 'às 10h'),
+  // 16/12, pedido do Marcos: sócio sem foto do Marcio; logo do HT surge (fade in), sai rápido (fade out) e entra "convide o seu sócio"
+  socio: `<style>@keyframes lg{0%{opacity:0;transform:scale(.92)}22%{opacity:1;transform:scale(1)}78%{opacity:1}100%{opacity:0;transform:scale(1.04)}}</style>`
+    + `<img src="file://${path.join(__dirname, 'logo-ht.png')}" style="position:absolute;left:190px;top:410px;width:700px;opacity:0;animation:lg 1.5s .1s both">`
+    + big('Convide o<br><span class="o">seu sócio</span>', 150, 130, 1.7)
+    + sub('para a Imersão Holding Total', 440, 2.1, 52)
+    + `<div style="position:absolute;left:0;right:0;top:560px;text-align:center;opacity:0;animation:pop .5s 2.5s forwards"><span style="display:inline-flex;align-items:center;gap:18px;padding:18px 34px;border-radius:16px;border:4px solid #3ccf8e;font-size:38px;font-weight:800;letter-spacing:.06em"><i style="width:24px;height:24px;border-radius:50%;background:#3ccf8e;box-shadow:0 0 18px #3ccf8e"></i>SEM PAGAR NADA A MAIS</span></div>`
+    + btn('MATRÍCULA DO SÓCIO', 760, 3.0) + rod.replace('<div class="rod">', '<div class="rod an" style="animation-delay:1.7s">'),
 };
+const SEGS = { socio: 5 };
 fs.mkdirSync(saida, { recursive: true });
 for (const [id, corpo] of Object.entries(P)) {
   if (so.length && !so.includes(id)) continue;
-  const tmp = fs.mkdtempSync(path.join(saida, id + '_')); const n = FPS * SEG;
+  const tmp = fs.mkdtempSync(path.join(saida, id + '_')); const n = FPS * (SEGS[id] || SEG);
   for (let k = 0; k < n; k++) {
     const t = Math.round(k * 1000 / FPS);
     const html = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=block" rel="stylesheet"><style>${base}</style></head><body>${corpo}
