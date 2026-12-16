@@ -13,7 +13,9 @@ P = [('carrinho', 'AVISO DA SUA INSCRIÇÃO', 'Seu pagamento', 'está pendente',
      ('checkin', 'AVISO DA SUA INSCRIÇÃO', 'Falta o seu', 'check-in', '#3bb273', 'INSCRIÇÃO CONFIRMADA'),
      # 14/12: ativação recorrente (pedido do Marcos Paulo): quem comprou e não entrou no grupo dos participantes
      ('grupo', 'AVISO DA SUA INSCRIÇÃO', 'Falta entrar', 'no grupo', '#3bb273', 'INSCRIÇÃO CONFIRMADA'),
-     ('tudo', 'AVISO DA SUA INSCRIÇÃO', 'Faltam', '2 passos', '#3bb273', 'CHECK-IN E GRUPO')]
+     ('tudo', 'AVISO DA SUA INSCRIÇÃO', 'Faltam', '2 passos', '#3bb273', 'CHECK-IN E GRUPO'),
+     # 16/12: grupo dos compradores #2 (pedido do Marcos Paulo): chame o seu sócio, com o link da matrícula do sócio
+     ('socio', 'SUA INSCRIÇÃO VALE PARA 2', 'Chame o', 'seu sócio', '#3bb273', 'SEM PAGAR NADA A MAIS')]
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1080px;font-family:Montserrat,sans-serif;color:#f4efe6;overflow:hidden;position:relative;
 background:radial-gradient(circle at 88% 10%,#8a4a14 0%,#3a2212 30%,#141210 62%,#0d0c0b 100%)}
