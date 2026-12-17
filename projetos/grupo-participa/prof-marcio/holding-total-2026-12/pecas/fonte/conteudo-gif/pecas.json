@@ -1,8 +1,366 @@
 {
-"c-trailer":{"cena":"trailer","seg":6.5,"titulo":"O que você vai viver","cartoes":[["DIA 1","Holding do jeito certo"],["DIA 2","Do contato ao contrato"],["DIA 3","Escala e plano de 2027"]],"botao":"FAÇA O CHECK-IN"},
-"c-dia1":{"cena":"dia","seg":6,"data":"SEXTA · 18/12 · 10H","dia":"DIA 1","titulo":"Holding do jeito *certo*","itens":["Os 7 clientes que pagam","Passar os bens sem ITBI","Imposto de 2%, não de 8%"],"botao":"FAÇA O CHECK-IN"},
-"c-dia2":{"cena":"dia","seg":6,"data":"SÁBADO · 19/12 · 10H","dia":"DIA 2","titulo":"Do contato ao *contrato*","itens":["Onde estão os clientes","A reunião que fecha","A IA no seu processo"],"botao":"FAÇA O CHECK-IN"},
-"c-dia3":{"cena":"dia","seg":6,"data":"DOMINGO · 20/12 · 10H","dia":"DIA 3","titulo":"Escala e plano de *2027*","itens":["Ferramentas ao vivo","Cliente que paga todo mês","O seu plano do ano"],"botao":"FAÇA O CHECK-IN"},
-"c-frase":{"cena":"frase","seg":6,"data":"AMANHÃ · 10H","frase":"Holding familiar é *método,* não é improviso.","linha":620,"contexto":"Três dias para sair do improviso.","botao":"FAÇA O CHECK-IN"},
-"c-hoje":{"cena":"hoje","seg":5.5,"titulo":"É *hoje*","relogio":["08:00","08:30","09:00","09:30","10:00"],"sub":"A Imersão começa às 10h","botao":"FAÇA O CHECK-IN"}
+"c-trailer": {
+"cena": "trailer",
+"seg": 6.5,
+"titulo": "O que você vai viver",
+"cartoes": [
+[
+"DIA 1",
+"Holding do jeito certo"
+],
+[
+"DIA 2",
+"Do contato ao contrato"
+],
+[
+"DIA 3",
+"Escala e plano de 2027"
+]
+],
+"botao": "FAÇA O CHECK-IN"
+},
+"c-dia1": {
+"cena": "dia",
+"seg": 6,
+"data": "SEXTA · 18/12 · 10H",
+"dia": "DIA 1",
+"titulo": "Holding do jeito *certo*",
+"itens": [
+"Os 7 clientes que pagam",
+"Passar os bens sem ITBI",
+"Imposto de 2%, não de 8%"
+],
+"botao": "FAÇA O CHECK-IN"
+},
+"c-dia2": {
+"cena": "dia",
+"seg": 6,
+"data": "SÁBADO · 19/12 · 10H",
+"dia": "DIA 2",
+"titulo": "Do contato ao *contrato*",
+"itens": [
+"Onde estão os clientes",
+"A reunião que fecha",
+"A IA no seu processo"
+],
+"botao": "FAÇA O CHECK-IN"
+},
+"c-dia3": {
+"cena": "dia",
+"seg": 6,
+"data": "DOMINGO · 20/12 · 10H",
+"dia": "DIA 3",
+"titulo": "Escala e plano de *2027*",
+"itens": [
+"Ferramentas ao vivo",
+"Cliente que paga todo mês",
+"O seu plano do ano"
+],
+"botao": "FAÇA O CHECK-IN"
+},
+"c-frase": {
+"cena": "frase",
+"seg": 6,
+"data": "AMANHÃ · 10H",
+"frase": "Holding familiar é *método,* não é improviso.",
+"linha": 620,
+"contexto": "Três dias para sair do improviso.",
+"botao": "FAÇA O CHECK-IN"
+},
+"c-hoje": {
+"cena": "hoje",
+"seg": 5.5,
+"titulo": "É *hoje*",
+"relogio": [
+"08:00",
+"08:30",
+"09:00",
+"09:30",
+"10:00"
+],
+"sub": "A Imersão começa às 10h",
+"botao": "FAÇA O CHECK-IN"
+},
+"g-d1-sala": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "SALA ABERTA",
+"grande": "Entre já",
+"sub": "A Imersão começa às 10h",
+"botao": "ENTRE AGORA",
+"cor": "#ff7a1a",
+"fs": 170,
+"sTop": 520
+},
+"g-d1-on": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "AO VIVO",
+"grande": "Começou",
+"sub": "O primeiro dia está no ar",
+"botao": "ENTRE AGORA",
+"cor": "#ff3b30",
+"fs": 190,
+"sTop": 520
+},
+"g-d1-t1": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 1",
+"titulo": "Os *7 clientes* que pagam por holding",
+"sub": "Quem tem um imóvel é um possível cliente seu",
+"fs": 92,
+"linha": 560
+},
+"g-d1-almoco": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "PAUSA",
+"grande": "Almoço",
+"sub": "Voltamos com a sessão extra de dúvidas",
+"botao": null,
+"cor": "#ff7a1a",
+"fs": 180,
+"sTop": 520
+},
+"g-d1-volta": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "AO VIVO",
+"grande": "Voltamos",
+"sub": "Sessão extra de dúvidas no ar",
+"botao": "ENTRE AGORA",
+"cor": "#ff3b30",
+"fs": 180,
+"sTop": 520
+},
+"g-d1-t2": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 1",
+"titulo": "As *3 fases* de uma holding",
+"sub": "Criar, passar os bens, proteger a família",
+"fs": 92,
+"linha": 560
+},
+"g-d1-t3": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 1",
+"titulo": "Os bens na holding *sem ITBI*",
+"sub": "E pelo valor da declaração de IR",
+"fs": 92,
+"linha": 560
+},
+"g-d1-t4": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 1",
+"titulo": "As cláusulas que *protegem* a família",
+"sub": "Quem manda, quem fica com o quê",
+"fs": 78,
+"linha": 560
+},
+"g-d1-t5": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 1",
+"titulo": "Por que a holding sai *mais barata*",
+"sub": "Do que deixar tudo para o inventário",
+"fs": 92,
+"linha": 560
+},
+"g-d1-t6": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 1",
+"titulo": "*2%* de imposto, e não 8%",
+"sub": "O estado certo para a holding",
+"fs": 96,
+"linha": 560
+},
+"g-d1-fim": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "DIA 1",
+"grande": "Encerrado",
+"sub": "Amanhã, às 10h, tem mais",
+"botao": null,
+"cor": "#3ccf8e",
+"fs": 170,
+"sTop": 520
+},
+"g-d2-hoje": {
+"cena": "dia",
+"seg": 6,
+"data": "SÁBADO · 19/12 · 10H",
+"dia": "DIA 2",
+"titulo": "Do contato ao *contrato*",
+"itens": [
+"Casos especiais",
+"Holding rural e investimentos",
+"Como ter clientes"
+],
+"botao": "ENTRE NA SALA"
+},
+"g-d2-on": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "AO VIVO",
+"grande": "Dia 2",
+"sub": "Começamos com a sessão extra de dúvidas",
+"botao": "ENTRE AGORA",
+"cor": "#ff3b30",
+"fs": 190,
+"sTop": 520
+},
+"g-d2-t1": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "Casos que pedem *cuidado*",
+"sub": "Com a Dra. Elaine Montenegro",
+"fs": 92,
+"linha": 560
+},
+"g-d2-t2": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "Holding para quem tem *investimentos*",
+"sub": "Mesmo sem nenhum imóvel",
+"fs": 78,
+"linha": 560
+},
+"g-d2-t3": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "Holding *rural*",
+"sub": "A terra e a família do produtor",
+"fs": 110,
+"linha": 560
+},
+"g-d2-almoco": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "PAUSA",
+"grande": "Almoço",
+"sub": "Voltamos com a sessão extra de dúvidas",
+"botao": null,
+"cor": "#ff7a1a",
+"fs": 180,
+"sTop": 520
+},
+"g-d2-volta": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "AO VIVO",
+"grande": "Voltamos",
+"sub": "Sessão extra de dúvidas no ar",
+"botao": "ENTRE AGORA",
+"cor": "#ff3b30",
+"fs": 180,
+"sTop": 520
+},
+"g-d2-t4": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "A *contabilidade* da holding",
+"sub": "O que o contador precisa saber",
+"fs": 92,
+"linha": 560
+},
+"g-d2-t5": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "Como ter *clientes*",
+"sub": "Do primeiro contato ao contrato",
+"fs": 110,
+"linha": 560
+},
+"g-d2-t6": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "A holding entregue com *IA*",
+"sub": "Da primeira reunião à minuta",
+"fs": 92,
+"linha": 560
+},
+"g-d2-t7": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "Finalmente do *lado certo*",
+"sub": "Você advoga para quem tem a caneta",
+"fs": 92,
+"linha": 560
+},
+"g-d2-t8": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 2",
+"titulo": "Patrimônio *fora do país*",
+"sub": "Com um especialista convidado",
+"fs": 92,
+"linha": 560
+},
+"g-d2-fim": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "DIA 2",
+"grande": "Encerrado",
+"sub": "Amanhã é o último dia",
+"botao": null,
+"cor": "#3ccf8e",
+"fs": 170,
+"sTop": 520
+},
+"g-d3-hoje": {
+"cena": "dia",
+"seg": 6,
+"data": "DOMINGO · 20/12 · 10H",
+"dia": "DIA 3",
+"titulo": "Último dia",
+"itens": [
+"Sessão extra de dúvidas",
+"O negócio de holding",
+"O seu plano de 2027"
+],
+"botao": "ENTRE NA SALA"
+},
+"g-d3-on": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "AO VIVO",
+"grande": "Dia 3",
+"sub": "O último dia começou",
+"botao": "ENTRE AGORA",
+"cor": "#ff3b30",
+"fs": 190,
+"sTop": 520
+},
+"g-d3-t1": {
+"cena": "tema",
+"seg": 6,
+"dia": "DIA 3",
+"titulo": "Holding como *negócio*",
+"sub": "Com mentalidade de empresário",
+"fs": 92,
+"linha": 560
+},
+"g-d3-fim": {
+"cena": "aovivo",
+"seg": 5.5,
+"chip": "HOLDING TOTAL",
+"grande": "Obrigado",
+"sub": "Foram três dias de método",
+"botao": null,
+"cor": "#3ccf8e",
+"fs": 170,
+"sTop": 520
+}
 }

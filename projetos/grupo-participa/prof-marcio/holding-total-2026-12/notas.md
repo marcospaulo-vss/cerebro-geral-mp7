@@ -296,3 +296,9 @@ atualizado: 2026-11-30
 ### 17/12 14h15 · mensageria de conteúdo (hoje até 18/12 10h)
 - Pedido: régua de grupo apresentando os 3 dias (fonte: transcrição do HT33, 20-22/11, baixada do Drive para ~/Documents/HT33-transcricao), GIF sem foto do Marcio, CTA só o link do Óbvio.
 - Proposta (artefato "Mensageria HT34 conteúdo"): 6 peças nos grupos #2 e Método Perfeito, 16:03 abertura, 17:33 Dia 1, 19:03 Dia 2, 22:03 Dia 3, 18/12 07:03 frase, 09:03 é hoje. GIFs: pecas/fonte/conteudo-gif/gera.js → pecas/artes/gif-conteudo. Nada agendado; aguardando ok.
+
+### 17/12 15h40 · régua de conteúdo agendada + régua completa do evento
+- Conteúdo (3 dias, fonte HT33) AGENDADO pelo 0541 no #2 e no grupo do Método Perfeito: 17/12 16:03, 17:33, 19:03, 22:03 e 18/12 07:03 (GIF + link curto → login do Óbvio). Prévia no Contingência 15:33. GRUPO 356-360.
+- Pedido dele (~14h30): mensageria completa do evento nos grupos (pré, durante, pós; tema do momento; almoço/volta/encerramento prontos para sair quando ele avisar; troca de nome; nada de pitch) e API ao vivo 5-6 por dia. Cronograma oficial: Sheets 1PqAw6t9… (abas DIA 1/2/3). Régua em pecas/evento_regua.py; grupos em pecas/grupo_evento.py (--previa, --agendar, --agora <cod>); API em pecas/ao_vivo_api.py (--rodada <cod> [--teste]). Planilha GRUPO 361-398 e API 59-73 PROGRAMADO.
+- API: 10 templates ht34_live_* (_u1/_u2, Utilidade, só texto, botão "Acessar a transmissão") submetidos 14h40, EM ANÁLISE. Público 341 (233 compradores, 13 sócios, 95 Método Perfeito); ~R$ 27 por envio.
+- Ativação recorrente: o segmento "falta grupo" agora é lido no SendFlow na hora (export da campanha; User-Agent curl por causa do Cloudflare 1010). Rodada 15:57: 70 pendentes (48 só grupo, 2 sócios grupo, 14 check-in, 6 sócios check-in), 72 aceitos com os testes.

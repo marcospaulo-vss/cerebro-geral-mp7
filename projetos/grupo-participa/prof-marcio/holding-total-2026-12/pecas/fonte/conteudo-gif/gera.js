@@ -28,6 +28,7 @@ const base = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;
 @keyframes anda{from{transform:translateX(-400px) rotate(-24deg)}to{transform:translateX(900px) rotate(-24deg)}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes cresce{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,59,48,.75)}100%{box-shadow:0 0 0 26px rgba(255,59,48,0)}}
 @keyframes rola{from{transform:translateY(0)}to{transform:translateY(var(--y))}}`;
 const fundo = `<div class="bg"></div><div class="feixe" style="top:220px;animation:anda 5s linear both"></div><div class="feixe" style="top:700px;animation:anda 6s 1s linear both"></div><div class="ruido"></div><div class="vin"></div>`;
 const rod = (d = .2) => `<div class="rod" style="opacity:0;animation:fade .6s ${d}s forwards"><span>IMERSÃO HOLDING TOTAL</span><span>18 A 20/12 · 10H</span></div>`;
@@ -44,6 +45,15 @@ const linhas = (ls, top, d, passo = .45, fs = 40) => ls.map((t, k) => `<div styl
 // cartões virando em 3D (um por dia)
 const cartoes = (cs, top, d) => cs.map(([dia, t], k) => `<div style="position:absolute;left:90px;right:90px;top:${top + k * 150}px;height:128px;border-radius:24px;background:linear-gradient(120deg,#2a1a0e,#3a2412);border:2px solid rgba(255,122,26,.5);display:flex;align-items:center;gap:30px;padding:0 36px;transform-origin:50% 0;opacity:0;animation:vira .8s ${d + k * .35}s cubic-bezier(.2,.9,.3,1) forwards"><b style="font-size:30px;color:#ff7a1a;letter-spacing:.06em;width:200px;flex:none">${dia}</b><span style="font-size:36px;font-weight:700;line-height:1.15">${t}</span></div>`).join('');
 const cena = {
+  // ao vivo / pausa / volta / encerramento / sala aberta: chip com ponto pulsando, palavra grande com zoom e brilho, frase em letras
+  aovivo: p => { const d = p.botao ? 0 : 90; return fundo + `<div style="position:absolute;left:0;right:0;top:${(p.chipTop || 150) + d}px;text-align:center;opacity:0;animation:pop .5s .1s forwards"><span style="display:inline-flex;align-items:center;gap:16px;padding:14px 30px;border:3px solid ${p.cor || '#ff3b30'};border-radius:60px;font-size:34px;font-weight:800;letter-spacing:.06em"><span style="width:24px;height:24px;border-radius:50%;background:${p.cor || '#ff3b30'};animation:ping 1s infinite"></span>${p.chip}</span></div>`
+    + brilho(p.grande, (p.gTop || 300) + d, p.fs || 150, .4) + titulo(p.sub, (p.sTop || 520) + d, p.sfs || 54, 1.4) + (p.botao ? btn(p.botao, 880, 3.0) : '') + rod(1); },
+  // tema do momento: chip AO VIVO, título grande em letras, traço, contexto por máscara, botão
+  tema: p => fundo + `<div style="position:absolute;left:0;right:0;top:90px;text-align:center;opacity:0;animation:pop .5s .1s forwards"><span style="display:inline-flex;align-items:center;gap:16px;padding:12px 28px;border:3px solid #ff3b30;border-radius:60px;font-size:30px;font-weight:800;letter-spacing:.06em"><span style="width:22px;height:22px;border-radius:50%;background:#ff3b30;animation:ping 1s infinite"></span>AO VIVO AGORA · ${p.dia}</span></div>`
+    + titulo(p.titulo, p.tTop || 280, p.fs || 92, .4)
+    + `<svg style="position:absolute;left:290px;top:${p.linha || 560}px" width="500" height="8"><line x1="0" y1="4" x2="500" y2="4" stroke="#ff7a1a" stroke-width="6" stroke-dasharray="500" stroke-dashoffset="500" style="animation:traco .7s 2.2s forwards"/></svg>`
+    + `<div style="position:absolute;left:90px;right:90px;top:${(p.linha || 560) + 40}px;text-align:center;font-size:40px;font-weight:600;color:#e9e1d6;line-height:1.25;clip-path:inset(0 100% 0 0);animation:wipe .8s 2.6s forwards">${p.sub}</div>`
+    + btn(p.botao || 'ENTRE AGORA', 880, 3.4) + rod(1),
   // abertura: "3 dias" atravessa a tela (zoom-through), some, entram os 3 cartões
   trailer: p => fundo + `<img src="${logo}" style="position:absolute;left:340px;top:70px;width:400px;opacity:0;animation:fade .8s .2s forwards">`
     + `<div style="position:absolute;left:0;right:0;top:330px;text-align:center;font-size:300px;font-weight:800;letter-spacing:-.06em;line-height:1;animation:zoomt 1s .3s cubic-bezier(.2,.8,.2,1) both,some .5s 1.9s forwards"><span class="o">3</span> dias</div>`
@@ -73,7 +83,7 @@ for (const [id, p] of Object.entries(P)) {
     const html = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=block" rel="stylesheet"><style>${base}</style></head><body>${corpo}
 <script>document.fonts.ready.then(()=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=${t}})})</script></body></html>`;
     const f = path.join(saida, id + '_f.html'); fs.writeFileSync(f, html);
-    execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1080', '--virtual-time-budget=4000', '--screenshot=' + path.join(tmp, String(k).padStart(3, '0') + '.png'), 'file://' + f], { stdio: 'ignore' });
+    for (let tent = 0; tent < 4; tent++) { try { execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1080', '--virtual-time-budget=4000', '--screenshot=' + path.join(tmp, String(k).padStart(3, '0') + '.png'), 'file://' + f], { stdio: 'ignore', timeout: 25000, killSignal: 'SIGKILL' }); break; } catch (e) { if (tent === 3) throw e; } }
   }
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%03d.png'), '-vf', 'format=yuv420p', '-c:v', 'libx264', '-crf', '20', '-movflags', '+faststart', '-an', path.join(saida, id + '.mp4')]);
   execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', path.join(tmp, String(n - 1).padStart(3, '0') + '.png'), '--out', path.join(saida, id + '.jpg')], { stdio: 'ignore' });

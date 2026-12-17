@@ -169,8 +169,27 @@ def ler(aba):
 def tel(t):
     t = re.sub(r'\D', '', str(t)); return ('55' + t) if 10 <= len(t) <= 11 else t
 
+_GA = []
+def grupo_agora():
+    if _GA: return _GA[0]
+    """17/12 14h30, ordem do Marcos ('para quem não está em nenhum grupo, mande o aviso recorrentemente'): quem está no grupo é lido
+    no SendFlow na hora (export da campanha, grupos ativos #2/#6), não na coluna 'Entrou no grupo?' da equipe. Falhou → None (usa a coluna)."""
+    try:
+        SK = open(os.path.expanduser('~/.config/sendflow/api_key')).read().strip()
+        q = urllib.request.Request('https://sendflow.pro/sendapi/actions/export-leads', method='POST', headers={'Authorization': 'Bearer ' + SK, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.4.0'},
+                                   data=json.dumps({'releaseId': '6SO66LlVdd6j00IH2EYT', 'timeout': 180000}).encode())
+        j = json.loads(urllib.request.urlopen(q, timeout=200).read())
+        if not j.get('success'): raise RuntimeError(str(j)[:200])
+        raw = urllib.request.urlopen(urllib.request.Request(j['url'], headers={'User-Agent': 'curl/8.4.0'}), timeout=60).read().decode('utf-8-sig')
+        open(os.path.expanduser('~/.local/share/ht34/susp/grupos_rodada.csv'), 'w').write(raw)
+        G = {re.sub(r'\D', '', r[3])[-8:] for r in csv.reader(raw.splitlines(), delimiter=';') if len(r) > 3 and re.sub(r'\D', '', r[3])}
+        _GA.append(G if len(G) > 20 else None); return _GA[0]
+    except Exception as e:
+        print('grupo_agora falhou, uso a coluna da planilha:', e, file=sys.stderr); return None
+
 def publicos():
     """Lê a planilha de ativação agora e devolve {'CHECKIN': [...], 'GRUPO': [...]}, cada item {nome, tel, base}."""
+    GA = grupo_agora(); fora = lambda t, col: (t[-8:] not in GA) if GA else (str(col).strip().upper() != 'SIM')
     c = ler('Compradores HT 34!A1:S1000'); h = c[0]; cs = [r + [''] * (len(h) - len(r)) for r in c[1:] if any(r)]
     i = {k.strip(): n for n, k in enumerate(h)}
     out = {'CHECKIN': [], 'GRUPO': [], 'SOCIO_CK': []}; vistos = set()
@@ -178,7 +197,7 @@ def publicos():
         if r[i['Pediu reembolso?']].strip().upper() == 'SIM' or not tel(r[i['Telefone']]): continue
         p = {'nome': r[i['Nome']], 'tel': tel(r[i['Telefone']]), 'base': 'comprador'}; vistos.add(r[i['ID Transação']].strip())
         if r[i['Fez checkin no obvio?']].strip().upper() != 'SIM': out['CHECKIN'].append(p)
-        if r[i['Entrou no grupo?']].strip().upper() != 'SIM': out['GRUPO'].append(p)
+        if fora(p['tel'], r[i['Entrou no grupo?']]): out['GRUPO'].append(p)
     # compras que a planilha não conta (oferta fora do CONFIG, ex.: jqigl9li da recuperação)
     v = ler('[BASE] Vendas Aprovadas!A1:AH1000'); hv = v[0]; vi = {k.strip(): n for n, k in enumerate(hv)}
     ob = {str(r[2]).strip().lower() for r in ler('[BASE] Obvio!A1:F2000')[1:] if len(r) > 2}
@@ -187,14 +206,14 @@ def publicos():
         if not any(r) or r[vi['ID Transação']].strip() in vistos or r[vi['Status da Transação']] != 'APPROVED' or r[vi['Cancelou?']].upper() == 'SIM': continue
         p = {'nome': r[vi['Nome']], 'tel': tel(str(r[vi['DDD']]) + str(r[vi['Telefone']])), 'base': 'comprador (oferta fora do CONFIG)'}
         if r[vi['Email']].strip().lower() not in ob: out['CHECKIN'].append(p)
-        if r[vi['Entrou no grupo?']].strip().upper() != 'SIM': out['GRUPO'].append(p)
+        if fora(p['tel'], r[vi['Entrou no grupo?']]): out['GRUPO'].append(p)
     s = ler('Ativação Sócios HT 34!A1:S1000'); hs = s[0]; si = {k.strip(): n for n, k in enumerate(hs)}
     for r in s[1:]:
         r = r + [''] * (len(hs) - len(r))
         if not any(r) or not tel(r[7]): continue
         if str(r[13]).strip().upper() not in ('SIM', 'NÃO'): continue   # 16/12: igual ao DASHBOARD da equipe (RECUSADA fora)
         sp = {'nome': r[4], 'tel': tel(r[7]), 'base': 'sócio', 'titular': (r[0] or '').strip().split(' ')[0].title()}
-        if r[si['Entrou no grupo?']].strip().upper() != 'SIM': out['GRUPO'].append(sp)
+        if fora(sp['tel'], r[si['Entrou no grupo?']]): out['GRUPO'].append(sp)
         if r[si['Fez checkin no obvio?']].strip().upper() != 'SIM': out.setdefault('SOCIO_CK', []).append(sp)   # 16/12: sócio também recebe o check-in (texto próprio)
     for k in out:  # um envio por número
         u = {}; [u.setdefault(p['tel'], p) for p in out[k]]; out[k] = list(u.values())
