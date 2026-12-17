@@ -28,7 +28,7 @@ URLS = dict(l.split() for l in open(os.path.join(B, 'fonte', 'rec', 'urls.txt'))
 # público: (template preferido, reserva, slug do Switchy do botão, destino)
 # 14/12 13h2x: pedido dele, imagens sem a foto do Prof. Marcio (artes/ht34_ativ_*.jpg, chaves *_sf em urls.txt)
 PUB = {'CHECKIN': ('ht34_pos_checkin_img2', 'ht34_pos_checkin_img1', 'ht34-fazer-check-in-ap', 'https://holdingtotal.obv.io/login', 'checkin_sf'),
-       'GRUPO':   ('ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34-entrar-no-grupo-ap', 'https://sndflw.com/i/ht-34', 'grupo_sf'),
+       'GRUPO':   ('ht34_ativ_grupo_img2', 'ht34_ativ_grupo_u1', 'ht34-grupo-novo-ap', 'https://chat.whatsapp.com/HbyjoPpxk5S8zefO4BBuhs', 'grupo_sf'),
        # 14/12 14h4x, pedido dele: "cada um na sua individualidade". Quem falta as duas coisas recebe uma mensagem só com os 2 passos.
        'TUDO':    ('ht34_ativ_tudo_img1', None, None, None, 'tudo_sf')}
 TXT_TUDO = (ABRE + 'Aviso da sua inscrição no Holding Total: faltam dois passos para a sua entrada no evento, o check-in na área de membros '
