@@ -1,107 +1,172 @@
 """tipo: script · atualizado: 2026-12-17
-Régua completa da Imersão HT34 (18 a 20/12) nos grupos (#2/#6 pelo 0541 e grupo do Método Perfeito) e na API (todos os compradores,
-sócios e compradores do Método Perfeito). Pedido do Marcos 17/12 ~14h30: pré, durante e pós; mensagens do que vai ser falado; pausa para
-o almoço e volta prontas para ele mandar a hora ("eu vou falar: começamos o almoço"); nome do grupo mudando; NADA de pitch (ele manda).
-Horários do cronograma oficial (planilha 1PqAw6t9…, abas DIA 1/2/3). Modo AGENDA = sai no horário; COMANDO = arte e texto prontos,
-sai quando ele avisar. Sem horário relativo em nome ou copy. Uso: python3 -I evento_regua.py --json (imprime a régua)"""
+Régua completa da Imersão HT34 (18 a 20/12) nos grupos (HT34 #2 e Turma Método Perfeito #1, pelo 0541) e na API (todos os compradores,
+sócios e compradores do Método Perfeito). Pedido do Marcos 17/12 ~14h30: pré, durante e pós; o que vai ser falado; almoço, volta e
+encerramento prontos para ele mandar ("eu vou falar: começamos o almoço"); nome do grupo mudando; NADA de pitch (ele manda).
+Versão 2 (17/12 ~17h, pedido dele): começa hoje às 17h30 nos dois grupos, com a isenção no grupo do Método Perfeito; nome do grupo atual
+"<momento> · Imersão Online Holding Total" (só no atual); mensagens mais completas; TODA mensagem com GIF, um modelo por peça; fundo novo
+(grafite); API com imagem. Horários do cronograma oficial (planilha 1PqAw6t9…, abas DIA 1/2/3), sempre múltiplo de 3.
+Campos: arte (GIF de todos) / arte_mp (GIF só do MP), copy / copy_mp. No MP, "e-mail da sua compra" vira "… do Método Perfeito".
+Uso: python3 -I evento_regua.py --json | --artes (JSON para fonte/evento-gif/gera.js)"""
 import json, sys
 RODAPE = '\n\n👉 Entre agora: {LINK}\nPrimeiro acesso: e-mail da sua compra e senha *12345678*.\n\nProf. Marcio'
-def tema(cod, dia, hora, titulo, sub, copy, fs=92, linha=560):
-    return dict(cod=cod, dia=dia, hora=hora, canal='GRUPO', modo='AGENDA', peca='Tema · ' + titulo.replace('*', ''),
-                arte=dict(cena='tema', seg=6, dia='DIA ' + {'18/12': '1', '19/12': '2', '20/12': '3'}[dia], titulo=titulo, sub=sub, fs=fs, linha=linha),
-                copy='Agora, ao vivo: ' + copy + RODAPE)
+CK = ('\n\n👉 Faça o check-in: {LINK}\n\nSem o check-in, você não entra na sala ao vivo.\n1. Toque no link acima.\n2. Entre com o e-mail da sua compra.\n'
+      '3. No primeiro acesso, a senha é *12345678*.\n4. Crie a sua senha e aceite o acordo de participante.\n\nProf. Marcio')
+NOME = lambda m: m + ' · Imersão Online Holding Total'
+DIA = {'18/12': 'DIA 1', '19/12': 'DIA 2', '20/12': 'DIA 3'}
+def g(cod, dia, hora, peca, arte, copy, modo='AGENDA', arte_mp=None, copy_mp=None):
+    return dict(cod=cod, dia=dia, hora=hora, canal='GRUPO', modo=modo, peca=peca, arte=arte, copy=copy, arte_mp=arte_mp, copy_mp=copy_mp)
 def acao(cod, dia, hora, nome, modo='AGENDA'):
-    return dict(cod=cod, dia=dia, hora=hora, canal='GRUPO', modo=modo, peca='AÇÃO · trocar nome: ' + nome, arte=None, copy=nome)
-def api(cod, dia, hora, tpl, modo='AGENDA', obs=''):
-    return dict(cod=cod, dia=dia, hora=hora, canal='API', modo=modo, peca='API · ' + tpl + (' · ' + obs if obs else ''), arte=None, copy=tpl)
-def g(cod, dia, hora, peca, arte, copy, modo='AGENDA'):
-    return dict(cod=cod, dia=dia, hora=hora, canal='GRUPO', modo=modo, peca=peca, arte=arte, copy=copy)
-AV = lambda chip, grande, sub, botao='ENTRE AGORA', cor='#ff3b30', fs=150, sTop=520: dict(cena='aovivo', seg=5.5, chip=chip, grande=grande, sub=sub, botao=botao, cor=cor, fs=fs, sTop=sTop)
-LAR = '#ff7a1a'
+    return dict(cod=cod, dia=dia, hora=hora, canal='GRUPO', modo=modo, peca='AÇÃO · trocar nome: ' + nome, arte=None, copy=nome, arte_mp=None, copy_mp=None)
+def api(cod, dia, hora, tpl, img, modo='AGENDA', obs=''):
+    return dict(cod=cod, dia=dia, hora=hora, canal='API', modo=modo, peca='API · ' + tpl + (' · ' + obs if obs else ''), arte=None, img=img, copy=tpl)
+def tela(dia, tema, sub, fs=64, prog=46, titulo='Agora, *ao vivo*'):
+    return dict(cena='tela', dia=DIA[dia], tema=tema, sub=sub, fs=fs, prog=prog, titulo=titulo)
+def notif(titulo, hora, notifs, botao='ENTRE AGORA', cTop=300):
+    return dict(cena='notif', titulo=titulo, hora=hora, notifs=notifs, botao=botao, cTop=cTop)
+def tema(cod, dia, hora, titulo, arte, copy):
+    return g(cod, dia, hora, 'Tema · ' + titulo, arte, 'Agora, ao vivo: ' + copy + '\n\nDeixe a sua pergunta no chat da transmissão, eu respondo ao vivo.' + RODAPE)
+def aov(grande, sub, botao='ENTRE AGORA', tag='AO VIVO', cor='#ff3b30', fs=120):
+    return dict(cena='aovivo', grande=grande, sub=sub, botao=botao, tag=tag, cor=cor, fs=fs, seg=5)
+def pausa(titulo, sub):
+    return dict(cena='relogio', titulo=titulo, sub=sub, botao=None, seg=5)
+def fim(titulo, itens, sub):
+    return dict(cena='fim', titulo=titulo, itens=itens, sub=sub, seg=5.5)
 R = [
+ # ---------- HOJE · 17/12 (a partir das 17h30): pré-evento, isenção no grupo do MP ----------
+ acao('g-pre-n0', '17/12', '17:27', NOME('Amanhã')),
+ g('g-pre-1', '17/12', '17:27', 'Amanhã começa (ingresso)',
+   dict(cena='ingresso', titulo='Amanhã, às 10h, a Imersão *começa.*', sub='Três dias comigo, ao vivo e online.', cTop=470, dias='18', linha='18, 19 e 20/12 · ao vivo', carimbo='LUGAR CONFIRMADO', carCor='#2fd07f', carFs=32, botao='FAZER O CHECK-IN'),
+   'Meus amigos, amanhã, às 10h, começa a *Imersão Online Holding Total*.\n\nSão três dias comigo, ao vivo, de 18 a 20/12. Eu vou abrir o método completo da holding familiar: quem é o cliente, como montar do jeito certo, como cobrar e como transformar isso em um negócio em 2027.\n\nO seu lugar está confirmado. A entrada é pela área de membros, e ela só abre para quem fez o check-in. Leva 2 minutos.' + CK,
+   arte_mp=dict(cena='ingresso', titulo='Amanhã, às 10h, a Imersão *começa.*', sub='E o seu lugar já está garantido.', cTop=470, dias='18', linha='18, 19 e 20/12 · ao vivo', nome='aluno do Método Perfeito', carimbo='ISENTO · MÉTODO PERFEITO', carCor='#ff7a1a', carFs=30, botao='FAZER O CHECK-IN'),
+   copy_mp='Turma do Método Perfeito, amanhã, às 10h, começa a *Imersão Online Holding Total*.\n\nSão três dias comigo, ao vivo, de 18 a 20/12, com o método completo da holding familiar: quem é o cliente, como montar do jeito certo, como cobrar e como transformar isso em um negócio em 2027.\n\nQuem vem de fora pagou para estar lá. Vocês têm *isenção* por serem alunos do Método Perfeito: o lugar já está garantido, sem pagar nada. Só falta o check-in, que é o que abre a porta amanhã.' + CK),
+ g('g-pre-2', '17/12', '18:33', 'O que você vê no Dia 1 (agenda)',
+   dict(cena='agenda', titulo='O que você vê *amanhã*', rotulo='DIA 1 · SEXTA', data='18/12', cTop=290, botao='FAZER O CHECK-IN',
+        itens=[['10h', 'Os 7 clientes da holding'], ['13h30', 'As 3 fases da holding'], ['14h45', 'Os bens sem ITBI'], ['16h15', 'As cláusulas que protegem'], ['18h40', '2% de imposto, não 8%']]),
+   'No primeiro dia eu vou te mostrar por que holding familiar é um sistema, e não uma empresa.\n\nVocê vai conhecer os 7 tipos de cliente que pagam por uma holding, as 3 fases de uma holding, como passar os bens para a empresa sem ITBI e pelo valor da declaração de IR, as cláusulas que protegem a família e por que a mesma família pode pagar 2% de imposto em vez de 8%.\n\nTodo mundo que tem pelo menos um imóvel no Brasil é um possível cliente seu. Amanhã você entende por quê.' + CK),
+ g('g-pre-3', '17/12', '19:33', 'Dia 2: do contato ao contrato (conversa)',
+   dict(cena='conversa', titulo='Do contato ao *contrato*', contato='Cliente · dono de imóvel', ini='C', status='online', cTop=270, cH=540, botao='FAZER O CHECK-IN', seg=6.5,
+        msgs=[['e', 'Doutor, quanto custa fazer uma holding?'], ['d', 'Antes do preço, deixa eu te mostrar quanto o inventário vai custar para a sua família.'], ['e', 'Nossa. Eu não fazia ideia.'], ['e', 'Eu quero fazer.']]),
+   'Captar cliente é a coisa mais fácil do mundo. O difícil é fazer esse cliente te pagar.\n\nNo sábado, de manhã, casos reais: casais, filhos menores, holding rural e de quem só tem investimentos. À tarde, eu vou mostrar onde estão os 26 milhões de donos de imóvel do Brasil, como conduzir a reunião até o cliente dizer "eu quero" e como a IA entra no seu processo, da reunião à minuta.\n\nÉ o dia em que a holding vira contrato assinado.' + CK),
+ g('g-pre-4', '17/12', '20:33', 'Dia 3: a holding como negócio (agenda)',
+   dict(cena='agenda', titulo='E no domingo, o *negócio*', rotulo='DIA 3 · DOMINGO', data='20/12', cTop=290, botao='FAZER O CHECK-IN',
+        itens=[['9h30', 'Sessão extra de dúvidas'], ['10h', 'As ferramentas, ao vivo'], ['10h55', 'A holding como negócio'], ['2027', 'O seu plano do ano']]),
+   'No domingo eu abro as ferramentas ao vivo: a calculadora que mostra ao cliente quanto o inventário vai custar e como chegar ao preço certo do seu trabalho, mesmo se você nunca fez uma holding.\n\nDepois, o cliente que paga todo mês pela paz de espírito, e o plano do seu ano, passo a passo, para fechar as primeiras holdings em 2027.\n\nVocê explica o efeito jurídico, não o juridiquês. É isso que o cliente compra.' + CK),
+ g('g-pre-5', '17/12', '21:33', 'Check-in em 2 minutos (celular)',
+   dict(cena='login', titulo='Check-in em *2 minutos*', botao='FAZER AGORA', seg=6),
+   'Meus amigos, a área de membros abre amanhã cedo, e quem fez o check-in hoje entra direto, sem fila e sem susto às 10h.\n\nSe você ainda não fez, faça agora: são 2 minutos. Se já fez, confira entrando no link. Se aparecer a sua área, está tudo certo.' + CK,
+   copy_mp='Turma do Método Perfeito, a isenção garante o seu lugar, mas quem abre a porta amanhã é o check-in.\n\nA área de membros abre cedo, e quem fez o check-in hoje entra direto, sem fila e sem susto às 10h. Se você ainda não fez, faça agora: são 2 minutos. Se já fez, confira entrando no link.' + CK),
+ acao('g-d1-n1', '18/12', '07:03', NOME('Dia 1')),
+ g('g-pre-6', '18/12', '07:03', 'É hoje (ingresso)',
+   dict(cena='ingresso', titulo='É hoje. Às 10h, *ao vivo.*', sub='A sala abre às 9h.', cTop=470, dias='18', linha='Dia 1 de 3 · ao vivo', carimbo='É HOJE', carCor='#ff3b30', carFs=44, botao='ENTRAR NA ÁREA'),
+   'Bom dia! Hoje é o primeiro dia da *Imersão Online Holding Total*.\n\nA sala abre às 9h e começamos às 10h. Separe uma folha com dois lados, "Dúvidas" e "Insights": você vai usar nos três dias.\n\nAinda não fez o check-in? Faça agora, para a porta abrir às 10h.' + CK,
+   arte_mp=dict(cena='ingresso', titulo='É hoje. Às 10h, *ao vivo.*', sub='A sala abre às 9h.', cTop=470, dias='18', linha='Dia 1 de 3 · ao vivo', nome='aluno do Método Perfeito', carimbo='ISENTO · É HOJE', carCor='#ff7a1a', carFs=34, botao='ENTRAR NA ÁREA'),
+   copy_mp='Bom dia, turma! Hoje é o primeiro dia da *Imersão Online Holding Total*, e vocês entram com a isenção do Método Perfeito.\n\nA sala abre às 9h e começamos às 10h. Separe uma folha com dois lados, "Dúvidas" e "Insights": você vai usar nos três dias.\n\nAinda não fez o check-in? Faça agora, para a porta abrir às 10h.' + CK),
  # ---------- DIA 1 · 18/12 (cronômetro 9h, começa 10h, almoço 12h08, encerramento 19h58) ----------
- acao('g-d1-n1', '18/12', '07:03', 'Holding Total · Dia 1'),
- api('api-d1-01', '18/12', '08:03', 'ht34_live_hoje'),
- g('g-d1-sala', '18/12', '09:03', 'A sala está aberta', AV('SALA ABERTA', 'Entre já', 'A Imersão começa às 10h', cor=LAR, fs=170),
-   'A sala do Holding Total já está aberta. Começamos às 10h.\n\nEntre agora e chegue com calma: separe uma folha com dois lados, "Dúvidas" e "Insights". Você vai usar nos três dias.' + RODAPE),
- acao('g-d1-n2', '18/12', '09:51', 'Holding Total · estamos ao vivo'),
- g('g-d1-on', '18/12', '09:57', 'Começou · Dia 1', AV('AO VIVO', 'Começou', 'O primeiro dia está no ar', fs=190),
-   'Começou! O primeiro dia do Holding Total está no ar.\n\nHoje é a base de tudo: o que é uma holding de verdade, quem paga por ela e como montar do jeito certo.' + RODAPE),
- api('api-d1-02', '18/12', '09:57', 'ht34_live_comecou'),
- api('api-d1-03', '18/12', '11:03', 'ht34_live_andamento'),
- tema('g-d1-t1', '18/12', '10:57', 'Os *7 clientes* que pagam por holding', 'Quem tem um imóvel é um possível cliente seu',
-      'os 7 tipos de cliente que pagam por uma holding familiar.\n\nTodo mundo que tem pelo menos um imóvel no Brasil é um possível cliente seu. Agora você vai ver por quê.'),
- g('g-d1-almoco', '18/12', '12:08', 'Pausa para o almoço (ele avisa)', AV('PAUSA', 'Almoço', 'Voltamos com a sessão extra de dúvidas', botao=None, cor=LAR, fs=180),
-   'Pausa para o almoço.\n\nNa volta tem sessão extra de dúvidas ao vivo, e depois eu entro nas 3 fases de uma holding. Aproveite para revisar as suas anotações.\n\nProf. Marcio', 'COMANDO'),
- acao('g-d1-n3', '18/12', '12:08', 'Holding Total · pausa para o almoço', 'COMANDO'),
- g('g-d1-volta', '18/12', '13:08', 'Voltamos (ele avisa)', AV('AO VIVO', 'Voltamos', 'Sessão extra de dúvidas no ar', fs=180),
-   'Voltamos! A sessão extra de dúvidas está no ar.\n\nEntre agora para não perder a parte da tarde.' + RODAPE, 'COMANDO'),
- acao('g-d1-n4', '18/12', '13:08', 'Holding Total · estamos ao vivo', 'COMANDO'),
- api('api-d1-04', '18/12', '13:09', 'ht34_live_retorno', 'COMANDO', 'junto da volta do almoço'),
- tema('g-d1-t2', '18/12', '13:27', 'As *3 fases* de uma holding', 'Criar, passar os bens, proteger a família',
-      'as 3 fases de uma holding, da criação da empresa à proteção da família.\n\nHolding familiar é um sistema, e não uma empresa.'),
- tema('g-d1-t3', '18/12', '14:42', 'Os bens na holding *sem ITBI*', 'E pelo valor da declaração de IR',
-      'como passar os bens para a holding sem ITBI e pelo valor da declaração de imposto de renda.'),
- api('api-d1-05', '18/12', '15:27', 'ht34_live_andamento'),
- tema('g-d1-t4', '18/12', '16:15', 'As cláusulas que *protegem* a família', 'Quem manda, quem fica com o quê',
-      'as cláusulas que protegem o patrimônio da família e o acordo entre os sócios: quem manda, quem fica com o quê e como alguém sai.', fs=78),
- tema('g-d1-t5', '18/12', '17:42', 'Por que a holding sai *mais barata*', 'Do que deixar tudo para o inventário',
-      'por que a holding sai muito mais barata para o cliente do que deixar tudo para o inventário.'),
- tema('g-d1-t6', '18/12', '18:36', '*2%* de imposto, e não 8%', 'O estado certo para a holding',
-      'como escolher o estado certo e pagar 2% de imposto em vez de 8%.\n\nÉ a parte das técnicas avançadas, a que faz o cliente dizer "eu quero".', fs=96),
- g('g-d1-fim', '18/12', '19:58', 'Encerramento do Dia 1 (ele avisa)', AV('DIA 1', 'Encerrado', 'Amanhã, às 10h, tem mais', botao=None, cor='#3ccf8e', fs=170),
-   'Encerramos o primeiro dia. Obrigado por cada pergunta e cada insight no chat.\n\nAmanhã, a sala abre às 8h30, às 9h30 tem sessão extra de dúvidas e às 10h começamos: casos especiais, holding rural e de investimentos, e como ter clientes.\n\nProf. Marcio', 'COMANDO'),
- api('api-d1-06', '18/12', '20:57', 'ht34_live_amanha'),
- acao('g-d1-n5', '18/12', '21:03', 'Holding Total · Dia 2'),
+ api('api-d1-01', '18/12', '08:03', 'ht34_live_hoje', 'g-pre-6'),
+ g('g-d1-sala', '18/12', '09:03', 'A sala está aberta (notificação)',
+   notif('A sala está *aberta*', '9:00', [['IMERSÃO HOLDING TOTAL', 'A sala está aberta', 'Começamos às 10h'], ['DIA 1', 'Separe a sua folha', 'Dúvidas de um lado, insights do outro']], 'ENTRAR NA SALA'),
+   'A sala da Imersão Online Holding Total já está aberta. Começamos às 10h.\n\nEntre agora e chegue com calma: teste o som, separe uma folha com dois lados, "Dúvidas" e "Insights", e deixe o celular por perto. Hoje é o dia da base: quem é o cliente e como montar a holding do jeito certo.' + RODAPE),
+ acao('g-d1-n2', '18/12', '09:51', NOME('Dia 1 · Ao vivo')),
+ g('g-d1-on', '18/12', '09:57', 'Começou · Dia 1 (ao vivo)', aov('Começou', 'O primeiro dia está no ar'),
+   'Começou! O primeiro dia da Imersão Online Holding Total está no ar.\n\nHoje é a base de tudo: o que é uma holding de verdade, quem paga por ela e como montar do jeito certo, do primeiro documento à proteção da família.\n\nEntre agora e escreva no chat de onde você está assistindo.' + RODAPE),
+ api('api-d1-02', '18/12', '09:57', 'ht34_live_comecou', 'g-d1-on'),
+ tema('g-d1-t1', '18/12', '10:57', 'Os 7 clientes que pagam por holding', tela('18/12', 'Os 7 clientes que pagam por holding', 'Quem tem um imóvel é cliente', 62),
+      'os 7 tipos de cliente que pagam por uma holding familiar.\n\nTodo mundo que tem pelo menos um imóvel no Brasil é um possível cliente seu. Agora você vai ver quem são esses 7 e o que cada um precisa ouvir de você.'),
+ api('api-d1-03', '18/12', '11:03', 'ht34_live_andamento', 'g-d1-t1'),
+ g('g-d1-almoco', '18/12', '12:08', 'Pausa para o almoço (ele avisa)', pausa('Pausa para o *almoço*', 'Voltamos com a sessão extra de dúvidas'),
+   'Pausa para o almoço.\n\nNa volta tem sessão extra de dúvidas ao vivo, e depois eu entro nas 3 fases de uma holding. Aproveite para revisar as suas anotações e separar a pergunta que você quer fazer.\n\nProf. Marcio', 'COMANDO'),
+ acao('g-d1-n3', '18/12', '12:08', NOME('Dia 1 · Almoço'), 'COMANDO'),
+ g('g-d1-volta', '18/12', '13:08', 'Voltamos (ele avisa)', aov('Voltamos', 'Sessão extra de dúvidas no ar'),
+   'Voltamos! A sessão extra de dúvidas está no ar.\n\nDepois dela, a tarde é das 3 fases da holding, dos bens sem ITBI e das cláusulas que protegem a família. Entre agora para não perder.' + RODAPE, 'COMANDO'),
+ acao('g-d1-n4', '18/12', '13:08', NOME('Dia 1 · Ao vivo'), 'COMANDO'),
+ api('api-d1-04', '18/12', '13:09', 'ht34_live_retorno', 'g-d1-volta', 'COMANDO', 'junto da volta do almoço'),
+ tema('g-d1-t2', '18/12', '13:27', 'As 3 fases de uma holding',
+      dict(cena='agenda', titulo='Agora: as *3 fases*', rotulo='AO VIVO · DIA 1', data='HOLDING FAMILIAR', cTop=290, botao='ENTRE AGORA', itens=[['1', 'Criar a holding'], ['2', 'Passar os bens'], ['3', 'Proteger a família']]),
+      'as 3 fases de uma holding, da criação da empresa à proteção da família.\n\nHolding familiar é um sistema, e não uma empresa. Quem entende as 3 fases sabe exatamente o que entregar ao cliente e em que ordem.'),
+ tema('g-d1-t3', '18/12', '14:42', 'Os bens na holding sem ITBI',
+      notif('Os bens, *sem ITBI*', '14:45', [['AO VIVO · DIA 1', 'Os bens na holding sem ITBI', 'E pelo valor da declaração de IR'], ['IMERSÃO HOLDING TOTAL', 'Entre na sala para acompanhar', '']]),
+      'como passar os bens para a holding sem ITBI e pelo valor da declaração de imposto de renda.\n\nÉ aqui que o cliente vê, em número, quanto deixa de pagar.'),
+ api('api-d1-05', '18/12', '15:27', 'ht34_live_andamento', 'g-d1-t3'),
+ tema('g-d1-t4', '18/12', '16:15', 'As cláusulas que protegem a família', tela('18/12', 'As cláusulas que protegem a família', 'Quem manda, quem fica com o quê', 58, 62),
+      'as cláusulas que protegem o patrimônio da família e o acordo entre os sócios: quem manda, quem fica com o quê e como alguém sai.\n\nÉ o que separa uma holding que protege de uma holding que só existe no papel.'),
+ tema('g-d1-t5', '18/12', '17:42', 'Por que a holding sai mais barata',
+      dict(cena='conversa', titulo='Mais *barata* que o inventário', contato='Cliente · dono de imóvel', ini='C', status='online', cTop=270, cH=520, botao='ENTRE AGORA',
+           msgs=[['e', 'Holding não sai caro?'], ['d', 'Caro é o inventário. Deixa eu te mostrar a conta.'], ['e', 'Faz sentido.']]),
+      'por que a holding sai muito mais barata para o cliente do que deixar tudo para o inventário.\n\nÉ a conversa que faz o cliente parar de achar caro e começar a perguntar quando começa.'),
+ tema('g-d1-t6', '18/12', '18:36', '2% de imposto, e não 8%',
+      dict(cena='contador', titulo='*2%* de imposto, e não 8%', sub='O estado certo para a holding', botao='ENTRE AGORA', barras=[['Estado comum', ['0%', '4%', '8%'], .9, '#5b6461'], ['Estado certo', ['0%', '1%', '2%'], .25, '#ff7a1a']]),
+      'como escolher o estado certo e pagar 2% de imposto em vez de 8%.\n\nÉ a parte das técnicas avançadas, a que faz o cliente dizer "eu quero".'),
+ g('g-d1-fim', '18/12', '19:58', 'Encerramento do Dia 1 (ele avisa)',
+   fim('Dia 1 *concluído*', ['Os 7 clientes', 'As 3 fases', 'Os bens sem ITBI', 'As cláusulas', '2% e não 8%'], 'Amanhã: sala às 8h30, começamos às 10h'),
+   'Encerramos o primeiro dia. Obrigado por cada pergunta e cada insight no chat.\n\nAmanhã, a sala abre às 8h30, às 9h30 tem sessão extra de dúvidas e às 10h começamos: casos especiais com a Dra. Elaine, holding rural e de investimentos, e como ter clientes.\n\nRevise a sua folha hoje à noite e traga as dúvidas.\n\nProf. Marcio', 'COMANDO'),
+ api('api-d1-06', '18/12', '20:57', 'ht34_live_amanha', 'g-d1-fim'),
+ acao('g-d1-n5', '18/12', '21:03', NOME('Dia 2')),
  # ---------- DIA 2 · 19/12 (cronômetro 8h30, dúvidas 9h31, conteúdo 10h, almoço 12h52, PITCH 17h04 a 18h34: nada) ----------
- g('g-d2-hoje', '19/12', '08:03', 'É hoje · Dia 2', dict(cena='dia', seg=6, data='SÁBADO · 19/12 · 10H', dia='DIA 2', titulo='Do contato ao *contrato*', itens=['Casos especiais', 'Holding rural e investimentos', 'Como ter clientes'], botao='ENTRE NA SALA'),
-   'Bom dia! Hoje é o segundo dia do Holding Total.\n\nDe manhã, casos que pedem cuidado e holding rural e de investimentos. À tarde, como ter clientes e como entregar a holding com processo e IA.\n\nA sala abre às 8h30 e às 9h30 tem sessão extra de dúvidas.' + RODAPE),
- api('api-d2-01', '19/12', '08:03', 'ht34_live_hoje'),
- acao('g-d2-n1', '19/12', '09:27', 'Holding Total · estamos ao vivo'),
- g('g-d2-on', '19/12', '09:27', 'Começou · Dia 2', AV('AO VIVO', 'Dia 2', 'Começamos com a sessão extra de dúvidas', fs=190),
-   'Começou o segundo dia! Abrimos com a sessão extra de dúvidas, ao vivo.' + RODAPE),
- api('api-d2-02', '19/12', '09:27', 'ht34_live_comecou'),
- tema('g-d2-t1', '19/12', '10:21', 'Casos que pedem *cuidado*', 'Com a Dra. Elaine Montenegro',
-      'casos reais que pedem cuidado, com a Dra. Elaine Montenegro: casamento, filhos fora do casamento, filhos menores e divórcio.'),
- tema('g-d2-t2', '19/12', '11:21', 'Holding para quem tem *investimentos*', 'Mesmo sem nenhum imóvel',
-      'holding para quem tem investimentos, mesmo sem ter imóvel. É um cliente que muita gente deixa passar.', fs=78),
- api('api-d2-03', '19/12', '11:21', 'ht34_live_andamento'),
- tema('g-d2-t3', '19/12', '12:09', 'Holding *rural*', 'A terra e a família do produtor',
-      'holding rural, para proteger a terra e a família do produtor.', fs=110, linha=560),
- g('g-d2-almoco', '19/12', '12:52', 'Pausa para o almoço (ele avisa)', AV('PAUSA', 'Almoço', 'Voltamos com a sessão extra de dúvidas', botao=None, cor=LAR, fs=180),
-   'Pausa para o almoço.\n\nNa volta tem sessão extra de dúvidas e, à tarde, a contabilidade da holding e como ter clientes.\n\nProf. Marcio', 'COMANDO'),
- acao('g-d2-n2', '19/12', '12:52', 'Holding Total · pausa para o almoço', 'COMANDO'),
- g('g-d2-volta', '19/12', '13:52', 'Voltamos (ele avisa)', AV('AO VIVO', 'Voltamos', 'Sessão extra de dúvidas no ar', fs=180),
-   'Voltamos! A sessão extra de dúvidas está no ar.' + RODAPE, 'COMANDO'),
- acao('g-d2-n3', '19/12', '13:52', 'Holding Total · estamos ao vivo', 'COMANDO'),
- api('api-d2-04', '19/12', '13:53', 'ht34_live_retorno', 'COMANDO', 'junto da volta do almoço'),
- tema('g-d2-t4', '19/12', '14:21', 'A *contabilidade* da holding', 'O que o contador precisa saber',
-      'a contabilidade da holding: o que o contador precisa saber e onde está a economia de imposto.'),
- tema('g-d2-t5', '19/12', '15:12', 'Como ter *clientes*', 'Do primeiro contato ao contrato',
-      'como ter clientes.\n\nCaptar cliente é a coisa mais fácil do mundo. O difícil é fazer esse cliente te pagar.', fs=110, linha=560),
- api('api-d2-05', '19/12', '15:12', 'ht34_live_andamento'),
- tema('g-d2-t6', '19/12', '15:57', 'A holding entregue com *IA*', 'Da primeira reunião à minuta',
-      'como entregar a holding com processo e IA, da primeira reunião à minuta. É assim que o cliente sabe exatamente quando tudo termina.'),
- tema('g-d2-t7', '19/12', '16:51', 'Finalmente do *lado certo*', 'Você advoga para quem tem a caneta',
-      'por que, na holding, você finalmente está do lado certo.'),
- tema('g-d2-t8', '19/12', '18:48', 'Patrimônio *fora do país*', 'Com um especialista convidado',
-      'patrimônio fora do país, com um especialista convidado.'),
- g('g-d2-fim', '19/12', '19:39', 'Encerramento do Dia 2 (ele avisa)', AV('DIA 2', 'Encerrado', 'Amanhã é o último dia', botao=None, cor='#3ccf8e', fs=170),
-   'Encerramos o segundo dia.\n\nAmanhã é o último: a sala abre às 9h, às 9h30 tem sessão extra de dúvidas e às 10h começamos. É o dia de transformar a holding em negócio.\n\nProf. Marcio', 'COMANDO'),
- api('api-d2-06', '19/12', '19:57', 'ht34_live_amanha'),
- acao('g-d2-n4', '19/12', '21:03', 'Holding Total · Dia 3'),
+ g('g-d2-hoje', '19/12', '08:03', 'É hoje · Dia 2 (agenda)',
+   dict(cena='agenda', titulo='Dia 2: do contato ao *contrato*', rotulo='DIA 2 · SÁBADO', data='19/12', cTop=290, botao='ENTRAR NA SALA',
+        itens=[['9h30', 'Sessão extra de dúvidas'], ['10h20', 'Casos com a Dra. Elaine'], ['11h20', 'Holding de investimentos'], ['12h10', 'Holding rural'], ['15h10', 'Como ter clientes']]),
+   'Bom dia! Hoje é o segundo dia da Imersão Online Holding Total.\n\nDe manhã, casos que pedem cuidado, com a Dra. Elaine, e holding rural e de investimentos. À tarde, a contabilidade da holding, como ter clientes e como entregar a holding com processo e IA.\n\nA sala abre às 8h30 e às 9h30 tem sessão extra de dúvidas.' + RODAPE),
+ api('api-d2-01', '19/12', '08:03', 'ht34_live_hoje', 'g-d2-hoje'),
+ acao('g-d2-n1', '19/12', '09:27', NOME('Dia 2 · Ao vivo')),
+ g('g-d2-on', '19/12', '09:27', 'Começou · Dia 2 (ao vivo)', aov('Dia 2', 'Começamos com a sessão extra de dúvidas'),
+   'Começou o segundo dia! Abrimos com a sessão extra de dúvidas, ao vivo.\n\nTraga a pergunta que ficou de ontem: eu respondo antes de entrar nos casos especiais.' + RODAPE),
+ api('api-d2-02', '19/12', '09:27', 'ht34_live_comecou', 'g-d2-on'),
+ tema('g-d2-t1', '19/12', '10:21', 'Casos que pedem cuidado', tela('19/12', 'Casos que pedem cuidado', 'Com a Dra. Elaine Montenegro', 66),
+      'casos reais que pedem cuidado, com a Dra. Elaine Montenegro: casamento, filhos fora do casamento, filhos menores e divórcio.\n\nSão os casos que mais aparecem e os que mais assustam quem está começando.'),
+ tema('g-d2-t2', '19/12', '11:21', 'Holding para quem tem investimentos',
+      notif('Holding sem *imóvel*', '11:21', [['AO VIVO · DIA 2', 'Holding para quem tem investimentos', 'Mesmo sem nenhum imóvel'], ['IMERSÃO HOLDING TOTAL', 'Um cliente que muita gente deixa passar', '']]),
+      'holding para quem tem investimentos, mesmo sem ter imóvel.\n\nÉ um cliente que muita gente deixa passar, e que tem cada vez mais patrimônio em aplicação.'),
+ api('api-d2-03', '19/12', '11:21', 'ht34_live_andamento', 'g-d2-t2'),
+ tema('g-d2-t3', '19/12', '12:09', 'Holding rural', tela('19/12', 'Holding rural', 'A terra e a família do produtor', 84, 55),
+      'holding rural, para proteger a terra e a família do produtor.\n\nNo campo, a sucessão mal feita divide a terra e a família ao mesmo tempo.'),
+ g('g-d2-almoco', '19/12', '12:52', 'Pausa para o almoço (ele avisa)', pausa('Pausa para o *almoço*', 'Voltamos com a sessão extra de dúvidas'),
+   'Pausa para o almoço.\n\nNa volta tem sessão extra de dúvidas e, à tarde, a contabilidade da holding e como ter clientes. Separe a sua pergunta.\n\nProf. Marcio', 'COMANDO'),
+ acao('g-d2-n2', '19/12', '12:52', NOME('Dia 2 · Almoço'), 'COMANDO'),
+ g('g-d2-volta', '19/12', '13:52', 'Voltamos (ele avisa)', aov('Voltamos', 'Sessão extra de dúvidas no ar'),
+   'Voltamos! A sessão extra de dúvidas está no ar.\n\nA tarde de hoje é a que mais muda o seu ano: contabilidade da holding, como ter clientes e como entregar com processo e IA.' + RODAPE, 'COMANDO'),
+ acao('g-d2-n3', '19/12', '13:52', NOME('Dia 2 · Ao vivo'), 'COMANDO'),
+ api('api-d2-04', '19/12', '13:53', 'ht34_live_retorno', 'g-d2-volta', 'COMANDO', 'junto da volta do almoço'),
+ tema('g-d2-t4', '19/12', '14:21', 'A contabilidade da holding', tela('19/12', 'A contabilidade da holding', 'O que o contador precisa saber', 62, 60),
+      'a contabilidade da holding: o que o contador precisa saber e onde está a economia de imposto.\n\nSe você é contador, esta parte é sua. Se é advogado, é o que vai te fazer trabalhar junto com o contador do cliente.'),
+ tema('g-d2-t5', '19/12', '15:12', 'Como ter clientes',
+      dict(cena='conversa', titulo='Como ter *clientes*', contato='Novo contato', ini='N', status='digitando...', cTop=270, cH=520, botao='ENTRE AGORA',
+           msgs=[['e', 'Vi o seu conteúdo sobre holding.'], ['e', 'Pode me explicar como funciona?'], ['d', 'Claro. Qual é o patrimônio da sua família hoje?']]),
+      'como ter clientes.\n\nCaptar cliente é a coisa mais fácil do mundo. O difícil é fazer esse cliente te pagar. Agora eu mostro o caminho do primeiro contato ao contrato.'),
+ api('api-d2-05', '19/12', '15:12', 'ht34_live_andamento', 'g-d2-t5'),
+ tema('g-d2-t6', '19/12', '15:57', 'A holding entregue com IA', tela('19/12', 'A holding entregue com IA', 'Da primeira reunião à minuta', 62, 70),
+      'como entregar a holding com processo e IA, da primeira reunião à minuta.\n\nÉ assim que o cliente sabe exatamente quando tudo termina, e que você entrega mais holdings no mesmo tempo.'),
+ tema('g-d2-t7', '19/12', '16:51', 'Finalmente do lado certo',
+      notif('Do *lado certo*', '16:51', [['AO VIVO · DIA 2', 'Finalmente do lado certo', 'Você advoga para quem tem a caneta'], ['IMERSÃO HOLDING TOTAL', 'Entre na sala para acompanhar', '']]),
+      'por que, na holding, você finalmente está do lado certo: trabalhando para quem constrói e protege patrimônio.'),
+ tema('g-d2-t8', '19/12', '18:48', 'Patrimônio fora do país', tela('19/12', 'Patrimônio fora do país', 'Com um especialista convidado', 66, 80),
+      'patrimônio fora do país, com um especialista convidado.\n\nÉ o tema que os clientes de maior patrimônio mais perguntam.'),
+ g('g-d2-fim', '19/12', '19:39', 'Encerramento do Dia 2 (ele avisa)',
+   fim('Dia 2 *concluído*', ['Casos com a Dra. Elaine', 'Investimentos e rural', 'A contabilidade', 'Como ter clientes', 'Processo e IA'], 'Amanhã: sala às 9h, começamos às 10h'),
+   'Encerramos o segundo dia.\n\nAmanhã é o último: a sala abre às 9h, às 9h30 tem sessão extra de dúvidas e às 10h começamos. É o dia de transformar a holding em negócio e montar o seu plano de 2027.\n\nProf. Marcio', 'COMANDO'),
+ api('api-d2-06', '19/12', '19:57', 'ht34_live_amanha', 'g-d2-fim'),
+ acao('g-d2-n4', '19/12', '21:03', NOME('Dia 3')),
  # ---------- DIA 3 · 20/12 (cronômetro 9h, dúvidas 9h30, conteúdo 10h, consultoria e repitch 10h25 a 12h30: nada; encerramento 13h30) ----------
- g('g-d3-hoje', '20/12', '08:03', 'É hoje · Dia 3', dict(cena='dia', seg=6, data='DOMINGO · 20/12 · 10H', dia='DIA 3', titulo='Último dia', itens=['Sessão extra de dúvidas', 'O negócio de holding', 'O seu plano de 2027'], botao='ENTRE NA SALA'),
-   'Bom dia! Hoje é o último dia do Holding Total.\n\nA sala abre às 9h e às 9h30 tem sessão extra de dúvidas. Depois, como transformar a holding em negócio.' + RODAPE),
- api('api-d3-01', '20/12', '08:03', 'ht34_live_hoje'),
- acao('g-d3-n1', '20/12', '09:27', 'Holding Total · estamos ao vivo'),
- g('g-d3-on', '20/12', '09:27', 'Começou · Dia 3', AV('AO VIVO', 'Dia 3', 'O último dia começou', fs=190),
-   'Começou o último dia! Abrimos com a sessão extra de dúvidas, ao vivo.' + RODAPE),
- api('api-d3-02', '20/12', '09:27', 'ht34_live_comecou'),
- api('api-d3-03', '20/12', '10:03', 'ht34_live_andamento'),
- tema('g-d3-t1', '20/12', '10:54', 'Holding como *negócio*', 'Com mentalidade de empresário',
+ g('g-d3-hoje', '20/12', '08:03', 'É hoje · Dia 3 (agenda)',
+   dict(cena='agenda', titulo='Último dia: o *negócio*', rotulo='DIA 3 · DOMINGO', data='20/12', cTop=290, botao='ENTRAR NA SALA',
+        itens=[['9h', 'A sala abre'], ['9h30', 'Sessão extra de dúvidas'], ['10h', 'Começamos'], ['10h55', 'A holding como negócio']]),
+   'Bom dia! Hoje é o último dia da Imersão Online Holding Total.\n\nA sala abre às 9h, às 9h30 tem sessão extra de dúvidas e às 10h começamos. Hoje é o dia de transformar a holding em negócio, com mentalidade de empresário.' + RODAPE),
+ api('api-d3-01', '20/12', '08:03', 'ht34_live_hoje', 'g-d3-hoje'),
+ acao('g-d3-n1', '20/12', '09:27', NOME('Dia 3 · Ao vivo')),
+ g('g-d3-on', '20/12', '09:27', 'Começou · Dia 3 (ao vivo)', aov('Dia 3', 'O último dia começou'),
+   'Começou o último dia! Abrimos com a sessão extra de dúvidas, ao vivo.\n\nÉ a última chance de tirar a sua dúvida comigo ao vivo nesta Imersão.' + RODAPE),
+ api('api-d3-02', '20/12', '09:27', 'ht34_live_comecou', 'g-d3-on'),
+ api('api-d3-03', '20/12', '10:03', 'ht34_live_andamento', 'g-d3-on'),
+ tema('g-d3-t1', '20/12', '10:54', 'Holding como negócio', tela('20/12', 'Holding como negócio', 'Com mentalidade de empresário', 70, 50),
       'como transformar a holding em um negócio, com mentalidade de empresário.\n\nEmpresário pobre, empresa rica.'),
- g('g-d3-fim', '20/12', '13:00', 'Encerramento da Imersão (ele avisa)', AV('HOLDING TOTAL', 'Obrigado', 'Foram três dias de método', botao=None, cor='#3ccf8e', fs=170),
-   'Encerramos o Holding Total. Obrigado por esses três dias.\n\nHolding familiar é método, não é improviso. Agora é com você.\n\nProf. Marcio', 'COMANDO'),
+ g('g-d3-fim', '20/12', '13:00', 'Encerramento da Imersão (ele avisa)',
+   fim('Foram *3 dias* de método', ['A holding do jeito certo', 'Do contato ao contrato', 'A holding como negócio'], 'Holding é método, não improviso.'),
+   'Encerramos a Imersão Online Holding Total. Obrigado por esses três dias.\n\nHolding familiar é método, não é improviso. Agora é com você.\n\nProf. Marcio', 'COMANDO'),
 ]
+def artes():
+    out = {}
+    for r in R:
+        if r.get('arte'): out[r['cod']] = r['arte']
+        if r.get('arte_mp'): out[r['cod'] + '-mp'] = r['arte_mp']
+    return out
 if __name__ == '__main__' and '--json' in sys.argv: print(json.dumps(R, ensure_ascii=False, indent=1))
+if __name__ == '__main__' and '--artes' in sys.argv: print(json.dumps(artes(), ensure_ascii=False, indent=1))

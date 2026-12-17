@@ -1,0 +1,546 @@
+{
+ "g-pre-1": {
+  "cena": "ingresso",
+  "titulo": "Amanhã, às 10h, a Imersão *começa.*",
+  "sub": "Três dias comigo, ao vivo e online.",
+  "cTop": 470,
+  "dias": "18",
+  "linha": "18, 19 e 20/12 · ao vivo",
+  "carimbo": "LUGAR CONFIRMADO",
+  "carCor": "#2fd07f",
+  "carFs": 32,
+  "botao": "FAZER O CHECK-IN"
+ },
+ "g-pre-1-mp": {
+  "cena": "ingresso",
+  "titulo": "Amanhã, às 10h, a Imersão *começa.*",
+  "sub": "E o seu lugar já está garantido.",
+  "cTop": 470,
+  "dias": "18",
+  "linha": "18, 19 e 20/12 · ao vivo",
+  "nome": "aluno do Método Perfeito",
+  "carimbo": "ISENTO · MÉTODO PERFEITO",
+  "carCor": "#ff7a1a",
+  "carFs": 30,
+  "botao": "FAZER O CHECK-IN"
+ },
+ "g-pre-2": {
+  "cena": "agenda",
+  "titulo": "O que você vê *amanhã*",
+  "rotulo": "DIA 1 · SEXTA",
+  "data": "18/12",
+  "cTop": 290,
+  "botao": "FAZER O CHECK-IN",
+  "itens": [
+   [
+    "10h",
+    "Os 7 clientes da holding"
+   ],
+   [
+    "13h30",
+    "As 3 fases da holding"
+   ],
+   [
+    "14h45",
+    "Os bens sem ITBI"
+   ],
+   [
+    "16h15",
+    "As cláusulas que protegem"
+   ],
+   [
+    "18h40",
+    "2% de imposto, não 8%"
+   ]
+  ]
+ },
+ "g-pre-3": {
+  "cena": "conversa",
+  "titulo": "Do contato ao *contrato*",
+  "contato": "Cliente · dono de imóvel",
+  "ini": "C",
+  "status": "online",
+  "cTop": 270,
+  "cH": 540,
+  "botao": "FAZER O CHECK-IN",
+  "seg": 6.5,
+  "msgs": [
+   [
+    "e",
+    "Doutor, quanto custa fazer uma holding?"
+   ],
+   [
+    "d",
+    "Antes do preço, deixa eu te mostrar quanto o inventário vai custar para a sua família."
+   ],
+   [
+    "e",
+    "Nossa. Eu não fazia ideia."
+   ],
+   [
+    "e",
+    "Eu quero fazer."
+   ]
+  ]
+ },
+ "g-pre-4": {
+  "cena": "agenda",
+  "titulo": "E no domingo, o *negócio*",
+  "rotulo": "DIA 3 · DOMINGO",
+  "data": "20/12",
+  "cTop": 290,
+  "botao": "FAZER O CHECK-IN",
+  "itens": [
+   [
+    "9h30",
+    "Sessão extra de dúvidas"
+   ],
+   [
+    "10h",
+    "As ferramentas, ao vivo"
+   ],
+   [
+    "10h55",
+    "A holding como negócio"
+   ],
+   [
+    "2027",
+    "O seu plano do ano"
+   ]
+  ]
+ },
+ "g-pre-5": {
+  "cena": "login",
+  "titulo": "Check-in em *2 minutos*",
+  "botao": "FAZER AGORA",
+  "seg": 6
+ },
+ "g-pre-6": {
+  "cena": "ingresso",
+  "titulo": "É hoje. Às 10h, *ao vivo.*",
+  "sub": "A sala abre às 9h.",
+  "cTop": 470,
+  "dias": "18",
+  "linha": "Dia 1 de 3 · ao vivo",
+  "carimbo": "É HOJE",
+  "carCor": "#ff3b30",
+  "carFs": 44,
+  "botao": "ENTRAR NA ÁREA"
+ },
+ "g-pre-6-mp": {
+  "cena": "ingresso",
+  "titulo": "É hoje. Às 10h, *ao vivo.*",
+  "sub": "A sala abre às 9h.",
+  "cTop": 470,
+  "dias": "18",
+  "linha": "Dia 1 de 3 · ao vivo",
+  "nome": "aluno do Método Perfeito",
+  "carimbo": "ISENTO · É HOJE",
+  "carCor": "#ff7a1a",
+  "carFs": 34,
+  "botao": "ENTRAR NA ÁREA"
+ },
+ "g-d1-sala": {
+  "cena": "notif",
+  "titulo": "A sala está *aberta*",
+  "hora": "9:00",
+  "notifs": [
+   [
+    "IMERSÃO HOLDING TOTAL",
+    "A sala está aberta",
+    "Começamos às 10h"
+   ],
+   [
+    "DIA 1",
+    "Separe a sua folha",
+    "Dúvidas de um lado, insights do outro"
+   ]
+  ],
+  "botao": "ENTRAR NA SALA",
+  "cTop": 300
+ },
+ "g-d1-on": {
+  "cena": "aovivo",
+  "grande": "Começou",
+  "sub": "O primeiro dia está no ar",
+  "botao": "ENTRE AGORA",
+  "tag": "AO VIVO",
+  "cor": "#ff3b30",
+  "fs": 120,
+  "seg": 5
+ },
+ "g-d1-t1": {
+  "cena": "tela",
+  "dia": "DIA 1",
+  "tema": "Os 7 clientes que pagam por holding",
+  "sub": "Quem tem um imóvel é cliente",
+  "fs": 62,
+  "prog": 46,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d1-almoco": {
+  "cena": "relogio",
+  "titulo": "Pausa para o *almoço*",
+  "sub": "Voltamos com a sessão extra de dúvidas",
+  "botao": null,
+  "seg": 5
+ },
+ "g-d1-volta": {
+  "cena": "aovivo",
+  "grande": "Voltamos",
+  "sub": "Sessão extra de dúvidas no ar",
+  "botao": "ENTRE AGORA",
+  "tag": "AO VIVO",
+  "cor": "#ff3b30",
+  "fs": 120,
+  "seg": 5
+ },
+ "g-d1-t2": {
+  "cena": "agenda",
+  "titulo": "Agora: as *3 fases*",
+  "rotulo": "AO VIVO · DIA 1",
+  "data": "HOLDING FAMILIAR",
+  "cTop": 290,
+  "botao": "ENTRE AGORA",
+  "itens": [
+   [
+    "1",
+    "Criar a holding"
+   ],
+   [
+    "2",
+    "Passar os bens"
+   ],
+   [
+    "3",
+    "Proteger a família"
+   ]
+  ]
+ },
+ "g-d1-t3": {
+  "cena": "notif",
+  "titulo": "Os bens, *sem ITBI*",
+  "hora": "14:45",
+  "notifs": [
+   [
+    "AO VIVO · DIA 1",
+    "Os bens na holding sem ITBI",
+    "E pelo valor da declaração de IR"
+   ],
+   [
+    "IMERSÃO HOLDING TOTAL",
+    "Entre na sala para acompanhar",
+    ""
+   ]
+  ],
+  "botao": "ENTRE AGORA",
+  "cTop": 300
+ },
+ "g-d1-t4": {
+  "cena": "tela",
+  "dia": "DIA 1",
+  "tema": "As cláusulas que protegem a família",
+  "sub": "Quem manda, quem fica com o quê",
+  "fs": 58,
+  "prog": 62,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d1-t5": {
+  "cena": "conversa",
+  "titulo": "Mais *barata* que o inventário",
+  "contato": "Cliente · dono de imóvel",
+  "ini": "C",
+  "status": "online",
+  "cTop": 270,
+  "cH": 520,
+  "botao": "ENTRE AGORA",
+  "msgs": [
+   [
+    "e",
+    "Holding não sai caro?"
+   ],
+   [
+    "d",
+    "Caro é o inventário. Deixa eu te mostrar a conta."
+   ],
+   [
+    "e",
+    "Faz sentido."
+   ]
+  ]
+ },
+ "g-d1-t6": {
+  "cena": "contador",
+  "titulo": "*2%* de imposto, e não 8%",
+  "sub": "O estado certo para a holding",
+  "botao": "ENTRE AGORA",
+  "barras": [
+   [
+    "Estado comum",
+    [
+     "0%",
+     "4%",
+     "8%"
+    ],
+    0.9,
+    "#5b6461"
+   ],
+   [
+    "Estado certo",
+    [
+     "0%",
+     "1%",
+     "2%"
+    ],
+    0.25,
+    "#ff7a1a"
+   ]
+  ]
+ },
+ "g-d1-fim": {
+  "cena": "fim",
+  "titulo": "Dia 1 *concluído*",
+  "itens": [
+   "Os 7 clientes",
+   "As 3 fases",
+   "Os bens sem ITBI",
+   "As cláusulas",
+   "2% e não 8%"
+  ],
+  "sub": "Amanhã: sala às 8h30, começamos às 10h",
+  "seg": 5.5
+ },
+ "g-d2-hoje": {
+  "cena": "agenda",
+  "titulo": "Dia 2: do contato ao *contrato*",
+  "rotulo": "DIA 2 · SÁBADO",
+  "data": "19/12",
+  "cTop": 290,
+  "botao": "ENTRAR NA SALA",
+  "itens": [
+   [
+    "9h30",
+    "Sessão extra de dúvidas"
+   ],
+   [
+    "10h20",
+    "Casos com a Dra. Elaine"
+   ],
+   [
+    "11h20",
+    "Holding de investimentos"
+   ],
+   [
+    "12h10",
+    "Holding rural"
+   ],
+   [
+    "15h10",
+    "Como ter clientes"
+   ]
+  ]
+ },
+ "g-d2-on": {
+  "cena": "aovivo",
+  "grande": "Dia 2",
+  "sub": "Começamos com a sessão extra de dúvidas",
+  "botao": "ENTRE AGORA",
+  "tag": "AO VIVO",
+  "cor": "#ff3b30",
+  "fs": 120,
+  "seg": 5
+ },
+ "g-d2-t1": {
+  "cena": "tela",
+  "dia": "DIA 2",
+  "tema": "Casos que pedem cuidado",
+  "sub": "Com a Dra. Elaine Montenegro",
+  "fs": 66,
+  "prog": 46,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d2-t2": {
+  "cena": "notif",
+  "titulo": "Holding sem *imóvel*",
+  "hora": "11:21",
+  "notifs": [
+   [
+    "AO VIVO · DIA 2",
+    "Holding para quem tem investimentos",
+    "Mesmo sem nenhum imóvel"
+   ],
+   [
+    "IMERSÃO HOLDING TOTAL",
+    "Um cliente que muita gente deixa passar",
+    ""
+   ]
+  ],
+  "botao": "ENTRE AGORA",
+  "cTop": 300
+ },
+ "g-d2-t3": {
+  "cena": "tela",
+  "dia": "DIA 2",
+  "tema": "Holding rural",
+  "sub": "A terra e a família do produtor",
+  "fs": 84,
+  "prog": 55,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d2-almoco": {
+  "cena": "relogio",
+  "titulo": "Pausa para o *almoço*",
+  "sub": "Voltamos com a sessão extra de dúvidas",
+  "botao": null,
+  "seg": 5
+ },
+ "g-d2-volta": {
+  "cena": "aovivo",
+  "grande": "Voltamos",
+  "sub": "Sessão extra de dúvidas no ar",
+  "botao": "ENTRE AGORA",
+  "tag": "AO VIVO",
+  "cor": "#ff3b30",
+  "fs": 120,
+  "seg": 5
+ },
+ "g-d2-t4": {
+  "cena": "tela",
+  "dia": "DIA 2",
+  "tema": "A contabilidade da holding",
+  "sub": "O que o contador precisa saber",
+  "fs": 62,
+  "prog": 60,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d2-t5": {
+  "cena": "conversa",
+  "titulo": "Como ter *clientes*",
+  "contato": "Novo contato",
+  "ini": "N",
+  "status": "digitando...",
+  "cTop": 270,
+  "cH": 520,
+  "botao": "ENTRE AGORA",
+  "msgs": [
+   [
+    "e",
+    "Vi o seu conteúdo sobre holding."
+   ],
+   [
+    "e",
+    "Pode me explicar como funciona?"
+   ],
+   [
+    "d",
+    "Claro. Qual é o patrimônio da sua família hoje?"
+   ]
+  ]
+ },
+ "g-d2-t6": {
+  "cena": "tela",
+  "dia": "DIA 2",
+  "tema": "A holding entregue com IA",
+  "sub": "Da primeira reunião à minuta",
+  "fs": 62,
+  "prog": 70,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d2-t7": {
+  "cena": "notif",
+  "titulo": "Do *lado certo*",
+  "hora": "16:51",
+  "notifs": [
+   [
+    "AO VIVO · DIA 2",
+    "Finalmente do lado certo",
+    "Você advoga para quem tem a caneta"
+   ],
+   [
+    "IMERSÃO HOLDING TOTAL",
+    "Entre na sala para acompanhar",
+    ""
+   ]
+  ],
+  "botao": "ENTRE AGORA",
+  "cTop": 300
+ },
+ "g-d2-t8": {
+  "cena": "tela",
+  "dia": "DIA 2",
+  "tema": "Patrimônio fora do país",
+  "sub": "Com um especialista convidado",
+  "fs": 66,
+  "prog": 80,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d2-fim": {
+  "cena": "fim",
+  "titulo": "Dia 2 *concluído*",
+  "itens": [
+   "Casos com a Dra. Elaine",
+   "Investimentos e rural",
+   "A contabilidade",
+   "Como ter clientes",
+   "Processo e IA"
+  ],
+  "sub": "Amanhã: sala às 9h, começamos às 10h",
+  "seg": 5.5
+ },
+ "g-d3-hoje": {
+  "cena": "agenda",
+  "titulo": "Último dia: o *negócio*",
+  "rotulo": "DIA 3 · DOMINGO",
+  "data": "20/12",
+  "cTop": 290,
+  "botao": "ENTRAR NA SALA",
+  "itens": [
+   [
+    "9h",
+    "A sala abre"
+   ],
+   [
+    "9h30",
+    "Sessão extra de dúvidas"
+   ],
+   [
+    "10h",
+    "Começamos"
+   ],
+   [
+    "10h55",
+    "A holding como negócio"
+   ]
+  ]
+ },
+ "g-d3-on": {
+  "cena": "aovivo",
+  "grande": "Dia 3",
+  "sub": "O último dia começou",
+  "botao": "ENTRE AGORA",
+  "tag": "AO VIVO",
+  "cor": "#ff3b30",
+  "fs": 120,
+  "seg": 5
+ },
+ "g-d3-t1": {
+  "cena": "tela",
+  "dia": "DIA 3",
+  "tema": "Holding como negócio",
+  "sub": "Com mentalidade de empresário",
+  "fs": 70,
+  "prog": 50,
+  "titulo": "Agora, *ao vivo*"
+ },
+ "g-d3-fim": {
+  "cena": "fim",
+  "titulo": "Foram *3 dias* de método",
+  "itens": [
+   "A holding do jeito certo",
+   "Do contato ao contrato",
+   "A holding como negócio"
+  ],
+  "sub": "Holding é método, não improviso.",
+  "seg": 5.5
+ }
+}

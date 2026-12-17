@@ -27,6 +27,36 @@ def criar():
                  'buttons': [{'type': 'URL', 'text': 'Acessar a transmissão', 'url': SW + '{{1}}', 'example': SW + LINK_EX}], 'type': 'TEXT'}}
         r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo)
         print(n, r[0], (r[1].get('status'), r[1].get('category')) if isinstance(r[1], dict) else str(r[1])[:200])
+# 17/12 ~17h, pedido dele: "coloque imagem na API", mensagem mais completa. Versão com imagem no cabeçalho (_img1); se não aprovar
+# como Utilidade, o envio usa a _u1/_u2 só texto. A imagem de cada envio é o quadro final do GIF do mesmo momento no grupo (campo img).
+T_IMG = {
+ 'ht34_live_hoje_img1': 'Aviso da sua inscrição na Imersão Online Holding Total: hoje tem transmissão ao vivo a partir das 10h, horário de Brasília, com a sala aberta antes. O acesso é pela área de participantes, com o e-mail da sua compra. No primeiro acesso, a senha é 12345678.',
+ 'ht34_live_hoje_img2': 'Aviso da sua inscrição na Imersão Online Holding Total: a transmissão de hoje começa às 10h, horário de Brasília. O seu acesso é pela área de participantes, com o e-mail da sua compra. No primeiro acesso, a senha é 12345678.',  # img1 REJECTED na hora (17/12)
+ 'ht34_live_hoje_img3': 'Aviso da sua inscrição na Imersão Online Holding Total: o acesso de hoje está disponível na área de participantes, com início às 10h, horário de Brasília. Entre com o e-mail da sua compra.',  # img2 também REJECTED
+ 'ht34_live_comecou_img1': 'Aviso da sua inscrição na Imersão Online Holding Total: a transmissão de hoje começou e o seu acesso está liberado na área de participantes. Entre com o e-mail da sua compra. No primeiro acesso, a senha é 12345678.',
+ 'ht34_live_andamento_img1': 'Atualização da sua inscrição na Imersão Online Holding Total: a transmissão de hoje está em andamento e o seu acesso continua liberado na área de participantes, com o e-mail da sua compra. No primeiro acesso, a senha é 12345678.',
+ 'ht34_live_retorno_img1': 'Atualização da sua inscrição na Imersão Online Holding Total: a transmissão de hoje foi retomada depois do intervalo, com sessão de dúvidas. O seu acesso continua liberado na área de participantes, com o e-mail da sua compra.',
+ 'ht34_live_amanha_img1': 'Aviso da sua inscrição na Imersão Online Holding Total: o próximo dia da transmissão é amanhã, às 10h, horário de Brasília, com sessão de dúvidas antes. O acesso é pela área de participantes, com o e-mail da sua compra.',
+}
+IMGJ = X + 'api_img.json'
+def img_url(cod):
+    m = json.load(open(IMGJ)) if os.path.exists(IMGJ) else {}
+    if cod in m: return m[cod]
+    SFK = open(os.path.expanduser('~/.config/sendflow/api_key')).read().strip()
+    q = urllib.request.Request('https://sendflow.pro/sendapi/media/upload-url', data=json.dumps({'fileName': f'ht34_api_{cod}.jpg', 'contentType': 'image/jpeg'}).encode(),
+                               headers={'Authorization': 'Bearer ' + SFK, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.7.1'}, method='POST')
+    d = json.loads(urllib.request.urlopen(q, timeout=60).read()); up = d.get('uploadUrl') or (d.get('data') or {}).get('uploadUrl')
+    out = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary', '@' + os.path.join(B, 'artes', 'gif-evento', cod + '.jpg'), up], capture_output=True, text=True).stdout)
+    m[cod] = out['data']['url']; json.dump(m, open(IMGJ, 'w'), indent=1); return m[cod]
+def criar_img():
+    ja = templates(); ex = img_url('g-pre-1')
+    for n, t in T_IMG.items():
+        if n in ja: print(n, 'já existe', ja[n].get('status'), ja[n].get('category')); continue
+        corpo = {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': OLA + t + FIM, 'examples': ['Maria']},
+                 'header': {'format': 'IMAGE', 'example': ex},
+                 'buttons': [{'type': 'URL', 'text': 'Acessar a transmissão', 'url': SW + '{{1}}', 'example': SW + LINK_EX}], 'type': 'MEDIA'}}
+        r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo)
+        print(n, r[0], (r[1].get('status'), r[1].get('category')) if isinstance(r[1], dict) else str(r[1])[:200])
 LOGV = X + 'ao_vivo.jsonl'; DEST = 'https://holdingtotal.obv.io/login'
 def todos():
     """Compradores (sem reembolso, inclusive ofertas fora do CONFIG), sócios ativos e compradores do Método Perfeito; um por número."""
@@ -57,8 +87,9 @@ def link(cod):
     except urllib.error.HTTPError as e:
         if e.code not in (400, 409): raise
     return slug
-def envia(cod, base, teste):
-    ts = templates(); tpl = next((n for n in (base + '_u1', base + '_u2') if (ts.get(n, {}).get('status'), ts.get(n, {}).get('category')) == ('APPROVED', 'UTILITY')), None)
+def envia(cod, base, teste, img=None):
+    ts = templates(); tpl = next((n for n in (base + '_img1', base + '_img2', base + '_img3', base + '_u1', base + '_u2') if (ts.get(n, {}).get('status'), ts.get(n, {}).get('category')) == ('APPROVED', 'UTILITY')), None)
+    hdr = {'header': {'type': 'IMAGE', 'mediaUrl': img_url(img)}} if '_img' in (tpl or '') else {}
     if not tpl: sys.exit(f'{cod}: nenhum {base}_u1/_u2 APPROVED/UTILITY, não saiu')
     bulk = 'ht34-' + cod + ('-teste-' + time.strftime('%H%M%S') if teste else '')
     if not teste and os.path.exists(LOGV) and any(json.loads(l).get('bulk') == bulk for l in open(LOGV)): sys.exit('já enviado: ' + bulk)
@@ -67,7 +98,7 @@ def envia(cod, base, teste):
     if not teste: open(LOGV, 'a').write(json.dumps({'bulk': bulk, 'estado': 'iniciado', 'inicio': time.strftime('%d/%m %H:%M:%S')}) + '\n')
     ok = rej = 0; rec = []
     for j in range(0, len(P), 200):
-        ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': {
+        ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': {**hdr,
                'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': [{'type': 'URL', 'parameter': slug}]}}} for p in P[j:j + 200]]
         for _ in range(5):
             st, r = ib('POST', '/whatsapp/1/message/template', {'bulkId': bulk, 'messages': ms})
@@ -82,10 +113,11 @@ def envia(cod, base, teste):
         with open(X + f'ao_vivo_{bulk}.csv', 'w', newline='') as f: csv.writer(f).writerows([['nome', 'telefone', 'base', 'status']] + rec)
     print(json.dumps(reg))
 if '--criar' in A: criar()
+if '--criar-img' in A: criar_img()
 if '--contar' in A:
     T_ = todos(); import collections; print(len(T_), collections.Counter(p['base'] for p in T_))
 if '--rodada' in A:
     sys.path.insert(0, B); import evento_regua
-    cod = A[A.index('--rodada') + 1]; r = next(x for x in evento_regua.R if x['cod'] == cod and x['canal'] == 'API'); envia(cod, r['copy'], '--teste' in A)
+    cod = A[A.index('--rodada') + 1]; r = next(x for x in evento_regua.R if x['cod'] == cod and x['canal'] == 'API'); envia(cod, r['copy'], '--teste' in A, r.get('img'))
 if '--status' in A:
-    ja = templates(); [print(n, ja.get(n, {}).get('status'), ja.get(n, {}).get('category')) for n in T]
+    ja = templates(); [print(n, ja.get(n, {}).get('status'), ja.get(n, {}).get('category')) for n in list(T) + list(T_IMG)]
