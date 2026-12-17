@@ -92,20 +92,20 @@
   "botao": "FAZER O CHECK-IN",
   "itens": [
    [
+    "9h",
+    "A sala abre"
+   ],
+   [
     "9h30",
     "Sessão extra de dúvidas"
    ],
    [
     "10h",
-    "As ferramentas, ao vivo"
+    "Começamos"
    ],
    [
     "10h55",
     "A holding como negócio"
-   ],
-   [
-    "2027",
-    "O seu plano do ano"
    ]
   ]
  },
@@ -323,19 +323,19 @@
     "Sessão extra de dúvidas"
    ],
    [
-    "10h20",
-    "Casos com a Dra. Elaine"
+    "10h22",
+    "Os pulos do gato"
    ],
    [
-    "11h20",
+    "11h22",
     "Holding de investimentos"
    ],
    [
-    "12h10",
+    "12h12",
     "Holding rural"
    ],
    [
-    "15h10",
+    "15h14",
     "Como ter clientes"
    ]
   ]
@@ -353,9 +353,9 @@
  "g-d2-t1": {
   "cena": "tela",
   "dia": "DIA 2",
-  "tema": "Casos que pedem cuidado",
+  "tema": "Os pulos do gato",
   "sub": "Com a Dra. Elaine Montenegro",
-  "fs": 66,
+  "fs": 70,
   "prog": 46,
   "titulo": "Agora, *ao vivo*"
  },
@@ -367,7 +367,7 @@
    [
     "AO VIVO · DIA 2",
     "Holding para quem tem investimentos",
-    "Mesmo sem nenhum imóvel"
+    "Com Pedro Nery"
    ],
    [
     "IMERSÃO HOLDING TOTAL",
@@ -382,7 +382,7 @@
   "cena": "tela",
   "dia": "DIA 2",
   "tema": "Holding rural",
-  "sub": "A terra e a família do produtor",
+  "sub": "Com Priscila Ziliani",
   "fs": 84,
   "prog": 55,
   "titulo": "Agora, *ao vivo*"
@@ -408,7 +408,7 @@
   "cena": "tela",
   "dia": "DIA 2",
   "tema": "A contabilidade da holding",
-  "sub": "O que o contador precisa saber",
+  "sub": "Com Vitor Negrão",
   "fs": 62,
   "prog": 60,
   "titulo": "Agora, *ao vivo*"
@@ -469,7 +469,7 @@
   "cena": "tela",
   "dia": "DIA 2",
   "tema": "Patrimônio fora do país",
-  "sub": "Com um especialista convidado",
+  "sub": "Com Luis Rocha",
   "fs": 66,
   "prog": 80,
   "titulo": "Agora, *ao vivo*"
@@ -478,7 +478,7 @@
   "cena": "fim",
   "titulo": "Dia 2 *concluído*",
   "itens": [
-   "Casos com a Dra. Elaine",
+   "Os pulos do gato",
    "Investimentos e rural",
    "A contabilidade",
    "Como ter clientes",
