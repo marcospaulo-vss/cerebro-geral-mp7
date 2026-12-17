@@ -1,0 +1,66 @@
+"""tipo: script · atualizado: 2026-12-17
+API "grupo novo" (pedido do Marcos Paulo, 17/12 ~10h): o grupo dos compradores #1 foi suspenso pelo WhatsApp em 16/12;
+avisar quem estava nele (e ainda não entrou no #2) para entrar no grupo novo. Imagem chamativa (artes/ht34_grupo_novo.jpg),
+Utilidade, um botão. Público: export do SendFlow da campanha (lista em ~/.local/share/ht34/susp/leads.csv, fora do git).
+Uso: --link (cria o link curto) · --criar (submete o template) · --status · --teste · --envio"""
+import os, sys, json, csv, re, time, urllib.request
+B = os.path.dirname(os.path.abspath(__file__)); sys.argv_ = sys.argv; __file__x = os.path.join(B, 'ativacao_api.py')
+src = open(__file__x).read().split("if __name__ == '__main__':")[0]; g = {'__file__': __file__x, '__name__': 'x'}; exec(src, g)
+ib, templates, ler, tel, FROM, D, X, SW = g['ib'], g['templates'], g['ler'], g['tel'], g['FROM'], g['D'], g['X'], g['SW']
+NOME = 'ht34_grupo_novo_img1'; SLUG = 'ht34-grupo-novo-ap'
+DEST = 'https://chat.whatsapp.com/HbyjoPpxk5S8zefO4BBuhs'   # grupo #2 (o que tem os agendados do 6536 e a descrição)
+IMG = 'https://storage.sendflow.pro/temp/sendapi-uploads/Aio89bRO1kRK04YffONkJaYGWe73/a075e925-2a6b-4550-b1c9-ce201e3bad08/ht34_grupo_novo.jpg'
+TXT = ('Olá, {{1}}.\n\nAviso da sua inscrição no Holding Total, de 18 a 20/12: o grupo dos participantes em que você estava foi suspenso '
+       'pelo WhatsApp e não recebe mais mensagens. A equipe abriu um grupo novo, e é nele que os links de acesso de 18, 19 e 20/12 serão enviados.'
+       '\n\nPara continuar recebendo, toque em *Entrar no grupo novo*.')
+S = os.path.expanduser('~/.local/share/ht34/susp/')
+
+def publico():
+    L = list(csv.reader(open(S + 'leads.csv', encoding='utf-8-sig'), delimiter=';'))[1:]
+    g1 = [r[3] for r in L if r[1].endswith('#1')]; outros = {r[3][-8:] for r in L if not r[1].endswith('#1')}
+    eq = json.load(open(os.path.expanduser('~/.config/sendflow/admins-equipe.json')))
+    time_ = {x['number'][-8:] for k in ('admins', 'operacao', 'contingencia_nao_por_em_grupo', 'fora_da_lista_desde_25_11') for x in eq.get(k, []) if isinstance(x, dict)}
+    nomes = {}
+    for aba, cn, ct in (('Compradores HT 34!A1:S1000', 'Nome', 'Telefone'),):
+        c = ler(aba); h = {k.strip(): n for n, k in enumerate(c[0])}
+        for r in c[1:]:
+            r = r + [''] * 30; t = tel(r[h[ct]])
+            if t: nomes[t[-8:]] = r[h[cn]]
+    for r in ler('Ativação Sócios HT 34!A1:S1000')[1:]:
+        r = r + [''] * 20
+        if tel(r[7]): nomes.setdefault(tel(r[7])[-8:], r[4])
+    out, vis = [], set()
+    for t in g1:
+        k = t[-8:]
+        if k in outros or k in time_ or k in vis: continue
+        vis.add(k); out.append({'tel': t, 'nome': (nomes.get(k) or '').strip().split(' ')[0].title() or 'tudo bem'})
+    return out
+
+def enviar(lista, bulk):
+    ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': NOME, 'language': 'pt_BR', 'templateData': {
+        'body': {'placeholders': [p['nome']]}, 'header': {'type': 'IMAGE', 'mediaUrl': IMG}, 'buttons': [{'type': 'URL', 'parameter': SLUG}]}}} for p in lista]
+    s, r = ib('POST', '/whatsapp/1/message/template', {'bulkId': bulk, 'messages': ms})
+    ac = [m for m in r.get('messages', [])] if isinstance(r, dict) else []
+    rej = [m for m in ac if m['status']['groupName'] == 'REJECTED']
+    with open(X + f'grupo_novo_{bulk}.csv', 'w', newline='') as f:
+        csv.writer(f).writerows([['nome', 'telefone', 'status', 'quando', 'messageId']] + [[p['nome'], p['tel'], m['status']['groupName'], time.strftime('%d/%m %H:%M'), m['messageId']] for p, m in zip(lista, ac)])
+    print(bulk, s, 'alvo', len(lista), 'aceitos', len(ac) - len(rej), 'rejeitados', len(rej), (rej[:2] if rej else ''))
+
+a = sys.argv[1:]
+if '--link' in a:
+    K = open(os.path.expanduser('~/.config/switchy/api_key')).read().strip()
+    b = {'link': {'domain': 'o.holdingtotal.com.br', 'id': SLUG, 'url': DEST, 'title': 'HT34 · grupo novo (API)', 'tags': ['holding-total-2026-12', 'grupo-novo', 'ap']}}
+    q = urllib.request.Request('https://api.switchy.io/v1/links/create', data=json.dumps(b).encode(), headers={'Api-Authorization': K, 'Content-Type': 'application/json', 'User-Agent': 'ht34-mensageria'}, method='POST')
+    try: urllib.request.urlopen(q, timeout=60); print('link ok', SW + SLUG)
+    except urllib.error.HTTPError as e: print('link ERRO', e.code, e.read()[:200])
+if '--criar' in a:
+    corpo = {'name': NOME, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'header': {'format': 'IMAGE', 'example': IMG},
+             'body': {'text': TXT, 'examples': ['Maria']}, 'buttons': [{'type': 'URL', 'text': 'Entrar no grupo novo', 'url': SW + '{{1}}', 'example': SW + SLUG}], 'type': 'MEDIA'}}
+    print(ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo))
+if '--status' in a:
+    t = templates().get(NOME, {}); print(NOME, t.get('status'), t.get('category')); P = publico(); print('público', len(P))
+if '--teste' in a or '--envio' in a:
+    t = templates().get(NOME, {})
+    if (t.get('status'), t.get('category')) != ('APPROVED', 'UTILITY'): sys.exit(f'{NOME}: {t.get("status")} {t.get("category")}, não sai')
+    if '--teste' in a: enviar([{'tel': open(D + f).read().strip(), 'nome': n} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur'))], 'ht34-grupo-novo-teste-' + time.strftime('%H%M%S'))
+    else: enviar(publico(), 'ht34-grupo-novo')
