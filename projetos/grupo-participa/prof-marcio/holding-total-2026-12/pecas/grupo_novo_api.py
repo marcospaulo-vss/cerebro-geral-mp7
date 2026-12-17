@@ -46,7 +46,28 @@ def enviar(lista, bulk):
         csv.writer(f).writerows([['nome', 'telefone', 'status', 'quando', 'messageId']] + [[p['nome'], p['tel'], m['status']['groupName'], time.strftime('%d/%m %H:%M'), m['messageId']] for p, m in zip(lista, ac)])
     print(bulk, s, 'alvo', len(lista), 'aceitos', len(ac) - len(rej), 'rejeitados', len(rej), (rej[:2] if rej else ''))
 
+def extra():
+    """17/12 ~11h (ordem: 'mandar para todos os leads sobre esse aviso'): compradores e sócios marcados com grupo SIM na planilha
+    da equipe que não estão no #2/#6 e não receberam o aviso das 10:33 (entraram no #1 com outro número, por exemplo)."""
+    T = list(csv.reader(open(S + 'leads_todos.csv', encoding='utf-8-sig'), delimiter=';'))[1:]
+    em2 = {r[3][-8:] for r in T if not r[1].endswith('#1')}
+    ja = {r[1][-8:] for f in ('grupo_novo_ht34-grupo-novo.csv', 'ativacao_ht34-grupo-leads-1712.csv') for r in list(csv.reader(open(X + f)))[1:]}
+    eq = json.load(open(os.path.expanduser('~/.config/sendflow/admins-equipe.json')))
+    tm = {x['number'][-8:] for k in eq for x in (eq[k] if isinstance(eq[k], list) else []) if isinstance(x, dict)}
+    out, vis = [], set()
+    c = ler('Compradores HT 34!A1:S1000'); h = {k.strip(): n for n, k in enumerate(c[0])}
+    rows = [(r + [''] * 30)[:30] for r in c[1:]]
+    cand = [(tel(r[h['Telefone']]), r[h['Nome']], r[h['Entrou no grupo?']]) for r in rows if r[h['Pediu reembolso?']].strip().upper() != 'SIM']
+    cand += [(tel(r[7]), r[4], r[11]) for r in [(x + [''] * 20) for x in ler('Ativação Sócios HT 34!A1:S1000')[1:]] if str(r[13]).strip().upper() in ('SIM', 'NÃO')]
+    for t, n, g in cand:
+        k = (t or '')[-8:]
+        if not t or g.strip().upper() != 'SIM' or k in em2 or k in ja or k in tm or k in vis: continue
+        vis.add(k); out.append({'tel': t, 'nome': (n or '').strip().split(' ')[0].title() or 'tudo bem'})
+    return out
+
 a = sys.argv[1:]
+if '--extra' in a: print('extra', len(extra())); 
+if '--envio-extra' in a: enviar(extra(), 'ht34-grupo-novo-extra')
 if '--link' in a:
     K = open(os.path.expanduser('~/.config/switchy/api_key')).read().strip()
     b = {'link': {'domain': 'o.holdingtotal.com.br', 'id': SLUG, 'url': DEST, 'title': 'HT34 · grupo novo (API)', 'tags': ['holding-total-2026-12', 'grupo-novo', 'ap']}}
