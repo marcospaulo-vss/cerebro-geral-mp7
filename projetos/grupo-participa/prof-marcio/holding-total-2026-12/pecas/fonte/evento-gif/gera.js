@@ -116,6 +116,7 @@ async function main() {
   await cmd('Page.enable'); await cmd('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: 1, mobile: false });
   for (const [pid, p] of Object.entries(P)) {
     if (so.length && !so.includes(pid)) continue;
+    if (!cena[p.cena]) { console.log('pula', pid, '(arte própria: ' + (p.fonte || p.cena) + ')'); continue; }
     const tmp = fs.mkdtempSync(path.join(saida, pid + '_')); const n = Math.round(FPS * (p.seg || 6));
     const f = path.join(tmp, 'p.html'); fs.writeFileSync(f, `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="bg"></div>${cena[p.cena](p)}</body></html>`);
     await cmd('Page.navigate', { url: 'file://' + f }); await sleep(900);

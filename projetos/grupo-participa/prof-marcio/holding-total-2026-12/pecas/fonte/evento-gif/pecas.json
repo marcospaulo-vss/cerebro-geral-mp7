@@ -110,10 +110,9 @@
   ]
  },
  "g-pre-5": {
-  "cena": "login",
-  "titulo": "Check-in em *2 minutos*",
-  "botao": "FAZER AGORA",
-  "seg": 6
+  "cena": "checkin",
+  "fonte": "fonte/checkin-gif/checkin.js",
+  "titulo": "Check-in no *Óbvio*"
  },
  "g-pre-6": {
   "cena": "ingresso",
