@@ -21,16 +21,20 @@ def salva(r): json.dump(r, open(REG, 'w'), ensure_ascii=False, indent=1)
 def req(m, u, b=None):
     q = urllib.request.Request('https://sendflow.pro/sendapi/' + u, data=json.dumps(b).encode() if b is not None else None, headers=H, method=m)
     try: return json.loads(urllib.request.urlopen(q, timeout=90).read())
-    except urllib.error.HTTPError as e: return {'erro': e.code, 'txt': e.read().decode()[:300]}
+    except urllib.error.HTTPError as e:
+        t = e.read().decode()[:300]
+        if 'api-key-blocked' in t: sys.exit('PAROU: api-key-blocked (' + t[:120] + ')')   # regra: parar no primeiro bloqueio
+        return {'erro': e.code, 'txt': t}
 def midia(cod):
     r = reg(); m = r.setdefault('midia', {})
     if cod in m: return m[cod]
     for _ in range(6):
         d = req('POST', 'media/upload-url', {'fileName': f'ht34_{cod}.mp4', 'contentType': 'video/mp4'}); up = d.get('uploadUrl') or (d.get('data') or {}).get('uploadUrl')
         if up: break
-        print('upload-url', cod, str(d)[:120]); time.sleep(15)
+        print('upload-url', cod, str(d)[:120]); time.sleep(30)
+    else: sys.exit('PAROU: upload-url falhou para ' + cod)
     out = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary', '@' + os.path.join(ART, cod + '.mp4'), up], capture_output=True, text=True).stdout)
-    m[cod] = out['data']['url']; salva(r); time.sleep(2); return m[cod]
+    m[cod] = out['data']['url']; salva(r); time.sleep(8); return m[cod]
 def pecas():
     """[(cod, dia, hora, modo, tipo, item)] da régua do evento (v2), em ordem."""
     out = [(r['cod'], r['dia'], r['hora'], r['modo'], 'gif' if r['arte'] else 'nome', r) for r in evento_regua.R if r['canal'] == 'GRUPO']
@@ -64,8 +68,9 @@ if '--previa' in a:
 def agenda(cod, dia, hora, tipo, r0, quando=None):
     r = reg(); feitos = r.setdefault('acoes', {})
     if cod in feitos: print(cod, 'já agendado', feitos[cod]); return
-    q = quando or f'2026-{dia[3:5]}-{dia[:2]}T{hora}:00-03:00'; ids = []
+    q = quando or f'2026-{dia[3:5]}-{dia[:2]}T{hora}:00-03:00'; ids = list(r.get('parcial', {}).get(cod, []))
     for rel, gid, nome in ALVOS:
+        if any(n == nome for n, i in ids): continue
         if tipo == 'nome':
             if rel != ALVOS[0][0]: continue   # troca de nome só no grupo do HT34
             b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [C0541], 'to': {'type': 'groups', 'ids': [gid]}, 'data': {'subject': r0['copy']}}
@@ -77,8 +82,11 @@ def agenda(cod, dia, hora, tipo, r0, quando=None):
                  'options': {'mentionAllParticipants': vivo, 'mentionAllSkipAdmins': vivo}}
             if q != 'agora': b['scheduledTo'] = q
             x = req('POST', 'actions/send-messages', b)
-        ids.append([nome, x.get('id') or x.get('actionId') or x]); print(cod, nome, ids[-1][1]); time.sleep(20)
-    r = reg(); r.setdefault('acoes', {})[cod] = ids; salva(r)
+        ids.append([nome, x.get('id') or x.get('actionId') or x]); print(cod, nome, ids[-1][1])
+        if isinstance(ids[-1][1], str): r = reg(); r.setdefault('parcial', {})[cod] = ids; salva(r)
+        time.sleep(20)
+    if all(isinstance(i, str) for n, i in ids): r = reg(); r.setdefault('acoes', {})[cod] = ids; salva(r)
+    else: sys.exit(f'PAROU em {cod}: {ids}')
 if '--agendar' in a:
     so = a[a.index('--agendar') + 1:]
     for cod, dia, hora, modo, tipo, r0 in pecas():
