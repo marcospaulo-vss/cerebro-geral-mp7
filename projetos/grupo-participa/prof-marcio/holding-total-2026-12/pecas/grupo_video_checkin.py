@@ -66,13 +66,28 @@ def subir():
 def gif_socio(t): return {'type': 'videoMessage', 'message': {'video': {'url': R['socio_gif']}, 'gifPlayback': True, 'caption': t}}
 def img(t): return {'type': 'imageMessage', 'message': {'image': {'url': R['socio_img']}, 'caption': t}}
 def msg(t): return {'type': 'videoMessage', 'message': {'video': {'url': R['video']}, 'caption': t}}
-def envia(ids, rel, t, quando=None, mencao=True, m=None):
-    b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [C6536], 'to': {'type': 'groups', 'ids': ids}, 'data': {'messages': [m or msg(t)]}}
+def envia(ids, rel, t, quando=None, mencao=True, m=None, conta=None):
+    b = {'releaseId': rel, 'accountsFrom': 'accounts', 'accounts': [conta or C6536], 'to': {'type': 'groups', 'ids': ids}, 'data': {'messages': [m or msg(t)]}}
     if mencao: b['options'] = {'mentionAllParticipants': True, 'mentionAllSkipAdmins': True}
     if quando: b['scheduledTo'] = quando
     return req('POST', 'actions/send-messages', b)
 if __name__ == '__main__':
     a = sys.argv
+    # 17/12 11h55: 6536 desconectado desde 16/12 ~12h (nada dele saiu). Ordem do Marcos: usar o 0541 (foto trocada para o evento).
+    # 11:27 de hoje (vck-02) vai às 12:03; 15:27 (sócio), 20:27 e 18/12 08:27 refeitos pelo 0541.
+    REF = {'ht34-vck-02b': ('2026-12-17', '12:03', None), 'ht34-soc-02b': ('2026-12-17', '15:27', 'socio'),
+           'ht34-vck-03b': ('2026-12-17', '20:27', 'ht34-vck-03'), 'ht34-vck-04b': ('2026-12-18', '08:27', 'ht34-vck-04')}
+    def peca(c, o):
+        if o == 'socio': return gif_socio(SOCIO)
+        return msg(PECAS[o or 'ht34-vck-02'][2])
+    if '--teste-0541' in a:
+        ms = [{'type': 'extendedTextMessage', 'message': {'text': '*PRÉVIA · HT34 · GRUPO #2 · refeitos pelo 0541 (6536 desconectado)*\nVídeo do check-in hoje 12:03 (no lugar das 11:27), GIF do sócio 15:27, vídeo 20:27 e 18/12 08:27.'}}] + [peca(c, o) for c, (_, _, o) in REF.items()]
+        r = req('POST', 'actions/send-messages', {'releaseId': CONT_REL, 'accountsFrom': 'accounts', 'accounts': [C0541], 'to': {'type': 'groups', 'ids': [CONT_GID]}, 'data': {'messages': ms}})
+        R.setdefault('testes', []).append(r); salva(); print('teste 0541', r)
+    if '--refazer-0541' in a:
+        for c, (d, h, o) in REF.items():
+            if c in R.setdefault('acoes', {}): continue
+            r = envia(GRUPOS, REL, None, f'{d}T{h}:00-03:00', m=peca(c, o), conta=C0541); R['acoes'][c] = r.get('id') or r; salva(); print(c, d, h, r); time.sleep(8)
     if '--subir' in a: subir()
     if '--subir-socio' in a and not R.get('socio_img'):
         d = req('POST', 'media/upload-url', {'fileName': 'ht34_rec_socio.jpg', 'contentType': 'image/jpeg'}); up = d.get('uploadUrl') or d.get('data', {}).get('uploadUrl')
