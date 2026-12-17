@@ -38,8 +38,23 @@ const P = {
     + sub('para a Imersão Holding Total', 440, 2.1, 52)
     + `<div style="position:absolute;left:0;right:0;top:560px;text-align:center;opacity:0;animation:pop .5s 2.5s forwards"><span style="display:inline-flex;align-items:center;gap:18px;padding:18px 34px;border-radius:16px;border:4px solid #3ccf8e;font-size:38px;font-weight:800;letter-spacing:.06em"><i style="width:24px;height:24px;border-radius:50%;background:#3ccf8e;box-shadow:0 0 18px #3ccf8e"></i>SEM PAGAR NADA A MAIS</span></div>`
     + btn('MATRÍCULA DO SÓCIO', 760, 3.0) + rod.replace('<div class="rod">', '<div class="rod an" style="animation-delay:1.7s">'),
+  // 17/12, Método Perfeito (isenção): régua contando a história; sem foto, CTA só o check-in no Óbvio
+  'mp-isencao': `<style>@keyframes lg{0%{opacity:0;transform:scale(.92)}22%{opacity:1;transform:scale(1)}78%{opacity:1}100%{opacity:0;transform:scale(1.04)}}
+.tk{position:absolute;left:170px;right:170px;top:520px;height:230px;border:5px dashed #ff7a1a;border-radius:28px;display:flex;align-items:center;justify-content:center;flex-direction:column;opacity:0;animation:pop .6s 2.2s forwards}
+.tk b{font-size:44px;letter-spacing:.08em}.tk s{font-size:40px;color:#a39a90;margin-top:10px}.tk em{font-style:normal;font-size:76px;font-weight:800;color:#3ccf8e;margin-top:4px}</style>`
+    + `<img src="file://${path.join(__dirname, 'logo-ht.png')}" style="position:absolute;left:190px;top:410px;width:700px;opacity:0;animation:lg 1.4s .1s both">`
+    + big('Vocês estão<br><span class="o">dentro</span>', 130, 140, 1.5)
+    + `<div class="tk"><b>ALUNO MÉTODO PERFEITO</b><em>ISENÇÃO</em></div>`
+    + sub('Lugar garantido, <b class="v">sem pagar nada</b>', 800, 2.9, 46) + rod.replace('<div class="rod">', '<div class="rod an" style="animation-delay:1.5s">'),
+  'mp-passo': big('Falta<br><span class="o">1 passo</span>', 70, 140, .1)
+    + sub('O seu lugar está garantido.<br>A porta só abre com o <b class="o">check-in</b>.', 400, .9, 46)
+    + cad(560, 1.6).replace('top:560px', 'top:540px;transform:scale(.7);transform-origin:50% 0') + btn('FAZER MEU CHECK-IN', 830, 2.4) + rod,
+  'mp-amanha': big('A Imersão é', 90, 64, .1) + `<div style="position:absolute;left:0;right:0;top:190px;text-align:center;font-size:210px;font-weight:800;line-height:1;color:#ff7a1a;letter-spacing:-.05em;animation:pop .7s .4s both">amanhã</div>`
+    + big('às 10h', 430, 64, .8) + sub('Isenção garantida.<br>Falta só o <b class="o">check-in</b>.', 560, 1.4, 50) + btn('FAZER MEU CHECK-IN', 800, 2.2) + rod,
+  'mp-hoje': big('A Imersão é', 90, 64, .1) + `<div style="position:absolute;left:0;right:0;top:170px;text-align:center;font-size:300px;font-weight:800;line-height:1;color:#ff7a1a;letter-spacing:-.05em;animation:pop .7s .4s both">hoje</div>`
+    + big('às 10h', 480, 64, .8) + sub('Entre pela área de membros.<br>Sem o check-in, <b class="o">você não entra</b>.', 600, 1.4, 46) + btn('FAZER MEU CHECK-IN', 800, 2.2) + rod,
 };
-const SEGS = { socio: 5 };
+const SEGS = { socio: 5, 'mp-isencao': 5 };
 fs.mkdirSync(saida, { recursive: true });
 for (const [id, corpo] of Object.entries(P)) {
   if (so.length && !so.includes(id)) continue;

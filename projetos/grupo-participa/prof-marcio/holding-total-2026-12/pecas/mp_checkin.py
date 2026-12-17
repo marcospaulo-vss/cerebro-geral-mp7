@@ -49,29 +49,33 @@ if '--grupo' in a:   # 17/12 12h, ordem dele: "pode enviar as mensagens nos grup
 # isenção primeiro, vídeo do check-in mais para frente, CTA só o link do Óbvio (via o.holdingtotal.com.br/ht34-mp-check-in-g).
 PASSO = 'Entre com o e-mail da sua compra do Método Perfeito. No primeiro acesso, a senha é *12345678*.'
 REGUA = [
- ('ht34-mp-g-01', '2026-12-17', '13:03', None,
+ ('ht34-mp-g-01', '2026-12-17', '13:03', 'mp-isencao',
   'Turma do Método Perfeito, preciso contar uma coisa para vocês, e é uma notícia boa.\n\n'
   'Neste fim de semana, de 18 a 20/12, eu faço a *Imersão Holding Total*: três dias inteiros comigo, ao vivo e online, das 10h às 18h. '
   'É onde eu abro tudo o que sei sobre holding, do começo ao fim.\n\n'
   'Quem vem de fora paga para estar lá. Vocês, não. *Por serem alunos do Método Perfeito, vocês receberam isenção*: '
   'o lugar de cada um já está garantido, sem pagar nada.\n\nDaqui a pouco eu conto o único passo que falta para você entrar.\n\nProf. Marcio'),
- ('ht34-mp-g-02', '2026-12-17', '15:03', None,
+ ('ht34-mp-g-02', '2026-12-17', '15:03', 'mp-passo',
   f'Meus amigos, agora o passo que falta.\n\nA Imersão acontece dentro da nossa área de membros. Para a sua entrada ser liberada no dia 18, '
   f'você precisa fazer o check-in lá antes. *Sem o check-in, a porta não abre*, mesmo com a isenção.\n\nFaça agora, leva 2 minutos: {LG}\n\n{PASSO}\n\nProf. Marcio'),
  ('ht34-mp-g-03', '2026-12-17', '18:03', 'video',
   f'Para quem ainda não fez o check-in, gravei o passo a passo neste vídeo, tela por tela.\n\nO link é este: {LG}\n\n'
   '1. Toque no link acima.\n2. Entre com o e-mail da sua compra do Método Perfeito.\n3. No primeiro acesso, a senha é *12345678*.\n'
   '4. Crie a sua senha e aceite o acordo de participante.\n\nProf. Marcio'),
- ('ht34-mp-g-04', '2026-12-17', '21:03', None,
+ ('ht34-mp-g-04', '2026-12-17', '21:03', 'mp-amanha',
   f'Meus amigos, *amanhã, às 10h*, começa a Imersão Holding Total, e o seu lugar está garantido pela isenção do Método Perfeito.\n\n'
   f'Se você ainda não fez o check-in, faça agora para não ficar de fora amanhã: {LG}\n\n{PASSO}\n\nProf. Marcio'),
- ('ht34-mp-g-05', '2026-12-18', '08:03', None,
+ ('ht34-mp-g-05', '2026-12-18', '08:03', 'mp-hoje',
   f'Turma, *é hoje, às 10h*. Daqui a pouco começa a Imersão Holding Total.\n\nA entrada é pela área de membros. Se você ainda não fez o check-in, '
   f'faça agora: {LG}\n\n{PASSO}\n\nProf. Marcio'),
 ]
-def regua_msg(v, t): return {'type': 'videoMessage', 'message': {'video': {'url': VIDEO}, 'caption': t}} if v else {'type': 'extendedTextMessage', 'message': {'text': t}}
+GIFS = json.load(open(X + 'mp_gifs.json')) if os.path.exists(X + 'mp_gifs.json') else {}   # 17/12: um GIF por mensagem (pedido dele), fonte/ativ-gif/gera.js mp-*
+def regua_msg(v, t):
+    if v == 'video': return {'type': 'videoMessage', 'message': {'video': {'url': VIDEO}, 'caption': t}}
+    if v: return {'type': 'videoMessage', 'message': {'video': {'url': GIFS[v]}, 'gifPlayback': True, 'caption': t}}
+    return {'type': 'extendedTextMessage', 'message': {'text': t}}
 if '--previa-regua' in a:
-    ms = [{'type': 'extendedTextMessage', 'message': {'text': '*PRÉVIA · RÉGUA DO GRUPO "Turma Método Perfeito #1"* (nova, contando a história)\nPelo 0541, menção a todos sem admins. 5 mensagens: 17/12 13:03, 15:03, 18:03 (vídeo do check-in), 21:03 e 18/12 08:03. CTA só o link do Óbvio.'}}]
+    ms = [{'type': 'extendedTextMessage', 'message': {'text': '*PRÉVIA · RÉGUA DO GRUPO "Turma Método Perfeito #1"* (nova, contando a história)\nPelo 0541, menção a todos sem admins. 5 mensagens com GIF (18:03 = vídeo do check-in): 17/12 13:03, 15:03, 18:03, 21:03 e 18/12 08:03. CTA só o link do Óbvio. Versão final com GIFs.'}}]
     for c, d, h, v, t in REGUA: ms += [{'type': 'extendedTextMessage', 'message': {'text': f'— {c} · {d[8:10]}/12 {h} —'}}, regua_msg(v, t)]
     print(req('POST', 'actions/send-messages', {'releaseId': CONT_REL, 'accountsFrom': 'accounts', 'accounts': [C0541], 'to': {'type': 'groups', 'ids': [CONT_GID]}, 'data': {'messages': ms}}))
 if '--agendar-regua' in a:
