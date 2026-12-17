@@ -87,7 +87,7 @@ R = [
       notif('Os bens, *sem ITBI*', '14:45', [['AO VIVO · DIA 1', 'Os bens na holding sem ITBI', 'E pelo valor da declaração de IR'], ['IMERSÃO HOLDING TOTAL', 'Entre na sala para acompanhar', '']]),
       'como passar os bens para a holding sem ITBI e pelo valor da declaração de imposto de renda.\n\nÉ aqui que o cliente vê, em número, quanto deixa de pagar.'),
  api('api-d1-05', '18/12', '15:27', 'ht34_live_andamento', 'g-d1-t3'),
- tema('g-d1-t4', '18/12', '16:15', 'As cláusulas que protegem a família', tela('18/12', 'As cláusulas que protegem a família', 'Quem manda, quem fica com o quê', 58, 62),
+ tema('g-d1-t4', '18/12', '16:42', 'As cláusulas que protegem a família', tela('18/12', 'As cláusulas que protegem a família', 'Quem manda, quem fica com o quê', 58, 62),
       'as cláusulas que protegem o patrimônio da família e o acordo entre os sócios: quem manda, quem fica com o quê e como alguém sai.\n\nÉ o que separa uma holding que protege de uma holding que só existe no papel.'),
  tema('g-d1-t5', '18/12', '17:42', 'Por que a holding sai mais barata',
       dict(cena='conversa', titulo='Mais *barata* que o inventário', contato='Cliente · dono de imóvel', ini='C', status='online', cTop=270, cH=520, botao='ENTRE AGORA',
