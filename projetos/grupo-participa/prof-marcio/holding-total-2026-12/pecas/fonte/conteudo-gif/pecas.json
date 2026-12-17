@@ -1,0 +1,8 @@
+{
+"c-trailer":{"cena":"trailer","seg":6.5,"titulo":"O que você vai viver","cartoes":[["DIA 1","Holding do jeito certo"],["DIA 2","Do contato ao contrato"],["DIA 3","Escala e plano de 2027"]],"botao":"FAÇA O CHECK-IN"},
+"c-dia1":{"cena":"dia","seg":6,"data":"SEXTA · 18/12 · 10H","dia":"DIA 1","titulo":"Holding do jeito *certo*","itens":["Os 7 clientes que pagam","Passar os bens sem ITBI","Imposto de 2%, não de 8%"],"botao":"FAÇA O CHECK-IN"},
+"c-dia2":{"cena":"dia","seg":6,"data":"SÁBADO · 19/12 · 10H","dia":"DIA 2","titulo":"Do contato ao *contrato*","itens":["Onde estão os clientes","A reunião que fecha","A IA no seu processo"],"botao":"FAÇA O CHECK-IN"},
+"c-dia3":{"cena":"dia","seg":6,"data":"DOMINGO · 20/12 · 10H","dia":"DIA 3","titulo":"Escala e plano de *2027*","itens":["Ferramentas ao vivo","Cliente que paga todo mês","O seu plano do ano"],"botao":"FAÇA O CHECK-IN"},
+"c-frase":{"cena":"frase","seg":6,"data":"AMANHÃ · 10H","frase":"Holding familiar é *método,* não é improviso.","linha":620,"contexto":"Três dias para sair do improviso.","botao":"FAÇA O CHECK-IN"},
+"c-hoje":{"cena":"hoje","seg":5.5,"titulo":"É *hoje*","relogio":["08:00","08:30","09:00","09:30","10:00"],"sub":"A Imersão começa às 10h","botao":"FAÇA O CHECK-IN"}
+}
