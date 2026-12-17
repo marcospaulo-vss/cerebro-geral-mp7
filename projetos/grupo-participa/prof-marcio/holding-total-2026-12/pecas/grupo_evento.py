@@ -25,7 +25,10 @@ def req(m, u, b=None):
 def midia(cod):
     r = reg(); m = r.setdefault('midia', {})
     if cod in m: return m[cod]
-    d = req('POST', 'media/upload-url', {'fileName': f'ht34_{cod}.mp4', 'contentType': 'video/mp4'}); up = d.get('uploadUrl') or d.get('data', {}).get('uploadUrl')
+    for _ in range(6):
+        d = req('POST', 'media/upload-url', {'fileName': f'ht34_{cod}.mp4', 'contentType': 'video/mp4'}); up = d.get('uploadUrl') or (d.get('data') or {}).get('uploadUrl')
+        if up: break
+        print('upload-url', cod, str(d)[:120]); time.sleep(15)
     out = json.loads(subprocess.run(['curl', '-s', '-X', 'PUT', '-H', 'Content-Type: application/octet-stream', '--data-binary', '@' + os.path.join(ART, cod + '.mp4'), up], capture_output=True, text=True).stdout)
     m[cod] = out['data']['url']; salva(r); time.sleep(2); return m[cod]
 def pecas():
