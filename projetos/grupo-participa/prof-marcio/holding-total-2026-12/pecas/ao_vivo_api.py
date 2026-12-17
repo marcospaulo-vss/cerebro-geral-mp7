@@ -85,7 +85,7 @@ def link(cod):
     q = urllib.request.Request('https://api.switchy.io/v1/links/create', data=json.dumps(b).encode(), headers={'Api-Authorization': SWK, 'Content-Type': 'application/json', 'User-Agent': 'ht34-mensageria'}, method='POST')
     try: urllib.request.urlopen(q, timeout=60)
     except urllib.error.HTTPError as e:
-        if e.code not in (400, 409): raise
+        if e.code not in (400, 409, 500): raise   # Switchy devolve 500 quando o link já existe (17/12)
     return slug
 def envia(cod, base, teste, img=None):
     ts = templates(); tpl = next((n for n in (base + '_img1', base + '_img2', base + '_img3', base + '_u1', base + '_u2') if (ts.get(n, {}).get('status'), ts.get(n, {}).get('category')) == ('APPROVED', 'UTILITY')), None)
