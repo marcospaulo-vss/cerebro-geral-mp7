@@ -1,0 +1,168 @@
+{
+ "g-d1-x02": {
+  "cena": "sala",
+  "titulo": "Estamos *ao vivo*",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02053_t.png",
+  "fH": 560,
+  "fB": 20,
+  "botao": "ENTRE NA SALA",
+  "seg": 6
+ },
+ "g-d1-x03": {
+  "cena": "sala",
+  "titulo": "De onde você *assiste?*",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC01705_t.png",
+  "fH": 540,
+  "fB": 10,
+  "botao": "ESCREVA NO CHAT",
+  "seg": 6.5,
+  "chat": [
+   [
+    "Turma",
+    "Bom dia, professor!"
+   ],
+   [
+    "Turma",
+    "Assistindo de casa ☕"
+   ],
+   [
+    "Prof. Marcio",
+    "Escreve aí de onde você está"
+   ]
+  ]
+ },
+ "g-d1-x04": {
+  "cena": "palco",
+  "titulo": "Quem *paga* por uma holding",
+  "fundo": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/holding-total-2026-12/pecas/fonte/a1b/palco.png",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02053_t.png",
+  "tag": "AO VIVO AGORA",
+  "sub": "Os 7 tipos de cliente da holding familiar",
+  "tagTop": 330,
+  "sTop": 400,
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d1-x05": {
+  "cena": "notif",
+  "titulo": "Ainda dá *tempo*",
+  "hora": "11:15",
+  "notifs": [
+   [
+    "AO VIVO · DIA 1",
+    "A Imersão está no ar",
+    "Entre e acompanhe a partir daqui"
+   ],
+   [
+    "PROF. MARCIO",
+    "Deixe a sua pergunta no chat",
+    "Eu respondo ao vivo"
+   ]
+  ],
+  "botao": "ENTRE AGORA",
+  "cTop": 300
+ },
+ "g-d1-x06": {
+  "cena": "sala",
+  "titulo": "A manhã *continua*",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02022_t.png",
+  "fH": 560,
+  "fB": 20,
+  "tiles": [
+   "HT",
+   "DR",
+   "CO",
+   "AV",
+   "SP",
+   "MG"
+  ],
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d1-x07": {
+  "cena": "conversa",
+  "titulo": "Não conseguiu *entrar?*",
+  "contato": "Secretaria · Holding Total",
+  "ini": "S",
+  "status": "online",
+  "cTop": 270,
+  "cH": 540,
+  "botao": "FALAR COM O SUPORTE",
+  "seg": 6.5,
+  "msgs": [
+   [
+    "d",
+    "Não consegui entrar na sala 😕"
+   ],
+   [
+    "e",
+    "A gente te ajuda agora."
+   ],
+   [
+    "e",
+    "Use o e-mail da sua compra e a senha 12345678."
+   ],
+   [
+    "d",
+    "Entrei! 🙌"
+   ]
+  ]
+ },
+ "g-d1-x08": {
+  "cena": "agenda",
+  "titulo": "Separe a sua *folha*",
+  "rotulo": "AO VIVO · DIA 1",
+  "data": "MANHÃ",
+  "cTop": 290,
+  "botao": "ENTRE AGORA",
+  "itens": [
+   [
+    "1",
+    "Dúvidas de um lado"
+   ],
+   [
+    "2",
+    "Insights do outro"
+   ],
+   [
+    "3",
+    "Entre na sala"
+   ]
+  ]
+ },
+ "g-d1-x09": {
+  "cena": "palco",
+  "titulo": "Entre antes do *almoço*",
+  "fundo": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/holding-total-2026-12/pecas/fonte/a1b/palco.png",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02022_t.png",
+  "tag": "AO VIVO AGORA",
+  "sub": "Quem paga por uma holding e como montar do jeito certo",
+  "tagTop": 330,
+  "sTop": 400,
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d1-x10": {
+  "cena": "sala",
+  "titulo": "Últimos minutos da *manhã*",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02053_t.png",
+  "fH": 560,
+  "fB": 20,
+  "botao": "ENTRE AGORA",
+  "seg": 6.5,
+  "chat": [
+   [
+    "Prof. Marcio",
+    "Depois do almoço: sessão extra de dúvidas"
+   ],
+   [
+    "Prof. Marcio",
+    "E as 3 fases de uma holding"
+   ],
+   [
+    "Turma",
+    "Já anotei tudo!"
+   ]
+  ]
+ }
+}

@@ -32,7 +32,9 @@ const css = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;h
 @keyframes digita{from{width:0}to{width:var(--w)}}
 @keyframes cursor{50%{opacity:0}}
 @keyframes rola{from{transform:translateY(0)}to{transform:translateY(var(--y))}}
-@keyframes gira{to{transform:rotate(360deg)}}`;
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes fala{0%,100%{border-color:#2fd07f}50%{border-color:rgba(47,208,127,.25)}}
+@keyframes zoomin{from{transform:scale(1)}to{transform:scale(1.08)}}`;
 // título em palavras que sobem; *palavra* = laranja
 const tit = (t, d = .1, extra = '') => `<div class="h" style="${extra}">` + t.split(' ').map((w, k) => { const c = /^\*.*\*[.,!?:]?$/.test(w) || w.startsWith('*'); return `<span class="w" style="animation-delay:${(d + k * .07).toFixed(2)}s${c ? ';color:' + L : ''}">${w.replace(/\*/g, '')}</span>`; }).join(' ') + '</div>';
 const rod = (d = .4, dir = '18 A 20/12 · AO VIVO') => `<div class="rod" style="opacity:0;animation:fade .6s ${d}s forwards"><span>IMERSÃO ONLINE HOLDING TOTAL</span><span>${dir}</span></div>`;
@@ -42,6 +44,25 @@ const chk = (d, s = 48, cor = V) => `<svg width="${s}" height="${s}" viewBox="0 
 const aovivoTag = (t = 'AO VIVO', cor = RED) => `<span style="display:inline-flex;white-space:nowrap;align-items:center;gap:12px;background:${cor};color:#fff;padding:8px 18px;border-radius:12px;font-size:26px;font-weight:800;letter-spacing:.06em"><span style="width:14px;height:14px;border-radius:50%;background:#fff"></span>${t}</span>`;
 const top0 = p => (p.hTop || 0);
 const cena = {
+  // chamada de vídeo (estilo sala online): orador grande com borda de quem fala, participantes entrando, chat, barra de controles
+  sala: p => { const F = 'file://' + (p.foto || ''); const tiles = p.tiles || ['AM','RC','JS','LP','MF','DB']; const cores = ['#3b6ea8','#8a4fb0','#2f8f6b','#b0563b','#a88a2f','#4f7fb0'];
+    const chat = (p.chat || []).map(([n, t], k) => `<div style="background:#1f2524;border-radius:14px;padding:10px 14px;font-size:21px;opacity:0;animation:subir .45s ${2 + k * .7}s forwards"><b style="color:${L}">${n}</b><br>${t}</div>`).join('');
+    const lado = p.chat ? `<div style="width:300px;background:#151918;border-left:2px solid #2a302e;padding:16px;display:flex;flex-direction:column;gap:12px"><div style="font-size:20px;font-weight:800;color:#8d9693;letter-spacing:.1em">CHAT DA TRANSMISSÃO</div>${chat}</div>`
+      : `<div style="width:300px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px">` + tiles.map((t, k) => `<div style="background:#1c2120;border-radius:14px;display:flex;align-items:center;justify-content:center;opacity:0;animation:pop .4s ${1.6 + k * .35}s forwards"><div style="width:74px;height:74px;border-radius:50%;background:${cores[k % 6]};display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800">${t}</div></div>`).join('') + `</div>`;
+    return tit(p.titulo) + `<div class="card" style="left:60px;right:60px;top:${p.cTop || 290}px;height:${p.cH || 540}px;background:#0e1110;overflow:hidden;display:flex;flex-direction:column;opacity:0;animation:subir .6s .5s forwards">
+      <div style="height:58px;background:#1a1f1e;display:flex;align-items:center;gap:14px;padding:0 20px"><span style="width:14px;height:14px;border-radius:50%;background:#ff5f57"></span><span style="width:14px;height:14px;border-radius:50%;background:#febc2e"></span><span style="width:14px;height:14px;border-radius:50%;background:#28c840"></span><span style="flex:1;text-align:center;font-size:22px;font-weight:700;color:#c9d0cd">Imersão Online Holding Total</span>${aovivoTag('AO VIVO')}</div>
+      <div style="flex:1;display:flex"><div style="flex:1;position:relative;margin:12px;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#3a2a1c,#141716 70%);border:5px solid ${V};animation:fala 1s infinite">
+        <img src="${F}" style="position:absolute;left:50%;top:${p.fT || 14}px;height:${p.fH2 || 700}px;transform:translateX(-50%)">
+        <div style="position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.65);padding:6px 14px;border-radius:10px;font-size:22px;font-weight:700">🎙 Prof. Marcio</div></div>${lado}</div>
+      <div style="height:64px;background:#1a1f1e;display:flex;align-items:center;justify-content:center;gap:34px;font-size:20px;color:#c9d0cd;font-weight:700"><span>🎤 Áudio</span><span>📹 Vídeo</span><span>💬 Chat</span><span>✋ Levantar a mão</span><span style="background:${RED};color:#fff;padding:6px 16px;border-radius:10px">Sair</span></div></div>`
+    + btn(p.botao, p.bDelay || 3) + rod(); },
+  // palco: auditório ao fundo, professor no palco, tag ao vivo
+  palco: p => `<img src="file://${p.fundo}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;animation:zoomin 6s linear forwards">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,21,20,.9) 0,rgba(18,21,20,.2) 45%,rgba(18,21,20,.95) 100%)"></div>
+    <img src="file://${p.foto}" style="position:absolute;right:${p.fR || -60}px;bottom:0;height:${p.fH || 760}px;opacity:0;animation:subir .8s .6s forwards">`
+    + tit(p.titulo, .1, 'right:420px') + `<div style="position:absolute;left:64px;top:${p.tagTop || 420}px;opacity:0;animation:pop .5s 1.4s forwards">${aovivoTag(p.tag || 'AO VIVO AGORA')}</div>`
+    + sub(p.sub, p.sTop || 500, 1.8).replace('right:64px', 'right:440px') + btn(p.botao, 2.6).replace('left:150px;right:150px', 'left:64px;right:480px') + rod(),
+
   // ingresso com picote e carimbo (é amanhã, é hoje, isenção)
   ingresso: p => tit(p.titulo) + sub(p.sub, 64 + (p.hLinhas || 2) * 88 + 34, .8)
     + `<div class="card" style="left:90px;right:90px;top:${p.cTop || 400}px;height:330px;display:flex;overflow:visible;background:linear-gradient(120deg,#262c2a,#1f2423);opacity:0;animation:subir .7s 1s cubic-bezier(.2,.9,.3,1) forwards">
