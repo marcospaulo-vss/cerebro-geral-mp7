@@ -1,6 +1,6 @@
 ---
 tipo: historico
-atualizado: 2026-12-15
+atualizado: 2026-12-18
 ---
 
 # Versões
@@ -31,6 +31,8 @@ Detalhe técnico de cada versão no README do código: `projetos/grupo-participa
 | v16 | 15/12 | **Sem login, por ordem do Marcos (15/12, escolheu "aberto para qualquer um" depois do aviso de risco).** A página entra sozinha com o usuário "Acesso aberto" (administrador, sessão até 2100). Quem tiver o endereço vê tudo e usa as chaves que ligam envio. O token fica em `~/.config/painel/aberto` e entra na página na subida (marcador `%%ABERTO%%`). Para voltar a pedir senha: apagar as linhas `user:acesso-aberto@sistema.local` e a `sess:` dele na tabela de acesso |
 | v17 | 15/12 | Só a Hostinger: página pública do n8n desligada (o fluxo da tela fica desligado e serve de fonte; `sobe_painel.py` e `patch_ativacao.py` não o religam). Endereço novo `mensageria.grupoparticipa.app.br` criado na Hostinger e já com a página; falta o DNS no Cloudflare. `publicar.py` publica nos dois endereços |
 | v18 | 15/12 | **HT34 com menu enxuto (pedido do Marcos):** Visão geral, Ativação, Disparos (Grupo · API · E-mail), Automações (API · E-mail), Agenda, Verba. Disparos lê cada peça da planilha por canal, dia a dia (hoje e próximos abertos, dias passados fechados), com situação, enviados, entregues, lidos/abertos, cliques, custo, motivo e links Copy/Arte/Link, e filtro Todos/Enviados/Agendados/Não saíram. Automações: API = tabela da recuperação e pós-compra (recht) + fluxograma; E-mail = automações do ActiveCampaign. Verba (antes vazia no HT34) mostra verba de mensageria, gasto, agendado, livre, métricas dos envios por canal e cada gasto da API; a aba Métricas saiu. Saíram do menu do HT34: API, E-mail, Grupos, SMS, Ligação, Compradores, Evento, Meteórico, Métricas, Materiais, Pessoas e Atualização (o código ficou; o Seminário não mudou). Script `projetos/grupo-participa/prof-marcio/holding-total-2026-12/painel/patch_menu.py` (+ `menu_tela.js` e `menu_tela.css`) |
+
+| v19 | 18/12 | **HT34: Disparos › Evento por dia (pedido do Marcos).** Primeira sub-aba de Disparos: Véspera, Dia 1, 2 e 3; em cada dia três colunas, API · Grupo · E-mail, um cartão por mensagem com horário, situação (saiu com aceitos, agendada, espera você avisar), a copy inteira e o GIF ou a imagem. Peça agendada vira "saiu" quando passa a hora; a próxima fica em destaque. Dados na chave `evt34` (`painel/sobe_evento.py`, rodar depois de cada envio), tela por `painel/patch_evento.py` (+ `evt_tela.js`, `evt_tela.css`) |
 
 ## Próximos passos
 
