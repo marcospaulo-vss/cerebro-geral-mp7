@@ -1,7 +1,7 @@
 ---
 tipo: sistema
 atualizado: 2026-12-18
-status: construído e DESLIGADO (nada ativo); ligar só depois do teste com 1203 e Arthur
+status: Avisos no Slack NO AR desde 18/12; agendador, nova tentativa e saldo construídos e DESLIGADOS (ligar só depois do teste com 1203 e Arthur)
 ---
 
 # Mensageria 2027 · automações da área 8 (Execução)
@@ -59,9 +59,27 @@ Erros que **não** recebem nova tentativa (regra da Meta, não técnica): ecossi
 2. Ativar os três fluxos no n8n (publicar).
 3. Só então tirar o agendamento de API do Mac (launchd) para os eventos novos.
 
+## Avisos no Slack
+
+Fluxo `[mensageria 2027] Avisos no Slack` (`STlp6b4dveqhBNee`), **ativo desde 18/12/2026**, a cada 5 min. Só lê e posta: não envia nada para lead e não grava nas planilhas. Posta no Slack próprio do Marcos (#mensageria-vigia, `C0CTVPYK5QD`) pela credencial "Slack · Vigia da Mensageria", sempre marcando `<@U0CU2UTK42V>`.
+
+**Leitura (uma rodada serve aos três níveis):** pela credencial "Ponte planilhas", 1 leitura por aba por rodada: HT34 API, GRUPO, E-MAIL e VIGIA (situação dos números do SendFlow) e SEM-07 GRUPO, ou seja 5 leituras a cada 5 min. Também lê `msg_alertas` com `enviado=false`. A lista de projetos fica no nó "Pedidos de leitura" (cópia de `automacao/vigia-envios/projetos.json`): projeto novo entra lá. O fluxo usa o que o vigia já gravou nas planilhas (STATUS, ENVIADOS, CUSTO (R$), ID NA FERRAMENTA, VIGIA), então não consulta SendFlow, Infobip nem AC.
+
+| Nível | Quando posta | O que entra |
+|---|---|---|
+| 🔴 Alerta | na rodada em que aparece | linha que virou NÃO ENVIADO ou ENVIADO EM PARTE (últimos 3 dias); linha AGENDADO/PROGRAMADO mais de 15 min depois da hora (até 24 h) e sem `ID NA FERRAMENTA`; template MARKETING (coluna VIGIA diz "template MARKETING"); número do SendFlow que mudou de CONECTADO para desconectado/banido (e quando volta); erro de leitura da Ponte (no máximo 1 a cada 2 h); linhas de `msg_alertas` (depois de postar, marca `enviado=true`). Tudo numa mensagem só por rodada, até 10 linhas |
+| 🟢 Resumo | uma vez por meia hora, só se houve linha nova em ENVIADO | por projeto: quantos envios, por canal, pessoas (ENVIADOS), custo (CUSTO (R$)) e, se a aba tiver coluna AUTOR/RESPONSÁVEL/ENVIADO POR, quem enviou. A linha entra no resumo 10 min depois de virar ENVIADO, para dar tempo de o vigia gravar os números |
+| 📊 Fechamento | primeira rodada depois das 21h (Brasília) | por projeto: envios do dia por canal, pessoas, custo do dia, agendados que não saíram, não enviados, ainda agendados; total e alertas do dia |
+
+**Não repete:** cada alerta tem uma chave (aba, data, hora, peça, público e status) guardada no staticData do fluxo por 10 dias. Na primeira rodada de produção ele só memoriza o que já estava aberto (11 alertas antigos em 18/12) e não posta nada. Execução manual (teste) não grava estado e posta uma única mensagem marcada 🧪 TESTE.
+
+**Limites:** o resumo e o fechamento dependem do vigia (`hQ4PQP5N82xVDPCU`) ter gravado a linha: se o vigia parar, o aviso de "vigia parado" continua sendo o da aba VIGIA. Ainda não há coluna de autor nas planilhas, então "quem enviou" só aparece quando essa coluna existir. Envio feito fora da planilha (sem linha) não é visto por este fluxo.
+
+**Como desligar:** no n8n, abrir o fluxo e despublicar (Unpublish), ou pela API `POST /workflows/STlp6b4dveqhBNee/deactivate`. Para zerar a memória (voltar a fazer a rodada silenciosa), apagar o staticData do fluxo.
+
 ## O que falta
 
-- **Slack:** o n8n não tem credencial do Slack. Criar um app/bot do Slack com `chat:write`, pôr no #mensageria-vigia (C0CUUSUR1R6) e um fluxo que lê `msg_alertas` (`enviado=false`), posta marcando o Marcos (`<@U0AQ795523X>`) e marca `enviado=true`. Mesmo canal para o resumo de envios do vigia.
+- **Slack:** feito em 18/12 (ver Avisos no Slack). Falta: alerta de envio sem linha na planilha e cota do AC acima de 80%; coluna de autor nas planilhas.
 - **SAIR do roteador do 7946** (`UqwFBJ6egNldPnZy`, ao vivo no HT34): depois do evento, acrescentar um nó que grava em `msg_descadastro` quando a resposta for SAIR. Também levar os descadastros já existentes (AC, Unnichat, planilhas) para a tabela.
 - **Janela de 24 h:** o mesmo roteador grava em `msg_janela24h` (telefone, remetente, ultima_msg) a cada mensagem recebida; depois, mensagem de sessão (texto livre) no lugar do template para esses números.
 - **Live chat da Infobip:** não construído (projeto à parte, área 9.6).

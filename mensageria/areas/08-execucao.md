@@ -18,7 +18,7 @@ Dono: Marcos Paulo. Parte do [[../mapa-das-areas]]. Situação: **regras fechada
 
 Sempre com ordem do Marcos: template em Marketing; oferta e preço; envio que estoure o teto do projeto. Envio em massa não precisa de ordem (decisão de 18/12).
 
-Todo envio feito por qualquer pessoa, em qualquer ferramenta (inclusive fluxo do n8n), é avisado ao Marcos no Slack no canal privado **#mensageria-vigia** (criado em 18/12; o vigia ainda precisa ser ligado a ele).
+Todo envio feito por qualquer pessoa, em qualquer ferramenta (inclusive fluxo do n8n), é avisado ao Marcos no Slack no canal privado **#mensageria-vigia** (criado em 18/12; ligado ao fluxo `[mensageria 2027] Avisos no Slack` em 18/12).
 
 ## Regras
 
@@ -75,7 +75,7 @@ Decidido em 18/12/2026.
 
 Detalhe em [[automacao/mensageria-2027/README]].
 
-1. Ligar o vigia ao #mensageria-vigia e o alerta de saldo: **saldo construído, desligado** (grava em `msg_alertas`); falta o bot do Slack no n8n para postar marcando o Marcos.
+1. Ligar o vigia ao #mensageria-vigia e o alerta de saldo: **feito em 18/12** (`[mensageria 2027] Avisos no Slack`, ativo, posta alerta, resumo de 30 min e fechamento das 21h marcando o Marcos; lê `msg_alertas`). O alerta de saldo continua construído e desligado; quando ligar, cai no Slack sozinho.
 2. Agendamento de API no n8n: **construído, desligado** (`[mensageria 2027] Agendador de API`).
 3. Trava de lotes (1.000, para com mais de 20% de recusa) e de não repetir contato: **construído, desligado** (dentro do agendador).
 4. Conferência da janela de 24 h: **preparada** (conta os números; falta alimentar `msg_janela24h` pelo roteador e o texto de sessão).
