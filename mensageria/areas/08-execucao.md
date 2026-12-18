@@ -73,11 +73,14 @@ Decidido em 18/12/2026.
 
 ## Pendências (construir)
 
-1. Ligar o vigia do n8n ao #mensageria-vigia (todo envio, quem, o quê, quantos, custo; sem linha na planilha em vermelho) e ao alerta de saldo.
-2. Agendamento de API no n8n.
-3. Trava de lotes (1.000, para com mais de 20% de recusa técnica) e de não repetir contato.
-4. Conferência da janela de 24 h antes de cada envio.
-5. Nova tentativa única em 30 min.
-6. Lista de descadastro única para todos os projetos.
-7. Live chat da Infobip.
+Detalhe em [[automacao/mensageria-2027/README]].
+
+1. Ligar o vigia ao #mensageria-vigia e o alerta de saldo: **saldo construído, desligado** (grava em `msg_alertas`); falta o bot do Slack no n8n para postar marcando o Marcos.
+2. Agendamento de API no n8n: **construído, desligado** (`[mensageria 2027] Agendador de API`).
+3. Trava de lotes (1.000, para com mais de 20% de recusa) e de não repetir contato: **construído, desligado** (dentro do agendador).
+4. Conferência da janela de 24 h: **preparada** (conta os números; falta alimentar `msg_janela24h` pelo roteador e o texto de sessão).
+5. Nova tentativa única em 30 min: **construído, desligado** (`[mensageria 2027] Nova tentativa única`).
+6. Lista de descadastro única: **tabela criada** (`msg_descadastro`); falta ligar o SAIR do roteador do 7946 depois do HT34.
+7. Live chat da Infobip: a fazer.
 8. Régua de volume por fase e verba por fase, levantada de 2026 (áreas 1 e 11).
+9. Antes de ativar: teste com o 1203 e o Arthur.
