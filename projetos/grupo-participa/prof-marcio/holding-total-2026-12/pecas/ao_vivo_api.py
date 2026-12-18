@@ -58,6 +58,9 @@ def criar_img():
         r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', corpo)
         print(n, r[0], (r[1].get('status'), r[1].get('category')) if isinstance(r[1], dict) else str(r[1])[:200])
 LOGV = X + 'ao_vivo.jsonl'; DEST = 'https://holdingtotal.obv.io/login'
+def fone_venda(ddd, fone):
+    """[BASE] Vendas Aprovadas: a coluna Telefone já vem com o DDD; só junta o DDD quando o número tem 8 ou 9 dígitos (bug 17/12: DDD+Telefone dava 1111…, número inválido e a mesma pessoa duas vezes)."""
+    f = re.sub(r'\D', '', str(fone)); return f if len(f) >= 10 else re.sub(r'\D', '', str(ddd)) + f
 def todos():
     """Compradores (sem reembolso, inclusive ofertas fora do CONFIG), sócios ativos e compradores do Método Perfeito; um por número."""
     out = {}
@@ -69,7 +72,7 @@ def todos():
     for r in v[1:]:
         r = r + [''] * (len(hv) - len(r))
         if any(r) and r[vi['Status da Transação']] == 'APPROVED' and r[vi['Cancelou?']].upper() != 'SIM':
-            t = tel(str(r[vi['DDD']]) + str(r[vi['Telefone']])); t and out.setdefault(t, {'nome': r[vi['Nome']], 'base': 'comprador'})
+            t = tel(fone_venda(r[vi['DDD']], r[vi['Telefone']])); t and out.setdefault(t, {'nome': r[vi['Nome']], 'base': 'comprador'})
     s_ = ler('Ativação Sócios HT 34!A1:S1000')
     for r in s_[1:]:
         r = r + [''] * (19 - len(r))
@@ -78,7 +81,11 @@ def todos():
     for r in json.loads(o.stdout)['r'][1:]:
         r = r + [''] * (5 - len(r))
         if tel(r[3]): out.setdefault(tel(r[3]), {'nome': r[1], 'base': 'método perfeito'})
-    return [dict(p, tel=t) for t, p in out.items()]
+    res, vis = [], set()   # um por número (últimos 8 dígitos): a mesma pessoa pode vir das duas abas com formatos diferentes
+    for t, p in out.items():
+        if t[-8:] in vis: continue
+        vis.add(t[-8:]); res.append(dict(p, tel=t))
+    return res
 def link(cod):
     SWK = open(os.path.expanduser('~/.config/switchy/api_key')).read().strip(); slug = f'ht34-live-{cod}-ap'
     b = {'link': {'domain': 'o.holdingtotal.com.br', 'id': slug, 'url': DEST, 'title': f'HT34 ao vivo · {cod} (API)', 'tags': ['holding-total-2026-12', 'ao-vivo', 'api']}}

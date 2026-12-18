@@ -65,8 +65,40 @@ def extra():
         vis.add(k); out.append({'tel': t, 'nome': (n or '').strip().split(' ')[0].title() or 'tudo bem'})
     return out
 
+def fone_venda(ddd, fone):
+    """[BASE] Vendas Aprovadas: a coluna Telefone já vem com o DDD; só junta o DDD quando o número tem 8 ou 9 dígitos (bug 17/12: DDD+Telefone dava 1111…, número inválido e a mesma pessoa duas vezes)."""
+    f = re.sub(r'\D', '', str(fone)); return f if len(f) >= 10 else re.sub(r'\D', '', str(ddd)) + f
+def todos_ht():
+    """17/12 ~21h (ordem: 'mande para todo mundo que o grupo foi suspenso, foi criado outro, reforce'): todos os compradores do HT34
+    (sem reembolso, inclusive ofertas fora do CONFIG) e sócios ativos, um por número, sem a equipe. Sem o Método Perfeito (grupo próprio, não caiu)."""
+    eq = json.load(open(os.path.expanduser('~/.config/sendflow/admins-equipe.json')))
+    tm = {x['number'][-8:] for k in eq for x in (eq[k] if isinstance(eq[k], list) else []) if isinstance(x, dict)}
+    out = {}
+    c = ler('Compradores HT 34!A1:S1000'); h = {k.strip(): n for n, k in enumerate(c[0])}
+    for r in c[1:]:
+        r = r + [''] * 30
+        if any(r) and r[h['Pediu reembolso?']].strip().upper() != 'SIM' and tel(r[h['Telefone']]): out.setdefault(tel(r[h['Telefone']]), r[h['Nome']])
+    v = ler('[BASE] Vendas Aprovadas!A1:AH1000'); vi = {k.strip(): n for n, k in enumerate(v[0])}
+    for r in v[1:]:
+        r = r + [''] * 40
+        if any(r) and r[vi['Status da Transação']] == 'APPROVED' and r[vi['Cancelou?']].upper() != 'SIM':
+            t = tel(fone_venda(r[vi['DDD']], r[vi['Telefone']])); t and out.setdefault(t, r[vi['Nome']])
+    for r in ler('Ativação Sócios HT 34!A1:S1000')[1:]:
+        r = r + [''] * 20
+        if any(r) and tel(r[7]) and str(r[13]).strip().upper() in ('SIM', 'NÃO'): out.setdefault(tel(r[7]), r[4])
+    res, vis = [], set()
+    for t, n in out.items():
+        k = t[-8:]
+        if k in tm or k in vis: continue
+        vis.add(k); res.append({'tel': t, 'nome': (n or '').strip().split(' ')[0].title() or 'tudo bem'})
+    return res
+
 a = sys.argv[1:]
 if '--extra' in a: print('extra', len(extra())); 
+if '--todos' in a: print('todos', len(todos_ht()))
+if '--envio-todos' in a:
+    if os.path.exists(X + 'grupo_novo_ht34-grupo-novo-todos.csv'): sys.exit('já enviado: ht34-grupo-novo-todos')
+    enviar(todos_ht(), 'ht34-grupo-novo-todos')
 if '--envio-extra' in a: enviar(extra(), 'ht34-grupo-novo-extra')
 if '--link' in a:
     K = open(os.path.expanduser('~/.config/switchy/api_key')).read().strip()
