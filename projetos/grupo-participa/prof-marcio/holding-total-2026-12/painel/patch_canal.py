@@ -22,6 +22,11 @@ def troca(a, b):
 troca('["COMPRADORES", "Compradores · imersão 18 a 20/12"]]', '["COMPRADORES", "Compradores · imersão 18 a 20/12"], ["VÉSPERA", "Véspera · 17/12"], ["DIA 1", "Dia 1 · 18/12"], ["DIA 2", "Dia 2 · 19/12"], ["DIA 3", "Dia 3 · 20/12"]]')
 troca("if(!sub.disp)sub.disp='evento'", "if(!sub.disp)sub.disp='api'")
 troca("aba=='disp'?seg('disp',[['evento','Evento por dia'],['grupo','Grupo'],['api','API'],['email','E-mail']])", "aba=='disp'?seg('disp',[['api','API'],['grupo','Grupo'],['email','E-mail'],['evento','Dia em colunas']])")
+# "sem conexão": só depois de 2 falhas seguidas de rede, com nova tentativa em 3 s; erro de desenho não vira "sem conexão" (18/12)
+troca(".catch(function(){erro='sem conexão, tentando de novo'})}", ".catch(function(e){if(e instanceof TypeError&&/fetch|network|load/i.test(e.message)||e instanceof SyntaxError){window.FALHA=(window.FALHA||0)+1;if(window.FALHA>1)erro='sem conexão, tentando de novo';setTimeout(busca1,3000)}else if(window.console)console.error(e)})}")
+troca("D=j;CACHE[u0]=j;aplicaOV();erro='';", "D=j;CACHE[u0]=j;aplicaOV();erro='';window.FALHA=0;")
+troca("E(FX?FX.api['api-00-sair'].txt:'')", "E(FX&&FX.api&&FX.api['api-00-sair']?FX.api['api-00-sair'].txt:'')")
+troca("' · final 1864<b>'", "' · final '+(PROJ=='ht34'?'7946':'1864')+'<b>'")
 troca("if(aba=='disp')o+=sub.disp=='evento'?htEvento(G):htDisp(G)", "if(aba=='disp')o+=sub.disp=='evento'?htEvento(G):htCanal(G)")
 sc = [m.group(1) for m in re.finditer(r'<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)</script>', s)]
 with tempfile.TemporaryDirectory() as td:

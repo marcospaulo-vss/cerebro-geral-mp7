@@ -38,3 +38,5 @@ f = urllib.parse.quote(json.dumps({'type': 'and', 'filters': [{'columnName': 'ch
 api('DELETE', f'/data-tables/{tb}/rows/delete?filter={f}')
 api('POST', f'/data-tables/{tb}/rows', {'data': [{'chave': 'evt34', 'valor': json.dumps(j, ensure_ascii=False), 'quando': str(int(time.time() * 1000))}]})
 print('evt34 gravado:', len(j['itens']), 'peças,', len(v) // 1024, 'KB')
+# 18/12: depois do evt34, a mensagem fiel de cada peça (msg34) para o "abrir peça" de Disparos
+subprocess.run(['python3', '-I', os.path.join(D, 'sobe_mensagens.py')], check=False)
