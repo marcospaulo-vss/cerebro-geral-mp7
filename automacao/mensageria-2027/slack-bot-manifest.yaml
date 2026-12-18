@@ -1,0 +1,19 @@
+# Manifest do bot "Vigia da Mensageria" (Slack). Colar em api.slack.com/apps > Create New App > From a manifest.
+display_information:
+  name: Vigia da Mensageria
+  description: Avisos da mensageria (alertas, resumo de envios, fechamento do dia) no #mensageria-vigia
+  background_color: "#1d1d1d"
+features:
+  bot_user:
+    display_name: vigia-mensageria
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - chat:write
+      - groups:read
+      - users:read
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false

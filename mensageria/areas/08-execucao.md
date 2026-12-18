@@ -47,6 +47,16 @@ Autor · data e hora · fase (aquecimento, CPL, replay, recuperação, carrinho�
 
 Padrão por evento (vai para o modelo de régua, área 1.2): grupo de 10 em 10 minutos, pitch no CPL3, APIs durante a live. Envio por comando: teste imediato para o Marcos e envio logo depois; sem objeção dele, sai.
 
+## Avisos no #mensageria-vigia (aprovado 18/12)
+
+Toda mensagem marca o Marcos Paulo (pop-up), postada pelo bot "Vigia da Mensageria" (manifest em automacao/mensageria-2027/slack-bot-manifest.yaml).
+
+| Nível | Quando | Conteúdo |
+|---|---|---|
+| 🔴 Alerta | na hora | envio que não saiu, envio sem linha na planilha, número caiu, template virou Marketing, saldo Infobip < R$ 3 mil, cota do AC > 80% |
+| 🟢 Resumo de envios | a cada 30 min, só se saiu algo | quantos envios, canais, pessoas, custo, quem enviou |
+| 📊 Fechamento do dia | 21h | tudo por projeto, custo e pendências |
+
 ## 8.2 API (Infobip)
 
 Decidido em 18/12/2026.
