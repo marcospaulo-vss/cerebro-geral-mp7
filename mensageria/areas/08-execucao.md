@@ -84,6 +84,61 @@ Decidido em 18/12/2026.
 7. **Não enviar para a base toda:** usar as faixas de [[../entregabilidade-email]] — A quentes (30 dias) recebem tudo; B mornos (31–90) só os principais, 1 por dia; C esfriando (91–180) 1 a 2 por semana; D frios (+180) só a reativação; quem não responde à reativação sai. Bounce sai na hora. (O "90 dias" da proposta virou essas faixas.)
 8. Automações fixas por evento pago (Hotmart → boas-vindas, acesso, pós-compra): dono é o Marcos Paulo.
 
+## 8.4 Grupo (SendFlow): regras em vigor desde 18/12/2026
+
+Sem número novo: tudo com a estrutura que existe hoje. Base: [[../estudo-sendflow]] (diagnóstico completo). A raiz do banimento é **excesso de ações por número**, não falta de número. Estas regras valem sobre a skill `criar-grupo-sendflow` e sobre `criar-grupos-sendflow.md` onde divergirem.
+
+### Mapa dos números (leitura do SendFlow, 18/12 17h20)
+
+| Casa | Número | Situação | Papel |
+|---|---|---|---|
+| Marcio | 6247 | conectado | **emissor** (envia a régua) |
+| Marcio | 6536 | conectado, fora de quase todas as campanhas | **criador** (só cria grupo e configura; não envia régua) |
+| Marcio | 5975 | desconectado, não banido | **reserva**: reconectar por QR depois de 24–48 h parado; 7 dias só como participante antes de voltar |
+| Elaine | 0541 | conectado (emprestado ao HT34 até 20/12, foto do Marcio) | **emissor** da Elaine a partir de 21/12, com a foto dela de volta |
+| Elaine | 6933 | conectado, sem suspensão (notas diziam banido em 16/12) | **criador/reserva** da Elaine, depois de confirmar no aparelho |
+| — | 1832, 1410, 2536, 1223, 3994 | banidos | fora de toda campanha; quando voltarem, 7 dias só participante e entram como reserva; banido 2 vezes não volta a criar nem emitir |
+| Reserva humana | 0511 (Elaine), 9362, 0186 | celulares da equipe, admins pelo convite | envio manual de emergência se o emissor cair na live |
+
+Regra de ouro: **cada número tem um papel só**. O emissor nunca cria grupo nem entra em massa; o criador nunca envia régua. Número de uma casa não vai para campanha da outra (o empréstimo do 0541 termina em 20/12).
+
+### Criação de campanha e grupo
+
+1. **Criação automática sempre desligada.** Feito em 18/12 nas 6 campanhas onde estava ligada (HT34, Congresso THB, Aurum/Platina/Diamante, seminario-2026-12, webinário Segredos, Meteórico 2).
+2. Campanha nasce com: um criador só (o da casa), admins da lista viva configurados **antes**, modo seguro, só admins falam e editam, sem comunidade, nome sem "#".
+3. Tamanho: **450** para inscrito quente e comprador; **350** para público frio. Menos grupos = menos criações.
+4. Grupo nasce **dias antes do evento**, com 1 participante (o criador), religando a criação só pelo tempo de nascer um grupo e desligando em seguida.
+5. No máximo **2 criações por criador por dia, com 2 h entre elas**. **Nunca nas 48 h antes da live, nem durante.**
+6. Folga planejada pela previsão: grupos = inscritos previstos ÷ limite + 1, todos criados antes.
+7. Depois de qualquer alteração de campanha: conferir as ações da campanha e cancelar troca de link ou rebaixamento que ninguém pediu.
+8. Cada número fica só nas campanhas do **evento ativo da própria casa**. Ao fim do evento, tirar os números e arquivar (uma campanha por vez, 60 s entre alterações).
+
+### Durante o evento
+
+9. Só o **emissor** e o **criador** entram nos grupos do evento, não todas as contas.
+10. Entrada em grupos: no máximo **60 por número por dia**, em levas de 15 com 20 min entre levas.
+11. Trocar o nome do grupo no máximo **2 vezes por dia**. Marcar todos no máximo **3 vezes por dia** (é hoje, começou, oferta/encerramento).
+12. Envio sempre por **uma conta**, nunca "todas as contas"; antes, conferir que ela está conectada e sem suspensão.
+13. No **primeiro** sinal de limite do WhatsApp no dia (429/428), o número para até o dia seguinte e as ações vão para o outro número da casa.
+14. Nunca "retomar" ação agendada: cancelar e recriar.
+15. "Está começando" e link da sala saem **também** pela API (Utilidade); o grupo é reforço, não ponto único de falha.
+16. Todo link de grupo divulgado é link curto do Switchy (troca de destino em minutos se o grupo cair).
+
+### Consultas à API
+
+17. Consulta só quando a ação pede: no máximo 1 a cada 5 s, nunca em laço; o vigia é o único que consulta em rotina. Em bloqueio da chave, todos param e o aviso vai para o #mensageria-vigia.
+
+### Número caiu no meio do evento (10 minutos)
+
+18. Confirmar pelo alerta → cancelar as ações futuras do número caído → recriar no outro número da casa (teste no Contingência) → planilha (NÃO ENVIADO no caído, linha nova no substituto) → aviso no #mensageria-vigia. Sem número na casa: reserva humana envia pelo celular. O número caído fica 24–48 h parado, sem reconectar várias vezes.
+
+### A fazer (com data)
+
+- **21/12:** foto da Elaine de volta no 0541; tirar 0541 das campanhas do Marcio e 6247/6536 das da Elaine; tirar os banidos de todas as campanhas; trocar o criador do HT34 (1832 banido).
+- **21/12:** confirmar o 6933 no aparelho; reconectar o 5975 por QR.
+- **Antes de 15/01:** admins na campanha do Congresso THB (hoje zero), feito com os números que já estão nos 2 grupos.
+- **Recesso:** travas do vigia para grupo (conta caída com agendado, campanha com criação ligada ou sem admin, casa com menos de 2 números, teto diário por número).
+
 ## Pendências (construir)
 
 Detalhe em [[automacao/mensageria-2027/README]].

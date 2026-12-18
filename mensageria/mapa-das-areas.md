@@ -70,5 +70,5 @@ Toda regra, ferramenta e número é separado por casa:
 
 | Área | Situação |
 |---|---|
-| 8 Execução | em definição (rodada 1 em 18/12), ver areas/08-execucao.md |
+| 8 Execução | 8.1, 8.2, 8.3 e 8.4 (grupo) decididas em 18/12; faltam 8.5 ligação, 8.6 ao vivo e 8.7; ver areas/08-execucao.md |
 | demais | a começar |

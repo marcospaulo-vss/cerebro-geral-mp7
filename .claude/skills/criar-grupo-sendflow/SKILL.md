@@ -5,6 +5,8 @@ description: Cria campanha e grupos de WhatsApp no SendFlow no padrão fixo do M
 
 # Criar grupo no SendFlow (padrão fixo)
 
+> **REGRAS EM VIGOR DESDE 18/12/2026 (valem sobre tudo abaixo):** `mensageria/areas/08-execucao.md`, seção 8.4. Resumo: criação automática **sempre desligada** (`disabledGroupSpawn: true`), religada só para nascer um grupo; um criador por casa (Marcio 6536, Elaine 6933 a confirmar), emissor separado (Marcio 6247, Elaine 0541); no máximo 2 criações por criador por dia com 2 h entre elas, nunca nas 48 h antes da live; 450 quente / 350 frio; cada número só nas campanhas do evento ativo da própria casa; a lista de 9 admins fixos abaixo está desatualizada: usar a lista viva (`list-accounts`).
+
 Processo definido pelo Marcos Paulo em 11/11/2026: "sempre quando eu pedir para você criar um grupo, vai ser nesse modus operandi". O objetivo é não dar problema: nada de banimento, nada de grupo fora da campanha, nada de grupo sem os nossos admins.
 
 ## 1. Pedir só o que é dele
