@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Régua do evento HT34</title>
+<meta name="claude:search" content="Painel da mensageria dos três dias de uma imersão online: uma aba por dia e, em cada dia, três colunas (API, grupo e e-mail) com cada mensagem, a arte, a copy completa e se já saiu, está agendada ou espera aviso.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121514;--ink:#f3ece4;--mu:#a39a90;--o:#ff7a1a;--card:#1d2221;--line:#2c3331}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.top{position:sticky;top:0;z-index:5;background:rgba(18,21,20,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:14px max(3vw,14px) 0}
+h1{margin:0;font-size:clamp(20px,2.6vw,28px);font-weight:800}h1 em{font-style:normal;color:var(--o)}
+.sub{margin:2px 0 10px;color:var(--mu);font-size:13px}
+.abas{display:flex;gap:6px;overflow-x:auto}
+.abas button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;color:var(--mu);font:700 16px Montserrat;padding:8px 16px 10px;cursor:pointer;text-align:left}
+.abas button small{display:block;font-weight:500;font-size:12px}
+.abas button[aria-selected=true]{color:var(--ink);border-color:var(--o)}
+.dia{padding:16px max(3vw,14px) 60px}
+.res{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.res span{background:var(--card);border-radius:30px;padding:6px 14px;font-size:13px;color:var(--mu)}.res b{color:var(--ink);font-size:16px;margin-right:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}}
+.col h3{margin:0 0 10px;font-size:15px;display:flex;justify-content:space-between;align-items:center;border-top:4px solid var(--k);padding-top:10px}
+.col h3 span{background:var(--card);border-radius:20px;padding:0 10px;font-size:13px;color:var(--mu)}
+.c{background:var(--card);border-radius:12px;padding:12px 14px;margin-bottom:10px;border:1px solid transparent}
+.c header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hr{font-size:18px;color:var(--o)}
+.c h4{margin:6px 0 2px;font-size:15px;line-height:1.35}.q{margin:0;color:var(--mu);font-size:12.5px}
+.c.acao{padding:9px 14px}.c.acao h4{font-size:13.5px;font-weight:500}
+.c.feito{opacity:.72}.c.feito:hover{opacity:1}
+.c.prox{border-color:var(--o);box-shadow:0 0 0 3px rgba(255,122,26,.15)}
+.c.vazio{background:none;border:1px dashed var(--line)}
+.p{font-size:12px;font-weight:700;border-radius:20px;padding:2px 10px;white-space:nowrap}
+.p.ok{background:#1f3a2b;color:#8fe3b6}.p.ag{background:#20304a;color:#a9c7ff}.p.cmd{background:#4a1d1a;color:#ffb3ad}.p.no{background:#3a3320;color:#ffd98a}.p.px{background:var(--o);color:#1a0d02}
+details{margin-top:8px}summary{cursor:pointer;color:var(--o);font-weight:700;font-size:13px}
+.lb{margin:10px 0 6px;font-size:12px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.m{display:grid;gap:10px}.m img,.m video{width:100%;max-width:340px;border-radius:10px;display:block;background:#000}
+pre{white-space:pre-wrap;font:13.5px/1.5 Montserrat,sans-serif;background:#151918;padding:12px;border-radius:8px;margin:0}
+</style></head><body>
+<div class="top"><h1>Régua do evento <em>HT34</em></h1>
+<p class="sub">Imersão Online Holding Total · 18 a 20/12 · atualizado em %%AGORA%% · a etiqueta de cada mensagem muda sozinha para "saiu" quando passa a hora</p>
+<nav class="abas" role="tablist">%%ABAS%%</nav></div>
+%%SECS%%
+<script>
+const fmt=t=>new Date(t*1000).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',timeZone:'America/Sao_Paulo'});
+function marca(){const now=Date.now()/1000;let prox=null;
+ document.querySelectorAll('.c[data-ts]').forEach(c=>{const t=+c.dataset.ts,k=c.dataset.k,p=c.querySelector('.p');c.classList.remove('prox');
+  if(k==='ag'&&t<=now){p.className='p ok';p.textContent='✓ saiu '+fmt(t)}
+  const feito=p.classList.contains('ok');c.classList.toggle('feito',feito);
+  if(!feito&&k!=='no'&&t>now-1800&&(!prox||t<+prox.dataset.ts))prox=c});
+ if(prox){prox.classList.add('prox');if(prox.dataset.k==='ag'){const p=prox.querySelector('.p');p.className='p px';p.textContent='próxima'}}
+ document.querySelectorAll('.dia').forEach(s=>{const cs=[...s.querySelectorAll('.c[data-ts]')];
+  const n=q=>cs.filter(c=>c.querySelector('.p').matches(q)).length;
+  s.querySelector('.res').innerHTML=`<span><b>${n('.ok')}</b>saíram</span><span><b>${n('.ag,.px')}</b>agendadas</span><span><b>${n('.cmd')}</b>esperam você avisar</span>`})}
+const abas=[...document.querySelectorAll('.abas button')];
+function abre(d){abas.forEach(b=>b.setAttribute('aria-selected',b.dataset.d===d));document.querySelectorAll('.dia').forEach(s=>s.hidden=s.dataset.id!=='d'+d.slice(0,2));history.replaceState(null,'','#d'+d.slice(0,2))}
+abas.forEach(b=>b.onclick=()=>abre(b.dataset.d));
+const hj=new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',timeZone:'America/Sao_Paulo'});
+const h=location.hash.slice(2);abre(abas.find(b=>b.dataset.d.slice(0,2)===h)?.dataset.d||abas.find(b=>b.dataset.d===hj)?.dataset.d||'18/12');
+document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('video[data-src]').forEach(v=>{v.src=v.dataset.src;v.removeAttribute('data-src');v.play().catch(()=>{})})}));
+marca();setInterval(marca,30000);
+</script></body></html>
