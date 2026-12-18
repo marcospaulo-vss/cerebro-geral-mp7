@@ -15,6 +15,7 @@ T = {
  'ht34_live_andamento_u2': 'Aviso de acesso ao Holding Total: a transmissão segue em andamento e o seu acesso continua ativo na área de participantes, com o e-mail da sua compra.',
  'ht34_live_retorno_u1': 'Atualização da sua inscrição no Holding Total: a transmissão de hoje foi retomada depois do intervalo. O seu acesso continua liberado na área de participantes.',
  'ht34_live_retorno_u2': 'Aviso de acesso ao Holding Total: a transmissão voltou depois da pausa e o seu acesso continua ativo na área de participantes.',
+ 'ht34_live_pausa_u1': 'Atualização da sua inscrição no Holding Total: a transmissão de hoje está em pausa de 1 hora para o almoço. Na volta, tem sessão de dúvidas ao vivo, e o seu acesso continua liberado na área de participantes.',
  'ht34_live_amanha_u1': 'Aviso da sua inscrição no Holding Total: o próximo dia da transmissão é amanhã, às 10h, horário de Brasília. O acesso é pela área de participantes, com o e-mail da sua compra.',
  'ht34_live_amanha_u2': 'Aviso de acesso ao Holding Total: a transmissão continua amanhã, às 10h, horário de Brasília, na área de participantes. Use o e-mail da sua compra para entrar.',
 }
@@ -36,6 +37,7 @@ T_IMG = {
  'ht34_live_comecou_img1': 'Aviso da sua inscrição na Imersão Online Holding Total: a transmissão de hoje começou e o seu acesso está liberado na área de participantes. Entre com o e-mail da sua compra. No primeiro acesso, a senha é 12345678.',
  'ht34_live_andamento_img1': 'Atualização da sua inscrição na Imersão Online Holding Total: a transmissão de hoje está em andamento e o seu acesso continua liberado na área de participantes, com o e-mail da sua compra. No primeiro acesso, a senha é 12345678.',
  'ht34_live_retorno_img1': 'Atualização da sua inscrição na Imersão Online Holding Total: a transmissão de hoje foi retomada depois do intervalo, com sessão de dúvidas. O seu acesso continua liberado na área de participantes, com o e-mail da sua compra.',
+ 'ht34_live_pausa_img1': 'Atualização da sua inscrição na Imersão Online Holding Total: a transmissão de hoje está em pausa de 1 hora para o almoço. Na volta, tem sessão de dúvidas ao vivo, e o seu acesso continua liberado na área de participantes, com o e-mail da sua compra.',  # 18/12 12h12, pedido dele
  'ht34_live_amanha_img1': 'Aviso da sua inscrição na Imersão Online Holding Total: o próximo dia da transmissão é amanhã, às 10h, horário de Brasília, com sessão de dúvidas antes. O acesso é pela área de participantes, com o e-mail da sua compra.',
 }
 IMGJ = X + 'api_img.json'
