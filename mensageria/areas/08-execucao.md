@@ -5,7 +5,7 @@ atualizado: 2026-12-18
 
 # Área 8 · Execução dos disparos
 
-Dono: Marcos Paulo. Parte do [[../mapa-das-areas]]. Situação: **regras fechadas** em 18/12/2026 (rodadas 1 e 2); falta só aprovar a proposta de lotes e o canal do Slack.
+Dono: Marcos Paulo. Parte do [[../mapa-das-areas]]. Situação: **regras fechadas** em 18/12/2026 (rodadas 1 a 3). Falta construir (ver Pendências).
 
 ## Quem envia
 
@@ -18,7 +18,7 @@ Dono: Marcos Paulo. Parte do [[../mapa-das-areas]]. Situação: **regras fechada
 
 Sempre com ordem do Marcos: template em Marketing; oferta e preço; envio que estoure o teto do projeto. Envio em massa não precisa de ordem (decisão de 18/12).
 
-Todo envio feito por qualquer pessoa, em qualquer ferramenta (inclusive fluxo do n8n), é avisado ao Marcos no Slack (canal privado de mensageria, proposta).
+Todo envio feito por qualquer pessoa, em qualquer ferramenta (inclusive fluxo do n8n), é avisado ao Marcos no Slack no canal privado **#mensageria-vigia** (criado em 18/12; o vigia ainda precisa ser ligado a ele).
 
 ## Regras
 
@@ -30,7 +30,7 @@ Todo envio feito por qualquer pessoa, em qualquer ferramenta (inclusive fluxo do
 6. Horário nunca redondo: minuto múltiplo de 3 ou de 7, alternando como teste A/B; registrar qual foi usado e comparar o desempenho. Qualquer hora do dia é permitida.
 7. Custo estimado dentro do teto do projeto; custo real gravado quando sair.
 8. Linha na planilha do evento antes de sair.
-9. Acima de 5 mil pessoas: lotes de 1.000 em sequência, sem esperar conferência. Proposta: só para sozinho se o primeiro lote tiver mais de 20% de recusa técnica (caso de 18/11, 9.226 recusados por parâmetro do template).
+9. Acima de 5 mil pessoas: lotes de 1.000 em sequência, sem esperar conferência. Aprovado em 18/12: só para sozinho se o primeiro lote tiver mais de 20% de recusa técnica (caso de 18/11, 9.226 recusados por parâmetro do template).
 10. Ninguém recebe a mesma peça duas vezes.
 11. Qualquer item falhou: **bloqueia, não envia**.
 
@@ -47,8 +47,27 @@ Autor · data e hora · fase (aquecimento, CPL, replay, recuperação, carrinho�
 
 Padrão por evento (vai para o modelo de régua, área 1.2): grupo de 10 em 10 minutos, pitch no CPL3, APIs durante a live. Envio por comando: teste imediato para o Marcos e envio logo depois; sem objeção dele, sai.
 
-## Pendências
+## 8.2 API (Infobip)
 
-1. Aprovar a proposta de lotes (regra 9).
-2. Criar o canal privado do Slack para os avisos de envio e ligar o vigia a ele.
-3. Régua de volume por fase (aquecimento, CPLs, replay, repique, recuperação, carrinho) e verba por fase, levantada dos eventos de 2026 (áreas 1 e 11).
+Decidido em 18/12/2026.
+
+1. **Números por casa**, sem misturar: Prof. Marcio e Dra. Elaine (cerca de 2 cada na Infobip; o Patrimônio Brasil usa os da Elaine). Diamante (ALP e outros) tem configuração, API e conectores à parte. Inventário exato: área 6.
+2. **Agendamento no n8n** (servidor), não no Mac: se o Mac cair, o envio sai.
+3. **Nome do template:** `<tag do evento>_<fase>_u1` (u2, u3 nas variantes). Fase: aquecimento, cpl1, cpl2, cpl3, replay, recuperacao, carrinho… Sem tema nem nome da peça.
+4. **Botão:** link direto para uma ação só. Botão de resposta ("Ver detalhes") só quando houver um fluxo depois.
+5. **Janela de 24 h obrigatória:** quem falou com o número nas últimas 24 h recebe mensagem normal, não template.
+6. **Falha técnica:** uma nova tentativa só para quem não recebeu, 30 min depois. Quem recebeu nunca recebe de novo.
+7. **Saldo:** o vigia avisa no #mensageria-vigia quando a Infobip ficar abaixo de R$ 3 mil, com o pedido de recarga pronto (valor pela verba dos próximos eventos).
+8. **SAIR:** quem pede para sair sai de **todas** as listas, de todos os projetos.
+9. Desejo: um live chat para ver e responder as conversas da Infobip (hoje não há).
+
+## Pendências (construir)
+
+1. Ligar o vigia do n8n ao #mensageria-vigia (todo envio, quem, o quê, quantos, custo; sem linha na planilha em vermelho) e ao alerta de saldo.
+2. Agendamento de API no n8n.
+3. Trava de lotes (1.000, para com mais de 20% de recusa técnica) e de não repetir contato.
+4. Conferência da janela de 24 h antes de cada envio.
+5. Nova tentativa única em 30 min.
+6. Lista de descadastro única para todos os projetos.
+7. Live chat da Infobip.
+8. Régua de volume por fase e verba por fase, levantada de 2026 (áreas 1 e 11).

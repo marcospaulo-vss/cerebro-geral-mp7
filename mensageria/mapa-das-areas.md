@@ -19,6 +19,16 @@ Cada folha da árvore, quando trabalhada, ganha a mesma ficha:
 | Riscos | o que já deu errado e como evitar |
 | Por marca | diferenças Prof. Marcio, Dra. Elaine/PB, Método Perfeito, Diamante/ALP, THB |
 
+## Três casas
+
+Toda regra, ferramenta e número é separado por casa:
+
+| Casa | Inclui | Na prática |
+|---|---|---|
+| Prof. Marcio | HT, ATM, Acelera, lives, webinários, THB, Método Perfeito | 5 números no SendFlow, ~2 na Infobip, e-mail contato@ no AC |
+| Dra. Elaine | Seminário, ATM Elaine, Patrimônio Brasil (usa a foto do PB nos números dela) | 5 números no SendFlow, ~2 na Infobip, e-mail apoio@ no AC |
+| Diamante | ALP (Alessandro Lima Pires) e os demais Diamantes; o Marcos assume em 2027 | configuração, API e conectores à parte, mesmo quando a ferramenta é a mesma |
+
 ## Árvore
 
 1. **Planejamento**
