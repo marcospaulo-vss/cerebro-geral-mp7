@@ -71,6 +71,19 @@ Decidido em 18/12/2026.
 8. **SAIR:** quem pede para sair sai de **todas** as listas, de todos os projetos.
 9. Desejo: um live chat para ver e responder as conversas da Infobip (hoje não há).
 
+## 8.3 E-mail (ActiveCampaign)
+
+Decidido em 18/12/2026.
+
+1. Marcio e Elaine na mesma conta do AC, remetentes contato@ (Marcio) e apoio@ (Elaine); Diamante em conta própria.
+2. Nome do remetente: "Prof. Marcio", "Dra. Elaine"; Diamante, o nome de cada especialista.
+3. **Cota: 1 milhão de envios por ciclo, 500 mil para o Marcio e 500 mil para a Elaine**, dividida por projeto na planilha central (pode mudar). Vigiar sempre: alerta no #mensageria-vigia a 80% de cada casa.
+4. Lista = tag do evento; tags padrão inscrito, comprador, presente, nao-presente, mql, sair; comprador sai das réguas de venda na hora.
+5. Visual **variado por evento**, com identidade visual do evento e **botão bem chamativo**.
+6. Teste de assunto em **10% da lista** (2 assuntos; o vencedor vai para o resto).
+7. **Não enviar para a base toda:** usar as faixas de [[../entregabilidade-email]] — A quentes (30 dias) recebem tudo; B mornos (31–90) só os principais, 1 por dia; C esfriando (91–180) 1 a 2 por semana; D frios (+180) só a reativação; quem não responde à reativação sai. Bounce sai na hora. (O "90 dias" da proposta virou essas faixas.)
+8. Automações fixas por evento pago (Hotmart → boas-vindas, acesso, pós-compra): ok, dono a confirmar.
+
 ## Pendências (construir)
 
 Detalhe em [[automacao/mensageria-2027/README]].
@@ -85,3 +98,4 @@ Detalhe em [[automacao/mensageria-2027/README]].
 8. Régua de volume por fase e verba por fase, levantada de 2026 (áreas 1 e 11).
 9. Antes de ativar: teste com o 1203 e o Arthur.
 9. Comando pelo Slack: escrever no #mensageria-vigia e o pedido chegar sozinho (Slack → n8n → sessão do Claude), respondendo no canal; mesmas regras de ordem e teste. Antes disso: escopo groups:history no app para leitura sob pedido ("lê o vigia").
+10. E-mail: criar as 4 faixas como segmentos no AC, ligar o Postmaster Tools e o alerta de cota por casa (plano em mensageria/entregabilidade-email.md, em stand-by desde 15/12).
