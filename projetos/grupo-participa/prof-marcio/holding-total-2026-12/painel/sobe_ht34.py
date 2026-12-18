@@ -142,6 +142,7 @@ LENTA = open(SEM + '/coleta_lenta.js').read()
 assert LENTA.count('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d') == 1 and LENTA.count('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)') == 1, 'coleta_lenta.js mudou: rever as etapas'
 LENTA = LENTA.replace('CPL \\d|RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d', ETAPAS).replace('(RECUPERAÇÃO|AQUECIMENTO(?: \\d)?|CAPTAÇÃO|FALTAM \\d)', '(' + ETAPAS + ')')
 LENTA = LENTA.replace("['API', 'E-MAIL', 'GRUPO', 'LIGAÇÃO', 'SMS']", "['API', 'E-MAIL', 'GRUPO']")
+import patch_coleta_dias; LENTA = LENTA.replace(patch_coleta_dias.A, patch_coleta_dias.A + patch_coleta_dias.NORM, 1)  # seções DIA n · AO VIVO, PRÉ-EVENTO etc. (18/12)
 ENR = r'''// HT34 (15/12): campos do vigia e do casamento em cada peça: motivo de NÃO ENVIADO, ID na ferramenta, custo estimado e real, sinal do vigia
 try { const P = __r.find(x => x.json.chave === 'planilha'); if (P) { const v = JSON.parse(P.json.valor), C = { GRUPO: [30, 31, 32, 33], API: [21, 22, 23, 24], 'E-MAIL': [28, 29, 30, 31] }, R = {};
   const nm = (x) => { let t = String(x ?? '').replace(/[^\d,.-]/g, ''); if (!t) return ''; t = /,\d{1,2}$/.test(t) ? t.replace(/\./g, '').replace(',', '.') : t.replace(/[.,](?=\d{3}(\D|$))/g, '').replace(',', '.'); return Number(t) || 0; };
