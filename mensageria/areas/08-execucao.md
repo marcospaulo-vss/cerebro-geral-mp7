@@ -49,7 +49,7 @@ Padrão por evento (vai para o modelo de régua, área 1.2): grupo de 10 em 10 m
 
 ## Avisos no #mensageria-vigia (aprovado 18/12)
 
-Toda mensagem marca o Marcos Paulo (pop-up), postada pelo app do Slack **"Mensageria Marcos Paulo"** (era o app "aninha", reaproveitado em 18/12 porque o Slack gratuito tem limite de 10 apps). Não apagar o app nem gerar token novo sem avisar o Marcos: os avisos do vigia param. Credencial no n8n: "Slack · Vigia da Mensageria".
+Toda mensagem marca o Marcos Paulo (pop-up), postada pelo app **"Mensageria Marcos Paulo"** (bot @mensageria-marcos-paulo) no **Slack próprio dele** (workspace "Marcos Paulo", marcos-paulo-mundo.slack.com), canal privado #mensageria-vigia; criado em 18/12 porque o Slack da empresa (gratuito) bateu o limite de 10 apps. Marcação: usuário U0CU2UTK42V. Credencial no n8n: "Slack · Vigia da Mensageria" (yaOOXZPn5K24eClH). O canal #mensageria-vigia criado no Slack da empresa ficou sem uso.
 
 | Nível | Quando | Conteúdo |
 |---|---|---|
