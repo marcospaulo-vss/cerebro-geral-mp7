@@ -84,3 +84,4 @@ Detalhe em [[automacao/mensageria-2027/README]].
 7. Live chat da Infobip: a fazer.
 8. Régua de volume por fase e verba por fase, levantada de 2026 (áreas 1 e 11).
 9. Antes de ativar: teste com o 1203 e o Arthur.
+9. Comando pelo Slack: escrever no #mensageria-vigia e o pedido chegar sozinho (Slack → n8n → sessão do Claude), respondendo no canal; mesmas regras de ordem e teste. Antes disso: escopo groups:history no app para leitura sob pedido ("lê o vigia").
