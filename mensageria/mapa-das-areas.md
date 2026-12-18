@@ -60,4 +60,5 @@ Cada folha da árvore, quando trabalhada, ganha a mesma ficha:
 
 | Área | Situação |
 |---|---|
-| todas | a começar |
+| 8 Execução | em definição (rodada 1 em 18/12), ver areas/08-execucao.md |
+| demais | a começar |
