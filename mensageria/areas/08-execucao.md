@@ -82,7 +82,7 @@ Decidido em 18/12/2026.
 5. Visual **variado por evento**, com identidade visual do evento e **botão bem chamativo**.
 6. Teste de assunto em **10% da lista** (2 assuntos; o vencedor vai para o resto).
 7. **Não enviar para a base toda:** usar as faixas de [[../entregabilidade-email]] — A quentes (30 dias) recebem tudo; B mornos (31–90) só os principais, 1 por dia; C esfriando (91–180) 1 a 2 por semana; D frios (+180) só a reativação; quem não responde à reativação sai. Bounce sai na hora. (O "90 dias" da proposta virou essas faixas.)
-8. Automações fixas por evento pago (Hotmart → boas-vindas, acesso, pós-compra): ok, dono a confirmar.
+8. Automações fixas por evento pago (Hotmart → boas-vindas, acesso, pós-compra): dono é o Marcos Paulo.
 
 ## Pendências (construir)
 
