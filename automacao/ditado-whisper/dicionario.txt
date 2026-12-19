@@ -373,3 +373,6 @@ planilho => planilha
 flexograma => fluxograma
 flujo => fluxo
 mensaje => mensagem
+Ramespon => Hammerspoon
+no Nichat => no Unnichat
+do Nichat => do Unnichat
