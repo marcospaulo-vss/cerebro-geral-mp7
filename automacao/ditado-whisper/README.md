@@ -1,6 +1,6 @@
 ---
 tipo: automacao
-atualizado: 2026-11-06
+atualizado: 2026-12-18
 ---
 
 # Ditado local com Whisper
@@ -25,6 +25,19 @@ Um indicador pequeno no canto inferior direito de cada monitor, por cima de qual
 O Hammerspoon fica sem ícone no Dock: é o que permite o indicador aparecer sobre apps em tela cheia. As opções dele continuam no ícone do martelo, na barra do Mac.
 
 O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último ditado (também em ⌃⌥V), transcrever de novo o último áudio, copiar um ditado recente, abrir o histórico, editar dicionário e atalhos.
+
+## Mudanças de 18/12/2026
+
+- **Gravador:** o `sox` grava o microfone. O `ffmpeg` perdia 10,6% do áudio, em pedacinhos espalhados; no mesmo teste o `sox` perdeu 0%. Se o `sox` falhar, o `ffmpeg` volta sozinho. O log mostra "audio X s em Y s de relogio": os dois números devem bater.
+- **Quando falar:** o microfone leva cerca de 0,5 s para abrir. Fale quando aparecer "Fale" e tocar o som curto (`AVISO_SOM`). Depois de soltar, ele grava mais 0,25 s (`CAUDA`).
+- **Trechos de 30 s** (antes 15 s), unidos por `emendar.lua`, que tira o ponto falso da emenda.
+- **Nomes:** depois do dicionário, `aproximado.lua` corrige variantes novas de SendFlow, Holding Total, ClickUp e outros. Nome novo pede uma linha `ancora(...)` no arquivo.
+- **Só com o Claude:** regra que começa com `orca:` no dicionário, e "Cláudio" virando "Claude", só valem no Orca, no Claude e no Terminal.
+- **Outro idioma:** `idioma.lua` percebe e refaz o trecho uma vez no Whisper em português (cerca de 5 s, no máximo 12 s).
+- **Áudios por 7 dias:** `audios.lua` guarda cada ditado em `~/Library/Application Support/ditado/audios/`, com a data e a hora da linha do histórico, só neste Mac e até 500 MB. Ligar, desligar e apagar tudo: menu 🎙. Ditado cancelado e comando de voz não são guardados.
+- **Revisão semanal:** `revisar.py` (sem rede) gera `revisao.md` com as correções prováveis. Para ignorar uma palavra: `~/Documents/ditado-historico/revisao-ignorar.txt`.
+- **Depois de mexer no dicionário:** `python3 teste_regras.py` acusa regra que atrapalha outra (tire antes o prefixo `orca: `).
+- **Testado e descartado:** Nemotron em pt-BR (74 a 79 palavras erradas de 144, contra 44 do Parakeet) e filtros de áudio. As gravações do teste foram feitas com o `ffmpeg`, então vale refazer com gravações novas.
 
 ## Dicionário e atalhos de voz
 
@@ -52,7 +65,7 @@ As frases ficam em `teste/frases.txt`; as gravações, em `~/Documents/ditado-te
 2. Dite as mesmas frases no Wispr Flow, uma por linha, e salve em `~/Documents/ditado-testes/wispr.txt`. É outra fala, então a comparação com o Wispr Flow é aproximada.
 3. `python3 teste/comparar.py` mostra as palavras erradas e o tempo. Rode depois de cada mudança no motor ou no dicionário.
 
-## Organização do texto, 100% no Mac
+## Organização do texto (desligada desde 10/11/2026, por deixar o ditado lento)
 
 O ditado passa por `organizar.py` antes de colar. Áudio e texto não saem do Mac; o único endereço usado é o `llama-server` em `127.0.0.1`.
 
@@ -74,9 +87,9 @@ Edita o texto selecionado e é a única função que usa a nuvem: vai para o Cla
 ## Como funciona
 
 1. O Hammerspoon escuta a tecla (`ditado.lua`) e decide o gesto: segurar mais de 0,3 s, ou dois toques em até 0,35 s.
-2. O `ffmpeg` grava o microfone em 16 kHz mono num arquivo PCM, que pode ser lido enquanto grava.
+2. O `sox` grava o microfone em 16 kHz mono num arquivo PCM, que pode ser lido enquanto grava.
 3. O motor padrão é o Parakeet Ultra (`parakeet-server/`), que fica na memória e roda no chip neural do Mac. Se ele não estiver pronto ou não responder em 8 s, o trecho cai no `whisper-cli`. Com o Motor: Whisper no menu 🎙, o `whisper-server` deixa o modelo `~/.local/share/whisper/ggml-large-v3-turbo-q5_0.bin` na memória e sai dela depois de 30 min sem ditar. A skill de transcrição de cursos usa o `whisper-cli` com esse mesmo arquivo: não apague o modelo.
-4. A cada 15 s de fala o trecho é fechado numa pausa e transcrito. Ao soltar a tecla, só falta o último trecho, por isso ditado longo não demora mais que ditado curto.
+4. A cada 30 s de fala o trecho é fechado numa pausa e transcrito. Ao soltar a tecla, só falta o último trecho, por isso ditado longo não demora mais que ditado curto.
 5. O texto é ajustado, passa por `organizar.py`, é colado com ⌘V e a área de transferência anterior volta em seguida.
 6. Cada ditado entra no histórico, um arquivo por dia em `~/Documents/ditado-historico/AAAA-MM-DD.md` (hora, app e texto). Fica fora do repositório porque os ditados têm nomes e conversas de lead. O log técnico (`$TMPDIR/ditado-whisper.log`) mostra o tempo de cada pedido e some quando o Mac reinicia.
 
@@ -86,7 +99,7 @@ Whisper medido no mesmo M1 com o motor na memória: cada pedido leva de 2,2 a 2,
 
 ## Instalação (já feita neste Mac)
 
-- `brew install sox` (só para diagnóstico) e `brew install --cask hammerspoon`
+- `brew install sox` (grava o microfone) e `brew install --cask hammerspoon`
 - `~/.hammerspoon/init.lua`: `require("hs.ipc")` (permite o comando `hs` no terminal) e `dofile("./automacao/ditado-whisper/ditado.lua")`
 - Permissões em Ajustes do Sistema > Privacidade e Segurança: **Acessibilidade** e **Microfone** para o Hammerspoon.
 - Hammerspoon > Preferências: marcar "Launch Hammerspoon at login".

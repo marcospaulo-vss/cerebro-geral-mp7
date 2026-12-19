@@ -20,13 +20,16 @@ local FLAGS = { optesquerdo = "alt", optdireito = "alt", fn = "fn" }
 local SEGURAR_MIN = 0.3      -- segundos: acima disso é "segurar"; abaixo é toque
 local JANELA_DUPLO = 0.35    -- segundos entre dois toques para virar mãos livres
 local IDIOMA = "pt"
-local TRECHO_MAX = 15        -- segundos: fecha um trecho e adianta o trabalho do final
-local BUSCA_PAUSA = 4        -- segundos: onde procurar a pausa para fechar o trecho
+local TRECHO_MAX = 30        -- segundos: fecha um trecho e adianta o trabalho do final
+local BUSCA_PAUSA = 6        -- segundos: onde procurar a pausa para fechar o trecho
+local CAUDA = 0.25           -- segundos gravando depois de soltar, para não cortar a última palavra
+local AVISO_SOM = true       -- toque curto quando o microfone abriu e já pode falar
 local SILENCIO_RMS = 70      -- abaixo disso o trecho é silêncio e nem vai ao Whisper
 local MOTOR_OCIOSO = 30 * 60 -- segundos sem ditar para tirar o modelo da memória
 local PORTA = 8178
 
 local REC = "/opt/homebrew/bin/ffmpeg"
+local SOX = "/opt/homebrew/bin/sox"  -- grava o microfone; o ffmpeg perde cerca de 10% do áudio
 local CURL = "/usr/bin/curl"
 local WHISPER = "/opt/homebrew/bin/whisper-cli"
 local SERVIDOR = "/opt/homebrew/bin/whisper-server"
@@ -34,6 +37,8 @@ local MODELO = os.getenv("HOME") .. "/.local/share/whisper/ggml-large-v3-turbo-q
 local PARAKEET = os.getenv("HOME") .. "/.local/share/parakeet/parakeet-server" -- fonte em parakeet-server/
 local PARAKEET_MODELO = "ultra"
 local PARAKEET_LIMITE = 8    -- segundos sem resposta para cair no Whisper; o normal é menos de 1 s
+local REFAZER_LIMITE = 12    -- segundos: passou disso, fica o texto do Parakeet
+local REFAZER_AUDIO_MAX = 35 -- segundos: áudio maior que isso não caberia no limite
 local LLAMA = "/opt/homebrew/bin/llama-server"
 local LLAMA_MODELO = os.getenv("HOME") .. "/.local/share/llama/gemma-4-E2B-it-Q4_0.gguf"
 local LLAMA_PORTA = 8179
@@ -54,29 +59,52 @@ local function log(...)
   local f = io.open(LOG, "a")
   if not f then return end
   local partes = {}
-  for _, v in ipairs({ ... }) do table.insert(partes, tostring(v)) end
+  for i = 1, select("#", ...) do partes[i] = tostring((select(i, ...))) end
   f:write(os.date("%H:%M:%S "), table.concat(partes, " "), "\n")
   f:close()
 end
 
+-- Módulos ao lado deste arquivo. Se um faltar ou quebrar, o ditado segue sem ele
+local function modulo(nome, reserva)
+  local ok, m = pcall(dofile, PASTA .. nome)
+  if ok and m then return m end
+  log(nome, "nao carregou:", m)
+  return reserva
+end
+local Idioma = modulo("idioma.lua", { estrangeiro = function() return false end })
+local emendar = modulo("emendar.lua", function(partes) return table.concat(partes, " ") end)
+local Nomes = modulo("aproximado.lua", { corrigirNomes = function(t) return t end })
+local nada = function() end
+local Audios = modulo("audios.lua", { iniciar = nada, reservar = nada, guardar = nada, descartar = nada, itensMenu = function() return {} end })
+local okAudios, erroAudios = pcall(Audios.iniciar, { ffmpeg = REC, log = log })
+if not okAudios then log("audios.lua falhou ao iniciar:", erroAudios); Audios = { iniciar = nada, reservar = nada, guardar = nada, descartar = nada, itensMenu = function() return {} end } end
+M.audiosGuardados = Audios -- segura os timers do módulo
+
 -- Histórico: um arquivo por dia, fora do repositório (os ditados têm dado de lead)
-local function salvarHistorico(app, texto)
+local function salvarHistorico(app, texto, quando)
   hs.fs.mkdir(HISTORICO)
-  local arquivo = HISTORICO .. os.date("%Y-%m-%d") .. ".md"
+  local arquivo = HISTORICO .. os.date("%Y-%m-%d", quando) .. ".md"
   local novo = hs.fs.attributes(arquivo) == nil
   local f = io.open(arquivo, "a")
   if not f then return end
-  if novo then f:write("# Ditados de ", os.date("%d/%m/%Y"), "\n\n") end
-  f:write("- **", os.date("%H:%M:%S"), "** · ", app, " · ", texto:gsub("\n", " ⏎ "), "\n")
+  if novo then f:write("# Ditados de ", os.date("%d/%m/%Y", quando), "\n\n") end
+  f:write("- **", os.date("%H:%M:%S", quando), "** · ", app, " · ", texto:gsub("\n", " ⏎ "), "\n")
   f:close()
 end
 
 -- ───── Dicionário e atalhos ─────
 local vocabulario, trocas, listaTermos, estilos = "", {}, "", {}
 
+-- Fronteira de palavra que conhece acento: %w é só ASCII ("mec" casava dentro de "mecânica")
+local INI, FIM = "%f[%w\xC3\x80-\xBF]", "%f[^%w\xC3\x80-\xBF]"
+
 local function semMaiuscula(frase)
   local p = frase:gsub("[%^%$%(%)%%%.%[%]%*%+%-%?]", "%%%0")
-  return (p:gsub("%a", function(c) return "[" .. c:lower() .. c:upper() .. "]" end))
+  p = p:gsub("%a", function(c) return "[" .. c:lower() .. c:upper() .. "]" end)
+  return (p:gsub("\xC3([\x80-\x9E\xA0-\xBE])", function(c)
+    local b = c:byte() & 0x1F
+    return "\xC3[" .. string.char(0x80 + b, 0xA0 + b) .. "]"
+  end))
 end
 
 local function lerRegras(arquivo, termos)
@@ -87,7 +115,8 @@ local function lerRegras(arquivo, termos)
     if linha ~= "" and linha:sub(1, 1) ~= "#" then
       local a, b = linha:match("^(.-)%s*=>%s*(.*)$")
       if a and a ~= "" then
-        table.insert(trocas, { "%f[%w]" .. semMaiuscula(a) .. "%f[%W]", (b:gsub("\\n", "\n"):gsub("%%", "%%%%")) })
+        local soOrca = a:match("^orca:%s*(.+)$")
+        table.insert(trocas, { INI .. semMaiuscula(soOrca or a) .. FIM, (b:gsub("\\n", "\n")), soOrca ~= nil })
       elseif termos then
         table.insert(termos, linha)
       end
@@ -118,20 +147,46 @@ local function limpar(saida)
   -- o Whisper às vezes cola um acento solto depois da letra ("dẽ", "tỗ")
   local semAcentoSolto = (saida or ""):gsub("(\xC3[\x80-\xBF])\xCC[\x82\x83]", "%1"):gsub("([eE])\xCC\x83", "%1")
   local texto = semAcentoSolto:gsub("%[[^%]]*%]", ""):gsub("%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
-  if not texto:find("%w") then return "" end -- só pontuação é o Whisper ouvindo silêncio
+  if not texto:find("[%w\xC3]") then return "" end -- só pontuação é o Whisper ouvindo silêncio
   local minusculo = texto:lower()
   if minusculo:match("^u+h+[%.,!]?$") then return "" end -- o Parakeet ouvindo ruído
   for _, frase in ipairs(ALUCINACOES) do
-    if minusculo:find(frase, 1, true) then return "" end
+    if #texto <= #frase + 20 and minusculo:find(frase, 1, true) then return "" end
+  end
+  return texto
+end
+
+-- No Orca, "Cláudio" abrindo a fala ou entre pontuação é o Claude. Nos outros apps pode ser uma pessoa
+local APPS_CLAUDE = { orca = true, claude = true, terminal = true }
+local function chamarClaude(texto)
+  for _, n in ipairs({ "Cláudio", "Cláudia", "Claudio", "Claudia", "Claudinho" }) do
+    texto = texto:gsub("^" .. n .. FIM .. "(%s*%S?)", function(resto)
+      if resto:find("%u$") then return nil end -- "Cláudia Souza" é gente
+      return "Claude" .. resto
+    end)
+    texto = texto:gsub("([,%.%?!]%s+)" .. n .. "([,%.%?!])", "%1Claude%2")
   end
   return texto
 end
 
 -- Comandos falados, dicionário e limpeza de vícios, depois da transcrição
 local function ajustar(texto)
-  for _, t in ipairs(trocas) do texto = texto:gsub(t[1], t[2]) end
+  local app = hs.application.frontmostApplication()
+  local comClaude = APPS_CLAUDE[(app and app:name() or ""):lower()]
+  for _, t in ipairs(trocas) do
+    if comClaude or not t[3] then
+      texto = texto:gsub(t[1], function(achado)
+        -- começo de frase continua maiúsculo ("As cópias" vira "As copies"); "n8n" fica como está
+        if achado:find("^%u") and t[2]:find("^%l") and not t[2]:find("%d") then return t[2]:sub(1, 1):upper() .. t[2]:sub(2) end
+        return t[2]
+      end)
+    end
+  end
+  local ok, novo = pcall(Nomes.corrigirNomes, texto)
+  if ok and novo then texto = novo end
+  if comClaude then texto = chamarClaude(texto) end
   local function comando(frase, troca)
-    texto = texto:gsub("[%s,%.]*%f[%w]" .. semMaiuscula(frase) .. "%f[%W][%s,%.:]*", troca)
+    texto = texto:gsub("[%s,%.]*" .. INI .. semMaiuscula(frase) .. FIM .. "[%s,%.:]*", troca)
   end
   comando("novo parágrafo", "\n\n")
   comando("nova linha", "\n")
@@ -213,7 +268,7 @@ local function parakeetResposta(linha)
   local ok, r = pcall(hs.json.decode, linha)
   if not ok or type(r) ~= "table" then return end
   if r.pronto then
-    parakeet.pronto = true
+    parakeet.pronto, parakeet.demorou = true, false
     log("parakeet pronto")
     if M.fila then M.fila() end
   elseif parakeet.pedido then
@@ -227,18 +282,20 @@ end
 
 local function parakeetIniciar()
   if parakeet.tarefa and parakeet.tarefa:isRunning() then return end
-  parakeet.pronto, parakeet.resto = false, ""
+  parakeet.pronto, parakeet.resto, parakeet.demorou = false, "", false
   log("parakeet iniciar")
   local minha
   minha = hs.task.new(PARAKEET, function(codigo, _, erro)
     log("parakeet saiu codigo", codigo, (erro or ""):sub(-200))
     if parakeet.tarefa ~= minha then return end
+    local funcionava = parakeet.pronto
     parakeet.tarefa, parakeet.pronto = nil, false
+    if funcionava then parakeetIniciar() end -- só se já tinha subido: se falha ao carregar, não entra em laço
     if parakeet.pedido then
       local cb = parakeet.pedido
       parakeet.pedido = nil
       cb(nil, "o motor parou")
-    end
+    elseif M.fila then M.fila() end
   end, function(_, saida)
     parakeet.resto = parakeet.resto .. (saida or "")
     for linha in parakeet.resto:gmatch("([^\n]*)\n") do
@@ -330,6 +387,13 @@ local function rms(dados, passo)
   return n > 0 and math.sqrt(soma / n) or 0
 end
 
+-- Meio segundo mais alto: a média do trecho todo esconde uma palavra curta no meio de muito silêncio
+local function picoRms(dados)
+  local maior = 0
+  for i = 1, #dados, BYTES_SEG // 2 do maior = math.max(maior, rms(dados:sub(i, i + BYTES_SEG // 2 - 1))) end
+  return maior
+end
+
 -- Ponto mais silencioso (em bytes) para fechar o trecho sem cortar palavra
 local function melhorCorte(arq, de, ate)
   local d = lerPcm(arq, de, ate)
@@ -348,12 +412,49 @@ local contador = 0
 
 local function pedirCli(p)
   log("usando whisper-cli (motor indisponível)")
-  hs.task.new(WHISPER, function(codigo, saida, erro)
+  -- M.cli segura a tarefa: recolhida pelo Lua, o retorno nunca chega e a fila trava para sempre
+  M.cli = hs.task.new(WHISPER, function(codigo, saida, erro)
+    if M.cliLimite then M.cliLimite:stop(); M.cliLimite = nil end
     if p.wav then os.remove(p.wav) end
     emAndamento = nil
     if codigo ~= 0 then log("cli falhou", codigo, (erro or ""):sub(-200)); p.cb(nil) else p.cb(limpar(saida)) end
     if M.fila then M.fila() end
-  end, { "-m", MODELO, "-l", IDIOMA, "-nt", "-np", "-t", "6", "--prompt", p.prompt, "-f", p.wav }):start()
+  end, { "-m", MODELO, "-l", IDIOMA, "-nt", "-np", "-t", "6", "--prompt", p.prompt, "-f", p.wav })
+  if not M.cli:start() then emAndamento = nil; p.cb(nil); return M.fila() end
+  M.cliLimite = hs.timer.doAfter(90, function() M.cliLimite = nil; log("cli passou de 90s"); M.cli:terminate() end)
+end
+
+-- O Parakeet soltou outro idioma: tenta uma vez no Whisper em português. Um por vez (o modelo ocupa uns 750 MB)
+-- e sem segurar a fila. Falhou, veio vazio, estranho ou demorou: fica o texto do Parakeet.
+local refazendo = nil
+
+local function refazerNoWhisper(p, original, motivo, segundos)
+  local inicio, acabou, vigia = hs.timer.secondsSinceEpoch(), false, nil
+  local function fim(novo, resultado)
+    if acabou then return end
+    acabou = true
+    if vigia then vigia:stop(); vigia = nil end
+    refazendo = nil
+    os.remove(p.wav)
+    log("outro idioma:", motivo, "|", resultado, string.format("em %.1fs", hs.timer.secondsSinceEpoch() - inicio))
+    p.cb(novo or original)
+  end
+  local tarefa = hs.task.new(WHISPER, function(codigo, saida)
+    if acabou then return end
+    if codigo ~= 0 then return fim(nil, "whisper falhou " .. tostring(codigo)) end
+    local novo = limpar(saida)
+    if novo == "" then return fim(nil, "whisper vazio") end
+    if #novo < #original * 0.4 or #novo > 60 + segundos * 30 or novo:find("Ditado em português do Brasil", 1, true)
+      or Idioma.estrangeiro(novo) then return fim(nil, "whisper estranho") end
+    fim(novo, "refeito")
+  end, { "-m", MODELO, "-l", IDIOMA, "-nt", "-np", "-t", "6", "--prompt", p.prompt, "-f", p.wav })
+  refazendo = tarefa or nil
+  if not tarefa or not tarefa:start() then return fim(nil, "whisper nao abriu") end
+  vigia = hs.timer.doAfter(REFAZER_LIMITE, function()
+    fim(nil, "whisper passou do limite")
+    tarefa:terminate()
+  end)
+  p.refazer = { tarefa, vigia } -- segura a referência enquanto roda
 end
 
 local function executar(p)
@@ -362,6 +463,7 @@ local function executar(p)
   contador = contador + 1
   p.wav = TMP .. "ditado-pedido-" .. contador .. ".wav"
   local dados = lerPcm(p.arq, p.de, p.ate)
+  if #dados < BYTES_SEG then dados = dados .. string.rep("\0", BYTES_SEG - #dados) end -- o Parakeet recusa áudio muito curto
   escreverWav(p.wav, dados)
   if usaParakeet() then
     if not parakeet.pronto then return pedirCli(p) end
@@ -373,15 +475,23 @@ local function executar(p)
         log("parakeet falhou:", tostring(erro):sub(1, 200))
         return pedirCli(p)
       end
-      os.remove(p.wav)
       emAndamento = nil
-      p.cb(limpar(texto))
+      texto = limpar(texto)
+      local segundos = #dados / BYTES_SEG
+      local fora, motivo = Idioma.estrangeiro(texto)
+      if fora and not refazendo and segundos <= REFAZER_AUDIO_MAX then
+        refazerNoWhisper(p, texto, motivo, segundos)
+      else
+        os.remove(p.wav)
+        p.cb(texto)
+      end
       M.fila()
     end
-    vigia = hs.timer.doAfter(PARAKEET_LIMITE, function()
+    vigia = hs.timer.doAfter(PARAKEET_LIMITE + #dados / BYTES_SEG / 20, function()
       local cb = parakeet.pedido
       parakeet.pedido = nil
       parakeetParar()
+      parakeetIniciar()
       if cb then cb(nil, "sem resposta em " .. PARAKEET_LIMITE .. " s") end
     end)
     parakeet.tarefa:setInput(p.wav .. "\n")
@@ -407,6 +517,18 @@ end
 
 function M.fila()
   if emAndamento or #fila == 0 then return end
+  if usaParakeet() and not parakeet.pronto and not parakeet.demorou and parakeet.tarefa and parakeet.tarefa:isRunning() then
+    -- carrega em cerca de 2 s; esperar sai mais barato que subir o whisper-cli
+    if not M.esperaParakeet then
+      M.esperaParakeet = hs.timer.doAfter(6, function()
+        M.esperaParakeet = nil
+        if not parakeet.pronto then parakeet.demorou = true end
+        M.fila()
+      end)
+    end
+    return
+  end
+  if M.esperaParakeet then M.esperaParakeet:stop(); M.esperaParakeet = nil end
   if not motor.pronto and motor.tarefa and motor.tarefa:isRunning() then
     -- motor carregando: espera ele avisar, com limite para o final não travar
     if not M.esperaMotor then
@@ -516,6 +638,7 @@ function M.refinar(texto, cb) cb(texto, {}) end
 -- ───── Sessão de ditado ─────
 local sessao = nil
 local ultimoTexto, ultimoBruto, ultimoAudio, recentes = nil, nil, nil, {}
+local ultimoGuardavel = false -- falso para comando de voz e teste: esse áudio não vai para a pasta dos 7 dias
 local cancelado = nil -- { arq, ate }: áudio cancelado que ainda dá para recuperar
 local CANCELADO_DURA = 10 * 60
 local CANCELADO_MIN = BYTES_SEG -- menos de 1 s não era ditado
@@ -531,11 +654,17 @@ end
 
 local function colar(texto)
   -- guarda tudo o que estava copiado, inclusive imagem e arquivo, não só texto
-  local anterior = hs.pasteboard.readAllData()
+  if M.timerColar then M.timerColar:stop(); M.timerColar = nil end
+  if hs.pasteboard.changeCount() ~= M.contagemColar then M.areaOriginal = hs.pasteboard.readAllData() end
   hs.pasteboard.setContents(texto)
+  M.contagemColar = hs.pasteboard.changeCount()
+  M.teclaPropria = hs.timer.secondsSinceEpoch()
   hs.eventtap.keyStroke({ "cmd" }, "v", 0)
-  M.timerColar = hs.timer.doAfter(0.8, function()
-    if anterior and next(anterior) then hs.pasteboard.clearContents(); hs.pasteboard.writeAllData(anterior) end
+  M.timerColar = hs.timer.doAfter(2, function()
+    M.timerColar = nil
+    local anterior, intacta = M.areaOriginal, hs.pasteboard.changeCount() == M.contagemColar
+    M.areaOriginal, M.contagemColar = nil, nil
+    if intacta and anterior and next(anterior) then hs.pasteboard.clearContents(); hs.pasteboard.writeAllData(anterior) end
   end)
 end
 
@@ -569,9 +698,12 @@ local function entregar(texto, info)
   log("colando em", nome, ":", texto)
   if M.modoTeste then
     M.resultadoTeste = texto
+    Audios.descartar(info.audio)
   else
-    salvarHistorico(nome, info.bruto and (texto .. " ⟵ ditado original: " .. info.bruto) or texto)
+    local quando = os.time()
+    salvarHistorico(nome, info.bruto and (texto .. " ⟵ ditado original: " .. info.bruto) or texto, quando)
     colar(texto)
+    Audios.guardar(info.audio, quando)
   end
   if info.falhou then
     log("colado sem IA:", info.falhou)
@@ -600,9 +732,15 @@ local function aplicarComando(s, pedido)
   end
   mostrar("Aplicando…", COR.pensa)
   M.atualizarMenu("⏳")
+  local origem = hs.application.frontmostApplication()
   iaPedir(IA_COMANDO, "<texto>\n" .. s.selecao .. "\n</texto>\n<pedido>" .. pedido .. "</pedido>", 30, function(novo, motivo)
     M.atualizarMenu("🎙")
     if not novo then return mostrarErro("O comando falhou (" .. motivo .. "). Seu texto ficou como estava.") end
+    local agora = hs.application.frontmostApplication()
+    if origem and agora and origem:pid() ~= agora:pid() then
+      ultimoTexto = novo
+      return mostrarErro("Você trocou de app: o texto editado não foi colado. Use ⌃⌥V onde quiser.")
+    end
     entregar(novo, { bruto = s.selecao })
   end)
 end
@@ -617,10 +755,11 @@ local function capturarSelecao(s)
     if s.aoTerSelecao then local f = s.aoTerSelecao; s.aoTerSelecao = nil; f() end
   end
   if M.modoTeste then return pronto(M.selecaoTeste) end
-  hs.timer.doAfter(0.12, function()
+  M.timerSelecao = hs.timer.doAfter(0.12, function()
     local anterior, contagem = hs.pasteboard.getContents(), hs.pasteboard.changeCount()
+    M.teclaPropria = hs.timer.secondsSinceEpoch()
     hs.eventtap.keyStroke({ "cmd" }, "c", 0)
-    hs.timer.doAfter(0.2, function()
+    M.timerSelecao2 = hs.timer.doAfter(0.2, function()
       local copiado = hs.pasteboard.changeCount() ~= contagem and hs.pasteboard.getContents() or nil
       if copiado and anterior then hs.pasteboard.setContents(anterior) end
       pronto(copiado)
@@ -635,7 +774,9 @@ local function fecharTrecho(s, ate)
   local idx = #s.pedidosTrecho + 1
   s.pedidosTrecho[idx] = false
   local dados = lerPcm(s.arq, de, ate)
-  if rms(dados) < SILENCIO_RMS then
+  local pico = picoRms(dados)
+  if pico < SILENCIO_RMS then
+    log("trecho descartado como silencio:", string.format("%.1fs pico %.0f", #dados / BYTES_SEG, pico))
     s.pedidosTrecho[idx] = ""
     return
   end
@@ -648,7 +789,12 @@ end
 
 local function cicloAoVivo(s)
   local tam = tamanhoDe(s.arq)
-  if tam > s.ultimoTam then s.abriu = true end
+  if tam > s.ultimoTam then s.cresceu = hs.timer.secondsSinceEpoch() end
+  if s.abriu and s.cresceu and not s.avisouParado and hs.timer.secondsSinceEpoch() - s.cresceu > 3 then
+    s.avisouParado = true
+    log("microfone parou de gravar aos", tam // BYTES_SEG, "s")
+    hs.alert.show("O microfone parou de gravar. Solte a tecla e dite de novo.", 5)
+  end
   s.ultimoTam = tam
   -- nível do microfone
   local nivel = 0
@@ -676,14 +822,22 @@ local function finalizar(s)
   if s.relogio then s.relogio:stop(); s.relogio = nil end
   if s.comando then capturarSelecao(s) end -- a gravação pode ter acabado sem soltar a tecla
   local tam = tamanhoDe(s.arq)
-  ultimoAudio = s.arq
   if tam < BYTES_SEG // 4 then
+    log("audio curto demais:", tam, "bytes")
     esconder(0)
+    M.atualizarMenu("🎙")
+    os.remove(s.arq)
     return
   end
+  ultimoAudio = s.arq
+  ultimoGuardavel = not s.comando and not s.teste
+  local audio = ultimoGuardavel and Audios.reservar(s.arq) or nil
+  M.temporarios = M.temporarios or {}
+  table.insert(M.temporarios, s.arq)
+  if #M.temporarios > 5 then os.remove(table.remove(M.temporarios, 1)) end
   -- áudio longo que ficou para trás vira trechos antes do final
-  while tam - s.confirmado > 20 * BYTES_SEG do
-    fecharTrecho(s, melhorCorte(s.arq, s.confirmado + 12 * BYTES_SEG, s.confirmado + 16 * BYTES_SEG))
+  while tam - s.confirmado > (TRECHO_MAX + 5) * BYTES_SEG do
+    fecharTrecho(s, melhorCorte(s.arq, s.confirmado + (TRECHO_MAX - BUSCA_PAUSA) * BYTES_SEG, s.confirmado + TRECHO_MAX * BYTES_SEG))
   end
   mostrar("Transcrevendo", COR.pensa)
   M.atualizarMenu("⏳")
@@ -695,22 +849,36 @@ local function finalizar(s)
     local partes = {}
     for _, v in ipairs(s.pedidosTrecho) do if v ~= "" then table.insert(partes, v) end end
     if cauda and cauda ~= "" then table.insert(partes, cauda) end
-    local texto = ajustar(limpar(table.concat(partes, " ")))
+    local texto = ajustar(limpar(emendar(partes)))
     if texto == "" then
+      Audios.descartar(audio)
+      log("ditado vazio:", string.format("%.1fs", tam / BYTES_SEG), "falhou", s.falhou)
       if s.falhou then mostrarErro("O Whisper falhou. O áudio ficou guardado: menu 🎙 > Transcrever de novo.")
       else mostrar("Não ouvi", COR.abre); esconder(1.2) end
       M.atualizarMenu("🎙")
       return
     end
     if s.comando then return aplicarComando(s, texto) end
-    M.refinar(texto, entregar)
+    M.refinar(texto, function(t, info)
+      info = info or {}
+      info.audio = audio
+      entregar(t, info)
+    end)
+    if s.falhou then
+      log("ditado colado com trecho faltando")
+      hs.alert.show("Faltou um pedaço deste ditado. Menu 🎙 > Transcrever de novo.", 5)
+    end
   end
   s.tentarFinal = function()
     if pediuFinal then return end
     pediuFinal = true
     local dados = lerPcm(s.arq, s.confirmado, tam)
-    if rms(dados) < SILENCIO_RMS then return concluir("") end
-    pedir({ tipo = "final", prioridade = true, arq = s.arq, de = s.confirmado, ate = tam, prompt = promptDe(s), cb = function(t)
+    local pico = picoRms(dados)
+    if pico < SILENCIO_RMS then
+      log("final descartado como silencio:", string.format("%.1fs pico %.0f", #dados / BYTES_SEG, pico))
+      return concluir("")
+    end
+    pedir({ tipo = "final", arq = s.arq, de = s.confirmado, ate = tam, prompt = promptDe(s), cb = function(t)
       if t == nil then s.falhou = true end
       concluir(t or "")
     end })
@@ -718,13 +886,44 @@ local function finalizar(s)
   s.tentarFinal()
 end
 
+-- O gravador às vezes ignora o primeiro sinal (já ficou 6 s preso); o áudio já está no disco, então pode matar
+local function encerrarGravacao(s)
+  if s.timerCauda then s.timerCauda:stop(); s.timerCauda = nil end
+  local t = s.gravacao
+  if sessao == s then sessao = nil end -- libera já a próxima gravação
+  if not t then return end
+  s.fimEm = s.fimEm or hs.timer.secondsSinceEpoch()
+  t:interrupt()
+  s.vigiaGravador = hs.timer.doAfter(1.5, function()
+    if s.gravacao then log("gravador preso, matando"); os.execute("/bin/kill -9 " .. t:pid()) end
+  end)
+end
+
+-- Avisa assim que o áudio começa a chegar: antes disso a fala se perde
+local function vigiarAbertura(s)
+  s.vigiaAbrir = hs.timer.doEvery(0.05, function()
+    if not s.gravacao or s.parando or s.descartar then s.vigiaAbrir:stop(); return end
+    local tam = tamanhoDe(s.arq)
+    if tam == 0 then return end
+    s.vigiaAbrir:stop()
+    s.abriu, s.abriuEm, s.abriuTam = true, hs.timer.secondsSinceEpoch(), tam
+    log(string.format("microfone abriu em %.2fs", s.abriuEm - s.inicio))
+    mostrar(s.comando and "Editar: fale" or "Fale", COR.grava, 0)
+    if AVISO_SOM and not M.modoTeste then
+      M.som = M.som or hs.sound.getByName("Tink")
+      if M.som then M.som:stop(); M.som:volume(0.3); M.som:play() end
+    end
+  end)
+end
+
 local function gravar(comando)
+  -- apertou de novo durante a cauda do ditado anterior: fecha aquele e começa este
+  if sessao and sessao.parando then encerrarGravacao(sessao) end
   if sessao then return end
   motorIniciar()
   contador = contador + 1
   local arq = TMP .. "ditado-" .. contador .. ".pcm"
-  if ultimoAudio then os.remove(ultimoAudio); ultimoAudio = nil end
-  local s = { arq = arq, inicio = hs.timer.secondsSinceEpoch(), confirmado = 0, ultimoTam = 0, pedidosTrecho = {}, comando = comando }
+  local s = { arq = arq, inicio = hs.timer.secondsSinceEpoch(), confirmado = 0, ultimoTam = 0, pedidosTrecho = {}, comando = comando, teste = M.modoTeste }
   sessao = s
   log("gravar: inicio")
   M.timerContexto = hs.timer.doAfter(0, function() s.contexto = contextoDaTela() end) -- fora do eventtap, que não pode demorar
@@ -732,9 +931,23 @@ local function gravar(comando)
   local args = { "-loglevel", "error", "-y" }
   for _, v in ipairs(entrada) do table.insert(args, v) end
   for _, v in ipairs({ "-ar", "16000", "-ac", "1", "-f", "s16le", "-flush_packets", "1", arq }) do table.insert(args, v) end
-  s.gravacao = hs.task.new(REC, function(codigo, _, erro)
-    log("ffmpeg terminou codigo", codigo, "descartar", s.descartar, "bytes", tamanhoDe(arq))
+  local programa = REC
+  if not (M.modoTeste and M.fonteTeste) and not M.semSox and hs.fs.attributes(SOX) then
+    programa = SOX
+    args = { "-q", "-D", "--buffer", "4096", "-d", "-t", "raw", "-r", "16000", "-e", "signed", "-b", "16", "-c", "1", arq }
+  end
+  s.gravacao = hs.task.new(programa, function(codigo, _, erro)
+    if s.abriuEm and s.fimEm then
+      log(string.format("audio %.2fs em %.2fs de relogio", (tamanhoDe(arq) - s.abriuTam) / BYTES_SEG, s.fimEm - s.abriuEm))
+    end
+    if erro and erro:find("overrun") then log("sox perdeu audio: aumentar --buffer para 8192") end
+    if programa == SOX and codigo ~= 0 and tamanhoDe(arq) == 0 and not s.descartar then
+      M.semSox = true -- os próximos ditados voltam ao ffmpeg
+      log("sox falhou:", (erro or ""):sub(-200))
+    end
+    log("gravador terminou codigo", codigo, "descartar", s.descartar, "bytes", tamanhoDe(arq))
     s.gravacao = nil
+    if s.vigiaGravador then s.vigiaGravador:stop(); s.vigiaGravador = nil end
     if sessao == s then sessao = nil end
     if s.descartar then
       if s.relogio then s.relogio:stop(); s.relogio = nil end
@@ -758,16 +971,19 @@ local function gravar(comando)
   s.gravacao:start()
   mostrar("Abrindo…", COR.abre)
   M.atualizarMenu("🔴")
+  vigiarAbertura(s)
   s.relogio = hs.timer.doEvery(0.2, function() cicloAoVivo(s) end)
 end
 
 local function parar()
   log("parar")
-  if sessao and sessao.gravacao then
-    if sessao.relogio then sessao.relogio:stop(); sessao.relogio = nil end
+  local s = sessao
+  if s and s.gravacao and not s.parando then
+    s.parando = true
+    if s.relogio then s.relogio:stop(); s.relogio = nil end
     mostrar("Transcrevendo", COR.pensa)
-    if sessao.comando then capturarSelecao(sessao) end
-    sessao.gravacao:interrupt()
+    if s.comando then capturarSelecao(s) end
+    s.timerCauda = hs.timer.doAfter(CAUDA, function() encerrarGravacao(s) end)
   end
 end
 
@@ -776,7 +992,7 @@ function M.cancelar()
   if sessao then
     sessao.descartar = true
     if sessao.relogio then sessao.relogio:stop(); sessao.relogio = nil end
-    if sessao.gravacao then sessao.gravacao:interrupt() end
+    if sessao.gravacao then encerrarGravacao(sessao) end
   end
   esconder(0)
 end
@@ -852,6 +1068,10 @@ end)
 -- Esc cancela também no mãos livres
 M.outrasTap = hs.eventtap.new({ hs.eventtap.event.types.keyDown }, function(evento)
   if estado == "parado" then return false end
+  -- o ⌘V do próprio ditado (ou o ⌘C do comando) chega aqui e cancelava a gravação seguinte
+  local tecla = evento:getKeyCode()
+  if hs.timer.secondsSinceEpoch() - (M.teclaPropria or 0) < 0.5 and evento:getFlags().cmd
+    and (tecla == hs.keycodes.map.v or tecla == hs.keycodes.map.c) then return false end
   local esc = evento:getKeyCode() == hs.keycodes.map.escape
   if estado == "maoslivres" and not esc then return false end
   zerar()
@@ -880,12 +1100,17 @@ function M.retranscrever()
     hs.alert.show("Não há áudio guardado", 1.5)
     return
   end
+  local audio = ultimoGuardavel and Audios.reservar(ultimoAudio) or nil
   motorIniciar()
   mostrar("Transcrevendo", COR.pensa)
   M.atualizarMenu("⏳")
   pedir({ tipo = "refazer", prioridade = true, arq = ultimoAudio, de = 0, ate = tamanhoDe(ultimoAudio), prompt = vocabulario, cb = function(t)
-    if t == nil or t == "" then mostrarErro("Não saiu texto desse áudio."); M.atualizarMenu("🎙"); return end
-    M.refinar(ajustar(t), entregar)
+    if t == nil or t == "" then Audios.descartar(audio); mostrarErro("Não saiu texto desse áudio."); M.atualizarMenu("🎙"); return end
+    M.refinar(ajustar(t), function(texto, info)
+      info = info or {}
+      info.audio = audio
+      entregar(texto, info)
+    end)
   end })
 end
 
@@ -898,8 +1123,7 @@ function M.recuperarCancelado()
   mostrar("Transcrevendo", COR.pensa)
   M.atualizarMenu("⏳")
   pedir({ tipo = "recuperar", prioridade = true, arq = arq, de = 0, ate = tamanhoDe(arq), prompt = vocabulario, cb = function(t)
-    os.remove(arq)
-    if t == nil or t == "" then mostrarErro("Não saiu texto desse áudio."); M.atualizarMenu("🎙"); return end
+    if t == nil or t == "" then ultimoAudio = arq; mostrarErro("Não saiu texto desse áudio."); M.atualizarMenu("🎙"); return end
     M.refinar(ajustar(t), entregar)
   end })
 end
@@ -942,11 +1166,11 @@ function M.adicionarCorrecao()
 end
 
 function M.revisarPalavras(depois)
-  M.tarefaRevisao = hs.task.new("/usr/bin/swift", function(codigo, saida, erro)
+  M.tarefaRevisao = hs.task.new(PYTHON, function(codigo, saida, erro)
     log("revisao", codigo, (erro or ""):sub(-200))
     hs.settings.set("ditado.revisao", os.time())
     if depois then depois(codigo == 0, tonumber((saida or ""):match("%d+")) or 0) end
-  end, { PASTA .. "revisar-palavras.swift", ARQ_DICIONARIO })
+  end, { PASTA .. "revisar.py", ARQ_DICIONARIO })
   M.tarefaRevisao:start()
 end
 
@@ -978,8 +1202,7 @@ function M.gravarFrasesTeste()
     if hs.dialog.blockAlert(titulo, frase, "Gravar", "Parar o teste") ~= "Gravar" then return end
     local arq = destino .. string.format("%02d.wav", i)
     os.remove(arq)
-    local tarefa = hs.task.new(REC, nil, { "-loglevel", "error", "-y", "-f", "avfoundation", "-i", ":default",
-      "-ar", "16000", "-ac", "1", "-flush_packets", "1", arq })
+    local tarefa = hs.task.new(SOX, nil, { "-q", "-D", "--buffer", "4096", "-d", "-r", "16000", "-b", "16", "-c", "1", arq })
     tarefa:start()
     if not M.esperarAudio(arq, 8) then
       tarefa:terminate()
@@ -1042,6 +1265,8 @@ local function menuItens()
     { title = "Recarregar", fn = function() carregarRegras(); hs.alert.show("Dicionário, atalhos e tons recarregados", 1) end },
     { title = "Ver o log técnico", fn = function() abrirArquivo(LOG) end },
   }) do table.insert(itens, i) end
+  table.insert(itens, { title = "-" })
+  for _, i in ipairs(Audios.itensMenu()) do table.insert(itens, i) end
   return itens
 end
 
@@ -1061,7 +1286,7 @@ os.execute("/usr/bin/pkill -f 'whisper-server.*--port " .. PORTA .. "' 2>/dev/nu
 os.execute("/usr/bin/pkill -x parakeet-server 2>/dev/null")
 os.execute("/bin/rm -f '" .. TMP .. "'ditado-*.pcm '" .. TMP .. "'ditado-pedido-*.wav 2>/dev/null")
 carregarRegras()
-hs.timer.doAfter(0.5, motorIniciar)
+M.timerInicio = hs.timer.doAfter(0.5, motorIniciar)
 
 M.teclaTap:start()
 M.outrasTap:start()
