@@ -1,0 +1,245 @@
+{
+ "g-d2-x01": {
+  "cena": "porta",
+  "titulo": "A sala está *aberta*",
+  "botao": "ENTRE NA SALA",
+  "seg": 5.5
+ },
+ "g-d2-x02": {
+  "cena": "voto",
+  "titulo": "Qual é a sua *dúvida?*",
+  "itens": [
+   "Quem é o cliente",
+   "Os bens sem ITBI",
+   "As cláusulas",
+   "Como cobrar"
+  ],
+  "botao": "VOTE NA ENQUETE",
+  "seg": 6
+ },
+ "g-d2-x03": {
+  "cena": "caderno",
+  "titulo": "Escreva a sua *pergunta*",
+  "linhas": [
+   "Dúvidas de ontem:",
+   "1. O meu cliente tem...",
+   "2. Como eu passo os bens...",
+   "3. E se a família...",
+   "Insights:",
+   "1. Holding é um sistema!"
+  ],
+  "botao": "LEVE PARA A SALA",
+  "seg": 6.5
+ },
+ "g-d2-x04": {
+  "cena": "elenco",
+  "titulo": "Quem fala *hoje*",
+  "itens": [
+   [
+    "Dra. Elaine Montenegro",
+    "Os pulos do gato"
+   ],
+   [
+    "Pedro Nery",
+    "Holding de investimentos"
+   ],
+   [
+    "Priscila Ziliani",
+    "Holding rural"
+   ],
+   [
+    "Vitor Negrão",
+    "A contabilidade da holding"
+   ],
+   [
+    "Luis Rocha",
+    "Patrimônio fora do país"
+   ]
+  ],
+  "botao": "ENTRE NA SALA",
+  "cTop": 205,
+  "seg": 6
+ },
+ "g-d2-x05": {
+  "cena": "placar",
+  "titulo": "Está quase na *hora*",
+  "de": "09:18",
+  "para": "09:30",
+  "sub": "Sessão extra de dúvidas, ao vivo",
+  "botao": "ENTRE NA SALA",
+  "seg": 6
+ },
+ "g-d2-x06": {
+  "cena": "bolhas",
+  "titulo": "A sua dúvida, *ao* *vivo*",
+  "itens": [
+   [
+    "Como eu começo?",
+    80,
+    290,
+    0
+   ],
+   [
+    "E o ITBI?",
+    640,
+    330,
+    1
+   ],
+   [
+    "E se tiver filho menor?",
+    380,
+    465,
+    0
+   ],
+   [
+    "Serve para um imóvel só?",
+    70,
+    600,
+    1
+   ],
+   [
+    "Quanto cobrar?",
+    640,
+    690,
+    0
+   ]
+  ],
+  "botao": "PERGUNTE NO CHAT",
+  "seg": 6
+ },
+ "g-d2-x07": {
+  "cena": "trilha",
+  "titulo": "A sua manhã de *hoje*",
+  "itens": [
+   [
+    "9h30",
+    "Sessão de dúvidas"
+   ],
+   [
+    "10h22",
+    "Os pulos do gato"
+   ],
+   [
+    "11h22",
+    "Holding de investimentos"
+   ],
+   [
+    "12h12",
+    "Holding rural"
+   ]
+  ],
+  "botao": "ENTRE AGORA",
+  "seg": 5.5
+ },
+ "g-d2-x08": {
+  "cena": "laranja",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02022_t.png",
+  "palavras": [
+   "Chegou",
+   "agora?"
+  ],
+  "sub": "Entre e acompanhe com a turma.",
+  "botao": "ENTRE AGORA",
+  "fs": 140,
+  "fR": -120,
+  "seg": 5.5
+ },
+ "g-d2-x09": {
+  "cena": "familia",
+  "titulo": "Toda família tem um *caso*",
+  "sub": "Como a holding cuida de cada um?",
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d2-x10": {
+  "cena": "cartas",
+  "titulo": "Os casos que *assustam*",
+  "itens": [
+   "Comunhão universal",
+   "Filhos menores",
+   "Divórcio",
+   "Interditados"
+  ],
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d2-x11": {
+  "cena": "login",
+  "titulo": "Entrar é *simples*",
+  "botao": "ENTRE AGORA",
+  "seg": 6.5,
+  "cTop": 180
+ },
+ "g-d2-x12": {
+  "cena": "ondas",
+  "titulo": "A turma está *ao* *vivo*",
+  "foto": "/Users/admcsm/orca/cerebro-geral-mp7/projetos/grupo-participa/prof-marcio/referencias/fotos/DSC02022_t.png",
+  "itens": [
+   "Cheguei! 🙌",
+   "Bom dia, turma!",
+   "Já anotei a minha dúvida"
+  ],
+  "botao": "ESCREVA NO CHAT",
+  "seg": 6
+ },
+ "g-d2-x13": {
+  "cena": "grafico",
+  "titulo": "Investimento também é *herança*",
+  "itens": [
+   [
+    "Ações",
+    130,
+    560
+   ],
+   [
+    "Fundos",
+    420,
+    450
+   ],
+   [
+    "Renda fixa",
+    640,
+    330
+   ]
+  ],
+  "sub": "Holding para quem tem investimentos",
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d2-x14": {
+  "cena": "risca",
+  "a": "Só imóvel",
+  "b": "Patrimônio",
+  "sub": "Holding também é para quem tem aplicações.",
+  "botao": "ENTRE AGORA",
+  "seg": 5.5
+ },
+ "g-d2-x15": {
+  "cena": "campo",
+  "titulo": "A seguir: holding *rural*",
+  "sub": "Com a Priscila Ziliani, ao vivo.",
+  "botao": "ENTRE AGORA",
+  "seg": 5.5
+ },
+ "g-d2-x16": {
+  "cena": "terra",
+  "titulo": "A terra e a *família*",
+  "a": "Sucessão mal feita",
+  "b": "Terra protegida",
+  "botao": "ENTRE AGORA",
+  "seg": 6
+ },
+ "g-d2-x17": {
+  "cena": "bateria",
+  "titulo": "Reta final da *manhã*",
+  "itens": [
+   "Dúvidas",
+   "Pulos do gato",
+   "Investi- mentos",
+   "Rural"
+  ],
+  "sub": "À tarde, como ter clientes.",
+  "botao": "ENTRE AGORA",
+  "seg": 5.5
+ }
+}

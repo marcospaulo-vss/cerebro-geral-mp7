@@ -125,12 +125,14 @@ const cena = {
     + p.itens.map((t, k) => `<div style="display:flex;align-items:center;gap:24px;padding:14px 0;${k ? 'border-top:2px solid #2f3634' : ''}">${chk(1 + k * .3, 46)}<span style="font-size:32px;font-weight:700;opacity:0;animation:fade .3s ${1.1 + k * .3}s forwards">${t}</span></div>`).join('')
     + `</div>` + sub(p.sub, p.sTop || 860, 1.4 + p.itens.length * .3) + rod(),
 };
+Object.assign(cena, require('./cenas_d2.js')({ tit, btn, rod, sub, chk, aovivoTag, logo, L, V, RED }));
+Object.assign(cena, require('./cenas_pitch.js')({ tit, btn, rod, sub, chk, L, V }));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function main() {
   fs.mkdirSync(saida, { recursive: true });
   const port = 9400 + Math.floor(Math.random() * 400); const prof = fs.mkdtempSync(path.join(require('os').tmpdir(), 'ch_'));
   const ch = spawn(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, `--window-size=${W},${H}`, '--allow-file-access-from-files', 'about:blank'], { stdio: 'ignore' });
-  let lista; for (let i = 0; i < 60; i++) { try { lista = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json(); if (lista.find(x => x.type === 'page')) break; } catch (e) {} await sleep(250); }
+  let lista; for (let i = 0; i < 240; i++) { try { lista = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json(); if (lista.find(x => x.type === 'page')) break; } catch (e) {} await sleep(250); }
   const ws = new WebSocket(lista.find(x => x.type === 'page').webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
   let id = 0; const pend = {}; ws.onmessage = e => { const m = JSON.parse(e.data); if (m.id && pend[m.id]) { pend[m.id](m); delete pend[m.id]; } };
   const cmd = (method, params = {}) => new Promise(r => { const i = ++id; pend[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
