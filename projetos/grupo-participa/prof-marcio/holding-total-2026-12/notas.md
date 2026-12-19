@@ -331,3 +331,4 @@ atualizado: 2026-11-30
 - 18/12 17h25 · SendFlow (estruturação 2027, ordem do Marcos): criação automática de grupos DESLIGADA nas 6 campanhas onde estava ligada, inclusive a dos compradores do HT34 (o #2 segue ativo, sem mudança no grupo); conferido que nenhuma ação nova foi criada. Regras de grupo e mapa dos números em mensageria/areas/08-execucao.md (8.4).
 - 18/12 19h23 · Encerramento do Dia 1 (g-d1-fim) ENVIADO pelo 0541 nos 2 grupos (sala offline 19:21, prévia no Contingência 19:22). Nome Dia 2 agendado 21:03; API amanhã automática 20:57. GRUPO 378, NOTAS 177.
 - 18/12 19h39 · Aquecimento Dia 2 (ordem dele): API api-d1-06 amanhã ENVIADA 19:37, 244 aceitos, ~R$ 19,68 (API 64); nome Dia 2 do #2 adiantado de 21:03 para 19:37 pelo 0541 (GRUPO 379). NOTAS 178.
+- 18/12 21h55 · Nome do #2 (Dia 2) CONFIRMADO: pedido 19:37, feito 19:44 pelo 0541 (GRUPO 379 → ENVIADO).
