@@ -46,7 +46,8 @@ local CAB = {
   unni = conjunto("unni uni une unny unic"),
   click = conjunto("click clic clik flick klick"),
   web = conjunto("web zeb queb ueb weeb webi"),
-  active = conjunto("active activ actives ective"),
+  active = conjunto("active activ actives ective citative acitive"),
+  hammer = conjunto("hammer hamer ammer amer ramer rammer romer homer homem home"),
   ligue = conjunto("league ligue lig liga leag"),
   vitor = conjunto("vitor victor vito victo vitr"),
   patri = conjunto("patrone patrimone patrimoni patrimonho patamao patrimon patronia patilonia"),
@@ -91,6 +92,7 @@ ancora("campaign campanha campain campaing campagne", lista("active"), "ActiveCa
 ancora("lead lid lide", lista("ligue"), "LigueLead")
 ancora("hugo ugo hogo", lista("vitor"), "Victor Hugo")
 ancora("brasil", lista("patri"), "Patrimônio Brasil")
+ancora("spoon spon spont spond spom", lista("hammer"), "Hammerspoon")
 
 -- Palavra única, sem âncora
 local EXATO = { ["8n"] = "n8n", m8n = "n8n", n8m = "n8n", infobitro = "Infobip", cendlow = "SendFlow", sendlow = "SendFlow", sandlow = "SendFlow", unchat = "Unnichat", inchat = "Unnichat", switch = "Switchy", suitchy = "Switchy", switchi = "Switchy" }
@@ -98,11 +100,13 @@ local EXATO = { ["8n"] = "n8n", m8n = "n8n", n8m = "n8n", infobitro = "Infobip",
 -- "Switch" também é um nó do n8n e palavra de programação: só vira Switchy depois de artigo e longe de n8n/nó/case
 local ANTES_SWITCH = conjunto("o no do ao na da a pelo pela")
 local DEPOIS_SWITCH = conjunto("case statement node account it over back")
+-- e também é o aparelho de rede e o videogame
+local PERTO_SWITCH = conjunto("n8n 8n nintendo node rede cabo cabos vlan gigabit roteador cisco ethernet")
 local function switchEhFerramenta(pal, i)
   if not ANTES_SWITCH[pal[i - 1] or ""] or DEPOIS_SWITCH[pal[i + 1] or ""] then return false end
   for j = i - 4, i + 4 do
     local p = pal[j]
-    if p == "n8n" or p == "8n" or p == "nintendo" or p == "node" or (p == "no" and j == i - 2) then return false end
+    if PERTO_SWITCH[p or ""] or (p == "no" and j == i - 2) then return false end
   end
   return true
 end
@@ -149,6 +153,7 @@ function M.corrigirNomes(texto)
         certo, de = "Holding Total", i - 2
       else
         certo, de = testar(q, false, p), i - 1
+        if q == "liga" and (pal[i + 1] == "por" or pal[i + 1] == "a") then certo = nil end -- "liga lead por lead"
       end
     elseif EXATO[p] then
       certo = EXATO[p]
@@ -162,7 +167,7 @@ function M.corrigirNomes(texto)
       end
       if not certo and p:find("^[ie]nfo[bv]") then
         local k = p:gsub("^e", "i"):gsub("v", "b"):gsub("ee", "i")
-        if k ~= "infobox" and quaseIgual(k, "infobip") then certo = "Infobip" end
+        if k ~= "infobox" and p ~= "infovia" and quaseIgual(k, "infobip") then certo = "Infobip" end
       end
     elseif (p == "bip" or p == "vip" or p == "beep") and i > 1 and pal[i - 1] == "info" and ligada(i - 1) then
       certo, de = "Infobip", i - 1

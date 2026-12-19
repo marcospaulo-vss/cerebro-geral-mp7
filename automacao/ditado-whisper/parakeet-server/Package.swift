@@ -5,7 +5,7 @@ let package = Package(
     name: "parakeet-server",
     platforms: [.macOS(.v14)],
     dependencies: [
-        .package(url: "https://github.com/FluidInference/FluidAudio.git", revision: "ee78635d23d52379117554ba72358b65a0612447")
+        .package(url: "https://github.com/FluidInference/FluidAudio.git", revision: "a4a2679591e9c9c2fa73c417f60c5cdc1930bdfb")
     ],
     targets: [
         .executableTarget(

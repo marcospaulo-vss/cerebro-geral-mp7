@@ -5,7 +5,8 @@ Uso: teste_regras.py [dicionario.txt]     sai com 1 se alguma troca quebra outra
      teste_regras.py --autoteste          confere o próprio teste com dicionários ruins de propósito
 
 Imita lerRegras/ajustar do ditado.lua: as trocas rodam em ordem, uma vez cada, sobre o texto já trocado.
-No Lua a borda (%f[%w] e %f[%W]) só conhece letra sem acento, por isso aqui tudo é feito em bytes.
+A borda de palavra do Lua (INI e FIM) conta em bytes, por isso aqui tudo é feito em bytes.
+"orca: errado => certo" é testada como as outras, sem o prefixo: no Orca todas valem juntas.
 """
 import os, re, sys
 
@@ -22,18 +23,22 @@ def ler(caminho):
                 continue
             m = re.match(r"^(.+?)\s*=>\s*(.*)$", linha)
             if m:
-                regras.append((m[1], m[2].replace("\\n", "\n"), n))
+                regras.append((re.sub(r"^orca:\s*(?=\S)", "", m[1]), m[2].replace("\\n", "\n"), n))
             elif "=>" not in linha:
                 termos.append(linha)
     return termos, regras
 
 
+LETRA = rb"0-9A-Za-z\x80-\xbf\xc3"
+
+
 def padrao(errado):
-    corpo = b"".join(
-        b"[" + c.lower() + c.upper() + b"]" if c.isalpha() else re.escape(c)
-        for c in (bytes([b]) for b in errado.encode()))
-    # %f[%w] = antes não é alfanumérico e agora é; %f[%W] = antes é e agora não é (fim do texto conta)
-    return re.compile(rb"(?<![0-9A-Za-z])(?=[0-9A-Za-z])" + corpo + rb"(?<=[0-9A-Za-z])(?![0-9A-Za-z])")
+    corpo = re.sub(rb"[A-Za-z]", lambda m: b"[" + m[0].lower() + m[0].upper() + b"]",
+                   re.escape(errado.encode()))
+    # é = C3 A9 e É = C3 89: a maiúscula acentuada só muda o segundo byte
+    corpo = re.sub(rb"\xc3([\x80-\x9e\xa0-\xbe])",
+                   lambda m: b"\xc3[" + bytes([0x80 + (m[1][0] & 31), 0xa0 + (m[1][0] & 31)]) + b"]", corpo)
+    return re.compile(rb"(?<![" + LETRA + rb"])(?=[" + LETRA + rb"])" + corpo + rb"(?<=[" + LETRA + rb"])(?![" + LETRA + rb"])")
 
 
 class Regras:
@@ -64,8 +69,8 @@ def testar(termos, regras, frases=()):
     for a, b, n in regras:
         regra = f'linha {n} "{a} => {b}"'
         chave = a.lower()
-        if not (a[0].isascii() and a[0].isalnum() and a[-1].isascii() and a[-1].isalnum()):
-            falhas.append(f"{regra}: nunca dispara, porque começa ou termina com acento ou sinal")
+        if not padrao(a).fullmatch(a.encode()):
+            falhas.append(f"{regra}: nunca dispara, porque começa ou termina com sinal")
             continue
         if not b.strip():
             falhas.append(f"{regra}: a troca apaga o texto")
@@ -128,7 +133,8 @@ def autoteste():
         ("cresce a cada uso", ["holding => Holding Total"], True),
         ("estraga termo certo", ["Claude Code", "claude => Claudio"], True),
         ("troca curta come a longa", ["Whisper => Wispr", "Whisper Flow => Wispr Flow X"], True),
-        ("acento na borda", ["olá => oi"], True),
+        ("acento na borda", ["óbvil => Óbvio"], False),
+        ("sinal na borda", ["(olá) => oi"], True),
         ("chave repetida", ["Inchat => Unnichat", "inchat => ManyChat"], True),
         ("só muda maiúscula", ["n8n", "N8N => n8n"], False),
         ("em ordem, sem conflito", ["Whisper Flow => Wispr Flow", "Esper Flow => Wispr Flow", "Whisper"], False),

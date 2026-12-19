@@ -27,7 +27,7 @@ Hammerspoon
 Victor Hugo
 Dra. Elaine
 
-e-book do Patrimônio => webhook do Patrimônio
+e-book do Patrimônio Brasil funcionando => webhook do Patrimônio Brasil funcionando
 ZebHawk => webhook
 Zeb Hawk => webhook
 Web Hook => webhook
@@ -103,7 +103,7 @@ ClickAp => ClickUp
 Clicap => ClickUp
 Kicap => ClickUp
 Flickup => ClickUp
-no pickup => no ClickUp
+tarefa no pickup => tarefa no ClickUp
 
 # Infobip
 InfoBeep => Infobip
@@ -114,11 +114,7 @@ influblico => Infobip
 Infobip => Infobip
 
 # Switchy
-no switch => no Switchy
-na switch => na Switchy
-do switch => do Switchy
-ao switch => ao Switchy
-com o switch => com o Switchy
+# "o/no/do/na switch" fica com o aproximado.lua, que separa o Switchy do Switch do n8n e do de rede
 no suíte => no Switchy
 
 # ManyChat e Unnichat
@@ -184,13 +180,13 @@ Caio Marcons => Caio Marcondes
 Ana Vira arroba => Ana Vieira arroba
 Ramão => Ramon
 Marcos Paula => Marcos Paulo
-Marco de Paulo => Marcos Paulo
+no Marco de Paulo => no Marcos Paulo
 Alessandro e Mapires => Alessandro Lima Pires
 Alessandro de Mapires => Alessandro Lima Pires
 Alessandro Limapires => Alessandro Lima Pires
 Alessandro Game Apídez => Alessandro Lima Pires
 Alessandro Lino => Alessandro Lima
-Alpe => ALP
+o Alpe => o ALP
 
 # Marcas e eventos
 root total => Holding Total
@@ -204,7 +200,7 @@ roding total => Holding Total
 rooting total => Holding Total
 rolling total => Holding Total
 roaching total => Holding Total
-rústico total => Holding Total
+no rústico total => no Holding Total
 Rúde Total => Holding Total
 Road in Tau => Holding Total
 holding total => Holding Total
@@ -229,7 +225,10 @@ Patrônia Brasil => Patrimônio Brasil
 Patrone Brasil => Patrimônio Brasil
 Patrimone Brasil => Patrimônio Brasil
 Patrimonio Brasil => Patrimônio Brasil
-patrimônio no Brasil => Patrimônio Brasil
+orca: do patrimônio no Brasil => do Patrimônio Brasil
+orca: para o patrimônio no Brasil => para o Patrimônio Brasil
+orca: nada de patrimônio no Brasil => nada de Patrimônio Brasil
+orca: entendeu? Patrimônio no Brasil => entendeu? Patrimônio Brasil
 patrimônio Brasil => Patrimônio Brasil
 método de perfeito => Método Perfeito
 métrico perfeito => Método Perfeito
@@ -300,7 +299,7 @@ copyrigher => copywriter
 umboarding => onboarding
 umboard => onboard
 um boarding => onboarding
-de um board => de onboard
+orca: de um board => de onboard
 o boarding => o onboarding
 jumboard => onboard
 # CPL
@@ -314,15 +313,15 @@ CP3 => CPL3
 até o CPR => até o CPL
 dia do CPR => dia do CPL
 # mensageria, SMS, e-mail, API, grupo
-mensageira => mensageria
+orca: mensageira => mensageria
 sistema de mensaje => sistema de mensageria
 MSSMS => SMS
 MSMS => SMS
-via CMS => via SMS
+via CMS, via ligação => via SMS, via ligação
 API, meio, ligação => API, e-mail, ligação
-meio e grupo => e-mail e grupo
-tanto de meio => tanto de e-mail
-meio a mesma coisa => e-mail a mesma coisa
+em meio e grupo => em e-mail e grupo
+tanto de grupo, tanto de meio => tanto de grupo, tanto de e-mail
+e meio a mesma coisa => e e-mail a mesma coisa
 de meio e de SMS => de e-mail e de SMS
 grupa P e e-mail => grupo, API e e-mail
 grupa P e-mail => grupo, API e e-mail
@@ -348,24 +347,24 @@ no pit => no pitch
 mandar gift => mandar GIF
 desse gift => desse GIF
 gip => GIF
-criar grife => criar GIF
-templos já foram aprovados => templates já foram aprovados
+criar grife também => criar GIF também
+orca: templos já foram aprovados => templates já foram aprovados
 Ultra Micele => Ultra MQL
 # cérebro, traquear
 célebro => cérebro
 Celebre MP7 => Cérebro MP7
 traquei o link => traqueie o link
 você traquei => você traqueie
-tracar no Switchy => traquear no Switchy
-tracado no Switchy => traqueado no Switchy
+tracar no switch => traquear no Switchy
+tracado no switch => traqueado no Switchy
 # check-in, webinário, Meteórico, painel, planilha, fluxo
 checking => check-in
 web binário => webinário
-esse meio teórico => esse meteórico
+porque esse meio teórico => porque esse meteórico
 Meteório => meteórico
 aba meteórica => aba meteórico
 hashboard => dashboard
-backboard => dashboard
+orca: backboard => dashboard
 lembrite => lembrete
 metificando => metrificando
 panilha => planilha
@@ -376,3 +375,96 @@ mensaje => mensagem
 Ramespon => Hammerspoon
 no Nichat => no Unnichat
 do Nichat => do Unnichat
+
+# ---- Desfaz: expressão comum que uma regra acima estragaria (tem de ficar depois delas) ----
+pitch stop => pit stop
+pitch lane => pit lane
+pitch bull => pit bull
+mandar GIF card => mandar gift card
+desse GIF card => desse gift card
+onboarding pass => boarding pass
+orca: copy de segurança => cópia de segurança
+orca: copies de segurança => cópias de segurança
+orca: copy de backup => cópia de backup
+orca: copies de backup => cópias de backup
+orca: copy da planilha => cópia da planilha
+orca: copies da planilha => cópias da planilha
+orca: copy do arquivo => cópia do arquivo
+orca: copies do arquivo => cópias do arquivo
+orca: copy do banco => cópia do banco
+orca: copies do banco => cópias do banco
+orca: copies do contrato => cópias do contrato
+orca: copies da chave => cópias da chave
+orca: onboard do Trello => um board do Trello
+orca: onboard do Miro => um board do Miro
+orca: onboard para outro => um board para outro
+
+# ---- Erros que ainda sobravam no histórico ----
+# engajar, replay, triplay, faltam
+enganja => engaja
+enganjam => engajam
+enganjar => engajar
+enganjado => engajado
+Falton => Faltam
+Faltão 5 => Faltam 5
+orca: repique => replay
+tripique => triplay
+tripect => triplay
+# API e e-mail
+orca: na PI => na API
+orca: da PI => da API
+orca: a PI => a API
+orca: page de onboard => API de onboard
+orca: page de onboarding => API de onboarding
+orca: page onboard => API de onboard
+orca: page ou de onboard => API de onboard
+orca: page de pitch => API de pitch
+orca: page ao vivo => API ao vivo
+orca: a pay que foram aprovadas => a API que foram aprovadas
+orca: mandar uma pay => mandar uma API
+orca: uma P de 4 horas => uma API de 4 horas
+orca: da P na planilha => da API na planilha
+orca: a pé de ao vivo => a API de ao vivo
+orca: API e meio => API e e-mail
+orca: grupo e meio => grupo e e-mail
+orca: grupos e meio => grupos e e-mail
+# nomes
+Seneflor => SendFlow
+do Sandfoto => do SendFlow
+roading familiar => Holding Familiar
+rougital => Holding Total
+o Daylang => o da Elaine
+do Mácio => do Márcio
+tarefa no Gcap => tarefa no ClickUp
+orca: Silívio => Claude
+orca: Selívia => Claude
+# copy
+orca: com a cópia levando => com a copy levando
+orca: monte cópia => monte copy
+orca: monte uma cópia, uma => monte uma copy, uma
+orca: a cópia vai ser essa => a copy vai ser essa
+orca: planilha a cópia que nós criamos => planilha a copy que nós criamos
+orca: a cópia não precisa ser grande => a copy não precisa ser grande
+orca: grande a cópia => grande a copy
+orca: colocava cópia lá => colocava copy lá
+orca: colocar cópia, coloque => colocar copy, coloque
+orca: mandar cópia, vai mandar => mandar copy, vai mandar
+orca: fez cópia só precisa => fez copy só precisa
+orca: os cópias => as copies
+orca: dos cópias => das copies
+# outras
+trackear => traquear
+clackear => traquear
+alvivo => ao vivo
+meteorico => meteórico
+subpaixas => subpastas
+vergrupo => ver grupo
+vascure => vasculhe
+cancale => cancele
+agendi => agendei
+# desfaz: landing page, meio dia (depois das regras de API e e-mail acima)
+orca: landing API => landing page
+orca: home API => home page
+orca: e e-mail ambiente => e meio ambiente
+orca: um grupo e e-mail de => um grupo e meio de
+orca: uma API e e-mail caminho => uma API e meio caminho

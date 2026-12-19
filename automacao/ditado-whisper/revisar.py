@@ -212,6 +212,9 @@ def main():
     a = ap.parse_args()
     aqui = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dicionario.txt")
     termos, regras = ler(a.dicionario or (aqui if os.path.exists(aqui) else NO_AR))
+    if os.path.exists(PASTA + "dicionario-pessoal.txt"):
+        meus = ler(PASTA + "dicionario-pessoal.txt")
+        termos, regras = termos + meus[0], regras + meus[1]
     try:
         ignorar = {l.strip().lower() for l in open(PASTA + "revisao-ignorar.txt", encoding="utf-8")}
     except FileNotFoundError:
@@ -266,7 +269,7 @@ def main():
 
     s = [f"# Revisão do ditado, {ini:%d/%m} a {a.ate:%d/%m/%Y}", "", "## Correções prováveis", ""]
     if sugestoes:
-        s += ["Nada muda sozinho. Se concordar, use menu 🎙 > Adicionar correção.", ""]
+        s += ["Nada muda sozinho. Se concordar, use menu 🎙 > Palavras sugeridas.", ""]
         s += [f"- {e} => {c} ({vezes(n)}{', no começo do ditado' if e in so_inicio else ''})" for e, c, n in sugestoes]
         if any(e in so_inicio for e, _, _ in sugestoes):
             s += ["", "\"No começo do ditado\": a troca vale para o texto todo. Só aprove se você não dita essa palavra com outro sentido."]

@@ -1,0 +1,9 @@
+# voz, log e texto ditado nunca sobem
+*.pcm
+*.flac
+*.wav
+*.log
+*.parcial
+revisao*.md
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md
+dicionario-pessoal.txt

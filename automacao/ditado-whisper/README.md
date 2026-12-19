@@ -1,6 +1,6 @@
 ---
 tipo: automacao
-atualizado: 2026-12-18
+atualizado: 2026-12-19
 ---
 
 # Ditado local com Whisper
@@ -24,7 +24,7 @@ Um indicador pequeno no canto inferior direito de cada monitor, por cima de qual
 
 O Hammerspoon fica sem ícone no Dock: é o que permite o indicador aparecer sobre apps em tela cheia. As opções dele continuam no ícone do martelo, na barra do Mac.
 
-O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último ditado (também em ⌃⌥V), transcrever de novo o último áudio, copiar um ditado recente, abrir o histórico, editar dicionário e atalhos.
+O ícone 🎙 na barra do Mac abre um menu curto. A primeira linha diz "Tudo certo" ou o problema do dia; nela ficam os números de hoje e dos últimos 7 dias (tempo até colar, áudio perdido, ditados sem texto, erros). Se algo vai mal, o ícone vira 🎙! até o dia melhorar, sem notificação. Depois vêm: colar o último ditado (⌃⌥V), transcrever de novo, recuperar o cancelado, copiar um recente, histórico, corrigir uma palavra (⌃⌥C) e palavras sugeridas. O resto fica em Ajustes.
 
 ## Mudanças de 18/12/2026
 
@@ -36,14 +36,37 @@ O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último di
 - **Outro idioma:** `idioma.lua` percebe e refaz o trecho uma vez no Whisper em português (cerca de 5 s, no máximo 12 s).
 - **Áudios por 7 dias:** `audios.lua` guarda cada ditado em `~/Library/Application Support/ditado/audios/`, com a data e a hora da linha do histórico, só neste Mac e até 500 MB. Ligar, desligar e apagar tudo: menu 🎙. Ditado cancelado e comando de voz não são guardados.
 - **Revisão semanal:** `revisar.py` (sem rede) gera `revisao.md` com as correções prováveis. Para ignorar uma palavra: `~/Documents/ditado-historico/revisao-ignorar.txt`.
-- **Depois de mexer no dicionário:** `python3 teste_regras.py` acusa regra que atrapalha outra (tire antes o prefixo `orca: `).
+- **Depois de mexer em qualquer coisa:** `teste/rodar.sh`, descrito em "Teste antes de colocar no ar".
 - **Testado e descartado:** Nemotron em pt-BR (74 a 79 palavras erradas de 144, contra 44 do Parakeet) e filtros de áudio. As gravações do teste foram feitas com o `ffmpeg`, então vale refazer com gravações novas.
+
+## Mudanças de 19/12/2026
+
+- **Motor com votação** (FluidAudio 0.18.7): ouve o mesmo áudio 3 vezes, com começos deslocados, e fica com a maioria palavra a palavra. Custa cerca de 0,1 s a mais em frase curta. Desligar: `ultra 1` no lugar de `ultra`.
+- **Números** (`numeros.lua`), **hesitação** (`hesitacao.lua`: "é...", "eu quero que... eu quero que") e **pontuação** (`pontuacao.lua`: maiúscula no começo, "?" em pergunta). Nenhum usa IA.
+- **Espaço entre ditados** (`continuar.lua`): o segundo ditado no mesmo campo não gruda no primeiro.
+- **Falhas:** se o microfone cai ou trava, a gravação reabre e segue. Se o Hammerspoon recarrega no meio, o ditado é recuperado.
+- **Barulho:** som de fundo acima de `BARULHO_RMS` aos 3,5 s de gravação mostra um aviso, no máximo a cada 30 min.
+- **Testado e descartado:** reforço de vocabulário CTC (nenhum ganho, 118 MB a mais), segunda opinião automática do Whisper, dica de idioma do Parakeet e processo fixo para abrir o microfone antes (ganho de 0,07 a 0,09 s só estimado).
+
+## Privacidade
+
+- **Log técnico:** guarda só hora, app e número de letras, sem o texto. Fica com até 512 KB.
+- **Campo de senha:** o ditado é colado e aparece "Sem registro": nada no histórico, no log nem nos áudios. Vale se o app avisar o macOS que o campo é de senha; senha pedida dentro do terminal não é reconhecida.
+- **Não registrar os próximos 15 min:** menu 🎙, para ditar algo sensível em campo comum.
+- **Gravação temporária:** sai do `$TMPDIR` em até 24 h. O histórico nunca é apagado (cerca de 4 MB por ano).
+- **Corrigir uma palavra** grava em `~/Documents/ditado-historico/dicionario-pessoal.txt`, fora do repositório, porque a correção pode ter nome de lead. Abrir: menu 🎙 > Ajustes > Editar as minhas correções.
+- **Antes do commit nesta pasta:** `python3 conferir_repo.py` acusa telefone, e-mail, CPF, chave, áudio e frase igual à do histórico, sem mostrar o conteúdo.
 
 ## Dicionário e atalhos de voz
 
 - `dicionario.txt`: termos que ele deve reconhecer e trocas fixas (`ZebHawk => webhook`).
 - `atalhos.txt`: frase falada que vira um texto pronto (`atalho assinatura => Abraço,\nMarcos Paulo`).
-- Dizer "nova linha" ou "novo parágrafo" quebra o texto. "Hum" e "ahn" saem sozinhos.
+- **Comandos falados** (`comandos.lua`, na hora e sem IA). "Hum" e "ahn" saem sozinhos.
+  - "nova linha" e "novo parágrafo" quebram o texto. Dentro de uma frase ("crie uma nova linha na planilha") ficam escritos.
+  - "Número 1, faça X. Número 2, mande Y." vira lista. Vale também "item", "tópico" e "passo", de dois itens em diante, começando do 1.
+  - "abre aspas ... fecha aspas" vira texto entre aspas, só com o par completo.
+  - "Enviar" e "apaga isso" não são comandos: você fala os dois como ordem para o Claude. Para descartar um ditado, Esc.
+  - Teste: `python3 teste_comandos.py`.
 - Depois de editar: menu 🎙 > Recarregar. Vale também para `estilos.txt`.
 
 ## Nada se perde e dicionário que aprende
@@ -52,10 +75,18 @@ O ícone 🎙 na barra do Mac mostra o estado do motor e tem: colar o último di
 - **Colou no lugar errado ou em lugar nenhum:** ⌃⌥V cola de novo, e o menu lista os últimos ditados. O ditado não tenta adivinhar se há campo de texto, porque o Orca não informa isso ao sistema.
 - **O que estava copiado:** volta depois de colar, inclusive imagem.
 - **Contexto da tela:** o título da janela e o texto selecionado viram pista para o Whisper acertar nomes. Fica no motor local, e só o Whisper vê.
-- **Erro repetido:** menu 🎙 > Adicionar correção (`MEC => Mac`).
-- **Revisão semanal:** o ditado avisa quando há palavras que o corretor pt-BR não conhece. A lista fica em `~/Documents/ditado-historico/revisao.md`. Ela é aproximada: traz termos em inglês e não pega palavra real no lugar errado ("arco" no lugar de "Orca").
+- **Palavra errada:** selecione e aperte ⌃⌥C, escreva como deve ficar e dê Enter. Sem nada selecionado, aparece a lista de palavras do último ditado. Fora do Orca e do terminal, o texto selecionado já sai corrigido; no Orca, ⌃⌥V cola o último ditado corrigido. `corrigir.py` confere antes de gravar: recusa troca que estraga termo certo e, se a palavra também existe em português, mostra onde ela apareceu e pergunta. Desfazer: menu 🎙.
+- **Revisão semanal:** menu 🎙 > Palavras sugeridas. Cada uma tem "Trocar sempre" ou "não sugerir mais". Sem notificação. A lista é aproximada: não pega palavra real no lugar errado ("arco" no lugar de "Orca").
 
 Sussurro: não há ajuste de volume, porque o Whisper transcreveu igual o mesmo áudio até com 1% do volume (teste simulado de 05/11/2026). Falta confirmar com voz sussurrada, nas frases 9 e 10 do teste abaixo.
+
+## Teste antes de colocar no ar
+
+`teste/rodar.sh` confere o dicionário, os módulos e 44 situações do ditado simulado (tecla, gravação, motor que falha, colagem, histórico, áudios). Leva cerca de 3 s e termina em "Tudo certo." ou "FALHOU". Não usa microfone, não cola nada e não mexe no ditado aberto.
+
+- `--precisao`: transcreve também as 10 gravações num segundo motor e falha se houver mais palavras erradas que o teto (37 de 144 em 19/12/2026, `TETO` em `teste/rodar.py`). Precisa de cerca de 600 MB de memória livre por alguns segundos.
+- `--pasta CAMINHO`: testa uma cópia. `--detalhe`: lista todos os casos.
+- Módulo novo: um caso em `teste/modulos.lua`. Função nova do Hammerspoon: o teste pede para acrescentá-la em `teste/simulador.lua`.
 
 ## Teste de qualidade
 
@@ -110,8 +141,9 @@ Compilar e instalar, depois de mudar `parakeet-server/` (FluidAudio em commit fi
 
 ```
 cd parakeet-server && swift build -c release
-mkdir -p ~/.local/share/parakeet
-cp -Rf .build/release/parakeet-server .build/release/FluidAudio_LuxTtsG2pResources.bundle ~/.local/share/parakeet/
+D=~/.local/share/parakeet; mkdir -p $D/anterior
+mv -f $D/parakeet-server $D/anterior/   # nunca gravar por cima do motor em uso: derruba o processo
+cp -Rf .build/release/parakeet-server .build/release/FluidAudio_LuxTtsG2pResources.bundle $D/
 ```
 
 Na primeira execução, ele baixa o modelo (cerca de 600 MB) para `~/Library/Application Support/FluidAudio/` e compila, o que levou cerca de 100 s; depois, sobe em cerca de 1 s. Depois de instalar: menu do Hammerspoon > Reload Config.
