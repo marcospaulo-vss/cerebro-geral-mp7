@@ -15,10 +15,12 @@ PRES = '1OhY97eMM_1XGOlcWqLJsoBao6Smspdol9Ift-EFYmQ0'; LOGP = X + 'api_pitch.jso
 T = {
  'ht34_impl_info_img3': 'Atualização da sua inscrição no Holding Total: as condições da Implementação Assistida, apresentada na transmissão de hoje, já estão disponíveis para consulta.\n\nPara ver, toque em *Ver as condições*.',
  'ht34_impl_info_img4': 'Aviso referente à transmissão de hoje do Holding Total: a página da Implementação Assistida está disponível para os participantes.\n\nPara consultar, toque em *Ver as condições*.',
- 'ht34_impl_duvida_img2': 'Aviso da sua inscrição no Holding Total: a equipe de atendimento está disponível para responder as suas perguntas sobre a Implementação Assistida, apresentada na transmissão de hoje.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
+ # img2 voltou MARKETING 19/12 11h03; refeita em tom de aviso, com a mesma imagem
+ 'ht34_impl_duvida_img3': 'Aviso da sua inscrição no Holding Total: o atendimento aos participantes está aberto hoje, pelo WhatsApp da equipe, para as suas perguntas sobre a transmissão.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
+ 'ht34_impl_duvida_img4': 'Atualização da sua inscrição no Holding Total: o seu canal de atendimento com a equipe continua ativo hoje, para dúvidas sobre o conteúdo da transmissão.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
 }
 BOT = {n: 'Falar com a equipe' if 'duvida' in n else 'Ver as condições' for n in T}
-PE = {'api-pit-01': (['ht34_impl_info_img3', 'ht34_impl_info_img4'], 'ht34-ver-condicoes'), 'api-pit-02': (['ht34_impl_duvida_img2'], 'ht34-falar-com-a-equipe')}
+PE = {'api-pit-01': (['ht34_impl_info_img3', 'ht34_impl_info_img4'], 'ht34-ver-condicoes'), 'api-pit-02': (['ht34_impl_duvida_img3', 'ht34_impl_duvida_img4'], 'ht34-falar-com-a-equipe')}
 def slug(cod, nome): s = PE[cod][1]; return s + ('-mp' if nome == 'Método Perfeito' and cod == 'api-pit-01' else '') + '-ap'
 def publico():
     r = json.loads(subprocess.run(['python3', '-I', os.path.join(R, 'automacao/planilha-local/planilha.py'), 'ler', PRES, 'POSSÍVEIS COMPRADORES!A2:E1294'], capture_output=True, text=True).stdout)['r']
