@@ -334,3 +334,4 @@ atualizado: 2026-11-30
 - 18/12 21h55 · Nome do #2 (Dia 2) CONFIRMADO: pedido 19:37, feito 19:44 pelo 0541 (GRUPO 379 → ENVIADO).
 - 19/12 02h57 · Manhã do Dia 2: 17 GIFs (g-d2-x01 a x17) agendados pelo 0541 nos 2 grupos, 08:33 a 12:33. GRUPO 413–429, NOTAS 181.
 - 19/12 10h50 · PITCH do Dia 2 preparado (Implementação Assistida), só sai com ordem dele: 7 GIFs de grupo (grupo_pitch_d2.py) e 2 APIs (api_pitch.py, templates em análise). Nada agendado. GRUPO 430–436, API 79–80, NOTAS 182.
+- 19/12 11h00 · REGRA (Marcos): toda API com imagem e botão; sem imagem só com ordem dele. API do pitch refeita com imagem (templates img em análise), reserva só texto retirada de ao_vivo_api.py. API 79–80, NOTAS 183.

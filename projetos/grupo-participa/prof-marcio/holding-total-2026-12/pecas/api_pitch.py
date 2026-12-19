@@ -8,14 +8,17 @@ import sys; A2 = sys.argv[1:]; sys.argv = ['x']; import os
 B0 = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, B0); __file__ = os.path.join(B0, 'ativacao_api.py')
 exec(open(__file__).read().split("if __name__ == '__main__':")[0])
 import grupo_pitch_d2 as GP
+# REGRA 19/12 (Marcos): toda API vai com imagem e botão; sem imagem só com ordem dele.
+IMGJ = X + 'api_img.json'
+exec('def img_url' + open(os.path.join(B, 'ao_vivo_api.py')).read().split('def img_url')[1].split('\ndef criar_img')[0])
 PRES = '1OhY97eMM_1XGOlcWqLJsoBao6Smspdol9Ift-EFYmQ0'; LOGP = X + 'api_pitch.jsonl'
 T = {
- 'ht34_impl_info_u1': 'Atualização da sua inscrição no Holding Total: as condições da Implementação Assistida, apresentada na transmissão de hoje, já estão disponíveis para consulta.\n\nPara ver, toque em *Ver as condições*.',
- 'ht34_impl_info_u2': 'Aviso referente à transmissão de hoje do Holding Total: a página da Implementação Assistida está disponível para os participantes.\n\nPara consultar, toque em *Ver as condições*.',
- 'ht34_impl_duvida_u1': 'Aviso da sua inscrição no Holding Total: a equipe de atendimento está disponível para responder as suas perguntas sobre a Implementação Assistida, apresentada na transmissão de hoje.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
+ 'ht34_impl_info_img3': 'Atualização da sua inscrição no Holding Total: as condições da Implementação Assistida, apresentada na transmissão de hoje, já estão disponíveis para consulta.\n\nPara ver, toque em *Ver as condições*.',
+ 'ht34_impl_info_img4': 'Aviso referente à transmissão de hoje do Holding Total: a página da Implementação Assistida está disponível para os participantes.\n\nPara consultar, toque em *Ver as condições*.',
+ 'ht34_impl_duvida_img2': 'Aviso da sua inscrição no Holding Total: a equipe de atendimento está disponível para responder as suas perguntas sobre a Implementação Assistida, apresentada na transmissão de hoje.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
 }
 BOT = {n: 'Falar com a equipe' if 'duvida' in n else 'Ver as condições' for n in T}
-PE = {'api-pit-01': (['ht34_impl_info_u1', 'ht34_impl_info_u2'], 'ht34-ver-condicoes'), 'api-pit-02': (['ht34_impl_duvida_u1'], 'ht34-falar-com-a-equipe')}
+PE = {'api-pit-01': (['ht34_impl_info_img3', 'ht34_impl_info_img4'], 'ht34-ver-condicoes'), 'api-pit-02': (['ht34_impl_duvida_img2'], 'ht34-falar-com-a-equipe')}
 def slug(cod, nome): s = PE[cod][1]; return s + ('-mp' if nome == 'Método Perfeito' and cod == 'api-pit-01' else '') + '-ap'
 def publico():
     r = json.loads(subprocess.run(['python3', '-I', os.path.join(R, 'automacao/planilha-local/planilha.py'), 'ler', PRES, 'POSSÍVEIS COMPRADORES!A2:E1294'], capture_output=True, text=True).stdout)['r']
@@ -37,7 +40,7 @@ def envia(cod, teste, ordem=''):
     tst = [{'nome': n, 'tel': open(D + f).read().strip(), 'base': b} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur')) for b in (GP.OF if teste and cod == 'api-pit-01' else ['HT34 #2'])]
     Q = tst if teste else publico()[0] + tst
     if not teste: open(LOGP, 'a').write(json.dumps({'bulk': bulk, 'estado': 'iniciado', 'ordem': ordem}, ensure_ascii=False) + '\n')
-    ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': {'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': [{'type': 'URL', 'parameter': slug(cod, p['base'])}]}}} for p in Q]
+    ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': {'header': {'type': 'IMAGE', 'mediaUrl': img_url(cod)}, 'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': [{'type': 'URL', 'parameter': slug(cod, p['base'])}]}}} for p in Q]
     st, r = ib('POST', '/whatsapp/1/message/template', {'bulkId': bulk, 'messages': ms}); g = [m['status']['groupName'] for m in r.get('messages', [])] if isinstance(r, dict) else []
     reg = {'bulk': bulk, 'http': st, 'template': tpl, 'alvo': len(Q), 'aceitos': sum(x in ('PENDING', 'DELIVERED') for x in g), 'hora': time.strftime('%d/%m %H:%M:%S')}
     if not teste: open(LOGP, 'a').write(json.dumps(reg) + '\n')
@@ -47,7 +50,7 @@ if '--criar' in A2:
     for n, t in T.items():
         if n in ja: print(n, 'já existe'); continue
         s = slug('api-pit-02' if 'duvida' in n else 'api-pit-01', 'HT34 #2')
-        r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': ABRE + t, 'examples': ['Maria']}, 'buttons': [{'type': 'URL', 'text': BOT[n], 'url': SW + '{{1}}', 'example': SW + s}], 'type': 'TEXT'}})
+        r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': 'Olá, {{1}}. ' + t, 'examples': ['Maria']}, 'header': {'format': 'IMAGE', 'example': img_url('api-pit-02' if 'duvida' in n else 'api-pit-01')}, 'buttons': [{'type': 'URL', 'text': BOT[n], 'url': SW + '{{1}}', 'example': SW + s}], 'type': 'MEDIA'}})
         print(n, r[0], (r[1].get('status'), r[1].get('category')) if r[0] < 300 else str(r[1])[:250])
 if '--links' in A2:
     for n in GP.OF: GP.cria_link(slug('api-pit-01', n), GP.destino(n, 'API-INFOBIP'), f'HT34 pitch API · api-pit-01 · {n}', 'api')

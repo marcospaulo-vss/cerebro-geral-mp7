@@ -97,9 +97,9 @@ def link(cod):
         if e.code not in (400, 409, 500): raise   # Switchy devolve 500 quando o link já existe (17/12)
     return slug
 def envia(cod, base, teste, img=None):
-    ts = templates(); tpl = next((n for n in (base + '_img1', base + '_img2', base + '_img3', base + '_u1', base + '_u2') if (ts.get(n, {}).get('status'), ts.get(n, {}).get('category')) == ('APPROVED', 'UTILITY')), None)
+    ts = templates(); tpl = next((n for n in (base + '_img1', base + '_img2', base + '_img3') if (ts.get(n, {}).get('status'), ts.get(n, {}).get('category')) == ('APPROVED', 'UTILITY')), None)
     hdr = {'header': {'type': 'IMAGE', 'mediaUrl': img_url(img)}} if '_img' in (tpl or '') else {}
-    if not tpl: sys.exit(f'{cod}: nenhum {base}_u1/_u2 APPROVED/UTILITY, não saiu')
+    if not tpl: sys.exit(f'{cod}: nenhum {base}_img APPROVED/UTILITY, não saiu (regra 19/12: API sempre com imagem)')
     bulk = 'ht34-' + cod + ('-teste-' + time.strftime('%H%M%S') if teste else '')
     if not teste and os.path.exists(LOGV) and any(json.loads(l).get('bulk') == bulk for l in open(LOGV)): sys.exit('já enviado: ' + bulk)
     tst = [{'nome': n, 'tel': open(D + f).read().strip(), 'base': 'teste'} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur'))]
