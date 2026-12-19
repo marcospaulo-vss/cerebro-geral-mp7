@@ -1,2 +1,59 @@
-{"api-pit-01":{"cena":"uniao","titulo":"Vamos fazer *juntos*","a":"Você","b":"Prof.<br>Marcio","meio":"1ª<br>holding","botao":"VEJA AS CONDIÇÕES","seg":4},
-"api-pit-02":{"cena":"conversa","titulo":"Ficou com *dúvida?*","contato":"Equipe do Prof. Marcio","ini":"HT","msgs":[["d","Ainda não tenho cliente. Serve para mim?"],["e","Serve. A captação faz parte da parceria."],["d","E o meu sócio?"],["e","Entra junto, sem custo a mais."]],"cTop":250,"cH":500,"botao":"FALE COM A EQUIPE","seg":6.5}}
+{
+ "api-pit-01": {
+  "cena": "uniao",
+  "titulo": "Vamos fazer *juntos*",
+  "a": "Você",
+  "b": "Prof.<br>Marcio",
+  "meio": "1ª<br>holding",
+  "botao": "VEJA AS CONDIÇÕES",
+  "seg": 4
+ },
+ "api-pit-02": {
+  "cena": "conversa",
+  "titulo": "Ficou com *dúvida?*",
+  "contato": "Equipe do Prof. Marcio",
+  "ini": "HT",
+  "msgs": [
+   [
+    "d",
+    "Ainda não tenho cliente. Serve para mim?"
+   ],
+   [
+    "e",
+    "Serve. A captação faz parte da parceria."
+   ],
+   [
+    "d",
+    "E o meu sócio?"
+   ],
+   [
+    "e",
+    "Entra junto, sem custo a mais."
+   ]
+  ],
+  "cTop": 250,
+  "cH": 500,
+  "botao": "FALE COM A EQUIPE",
+  "seg": 6.5
+ },
+ "api-pit-02b": {
+  "cena": "conversa",
+  "titulo": "Atendimento *aberto*",
+  "contato": "Equipe Holding Total",
+  "ini": "HT",
+  "msgs": [
+   [
+    "d",
+    "Tenho uma dúvida da transmissão de hoje."
+   ],
+   [
+    "e",
+    "Pode perguntar. Estamos aqui."
+   ]
+  ],
+  "cTop": 330,
+  "cH": 330,
+  "botao": "FALE COM A EQUIPE",
+  "seg": 6.5
+ }
+}

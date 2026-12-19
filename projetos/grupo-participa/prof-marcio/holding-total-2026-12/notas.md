@@ -336,3 +336,4 @@ atualizado: 2026-11-30
 - 19/12 10h50 · PITCH do Dia 2 preparado (Implementação Assistida), só sai com ordem dele: 7 GIFs de grupo (grupo_pitch_d2.py) e 2 APIs (api_pitch.py, templates em análise). Nada agendado. GRUPO 430–436, API 79–80, NOTAS 182.
 - 19/12 11h00 · REGRA (Marcos): toda API com imagem e botão; sem imagem só com ordem dele. API do pitch refeita com imagem (templates img em análise), reserva só texto retirada de ao_vivo_api.py. API 79–80, NOTAS 183.
 - 19/12 11h24 · API do pitch: info_img3 APROVADA (Utilidade), teste 11h03 entregue no 1203 e Arthur. Dúvida img2 voltou MARKETING, refeita (img3/img4, com imagem), em análise. Infobip instável neste Mac de ~11h05 a ~11h23, normalizou.
+- 19/12 11h42 · API de dúvida do pitch: img3 e img4 também voltaram MARKETING; refeita com arte neutra (img5/img6), em análise. API 80.

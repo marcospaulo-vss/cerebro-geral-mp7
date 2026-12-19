@@ -16,11 +16,12 @@ T = {
  'ht34_impl_info_img3': 'Atualização da sua inscrição no Holding Total: as condições da Implementação Assistida, apresentada na transmissão de hoje, já estão disponíveis para consulta.\n\nPara ver, toque em *Ver as condições*.',
  'ht34_impl_info_img4': 'Aviso referente à transmissão de hoje do Holding Total: a página da Implementação Assistida está disponível para os participantes.\n\nPara consultar, toque em *Ver as condições*.',
  # img2 voltou MARKETING 19/12 11h03; refeita em tom de aviso, com a mesma imagem
- 'ht34_impl_duvida_img3': 'Aviso da sua inscrição no Holding Total: o atendimento aos participantes está aberto hoje, pelo WhatsApp da equipe, para as suas perguntas sobre a transmissão.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
- 'ht34_impl_duvida_img4': 'Atualização da sua inscrição no Holding Total: o seu canal de atendimento com a equipe continua ativo hoje, para dúvidas sobre o conteúdo da transmissão.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
+ # img3 e img4 (texto neutro, arte com perguntas da parceria) voltaram MARKETING 11h31; agora arte neutra
+ 'ht34_impl_duvida_img5': 'Aviso da sua inscrição no Holding Total: o atendimento aos participantes está aberto hoje, pelo WhatsApp da equipe, para as suas perguntas sobre a transmissão.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
+ 'ht34_impl_duvida_img6': 'Atualização da sua inscrição na Imersão Online Holding Total: o seu atendimento com a equipe está liberado hoje. Tenha em mãos o e-mail da sua compra.\n\nPara falar com a equipe, toque em *Falar com a equipe*.',
 }
 BOT = {n: 'Falar com a equipe' if 'duvida' in n else 'Ver as condições' for n in T}
-PE = {'api-pit-01': (['ht34_impl_info_img3', 'ht34_impl_info_img4'], 'ht34-ver-condicoes'), 'api-pit-02': (['ht34_impl_duvida_img3', 'ht34_impl_duvida_img4'], 'ht34-falar-com-a-equipe')}
+PE = {'api-pit-01': (['ht34_impl_info_img3', 'ht34_impl_info_img4'], 'ht34-ver-condicoes'), 'api-pit-02': (['ht34_impl_duvida_img5', 'ht34_impl_duvida_img6'], 'ht34-falar-com-a-equipe')}
 def slug(cod, nome): s = PE[cod][1]; return s + ('-mp' if nome == 'Método Perfeito' and cod == 'api-pit-01' else '') + '-ap'
 def publico():
     r = json.loads(subprocess.run(['python3', '-I', os.path.join(R, 'automacao/planilha-local/planilha.py'), 'ler', PRES, 'POSSÍVEIS COMPRADORES!A2:E1294'], capture_output=True, text=True).stdout)['r']
@@ -42,7 +43,7 @@ def envia(cod, teste, ordem=''):
     tst = [{'nome': n, 'tel': open(D + f).read().strip(), 'base': b} for n, f in (('Marcos', 'teste_1203'), ('Arthur', 'teste_arthur')) for b in (GP.OF if teste and cod == 'api-pit-01' else ['HT34 #2'])]
     Q = tst if teste else publico()[0] + tst
     if not teste: open(LOGP, 'a').write(json.dumps({'bulk': bulk, 'estado': 'iniciado', 'ordem': ordem}, ensure_ascii=False) + '\n')
-    ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': {'header': {'type': 'IMAGE', 'mediaUrl': img_url(cod)}, 'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': [{'type': 'URL', 'parameter': slug(cod, p['base'])}]}}} for p in Q]
+    ms = [{'from': FROM, 'to': p['tel'], 'content': {'templateName': tpl, 'language': 'pt_BR', 'templateData': {'header': {'type': 'IMAGE', 'mediaUrl': img_url('api-pit-02b' if cod == 'api-pit-02' else cod)}, 'body': {'placeholders': [(p['nome'] or '').strip().split(' ')[0].title() or 'tudo bem']}, 'buttons': [{'type': 'URL', 'parameter': slug(cod, p['base'])}]}}} for p in Q]
     st, r = ib('POST', '/whatsapp/1/message/template', {'bulkId': bulk, 'messages': ms}); g = [m['status']['groupName'] for m in r.get('messages', [])] if isinstance(r, dict) else []
     reg = {'bulk': bulk, 'http': st, 'template': tpl, 'alvo': len(Q), 'aceitos': sum(x in ('PENDING', 'DELIVERED') for x in g), 'hora': time.strftime('%d/%m %H:%M:%S')}
     if not teste: open(LOGP, 'a').write(json.dumps(reg) + '\n')
@@ -52,7 +53,7 @@ if '--criar' in A2:
     for n, t in T.items():
         if n in ja: print(n, 'já existe'); continue
         s = slug('api-pit-02' if 'duvida' in n else 'api-pit-01', 'HT34 #2')
-        r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': 'Olá, {{1}}. ' + t, 'examples': ['Maria']}, 'header': {'format': 'IMAGE', 'example': img_url('api-pit-02' if 'duvida' in n else 'api-pit-01')}, 'buttons': [{'type': 'URL', 'text': BOT[n], 'url': SW + '{{1}}', 'example': SW + s}], 'type': 'MEDIA'}})
+        r = ib('POST', f'/whatsapp/2/senders/{FROM}/templates', {'name': n, 'language': 'pt_BR', 'category': 'UTILITY', 'structure': {'body': {'text': 'Olá, {{1}}. ' + t, 'examples': ['Maria']}, 'header': {'format': 'IMAGE', 'example': img_url('api-pit-02b' if 'duvida' in n else 'api-pit-01')}, 'buttons': [{'type': 'URL', 'text': BOT[n], 'url': SW + '{{1}}', 'example': SW + s}], 'type': 'MEDIA'}})
         print(n, r[0], (r[1].get('status'), r[1].get('category')) if r[0] < 300 else str(r[1])[:250])
 if '--links' in A2:
     for n in GP.OF: GP.cria_link(slug('api-pit-01', n), GP.destino(n, 'API-INFOBIP'), f'HT34 pitch API · api-pit-01 · {n}', 'api')
